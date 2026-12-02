@@ -55,11 +55,20 @@ the run dir. Tools, all in place:
 | Tool | Does |
 |---|---|
 | `tools/import/recolour.mjs --from <band> --to <band> [--parts n,n] [--where y>1.3]` | moves a band, or part of it, to another cell; the gradient carries over |
-| `tools/import/face-bands.mjs <file>` | evens triangles that should read as one surface; needs `../lp-sources` |
+| `tools/import/face-bands.mjs <file>` | evens triangles that should read as one surface; needs `../lp-sources`, often changes nothing |
+| `tools/import/even-faces.mjs [--band] <file>` | one shade per flat face, no source needed: light and dark triangles side by side |
+| `tools/import/band-range.mjs --band <b> --range lo,hi [--where y>0.1]` | pulls a band's too-light or too-dark corners into part of the cell: dark streaks on a light body |
+| `tools/import/band-gradient.mjs --band <b> [--axis y] [--from] [--to]` | one even gradient over a band: two flat tones meeting in a hard line |
+| `tools/import/v-profile.mjs` | light-to-dark gradient per piece by height, every band |
+| `tools/import/autosmooth.mjs <degrees>` | smooth shading below the angle: faceted round bodies read round (60), hard edges stay crisp (30) |
+| `tools/import/flip-diagonals.mjs` | turns spiky diagonals on flat quads, no look change |
+| `tools/import/close-under.mjs` | caps holes that face down |
+| `tools/import/stretch.mjs --x/--y/--z <f>` | stretches along one axis |
+| `tools/import/plank-tone.mjs`, `stone-tone.mjs`, `stone-shade.mjs`, `masonry-shade.mjs`, `roof-tone.mjs`, `step-tone.mjs`, `flora-shade.mjs`, `ceramic-shade.mjs` | material shading: planks, stone, masonry, roofs, stairs, plants, pots |
 | `tools/import/fold-material.mjs --material <name> --to <band>` | folds a stray material into the colormap |
 | `tools/import/glass-uv.mjs` | gives each glass piece one soft stripe |
 | `tools/import/upright.mjs [--up] [--front]` | turns, grounds and centres |
-| `tools/import/backface-fix.mjs` | flips, caps and backs faces seen from behind |
+| `tools/import/backface-fix.mjs` | flips, caps and backs faces seen from behind; often makes slivers worse: check the render, else fix the faces by hand |
 | `tools/import/scale.mjs --by <factor> <file>` | resizes one model |
 | `tools/detail/slim.mjs` | cuts triangles by dropping, thinning or swapping parts; see `.claude/skills/lod/SKILL.md` |
 | `tools/import/end-grain.mjs [--up] [--to <band>]` | gives cut log ends growth rings |

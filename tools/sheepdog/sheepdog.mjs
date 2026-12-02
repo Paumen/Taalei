@@ -493,13 +493,14 @@ function brief() {
     const tally = (l) => `${l.filter((c) => c.verdict === 'ok').length}/${l.filter((c) => c.verdict === 'nok').length}`;
     if (of(true).length + of(false).length) console.log(`${cat.padEnd(14)} ${tally(of(true)).padStart(12)}   ${tally(of(false)).padStart(16)}`);
   }
-  const show = (title, l) => {
+  const show = (title, l, n) => {
     if (!l.length) return;
     console.log(`\n${title}`);
-    for (const c of l.slice(-30)) console.log(`- ${c.kind} ${c.id} [${c.category}${c.doubt ? ', doubted' : ''}]: ${c.change}${c.why ? ` (${c.why})` : ''}`);
+    for (const c of l.slice(-n)) console.log(`- ${c.kind} ${c.id} [${c.category}${c.doubt ? ', doubted' : ''}]: ${c.change}${c.why ? ` (${c.why})` : ''}`);
   };
-  show('Judged nok, so not wanted on that model; the same category elsewhere is still made, doubted:',judged.filter((c) => c.verdict === 'nok'));
-  show('Doubted but judged ok, so less doubt is due:', judged.filter((c) => c.verdict === 'ok' && c.doubt));
+  const look = (c) => !['tag', 'kind', 'scale'].includes(c.category);
+  show('Judged nok, so not wanted on that model; the same category elsewhere is still made, doubted:', judged.filter((c) => c.verdict === 'nok'), 15);
+  show('Judged ok, so more like these:', judged.filter((c) => c.verdict === 'ok' && look(c)), 30);
 }
 
 function stats() {
