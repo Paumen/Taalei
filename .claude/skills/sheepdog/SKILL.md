@@ -11,8 +11,8 @@ second, short run applies the PO's verdicts.
 
 The tool is `tools/sheepdog/sheepdog.mjs` (`--help` lists every command). It
 logs every picked kind in `tools/sheepdog/log.json`. A random pick takes kinds
-never picked first, then the ones picked longest ago, so once every kind has
-run, runs go on with the oldest; `--kind` picks a kind on purpose.
+no run has worked first, then those worked longest ago. Any run counts: single,
+family, or a kind carried in another's group; `--kind` picks a kind on purpose.
 
 `canon.md` binds: C06 (no new code comments), C08 (English), C12 (ask before
 reading git history or past PRs). `docs/asset_style_guide.md` decides
@@ -78,8 +78,8 @@ say how bands and tags work. The agents get both as reading.
 parent kind and the kinds under it, such as `obj-food-sweet` with its cane,
 chocolate and icecream kinds. Groups hold at most `--max` models (100) and are
 merged up from below `--min` (30) where they fit, and only groups of four or more kinds are drawn; a parent too big is split
-into `<parent>~2`, `~3`, …. Families keep their own pick history, apart from
-the single-kind runs. Each agent's calibration
+into `<parent>~2`, `~3`, …. Families pick by the same history as single
+kinds. Each agent's calibration
 leaves out its own group's models: take it after `pick`, per group,
 
     node tools/sheepdog/sheepdog.mjs brief --run <run dir> --kind <group>

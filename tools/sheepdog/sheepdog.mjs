@@ -14,7 +14,7 @@ sheepdog.mjs stats
 sheepdog.mjs open
 
 pick    draws --count random catalogue kinds with models from at least --kits
-        kits, kinds never picked first, then the ones picked longest ago, and starts a run: the log gets one entry per kind with the
+        kits, kinds never worked first, then those worked longest ago by any run, and starts a run: the log gets one entry per kind with the
         file hash and tags of every model as they are now, and <out>/<kind>/
         gets the kind's dossier, its files under src/ and one pbr sheet per
         --per-sheet models, each tile fitted to its model, c01.png, c02.png, ….
@@ -33,7 +33,7 @@ pick    draws --count random catalogue kinds with models from at least --kits
         most --max models; a group under --min models joins its parent's group
         while that stays within --max. Only groups of four or more kinds with
         models are drawn. A group is named after its parent kind, ~2, ~3, …
-        for further splits, and families keep their own pick history in the log.
+        for further splits, and families are drawn by the same history: any run that held a kind.
         --kind names parent kinds and takes every group of each.
 
 record  reads <run>/<kind>/result.json for every kind of the run, applies its
@@ -255,7 +255,15 @@ async function pick() {
   const groups = family ? families(byKind, min, max) : singles(byKind, min, max);
   const modelsOf = (group) => groups.get(group).flatMap((kind) => byKind.get(kind));
   const kitsOf = (group) => new Set(modelsOf(group).map((id) => id.split('/')[0])).size;
-  const last = new Map(log.filter((e) => !!e.family === family).map((e) => [e.kind, e.run]));
+  const worked = new Map();
+  for (const e of log)
+    for (const k of new Set([e.kind, ...(e.family ?? []), ...e.models.flatMap((m) => m.tags)]))
+      if ((worked.get(k) ?? '') < e.run) worked.set(k, e.run);
+  const last = new Map();
+  for (const [group, kinds] of groups) {
+    const run = kinds.map((k) => worked.get(k) ?? '').sort().at(-1);
+    if (run) last.set(group, run);
+  }
 
   let kinds = list('kind');
   if (kinds.length) {
