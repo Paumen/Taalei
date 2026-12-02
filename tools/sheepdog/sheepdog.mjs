@@ -14,7 +14,7 @@ sheepdog.mjs stats
 sheepdog.mjs open
 
 pick    draws --count random catalogue kinds with models from at least --kits
-        kits, kinds never picked first, then those picked longest ago, and starts a run: the log gets one entry per kind with the
+        kits, kinds never worked first, then those worked longest ago by any run, and starts a run: the log gets one entry per kind with the
         file hash and tags of every model as they are now, and <out>/<kind>/
         gets the kind's dossier, its files under src/ and one pbr sheet per
         --per-sheet models, each tile fitted to its model, c01.png, c02.png, ….
@@ -33,7 +33,7 @@ pick    draws --count random catalogue kinds with models from at least --kits
         most --max models; a group under --min models joins its parent's group
         while that stays within --max. Only groups of four or more kinds with
         models are drawn. A group is named after its parent kind, ~2, ~3, …
-        for further splits, and families keep their own pick history in the log.
+        for further splits, and families are drawn by the same history: any run that held a kind.
         --kind names parent kinds and takes every group of each.
 
 record  reads <run>/<kind>/result.json for every kind of the run, applies its
@@ -255,8 +255,15 @@ async function pick() {
   const groups = family ? families(byKind, min, max) : singles(byKind, min, max);
   const modelsOf = (group) => groups.get(group).flatMap((kind) => byKind.get(kind));
   const kitsOf = (group) => new Set(modelsOf(group).map((id) => id.split('/')[0])).size;
+  const worked = new Map();
+  for (const e of log)
+    for (const k of new Set([e.kind, ...(e.family ?? []), ...e.models.flatMap((m) => m.tags)]))
+      if ((worked.get(k) ?? '') < e.run) worked.set(k, e.run);
   const last = new Map();
-  for (const e of log) if (!!e.family === family && (last.get(e.kind) ?? '') < e.run) last.set(e.kind, e.run);
+  for (const [group, kinds] of groups) {
+    const run = kinds.map((k) => worked.get(k) ?? '').sort().at(-1);
+    if (run) last.set(group, run);
+  }
 
   let kinds = list('kind');
   if (kinds.length) {
@@ -271,7 +278,6 @@ async function pick() {
       }
   } else {
     const pool = [...groups.keys()].filter((group) => kitsOf(group) >= minKits);
-    if (pool.length < count) throw new Error(`only ${pool.length} kinds in the pool`);
     for (let i = pool.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [pool[i], pool[j]] = [pool[j], pool[i]];
@@ -495,13 +501,14 @@ function brief() {
     const tally = (l) => `${l.filter((c) => c.verdict === 'ok').length}/${l.filter((c) => c.verdict === 'nok').length}`;
     if (of(true).length + of(false).length) console.log(`${cat.padEnd(14)} ${tally(of(true)).padStart(12)}   ${tally(of(false)).padStart(16)}`);
   }
-  const show = (title, l) => {
+  const show = (title, l, n, why) => {
     if (!l.length) return;
     console.log(`\n${title}`);
-    for (const c of l.slice(-30)) console.log(`- ${c.kind} ${c.id} [${c.category}${c.doubt ? ', doubted' : ''}]: ${c.change}${c.why ? ` (${c.why})` : ''}`);
+    for (const c of l.slice(-n)) console.log(`- ${c.kind} ${c.id} [${c.category}]: ${c.change}${why && c.why ? ` (${c.why})` : ''}`);
   };
-  show('Judged nok, so not wanted on that model; the same category elsewhere is still made, doubted:',judged.filter((c) => c.verdict === 'nok'));
-  show('Doubted but judged ok, so less doubt is due:', judged.filter((c) => c.verdict === 'ok' && c.doubt));
+  const look = (c) => !['tag', 'kind', 'scale'].includes(c.category);
+  show('Judged nok, so not wanted on that model; the same category elsewhere is still made, doubted:', judged.filter((c) => c.verdict === 'nok'), 15, true);
+  show('Judged ok, so more like these:', judged.filter((c) => c.verdict === 'ok' && look(c)), 30, false);
 }
 
 function stats() {
