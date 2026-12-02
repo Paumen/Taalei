@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { tmpdir } from 'node:os';
 
 const HELP = `sheepdog.mjs pick [--out <dir>] [--count 6] [--kits 2] [--min 6] [--max 50] [--per-sheet 12] [--jobs 3]
-                  [--kind <id[,id]>] [--dry] [--no-render] [--family [--min 30] [--max 100]]
+                  [--kind <id[,id]>] [--again] [--dry] [--no-render] [--family [--min 30] [--max 100]]
 sheepdog.mjs record --run <dir>
 sheepdog.mjs review [--run <id>] [--out <list.json>] [--base origin/main]
 sheepdog.mjs verdicts (--file <verdicts> | --ok <id[,id]> --nok <id[,id]>)
@@ -24,8 +24,9 @@ pick    draws --count random catalogue kinds with models from at least --kits
         within --max. A small kind first bundles with its small parent, and a
         bundle of --min models or more is a group of its own. A small kind is
         never drawn on its own. --kind takes those kinds
-        instead of random ones, whatever their size. --dry prints the pool
-        and the draw only.
+        instead of random ones, whatever their size. --again draws a second
+        pass from the kinds logged once, never from those logged twice or
+        more. --dry prints the pool and the draw only.
 
         --family draws groups of related kinds instead of single kinds: a
         parent kind with every kind under it when they hold --max models or
@@ -255,7 +256,11 @@ async function pick() {
   const groups = family ? families(byKind, min, max) : singles(byKind, min, max);
   const modelsOf = (group) => groups.get(group).flatMap((kind) => byKind.get(kind));
   const kitsOf = (group) => new Set(modelsOf(group).map((id) => id.split('/')[0])).size;
-  const done = new Set(log.filter((e) => !!e.family === family).map((e) => e.kind));
+  const passes = new Map();
+  for (const e of log.filter((e) => !!e.family === family)) passes.set(e.kind, (passes.get(e.kind) || 0) + 1);
+  const again = has('again');
+  const done = new Set([...passes.keys()].filter((k) => !again || passes.get(k) > 1));
+  const openPool = (group) => (again ? passes.get(group) === 1 && groups.get(group).every((k) => !done.has(k)) : !done.has(group));
 
   let kinds = list('kind');
   if (kinds.length) {
@@ -269,14 +274,14 @@ async function pick() {
         if (!groups.has(kind)) groups.set(kind, [kind]);
       }
   } else {
-    const pool = [...groups.keys()].filter((group) => kitsOf(group) >= minKits && !done.has(group));
+    const pool = [...groups.keys()].filter((group) => kitsOf(group) >= minKits && openPool(group));
     if (pool.length < count) throw new Error(`only ${pool.length} kinds left to pick; ${done.size} are in ${LOG}`);
     for (let i = pool.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [pool[i], pool[j]] = [pool[j], pool[i]];
     }
     kinds = pool.slice(0, count);
-    console.log(`${pool.length} kinds in the pool, ${done.size} logged`);
+    console.log(`${pool.length} kinds in the pool, ${done.size} logged${again ? " twice or more" : ""}`);
   }
   for (const kind of kinds) console.log(`${kind}  ${modelsOf(kind).length} models from ${kitsOf(kind)} kits${groups.get(kind).length > 1 ? `: ${groups.get(kind).join(', ')}` : ''}`);
   if (has('dry')) return;
@@ -457,7 +462,7 @@ function verdicts() {
   let reverted = 0;
   for (const id of [...ok, ...nok]) {
     const verdict = nok.has(id) ? 'nok' : 'ok';
-    const entries = log.filter((e) => e.changes.some((c) => c.id === id && c.verdict === null));
+    const entries = log.filter((e) => e.changes.some((c) => c.id === id && c.verdict === null)).slice(-1);
     if (!entries.length) {
       console.log(`${id}: no open change, skipped`);
       continue;

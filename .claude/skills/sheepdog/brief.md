@@ -37,6 +37,13 @@ Open every sheet. Judge every model on three questions:
    in one colour, too many colours for the thing, a shape that is not what
    the real object looks like.
 
+Judge every model on its own as well, against the real object, even when it
+fits its peers: a colour the real thing does not have (a digger in dull
+grey where its kit is yellow), a part too thin to read at
+catalogue size (a well's rope or crank), a part too thick for the thing (a
+lamp's post or shade frame). Models left alone are where problems were
+missed before.
+
 Close-ups when a sheet is not enough; write them under `{{dir}}/look/`:
 
     node tools/renders/render.mjs kits/workfiles/<kit>/<name>.glb --out {{dir}}/look/<name> --modes pbr,claywire --views iso,iso-back,30/-20 --sheet-only
