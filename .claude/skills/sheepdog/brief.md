@@ -9,8 +9,13 @@ Repo root: the current working directory. Run dir: `{{dir}}`.
 
 ## Read first
 
-- `docs/asset_style_guide.md` §2 (geometry), §3 (taxonomy), §4–5 (materials
-  and colour); `lint/materials.json` for which bands a material may take.
+The catalogue style, from the style guide's §1: `I01` chunky, caricatured;
+not thin, not primitive. `I02` few details, chamfered edges, rounded-soft.
+`I05` like its deepest kind in shape, colour and style.
+
+- `docs/asset_style_guide.md` §1 to §5, whole, with the Read tool (lines 109
+  to 347; no `head` cut, the colour rules are at the end); `lint/materials.json`
+  for which bands a material may take.
 - `.claude/skills/catalog-assets/SKILL.md` §3 (bands) and §4 (tags).
 - `{{dir}}/dossier.json`: per model its size, triangles, bands, colours,
   kind, tags, variant group and ratios to the group median.
@@ -22,6 +27,15 @@ from the dossier, not from the tiles:
 
 {{sheets}}
 
+The catalogue has one style, set by the style guide; the source packs each
+had their own. A kit's look (its chunkiness, palette, level of detail, a plain
+or fussy habit) is never a reason to keep a model as it is: that is what this
+run brings in line. What stays is the type within the kind: an antique wardrobe
+keeps its carving and curved legs beside plain ones, but in the catalogue's
+chunkiness and colours. A model's name comes from its source pack and can be
+wrong: judge what the model is and looks like, not its name (`tankard-blue` in
+copper is fine; a colour or material in a name is no rule).
+
 Open every sheet. Judge every model on three questions:
 
 1. **Misformed, glitchy, buggy.** Light and dark triangles side by side on
@@ -29,8 +43,8 @@ Open every sheet. Judge every model on three questions:
    sunk, flipped faces, a model on its side or facing backwards.
 2. **Not like its peers.** A part coloured off from how the peers colour it
    (hoops, rims, handles, roofs), parts too thin or too thick for the family,
-   proportions off, far smaller or bigger than its kit's intent explains,
-   much more or less detail. A finer type in the family (an antique
+   proportions off, far smaller or bigger than its peers, much more or less
+   detail. A finer type in the family (an antique
    wardrobe with gold pulls among plain ones) may stay thinner than its
    peers, above a minimum.
 3. **Less recognisable as the object.** Parts that should read apart merged
@@ -98,8 +112,14 @@ files, commit, or leave a model you broke.
 The review page exists so you can take risks. A problem you see is fixed, not
 left: when unsure whether the PO wants it, make the change and mark it
 doubted. A revert verdict costs one revert; a problem left in a note costs a
-whole new run. Notes are only for what no tool can fix or what is the PO's
-alone (`hero`, `special`, rules in `lint/*.json`).
+whole new run. If you would write that something looks off, odd, coarse, thin,
+dark or wrong, or "may be meant", fix it and doubt it instead. No tool for it
+is no reason to skip: write a script under `{{dir}}/tools/` (helpers in
+`catalog/tools/glb.mjs` and `tools/import/mesh-edit.mjs`, or the glb-toolkit
+skill). Notes are only for what you tried and could not get to work (say what
+you tried), or what is the PO's alone (`hero`, `special`); a note that leaves
+something because of a rule names the rule id from the style guide or
+`lint/*.json`.
 
 You judge your own doubt. Mark `doubt: true` when you genuinely expect the PO
 might disagree with the change, and say why in `why`. A change you checked
