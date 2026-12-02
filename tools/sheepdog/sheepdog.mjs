@@ -14,7 +14,7 @@ sheepdog.mjs stats
 sheepdog.mjs open
 
 pick    draws --count random catalogue kinds with models from at least --kits
-        kits, skipping every kind in the log, and starts a run: the log gets one entry per kind with the
+        kits, kinds never picked first, then the ones picked longest ago, and starts a run: the log gets one entry per kind with the
         file hash and tags of every model as they are now, and <out>/<kind>/
         gets the kind's dossier, its files under src/ and one pbr sheet per
         --per-sheet models, each tile fitted to its model, c01.png, c02.png, ….
@@ -33,7 +33,7 @@ pick    draws --count random catalogue kinds with models from at least --kits
         most --max models; a group under --min models joins its parent's group
         while that stays within --max. Only groups of four or more kinds with
         models are drawn. A group is named after its parent kind, ~2, ~3, …
-        for further splits, and families keep their own done list in the log.
+        for further splits, and families keep their own pick history in the log.
         --kind names parent kinds and takes every group of each.
 
 record  reads <run>/<kind>/result.json for every kind of the run, applies its
@@ -255,7 +255,7 @@ async function pick() {
   const groups = family ? families(byKind, min, max) : singles(byKind, min, max);
   const modelsOf = (group) => groups.get(group).flatMap((kind) => byKind.get(kind));
   const kitsOf = (group) => new Set(modelsOf(group).map((id) => id.split('/')[0])).size;
-  const done = new Set(log.filter((e) => !!e.family === family).map((e) => e.kind));
+  const last = new Map(log.filter((e) => !!e.family === family).map((e) => [e.kind, e.run]));
 
   let kinds = list('kind');
   if (kinds.length) {
@@ -269,14 +269,14 @@ async function pick() {
         if (!groups.has(kind)) groups.set(kind, [kind]);
       }
   } else {
-    const pool = [...groups.keys()].filter((group) => kitsOf(group) >= minKits && !done.has(group));
-    if (pool.length < count) throw new Error(`only ${pool.length} kinds left to pick; ${done.size} are in ${LOG}`);
+    const pool = [...groups.keys()].filter((group) => kitsOf(group) >= minKits);
     for (let i = pool.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [pool[i], pool[j]] = [pool[j], pool[i]];
     }
+    pool.sort((a, b) => (last.get(a) ?? '').localeCompare(last.get(b) ?? ''));
     kinds = pool.slice(0, count);
-    console.log(`${pool.length} kinds in the pool, ${done.size} logged`);
+    console.log(`${pool.length} kinds in the pool, ${pool.filter((g) => !last.has(g)).length} never picked`);
   }
   for (const kind of kinds) console.log(`${kind}  ${modelsOf(kind).length} models from ${kitsOf(kind)} kits${groups.get(kind).length > 1 ? `: ${groups.get(kind).join(', ')}` : ''}`);
   if (has('dry')) return;
