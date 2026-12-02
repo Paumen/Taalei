@@ -462,7 +462,7 @@ function verdicts() {
   let reverted = 0;
   for (const id of [...ok, ...nok]) {
     const verdict = nok.has(id) ? 'nok' : 'ok';
-    const entries = log.filter((e) => e.changes.some((c) => c.id === id && c.verdict === null));
+    const entries = log.filter((e) => e.changes.some((c) => c.id === id && c.verdict === null)).slice(-1);
     if (!entries.length) {
       console.log(`${id}: no open change, skipped`);
       continue;
