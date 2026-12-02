@@ -38,8 +38,8 @@ Open every sheet. Judge every model on three questions:
    the real object looks like.
 
 Judge every model on its own as well, against the real object, even when it
-fits its peers: a colour the real thing does not have (a brown beetroot, a
-digger in dull grey where its kit is yellow), a part too thin to read at
+fits its peers: a colour the real thing does not have (a digger in dull
+grey where its kit is yellow), a part too thin to read at
 catalogue size (a well's rope or crank), a part too thick for the thing (a
 lamp's post or shade frame). Models left alone are where problems were
 missed before.
