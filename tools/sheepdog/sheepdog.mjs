@@ -56,6 +56,7 @@ record  reads <run>/<kind>/result.json for every kind of the run, applies its
 review  writes a list for tools/review/review.mjs build: one item per model
         changed in --run (default the latest) or doubted and not judged in an
         earlier run, with the why of its doubted changes, grouped by kind.
+        A model whose only changes are tag edits not doubted is left out.
         --base is the commit before the run.
 
 verdicts takes the review page's verdicts (the file review.mjs apply reads):
@@ -421,8 +422,9 @@ function review() {
   for (const entry of log) {
     for (const c of entry.changes) {
       if (c.verdict !== null || (entry.run !== run && !c.doubt)) continue;
-      const item = items.get(c.id) ?? { model: c.id, group: entry.kind, change: [], why: [] };
+      const item = items.get(c.id) ?? { model: c.id, group: entry.kind, change: [], why: [], show: false };
       item.change.push(c.change);
+      item.show ||= c.doubt || c.category !== 'tag';
       if (c.doubt) {
         item.why.push(`${c.why}${c.lint?.length ? ` [lint: ${c.lint.map((f) => f.split(':')[0]).join(', ')}]` : ''}`);
       }
@@ -433,8 +435,9 @@ function review() {
     title: `Sheepdog ${run}`,
     base: flag('base', 'origin/main'),
     items: [...items.values()]
+      .filter((i) => i.show)
       .sort((a, b) => a.group.localeCompare(b.group) || a.model.localeCompare(b.model))
-      .map((i) => ({ ...i, change: i.change.join('; '), why: i.why.join('; ') || undefined })),
+      .map(({ show, ...i }) => ({ ...i, change: i.change.join('; '), why: i.why.join('; ') || undefined })),
   };
   const out = resolve(flag('out', join(tmpdir(), 'sheepdog-review.json')));
   writeJson(out, list);

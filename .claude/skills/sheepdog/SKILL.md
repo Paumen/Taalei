@@ -66,7 +66,8 @@ say how bands and tags work. The agents get both as reading.
        node tools/sheepdog/sheepdog.mjs review --out <scratchpad>/review-list.json
        node tools/review/review.mjs brief
 
-   Doubted changes carry their `why`. Build, publish the page as
+   Doubted changes carry their `why`; tag-only changes not doubted stay
+   off the page. Build, publish the page as
    an artifact and link it in the PR.
 
 8. Report to the PO: the kinds, changes made and doubted per kind, the
