@@ -3362,7 +3362,7 @@
     "The Base Mesh Kitbash": 46
    },
    "scales": {
-    "0.87": 851,
+    "0.87": 853,
     "0.5336": 1,
     "0.5936": 1,
     "0.5359": 1,
@@ -3380,19 +3380,18 @@
     "1.392": 2,
     "0.9321": 1,
     "1.74": 8,
-    "1.117": 1,
+    "0.3604": 1,
     "1.566": 1,
     "0.6151": 3,
-    "1.218": 5,
     "0.9048": 1,
     "1.375": 2,
     "1.397": 1,
     "2.175": 1,
+    "1.218": 4,
     "0.8068": 1,
     "1.479": 1,
     "1.637": 1,
-    "2.697": 1,
-    "1.903": 1,
+    "0.614": 1,
     "0.3332": 1,
     "0.6699": 1,
     "1.087": 1,
@@ -25997,7 +25996,7 @@
    "name": "Iron mid",
    "type": "material",
    "description": "Wrought iron forge work: hoops, straps, fittings, chain, nails, lantern frames.",
-   "count": 601,
+   "count": 599,
    "parent": "metal"
   },
   {
@@ -26005,7 +26004,7 @@
    "name": "Iron dark",
    "type": "material",
    "description": "Cast iron: cannon and shot, gratings, gates, fences, cooking pots.",
-   "count": 917,
+   "count": 918,
    "parent": "metal"
   },
   {
@@ -26021,7 +26020,7 @@
    "name": "Gold",
    "type": "material",
    "description": "Gold: bars, nuggets, coins, rings, gold keys and trim.",
-   "count": 316,
+   "count": 317,
    "parent": "metal"
   },
   {
@@ -26244,7 +26243,7 @@
    "name": "Paper sheet",
    "type": "material",
    "description": "Paper and parchment: books, scrolls, maps, labels.",
-   "count": 316,
+   "count": 313,
    "parent": "paper"
   },
   {
@@ -26441,7 +26440,7 @@
    "name": "Liquid",
    "type": "material",
    "description": "What a vessel visibly holds, such as the potion in a flask, and snow. Not the vessel itself.",
-   "count": 100
+   "count": 99
   },
   {
    "id": "special-emissive",
@@ -41399,29 +41398,29 @@
    "kit": "3dm-medieval",
    "collection": "3dm",
    "name": "skeleton-key",
-   "hash": "2f2561c945",
+   "hash": "35bead4a59",
    "kind": "obj-equipment-pocketitem-key",
    "size": "s",
    "wdh": [
-    0.058,
+    0.057,
     0.177,
-    0.015
+    0.012
    ],
    "tris": 903,
    "tpu": 2633,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 52456,
+   "bytes": 52436,
    "vtx": 1421,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minTube": 0.0127,
-   "minWall": 0.0088,
-   "thick": 0.152,
-   "avgTri": 0.00002,
-   "anglePct": 16,
+   "minEdge": 0,
+   "minTube": 0.0094,
+   "minWall": 0.0067,
+   "thick": 0.1354,
+   "avgTri": 0.00001,
+   "anglePct": 27,
    "pieces": 9,
    "vpt": 1.57,
    "cells": [
@@ -41435,7 +41434,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.37
+   "thickRel": 1.22
   },
   {
    "kit": "3dm-medieval",
@@ -58254,13 +58253,13 @@
   {
    "kit": "dungeon-2",
    "name": "torch",
-   "hash": "74213f1dac",
+   "hash": "1e3f216986",
    "kind": "obj-furnishing-light-torch",
    "size": "s",
    "wdh": [
-    0.104,
-    0.153,
-    0.353
+    0.097,
+    0.149,
+    0.35
    ],
    "tris": 538,
    "tpu": 1569,
@@ -58271,31 +58270,37 @@
    "vtx": 743,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
-   "minTube": 0.0274,
-   "minWall": 0.0128,
-   "thick": 0.1239,
-   "avgTri": 0.0002,
-   "anglePct": 21,
-   "pieces": 4,
+   "minEdge": 0.003,
+   "minWall": 0.0075,
+   "thick": 0.115,
+   "avgTri": 0.00016,
+   "anglePct": 26,
+   "pieces": 3,
    "vpt": 1.38,
    "cells": [
     "15,3",
     "2,0",
-    "13,3"
+    "6,1"
    ],
    "colors": [
-    "#59534e",
+    "#3a3e4b",
     "#713e14",
     "#7a8491"
    ],
    "tags": [
-    "metal-iron-mid",
+    "metal-iron-dark",
     "metal-steel",
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.91,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0075 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "dungeon-2",
@@ -134993,7 +134998,7 @@
   {
    "kit": "kay-dun-1",
    "name": "torch-wall",
-   "hash": "4a844a92cb",
+   "hash": "0f4967b67b",
    "kind": "obj-furnishing-light-torch",
    "size": "s",
    "wdh": [
@@ -135011,10 +135016,10 @@
    "grounded": true,
    "minEdge": 0.005,
    "minTube": 0.0378,
-   "minWall": 0.0122,
-   "thick": 0.0965,
-   "avgTri": 0.00048,
-   "anglePct": 27,
+   "minWall": 0.0092,
+   "thick": 0.0962,
+   "avgTri": 0.00047,
+   "anglePct": 28,
    "pieces": 9,
    "vpt": 1.07,
    "cells": [
@@ -135036,7 +135041,14 @@
     "wood-mid"
    ],
    "variant": "kay-dun-2/torch-mounted",
-   "thickRel": 0.75,
+   "thickRel": 0.76,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0092 wants min 0.012"
+    }
+   ],
    "mark": [
     "centered"
    ]
@@ -135044,7 +135056,7 @@
   {
    "kit": "kay-dun-1",
    "name": "torch",
-   "hash": "c4d51ad927",
+   "hash": "544ef6b80b",
    "kind": "obj-furnishing-light-torch",
    "size": "s",
    "wdh": [
@@ -135062,10 +135074,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
-   "minWall": 0.0136,
-   "thick": 0.118,
-   "avgTri": 0.00031,
-   "anglePct": 19,
+   "minWall": 0.0092,
+   "thick": 0.1176,
+   "avgTri": 0.0003,
+   "anglePct": 20,
    "pieces": 6,
    "vpt": 1.06,
    "cells": [
@@ -135082,7 +135094,14 @@
     "metal-iron-mid",
     "wood-dark"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.93,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0092 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "kay-dun-1",
@@ -140431,7 +140450,7 @@
     "wood-mid"
    ],
    "variant": "kay-dun-2/torch",
-   "thickRel": 1.04
+   "thickRel": 1.07
   },
   {
    "kit": "kay-dun-2",
@@ -140480,7 +140499,7 @@
     "wood-mid"
    ],
    "variant": "kay-dun-2/torch-mounted",
-   "thickRel": 0.74
+   "thickRel": 0.76
   },
   {
    "kit": "kay-dun-2",
@@ -140525,7 +140544,7 @@
     "wood-mid"
    ],
    "variant": "kay-dun-2/torch",
-   "thickRel": 0.81
+   "thickRel": 0.83
   },
   {
    "kit": "kay-dun-2",
@@ -165272,30 +165291,30 @@
   {
    "kit": "kay-mixed",
    "name": "comic-box-open",
-   "hash": "21625fced4",
+   "hash": "d00862521a",
    "kind": "obj-container-crate-cardboard",
    "size": "s",
    "wdh": [
-    0.191,
-    0.24,
-    0.204
+    0.216,
+    0.259,
+    0.224
    ],
-   "tris": 164,
-   "tpu": 478,
+   "tris": 224,
+   "tpu": 653,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 8308,
-   "vtx": 184,
+   "bytes": 11192,
+   "vtx": 264,
    "grounded": true,
    "centered": true,
    "minEdge": 0.007,
-   "minWall": 0.017,
-   "thick": 0.0754,
-   "avgTri": 0.00237,
+   "minWall": 0.0084,
+   "thick": 0.1415,
+   "avgTri": 0.00268,
    "anglePct": 100,
-   "pieces": 1,
-   "vpt": 1.12,
+   "pieces": 2,
+   "vpt": 1.18,
    "cells": [
     "0,0"
    ],
@@ -165308,7 +165327,7 @@
     "scale-small"
    ],
    "variant": "kay-mixed/comic-box-closed",
-   "thickRel": 0.35
+   "thickRel": 0.66
   },
   {
    "kit": "kay-mixed",
@@ -181436,7 +181455,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.29
+   "thickRel": 1.3
   },
   {
    "kit": "kay-tools",
@@ -183040,7 +183059,7 @@
    "specialBand": "6,1",
    "variant": "kay-tools/torch",
    "recolourOf": "kay-tools/torch",
-   "thickRel": 2.52
+   "thickRel": 2.58
   },
   {
    "kit": "kay-tools",
@@ -183088,7 +183107,7 @@
     "wood-dark"
    ],
    "variant": "kay-tools/torch",
-   "thickRel": 2.52
+   "thickRel": 2.58
   },
   {
    "kit": "kay-tools",
@@ -195030,7 +195049,7 @@
   {
    "kit": "ken-factory",
    "name": "box-large",
-   "hash": "8953d5101e",
+   "hash": "34f85afce4",
    "kind": "obj-container-crate-cardboard",
    "size": "m",
    "wdh": [
@@ -195056,24 +195075,23 @@
    "pieces": 2,
    "vpt": 1.69,
    "cells": [
-    "5,2",
-    "0,0"
+    "0,0",
+    "1,0"
    ],
    "colors": [
-    "#ca9f6e",
-    "#dbd0b5"
+    "#9e6d44",
+    "#ca9f6e"
    ],
    "tags": [
     "ken",
-    "paper-cardboard",
-    "paper-sheet"
+    "paper-cardboard"
    ],
    "thickRel": 0.93
   },
   {
    "kit": "ken-factory",
    "name": "box-long",
-   "hash": "3bf06e6bbf",
+   "hash": "33ed75323f",
    "kind": "obj-container-crate-cardboard",
    "size": "m",
    "wdh": [
@@ -195099,17 +195117,16 @@
    "pieces": 2,
    "vpt": 1.63,
    "cells": [
-    "5,2",
-    "0,0"
+    "0,0",
+    "1,0"
    ],
    "colors": [
-    "#ca9f6e",
-    "#dbd0b5"
+    "#9e6d44",
+    "#ca9f6e"
    ],
    "tags": [
     "ken",
-    "paper-cardboard",
-    "paper-sheet"
+    "paper-cardboard"
    ],
    "variant": "ken-factory/box-long",
    "thickRel": 1.45
@@ -195117,7 +195134,7 @@
   {
    "kit": "ken-factory",
    "name": "box-small",
-   "hash": "245e2a080d",
+   "hash": "923fc220e4",
    "kind": "obj-container-crate-cardboard",
    "size": "s",
    "wdh": [
@@ -195142,17 +195159,16 @@
    "pieces": 2,
    "vpt": 1.69,
    "cells": [
-    "0,0",
-    "5,2"
+    "1,0",
+    "0,0"
    ],
    "colors": [
-    "#ca9f6e",
-    "#dbd0b5"
+    "#9e6d44",
+    "#ca9f6e"
    ],
    "tags": [
     "ken",
-    "paper-cardboard",
-    "paper-sheet"
+    "paper-cardboard"
    ],
    "variant": "ken-factory/box-long",
    "thickRel": 1.16
@@ -254044,7 +254060,7 @@
    "kit": "ken-town",
    "collection": "ken-village",
    "name": "fountain-round-detail",
-   "hash": "817a1d1344",
+   "hash": "b4fe82a79e",
    "kind": "str-fixture-utility-fountain",
    "size": "l",
    "wdh": [
@@ -254055,7 +254071,7 @@
    "tris": 1876,
    "tpu": 831,
    "mat": 1,
-   "bands": 2,
+   "bands": 3,
    "calls": 1,
    "bytes": 99004,
    "vtx": 2696,
@@ -254069,11 +254085,13 @@
    "pieces": 3,
    "vpt": 1.44,
    "cells": [
+    "12,3",
     "14,3",
     "4,2"
    ],
    "colors": [
     "#1564a4",
+    "#57493d",
     "#88735f"
    ],
    "tags": [
@@ -276510,7 +276528,7 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 2.54
+   "thickRel": 2.61
   },
   {
    "kit": "lpa-tools",
@@ -290829,7 +290847,7 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 1.47
+   "thickRel": 1.48
   },
   {
    "kit": "m3-base",
@@ -292645,7 +292663,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.6
   },
   {
    "kit": "m3-base",
@@ -298576,7 +298594,7 @@
   {
    "kit": "m3-base",
    "name": "glass-jar-01",
-   "hash": "59d51c1fdd",
+   "hash": "54b86d1aa6",
    "kind": "obj-container-pot-jar",
    "size": "s",
    "wdh": [
@@ -298601,12 +298619,12 @@
    "pieces": 1,
    "vpt": 0.7,
    "cells": [
-    "3,2",
+    "4,2",
     "15,3"
    ],
    "colors": [
-    "#7a8491",
-    "#b5d5e3"
+    "#1564a4",
+    "#7a8491"
    ],
    "tags": [
     "glass",
@@ -299127,27 +299145,27 @@
   {
    "kit": "m3-base",
    "name": "gold-ring",
-   "hash": "f3033534b5",
+   "hash": "57da96ed38",
    "kind": "obj-equipment-apparel-jewellery-ring",
    "size": "s",
    "wdh": [
-    0.176,
-    0.023,
-    0.177
+    0.057,
+    0.007,
+    0.057
    ],
    "tris": 1138,
    "tpu": 3318,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 27208,
+   "bytes": 27216,
    "vtx": 590,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0186,
+   "minWall": 0.006,
    "thick": 0.0557,
-   "avgTri": 0.00003,
+   "avgTri": 0,
    "anglePct": 2,
    "pieces": 1,
    "vpt": 0.52,
@@ -301835,7 +301853,7 @@
     "m3",
     "metal-iron-mid"
    ],
-   "thickRel": 1.24
+   "thickRel": 1.27
   },
   {
    "kit": "m3-base",
@@ -302139,13 +302157,13 @@
   {
    "kit": "m3-base",
    "name": "key-02",
-   "hash": "593094533c",
+   "hash": "e5106b07dd",
    "kind": "obj-equipment-pocketitem-key",
    "size": "s",
    "wdh": [
-    0.062,
-    0.13,
-    0.015
+    0.044,
+    0.093,
+    0.007
    ],
    "tris": 598,
    "tpu": 1743,
@@ -302157,10 +302175,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0122,
-   "thick": 0.1367,
-   "avgTri": 0.00003,
-   "anglePct": 47,
+   "minWall": 0.0062,
+   "thick": 0.1148,
+   "avgTri": 0.00001,
+   "anglePct": 52,
    "pieces": 1,
    "vpt": 0.97,
    "cells": [
@@ -302175,7 +302193,7 @@
     "pickup"
    ],
    "variant": "m3-base/key",
-   "thickRel": 1.23
+   "thickRel": 1.03
   },
   {
    "kit": "m3-base",
@@ -305737,7 +305755,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.23
   },
   {
    "kit": "m3-base",
@@ -306125,7 +306143,7 @@
     "paper-sheet",
     "pickup"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.8
   },
   {
    "kit": "m3-base",
@@ -313173,27 +313191,27 @@
   {
    "kit": "m3-base",
    "name": "ring",
-   "hash": "65655705ca",
+   "hash": "800951cbd5",
    "kind": "obj-equipment-apparel-jewellery-ring",
    "size": "s",
    "wdh": [
-    0.17,
-    0.049,
-    0.17
+    0.055,
+    0.016,
+    0.055
    ],
    "tris": 768,
    "tpu": 2239,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 24540,
+   "bytes": 24544,
    "vtx": 576,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minWall": 0.0204,
+   "minEdge": 0.001,
+   "minWall": 0.0066,
    "thick": 0.0728,
-   "avgTri": 0.00007,
+   "avgTri": 0.00001,
    "anglePct": 9,
    "pieces": 1,
    "vpt": 0.75,
@@ -316414,27 +316432,27 @@
   {
    "kit": "m3-base",
    "name": "signet-ring-01",
-   "hash": "cebde6c9d5",
+   "hash": "c7751e004d",
    "kind": "obj-equipment-apparel-jewellery-ring",
    "size": "s",
    "wdh": [
-    0.189,
-    0.108,
-    0.204
+    0.061,
+    0.035,
+    0.066
    ],
    "tris": 540,
    "tpu": 1574,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 18772,
+   "bytes": 18780,
    "vtx": 438,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
-   "minWall": 0.0201,
-   "thick": 0.0779,
-   "avgTri": 0.00016,
+   "minEdge": 0.002,
+   "minWall": 0.0065,
+   "thick": 0.0791,
+   "avgTri": 0.00002,
    "anglePct": 25,
    "pieces": 1,
    "vpt": 0.81,
@@ -316449,7 +316467,7 @@
     "metal-gold",
     "pickup"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.18
   },
   {
    "kit": "m3-base",
@@ -319457,7 +319475,7 @@
   {
    "kit": "m3-base",
    "name": "stone-wall-fountain",
-   "hash": "35cc505521",
+   "hash": "38ba03ba42",
    "kind": "str-fixture-utility-fountain",
    "size": "m",
    "wdh": [
@@ -319465,39 +319483,36 @@
     0.486,
     1.315
    ],
-   "tris": 3038,
-   "tpu": 4715,
+   "tris": 3022,
+   "tpu": 4690,
    "mat": 1,
-   "bands": 2,
+   "bands": 1,
    "calls": 1,
-   "bytes": 108204,
-   "vtx": 2763,
+   "bytes": 107564,
+   "vtx": 2746,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.086,
    "minWall": 0.012,
-   "thick": 0.0621,
-   "avgTri": 0.00148,
-   "anglePct": 41,
-   "pieces": 5,
+   "thick": 0.0601,
+   "avgTri": 0.00147,
+   "anglePct": 40,
+   "pieces": 4,
    "vpt": 0.91,
    "cells": [
-    "14,3",
-    "4,2"
+    "14,3"
    ],
    "colors": [
-    "#1564a4",
     "#88735f"
    ],
    "tags": [
     "antique",
     "m3",
     "mounted",
-    "special-liquid",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.86,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
@@ -320694,7 +320709,7 @@
     "paper-sheet",
     "pickup"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "m3-base",
@@ -325406,7 +325421,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.09
   },
   {
    "kit": "makeup",
@@ -338599,7 +338614,7 @@
   {
    "kit": "props",
    "name": "plate-c",
-   "hash": "ce5b44835f",
+   "hash": "ef1da568fe",
    "kind": "obj-kitchenware-tableware-bowl",
    "size": "s",
    "wdh": [
@@ -338616,11 +338631,11 @@
    "vtx": 126,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.02,
-   "minWall": 0.0133,
-   "thick": 0.0494,
-   "avgTri": 0.00113,
-   "anglePct": 26,
+   "minEdge": 0.014,
+   "minWall": 0.008,
+   "thick": 0.0424,
+   "avgTri": 0.00115,
+   "anglePct": 24,
    "pieces": 1,
    "vpt": 0.76,
    "cells": [
@@ -338633,7 +338648,7 @@
     "ceramic-light"
    ],
    "variant": "props/plate-b",
-   "thickRel": 0.7
+   "thickRel": 0.6
   },
   {
    "kit": "props",
@@ -374667,7 +374682,7 @@
     "mounted",
     "qua"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.62
   },
   {
    "kit": "quat-props",
@@ -389198,7 +389213,7 @@
   {
    "kit": "quat-survival",
    "name": "backpack",
-   "hash": "14810ea24d",
+   "hash": "9bbab3f46a",
    "kind": "obj-equipment-apparel-bag",
    "size": "s",
    "wdh": [
@@ -389225,16 +389240,16 @@
    "cells": [
     "3,0",
     "1,1",
-    "13,3"
+    "6,0"
    ],
    "colors": [
     "#21552a",
     "#52301e",
-    "#59534e"
+    "#f1a63b"
    ],
    "tags": [
     "leather",
-    "metal-iron-mid",
+    "metal-gold",
     "qua",
     "textile-cloth-dark"
    ],
@@ -389625,7 +389640,7 @@
     "hop-settle"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "quat-survival",
@@ -389674,7 +389689,7 @@
     "qua"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "quat-survival",
@@ -390596,7 +390611,7 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 2.14
+   "thickRel": 2.19
   },
   {
    "kit": "quat-survival",
@@ -404488,7 +404503,7 @@
     "wood-mid"
    ],
    "variant": "rgp-asia/token",
-   "thickRel": 1.35
+   "thickRel": 1.36
   },
   {
    "kit": "rgp-asia",
@@ -404530,7 +404545,7 @@
     "wood-mid"
    ],
    "variant": "rgp-asia/token",
-   "thickRel": 1.35
+   "thickRel": 1.36
   },
   {
    "kit": "rgp-asia",
@@ -406451,7 +406466,7 @@
    "kit": "rgp-medieval",
    "collection": "rgp",
    "name": "anvil",
-   "hash": "35cf5bbdd2",
+   "hash": "c610e94bd5",
    "kind": "obj-equipment-tool-station-anvil",
    "size": "m",
    "wdh": [
@@ -414760,7 +414775,7 @@
   {
    "kit": "rgp-props",
    "name": "anvil-b",
-   "hash": "bce3108c0f",
+   "hash": "82fb853b07",
    "kind": "obj-equipment-tool-station-anvil",
    "size": "s",
    "wdh": [
