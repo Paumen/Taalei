@@ -3238,8 +3238,7 @@
     "Low Poly Household Items": 92
    },
    "scales": {
-    "0.0012": 88,
-    "0.001134": 1,
+    "0.0012": 89,
     "0.00168": 1,
     "0.001488": 1,
     "0.001236": 1
@@ -26232,7 +26231,7 @@
    "name": "Paper sheet",
    "type": "material",
    "description": "Paper and parchment: books, scrolls, maps, labels.",
-   "count": 308,
+   "count": 307,
    "parent": "paper"
   },
   {
@@ -26264,7 +26263,7 @@
    "name": "Leaf light",
    "type": "material",
    "description": "Light-green leaves, needles, fronds, grass blades, stems, cactus bodies, lily pads.",
-   "count": 459,
+   "count": 458,
    "parent": "leaf"
   },
   {
@@ -26450,7 +26449,7 @@
    "name": "Organic",
    "type": "material",
    "description": "Plant matter that is neither leaf nor wood: blooms, mushroom caps and stems, dried stalks, husks, grain.",
-   "count": 242
+   "count": 243
   },
   {
    "id": "obj",
@@ -40253,28 +40252,28 @@
    "kit": "3dm-industrial",
    "collection": "3dm",
    "name": "jerrycan",
-   "hash": "b8a6160dc6",
+   "hash": "3d0d50ded2",
    "kind": "obj-container-can-gas",
    "size": "s",
    "wdh": [
     0.225,
     0.111,
-    0.315
+    0.311
    ],
-   "tris": 2552,
-   "tpu": 7440,
+   "tris": 2531,
+   "tpu": 7379,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 129028,
-   "vtx": 3505,
+   "bytes": 127368,
+   "vtx": 3457,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0023,
-   "thick": 0.2088,
+   "minWall": 0.0061,
+   "thick": 0.2077,
    "avgTri": 0.00013,
-   "anglePct": 43,
+   "anglePct": 44,
    "pieces": 12,
    "vpt": 1.37,
    "cells": [
@@ -40293,9 +40292,9 @@
    "thickRel": 1.08,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0023 wants min 0.006"
+     "text": "G27 minWall 0.0061 wants min 0.026"
     }
    ]
   },
@@ -52038,13 +52037,13 @@
   {
    "kit": "cooking-assets",
    "name": "charcuterie-board",
-   "hash": "08047f6804",
+   "hash": "72006b2202",
    "kind": "obj-kitchenware-cookware-board",
    "size": "s",
    "wdh": [
     0.325,
     0.173,
-    0.03
+    0.023
    ],
    "tris": 253,
    "tpu": 738,
@@ -52056,10 +52055,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0286,
-   "thick": 0.1157,
-   "avgTri": 0.00043,
-   "anglePct": 80,
+   "minWall": 0.022,
+   "thick": 0.1055,
+   "avgTri": 0.00041,
+   "anglePct": 82,
    "pieces": 1,
    "vpt": 0.75,
    "cells": [
@@ -52073,7 +52072,14 @@
     "wood-mid"
    ],
    "variant": "cooking-assets/charcuterie-board",
-   "thickRel": 0.98
+   "thickRel": 1.09,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.022 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "cooking-assets",
@@ -52419,13 +52425,13 @@
   {
    "kit": "cooking-assets",
    "name": "cutting-board-a",
-   "hash": "bfa5563fd2",
+   "hash": "198a7ee4ef",
    "kind": "obj-kitchenware-cookware-board",
    "size": "s",
    "wdh": [
     0.219,
     0.136,
-    0.028
+    0.015
    ],
    "tris": 144,
    "tpu": 420,
@@ -52436,11 +52442,11 @@
    "vtx": 160,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0281,
-   "thick": 0.1231,
-   "avgTri": 0.0006,
-   "anglePct": 96,
+   "minEdge": 0.002,
+   "minWall": 0.0152,
+   "thick": 0.0919,
+   "avgTri": 0.00053,
+   "anglePct": 95,
    "pieces": 1,
    "vpt": 1.11,
    "cells": [
@@ -52454,18 +52460,25 @@
     "wood-mid"
    ],
    "variant": "cooking-assets/cutting-board-a",
-   "thickRel": 1.04
+   "thickRel": 0.95,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0152 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "cooking-assets",
    "name": "cutting-board-b",
-   "hash": "6629d81123",
+   "hash": "9d73ed450d",
    "kind": "obj-kitchenware-cookware-board",
    "size": "s",
    "wdh": [
     0.219,
     0.136,
-    0.028
+    0.015
    ],
    "tris": 92,
    "tpu": 268,
@@ -52476,11 +52489,11 @@
    "vtx": 48,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0281,
-   "thick": 0.1231,
-   "avgTri": 0.00083,
-   "anglePct": 96,
+   "minEdge": 0.002,
+   "minWall": 0.0152,
+   "thick": 0.0919,
+   "avgTri": 0.00074,
+   "anglePct": 95,
    "pieces": 1,
    "vpt": 0.52,
    "cells": [
@@ -52494,18 +52507,25 @@
     "wood-mid"
    ],
    "variant": "cooking-assets/cutting-board-a",
-   "thickRel": 1.04
+   "thickRel": 0.95,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0152 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "cooking-assets",
    "name": "cutting-board-plastic",
-   "hash": "2b099aae1f",
+   "hash": "0b2fed9110",
    "kind": "obj-kitchenware-cookware-board",
    "size": "s",
    "wdh": [
     0.21,
     0.127,
-    0.026
+    0.014
    ],
    "tris": 132,
    "tpu": 385,
@@ -52516,11 +52536,11 @@
    "vtx": 204,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minWall": 0.0257,
-   "thick": 0.1264,
-   "avgTri": 0.00055,
-   "anglePct": 96,
+   "minEdge": 0.001,
+   "minWall": 0.0139,
+   "thick": 0.0804,
+   "avgTri": 0.00049,
+   "anglePct": 98,
    "pieces": 1,
    "vpt": 1.55,
    "cells": [
@@ -52535,12 +52555,12 @@
     "plastic"
    ],
    "variant": "cooking-assets/cutting-board-a",
-   "thickRel": 1.07,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0257 wants min 0.026"
+     "text": "G27 minWall 0.0139 wants min 0.026"
     }
    ]
   },
@@ -55241,7 +55261,7 @@
     "mab",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.74,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -59785,7 +59805,7 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 0.98,
+   "thickRel": 1.2,
    "lint": [
     {
      "level": "warning",
@@ -61144,7 +61164,7 @@
    "kit": "emace-village",
    "collection": "emace",
    "name": "goblet-wooden",
-   "hash": "7a2a2684bc",
+   "hash": "dc3268ec9d",
    "kind": "obj-kitchenware-tableware-drinkware-goblet",
    "size": "s",
    "wdh": [
@@ -61161,11 +61181,11 @@
    "vtx": 545,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minWall": 0.0128,
-   "thick": 0.1454,
-   "avgTri": 0.00013,
-   "anglePct": 12,
+   "minEdge": 0.005,
+   "minWall": 0.0096,
+   "thick": 0.1078,
+   "avgTri": 0.00016,
+   "anglePct": 11,
    "pieces": 1,
    "vpt": 1.43,
    "cells": [
@@ -61177,7 +61197,14 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 1.42
+   "thickRel": 1.05,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0096 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "emace-village",
@@ -77052,7 +77079,7 @@
     "textile-cloth-dark",
     "wood-light"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "fs-house",
@@ -97499,11 +97526,11 @@
   {
    "kit": "household",
    "name": "doll",
-   "hash": "545b8389a2",
+   "hash": "dde9daa70d",
    "kind": "obj-leisure-toy",
    "size": "s",
    "wdh": [
-    0.172,
+    0.167,
     0.086,
     0.32
    ],
@@ -97517,11 +97544,11 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minTube": 0.0297,
-   "minWall": 0.0251,
-   "thick": 0.1538,
-   "avgTri": 0.0001,
-   "anglePct": 11,
+   "minTube": 0.0212,
+   "minWall": 0.0185,
+   "thick": 0.1563,
+   "avgTri": 0.00009,
+   "anglePct": 12,
    "pieces": 7,
    "vpt": 2.04,
    "cells": [
@@ -97541,7 +97568,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.38
   },
   {
    "kit": "household",
@@ -111309,7 +111336,7 @@
     "wood-mid"
    ],
    "variant": "cooking-assets/charcuterie-board",
-   "thickRel": 0.83
+   "thickRel": 1.02
   },
   {
    "kit": "isa-kitchen",
@@ -111394,7 +111421,7 @@
     "isa",
     "wood-dark"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.94
   },
   {
    "kit": "isa-kitchen",
@@ -111906,7 +111933,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.82,
+   "thickRel": 2.91,
    "lint": [
     {
      "level": "warning",
@@ -112649,7 +112676,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.19,
+   "thickRel": 2.26,
    "lint": [
     {
      "level": "warning",
@@ -117740,7 +117767,7 @@
    "kit": "isa-plants",
    "collection": "isa-tt",
    "name": "succulent-b",
-   "hash": "9c7574fa5e",
+   "hash": "eb8fcfebfd",
    "kind": "env-flora-plant-cactus",
    "size": "s",
    "wdh": [
@@ -117765,15 +117792,15 @@
    "pieces": 9,
    "vpt": 1.14,
    "cells": [
-    "3,1"
+    "5,0"
    ],
    "colors": [
-    "#66852a"
+    "#c8714b"
    ],
    "tags": [
     "isa",
-    "leaf-light",
-    "scale-small"
+    "scale-small",
+    "special-organic"
    ],
    "variant": "isa-plants/succulent-b",
    "thickRel": 0.6
@@ -143566,7 +143593,7 @@
     "kay",
     "wood-mid"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.98
   },
   {
    "kit": "kay-food",
@@ -143651,7 +143678,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 0.67,
+   "thickRel": 0.69,
    "lint": [
     {
      "level": "warning",
@@ -146284,7 +146311,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.21
+   "thickRel": 2.28
   },
   {
    "kit": "kay-food",
@@ -146865,7 +146892,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.9,
+   "thickRel": 1.96,
    "lint": [
     {
      "level": "warning",
@@ -201950,30 +201977,30 @@
   {
    "kit": "ken-food",
    "name": "cutting-board",
-   "hash": "2a873a2999",
+   "hash": "6dee907ae4",
    "kind": "obj-kitchenware-cookware-board",
    "size": "s",
    "wdh": [
     0.368,
     0.26,
-    0.03
+    0.018
    ],
-   "tris": 113,
-   "tpu": 329,
+   "tris": 120,
+   "tpu": 350,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 8052,
+   "bytes": 7416,
    "vtx": 162,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.007,
-   "minWall": 0.0296,
-   "thick": 0.081,
-   "avgTri": 0.002,
-   "anglePct": 98,
+   "minEdge": 0.011,
+   "minWall": 0.0179,
+   "thick": 0.0628,
+   "avgTri": 0.00177,
+   "anglePct": 99,
    "pieces": 1,
-   "vpt": 1.43,
+   "vpt": 1.35,
    "cells": [
     "1,0"
    ],
@@ -201984,7 +202011,14 @@
     "ken",
     "wood-mid"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.65,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0179 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "ken-food",
@@ -210869,7 +210903,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/stool-bar",
-   "thickRel": 1.33
+   "thickRel": 1.34
   },
   {
    "kit": "ken-furniture",
@@ -210912,7 +210946,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/stool-bar",
-   "thickRel": 1.06
+   "thickRel": 1.07
   },
   {
    "kit": "ken-furniture",
@@ -242251,7 +242285,7 @@
     "space",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.37
   },
   {
    "kit": "ken-space",
@@ -271988,29 +272022,29 @@
   {
    "kit": "lpa-home",
    "name": "bar-chair",
-   "hash": "2bcdb2a251",
+   "hash": "184df6cc74",
    "kind": "obj-furnishing-furniture-seating-stool-bar",
    "size": "m",
    "wdh": [
-    0.234,
-    0.249,
-    0.6
+    0.247,
+    0.264,
+    0.635
    ],
    "tris": 516,
    "tpu": 1504,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 57108,
+   "bytes": 57112,
    "vtx": 1548,
    "gridMod": true,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0238,
-   "minWall": 0.0226,
-   "thick": 0.1209,
-   "avgTri": 0.00104,
+   "minTube": 0.0252,
+   "minWall": 0.0239,
+   "thick": 0.121,
+   "avgTri": 0.00117,
    "anglePct": 88,
    "pieces": 11,
    "vpt": 3,
@@ -272024,7 +272058,14 @@
     "lpa",
     "wood-mid"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.04,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "longest 0.635 over max 0.6 (obj-furnishing-furniture-seating-stool-bar)"
+    }
+   ]
   },
   {
    "kit": "lpa-home",
@@ -273792,7 +273833,7 @@
     "metal-steel",
     "paper-sheet"
    ],
-   "thickRel": 2.18,
+   "thickRel": 2.25,
    "lint": [
     {
      "level": "warning",
@@ -290670,28 +290711,28 @@
   {
    "kit": "m3-base",
    "name": "chopping-board",
-   "hash": "fef35b8ebf",
+   "hash": "513d81bca2",
    "kind": "obj-kitchenware-cookware-board",
    "size": "s",
    "wdh": [
     0.3,
     0.216,
-    0.029
+    0.016
    ],
    "tris": 296,
    "tpu": 863,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 11632,
+   "bytes": 11604,
    "vtx": 260,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
-   "minWall": 0.0293,
-   "thick": 0.0871,
-   "avgTri": 0.00055,
-   "anglePct": 97,
+   "minWall": 0.0158,
+   "thick": 0.0671,
+   "avgTri": 0.00049,
+   "anglePct": 98,
    "pieces": 1,
    "vpt": 0.88,
    "cells": [
@@ -290704,7 +290745,14 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 0.74
+   "thickRel": 0.7,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0158 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -294407,7 +294455,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.06
+   "thickRel": 2.13
   },
   {
    "kit": "m3-base",
@@ -297697,7 +297745,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.25
   },
   {
    "kit": "m3-base",
@@ -301262,12 +301310,12 @@
   {
    "kit": "m3-base",
    "name": "ice-cream-stick",
-   "hash": "8b97dc643e",
+   "hash": "6c2f6b7b62",
    "kind": "obj-food-sweet-icecream",
    "size": "s",
    "wdh": [
     0.042,
-    0.016,
+    0.006,
     0.17
    ],
    "tris": 136,
@@ -301280,10 +301328,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
-   "minWall": 0.0156,
-   "thick": 0.2427,
-   "avgTri": 0.00014,
-   "anglePct": 91,
+   "minWall": 0.0062,
+   "thick": 0.1737,
+   "avgTri": 0.00012,
+   "anglePct": 95,
    "pieces": 1,
    "vpt": 0.81,
    "cells": [
@@ -301297,7 +301345,14 @@
     "m3",
     "wood-mid"
    ],
-   "variant": "m3-base/ice-lolly"
+   "variant": "m3-base/ice-lolly",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0062 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -305407,7 +305462,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 1.38
+   "thickRel": 1.39
   },
   {
    "kit": "m3-base",
@@ -307029,7 +307084,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/mortar-and-pestle-01",
-   "thickRel": 0.75,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "warning",
@@ -307077,7 +307132,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/mortar-and-pestle-01",
-   "thickRel": 0.72,
+   "thickRel": 0.73,
    "lint": [
     {
      "level": "warning",
@@ -312217,7 +312272,7 @@
   {
    "kit": "m3-base",
    "name": "pub-stool",
-   "hash": "375d7d37ac",
+   "hash": "7a6f91772a",
    "kind": "obj-furnishing-furniture-seating-stool-bar",
    "size": "s",
    "wdh": [
@@ -312230,8 +312285,8 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 21524,
-   "vtx": 548,
+   "bytes": 21268,
+   "vtx": 540,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -312241,7 +312296,7 @@
    "avgTri": 0.00107,
    "anglePct": 30,
    "pieces": 12,
-   "vpt": 1.33,
+   "vpt": 1.31,
    "cells": [
     "1,0"
    ],
@@ -312252,7 +312307,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.03
   },
   {
    "kit": "m3-base",
@@ -318056,7 +318111,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.86
+   "thickRel": 1.92
   },
   {
    "kit": "m3-base",
@@ -319590,7 +319645,7 @@
   {
    "kit": "m3-base",
    "name": "stool-01",
-   "hash": "79237e5918",
+   "hash": "a6a8767113",
    "kind": "obj-furnishing-furniture-seating-stool-bar",
    "size": "s",
    "wdh": [
@@ -319625,7 +319680,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -324529,7 +324584,7 @@
   {
    "kit": "m3-base",
    "name": "wooden-lab-stool",
-   "hash": "c3e935df1f",
+   "hash": "9c433a26de",
    "kind": "obj-furnishing-furniture-seating-stool-bar",
    "size": "s",
    "wdh": [
@@ -324542,8 +324597,8 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 13372,
-   "vtx": 336,
+   "bytes": 13244,
+   "vtx": 332,
    "gridMod": true,
    "grounded": true,
    "centered": true,
@@ -324554,7 +324609,7 @@
    "avgTri": 0.00301,
    "anglePct": 48,
    "pieces": 13,
-   "vpt": 1.91,
+   "vpt": 1.89,
    "cells": [
     "1,0"
    ],
@@ -325023,7 +325078,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.74
+   "thickRel": 0.75
   },
   {
    "kit": "m3-base",
@@ -354022,13 +354077,13 @@
   {
    "kit": "quat-food",
    "name": "tentacle",
-   "hash": "d79d1610db",
+   "hash": "afb41048ac",
    "kind": "obj-food-seafood",
    "size": "s",
    "wdh": [
     0.13,
     0.045,
-    0.049
+    0.047
    ],
    "tris": 612,
    "tpu": 1784,
@@ -354039,10 +354094,10 @@
    "vtx": 1243,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0121,
-   "thick": 0.2278,
-   "avgTri": 0.00005,
+   "minEdge": 0,
+   "minWall": 0.0067,
+   "thick": 0.2245,
+   "avgTri": 0.00003,
    "anglePct": 4,
    "pieces": 19,
    "vpt": 2.03,
@@ -354060,6 +354115,13 @@
     "piece",
     "qua",
     "special-food"
+   ],
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0067 wants min 0.012"
+    }
    ]
   },
   {
@@ -356148,7 +356210,7 @@
   {
    "kit": "quat-interior",
    "name": "ceiling-light-cluster-a",
-   "hash": "e1c95d7b70",
+   "hash": "5f113deb93",
    "kind": "obj-furnishing-light-lamp-ceiling",
    "size": "s",
    "wdh": [
@@ -356166,11 +356228,11 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
-   "minTube": 0.0243,
+   "minTube": 0.0135,
    "minWall": 0.0128,
-   "thick": 0.0713,
-   "avgTri": 0.00038,
-   "anglePct": 35,
+   "thick": 0.0711,
+   "avgTri": 0.00034,
+   "anglePct": 39,
    "pieces": 13,
    "vpt": 0.91,
    "cells": [
@@ -359432,7 +359494,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 1.09,
+   "thickRel": 1.1,
    "lint": [
     {
      "level": "warning",
@@ -391244,13 +391306,13 @@
   {
    "kit": "quat-sushi",
    "name": "chopping-board",
-   "hash": "cb8956c9e8",
+   "hash": "77a1d998d7",
    "kind": "obj-kitchenware-cookware-board",
    "size": "s",
    "wdh": [
     0.436,
     0.352,
-    0.048
+    0.032
    ],
    "tris": 192,
    "tpu": 560,
@@ -391262,9 +391324,9 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.005,
-   "minWall": 0.0114,
-   "thick": 0.0641,
-   "avgTri": 0.00137,
+   "minWall": 0.0104,
+   "thick": 0.0498,
+   "avgTri": 0.00124,
    "anglePct": 89,
    "pieces": 3,
    "vpt": 1.11,
@@ -391285,12 +391347,12 @@
     "qua",
     "wood-mid"
    ],
-   "thickRel": 0.54,
+   "thickRel": 0.52,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0114 wants min 0.026"
+     "text": "G27 minWall 0.0104 wants min 0.026"
     }
    ]
   },
@@ -393979,7 +394041,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.9
   },
   {
    "kit": "quat-sushi",
@@ -394515,7 +394577,7 @@
     "qua",
     "wood-mid"
    ],
-   "thickRel": 1.02,
+   "thickRel": 1.25,
    "lint": [
     {
      "level": "warning",
@@ -416022,7 +416084,7 @@
     "rgp",
     "wood-mid"
    ],
-   "thickRel": 0.75
+   "thickRel": 0.76
   },
   {
    "kit": "rgp-props",
@@ -416526,7 +416588,7 @@
    "kit": "rgp-vintage",
    "collection": "rgp",
    "name": "globe",
-   "hash": "fd24d939bf",
+   "hash": "d623aa5941",
    "kind": "obj-device-science-astro-globe",
    "size": "m",
    "wdh": [
@@ -416537,7 +416599,7 @@
    "tris": 1248,
    "tpu": 3638,
    "mat": 1,
-   "bands": 3,
+   "bands": 2,
    "calls": 1,
    "bytes": 42292,
    "vtx": 1041,
@@ -416554,18 +416616,15 @@
    "vpt": 0.83,
    "cells": [
     "2,0",
-    "15,3",
-    "5,2"
+    "15,3"
    ],
    "colors": [
     "#713e14",
-    "#7a8491",
-    "#dbd0b5"
+    "#7a8491"
    ],
    "tags": [
     "hero",
     "metal-steel",
-    "paper-sheet",
     "rgp",
     "tba",
     "wood-dark"
@@ -423322,7 +423381,7 @@
     "wood-dark"
    ],
    "variant": "sq-lab/lab-stool",
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "sq-casino",
@@ -424891,7 +424950,7 @@
    "kit": "sq-lab",
    "collection": "sq-props",
    "name": "lab-stool",
-   "hash": "615c47aaeb",
+   "hash": "fa1b17f8fc",
    "kind": "obj-furnishing-furniture-seating-stool-bar",
    "size": "s",
    "wdh": [
@@ -424908,12 +424967,12 @@
    "vtx": 418,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
-   "minTube": 0.016,
+   "minEdge": 0.002,
+   "minTube": 0.0281,
    "minWall": 0.0246,
-   "thick": 0.119,
-   "avgTri": 0.00065,
-   "anglePct": 62,
+   "thick": 0.1064,
+   "avgTri": 0.00056,
+   "anglePct": 68,
    "pieces": 3,
    "vpt": 1.43,
    "cells": [
@@ -424931,7 +424990,7 @@
     "sq"
    ],
    "variant": "sq-lab/lab-stool",
-   "thickRel": 1.02
+   "thickRel": 0.91
   },
   {
    "kit": "sq-lab",
@@ -434204,7 +434263,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 1.53,
+   "thickRel": 1.88,
    "lint": [
     {
      "level": "warning",
@@ -434250,7 +434309,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 1.3,
+   "thickRel": 1.6,
    "lint": [
     {
      "level": "warning",
@@ -436377,13 +436436,13 @@
   {
    "kit": "styloo-kitchen",
    "name": "cutting-board",
-   "hash": "71c989f40f",
+   "hash": "55708f8b0b",
    "kind": "obj-kitchenware-cookware-board",
    "size": "s",
    "wdh": [
     0.3,
     0.14,
-    0.031
+    0.022
    ],
    "tris": 432,
    "tpu": 1259,
@@ -436395,10 +436454,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minWall": 0.0181,
-   "thick": 0.1264,
-   "avgTri": 0.00021,
-   "anglePct": 44,
+   "minWall": 0.0139,
+   "thick": 0.1005,
+   "avgTri": 0.00018,
+   "anglePct": 49,
    "pieces": 1,
    "vpt": 0.69,
    "cells": [
@@ -436411,12 +436470,12 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 1.07,
+   "thickRel": 1.04,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0181 wants min 0.026"
+     "text": "G27 minWall 0.0139 wants min 0.026"
     }
    ]
   },
@@ -440861,7 +440920,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.85,
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "warning",
@@ -443371,7 +443430,7 @@
    ],
    "variant": "styloo-school/stool",
    "recolourOf": "styloo-school/stool",
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "styloo-school",
@@ -443413,7 +443472,7 @@
     "sty"
    ],
    "variant": "styloo-school/stool",
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "styloo-school",
@@ -448791,7 +448850,7 @@
   {
    "kit": "taalei-kit",
    "name": "newtons-cradle",
-   "hash": "f38e42ec8a",
+   "hash": "c566bef1df",
    "kind": "obj-leisure-toy",
    "size": "s",
    "wdh": [
@@ -448804,15 +448863,15 @@
    "mat": 1,
    "bands": 3,
    "calls": 6,
-   "bytes": 64796,
+   "bytes": 64700,
    "vtx": 1386,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minWall": 0.0061,
-   "thick": 0.0588,
-   "avgTri": 0.0001,
-   "anglePct": 78,
+   "minEdge": 0.001,
+   "minWall": 0.0009,
+   "thick": 0.0607,
+   "avgTri": 0.00009,
+   "anglePct": 91,
    "pieces": 9,
    "vpt": 0.68,
    "cells": [
@@ -448834,7 +448893,14 @@
    "anim": [
     "swing"
    ],
-   "thickRel": 0.52
+   "thickRel": 0.54,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0009 wants min 0.006"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
