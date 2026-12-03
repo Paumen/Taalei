@@ -44,7 +44,7 @@ say how bands and tags work. The agents get both as reading.
 4. For every kind in `run.json`, spawn one sub agent (`general-purpose`,
    inherit the model, background) with `brief.md` from this folder, the
    placeholders filled: `{{kind}}`, `{{kinds}}` (the entry's `kinds`, comma
-   separated), `{{dir}}`, `{{sheets}}` (one path per line), `{{calibration}}`
+   separated), `{{dir}}`, `{{sheets}}` (the `sheet` path of each entry in `sheets`, one per line), `{{calibration}}`
    (the output of step 2).  Agents work only their own kind's workfiles and
    their own run dir, so they do not collide. Do not touch `tags.json` or run
    a rebuild while agents run.
@@ -108,7 +108,8 @@ less doubt is due. `stats` gives the counts.
 ## Gotchas
 
 - `pick` refuses a kind with open doubts: review those first.
-- Commit nothing until `record`: agents lint and revert against `HEAD`.
+- Commit nothing until `record`. Agents lint and undo against `<dir>/src/`, the
+  copies `pick` made, not git, so no approval prompt stops them.
 - A model changed by an agent but not listed in its `result.json` is logged
   as a doubted `look` change, so nothing slips past the PO unseen.
 

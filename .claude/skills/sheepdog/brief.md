@@ -94,7 +94,7 @@ and without comments. Keep the
 baked gradient shading: a band is moved, not flattened. A band must be legal
 for the material (`lint/materials.json`, `lint/kinds.json`). Thicker never
 means thinner elsewhere; round stays round; recognisable first, and a fix that
-makes a model worse is undone (`git checkout -- <file>`).
+makes a model worse is undone (`cp {{dir}}/src/<kit>__<name>.glb kits/workfiles/<kit>/<name>.glb`).
 
 Tags are set only through your `result.json`, never by editing
 `catalog/data/tags.json`: kind (exactly one, the deepest leaf), material
@@ -141,9 +141,7 @@ own model, and look at it; check `--modes faceorient` for new red where a fix to
 Run `glb-lint` on every file you changed against its state before you touched
 it, and clear every finding your change added before you write `result.json`:
 
-    mkdir -p {{dir}}/look/Textures && cp kits/colormap.png {{dir}}/look/Textures/
-    git show HEAD:kits/workfiles/<kit>/<name>.glb > {{dir}}/look/<name>.before.glb
-    node lint/glb-lint.mjs {{dir}}/look/<name>.before.glb kits/workfiles/<kit>/<name>.glb --only-problems
+    node lint/glb-lint.mjs {{dir}}/src/<kit>__<name>.glb kits/workfiles/<kit>/<name>.glb --only-problems
 
 A fix you cannot get clean is undone.
 
