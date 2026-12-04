@@ -61,10 +61,14 @@ sits beside kit/name. A tap on a change icon, tag chip, swatch or number flags t
 tap on an after picture drops a numbered pin. The top bar switches Slider,
 Unjudged and Scale.
 
-Publish `<out>/review.html` as an artifact with `capabilities: {db: {}}`,
-renamed `_v2`, `_v3`, … on each new round, and link it in the PR. Every tap
-saves itself to the artifact's db collection `verdicts`, one doc per model;
-there is no copy button.
+Every review, of every flow, goes on one artifact, named in
+`tools/review/artifact.json`: republish `<out>/review.html` there as its
+`index.html` (`get_artifact` for the live version, then `publish_files` with
+that slug and `base_version`), check with `read_declaration` that `db` is still
+declared, and link it in the PR. The link stays the same, so the PO keeps one
+bookmark. Give each round its own `title` in the list (`… round 2`). Every tap
+saves itself to the artifact's db collection `verdicts`, one doc per model and
+round; the page shows only its own round's docs. There is no copy button.
 
 ## 3. Verdicts
 
@@ -73,7 +77,9 @@ When the PO says the review is done, read the verdicts yourself:
 the docs as JSON in the scratchpad (lines of `kit/name: verdict — comment`
 also work) and run
 
-    node tools/review/review.mjs apply <verdicts>
+    node tools/review/review.mjs apply <verdicts> --review "<title>"
+
+The collection holds every round; `--review` takes the round's docs only.
 
 | Page        | Verdict   | Done by `apply`         | Work left for you                |
 |-------------|-----------|-------------------------|----------------------------------|
