@@ -94,8 +94,8 @@
         },
         {
          "id": "obj-container-barrel-wood",
-         "longest.min": 0.2,
-         "longest.max": 0.8,
+         "longest.min": 0.25,
+         "longest.max": 0.7,
          "nouns": [
           "wooden barrel"
          ]
@@ -104,8 +104,8 @@
       },
       {
        "id": "obj-container-bucket",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
+       "longest.min": 0.25,
+       "longest.max": 0.4,
        "thin.min": 0.012,
        "mat.metal": [
         "metal-steel",
@@ -167,7 +167,7 @@
         {
          "id": "obj-container-crate-cube",
          "longest.min": 0.25,
-         "longest.max": 0.7,
+         "longest.max": 0.6,
          "scale": {
           "big": 2
          },
@@ -178,7 +178,7 @@
         },
         {
          "id": "obj-container-crate-cardboard",
-         "longest.min": 0.15,
+         "longest.min": 0.2,
          "longest.max": 0.9,
          "nouns": [
           "cardboard box",
@@ -187,7 +187,7 @@
          "children": [
           {
            "id": "obj-container-crate-cardboard-takeaway",
-           "longest.min": 0.15,
+           "longest.min": 0.25,
            "longest.max": 0.5,
            "nouns": [
             "takeaway box",
@@ -226,7 +226,7 @@
         {
          "id": "obj-container-crate-scifi",
          "longest.min": 0.4,
-         "longest.max": 0.7,
+         "longest.max": 0.6,
          "nouns": [
           "cargo pod",
           "supply crate",
@@ -243,7 +243,7 @@
         },
         {
          "id": "obj-container-crate-produce",
-         "longest.min": 0.25,
+         "longest.min": 0.5,
          "longest.max": 0.8,
          "nouns": [
           "produce crate",
@@ -257,7 +257,7 @@
       {
        "id": "obj-container-present",
        "longest.min": 0.15,
-       "longest.max": 0.7,
+       "longest.max": 0.45,
        "palette.paper-sheet": [
         "amber"
        ],
@@ -270,7 +270,7 @@
       {
        "id": "obj-container-bottle",
        "longest.min": 0.1,
-       "longest.max": 0.35,
+       "longest.max": 0.3,
        "thin.min": 0.006,
        "has": [
         [
@@ -365,7 +365,7 @@
        "children": [
         {
          "id": "obj-container-trash-trashcan",
-         "longest.min": 0.2,
+         "longest.min": 0.25,
          "longest.max": 0.6,
          "thin.min": 0.012,
          "scale": {
@@ -404,7 +404,7 @@
         {
          "id": "obj-container-bag-sack",
          "longest.min": 0.25,
-         "longest.max": 0.7,
+         "longest.max": 0.6,
          "nouns": [
           "sack",
           "loot sack",
@@ -425,7 +425,7 @@
       },
       {
        "id": "obj-container-pot",
-       "longest.min": 0.2,
+       "longest.min": 0.25,
        "longest.max": 0.45,
        "scale": {
         "small": {
@@ -445,7 +445,7 @@
        "children": [
         {
          "id": "obj-container-pot-vase",
-         "longest.min": 0.15,
+         "longest.min": 0.2,
          "longest.max": 0.5,
          "thin.min": 0.012,
          "nouns": [
@@ -477,7 +477,7 @@
         },
         {
          "id": "obj-container-pot-planter",
-         "longest.min": 0.15,
+         "longest.min": 0.25,
          "longest.max": 0.7,
          "band.ceramic": [
           "terracotta",
@@ -539,7 +539,7 @@
         {
          "id": "obj-container-can-soda",
          "longest.min": 0.1,
-         "longest.max": 0.2,
+         "longest.max": 0.15,
          "nouns": [
           "soda can",
           "drink can",
@@ -549,7 +549,7 @@
         {
          "id": "obj-container-can-food",
          "longest.min": 0.15,
-         "longest.max": 0.25,
+         "longest.max": 0.2,
          "nouns": [
           "food can",
           "tin can",
@@ -704,8 +704,8 @@
           },
           {
            "id": "obj-kitchenware-tableware-cutlery-fork",
-           "longest.min": 0.15,
-           "longest.max": 0.3,
+           "longest.min": 0.2,
+           "longest.max": 0.25,
            "nouns": [
             "fork",
             "table fork",
@@ -715,7 +715,7 @@
           {
            "id": "obj-kitchenware-tableware-cutlery-knife",
            "longest.min": 0.2,
-           "longest.max": 0.35,
+           "longest.max": 0.25,
            "nouns": [
             "knife (table)",
             "table knife",
@@ -740,7 +740,7 @@
         {
          "id": "obj-kitchenware-tableware-plate",
          "longest.min": 0.2,
-         "longest.max": 0.35,
+         "longest.max": 0.3,
          "has": [
           [
            "ceramic",
@@ -752,7 +752,10 @@
           ]
          ],
          "scale": {
-          "small": 0.5
+          "small": {
+           "longest.min": 0.1,
+           "longest.max": 0.2
+          }
          },
          "nouns": [
           "plate",
@@ -772,7 +775,7 @@
           {
            "id": "obj-kitchenware-tableware-serving-tray",
            "longest.min": 0.25,
-           "longest.max": 0.5,
+           "longest.max": 0.45,
            "thin.min": 0.012,
            "nouns": [
             "tray",
@@ -823,7 +826,7 @@
           {
            "id": "obj-kitchenware-tableware-drinkware-mug",
            "longest.min": 0.15,
-           "longest.max": 0.25,
+           "longest.max": 0.2,
            "thin.min": 0.012,
            "has": [
             [
@@ -892,7 +895,7 @@
           },
           {
            "id": "obj-kitchenware-tableware-drinkware-takeaway",
-           "longest.min": 0.15,
+           "longest.min": 0.2,
            "longest.max": 0.25,
            "thin.min": 0.012,
            "nouns": [
@@ -987,7 +990,7 @@
         },
         {
          "id": "obj-kitchenware-cookware-cookpot",
-         "longest.min": 0.25,
+         "longest.min": 0.3,
          "longest.max": 0.45,
          "thin.min": 0.012,
          "band.ceramic": [
@@ -1158,8 +1161,8 @@
        "children": [
         {
          "id": "obj-food-meat-patty",
-         "longest.min": 0.1,
-         "longest.max": 0.25,
+         "longest.min": 0.15,
+         "longest.max": 0.2,
          "nouns": [
           "patty",
           "burger patty",
@@ -1228,7 +1231,7 @@
         {
          "id": "obj-food-vegetable-pumpkin",
          "longest.min": 0.2,
-         "longest.max": 0.45,
+         "longest.max": 0.4,
          "band": [
           "terracotta"
          ],
@@ -1250,7 +1253,7 @@
         },
         {
          "id": "obj-food-vegetable-eggplant",
-         "longest.min": 0.15,
+         "longest.min": 0.25,
          "longest.max": 0.3,
          "nouns": [
           "eggplant"
@@ -1287,7 +1290,7 @@
         },
         {
          "id": "obj-food-vegetable-broccoli",
-         "longest.min": 0.1,
+         "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
           "broccoli"
@@ -1296,7 +1299,7 @@
         {
          "id": "obj-food-vegetable-corn",
          "longest.min": 0.15,
-         "longest.max": 0.25,
+         "longest.max": 0.2,
          "nouns": [
           "corn",
           "maize"
@@ -1334,7 +1337,7 @@
         {
          "id": "obj-food-vegetable-potato",
          "longest.min": 0.15,
-         "longest.max": 0.25,
+         "longest.max": 0.2,
          "nouns": [
           "potato"
          ]
@@ -1367,7 +1370,7 @@
         {
          "id": "obj-food-fish-sushi",
          "longest.min": 0.05,
-         "longest.max": 0.15,
+         "longest.max": 0.1,
          "nouns": [
           "sushi",
           "sashimi"
@@ -1415,7 +1418,7 @@
         },
         {
          "id": "obj-food-fruit-coconut",
-         "longest.min": 0.15,
+         "longest.min": 0.2,
          "longest.max": 0.25,
          "nouns": [
           "coconut"
@@ -1450,7 +1453,7 @@
         },
         {
          "id": "obj-food-fruit-mango",
-         "longest.min": 0.1,
+         "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
           "mango"
@@ -1458,7 +1461,7 @@
         },
         {
          "id": "obj-food-fruit-orange",
-         "longest.min": 0.1,
+         "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
           "orange"
@@ -1491,7 +1494,7 @@
         },
         {
          "id": "obj-food-fruit-cherry",
-         "longest.min": 0.05,
+         "longest.min": 0.1,
          "longest.max": 0.15,
          "thin.min": 0.006,
          "nouns": [
@@ -1533,7 +1536,7 @@
         },
         {
          "id": "obj-food-dairy-yogurt",
-         "longest.min": 0.05,
+         "longest.min": 0.1,
          "longest.max": 0.15,
          "nouns": [
           "yogurt",
@@ -1571,7 +1574,7 @@
         {
          "id": "obj-food-sweet-icecream",
          "longest.min": 0.15,
-         "longest.max": 0.3,
+         "longest.max": 0.25,
          "nouns": [
           "ice cream",
           "popsicle"
@@ -1616,7 +1619,7 @@
        "children": [
         {
          "id": "obj-food-meal-burger",
-         "longest.min": 0.15,
+         "longest.min": 0.2,
          "longest.max": 0.25,
          "bands.max": 9,
          "nouns": [
@@ -1628,7 +1631,7 @@
         {
          "id": "obj-food-meal-sandwich",
          "longest.min": 0.15,
-         "longest.max": 0.25,
+         "longest.max": 0.2,
          "nouns": [
           "sandwich",
           "sub"
@@ -1689,7 +1692,7 @@
           {
            "id": "obj-food-baked-bread-baguette",
            "longest.min": 0.35,
-           "longest.max": 0.6,
+           "longest.max": 0.4,
            "nouns": [
             "baguette",
             "french bread"
@@ -1744,7 +1747,7 @@
           {
            "id": "obj-food-baked-pastry-cookie",
            "longest.min": 0.1,
-           "longest.max": 0.2,
+           "longest.max": 0.15,
            "nouns": [
             "cookie",
             "gingerbread house"
@@ -1752,7 +1755,7 @@
            "children": [
             {
              "id": "obj-food-baked-pastry-cookie-gingerbread",
-             "longest.min": 0.15,
+             "longest.min": 0.2,
              "longest.max": 0.25,
              "nouns": [
               "gingerbread man",
@@ -1763,7 +1766,7 @@
           },
           {
            "id": "obj-food-baked-pastry-donut",
-           "longest.min": 0.1,
+           "longest.min": 0.15,
            "longest.max": 0.2,
            "band": [
             "tan",
@@ -1783,7 +1786,7 @@
           },
           {
            "id": "obj-food-baked-pastry-croissant",
-           "longest.min": 0.15,
+           "longest.min": 0.2,
            "longest.max": 0.25,
            "nouns": [
             "croissant"
@@ -1804,7 +1807,7 @@
           },
           {
            "id": "obj-food-baked-pastry-pancake",
-           "longest.min": 0.2,
+           "longest.min": 0.3,
            "longest.max": 0.35,
            "nouns": [
             "pancake",
@@ -1841,7 +1844,7 @@
         {
          "id": "obj-equipment-armor-shield",
          "longest.min": 0.25,
-         "longest.max": 0.6,
+         "longest.max": 0.45,
          "nouns": [
           "shield",
           "buckler"
@@ -1873,7 +1876,7 @@
           {
            "id": "obj-equipment-weapon-melee-sword",
            "longest.min": 0.4,
-           "longest.max": 0.8,
+           "longest.max": 0.7,
            "nouns": [
             "sword",
             "rapier"
@@ -1910,7 +1913,14 @@
               "greatsword",
               "two-handed sword",
               "longsword"
-             ]
+             ],
+             "scale": {
+              "small": 0.75,
+              "big": {
+               "longest.min": 0.5,
+               "longest.max": 1
+              }
+             }
             },
             {
              "id": "obj-equipment-weapon-melee-sword-short",
@@ -1933,7 +1943,7 @@
           {
            "id": "obj-equipment-weapon-melee-dagger",
            "longest.min": 0.25,
-           "longest.max": 0.6,
+           "longest.max": 0.5,
            "nouns": [
             "dagger",
             "knife (combat)"
@@ -1947,7 +1957,7 @@
             {
              "id": "obj-equipment-weapon-melee-axe-single",
              "longest.min": 0.3,
-             "longest.max": 0.7,
+             "longest.max": 0.6,
              "nouns": [
               "axe",
               "hatchet"
@@ -1956,7 +1966,7 @@
             {
              "id": "obj-equipment-weapon-melee-axe-double",
              "longest.min": 0.35,
-             "longest.max": 0.7,
+             "longest.max": 0.6,
              "nouns": [
               "battleaxe",
               "double axe"
@@ -1967,7 +1977,7 @@
           {
            "id": "obj-equipment-weapon-melee-warhammer",
            "longest.min": 0.3,
-           "longest.max": 0.7,
+           "longest.max": 0.5,
            "nouns": [
             "warhammer",
             "mace",
@@ -1976,7 +1986,7 @@
           },
           {
            "id": "obj-equipment-weapon-melee-spear",
-           "longest.min": 0.6,
+           "longest.min": 0.7,
            "longest.max": 1.2,
            "nouns": [
             "spear",
@@ -1989,7 +1999,7 @@
           {
            "id": "obj-equipment-weapon-melee-club",
            "longest.min": 0.35,
-           "longest.max": 0.7,
+           "longest.max": 0.6,
            "nouns": [
             "club"
            ],
@@ -2027,7 +2037,7 @@
           {
            "id": "obj-equipment-weapon-ranged-bow",
            "longest.min": 0.45,
-           "longest.max": 0.8,
+           "longest.max": 0.7,
            "thin.min": 0.006,
            "band.textile-cloth": [
             "taupe"
@@ -2048,8 +2058,8 @@
           },
           {
            "id": "obj-equipment-weapon-ranged-arrow",
-           "longest.min": 0.25,
-           "longest.max": 0.45,
+           "longest.min": 0.35,
+           "longest.max": 0.4,
            "nouns": [
             "arrow",
             "bolt (crossbow)"
@@ -2208,7 +2218,7 @@
           {
            "id": "obj-equipment-weapon-explosive-grenade",
            "longest.min": 0.1,
-           "longest.max": 0.2,
+           "longest.max": 0.15,
            "nouns": [
             "grenade"
            ],
@@ -2257,7 +2267,7 @@
           {
            "id": "obj-equipment-weapon-magic-staff",
            "longest.min": 0.5,
-           "longest.max": 0.9,
+           "longest.max": 0.8,
            "nouns": [
             "staff",
             "wizard staff"
@@ -2344,7 +2354,7 @@
         {
          "id": "obj-equipment-target-bullseye",
          "longest.min": 0.45,
-         "longest.max": 0.8,
+         "longest.max": 0.7,
          "band": [
           "ivory"
          ],
@@ -2484,7 +2494,7 @@
         {
          "id": "obj-equipment-apparel-bag",
          "longest.min": 0.15,
-         "longest.max": 0.4,
+         "longest.max": 0.35,
          "mat.metal": [
           "metal-steel",
           "metal-gold",
@@ -2573,7 +2583,7 @@
           {
            "id": "obj-equipment-pocketitem-book-closed",
            "longest.min": 0.15,
-           "longest.max": 0.25,
+           "longest.max": 0.2,
            "scale": {
             "small": {
              "longest.min": 0.15,
@@ -3002,7 +3012,7 @@
          "children": [
           {
            "id": "obj-equipment-tool-mechanism-lever",
-           "longest.min": 0.2,
+           "longest.min": 0.25,
            "longest.max": 0.6,
            "nouns": [
             "lever",
@@ -3067,7 +3077,7 @@
           {
            "id": "obj-equipment-tool-stationery-writing",
            "longest.min": 0.15,
-           "longest.max": 0.25,
+           "longest.max": 0.2,
            "palette.wax": [
             "sienna",
             "terracotta",
@@ -3093,7 +3103,7 @@
           },
           {
            "id": "obj-equipment-tool-stationery-filing",
-           "longest.min": 0.1,
+           "longest.min": 0.15,
            "longest.max": 0.45,
            "nouns": [
             "clipboard",
@@ -3108,8 +3118,8 @@
         },
         {
          "id": "obj-equipment-tool-scale",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
+         "longest.min": 0.3,
+         "longest.max": 0.45,
          "thin.min": 0.006,
          "mat.metal": [
           "metal-steel",
@@ -3155,7 +3165,7 @@
         {
          "id": "obj-transport-watercraft-ship",
          "longest.min": 5,
-         "longest.max": 9,
+         "longest.max": 7.5,
          "scale": {
           "big": {
            "longest.min": 9,
@@ -3171,7 +3181,7 @@
         },
         {
          "id": "obj-transport-watercraft-boat",
-         "longest.min": 1.4,
+         "longest.min": 1.6,
          "longest.max": 4,
          "nouns": [
           "boat",
@@ -3186,7 +3196,7 @@
           {
            "id": "obj-transport-watercraft-boat-rowboat",
            "longest.min": 0.9,
-           "longest.max": 3.5,
+           "longest.max": 2.5,
            "nouns": [
             "rowboat",
             "canoe",
@@ -3255,7 +3265,7 @@
         {
          "id": "obj-transport-air-plane",
          "longest.min": 1.2,
-         "longest.max": 10.5,
+         "longest.max": 3.5,
          "nouns": [
           "airplane",
           "plane",
@@ -3267,7 +3277,7 @@
         {
          "id": "obj-transport-air-space",
          "longest.min": 1.6,
-         "longest.max": 7,
+         "longest.max": 6,
          "nouns": [
           "rocket",
           "spacecraft",
@@ -3285,7 +3295,7 @@
        "children": [
         {
          "id": "obj-transport-land-cart",
-         "longest.min": 0.8,
+         "longest.min": 0.9,
          "longest.max": 1.4,
          "scale": {
           "big": 2
@@ -3389,7 +3399,7 @@
           {
            "id": "obj-transport-land-road-truck",
            "longest.min": 1.2,
-           "longest.max": 3.5,
+           "longest.max": 3,
            "nouns": [
             "truck",
             "bus",
@@ -3419,7 +3429,7 @@
           {
            "id": "obj-transport-land-rail-motor",
            "high.min": 0.8,
-           "high.max": 1.6,
+           "high.max": 1.4,
            "nouns": [
             "electric train",
             "diesel locomotive",
@@ -3506,7 +3516,7 @@
         {
          "id": "obj-resource-wood-log",
          "longest.min": 0.3,
-         "longest.max": 0.7,
+         "longest.max": 0.6,
          "has": [
           [
            "wood",
@@ -3515,7 +3525,10 @@
           "bark"
          ],
          "scale": {
-          "big": 2
+          "big": {
+           "longest.min": 0.6,
+           "longest.max": 1.4
+          }
          },
          "nouns": [
           "log (cut)",
@@ -3620,7 +3633,7 @@
        "children": [
         {
          "id": "obj-furnishing-light-lantern",
-         "longest.min": 0.2,
+         "longest.min": 0.25,
          "longest.max": 0.5,
          "thin.min": 0.006,
          "nouns": [
@@ -3643,7 +3656,7 @@
           {
            "id": "obj-furnishing-light-lamp-table",
            "longest.min": 0.2,
-           "longest.max": 0.4,
+           "longest.max": 0.35,
            "nouns": [
             "table lamp",
             "desk lamp"
@@ -3661,7 +3674,7 @@
           {
            "id": "obj-furnishing-light-lamp-ceiling",
            "longest.min": 0.2,
-           "longest.max": 0.7,
+           "longest.max": 0.4,
            "nouns": [
             "ceiling lamp",
             "ceiling light",
@@ -3688,7 +3701,7 @@
           },
           {
            "id": "obj-furnishing-light-lamp-spot",
-           "longest.min": 0.3,
+           "longest.min": 0.35,
            "longest.max": 0.7,
            "nouns": [
             "spotlight",
@@ -3842,7 +3855,7 @@
             {
              "id": "obj-furnishing-furniture-seating-bench-nobackrest",
              "high.min": 0.15,
-             "high.max": 0.25,
+             "high.max": 0.2,
              "nouns": [
               "backless bench"
              ]
@@ -3870,7 +3883,7 @@
             {
              "id": "obj-furnishing-furniture-seating-chair-lounge",
              "longest.min": 0.4,
-             "longest.max": 0.8,
+             "longest.max": 0.7,
              "nouns": [
               "armchair",
               "lounge chair"
@@ -3923,8 +3936,8 @@
         },
         {
          "id": "obj-furnishing-furniture-table",
-         "high.min": 0.2,
-         "high.max": 0.6,
+         "high.min": 0.25,
+         "high.max": 0.45,
          "nouns": [
           "table"
          ],
@@ -4017,7 +4030,7 @@
          "children": [
           {
            "id": "obj-furnishing-furniture-storage-dresser",
-           "longest.min": 0.45,
+           "longest.min": 0.6,
            "longest.max": 1,
            "nouns": [
             "dresser",
@@ -4071,7 +4084,7 @@
           {
            "id": "obj-furnishing-furniture-storage-shelf",
            "longest.min": 0.3,
-           "longest.max": 1,
+           "longest.max": 0.8,
            "nouns": [
             "shelf",
             "wall shelf",
@@ -4111,7 +4124,7 @@
             },
             {
              "id": "obj-furnishing-furniture-storage-rack-coat",
-             "longest.min": 0.2,
+             "longest.min": 0.4,
              "longest.max": 0.9,
              "nouns": [
               "coat rack",
@@ -4124,7 +4137,7 @@
           },
           {
            "id": "obj-furnishing-furniture-storage-bookcase",
-           "longest.min": 0.4,
+           "longest.min": 0.6,
            "longest.max": 1.2,
            "nouns": [
             "bookcase",
@@ -4152,7 +4165,7 @@
           {
            "id": "obj-furnishing-furniture-counter-sink",
            "longest.min": 0.5,
-           "longest.max": 1.2,
+           "longest.max": 0.9,
            "nouns": [
             "counter sink",
             "kitchen sink",
@@ -4235,7 +4248,7 @@
         {
          "id": "obj-furnishing-textile-rug",
          "longest.min": 0.5,
-         "longest.max": 1.8,
+         "longest.max": 1.2,
          "scale": {
           "small": 0.5,
           "big": 2
@@ -4337,7 +4350,7 @@
         },
         {
          "id": "obj-device-appliance-fridge",
-         "longest.min": 0.5,
+         "longest.min": 0.6,
          "longest.max": 1,
          "thin.min": 0.012,
          "bands.max": 6,
@@ -4520,7 +4533,7 @@
           {
            "id": "obj-device-electronics-screen-tv",
            "longest.min": 0.3,
-           "longest.max": 1.4,
+           "longest.max": 0.8,
            "thin.min": 0.012,
            "nouns": [
             "television",
@@ -4589,7 +4602,7 @@
           {
            "id": "obj-device-electronics-computer-terminal",
            "longest.min": 0.5,
-           "longest.max": 1.4,
+           "longest.max": 1.2,
            "thin.min": 0.012,
            "nouns": [
             "computer terminal",
@@ -4611,7 +4624,7 @@
           {
            "id": "obj-device-electronics-audio-speaker",
            "longest.min": 0.25,
-           "longest.max": 1.2,
+           "longest.max": 1,
            "nouns": [
             "speaker",
             "studio monitor",
@@ -4708,7 +4721,7 @@
          "children": [
           {
            "id": "obj-device-science-astro-globe",
-           "longest.min": 0.25,
+           "longest.min": 0.3,
            "longest.max": 0.8,
            "palette.stone-rock": [
             "nickel"
@@ -4781,7 +4794,7 @@
          "children": [
           {
            "id": "obj-leisure-art-instrument-bell",
-           "longest.min": 0.2,
+           "longest.min": 0.25,
            "longest.max": 0.8,
            "has": [
             [
@@ -4830,7 +4843,7 @@
         },
         {
          "id": "obj-leisure-art-frame",
-         "longest.min": 0.1,
+         "longest.min": 0.2,
          "longest.max": 0.6,
          "nouns": [
           "picture frame",
