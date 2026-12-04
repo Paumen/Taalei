@@ -8,7 +8,7 @@ import { buildLimits, buildScales, limitsForModel, buildKindFields, withKindFiel
 import { read, VARS } from '../../lint/report.mjs';
 
 const HELP = `review.mjs build <list.json> --out <dir> [--base <ref>] [--size 360]
-review.mjs apply <verdicts.json> [--base <ref>]
+review.mjs apply <verdicts.json> [--base <ref>] [--review <title>]
 review.mjs brief [--review <text>]
 
 build   renders every listed model before (at --base, default the list's
@@ -37,7 +37,10 @@ build   renders every listed model before (at --base, default the list's
 
 apply   takes the verdicts the page saved (the artifact's db collection
         "verdicts", read with ArtifactData list and saved as JSON: an array of
-        docs, or {items}), or lines of "kit/name: verdict".
+        docs, or {items}), or lines of "kit/name: verdict". The page is one
+        artifact reused for every review, so its collection holds every round:
+        only the docs of --review (default: the one review the file holds)
+        are applied, the latest doc per model.
         revert, retry and relax put the model's file and its tags back as they
         were at base; keepbut, retry, relax, other and a kept proposal are
         printed with their comment as the work left.
@@ -394,9 +397,18 @@ function apply() {
   const text = readFileSync(args[1], 'utf8');
   const parsed = /^\s*[[{]/.test(text) ? JSON.parse(text) : null;
   const rows = parsed && (Array.isArray(parsed) ? parsed : parsed.items ?? parsed.docs);
+  const reviews = rows ? [...new Set(rows.map((r) => (r.data ?? r).review).filter(Boolean))] : [];
+  const review = flag('--review', parsed?.review ?? (reviews.length === 1 ? reviews[0] : null));
+  if (rows && !review && reviews.length > 1) throw new Error(`verdicts of several reviews; pick one with --review: ${reviews.join(', ')}`);
+  const latest = new Map();
+  for (const r of rows ?? []) {
+    const d = r.data ?? r;
+    if (review && d.review !== review) continue;
+    const prev = latest.get(d.model);
+    if (!prev || (r.updatedAt ?? '') >= (prev.updatedAt ?? '')) latest.set(d.model, { ...d, updatedAt: r.updatedAt });
+  }
   const verdicts = rows
-    ? { review: parsed.review ?? rows[0]?.data?.review ?? rows[0]?.review, base: parsed.base ?? rows[0]?.data?.base ?? rows[0]?.base,
-        items: rows.map((r) => r.data ?? r) }
+    ? { review, base: parsed.base ?? [...latest.values()][0]?.base, items: [...latest.values()] }
     : {
         items: text.split('\n').filter((l) => l.includes(':')).map((l) => {
           const [model, rest] = [l.slice(0, l.indexOf(':')).trim(), l.slice(l.indexOf(':') + 1).trim()];
@@ -468,8 +480,9 @@ function brief() {
   const last = log.at(-1)?.review;
   const undone = log.filter((e) => e.review === last && REVERTS.has(e.verdict));
   if (undone.length) {
-    advice.push(`follow up "${last}": put the not yet reviewed changes like these in a next round: ` +
-      undone.map((e) => `${e.model} (${e.types.join('+') || 'tag'})`).join(', '));
+    const count = (key) => [...undone.reduce((m, e) => m.set(key(e), (m.get(key(e)) ?? 0) + 1), new Map())].map(([k, n]) => `${k} ${n}`).join(', ');
+    advice.push(`follow up "${last}": ${undone.length} undone (types: ${count((e) => e.types.join('+') || 'tag')}; branches: ${count((e) => e.kind?.split('-').slice(0, 2).join('-'))}). ` +
+      'Changes of that task not on its page, of the same type and kind branch, go in a next round; none when every change was on the page.');
   }
   const issues = groupBy((e) => e.flags);
   if (issues.length) {

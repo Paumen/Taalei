@@ -162,5 +162,7 @@ A fix you cannot get clean is undone.
 Every model whose file you changed and every tag edit gets a change entry.
 `change` and `why` are read on a phone-sized review card: a short clause each,
 the numbers and the peers' names left out unless they are the point.
-A model you looked at and left gets none. Then reply in at most ten lines:
+A model you looked at and left gets none. Check it with
+`node tools/sheepdog/sheepdog.mjs check {{dir}}/result.json` and fix what it
+lists. Then reply in at most ten lines:
 changes made, doubted ones, and what you left and why.

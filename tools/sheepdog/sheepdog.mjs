@@ -8,7 +8,8 @@ const HELP = `sheepdog.mjs pick [--out <dir>] [--count 6] [--kits 2] [--min 6] [
                   [--kind <id[,id]>] [--dry] [--no-render] [--family [--min 30] [--max 100]]
 sheepdog.mjs record --run <dir>
 sheepdog.mjs review [--run <id>] [--out <list.json>] [--base origin/main]
-sheepdog.mjs verdicts (--file <verdicts> | --ok <id[,id]> --nok <id[,id]>)
+sheepdog.mjs check <result.json>
+sheepdog.mjs verdicts (--file <verdicts> | --ok <id[,id]> --nok <id[,id]>) [--run <id>]
 sheepdog.mjs brief [--run <dir> --kind <group>]
 sheepdog.mjs stats
 sheepdog.mjs open
@@ -62,8 +63,11 @@ review  writes a list for tools/review/review.mjs build: one item per model
 verdicts takes the review page's verdicts (the file review.mjs apply reads):
         keep, keepbut, relax and other are ok; revert and retry are nok and put
         the model back as it was before the run, file and tags; later stays
-        open. The verdict lands on every change of that model in its run.
-        --ok and --nok take ids instead of a file.
+        open. The verdict lands on the open changes of that model in one run:
+        --run, else the run named by the page's review title, else the latest
+        run with an open change on it. --ok and --nok take ids instead of a file.
+
+check   lists every problem record would refuse in one result.json.
 
 brief   prints what the verdicts so far say per category, with the changes
         judged nok and the doubted ones judged ok, for the agents' briefing.
@@ -107,6 +111,19 @@ const saveLog = () => {
 const workfile = (id) => join(ROOT, 'kits', 'workfiles', `${id}.glb`);
 const git = (argv, opts = {}) => execFileSync('git', argv, { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 28, ...opts });
 const blobOf = (file) => git(['hash-object', '-w', file]).trim();
+const hasBlob = (hash) => {
+  try {
+    git(['cat-file', '-e', hash], { stdio: 'ignore' });
+    return true;
+  } catch {
+    return false;
+  }
+};
+const blob = (hash, what) => {
+  while (!hasBlob(hash) && git(['rev-parse', '--is-shallow-repository']).trim() === 'true') git(['fetch', '--deepen=100', '-q', 'origin'], { stdio: 'ignore' });
+  if (!hasBlob(hash)) throw new Error(`${what}: file before the run (${hash}) is not in this clone; put it back by hand`);
+  return git(['cat-file', 'blob', hash], { encoding: 'buffer' });
+};
 
 function tagsOf(id, tags) {
   return tags.tags.filter((t) => t.models?.includes(id)).map((t) => t.id);
@@ -341,19 +358,25 @@ function record() {
   const changedFiles = [];
   let total = 0;
   let doubted = 0;
+  const problems = runFile.kinds.flatMap(({ kind }) => {
+    const entry = log.find((e) => e.kind === kind && e.run === runFile.run);
+    const file = join(dir, kind, 'result.json');
+    if (!entry) return [`${kind}: not in the log for run ${runFile.run}`];
+    if (!existsSync(file)) return [];
+    const result = readJson(file);
+    if (result.kind !== kind) return [`${file} is for ${result.kind}, not ${kind}`];
+    return problemsOf(result, new Set(entry.models.map((m) => m.id))).map((p) => `${kind}: ${p}`);
+  });
+  if (problems.length) throw new Error(`nothing recorded, fix these first:\n${problems.join('\n')}`);
   for (const { kind } of runFile.kinds) {
     const entry = log.find((e) => e.kind === kind && e.run === runFile.run);
-    if (!entry) throw new Error(`${kind} is not in the log for run ${runFile.run}`);
     const file = join(dir, kind, 'result.json');
     if (!existsSync(file)) {
       console.log(`${kind}: no result.json, skipped`);
       continue;
     }
     const result = readJson(file);
-    if (result.kind !== kind) throw new Error(`${file} is for ${result.kind}, not ${kind}`);
-    const known = new Set(entry.models.map((m) => m.id));
     for (const [id, edit] of Object.entries(result.tags ?? {})) {
-      if (!known.has(id)) throw new Error(`${kind}: ${id} is not a model of this kind`);
       const current = new Set(tagsOf(id, tags));
       for (const t of edit.remove ?? []) current.delete(t);
       for (const t of edit.add ?? []) {
@@ -368,12 +391,6 @@ function record() {
       setTags(id, [...current], tags);
     }
     for (const c of result.changes ?? []) {
-      if (!known.has(c.id)) throw new Error(`${kind}: ${c.id} is not a model of this kind`);
-      if (!CATEGORIES.includes(c.category)) throw new Error(`${c.id}: category ${c.category} is not one of ${CATEGORIES.join(', ')}`);
-      if (!c.change || typeof c.doubt !== 'boolean') throw new Error(`${c.id}: change and doubt are required`);
-      if (c.doubt && !c.why) throw new Error(`${c.id}: a doubted change needs a why`);
-      if (c.change.length > 60) throw new Error(`${c.id}: change over 60 characters: ${c.change}`);
-      if ((c.why ?? '').length > 50) throw new Error(`${c.id}: why over 50 characters: ${c.why}`);
       entry.changes = entry.changes.filter((x) => x.id !== c.id || x.change !== c.change);
       entry.changes.push({ id: c.id, category: c.category, change: c.change, doubt: c.doubt, why: c.why ?? null, lint: [], verdict: null });
       total++;
@@ -387,7 +404,7 @@ function record() {
   writeJson(TAGS, tags);
 
   if (changedFiles.length) {
-    const before = lintFindings(changedFiles.map(([, m]) => [m.id.replace('/', '__'), git(['cat-file', 'blob', m.before], { encoding: 'buffer' })]));
+    const before = lintFindings(changedFiles.map(([, m]) => [m.id.replace('/', '__'), blob(m.before, m.id)]));
     const after = lintFindings(changedFiles.map(([, m]) => [m.id.replace('/', '__'), workfile(m.id)]));
     for (const [kind, m] of changedFiles) {
       const name = m.id.replace('/', '__');
@@ -414,6 +431,27 @@ function record() {
   }
   saveLog();
   console.log(`${total} changes recorded, ${doubted} doubted; ${changedFiles.length} files changed; ${openChanges().length} models open`);
+}
+
+function problemsOf(result, known) {
+  const out = [];
+  for (const id of Object.keys(result.tags ?? {})) if (known && !known.has(id)) out.push(`${id}: not a model of this kind`);
+  for (const c of result.changes ?? []) {
+    if (known && !known.has(c.id)) out.push(`${c.id}: not a model of this kind`);
+    if (!CATEGORIES.includes(c.category)) out.push(`${c.id}: category ${c.category} is not one of ${CATEGORIES.join(', ')}`);
+    if (!c.change || typeof c.doubt !== 'boolean') out.push(`${c.id}: change and doubt are required`);
+    if (c.doubt && !c.why) out.push(`${c.id}: a doubted change needs a why`);
+    if ((c.change ?? '').length > 60) out.push(`${c.id}: change is ${c.change.length} characters, 60 at most: ${c.change}`);
+    if ((c.why ?? '').length > 50) out.push(`${c.id}: why is ${c.why.length} characters, 50 at most: ${c.why}`);
+  }
+  return out;
+}
+
+function check() {
+  const file = resolve(args[1] ?? '');
+  const problems = problemsOf(readJson(file));
+  console.log(problems.length ? problems.join('\n') : 'ok');
+  if (problems.length) process.exit(1);
 }
 
 function review() {
@@ -448,41 +486,41 @@ const OK = new Set(['keep', 'keepbut', 'relax', 'other']);
 const NOK = new Set(['revert', 'retry']);
 
 function verdicts() {
-  const ok = new Set(list('ok'));
-  const nok = new Set(list('nok'));
+  const given = new Map();
+  for (const id of list('ok')) given.set(id, { verdict: 'ok', run: flag('run') });
+  for (const id of list('nok')) given.set(id, { verdict: 'nok', run: flag('run') });
   if (flag('file')) {
     const text = readFileSync(resolve(flag('file')), 'utf8');
     const parsed = /^\s*[[{]/.test(text) ? JSON.parse(text) : null;
     const items = parsed
       ? (Array.isArray(parsed) ? parsed : parsed.items ?? parsed.docs).map((r) => r.data ?? r)
       : text.split('\n').filter((l) => l.includes(':')).map((l) => ({ model: l.slice(0, l.indexOf(':')).trim(), verdict: l.slice(l.indexOf(':') + 1).trim().split(/\s+[—-]\s+/)[0].trim().toLowerCase() }));
-    for (const { model, verdict } of items) {
-      if (OK.has(verdict)) ok.add(model);
-      else if (NOK.has(verdict)) nok.add(model);
+    for (const { model, verdict, review } of items) {
+      const run = flag('run') ?? review?.match(/^Sheepdog (\S+)/)?.[1];
+      if (OK.has(verdict)) given.set(model, { verdict: 'ok', run });
+      else if (NOK.has(verdict)) given.set(model, { verdict: 'nok', run });
       else console.log(`${model}: ${verdict}, left open`);
     }
   }
-  if (!ok.size && !nok.size) throw new Error('nothing to apply: give --file, or --ok and --nok');
+  if (!given.size) throw new Error('nothing to apply: give --file, or --ok and --nok');
   const tags = readJson(TAGS);
   let judged = 0;
   let reverted = 0;
-  for (const id of [...ok, ...nok]) {
-    const verdict = nok.has(id) ? 'nok' : 'ok';
-    const entries = log.filter((e) => e.changes.some((c) => c.id === id && c.verdict === null));
-    if (!entries.length) {
-      console.log(`${id}: no open change, skipped`);
+  for (const [id, { verdict, run }] of given) {
+    const open = log.filter((e) => e.changes.some((c) => c.id === id && c.verdict === null));
+    const entry = run ? open.find((e) => e.run === run) : open.sort((a, b) => a.run.localeCompare(b.run)).at(-1);
+    if (!entry) {
+      console.log(`${id}: no open change${run ? ` in run ${run}` : ''}, skipped`);
       continue;
     }
-    for (const entry of entries) {
-      for (const c of entry.changes) if (c.id === id) c.verdict = verdict;
-      if (verdict === 'nok') {
-        const m = entry.models.find((x) => x.id === id);
-        writeFileSync(workfile(id), git(['cat-file', 'blob', m.before], { encoding: 'buffer' }));
-        setTags(id, m.tags, tags);
-        reverted++;
-      }
-      judged++;
+    for (const c of entry.changes) if (c.id === id && c.verdict === null) c.verdict = verdict;
+    if (verdict === 'nok') {
+      const m = entry.models.find((x) => x.id === id);
+      writeFileSync(workfile(id), blob(m.before, id));
+      setTags(id, m.tags, tags);
+      reverted++;
     }
+    judged++;
   }
   writeJson(TAGS, tags);
   saveLog();
@@ -529,6 +567,6 @@ function stats() {
   }
 }
 
-const commands = { pick, record, review, verdicts, brief, stats, open: () => console.log(JSON.stringify(openChanges(), null, 1)) };
+const commands = { pick, record, check, review, verdicts, brief, stats, open: () => console.log(JSON.stringify(openChanges(), null, 1)) };
 if (!commands[command]) throw new Error(`unknown command ${command}; see --help`);
 await commands[command]();

@@ -147,7 +147,7 @@ const ISSUE={size:['too big','too small','stretched'],tag:['tag missing'],recolo
 const NEED=Object.fromEntries(MORE.filter(m=>m[2]).map(m=>[m[0],m[2]]));
 const K='review:'+D.title+':'+D.base;
 let st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
-const docId=m=>m.replace(/\//g,'~').replace(/[^A-Za-z0-9_.~:@+-]/g,'_');
+const docId=m=>(D.title+'~'+D.base+'~'+m).replace(/\//g,'~').replace(/[^A-Za-z0-9_.~:@+-]/g,'_');
 const verdictOf=(it,s)=>({review:D.title,base:D.base,model:it.model,verdict:s.v==='keep'&&s.c?'keepbut':s.v||(s.c?'other':'later'),mark:s.m||'',flags:s.f||[],pins:(s.p||[]).map((p,n)=>`${n+1}: ${p[0]} ${p[1]},${p[2]}`),comment:s.c||'',change:it.change||'',proposal:it.proposal||'',types:it.types,doubt:it.risk,state:s});
 let db=null,sent={},timer=null;
 const sync=t=>{document.getElementById('sync').textContent=t};
@@ -285,15 +285,7 @@ document.addEventListener('click',e=>{
   const t=e.target.closest('[data-t]');if(t){shown.has(t.dataset.t)?shown.delete(t.dataset.t):shown.add(t.dataset.t);drawTop();filter();return}
   if(e.target.closest('#slide')){slide=!slide;document.body.classList.toggle('slide',slide);drawTop();return}
   if(e.target.closest('#open')){openOnly=!openOnly;drawTop();filter();return}
-  if(e.target.closest('#scl')){scl=!scl;drawTop();drawList();
-sync('Not saved for Claude: open the page in Claude');
-(async()=>{try{db=await window.claude?.use?.('db')}catch(e){db=null}
-  if(!db)return;
-  try{const snap=await db.collection('verdicts').get();const got={};
-    for(const d of snap.docs){const v=d.data();if(v&&v.model&&v.state){got[v.model]=JSON.parse(JSON.stringify(v.state));sent[v.model]=JSON.stringify(v.state)}}
-    if(Object.keys(got).length){st=got;drawList()}
-    sync('Saved for Claude');flush();
-  }catch(e){db=null;sync('Not saved: '+(e&&e.code||'error'))}})();return}
+  if(e.target.closest('#scl')){scl=!scl;drawTop();drawList();return}
   const a=e.target.closest('article');if(!a)return;
   const S=()=>{const it=D.items[a.dataset.i];return st[it.model]||(st[it.model]={})},R=s=>{if(gone(s))delete st[D.items[a.dataset.i].model];save();redraw(a)};
   const fl=e.target.closest('[data-f]');if(fl){const s=S(),k=fl.dataset.f;s.f=(s.f||[]).includes(k)?s.f.filter(x=>x!==k):[...(s.f||[]),k];R(s);return}
@@ -321,7 +313,7 @@ sync('Not saved for Claude: open the page in Claude');
 (async()=>{try{db=await window.claude?.use?.('db')}catch(e){db=null}
   if(!db)return;
   try{const snap=await db.collection('verdicts').get();const got={};
-    for(const d of snap.docs){const v=d.data();if(v&&v.model&&v.state){got[v.model]=JSON.parse(JSON.stringify(v.state));sent[v.model]=JSON.stringify(v.state)}}
+    for(const d of snap.docs){const v=d.data();if(v&&v.model&&v.state&&v.review===D.title&&v.base===D.base&&d.id===docId(v.model)){got[v.model]=JSON.parse(JSON.stringify(v.state));sent[v.model]=JSON.stringify(v.state)}}
     if(Object.keys(got).length){st=got;drawList()}
     sync('Saved for Claude');flush();
   }catch(e){db=null;sync('Not saved: '+(e&&e.code||'error'))}})();
