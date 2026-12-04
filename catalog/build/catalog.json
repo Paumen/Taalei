@@ -655,8 +655,8 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1,
-    "kinds": 12
+    "factor": 0.99,
+    "kinds": 13
    }
   },
   {
@@ -3653,8 +3653,7 @@
     "Post Apocalypse Pack": 42
    },
    "scales": {
-    "0.3876": 40,
-    "0.4845": 1,
+    "0.3876": 41,
     "0.2985": 1
    },
    "smooth": {
@@ -26355,7 +26354,7 @@
    "name": "Cloth light",
    "type": "material",
    "description": "Light cloth: canvas, sails, bedding, bandages, shirts.",
-   "count": 317,
+   "count": 318,
    "parent": "textile-cloth"
   },
   {
@@ -26363,7 +26362,7 @@
    "name": "Cloth mid",
    "type": "material",
    "description": "Mid cloth: sacks, hessian, grips, wraps.",
-   "count": 215,
+   "count": 214,
    "parent": "textile-cloth"
   },
   {
@@ -29957,7 +29956,7 @@
    "name": "Stone",
    "type": "kind",
    "description": "stone floor, flagstone floor, cobblestone floor, paving",
-   "count": 43
+   "count": 42
   },
   {
    "id": "str-part-floor-unit-dirt",
@@ -51495,7 +51494,7 @@
    ],
    "variant": "clay-props/jug",
    "recolourOf": "clay-props/jug",
-   "thickRel": 0.54
+   "thickRel": 0.53
   },
   {
    "kit": "clay-props",
@@ -51535,7 +51534,7 @@
     "shm"
    ],
    "variant": "clay-props/jug",
-   "thickRel": 0.54
+   "thickRel": 0.53
   },
   {
    "kit": "clay-props",
@@ -58009,31 +58008,31 @@
   {
    "kit": "dungeon-2",
    "name": "floor-spikes",
-   "hash": "8fa246840f",
-   "kind": "str-part-floor-unit-stone",
+   "hash": "58b6edc5a4",
+   "kind": "str-part-floor-unit",
    "size": "m",
    "wdh": [
     1,
     1,
-    0.4
+    0.425
    ],
-   "tris": 702,
-   "tpu": 1003,
+   "tris": 819,
+   "tpu": 1170,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 39704,
-   "vtx": 1064,
+   "bytes": 41976,
+   "vtx": 1113,
    "gridMod": true,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.05,
-   "minWall": 0.0499,
-   "thick": 0.045,
-   "avgTri": 0.00548,
-   "anglePct": 63,
-   "pieces": 1,
-   "vpt": 1.52,
+   "minEdge": 0,
+   "minWall": 0.025,
+   "thick": 0.0956,
+   "avgTri": 0.00851,
+   "anglePct": 80,
+   "pieces": 2,
+   "vpt": 1.36,
    "cells": [
     "12,3",
     "6,1"
@@ -58047,7 +58046,14 @@
     "metal-iron-dark",
     "stone-masonry-dark"
    ],
-   "thickRel": 0.81
+   "thickRel": 1.96,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.025 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "dungeon-2",
@@ -59635,7 +59641,7 @@
    ],
    "variant": "emace-village/bottle-in-jar",
    "recolourOf": "emace-village/bottle-in-jar",
-   "thickRel": 1.28
+   "thickRel": 1.27
   },
   {
    "kit": "emace-village",
@@ -59681,7 +59687,7 @@
     "cork"
    ],
    "variant": "emace-village/bottle-in-jar",
-   "thickRel": 1.28
+   "thickRel": 1.27
   },
   {
    "kit": "emace-village",
@@ -69029,13 +69035,13 @@
   {
    "kit": "food-pack-2",
    "name": "cheese-block-slice",
-   "hash": "06d36b12b3",
+   "hash": "c9fc338e88",
    "kind": "obj-food-dairy-cheese",
    "size": "s",
    "wdh": [
     0.09,
     0.09,
-    0.014
+    0.007
    ],
    "tris": 28,
    "tpu": 82,
@@ -69047,9 +69053,9 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
-   "minWall": 0.0137,
-   "thick": 0.0916,
-   "avgTri": 0.00075,
+   "minWall": 0.0068,
+   "thick": 0.0577,
+   "avgTri": 0.00066,
    "anglePct": 100,
    "pieces": 1,
    "vpt": 0.57,
@@ -69063,7 +69069,14 @@
     "piece",
     "special-food"
    ],
-   "variant": "food-pack-2/cheese-block"
+   "variant": "food-pack-2/cheese-block",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0068 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "food-pack-2",
@@ -93197,7 +93210,7 @@
     "stone-masonry-mid"
    ],
    "variant": "fs-town/stone-floor-a",
-   "thickRel": 1.15
+   "thickRel": 1.14
   },
   {
    "kit": "fs-town",
@@ -130700,7 +130713,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.67,
    "lint": [
     {
      "level": "warning",
@@ -137378,7 +137391,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 5.12,
+   "thickRel": 4.97,
    "lint": [
     {
      "level": "warning",
@@ -137429,7 +137442,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 5.3,
+   "thickRel": 5.14,
    "lint": [
     {
      "level": "warning",
@@ -137480,7 +137493,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 3.58,
+   "thickRel": 3.47,
    "lint": [
     {
      "level": "warning",
@@ -137532,7 +137545,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 5.32,
+   "thickRel": 5.15,
    "lint": [
     {
      "level": "warning",
@@ -137584,7 +137597,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 5.21,
+   "thickRel": 5.05,
    "lint": [
     {
      "level": "warning",
@@ -137636,7 +137649,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 5.42,
+   "thickRel": 5.25,
    "lint": [
     {
      "level": "warning",
@@ -201017,13 +201030,13 @@
   {
    "kit": "ken-food",
    "name": "cheese-cut",
-   "hash": "2962484c63",
+   "hash": "03b5cf300a",
    "kind": "obj-food-dairy-cheese",
    "size": "s",
    "wdh": [
     0.172,
     0.118,
-    0.015
+    0.009
    ],
    "tris": 160,
    "tpu": 466,
@@ -201035,9 +201048,9 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.007,
-   "minWall": 0.0146,
-   "thick": 0.0879,
-   "avgTri": 0.00029,
+   "minWall": 0.0091,
+   "thick": 0.0691,
+   "avgTri": 0.00026,
    "anglePct": 100,
    "pieces": 1,
    "vpt": 1.15,
@@ -201053,6 +201066,13 @@
     "ken",
     "piece",
     "special-food"
+   ],
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0091 wants min 0.012"
+    }
    ]
   },
   {
@@ -314697,16 +314717,16 @@
   {
    "kit": "m3-base",
    "name": "rose-arch",
-   "hash": "030e33da60",
+   "hash": "90b98db2a0",
    "kind": "str-barrier-fence-gate",
    "size": "m",
    "wdh": [
-    0.532,
-    0.17,
-    1.013
+    0.521,
+    0.16,
+    1.001
    ],
    "tris": 3814,
-   "tpu": 7684,
+   "tpu": 7776,
    "mat": 1,
    "bands": 1,
    "calls": 1,
@@ -314714,11 +314734,11 @@
    "vtx": 4056,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minTube": 0.0413,
-   "minWall": 0.0331,
-   "thick": 0.0757,
-   "avgTri": 0.00022,
+   "minEdge": 0,
+   "minTube": 0.0294,
+   "minWall": 0.022,
+   "thick": 0.0677,
+   "avgTri": 0.00015,
    "anglePct": 0,
    "pieces": 6,
    "vpt": 1.06,
@@ -314733,7 +314753,14 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.72,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.022 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -323465,7 +323492,7 @@
   {
    "kit": "m3-base",
    "name": "wine-jug-01-terracotta",
-   "hash": "fa29d9cd01",
+   "hash": "fb5325d19f",
    "kind": "obj-container-pot-jug",
    "size": "s",
    "wdh": [
@@ -323483,8 +323510,8 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minWall": 0.0117,
-   "thick": 0.2073,
+   "minWall": 0.0112,
+   "thick": 0.2088,
    "avgTri": 0.00017,
    "anglePct": 5,
    "pieces": 1,
@@ -323506,7 +323533,7 @@
   {
    "kit": "m3-base",
    "name": "wine-jug-01",
-   "hash": "72a73a95f4",
+   "hash": "a2519d19dd",
    "kind": "obj-container-pot-jug",
    "size": "s",
    "wdh": [
@@ -323524,8 +323551,8 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minWall": 0.0117,
-   "thick": 0.2073,
+   "minWall": 0.0112,
+   "thick": 0.2088,
    "avgTri": 0.00017,
    "anglePct": 5,
    "pieces": 1,
@@ -338860,7 +338887,7 @@
   {
    "kit": "quat-apocalypse",
    "name": "barrel",
-   "hash": "abe9481105",
+   "hash": "e52eef6c1a",
    "kind": "obj-container-barrel-metal",
    "size": "s",
    "wdh": [
@@ -338873,8 +338900,8 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 35008,
-   "vtx": 895,
+   "bytes": 34304,
+   "vtx": 873,
    "gridMod": true,
    "grounded": true,
    "centered": true,
@@ -338884,7 +338911,7 @@
    "avgTri": 0.00057,
    "anglePct": 25,
    "pieces": 1,
-   "vpt": 1.1,
+   "vpt": 1.08,
    "cells": [
     "6,1",
     "8,0"
@@ -339380,39 +339407,37 @@
   {
    "kit": "quat-apocalypse",
    "name": "dog-shepherd",
-   "hash": "8acce9432a",
+   "hash": "c06fa16d55",
    "kind": "env-fauna-mammal",
    "size": "m",
    "wdh": [
-    0.215,
-    0.668,
-    0.419
+    0.172,
+    0.534,
+    0.335
    ],
-   "tris": 2918,
-   "tpu": 8507,
+   "tris": 2761,
+   "tpu": 8050,
    "mat": 1,
-   "bands": 5,
+   "bands": 4,
    "calls": 1,
-   "bytes": 132680,
-   "vtx": 3553,
+   "bytes": 121400,
+   "vtx": 3230,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0094,
+   "minWall": 0.0079,
    "thick": 0.1275,
-   "avgTri": 0.00028,
+   "avgTri": 0.00018,
    "anglePct": 3,
    "pieces": 37,
-   "vpt": 1.22,
+   "vpt": 1.17,
    "cells": [
     "3,0",
     "0,0",
     "8,0",
-    "1,1",
     "14,3"
    ],
    "colors": [
-    "#21552a",
     "#52301e",
     "#7a3525",
     "#88735f",
@@ -339426,7 +339451,25 @@
     "skin",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.76
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.003,
+     "view": "180/20",
+     "causes": {
+      "open": 0.85,
+      "inverted": 0.15
+     }
+    }
+   ],
+   "thickRel": 0.76,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.3% of view 180/20 over 0.2%: open 85.0%, inverted 15.0%"
+    }
+   ]
   },
   {
    "kit": "quat-apocalypse",
@@ -348799,7 +348842,7 @@
    "kit": "quat-fish",
    "collection": "quat-sea",
    "name": "whale",
-   "hash": "a3a51309a0",
+   "hash": "7b859eb147",
    "kind": "env-fauna-mammal",
    "size": "l",
    "wdh": [
@@ -348824,11 +348867,11 @@
    "vpt": 3,
    "cells": [
     "15,3",
-    "5,2"
+    "0,0"
    ],
    "colors": [
     "#7a8491",
-    "#dbd0b5"
+    "#ca9f6e"
    ],
    "tags": [
     "animation",
@@ -367171,7 +367214,7 @@
    "kit": "quat-ocean",
    "collection": "quat-sea",
    "name": "seal",
-   "hash": "609669f78d",
+   "hash": "c6c5b88ce6",
    "kind": "env-fauna-mammal",
    "size": "m",
    "wdh": [
@@ -367196,14 +367239,13 @@
    "pieces": 1,
    "vpt": 2.14,
    "cells": [
-    "14,3"
+    "2,0"
    ],
    "colors": [
-    "#88735f"
+    "#713e14"
    ],
    "tags": [
-    "qua",
-    "skin"
+    "qua"
    ],
    "thickRel": 0.72
   },
@@ -405011,7 +405053,7 @@
    "kit": "rgp-explosives",
    "collection": "rgp",
    "name": "ammo-crate",
-   "hash": "18b4a7b9d8",
+   "hash": "a829130f8b",
    "kind": "obj-container-crate-ammo",
    "size": "m",
    "wdh": [
@@ -405024,8 +405066,8 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 36660,
-   "vtx": 928,
+   "bytes": 30608,
+   "vtx": 739,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
@@ -405035,7 +405077,7 @@
    "avgTri": 0.00154,
    "anglePct": 80,
    "pieces": 27,
-   "vpt": 1.01,
+   "vpt": 0.81,
    "cells": [
     "14,2",
     "0,0"
@@ -429896,7 +429938,7 @@
   {
    "kit": "styloo-farm",
    "name": "shark",
-   "hash": "b8743907f2",
+   "hash": "a57ab8c3b8",
    "kind": "env-fauna-fish-shark",
    "size": "m",
    "wdh": [
@@ -429921,14 +429963,15 @@
    "pieces": 5,
    "vpt": 0.62,
    "cells": [
-    "15,3",
+    "14,3",
     "6,1"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491"
+    "#88735f"
    ],
    "tags": [
+    "skin",
     "sty"
    ],
    "thickRel": 1.22
@@ -431653,28 +431696,28 @@
   {
    "kit": "styloo-food",
    "name": "cheese-slice",
-   "hash": "e8b9a0cfb5",
+   "hash": "20ae78ec50",
    "kind": "obj-food-dairy-cheese",
    "size": "s",
    "wdh": [
-    0.165,
-    0.17,
-    0.044
+    0.159,
+    0.164,
+    0.038
    ],
    "tris": 146,
    "tpu": 426,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 8764,
+   "bytes": 8760,
    "vtx": 199,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.007,
-   "minWall": 0.0125,
-   "thick": 0.0611,
-   "avgTri": 0.00034,
-   "anglePct": 29,
+   "minEdge": 0.006,
+   "minWall": 0.0068,
+   "thick": 0.0485,
+   "avgTri": 0.0003,
+   "anglePct": 34,
    "pieces": 1,
    "vpt": 1.36,
    "cells": [
@@ -431687,6 +431730,13 @@
     "piece",
     "special-food",
     "sty"
+   ],
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0068 wants min 0.012"
+    }
    ]
   },
   {
@@ -447946,7 +447996,7 @@
   {
    "kit": "taalei-kit",
    "name": "military-truck-winter",
-   "hash": "9f6e53a886",
+   "hash": "febed3553b",
    "kind": "obj-transport-land-road-truck",
    "size": "l",
    "wdh": [
@@ -447957,7 +448007,7 @@
    "tris": 4936,
    "tpu": 1215,
    "mat": 1,
-   "bands": 5,
+   "bands": 4,
    "calls": 1,
    "bytes": 281724,
    "vtx": 7830,
@@ -447975,14 +448025,12 @@
     "13,3",
     "6,1",
     "5,2",
-    "15,3",
-    "14,3"
+    "15,3"
    ],
    "colors": [
     "#3a3e4b",
     "#59534e",
     "#7a8491",
-    "#88735f",
     "#dbd0b5"
    ],
    "tags": [
@@ -447991,7 +448039,7 @@
     "modern",
     "plastic",
     "rubber",
-    "textile-cloth-mid"
+    "textile-cloth-light"
    ],
    "variant": "taalei-kit/military-truck",
    "recolourOf": "taalei-kit/military-truck",
@@ -460117,30 +460165,30 @@
    "kit": "wizp-asia",
    "collection": "wizp-eastern",
    "name": "egg",
-   "hash": "6650d7b40a",
+   "hash": "2a9ec8ba36",
    "kind": "obj-food-egg",
    "size": "s",
    "wdh": [
     0.156,
-    0.156,
+    0.157,
     0.202
    ],
-   "tris": 192,
-   "tpu": 560,
+   "tris": 216,
+   "tpu": 630,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 5788,
-   "vtx": 102,
+   "bytes": 7212,
+   "vtx": 142,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.02,
+   "minEdge": 0.011,
    "minWall": 0.1538,
-   "thick": 0.2805,
-   "avgTri": 0.00049,
-   "anglePct": 6,
-   "pieces": 1,
-   "vpt": 0.53,
+   "thick": 0.2789,
+   "avgTri": 0.00046,
+   "anglePct": 5,
+   "pieces": 8,
+   "vpt": 0.66,
    "cells": [
     "5,2"
    ],
@@ -460153,7 +460201,7 @@
     "special-food",
     "wizp"
    ],
-   "thickRel": 1.01
+   "thickRel": 1
   },
   {
    "kit": "wizp-asia",
@@ -465516,7 +465564,7 @@
     "wizp"
    ],
    "variant": "wizp-grave/floor-tile-a",
-   "thickRel": 1.11
+   "thickRel": 1.1
   },
   {
    "kit": "wizp-grave",
