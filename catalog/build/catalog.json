@@ -3249,7 +3249,8 @@
    },
    "scales": {
     "1.304": 2,
-    "1.605": 51,
+    "1.605": 49,
+    "1.252": 2,
     "2.006": 15,
     "2.146": 1,
     "1.4": 1
@@ -3572,7 +3573,7 @@
     "The Base Mesh Kitbash": 46
    },
    "scales": {
-    "0.87": 818,
+    "0.87": 816,
     "0.5336": 1,
     "0.5936": 1,
     "0.5359": 1,
@@ -3589,6 +3590,7 @@
     "0.9283": 2,
     "0.5371": 1,
     "0.6225": 1,
+    "0.3306": 1,
     "0.8499": 1,
     "0.6525": 4,
     "none": 2,
@@ -3625,6 +3627,7 @@
     "0.794": 1,
     "0.8785": 1,
     "0.3332": 1,
+    "0.3828": 1,
     "0.8482": 1,
     "0.6699": 1,
     "1.087": 1,
@@ -3653,9 +3656,10 @@
     "Makeup Assets": 23
    },
    "scales": {
-    "0.0088": 19,
+    "0.0088": 18,
     "0.008509": 1,
     "0.01702": 1,
+    "0.006248": 1,
     "0.00753": 2
    },
    "smooth": {
@@ -3841,7 +3845,7 @@
    },
    "scales": {
     "0.007754": 51,
-    "0.00701": 1,
+    "0.005538": 1,
     "0.006442": 1,
     "0.01178": 1,
     "0.009001": 1,
@@ -5142,8 +5146,8 @@
    },
    "scales": {
     "0.005": 24,
-    "0.004801": 1,
-    "0.004832": 1,
+    "0.003361": 1,
+    "0.003382": 1,
     "0.00575": 2
    },
    "smooth": {
@@ -5289,7 +5293,7 @@
     "Studio Time: Recording Studio Props": 5
    },
    "scales": {
-    "0.5": 112,
+    "0.5": 111,
     "0.6687": 1,
     "0.5141": 1,
     "0.4875": 1,
@@ -5302,6 +5306,7 @@
     "0.4243": 1,
     "0.3424": 1,
     "0.515": 1,
+    "0.715": 1,
     "0.61": 3,
     "0.4793": 1
    },
@@ -5577,7 +5582,8 @@
       "No Diving: Municipal Pool Props": 10
      },
      "scales": {
-      "0.5": 7,
+      "0.715": 1,
+      "0.5": 6,
       "0.61": 3
      },
      "smooth": {
@@ -5858,7 +5864,8 @@
     "Tiny Planes": 21
    },
    "scales": {
-    "0.003": 21
+    "0.003": 15,
+    "0.00558": 6
    },
    "smooth": {
     "smooth": 21
@@ -5954,7 +5961,7 @@
     "Scythian Decoration": 1
    },
    "scales": {
-    "1": 28,
+    "1": 25,
     "1.6": 1,
     "0.77": 8,
     "none": 5,
@@ -5978,6 +5985,7 @@
     "0.605": 1,
     "0.968": 1,
     "0.38": 3,
+    "0.58": 3,
     "0.303": 4,
     "0.35": 3,
     "0.88": 1,
@@ -32699,7 +32707,7 @@
    "name": "Small",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 4350,
+   "count": 4352,
    "derived": true
   },
   {
@@ -32707,7 +32715,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 3622,
+   "count": 3617,
    "derived": true
   },
   {
@@ -32715,7 +32723,7 @@
    "name": "Large",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 1336,
+   "count": 1339,
    "derived": true
   },
   {
@@ -250607,13 +250615,13 @@
   {
    "kit": "ken-survival",
    "name": "box-large-open",
-   "hash": "3bc8a20f73",
+   "hash": "7f52cea702",
    "kind": "obj-container-crate-cardboard",
    "size": "m",
    "wdh": [
-    0.401,
-    0.803,
-    0.496
+    0.313,
+    0.626,
+    0.387
    ],
    "tris": 168,
    "tpu": 490,
@@ -250624,10 +250632,10 @@
    "vtx": 200,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.006,
-   "minWall": 0.0062,
-   "thick": 0.1283,
-   "avgTri": 0.0167,
+   "minEdge": 0.005,
+   "minWall": 0.0048,
+   "thick": 0.1282,
+   "avgTri": 0.01016,
    "anglePct": 64,
    "pieces": 3,
    "vpt": 1.19,
@@ -250645,18 +250653,25 @@
     "paper-sheet"
    ],
    "variant": "ken-survival/box-large",
-   "thickRel": 0.6
+   "thickRel": 0.6,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0048 wants min 0.006"
+    }
+   ]
   },
   {
    "kit": "ken-survival",
    "name": "box-large",
-   "hash": "0b8d1241f8",
+   "hash": "ff8171c16c",
    "kind": "obj-container-crate-cardboard",
    "size": "m",
    "wdh": [
-    0.401,
-    0.803,
-    0.401
+    0.313,
+    0.626,
+    0.313
    ],
    "tris": 116,
    "tpu": 338,
@@ -250667,10 +250682,10 @@
    "vtx": 144,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.028,
-   "minWall": 0.3611,
-   "thick": 0.3148,
-   "avgTri": 0.01331,
+   "minEdge": 0.022,
+   "minWall": 0.2816,
+   "thick": 0.3144,
+   "avgTri": 0.0081,
    "anglePct": 67,
    "pieces": 1,
    "vpt": 1.24,
@@ -290734,28 +290749,28 @@
   {
    "kit": "m3-base",
    "name": "cigarette-packet",
-   "hash": "7cc504fe1c",
+   "hash": "7ad9eddc05",
    "kind": "obj-equipment-pocketitem",
    "size": "s",
    "wdh": [
-    0.131,
-    0.084,
-    0.207
+    0.05,
+    0.032,
+    0.079
    ],
    "tris": 1762,
    "tpu": 5137,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 129940,
+   "bytes": 129944,
    "vtx": 3681,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minTube": 0.0155,
-   "minWall": 0.0087,
+   "minEdge": 0,
+   "minTube": 0.0059,
+   "minWall": 0.0033,
    "thick": 0.1819,
-   "avgTri": 0.00013,
+   "avgTri": 0.00002,
    "anglePct": 55,
    "pieces": 21,
    "vpt": 2.09,
@@ -290774,7 +290789,24 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 1.48
+   "thickRel": 1.48,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 0.079 under min 0.2 (obj-equipment-pocketitem)"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minTube 0.0059 wants min 0.006"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0033 wants min 0.006"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -321589,28 +321621,28 @@
   {
    "kit": "m3-base",
    "name": "vintage-crutch",
-   "hash": "4d58886cdb",
+   "hash": "8ae32a0df3",
    "kind": "obj-equipment-apparel",
    "size": "m",
    "wdh": [
-    0.182,
-    0.048,
-    1.258
+    0.08,
+    0.021,
+    0.554
    ],
    "tris": 240,
-   "tpu": 389,
+   "tpu": 700,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 9468,
+   "bytes": 9476,
    "vtx": 203,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
-   "minTube": 0.0278,
-   "minWall": 0.0201,
-   "thick": 0.2474,
-   "avgTri": 0.00116,
+   "minEdge": 0.002,
+   "minTube": 0.0122,
+   "minWall": 0.0088,
+   "thick": 0.2467,
+   "avgTri": 0.00022,
    "anglePct": 13,
    "pieces": 3,
    "vpt": 0.85,
@@ -321628,7 +321660,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 2.34
+   "thickRel": 2.33
   },
   {
    "kit": "m3-base",
@@ -324959,13 +324991,13 @@
   {
    "kit": "makeup",
    "name": "lotion-pump-large",
-   "hash": "e43129d2a1",
+   "hash": "89889bf7b5",
    "kind": "obj-container-bottle-pump",
    "size": "s",
    "wdh": [
-    0.119,
-    0.103,
-    0.382
+    0.085,
+    0.073,
+    0.271
    ],
    "tris": 316,
    "tpu": 921,
@@ -324977,10 +325009,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minTube": 0.0989,
-   "minWall": 0.0066,
+   "minTube": 0.0702,
+   "minWall": 0.0047,
    "thick": 0.3002,
-   "avgTri": 0.00039,
+   "avgTri": 0.0002,
    "anglePct": 13,
    "pieces": 7,
    "vpt": 0.91,
@@ -324999,7 +325031,14 @@
     "plastic"
    ],
    "variant": "makeup/lotion-pump-large",
-   "thickRel": 1.07
+   "thickRel": 1.07,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0047 wants min 0.006"
+    }
+   ]
   },
   {
    "kit": "makeup",
@@ -336055,13 +336094,13 @@
   {
    "kit": "props",
    "name": "barrel-a",
-   "hash": "dac3cb456a",
+   "hash": "6f7e350c31",
    "kind": "obj-container-barrel-wood",
    "size": "m",
    "wdh": [
-    0.568,
-    0.568,
-    0.697
+    0.449,
+    0.449,
+    0.551
    ],
    "tris": 428,
    "tpu": 1248,
@@ -336072,10 +336111,10 @@
    "vtx": 384,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.015,
-   "minWall": 0.568,
-   "thick": 0.2815,
-   "avgTri": 0.00392,
+   "minEdge": 0.012,
+   "minWall": 0.4487,
+   "thick": 0.2817,
+   "avgTri": 0.00245,
    "anglePct": 50,
    "pieces": 1,
    "vpt": 0.9,
@@ -413994,13 +414033,13 @@
   {
    "kit": "rgp-props",
    "name": "bag-1-c",
-   "hash": "a8585de85b",
+   "hash": "9b599e0b8d",
    "kind": "obj-container-bag-sack",
-   "size": "m",
+   "size": "s",
    "wdh": [
-    0.598,
-    0.52,
-    0.565
+    0.418,
+    0.364,
+    0.396
    ],
    "tris": 196,
    "tpu": 571,
@@ -414011,10 +414050,10 @@
    "vtx": 430,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.01,
-   "minWall": 0.4993,
+   "minEdge": 0.007,
+   "minWall": 0.3495,
    "thick": 0.2327,
-   "avgTri": 0.00509,
+   "avgTri": 0.00249,
    "anglePct": 12,
    "pieces": 1,
    "vpt": 2.19,
@@ -414080,13 +414119,13 @@
   {
    "kit": "rgp-props",
    "name": "bag-3-c",
-   "hash": "1f767ece4f",
+   "hash": "c5c6367763",
    "kind": "obj-container-bag-sack",
-   "size": "m",
+   "size": "s",
    "wdh": [
-    0.488,
-    0.421,
-    0.598
+    0.342,
+    0.294,
+    0.419
    ],
    "tris": 158,
    "tpu": 461,
@@ -414097,10 +414136,10 @@
    "vtx": 337,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.011,
-   "minWall": 0.3993,
+   "minEdge": 0.008,
+   "minWall": 0.2795,
    "thick": 0.2378,
-   "avgTri": 0.00508,
+   "avgTri": 0.00249,
    "anglePct": 8,
    "pieces": 1,
    "vpt": 2.13,
@@ -424699,28 +424738,28 @@
    "kit": "sq-pool",
    "collection": "sq-props",
    "name": "changing-stall",
-   "hash": "e00577e94d",
+   "hash": "aa02297c39",
    "kind": "obj-furnishing-bathroom",
    "size": "m",
    "wdh": [
-    0.42,
-    0.486,
-    0.644
+    0.6,
+    0.695,
+    0.921
    ],
    "tris": 544,
-   "tpu": 1586,
+   "tpu": 1205,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 43300,
+   "bytes": 43304,
    "vtx": 1203,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.006,
-   "minTube": 0.0438,
-   "minWall": 0.0376,
+   "minEdge": 0.009,
+   "minTube": 0.0626,
+   "minWall": 0.0537,
    "thick": 0.0972,
-   "avgTri": 0.00401,
+   "avgTri": 0.00821,
    "anglePct": 63,
    "pieces": 17,
    "vpt": 2.21,
@@ -424742,7 +424781,14 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.8,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 0.921 over max 0.7 (obj-furnishing-bathroom)"
+    }
+   ]
   },
   {
    "kit": "sq-pool",
@@ -437222,28 +437268,28 @@
   {
    "kit": "styloo-planes",
    "name": "plane-stylized-amber-anim",
-   "hash": "f470a16232",
+   "hash": "ee21108d23",
    "kind": "obj-transport-air-plane",
-   "size": "m",
+   "size": "l",
    "wdh": [
-    1.33,
-    1.308,
-    0.727
+    2.473,
+    2.433,
+    1.351
    ],
    "tris": 3464,
-   "tpu": 2739,
+   "tpu": 426,
    "mat": 1,
    "bands": 5,
    "calls": 2,
-   "bytes": 170348,
+   "bytes": 170372,
    "vtx": 4581,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0265,
-   "minWall": 0.0096,
+   "minTube": 0.0493,
+   "minWall": 0.0178,
    "thick": 0.1101,
-   "avgTri": 0.00072,
+   "avgTri": 0.00248,
    "anglePct": 8,
    "pieces": 38,
    "vpt": 1.32,
@@ -437278,28 +437324,28 @@
   {
    "kit": "styloo-planes",
    "name": "plane-stylized-amber",
-   "hash": "29ce4d5cde",
+   "hash": "db74c5964a",
    "kind": "obj-transport-air-plane",
-   "size": "m",
+   "size": "l",
    "wdh": [
-    1.33,
-    1.311,
-    0.727
+    2.473,
+    2.439,
+    1.351
    ],
    "tris": 3338,
-   "tpu": 2633,
+   "tpu": 410,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 167472,
+   "bytes": 167476,
    "vtx": 4561,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0234,
-   "minWall": 0.0104,
+   "minTube": 0.0436,
+   "minWall": 0.0195,
    "thick": 0.1096,
-   "avgTri": 0.00072,
+   "avgTri": 0.0025,
    "anglePct": 4,
    "pieces": 37,
    "vpt": 1.37,
@@ -437331,28 +437377,28 @@
   {
    "kit": "styloo-planes",
    "name": "plane-stylized-anim",
-   "hash": "f2bcc844c9",
+   "hash": "af7dce7324",
    "kind": "obj-transport-air-plane",
-   "size": "m",
+   "size": "l",
    "wdh": [
-    1.33,
-    1.31,
-    0.727
+    2.473,
+    2.437,
+    1.351
    ],
    "tris": 3644,
-   "tpu": 2877,
+   "tpu": 448,
    "mat": 1,
    "bands": 5,
    "calls": 2,
-   "bytes": 175820,
+   "bytes": 175840,
    "vtx": 4719,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0268,
-   "minWall": 0.0094,
+   "minTube": 0.0498,
+   "minWall": 0.0175,
    "thick": 0.11,
-   "avgTri": 0.00068,
+   "avgTri": 0.00236,
    "anglePct": 10,
    "pieces": 38,
    "vpt": 1.3,
@@ -437387,28 +437433,28 @@
   {
    "kit": "styloo-planes",
    "name": "plane-stylized-sienna-anim",
-   "hash": "5b8aea4ca5",
+   "hash": "bc27c7c331",
    "kind": "obj-transport-air-plane",
-   "size": "m",
+   "size": "l",
    "wdh": [
-    1.33,
-    1.31,
-    0.727
+    2.473,
+    2.437,
+    1.351
    ],
    "tris": 3467,
-   "tpu": 2737,
+   "tpu": 426,
    "mat": 1,
    "bands": 4,
    "calls": 2,
-   "bytes": 170208,
+   "bytes": 170232,
    "vtx": 4576,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.025,
-   "minWall": 0.0205,
-   "thick": 0.1099,
-   "avgTri": 0.00072,
+   "minTube": 0.0462,
+   "minWall": 0.0382,
+   "thick": 0.1098,
+   "avgTri": 0.00248,
    "anglePct": 7,
    "pieces": 37,
    "vpt": 1.32,
@@ -437441,28 +437487,28 @@
   {
    "kit": "styloo-planes",
    "name": "plane-stylized-sienna",
-   "hash": "123ec39ce2",
+   "hash": "9645365006",
    "kind": "obj-transport-air-plane",
-   "size": "m",
+   "size": "l",
    "wdh": [
-    1.33,
-    1.308,
-    0.728
+    2.473,
+    2.433,
+    1.353
    ],
    "tris": 3219,
-   "tpu": 2542,
+   "tpu": 395,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 159620,
+   "bytes": 159624,
    "vtx": 4338,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0249,
-   "minWall": 0.0118,
+   "minTube": 0.0464,
+   "minWall": 0.022,
    "thick": 0.1099,
-   "avgTri": 0.00074,
+   "avgTri": 0.00254,
    "anglePct": 5,
    "pieces": 37,
    "vpt": 1.35,
@@ -437492,16 +437538,16 @@
   {
    "kit": "styloo-planes",
    "name": "plane-stylized",
-   "hash": "25502c71cd",
+   "hash": "8aaeff88c5",
    "kind": "obj-transport-air-plane",
-   "size": "m",
+   "size": "l",
    "wdh": [
-    1.33,
-    1.311,
-    0.726
+    2.473,
+    2.439,
+    1.35
    ],
    "tris": 3534,
-   "tpu": 2792,
+   "tpu": 434,
    "mat": 1,
    "bands": 5,
    "calls": 1,
@@ -437510,10 +437556,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0265,
-   "minWall": 0.0121,
+   "minTube": 0.0493,
+   "minWall": 0.0226,
    "thick": 0.1096,
-   "avgTri": 0.00067,
+   "avgTri": 0.00231,
    "anglePct": 4,
    "pieces": 37,
    "vpt": 1.3,
@@ -447487,27 +447533,27 @@
   {
    "kit": "taalei-kit",
    "name": "movie-camera-studio",
-   "hash": "52cad53c07",
+   "hash": "bceb0bd0b5",
    "kind": "obj-device-electronics-camera",
-   "size": "l",
+   "size": "m",
    "wdh": [
-    0.719,
-    0.82,
-    1.765
+    0.417,
+    0.476,
+    1.024
    ],
    "tris": 3364,
-   "tpu": 3233,
+   "tpu": 6704,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 159896,
+   "bytes": 159900,
    "vtx": 4319,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0497,
+   "minWall": 0.0288,
    "thick": 0.137,
-   "avgTri": 0.00094,
+   "avgTri": 0.00032,
    "anglePct": 58,
    "pieces": 1,
    "vpt": 1.28,
@@ -447536,27 +447582,27 @@
   {
    "kit": "taalei-kit",
    "name": "movie-camera-tripod",
-   "hash": "fee97d245f",
+   "hash": "cf6fbc182f",
    "kind": "obj-device-electronics-camera",
-   "size": "l",
+   "size": "m",
    "wdh": [
-    0.936,
-    0.862,
-    1.595
+    0.543,
+    0.5,
+    0.925
    ],
    "tris": 2782,
-   "tpu": 2162,
+   "tpu": 6138,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 132212,
+   "bytes": 132216,
    "vtx": 3563,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minWall": 0.0277,
+   "minEdge": 0,
+   "minWall": 0.016,
    "thick": 0.1179,
-   "avgTri": 0.00099,
+   "avgTri": 0.00033,
    "anglePct": 50,
    "pieces": 1,
    "vpt": 1.28,
@@ -447583,32 +447629,40 @@
     "wood-dark"
    ],
    "variant": "taalei-kit/movie-camera",
-   "thickRel": 0.72
+   "thickRel": 0.72,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.016 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
    "name": "movie-camera",
-   "hash": "e7256eadc4",
+   "hash": "e3dc959a4f",
    "kind": "obj-device-electronics-camera",
-   "size": "l",
+   "size": "m",
    "wdh": [
-    0.885,
-    0.855,
-    1.545
+    0.513,
+    0.496,
+    0.896
    ],
    "tris": 2610,
-   "tpu": 2233,
+   "tpu": 5945,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 127740,
+   "bytes": 127748,
    "vtx": 3456,
+   "gridMod": true,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.065,
-   "thick": 0.1187,
-   "avgTri": 0.0008,
+   "minWall": 0.0377,
+   "thick": 0.1188,
+   "avgTri": 0.00027,
    "anglePct": 44,
    "pieces": 1,
    "vpt": 1.32,
