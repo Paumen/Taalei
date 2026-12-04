@@ -81,7 +81,7 @@ retune there, the saved values are in its db collection knobs, doc current):
   --brick-debug 1      write each brick in a loud colour instead of its tone;
                        2: one loud colour per sixth of the range, or per stone of
                        --brick-stones, lightest first:
-                       magenta, teal, lime, amber, azure, hunter, terracotta;
+                       sienna, moss, ivory, amber, azure, hunter, terracotta;
                        3: as 1, and lists each brick's number and world bounds
   --min <t> --max <t>  0.03 1
   --flat 1             give the stone flat faces, for models with smooth normals
@@ -616,7 +616,7 @@ function shade(file) {
       return Math.max(opt.min, Math.min(opt.max, tone));
     });
     if (bi && opt.brickDebug) {
-      const LOUD = ['9,0', '10,0', '11,0', '6,0', '4,2', '1,1', '5,0'];
+      const LOUD = ['8,0', '3,1', '5,2', '6,0', '4,2', '1,1', '5,0'];
       if (opt.brickDebug === 2) { t.cell = LOUD[opt.brickStones ? stones.length - 1 - bi.stone : bi.level]; t.tones = t.tones.map(() => 0.35); } else {
         t.cell = LOUD[bi.n % LOUD.length];
         t.tones = t.tones.map(() => 0.2 + 0.3 * (Math.floor(bi.n / LOUD.length) % 3));
