@@ -750,6 +750,7 @@ summary:focus-visible{outline:2px solid var(--lin);outline-offset:2px}
     <span aria-current="page">Info</span>
     <a href="swipe.html">Swipe</a>
     <a href="lint.html">Lint</a>
+    <a href="flagged.html">Flagged</a>
     <a href="tbd.html">TBD</a>
     <a href="../../scenes/view.html">Scenes</a>
   </nav>
