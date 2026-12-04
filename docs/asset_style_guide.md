@@ -175,6 +175,8 @@ A `scale-small` or `scale-big` model is held to its kind's `scale` in `lint/kind
 
 Past a limit by no more than `warnBand` is a warning; further is an error.
 
+Every kind with models sets a min and a max of its measure. Limit values sit on steps: 0.05 below 0.5, 0.1 from 0.5 to 1, 0.2 from 1 to 2, 0.5 from 2 up. A kind for one thing of a standard real-life size takes the narrowest such range that holds three quarters of its models, and a single step when that range is wider than ×1.6. Any other object kind with ten or more models takes the narrowest range, at least ×1.5 wide, that holds nine in ten of them. Mixed kinds and all remaining kinds take the range that holds all their models, at least ×1.5 wide. A `scale` value whose models do not fit the multiplied limits is set as limits of its own.
+
 Run `node lint/size.mjs` for extents and kit sizes, `node lint/tpu.mjs` for the tri budget.
 
 ### 2.4 Boxes and part counts
