@@ -2,7 +2,7 @@ import { renderTagEditor, effectiveKind } from './tag-edits.js?v=6b031f2bd9';
 import { makeChipStrip, layoutChips, syncChips, showChipState as showState, chipName, nextState } from './chiprij.js?v=50bdb27530';
 import { colorSwatches, setBands } from './color-edits.js?v=06777eaf97';
 import { renderCommentBox } from './comments.js?v=99a5550112';
-import { isFlagged } from './flags.js?v=c1424a703a';
+import { isFlagged, setFlag } from './flags.js?v=c1424a703a';
 import { mountExtractBar, setPageParts, downloadExtract } from './extract.js?v=0794733140';
 import { stamped } from './stamps.js?v=04e3ee3113';
 import {
@@ -49,6 +49,15 @@ const SOURCES = {
     key: 'lint',
     onlyLint: true,
     labels: { links: 'Retag', rechts: 'Add tag', omhoog: 'Flag rescale', omlaag: 'TBD' },
+  },
+  flagged: {
+    file: '../build/catalog.json',
+    title: 'Swipe the flagged',
+    key: 'flagged',
+    onlyFlagged: true,
+    unflag: 'links',
+    empty: 'No flagged models in this browser.',
+    labels: { links: 'Unflag', rechts: 'Keep flag' },
   },
 };
 
@@ -235,7 +244,7 @@ function updateSummary() {
   refreshExtract();
   const total = state.order.length;
   if (!total) {
-    summary.textContent = 'No models in this selection — adjust the settings.';
+    summary.textContent = SOURCE.empty ?? 'No models in this selection — adjust the settings.';
     return;
   }
   const done = state.choices.length;
@@ -753,6 +762,7 @@ function choose(direction) {
   const card = stack.querySelector('.swipe-kaart[data-diepte="0"]:not(.weg)');
   state.choices.push({ id, direction });
   save();
+  if (direction === SOURCE.unflag) setFlag(id, false);
 
   if (card) {
     card.classList.add('weg');
@@ -769,7 +779,8 @@ function choose(direction) {
 function undo(id) {
   const index = id ? state.choices.findLastIndex((k) => k.id === id) : state.choices.length - 1;
   if (index === -1) return;
-  state.choices.splice(index, 1);
+  const [undone] = state.choices.splice(index, 1);
+  if (undone.direction === SOURCE.unflag) setFlag(undone.id, true);
   save();
   stack.replaceChildren();
   if (results.hidden) drawDeck();
@@ -923,6 +934,7 @@ async function start() {
   for (const model of data.models) hydrate(model, modelPath);
 
   if (SOURCE.onlyLint) data.models = data.models.filter((m) => m.lint?.length);
+  if (SOURCE.onlyFlagged) data.models = data.models.filter((m) => isFlagged(m.id));
   if (LIST_PARAM) {
     const list = await fetch(`../data/lists/${LIST_PARAM}.json`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : []));
     for (const entry of list) {
@@ -1020,6 +1032,7 @@ async function start() {
   el('#download-csv').addEventListener('click', exportCsv);
   el('#wis-alles').addEventListener('click', () => {
     if (!confirm('Clear all choices?')) return;
+    for (const k of state.choices) if (k.direction === SOURCE.unflag) setFlag(k.id, true);
     state.choices = [];
     save();
     drawResults();
