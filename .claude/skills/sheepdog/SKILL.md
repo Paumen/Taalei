@@ -67,8 +67,8 @@ say how bands and tags work. The agents get both as reading.
        node tools/review/review.mjs brief
 
    Doubted changes carry their `why`; tag-only changes not doubted stay
-   off the page. Build, publish the page as
-   an artifact and link it in the PR.
+   off the page. Build it and publish it on the shared review artifact
+   (review skill, §2); link it in the PR.
 
 8. Report to the PO: the kinds, changes made and doubted per kind, the
    agents' notes (`notes` in the log) and the review link.
@@ -93,12 +93,13 @@ move a model to another kind of it.
 Read the review page's verdicts (review skill, §3), save them to the
 scratchpad and:
 
-    node tools/review/review.mjs apply <verdicts>
-    node tools/sheepdog/sheepdog.mjs verdicts --file <verdicts>
+    node tools/review/review.mjs apply <verdicts> --review "Sheepdog <run>"
+    node tools/sheepdog/sheepdog.mjs verdicts --file <verdicts> --run <run>
 
 Revert and retry put the model back as it was before its run, file and tags,
-and log every change on it `nok`; keep, keep but, relax and other log `ok`;
-later stays open. Do the work `apply` prints, then rebuild per
+and log its open changes in that run `nok`; keep, keep but, relax and other log
+`ok`; later stays open. Changes of other runs are left alone, so tag-only
+changes that never went on a page stay unjudged. Do the work `apply` prints, then rebuild per
 `catalog-assets` §6 except `build-lists`, commit and push on the same branch.
 
 `brief` folds the verdicts into the next run's briefs: changes judged nok
