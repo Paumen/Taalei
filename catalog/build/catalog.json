@@ -53,8 +53,8 @@
     "0.00153": 1
    },
    "smooth": {
-    "smooth": 83,
-    "none": 1
+    "smooth": 82,
+    "none": 2
    },
    "members": [
     {
@@ -96,7 +96,8 @@
       "0.006525": 1
      },
      "smooth": {
-      "smooth": 8
+      "smooth": 7,
+      "none": 1
      }
     },
     {
@@ -26586,7 +26587,7 @@
    "name": "Glass",
    "type": "material",
    "description": "Glass vessels: bottles, jars, vials, potions, drinking glasses. Other glass carries a subtype.",
-   "count": 133,
+   "count": 137,
    "parent": "mineral"
   },
   {
@@ -26594,7 +26595,7 @@
    "name": "Clear glass",
    "type": "material",
    "description": "Clear glass: windows, panes, goggles and clear lenses, visors, car windows, glass tables and domes.",
-   "count": 586,
+   "count": 582,
    "parent": "glass"
   },
   {
@@ -26641,7 +26642,7 @@
    "name": "Wood light",
    "type": "material",
    "description": "Light wood: planks, boards, signs, staves, cut log faces, plank floors.",
-   "count": 807,
+   "count": 808,
    "parent": "wood"
   },
   {
@@ -39107,7 +39108,7 @@
    "kit": "3dm-city-2",
    "collection": "3dm",
    "name": "parking-meter",
-   "hash": "486e84abaf",
+   "hash": "f51423d5c8",
    "kind": "obj-device-electronics-vending",
    "size": "m",
    "wdh": [
@@ -39118,10 +39119,10 @@
    "tris": 674,
    "tpu": 1900,
    "mat": 1,
-   "bands": 4,
+   "bands": 5,
    "calls": 1,
-   "bytes": 35388,
-   "vtx": 931,
+   "bytes": 55744,
+   "vtx": 1567,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
@@ -39130,15 +39131,17 @@
    "avgTri": 0.00189,
    "anglePct": 85,
    "pieces": 8,
-   "vpt": 1.38,
+   "vpt": 2.32,
    "cells": [
     "15,3",
-    "6,1",
     "6,0",
+    "6,1",
+    "13,3",
     "5,2"
    ],
    "colors": [
     "#3a3e4b",
+    "#59534e",
     "#7a8491",
     "#dbd0b5",
     "#f1a63b"
@@ -98938,7 +98941,7 @@
   {
    "kit": "household",
    "name": "pencil-cup",
-   "hash": "a2e0c6e1e9",
+   "hash": "2653db6374",
    "kind": "obj-equipment-tool-stationery-holder",
    "size": "s",
    "wdh": [
@@ -98946,35 +98949,39 @@
     0.085,
     0.168
    ],
-   "tris": 502,
-   "tpu": 1464,
+   "tris": 526,
+   "tpu": 1534,
    "mat": 1,
-   "bands": 5,
+   "bands": 7,
    "calls": 1,
-   "bytes": 34144,
-   "vtx": 926,
+   "bytes": 29772,
+   "vtx": 785,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0077,
    "minWall": 0.0066,
    "thick": 0.1069,
-   "avgTri": 0.00014,
+   "avgTri": 0.00013,
    "anglePct": 9,
    "pieces": 9,
-   "vpt": 1.84,
+   "vpt": 1.49,
    "cells": [
-    "15,3",
     "8,0",
     "6,0",
     "4,2",
-    "5,0"
+    "5,0",
+    "15,3",
+    "13,3",
+    "0,0"
    ],
    "colors": [
     "#1564a4",
+    "#59534e",
     "#7a3525",
     "#7a8491",
     "#c8714b",
+    "#ca9f6e",
     "#f1a63b"
    ],
    "tags": [
@@ -98982,9 +98989,17 @@
     "ct",
     "metal-steel",
     "modern",
-    "plastic"
+    "plastic",
+    "wood-light"
    ],
-   "thickRel": 0.55
+   "thickRel": 0.55,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G13 bands 7 wants max 5"
+    }
+   ]
   },
   {
    "kit": "household",
@@ -221063,7 +221078,7 @@
    "kit": "ken-market",
    "collection": "ken-mini",
    "name": "gacha-machine",
-   "hash": "b382af1742",
+   "hash": "f11488d5ef",
    "kind": "obj-device-electronics-vending",
    "size": "m",
    "wdh": [
@@ -221073,11 +221088,11 @@
    ],
    "tris": 778,
    "tpu": 1810,
-   "mat": 1,
+   "mat": 2,
    "bands": 6,
-   "calls": 1,
-   "bytes": 40688,
-   "vtx": 1079,
+   "calls": 2,
+   "bytes": 36708,
+   "vtx": 944,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
@@ -221086,7 +221101,7 @@
    "avgTri": 0.00228,
    "anglePct": 29,
    "pieces": 13,
-   "vpt": 1.39,
+   "vpt": 1.21,
    "cells": [
     "15,3",
     "13,3",
@@ -221101,15 +221116,18 @@
     "#7a8491",
     "#b5d5e3",
     "#dbd0b5",
+    "#e7e7e7",
     "#f1a63b"
    ],
    "tags": [
-    "glass-clear",
+    "glass",
     "ken",
     "metal-steel",
     "modern",
     "plastic"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 1.01
   },
   {
@@ -316235,7 +316253,7 @@
   {
    "kit": "m3-base",
    "name": "saw",
-   "hash": "6d684d0f2e",
+   "hash": "ddd455a435",
    "kind": "obj-equipment-tool-hand-saw",
    "size": "s",
    "wdh": [
@@ -316248,8 +316266,8 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 40372,
-   "vtx": 1058,
+   "bytes": 49972,
+   "vtx": 1358,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
@@ -316259,10 +316277,10 @@
    "avgTri": 0.00009,
    "anglePct": 61,
    "pieces": 5,
-   "vpt": 1.27,
+   "vpt": 1.63,
    "cells": [
-    "0,0",
-    "15,3"
+    "15,3",
+    "0,0"
    ],
    "colors": [
     "#7a8491",
@@ -395783,7 +395801,7 @@
   {
    "kit": "quat-textured",
    "name": "sign-bookshop",
-   "hash": "2072e9c277",
+   "hash": "e08c08d911",
    "kind": "str-fixture-marker-sign-lettering",
    "size": "m",
    "wdh": [
@@ -395791,13 +395809,13 @@
     0.272,
     0.595
    ],
-   "tris": 1824,
-   "tpu": 5318,
+   "tris": 1856,
+   "tpu": 5411,
    "mat": 1,
-   "bands": 5,
+   "bands": 6,
    "calls": 1,
-   "bytes": 87136,
-   "vtx": 2331,
+   "bytes": 88864,
+   "vtx": 2379,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
@@ -395806,21 +395824,23 @@
    "thick": 0.1318,
    "avgTri": 0.00092,
    "anglePct": 78,
-   "pieces": 24,
+   "pieces": 28,
    "vpt": 1.28,
    "cells": [
     "0,0",
     "1,1",
     "2,0",
     "8,0",
-    "5,2"
+    "5,2",
+    "6,0"
    ],
    "colors": [
     "#21552a",
     "#713e14",
     "#7a3525",
     "#ca9f6e",
-    "#dbd0b5"
+    "#dbd0b5",
+    "#f1a63b"
    ],
    "tags": [
     "comp",
@@ -395835,7 +395855,12 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 5318 over max 5000 (str)"
+     "text": "tpu 5411 over max 5000 (str)"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G13 bands 6 wants max 5"
     }
    ]
   },
@@ -402941,7 +402966,7 @@
   {
    "kit": "rgp-asia",
    "name": "lantern-paper-a",
-   "hash": "9da5e9abea",
+   "hash": "b0c061a37e",
    "kind": "obj-furnishing-light-lantern",
    "size": "s",
    "wdh": [
@@ -402952,10 +402977,10 @@
    "tris": 672,
    "tpu": 1959,
    "mat": 1,
-   "bands": 2,
+   "bands": 3,
    "calls": 1,
-   "bytes": 22480,
-   "vtx": 531,
+   "bytes": 28240,
+   "vtx": 711,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
@@ -402965,12 +402990,14 @@
    "avgTri": 0.00017,
    "anglePct": 18,
    "pieces": 20,
-   "vpt": 0.79,
+   "vpt": 1.06,
    "cells": [
     "6,0",
+    "8,0",
     "14,2"
    ],
    "colors": [
+    "#7a3525",
     "#907a66",
     "#f1a63b"
    ],
@@ -447745,7 +447772,7 @@
   {
    "kit": "taalei-kit",
    "name": "ice-cream-cart-deluxe",
-   "hash": "71abc14f38",
+   "hash": "342c282e19",
    "kind": "obj-transport-land-cart-small",
    "size": "m",
    "wdh": [
@@ -447755,11 +447782,11 @@
    ],
    "tris": 3164,
    "tpu": 8021,
-   "mat": 1,
-   "bands": 6,
-   "calls": 1,
-   "bytes": 192036,
-   "vtx": 5362,
+   "mat": 2,
+   "bands": 8,
+   "calls": 2,
+   "bytes": 186068,
+   "vtx": 5176,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
@@ -447768,27 +447795,32 @@
    "thick": 0.1081,
    "avgTri": 0.00179,
    "anglePct": 88,
-   "pieces": 119,
-   "vpt": 1.69,
+   "pieces": 117,
+   "vpt": 1.64,
    "cells": [
     "5,2",
     "6,1",
     "1,0",
+    "8,0",
+    "3,1",
+    "2,0",
     "13,3",
-    "6,0",
-    "3,2"
+    "6,0"
    ],
    "colors": [
     "#3a3e4b",
     "#59534e",
+    "#66852a",
+    "#713e14",
+    "#7a3525",
     "#9e6d44",
-    "#b5d5e3",
     "#dbd0b5",
+    "#e7e7e7",
     "#f1a63b"
    ],
    "tags": [
     "contents",
-    "glass-clear",
+    "glass",
     "metal-iron-dark",
     "modern",
     "rubber",
@@ -447797,9 +447829,16 @@
     "textile-cloth-light",
     "wood-mid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "taalei-kit/ice-cream-cart",
    "thickRel": 0.99,
    "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G13 bands 8 wants max 6"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -447810,7 +447849,7 @@
   {
    "kit": "taalei-kit",
    "name": "ice-cream-cart-parasol",
-   "hash": "0fe0e03fc3",
+   "hash": "aa05b6b570",
    "kind": "obj-transport-land-cart-small",
    "size": "m",
    "wdh": [
@@ -447818,42 +447857,43 @@
     0.725,
     0.838
    ],
-   "tris": 1382,
-   "tpu": 3366,
-   "mat": 1,
+   "tris": 1766,
+   "tpu": 4301,
+   "mat": 2,
    "bands": 6,
-   "calls": 1,
-   "bytes": 85140,
-   "vtx": 2355,
+   "calls": 2,
+   "bytes": 97116,
+   "vtx": 2645,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0277,
    "minWall": 0.0068,
    "thick": 0.1094,
-   "avgTri": 0.00246,
+   "avgTri": 0.00194,
    "anglePct": 68,
-   "pieces": 60,
-   "vpt": 1.7,
+   "pieces": 67,
+   "vpt": 1.5,
    "cells": [
     "5,2",
     "1,1",
     "1,0",
     "8,0",
-    "13,3",
-    "3,2"
+    "2,0",
+    "13,3"
    ],
    "colors": [
     "#21552a",
     "#59534e",
+    "#713e14",
     "#7a3525",
     "#9e6d44",
-    "#b5d5e3",
-    "#dbd0b5"
+    "#dbd0b5",
+    "#e7e7e7"
    ],
    "tags": [
     "contents",
-    "glass-clear",
+    "glass",
     "metal-iron-mid",
     "modern",
     "rubber",
@@ -447861,6 +447901,8 @@
     "textile-cloth-light",
     "wood-mid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "taalei-kit/ice-cream-cart",
    "thickRel": 1,
    "lint": [
@@ -447874,7 +447916,7 @@
   {
    "kit": "taalei-kit",
    "name": "ice-cream-cart",
-   "hash": "8051f92b33",
+   "hash": "3f67e5a9f9",
    "kind": "obj-transport-land-cart-small",
    "size": "m",
    "wdh": [
@@ -447882,42 +447924,45 @@
     0.725,
     0.803
    ],
-   "tris": 2144,
-   "tpu": 5449,
-   "mat": 1,
-   "bands": 6,
-   "calls": 1,
-   "bytes": 126244,
-   "vtx": 3497,
+   "tris": 2528,
+   "tpu": 6425,
+   "mat": 2,
+   "bands": 7,
+   "calls": 2,
+   "bytes": 138412,
+   "vtx": 3793,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0291,
    "minWall": 0.0064,
    "thick": 0.1113,
-   "avgTri": 0.00187,
-   "anglePct": 75,
-   "pieces": 72,
-   "vpt": 1.63,
+   "avgTri": 0.0016,
+   "anglePct": 74,
+   "pieces": 79,
+   "vpt": 1.5,
    "cells": [
     "5,2",
     "4,2",
     "1,0",
     "8,0",
-    "13,3",
-    "3,2"
+    "3,1",
+    "2,0",
+    "13,3"
    ],
    "colors": [
     "#1564a4",
     "#59534e",
+    "#66852a",
+    "#713e14",
     "#7a3525",
     "#9e6d44",
-    "#b5d5e3",
-    "#dbd0b5"
+    "#dbd0b5",
+    "#e7e7e7"
    ],
    "tags": [
     "contents",
-    "glass-clear",
+    "glass",
     "metal-iron-mid",
     "modern",
     "rubber",
@@ -447925,9 +447970,16 @@
     "textile-cloth-light",
     "wood-mid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "taalei-kit/ice-cream-cart",
    "thickRel": 1.02,
    "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G13 bands 7 wants max 6"
+    },
     {
      "level": "warning",
      "check": "measures",
