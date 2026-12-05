@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taaleiland — Issues</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:540px;font:14px system-ui,sans-serif;background:#f6f6f4;color:#222}
+#view{position:relative;height:min(60vh,420px);background:#e9e9e6}
+#view canvas{display:block;width:100%;height:100%;touch-action:none}
+#info{position:absolute;left:6px;top:4px;font-size:12px;color:#555;pointer-events:none}
+.row{display:flex;gap:4px;padding:4px 6px;align-items:center;flex-wrap:wrap}
+button{font:inherit;border:1px solid #bbb;background:#fff;border-radius:6px;padding:6px 9px;cursor:pointer}
+button.on{background:#2b6cb0;border-color:#2b6cb0;color:#fff}
+#name{flex:1;text-align:center;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#types button{flex:1 1 30%;padding:8px 4px}
+#types button.on{background:#c0392b;border-color:#c0392b}
+#note{flex:1;font:inherit;padding:6px;border:1px solid #bbb;border-radius:6px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:2px;padding:4px 6px 20px}
+#list a{font-size:12px;padding:3px 5px;border-radius:4px;background:#fff;color:#333;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+#list a.done{background:#fde2df}
+#list a.cur{outline:2px solid #2b6cb0}
+#count{font-size:12px;color:#555;margin-left:auto}
+</style>
+</head>
+<body>
+<div id="view"><span id="info"></span></div>
+<div class="row">
+  <button id="prev">◀</button><span id="name"></span><button id="next">▶</button>
+</div>
+<div class="row" id="modes">
+  <button data-mode="shaded" class="on">Shaded</button><button data-mode="clay">Clay</button><button data-mode="normals">Normals</button><button id="wire">Wire</button>
+</div>
+<div class="row" id="types"></div>
+<div class="row"><input id="note" placeholder="Note" autocomplete="off"></div>
+<div class="row">
+  <button id="filter">All</button><button id="export">Export JSON</button><button id="copy">Copy</button><span id="count"></span>
+</div>
+<div id="list"></div>
+<script type="importmap">{"imports": {"three": "./vendor/three.module.min.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from './vendor/three-addons/GLTFLoader.js';
+import { OrbitControls } from './vendor/three-addons/OrbitControls.js';
+
+const MODELS = ["3dm-city/atm","3dm-city/dumpster","3dm-city/payphone","3dm-city-2/parking-meter","3dm-city-2/wheelie-bin","3dm-electronics/console","3dm-electronics/flashlight","3dm-guns/ak-47","3dm-guns/c4","3dm-guns/flashbang","3dm-guns/frag-grenade","3dm-guns/grease-gun","3dm-guns/m24-grenade","3dm-guns/m4a1","3dm-guns/makarov","3dm-guns/nuclear-bomb","3dm-guns/shotgun","3dm-guns/smoke-grenade","3dm-guns/sniper","3dm-guns/suomi-kp","3dm-industrial/cable-drum","3dm-industrial/car-jack","3dm-industrial/gas-bottle","3dm-industrial/jerrycan","3dm-industrial/oil-drum","3dm-industrial/pallet-jack","3dm-industrial/platform-trolley","3dm-industrial/work-light-tripod","3dm-industrial-2/fire-extinguisher","3dm-industrial-2/generator","3dm-industrial-2/pallet","3dm-medieval/cannon","3dm-medieval/grain-sack","3dm-scifi/container","avra-weapons/arrow","avra-weapons/shield-round","avra-weapons/shortbow","avra-weapons/spear","bedroom/large-drawer","cafe/barstool","cafe/wall-shelf","cooking-assets/champagne-flute","cooking-assets/fork","cooking-assets/funnel","cooking-assets/glass","cooking-assets/goblet","cooking-assets/hurricane-glass","cooking-assets/ladle-a","cooking-assets/margarita-glass","cooking-assets/microwave","cooking-assets/mug","cooking-assets/paring-knife","cooking-assets/peeling-knife","cooking-assets/pilsner-glass","cooking-assets/rice-paddle","cooking-assets/shaker","cooking-assets/shot-glass","cooking-assets/skillet-cast","cooking-assets/tankard","cooking-assets/teacup","cooking-assets/trivet","cooking-assets/turner","cooking-assets/vodka-glass","cooking-assets/weizen-glass","cooking-assets/wine-glass","dungeon/coffin","dungeon/trap-001","dungeon/vase-001-terracotta-ivory","dungeon/vase-001","dungeon/vase-sienna-terracotta","dungeon/vase","emace-village/chair","emace-village/chopping-block","emace-village/pickaxe","food-pack/cheese-wheel-cut-holes","food-pack/cheese-wheel-cut","food-pack/ham","food-pack/orange","food-pack/sausage","food-pack-2/apricot-leaf","food-pack-2/cake-chocolate-slice","food-pack-2/cake-chocolate-sliced","food-pack-2/lemon-leaf","food-pack-2/lemon-leaves","food-pack-2/lemon","food-pack-2/melon-yellow","food-pack-2/melon","food-pack-2/milk-glass-chocolate","food-pack-2/peach-half-b","food-pack-2/toast-sliced","fs-house/bar-corner-inner","fs-house/bar-corner-outer","fs-house/bar-end","fs-house/bar-half","fs-house/bed-bunk","fs-house/ceiling-light-triple","fs-temple/vase-a-sienna","fs-temple/vase-a","fs-temple/vase-b-terracotta","fs-temple/vase-b","fs-temple/vase-d-terracotta","fs-temple/vase-d","household/cardboard-box-open","household/chair","household/cup-of-tea","household/desk","household/hair-dryer","household/hamburger","household/pencil-cup","household/rocking-chair","household/safe","household/stove","household/trophy","household/wine-glass","household/wrench","ipoly-concert/led-panel","ipoly-concert/spotlight-barndoor","ipoly-concert/spotlight-moving","ipoly-concert/spotlight","ipoly-torture/stool","isa-bakery/counter-closet-a-large","isa-bakery/counter-closet-a-small","isa-bakery/counter-closet-b-large","isa-bakery/counter-closet-b-small","isa-bakery/counter-table","isa-bakery/scale","jb-kitchen/kettle","kay-city/car-sedan","kay-city/car-stationwagon","kay-city/car-taxi","kay-dun-2/chair","kay-dun-2/sword-shield-broken","kay-hallow/post-lantern-lantern","ken-factory/box-large","ken-factory/box-long","ken-factory/box-small","ken-factory/box-wide","ken-food/corn","ken-furniture/kitchen-coffee-machine","ken-market/gacha-machine","ken-market/hand-truck","lowbudget/digger-a","lowbudget/digger-b","lowbudget/digger-c","lpa-home/bath","lpa-tools/stone-spear","lpa-weapons/claymore","lpa-weapons/greatsword","lpa-weapons/scroll","lpa-weapons/scythe","lpa-weapons/shield-d","lpa-weapons/shield-f","m3-base/arcade-machine-01","m3-base/binoculars","m3-base/cartoon-controller","m3-base/saw","m3-base/toggle-latch","potions/potion-11-red","potions/potion-15-red","potions/potion-16-red","potions/potion-3-label-red","potions/potion-3-red","potions/potion-9-double-handle-red","potions/potion-9-red","quat-apocalypse/bat-barbed","quat-apocalypse/bat-saw","quat-apocalypse/rifle","quat-apocalypse/shotgun","quat-essentials/chair","quat-interior/bathroom-sink","quat-scifi-mod/crate-long","quat-scifi-mod/crate","quat-shoot/sniper-black","quat-shoot/sniper","quat-survival/wood-log","rgp-asia/lantern-paper-a","rgp-asia/naginata","rgp-cars/ambulance","rgp-cars/swat-truck","rgp-explosives/barrel-tnt","rgp-medieval/bellows","rgp-medieval/bench-backrest","rgp-medieval/bench","rgp-medieval/broom","rgp-medieval/cheese-wheel-cut","rgp-props/bag-1-c","rgp-props/bag-2-c","rgp-props/bag-3-c","rgp-props/cut-wood-1-a","rgs-vehicles/ambulance","rgs-vehicles/bus","rgs-vehicles/firetruck","rgs-vehicles/limousine","rgs-vehicles/truck-with-trailer","sq-arcade/pinball","sq-fastfood/tray-set","sq-rink/disco-ball","sq-rink/light-bar","sq-rink/speaker-stack","styloo-farm/axe","styloo-farm/haystack-thick","styloo-farm/haystack-thin","styloo-farm/mango","styloo-farm/pickaxe-curved","styloo-farm/pickaxe","styloo-furniture/washing-machine","styloo-furniture/wooden-spoon-round","styloo-furniture/wooden-spoon","styloo-guns/assault-rifle-short","styloo-guns/assault-rifle","styloo-kitchen/cutlery-set","styloo-kitchen/fork","styloo-kitchen/soda-can","styloo-school/desk-chair","styloo-school/microscope","styloo-school/paintbrush-thick","styloo-school/paintbrush-thin","styloo-school/paintbrush","styloo-school/soda-can","styloo-school/stool-black","styloo-school/stool","styloo-school/vending-machine","styloo-school/visitor-chair","taalei-kit/ice-cream-cart-deluxe","taalei-kit/ice-cream-cart-parasol","taalei-kit/ice-cream-cart","taalei-kit/jukebox","taalei-kit/plunger","weapon-pack/axe-2","weapon-pack/dagger","weapon-pack/sword-1","weapon-pack/sword-2","western/bed","western/bull-head","zombie-weapons/arrow","zombie-weapons/grenade-launcher","zombie-weapons/sniper-rifle","kay-skeleton/skeleton-minion-cloak","kay-skeleton/skeleton-rogue-cape","kay-skeleton/skeleton-rogue-hood","kay-skeleton/skeleton-warrior-cloak","kay-skeleton/skeleton-warrior-helmet","m3-base/ornate-bench","lpa-construction/pipe-b","taalei-kit/tricycle","ken-car/ambulance","styloo-planes/plane-stylized-amber-anim","quat-survival/backpack","taalei-kit/scarecrow-pumpkin","zombie-weapons/bow","quat-textured/sign-bookshop"];
+const TYPES = ['rotation', 'wrong color', 'missing color', 'glitchy colors', 'wrong gradients', 'wrong shading', 'deformed mesh', 'too thick', 'too thin/fiddly', 'other'];
+const KEY = 'taalei-issues-v1';
+const store = JSON.parse(localStorage.getItem(KEY) || '{}');
+const save = () => localStorage.setItem(KEY, JSON.stringify(store));
+const $ = (s) => document.querySelector(s);
+
+const view = $('#view');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(devicePixelRatio);
+renderer.autoClear = false;
+view.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+renderer.setClearColor(0xe9e9e6);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x888880, 1.6));
+const sun = new THREE.DirectionalLight(0xffffff, 1.8);
+sun.position.set(3, 5, 4);
+scene.add(sun);
+const camera = new THREE.PerspectiveCamera(35, 1, 0.001, 1000);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+
+const clay = new THREE.MeshStandardMaterial({ color: 0xdddddd, roughness: 0.9, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
+const normals = new THREE.MeshNormalMaterial({ polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
+const backs = new THREE.MeshBasicMaterial({ color: 0xff00ff, side: THREE.BackSide });
+const wireMat = new THREE.MeshBasicMaterial({ color: 0x111111, wireframe: true, transparent: true, opacity: 0.45 });
+let mode = 'shaded', wire = false, model = null, idx = 0, filterTagged = 0;
+
+function resize() {
+  const w = view.clientWidth, h = view.clientHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize);
+
+function draw() {
+  controls.update();
+  renderer.clear();
+  if (mode === 'normals') {
+    scene.overrideMaterial = backs; renderer.render(scene, camera);
+    scene.overrideMaterial = normals; renderer.render(scene, camera);
+  } else {
+    scene.overrideMaterial = mode === 'clay' ? clay : null;
+    renderer.render(scene, camera);
+  }
+  if (wire) { scene.overrideMaterial = wireMat; renderer.render(scene, camera); }
+  scene.overrideMaterial = null;
+  requestAnimationFrame(draw);
+}
+
+const loader = new GLTFLoader();
+let token = 0;
+function load(i) {
+  idx = (i + MODELS.length) % MODELS.length;
+  const id = MODELS[idx], t = ++token;
+  $('#name').textContent = id;
+  $('#info').textContent = 'loading…';
+  showTags();
+  markList();
+  loader.load('../../kits/workfiles/' + id + '.glb', (g) => {
+    if (t !== token) return;
+    if (model) scene.remove(model);
+    model = g.scene;
+    model.traverse((o) => { if (o.isMesh) for (const m of [o.material].flat()) Object.assign(m, { polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 }); });
+    scene.add(model);
+    const box = new THREE.Box3().setFromObject(model), size = box.getSize(new THREE.Vector3()), c = box.getCenter(new THREE.Vector3());
+    const r = size.length() / 2 || 1;
+    controls.target.copy(c);
+    camera.position.copy(c).add(new THREE.Vector3(1, 0.7, 1.2).normalize().multiplyScalar(r / Math.sin(THREE.MathUtils.degToRad(17))));
+    camera.near = r / 100; camera.far = r * 100; camera.updateProjectionMatrix();
+    let tris = 0;
+    model.traverse((o) => { if (o.isMesh) tris += (o.geometry.index ? o.geometry.index.count : o.geometry.attributes.position.count) / 3; });
+    $('#info').textContent = `${tris} tris · ${size.x.toFixed(2)} × ${size.y.toFixed(2)} × ${size.z.toFixed(2)} m`;
+  }, undefined, () => { if (t === token) $('#info').textContent = 'failed to load'; });
+}
+
+const typeBtns = TYPES.map((t, n) => {
+  const b = document.createElement('button');
+  b.textContent = t;
+  b.title = 'key ' + ((n + 1) % 10);
+  b.onclick = () => toggle(t);
+  $('#types').append(b);
+  return b;
+});
+const entry = () => store[MODELS[idx]] || { issues: [], note: '' };
+function put(e) {
+  if (e.issues.length || e.note) store[MODELS[idx]] = e; else delete store[MODELS[idx]];
+  save(); markList();
+}
+function toggle(t) {
+  const e = entry();
+  e.issues = e.issues.includes(t) ? e.issues.filter((x) => x !== t) : TYPES.filter((x) => x === t || e.issues.includes(x));
+  put(e); showTags();
+}
+function showTags() {
+  const e = entry();
+  typeBtns.forEach((b, n) => b.classList.toggle('on', e.issues.includes(TYPES[n])));
+  $('#note').value = e.note || '';
+}
+$('#note').oninput = (ev) => { const e = entry(); e.note = ev.target.value.trim() ? ev.target.value : ''; put(e); };
+
+const links = MODELS.map((id, n) => {
+  const a = document.createElement('a');
+  a.textContent = id;
+  a.onclick = () => load(n);
+  $('#list').append(a);
+  return a;
+});
+function markList() {
+  links.forEach((a, n) => {
+    const tagged = !!store[MODELS[n]];
+    a.classList.toggle('done', tagged);
+    a.classList.toggle('cur', n === idx);
+    a.hidden = (filterTagged === 1 && tagged) || (filterTagged === 2 && !tagged);
+    if (store[MODELS[n]]) a.title = store[MODELS[n]].issues.join(', ') + (store[MODELS[n]].note ? ' — ' + store[MODELS[n]].note : '');
+    else a.title = '';
+  });
+  $('#count').textContent = MODELS.filter((m) => store[m]).length + ' / ' + MODELS.length + ' tagged';
+}
+$('#filter').onclick = () => {
+  filterTagged = (filterTagged + 1) % 3;
+  $('#filter').textContent = ['All', 'Untagged', 'Tagged'][filterTagged];
+  markList();
+};
+function step(d) {
+  for (let k = 1; k <= MODELS.length; k++) {
+    const n = (idx + d * k + MODELS.length) % MODELS.length;
+    if (!links[n].hidden) return load(n);
+  }
+}
+$('#prev').onclick = () => step(-1);
+$('#next').onclick = () => step(1);
+
+document.querySelectorAll('#modes [data-mode]').forEach((b) => b.onclick = () => {
+  mode = b.dataset.mode;
+  document.querySelectorAll('#modes [data-mode]').forEach((x) => x.classList.toggle('on', x === b));
+});
+$('#wire').onclick = () => { wire = !wire; $('#wire').classList.toggle('on', wire); };
+
+const out = () => JSON.stringify(Object.fromEntries(MODELS.filter((m) => store[m]).map((m) => ['kits/workfiles/' + m + '.glb', store[m]])), null, 1);
+$('#export').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([out()], { type: 'application/json' }));
+  a.download = 'taalei-issues.json';
+  a.click();
+};
+$('#copy').onclick = async () => { await navigator.clipboard.writeText(out()); $('#copy').textContent = 'Copied'; setTimeout(() => $('#copy').textContent = 'Copy', 1200); };
+
+addEventListener('keydown', (ev) => {
+  if (ev.target.tagName === 'INPUT') return;
+  if (ev.key === 'ArrowLeft') step(-1);
+  else if (ev.key === 'ArrowRight') step(1);
+  else if (/^[0-9]$/.test(ev.key)) toggle(TYPES[(+ev.key + 9) % 10]);
+  else if (ev.key === 'w') $('#wire').click();
+});
+
+resize();
+load(0);
+draw();
+</script>
+</body>
+</html>
