@@ -146,6 +146,8 @@ Everything measured off the mesh: extents, counts, pivots, band counts.
 
 `G28` is the largest share of a model's silhouette that shows back faces, over 16 views above the horizon and one from straight below; single-sided surfaces count. A changed model may not grow any view's share by more than `backface.worse`. Limits in `backface` in `lint/variables.json`. Run `node lint/backface.mjs` (`--help` for how it measures).
 
+A held item may carry an empty root node named `grip`: placing that node on a character's `handslot.l` or `handslot.r` bone puts the item in the hand, the handle along the slot's +Y. The model's own origin stays grounded and centred.
+
 `G04` (tri budget per kind) lives in `lint/kinds.json` as `tpu.max` (§2.3); a `tag:hero` model gets twice its kind's budget, set by `tpu.tagFactors` in `lint/variables.json`; `G05` and `G06` (grounded, centred) live in `lint/measures.json` (§2.2).
 
 ### 2.2 Measures — in `lint/measures.json`
