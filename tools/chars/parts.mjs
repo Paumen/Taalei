@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync, copyFileSync, readdirSync, rmSync, existsSync } from 'node:fs';
+import { mkdirSync, writeFileSync, copyFileSync, readdirSync, rmSync, existsSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -15,6 +15,13 @@ const CHARACTERS = [
   ['taalei', 'taalei-kit/ninja-master'], ['taalei', 'taalei-kit/shaman'], ['taalei', 'taalei-kit/shaman-mask'],
 ];
 const WEARABLE_KITS = ['kay-adventurers', 'kay-skeleton', 'taalei-kit'];
+const PLAIN = [
+  { id: 'torso-plain', from: 'torso-ninja', moves: [['slate', 'taupe'], ['sienna', 'bark']] },
+  { id: 'arms-plain', from: 'arms-mage', moves: [['slate', 'taupe'], ['nickel', 'taupe-dark']] },
+  { id: 'legs-plain', from: 'legs-rogue', moves: [['bark', 'taupe-dark', 0.095]] },
+];
+const PLAIN_PRESET = { face: 'face-mage', eyes: 'eyes-knight', brows: 'brows-ranger', nose: 'nose-mage', ears: 'ears-mage', torso: 'torso-plain', arms: 'arms-plain', legs: 'legs-plain' };
+const BANDS = JSON.parse(readFileSync(join(ROOT, 'lint/materials.json'), 'utf8')).bands;
 
 const color = colormap(join(ROOT, 'kits/colormap.png'));
 const hex = (rgb) => '#' + rgb.map((x) => x.toString(16).padStart(2, '0')).join('');
@@ -108,6 +115,7 @@ mkdirSync(join(OUT, 'Textures'), { recursive: true });
 copyFileSync(join(ROOT, 'kits/colormap.png'), join(OUT, 'Textures/colormap.png'));
 
 const parts = new Map();
+const built = new Map();
 const shapes = new Map();
 const mismatch = [];
 const unmatched = [];
@@ -139,6 +147,7 @@ for (const [style, path] of CHARACTERS) {
     if (parts.has(key)) { parts.get(key).users.push(user); continue; }
     const id = `${slot}-${user}`;
     writeSkinnedPart(join(OUT, `${id}.glb`), glb, soup, id, { taalei: { part: slot, from: path } });
+    built.set(id, { glb, soup });
     const entry = { id, slot, style, from: path, users: [user], tris: soup.pos.length / 9, colours: colours(soup) };
     if (shapes.has(shapeKey)) entry.recolourOf = shapes.get(shapeKey);
     else shapes.set(shapeKey, id);
@@ -147,10 +156,32 @@ for (const [style, path] of CHARACTERS) {
   if (placed !== original) mismatch.push(`${user}: ${placed} of ${original} triangles placed`);
 }
 
+function moveBands(soup, moves) {
+  const uv = Float64Array.from(soup.uv);
+  for (let t = 0; t < uv.length / 6; t++) {
+    const y = (soup.pos[t * 9 + 1] + soup.pos[t * 9 + 4] + soup.pos[t * 9 + 7]) / 3;
+    const cell = [Math.floor(uv[t * 6] * 16), Math.floor(uv[t * 6 + 1] * 4)].join(',');
+    const move = moves.find(([from, , above]) => BANDS[from] === cell && (above == null || y > above));
+    if (!move) continue;
+    const [fu, fv] = BANDS[move[0]].split(',').map(Number);
+    const [tu, tv] = BANDS[move[1]].split(',').map(Number);
+    for (let k = 0; k < 3; k++) { uv[t * 6 + k * 2] += (tu - fu) / 16; uv[t * 6 + k * 2 + 1] += (tv - fv) / 4; }
+  }
+  return { ...soup, uv };
+}
+
+for (const plain of PLAIN) {
+  const source = built.get(plain.from);
+  const soup = moveBands(source.soup, plain.moves);
+  const slot = plain.id.split('-')[0];
+  writeSkinnedPart(join(OUT, `${plain.id}.glb`), source.glb, soup, plain.id, { taalei: { part: slot, from: plain.from, plain: true } });
+  parts.set(`plain:${plain.id}`, { id: plain.id, slot, style: 'plain', from: plain.from, users: [], tris: soup.pos.length / 9, colours: colours(soup), recolourOf: [...parts.values()].find((p) => p.id === plain.from).recolourOf ?? plain.from });
+}
+
 const SLOT_ORDER = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'headwear', 'torso', 'chest', 'waist', 'arms', 'legs', 'back', 'weapon', 'extra'];
 const list = [...parts.values()].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
 const wearables = [...catalogWearables.values()].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
-writeFileSync(join(OUT, 'parts.json'), JSON.stringify({ rig: 'KayKit Rig_Medium', scale: 0.303, slots: SLOT_ORDER, parts: list, wearables }, null, 2) + '\n');
+writeFileSync(join(OUT, 'parts.json'), JSON.stringify({ rig: 'KayKit Rig_Medium', scale: 0.303, slots: SLOT_ORDER, presets: { plain: PLAIN_PRESET }, parts: list, wearables }, null, 2) + '\n');
 
 const count = {};
 for (const p of list) count[p.slot] = (count[p.slot] ?? 0) + 1;
