@@ -26451,7 +26451,7 @@
    "name": "Steel",
    "type": "material",
    "description": "Steel: blades, armour, tableware, tools, and painted or bare metal no other subtype fits.",
-   "count": 2191,
+   "count": 2192,
    "parent": "metal"
   },
   {
@@ -53967,7 +53967,7 @@
   {
    "kit": "cooking-assets",
    "name": "microwave",
-   "hash": "c3719bf158",
+   "hash": "787ec943d7",
    "kind": "obj-device-appliance-kitchen-microwave",
    "size": "s",
    "wdh": [
@@ -53980,8 +53980,8 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 41140,
-   "vtx": 1122,
+   "bytes": 54964,
+   "vtx": 1554,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
@@ -53990,21 +53990,22 @@
    "avgTri": 0.00088,
    "anglePct": 80,
    "pieces": 14,
-   "vpt": 1.82,
+   "vpt": 2.52,
    "cells": [
-    "5,2",
+    "15,3",
     "3,2",
     "13,3"
    ],
    "colors": [
     "#59534e",
-    "#b5d5e3",
-    "#dbd0b5"
+    "#7a8491",
+    "#b5d5e3"
    ],
    "tags": [
     "glass-clear",
     "mab",
     "metal-iron-mid",
+    "metal-steel",
     "modern",
     "plastic"
    ],
@@ -72094,7 +72095,7 @@
   {
    "kit": "food-pack-2",
    "name": "milk-glass-chocolate",
-   "hash": "584021b5c3",
+   "hash": "7f68e31899",
    "kind": "obj-kitchenware-tableware-drinkware-glass",
    "size": "s",
    "wdh": [
@@ -72104,31 +72105,33 @@
    ],
    "tris": 222,
    "tpu": 647,
-   "mat": 1,
+   "mat": 2,
    "bands": 1,
-   "calls": 1,
-   "bytes": 7352,
-   "vtx": 144,
+   "calls": 2,
+   "bytes": 7136,
+   "vtx": 132,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0067,
+   "minWall": 0.0504,
    "thick": 0.2535,
    "avgTri": 0.00023,
    "anglePct": 17,
    "pieces": 1,
-   "vpt": 0.65,
+   "vpt": 0.59,
    "cells": [
     "3,0"
    ],
    "colors": [
-    "#52301e"
+    "#52301e",
+    "#e7e7e7"
    ],
    "tags": [
     "glass"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "food-pack-2/milk-glass",
-   "recolourOf": "food-pack-2/milk-glass",
    "thickRel": 2.73
   },
   {
@@ -221078,43 +221081,41 @@
    "kit": "ken-market",
    "collection": "ken-mini",
    "name": "gacha-machine",
-   "hash": "f11488d5ef",
+   "hash": "e485e34e91",
    "kind": "obj-device-electronics-vending",
    "size": "m",
    "wdh": [
     0.389,
     0.402,
-    0.877
+    0.879
    ],
-   "tris": 778,
-   "tpu": 1810,
+   "tris": 708,
+   "tpu": 1644,
    "mat": 2,
-   "bands": 6,
+   "bands": 5,
    "calls": 2,
-   "bytes": 36708,
-   "vtx": 944,
+   "bytes": 33360,
+   "vtx": 869,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minWall": 0.0334,
-   "thick": 0.2676,
-   "avgTri": 0.00228,
-   "anglePct": 29,
+   "thick": 0.2682,
+   "avgTri": 0.00232,
+   "anglePct": 31,
    "pieces": 13,
-   "vpt": 1.21,
+   "vpt": 1.23,
    "cells": [
     "15,3",
     "13,3",
     "5,2",
     "8,0",
-    "6,0",
-    "3,2"
+    "6,0"
    ],
    "colors": [
     "#59534e",
     "#7a3525",
     "#7a8491",
-    "#b5d5e3",
     "#dbd0b5",
     "#e7e7e7",
     "#f1a63b"
@@ -221128,13 +221129,13 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.01
+   "thickRel": 1.02
   },
   {
    "kit": "ken-market",
    "collection": "ken-mini",
    "name": "hand-truck",
-   "hash": "c78c4eda8c",
+   "hash": "81dd38c591",
    "kind": "obj-transport-land-cart-small-trolley",
    "size": "m",
    "wdh": [
@@ -221145,22 +221146,23 @@
    "tris": 730,
    "tpu": 2128,
    "mat": 1,
-   "bands": 4,
+   "bands": 5,
    "calls": 1,
-   "bytes": 35364,
-   "vtx": 922,
+   "bytes": 29156,
+   "vtx": 728,
    "grounded": true,
    "centered": true,
    "minEdge": 0.009,
    "minTube": 0.0277,
    "minWall": 0.0277,
-   "thick": 0.1486,
-   "avgTri": 0.00191,
-   "anglePct": 62,
+   "thick": 0.1445,
+   "avgTri": 0.00186,
+   "anglePct": 61,
    "pieces": 30,
-   "vpt": 1.26,
+   "vpt": 1,
    "cells": [
     "0,0",
+    "5,2",
     "8,0",
     "15,3",
     "13,3"
@@ -221169,7 +221171,8 @@
     "#59534e",
     "#7a3525",
     "#7a8491",
-    "#ca9f6e"
+    "#ca9f6e",
+    "#dbd0b5"
    ],
    "tags": [
     "ken",
@@ -221179,7 +221182,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.32
   },
   {
    "kit": "ken-market",
@@ -405784,7 +405787,7 @@
    "kit": "rgp-explosives",
    "collection": "rgp",
    "name": "barrel-tnt",
-   "hash": "84a4f0660f",
+   "hash": "1d5fbc9ada",
    "kind": "obj-container-barrel-wood",
    "size": "s",
    "wdh": [
@@ -405797,8 +405800,8 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 69036,
-   "vtx": 1847,
+   "bytes": 68012,
+   "vtx": 1815,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
@@ -405807,7 +405810,7 @@
    "avgTri": 0.001,
    "anglePct": 18,
    "pieces": 7,
-   "vpt": 1.31,
+   "vpt": 1.29,
    "cells": [
     "8,0",
     "13,3",
@@ -452991,7 +452994,7 @@
   {
    "kit": "taalei-kit",
    "name": "tricycle",
-   "hash": "3fcdcd4a24",
+   "hash": "f2414a968c",
    "kind": "obj-leisure-toy",
    "size": "m",
    "wdh": [
@@ -453018,9 +453021,9 @@
    "vpt": 1.25,
    "cells": [
     "8,0",
+    "13,3",
     "15,3",
-    "5,2",
-    "13,3"
+    "5,2"
    ],
    "colors": [
     "#59534e",
