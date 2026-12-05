@@ -23,7 +23,7 @@ export async function library() {
     options[p.slot].push({ id: p.id, slot: p.slot, label: p.id.slice(p.slot.length + 1), url: `${PARTS}${p.id}.glb`, users: p.users, tris: p.tris, recolourOf: p.recolourOf, style: p.style, catalogue: false });
   }
   for (const w of m.wearables) {
-    options[w.slot].push({ id: w.id, slot: w.slot, label: w.id.split('/')[1], url: `${WORK}${w.id}.glb`, users: w.users, catalogue: true });
+    options[w.slot].push({ id: w.id, slot: w.slot, label: w.id.split('/')[1], url: `${WORK}${w.id}.glb`, users: w.users, fit: w.fit, catalogue: true });
   }
   const slots = m.slots.filter((s) => options[s].length);
   const byId = new Map(slots.flatMap((s) => options[s].map((o) => [o.id, o])));
@@ -43,23 +43,29 @@ function pieces(gltf) {
   gltf.scene.updateMatrixWorld(true);
   const skinned = [];
   const attached = [];
+  const loose = [];
   gltf.scene.traverse((o) => {
     if (o.isSkinnedMesh) skinned.push({ mesh: o, bones: o.skeleton.bones.slice(), inverses: o.skeleton.boneInverses });
     else if (o.isMesh && (o.parent?.isBone || /^(head|chest|hips|hand\.[lr]|handslot\.[lr])$/.test(o.parent?.name))) attached.push({ mesh: o, bone: o.parent.name });
+    else if (o.isMesh) loose.push({ mesh: o, matrix: o.matrixWorld.clone() });
   });
   for (const s of skinned) s.mesh.frustumCulled = false;
-  gltf.userData.pieces = { skinned, attached };
+  gltf.userData.pieces = { skinned, attached, loose };
   return gltf.userData.pieces;
 }
 
 export function rig(gltf) {
   const bones = {};
+  const rest = {};
+  gltf.scene.updateMatrixWorld(true);
   gltf.scene.traverse((o) => {
-    if (o.isBone) bones[o.name] = o;
+    if (o.isBone) { bones[o.name] = o; rest[o.name] = o.matrixWorld.clone(); }
     if (o.isMesh) o.visible = false;
   });
-  return { root: gltf.scene, bones };
+  return { root: gltf.scene, bones, rest };
 }
+
+export const fitMatrix = (fit) => new THREE.Matrix4().compose(new THREE.Vector3(...fit.at), new THREE.Quaternion().setFromEuler(new THREE.Euler(...(fit.rot ?? [0, 0, 0]).map((d) => d * Math.PI / 180), 'YXZ')), new THREE.Vector3(1, 1, 1));
 
 function boneFor(target, source) {
   if (target.bones[source.name]) return target.bones[source.name];
@@ -73,8 +79,8 @@ function boneFor(target, source) {
   return bone;
 }
 
-export function wear(target, gltf) {
-  const { skinned, attached } = pieces(gltf);
+export function wear(target, gltf, fit) {
+  const { skinned, attached, loose } = pieces(gltf);
   const added = [];
   for (const s of skinned) {
     s.mesh.removeFromParent();
@@ -86,6 +92,16 @@ export function wear(target, gltf) {
     a.mesh.removeFromParent();
     (target.bones[a.bone] ?? target.root).add(a.mesh);
     added.push(a.mesh);
+  }
+  if (fit) {
+    const local = target.rest[fit.bone].clone().invert().multiply(fitMatrix(fit));
+    for (const l of loose) {
+      l.mesh.removeFromParent();
+      l.mesh.matrix.multiplyMatrices(local, l.matrix);
+      l.mesh.matrix.decompose(l.mesh.position, l.mesh.quaternion, l.mesh.scale);
+      target.bones[fit.bone].add(l.mesh);
+      added.push(l.mesh);
+    }
   }
   return added;
 }

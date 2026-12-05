@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taaleiland — Characters: parts</title>
 <meta name="description" content="Every option per slot in the character parts library (kits/parts), worn on a grey plain body. ◆ marks a catalogue wearable, ≈ a recolour of another part.">
-<link rel="stylesheet" href="catalog.css"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
+<link rel="stylesheet" href="catalog.css?v=2f17c3b8fe"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
 <style>
 .lib{max-width:1100px;margin:0 auto;padding:2px 6px 16px;font:12px/1.25 system-ui,sans-serif}
 .lib h2{font-size:13px;margin:8px 0 3px}
@@ -38,7 +38,7 @@
 <script type="importmap">{"imports": {"three": "./vendor/three.module.min.js"}}</script>
 <script type="module">
 import * as THREE from 'three';
-import { library, load, lights, paper, HEAD_SLOTS } from './rig.js';
+import { library, load, lights, paper, fitMatrix, HEAD_SLOTS } from './rig.js';
 
 const lib = await library();
 const W = 208, H = 232;
@@ -55,10 +55,11 @@ async function sceneFor(option) {
   lights(scene);
   const head = HEAD_SLOTS.includes(option.slot);
   const ghosts = head && option.slot !== 'face' ? ['face'] : ['face', 'torso', 'arms', 'legs'].filter((s) => s !== option.slot);
-  const parts = [[option.url, false], ...ghosts.map((s) => [lib.byId.get(plain[s][0]).url, true])];
-  for (const [url, ghost] of parts) {
+  const parts = [[option.url, false, option.fit], ...ghosts.map((s) => [lib.byId.get(plain[s][0]).url, true])];
+  for (const [url, ghost, fit] of parts) {
     const g = await load(url);
     const copy = g.scene.clone(true);
+    if (fit) fitMatrix(fit).decompose(copy.position, copy.quaternion, copy.scale);
     copy.traverse((o) => { if (o.isMesh) { o.frustumCulled = false; if (ghost) o.material = ghostMat; } });
     scene.add(copy);
   }
