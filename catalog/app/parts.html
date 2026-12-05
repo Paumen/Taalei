@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taaleiland — Characters: parts</title>
+<meta name="description" content="Every option per slot in the character parts library (kits/parts), worn on a grey plain body. ◆ marks a catalogue wearable, ≈ a recolour of another part.">
+<link rel="stylesheet" href="catalog.css"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
+<style>
+.lib{max-width:1100px;margin:0 auto;padding:2px 6px 16px;font:12px/1.25 system-ui,sans-serif}
+.lib h2{font-size:13px;margin:8px 0 3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:3px}
+.tile{display:block;text-decoration:none;color:var(--inkt);background:var(--papier-diep);border-radius:4px;overflow:hidden}
+.tile canvas{display:block;width:100%;aspect-ratio:104/116}
+.tile span{display:block;padding:1px 4px 3px;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile small{color:var(--inkt-zacht)}
+</style>
+</head>
+<body>
+<header class="kop">
+  <nav class="paginabalk" aria-label="Pages">
+    <a href="../../index.html">Catalog</a>
+    <a href="scale-obj-gen.html">Scale</a>
+    <a href="overview.html">Info</a>
+    <a href="swipe.html">Swipe</a>
+    <a href="lint.html">Lint</a>
+    <a href="flagged.html">Flagged</a>
+    <a href="tbd.html">TBD</a>
+    <span aria-current="page">Characters</span>
+    <a href="../../scenes/view.html">Scenes</a>
+  </nav>
+  <nav class="paginabalk sub-bar" aria-label="Character pages">
+    <a href="characters.html">Configurator</a>
+    <span aria-current="page">Parts</span>
+  </nav>
+</header>
+<main class="lib" id="lib"></main>
+<script type="importmap">{"imports": {"three": "./vendor/three.module.min.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { library, load, lights, paper, HEAD_SLOTS } from './rig.js';
+
+const lib = await library();
+const W = 208, H = 232;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H);
+const bg = paper();
+renderer.setClearColor(bg);
+const ghostMat = new THREE.MeshLambertMaterial({ color: 0xd6d8dc, transparent: true, opacity: 0.5, depthWrite: false });
+const plain = lib.preset('plain');
+const camFor = (slot) => slot === 'headwear' ? [1.25, 0.62, 0.52] : HEAD_SLOTS.includes(slot) ? [0.9, 0.55, 0.5] : slot === 'back' ? [-1.4, 0.45, 0.3] : [1.4, 0.45, 0.3];
+
+async function sceneFor(option) {
+  const scene = new THREE.Scene();
+  lights(scene);
+  const head = HEAD_SLOTS.includes(option.slot);
+  const ghosts = head && option.slot !== 'face' ? ['face'] : ['face', 'torso', 'arms', 'legs'].filter((s) => s !== option.slot);
+  const parts = [[option.url, false], ...ghosts.map((s) => [lib.byId.get(plain[s][0]).url, true])];
+  for (const [url, ghost] of parts) {
+    const g = await load(url);
+    const copy = g.scene.clone(true);
+    copy.traverse((o) => { if (o.isMesh) { o.frustumCulled = false; if (ghost) o.material = ghostMat; } });
+    scene.add(copy);
+  }
+  return scene;
+}
+
+const queue = [];
+let busy = false;
+async function drain() {
+  if (busy) return;
+  busy = true;
+  while (queue.length) {
+    const { option, canvas } = queue.shift();
+    const scene = await sceneFor(option);
+    const [d, y, ly] = camFor(option.slot);
+    const camera = new THREE.PerspectiveCamera(30, W / H, 0.01, 50);
+    const az = d < 0 ? Math.PI + 0.44 : 0.44;
+    camera.position.set(Math.sin(az) * Math.abs(d), y, Math.cos(az) * Math.abs(d));
+    camera.lookAt(0, ly, 0);
+    renderer.render(scene, camera);
+    canvas.getContext('2d').drawImage(renderer.domElement, 0, 0);
+  }
+  busy = false;
+}
+const seen = new IntersectionObserver((entries) => {
+  for (const e of entries) if (e.isIntersecting) { seen.unobserve(e.target); queue.push(e.target.job); }
+  drain();
+}, { rootMargin: '300px' });
+
+const main = document.getElementById('lib');
+for (const slot of lib.slots) {
+  const h = document.createElement('h2');
+  h.textContent = `${slot} (${lib.options[slot].length})`;
+  const grid = document.createElement('div');
+  grid.className = 'grid';
+  main.append(h, grid);
+  for (const option of lib.options[slot]) {
+    const a = document.createElement('a');
+    a.className = 'tile';
+    a.href = `characters.html#from=plain&${slot}=${option.id}`;
+    a.title = [option.id, option.recolourOf ? `same shape as ${option.recolourOf}` : '', option.users.length ? `worn by ${option.users.join(', ')}` : '', option.tris ? `${option.tris} tris` : ''].filter(Boolean).join(' · ');
+    const canvas = document.createElement('canvas');
+    canvas.width = W;
+    canvas.height = H;
+    const label = document.createElement('span');
+    label.innerHTML = `${option.label}${option.catalogue ? ' ◆' : ''}${option.recolourOf ? ` <small>≈${option.recolourOf.slice(slot.length + 1)}</small>` : ''}`;
+    a.append(canvas, label);
+    grid.append(a);
+    canvas.job = { option, canvas };
+    seen.observe(canvas);
+  }
+}
+</script>
+</body>
+</html>
