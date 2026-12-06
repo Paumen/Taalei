@@ -691,6 +691,7 @@ const CLAYWIRE_MAT = new THREE.MeshStandardMaterial({ ...CLAY_BASE,
   polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
 CLAYWIRE_MAT.onBeforeCompile = clayBackfaceFlag;
 const WIRE_MAT = new THREE.MeshBasicMaterial({ color: 0x1a1a1a, wireframe: true });
+const BACK_MAT = new THREE.MeshBasicMaterial({ color: 0xff00ff, side: THREE.BackSide, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 4 });
 const WIRE_LINE_MAT = new THREE.LineBasicMaterial({ color: 0x1a1a1a, transparent: true, opacity: 0.6 });
 const SIL_MAT = new THREE.MeshBasicMaterial({ color: 0x111111, side: THREE.DoubleSide });
 const UV_MAT = new THREE.MeshBasicMaterial({ map: CHECKER });
@@ -1027,7 +1028,7 @@ window.API = {
     let tris = 0, verts = 0, meshes = 0, draws = 0, noUV = 0;
     const mats = new Set(), texs = new Set();
     S.model.traverse(o => {
-      if (!o.isMesh) return;
+      if (!o.isMesh || o.userData.isBack) return;
       meshes++; draws += Array.isArray(o.material) ? o.material.length : 1;
       if (!o.geometry.attributes.uv) noUV++;
       const g = o.geometry;
@@ -1065,7 +1066,7 @@ window.API = {
 
     S.model.updateMatrixWorld(true);
     S.model.traverse(o => {
-      if (!o.isMesh) return;
+      if (!o.isMesh || o.userData.isBack) return;
       const geo = o.geometry, pos = geo.attributes.position;
       const idx = geo.index ? geo.index.array : null;
       const count = idx ? idx.length : pos.count;
@@ -1175,7 +1176,7 @@ window.API = {
     const e1 = new THREE.Vector3(), e2 = new THREE.Vector3();
     S.model.updateMatrixWorld(true);
     S.model.traverse(o => {
-      if (!o.isMesh) return;
+      if (!o.isMesh || o.userData.isBack) return;
       const geo = o.geometry, pos = geo.attributes.position, uvA = geo.attributes.uv;
       if (!uvA) return;
       const idx = geo.index ? geo.index.array : null;
@@ -1233,7 +1234,7 @@ window.API = {
   partState(i) {
     if (S.parts.has(i)) return S.parts.get(i);
     let idx = 0, target = null;
-    S.model.traverse(o => { if (o.isMesh) { if (idx === i) target = o; idx++; } });
+    S.model.traverse(o => { if (o.isMesh && !o.userData.isBack) { if (idx === i) target = o; idx++; } });
     let st = null;
     if (target) {
       const wasVisible = target.visible;
@@ -1250,7 +1251,7 @@ window.API = {
   // hard cap: --isolate on a many-part model would otherwise fire off hundreds of renders
   meshNames() {
     const out = [];
-    S.model.traverse(o => { if (o.isMesh && out.length < 32) out.push(o.name || ('mesh_' + out.length)); });
+    S.model.traverse(o => { if (o.isMesh && !o.userData.isBack && out.length < 32) out.push(o.name || ('mesh_' + out.length)); });
     return out;
   },
 
@@ -1325,11 +1326,18 @@ window.API = {
 
   applyMode(mode) {
     S.model.traverse(o => {
-      if (!o.isMesh) return;
+      if (!o.isMesh || o.userData.isBack) return;
       // overlay is a child of the mesh, so it must be detached before any other mode
       if (o.userData.wire && o.userData.wire.parent) o.remove(o.userData.wire);
+      if (o.userData.back && o.userData.back.parent) o.remove(o.userData.back);
       const orig = o.userData.orig;
-      if (mode === 'pbr') { o.material = orig; flagBackfaces(orig); return; }
+      if (mode === 'pbr') {
+        const two = (Array.isArray(orig) ? orig : [orig]).some((m) => m && m.side === THREE.DoubleSide);
+        if (!two) { o.material = orig; flagBackfaces(orig); return; }
+        if (!o.userData.front) o.userData.front = Array.isArray(orig) ? orig.map((m) => { const c = m.clone(); c.side = THREE.FrontSide; return c; }) : Object.assign(orig.clone(), { side: THREE.FrontSide });
+        if (!o.userData.back) { o.userData.back = new THREE.Mesh(o.geometry, BACK_MAT); o.userData.back.userData.isBack = true; }
+        o.material = o.userData.front; o.add(o.userData.back); return;
+      }
       let m;
       if (mode === 'albedo') m = this.albedoMat(o);
       else if (mode === 'clay') m = CLAY_MAT;
@@ -1419,7 +1427,7 @@ window.API = {
     let savedFrame = null;
     if (cfg.isolateIndex >= 0) {
       // Layers, not visible: an invisible parent hides its subtree, and Kenney parts sit under a mesh node.
-      let i = 0; S.model.traverse(o => { if (o.isMesh) { o.layers.set(i === cfg.isolateIndex ? 0 : 1); i++; } });
+      let i = 0; S.model.traverse(o => { if (o.userData.isBack) { o.layers.mask = o.parent.layers.mask; return; } if (o.isMesh) { o.layers.set(i === cfg.isolateIndex ? 0 : 1); i++; } });
       const ps = this.partState(cfg.isolateIndex);
       if (ps) {
         savedFrame = { box: S.box, center: S.center, radius: S.radius, cloud: S.cloud };
@@ -1621,7 +1629,7 @@ window.API = {
     const seen = new Set();
     let filtered = 0;
     S.model.traverse(o => {
-      if (!o.isMesh) return;
+      if (!o.isMesh || o.userData.isBack) return;
       for (const mat of (Array.isArray(o.material) ? o.material : [o.material])) {
         const tex = mat && mat.map;
         if (!tex || !tex.image || seen.has(tex.uuid)) continue;
