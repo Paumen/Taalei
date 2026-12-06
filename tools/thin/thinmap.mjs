@@ -5,7 +5,7 @@ const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a
 function ray(o,d,[a,b,c]){const e1=sub(b,a),e2=sub(c,a),h=cross(d,e2),det=dot(e1,h);if(Math.abs(det)<1e-14)return null;const s=sub(o,a),u=dot(s,h)/det;if(u<-1e-6||u>1+1e-6)return null;const q=cross(s,e1),v=dot(d,q)/det;if(v<-1e-6||u+v>1+1e-6)return null;return dot(e2,q)/det;}
 if(process.argv.length<4){console.log(`thinmap.mjs <in.glb> <out.json> [wall]
 Writes every triangle with its own wall, for thinmap.py to draw: faces
-under [wall] (0.006) red, so the part G27 means is seen, not guessed.`);process.exit(0);}
+under [wall] (0.005) red, so the part G27 means is seen, not guessed.`);process.exit(0);}
 const [file,out]=process.argv.slice(2);const glb=readGlb(file);const prim=editablePrimitives(glb.json)[0];const M=primitiveMatrix(glb.json,prim);
 const L=readAccessor(glb,prim.attributes.POSITION).data,idx=readAccessor(glb,prim.indices).data;
 const P=[];for(let i=0;i<L.length;i+=3)P.push([0,1,2].map(r=>M[r]*L[i]+M[4+r]*L[i+1]+M[8+r]*L[i+2]+M[12+r]));

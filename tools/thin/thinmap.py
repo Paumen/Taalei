@@ -2,7 +2,7 @@ import sys,json,numpy as np
 from PIL import Image,ImageDraw
 tris=json.load(open(sys.argv[1]));out=sys.argv[2];title=sys.argv[3] if len(sys.argv)>3 else ''
 W=360
-LIMIT=float(sys.argv[4]) if len(sys.argv)>4 else 0.006
+LIMIT=float(sys.argv[4]) if len(sys.argv)>4 else 0.005
 def view(az,el):
     a,e=np.radians(az),np.radians(el)
     f=np.array([np.cos(e)*np.sin(a),np.sin(e),np.cos(e)*np.cos(a)])

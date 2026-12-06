@@ -81,7 +81,7 @@ the goal.
    card's tag, why, and which version is right.
 3. **Route** (`node tools/thin/triage.mjs [ids] [--kit k] --out
    triage.json`, no renders): per model the target wall (the kind's
-   `thin.min`, at least 0.006), how much of the thin area is hidden inside,
+   `thin.min`, at least 0.005), how much of the thin area is hidden inside,
    what the thin part is, and the route: hidden, tool or careful. The route
    table and its first-choice modes live in the script.
 
@@ -91,7 +91,7 @@ the goal.
 route's order and stops at the first that passes every gate. Hidden walls are
 dropped first (`tools/thin/hidden.mjs`); thicken modes come by what the thin
 part is (flat: `--flat`, bent sheet: `--sheet`, shell: `--inward`, small
-spot: `--local`), each aimed at 0.006 with up to three passes (`--aim kind`
+spot: `--local`), each aimed at 0.005 with up to three passes (`--aim kind`
 first aims at the kind's `thin.min`, which in a test made plates and hands
 too heavy); a model thin all over may end with a small whole-model
 scale-up. Every result goes back on its floor with fresh normals
@@ -188,7 +188,7 @@ peers use.
 **Too detailed**
 
 - **Thicken**: only the thin part grows, toward the kind's `thin.min`. Fall
-  back to a lower wall (never under 0.006) only when the target can't be
+  back to a lower wall (never under 0.005) only when the target can't be
   reached while the model still reads as itself; its review item gets a
   `warn` naming the fallback. Every mode is blind to a tip, opening or
   neighbour within 3 mm: `--sheet` bent tips (17 of 46 sent back), `--flat`
