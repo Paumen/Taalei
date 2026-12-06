@@ -4,7 +4,7 @@ import { dot } from '../import/mesh-edit.mjs';
 
 const HELP = `triage.mjs [kit/name ...] [--kit <kit>] [--from <dir>] [--out <triage.json>]
 Sorts thin-part models (lint G27) for the lod quick pass, with no renders. Per
-model: the target wall (the kind's thin.min, at least 0.006), how much of the
+model: the target wall (the kind's thin.min, at least 0.005), how much of the
 thin area is hidden inside the model, what the thin part is (flat, sheet,
 shell, local spot), and the route:
   hidden   walls hidden inside: drop the hidden faces first

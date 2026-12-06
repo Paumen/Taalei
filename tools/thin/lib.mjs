@@ -4,7 +4,7 @@ import { editablePrimitives, primitiveMatrix, buildTree, hitBox, hitTriangle, do
 import { buildKindFields, withKindFields, measureFindingsFor, materialIdsOf } from '../../lint/rules.mjs';
 import { read, VARS } from '../../lint/report.mjs';
 
-export const FLOOR = 0.006;
+export const FLOOR = 0.005;
 const floor4 = (v) => (v === null || v === undefined ? null : Math.floor(v * 1e4) / 1e4);
 
 export function loadMesh(file) {

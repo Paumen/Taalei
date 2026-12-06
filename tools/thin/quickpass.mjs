@@ -9,8 +9,8 @@ quickpass.mjs apply <dir>/report.json [kit/name ...]
 
 Runs the lod quick pass on the models triage.mjs routed to hidden or tool.
 Per model it tries the listed fixes in order and stops at the first that
-passes every gate; a mode aims at 0.006, or with --aim kind first at the
-kind's thin.min and then at 0.006.
+passes every gate; a mode aims at 0.005, or with --aim kind first at the
+kind's thin.min and then at 0.005.
   hidden  drop faces hidden inside the model (hidden.mjs)
   --...   a thicken.mjs mode, then tidy.mjs (floor and normals); up to 3
           passes while the wall still grows

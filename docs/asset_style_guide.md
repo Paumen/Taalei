@@ -156,7 +156,7 @@ Every rule that asserts on one recorded field of one model lives here as a row: 
 
 Rows here: `I01` (chunky, a warning), `G05`–`G06` (grounded, centred, warnings), `G09`, `G11`–`G15`, `G17` and `G30` (materials and the band budget), `G19` and `G32` (barrel triangles), `G27` (thin parts), `G31` (no `taupe-dark` at `size:s`). Their values and exceptions are in the file.
 
-- **`G27`** — 0.006 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, `minWall` under it a warning, and `minWall` under 0.006 always an error.
+- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, `minWall` under it a warning, and `minWall` under 0.005 always an error.
 - **`G13`** — Bands are capped at `bands.max` on the kind in `lint/kinds.json` (per `F10`, 5 by default). A kind raises it only where several colours define the thing itself.
 - **`I01`** — `thickRel`, the model's thickness against the median of its kind, warns below 0.5, on leaf kinds only.
 

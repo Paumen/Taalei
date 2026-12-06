@@ -228,7 +228,7 @@ function kindLimits(model) {
   return pick('longest') ?? pick('high') ?? { measure: 'longest', min: null, max: null };
 }
 
-const THIN_STEPS = [0.006, 0.012, 0.026, 0.054];
+const THIN_STEPS = [0.005, 0.012, 0.026, 0.054];
 function thinSteps(model) {
   const m = read(VARS.models).models.find((x) => `${x.kit}/${x.name}` === model);
   const need = m ? withKindFields(m, buildKindFields(read(VARS.kinds))).thinmin ?? 0 : 0;
