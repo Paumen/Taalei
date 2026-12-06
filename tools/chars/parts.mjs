@@ -22,11 +22,11 @@ const PLAIN = [
 ];
 const PLAIN_PRESET = { face: 'face-mage', eyes: 'eyes-knight', brows: 'brows-ranger', nose: 'nose-mage', ears: 'ears-mage', torso: 'torso-plain', arms: 'arms-plain', legs: 'legs-plain' };
 const FITS = [
-  { id: 'aq-hallow/hat-pirate', slot: 'headwear', bone: 'head', at: [0, 0.6, 0], rot: [-22, 0, 0] },
+  { id: 'aq-hallow/hat-pirate', slot: 'headwear', bone: 'head', at: [0, 0.6, 0], rot: [-34, 0, 0] },
   { id: 'aq-hallow/hat-top', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [-22, 0, 0] },
   { id: 'aq-hallow/hat-wizard', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [-22, 0, 0] },
   { id: 'kay-mixed/mining-helmet', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [-22, 0, 0] },
-  { id: 'kay-skeleton-1/helmet-horned', slot: 'headwear', bone: 'head', at: [0, 0.462, 0], rot: [-12, 0, 0] },
+  { id: 'kay-skeleton-1/helmet-horned', slot: 'headwear', bone: 'head', at: [0, 0.478, 0], rot: [-22, 0, 0] },
   { id: 'lpa-west/hat-a', slot: 'headwear', bone: 'head', at: [0, 0.545, 0], rot: [0, 90, -22] },
   { id: 'lpa-west/hat-b', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [0, 90, -22] },
   { id: 'lpa-west/hat-c', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [0, 90, -22] },
@@ -34,11 +34,11 @@ const FITS = [
   { id: 'quat-rpg/crown', slot: 'headwear', bone: 'head', at: [0, 0.575, 0], rot: [-22, 0, 0] },
   { id: 'quat-rpg/crown-2', slot: 'headwear', bone: 'head', at: [0, 0.565, 0], rot: [-22, 0, 0] },
   { id: 'taalei-kit/graduation-cap', slot: 'headwear', bone: 'head', at: [0, 0.59, 0], rot: [-22, 0, 0] },
-  { id: 'western/cowboy-hat', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [22, 180, 0] },
-  { id: 'm3-base/compass-pouch', slot: 'waist', bone: 'hips', at: [0.035, 0.11, -0.13], rot: [0, 165, 0] },
+  { id: 'western/cowboy-hat', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [34, 180, 0] },
+  { id: 'm3-base/compass-pouch', slot: 'waist', bone: 'hips', at: [0.035, 0.12, -0.119], rot: [0, 165, 0] },
   { id: 'm3-base/pouch-01', slot: 'waist', bone: 'hips', at: [-0.034, 0.18, -0.094], rot: [90, -160, 0] },
   { id: 'm3-base/pouch-02', slot: 'waist', bone: 'hips', at: [0, 0.18, -0.095], rot: [90, 180, 0] },
-  { id: 'quat-props/pouch-large', slot: 'waist', bone: 'hips', at: [0.09, 0.12, -0.107], rot: [0, 140, 0] },
+  { id: 'quat-props/pouch-large', slot: 'waist', bone: 'hips', at: [0.08, 0.12, -0.098], rot: [-9.2, 139.4, 7.8] },
   { id: 'quat-rpg/bag', slot: 'waist', bone: 'hips', at: [-0.105, 0.15, -0.1], rot: [0, -140, 0] },
   { id: 'quat-rpg/backpack', slot: 'back', bone: 'chest', at: [0, 0.18, -0.12], rot: [0, 180, 0] },
   { id: 'quat-survival/backpack', slot: 'back', bone: 'chest', at: [0, 0.13, -0.151], rot: [-10, 180, 0] },
