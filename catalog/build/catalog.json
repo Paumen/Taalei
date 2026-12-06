@@ -128307,7 +128307,7 @@
   {
    "kit": "kay-city",
    "name": "car-police",
-   "hash": "a98f6ea0d5",
+   "hash": "65996d8545",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -128318,10 +128318,10 @@
    "tris": 1262,
    "tpu": 2157,
    "mat": 1,
-   "bands": 6,
+   "bands": 7,
    "calls": 1,
-   "bytes": 60832,
-   "vtx": 1616,
+   "bytes": 61024,
+   "vtx": 1622,
    "grounded": true,
    "centered": true,
    "minEdge": 0.007,
@@ -128331,16 +128331,18 @@
    "avgTri": 0.00458,
    "anglePct": 65,
    "pieces": 20,
-   "vpt": 1.28,
+   "vpt": 1.29,
    "cells": [
     "6,1",
     "15,3",
     "3,2",
     "5,2",
     "6,0",
+    "4,2",
     "8,0"
    ],
    "colors": [
+    "#1564a4",
     "#3a3e4b",
     "#7a3525",
     "#7a8491",
@@ -128356,24 +128358,7 @@
     "plastic"
    ],
    "variant": "kay-city/car-sedan",
-   "backface": [
-    {
-     "side": "below",
-     "share": 0.0139,
-     "view": "0/-89.9",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
-   "thickRel": 1.03,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "1.4% of view 0/-89.9 over 0.5%: open 100.0%"
-    }
-   ]
+   "thickRel": 1.03
   },
   {
    "kit": "kay-city",
@@ -190299,7 +190284,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "police",
-   "hash": "207a36ef91",
+   "hash": "65d8a2a843",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190312,8 +190297,8 @@
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 79212,
-   "vtx": 2114,
+   "bytes": 80332,
+   "vtx": 2149,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
@@ -190323,11 +190308,11 @@
    "avgTri": 0.00216,
    "anglePct": 65,
    "pieces": 12,
-   "vpt": 1.26,
+   "vpt": 1.28,
    "cells": [
+    "6,1",
     "5,2",
     "15,3",
-    "6,1",
     "8,0",
     "4,2",
     "3,2",
@@ -405701,7 +405686,7 @@
   {
    "kit": "rgp-cars",
    "name": "police-car",
-   "hash": "a014d34d0d",
+   "hash": "672fd3493c",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -405712,10 +405697,10 @@
    "tris": 1444,
    "tpu": 2502,
    "mat": 1,
-   "bands": 7,
+   "bands": 8,
    "calls": 1,
-   "bytes": 71848,
-   "vtx": 1926,
+   "bytes": 72456,
+   "vtx": 1945,
    "grounded": true,
    "centered": true,
    "minEdge": 0.005,
@@ -405725,17 +405710,19 @@
    "avgTri": 0.00374,
    "anglePct": 59,
    "pieces": 29,
-   "vpt": 1.33,
+   "vpt": 1.35,
    "cells": [
     "6,1",
     "15,3",
+    "5,2",
     "3,2",
+    "4,2",
     "8,0",
     "13,3",
-    "6,0",
-    "5,2"
+    "6,0"
    ],
    "colors": [
+    "#1564a4",
     "#3a3e4b",
     "#59534e",
     "#7a3525",
@@ -405754,6 +405741,11 @@
    ],
    "thickRel": 1,
    "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G13 bands 8 wants max 7"
+    },
     {
      "level": "warning",
      "check": "measures",
