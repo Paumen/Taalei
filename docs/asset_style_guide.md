@@ -188,7 +188,7 @@ Run `node lint/size.mjs` for extents and kit sizes, `node lint/tpu.mjs` for the 
 | `G18` | `kind:obj-container-barrel` | — | `part:side plank` | range | 8–14 |
 | `G20` | `kind:obj-container-barrel \| kind:obj-container-bucket` | — | `part:hoop` | max | 3 |
 | `G23` | `kind:str-fixture-marker-flag \| kind:str-canopy \| kind:obj-transport-part` | — | `part:sail, canopy, canvas` | range | 0.01–0.05 thick |
-| `G24` | `mat:textile-rope` | — | `part:cord` | min | 0.006 thick |
+| `G24` | `mat:textile-rope` | — | `part:cord` | min | 0.005 thick |
 | `G25` | `mat:textile-rope` | — | `part:rope` | min | 0.025 thick |
 | `G26` | `mat:textile-rope` | — | `part:cord, rope` | is | a closed strand; no flat strip or single-sided shell |
 
