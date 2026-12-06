@@ -2252,7 +2252,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.05,
+    "factor": 1.07,
     "kinds": 25
    }
   },
@@ -32783,7 +32783,7 @@
    "name": "Small",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 4382,
+   "count": 4381,
    "derived": true
   },
   {
@@ -32791,7 +32791,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 3617,
+   "count": 3618,
    "derived": true
   },
   {
@@ -43639,13 +43639,13 @@
    "kit": "aq-hallow",
    "collection": "aq",
    "name": "hat-pirate",
-   "hash": "7f540ec9b7",
+   "hash": "3580c0f36d",
    "kind": "obj-equipment-apparel-headgear",
    "size": "s",
    "wdh": [
     0.415,
     0.367,
-    0.146
+    0.179
    ],
    "tris": 654,
    "tpu": 1907,
@@ -43654,13 +43654,12 @@
    "calls": 1,
    "bytes": 18660,
    "vtx": 413,
-   "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.011,
-   "thick": 0.1271,
-   "avgTri": 0.00076,
-   "anglePct": 3,
+   "minEdge": 0.008,
+   "minWall": 0.0016,
+   "thick": 0.1199,
+   "avgTri": 0.0008,
+   "anglePct": 2,
    "pieces": 2,
    "vpt": 0.63,
    "cells": [
@@ -43675,7 +43674,17 @@
     "leather",
     "pirate"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.01,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0016 wants min 0.006"
+    }
+   ],
+   "mark": [
+    "grounded"
+   ]
   },
   {
    "kit": "aq-hallow",
@@ -177397,27 +177406,27 @@
    "kit": "kay-skeleton-1",
    "collection": "kay-undead",
    "name": "helmet-horned",
-   "hash": "ae50374254",
+   "hash": "dab500042e",
    "kind": "obj-equipment-armor",
-   "size": "s",
+   "size": "m",
    "wdh": [
-    0.483,
-    0.404,
-    0.402
+    0.55,
+    0.433,
+    0.456
    ],
    "tris": 668,
    "tpu": 1948,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 25652,
+   "bytes": 25664,
    "vtx": 629,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.008,
-   "minWall": 0.061,
-   "thick": 0.1664,
-   "avgTri": 0.00082,
+   "minEdge": 0.009,
+   "minWall": 0.0482,
+   "thick": 0.1615,
+   "avgTri": 0.00103,
    "anglePct": 8,
    "pieces": 3,
    "vpt": 0.94,
@@ -177439,7 +177448,7 @@
     "metal-steel"
    ],
    "variant": "kay-skeleton-1/helmet-horned",
-   "thickRel": 2.29
+   "thickRel": 2.23
   },
   {
    "kit": "kay-skeleton-1",
@@ -269708,12 +269717,12 @@
   {
    "kit": "lpa-construction",
    "name": "helmet",
-   "hash": "4091951078",
+   "hash": "d8893c2e6b",
    "kind": "obj-equipment-apparel-headgear",
    "size": "s",
    "wdh": [
-    0.414,
-    0.38,
+    0.385,
+    0.35,
     0.222
    ],
    "tris": 148,
@@ -269721,15 +269730,15 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 13160,
+   "bytes": 13164,
    "vtx": 338,
    "grounded": true,
    "centered": true,
    "minEdge": 0.013,
-   "minWall": 0.0341,
-   "thick": 0.1753,
-   "avgTri": 0.00277,
-   "anglePct": 14,
+   "minWall": 0.0355,
+   "thick": 0.1812,
+   "avgTri": 0.00246,
+   "anglePct": 11,
    "pieces": 1,
    "vpt": 2.28,
    "cells": [
@@ -269743,7 +269752,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.48
+   "thickRel": 1.53
   },
   {
    "kit": "lpa-construction",
@@ -292823,13 +292832,13 @@
   {
    "kit": "m3-base",
    "name": "compass-pouch",
-   "hash": "ce7c599001",
+   "hash": "f9f16f0336",
    "kind": "obj-equipment-apparel-bag",
    "size": "s",
    "wdh": [
-    0.12,
-    0.063,
-    0.124
+    0.09,
+    0.047,
+    0.093
    ],
    "tris": 2278,
    "tpu": 6641,
@@ -292841,9 +292850,9 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0032,
+   "minWall": 0.0023,
    "thick": 0.1723,
-   "avgTri": 0.00004,
+   "avgTri": 0.00002,
    "anglePct": 11,
    "pieces": 8,
    "vpt": 1.11,
@@ -292863,14 +292872,14 @@
    "thickRel": 0.89,
    "lint": [
     {
-     "level": "warning",
+     "level": "error",
      "check": "size",
-     "text": "longest 0.124 under min 0.15 (obj-equipment-apparel-bag)"
+     "text": "longest 0.093 under min 0.15 (obj-equipment-apparel-bag)"
     },
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0032 wants min 0.006"
+     "text": "G27 minWall 0.0023 wants min 0.006"
     }
    ]
   },
@@ -312578,27 +312587,27 @@
   {
    "kit": "m3-base",
    "name": "pouch-01",
-   "hash": "257c72ac6c",
+   "hash": "622c235e16",
    "kind": "obj-equipment-apparel-bag",
    "size": "s",
    "wdh": [
-    0.109,
-    0.113,
-    0.087
+    0.082,
+    0.085,
+    0.065
    ],
    "tris": 328,
    "tpu": 956,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 13188,
+   "bytes": 13192,
    "vtx": 304,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0122,
+   "minEdge": 0.002,
+   "minWall": 0.0091,
    "thick": 0.196,
-   "avgTri": 0.00019,
+   "avgTri": 0.00011,
    "anglePct": 30,
    "pieces": 2,
    "vpt": 0.93,
@@ -312616,36 +312625,36 @@
    "thickRel": 1.01,
    "lint": [
     {
-     "level": "warning",
+     "level": "error",
      "check": "size",
-     "text": "longest 0.113 under min 0.15 (obj-equipment-apparel-bag)"
+     "text": "longest 0.085 under min 0.15 (obj-equipment-apparel-bag)"
     }
    ]
   },
   {
    "kit": "m3-base",
    "name": "pouch-02",
-   "hash": "d6a40e10df",
+   "hash": "9faad5046c",
    "kind": "obj-equipment-apparel-bag",
    "size": "s",
    "wdh": [
-    0.091,
-    0.118,
-    0.082
+    0.068,
+    0.088,
+    0.062
    ],
    "tris": 316,
    "tpu": 921,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 12796,
+   "bytes": 12800,
    "vtx": 294,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0115,
-   "thick": 0.2187,
-   "avgTri": 0.00016,
+   "minEdge": 0.002,
+   "minWall": 0.0086,
+   "thick": 0.2186,
+   "avgTri": 0.00009,
    "anglePct": 34,
    "pieces": 2,
    "vpt": 0.93,
@@ -312660,12 +312669,12 @@
     "m3"
    ],
    "variant": "m3-base/pouch-01",
-   "thickRel": 1.13,
+   "thickRel": 1.12,
    "lint": [
     {
-     "level": "warning",
+     "level": "error",
      "check": "size",
-     "text": "longest 0.118 under min 0.15 (obj-equipment-apparel-bag)"
+     "text": "longest 0.088 under min 0.15 (obj-equipment-apparel-bag)"
     }
    ]
   },
@@ -374197,27 +374206,27 @@
   {
    "kit": "quat-props",
    "name": "pouch-large",
-   "hash": "5577045e42",
+   "hash": "4e3f1bc3c5",
    "kind": "obj-equipment-apparel-bag",
    "size": "s",
    "wdh": [
-    0.15,
-    0.08,
-    0.106
+    0.113,
+    0.06,
+    0.079
    ],
    "tris": 941,
    "tpu": 2743,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 43524,
+   "bytes": 43520,
    "vtx": 1137,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0048,
+   "minWall": 0.0036,
    "thick": 0.2169,
-   "avgTri": 0.0001,
+   "avgTri": 0.00006,
    "anglePct": 17,
    "pieces": 11,
    "vpt": 1.21,
@@ -374237,9 +374246,14 @@
    "thickRel": 1.12,
    "lint": [
     {
+     "level": "warning",
+     "check": "size",
+     "text": "longest 0.113 under min 0.15 (obj-equipment-apparel-bag)"
+    },
+    {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0048 wants min 0.006"
+     "text": "G27 minWall 0.0036 wants min 0.006"
     }
    ]
   },
@@ -460406,7 +460420,7 @@
   {
    "kit": "western",
    "name": "cowboy-hat",
-   "hash": "cd58a5cb13",
+   "hash": "e541ba611e",
    "kind": "obj-equipment-apparel-headgear",
    "size": "s",
    "wdh": [
@@ -460425,7 +460439,7 @@
    "centered": true,
    "minEdge": 0.008,
    "minWall": 0.0117,
-   "thick": 0.1275,
+   "thick": 0.1273,
    "avgTri": 0.00095,
    "anglePct": 13,
    "pieces": 4,
@@ -460439,7 +460453,7 @@
    "tags": [
     "leather"
    ],
-   "thickRel": 1.08,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
