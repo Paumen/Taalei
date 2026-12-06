@@ -39853,6 +39853,16 @@
     "metal-steel",
     "wood-mid"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0039,
+     "view": "180/50",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 1,
    "lint": [
     {
@@ -39864,6 +39874,11 @@
      "level": "error",
      "check": "palette",
      "text": "wood-mid wants camel, has basalt chestnut"
+    },
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.4% of view 180/50 over 0.2%: open 100.0%"
     },
     {
      "level": "error",
@@ -389629,7 +389644,7 @@
   {
    "kit": "quat-survival",
    "name": "backpack",
-   "hash": "7f786b4034",
+   "hash": "6c07ca4fb2",
    "kind": "obj-equipment-apparel-bag",
    "size": "s",
    "wdh": [
@@ -389647,10 +389662,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minWall": 0.0059,
-   "thick": 0.1687,
+   "minWall": 0.0065,
+   "thick": 0.1688,
    "avgTri": 0.00057,
-   "anglePct": 47,
+   "anglePct": 48,
    "pieces": 33,
    "vpt": 1.35,
    "cells": [
@@ -389669,14 +389684,7 @@
     "qua",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.91,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0059 wants min 0.006"
-    }
-   ]
+   "thickRel": 0.91
   },
   {
    "kit": "quat-survival",
@@ -435339,12 +435347,12 @@
   {
    "kit": "styloo-furniture",
    "name": "wooden-spoon",
-   "hash": "5947797a80",
+   "hash": "5b9a8ed243",
    "kind": "obj-kitchenware-cookware-utensil-spoon",
    "size": "s",
    "wdh": [
     0.057,
-    0.015,
+    0.016,
     0.2
    ],
    "tris": 523,
@@ -435352,13 +435360,13 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 19724,
+   "bytes": 19720,
    "vtx": 470,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0059,
-   "thick": 0.1548,
+   "minWall": 0.0064,
+   "thick": 0.1564,
    "avgTri": 0.00003,
    "anglePct": 61,
    "pieces": 1,
@@ -435374,14 +435382,7 @@
     "wood-mid"
    ],
    "variant": "styloo-furniture/wooden-spoon",
-   "thickRel": 1.04,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0059 wants min 0.006"
-    }
-   ]
+   "thickRel": 1.05
   },
   {
    "kit": "styloo-furniture",
@@ -460126,7 +460127,7 @@
   {
    "kit": "western",
    "name": "bed",
-   "hash": "0f18170890",
+   "hash": "f376e5b675",
    "kind": "obj-furnishing-furniture-bed-double",
    "size": "m",
    "wdh": [
@@ -460143,12 +460144,12 @@
    "vtx": 2129,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
+   "minEdge": 0.004,
    "minTube": 0.0279,
-   "minWall": 0.0029,
+   "minWall": 0.0083,
    "thick": 0.1154,
-   "avgTri": 0.004,
-   "anglePct": 95,
+   "avgTri": 0.00401,
+   "anglePct": 94,
    "pieces": 20,
    "vpt": 1.28,
    "cells": [
@@ -460170,9 +460171,9 @@
    "thickRel": 0.9,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0029 wants min 0.006"
+     "text": "G27 minWall 0.0083 wants min 0.012"
     }
    ]
   },
