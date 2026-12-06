@@ -21,6 +21,7 @@ const PLAIN = [
   { id: 'legs-plain', from: 'legs-rogue', moves: [['bark', 'taupe-dark', 0.095]] },
 ];
 const PLAIN_PRESET = { face: 'face-mage', eyes: 'eyes-knight', brows: 'brows-ranger', nose: 'nose-mage', ears: 'ears-mage', torso: 'torso-plain', arms: 'arms-plain', legs: 'legs-plain' };
+const SKINNED = [{ id: 'isa-homely/boots', slot: 'feet', rig: 'kay-adventurers/knight', drop: 0.003 }];
 const FITS = [
   { id: 'aq-hallow/hat-pirate', slot: 'headwear', bone: 'head', at: [0, 0.57, 0], rot: [-12, 0, 0] },
   { id: 'aq-hallow/hat-top', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [-22, 0, 0] },
@@ -200,7 +201,30 @@ for (const plain of PLAIN) {
   parts.set(`plain:${plain.id}`, { id: plain.id, slot, style: 'plain', from: plain.from, users: [], tris: soup.pos.length / 9, colours: colours(soup), recolourOf: [...parts.values()].find((p) => p.id === plain.from).recolourOf ?? plain.from });
 }
 
-const SLOT_ORDER = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'headwear', 'torso', 'chest', 'waist', 'arms', 'legs', 'back', 'weapon', 'extra'];
+for (const { id, slot, rig, drop } of SKINNED) {
+  const src = readGlb(join(WORK, `${rig}.glb`));
+  const legs = meshSoups(src).filter((s) => meshKind(s.name) === 'legs');
+  const names = src.json.skins[legs[0].skin].joints.map((j) => src.json.nodes[j].name);
+  const below = (l, u) => /^(lowerleg|foot|toes)\./.test(names[l.joints[4 * u + l.weights.subarray(4 * u, 4 * u + 4).indexOf(Math.max(...l.weights.subarray(4 * u, 4 * u + 4)))]]);
+  const soup = meshSoups(readGlb(join(WORK, `${id}.glb`)))[0];
+  const n = soup.pos.length / 3;
+  const joints = new Float64Array(n * 4), weights = new Float64Array(n * 4);
+  for (let v = 0; v < n; v++) {
+    let best = Infinity;
+    for (const l of legs) for (let u = 0; u < l.pos.length / 3; u++) {
+      if (Math.sign(l.pos[3 * u]) !== Math.sign(soup.pos[3 * v]) || !below(l, u)) continue;
+      const d = (l.pos[3 * u] - soup.pos[3 * v]) ** 2 + (l.pos[3 * u + 1] - soup.pos[3 * v + 1]) ** 2 + (l.pos[3 * u + 2] - soup.pos[3 * v + 2]) ** 2;
+      if (d < best) { best = d; joints.set(l.joints.subarray(4 * u, 4 * u + 4), 4 * v); weights.set(l.weights.subarray(4 * u, 4 * u + 4), 4 * v); }
+    }
+  }
+  const part = `${slot}-${id.split('/')[1]}`;
+  const pos = soup.pos.map((v, i) => (i % 3 === 1 ? v - drop : v));
+  const skinned = { ...soup, pos, skin: legs[0].skin, joints, weights };
+  writeSkinnedPart(join(OUT, `${part}.glb`), src, skinned, part, { taalei: { part: slot, from: id } });
+  parts.set(`skinned:${part}`, { id: part, slot, style: 'catalogue', from: id, users: [], tris: n / 3, colours: colours(skinned) });
+}
+
+const SLOT_ORDER = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'headwear', 'torso', 'chest', 'waist', 'arms', 'legs', 'feet', 'back', 'weapon', 'extra'];
 const list = [...parts.values()].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
 const fitted = FITS.map(({ id, slot, bone, at, rot }) => ({ id, slot, attach: `bone ${bone}`, fit: { bone, at, ...(rot ? { rot } : {}) }, users: [] }));
 const wearables = [...catalogWearables.values(), ...fitted].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
