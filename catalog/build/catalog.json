@@ -40184,31 +40184,31 @@
    "kit": "3dm-guns",
    "collection": "3dm",
    "name": "grease-gun",
-   "hash": "6b0abb6c5e",
+   "hash": "d7f67e2558",
    "kind": "obj-equipment-weapon-ranged-firearm-smg",
    "size": "s",
    "wdh": [
     0.049,
-    0.369,
-    0.205
+    0.37,
+    0.206
    ],
-   "tris": 3292,
-   "tpu": 9598,
+   "tris": 5280,
+   "tpu": 15394,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 219272,
-   "vtx": 6186,
+   "bytes": 208288,
+   "vtx": 5470,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0231,
-   "minWall": 0.0062,
-   "thick": 0.0962,
-   "avgTri": 0.00006,
-   "anglePct": 25,
-   "pieces": 38,
-   "vpt": 1.88,
+   "minTube": 0.0049,
+   "minWall": 0.0026,
+   "thick": 0.0887,
+   "avgTri": 0.00003,
+   "anglePct": 36,
+   "pieces": 25,
+   "vpt": 1.04,
    "cells": [
     "13,3",
     "15,3"
@@ -40222,7 +40222,24 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.6,
+   "lint": [
+    {
+     "level": "error",
+     "check": "tpu",
+     "text": "tpu 15394 over max 10000 (obj)"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minTube 0.0049 wants min 0.006"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0026 wants min 0.006"
+    }
+   ]
   },
   {
    "kit": "3dm-guns",
