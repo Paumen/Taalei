@@ -22,11 +22,11 @@ const PLAIN = [
 ];
 const PLAIN_PRESET = { face: 'face-mage', eyes: 'eyes-knight', brows: 'brows-ranger', nose: 'nose-mage', ears: 'ears-mage', torso: 'torso-plain', arms: 'arms-plain', legs: 'legs-plain' };
 const FITS = [
-  { id: 'aq-hallow/hat-pirate', slot: 'headwear', bone: 'head', at: [0, 0.636, 0], rot: [-12, 0, 0] },
+  { id: 'aq-hallow/hat-pirate', slot: 'headwear', bone: 'head', at: [0, 0.57, 0], rot: [-12, 0, 0] },
   { id: 'aq-hallow/hat-top', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [-22, 0, 0] },
   { id: 'aq-hallow/hat-wizard', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [-22, 0, 0] },
   { id: 'kay-mixed/mining-helmet', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [-22, 0, 0] },
-  { id: 'kay-skeleton-1/helmet-horned', slot: 'headwear', bone: 'head', at: [0, 0.568, 0], rot: [-8, 0, 0] },
+  { id: 'kay-skeleton-1/helmet-horned', slot: 'headwear', bone: 'head', at: [0, 0.55, 0], rot: [-8, 0, 0] },
   { id: 'lpa-west/hat-a', slot: 'headwear', bone: 'head', at: [0, 0.545, 0], rot: [0, 90, -22] },
   { id: 'lpa-west/hat-b', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [0, 90, -22] },
   { id: 'lpa-west/hat-c', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [0, 90, -22] },
