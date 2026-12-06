@@ -26,7 +26,7 @@ const FITS = [
   { id: 'aq-hallow/hat-top', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [-22, 0, 0] },
   { id: 'aq-hallow/hat-wizard', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [-22, 0, 0] },
   { id: 'kay-mixed/mining-helmet', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [-22, 0, 0] },
-  { id: 'kay-skeleton-1/helmet-horned', slot: 'headwear', bone: 'head', at: [0, 0.55, 0], rot: [-8, 0, 0] },
+  { id: 'kay-skeleton-1/helmet-horned', slot: 'headwear', bone: 'head', at: [0, 0.53, 0] },
   { id: 'lpa-west/hat-a', slot: 'headwear', bone: 'head', at: [0, 0.545, 0], rot: [0, 90, -22] },
   { id: 'lpa-west/hat-b', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [0, 90, -22] },
   { id: 'lpa-west/hat-c', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [0, 90, -22] },
