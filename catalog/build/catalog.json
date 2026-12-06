@@ -43778,12 +43778,27 @@
     "halloween",
     "textile-cloth-dark"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0039,
+     "view": "135/50",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 0.94,
    "lint": [
     {
      "level": "warning",
      "check": "size",
      "text": "longest 0.535 over max 0.45 (obj-equipment-apparel-headgear)"
+    },
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.4% of view 135/50 over 0.2%: open 100.0%"
     }
    ]
   },
@@ -98407,7 +98422,25 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.94
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0028,
+     "view": "270/20",
+     "causes": {
+      "inverted": 0.82,
+      "open": 0.18
+     }
+    }
+   ],
+   "thickRel": 1.94,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.3% of view 270/20 over 0.2%: inverted 82.0%, open 18.0%"
+    }
+   ]
   },
   {
    "kit": "household",
@@ -189223,7 +189256,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "ambulance",
-   "hash": "eb97a338cf",
+   "hash": "24395aec52",
    "kind": "obj-transport-land-road-truck",
    "size": "m",
    "wdh": [
@@ -189231,28 +189264,28 @@
     1.323,
     0.733
    ],
-   "tris": 1708,
-   "tpu": 2887,
+   "tris": 2804,
+   "tpu": 4740,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 78708,
-   "vtx": 2092,
+   "bytes": 114376,
+   "vtx": 3001,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0203,
-   "thick": 0.2476,
-   "avgTri": 0.00361,
-   "anglePct": 83,
-   "pieces": 17,
-   "vpt": 1.22,
+   "thick": 0.2475,
+   "avgTri": 0.00221,
+   "anglePct": 82,
+   "pieces": 15,
+   "vpt": 1.07,
    "cells": [
     "5,2",
-    "3,2",
     "8,0",
     "15,3",
     "6,1",
+    "3,2",
     "6,0",
     "4,2"
    ],
@@ -189786,7 +189819,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "delivery-flat",
-   "hash": "8a5040f826",
+   "hash": "62d41191ce",
    "kind": "obj-transport-land-road-truck",
    "size": "m",
    "wdh": [
@@ -189794,23 +189827,23 @@
     1.323,
     0.549
    ],
-   "tris": 1141,
-   "tpu": 2020,
+   "tris": 2574,
+   "tpu": 4556,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 52024,
-   "vtx": 1364,
+   "bytes": 99916,
+   "vtx": 2592,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minTube": 0.043,
-   "minWall": 0.0203,
-   "thick": 0.1836,
-   "avgTri": 0.00272,
-   "anglePct": 70,
+   "minEdge": 0,
+   "minTube": 0.0427,
+   "minWall": 0.0712,
+   "thick": 0.1839,
+   "avgTri": 0.00122,
+   "anglePct": 67,
    "pieces": 8,
-   "vpt": 1.2,
+   "vpt": 1.01,
    "cells": [
     "15,3",
     "6,1",
@@ -189836,12 +189869,24 @@
     "plastic"
    ],
    "variant": "ken-car/delivery",
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0069,
+     "view": "90/20",
+     "causes": {
+      "doubled": 0.99,
+      "open": 0.01,
+      "inverted": 0
+     }
+    }
+   ],
    "thickRel": 0.83,
    "lint": [
     {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0203 wants min 0.026"
+     "level": "error",
+     "check": "backface",
+     "text": "0.7% of view 90/20 over 0.5%: doubled 99.0%, open 1.0%"
     }
    ]
   },
@@ -189849,7 +189894,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "delivery",
-   "hash": "eab8f693d4",
+   "hash": "aca8a0ebfb",
    "kind": "obj-transport-land-road-truck",
    "size": "m",
    "wdh": [
@@ -189857,22 +189902,22 @@
     1.323,
     0.672
    ],
-   "tris": 1362,
-   "tpu": 2411,
+   "tris": 2476,
+   "tpu": 4383,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 62164,
-   "vtx": 1640,
+   "bytes": 98324,
+   "vtx": 2561,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0203,
-   "thick": 0.2634,
-   "avgTri": 0.00405,
-   "anglePct": 84,
+   "thick": 0.2633,
+   "avgTri": 0.00224,
+   "anglePct": 83,
    "pieces": 14,
-   "vpt": 1.2,
+   "vpt": 1.03,
    "cells": [
     "15,3",
     "5,2",
@@ -189913,7 +189958,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "firetruck",
-   "hash": "3af3bbfe5a",
+   "hash": "4613fc68b1",
    "kind": "obj-transport-land-road-truck",
    "size": "m",
    "wdh": [
@@ -189921,23 +189966,23 @@
     1.384,
     0.692
    ],
-   "tris": 1648,
-   "tpu": 2789,
+   "tris": 2767,
+   "tpu": 4682,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 78464,
-   "vtx": 2095,
+   "bytes": 115120,
+   "vtx": 3031,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minTube": 0.0419,
+   "minEdge": 0,
+   "minTube": 0.0411,
    "minWall": 0.0203,
-   "thick": 0.2742,
-   "avgTri": 0.00339,
-   "anglePct": 77,
-   "pieces": 15,
-   "vpt": 1.27,
+   "thick": 0.2736,
+   "avgTri": 0.00203,
+   "anglePct": 76,
+   "pieces": 16,
+   "vpt": 1.1,
    "cells": [
     "8,0",
     "15,3",
@@ -189977,7 +190022,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "garbage-truck",
-   "hash": "2c52ddce19",
+   "hash": "9f0bac625d",
    "kind": "obj-transport-land-road-truck",
    "size": "m",
    "wdh": [
@@ -189985,23 +190030,23 @@
     1.404,
     0.651
    ],
-   "tris": 1818,
-   "tpu": 2842,
+   "tris": 3124,
+   "tpu": 4883,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 86152,
-   "vtx": 2303,
+   "bytes": 129640,
+   "vtx": 3417,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0261,
-   "minWall": 0.0203,
-   "thick": 0.2499,
-   "avgTri": 0.00263,
+   "minTube": 0.0193,
+   "minWall": 0.0335,
+   "thick": 0.2502,
+   "avgTri": 0.00154,
    "anglePct": 73,
-   "pieces": 22,
-   "vpt": 1.27,
+   "pieces": 20,
+   "vpt": 1.09,
    "cells": [
     "1,1",
     "15,3",
@@ -190031,9 +190076,9 @@
    "thickRel": 1.13,
    "lint": [
     {
-     "level": "warning",
+     "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0203 wants min 0.026"
+     "text": "G27 minTube 0.0193 wants min 0.026"
     }
    ]
   },
@@ -190041,7 +190086,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "hatchback-sports",
-   "hash": "32431e0028",
+   "hash": "4d6450acd9",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190049,22 +190094,22 @@
     1.16,
     0.448
    ],
-   "tris": 1282,
-   "tpu": 2985,
+   "tris": 2088,
+   "tpu": 4861,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 56368,
-   "vtx": 1473,
+   "bytes": 82100,
+   "vtx": 2126,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0203,
-   "thick": 0.2498,
-   "avgTri": 0.00236,
+   "thick": 0.2503,
+   "avgTri": 0.00147,
    "anglePct": 59,
    "pieces": 7,
-   "vpt": 1.15,
+   "vpt": 1.02,
    "cells": [
     "6,1",
     "15,3",
@@ -190104,7 +190149,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "police",
-   "hash": "360fce1463",
+   "hash": "f8dd27d26a",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190112,23 +190157,23 @@
     1.262,
     0.529
    ],
-   "tris": 1826,
-   "tpu": 3389,
+   "tris": 2304,
+   "tpu": 4276,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 72176,
-   "vtx": 1866,
+   "bytes": 91876,
+   "vtx": 2392,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0409,
+   "minTube": 0.0407,
    "minWall": 0.0203,
    "thick": 0.2284,
-   "avgTri": 0.00177,
+   "avgTri": 0.00141,
    "anglePct": 64,
    "pieces": 4,
-   "vpt": 1.02,
+   "vpt": 1.04,
    "cells": [
     "6,1",
     "15,3",
@@ -190168,7 +190213,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "race-future",
-   "hash": "6eba2db9a3",
+   "hash": "3b664456ec",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190176,22 +190221,22 @@
     1.083,
     0.339
    ],
-   "tris": 1304,
-   "tpu": 3525,
+   "tris": 2068,
+   "tpu": 5590,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 54692,
-   "vtx": 1417,
+   "bytes": 79568,
+   "vtx": 2051,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minWall": 0.0258,
-   "thick": 0.181,
-   "avgTri": 0.00181,
-   "anglePct": 58,
+   "minWall": 0.0407,
+   "thick": 0.1817,
+   "avgTri": 0.00116,
+   "anglePct": 57,
    "pieces": 5,
-   "vpt": 1.09,
+   "vpt": 0.99,
    "cells": [
     "15,3",
     "4,2",
@@ -190218,20 +190263,13 @@
     "plastic"
    ],
    "variant": "ken-car/race",
-   "thickRel": 0.77,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0258 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.78
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "race",
-   "hash": "0c9a7ae874",
+   "hash": "dbb9f79552",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190239,22 +190277,22 @@
     1.042,
     0.298
    ],
-   "tris": 948,
-   "tpu": 2457,
+   "tris": 1952,
+   "tpu": 5059,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 40536,
-   "vtx": 1042,
+   "bytes": 74080,
+   "vtx": 1902,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.01,
-   "minWall": 0.0813,
-   "thick": 0.1524,
-   "avgTri": 0.00197,
+   "minEdge": 0.005,
+   "minWall": 0.0407,
+   "thick": 0.1536,
+   "avgTri": 0.00097,
    "anglePct": 63,
    "pieces": 5,
-   "vpt": 1.1,
+   "vpt": 0.97,
    "cells": [
     "8,0",
     "15,3",
@@ -190281,13 +190319,13 @@
     "plastic"
    ],
    "variant": "ken-car/race",
-   "thickRel": 0.65
+   "thickRel": 0.66
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "sedan-sports",
-   "hash": "f47d82da66",
+   "hash": "2fbe5fa8ba",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190295,22 +190333,22 @@
     1.038,
     0.448
    ],
-   "tris": 1301,
-   "tpu": 3385,
+   "tris": 2088,
+   "tpu": 5432,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 56248,
-   "vtx": 1466,
+   "bytes": 81124,
+   "vtx": 2096,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0294,
-   "thick": 0.2404,
-   "avgTri": 0.00239,
+   "minWall": 0.0406,
+   "thick": 0.2405,
+   "avgTri": 0.0015,
    "anglePct": 63,
    "pieces": 8,
-   "vpt": 1.13,
+   "vpt": 1,
    "cells": [
     "6,1",
     "15,3",
@@ -190342,7 +190380,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "sedan",
-   "hash": "cef5937c37",
+   "hash": "3084bcd9fe",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190350,22 +190388,22 @@
     1.038,
     0.529
    ],
-   "tris": 1254,
-   "tpu": 2829,
+   "tris": 2032,
+   "tpu": 4585,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 52836,
-   "vtx": 1369,
+   "bytes": 78400,
+   "vtx": 2022,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0712,
-   "thick": 0.2155,
-   "avgTri": 0.00228,
+   "minWall": 0.0407,
+   "thick": 0.2156,
+   "avgTri": 0.00142,
    "anglePct": 52,
-   "pieces": 7,
-   "vpt": 1.09,
+   "pieces": 9,
+   "vpt": 1,
    "cells": [
     "6,1",
     "15,3",
@@ -190397,7 +190435,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "suv-luxury",
-   "hash": "dc90f89005",
+   "hash": "2db9bb1f05",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190405,22 +190443,22 @@
     1.16,
     0.529
    ],
-   "tris": 1101,
-   "tpu": 2223,
+   "tris": 2086,
+   "tpu": 4211,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 45216,
-   "vtx": 1159,
+   "bytes": 80724,
+   "vtx": 2084,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0203,
-   "thick": 0.2375,
-   "avgTri": 0.00294,
+   "minWall": 0.0712,
+   "thick": 0.2376,
+   "avgTri": 0.00157,
    "anglePct": 60,
-   "pieces": 8,
-   "vpt": 1.05,
+   "pieces": 7,
+   "vpt": 1,
    "cells": [
     "6,1",
     "15,3",
@@ -190446,20 +190484,13 @@
     "plastic"
    ],
    "variant": "ken-car/suv",
-   "thickRel": 1.02,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0203 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.02
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "suv",
-   "hash": "3a09aef96b",
+   "hash": "1c98f0dadb",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190467,22 +190498,22 @@
     1.099,
     0.529
    ],
-   "tris": 1502,
-   "tpu": 3201,
+   "tris": 2474,
+   "tpu": 5272,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 62704,
-   "vtx": 1631,
+   "bytes": 94232,
+   "vtx": 2434,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0203,
-   "thick": 0.2289,
-   "avgTri": 0.00211,
-   "anglePct": 59,
+   "thick": 0.2291,
+   "avgTri": 0.00129,
+   "anglePct": 58,
    "pieces": 8,
-   "vpt": 1.09,
+   "vpt": 0.98,
    "cells": [
     "15,3",
     "6,1",
@@ -190523,7 +190554,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "taxi",
-   "hash": "a838c89310",
+   "hash": "c344bc791a",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190531,22 +190562,22 @@
     1.119,
     0.61
    ],
-   "tris": 1758,
-   "tpu": 3679,
+   "tris": 2072,
+   "tpu": 4336,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 66576,
-   "vtx": 1704,
+   "bytes": 80176,
+   "vtx": 2070,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0712,
+   "minWall": 0.0406,
    "thick": 0.2214,
-   "avgTri": 0.00174,
+   "avgTri": 0.00148,
    "anglePct": 55,
    "pieces": 3,
-   "vpt": 0.97,
+   "vpt": 1,
    "cells": [
     "15,3",
     "6,1",
@@ -190577,7 +190608,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "tractor-police",
-   "hash": "ffc3e32bff",
+   "hash": "9f6deeb927",
    "kind": "obj-transport-land-road",
    "size": "m",
    "wdh": [
@@ -190585,23 +190616,23 @@
     0.937,
     0.693
    ],
-   "tris": 1676,
-   "tpu": 4680,
+   "tris": 2278,
+   "tpu": 6361,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 70648,
-   "vtx": 1845,
+   "bytes": 95988,
+   "vtx": 2524,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.006,
-   "minTube": 0.0421,
+   "minEdge": 0.005,
+   "minTube": 0.0354,
    "minWall": 0.0177,
-   "thick": 0.165,
-   "avgTri": 0.00246,
-   "anglePct": 65,
+   "thick": 0.1651,
+   "avgTri": 0.00181,
+   "anglePct": 64,
    "pieces": 22,
-   "vpt": 1.1,
+   "vpt": 1.11,
    "cells": [
     "6,1",
     "15,3",
@@ -190639,7 +190670,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "tractor-shovel",
-   "hash": "229e652bc6",
+   "hash": "21c68e3b31",
    "kind": "obj-transport-land-road",
    "size": "m",
    "wdh": [
@@ -190647,23 +190678,22 @@
     1.005,
     0.615
    ],
-   "tris": 1746,
-   "tpu": 3671,
+   "tris": 2646,
+   "tpu": 5564,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 73640,
-   "vtx": 1926,
+   "bytes": 109952,
+   "vtx": 2892,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
-   "minTube": 0.1529,
-   "minWall": 0.0255,
-   "thick": 0.1817,
-   "avgTri": 0.00217,
-   "anglePct": 65,
+   "minWall": 0.0203,
+   "thick": 0.1813,
+   "avgTri": 0.00144,
+   "anglePct": 64,
    "pieces": 10,
-   "vpt": 1.1,
+   "vpt": 1.09,
    "cells": [
     "15,3",
     "6,0",
@@ -190693,7 +190723,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0255 wants min 0.026"
+     "text": "G27 minWall 0.0203 wants min 0.026"
     }
    ]
   },
@@ -190701,37 +190731,37 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "tractor",
-   "hash": "cc44a95ef0",
+   "hash": "f8da28161a",
    "kind": "obj-transport-land-road",
    "size": "m",
    "wdh": [
     0.546,
-    0.901,
+    0.896,
     0.652
    ],
-   "tris": 1548,
-   "tpu": 4495,
+   "tris": 2044,
+   "tpu": 5959,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 63088,
-   "vtx": 1634,
+   "bytes": 84308,
+   "vtx": 2204,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
-   "minTube": 0.0452,
+   "minTube": 0.0354,
    "minWall": 0.0177,
-   "thick": 0.1743,
-   "avgTri": 0.00253,
-   "anglePct": 64,
+   "thick": 0.173,
+   "avgTri": 0.00192,
+   "anglePct": 63,
    "pieces": 20,
-   "vpt": 1.06,
+   "vpt": 1.08,
    "cells": [
     "6,1",
     "15,3",
     "5,2",
-    "3,2",
-    "6,0"
+    "6,0",
+    "3,2"
    ],
    "colors": [
     "#3a3e4b",
@@ -190748,8 +190778,13 @@
     "plastic"
    ],
    "variant": "ken-car/tractor",
-   "thickRel": 0.8,
+   "thickRel": 0.79,
    "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "longest 0.896 under min 0.9 (obj-transport-land-road)"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -190849,7 +190884,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "truck-flat",
-   "hash": "09cca21e1f",
+   "hash": "8b15f59b3e",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190857,23 +190892,23 @@
     1.117,
     0.529
    ],
-   "tris": 1349,
-   "tpu": 2828,
+   "tris": 2488,
+   "tpu": 5216,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 60624,
-   "vtx": 1594,
+   "bytes": 96704,
+   "vtx": 2508,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.043,
-   "minWall": 0.0372,
-   "thick": 0.1845,
-   "avgTri": 0.00247,
-   "anglePct": 70,
+   "minTube": 0.0427,
+   "minWall": 0.061,
+   "thick": 0.1846,
+   "avgTri": 0.00135,
+   "anglePct": 68,
    "pieces": 11,
-   "vpt": 1.18,
+   "vpt": 1.01,
    "cells": [
     "15,3",
     "6,1",
@@ -190905,7 +190940,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "truck",
-   "hash": "2351626af1",
+   "hash": "b8b1d66ecf",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190913,22 +190948,22 @@
     1.201,
     0.529
    ],
-   "tris": 1247,
-   "tpu": 2432,
+   "tris": 2082,
+   "tpu": 4060,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 53084,
-   "vtx": 1378,
+   "bytes": 81068,
+   "vtx": 2096,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0407,
    "thick": 0.1915,
-   "avgTri": 0.00259,
+   "avgTri": 0.00157,
    "anglePct": 61,
    "pieces": 7,
-   "vpt": 1.11,
+   "vpt": 1.01,
    "cells": [
     "15,3",
     "6,1",
@@ -190962,7 +190997,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "van",
-   "hash": "557899ca04",
+   "hash": "bb8a91124a",
    "kind": "obj-transport-land-road-car",
    "size": "m",
    "wdh": [
@@ -190970,22 +191005,22 @@
     1.119,
     0.549
    ],
-   "tris": 1296,
-   "tpu": 2712,
+   "tris": 2082,
+   "tpu": 4357,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 54492,
-   "vtx": 1413,
+   "bytes": 80808,
+   "vtx": 2088,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0712,
    "thick": 0.2444,
-   "avgTri": 0.00248,
+   "avgTri": 0.00156,
    "anglePct": 56,
-   "pieces": 7,
-   "vpt": 1.09,
+   "pieces": 9,
+   "vpt": 1,
    "cells": [
     "6,1",
     "15,3",
@@ -221923,7 +221958,24 @@
     "metal-gold",
     "pickup"
    ],
-   "thickRel": 1.1
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.003,
+     "view": "0/20",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
+   "thickRel": 1.1,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.3% of view 0/20 over 0.2%: open 100.0%"
+    }
+   ]
   },
   {
    "kit": "ken-mini-dun",
@@ -282926,12 +282978,27 @@
     "textile-cloth-dark"
    ],
    "variant": "lpa-west/hat-a",
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.002,
+     "view": "315/50",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 1.02,
    "lint": [
     {
      "level": "warning",
      "check": "size",
      "text": "longest 0.489 over max 0.45 (obj-equipment-apparel-headgear)"
+    },
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.2% of view 315/50 over 0.2%: open 100.0%"
     }
    ]
   },
@@ -317830,7 +317897,24 @@
     "m3",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.62
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.1437,
+     "view": "0/-89.9",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
+   "thickRel": 1.62,
+   "lint": [
+    {
+     "level": "error",
+     "check": "backface",
+     "text": "14.4% of view 0/-89.9 over 5.0%: open 100.0%"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -447491,7 +447575,24 @@
     "textile-cloth-dark"
    ],
    "specialBand": "13,3",
-   "thickRel": 1.19
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.1904,
+     "view": "0/-89.9",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
+   "thickRel": 1.19,
+   "lint": [
+    {
+     "level": "error",
+     "check": "backface",
+     "text": "19.0% of view 0/-89.9 over 5.0%: open 100.0%"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
