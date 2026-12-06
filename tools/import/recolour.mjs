@@ -11,7 +11,8 @@ Moves every vertex in the --from band into the --to band of kits/colormap.png,
 keeping its place in the cell, so the gradient carries over. With --parts only
 the vertices of those parts move. --where moves whole triangles: only those
 whose mesh-space centre passes every test, each an axis, < or >, and a number:
-y>1.3,x<0. A corner shared with a triangle that stays is copied, so no
+y>1.3,x<0. nx, ny and nz test how much the face points along that axis, 0 to 1:
+nz>0.7 is a face turned to the front or back. A corner shared with a triangle that stays is copied, so no
 triangle ends up in two bands. --list prints the parts with their triangles,
 bands and bounds; the split is the one render.mjs --isolate --parts <want> makes,
 8 when --want is not given, but render.mjs numbers its tiles in its own order.`;
@@ -67,9 +68,18 @@ function recolour(file, from, to, partNumbers, want, where) {
       const idx = Array.from(readAccessor(glb, prim.indices).data);
       const base = pos.length / 3;
       total += base;
+      const facing = (t) => {
+        const p = [0, 1, 2].map((k) => [0, 1, 2].map((a) => pos[idx[t * 3 + k] * 3 + a]));
+        const u = [0, 1, 2].map((a) => p[1][a] - p[0][a]);
+        const w = [0, 1, 2].map((a) => p[2][a] - p[0][a]);
+        const n = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]];
+        const l = Math.hypot(...n) || 1;
+        return n.map((c) => Math.abs(c) / l);
+      };
       const passes = (t) => where.every(([axis, op, value]) => {
-        const centre = [0, 1, 2].reduce((sum, k) => sum + pos[idx[t * 3 + k] * 3 + axis], 0) / 3;
-        return op === '<' ? centre < value : centre > value;
+        const v = axis > 2 ? facing(t)[axis - 3]
+          : [0, 1, 2].reduce((sum, k) => sum + pos[idx[t * 3 + k] * 3 + axis], 0) / 3;
+        return op === '<' ? v < value : v > value;
       });
       const chosen = new Set();
       for (let t = 0; t < idx.length / 3; t++) {
@@ -160,9 +170,9 @@ if (!files.length) throw new Error('name at least one workfile');
 const partNumbers = options.parts ? options.parts.split(',').map(Number) : null;
 const where = options.where
   ? options.where.split(',').map((test) => {
-      const m = test.match(/^([xyz])([<>])(-?[\d.]+)$/);
+      const m = test.match(/^(n?[xyz])([<>])(-?[\d.]+)$/);
       if (!m) throw new Error(`bad --where test: ${test}`);
-      return ['xyz'.indexOf(m[1]), m[2], Number(m[3])];
+      return [['x', 'y', 'z', 'nx', 'ny', 'nz'].indexOf(m[1]), m[2], Number(m[3])];
     })
   : null;
 
