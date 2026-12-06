@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taaleiland — Characters: configurator</title>
 <meta name="description" content="Put a character together from the parts library in kits/parts: pick a part per slot, play the shared animations, copy the recipe.">
-<link rel="stylesheet" href="catalog.css"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
+<link rel="stylesheet" href="catalog.css?v=2f17c3b8fe"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
 <style>
 .cfg{max-width:540px;margin:0 auto;padding:4px 6px 16px;font:12.5px/1.3 system-ui,sans-serif}
 #view{position:relative;background:var(--papier-diep);border-radius:4px;touch-action:none}
@@ -109,7 +109,7 @@ async function apply(next) {
   await Promise.all([...want].filter((id) => !worn.has(id)).map(async (id) => {
     const o = lib.byId.get(id);
     if (!o) return;
-    const meshes = wear(target, await load(o.url));
+    const meshes = wear(target, await load(o.url), o.fit);
     worn.set(id, meshes);
   }));
   let tris = 0;
@@ -166,7 +166,7 @@ function random() {
     const opts = lib.options[slot] ?? [];
     return opts.length && Math.random() < chance ? [opts[Math.floor(Math.random() * opts.length)].id] : [];
   };
-  const chance = { face: 1, torso: 1, arms: 1, legs: 1, eyes: 1, brows: 0.9, nose: 0.9, ears: 0.9, hair: 0.4, headwear: 0.5, 'lower-face': 0.25, chest: 0.4, waist: 0.5, back: 0.4, weapon: 0.2 };
+  const chance = { face: 1, torso: 1, arms: 1, legs: 1, feet: 0.3, eyes: 1, brows: 0.9, nose: 0.9, ears: 0.9, hair: 0.4, headwear: 0.5, 'lower-face': 0.25, chest: 0.4, waist: 0.5, back: 0.4, weapon: 0.2 };
   return Object.fromEntries(lib.slots.map((s) => [s, pick(s, chance[s] ?? 0.3)]));
 }
 
