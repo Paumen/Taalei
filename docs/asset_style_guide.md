@@ -46,13 +46,11 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 3. a row naming a deeper kind over a row naming a shallower kind;
 4. any term over `*`.
 
-§4 and §5.3 rows carry their exclusions as `!` terms in `when`, repeated per branch, and have no `except` column.
-
 **[F09] `special` in the counts.** `nmat` counts materials without `special`; `bands` counts bands without the `special` one. A `special` model is exempt from `G09`. The band a `special` reason names (`col,row`) passes every material palette (§5.1) of that model.
 
 **[F10] Rules that live in the JSON.** Six checks read their rows from `lint/*.json` rather than from a table here: measures (§2.2) from `lint/measures.json`, and five tree checks from `lint/kinds.json` and `lint/materials.json`: size and tri budget (§2.3), kind → materials (§4.1), material palettes (§5.1) and kind bands (§5.2). A measures row carries its own `when` and `except` terms. The tree checks read the same way:
 
-- **Inheritance.** A field set on a kind or a material holds for everything under it. Where a chain sets the same field more than once, only the deepest is read (`F08` rule 3) — this is how a palm takes `moss` where the trees above it take `hunter`. Fields naming different materials all apply at once. `has` is one exception: every `has` entry down the chain holds. Size limits are the other: a kind takes limits of one measure only (§2.3).
+- **Inheritance.** A field set on a kind or a material holds for everything under it. Where a chain sets the same field more than once, only the deepest is read (`F08` rule 3). Fields naming different materials all apply at once. `has` is one exception: every `has` entry down the chain holds. Size limits are the other: a kind takes limits of one measure only (§2.3).
 - **Coverage.** Bands are recorded per model, not per material, so a band row passes when the model shows at least one band from the list. A list admitting `transparent` holds no band and is not checked.
 - **Exemptions** live in `lint/variables.json`, per check.
 - **Each check reads only its own rows**, so §5.1 and §5.2 never widen or fault each other.
@@ -123,8 +121,6 @@ A held item may carry an empty root node named `grip`: placing that node on a ch
 
 Every rule that asserts on one recorded field of one model lives here as a row: `id`, `when`, `except`, `field`, `assert`, `value`. `when` and `except` are `F05` terms; `field` is a recorded field, `nmat`, or `band:«band»` (whether the model shows that band); `assert` is `min`, `max`, `range`, `is` or `not`; `value` is a number, `true`/`false`, a range `a–b`, or a field with a factor (`nmat × 2`). A row applies when `when` matches and `except` does not.
 
-Rows here: `I01` (chunky, a warning), `G05`–`G06` (grounded, centred, warnings), `G09`, `G11`–`G15`, `G17` and `G30` (materials and the band budget), `G19` and `G32` (barrel triangles), `G27` (thin parts), `G31` (no `taupe-dark` at `size:s`). Their values and exceptions are in the file.
-
 - **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, `minWall` under it a warning, and `minWall` under 0.005 always an error.
 - **`G13`** — Bands are capped at `bands.max` on the kind in `lint/kinds.json` (per `F10`, 5 by default). A kind raises it only where several colours define the thing itself.
 - **`I01`** — `thickRel`, the model's thickness against the median of its kind, warns below 0.5, on leaf kinds only.
@@ -135,7 +131,7 @@ Rows here: `I01` (chunky, a warning), `G05`–`G06` (grounded, centred, warnings
 
 `kind:set`, `kind:str-building-tower-skyscraper`, `kind:str-building-military-castle` and `kind:str-access-platform-deck` are exempt. Of the rest, `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents and only `tag:plural` from the budget, per measure in `lint/variables.json`.
 
-Limits per kind live in `lint/kinds.json` as `high.min`, `high.max`, `longest.min`, `longest.max` and `tpu.max` (`D02`), inherited per `F10`, falling back to the `defaults` block, which sets `longest` and an 8 `high.max` for everything. A kind can also set `defaults` of its own, which replace the global ones for everything under it: `obj-transport` raises `high.max` to 30. The budget is set on some kinds only, so a kind with no limit above it is unchecked. A kind is held to one measure, `high` or `longest`: the nearest kind in its chain that sets either decides which. Limits of that measure inherit per `F10`; limits of the other come only from `defaults`.
+Limits per kind live in `lint/kinds.json` as `high.min`, `high.max`, `longest.min`, `longest.max` and `tpu.max` (`D02`), inherited per `F10`, falling back to the `defaults` block, which sets `longest` and an 8 `high.max` for everything. A kind can also set `defaults` of its own, which replace the global ones for everything under it. A kind is held to one measure, `high` or `longest`: the nearest kind in its chain that sets either decides which. Limits of that measure inherit per `F10`; limits of the other come only from `defaults`.
 
 A kit with models in at least `kit.minKinds` kinds that have their own min and max gets a kit size: the median, over those kinds (small and big versions counted apart), of how far its models sit from the middle of their range. Past `kit.warn` either way is a warning, past `kit.error` an error, both in `lint/variables.json`. The kit size is reported only: each model is held to its kind's limits at its own measured size, to the millimetre. A collection gets one kit size over all its kits.
 
@@ -220,7 +216,7 @@ has: [ «material», [«material», …] ]        a plain entry is required outr
                                             a nested list is any one of them
 ```
 
-`mat.` only asks a model that already carries the material to carry the right subtype. `has` asks for the material in the first place. Because the deepest row wins, none of these rows carries a `!` term.
+`mat.` only asks a model that already carries the material to carry the right subtype. `has` asks for the material in the first place.
 
 `lint/materials.json` says which tags count as under `«material»`, by its tree, not by the id. The top nodes `mineral`, `plant`, `animal` and `polymer` group materials and are never carried. `special` is held out of the check; `special-liquid`, `special-emissive`, `special-food` and `special-organic` are plain materials, not under `special`. The same run flags a model carrying a material together with a subtype of it.
 
@@ -273,11 +269,13 @@ band: [ «band», … ]                holds for every model of the kind
 
 `band.«material»` says when the list applies, not which bands belong to that material. A list of lists, `[ [ «band», … ], … ]`, holds when every inner list holds.
 
+Trees: `env-flora-tree`, `env-flora-tree-conifer` and `env-flora-tree-poplar` take `hunter`; `env-flora-tree-palm` takes `moss`.
+
 Run `node lint/bands.mjs`.
 
 ### 5.3 The rest
 
-Checked by eye. Each row names a noun the catalogue does not record, a `part:` the mesh does not label, `any`, or a condition beyond a band list. `B63`–`B78` are set with `v-profile.mjs`, `flora-shade.mjs`, `roof-tone.mjs` and `ceramic-shade.mjs` in `tools/import`; their `--help` gives the exact UV values, and the options per row. Five more shading tools there have no row: `stone-shade.mjs`, `stone-tone.mjs` and `masonry-shade.mjs` shade stone by height, facing and recess, `step-tone.mjs` gives each step of a stone staircase its own tone, and `plank-tone.mjs` gives each plank its own tone.
+Checked by eye. Each row names a noun the catalogue does not record, a `part:` the mesh does not label, `any`, or a condition beyond a band list. `B63`–`B78` are set with `v-profile.mjs`, `flora-shade.mjs`, `roof-tone.mjs` and `ceramic-shade.mjs` in `tools/import`; their `--help` gives the exact UV values, and the options per row.
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
@@ -349,7 +347,7 @@ Importing a pack:
 - **`P12`** — 3–4 source colours: may drop 1.
 - **`P13`** — 5 source colours: may drop 2.
 - **`P14`** — 6 or more source colours: keep at least 3.
-- **`P15`** — Kits of one style whose source packs share units form a collection: a `catalog/data/manifest.js` row with `collection` (slug) and `kits`, plus `name` when it differs from the slug. Its kits start from one scale factor where their source units allow, and keep their own folders, model ids and manifest rows. The catalogue, swipe, scale and curves pages, the overview and the kit size treat a collection as one kit; TBD and reject do not. The collections are listed there; each model's factor is in its `taaleiland.schaal`.
+- **`P15`** — Kits of one style whose source packs share units form a collection: a `catalog/data/manifest.js` row with `collection` (slug) and `kits`, plus `name` when it differs from the slug. Its kits start from one scale factor where their source units allow, and keep their own folders, model ids and manifest rows.
 - **`P16`** — A catalogue model shows a thing at least 1.6 cm long in real life, the size of a die (`taalei-kit/dice`), the smallest allowed; a smaller thing, such as a piercing or a round pill, goes to reject with reason `size`.
 
 ---
@@ -358,7 +356,7 @@ Importing a pack:
 
 Which models sit together as one entry and which stand apart. Groups live in `catalog/data/asset_variants.json`, attached to the catalogue by `build-catalog.mjs`. A group exists for one of these reasons.
 
-A model whose shape is exactly that of another in its kit is a colour version of it. The build finds these from the geometry, so they are not listed in the file: each joins the group of the model it copies, or forms one with it. The model panel lists a group's shapes under Variants and the colour versions of the shown shape under Colours; a card counts its shapes, and its colour versions after ◑. The colour-versions button on the catalogue page leaves them out.
+A model whose shape is exactly that of another in its kit is a colour version of it. It joins the group of the model it copies, or forms one with it.
 
 | id | reason | shared | differs |
 |---|---|---|---|
@@ -368,8 +366,6 @@ A model whose shape is exactly that of another in its kit is a colour version of
 | `D11` | state | kind, material | a part moved, removed, filled or recoloured |
 | `D12` | plural | kind, material, band | how many instances |
 | `D13` | set | kit | a set and the pieces it is made of |
-
-The file records a `type` per group, not the reason: `color-variant` (`D08`, `D09`), `maatvariant` (`D10`), `set-variant` (`D13`) and `detail-variant` for the rest.
 
 What holds of every group:
 
