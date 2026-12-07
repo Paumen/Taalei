@@ -13,8 +13,8 @@ The catalogue style, from the style guide's §1: `I01` chunky, caricatured;
 not thin, not primitive. `I02` few details, chamfered edges, rounded-soft.
 `I05` like its deepest kind in shape, colour and style.
 
-- `docs/asset_style_guide.md` §1 to §5, whole, with the Read tool (lines 109
-  to 347; no `head` cut, the colour rules are at the end); `lint/materials.json`
+- `docs/asset_style_guide.md` §1 to §5, whole, with the Read tool (lines 76
+  to 345; no `head` cut, the colour rules are at the end); `lint/materials.json`
   for which bands a material may take.
 - `.claude/skills/catalog-assets/SKILL.md` §3 (bands) and §4 (tags).
 - `{{dir}}/dossier.json`: per model its size, triangles, bands, colours,
