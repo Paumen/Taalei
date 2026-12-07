@@ -26912,7 +26912,7 @@
    "name": "Liquid",
    "type": "material",
    "description": "What a vessel visibly holds, such as the potion in a flask, and snow. Not the vessel itself.",
-   "count": 98
+   "count": 99
   },
   {
    "id": "special-emissive",
@@ -72151,12 +72151,20 @@
     "#e7e7e7"
    ],
    "tags": [
-    "glass"
+    "glass",
+    "special-liquid"
    ],
    "alpha": true,
    "pbr": true,
    "variant": "food-pack-2/milk-glass",
-   "thickRel": 2.7
+   "thickRel": 2.7,
+   "lint": [
+    {
+     "level": "error",
+     "check": "palette",
+     "text": "special-liquid wants sienna hunter azure ivory, has bark"
+    }
+   ]
   },
   {
    "kit": "food-pack-2",
@@ -98328,7 +98336,7 @@
   {
    "kit": "household",
    "name": "frying-pan",
-   "hash": "ce3fb3ead9",
+   "hash": "52ef0f77c4",
    "kind": "obj-kitchenware-cookware-pan-frying",
    "size": "s",
    "wdh": [
@@ -98345,11 +98353,11 @@
    "vtx": 620,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
+   "minEdge": 0.002,
    "minWall": 0.0167,
-   "thick": 0.0742,
-   "avgTri": 0.00037,
-   "anglePct": 26,
+   "thick": 0.0752,
+   "avgTri": 0.00038,
+   "anglePct": 43,
    "pieces": 2,
    "vpt": 1.4,
    "cells": [
@@ -98362,7 +98370,7 @@
     "ct",
     "metal-iron-dark"
    ],
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "household",
@@ -112417,7 +112425,7 @@
    "kit": "isa-kitchen",
    "collection": "isa-tt",
    "name": "pot",
-   "hash": "0cb17ca50f",
+   "hash": "9d23397026",
    "kind": "obj-kitchenware-cookware-cookpot",
    "size": "s",
    "wdh": [
@@ -112434,11 +112442,11 @@
    "vtx": 358,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
-   "minWall": 0.0082,
-   "thick": 0.0803,
-   "avgTri": 0.00045,
-   "anglePct": 31,
+   "minEdge": 0.005,
+   "minWall": 0.0122,
+   "thick": 0.0866,
+   "avgTri": 0.00044,
+   "anglePct": 44,
    "pieces": 3,
    "vpt": 0.71,
    "cells": [
@@ -112452,7 +112460,7 @@
     "metal-steel"
    ],
    "variant": "isa-kitchen/pot",
-   "thickRel": 0.47
+   "thickRel": 0.51
   },
   {
    "kit": "isa-kitchen",
@@ -147120,7 +147128,7 @@
     "metal-steel"
    ],
    "variant": "kay-food/pan-a",
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "kay-food",
@@ -352875,7 +352883,7 @@
     "wood-dark"
    ],
    "variant": "quat-food/frying-pan",
-   "thickRel": 0.9,
+   "thickRel": 0.89,
    "mark": [
     "centered"
    ]
@@ -373203,13 +373211,13 @@
   {
    "kit": "quat-props",
    "name": "cauldron",
-   "hash": "bcb3590cfe",
+   "hash": "974aa814f5",
    "kind": "obj-kitchenware-cookware-cookpot-cauldron",
    "size": "s",
    "wdh": [
     0.432,
     0.4,
-    0.369
+    0.371
    ],
    "tris": 1384,
    "tpu": 4035,
@@ -373222,10 +373230,10 @@
    "centered": true,
    "minEdge": 0.008,
    "minTube": 0.0519,
-   "minWall": 0.0134,
-   "thick": 0.0533,
-   "avgTri": 0.00059,
-   "anglePct": 3,
+   "minWall": 0.0198,
+   "thick": 0.0596,
+   "avgTri": 0.00058,
+   "anglePct": 1,
    "pieces": 8,
    "vpt": 0.93,
    "cells": [
@@ -373238,12 +373246,12 @@
     "metal-iron-dark",
     "qua"
    ],
-   "thickRel": 0.25,
+   "thickRel": 0.28,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.25 wants min 0.5"
+     "text": "I01 thickRel 0.28 wants min 0.5"
     }
    ]
   },
@@ -373995,7 +374003,7 @@
   {
    "kit": "quat-props",
    "name": "pot",
-   "hash": "4d06878c28",
+   "hash": "145bfb780d",
    "kind": "obj-kitchenware-cookware-cookpot",
    "size": "s",
    "wdh": [
@@ -374014,9 +374022,9 @@
    "centered": true,
    "minEdge": 0.004,
    "minWall": 0.0108,
-   "thick": 0.055,
-   "avgTri": 0.00035,
-   "anglePct": 30,
+   "thick": 0.0695,
+   "avgTri": 0.00033,
+   "anglePct": 26,
    "pieces": 7,
    "vpt": 0.96,
    "cells": [
@@ -374029,7 +374037,7 @@
     "metal-iron-dark",
     "qua"
    ],
-   "thickRel": 0.32
+   "thickRel": 0.41
   },
   {
    "kit": "quat-props",
@@ -390497,7 +390505,7 @@
   {
    "kit": "quat-survival",
    "name": "pot-shallow",
-   "hash": "ab4a3a5556",
+   "hash": "c0b87ea83e",
    "kind": "obj-kitchenware-cookware-cookpot",
    "size": "s",
    "wdh": [
@@ -390516,9 +390524,9 @@
    "centered": true,
    "minEdge": 0.011,
    "minWall": 0.0113,
-   "thick": 0.057,
-   "avgTri": 0.00104,
-   "anglePct": 18,
+   "thick": 0.0605,
+   "avgTri": 0.00103,
+   "anglePct": 19,
    "pieces": 5,
    "vpt": 1.99,
    "cells": [
@@ -390532,12 +390540,12 @@
     "qua"
    ],
    "variant": "quat-survival/pot",
-   "thickRel": 0.33
+   "thickRel": 0.35
   },
   {
    "kit": "quat-survival",
    "name": "pot",
-   "hash": "db62c901b6",
+   "hash": "c7b9106ab8",
    "kind": "obj-kitchenware-cookware-cookpot",
    "size": "s",
    "wdh": [
@@ -390554,11 +390562,11 @@
    "vtx": 688,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.014,
-   "minWall": 0.0137,
-   "thick": 0.0528,
-   "avgTri": 0.00198,
-   "anglePct": 23,
+   "minEdge": 0.016,
+   "minWall": 0.0183,
+   "thick": 0.0663,
+   "avgTri": 0.00192,
+   "anglePct": 24,
    "pieces": 5,
    "vpt": 2.11,
    "cells": [
@@ -390572,7 +390580,7 @@
     "qua"
    ],
    "variant": "quat-survival/pot",
-   "thickRel": 0.31
+   "thickRel": 0.39
   },
   {
    "kit": "quat-survival",

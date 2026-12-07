@@ -114,6 +114,7 @@ Everything measured off the mesh: extents, counts, pivots, band counts.
 One row per rule that asserts on one recorded field of one model, with `F05` terms in `when` and `except`.
 
 - **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, `minWall` under it a warning, and `minWall` under 0.005 always an error.
+- **`G34`** — `minWall` is capped on thin-walled drinkware: 0.010 on glasses and cups, 0.013 on stemware, 0.016 on goblets, a warning. A model holding a liquid is exempt, since the drink reads as wall. It cannot see a thin stem under a thick wall.
 - **`G13`** — Bands are capped at `bands.max` on the kind in `lint/kinds.json` (per `F10`, 5 by default). A kind raises it only where several colours define the thing itself.
 - **`I01`** — `thickRel`, the model's thickness against the median of its kind, warns below 0.5, on leaf kinds only.
 
