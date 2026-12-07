@@ -4,6 +4,20 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { readGlb, meshSoups, islands, colormap, subsetSoup, mergeSoups, writeSkinnedPart } from './glb.mjs';
 
+const HELP = `parts.mjs
+
+Rebuilds the character parts library in kits/parts from the characters in
+kits/workfiles, and checks every character is fully covered by its parts.
+
+Held items: an item may carry an empty root node named grip. Placing that node
+on a character's handslot.l or handslot.r bone puts the item in the hand, the
+handle along the slot's +Y. The item's own origin stays grounded and centred.`;
+
+if (process.argv.includes('--help')) {
+  console.log(HELP);
+  process.exit(0);
+}
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const WORK = join(ROOT, 'kits/workfiles');
 const OUT = join(ROOT, 'kits/parts');

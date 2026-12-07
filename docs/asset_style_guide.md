@@ -45,8 +45,6 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 3. a row naming a deeper kind over a row naming a shallower kind;
 4. any term over `*`.
 
-**[F09] `special` in the counts.** `nmat` counts materials without `special`; `bands` counts bands without the `special` one. A `special` model is exempt from `G09`. The band a `special` reason names (`col,row`) passes every material palette (§5.1) of that model.
-
 **[F10] Rules that live in the JSON.** Measures (§2.2) read `lint/measures.json`. Five tree checks read `lint/kinds.json` and `lint/materials.json`: size and tri budget (§2.3), kind → materials (§4.1), material palettes (§5.1) and kind bands (§5.2). A field set on a kind or a material holds for everything under it; the deepest one is read. Each check reads only its own rows, so §5.1 and §5.2 never widen or fault each other. Exemptions live in `lint/variables.json`. Each lint's `--help` gives its fields and how it reads them.
 
 **Definitions**
@@ -55,7 +53,6 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 |---|---|---|
 | `D01` | high | the bounding-box Y extent |
 | `D02` | tri budget | `tpu`: tris per unit of footprint × height, each floored so a small model is not read as dense |
-| `D03` | hooped container | `kind:obj-container-barrel \| kind:obj-container-bucket \| kind:obj-container-chest \| kind:obj-container-crate` |
 | `D04` | variant group | models that read as one thing; `main` is the one shown |
 | `D05` | longest | an object's largest extent |
 | `D06` | grid part | `kind:str-part-floor-unit \| kind:str-part-wall-unit \| kind:str-part-roof-unit \| kind:str-part-frame \| kind:str-part-gate-gateway \| kind:str-part-door-doorway \| kind:str-part-corridor \| kind:str-part-floor \| kind:str-part-pillar \| kind:str-access-stairs \| kind:str-access-platform-deck \| kind:str-access-platform \| kind:str-access-ramp` |
@@ -72,7 +69,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 
 **Golden rules** — the hardest rules, checked on every PR by `node lint/golden.mjs` straight from the workfiles. A broken rule fails the PR check. Values in `golden` in `lint/variables.json`.
 
-- **`R01`** — No catalogue model's longest side is under 0.05. A smaller model is scaled up to 0.05 or rejected for `size`.
+- **`R01`** — No catalogue model's longest side is under 0.05. A smaller model is scaled up to 0.05 or rejected for `size`. A thing under 1.6 cm in real life, smaller than a die (`taalei-kit/dice`), is rejected.
 - **`R02`** — Every vertex normal is unit length, as the glTF validator reads it.
 - **`R03`** — No triangle with corners in different colormap cells.
 - **`R04`** — No scale on a root node: the size belongs in the geometry.
@@ -104,14 +101,11 @@ Everything measured off the mesh: extents, counts, pivots, band counts.
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
 | `G01` | `*` | `tag:hero` | model | range | typically 8–16 flat pieces per full circle, up to 32 for specific kinds, where the model has a round cross-section |
-| `G07` | `*` | — | `part:split node` | is | origin at the joint |
 | `G28` | `*` | — | `backface` | max | above: 0.2% warning, 0.5% error; below: 0.5% warning, 5% error |
 
 `node lint/sides.mjs [ids]` warns on a round loop over `sides.max` sides (`lint/variables.json`); `tag:hero` is left out, as in `G01`.
 
 `G28` is the largest share of a model's silhouette that shows back faces, above the horizon and from straight below. A changed model may not grow any view's share by more than `backface.worse`. Limits in `backface` in `lint/variables.json`; `node lint/backface.mjs --help` says how it measures.
-
-A held item may carry an empty root node named `grip`: placing that node on a character's `handslot.l` or `handslot.r` bone puts the item in the hand, the handle along the slot's +Y. The model's own origin stays grounded and centred.
 
 `G04` (tri budget) is `tpu.max` in `lint/kinds.json` (§2.3); a `tag:hero` model gets twice the budget (`tpu.tagFactors` in `lint/variables.json`). `G05` and `G06` (grounded, centred) are in `lint/measures.json`.
 
@@ -156,15 +150,8 @@ A table top sits 0.15 above the seat that goes with it. Floor beds, bedrolls, lo
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
-| `G16` | `D03` | — | `part:hoop` | range | 5–15% of longest, high |
 | `G18` | `kind:obj-container-barrel` | — | `part:side plank` | range | 8–14 |
 | `G20` | `kind:obj-container-barrel \| kind:obj-container-bucket` | — | `part:hoop` | max | 3 |
-| `G23` | `kind:str-fixture-marker-flag \| kind:str-canopy \| kind:obj-transport-part` | — | `part:sail, canopy, canvas` | range | 0.01–0.05 thick |
-| `G24` | `mat:textile-rope` | — | `part:cord` | min | 0.005 thick |
-| `G25` | `mat:textile-rope` | — | `part:rope` | min | 0.025 thick |
-| `G26` | `mat:textile-rope` | — | `part:cord, rope` | is | a closed strand; no flat strip or single-sided shell |
-
-A cord is a thin line that ties, strings or hangs something light: a bowstring, necklace, fishing line. A rope carries load or binds: a guy line, rigging, railing, well rope, bell hanger, lashing, sack tie. Thick is face to face across the strand, in catalogue units.
 
 ---
 
@@ -172,15 +159,7 @@ A cord is a thin line that ties, strings or hangs something light: a bowstring, 
 
 What a model *is*, before any material or colour question.
 
-**The tiers.** Every kind sits at one of these, read off its depth in `lint/kinds.json`.
-
-| tier | role | word form | test |
-|---|---|---|---|
-| root | domain | abbreviation | `obj` `str` `env` `set` `char` `sym` |
-| root+1 | category | collective noun | "container", "flora" — you cannot hold one |
-| root+2 | sub-category or kind | collective or singular | either |
-| kind | is-a | singular noun | "a chest" |
-| variant | one axis per parent | adjective or number | siblings differ on one thing only |
+The kind tree is `lint/kinds.json`; each kind lists the `nouns` that resolve to it. A parent's nouns are those with no leaf yet. Match with the deepest kind that fits: ground you walk on is `env-terrain-ground`, a rock set on it is `env-terrain-rock`.
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
@@ -222,7 +201,6 @@ Parts, nouns and groups the catalogue does not record. Checked by eye.
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
-| `M04` | `kind:obj-kitchenware-cookware & mat:metal` | model | is | paired variants, one `metal-steel` one `metal-iron-dark` |
 | `M10` | `kind:obj-container-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
 | `M12` | `kind:obj-kitchenware-tableware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M13` | `kind:obj-kitchenware-tableware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
@@ -255,8 +233,6 @@ Glass carries a subtype (`glass-clear`, `glass-tinted`, `glass-screen`, `glass-m
 ### 5.2 In `lint/kinds.json`
 
 The bands a kind may draw from, on its node as `band` or `band.«material»` (`node lint/bands.mjs --help`).
-
-Trees: `env-flora-tree`, `env-flora-tree-conifer` and `env-flora-tree-poplar` take `hunter`; `env-flora-tree-palm` takes `moss`.
 
 ### 5.3 The rest
 
@@ -307,9 +283,6 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 
 Who assigns what:
 
-- **`P01`** — Only the PO assigns `mat:special` and `tag:hero`.
-- **`P02`** — When adding to the catalogue, Claude proposes `hero`.
-- **`P03`** — Claude asks for `mat:special` only after a recolour and a kind or material change have both failed.
 - **`P04`** — When an asset has an outline, Claude tells the PO.
 - **`P05`** — A change that drops a kind below the `T08` numbers is flagged for the PO to decide. A kind already below them, with no change in its numbers, is not flagged or folded into its parent.
 
@@ -331,7 +304,6 @@ Importing a pack:
   - A floor tile has a slab 0.05 thick (`floor-slab.mjs`); what stands on it keeps its own height, and a pit or block below or above the slab keeps the tile as it is.
 - **`P11`–`P14`** — Source colours: 2, keep 2 (`P11`); 3–4, may drop 1 (`P12`); 5, may drop 2 (`P13`); 6 or more, keep at least 3 (`P14`).
 - **`P15`** — Kits of one style whose source packs share units form a collection: a `catalog/data/manifest.js` row with `collection` (slug) and `kits`, plus `name` when it differs from the slug. Its kits start from one scale factor where their source units allow, and keep their own folders, model ids and manifest rows.
-- **`P16`** — A catalogue model shows a thing at least 1.6 cm long in real life, the size of a die (`taalei-kit/dice`), the smallest allowed; a smaller thing, such as a piercing or a round pill, goes to reject with reason `size`.
 
 ---
 
@@ -357,22 +329,4 @@ What holds of every group:
 - **`V04`** — Reasons stack; the more and the wider, the sooner a model earns its own row.
 - **`V05`** — A group is judged by how it reads, not by how far it measures.
 - **`V06`** — A `D10` member is redesigned at that size: a longer ladder gains rungs.
-- **`V07`** — For kinds wanting variety, `D08` and `D09` are made on purpose (`M04` is one).
 - **`V08`** — The same reasons judge both ways: too alike is a dedupe, too far apart is its own row.
-
----
-
-## Appendix
-
-The kind tree is `lint/kinds.json`; each kind lists the `nouns` that resolve to it. A parent's nouns are those with no leaf yet. Match with the deepest reasonable tier: ground you walk on is `env-terrain-ground`, a rock set on it is `env-terrain-rock`.
-
-Main:
-`obj` = manufactured/portable thing
-`env` = naturally occurring thing
-`str` = constructed fixed thing
-
-Other:
-`char` = living or acting entity, incl. any obj it may equip, wear or carry
-`set` = a mix of different things from different kinds
-`sym` = abstract symbol or icon, not a thing in the world
-
