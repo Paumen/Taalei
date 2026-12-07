@@ -1,4 +1,4 @@
-import { readGlb, readAccessor, writeGlb } from '../../catalog/tools/glb.mjs';
+import { readGlb, readAccessor, writeGlb, dot, sub, cross } from '../../catalog/tools/glb.mjs';
 import { editablePrimitives, primitiveMatrix, repack, fixBounds } from '../import/mesh-edit.mjs';
 import { writeFileSync } from 'node:fs';
 const args=process.argv.slice(2);
@@ -8,7 +8,6 @@ triangles left doubled back to back. --drop-inner first removes faces that
 face into the model within <d> (the inside of a hollow straw or tube), so
 the closed part is solid. --box limits both to that region.`);process.exit(0);}const [file,out]=args;const inner=args.includes('--drop-inner')?Number(args[args.indexOf('--drop-inner')+1]):0;
 const box=args.includes('--box')?args[args.indexOf('--box')+1].split(',').map(Number):null;
-const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
 function ray(o,d,[a,b,c]){const e1=sub(b,a),e2=sub(c,a),h=cross(d,e2),det=dot(e1,h);if(Math.abs(det)<1e-14)return null;const s=sub(o,a),u=dot(s,h)/det;if(u<0||u>1)return null;const q=cross(s,e1),v=dot(d,q)/det;if(v<0||u+v>1)return null;return dot(e2,q)/det;}
 const glb=readGlb(file);const prim=editablePrimitives(glb.json)[0];const M=primitiveMatrix(glb.json,prim);
 const L=readAccessor(glb,prim.attributes.POSITION).data;const ia=glb.json.accessors[prim.indices];let idx=Array.from(readAccessor(glb,prim.indices).data);

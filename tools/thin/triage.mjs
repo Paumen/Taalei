@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { loadMesh, faceWall, directions, isVisible, extentOf, catalogModel, catalogModels, g27, targetOf, measure } from './lib.mjs';
-import { dot } from '../import/mesh-edit.mjs';
+import { dot } from '../../catalog/tools/glb.mjs';
+
 
 const HELP = `triage.mjs [kit/name ...] [--kit <kit>] [--from <dir>] [--out <triage.json>]
 Sorts thin-part models (lint G27) for the lod quick pass, with no renders. Per

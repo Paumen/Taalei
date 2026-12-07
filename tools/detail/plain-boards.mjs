@@ -1,12 +1,11 @@
 import {read,write,weld} from './glb-io.mjs';
+import { dot, cross } from '../../catalog/tools/glb.mjs';
 const [,, src, out]=process.argv;
 const {j,P,N,U,I}=read(src);const {w}=weld(P);const T=I.length/3;
 const par=new Map();const find=x=>{if(!par.has(x))par.set(x,x);while(par.get(x)!==x){par.set(x,par.get(par.get(x)));x=par.get(x)}return x};
 for(let t=0;t<T;t++){const a=[0,1,2].map(k=>find(w[I[3*t+k]]));par.set(a[0],a[1]);par.set(find(a[1]),find(a[2]))}
 const shells={};for(let t=0;t<T;t++)(shells[find(w[I[3*t]])]??=[]).push(t);
 
-const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
-const cross=(u,v)=>[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];
 const vp=v=>[P[3*v],P[3*v+1],P[3*v+2]];
 function eig(C){let V=[[1,0,0],[0,1,0],[0,0,1]];const A=C.map(r=>[...r]);for(let s=0;s<60;s++)for(let p=0;p<3;p++)for(let q=p+1;q<3;q++){if(Math.abs(A[p][q])<1e-15)continue;const th=0.5*Math.atan2(2*A[p][q],A[q][q]-A[p][p]),c=Math.cos(th),sn=Math.sin(th);for(let k=0;k<3;k++){const a=A[k][p],b=A[k][q];A[k][p]=c*a-sn*b;A[k][q]=sn*a+c*b}for(let k=0;k<3;k++){const a=A[p][k],b=A[q][k];A[p][k]=c*a-sn*b;A[q][k]=sn*a+c*b}for(let k=0;k<3;k++){const a=V[k][p],b=V[k][q];V[k][p]=c*a-sn*b;V[k][q]=sn*a+c*b}}
  return [0,1,2].map(i=>({l:A[i][i],v:[V[0][i],V[1][i],V[2][i]]})).sort((a,b)=>b.l-a.l)}

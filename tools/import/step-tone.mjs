@@ -1,6 +1,6 @@
 import { writeFileSync } from 'node:fs';
 import { basename } from 'node:path';
-import { readGlb, writeGlb, readAccessor } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb, readAccessor, sub, dot, cross } from '../../catalog/tools/glb.mjs';
 import { repack, fixBounds, editablePrimitives, primitiveMatrix, vertexAdder } from './mesh-edit.mjs';
 
 const HELP = `step-tone.mjs [options] <workfile.glb> [...]
@@ -53,9 +53,6 @@ for (let i = 0; i < args.length; i++) {
   else files.push(a);
 }
 
-const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
-const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 const apply = (m, p) => [0, 1, 2].map((k) => m[k] * p[0] + m[4 + k] * p[1] + m[8 + k] * p[2] + m[12 + k]);
 const facing = (n) => (n[1] > 0.7 ? 'up' : n[1] < -0.5 ? 'down' : 'side');
 

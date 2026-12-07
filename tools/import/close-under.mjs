@@ -1,5 +1,5 @@
 import { writeFileSync } from 'node:fs';
-import { readGlb, readAccessor, writeGlb } from '../../catalog/tools/glb.mjs';
+import { readGlb, readAccessor, writeGlb, sub, cross, dot } from '../../catalog/tools/glb.mjs';
 import { editablePrimitives, primitiveMatrix, repack, fixBounds, welder, vertexAdder } from './mesh-edit.mjs';
 
 const args = process.argv.slice(2);
@@ -23,9 +23,6 @@ const band = Number(opt('--band', 0.15));
 const back = Number(opt('--back', 0));
 const files = args.filter((a, i) => a.endsWith('.glb') && !['--down', '--band', '--back'].includes(args[i - 1]));
 
-const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
-const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 const unit = (v) => { const l = Math.hypot(...v); return l ? v.map((x) => x / l) : null; };
 
 function newell(pts) {

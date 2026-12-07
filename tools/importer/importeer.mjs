@@ -413,7 +413,7 @@ function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, v
 
   const json = {
     asset: {
-      generator: 'tools/importeer/importeer.mjs',
+      generator: 'tools/importer/importeer.mjs',
       version: '2.0',
       extras: {
         taaleiland: {

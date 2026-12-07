@@ -1,6 +1,6 @@
 import { writeFileSync } from 'node:fs';
-import { writeGlb } from '../../catalog/tools/glb.mjs';
-import { repack, fixBounds, sub, dot } from '../import/mesh-edit.mjs';
+import { writeGlb, sub, dot } from '../../catalog/tools/glb.mjs';
+import { repack, fixBounds } from '../import/mesh-edit.mjs';
 import { loadMesh, hits, tidy } from './lib.mjs';
 
 const HELP = `thinout.mjs <in.glb> <out.glb> [--wall <w>] [--over <w>] [--stem <d>] [--scale <n>] [--floor] [--dry]

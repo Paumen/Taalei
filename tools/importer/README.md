@@ -3,8 +3,8 @@
 `importeer.mjs` turns source models into workfiles; `zet-catalogus.mjs` writes
 what the catalogue reads about them. Both read one config per pack:
 
-    node tools/importeer/importeer.mjs <kit>.json
-    node tools/importeer/zet-catalogus.mjs <kit>.json
+    node tools/importer/importeer.mjs <kit>.json
+    node tools/importer/zet-catalogus.mjs <kit>.json
 
 A config is a JSON object:
 

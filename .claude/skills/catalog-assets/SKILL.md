@@ -102,7 +102,7 @@ A source name is not a kind: a pack's "stage" is a construction site, its
 still resolve badly against the glossary, put them to the PO in one question
 rather than guessing each.
 
-`tools/importeer/zet-catalogus.mjs` throws on any kind, material or flag id that
+`tools/importer/zet-catalogus.mjs` throws on any kind, material or flag id that
 is not already a row in `catalog/data/tags.json`. Check the whole set of ids against that file before the
 first run.
 

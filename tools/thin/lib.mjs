@@ -1,6 +1,6 @@
 import { writeFileSync } from 'node:fs';
-import { readGlb, writeGlb, readAccessor, thinnestWall, thinnestPart } from '../../catalog/tools/glb.mjs';
-import { editablePrimitives, primitiveMatrix, buildTree, hitBox, hitTriangle, dot, sub, cross, repack, fixBounds } from '../import/mesh-edit.mjs';
+import { readGlb, writeGlb, readAccessor, thinnestWall, thinnestPart, dot, sub, cross } from '../../catalog/tools/glb.mjs';
+import { editablePrimitives, primitiveMatrix, buildTree, hitBox, hitTriangle, repack, fixBounds } from '../import/mesh-edit.mjs';
 import { buildKindFields, withKindFields, measureFindingsFor, materialIdsOf } from '../../lint/rules.mjs';
 import { read, VARS } from '../../lint/report.mjs';
 
