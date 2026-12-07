@@ -169,6 +169,16 @@ A table top sits 0.15 above the seat that goes with it. Floor beds, bedrolls, lo
 
 A grip the fist closes around is 0.03–0.05 thick, as on the KayKit weapons.
 
+Rule of thumb for a model's size against real life:
+
+| real-life thing | factor |
+|---|---|
+| tiny, up to about 3 cm: die, coin | × 3 |
+| headgear and things worn on the head | × 1.5 |
+| character, furniture, doors, long tools | × 0.5 |
+| large, 4–6 m: car, small boat, cargo container | × 0.3 |
+| huge, from about 8 m: tree, plane, ship, street light | × 0.2 |
+
 **`P10`** — Building parts share one size system. They are `str-part` walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and `str-access` stairs, platforms and ramps.
 
 - A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
