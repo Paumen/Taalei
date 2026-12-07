@@ -11,7 +11,7 @@ board or table top. With --from, only the part between --from and --cut is
 stretched and what lies below --from stays as it is: a foot, wheels, a base.
 A small loose part that is round or oval seen from the front or the side (a
 knob, a dial, a wheel, a handle bar, a row of knobs) moves as a whole and
-keeps its shape.
+keeps its shape; one that stands on the floor or on --from stays where it is.
 A mesh node with a scale or turned off the vertical is refused, and mesh data
 shared between nodes.`;
 
@@ -81,7 +81,7 @@ export function legStretch(glb, cut, by, from = 0) {
     const { lo, hi, c, h } = box(pts);
     if (h[1] * 2 > ROUND_MAX || h[1] < 1e-4 || hi[1] <= from || lo[1] >= cut) continue;
     const round = [0, 2].some((a) => disc(pts, a) || row(pts, a, h[1] * 2).every((g) => g.length > 2 && disc(g, a)));
-    if (round) shift.set(r, map(c[1]) - c[1]);
+    if (round) shift.set(r, lo[1] <= from + 5e-3 ? 0 : map(c[1]) - c[1]);
   }
   const replaced = new Map();
   let at = 0;
