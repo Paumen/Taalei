@@ -1,6 +1,23 @@
 import { buildPalettes, buildKindBands, kindBandFindingsFor, idUnder, materialIdsOf } from './rules.mjs';
 import { read, VARS, printTally, widthsOf } from './report.mjs';
 
+const HELP = `bands.mjs
+
+Checks that each model shows the bands its kind may draw from. Two fields on a
+kind in lint/kinds.json, holding for everything under it; the deepest kind
+that sets one is read:
+band.<material>: [ <band>, ... ]   for a model of the kind carrying <material>
+band: [ <band>, ... ]              for every model of the kind
+band.<material> says when the list applies, not which bands belong to that
+material. A list of lists holds when every inner list holds. A model passes
+when it shows at least one band from the list. Exemptions under bands in
+lint/variables.json.`;
+
+if (process.argv.includes('--help')) {
+  console.log(HELP);
+  process.exit(0);
+}
+
 const MATERIALS = read(VARS.materials);
 const KINDS = read(VARS.kinds);
 const PALETTES = buildPalettes(MATERIALS, KINDS);

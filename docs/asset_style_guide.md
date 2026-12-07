@@ -47,12 +47,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 
 **[F09] `special` in the counts.** `nmat` counts materials without `special`; `bands` counts bands without the `special` one. A `special` model is exempt from `G09`. The band a `special` reason names (`col,row`) passes every material palette (§5.1) of that model.
 
-**[F10] Rules that live in the JSON.** Measures (§2.2) read `lint/measures.json`. Five tree checks read `lint/kinds.json` and `lint/materials.json`: size and tri budget (§2.3), kind → materials (§4.1), material palettes (§5.1) and kind bands (§5.2). For the tree checks:
-
-- **Inheritance.** A field set on a kind or a material holds for everything under it; where a chain sets it more than once, only the deepest is read. Fields naming different materials all apply. Two exceptions: every `has` entry down the chain holds, and size limits come from one measure only (§2.3).
-- **Coverage.** A band row passes when the model shows at least one band from the list. A list admitting `transparent` is not checked.
-- **Exemptions** live in `lint/variables.json`, per check.
-- **Each check reads only its own rows**, so §5.1 and §5.2 never widen or fault each other.
+**[F10] Rules that live in the JSON.** Measures (§2.2) read `lint/measures.json`. Five tree checks read `lint/kinds.json` and `lint/materials.json`: size and tri budget (§2.3), kind → materials (§4.1), material palettes (§5.1) and kind bands (§5.2). A field set on a kind or a material holds for everything under it; the deepest one is read. Each check reads only its own rows, so §5.1 and §5.2 never widen or fault each other. Exemptions live in `lint/variables.json`. Each lint's `--help` gives its fields and how it reads them.
 
 **Definitions**
 
@@ -134,15 +129,7 @@ Run `node lint/measures.mjs [row ids]`; `--help` says how the fields are measure
 
 `kind:set`, `kind:str-building-tower-skyscraper`, `kind:str-building-military-castle` and `kind:str-access-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`).
 
-**Limits** sit on the kind in `lint/kinds.json` as `high.min`, `high.max`, `longest.min`, `longest.max` and `tpu.max` (`D02`), inherited per `F10`.
-
-- A kind is held to one measure, `high` or `longest`: the nearest kind in its chain that sets either decides. Limits of the other measure come only from `defaults`.
-- The `defaults` block is the fallback: `longest` and a `high.max` of 8. A kind's own `defaults` replace it for everything under that kind.
-- Past a limit by no more than `warnBand` is a warning; further is an error.
-
-**Scale.** A `scale-small` or `scale-big` model is held to its kind's `scale`: a number multiplies the kind's `high` and `longest` limits (not `tpu.max` or the `defaults`); an object gives the limits for that value. A kind refuses a value its `scale` does not set. The other attributes are offered on the kinds in `attributeKinds` in `lint/variables.json`.
-
-**Kit size.** A kit with models in at least `kit.minKinds` kinds that set their own min and max gets a kit size: the median, over those kinds (small and big versions apart), of how far its models sit from the middle of their range. Past `kit.warn` is a warning, past `kit.error` an error. It is reported only: each model is still held to its kind's limits. A collection gets one kit size over all its kits.
+Limits sit on the kind in `lint/kinds.json`: `high` or `longest` min and max, and `tpu.max` (`D02`). A `scale-small` or `scale-big` model is held to its kind's `scale`. A kit far off the middle of its kinds' ranges is reported as a kit size. `node lint/size.mjs --help` and `node lint/tpu.mjs --help` say how each is read.
 
 **Setting limits.** Every kind with models sets a min and a max of its measure, on steps: 0.05 below 0.5, 0.1 from 0.5 to 1, 0.2 from 1 to 2, 0.5 from 2 up.
 
@@ -162,8 +149,6 @@ Run `node lint/measures.mjs [row ids]`; `--help` says how the fields are measure
 | bar stool seat; dining table, desk, counter, sink or stove top | 0.35 |
 
 A table top sits 0.15 above the seat that goes with it. Floor beds, bedrolls, loose bed covers, stair handrails, race-track rails and kerbs keep their own height.
-
-Run `node lint/size.mjs` for extents and kit sizes, `node lint/tpu.mjs` for the tri budget.
 
 ### 2.4 Boxes and part counts
 
@@ -227,22 +212,9 @@ What a kind is made of. Colour follows from §5.
 
 ### 4.1 In `lint/kinds.json`
 
-On the node of the kind, read per `F10`. Two fields:
-
-```
-mat.«material»: «subtype»       «material»   a material id
-                                «subtype»    «material» or one under it,
-                                             or a list of them, any one of which
-
-has: [ «material», [«material», …] ]        a plain entry is required outright,
-                                            a nested list is any one of them
-```
-
-`mat.` only asks a model that already carries the material to carry the right subtype. `has` asks for the material in the first place.
+On the node of the kind: `mat.«material»` asks a model that already carries the material to carry the right subtype, `has` asks for a material outright. `node lint/mat.mjs --help` gives the format.
 
 `lint/materials.json` says which tags count as under `«material»`, by its tree. The top nodes `mineral`, `plant`, `animal` and `polymer` only group and are never carried. `special` is held out of the check; `special-liquid`, `special-emissive`, `special-food` and `special-organic` are plain materials, not under `special`.
-
-Run `node lint/mat.mjs`.
 
 ### 4.2 The rest
 
@@ -276,28 +248,15 @@ Every row names the set of bands its subject may draw from. How rows combine: `F
 
 ### 5.1 Material palettes
 
-One row per material: the bands a model carrying it may draw from, as `bands` on the material's node in `lint/materials.json`, read per `F10`.
+One row per material: the bands a model carrying it may draw from, as `bands` on the material's node in `lint/materials.json`; a size or a kind can change the list (`node lint/palette.mjs --help`).
 
-- `bands.«size»` on the same node wins over `bands` for a model of that size (glass at `size:s`).
-- `palette.«material»` on a kind in `lint/kinds.json` adds bands to that material's own palette, not its subtypes', for that kind and below.
-- Glass carries a subtype (`glass-clear`, `glass-tinted`, `glass-screen`, `glass-mirror`), except vessels, which carry `glass`. Lit lantern and lamp panes are `special-emissive`.
-
-Run `node lint/palette.mjs`.
+Glass carries a subtype (`glass-clear`, `glass-tinted`, `glass-screen`, `glass-mirror`), except vessels, which carry `glass`. Lit lantern and lamp panes are `special-emissive`.
 
 ### 5.2 In `lint/kinds.json`
 
-The bands a kind may draw from, on its node, read per `F10`. Two fields:
-
-```
-band.«material»: [ «band», … ]     holds for a model of the kind carrying «material»
-band: [ «band», … ]                holds for every model of the kind
-```
-
-`band.«material»` says when the list applies, not which bands belong to that material. A list of lists, `[ [ «band», … ], … ]`, holds when every inner list holds.
+The bands a kind may draw from, on its node as `band` or `band.«material»` (`node lint/bands.mjs --help`).
 
 Trees: `env-flora-tree`, `env-flora-tree-conifer` and `env-flora-tree-poplar` take `hunter`; `env-flora-tree-palm` takes `moss`.
-
-Run `node lint/bands.mjs`.
 
 ### 5.3 The rest
 
@@ -339,7 +298,7 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B77` | `kind:str-part-roof`, and the roof of `kind:str-building` and `kind:str-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
 | `B78` | `kind:obj-container-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
 
-- **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run UV 0.15 at the top to 0.80 at the eave (thatch 0.25 to 0.70, metal 0.20 to 0.70, cloth 0.30 to 0.60); flat pieces 0.40; faces under the roof 0.90.
+- **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run light at the top to dark at the eave, flat pieces take one tone, faces under the roof are darkest; values in `roof-tone.mjs --help`.
 - **`B78`** — `ceramic-light` is `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna`; ranges in `ceramic.ranges` in `lint/variables.json`. Body colour by kind in `lint/kinds.json` (`band.ceramic`). `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, named after the pot and its colours (`jug-sienna`), in one `D09` group. Checked by `node lint/ceramic.mjs [ids]`.
 
 ---
@@ -366,7 +325,7 @@ Importing a pack:
 - **`P10`** — Building parts share one size system. They are `str-part` walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and `str-access` stairs, platforms and ramps.
   - A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
   - Each kit with walls or floors takes one width and one height factor for its building parts, on top of the kit factor: the height factor makes its doorway and window walls 1.0 high, the width factor makes its plain wall the nearest tile width. A kit without walls takes its floor tile and one factor.
-  - The factors are in `lint/grid.json`, set with `scale.mjs --by <width>` and then `stretch.mjs --y <height / width>`. The kit's ladders, catwalks, decks, docks, railings and chimneys take them too, ladders the height factor alone.
+  - The factors are in `lint/grid.json`, set with `scale.mjs` and `stretch.mjs`. The kit's ladders, catwalks, decks, docks, railings and chimneys take them too, ladders the height factor alone.
   - Parts are then stretched onto the grid steps (`T13`).
   - A door opening is at least 0.4 wide and 0.8 high (`door-open.mjs`); a loose door that fits it is stretched to match.
   - A floor tile has a slab 0.05 thick (`floor-slab.mjs`); what stands on it keeps its own height, and a pit or block below or above the slab keeps the tile as it is.

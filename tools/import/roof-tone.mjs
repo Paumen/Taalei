@@ -26,6 +26,10 @@ pieces into flat parts, so each plank face of a welded roof gets its own run.
 parapet walls. --ramp-upright gives upright roof edges the run of their piece. --keep-under
 keeps faces turned down at their tone, such as the sides of roof ribs.
 
+Band and v per type, top to eave: ceramic sienna, wood chestnut and stone
+taupe 0.15-0.80; thatch tan 0.25-0.70; metal nickel 0.20-0.70; cloth 0.30-0.60.
+Flat pieces 0.40.
+
 Style guide row B77: per kit with --type <type> and the options above.`;
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');

@@ -1,6 +1,23 @@
 import { buildPalettes, paletteFindingsFor, idUnder, materialIdsOf } from './rules.mjs';
 import { read, VARS, printTally, widthsOf } from './report.mjs';
 
+const HELP = `palette.mjs
+
+Checks that each model's bands fit the palettes of the materials it carries.
+bands on a material in lint/materials.json lists the bands it may draw from,
+and holds for its subtypes unless they set their own.
+bands.<size>        on the same node, wins over bands for a model of that size.
+palette.<material>  on a kind in lint/kinds.json, adds bands to that
+                    material's own palette, not its subtypes', for that kind
+                    and below.
+A model passes when it shows at least one band from the list. A list with
+transparent is not checked. Exemptions under palette in lint/variables.json.`;
+
+if (process.argv.includes('--help')) {
+  console.log(HELP);
+  process.exit(0);
+}
+
 const MATERIALS = read(VARS.materials);
 const KINDS = read(VARS.kinds);
 const PALETTES = buildPalettes(MATERIALS, KINDS);

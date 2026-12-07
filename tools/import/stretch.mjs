@@ -11,7 +11,10 @@ normals follow. --x and --z work about the centre of the model's footprint on
 its vertices only. A node turned so that its height leans into another axis
 is refused, and for --x and --z also a mesh node with a scale or mesh data
 shared between nodes. Use scale.mjs --by first for the size in
-every direction.`;
+every direction.
+
+Building parts of a grid kit (lint/grid.json): scale.mjs --by <width factor>,
+then --y <height factor / width factor>.`;
 
 export function stretchGlb(glb, k) {
   const { json } = glb;
