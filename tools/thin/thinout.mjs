@@ -3,7 +3,7 @@ import { writeGlb } from '../../catalog/tools/glb.mjs';
 import { repack, fixBounds, sub, dot } from '../import/mesh-edit.mjs';
 import { loadMesh, hits, tidy } from './lib.mjs';
 
-const HELP = `thinout.mjs <in.glb> <out.glb> [--wall <w>] [--over <w>] [--stem <d>] [--scale <n>] [--dry]
+const HELP = `thinout.mjs <in.glb> <out.glb> [--wall <w>] [--over <w>] [--stem <d>] [--scale <n>] [--floor] [--dry]
 Thins an upright vessel (cup, mug, glass, goblet). The outline stays: only the
 inside of the cavity moves out, each point along its own wall, until the wall
 is <w> (0.007) thick. Nothing moves when the median wall is not over --over
@@ -11,6 +11,8 @@ is <w> (0.007) thick. Nothing moves when the median wall is not over --over
 --stem <d> also narrows the stem, the narrowest solid stretch between foot and
 bowl, to <d> across, easing into foot and bowl; knobs on it shrink along.
 --scale multiplies every size above, for a scale-big model.
+--floor also lowers the floor of the cavity, or the top of a plate or tray,
+where the slab under it is thicker than <w>.
 --dry measures only. Prints wall and stem before and after.`;
 
 const args = process.argv.slice(2);
@@ -19,6 +21,7 @@ const opt = (k, d) => { const i = args.indexOf(k); return i < 0 ? d : Number(arg
 const [inFile, outFile] = args;
 const scale = opt('--scale', 1);
 const WALL = opt('--wall', 0.007) * scale, OVER = opt('--over', 0.008) * scale;
+const FLOORS = args.includes('--floor');
 const STEM = args.includes('--stem') ? opt('--stem') * scale : null;
 
 const median = (a) => { const s = [...a].sort((x, y) => x - y); return s.length ? s[s.length >> 1] : null; };
@@ -34,7 +37,7 @@ function measure(mesh) {
   const cz = (Math.min(...foot.map((p) => p[2])) + Math.max(...foot.map((p) => p[2]))) / 2;
   const down = first(hits(mesh, [cx, hi[1] + 1, cz], [0, -1, 0]));
   const floor = down[1] ? hi[1] + 1 - down[0] : hi[1];
-  const eye = [cx, floor + 0.6 * (hi[1] - floor), cz];
+  const eye = [cx, floor + (FLOORS ? Math.max(0.6 * (hi[1] - floor), 0.02 * scale) : 0.6 * (hi[1] - floor)), cz];
   const radial = (p) => unit([p[0] - cx, 0, p[2] - cz]);
 
   const votes = new Map();
@@ -43,10 +46,10 @@ function measure(mesh) {
     const t = first(hits(mesh, [cx + d[0], eye[1], cz + d[2]], d.map((x) => -x), 1))[1];
     if (t) votes.set(t.part, (votes.get(t.part) ?? 0) + 1);
   }
-  const shell = [...votes].reduce((m, v) => (v[1] > m[1] ? v : m), [null, 0])[0];
+  const shell = [...votes].reduce((m, v) => (v[1] > m[1] ? v : m), [null, 0])[0] ?? down[1]?.part;
   const inner = new Set();
   for (const t of mesh.tris) {
-    if (t.part !== shell || dot(t.n, radial(t.c)) > -0.15 || t.c[1] < floor - 1e-4) continue;
+    if (t.part !== shell || (FLOORS ? dot(t.n, sub(eye, t.c)) <= 0 : dot(t.n, radial(t.c)) > -0.15) || t.c[1] < floor - 1e-4) continue;
     const o = t.c.map((x, k) => x + t.n[k] * 1e-4);
     const to = sub(eye, o), far = Math.hypot(...to);
     if (hits(mesh, o, unit(to), far).length === 0) inner.add(t);
@@ -55,7 +58,7 @@ function measure(mesh) {
   for (const t of mesh.tris) {
     t.k.forEach((k, j) => {
       const q = points.get(k) ?? points.set(k, { p: t.p[j], n: [0, 0, 0], floor: false, inner: false }).get(k);
-      if (inner.has(t)) { q.inner = true; for (let r = 0; r < 3; r++) q.n[r] += t.n[r] * t.area; } else if (t.n[1] > 0.85) q.floor = true;
+      if (inner.has(t)) { q.inner = true; for (let r = 0; r < 3; r++) q.n[r] += t.n[r] * t.area; } else if (!FLOORS && t.n[1] > 0.85) q.floor = true;
     });
   }
   const walls = [];
@@ -103,9 +106,9 @@ const m = measure(mesh);
 const moves = new Map();
 const thinWalls = m.wall !== null && m.wall > OVER;
 if (thinWalls) {
-  const cap = 1.5 * (m.wall - WALL);
+  const cap = FLOORS ? Infinity : 1.5 * (m.wall - WALL);
   for (const [k, q] of m.points) {
-    if (!q.inner || q.wall === null || q.wall <= WALL) continue;
+    if (!q.inner || q.wall === null || q.wall <= WALL || (FLOORS && q.wall > 4 * m.wall)) continue;
     const by = Math.min(q.wall - WALL, cap);
     moves.set(k, [-q.n[0] * by, q.floor ? 0 : -q.n[1] * by, -q.n[2] * by]);
   }
