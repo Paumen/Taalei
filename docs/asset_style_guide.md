@@ -35,19 +35,9 @@ For a model of a given kind, every rule on its ancestor kinds also applies.
 
 In a value, a material id ending in `:` (`wood:`) means that material or any subtype. `any` means every band.
 
-**[F06] Subject.** What the assert is about. A closed set: `model`, any recorded field (`kind`, `size`, `tags`, `mat`, `nmat`, `storeys`, `scale`, `bands`, `calls`, `tris`, `tpu`, `pieces`, `anim`, `alpha`, `pbr`, `minEdge`, `minTube`, `minWall`, `thickRel`, `badNormals`, `leaf`, `grounded`, `centered`, `specialWhy`), `dim:w`, `dim:d`, `dim:high`, `dim:longest`, `band`, `mat:<id>`, `part:<name>`, `—`.
+**[F06] Subject.** What the assert is about: `model`, a field recorded per model in `catalog/build/catalog.json`, `nmat`, `dim:w`, `dim:d`, `dim:high`, `dim:longest`, `band`, `mat:<id>` or `part:<name>`.
 
-**[F07] Assert.** Closed vocabulary:
-
-| assert | value | means |
-|---|---|---|
-| `min` | number | subject ≥ value; a value may name a recorded numeric field with an optional `× n` (`nmat × 2`) |
-| `max` | number | subject ≤ value; same |
-| `range` | a–b | a ≤ subject ≤ b |
-| `fits` | w × d × h | axis-aligned extents each ≤ the box |
-| `is` | token list | every value the subject carries is among the tokens; a single-valued subject equals the one token |
-| `not` | token | subject never equals the token |
-| `has` | token list | the subject carries at least one of the tokens; other values are allowed |
+**[F07] Assert.** `min` (subject ≥ value), `max` (≤), `range` (a–b), `is` (every value the subject carries is among the tokens), `not` (never the token), `has` (at least one of the tokens; others allowed). A `min` or `max` value may name a numeric field with a factor (`nmat × 2`).
 
 **[F08] Combining rows.** A row whose `except` matches the model does not apply. Rows that apply and do not disagree all hold. When two rows assert on the same subject and disagree, the more specific row wins:
 
@@ -78,28 +68,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 | `D05` | longest | an object's largest extent |
 
 **Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`. Each band is a vertical gradient: UV 0 of the band is its lightest end, 1 its darkest. `twine` is the exception: a tile of 45° two-tone stripes for rope, with u running around the strand and v along it. `glass` carries lighter diagonal streaks: each glass piece gets one soft stripe that runs on across its folds, set with `node tools/import/glass-uv.mjs <file.glb>` after it is moved into the band. Cut log and stump ends carry soft round growth rings around a darker pith at the log's heart, so a split piece shows arcs, built with `node tools/import/end-grain.mjs <file.glb>`; a stump top (`--up`) keeps its cracks and carries the rings across its bevel or broken corner.
-
-| band | lane |
-|---|---|
-| `transparent` | — |
-| `tan` | 0,0 |
-| `camel` | 1,0 |
-| `chestnut` | 2,0 |
-| `bark` | 3,0 |
-| `terracotta` | 5,0 |
-| `amber` | 6,0 |
-| `sienna` | 8,0 |
-| `hunter` | 1,1 |
-| `moss` | 3,1 |
-| `slate` | 6,1 |
-| `glass` | 3,2 |
-| `azure` | 4,2 |
-| `ivory` | 5,2 |
-| `twine` | 14,2 |
-| `taupe-dark` | 12,3 |
-| `basalt` | 13,3 |
-| `taupe` | 14,3 |
-| `nickel` | 15,3 |
+The band names and their cells are listed under `bands` at the top of `lint/materials.json`.
 
 ---
 
@@ -307,7 +276,7 @@ Run `node lint/bands.mjs`.
 
 ### 5.3 The rest
 
-Checked by eye. Each row names a noun the catalogue does not record, a `part:` the mesh does not label, `any`, or a condition beyond a band list. `B63`–`B78` are set with `v-profile.mjs`, `flora-shade.mjs`, `roof-tone.mjs` and `ceramic-shade.mjs` in `tools/import`; their `--help` gives the options per row and the models left out.
+Checked by eye. Each row names a noun the catalogue does not record, a `part:` the mesh does not label, `any`, or a condition beyond a band list. `B63`–`B78` are set with `v-profile.mjs`, `flora-shade.mjs`, `roof-tone.mjs` and `ceramic-shade.mjs` in `tools/import`; their `--help` gives the exact UV values, the options per row and the models left out.
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
@@ -329,22 +298,22 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B60` | `kind:env-flora-tree-conifer & !tag:plural` | `part:trunk` | is | UV 0.80 of the band where the foliage starts to 0.20 at the base |
 | `B61` | `kind:env-flora-tree & !kind:env-flora-tree-conifer & !kind:env-flora-tree-palm & !tag:plural`, except `wizp-tree/banana-tree`, `wizp-asia/tree-garden`, `quat-shoot/tree-b` | `part:foliage` | is | per canopy blob, UV 0.08 of the band at the blob top to 0.85 at its bottom; undersides 0.92. A blob is foliage bounded by undersides |
 | `B62` | as `B61` | `part:trunk, branch` | is | as `B60` |
-| `B63` | `kind:env-terrain-rock & !tag:plural` | `part:rock` | is | per rock piece, lighter at its top and darker at its bottom: UV 0.08 of the band at the top to 0.85 at the bottom, less its mean, added to each face's own light and dark; a rock past the band is squeezed back in whole |
-| `B64` | `kind:str-building* & !tag:plural` | all parts | is | as `B63`, within 0.15 of the piece's own lightest and darkest; a piece that would pass that gets less gradient instead; a spot that faces down or has the model's own geometry right above it stays as it was |
+| `B63` | `kind:env-terrain-rock & !tag:plural` | `part:rock` | is | per rock piece, lighter at its top and darker at its bottom, on top of each face's own light and dark |
+| `B64` | `kind:str-building* & !tag:plural` | all parts | is | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
 | `B65` | `kind:str-part-wall* \| kind:str-barrier-wall`, `!tag:plural` | all parts | is | as `B64` |
 | `B66` | `kind:obj-transport* & !kind:obj-transport-part* & !tag:plural` | all parts | is | as `B64` |
 | `B67` | `kind:str-part-roof* & !tag:plural` | all parts | is | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
 | `B68` | `kind:str-barrier-fence* & !tag:plural` | all parts | is | as `B67` |
 | `B69` | `kind:str-part-door* \| kind:str-part-frame* \| kind:str-part-pillar* \| kind:str-access-stairs*`, `!tag:plural` | all parts | is | as `B67` |
-| `B70` | `kind:env-flora & !kind:env-flora-tree* & !kind:env-flora-coral & !tag:plural` | `part:foliage, stem` in `moss`, `hunter` | is | per piece, UV 0.08 of the band at its top to 0.85 at its bottom; undersides 0.92. A model with its own light and dark detail (ribs, veins, stripes, spots, rims) keeps it, with the gradient added on top as `B63` |
-| `B71` | `kind:env-fungi & !tag:plural`, except cut halves and slices | `part:cap` | is | UV 0.08 of the band at the cap top to 0.85 at its rim; undersides 0.92; detailed models as in `B70` |
-| `B72` | as `B71` | `part:stem` | is | as `B60`: UV 0.80 under the cap to 0.20 at the base |
-| `B73` | `kind:env-remains-deadwood* & !tag:plural` | `part:bark` | is | over the whole model, UV 0.08 of the band at the top to 0.85 at the base; detailed models as in `B70` |
-| `B74` | `kind:env-flora-tree-palm & !tag:plural` | `part:frond` in `moss` | is | as `B70`, with each model's own detail kept |
+| `B70` | `kind:env-flora & !kind:env-flora-tree* & !kind:env-flora-coral & !tag:plural` | `part:foliage, stem` in `moss`, `hunter` | is | per piece, light at its top to dark at its bottom, undersides darkest; a model's own light and dark detail stays |
+| `B71` | `kind:env-fungi & !tag:plural`, except cut halves and slices | `part:cap` | is | light at the cap top to dark at its rim, undersides darkest; detail stays as in `B70` |
+| `B72` | as `B71` | `part:stem` | is | dark under the cap to light at the base |
+| `B73` | `kind:env-remains-deadwood* & !tag:plural` | `part:bark` | is | over the whole model, light at the top to dark at the base; detail stays as in `B70` |
+| `B74` | `kind:env-flora-tree-palm & !tag:plural` | `part:frond` in `moss` | is | as `B70` |
 | `B75` | as `B74` | `part:trunk` in `tan` | is | as `B60`, with each model's own detail kept |
-| `B76` | sea animals: `kind:env-fauna-fish* \| kind:env-fauna-starfish`, and `env-fauna*` of `quat-ocean` and `quat-fish`; `!tag:plural` | all parts | is | per piece, darker at its top and lighter at its bottom, added on top of each face's own light and dark, so painted bellies, stripes and spots stay |
-| `B77` | roofs: `kind:str-part-roof*`, and the roof of `kind:str-building*` and `kind:str-canopy*`, `!tag:plural`, except sci-fi metal roofs | roof surface: the band seen most from above, on the pieces that carry it | is | one band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces UV 0.15 at the top to 0.80 at the eave (thatch 0.25 to 0.70, metal 0.20 to 0.70, cloth 0.30 to 0.60); flat pieces 0.40; faces under the roof 0.90; each face keeps its own light and dark against its piece. Overrides `B64` and `B67` on the roof |
-| `B78` | `kind:obj-container-pot*` carrying `ceramic:`, `!tag:plural` | the bands its ceramic tags name: `ceramic-light` `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna` | is | shaded by facing: a face pointing up takes the top of the band's range, a side the middle, a face pointing down the bottom; ranges in `ceramic.ranges` in `lint/variables.json`. Body colour by kind in `lint/kinds.json` (`band.ceramic`). `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, named after the pot and its colours (`jug-sienna`, `pot-a-decorated-sienna-ivory`), in one `D09` group. Checked by `node lint/ceramic.mjs [ids]` |
+| `B76` | sea animals: `kind:env-fauna-fish* \| kind:env-fauna-starfish`, and `env-fauna*` of `quat-ocean` and `quat-fish`; `!tag:plural` | all parts | is | per piece, darker at its top and lighter at its bottom, on top of each face's own light and dark |
+| `B77` | roofs: `kind:str-part-roof*`, and the roof of `kind:str-building*` and `kind:str-canopy*`, `!tag:plural`, except sci-fi metal roofs | roof surface: the band seen most from above | is | one band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces UV 0.15 at the top to 0.80 at the eave (thatch 0.25 to 0.70, metal 0.20 to 0.70, cloth 0.30 to 0.60); flat pieces 0.40; faces under the roof 0.90. Overrides `B64` and `B67` on the roof |
+| `B78` | `kind:obj-container-pot*` carrying `ceramic:`, `!tag:plural` | the bands its ceramic tags name: `ceramic-light` `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna` | is | shaded by facing: up lightest, sides in the middle, down darkest; ranges in `ceramic.ranges` in `lint/variables.json`. Body colour by kind in `lint/kinds.json` (`band.ceramic`). `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, named after the pot and its colours (`jug-sienna`), in one `D09` group. Checked by `node lint/ceramic.mjs [ids]` |
 
 ---
 
@@ -363,11 +332,18 @@ Making and validating:
 - **`P06`** — When creating an asset, Claude first renders and looks at the reference assets.
 - **`P07`** — When validating, Claude renders 2+ references of the group beside it at the same scale.
 - **`P08`** — A `kind:set` is not validated directly.
-- **`P09`** — Rescaling is done globally for a kit, with `tools/import/scale.mjs`. A model's size lives in its geometry: no root node carries a scale, and `taaleiland.schaal` records the factor.
+- **`P09`** — Rescaling is done globally for a kit, with `tools/import/scale.mjs`; `taaleiland.schaal` records the factor. No root node carries a scale (`R04`).
 
 Importing a pack:
 
-- **`P10`** — One scale factor for the whole pack. A model the source draws in other units or far off its real size may take its own factor; the factor each model got is in its `taaleiland.schaal`. Building parts — `str-part` walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, `str-access` stairs, platforms and ramps — share one size system: a storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide. Each kit with walls or floors takes one width and one height factor for its building parts, on top of the kit factor: the height factor makes its doorway and window walls 1.0 high, the width factor makes its plain wall width the nearest of those tiles. A kit without walls takes its floor tile and one factor. `kay-dun-1` takes the factor of `kay-dun-2`, and `lpa-west` a 2.0 tile. The factors are in `lint/grid.json`, set with `tools/import/scale.mjs --by <width>` and then `tools/import/stretch.mjs --y <height / width>`; the kit's ladders, catwalks, decks, docks, railings and chimneys take them too, ladders the height factor alone. A building part within 20% of the 0.5 steps is then stretched onto them with `stretch.mjs --x --y --z`. A door opening in such a kit is at least 0.4 wide and 0.8 high, widened and raised inside its wall with `tools/import/door-open.mjs`, and a loose door that fits it is stretched to match. A floor tile in such a kit has a slab 0.05 thick, set with `tools/import/floor-slab.mjs`; what stands on it keeps its own height, and a pit or block below or above the slab keeps the tile as it is. A model the kit factor puts under 0.05 takes its own factor that lifts it to 0.05 (`R01`).
+- **`P10`** — One scale factor for the whole pack. A model the source draws in other units or far off its real size may take its own factor; the factor each model got is in its `taaleiland.schaal`. Building parts share one size system:
+  - Building parts are `str-part` walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and `str-access` stairs, platforms and ramps.
+  - A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
+  - Each kit with walls or floors takes one width and one height factor for its building parts, on top of the kit factor: the height factor makes its doorway and window walls 1.0 high, the width factor makes its plain wall width the nearest of those tiles. A kit without walls takes its floor tile and one factor. `kay-dun-1` takes the factor of `kay-dun-2`, and `lpa-west` a 2.0 tile.
+  - The factors are in `lint/grid.json`, set with `tools/import/scale.mjs --by <width>` and then `tools/import/stretch.mjs --y <height / width>`; the kit's ladders, catwalks, decks, docks, railings and chimneys take them too, ladders the height factor alone.
+  - A building part within 20% of the 0.5 steps is then stretched onto them with `stretch.mjs --x --y --z`.
+  - A door opening in such a kit is at least 0.4 wide and 0.8 high, widened and raised inside its wall with `tools/import/door-open.mjs`, and a loose door that fits it is stretched to match.
+  - A floor tile in such a kit has a slab 0.05 thick, set with `tools/import/floor-slab.mjs`; what stands on it keeps its own height, and a pit or block below or above the slab keeps the tile as it is.
 - **`P11`** — 2 source colours: keep 2.
 - **`P12`** — 3–4 source colours: may drop 1.
 - **`P13`** — 5 source colours: may drop 2.
