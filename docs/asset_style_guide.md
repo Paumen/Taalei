@@ -277,7 +277,7 @@ Run `node lint/bands.mjs`.
 
 ### 5.3 The rest
 
-Checked by eye. Each row names a noun the catalogue does not record, a `part:` the mesh does not label, `any`, or a condition beyond a band list. `B63`–`B78` are set with `v-profile.mjs`, `flora-shade.mjs`, `roof-tone.mjs` and `ceramic-shade.mjs` in `tools/import`; their `--help` gives the exact UV values, the options per row and the models left out. Five more shading tools there have no row: `stone-shade.mjs`, `stone-tone.mjs` and `masonry-shade.mjs` shade stone by height, facing and recess, `step-tone.mjs` gives each step of a stone staircase its own tone, and `plank-tone.mjs` gives each plank its own tone.
+Checked by eye. Each row names a noun the catalogue does not record, a `part:` the mesh does not label, `any`, or a condition beyond a band list. `B63`–`B78` are set with `v-profile.mjs`, `flora-shade.mjs`, `roof-tone.mjs` and `ceramic-shade.mjs` in `tools/import`; their `--help` gives the exact UV values, and the options per row. Five more shading tools there have no row: `stone-shade.mjs`, `stone-tone.mjs` and `masonry-shade.mjs` shade stone by height, facing and recess, `step-tone.mjs` gives each step of a stone staircase its own tone, and `plank-tone.mjs` gives each plank its own tone.
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|

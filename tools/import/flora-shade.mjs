@@ -31,8 +31,7 @@ whose own contrast or part tones it would drown.
 
 Style guide rows:
 B70 plants: --mode plant; --keep-detail for detailed models, --strength 0.5
-  where the gradient would drown their own contrast or part tones. Left out:
-  quat-space/bush-spiral.
+  where the gradient would drown their own contrast or part tones.
 B71, B72 fungi: --mode fungi (--keep-detail for detailed models).
 B73 deadwood: --mode wood (--bands bark,ivory for birch, --keep-detail for
   detailed models).
