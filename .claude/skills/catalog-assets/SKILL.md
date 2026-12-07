@@ -83,8 +83,9 @@ tones across the gradient carry over, they are not flattened to one colour.
 
 ### What the palettes will and will not take
 
-Read `lint/materials.json` and `lint/kinds.json` before choosing, not after
-`palette.mjs` complains:
+Run `node lint/kind-rules.mjs <kind>` before choosing, not after
+`palette.mjs` complains: it prints what `lint/materials.json` and
+`lint/kinds.json` hold for that kind.
 
 - Most materials force the band: `wood-light` is tan, `wood-mid` camel,
   `wood-dark` chestnut, `metal-steel` nickel,
