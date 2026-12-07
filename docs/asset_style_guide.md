@@ -107,7 +107,7 @@ Everything measured off the mesh: extents, counts, pivots, band counts.
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
-| `G01` | `*` | `tag:hero` | model | range | 8–12 flat pieces per full circle, where the model has a round cross-section |
+| `G01` | `*` | `tag:hero` | model | range | typically 8–16 flat pieces per full circle, up to 32 for specific kinds, where the model has a round cross-section |
 | `G07` | `*` | — | `part:split node` | is | origin at the joint |
 | `G28` | `*` | — | `backface` | max | above: 0.2% warning, 0.5% error; below: 0.5% warning, 5% error |
 
@@ -189,12 +189,13 @@ What a model *is*, before any material or colour question.
 | `T04` | `tag:plural` | — | model | is | several instances of one thing in one model |
 | `T05` | `mat:special` | — | `specialWhy` | not | empty |
 | `T07` | `kind:str-building` | — | `storeys` | is | the storeys read from the model — door height, wall bands, floor lines — in steps of 0.5; a room in the roof is half a step; where they do not read, its height against the kit's own storeyed buildings; mandatory on every building except `comp`, `plural`, `pickup`, `broken` and `piece`, and the only size a building is held to |
-| `T08` | `*` | — | `kind` | is | a node holding at least 3 models, preferably from 2 artists and 3 kits; fewer only where folding them into the parent would make them outliers or a poor fit there |
+| `T08` | a new kind made by Claude | — | `kind` | is | a node holding 3 models from at least 3 kits, or 6 models from at least 2 kits, or at least 9 models. The PO may make a kind without these limits. A kind without models is deleted |
 | `T09` | a variant split on shape | — | the parent | is | empty: the split is exhaustive. A split on kind may leave the parent holding the rest |
 | `T10` | a word two kinds both answer to | — | the specialised `kind` | is | the qualified form (`warhammer`, `cookpot`); the generic one stays plain |
 | `T11` | a model reading as two or more kinds from different nodes | — | `kind` | is | `set` |
 | `T12` | a kind with `scale` in `lint/kinds.json` | — | `scale` | is | `scale-small` for a clearly smaller version (half, low, short, small), `scale-big` for a clearly bigger one (double, high, long, tall); none for the regular size. A new split on size is an attribute, not a kind |
 | `T13` | `kind:str-part-floor-unit \| kind:str-part-wall-unit \| kind:str-part-roof-unit \| kind:str-part-frame \| kind:str-part-gate-gateway \| kind:str-part-door-doorway \| kind:str-part-corridor \| kind:str-part-floor \| kind:str-part-pillar \| kind:str-access-stairs \| kind:str-access-platform-deck \| kind:str-access-platform \| kind:str-access-ramp` in a kit of `lint/grid.json` | — | `grid` | is | its size on the building grid in steps of 0.5: width × height for a wall, frame, gateway or doorway, width × depth for a floor, roof or corridor, longest side first, only the height for a pillar (`grid-h1`), width × depth × height for stairs, platforms and ramps (`grid-1x1x1`); as `grid-1x1`, `grid-2x1`, `grid-0-5x1`; a model of these kinds within 20% of the steps is stretched onto them, and only trims, eaves and log ends stick out past its cell, by at most 15%; none on corners, end caps, eaves and `kay-dun-1` scaffolds; the floor, wall and roof units carry no `scale` |
+| `T14` | `kind:str-building` | — | `style` | is | one of `style-early-medieval`, `style-high-medieval`, `style-medieval`, `style-castle`, `style-classic`, `style-farmstead`, `style-modern`, `style-scifi`, `style-desert`, `style-other` |
 
 - **`T06`** — A `tag:pickup` model is deliberately scaled differently when found and when collected, and is exempt from size rules.
 
@@ -325,7 +326,7 @@ Who assigns what:
 - **`P02`** — When adding to the catalogue, Claude proposes `hero`.
 - **`P03`** — Claude asks for `mat:special` only after a recolour and a kind or material change have both failed.
 - **`P04`** — When an asset has an outline, Claude tells the PO.
-- **`P05`** — The PO does not retire a leaf for having fewer than 6 models.
+- **`P05`** — A change that drops a kind below the `T08` numbers is flagged for the PO to decide. A kind already below them, with no change in its numbers, is not flagged or folded into its parent.
 
 Making and validating:
 
@@ -367,6 +368,8 @@ A model whose shape is exactly that of another in its kit is a colour version of
 | `D11` | state | kind, material | a part moved, removed, filled or recoloured |
 | `D12` | plural | kind, material, band | how many instances |
 | `D13` | set | kit | a set and the pieces it is made of |
+
+The file records a `type` per group, not the reason: `color-variant` (`D08`, `D09`), `maatvariant` (`D10`), `set-variant` (`D13`) and `detail-variant` for the rest.
 
 What holds of every group:
 
