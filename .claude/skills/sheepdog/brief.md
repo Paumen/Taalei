@@ -14,8 +14,9 @@ not thin, not primitive. `I02` few details, chamfered edges, rounded-soft.
 `I05` like its deepest kind in shape, colour and style.
 
 - `docs/asset_style_guide.md` §1 to §5, whole, with the Read tool (lines 68
-  to 280; no `head` cut, the colour rules are at the end); `lint/materials.json`
-  for which bands a material may take.
+  to 286; no `head` cut, the colour rules are at the end).
+- `node lint/kind-rules.mjs <kind>` for each of your kinds: its size, triangle,
+  thickness, material and band limits, and what its peers carry.
 - `.claude/skills/catalog-assets/SKILL.md` §3 (bands) and §4 (tags).
 - `{{dir}}/dossier.json`: per model its size, triangles, bands, colours,
   kind, tags, variant group and ratios to the group median.
@@ -92,7 +93,7 @@ the run dir. Tools, all in place:
 Scripts of your own go under `{{dir}}/tools/`, never into the repo, in English
 and without comments. Keep the
 baked gradient shading: a band is moved, not flattened. A band must be legal
-for the material (`lint/materials.json`, `lint/kinds.json`). Thicker never
+for the material (the `kind-rules` printout). Thicker never
 means thinner elsewhere; round stays round; recognisable first, and a fix that
 makes a model worse is undone (`cp {{dir}}/src/<kit>__<name>.glb kits/workfiles/<kit>/<name>.glb`).
 
@@ -104,8 +105,8 @@ row in `tags.json`. `hero` and `special` are the PO's: put a proposal in
 `notes` instead.
 
 Never: touch models outside the group, run `build-catalog`, `build-thumbs`,
-`build-lists` or the `lint/*.mjs` suites other than `glb-lint.mjs` on your own
-files, commit, or leave a model you broke.
+`build-lists` or the `lint/*.mjs` suites other than `kind-rules.mjs` and
+`glb-lint.mjs` on your own files, commit, or leave a model you broke.
 
 ## Doubt
 

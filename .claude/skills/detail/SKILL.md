@@ -70,7 +70,7 @@ next to its original and its peers, and lean on the learnings (§6).
 - A seam, ridge or groove that marks a type (the band round a frag grenade)
   stays, even on a body that could become a plain sphere.
 - A swapped part never goes thinner than the original's thinnest tube and never under
-  0.005, or `G27` fails.
+  the `G27` floor (`node lint/kind-rules.mjs <kind>`).
 
 ## 4. Tool
 

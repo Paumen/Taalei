@@ -270,7 +270,7 @@ export function buildPalettes(materials, kinds) {
   return { lanes, names, rows, kindBands, parent };
 }
 
-function paletteOf(material, size, kind, palettes) {
+export function paletteOf(material, size, kind, palettes) {
   const matching = palettes.rows.filter((row) => matUnder(palettes.parent, material, row.mat));
   const rows = matching.filter((row) => row.mat === matching[0]?.mat);
   const row = rows.find((r) => r.size === size) ?? rows.find((r) => r.size === null);
@@ -366,7 +366,7 @@ function fieldOf(model, name, materialIds, vars, lanes) {
   return model[name];
 }
 
-function matchTerm(term, model, materialIds, vars) {
+export function matchTerm(term, model, materialIds, vars) {
   const text = term.trim();
   if (text === '') return false;
   const or = text.split('|');
@@ -390,7 +390,7 @@ function matchTerm(term, model, materialIds, vars) {
   }
 }
 
-function resolveValue(value, model, materialIds, vars) {
+export function resolveValue(value, model, materialIds, vars) {
   if (typeof value !== 'string') return value;
   const scaled = value.match(/^([a-zA-Z]+)(?:\s*×\s*([\d.]+))?$/);
   if (scaled) return fieldOf(model, scaled[1], materialIds, vars) * Number(scaled[2] ?? 1);

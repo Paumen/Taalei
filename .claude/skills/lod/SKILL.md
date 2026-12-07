@@ -188,7 +188,7 @@ peers use.
 **Too detailed**
 
 - **Thicken**: only the thin part grows, toward the kind's `thin.min`. Fall
-  back to a lower wall (never under 0.005) only when the target can't be
+  back to a lower wall (never under the `G27` floor) only when the target can't be
   reached while the model still reads as itself; its review item gets a
   `warn` naming the fallback. Every mode is blind to a tip, opening or
   neighbour within 3 mm: `--sheet` bent tips (17 of 46 sent back), `--flat`
@@ -318,7 +318,7 @@ peers, but they aren't a fair comparison. Compare it with the peers in the
 other kind first. If its level of detail reads similar there, propose a kind
 change instead of spending effort that doesn't serve the goal. This is also
 why indicators differ per kind: sculpture's thin and tpu limits are looser
-than plinth's (6 vs 26 mm thin, 10,000 vs 5,000 tpu). Or fixes may still be
+than plinth's (`node lint/kind-rules.mjs <kind>` prints both). Or fixes may still be
 needed, just less drastic ones.
 
 When it isn't obvious early on, but the fixes and retries haven't reached the

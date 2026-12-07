@@ -45,7 +45,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 3. a row naming a deeper kind over a row naming a shallower kind;
 4. any term over `*`.
 
-**[F10] Rules that live in the JSON.** Measures (§2.2) read `lint/measures.json`. Five tree checks read `lint/kinds.json` and `lint/materials.json`: size and tri budget (§2.3), kind → materials (§4.1), material palettes (§5.1) and kind bands (§5.2). A field set on a kind or a material holds for everything under it; the deepest one is read. Each check reads only its own rows, so §5.1 and §5.2 never widen or fault each other. Exemptions live in `lint/variables.json`. Each lint's `--help` gives its fields and how it reads them.
+**[F10] Rules that live in the JSON.** Measures (§2.2) read `lint/measures.json`. Five tree checks read `lint/kinds.json` and `lint/materials.json`: size and tri budget (§2.3), kind → materials (§4.1), material palettes (§5.1) and kind bands (§5.2). A field set on a kind or a material holds for everything under it; the deepest one is read. Each check reads only its own rows, so §5.1 and §5.2 never widen or fault each other. Exemptions live in `lint/variables.json`. Each lint's `--help` gives its fields and how it reads them. `node lint/kind-rules.mjs <kind | noun | kit/model> [tags]` prints all of them for one kind, resolved: read it before making or changing a model.
 
 **Definitions**
 
@@ -144,6 +144,13 @@ Limits sit on the kind in `lint/kinds.json`: `high` or `longest` min and max, an
 
 A table top sits 0.15 above the seat that goes with it. Floor beds, bedrolls, loose bed covers, stair handrails, race-track rails and kerbs keep their own height.
 
+**`P10`** — Building parts share one size system. They are `str-part` walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and `str-access` stairs, platforms and ramps.
+
+- A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
+- Parts sit on the grid steps (`T13`).
+- A door opening is at least 0.4 wide and 0.8 high; a loose door fits it.
+- A floor tile has a slab 0.05 thick; what stands on it keeps its own height, and a pit or block below or above the slab keeps the tile as it is.
+
 ### 2.4 Boxes and part counts
 
 `tag:comp`, `tag:plural` and `kind:set` are exempt.
@@ -179,7 +186,7 @@ The kind tree is `lint/kinds.json`; each kind lists the `nouns` that resolve to 
 
 - **`T06`** — A `tag:pickup` model is deliberately scaled differently when found and when collected, and is exempt from size rules.
 - **`T07`** — Storeys read from door height, wall bands and floor lines; a room in the roof is half a step. Where they do not read, take the height against the kit's own storeyed buildings. Not on `comp`, `plural`, `pickup`, `broken` and `piece`.
-- **`T13`** — Width × height for a wall, frame, gateway or doorway; width × depth, longest side first, for a floor, roof or corridor; only the height for a pillar (`grid-h1`); width × depth × height for stairs, platforms and ramps (`grid-1x1x1`). Half steps read `grid-0-5x1`. A model within 20% of the steps is stretched onto them with `tools/import/stretch.mjs`; only trims, eaves and log ends stick out past its cell, by at most 15%. None on corners, end caps and eaves. The floor, wall and roof units carry no `scale`.
+- **`T13`** — Width × height for a wall, frame, gateway or doorway; width × depth, longest side first, for a floor, roof or corridor; only the height for a pillar (`grid-h1`); width × depth × height for stairs, platforms and ramps (`grid-1x1x1`). Half steps read `grid-0-5x1`. A model within 20% of the steps sits on them; only trims, eaves and log ends stick out past its cell, by at most 15%. None on corners, end caps and eaves. The floor, wall and roof units carry no `scale`.
 
 ---
 
@@ -293,17 +300,7 @@ Making and validating:
 - **`P08`** — A `kind:set` is not validated directly.
 - **`P09`** — Scaling a kit or pack starts with one factor for all of it, with `tools/import/scale.mjs`; models may take their own factor after that. `taaleiland.schaal` records each model's factor. No root node carries a scale (`R04`).
 
-Importing a pack:
-
-- **`P10`** — Building parts share one size system. They are `str-part` walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and `str-access` stairs, platforms and ramps.
-  - A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
-  - Each kit with walls or floors takes one width and one height factor for its building parts, on top of the kit factor: the height factor makes its doorway and window walls 1.0 high, the width factor makes its plain wall the nearest tile width. A kit without walls takes its floor tile and one factor.
-  - The factors are in `lint/grid.json`, set with `scale.mjs` and `stretch.mjs`. The kit's ladders, catwalks, decks, docks, railings and chimneys take them too, ladders the height factor alone.
-  - Parts are then stretched onto the grid steps (`T13`).
-  - A door opening is at least 0.4 wide and 0.8 high (`door-open.mjs`); a loose door that fits it is stretched to match.
-  - A floor tile has a slab 0.05 thick (`floor-slab.mjs`); what stands on it keeps its own height, and a pit or block below or above the slab keeps the tile as it is.
-- **`P11`–`P14`** — Source colours: 2, keep 2 (`P11`); 3–4, may drop 1 (`P12`); 5, may drop 2 (`P13`); 6 or more, keep at least 3 (`P14`).
-- **`P15`** — Kits of one style whose source packs share units form a collection: a `catalog/data/manifest.js` row with `collection` (slug) and `kits`, plus `name` when it differs from the slug. Its kits start from one scale factor where their source units allow, and keep their own folders, model ids and manifest rows.
+Importing a pack: `P09`, `P11`–`P15` and how a kit is brought onto the building grid are in `.claude/skills/import/SKILL.md`.
 
 ---
 
