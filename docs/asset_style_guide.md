@@ -333,11 +333,11 @@ Making and validating:
 - **`P06`** — When creating an asset, Claude first renders and looks at the reference assets.
 - **`P07`** — When validating, Claude renders 2+ references of the group beside it at the same scale.
 - **`P08`** — A `kind:set` is not validated directly.
-- **`P09`** — Rescaling is done globally for a kit, with `tools/import/scale.mjs`; `taaleiland.schaal` records the factor. No root node carries a scale (`R04`).
+- **`P09`** — Rescaling starts with one factor for the kit, with `tools/import/scale.mjs`; models may be rescaled on their own after that. `taaleiland.schaal` records each model's factor. No root node carries a scale (`R04`).
 
 Importing a pack:
 
-- **`P10`** — One scale factor for the whole pack. A model the source draws in other units or far off its real size may take its own factor; the factor each model got is in its `taaleiland.schaal`. Building parts share one size system:
+- **`P10`** — One scale factor for the whole pack is the starting point; models may take their own factor after that. The factor each model got is in its `taaleiland.schaal`. Building parts share one size system:
   - Building parts are `str-part` walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and `str-access` stairs, platforms and ramps.
   - A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
   - Each kit with walls or floors takes one width and one height factor for its building parts, on top of the kit factor: the height factor makes its doorway and window walls 1.0 high, the width factor makes its plain wall width the nearest of those tiles. A kit without walls takes its floor tile and one factor. `kay-dun-1` takes the factor of `kay-dun-2`, and `lpa-west` a 2.0 tile.
@@ -349,7 +349,7 @@ Importing a pack:
 - **`P12`** — 3–4 source colours: may drop 1.
 - **`P13`** — 5 source colours: may drop 2.
 - **`P14`** — 6 or more source colours: keep at least 3.
-- **`P15`** — Kits of one style whose source packs share units form a collection: a `catalog/data/manifest.js` row with `collection` (slug) and `kits`, plus `name` when it differs from the slug. Its kits share one scale factor where their source units allow, and keep their own folders, model ids and manifest rows. The catalogue, swipe, scale and curves pages, the overview and the kit size treat a collection as one kit; TBD and reject do not. The collections are listed there; each model's factor is in its `taaleiland.schaal`.
+- **`P15`** — Kits of one style whose source packs share units form a collection: a `catalog/data/manifest.js` row with `collection` (slug) and `kits`, plus `name` when it differs from the slug. Its kits start from one scale factor where their source units allow, and keep their own folders, model ids and manifest rows. The catalogue, swipe, scale and curves pages, the overview and the kit size treat a collection as one kit; TBD and reject do not. The collections are listed there; each model's factor is in its `taaleiland.schaal`.
 - **`P16`** — A catalogue model shows a thing at least 1.6 cm long in real life, the size of a die (`taalei-kit/dice`), the smallest allowed; a smaller thing, such as a piercing or a round pill, goes to reject with reason `size`.
 
 ---
