@@ -145,6 +145,30 @@ Limits sit on the kind in `lint/kinds.json`: `high` or `longest` min and max, an
 
 A table top sits 0.15 above the seat that goes with it. Floor beds, bedrolls, loose bed covers, stair handrails, race-track rails and kerbs keep their own height.
 
+**`G35`** — The character is the base every other size is read against. Measured on the Taalei and KayKit characters, standing, without headgear:
+
+| measure | value |
+|---|---|
+| height | 0.70 (0.65–0.70) |
+| head: high × wide × deep | 0.33 × 0.33 × 0.31 |
+| head against height | just under half: the character is about 2 heads tall |
+| chin | 0.35 |
+| shoulder | 0.335 |
+| torso wide × deep | 0.24–0.31 × 0.21–0.25 |
+| hip joint | 0.16 |
+| knee | 0.09 |
+| leg: wide × deep | 0.065 × 0.065 |
+| foot long | 0.125 |
+| arm long, shoulder to fist end | 0.23 |
+| arm span | 0.59 |
+| forearm thick | 0.065–0.08 |
+| fist: long × high × deep | 0.07 × 0.08 × 0.08 |
+| fist centre, arms hanging | 0.13 |
+| sit height, seat to top of head | 0.58 |
+| top of head, seated on a 0.20 seat | 0.78 |
+
+A grip the fist closes around is 0.03–0.05 thick, as on the KayKit weapons.
+
 **`P10`** — Building parts share one size system. They are `str-part` walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and `str-access` stairs, platforms and ramps.
 
 - A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
