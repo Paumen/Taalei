@@ -2,18 +2,20 @@ import { writeFileSync } from 'node:fs';
 import { readGlb, writeGlb, readAccessor, worldMatrices } from '../../catalog/tools/glb.mjs';
 import { repack, fixBounds } from './mesh-edit.mjs';
 
-const HELP = `leg-stretch.mjs --cut <height> --by <metres> <workfile.glb> [...]
+const HELP = `leg-stretch.mjs --cut <height> --by <metres> [--from <height>] <workfile.glb> [...]
 
 Raises or lowers a seat or table top without resizing it. Everything at or
-above <height> moves up by <metres> (down when negative); everything below is
-stretched from the ground to fill the gap, normals follow. Take <height> just
-under the seat board or table top. A mesh node with a scale or turned off the
-vertical is refused, and mesh data shared between nodes.`;
+above --cut moves up by <metres> (down when negative); everything below is
+stretched to fill the gap, normals follow. Take --cut just under the seat
+board or table top. With --from, only the part between --from and --cut is
+stretched and what lies below --from stays as it is: a foot, wheels, a base.
+A mesh node with a scale or turned off the vertical is refused, and mesh data
+shared between nodes.`;
 
-export function legStretch(glb, cut, by) {
+export function legStretch(glb, cut, by, from = 0) {
   const { json } = glb;
-  if (!(cut > 0) || !(cut + by > 0)) throw new Error('cut and cut + by must be above the ground');
-  const k = (cut + by) / cut;
+  if (!(cut > from) || !(cut + by > from)) throw new Error('cut and cut + by must be above from');
+  const k = (cut + by - from) / (cut - from);
   const world = worldMatrices(json);
   const nodes = json.nodes.map((node, i) => ({ node, m: world[i] })).filter((n) => n.node.mesh !== undefined && n.m);
   for (const { m } of nodes) {
@@ -29,8 +31,8 @@ export function legStretch(glb, cut, by) {
     const below = new Uint8Array(d.length / 3);
     for (let i = 0; i < d.length; i += 3) {
       const y = m[5] * d[i + 1] + m[13];
-      below[i / 3] = y < cut ? 1 : 0;
-      out[i + 1] = ((y < cut ? y * k : y + by) - m[13]) / m[5];
+      below[i / 3] = y < cut && y > from ? 1 : 0;
+      out[i + 1] = ((y >= cut ? y + by : y > from ? from + (y - from) * k : y) - m[13]) / m[5];
     }
     replaced.set(p.attributes.POSITION, Buffer.from(out.buffer));
     if (p.attributes.NORMAL === undefined) continue;
@@ -57,12 +59,12 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     args.splice(at, 2);
     return v;
   };
-  const cut = take('--cut'), by = take('--by');
+  const cut = take('--cut'), by = take('--by'), from = take('--from') || 0;
   if (!args.length || Number.isNaN(cut) || Number.isNaN(by)) { console.log(HELP); process.exit(1); }
   for (const file of args) {
     const glb = readGlb(file);
-    legStretch(glb, cut, by);
+    legStretch(glb, cut, by, from);
     writeGlb(file, glb.json, glb.bin, writeFileSync);
-    console.log(`${file}: ${cut} -> ${(cut + by).toFixed(3)}`);
+    console.log(`${file}: ${from}-${cut} -> ${from}-${(cut + by).toFixed(3)}`);
   }
 }
