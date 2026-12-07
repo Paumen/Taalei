@@ -1,6 +1,6 @@
 # Style check prompt
 
-Given to 3 fresh agents in parallel. Each set holds {N} catalogue models of one size (s, m or l) from one second-level obj kind, no two from the same or a parent/child kind, each rendered pbr iso and fitted to its own tile on a numbered sheet.
+Given to 3 fresh agents in parallel. Each set holds {N} catalogue models of one size (s, m or l) from one second-level obj kind, no two from the same or a parent/child kind, each rendered pbr iso and fitted to its own tile on a numbered sheet. `node tools/stylecheck/draw.mjs --out <dir> [--n 12] [--sizes s,m,s,l] [--seed n] [--exclude a/draw.json,b/draw.json]` draws the sets, renders the sheets and writes the filled-in prompt to <dir>/prompt.txt.
 
 ```
 Use only the Read tool, on these {S} images, and read nothing else:
