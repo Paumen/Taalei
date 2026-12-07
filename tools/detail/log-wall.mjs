@@ -1,11 +1,11 @@
 import {read,write,weld} from './glb-io.mjs';
+import { cross } from '../../catalog/tools/glb.mjs';
 const [,, src, out]=process.argv;
 if(!src||!out){console.log('log-wall.mjs <in.glb> <out.glb>\nRebuilds each welded log wall as plain six-sided logs with flat ends,\nkeeping the rows, the staggered ends and the door and window openings.');process.exit(1)}
 const {j,P,N,U,I}=read(src);const {w}=weld(P);const T=I.length/3;
 const par=new Map();const find=x=>{if(!par.has(x))par.set(x,x);while(par.get(x)!==x){par.set(x,par.get(par.get(x)));x=par.get(x)}return x};
 for(let t=0;t<T;t++){const a=[0,1,2].map(k=>find(w[I[3*t+k]]));par.set(a[0],a[1]);par.set(find(a[1]),find(a[2]))}
 const shells={};for(let t=0;t<T;t++)(shells[find(w[I[3*t]])]??=[]).push(t);
-const cross=(u,v)=>[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];
 const oP=[],oN=[],oU=[],oI=[];let walls=0;
 const keep=ts=>{const map=new Map();for(const t of ts)for(let k=0;k<3;k++){const v=I[3*t+k];if(!map.has(v)){map.set(v,oP.length/3);oP.push(P[3*v],P[3*v+1],P[3*v+2]);oN.push(N[3*v],N[3*v+1],N[3*v+2]);oU.push(U[2*v],U[2*v+1])}oI.push(map.get(v))}};
 for(const ts of Object.values(shells)){

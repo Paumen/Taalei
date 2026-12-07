@@ -1,5 +1,5 @@
 import { writeFileSync } from 'node:fs';
-import { readGlb, writeGlb, readAccessor, thinnestWall } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb, readAccessor, thinnestWall, dot, sub, cross } from '../../catalog/tools/glb.mjs';
 import { repack, fixBounds, editablePrimitives, primitiveMatrix } from '../import/mesh-edit.mjs';
 
 const HELP = `thicken.mjs <in.glb> --to <wall> [--out <out.glb>] [--parts ids] [--list]
@@ -33,9 +33,6 @@ another part, no point leaves the model's bounds, and a move that leaves a
 hidden face seen from outside is undone.`;
 
 const LAYER = 0.026, GAP = 0.002, SHARE = 0.2, FACING = -0.9, MIN_AREA = 0.002;
-const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
-const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 
 function ray(o, d, [a, b, c]) {
   const e1 = sub(b, a), e2 = sub(c, a), h = cross(d, e2), det = dot(e1, h);

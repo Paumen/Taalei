@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { basename, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { readGlb, writeGlb, readAccessor } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb, readAccessor, norm, sub, dot, cross } from '../../catalog/tools/glb.mjs';
 import { repack, fixBounds, editablePrimitives, vertexAdder, welder, primitiveMatrix, edgeKey } from './mesh-edit.mjs';
 import { cutAlong } from './plank-cut.mjs';
 
@@ -72,13 +72,6 @@ const RANGE = [0.06, 0.94];
 let FLAT = Math.cos((2 * Math.PI) / 180);
 const PARALLEL = Math.cos((5 * Math.PI) / 180);
 
-function norm(a) {
-  const l = Math.hypot(...a) || 1;
-  return a.map((x) => x / l);
-}
-const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
-const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 const scale = (a, k) => a.map((x) => x * k);
 
 const span = ([lo, hi]) => hi - lo;

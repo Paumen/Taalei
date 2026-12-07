@@ -2,7 +2,8 @@ import { readFileSync, writeFileSync, mkdirSync, copyFileSync, symlinkSync, exis
 import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';
 import { loadMesh, hits, extentOf, measure, catalogModel, g27, dropHidden, tidy, backShare, directions, FLOOR } from './lib.mjs';
-import { dot } from '../import/mesh-edit.mjs';
+import { dot } from '../../catalog/tools/glb.mjs';
+
 
 const HELP = `quickpass.mjs <triage.json> --out <dir> [--only kit/name,...] [--from <dir>] [--aim kind]
 quickpass.mjs apply <dir>/report.json [kit/name ...]

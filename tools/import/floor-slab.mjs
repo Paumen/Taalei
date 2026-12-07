@@ -1,7 +1,7 @@
 import { writeFileSync } from 'node:fs';
-import { readGlb, writeGlb, readAccessor, worldMatrices } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb, readAccessor, worldMatrices, cross, sub, dot } from '../../catalog/tools/glb.mjs';
 import { gather, deform } from './door-open.mjs';
-import { repack, fixBounds, welder, edgeKey, vertexAdder, cross, sub, dot } from './mesh-edit.mjs';
+import { repack, fixBounds, welder, edgeKey, vertexAdder } from './mesh-edit.mjs';
 
 const HELP = `floor-slab.mjs [--to <thickness>] [--dry] <floor.glb> [...]
 

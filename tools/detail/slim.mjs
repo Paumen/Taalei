@@ -1,5 +1,5 @@
 import { readFileSync, writeFileSync } from 'node:fs';
-import { readGlb, writeGlb, readAccessor, worldMatrices } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb, readAccessor, worldMatrices, sub, cross, dot, len, norm } from '../../catalog/tools/glb.mjs';
 import { repack, fixBounds } from '../import/mesh-edit.mjs';
 
 const HELP = `slim.mjs: cut triangles from a workfile by parts.
@@ -75,11 +75,6 @@ const order = partTris.map((_, i) => i).sort((a, b) => partTris[b].length - part
 const parts = order.map((i) => partTris[i]);
 
 const vtx = (v) => [P[v * 3], P[v * 3 + 1], P[v * 3 + 2]];
-const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
-const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
-const len = (a) => Math.hypot(...a);
-const norm = (a) => { const l = len(a) || 1; return a.map((x) => x / l); };
 
 function frame(tris) {
   const vs = [...new Set(tris.flatMap((t) => [I[t * 3], I[t * 3 + 1], I[t * 3 + 2]]))].map(vtx);

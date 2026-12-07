@@ -56,20 +56,20 @@ A kit slug goes by artist: `ken-` (Kenney), `kay-` (KayKit), `isa-` (Isa),
 `quat-` (Quaternius), `rgp-` (RG Poly), `ipoly-` (iPoly3D), `rey-` (reyshapes), `rgs-` (Rgsdev), `3dm-` (3dmodelscc0), `aq-` (AssetQuest), `m3-` (M3), `avra-` (Avramania); anything else takes the kit's own word. Two words at
 most. A kit needs its row in `catalog/data/manifest.js` (slug, url, note,
 licence label; `name` only when it differs from the slug);
-`tools/importeer/zet-catalogus.mjs` writes it when missing. Kits that share
+`tools/importer/zet-catalogus.mjs` writes it when missing. Kits that share
 style and source units go in a collection row there (`collection`, `kits`, and
 `name` only when it differs from the collection id); see `P15` in §4.
 
 ## 3. Workfiles
 
-`tools/importeer/importeer.mjs` turns source models into workfiles and
-`tools/importeer/zet-catalogus.mjs` writes what the catalogue reads about
+`tools/importer/importeer.mjs` turns source models into workfiles and
+`tools/importer/zet-catalogus.mjs` writes what the catalogue reads about
 them, both from one config per pack:
 
-    node tools/importeer/importeer.mjs <kit>.json
-    node tools/importeer/zet-catalogus.mjs <kit>.json
+    node tools/importer/importeer.mjs <kit>.json
+    node tools/importer/zet-catalogus.mjs <kit>.json
 
-`tools/importeer/README.md` is the config reference: scale, source colour to
+`tools/importer/README.md` is the config reference: scale, source colour to
 band, textures, and a row per model with its kind, materials and flags.
 Render the reference assets of each kind before choosing (`P06`).
 

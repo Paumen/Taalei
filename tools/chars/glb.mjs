@@ -1,29 +1,18 @@
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
+import { readGlb as readBase, readAccessor, writeGlb } from '../../catalog/tools/glb.mjs';
 import { execFileSync } from 'node:child_process';
 
-const COMP = { 5126: [Float32Array, 4], 5125: [Uint32Array, 4], 5123: [Uint16Array, 2], 5121: [Uint8Array, 1] };
 const SIZE = { SCALAR: 1, VEC2: 2, VEC3: 3, VEC4: 4, MAT4: 16 };
 
 export function readGlb(file) {
-  const b = readFileSync(file);
-  const jl = b.readUInt32LE(12);
-  const json = JSON.parse(b.subarray(20, 20 + jl).toString());
-  const bin = b.subarray(20 + jl + 8);
-  const dv = new DataView(bin.buffer, bin.byteOffset, bin.byteLength);
+  const glb = readBase(file);
   const accessor = (i) => {
-    const a = json.accessors[i];
-    const v = json.bufferViews[a.bufferView];
-    const n = SIZE[a.type];
-    const [, sz] = COMP[a.componentType];
-    const stride = v.byteStride || n * sz;
-    const base = (v.byteOffset || 0) + (a.byteOffset || 0);
-    const get = { 5126: (o) => dv.getFloat32(o, true), 5125: (o) => dv.getUint32(o, true), 5123: (o) => dv.getUint16(o, true), 5121: (o) => dv.getUint8(o) }[a.componentType];
+    const a = glb.json.accessors[i];
+    const { data, width } = readAccessor(glb, i);
     const scale = a.normalized ? { 5121: 255, 5123: 65535 }[a.componentType] : 1;
-    const out = new Float64Array(a.count * n);
-    for (let k = 0; k < a.count; k++) for (let c = 0; c < n; c++) out[k * n + c] = get(base + k * stride + c * sz) / scale;
-    return { data: out, n };
+    return { data: scale === 1 ? data : data.map((x) => x / scale), n: width };
   };
-  return { json, accessor };
+  return { json: glb.json, accessor };
 }
 
 export function meshSoups(glb) {
@@ -171,11 +160,5 @@ export function writeSkinnedPart(file, src, soup, meshName, extras) {
     buffers: [{ byteLength: bin.length }],
   };
   if (!json.samplers) delete json.samplers;
-  let js = Buffer.from(JSON.stringify(json));
-  js = Buffer.concat([js, Buffer.alloc((4 - (js.length % 4)) % 4, 0x20)]);
-  const header = Buffer.alloc(12);
-  header.writeUInt32LE(0x46546c67, 0); header.writeUInt32LE(2, 4); header.writeUInt32LE(12 + 8 + js.length + 8 + bin.length, 8);
-  const c1 = Buffer.alloc(8); c1.writeUInt32LE(js.length, 0); c1.writeUInt32LE(0x4e4f534a, 4);
-  const c2 = Buffer.alloc(8); c2.writeUInt32LE(bin.length, 0); c2.writeUInt32LE(0x004e4942, 4);
-  writeFileSync(file, Buffer.concat([header, c1, js, c2, bin]));
+  writeGlb(file, json, bin, writeFileSync);
 }

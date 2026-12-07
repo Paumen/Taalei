@@ -4,7 +4,7 @@
 import fs from 'fs';
 import path from 'path';
 import validator from 'gltf-validator';
-import { parseGlb, readAccessor, multiplyMatrix, nodeMatrix } from '../catalog/tools/glb.mjs';
+import { parseGlb, readAccessor, multiplyMatrix, nodeMatrix, sub, cross, dot } from '../catalog/tools/glb.mjs';
 
 const CFG = {
   degenerateWarn: 0.01,      // share of triangles
@@ -36,9 +36,6 @@ function normalMat(m) {
   const det = a[0] * c[0] + a[1] * c[1] + a[2] * c[2];
   return c.map(v => v / det); // row-major inverse-transpose of column-major 3x3
 }
-const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
-const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 const len = a => Math.hypot(a[0], a[1], a[2]);
 const deg = c => Math.acos(Math.max(-1, Math.min(1, c))) * 180 / Math.PI;
 

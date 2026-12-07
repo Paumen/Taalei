@@ -1,7 +1,6 @@
-import { readGlb, readAccessor } from '../../catalog/tools/glb.mjs';
+import { readGlb, readAccessor, dot, sub, cross } from '../../catalog/tools/glb.mjs';
 import { editablePrimitives, primitiveMatrix } from '../import/mesh-edit.mjs';
 import { writeFileSync } from 'node:fs';
-const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
 function ray(o,d,[a,b,c]){const e1=sub(b,a),e2=sub(c,a),h=cross(d,e2),det=dot(e1,h);if(Math.abs(det)<1e-14)return null;const s=sub(o,a),u=dot(s,h)/det;if(u<-1e-6||u>1+1e-6)return null;const q=cross(s,e1),v=dot(d,q)/det;if(v<-1e-6||u+v>1+1e-6)return null;return dot(e2,q)/det;}
 if(process.argv.length<4){console.log(`thinmap.mjs <in.glb> <out.json> [wall]
 Writes every triangle with its own wall, for thinmap.py to draw: faces

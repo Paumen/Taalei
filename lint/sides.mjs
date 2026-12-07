@@ -1,55 +1,22 @@
-import { readFileSync, existsSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { read, VARS, printTally, widthsOf } from './report.mjs';
+import { sub, dot, cross, len, readGlb, readAccessor, multiplyMatrix, nodeMatrix, IDENTITY_MATRIX } from '../catalog/tools/glb.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const MAX = VARS.sides.max;
 const only = process.argv.slice(2);
 
-const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
-const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
-const len = (a) => Math.hypot(...a);
-
-function mul(a, b) {
-  const o = new Array(16).fill(0);
-  for (let c = 0; c < 4; c++) for (let r = 0; r < 4; r++) for (let k = 0; k < 4; k++) o[c * 4 + r] += a[k * 4 + r] * b[c * 4 + k];
-  return o;
-}
-
-function trs(n) {
-  if (n.matrix) return n.matrix;
-  const [x, y, z, w] = n.rotation ?? [0, 0, 0, 1], [sx, sy, sz] = n.scale ?? [1, 1, 1], [tx, ty, tz] = n.translation ?? [0, 0, 0];
-  return [
-    (1 - 2 * (y * y + z * z)) * sx, 2 * (x * y + z * w) * sx, 2 * (x * z - y * w) * sx, 0,
-    2 * (x * y - z * w) * sy, (1 - 2 * (x * x + z * z)) * sy, 2 * (y * z + x * w) * sy, 0,
-    2 * (x * z + y * w) * sz, 2 * (y * z - x * w) * sz, (1 - 2 * (x * x + y * y)) * sz, 0,
-    tx, ty, tz, 1];
-}
-
 function load(file) {
-  const b = readFileSync(file);
-  const jl = b.readUInt32LE(12);
-  const g = JSON.parse(b.subarray(20, 20 + jl).toString());
-  const bin = b.subarray(20 + jl + 8);
+  const glb = readGlb(file), g = glb.json;
   const acc = (i) => {
-    const a = g.accessors[i], v = g.bufferViews[a.bufferView];
-    const nc = { SCALAR: 1, VEC3: 3 }[a.type];
-    const size = { 5126: 4, 5125: 4, 5123: 2, 5121: 1 }[a.componentType];
-    const at = { 5126: (p) => bin.readFloatLE(p), 5125: (p) => bin.readUInt32LE(p), 5123: (p) => bin.readUInt16LE(p), 5121: (p) => bin.readUInt8(p) }[a.componentType];
-    const off = (v.byteOffset ?? 0) + (a.byteOffset ?? 0), stride = v.byteStride ?? nc * size;
-    const out = [];
-    for (let k = 0; k < a.count; k++) {
-      const row = [];
-      for (let c = 0; c < nc; c++) row.push(at(off + k * stride + c * size));
-      out.push(nc === 1 ? row[0] : row);
-    }
-    return out;
+    const { data, width, count } = readAccessor(glb, i);
+    return Array.from({ length: count }, (_, k) => (width === 1 ? data[k] : Array.from(data.subarray(k * width, k * width + width))));
   };
   const pos = [], tris = [];
   const walk = (ni, M) => {
-    const n = g.nodes[ni], W = mul(M, trs(n));
+    const n = g.nodes[ni], W = multiplyMatrix(M, nodeMatrix(n));
     if (n.mesh != null) for (const p of g.meshes[n.mesh].primitives) {
       if ((p.mode ?? 4) !== 4) continue;
       const P = acc(p.attributes.POSITION), base = pos.length;
@@ -59,7 +26,7 @@ function load(file) {
     }
     for (const c of n.children ?? []) walk(c, W);
   };
-  for (const r of g.scenes[g.scene ?? 0].nodes) walk(r, [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
+  for (const r of g.scenes[g.scene ?? 0].nodes) walk(r, IDENTITY_MATRIX);
   return { pos, tris };
 }
 

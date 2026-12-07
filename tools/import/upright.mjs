@@ -1,6 +1,6 @@
 import { writeFileSync } from 'node:fs';
-import { readGlb, writeGlb, readAccessor, worldMatrices, multiplyMatrix } from '../../catalog/tools/glb.mjs';
-import { rawRows, repack, fixBounds, cross, dot } from './mesh-edit.mjs';
+import { readGlb, writeGlb, readAccessor, worldMatrices, multiplyMatrix, cross, dot } from '../../catalog/tools/glb.mjs';
+import { rawRows, repack, fixBounds } from './mesh-edit.mjs';
 
 const HELP = `upright.mjs [--up <±x|±y|±z|x,y,z>] [--front <±x|±y|±z|x,y,z>] [--dry] <workfile.glb> [...]
 

@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { readGlb, writeGlb, readAccessor } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb, readAccessor, sub, dot } from '../../catalog/tools/glb.mjs';
 import { repack, fixBounds, editablePrimitives, vertexAdder, faceNormal, welder, edgeKey, rawRows } from './mesh-edit.mjs';
 
 const HELP = `end-grain.mjs [--band <band>] [--rings <n>] [--up] [--to <band>] <workfile.glb> [...]
@@ -27,8 +27,6 @@ const LIGHT = 0.3;
 const DARK = 0.7;
 const SECTORS = 8;
 
-const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 const unit = (v) => {
   const l = Math.hypot(...v) || 1;
   return v.map((x) => x / l);

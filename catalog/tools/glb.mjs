@@ -47,6 +47,12 @@ export function writeGlb(path, json, bin, writeFile) {
   writeFile(path, Buffer.concat([header, jsonHeader, jsonChunk, binHeader, binChunk]));
 }
 
+export const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+export const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+export const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+export const len = (a) => Math.hypot(...a);
+export const norm = (a) => { const l = len(a) || 1; return a.map((x) => x / l); };
+
 export const IDENTITY_MATRIX = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
 
 export function multiplyMatrix(a, b) {
@@ -540,10 +546,7 @@ function weldedParts(glb) {
   return out;
 }
 
-const dot3 = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
-
 export function measureTubes(glb) {
-  const dot = dot3;
   const tubes = [];
   for (const part of weldedParts(glb)) {
     const points = part.points;
@@ -598,7 +601,7 @@ const STICK_RATIO = 6;
 function narrowestTurn(points, center, u, w) {
   const uw = points.map((p) => {
     const d = [p[0] - center[0], p[1] - center[1], p[2] - center[2]];
-    return [dot3(d, u), dot3(d, w)];
+    return [dot(d, u), dot(d, w)];
   });
   let best = 0;
   let bestWidth = Infinity;
@@ -621,7 +624,7 @@ function stickShape(points) {
   const [u, w] = narrowestTurn(points, center, u0, w0);
   const extent = (dir) => {
     let lo = Infinity, hi = -Infinity;
-    for (const p of points) { const t = dot3([p[0] - center[0], p[1] - center[1], p[2] - center[2]], dir); if (t < lo) lo = t; if (t > hi) hi = t; }
+    for (const p of points) { const t = dot([p[0] - center[0], p[1] - center[1], p[2] - center[2]], dir); if (t < lo) lo = t; if (t > hi) hi = t; }
     return hi - lo;
   };
   const length = extent(axis), narrow = extent(u), wide = extent(w);
@@ -672,9 +675,9 @@ export function measureStrips(glb) {
     }
     const planes = [];
     for (const tri of tris) {
-      let plane = planes.find((q) => Math.abs(dot3(q.normal, tri.normal)) > 0.9986);
+      let plane = planes.find((q) => Math.abs(dot(q.normal, tri.normal)) > 0.9986);
       if (!plane) planes.push(plane = { normal: tri.normal, offsets: [] });
-      plane.offsets.push(tri.p.reduce((s, q) => s + dot3(plane.normal, q), 0) / 3);
+      plane.offsets.push(tri.p.reduce((s, q) => s + dot(plane.normal, q), 0) / 3);
     }
     for (const { normal, offsets } of planes) {
       const levels = [];
@@ -685,11 +688,11 @@ export function measureStrips(glb) {
         const sides = [[], []];
         const inside = [];
         for (const tri of tris) {
-          const o = tri.p.map((q) => dot3(normal, q));
+          const o = tri.p.map((q) => dot(normal, q));
           if (!o.every((v) => v >= lo && v <= hi)) continue;
           inside.push(tri);
           tri.vs.forEach((v, k) => points.set(v, tri.p[k]));
-          const facing = dot3(normal, tri.normal);
+          const facing = dot(normal, tri.normal);
           if (Math.abs(facing) > 0.9986) {
             const mean = (o[0] + o[1] + o[2]) / 3;
             if (facing < 0 && Math.abs(mean - levels[i]) <= PLANE_TOLERANCE) sides[0].push(...tri.p);
@@ -700,17 +703,17 @@ export function measureStrips(glb) {
         const shape = stickShape([...points.values()]);
         if (!shape) continue;
         const axis = shape.frame.axis;
-        const span = (ps) => { const t = ps.map((q) => dot3(q, axis)); return Math.max(...t) - Math.min(...t); };
+        const span = (ps) => { const t = ps.map((q) => dot(q, axis)); return Math.max(...t) - Math.min(...t); };
         if (!sides.every((ps) => span(ps) >= 0.8 * shape.length)) continue;
         const cross = [normal[1] * axis[2] - normal[2] * axis[1], normal[2] * axis[0] - normal[0] * axis[2], normal[0] * axis[1] - normal[1] * axis[0]];
         const across = cross.map((v) => v / (Math.hypot(...cross) || 1));
-        const reach = [...points.values()].map((q) => dot3(across, q));
+        const reach = [...points.values()].map((q) => dot(across, q));
         const top = Math.max(...reach), bottom = Math.min(...reach);
         const closed = [[], []];
         for (const tri of inside) {
-          const facing = dot3(across, tri.normal);
+          const facing = dot(across, tri.normal);
           if (Math.abs(facing) < 0.95) continue;
-          const mean = tri.p.reduce((a, q) => a + dot3(across, q), 0) / 3;
+          const mean = tri.p.reduce((a, q) => a + dot(across, q), 0) / 3;
           if (facing > 0 && top - mean <= PLANE_TOLERANCE) closed[0].push(...tri.p);
           if (facing < 0 && mean - bottom <= PLANE_TOLERANCE) closed[1].push(...tri.p);
         }
@@ -752,15 +755,15 @@ function rayDistance(o, d, [a, b, c]) {
   const e1 = [b[0] - a[0], b[1] - a[1], b[2] - a[2]];
   const e2 = [c[0] - a[0], c[1] - a[1], c[2] - a[2]];
   const h = [d[1] * e2[2] - d[2] * e2[1], d[2] * e2[0] - d[0] * e2[2], d[0] * e2[1] - d[1] * e2[0]];
-  const det = dot3(e1, h);
+  const det = dot(e1, h);
   if (Math.abs(det) < 1e-14) return null;
   const s = [o[0] - a[0], o[1] - a[1], o[2] - a[2]];
-  const u = dot3(s, h) / det;
+  const u = dot(s, h) / det;
   if (u < -1e-6 || u > 1 + 1e-6) return null;
   const q = [s[1] * e1[2] - s[2] * e1[1], s[2] * e1[0] - s[0] * e1[2], s[0] * e1[1] - s[1] * e1[0]];
-  const v = dot3(d, q) / det;
+  const v = dot(d, q) / det;
   if (v < -1e-6 || u + v > 1 + 1e-6) return null;
-  return dot3(e2, q) / det;
+  return dot(e2, q) / det;
 }
 
 function liesOnSurface(piece, tris) {
@@ -773,7 +776,7 @@ function liesOnSurface(piece, tris) {
     const e2 = [t.p[2][0] - t.p[0][0], t.p[2][1] - t.p[0][1], t.p[2][2] - t.p[0][2]];
     const n = [e1[1] * e2[2] - e1[2] * e2[1], e1[2] * e2[0] - e1[0] * e2[2], e1[0] * e2[1] - e1[1] * e2[0]];
     const l = Math.hypot(...n);
-    return l > 0 && Math.abs(dot3(n, u)) / l > 0.9;
+    return l > 0 && Math.abs(dot(n, u)) / l > 0.9;
   });
   if (!broad.length) return false;
   const others = tris.filter((t) => !inPiece(t));
@@ -849,7 +852,7 @@ export function wallParts(glb) {
       const d = t.n.map((x) => -x);
       let wall = Infinity;
       for (const b of own) {
-        if (b === t || dot3(b.n, t.n) > WALL_FACING || b.keys.some((k) => t.keys.includes(k))) continue;
+        if (b === t || dot(b.n, t.n) > WALL_FACING || b.keys.some((k) => t.keys.includes(k))) continue;
         const r = rayDistance(o, d, b.p);
         if (r !== null && r > 1e-5 && r < wall) wall = r;
       }

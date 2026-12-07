@@ -1,9 +1,7 @@
 import {read,write,weld} from './glb-io.mjs';
+import { dot, cross, sub } from '../../catalog/tools/glb.mjs';
 const [,, src, out, ringsArg]=process.argv;const K=+(ringsArg||3);
 const {j,P,N,U,I}=read(src);const {w}=weld(P);const T=I.length/3;
-const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
-const cross=(u,v)=>[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];
-const sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]];
 const vp=v=>[P[3*v],P[3*v+1],P[3*v+2]];
 const cellOf=t=>Math.floor(U[2*I[3*t]]*8)+','+Math.floor(U[2*I[3*t]+1]*4);
 const fn=t=>{const [a,b,c]=[0,1,2].map(k=>vp(I[3*t+k]));return cross(sub(b,a),sub(c,a))};

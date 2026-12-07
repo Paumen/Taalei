@@ -1,5 +1,5 @@
 import { readFileSync, writeFileSync } from 'node:fs';
-import { parseGlb, readAccessor, writeGlb } from '../../catalog/tools/glb.mjs';
+import { parseGlb, readAccessor, writeGlb, sub, dot, cross, len } from '../../catalog/tools/glb.mjs';
 import { repack } from './mesh-edit.mjs';
 
 const HELP = `flip-diagonals.mjs <workfile.glb> [...]
@@ -9,10 +9,6 @@ triangles share the same flat normals, colormap cell and an even colour across
 the four corners, so the look does not change. No points are added or removed.
 Writes a file only when something flipped; prints the flips per file.`;
 
-const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
-const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
-const len = (a) => Math.hypot(...a);
 const PLANE = Math.cos((0.26 * Math.PI) / 180);
 const NORMAL = Math.cos(Math.PI / 180);
 

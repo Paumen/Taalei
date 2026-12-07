@@ -1,5 +1,5 @@
 import { writeFileSync } from 'node:fs';
-import { readGlb, writeGlb, readAccessor } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb, readAccessor, sub, norm } from '../../catalog/tools/glb.mjs';
 import { repack, fixBounds, editablePrimitives, primitiveMatrix, welder, buildTree, hitBox, hitTriangle, vertexAdder } from './mesh-edit.mjs';
 
 const HELP = `stone-shade.mjs [options] <workfile.glb> [...]
@@ -51,8 +51,6 @@ height, both by the whole model.
   --holddark <f>   1      with --add, a vertex whose own v is at least this only gets darker
   --dry`;
 
-const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-const norm = (a) => { const l = Math.hypot(...a) || 1; return [a[0] / l, a[1] / l, a[2] / l]; };
 
 function hemisphere(n) {
   const out = [];

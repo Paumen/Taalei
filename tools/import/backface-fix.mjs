@@ -3,8 +3,8 @@ import { createServer } from 'node:http';
 import { existsSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { extname, relative, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { readGlb, readAccessor, writeGlb } from '../../catalog/tools/glb.mjs';
-import { editablePrimitives, primitiveMatrix, repack, fixBounds, vertexAdder, faceNormal, dot, cross, sub, edgeKey, catalogTubeNeed, buildTree, hitBox, hitTriangle, vec3View } from './mesh-edit.mjs';
+import { readGlb, readAccessor, writeGlb, dot, cross, sub } from '../../catalog/tools/glb.mjs';
+import { editablePrimitives, primitiveMatrix, repack, fixBounds, vertexAdder, faceNormal, edgeKey, catalogTubeNeed, buildTree, hitBox, hitTriangle, vec3View } from './mesh-edit.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SIZE = 320;
