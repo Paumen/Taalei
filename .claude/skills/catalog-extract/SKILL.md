@@ -93,7 +93,7 @@ so take the number from `--list` and check it on a copy first. A mark with no
 `add` names no target: ask. After a recolour, run `palette.mjs` — a material
 tag that only held through the old band now fails.
 
-`P11`–`P14` in the bible: a pack's source colours have to survive the import.
+`P11`–`P14` in the import skill: a pack's source colours have to survive the import.
 Two source colours on one band is a bug, not a style choice, so say so rather
 than proposing a band that hides it.
 

@@ -1,6 +1,6 @@
 ---
 name: catalog-assets
-description: Work on the Taalei catalogue — add a source pack so its models show on the TBD tab, set tags and variants on models already in the catalogue, and run the rebuilds and lints. Use when asked to add a source pack, to tag or group catalogue models, or to rebuild the catalogue pages and thumbnails.
+description: Work on the Taalei catalogue — set tags and variants on models already in the catalogue, work lint errors, and run the rebuilds and lints. Use when asked to tag or group catalogue models, fix a lint error, or rebuild the catalogue pages and thumbnails. Adding a source pack is the import skill.
 ---
 
 # Working on the catalogue
@@ -27,53 +27,9 @@ removes or parts doubled faces, flips faces seen only from behind, caps flat hol
 and gives one-sided faces a back side. Measure again with `catalog/tools/backfaces.mjs`,
 run the other lints and render, and put back every model that did not get better.
 
-## 1. Is the source pack already in the repo?
+## 1–2. Source packs
 
-`catalog/tools/bronkits.mjs` (`BRONKITS`) lists every pack; the zips sit in
-`kits/sources/<pack>/`. `kits/sources`, `kits/reject`, `kits/tbd` and `kits/npc` are
-symlinks into Paumen/lp-sources; clone it first:
-
-    git clone --depth 1 https://github.com/Paumen/lp-sources ../lp-sources
-
-Zips and reject, TBD and NPC models are committed and pushed in that repo; the
-lists and thumbs under `catalog/build` in this one.
-
-## 2. Add a source pack
-
-Put the zip in `kits/sources/<pack>/` and add a `BRONKITS` row: `map` (the
-folder), `naam` (human name), `kit` (slug, `null` until adopted), `formaat`
-(`glb`, `gltf`, `obj`, `fbx`), plus `extraFormaten`, `submap`, `alleMappen`,
-`splitsPerMesh` or `schaalPerFormaat` (a factor per format, for a format that
-comes in other units than the rest of the pack) where the pack needs them. Two packs may share one kit slug;
-`build-lists.mjs` then matches each pack only against the workfiles whose
-`bron` is that pack's `naam`.
-
-    node catalog/tools/build-lists.mjs
-
-Then open the TBD tab (`catalog/app/tbd.html`) and look. The previews colour
-themselves from the source texture, or from an average when the material
-carries no map — half-blank, black or grey models mean the pack's materials did
-not resolve. A pack whose only image is not the map the material asks for gets
-that image anyway, so wrongly mapped colour is the same failure. Fix either by
-hand in `catalog/data/preview-colors.json`, keyed by pack and then by material or
-texture name; a hand colour beats every texture but an exact name match.
-A pack whose zip leaves out its textures can take them in a second zip in the
-same folder, with a `texture-map.json` at its root: per model file, a `texture`
-for the whole model or `materials` by material name, each with a `texture` and
-an optional `tint`. Models are matched by file name, textures by file name, and
-the map beats every other source.
-A map a preview carries goes in at 1024 texels at most, boxed down by a whole
-factor: a card holds its texture for as long as it is on the page, so a larger
-one costs the tab once per model in the pack.
-
-A kit slug goes by artist: `ken-` (Kenney), `kay-` (KayKit), `isa-` (Isa),
-`quat-` (Quaternius), `rgp-` (RG Poly), `ipoly-` (iPoly3D), `rey-` (reyshapes), `rgs-` (Rgsdev), `3dm-` (3dmodelscc0), `aq-` (AssetQuest), `m3-` (M3), `avra-` (Avramania); anything else takes the kit's own word. Two words at
-most. A kit needs its row in `catalog/data/manifest.js` (slug, url, note,
-licence label; `name` only when it differs from the slug);
-`tools/importeer/zet-catalogus.mjs` writes it when missing. Kits that share
-style and source units go in a collection row there (`collection`, `kits`, and
-`name` only when it differs from the collection id), per the style guide's `P15`; give them one scale
-factor first.
+Adding and importing a pack: `.claude/skills/import/SKILL.md`.
 
 ## 3. Colour and bands
 
@@ -87,22 +43,9 @@ Run `node lint/kind-rules.mjs <kind>` before choosing, not after
 `palette.mjs` complains: it prints what `lint/materials.json` and
 `lint/kinds.json` hold for that kind.
 
-- Most materials force the band: `wood-light` is tan, `wood-mid` camel,
-  `wood-dark` chestnut, `metal-steel` nickel,
-  `metal-iron-mid` basalt, `metal-iron-dark` slate, `metal-gold` amber,
-  `stone-masonry-light` ivory, `-mid` taupe, `-dark` taupe-dark,
-  `stone-concrete` basalt, `ceramic-light` ivory, `-mid` terracotta, `-dark`
-  sienna, `textile-cloth-light` ivory, `-mid` taupe, `-dark` sienna. Pick the
-  material by the band you want, not the other way round.
-- `azure` is admitted only by `special-liquid`, `gemstone` and `plastic`. A blue
-  cloth or a blue roof has no legal home.
-- Lamp posts and lanterns fixed in place (`str-fixture-light`) take
-  `metal-iron-mid`, modern street lights and traffic lights
-  (`str-fixture-light-street`, `-traffic`) `metal-steel`.
-  `obj-container-*` limits metal to the iron subtypes and `metal-steel`.
-- `leaf-light` is moss, `leaf-dark` hunter; `special-emissive` is amber.
-- A material with no `bands` of its own (`special-food`, `special-organic`,
-  `feather`, `hair`) is unconstrained by §5.1.
+- Most materials force one band, and some kinds narrow the materials: the
+  printout lists both. Pick the material by the band you want, not the other
+  way round.
 - Material subtypes follow the tree in `lint/materials.json`, not the id:
   `bark` is not under `wood`, `wick` is under `textile`, and the `special-*`
   materials are not under `special`.
@@ -112,11 +55,9 @@ Run `node lint/kind-rules.mjs <kind>` before choosing, not after
 
 ### Band budget
 
-`lint/measures.json` caps bands at `nmat × 2` (G11; `nmat × 3` for food, fauna
-and plastic, G12), at the kind's `bands.max` (5 unless the kind in
-`lint/kinds.json` raises it) for most models, 6 for `size:l` except road vehicles (G13, G15) and 7 for `size:l` buildings (G17), and size is measured on the longest extent against
-`lint/variables.json` (`s` ≤ 0.5, `m` ≤ 1.5, `l` above). `tag:plural` and
-`kind:set` are exempt. A model over its budget is worked as §7 says.
+The printout's `measures` rows on `bands` are the caps that hold for the kind
+(`G11`–`G17`); give it the model's tags, or the model id, for exact numbers.
+`tag:plural` and `kind:set` are exempt. A model over its budget is worked as §7 says.
 
 ## 4. Tags
 
@@ -239,10 +180,10 @@ at every step that compares models.
 1. **The kit.** Is the whole kit too large or too small? Check its curve on the
    curves page (`size-curves.json`) against the average. A curve far off the
    average hurts many models, not one: plan one scale change for the kit
-   (`P09`). Try the new factor on the whole kit: it is right when it clears
+   (import skill, `P09`). Try the new factor on the whole kit: it is right when it clears
    more warnings and errors than it causes on the other side.
 2. **Kit consistency.** Is the kit consistent within itself, or does the
-   source already scale some groups differently (as the `P10` exceptions do)?
+   source already scale some groups differently (as a grid kit's building parts do)?
    Prove a group by measuring every model in the kit: name which models are
    on the other scale and which are not. One model alone is not a group.
 3. **Peers.** Do the other models of that kind also warn or error? Render them

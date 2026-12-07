@@ -27,8 +27,8 @@ A config is a JSON object:
   A texture name found in several folders is taken from the model's own folder.
 - `modellen`: a row per model with `bron` (source name), `naam` (workfile name),
   `kind`, `materialen`, `vlaggen`, `attributen`, `themas`, and optionally its own
-  `banden` and a `factor` on top of the pack's scale where the style guide's `P10`
-  names one. `vlakken: true` gives each flat face, a run of triangles sharing
+  `banden` and a `factor` on top of the pack's scale where the import skill's
+  building grid names one. `vlakken: true` gives each flat face, a run of triangles sharing
   edges in one plane, the band covering most of its area, for textured sources
   whose detail would otherwise split big triangles into stray colours.
   `eilanden: <share>` gives every patch of one band, triangles sharing edges,
