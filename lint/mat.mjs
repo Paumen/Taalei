@@ -1,6 +1,25 @@
 import { buildMaterialRules, materialFindingsFor, idUnder, materialIdsOf } from './rules.mjs';
 import { read, VARS, printTally, widthsOf } from './report.mjs';
 
+const HELP = `mat.mjs
+
+Checks that each model carries the materials its kind asks for. Two fields on
+a kind in lint/kinds.json, holding for everything under it:
+mat.<material>: <subtype>   a model that carries <material> carries this
+                            subtype, or any one of a list. The deepest kind
+                            that sets it is read.
+has: [ <material>, [<material>, ...] ]
+                            a plain entry is required outright, a nested list
+                            is any one of them. Every has down the chain holds.
+lint/materials.json says what counts as under a material, by its tree. Also
+flags a model carrying a material together with a subtype of it. Exemptions
+under mat in lint/variables.json.`;
+
+if (process.argv.includes('--help')) {
+  console.log(HELP);
+  process.exit(0);
+}
+
 const RULES = buildMaterialRules(read(VARS.kinds));
 const { models } = read(VARS.models);
 

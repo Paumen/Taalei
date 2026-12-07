@@ -1,6 +1,31 @@
 import { buildLimits, buildScales, findingsFor, isExempt } from './rules.mjs';
 import { read, VARS, printTally, widthsOf } from './report.mjs';
 
+const HELP = `size.mjs
+
+Checks each model's size against its kind's limits in lint/kinds.json:
+high.min, high.max, longest.min, longest.max. A limit set on a kind holds for
+everything under it; the deepest one is read.
+measure   a kind is held to high or longest: the nearest kind in its chain
+          that sets either decides. Limits of the other come from defaults.
+defaults  the fallback block (longest, and high.max 8). A kind's own defaults
+          replace it for everything under that kind.
+scale     a scale-small or scale-big model takes its kind's scale: a number
+          multiplies the kind's limits, not the defaults; an object gives the
+          limits for that value. A value the kind does not set is refused.
+level     past a limit by no more than warnBand is a warning, further an
+          error.
+exempt    exemptKinds and exemptTags in lint/variables.json.
+kit size  for a kit, or a collection, with models in at least kit.minKinds
+          kinds that set their own min and max: the median over those kinds
+          (small and big apart) of how far its models sit from the middle of
+          their range. Past kit.warn a warning, past kit.error an error.`;
+
+if (process.argv.includes('--help')) {
+  console.log(HELP);
+  process.exit(0);
+}
+
 const KINDS = read(VARS.kinds);
 const LIMITS = buildLimits(KINDS);
 const SCALES = buildScales(KINDS);

@@ -1,6 +1,20 @@
 import { buildLimits, tpuFindingsFor, isExempt } from './rules.mjs';
 import { read, VARS, printTally, widthsOf } from './report.mjs';
 
+const HELP = `tpu.mjs
+
+Checks each model's tri budget: tris per unit of footprint x height, each
+floored so a small model is not read as dense, against tpu.max of its kind in
+lint/kinds.json. A limit set on a kind holds for everything under it; the
+deepest one is read. Past it by no more than warnBand is a warning, further an
+error. tpu.tagFactors in lint/variables.json multiplies the budget per tag
+(hero 2); tpu.exemptTags and exemptKinds are left out.`;
+
+if (process.argv.includes('--help')) {
+  console.log(HELP);
+  process.exit(0);
+}
+
 const LIMITS = buildLimits(read(VARS.kinds));
 const { models } = read(VARS.models);
 
