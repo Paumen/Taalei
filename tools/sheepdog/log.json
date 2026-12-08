@@ -209078,7 +209078,7 @@
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": null
+    "verdict": "nok"
    },
    {
     "id": "m3-base/dining-chair-02",
@@ -209087,7 +209087,7 @@
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": null
+    "verdict": "nok"
    },
    {
     "id": "quat-interior/chair-b",
@@ -209098,7 +209098,7 @@
     "lint": [
      "zfight: 8 triangles overlap the same colour on the same plane"
     ],
-    "verdict": null
+    "verdict": "nok"
    },
    {
     "id": "quat-interior/chair-d",
@@ -209107,7 +209107,7 @@
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": null
+    "verdict": "ok"
    },
    {
     "id": "styloo-school/visitor-chair",
@@ -209116,6 +209116,35 @@
     "doubt": false,
     "why": null,
     "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "m3-base/dining-chair-01",
+    "category": "shape",
+    "change": "retry 3: front legs stand out at the seat corners again",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/dining-chair-02",
+    "category": "shape",
+    "change": "retry 3: front legs stand out at the seat corners again",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-interior/chair-b",
+    "category": "shape",
+    "change": "retry 3: outer spindles back in place, gaps kept",
+    "doubt": true,
+    "why": "new lint findings",
+    "lint": [
+     "zfight: 8 triangles overlap the same colour on the same plane"
+    ],
     "verdict": null
    }
   ],
