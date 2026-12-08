@@ -5,24 +5,30 @@ import { fileURLToPath } from 'node:url';
 import { readGlb, writeGlb, readAccessor, sub, dot, cross, norm } from '../../catalog/tools/glb.mjs';
 
 const HELP = `knobs.mjs --list <workfile.glb>
-knobs.mjs --sheet <out.glb> [--style <style>] [--band <wood band>]
+knobs.mjs --sheet <out.glb> [--piece <piece>] [--mat <material>] [--band <wood band>]
 knobs.mjs <workfile.glb> --out <file.glb> --plan <plan.json>
 
 One set of knobs and handles in wood, steel and gold, all smooth shaded.
 --list prints the loose parts of a model (welded on position) with size and band.
 --sheet writes the whole set as one model.
-A plan is { "remove": [part numbers], "add": [ { "type": "knob" | "pull",
-"mat": "wood" | "steel" | "gold", "style": "ball" | "mushroom" | "egg" | "bead", "at": [x,y,z], "out": [x,y,z], "along": [x,y,z],
+A plan is { "remove": [part numbers], "add": [ { "type": "knob" | "doorknob" | "dial" | "pull" | "lever" | "ring",
+"mat": "wood" | "steel" | "gold", "at": [x,y,z], "out": [x,y,z], "along": [x,y,z],
 "scale": 1, "length": 0.12, "band": "chestnut", "tone": 0.2 } ] }. "at" lies on the surface,
-"out" points away from it, "along" is the direction of a pull. "tone" moves
+"out" points away from it, "along" is the direction of a pull or lever and the
+way a ring hangs. "tone" moves
 the part darker (up to 0.3) or lighter (down to -0.3) inside its band.`;
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const BANDS = JSON.parse(readFileSync(resolve(ROOT, 'lint', 'materials.json'), 'utf8')).bands;
 const MAT_BAND = { steel: 'nickel', gold: 'amber', wood: 'chestnut' };
-const STYLES = { ball: 'ball knob, bar between balls', mushroom: 'dome on a stem, arch', egg: 'egg knob, bone bar', bead: 'stacked beads, beaded bar' };
-const ROUND = 12;
+const ROUND = 14;
 const ROD = 8;
+const MAT = {
+  wood: { ball: 0.026, squash: 1, rod: 0.014, neck: 0.014, stand: 0.003, collar: 0, bead: 0 },
+  steel: { ball: 0.024, squash: 0.86, rod: 0.012, neck: 0.011, stand: 0.007, collar: 0.005, bead: 0 },
+  gold: { ball: 0.021, squash: 1, rod: 0.009, neck: 0.008, stand: 0.009, collar: 0.004, bead: 0 },
+};
+const PIECES = ['knob', 'doorknob', 'dial', 'pull', 'lever', 'ring'];
 
 function arc(radial, axial, zc, from, steps) {
   const out = [];
@@ -45,7 +51,7 @@ function shade(mesh) {
 
 function grid(rows, sides, point) {
   const pos = [], idx = [], start = [];
-  rows.forEach((row, i) => {
+  rows.forEach((row) => {
     start.push(pos.length);
     const n = row.r === 0 ? 1 : sides;
     for (let s = 0; s < n; s++) pos.push(point(row, (s / sides) * Math.PI * 2));
@@ -78,6 +84,25 @@ function tube(points, sides = ROD) {
   return grid(rows, sides, (row, t) => [row.x + row.ux * row.r * Math.sin(t), row.r * Math.cos(t), row.z + row.uz * row.r * Math.sin(t)]);
 }
 
+function torus(R, r, cx, z, around = 16, sides = 6) {
+  const pos = [], nrm = [], idx = [];
+  for (let i = 0; i < around; i++) {
+    const a = (i / around) * Math.PI * 2;
+    for (let s = 0; s < sides; s++) {
+      const t = (s / sides) * Math.PI * 2;
+      const n = [Math.cos(a) * Math.cos(t), Math.sin(a) * Math.cos(t), Math.sin(t)];
+      pos.push([cx + Math.cos(a) * R + n[0] * r, Math.sin(a) * R + n[1] * r, z + n[2] * r]);
+      nrm.push(n);
+    }
+  }
+  for (let i = 0; i < around; i++) for (let s = 0; s < sides; s++) {
+    const a = i * sides + s, b = i * sides + ((s + 1) % sides);
+    const c = ((i + 1) % around) * sides + s, d = ((i + 1) % around) * sides + ((s + 1) % sides);
+    idx.push(a, c, b, b, c, d);
+  }
+  return { pos, nrm, idx };
+}
+
 function join(...parts) {
   const out = { pos: [], nrm: [], idx: [] };
   for (const p of parts) {
@@ -88,92 +113,81 @@ function join(...parts) {
   return out;
 }
 
-const move = (p, x) => ({ ...p, pos: p.pos.map((v) => [v[0] + x, v[1], v[2]]) });
-const post = (r, top, x) => move(lathe([[r, -0.004], [r, top]], ROD), x);
-const foot = (r, x) => move(lathe([[r, -0.004], ...arc(r, r * 0.7, 0.002, 0, 3)], ROD), x);
+const move = (p, x, z = 0) => ({ ...p, pos: p.pos.map((v) => [v[0] + x, v[1], v[2] + z]) });
+const size = (p, k) => ({ ...p, pos: p.pos.map((v) => v.map((x) => x * k)) });
 
-function bar(h, z, rod, bulbs) {
-  const pts = [];
-  const steps = Math.max(12, Math.round(h * 2 / 0.012));
-  for (let i = 0; i <= steps; i++) {
-    const a = (Math.PI * i) / steps;
-    const x = -h * Math.cos(a);
-    let r = 0;
-    if (i > 0 && i < steps) {
-      r = rod * Math.min(1, Math.sqrt(Math.max(1 - ((Math.abs(x) - (h - rod)) / rod) ** 2, 0)) || 1);
-      if (Math.abs(x) <= h - rod) r = rod;
-      for (const [c, R, len] of bulbs) for (const cx of c === 0 ? [0] : [-c, c]) {
-        const d = Math.abs(x - cx) / (len ?? R);
-        if (d < 1) r = Math.max(r, R * Math.sqrt(1 - d * d));
-      }
-    }
-    pts.push([x, z, r]);
-  }
-  return tube(pts.filter((p, i) => i === 0 || i === pts.length - 1 || p[2] > 0));
+function stem(m, top, sides = ROD) {
+  const base = m.collar ? [[m.neck + m.collar, -0.004], [m.neck + m.collar, 0.002], [m.neck + m.collar * 0.6, 0.006], [m.neck, 0.008]] : [[m.neck, -0.004]];
+  return [...base, [m.neck, Math.max(top, 0.009)]];
 }
 
-function arch(h, rise, r, square) {
-  const pts = [[-h, -0.004, r]];
-  const steps = 10;
-  for (let i = 0; i <= steps; i++) {
-    const a = (Math.PI * i) / steps;
-    const c = Math.cos(a), sn = Math.sin(a);
-    pts.push([-h * Math.sign(c) * Math.abs(c) ** square, rise * sn ** square, r]);
-  }
-  pts.push([h, -0.004, r]);
+function head(m, radial, axial, zc, from) {
+  const cap = arc(radial, axial, zc, from, 5);
+  if (!m.bead) return cap;
+  const tip = zc + axial;
+  return [...cap.slice(0, -1), [m.bead * 0.7, tip - 0.001], ...arc(m.bead, m.bead, tip + m.bead * 0.7, -0.6, 3)];
+}
+
+function knob(m, rose) {
+  const zc = m.stand + m.ball * m.squash + (rose ? 0.006 : 0);
+  const from = -Math.acos(Math.min(m.neck / m.ball, 1));
+  const foot = rose ? [[m.ball * 0.9, -0.004], [m.ball * 0.9, 0.001], [m.ball * 0.7, 0.006], [m.neck, 0.008]] : stem(m, 0).slice(0, -1);
+  return lathe([...foot, ...head(m, m.ball, m.ball * m.squash, zc, from)]);
+}
+
+function dial(m) {
+  const r = m.ball * 0.95, high = m.ball * 0.55 * m.squash + 0.004;
+  const base = m.collar ? [[r + m.collar * 0.6, -0.004], [r + m.collar * 0.6, 0.003], [r * 0.96, 0.006]] : [[r * 0.9, -0.004]];
+  const body = lathe([...base, ...arc(r, high, 0.006, 0, 4)]);
+  const mark = Math.max(m.rod * 0.55, 0.006);
+  const pointer = tube([[0, 0, 0], [mark * 0.6, 0, mark], [r * 0.75 - mark * 0.6, 0, mark], [r * 0.75, 0, 0]].map(([x, z, rr]) => [x, 0.006 + high * Math.sqrt(Math.max(1 - (x / r) ** 2, 0)) + z, rr]), 6);
+  return m.bead ? join(body, pointer, move(lathe(arc(m.bead, m.bead, 0, -1.2, 3), ROD), 0, 0.006 + high + m.bead * 0.6)) : join(body, pointer);
+}
+
+function bar(h, z, m) {
+  const pts = [], rod = m.rod, end = m.bead ? m.bead + rod * 0.55 : 0;
+  const steps = end ? 6 : 3;
+  const profile = (x) => {
+    const d = h - Math.abs(x);
+    let r = d >= rod ? rod : rod * Math.sqrt(Math.max(1 - ((rod - d) / rod) ** 2, 0));
+    if (end) { const e = Math.abs(Math.abs(x) - (h - end)) / end; if (e < 1) r = Math.max(r, end * Math.sqrt(1 - e * e)); }
+    return r;
+  };
+  const cap = Math.max(rod, end * 2);
+  const xs = [];
+  for (let i = 0; i <= steps; i++) xs.push(-h + cap * (1 - Math.cos((Math.PI / 2) * (i / steps))));
+  const all = [...xs, ...xs.map((x) => -x).reverse()];
+  all.forEach((x, i) => pts.push([x, z, i === 0 || i === all.length - 1 ? 0 : profile(x)]));
   return tube(pts);
 }
 
-const KNOBS = {
-  ball: {
-    wood: () => lathe(arc(0.027, 0.027, 0.021, -1.1, 6)),
-    steel: () => lathe([[0.011, -0.004], [0.011, 0.01], ...arc(0.025, 0.017, 0.025, -1.05, 6)]),
-    gold: () => lathe([[0.013, -0.004], [0.014, 0.002], [0.011, 0.006], [0.007, 0.008], [0.007, 0.016], ...arc(0.017, 0.017, 0.031, -1.1, 6)]),
-  },
-  mushroom: {
-    wood: () => lathe([[0.014, -0.004], [0.014, 0.01], [0.024, 0.012], ...arc(0.03, 0.02, 0.017, -0.3, 5)]),
-    steel: () => lathe([[0.01, -0.004], [0.01, 0.012], [0.021, 0.014], ...arc(0.026, 0.012, 0.018, -0.4, 5)]),
-    gold: () => lathe([[0.012, -0.004], [0.013, 0.002], [0.007, 0.006], [0.007, 0.018], [0.014, 0.02], ...arc(0.019, 0.013, 0.024, -0.3, 5)]),
-  },
-  egg: {
-    wood: () => lathe([[0.015, -0.004], [0.022, 0.006], ...arc(0.026, 0.03, 0.016, 0, 5)]),
-    steel: () => lathe([[0.01, -0.004], [0.011, 0.008], [0.018, 0.013], ...arc(0.022, 0.026, 0.021, 0, 5)]),
-    gold: () => lathe([[0.012, -0.004], [0.012, 0.003], [0.007, 0.006], [0.007, 0.014], [0.012, 0.019], ...arc(0.015, 0.024, 0.026, 0, 5)]),
-  },
-  bead: {
-    wood: () => lathe([[0.02, -0.004], [0.022, 0.004], [0.018, 0.01], ...arc(0.025, 0.025, 0.03, -0.9, 6)]),
-    steel: () => lathe([[0.017, -0.004], [0.018, 0.003], [0.01, 0.007], [0.01, 0.012], [0.015, 0.015], [0.01, 0.019], ...arc(0.022, 0.018, 0.034, -1.0, 6)]),
-    gold: () => lathe([[0.013, -0.004], [0.013, 0.003], [0.007, 0.006], [0.011, 0.011], [0.007, 0.016], ...arc(0.015, 0.015, 0.029, -1.1, 5), ].slice(0, -1).concat([[0.005, 0.044], ...arc(0.006, 0.006, 0.047, -0.5, 3)])),
-  },
-};
+function pull(m, h) {
+  const z = m.stand + 0.014 + m.rod;
+  const inset = Math.min(m.rod * 2.4 + (m.bead ? m.bead * 2 : 0), h * 0.5);
+  const thin = { ...m, neck: Math.max(m.rod * 0.72, 0.0065), collar: m.collar * 0.7 };
+  const post = (x) => move(lathe(stem(thin, z), ROD), x);
+  return join(bar(h, z, m), post(-h + inset), post(h - inset));
+}
 
-const PULLS = {
-  ball: {
-    wood: (h) => bar(h, 0.016, 0.011, [[h - 0.02, 0.02]]),
-    steel: (h) => join(bar(h, 0.026, 0.009, [[h - 0.014, 0.014]]), post(0.008, 0.022, -h + 0.014), post(0.008, 0.022, h - 0.014)),
-    gold: (h) => join(bar(h, 0.026, 0.0065, [[h - 0.011, 0.011]]), post(0.0065, 0.022, -h + 0.011), post(0.0065, 0.022, h - 0.011), foot(0.011, -h + 0.011), foot(0.011, h - 0.011)),
-  },
-  mushroom: {
-    wood: (h) => arch(h, 0.032, 0.013, 0.8),
-    steel: (h) => arch(h, 0.028, 0.009, 0.45),
-    gold: (h) => join(arch(h, 0.03, 0.0065, 0.7), foot(0.012, -h), foot(0.012, h)),
-  },
-  egg: {
-    wood: (h) => bar(h, 0.014, 0.01, [[h - 0.03, 0.019, 0.03]]),
-    steel: (h) => join(bar(h, 0.026, 0.008, [[h - 0.024, 0.014, 0.024]]), post(0.008, 0.022, -h + 0.026), post(0.008, 0.022, h - 0.026)),
-    gold: (h) => join(bar(h, 0.026, 0.0065, [[h - 0.02, 0.011, 0.02]]), post(0.0065, 0.022, -h + 0.022), post(0.0065, 0.022, h - 0.022), foot(0.01, -h + 0.022), foot(0.01, h - 0.022)),
-  },
-  bead: {
-    wood: (h) => bar(h, 0.016, 0.011, [[h - 0.019, 0.019], [0, 0.017]]),
-    steel: (h) => join(bar(h, 0.026, 0.009, [[h - 0.013, 0.013], [0, 0.013, 0.02]]), post(0.008, 0.022, -h + 0.013), post(0.008, 0.022, h - 0.013)),
-    gold: (h) => join(bar(h, 0.026, 0.0065, [[h - 0.01, 0.01], [0, 0.01], [h * 0.5, 0.009]]), post(0.0065, 0.022, -h + 0.01), post(0.0065, 0.022, h - 0.01), foot(0.01, -h + 0.01), foot(0.01, h - 0.01)),
-  },
-};
+function lever(m, h) {
+  const z = m.stand + 0.016 + m.rod;
+  const rose = lathe([[m.ball * 0.9, -0.004], [m.ball * 0.9, 0.001], ...arc(m.ball * 0.9, 0.009, 0.001, 0, 3).slice(1, -1), [m.neck, 0.009], [m.neck, z]], ROUND);
+  return join(rose, move(bar(h, z, m), h - m.rod * 1.6));
+}
+
+function ring(m) {
+  const minor = Math.max(m.rod * 0.72, 0.0065), R = 0.034;
+  const boss = lathe([...stem(m, 0).slice(0, -1), ...arc(m.ball * 0.62, m.ball * 0.62 * m.squash, m.stand + 0.012, -0.9, 4)]);
+  const loop = torus(R, minor, R + m.neck * 0.4, minor + 0.003);
+  if (!m.bead) return join(boss, loop);
+  return join(boss, loop, move(lathe(arc(m.bead * 1.5, m.bead * 1.5, 0, -1.4, 4), ROD), 2 * R + m.neck * 0.4, minor + 0.003));
+}
 
 function build(spec) {
-  const mat = spec.mat ?? 'wood', style = spec.style ?? 'ball';
+  const mat = spec.mat ?? 'wood', m = MAT[mat];
   const scale = spec.scale ?? 1;
-  const shape = spec.type === 'pull' ? PULLS[style][mat]((spec.length ?? 0.12) / scale / 2) : KNOBS[style][mat]();
+  const half = (spec.length ?? 0.12) / scale / 2;
+  const shape = { knob: () => knob(m), doorknob: () => size(knob(m, true), 1.3), dial: () => dial(m), pull: () => pull(m, half), lever: () => lever(m, half), ring: () => ring(m) }[spec.type]();
   const out = norm(spec.out ?? [0, 0, 1]);
   let along = spec.along ?? (Math.abs(out[1]) > 0.9 ? [1, 0, 0] : [0, 1, 0]);
   along = norm(sub(along, out.map((v) => v * dot(along, out))));
@@ -276,17 +290,23 @@ if (args[0] === '--list') {
     console.log(`${String(p.n).padStart(3)}  ${String(p.tris.length).padStart(5)} tris  ${size}  at ${mid}  ${p.cells.map((c) => cellName.get(c) ?? c).join(' ')}`);
   }
 } else if (args[0] === '--sheet') {
-  const band = flag('--band'), style = flag('--style') ?? 'ball';
+  const band = flag('--band'), only = flag('--piece'), one = flag('--mat');
   const adds = [];
-  ['wood', 'steel', 'gold'].forEach((mat, row) => {
-    const y = 0.3 - row * 0.13;
+  const list = only ? [only] : PIECES;
+  const wide = 0.2, tall = 0.11;
+  const mats = one ? [one] : ['wood', 'steel', 'gold'];
+  list.forEach((type, row) => mats.forEach((mat, col) => {
+    const at = [(col - (mats.length - 1) / 2) * wide, (list.length - 1 - row) * tall + 0.05, 0];
     const b = mat === 'wood' ? band : undefined;
-    adds.push({ type: 'knob', mat, style, at: [-0.26, y, 0], band: b });
-    adds.push({ type: 'knob', mat, style, at: [-0.17, y, 0], scale: 1.4, band: b });
-    adds.push({ type: 'pull', mat, style, at: [-0.04, y, 0], along: [1, 0, 0], length: 0.11, band: b });
-    adds.push({ type: 'pull', mat, style, at: [0.17, y, 0], along: [1, 0, 0], length: 0.22, band: b });
-  });
-  const board = { pos: [[-0.33, -0.03, -0.02], [0.33, -0.03, -0.02], [0.33, 0.38, -0.02], [-0.33, 0.38, -0.02], [-0.33, -0.03, 0], [0.33, -0.03, 0], [0.33, 0.38, 0], [-0.33, 0.38, 0]], idx: [4, 5, 6, 4, 6, 7, 0, 2, 1, 0, 3, 2, 0, 1, 5, 0, 5, 4, 3, 7, 6, 3, 6, 2, 1, 2, 6, 1, 6, 5, 0, 4, 7, 0, 7, 3] };
+    if (type === 'pull') {
+      adds.push({ type, mat, at: [at[0], at[1] + 0.02, 0], along: [1, 0, 0], length: 0.1, band: b });
+      adds.push({ type, mat, at: [at[0], at[1] - 0.025, 0], along: [1, 0, 0], length: 0.17, band: b });
+    } else if (type === 'lever') adds.push({ type, mat, at: [at[0] - 0.04, at[1], 0], along: [1, 0, 0], length: 0.09, band: b });
+    else if (type === 'ring') adds.push({ type, mat, at: [at[0], at[1] + 0.035, 0], along: [0, -1, 0], band: b });
+    else adds.push({ type, mat, at, band: b });
+  }));
+  const x1 = mats.length * wide / 2 + 0.01, y0 = -0.01, y1 = list.length * tall;
+  const board = { pos: [[-x1, y0, -0.02], [x1, y0, -0.02], [x1, y1, -0.02], [-x1, y1, -0.02], [-x1, y0, 0], [x1, y0, 0], [x1, y1, 0], [-x1, y1, 0]], idx: [4, 5, 6, 4, 6, 7, 0, 2, 1, 0, 3, 2, 0, 1, 5, 0, 5, 4, 3, 7, 6, 3, 6, 2, 1, 2, 6, 1, 6, 5, 0, 4, 7, 0, 7, 3] };
   const flat = { pos: [], nrm: [], uv: [], idx: [] };
   for (let t = 0; t < board.idx.length; t += 3) {
     const [a, b, c] = [0, 1, 2].map((j) => board.pos[board.idx[t + j]]);
