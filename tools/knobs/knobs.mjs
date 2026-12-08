@@ -5,14 +5,14 @@ import { fileURLToPath } from 'node:url';
 import { readGlb, writeGlb, readAccessor, sub, dot, cross, norm } from '../../catalog/tools/glb.mjs';
 
 const HELP = `knobs.mjs --list <workfile.glb>
-knobs.mjs --sheet <out.glb> [--band <wood band>]
+knobs.mjs --sheet <out.glb> [--style <style>] [--band <wood band>]
 knobs.mjs <workfile.glb> --out <file.glb> --plan <plan.json>
 
 One set of knobs and handles in wood, steel and gold, all smooth shaded.
 --list prints the loose parts of a model (welded on position) with size and band.
 --sheet writes the whole set as one model.
 A plan is { "remove": [part numbers], "add": [ { "type": "knob" | "pull",
-"mat": "wood" | "steel" | "gold", "at": [x,y,z], "out": [x,y,z], "along": [x,y,z],
+"mat": "wood" | "steel" | "gold", "style": "ball" | "mushroom" | "egg" | "bead", "at": [x,y,z], "out": [x,y,z], "along": [x,y,z],
 "scale": 1, "length": 0.12, "band": "chestnut", "tone": 0.2 } ] }. "at" lies on the surface,
 "out" points away from it, "along" is the direction of a pull. "tone" moves
 the part darker (up to 0.3) or lighter (down to -0.3) inside its band.`;
@@ -20,90 +20,62 @@ the part darker (up to 0.3) or lighter (down to -0.3) inside its band.`;
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const BANDS = JSON.parse(readFileSync(resolve(ROOT, 'lint', 'materials.json'), 'utf8')).bands;
 const MAT_BAND = { steel: 'nickel', gold: 'amber', wood: 'chestnut' };
-const SIDES = { wood: 8, steel: 8, gold: 8 };
+const STYLES = { ball: 'ball knob, bar between balls', mushroom: 'dome on a stem, arch', egg: 'egg knob, bone bar', bead: 'stacked beads, beaded bar' };
+const ROUND = 12;
+const ROD = 8;
 
-const KNOB = {
-  wood: [[0.017, -0.004], [0.024, 0.006], [0.027, 0.018], [0.021, 0.031], [0, 0.037]],
-  steel: [[0.01, -0.004], [0.01, 0.012], [0.02, 0.015], [0.024, 0.024], [0.019, 0.033], [0, 0.036]],
-  gold: [[0.012, -0.004], [0.012, 0.004], [0.007, 0.007], [0.007, 0.016], [0.014, 0.02], [0.019, 0.03], [0.014, 0.04], [0, 0.045]],
-};
-
-const PULL = {
-  wood: { r: 0.016, sides: 8, rise: 0.011 },
-  steel: { r: 0.011, sides: 6, rise: 0.026, post: 0.008, over: 0.024 },
-  gold: { r: 0.007, sides: 6, rise: 0.026, foot: 0.3, bend: 3, ball: 0.012 },
-};
-
-function revolve(profile, sides) {
-  const pos = [], nrm = [], idx = [];
-  const rings = profile.length;
-  for (let i = 0; i < rings; i++) {
-    const [r, z] = profile[i];
-    const a = profile[Math.max(i - 1, 0)], b = profile[Math.min(i + 1, rings - 1)];
-    let nr = b[1] - a[1], nz = a[0] - b[0];
-    if (r === 0) { nr = 0; nz = 1; }
-    const l = Math.hypot(nr, nz) || 1;
-    for (let s = 0; s < sides; s++) {
-      const t = (s / sides) * Math.PI * 2;
-      pos.push([r * Math.cos(t), r * Math.sin(t), z]);
-      nrm.push([(nr / l) * Math.cos(t), (nr / l) * Math.sin(t), nz / l]);
-    }
+function arc(radial, axial, zc, from, steps) {
+  const out = [];
+  for (let i = 0; i <= steps; i++) {
+    const a = from + ((Math.PI / 2 - from) * i) / steps;
+    out.push([i === steps ? 0 : radial * Math.cos(a), zc + axial * Math.sin(a)]);
   }
-  for (let i = 0; i + 1 < rings; i++) {
-    const top = profile[i + 1][0] === 0;
+  return out;
+}
+
+function shade(mesh) {
+  const nrm = mesh.pos.map(() => [0, 0, 0]);
+  for (let t = 0; t < mesh.idx.length; t += 3) {
+    const [a, b, c] = [0, 1, 2].map((j) => mesh.pos[mesh.idx[t + j]]);
+    const n = cross(sub(b, a), sub(c, a));
+    for (let j = 0; j < 3; j++) for (let k = 0; k < 3; k++) nrm[mesh.idx[t + j]][k] += n[k];
+  }
+  return { ...mesh, nrm: nrm.map(norm) };
+}
+
+function grid(rows, sides, point) {
+  const pos = [], idx = [], start = [];
+  rows.forEach((row, i) => {
+    start.push(pos.length);
+    const n = row.r === 0 ? 1 : sides;
+    for (let s = 0; s < n; s++) pos.push(point(row, (s / sides) * Math.PI * 2));
+  });
+  for (let i = 0; i + 1 < rows.length; i++) {
+    const lo = rows[i].r === 0, hi = rows[i + 1].r === 0;
+    if (lo && hi) continue;
     for (let s = 0; s < sides; s++) {
-      const a = i * sides + s, b = i * sides + ((s + 1) % sides);
-      const c = a + sides, d = b + sides;
-      if (top) idx.push(a, b, (i + 1) * sides);
+      const n = (s + 1) % sides;
+      const a = start[i] + (lo ? 0 : s), b = start[i] + (lo ? 0 : n);
+      const c = start[i + 1] + (hi ? 0 : s), d = start[i + 1] + (hi ? 0 : n);
+      if (lo) idx.push(a, d, c);
+      else if (hi) idx.push(a, b, c);
       else idx.push(a, b, c, b, d, c);
     }
   }
-  return { pos, nrm, idx };
+  return shade({ pos, idx });
 }
 
-function sweep(path, r, sides, capStart, capEnd) {
-  const pos = [], nrm = [], idx = [];
-  const n = path.length;
-  const dirs = path.map((p, i) => norm(sub(path[Math.min(i + 1, n - 1)], path[Math.max(i - 1, 0)])));
-  const side = [0, 1, 0];
-  const ring = (c, d, rad, lean) => {
-    const up = norm(cross(side, d));
-    for (let s = 0; s < sides; s++) {
-      const t = (s / sides) * Math.PI * 2;
-      const o = [0, 1, 2].map((k) => side[k] * Math.cos(t) + up[k] * Math.sin(t));
-      pos.push([0, 1, 2].map((k) => c[k] + o[k] * rad));
-      nrm.push(norm([0, 1, 2].map((k) => o[k] * (1 - Math.abs(lean)) + d[k] * lean)));
-    }
-  };
-  const rows = [];
-  const add = (c, d, rad, lean) => { rows.push(pos.length); ring(c, d, rad, lean); };
-  const tip = (c, d, sign) => {
-    add([0, 1, 2].map((k) => c[k] + d[k] * sign * r), d, 0.0002, sign);
-    add([0, 1, 2].map((k) => c[k] + d[k] * sign * r * 0.6), d, r * 0.8, sign * 0.6);
-  };
-  if (capStart) tip(path[0], dirs[0], -1);
-  for (let i = 0; i < n; i++) {
-    const seg = i === 0 ? dirs[0] : i === n - 1 ? dirs[n - 1] : null;
-    let rad = r;
-    if (!seg) {
-      const a = norm(sub(path[i], path[i - 1])), b = norm(sub(path[i + 1], path[i]));
-      rad = r / Math.max(Math.sqrt((1 + dot(a, b)) / 2), 0.5);
-    }
-    add(path[i], dirs[i], rad === r ? r : r + (rad - r) * 0.5, 0);
-  }
-  if (capEnd) {
-    const c = path[n - 1], d = dirs[n - 1];
-    add([0, 1, 2].map((k) => c[k] + d[k] * r * 0.6), d, r * 0.8, 0.6);
-    add([0, 1, 2].map((k) => c[k] + d[k] * r), d, 0.0002, 1);
-  }
-  for (let i = 0; i + 1 < rows.length; i++) {
-    for (let s = 0; s < sides; s++) {
-      const a = rows[i] + s, b = rows[i] + ((s + 1) % sides);
-      const c = rows[i + 1] + s, d = rows[i + 1] + ((s + 1) % sides);
-      idx.push(a, c, b, b, c, d);
-    }
-  }
-  return { pos, nrm, idx };
+function lathe(profile, sides = ROUND) {
+  return grid(profile.map(([r, z]) => ({ r, z })), sides, (row, t) => [row.r * Math.cos(t), row.r * Math.sin(t), row.z]);
+}
+
+function tube(points, sides = ROD) {
+  const rows = points.map(([x, z, r], i) => {
+    const a = points[Math.max(i - 1, 0)], b = points[Math.min(i + 1, points.length - 1)];
+    const l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+    return { r, x, z, ux: -(b[1] - a[1]) / l, uz: (b[0] - a[0]) / l };
+  });
+  return grid(rows, sides, (row, t) => [row.x + row.ux * row.r * Math.sin(t), row.r * Math.cos(t), row.z + row.uz * row.r * Math.sin(t)]);
 }
 
 function join(...parts) {
@@ -116,41 +88,92 @@ function join(...parts) {
   return out;
 }
 
-const move = (p, by) => ({ ...p, pos: p.pos.map((v) => [v[0] + by[0], v[1] + by[1], v[2] + by[2]]) });
+const move = (p, x) => ({ ...p, pos: p.pos.map((v) => [v[0] + x, v[1], v[2]]) });
+const post = (r, top, x) => move(lathe([[r, -0.004], [r, top]], ROD), x);
+const foot = (r, x) => move(lathe([[r, -0.004], ...arc(r, r * 0.7, 0.002, 0, 3)], ROD), x);
 
-function ball(r, sides, z) {
-  const rings = [[r * 0.75, z - r * 0.66], [r, z], [r * 0.75, z + r * 0.66], [0, z + r]];
-  return revolve(rings, sides);
-}
-
-function knob(mat) { return revolve(KNOB[mat], SIDES[mat]); }
-
-function pull(mat, length) {
-  const p = PULL[mat], h = length / 2;
-  if (mat === 'steel') {
-    const bar = sweep([[-h, 0, p.rise], [h, 0, p.rise]], p.r, p.sides, true, true);
-    const post = (x) => move(revolve([[p.post, -0.004], [p.post, p.rise]], p.sides), [x, 0, 0]);
-    return join(bar, post(-h + p.over), post(h - p.over));
-  }
-  if (mat === 'wood') return sweep([[-h + p.r, 0, p.rise], [h - p.r, 0, p.rise]], p.r, p.sides, true, true);
-  const run = Math.min(p.rise * 0.9, h * 0.6);
-  const path = [];
-  const steps = p.bend;
+function bar(h, z, rod, bulbs) {
+  const pts = [];
+  const steps = Math.max(12, Math.round(h * 2 / 0.012));
   for (let i = 0; i <= steps; i++) {
-    const t = (i / steps) * (Math.PI / 2);
-    path.push([-h + run * (1 - Math.cos(t)), 0, p.rise * Math.sin(t)]);
+    const a = (Math.PI * i) / steps;
+    const x = -h * Math.cos(a);
+    let r = 0;
+    if (i > 0 && i < steps) {
+      r = rod * Math.min(1, Math.sqrt(Math.max(1 - ((Math.abs(x) - (h - rod)) / rod) ** 2, 0)) || 1);
+      if (Math.abs(x) <= h - rod) r = rod;
+      for (const [c, R, len] of bulbs) for (const cx of c === 0 ? [0] : [-c, c]) {
+        const d = Math.abs(x - cx) / (len ?? R);
+        if (d < 1) r = Math.max(r, R * Math.sqrt(1 - d * d));
+      }
+    }
+    pts.push([x, z, r]);
   }
-  path.unshift([-h, 0, -0.004]);
-  const full = [...path, ...path.map(([x, y, z]) => [-x, y, z]).reverse()];
-  const bow = sweep(full, p.r, p.sides, false, false);
-  if (!p.ball) return bow;
-  return join(bow, move(ball(p.ball, 8, 0.004), [-h, 0, 0]), move(ball(p.ball, 8, 0.004), [h, 0, 0]));
+  return tube(pts.filter((p, i) => i === 0 || i === pts.length - 1 || p[2] > 0));
 }
+
+function arch(h, rise, r, square) {
+  const pts = [[-h, -0.004, r]];
+  const steps = 10;
+  for (let i = 0; i <= steps; i++) {
+    const a = (Math.PI * i) / steps;
+    const c = Math.cos(a), sn = Math.sin(a);
+    pts.push([-h * Math.sign(c) * Math.abs(c) ** square, rise * sn ** square, r]);
+  }
+  pts.push([h, -0.004, r]);
+  return tube(pts);
+}
+
+const KNOBS = {
+  ball: {
+    wood: () => lathe(arc(0.027, 0.027, 0.021, -1.1, 6)),
+    steel: () => lathe([[0.011, -0.004], [0.011, 0.01], ...arc(0.025, 0.017, 0.025, -1.05, 6)]),
+    gold: () => lathe([[0.013, -0.004], [0.014, 0.002], [0.011, 0.006], [0.007, 0.008], [0.007, 0.016], ...arc(0.017, 0.017, 0.031, -1.1, 6)]),
+  },
+  mushroom: {
+    wood: () => lathe([[0.014, -0.004], [0.014, 0.01], [0.024, 0.012], ...arc(0.03, 0.02, 0.017, -0.3, 5)]),
+    steel: () => lathe([[0.01, -0.004], [0.01, 0.012], [0.021, 0.014], ...arc(0.026, 0.012, 0.018, -0.4, 5)]),
+    gold: () => lathe([[0.012, -0.004], [0.013, 0.002], [0.007, 0.006], [0.007, 0.018], [0.014, 0.02], ...arc(0.019, 0.013, 0.024, -0.3, 5)]),
+  },
+  egg: {
+    wood: () => lathe([[0.015, -0.004], [0.022, 0.006], ...arc(0.026, 0.03, 0.016, 0, 5)]),
+    steel: () => lathe([[0.01, -0.004], [0.011, 0.008], [0.018, 0.013], ...arc(0.022, 0.026, 0.021, 0, 5)]),
+    gold: () => lathe([[0.012, -0.004], [0.012, 0.003], [0.007, 0.006], [0.007, 0.014], [0.012, 0.019], ...arc(0.015, 0.024, 0.026, 0, 5)]),
+  },
+  bead: {
+    wood: () => lathe([[0.02, -0.004], [0.022, 0.004], [0.018, 0.01], ...arc(0.025, 0.025, 0.03, -0.9, 6)]),
+    steel: () => lathe([[0.017, -0.004], [0.018, 0.003], [0.01, 0.007], [0.01, 0.012], [0.015, 0.015], [0.01, 0.019], ...arc(0.022, 0.018, 0.034, -1.0, 6)]),
+    gold: () => lathe([[0.013, -0.004], [0.013, 0.003], [0.007, 0.006], [0.011, 0.011], [0.007, 0.016], ...arc(0.015, 0.015, 0.029, -1.1, 5), ].slice(0, -1).concat([[0.005, 0.044], ...arc(0.006, 0.006, 0.047, -0.5, 3)])),
+  },
+};
+
+const PULLS = {
+  ball: {
+    wood: (h) => bar(h, 0.016, 0.011, [[h - 0.02, 0.02]]),
+    steel: (h) => join(bar(h, 0.026, 0.009, [[h - 0.014, 0.014]]), post(0.008, 0.022, -h + 0.014), post(0.008, 0.022, h - 0.014)),
+    gold: (h) => join(bar(h, 0.026, 0.0065, [[h - 0.011, 0.011]]), post(0.0065, 0.022, -h + 0.011), post(0.0065, 0.022, h - 0.011), foot(0.011, -h + 0.011), foot(0.011, h - 0.011)),
+  },
+  mushroom: {
+    wood: (h) => arch(h, 0.032, 0.013, 0.8),
+    steel: (h) => arch(h, 0.028, 0.009, 0.45),
+    gold: (h) => join(arch(h, 0.03, 0.0065, 0.7), foot(0.012, -h), foot(0.012, h)),
+  },
+  egg: {
+    wood: (h) => bar(h, 0.014, 0.01, [[h - 0.03, 0.019, 0.03]]),
+    steel: (h) => join(bar(h, 0.026, 0.008, [[h - 0.024, 0.014, 0.024]]), post(0.008, 0.022, -h + 0.026), post(0.008, 0.022, h - 0.026)),
+    gold: (h) => join(bar(h, 0.026, 0.0065, [[h - 0.02, 0.011, 0.02]]), post(0.0065, 0.022, -h + 0.022), post(0.0065, 0.022, h - 0.022), foot(0.01, -h + 0.022), foot(0.01, h - 0.022)),
+  },
+  bead: {
+    wood: (h) => bar(h, 0.016, 0.011, [[h - 0.019, 0.019], [0, 0.017]]),
+    steel: (h) => join(bar(h, 0.026, 0.009, [[h - 0.013, 0.013], [0, 0.013, 0.02]]), post(0.008, 0.022, -h + 0.013), post(0.008, 0.022, h - 0.013)),
+    gold: (h) => join(bar(h, 0.026, 0.0065, [[h - 0.01, 0.01], [0, 0.01], [h * 0.5, 0.009]]), post(0.0065, 0.022, -h + 0.01), post(0.0065, 0.022, h - 0.01), foot(0.01, -h + 0.01), foot(0.01, h - 0.01)),
+  },
+};
 
 function build(spec) {
-  const mat = spec.mat ?? 'wood';
+  const mat = spec.mat ?? 'wood', style = spec.style ?? 'ball';
   const scale = spec.scale ?? 1;
-  const shape = spec.type === 'pull' ? pull(mat, (spec.length ?? 0.12) / scale) : knob(mat);
+  const shape = spec.type === 'pull' ? PULLS[style][mat]((spec.length ?? 0.12) / scale / 2) : KNOBS[style][mat]();
   const out = norm(spec.out ?? [0, 0, 1]);
   let along = spec.along ?? (Math.abs(out[1]) > 0.9 ? [1, 0, 0] : [0, 1, 0]);
   along = norm(sub(along, out.map((v) => v * dot(along, out))));
@@ -253,15 +276,15 @@ if (args[0] === '--list') {
     console.log(`${String(p.n).padStart(3)}  ${String(p.tris.length).padStart(5)} tris  ${size}  at ${mid}  ${p.cells.map((c) => cellName.get(c) ?? c).join(' ')}`);
   }
 } else if (args[0] === '--sheet') {
-  const band = flag('--band');
+  const band = flag('--band'), style = flag('--style') ?? 'ball';
   const adds = [];
   ['wood', 'steel', 'gold'].forEach((mat, row) => {
     const y = 0.3 - row * 0.13;
     const b = mat === 'wood' ? band : undefined;
-    adds.push({ type: 'knob', mat, at: [-0.26, y, 0], band: b });
-    adds.push({ type: 'knob', mat, at: [-0.17, y, 0], scale: 1.4, band: b });
-    adds.push({ type: 'pull', mat, at: [-0.04, y, 0], along: [1, 0, 0], length: 0.11, band: b });
-    adds.push({ type: 'pull', mat, at: [0.17, y, 0], along: [1, 0, 0], length: 0.22, band: b });
+    adds.push({ type: 'knob', mat, style, at: [-0.26, y, 0], band: b });
+    adds.push({ type: 'knob', mat, style, at: [-0.17, y, 0], scale: 1.4, band: b });
+    adds.push({ type: 'pull', mat, style, at: [-0.04, y, 0], along: [1, 0, 0], length: 0.11, band: b });
+    adds.push({ type: 'pull', mat, style, at: [0.17, y, 0], along: [1, 0, 0], length: 0.22, band: b });
   });
   const board = { pos: [[-0.33, -0.03, -0.02], [0.33, -0.03, -0.02], [0.33, 0.38, -0.02], [-0.33, 0.38, -0.02], [-0.33, -0.03, 0], [0.33, -0.03, 0], [0.33, 0.38, 0], [-0.33, 0.38, 0]], idx: [4, 5, 6, 4, 6, 7, 0, 2, 1, 0, 3, 2, 0, 1, 5, 0, 5, 4, 3, 7, 6, 3, 6, 2, 1, 2, 6, 1, 6, 5, 0, 4, 7, 0, 7, 3] };
   const flat = { pos: [], nrm: [], uv: [], idx: [] };
