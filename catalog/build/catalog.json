@@ -236,7 +236,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 0.96,
+    "factor": 0.97,
     "kinds": 61
    }
   },
@@ -646,10 +646,11 @@
    "scales": {
     "0.01016": 1,
     "0.01142": 20,
-    "0.0096": 9,
+    "0.0096": 8,
     "0.00864": 4,
     "0.01314": 1,
-    "0.01152": 1
+    "0.01152": 1,
+    "0.01075": 1
    },
    "smooth": {
     "smooth": 30,
@@ -854,7 +855,7 @@
    },
    "scales": {
     "0.45": 164,
-    "0.4185": 1,
+    "0.3641": 1,
     "0.5": 23,
     "0.4702": 1,
     "0.3375": 1,
@@ -882,7 +883,7 @@
      },
      "scales": {
       "0.45": 59,
-      "0.4185": 1,
+      "0.3641": 1,
       "0.5": 23,
       "0.4702": 1,
       "0.3375": 1
@@ -2337,7 +2338,7 @@
     "0.9995": 1,
     "0.8978": 1,
     "1.0890306": 2,
-    "1.045": 1,
+    "0.8882": 1,
     "0.1919": 1,
     "0.2003": 1,
     "0.5486": 1,
@@ -2499,7 +2500,7 @@
      },
      "scales": {
       "1.197": 5,
-      "1.045": 1,
+      "0.8882": 1,
       "0.1919": 1,
       "0.9971": 5
      },
@@ -5078,7 +5079,7 @@
     "0.33": 1,
     "0.6325": 1,
     "0.6397": 2,
-    "0.5387": 1,
+    "0.4687": 1,
     "0.869": 1,
     "0.6436": 1,
     "0.6415": 1
@@ -5159,7 +5160,7 @@
      "scales": {
       "0.55": 12,
       "0.6397": 2,
-      "0.5387": 1,
+      "0.4687": 1,
       "0.869": 1
      },
      "smooth": {
@@ -26468,7 +26469,7 @@
    "name": "Iron mid",
    "type": "material",
    "description": "Wrought iron forge work: hoops, straps, fittings, chain, nails, lantern frames.",
-   "count": 589,
+   "count": 590,
    "parent": "metal"
   },
   {
@@ -26476,7 +26477,7 @@
    "name": "Iron dark",
    "type": "material",
    "description": "Cast iron: cannon and shot, gratings, gates, fences, cooking pots.",
-   "count": 914,
+   "count": 913,
    "parent": "metal"
   },
   {
@@ -26795,7 +26796,7 @@
    "name": "Cloth dark",
    "type": "material",
    "description": "Dark cloth: banners, upholstery, cushions, rugs, clothing.",
-   "count": 400,
+   "count": 402,
    "parent": "textile-cloth"
   },
   {
@@ -26881,7 +26882,7 @@
    "name": "Plastic",
    "type": "material",
    "description": "Moulded plastic: coolers, traffic cones, toys, casings, inflatables.",
-   "count": 1554,
+   "count": 1552,
    "parent": "polymer"
   },
   {
@@ -31613,7 +31614,7 @@
    "name": "Modern",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
-   "count": 2068
+   "count": 2066
   },
   {
    "id": "storeys-0-5",
@@ -39042,51 +39043,45 @@
    "kit": "3dm-city-2",
    "collection": "3dm",
    "name": "camp-chair",
-   "hash": "c39bdd0e5a",
+   "hash": "7aeb46c9e1",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
-    0.203,
-    0.291,
-    0.4
+    0.208,
+    0.3,
+    0.408
    ],
    "tris": 1272,
    "tpu": 3708,
    "mat": 1,
-   "bands": 1,
+   "bands": 2,
    "calls": 1,
    "bytes": 54800,
    "vtx": 1425,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minTube": 0.0125,
-   "minWall": 0.0071,
-   "thick": 0.0535,
-   "avgTri": 0.00023,
-   "anglePct": 30,
+   "minEdge": 0,
+   "minTube": 0.016,
+   "minWall": 0.0193,
+   "thick": 0.0674,
+   "avgTri": 0.00032,
+   "anglePct": 28,
    "pieces": 15,
    "vpt": 1.12,
    "cells": [
-    "13,3"
+    "13,3",
+    "8,0"
    ],
    "colors": [
-    "#59534e"
+    "#59534e",
+    "#7a3525"
    ],
    "tags": [
     "3dm",
     "metal-iron-mid",
-    "modern",
-    "plastic"
+    "textile-cloth-dark"
    ],
-   "thickRel": 0.45,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0071 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.58
   },
   {
    "kit": "3dm-city-2",
@@ -51758,7 +51753,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1
+   "thickRel": 1.03
   },
   {
    "kit": "cafe",
@@ -57997,29 +57992,29 @@
   {
    "kit": "dungeon",
    "name": "woodchair",
-   "hash": "cc2ed20a0e",
+   "hash": "33723527e5",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
-    0.178,
-    0.236,
-    0.353
+    0.199,
+    0.265,
+    0.399
    ],
    "tris": 526,
    "tpu": 1534,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 31116,
+   "bytes": 31112,
    "vtx": 826,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minTube": 0.016,
-   "minWall": 0.01,
-   "thick": 0.1082,
-   "avgTri": 0.00073,
-   "anglePct": 65,
+   "minEdge": 0.001,
+   "minTube": 0.0216,
+   "minWall": 0.0183,
+   "thick": 0.1089,
+   "avgTri": 0.001,
+   "anglePct": 64,
    "pieces": 18,
    "vpt": 1.57,
    "cells": [
@@ -58031,14 +58026,7 @@
    "tags": [
     "wood-light"
    ],
-   "thickRel": 0.91,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.01 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.94
   },
   {
    "kit": "dungeon",
@@ -60765,7 +60753,7 @@
    "kit": "emace-village",
    "collection": "emace",
    "name": "chair",
-   "hash": "cca90c1a42",
+   "hash": "a943c40013",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
@@ -60785,9 +60773,9 @@
    "minEdge": 0.015,
    "minTube": 0.0122,
    "minWall": 0.0112,
-   "thick": 0.0921,
-   "avgTri": 0.00176,
-   "anglePct": 42,
+   "thick": 0.0977,
+   "avgTri": 0.0018,
+   "anglePct": 40,
    "pieces": 10,
    "vpt": 1.57,
    "cells": [
@@ -60799,7 +60787,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 0.78,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "warning",
@@ -75405,13 +75393,13 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "chair-dining",
-   "hash": "11be48e05a",
+   "hash": "11ea490857",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
-    0.29,
-    0.275,
-    0.498
+    0.253,
+    0.239,
+    0.434
    ],
    "tris": 1538,
    "tpu": 4484,
@@ -75420,13 +75408,13 @@
    "calls": 1,
    "bytes": 167512,
    "vtx": 4614,
+   "gridMod": true,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0169,
-   "minWall": 0.0217,
+   "minWall": 0.0189,
    "thick": 0.0909,
-   "avgTri": 0.00025,
+   "avgTri": 0.00019,
    "anglePct": 33,
    "pieces": 1,
    "vpt": 3,
@@ -75440,7 +75428,7 @@
     "fs",
     "wood-light"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.79
   },
   {
    "kit": "fs-house",
@@ -97535,7 +97523,7 @@
     "ct",
     "wood-mid"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.82
   },
   {
    "kit": "household",
@@ -103485,7 +103473,7 @@
     "isa",
     "wood-dark"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.04
   },
   {
    "kit": "isa-bakery",
@@ -111635,7 +111623,7 @@
     "plastic",
     "wood-mid"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.31
   },
   {
    "kit": "isa-kitchen",
@@ -121549,7 +121537,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.18
   },
   {
    "kit": "jb-kitchen",
@@ -130486,7 +130474,7 @@
      }
     }
    ],
-   "thickRel": 0.88,
+   "thickRel": 0.91,
    "lint": [
     {
      "level": "warning",
@@ -137481,7 +137469,7 @@
     "kay",
     "wood-mid"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.31
   },
   {
    "kit": "kay-dun-2",
@@ -143564,7 +143552,7 @@
     "metal-steel",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.26
+   "thickRel": 1.29
   },
   {
    "kit": "kay-food",
@@ -143605,7 +143593,7 @@
     "wood-mid"
    ],
    "variant": "kay-furniture/chair-b-wood",
-   "thickRel": 1.26
+   "thickRel": 1.29
   },
   {
    "kit": "kay-food",
@@ -152853,7 +152841,7 @@
     "kay",
     "wood-mid"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.17
   },
   {
    "kit": "kay-furniture",
@@ -152897,7 +152885,7 @@
     "wood-mid"
    ],
    "variant": "kay-furniture/chair-a",
-   "thickRel": 1.14
+   "thickRel": 1.17
   },
   {
    "kit": "kay-furniture",
@@ -152938,7 +152926,7 @@
     "wood-mid"
    ],
    "variant": "kay-furniture/chair-b-wood",
-   "thickRel": 1.2
+   "thickRel": 1.23
   },
   {
    "kit": "kay-furniture",
@@ -152982,7 +152970,7 @@
     "wood-mid"
    ],
    "variant": "kay-furniture/chair-a",
-   "thickRel": 1.2
+   "thickRel": 1.24
   },
   {
    "kit": "kay-furniture",
@@ -153026,7 +153014,7 @@
     "wood-mid"
    ],
    "variant": "kay-furniture/chair-a",
-   "thickRel": 1.07
+   "thickRel": 1.1
   },
   {
    "kit": "kay-furniture",
@@ -208549,7 +208537,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/chair",
-   "thickRel": 1.15
+   "thickRel": 1.18
   },
   {
    "kit": "ken-furniture",
@@ -208634,17 +208622,17 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-furniture/chair-modern-cushion",
-   "thickRel": 1.13
+   "thickRel": 1.16
   },
   {
    "kit": "ken-furniture",
    "name": "chair-modern-frame-cushion",
-   "hash": "5a6d46bfb5",
+   "hash": "1980f0789f",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
-    0.181,
-    0.181,
+    0.208,
+    0.208,
     0.406
    ],
    "tris": 207,
@@ -208652,14 +208640,14 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 11400,
+   "bytes": 11396,
    "vtx": 268,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minWall": 0.0271,
-   "thick": 0.1382,
-   "avgTri": 0.00106,
+   "minWall": 0.0312,
+   "thick": 0.1243,
+   "avgTri": 0.00129,
    "anglePct": 98,
    "pieces": 1,
    "vpt": 1.29,
@@ -208677,7 +208665,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-furniture/chair-modern-cushion",
-   "thickRel": 1.17
+   "thickRel": 1.08
   },
   {
    "kit": "ken-furniture",
@@ -208716,7 +208704,7 @@
     "ken",
     "wood-mid"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.18
   },
   {
    "kit": "ken-furniture",
@@ -208756,7 +208744,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/chair",
-   "thickRel": 1.14
+   "thickRel": 1.17
   },
   {
    "kit": "ken-furniture",
@@ -221830,28 +221818,28 @@
    "kit": "ken-mini-dun",
    "collection": "ken-mini",
    "name": "chair",
-   "hash": "083856adb8",
+   "hash": "adcfdd1760",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
-    0.362,
-    0.368,
-    0.499
+    0.308,
+    0.313,
+    0.454
    ],
    "tris": 208,
    "tpu": 606,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 11876,
+   "bytes": 11884,
    "vtx": 288,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.029,
-   "minWall": 0.0712,
-   "thick": 0.1323,
-   "avgTri": 0.00395,
-   "anglePct": 46,
+   "minEdge": 0.025,
+   "minWall": 0.0605,
+   "thick": 0.1328,
+   "avgTri": 0.003,
+   "anglePct": 44,
    "pieces": 8,
    "vpt": 1.38,
    "cells": [
@@ -221867,7 +221855,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.15
   },
   {
    "kit": "ken-mini-dun",
@@ -273707,12 +273695,12 @@
   {
    "kit": "lpa-home",
    "name": "chair",
-   "hash": "9f0732019e",
+   "hash": "b102a546f8",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
-    0.176,
-    0.214,
+    0.203,
+    0.246,
     0.4
    ],
    "tris": 516,
@@ -273724,12 +273712,12 @@
    "vtx": 1180,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.006,
-   "minTube": 0.0288,
-   "minWall": 0.0226,
-   "thick": 0.1222,
-   "avgTri": 0.00061,
-   "anglePct": 59,
+   "minEdge": 0.007,
+   "minTube": 0.0303,
+   "minWall": 0.026,
+   "thick": 0.1113,
+   "avgTri": 0.00073,
+   "anglePct": 63,
    "pieces": 11,
    "vpt": 2.29,
    "cells": [
@@ -273745,7 +273733,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.03
+   "thickRel": 0.96
   },
   {
    "kit": "lpa-home",
@@ -281329,7 +281317,7 @@
     "lpa",
     "wood-mid"
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
@@ -295012,7 +295000,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/dining-chair-01",
-   "thickRel": 0.84
+   "thickRel": 0.86
   },
   {
    "kit": "m3-base",
@@ -295057,7 +295045,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/dining-chair-01",
-   "thickRel": 0.9
+   "thickRel": 0.92
   },
   {
    "kit": "m3-base",
@@ -297976,7 +297964,7 @@
     "plastic"
    ],
    "variant": "m3-base/folding-chair-01",
-   "thickRel": 0.83,
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "warning",
@@ -298028,7 +298016,7 @@
     "plastic"
    ],
    "variant": "m3-base/folding-chair-01",
-   "thickRel": 0.81,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
@@ -298123,7 +298111,7 @@
     "plastic"
    ],
    "variant": "m3-base/folding-chair-01",
-   "thickRel": 0.78,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "warning",
@@ -298175,7 +298163,7 @@
     "plastic"
    ],
    "variant": "m3-base/folding-chair-01",
-   "thickRel": 0.73,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -309205,13 +309193,13 @@
   {
    "kit": "m3-base",
    "name": "outdoor-folding-chair",
-   "hash": "937ed44214",
+   "hash": "453fa7dcec",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
-    0.249,
-    0.296,
-    0.39
+    0.251,
+    0.297,
+    0.391
    ],
    "tris": 508,
    "tpu": 1481,
@@ -309223,11 +309211,11 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.005,
-   "minTube": 0.012,
-   "minWall": 0.0117,
-   "thick": 0.0593,
-   "avgTri": 0.00075,
-   "anglePct": 20,
+   "minTube": 0.0189,
+   "minWall": 0.0182,
+   "thick": 0.0623,
+   "avgTri": 0.0008,
+   "anglePct": 23,
    "pieces": 19,
    "vpt": 1.49,
    "cells": [
@@ -309240,14 +309228,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 0.5,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0117 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.54
   },
   {
    "kit": "m3-base",
@@ -317675,7 +317656,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.66
   },
   {
    "kit": "m3-base",
@@ -322560,7 +322541,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.56
+   "thickRel": 0.57
   },
   {
    "kit": "m3-base",
@@ -324770,7 +324751,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.63
   },
   {
    "kit": "m3-base",
@@ -346328,7 +346309,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.09
   },
   {
    "kit": "quat-dun-2",
@@ -347063,7 +347044,7 @@
   {
    "kit": "quat-essentials",
    "name": "chair",
-   "hash": "6235b2192b",
+   "hash": "94e4f50496",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
@@ -347089,20 +347070,20 @@
    "pieces": 2,
    "vpt": 0.98,
    "cells": [
-    "6,1",
+    "8,0",
     "15,3"
    ],
    "colors": [
-    "#3a3e4b",
+    "#7a3525",
     "#7a8491"
    ],
    "tags": [
-    "metal-iron-dark",
     "metal-steel",
     "qua",
-    "space"
+    "space",
+    "textile-cloth-dark"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.93
   },
   {
    "kit": "quat-essentials",
@@ -354802,7 +354783,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.04
   },
   {
    "kit": "quat-furniture",
@@ -356831,7 +356812,7 @@
   {
    "kit": "quat-interior",
    "name": "chair-a",
-   "hash": "d64b19ba1e",
+   "hash": "e931b9a5ea",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
@@ -356848,12 +356829,12 @@
    "vtx": 310,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.015,
-   "minTube": 0.0158,
-   "minWall": 0.0154,
-   "thick": 0.1154,
-   "avgTri": 0.00235,
-   "anglePct": 64,
+   "minEdge": 0.018,
+   "minTube": 0.0191,
+   "minWall": 0.0186,
+   "thick": 0.1155,
+   "avgTri": 0.00237,
+   "anglePct": 61,
    "pieces": 10,
    "vpt": 1.63,
    "cells": [
@@ -356867,17 +356848,17 @@
     "wood-dark"
    ],
    "variant": "quat-interior/chair-a",
-   "thickRel": 0.97
+   "thickRel": 1
   },
   {
    "kit": "quat-interior",
    "name": "chair-b",
-   "hash": "4446436a76",
+   "hash": "6f8db0a4ff",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
-    0.184,
-    0.201,
+    0.211,
+    0.232,
     0.4
    ],
    "tris": 212,
@@ -356885,16 +356866,16 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 14956,
+   "bytes": 14960,
    "vtx": 380,
    "grounded": true,
    "centered": true,
    "minEdge": 0.011,
-   "minTube": 0.012,
-   "minWall": 0.0117,
-   "thick": 0.093,
-   "avgTri": 0.00157,
-   "anglePct": 83,
+   "minTube": 0.0168,
+   "minWall": 0.0138,
+   "thick": 0.0841,
+   "avgTri": 0.00198,
+   "anglePct": 76,
    "pieces": 14,
    "vpt": 1.79,
    "cells": [
@@ -356908,19 +356889,12 @@
     "wood-dark"
    ],
    "variant": "quat-interior/chair-a",
-   "thickRel": 0.78,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0117 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.73
   },
   {
    "kit": "quat-interior",
    "name": "chair-c",
-   "hash": "b2a3655eff",
+   "hash": "cd12a9a1e8",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
@@ -356938,70 +356912,13 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.009,
-   "minTube": 0.011,
-   "minWall": 0.0102,
-   "thick": 0.1312,
-   "avgTri": 0.0012,
-   "anglePct": 55,
+   "minTube": 0.0121,
+   "minWall": 0.011,
+   "thick": 0.1311,
+   "avgTri": 0.00125,
+   "anglePct": 54,
    "pieces": 13,
    "vpt": 1.38,
-   "cells": [
-    "2,0",
-    "8,0"
-   ],
-   "colors": [
-    "#713e14",
-    "#7a3525"
-   ],
-   "tags": [
-    "antique",
-    "qua",
-    "textile-cloth-dark",
-    "wood-dark"
-   ],
-   "variant": "quat-interior/chair-c",
-   "thickRel": 1.11,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.011 wants min 0.012"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0102 wants min 0.012"
-    }
-   ]
-  },
-  {
-   "kit": "quat-interior",
-   "name": "chair-d",
-   "hash": "2d42ddb389",
-   "kind": "obj-furnishing-furniture-seating-chair",
-   "size": "s",
-   "wdh": [
-    0.217,
-    0.233,
-    0.414
-   ],
-   "tris": 428,
-   "tpu": 1248,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 25028,
-   "vtx": 574,
-   "grounded": true,
-   "centered": true,
-   "minEdge": 0.009,
-   "minTube": 0.011,
-   "minWall": 0.0101,
-   "thick": 0.1351,
-   "avgTri": 0.00103,
-   "anglePct": 56,
-   "pieces": 14,
-   "vpt": 1.34,
    "cells": [
     "2,0",
     "8,0"
@@ -357020,14 +356937,61 @@
    "thickRel": 1.14,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minTube 0.011 wants min 0.012"
-    },
+     "text": "G27 minWall 0.011 wants min 0.012"
+    }
+   ]
+  },
+  {
+   "kit": "quat-interior",
+   "name": "chair-d",
+   "hash": "c6a442b3b7",
+   "kind": "obj-furnishing-furniture-seating-chair",
+   "size": "s",
+   "wdh": [
+    0.217,
+    0.233,
+    0.414
+   ],
+   "tris": 428,
+   "tpu": 1248,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 25028,
+   "vtx": 574,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.009,
+   "minTube": 0.012,
+   "minWall": 0.011,
+   "thick": 0.135,
+   "avgTri": 0.00109,
+   "anglePct": 55,
+   "pieces": 14,
+   "vpt": 1.34,
+   "cells": [
+    "2,0",
+    "8,0"
+   ],
+   "colors": [
+    "#713e14",
+    "#7a3525"
+   ],
+   "tags": [
+    "antique",
+    "qua",
+    "textile-cloth-dark",
+    "wood-dark"
+   ],
+   "variant": "quat-interior/chair-c",
+   "thickRel": 1.17,
+   "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0101 wants min 0.012"
+     "text": "G27 minWall 0.011 wants min 0.012"
     }
    ]
   },
@@ -373342,7 +373306,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.89
   },
   {
    "kit": "quat-props",
@@ -416517,27 +416481,28 @@
    "kit": "rgp-vintage",
    "collection": "rgp",
    "name": "chair",
-   "hash": "d7e515bb75",
+   "hash": "1134428fdf",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
+    0.225,
     0.258,
-    0.297,
-    0.499
+    0.434
    ],
    "tris": 804,
    "tpu": 2344,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 33356,
+   "bytes": 33360,
    "vtx": 845,
    "grounded": true,
-   "minEdge": 0.002,
-   "minTube": 0.0375,
-   "minWall": 0.0102,
+   "centered": true,
+   "minEdge": 0.001,
+   "minTube": 0.0326,
+   "minWall": 0.0088,
    "thick": 0.1002,
-   "avgTri": 0.00048,
+   "avgTri": 0.00036,
    "anglePct": 29,
    "pieces": 9,
    "vpt": 1.05,
@@ -416555,16 +416520,13 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.84,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0102 wants min 0.012"
+     "text": "G27 minWall 0.0088 wants min 0.012"
     }
-   ],
-   "mark": [
-    "centered"
    ]
   },
   {
@@ -423995,7 +423957,7 @@
     "sq",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.93
   },
   {
    "kit": "sq-cinema",
@@ -425288,7 +425250,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.68
   },
   {
    "kit": "sq-laundry",
@@ -434326,7 +434288,7 @@
     "wood-mid"
    ],
    "variant": "styloo-furniture/chair-a",
-   "thickRel": 0.84
+   "thickRel": 0.86
   },
   {
    "kit": "styloo-furniture",
@@ -434366,7 +434328,7 @@
     "wood-mid"
    ],
    "variant": "styloo-furniture/chair-a",
-   "thickRel": 0.85
+   "thickRel": 0.87
   },
   {
    "kit": "styloo-furniture",
@@ -434406,7 +434368,7 @@
     "wood-mid"
    ],
    "variant": "styloo-furniture/chair-a",
-   "thickRel": 0.88
+   "thickRel": 0.91
   },
   {
    "kit": "styloo-furniture",
@@ -439203,7 +439165,7 @@
     "sty"
    ],
    "variant": "styloo-school/cafeteria-chair",
-   "thickRel": 1.14
+   "thickRel": 1.17
   },
   {
    "kit": "styloo-school",
@@ -439247,7 +439209,7 @@
     "sty"
    ],
    "variant": "styloo-school/cafeteria-chair",
-   "thickRel": 1.09
+   "thickRel": 1.12
   },
   {
    "kit": "styloo-school",
@@ -442752,7 +442714,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.99
   },
   {
    "kit": "styloo-school",
@@ -444082,28 +444044,28 @@
   {
    "kit": "styloo-school",
    "name": "visitor-chair",
-   "hash": "a858d97e14",
+   "hash": "3dd1c7b947",
    "kind": "obj-furnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
-    0.176,
-    0.197,
-    0.401
+    0.207,
+    0.236,
+    0.407
    ],
    "tris": 362,
    "tpu": 1055,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 20760,
+   "bytes": 20756,
    "vtx": 534,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minTube": 0.0126,
-   "minWall": 0.0135,
-   "thick": 0.1009,
-   "avgTri": 0.00063,
+   "minEdge": 0.004,
+   "minTube": 0.0229,
+   "minWall": 0.0225,
+   "thick": 0.1005,
+   "avgTri": 0.00092,
    "anglePct": 31,
    "pieces": 5,
    "vpt": 1.48,
@@ -444116,12 +444078,11 @@
     "#7a3525"
    ],
    "tags": [
-    "modern",
-    "plastic",
+    "metal-iron-mid",
     "sty",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.87
   },
   {
    "kit": "styloo-school",
@@ -460808,7 +460769,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.94
   },
   {
    "kit": "western",
