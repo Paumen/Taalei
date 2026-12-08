@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
+import { readGlb } from '../../catalog/tools/glb.mjs';
 import { load, shells, workfile, ROOT } from './mesh.mjs';
+import { fit } from './fit.mjs';
 
-const SLOTS = `${ROOT}tools/hardware/slots.json`;
 const WOOD = new Set(['0,0', '1,0', '2,0', '3,0', '8,0', '12,3', '14,3', '14,2']);
 const GOLD = new Set(['6,0']);
 const DIRS = [[0, 0, 1], [0, 0, -1], [1, 0, 0], [-1, 0, 0]];
@@ -101,14 +102,12 @@ export function detect(id, kind = '') {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const catalog = JSON.parse(readFileSync(`${ROOT}catalog/build/catalog.json`, 'utf8')).models;
-  const kinds = new Map(catalog.map((x) => [`${x.kit}/${x.name}`, x.kind]));
-  const slots = existsSync(SLOTS) ? JSON.parse(readFileSync(SLOTS, 'utf8')) : {};
-  const force = process.argv.includes('--force');
+  const kinds = new Map(JSON.parse(readFileSync(`${ROOT}catalog/build/catalog.json`, 'utf8')).models.map((x) => [`${x.kit}/${x.name}`, x.kind]));
+  const force = process.argv.includes('--force'), dry = process.argv.includes('--dry');
   for (const id of process.argv.slice(2).filter((a) => !a.startsWith('--'))) {
-    if (slots[id] && !force) continue;
-    slots[id] = detect(id, kinds.get(id)).filter((g) => g.slot).map((g) => g.slot);
-    console.log(id, slots[id].map((s) => s.piece).join(' ') || 'none');
+    if (readGlb(workfile(id)).json.asset.extras?.hardware?.length && !force) continue;
+    const slots = detect(id, kinds.get(id)).filter((g) => g.slot).map((g) => g.slot);
+    console.log(id, slots.map((x) => x.piece).join(' ') || 'none');
+    if (slots.length && !dry) fit(id, slots);
   }
-  writeFileSync(SLOTS, `{\n${Object.keys(slots).sort().map((id) => `${JSON.stringify(id)}: [\n${slots[id].map((s) => `  ${JSON.stringify(s)}`).join(',\n')}\n]`).join(',\n')}\n}\n`);
 }

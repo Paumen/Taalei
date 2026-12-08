@@ -1,10 +1,9 @@
 #!/usr/bin/env node
-import { readFileSync, writeFileSync } from 'node:fs';
-import { writeGlb, cross } from '../../catalog/tools/glb.mjs';
+import { readdirSync, writeFileSync } from 'node:fs';
+import { readGlb, writeGlb, cross } from '../../catalog/tools/glb.mjs';
 import { load, shells, workfile, ROOT } from './mesh.mjs';
 import { shade } from './shapes.mjs';
 
-const SLOTS = `${ROOT}tools/hardware/slots.json`;
 const pieces = new Map();
 const piece = (name) => {
   if (!pieces.has(name)) {
@@ -34,6 +33,7 @@ function invert(w) {
 
 export function fit(id, slots) {
   const { glb, prims } = load(workfile(id)), { json } = glb;
+  slots ??= json.asset.extras?.hardware ?? [];
   const edits = prims.map((p) => ({ p, gone: new Set(), add: [], parts: shells(p) }));
   for (const slot of slots) {
     let home = edits[0];
@@ -129,15 +129,19 @@ export function fit(id, slots) {
   json.bufferViews = views;
   const bin = Buffer.concat(chunks);
   json.buffers = [{ byteLength: bin.length }];
+  json.asset.extras = { ...json.asset.extras, hardware: slots };
   writeGlb(workfile(id), json, bin, writeFileSync);
 }
 
+export const fitted = () => readdirSync(`${ROOT}kits/workfiles`, { recursive: true }).filter((f) => f.endsWith('.glb')).map((f) => f.slice(0, -4)).filter((id) => readGlb(workfile(id)).json.asset.extras?.hardware?.length);
+
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const slots = JSON.parse(readFileSync(SLOTS, 'utf8')), ids = process.argv.slice(2);
-  for (const id of ids.length ? ids : Object.keys(slots)) {
-    if (!slots[id]?.length) continue;
-    fit(id, slots[id]);
-    console.log(id, slots[id].map((s) => s.piece).join(' '));
+  const args = process.argv.slice(2), swap = args.find((a) => a.startsWith('--swap='))?.slice(7).split('='), ids = args.filter((a) => !a.startsWith('--'));
+  for (const id of ids.length ? ids : fitted()) {
+    const slots = readGlb(workfile(id)).json.asset.extras?.hardware ?? [];
+    if (!slots.length) continue;
+    if (swap) { if (!slots.some((x) => x.piece === swap[0])) continue; for (const x of slots) if (x.piece === swap[0]) x.piece = swap[1]; }
+    fit(id, slots);
+    console.log(id, slots.map((x) => x.piece).join(' '));
   }
-  writeFileSync(SLOTS, `{\n${Object.keys(slots).sort().map((id) => `${JSON.stringify(id)}: [\n${slots[id].map((s) => `  ${JSON.stringify(s)}`).join(',\n')}\n]`).join(',\n')}\n}\n`);
 }
