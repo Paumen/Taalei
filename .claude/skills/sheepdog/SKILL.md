@@ -34,7 +34,8 @@ say how bands and tags work. The agents get both as reading.
    how many, `--kind` names kinds. Kinds over 50 models (`--max`) are skipped;
    kinds under 6 (`--min`) go along in their parent's or a sibling's group,
    never on their own.
-   Sheets hold at most 12 models each, every tile fitted to its own model.
+   Sheets hold at most 12 models each in random order, kits mixed, every
+   tile fitted to its own model.
 
        node tools/sheepdog/sheepdog.mjs pick
 
