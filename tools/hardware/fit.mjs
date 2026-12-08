@@ -1,0 +1,143 @@
+#!/usr/bin/env node
+import { readFileSync, writeFileSync } from 'node:fs';
+import { writeGlb, cross } from '../../catalog/tools/glb.mjs';
+import { load, shells, workfile, ROOT } from './mesh.mjs';
+import { shade } from './shapes.mjs';
+
+const SLOTS = `${ROOT}tools/hardware/slots.json`;
+const pieces = new Map();
+const piece = (name) => {
+  if (!pieces.has(name)) {
+    const { glb, prims } = load(`${ROOT}kits/hardware/${name}.glb`);
+    pieces.set(name, { ...prims[0], ...glb.json.asset.extras.hardware });
+  }
+  return pieces.get(name);
+};
+
+function shape(p, slot) {
+  let pos = p.pos;
+  let idx = p.idx;
+  if (slot.mirror) { pos = pos.map(([x, y, z]) => [-x, y, z]); idx = idx.flatMap((_, i, a) => (i % 3 ? [] : [a[i], a[i + 2], a[i + 1]])); }
+  const { right, out, at } = slot, up = cross(out, right);
+  const m = (v) => [0, 1, 2].map((k) => right[k] * v[0] + up[k] * v[1] + out[k] * v[2]);
+  pos = pos.map((v) => m(v).map((x, k) => x + at[k]));
+  return { pos, idx, uv: p.uv, nrm: shade({ pos, idx }).nrm };
+}
+
+function invert(w) {
+  const r = [[w[0], w[4], w[8]], [w[1], w[5], w[9]], [w[2], w[6], w[10]]];
+  const det = r[0][0] * (r[1][1] * r[2][2] - r[1][2] * r[2][1]) - r[0][1] * (r[1][0] * r[2][2] - r[1][2] * r[2][0]) + r[0][2] * (r[1][0] * r[2][1] - r[1][1] * r[2][0]);
+  const c = (a, b) => (r[(a + 1) % 3][(b + 1) % 3] * r[(a + 2) % 3][(b + 2) % 3] - r[(a + 1) % 3][(b + 2) % 3] * r[(a + 2) % 3][(b + 1) % 3]) / det;
+  const inv = [0, 1, 2].map((i) => [0, 1, 2].map((j) => c(j, i)));
+  return { point: (v) => inv.map((row) => row[0] * (v[0] - w[12]) + row[1] * (v[1] - w[13]) + row[2] * (v[2] - w[14])), dir: (v) => inv.map((row) => row[0] * v[0] + row[1] * v[1] + row[2] * v[2]) };
+}
+
+export function fit(id, slots) {
+  const { glb, prims } = load(workfile(id)), { json } = glb;
+  const edits = prims.map((p) => ({ p, gone: new Set(), add: [], parts: shells(p) }));
+  for (const slot of slots) {
+    let home = edits[0];
+    const [lo, hi] = slot.box ?? [[0, 0, 0], [-1, -1, -1]];
+    for (const e of edits) for (const o of e.parts) {
+      if (![0, 1, 2].every((k) => o.lo[k] >= lo[k] - 0.001 && o.hi[k] <= hi[k] + 0.001)) continue;
+      for (const v of o.verts) e.gone.add(v);
+      home = e;
+    }
+    const ax0 = slot.out[0] ? 0 : 2, dir0 = slot.out[ax0];
+    for (const e of edits) {
+      if (!slot.box) break;
+      const p = e.p, plane = dir0 > 0 ? lo[ax0] : hi[ax0];
+      const hidden = (q) => { for (let t = 0; t < p.idx.length; t += 3) { if (e.gone.has(p.idx[t])) continue; const tri = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]); const [u, w] = ax0 === 0 ? [1, 2] : [0, 1]; const den = (tri[1][u] - tri[0][u]) * (tri[2][w] - tri[0][w]) - (tri[1][w] - tri[0][w]) * (tri[2][u] - tri[0][u]); if (Math.abs(den) < 1e-12) continue; const b = [[tri[1], tri[2]], [tri[2], tri[0]], [tri[0], tri[1]]].map(([a, c]) => ((a[u] - q[u]) * (c[w] - q[w]) - (a[w] - q[w]) * (c[u] - q[u])) / den); if (b.some((x) => x < -1e-6)) continue; const z = b[0] * tri[0][ax0] + b[1] * tri[1][ax0] + b[2] * tri[2][ax0]; if (Math.abs(z - plane) < 0.004) return true; } return false; };
+      const face = [];
+      for (let t = 0; t < p.idx.length; t += 3) {
+        if (!e.gone.has(p.idx[t])) continue;
+        const tri = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]), n = cross(tri[1].map((v, k) => v - tri[0][k]), tri[2].map((v, k) => v - tri[0][k]));
+        if (n[ax0] * dir0 > 0.5 * Math.hypot(...n)) face.push(tri);
+      }
+      const holes = face.filter((tri) => !hidden(tri[0].map((_, k) => (tri[0][k] + tri[1][k] + tri[2][k]) / 3)));
+      if (!holes.length) continue;
+      const mid = [0, 1, 2].map((k) => (lo[k] + hi[k]) / 2);
+      let uv = null, gap = Infinity;
+      for (let i = 0; i < p.pos.length; i++) {
+        if (e.gone.has(i) || Math.abs(p.pos[i][ax0] - plane) > 0.004 || p.nrm[i][ax0] * dir0 < 0.7) continue;
+        const dd = Math.hypot(...[0, 1, 2].map((k) => (k === ax0 ? 0 : p.pos[i][k] - mid[k])));
+        if (dd < gap) { gap = dd; uv = p.uv[i]; }
+      }
+      if (!uv) continue;
+      const pos = holes.flat().map((v) => v.map((x, k) => (k === ax0 ? plane : x)));
+      e.add.push({ pos, idx: pos.map((_, i) => i), uv: pos.map(() => uv), nrm: pos.map(() => slot.out) });
+    }
+    const kept = edits.flatMap((e) => { const out = []; for (let t = 0; t < e.p.idx.length; t += 3) if (!e.gone.has(e.p.idx[t])) out.push([0, 1, 2].map((j) => e.p.pos[e.p.idx[t + j]])); for (const a of e.add) for (let t = 0; t < a.idx.length; t += 3) out.push([0, 1, 2].map((j) => a.pos[a.idx[t + j]])); return out; });
+    const raw = piece(slot.piece), feet = raw.pos.map((v, i) => [v, i]).filter(([v]) => v[2] < 0.003).map(([, i]) => i);
+    const probe = shape(raw, { ...slot, at: [0, 0, 0] }), ax = slot.out[0] ? 0 : 2, dir = slot.out[ax], [u, w] = ax === 0 ? [1, 2] : [0, 1];
+    const lift = [];
+    for (const i of feet.filter((_, n) => n % 3 === 0)) {
+      const f = probe.pos[i].map((x, k) => x + slot.at[k]);
+      let best = null;
+      for (const [a, b, c] of kept) {
+        const den = (b[u] - a[u]) * (c[w] - a[w]) - (b[w] - a[w]) * (c[u] - a[u]);
+        if (Math.abs(den) < 1e-12) continue;
+        const q = [[b, c], [c, a], [a, b]].map(([p1, p2]) => ((p1[u] - f[u]) * (p2[w] - f[w]) - (p1[w] - f[w]) * (p2[u] - f[u])) / den);
+        if (q.some((x) => x < 0)) continue;
+        const d = (q[0] * a[ax] + q[1] * b[ax] + q[2] * c[ax] - f[ax]) * dir;
+        if (d < 0.08 && d > -0.03 && (best === null || d > best)) best = d;
+      }
+      if (best !== null) lift.push(best);
+    }
+    if (lift.length) slot.at[ax] = +(slot.at[ax] + dir * Math.max(...lift)).toFixed(4);
+    const made = shape(raw, slot);
+    home.add.push(made);
+    slot.box = [[0, 1, 2].map((k) => +Math.min(...made.pos.map((v) => v[k])).toFixed(4)), [0, 1, 2].map((k) => +Math.max(...made.pos.map((v) => v[k])).toFixed(4))];
+  }
+  const data = new Map();
+  for (const { p, gone, add } of edits) {
+    if (!add.length) continue;
+    const map = new Map(), pos = [], nrm = [], uv = [], idx = [];
+    for (let t = 0; t < p.idx.length; t += 3) {
+      if (gone.has(p.idx[t])) continue;
+      for (let j = 0; j < 3; j++) {
+        const i = p.idx[t + j];
+        if (!map.has(i)) { map.set(i, pos.length); pos.push(p.local[i]); nrm.push(p.nrm[i]); uv.push(p.uv[i]); }
+        idx.push(map.get(i));
+      }
+    }
+    const inv = invert(p.world);
+    for (const a of add) {
+      const base = pos.length;
+      a.pos.forEach((v, i) => { pos.push(inv.point(v)); const n = inv.dir(a.nrm[i]), l = Math.hypot(...n) || 1; nrm.push(n.map((x) => x / l)); uv.push(a.uv[i]); });
+      idx.push(...a.idx.map((i) => i + base));
+    }
+    const floats = (rows) => Buffer.from(new Float32Array(rows.flat()).buffer);
+    const wide = pos.length > 65535;
+    data.set(p.prim.attributes.POSITION, { buf: floats(pos), count: pos.length, min: [0, 1, 2].map((k) => Math.min(...pos.map((v) => Math.fround(v[k])))), max: [0, 1, 2].map((k) => Math.max(...pos.map((v) => Math.fround(v[k])))) });
+    data.set(p.prim.attributes.NORMAL, { buf: floats(nrm), count: nrm.length });
+    data.set(p.prim.attributes.TEXCOORD_0, { buf: floats(uv), count: uv.length });
+    data.set(p.prim.indices, { buf: Buffer.from((wide ? new Uint32Array(idx) : new Uint16Array(idx)).buffer), count: idx.length, componentType: wide ? 5125 : 5123 });
+  }
+  const chunks = [], views = [];
+  let offset = 0;
+  json.accessors.forEach((acc, i) => {
+    const old = json.bufferViews[acc.bufferView], d = data.get(i);
+    const buf = d ? d.buf : Buffer.from(glb.bin.subarray((old.byteOffset ?? 0) + (acc.byteOffset ?? 0), (old.byteOffset ?? 0) + (acc.byteOffset ?? 0) + old.byteLength - (acc.byteOffset ?? 0)));
+    if (d) { acc.count = d.count; delete acc.min; delete acc.max; if (d.min) { acc.min = d.min; acc.max = d.max; } if (d.componentType) acc.componentType = d.componentType; }
+    delete acc.byteOffset;
+    acc.bufferView = views.length;
+    views.push({ buffer: 0, byteOffset: offset, byteLength: buf.length, ...(old.byteStride ? { byteStride: old.byteStride } : {}), ...(old.target ? { target: old.target } : {}) });
+    const pad = (4 - (buf.length % 4)) % 4;
+    chunks.push(buf, Buffer.alloc(pad)); offset += buf.length + pad;
+  });
+  json.bufferViews = views;
+  const bin = Buffer.concat(chunks);
+  json.buffers = [{ byteLength: bin.length }];
+  writeGlb(workfile(id), json, bin, writeFileSync);
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const slots = JSON.parse(readFileSync(SLOTS, 'utf8')), ids = process.argv.slice(2);
+  for (const id of ids.length ? ids : Object.keys(slots)) {
+    if (!slots[id]?.length) continue;
+    fit(id, slots[id]);
+    console.log(id, slots[id].map((s) => s.piece).join(' '));
+  }
+  writeFileSync(SLOTS, `{\n${Object.keys(slots).sort().map((id) => `${JSON.stringify(id)}: [\n${slots[id].map((s) => `  ${JSON.stringify(s)}`).join(',\n')}\n]`).join(',\n')}\n}\n`);
+}
