@@ -140,7 +140,8 @@ export function fit(id, slots) {
       holes.splice(0, 2, ...(d ? [[q2[0], q2[1], q2[2]], [q2[0], q2[2], q2[3]]] : [[q2[0], q2[2], q2[1]], [q2[0], q2[3], q2[2]]]));
       const pos = holes.flat();
       const pool = near.filter(([dd, q]) => dd < 0.08 && q.every((x, k) => Math.floor(x * [16, 4][k]) === Math.floor(uv[k] * [16, 4][k])));
-      const shade = (v) => pool.reduce((b, n) => { const d = Math.hypot(...n[2].map((x, k) => x - v[k])); return d < b[0] ? [d, n[1]] : b; }, [Infinity, uv])[1];
+      const lerp = (v) => { const x = [dot(v, R), dot(v, U)]; for (const { p, gone } of edits) for (let t = 0; t < p.idx.length; t += 3) { const ids = [0, 1, 2].map((j) => p.idx[t + j]); if (ids.some((i) => gone.has(i) || Math.abs(dot(p.pos[i], O) - P) > 0.004 || dot(p.nrm[i], O) < 0.7)) continue; if (ids.some((i) => !p.uv[i])) continue; const w = ids.map((i) => [dot(p.pos[i], R), dot(p.pos[i], U)]); const area = (a, b, c) => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]); const A = area(...w); if (Math.abs(A) < 1e-12) continue; const l = [area(x, w[1], w[2]) / A, area(w[0], x, w[2]) / A, area(w[0], w[1], x) / A]; if (l.some((z) => z < -1e-6)) continue; const q = [0, 1].map((k) => l.reduce((s, z, j) => s + z * p.uv[ids[j]][k], 0)); if (q.every((z, k) => Math.floor(z * [16, 4][k]) === Math.floor(uv[k] * [16, 4][k]))) return q; } return null; };
+      const shade = (v) => lerp(v) ?? pool.reduce((b, n) => { const d = Math.hypot(...n[2].map((x, k) => x - v[k])); return d < b[0] ? [d, n[1]] : b; }, [Infinity, uv])[1];
       e.add.push({ pos, idx: pos.map((_, i) => i), uv: pos.map(shade), nrm: pos.map(() => slot.out) });
       const near2 = (v) => [0, 1, 2].every((k) => v[k] > lo[k] - 0.015 && v[k] < hi[k] + 0.015);
       for (const { p, gone } of edits) {
