@@ -69,6 +69,7 @@ export function fit(id, slots) {
       for (const e of edits) for (let t = 0; t < e.p.idx.length; t += 3) {
         const ids = [0, 1, 2].map((j) => e.p.idx[t + j]), v = ids.map((i) => e.p.pos[i]);
         if (ids.some((i) => e.gone.has(i)) || !v.every(inside)) continue;
+        if (slot.skip?.some(([a, b]) => e.parts.some((o) => o.verts.includes(ids[0]) && [0, 1, 2].every((k) => o.lo[k] >= a[k] - 0.001 && o.hi[k] <= b[k] + 0.001)))) continue;
         cand.push([e, t, ids]);
         const d = v.map((x) => dot(x, O)), n = cross(v[1].map((x, k) => x - v[0][k]), v[2].map((x, k) => x - v[0][k]));
         if (slot.face === undefined && Math.max(...d) - Math.min(...d) < 0.0005 && dot(n, O) > 0.95 * Math.hypot(...n)) F = Math.min(F, d[0]);
@@ -97,10 +98,11 @@ export function fit(id, slots) {
         const tri = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]), n = cross(tri[1].map((v, k) => v - tri[0][k]), tri[2].map((v, k) => v - tri[0][k]));
         if (dot(n, O) > 0.5 * Math.hypot(...n)) face.push(tri);
       }
-      const R = slot.right, U = cross(O, R), flat = face.length ? [...now].filter((k) => +k.split(':')[0] === edits.indexOf(e)).map((k) => onto(p.pos[+k.split(':')[1]])) : [];
+      const R = slot.right, U = cross(O, R), flat = face.length || slot.patch === true ? [...now].filter((k) => +k.split(':')[0] === edits.indexOf(e)).map((k) => onto(p.pos[+k.split(':')[1]])) : [];
       if (!flat.length) continue;
       const span = (A) => [Math.min(...flat.map((v) => dot(v, A))) - 0.0005, Math.max(...flat.map((v) => dot(v, A))) + 0.0005];
       let [r0, r1] = span(R), [u0, u1] = span(U);
+      if (slot.clip) { const c = (A) => slot.clip.map((v) => dot(v, A)).sort((x, y) => x - y); const [a0, a1] = c(R), [b0, b1] = c(U); [r0, r1, u0, u1] = [Math.max(r0, a0), Math.min(r1, a1), Math.max(u0, b0), Math.min(u1, b1)]; }
       const at = (a, b) => [0, 1, 2].map((k) => (P - 0.0003) * O[k] + a * R[k] + b * U[k]);
       const covered = (a, b) => { const x = [a, b]; for (const { p, gone } of edits) for (let t = 0; t < p.idx.length; t += 3) { const ids = [0, 1, 2].map((j) => p.idx[t + j]); if (ids.some((i) => gone.has(i) || Math.abs(dot(p.pos[i], O) - P) > 0.004 || dot(p.nrm[i], O) < 0.7)) continue; const v = ids.map((i) => [dot(p.pos[i], R), dot(p.pos[i], U)]); const sd = [0, 1, 2].map((j) => { const [m, n] = [v[j], v[(j + 1) % 3]]; return (n[0] - m[0]) * (x[1] - m[1]) - (n[1] - m[1]) * (x[0] - m[0]); }); if (sd.every((z) => z >= -1e-9) || sd.every((z) => z <= 1e-9)) return true; } return false; };
       const rm = (r0 + r1) / 2, um = (u0 + u1) / 2;
@@ -143,6 +145,7 @@ export function fit(id, slots) {
       const lerp = (v) => { const x = [dot(v, R), dot(v, U)]; for (const { p, gone } of edits) for (let t = 0; t < p.idx.length; t += 3) { const ids = [0, 1, 2].map((j) => p.idx[t + j]); if (ids.some((i) => gone.has(i) || Math.abs(dot(p.pos[i], O) - P) > 0.004 || dot(p.nrm[i], O) < 0.7)) continue; if (ids.some((i) => !p.uv[i])) continue; const w = ids.map((i) => [dot(p.pos[i], R), dot(p.pos[i], U)]); const area = (a, b, c) => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]); const A = area(...w); if (Math.abs(A) < 1e-12) continue; const l = [area(x, w[1], w[2]) / A, area(w[0], x, w[2]) / A, area(w[0], w[1], x) / A]; if (l.some((z) => z < -1e-6)) continue; const q = [0, 1].map((k) => l.reduce((s, z, j) => s + z * p.uv[ids[j]][k], 0)); if (q.every((z, k) => Math.floor(z * [16, 4][k]) === Math.floor(uv[k] * [16, 4][k]))) return q; } return null; };
       const shade = (v) => lerp(v) ?? pool.reduce((b, n) => { const d = Math.hypot(...n[2].map((x, k) => x - v[k])); return d < b[0] ? [d, n[1]] : b; }, [Infinity, uv])[1];
       e.add.push({ pos, idx: pos.map((_, i) => i), uv: pos.map(shade), nrm: pos.map(() => slot.out) });
+      for (const c of slot.caps ?? []) { const [a0, a1, a2, a3] = c.q, f = dot(cross(a1.map((x, k) => x - a0[k]), a2.map((x, k) => x - a0[k])), c.n) > 0, tp = f ? [a0, a1, a2, a0, a2, a3] : [a0, a2, a1, a0, a3, a2]; e.add.push({ pos: tp, idx: tp.map((_, i) => i), uv: tp.map(() => uv), nrm: tp.map(() => c.n) }); }
       const near2 = (v) => [0, 1, 2].every((k) => v[k] > lo[k] - 0.015 && v[k] < hi[k] + 0.015);
       for (const { p, gone } of edits) {
         const flatAt = new Map();
