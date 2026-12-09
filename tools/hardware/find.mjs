@@ -214,6 +214,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (o.out) for (const x of slots) x.out = o.out;
     space(slots);
     for (const x of slots) if (/lever/.test(x.piece) && x.right[1]) { x.right = [x.out[2], 0, -x.out[0]]; if (x.at[0] * x.right[0] + x.at[2] * x.right[2] < 0) x.mirror = true; }
+    if (o.right) for (const x of slots) { x.right = o.right; delete x.mirror; }
     if (o.flip) for (const x of slots) x.mirror = !x.mirror || undefined;
     settle(id, slots);
     console.log(id, slots.map((x) => x.piece).join(' ') || 'none');

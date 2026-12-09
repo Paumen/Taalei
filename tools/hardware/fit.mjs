@@ -75,10 +75,14 @@ export function fit(id, slots) {
         const tri = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]), n = cross(tri[1].map((v, k) => v - tri[0][k]), tri[2].map((v, k) => v - tri[0][k]));
         if (dot(n, O) > 0.5 * Math.hypot(...n)) face.push(tri);
       }
-      const R = slot.right, U = cross(O, R), flat = face.flat().map(onto);
+      const R = slot.right, U = cross(O, R), flat = face.length ? [...now].filter((k) => +k.split(':')[0] === edits.indexOf(e)).map((k) => onto(p.pos[+k.split(':')[1]])) : [];
       if (!flat.length) continue;
       const span = (A) => [Math.min(...flat.map((v) => dot(v, A))) - 0.0005, Math.max(...flat.map((v) => dot(v, A))) + 0.0005];
-      const [r0, r1] = span(R), [u0, u1] = span(U), at = (a, b) => [0, 1, 2].map((k) => (P - 0.0003) * O[k] + a * R[k] + b * U[k]);
+      let [r0, r1] = span(R), [u0, u1] = span(U);
+      const at = (a, b) => [0, 1, 2].map((k) => (P - 0.0003) * O[k] + a * R[k] + b * U[k]);
+      const covered = (a, b) => { const x = [a, b]; for (const { p, gone } of edits) for (let t = 0; t < p.idx.length; t += 3) { const ids = [0, 1, 2].map((j) => p.idx[t + j]); if (ids.some((i) => gone.has(i) || Math.abs(dot(p.pos[i], O) - P) > 0.004 || dot(p.nrm[i], O) < 0.7)) continue; const v = ids.map((i) => [dot(p.pos[i], R), dot(p.pos[i], U)]); const sd = [0, 1, 2].map((j) => { const [m, n] = [v[j], v[(j + 1) % 3]]; return (n[0] - m[0]) * (x[1] - m[1]) - (n[1] - m[1]) * (x[0] - m[0]); }); if (sd.every((z) => z >= -1e-9) || sd.every((z) => z <= 1e-9)) return true; } return false; };
+      const rm = (r0 + r1) / 2, um = (u0 + u1) / 2;
+      const pull = (v, mid, test) => { for (let w = v; Math.abs(w - mid) > 0.002; w += Math.sign(mid - w) * 0.0005) if (test(w)) return w; return v; };
       const quad = [at(r0, u0), at(r1, u0), at(r1, u1), at(r0, u1)], d = dot(cross(quad[1].map((x, k) => x - quad[0][k]), quad[2].map((x, k) => x - quad[0][k])), O) > 0;
       const holes = d ? [[quad[0], quad[1], quad[2]], [quad[0], quad[2], quad[3]]] : [[quad[0], quad[2], quad[1]], [quad[0], quad[3], quad[2]]];
       const mid = onto([0, 1, 2].map((k) => (lo[k] + hi[k]) / 2)), inside = (v) => [0, 1, 2].every((k) => v[k] > lo[k] - 0.001 && v[k] < hi[k] + 0.001);
@@ -106,6 +110,12 @@ export function fit(id, slots) {
       const want = [...around].sort((a, b) => b[1] - a[1])[0]?.[0];
       const ranked = [...votes].sort((a, b) => b[1] - a[1]), top = (want && ranked.find(([k]) => cell(k.split(',').map(Number)) === want)?.[0]) ?? ranked[0][0];
       const uv = near.filter(([, q]) => cellOf(q) === top).sort((a, b) => a[0] - b[0])[0][1];
+      const grid = []; for (let i = 0; i <= 6; i++) for (let j = 0; j <= 6; j++) grid.push(covered(r0 + ((r1 - r0) * i) / 6, u0 + ((u1 - u0) * j) / 6));
+      if (!grid.some(Boolean)) continue;
+      [r0, r1] = [r0, r1].map((v) => (covered(v, um) ? v : pull(v, rm, (w) => covered(w, um))));
+      [u0, u1] = [u0, u1].map((v) => (covered(rm, v) ? v : pull(v, um, (w) => covered(rm, w))));
+      const q2 = [at(r0, u0), at(r1, u0), at(r1, u1), at(r0, u1)];
+      holes.splice(0, 2, ...(d ? [[q2[0], q2[1], q2[2]], [q2[0], q2[2], q2[3]]] : [[q2[0], q2[2], q2[1]], [q2[0], q2[3], q2[2]]]));
       const pos = holes.flat();
       const pool = near.filter(([dd, q]) => dd < 0.08 && q.every((x, k) => Math.floor(x * [16, 4][k]) === Math.floor(uv[k] * [16, 4][k])));
       const shade = (v) => pool.reduce((b, n) => { const d = Math.hypot(...n[2].map((x, k) => x - v[k])); return d < b[0] ? [d, n[1]] : b; }, [Infinity, uv])[1];
