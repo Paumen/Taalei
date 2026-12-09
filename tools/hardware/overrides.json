@@ -8,13 +8,181 @@
   }
  },
  "cooking-assets/electric-oven": {
-  "none": true
+  "slots": [
+   {
+    "piece": "steel-handle",
+    "at": [
+     0.044,
+     0.31,
+     0.146
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ]
+   }
+  ]
  },
  "cooking-assets/microwave": {
-  "none": true
+  "slots": [
+   {
+    "piece": "steel-handle",
+    "at": [
+     0.089,
+     0.096,
+     0.09
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     0,
+     1,
+     0
+    ],
+    "box": [
+     [
+      0.074,
+      0.011,
+      0.06
+     ],
+     [
+      0.104,
+      0.182,
+      0.101
+     ]
+    ],
+    "cut": true,
+    "face": 0.09
+   }
+  ]
+ },
+ "cooking-assets/oven": {
+  "slots": [
+   {
+    "piece": "steel-bar",
+    "at": [
+     0,
+     0.229,
+     0.2
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "box": [
+     [
+      -0.226,
+      0.217,
+      0.17
+     ],
+     [
+      0.226,
+      0.241,
+      0.25
+     ]
+    ],
+    "cut": true,
+    "face": 0.2
+   }
+  ]
+ },
+ "cooking-assets/refrigerator": {
+  "slots": [
+   {
+    "piece": "steel-bar",
+    "at": [
+     0.178,
+     0.746,
+     0.198
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     0,
+     1,
+     0
+    ],
+    "box": [
+     [
+      0.153,
+      0.623,
+      0.168
+     ],
+     [
+      0.203,
+      0.869,
+      0.23
+     ]
+    ],
+    "cut": true,
+    "face": 0.198
+   }
+  ]
  },
  "cooking-assets/rice-cooker": {
   "none": true
+ },
+ "dungeon-2/gate-wood": {
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.27,
+     0.66,
+     0.06
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      0.15,
+      0.48,
+      -0.14
+     ],
+     [
+      0.39,
+      0.72,
+      0.14
+     ]
+    ],
+    "cut": true,
+    "face": 0.06
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.27,
+     0.66,
+     -0.06
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ]
  },
  "emace-village/door": {
   "piece": {
@@ -44,6 +212,74 @@
    "all": "steel-handle-small"
   }
  },
+ "fs-house/fridge": {
+  "slots": [
+   {
+    "piece": "steel-bar",
+    "at": [
+     0.171,
+     0.484,
+     0.168
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     0,
+     1,
+     0
+    ],
+    "box": [
+     [
+      0.156,
+      0.309,
+      0.138
+     ],
+     [
+      0.186,
+      0.659,
+      0.195
+     ]
+    ],
+    "cut": true,
+    "face": 0.168
+   },
+   {
+    "piece": "steel-bar",
+    "at": [
+     0.171,
+     0.798,
+     0.168
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     0,
+     1,
+     0
+    ],
+    "box": [
+     [
+      0.156,
+      0.685,
+      0.138
+     ],
+     [
+      0.186,
+      0.911,
+      0.195
+     ]
+    ],
+    "cut": true,
+    "face": 0.168
+   }
+  ]
+ },
  "fs-house/table-side": {
   "piece": {
    "all": "gold-handle"
@@ -62,7 +298,35 @@
   ]
  },
  "fs-town/door-ornate": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.154,
+     0.465,
+     0.214
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      0.095,
+      0.32,
+      0.21
+     ],
+     [
+      0.212,
+      0.485,
+      0.25
+     ]
+    ],
+    "cut": true,
+    "face": 0.214
+   }
+  ]
  },
  "fs-town/door-simple": {
   "piece": {
@@ -110,19 +374,142 @@
    0
   ]
  },
+ "household/stove": {
+  "slots": [
+   {
+    "piece": "steel-bar",
+    "at": [
+     0,
+     0.258,
+     0.158
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "box": [
+     [
+      -0.157,
+      0.243,
+      0.128
+     ],
+     [
+      0.158,
+      0.273,
+      0.21
+     ]
+    ],
+    "cut": true,
+    "face": 0.158
+   }
+  ]
+ },
  "isa-bakery/bread-oven": {
   "piece": {
    "all": "steel-bar"
   }
  },
  "isa-homely/gate-double-left": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.065,
+     0.2,
+     0.016
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.015,
+      0.05,
+      -0.01
+     ],
+     [
+      0.145,
+      0.225,
+      0.055
+     ]
+    ],
+    "cut": true,
+    "face": 0.016,
+    "patch": false
+   }
+  ]
  },
  "isa-homely/gate-double-right": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     -0.065,
+     0.2,
+     0.016
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.145,
+      0.05,
+      -0.01
+     ],
+     [
+      0.015,
+      0.225,
+      0.055
+     ]
+    ],
+    "cut": true,
+    "face": 0.016,
+    "patch": false
+   }
+  ]
  },
  "isa-homely/gate-single": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     -0.163,
+     0.2,
+     0.016
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.24,
+      0.05,
+      -0.01
+     ],
+     [
+      -0.085,
+      0.225,
+      0.055
+     ]
+    ],
+    "cut": true,
+    "face": 0.016,
+    "patch": false
+   }
+  ]
  },
  "isa-kitchen/counter-sink": {
   "drop": [
@@ -135,11 +522,103 @@
    "all": "steel-lever"
   }
  },
+ "isa-kitchen/stove": {
+  "slots": [
+   {
+    "piece": "steel-bar",
+    "at": [
+     0,
+     0.215,
+     0.191
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "box": [
+     [
+      -0.199,
+      0.186,
+      0.161
+     ],
+     [
+      0.199,
+      0.243,
+      0.25
+     ]
+    ],
+    "cut": true,
+    "face": 0.191
+   }
+  ]
+ },
  "kay-dun-1/door": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.31,
+     0.4,
+     0.032
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      0.22,
+      0.235,
+      0.005
+     ],
+     [
+      0.4,
+      0.43,
+      0.06
+     ]
+    ],
+    "cut": true,
+    "face": 0.032
+   }
+  ]
  },
  "kay-dun-1/door-gate": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.31,
+     0.42,
+     0.015
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      0.22,
+      0.26,
+      0.0
+     ],
+     [
+      0.395,
+      0.455,
+      0.055
+     ]
+    ],
+    "cut": true,
+    "face": 0.015
+   }
+  ]
  },
  "kay-food/oven": {
   "piece": {
@@ -155,10 +634,136 @@
  "kay-mixed/wood-stove": {
   "none": true
  },
+ "ken-castle/door": {
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.07,
+     0.4,
+     0.03
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.07,
+     0.4,
+     -0.03
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ]
+ },
+ "ken-castle/gate": {
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.15,
+     0.62,
+     0.006
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.15,
+     0.62,
+     -0.006
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ]
+ },
  "ken-furniture/cabinet-bed-drawer": {
   "piece": {
    "all": "steel-handle-small"
   }
+ },
+ "ken-furniture/door-front": {
+  "slots": [
+   {
+    "piece": "steel-lever",
+    "at": [
+     0.172,
+     0.4,
+     0.033
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "box": [
+     [
+      0.1,
+      0.385,
+      0.0334
+     ],
+     [
+      0.192,
+      0.423,
+      0.062
+     ]
+    ],
+    "cut": true
+   },
+   {
+    "piece": "steel-lever",
+    "at": [
+     0.172,
+     0.4,
+     -0.033
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "box": [
+     [
+      0.1,
+      0.385,
+      -0.062
+     ],
+     [
+      0.192,
+      0.423,
+      -0.0334
+     ]
+    ],
+    "cut": true
+   }
+  ]
  },
  "ken-furniture/kitchen-fridge-built-in": {
   "piece": {
@@ -168,8 +773,640 @@
    1
   ]
  },
+ "ken-furniture/kitchen-stove": {
+  "slots": [
+   {
+    "piece": "steel-bar",
+    "at": [
+     -0.002,
+     0.254,
+     0.214
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "box": [
+     [
+      -0.161,
+      0.243,
+      0.184
+     ],
+     [
+      0.157,
+      0.265,
+      0.24
+     ]
+    ],
+    "cut": true,
+    "face": 0.214
+   }
+  ]
+ },
+ "ken-furniture/kitchen-stove-electric": {
+  "slots": [
+   {
+    "piece": "steel-bar",
+    "at": [
+     -0.002,
+     0.252,
+     0.214
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "box": [
+     [
+      -0.157,
+      0.239,
+      0.184
+     ],
+     [
+      0.153,
+      0.265,
+      0.24
+     ]
+    ],
+    "cut": true,
+    "face": 0.214
+   }
+  ]
+ },
+ "ken-holiday/cabin-door": {
+  "slots": [
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.11,
+     0.36,
+     0.05
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.11,
+     0.36,
+     0.0
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ],
+  "full": true
+ },
+ "ken-holiday/cabin-overhang-door": {
+  "slots": [
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.11,
+     0.36,
+     0.0
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.11,
+     0.36,
+     -0.05
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ],
+  "full": true
+ },
  "ken-market/freezers-standing": {
   "none": true
+ },
+ "ken-modular/door-brown-glass": {
+  "slots": [
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.125,
+     0.3,
+     0.032
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.125,
+     0.3,
+     -0.032
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ],
+  "full": true
+ },
+ "ken-modular/door-brown-window": {
+  "slots": [
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.125,
+     0.3,
+     0.032
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.125,
+     0.3,
+     -0.032
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ],
+  "full": true
+ },
+ "ken-platformer/door": {
+  "slots": [
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.22,
+     0.4,
+     0.06
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.22,
+     0.4,
+     -0.06
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ],
+  "full": true
+ },
+ "ken-platformer/door-large": {
+  "slots": [
+   {
+    "piece": "steel-knob",
+    "at": [
+     0.45,
+     0.4,
+     0.09
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "steel-knob",
+    "at": [
+     0.45,
+     0.4,
+     -0.09
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ],
+  "full": true
+ },
+ "ken-proto/door": {
+  "slots": [
+   {
+    "piece": "wood-lever",
+    "at": [
+     0.21,
+     0.35,
+     0.05
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      0.073,
+      0.274,
+      -0.16
+     ],
+     [
+      0.253,
+      0.43,
+      0.16
+     ]
+    ],
+    "cut": true
+   },
+   {
+    "piece": "wood-lever",
+    "at": [
+     0.21,
+     0.35,
+     -0.05
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ]
+ },
+ "ken-proto/door-garage": {
+  "slots": [
+   {
+    "piece": "wood-handle",
+    "at": [
+     0,
+     0.15,
+     0.05
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.126,
+      0.098,
+      -0.16
+     ],
+     [
+      0.126,
+      0.202,
+      0.16
+     ]
+    ],
+    "cut": true
+   },
+   {
+    "piece": "wood-handle",
+    "at": [
+     0,
+     0.15,
+     -0.05
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ]
+ },
+ "ken-proto/door-sliding": {
+  "slots": [
+   {
+    "piece": "wood-handle",
+    "at": [
+     -0.249,
+     0.302,
+     0.05
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.301,
+      0.174,
+      -0.16
+     ],
+     [
+      -0.197,
+      0.43,
+      0.16
+     ]
+    ],
+    "cut": true,
+    "right": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "piece": "wood-handle",
+    "at": [
+     -0.249,
+     0.302,
+     -0.05
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "right": [
+     0,
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ "ken-proto/door-sliding-double": {
+  "slots": [
+   {
+    "piece": "wood-handle",
+    "at": [
+     -0.102,
+     0.302,
+     0.05
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.154,
+      0.174,
+      -0.16
+     ],
+     [
+      -0.05,
+      0.43,
+      0.16
+     ]
+    ],
+    "cut": true,
+    "right": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "piece": "wood-handle",
+    "at": [
+     -0.102,
+     0.302,
+     -0.05
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "right": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "piece": "wood-handle",
+    "at": [
+     0.1,
+     0.302,
+     0.05
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      0.046,
+      0.174,
+      -0.16
+     ],
+     [
+      0.154,
+      0.43,
+      0.16
+     ]
+    ],
+    "cut": true,
+    "right": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "piece": "wood-handle",
+    "at": [
+     0.1,
+     0.302,
+     -0.05
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "right": [
+     0,
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ "ken-proto/door-sliding-double-wide": {
+  "slots": [
+   {
+    "piece": "wood-handle",
+    "at": [
+     -0.101,
+     0.302,
+     0.05
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.153,
+      0.174,
+      -0.16
+     ],
+     [
+      -0.049,
+      0.43,
+      0.16
+     ]
+    ],
+    "cut": true,
+    "right": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "piece": "wood-handle",
+    "at": [
+     -0.101,
+     0.302,
+     -0.05
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "right": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "piece": "wood-handle",
+    "at": [
+     0.099,
+     0.302,
+     0.05
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      0.047,
+      0.174,
+      -0.16
+     ],
+     [
+      0.151,
+      0.43,
+      0.16
+     ]
+    ],
+    "cut": true,
+    "right": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "piece": "wood-handle",
+    "at": [
+     0.099,
+     0.302,
+     -0.05
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "right": [
+     0,
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ "ken-town/wall-wood-door": {
+  "slots": [
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.14,
+     0.38,
+     0.475
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "wood-knob",
+    "at": [
+     0.14,
+     0.38,
+     0.425
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ],
+  "full": true
  },
  "lpa-desert/door": {
   "piece": {
@@ -177,7 +1414,40 @@
   }
  },
  "lpa-home/dishwasher": {
-  "none": true
+  "slots": [
+   {
+    "piece": "steel-bar",
+    "at": [
+     0,
+     0.392,
+     0.194
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "box": [
+     [
+      -0.169,
+      0.367,
+      0.164
+     ],
+     [
+      0.173,
+      0.417,
+      0.21
+     ]
+    ],
+    "cut": true,
+    "face": 0.194
+   }
+  ]
  },
  "lpa-home/dresser": {
   "piece": {
@@ -189,6 +1459,42 @@
    "all": "steel-handle-small"
   }
  },
+ "lpa-home/microwave": {
+  "slots": [
+   {
+    "piece": "steel-handle",
+    "at": [
+     0.074,
+     0.09,
+     0.084
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     0,
+     1,
+     0
+    ],
+    "box": [
+     [
+      0.061,
+      0.031,
+      0.054
+     ],
+     [
+      0.087,
+      0.149,
+      0.1
+     ]
+    ],
+    "cut": true,
+    "face": 0.084
+   }
+  ]
+ },
  "lpa-home/nightstand": {
   "piece": {
    "all": "wood-knob-small"
@@ -199,19 +1505,237 @@
    "all": "steel-handle"
   }
  },
+ "lpa-home/stove": {
+  "slots": [
+   {
+    "piece": "steel-bar",
+    "at": [
+     0.002,
+     0.286,
+     0.163
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "box": [
+     [
+      -0.179,
+      0.257,
+      0.162
+     ],
+     [
+      0.183,
+      0.315,
+      0.196
+     ]
+    ],
+    "cut": false
+   }
+  ]
+ },
  "m3-base/cast-iron-log-burner": {
   "none": true
  },
  "m3-base/cast-iron-stove-door": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     -0.11,
+     0.185,
+     0.003
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.145,
+      0.1,
+      0.0
+     ],
+     [
+      -0.075,
+      0.2,
+      0.03
+     ]
+    ],
+    "cut": true
+   }
+  ]
  },
  "m3-base/chest-of-drawers-01": {
   "piece": {
    "all": "steel-knob"
   }
  },
+ "m3-base/door-01": {
+  "slots": [
+   {
+    "piece": "steel-lever",
+    "at": [
+     0.19,
+     0.42,
+     0.027
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "steel-lever",
+    "at": [
+     0.19,
+     0.42,
+     -0.027
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "m3-base/door-02": {
+  "slots": [
+   {
+    "piece": "steel-lever",
+    "at": [
+     0.19,
+     0.42,
+     0.027
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "steel-lever",
+    "at": [
+     0.19,
+     0.42,
+     -0.027
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "m3-base/door-06": {
+  "slots": [
+   {
+    "piece": "steel-lever",
+    "at": [
+     0.19,
+     0.42,
+     0.027
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "piece": "steel-lever",
+    "at": [
+     0.19,
+     0.42,
+     -0.027
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ]
+   }
+  ]
+ },
  "m3-base/locker": {
   "none": true
+ },
+ "m3-base/microwave": {
+  "slots": [
+   {
+    "piece": "steel-handle",
+    "at": [
+     0.065,
+     0.084,
+     0.088
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     0,
+     1,
+     0
+    ],
+    "box": [
+     [
+      0.054,
+      0.011,
+      0.058
+     ],
+     [
+      0.076,
+      0.157,
+      0.115
+     ]
+    ],
+    "cut": true,
+    "face": 0.088
+   }
+  ]
  },
  "m3-base/rounded-door": {
   "piece": {
@@ -233,16 +1757,124 @@
   }
  },
  "quat-dun-1/arch-door": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.35,
+     0.62,
+     0.04
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.35,
+     0.62,
+     -0.04
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ]
  },
  "quat-dun-1/arch-door-bottompivot": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0,
+     1.15,
+     0.04
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     0,
+     1.15,
+     -0.04
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ]
  },
  "quat-dun-2/arch-door": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.29,
+     0.52,
+     0.035
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.29,
+     0.52,
+     -0.035
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ]
  },
  "quat-dun-2/arch-door-bottompivot": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0,
+     0.97,
+     0.035
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     0,
+     0.97,
+     -0.035
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ]
+   }
+  ]
  },
  "quat-furniture/bookcase-books": {
   "keep": [
@@ -301,22 +1933,329 @@
   }
  },
  "quat-interior/oven": {
-  "none": true
+  "slots": [
+   {
+    "piece": "steel-bar",
+    "at": [
+     0,
+     0.234,
+     0.172
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "box": [
+     [
+      -0.179,
+      0.219,
+      0.142
+     ],
+     [
+      0.179,
+      0.249,
+      0.2
+     ]
+    ],
+    "cut": true,
+    "face": 0.172
+   }
+  ]
  },
  "quat-medieval/door-round": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0,
+     0.47,
+     -0.088
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.05,
+      0.385,
+      -0.11
+     ],
+     [
+      0.05,
+      0.49,
+      -0.06
+     ]
+    ],
+    "cut": true,
+    "face": -0.088
+   }
+  ]
  },
  "quat-medieval/door-straight": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0,
+     0.47,
+     -0.097
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.05,
+      0.39,
+      -0.11
+     ],
+     [
+      0.05,
+      0.52,
+      -0.07
+     ]
+    ],
+    "cut": true,
+    "face": -0.097
+   }
+  ]
  },
  "quat-props/cabinet": {
   "buttons": "steel-handle-small"
  },
  "quat-ruins/doors-gothic": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.14,
+     0.57,
+     0.025
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      0.05000000000000002,
+      0.44,
+      0.005
+     ],
+     [
+      0.23,
+      0.67,
+      0.075
+     ]
+    ],
+    "cut": true,
+    "face": 0.025
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.14,
+     0.57,
+     -0.025
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "box": [
+     [
+      0.05000000000000002,
+      0.44,
+      -0.075
+     ],
+     [
+      0.23,
+      0.67,
+      -0.005
+     ]
+    ],
+    "cut": true,
+    "face": 0.025
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     -0.14,
+     0.57,
+     0.025
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.23,
+      0.44,
+      0.005
+     ],
+     [
+      -0.05000000000000002,
+      0.67,
+      0.075
+     ]
+    ],
+    "cut": true,
+    "face": 0.025
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     -0.14,
+     0.57,
+     -0.025
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "box": [
+     [
+      -0.23,
+      0.44,
+      -0.075
+     ],
+     [
+      -0.05000000000000002,
+      0.67,
+      -0.005
+     ]
+    ],
+    "cut": true,
+    "face": 0.025
+   }
+  ]
  },
  "quat-ruins/doors-round": {
-  "none": true
+  "slots": [
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.142,
+     0.575,
+     0.025
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      0.05199999999999999,
+      0.44,
+      0.005
+     ],
+     [
+      0.23199999999999998,
+      0.67,
+      0.075
+     ]
+    ],
+    "cut": true,
+    "face": 0.025
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     0.142,
+     0.575,
+     -0.025
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "box": [
+     [
+      0.05199999999999999,
+      0.44,
+      -0.075
+     ],
+     [
+      0.23199999999999998,
+      0.67,
+      -0.005
+     ]
+    ],
+    "cut": true,
+    "face": 0.025
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     -0.142,
+     0.575,
+     0.025
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "box": [
+     [
+      -0.23199999999999998,
+      0.44,
+      0.005
+     ],
+     [
+      -0.05199999999999999,
+      0.67,
+      0.075
+     ]
+    ],
+    "cut": true,
+    "face": 0.025
+   },
+   {
+    "piece": "iron-ring",
+    "at": [
+     -0.142,
+     0.575,
+     -0.025
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "box": [
+     [
+      -0.23199999999999998,
+      0.44,
+      -0.075
+     ],
+     [
+      -0.05199999999999999,
+      0.67,
+      -0.005
+     ]
+    ],
+    "cut": true,
+    "face": 0.025
+   }
+  ]
  },
  "quat-sushi/cabinet-doors": {
   "none": true
@@ -329,6 +2268,42 @@
  },
  "quat-sushi/counter-sink": {
   "none": true
+ },
+ "quat-sushi/oven": {
+  "slots": [
+   {
+    "piece": "steel-bar",
+    "at": [
+     0,
+     0.274,
+     0.154
+    ],
+    "out": [
+     0,
+     0,
+     1
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "box": [
+     [
+      -0.2,
+      0.259,
+      0.124
+     ],
+     [
+      0.198,
+      0.289,
+      0.21
+     ]
+    ],
+    "cut": true,
+    "face": 0.154
+   }
+  ]
  },
  "rgp-medieval/door-a": {
   "piece": {

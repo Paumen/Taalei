@@ -63,11 +63,33 @@ export function fit(id, slots) {
       home = e;
     }
     const O = slot.out, dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+    let F = slot.face ?? Infinity;
+    if (slot.cut) {
+      const inside = (v) => [0, 1, 2].every((k) => v[k] >= lo[k] - 0.001 && v[k] <= hi[k] + 0.001), cand = [];
+      for (const e of edits) for (let t = 0; t < e.p.idx.length; t += 3) {
+        const ids = [0, 1, 2].map((j) => e.p.idx[t + j]), v = ids.map((i) => e.p.pos[i]);
+        if (ids.some((i) => e.gone.has(i)) || !v.every(inside)) continue;
+        cand.push([e, t, ids]);
+        const d = v.map((x) => dot(x, O)), n = cross(v[1].map((x, k) => x - v[0][k]), v[2].map((x, k) => x - v[0][k]));
+        if (slot.face === undefined && Math.max(...d) - Math.min(...d) < 0.0005 && dot(n, O) > 0.95 * Math.hypot(...n)) F = Math.min(F, d[0]);
+      }
+      if (F === Infinity) F = dot(slot.at, O);
+      for (const [e, t, ids] of cand) {
+        const p = e.p;
+        if (ids.every((i) => Math.abs(dot(p.pos[i], O) - F) < 0.0008)) continue;
+        for (let j = 0; j < 3; j++) {
+          const i = ids[j], n = p.pos.length;
+          p.pos.push(p.pos[i]); p.local.push(p.local[i]); p.nrm.push(p.nrm[i]); p.uv.push(p.uv[i]);
+          p.idx[t + j] = n; e.gone.add(n); now.add(`${edits.indexOf(e)}:${n}`);
+        }
+        home = e;
+      }
+    }
     const corners = [0, 1, 2, 3, 4, 5, 6, 7].map((i) => [0, 1, 2].map((k) => ((i >> k) & 1 ? hi[k] : lo[k])));
-    const P = slot.through ? dot(slot.at, O) : Math.min(...corners.map((c) => dot(c, O)));
+    const P = slot.cut ? (F === Infinity ? dot(slot.at, O) : F) : slot.through ? dot(slot.at, O) : Math.min(...corners.map((c) => dot(c, O)));
     const onto = (v) => { const d = dot(v, O) - P; return v.map((x, k) => x - d * O[k]); };
     for (const e of edits) {
-      if (!slot.box) break;
+      if (!slot.box || slot.patch === false) break;
       const p = e.p;
       const face = [];
       for (let t = 0; t < p.idx.length; t += 3) {

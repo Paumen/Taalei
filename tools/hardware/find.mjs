@@ -195,7 +195,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (readGlb(workfile(id)).json.asset.extras?.hardware?.length && !force) continue;
     const o = over[id] ?? {};
     if (o.none) { console.log(id, 'none'); continue; }
-    const slots = detect(id, kinds.get(id)).map((g) => g.slot ?? (o.buttons && g.skip === 'button' ? { ...g.as, piece: o.buttons } : null)).filter(Boolean).filter((x, i) => !o.drop?.includes(i) && (!o.keep || o.keep.includes(x.piece)));
+    const slots = o.slots ? o.slots.map((x) => ({ right: [x.out[2], 0, -x.out[0]], ...x, at: [...x.at] })) : detect(id, kinds.get(id)).map((g) => g.slot ?? (o.buttons && g.skip === 'button' ? { ...g.as, piece: o.buttons } : null)).filter(Boolean).filter((x, i) => !o.drop?.includes(i) && (!o.keep || o.keep.includes(x.piece)));
     for (const [i, axis] of Object.entries(o.split ?? {})) {
       const x = slots[i], k = axis === 'y' ? 1 : x.out[0] ? 2 : 0, mid = (x.box[0][k] + x.box[1][k]) / 2;
       const half = (lo, hi) => { const box = [x.box[0].map((v, j) => (j === k ? lo : v)), x.box[1].map((v, j) => (j === k ? hi : v))]; return { ...x, piece: x.piece.replace('bar', 'handle'), box, at: x.at.map((v, j) => (j === k ? +((lo + hi) / 2).toFixed(4) : v)) }; };
@@ -217,6 +217,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (o.right) for (const x of slots) { x.right = o.right; delete x.mirror; }
     if (o.flip) for (const x of slots) x.mirror = !x.mirror || undefined;
     settle(id, slots);
+    if (o.full) for (const x of slots) x.piece = x.piece.replace('-small', '');
     if (o.shift) for (const x of slots) x.at = x.at.map((v, k) => +(v + o.shift[k]).toFixed(4));
     console.log(id, slots.map((x) => x.piece).join(' ') || 'none');
     if (slots.length && !dry) fit(id, slots);
