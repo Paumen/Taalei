@@ -165,21 +165,22 @@ export function settle(id, slots) {
       let base = null;
       for (let t = 0.003; t < 0.4; t += 0.003) {
         const q = slot.at.map((v, k) => v + sign * dir[k] * t);
-        if (others.some((b) => inBox(q.map((v, k) => (k === ax ? (b[0][k] + b[1][k]) / 2 : v)), b, 0.012))) return t;
+        if (others.some((b) => inBox(q.map((v, k) => (k === ax ? (b[0][k] + b[1][k]) / 2 : v)), b, 0.012))) return [t, false];
         if (boxes.some((b) => inBox(q.map((v, k) => (k === ax ? (b[0][k] + b[1][k]) / 2 : v)), b, 0.002))) continue;
         const h = probe(q);
-        if (!h || Math.abs(h.depth - d0) > 0.003) return t;
+        if (!h || Math.abs(h.depth - d0) > 0.003) return [t, !h || Math.abs(h.depth - d0) > 0.015];
         base ??= h.cell;
-        if (h.cell !== base) return t;
+        if (h.cell !== base) return [t, false];
       }
-      return 0.4;
+      return [0.4, false];
     };
-    const room = dirs.map((dir) => [-walk(dir, -1) + 0.006, walk(dir, 1) - 0.006]);
+    const ends = dirs.map((dir) => [walk(dir, -1), walk(dir, 1)]);
+    const room = ends.map(([l, r]) => [-l[0] + 0.006, r[0] - 0.006]);
     const span = (x) => { const fp = footprint(x); return dirs.map((dir) => { const rel = fp.map((p) => [0, 1, 2].reduce((a, k) => a + (p[k] - x.at[k]) * dir[k], 0)); return [Math.min(...rel), Math.max(...rel)]; }); };
     const fits = (sp) => sp.every(([lo, hi], i) => hi - lo <= room[i][1] - room[i][0]);
     if (/knob$/.test(slot.piece) && !fits(span(slot))) slot.piece += '-small';
     const shift = span(slot).map(([lo, hi], i) => {
-      const [a, b] = room[i], s = hi - lo <= b - a ? (lo < a ? a - lo : hi > b ? b - hi : 0) : 0;
+      const [a, b] = room[i], [l, r] = ends[i], s = hi - lo <= b - a ? (lo < a ? a - lo : hi > b ? b - hi : 0) : r[1] && !l[1] && hi > b ? b - hi : l[1] && !r[1] && lo < a ? a - lo : 0;
       return Math.abs(s) > 0.06 ? 0 : s;
     });
     slot.at = slot.at.map((v, k) => +(v + shift[0] * dirs[0][k] + shift[1] * dirs[1][k]).toFixed(4));
@@ -212,6 +213,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (o.out) for (const x of slots) x.out = o.out;
     space(slots);
     for (const x of slots) if (/lever/.test(x.piece) && x.right[1]) { x.right = [x.out[2], 0, -x.out[0]]; if (x.at[0] * x.right[0] + x.at[2] * x.right[2] < 0) x.mirror = true; }
+    if (o.flip) for (const x of slots) x.mirror = !x.mirror || undefined;
     settle(id, slots);
     console.log(id, slots.map((x) => x.piece).join(' ') || 'none');
     if (slots.length && !dry) fit(id, slots);
