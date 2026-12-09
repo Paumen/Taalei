@@ -1,6 +1,6 @@
 ---
 name: sheepdog
-description: Round up the strays of random catalogue kinds, or families of related kinds — sub agents render each kind on sheets, fix glitchy triangles, off colours, odd shapes and thickness against the kind's peers, and update tags, autonomously; every run ends with a review page whose verdicts revert and calibrate. Use when asked to run sheepdog, to make kinds coherent, or to apply sheepdog review verdicts.
+description: Round up the strays of random catalogue kinds, or families of related kinds — sub agents render each kind on sheets, fix glitchy triangles, off colours, odd shapes and thickness against the catalogue style and the kind's peers, and update tags, autonomously; every run ends with a review page whose verdicts revert and calibrate. Use when asked to run sheepdog, to make kinds coherent, or to apply sheepdog review verdicts.
 ---
 
 # Sheepdog
@@ -17,7 +17,9 @@ family, or a kind carried in another's group; `--kind` picks a kind on purpose.
 `canon.md` binds: C06 (no new code comments), C08 (English), C12 (ask before
 reading git history or past PRs). `docs/asset_style_guide.md` decides
 materials, colours and sizes; `.claude/skills/catalog-assets/SKILL.md` §3–4
-say how bands and tags work. The agents get both as reading.
+say how bands and tags work. The agents get both as reading. The brief's
+style list and check question come from `tools/stylecheck/prompt.md`: change
+them there and here together.
 
 ## 1. Fix run
 
@@ -34,7 +36,8 @@ say how bands and tags work. The agents get both as reading.
    how many, `--kind` names kinds. Kinds over 50 models (`--max`) are skipped;
    kinds under 6 (`--min`) go along in their parent's or a sibling's group,
    never on their own.
-   Sheets hold at most 12 models each, every tile fitted to its own model.
+   Sheets hold at most 12 models each in random order, kits mixed, every
+   tile fitted to its own model.
 
        node tools/sheepdog/sheepdog.mjs pick
 

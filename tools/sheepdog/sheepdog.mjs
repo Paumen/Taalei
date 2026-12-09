@@ -18,7 +18,8 @@ pick    draws --count random catalogue kinds with models from at least --kits
         kits, kinds never worked first, then those worked longest ago by any run, and starts a run: the log gets one entry per kind with the
         file hash and tags of every model as they are now, and <out>/<kind>/
         gets the kind's dossier, its files under src/ and one pbr sheet per
-        --per-sheet models, each tile fitted to its model, c01.png, c02.png, ….
+        --per-sheet models in random order, each tile fitted to its model,
+        c01.png, c02.png, ….
         <out> defaults to kits/.cache/sheepdog/<run>. A kind of over --max
         models is not drawn; a kind under --min models is taken along in its
         parent's group, else in its smallest sibling's, while that stays
@@ -94,6 +95,13 @@ const flag = (name, fallback) => {
   return i === -1 ? fallback : args[i + 1];
 };
 const has = (name) => args.includes(`--${name}`);
+const shuffle = (list) => {
+  for (let i = list.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [list[i], list[j]] = [list[j], list[i]];
+  }
+  return list;
+};
 const list = (name) => flag(name)?.split(',').map((s) => s.trim()).filter(Boolean) ?? [];
 
 if (!command || has('help')) {
@@ -296,10 +304,7 @@ async function pick() {
       }
   } else {
     const pool = [...groups.keys()].filter((group) => kitsOf(group) >= minKits);
-    for (let i = pool.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [pool[i], pool[j]] = [pool[j], pool[i]];
-    }
+    shuffle(pool);
     pool.sort((a, b) => (last.get(a) ?? '').localeCompare(last.get(b) ?? ''));
     kinds = pool.slice(0, count);
     console.log(`${pool.length} kinds in the pool, ${pool.filter((g) => !last.has(g)).length} never picked`);
@@ -324,15 +329,17 @@ async function pick() {
   const tasks = kinds.map((kind) => async () => {
     const dir = join(out, kind);
     const n = modelsOf(kind).length;
-    const chunk = n > perSheet ? Math.ceil(n / Math.ceil(n / perSheet)) : 0;
-    await spawn([KIND_SHEET, '--kind', groups.get(kind).join(','), '--out', dir, '--no-render', '--no-glb-lint', ...(chunk ? ['--chunk', String(chunk)] : ['--no-chunks'])]);
+    await spawn([KIND_SHEET, '--kind', groups.get(kind).join(','), '--out', dir, '--no-render', '--no-glb-lint', '--no-chunks']);
     const dossier = readJson(join(dir, 'dossier.json'));
-    const sources = dossier.chunks.length ? dossier.chunks.map((c) => [c.name, join(dir, 'src', c.name), c.models]) : [['c01', join(dir, 'src'), dossier.models.map((m) => m.id)]];
+    const order = shuffle(dossier.models.map((m) => m.id));
+    const size = Math.ceil(n / Math.ceil(n / perSheet));
     const sheets = [];
-    for (const [name, src, ids] of sources) {
+    for (let i = 0; i < order.length; i += size) {
+      const name = `c${String(sheets.length + 1).padStart(2, '0')}`;
+      const ids = order.slice(i, i + size);
       const target = join(dir, 'sheets', name);
       if (!has('no-render')) {
-        await spawn([RENDER, src, '--out', target, '--modes', 'pbr', '--views', 'iso', '--sheet', '--sheet-only']);
+        await spawn([RENDER, ...ids.map((id) => join(dir, 'src', `${id.replace('/', '__')}.glb`)), '--out', target, '--modes', 'pbr', '--views', 'iso', '--sheet', '--sheet-only']);
         const made = existsSync(join(target, 'sheet.png')) ? 'sheet.png' : readdirSync(target).find((f) => f.endsWith('_sheet.png'));
         renameSync(join(target, made), join(dir, `${name}.png`));
         rmSync(target, { recursive: true, force: true });

@@ -1,14 +1,30 @@
 #!/usr/bin/env node
 import { readdirSync, writeFileSync } from 'node:fs';
-import { readGlb, writeGlb, cross } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb, cross, sub, norm } from '../../catalog/tools/glb.mjs';
 import { load, shells, workfile, ROOT } from './mesh.mjs';
-import { shade } from './shapes.mjs';
+
+function shade(mesh) {
+  const nrm = mesh.pos.map(() => [0, 0, 0]);
+  for (let t = 0; t < mesh.idx.length; t += 3) {
+    const [a, b, c] = [0, 1, 2].map((j) => mesh.pos[mesh.idx[t + j]]);
+    const n = cross(sub(b, a), sub(c, a));
+    for (let j = 0; j < 3; j++) for (let k = 0; k < 3; k++) nrm[mesh.idx[t + j]][k] += n[k];
+  }
+  return { ...mesh, nrm: nrm.map(norm) };
+}
 
 const pieces = new Map();
 const piece = (name) => {
   if (!pieces.has(name)) {
     const { glb, prims } = load(`${ROOT}kits/hardware/${name}.glb`);
-    pieces.set(name, { ...prims[0], ...glb.json.asset.extras.hardware });
+    const p = prims[0], idx = [];
+    for (let t = 0; t < p.idx.length; t += 3) {
+      const [a, b, c] = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]), n = cross(sub(b, a), sub(c, a)), l = Math.hypot(...n);
+      if (l < 1e-10 || (Math.max(a[2], b[2], c[2]) < 0.0005 && n[2] < -0.9 * l)) continue;
+      idx.push(p.idx[t], p.idx[t + 1], p.idx[t + 2]);
+    }
+    const keep = [...new Set(idx)], at = new Map(keep.map((v, i) => [v, i]));
+    pieces.set(name, { ...p, pos: keep.map((v) => p.pos[v]), uv: keep.map((v) => p.uv[v]), idx: idx.map((v) => at.get(v)), ...glb.json.asset.extras.hardware });
   }
   return pieces.get(name);
 };
@@ -37,20 +53,21 @@ export function fit(id, slots) {
   const edits = prims.map((p) => ({ p, gone: new Set(), add: [], parts: shells(p) }));
   for (const slot of slots) {
     let home = edits[0];
+    const now = new Set();
     const [lo, hi] = slot.box ?? [[0, 0, 0], [-1, -1, -1]];
     for (const e of edits) for (const o of e.parts) {
       if (![0, 1, 2].every((k) => o.lo[k] >= lo[k] - 0.001 && o.hi[k] <= hi[k] + 0.001)) continue;
-      for (const v of o.verts) e.gone.add(v);
+      for (const v of o.verts) { e.gone.add(v); now.add(`${edits.indexOf(e)}:${v}`); }
       home = e;
     }
     const ax0 = slot.out[0] ? 0 : 2, dir0 = slot.out[ax0];
     for (const e of edits) {
       if (!slot.box) break;
       const p = e.p, plane = dir0 > 0 ? lo[ax0] : hi[ax0];
-      const hidden = (q) => { for (let t = 0; t < p.idx.length; t += 3) { if (e.gone.has(p.idx[t])) continue; const tri = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]); const [u, w] = ax0 === 0 ? [1, 2] : [0, 1]; const den = (tri[1][u] - tri[0][u]) * (tri[2][w] - tri[0][w]) - (tri[1][w] - tri[0][w]) * (tri[2][u] - tri[0][u]); if (Math.abs(den) < 1e-12) continue; const b = [[tri[1], tri[2]], [tri[2], tri[0]], [tri[0], tri[1]]].map(([a, c]) => ((a[u] - q[u]) * (c[w] - q[w]) - (a[w] - q[w]) * (c[u] - q[u])) / den); if (b.some((x) => x < -1e-6)) continue; const z = b[0] * tri[0][ax0] + b[1] * tri[1][ax0] + b[2] * tri[2][ax0]; if (Math.abs(z - plane) < 0.004) return true; } return false; };
+      const hidden = (q) => { for (const { p, gone } of edits) for (let t = 0; t < p.idx.length; t += 3) { if (gone.has(p.idx[t])) continue; const tri = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]); const [u, w] = ax0 === 0 ? [1, 2] : [0, 1]; const den = (tri[1][u] - tri[0][u]) * (tri[2][w] - tri[0][w]) - (tri[1][w] - tri[0][w]) * (tri[2][u] - tri[0][u]); if (Math.abs(den) < 1e-12) continue; const b = [[tri[1], tri[2]], [tri[2], tri[0]], [tri[0], tri[1]]].map(([a, c]) => ((a[u] - q[u]) * (c[w] - q[w]) - (a[w] - q[w]) * (c[u] - q[u])) / den); if (b.some((x) => x < -1e-6)) continue; const z = b[0] * tri[0][ax0] + b[1] * tri[1][ax0] + b[2] * tri[2][ax0]; if (Math.abs(z - plane) < 0.004) return true; } return false; };
       const face = [];
       for (let t = 0; t < p.idx.length; t += 3) {
-        if (!e.gone.has(p.idx[t])) continue;
+        if (!now.has(`${edits.indexOf(e)}:${p.idx[t]}`)) continue;
         const tri = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]), n = cross(tri[1].map((v, k) => v - tri[0][k]), tri[2].map((v, k) => v - tri[0][k]));
         if (n[ax0] * dir0 > 0.5 * Math.hypot(...n)) face.push(tri);
       }
@@ -64,7 +81,7 @@ export function fit(id, slots) {
         if (dd < gap) { gap = dd; uv = p.uv[i]; }
       }
       if (!uv) continue;
-      const pos = holes.flat().map((v) => v.map((x, k) => (k === ax0 ? plane : x)));
+      const seen = new Set(), pos = holes.map((tri) => tri.map((v) => v.map((x, k) => (k === ax0 ? plane : x)))).filter((tri) => { const k = tri.map((v) => v.map((x) => x.toFixed(4)).join()).sort().join('|'); return !seen.has(k) && seen.add(k); }).flat();
       e.add.push({ pos, idx: pos.map((_, i) => i), uv: pos.map(() => uv), nrm: pos.map(() => slot.out) });
     }
     const kept = edits.flatMap((e) => { const out = []; for (let t = 0; t < e.p.idx.length; t += 3) if (!e.gone.has(e.p.idx[t])) out.push([0, 1, 2].map((j) => e.p.pos[e.p.idx[t + j]])); for (const a of e.add) for (let t = 0; t < a.idx.length; t += 3) out.push([0, 1, 2].map((j) => a.pos[a.idx[t + j]])); return out; });
