@@ -174,11 +174,12 @@ export function settle(id, slots) {
       }
       return 0.4;
     };
-    const fp = footprint(slot);
-    const shift = dirs.map((dir) => {
-      const rel = fp.map((p) => [0, 1, 2].reduce((a, k) => a + (p[k] - slot.at[k]) * dir[k], 0));
-      const lo = Math.min(...rel), hi = Math.max(...rel), a = -walk(dir, -1) + 0.006, b = walk(dir, 1) - 0.006;
-      const s = hi - lo <= b - a ? (lo < a ? a - lo : hi > b ? b - hi : 0) : 0;
+    const room = dirs.map((dir) => [-walk(dir, -1) + 0.006, walk(dir, 1) - 0.006]);
+    const span = (x) => { const fp = footprint(x); return dirs.map((dir) => { const rel = fp.map((p) => [0, 1, 2].reduce((a, k) => a + (p[k] - x.at[k]) * dir[k], 0)); return [Math.min(...rel), Math.max(...rel)]; }); };
+    const fits = (sp) => sp.every(([lo, hi], i) => hi - lo <= room[i][1] - room[i][0]);
+    if (/knob$/.test(slot.piece) && !fits(span(slot))) slot.piece += '-small';
+    const shift = span(slot).map(([lo, hi], i) => {
+      const [a, b] = room[i], s = hi - lo <= b - a ? (lo < a ? a - lo : hi > b ? b - hi : 0) : 0;
       return Math.abs(s) > 0.06 ? 0 : s;
     });
     slot.at = slot.at.map((v, k) => +(v + shift[0] * dirs[0][k] + shift[1] * dirs[1][k]).toFixed(4));
