@@ -129,6 +129,7 @@ export function fit(id, slots) {
         }
       }
     }
+    if (slot.bare) continue;
     const kept = edits.flatMap((e) => { const out = []; for (let t = 0; t < e.p.idx.length; t += 3) if (!e.gone.has(e.p.idx[t])) out.push([0, 1, 2].map((j) => e.p.pos[e.p.idx[t + j]])); for (const a of e.add) for (let t = 0; t < a.idx.length; t += 3) out.push([0, 1, 2].map((j) => a.pos[a.idx[t + j]])); return out; });
     const raw = piece(slot.piece), feet = raw.pos.map((v, i) => [v, i]).filter(([v]) => v[2] < 0.003).map(([, i]) => i);
     const probe = shape(raw, { ...slot, at: [0, 0, 0] }), ax = slot.out[0] ? 0 : 2, dir = slot.out[ax], [u, w] = ax === 0 ? [1, 2] : [0, 1];

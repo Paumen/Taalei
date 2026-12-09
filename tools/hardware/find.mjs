@@ -209,6 +209,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       slots.push({ ...x, out: x.out.map((v) => (v ? -v : 0)), right: x.right.map((v) => (v ? -v : 0)), at: x.at.map((v, j) => (j === k ? +(behind + dir * lift).toFixed(4) : v)), mirror: !x.mirror || undefined });
     }
     for (const x of slots) x.piece = o.piece?.[x.piece] ?? o.piece?.all ?? x.piece;
+    for (const i of o.bare ?? []) slots[i].bare = true;
     for (const x of slots) if (/ring|bar/.test(x.piece)) delete x.mirror;
     if (o.out) for (const x of slots) x.out = o.out;
     space(slots);
