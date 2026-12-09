@@ -236,7 +236,7 @@ Everything touch first.
 
 ## 10. Visuals
 
-**Style.** Low-poly, faceted, flat shaded.
+**Style.** Low-poly. Round parts are smooth shaded; hard edges only at real corners.
 
 **Camera.** Low angle, orbit and zoom. Descends when entering a zone.
 
