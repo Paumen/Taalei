@@ -65,7 +65,7 @@ export function fit(id, slots) {
     const ax0 = slot.out[0] ? 0 : 2, dir0 = slot.out[ax0];
     for (const e of edits) {
       if (!slot.box) break;
-      const p = e.p, plane = dir0 > 0 ? lo[ax0] : hi[ax0];
+      const p = e.p, plane = slot.through ? slot.at[ax0] : dir0 > 0 ? lo[ax0] : hi[ax0];
       const hidden = (q) => { for (const { p, gone } of edits) for (let t = 0; t < p.idx.length; t += 3) { if (gone.has(p.idx[t])) continue; const tri = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]); const [u, w] = ax0 === 0 ? [1, 2] : [0, 1]; const den = (tri[1][u] - tri[0][u]) * (tri[2][w] - tri[0][w]) - (tri[1][w] - tri[0][w]) * (tri[2][u] - tri[0][u]); if (Math.abs(den) < 1e-12) continue; const b = [[tri[1], tri[2]], [tri[2], tri[0]], [tri[0], tri[1]]].map(([a, c]) => ((a[u] - q[u]) * (c[w] - q[w]) - (a[w] - q[w]) * (c[u] - q[u])) / den); if (b.some((x) => x < -1e-6)) continue; const z = b[0] * tri[0][ax0] + b[1] * tri[1][ax0] + b[2] * tri[2][ax0]; if (Math.abs(z - plane) < 0.004) return true; } return false; };
       const face = [];
       for (let t = 0; t < p.idx.length; t += 3) {

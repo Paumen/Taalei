@@ -200,6 +200,13 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       const half = (lo, hi) => { const box = [x.box[0].map((v, j) => (j === k ? lo : v)), x.box[1].map((v, j) => (j === k ? hi : v))]; return { ...x, piece: x.piece.replace('bar', 'handle'), box, at: x.at.map((v, j) => (j === k ? +((lo + hi) / 2).toFixed(4) : v)) }; };
       slots.splice(i, 1, { ...half(x.box[0][k], mid), box: x.box }, half(mid, x.box[1][k]));
     }
+    for (const x of slots.filter((x) => /door|gate/.test(kinds.get(id)) && /lever/.test(x.piece) && x.box)) {
+      const k = x.out.findIndex((v) => v), dir = x.out[k], behind = dir > 0 ? x.box[0][k] : x.box[1][k];
+      if (((x.at[k] - behind) * dir < 0.05 && !o.both) || slots.some((y) => y.out[k] === -dir)) continue;
+      const lift = Math.max(0.005, ((dir > 0 ? x.box[1][k] : x.box[0][k]) - x.at[k]) * dir);
+      x.through = true;
+      slots.push({ ...x, out: x.out.map((v) => (v ? -v : 0)), right: x.right.map((v) => (v ? -v : 0)), at: x.at.map((v, j) => (j === k ? +(behind + dir * lift).toFixed(4) : v)), mirror: !x.mirror || undefined });
+    }
     for (const x of slots) x.piece = o.piece?.[x.piece] ?? o.piece?.all ?? x.piece;
     for (const x of slots) if (/ring|bar/.test(x.piece)) delete x.mirror;
     if (o.out) for (const x of slots) x.out = o.out;
