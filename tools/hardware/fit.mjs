@@ -133,7 +133,7 @@ export function fit(id, slots) {
       }
       const want = [...around].sort((a, b) => b[1] - a[1])[0]?.[0];
       const ranked = [...votes].sort((a, b) => b[1] - a[1]), top = (want && ranked.find(([k]) => cell(k.split(',').map(Number)) === want)?.[0]) ?? ranked[0][0];
-      const uv = near.filter(([, q]) => cellOf(q) === top).sort((a, b) => a[0] - b[0])[0][1];
+      const uv = slot.uv ?? near.filter(([, q]) => cellOf(q) === top).sort((a, b) => a[0] - b[0])[0][1];
       const grid = []; for (let i = 0; i <= 6; i++) for (let j = 0; j <= 6; j++) grid.push(covered(r0 + ((r1 - r0) * i) / 6, u0 + ((u1 - u0) * j) / 6));
       if (!grid.some(Boolean)) continue;
       [r0, r1] = [r0, r1].map((v) => (covered(v, um) ? v : pull(v, rm, (w) => covered(w, um))));
