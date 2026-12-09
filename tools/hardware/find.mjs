@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { readGlb } from '../../catalog/tools/glb.mjs';
 import { load, shells, workfile, ROOT } from './mesh.mjs';
-import { fit } from './fit.mjs';
+import { fit, footprint } from './fit.mjs';
 
 const WOOD = new Set(['0,0', '1,0', '2,0', '3,0', '8,0', '12,3', '14,3', '14,2']);
 const GOLD = new Set(['6,0']);
@@ -133,6 +133,58 @@ export function space(slots) {
   }
 }
 
+export function settle(id, slots) {
+  const { prims } = load(workfile(id));
+  const m = { pos: [], uv: [], idx: [] };
+  for (const p of prims) { const base = m.pos.length; m.pos.push(...p.pos); m.uv.push(...p.uv); m.idx.push(...p.idx.map((i) => i + base)); }
+  const inBox = (q, b, pad = 0) => [0, 1, 2].every((k) => q[k] >= b[0][k] - pad && q[k] <= b[1][k] + pad);
+  const gone = new Set();
+  for (const o of shells(m)) if (slots.some((x) => x.box && inBox(o.lo, x.box, 0.001) && inBox(o.hi, x.box, 0.001))) for (const v of o.verts) gone.add(v);
+  const cell = (i) => [Math.min(15, Math.floor(m.uv[i][0] * 16)), Math.min(3, Math.floor(m.uv[i][1] * 4))].join();
+  for (const slot of slots) {
+    const out = slot.out, ax = out[0] ? 0 : 2, [u, w] = ax === 0 ? [1, 2] : [0, 1], d0 = slot.at[ax] * out[ax];
+    const probe = (q) => {
+      let best = null;
+      for (let t = 0; t < m.idx.length; t += 3) {
+        if (gone.has(m.idx[t])) continue;
+        const [a, b, c] = [0, 1, 2].map((j) => m.pos[m.idx[t + j]]);
+        const den = (b[u] - a[u]) * (c[w] - a[w]) - (b[w] - a[w]) * (c[u] - a[u]);
+        if (Math.abs(den) < 1e-12) continue;
+        const k = [[b, c], [c, a], [a, b]].map(([p, r]) => ((p[u] - q[u]) * (r[w] - q[w]) - (p[w] - q[w]) * (r[u] - q[u])) / den);
+        if (k.some((x) => x < -1e-6)) continue;
+        const depth = (k[0] * a[ax] + k[1] * b[ax] + k[2] * c[ax]) * out[ax];
+        if (depth > d0 + 0.05) continue;
+        if (!best || depth > best.depth) best = { depth, cell: cell(m.idx[t]) };
+      }
+      return best;
+    };
+    const dirs = [[out[2], 0, -out[0]], [0, 1, 0]];
+    const boxes = slots.filter((x) => x.box).map((x) => x.box);
+    const others = slots.filter((x) => x !== slot).map((x) => { const f = footprint(x); return [[0, 1, 2].map((k) => Math.min(...f.map((v) => v[k]))), [0, 1, 2].map((k) => Math.max(...f.map((v) => v[k])))]; });
+    const walk = (dir, sign) => {
+      let base = null;
+      for (let t = 0.003; t < 0.4; t += 0.003) {
+        const q = slot.at.map((v, k) => v + sign * dir[k] * t);
+        if (others.some((b) => inBox(q.map((v, k) => (k === ax ? (b[0][k] + b[1][k]) / 2 : v)), b, 0.012))) return t;
+        if (boxes.some((b) => inBox(q.map((v, k) => (k === ax ? (b[0][k] + b[1][k]) / 2 : v)), b, 0.002))) continue;
+        const h = probe(q);
+        if (!h || Math.abs(h.depth - d0) > 0.003) return t;
+        base ??= h.cell;
+        if (h.cell !== base) return t;
+      }
+      return 0.4;
+    };
+    const fp = footprint(slot);
+    const shift = dirs.map((dir) => {
+      const rel = fp.map((p) => [0, 1, 2].reduce((a, k) => a + (p[k] - slot.at[k]) * dir[k], 0));
+      const lo = Math.min(...rel), hi = Math.max(...rel), a = -walk(dir, -1) + 0.006, b = walk(dir, 1) - 0.006;
+      const s = hi - lo <= b - a ? (lo < a ? a - lo : hi > b ? b - hi : 0) : 0;
+      return Math.abs(s) > 0.06 ? 0 : s;
+    });
+    slot.at = slot.at.map((v, k) => +(v + shift[0] * dirs[0][k] + shift[1] * dirs[1][k]).toFixed(4));
+  }
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
   const kinds = new Map(JSON.parse(readFileSync(`${ROOT}catalog/build/catalog.json`, 'utf8')).models.map((x) => [`${x.kit}/${x.name}`, x.kind]));
   const over = JSON.parse(readFileSync(`${ROOT}tools/hardware/overrides.json`, 'utf8'));
@@ -142,10 +194,16 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     const o = over[id] ?? {};
     if (o.none) { console.log(id, 'none'); continue; }
     const slots = detect(id, kinds.get(id)).filter((g) => g.slot).map((g) => g.slot).filter((x, i) => !o.drop?.includes(i) && (!o.keep || o.keep.includes(x.piece)));
+    for (const [i, axis] of Object.entries(o.split ?? {})) {
+      const x = slots[i], k = axis === 'y' ? 1 : x.out[0] ? 2 : 0, mid = (x.box[0][k] + x.box[1][k]) / 2;
+      const half = (lo, hi) => { const box = [x.box[0].map((v, j) => (j === k ? lo : v)), x.box[1].map((v, j) => (j === k ? hi : v))]; return { ...x, piece: x.piece.replace('bar', 'handle'), box, at: x.at.map((v, j) => (j === k ? +((lo + hi) / 2).toFixed(4) : v)) }; };
+      slots.splice(i, 1, { ...half(x.box[0][k], mid), box: x.box }, half(mid, x.box[1][k]));
+    }
     for (const x of slots) x.piece = o.piece?.[x.piece] ?? o.piece?.all ?? x.piece;
     for (const x of slots) if (/ring|bar/.test(x.piece)) delete x.mirror;
     space(slots);
     for (const x of slots) if (/lever/.test(x.piece) && x.right[1]) { x.right = [x.out[2], 0, -x.out[0]]; if (x.at[0] * x.right[0] + x.at[2] * x.right[2] < 0) x.mirror = true; }
+    settle(id, slots);
     console.log(id, slots.map((x) => x.piece).join(' ') || 'none');
     if (slots.length && !dry) fit(id, slots);
   }
