@@ -275665,29 +275665,30 @@
   {
    "kit": "lpa-home",
    "name": "safe-a",
-   "hash": "62df1c2ca2",
+   "hash": "e1e81f1b88",
    "kind": "obj-container-safe",
    "size": "s",
    "wdh": [
     0.338,
-    0.248,
+    0.21,
     0.167
    ],
-   "tris": 376,
-   "tpu": 1096,
+   "tris": 320,
+   "tpu": 933,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 20368,
-   "vtx": 515,
+   "bytes": 19024,
+   "vtx": 484,
    "grounded": true,
-   "minEdge": 0.001,
-   "minWall": 0.0311,
-   "thick": 0.2282,
-   "avgTri": 0.0011,
-   "anglePct": 84,
-   "pieces": 6,
-   "vpt": 1.37,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0168,
+   "thick": 0.2714,
+   "avgTri": 0.00125,
+   "anglePct": 87,
+   "pieces": 5,
+   "vpt": 1.51,
    "cells": [
     "13,3",
     "15,3"
@@ -275702,9 +275703,13 @@
     "metal-steel"
    ],
    "variant": "lpa-home/safe-a",
-   "thickRel": 1.06,
-   "mark": [
-    "centered"
+   "thickRel": 1.26,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0168 wants min 0.026"
+    }
    ]
   },
   {
@@ -357897,12 +357902,12 @@
   {
    "kit": "quat-interior",
    "name": "door-glass",
-   "hash": "56c4ade5a1",
+   "hash": "d26abc4457",
    "kind": "str-part-door-single",
    "size": "m",
    "wdh": [
     0.371,
-    0.194,
+    0.187,
     0.85
    ],
    "tris": 1022,
@@ -357910,26 +357915,26 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 37748,
+   "bytes": 37744,
    "vtx": 930,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minWall": 0.0311,
-   "thick": 0.1313,
-   "avgTri": 0.00089,
+   "minEdge": 0,
+   "minWall": 0.0237,
+   "thick": 0.1303,
+   "avgTri": 0.00088,
    "anglePct": 71,
    "pieces": 11,
    "vpt": 0.91,
    "cells": [
     "2,0",
     "3,2",
-    "15,3"
+    "6,0"
    ],
    "colors": [
     "#713e14",
-    "#7a8491",
-    "#b5d5e3"
+    "#b5d5e3",
+    "#f1a63b"
    ],
    "tags": [
     "glass-clear",
@@ -357937,12 +357942,17 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.43,
+   "thickRel": 1.41,
    "lint": [
     {
      "level": "error",
      "check": "palette",
-     "text": "metal-iron-dark wants slate, has chestnut glass nickel"
+     "text": "metal-iron-dark wants slate, has chestnut glass amber"
+    },
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0237 wants min 0.026"
     }
    ]
   },
@@ -358991,7 +359001,7 @@
   {
    "kit": "quat-interior",
    "name": "kitchen-stove",
-   "hash": "820960c846",
+   "hash": "8aa0fdfba5",
    "kind": "obj-device-appliance-oven",
    "size": "m",
    "wdh": [
@@ -358999,36 +359009,38 @@
     0.429,
     0.503
    ],
-   "tris": 668,
-   "tpu": 1948,
+   "tris": 948,
+   "tpu": 2764,
    "mat": 1,
-   "bands": 5,
+   "bands": 6,
    "calls": 1,
-   "bytes": 32468,
-   "vtx": 830,
+   "bytes": 38700,
+   "vtx": 972,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
+   "minEdge": 0.002,
    "minTube": 0,
-   "minWall": 0.0168,
+   "minWall": 0.0166,
    "thick": 0.2534,
-   "avgTri": 0.00262,
+   "avgTri": 0.00184,
    "anglePct": 97,
    "pieces": 13,
-   "vpt": 1.24,
+   "vpt": 1.03,
    "cells": [
     "1,1",
     "15,3",
     "13,3",
     "3,2",
-    "14,3"
+    "14,3",
+    "6,0"
    ],
    "colors": [
     "#21552a",
     "#59534e",
     "#7a8491",
     "#88735f",
-    "#b5d5e3"
+    "#b5d5e3",
+    "#f1a63b"
    ],
    "tags": [
     "glass-clear",
@@ -359039,7 +359051,14 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.06,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G13 bands 6 wants max 5"
+    }
+   ]
   },
   {
    "kit": "quat-interior",
