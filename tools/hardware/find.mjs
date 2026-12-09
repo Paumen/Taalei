@@ -217,6 +217,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (o.right) for (const x of slots) { x.right = o.right; delete x.mirror; }
     if (o.flip) for (const x of slots) x.mirror = !x.mirror || undefined;
     settle(id, slots);
+    if (o.shift) for (const x of slots) x.at = x.at.map((v, k) => +(v + o.shift[k]).toFixed(4));
     console.log(id, slots.map((x) => x.piece).join(' ') || 'none');
     if (slots.length && !dry) fit(id, slots);
   }
