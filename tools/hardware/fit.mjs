@@ -77,8 +77,8 @@ export function fit(id, slots) {
       if (!holes.length) continue;
       const mid = [0, 1, 2].map((k) => (lo[k] + hi[k]) / 2);
       let uv = null, gap = Infinity;
-      for (let i = 0; i < p.pos.length; i++) {
-        if (e.gone.has(i) || Math.abs(p.pos[i][ax0] - plane) > 0.004 || p.nrm[i][ax0] * dir0 < 0.7) continue;
+      for (const { p, gone } of edits) for (let i = 0; i < p.pos.length; i++) {
+        if (gone.has(i) || Math.abs(p.pos[i][ax0] - plane) > 0.004 || p.nrm[i][ax0] * dir0 < 0.7) continue;
         const dd = Math.hypot(...[0, 1, 2].map((k) => (k === ax0 ? 0 : p.pos[i][k] - mid[k])));
         if (dd < gap) { gap = dd; uv = p.uv[i]; }
       }

@@ -87,7 +87,7 @@ export function detect(id, kind = '') {
     if (bar && /fridge|freezer/.test(kind) && w > h && ps[ax] >= 0.045 && long < 0.16) return { ...res, cell: key, slot: { piece: 'steel-lever', ...slot, right: across, ...(-across[side] * Math.sign((lo[side] + hi[side]) / 2 - pc[side]) < 0 ? { mirror: true } : {}) } };
     if (bar) return { ...res, cell: key, slot: { piece: long >= 0.2 || (/oven|stove|barbecue|grill/.test(kind) && w > h && long >= 0.15) ? 'steel-bar' : `${material}-handle`, ...slot, right: h > w ? up : across } };
     if (long > 0.09) return { ...res, skip: 'panel' };
-    if (/obj-device/.test(kind) || ps[ax] < 0.5 * long) return { ...res, skip: 'button' };
+    if (/obj-device/.test(kind) || ps[ax] < 0.5 * long) return { ...res, skip: 'button', cell: key, as: { piece: `${material}-knob`, ...slot, box: [round(g.lo.map((v) => v - 0.015)), round(g.hi.map((v) => v + 0.015))], right: across } };
     return { ...res, cell: key, slot: { piece: `${material}-knob`, ...slot, right: across } };
   });
   for (const d of DIRS) {
@@ -194,7 +194,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (readGlb(workfile(id)).json.asset.extras?.hardware?.length && !force) continue;
     const o = over[id] ?? {};
     if (o.none) { console.log(id, 'none'); continue; }
-    const slots = detect(id, kinds.get(id)).filter((g) => g.slot).map((g) => g.slot).filter((x, i) => !o.drop?.includes(i) && (!o.keep || o.keep.includes(x.piece)));
+    const slots = detect(id, kinds.get(id)).map((g) => g.slot ?? (o.buttons && g.skip === 'button' ? { ...g.as, piece: o.buttons } : null)).filter(Boolean).filter((x, i) => !o.drop?.includes(i) && (!o.keep || o.keep.includes(x.piece)));
     for (const [i, axis] of Object.entries(o.split ?? {})) {
       const x = slots[i], k = axis === 'y' ? 1 : x.out[0] ? 2 : 0, mid = (x.box[0][k] + x.box[1][k]) / 2;
       const half = (lo, hi) => { const box = [x.box[0].map((v, j) => (j === k ? lo : v)), x.box[1].map((v, j) => (j === k ? hi : v))]; return { ...x, piece: x.piece.replace('bar', 'handle'), box, at: x.at.map((v, j) => (j === k ? +((lo + hi) / 2).toFixed(4) : v)) }; };
@@ -202,6 +202,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     }
     for (const x of slots) x.piece = o.piece?.[x.piece] ?? o.piece?.all ?? x.piece;
     for (const x of slots) if (/ring|bar/.test(x.piece)) delete x.mirror;
+    if (o.out) for (const x of slots) x.out = o.out;
     space(slots);
     for (const x of slots) if (/lever/.test(x.piece) && x.right[1]) { x.right = [x.out[2], 0, -x.out[0]]; if (x.at[0] * x.right[0] + x.at[2] * x.right[2] < 0) x.mirror = true; }
     settle(id, slots);
