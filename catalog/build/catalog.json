@@ -509,8 +509,8 @@
     "0.4799": 1
    },
    "smooth": {
-    "smooth": 5,
-    "none": 6
+    "smooth": 6,
+    "none": 5
    },
    "kitCheck": {
     "factor": 1.01,
@@ -6025,7 +6025,7 @@
    "name": "taalei-kit",
    "note": "ornament comes from the Scythian Decoration source zip, which has no licence file and no author named; see kits/workfiles/taalei-kit/ornament-LICENSE.txt.",
    "licenseLabel": "CC0",
-   "count": 139,
+   "count": 150,
    "packs": [
     "Scythian Decoration",
     "Taalei"
@@ -6033,7 +6033,7 @@
    "origins": {
     "Taalei": 120,
     "procedureel": 5,
-    "none": 1,
+    "none": 12,
     "KayKit Adventurers": 12,
     "Scythian Decoration": 1
    },
@@ -6041,7 +6041,7 @@
     "1": 19,
     "1.6": 1,
     "0.77": 8,
-    "none": 5,
+    "none": 16,
     "1.382": 1,
     "0.99": 1,
     "1.1": 8,
@@ -6100,12 +6100,12 @@
     "1.595": 1
    },
    "smooth": {
-    "smooth": 130,
+    "smooth": 141,
     "none": 9
    },
    "kitCheck": {
     "factor": 1.07,
-    "kinds": 44
+    "kinds": 45
    }
   },
   {
@@ -26477,7 +26477,7 @@
    "name": "Iron dark",
    "type": "material",
    "description": "Cast iron: cannon and shot, gratings, gates, fences, cooking pots.",
-   "count": 906,
+   "count": 907,
    "parent": "metal"
   },
   {
@@ -26485,7 +26485,7 @@
    "name": "Steel",
    "type": "material",
    "description": "Steel: blades, armour, tableware, tools, and painted or bare metal no other subtype fits.",
-   "count": 2192,
+   "count": 2196,
    "parent": "metal"
   },
   {
@@ -26493,7 +26493,7 @@
    "name": "Gold",
    "type": "material",
    "description": "Gold: bars, nuggets, coins, rings, gold keys and trim.",
-   "count": 323,
+   "count": 326,
    "parent": "metal"
   },
   {
@@ -26692,7 +26692,7 @@
    "name": "Wood dark",
    "type": "material",
    "description": "Dark wood: posts, beams, pillars, frames, masts, shafts and hafts.",
-   "count": 1721,
+   "count": 1724,
    "parent": "wood"
   },
   {
@@ -26941,7 +26941,7 @@
    "name": "Object",
    "type": "kind",
    "description": "barrel stand, signboard (freestanding), fire extinguisher",
-   "count": 5205,
+   "count": 5216,
    "color": "#c07c8a"
   },
   {
@@ -27897,7 +27897,7 @@
    "name": "Furnishing",
    "type": "kind",
    "description": "Furnishing with no leaf that fits.",
-   "count": 899,
+   "count": 910,
    "color": "#c07c8a"
   },
   {
@@ -27976,6 +27976,13 @@
    "type": "kind",
    "description": "Ring of greenery, leaves or flowers, hung on a door or wall.",
    "count": 4
+  },
+  {
+   "id": "obj-furnishing-hardware",
+   "name": "Hardware",
+   "type": "kind",
+   "description": "knob, handle, pull, bar handle, door lever, ring pull: pieces fitted on furniture, doors and appliances",
+   "count": 11
   },
   {
    "id": "obj-furnishing-textile",
@@ -31558,7 +31565,7 @@
    "name": "Mounted",
    "type": "tag",
    "description": "Not meant to stand on the ground in a scene: hung from a ceiling, beam or post, fixed to a wall, or set high on a building.",
-   "count": 415
+   "count": 426
   },
   {
    "id": "tba",
@@ -32822,7 +32829,7 @@
    "name": "Small",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 4397,
+   "count": 4408,
    "derived": true
   },
   {
@@ -33339,6 +33346,7 @@
   "obj-furnishing-furniture-storage-rack-coat",
   "obj-furnishing-furniture-storage-rack-weapon",
   "obj-furnishing-furniture-storage-shelf",
+  "obj-furnishing-hardware",
   "obj-furnishing-light",
   "obj-furnishing-light-lamp-ceiling",
   "obj-furnishing-light-lamp-ceiling-fan",
@@ -35656,6 +35664,12 @@
    "high.max": 0.4,
    "longest.min": 0.05,
    "longest.max": 30,
+   "tpu.max": 5000
+  },
+  "obj-furnishing-hardware": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.35,
    "tpu.max": 5000
   },
   "obj-furnishing-light": {
@@ -51423,12 +51437,12 @@
   {
    "kit": "bedroom",
    "name": "large-drawer",
-   "hash": "72ad247deb",
+   "hash": "e81dcc7ee0",
    "kind": "obj-furnishing-furniture-storage-dresser",
    "size": "s",
    "wdh": [
     0.458,
-    0.222,
+    0.227,
     0.146
    ],
    "tris": 102,
@@ -51440,10 +51454,10 @@
    "vtx": 103,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.007,
+   "minEdge": 0.008,
    "minWall": 0.0199,
-   "thick": 0.1094,
-   "avgTri": 0.00481,
+   "thick": 0.1069,
+   "avgTri": 0.00482,
    "anglePct": 99,
    "pieces": 3,
    "vpt": 1.01,
@@ -75524,11 +75538,11 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "counter-corner",
-   "hash": "aeb3121b20",
+   "hash": "5312953e3a",
    "kind": "obj-furnishing-furniture-counter",
    "size": "s",
    "wdh": [
-    0.466,
+    0.471,
     0.45,
     0.417
    ],
@@ -75543,8 +75557,8 @@
    "centered": true,
    "minEdge": 0.004,
    "minWall": 0.0061,
-   "thick": 0.2416,
-   "avgTri": 0.00602,
+   "thick": 0.2397,
+   "avgTri": 0.00603,
    "anglePct": 99,
    "pieces": 7,
    "vpt": 1.11,
@@ -75564,7 +75578,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 1.24,
+   "thickRel": 1.23,
    "lint": [
     {
      "level": "warning",
@@ -75967,7 +75981,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "dresser-tall",
-   "hash": "f041d6f154",
+   "hash": "0305383b20",
    "kind": "obj-furnishing-furniture-storage-dresser",
    "size": "m",
    "wdh": [
@@ -75980,13 +75994,13 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 35552,
+   "bytes": 35544,
    "vtx": 908,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0112,
-   "thick": 0.2925,
+   "thick": 0.2921,
    "avgTri": 0.0068,
    "anglePct": 99,
    "pieces": 9,
@@ -76021,7 +76035,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "dresser-wide",
-   "hash": "2a203698cc",
+   "hash": "7faf7be686",
    "kind": "obj-furnishing-furniture-storage-dresser",
    "size": "m",
    "wdh": [
@@ -76034,13 +76048,13 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 35948,
+   "bytes": 35924,
    "vtx": 906,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0112,
-   "thick": 0.3012,
+   "thick": 0.3007,
    "avgTri": 0.00668,
    "anglePct": 99,
    "pieces": 9,
@@ -76075,7 +76089,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "dresser",
-   "hash": "dc788cbd49",
+   "hash": "3ee29b53ee",
    "kind": "obj-furnishing-furniture-storage-dresser",
    "size": "s",
    "wdh": [
@@ -76088,13 +76102,13 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 22188,
+   "bytes": 22184,
    "vtx": 554,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0112,
-   "thick": 0.2478,
+   "thick": 0.2483,
    "avgTri": 0.00633,
    "anglePct": 99,
    "pieces": 5,
@@ -78154,12 +78168,12 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "tv-stand",
-   "hash": "9a62b58ae6",
+   "hash": "5849e75fdd",
    "kind": "obj-furnishing-furniture-storage-dresser",
    "size": "s",
    "wdh": [
     0.45,
-    0.398,
+    0.399,
     0.315
    ],
    "tris": 504,
@@ -78167,14 +78181,14 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 21676,
+   "bytes": 21680,
    "vtx": 530,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0224,
    "minWall": 0.0112,
-   "thick": 0.1669,
+   "thick": 0.1666,
    "avgTri": 0.0032,
    "anglePct": 99,
    "pieces": 7,
@@ -78303,7 +78317,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.2
   },
   {
    "kit": "fs-house",
@@ -91794,8 +91808,23 @@
     "metal-iron-mid",
     "wood-dark"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0092,
+     "view": "90/20",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 1.29,
    "lint": [
+    {
+     "level": "error",
+     "check": "backface",
+     "text": "0.9% of view 90/20 over 0.5%: open 100.0%"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -97308,12 +97337,12 @@
   {
    "kit": "household",
    "name": "cabinet",
-   "hash": "17ffc8ea76",
+   "hash": "7c7e8078ee",
    "kind": "obj-furnishing-furniture-storage-cabinet",
    "size": "m",
    "wdh": [
     0.6,
-    0.395,
+    0.4,
     0.593
    ],
    "tris": 334,
@@ -97325,8 +97354,8 @@
    "vtx": 422,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.007,
-   "minWall": 0.035,
+   "minEdge": 0.008,
+   "minWall": 0.0395,
    "thick": 0.2064,
    "avgTri": 0.00523,
    "anglePct": 81,
@@ -98118,12 +98147,12 @@
   {
    "kit": "household",
    "name": "dresser",
-   "hash": "5d9bb07743",
+   "hash": "8aaab9debc",
    "kind": "obj-furnishing-furniture-storage-dresser",
    "size": "m",
    "wdh": [
     0.75,
-    0.273,
+    0.274,
     0.48
    ],
    "tris": 918,
@@ -98131,7 +98160,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 35052,
+   "bytes": 35056,
    "vtx": 841,
    "grounded": true,
    "centered": true,
@@ -107973,7 +108002,7 @@
    "kit": "isa-bathroom",
    "collection": "isa-tt",
    "name": "sink-cabinet",
-   "hash": "0d13496f10",
+   "hash": "6136671a82",
    "kind": "obj-furnishing-bathroom-sink",
    "size": "m",
    "wdh": [
@@ -107992,7 +108021,7 @@
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0332,
-   "minWall": 0.0141,
+   "minWall": 0.0148,
    "thick": 0.155,
    "avgTri": 0.00104,
    "anglePct": 67,
@@ -113126,7 +113155,7 @@
     "wood-mid"
    ],
    "variant": "isa-kitchen/wall-cabinet",
-   "thickRel": 1.41
+   "thickRel": 1.42
   },
   {
    "kit": "isa-kitchen",
@@ -122158,7 +122187,7 @@
   {
    "kit": "jb-kitchen",
    "name": "sink",
-   "hash": "57ff25c494",
+   "hash": "f359001771",
    "kind": "obj-furnishing-furniture-counter-sink",
    "size": "m",
    "wdh": [
@@ -143482,7 +143511,7 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "cabinet-corner-half",
-   "hash": "632b4fb8f5",
+   "hash": "f5f5c4a1de",
    "kind": "obj-furnishing-furniture-storage-cabinet-wall",
    "size": "m",
    "wdh": [
@@ -143495,12 +143524,12 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 10768,
+   "bytes": 10764,
    "vtx": 242,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0425,
+   "minWall": 0.0431,
    "thick": 0.1709,
    "avgTri": 0.007,
    "anglePct": 99,
@@ -143534,7 +143563,7 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "cabinet-corner",
-   "hash": "6dd22d7da3",
+   "hash": "a66d621aa5",
    "kind": "obj-furnishing-furniture-storage-cabinet-wall",
    "size": "m",
    "wdh": [
@@ -143547,14 +143576,14 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 10632,
+   "bytes": 10628,
    "vtx": 238,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0425,
+   "minWall": 0.0431,
    "thick": 0.2047,
-   "avgTri": 0.01203,
+   "avgTri": 0.01204,
    "anglePct": 99,
    "pieces": 7,
    "vpt": 1.08,
@@ -143586,12 +143615,12 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "cabinet-half",
-   "hash": "69cc16e2e5",
+   "hash": "48df335856",
    "kind": "obj-furnishing-furniture-storage-cabinet-wall",
    "size": "m",
    "wdh": [
     0.6,
-    0.334,
+    0.335,
     0.3
    ],
    "tris": 204,
@@ -143599,13 +143628,13 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 9704,
+   "bytes": 9688,
    "vtx": 212,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0425,
-   "thick": 0.2948,
+   "minWall": 0.0431,
+   "thick": 0.2941,
    "avgTri": 0.00559,
    "anglePct": 99,
    "pieces": 6,
@@ -143638,12 +143667,12 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "cabinet",
-   "hash": "ea958783b4",
+   "hash": "e76157dbf3",
    "kind": "obj-furnishing-furniture-storage-cabinet-wall",
    "size": "m",
    "wdh": [
     0.6,
-    0.334,
+    0.335,
     0.6
    ],
    "tris": 192,
@@ -143651,12 +143680,12 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 9172,
+   "bytes": 9160,
    "vtx": 198,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0425,
+   "minWall": 0.0431,
    "thick": 0.1928,
    "avgTri": 0.00891,
    "anglePct": 99,
@@ -143677,7 +143706,7 @@
     "wood-mid"
    ],
    "variant": "kay-food/cabinet",
-   "thickRel": 0.86,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "error",
@@ -143820,12 +143849,12 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "counter-a",
-   "hash": "0d435e0d65",
+   "hash": "b4eb0aa629",
    "kind": "obj-furnishing-furniture-counter",
    "size": "m",
    "wdh": [
     0.6,
-    0.634,
+    0.635,
     0.41
    ],
    "tris": 228,
@@ -143838,9 +143867,9 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0425,
-   "thick": 0.2118,
-   "avgTri": 0.00844,
+   "minWall": 0.0431,
+   "thick": 0.2122,
+   "avgTri": 0.00845,
    "anglePct": 97,
    "pieces": 6,
    "vpt": 1.14,
@@ -143860,18 +143889,18 @@
     "wood-mid"
    ],
    "variant": "kay-food/counter-a",
-   "thickRel": 1.08
+   "thickRel": 1.09
   },
   {
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "counter-b",
-   "hash": "135f05b130",
+   "hash": "8a52740bcb",
    "kind": "obj-furnishing-furniture-counter",
    "size": "m",
    "wdh": [
     0.6,
-    0.634,
+    0.635,
     0.41
    ],
    "tris": 228,
@@ -143879,14 +143908,14 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 11012,
+   "bytes": 11008,
    "vtx": 248,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0425,
-   "thick": 0.2122,
-   "avgTri": 0.00843,
+   "minWall": 0.0431,
+   "thick": 0.2127,
+   "avgTri": 0.00844,
    "anglePct": 98,
    "pieces": 6,
    "vpt": 1.09,
@@ -144052,12 +144081,12 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "counter-sink",
-   "hash": "2a5f84c55b",
+   "hash": "6d27751069",
    "kind": "obj-furnishing-furniture-counter-sink",
    "size": "m",
    "wdh": [
     0.6,
-    0.634,
+    0.635,
     0.59
    ],
    "tris": 746,
@@ -144071,7 +144100,7 @@
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0253,
-   "thick": 0.178,
+   "thick": 0.1782,
    "avgTri": 0.00299,
    "anglePct": 88,
    "pieces": 11,
@@ -152656,12 +152685,12 @@
    "kit": "kay-furniture",
    "collection": "kay-interior",
    "name": "cabinet-medium",
-   "hash": "9569293e8d",
+   "hash": "00083d8aca",
    "kind": "obj-furnishing-furniture-storage-dresser",
    "size": "m",
    "wdh": [
     0.6,
-    0.334,
+    0.335,
     0.3
    ],
    "tris": 510,
@@ -152669,15 +152698,15 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 26732,
+   "bytes": 26744,
    "vtx": 677,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0299,
    "minWall": 0.0299,
-   "thick": 0.2407,
-   "avgTri": 0.00219,
+   "thick": 0.2404,
+   "avgTri": 0.0022,
    "anglePct": 95,
    "pieces": 12,
    "vpt": 1.33,
@@ -152749,12 +152778,12 @@
    "kit": "kay-furniture",
    "collection": "kay-interior",
    "name": "cabinet-small",
-   "hash": "090839c64f",
+   "hash": "539c523984",
    "kind": "obj-furnishing-furniture-table-side",
    "size": "s",
    "wdh": [
     0.3,
-    0.334,
+    0.335,
     0.3
    ],
    "tris": 414,
@@ -152762,16 +152791,16 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 24068,
+   "bytes": 24060,
    "vtx": 618,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0572,
    "minWall": 0.0299,
-   "thick": 0.2121,
+   "thick": 0.2133,
    "avgTri": 0.0015,
-   "anglePct": 94,
+   "anglePct": 93,
    "pieces": 14,
    "vpt": 1.49,
    "cells": [
@@ -152788,7 +152817,7 @@
     "wood-mid"
    ],
    "variant": "kay-furniture/cabinet-medium",
-   "thickRel": 1.15
+   "thickRel": 1.16
   },
   {
    "kit": "kay-furniture",
@@ -207524,12 +207553,12 @@
   {
    "kit": "ken-furniture",
    "name": "bathroom-cabinet",
-   "hash": "3f1f173af7",
+   "hash": "16955192e5",
    "kind": "obj-furnishing-furniture-storage-cabinet-wall",
    "size": "s",
    "wdh": [
-    0.268,
-    0.195,
+    0.269,
+    0.201,
     0.368
    ],
    "tris": 136,
@@ -207540,11 +207569,10 @@
    "bytes": 7404,
    "vtx": 153,
    "grounded": true,
-   "centered": true,
-   "minEdge": 0.007,
+   "minEdge": 0.008,
    "minWall": 0.0304,
-   "thick": 0.2322,
-   "avgTri": 0.00517,
+   "thick": 0.231,
+   "avgTri": 0.00518,
    "anglePct": 85,
    "pieces": 2,
    "vpt": 1.13,
@@ -207567,7 +207595,10 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.04,
+   "mark": [
+    "centered"
+   ]
   },
   {
    "kit": "ken-furniture",
@@ -209129,7 +209160,7 @@
   {
    "kit": "ken-furniture",
    "name": "desk-corner",
-   "hash": "df54228263",
+   "hash": "f45af622c4",
    "kind": "obj-furnishing-furniture-table-desk",
    "size": "m",
    "wdh": [
@@ -209149,7 +209180,7 @@
    "minEdge": 0.007,
    "minWall": 0.0616,
    "thick": 0.0699,
-   "avgTri": 0.01153,
+   "avgTri": 0.01154,
    "anglePct": 69,
    "pieces": 6,
    "vpt": 1.44,
@@ -209941,8 +209972,23 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-cabinet-upper",
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0069,
+     "view": "180/50",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 0.94,
    "lint": [
+    {
+     "level": "error",
+     "check": "backface",
+     "text": "0.7% of view 180/50 over 0.5%: open 100.0%"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -209995,7 +210041,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-cabinet-upper",
-   "thickRel": 1.27
+   "thickRel": 1.28
   },
   {
    "kit": "ken-furniture",
@@ -210366,7 +210412,24 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.05
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0074,
+     "view": "45/20",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
+   "thickRel": 1.05,
+   "lint": [
+    {
+     "level": "error",
+     "check": "backface",
+     "text": "0.7% of view 45/20 over 0.5%: open 100.0%"
+    }
+   ]
   },
   {
    "kit": "ken-furniture",
@@ -216441,12 +216504,12 @@
   {
    "kit": "ken-holiday",
    "name": "cabin-door",
-   "hash": "4e3e31868e",
+   "hash": "80dfc0560d",
    "kind": "str-part-wall-unit-doorway",
    "size": "m",
    "wdh": [
     0.991,
-    0.198,
+    0.199,
     0.992
    ],
    "tris": 347,
@@ -216574,7 +216637,7 @@
   {
    "kit": "ken-holiday",
    "name": "cabin-overhang-door",
-   "hash": "c3a05e3ce7",
+   "hash": "b451579688",
    "kind": "str-part-wall-unit-doorway",
    "size": "m",
    "wdh": [
@@ -222486,12 +222549,12 @@
    "kit": "ken-modular",
    "collection": "ken-city",
    "name": "door-brown-glass",
-   "hash": "3d894294d6",
+   "hash": "4125c3b85b",
    "kind": "str-part-door-single",
    "size": "m",
    "wdh": [
     0.325,
-    0.164,
+    0.165,
     0.65
    ],
    "tris": 140,
@@ -222499,7 +222562,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 6176,
+   "bytes": 6168,
    "vtx": 114,
    "grounded": true,
    "centered": true,
@@ -222532,12 +222595,12 @@
    "kit": "ken-modular",
    "collection": "ken-city",
    "name": "door-brown-window",
-   "hash": "e2854fccd9",
+   "hash": "aaefb05061",
    "kind": "str-part-door-single",
    "size": "m",
    "wdh": [
     0.325,
-    0.164,
+    0.165,
     0.65
    ],
    "tris": 140,
@@ -222545,14 +222608,14 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 6176,
+   "bytes": 6172,
    "vtx": 114,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0324,
    "thick": 0.1321,
-   "avgTri": 0.00422,
+   "avgTri": 0.00423,
    "anglePct": 98,
    "pieces": 3,
    "vpt": 0.81,
@@ -274290,7 +274353,7 @@
   {
    "kit": "lpa-home",
    "name": "desk",
-   "hash": "3c53c5e732",
+   "hash": "08ecdcfce7",
    "kind": "obj-furnishing-furniture-table-desk",
    "size": "m",
    "wdh": [
@@ -274310,7 +274373,7 @@
    "minEdge": 0.001,
    "minTube": 0.0739,
    "minWall": 0.0312,
-   "thick": 0.1449,
+   "thick": 0.1447,
    "avgTri": 0.00238,
    "anglePct": 79,
    "pieces": 11,
@@ -274372,7 +274435,24 @@
     "plastic",
     "tba"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0152,
+     "view": "315/50",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 1.03,
+   "lint": [
+    {
+     "level": "error",
+     "check": "backface",
+     "text": "1.5% of view 315/50 over 0.5%: open 100.0%"
+    }
+   ],
    "mark": [
     "centered"
    ]
@@ -274380,7 +274460,7 @@
   {
    "kit": "lpa-home",
    "name": "dresser",
-   "hash": "1889c2e6db",
+   "hash": "a0ccedd015",
    "kind": "obj-furnishing-furniture-storage-dresser",
    "size": "m",
    "wdh": [
@@ -274400,7 +274480,7 @@
    "minEdge": 0.001,
    "minWall": 0.014,
    "thick": 0.2732,
-   "avgTri": 0.00332,
+   "avgTri": 0.00333,
    "anglePct": 87,
    "pieces": 16,
    "vpt": 1.55,
@@ -275327,12 +275407,12 @@
   {
    "kit": "lpa-home",
    "name": "nightstand",
-   "hash": "d1393b8d7b",
+   "hash": "ef59b61234",
    "kind": "obj-furnishing-furniture-table-side",
    "size": "s",
    "wdh": [
     0.334,
-    0.361,
+    0.362,
     0.303
    ],
    "tris": 500,
@@ -275346,8 +275426,8 @@
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0137,
-   "thick": 0.2537,
-   "avgTri": 0.00381,
+   "thick": 0.2542,
+   "avgTri": 0.00382,
    "anglePct": 86,
    "pieces": 8,
    "vpt": 0.57,
@@ -276165,7 +276245,24 @@
     "modern",
     "tba"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0032,
+     "view": "0/50",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 1.08,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.3% of view 0/50 over 0.2%: open 100.0%"
+    }
+   ],
    "mark": [
     "centered"
    ]
@@ -277000,12 +277097,12 @@
   {
    "kit": "lpa-home",
    "name": "wardrobe-a",
-   "hash": "83ea65dd49",
+   "hash": "072cbafe70",
    "kind": "obj-furnishing-furniture-storage-cabinet",
    "size": "m",
    "wdh": [
     0.35,
-    0.32,
+    0.321,
     0.88
    ],
    "tris": 410,
@@ -277043,12 +277140,12 @@
   {
    "kit": "lpa-home",
    "name": "wardrobe-b",
-   "hash": "a29d966ff1",
+   "hash": "40f1446a7b",
    "kind": "obj-furnishing-furniture-storage-cabinet",
    "size": "m",
    "wdh": [
     0.63,
-    0.32,
+    0.321,
     0.88
    ],
    "tris": 556,
@@ -291058,6 +291155,23 @@
     "comp",
     "m3",
     "metal-iron-dark"
+   ],
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.0241,
+     "view": "0/-89.9",
+     "causes": {
+      "inverted": 1
+     }
+    }
+   ],
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "2.4% of view 0/-89.9 over 0.5%: inverted 100.0%"
+    }
    ]
   },
   {
@@ -291584,12 +291698,12 @@
   {
    "kit": "m3-base",
    "name": "chest-of-drawers-01",
-   "hash": "0f937a90db",
+   "hash": "98e2c618b9",
    "kind": "obj-furnishing-furniture-storage-dresser",
    "size": "m",
    "wdh": [
     0.928,
-    0.437,
+    0.442,
     0.944
    ],
    "tris": 684,
@@ -291601,11 +291715,11 @@
    "vtx": 745,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.007,
+   "minEdge": 0.008,
    "minTube": 0.0781,
    "minWall": 0.0581,
-   "thick": 0.1784,
-   "avgTri": 0.01401,
+   "thick": 0.1783,
+   "avgTri": 0.01402,
    "anglePct": 64,
    "pieces": 19,
    "vpt": 1.09,
@@ -295751,7 +295865,24 @@
     "wood-mid"
    ],
    "variant": "m3-base/door-01",
-   "thickRel": 0.93
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0021,
+     "view": "90/20",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
+   "thickRel": 0.93,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.2% of view 90/20 over 0.2%: open 100.0%"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -297036,12 +297167,29 @@
     "modern",
     "plastic"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0231,
+     "view": "0/50",
+     "causes": {
+      "open": 0.32,
+      "inverted": 0.5,
+      "inside-out": 0.18
+     }
+    }
+   ],
    "thickRel": 1.41,
    "lint": [
     {
      "level": "error",
      "check": "palette",
      "text": "plastic wants sienna terracotta amber hunter moss azure ivory basalt taupe, has nickel"
+    },
+    {
+     "level": "error",
+     "check": "backface",
+     "text": "2.3% of view 0/50 over 0.5%: inverted 50.0%, open 32.0%, inside-out 18.0%"
     }
    ]
   },
@@ -315717,12 +315865,12 @@
   {
    "kit": "m3-base",
    "name": "rounded-door",
-   "hash": "9b1cefca91",
+   "hash": "cd56d82d92",
    "kind": "str-part-door-single",
    "size": "m",
    "wdh": [
     0.627,
-    0.194,
+    0.195,
     0.911
    ],
    "tris": 1044,
@@ -315730,14 +315878,14 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 41228,
+   "bytes": 41232,
    "vtx": 1035,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0267,
-   "minWall": 0.0425,
-   "thick": 0.1059,
+   "minWall": 0.0431,
+   "thick": 0.1057,
    "avgTri": 0.00209,
    "anglePct": 42,
    "pieces": 4,
@@ -355079,12 +355227,12 @@
   {
    "kit": "quat-furniture",
    "name": "desk",
-   "hash": "e89d4c6915",
+   "hash": "067bad01ba",
    "kind": "obj-furnishing-furniture-table-desk",
    "size": "m",
    "wdh": [
     0.827,
-    0.409,
+    0.411,
     0.352
    ],
    "tris": 1824,
@@ -355092,14 +355240,14 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 79052,
+   "bytes": 79044,
    "vtx": 2064,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0022,
-   "minWall": 0.0141,
-   "thick": 0.1644,
+   "minWall": 0.0148,
+   "thick": 0.1636,
    "avgTri": 0.00152,
    "anglePct": 86,
    "pieces": 9,
@@ -355120,7 +355268,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.24,
+   "thickRel": 1.23,
    "lint": [
     {
      "level": "warning",
@@ -355287,8 +355435,23 @@
     "wood-dark"
    ],
    "variant": "quat-furniture/door-a",
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0026,
+     "view": "180/20",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 0.81,
    "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.3% of view 180/20 over 0.2%: open 100.0%"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -355299,12 +355462,12 @@
   {
    "kit": "quat-furniture",
    "name": "nightstand",
-   "hash": "4b8761e492",
+   "hash": "3162c56112",
    "kind": "obj-furnishing-furniture-table-side",
    "size": "s",
    "wdh": [
     0.345,
-    0.314,
+    0.316,
     0.301
    ],
    "tris": 1608,
@@ -355312,13 +355475,13 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 80920,
+   "bytes": 80924,
    "vtx": 2172,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0141,
-   "thick": 0.2177,
+   "minWall": 0.0148,
+   "thick": 0.2162,
    "avgTri": 0.00079,
    "anglePct": 85,
    "pieces": 9,
@@ -355339,7 +355502,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.18
   },
   {
    "kit": "quat-furniture",
@@ -358049,12 +358212,12 @@
   {
    "kit": "quat-interior",
    "name": "door-panelled",
-   "hash": "d735806f00",
+   "hash": "0a25c56387",
    "kind": "str-part-door-single",
    "size": "m",
    "wdh": [
     0.409,
-    0.15,
+    0.161,
     0.849
    ],
    "tris": 434,
@@ -358067,9 +358230,9 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
-   "minWall": 0.0355,
-   "thick": 0.124,
-   "avgTri": 0.00203,
+   "minWall": 0.0402,
+   "thick": 0.1241,
+   "avgTri": 0.00204,
    "anglePct": 72,
    "pieces": 3,
    "vpt": 1.17,
@@ -358091,12 +358254,12 @@
   {
    "kit": "quat-interior",
    "name": "door-plain",
-   "hash": "a46a42c073",
+   "hash": "c47ee1cbe3",
    "kind": "str-part-door-single",
    "size": "m",
    "wdh": [
     0.41,
-    0.142,
+    0.153,
     0.85
    ],
    "tris": 196,
@@ -358104,14 +358267,14 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 7704,
+   "bytes": 7700,
    "vtx": 146,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.007,
-   "minWall": 0.035,
-   "thick": 0.1294,
-   "avgTri": 0.00422,
+   "minEdge": 0.008,
+   "minWall": 0.0395,
+   "thick": 0.1179,
+   "avgTri": 0.00424,
    "anglePct": 82,
    "pieces": 3,
    "vpt": 0.74,
@@ -358128,7 +358291,7 @@
     "qua"
    ],
    "variant": "quat-interior/door-panelled",
-   "thickRel": 1.32
+   "thickRel": 1.21
   },
   {
    "kit": "quat-interior",
@@ -358216,7 +358379,24 @@
     "wood-mid"
    ],
    "variant": "quat-interior/dresser-a",
-   "thickRel": 0.86
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0021,
+     "view": "225/50",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
+   "thickRel": 0.86,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.2% of view 225/50 over 0.2%: open 100.0%"
+    }
+   ]
   },
   {
    "kit": "quat-interior",
@@ -359300,12 +359480,12 @@
   {
    "kit": "quat-interior",
    "name": "nightstand-a",
-   "hash": "f8d9ae152c",
+   "hash": "f9166912f5",
    "kind": "obj-furnishing-furniture-table-side",
    "size": "s",
    "wdh": [
     0.304,
-    0.323,
+    0.328,
     0.301
    ],
    "tris": 180,
@@ -359320,8 +359500,8 @@
    "minEdge": 0.007,
    "minTube": 0.0435,
    "minWall": 0.0283,
-   "thick": 0.1197,
-   "avgTri": 0.00441,
+   "thick": 0.1256,
+   "avgTri": 0.00442,
    "anglePct": 79,
    "pieces": 8,
    "vpt": 1.27,
@@ -359339,7 +359519,7 @@
     "wood-dark"
    ],
    "variant": "quat-interior/nightstand-a",
-   "thickRel": 0.65,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "error",
@@ -359351,12 +359531,12 @@
   {
    "kit": "quat-interior",
    "name": "nightstand-b",
-   "hash": "09ed8e1017",
+   "hash": "90e9fc4b80",
    "kind": "obj-furnishing-furniture-table-side",
    "size": "s",
    "wdh": [
     0.348,
-    0.36,
+    0.366,
     0.301
    ],
    "tris": 168,
@@ -359368,11 +359548,11 @@
    "vtx": 205,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.007,
+   "minEdge": 0.008,
    "minTube": 0.0341,
    "minWall": 0.0306,
-   "thick": 0.1566,
-   "avgTri": 0.00443,
+   "thick": 0.1579,
+   "avgTri": 0.00444,
    "anglePct": 77,
    "pieces": 7,
    "vpt": 1.22,
@@ -359390,7 +359570,7 @@
     "wood-dark"
    ],
    "variant": "quat-interior/nightstand-a",
-   "thickRel": 0.85,
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "error",
@@ -359402,12 +359582,12 @@
   {
    "kit": "quat-interior",
    "name": "nightstand-c",
-   "hash": "fc481e0c03",
+   "hash": "83f3f4bca9",
    "kind": "obj-furnishing-furniture-table-side",
    "size": "s",
    "wdh": [
     0.347,
-    0.357,
+    0.362,
     0.301
    ],
    "tris": 264,
@@ -359419,10 +359599,10 @@
    "vtx": 270,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.007,
-   "minWall": 0.035,
-   "thick": 0.2112,
-   "avgTri": 0.00374,
+   "minEdge": 0.008,
+   "minWall": 0.0395,
+   "thick": 0.2108,
+   "avgTri": 0.00375,
    "anglePct": 67,
    "pieces": 8,
    "vpt": 1.02,
@@ -416951,12 +417131,12 @@
    "kit": "rgp-vintage",
    "collection": "rgp",
    "name": "console-table",
-   "hash": "600cf1ffb1",
+   "hash": "6997fe9622",
    "kind": "obj-furnishing-furniture-table-side",
    "size": "s",
    "wdh": [
     0.495,
-    0.247,
+    0.249,
     0.35
    ],
    "tris": 1018,
@@ -421755,12 +421935,12 @@
    "kit": "sq-bank",
    "collection": "sq-props",
    "name": "managers-desk",
-   "hash": "cf586e6467",
+   "hash": "fb5712c2a2",
    "kind": "obj-furnishing-furniture-table-desk",
    "size": "m",
    "wdh": [
     0.853,
-    0.456,
+    0.458,
     0.352
    ],
    "tris": 963,
@@ -421774,8 +421954,8 @@
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0659,
-   "minWall": 0.0141,
-   "thick": 0.2002,
+   "minWall": 0.0148,
+   "thick": 0.1993,
    "avgTri": 0.00251,
    "anglePct": 89,
    "pieces": 17,
@@ -421797,7 +421977,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 1.51
+   "thickRel": 1.5
   },
   {
    "kit": "sq-bank",
@@ -442707,7 +442887,7 @@
   {
    "kit": "styloo-school",
    "name": "principal-desk",
-   "hash": "4ea5aac68f",
+   "hash": "cb3ee84d50",
    "kind": "obj-furnishing-furniture-table-desk",
    "size": "m",
    "wdh": [
@@ -442726,7 +442906,7 @@
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0299,
-   "thick": 0.1928,
+   "thick": 0.1926,
    "avgTri": 0.00274,
    "anglePct": 84,
    "pieces": 9,
@@ -447613,6 +447793,142 @@
   },
   {
    "kit": "taalei-kit",
+   "name": "gold-handle",
+   "hash": "59ede53492",
+   "kind": "obj-furnishing-hardware",
+   "size": "s",
+   "wdh": [
+    0.077,
+    0.027,
+    0.017
+   ],
+   "tris": 238,
+   "tpu": 694,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 7112,
+   "vtx": 135,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.002,
+   "minTube": 0.017,
+   "minWall": 0.014,
+   "thick": 0.2146,
+   "avgTri": 0.00002,
+   "anglePct": 10,
+   "pieces": 1,
+   "vpt": 0.57,
+   "cells": [
+    "6,0"
+   ],
+   "colors": [
+    "#f1a63b"
+   ],
+   "tags": [
+    "metal-gold",
+    "mounted"
+   ],
+   "thickRel": 1.18
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "gold-knob",
+   "hash": "23f978a88a",
+   "kind": "obj-furnishing-hardware",
+   "size": "s",
+   "wdh": [
+    0.05,
+    0.043,
+    0.05
+   ],
+   "tris": 128,
+   "tpu": 373,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 4464,
+   "vtx": 74,
+   "minEdge": 0.002,
+   "minWall": 0.0017,
+   "thick": 0.1795,
+   "avgTri": 0.00006,
+   "anglePct": 26,
+   "pieces": 1,
+   "vpt": 0.58,
+   "cells": [
+    "6,0"
+   ],
+   "colors": [
+    "#f1a63b"
+   ],
+   "tags": [
+    "metal-gold",
+    "mounted"
+   ],
+   "thickRel": 0.99,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0017 wants min 0.005"
+    }
+   ],
+   "mark": [
+    "grounded",
+    "centered"
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "gold-lever",
+   "hash": "c6d5707d98",
+   "kind": "obj-furnishing-hardware",
+   "size": "s",
+   "wdh": [
+    0.123,
+    0.066,
+    0.051
+   ],
+   "tris": 154,
+   "tpu": 449,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 5096,
+   "vtx": 88,
+   "minEdge": 0,
+   "minWall": 0.0035,
+   "thick": 0.145,
+   "avgTri": 0.00011,
+   "anglePct": 32,
+   "pieces": 2,
+   "vpt": 0.57,
+   "cells": [
+    "6,0"
+   ],
+   "colors": [
+    "#f1a63b"
+   ],
+   "tags": [
+    "metal-gold",
+    "mounted"
+   ],
+   "thickRel": 0.8,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0035 wants min 0.005"
+    }
+   ],
+   "mark": [
+    "grounded",
+    "centered"
+   ]
+  },
+  {
+   "kit": "taalei-kit",
    "name": "graduation-cap",
    "hash": "19acf877d1",
    "kind": "obj-equipment-apparel-headgear",
@@ -448213,6 +448529,54 @@
      "check": "measures",
      "text": "G27 minWall 0.0064 wants min 0.026"
     }
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "iron-ring",
+   "hash": "43da9e0756",
+   "kind": "obj-furnishing-hardware",
+   "size": "s",
+   "wdh": [
+    0.087,
+    0.046,
+    0.103
+   ],
+   "tris": 204,
+   "tpu": 595,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 6208,
+   "vtx": 114,
+   "minEdge": 0.004,
+   "minWall": 0.008,
+   "thick": 0.1076,
+   "avgTri": 0.00012,
+   "anglePct": 25,
+   "pieces": 3,
+   "vpt": 0.56,
+   "cells": [
+    "6,1"
+   ],
+   "colors": [
+    "#3a3e4b"
+   ],
+   "tags": [
+    "metal-iron-dark",
+    "mounted"
+   ],
+   "thickRel": 0.59,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.008 wants min 0.01"
+    }
+   ],
+   "mark": [
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -452334,6 +452698,194 @@
   },
   {
    "kit": "taalei-kit",
+   "name": "steel-bar",
+   "hash": "d5a06a1c46",
+   "kind": "obj-furnishing-hardware",
+   "size": "s",
+   "wdh": [
+    0.3,
+    0.058,
+    0.028
+   ],
+   "tris": 96,
+   "tpu": 280,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 3912,
+   "vtx": 62,
+   "grounded": true,
+   "minEdge": 0.006,
+   "minTube": 0.0386,
+   "minWall": 0.0272,
+   "thick": 0.2669,
+   "avgTri": 0.00033,
+   "anglePct": 78,
+   "pieces": 1,
+   "vpt": 0.65,
+   "cells": [
+    "15,3"
+   ],
+   "colors": [
+    "#7a8491"
+   ],
+   "tags": [
+    "metal-steel",
+    "mounted"
+   ],
+   "thickRel": 1.46,
+   "mark": [
+    "centered"
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "steel-handle",
+   "hash": "104f2ff6d5",
+   "kind": "obj-furnishing-hardware",
+   "size": "s",
+   "wdh": [
+    0.09,
+    0.027,
+    0.015
+   ],
+   "tris": 96,
+   "tpu": 280,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 3912,
+   "vtx": 62,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0143,
+   "thick": 0.2402,
+   "avgTri": 0.00005,
+   "anglePct": 66,
+   "pieces": 1,
+   "vpt": 0.65,
+   "cells": [
+    "15,3"
+   ],
+   "colors": [
+    "#7a8491"
+   ],
+   "tags": [
+    "metal-steel",
+    "mounted"
+   ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0021,
+     "view": "135/20",
+     "causes": {
+      "inverted": 0.51,
+      "other": 0.49
+     }
+    }
+   ],
+   "thickRel": 1.32,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.2% of view 135/20 over 0.2%: inverted 51.0%, other 49.0%"
+    }
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "steel-knob",
+   "hash": "2d209c96a3",
+   "kind": "obj-furnishing-hardware",
+   "size": "s",
+   "wdh": [
+    0.05,
+    0.046,
+    0.05
+   ],
+   "tris": 96,
+   "tpu": 280,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 3760,
+   "vtx": 58,
+   "minEdge": 0.008,
+   "minWall": 0.0395,
+   "thick": 0.2102,
+   "avgTri": 0.00007,
+   "anglePct": 6,
+   "pieces": 1,
+   "vpt": 0.6,
+   "cells": [
+    "15,3"
+   ],
+   "colors": [
+    "#7a8491"
+   ],
+   "tags": [
+    "metal-steel",
+    "mounted"
+   ],
+   "thickRel": 1.15,
+   "mark": [
+    "grounded",
+    "centered"
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "steel-lever",
+   "hash": "20f44128bc",
+   "kind": "obj-furnishing-hardware",
+   "size": "s",
+   "wdh": [
+    0.123,
+    0.069,
+    0.058
+   ],
+   "tris": 154,
+   "tpu": 449,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 5100,
+   "vtx": 88,
+   "minEdge": 0.001,
+   "minWall": 0.0076,
+   "thick": 0.1672,
+   "avgTri": 0.00015,
+   "anglePct": 33,
+   "pieces": 2,
+   "vpt": 0.57,
+   "cells": [
+    "15,3"
+   ],
+   "colors": [
+    "#7a8491"
+   ],
+   "tags": [
+    "metal-steel",
+    "mounted"
+   ],
+   "thickRel": 0.92,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0076 wants min 0.01"
+    }
+   ],
+   "mark": [
+    "grounded",
+    "centered"
+   ]
+  },
+  {
+   "kit": "taalei-kit",
    "name": "stepped-pyramid",
    "hash": "5b2f7a91b2",
    "kind": "str-building-religious",
@@ -454378,6 +454930,145 @@
      "check": "measures",
      "text": "G27 minWall 0.0245 wants min 0.026"
     }
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "wood-handle",
+   "hash": "4f9cea94ac",
+   "kind": "obj-furnishing-hardware",
+   "size": "s",
+   "wdh": [
+    0.075,
+    0.033,
+    0.015
+   ],
+   "tris": 96,
+   "tpu": 280,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 3916,
+   "vtx": 62,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0142,
+   "thick": 0.1822,
+   "avgTri": 0.00005,
+   "anglePct": 8,
+   "pieces": 1,
+   "vpt": 0.65,
+   "cells": [
+    "2,0"
+   ],
+   "colors": [
+    "#713e14"
+   ],
+   "tags": [
+    "mounted",
+    "wood-dark"
+   ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.002,
+     "view": "135/20",
+     "causes": {
+      "inverted": 0.77,
+      "other": 0.23
+     }
+    }
+   ],
+   "thickRel": 1,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.2% of view 135/20 over 0.2%: inverted 77.0%, other 23.0%"
+    }
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "wood-knob",
+   "hash": "806a04b388",
+   "kind": "obj-furnishing-hardware",
+   "size": "s",
+   "wdh": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "tris": 64,
+   "tpu": 187,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 3056,
+   "vtx": 42,
+   "minEdge": 0.001,
+   "minWall": 0.0431,
+   "thick": 0.2326,
+   "avgTri": 0.00011,
+   "anglePct": 0,
+   "pieces": 1,
+   "vpt": 0.66,
+   "cells": [
+    "2,0"
+   ],
+   "colors": [
+    "#713e14"
+   ],
+   "tags": [
+    "mounted",
+    "wood-dark"
+   ],
+   "thickRel": 1.28,
+   "mark": [
+    "grounded",
+    "centered"
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "wood-lever",
+   "hash": "4318f117ba",
+   "kind": "obj-furnishing-hardware",
+   "size": "s",
+   "wdh": [
+    0.123,
+    0.069,
+    0.058
+   ],
+   "tris": 154,
+   "tpu": 449,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 5096,
+   "vtx": 88,
+   "minEdge": 0.001,
+   "minWall": 0.012,
+   "thick": 0.1693,
+   "avgTri": 0.00015,
+   "anglePct": 33,
+   "pieces": 2,
+   "vpt": 0.57,
+   "cells": [
+    "2,0"
+   ],
+   "colors": [
+    "#713e14"
+   ],
+   "tags": [
+    "mounted",
+    "wood-dark"
+   ],
+   "thickRel": 0.93,
+   "mark": [
+    "grounded",
+    "centered"
    ]
   },
   {

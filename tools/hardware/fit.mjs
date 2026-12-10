@@ -16,7 +16,7 @@ function shade(mesh) {
 const pieces = new Map();
 const piece = (name) => {
   if (!pieces.has(name)) {
-    const { glb, prims } = load(`${ROOT}kits/hardware/${name}.glb`);
+    const { glb, prims } = load(`${ROOT}kits/workfiles/taalei-kit/${name}.glb`);
     const p = prims[0], idx = [];
     for (let t = 0; t < p.idx.length; t += 3) {
       const [a, b, c] = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]), n = cross(sub(b, a), sub(c, a)), l = Math.hypot(...n);
