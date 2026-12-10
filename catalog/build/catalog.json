@@ -1022,12 +1022,13 @@
     "Household Props 001": 75
    },
    "scales": {
-    "0.72": 68,
+    "0.72": 67,
     "0.7452": 1,
     "0.7056": 1,
     "0.9545": 1,
     "1.16": 1,
     "0.936": 1,
+    "0.8784": 1,
     "0.7655": 1,
     "0.7369": 1
    },
@@ -6038,7 +6039,7 @@
     "Scythian Decoration": 1
    },
    "scales": {
-    "1": 19,
+    "1": 18,
     "1.6": 1,
     "0.77": 8,
     "none": 18,
@@ -6097,6 +6098,7 @@
     "0.65": 3,
     "0.517": 3,
     "0.858": 1,
+    "1.236": 1,
     "1.595": 1
    },
    "smooth": {
@@ -32829,7 +32831,7 @@
    "name": "Small",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 4410,
+   "count": 4408,
    "derived": true
   },
   {
@@ -32837,7 +32839,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 3601,
+   "count": 3603,
    "derived": true
   },
   {
@@ -54051,7 +54053,7 @@
   {
    "kit": "cooking-assets",
    "name": "microwave",
-   "hash": "39613bda30",
+   "hash": "7c6dcae9e1",
    "kind": "obj-device-appliance-kitchen-microwave",
    "size": "s",
    "wdh": [
@@ -54059,22 +54061,22 @@
     0.226,
     0.186
    ],
-   "tris": 636,
-   "tpu": 1854,
+   "tris": 642,
+   "tpu": 1872,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 52948,
-   "vtx": 1482,
+   "bytes": 54176,
+   "vtx": 1500,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0143,
-   "thick": 0.2591,
-   "avgTri": 0.00085,
-   "anglePct": 81,
-   "pieces": 14,
-   "vpt": 2.33,
+   "minWall": 0.0115,
+   "thick": 0.2592,
+   "avgTri": 0.00084,
+   "anglePct": 83,
+   "pieces": 15,
+   "vpt": 2.34,
    "cells": [
     "15,3",
     "3,2",
@@ -54093,7 +54095,14 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.11,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0115 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "cooking-assets",
@@ -54311,7 +54320,7 @@
   {
    "kit": "cooking-assets",
    "name": "oven",
-   "hash": "b6c81fe21a",
+   "hash": "51c3a694cd",
    "kind": "obj-device-appliance-stove-range",
    "size": "m",
    "wdh": [
@@ -54319,31 +54328,29 @@
     0.506,
     0.383
    ],
-   "tris": 1157,
-   "tpu": 3373,
+   "tris": 1195,
+   "tpu": 3484,
    "mat": 1,
-   "bands": 4,
+   "bands": 3,
    "calls": 1,
-   "bytes": 57172,
-   "vtx": 1520,
+   "bytes": 78016,
+   "vtx": 2124,
    "grounded": true,
    "centered": true,
    "minEdge": 0.005,
    "minTube": 0.0059,
    "minWall": 0.0029,
-   "thick": 0.2108,
-   "avgTri": 0.00186,
-   "anglePct": 92,
-   "pieces": 54,
-   "vpt": 1.31,
+   "thick": 0.2109,
+   "avgTri": 0.00181,
+   "anglePct": 93,
+   "pieces": 53,
+   "vpt": 1.78,
    "cells": [
     "15,3",
     "3,2",
-    "6,1",
     "13,3"
    ],
    "colors": [
-    "#3a3e4b",
     "#59534e",
     "#7a8491",
     "#b5d5e3"
@@ -54359,6 +54366,11 @@
    ],
    "thickRel": 0.94,
    "lint": [
+    {
+     "level": "error",
+     "check": "palette",
+     "text": "metal-iron-dark wants slate, has nickel glass basalt"
+    },
     {
      "level": "error",
      "check": "measures",
@@ -55522,34 +55534,34 @@
   {
    "kit": "cooking-assets",
    "name": "stove-b",
-   "hash": "b196dcf43c",
+   "hash": "d24a30e2fb",
    "kind": "obj-device-appliance-stove-range",
    "size": "m",
    "wdh": [
     0.59,
-    0.409,
+    0.394,
     0.172
    ],
-   "tris": 724,
-   "tpu": 2111,
+   "tris": 792,
+   "tpu": 2309,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 34364,
-   "vtx": 894,
+   "bytes": 45996,
+   "vtx": 1226,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.008,
-   "minWall": 0.0125,
-   "thick": 0.1677,
-   "avgTri": 0.00176,
+   "minEdge": 0.006,
+   "minWall": 0.0128,
+   "thick": 0.1741,
+   "avgTri": 0.00159,
    "anglePct": 65,
    "pieces": 26,
-   "vpt": 1.23,
+   "vpt": 1.55,
    "cells": [
-    "6,1",
     "15,3",
-    "13,3"
+    "13,3",
+    "6,1"
    ],
    "colors": [
     "#3a3e4b",
@@ -55565,7 +55577,7 @@
     "scale-small"
    ],
    "variant": "cooking-assets/stove",
-   "thickRel": 0.75
+   "thickRel": 0.77
   },
   {
    "kit": "cooking-assets",
@@ -55612,34 +55624,34 @@
   {
    "kit": "cooking-assets",
    "name": "stove",
-   "hash": "85ac7d9eb6",
+   "hash": "e5f893d716",
    "kind": "obj-device-appliance-stove-range",
    "size": "s",
    "wdh": [
     0.297,
-    0.412,
+    0.406,
     0.172
    ],
-   "tris": 430,
-   "tpu": 1254,
+   "tris": 464,
+   "tpu": 1353,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 21200,
-   "vtx": 538,
+   "bytes": 27024,
+   "vtx": 704,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.008,
-   "minWall": 0.0125,
-   "thick": 0.2021,
-   "avgTri": 0.00161,
+   "minEdge": 0.006,
+   "minWall": 0.0115,
+   "thick": 0.2004,
+   "avgTri": 0.00147,
    "anglePct": 67,
    "pieces": 15,
-   "vpt": 1.25,
+   "vpt": 1.52,
    "cells": [
-    "6,1",
     "15,3",
-    "13,3"
+    "13,3",
+    "6,1"
    ],
    "colors": [
     "#3a3e4b",
@@ -55655,7 +55667,7 @@
     "scale-small"
    ],
    "variant": "cooking-assets/stove",
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "cooking-assets",
@@ -55738,35 +55750,35 @@
   {
    "kit": "cooking-assets",
    "name": "toaster-oven",
-   "hash": "fcb93eb6d3",
+   "hash": "aa4af631d2",
    "kind": "obj-device-appliance-kitchen",
    "size": "s",
    "wdh": [
     0.409,
-    0.275,
+    0.244,
     0.305
    ],
-   "tris": 790,
-   "tpu": 2303,
+   "tris": 794,
+   "tpu": 2315,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 34400,
-   "vtx": 878,
+   "bytes": 39204,
+   "vtx": 1018,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0262,
    "minWall": 0.0067,
-   "thick": 0.2466,
-   "avgTri": 0.00183,
+   "thick": 0.2474,
+   "avgTri": 0.0018,
    "anglePct": 43,
-   "pieces": 24,
-   "vpt": 1.11,
+   "pieces": 25,
+   "vpt": 1.28,
    "cells": [
     "3,2",
-    "13,3",
     "8,0",
+    "13,3",
     "15,3"
    ],
    "colors": [
@@ -55782,7 +55794,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.05
+   "thickRel": 1.06
   },
   {
    "kit": "cooking-assets",
@@ -99548,37 +99560,35 @@
   {
    "kit": "household",
    "name": "safe",
-   "hash": "59bc46dc4a",
+   "hash": "0b1b3c2093",
    "kind": "obj-container-safe",
    "size": "s",
    "wdh": [
-    0.276,
-    0.358,
-    0.276
+    0.337,
+    0.421,
+    0.336
    ],
-   "tris": 416,
-   "tpu": 1213,
+   "tris": 288,
+   "tpu": 840,
    "mat": 1,
-   "bands": 3,
+   "bands": 2,
    "calls": 1,
-   "bytes": 17956,
-   "vtx": 433,
+   "bytes": 17732,
+   "vtx": 441,
    "grounded": true,
    "minEdge": 0.001,
-   "minWall": 0.0084,
-   "thick": 0.2702,
-   "avgTri": 0.00115,
-   "anglePct": 89,
+   "minWall": 0.0115,
+   "thick": 0.2665,
+   "avgTri": 0.00245,
+   "anglePct": 90,
    "pieces": 10,
-   "vpt": 1.04,
+   "vpt": 1.53,
    "cells": [
     "6,1",
-    "15,3",
-    "13,3"
+    "15,3"
    ],
    "colors": [
     "#3a3e4b",
-    "#59534e",
     "#7a8491"
    ],
    "tags": [
@@ -99586,12 +99596,12 @@
     "metal-iron-dark",
     "metal-steel"
    ],
-   "thickRel": 1.25,
+   "thickRel": 1.24,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0084 wants min 0.026"
+     "text": "G27 minWall 0.0115 wants min 0.026"
     }
    ],
    "mark": [
@@ -99778,7 +99788,7 @@
   {
    "kit": "household",
    "name": "stove",
-   "hash": "8db5b5572d",
+   "hash": "07f42209f6",
    "kind": "obj-device-appliance-stove-range",
    "size": "s",
    "wdh": [
@@ -99786,23 +99796,23 @@
     0.423,
     0.465
    ],
-   "tris": 928,
-   "tpu": 2706,
+   "tris": 1088,
+   "tpu": 3172,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 55032,
-   "vtx": 1496,
+   "bytes": 75892,
+   "vtx": 2080,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0376,
    "minWall": 0.0045,
-   "thick": 0.2184,
-   "avgTri": 0.001,
+   "thick": 0.2182,
+   "avgTri": 0.00086,
    "anglePct": 73,
-   "pieces": 31,
-   "vpt": 1.61,
+   "pieces": 35,
+   "vpt": 1.91,
    "cells": [
     "15,3",
     "13,3",
@@ -103333,7 +103343,7 @@
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "bread-oven",
-   "hash": "52f39a2c96",
+   "hash": "7eb7bfc4a8",
    "kind": "obj-device-appliance-oven",
    "size": "m",
    "wdh": [
@@ -103341,23 +103351,23 @@
     0.525,
     0.871
    ],
-   "tris": 1038,
-   "tpu": 2432,
+   "tris": 974,
+   "tpu": 2282,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 46748,
-   "vtx": 1213,
+   "bytes": 64868,
+   "vtx": 1747,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
+   "minEdge": 0.006,
    "minTube": 0.0087,
    "minWall": 0.0276,
-   "thick": 0.2383,
-   "avgTri": 0.00455,
+   "thick": 0.2384,
+   "avgTri": 0.00486,
    "anglePct": 98,
-   "pieces": 38,
-   "vpt": 1.17,
+   "pieces": 44,
+   "vpt": 1.79,
    "cells": [
     "13,3",
     "3,2",
@@ -112047,36 +112057,34 @@
    "kit": "isa-kitchen",
    "collection": "isa-tt",
    "name": "extractor-hood",
-   "hash": "3a9603d40f",
+   "hash": "fe0418fc21",
    "kind": "obj-device-appliance-extractor",
    "size": "m",
    "wdh": [
     0.581,
-    0.465,
+    0.457,
     0.581
    ],
-   "tris": 212,
-   "tpu": 618,
+   "tris": 320,
+   "tpu": 933,
    "mat": 1,
-   "bands": 2,
+   "bands": 1,
    "calls": 1,
-   "bytes": 10084,
-   "vtx": 231,
+   "bytes": 29924,
+   "vtx": 804,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
-   "minWall": 0.029,
+   "minWall": 0.0482,
    "thick": 0.1374,
-   "avgTri": 0.00583,
+   "avgTri": 0.00389,
    "anglePct": 89,
-   "pieces": 4,
-   "vpt": 1.09,
+   "pieces": 10,
+   "vpt": 2.51,
    "cells": [
-    "15,3",
-    "13,3"
+    "15,3"
    ],
    "colors": [
-    "#59534e",
     "#7a8491"
    ],
    "tags": [
@@ -112086,7 +112094,14 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.58,
+   "lint": [
+    {
+     "level": "error",
+     "check": "palette",
+     "text": "plastic wants sienna terracotta amber hunter moss azure ivory basalt taupe, has nickel"
+    }
+   ]
   },
   {
    "kit": "isa-kitchen",
@@ -112686,7 +112701,7 @@
    "kit": "isa-kitchen",
    "collection": "isa-tt",
    "name": "stove",
-   "hash": "ea8b65a891",
+   "hash": "0a6b4a2cd7",
    "kind": "obj-device-appliance-stove-range",
    "size": "m",
    "wdh": [
@@ -112694,23 +112709,23 @@
     0.496,
     0.438
    ],
-   "tris": 1288,
-   "tpu": 3755,
+   "tris": 1280,
+   "tpu": 3732,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 61420,
-   "vtx": 1629,
+   "bytes": 81164,
+   "vtx": 2212,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
    "minTube": 0.0305,
    "minWall": 0.0072,
-   "thick": 0.2299,
+   "thick": 0.2305,
    "avgTri": 0.00208,
-   "anglePct": 89,
-   "pieces": 37,
-   "vpt": 1.26,
+   "anglePct": 90,
+   "pieces": 42,
+   "vpt": 1.73,
    "cells": [
     "5,2",
     "15,3",
@@ -147153,7 +147168,7 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "oven",
-   "hash": "5ebb627008",
+   "hash": "caaf3ce36f",
    "kind": "obj-device-appliance-oven",
    "size": "m",
    "wdh": [
@@ -147161,23 +147176,23 @@
     0.727,
     0.606
    ],
-   "tris": 616,
-   "tpu": 1796,
+   "tris": 678,
+   "tpu": 1977,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 37308,
-   "vtx": 1002,
+   "bytes": 49208,
+   "vtx": 1345,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minTube": 0.0183,
    "minWall": 0.009,
-   "thick": 0.2733,
-   "avgTri": 0.00759,
+   "thick": 0.2734,
+   "avgTri": 0.00691,
    "anglePct": 97,
-   "pieces": 19,
-   "vpt": 1.63,
+   "pieces": 24,
+   "vpt": 1.98,
    "cells": [
     "15,3",
     "3,2",
@@ -148173,31 +148188,31 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "stove-single",
-   "hash": "04ee7790ac",
+   "hash": "94976c195d",
    "kind": "obj-device-appliance-stove-range",
    "size": "m",
    "wdh": [
     0.6,
-    0.686,
+    0.671,
     0.382
    ],
-   "tris": 718,
-   "tpu": 2093,
+   "tris": 802,
+   "tpu": 2338,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 40192,
-   "vtx": 1077,
+   "bytes": 60968,
+   "vtx": 1674,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.008,
+   "minEdge": 0.006,
    "minTube": 0.129,
-   "minWall": 0.0114,
-   "thick": 0.2176,
-   "avgTri": 0.00382,
-   "anglePct": 88,
-   "pieces": 25,
-   "vpt": 1.5,
+   "minWall": 0.0123,
+   "thick": 0.2189,
+   "avgTri": 0.00338,
+   "anglePct": 89,
+   "pieces": 29,
+   "vpt": 2.09,
    "cells": [
     "8,0",
     "15,3",
@@ -148223,35 +148238,35 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "stove",
-   "hash": "b1d9d8d429",
+   "hash": "5a8ec4e867",
    "kind": "obj-device-appliance-stove-range",
    "size": "m",
    "wdh": [
     0.6,
-    0.686,
+    0.671,
     0.38
    ],
-   "tris": 1144,
-   "tpu": 3335,
+   "tris": 1228,
+   "tpu": 3580,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 60292,
-   "vtx": 1626,
+   "bytes": 81072,
+   "vtx": 2223,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.008,
+   "minEdge": 0.006,
    "minTube": 0.129,
    "minWall": 0.0113,
-   "thick": 0.2164,
-   "avgTri": 0.00243,
-   "anglePct": 86,
-   "pieces": 34,
-   "vpt": 1.42,
+   "thick": 0.2175,
+   "avgTri": 0.00223,
+   "anglePct": 87,
+   "pieces": 38,
+   "vpt": 1.81,
    "cells": [
     "15,3",
-    "13,3",
-    "8,0"
+    "8,0",
+    "13,3"
    ],
    "colors": [
     "#59534e",
@@ -209430,7 +209445,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 1.15
+   "thickRel": 1.14
   },
   {
    "kit": "ken-furniture",
@@ -274396,7 +274411,7 @@
   {
    "kit": "lpa-home",
    "name": "dishwasher",
-   "hash": "6968e32ee1",
+   "hash": "59be04b58d",
    "kind": "obj-device-appliance-kitchen",
    "size": "s",
    "wdh": [
@@ -274404,22 +274419,22 @@
     0.459,
     0.481
    ],
-   "tris": 724,
-   "tpu": 2111,
+   "tris": 756,
+   "tpu": 2204,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 49028,
-   "vtx": 1345,
+   "bytes": 53988,
+   "vtx": 1485,
    "grounded": true,
    "minEdge": 0.003,
    "minTube": 0.0337,
    "minWall": 0.0152,
    "thick": 0.2424,
-   "avgTri": 0.00268,
+   "avgTri": 0.00257,
    "anglePct": 93,
-   "pieces": 8,
-   "vpt": 1.86,
+   "pieces": 10,
+   "vpt": 1.96,
    "cells": [
     "5,2",
     "15,3"
@@ -274435,24 +274450,7 @@
     "plastic",
     "tba"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0152,
-     "view": "315/50",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
    "thickRel": 1.03,
-   "lint": [
-    {
-     "level": "error",
-     "check": "backface",
-     "text": "1.5% of view 315/50 over 0.5%: open 100.0%"
-    }
-   ],
    "mark": [
     "centered"
    ]
@@ -277183,30 +277181,30 @@
   {
    "kit": "lpa-home",
    "name": "washing-machine",
-   "hash": "acff830f99",
+   "hash": "a879b09afe",
    "kind": "obj-device-appliance-laundry",
-   "size": "s",
+   "size": "m",
    "wdh": [
     0.348,
     0.433,
-    0.499
+    0.5
    ],
-   "tris": 378,
-   "tpu": 1102,
+   "tris": 394,
+   "tpu": 1149,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 25772,
-   "vtx": 688,
+   "bytes": 29688,
+   "vtx": 798,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
+   "minEdge": 0.006,
    "minWall": 0.0061,
-   "thick": 0.2514,
-   "avgTri": 0.00344,
+   "thick": 0.2519,
+   "avgTri": 0.0033,
    "anglePct": 82,
-   "pieces": 5,
-   "vpt": 1.82,
+   "pieces": 6,
+   "vpt": 2.03,
    "cells": [
     "5,2",
     "15,3",
@@ -277224,7 +277222,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.05
+   "thickRel": 1.06
   },
   {
    "kit": "lpa-tools",
@@ -313812,37 +313810,39 @@
   {
    "kit": "m3-base",
    "name": "retro-tv",
-   "hash": "d0ddaa6102",
+   "hash": "84be825b9b",
    "kind": "obj-device-electronics-screen-tv",
    "size": "m",
    "wdh": [
     0.5,
-    0.378,
+    0.375,
     0.327
    ],
-   "tris": 1330,
-   "tpu": 3878,
+   "tris": 1358,
+   "tpu": 3959,
    "mat": 1,
-   "bands": 3,
+   "bands": 4,
    "calls": 1,
-   "bytes": 67876,
-   "vtx": 1825,
+   "bytes": 71360,
+   "vtx": 1909,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minWall": 0.0118,
-   "thick": 0.2322,
-   "avgTri": 0.00067,
+   "minWall": 0.0115,
+   "thick": 0.2341,
+   "avgTri": 0.00064,
    "anglePct": 62,
    "pieces": 6,
-   "vpt": 1.37,
+   "vpt": 1.41,
    "cells": [
     "1,0",
     "5,2",
-    "13,3"
+    "13,3",
+    "15,3"
    ],
    "colors": [
     "#59534e",
+    "#7a8491",
     "#9e6d44",
     "#dbd0b5"
    ],
@@ -313853,12 +313853,12 @@
     "plastic",
     "wood-mid"
    ],
-   "thickRel": 1.79,
+   "thickRel": 1.81,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0118 wants min 0.012"
+     "text": "G27 minWall 0.0115 wants min 0.012"
     }
    ]
   },
@@ -359272,7 +359272,7 @@
   {
    "kit": "quat-interior",
    "name": "kitchen-stove",
-   "hash": "0b8a2a8c02",
+   "hash": "68aa969055",
    "kind": "obj-device-appliance-oven",
    "size": "m",
    "wdh": [
@@ -359280,23 +359280,23 @@
     0.429,
     0.503
    ],
-   "tris": 928,
-   "tpu": 2706,
+   "tris": 950,
+   "tpu": 2770,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 36660,
-   "vtx": 912,
+   "bytes": 52592,
+   "vtx": 1370,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.017,
    "minWall": 0.0141,
-   "thick": 0.2535,
-   "avgTri": 0.00187,
+   "thick": 0.2534,
+   "avgTri": 0.00185,
    "anglePct": 97,
-   "pieces": 10,
-   "vpt": 0.98,
+   "pieces": 17,
+   "vpt": 1.44,
    "cells": [
     "1,1",
     "15,3",
@@ -359673,7 +359673,7 @@
     "modern",
     "qua"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.06
   },
   {
    "kit": "quat-interior",
@@ -393618,7 +393618,7 @@
   {
    "kit": "quat-sushi",
    "name": "oven",
-   "hash": "010e5a95f1",
+   "hash": "76b9bf18bd",
    "kind": "obj-device-appliance-stove-range",
    "size": "s",
    "wdh": [
@@ -393626,23 +393626,23 @@
     0.415,
     0.464
    ],
-   "tris": 1262,
-   "tpu": 3679,
+   "tris": 1062,
+   "tpu": 3096,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 47220,
-   "vtx": 1186,
+   "bytes": 62484,
+   "vtx": 1665,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
+   "minEdge": 0.006,
    "minTube": 0.026,
-   "minWall": 0.0125,
-   "thick": 0.2384,
-   "avgTri": 0.00127,
-   "anglePct": 83,
-   "pieces": 15,
-   "vpt": 0.94,
+   "minWall": 0.0166,
+   "thick": 0.2385,
+   "avgTri": 0.00149,
+   "anglePct": 84,
+   "pieces": 16,
+   "vpt": 1.57,
    "cells": [
     "13,3",
     "15,3",
@@ -435462,7 +435462,7 @@
   {
    "kit": "styloo-furniture",
    "name": "washing-machine",
-   "hash": "94074fcdf2",
+   "hash": "a10fa1c6b1",
    "kind": "obj-device-appliance-laundry",
    "size": "s",
    "wdh": [
@@ -435470,23 +435470,22 @@
     0.367,
     0.436
    ],
-   "tris": 594,
-   "tpu": 1732,
+   "tris": 512,
+   "tpu": 1493,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 24852,
-   "vtx": 617,
+   "bytes": 24936,
+   "vtx": 625,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0111,
-   "minWall": 0.009,
-   "thick": 0.2785,
-   "avgTri": 0.00153,
+   "minWall": 0.0115,
+   "thick": 0.2784,
+   "avgTri": 0.00177,
    "anglePct": 85,
    "pieces": 6,
-   "vpt": 1.04,
+   "vpt": 1.22,
    "cells": [
     "5,2",
     "13,3",
@@ -446846,7 +446845,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.86
   },
   {
    "kit": "taalei-kit",
@@ -451525,7 +451524,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 0.65,
+   "thickRel": 0.64,
    "lint": [
     {
      "level": "error",
@@ -452790,29 +452789,29 @@
   {
    "kit": "taalei-kit",
    "name": "steel-dial",
-   "hash": "523d5209b9",
+   "hash": "b98022af84",
    "kind": "obj-furnishing-hardware",
    "size": "s",
    "wdh": [
     0.05,
-    0.029,
-    0.048
+    0.022,
+    0.05
    ],
-   "tris": 120,
-   "tpu": 350,
+   "tris": 74,
+   "tpu": 216,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 4964,
-   "vtx": 91,
+   "bytes": 8824,
+   "vtx": 222,
    "centered": true,
-   "minEdge": 0.002,
-   "minWall": 0.0099,
-   "thick": 0.053,
-   "avgTri": 0.00004,
-   "anglePct": 49,
+   "minEdge": 0.006,
+   "minWall": 0.0115,
+   "thick": 0.0797,
+   "avgTri": 0.00007,
+   "anglePct": 76,
    "pieces": 2,
-   "vpt": 0.76,
+   "vpt": 3,
    "cells": [
     "15,3"
    ],
@@ -452823,17 +452822,12 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 0.3,
+   "thickRel": 0.44,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.3 wants min 0.5"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0099 wants min 0.01"
+     "text": "I01 thickRel 0.44 wants min 0.5"
     }
    ],
    "mark": [
@@ -454656,42 +454650,44 @@
   {
    "kit": "taalei-kit",
    "name": "turntable-retro",
-   "hash": "4eb095c063",
+   "hash": "224092f864",
    "kind": "obj-device-electronics-audio",
-   "size": "s",
+   "size": "m",
    "wdh": [
-    0.38,
-    0.42,
-    0.435
+    0.47,
+    0.524,
+    0.531
    ],
-   "tris": 1252,
-   "tpu": 3650,
+   "tris": 1308,
+   "tpu": 3813,
    "mat": 1,
-   "bands": 5,
+   "bands": 6,
    "calls": 1,
-   "bytes": 55736,
-   "vtx": 1456,
+   "bytes": 68032,
+   "vtx": 1812,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0129,
-   "minWall": 0.0089,
-   "thick": 0.1094,
-   "avgTri": 0.00111,
+   "minTube": 0.016,
+   "minWall": 0.0111,
+   "thick": 0.1077,
+   "avgTri": 0.00162,
    "anglePct": 64,
-   "pieces": 28,
-   "vpt": 1.16,
+   "pieces": 32,
+   "vpt": 1.39,
    "cells": [
     "6,1",
     "6,0",
     "5,2",
     "3,0",
-    "8,0"
+    "8,0",
+    "15,3"
    ],
    "colors": [
     "#3a3e4b",
     "#52301e",
     "#7a3525",
+    "#7a8491",
     "#dbd0b5",
     "#f1a63b"
    ],
@@ -454702,7 +454698,14 @@
     "plastic",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.57,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G13 bands 6 wants max 5"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
