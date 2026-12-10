@@ -177,8 +177,6 @@ export function settle(id, slots) {
     const ends = dirs.map((dir) => [walk(dir, -1), walk(dir, 1)]);
     const room = ends.map(([l, r]) => [-l[0] + 0.006, r[0] - 0.006]);
     const span = (x) => { const fp = footprint(x); return dirs.map((dir) => { const rel = fp.map((p) => [0, 1, 2].reduce((a, k) => a + (p[k] - x.at[k]) * dir[k], 0)); return [Math.min(...rel), Math.max(...rel)]; }); };
-    const fits = (sp) => sp.every(([lo, hi], i) => hi - lo <= room[i][1] - room[i][0]);
-    if (/knob$/.test(slot.piece) && !fits(span(slot))) slot.piece += '-small';
     const shift = span(slot).map(([lo, hi], i) => {
       const [a, b] = room[i], [l, r] = ends[i], s = hi - lo <= b - a ? (lo < a ? a - lo : hi > b ? b - hi : 0) : r[1] && !l[1] && hi > b ? b - hi : l[1] && !r[1] && lo < a ? a - lo : 0;
       return Math.abs(s) > 0.06 ? 0 : s;
@@ -217,7 +215,6 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (o.right) for (const x of slots) { x.right = o.right; delete x.mirror; }
     if (o.flip) for (const x of slots) x.mirror = !x.mirror || undefined;
     settle(id, slots);
-    if (o.full) for (const x of slots) x.piece = x.piece.replace('-small', '');
     if (o.shift) for (const x of slots) x.at = x.at.map((v, k) => +(v + o.shift[k]).toFixed(4));
     console.log(id, slots.map((x) => x.piece).join(' ') || 'none');
     if (slots.length && !dry) fit(id, slots);
