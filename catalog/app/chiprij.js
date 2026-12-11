@@ -24,7 +24,7 @@ const SHORT_NAME = {
   'goods-kitchenware-tableware': 'Tablew',
   'furnishing-light': 'Light',
   'goods-material': 'Resrce',
-  'obj-equipment-tool-supplies': 'Suppl',
+  'goods-supply': 'Suppl',
   'infra-transport': 'Transp',
   'infra-transport-watercraft': 'Watercr',
   'infra-transport-part': 'Accsry',

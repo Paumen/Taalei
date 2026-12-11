@@ -45,7 +45,8 @@ const SCALE_TABS = [
   { id: 'infra-transport', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-transport'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
-    branches: ['obj-equipment', 'obj-equipment-tool', 'actor', 'gear-venue-target', 'gear-siege'],
+    branches: ['obj-equipment', 'obj-equipment-tool', 'actor', 'gear-venue-target', 'gear-siege', 'gear-workshop',
+      'gear-science-scale', 'goods-supply', 'build-part-mechanism'],
   },
   { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['str', 'build', 'infra', 'gear-venue-fixture', 'gear-venue-playground'] },
   { id: 'build-part', name: 'Str part', file: 'scale-str-part.html', branches: ['build-part'] },
