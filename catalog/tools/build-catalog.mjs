@@ -415,8 +415,11 @@ function readTags(known) {
   const clashes = tags.filter((t) => DERIVED.some((a) => a.id === t.id)).map((t) => t.id);
   if (clashes.length) console.warn(`! tag is in tags.json but is also derived: ${clashes.join(', ')}`);
 
+  const treeOrder = [...KIND_TREE.keys()];
+  const kindsInTree = tags.filter((t) => t.type === 'kind').sort((a, b) => treeOrder.indexOf(a.id) - treeOrder.indexOf(b.id));
+  const ordered = tags.map((t) => (t.type === 'kind' ? kindsInTree.shift() : t));
   return {
-    tags: tags.map(({ models: members = [], ...tag }) => ({
+    tags: ordered.map(({ models: members = [], ...tag }) => ({
       ...tag,
       count: members.filter((id) => known.has(id)).length,
     })),

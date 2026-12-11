@@ -275,6 +275,9 @@ for (const p of plan) {
   console.log(`${p.from} → ${p.to}  (${p.count} kinds)`);
   for (const [k, v] of Object.entries(p.set)) console.log(`   carry ${k} ${JSON.stringify(v)}`);
   for (const c of p.conflicts) console.log(`   ! ${c}`);
+  const last = p.to.split('-').pop();
+  const name = tagsNow.tags.find((t) => t.type === 'kind' && t.id === p.from)?.name ?? '';
+  if (last !== p.from.split('-').pop() && !name.toLowerCase().includes(last.slice(0, 4))) console.log(`   ! named "${name}": give it a name that fits ${p.to} in ${TAGS_FILE}`);
 }
 for (const p of pushed) {
   console.log(`rules ${p.from} → ${p.to}: ${p.keys.join(', ')}`);

@@ -1,10 +1,10 @@
 import {
   layoutChips, chipName, matchesState as matches, buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
 } from './chiprij.js?v=4983d63fee';
-import { drawFamily, loadModel } from './scale-draw.js?v=d64f9a54b3';
+import { drawFamily, loadModel } from './scale-draw.js?v=06ac3f1fd6';
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { WORKFILES, SIZE_CLASSES, TAG_TYPES, withParents, collectColors, readStore } from './shared.js?v=545a702cc0';
-import './bouwstempel.js?v=1eb0ff3130';
+import { WORKFILES, SIZE_CLASSES, TAG_TYPES, withParents, collectColors, readStore } from './shared.js?v=5fe4866914';
+import './bouwstempel.js?v=b06f2d3fcd';
 
 const CATEGORY = document.querySelector('meta[name=scale-category]')?.content || null;
 

@@ -25,8 +25,9 @@ export const kindChain = (id) => {
   return chain;
 };
 
-const ROOT_ORDER = ['actor', 'goods', 'gear', 'decor', 'build', 'infra', 'env', 'sym', 'set', 'sweep'];
-export const rootRank = (id) => ROOT_ORDER.indexOf(id.split('-')[0]);
+let rootOrder = [];
+export const setKindOrder = (ids) => { rootOrder = ids.filter((id) => !id.includes('-')); };
+export const rootRank = (id) => rootOrder.indexOf(id.split('-')[0]);
 
 export const SIZE_CLASSES = [
   { id: 's', sign: 'S', short: 'Small', hint: 'small — under half a unit' },

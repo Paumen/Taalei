@@ -1,10 +1,10 @@
 import { stamped } from './stamps.js?v=04e3ee3113';
 import {
-  number, unit, readableBytes, longest, kindChain, rootRank, modelUrl, foldVariants,
+  number, unit, readableBytes, longest, kindChain, rootRank, setKindOrder, modelUrl, foldVariants,
   span, glyph, flatMode, setLighting, watchViewers,
   makeSelection, choiceChip, copyPathsOnClick, copyWithFeedback,
-} from './shared.js?v=545a702cc0';
-import './bouwstempel.js?v=1eb0ff3130';
+} from './shared.js?v=5fe4866914';
+import './bouwstempel.js?v=b06f2d3fcd';
 
 const el = (sel) => document.querySelector(sel);
 
@@ -394,6 +394,7 @@ async function start() {
 
   register.models = data.models;
   register.kinds = new Map((data.kinds ?? []).map((k) => [k.id, k]));
+  setKindOrder([...register.kinds.keys()]);
   register.packs = new Map(
     data.sources.map((s) => [s.slug, { ...s, short: s.name.replace(/\s+(Kit|Pack)$/, '') }]),
   );
