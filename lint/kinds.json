@@ -15,659 +15,6 @@
    ],
    "children": [
     {
-     "id": "obj-container",
-     "longest.min": 0.2,
-     "longest.max": 0.3,
-     "nouns": [
-      "bin"
-     ],
-     "children": [
-      {
-       "id": "obj-container-chest",
-       "high.min": 0.2,
-       "high.max": 0.6,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark",
-        "metal-gold"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark"
-        ]
-       ],
-       "scale": {
-        "small": 0.5
-       },
-       "nouns": [
-        "chest",
-        "trunk",
-        "coffer",
-        "strong box"
-       ]
-      },
-      {
-       "id": "obj-container-coffin",
-       "longest.min": 0.7,
-       "longest.max": 1,
-       "nouns": [
-        "coffin",
-        "sarcophagus"
-       ]
-      },
-      {
-       "id": "obj-container-barrel",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark",
-         "metal",
-         "plastic"
-        ]
-       ],
-       "nouns": [
-        "barrel",
-        "cask",
-        "keg",
-        "tapped barrel"
-       ],
-       "children": [
-        {
-         "id": "obj-container-barrel-metal",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "nouns": [
-          "metal barrel",
-          "oil drum",
-          "fuel barrel",
-          "chemical drum"
-         ]
-        },
-        {
-         "id": "obj-container-barrel-wood",
-         "longest.min": 0.25,
-         "longest.max": 0.7,
-         "nouns": [
-          "wooden barrel"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-container-bucket",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.012,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark",
-         "metal"
-        ]
-       ],
-       "nouns": [
-        "bucket",
-        "pail",
-        "basin"
-       ],
-       "children": [
-        {
-         "id": "obj-container-bucket-tub",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "nouns": [
-          "tub"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-container-crate",
-       "longest.min": 0.2,
-       "longest.max": 1.2,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark",
-         "paper",
-         "plastic",
-         "metal"
-        ]
-       ],
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "nouns": [
-        "crate",
-        "box",
-        "case"
-       ],
-       "children": [
-        {
-         "id": "obj-container-crate-cube",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "scale": {
-          "big": 2
-         },
-         "nouns": [
-          "cube crate",
-          "cube box"
-         ]
-        },
-        {
-         "id": "obj-container-crate-cardboard",
-         "longest.min": 0.2,
-         "longest.max": 0.9,
-         "nouns": [
-          "cardboard box",
-          "package"
-         ],
-         "children": [
-          {
-           "id": "obj-container-crate-cardboard-takeaway",
-           "longest.min": 0.15,
-           "longest.max": 0.5,
-           "nouns": [
-            "takeaway box",
-            "take-away box",
-            "pizza box",
-            "egg carton",
-            "food box"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-container-crate-ammo",
-         "longest.min": 0.35,
-         "longest.max": 0.6,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-mid",
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "nouns": [
-          "ammo box",
-          "ammo can",
-          "ammo crate"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.25,
-           "longest.max": 0.6
-          },
-          "big": 2
-         }
-        },
-        {
-         "id": "obj-container-crate-scifi",
-         "longest.min": 0.4,
-         "longest.max": 0.6,
-         "nouns": [
-          "cargo pod",
-          "supply crate",
-          "cargo canister",
-          "sci-fi crate"
-         ],
-         "scale": {
-          "small": 0.5,
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 1.2
-          }
-         }
-        },
-        {
-         "id": "obj-container-crate-produce",
-         "longest.min": 0.25,
-         "longest.max": 0.8,
-         "nouns": [
-          "produce crate",
-          "fruit crate",
-          "vegetable crate",
-          "bottle crate"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-container-present",
-       "longest.min": 0.15,
-       "longest.max": 0.45,
-       "palette.paper-sheet": [
-        "amber"
-       ],
-       "nouns": [
-        "present",
-        "gift",
-        "gift box"
-       ]
-      },
-      {
-       "id": "obj-container-bottle",
-       "longest.min": 0.1,
-       "longest.max": 0.3,
-       "thin.min": 0.005,
-       "has": [
-        [
-         "glass",
-         "ceramic",
-         "plastic"
-        ]
-       ],
-       "nouns": [
-        "bottle",
-        "flask",
-        "paint tube",
-        "lotion tube",
-        "cosmetic tube"
-       ],
-       "children": [
-        {
-         "id": "obj-container-bottle-vial",
-         "longest.min": 0.1,
-         "longest.max": 0.4,
-         "thin.min": 0.012,
-         "scale": {
-          "big": 1.5
-         },
-         "nouns": [
-          "vial",
-          "potion"
-         ]
-        },
-        {
-         "id": "obj-container-bottle-glass",
-         "longest.min": 0.15,
-         "longest.max": 0.35,
-         "nouns": [
-          "glass bottle",
-          "wine bottle",
-          "whiskey bottle",
-          "liquor bottle",
-          "decanter",
-          "soy sauce bottle"
-         ]
-        },
-        {
-         "id": "obj-container-bottle-lab",
-         "longest.min": 0.1,
-         "longest.max": 0.25,
-         "nouns": [
-          "lab flask",
-          "conical flask",
-          "round flask",
-          "beaker"
-         ]
-        },
-        {
-         "id": "obj-container-bottle-drink",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "nouns": [
-          "water bottle",
-          "thermos",
-          "hip flask"
-         ]
-        },
-        {
-         "id": "obj-container-bottle-squeeze",
-         "longest.min": 0.1,
-         "longest.max": 0.3,
-         "nouns": [
-          "squeeze bottle",
-          "ketchup bottle",
-          "mustard bottle",
-          "sauce bottle",
-          "glue bottle"
-         ]
-        },
-        {
-         "id": "obj-container-bottle-pump",
-         "longest.min": 0.15,
-         "longest.max": 0.4,
-         "nouns": [
-          "pump bottle",
-          "soap dispenser",
-          "spray bottle",
-          "perfume bottle"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-container-trash",
-       "nouns": [],
-       "children": [
-        {
-         "id": "obj-container-trash-trashcan",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "thin.min": 0.012,
-         "scale": {
-          "small": 0.5
-         },
-         "nouns": [
-          "trashcan",
-          "trash can",
-          "litter bin"
-         ]
-        },
-        {
-         "id": "obj-container-trash-dumpster",
-         "longest.min": 0.6,
-         "longest.max": 2,
-         "nouns": [
-          "dumpster",
-          "skip"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-container-bag",
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "taupe",
-        "ivory"
-       ],
-       "nouns": [
-        "bag",
-        "suitcase",
-        "luggage"
-       ],
-       "children": [
-        {
-         "id": "obj-container-bag-sack",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "nouns": [
-          "sack",
-          "loot sack",
-          "trash bag"
-         ]
-        },
-        {
-         "id": "obj-container-bag-kit",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "nouns": [
-          "first-aid kit",
-          "health kit",
-          "med kit"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-container-pot",
-       "longest.min": 0.25,
-       "longest.max": 0.45,
-       "scale": {
-        "small": {
-         "longest.min": 0.15,
-         "longest.max": 0.25
-        },
-        "big": 2
-       },
-       "band.ceramic": [
-        "terracotta",
-        "sienna"
-       ],
-       "nouns": [
-        "pot",
-        "amphora"
-       ],
-       "children": [
-        {
-         "id": "obj-container-pot-vase",
-         "longest.min": 0.2,
-         "longest.max": 0.5,
-         "thin.min": 0.012,
-         "nouns": [
-          "vase"
-         ]
-        },
-        {
-         "id": "obj-container-pot-jar",
-         "longest.min": 0.1,
-         "longest.max": 0.25,
-         "band.ceramic": [
-          "terracotta",
-          "sienna",
-          "ivory"
-         ],
-         "nouns": [
-          "jar",
-          "canister",
-          "tin"
-         ]
-        },
-        {
-         "id": "obj-container-pot-urn",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "nouns": [
-          "urn"
-         ]
-        },
-        {
-         "id": "obj-container-pot-planter",
-         "longest.min": 0.25,
-         "longest.max": 0.7,
-         "band.ceramic": [
-          "terracotta",
-          "ivory"
-         ],
-         "nouns": [
-          "planter",
-          "flower pot",
-          "plant pot",
-          "planter box"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.1,
-           "longest.max": 0.15
-          },
-          "big": 2
-         }
-        },
-        {
-         "id": "obj-container-pot-jug",
-         "longest.min": 0.2,
-         "longest.max": 0.45,
-         "nouns": [
-          "jug",
-          "pitcher",
-          "ewer"
-         ]
-        }
-       ],
-       "thin.min": 0.005
-      },
-      {
-       "id": "obj-container-can",
-       "longest.min": 0.2,
-       "longest.max": 0.3,
-       "nouns": [
-        "can"
-       ],
-       "children": [
-        {
-         "id": "obj-container-can-wateringcan",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "nouns": [
-          "watering can"
-         ]
-        },
-        {
-         "id": "obj-container-can-gas",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "nouns": [
-          "gas can",
-          "jerrycan",
-          "fuel can"
-         ]
-        },
-        {
-         "id": "obj-container-can-soda",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "nouns": [
-          "soda can",
-          "drink can",
-          "beer can"
-         ]
-        },
-        {
-         "id": "obj-container-can-food",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "food can",
-          "tin can",
-          "canned food"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-container-carton",
-       "longest.min": 0.1,
-       "longest.max": 0.3,
-       "nouns": [
-        "carton"
-       ],
-       "children": [
-        {
-         "id": "obj-container-carton-drink",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "nouns": [
-          "milk carton",
-          "drink carton",
-          "juice carton"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-container-cargo",
-       "longest.min": 1.8,
-       "longest.max": 2.5,
-       "scale": {
-        "small": {
-         "longest.min": 0.6,
-         "longest.max": 0.9
-        }
-       },
-       "nouns": [
-        "shipping container",
-        "cargo container"
-       ]
-      },
-      {
-       "id": "obj-container-basket",
-       "longest.min": 0.25,
-       "longest.max": 0.45,
-       "nouns": [
-        "basket"
-       ]
-      },
-      {
-       "id": "obj-container-cylinder",
-       "longest.min": 0.4,
-       "longest.max": 0.6,
-       "thin.min": 0.005,
-       "nouns": [
-        "gas cylinder",
-        "vat",
-        "fire extinguisher"
-       ],
-       "children": [
-        {
-         "id": "obj-container-cylinder-tank",
-         "longest.min": 0.15,
-         "longest.max": 0.6,
-         "nouns": [
-          "gas tank",
-          "propane tank",
-          "gas bottle",
-          "gas canister"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-container-cage",
-       "longest.min": 0.5,
-       "longest.max": 2,
-       "nouns": [
-        "cage"
-       ]
-      },
-      {
-       "id": "obj-container-trough",
-       "longest.min": 0.6,
-       "longest.max": 1,
-       "nouns": [
-        "trough"
-       ]
-      },
-      {
-       "id": "obj-container-pallet",
-       "longest.min": 0.45,
-       "longest.max": 0.6,
-       "scale": {
-        "big": 2
-       },
-       "band.wood-mid": [
-        "camel",
-        "chestnut"
-       ],
-       "nouns": [
-        "pallet",
-        "covered pallet"
-       ]
-      },
-      {
-       "id": "obj-container-safe",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "nouns": [
-        "safe"
-       ]
-      }
-     ]
-    },
-    {
      "id": "obj-kitchenware",
      "longest.min": 0.2,
      "longest.max": 0.4,
@@ -1139,721 +486,8 @@
      ]
     },
     {
-     "id": "obj-food",
-     "longest.min": 0.4,
-     "longest.max": 0.6,
-     "thin.min": 0.012,
-     "tpu.max": 5000,
-     "nouns": [
-      "honey"
-     ],
-     "children": [
-      {
-       "id": "obj-food-meat",
-       "longest.min": 0.15,
-       "longest.max": 0.3,
-       "band": [
-        "sienna"
-       ],
-       "nouns": [
-        "meat",
-        "leg"
-       ],
-       "children": [
-        {
-         "id": "obj-food-meat-patty",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "patty",
-          "burger patty",
-          "meat patty"
-         ]
-        },
-        {
-         "id": "obj-food-meat-roast",
-         "longest.min": 0.2,
-         "longest.max": 0.45,
-         "nouns": [
-          "roast",
-          "roast chicken",
-          "turkey",
-          "rib roast",
-          "joint"
-         ]
-        },
-        {
-         "id": "obj-food-meat-ham",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "nouns": [
-          "ham",
-          "drumstick",
-          "chicken leg"
-         ]
-        },
-        {
-         "id": "obj-food-meat-steak",
-         "longest.min": 0.15,
-         "longest.max": 0.35,
-         "nouns": [
-          "steak"
-         ]
-        },
-        {
-         "id": "obj-food-meat-sausage",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "band": [
-          "sienna",
-          "camel",
-          "chestnut"
-         ],
-         "nouns": [
-          "sausage",
-          "hot dog",
-          "hotdog",
-          "corn dog"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-food-vegetable",
-       "longest.min": 0.05,
-       "longest.max": 0.35,
-       "scale": {
-        "big": 2.5
-       },
-       "nouns": [
-        "veggie patty"
-       ],
-       "children": [
-        {
-         "id": "obj-food-vegetable-pumpkin",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "band": [
-          "terracotta"
-         ],
-         "nouns": [
-          "pumpkin",
-          "jackolantern"
-         ]
-        },
-        {
-         "id": "obj-food-vegetable-tomato",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "band": [
-          "sienna"
-         ],
-         "nouns": [
-          "tomato"
-         ]
-        },
-        {
-         "id": "obj-food-vegetable-eggplant",
-         "longest.min": 0.25,
-         "longest.max": 0.3,
-         "nouns": [
-          "eggplant"
-         ]
-        },
-        {
-         "id": "obj-food-vegetable-leafy",
-         "longest.min": 0.15,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "nouns": [
-          "lettuce",
-          "cauliflower",
-          "cabbage"
-         ]
-        },
-        {
-         "id": "obj-food-vegetable-onion",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "nouns": [
-          "onion"
-         ]
-        },
-        {
-         "id": "obj-food-vegetable-pepper",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "nouns": [
-          "pepper",
-          "capsicum",
-          "bell pepper"
-         ]
-        },
-        {
-         "id": "obj-food-vegetable-broccoli",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "broccoli"
-         ]
-        },
-        {
-         "id": "obj-food-vegetable-corn",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "corn",
-          "maize"
-         ]
-        },
-        {
-         "id": "obj-food-vegetable-root",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "nouns": [
-          "turnip",
-          "radish",
-          "beetroot"
-         ],
-         "children": [
-          {
-           "id": "obj-food-vegetable-root-carrot",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "band": [
-            "terracotta"
-           ],
-           "nouns": [
-            "carrot"
-           ],
-           "scale": {
-            "big": {
-             "longest.min": 0.3,
-             "longest.max": 0.7
-            }
-           }
-          }
-         ]
-        },
-        {
-         "id": "obj-food-vegetable-potato",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "potato"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-food-grain",
-       "longest.min": 0.05,
-       "longest.max": 0.45,
-       "nouns": [
-        "flour sack",
-        "rice"
-       ]
-      },
-      {
-       "id": "obj-food-fish",
-       "longest.min": 0.4,
-       "longest.max": 0.6,
-       "scale": {
-        "big": {
-         "longest.min": 0.6,
-         "longest.max": 0.9
-        }
-       },
-       "nouns": [
-        "cured fish"
-       ],
-       "children": [
-        {
-         "id": "obj-food-fish-sushi",
-         "longest.min": 0.05,
-         "longest.max": 0.1,
-         "nouns": [
-          "sushi",
-          "sashimi"
-         ]
-        },
-        {
-         "id": "obj-food-fish-fillet",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "nouns": [
-          "fish fillet",
-          "fish steak",
-          "salmon fillet"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-food-seafood",
-       "longest.min": 0.15,
-       "longest.max": 0.6,
-       "nouns": [
-        "squid",
-        "octopus (as food)",
-        "tentacle",
-        "sea urchin",
-        "shellfish"
-       ]
-      },
-      {
-       "id": "obj-food-fruit",
-       "longest.min": 0.05,
-       "longest.max": 0.15,
-       "nouns": [
-        "fruit"
-       ],
-       "children": [
-        {
-         "id": "obj-food-fruit-apple",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "nouns": [
-          "apple"
-         ]
-        },
-        {
-         "id": "obj-food-fruit-coconut",
-         "longest.min": 0.2,
-         "longest.max": 0.25,
-         "nouns": [
-          "coconut"
-         ]
-        },
-        {
-         "id": "obj-food-fruit-banana",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "nouns": [
-          "banana"
-         ]
-        },
-        {
-         "id": "obj-food-fruit-grapes",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "grapes"
-         ]
-        },
-        {
-         "id": "obj-food-fruit-lemon",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "band": [
-          "amber"
-         ],
-         "nouns": [
-          "lemon"
-         ]
-        },
-        {
-         "id": "obj-food-fruit-mango",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "mango"
-         ]
-        },
-        {
-         "id": "obj-food-fruit-orange",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "orange"
-         ]
-        },
-        {
-         "id": "obj-food-fruit-pineapple",
-         "longest.min": 0.25,
-         "longest.max": 0.35,
-         "nouns": [
-          "pineapple"
-         ]
-        },
-        {
-         "id": "obj-food-fruit-pear",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "nouns": [
-          "pear"
-         ]
-        },
-        {
-         "id": "obj-food-fruit-melon",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "nouns": [
-          "melon",
-          "watermelon"
-         ]
-        },
-        {
-         "id": "obj-food-fruit-cherry",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "thin.min": 0.005,
-         "nouns": [
-          "cherry",
-          "cherries"
-         ]
-        },
-        {
-         "id": "obj-food-fruit-avocado",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "avocado"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-food-dairy",
-       "longest.min": 0.1,
-       "longest.max": 0.2,
-       "nouns": [
-        "dairy"
-       ],
-       "children": [
-        {
-         "id": "obj-food-dairy-cheese",
-         "high.min": 0.05,
-         "high.max": 0.2,
-         "band": [
-          "amber",
-          "ivory"
-         ],
-         "nouns": [
-          "cheese",
-          "cheese wheel",
-          "cheese wedge"
-         ]
-        },
-        {
-         "id": "obj-food-dairy-yogurt",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "nouns": [
-          "yogurt",
-          "yoghurt",
-          "yogurt cup"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-food-sweet",
-       "longest.min": 0.1,
-       "longest.max": 0.2,
-       "nouns": [
-        "candy"
-       ],
-       "children": [
-        {
-         "id": "obj-food-sweet-cane",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "candy cane"
-         ]
-        },
-        {
-         "id": "obj-food-sweet-chocolate",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "nouns": [
-          "chocolate",
-          "chocolate bar"
-         ]
-        },
-        {
-         "id": "obj-food-sweet-icecream",
-         "longest.min": 0.15,
-         "longest.max": 0.25,
-         "nouns": [
-          "ice cream",
-          "popsicle"
-         ]
-        },
-        {
-         "id": "obj-food-sweet-lollipop",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "thin.min": 0.005,
-         "nouns": [
-          "lollipop",
-          "lollypop"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-food-egg",
-       "longest.min": 0.05,
-       "longest.max": 0.1,
-       "thin.min": 0.005,
-       "scale": {
-        "big": {
-         "longest.min": 0.2,
-         "longest.max": 0.3
-        }
-       },
-       "nouns": [
-        "egg"
-       ]
-      },
-      {
-       "id": "obj-food-meal",
-       "longest.min": 0.15,
-       "longest.max": 0.35,
-       "nouns": [
-        "meal",
-        "plated meal",
-        "taco"
-       ],
-       "children": [
-        {
-         "id": "obj-food-meal-burger",
-         "longest.min": 0.2,
-         "longest.max": 0.25,
-         "bands.max": 9,
-         "nouns": [
-          "burger",
-          "hamburger",
-          "cheeseburger"
-         ]
-        },
-        {
-         "id": "obj-food-meal-sandwich",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "sandwich",
-          "sub"
-         ]
-        },
-        {
-         "id": "obj-food-meal-pizza",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "nouns": [
-          "pizza",
-          "pizza slice"
-         ]
-        },
-        {
-         "id": "obj-food-meal-fries",
-         "longest.min": 0.15,
-         "longest.max": 0.35,
-         "nouns": [
-          "fries",
-          "french fries",
-          "chips (fries)"
-         ]
-        },
-        {
-         "id": "obj-food-meal-soup",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "bands.max": 6,
-         "nouns": [
-          "soup",
-          "stew",
-          "ramen",
-          "noodle soup"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-food-baked",
-       "children": [
-        {
-         "id": "obj-food-baked-bread",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "band": [
-          "camel",
-          "chestnut"
-         ],
-         "scale": {
-          "small": 0.5
-         },
-         "nouns": [
-          "bread",
-          "loaf"
-         ],
-         "children": [
-          {
-           "id": "obj-food-baked-bread-baguette",
-           "longest.min": 0.35,
-           "longest.max": 0.4,
-           "nouns": [
-            "baguette",
-            "french bread"
-           ]
-          },
-          {
-           "id": "obj-food-baked-bread-bun",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "band": [
-            "tan",
-            "camel"
-           ],
-           "nouns": [
-            "bun",
-            "roll",
-            "burger bun",
-            "steamed bun"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-food-baked-pie",
-         "high.min": 0.05,
-         "high.max": 0.1,
-         "nouns": [
-          "pie"
-         ]
-        },
-        {
-         "id": "obj-food-baked-cake",
-         "high.min": 0.1,
-         "high.max": 0.25,
-         "nouns": [
-          "cake",
-          "birthday cake",
-          "cake slice"
-         ]
-        },
-        {
-         "id": "obj-food-baked-pastry",
-         "longest.min": 0.05,
-         "longest.max": 0.2,
-         "bands.max": 6,
-         "nouns": [
-          "pretzel",
-          "cinnamon roll",
-          "cream puff"
-         ],
-         "children": [
-          {
-           "id": "obj-food-baked-pastry-cookie",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "nouns": [
-            "cookie",
-            "gingerbread house"
-           ],
-           "children": [
-            {
-             "id": "obj-food-baked-pastry-cookie-gingerbread",
-             "longest.min": 0.2,
-             "longest.max": 0.25,
-             "nouns": [
-              "gingerbread man",
-              "gingerbread woman"
-             ]
-            }
-           ]
-          },
-          {
-           "id": "obj-food-baked-pastry-donut",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "band": [
-            "tan",
-            "camel"
-           ],
-           "nouns": [
-            "donut"
-           ]
-          },
-          {
-           "id": "obj-food-baked-pastry-waffle",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "nouns": [
-            "waffle"
-           ]
-          },
-          {
-           "id": "obj-food-baked-pastry-croissant",
-           "longest.min": 0.2,
-           "longest.max": 0.25,
-           "nouns": [
-            "croissant"
-           ]
-          },
-          {
-           "id": "obj-food-baked-pastry-cupcake",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "band": [
-            "tan",
-            "camel"
-           ],
-           "nouns": [
-            "cupcake",
-            "muffin"
-           ]
-          },
-          {
-           "id": "obj-food-baked-pastry-pancake",
-           "longest.min": 0.3,
-           "longest.max": 0.35,
-           "nouns": [
-            "pancake",
-            "pancake stack",
-            "crepe"
-           ]
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "obj-equipment",
      "children": [
-      {
-       "id": "obj-equipment-armor",
-       "longest.min": 0.35,
-       "longest.max": 0.6,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "nouns": [
-        "helmet",
-        "chestplate",
-        "pauldron",
-        "greaves",
-        "gauntlet"
-       ],
-       "children": [
-        {
-         "id": "obj-equipment-armor-shield",
-         "longest.min": 0.25,
-         "longest.max": 0.45,
-         "nouns": [
-          "shield",
-          "buckler"
-         ],
-         "thin.min": 0.012
-        }
-       ]
-      },
       {
        "id": "obj-equipment-weapon",
        "thin.min": 0.012,
@@ -1863,419 +497,6 @@
         "metal-copper"
        ],
        "children": [
-        {
-         "id": "obj-equipment-weapon-melee",
-         "longest.min": 0.25,
-         "longest.max": 0.7,
-         "band.textile-cloth": [
-          "taupe"
-         ],
-         "nouns": [
-          "scythe (weapon)"
-         ],
-         "children": [
-          {
-           "id": "obj-equipment-weapon-melee-sword",
-           "longest.min": 0.4,
-           "longest.max": 0.7,
-           "nouns": [
-            "sword",
-            "rapier"
-           ],
-           "scale": {
-            "small": 0.75,
-            "big": 1.25
-           },
-           "children": [
-            {
-             "id": "obj-equipment-weapon-melee-sword-broad",
-             "longest.min": 0.45,
-             "longest.max": 0.7,
-             "nouns": [
-              "broadsword",
-              "blade",
-              "cutlass",
-              "machete"
-             ]
-            },
-            {
-             "id": "obj-equipment-weapon-melee-sword-curved",
-             "longest.min": 0.45,
-             "longest.max": 0.8,
-             "nouns": [
-              "katana",
-              "saber",
-              "scimitar"
-             ]
-            },
-            {
-             "id": "obj-equipment-weapon-melee-sword-great",
-             "nouns": [
-              "greatsword",
-              "two-handed sword",
-              "longsword"
-             ],
-             "scale": {
-              "small": 0.75,
-              "big": {
-               "longest.min": 0.5,
-               "longest.max": 1
-              }
-             }
-            },
-            {
-             "id": "obj-equipment-weapon-melee-sword-short",
-             "longest.min": 0.4,
-             "longest.max": 0.6,
-             "nouns": [
-              "short sword",
-              "gladius"
-             ],
-             "scale": {
-              "small": {
-               "longest.min": 0.35,
-               "longest.max": 0.6
-              },
-              "big": 1.25
-             }
-            }
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-melee-dagger",
-           "longest.min": 0.25,
-           "longest.max": 0.5,
-           "nouns": [
-            "dagger",
-            "knife (combat)"
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-melee-axe",
-           "longest.min": 0.3,
-           "longest.max": 0.7,
-           "children": [
-            {
-             "id": "obj-equipment-weapon-melee-axe-single",
-             "longest.min": 0.3,
-             "longest.max": 0.6,
-             "nouns": [
-              "axe",
-              "hatchet"
-             ]
-            },
-            {
-             "id": "obj-equipment-weapon-melee-axe-double",
-             "longest.min": 0.35,
-             "longest.max": 0.6,
-             "nouns": [
-              "battleaxe",
-              "double axe"
-             ]
-            }
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-melee-warhammer",
-           "longest.min": 0.3,
-           "longest.max": 0.5,
-           "nouns": [
-            "warhammer",
-            "mace",
-            "flail"
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-melee-spear",
-           "longest.min": 0.7,
-           "longest.max": 1.2,
-           "nouns": [
-            "spear",
-            "pike",
-            "halberd",
-            "naginata",
-            "trident"
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-melee-club",
-           "longest.min": 0.35,
-           "longest.max": 0.6,
-           "nouns": [
-            "club"
-           ],
-           "mat.metal": [
-            "metal-steel",
-            "metal-iron-mid",
-            "metal-gold",
-            "metal-copper"
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-melee-fist",
-           "longest.min": 0.05,
-           "longest.max": 0.2,
-           "nouns": [
-            "knuckles",
-            "knuckle duster",
-            "claws",
-            "gauntlet blade"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-equipment-weapon-ranged",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "nouns": [
-          "sling",
-          "dart",
-          "slingshot"
-         ],
-         "children": [
-          {
-           "id": "obj-equipment-weapon-ranged-bow",
-           "longest.min": 0.45,
-           "longest.max": 0.7,
-           "thin.min": 0.005,
-           "band.textile-cloth": [
-            "taupe"
-           ],
-           "nouns": [
-            "bow",
-            "longbow"
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-ranged-crossbow",
-           "longest.min": 0.35,
-           "longest.max": 0.5,
-           "thin.min": 0.005,
-           "nouns": [
-            "crossbow"
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-ranged-arrow",
-           "longest.min": 0.35,
-           "longest.max": 0.4,
-           "nouns": [
-            "arrow",
-            "bolt (crossbow)"
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-ranged-firearm",
-           "mat.metal": [
-            "metal-steel",
-            "metal-gold",
-            "metal-copper",
-            "metal-iron-mid"
-           ],
-           "nouns": [
-            "musket",
-            "blunderbuss",
-            "carbine"
-           ],
-           "children": [
-            {
-             "id": "obj-equipment-weapon-ranged-firearm-hand",
-             "longest.min": 0.2,
-             "longest.max": 0.35,
-             "nouns": [
-              "pistol"
-             ],
-             "children": [
-              {
-               "id": "obj-equipment-weapon-ranged-firearm-hand-revolver",
-               "longest.min": 0.2,
-               "longest.max": 0.35,
-               "nouns": [
-                "revolver",
-                "six-shooter"
-               ]
-              }
-             ]
-            },
-            {
-             "id": "obj-equipment-weapon-ranged-firearm-smg",
-             "longest.min": 0.35,
-             "longest.max": 0.5,
-             "nouns": [
-              "smg",
-              "submachine gun",
-              "machine pistol"
-             ]
-            },
-            {
-             "id": "obj-equipment-weapon-ranged-firearm-shotgun",
-             "longest.min": 0.5,
-             "longest.max": 0.7,
-             "nouns": [
-              "shotgun"
-             ]
-            },
-            {
-             "id": "obj-equipment-weapon-ranged-firearm-rifle",
-             "longest.min": 0.4,
-             "longest.max": 0.6,
-             "nouns": [
-              "rifle"
-             ],
-             "children": [
-              {
-               "id": "obj-equipment-weapon-ranged-firearm-rifle-sniper",
-               "longest.min": 0.6,
-               "longest.max": 0.8,
-               "nouns": [
-                "sniper rifle",
-                "sniper"
-               ]
-              },
-              {
-               "id": "obj-equipment-weapon-ranged-firearm-rifle-assault",
-               "longest.min": 0.4,
-               "longest.max": 0.6,
-               "nouns": [
-                "assault rifle",
-                "automatic rifle"
-               ]
-              }
-             ]
-            },
-            {
-             "id": "obj-equipment-weapon-ranged-firearm-part",
-             "longest.min": 0.1,
-             "longest.max": 0.2,
-             "nouns": [
-              "magazine (gun)",
-              "clip (gun)",
-              "scope",
-              "silencer",
-              "gun attachment"
-             ]
-            }
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-ranged-throwing",
-           "longest.min": 0.1,
-           "longest.max": 0.6,
-           "nouns": [
-            "throwing knife",
-            "shuriken",
-            "throwing star",
-            "boomerang",
-            "javelin"
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-ranged-launcher",
-           "longest.min": 0.45,
-           "longest.max": 0.6,
-           "nouns": [
-            "launcher",
-            "grenade launcher",
-            "rocket launcher",
-            "bazooka"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-equipment-weapon-explosive",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-dark",
-          "metal-iron-mid",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "scale": {
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 1.4
-          }
-         },
-         "nouns": [
-          "explosive",
-          "molotov cocktail"
-         ],
-         "children": [
-          {
-           "id": "obj-equipment-weapon-explosive-dynamite",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "nouns": [
-            "dynamite",
-            "time bomb",
-            "tnt"
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-explosive-grenade",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "nouns": [
-            "grenade"
-           ],
-           "thin.min": 0.005
-          },
-          {
-           "id": "obj-equipment-weapon-explosive-mine",
-           "longest.min": 0.15,
-           "longest.max": 0.3,
-           "nouns": [
-            "claymore",
-            "landmine"
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-explosive-powder",
-           "longest.min": 0.1,
-           "longest.max": 0.25,
-           "nouns": [
-            "bomb",
-            "fuse bomb",
-            "smoke bomb"
-           ],
-           "scale": {
-            "big": {
-             "longest.min": 0.25,
-             "longest.max": 0.4
-            }
-           }
-          }
-         ]
-        },
-        {
-         "id": "obj-equipment-weapon-magic",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "band.textile-cloth": [
-          "taupe"
-         ],
-         "nouns": [
-          "wand",
-          "orb",
-          "focus (magic)"
-         ],
-         "children": [
-          {
-           "id": "obj-equipment-weapon-magic-staff",
-           "longest.min": 0.5,
-           "longest.max": 0.8,
-           "nouns": [
-            "staff",
-            "wizard staff"
-           ]
-          }
-         ]
-        },
         {
          "id": "obj-equipment-weapon-siege",
          "longest.min": 1.6,
@@ -2368,152 +589,6 @@
          "nouns": [
           "target",
           "archery target"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-equipment-apparel",
-       "longest.min": 0.2,
-       "longest.max": 1.4,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "band.textile-cloth": [
-        "ivory",
-        "hunter",
-        "sienna",
-        "basalt"
-       ],
-       "nouns": [
-        "cape",
-        "cloak",
-        "robe",
-        "belt",
-        "hand fan"
-       ],
-       "children": [
-        {
-         "id": "obj-equipment-apparel-umbrella",
-         "longest.min": 0.45,
-         "longest.max": 0.6,
-         "nouns": [
-          "umbrella",
-          "hand parasol"
-         ]
-        },
-        {
-         "id": "obj-equipment-apparel-quiver",
-         "longest.min": 0.25,
-         "longest.max": 0.45,
-         "scale": {
-          "small": 0.5
-         },
-         "nouns": [
-          "quiver"
-         ]
-        },
-        {
-         "id": "obj-equipment-apparel-headgear",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "nouns": [
-          "hat",
-          "hood",
-          "crown",
-          "mining helmet",
-          "diving helmet"
-         ]
-        },
-        {
-         "id": "obj-equipment-apparel-glove",
-         "longest.min": 0.15,
-         "longest.max": 0.25,
-         "nouns": [
-          "glove",
-          "mitt",
-          "oven mitt"
-         ]
-        },
-        {
-         "id": "obj-equipment-apparel-footwear",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "nouns": [
-          "boots",
-          "shoes",
-          "slippers",
-          "skates",
-          "roller skates",
-          "ice skates"
-         ]
-        },
-        {
-         "id": "obj-equipment-apparel-glasses",
-         "longest.min": 0.25,
-         "longest.max": 0.35,
-         "nouns": [
-          "glasses",
-          "sunglasses",
-          "goggles",
-          "ski goggles",
-          "shutter shades",
-          "vr headset"
-         ]
-        },
-        {
-         "id": "obj-equipment-apparel-jewellery",
-         "has": [
-          [
-           "metal-gold",
-           "gemstone"
-          ]
-         ],
-         "nouns": [
-          "necklace",
-          "amulet",
-          "bracelet",
-          "earring",
-          "pendant",
-          "brooch"
-         ],
-         "children": [
-          {
-           "id": "obj-equipment-apparel-jewellery-ring",
-           "nouns": [
-            "ring"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-equipment-apparel-bag",
-         "longest.min": 0.15,
-         "longest.max": 0.35,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper",
-          "metal-iron-mid"
-         ],
-         "band.textile-cloth": [
-          "taupe",
-          "ivory",
-          "hunter",
-          "sienna"
-         ],
-         "nouns": [
-          "backpack",
-          "pouch",
-          "purse",
-          "coin bag",
-          "paper bag"
          ]
         }
        ]
@@ -3133,482 +1208,6 @@
           "balance scale",
           "hanging scale",
           "kitchen scale"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "obj-transport",
-     "defaults": {
-      "high.max": 30
-     },
-     "band.wood-mid": [
-      "camel",
-      "chestnut"
-     ],
-     "nouns": [
-      "saddle"
-     ],
-     "children": [
-      {
-       "id": "obj-transport-watercraft",
-       "longest.min": 1.4,
-       "longest.max": 2.5,
-       "nouns": [
-        "jetski",
-        "jet ski",
-        "boat frame",
-        "submarine"
-       ],
-       "children": [
-        {
-         "id": "obj-transport-watercraft-ship",
-         "longest.min": 5,
-         "longest.max": 7.5,
-         "scale": {
-          "big": {
-           "longest.min": 9,
-           "longest.max": 24.5
-          }
-         },
-         "nouns": [
-          "ship",
-          "galleon",
-          "longship",
-          "hull (ship)"
-         ]
-        },
-        {
-         "id": "obj-transport-watercraft-boat",
-         "longest.min": 1.6,
-         "longest.max": 4,
-         "nouns": [
-          "boat",
-          "raft",
-          "houseboat",
-          "lifeboat",
-          "speedboat",
-          "tugboat",
-          "sailboat"
-         ],
-         "children": [
-          {
-           "id": "obj-transport-watercraft-boat-rowboat",
-           "longest.min": 0.9,
-           "longest.max": 2.5,
-           "nouns": [
-            "rowboat",
-            "canoe",
-            "dinghy",
-            "skiff"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-transport-part",
-       "longest.min": 0.3,
-       "longest.max": 0.7,
-       "nouns": [
-        "anchor",
-        "sail",
-        "rudder",
-        "mast",
-        "lifebuoy",
-        "paddle",
-        "oar"
-       ],
-       "children": [
-        {
-         "id": "obj-transport-part-wheel",
-         "longest.min": 0.25,
-         "longest.max": 0.5,
-         "nouns": [
-          "wheel"
-         ],
-         "children": [
-          {
-           "id": "obj-transport-part-wheel-wooden",
-           "nouns": [
-            "wooden wheel",
-            "cartwheel"
-           ]
-          },
-          {
-           "id": "obj-transport-part-wheel-tire",
-           "longest.min": 0.3,
-           "longest.max": 0.4,
-           "nouns": [
-            "tire",
-            "tyre",
-            "tire stack"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-transport-air",
-       "longest.min": 4,
-       "longest.max": 6,
-       "thin.min": 0.005,
-       "nouns": [
-        "balloon",
-        "hot-air balloon",
-        "drone"
-       ],
-       "children": [
-        {
-         "id": "obj-transport-air-plane",
-         "longest.min": 1.2,
-         "longest.max": 3.5,
-         "nouns": [
-          "airplane",
-          "plane",
-          "airliner",
-          "jet",
-          "glider"
-         ]
-        },
-        {
-         "id": "obj-transport-air-space",
-         "longest.min": 1.6,
-         "longest.max": 6,
-         "nouns": [
-          "rocket",
-          "spacecraft",
-          "spaceship",
-          "lander",
-          "ufo"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-transport-land",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
-       "children": [
-        {
-         "id": "obj-transport-land-cart",
-         "longest.min": 0.9,
-         "longest.max": 1.4,
-         "scale": {
-          "big": 2
-         },
-         "nouns": [
-          "cart",
-          "wagon",
-          "carriage"
-         ],
-         "bands.max": 6,
-         "children": [
-          {
-           "id": "obj-transport-land-cart-small",
-           "longest.min": 0.6,
-           "longest.max": 0.9,
-           "nouns": [
-            "minecart",
-            "small cart"
-           ],
-           "children": [
-            {
-             "id": "obj-transport-land-cart-small-wheelbarrow",
-             "longest.min": 0.7,
-             "longest.max": 1,
-             "nouns": [
-              "wheelbarrow"
-             ]
-            },
-            {
-             "id": "obj-transport-land-cart-small-trolley",
-             "longest.min": 0.4,
-             "longest.max": 0.7,
-             "nouns": [
-              "trolley",
-              "hand truck",
-              "pallet jack",
-              "shopping cart",
-              "service cart"
-             ]
-            }
-           ]
-          },
-          {
-           "id": "obj-transport-land-cart-wagon",
-           "longest.min": 0.9,
-           "longest.max": 1.4,
-           "nouns": [
-            "covered wagon",
-            "prairie wagon",
-            "conestoga"
-           ],
-           "scale": {
-            "big": {
-             "longest.min": 1.4,
-             "longest.max": 2.5
-            }
-           }
-          }
-         ]
-        },
-        {
-         "id": "obj-transport-land-wheelchair",
-         "high.min": 0.5,
-         "high.max": 0.7,
-         "nouns": [
-          "wheelchair",
-          "power wheelchair"
-         ]
-        },
-        {
-         "id": "obj-transport-land-road",
-         "longest.min": 0.9,
-         "longest.max": 1.8,
-         "bands.max": 7,
-         "nouns": [
-          "tractor",
-          "rover",
-          "digger",
-          "wheel loader",
-          "skid steer"
-         ],
-         "children": [
-          {
-           "id": "obj-transport-land-road-car",
-           "longest.min": 1,
-           "longest.max": 1.4,
-           "scale": {
-            "big": 1.6
-           },
-           "nouns": [
-            "car",
-            "sedan",
-            "hatchback",
-            "suv",
-            "taxi",
-            "police car",
-            "sports car",
-            "pickup"
-           ]
-          },
-          {
-           "id": "obj-transport-land-road-truck",
-           "longest.min": 1.2,
-           "longest.max": 3,
-           "nouns": [
-            "truck",
-            "bus",
-            "fire truck",
-            "garbage truck",
-            "ambulance",
-            "delivery truck"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-transport-land-rail",
-         "high.min": 0.7,
-         "high.max": 1.2,
-         "band": [
-          "nickel",
-          "slate"
-         ],
-         "nouns": [
-          "train",
-          "steam locomotive",
-          "railway carriage",
-          "freight wagon"
-         ],
-         "children": [
-          {
-           "id": "obj-transport-land-rail-motor",
-           "high.min": 0.8,
-           "high.max": 1.4,
-           "nouns": [
-            "electric train",
-            "diesel locomotive",
-            "tram",
-            "subway train",
-            "bullet train",
-            "monorail"
-           ]
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "obj-resource",
-     "tpu.max": 5000,
-     "band.special-organic": [
-      "tan"
-     ],
-     "nouns": [
-      "raw stock"
-     ],
-     "children": [
-      {
-       "id": "obj-resource-metal",
-       "scale": {
-        "small": 0.5
-       },
-       "nouns": [
-        "bar",
-        "nugget",
-        "ore lump"
-       ],
-       "children": [
-        {
-         "id": "obj-resource-metal-parts",
-         "longest.min": 0.3,
-         "longest.max": 0.7,
-         "nouns": [
-          "spare part",
-          "gasket",
-          "horse bit"
-         ],
-         "children": [
-          {
-           "id": "obj-resource-metal-parts-pipe",
-           "thin.min": 0.012,
-           "nouns": [
-            "pipe (stock)",
-            "pipe bundle"
-           ]
-          },
-          {
-           "id": "obj-resource-metal-parts-gear",
-           "longest.min": 0.1,
-           "longest.max": 0.3,
-           "nouns": [
-            "gear",
-            "cog",
-            "sprocket"
-           ]
-          }
-         ],
-         "thin.min": 0.012
-        },
-        {
-         "id": "obj-resource-metal-ingot",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "nouns": [
-          "ingot",
-          "bar (metal)",
-          "gold bar",
-          "ingot stack"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-resource-wood",
-       "children": [
-        {
-         "id": "obj-resource-wood-log",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "has": [
-          [
-           "wood",
-           "bark"
-          ],
-          "bark"
-         ],
-         "scale": {
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 1.4
-          }
-         },
-         "nouns": [
-          "log (cut)",
-          "timber",
-          "firewood",
-          "cordwood"
-         ]
-        },
-        {
-         "id": "obj-resource-wood-plank",
-         "longest.min": 0.45,
-         "longest.max": 0.8,
-         "nouns": [
-          "plank (stock)",
-          "board (loose)"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-resource-stone",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "nouns": [
-        "brick (loose)",
-        "cut block",
-        "breeze block"
-       ]
-      },
-      {
-       "id": "obj-resource-textile",
-       "longest.min": 0.1,
-       "longest.max": 1,
-       "thin.min": 0.012,
-       "bands.max": 6,
-       "nouns": [
-        "textile bolt",
-        "cloth roll",
-        "cotton reel",
-        "spool (thread)",
-        "sewing button"
-       ]
-      },
-      {
-       "id": "obj-resource-leather",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "nouns": [
-        "hide",
-        "leather",
-        "hide roll",
-        "pelt"
-       ]
-      },
-      {
-       "id": "obj-resource-crop",
-       "children": [
-        {
-         "id": "obj-resource-crop-wheat",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "thin.min": 0.012,
-         "nouns": [
-          "wheat",
-          "wheat sheaf"
-         ]
-        },
-        {
-         "id": "obj-resource-crop-hay",
-         "longest.min": 0.3,
-         "longest.max": 1.2,
-         "thin.min": 0.005,
-         "band": [
-          "tan"
-         ],
-         "nouns": [
-          "haystack",
-          "hay",
-          "hay bale"
          ]
         }
        ]
@@ -5010,815 +2609,6 @@
    "nouns": [],
    "children": [
     {
-     "id": "str-part",
-     "longest.min": 4,
-     "longest.max": 6.5,
-     "nouns": [
-      "room",
-      "cellar",
-      "souterrain",
-      "dungeon"
-     ],
-     "children": [
-      {
-       "id": "str-part-door",
-       "high.min": 0.6,
-       "high.max": 1.2,
-       "tpu.max": 10000,
-       "nouns": [
-        "door"
-       ],
-       "children": [
-        {
-         "id": "str-part-door-trapdoor",
-         "longest.min": 0.6,
-         "longest.max": 0.9,
-         "scale": {
-          "big": 2
-         },
-         "nouns": [
-          "trapdoor",
-          "hatch"
-         ]
-        },
-        {
-         "id": "str-part-door-single",
-         "high.min": 0.6,
-         "high.max": 1.2
-        },
-        {
-         "id": "str-part-door-doorway",
-         "high.min": 0.9,
-         "high.max": 1.4,
-         "nouns": [
-          "doorway"
-         ]
-        },
-        {
-         "id": "str-part-door-double",
-         "high.min": 0.7,
-         "high.max": 1.2,
-         "nouns": [
-          "double door",
-          "sliding door"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-part-gate",
-       "nouns": [
-        "gate (building)",
-        "portcullis"
-       ],
-       "children": [
-        {
-         "id": "str-part-gate-single",
-         "high.min": 0.8,
-         "high.max": 1.6
-        },
-        {
-         "id": "str-part-gate-gateway",
-         "high.min": 0.9,
-         "high.max": 3,
-         "scale": {
-          "small": 0.6
-         },
-         "nouns": [
-          "gateway"
-         ],
-         "children": [
-          {
-           "id": "str-part-gate-gateway-torii",
-           "high.min": 1,
-           "high.max": 1.6,
-           "nouns": [
-            "torii",
-            "shrine gate"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-part-floor",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
-       "nouns": [
-        "floor",
-        "floor tile",
-        "ceiling"
-       ],
-       "children": [
-        {
-         "id": "str-part-floor-unit",
-         "longest.min": 0.7,
-         "longest.max": 1.6,
-         "children": [
-          {
-           "id": "str-part-floor-unit-wood",
-           "longest.min": 0.5,
-           "longest.max": 3.5,
-           "nouns": [
-            "wood floor",
-            "plank floor"
-           ]
-          },
-          {
-           "id": "str-part-floor-unit-stone",
-           "longest.min": 0.5,
-           "longest.max": 2.5,
-           "thin.min": 0.012,
-           "nouns": [
-            "stone floor",
-            "flagstone floor",
-            "cobblestone floor",
-            "paving"
-           ]
-          },
-          {
-           "id": "str-part-floor-unit-dirt",
-           "longest.min": 0.5,
-           "longest.max": 1,
-           "nouns": [
-            "dirt floor",
-            "earth floor"
-           ]
-          },
-          {
-           "id": "str-part-floor-unit-tiled",
-           "longest.min": 0.5,
-           "longest.max": 1.2,
-           "nouns": [
-            "tiled floor",
-            "checker floor",
-            "kitchen floor"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-part-roof",
-       "longest.min": 2,
-       "longest.max": 3,
-       "band.ceramic": [
-        "sienna"
-       ],
-       "nouns": [
-        "roof",
-        "gable"
-       ],
-       "children": [
-        {
-         "id": "str-part-roof-unit",
-         "longest.min": 0.5,
-         "longest.max": 2.5
-        },
-        {
-         "id": "str-part-roof-trim",
-         "nouns": [
-          "roof tile",
-          "ridge tile",
-          "roof ridge",
-          "roof rake",
-          "roof accent"
-         ]
-        },
-        {
-         "id": "str-part-roof-tower",
-         "longest.min": 2,
-         "longest.max": 3,
-         "nouns": [
-          "tower roof",
-          "roof spire",
-          "dome roof"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-part-chimney",
-       "high.min": 0.5,
-       "high.max": 4.5,
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "band.ceramic": [
-        "sienna",
-        "ivory"
-       ],
-       "nouns": [
-        "chimney",
-        "roof chimney",
-        "smokestack",
-        "chimney stack",
-        "fireplace chimney"
-       ]
-      },
-      {
-       "id": "str-part-window",
-       "longest.min": 0.35,
-       "longest.max": 1.2,
-       "nouns": [
-        "window",
-        "shutter"
-       ],
-       "thin.min": 0.012
-      },
-      {
-       "id": "str-part-wall",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "nouns": [
-        "wall",
-        "wall segment",
-        "corner"
-       ],
-       "children": [
-        {
-         "id": "str-part-wall-unit",
-         "high.min": 0.5,
-         "high.max": 1.2,
-         "children": [
-          {
-           "id": "str-part-wall-unit-doorway",
-           "high.min": 0.9,
-           "high.max": 1.6,
-           "nouns": [
-            "wall with doorway",
-            "door wall",
-            "doorway wall"
-           ]
-          },
-          {
-           "id": "str-part-wall-unit-window",
-           "high.min": 0.5,
-           "high.max": 1.4,
-           "thin.min": 0.012,
-           "nouns": [
-            "wall with window",
-            "window wall"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "str-part-wall-rampart",
-         "high.min": 0.8,
-         "high.max": 3,
-         "nouns": [
-          "rampart",
-          "curtain wall",
-          "battlement",
-          "perimeter wall",
-          "palisade"
-         ]
-        },
-        {
-         "id": "str-part-wall-arch",
-         "longest.min": 0.5,
-         "longest.max": 2.5,
-         "nouns": [
-          "arch (building)",
-          "archway",
-          "freestanding arch",
-          "hoop arch"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-part-pillar",
-       "longest.min": 0.6,
-       "longest.max": 2.5,
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "nouns": [
-        "pillar",
-        "column"
-       ]
-      },
-      {
-       "id": "str-part-frame",
-       "longest.min": 0.7,
-       "longest.max": 3,
-       "thin.min": 0.012,
-       "bands.max": 6,
-       "nouns": [
-        "frame",
-        "framework",
-        "post-and-beam frame",
-        "structure (open)"
-       ],
-       "children": [
-        {
-         "id": "str-part-frame-scaffold",
-         "longest.min": 0.6,
-         "longest.max": 1.8,
-         "nouns": [
-          "scaffold",
-          "scaffolding"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-part-corridor",
-       "high.min": 0.45,
-       "high.max": 1.4,
-       "nouns": [
-        "corridor",
-        "tunnel",
-        "hallway"
-       ]
-      },
-      {
-       "id": "str-part-puzzle",
-       "longest.min": 0.2,
-       "longest.max": 1.4,
-       "thin.min": 0.012,
-       "nouns": [
-        "puzzle tile",
-        "puzzle conduit",
-        "puzzle track",
-        "sliding platform"
-       ]
-      },
-      {
-       "id": "str-part-beam",
-       "nouns": [
-        "beam",
-        "girder",
-        "truss",
-        "strut"
-       ]
-      },
-      {
-       "id": "str-part-bracket",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "nouns": [
-        "bracket",
-        "brace plate"
-       ]
-      },
-      {
-       "id": "str-part-mill",
-       "thin.min": 0.005,
-       "nouns": [
-        "waterwheel",
-        "water wheel",
-        "windmill blade",
-        "sail (windmill)",
-        "flume",
-        "water channel"
-       ]
-      },
-      {
-       "id": "str-part-module",
-       "nouns": [
-        "tower section",
-        "building module",
-        "crypt section"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "str-building",
-     "tpu.max": 10000,
-     "band.ceramic": [
-      "sienna"
-     ],
-     "children": [
-      {
-       "id": "str-building-residential",
-       "band.leaf": [
-        "moss"
-       ],
-       "nouns": [],
-       "children": [
-        {
-         "id": "str-building-residential-house",
-         "nouns": [
-          "house (whole)",
-          "hut",
-          "cottage",
-          "annex",
-          "lean-to"
-         ]
-        },
-        {
-         "id": "str-building-residential-apartment",
-         "nouns": [
-          "apartment building",
-          "block of flats",
-          "townhouse block"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-building-military",
-       "children": [
-        {
-         "id": "str-building-military-barracks",
-         "thin.min": 0.005,
-         "nouns": [
-          "barracks",
-          "stable",
-          "dojo",
-          "archery range",
-          "butts",
-          "weapon shop"
-         ]
-        },
-        {
-         "id": "str-building-military-castle",
-         "nouns": [
-          "castle",
-          "fortress",
-          "keep"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-building-tower",
-       "nouns": [
-        "tower",
-        "belltower",
-        "lighthouse"
-       ],
-       "children": [
-        {
-         "id": "str-building-tower-skyscraper",
-         "band": [
-          [
-           "ivory"
-          ],
-          [
-           "nickel"
-          ]
-         ],
-         "nouns": [
-          "skyscraper"
-         ]
-        },
-        {
-         "id": "str-building-tower-watch",
-         "nouns": [
-          "watchtower",
-          "lookout tower"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-building-religious",
-       "nouns": [
-        "temple",
-        "pagoda"
-       ],
-       "children": [
-        {
-         "id": "str-building-religious-church",
-         "thin.min": 0.005,
-         "nouns": [
-          "church",
-          "chapel",
-          "cathedral"
-         ]
-        },
-        {
-         "id": "str-building-religious-crypt",
-         "nouns": [
-          "crypt",
-          "mausoleum"
-         ]
-        },
-        {
-         "id": "str-building-religious-shrine",
-         "nouns": [
-          "shrine"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-building-work",
-       "children": [
-        {
-         "id": "str-building-work-agricultural",
-         "nouns": [
-          "farm",
-          "farmhouse"
-         ],
-         "children": [
-          {
-           "id": "str-building-work-agricultural-silo",
-           "nouns": [
-            "silo",
-            "granary"
-           ]
-          },
-          {
-           "id": "str-building-work-agricultural-barn",
-           "nouns": [
-            "barn"
-           ]
-          },
-          {
-           "id": "str-building-work-agricultural-coop",
-           "nouns": [
-            "chicken coop",
-            "hutch",
-            "kennel",
-            "animal house"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "str-building-work-industrial",
-         "nouns": [
-          "warehouse",
-          "storage"
-         ],
-         "children": [
-          {
-           "id": "str-building-work-industrial-workshop",
-           "nouns": [
-            "blacksmith",
-            "smithy",
-            "forge",
-            "sawmill",
-            "lumbermill"
-           ]
-          },
-          {
-           "id": "str-building-work-industrial-mill",
-           "thin.min": 0.005,
-           "nouns": [
-            "watermill",
-            "windmill",
-            "mill"
-           ]
-          },
-          {
-           "id": "str-building-work-industrial-factory",
-           "nouns": [
-            "factory",
-            "plant"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "str-building-work-commercial",
-         "nouns": [
-          "inn",
-          "tavern",
-          "market house",
-          "office",
-          "shop"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "str-barrier",
-     "longest.min": 0.5,
-     "longest.max": 1.8,
-     "nouns": [
-      "barricade",
-      "curb",
-      "kerb",
-      "buffer stop"
-     ],
-     "children": [
-      {
-       "id": "str-barrier-fence",
-       "high.min": 0.8,
-       "high.max": 1.2,
-       "tpu.max": 10000,
-       "scale": {
-        "small": {
-         "high.min": 0.15,
-         "high.max": 0.5
-        },
-        "big": 2
-       },
-       "nouns": [
-        "fence",
-        "fence segment"
-       ],
-       "children": [
-        {
-         "id": "str-barrier-fence-mid",
-         "high.min": 0.35,
-         "high.max": 0.8,
-         "thin.min": 0.012,
-         "nouns": [
-          "mid fence",
-          "low fence",
-          "high fence"
-         ]
-        },
-        {
-         "id": "str-barrier-fence-gate",
-         "high.min": 0.35,
-         "high.max": 1.4,
-         "nouns": [
-          "gate (fence)",
-          "turnstile",
-          "garden arch"
-         ]
-        },
-        {
-         "id": "str-barrier-fence-picket",
-         "high.min": 0.35,
-         "high.max": 0.8,
-         "nouns": [
-          "picket fence",
-          "plank fence"
-         ]
-        },
-        {
-         "id": "str-barrier-fence-iron",
-         "high.min": 0.5,
-         "high.max": 0.8,
-         "nouns": [
-          "iron fence"
-         ]
-        },
-        {
-         "id": "str-barrier-fence-temporary",
-         "high.min": 0.35,
-         "high.max": 1,
-         "nouns": [
-          "construction fence",
-          "sandbags"
-         ]
-        },
-        {
-         "id": "str-barrier-fence-roped",
-         "high.min": 0.4,
-         "high.max": 0.6,
-         "nouns": [
-          "rope fence"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-barrier-crowd",
-       "high.min": 0.35,
-       "high.max": 0.6,
-       "scale": {
-        "small": {
-         "high.min": 0.15,
-         "high.max": 0.5
-        },
-        "big": 2
-       },
-       "nouns": [
-        "crowd barrier",
-        "crowd control barrier",
-        "bike rack barrier"
-       ]
-      },
-      {
-       "id": "str-barrier-railing",
-       "longest.min": 0.5,
-       "longest.max": 1.6,
-       "nouns": [
-        "railing",
-        "balustrade"
-       ],
-       "children": [
-        {
-         "id": "str-barrier-railing-post",
-         "nouns": [
-          "baluster",
-          "spindle",
-          "newel post",
-          "newel cap",
-          "railing post"
-         ]
-        },
-        {
-         "id": "str-barrier-railing-stairs",
-         "nouns": [
-          "stair railing",
-          "handrail",
-          "banister",
-          "handrail bracket"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-barrier-post",
-       "high.min": 0.4,
-       "high.max": 0.8,
-       "has": [
-        [
-         "wood",
-         "bark",
-         "metal",
-         "stone"
-        ]
-       ],
-       "scale": {
-        "small": 0.5
-       },
-       "nouns": [
-        "post",
-        "bollard",
-        "stake"
-       ]
-      },
-      {
-       "id": "str-barrier-traffic",
-       "high.min": 0.15,
-       "high.max": 0.6,
-       "nouns": [
-        "traffic barrier",
-        "traffic drum"
-       ],
-       "children": [
-        {
-         "id": "str-barrier-traffic-cone",
-         "high.min": 0.1,
-         "high.max": 0.25,
-         "band": [
-          "terracotta"
-         ],
-         "nouns": [
-          "traffic cone",
-          "pylon"
-         ]
-        },
-        {
-         "id": "str-barrier-traffic-jersey",
-         "high.min": 0.2,
-         "high.max": 0.45,
-         "nouns": [
-          "jersey barrier",
-          "water-filled barrier",
-          "concrete barrier",
-          "plastic barrier"
-         ]
-        },
-        {
-         "id": "str-barrier-traffic-sawhorse",
-         "high.min": 0.3,
-         "high.max": 0.6,
-         "nouns": [
-          "sawhorse barricade",
-          "road-closed barrier",
-          "striped barricade"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-barrier-hedge",
-       "high.min": 0.35,
-       "high.max": 0.6,
-       "band": [
-        "moss"
-       ],
-       "scale": {
-        "small": 0.5
-       },
-       "nouns": [
-        "hedge (trimmed)"
-       ]
-      },
-      {
-       "id": "str-barrier-wall",
-       "longest.min": 0.9,
-       "longest.max": 3,
-       "nouns": [
-        "low wall",
-        "garden wall",
-        "wall (low, garden)",
-        "dry stone wall"
-       ]
-      }
-     ]
-    },
-    {
      "id": "str-access",
      "children": [
       {
@@ -6030,74 +2820,6 @@
         "mine",
         "mine entrance",
         "mine portal"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "str-canopy",
-     "longest.min": 0.8,
-     "longest.max": 1.2,
-     "band.textile-cloth": [
-      "ivory"
-     ],
-     "nouns": [
-      "canopy",
-      "parasol"
-     ],
-     "children": [
-      {
-       "id": "str-canopy-stall",
-       "longest.min": 0.7,
-       "longest.max": 1.4,
-       "thin.min": 0.005,
-       "nouns": [
-        "stall",
-        "market stand",
-        "awning",
-        "market"
-       ]
-      },
-      {
-       "id": "str-canopy-tent",
-       "longest.min": 1.6,
-       "longest.max": 2.5,
-       "thin.min": 0.012,
-       "nouns": [
-        "tent",
-        "tipi"
-       ],
-       "children": [
-        {
-         "id": "str-canopy-tent-camping",
-         "longest.min": 0.8,
-         "longest.max": 1.8,
-         "nouns": [
-          "camping tent"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-canopy-gazebo",
-       "longest.min": 0.9,
-       "longest.max": 3,
-       "nouns": [
-        "gazebo",
-        "event tent",
-        "party tent",
-        "pavilion"
-       ]
-      },
-      {
-       "id": "str-canopy-shelter",
-       "longest.min": 1,
-       "longest.max": 1.8,
-       "nouns": [
-        "shelter",
-        "bus shelter",
-        "porch",
-        "pergola"
        ]
       }
      ]
@@ -6499,84 +3221,6 @@
        ]
       },
       {
-       "id": "str-fixture-light",
-       "longest.min": 0.6,
-       "longest.max": 1,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-iron-mid",
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "nouns": [
-        "warning beacon"
-       ],
-       "children": [
-        {
-         "id": "str-fixture-light-post",
-         "longest.min": 0.8,
-         "longest.max": 1.2,
-         "nouns": [
-          "lamp post",
-          "street lamp",
-          "lantern post"
-         ]
-        },
-        {
-         "id": "str-fixture-light-street",
-         "longest.min": 1,
-         "longest.max": 1.6,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "nouns": [
-          "street light",
-          "street lantern"
-         ]
-        },
-        {
-         "id": "str-fixture-light-traffic",
-         "longest.min": 0.9,
-         "longest.max": 1.6,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-mid",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "band": [
-          [
-           "sienna"
-          ],
-          [
-           "amber"
-          ],
-          [
-           "hunter",
-           "slate"
-          ]
-         ],
-         "nouns": [
-          "traffic light",
-          "traffic signal",
-          "start light"
-         ]
-        },
-        {
-         "id": "str-fixture-light-lantern",
-         "longest.min": 0.5,
-         "longest.max": 0.8,
-         "nouns": [
-          "stone lantern",
-          "toro"
-         ]
-        }
-       ]
-      },
-      {
        "id": "str-fixture-punishment",
        "longest.min": 0.5,
        "longest.max": 2.5,
@@ -6705,292 +3349,6 @@
    ],
    "children": [
     {
-     "id": "env-fungi",
-     "longest.min": 0.05,
-     "longest.max": 0.3,
-     "band": [
-      "ivory"
-     ],
-     "nouns": [
-      "mushroom",
-      "toadstool",
-      "fungus",
-      "lichen"
-     ],
-     "thin.min": 0.005
-    },
-    {
-     "id": "env-fauna",
-     "longest.min": 0.05,
-     "longest.max": 0.6,
-     "thin.min": 0.005,
-     "tpu.max": 10000,
-     "nouns": [
-      "octopus",
-      "crab",
-      "lobster",
-      "snail",
-      "worm"
-     ],
-     "children": [
-      {
-       "id": "env-fauna-fish",
-       "longest.min": 0.2,
-       "longest.max": 0.6,
-       "scale": {
-        "big": {
-         "longest.min": 0.7,
-         "longest.max": 1.6
-        }
-       },
-       "nouns": [
-        "fish",
-        "eel",
-        "ray",
-        "stingray",
-        "manta ray"
-       ],
-       "children": [
-        {
-         "id": "env-fauna-fish-shark",
-         "longest.min": 1,
-         "longest.max": 2,
-         "nouns": [
-          "shark",
-          "hammerhead"
-         ]
-        },
-        {
-         "id": "env-fauna-fish-reef",
-         "longest.min": 0.15,
-         "longest.max": 0.5,
-         "nouns": [
-          "reef fish"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "env-fauna-starfish",
-       "longest.min": 0.15,
-       "longest.max": 0.25,
-       "scale": {
-        "big": {
-         "longest.min": 0.15,
-         "longest.max": 0.25
-        }
-       },
-       "nouns": [
-        "starfish",
-        "sea star"
-       ]
-      },
-      {
-       "id": "env-fauna-bird",
-       "longest.min": 0.1,
-       "longest.max": 0.2,
-       "scale": {
-        "big": {
-         "longest.min": 0.45,
-         "longest.max": 0.7
-        }
-       },
-       "nouns": [
-        "bird",
-        "penguin"
-       ]
-      },
-      {
-       "id": "env-fauna-insect",
-       "longest.min": 0.05,
-       "longest.max": 0.1,
-       "nouns": [
-        "insect",
-        "dragonfly"
-       ]
-      },
-      {
-       "id": "env-fauna-mammal",
-       "longest.min": 0.4,
-       "longest.max": 3,
-       "nouns": [
-        "mammal",
-        "dog",
-        "horse",
-        "pig",
-        "sheep",
-        "whale",
-        "dolphin",
-        "seal"
-       ]
-      },
-      {
-       "id": "env-fauna-fictional",
-       "longest.min": 1.4,
-       "longest.max": 6.5,
-       "nouns": [
-        "dragon"
-       ]
-      },
-      {
-       "id": "env-fauna-amphibian",
-       "longest.min": 0.05,
-       "longest.max": 0.6,
-       "nouns": [
-        "frog",
-        "turtle"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "env-remains",
-     "longest.min": 0.1,
-     "longest.max": 1,
-     "thin.min": 0.005,
-     "nouns": [
-      "egg (wild)",
-      "nest",
-      "feather"
-     ],
-     "children": [
-      {
-       "id": "env-remains-bones",
-       "longest.min": 0.45,
-       "longest.max": 3,
-       "nouns": [
-        "skeleton (prop)",
-        "carcass"
-       ],
-       "children": [
-        {
-         "id": "env-remains-bones-skull",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "tpu.max": 10000,
-         "scale": {
-          "big": 4
-         },
-         "nouns": [
-          "skull"
-         ],
-         "children": [
-          {
-           "id": "env-remains-bones-skull-human",
-           "longest.min": 0.15,
-           "longest.max": 0.4,
-           "nouns": [
-            "human skull",
-            "skull (human)"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "env-remains-bones-limb",
-         "longest.min": 0.15,
-         "longest.max": 0.35,
-         "scale": {
-          "big": 1.5
-         },
-         "nouns": [
-          "bone",
-          "bone (single)"
-         ]
-        },
-        {
-         "id": "env-remains-bones-fishbone",
-         "longest.min": 0.25,
-         "longest.max": 0.5,
-         "thin.min": 0.005,
-         "nouns": [
-          "fish bones",
-          "fish carcass",
-          "fish bone"
-         ]
-        },
-        {
-         "id": "env-remains-bones-ribcage",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "scale": {
-          "big": 3
-         },
-         "nouns": [
-          "ribcage"
-         ]
-        },
-        {
-         "id": "env-remains-bones-spine",
-         "longest.min": 0.45,
-         "longest.max": 1.2,
-         "nouns": [
-          "spine",
-          "vertebrae",
-          "backbone"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "env-remains-deadwood",
-       "longest.min": 0.45,
-       "longest.max": 1.8,
-       "nouns": [
-        "fallen tree",
-        "root"
-       ],
-       "children": [
-        {
-         "id": "env-remains-deadwood-tree",
-         "longest.min": 0.7,
-         "longest.max": 3,
-         "scale": {
-          "small": 0.5
-         },
-         "nouns": [
-          "dead tree",
-          "bare tree"
-         ]
-        },
-        {
-         "id": "env-remains-deadwood-stump",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "scale": {
-          "big": 2
-         },
-         "nouns": [
-          "stump"
-         ]
-        },
-        {
-         "id": "env-remains-deadwood-branch",
-         "longest.min": 0.35,
-         "longest.max": 1.2,
-         "thin.min": 0.005,
-         "nouns": [
-          "branch",
-          "twig",
-          "log (fallen)",
-          "driftwood"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "env-remains-shell",
-       "longest.min": 0.1,
-       "longest.max": 0.3,
-       "thin.min": 0.005,
-       "nouns": [
-        "shell",
-        "seashell"
-       ]
-      }
-     ]
-    },
-    {
      "id": "env-terrain",
      "tpu.max": 3000,
      "nouns": [
@@ -7113,243 +3471,535 @@
          ]
         }
        ]
+      },
+      {
+       "id": "env-terrain-remains",
+       "longest.min": 0.1,
+       "longest.max": 1,
+       "thin.min": 0.005,
+       "tpu.max": 5000,
+       "nouns": [
+        "egg (wild)",
+        "nest",
+        "feather"
+       ],
+       "children": [
+        {
+         "id": "env-terrain-remains-bones",
+         "longest.min": 0.45,
+         "longest.max": 3,
+         "nouns": [
+          "skeleton (prop)",
+          "carcass"
+         ],
+         "children": [
+          {
+           "id": "env-terrain-remains-bones-skull",
+           "longest.min": 0.2,
+           "longest.max": 0.35,
+           "tpu.max": 10000,
+           "scale": {
+            "big": 4
+           },
+           "nouns": [
+            "skull"
+           ],
+           "children": [
+            {
+             "id": "env-terrain-remains-bones-skull-human",
+             "longest.min": 0.15,
+             "longest.max": 0.4,
+             "nouns": [
+              "human skull",
+              "skull (human)"
+             ]
+            }
+           ]
+          },
+          {
+           "id": "env-terrain-remains-bones-limb",
+           "longest.min": 0.15,
+           "longest.max": 0.35,
+           "scale": {
+            "big": 1.5
+           },
+           "nouns": [
+            "bone",
+            "bone (single)"
+           ]
+          },
+          {
+           "id": "env-terrain-remains-bones-fishbone",
+           "longest.min": 0.25,
+           "longest.max": 0.5,
+           "thin.min": 0.005,
+           "nouns": [
+            "fish bones",
+            "fish carcass",
+            "fish bone"
+           ]
+          },
+          {
+           "id": "env-terrain-remains-bones-ribcage",
+           "longest.min": 0.25,
+           "longest.max": 0.4,
+           "scale": {
+            "big": 3
+           },
+           "nouns": [
+            "ribcage"
+           ]
+          },
+          {
+           "id": "env-terrain-remains-bones-spine",
+           "longest.min": 0.45,
+           "longest.max": 1.2,
+           "nouns": [
+            "spine",
+            "vertebrae",
+            "backbone"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "env-terrain-remains-deadwood",
+         "longest.min": 0.45,
+         "longest.max": 1.8,
+         "nouns": [
+          "fallen tree",
+          "root"
+         ],
+         "children": [
+          {
+           "id": "env-terrain-remains-deadwood-tree",
+           "longest.min": 0.7,
+           "longest.max": 3,
+           "scale": {
+            "small": 0.5
+           },
+           "nouns": [
+            "dead tree",
+            "bare tree"
+           ]
+          },
+          {
+           "id": "env-terrain-remains-deadwood-stump",
+           "longest.min": 0.3,
+           "longest.max": 0.45,
+           "scale": {
+            "big": 2
+           },
+           "nouns": [
+            "stump"
+           ]
+          },
+          {
+           "id": "env-terrain-remains-deadwood-branch",
+           "longest.min": 0.35,
+           "longest.max": 1.2,
+           "thin.min": 0.005,
+           "nouns": [
+            "branch",
+            "twig",
+            "log (fallen)",
+            "driftwood"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "env-terrain-remains-shell",
+         "longest.min": 0.1,
+         "longest.max": 0.3,
+         "thin.min": 0.005,
+         "nouns": [
+          "shell",
+          "seashell"
+         ]
+        }
+       ]
       }
      ]
     },
     {
-     "id": "env-flora",
+     "id": "env-living",
      "children": [
       {
-       "id": "env-flora-coral",
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "nouns": [
-        "coral",
-        "reef"
-       ]
-      },
-      {
-       "id": "env-flora-plant",
-       "longest.min": 0.45,
-       "longest.max": 1,
-       "thin.min": 0.005,
-       "tpu.max": 10000,
-       "band.leaf": [
-        "moss"
-       ],
-       "nouns": [
-        "fern",
-        "ivy",
-        "vine"
-       ],
+       "id": "env-living-flora",
        "children": [
         {
-         "id": "env-flora-plant-bamboo",
-         "longest.min": 0.7,
-         "longest.max": 2,
-         "nouns": [
-          "bamboo",
-          "bamboo stalk"
-         ]
-        },
-        {
-         "id": "env-flora-plant-bush",
-         "longest.min": 0.25,
-         "longest.max": 0.9,
-         "nouns": [
-          "bush",
-          "shrub"
-         ]
-        },
-        {
-         "id": "env-flora-plant-leafy",
-         "longest.min": 0.35,
-         "longest.max": 0.7,
+         "id": "env-living-flora-coral",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
          "thin.min": 0.005,
-         "scale": {
-          "small": {
-           "longest.min": 0.15,
-           "longest.max": 0.35
-          },
-          "big": 2
-         },
          "nouns": [
-          "leafy plant",
-          "houseplant",
-          "monstera",
-          "yucca",
-          "sansevieria",
-          "pothos"
+          "coral",
+          "reef"
+         ]
+        },
+        {
+         "id": "env-living-flora-plant",
+         "longest.min": 0.45,
+         "longest.max": 1,
+         "thin.min": 0.005,
+         "tpu.max": 10000,
+         "band.leaf": [
+          "moss"
+         ],
+         "nouns": [
+          "fern",
+          "ivy",
+          "vine"
          ],
          "children": [
           {
-           "id": "env-flora-plant-leafy-potted",
-           "longest.min": 0.3,
-           "longest.max": 0.8,
+           "id": "env-living-flora-plant-bamboo",
+           "longest.min": 0.7,
+           "longest.max": 2,
            "nouns": [
-            "potted plant"
-           ],
+            "bamboo",
+            "bamboo stalk"
+           ]
+          },
+          {
+           "id": "env-living-flora-plant-bush",
+           "longest.min": 0.25,
+           "longest.max": 0.9,
+           "nouns": [
+            "bush",
+            "shrub"
+           ]
+          },
+          {
+           "id": "env-living-flora-plant-leafy",
+           "longest.min": 0.35,
+           "longest.max": 0.7,
+           "thin.min": 0.005,
            "scale": {
             "small": {
-             "longest.min": 0.25,
-             "longest.max": 0.4
+             "longest.min": 0.15,
+             "longest.max": 0.35
             },
             "big": 2
-           }
+           },
+           "nouns": [
+            "leafy plant",
+            "houseplant",
+            "monstera",
+            "yucca",
+            "sansevieria",
+            "pothos"
+           ],
+           "children": [
+            {
+             "id": "env-living-flora-plant-leafy-potted",
+             "longest.min": 0.3,
+             "longest.max": 0.8,
+             "nouns": [
+              "potted plant"
+             ],
+             "scale": {
+              "small": {
+               "longest.min": 0.25,
+               "longest.max": 0.4
+              },
+              "big": 2
+             }
+            }
+           ]
+          },
+          {
+           "id": "env-living-flora-plant-cactus",
+           "longest.min": 0.3,
+           "longest.max": 0.5,
+           "scale": {
+            "small": {
+             "longest.min": 0.1,
+             "longest.max": 0.4
+            },
+            "big": {
+             "longest.min": 0.4,
+             "longest.max": 1.6
+            }
+           },
+           "nouns": [
+            "cactus",
+            "succulent"
+           ],
+           "children": [
+            {
+             "id": "env-living-flora-plant-cactus-potted",
+             "longest.min": 0.2,
+             "longest.max": 0.35,
+             "nouns": [
+              "potted cactus",
+              "potted succulent"
+             ]
+            },
+            {
+             "id": "env-living-flora-plant-cactus-saguaro",
+             "longest.min": 0.3,
+             "longest.max": 0.5,
+             "nouns": [
+              "saguaro",
+              "column cactus"
+             ]
+            }
+           ]
+          },
+          {
+           "id": "env-living-flora-plant-flower",
+           "longest.min": 0.2,
+           "longest.max": 0.45,
+           "thin.min": 0.005,
+           "nouns": [
+            "flower",
+            "tulip",
+            "rose",
+            "sunflower",
+            "bellflower",
+            "daisy",
+            "violet"
+           ]
+          },
+          {
+           "id": "env-living-flora-plant-grass",
+           "longest.min": 0.1,
+           "longest.max": 0.4,
+           "thin.min": 0.005,
+           "band": [
+            "moss"
+           ],
+           "nouns": [
+            "grass",
+            "grass tuft"
+           ]
           }
          ]
         },
         {
-         "id": "env-flora-plant-cactus",
-         "longest.min": 0.3,
-         "longest.max": 0.5,
+         "id": "env-living-flora-tree",
+         "longest.min": 1,
+         "longest.max": 3,
+         "band": [
+          "hunter"
+         ],
          "scale": {
-          "small": {
-           "longest.min": 0.1,
-           "longest.max": 0.4
+          "small": 0.5
+         },
+         "nouns": [
+          "tree",
+          "oak",
+          "birch",
+          "willow",
+          "bush (tree-sized)"
+         ],
+         "children": [
+          {
+           "id": "env-living-flora-tree-conifer",
+           "longest.min": 0.8,
+           "longest.max": 3,
+           "nouns": [
+            "conifer",
+            "pine",
+            "spruce",
+            "fir"
+           ]
           },
+          {
+           "id": "env-living-flora-tree-palm",
+           "longest.min": 1,
+           "longest.max": 2.5,
+           "band": [
+            "moss"
+           ],
+           "nouns": [
+            "palm"
+           ]
+          },
+          {
+           "id": "env-living-flora-tree-poplar",
+           "longest.min": 1.2,
+           "longest.max": 2.5,
+           "nouns": [
+            "poplar",
+            "cypress",
+            "columnar tree"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "env-living-flora-waterplant",
+         "longest.min": 0.1,
+         "longest.max": 0.4,
+         "thin.min": 0.005,
+         "band.leaf": [
+          "moss"
+         ],
+         "nouns": [
+          "waterplant"
+         ],
+         "children": [
+          {
+           "id": "env-living-flora-waterplant-cattail",
+           "longest.min": 0.3,
+           "longest.max": 0.6,
+           "nouns": [
+            "cattail",
+            "reed",
+            "bulrush"
+           ]
+          },
+          {
+           "id": "env-living-flora-waterplant-lilypad",
+           "longest.min": 0.15,
+           "longest.max": 0.5,
+           "nouns": [
+            "water lily",
+            "lily pad"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "env-living-fungi",
+       "longest.min": 0.05,
+       "longest.max": 0.3,
+       "band": [
+        "ivory"
+       ],
+       "thin.min": 0.005,
+       "nouns": [
+        "mushroom",
+        "toadstool",
+        "fungus",
+        "lichen"
+       ]
+      },
+      {
+       "id": "env-living-fauna",
+       "longest.min": 0.05,
+       "longest.max": 0.6,
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "nouns": [
+        "octopus",
+        "crab",
+        "lobster",
+        "snail",
+        "worm"
+       ],
+       "children": [
+        {
+         "id": "env-living-fauna-fish",
+         "longest.min": 0.2,
+         "longest.max": 0.6,
+         "scale": {
           "big": {
-           "longest.min": 0.4,
+           "longest.min": 0.7,
            "longest.max": 1.6
           }
          },
          "nouns": [
-          "cactus",
-          "succulent"
+          "fish",
+          "eel",
+          "ray",
+          "stingray",
+          "manta ray"
          ],
          "children": [
           {
-           "id": "env-flora-plant-cactus-potted",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
+           "id": "env-living-fauna-fish-shark",
+           "longest.min": 1,
+           "longest.max": 2,
            "nouns": [
-            "potted cactus",
-            "potted succulent"
+            "shark",
+            "hammerhead"
            ]
           },
           {
-           "id": "env-flora-plant-cactus-saguaro",
-           "longest.min": 0.3,
+           "id": "env-living-fauna-fish-reef",
+           "longest.min": 0.15,
            "longest.max": 0.5,
            "nouns": [
-            "saguaro",
-            "column cactus"
+            "reef fish"
            ]
           }
          ]
         },
         {
-         "id": "env-flora-plant-flower",
-         "longest.min": 0.2,
-         "longest.max": 0.45,
-         "thin.min": 0.005,
+         "id": "env-living-fauna-starfish",
+         "longest.min": 0.15,
+         "longest.max": 0.25,
+         "scale": {
+          "big": {
+           "longest.min": 0.15,
+           "longest.max": 0.25
+          }
+         },
          "nouns": [
-          "flower",
-          "tulip",
-          "rose",
-          "sunflower",
-          "bellflower",
-          "daisy",
-          "violet"
+          "starfish",
+          "sea star"
          ]
         },
         {
-         "id": "env-flora-plant-grass",
+         "id": "env-living-fauna-bird",
          "longest.min": 0.1,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "band": [
-          "moss"
-         ],
+         "longest.max": 0.2,
+         "scale": {
+          "big": {
+           "longest.min": 0.45,
+           "longest.max": 0.7
+          }
+         },
          "nouns": [
-          "grass",
-          "grass tuft"
+          "bird",
+          "penguin"
          ]
-        }
-       ]
-      },
-      {
-       "id": "env-flora-tree",
-       "longest.min": 1,
-       "longest.max": 3,
-       "band": [
-        "hunter"
-       ],
-       "scale": {
-        "small": 0.5
-       },
-       "nouns": [
-        "tree",
-        "oak",
-        "birch",
-        "willow",
-        "bush (tree-sized)"
-       ],
-       "children": [
+        },
         {
-         "id": "env-flora-tree-conifer",
-         "longest.min": 0.8,
+         "id": "env-living-fauna-insect",
+         "longest.min": 0.05,
+         "longest.max": 0.1,
+         "nouns": [
+          "insect",
+          "dragonfly"
+         ]
+        },
+        {
+         "id": "env-living-fauna-mammal",
+         "longest.min": 0.4,
          "longest.max": 3,
          "nouns": [
-          "conifer",
-          "pine",
-          "spruce",
-          "fir"
+          "mammal",
+          "dog",
+          "horse",
+          "pig",
+          "sheep",
+          "whale",
+          "dolphin",
+          "seal"
          ]
         },
         {
-         "id": "env-flora-tree-palm",
-         "longest.min": 1,
-         "longest.max": 2.5,
-         "band": [
-          "moss"
-         ],
+         "id": "env-living-fauna-fictional",
+         "longest.min": 1.4,
+         "longest.max": 6.5,
          "nouns": [
-          "palm"
+          "dragon"
          ]
         },
         {
-         "id": "env-flora-tree-poplar",
-         "longest.min": 1.2,
-         "longest.max": 2.5,
-         "nouns": [
-          "poplar",
-          "cypress",
-          "columnar tree"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "env-flora-waterplant",
-       "longest.min": 0.1,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "band.leaf": [
-        "moss"
-       ],
-       "nouns": [
-        "waterplant"
-       ],
-       "children": [
-        {
-         "id": "env-flora-waterplant-cattail",
-         "longest.min": 0.3,
+         "id": "env-living-fauna-amphibian",
+         "longest.min": 0.05,
          "longest.max": 0.6,
          "nouns": [
-          "cattail",
-          "reed",
-          "bulrush"
-         ]
-        },
-        {
-         "id": "env-flora-waterplant-lilypad",
-         "longest.min": 0.15,
-         "longest.max": 0.5,
-         "nouns": [
-          "water lily",
-          "lily pad"
+          "frog",
+          "turtle"
          ]
         }
        ]
@@ -7364,54 +4014,6 @@
    "nouns": [
     "several distinct things",
     "one top-level"
-   ]
-  },
-  {
-   "id": "char",
-   "high.min": 0.6,
-   "high.max": 0.9,
-   "palette.textile-cloth-dark": [
-    "hunter"
-   ],
-   "tpu.max": 30000,
-   "mat.metal": [
-    "metal-steel",
-    "metal-gold",
-    "metal-copper"
-   ],
-   "band.textile-cloth": [
-    "ivory",
-    "hunter",
-    "taupe",
-    "sienna"
-   ],
-   "nouns": [
-    "playable",
-    "npc",
-    "animal (rigged)"
-   ],
-   "children": [
-    {
-     "id": "char-robot",
-     "high.min": 0.45,
-     "high.max": 0.9,
-     "nouns": []
-    },
-    {
-     "id": "char-human",
-     "high.min": 0.45,
-     "high.max": 0.9,
-     "nouns": [],
-     "thin.min": 0.012
-    },
-    {
-     "id": "char-undead",
-     "high.min": 0.35,
-     "high.max": 0.8,
-     "nouns": [
-      "skeleton (rigged)"
-     ]
-    }
    ]
   },
   {
@@ -7465,6 +4067,3469 @@
       "music note",
       "snowflake",
       "peace sign"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "actor",
+   "children": [
+    {
+     "id": "actor-figure",
+     "high.min": 0.6,
+     "high.max": 0.9,
+     "palette.textile-cloth-dark": [
+      "hunter"
+     ],
+     "tpu.max": 30000,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "band.textile-cloth": [
+      "ivory",
+      "hunter",
+      "taupe",
+      "sienna"
+     ],
+     "nouns": [
+      "playable",
+      "npc",
+      "animal (rigged)"
+     ],
+     "children": [
+      {
+       "id": "actor-figure-human",
+       "high.min": 0.45,
+       "high.max": 0.9,
+       "thin.min": 0.012,
+       "nouns": []
+      },
+      {
+       "id": "actor-figure-robot",
+       "high.min": 0.45,
+       "high.max": 0.9,
+       "nouns": []
+      },
+      {
+       "id": "actor-figure-undead",
+       "high.min": 0.35,
+       "high.max": 0.8,
+       "nouns": [
+        "skeleton (rigged)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "actor-held",
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "actor-held-weapon",
+       "children": [
+        {
+         "id": "actor-held-weapon-melee",
+         "longest.min": 0.25,
+         "longest.max": 0.7,
+         "band.textile-cloth": [
+          "taupe"
+         ],
+         "thin.min": 0.012,
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "nouns": [
+          "scythe (weapon)"
+         ],
+         "children": [
+          {
+           "id": "actor-held-weapon-melee-sword",
+           "longest.min": 0.4,
+           "longest.max": 0.7,
+           "nouns": [
+            "sword",
+            "rapier"
+           ],
+           "scale": {
+            "small": 0.75,
+            "big": 1.25
+           },
+           "children": [
+            {
+             "id": "actor-held-weapon-melee-sword-broad",
+             "longest.min": 0.45,
+             "longest.max": 0.7,
+             "nouns": [
+              "broadsword",
+              "blade",
+              "cutlass",
+              "machete"
+             ]
+            },
+            {
+             "id": "actor-held-weapon-melee-sword-curved",
+             "longest.min": 0.45,
+             "longest.max": 0.8,
+             "nouns": [
+              "katana",
+              "saber",
+              "scimitar"
+             ]
+            },
+            {
+             "id": "actor-held-weapon-melee-sword-great",
+             "nouns": [
+              "greatsword",
+              "two-handed sword",
+              "longsword"
+             ],
+             "scale": {
+              "small": 0.75,
+              "big": {
+               "longest.min": 0.5,
+               "longest.max": 1
+              }
+             }
+            },
+            {
+             "id": "actor-held-weapon-melee-sword-short",
+             "longest.min": 0.4,
+             "longest.max": 0.6,
+             "nouns": [
+              "short sword",
+              "gladius"
+             ],
+             "scale": {
+              "small": {
+               "longest.min": 0.35,
+               "longest.max": 0.6
+              },
+              "big": 1.25
+             }
+            }
+           ]
+          },
+          {
+           "id": "actor-held-weapon-melee-dagger",
+           "longest.min": 0.25,
+           "longest.max": 0.5,
+           "nouns": [
+            "dagger",
+            "knife (combat)"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-melee-axe",
+           "longest.min": 0.3,
+           "longest.max": 0.7,
+           "children": [
+            {
+             "id": "actor-held-weapon-melee-axe-single",
+             "longest.min": 0.3,
+             "longest.max": 0.6,
+             "nouns": [
+              "axe",
+              "hatchet"
+             ]
+            },
+            {
+             "id": "actor-held-weapon-melee-axe-double",
+             "longest.min": 0.35,
+             "longest.max": 0.6,
+             "nouns": [
+              "battleaxe",
+              "double axe"
+             ]
+            }
+           ]
+          },
+          {
+           "id": "actor-held-weapon-melee-warhammer",
+           "longest.min": 0.3,
+           "longest.max": 0.5,
+           "nouns": [
+            "warhammer",
+            "mace",
+            "flail"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-melee-spear",
+           "longest.min": 0.7,
+           "longest.max": 1.2,
+           "nouns": [
+            "spear",
+            "pike",
+            "halberd",
+            "naginata",
+            "trident"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-melee-club",
+           "longest.min": 0.35,
+           "longest.max": 0.6,
+           "nouns": [
+            "club"
+           ],
+           "mat.metal": [
+            "metal-steel",
+            "metal-iron-mid",
+            "metal-gold",
+            "metal-copper"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-melee-fist",
+           "longest.min": 0.05,
+           "longest.max": 0.2,
+           "nouns": [
+            "knuckles",
+            "knuckle duster",
+            "claws",
+            "gauntlet blade"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "actor-held-weapon-ranged",
+         "longest.min": 0.25,
+         "longest.max": 0.4,
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "nouns": [
+          "sling",
+          "dart",
+          "slingshot"
+         ],
+         "children": [
+          {
+           "id": "actor-held-weapon-ranged-bow",
+           "longest.min": 0.45,
+           "longest.max": 0.7,
+           "thin.min": 0.005,
+           "band.textile-cloth": [
+            "taupe"
+           ],
+           "nouns": [
+            "bow",
+            "longbow"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-ranged-crossbow",
+           "longest.min": 0.35,
+           "longest.max": 0.5,
+           "thin.min": 0.005,
+           "nouns": [
+            "crossbow"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-ranged-arrow",
+           "longest.min": 0.35,
+           "longest.max": 0.4,
+           "nouns": [
+            "arrow",
+            "bolt (crossbow)"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-ranged-firearm",
+           "mat.metal": [
+            "metal-steel",
+            "metal-gold",
+            "metal-copper",
+            "metal-iron-mid"
+           ],
+           "nouns": [
+            "musket",
+            "blunderbuss",
+            "carbine"
+           ],
+           "children": [
+            {
+             "id": "actor-held-weapon-ranged-firearm-hand",
+             "longest.min": 0.2,
+             "longest.max": 0.35,
+             "nouns": [
+              "pistol"
+             ],
+             "children": [
+              {
+               "id": "actor-held-weapon-ranged-firearm-hand-revolver",
+               "longest.min": 0.2,
+               "longest.max": 0.35,
+               "nouns": [
+                "revolver",
+                "six-shooter"
+               ]
+              }
+             ]
+            },
+            {
+             "id": "actor-held-weapon-ranged-firearm-smg",
+             "longest.min": 0.35,
+             "longest.max": 0.5,
+             "nouns": [
+              "smg",
+              "submachine gun",
+              "machine pistol"
+             ]
+            },
+            {
+             "id": "actor-held-weapon-ranged-firearm-shotgun",
+             "longest.min": 0.5,
+             "longest.max": 0.7,
+             "nouns": [
+              "shotgun"
+             ]
+            },
+            {
+             "id": "actor-held-weapon-ranged-firearm-rifle",
+             "longest.min": 0.4,
+             "longest.max": 0.6,
+             "nouns": [
+              "rifle"
+             ],
+             "children": [
+              {
+               "id": "actor-held-weapon-ranged-firearm-rifle-sniper",
+               "longest.min": 0.6,
+               "longest.max": 0.8,
+               "nouns": [
+                "sniper rifle",
+                "sniper"
+               ]
+              },
+              {
+               "id": "actor-held-weapon-ranged-firearm-rifle-assault",
+               "longest.min": 0.4,
+               "longest.max": 0.6,
+               "nouns": [
+                "assault rifle",
+                "automatic rifle"
+               ]
+              }
+             ]
+            },
+            {
+             "id": "actor-held-weapon-ranged-firearm-part",
+             "longest.min": 0.1,
+             "longest.max": 0.2,
+             "nouns": [
+              "magazine (gun)",
+              "clip (gun)",
+              "scope",
+              "silencer",
+              "gun attachment"
+             ]
+            }
+           ]
+          },
+          {
+           "id": "actor-held-weapon-ranged-throwing",
+           "longest.min": 0.1,
+           "longest.max": 0.6,
+           "nouns": [
+            "throwing knife",
+            "shuriken",
+            "throwing star",
+            "boomerang",
+            "javelin"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-ranged-launcher",
+           "longest.min": 0.45,
+           "longest.max": 0.6,
+           "nouns": [
+            "launcher",
+            "grenade launcher",
+            "rocket launcher",
+            "bazooka"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "actor-held-weapon-magic",
+         "longest.min": 0.25,
+         "longest.max": 0.4,
+         "band.textile-cloth": [
+          "taupe"
+         ],
+         "thin.min": 0.012,
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "nouns": [
+          "wand",
+          "orb",
+          "focus (magic)"
+         ],
+         "children": [
+          {
+           "id": "actor-held-weapon-magic-staff",
+           "longest.min": 0.5,
+           "longest.max": 0.8,
+           "nouns": [
+            "staff",
+            "wizard staff"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "actor-held-weapon-explosive",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "mat.metal": [
+          "metal-steel",
+          "metal-iron-dark",
+          "metal-iron-mid",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "scale": {
+          "big": {
+           "longest.min": 0.6,
+           "longest.max": 1.4
+          }
+         },
+         "thin.min": 0.012,
+         "nouns": [
+          "explosive",
+          "molotov cocktail"
+         ],
+         "children": [
+          {
+           "id": "actor-held-weapon-explosive-dynamite",
+           "longest.min": 0.2,
+           "longest.max": 0.3,
+           "nouns": [
+            "dynamite",
+            "time bomb",
+            "tnt"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-explosive-grenade",
+           "longest.min": 0.1,
+           "longest.max": 0.15,
+           "nouns": [
+            "grenade"
+           ],
+           "thin.min": 0.005
+          },
+          {
+           "id": "actor-held-weapon-explosive-mine",
+           "longest.min": 0.15,
+           "longest.max": 0.3,
+           "nouns": [
+            "claymore",
+            "landmine"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-explosive-powder",
+           "longest.min": 0.1,
+           "longest.max": 0.25,
+           "nouns": [
+            "bomb",
+            "fuse bomb",
+            "smoke bomb"
+           ],
+           "scale": {
+            "big": {
+             "longest.min": 0.25,
+             "longest.max": 0.4
+            }
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "actor-held-shield",
+       "longest.min": 0.25,
+       "longest.max": 0.45,
+       "thin.min": 0.012,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "nouns": [
+        "shield",
+        "buckler"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "actor-worn",
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "actor-worn-apparel",
+       "longest.min": 0.2,
+       "longest.max": 1.4,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "thin.min": 0.005,
+       "band.textile-cloth": [
+        "ivory",
+        "hunter",
+        "sienna",
+        "basalt"
+       ],
+       "nouns": [
+        "cape",
+        "cloak",
+        "robe",
+        "belt",
+        "hand fan"
+       ],
+       "children": [
+        {
+         "id": "actor-worn-apparel-umbrella",
+         "longest.min": 0.45,
+         "longest.max": 0.6,
+         "nouns": [
+          "umbrella",
+          "hand parasol"
+         ]
+        },
+        {
+         "id": "actor-worn-apparel-quiver",
+         "longest.min": 0.25,
+         "longest.max": 0.45,
+         "scale": {
+          "small": 0.5
+         },
+         "nouns": [
+          "quiver"
+         ]
+        },
+        {
+         "id": "actor-worn-apparel-headgear",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "nouns": [
+          "hat",
+          "hood",
+          "crown",
+          "mining helmet",
+          "diving helmet"
+         ]
+        },
+        {
+         "id": "actor-worn-apparel-glove",
+         "longest.min": 0.15,
+         "longest.max": 0.25,
+         "nouns": [
+          "glove",
+          "mitt",
+          "oven mitt"
+         ]
+        },
+        {
+         "id": "actor-worn-apparel-footwear",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "boots",
+          "shoes",
+          "slippers",
+          "skates",
+          "roller skates",
+          "ice skates"
+         ]
+        },
+        {
+         "id": "actor-worn-apparel-glasses",
+         "longest.min": 0.25,
+         "longest.max": 0.35,
+         "nouns": [
+          "glasses",
+          "sunglasses",
+          "goggles",
+          "ski goggles",
+          "shutter shades",
+          "vr headset"
+         ]
+        },
+        {
+         "id": "actor-worn-apparel-jewellery",
+         "has": [
+          [
+           "metal-gold",
+           "gemstone"
+          ]
+         ],
+         "nouns": [
+          "necklace",
+          "amulet",
+          "bracelet",
+          "earring",
+          "pendant",
+          "brooch"
+         ],
+         "children": [
+          {
+           "id": "actor-worn-apparel-jewellery-ring",
+           "nouns": [
+            "ring"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "actor-worn-apparel-bag",
+         "longest.min": 0.15,
+         "longest.max": 0.35,
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper",
+          "metal-iron-mid"
+         ],
+         "band.textile-cloth": [
+          "taupe",
+          "ivory",
+          "hunter",
+          "sienna"
+         ],
+         "nouns": [
+          "backpack",
+          "pouch",
+          "purse",
+          "coin bag",
+          "paper bag"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "actor-worn-armor",
+       "longest.min": 0.35,
+       "longest.max": 0.6,
+       "nouns": [
+        "helmet",
+        "chestplate",
+        "pauldron",
+        "greaves",
+        "gauntlet"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infra",
+   "children": [
+    {
+     "id": "infra-transport",
+     "defaults": {
+      "high.max": 30
+     },
+     "band.wood-mid": [
+      "camel",
+      "chestnut"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "saddle"
+     ],
+     "children": [
+      {
+       "id": "infra-transport-watercraft",
+       "longest.min": 1.4,
+       "longest.max": 2.5,
+       "nouns": [
+        "jetski",
+        "jet ski",
+        "boat frame",
+        "submarine"
+       ],
+       "children": [
+        {
+         "id": "infra-transport-watercraft-ship",
+         "longest.min": 5,
+         "longest.max": 7.5,
+         "scale": {
+          "big": {
+           "longest.min": 9,
+           "longest.max": 24.5
+          }
+         },
+         "nouns": [
+          "ship",
+          "galleon",
+          "longship",
+          "hull (ship)"
+         ]
+        },
+        {
+         "id": "infra-transport-watercraft-boat",
+         "longest.min": 1.6,
+         "longest.max": 4,
+         "nouns": [
+          "boat",
+          "raft",
+          "houseboat",
+          "lifeboat",
+          "speedboat",
+          "tugboat",
+          "sailboat"
+         ],
+         "children": [
+          {
+           "id": "infra-transport-watercraft-boat-rowboat",
+           "longest.min": 0.9,
+           "longest.max": 2.5,
+           "nouns": [
+            "rowboat",
+            "canoe",
+            "dinghy",
+            "skiff"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "infra-transport-part",
+       "longest.min": 0.3,
+       "longest.max": 0.7,
+       "nouns": [
+        "anchor",
+        "sail",
+        "rudder",
+        "mast",
+        "lifebuoy",
+        "paddle",
+        "oar"
+       ],
+       "children": [
+        {
+         "id": "infra-transport-part-wheel",
+         "longest.min": 0.25,
+         "longest.max": 0.5,
+         "nouns": [
+          "wheel"
+         ],
+         "children": [
+          {
+           "id": "infra-transport-part-wheel-wooden",
+           "nouns": [
+            "wooden wheel",
+            "cartwheel"
+           ]
+          },
+          {
+           "id": "infra-transport-part-wheel-tire",
+           "longest.min": 0.3,
+           "longest.max": 0.4,
+           "nouns": [
+            "tire",
+            "tyre",
+            "tire stack"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "infra-transport-air",
+       "longest.min": 4,
+       "longest.max": 6,
+       "thin.min": 0.005,
+       "nouns": [
+        "balloon",
+        "hot-air balloon",
+        "drone"
+       ],
+       "children": [
+        {
+         "id": "infra-transport-air-plane",
+         "longest.min": 1.2,
+         "longest.max": 3.5,
+         "nouns": [
+          "airplane",
+          "plane",
+          "airliner",
+          "jet",
+          "glider"
+         ]
+        },
+        {
+         "id": "infra-transport-air-space",
+         "longest.min": 1.6,
+         "longest.max": 6,
+         "nouns": [
+          "rocket",
+          "spacecraft",
+          "spaceship",
+          "lander",
+          "ufo"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "infra-transport-land",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "children": [
+        {
+         "id": "infra-transport-land-cart",
+         "longest.min": 0.9,
+         "longest.max": 1.4,
+         "scale": {
+          "big": 2
+         },
+         "nouns": [
+          "cart",
+          "wagon",
+          "carriage"
+         ],
+         "bands.max": 6,
+         "children": [
+          {
+           "id": "infra-transport-land-cart-small",
+           "longest.min": 0.6,
+           "longest.max": 0.9,
+           "nouns": [
+            "minecart",
+            "small cart"
+           ],
+           "children": [
+            {
+             "id": "infra-transport-land-cart-small-wheelbarrow",
+             "longest.min": 0.7,
+             "longest.max": 1,
+             "nouns": [
+              "wheelbarrow"
+             ]
+            },
+            {
+             "id": "infra-transport-land-cart-small-trolley",
+             "longest.min": 0.4,
+             "longest.max": 0.7,
+             "nouns": [
+              "trolley",
+              "hand truck",
+              "pallet jack",
+              "shopping cart",
+              "service cart"
+             ]
+            }
+           ]
+          },
+          {
+           "id": "infra-transport-land-cart-wagon",
+           "longest.min": 0.9,
+           "longest.max": 1.4,
+           "nouns": [
+            "covered wagon",
+            "prairie wagon",
+            "conestoga"
+           ],
+           "scale": {
+            "big": {
+             "longest.min": 1.4,
+             "longest.max": 2.5
+            }
+           }
+          }
+         ]
+        },
+        {
+         "id": "infra-transport-land-wheelchair",
+         "high.min": 0.5,
+         "high.max": 0.7,
+         "nouns": [
+          "wheelchair",
+          "power wheelchair"
+         ]
+        },
+        {
+         "id": "infra-transport-land-road",
+         "longest.min": 0.9,
+         "longest.max": 1.8,
+         "bands.max": 7,
+         "nouns": [
+          "tractor",
+          "rover",
+          "digger",
+          "wheel loader",
+          "skid steer"
+         ],
+         "children": [
+          {
+           "id": "infra-transport-land-road-car",
+           "longest.min": 1,
+           "longest.max": 1.4,
+           "scale": {
+            "big": 1.6
+           },
+           "nouns": [
+            "car",
+            "sedan",
+            "hatchback",
+            "suv",
+            "taxi",
+            "police car",
+            "sports car",
+            "pickup"
+           ]
+          },
+          {
+           "id": "infra-transport-land-road-truck",
+           "longest.min": 1.2,
+           "longest.max": 3,
+           "nouns": [
+            "truck",
+            "bus",
+            "fire truck",
+            "garbage truck",
+            "ambulance",
+            "delivery truck"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "infra-transport-land-rail",
+         "high.min": 0.7,
+         "high.max": 1.2,
+         "band": [
+          "nickel",
+          "slate"
+         ],
+         "nouns": [
+          "train",
+          "steam locomotive",
+          "railway carriage",
+          "freight wagon"
+         ],
+         "children": [
+          {
+           "id": "infra-transport-land-rail-motor",
+           "high.min": 0.8,
+           "high.max": 1.4,
+           "nouns": [
+            "electric train",
+            "diesel locomotive",
+            "tram",
+            "subway train",
+            "bullet train",
+            "monorail"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "infra-barrier",
+     "longest.min": 0.5,
+     "longest.max": 1.8,
+     "tpu.max": 5000,
+     "nouns": [
+      "barricade",
+      "curb",
+      "kerb",
+      "buffer stop"
+     ],
+     "children": [
+      {
+       "id": "infra-barrier-fence",
+       "high.min": 0.8,
+       "high.max": 1.2,
+       "tpu.max": 10000,
+       "scale": {
+        "small": {
+         "high.min": 0.15,
+         "high.max": 0.5
+        },
+        "big": 2
+       },
+       "nouns": [
+        "fence",
+        "fence segment"
+       ],
+       "children": [
+        {
+         "id": "infra-barrier-fence-mid",
+         "high.min": 0.35,
+         "high.max": 0.8,
+         "thin.min": 0.012,
+         "nouns": [
+          "mid fence",
+          "low fence",
+          "high fence"
+         ]
+        },
+        {
+         "id": "infra-barrier-fence-gate",
+         "high.min": 0.35,
+         "high.max": 1.4,
+         "nouns": [
+          "gate (fence)",
+          "turnstile",
+          "garden arch"
+         ]
+        },
+        {
+         "id": "infra-barrier-fence-picket",
+         "high.min": 0.35,
+         "high.max": 0.8,
+         "nouns": [
+          "picket fence",
+          "plank fence"
+         ]
+        },
+        {
+         "id": "infra-barrier-fence-iron",
+         "high.min": 0.5,
+         "high.max": 0.8,
+         "nouns": [
+          "iron fence"
+         ]
+        },
+        {
+         "id": "infra-barrier-fence-temporary",
+         "high.min": 0.35,
+         "high.max": 1,
+         "nouns": [
+          "construction fence",
+          "sandbags"
+         ]
+        },
+        {
+         "id": "infra-barrier-fence-roped",
+         "high.min": 0.4,
+         "high.max": 0.6,
+         "nouns": [
+          "rope fence"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "infra-barrier-crowd",
+       "high.min": 0.35,
+       "high.max": 0.6,
+       "scale": {
+        "small": {
+         "high.min": 0.15,
+         "high.max": 0.5
+        },
+        "big": 2
+       },
+       "nouns": [
+        "crowd barrier",
+        "crowd control barrier",
+        "bike rack barrier"
+       ]
+      },
+      {
+       "id": "infra-barrier-railing",
+       "longest.min": 0.5,
+       "longest.max": 1.6,
+       "nouns": [
+        "railing",
+        "balustrade"
+       ],
+       "children": [
+        {
+         "id": "infra-barrier-railing-post",
+         "nouns": [
+          "baluster",
+          "spindle",
+          "newel post",
+          "newel cap",
+          "railing post"
+         ]
+        },
+        {
+         "id": "infra-barrier-railing-stairs",
+         "nouns": [
+          "stair railing",
+          "handrail",
+          "banister",
+          "handrail bracket"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "infra-barrier-post",
+       "high.min": 0.4,
+       "high.max": 0.8,
+       "has": [
+        [
+         "wood",
+         "bark",
+         "metal",
+         "stone"
+        ]
+       ],
+       "scale": {
+        "small": 0.5
+       },
+       "nouns": [
+        "post",
+        "bollard",
+        "stake"
+       ]
+      },
+      {
+       "id": "infra-barrier-traffic",
+       "high.min": 0.15,
+       "high.max": 0.6,
+       "nouns": [
+        "traffic barrier",
+        "traffic drum"
+       ],
+       "children": [
+        {
+         "id": "infra-barrier-traffic-cone",
+         "high.min": 0.1,
+         "high.max": 0.25,
+         "band": [
+          "terracotta"
+         ],
+         "nouns": [
+          "traffic cone",
+          "pylon"
+         ]
+        },
+        {
+         "id": "infra-barrier-traffic-jersey",
+         "high.min": 0.2,
+         "high.max": 0.45,
+         "nouns": [
+          "jersey barrier",
+          "water-filled barrier",
+          "concrete barrier",
+          "plastic barrier"
+         ]
+        },
+        {
+         "id": "infra-barrier-traffic-sawhorse",
+         "high.min": 0.3,
+         "high.max": 0.6,
+         "nouns": [
+          "sawhorse barricade",
+          "road-closed barrier",
+          "striped barricade"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "infra-barrier-hedge",
+       "high.min": 0.35,
+       "high.max": 0.6,
+       "band": [
+        "moss"
+       ],
+       "scale": {
+        "small": 0.5
+       },
+       "nouns": [
+        "hedge (trimmed)"
+       ]
+      },
+      {
+       "id": "infra-barrier-wall",
+       "longest.min": 0.9,
+       "longest.max": 3,
+       "nouns": [
+        "low wall",
+        "garden wall",
+        "wall (low, garden)",
+        "dry stone wall"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "infra-light",
+     "longest.min": 0.6,
+     "longest.max": 1,
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-iron-mid",
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "nouns": [
+      "warning beacon"
+     ],
+     "children": [
+      {
+       "id": "infra-light-post",
+       "longest.min": 0.8,
+       "longest.max": 1.2,
+       "nouns": [
+        "lamp post",
+        "street lamp",
+        "lantern post"
+       ]
+      },
+      {
+       "id": "infra-light-street",
+       "longest.min": 1,
+       "longest.max": 1.6,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "nouns": [
+        "street light",
+        "street lantern"
+       ]
+      },
+      {
+       "id": "infra-light-traffic",
+       "longest.min": 0.9,
+       "longest.max": 1.6,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "band": [
+        [
+         "sienna"
+        ],
+        [
+         "amber"
+        ],
+        [
+         "hunter",
+         "slate"
+        ]
+       ],
+       "nouns": [
+        "traffic light",
+        "traffic signal",
+        "start light"
+       ]
+      },
+      {
+       "id": "infra-light-lantern",
+       "longest.min": 0.5,
+       "longest.max": 0.8,
+       "nouns": [
+        "stone lantern",
+        "toro"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "goods",
+   "children": [
+    {
+     "id": "goods-container",
+     "longest.min": 0.2,
+     "longest.max": 0.3,
+     "tpu.max": 10000,
+     "nouns": [
+      "bin"
+     ],
+     "children": [
+      {
+       "id": "goods-container-chest",
+       "high.min": 0.2,
+       "high.max": 0.6,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-iron-dark",
+        "metal-gold"
+       ],
+       "has": [
+        [
+         "wood",
+         "bark"
+        ]
+       ],
+       "scale": {
+        "small": 0.5
+       },
+       "nouns": [
+        "chest",
+        "trunk",
+        "coffer",
+        "strong box"
+       ]
+      },
+      {
+       "id": "goods-container-coffin",
+       "longest.min": 0.7,
+       "longest.max": 1,
+       "nouns": [
+        "coffin",
+        "sarcophagus"
+       ]
+      },
+      {
+       "id": "goods-container-barrel",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-iron-dark"
+       ],
+       "has": [
+        [
+         "wood",
+         "bark",
+         "metal",
+         "plastic"
+        ]
+       ],
+       "nouns": [
+        "barrel",
+        "cask",
+        "keg",
+        "tapped barrel"
+       ],
+       "children": [
+        {
+         "id": "goods-container-barrel-metal",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "nouns": [
+          "metal barrel",
+          "oil drum",
+          "fuel barrel",
+          "chemical drum"
+         ]
+        },
+        {
+         "id": "goods-container-barrel-wood",
+         "longest.min": 0.25,
+         "longest.max": 0.7,
+         "nouns": [
+          "wooden barrel"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-container-bucket",
+       "longest.min": 0.25,
+       "longest.max": 0.4,
+       "thin.min": 0.012,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-iron-dark"
+       ],
+       "has": [
+        [
+         "wood",
+         "bark",
+         "metal"
+        ]
+       ],
+       "nouns": [
+        "bucket",
+        "pail",
+        "basin"
+       ],
+       "children": [
+        {
+         "id": "goods-container-bucket-tub",
+         "longest.min": 0.3,
+         "longest.max": 0.6,
+         "nouns": [
+          "tub"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-container-crate",
+       "longest.min": 0.2,
+       "longest.max": 1.2,
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-iron-dark"
+       ],
+       "has": [
+        [
+         "wood",
+         "bark",
+         "paper",
+         "plastic",
+         "metal"
+        ]
+       ],
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "nouns": [
+        "crate",
+        "box",
+        "case"
+       ],
+       "children": [
+        {
+         "id": "goods-container-crate-cube",
+         "longest.min": 0.25,
+         "longest.max": 0.6,
+         "scale": {
+          "big": 2
+         },
+         "nouns": [
+          "cube crate",
+          "cube box"
+         ]
+        },
+        {
+         "id": "goods-container-crate-cardboard",
+         "longest.min": 0.2,
+         "longest.max": 0.9,
+         "nouns": [
+          "cardboard box",
+          "package"
+         ],
+         "children": [
+          {
+           "id": "goods-container-crate-cardboard-takeaway",
+           "longest.min": 0.15,
+           "longest.max": 0.5,
+           "nouns": [
+            "takeaway box",
+            "take-away box",
+            "pizza box",
+            "egg carton",
+            "food box"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "goods-container-crate-ammo",
+         "longest.min": 0.35,
+         "longest.max": 0.6,
+         "mat.metal": [
+          "metal-steel",
+          "metal-iron-mid",
+          "metal-iron-dark",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "nouns": [
+          "ammo box",
+          "ammo can",
+          "ammo crate"
+         ],
+         "scale": {
+          "small": {
+           "longest.min": 0.25,
+           "longest.max": 0.6
+          },
+          "big": 2
+         }
+        },
+        {
+         "id": "goods-container-crate-scifi",
+         "longest.min": 0.4,
+         "longest.max": 0.6,
+         "nouns": [
+          "cargo pod",
+          "supply crate",
+          "cargo canister",
+          "sci-fi crate"
+         ],
+         "scale": {
+          "small": 0.5,
+          "big": {
+           "longest.min": 0.6,
+           "longest.max": 1.2
+          }
+         }
+        },
+        {
+         "id": "goods-container-crate-produce",
+         "longest.min": 0.25,
+         "longest.max": 0.8,
+         "nouns": [
+          "produce crate",
+          "fruit crate",
+          "vegetable crate",
+          "bottle crate"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-container-present",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "palette.paper-sheet": [
+        "amber"
+       ],
+       "nouns": [
+        "present",
+        "gift",
+        "gift box"
+       ]
+      },
+      {
+       "id": "goods-container-bottle",
+       "longest.min": 0.1,
+       "longest.max": 0.3,
+       "thin.min": 0.005,
+       "has": [
+        [
+         "glass",
+         "ceramic",
+         "plastic"
+        ]
+       ],
+       "nouns": [
+        "bottle",
+        "flask",
+        "paint tube",
+        "lotion tube",
+        "cosmetic tube"
+       ],
+       "children": [
+        {
+         "id": "goods-container-bottle-vial",
+         "longest.min": 0.1,
+         "longest.max": 0.4,
+         "thin.min": 0.012,
+         "scale": {
+          "big": 1.5
+         },
+         "nouns": [
+          "vial",
+          "potion"
+         ]
+        },
+        {
+         "id": "goods-container-bottle-glass",
+         "longest.min": 0.15,
+         "longest.max": 0.35,
+         "nouns": [
+          "glass bottle",
+          "wine bottle",
+          "whiskey bottle",
+          "liquor bottle",
+          "decanter",
+          "soy sauce bottle"
+         ]
+        },
+        {
+         "id": "goods-container-bottle-lab",
+         "longest.min": 0.1,
+         "longest.max": 0.25,
+         "nouns": [
+          "lab flask",
+          "conical flask",
+          "round flask",
+          "beaker"
+         ]
+        },
+        {
+         "id": "goods-container-bottle-drink",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "water bottle",
+          "thermos",
+          "hip flask"
+         ]
+        },
+        {
+         "id": "goods-container-bottle-squeeze",
+         "longest.min": 0.1,
+         "longest.max": 0.3,
+         "nouns": [
+          "squeeze bottle",
+          "ketchup bottle",
+          "mustard bottle",
+          "sauce bottle",
+          "glue bottle"
+         ]
+        },
+        {
+         "id": "goods-container-bottle-pump",
+         "longest.min": 0.15,
+         "longest.max": 0.4,
+         "nouns": [
+          "pump bottle",
+          "soap dispenser",
+          "spray bottle",
+          "perfume bottle"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-container-trash",
+       "nouns": [],
+       "children": [
+        {
+         "id": "goods-container-trash-trashcan",
+         "longest.min": 0.25,
+         "longest.max": 0.6,
+         "thin.min": 0.012,
+         "scale": {
+          "small": 0.5
+         },
+         "nouns": [
+          "trashcan",
+          "trash can",
+          "litter bin"
+         ]
+        },
+        {
+         "id": "goods-container-trash-dumpster",
+         "longest.min": 0.6,
+         "longest.max": 2,
+         "nouns": [
+          "dumpster",
+          "skip"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-container-bag",
+       "thin.min": 0.005,
+       "band.textile-cloth": [
+        "taupe",
+        "ivory"
+       ],
+       "nouns": [
+        "bag",
+        "suitcase",
+        "luggage"
+       ],
+       "children": [
+        {
+         "id": "goods-container-bag-sack",
+         "longest.min": 0.25,
+         "longest.max": 0.6,
+         "nouns": [
+          "sack",
+          "loot sack",
+          "trash bag"
+         ]
+        },
+        {
+         "id": "goods-container-bag-kit",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "nouns": [
+          "first-aid kit",
+          "health kit",
+          "med kit"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-container-pot",
+       "longest.min": 0.25,
+       "longest.max": 0.45,
+       "scale": {
+        "small": {
+         "longest.min": 0.15,
+         "longest.max": 0.25
+        },
+        "big": 2
+       },
+       "band.ceramic": [
+        "terracotta",
+        "sienna"
+       ],
+       "nouns": [
+        "pot",
+        "amphora"
+       ],
+       "children": [
+        {
+         "id": "goods-container-pot-vase",
+         "longest.min": 0.2,
+         "longest.max": 0.5,
+         "thin.min": 0.012,
+         "nouns": [
+          "vase"
+         ]
+        },
+        {
+         "id": "goods-container-pot-jar",
+         "longest.min": 0.1,
+         "longest.max": 0.25,
+         "band.ceramic": [
+          "terracotta",
+          "sienna",
+          "ivory"
+         ],
+         "nouns": [
+          "jar",
+          "canister",
+          "tin"
+         ]
+        },
+        {
+         "id": "goods-container-pot-urn",
+         "longest.min": 0.25,
+         "longest.max": 0.4,
+         "nouns": [
+          "urn"
+         ]
+        },
+        {
+         "id": "goods-container-pot-planter",
+         "longest.min": 0.25,
+         "longest.max": 0.7,
+         "band.ceramic": [
+          "terracotta",
+          "ivory"
+         ],
+         "nouns": [
+          "planter",
+          "flower pot",
+          "plant pot",
+          "planter box"
+         ],
+         "scale": {
+          "small": {
+           "longest.min": 0.1,
+           "longest.max": 0.15
+          },
+          "big": 2
+         }
+        },
+        {
+         "id": "goods-container-pot-jug",
+         "longest.min": 0.2,
+         "longest.max": 0.45,
+         "nouns": [
+          "jug",
+          "pitcher",
+          "ewer"
+         ]
+        }
+       ],
+       "thin.min": 0.005
+      },
+      {
+       "id": "goods-container-can",
+       "longest.min": 0.2,
+       "longest.max": 0.3,
+       "nouns": [
+        "can"
+       ],
+       "children": [
+        {
+         "id": "goods-container-can-wateringcan",
+         "longest.min": 0.3,
+         "longest.max": 0.4,
+         "nouns": [
+          "watering can"
+         ]
+        },
+        {
+         "id": "goods-container-can-gas",
+         "longest.min": 0.3,
+         "longest.max": 0.4,
+         "nouns": [
+          "gas can",
+          "jerrycan",
+          "fuel can"
+         ]
+        },
+        {
+         "id": "goods-container-can-soda",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "nouns": [
+          "soda can",
+          "drink can",
+          "beer can"
+         ]
+        },
+        {
+         "id": "goods-container-can-food",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "nouns": [
+          "food can",
+          "tin can",
+          "canned food"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-container-carton",
+       "longest.min": 0.1,
+       "longest.max": 0.3,
+       "nouns": [
+        "carton"
+       ],
+       "children": [
+        {
+         "id": "goods-container-carton-drink",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "nouns": [
+          "milk carton",
+          "drink carton",
+          "juice carton"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-container-cargo",
+       "longest.min": 1.8,
+       "longest.max": 2.5,
+       "scale": {
+        "small": {
+         "longest.min": 0.6,
+         "longest.max": 0.9
+        }
+       },
+       "nouns": [
+        "shipping container",
+        "cargo container"
+       ]
+      },
+      {
+       "id": "goods-container-basket",
+       "longest.min": 0.25,
+       "longest.max": 0.45,
+       "nouns": [
+        "basket"
+       ]
+      },
+      {
+       "id": "goods-container-cylinder",
+       "longest.min": 0.4,
+       "longest.max": 0.6,
+       "thin.min": 0.005,
+       "nouns": [
+        "gas cylinder",
+        "vat",
+        "fire extinguisher"
+       ],
+       "children": [
+        {
+         "id": "goods-container-cylinder-tank",
+         "longest.min": 0.15,
+         "longest.max": 0.6,
+         "nouns": [
+          "gas tank",
+          "propane tank",
+          "gas bottle",
+          "gas canister"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-container-cage",
+       "longest.min": 0.5,
+       "longest.max": 2,
+       "nouns": [
+        "cage"
+       ]
+      },
+      {
+       "id": "goods-container-trough",
+       "longest.min": 0.6,
+       "longest.max": 1,
+       "nouns": [
+        "trough"
+       ]
+      },
+      {
+       "id": "goods-container-pallet",
+       "longest.min": 0.45,
+       "longest.max": 0.6,
+       "scale": {
+        "big": 2
+       },
+       "band.wood-mid": [
+        "camel",
+        "chestnut"
+       ],
+       "nouns": [
+        "pallet",
+        "covered pallet"
+       ]
+      },
+      {
+       "id": "goods-container-safe",
+       "longest.min": 0.3,
+       "longest.max": 0.45,
+       "nouns": [
+        "safe"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "goods-food",
+     "longest.min": 0.4,
+     "longest.max": 0.6,
+     "thin.min": 0.012,
+     "tpu.max": 5000,
+     "nouns": [
+      "honey"
+     ],
+     "children": [
+      {
+       "id": "goods-food-meat",
+       "longest.min": 0.15,
+       "longest.max": 0.3,
+       "band": [
+        "sienna"
+       ],
+       "nouns": [
+        "meat",
+        "leg"
+       ],
+       "children": [
+        {
+         "id": "goods-food-meat-patty",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "nouns": [
+          "patty",
+          "burger patty",
+          "meat patty"
+         ]
+        },
+        {
+         "id": "goods-food-meat-roast",
+         "longest.min": 0.2,
+         "longest.max": 0.45,
+         "nouns": [
+          "roast",
+          "roast chicken",
+          "turkey",
+          "rib roast",
+          "joint"
+         ]
+        },
+        {
+         "id": "goods-food-meat-ham",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "ham",
+          "drumstick",
+          "chicken leg"
+         ]
+        },
+        {
+         "id": "goods-food-meat-steak",
+         "longest.min": 0.15,
+         "longest.max": 0.35,
+         "nouns": [
+          "steak"
+         ]
+        },
+        {
+         "id": "goods-food-meat-sausage",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "band": [
+          "sienna",
+          "camel",
+          "chestnut"
+         ],
+         "nouns": [
+          "sausage",
+          "hot dog",
+          "hotdog",
+          "corn dog"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-food-vegetable",
+       "longest.min": 0.05,
+       "longest.max": 0.35,
+       "scale": {
+        "big": 2.5
+       },
+       "nouns": [
+        "veggie patty"
+       ],
+       "children": [
+        {
+         "id": "goods-food-vegetable-pumpkin",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "band": [
+          "terracotta"
+         ],
+         "nouns": [
+          "pumpkin",
+          "jackolantern"
+         ]
+        },
+        {
+         "id": "goods-food-vegetable-tomato",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "band": [
+          "sienna"
+         ],
+         "nouns": [
+          "tomato"
+         ]
+        },
+        {
+         "id": "goods-food-vegetable-eggplant",
+         "longest.min": 0.25,
+         "longest.max": 0.3,
+         "nouns": [
+          "eggplant"
+         ]
+        },
+        {
+         "id": "goods-food-vegetable-leafy",
+         "longest.min": 0.15,
+         "longest.max": 0.35,
+         "thin.min": 0.005,
+         "nouns": [
+          "lettuce",
+          "cauliflower",
+          "cabbage"
+         ]
+        },
+        {
+         "id": "goods-food-vegetable-onion",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "nouns": [
+          "onion"
+         ]
+        },
+        {
+         "id": "goods-food-vegetable-pepper",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "nouns": [
+          "pepper",
+          "capsicum",
+          "bell pepper"
+         ]
+        },
+        {
+         "id": "goods-food-vegetable-broccoli",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "nouns": [
+          "broccoli"
+         ]
+        },
+        {
+         "id": "goods-food-vegetable-corn",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "nouns": [
+          "corn",
+          "maize"
+         ]
+        },
+        {
+         "id": "goods-food-vegetable-root",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "nouns": [
+          "turnip",
+          "radish",
+          "beetroot"
+         ],
+         "children": [
+          {
+           "id": "goods-food-vegetable-root-carrot",
+           "longest.min": 0.2,
+           "longest.max": 0.35,
+           "band": [
+            "terracotta"
+           ],
+           "nouns": [
+            "carrot"
+           ],
+           "scale": {
+            "big": {
+             "longest.min": 0.3,
+             "longest.max": 0.7
+            }
+           }
+          }
+         ]
+        },
+        {
+         "id": "goods-food-vegetable-potato",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "nouns": [
+          "potato"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-food-grain",
+       "longest.min": 0.05,
+       "longest.max": 0.45,
+       "nouns": [
+        "flour sack",
+        "rice"
+       ]
+      },
+      {
+       "id": "goods-food-fish",
+       "longest.min": 0.4,
+       "longest.max": 0.6,
+       "scale": {
+        "big": {
+         "longest.min": 0.6,
+         "longest.max": 0.9
+        }
+       },
+       "nouns": [
+        "cured fish"
+       ],
+       "children": [
+        {
+         "id": "goods-food-fish-sushi",
+         "longest.min": 0.05,
+         "longest.max": 0.1,
+         "nouns": [
+          "sushi",
+          "sashimi"
+         ]
+        },
+        {
+         "id": "goods-food-fish-fillet",
+         "longest.min": 0.45,
+         "longest.max": 0.7,
+         "nouns": [
+          "fish fillet",
+          "fish steak",
+          "salmon fillet"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-food-seafood",
+       "longest.min": 0.15,
+       "longest.max": 0.6,
+       "nouns": [
+        "squid",
+        "octopus (as food)",
+        "tentacle",
+        "sea urchin",
+        "shellfish"
+       ]
+      },
+      {
+       "id": "goods-food-fruit",
+       "longest.min": 0.05,
+       "longest.max": 0.15,
+       "nouns": [
+        "fruit"
+       ],
+       "children": [
+        {
+         "id": "goods-food-fruit-apple",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "nouns": [
+          "apple"
+         ]
+        },
+        {
+         "id": "goods-food-fruit-coconut",
+         "longest.min": 0.2,
+         "longest.max": 0.25,
+         "nouns": [
+          "coconut"
+         ]
+        },
+        {
+         "id": "goods-food-fruit-banana",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "banana"
+         ]
+        },
+        {
+         "id": "goods-food-fruit-grapes",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "nouns": [
+          "grapes"
+         ]
+        },
+        {
+         "id": "goods-food-fruit-lemon",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "band": [
+          "amber"
+         ],
+         "nouns": [
+          "lemon"
+         ]
+        },
+        {
+         "id": "goods-food-fruit-mango",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "nouns": [
+          "mango"
+         ]
+        },
+        {
+         "id": "goods-food-fruit-orange",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "nouns": [
+          "orange"
+         ]
+        },
+        {
+         "id": "goods-food-fruit-pineapple",
+         "longest.min": 0.25,
+         "longest.max": 0.35,
+         "nouns": [
+          "pineapple"
+         ]
+        },
+        {
+         "id": "goods-food-fruit-pear",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "nouns": [
+          "pear"
+         ]
+        },
+        {
+         "id": "goods-food-fruit-melon",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "nouns": [
+          "melon",
+          "watermelon"
+         ]
+        },
+        {
+         "id": "goods-food-fruit-cherry",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "thin.min": 0.005,
+         "nouns": [
+          "cherry",
+          "cherries"
+         ]
+        },
+        {
+         "id": "goods-food-fruit-avocado",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "nouns": [
+          "avocado"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-food-dairy",
+       "longest.min": 0.1,
+       "longest.max": 0.2,
+       "nouns": [
+        "dairy"
+       ],
+       "children": [
+        {
+         "id": "goods-food-dairy-cheese",
+         "high.min": 0.05,
+         "high.max": 0.2,
+         "band": [
+          "amber",
+          "ivory"
+         ],
+         "nouns": [
+          "cheese",
+          "cheese wheel",
+          "cheese wedge"
+         ]
+        },
+        {
+         "id": "goods-food-dairy-yogurt",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "nouns": [
+          "yogurt",
+          "yoghurt",
+          "yogurt cup"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-food-sweet",
+       "longest.min": 0.1,
+       "longest.max": 0.2,
+       "nouns": [
+        "candy"
+       ],
+       "children": [
+        {
+         "id": "goods-food-sweet-cane",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "nouns": [
+          "candy cane"
+         ]
+        },
+        {
+         "id": "goods-food-sweet-chocolate",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "nouns": [
+          "chocolate",
+          "chocolate bar"
+         ]
+        },
+        {
+         "id": "goods-food-sweet-icecream",
+         "longest.min": 0.15,
+         "longest.max": 0.25,
+         "nouns": [
+          "ice cream",
+          "popsicle"
+         ]
+        },
+        {
+         "id": "goods-food-sweet-lollipop",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "thin.min": 0.005,
+         "nouns": [
+          "lollipop",
+          "lollypop"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-food-egg",
+       "longest.min": 0.05,
+       "longest.max": 0.1,
+       "thin.min": 0.005,
+       "scale": {
+        "big": {
+         "longest.min": 0.2,
+         "longest.max": 0.3
+        }
+       },
+       "nouns": [
+        "egg"
+       ]
+      },
+      {
+       "id": "goods-food-meal",
+       "longest.min": 0.15,
+       "longest.max": 0.35,
+       "nouns": [
+        "meal",
+        "plated meal",
+        "taco"
+       ],
+       "children": [
+        {
+         "id": "goods-food-meal-burger",
+         "longest.min": 0.2,
+         "longest.max": 0.25,
+         "bands.max": 9,
+         "nouns": [
+          "burger",
+          "hamburger",
+          "cheeseburger"
+         ]
+        },
+        {
+         "id": "goods-food-meal-sandwich",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "nouns": [
+          "sandwich",
+          "sub"
+         ]
+        },
+        {
+         "id": "goods-food-meal-pizza",
+         "longest.min": 0.3,
+         "longest.max": 0.4,
+         "nouns": [
+          "pizza",
+          "pizza slice"
+         ]
+        },
+        {
+         "id": "goods-food-meal-fries",
+         "longest.min": 0.15,
+         "longest.max": 0.35,
+         "nouns": [
+          "fries",
+          "french fries",
+          "chips (fries)"
+         ]
+        },
+        {
+         "id": "goods-food-meal-soup",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "bands.max": 6,
+         "nouns": [
+          "soup",
+          "stew",
+          "ramen",
+          "noodle soup"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-food-baked",
+       "children": [
+        {
+         "id": "goods-food-baked-bread",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "band": [
+          "camel",
+          "chestnut"
+         ],
+         "scale": {
+          "small": 0.5
+         },
+         "nouns": [
+          "bread",
+          "loaf"
+         ],
+         "children": [
+          {
+           "id": "goods-food-baked-bread-baguette",
+           "longest.min": 0.35,
+           "longest.max": 0.4,
+           "nouns": [
+            "baguette",
+            "french bread"
+           ]
+          },
+          {
+           "id": "goods-food-baked-bread-bun",
+           "longest.min": 0.1,
+           "longest.max": 0.15,
+           "band": [
+            "tan",
+            "camel"
+           ],
+           "nouns": [
+            "bun",
+            "roll",
+            "burger bun",
+            "steamed bun"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "goods-food-baked-pie",
+         "high.min": 0.05,
+         "high.max": 0.1,
+         "nouns": [
+          "pie"
+         ]
+        },
+        {
+         "id": "goods-food-baked-cake",
+         "high.min": 0.1,
+         "high.max": 0.25,
+         "nouns": [
+          "cake",
+          "birthday cake",
+          "cake slice"
+         ]
+        },
+        {
+         "id": "goods-food-baked-pastry",
+         "longest.min": 0.05,
+         "longest.max": 0.2,
+         "bands.max": 6,
+         "nouns": [
+          "pretzel",
+          "cinnamon roll",
+          "cream puff"
+         ],
+         "children": [
+          {
+           "id": "goods-food-baked-pastry-cookie",
+           "longest.min": 0.1,
+           "longest.max": 0.15,
+           "nouns": [
+            "cookie",
+            "gingerbread house"
+           ],
+           "children": [
+            {
+             "id": "goods-food-baked-pastry-cookie-gingerbread",
+             "longest.min": 0.2,
+             "longest.max": 0.25,
+             "nouns": [
+              "gingerbread man",
+              "gingerbread woman"
+             ]
+            }
+           ]
+          },
+          {
+           "id": "goods-food-baked-pastry-donut",
+           "longest.min": 0.15,
+           "longest.max": 0.2,
+           "band": [
+            "tan",
+            "camel"
+           ],
+           "nouns": [
+            "donut"
+           ]
+          },
+          {
+           "id": "goods-food-baked-pastry-waffle",
+           "longest.min": 0.15,
+           "longest.max": 0.2,
+           "nouns": [
+            "waffle"
+           ]
+          },
+          {
+           "id": "goods-food-baked-pastry-croissant",
+           "longest.min": 0.2,
+           "longest.max": 0.25,
+           "nouns": [
+            "croissant"
+           ]
+          },
+          {
+           "id": "goods-food-baked-pastry-cupcake",
+           "longest.min": 0.1,
+           "longest.max": 0.15,
+           "band": [
+            "tan",
+            "camel"
+           ],
+           "nouns": [
+            "cupcake",
+            "muffin"
+           ]
+          },
+          {
+           "id": "goods-food-baked-pastry-pancake",
+           "longest.min": 0.3,
+           "longest.max": 0.35,
+           "nouns": [
+            "pancake",
+            "pancake stack",
+            "crepe"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "goods-material",
+     "tpu.max": 5000,
+     "band.special-organic": [
+      "tan"
+     ],
+     "nouns": [
+      "raw stock"
+     ],
+     "children": [
+      {
+       "id": "goods-material-metal",
+       "scale": {
+        "small": 0.5
+       },
+       "nouns": [
+        "bar",
+        "nugget",
+        "ore lump"
+       ],
+       "children": [
+        {
+         "id": "goods-material-metal-parts",
+         "longest.min": 0.3,
+         "longest.max": 0.7,
+         "nouns": [
+          "spare part",
+          "gasket",
+          "horse bit"
+         ],
+         "children": [
+          {
+           "id": "goods-material-metal-parts-pipe",
+           "thin.min": 0.012,
+           "nouns": [
+            "pipe (stock)",
+            "pipe bundle"
+           ]
+          },
+          {
+           "id": "goods-material-metal-parts-gear",
+           "longest.min": 0.1,
+           "longest.max": 0.3,
+           "nouns": [
+            "gear",
+            "cog",
+            "sprocket"
+           ]
+          }
+         ],
+         "thin.min": 0.012
+        },
+        {
+         "id": "goods-material-metal-ingot",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "ingot",
+          "bar (metal)",
+          "gold bar",
+          "ingot stack"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-material-wood",
+       "children": [
+        {
+         "id": "goods-material-wood-log",
+         "longest.min": 0.3,
+         "longest.max": 0.6,
+         "has": [
+          [
+           "wood",
+           "bark"
+          ],
+          "bark"
+         ],
+         "scale": {
+          "big": {
+           "longest.min": 0.6,
+           "longest.max": 1.4
+          }
+         },
+         "nouns": [
+          "log (cut)",
+          "timber",
+          "firewood",
+          "cordwood"
+         ]
+        },
+        {
+         "id": "goods-material-wood-plank",
+         "longest.min": 0.45,
+         "longest.max": 0.8,
+         "nouns": [
+          "plank (stock)",
+          "board (loose)"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-material-stone",
+       "longest.min": 0.2,
+       "longest.max": 0.45,
+       "nouns": [
+        "brick (loose)",
+        "cut block",
+        "breeze block"
+       ]
+      },
+      {
+       "id": "goods-material-textile",
+       "longest.min": 0.1,
+       "longest.max": 1,
+       "thin.min": 0.012,
+       "bands.max": 6,
+       "nouns": [
+        "textile bolt",
+        "cloth roll",
+        "cotton reel",
+        "spool (thread)",
+        "sewing button"
+       ]
+      },
+      {
+       "id": "goods-material-leather",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "nouns": [
+        "hide",
+        "leather",
+        "hide roll",
+        "pelt"
+       ]
+      },
+      {
+       "id": "goods-material-crop",
+       "children": [
+        {
+         "id": "goods-material-crop-wheat",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "thin.min": 0.012,
+         "nouns": [
+          "wheat",
+          "wheat sheaf"
+         ]
+        },
+        {
+         "id": "goods-material-crop-hay",
+         "longest.min": 0.3,
+         "longest.max": 1.2,
+         "thin.min": 0.005,
+         "band": [
+          "tan"
+         ],
+         "nouns": [
+          "haystack",
+          "hay",
+          "hay bale"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "children": [
+    {
+     "id": "build-part",
+     "longest.min": 4,
+     "longest.max": 6.5,
+     "tpu.max": 5000,
+     "nouns": [
+      "room",
+      "cellar",
+      "souterrain",
+      "dungeon"
+     ],
+     "children": [
+      {
+       "id": "build-part-door",
+       "high.min": 0.6,
+       "high.max": 1.2,
+       "tpu.max": 10000,
+       "nouns": [
+        "door"
+       ],
+       "children": [
+        {
+         "id": "build-part-door-trapdoor",
+         "longest.min": 0.6,
+         "longest.max": 0.9,
+         "scale": {
+          "big": 2
+         },
+         "nouns": [
+          "trapdoor",
+          "hatch"
+         ]
+        },
+        {
+         "id": "build-part-door-single",
+         "high.min": 0.6,
+         "high.max": 1.2
+        },
+        {
+         "id": "build-part-door-doorway",
+         "high.min": 0.9,
+         "high.max": 1.4,
+         "nouns": [
+          "doorway"
+         ]
+        },
+        {
+         "id": "build-part-door-double",
+         "high.min": 0.7,
+         "high.max": 1.2,
+         "nouns": [
+          "double door",
+          "sliding door"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-part-gate",
+       "nouns": [
+        "gate (building)",
+        "portcullis"
+       ],
+       "children": [
+        {
+         "id": "build-part-gate-single",
+         "high.min": 0.8,
+         "high.max": 1.6
+        },
+        {
+         "id": "build-part-gate-gateway",
+         "high.min": 0.9,
+         "high.max": 3,
+         "scale": {
+          "small": 0.6
+         },
+         "nouns": [
+          "gateway"
+         ],
+         "children": [
+          {
+           "id": "build-part-gate-gateway-torii",
+           "high.min": 1,
+           "high.max": 1.6,
+           "nouns": [
+            "torii",
+            "shrine gate"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-part-floor",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "nouns": [
+        "floor",
+        "floor tile",
+        "ceiling"
+       ],
+       "children": [
+        {
+         "id": "build-part-floor-unit",
+         "longest.min": 0.7,
+         "longest.max": 1.6,
+         "children": [
+          {
+           "id": "build-part-floor-unit-wood",
+           "longest.min": 0.5,
+           "longest.max": 3.5,
+           "nouns": [
+            "wood floor",
+            "plank floor"
+           ]
+          },
+          {
+           "id": "build-part-floor-unit-stone",
+           "longest.min": 0.5,
+           "longest.max": 2.5,
+           "thin.min": 0.012,
+           "nouns": [
+            "stone floor",
+            "flagstone floor",
+            "cobblestone floor",
+            "paving"
+           ]
+          },
+          {
+           "id": "build-part-floor-unit-dirt",
+           "longest.min": 0.5,
+           "longest.max": 1,
+           "nouns": [
+            "dirt floor",
+            "earth floor"
+           ]
+          },
+          {
+           "id": "build-part-floor-unit-tiled",
+           "longest.min": 0.5,
+           "longest.max": 1.2,
+           "nouns": [
+            "tiled floor",
+            "checker floor",
+            "kitchen floor"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-part-roof",
+       "longest.min": 2,
+       "longest.max": 3,
+       "band.ceramic": [
+        "sienna"
+       ],
+       "nouns": [
+        "roof",
+        "gable"
+       ],
+       "children": [
+        {
+         "id": "build-part-roof-unit",
+         "longest.min": 0.5,
+         "longest.max": 2.5
+        },
+        {
+         "id": "build-part-roof-trim",
+         "nouns": [
+          "roof tile",
+          "ridge tile",
+          "roof ridge",
+          "roof rake",
+          "roof accent"
+         ]
+        },
+        {
+         "id": "build-part-roof-tower",
+         "longest.min": 2,
+         "longest.max": 3,
+         "nouns": [
+          "tower roof",
+          "roof spire",
+          "dome roof"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-part-chimney",
+       "high.min": 0.5,
+       "high.max": 4.5,
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "band.ceramic": [
+        "sienna",
+        "ivory"
+       ],
+       "nouns": [
+        "chimney",
+        "roof chimney",
+        "smokestack",
+        "chimney stack",
+        "fireplace chimney"
+       ]
+      },
+      {
+       "id": "build-part-window",
+       "longest.min": 0.35,
+       "longest.max": 1.2,
+       "nouns": [
+        "window",
+        "shutter"
+       ],
+       "thin.min": 0.012
+      },
+      {
+       "id": "build-part-wall",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "nouns": [
+        "wall",
+        "wall segment",
+        "corner"
+       ],
+       "children": [
+        {
+         "id": "build-part-wall-unit",
+         "high.min": 0.5,
+         "high.max": 1.2,
+         "children": [
+          {
+           "id": "build-part-wall-unit-doorway",
+           "high.min": 0.9,
+           "high.max": 1.6,
+           "nouns": [
+            "wall with doorway",
+            "door wall",
+            "doorway wall"
+           ]
+          },
+          {
+           "id": "build-part-wall-unit-window",
+           "high.min": 0.5,
+           "high.max": 1.4,
+           "thin.min": 0.012,
+           "nouns": [
+            "wall with window",
+            "window wall"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "build-part-wall-rampart",
+         "high.min": 0.8,
+         "high.max": 3,
+         "nouns": [
+          "rampart",
+          "curtain wall",
+          "battlement",
+          "perimeter wall",
+          "palisade"
+         ]
+        },
+        {
+         "id": "build-part-wall-arch",
+         "longest.min": 0.5,
+         "longest.max": 2.5,
+         "nouns": [
+          "arch (building)",
+          "archway",
+          "freestanding arch",
+          "hoop arch"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-part-pillar",
+       "longest.min": 0.6,
+       "longest.max": 2.5,
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "nouns": [
+        "pillar",
+        "column"
+       ]
+      },
+      {
+       "id": "build-part-frame",
+       "longest.min": 0.7,
+       "longest.max": 3,
+       "thin.min": 0.012,
+       "bands.max": 6,
+       "nouns": [
+        "frame",
+        "framework",
+        "post-and-beam frame",
+        "structure (open)"
+       ],
+       "children": [
+        {
+         "id": "build-part-frame-scaffold",
+         "longest.min": 0.6,
+         "longest.max": 1.8,
+         "nouns": [
+          "scaffold",
+          "scaffolding"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-part-corridor",
+       "high.min": 0.45,
+       "high.max": 1.4,
+       "nouns": [
+        "corridor",
+        "tunnel",
+        "hallway"
+       ]
+      },
+      {
+       "id": "build-part-puzzle",
+       "longest.min": 0.2,
+       "longest.max": 1.4,
+       "thin.min": 0.012,
+       "nouns": [
+        "puzzle tile",
+        "puzzle conduit",
+        "puzzle track",
+        "sliding platform"
+       ]
+      },
+      {
+       "id": "build-part-beam",
+       "nouns": [
+        "beam",
+        "girder",
+        "truss",
+        "strut"
+       ]
+      },
+      {
+       "id": "build-part-bracket",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "nouns": [
+        "bracket",
+        "brace plate"
+       ]
+      },
+      {
+       "id": "build-part-mill",
+       "thin.min": 0.005,
+       "nouns": [
+        "waterwheel",
+        "water wheel",
+        "windmill blade",
+        "sail (windmill)",
+        "flume",
+        "water channel"
+       ]
+      },
+      {
+       "id": "build-part-module",
+       "nouns": [
+        "tower section",
+        "building module",
+        "crypt section"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-finished",
+     "tpu.max": 10000,
+     "band.ceramic": [
+      "sienna"
+     ],
+     "children": [
+      {
+       "id": "build-finished-residential",
+       "band.leaf": [
+        "moss"
+       ],
+       "nouns": [],
+       "children": [
+        {
+         "id": "build-finished-residential-house",
+         "nouns": [
+          "house (whole)",
+          "hut",
+          "cottage",
+          "annex",
+          "lean-to"
+         ]
+        },
+        {
+         "id": "build-finished-residential-apartment",
+         "nouns": [
+          "apartment building",
+          "block of flats",
+          "townhouse block"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-finished-military",
+       "children": [
+        {
+         "id": "build-finished-military-barracks",
+         "thin.min": 0.005,
+         "nouns": [
+          "barracks",
+          "stable",
+          "dojo",
+          "archery range",
+          "butts",
+          "weapon shop"
+         ]
+        },
+        {
+         "id": "build-finished-military-castle",
+         "nouns": [
+          "castle",
+          "fortress",
+          "keep"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-finished-tower",
+       "nouns": [
+        "tower",
+        "belltower",
+        "lighthouse"
+       ],
+       "children": [
+        {
+         "id": "build-finished-tower-skyscraper",
+         "band": [
+          [
+           "ivory"
+          ],
+          [
+           "nickel"
+          ]
+         ],
+         "nouns": [
+          "skyscraper"
+         ]
+        },
+        {
+         "id": "build-finished-tower-watch",
+         "nouns": [
+          "watchtower",
+          "lookout tower"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-finished-religious",
+       "nouns": [
+        "temple",
+        "pagoda"
+       ],
+       "children": [
+        {
+         "id": "build-finished-religious-church",
+         "thin.min": 0.005,
+         "nouns": [
+          "church",
+          "chapel",
+          "cathedral"
+         ]
+        },
+        {
+         "id": "build-finished-religious-crypt",
+         "nouns": [
+          "crypt",
+          "mausoleum"
+         ]
+        },
+        {
+         "id": "build-finished-religious-shrine",
+         "nouns": [
+          "shrine"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-finished-work",
+       "children": [
+        {
+         "id": "build-finished-work-agricultural",
+         "nouns": [
+          "farm",
+          "farmhouse"
+         ],
+         "children": [
+          {
+           "id": "build-finished-work-agricultural-silo",
+           "nouns": [
+            "silo",
+            "granary"
+           ]
+          },
+          {
+           "id": "build-finished-work-agricultural-barn",
+           "nouns": [
+            "barn"
+           ]
+          },
+          {
+           "id": "build-finished-work-agricultural-coop",
+           "nouns": [
+            "chicken coop",
+            "hutch",
+            "kennel",
+            "animal house"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "build-finished-work-industrial",
+         "nouns": [
+          "warehouse",
+          "storage"
+         ],
+         "children": [
+          {
+           "id": "build-finished-work-industrial-workshop",
+           "nouns": [
+            "blacksmith",
+            "smithy",
+            "forge",
+            "sawmill",
+            "lumbermill"
+           ]
+          },
+          {
+           "id": "build-finished-work-industrial-mill",
+           "thin.min": 0.005,
+           "nouns": [
+            "watermill",
+            "windmill",
+            "mill"
+           ]
+          },
+          {
+           "id": "build-finished-work-industrial-factory",
+           "nouns": [
+            "factory",
+            "plant"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "build-finished-work-commercial",
+         "nouns": [
+          "inn",
+          "tavern",
+          "market house",
+          "office",
+          "shop"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-canopy",
+     "longest.min": 0.8,
+     "longest.max": 1.2,
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 5000,
+     "nouns": [
+      "canopy",
+      "parasol"
+     ],
+     "children": [
+      {
+       "id": "build-canopy-stall",
+       "longest.min": 0.7,
+       "longest.max": 1.4,
+       "thin.min": 0.005,
+       "nouns": [
+        "stall",
+        "market stand",
+        "awning",
+        "market"
+       ]
+      },
+      {
+       "id": "build-canopy-tent",
+       "longest.min": 1.6,
+       "longest.max": 2.5,
+       "thin.min": 0.012,
+       "nouns": [
+        "tent",
+        "tipi"
+       ],
+       "children": [
+        {
+         "id": "build-canopy-tent-camping",
+         "longest.min": 0.8,
+         "longest.max": 1.8,
+         "nouns": [
+          "camping tent"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-canopy-gazebo",
+       "longest.min": 0.9,
+       "longest.max": 3,
+       "nouns": [
+        "gazebo",
+        "event tent",
+        "party tent",
+        "pavilion"
+       ]
+      },
+      {
+       "id": "build-canopy-shelter",
+       "longest.min": 1,
+       "longest.max": 1.8,
+       "nouns": [
+        "shelter",
+        "bus shelter",
+        "porch",
+        "pergola"
+       ]
+      }
      ]
     }
    ]

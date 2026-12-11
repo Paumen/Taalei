@@ -1,16 +1,16 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=6b031f2bd9';
-import { makeChipStrip, layoutChips, syncChips, showChipState as showState, chipName, nextState } from './chiprij.js?v=50bdb27530';
-import { colorSwatches, setBands } from './color-edits.js?v=06777eaf97';
-import { renderCommentBox } from './comments.js?v=99a5550112';
-import { isFlagged, setFlag } from './flags.js?v=c1424a703a';
-import { mountExtractBar, setPageParts, downloadExtract } from './extract.js?v=0794733140';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=e05a2c810d';
+import { makeChipStrip, layoutChips, syncChips, showChipState as showState, chipName, nextState } from './chiprij.js?v=f07af1e13f';
+import { colorSwatches, setBands } from './color-edits.js?v=7e7d914011';
+import { renderCommentBox } from './comments.js?v=5beb4c1945';
+import { isFlagged, setFlag } from './flags.js?v=15b2e4a8d4';
+import { mountExtractBar, setPageParts, downloadExtract } from './extract.js?v=d91f63a8a3';
 import { stamped } from './stamps.js?v=04e3ee3113';
 import {
   number, readableBytes, dimensions, longest, kindParent, kindChain,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, lintLevels, lintChecks, lintText,
   withParents, collectColors, hydrate, WORKFILES, modelUrl, flatMode, setLighting, copyWithFeedback, saveFile,
-} from './shared.js?v=edc551c3ed';
-import './bouwstempel.js?v=78c2b0271e';
+} from './shared.js?v=763fb45892';
+import './bouwstempel.js?v=4fc812151b';
 
 const DIRECTIONS = [
   { id: 'links', sign: '←', name: 'Left', default: 'Discard' },
@@ -603,7 +603,7 @@ function makeBeforeViewer(after, src, name) {
 }
 
 async function drawScaleCard(model, canvas) {
-  if (!drawAtScale) ({ drawFamily: drawAtScale } = await import('./scale-draw.js?v=f855b888f0'));
+  if (!drawAtScale) ({ drawFamily: drawAtScale } = await import('./scale-draw.js?v=fbeebf1214'));
   const scale = (model.tags ?? []).find((t) => t.startsWith('scale-'));
   const limits = (scale && limitsPerKind[`${model.kind} ${scale}`]) ?? limitsPerKind[model.kind] ?? {};
   const high = model.wdh[2];

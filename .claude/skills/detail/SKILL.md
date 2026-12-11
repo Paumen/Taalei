@@ -21,7 +21,7 @@ rebuild, `review` the PO's verdicts.
   form and size (apple, book, cleaver, human skull, axe; not
   str-fixture-marker, str-fixture-leisure, ship, mammal, computer, toy,
   audio, instrument, phone), compare each model's `tpu` with the kind median.
-  Leave out `char`, `set`, and models tagged `plural` or `comp`.
+  Leave out `actor`, `set`, and models tagged `plural` or `comp`.
 - **Look for clusters:** outliers often share a kit (styloo, m3-base, quat),
   which points at one modelling habit to treat the same way.
 - **Many-sided round parts:** `node lint/sides.mjs [ids]`.

@@ -18,8 +18,10 @@ ids, and lists models whose findings or rules changed. Rebuild the catalogue
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 const VARS = read('lint/variables.json');
 const checks = buildChecks({ vars: VARS, kinds: read(VARS.kinds), materials: read(VARS.materials), measures: read(VARS.measures) });
-const KIND = /(?<![\w-])(obj|str|env|char|sym|set|[a-z]+)(-[a-z0-9]+)+(?![\w-])/g;
-const plain = (v) => JSON.stringify(v, (k, x) => (k === 'from' ? undefined : x)).replace(KIND, (t) => (checks.limits.has(t) ? 'K' : t));
+const KIND = /(?<![\w-])[a-z]+(-[a-z0-9]+)*(?![\w-])/g;
+const ROOTS = new Set(['obj', 'str', 'env', 'char', 'sym', 'set']);
+const norm = (text) => text.replace(KIND, (t) => (checks.limits.has(t) || ROOTS.has(t) ? 'K' : t));
+const plain = (v) => norm(JSON.stringify(v, (k, x) => (k === 'from' ? undefined : x)));
 
 const snap = () => Object.fromEntries(read('catalog/build/catalog.json').models.map((m) => {
   const k = m.kind;
@@ -50,7 +52,7 @@ if (mode === 'snap') {
     if (!n) { changed.push(`${id}: gone`); continue; }
     if (n.kind !== w.kind) moved++;
     for (const part of ['lint', 'mark', 'rules']) {
-      if (w[part] !== n[part]) changed.push(`${id} (${w.kind} → ${n.kind}) ${part}:\n   was ${w[part]}\n   now ${n[part]}`);
+      if (norm(w[part]) !== n[part]) changed.push(`${id} (${w.kind} → ${n.kind}) ${part}:\n   was ${w[part]}\n   now ${n[part]}`);
     }
   }
   for (const id of Object.keys(now)) if (!was[id]) changed.push(`${id}: new`);

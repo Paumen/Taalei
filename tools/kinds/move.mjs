@@ -4,21 +4,24 @@ import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const HELP = `move.mjs old=new [old=new ...] [rules:from=to ...] [--write]
+const HELP = `move.mjs old=new [old=new ...] [rules:from=to ...] [hoist:id ...] [--write]
 
 Moves kind branches in lint/kinds.json and renames their ids in every tracked
 text file outside kits/. A missing new parent is made as an empty kind.
 Rules the branch inherited and would lose or change are set on its top.
 rules:from=to moves the own rules of kind from onto kind to, after the moves
-(to keeps a rule it already has). Without --write it only prints the plan. Every write is added to
+(to keeps a rule it already has). hoist:id lifts every rule that all
+children of id hold alike, and id lacks, onto id; give it only to a kind
+without own models. Without --write it only prints the plan. Every write is added to
 tools/kinds/moves.json. Then rebuild: node catalog/tools/build-catalog.mjs,
 node catalog/tools/build-thumbs.mjs, and check with tools/kinds/check.mjs.`;
 
 const args = process.argv.slice(2);
 const write = args.includes('--write');
 const pairs = args.filter((a) => a.includes('=') && !a.startsWith('rules:')).map((a) => a.split('='));
+const hoists = args.filter((a) => a.startsWith('hoist:')).map((a) => a.slice(6));
 const pushes = args.filter((a) => a.startsWith('rules:')).map((a) => a.slice(6).split('='));
-if (!pairs.length && !pushes.length || args.includes('--help')) { console.log(HELP); process.exit(pairs.length ? 0 : 1); }
+if (!pairs.length && !pushes.length && !hoists.length || args.includes('--help')) { console.log(HELP); process.exit(pairs.length ? 0 : 1); }
 
 const path = (p) => join(ROOT, p);
 const readJson = (p) => JSON.parse(readFileSync(path(p), 'utf8'));
@@ -173,12 +176,34 @@ for (const [from, to] of pushes) {
   pushed.push({ from, to, keys, kept });
 }
 
+const hoisted = [];
+for (const id of hoists) {
+  const a = byId.get(id);
+  if (!a?.children?.length) throw new Error(`hoist:${id}: no such kind with children`);
+  const keys = Object.keys(a.children[0]).filter((k) => !SKIP.has(k) && a[k] === undefined
+    && a.children.every((c) => same(c[k], a.children[0][k])));
+  const extra = Object.fromEntries(keys.map((k) => [k, a.children[0][k]]));
+  for (const c of a.children) for (const k of keys) delete c[k];
+  const na = rebuild(a, extra);
+  const parent = parentOf.get(id);
+  const list = parent ? parent.children : kinds.kinds;
+  list[list.indexOf(a)] = na;
+  index();
+  hoisted.push({ id, keys });
+}
+
 const files = execSync('git ls-files', { cwd: ROOT, encoding: 'utf8' }).split('\n')
   .filter((f) => f && !f.startsWith('kits/') && /\.(mjs|js|json|html|md)$/.test(f) && !BUILT.has(f));
-const TOKEN = /(?<![\w-])(['"`]|kind:)?([a-z]+(?:-[a-z0-9]+)*)(?![\w-])/g;
+const TOKEN = /(?<![\w-])(['"`]|kind:)?([a-z]+(?:-[a-z0-9]+)*)(?![\w:-])/g;
+const PREFIX = /(['"`])([a-z]+(?:-[a-z0-9]+)*)-(['"`])/g;
 const replaceIn = (text) => {
   let n = 0;
-  const out = text.replace(TOKEN, (all, pre = '', id) => {
+  const out = text.replace(PREFIX, (all, a, id, b) => {
+    const to = map.get(id);
+    if (!to || to === id) return all;
+    n++;
+    return `${a}${to}-${b}`;
+  }).replace(TOKEN, (all, pre = '', id) => {
     const to = map.get(id);
     if (!to || to === id) return all;
     if (!id.includes('-') && !pre) return all;
@@ -235,6 +260,7 @@ for (const p of pushed) {
   console.log(`rules ${p.from} → ${p.to}: ${p.keys.join(', ')}`);
   if (p.kept.length) console.log(`   ! ${p.to} keeps its own ${p.kept.join(', ')}`);
 }
+for (const h of hoisted) console.log(`hoist onto ${h.id}: ${h.keys.join(', ') || 'nothing'}`);
 if (created.length) console.log(`new kinds: ${created.join(', ')}`);
 for (const w of warnings) console.log(`! ${w}`);
 console.log(`${touched.length} files, ${touched.reduce((s, [, n]) => s + n, 0)} ids${write ? ' rewritten' : ' to rewrite'}`);
