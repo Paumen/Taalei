@@ -961,6 +961,16 @@
          ]
         }
        ]
+      },
+      {
+       "id": "actor-held-optic",
+       "longest.min": 0.1,
+       "longest.max": 0.8,
+       "thin.min": 0.012,
+       "nouns": [
+        "spyglass",
+        "binoculars"
+       ]
       }
      ]
     },
@@ -2801,9 +2811,7 @@
         "small": 0.5
        },
        "nouns": [
-        "bar",
-        "nugget",
-        "ore lump"
+        "bar"
        ],
        "children": [
         {
@@ -2818,34 +2826,10 @@
          ]
         },
         {
-         "id": "goods-raw-metal-kitbash",
-         "longest.min": 0.3,
-         "longest.max": 0.7,
-         "thin.min": 0.012,
+         "id": "goods-raw-metal-nugget",
          "nouns": [
-          "spare part",
-          "gasket",
-          "horse bit"
-         ],
-         "children": [
-          {
-           "id": "goods-raw-metal-kitbash-pipe",
-           "thin.min": 0.012,
-           "nouns": [
-            "pipe (stock)",
-            "pipe bundle"
-           ]
-          },
-          {
-           "id": "goods-raw-metal-kitbash-gear",
-           "longest.min": 0.1,
-           "longest.max": 0.3,
-           "nouns": [
-            "gear",
-            "cog",
-            "sprocket"
-           ]
-          }
+          "nugget",
+          "ore lump"
          ]
         }
        ]
@@ -2899,20 +2883,6 @@
        ]
       },
       {
-       "id": "goods-raw-textile",
-       "longest.min": 0.1,
-       "longest.max": 1,
-       "thin.min": 0.012,
-       "bands.max": 6,
-       "nouns": [
-        "textile bolt",
-        "cloth roll",
-        "cotton reel",
-        "spool (thread)",
-        "sewing button"
-       ]
-      },
-      {
        "id": "goods-raw-leather",
        "longest.min": 0.5,
        "longest.max": 1.2,
@@ -2950,86 +2920,6 @@
           "hay bale"
          ]
         }
-       ]
-      },
-      {
-       "id": "goods-raw-chain",
-       "longest.min": 0.05,
-       "longest.max": 0.8,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-iron-mid"
-       ],
-       "tpu.max": 10000,
-       "palette.paper-cardboard": [
-        "amber"
-       ],
-       "nouns": [
-        "chain",
-        "chain link",
-        "chain coil",
-        "shackle"
-       ]
-      },
-      {
-       "id": "goods-raw-fastener",
-       "longest.min": 0.05,
-       "longest.max": 0.6,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-iron-mid"
-       ],
-       "tpu.max": 10000,
-       "palette.paper-cardboard": [
-        "amber"
-       ],
-       "nouns": [
-        "screw",
-        "nail",
-        "bolt (fastener)",
-        "pin",
-        "tent peg",
-        "clothes peg"
-       ]
-      },
-      {
-       "id": "goods-raw-hook",
-       "longest.min": 0.15,
-       "longest.max": 0.35,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-iron-mid"
-       ],
-       "tpu.max": 10000,
-       "palette.paper-cardboard": [
-        "amber"
-       ],
-       "nouns": [
-        "hook",
-        "meat hook",
-        "fish hook",
-        "fishing lure"
-       ]
-      },
-      {
-       "id": "goods-raw-rope",
-       "longest.min": 0.3,
-       "longest.max": 3,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-iron-mid"
-       ],
-       "tpu.max": 10000,
-       "palette.paper-cardboard": [
-        "amber"
-       ],
-       "nouns": [
-        "rope",
-        "rope coil",
-        "rope bundle",
-        "net",
-        "fishing net",
-        "cable drum"
        ]
       }
      ]
@@ -3192,8 +3082,6 @@
        "tpu.max": 10000,
        "nouns": [
         "lipstick",
-        "makeup palette",
-        "powder compact",
         "mirror (hand)"
        ]
       }
@@ -3241,22 +3129,6 @@
           "grind rail"
          ]
         }
-       ]
-      },
-      {
-       "id": "gear-venue-fixture",
-       "longest.min": 0.8,
-       "longest.max": 3,
-       "thin.min": 0.012,
-       "tpu.max": 5000,
-       "nouns": [
-        "ferris wheel",
-        "grandstand",
-        "grand stand",
-        "bleachers",
-        "starting block",
-        "diving board",
-        "lifeguard chair"
        ]
       },
       {
@@ -3362,6 +3234,15 @@
         "craps table",
         "roulette table",
         "playmat"
+       ]
+      },
+      {
+       "id": "gear-venue-bowling",
+       "thin.min": 0.012,
+       "nouns": [
+        "bowling pin",
+        "pin formation",
+        "pinsetter"
        ]
       }
      ]
@@ -3876,15 +3757,6 @@
           "hanging scale",
           "kitchen scale"
          ]
-        },
-        {
-         "id": "gear-instrument-science-optic",
-         "longest.min": 0.1,
-         "longest.max": 0.8,
-         "nouns": [
-          "spyglass",
-          "binoculars"
-         ]
         }
        ]
       },
@@ -3915,6 +3787,98 @@
           "grinder",
           "grindstone",
           "workbench (grinding)"
+         ]
+        },
+        {
+         "id": "gear-instrument-workshop-chain",
+         "longest.min": 0.05,
+         "longest.max": 0.8,
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-iron-mid"
+         ],
+         "tpu.max": 10000,
+         "palette.paper-cardboard": [
+          "amber"
+         ],
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "chain",
+          "chain link",
+          "chain coil",
+          "shackle"
+         ]
+        },
+        {
+         "id": "gear-instrument-workshop-hook",
+         "longest.min": 0.15,
+         "longest.max": 0.35,
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-iron-mid"
+         ],
+         "tpu.max": 10000,
+         "palette.paper-cardboard": [
+          "amber"
+         ],
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "hook",
+          "meat hook",
+          "fish hook",
+          "fishing lure"
+         ]
+        },
+        {
+         "id": "gear-instrument-workshop-fastener",
+         "longest.min": 0.05,
+         "longest.max": 0.6,
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-iron-mid"
+         ],
+         "tpu.max": 10000,
+         "palette.paper-cardboard": [
+          "amber"
+         ],
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "screw",
+          "nail",
+          "bolt (fastener)",
+          "pin",
+          "tent peg",
+          "clothes peg"
+         ]
+        },
+        {
+         "id": "gear-instrument-workshop-rope",
+         "longest.min": 0.3,
+         "longest.max": 3,
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-iron-mid"
+         ],
+         "tpu.max": 10000,
+         "palette.paper-cardboard": [
+          "amber"
+         ],
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "rope",
+          "rope coil",
+          "rope bundle",
+          "net",
+          "fishing net",
+          "cable drum"
          ]
         }
        ]
@@ -4220,20 +4184,6 @@
        ]
       },
       {
-       "id": "gear-machine-mill",
-       "thin.min": 0.005,
-       "longest.min": 4,
-       "longest.max": 6.5,
-       "nouns": [
-        "waterwheel",
-        "water wheel",
-        "windmill blade",
-        "sail (windmill)",
-        "flume",
-        "water channel"
-       ]
-      },
-      {
        "id": "gear-machine-power",
        "longest.min": 0.7,
        "longest.max": 2.5,
@@ -4242,16 +4192,6 @@
         "power pole",
         "power line",
         "overhead wires"
-       ]
-      },
-      {
-       "id": "gear-machine-tank",
-       "longest.min": 0.9,
-       "longest.max": 4.5,
-       "nouns": [
-        "tank",
-        "storage tank",
-        "water tower"
        ]
       },
       {
@@ -4265,18 +4205,6 @@
         "wind turbine",
         "wind pump",
         "windpump"
-       ]
-      },
-      {
-       "id": "gear-machine-well",
-       "longest.min": 0.8,
-       "longest.max": 1.2,
-       "scale": {
-        "big": 2
-       },
-       "bands.max": 6,
-       "nouns": [
-        "well"
        ]
       }
      ]
@@ -4386,63 +4314,6 @@
           "letter sign",
           "name sign",
           "marquee"
-         ]
-        },
-        {
-         "id": "decor-wall-sign-floor",
-         "longest.min": 0.3,
-         "longest.max": 0.9,
-         "nouns": [
-          "floor sign",
-          "wet floor sign",
-          "caution sign",
-          "signboard (freestanding)"
-         ]
-        },
-        {
-         "id": "decor-wall-sign-noticeboard",
-         "longest.min": 0.3,
-         "longest.max": 1.4,
-         "nouns": [
-          "notice board",
-          "noticeboard",
-          "corkboard",
-          "bulletin board",
-          "chalkboard"
-         ]
-        },
-        {
-         "id": "decor-wall-sign-menu",
-         "longest.min": 0.2,
-         "longest.max": 1.2,
-         "nouns": [
-          "menu board",
-          "price board",
-          "price totem",
-          "rate board",
-          "price card"
-         ]
-        },
-        {
-         "id": "decor-wall-sign-flag",
-         "longest.min": 0.7,
-         "longest.max": 1.4,
-         "has": [
-          "textile",
-          [
-           "wood",
-           "bark",
-           "metal"
-          ]
-         ],
-         "scale": {
-          "small": 0.5,
-          "big": 2
-         },
-         "thin.min": 0.005,
-         "nouns": [
-          "flag",
-          "pennant"
          ]
         }
        ]
@@ -4633,6 +4504,109 @@
          ]
         }
        ]
+      },
+      {
+       "id": "decor-standing-sign",
+       "children": [
+        {
+         "id": "decor-standing-sign-floor",
+         "longest.min": 0.3,
+         "longest.max": 0.9,
+         "scale": {
+          "small": 0.4,
+          "big": 2
+         },
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-steel",
+          "metal-iron-dark",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "tpu.max": 5000,
+         "palette.textile-cloth-dark": [
+          "hunter"
+         ],
+         "nouns": [
+          "floor sign",
+          "wet floor sign",
+          "caution sign",
+          "signboard (freestanding)"
+         ]
+        },
+        {
+         "id": "decor-standing-sign-menu",
+         "longest.min": 0.2,
+         "longest.max": 1.2,
+         "scale": {
+          "small": 0.4,
+          "big": 2
+         },
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-steel",
+          "metal-iron-dark",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "tpu.max": 5000,
+         "palette.textile-cloth-dark": [
+          "hunter"
+         ],
+         "nouns": [
+          "menu board",
+          "price board",
+          "price totem",
+          "rate board",
+          "price card"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "decor-standing-fire",
+       "children": [
+        {
+         "id": "decor-standing-fire-campfire",
+         "longest.min": 0.4,
+         "longest.max": 0.8,
+         "thin.min": 0.012,
+         "mat.metal": [
+          "metal-iron-mid",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "tpu.max": 5000,
+         "band.ceramic": [
+          "ivory"
+         ],
+         "nouns": [
+          "campfire",
+          "bonfire",
+          "fire pit"
+         ]
+        },
+        {
+         "id": "decor-standing-fire-brazier",
+         "longest.min": 0.3,
+         "longest.max": 0.6,
+         "thin.min": 0.012,
+         "mat.metal": [
+          "metal-iron-mid",
+          "metal-iron-dark",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "tpu.max": 5000,
+         "band.ceramic": [
+          "ivory"
+         ],
+         "nouns": [
+          "brazier",
+          "fire basket"
+         ]
+        }
+       ]
       }
      ]
     }
@@ -4793,6 +4767,21 @@
             "kennel",
             "animal house"
            ]
+          },
+          {
+           "id": "build-finished-work-agricultural-mill",
+           "thin.min": 0.005,
+           "longest.min": 4,
+           "longest.max": 6.5,
+           "tpu.max": 5000,
+           "nouns": [
+            "waterwheel",
+            "water wheel",
+            "windmill blade",
+            "sail (windmill)",
+            "flume",
+            "water channel"
+           ]
           }
          ]
         },
@@ -4844,70 +4833,126 @@
        ]
       },
       {
-       "id": "build-finished-canopy",
-       "longest.min": 0.8,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "ivory"
-       ],
-       "tpu.max": 5000,
-       "nouns": [
-        "canopy",
-        "parasol"
-       ],
+       "id": "build-finished-structure",
        "children": [
         {
-         "id": "build-finished-canopy-stall",
-         "longest.min": 0.7,
-         "longest.max": 1.4,
-         "thin.min": 0.005,
+         "id": "build-finished-structure-canopy",
+         "longest.min": 0.8,
+         "longest.max": 1.2,
+         "band.textile-cloth": [
+          "ivory"
+         ],
+         "tpu.max": 5000,
          "nouns": [
-          "stall",
-          "market stand",
-          "awning",
-          "market"
-         ]
-        },
-        {
-         "id": "build-finished-canopy-tent",
-         "longest.min": 1.6,
-         "longest.max": 2.5,
-         "thin.min": 0.012,
-         "nouns": [
-          "tent",
-          "tipi"
+          "canopy",
+          "parasol"
          ],
          "children": [
           {
-           "id": "build-finished-canopy-tent-camping",
-           "longest.min": 0.8,
+           "id": "build-finished-structure-canopy-stall",
+           "longest.min": 0.7,
+           "longest.max": 1.4,
+           "thin.min": 0.005,
+           "nouns": [
+            "stall",
+            "market stand",
+            "awning",
+            "market"
+           ]
+          },
+          {
+           "id": "build-finished-structure-canopy-tent",
+           "longest.min": 1.6,
+           "longest.max": 2.5,
+           "thin.min": 0.012,
+           "nouns": [
+            "tent",
+            "tipi"
+           ],
+           "children": [
+            {
+             "id": "build-finished-structure-canopy-tent-camping",
+             "longest.min": 0.8,
+             "longest.max": 1.8,
+             "nouns": [
+              "camping tent"
+             ]
+            }
+           ]
+          },
+          {
+           "id": "build-finished-structure-canopy-gazebo",
+           "longest.min": 0.9,
+           "longest.max": 3,
+           "nouns": [
+            "gazebo",
+            "event tent",
+            "party tent",
+            "pavilion"
+           ]
+          },
+          {
+           "id": "build-finished-structure-canopy-shelter",
+           "longest.min": 1,
            "longest.max": 1.8,
            "nouns": [
-            "camping tent"
+            "shelter",
+            "bus shelter",
+            "porch",
+            "pergola"
            ]
           }
          ]
         },
         {
-         "id": "build-finished-canopy-gazebo",
-         "longest.min": 0.9,
-         "longest.max": 3,
+         "id": "build-finished-structure-well",
+         "longest.min": 0.8,
+         "longest.max": 1.2,
+         "scale": {
+          "big": 2
+         },
+         "bands.max": 6,
+         "tpu.max": 5000,
          "nouns": [
-          "gazebo",
-          "event tent",
-          "party tent",
-          "pavilion"
+          "well"
          ]
         },
         {
-         "id": "build-finished-canopy-shelter",
-         "longest.min": 1,
-         "longest.max": 1.8,
+         "id": "build-finished-structure-tank",
+         "longest.min": 0.9,
+         "longest.max": 4.5,
+         "tpu.max": 5000,
          "nouns": [
-          "shelter",
-          "bus shelter",
-          "porch",
-          "pergola"
+          "tank",
+          "storage tank",
+          "water tower"
+         ]
+        },
+        {
+         "id": "build-finished-structure-mine",
+         "longest.min": 2.5,
+         "longest.max": 4,
+         "tpu.max": 5000,
+         "nouns": [
+          "mine",
+          "mine entrance",
+          "mine portal"
+         ]
+        },
+        {
+         "id": "build-finished-structure-leisure",
+         "longest.min": 0.8,
+         "longest.max": 3,
+         "thin.min": 0.012,
+         "tpu.max": 5000,
+         "nouns": [
+          "ferris wheel",
+          "grandstand",
+          "grand stand",
+          "bleachers",
+          "starting block",
+          "diving board",
+          "lifeguard chair"
          ]
         }
        ]
@@ -4967,6 +5012,26 @@
          "nouns": [
           "double door",
           "sliding door"
+         ]
+        },
+        {
+         "id": "build-prefab-door-fitting",
+         "longest.min": 0.05,
+         "longest.max": 0.35,
+         "thin.min": 0.01,
+         "tpu.max": 5000,
+         "band.ceramic": [
+          "ivory"
+         ],
+         "nouns": [
+          "knob",
+          "handle",
+          "pull",
+          "door lever",
+          "ring pull",
+          "bar handle",
+          "dial",
+          "button"
          ]
         }
        ]
@@ -5194,6 +5259,26 @@
           "freestanding arch",
           "hoop arch"
          ]
+        },
+        {
+         "id": "build-prefab-wall-installation",
+         "longest.min": 0.2,
+         "longest.max": 0.8,
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "nouns": [
+          "light switch",
+          "plug socket",
+          "fuse box",
+          "circuit breaker",
+          "smoke detector",
+          "fire alarm",
+          "light bulb",
+          "vent cover"
+         ]
         }
        ]
       },
@@ -5231,6 +5316,43 @@
           "scaffold",
           "scaffolding"
          ]
+        },
+        {
+         "id": "build-prefab-frame-kitbash",
+         "longest.min": 0.3,
+         "longest.max": 0.7,
+         "thin.min": 0.012,
+         "scale": {
+          "small": 0.5
+         },
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "spare part",
+          "gasket",
+          "horse bit"
+         ],
+         "children": [
+          {
+           "id": "build-prefab-frame-kitbash-pipe",
+           "thin.min": 0.012,
+           "nouns": [
+            "pipe (stock)",
+            "pipe bundle"
+           ]
+          },
+          {
+           "id": "build-prefab-frame-kitbash-gear",
+           "longest.min": 0.1,
+           "longest.max": 0.3,
+           "nouns": [
+            "gear",
+            "cog",
+            "sprocket"
+           ]
+          }
+         ]
         }
        ]
       },
@@ -5263,15 +5385,6 @@
         "girder",
         "truss",
         "strut"
-       ]
-      },
-      {
-       "id": "build-prefab-bracket",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "nouns": [
-        "bracket",
-        "brace plate"
        ]
       },
       {
@@ -5415,26 +5528,6 @@
        ]
       },
       {
-       "id": "build-prefab-installation",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "nouns": [
-        "light switch",
-        "plug socket",
-        "fuse box",
-        "circuit breaker",
-        "smoke detector",
-        "fire alarm",
-        "light bulb",
-        "vent cover"
-       ]
-      },
-      {
        "id": "build-prefab-mechanism",
        "children": [
         {
@@ -5537,17 +5630,6 @@
           "long bridge"
          ]
         }
-       ]
-      },
-      {
-       "id": "build-prefab-mine",
-       "longest.min": 2.5,
-       "longest.max": 4,
-       "tpu.max": 5000,
-       "nouns": [
-        "mine",
-        "mine entrance",
-        "mine portal"
        ]
       },
       {
@@ -5666,38 +5748,6 @@
            ]
           }
          ]
-        },
-        {
-         "id": "build-interior-light-campfire",
-         "longest.min": 0.4,
-         "longest.max": 0.8,
-         "thin.min": 0.012,
-         "mat.metal": [
-          "metal-iron-mid",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "nouns": [
-          "campfire",
-          "bonfire",
-          "fire pit"
-         ]
-        },
-        {
-         "id": "build-interior-light-brazier",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "thin.min": 0.012,
-         "mat.metal": [
-          "metal-iron-mid",
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "nouns": [
-          "brazier",
-          "fire basket"
-         ]
         }
        ]
       },
@@ -5774,6 +5824,15 @@
           "toilet paper",
           "toilet paper holder",
           "toilet roll holder"
+         ]
+        },
+        {
+         "id": "build-interior-bathroom-vanity",
+         "thin.min": 0.005,
+         "nouns": [
+          "makeup palette",
+          "powder compact",
+          "hand mirror"
          ]
         }
        ]
@@ -6140,6 +6199,32 @@
            ]
           }
          ]
+        },
+        {
+         "id": "build-interior-furniture-noticeboard",
+         "longest.min": 0.3,
+         "longest.max": 1.4,
+         "scale": {
+          "small": 0.4,
+          "big": 2
+         },
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-steel",
+          "metal-iron-dark",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "palette.textile-cloth-dark": [
+          "hunter"
+         ],
+         "nouns": [
+          "notice board",
+          "noticeboard",
+          "corkboard",
+          "bulletin board",
+          "chalkboard"
+         ]
         }
        ]
       },
@@ -6147,9 +6232,6 @@
        "id": "build-interior-textile",
        "longest.min": 0.15,
        "longest.max": 0.25,
-       "band.textile-cloth": [
-        "sienna"
-       ],
        "children": [
         {
          "id": "build-interior-textile-pillow",
@@ -6158,6 +6240,9 @@
          "nouns": [
           "pillow",
           "cushion"
+         ],
+         "band.textile-cloth": [
+          "sienna"
          ]
         },
         {
@@ -6173,6 +6258,9 @@
           "carpet",
           "picnic blanket",
           "folded blanket"
+         ],
+         "band.textile-cloth": [
+          "sienna"
          ]
         },
         {
@@ -6183,6 +6271,9 @@
           "mat",
           "doormat",
           "yoga mat"
+         ],
+         "band.textile-cloth": [
+          "sienna"
          ]
         },
         {
@@ -6194,6 +6285,26 @@
           "curtains",
           "blinds",
           "shower curtain"
+         ],
+         "band.textile-cloth": [
+          "sienna"
+         ]
+        },
+        {
+         "id": "build-interior-textile-cloth",
+         "longest.min": 0.1,
+         "longest.max": 1,
+         "thin.min": 0.012,
+         "bands.max": 6,
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "textile bolt",
+          "cloth roll",
+          "cotton reel",
+          "spool (thread)",
+          "sewing button"
          ]
         }
        ]
@@ -6207,22 +6318,6 @@
         "fireplace",
         "hearth",
         "fire grate"
-       ]
-      },
-      {
-       "id": "build-interior-fitting",
-       "longest.min": 0.05,
-       "longest.max": 0.35,
-       "thin.min": 0.01,
-       "nouns": [
-        "knob",
-        "handle",
-        "pull",
-        "door lever",
-        "ring pull",
-        "bar handle",
-        "dial",
-        "button"
        ]
       }
      ]
@@ -6919,6 +7014,38 @@
        "nouns": [
         "fire hydrant",
         "hydrant"
+       ]
+      },
+      {
+       "id": "infra-marker-flag",
+       "longest.min": 0.7,
+       "longest.max": 1.4,
+       "has": [
+        "textile",
+        [
+         "wood",
+         "bark",
+         "metal"
+        ]
+       ],
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "tpu.max": 5000,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "nouns": [
+        "flag",
+        "pennant"
        ]
       }
      ]

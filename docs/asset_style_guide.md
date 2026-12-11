@@ -289,7 +289,7 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
 | `B40` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:infra-vehicle-watercraft & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
-| `B43` | `kind:infra-vehicle-part` sails \| `kind:build-finished-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
+| `B43` | `kind:infra-vehicle-part` sails \| `kind:build-finished-structure-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
 | `B46` | `kind:goods-pocket-scroll` | `part:text` | is | `slate` |
 | `B47` | `kind:goods-pocket-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
 | `B51` | `kind:env-living-flora & !kind:env-living-flora-tree \| kind:env-living-flora & kind:env-living-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
@@ -313,7 +313,7 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B73` | `kind:env-terrain-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
 | `B75` | `kind:env-living-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
 | `B76` | `kind:env-living-fauna-fish \| kind:env-living-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
-| `B77` | `kind:build-prefab-roof`, and the roof of `kind:build-finished` and `kind:build-finished-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
+| `B77` | `kind:build-prefab-roof`, and the roof of `kind:build-finished` and `kind:build-finished-structure-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
 | `B78` | `kind:goods-container-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
 
 - **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run light at the top to dark at the eave, flat pieces take one tone, faces under the roof are darkest; values in `roof-tone.mjs --help`.
