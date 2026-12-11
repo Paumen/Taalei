@@ -38,7 +38,7 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['obj', 'goods-kitchenware', 'furnishing', 'goods-food',
+    branches: ['obj', 'goods-kitchenware', 'furnishing', 'decor', 'goods-food',
       'furnishing-light', 'goods-material', 'sym', 'gear', 'actor-held-utensil'],
   },
   { id: 'goods-container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['goods-container'] },
@@ -48,7 +48,8 @@ const SCALE_TABS = [
     branches: ['obj-equipment', 'obj-equipment-tool', 'actor', 'gear-venue-target', 'gear-siege', 'gear-workshop',
       'gear-science-scale', 'goods-supply', 'build-part-mechanism'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['str', 'build', 'infra', 'gear-venue-fixture', 'gear-venue-playground'] },
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['str', 'build', 'infra', 'gear-venue-fixture', 'gear-venue-playground',
+    'decor-sign', 'decor-wall-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain'] },
   { id: 'build-part', name: 'Str part', file: 'scale-str-part.html', branches: ['build-part'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
