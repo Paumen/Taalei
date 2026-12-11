@@ -55,7 +55,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 | `D02` | tri budget | `tpu`: tris per unit of footprint × height, each floored so a small model is not read as dense |
 | `D04` | variant group | models that read as one thing; `main` is the one shown |
 | `D05` | longest | an object's largest extent |
-| `D06` | grid part | `kind:build-part-floor-unit \| kind:build-part-wall-unit \| kind:build-part-roof-unit \| kind:build-part-frame \| kind:build-part-gate-gateway \| kind:build-part-door-doorway \| kind:build-part-corridor \| kind:build-part-floor \| kind:build-part-pillar \| kind:str-access-stairs \| kind:str-access-platform-deck \| kind:str-access-platform \| kind:str-access-ramp` |
+| `D06` | grid part | `kind:build-part-floor-unit \| kind:build-part-wall-unit \| kind:build-part-roof-unit \| kind:build-part-frame \| kind:build-part-gate-gateway \| kind:build-part-door-doorway \| kind:build-part-corridor \| kind:build-part-floor \| kind:build-part-pillar \| kind:build-part-stairs \| kind:build-part-platform-deck \| kind:build-part-platform \| kind:build-part-ramp` |
 
 **Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. Three exceptions, each set by a tool in `tools/import`:
 
@@ -122,7 +122,7 @@ Run `node lint/measures.mjs [row ids]`; `--help` says how the fields are measure
 
 ### 2.3 Size and budget
 
-`kind:set`, `kind:build-finished-tower-skyscraper`, `kind:build-finished-military-castle` and `kind:str-access-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`).
+`kind:set`, `kind:build-finished-tower-skyscraper`, `kind:build-finished-military-castle` and `kind:build-part-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`).
 
 Limits sit on the kind in `lint/kinds.json`: `high` or `longest` min and max, and `tpu.max` (`D02`). A `scale-small` or `scale-big` model is held to its kind's `scale`. A kit far off the middle of its kinds' ranges is reported as a kit size. `node lint/size.mjs --help` and `node lint/tpu.mjs --help` say how each is read.
 
@@ -244,8 +244,8 @@ Parts, nouns and groups the catalogue does not record. Checked by eye.
 | id | when | subject | assert | value |
 |---|---|---|---|---|
 | `M10` | `kind:goods-container-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
-| `M12` | `kind:obj-kitchenware-tableware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
-| `M13` | `kind:obj-kitchenware-tableware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
+| `M12` | `kind:goods-kitchenware-tableware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M13` | `kind:goods-kitchenware-tableware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
 | `M15` | `kind:obj-equipment-weapon \| kind:obj-equipment-tool` | `part:handle` | is | `wood:`, `textile-cloth:` |
 | `M16` | `kind:obj-equipment-weapon` | `part:strap` | is | `textile-cloth:`, `leather` |
 | `M17` | `kind:obj-equipment-weapon \| kind:obj-equipment-tool \| kind:actor-held-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
@@ -306,7 +306,7 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B60` `B62` | the trees of `B59` and `B61` | trunk; for `B62` also branch | UV 0.80 where the foliage starts to 0.20 at the base |
 | `B63` | `kind:env-terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
 | `B64` `B65` `B66` | `kind:build-finished`; `kind:build-part-wall \| kind:infra-barrier-wall`; `kind:infra-transport & !kind:infra-transport-part` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
-| `B67` `B68` `B69` | `kind:build-part-roof`; `kind:infra-barrier-fence`; `kind:build-part-door \| kind:build-part-frame \| kind:build-part-pillar \| kind:str-access-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
+| `B67` `B68` `B69` | `kind:build-part-roof`; `kind:infra-barrier-fence`; `kind:build-part-door \| kind:build-part-frame \| kind:build-part-pillar \| kind:build-part-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
 | `B70` `B74` | `kind:env-living-flora & !kind:env-living-flora-tree & !kind:env-living-flora-coral`; `kind:env-living-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
 | `B71` | `kind:env-living-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
 | `B72` | as `B71` | stem | dark under the cap to light at the base |

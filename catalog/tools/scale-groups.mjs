@@ -38,8 +38,8 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['obj', 'obj-kitchenware', 'furnishing', 'goods-food',
-      'furnishing-light', 'goods-material', 'sym', 'gear'],
+    branches: ['obj', 'goods-kitchenware', 'furnishing', 'goods-food',
+      'furnishing-light', 'goods-material', 'sym', 'gear', 'actor-held-utensil'],
   },
   { id: 'goods-container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['goods-container'] },
   { id: 'infra-transport', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-transport'] },
@@ -47,7 +47,7 @@ const SCALE_TABS = [
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
     branches: ['obj-equipment', 'obj-equipment-tool', 'actor', 'gear-venue-target', 'gear-siege'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['str', 'build', 'infra-barrier', 'infra-light', 'gear-venue-fixture', 'gear-venue-playground'] },
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['str', 'build', 'infra', 'gear-venue-fixture', 'gear-venue-playground'] },
   { id: 'build-part', name: 'Str part', file: 'scale-str-part.html', branches: ['build-part'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
@@ -65,7 +65,7 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['obj-kitchenware-tableware-plate', 'furnishing-textile-rug', 'furnishing-textile-mat',
+const TOP_VIEW = new Set(['goods-kitchenware-tableware-plate', 'furnishing-textile-rug', 'furnishing-textile-mat',
   'build-part-floor', 'furnishing', 'env-terrain-remains', 'env-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
@@ -75,7 +75,7 @@ const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-dea
   'goods-container-chest', 'goods-container-bucket', 'goods-food',
   'goods-material', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['obj-equipment-pocketitem', 'obj-kitchenware'];
+const SHORT_RULER_BRANCHES = ['obj-equipment-pocketitem', 'goods-kitchenware', 'actor-held-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 

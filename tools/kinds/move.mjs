@@ -4,7 +4,7 @@ import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const HELP = `move.mjs old=new [old=new ...] [rules:from=to ...] [hoist:id ...] [--write]
+const HELP = `move.mjs old=new [old=new ...] [rules:from=to ...] [hoist:id ...] [drop:id ...] [--write]
 
 Moves kind branches in lint/kinds.json and renames their ids in every tracked
 text file outside kits/. A missing new parent is made as an empty kind.
@@ -12,16 +12,18 @@ Rules the branch inherited and would lose or change are set on its top.
 rules:from=to moves the own rules of kind from onto kind to, after the moves
 (to keeps a rule it already has). hoist:id lifts every rule that all
 children of id hold alike, and id lacks, onto id; give it only to a kind
-without own models. Without --write it only prints the plan. Every write is added to
+without own models. drop:id removes a kind that has no children and no
+models. Without --write it only prints the plan. Every write is added to
 tools/kinds/moves.json. Then rebuild: node catalog/tools/build-catalog.mjs,
 node catalog/tools/build-thumbs.mjs, and check with tools/kinds/check.mjs.`;
 
 const args = process.argv.slice(2);
 const write = args.includes('--write');
 const pairs = args.filter((a) => a.includes('=') && !a.startsWith('rules:')).map((a) => a.split('='));
+const drops = args.filter((a) => a.startsWith('drop:')).map((a) => a.slice(5));
 const hoists = args.filter((a) => a.startsWith('hoist:')).map((a) => a.slice(6));
 const pushes = args.filter((a) => a.startsWith('rules:')).map((a) => a.slice(6).split('='));
-if (!pairs.length && !pushes.length && !hoists.length || args.includes('--help')) { console.log(HELP); process.exit(pairs.length ? 0 : 1); }
+if (!pairs.length && !pushes.length && !hoists.length && !drops.length || args.includes('--help')) { console.log(HELP); process.exit(pairs.length ? 0 : 1); }
 
 const path = (p) => join(ROOT, p);
 const readJson = (p) => JSON.parse(readFileSync(path(p), 'utf8'));
@@ -192,6 +194,18 @@ for (const id of hoists) {
   hoisted.push({ id, keys });
 }
 
+const tagsNow = readJson(TAGS_FILE);
+for (const id of drops) {
+  const a = byId.get(id);
+  if (!a || a.children?.length) throw new Error(`drop:${id}: no such kind, or it has children`);
+  if (tagsNow.tags.find((t) => t.type === 'kind' && t.id === id)?.models?.length) throw new Error(`drop:${id}: it has models`);
+  const parent = parentOf.get(id);
+  const list = parent ? parent.children : kinds.kinds;
+  list.splice(list.indexOf(a), 1);
+  if (parent && !parent.children.length) delete parent.children;
+  index();
+}
+
 const files = execSync('git ls-files', { cwd: ROOT, encoding: 'utf8' }).split('\n')
   .filter((f) => f && !f.startsWith('kits/') && /\.(mjs|js|json|html|md)$/.test(f) && !BUILT.has(f));
 const TOKEN = /(?<![\w-])(['"`]|kind:)?([a-z]+(?:-[a-z0-9]+)*)(?![\w:-])/g;
@@ -244,7 +258,13 @@ if (write) {
     const name = id.split('-').at(-1);
     list.splice(at + 1, 0, { id, name: name[0].toUpperCase() + name.slice(1), type: 'kind', description: '', models: [] });
   }
+  tags.tags = tags.tags.filter((t) => !(t.type === 'kind' && drops.includes(t.id)));
   writeFileSync(path(TAGS_FILE), JSON.stringify(tags, null, 1) + '\n');
+  const displayFile = path('catalog/data/kind-display.json');
+  let display = readFileSync(displayFile, 'utf8');
+  for (const id of drops) display = display.replace(new RegExp(`^\\s*"${id}": \\{[^\\n]*\\},?\\n`, 'm'), '');
+  JSON.parse(display);
+  writeFileSync(displayFile, display);
   let log = [];
   try { log = readJson(LOG_FILE); } catch {}
   log.push({ moves: pairs.map(([from, to]) => ({ from, to })), created });
@@ -261,6 +281,7 @@ for (const p of pushed) {
   if (p.kept.length) console.log(`   ! ${p.to} keeps its own ${p.kept.join(', ')}`);
 }
 for (const h of hoisted) console.log(`hoist onto ${h.id}: ${h.keys.join(', ') || 'nothing'}`);
+if (drops.length) console.log(`dropped kinds: ${drops.join(', ')}`);
 if (created.length) console.log(`new kinds: ${created.join(', ')}`);
 for (const w of warnings) console.log(`! ${w}`);
 console.log(`${touched.length} files, ${touched.reduce((s, [, n]) => s + n, 0)} ids${write ? ' rewritten' : ' to rewrite'}`);

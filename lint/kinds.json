@@ -15,477 +15,6 @@
    ],
    "children": [
     {
-     "id": "obj-kitchenware",
-     "longest.min": 0.2,
-     "longest.max": 0.4,
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "ivory",
-      "terracotta"
-     ],
-     "children": [
-      {
-       "id": "obj-kitchenware-tableware",
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "children": [
-        {
-         "id": "obj-kitchenware-tableware-cutlery",
-         "longest.min": 0.15,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "nouns": [
-          "spoon"
-         ],
-         "children": [
-          {
-           "id": "obj-kitchenware-tableware-cutlery-chopsticks",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "nouns": [
-            "chopsticks"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-tableware-cutlery-fork",
-           "longest.min": 0.2,
-           "longest.max": 0.25,
-           "nouns": [
-            "fork",
-            "table fork",
-            "dinner fork"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-tableware-cutlery-knife",
-           "longest.min": 0.2,
-           "longest.max": 0.25,
-           "nouns": [
-            "knife (table)",
-            "table knife",
-            "butter knife",
-            "steak knife"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-tableware-cutlery-spoon",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "nouns": [
-            "spoon (table)",
-            "table spoon",
-            "teaspoon",
-            "soup spoon",
-            "rice spoon"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-kitchenware-tableware-plate",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "has": [
-          [
-           "ceramic",
-           "metal-iron-mid",
-           "metal-iron-dark",
-           "metal-steel",
-           "wood",
-           "bark"
-          ]
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.1,
-           "longest.max": 0.2
-          }
-         },
-         "nouns": [
-          "plate",
-          "dish",
-          "saucer"
-         ],
-         "thin.min": 0.005
-        },
-        {
-         "id": "obj-kitchenware-tableware-serving",
-         "longest.min": 0.35,
-         "longest.max": 0.6,
-         "nouns": [
-          "cloche"
-         ],
-         "children": [
-          {
-           "id": "obj-kitchenware-tableware-serving-tray",
-           "longest.min": 0.25,
-           "longest.max": 0.45,
-           "thin.min": 0.005,
-           "nouns": [
-            "tray",
-            "platter",
-            "tea tray"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-tableware-serving-stand",
-           "longest.min": 0.2,
-           "longest.max": 0.4,
-           "nouns": [
-            "pastry stand",
-            "cake stand",
-            "tiered stand"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-kitchenware-tableware-bowl",
-         "high.min": 0.05,
-         "high.max": 0.15,
-         "has": [
-          [
-           "ceramic",
-           "metal-iron-mid",
-           "metal-iron-dark",
-           "metal-steel",
-           "wood",
-           "bark"
-          ]
-         ],
-         "nouns": [
-          "bowl"
-         ],
-         "thin.min": 0.005
-        },
-        {
-         "id": "obj-kitchenware-tableware-drinkware",
-         "longest.min": 0.1,
-         "longest.max": 0.3,
-         "band.wood": [
-          "camel",
-          "chestnut"
-         ],
-         "children": [
-          {
-           "id": "obj-kitchenware-tableware-drinkware-mug",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "thin.min": 0.005,
-           "has": [
-            [
-             "wood",
-             "bark",
-             "ceramic"
-            ]
-           ],
-           "nouns": [
-            "mug"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-tableware-drinkware-goblet",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "thin.min": 0.005,
-           "scale": {
-            "big": 2
-           },
-           "nouns": [
-            "goblet",
-            "chalice"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-tableware-drinkware-tankard",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "has": [
-            [
-             "wood",
-             "bark",
-             "metal"
-            ]
-           ],
-           "nouns": [
-            "tankard",
-            "stein",
-            "ale mug",
-            "flagon"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-tableware-drinkware-cup",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "thin.min": 0.005,
-           "nouns": [
-            "cup",
-            "teacup",
-            "demitasse"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-tableware-drinkware-glass",
-           "longest.min": 0.1,
-           "longest.max": 0.2,
-           "nouns": [
-            "glass",
-            "drinking glass",
-            "beer glass",
-            "shot glass",
-            "milk glass"
-           ],
-           "thin.min": 0.005
-          },
-          {
-           "id": "obj-kitchenware-tableware-drinkware-takeaway",
-           "longest.min": 0.2,
-           "longest.max": 0.25,
-           "thin.min": 0.005,
-           "nouns": [
-            "takeaway cup",
-            "to-go cup",
-            "soda cup",
-            "frappe",
-            "iced coffee"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-tableware-drinkware-stemware",
-           "longest.min": 0.1,
-           "longest.max": 0.25,
-           "thin.min": 0.005,
-           "nouns": [
-            "wine glass",
-            "champagne glass",
-            "cocktail glass",
-            "cognac glass"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-kitchenware-tableware-condiment",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "scale": {
-          "big": {
-           "longest.min": 0.2,
-           "longest.max": 0.35
-          }
-         },
-         "nouns": [
-          "salt shaker",
-          "pepper shaker",
-          "pepper mill",
-          "pepper grinder",
-          "shaker",
-          "soy sauce dish"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-kitchenware-cookware",
-       "longest.min": 0.15,
-       "longest.max": 0.35,
-       "band.ceramic": [
-        "terracotta",
-        "sienna"
-       ],
-       "nouns": [
-        "spit",
-        "trivet",
-        "pot holder",
-        "mortar and pestle"
-       ],
-       "children": [
-        {
-         "id": "obj-kitchenware-cookware-pan",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "scale": {
-          "big": 2
-         },
-         "nouns": [
-          "pan"
-         ],
-         "children": [
-          {
-           "id": "obj-kitchenware-cookware-pan-frying",
-           "longest.min": 0.35,
-           "longest.max": 0.5,
-           "nouns": [
-            "frying pan",
-            "skillet"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-cookware-pan-saucepan",
-           "longest.min": 0.3,
-           "longest.max": 0.4,
-           "nouns": [
-            "saucepan",
-            "sauce pan"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-kitchenware-cookware-cookpot",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "thin.min": 0.005,
-         "band.ceramic": [
-          "terracotta"
-         ],
-         "nouns": [
-          "cookpot",
-          "cooking pot",
-          "crockpot"
-         ],
-         "children": [
-          {
-           "id": "obj-kitchenware-cookware-cookpot-cauldron",
-           "longest.min": 0.3,
-           "longest.max": 0.45,
-           "nouns": [
-            "cauldron"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-kitchenware-cookware-kettle",
-         "longest.min": 0.25,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "nouns": [
-          "kettle",
-          "teapot"
-         ]
-        },
-        {
-         "id": "obj-kitchenware-cookware-board",
-         "longest.min": 0.2,
-         "longest.max": 0.45,
-         "nouns": [
-          "cutting board",
-          "chopping board",
-          "charcuterie board"
-         ]
-        },
-        {
-         "id": "obj-kitchenware-cookware-utensil",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "thin.min": 0.012,
-         "nouns": [
-          "rice paddle",
-          "wooden paddle"
-         ],
-         "children": [
-          {
-           "id": "obj-kitchenware-cookware-utensil-spoon",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "thin.min": 0.005,
-           "nouns": [
-            "wooden spoon",
-            "cooking spoon"
-           ],
-           "children": [
-            {
-             "id": "obj-kitchenware-cookware-utensil-spoon-ladle",
-             "longest.min": 0.3,
-             "longest.max": 0.4,
-             "nouns": [
-              "ladle"
-             ]
-            }
-           ]
-          },
-          {
-           "id": "obj-kitchenware-cookware-utensil-spatula",
-           "longest.min": 0.25,
-           "longest.max": 0.35,
-           "thin.min": 0.005,
-           "nouns": [
-            "spatula",
-            "turner"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-cookware-utensil-whisk",
-           "longest.min": 0.25,
-           "longest.max": 0.35,
-           "thin.min": 0.005,
-           "nouns": [
-            "whisk"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-cookware-utensil-rollingpin",
-           "longest.min": 0.3,
-           "longest.max": 0.4,
-           "nouns": [
-            "rolling pin"
-           ]
-          },
-          {
-           "id": "obj-kitchenware-cookware-utensil-knife",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "thin.min": 0.005,
-           "nouns": [
-            "knife (kitchen)"
-           ],
-           "children": [
-            {
-             "id": "obj-kitchenware-cookware-utensil-knife-cleaver",
-             "longest.min": 0.25,
-             "longest.max": 0.35,
-             "nouns": [
-              "cleaver",
-              "nakiri knife"
-             ]
-            },
-            {
-             "id": "obj-kitchenware-cookware-utensil-knife-block",
-             "longest.min": 0.25,
-             "longest.max": 0.4,
-             "nouns": [
-              "knife block",
-              "knife rack"
-             ]
-            }
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-kitchenware-papertowel",
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "nouns": [
-        "paper towel",
-        "kitchen roll",
-        "paper towel holder"
-       ]
-      }
-     ],
-     "nouns": [
-      "dish rack"
-     ]
-    },
-    {
      "id": "obj-equipment",
      "children": [
       {
@@ -1348,222 +877,6 @@
    "nouns": [],
    "children": [
     {
-     "id": "str-access",
-     "children": [
-      {
-       "id": "str-access-platform",
-       "longest.min": 0.6,
-       "longest.max": 3,
-       "children": [
-        {
-         "id": "str-access-platform-deck",
-         "nouns": [
-          "deck",
-          "boardwalk"
-         ]
-        },
-        {
-         "id": "str-access-platform-dock",
-         "longest.min": 1,
-         "longest.max": 4,
-         "nouns": [
-          "dock",
-          "pier",
-          "jetty"
-         ]
-        },
-        {
-         "id": "str-access-platform-catwalk",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "nouns": [
-          "catwalk",
-          "walkway (raised)",
-          "gangway"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-access-stairs",
-       "longest.min": 0.5,
-       "longest.max": 3,
-       "nouns": [
-        "stairs"
-       ],
-       "children": [
-        {
-         "id": "str-access-stairs-curved",
-         "longest.min": 1,
-         "longest.max": 1.6,
-         "nouns": [
-          "spiral stairs",
-          "curved stairs",
-          "winding stairs"
-         ]
-        },
-        {
-         "id": "str-access-stairs-open",
-         "longest.min": 0.4,
-         "longest.max": 3,
-         "nouns": [
-          "open stairs",
-          "stair flight (open)",
-          "dock stairs",
-          "boarding stairs",
-          "catwalk stairs"
-         ]
-        },
-        {
-         "id": "str-access-stairs-step",
-         "longest.min": 0.5,
-         "longest.max": 1.2,
-         "nouns": [
-          "steps",
-          "step",
-          "step block"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-access-ramp",
-       "longest.min": 0.5,
-       "longest.max": 1.6,
-       "nouns": [
-        "ramp",
-        "slope (walkway)"
-       ]
-      },
-      {
-       "id": "str-access-ladder",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.7,
-         "longest.max": 1.2
-        },
-        "big": {
-         "longest.min": 0.9,
-         "longest.max": 3
-        }
-       },
-       "nouns": [
-        "ladder",
-        "short ladder",
-        "long ladder"
-       ],
-       "children": [
-        {
-         "id": "str-access-ladder-steel",
-         "longest.min": 0.7,
-         "longest.max": 1.2,
-         "nouns": [
-          "steel ladder",
-          "pool ladder",
-          "stepladder"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.45,
-           "longest.max": 0.7
-          },
-          "big": {
-           "longest.min": 0.9,
-           "longest.max": 3
-          }
-         }
-        }
-       ]
-      },
-      {
-       "id": "str-access-bridge",
-       "nouns": [
-        "bridge",
-        "plank (crossing)",
-        "rope bridge"
-       ],
-       "children": [
-        {
-         "id": "str-access-bridge-section",
-         "longest.min": 0.9,
-         "longest.max": 1.4,
-         "scale": {
-          "big": 1.5
-         },
-         "nouns": [
-          "bridge section"
-         ]
-        },
-        {
-         "id": "str-access-bridge-long",
-         "longest.min": 1.6,
-         "longest.max": 7,
-         "scale": {
-          "big": 2.5
-         },
-         "nouns": [
-          "long bridge"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-access-road",
-       "longest.min": 0.7,
-       "longest.max": 4.5,
-       "scale": {
-        "big": 2
-       },
-       "nouns": [
-        "road",
-        "road tile",
-        "driveway",
-        "crossing",
-        "pavement"
-       ]
-      },
-      {
-       "id": "str-access-path",
-       "longest.min": 0.5,
-       "longest.max": 2.5,
-       "tpu.max": 3000,
-       "nouns": [
-        "stone path",
-        "cobbled path",
-        "wooden path",
-        "paving stones"
-       ]
-      },
-      {
-       "id": "str-access-track",
-       "longest.min": 0.4,
-       "longest.max": 1.6,
-       "nouns": [
-        "rail track",
-        "railway track",
-        "minecart track"
-       ]
-      },
-      {
-       "id": "str-access-mine",
-       "longest.min": 2.5,
-       "longest.max": 4,
-       "nouns": [
-        "mine",
-        "mine entrance",
-        "mine portal"
-       ]
-      }
-     ]
-    },
-    {
      "id": "str-fixture",
      "longest.min": 0.5,
      "longest.max": 0.8,
@@ -1750,167 +1063,6 @@
        ]
       },
       {
-       "id": "str-fixture-utility",
-       "nouns": [
-        "utility"
-       ],
-       "children": [
-        {
-         "id": "str-fixture-utility-power",
-         "longest.min": 0.7,
-         "longest.max": 2.5,
-         "nouns": [
-          "utility pole",
-          "power pole",
-          "power line",
-          "overhead wires"
-         ]
-        },
-        {
-         "id": "str-fixture-utility-well",
-         "longest.min": 0.8,
-         "longest.max": 1.2,
-         "scale": {
-          "big": 2
-         },
-         "bands.max": 6,
-         "nouns": [
-          "well"
-         ]
-        },
-        {
-         "id": "str-fixture-utility-fountain",
-         "high.min": 0.25,
-         "high.max": 1.4,
-         "nouns": [
-          "fountain"
-         ]
-        },
-        {
-         "id": "str-fixture-utility-tank",
-         "longest.min": 0.9,
-         "longest.max": 4.5,
-         "nouns": [
-          "tank",
-          "storage tank",
-          "water tower"
-         ]
-        },
-        {
-         "id": "str-fixture-utility-solar",
-         "longest.min": 0.9,
-         "longest.max": 1.6,
-         "nouns": [
-          "solar panel"
-         ]
-        },
-        {
-         "id": "str-fixture-utility-pipe",
-         "longest.min": 0.4,
-         "longest.max": 1.2,
-         "nouns": [
-          "pipe",
-          "pipe section",
-          "pipe valve"
-         ]
-        },
-        {
-         "id": "str-fixture-utility-hydrant",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "nouns": [
-          "fire hydrant",
-          "hydrant"
-         ]
-        },
-        {
-         "id": "str-fixture-utility-turbine",
-         "longest.min": 3,
-         "longest.max": 5.5,
-         "scale": {
-          "small": 0.5
-         },
-         "nouns": [
-          "wind turbine",
-          "wind pump",
-          "windpump"
-         ]
-        },
-        {
-         "id": "str-fixture-utility-antenna",
-         "longest.min": 0.5,
-         "longest.max": 1.2,
-         "nouns": [
-          "satellite dish",
-          "antenna",
-          "radar"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-fixture-machinery",
-       "longest.min": 0.5,
-       "longest.max": 3,
-       "nouns": [
-        "machine",
-        "industrial machine",
-        "press",
-        "piston",
-        "scanner (industrial)"
-       ],
-       "children": [
-        {
-         "id": "str-fixture-machinery-conveyor",
-         "longest.min": 0.5,
-         "longest.max": 1.2,
-         "nouns": [
-          "conveyor",
-          "conveyor belt"
-         ]
-        },
-        {
-         "id": "str-fixture-machinery-hopper",
-         "longest.min": 0.6,
-         "longest.max": 0.9,
-         "nouns": [
-          "hopper",
-          "funnel (industrial)"
-         ]
-        },
-        {
-         "id": "str-fixture-machinery-crane",
-         "longest.min": 0.5,
-         "longest.max": 7,
-         "nouns": [
-          "robot arm",
-          "industrial crane"
-         ]
-        },
-        {
-         "id": "str-fixture-machinery-drivethrough",
-         "longest.min": 0.7,
-         "longest.max": 1.2,
-         "nouns": [
-          "car wash arch",
-          "car wash brush",
-          "car wash curtain",
-          "car wash blower",
-          "vacuum station"
-         ]
-        },
-        {
-         "id": "str-fixture-machinery-smelter",
-         "longest.min": 1.8,
-         "longest.max": 4,
-         "nouns": [
-          "smelter",
-          "smelting furnace"
-         ]
-        }
-       ]
-      },
-      {
        "id": "str-fixture-punishment",
        "longest.min": 0.5,
        "longest.max": 2.5,
@@ -1968,28 +1120,6 @@
           "fire grate"
          ]
         }
-       ]
-      },
-      {
-       "id": "str-fixture-installation",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "nouns": [
-        "light switch",
-        "plug socket",
-        "fuse box",
-        "circuit breaker",
-        "smoke detector",
-        "fire alarm",
-        "light bulb",
-        "air conditioner",
-        "vent cover",
-        "radiator"
        ]
       },
       {
@@ -3266,6 +2396,164 @@
         "shield",
         "buckler"
        ]
+      },
+      {
+       "id": "actor-held-utensil",
+       "longest.min": 0.15,
+       "tpu.max": 5000,
+       "children": [
+        {
+         "id": "actor-held-utensil-cooking",
+         "longest.max": 0.3,
+         "thin.min": 0.012,
+         "band.ceramic": [
+          "terracotta",
+          "sienna"
+         ],
+         "nouns": [
+          "rice paddle",
+          "wooden paddle"
+         ],
+         "children": [
+          {
+           "id": "actor-held-utensil-cooking-spoon",
+           "longest.min": 0.2,
+           "longest.max": 0.3,
+           "thin.min": 0.005,
+           "nouns": [
+            "wooden spoon",
+            "cooking spoon"
+           ],
+           "children": [
+            {
+             "id": "actor-held-utensil-cooking-spoon-ladle",
+             "longest.min": 0.3,
+             "longest.max": 0.4,
+             "nouns": [
+              "ladle"
+             ]
+            }
+           ]
+          },
+          {
+           "id": "actor-held-utensil-cooking-spatula",
+           "longest.min": 0.25,
+           "longest.max": 0.35,
+           "thin.min": 0.005,
+           "nouns": [
+            "spatula",
+            "turner"
+           ]
+          },
+          {
+           "id": "actor-held-utensil-cooking-whisk",
+           "longest.min": 0.25,
+           "longest.max": 0.35,
+           "thin.min": 0.005,
+           "nouns": [
+            "whisk"
+           ]
+          },
+          {
+           "id": "actor-held-utensil-cooking-rollingpin",
+           "longest.min": 0.3,
+           "longest.max": 0.4,
+           "nouns": [
+            "rolling pin"
+           ]
+          },
+          {
+           "id": "actor-held-utensil-cooking-knife",
+           "longest.min": 0.2,
+           "longest.max": 0.35,
+           "thin.min": 0.005,
+           "nouns": [
+            "knife (kitchen)"
+           ],
+           "children": [
+            {
+             "id": "actor-held-utensil-cooking-knife-cleaver",
+             "longest.min": 0.25,
+             "longest.max": 0.35,
+             "nouns": [
+              "cleaver",
+              "nakiri knife"
+             ]
+            },
+            {
+             "id": "actor-held-utensil-cooking-knife-block",
+             "longest.min": 0.25,
+             "longest.max": 0.4,
+             "nouns": [
+              "knife block",
+              "knife rack"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "actor-held-utensil-cutlery",
+         "longest.max": 0.35,
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "band.ceramic": [
+          "ivory",
+          "terracotta"
+         ],
+         "nouns": [
+          "spoon"
+         ],
+         "children": [
+          {
+           "id": "actor-held-utensil-cutlery-chopsticks",
+           "longest.min": 0.2,
+           "longest.max": 0.3,
+           "nouns": [
+            "chopsticks"
+           ]
+          },
+          {
+           "id": "actor-held-utensil-cutlery-fork",
+           "longest.min": 0.2,
+           "longest.max": 0.25,
+           "nouns": [
+            "fork",
+            "table fork",
+            "dinner fork"
+           ]
+          },
+          {
+           "id": "actor-held-utensil-cutlery-knife",
+           "longest.min": 0.2,
+           "longest.max": 0.25,
+           "nouns": [
+            "knife (table)",
+            "table knife",
+            "butter knife",
+            "steak knife"
+           ]
+          },
+          {
+           "id": "actor-held-utensil-cutlery-spoon",
+           "longest.min": 0.2,
+           "longest.max": 0.3,
+           "nouns": [
+            "spoon (table)",
+            "table spoon",
+            "teaspoon",
+            "soup spoon",
+            "rice spoon"
+           ]
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4046,6 +3334,254 @@
        "nouns": [
         "stone lantern",
         "toro"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "infra-bridge",
+     "tpu.max": 5000,
+     "nouns": [
+      "bridge",
+      "plank (crossing)",
+      "rope bridge"
+     ],
+     "children": [
+      {
+       "id": "infra-bridge-section",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "scale": {
+        "big": 1.5
+       },
+       "nouns": [
+        "bridge section"
+       ]
+      },
+      {
+       "id": "infra-bridge-long",
+       "longest.min": 1.6,
+       "longest.max": 7,
+       "scale": {
+        "big": 2.5
+       },
+       "nouns": [
+        "long bridge"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "infra-road",
+     "longest.min": 0.7,
+     "longest.max": 4.5,
+     "scale": {
+      "big": 2
+     },
+     "tpu.max": 5000,
+     "nouns": [
+      "road",
+      "road tile",
+      "driveway",
+      "crossing",
+      "pavement"
+     ]
+    },
+    {
+     "id": "infra-path",
+     "longest.min": 0.5,
+     "longest.max": 2.5,
+     "tpu.max": 3000,
+     "nouns": [
+      "stone path",
+      "cobbled path",
+      "wooden path",
+      "paving stones"
+     ]
+    },
+    {
+     "id": "infra-track",
+     "longest.min": 0.4,
+     "longest.max": 1.6,
+     "tpu.max": 5000,
+     "nouns": [
+      "rail track",
+      "railway track",
+      "minecart track"
+     ]
+    },
+    {
+     "id": "infra-mine",
+     "longest.min": 2.5,
+     "longest.max": 4,
+     "tpu.max": 5000,
+     "nouns": [
+      "mine",
+      "mine entrance",
+      "mine portal"
+     ]
+    },
+    {
+     "id": "infra-utility",
+     "longest.min": 0.5,
+     "longest.max": 0.8,
+     "tpu.max": 5000,
+     "nouns": [
+      "utility"
+     ],
+     "children": [
+      {
+       "id": "infra-utility-power",
+       "longest.min": 0.7,
+       "longest.max": 2.5,
+       "nouns": [
+        "utility pole",
+        "power pole",
+        "power line",
+        "overhead wires"
+       ]
+      },
+      {
+       "id": "infra-utility-well",
+       "longest.min": 0.8,
+       "longest.max": 1.2,
+       "scale": {
+        "big": 2
+       },
+       "bands.max": 6,
+       "nouns": [
+        "well"
+       ]
+      },
+      {
+       "id": "infra-utility-fountain",
+       "high.min": 0.25,
+       "high.max": 1.4,
+       "nouns": [
+        "fountain"
+       ]
+      },
+      {
+       "id": "infra-utility-tank",
+       "longest.min": 0.9,
+       "longest.max": 4.5,
+       "nouns": [
+        "tank",
+        "storage tank",
+        "water tower"
+       ]
+      },
+      {
+       "id": "infra-utility-solar",
+       "longest.min": 0.9,
+       "longest.max": 1.6,
+       "nouns": [
+        "solar panel"
+       ]
+      },
+      {
+       "id": "infra-utility-pipe",
+       "longest.min": 0.4,
+       "longest.max": 1.2,
+       "nouns": [
+        "pipe",
+        "pipe section",
+        "pipe valve"
+       ]
+      },
+      {
+       "id": "infra-utility-hydrant",
+       "longest.min": 0.3,
+       "longest.max": 0.45,
+       "nouns": [
+        "fire hydrant",
+        "hydrant"
+       ]
+      },
+      {
+       "id": "infra-utility-turbine",
+       "longest.min": 3,
+       "longest.max": 5.5,
+       "scale": {
+        "small": 0.5
+       },
+       "nouns": [
+        "wind turbine",
+        "wind pump",
+        "windpump"
+       ]
+      },
+      {
+       "id": "infra-utility-antenna",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "nouns": [
+        "satellite dish",
+        "antenna",
+        "radar"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "infra-machinery",
+     "longest.min": 0.5,
+     "longest.max": 3,
+     "tpu.max": 5000,
+     "nouns": [
+      "machine",
+      "industrial machine",
+      "press",
+      "piston",
+      "scanner (industrial)"
+     ],
+     "children": [
+      {
+       "id": "infra-machinery-conveyor",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "nouns": [
+        "conveyor",
+        "conveyor belt"
+       ]
+      },
+      {
+       "id": "infra-machinery-hopper",
+       "longest.min": 0.6,
+       "longest.max": 0.9,
+       "nouns": [
+        "hopper",
+        "funnel (industrial)"
+       ]
+      },
+      {
+       "id": "infra-machinery-crane",
+       "longest.min": 0.5,
+       "longest.max": 7,
+       "nouns": [
+        "robot arm",
+        "industrial crane"
+       ]
+      },
+      {
+       "id": "infra-machinery-drivethrough",
+       "longest.min": 0.7,
+       "longest.max": 1.2,
+       "nouns": [
+        "car wash arch",
+        "car wash brush",
+        "car wash curtain",
+        "car wash blower",
+        "vacuum station"
+       ]
+      },
+      {
+       "id": "infra-machinery-smelter",
+       "longest.min": 1.8,
+       "longest.max": 4,
+       "nouns": [
+        "smelter",
+        "smelting furnace"
        ]
       }
      ]
@@ -5561,6 +5097,337 @@
        ]
       }
      ]
+    },
+    {
+     "id": "goods-kitchenware",
+     "longest.min": 0.2,
+     "longest.max": 0.4,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "nouns": [
+      "dish rack"
+     ],
+     "children": [
+      {
+       "id": "goods-kitchenware-tableware",
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "children": [
+        {
+         "id": "goods-kitchenware-tableware-plate",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "has": [
+          [
+           "ceramic",
+           "metal-iron-mid",
+           "metal-iron-dark",
+           "metal-steel",
+           "wood",
+           "bark"
+          ]
+         ],
+         "scale": {
+          "small": {
+           "longest.min": 0.1,
+           "longest.max": 0.2
+          }
+         },
+         "nouns": [
+          "plate",
+          "dish",
+          "saucer"
+         ],
+         "thin.min": 0.005
+        },
+        {
+         "id": "goods-kitchenware-tableware-serving",
+         "longest.min": 0.35,
+         "longest.max": 0.6,
+         "nouns": [
+          "cloche"
+         ],
+         "children": [
+          {
+           "id": "goods-kitchenware-tableware-serving-tray",
+           "longest.min": 0.25,
+           "longest.max": 0.45,
+           "thin.min": 0.005,
+           "nouns": [
+            "tray",
+            "platter",
+            "tea tray"
+           ]
+          },
+          {
+           "id": "goods-kitchenware-tableware-serving-stand",
+           "longest.min": 0.2,
+           "longest.max": 0.4,
+           "nouns": [
+            "pastry stand",
+            "cake stand",
+            "tiered stand"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "goods-kitchenware-tableware-bowl",
+         "high.min": 0.05,
+         "high.max": 0.15,
+         "has": [
+          [
+           "ceramic",
+           "metal-iron-mid",
+           "metal-iron-dark",
+           "metal-steel",
+           "wood",
+           "bark"
+          ]
+         ],
+         "nouns": [
+          "bowl"
+         ],
+         "thin.min": 0.005
+        },
+        {
+         "id": "goods-kitchenware-tableware-drinkware",
+         "longest.min": 0.1,
+         "longest.max": 0.3,
+         "band.wood": [
+          "camel",
+          "chestnut"
+         ],
+         "children": [
+          {
+           "id": "goods-kitchenware-tableware-drinkware-mug",
+           "longest.min": 0.15,
+           "longest.max": 0.2,
+           "thin.min": 0.005,
+           "has": [
+            [
+             "wood",
+             "bark",
+             "ceramic"
+            ]
+           ],
+           "nouns": [
+            "mug"
+           ]
+          },
+          {
+           "id": "goods-kitchenware-tableware-drinkware-goblet",
+           "longest.min": 0.15,
+           "longest.max": 0.2,
+           "thin.min": 0.005,
+           "scale": {
+            "big": 2
+           },
+           "nouns": [
+            "goblet",
+            "chalice"
+           ]
+          },
+          {
+           "id": "goods-kitchenware-tableware-drinkware-tankard",
+           "longest.min": 0.15,
+           "longest.max": 0.2,
+           "has": [
+            [
+             "wood",
+             "bark",
+             "metal"
+            ]
+           ],
+           "nouns": [
+            "tankard",
+            "stein",
+            "ale mug",
+            "flagon"
+           ]
+          },
+          {
+           "id": "goods-kitchenware-tableware-drinkware-cup",
+           "longest.min": 0.1,
+           "longest.max": 0.15,
+           "thin.min": 0.005,
+           "nouns": [
+            "cup",
+            "teacup",
+            "demitasse"
+           ]
+          },
+          {
+           "id": "goods-kitchenware-tableware-drinkware-glass",
+           "longest.min": 0.1,
+           "longest.max": 0.2,
+           "nouns": [
+            "glass",
+            "drinking glass",
+            "beer glass",
+            "shot glass",
+            "milk glass"
+           ],
+           "thin.min": 0.005
+          },
+          {
+           "id": "goods-kitchenware-tableware-drinkware-takeaway",
+           "longest.min": 0.2,
+           "longest.max": 0.25,
+           "thin.min": 0.005,
+           "nouns": [
+            "takeaway cup",
+            "to-go cup",
+            "soda cup",
+            "frappe",
+            "iced coffee"
+           ]
+          },
+          {
+           "id": "goods-kitchenware-tableware-drinkware-stemware",
+           "longest.min": 0.1,
+           "longest.max": 0.25,
+           "thin.min": 0.005,
+           "nouns": [
+            "wine glass",
+            "champagne glass",
+            "cocktail glass",
+            "cognac glass"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "goods-kitchenware-tableware-condiment",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "scale": {
+          "big": {
+           "longest.min": 0.2,
+           "longest.max": 0.35
+          }
+         },
+         "nouns": [
+          "salt shaker",
+          "pepper shaker",
+          "pepper mill",
+          "pepper grinder",
+          "shaker",
+          "soy sauce dish"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-kitchenware-cookware",
+       "longest.min": 0.15,
+       "longest.max": 0.35,
+       "band.ceramic": [
+        "terracotta",
+        "sienna"
+       ],
+       "nouns": [
+        "spit",
+        "trivet",
+        "pot holder",
+        "mortar and pestle"
+       ],
+       "children": [
+        {
+         "id": "goods-kitchenware-cookware-pan",
+         "longest.min": 0.25,
+         "longest.max": 0.4,
+         "thin.min": 0.005,
+         "scale": {
+          "big": 2
+         },
+         "nouns": [
+          "pan"
+         ],
+         "children": [
+          {
+           "id": "goods-kitchenware-cookware-pan-frying",
+           "longest.min": 0.35,
+           "longest.max": 0.5,
+           "nouns": [
+            "frying pan",
+            "skillet"
+           ]
+          },
+          {
+           "id": "goods-kitchenware-cookware-pan-saucepan",
+           "longest.min": 0.3,
+           "longest.max": 0.4,
+           "nouns": [
+            "saucepan",
+            "sauce pan"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "goods-kitchenware-cookware-cookpot",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "thin.min": 0.005,
+         "band.ceramic": [
+          "terracotta"
+         ],
+         "nouns": [
+          "cookpot",
+          "cooking pot",
+          "crockpot"
+         ],
+         "children": [
+          {
+           "id": "goods-kitchenware-cookware-cookpot-cauldron",
+           "longest.min": 0.3,
+           "longest.max": 0.45,
+           "nouns": [
+            "cauldron"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "goods-kitchenware-cookware-kettle",
+         "longest.min": 0.25,
+         "longest.max": 0.35,
+         "thin.min": 0.005,
+         "nouns": [
+          "kettle",
+          "teapot"
+         ]
+        },
+        {
+         "id": "goods-kitchenware-cookware-board",
+         "longest.min": 0.2,
+         "longest.max": 0.45,
+         "nouns": [
+          "cutting board",
+          "chopping board",
+          "charcuterie board"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "goods-kitchenware-papertowel",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "nouns": [
+        "paper towel",
+        "kitchen roll",
+        "paper towel holder"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -5945,6 +5812,160 @@
         "tower section",
         "building module",
         "crypt section"
+       ]
+      },
+      {
+       "id": "build-part-stairs",
+       "longest.min": 0.5,
+       "longest.max": 3,
+       "nouns": [
+        "stairs"
+       ],
+       "children": [
+        {
+         "id": "build-part-stairs-curved",
+         "longest.min": 1,
+         "longest.max": 1.6,
+         "nouns": [
+          "spiral stairs",
+          "curved stairs",
+          "winding stairs"
+         ]
+        },
+        {
+         "id": "build-part-stairs-open",
+         "longest.min": 0.4,
+         "longest.max": 3,
+         "nouns": [
+          "open stairs",
+          "stair flight (open)",
+          "dock stairs",
+          "boarding stairs",
+          "catwalk stairs"
+         ]
+        },
+        {
+         "id": "build-part-stairs-step",
+         "longest.min": 0.5,
+         "longest.max": 1.2,
+         "nouns": [
+          "steps",
+          "step",
+          "step block"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-part-ladder",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.7,
+         "longest.max": 1.2
+        },
+        "big": {
+         "longest.min": 0.9,
+         "longest.max": 3
+        }
+       },
+       "nouns": [
+        "ladder",
+        "short ladder",
+        "long ladder"
+       ],
+       "children": [
+        {
+         "id": "build-part-ladder-steel",
+         "longest.min": 0.7,
+         "longest.max": 1.2,
+         "nouns": [
+          "steel ladder",
+          "pool ladder",
+          "stepladder"
+         ],
+         "scale": {
+          "small": {
+           "longest.min": 0.45,
+           "longest.max": 0.7
+          },
+          "big": {
+           "longest.min": 0.9,
+           "longest.max": 3
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "build-part-ramp",
+       "longest.min": 0.5,
+       "longest.max": 1.6,
+       "nouns": [
+        "ramp",
+        "slope (walkway)"
+       ]
+      },
+      {
+       "id": "build-part-platform",
+       "longest.min": 0.6,
+       "longest.max": 3,
+       "children": [
+        {
+         "id": "build-part-platform-deck",
+         "nouns": [
+          "deck",
+          "boardwalk"
+         ]
+        },
+        {
+         "id": "build-part-platform-dock",
+         "longest.min": 1,
+         "longest.max": 4,
+         "nouns": [
+          "dock",
+          "pier",
+          "jetty"
+         ]
+        },
+        {
+         "id": "build-part-platform-catwalk",
+         "longest.min": 0.45,
+         "longest.max": 0.7,
+         "nouns": [
+          "catwalk",
+          "walkway (raised)",
+          "gangway"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-part-installation",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "nouns": [
+        "light switch",
+        "plug socket",
+        "fuse box",
+        "circuit breaker",
+        "smoke detector",
+        "fire alarm",
+        "light bulb",
+        "air conditioner",
+        "vent cover",
+        "radiator"
        ]
       }
      ]
