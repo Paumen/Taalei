@@ -290,8 +290,8 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B40` | `kind:obj-equipment-weapon \| kind:obj-equipment-tool` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:infra-transport-watercraft & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
 | `B43` | `kind:infra-transport-part` sails \| `kind:build-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
-| `B46` | `kind:obj-equipment-pocketitem-scroll` | `part:text` | is | `slate` |
-| `B47` | `kind:obj-equipment-pocketitem-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
+| `B46` | `kind:goods-scroll` | `part:text` | is | `slate` |
+| `B47` | `kind:goods-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
 | `B51` | `kind:env-living-flora & !kind:env-living-flora-tree \| kind:env-living-flora & kind:env-living-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
 | `B55` | `kind:env-living-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
 | `B57` | `*` | `part:dried stalk` | is | `taupe` |

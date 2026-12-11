@@ -46,7 +46,8 @@ const SCALE_TABS = [
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
     branches: ['obj-equipment', 'obj-equipment-tool', 'actor', 'gear-venue-target', 'gear-siege', 'gear-workshop',
-      'gear-science-scale', 'goods-supply', 'build-part-mechanism'],
+      'gear-science-scale', 'goods-supply', 'build-part-mechanism',
+      'goods-coin', 'goods-medicine', 'goods-scroll', 'goods-tag', 'goods-stationery'],
   },
   { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['str', 'build', 'infra', 'gear-venue-fixture', 'gear-venue-playground',
     'decor-sign', 'decor-wall-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain'] },
@@ -77,7 +78,7 @@ const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-dea
   'goods-container-chest', 'goods-container-bucket', 'goods-food',
   'goods-material', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['obj-equipment-pocketitem', 'goods-kitchenware', 'actor-held-utensil'];
+const SHORT_RULER_BRANCHES = ['obj-equipment-pocketitem', 'goods-coin', 'goods-medicine', 'goods-scroll', 'goods-tag', 'actor-held-key', 'goods-kitchenware', 'actor-held-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 

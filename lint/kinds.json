@@ -36,42 +36,6 @@
        ],
        "children": [
         {
-         "id": "obj-equipment-pocketitem-coin",
-         "has": [
-          "metal-gold"
-         ],
-         "nouns": [
-          "coin",
-          "gold pile",
-          "gem (cut)"
-         ]
-        },
-        {
-         "id": "obj-equipment-pocketitem-key",
-         "has": [
-          [
-           "metal-iron-mid",
-           "metal-iron-dark",
-           "metal-steel",
-           "metal-gold"
-          ]
-         ],
-         "nouns": [
-          "key"
-         ]
-        },
-        {
-         "id": "obj-equipment-pocketitem-medicine",
-         "longest.min": 0.1,
-         "longest.max": 0.25,
-         "nouns": [
-          "pill",
-          "capsule",
-          "tablet",
-          "blister pack"
-         ]
-        },
-        {
          "id": "obj-equipment-pocketitem-book",
          "longest.min": 0.15,
          "longest.max": 0.45,
@@ -117,57 +81,6 @@
          ]
         },
         {
-         "id": "obj-equipment-pocketitem-scroll",
-         "longest.min": 0.2,
-         "longest.max": 0.45,
-         "band.paper": [
-          "ivory"
-         ],
-         "nouns": [
-          "scroll",
-          "letter",
-          "blueprint"
-         ],
-         "children": [
-          {
-           "id": "obj-equipment-pocketitem-scroll-rolled",
-           "longest.min": 0.2,
-           "longest.max": 0.4,
-           "nouns": [
-            "map (rolled)",
-            "rolled scroll"
-           ]
-          },
-          {
-           "id": "obj-equipment-pocketitem-scroll-open",
-           "longest.min": 0.35,
-           "longest.max": 0.6,
-           "nouns": [
-            "open scroll",
-            "unrolled scroll",
-            "parchment",
-            "map (open)"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-equipment-pocketitem-tag",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "nouns": [
-          "tag",
-          "label",
-          "clothing tag",
-          "luggage tag",
-          "door hanger",
-          "ticket",
-          "credit card",
-          "token",
-          "dog tag"
-         ]
-        },
-        {
          "id": "obj-equipment-pocketitem-cosmetic",
          "longest.min": 0.2,
          "longest.max": 0.35,
@@ -205,82 +118,6 @@
             "lock",
             "padlock",
             "latch"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-equipment-tool-stationery",
-         "longest.min": 0.05,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold"
-         ],
-         "scale": {
-          "small": 0.5
-         },
-         "nouns": [
-          "scissors",
-          "drafting compass",
-          "ruler",
-          "ink bottle",
-          "inkwell",
-          "magnifying glass",
-          "push pin"
-         ],
-         "children": [
-          {
-           "id": "obj-equipment-tool-stationery-holder",
-           "longest.min": 0.1,
-           "longest.max": 0.2,
-           "nouns": [
-            "pencil cup",
-            "pen cup",
-            "pencil case",
-            "pen holder",
-            "pen tidy"
-           ]
-          },
-          {
-           "id": "obj-equipment-tool-stationery-writing",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "palette.wax": [
-            "sienna",
-            "terracotta",
-            "amber",
-            "hunter",
-            "moss",
-            "azure",
-            "basalt"
-           ],
-           "nouns": [
-            "pencil",
-            "pen",
-            "marker",
-            "chalk",
-            "crayon"
-           ],
-           "scale": {
-            "small": {
-             "longest.min": 0.1,
-             "longest.max": 0.15
-            }
-           }
-          },
-          {
-           "id": "obj-equipment-tool-stationery-filing",
-           "longest.min": 0.15,
-           "longest.max": 0.45,
-           "nouns": [
-            "clipboard",
-            "folder",
-            "ring binder",
-            "paper pad",
-            "paper tidy",
-            "letter rack"
            ]
           }
          ]
@@ -361,21 +198,6 @@
           }
          ]
         }
-       ]
-      },
-      {
-       "id": "obj-leisure-toy",
-       "longest.min": 0.05,
-       "longest.max": 3.5,
-       "thin.min": 0.005,
-       "bands.max": 9,
-       "nouns": [
-        "toy",
-        "frisbee",
-        "plushie",
-        "puzzle cube",
-        "pacifier",
-        "sled"
        ]
       },
       {
@@ -2226,6 +2048,26 @@
        "nouns": [
         "spyglass",
         "binoculars"
+       ]
+      },
+      {
+       "id": "actor-held-key",
+       "has": [
+        [
+         "metal-iron-mid",
+         "metal-iron-dark",
+         "metal-steel",
+         "metal-gold"
+        ]
+       ],
+       "longest.min": 0.05,
+       "longest.max": 0.3,
+       "thin.min": 0.005,
+       "band.textile-cloth": [
+        "ivory"
+       ],
+       "nouns": [
+        "key"
        ]
       }
      ]
@@ -5240,6 +5082,178 @@
        ]
       }
      ]
+    },
+    {
+     "id": "goods-coin",
+     "has": [
+      "metal-gold"
+     ],
+     "longest.min": 0.05,
+     "longest.max": 0.3,
+     "thin.min": 0.005,
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "coin",
+      "gold pile",
+      "gem (cut)"
+     ]
+    },
+    {
+     "id": "goods-medicine",
+     "longest.min": 0.1,
+     "longest.max": 0.25,
+     "thin.min": 0.005,
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "pill",
+      "capsule",
+      "tablet",
+      "blister pack"
+     ]
+    },
+    {
+     "id": "goods-scroll",
+     "longest.min": 0.2,
+     "longest.max": 0.45,
+     "band.paper": [
+      "ivory"
+     ],
+     "thin.min": 0.005,
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "scroll",
+      "letter",
+      "blueprint"
+     ],
+     "children": [
+      {
+       "id": "goods-scroll-rolled",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "nouns": [
+        "map (rolled)",
+        "rolled scroll"
+       ]
+      },
+      {
+       "id": "goods-scroll-open",
+       "longest.min": 0.35,
+       "longest.max": 0.6,
+       "nouns": [
+        "open scroll",
+        "unrolled scroll",
+        "parchment",
+        "map (open)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "goods-tag",
+     "longest.min": 0.2,
+     "longest.max": 0.35,
+     "thin.min": 0.005,
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "tag",
+      "label",
+      "clothing tag",
+      "luggage tag",
+      "door hanger",
+      "ticket",
+      "credit card",
+      "token",
+      "dog tag"
+     ]
+    },
+    {
+     "id": "goods-stationery",
+     "longest.min": 0.05,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold"
+     ],
+     "scale": {
+      "small": 0.5
+     },
+     "tpu.max": 10000,
+     "nouns": [
+      "scissors",
+      "drafting compass",
+      "ruler",
+      "ink bottle",
+      "inkwell",
+      "magnifying glass",
+      "push pin"
+     ],
+     "children": [
+      {
+       "id": "goods-stationery-holder",
+       "longest.min": 0.1,
+       "longest.max": 0.2,
+       "nouns": [
+        "pencil cup",
+        "pen cup",
+        "pencil case",
+        "pen holder",
+        "pen tidy"
+       ]
+      },
+      {
+       "id": "goods-stationery-writing",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "palette.wax": [
+        "sienna",
+        "terracotta",
+        "amber",
+        "hunter",
+        "moss",
+        "azure",
+        "basalt"
+       ],
+       "nouns": [
+        "pencil",
+        "pen",
+        "marker",
+        "chalk",
+        "crayon"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.1,
+         "longest.max": 0.15
+        }
+       }
+      },
+      {
+       "id": "goods-stationery-filing",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "nouns": [
+        "clipboard",
+        "folder",
+        "ring binder",
+        "paper pad",
+        "paper tidy",
+        "letter rack"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -7409,6 +7423,21 @@
      "thin.min": 0.012,
      "nouns": [
       "easel"
+     ]
+    },
+    {
+     "id": "gear-toy",
+     "longest.min": 0.05,
+     "longest.max": 3.5,
+     "thin.min": 0.005,
+     "bands.max": 9,
+     "nouns": [
+      "toy",
+      "frisbee",
+      "plushie",
+      "puzzle cube",
+      "pacifier",
+      "sled"
      ]
     }
    ]
