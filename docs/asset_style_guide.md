@@ -55,7 +55,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 | `D02` | tri budget | `tpu`: tris per unit of footprint × height, each floored so a small model is not read as dense |
 | `D04` | variant group | models that read as one thing; `main` is the one shown |
 | `D05` | longest | an object's largest extent |
-| `D06` | grid part | `kind:build-part-floor-unit \| kind:build-part-wall-unit \| kind:build-part-roof-unit \| kind:build-part-frame \| kind:build-part-gate-gateway \| kind:build-part-door-doorway \| kind:build-part-corridor \| kind:build-part-floor \| kind:build-part-pillar \| kind:build-part-stairs \| kind:build-part-platform-deck \| kind:build-part-platform \| kind:build-part-ramp` |
+| `D06` | grid part | `kind:build-prefab-floor-unit \| kind:build-prefab-wall-unit \| kind:build-prefab-roof-unit \| kind:build-prefab-frame \| kind:build-prefab-gate-gateway \| kind:build-prefab-door-doorway \| kind:build-prefab-corridor \| kind:build-prefab-floor \| kind:build-prefab-pillar \| kind:build-prefab-stairs \| kind:build-prefab-platform-deck \| kind:build-prefab-platform \| kind:build-prefab-ramp` |
 
 **Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. Three exceptions, each set by a tool in `tools/import`:
 
@@ -122,7 +122,7 @@ Run `node lint/measures.mjs [row ids]`; `--help` says how the fields are measure
 
 ### 2.3 Size and budget
 
-`kind:set`, `kind:build-finished-tower-skyscraper`, `kind:build-finished-military-castle` and `kind:build-part-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`).
+`kind:set`, `kind:build-finished-tower-skyscraper`, `kind:build-finished-military-castle` and `kind:build-prefab-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`).
 
 Limits sit on the kind in `lint/kinds.json`: `high` or `longest` min and max, and `tpu.max` (`D02`). A `scale-small` or `scale-big` model is held to its kind's `scale`. A kit far off the middle of its kinds' ranges is reported as a kit size. `node lint/size.mjs --help` and `node lint/tpu.mjs --help` say how each is read.
 
@@ -179,7 +179,7 @@ Rule of thumb for a model's size against real life:
 | large, 4–6 m: car, small boat, cargo container | × 0.3 |
 | huge, from about 8 m: tree, plane, ship, street light | × 0.2 |
 
-**`P10`** — Building parts share one size system. They are `build-part` walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and `str-access` stairs, platforms and ramps.
+**`P10`** — Building parts share one size system. They are `build-prefab` walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and `str-access` stairs, platforms and ramps.
 
 - A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
 - Parts sit on the grid steps (`T13`).
@@ -244,19 +244,19 @@ Parts, nouns and groups the catalogue does not record. Checked by eye.
 | id | when | subject | assert | value |
 |---|---|---|---|---|
 | `M10` | `kind:goods-container-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
-| `M12` | `kind:goods-kitchenware-tableware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
-| `M13` | `kind:goods-kitchenware-tableware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
-| `M15` | `kind:actor-held-weapon \| kind:actor-held-tool` | `part:handle` | is | `wood:`, `textile-cloth:` |
+| `M12` | `kind:goods-container-tableware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M13` | `kind:goods-container-tableware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
+| `M15` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field` | `part:handle` | is | `wood:`, `textile-cloth:` |
 | `M16` | `kind:actor-held-weapon` | `part:strap` | is | `textile-cloth:`, `leather` |
-| `M17` | `kind:actor-held-weapon \| kind:actor-held-tool \| kind:actor-held-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
+| `M17` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field \| kind:actor-held-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
 | `M18` | `*` fastener joining `stone`, `bone`, `metal-steel` to `wood` | `part:fastener` | is | `leather` |
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
-| `M24` | `kind:infra-transport-part` | `part:sail` | is | `textile-cloth:` |
-| `M25` | `kind:infra-transport-watercraft` | `mat:wood` | min | 2 |
-| `M28` | `kind:goods-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M24` | `kind:infra-vehicle-part` | `part:sail` | is | `textile-cloth:` |
+| `M25` | `kind:infra-vehicle-watercraft` | `mat:wood` | min | 2 |
+| `M28` | `kind:goods-pocket-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
-| `M35` | `kind:build-part-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
-| `M38` | `kind:build-part-wall \| kind:build-part-floor \| kind:goods-material-stone` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
+| `M35` | `kind:build-prefab-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
+| `M38` | `kind:build-prefab-wall \| kind:build-prefab-floor \| kind:goods-raw-stone` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
 
 ---
 
@@ -287,11 +287,11 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B37` | `kind:goods-food-grain & !wheat & !straw \| kind:goods-food-baked` | model | is | `tan`, `camel`, `chestnut` |
 | `B38` | `kind:goods-food-grain` wheat, straw | model | is | `tan` |
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
-| `B40` | `kind:actor-held-weapon \| kind:actor-held-tool` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
-| `B42` | `kind:infra-transport-watercraft & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
-| `B43` | `kind:infra-transport-part` sails \| `kind:build-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
-| `B46` | `kind:goods-scroll` | `part:text` | is | `slate` |
-| `B47` | `kind:goods-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
+| `B40` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
+| `B42` | `kind:infra-vehicle-watercraft & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
+| `B43` | `kind:infra-vehicle-part` sails \| `kind:build-finished-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
+| `B46` | `kind:goods-pocket-scroll` | `part:text` | is | `slate` |
+| `B47` | `kind:goods-pocket-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
 | `B51` | `kind:env-living-flora & !kind:env-living-flora-tree \| kind:env-living-flora & kind:env-living-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
 | `B55` | `kind:env-living-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
 | `B57` | `*` | `part:dried stalk` | is | `taupe` |
@@ -305,15 +305,15 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B61` | `kind:env-living-flora-tree & !kind:env-living-flora-tree-conifer & !kind:env-living-flora-tree-palm` | foliage | as `B59`, per canopy blob, to 0.85 at its bottom |
 | `B60` `B62` | the trees of `B59` and `B61` | trunk; for `B62` also branch | UV 0.80 where the foliage starts to 0.20 at the base |
 | `B63` | `kind:env-terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
-| `B64` `B65` `B66` | `kind:build-finished`; `kind:build-part-wall \| kind:infra-barrier-wall`; `kind:infra-transport & !kind:infra-transport-part` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
-| `B67` `B68` `B69` | `kind:build-part-roof`; `kind:infra-barrier-fence`; `kind:build-part-door \| kind:build-part-frame \| kind:build-part-pillar \| kind:build-part-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
+| `B64` `B65` `B66` | `kind:build-finished`; `kind:build-prefab-wall \| kind:infra-barrier-wall`; `kind:infra-vehicle & !kind:infra-vehicle-part` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
+| `B67` `B68` `B69` | `kind:build-prefab-roof`; `kind:infra-barrier-fence`; `kind:build-prefab-door \| kind:build-prefab-frame \| kind:build-prefab-pillar \| kind:build-prefab-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
 | `B70` `B74` | `kind:env-living-flora & !kind:env-living-flora-tree & !kind:env-living-flora-coral`; `kind:env-living-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
 | `B71` | `kind:env-living-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
 | `B72` | as `B71` | stem | dark under the cap to light at the base |
 | `B73` | `kind:env-terrain-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
 | `B75` | `kind:env-living-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
 | `B76` | `kind:env-living-fauna-fish \| kind:env-living-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
-| `B77` | `kind:build-part-roof`, and the roof of `kind:build-finished` and `kind:build-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
+| `B77` | `kind:build-prefab-roof`, and the roof of `kind:build-finished` and `kind:build-finished-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
 | `B78` | `kind:goods-container-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
 
 - **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run light at the top to dark at the eave, flat pieces take one tone, faces under the roof are darkest; values in `roof-tone.mjs --help`.

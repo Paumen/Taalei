@@ -10,10 +10,10 @@
   { "id": "l", "limit": null }
  ],
  "exemptTags": ["comp", "plural", "pickup", "broken", "piece"],
- "exemptKinds": ["set", "build-finished-tower-skyscraper", "build-finished-military-castle", "build-part-platform-deck"],
+ "exemptKinds": ["set", "build-finished-tower-skyscraper", "build-finished-military-castle", "build-prefab-platform-deck"],
  "warnBand": 0.25,
  "kit": { "warn": 1.25, "error": 1.4, "minKinds": 3 },
- "attributeKinds": { "storeys": ["build-finished"], "style": ["build-finished"], "grid": ["build-part-floor-unit", "build-part-wall-unit", "build-part-roof-unit", "build-part-frame", "build-part-gate-gateway", "build-part-door-doorway", "build-part-corridor", "build-part-floor", "build-part-pillar", "build-part-stairs", "build-part-platform-deck", "build-part-platform", "build-part-ramp"] },
+ "attributeKinds": { "storeys": ["build-finished"], "style": ["build-finished"], "grid": ["build-prefab-floor-unit", "build-prefab-wall-unit", "build-prefab-roof-unit", "build-prefab-frame", "build-prefab-gate-gateway", "build-prefab-door-doorway", "build-prefab-corridor", "build-prefab-floor", "build-prefab-pillar", "build-prefab-stairs", "build-prefab-platform-deck", "build-prefab-platform", "build-prefab-ramp"] },
  "mark": ["G05", "G06"],
  "tpu": { "exemptTags": ["plural"], "tagFactors": { "hero": 2 } },
  "sides": { "max": 32, "exemptTags": ["hero"] },
@@ -30,8 +30,8 @@
   "below": { "warn": 0.005, "error": 0.05 },
   "worse": 0.002,
   "base": "origin/main",
-  "belowExempt": ["build", "infra", "gear-part", "gear-venue-fixture", "gear-venue-playground", "decor-sign", "decor-wall-banner", "decor-monument-plinth", "decor-monument-totem", "decor-monument-altar", "decor-monument-grave", "decor-monument-fountain", "decor-monument-punishment", "furnishing-light-campfire", "furnishing-light-brazier", "furnishing-fireplace"],
-  "belowKept": ["infra-transport", "build-part-stairs", "infra-bridge", "build-part-platform", "build-part-ramp", "build-part-frame", "build-part-bracket", "build-part-beam"]
+  "belowExempt": ["build-finished", "build-prefab", "infra", "gear-machine", "gear-venue-fixture", "gear-venue-playground", "decor-wall-sign", "decor-wall-banner", "decor-standing-monument-plinth", "decor-standing-monument-totem", "decor-standing-monument-altar", "decor-standing-monument-grave", "decor-standing-monument-fountain", "decor-standing-monument-punishment", "build-interior-light-campfire", "build-interior-light-brazier", "build-interior-fireplace"],
+  "belowKept": ["infra-vehicle", "build-prefab-stairs", "build-prefab-bridge", "build-prefab-platform", "build-prefab-ramp", "build-prefab-frame", "build-prefab-bracket", "build-prefab-beam"]
  },
  "palette": {
   "exemptKinds": ["set"]

@@ -1,6 +1,6 @@
 import * as THREE from './vendor/three.module.min.js';
 import { GLTFLoader } from './vendor/three-addons/GLTFLoader.js';
-import { modelUrl } from './shared.js?v=27923bd27d';
+import { modelUrl } from './shared.js?v=545a702cc0';
 
 const GRID_MINOR = 0.1;
 const GRID_MAJOR = 0.2;

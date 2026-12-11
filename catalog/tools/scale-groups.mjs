@@ -38,22 +38,22 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['goods-kitchenware', 'furnishing', 'decor', 'goods-food',
-      'furnishing-light', 'goods-material', 'sym', 'gear', 'actor-held-utensil'],
+    branches: ['goods-container-tableware', 'goods-container-cookware', 'build-interior', 'decor', 'goods-food',
+      'build-interior-light', 'goods-raw', 'sym', 'gear', 'actor-held-utensil'],
   },
   { id: 'goods-container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['goods-container'] },
-  { id: 'infra-transport', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-transport'] },
+  { id: 'infra-vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-vehicle', 'gear-instrument-cart'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
-    branches: ['actor', 'gear-venue-target', 'gear-siege', 'gear-workshop',
-      'gear-science-scale', 'goods-supply', 'build-part-mechanism',
-      'goods-coin', 'goods-medicine', 'goods-scroll', 'goods-tag', 'goods-stationery',
-      'goods-book', 'goods-cosmetic', 'gear-trap', 'goods-supply-lock'],
+    branches: ['actor', 'gear-venue-target', 'gear-instrument-siege', 'gear-instrument-workshop',
+      'gear-instrument-science-scale', 'gear-instrument-science-optic', 'goods-raw-chain', 'goods-raw-fastener', 'goods-raw-hook', 'goods-raw-rope', 'build-prefab-mechanism',
+      'goods-pocket', 'sweep',
+      'gear-instrument-trap'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-part', 'gear-venue-fixture', 'gear-venue-playground',
-    'decor-sign', 'decor-wall-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain',
-    'decor-monument-punishment', 'furnishing-light-campfire', 'furnishing-light-brazier', 'furnishing-fireplace'] },
-  { id: 'build-part', name: 'Str part', file: 'scale-str-part.html', branches: ['build-part'] },
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-machine', 'build-prefab-road', 'build-prefab-path', 'build-prefab-track', 'build-prefab-bridge', 'build-prefab-mine', 'build-prefab-pipe', 'gear-venue-fixture', 'gear-venue-playground',
+    'decor-wall-sign', 'decor-wall-banner', 'decor-standing-monument-plinth', 'decor-standing-monument-totem', 'decor-standing-monument-altar', 'decor-standing-monument-grave', 'decor-standing-monument-fountain',
+    'decor-standing-monument-punishment', 'build-interior-light-campfire', 'build-interior-light-brazier', 'build-interior-fireplace'] },
+  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['build-prefab'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
 ];
@@ -70,17 +70,17 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['goods-kitchenware-tableware-plate', 'furnishing-textile-rug', 'furnishing-textile-mat',
-  'build-part-floor', 'furnishing', 'env-terrain-remains', 'env-terrain-ground']);
+const TOP_VIEW = new Set(['goods-container-tableware-plate', 'build-interior-textile-rug', 'build-interior-textile-mat',
+  'build-prefab-floor', 'build-interior', 'env-terrain-remains', 'env-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
 const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-deadwood-branch',
   'env-living-flora-plant-flower', 'env-living-flora-plant-grass', 'env-living-fungi', 'goods-container-bottle',
   'goods-container-chest', 'goods-container-bucket', 'goods-food',
-  'goods-material', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
+  'goods-raw', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['goods-coin', 'goods-medicine', 'goods-scroll', 'goods-tag', 'actor-held-key', 'goods-book', 'goods-cosmetic', 'goods-kitchenware', 'actor-held-utensil'];
+const SHORT_RULER_BRANCHES = ['goods-pocket-coin', 'goods-pocket-medicine', 'goods-pocket-scroll', 'goods-pocket-tag', 'actor-held-key', 'goods-pocket-book', 'goods-pocket-cosmetic', 'goods-kitchenware', 'actor-held-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 
@@ -89,7 +89,7 @@ const rulerHeight = (kind) =>
     ? SHORT_RULER_HEIGHT
     : undefined;
 
-const WIDE_ROW = new Set(['infra-transport-watercraft-ship', 'infra-transport-watercraft-boat', 'build-part', 'env-terrain-mountain']);
+const WIDE_ROW = new Set(['infra-vehicle-watercraft-ship', 'infra-vehicle-watercraft-boat', 'build-prefab', 'env-terrain-mountain']);
 
 const SKIP = new Set([
   'ken-pirate/ship-pirate-small', 'ken-pirate/ship-pirate-medium', 'ken-pirate/ship-pirate-large',

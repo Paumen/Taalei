@@ -8,7 +8,7 @@ const PALETTE_PREFIX = 'palette.';
 const BAND_PREFIX = 'band:';
 
 export const idUnder = (id, ancestor) => id === ancestor || Boolean(id?.startsWith(`${ancestor}-`));
-export const isBuilding = (kind) => idUnder(kind, 'build-finished');
+export const isBuilding = (kind) => idUnder(kind, 'build-finished') && !idUnder(kind, 'build-finished-canopy');
 
 export function matUnder(materialIds, id, ancestor) {
   for (let at = id; at; at = materialIds.get(at)) if (at === ancestor) return true;
