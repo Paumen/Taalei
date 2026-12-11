@@ -299,18 +299,6 @@
        "thin.min": 0.012,
        "children": [
         {
-         "id": "obj-leisure-art-sculpture",
-         "longest.min": 0.1,
-         "longest.max": 2.5,
-         "thin.min": 0.005,
-         "nouns": [
-          "statue",
-          "obelisk",
-          "snowman",
-          "sandcastle"
-         ]
-        },
-        {
          "id": "obj-leisure-art-instrument",
          "longest.min": 0.35,
          "longest.max": 1.6,
@@ -2216,6 +2204,28 @@
           }
          ]
         }
+       ]
+      },
+      {
+       "id": "actor-held-torch",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "torch"
+       ]
+      },
+      {
+       "id": "actor-held-optic",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "nouns": [
+        "spyglass",
+        "binoculars"
        ]
       }
      ]
@@ -6189,14 +6199,6 @@
        ]
       },
       {
-       "id": "furnishing-light-torch",
-       "longest.min": 0.3,
-       "longest.max": 0.4,
-       "nouns": [
-        "torch"
-       ]
-      },
-      {
        "id": "furnishing-light-candle",
        "high.min": 0.1,
        "high.max": 0.35,
@@ -7161,9 +7163,7 @@
          "longest.min": 0.2,
          "longest.max": 0.8,
          "nouns": [
-          "telescope",
-          "spyglass",
-          "binoculars"
+          "telescope"
          ]
         }
        ]
@@ -7669,6 +7669,19 @@
         "memorial",
         "grave border",
         "grave mound"
+       ]
+      },
+      {
+       "id": "decor-monument-statue",
+       "longest.min": 0.1,
+       "longest.max": 2.5,
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "nouns": [
+        "statue",
+        "obelisk",
+        "snowman",
+        "sandcastle"
        ]
       }
      ]
