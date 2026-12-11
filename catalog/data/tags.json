@@ -19005,6 +19005,13 @@
    "models": []
   },
   {
+   "id": "gear-part",
+   "name": "Part",
+   "type": "kind",
+   "description": "",
+   "models": []
+  },
+  {
    "id": "gear-venue",
    "name": "Venue",
    "type": "kind",
@@ -19037,6 +19044,20 @@
     "lpa-home/dishwasher",
     "cooking-assets/toaster-oven",
     "cooking-assets/electric-oven"
+   ]
+  },
+  {
+   "id": "gear-appliance-climate",
+   "name": "Climate",
+   "type": "kind",
+   "description": "Climate: air conditioners and radiators.",
+   "models": [
+    "3dm-city/ac-unit",
+    "quat-cyberpunk/ac-stacked",
+    "quat-cyberpunk/air-conditioner",
+    "quat-cyberpunk/air-conditioner-double",
+    "lpa-home/radiator-a",
+    "lpa-home/radiator-b"
    ]
   },
   {
@@ -19252,7 +19273,8 @@
     "ipoly-electronics/ssd",
     "quat-survival/battery",
     "quat-survival/battery-slim",
-    "quat-cyberpunk/collectible-board"
+    "quat-cyberpunk/collectible-board",
+    "m3-base/smoke-detector"
    ]
   },
   {
@@ -19262,20 +19284,14 @@
    "description": "Fixed household electrics, heating and air: light switch, plug socket, fuse box, circuit breaker, smoke detector, fire alarm, light bulb, radiator, air conditioner, vent cover.",
    "models": [
     "3dm-industrial/electrical-box",
-    "lpa-home/radiator-a",
-    "lpa-home/radiator-b",
     "m3-base/fire-alarm-system",
     "m3-base/light-switch",
-    "m3-base/smoke-detector",
-    "3dm-city/ac-unit",
     "m3-base/vent-cover-01",
     "quat-megakit/vent-big",
     "quat-megakit/vent-small",
     "quat-megakit/vent-wide",
     "quat-megakit/fan-small",
-    "quat-cyberpunk/ac-stacked",
-    "quat-cyberpunk/air-conditioner",
-    "quat-cyberpunk/air-conditioner-double"
+    "m3-base/lightbulb"
    ]
   },
   {
@@ -23952,15 +23968,10 @@
    "type": "kind",
    "description": "chandelier, string lights, glow stick",
    "color": "#f2cb45",
-   "models": [
-    "m3-base/glowstick",
-    "ken-holiday/lights-colored",
-    "pm-store/string-lights",
-    "m3-base/lightbulb"
-   ]
+   "models": []
   },
   {
-   "id": "furnishing-light-candle",
+   "id": "decor-light-candle",
    "name": "Candle",
    "type": "kind",
    "description": "candle, candlestick, candelabra",
@@ -24046,8 +24057,6 @@
     "ken-grave/lantern-candle",
     "ken-grave/lantern-glass",
     "ken-holiday/lantern-hanging",
-    "rgp-asia/lantern-paper-a",
-    "rgp-asia/lantern-paper-b",
     "wizp-grave/lamppost",
     "western/lantern",
     "lpa-west/lantern",
@@ -31917,7 +31926,7 @@
    ]
   },
   {
-   "id": "infra-utility-antenna",
+   "id": "gear-part-antenna",
    "name": "Antenna",
    "type": "kind",
    "description": "satellite dish, antenna, radar",
@@ -32124,7 +32133,7 @@
    ]
   },
   {
-   "id": "infra-utility-solar",
+   "id": "gear-part-solar",
    "name": "Solar panel",
    "type": "kind",
    "description": "Panel that turns sunlight into power, alone or in rows.",
@@ -33537,6 +33546,19 @@
    "type": "kind",
    "description": "",
    "models": []
+  },
+  {
+   "id": "decor-light",
+   "name": "Light",
+   "type": "kind",
+   "description": "Decorative light: candles, string lights, glow sticks, paper lanterns.",
+   "models": [
+    "pm-store/string-lights",
+    "ken-holiday/lights-colored",
+    "m3-base/glowstick",
+    "rgp-asia/lantern-paper-a",
+    "rgp-asia/lantern-paper-b"
+   ]
   },
   {
    "id": "decor-monument",
@@ -37800,9 +37822,9 @@
     "infra-machinery-conveyor",
     "infra-machinery-crane",
     "infra-machinery-hopper",
-    "infra-utility-antenna",
+    "gear-part-antenna",
     "infra-utility-power",
-    "infra-utility-solar",
+    "gear-part-solar",
     "build-part-corridor"
    ],
    "pairs": [

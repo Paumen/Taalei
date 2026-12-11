@@ -3457,6 +3457,20 @@
          ]
         }
        ]
+      },
+      {
+       "id": "gear-appliance-climate",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "nouns": [
+        "air conditioner",
+        "radiator"
+       ]
       }
      ]
     },
@@ -4107,6 +4121,31 @@
       "pulley",
       "bear trap"
      ]
+    },
+    {
+     "id": "gear-part",
+     "children": [
+      {
+       "id": "gear-part-antenna",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "tpu.max": 5000,
+       "nouns": [
+        "satellite dish",
+        "antenna",
+        "radar"
+       ]
+      },
+      {
+       "id": "gear-part-solar",
+       "longest.min": 0.9,
+       "longest.max": 1.6,
+       "tpu.max": 5000,
+       "nouns": [
+        "solar panel"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -4422,6 +4461,41 @@
        ]
       }
      ]
+    },
+    {
+     "id": "decor-light",
+     "longest.min": 0.3,
+     "longest.max": 1.2,
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "string lights",
+      "glow stick",
+      "paper lantern"
+     ],
+     "children": [
+      {
+       "id": "decor-light-candle",
+       "high.min": 0.1,
+       "high.max": 0.35,
+       "scale": {
+        "big": 2
+       },
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "candle",
+        "candlestick",
+        "candelabra"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -4437,10 +4511,7 @@
      "id": "furnishing-light",
      "longest.min": 0.5,
      "longest.max": 1.2,
-     "nouns": [
-      "string lights",
-      "glow stick"
-     ],
+     "nouns": [],
      "children": [
       {
        "id": "furnishing-light-lantern",
@@ -4531,19 +4602,6 @@
           "sconce"
          ]
         }
-       ]
-      },
-      {
-       "id": "furnishing-light-candle",
-       "high.min": 0.1,
-       "high.max": 0.35,
-       "scale": {
-        "big": 2
-       },
-       "nouns": [
-        "candle",
-        "candlestick",
-        "candelabra"
        ]
       },
       {
@@ -5666,9 +5724,7 @@
         "smoke detector",
         "fire alarm",
         "light bulb",
-        "air conditioner",
-        "vent cover",
-        "radiator"
+        "vent cover"
        ]
       },
       {
@@ -6741,14 +6797,6 @@
        ]
       },
       {
-       "id": "infra-utility-solar",
-       "longest.min": 0.9,
-       "longest.max": 1.6,
-       "nouns": [
-        "solar panel"
-       ]
-      },
-      {
        "id": "infra-utility-pipe",
        "longest.min": 0.4,
        "longest.max": 1.2,
@@ -6778,16 +6826,6 @@
         "wind turbine",
         "wind pump",
         "windpump"
-       ]
-      },
-      {
-       "id": "infra-utility-antenna",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "nouns": [
-        "satellite dish",
-        "antenna",
-        "radar"
        ]
       }
      ]

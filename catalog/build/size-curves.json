@@ -973,17 +973,6 @@
    "shaky": false
   },
   {
-   "kit": "rgp-asia",
-   "n": 30,
-   "slope": -0.298,
-   "scatter": 0.288,
-   "range": [
-    -0.32,
-    -0.241
-   ],
-   "shaky": false
-  },
-  {
    "kit": "rgs-proto",
    "n": 6,
    "slope": -0.296,
@@ -1013,6 +1002,17 @@
    "range": [
     -0.294,
     -0.268
+   ],
+   "shaky": false
+  },
+  {
+   "kit": "rgp-asia",
+   "n": 29,
+   "slope": -0.276,
+   "scatter": 0.338,
+   "range": [
+    -0.298,
+    -0.212
    ],
    "shaky": false
   },
@@ -2152,6 +2152,16 @@
    "reason": "too broad"
   },
   {
+   "kind": "decor-light",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "decor-light-candle",
+   "real": 0.2,
+   "curve": true
+  },
+  {
    "kind": "decor-monument",
    "curve": false,
    "reason": "too broad"
@@ -2831,11 +2841,6 @@
    "curve": true
   },
   {
-   "kind": "furnishing-light-candle",
-   "real": 0.2,
-   "curve": true
-  },
-  {
    "kind": "furnishing-light-lamp",
    "curve": false,
    "reason": "dropped"
@@ -2922,6 +2927,11 @@
    "kind": "gear-appliance-blender",
    "real": 0.4,
    "curve": true
+  },
+  {
+   "kind": "gear-appliance-climate",
+   "curve": false,
+   "reason": "no real size"
   },
   {
    "kind": "gear-appliance-extractor",
@@ -3101,6 +3111,21 @@
   {
    "kind": "gear-music-string",
    "real": 1,
+   "curve": true
+  },
+  {
+   "kind": "gear-part",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "gear-part-antenna",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "gear-part-solar",
+   "real": 1.7,
    "curve": true
   },
   {
@@ -4510,11 +4535,6 @@
    "reason": "too broad"
   },
   {
-   "kind": "infra-utility-antenna",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
    "kind": "infra-utility-hydrant",
    "real": 0.8,
    "high": true,
@@ -4529,11 +4549,6 @@
    "kind": "infra-utility-power",
    "curve": false,
    "reason": "no real size"
-  },
-  {
-   "kind": "infra-utility-solar",
-   "real": 1.7,
-   "curve": true
   },
   {
    "kind": "infra-utility-tank",

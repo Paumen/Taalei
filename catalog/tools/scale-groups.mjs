@@ -50,7 +50,7 @@ const SCALE_TABS = [
       'goods-coin', 'goods-medicine', 'goods-scroll', 'goods-tag', 'goods-stationery',
       'goods-book', 'goods-cosmetic', 'gear-trap', 'goods-supply-lock'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-venue-fixture', 'gear-venue-playground',
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-part', 'gear-venue-fixture', 'gear-venue-playground',
     'decor-sign', 'decor-wall-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain',
     'decor-monument-punishment', 'furnishing-light-campfire', 'furnishing-light-brazier', 'furnishing-fireplace'] },
   { id: 'build-part', name: 'Str part', file: 'scale-str-part.html', branches: ['build-part'] },

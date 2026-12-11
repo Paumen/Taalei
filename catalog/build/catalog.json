@@ -236,8 +236,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 0.97,
-    "kinds": 61
+    "factor": 0.98,
+    "kinds": 62
    }
   },
   {
@@ -26956,7 +26956,14 @@
    "name": "Device",
    "type": "kind",
    "description": "Powered or precision device: appliance, electronics, scientific instrument.",
-   "count": 618
+   "count": 646
+  },
+  {
+   "id": "gear-part",
+   "name": "Part",
+   "type": "kind",
+   "description": "",
+   "count": 21
   },
   {
    "id": "gear-venue",
@@ -26970,7 +26977,7 @@
    "name": "Appliance",
    "type": "kind",
    "description": "Powered appliance for kitchen or home: fridge, stove, oven, coffee machine, washer, dryer, ceiling fan, water cooler.",
-   "count": 91
+   "count": 97
   },
   {
    "id": "gear-appliance-kitchen",
@@ -26978,6 +26985,13 @@
    "type": "kind",
    "description": "Countertop or catering appliance: coffee machine, microwave, mixer, fryer, popcorn machine.",
    "count": 15
+  },
+  {
+   "id": "gear-appliance-climate",
+   "name": "Climate",
+   "type": "kind",
+   "description": "Climate: air conditioners and radiators.",
+   "count": 6
   },
   {
    "id": "gear-appliance-kitchen-coffeemaker",
@@ -27068,21 +27082,21 @@
    "name": "Electronics",
    "type": "kind",
    "description": "Electronic device: television, computer, speaker, camera, cash register, console.",
-   "count": 147
+   "count": 148
   },
   {
    "id": "gear-electronics-component",
    "name": "Component",
    "type": "kind",
    "description": "Loose electronic part: battery, circuit board, microchip, memory module, ssd.",
-   "count": 6
+   "count": 7
   },
   {
    "id": "build-part-installation",
    "name": "House electrics",
    "type": "kind",
    "description": "Fixed household electrics, heating and air: light switch, plug socket, fuse box, circuit breaker, smoke detector, fire alarm, light bulb, radiator, air conditioner, vent cover.",
-   "count": 15
+   "count": 9
   },
   {
    "id": "gear-electronics-media",
@@ -27889,7 +27903,7 @@
    "name": "Furnishing",
    "type": "kind",
    "description": "Furnishing with no leaf that fits.",
-   "count": 901,
+   "count": 865,
    "color": "#c07c8a"
   },
   {
@@ -28612,11 +28626,11 @@
    "name": "Light",
    "type": "kind",
    "description": "chandelier, string lights, glow stick",
-   "count": 142,
+   "count": 106,
    "color": "#f2cb45"
   },
   {
-   "id": "furnishing-light-candle",
+   "id": "decor-light-candle",
    "name": "Candle",
    "type": "kind",
    "description": "candle, candlestick, candelabra",
@@ -28641,7 +28655,7 @@
    "name": "Lantern",
    "type": "kind",
    "description": "Portable or hanging lantern: hand, hanging, standing or paper lantern, flashlight.",
-   "count": 19
+   "count": 17
   },
   {
    "id": "furnishing-light-lamp",
@@ -30298,7 +30312,7 @@
    "name": "Part",
    "type": "kind",
    "description": "room, cellar, souterrain, dungeon",
-   "count": 1339,
+   "count": 1333,
    "color": "#a8762a"
   },
   {
@@ -30934,7 +30948,7 @@
    "name": "Utility",
    "type": "kind",
    "description": "Standing works that serve a settlement: utility pole, power line, tank, pipe, solar panel, turbine, antenna, hydrant, well, fountain.",
-   "count": 106,
+   "count": 85,
    "color": "#6e8f86"
   },
   {
@@ -30945,7 +30959,7 @@
    "count": 10
   },
   {
-   "id": "infra-utility-antenna",
+   "id": "gear-part-antenna",
    "name": "Antenna",
    "type": "kind",
    "description": "satellite dish, antenna, radar",
@@ -31015,7 +31029,7 @@
    "count": 28
   },
   {
-   "id": "infra-utility-solar",
+   "id": "gear-part-solar",
    "name": "Solar panel",
    "type": "kind",
    "description": "Panel that turns sunlight into power, alone or in rows.",
@@ -31496,7 +31510,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1085
+   "count": 1064
   },
   {
    "id": "infra-sign",
@@ -31517,14 +31531,21 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 1819
+   "count": 1813
   },
   {
    "id": "decor",
    "name": "Decor",
    "type": "kind",
    "description": "",
-   "count": 320
+   "count": 355
+  },
+  {
+   "id": "decor-light",
+   "name": "Light",
+   "type": "kind",
+   "description": "Decorative light: candles, string lights, glow sticks, paper lanterns.",
+   "count": 35
   },
   {
    "id": "decor-monument",
@@ -31664,7 +31685,7 @@
    "name": "Modern",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
-   "count": 2005
+   "count": 2004
   },
   {
    "id": "storeys-0-5",
@@ -32840,7 +32861,7 @@
     "decor-sign",
     "decor-sign-flag",
     "decor-wall-banner",
-    "furnishing-light-candle",
+    "decor-light-candle",
     "furnishing-textile-rug",
     "build-part-door-trapdoor",
     "build-part-chimney",
@@ -33186,6 +33207,7 @@
   "build-part-wall",
   "build-part-wall-arch",
   "build-part-window",
+  "decor-light",
   "decor-monument-altar",
   "decor-monument-birdhouse",
   "decor-monument-grave",
@@ -33291,7 +33313,6 @@
   "furnishing-furniture-storage-rack-weapon",
   "furnishing-furniture-storage-shelf",
   "furnishing-hardware",
-  "furnishing-light",
   "furnishing-light-brazier",
   "furnishing-light-campfire",
   "furnishing-light-lamp-ceiling",
@@ -33307,6 +33328,7 @@
   "furnishing-textile-pillow",
   "gear-appliance",
   "gear-appliance-blender",
+  "gear-appliance-climate",
   "gear-appliance-extractor",
   "gear-appliance-fridge",
   "gear-appliance-kitchen",
@@ -33342,6 +33364,8 @@
   "gear-music-drum",
   "gear-music-horn",
   "gear-music-string",
+  "gear-part-antenna",
+  "gear-part-solar",
   "gear-science",
   "gear-science-astro",
   "gear-science-astro-globe",
@@ -33568,11 +33592,9 @@
   "infra-transport-watercraft-boat-rowboat",
   "infra-transport-watercraft-ship",
   "infra-utility",
-  "infra-utility-antenna",
   "infra-utility-hydrant",
   "infra-utility-pipe",
   "infra-utility-power",
-  "infra-utility-solar",
   "infra-utility-tank",
   "infra-utility-turbine",
   "infra-utility-well",
@@ -34606,6 +34628,19 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
+  "decor-light": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "decor-light-candle": {
+   "high.min": 0.1,
+   "high.max": 0.35,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
   "decor-monument-altar": {
    "high.max": 8,
    "longest.min": 0.8,
@@ -35319,12 +35354,6 @@
    "longest.max": 0.35,
    "tpu.max": 5000
   },
-  "furnishing-light": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
   "furnishing-light-brazier": {
    "high.max": 8,
    "longest.min": 0.3,
@@ -35335,13 +35364,6 @@
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 0.8,
-   "tpu.max": 5000
-  },
-  "furnishing-light-candle": {
-   "high.min": 0.1,
-   "high.max": 0.35,
-   "longest.min": 0.05,
-   "longest.max": 30,
    "tpu.max": 5000
   },
   "furnishing-light-lamp-ceiling": {
@@ -35432,6 +35454,12 @@
    "high.max": 8,
    "longest.min": 0.25,
    "longest.max": 0.45,
+   "tpu.max": 10000
+  },
+  "gear-appliance-climate": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.8,
    "tpu.max": 10000
   },
   "gear-appliance-extractor": {
@@ -35642,6 +35670,18 @@
    "high.max": 8,
    "longest.min": 0.45,
    "longest.max": 0.6,
+   "tpu.max": 5000
+  },
+  "gear-part-antenna": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "gear-part-solar": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 1.6,
    "tpu.max": 5000
   },
   "gear-science": {
@@ -37190,12 +37230,6 @@
    "longest.max": 0.8,
    "tpu.max": 5000
   },
-  "infra-utility-antenna": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
   "infra-utility-hydrant": {
    "high.max": 8,
    "longest.min": 0.3,
@@ -37212,12 +37246,6 @@
    "high.max": 8,
    "longest.min": 0.7,
    "longest.max": 2.5,
-   "tpu.max": 5000
-  },
-  "infra-utility-solar": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 1.6,
    "tpu.max": 5000
   },
   "infra-utility-tank": {
@@ -38000,7 +38028,7 @@
    "longest.max": 1.6,
    "tpu.max": 5000
   },
-  "furnishing-light-candle scale-big": {
+  "decor-light-candle scale-big": {
    "high.min": 0.2,
    "high.max": 0.7,
    "longest.min": 0.05,
@@ -38486,7 +38514,7 @@
    "collection": "3dm",
    "name": "ac-unit",
    "hash": "698a152c4c",
-   "kind": "build-part-installation",
+   "kind": "gear-appliance-climate",
    "size": "m",
    "wdh": [
     0.784,
@@ -38526,7 +38554,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.17
+   "thickRel": 0.73
   },
   {
    "kit": "3dm-city",
@@ -38807,7 +38835,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.29,
+   "thickRel": 2.26,
    "lint": [
     {
      "level": "warning",
@@ -39163,7 +39191,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 0.76,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -39584,7 +39612,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.42
+   "thickRel": 1.52
   },
   {
    "kit": "3dm-electronics",
@@ -40955,7 +40983,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.44
+   "thickRel": 2.25
   },
   {
    "kit": "3dm-industrial",
@@ -41589,7 +41617,7 @@
    "collection": "3dm",
    "name": "solar-panel",
    "hash": "5253461687",
-   "kind": "infra-utility-solar",
+   "kind": "gear-part-solar",
    "size": "l",
    "wdh": [
     1.55,
@@ -42718,7 +42746,7 @@
    "collection": "aq",
    "name": "candle-a",
    "hash": "768d70fe69",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.142,
@@ -42766,7 +42794,7 @@
    "collection": "aq",
    "name": "candle-b",
    "hash": "5ce44e294b",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.115,
@@ -42814,7 +42842,7 @@
    "collection": "aq",
    "name": "candle-c",
    "hash": "3ee71dd2cb",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.187,
@@ -44155,7 +44183,7 @@
     "special-emissive"
    ],
    "variant": "aq-hallow/lantern-a",
-   "thickRel": 1.01
+   "thickRel": 1.07
   },
   {
    "kit": "aq-hallow",
@@ -44200,7 +44228,7 @@
     "mounted",
     "special-emissive"
    ],
-   "thickRel": 1
+   "thickRel": 1.07
   },
   {
    "kit": "aq-hallow",
@@ -44246,7 +44274,7 @@
     "special-emissive"
    ],
    "variant": "aq-hallow/lantern-a",
-   "thickRel": 1.32
+   "thickRel": 1.41
   },
   {
    "kit": "aq-hallow",
@@ -52573,7 +52601,7 @@
      }
     }
    ],
-   "thickRel": 0.98,
+   "thickRel": 0.99,
    "lint": [
     {
      "level": "warning",
@@ -53491,7 +53519,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.87
   },
   {
    "kit": "cooking-assets",
@@ -57323,7 +57351,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "warning",
@@ -57374,12 +57402,12 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 0.28,
+   "thickRel": 0.29,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.28 wants min 0.5"
+     "text": "I01 thickRel 0.29 wants min 0.5"
     },
     {
      "level": "warning",
@@ -62073,7 +62101,7 @@
      }
     }
    ],
-   "thickRel": 0.82,
+   "thickRel": 0.84,
    "lint": [
     {
      "level": "warning",
@@ -76301,7 +76329,7 @@
     "stone-masonry-mid",
     "wood-mid"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.99
   },
   {
    "kit": "fs-house",
@@ -87620,12 +87648,12 @@
     "stone-rock",
     "wood-light"
    ],
-   "thickRel": 0.37,
+   "thickRel": 0.42,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.37 wants min 0.5"
+     "text": "I01 thickRel 0.42 wants min 0.5"
     }
    ]
   },
@@ -98696,7 +98724,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.46
+   "thickRel": 0.47
   },
   {
    "kit": "household",
@@ -99028,7 +99056,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.18,
+   "thickRel": 1.16,
    "lint": [
     {
      "level": "warning",
@@ -103441,7 +103469,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "isa-bakery",
@@ -107691,7 +107719,7 @@
    "collection": "isa-tt",
    "name": "candle",
    "hash": "27fdd2816d",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.111,
@@ -111345,7 +111373,7 @@
     "tba",
     "wood-light"
    ],
-   "thickRel": 1.26,
+   "thickRel": 1.24,
    "lint": [
     {
      "level": "warning",
@@ -112982,7 +113010,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.53,
+   "thickRel": 0.54,
    "lint": [
     {
      "level": "warning",
@@ -126385,7 +126413,7 @@
     "stone-rock",
     "wood-dark"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.21
   },
   {
    "kit": "kay-builder",
@@ -128777,7 +128805,7 @@
     "special"
    ],
    "specialBand": "8,0",
-   "thickRel": 2.55
+   "thickRel": 2.39
   },
   {
    "kit": "kay-city",
@@ -137353,7 +137381,7 @@
    "collection": "kay-interior",
    "name": "candle-lit",
    "hash": "fc986277fa",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.1,
@@ -137402,7 +137430,7 @@
    "collection": "kay-interior",
    "name": "candle-melted",
    "hash": "d3a7a4327a",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.1,
@@ -137448,7 +137476,7 @@
    "collection": "kay-interior",
    "name": "candle-thin-lit",
    "hash": "38c6a208ad",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.058,
@@ -137498,7 +137526,7 @@
    "collection": "kay-interior",
    "name": "candle-thin",
    "hash": "373a8dcf55",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.058,
@@ -137545,7 +137573,7 @@
    "collection": "kay-interior",
    "name": "candle-triple",
    "hash": "267162418a",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.15,
@@ -137591,7 +137619,7 @@
    "collection": "kay-interior",
    "name": "candle",
    "hash": "88cf892f3a",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.1,
@@ -145006,7 +145034,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.77
   },
   {
    "kit": "kay-food",
@@ -147270,7 +147298,7 @@
     "tba"
    ],
    "variant": "kay-food/oven",
-   "thickRel": 1.15
+   "thickRel": 1.16
   },
   {
    "kit": "kay-food",
@@ -156006,7 +156034,7 @@
     "mounted",
     "special-emissive"
    ],
-   "thickRel": 1.05,
+   "thickRel": 1.12,
    "mark": [
     "grounded"
    ]
@@ -156056,7 +156084,7 @@
     "metal-steel",
     "special-emissive"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.08
   },
   {
    "kit": "kay-hallow",
@@ -156275,7 +156303,7 @@
    "kit": "kay-hallow",
    "name": "plaque-candles",
    "hash": "f56f88c89f",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "m",
    "wdh": [
     0.6,
@@ -156411,7 +156439,7 @@
     "mounted",
     "special-emissive"
    ],
-   "thickRel": 0.94,
+   "thickRel": 1,
    "mark": [
     "centered"
    ]
@@ -159592,7 +159620,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.5
+   "thickRel": 1.47
   },
   {
    "kit": "kay-hexagon",
@@ -166526,7 +166554,7 @@
     "kay",
     "metal-iron-dark"
    ],
-   "thickRel": 2.38
+   "thickRel": 2.24
   },
   {
    "kit": "kay-mixed",
@@ -180007,7 +180035,7 @@
    "kit": "kay-space",
    "name": "roofmodule-solarpanels",
    "hash": "3540212a55",
-   "kind": "infra-utility-solar",
+   "kind": "gear-part-solar",
    "size": "l",
    "wdh": [
     1.548,
@@ -180050,7 +180078,7 @@
    "kit": "kay-space",
    "name": "solarpanel",
    "hash": "2be24d868c",
-   "kind": "infra-utility-solar",
+   "kind": "gear-part-solar",
    "size": "m",
    "wdh": [
     1.218,
@@ -180786,7 +180814,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 1.81
+   "thickRel": 1.7
   },
   {
    "kit": "kay-space",
@@ -180834,7 +180862,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.93
   },
   {
    "kit": "kay-spook",
@@ -180884,7 +180912,7 @@
    "collection": "kay-undead",
    "name": "candle-bundle",
    "hash": "38b166e291",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.104,
@@ -180939,7 +180967,7 @@
    "collection": "kay-undead",
    "name": "candle-large",
    "hash": "04a6e602b3",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.097,
@@ -180987,7 +181015,7 @@
    "collection": "kay-undead",
    "name": "candle-small",
    "hash": "011300cd55",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.057,
@@ -183442,7 +183470,7 @@
     "wax",
     "wick"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.85
   },
   {
    "kit": "kay-tools",
@@ -209513,7 +209541,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 1.15
+   "thickRel": 1.16
   },
   {
    "kit": "ken-furniture",
@@ -212878,7 +212906,7 @@
     "modern",
     "tba"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "ken-furniture",
@@ -213280,7 +213308,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 1.14
+   "thickRel": 1.15
   },
   {
    "kit": "ken-grave",
@@ -213656,7 +213684,7 @@
    "collection": "ken-village",
    "name": "candle-multiple",
    "hash": "6ac231023d",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.23,
@@ -213702,7 +213730,7 @@
    "collection": "ken-village",
    "name": "candle",
    "hash": "c1562a0887",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.122,
@@ -215589,7 +215617,7 @@
     "wick"
    ],
    "variant": "ken-grave/lantern-candle",
-   "thickRel": 0.72
+   "thickRel": 0.77
   },
   {
    "kit": "ken-grave",
@@ -215639,7 +215667,7 @@
     "special-emissive"
    ],
    "variant": "ken-grave/lantern-candle",
-   "thickRel": 0.93
+   "thickRel": 0.99
   },
   {
    "kit": "ken-grave",
@@ -217712,7 +217740,7 @@
    "kit": "ken-holiday",
    "name": "hanukkah-menorah-candles",
    "hash": "87dec11116",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.304,
@@ -217767,7 +217795,7 @@
    "kit": "ken-holiday",
    "name": "hanukkah-menorah",
    "hash": "b9acd53bd1",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.296,
@@ -217846,7 +217874,7 @@
     "mounted",
     "special-emissive"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.75
   },
   {
    "kit": "ken-holiday",
@@ -217894,7 +217922,7 @@
    "kit": "ken-holiday",
    "name": "lights-colored",
    "hash": "6c3b8ba7ec",
-   "kind": "furnishing-light",
+   "kind": "decor-light",
    "size": "m",
    "wdh": [
     0.53,
@@ -217936,7 +217964,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "warning",
@@ -220266,7 +220294,7 @@
    "collection": "ken-city",
    "name": "solar-panel-flat",
    "hash": "77963ba610",
-   "kind": "infra-utility-solar",
+   "kind": "gear-part-solar",
    "size": "l",
    "wdh": [
     0.906,
@@ -220312,7 +220340,7 @@
    "collection": "ken-city",
    "name": "solar-panel-landscape-group",
    "hash": "3b955bc797",
-   "kind": "infra-utility-solar",
+   "kind": "gear-part-solar",
    "size": "l",
    "wdh": [
     3.28,
@@ -220360,7 +220388,7 @@
    "collection": "ken-city",
    "name": "solar-panel-landscape",
    "hash": "36e692d669",
-   "kind": "infra-utility-solar",
+   "kind": "gear-part-solar",
    "size": "l",
    "wdh": [
     1.546,
@@ -220409,7 +220437,7 @@
    "collection": "ken-city",
    "name": "solar-panel-portrait-group",
    "hash": "96c5758cb1",
-   "kind": "infra-utility-solar",
+   "kind": "gear-part-solar",
    "size": "l",
    "wdh": [
     1.99,
@@ -220464,7 +220492,7 @@
    "collection": "ken-city",
    "name": "solar-panel-portrait",
    "hash": "d08396e3b0",
-   "kind": "infra-utility-solar",
+   "kind": "gear-part-solar",
    "size": "m",
    "wdh": [
     0.906,
@@ -220688,7 +220716,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.99
+   "thickRel": 0.93
   },
   {
    "kit": "ken-industrial",
@@ -220739,7 +220767,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 1.14
+   "thickRel": 1.07
   },
   {
    "kit": "ken-market",
@@ -236872,7 +236900,7 @@
    "kit": "ken-racing",
    "name": "radar-equipment",
    "hash": "2848af3ecf",
-   "kind": "infra-utility-antenna",
+   "kind": "gear-part-antenna",
    "size": "m",
    "wdh": [
     0.869,
@@ -245729,7 +245757,7 @@
    "kit": "ken-space",
    "name": "satellite-dish-detailed",
    "hash": "ad1fe47abe",
-   "kind": "infra-utility-antenna",
+   "kind": "gear-part-antenna",
    "size": "m",
    "wdh": [
     0.983,
@@ -245781,7 +245809,7 @@
    "kit": "ken-space",
    "name": "satellite-dish-large",
    "hash": "abe9a939ec",
-   "kind": "infra-utility-antenna",
+   "kind": "gear-part-antenna",
    "size": "m",
    "wdh": [
     1.192,
@@ -245830,7 +245858,7 @@
    "kit": "ken-space",
    "name": "satellite-dish",
    "hash": "3adb68a530",
-   "kind": "infra-utility-antenna",
+   "kind": "gear-part-antenna",
    "size": "m",
    "wdh": [
     0.966,
@@ -251949,7 +251977,7 @@
     "wood-mid"
    ],
    "variant": "ken-survival/campfire-fishing-stand",
-   "thickRel": 0.52
+   "thickRel": 0.59
   },
   {
    "kit": "ken-survival",
@@ -251990,7 +252018,7 @@
     "wood-mid"
    ],
    "variant": "ken-survival/campfire-fishing-stand",
-   "thickRel": 0.57
+   "thickRel": 0.65
   },
   {
    "kit": "ken-survival",
@@ -273399,7 +273427,7 @@
     "metal-steel",
     "modern"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.86
   },
   {
    "kit": "lpa-home",
@@ -274454,7 +274482,7 @@
      }
     }
    ],
-   "thickRel": 0.31,
+   "thickRel": 0.32,
    "lint": [
     {
      "level": "warning",
@@ -275541,7 +275569,7 @@
    "kit": "lpa-home",
    "name": "radiator-a",
    "hash": "aefbaa9b8e",
-   "kind": "build-part-installation",
+   "kind": "gear-appliance-climate",
    "size": "m",
    "wdh": [
     0.725,
@@ -275575,24 +275603,16 @@
    "tags": [
     "lpa",
     "metal-steel",
-    "modern",
     "mounted"
    ],
    "variant": "lpa-home/radiator-a",
-   "thickRel": 1.16,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0205 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.73
   },
   {
    "kit": "lpa-home",
    "name": "radiator-b",
    "hash": "9f990899f1",
-   "kind": "build-part-installation",
+   "kind": "gear-appliance-climate",
    "size": "s",
    "wdh": [
     0.395,
@@ -275626,18 +275646,10 @@
    "tags": [
     "lpa",
     "metal-steel",
-    "modern",
     "mounted"
    ],
    "variant": "lpa-home/radiator-a",
-   "thickRel": 0.93,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0204 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.58
   },
   {
    "kit": "lpa-home",
@@ -276520,7 +276532,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.08
   },
   {
    "kit": "lpa-home",
@@ -277132,7 +277144,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.07
   },
   {
    "kit": "lpa-tools",
@@ -283741,7 +283753,7 @@
     "metal-iron-mid",
     "special-emissive"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.83
   },
   {
    "kit": "lpa-west",
@@ -286279,7 +286291,7 @@
     "metal-iron-dark",
     "tba"
    ],
-   "thickRel": 2.03
+   "thickRel": 1.91
   },
   {
    "kit": "lpa-west",
@@ -289995,7 +290007,7 @@
    "kit": "m3-base",
    "name": "candle-flame-02",
    "hash": "dad30c75e2",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.034,
@@ -290034,7 +290046,7 @@
    "kit": "m3-base",
    "name": "candle-holder-01",
    "hash": "bd892f9374",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.12,
@@ -290081,7 +290093,7 @@
    "kit": "m3-base",
    "name": "candle-holder-02",
    "hash": "b2b5e88f07",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.243,
@@ -290135,7 +290147,7 @@
    "kit": "m3-base",
    "name": "candle-holder-03",
    "hash": "347fa0210a",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.131,
@@ -290175,7 +290187,7 @@
    "kit": "m3-base",
    "name": "candle-holder-04",
    "hash": "1c7d36cc0b",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.133,
@@ -290977,12 +290989,12 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.47,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.47 wants min 0.5"
+     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -293067,7 +293079,7 @@
     "m3",
     "metal-iron-mid"
    ],
-   "thickRel": 0.92,
+   "thickRel": 0.93,
    "lint": [
     {
      "level": "warning",
@@ -295355,7 +295367,7 @@
    "kit": "m3-base",
    "name": "dish-antenna-01",
    "hash": "afbcca3d94",
-   "kind": "infra-utility-antenna",
+   "kind": "gear-part-antenna",
    "size": "m",
    "wdh": [
     0.69,
@@ -297330,7 +297342,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 1
+   "thickRel": 1.57
   },
   {
    "kit": "m3-base",
@@ -299827,7 +299839,7 @@
    "kit": "m3-base",
    "name": "glowstick",
    "hash": "ed2fc6155f",
-   "kind": "furnishing-light",
+   "kind": "decor-light",
    "size": "s",
    "wdh": [
     0.021,
@@ -299864,7 +299876,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 2.9
+   "thickRel": 1.74
   },
   {
    "kit": "m3-base",
@@ -306392,7 +306404,7 @@
    "kit": "m3-base",
    "name": "lightbulb",
    "hash": "e0f69ce02d",
-   "kind": "furnishing-light",
+   "kind": "build-part-installation",
    "size": "s",
    "wdh": [
     0.118,
@@ -306425,16 +306437,10 @@
    ],
    "tags": [
     "m3",
-    "metal-steel"
+    "metal-steel",
+    "modern"
    ],
-   "thickRel": 1.69,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "longest 0.211 under min 0.5 (furnishing-light)"
-    }
-   ]
+   "thickRel": 2.77
   },
   {
    "kit": "m3-base",
@@ -309515,7 +309521,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.39,
+   "thickRel": 2.35,
    "lint": [
     {
      "level": "warning",
@@ -317995,7 +318001,7 @@
    "kit": "m3-base",
    "name": "smoke-detector",
    "hash": "66b309447b",
-   "kind": "build-part-installation",
+   "kind": "gear-electronics-component",
    "size": "s",
    "wdh": [
     0.233,
@@ -318031,8 +318037,13 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 0.66,
+   "thickRel": 0.64,
    "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "longest 0.233 over max 0.2 (gear-electronics-component)"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -321309,7 +321320,7 @@
    "kit": "m3-base",
    "name": "tealight",
    "hash": "ff764208d6",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.177,
@@ -321656,7 +321667,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1,
+   "thickRel": 1.01,
    "lint": [
     {
      "level": "error",
@@ -331048,7 +331059,7 @@
     "robin-hood",
     "wood-light"
    ],
-   "thickRel": 0.38,
+   "thickRel": 0.43,
    "lint": [
     {
      "level": "warning",
@@ -331058,7 +331069,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
+     "text": "I01 thickRel 0.43 wants min 0.5"
     }
    ]
   },
@@ -331102,7 +331113,7 @@
     "robin-hood",
     "wood-light"
    ],
-   "thickRel": 0.54
+   "thickRel": 0.61
   },
   {
    "kit": "natuur",
@@ -334632,7 +334643,7 @@
    "kit": "pm-store",
    "name": "candle",
    "hash": "a3e3eaa7cc",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.154,
@@ -334898,7 +334909,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.87
   },
   {
    "kit": "pm-store",
@@ -335844,7 +335855,7 @@
    "kit": "pm-store",
    "name": "string-lights",
    "hash": "3f3776fbb6",
-   "kind": "furnishing-light",
+   "kind": "decor-light",
    "size": "m",
    "wdh": [
     1.166,
@@ -335890,7 +335901,7 @@
     "rubber",
     "special-emissive"
    ],
-   "thickRel": 3.76,
+   "thickRel": 2.25,
    "lint": [
     {
      "level": "warning",
@@ -337793,7 +337804,7 @@
    "kit": "props",
    "name": "candle-a",
    "hash": "8fe448ae8c",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.08,
@@ -337837,7 +337848,7 @@
    "kit": "props",
    "name": "candle-b",
    "hash": "83e906ef68",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.076,
@@ -337880,7 +337891,7 @@
    "kit": "props",
    "name": "candle-c",
    "hash": "101e9a558a",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.087,
@@ -340417,7 +340428,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 1.98
+   "thickRel": 1.86
   },
   {
    "kit": "quat-apocalypse",
@@ -342994,7 +343005,7 @@
    "kit": "quat-cyberpunk",
    "name": "ac-stacked",
    "hash": "d670e2109a",
-   "kind": "build-part-installation",
+   "kind": "gear-appliance-climate",
    "size": "m",
    "wdh": [
     0.345,
@@ -343041,7 +343052,7 @@
    "kit": "quat-cyberpunk",
    "name": "air-conditioner-double",
    "hash": "d137ec2a77",
-   "kind": "build-part-installation",
+   "kind": "gear-appliance-climate",
    "size": "m",
    "wdh": [
     0.622,
@@ -343082,20 +343093,13 @@
     "plural",
     "qua"
    ],
-   "variant": "quat-cyberpunk/air-conditioner",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
-    }
-   ]
+   "variant": "quat-cyberpunk/air-conditioner"
   },
   {
    "kit": "quat-cyberpunk",
    "name": "air-conditioner",
    "hash": "e6c101a5d4",
-   "kind": "build-part-installation",
+   "kind": "gear-appliance-climate",
    "size": "s",
    "wdh": [
     0.404,
@@ -343137,20 +343141,13 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/air-conditioner",
-   "thickRel": 1.21,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0066 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.76
   },
   {
    "kit": "quat-cyberpunk",
    "name": "antenna-dish",
    "hash": "56777a1582",
-   "kind": "infra-utility-antenna",
+   "kind": "gear-part-antenna",
    "size": "m",
    "wdh": [
     0.609,
@@ -343195,7 +343192,7 @@
    "kit": "quat-cyberpunk",
    "name": "antenna",
    "hash": "50f5b36135",
-   "kind": "infra-utility-antenna",
+   "kind": "gear-part-antenna",
    "size": "m",
    "wdh": [
     0.416,
@@ -343691,7 +343688,7 @@
     "qua",
     "special-emissive"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.22
   },
   {
    "kit": "quat-cyberpunk",
@@ -348396,7 +348393,7 @@
    "kit": "quat-essentials",
    "name": "satellite-dish",
    "hash": "ec9994febf",
-   "kind": "infra-utility-antenna",
+   "kind": "gear-part-antenna",
    "size": "m",
    "wdh": [
     0.38,
@@ -358479,7 +358476,7 @@
     "stone-masonry-dark",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.05
   },
   {
    "kit": "quat-interior",
@@ -359231,7 +359228,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.06,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "error",
@@ -360788,7 +360785,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.14
   },
   {
    "kit": "quat-interior",
@@ -361568,12 +361565,12 @@
     "stone-rock",
     "wood-light"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "I01 thickRel 0.49 wants min 0.5"
     }
    ]
   },
@@ -364107,13 +364104,8 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.42,
+   "thickRel": 0.65,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.42 wants min 0.5"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -365198,14 +365190,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.48,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.75
   },
   {
    "kit": "quat-megakit",
@@ -365249,13 +365234,8 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.42,
+   "thickRel": 0.65,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.42 wants min 0.5"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -365305,7 +365285,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.79
+   "thickRel": 2.8
   },
   {
    "kit": "quat-nature",
@@ -373394,7 +373374,7 @@
    "kit": "quat-props",
    "name": "candelabra",
    "hash": "7e890728e4",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.31,
@@ -373451,7 +373431,7 @@
    "kit": "quat-props",
    "name": "candlestick",
    "hash": "04b522c85c",
-   "kind": "furnishing-light-candle",
+   "kind": "decor-light-candle",
    "size": "s",
    "wdh": [
     0.2,
@@ -374188,12 +374168,12 @@
     "qua",
     "special-emissive"
    ],
-   "thickRel": 0.37,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.37 wants min 0.5"
+     "text": "I01 thickRel 0.4 wants min 0.5"
     }
    ]
   },
@@ -380137,12 +380117,12 @@
     "qua"
    ],
    "variant": "quat-ruins/bear-trap-closed",
-   "thickRel": 0.34,
+   "thickRel": 0.35,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.34 wants min 0.5"
+     "text": "I01 thickRel 0.35 wants min 0.5"
     },
     {
      "level": "warning",
@@ -389019,7 +388999,7 @@
    "kit": "quat-space",
    "name": "roof-antenna",
    "hash": "53dcefa733",
-   "kind": "infra-utility-antenna",
+   "kind": "gear-part-antenna",
    "size": "m",
    "wdh": [
     0.311,
@@ -389072,7 +389052,7 @@
    "kit": "quat-space",
    "name": "roof-radar",
    "hash": "eebacdb6ce",
-   "kind": "infra-utility-antenna",
+   "kind": "gear-part-antenna",
    "size": "m",
    "wdh": [
     0.366,
@@ -389311,7 +389291,7 @@
    "kit": "quat-space",
    "name": "solar-panel-ground",
    "hash": "6f17381f59",
-   "kind": "infra-utility-solar",
+   "kind": "gear-part-solar",
    "size": "m",
    "wdh": [
     0.72,
@@ -389363,7 +389343,7 @@
    "kit": "quat-space",
    "name": "solar-panel-structure",
    "hash": "e61cc74695",
-   "kind": "infra-utility-solar",
+   "kind": "gear-part-solar",
    "size": "l",
    "wdh": [
     1.544,
@@ -389407,7 +389387,7 @@
    "kit": "quat-space",
    "name": "solar-panel",
    "hash": "bcaebdc377",
-   "kind": "infra-utility-solar",
+   "kind": "gear-part-solar",
    "size": "l",
    "wdh": [
     1.509,
@@ -390529,7 +390509,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 1.24
+   "thickRel": 1.32
   },
   {
    "kit": "quat-survival",
@@ -398775,7 +398755,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.45,
+   "thickRel": 1.43,
    "lint": [
     {
      "level": "warning",
@@ -403281,7 +403261,7 @@
    "kit": "rgp-asia",
    "name": "lantern-paper-a",
    "hash": "b0c061a37e",
-   "kind": "furnishing-light-lantern",
+   "kind": "decor-light",
    "size": "s",
    "wdh": [
     0.178,
@@ -403323,13 +403303,20 @@
     "textile-rope"
    ],
    "variant": "rgp-asia/lantern-paper-a",
-   "thickRel": 1.03
+   "thickRel": 0.86,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0067 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "rgp-asia",
    "name": "lantern-paper-b",
    "hash": "19ce22cddc",
-   "kind": "furnishing-light-lantern",
+   "kind": "decor-light",
    "size": "s",
    "wdh": [
     0.148,
@@ -403368,7 +403355,14 @@
     "textile-rope"
    ],
    "variant": "rgp-asia/lantern-paper-a",
-   "thickRel": 1.33
+   "thickRel": 1.11,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0116 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "rgp-asia",
@@ -407989,7 +407983,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.65
   },
   {
    "kit": "rgp-medieval",
@@ -422720,7 +422714,7 @@
     "sq",
     "wood-dark"
    ],
-   "thickRel": 0.6,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "warning",
@@ -425843,7 +425837,7 @@
     "sq"
    ],
    "variant": "sq-laundry/washer-front",
-   "thickRel": 1.1
+   "thickRel": 1.11
   },
   {
    "kit": "sq-observatory",
@@ -430161,7 +430155,7 @@
      }
     }
    ],
-   "thickRel": 0.96,
+   "thickRel": 0.94,
    "lint": [
     {
      "level": "warning",
@@ -434884,7 +434878,7 @@
     "mounted",
     "sty"
    ],
-   "thickRel": 0.63
+   "thickRel": 0.64
   },
   {
    "kit": "styloo-furniture",
@@ -435443,7 +435437,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.17
+   "thickRel": 1.18
   },
   {
    "kit": "styloo-furniture",
@@ -437521,7 +437515,7 @@
     "sty",
     "tba"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.21
   },
   {
    "kit": "styloo-kitchen",
@@ -451529,7 +451523,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 0.66,
+   "thickRel": 0.67,
    "lint": [
     {
      "level": "error",
@@ -455060,7 +455054,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.96,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "warning",
@@ -462271,7 +462265,7 @@
     "metal-iron-mid",
     "special-emissive"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.93
   },
   {
    "kit": "western",
@@ -469545,7 +469539,7 @@
     "special-emissive",
     "wizp"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.93
   },
   {
    "kit": "wizp-grave",
@@ -472623,7 +472617,7 @@
     "wood-mid"
    ],
    "specialBand": "5,2",
-   "thickRel": 1.11,
+   "thickRel": 1.09,
    "lint": [
     {
      "level": "warning",
