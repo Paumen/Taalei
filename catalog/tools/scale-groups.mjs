@@ -42,7 +42,7 @@ const SCALE_TABS = [
       'build-interior-light', 'goods-raw', 'sym', 'gear', 'actor-held-utensil'],
   },
   { id: 'goods-container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['goods-container'] },
-  { id: 'infra-vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-vehicle', 'gear-instrument-cart'] },
+  { id: 'infra-vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
     branches: ['actor', 'gear-venue-target', 'gear-instrument-siege', 'gear-instrument-workshop',
@@ -50,9 +50,8 @@ const SCALE_TABS = [
       'goods-pocket', 'sweep',
       'gear-instrument-trap'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-machine', 'build-prefab-road', 'build-prefab-path', 'build-prefab-track', 'build-prefab-bridge', 'build-finished-structure-mine', 'build-prefab-pipe', 'build-finished-structure-leisure', 'gear-venue-playground',
-    'decor-wall-sign', 'decor-wall-banner', 'decor-standing-monument-plinth', 'decor-standing-monument-totem', 'decor-standing-monument-altar', 'decor-standing-monument-grave', 'decor-standing-monument-fountain',
-    'decor-standing-monument-punishment', 'decor-standing-fire-campfire', 'decor-standing-fire-brazier', 'build-interior-fireplace'] },
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-machine', 'build-prefab-road', 'build-prefab-path', 'build-prefab-track', 'build-prefab-bridge', 'build-finished-structure-mine', 'build-prefab-pipe', 'gear-venue-playground',
+    'decor-wall-sign', 'decor-wall-banner', 'decor-standing-monument-plinth', 'decor-standing-monument-totem', 'decor-standing-monument-altar', 'decor-standing-monument-grave', 'decor-standing-monument-fountain', 'build-interior-fireplace'] },
   { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['build-prefab'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
@@ -80,7 +79,7 @@ const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-dea
   'goods-container-chest', 'goods-container-bucket', 'goods-food',
   'goods-raw', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['goods-pocket-coin', 'goods-pocket-medicine', 'goods-pocket-scroll', 'goods-pocket-tag', 'actor-held-key', 'goods-pocket-book', 'goods-pocket-cosmetic', 'goods-kitchenware', 'actor-held-utensil'];
+const SHORT_RULER_BRANCHES = ['goods-pocket-coin', 'goods-pocket-scroll', 'actor-held-key', 'goods-pocket-book', 'actor-held-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 
