@@ -495,102 +495,6 @@
         "metal-steel",
         "metal-gold",
         "metal-copper"
-       ],
-       "children": [
-        {
-         "id": "obj-equipment-weapon-siege",
-         "longest.min": 1.6,
-         "longest.max": 5,
-         "mat.metal": [
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "children": [
-          {
-           "id": "obj-equipment-weapon-siege-cannon",
-           "longest.min": 0.5,
-           "longest.max": 1.2,
-           "nouns": [
-            "cannon"
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-siege-ammunition",
-           "longest.min": 0.1,
-           "longest.max": 0.3,
-           "scale": {
-            "big": 3
-           },
-           "children": [
-            {
-             "id": "obj-equipment-weapon-siege-ammunition-cannonball",
-             "longest.min": 0.15,
-             "longest.max": 0.2,
-             "scale": {
-              "big": {
-               "longest.min": 0.4,
-               "longest.max": 0.6
-              }
-             },
-             "nouns": [
-              "cannonball",
-              "catapult ball"
-             ]
-            }
-           ]
-          },
-          {
-           "id": "obj-equipment-weapon-siege-catapult",
-           "longest.min": 1.6,
-           "longest.max": 5,
-           "nouns": [
-            "catapult",
-            "trebuchet",
-            "mangonel"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-equipment-target",
-       "longest.min": 0.9,
-       "longest.max": 1.6,
-       "children": [
-        {
-         "id": "obj-equipment-target-dummy",
-         "longest.min": 0.6,
-         "longest.max": 0.9,
-         "thin.min": 0.005,
-         "bands.max": 8,
-         "nouns": [
-          "training dummy",
-          "training post",
-          "armour stand",
-          "mannequin",
-          "scarecrow"
-         ]
-        },
-        {
-         "id": "obj-equipment-target-bullseye",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "band": [
-          "ivory"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.15,
-           "longest.max": 0.45
-          }
-         },
-         "nouns": [
-          "target",
-          "archery target"
-         ]
-        }
        ]
       },
       {
@@ -1215,1154 +1119,6 @@
      ]
     },
     {
-     "id": "obj-furnishing",
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "children": [
-      {
-       "id": "obj-furnishing-light",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "nouns": [
-        "string lights",
-        "glow stick"
-       ],
-       "children": [
-        {
-         "id": "obj-furnishing-light-lantern",
-         "longest.min": 0.25,
-         "longest.max": 0.5,
-         "thin.min": 0.005,
-         "nouns": [
-          "lantern",
-          "hand lantern",
-          "hanging lantern",
-          "standing lantern",
-          "flashlight"
-         ]
-        },
-        {
-         "id": "obj-furnishing-light-lamp",
-         "longest.min": 0.2,
-         "longest.max": 0.6,
-         "thin.min": 0.005,
-         "nouns": [
-          "lamp"
-         ],
-         "children": [
-          {
-           "id": "obj-furnishing-light-lamp-table",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "nouns": [
-            "table lamp",
-            "desk lamp"
-           ]
-          },
-          {
-           "id": "obj-furnishing-light-lamp-floor",
-           "longest.min": 0.6,
-           "longest.max": 0.8,
-           "nouns": [
-            "floor lamp",
-            "standing lamp"
-           ]
-          },
-          {
-           "id": "obj-furnishing-light-lamp-ceiling",
-           "longest.min": 0.2,
-           "longest.max": 0.4,
-           "nouns": [
-            "ceiling lamp",
-            "ceiling light",
-            "disco ball"
-           ],
-           "children": [
-            {
-             "id": "obj-furnishing-light-lamp-ceiling-fan",
-             "longest.min": 0.45,
-             "longest.max": 0.8,
-             "nouns": [
-              "ceiling fan"
-             ]
-            }
-           ]
-          },
-          {
-           "id": "obj-furnishing-light-lamp-chandelier",
-           "longest.min": 0.3,
-           "longest.max": 0.5,
-           "nouns": [
-            "chandelier"
-           ]
-          },
-          {
-           "id": "obj-furnishing-light-lamp-spot",
-           "longest.min": 0.35,
-           "longest.max": 0.7,
-           "nouns": [
-            "spotlight",
-            "stage light",
-            "floor spot",
-            "light bar"
-           ]
-          },
-          {
-           "id": "obj-furnishing-light-lamp-wall",
-           "longest.min": 0.25,
-           "longest.max": 0.5,
-           "nouns": [
-            "wall lamp",
-            "wall light",
-            "sconce"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-furnishing-light-torch",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "nouns": [
-          "torch"
-         ]
-        },
-        {
-         "id": "obj-furnishing-light-candle",
-         "high.min": 0.1,
-         "high.max": 0.35,
-         "scale": {
-          "big": 2
-         },
-         "nouns": [
-          "candle",
-          "candlestick",
-          "candelabra"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-furnishing-bathroom",
-       "longest.min": 0.1,
-       "longest.max": 1,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "nouns": [
-        "changing stall"
-       ],
-       "children": [
-        {
-         "id": "obj-furnishing-bathroom-bath",
-         "longest.min": 0.9,
-         "longest.max": 1.2,
-         "nouns": [
-          "bath",
-          "bathtub"
-         ]
-        },
-        {
-         "id": "obj-furnishing-bathroom-toilet",
-         "longest.min": 0.35,
-         "longest.max": 0.5,
-         "nouns": [
-          "toilet",
-          "urinal"
-         ]
-        },
-        {
-         "id": "obj-furnishing-bathroom-mirror",
-         "longest.min": 0.2,
-         "longest.max": 0.6,
-         "nouns": [
-          "bathroom mirror"
-         ]
-        },
-        {
-         "id": "obj-furnishing-bathroom-sink",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "nouns": [
-          "bathroom sink",
-          "bathroom cabinet"
-         ]
-        },
-        {
-         "id": "obj-furnishing-bathroom-shower",
-         "longest.min": 0.7,
-         "longest.max": 1.2,
-         "nouns": [
-          "shower",
-          "portable toilet"
-         ]
-        },
-        {
-         "id": "obj-furnishing-bathroom-towelrail",
-         "longest.min": 0.25,
-         "longest.max": 0.5,
-         "nouns": [
-          "towel rail"
-         ]
-        },
-        {
-         "id": "obj-furnishing-bathroom-toiletroll",
-         "longest.min": 0.1,
-         "longest.max": 0.2,
-         "thin.min": 0.005,
-         "nouns": [
-          "toilet roll",
-          "toilet paper",
-          "toilet paper holder",
-          "toilet roll holder"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-furnishing-furniture",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "children": [
-        {
-         "id": "obj-furnishing-furniture-seating",
-         "longest.min": 0.3,
-         "longest.max": 0.8,
-         "children": [
-          {
-           "id": "obj-furnishing-furniture-seating-bench",
-           "high.min": 0.25,
-           "high.max": 0.6,
-           "nouns": [
-            "bench",
-            "pew"
-           ],
-           "children": [
-            {
-             "id": "obj-furnishing-furniture-seating-bench-backrest",
-             "high.min": 0.35,
-             "high.max": 0.5,
-             "nouns": [
-              "backed bench"
-             ]
-            },
-            {
-             "id": "obj-furnishing-furniture-seating-bench-nobackrest",
-             "high.min": 0.15,
-             "high.max": 0.2,
-             "nouns": [
-              "backless bench"
-             ]
-            }
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-seating-chair",
-           "longest.min": 0.35,
-           "longest.max": 0.5,
-           "nouns": [
-            "chair",
-            "throne"
-           ],
-           "children": [
-            {
-             "id": "obj-furnishing-furniture-seating-chair-desk",
-             "longest.min": 0.4,
-             "longest.max": 0.6,
-             "nouns": [
-              "desk chair",
-              "office chair"
-             ]
-            },
-            {
-             "id": "obj-furnishing-furniture-seating-chair-lounge",
-             "longest.min": 0.35,
-             "longest.max": 0.7,
-             "nouns": [
-              "armchair",
-              "lounge chair"
-             ]
-            }
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-seating-stool",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "nouns": [
-            "stool"
-           ],
-           "children": [
-            {
-             "id": "obj-furnishing-furniture-seating-stool-bar",
-             "longest.min": 0.35,
-             "longest.max": 0.5,
-             "nouns": [
-              "bar stool",
-              "lab stool",
-              "counter stool",
-              "roller stool"
-             ]
-            },
-            {
-             "id": "obj-furnishing-furniture-seating-stool-foot",
-             "longest.min": 0.35,
-             "longest.max": 0.6,
-             "nouns": [
-              "footstool",
-              "ottoman",
-              "footrest",
-              "pouffe"
-             ]
-            }
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-seating-sofa",
-           "high.min": 0.35,
-           "high.max": 0.5,
-           "nouns": [
-            "couch",
-            "sofa"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-furnishing-furniture-table",
-         "high.min": 0.3,
-         "high.max": 0.4,
-         "nouns": [
-          "table"
-         ],
-         "children": [
-          {
-           "id": "obj-furnishing-furniture-table-square",
-           "high.min": 0.3,
-           "high.max": 0.4,
-           "nouns": [
-            "square table"
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-table-round",
-           "high.min": 0.3,
-           "high.max": 0.4,
-           "nouns": [
-            "round table",
-            "oval table"
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-table-side",
-           "high.min": 0.3,
-           "high.max": 0.35,
-           "nouns": [
-            "side table",
-            "nightstand",
-            "bedside table",
-            "end table"
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-table-desk",
-           "high.min": 0.35,
-           "high.max": 0.4,
-           "nouns": [
-            "desk",
-            "office desk",
-            "corner desk",
-            "writing desk"
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-table-coffee",
-           "high.min": 0.25,
-           "high.max": 0.3,
-           "nouns": [
-            "coffee table",
-            "low table"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-furnishing-furniture-bed",
-         "longest.min": 0.9,
-         "longest.max": 1.2,
-         "nouns": [
-          "bed",
-          "bedroll",
-          "cot",
-          "hammock"
-         ],
-         "children": [
-          {
-           "id": "obj-furnishing-furniture-bed-double",
-           "longest.min": 0.9,
-           "longest.max": 1.2,
-           "nouns": [
-            "double bed"
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-bed-bunk",
-           "longest.min": 0.9,
-           "longest.max": 1.2,
-           "nouns": [
-            "bunk bed",
-            "bunk"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-furnishing-furniture-storage",
-         "nouns": [
-          "plate tree"
-         ],
-         "children": [
-          {
-           "id": "obj-furnishing-furniture-storage-dresser",
-           "longest.min": 0.45,
-           "longest.max": 1,
-           "nouns": [
-            "dresser",
-            "chest of drawers",
-            "sideboard",
-            "tv stand"
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-storage-cabinet",
-           "longest.min": 0.6,
-           "longest.max": 0.9,
-           "scale": {
-            "small": 0.5
-           },
-           "nouns": [
-            "cabinet",
-            "wardrobe",
-            "cupboard",
-            "closet"
-           ],
-           "children": [
-            {
-             "id": "obj-furnishing-furniture-storage-cabinet-locker",
-             "longest.min": 0.7,
-             "longest.max": 1,
-             "nouns": [
-              "locker",
-              "locker bank",
-              "deposit box"
-             ]
-            },
-            {
-             "id": "obj-furnishing-furniture-storage-cabinet-wall",
-             "longest.min": 0.4,
-             "longest.max": 0.6,
-             "nouns": [
-              "wall cabinet",
-              "upper cabinet",
-              "kitchen wall cupboard"
-             ],
-             "scale": {
-              "small": {
-               "longest.min": 0.25,
-               "longest.max": 0.4
-              }
-             }
-            }
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-storage-shelf",
-           "longest.min": 0.3,
-           "longest.max": 0.8,
-           "nouns": [
-            "shelf",
-            "wall shelf",
-            "shelving"
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-storage-display",
-           "longest.min": 0.5,
-           "longest.max": 1,
-           "nouns": [
-            "display rack",
-            "spinner rack",
-            "slat wall",
-            "prize wall"
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-storage-rack",
-           "longest.min": 0.3,
-           "longest.max": 1,
-           "nouns": [
-            "rack",
-            "ball rack",
-            "dumbbell rack",
-            "shelf cart"
-           ],
-           "children": [
-            {
-             "id": "obj-furnishing-furniture-storage-rack-weapon",
-             "longest.min": 0.4,
-             "longest.max": 0.9,
-             "nouns": [
-              "weapon rack",
-              "weapon stand"
-             ]
-            },
-            {
-             "id": "obj-furnishing-furniture-storage-rack-coat",
-             "longest.min": 0.2,
-             "longest.max": 0.9,
-             "nouns": [
-              "coat rack",
-              "coat stand",
-              "hat stand",
-              "coat hooks"
-             ]
-            }
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-storage-bookcase",
-           "longest.min": 0.4,
-           "longest.max": 1.2,
-           "nouns": [
-            "bookcase",
-            "bookshelf",
-            "shelving unit",
-            "cubby"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-furnishing-furniture-counter",
-         "longest.min": 0.35,
-         "longest.max": 1.2,
-         "nouns": [
-          "counter",
-          "kitchen counter",
-          "worktop",
-          "kitchen bar",
-          "prep table",
-          "checkout counter",
-          "host stand"
-         ],
-         "children": [
-          {
-           "id": "obj-furnishing-furniture-counter-sink",
-           "longest.min": 0.4,
-           "longest.max": 0.9,
-           "nouns": [
-            "counter sink",
-            "kitchen sink",
-            "sink"
-           ]
-          },
-          {
-           "id": "obj-furnishing-furniture-counter-display",
-           "longest.min": 0.45,
-           "longest.max": 1.4,
-           "nouns": [
-            "display case",
-            "display counter",
-            "glass counter",
-            "showcase"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-furnishing-decor",
-       "longest.min": 0.2,
-       "longest.max": 1.2,
-       "tpu.max": 7000,
-       "nouns": [
-        "garland",
-        "stocking"
-       ],
-       "children": [
-        {
-         "id": "obj-furnishing-decor-mount",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "nouns": [
-          "mounted head",
-          "hunting trophy",
-          "trophy head",
-          "antlers (mounted)",
-          "wall trophy"
-         ]
-        },
-        {
-         "id": "obj-furnishing-decor-birdhouse",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "nouns": [
-          "birdhouse"
-         ]
-        },
-        {
-         "id": "obj-furnishing-decor-wreath",
-         "longest.min": 0.35,
-         "longest.max": 0.6,
-         "tpu.max": 10000,
-         "nouns": [
-          "wreath"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-furnishing-textile",
-       "longest.min": 0.15,
-       "longest.max": 0.25,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "children": [
-        {
-         "id": "obj-furnishing-textile-pillow",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "nouns": [
-          "pillow",
-          "cushion"
-         ]
-        },
-        {
-         "id": "obj-furnishing-textile-rug",
-         "longest.min": 0.5,
-         "longest.max": 1.2,
-         "scale": {
-          "small": 0.5,
-          "big": 2
-         },
-         "nouns": [
-          "rug",
-          "carpet",
-          "picnic blanket",
-          "folded blanket"
-         ]
-        },
-        {
-         "id": "obj-furnishing-textile-mat",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "nouns": [
-          "mat",
-          "doormat",
-          "yoga mat"
-         ]
-        },
-        {
-         "id": "obj-furnishing-textile-curtains",
-         "longest.min": 0.6,
-         "longest.max": 1,
-         "nouns": [
-          "curtain",
-          "curtains",
-          "blinds",
-          "shower curtain"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-furnishing-clock",
-       "longest.min": 0.5,
-       "longest.max": 1,
-       "nouns": [
-        "clock",
-        "grandfather clock"
-       ],
-       "children": [
-        {
-         "id": "obj-furnishing-clock-wall",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "nouns": [
-          "wall clock"
-         ]
-        },
-        {
-         "id": "obj-furnishing-clock-table",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "nouns": [
-          "alarm clock",
-          "hourglass"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-furnishing-hardware",
-       "longest.min": 0.05,
-       "longest.max": 0.35,
-       "thin.min": 0.01,
-       "nouns": [
-        "knob",
-        "handle",
-        "pull",
-        "door lever",
-        "ring pull",
-        "bar handle",
-        "dial",
-        "button"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "obj-device",
-     "children": [
-      {
-       "id": "obj-device-appliance",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "nouns": [
-        "soda fountain",
-        "drink dispenser",
-        "shake machine",
-        "water cooler",
-        "soda station"
-       ],
-       "children": [
-        {
-         "id": "obj-device-appliance-blender",
-         "longest.min": 0.25,
-         "longest.max": 0.45,
-         "nouns": [
-          "blender",
-          "food processor"
-         ]
-        },
-        {
-         "id": "obj-device-appliance-extractor",
-         "longest.min": 0.4,
-         "longest.max": 0.6,
-         "nouns": [
-          "extractor hood",
-          "range hood",
-          "cooker hood"
-         ]
-        },
-        {
-         "id": "obj-device-appliance-fridge",
-         "longest.min": 0.5,
-         "longest.max": 1,
-         "thin.min": 0.012,
-         "bands.max": 6,
-         "nouns": [
-          "fridge",
-          "refrigerator",
-          "freezer"
-         ]
-        },
-        {
-         "id": "obj-device-appliance-oven",
-         "longest.min": 0.5,
-         "longest.max": 0.8,
-         "thin.min": 0.005,
-         "scale": {
-          "big": {
-           "longest.min": 0.7,
-           "longest.max": 1.2
-          }
-         },
-         "nouns": [
-          "oven"
-         ]
-        },
-        {
-         "id": "obj-device-appliance-stove",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "scale": {
-          "small": {
-           "high.max": 0.4
-          },
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 0.9
-          }
-         },
-         "nouns": [
-          "stove",
-          "wood stove",
-          "log burner",
-          "barbecue"
-         ],
-         "children": [
-          {
-           "id": "obj-device-appliance-stove-range",
-           "longest.min": 0.4,
-           "longest.max": 0.6,
-           "nouns": [
-            "range",
-            "cooktop",
-            "gas stove",
-            "electric stove",
-            "induction hob",
-            "griddle"
-           ],
-           "scale": {
-            "small": {
-             "longest.min": 0.4,
-             "longest.max": 0.7
-            },
-            "big": {
-             "longest.min": 1,
-             "longest.max": 1.6
-            }
-           }
-          }
-         ]
-        },
-        {
-         "id": "obj-device-appliance-toaster",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "nouns": [
-          "toaster"
-         ]
-        },
-        {
-         "id": "obj-device-appliance-laundry",
-         "longest.min": 0.35,
-         "longest.max": 0.5,
-         "nouns": [
-          "washing machine",
-          "washer",
-          "dryer",
-          "washer-dryer"
-         ]
-        },
-        {
-         "id": "obj-device-appliance-kitchen",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "nouns": [
-          "toaster oven",
-          "rice cooker",
-          "stand mixer",
-          "hot plate",
-          "fryer",
-          "popcorn machine"
-         ],
-         "children": [
-          {
-           "id": "obj-device-appliance-kitchen-microwave",
-           "longest.min": 0.25,
-           "longest.max": 0.35,
-           "thin.min": 0.012,
-           "nouns": [
-            "microwave"
-           ]
-          },
-          {
-           "id": "obj-device-appliance-kitchen-coffeemaker",
-           "longest.min": 0.3,
-           "longest.max": 0.45,
-           "nouns": [
-            "coffee machine",
-            "coffee maker"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-device-electronics",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "nouns": [
-        "gramophone",
-        "cash register",
-        "register",
-        "till",
-        "pos terminal"
-       ],
-       "thin.min": 0.012,
-       "children": [
-        {
-         "id": "obj-device-electronics-media",
-         "longest.min": 0.1,
-         "longest.max": 0.35,
-         "thin.min": 0.026,
-         "nouns": [
-          "cd",
-          "record",
-          "vinyl",
-          "record sleeve",
-          "game cartridge",
-          "usb stick"
-         ]
-        },
-        {
-         "id": "obj-device-electronics-radio",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "nouns": [
-          "radio"
-         ],
-         "children": [
-          {
-           "id": "obj-device-electronics-radio-walkietalkie",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "nouns": [
-            "walkie-talkie"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-device-electronics-screen",
-         "longest.min": 0.4,
-         "longest.max": 0.7,
-         "thin.min": 0.026,
-         "nouns": [
-          "screen",
-          "display"
-         ],
-         "children": [
-          {
-           "id": "obj-device-electronics-screen-tv",
-           "longest.min": 0.3,
-           "longest.max": 1.4,
-           "thin.min": 0.012,
-           "nouns": [
-            "television",
-            "tv antenna",
-            "tv"
-           ]
-          },
-          {
-           "id": "obj-device-electronics-screen-monitor",
-           "longest.min": 0.3,
-           "longest.max": 0.4,
-           "nouns": [
-            "monitor",
-            "computer screen"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-device-electronics-vending",
-         "longest.min": 0.6,
-         "longest.max": 1,
-         "thin.min": 0.026,
-         "bands.max": 6,
-         "nouns": [
-          "vending machine",
-          "phone booth",
-          "atm",
-          "kiosk",
-          "coin changer",
-          "token changer",
-          "gacha machine"
-         ]
-        },
-        {
-         "id": "obj-device-electronics-computer",
-         "longest.min": 0.2,
-         "longest.max": 0.7,
-         "thin.min": 0.005,
-         "nouns": [
-          "computer",
-          "laptop",
-          "computer desk",
-          "router"
-         ],
-         "children": [
-          {
-           "id": "obj-device-electronics-computer-tower",
-           "longest.min": 0.3,
-           "longest.max": 0.4,
-           "nouns": [
-            "pc tower",
-            "computer tower"
-           ]
-          },
-          {
-           "id": "obj-device-electronics-computer-keyboard",
-           "longest.min": 0.1,
-           "longest.max": 0.4,
-           "thin.min": 0.012,
-           "nouns": [
-            "keyboard (computer)",
-            "mouse (computer)"
-           ]
-          },
-          {
-           "id": "obj-device-electronics-computer-terminal",
-           "longest.min": 0.5,
-           "longest.max": 1.4,
-           "thin.min": 0.012,
-           "nouns": [
-            "computer terminal",
-            "control panel",
-            "console (computer)"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-device-electronics-audio",
-         "longest.min": 0.2,
-         "longest.max": 0.8,
-         "thin.min": 0.007,
-         "nouns": [
-          "dj booth"
-         ],
-         "children": [
-          {
-           "id": "obj-device-electronics-audio-speaker",
-           "longest.min": 0.25,
-           "longest.max": 1,
-           "nouns": [
-            "speaker",
-            "studio monitor",
-            "amplifier",
-            "jukebox"
-           ]
-          },
-          {
-           "id": "obj-device-electronics-audio-mic",
-           "longest.min": 0.15,
-           "longest.max": 0.9,
-           "nouns": [
-            "microphone",
-            "mic stand"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-device-electronics-camera",
-         "longest.min": 0.1,
-         "longest.max": 1.8,
-         "thin.min": 0.026,
-         "nouns": [
-          "camera",
-          "security camera",
-          "film camera",
-          "projector"
-         ]
-        },
-        {
-         "id": "obj-device-electronics-phone",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "nouns": [
-          "phone",
-          "telephone",
-          "mobile phone"
-         ]
-        },
-        {
-         "id": "obj-device-electronics-component",
-         "longest.min": 0.05,
-         "longest.max": 0.2,
-         "thin.min": 0.026,
-         "nouns": [
-          "battery",
-          "circuit board",
-          "microchip",
-          "memory module",
-          "ssd"
-         ]
-        },
-        {
-         "id": "obj-device-electronics-printer",
-         "longest.min": 0.3,
-         "longest.max": 0.8,
-         "nouns": [
-          "printer",
-          "copier",
-          "typewriter"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "obj-device-science",
-       "longest.min": 0.1,
-       "longest.max": 0.7,
-       "thin.min": 0.012,
-       "nouns": [
-        "centrifuge",
-        "autoclave",
-        "bunsen burner",
-        "microscope",
-        "defibrillator",
-        "stasis chamber",
-        "petri dish",
-        "pipette",
-        "test tube rack",
-        "funnel stand"
-       ],
-       "children": [
-        {
-         "id": "obj-device-science-astro",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "nouns": [
-          "orrery",
-          "armillary sphere",
-          "star projector"
-         ],
-         "children": [
-          {
-           "id": "obj-device-science-astro-globe",
-           "longest.min": 0.3,
-           "longest.max": 0.8,
-           "palette.stone-rock": [
-            "nickel"
-           ],
-           "nouns": [
-            "globe"
-           ]
-          },
-          {
-           "id": "obj-device-science-astro-telescope",
-           "longest.min": 0.2,
-           "longest.max": 0.8,
-           "nouns": [
-            "telescope",
-            "spyglass",
-            "binoculars"
-           ]
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "obj-leisure",
      "children": [
       {
@@ -2567,23 +1323,6 @@
             "playmat"
            ]
           }
-         ]
-        },
-        {
-         "id": "obj-leisure-game-arcade",
-         "longest.min": 0.9,
-         "longest.max": 1.2,
-         "bands.max": 6,
-         "thin.min": 0.026,
-         "nouns": [
-          "arcade machine",
-          "pinball",
-          "claw machine",
-          "slot machine",
-          "air hockey",
-          "ticket machine",
-          "dance machine",
-          "basketball game"
          ]
         },
         {
@@ -3167,55 +1906,6 @@
          "nouns": [
           "smelter",
           "smelting furnace"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "str-fixture-leisure",
-       "longest.min": 0.8,
-       "longest.max": 3,
-       "thin.min": 0.012,
-       "nouns": [
-        "ferris wheel",
-        "grandstand",
-        "grand stand",
-        "bleachers",
-        "starting block",
-        "diving board",
-        "lifeguard chair"
-       ],
-       "children": [
-        {
-         "id": "str-fixture-leisure-playground",
-         "longest.min": 0.3,
-         "longest.max": 2.5,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "nouns": [
-          "slide",
-          "swing",
-          "seesaw",
-          "monkey bars",
-          "merry-go-round",
-          "spring rider",
-          "sandbox",
-          "stepping stumps"
-         ],
-         "children": [
-          {
-           "id": "str-fixture-leisure-playground-skate",
-           "longest.min": 0.6,
-           "longest.max": 5.5,
-           "nouns": [
-            "skate ramp",
-            "half-pipe",
-            "grind rail"
-           ]
-          }
          ]
         }
        ]
@@ -7528,6 +6218,1322 @@
         "bus shelter",
         "porch",
         "pergola"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "furnishing",
+   "tpu.max": 5000,
+   "thin.min": 0.012,
+   "band.ceramic": [
+    "ivory"
+   ],
+   "children": [
+    {
+     "id": "furnishing-light",
+     "longest.min": 0.5,
+     "longest.max": 1.2,
+     "nouns": [
+      "string lights",
+      "glow stick"
+     ],
+     "children": [
+      {
+       "id": "furnishing-light-lantern",
+       "longest.min": 0.25,
+       "longest.max": 0.5,
+       "thin.min": 0.005,
+       "nouns": [
+        "lantern",
+        "hand lantern",
+        "hanging lantern",
+        "standing lantern",
+        "flashlight"
+       ]
+      },
+      {
+       "id": "furnishing-light-lamp",
+       "longest.min": 0.2,
+       "longest.max": 0.6,
+       "thin.min": 0.005,
+       "nouns": [
+        "lamp"
+       ],
+       "children": [
+        {
+         "id": "furnishing-light-lamp-table",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "nouns": [
+          "table lamp",
+          "desk lamp"
+         ]
+        },
+        {
+         "id": "furnishing-light-lamp-floor",
+         "longest.min": 0.6,
+         "longest.max": 0.8,
+         "nouns": [
+          "floor lamp",
+          "standing lamp"
+         ]
+        },
+        {
+         "id": "furnishing-light-lamp-ceiling",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "nouns": [
+          "ceiling lamp",
+          "ceiling light",
+          "disco ball"
+         ],
+         "children": [
+          {
+           "id": "furnishing-light-lamp-ceiling-fan",
+           "longest.min": 0.45,
+           "longest.max": 0.8,
+           "nouns": [
+            "ceiling fan"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "furnishing-light-lamp-chandelier",
+         "longest.min": 0.3,
+         "longest.max": 0.5,
+         "nouns": [
+          "chandelier"
+         ]
+        },
+        {
+         "id": "furnishing-light-lamp-spot",
+         "longest.min": 0.35,
+         "longest.max": 0.7,
+         "nouns": [
+          "spotlight",
+          "stage light",
+          "floor spot",
+          "light bar"
+         ]
+        },
+        {
+         "id": "furnishing-light-lamp-wall",
+         "longest.min": 0.25,
+         "longest.max": 0.5,
+         "nouns": [
+          "wall lamp",
+          "wall light",
+          "sconce"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "furnishing-light-torch",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "nouns": [
+        "torch"
+       ]
+      },
+      {
+       "id": "furnishing-light-candle",
+       "high.min": 0.1,
+       "high.max": 0.35,
+       "scale": {
+        "big": 2
+       },
+       "nouns": [
+        "candle",
+        "candlestick",
+        "candelabra"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "furnishing-bathroom",
+     "longest.min": 0.1,
+     "longest.max": 1,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "nouns": [
+      "changing stall"
+     ],
+     "children": [
+      {
+       "id": "furnishing-bathroom-bath",
+       "longest.min": 0.9,
+       "longest.max": 1.2,
+       "nouns": [
+        "bath",
+        "bathtub"
+       ]
+      },
+      {
+       "id": "furnishing-bathroom-toilet",
+       "longest.min": 0.35,
+       "longest.max": 0.5,
+       "nouns": [
+        "toilet",
+        "urinal"
+       ]
+      },
+      {
+       "id": "furnishing-bathroom-mirror",
+       "longest.min": 0.2,
+       "longest.max": 0.6,
+       "nouns": [
+        "bathroom mirror"
+       ]
+      },
+      {
+       "id": "furnishing-bathroom-sink",
+       "longest.min": 0.3,
+       "longest.max": 0.6,
+       "nouns": [
+        "bathroom sink",
+        "bathroom cabinet"
+       ]
+      },
+      {
+       "id": "furnishing-bathroom-shower",
+       "longest.min": 0.7,
+       "longest.max": 1.2,
+       "nouns": [
+        "shower",
+        "portable toilet"
+       ]
+      },
+      {
+       "id": "furnishing-bathroom-towelrail",
+       "longest.min": 0.25,
+       "longest.max": 0.5,
+       "nouns": [
+        "towel rail"
+       ]
+      },
+      {
+       "id": "furnishing-bathroom-toiletroll",
+       "longest.min": 0.1,
+       "longest.max": 0.2,
+       "thin.min": 0.005,
+       "nouns": [
+        "toilet roll",
+        "toilet paper",
+        "toilet paper holder",
+        "toilet roll holder"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "furnishing-furniture",
+     "longest.min": 0.5,
+     "longest.max": 1.2,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "children": [
+      {
+       "id": "furnishing-furniture-seating",
+       "longest.min": 0.3,
+       "longest.max": 0.8,
+       "children": [
+        {
+         "id": "furnishing-furniture-seating-bench",
+         "high.min": 0.25,
+         "high.max": 0.6,
+         "nouns": [
+          "bench",
+          "pew"
+         ],
+         "children": [
+          {
+           "id": "furnishing-furniture-seating-bench-backrest",
+           "high.min": 0.35,
+           "high.max": 0.5,
+           "nouns": [
+            "backed bench"
+           ]
+          },
+          {
+           "id": "furnishing-furniture-seating-bench-nobackrest",
+           "high.min": 0.15,
+           "high.max": 0.2,
+           "nouns": [
+            "backless bench"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "furnishing-furniture-seating-chair",
+         "longest.min": 0.35,
+         "longest.max": 0.5,
+         "nouns": [
+          "chair",
+          "throne"
+         ],
+         "children": [
+          {
+           "id": "furnishing-furniture-seating-chair-desk",
+           "longest.min": 0.4,
+           "longest.max": 0.6,
+           "nouns": [
+            "desk chair",
+            "office chair"
+           ]
+          },
+          {
+           "id": "furnishing-furniture-seating-chair-lounge",
+           "longest.min": 0.35,
+           "longest.max": 0.7,
+           "nouns": [
+            "armchair",
+            "lounge chair"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "furnishing-furniture-seating-stool",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "stool"
+         ],
+         "children": [
+          {
+           "id": "furnishing-furniture-seating-stool-bar",
+           "longest.min": 0.35,
+           "longest.max": 0.5,
+           "nouns": [
+            "bar stool",
+            "lab stool",
+            "counter stool",
+            "roller stool"
+           ]
+          },
+          {
+           "id": "furnishing-furniture-seating-stool-foot",
+           "longest.min": 0.35,
+           "longest.max": 0.6,
+           "nouns": [
+            "footstool",
+            "ottoman",
+            "footrest",
+            "pouffe"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "furnishing-furniture-seating-sofa",
+         "high.min": 0.35,
+         "high.max": 0.5,
+         "nouns": [
+          "couch",
+          "sofa"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "furnishing-furniture-table",
+       "high.min": 0.3,
+       "high.max": 0.4,
+       "nouns": [
+        "table"
+       ],
+       "children": [
+        {
+         "id": "furnishing-furniture-table-square",
+         "high.min": 0.3,
+         "high.max": 0.4,
+         "nouns": [
+          "square table"
+         ]
+        },
+        {
+         "id": "furnishing-furniture-table-round",
+         "high.min": 0.3,
+         "high.max": 0.4,
+         "nouns": [
+          "round table",
+          "oval table"
+         ]
+        },
+        {
+         "id": "furnishing-furniture-table-side",
+         "high.min": 0.3,
+         "high.max": 0.35,
+         "nouns": [
+          "side table",
+          "nightstand",
+          "bedside table",
+          "end table"
+         ]
+        },
+        {
+         "id": "furnishing-furniture-table-desk",
+         "high.min": 0.35,
+         "high.max": 0.4,
+         "nouns": [
+          "desk",
+          "office desk",
+          "corner desk",
+          "writing desk"
+         ]
+        },
+        {
+         "id": "furnishing-furniture-table-coffee",
+         "high.min": 0.25,
+         "high.max": 0.3,
+         "nouns": [
+          "coffee table",
+          "low table"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "furnishing-furniture-bed",
+       "longest.min": 0.9,
+       "longest.max": 1.2,
+       "nouns": [
+        "bed",
+        "bedroll",
+        "cot",
+        "hammock"
+       ],
+       "children": [
+        {
+         "id": "furnishing-furniture-bed-double",
+         "longest.min": 0.9,
+         "longest.max": 1.2,
+         "nouns": [
+          "double bed"
+         ]
+        },
+        {
+         "id": "furnishing-furniture-bed-bunk",
+         "longest.min": 0.9,
+         "longest.max": 1.2,
+         "nouns": [
+          "bunk bed",
+          "bunk"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "furnishing-furniture-storage",
+       "nouns": [
+        "plate tree"
+       ],
+       "children": [
+        {
+         "id": "furnishing-furniture-storage-dresser",
+         "longest.min": 0.45,
+         "longest.max": 1,
+         "nouns": [
+          "dresser",
+          "chest of drawers",
+          "sideboard",
+          "tv stand"
+         ]
+        },
+        {
+         "id": "furnishing-furniture-storage-cabinet",
+         "longest.min": 0.6,
+         "longest.max": 0.9,
+         "scale": {
+          "small": 0.5
+         },
+         "nouns": [
+          "cabinet",
+          "wardrobe",
+          "cupboard",
+          "closet"
+         ],
+         "children": [
+          {
+           "id": "furnishing-furniture-storage-cabinet-locker",
+           "longest.min": 0.7,
+           "longest.max": 1,
+           "nouns": [
+            "locker",
+            "locker bank",
+            "deposit box"
+           ]
+          },
+          {
+           "id": "furnishing-furniture-storage-cabinet-wall",
+           "longest.min": 0.4,
+           "longest.max": 0.6,
+           "nouns": [
+            "wall cabinet",
+            "upper cabinet",
+            "kitchen wall cupboard"
+           ],
+           "scale": {
+            "small": {
+             "longest.min": 0.25,
+             "longest.max": 0.4
+            }
+           }
+          }
+         ]
+        },
+        {
+         "id": "furnishing-furniture-storage-shelf",
+         "longest.min": 0.3,
+         "longest.max": 0.8,
+         "nouns": [
+          "shelf",
+          "wall shelf",
+          "shelving"
+         ]
+        },
+        {
+         "id": "furnishing-furniture-storage-display",
+         "longest.min": 0.5,
+         "longest.max": 1,
+         "nouns": [
+          "display rack",
+          "spinner rack",
+          "slat wall",
+          "prize wall"
+         ]
+        },
+        {
+         "id": "furnishing-furniture-storage-rack",
+         "longest.min": 0.3,
+         "longest.max": 1,
+         "nouns": [
+          "rack",
+          "ball rack",
+          "dumbbell rack",
+          "shelf cart"
+         ],
+         "children": [
+          {
+           "id": "furnishing-furniture-storage-rack-weapon",
+           "longest.min": 0.4,
+           "longest.max": 0.9,
+           "nouns": [
+            "weapon rack",
+            "weapon stand"
+           ]
+          },
+          {
+           "id": "furnishing-furniture-storage-rack-coat",
+           "longest.min": 0.2,
+           "longest.max": 0.9,
+           "nouns": [
+            "coat rack",
+            "coat stand",
+            "hat stand",
+            "coat hooks"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "furnishing-furniture-storage-bookcase",
+         "longest.min": 0.4,
+         "longest.max": 1.2,
+         "nouns": [
+          "bookcase",
+          "bookshelf",
+          "shelving unit",
+          "cubby"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "furnishing-furniture-counter",
+       "longest.min": 0.35,
+       "longest.max": 1.2,
+       "nouns": [
+        "counter",
+        "kitchen counter",
+        "worktop",
+        "kitchen bar",
+        "prep table",
+        "checkout counter",
+        "host stand"
+       ],
+       "children": [
+        {
+         "id": "furnishing-furniture-counter-sink",
+         "longest.min": 0.4,
+         "longest.max": 0.9,
+         "nouns": [
+          "counter sink",
+          "kitchen sink",
+          "sink"
+         ]
+        },
+        {
+         "id": "furnishing-furniture-counter-display",
+         "longest.min": 0.45,
+         "longest.max": 1.4,
+         "nouns": [
+          "display case",
+          "display counter",
+          "glass counter",
+          "showcase"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "furnishing-decor",
+     "longest.min": 0.2,
+     "longest.max": 1.2,
+     "tpu.max": 7000,
+     "nouns": [
+      "garland",
+      "stocking"
+     ],
+     "children": [
+      {
+       "id": "furnishing-decor-mount",
+       "longest.min": 0.25,
+       "longest.max": 0.6,
+       "nouns": [
+        "mounted head",
+        "hunting trophy",
+        "trophy head",
+        "antlers (mounted)",
+        "wall trophy"
+       ]
+      },
+      {
+       "id": "furnishing-decor-birdhouse",
+       "longest.min": 0.3,
+       "longest.max": 0.45,
+       "nouns": [
+        "birdhouse"
+       ]
+      },
+      {
+       "id": "furnishing-decor-wreath",
+       "longest.min": 0.35,
+       "longest.max": 0.6,
+       "tpu.max": 10000,
+       "nouns": [
+        "wreath"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "furnishing-textile",
+     "longest.min": 0.15,
+     "longest.max": 0.25,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "children": [
+      {
+       "id": "furnishing-textile-pillow",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "nouns": [
+        "pillow",
+        "cushion"
+       ]
+      },
+      {
+       "id": "furnishing-textile-rug",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "nouns": [
+        "rug",
+        "carpet",
+        "picnic blanket",
+        "folded blanket"
+       ]
+      },
+      {
+       "id": "furnishing-textile-mat",
+       "longest.min": 0.3,
+       "longest.max": 0.6,
+       "nouns": [
+        "mat",
+        "doormat",
+        "yoga mat"
+       ]
+      },
+      {
+       "id": "furnishing-textile-curtains",
+       "longest.min": 0.6,
+       "longest.max": 1,
+       "nouns": [
+        "curtain",
+        "curtains",
+        "blinds",
+        "shower curtain"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "furnishing-clock",
+     "longest.min": 0.5,
+     "longest.max": 1,
+     "nouns": [
+      "clock",
+      "grandfather clock"
+     ],
+     "children": [
+      {
+       "id": "furnishing-clock-wall",
+       "longest.min": 0.25,
+       "longest.max": 0.4,
+       "nouns": [
+        "wall clock"
+       ]
+      },
+      {
+       "id": "furnishing-clock-table",
+       "longest.min": 0.15,
+       "longest.max": 0.3,
+       "nouns": [
+        "alarm clock",
+        "hourglass"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "furnishing-hardware",
+     "longest.min": 0.05,
+     "longest.max": 0.35,
+     "thin.min": 0.01,
+     "nouns": [
+      "knob",
+      "handle",
+      "pull",
+      "door lever",
+      "ring pull",
+      "bar handle",
+      "dial",
+      "button"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gear",
+   "tpu.max": 10000,
+   "children": [
+    {
+     "id": "gear-appliance",
+     "longest.min": 0.2,
+     "longest.max": 0.45,
+     "thin.min": 0.005,
+     "nouns": [
+      "soda fountain",
+      "drink dispenser",
+      "shake machine",
+      "water cooler",
+      "soda station"
+     ],
+     "children": [
+      {
+       "id": "gear-appliance-blender",
+       "longest.min": 0.25,
+       "longest.max": 0.45,
+       "nouns": [
+        "blender",
+        "food processor"
+       ]
+      },
+      {
+       "id": "gear-appliance-extractor",
+       "longest.min": 0.4,
+       "longest.max": 0.6,
+       "nouns": [
+        "extractor hood",
+        "range hood",
+        "cooker hood"
+       ]
+      },
+      {
+       "id": "gear-appliance-fridge",
+       "longest.min": 0.5,
+       "longest.max": 1,
+       "thin.min": 0.012,
+       "bands.max": 6,
+       "nouns": [
+        "fridge",
+        "refrigerator",
+        "freezer"
+       ]
+      },
+      {
+       "id": "gear-appliance-oven",
+       "longest.min": 0.5,
+       "longest.max": 0.8,
+       "thin.min": 0.005,
+       "scale": {
+        "big": {
+         "longest.min": 0.7,
+         "longest.max": 1.2
+        }
+       },
+       "nouns": [
+        "oven"
+       ]
+      },
+      {
+       "id": "gear-appliance-stove",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "scale": {
+        "small": {
+         "high.max": 0.4
+        },
+        "big": {
+         "longest.min": 0.6,
+         "longest.max": 0.9
+        }
+       },
+       "nouns": [
+        "stove",
+        "wood stove",
+        "log burner",
+        "barbecue"
+       ],
+       "children": [
+        {
+         "id": "gear-appliance-stove-range",
+         "longest.min": 0.4,
+         "longest.max": 0.6,
+         "nouns": [
+          "range",
+          "cooktop",
+          "gas stove",
+          "electric stove",
+          "induction hob",
+          "griddle"
+         ],
+         "scale": {
+          "small": {
+           "longest.min": 0.4,
+           "longest.max": 0.7
+          },
+          "big": {
+           "longest.min": 1,
+           "longest.max": 1.6
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "gear-appliance-toaster",
+       "longest.min": 0.2,
+       "longest.max": 0.35,
+       "nouns": [
+        "toaster"
+       ]
+      },
+      {
+       "id": "gear-appliance-laundry",
+       "longest.min": 0.35,
+       "longest.max": 0.5,
+       "nouns": [
+        "washing machine",
+        "washer",
+        "dryer",
+        "washer-dryer"
+       ]
+      },
+      {
+       "id": "gear-appliance-kitchen",
+       "longest.min": 0.3,
+       "longest.max": 0.6,
+       "nouns": [
+        "toaster oven",
+        "rice cooker",
+        "stand mixer",
+        "hot plate",
+        "fryer",
+        "popcorn machine"
+       ],
+       "children": [
+        {
+         "id": "gear-appliance-kitchen-microwave",
+         "longest.min": 0.25,
+         "longest.max": 0.35,
+         "thin.min": 0.012,
+         "nouns": [
+          "microwave"
+         ]
+        },
+        {
+         "id": "gear-appliance-kitchen-coffeemaker",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "nouns": [
+          "coffee machine",
+          "coffee maker"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gear-electronics",
+     "longest.min": 0.3,
+     "longest.max": 0.45,
+     "nouns": [
+      "gramophone",
+      "cash register",
+      "register",
+      "till",
+      "pos terminal"
+     ],
+     "thin.min": 0.012,
+     "children": [
+      {
+       "id": "gear-electronics-media",
+       "longest.min": 0.1,
+       "longest.max": 0.35,
+       "thin.min": 0.026,
+       "nouns": [
+        "cd",
+        "record",
+        "vinyl",
+        "record sleeve",
+        "game cartridge",
+        "usb stick"
+       ]
+      },
+      {
+       "id": "gear-electronics-radio",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "nouns": [
+        "radio"
+       ],
+       "children": [
+        {
+         "id": "gear-electronics-radio-walkietalkie",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "walkie-talkie"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-electronics-screen",
+       "longest.min": 0.4,
+       "longest.max": 0.7,
+       "thin.min": 0.026,
+       "nouns": [
+        "screen",
+        "display"
+       ],
+       "children": [
+        {
+         "id": "gear-electronics-screen-tv",
+         "longest.min": 0.3,
+         "longest.max": 1.4,
+         "thin.min": 0.012,
+         "nouns": [
+          "television",
+          "tv antenna",
+          "tv"
+         ]
+        },
+        {
+         "id": "gear-electronics-screen-monitor",
+         "longest.min": 0.3,
+         "longest.max": 0.4,
+         "nouns": [
+          "monitor",
+          "computer screen"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-electronics-computer",
+       "longest.min": 0.2,
+       "longest.max": 0.7,
+       "thin.min": 0.005,
+       "nouns": [
+        "computer",
+        "laptop",
+        "computer desk",
+        "router"
+       ],
+       "children": [
+        {
+         "id": "gear-electronics-computer-tower",
+         "longest.min": 0.3,
+         "longest.max": 0.4,
+         "nouns": [
+          "pc tower",
+          "computer tower"
+         ]
+        },
+        {
+         "id": "gear-electronics-computer-keyboard",
+         "longest.min": 0.1,
+         "longest.max": 0.4,
+         "thin.min": 0.012,
+         "nouns": [
+          "keyboard (computer)",
+          "mouse (computer)"
+         ]
+        },
+        {
+         "id": "gear-electronics-computer-terminal",
+         "longest.min": 0.5,
+         "longest.max": 1.4,
+         "thin.min": 0.012,
+         "nouns": [
+          "computer terminal",
+          "control panel",
+          "console (computer)"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-electronics-audio",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "thin.min": 0.007,
+       "nouns": [
+        "dj booth"
+       ],
+       "children": [
+        {
+         "id": "gear-electronics-audio-speaker",
+         "longest.min": 0.25,
+         "longest.max": 1,
+         "nouns": [
+          "speaker",
+          "studio monitor",
+          "amplifier",
+          "jukebox"
+         ]
+        },
+        {
+         "id": "gear-electronics-audio-mic",
+         "longest.min": 0.15,
+         "longest.max": 0.9,
+         "nouns": [
+          "microphone",
+          "mic stand"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-electronics-camera",
+       "longest.min": 0.1,
+       "longest.max": 1.8,
+       "thin.min": 0.026,
+       "nouns": [
+        "camera",
+        "security camera",
+        "film camera",
+        "projector"
+       ]
+      },
+      {
+       "id": "gear-electronics-phone",
+       "longest.min": 0.2,
+       "longest.max": 0.35,
+       "thin.min": 0.005,
+       "nouns": [
+        "phone",
+        "telephone",
+        "mobile phone"
+       ]
+      },
+      {
+       "id": "gear-electronics-component",
+       "longest.min": 0.05,
+       "longest.max": 0.2,
+       "thin.min": 0.026,
+       "nouns": [
+        "battery",
+        "circuit board",
+        "microchip",
+        "memory module",
+        "ssd"
+       ]
+      },
+      {
+       "id": "gear-electronics-printer",
+       "longest.min": 0.3,
+       "longest.max": 0.8,
+       "nouns": [
+        "printer",
+        "copier",
+        "typewriter"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gear-science",
+     "longest.min": 0.1,
+     "longest.max": 0.7,
+     "thin.min": 0.012,
+     "nouns": [
+      "centrifuge",
+      "autoclave",
+      "bunsen burner",
+      "microscope",
+      "defibrillator",
+      "stasis chamber",
+      "petri dish",
+      "pipette",
+      "test tube rack",
+      "funnel stand"
+     ],
+     "children": [
+      {
+       "id": "gear-science-astro",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "nouns": [
+        "orrery",
+        "armillary sphere",
+        "star projector"
+       ],
+       "children": [
+        {
+         "id": "gear-science-astro-globe",
+         "longest.min": 0.3,
+         "longest.max": 0.8,
+         "palette.stone-rock": [
+          "nickel"
+         ],
+         "nouns": [
+          "globe"
+         ]
+        },
+        {
+         "id": "gear-science-astro-telescope",
+         "longest.min": 0.2,
+         "longest.max": 0.8,
+         "nouns": [
+          "telescope",
+          "spyglass",
+          "binoculars"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gear-venue",
+     "children": [
+      {
+       "id": "gear-venue-playground",
+       "longest.min": 0.3,
+       "longest.max": 2.5,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "thin.min": 0.012,
+       "tpu.max": 5000,
+       "nouns": [
+        "slide",
+        "swing",
+        "seesaw",
+        "monkey bars",
+        "merry-go-round",
+        "spring rider",
+        "sandbox",
+        "stepping stumps"
+       ],
+       "children": [
+        {
+         "id": "gear-venue-playground-skate",
+         "longest.min": 0.6,
+         "longest.max": 5.5,
+         "nouns": [
+          "skate ramp",
+          "half-pipe",
+          "grind rail"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-venue-fixture",
+       "longest.min": 0.8,
+       "longest.max": 3,
+       "thin.min": 0.012,
+       "tpu.max": 5000,
+       "nouns": [
+        "ferris wheel",
+        "grandstand",
+        "grand stand",
+        "bleachers",
+        "starting block",
+        "diving board",
+        "lifeguard chair"
+       ]
+      },
+      {
+       "id": "gear-venue-vending",
+       "longest.min": 0.6,
+       "longest.max": 1,
+       "thin.min": 0.026,
+       "bands.max": 6,
+       "nouns": [
+        "vending machine",
+        "phone booth",
+        "atm",
+        "kiosk",
+        "coin changer",
+        "token changer",
+        "gacha machine"
+       ]
+      },
+      {
+       "id": "gear-venue-arcade",
+       "longest.min": 0.9,
+       "longest.max": 1.2,
+       "bands.max": 6,
+       "thin.min": 0.026,
+       "nouns": [
+        "arcade machine",
+        "pinball",
+        "claw machine",
+        "slot machine",
+        "air hockey",
+        "ticket machine",
+        "dance machine",
+        "basketball game"
+       ]
+      },
+      {
+       "id": "gear-venue-target",
+       "longest.min": 0.9,
+       "longest.max": 1.6,
+       "children": [
+        {
+         "id": "gear-venue-target-dummy",
+         "longest.min": 0.6,
+         "longest.max": 0.9,
+         "thin.min": 0.005,
+         "bands.max": 8,
+         "nouns": [
+          "training dummy",
+          "training post",
+          "armour stand",
+          "mannequin",
+          "scarecrow"
+         ]
+        },
+        {
+         "id": "gear-venue-target-bullseye",
+         "longest.min": 0.45,
+         "longest.max": 0.7,
+         "band": [
+          "ivory"
+         ],
+         "scale": {
+          "small": {
+           "longest.min": 0.15,
+           "longest.max": 0.45
+          }
+         },
+         "nouns": [
+          "target",
+          "archery target"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gear-siege",
+     "longest.min": 1.6,
+     "longest.max": 5,
+     "mat.metal": [
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "thin.min": 0.012,
+     "children": [
+      {
+       "id": "gear-siege-cannon",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "nouns": [
+        "cannon"
+       ]
+      },
+      {
+       "id": "gear-siege-ammunition",
+       "longest.min": 0.1,
+       "longest.max": 0.3,
+       "scale": {
+        "big": 3
+       },
+       "children": [
+        {
+         "id": "gear-siege-ammunition-cannonball",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "scale": {
+          "big": {
+           "longest.min": 0.4,
+           "longest.max": 0.6
+          }
+         },
+         "nouns": [
+          "cannonball",
+          "catapult ball"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-siege-catapult",
+       "longest.min": 1.6,
+       "longest.max": 5,
+       "nouns": [
+        "catapult",
+        "trebuchet",
+        "mangonel"
        ]
       }
      ]

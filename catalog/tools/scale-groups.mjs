@@ -38,16 +38,16 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['obj', 'obj-kitchenware', 'obj-furnishing', 'goods-food',
-      'obj-furnishing-light', 'goods-material', 'sym'],
+    branches: ['obj', 'obj-kitchenware', 'furnishing', 'goods-food',
+      'furnishing-light', 'goods-material', 'sym', 'gear'],
   },
   { id: 'goods-container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['goods-container'] },
   { id: 'infra-transport', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-transport'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
-    branches: ['obj-equipment', 'obj-equipment-tool', 'actor'],
+    branches: ['obj-equipment', 'obj-equipment-tool', 'actor', 'gear-venue-target', 'gear-siege'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['str', 'build', 'infra-barrier', 'infra-light'] },
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['str', 'build', 'infra-barrier', 'infra-light', 'gear-venue-fixture', 'gear-venue-playground'] },
   { id: 'build-part', name: 'Str part', file: 'scale-str-part.html', branches: ['build-part'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
@@ -65,8 +65,8 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['obj-kitchenware-tableware-plate', 'obj-furnishing-textile-rug', 'obj-furnishing-textile-mat',
-  'build-part-floor', 'obj-furnishing', 'env-terrain-remains', 'env-terrain-ground']);
+const TOP_VIEW = new Set(['obj-kitchenware-tableware-plate', 'furnishing-textile-rug', 'furnishing-textile-mat',
+  'build-part-floor', 'furnishing', 'env-terrain-remains', 'env-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 

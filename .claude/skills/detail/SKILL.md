@@ -19,7 +19,7 @@ rebuild, `review` the PO's verdicts.
   run `node lint/tpu.mjs` for models over their kind's budget.
 - **Dense for their kind:** within kinds whose models share a specific shape,
   form and size (apple, book, cleaver, human skull, axe; not
-  str-fixture-marker, str-fixture-leisure, ship, mammal, computer, toy,
+  str-fixture-marker, gear-venue-fixture, ship, mammal, computer, toy,
   audio, instrument, phone), compare each model's `tpu` with the kind median.
   Leave out `actor`, `set`, and models tagged `plural` or `comp`.
 - **Look for clusters:** outliers often share a kit (styloo, m3-base, quat),

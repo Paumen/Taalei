@@ -87,7 +87,7 @@ export function detect(id, kind = '') {
     if (bar && /fridge|freezer/.test(kind) && w > h && ps[ax] >= 0.045 && long < 0.16) return { ...res, cell: key, slot: { piece: 'steel-lever', ...slot, right: across, ...(-across[side] * Math.sign((lo[side] + hi[side]) / 2 - pc[side]) < 0 ? { mirror: true } : {}) } };
     if (bar) return { ...res, cell: key, slot: { piece: long >= 0.2 || (/oven|stove|barbecue|grill/.test(kind) && w > h && long >= 0.15) ? 'steel-bar' : `${material}-handle`, ...slot, right: h > w ? up : across } };
     if (long > 0.09) return { ...res, skip: 'panel' };
-    if (/obj-device/.test(kind) || ps[ax] < 0.5 * long) return { ...res, skip: 'button', cell: key, as: { piece: `${material}-knob`, ...slot, box: [round(g.lo.map((v) => v - 0.015)), round(g.hi.map((v) => v + 0.015))], right: across } };
+    if (/gear/.test(kind) || ps[ax] < 0.5 * long) return { ...res, skip: 'button', cell: key, as: { piece: `${material}-knob`, ...slot, box: [round(g.lo.map((v) => v - 0.015)), round(g.hi.map((v) => v + 0.015))], right: across } };
     return { ...res, cell: key, slot: { piece: `${material}-knob`, ...slot, right: across } };
   });
   for (const d of DIRS) {
