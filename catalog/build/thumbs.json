@@ -2234,6 +2234,13 @@
    "v": "414cddd056",
    "f": "7deb6ef3a7"
   },
+  "gear-electronics-console": {
+   "cols": 3,
+   "rows": 2,
+   "key": "3805ae0466",
+   "v": "4eb45cd8e9",
+   "f": "bb4df6fb62"
+  },
   "gear-electronics-media": {
    "cols": 3,
    "rows": 3,
@@ -2289,6 +2296,41 @@
    "key": "4b5bcba8c9",
    "v": "6979a46f77",
    "f": "470c308c24"
+  },
+  "gear-music": {
+   "cols": 3,
+   "rows": 2,
+   "key": "d85af63e69",
+   "v": "3f1ab25ee7",
+   "f": "0cbf81e39b"
+  },
+  "gear-music-bell": {
+   "cols": 4,
+   "rows": 3,
+   "key": "6cb670b38b",
+   "v": "0f3a13d0e3",
+   "f": "8a61473953"
+  },
+  "gear-music-drum": {
+   "cols": 3,
+   "rows": 2,
+   "key": "5be5126f49",
+   "v": "b3f691e3b3",
+   "f": "7ed88377dd"
+  },
+  "gear-music-horn": {
+   "cols": 2,
+   "rows": 2,
+   "key": "7299ea8311",
+   "v": "e73c35debf",
+   "f": "9dd0e01180"
+  },
+  "gear-music-string": {
+   "cols": 4,
+   "rows": 3,
+   "key": "682c7a3b9e",
+   "v": "1a75788c4f",
+   "f": "8e9303d34e"
   },
   "gear-science": {
    "cols": 4,
@@ -4103,41 +4145,6 @@
    "v": "59fb09a53f",
    "f": "822a1b4fd0"
   },
-  "obj-leisure-art-instrument": {
-   "cols": 3,
-   "rows": 2,
-   "key": "d85af63e69",
-   "v": "ebbf09905f",
-   "f": "942a7c9b7a"
-  },
-  "obj-leisure-art-instrument-bell": {
-   "cols": 4,
-   "rows": 3,
-   "key": "6cb670b38b",
-   "v": "ba07abb284",
-   "f": "fa33a574bd"
-  },
-  "obj-leisure-art-instrument-drum": {
-   "cols": 3,
-   "rows": 2,
-   "key": "5be5126f49",
-   "v": "0f11e9b462",
-   "f": "a7034dec38"
-  },
-  "obj-leisure-art-instrument-horn": {
-   "cols": 2,
-   "rows": 2,
-   "key": "7299ea8311",
-   "v": "2ed8d0ae2d",
-   "f": "0c581ca78d"
-  },
-  "obj-leisure-art-instrument-string": {
-   "cols": 4,
-   "rows": 3,
-   "key": "682c7a3b9e",
-   "v": "fae5315296",
-   "f": "9bee925ca5"
-  },
   "obj-leisure-game": {
    "cols": 5,
    "rows": 5,
@@ -4151,13 +4158,6 @@
    "key": "d6d513a6c6",
    "v": "975c917672",
    "f": "cc7546e834"
-  },
-  "obj-leisure-game-console": {
-   "cols": 3,
-   "rows": 2,
-   "key": "3805ae0466",
-   "v": "4eb45cd8e9",
-   "f": "bb4df6fb62"
   },
   "obj-leisure-game-gamble": {
    "cols": 3,
@@ -4356,7 +4356,7 @@
   },
   "3dm-electronics/console": {
    "glb": "cb2053d637",
-   "kind": "obj-leisure-game-console",
+   "kind": "gear-electronics-console",
    "at": 0
   },
   "3dm-electronics/digital-camera": {
@@ -9961,7 +9961,7 @@
   },
   "fs-town/bell-a": {
    "glb": "73ead3182d",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 0
   },
   "fs-town/boat-a": {
@@ -17581,17 +17581,17 @@
   },
   "kay-holiday/bell": {
    "glb": "fff3670ffd",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 1
   },
   "kay-holiday/bell-banded": {
    "glb": "0014bb33c5",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 2
   },
   "kay-holiday/bell-decorated": {
    "glb": "6ea50e4d0e",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 3
   },
   "kay-holiday/candycane": {
@@ -18156,22 +18156,22 @@
   },
   "kay-mixed/guitar-a": {
    "glb": "2e73c219a0",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "at": 0
   },
   "kay-mixed/guitar-b": {
    "glb": "cdc3899690",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "at": 1
   },
   "kay-mixed/guitarcase": {
    "glb": "34a9d12a93",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "at": 2
   },
   "kay-mixed/handheld-console": {
    "glb": "03310587ea",
-   "kind": "obj-leisure-game-console",
+   "kind": "gear-electronics-console",
    "at": 1
   },
   "kay-mixed/haunted-manor": {
@@ -29411,12 +29411,12 @@
   },
   "lpa-home/console-c": {
    "glb": "c42b82dcd4",
-   "kind": "obj-leisure-game-console",
+   "kind": "gear-electronics-console",
    "at": 2
   },
   "lpa-home/console-d": {
    "glb": "72d2953a7a",
-   "kind": "obj-leisure-game-console",
+   "kind": "gear-electronics-console",
    "at": 3
   },
   "lpa-home/cookpot": {
@@ -29951,7 +29951,7 @@
   },
   "lpa-weapons/mandolin": {
    "glb": "201da8ca7f",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "at": 3
   },
   "lpa-weapons/pitchfork": {
@@ -30791,7 +30791,7 @@
   },
   "m3-base/acoustic-guitar": {
    "glb": "2d4778fa99",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "at": 4
   },
   "m3-base/adhesive-bottle": {
@@ -30956,7 +30956,7 @@
   },
   "m3-base/bell-01": {
    "glb": "9f143f2b8d",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 4
   },
   "m3-base/bellows": {
@@ -31236,7 +31236,7 @@
   },
   "m3-base/cartoon-controller": {
    "glb": "205b228a18",
-   "kind": "obj-leisure-game-console",
+   "kind": "gear-electronics-console",
    "at": 4
   },
   "m3-base/cartoon-fish-bone": {
@@ -31856,7 +31856,7 @@
   },
   "m3-base/drum-stick": {
    "glb": "af4ac47316",
-   "kind": "obj-leisure-art-instrument-drum",
+   "kind": "gear-music-drum",
    "at": 0
   },
   "m3-base/duck-sculpture": {
@@ -31886,7 +31886,7 @@
   },
   "m3-base/electric-guitar": {
    "glb": "bac49081d1",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "at": 5
   },
   "m3-base/elephant-jigsaw-ornament": {
@@ -31966,7 +31966,7 @@
   },
   "m3-base/fire-alarm-bell": {
    "glb": "211e318f9c",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 5
   },
   "m3-base/fire-alarm-system": {
@@ -32141,7 +32141,7 @@
   },
   "m3-base/fretboard": {
    "glb": "03cec3bd74",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "at": 6
   },
   "m3-base/fruit-bowl-01": {
@@ -32256,7 +32256,7 @@
   },
   "m3-base/glockenspiel": {
    "glb": "2529c4fb18",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "at": 0
   },
   "m3-base/glowstick": {
@@ -32416,7 +32416,7 @@
   },
   "m3-base/hand-bell": {
    "glb": "9f07414e29",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 6
   },
   "m3-base/hand-fork": {
@@ -32511,12 +32511,12 @@
   },
   "m3-base/honk-honk-horn": {
    "glb": "74495fdf1a",
-   "kind": "obj-leisure-art-instrument-horn",
+   "kind": "gear-music-horn",
    "at": 0
   },
   "m3-base/horn": {
    "glb": "112dac1bc5",
-   "kind": "obj-leisure-art-instrument-horn",
+   "kind": "gear-music-horn",
    "at": 1
   },
   "m3-base/horse-shoe": {
@@ -33626,7 +33626,7 @@
   },
   "m3-base/piano": {
    "glb": "5c6bfac2fc",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "at": 1
   },
   "m3-base/pick-axe": {
@@ -33696,7 +33696,7 @@
   },
   "m3-base/plectrum": {
    "glb": "cc8f35f781",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "at": 7
   },
   "m3-base/pliers": {
@@ -34206,7 +34206,7 @@
   },
   "m3-base/service-bell": {
    "glb": "83b0c002ad",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 7
   },
   "m3-base/settings-icon": {
@@ -34916,7 +34916,7 @@
   },
   "m3-base/vintage-horn": {
    "glb": "d84828fecf",
-   "kind": "obj-leisure-art-instrument-horn",
+   "kind": "gear-music-horn",
    "at": 2
   },
   "m3-base/vintage-phone": {
@@ -34936,7 +34936,7 @@
   },
   "m3-base/violin-bow": {
    "glb": "223d1d457d",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "at": 8
   },
   "m3-base/volleyball": {
@@ -36221,7 +36221,7 @@
   },
   "pm-store/bell": {
    "glb": "0d12f2c689",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 8
   },
   "pm-store/bell-frame": {
@@ -36846,7 +36846,7 @@
   },
   "quat-apocalypse/guitar": {
    "glb": "343c980f83",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "at": 9
   },
   "quat-apocalypse/knife": {
@@ -39016,7 +39016,7 @@
   },
   "quat-medieval/bell": {
    "glb": "6a2b6512c1",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 9
   },
   "quat-medieval/bell-tower": {
@@ -40006,7 +40006,7 @@
   },
   "quat-pirate/lute": {
    "glb": "e4a7efa798",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "at": 10
   },
   "quat-pirate/papers": {
@@ -43281,7 +43281,7 @@
   },
   "rgp-asia/drum": {
    "glb": "9260d8f173",
-   "kind": "obj-leisure-art-instrument-drum",
+   "kind": "gear-music-drum",
    "at": 1
   },
   "rgp-asia/fan": {
@@ -43361,7 +43361,7 @@
   },
   "rgp-asia/gong": {
    "glb": "aafd44a88c",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "at": 2
   },
   "rgp-asia/grass": {
@@ -43521,7 +43521,7 @@
   },
   "rgp-asia/rope-bells": {
    "glb": "81405b5f4a",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 10
   },
   "rgp-asia/sack-a": {
@@ -44991,7 +44991,7 @@
   },
   "rgp-weapons/war-horn": {
    "glb": "f9238b2d20",
-   "kind": "obj-leisure-art-instrument-horn",
+   "kind": "gear-music-horn",
    "at": 3
   },
   "rgs-proto/arrow": {
@@ -45906,7 +45906,7 @@
   },
   "sq-studio/drum-kit": {
    "glb": "d89ea36e15",
-   "kind": "obj-leisure-art-instrument-drum",
+   "kind": "gear-music-drum",
    "at": 2
   },
   "sq-studio/mic-stand": {
@@ -49371,7 +49371,7 @@
   },
   "western/piano": {
    "glb": "7b46f6bfb2",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "at": 3
   },
   "western/pickaxe": {
@@ -49451,12 +49451,12 @@
   },
   "wizp-asia/bell": {
    "glb": "db436fc7a4",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "at": 4
   },
   "wizp-asia/bell-loose": {
    "glb": "ff72d60ae1",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "at": 11
   },
   "wizp-asia/brazier": {
@@ -49496,12 +49496,12 @@
   },
   "wizp-asia/drum": {
    "glb": "04aad547be",
-   "kind": "obj-leisure-art-instrument-drum",
+   "kind": "gear-music-drum",
    "at": 3
   },
   "wizp-asia/drum-loose": {
    "glb": "c8354df7a2",
-   "kind": "obj-leisure-art-instrument-drum",
+   "kind": "gear-music-drum",
    "at": 4
   },
   "wizp-asia/egg": {
@@ -49561,7 +49561,7 @@
   },
   "wizp-asia/gong": {
    "glb": "0caa5f81aa",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "at": 5
   },
   "wizp-asia/granary": {

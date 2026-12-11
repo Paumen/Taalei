@@ -133,72 +133,7 @@
        "id": "obj-leisure-art",
        "longest.min": 0.2,
        "longest.max": 0.35,
-       "thin.min": 0.012,
-       "children": [
-        {
-         "id": "obj-leisure-art-instrument",
-         "longest.min": 0.35,
-         "longest.max": 1.6,
-         "scale": {
-          "small": 0.5
-         },
-         "thin.min": 0.005,
-         "tpu.max": 5000,
-         "nouns": [
-          "gong",
-          "microphone stand"
-         ],
-         "children": [
-          {
-           "id": "obj-leisure-art-instrument-bell",
-           "longest.min": 0.2,
-           "longest.max": 0.8,
-           "has": [
-            [
-             "metal-copper",
-             "metal-gold"
-            ]
-           ],
-           "nouns": [
-            "bell"
-           ]
-          },
-          {
-           "id": "obj-leisure-art-instrument-string",
-           "longest.min": 0.45,
-           "longest.max": 0.6,
-           "nouns": [
-            "lute",
-            "guitar",
-            "mandolin"
-           ]
-          },
-          {
-           "id": "obj-leisure-art-instrument-drum",
-           "longest.min": 0.4,
-           "longest.max": 1,
-           "nouns": [
-            "drum",
-            "drum kit"
-           ]
-          },
-          {
-           "id": "obj-leisure-art-instrument-horn",
-           "longest.min": 0.3,
-           "longest.max": 0.5,
-           "nouns": [
-            "horn"
-           ],
-           "scale": {
-            "small": {
-             "longest.min": 0.2,
-             "longest.max": 0.35
-            }
-           }
-          }
-         ]
-        }
-       ]
+       "thin.min": 0.012
       },
       {
        "id": "obj-leisure-game",
@@ -275,17 +210,6 @@
             "playmat"
            ]
           }
-         ]
-        },
-        {
-         "id": "obj-leisure-game-console",
-         "longest.min": 0.15,
-         "longest.max": 0.45,
-         "nouns": [
-          "game console",
-          "handheld console",
-          "game controller",
-          "joystick"
          ]
         }
        ]
@@ -7130,6 +7054,18 @@
         "copier",
         "typewriter"
        ]
+      },
+      {
+       "id": "gear-electronics-console",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "nouns": [
+        "game console",
+        "handheld console",
+        "game controller",
+        "joystick"
+       ]
       }
      ]
     },
@@ -7438,6 +7374,69 @@
       "puzzle cube",
       "pacifier",
       "sled"
+     ]
+    },
+    {
+     "id": "gear-music",
+     "longest.min": 0.35,
+     "longest.max": 1.6,
+     "scale": {
+      "small": 0.5
+     },
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "nouns": [
+      "gong",
+      "microphone stand"
+     ],
+     "children": [
+      {
+       "id": "gear-music-bell",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "has": [
+        [
+         "metal-copper",
+         "metal-gold"
+        ]
+       ],
+       "nouns": [
+        "bell"
+       ]
+      },
+      {
+       "id": "gear-music-string",
+       "longest.min": 0.45,
+       "longest.max": 0.6,
+       "nouns": [
+        "lute",
+        "guitar",
+        "mandolin"
+       ]
+      },
+      {
+       "id": "gear-music-drum",
+       "longest.min": 0.4,
+       "longest.max": 1,
+       "nouns": [
+        "drum",
+        "drum kit"
+       ]
+      },
+      {
+       "id": "gear-music-horn",
+       "longest.min": 0.3,
+       "longest.max": 0.5,
+       "nouns": [
+        "horn"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.2,
+         "longest.max": 0.35
+        }
+       }
+      }
      ]
     }
    ]

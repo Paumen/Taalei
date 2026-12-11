@@ -26956,7 +26956,7 @@
    "name": "Object",
    "type": "kind",
    "description": "barrel stand, signboard (freestanding), fire extinguisher",
-   "count": 180,
+   "count": 137,
    "color": "#c07c8a"
   },
   {
@@ -26964,7 +26964,7 @@
    "name": "Device",
    "type": "kind",
    "description": "Powered or precision device: appliance, electronics, scientific instrument.",
-   "count": 539
+   "count": 582
   },
   {
    "id": "gear-venue",
@@ -26978,7 +26978,7 @@
    "name": "Leisure",
    "type": "kind",
    "description": "Thing for play, games, sport or art.",
-   "count": 96
+   "count": 53
   },
   {
    "id": "gear-appliance",
@@ -27048,10 +27048,10 @@
    "name": "Game",
    "type": "kind",
    "description": "Game or sport gear: trading cards, card binders and slabs, bowling pins, bats, air hockey gear, pool floats.",
-   "count": 58
+   "count": 53
   },
   {
-   "id": "obj-leisure-game-console",
+   "id": "gear-electronics-console",
    "name": "Game console",
    "type": "kind",
    "description": "Video game console, handheld console or game controller.",
@@ -27090,7 +27090,7 @@
    "name": "Electronics",
    "type": "kind",
    "description": "Electronic device: television, computer, speaker, camera, cash register, console.",
-   "count": 142
+   "count": 147
   },
   {
    "id": "gear-electronics-component",
@@ -30824,28 +30824,28 @@
    "color": "#b5651d"
   },
   {
-   "id": "obj-leisure-art-instrument",
+   "id": "gear-music",
    "name": "Instrument",
    "type": "kind",
    "description": "Musical instrument: gong, drum.",
    "count": 38
   },
   {
-   "id": "obj-leisure-art-instrument-drum",
+   "id": "gear-music-drum",
    "name": "Drum",
    "type": "kind",
    "description": "drum, drum kit",
    "count": 5
   },
   {
-   "id": "obj-leisure-art-instrument-horn",
+   "id": "gear-music-horn",
    "name": "Horn",
    "type": "kind",
    "description": "horn",
    "count": 4
   },
   {
-   "id": "obj-leisure-art-instrument-string",
+   "id": "gear-music-string",
    "name": "String instrument",
    "type": "kind",
    "description": "lute, guitar, mandolin",
@@ -30859,7 +30859,7 @@
    "count": 43
   },
   {
-   "id": "obj-leisure-art-instrument-bell",
+   "id": "gear-music-bell",
    "name": "Bell",
    "type": "kind",
    "description": "bell",
@@ -30870,7 +30870,7 @@
    "name": "Art",
    "type": "kind",
    "description": "Art object with no leaf that fits.",
-   "count": 38
+   "count": 0
   },
   {
    "id": "decor-monument-statue",
@@ -32839,8 +32839,6 @@
    "count": 163,
    "kinds": [
     "obj-equipment-pocketitem-book-closed",
-    "obj-leisure-art-instrument",
-    "obj-leisure-art-instrument-horn",
     "env-terrain-remains-deadwood-tree",
     "env-living-flora-plant-leafy",
     "env-living-flora-plant-leafy-potted",
@@ -32882,6 +32880,8 @@
     "gear-appliance-stove",
     "gear-appliance-stove-range",
     "gear-venue-target-bullseye",
+    "gear-music",
+    "gear-music-horn",
     "decor-sign",
     "decor-sign-flag"
    ]
@@ -33406,6 +33406,7 @@
   "gear-electronics-computer-keyboard",
   "gear-electronics-computer-terminal",
   "gear-electronics-computer-tower",
+  "gear-electronics-console",
   "gear-electronics-media",
   "gear-electronics-phone",
   "gear-electronics-printer",
@@ -33414,6 +33415,11 @@
   "gear-electronics-screen",
   "gear-electronics-screen-monitor",
   "gear-electronics-screen-tv",
+  "gear-music",
+  "gear-music-bell",
+  "gear-music-drum",
+  "gear-music-horn",
+  "gear-music-string",
   "gear-science",
   "gear-science-astro",
   "gear-science-astro-globe",
@@ -33644,14 +33650,8 @@
   "obj-equipment-pocketitem-book-open",
   "obj-equipment-pocketitem-cosmetic",
   "obj-equipment-tool-mechanism",
-  "obj-leisure-art-instrument",
-  "obj-leisure-art-instrument-bell",
-  "obj-leisure-art-instrument-drum",
-  "obj-leisure-art-instrument-horn",
-  "obj-leisure-art-instrument-string",
   "obj-leisure-game",
   "obj-leisure-game-ball",
-  "obj-leisure-game-console",
   "obj-leisure-game-gamble",
   "obj-leisure-game-gamble-table",
   "obj-leisure-game-gym",
@@ -35609,6 +35609,12 @@
    "longest.max": 0.4,
    "tpu.max": 10000
   },
+  "gear-electronics-console": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.45,
+   "tpu.max": 10000
+  },
   "gear-electronics-media": {
    "high.max": 8,
    "longest.min": 0.1,
@@ -35656,6 +35662,36 @@
    "longest.min": 0.3,
    "longest.max": 1.4,
    "tpu.max": 10000
+  },
+  "gear-music": {
+   "high.max": 8,
+   "longest.min": 0.35,
+   "longest.max": 1.6,
+   "tpu.max": 5000
+  },
+  "gear-music-bell": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
+  "gear-music-drum": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 1,
+   "tpu.max": 5000
+  },
+  "gear-music-horn": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.5,
+   "tpu.max": 5000
+  },
+  "gear-music-string": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.6,
+   "tpu.max": 5000
   },
   "gear-science": {
    "high.max": 8,
@@ -37233,36 +37269,6 @@
    "longest.max": 1.2,
    "tpu.max": 10000
   },
-  "obj-leisure-art-instrument": {
-   "high.max": 8,
-   "longest.min": 0.35,
-   "longest.max": 1.6,
-   "tpu.max": 5000
-  },
-  "obj-leisure-art-instrument-bell": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
-  "obj-leisure-art-instrument-drum": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 1,
-   "tpu.max": 5000
-  },
-  "obj-leisure-art-instrument-horn": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.5,
-   "tpu.max": 5000
-  },
-  "obj-leisure-art-instrument-string": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.6,
-   "tpu.max": 5000
-  },
   "obj-leisure-game": {
    "high.max": 8,
    "longest.min": 0.25,
@@ -37273,12 +37279,6 @@
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.4,
-   "tpu.max": 10000
-  },
-  "obj-leisure-game-console": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.45,
    "tpu.max": 10000
   },
   "obj-leisure-game-gamble": {
@@ -37369,36 +37369,6 @@
    "longest.min": 0.15,
    "longest.max": 0.25,
    "tpu.max": 10000
-  },
-  "obj-leisure-art-instrument scale-small": {
-   "high.max": 8,
-   "longest.min": 0.175,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
-  "obj-leisure-art-instrument-bell scale-small": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.4,
-   "tpu.max": 5000
-  },
-  "obj-leisure-art-instrument-string scale-small": {
-   "high.max": 8,
-   "longest.min": 0.225,
-   "longest.max": 0.3,
-   "tpu.max": 5000
-  },
-  "obj-leisure-art-instrument-drum scale-small": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.5,
-   "tpu.max": 5000
-  },
-  "obj-leisure-art-instrument-horn scale-small": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.35,
-   "tpu.max": 5000
   },
   "obj-leisure-game-ball scale-big": {
    "high.max": 8,
@@ -38498,6 +38468,36 @@
    "longest.max": 0.6,
    "tpu.max": 10000
   },
+  "gear-music scale-small": {
+   "high.max": 8,
+   "longest.min": 0.175,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
+  "gear-music-bell scale-small": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 0.4,
+   "tpu.max": 5000
+  },
+  "gear-music-string scale-small": {
+   "high.max": 8,
+   "longest.min": 0.225,
+   "longest.max": 0.3,
+   "tpu.max": 5000
+  },
+  "gear-music-drum scale-small": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.5,
+   "tpu.max": 5000
+  },
+  "gear-music-horn scale-small": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.35,
+   "tpu.max": 5000
+  },
   "decor-sign scale-small": {
    "high.max": 8,
    "longest.min": 0.18,
@@ -39543,7 +39543,7 @@
    "collection": "3dm",
    "name": "console",
    "hash": "cb2053d637",
-   "kind": "obj-leisure-game-console",
+   "kind": "gear-electronics-console",
    "size": "s",
    "wdh": [
     0.304,
@@ -39579,7 +39579,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.76
   },
   {
    "kit": "3dm-electronics",
@@ -41626,7 +41626,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.64,
+   "thickRel": 1.66,
    "lint": [
     {
      "level": "warning",
@@ -90415,7 +90415,7 @@
    "collection": "fs-modular",
    "name": "bell-a",
    "hash": "73ead3182d",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "m",
    "wdh": [
     0.504,
@@ -97199,7 +97199,7 @@
     "ct",
     "wood-mid"
    ],
-   "thickRel": 3.02
+   "thickRel": 2.84
   },
   {
    "kit": "household",
@@ -99499,7 +99499,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.8
   },
   {
    "kit": "household",
@@ -101103,7 +101103,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.52,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "warning",
@@ -101156,7 +101156,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.33,
+   "thickRel": 1.35,
    "lint": [
     {
      "level": "warning",
@@ -101209,12 +101209,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.48,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
+     "text": "I01 thickRel 0.49 wants min 0.5"
     },
     {
      "level": "warning",
@@ -103616,7 +103616,7 @@
     "ka_ching"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.28,
+   "thickRel": 1.3,
    "lint": [
     {
      "level": "warning",
@@ -103670,7 +103670,7 @@
     "tba"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.28,
+   "thickRel": 1.29,
    "lint": [
     {
      "level": "warning",
@@ -161828,13 +161828,13 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.6
+   "thickRel": 1.5
   },
   {
    "kit": "kay-holiday",
    "name": "bell-banded",
    "hash": "0014bb33c5",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "s",
    "wdh": [
     0.242,
@@ -161878,7 +161878,7 @@
    "kit": "kay-holiday",
    "name": "bell-decorated",
    "hash": "6ea50e4d0e",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "s",
    "wdh": [
     0.242,
@@ -161924,7 +161924,7 @@
    "kit": "kay-holiday",
    "name": "bell",
    "hash": "fff3670ffd",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "s",
    "wdh": [
     0.242,
@@ -162331,7 +162331,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.59
+   "thickRel": 1.49
   },
   {
    "kit": "kay-holiday",
@@ -164324,7 +164324,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.6
+   "thickRel": 1.5
   },
   {
    "kit": "kay-minigame",
@@ -167089,7 +167089,7 @@
    "kit": "kay-mixed",
    "name": "guitar-a",
    "hash": "2e73c219a0",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "size": "m",
    "wdh": [
     0.254,
@@ -167157,7 +167157,7 @@
    "kit": "kay-mixed",
    "name": "guitar-b",
    "hash": "cdc3899690",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "size": "m",
    "wdh": [
     0.254,
@@ -167225,7 +167225,7 @@
    "kit": "kay-mixed",
    "name": "guitarcase",
    "hash": "34a9d12a93",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "size": "s",
    "wdh": [
     0.214,
@@ -167272,7 +167272,7 @@
    "kit": "kay-mixed",
    "name": "handheld-console",
    "hash": "03310587ea",
-   "kind": "obj-leisure-game-console",
+   "kind": "gear-electronics-console",
    "size": "s",
    "wdh": [
     0.114,
@@ -167310,7 +167310,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.7
   },
   {
    "kit": "kay-mixed",
@@ -167757,7 +167757,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.64
+   "thickRel": 0.61
   },
   {
    "kit": "kay-mixed",
@@ -168695,7 +168695,7 @@
    ],
    "variant": "kay-platformer/ball",
    "recolourOf": "kay-platformer/ball",
-   "thickRel": 1.59
+   "thickRel": 1.5
   },
   {
    "kit": "kay-platformer",
@@ -168741,7 +168741,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/ball",
-   "thickRel": 1.59
+   "thickRel": 1.5
   },
   {
    "kit": "kay-platformer",
@@ -241845,7 +241845,7 @@
     "plastic",
     "wood-mid"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.82
   },
   {
    "kit": "ken-skate",
@@ -274180,7 +274180,7 @@
    "kit": "lpa-home",
    "name": "console-c",
    "hash": "c42b82dcd4",
-   "kind": "obj-leisure-game-console",
+   "kind": "gear-electronics-console",
    "size": "s",
    "wdh": [
     0.136,
@@ -274217,13 +274217,13 @@
     "plastic"
    ],
    "variant": "lpa-home/console-c",
-   "thickRel": 0.75
+   "thickRel": 0.81
   },
   {
    "kit": "lpa-home",
    "name": "console-d",
    "hash": "72d2953a7a",
-   "kind": "obj-leisure-game-console",
+   "kind": "gear-electronics-console",
    "size": "s",
    "wdh": [
     0.207,
@@ -274258,7 +274258,7 @@
     "plastic"
    ],
    "variant": "lpa-home/console-c",
-   "thickRel": 0.72
+   "thickRel": 0.77
   },
   {
    "kit": "lpa-home",
@@ -279176,7 +279176,7 @@
    "kit": "lpa-weapons",
    "name": "mandolin",
    "hash": "201da8ca7f",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "size": "s",
    "wdh": [
     0.151,
@@ -286968,7 +286968,7 @@
    "kit": "m3-base",
    "name": "acoustic-guitar",
    "hash": "2d4778fa99",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "size": "m",
    "wdh": [
     0.276,
@@ -288271,7 +288271,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 2.63
+   "thickRel": 2.47
   },
   {
    "kit": "m3-base",
@@ -288415,7 +288415,7 @@
    "kit": "m3-base",
    "name": "bell-01",
    "hash": "9f143f2b8d",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "s",
    "wdh": [
     0.207,
@@ -289382,7 +289382,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.84
+   "thickRel": 1.73
   },
   {
    "kit": "m3-base",
@@ -290871,7 +290871,7 @@
    "kit": "m3-base",
    "name": "cartoon-controller",
    "hash": "205b228a18",
-   "kind": "obj-leisure-game-console",
+   "kind": "gear-electronics-console",
    "size": "s",
    "wdh": [
     0.144,
@@ -290907,7 +290907,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.17,
+   "thickRel": 1.26,
    "mark": [
     "centered"
    ]
@@ -293893,7 +293893,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 2.14
+   "thickRel": 2.01
   },
   {
    "kit": "m3-base",
@@ -293933,7 +293933,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 0.63
+   "thickRel": 0.59
   },
   {
    "kit": "m3-base",
@@ -294790,7 +294790,7 @@
     "special-organic",
     "textile-cloth-light"
    ],
-   "thickRel": 0.44
+   "thickRel": 0.41
   },
   {
    "kit": "m3-base",
@@ -294834,7 +294834,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.25
   },
   {
    "kit": "m3-base",
@@ -296351,7 +296351,7 @@
    "kit": "m3-base",
    "name": "drum-stick",
    "hash": "af4ac47316",
-   "kind": "obj-leisure-art-instrument-drum",
+   "kind": "gear-music-drum",
    "size": "s",
    "wdh": [
     0.409,
@@ -296616,7 +296616,7 @@
    "kit": "m3-base",
    "name": "electric-guitar",
    "hash": "bac49081d1",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "size": "m",
    "wdh": [
     0.205,
@@ -297346,7 +297346,7 @@
    "kit": "m3-base",
    "name": "fire-alarm-bell",
    "hash": "211e318f9c",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "s",
    "wdh": [
     0.31,
@@ -298863,7 +298863,7 @@
    "kit": "m3-base",
    "name": "fretboard",
    "hash": "03cec3bd74",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "size": "m",
    "wdh": [
     0.116,
@@ -299882,7 +299882,7 @@
    "kit": "m3-base",
    "name": "glockenspiel",
    "hash": "2529c4fb18",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "size": "s",
    "wdh": [
     0.367,
@@ -301263,7 +301263,7 @@
    "kit": "m3-base",
    "name": "hand-bell",
    "hash": "9f07414e29",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "s",
    "wdh": [
     0.163,
@@ -302107,7 +302107,7 @@
    "kit": "m3-base",
    "name": "honk-honk-horn",
    "hash": "74495fdf1a",
-   "kind": "obj-leisure-art-instrument-horn",
+   "kind": "gear-music-horn",
    "size": "s",
    "wdh": [
     0.353,
@@ -302150,7 +302150,7 @@
    "kit": "m3-base",
    "name": "horn",
    "hash": "112dac1bc5",
-   "kind": "obj-leisure-art-instrument-horn",
+   "kind": "gear-music-horn",
    "size": "s",
    "wdh": [
     0.446,
@@ -311879,7 +311879,7 @@
    "kit": "m3-base",
    "name": "piano",
    "hash": "5c6bfac2fc",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "size": "m",
    "wdh": [
     0.762,
@@ -312487,7 +312487,7 @@
    "kit": "m3-base",
    "name": "plectrum",
    "hash": "cc8f35f781",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "size": "s",
    "wdh": [
     0.158,
@@ -316888,7 +316888,7 @@
    "kit": "m3-base",
    "name": "service-bell",
    "hash": "83b0c002ad",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "s",
    "wdh": [
     0.211,
@@ -317524,7 +317524,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/skateboard-setup",
-   "thickRel": 0.91
+   "thickRel": 0.85
   },
   {
    "kit": "m3-base",
@@ -317573,7 +317573,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/skateboard-setup",
-   "thickRel": 0.94
+   "thickRel": 0.88
   },
   {
    "kit": "m3-base",
@@ -321084,7 +321084,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 0.51
+   "thickRel": 0.48
   },
   {
    "kit": "m3-base",
@@ -323043,7 +323043,7 @@
    "kit": "m3-base",
    "name": "vintage-horn",
    "hash": "d84828fecf",
-   "kind": "obj-leisure-art-instrument-horn",
+   "kind": "gear-music-horn",
    "size": "s",
    "wdh": [
     0.404,
@@ -323249,7 +323249,7 @@
    "kit": "m3-base",
    "name": "violin-bow",
    "hash": "223d1d457d",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "size": "m",
    "wdh": [
     0.016,
@@ -323330,7 +323330,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.61
+   "thickRel": 1.51
   },
   {
    "kit": "m3-base",
@@ -334695,7 +334695,7 @@
    "kit": "pm-store",
    "name": "bell",
    "hash": "0d12f2c689",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "s",
    "wdh": [
     0.2,
@@ -340530,7 +340530,7 @@
    "kit": "quat-apocalypse",
    "name": "guitar",
    "hash": "343c980f83",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "size": "m",
    "wdh": [
     0.227,
@@ -343479,7 +343479,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.62,
+   "thickRel": 0.63,
    "lint": [
     {
      "level": "warning",
@@ -361449,7 +361449,7 @@
    "collection": "quat-medieval",
    "name": "bell",
    "hash": "6a2b6512c1",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "m",
    "wdh": [
     0.69,
@@ -370514,7 +370514,7 @@
    "kit": "quat-pirate",
    "name": "lute",
    "hash": "e4a7efa798",
-   "kind": "obj-leisure-art-instrument-string",
+   "kind": "gear-music-string",
    "size": "m",
    "wdh": [
     0.191,
@@ -390029,7 +390029,7 @@
     "qua"
    ],
    "variant": "quat-survival/battery",
-   "thickRel": 1.94
+   "thickRel": 1.96
   },
   {
    "kit": "quat-survival",
@@ -390075,7 +390075,7 @@
     "qua"
    ],
    "variant": "quat-survival/battery",
-   "thickRel": 1.79
+   "thickRel": 1.81
   },
   {
    "kit": "quat-survival",
@@ -402057,7 +402057,7 @@
    "kit": "rgp-asia",
    "name": "drum",
    "hash": "9260d8f173",
-   "kind": "obj-leisure-art-instrument-drum",
+   "kind": "gear-music-drum",
    "size": "m",
    "wdh": [
     0.603,
@@ -402816,7 +402816,7 @@
    "kit": "rgp-asia",
    "name": "gong",
    "hash": "aafd44a88c",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "size": "m",
    "wdh": [
     0.953,
@@ -404294,7 +404294,7 @@
    "kit": "rgp-asia",
    "name": "rope-bells",
    "hash": "81405b5f4a",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "m",
    "wdh": [
     0.718,
@@ -418511,7 +418511,7 @@
    "collection": "rgp",
    "name": "war-horn",
    "hash": "f9238b2d20",
-   "kind": "obj-leisure-art-instrument-horn",
+   "kind": "gear-music-horn",
    "size": "s",
    "wdh": [
     0.148,
@@ -422317,7 +422317,7 @@
     "sq"
    ],
    "variant": "sq-bowling/bowling-pin",
-   "thickRel": 1.88
+   "thickRel": 1.77
   },
   {
    "kit": "sq-bowling",
@@ -422749,7 +422749,7 @@
     "sq",
     "wood-mid"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.88
   },
   {
    "kit": "sq-cards",
@@ -427434,7 +427434,7 @@
    "collection": "sq-props",
    "name": "drum-kit",
    "hash": "d89ea36e15",
-   "kind": "obj-leisure-art-instrument-drum",
+   "kind": "gear-music-drum",
    "size": "m",
    "wdh": [
     0.771,
@@ -443023,7 +443023,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.2
   },
   {
    "kit": "styloo-school",
@@ -443851,7 +443851,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.37
+   "thickRel": 0.35
   },
   {
    "kit": "styloo-school",
@@ -447225,7 +447225,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.01,
+   "thickRel": 1.02,
    "lint": [
     {
      "level": "warning",
@@ -454918,7 +454918,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 0.95,
+   "thickRel": 0.96,
    "lint": [
     {
      "level": "warning",
@@ -454974,7 +454974,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 0.9,
+   "thickRel": 0.91,
    "lint": [
     {
      "level": "warning",
@@ -455030,7 +455030,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 0.97,
+   "thickRel": 0.98,
    "lint": [
     {
      "level": "warning",
@@ -462354,7 +462354,7 @@
    "kit": "western",
    "name": "piano",
    "hash": "7b46f6bfb2",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "size": "m",
    "wdh": [
     0.688,
@@ -462500,7 +462500,7 @@
     "rubber",
     "wood-dark"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.06
   },
   {
    "kit": "western",
@@ -463136,7 +463136,7 @@
    "collection": "wizp-eastern",
    "name": "bell-loose",
    "hash": "ff72d60ae1",
-   "kind": "obj-leisure-art-instrument-bell",
+   "kind": "gear-music-bell",
    "size": "m",
    "wdh": [
     0.474,
@@ -463177,7 +463177,7 @@
    "collection": "wizp-eastern",
    "name": "bell",
    "hash": "db436fc7a4",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "size": "m",
    "wdh": [
     1.467,
@@ -463564,7 +463564,7 @@
    "collection": "wizp-eastern",
    "name": "drum-loose",
    "hash": "c8354df7a2",
-   "kind": "obj-leisure-art-instrument-drum",
+   "kind": "gear-music-drum",
    "size": "m",
    "wdh": [
     0.84,
@@ -463616,7 +463616,7 @@
    "collection": "wizp-eastern",
    "name": "drum",
    "hash": "04aad547be",
-   "kind": "obj-leisure-art-instrument-drum",
+   "kind": "gear-music-drum",
    "size": "m",
    "wdh": [
     0.84,
@@ -464168,7 +464168,7 @@
    "collection": "wizp-eastern",
    "name": "gong",
    "hash": "0caa5f81aa",
-   "kind": "obj-leisure-art-instrument",
+   "kind": "gear-music",
    "size": "m",
    "wdh": [
     1.467,
@@ -476759,7 +476759,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.55
+   "thickRel": 1.46
   },
   {
    "kit": "zombie-weapons",
@@ -476891,7 +476891,7 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.84
   },
   {
    "kit": "zombie-weapons",
