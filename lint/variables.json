@@ -10,10 +10,10 @@
   { "id": "l", "limit": null }
  ],
  "exemptTags": ["comp", "plural", "pickup", "broken", "piece"],
- "exemptKinds": ["set", "str-building-tower-skyscraper", "str-building-military-castle", "str-access-platform-deck"],
+ "exemptKinds": ["set", "build-finished-tower-skyscraper", "build-finished-military-castle", "build-prefab-platform-deck"],
  "warnBand": 0.25,
  "kit": { "warn": 1.25, "error": 1.4, "minKinds": 3 },
- "attributeKinds": { "storeys": ["str-building"], "style": ["str-building"], "grid": ["str-part-floor-unit", "str-part-wall-unit", "str-part-roof-unit", "str-part-frame", "str-part-gate-gateway", "str-part-door-doorway", "str-part-corridor", "str-part-floor", "str-part-pillar", "str-access-stairs", "str-access-platform-deck", "str-access-platform", "str-access-ramp"] },
+ "attributeKinds": { "storeys": ["build-finished"], "style": ["build-finished"], "grid": ["build-prefab-floor-unit", "build-prefab-wall-unit", "build-prefab-roof-unit", "build-prefab-frame", "build-prefab-gate-gateway", "build-prefab-door-doorway", "build-prefab-corridor", "build-prefab-floor", "build-prefab-pillar", "build-prefab-stairs", "build-prefab-platform-deck", "build-prefab-platform", "build-prefab-ramp"] },
  "mark": ["G05", "G06"],
  "tpu": { "exemptTags": ["plural"], "tagFactors": { "hero": 2 } },
  "sides": { "max": 32, "exemptTags": ["hero"] },
@@ -30,14 +30,14 @@
   "below": { "warn": 0.005, "error": 0.05 },
   "worse": 0.002,
   "base": "origin/main",
-  "belowExempt": ["str"],
-  "belowKept": ["str-access-stairs", "str-access-bridge", "str-access-platform", "str-access-ramp", "str-part-frame", "str-part-bracket", "str-part-beam"]
+  "belowExempt": ["build-finished", "build-prefab", "infra", "gear-machine", "gear-venue-playground", "decor-wall-sign", "decor-wall-banner", "decor-standing-monument-plinth", "decor-standing-monument-totem", "decor-standing-monument-altar", "decor-standing-monument-grave", "decor-standing-monument-fountain", "build-interior-fireplace"],
+  "belowKept": ["infra-vehicle", "build-prefab-stairs", "build-prefab-bridge", "build-prefab-platform", "build-prefab-ramp", "build-prefab-frame"]
  },
  "palette": {
   "exemptKinds": ["set"]
  },
  "ceramic": {
-  "kinds": ["obj-container-pot"],
+  "kinds": ["goods-container-pot"],
   "ranges": { "ivory": [0.2, 0.9], "terracotta": [0.3, 0.9], "sienna": [0.3, 0.9] },
   "tolerance": 0.02
  }

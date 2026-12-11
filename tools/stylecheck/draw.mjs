@@ -23,7 +23,7 @@ const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { cons
 const seen = new Set();
 for (const f of exclude) for (const s of JSON.parse(fs.readFileSync(f))) for (const t of s.tiles) seen.add(t.id);
 const idOf = m => m.kit + '/' + m.name;
-const objs = c.models.filter(m => m.kind.startsWith('obj-') && parent[m.kind] !== undefined && !seen.has(idOf(m)));
+const objs = c.models.filter(m => ['build-interior-', 'gear-', 'decor-', 'goods-', 'actor-held-', 'actor-worn-', 'infra-vehicle-'].some((r) => m.kind.startsWith(r)) && parent[m.kind] !== undefined && !seen.has(idOf(m)));
 const l2 = k => anc(k).at(-2);
 const draw = (pool, strict) => {
   const pick = [];

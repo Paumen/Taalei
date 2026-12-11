@@ -1,4 +1,4 @@
-import { readStore, writeStore } from './shared.js?v=edc551c3ed';
+import { readStore, writeStore } from './shared.js?v=5fe4866914';
 
 const STORAGE_KEY = 'taaleiland-opmerkingen-v1';
 const VIEW_KEY = 'taaleiland-opmerking-zicht-v1';

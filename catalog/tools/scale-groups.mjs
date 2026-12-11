@@ -38,18 +38,22 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['obj', 'obj-kitchenware', 'obj-furnishing', 'obj-food',
-      'obj-furnishing-light', 'obj-resource', 'sym'],
+    branches: ['goods-container-tableware', 'goods-container-cookware', 'build-interior', 'decor', 'goods-food',
+      'build-interior-light', 'goods-raw', 'sym', 'gear', 'actor-held-utensil'],
   },
-  { id: 'obj-container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['obj-container'] },
-  { id: 'obj-transport', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['obj-transport'] },
+  { id: 'goods-container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['goods-container'] },
+  { id: 'infra-vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
-    branches: ['obj-equipment', 'obj-equipment-tool', 'char'],
+    branches: ['actor', 'gear-venue-target', 'gear-instrument-siege', 'gear-instrument-workshop',
+      'gear-instrument-science-scale', 'actor-held-optic', 'gear-instrument-workshop-chain', 'gear-instrument-workshop-fastener', 'gear-instrument-workshop-hook', 'gear-instrument-workshop-rope', 'build-prefab-mechanism',
+      'goods-pocket', 'sweep',
+      'gear-instrument-trap'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['str'] },
-  { id: 'str-part', name: 'Str part', file: 'scale-str-part.html', branches: ['str-part'] },
-  { id: 'env-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-flora', 'env-fungi'] },
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-machine', 'build-prefab-road', 'build-prefab-path', 'build-prefab-track', 'build-prefab-bridge', 'build-finished-structure-mine', 'build-prefab-pipe', 'gear-venue-playground',
+    'decor-wall-sign', 'decor-wall-banner', 'decor-standing-monument-plinth', 'decor-standing-monument-totem', 'decor-standing-monument-altar', 'decor-standing-monument-grave', 'decor-standing-monument-fountain', 'build-interior-fireplace'] },
+  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['build-prefab'] },
+  { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
 ];
 
@@ -65,17 +69,17 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['obj-kitchenware-tableware-plate', 'obj-furnishing-textile-rug', 'obj-furnishing-textile-mat',
-  'str-part-floor', 'obj-furnishing', 'env-remains', 'env-terrain-ground']);
+const TOP_VIEW = new Set(['goods-container-tableware-plate', 'build-interior-textile-rug', 'build-interior-textile-mat',
+  'build-prefab-floor', 'build-interior', 'env-terrain-remains', 'env-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
-const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-remains-deadwood-branch',
-  'env-flora-plant-flower', 'env-flora-plant-grass', 'env-fungi', 'obj-container-bottle',
-  'obj-container-chest', 'obj-container-bucket', 'obj-food',
-  'obj-resource', 'obj-equipment-weapon-melee-dagger', 'obj-equipment-weapon-ranged-arrow']);
+const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-deadwood-branch',
+  'env-living-flora-plant-flower', 'env-living-flora-plant-grass', 'env-living-fungi', 'goods-container-bottle',
+  'goods-container-chest', 'goods-container-bucket', 'goods-food',
+  'goods-raw', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['obj-equipment-pocketitem', 'obj-kitchenware'];
+const SHORT_RULER_BRANCHES = ['goods-pocket-coin', 'goods-pocket-scroll', 'actor-held-key', 'goods-pocket-book', 'actor-held-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 
@@ -84,7 +88,7 @@ const rulerHeight = (kind) =>
     ? SHORT_RULER_HEIGHT
     : undefined;
 
-const WIDE_ROW = new Set(['obj-transport-watercraft-ship', 'obj-transport-watercraft-boat', 'str-part', 'env-terrain-mountain']);
+const WIDE_ROW = new Set(['infra-vehicle-watercraft-ship', 'infra-vehicle-watercraft-boat', 'build-prefab', 'env-terrain-mountain']);
 
 const SKIP = new Set([
   'ken-pirate/ship-pirate-small', 'ken-pirate/ship-pirate-medium', 'ken-pirate/ship-pirate-large',
@@ -94,7 +98,7 @@ const SKIP = new Set([
   'quat-rpg/book-3-open', 'quat-rpg/book-4-open',
 ]);
 
-const SKIP_RULE = (m) => m.kind === 'obj-container-bottle' && /(^|-)empty$/.test(m.name);
+const SKIP_RULE = (m) => m.kind === 'goods-container-bottle' && /(^|-)empty$/.test(m.name);
 
 const breadcrumb = (id) => [...kindAncestors(id).reverse(), id].map(kindName).join(' › ');
 

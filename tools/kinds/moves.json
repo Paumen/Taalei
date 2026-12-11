@@ -1,0 +1,891 @@
+[
+ {
+  "moves": [
+   {
+    "from": "char",
+    "to": "actor"
+   },
+   {
+    "from": "actor-human",
+    "to": "actor-figure-human"
+   },
+   {
+    "from": "actor-robot",
+    "to": "actor-figure-robot"
+   },
+   {
+    "from": "actor-undead",
+    "to": "actor-figure-undead"
+   }
+  ],
+  "created": [
+   "actor-figure"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "obj-equipment-weapon-melee",
+    "to": "actor-held-weapon-melee"
+   },
+   {
+    "from": "obj-equipment-weapon-ranged",
+    "to": "actor-held-weapon-ranged"
+   },
+   {
+    "from": "obj-equipment-weapon-magic",
+    "to": "actor-held-weapon-magic"
+   },
+   {
+    "from": "obj-equipment-weapon-explosive",
+    "to": "actor-held-weapon-explosive"
+   },
+   {
+    "from": "obj-equipment-armor-shield",
+    "to": "actor-held-shield"
+   },
+   {
+    "from": "obj-equipment-apparel",
+    "to": "actor-worn-apparel"
+   },
+   {
+    "from": "obj-equipment-armor",
+    "to": "actor-worn-armor"
+   }
+  ],
+  "created": [
+   "actor-held",
+   "actor-held-weapon",
+   "actor-worn"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "obj-transport",
+    "to": "infra-transport"
+   },
+   {
+    "from": "str-barrier",
+    "to": "infra-barrier"
+   },
+   {
+    "from": "str-fixture-light",
+    "to": "infra-light"
+   }
+  ],
+  "created": [
+   "infra"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "env-flora",
+    "to": "env-living-flora"
+   },
+   {
+    "from": "env-fungi",
+    "to": "env-living-fungi"
+   },
+   {
+    "from": "env-fauna",
+    "to": "env-living-fauna"
+   },
+   {
+    "from": "env-remains",
+    "to": "env-terrain-remains"
+   }
+  ],
+  "created": [
+   "env-living"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "obj-container",
+    "to": "goods-container"
+   },
+   {
+    "from": "obj-food",
+    "to": "goods-food"
+   },
+   {
+    "from": "obj-resource",
+    "to": "goods-material"
+   }
+  ],
+  "created": [
+   "goods"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "str-part",
+    "to": "build-part"
+   },
+   {
+    "from": "str-building",
+    "to": "build-finished"
+   },
+   {
+    "from": "str-canopy",
+    "to": "build-canopy"
+   }
+  ],
+  "created": [
+   "build"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "obj-furnishing",
+    "to": "furnishing"
+   },
+   {
+    "from": "obj-device",
+    "to": "gear"
+   },
+   {
+    "from": "str-fixture-leisure-playground",
+    "to": "gear-venue-playground"
+   },
+   {
+    "from": "str-fixture-leisure",
+    "to": "gear-venue-fixture"
+   },
+   {
+    "from": "gear-electronics-vending",
+    "to": "gear-venue-vending"
+   },
+   {
+    "from": "obj-leisure-game-arcade",
+    "to": "gear-venue-arcade"
+   },
+   {
+    "from": "obj-equipment-target",
+    "to": "gear-venue-target"
+   },
+   {
+    "from": "obj-equipment-weapon-siege",
+    "to": "gear-siege"
+   }
+  ],
+  "created": [
+   "gear-venue"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "obj-kitchenware-cookware-utensil",
+    "to": "actor-held-utensil-cooking"
+   },
+   {
+    "from": "obj-kitchenware-tableware-cutlery",
+    "to": "actor-held-utensil-cutlery"
+   },
+   {
+    "from": "obj-kitchenware",
+    "to": "goods-kitchenware"
+   },
+   {
+    "from": "str-access-stairs",
+    "to": "build-part-stairs"
+   },
+   {
+    "from": "str-access-ladder",
+    "to": "build-part-ladder"
+   },
+   {
+    "from": "str-access-ramp",
+    "to": "build-part-ramp"
+   },
+   {
+    "from": "str-access-platform",
+    "to": "build-part-platform"
+   },
+   {
+    "from": "str-access-bridge",
+    "to": "infra-bridge"
+   },
+   {
+    "from": "str-access-road",
+    "to": "infra-road"
+   },
+   {
+    "from": "str-access-path",
+    "to": "infra-path"
+   },
+   {
+    "from": "str-access-track",
+    "to": "infra-track"
+   },
+   {
+    "from": "str-access-mine",
+    "to": "infra-mine"
+   },
+   {
+    "from": "str-fixture-utility",
+    "to": "infra-utility"
+   },
+   {
+    "from": "str-fixture-installation",
+    "to": "build-part-installation"
+   },
+   {
+    "from": "str-fixture-machinery",
+    "to": "infra-machinery"
+   }
+  ],
+  "created": [
+   "actor-held-utensil"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "obj-equipment-tool-hand",
+    "to": "actor-held-tool-hand"
+   },
+   {
+    "from": "obj-equipment-tool-twohand",
+    "to": "actor-held-tool-twohand"
+   },
+   {
+    "from": "obj-equipment-tool-station",
+    "to": "gear-workshop"
+   },
+   {
+    "from": "obj-equipment-tool-supplies",
+    "to": "goods-supply"
+   },
+   {
+    "from": "obj-equipment-tool-mechanism-lever",
+    "to": "build-part-mechanism-lever"
+   },
+   {
+    "from": "obj-equipment-tool-mechanism-button",
+    "to": "build-part-mechanism-button"
+   },
+   {
+    "from": "obj-equipment-tool-scale",
+    "to": "gear-science-scale"
+   }
+  ],
+  "created": [
+   "actor-held-tool",
+   "build-part-mechanism"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "str-fixture-marker-sign-road",
+    "to": "infra-sign-road"
+   },
+   {
+    "from": "str-fixture-marker-sign-signpost",
+    "to": "infra-sign-signpost"
+   },
+   {
+    "from": "str-fixture-marker-sign",
+    "to": "decor-sign"
+   },
+   {
+    "from": "str-fixture-marker-flag",
+    "to": "decor-sign-flag"
+   },
+   {
+    "from": "str-fixture-marker-mailbox",
+    "to": "infra-mailbox"
+   },
+   {
+    "from": "obj-leisure-art-frame",
+    "to": "decor-wall-frame"
+   },
+   {
+    "from": "furnishing-decor-mount",
+    "to": "decor-wall-mount"
+   },
+   {
+    "from": "furnishing-decor-wreath",
+    "to": "decor-wall-wreath"
+   },
+   {
+    "from": "str-fixture-marker-banner",
+    "to": "decor-wall-banner"
+   },
+   {
+    "from": "furnishing-decor-birdhouse",
+    "to": "decor-monument-birdhouse"
+   },
+   {
+    "from": "furnishing-decor",
+    "to": "decor-ornament"
+   },
+   {
+    "from": "obj-leisure-art-sculpture-prize",
+    "to": "decor-ornament-trophy"
+   },
+   {
+    "from": "str-plinth",
+    "to": "decor-monument-plinth"
+   },
+   {
+    "from": "str-fixture-marker-totem",
+    "to": "decor-monument-totem"
+   },
+   {
+    "from": "str-fixture-altar",
+    "to": "decor-monument-altar"
+   },
+   {
+    "from": "infra-utility-fountain",
+    "to": "decor-monument-fountain"
+   },
+   {
+    "from": "str-fixture-marker-grave",
+    "to": "decor-monument-grave"
+   },
+   {
+    "from": "obj-leisure-art-easel",
+    "to": "gear-easel"
+   }
+  ],
+  "created": [
+   "infra-sign",
+   "decor",
+   "decor-wall",
+   "decor-monument"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "obj-leisure-art-sculpture",
+    "to": "decor-monument-statue"
+   },
+   {
+    "from": "furnishing-light-torch",
+    "to": "actor-held-tool-torch"
+   }
+  ],
+  "created": []
+ },
+ {
+  "moves": [
+   {
+    "from": "actor-held-tool-torch",
+    "to": "actor-held-torch"
+   }
+  ],
+  "created": []
+ },
+ {
+  "moves": [
+   {
+    "from": "obj-leisure-toy",
+    "to": "gear-toy"
+   },
+   {
+    "from": "obj-equipment-pocketitem-key",
+    "to": "actor-held-key"
+   },
+   {
+    "from": "obj-equipment-pocketitem-coin",
+    "to": "goods-coin"
+   },
+   {
+    "from": "obj-equipment-pocketitem-medicine",
+    "to": "goods-medicine"
+   },
+   {
+    "from": "obj-equipment-pocketitem-scroll",
+    "to": "goods-scroll"
+   },
+   {
+    "from": "obj-equipment-pocketitem-tag",
+    "to": "goods-tag"
+   },
+   {
+    "from": "obj-equipment-tool-stationery",
+    "to": "goods-stationery"
+   }
+  ],
+  "created": []
+ },
+ {
+  "moves": [
+   {
+    "from": "obj-leisure-game-console",
+    "to": "gear-electronics-console"
+   },
+   {
+    "from": "obj-leisure-art-instrument",
+    "to": "gear-music"
+   }
+  ],
+  "created": []
+ },
+ {
+  "moves": [
+   {
+    "from": "obj-leisure-game-ball",
+    "to": "actor-held-sport-ball"
+   },
+   {
+    "from": "obj-leisure-game-gym",
+    "to": "gear-venue-gym"
+   },
+   {
+    "from": "obj-leisure-game-gamble-table",
+    "to": "gear-venue-table"
+   },
+   {
+    "from": "obj-leisure-game-gamble",
+    "to": "gear-toy-game"
+   },
+   {
+    "from": "obj-equipment-pocketitem-book",
+    "to": "goods-book"
+   },
+   {
+    "from": "obj-equipment-pocketitem-cosmetic",
+    "to": "goods-cosmetic"
+   },
+   {
+    "from": "obj-equipment-tool-mechanism-lock",
+    "to": "goods-supply-lock"
+   },
+   {
+    "from": "obj-equipment-tool-mechanism",
+    "to": "gear-trap"
+   },
+   {
+    "from": "str-fixture-punishment",
+    "to": "decor-monument-punishment"
+   },
+   {
+    "from": "str-fixture-fire-campfire",
+    "to": "furnishing-light-campfire"
+   },
+   {
+    "from": "str-fixture-fire-brazier",
+    "to": "furnishing-light-brazier"
+   },
+   {
+    "from": "str-fixture-fire-fireplace",
+    "to": "furnishing-fireplace"
+   },
+   {
+    "from": "str-fixture-marker",
+    "to": "infra-barrier-marker"
+   }
+  ],
+  "created": [
+   "actor-held-sport"
+  ]
+ },
+ {
+  "moves": [],
+  "created": []
+ },
+ {
+  "moves": [
+   {
+    "from": "furnishing-light-candle",
+    "to": "decor-light-candle"
+   },
+   {
+    "from": "infra-utility-antenna",
+    "to": "gear-part-antenna"
+   },
+   {
+    "from": "infra-utility-solar",
+    "to": "gear-part-solar"
+   }
+  ],
+  "created": [
+   "decor-light",
+   "gear-part"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "actor-held-tool-hand",
+    "to": "actor-held-craft"
+   },
+   {
+    "from": "actor-held-tool-twohand",
+    "to": "actor-held-field"
+   },
+   {
+    "from": "actor-held-craft-garden",
+    "to": "actor-held-field-garden"
+   },
+   {
+    "from": "actor-held-field-sledgehammer",
+    "to": "actor-held-craft-sledgehammer"
+   },
+   {
+    "from": "gear-appliance",
+    "to": "gear-household-appliance"
+   },
+   {
+    "from": "gear-electronics",
+    "to": "gear-household-electronics"
+   },
+   {
+    "from": "furnishing-clock",
+    "to": "gear-household-clock"
+   },
+   {
+    "from": "gear-household-electronics-component",
+    "to": "gear-household-electronics-circuit"
+   },
+   {
+    "from": "gear-science",
+    "to": "gear-instrument-science"
+   },
+   {
+    "from": "gear-workshop",
+    "to": "gear-instrument-workshop"
+   },
+   {
+    "from": "gear-easel",
+    "to": "gear-instrument-easel"
+   },
+   {
+    "from": "gear-music",
+    "to": "gear-instrument-music"
+   },
+   {
+    "from": "gear-toy",
+    "to": "gear-instrument-toy"
+   },
+   {
+    "from": "gear-trap",
+    "to": "gear-instrument-trap"
+   },
+   {
+    "from": "gear-siege",
+    "to": "gear-instrument-siege"
+   },
+   {
+    "from": "actor-held-optic",
+    "to": "gear-instrument-science-optic"
+   },
+   {
+    "from": "infra-transport-land-cart-small",
+    "to": "gear-instrument-cart"
+   },
+   {
+    "from": "infra-machinery",
+    "to": "gear-machine"
+   },
+   {
+    "from": "gear-part-antenna",
+    "to": "gear-machine-antenna"
+   },
+   {
+    "from": "gear-part-solar",
+    "to": "gear-machine-solar"
+   },
+   {
+    "from": "build-part-mill",
+    "to": "gear-machine-mill"
+   },
+   {
+    "from": "infra-utility-power",
+    "to": "gear-machine-power"
+   },
+   {
+    "from": "infra-utility-tank",
+    "to": "gear-machine-tank"
+   },
+   {
+    "from": "infra-utility-turbine",
+    "to": "gear-machine-turbine"
+   },
+   {
+    "from": "infra-utility-well",
+    "to": "gear-machine-well"
+   },
+   {
+    "from": "goods-material",
+    "to": "goods-raw"
+   },
+   {
+    "from": "goods-raw-metal-parts",
+    "to": "goods-raw-metal-kitbash"
+   },
+   {
+    "from": "goods-supply-chain",
+    "to": "goods-raw-chain"
+   },
+   {
+    "from": "goods-supply-fastener",
+    "to": "goods-raw-fastener"
+   },
+   {
+    "from": "goods-supply-hook",
+    "to": "goods-raw-hook"
+   },
+   {
+    "from": "goods-supply-rope",
+    "to": "goods-raw-rope"
+   },
+   {
+    "from": "goods-kitchenware-tableware",
+    "to": "goods-container-tableware"
+   },
+   {
+    "from": "goods-kitchenware-cookware",
+    "to": "goods-container-cookware"
+   },
+   {
+    "from": "goods-coin",
+    "to": "goods-pocket-coin"
+   },
+   {
+    "from": "goods-book",
+    "to": "goods-pocket-book"
+   },
+   {
+    "from": "goods-scroll",
+    "to": "goods-pocket-scroll"
+   },
+   {
+    "from": "goods-tag",
+    "to": "goods-pocket-tag"
+   },
+   {
+    "from": "goods-medicine",
+    "to": "goods-pocket-medicine"
+   },
+   {
+    "from": "goods-cosmetic",
+    "to": "goods-pocket-cosmetic"
+   },
+   {
+    "from": "goods-stationery",
+    "to": "sweep"
+   },
+   {
+    "from": "decor-sign",
+    "to": "decor-wall-sign"
+   },
+   {
+    "from": "decor-monument",
+    "to": "decor-standing-monument"
+   },
+   {
+    "from": "decor-ornament",
+    "to": "decor-standing-ornament"
+   },
+   {
+    "from": "decor-light",
+    "to": "decor-standing-light"
+   },
+   {
+    "from": "build-part",
+    "to": "build-prefab"
+   },
+   {
+    "from": "build-canopy",
+    "to": "build-finished-canopy"
+   },
+   {
+    "from": "furnishing-hardware",
+    "to": "furnishing-fitting"
+   },
+   {
+    "from": "furnishing",
+    "to": "build-interior"
+   },
+   {
+    "from": "infra-road",
+    "to": "build-prefab-road"
+   },
+   {
+    "from": "infra-path",
+    "to": "build-prefab-path"
+   },
+   {
+    "from": "infra-track",
+    "to": "build-prefab-track"
+   },
+   {
+    "from": "infra-bridge",
+    "to": "build-prefab-bridge"
+   },
+   {
+    "from": "infra-mine",
+    "to": "build-prefab-mine"
+   },
+   {
+    "from": "infra-utility-pipe",
+    "to": "build-prefab-pipe"
+   },
+   {
+    "from": "infra-transport",
+    "to": "infra-vehicle"
+   },
+   {
+    "from": "infra-vehicle-part-wheel",
+    "to": "infra-vehicle-land-wheel"
+   },
+   {
+    "from": "infra-light",
+    "to": "infra-marker-light"
+   },
+   {
+    "from": "infra-sign",
+    "to": "infra-marker-sign"
+   },
+   {
+    "from": "infra-mailbox",
+    "to": "infra-marker-mailbox"
+   },
+   {
+    "from": "infra-utility-hydrant",
+    "to": "infra-marker-hydrant"
+   }
+  ],
+  "created": [
+   "gear-household",
+   "gear-instrument",
+   "goods-pocket",
+   "decor-standing",
+   "infra-marker"
+  ]
+ },
+ {
+  "moves": [],
+  "created": []
+ },
+ {
+  "moves": [
+   {
+    "from": "gear-instrument-science-optic",
+    "to": "actor-held-optic"
+   },
+   {
+    "from": "build-prefab-mine",
+    "to": "build-finished-work-industrial-mine"
+   },
+   {
+    "from": "gear-machine-tank",
+    "to": "build-finished-work-industrial-tank"
+   },
+   {
+    "from": "gear-machine-well",
+    "to": "build-finished-work-well"
+   },
+   {
+    "from": "gear-machine-mill",
+    "to": "build-finished-work-agricultural-mill"
+   },
+   {
+    "from": "gear-venue-fixture",
+    "to": "build-finished-leisure"
+   },
+   {
+    "from": "decor-wall-sign-floor",
+    "to": "decor-standing-sign-floor"
+   },
+   {
+    "from": "decor-wall-sign-menu",
+    "to": "decor-standing-sign-menu"
+   },
+   {
+    "from": "decor-wall-sign-flag",
+    "to": "infra-marker-flag"
+   },
+   {
+    "from": "decor-wall-sign-noticeboard",
+    "to": "build-interior-furniture-noticeboard"
+   },
+   {
+    "from": "build-interior-fitting",
+    "to": "build-prefab-door-fitting"
+   },
+   {
+    "from": "build-prefab-installation",
+    "to": "build-prefab-wall-installation"
+   },
+   {
+    "from": "build-interior-light-campfire",
+    "to": "decor-standing-fire-campfire"
+   },
+   {
+    "from": "build-interior-light-brazier",
+    "to": "decor-standing-fire-brazier"
+   },
+   {
+    "from": "goods-raw-chain",
+    "to": "gear-instrument-workshop-chain"
+   },
+   {
+    "from": "goods-raw-hook",
+    "to": "gear-instrument-workshop-hook"
+   },
+   {
+    "from": "goods-raw-fastener",
+    "to": "gear-instrument-workshop-fastener"
+   },
+   {
+    "from": "goods-raw-rope",
+    "to": "gear-instrument-workshop-rope"
+   },
+   {
+    "from": "goods-raw-textile",
+    "to": "build-interior-textile-cloth"
+   },
+   {
+    "from": "goods-raw-metal-kitbash",
+    "to": "build-prefab-frame-kitbash"
+   }
+  ],
+  "created": [
+   "decor-standing-sign",
+   "decor-standing-fire"
+  ]
+ },
+ {
+  "moves": [
+   {
+    "from": "build-finished-canopy",
+    "to": "build-finished-structure-canopy"
+   },
+   {
+    "from": "build-finished-work-well",
+    "to": "build-finished-structure-well"
+   },
+   {
+    "from": "build-finished-work-industrial-tank",
+    "to": "build-finished-structure-tank"
+   },
+   {
+    "from": "build-finished-work-industrial-mine",
+    "to": "build-finished-structure-mine"
+   },
+   {
+    "from": "build-finished-leisure",
+    "to": "build-finished-structure-leisure"
+   }
+  ],
+  "created": [
+   "build-finished-structure"
+  ]
+ },
+ {
+  "moves": [],
+  "created": []
+ }
+]
