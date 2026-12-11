@@ -59,7 +59,7 @@ model, not per kit.
 | Mode | Use for |
 |---|---|
 | kind | Kinds with 3+ catalogue peers whose members are one sort of thing (doors, signs, cones) |
-| mixed | Kinds that hold different things (`str`, railings, roof parts, pipes, fauna): halfway between kind median and curve |
+| mixed | Kinds that hold different things (`build-part`, railings, roof parts, pipes, fauna): halfway between kind median and curve |
 | curve | Small parts filed in a kind of big things (door handle, newel cap, drain cover), and items the kind median would blow up (bells, horns, sticks) |
 | refs | Items with same-named models in other kits (piano, guitar, dice, sledgehammer) |
 | parent | Pieces of another model (pizza slice, apple slice, forked tongue): scale with it |

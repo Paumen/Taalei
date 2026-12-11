@@ -246,9 +246,9 @@ Parts, nouns and groups the catalogue does not record. Checked by eye.
 | `M10` | `kind:goods-container-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
 | `M12` | `kind:goods-kitchenware-tableware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M13` | `kind:goods-kitchenware-tableware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
-| `M15` | `kind:obj-equipment-weapon \| kind:obj-equipment-tool` | `part:handle` | is | `wood:`, `textile-cloth:` |
-| `M16` | `kind:obj-equipment-weapon` | `part:strap` | is | `textile-cloth:`, `leather` |
-| `M17` | `kind:obj-equipment-weapon \| kind:obj-equipment-tool \| kind:actor-held-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
+| `M15` | `kind:actor-held-weapon \| kind:actor-held-tool` | `part:handle` | is | `wood:`, `textile-cloth:` |
+| `M16` | `kind:actor-held-weapon` | `part:strap` | is | `textile-cloth:`, `leather` |
+| `M17` | `kind:actor-held-weapon \| kind:actor-held-tool \| kind:actor-held-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
 | `M18` | `*` fastener joining `stone`, `bone`, `metal-steel` to `wood` | `part:fastener` | is | `leather` |
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
 | `M24` | `kind:infra-transport-part` | `part:sail` | is | `textile-cloth:` |
@@ -287,7 +287,7 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B37` | `kind:goods-food-grain & !wheat & !straw \| kind:goods-food-baked` | model | is | `tan`, `camel`, `chestnut` |
 | `B38` | `kind:goods-food-grain` wheat, straw | model | is | `tan` |
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
-| `B40` | `kind:obj-equipment-weapon \| kind:obj-equipment-tool` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
+| `B40` | `kind:actor-held-weapon \| kind:actor-held-tool` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:infra-transport-watercraft & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
 | `B43` | `kind:infra-transport-part` sails \| `kind:build-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
 | `B46` | `kind:goods-scroll` | `part:text` | is | `slate` |

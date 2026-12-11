@@ -434,7 +434,6 @@ const DROPPED_KINDS = [
   'decor-monument-statue',
   'gear-toy',
   'gear-electronics-audio',
-  'obj-equipment-pocketitem',
   'goods-medicine',
   'actor-held-weapon-melee',
   'actor-held-weapon-ranged',
