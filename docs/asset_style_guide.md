@@ -12,7 +12,7 @@ For a model of a given kind, every rule on its ancestor kinds also applies.
 |---|---|---|---|
 | `F01` | `material` | what it is **made of** | closed, parented |
 | `F02` | `kind` | what it **is** — form cohort | closed, hierarchical, **exactly one** |
-| `F03` | `size` | rough bbox: `s` `m` `l` | closed, measured |
+| `F03` | `size` | longest side: `xs` <0.2, `s` <0.4, `m` <0.8, `l` <1.6, `xl` 1.6+ | closed, measured |
 | `F04` | `tag` | kit/artist, theme, flags (`hero`, `plural`, `animation`, `comp`, `pickup`, `broken`, `piece`, `mounted`, etc.) | open |
 | `F11` | `attribute` | a property read off the model in steps (`storeys`, `style`, `grid`, `scale`) | closed, **at most one per attribute** |
 
@@ -25,7 +25,7 @@ For a model of a given kind, every rule on its ancestor kinds also applies.
 | `mat:<id>` | models carrying that material tag or a subtype of it |
 | `mat=<id>` | that material tag exactly |
 | `tag:<id>` | models carrying that open tag |
-| `size:<s\|m\|l>` | models measured at that size |
+| `size:<xs\|s\|m\|l\|xl>` | models measured at that size |
 | `<field><op><number>` | a recorded numeric field compared: `nmat>=5`, `tris<100`; ops `= > >= < <=` |
 | `D<nn>` | the models the definition's term matches |
 | `!<term>` | models the term does not match |

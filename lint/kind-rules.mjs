@@ -4,7 +4,7 @@ import {
 } from './rules.mjs';
 import { read, VARS } from './report.mjs';
 
-const HELP = `kind-rules.mjs <kind | noun | kit/model> [tag ...] [size:s|m|l]
+const HELP = `kind-rules.mjs <kind | noun | kit/model> [tag ...] [size:xs|s|m|l|xl]
 
 Prints every rule the lint JSON holds for one kind, resolved the way the lints
 read them: size, tri budget, materials, bands, palettes and the rows of
