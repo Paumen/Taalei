@@ -427,11 +427,11 @@
   },
   {
    "kit": "m3-base",
-   "n": 156,
+   "n": 155,
    "slope": -0.461,
    "scatter": 0.224,
    "range": [
-    -0.466,
+    -0.467,
     -0.455
    ],
    "shaky": false
@@ -679,17 +679,6 @@
    "shaky": false
   },
   {
-   "kit": "3dm",
-   "n": 44,
-   "slope": -0.378,
-   "scatter": 0.244,
-   "range": [
-    -0.391,
-    -0.347
-   ],
-   "shaky": false
-  },
-  {
    "kit": "avra",
    "n": 32,
    "slope": -0.377,
@@ -697,17 +686,6 @@
    "range": [
     -0.391,
     -0.363
-   ],
-   "shaky": false
-  },
-  {
-   "kit": "kay-play",
-   "n": 32,
-   "slope": -0.375,
-   "scatter": 0.312,
-   "range": [
-    -0.4,
-    -0.318
    ],
    "shaky": false
   },
@@ -765,6 +743,17 @@
     0.08
    ],
    "shaky": true
+  },
+  {
+   "kit": "3dm",
+   "n": 43,
+   "slope": -0.358,
+   "scatter": 0.215,
+   "range": [
+    -0.372,
+    -0.33
+   ],
+   "shaky": false
   },
   {
    "kit": "food-pack-2",
@@ -907,6 +896,17 @@
    "shaky": false
   },
   {
+   "kit": "kay-play",
+   "n": 31,
+   "slope": -0.33,
+   "scatter": 0.302,
+   "range": [
+    -0.376,
+    -0.287
+   ],
+   "shaky": false
+  },
+  {
    "kit": "lpa-home",
    "n": 49,
    "slope": -0.326,
@@ -1031,9 +1031,9 @@
    "kit": "dungeon",
    "n": 13,
    "slope": -0.256,
-   "scatter": 0.293,
+   "scatter": 0.292,
    "range": [
-    -0.348,
+    -0.338,
     -0.143
    ],
    "shaky": false
@@ -1210,6 +1210,16 @@
   {
    "kind": "actor-held-shield",
    "real": 0.7,
+   "curve": true
+  },
+  {
+   "kind": "actor-held-sport",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "actor-held-sport-ball",
+   "real": 0.22,
    "curve": true
   },
   {
@@ -2172,6 +2182,11 @@
    "reason": "no real size"
   },
   {
+   "kind": "decor-monument-punishment",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
    "kind": "decor-monument-statue",
    "curve": false,
    "reason": "dropped"
@@ -2602,6 +2617,11 @@
    "reason": "no real size"
   },
   {
+   "kind": "furnishing-fireplace",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
    "kind": "furnishing-furniture",
    "curve": false,
    "reason": "too broad"
@@ -2799,6 +2819,16 @@
    "kind": "furnishing-light",
    "curve": false,
    "reason": "too broad"
+  },
+  {
+   "kind": "furnishing-light-brazier",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "furnishing-light-campfire",
+   "real": 1,
+   "curve": true
   },
   {
    "kind": "furnishing-light-candle",
@@ -3133,6 +3163,16 @@
    "reason": "dropped"
   },
   {
+   "kind": "gear-toy-game",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "gear-trap",
+   "real": 0.3,
+   "curve": true
+  },
+  {
    "kind": "gear-venue",
    "curve": false,
    "reason": "too broad"
@@ -3149,12 +3189,22 @@
    "reason": "no real size"
   },
   {
+   "kind": "gear-venue-gym",
+   "curve": false,
+   "reason": "dropped"
+  },
+  {
    "kind": "gear-venue-playground",
    "real": 3,
    "curve": true
   },
   {
    "kind": "gear-venue-playground-skate",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "gear-venue-table",
    "curve": false,
    "reason": "no real size"
   },
@@ -3200,6 +3250,21 @@
    "kind": "goods",
    "curve": false,
    "reason": "too broad"
+  },
+  {
+   "kind": "goods-book",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "goods-book-closed",
+   "real": 0.25,
+   "curve": true
+  },
+  {
+   "kind": "goods-book-open",
+   "real": 0.4,
+   "curve": true
   },
   {
    "kind": "goods-coin",
@@ -3464,6 +3529,11 @@
    "kind": "goods-container-trough",
    "curve": false,
    "reason": "no real size"
+  },
+  {
+   "kind": "goods-cosmetic",
+   "curve": false,
+   "reason": "too broad"
   },
   {
    "kind": "goods-food",
@@ -4065,6 +4135,11 @@
    "reason": "no real size"
   },
   {
+   "kind": "goods-supply-lock",
+   "real": 0.08,
+   "curve": true
+  },
+  {
    "kind": "goods-supply-rope",
    "curve": false,
    "reason": "no real size"
@@ -4140,6 +4215,11 @@
    "real": 1,
    "high": true,
    "curve": true
+  },
+  {
+   "kind": "infra-barrier-marker",
+   "curve": false,
+   "reason": "no real size"
   },
   {
    "kind": "infra-barrier-post",
@@ -4486,39 +4566,9 @@
    "reason": "dropped"
   },
   {
-   "kind": "obj-equipment-pocketitem-book",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "obj-equipment-pocketitem-book-closed",
-   "real": 0.25,
-   "curve": true
-  },
-  {
-   "kind": "obj-equipment-pocketitem-book-open",
-   "real": 0.4,
-   "curve": true
-  },
-  {
-   "kind": "obj-equipment-pocketitem-cosmetic",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
    "kind": "obj-equipment-tool",
    "curve": false,
    "reason": "no real size"
-  },
-  {
-   "kind": "obj-equipment-tool-mechanism",
-   "real": 0.3,
-   "curve": true
-  },
-  {
-   "kind": "obj-equipment-tool-mechanism-lock",
-   "real": 0.08,
-   "curve": true
   },
   {
    "kind": "obj-equipment-weapon",
@@ -4541,26 +4591,6 @@
    "reason": "no real size"
   },
   {
-   "kind": "obj-leisure-game-ball",
-   "real": 0.22,
-   "curve": true
-  },
-  {
-   "kind": "obj-leisure-game-gamble",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "obj-leisure-game-gamble-table",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "obj-leisure-game-gym",
-   "curve": false,
-   "reason": "dropped"
-  },
-  {
    "kind": "set",
    "curve": false,
    "reason": "dropped"
@@ -4577,31 +4607,6 @@
   },
   {
    "kind": "str-fixture-fire",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "str-fixture-fire-brazier",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "str-fixture-fire-campfire",
-   "real": 1,
-   "curve": true
-  },
-  {
-   "kind": "str-fixture-fire-fireplace",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "str-fixture-marker",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "str-fixture-punishment",
    "curve": false,
    "reason": "no real size"
   },

@@ -19170,30 +19170,7 @@
    "name": "Game",
    "type": "kind",
    "description": "Game or sport gear: trading cards, card binders and slabs, bowling pins, bats, air hockey gear, pool floats.",
-   "models": [
-    "sq-arcade/air-hockey-gear",
-    "sq-bowling/bowling-pin",
-    "sq-bowling/pin-formation",
-    "zombie-weapons/golf-club",
-    "zombie-weapons/hockey-stick",
-    "western/pool-table",
-    "styloo-school/table-tennis",
-    "m3-base/bowling-pin",
-    "m3-base/cricket-wicket",
-    "m3-base/table-tennis-paddle",
-    "sq-bowling/pinsetter",
-    "kay-mixed/ouija-board",
-    "ken-skate/skateboard",
-    "m3-base/dart",
-    "m3-base/dart-board",
-    "m3-base/skateboard-deck",
-    "m3-base/skateboard-setup",
-    "m3-base/skateboard-truck",
-    "m3-base/skateboard-wheel",
-    "household/baseball-bat",
-    "m3-base/baseball-bat",
-    "m3-base/cricket-bat"
-   ]
+   "models": []
   },
   {
    "id": "gear-electronics-console",
@@ -19209,7 +19186,7 @@
    ]
   },
   {
-   "id": "obj-leisure-game-gym",
+   "id": "gear-venue-gym",
    "name": "Gym",
    "type": "kind",
    "description": "Gym weight or machine: dumbbell, barbell, kettlebell, plates, treadmill, exercise bike, power rack, punching bag.",
@@ -19227,7 +19204,7 @@
    ]
   },
   {
-   "id": "obj-leisure-game-gamble",
+   "id": "gear-toy-game",
    "name": "Gamble",
    "type": "kind",
    "description": "Gambling gear: dice, card decks, casino chips and trays, roulette, big six and prize wheels.",
@@ -19240,11 +19217,12 @@
     "taalei-kit/dice-pair",
     "m3-base/d6-dice",
     "m3-base/d6-rounded-dice",
-    "sq-casino/card-spread"
+    "sq-casino/card-spread",
+    "kay-mixed/ouija-board"
    ]
   },
   {
-   "id": "obj-leisure-game-gamble-table",
+   "id": "gear-venue-table",
    "name": "Table",
    "type": "kind",
    "description": "Table or mat laid out for a game of chance or cards: casino, poker, craps, roulette and card tables, playmats.",
@@ -19253,11 +19231,14 @@
     "sq-cards/play-table",
     "sq-cards/playmat",
     "sq-casino/craps-table",
-    "sq-casino/roulette-table"
+    "sq-casino/roulette-table",
+    "western/pool-table",
+    "styloo-school/table-tennis",
+    "sq-bowling/pinsetter"
    ]
   },
   {
-   "id": "obj-leisure-game-ball",
+   "id": "actor-held-sport-ball",
    "name": "Ball",
    "type": "kind",
    "description": "Ball for games or sport: football, basketball, beach ball, bowling ball, medicine ball.",
@@ -24047,7 +24028,7 @@
    ]
   },
   {
-   "id": "str-fixture-fire-campfire",
+   "id": "furnishing-light-campfire",
    "name": "Campfire",
    "type": "kind",
    "description": "Campfire: an open fire built at ground level, for warmth or cooking.",
@@ -24069,7 +24050,7 @@
    "models": []
   },
   {
-   "id": "str-fixture-fire-brazier",
+   "id": "furnishing-light-brazier",
    "name": "Brazier",
    "type": "kind",
    "description": "Standing metal basket or bowl holding a fire.",
@@ -24342,14 +24323,14 @@
    ]
   },
   {
-   "id": "obj-equipment-pocketitem-book",
+   "id": "goods-book",
    "name": "Book",
    "type": "kind",
    "description": "book, tome, journal, spell book",
    "models": []
   },
   {
-   "id": "obj-equipment-pocketitem-book-open",
+   "id": "goods-book-open",
    "name": "Open",
    "type": "kind",
    "description": "open book",
@@ -24370,7 +24351,7 @@
    ]
   },
   {
-   "id": "obj-equipment-pocketitem-book-closed",
+   "id": "goods-book-closed",
    "name": "Closed",
    "type": "kind",
    "description": "closed book, notebook",
@@ -24558,7 +24539,7 @@
    ]
   },
   {
-   "id": "obj-equipment-pocketitem-cosmetic",
+   "id": "goods-cosmetic",
    "name": "Cosmetic",
    "type": "kind",
    "description": "Makeup and grooming item: lipstick, makeup palette, powder compact, hand mirror.",
@@ -25036,7 +25017,8 @@
     "rgp-medieval/bellows",
     "m3-base/bellows",
     "lpa-construction/cement-mixer",
-    "3dm-industrial-2/cement-mixer"
+    "3dm-industrial-2/cement-mixer",
+    "3dm-industrial/car-jack"
    ]
   },
   {
@@ -25067,17 +25049,13 @@
    ]
   },
   {
-   "id": "obj-equipment-tool-mechanism",
+   "id": "gear-trap",
    "name": "Mechanism",
    "type": "kind",
    "description": "Mechanism worked by hand or foot: spring, gear, pulley, crank, jack, trap.",
    "models": [
-    "kay-platformer/spring",
     "quat-survival/bear-trap-anim",
     "quat-survival/bear-trap",
-    "3dm-industrial/car-jack",
-    "m3-base/spring",
-    "dungeon/crank-001",
     "dungeon/trap-001",
     "dungeon/trap-002",
     "quat-ruins/bear-trap-closed",
@@ -25100,11 +25078,12 @@
     "ken-factory/lever-single",
     "dungeon/crank",
     "quat-cyberpunk/lever",
-    "dungeon-2/lever"
+    "dungeon-2/lever",
+    "dungeon/crank-001"
    ]
   },
   {
-   "id": "obj-equipment-tool-mechanism-lock",
+   "id": "goods-supply-lock",
    "name": "Lock",
    "type": "kind",
    "description": "lock, padlock, latch",
@@ -25126,7 +25105,9 @@
     "ken-platformer/spring-anim",
     "quat-cyberpunk/teleporter",
     "dungeon-2/pressure-plate",
-    "kay-platformer/spring-pad"
+    "kay-platformer/spring-pad",
+    "kay-platformer/spring",
+    "m3-base/spring"
    ]
   },
   {
@@ -26982,6 +26963,32 @@
    "models": []
   },
   {
+   "id": "actor-held-sport",
+   "name": "Sport",
+   "type": "kind",
+   "description": "",
+   "models": [
+    "sq-arcade/air-hockey-gear",
+    "sq-bowling/bowling-pin",
+    "sq-bowling/pin-formation",
+    "zombie-weapons/golf-club",
+    "zombie-weapons/hockey-stick",
+    "m3-base/bowling-pin",
+    "m3-base/cricket-wicket",
+    "m3-base/table-tennis-paddle",
+    "ken-skate/skateboard",
+    "m3-base/dart",
+    "m3-base/skateboard-deck",
+    "m3-base/skateboard-setup",
+    "m3-base/skateboard-truck",
+    "m3-base/skateboard-wheel",
+    "household/baseball-bat",
+    "m3-base/baseball-bat",
+    "m3-base/cricket-bat",
+    "m3-base/dart-board"
+   ]
+  },
+  {
    "id": "actor-held-tool",
    "name": "Tool",
    "type": "kind",
@@ -28590,7 +28597,7 @@
    ]
   },
   {
-   "id": "str-fixture-fire-fireplace",
+   "id": "furnishing-fireplace",
    "name": "Fireplace",
    "type": "kind",
    "description": "fireplace, hearth, fire grate",
@@ -28604,7 +28611,7 @@
    ]
   },
   {
-   "id": "str-fixture-punishment",
+   "id": "decor-monument-punishment",
    "name": "Punishment",
    "type": "kind",
    "description": "Execution or punishment device: gallows, gibbet, guillotine, pillory, stocks.",
@@ -30617,7 +30624,7 @@
    ]
   },
   {
-   "id": "str-fixture-marker",
+   "id": "infra-barrier-marker",
    "name": "Marker",
    "type": "kind",
    "description": "milestone, waystone",

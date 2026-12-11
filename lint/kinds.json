@@ -34,64 +34,6 @@
        "band.textile-cloth": [
         "ivory"
        ],
-       "children": [
-        {
-         "id": "obj-equipment-pocketitem-book",
-         "longest.min": 0.15,
-         "longest.max": 0.45,
-         "thin.min": 0.012,
-         "band": [
-          "bark",
-          "sienna",
-          "hunter",
-          "slate"
-         ],
-         "nouns": [
-          "book",
-          "tome",
-          "journal",
-          "spell book"
-         ],
-         "children": [
-          {
-           "id": "obj-equipment-pocketitem-book-closed",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "scale": {
-            "small": {
-             "longest.min": 0.15,
-             "longest.max": 0.25
-            }
-           },
-           "nouns": [
-            "closed book",
-            "notebook"
-           ],
-           "thin.min": 0.005
-          },
-          {
-           "id": "obj-equipment-pocketitem-book-open",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "thin.min": 0.005,
-           "nouns": [
-            "open book"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "obj-equipment-pocketitem-cosmetic",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "nouns": [
-          "lipstick",
-          "makeup palette",
-          "powder compact",
-          "mirror (hand)"
-         ]
-        }
-       ],
        "nouns": [
         "compass"
        ]
@@ -100,28 +42,6 @@
        "id": "obj-equipment-tool",
        "mat.metal": [
         "metal-steel"
-       ],
-       "children": [
-        {
-         "id": "obj-equipment-tool-mechanism",
-         "longest.min": 0.2,
-         "longest.max": 1.2,
-         "nouns": [
-          "spring",
-          "pulley",
-          "bear trap"
-         ],
-         "children": [
-          {
-           "id": "obj-equipment-tool-mechanism-lock",
-           "nouns": [
-            "lock",
-            "padlock",
-            "latch"
-           ]
-          }
-         ]
-        }
        ]
       }
      ]
@@ -144,74 +64,6 @@
         "trading card",
         "bowling pin",
         "bat"
-       ],
-       "children": [
-        {
-         "id": "obj-leisure-game-ball",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "scale": {
-          "big": 3
-         },
-         "nouns": [
-          "ball",
-          "football",
-          "basketball",
-          "beach ball",
-          "bowling ball",
-          "medicine ball"
-         ]
-        },
-        {
-         "id": "obj-leisure-game-gym",
-         "longest.min": 0.15,
-         "longest.max": 0.7,
-         "nouns": [
-          "dumbbell",
-          "barbell",
-          "kettlebell",
-          "weight plate",
-          "treadmill",
-          "exercise bike",
-          "power rack",
-          "punching bag"
-         ]
-        },
-        {
-         "id": "obj-leisure-game-gamble",
-         "longest.min": 0.05,
-         "longest.max": 1.2,
-         "nouns": [
-          "dice",
-          "card deck",
-          "playing card",
-          "casino chip",
-          "roulette wheel",
-          "prize wheel",
-          "wheel of fortune",
-          "chip tray",
-          "big six wheel",
-          "deck box"
-         ],
-         "children": [
-          {
-           "id": "obj-leisure-game-gamble-table",
-           "longest.min": 0.45,
-           "longest.max": 1,
-           "palette.textile-cloth-dark": [
-            "hunter"
-           ],
-           "nouns": [
-            "casino table",
-            "card table",
-            "poker table",
-            "craps table",
-            "roulette table",
-            "playmat"
-           ]
-          }
-         ]
-        }
        ]
       }
      ]
@@ -229,83 +81,7 @@
      "longest.max": 0.8,
      "children": [
       {
-       "id": "str-fixture-marker",
-       "longest.min": 1,
-       "longest.max": 4,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "nouns": [
-        "milestone",
-        "waystone",
-        "buoy"
-       ]
-      },
-      {
-       "id": "str-fixture-punishment",
-       "longest.min": 0.5,
-       "longest.max": 2.5,
-       "nouns": [
-        "gallows",
-        "gibbet",
-        "guillotine",
-        "pillory",
-        "stocks"
-       ]
-      },
-      {
-       "id": "str-fixture-fire",
-       "children": [
-        {
-         "id": "str-fixture-fire-campfire",
-         "longest.min": 0.4,
-         "longest.max": 0.8,
-         "thin.min": 0.012,
-         "mat.metal": [
-          "metal-iron-mid",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "nouns": [
-          "campfire",
-          "bonfire",
-          "fire pit"
-         ]
-        },
-        {
-         "id": "str-fixture-fire-brazier",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "thin.min": 0.012,
-         "mat.metal": [
-          "metal-iron-mid",
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "nouns": [
-          "brazier",
-          "fire basket"
-         ]
-        },
-        {
-         "id": "str-fixture-fire-fireplace",
-         "longest.min": 0.4,
-         "longest.max": 1,
-         "thin.min": 0.012,
-         "nouns": [
-          "fireplace",
-          "hearth",
-          "fire grate"
-         ]
-        }
-       ]
+       "id": "str-fixture-fire"
       }
      ]
     },
@@ -1993,6 +1769,29 @@
        "nouns": [
         "key"
        ]
+      },
+      {
+       "id": "actor-held-sport",
+       "thin.min": 0.005,
+       "children": [
+        {
+         "id": "actor-held-sport-ball",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "scale": {
+          "big": 3
+         },
+         "thin.min": 0.005,
+         "nouns": [
+          "ball",
+          "football",
+          "basketball",
+          "beach ball",
+          "bowling ball",
+          "medicine ball"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -2694,6 +2493,25 @@
         "garden wall",
         "wall (low, garden)",
         "dry stone wall"
+       ]
+      },
+      {
+       "id": "infra-barrier-marker",
+       "longest.min": 1,
+       "longest.max": 4,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "nouns": [
+        "milestone",
+        "waystone",
+        "buoy"
        ]
       }
      ]
@@ -5004,6 +4822,19 @@
         "fishing net",
         "cable drum"
        ]
+      },
+      {
+       "id": "goods-supply-lock",
+       "longest.min": 0.2,
+       "longest.max": 1.2,
+       "mat.metal": [
+        "metal-steel"
+       ],
+       "nouns": [
+        "lock",
+        "padlock",
+        "latch"
+       ]
       }
      ]
     },
@@ -5177,6 +5008,71 @@
         "letter rack"
        ]
       }
+     ]
+    },
+    {
+     "id": "goods-book",
+     "longest.min": 0.15,
+     "longest.max": 0.45,
+     "thin.min": 0.012,
+     "band": [
+      "bark",
+      "sienna",
+      "hunter",
+      "slate"
+     ],
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "book",
+      "tome",
+      "journal",
+      "spell book"
+     ],
+     "children": [
+      {
+       "id": "goods-book-closed",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "scale": {
+        "small": {
+         "longest.min": 0.15,
+         "longest.max": 0.25
+        }
+       },
+       "nouns": [
+        "closed book",
+        "notebook"
+       ],
+       "thin.min": 0.005
+      },
+      {
+       "id": "goods-book-open",
+       "longest.min": 0.2,
+       "longest.max": 0.35,
+       "thin.min": 0.005,
+       "nouns": [
+        "open book"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "goods-cosmetic",
+     "longest.min": 0.2,
+     "longest.max": 0.35,
+     "thin.min": 0.005,
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "lipstick",
+      "makeup palette",
+      "powder compact",
+      "mirror (hand)"
      ]
     }
    ]
@@ -6148,6 +6044,38 @@
         "candlestick",
         "candelabra"
        ]
+      },
+      {
+       "id": "furnishing-light-campfire",
+       "longest.min": 0.4,
+       "longest.max": 0.8,
+       "thin.min": 0.012,
+       "mat.metal": [
+        "metal-iron-mid",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "nouns": [
+        "campfire",
+        "bonfire",
+        "fire pit"
+       ]
+      },
+      {
+       "id": "furnishing-light-brazier",
+       "longest.min": 0.3,
+       "longest.max": 0.6,
+       "thin.min": 0.012,
+       "mat.metal": [
+        "metal-iron-mid",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "nouns": [
+        "brazier",
+        "fire basket"
+       ]
       }
      ]
     },
@@ -6690,6 +6618,17 @@
       "bar handle",
       "dial",
       "button"
+     ]
+    },
+    {
+     "id": "furnishing-fireplace",
+     "longest.min": 0.4,
+     "longest.max": 1,
+     "thin.min": 0.012,
+     "nouns": [
+      "fireplace",
+      "hearth",
+      "fire grate"
      ]
     }
    ]
@@ -7262,6 +7201,39 @@
          ]
         }
        ]
+      },
+      {
+       "id": "gear-venue-gym",
+       "longest.min": 0.15,
+       "longest.max": 0.7,
+       "thin.min": 0.005,
+       "nouns": [
+        "dumbbell",
+        "barbell",
+        "kettlebell",
+        "weight plate",
+        "treadmill",
+        "exercise bike",
+        "power rack",
+        "punching bag"
+       ]
+      },
+      {
+       "id": "gear-venue-table",
+       "longest.min": 0.45,
+       "longest.max": 1,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "thin.min": 0.005,
+       "nouns": [
+        "casino table",
+        "card table",
+        "poker table",
+        "craps table",
+        "roulette table",
+        "playmat"
+       ]
       }
      ]
     },
@@ -7374,6 +7346,25 @@
       "puzzle cube",
       "pacifier",
       "sled"
+     ],
+     "children": [
+      {
+       "id": "gear-toy-game",
+       "longest.min": 0.05,
+       "longest.max": 1.2,
+       "nouns": [
+        "dice",
+        "card deck",
+        "playing card",
+        "casino chip",
+        "roulette wheel",
+        "prize wheel",
+        "wheel of fortune",
+        "chip tray",
+        "big six wheel",
+        "deck box"
+       ]
+      }
      ]
     },
     {
@@ -7437,6 +7428,19 @@
         }
        }
       }
+     ]
+    },
+    {
+     "id": "gear-trap",
+     "longest.min": 0.2,
+     "longest.max": 1.2,
+     "mat.metal": [
+      "metal-steel"
+     ],
+     "nouns": [
+      "spring",
+      "pulley",
+      "bear trap"
      ]
     }
    ]
@@ -7710,6 +7714,19 @@
         "obelisk",
         "snowman",
         "sandcastle"
+       ]
+      },
+      {
+       "id": "decor-monument-punishment",
+       "longest.min": 0.5,
+       "longest.max": 2.5,
+       "tpu.max": 5000,
+       "nouns": [
+        "gallows",
+        "gibbet",
+        "guillotine",
+        "pillory",
+        "stocks"
        ]
       }
      ]

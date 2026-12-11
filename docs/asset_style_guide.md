@@ -253,7 +253,7 @@ Parts, nouns and groups the catalogue does not record. Checked by eye.
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
 | `M24` | `kind:infra-transport-part` | `part:sail` | is | `textile-cloth:` |
 | `M25` | `kind:infra-transport-watercraft` | `mat:wood` | min | 2 |
-| `M28` | `kind:obj-equipment-pocketitem-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M28` | `kind:goods-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
 | `M35` | `kind:build-part-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
 | `M38` | `kind:build-part-wall \| kind:build-part-floor \| kind:goods-material-stone` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |

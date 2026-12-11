@@ -47,10 +47,12 @@ const SCALE_TABS = [
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
     branches: ['obj-equipment', 'obj-equipment-tool', 'actor', 'gear-venue-target', 'gear-siege', 'gear-workshop',
       'gear-science-scale', 'goods-supply', 'build-part-mechanism',
-      'goods-coin', 'goods-medicine', 'goods-scroll', 'goods-tag', 'goods-stationery'],
+      'goods-coin', 'goods-medicine', 'goods-scroll', 'goods-tag', 'goods-stationery',
+      'goods-book', 'goods-cosmetic', 'gear-trap', 'goods-supply-lock'],
   },
   { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['str', 'build', 'infra', 'gear-venue-fixture', 'gear-venue-playground',
-    'decor-sign', 'decor-wall-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain'] },
+    'decor-sign', 'decor-wall-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain',
+    'decor-monument-punishment', 'furnishing-light-campfire', 'furnishing-light-brazier', 'furnishing-fireplace'] },
   { id: 'build-part', name: 'Str part', file: 'scale-str-part.html', branches: ['build-part'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
@@ -78,7 +80,7 @@ const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-dea
   'goods-container-chest', 'goods-container-bucket', 'goods-food',
   'goods-material', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['obj-equipment-pocketitem', 'goods-coin', 'goods-medicine', 'goods-scroll', 'goods-tag', 'actor-held-key', 'goods-kitchenware', 'actor-held-utensil'];
+const SHORT_RULER_BRANCHES = ['obj-equipment-pocketitem', 'goods-coin', 'goods-medicine', 'goods-scroll', 'goods-tag', 'actor-held-key', 'goods-book', 'goods-cosmetic', 'goods-kitchenware', 'actor-held-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 
