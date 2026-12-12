@@ -679,7 +679,7 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 0.98,
+    "factor": 1.04,
     "kinds": 14
    }
   },
@@ -27597,7 +27597,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 1270
+   "count": 1285
   },
   {
    "id": "resource-food",
@@ -28130,7 +28130,7 @@
    "name": "Materials",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 509
+   "count": 524
   },
   {
    "id": "resource-materials-raw",
@@ -28214,7 +28214,7 @@
    "name": "Components",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 342
+   "count": 357
   },
   {
    "id": "resource-materials-components-textile",
@@ -28936,7 +28936,7 @@
    "name": "Gear",
    "type": "kind",
    "description": "Things a character operates where they stand. Asked in order, first yes wins: weapon or trap → combat; electronic device → electronics; machine → machine; measures or observes → measure; the rest, unpowered things for fun or sport → leisure. A leaf kind goes where most of its models land.",
-   "count": 736
+   "count": 737
   },
   {
    "id": "gear-machine",
@@ -29210,7 +29210,7 @@
    "name": "Combat",
    "type": "kind",
    "description": "Weapons and traps that stand: siege engines, cannons, turrets, traps.",
-   "count": 97
+   "count": 98
   },
   {
    "id": "gear-combat-siege",
@@ -29252,7 +29252,7 @@
    "name": "Trap",
    "type": "kind",
    "description": "Mechanism worked by hand or foot: pulley, crank, trap.",
-   "count": 7
+   "count": 8
   },
   {
    "id": "gear-combat-explosive",
@@ -29673,7 +29673,7 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 2734
+   "count": 2718
   },
   {
    "id": "build-finished",
@@ -29927,7 +29927,7 @@
    "name": "Prefab",
    "type": "kind",
    "description": "Building pieces that snap together: walls, floors, roofs, doors, stairs, roads, bridges, pipes.",
-   "count": 1386,
+   "count": 1370,
    "color": "#a8762a"
   },
   {
@@ -29998,14 +29998,14 @@
    "name": "Floor",
    "type": "kind",
    "description": "floor, ceiling",
-   "count": 148
+   "count": 147
   },
   {
    "id": "build-prefab-floor-unit",
    "name": "Unit",
    "type": "kind",
    "description": "Floor piece covering one full module of the kit grid.",
-   "count": 148
+   "count": 147
   },
   {
    "id": "build-prefab-floor-unit-wood",
@@ -30117,7 +30117,7 @@
    "name": "Pillar",
    "type": "kind",
    "description": "Upright pillar or column.",
-   "count": 108
+   "count": 93
   },
   {
    "id": "build-prefab-frame",
@@ -57084,7 +57084,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 0.59,
+   "thickRel": 2.21,
    "lint": [
     {
      "level": "warning",
@@ -57135,13 +57135,8 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 0.21,
+   "thickRel": 0.77,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.21 wants min 0.5"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -58412,7 +58407,7 @@
    "kit": "dungeon-2",
    "name": "floor-spikes",
    "hash": "58b6edc5a4",
-   "kind": "build-prefab-floor-unit",
+   "kind": "gear-combat-trap",
    "size": "m",
    "wdh": [
     1,
@@ -58449,8 +58444,13 @@
     "metal-iron-dark",
     "stone-masonry-dark"
    ],
-   "thickRel": 1.84,
+   "thickRel": 1.75,
    "lint": [
+    {
+     "level": "error",
+     "check": "mat",
+     "text": "metal needs metal-steel, has metal-iron-dark (gear-combat-trap)"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -90402,7 +90402,7 @@
    "collection": "fs-modular",
    "name": "canopy-beam-short",
    "hash": "4ea2481b87",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.061,
@@ -90436,14 +90436,17 @@
     "fs",
     "wood-light"
    ],
-   "variant": "fs-town/canopy-beam"
+   "variant": "fs-town/canopy-beam",
+   "mark": [
+    "centered"
+   ]
   },
   {
    "kit": "fs-town",
    "collection": "fs-modular",
    "name": "canopy-beam",
    "hash": "ae7b92025e",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.061,
@@ -90477,7 +90480,10 @@
     "fs",
     "wood-light"
    ],
-   "variant": "fs-town/canopy-beam"
+   "variant": "fs-town/canopy-beam",
+   "mark": [
+    "centered"
+   ]
   },
   {
    "kit": "fs-town",
@@ -94574,7 +94580,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-pillar-a",
    "hash": "abe3b0d53b",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.1,
@@ -94608,14 +94614,17 @@
     "grid-h0-5",
     "wood-dark"
    ],
-   "variant": "fs-town/stucco-support-beam-a"
+   "variant": "fs-town/stucco-support-beam-a",
+   "mark": [
+    "centered"
+   ]
   },
   {
    "kit": "fs-town",
    "collection": "fs-modular",
    "name": "stucco-support-pillar-b",
    "hash": "1884d1a840",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.1,
@@ -94649,14 +94658,17 @@
     "grid-h0-5",
     "wood-dark"
    ],
-   "variant": "fs-town/stucco-support-beam-a"
+   "variant": "fs-town/stucco-support-beam-a",
+   "mark": [
+    "centered"
+   ]
   },
   {
    "kit": "fs-town",
    "collection": "fs-modular",
    "name": "stucco-support-pillar-c",
    "hash": "56fd759c8a",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.1,
@@ -94690,7 +94702,10 @@
     "grid-h0-5",
     "wood-dark"
    ],
-   "variant": "fs-town/stucco-support-beam-a"
+   "variant": "fs-town/stucco-support-beam-a",
+   "mark": [
+    "centered"
+   ]
   },
   {
    "kit": "fs-town",
@@ -132128,7 +132143,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.09
   },
   {
    "kit": "kay-dun-1",
@@ -137820,7 +137835,7 @@
     "scale-small",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.09
   },
   {
    "kit": "kay-dun-2",
@@ -138275,7 +138290,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 4.82,
+   "thickRel": 4.9,
    "lint": [
     {
      "level": "error",
@@ -138331,7 +138346,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 4.98,
+   "thickRel": 5.07,
    "lint": [
     {
      "level": "error",
@@ -138387,7 +138402,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 3.37,
+   "thickRel": 3.43,
    "lint": [
     {
      "level": "error",
@@ -138444,7 +138459,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 5,
+   "thickRel": 5.09,
    "lint": [
     {
      "level": "error",
@@ -138501,7 +138516,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 4.9,
+   "thickRel": 4.98,
    "lint": [
     {
      "level": "error",
@@ -138558,7 +138573,7 @@
     "stone-masonry-dark"
    ],
    "variant": "kay-dun-2/floor-foundation-allsides",
-   "thickRel": 5.09,
+   "thickRel": 5.18,
    "lint": [
     {
      "level": "error",
@@ -165385,13 +165400,8 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 0.38,
+   "thickRel": 1.44,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -169902,7 +169912,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-platformer/pillar-1x1x4",
-   "thickRel": 0.88,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "warning",
@@ -171005,7 +171015,7 @@
    "collection": "kay-play",
    "name": "strut-vertical",
    "hash": "e11c4d3555",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.15,
@@ -171725,7 +171735,7 @@
     "plastic"
    ],
    "variant": "kay-proto/floor",
-   "thickRel": 0.93
+   "thickRel": 0.95
   },
   {
    "kit": "kay-proto",
@@ -171768,7 +171778,7 @@
     "stone-concrete"
    ],
    "variant": "kay-proto/floor",
-   "thickRel": 0.94
+   "thickRel": 0.95
   },
   {
    "kit": "kay-proto",
@@ -187286,7 +187296,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-arena/column",
-   "thickRel": 0.74
+   "thickRel": 0.73
   },
   {
    "kit": "ken-arena",
@@ -188700,7 +188710,7 @@
     "plastic"
    ],
    "variant": "ken-blaster/bullet-foam-tip",
-   "thickRel": 1.46
+   "thickRel": 1.47
   },
   {
    "kit": "ken-blaster",
@@ -188745,7 +188755,7 @@
     "plastic"
    ],
    "variant": "ken-blaster/bullet-foam-tip",
-   "thickRel": 1.64
+   "thickRel": 1.65
   },
   {
    "kit": "ken-blaster",
@@ -200546,7 +200556,7 @@
    "kit": "ken-factory",
    "name": "structure-high",
    "hash": "c275386511",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.136,
@@ -200591,7 +200601,7 @@
    "kit": "ken-factory",
    "name": "structure-medium",
    "hash": "82d1dffae9",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.136,
@@ -200637,7 +200647,7 @@
    "kit": "ken-factory",
    "name": "structure-short",
    "hash": "dcf87a58b0",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.136,
@@ -200682,7 +200692,7 @@
    "kit": "ken-factory",
    "name": "structure-tall",
    "hash": "d9a95cae9f",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.136,
@@ -200728,7 +200738,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-high",
    "hash": "9bd999e3d1",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.136,
@@ -200792,7 +200802,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-medium",
    "hash": "9dbd90ea5f",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.136,
@@ -200857,7 +200867,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-short",
    "hash": "a616250984",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.136,
@@ -200905,7 +200915,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-tall",
    "hash": "822907e7aa",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.136,
@@ -240616,7 +240626,7 @@
     "ken",
     "stone-concrete"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.95
   },
   {
    "kit": "ken-skate",
@@ -246433,7 +246443,7 @@
     "space"
    ],
    "variant": "ken-station/balcony-floor",
-   "thickRel": 1.09
+   "thickRel": 1.11
   },
   {
    "kit": "ken-station",
@@ -246476,7 +246486,7 @@
     "metal-steel",
     "space"
    ],
-   "thickRel": 1
+   "thickRel": 1.02
   },
   {
    "kit": "ken-station",
@@ -246520,7 +246530,7 @@
     "space"
    ],
    "variant": "ken-station/balcony-floor",
-   "thickRel": 1.28
+   "thickRel": 1.3
   },
   {
    "kit": "ken-station",
@@ -247839,7 +247849,7 @@
     "space"
    ],
    "variant": "ken-station/floor",
-   "thickRel": 0.94
+   "thickRel": 0.96
   },
   {
    "kit": "ken-station",
@@ -247885,7 +247895,7 @@
     "space"
    ],
    "variant": "ken-station/floor",
-   "thickRel": 0.94
+   "thickRel": 0.96
   },
   {
    "kit": "ken-station",
@@ -255686,7 +255696,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-town/pillar-stone",
-   "thickRel": 1.48
+   "thickRel": 1.47
   },
   {
    "kit": "ken-town",
@@ -286651,7 +286661,7 @@
     "metal-gold",
     "pickup"
    ],
-   "thickRel": 1.69
+   "thickRel": 1.7
   },
   {
    "kit": "m3-base",
@@ -300040,7 +300050,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/greek-column-01",
-   "thickRel": 1.04
+   "thickRel": 1.03
   },
   {
    "kit": "m3-base",
@@ -300081,7 +300091,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/greek-column-01",
-   "thickRel": 1.07
+   "thickRel": 1.06
   },
   {
    "kit": "m3-base",
@@ -318548,7 +318558,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.13
   },
   {
    "kit": "m3-base",
@@ -335009,7 +335019,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.12
   },
   {
    "kit": "pm-store",
@@ -345550,7 +345560,7 @@
     "scale-big",
     "stone-masonry-dark"
    ],
-   "thickRel": 1.11
+   "thickRel": 1.1
   },
   {
    "kit": "quat-dun-1",
@@ -348398,7 +348408,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.49
+   "thickRel": 1.5
   },
   {
    "kit": "quat-essentials",
@@ -363019,7 +363029,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.53,
+   "thickRel": 0.52,
    "lint": [
     {
      "level": "warning",
@@ -364103,7 +364113,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.85
   },
   {
    "kit": "quat-megakit",
@@ -364147,7 +364157,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.85
   },
   {
    "kit": "quat-megakit",
@@ -364192,7 +364202,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.85
   },
   {
    "kit": "quat-megakit",
@@ -364233,7 +364243,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.91
   },
   {
    "kit": "quat-megakit",
@@ -364415,7 +364425,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.75
+   "thickRel": 0.76
   },
   {
    "kit": "quat-megakit",
@@ -364457,7 +364467,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.93
   },
   {
    "kit": "quat-megakit",
@@ -364500,7 +364510,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.85
   },
   {
    "kit": "quat-megakit",
@@ -364720,7 +364730,7 @@
     "space"
    ],
    "variant": "quat-megakit/platform-window-wide",
-   "thickRel": 1.16
+   "thickRel": 1.18
   },
   {
    "kit": "quat-megakit",
@@ -364769,7 +364779,7 @@
     "space"
    ],
    "variant": "quat-megakit/platform-window-wide",
-   "thickRel": 0.84
+   "thickRel": 0.86
   },
   {
    "kit": "quat-megakit",
@@ -379831,13 +379841,8 @@
     "qua"
    ],
    "variant": "quat-ruins/bear-trap-closed",
-   "thickRel": 0.25,
+   "thickRel": 0.93,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.25 wants min 0.5"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -379884,13 +379889,8 @@
     "qua"
    ],
    "variant": "quat-ruins/bear-trap-closed",
-   "thickRel": 0.25,
+   "thickRel": 0.94,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.25 wants min 0.5"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -380316,7 +380316,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-ruins/column-round",
-   "thickRel": 1.38,
+   "thickRel": 1.37,
    "lint": [
     {
      "level": "warning",
@@ -380364,7 +380364,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.35,
+   "thickRel": 1.34,
    "lint": [
     {
      "level": "warning",
@@ -389767,13 +389767,8 @@
     "reset"
    ],
    "variant": "quat-survival/bear-trap-anim",
-   "thickRel": 0.26,
+   "thickRel": 0.97,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.26 wants min 0.5"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -389821,13 +389816,8 @@
     "tba"
    ],
    "variant": "quat-survival/bear-trap-anim",
-   "thickRel": 0.28,
+   "thickRel": 1.03,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.28 wants min 0.5"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -403629,7 +403619,7 @@
     "scale-big",
     "wood-dark"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.07
   },
   {
    "kit": "rgp-asia",
@@ -416562,7 +416552,7 @@
    "collection": "rgp",
    "name": "beam",
    "hash": "69e73c4ba1",
-   "kind": "build-prefab-pillar",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.076,
@@ -416596,14 +416586,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.37,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.37 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.85
   },
   {
    "kit": "rgp-vintage",
@@ -426305,7 +426288,7 @@
     "stone-masonry-dark",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.11,
+   "thickRel": 1.13,
    "lint": [
     {
      "level": "warning",
@@ -426359,7 +426342,7 @@
     "stone-masonry-dark",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.99,
+   "thickRel": 2.02,
    "lint": [
     {
      "level": "warning",
@@ -465107,7 +465090,7 @@
     "wizp"
    ],
    "variant": "wizp-asia/pillar-b",
-   "thickRel": 0.94,
+   "thickRel": 0.93,
    "lint": [
     {
      "level": "warning",
@@ -465210,7 +465193,7 @@
     "wizp"
    ],
    "variant": "wizp-asia/pillar-a",
-   "thickRel": 0.92
+   "thickRel": 0.91
   },
   {
    "kit": "wizp-asia",
@@ -468563,7 +468546,7 @@
     "wizp"
    ],
    "variant": "wizp-grave/column-short",
-   "thickRel": 0.93
+   "thickRel": 0.92
   },
   {
    "kit": "wizp-grave",
