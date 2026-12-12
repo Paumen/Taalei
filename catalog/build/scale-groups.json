@@ -4457,13 +4457,14 @@
   ]
  },
  {
-  "slug": "resource-materials-raw-metal",
-  "name": "Resource › Materials › Raw › Metal",
+  "slug": "resource-materials-raw-metal-bar",
+  "name": "Resource › Materials › Raw › Metal › Bar",
   "category": "obj-gen",
+  "byLongest": true,
   "limits": {
    "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30,
+   "longest.min": 0.4,
+   "longest.max": 0.8,
    "tpu.max": 5000
   },
   "items": [
@@ -71479,13 +71480,14 @@
   ]
  },
  {
-  "slug": "resource-materials-components",
-  "name": "Resource › Materials › Components",
+  "slug": "resource-materials-components-beam",
+  "name": "Resource › Materials › Components › Beam",
   "category": "obj-equip",
+  "byLongest": true,
   "limits": {
    "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
+   "longest.min": 0.5,
+   "longest.max": 2
   },
   "items": [
    {
@@ -71568,6 +71570,56 @@
     ],
     "colors": [
      "#7a8491"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "resource-materials-components-vehicle",
+  "name": "Resource › Materials › Components › Vehicle",
+  "category": "obj-equip",
+  "byLongest": true,
+  "limits": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 2
+  },
+  "items": [
+   {
+    "slug": "m3-base",
+    "model": "propeller-01",
+    "hash": "9e3e2c6cc3",
+    "wdh": [
+     0.35,
+     0.08,
+     0.3
+    ],
+    "tags": [
+     "m3",
+     "metal-iron-mid"
+    ],
+    "colors": [
+     "#59534e"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "ship-wheel",
+    "hash": "9e412f6bc0",
+    "wdh": [
+     0.65,
+     0.04,
+     0.65
+    ],
+    "tags": [
+     "m3",
+     "sailing",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#713e14",
+     "#9e6d44"
     ]
    }
   ]
@@ -72073,6 +72125,74 @@
   ]
  },
  {
+  "slug": "resource-materials-components-mechanical-hydrant",
+  "name": "Resource › Materials › Components › Mechanical › Hydrant",
+  "category": "obj-equip",
+  "byLongest": true,
+  "limits": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.45,
+   "tpu.max": 5000
+  },
+  "items": [
+   {
+    "slug": "kay-city",
+    "model": "fire-hydrant",
+    "hash": "225cca4968",
+    "wdh": [
+     0.2,
+     0.2,
+     0.35
+    ],
+    "tags": [
+     "kay",
+     "metal-steel",
+     "special"
+    ],
+    "colors": [
+     "#7a3525"
+    ]
+   },
+   {
+    "slug": "kay-mixed",
+    "model": "fire-hydrant",
+    "hash": "33cbbf92c8",
+    "wdh": [
+     0.2,
+     0.2,
+     0.35
+    ],
+    "tags": [
+     "kay",
+     "metal-iron-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a3525"
+    ]
+   },
+   {
+    "slug": "quat-apocalypse",
+    "model": "fire-hydrant",
+    "hash": "cc128da379",
+    "wdh": [
+     0.25,
+     0.2,
+     0.4
+    ],
+    "tags": [
+     "metal-steel",
+     "qua"
+    ],
+    "colors": [
+     "#7a3525",
+     "#7a8491"
+    ]
+   }
+  ]
+ },
+ {
   "slug": "resource-materials-components-mechanical-wheel-tire",
   "name": "Resource › Materials › Components › Mechanical › Wheel › Tire",
   "category": "obj-equip",
@@ -72137,74 +72257,6 @@
     ],
     "colors": [
      "#59534e",
-     "#7a8491"
-    ]
-   }
-  ]
- },
- {
-  "slug": "resource-materials-components-plumbing-hydrant",
-  "name": "Resource › Materials › Components › Plumbing › Hydrant",
-  "category": "obj-equip",
-  "byLongest": true,
-  "limits": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.45,
-   "tpu.max": 5000
-  },
-  "items": [
-   {
-    "slug": "kay-city",
-    "model": "fire-hydrant",
-    "hash": "225cca4968",
-    "wdh": [
-     0.2,
-     0.2,
-     0.35
-    ],
-    "tags": [
-     "kay",
-     "metal-steel",
-     "special"
-    ],
-    "colors": [
-     "#7a3525"
-    ]
-   },
-   {
-    "slug": "kay-mixed",
-    "model": "fire-hydrant",
-    "hash": "33cbbf92c8",
-    "wdh": [
-     0.2,
-     0.2,
-     0.35
-    ],
-    "tags": [
-     "kay",
-     "metal-iron-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a3525"
-    ]
-   },
-   {
-    "slug": "quat-apocalypse",
-    "model": "fire-hydrant",
-    "hash": "cc128da379",
-    "wdh": [
-     0.25,
-     0.2,
-     0.4
-    ],
-    "tags": [
-     "metal-steel",
-     "qua"
-    ],
-    "colors": [
-     "#7a3525",
      "#7a8491"
     ]
    }
@@ -72863,6 +72915,99 @@
   ]
  },
  {
+  "slug": "resource-materials-components-mechanical-grate",
+  "name": "Resource › Materials › Components › Mechanical › Grate",
+  "category": "obj-equip",
+  "byLongest": true,
+  "limits": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.7
+  },
+  "items": [
+   {
+    "slug": "m3-base",
+    "model": "cast-iron-tree-grate-01",
+    "hash": "9ccced3135",
+    "wdh": [
+     0.65,
+     0.65,
+     0.03
+    ],
+    "tags": [
+     "m3",
+     "metal-iron-dark"
+    ],
+    "colors": [
+     "#3a3e4b"
+    ]
+   },
+   {
+    "slug": "quat-megakit",
+    "model": "vent-big",
+    "hash": "c10756a5b8",
+    "wdh": [
+     0.75,
+     0.45,
+     0.03
+    ],
+    "tags": [
+     "metal-steel",
+     "modern",
+     "plastic",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#59534e",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "quat-megakit",
+    "model": "vent-small",
+    "hash": "4e13ca8c8d",
+    "wdh": [
+     0.35,
+     0.3,
+     0.02
+    ],
+    "tags": [
+     "metal-steel",
+     "modern",
+     "plastic",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#59534e",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "quat-megakit",
+    "model": "vent-wide",
+    "hash": "d8fc47f1a9",
+    "wdh": [
+     0.7,
+     0.15,
+     0.04
+    ],
+    "tags": [
+     "metal-steel",
+     "modern",
+     "plastic",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#59534e",
+     "#7a8491"
+    ]
+   }
+  ]
+ },
+ {
   "slug": "resource-materials-components-mechanical-spring",
   "name": "Resource › Materials › Components › Mechanical › Spring",
   "category": "obj-equip",
@@ -72947,98 +73092,6 @@
      "metal-steel"
     ],
     "colors": [
-     "#7a8491"
-    ]
-   }
-  ]
- },
- {
-  "slug": "resource-materials-components-plumbing-grate",
-  "name": "Resource › Materials › Components › Plumbing › Grate",
-  "category": "obj-equip",
-  "limits": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.7
-  },
-  "items": [
-   {
-    "slug": "m3-base",
-    "model": "cast-iron-tree-grate-01",
-    "hash": "9ccced3135",
-    "wdh": [
-     0.65,
-     0.65,
-     0.03
-    ],
-    "tags": [
-     "m3",
-     "metal-iron-dark"
-    ],
-    "colors": [
-     "#3a3e4b"
-    ]
-   },
-   {
-    "slug": "quat-megakit",
-    "model": "vent-big",
-    "hash": "c10756a5b8",
-    "wdh": [
-     0.75,
-     0.45,
-     0.03
-    ],
-    "tags": [
-     "metal-steel",
-     "modern",
-     "plastic",
-     "qua",
-     "space"
-    ],
-    "colors": [
-     "#59534e",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "quat-megakit",
-    "model": "vent-small",
-    "hash": "4e13ca8c8d",
-    "wdh": [
-     0.35,
-     0.3,
-     0.02
-    ],
-    "tags": [
-     "metal-steel",
-     "modern",
-     "plastic",
-     "qua",
-     "space"
-    ],
-    "colors": [
-     "#59534e",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "quat-megakit",
-    "model": "vent-wide",
-    "hash": "d8fc47f1a9",
-    "wdh": [
-     0.7,
-     0.15,
-     0.04
-    ],
-    "tags": [
-     "metal-steel",
-     "modern",
-     "plastic",
-     "qua",
-     "space"
-    ],
-    "colors": [
-     "#59534e",
      "#7a8491"
     ]
    }
@@ -85768,305 +85821,6 @@
     "colors": [
      "#7a8491",
      "#f1a63b"
-    ]
-   }
-  ]
- },
- {
-  "slug": "resource-materials-components-mechanical",
-  "name": "Resource › Materials › Components › Mechanical",
-  "category": "obj-equip",
-  "byLongest": true,
-  "limits": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 2
-  },
-  "items": [
-   {
-    "slug": "ken-factory",
-    "model": "crane-lift",
-    "hash": "02dda22391",
-    "wdh": [
-     0.4,
-     0.4,
-     1.45
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "tba"
-    ],
-    "colors": [
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "crane-magnet",
-    "hash": "a85e80f4b3",
-    "wdh": [
-     0.4,
-     0.4,
-     0.5
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "tba"
-    ],
-    "colors": [
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "crane",
-    "hash": "29b6655c6e",
-    "wdh": [
-     1.1,
-     2.15,
-     2.05
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "tba"
-    ],
-    "colors": [
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "hopper-high-round",
-    "hash": "1d185e9261",
-    "wdh": [
-     0.65,
-     0.65,
-     0.85
-    ],
-    "tags": [
-     "ken",
-     "metal-steel"
-    ],
-    "colors": [
-     "#1564a4",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "hopper-high-square",
-    "hash": "958f5c0c6c",
-    "wdh": [
-     0.65,
-     0.65,
-     0.85
-    ],
-    "tags": [
-     "ken",
-     "metal-steel"
-    ],
-    "colors": [
-     "#1564a4",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "hopper-round",
-    "hash": "c47d43767a",
-    "wdh": [
-     0.65,
-     0.65,
-     0.6
-    ],
-    "tags": [
-     "ken",
-     "metal-steel"
-    ],
-    "colors": [
-     "#1564a4",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "hopper-square",
-    "hash": "400c389807",
-    "wdh": [
-     0.65,
-     0.65,
-     0.6
-    ],
-    "tags": [
-     "ken",
-     "metal-steel"
-    ],
-    "colors": [
-     "#1564a4",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "piston-round",
-    "hash": "ba0fa9a79e",
-    "wdh": [
-     0.6,
-     0.6,
-     0.6
-    ],
-    "tags": [
-     "ken",
-     "metal-steel"
-    ],
-    "colors": [
-     "#1564a4",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "piston-square",
-    "hash": "454c975d90",
-    "wdh": [
-     0.6,
-     0.6,
-     0.6
-    ],
-    "tags": [
-     "ken",
-     "metal-steel"
-    ],
-    "colors": [
-     "#1564a4",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "piston-thin-round",
-    "hash": "77607c7fdf",
-    "wdh": [
-     0.3,
-     0.3,
-     0.6
-    ],
-    "tags": [
-     "ken",
-     "metal-steel"
-    ],
-    "colors": [
-     "#1564a4",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "piston-thin-square",
-    "hash": "5cb3733736",
-    "wdh": [
-     0.3,
-     0.3,
-     0.6
-    ],
-    "tags": [
-     "ken",
-     "metal-steel"
-    ],
-    "colors": [
-     "#1564a4",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "robot-arm-a",
-    "hash": "f7802fccc4",
-    "wdh": [
-     0.6,
-     0.6,
-     1.85
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "tba"
-    ],
-    "colors": [
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "robot-arm-b",
-    "hash": "30a5c0a4e2",
-    "wdh": [
-     0.6,
-     0.6,
-     1.75
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "tba"
-    ],
-    "colors": [
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "propeller-01",
-    "hash": "9e3e2c6cc3",
-    "wdh": [
-     0.35,
-     0.08,
-     0.3
-    ],
-    "tags": [
-     "m3",
-     "metal-iron-mid"
-    ],
-    "colors": [
-     "#59534e"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "ship-wheel",
-    "hash": "9e412f6bc0",
-    "wdh": [
-     0.65,
-     0.04,
-     0.65
-    ],
-    "tags": [
-     "m3",
-     "sailing",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#713e14",
-     "#9e6d44"
     ]
    }
   ]
@@ -106551,6 +106305,268 @@
   ]
  },
  {
+  "slug": "gear-machine-factory",
+  "name": "Gear › Machine › Factory",
+  "category": "str-gen",
+  "limits": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 3,
+   "tpu.max": 5000
+  },
+  "items": [
+   {
+    "slug": "ken-factory",
+    "model": "crane-lift",
+    "hash": "02dda22391",
+    "wdh": [
+     0.4,
+     0.4,
+     1.45
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "tba"
+    ],
+    "colors": [
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "crane-magnet",
+    "hash": "a85e80f4b3",
+    "wdh": [
+     0.4,
+     0.4,
+     0.5
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "tba"
+    ],
+    "colors": [
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "crane",
+    "hash": "29b6655c6e",
+    "wdh": [
+     1.1,
+     2.15,
+     2.05
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "tba"
+    ],
+    "colors": [
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "hopper-high-round",
+    "hash": "1d185e9261",
+    "wdh": [
+     0.65,
+     0.65,
+     0.85
+    ],
+    "tags": [
+     "ken",
+     "metal-steel"
+    ],
+    "colors": [
+     "#1564a4",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "hopper-high-square",
+    "hash": "958f5c0c6c",
+    "wdh": [
+     0.65,
+     0.65,
+     0.85
+    ],
+    "tags": [
+     "ken",
+     "metal-steel"
+    ],
+    "colors": [
+     "#1564a4",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "hopper-round",
+    "hash": "c47d43767a",
+    "wdh": [
+     0.65,
+     0.65,
+     0.6
+    ],
+    "tags": [
+     "ken",
+     "metal-steel"
+    ],
+    "colors": [
+     "#1564a4",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "hopper-square",
+    "hash": "400c389807",
+    "wdh": [
+     0.65,
+     0.65,
+     0.6
+    ],
+    "tags": [
+     "ken",
+     "metal-steel"
+    ],
+    "colors": [
+     "#1564a4",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "piston-round",
+    "hash": "ba0fa9a79e",
+    "wdh": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "tags": [
+     "ken",
+     "metal-steel"
+    ],
+    "colors": [
+     "#1564a4",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "piston-square",
+    "hash": "454c975d90",
+    "wdh": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "tags": [
+     "ken",
+     "metal-steel"
+    ],
+    "colors": [
+     "#1564a4",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "piston-thin-round",
+    "hash": "77607c7fdf",
+    "wdh": [
+     0.3,
+     0.3,
+     0.6
+    ],
+    "tags": [
+     "ken",
+     "metal-steel"
+    ],
+    "colors": [
+     "#1564a4",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "piston-thin-square",
+    "hash": "5cb3733736",
+    "wdh": [
+     0.3,
+     0.3,
+     0.6
+    ],
+    "tags": [
+     "ken",
+     "metal-steel"
+    ],
+    "colors": [
+     "#1564a4",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "robot-arm-a",
+    "hash": "f7802fccc4",
+    "wdh": [
+     0.6,
+     0.6,
+     1.85
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "tba"
+    ],
+    "colors": [
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "robot-arm-b",
+    "hash": "30a5c0a4e2",
+    "wdh": [
+     0.6,
+     0.6,
+     1.75
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "tba"
+    ],
+    "colors": [
+     "#7a8491",
+     "#f1a63b"
+    ]
+   }
+  ]
+ },
+ {
   "slug": "infra-barrier-traffic-cone",
   "name": "Infra › Barrier › Traffic › Cone",
   "category": "str-gen",
@@ -116548,8 +116564,8 @@
   ]
  },
  {
-  "slug": "resource-materials-components-plumbing-pipe",
-  "name": "Resource › Materials › Components › Plumbing › Pipe",
+  "slug": "resource-materials-components-pipe",
+  "name": "Resource › Materials › Components › Pipe",
   "category": "str-gen",
   "byLongest": true,
   "limits": {
@@ -117017,24 +117033,6 @@
     ],
     "colors": [
      "#66852a"
-    ]
-   },
-   {
-    "slug": "quat-cyberpunk",
-    "model": "pipe",
-    "hash": "37e13fa2fa",
-    "wdh": [
-     0.9,
-     0.25,
-     0.1
-    ],
-    "tags": [
-     "modern",
-     "plastic",
-     "qua"
-    ],
-    "colors": [
-     "#f1a63b"
     ]
    },
    {

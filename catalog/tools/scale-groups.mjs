@@ -50,7 +50,7 @@ const SCALE_TABS = [
       'resource-currency', 'resource-knowledge', 'resource-consumable', 'sweep',
       'gear-combat-trap'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-machine', 'build-prefab-road', 'build-prefab-path', 'build-prefab-track', 'build-prefab-bridge', 'build-finished-structure-mine', 'resource-materials-components-plumbing-pipe', 'gear-leisure-playground',
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-machine', 'build-prefab-road', 'build-prefab-path', 'build-prefab-track', 'build-prefab-bridge', 'build-finished-structure-mine', 'resource-materials-components-pipe', 'gear-leisure-playground',
     'decor-wall-sign', 'decor-wall-banner', 'decor-standing-monument-plinth', 'decor-standing-monument-totem', 'decor-standing-monument-altar', 'decor-standing-monument-grave', 'decor-standing-monument-fountain', 'build-interior-fireplace'] },
   { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['build-prefab'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },

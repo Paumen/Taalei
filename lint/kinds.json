@@ -1871,11 +1871,7 @@
          "band.special-organic": [
           "tan"
          ],
-         "nouns": [
-          "i-beam",
-          "steel beam",
-          "metal twist"
-         ],
+         "nouns": [],
          "children": [
           {
            "id": "resource-materials-raw-metal-ingot",
@@ -1893,6 +1889,19 @@
            "nouns": [
             "nugget",
             "ore lump"
+           ]
+          },
+          {
+           "id": "resource-materials-raw-metal-bar",
+           "longest.min": 0.4,
+           "longest.max": 0.8,
+           "nouns": [
+            "metal bar",
+            "rod",
+            "metal twist",
+            "i-beam",
+            "steel beam",
+            "steel profile"
            ]
           }
          ]
@@ -2001,18 +2010,24 @@
           "cut block",
           "breeze block"
          ]
+        },
+        {
+         "id": "resource-materials-raw-scrap",
+         "longest.min": 0.3,
+         "longest.max": 1.2,
+         "thin.min": 0.005,
+         "nouns": [
+          "scrap",
+          "scrap pile",
+          "parts pile",
+          "junk"
+         ]
         }
        ]
       },
       {
        "id": "resource-materials-components",
-       "nouns": [
-        "beam",
-        "strut",
-        "bracing",
-        "support beam",
-        "truss"
-       ],
+       "nouns": [],
        "children": [
         {
          "id": "resource-materials-components-textile",
@@ -2067,7 +2082,9 @@
           "dial",
           "button (fitting)",
           "newel cap",
-          "finial"
+          "finial",
+          "valve wheel",
+          "grab handle"
          ],
          "children": [
           {
@@ -2165,55 +2182,6 @@
          ]
         },
         {
-         "id": "resource-materials-components-plumbing",
-         "longest.min": 0.4,
-         "longest.max": 0.7,
-         "thin.min": 0.005,
-         "nouns": [
-          "valve wheel",
-          "pipe holder"
-         ],
-         "children": [
-          {
-           "id": "resource-materials-components-plumbing-pipe",
-           "longest.min": 0.4,
-           "longest.max": 1.2,
-           "tpu.max": 5000,
-           "nouns": [
-            "pipe",
-            "pipe section",
-            "pipe valve"
-           ]
-          },
-          {
-           "id": "resource-materials-components-plumbing-hydrant",
-           "longest.min": 0.3,
-           "longest.max": 0.45,
-           "tpu.max": 5000,
-           "nouns": [
-            "fire hydrant",
-            "hydrant"
-           ]
-          },
-          {
-           "id": "resource-materials-components-plumbing-grate",
-           "nouns": [
-            "drain cover",
-            "grate",
-            "vent",
-            "tree grate"
-           ]
-          },
-          {
-           "id": "resource-materials-components-plumbing-tap",
-           "nouns": [
-            "tap",
-            "faucet"
-           ]
-          }
-         ]
-        },
-        {
          "id": "resource-materials-components-electrical",
          "longest.min": 0.15,
          "longest.max": 1.4,
@@ -2274,11 +2242,7 @@
          "longest.max": 2,
          "thin.min": 0.005,
          "nouns": [
-          "gasket",
-          "piston",
-          "propeller",
-          "scope",
-          "silencer"
+          "gasket"
          ],
          "children": [
           {
@@ -2344,7 +2308,104 @@
             "spring",
             "spring pad"
            ]
+          },
+          {
+           "id": "resource-materials-components-mechanical-hydrant",
+           "longest.min": 0.3,
+           "longest.max": 0.45,
+           "tpu.max": 5000,
+           "nouns": [
+            "fire hydrant",
+            "hydrant"
+           ]
+          },
+          {
+           "id": "resource-materials-components-mechanical-grate",
+           "longest.min": 0.4,
+           "longest.max": 0.7,
+           "nouns": [
+            "drain cover",
+            "grate",
+            "vent",
+            "tree grate"
+           ]
+          },
+          {
+           "id": "resource-materials-components-mechanical-tap",
+           "longest.min": 0.4,
+           "longest.max": 0.7,
+           "nouns": [
+            "tap",
+            "faucet"
+           ]
           }
+         ]
+        },
+        {
+         "id": "resource-materials-components-pipe",
+         "longest.min": 0.4,
+         "longest.max": 1.2,
+         "tpu.max": 5000,
+         "thin.min": 0.005,
+         "nouns": [
+          "pipe",
+          "pipe section",
+          "pipe valve",
+          "pipe holder",
+          "pipe stack",
+          "pipe run"
+         ]
+        },
+        {
+         "id": "resource-materials-components-beam",
+         "longest.min": 0.5,
+         "longest.max": 2,
+         "thin.min": 0.005,
+         "nouns": [
+          "beam",
+          "post (timber)",
+          "pillar (timber)",
+          "brace",
+          "strut",
+          "support beam"
+         ]
+        },
+        {
+         "id": "resource-materials-components-vehicle",
+         "longest.min": 0.1,
+         "longest.max": 2,
+         "thin.min": 0.005,
+         "nouns": [
+          "car part",
+          "bumper",
+          "car door",
+          "axle",
+          "spoiler",
+          "digger bucket",
+          "propeller",
+          "ship wheel",
+          "helm"
+         ]
+        },
+        {
+         "id": "resource-materials-components-gun",
+         "longest.min": 0.05,
+         "longest.max": 0.6,
+         "thin.min": 0.005,
+         "nouns": [
+          "scope",
+          "silencer",
+          "gun part"
+         ]
+        },
+        {
+         "id": "resource-materials-components-kitbash",
+         "longest.min": 0.1,
+         "longest.max": 2,
+         "thin.min": 0.005,
+         "nouns": [
+          "kitbash",
+          "greeble"
          ]
         }
        ]
@@ -3726,6 +3787,15 @@
         "coin changer",
         "token changer",
         "gacha machine"
+       ]
+      },
+      {
+       "id": "gear-machine-factory",
+       "nouns": [
+        "robot arm",
+        "crane (factory)",
+        "piston",
+        "hopper"
        ]
       }
      ]
@@ -5440,7 +5510,10 @@
        "nouns": [
         "frame",
         "framework",
-        "structure (open)"
+        "structure (open)",
+        "truss",
+        "steel support",
+        "bracing"
        ],
        "children": [
         {
