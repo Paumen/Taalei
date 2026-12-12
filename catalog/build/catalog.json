@@ -5999,8 +5999,8 @@
     "none": 6
    },
    "kitCheck": {
-    "factor": 0.96,
-    "kinds": 63
+    "factor": 0.97,
+    "kinds": 64
    }
   },
   {
@@ -26952,7 +26952,7 @@
    "name": "Actor",
    "type": "kind",
    "description": "Characters, what they wear and what they hold in hand.",
-   "count": 1032,
+   "count": 1036,
    "color": "#8a6fb0"
   },
   {
@@ -26988,7 +26988,7 @@
    "name": "Held",
    "type": "kind",
    "description": "",
-   "count": 835
+   "count": 839
   },
   {
    "id": "actor-held-weapon",
@@ -27387,7 +27387,7 @@
    "name": "Craft",
    "type": "kind",
    "description": "magnet",
-   "count": 112
+   "count": 116
   },
   {
    "id": "actor-held-craft-brush",
@@ -27435,8 +27435,8 @@
    "id": "actor-held-craft-blade",
    "name": "Blade",
    "type": "kind",
-   "description": "knife (tool), carving knife, craft knife, razor blade, sickle",
-   "count": 7
+   "description": "knife (tool), carving knife, craft knife, razor blade, sickle, scissors",
+   "count": 9
   },
   {
    "id": "actor-held-craft-shaping",
@@ -31397,7 +31397,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted; now stationery.",
-   "count": 75
+   "count": 71
   },
   {
    "id": "pirate",
@@ -50262,7 +50262,7 @@
     "metal-steel",
     "wood-light"
    ],
-   "thickRel": 1.79
+   "thickRel": 3.08
   },
   {
    "kit": "avra-weapons",
@@ -99357,7 +99357,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.89
   },
   {
    "kit": "household",
@@ -183001,7 +183001,7 @@
     "metal-steel",
     "wood-light"
    ],
-   "thickRel": 1.29
+   "thickRel": 2.22
   },
   {
    "kit": "kay-tools",
@@ -183728,7 +183728,7 @@
    "collection": "kay-rpg",
    "name": "scissors",
    "hash": "c0a4462ca7",
-   "kind": "sweep",
+   "kind": "actor-held-craft-blade",
    "size": "s",
    "wdh": [
     0.138,
@@ -183765,7 +183765,7 @@
     "tba",
     "wood-light"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.98
   },
   {
    "kit": "kay-tools",
@@ -183892,7 +183892,7 @@
     "wood-light"
    ],
    "variant": "kay-tools/screwdriver-a-long",
-   "thickRel": 2.14
+   "thickRel": 2.15
   },
   {
    "kit": "kay-tools",
@@ -184028,7 +184028,7 @@
     "wood-light"
    ],
    "variant": "kay-tools/screwdriver-a-long",
-   "thickRel": 2.08
+   "thickRel": 2.09
   },
   {
    "kit": "kay-tools",
@@ -279487,14 +279487,7 @@
     "metal-steel",
     "wood-light"
    ],
-   "thickRel": 0.35,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.35 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.6
   },
   {
    "kit": "lpa-weapons",
@@ -293348,7 +293341,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.88
+   "thickRel": 4.95
   },
   {
    "kit": "m3-base",
@@ -313103,7 +313096,7 @@
      }
     }
    ],
-   "thickRel": 0.53,
+   "thickRel": 0.92,
    "lint": [
     {
      "level": "warning",
@@ -322663,14 +322656,7 @@
     "metal-steel",
     "wood-light"
    ],
-   "thickRel": 0.38,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.65
   },
   {
    "kit": "m3-base",
@@ -323305,7 +323291,7 @@
    "kit": "m3-base",
    "name": "wax-melting-spoon",
    "hash": "a56f72d4a5",
-   "kind": "sweep",
+   "kind": "actor-held-craft",
    "size": "s",
    "wdh": [
     0.058,
@@ -323342,13 +323328,20 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.47
+   "thickRel": 0.9,
+   "lint": [
+    {
+     "level": "error",
+     "check": "mat",
+     "text": "wood needs wood-light, has wood-mid (actor-held-craft)"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "wax-seal-stamp",
    "hash": "b43c5d28f1",
-   "kind": "sweep",
+   "kind": "actor-held-craft",
    "size": "s",
    "wdh": [
     0.046,
@@ -323385,7 +323378,19 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 2.56
+   "thickRel": 1.57,
+   "lint": [
+    {
+     "level": "error",
+     "check": "mat",
+     "text": "wood needs wood-light, has wood-mid (actor-held-craft)"
+    },
+    {
+     "level": "error",
+     "check": "mat",
+     "text": "metal needs metal-steel, has metal-gold (actor-held-craft)"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -400930,7 +400935,7 @@
     "rey",
     "wood-light"
    ],
-   "thickRel": 2.02
+   "thickRel": 3.47
   },
   {
    "kit": "rey-studio",
@@ -442954,7 +442959,7 @@
    "kit": "styloo-school",
    "name": "scissors",
    "hash": "62436801b6",
-   "kind": "sweep",
+   "kind": "actor-held-craft-blade",
    "size": "s",
    "wdh": [
     0.117,
@@ -442991,7 +442996,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.95
+   "thickRel": 1
   },
   {
    "kit": "styloo-school",
