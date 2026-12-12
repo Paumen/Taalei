@@ -318,7 +318,7 @@ const SIZES = {
   'infra-barrier-traffic': 1.2,
   'infra-barrier-traffic-cone': 0.7,
   'infra-barrier-traffic-jersey': 2,
-  'infra-barrier-traffic-sawhorse': 1.5,
+  'infra-barrier-traffic-barricade': 1.5,
   'build-finished-military-barracks': 9,
   'build-finished-religious-church': 12,
   'build-finished-religious-crypt': 3,
