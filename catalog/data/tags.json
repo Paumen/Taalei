@@ -19031,10 +19031,7 @@
     "cooking-assets/rice-cooker",
     "isa-bakery/stand-mixer-anim",
     "isa-bakery/stand-mixer",
-    "sq-fastfood/fryer-bank",
-    "lpa-home/dishwasher",
-    "cooking-assets/toaster-oven",
-    "cooking-assets/electric-oven"
+    "cooking-assets/toaster-oven"
    ]
   },
   {
@@ -19066,7 +19063,7 @@
    ]
   },
   {
-   "id": "gear-machine-appliance-kitchen-microwave",
+   "id": "building-loose-microwave",
    "name": "Microwave",
    "type": "kind",
    "description": "microwave",
@@ -19079,7 +19076,7 @@
    ]
   },
   {
-   "id": "gear-machine-appliance-laundry",
+   "id": "building-loose-laundry",
    "name": "Laundry",
    "type": "kind",
    "description": "Washing machine or dryer, single or stacked.",
@@ -21825,7 +21822,7 @@
    "models": []
   },
   {
-   "id": "gear-measure-clock",
+   "id": "building-loose-clock",
    "name": "Clock",
    "type": "kind",
    "description": "clock, alarm clock, wall clock, grandfather clock",
@@ -21835,7 +21832,7 @@
    ]
   },
   {
-   "id": "gear-measure-clock-wall",
+   "id": "building-loose-clock-wall",
    "name": "Wall clock",
    "type": "kind",
    "description": "wall clock",
@@ -21846,7 +21843,7 @@
    ]
   },
   {
-   "id": "gear-measure-clock-table",
+   "id": "building-loose-clock-table",
    "name": "Table clock",
    "type": "kind",
    "description": "alarm clock",
@@ -23011,7 +23008,7 @@
    "models": []
   },
   {
-   "id": "gear-machine-appliance-extractor",
+   "id": "building-fixed-extractor",
    "name": "Extractor",
    "type": "kind",
    "description": "Hood that draws cooking fumes away above a stove: extractor hood, range hood.",
@@ -23089,7 +23086,7 @@
    ]
   },
   {
-   "id": "gear-machine-appliance-oven",
+   "id": "building-fixed-oven",
    "name": "Oven",
    "type": "kind",
    "description": "Appliance that bakes in a closed chamber: oven, bread oven.",
@@ -23097,11 +23094,12 @@
     "isa-bakery/bread-oven",
     "kay-food/oven-door",
     "kay-food/oven",
-    "quat-interior/kitchen-stove"
+    "quat-interior/kitchen-stove",
+    "cooking-assets/electric-oven"
    ]
   },
   {
-   "id": "gear-machine-appliance-fridge",
+   "id": "building-loose-fridge",
    "name": "Fridge",
    "type": "kind",
    "description": "Appliance that keeps food or drink cold: fridge, freezer.",
@@ -31012,7 +31010,7 @@
    "models": []
   },
   {
-   "id": "gear-machine-antenna",
+   "id": "building-fixed-antenna",
    "name": "Antenna",
    "type": "kind",
    "description": "satellite dish, antenna, radar",
@@ -31202,7 +31200,7 @@
    ]
   },
   {
-   "id": "gear-machine-solar",
+   "id": "building-fixed-solar",
    "name": "Solar panel",
    "type": "kind",
    "description": "Panel that turns sunlight into power, alone or in rows.",
@@ -33341,7 +33339,10 @@
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "models": []
+   "models": [
+    "sq-fastfood/fryer-bank",
+    "lpa-home/dishwasher"
+   ]
   },
   {
    "id": "building-structure",
@@ -37566,10 +37567,10 @@
     "container-packaging-takeaway",
     "container-crate-futuristic",
     "gear-machine-appliance-kitchen-blender",
-    "gear-machine-appliance-extractor",
-    "gear-machine-appliance-fridge",
+    "building-fixed-extractor",
+    "building-loose-fridge",
     "gear-machine-appliance-kitchen",
-    "gear-machine-appliance-oven",
+    "building-fixed-oven",
     "building-fixed-stove",
     "gear-machine-appliance-kitchen-toaster",
     "gear-electronics-audio-mic",
@@ -37599,9 +37600,9 @@
     "gear-machine-conveyor",
     "gear-machine-crane",
     "gear-machine-hopper",
-    "gear-machine-antenna",
+    "building-fixed-antenna",
     "gear-machine-power",
-    "gear-machine-solar",
+    "building-fixed-solar",
     "build-corridor"
    ],
    "pairs": [

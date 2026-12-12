@@ -605,7 +605,7 @@
    },
    "kitCheck": {
     "factor": 1.02,
-    "kinds": 32
+    "kinds": 33
    }
   },
   {
@@ -3503,7 +3503,7 @@
    },
    "kitCheck": {
     "factor": 1.02,
-    "kinds": 68
+    "kinds": 67
    }
   },
   {
@@ -5708,7 +5708,7 @@
    ],
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 52
+    "kinds": 51
    }
   },
   {
@@ -28908,14 +28908,14 @@
    "name": "Gear",
    "type": "kind",
    "description": "Things a character operates where they stand. Asked in order, first yes wins: weapon or trap → combat; electronic device → electronics; machine → machine; measures or observes → measure; the rest, unpowered things for fun or sport → leisure. A leaf kind goes where most of its models land.",
-   "count": 730
+   "count": 655
   },
   {
    "id": "gear-machine",
    "name": "Machine",
    "type": "kind",
    "description": "Machines with a motor or mechanism that process, make or power: industrial machines, appliances, forge, vending.",
-   "count": 186
+   "count": 120
   },
   {
    "id": "gear-machine-conveyor",
@@ -28930,20 +28930,6 @@
    "type": "kind",
    "description": "Machine a vehicle drives through or parks beside: car wash arches, brushes, curtains and vacuum stations.",
    "count": 6
-  },
-  {
-   "id": "gear-machine-antenna",
-   "name": "Antenna",
-   "type": "kind",
-   "description": "satellite dish, antenna, radar",
-   "count": 9
-  },
-  {
-   "id": "gear-machine-solar",
-   "name": "Solar panel",
-   "type": "kind",
-   "description": "Panel that turns sunlight into power, alone or in rows.",
-   "count": 11
   },
   {
    "id": "gear-machine-turbine",
@@ -28964,35 +28950,7 @@
    "name": "Appliance",
    "type": "kind",
    "description": "soda fountain, drink dispenser, water cooler, soda station",
-   "count": 69
-  },
-  {
-   "id": "gear-machine-appliance-extractor",
-   "name": "Extractor",
-   "type": "kind",
-   "description": "Hood that draws cooking fumes away above a stove: extractor hood, range hood.",
-   "count": 5
-  },
-  {
-   "id": "gear-machine-appliance-fridge",
-   "name": "Fridge",
-   "type": "kind",
-   "description": "Appliance that keeps food or drink cold: fridge, freezer.",
-   "count": 21
-  },
-  {
-   "id": "gear-machine-appliance-oven",
-   "name": "Oven",
-   "type": "kind",
-   "description": "Appliance that bakes in a closed chamber: oven, bread oven.",
-   "count": 4
-  },
-  {
-   "id": "gear-machine-appliance-laundry",
-   "name": "Laundry",
-   "type": "kind",
-   "description": "Washing machine or dryer, single or stacked.",
-   "count": 8
+   "count": 23
   },
   {
    "id": "gear-machine-appliance-stove",
@@ -29006,14 +28964,7 @@
    "name": "Kitchen appliance",
    "type": "kind",
    "description": "Countertop or catering appliance: coffee machine, microwave, mixer, fryer, popcorn machine.",
-   "count": 26
-  },
-  {
-   "id": "gear-machine-appliance-kitchen-microwave",
-   "name": "Microwave",
-   "type": "kind",
-   "description": "microwave",
-   "count": 5
+   "count": 18
   },
   {
    "id": "gear-machine-appliance-kitchen-coffeemaker",
@@ -29259,7 +29210,7 @@
    "name": "Measure",
    "type": "kind",
    "description": "Measures or observes: lab gear, scales, globes, telescopes, clocks.",
-   "count": 45
+   "count": 36
   },
   {
    "id": "gear-measure-scale",
@@ -29281,27 +29232,6 @@
    "type": "kind",
    "description": "telescope, binoculars",
    "count": 6
-  },
-  {
-   "id": "gear-measure-clock",
-   "name": "Clock",
-   "type": "kind",
-   "description": "clock, alarm clock, wall clock, grandfather clock",
-   "count": 9
-  },
-  {
-   "id": "gear-measure-clock-wall",
-   "name": "Wall clock",
-   "type": "kind",
-   "description": "wall clock",
-   "count": 3
-  },
-  {
-   "id": "gear-measure-clock-table",
-   "name": "Table clock",
-   "type": "kind",
-   "description": "alarm clock",
-   "count": 4
   },
   {
    "id": "gear-electronics",
@@ -30827,7 +30757,7 @@
    "name": "Building",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 1521
+   "count": 1596
   },
   {
    "id": "building-structure",
@@ -30981,7 +30911,7 @@
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "count": 255
+   "count": 287
   },
   {
    "id": "building-fixed-heating",
@@ -31131,11 +31061,39 @@
    "count": 4
   },
   {
+   "id": "building-fixed-solar",
+   "name": "Solar panel",
+   "type": "kind",
+   "description": "Panel that turns sunlight into power, alone or in rows.",
+   "count": 11
+  },
+  {
+   "id": "building-fixed-antenna",
+   "name": "Antenna",
+   "type": "kind",
+   "description": "satellite dish, antenna, radar",
+   "count": 9
+  },
+  {
+   "id": "building-fixed-oven",
+   "name": "Oven",
+   "type": "kind",
+   "description": "Appliance that bakes in a closed chamber: oven, bread oven.",
+   "count": 5
+  },
+  {
+   "id": "building-fixed-extractor",
+   "name": "Extractor",
+   "type": "kind",
+   "description": "Hood that draws cooking fumes away above a stove: extractor hood, range hood.",
+   "count": 5
+  },
+  {
    "id": "building-loose",
    "name": "Loose",
    "type": "kind",
    "description": "Loose (contents). You take it when you move.",
-   "count": 586
+   "count": 629
   },
   {
    "id": "building-loose-bed",
@@ -31362,6 +31320,48 @@
    "count": 9
   },
   {
+   "id": "building-loose-clock",
+   "name": "Clock",
+   "type": "kind",
+   "description": "clock, alarm clock, wall clock, grandfather clock",
+   "count": 9
+  },
+  {
+   "id": "building-loose-clock-wall",
+   "name": "Wall clock",
+   "type": "kind",
+   "description": "wall clock",
+   "count": 3
+  },
+  {
+   "id": "building-loose-clock-table",
+   "name": "Table clock",
+   "type": "kind",
+   "description": "alarm clock",
+   "count": 4
+  },
+  {
+   "id": "building-loose-laundry",
+   "name": "Laundry",
+   "type": "kind",
+   "description": "Washing machine or dryer, single or stacked.",
+   "count": 8
+  },
+  {
+   "id": "building-loose-fridge",
+   "name": "Fridge",
+   "type": "kind",
+   "description": "Appliance that keeps food or drink cold: fridge, freezer.",
+   "count": 21
+  },
+  {
+   "id": "building-loose-microwave",
+   "name": "Microwave",
+   "type": "kind",
+   "description": "microwave",
+   "count": 5
+  },
+  {
    "id": "pirate",
    "name": "Pirate",
    "type": "theme",
@@ -31485,7 +31485,7 @@
    "name": "Modern",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
-   "count": 1984
+   "count": 1983
   },
   {
    "id": "storeys-0-5",
@@ -32618,7 +32618,6 @@
     "container-tableware-drinkware-goblet",
     "container-cookware-pan",
     "container-packaging-takeaway",
-    "gear-machine-appliance-oven",
     "gear-machine-appliance-stove",
     "gear-leisure-sport-ball",
     "gear-combat-ammunition-cannonball",
@@ -32659,6 +32658,7 @@
     "building-structure-chimney",
     "building-fixed-stove",
     "building-fixed-door-trap",
+    "building-fixed-oven",
     "building-loose-rug"
    ]
   },
@@ -32958,6 +32958,7 @@
   "build-ramp",
   "build-road",
   "build-track",
+  "building-fixed-antenna",
   "building-fixed-bath",
   "building-fixed-cabinet",
   "building-fixed-ceilinglamp",
@@ -32966,9 +32967,12 @@
   "building-fixed-counter",
   "building-fixed-counter-display",
   "building-fixed-door-trap",
+  "building-fixed-extractor",
   "building-fixed-heating",
+  "building-fixed-oven",
   "building-fixed-shower",
   "building-fixed-sink",
+  "building-fixed-solar",
   "building-fixed-stove",
   "building-fixed-toilet-roll",
   "building-fixed-toilet-toilet",
@@ -32982,11 +32986,17 @@
   "building-loose-chair",
   "building-loose-chair-desk",
   "building-loose-chair-lounge",
+  "building-loose-clock",
+  "building-loose-clock-table",
+  "building-loose-clock-wall",
   "building-loose-curtain",
   "building-loose-display",
   "building-loose-dresser",
   "building-loose-floorlamp",
+  "building-loose-fridge",
+  "building-loose-laundry",
   "building-loose-locker",
+  "building-loose-microwave",
   "building-loose-mirror",
   "building-loose-pillow",
   "building-loose-rack",
@@ -33186,29 +33196,19 @@
   "gear-leisure-target-dummy",
   "gear-leisure-toy",
   "gear-machine",
-  "gear-machine-antenna",
-  "gear-machine-appliance-extractor",
-  "gear-machine-appliance-fridge",
   "gear-machine-appliance-kitchen",
   "gear-machine-appliance-kitchen-blender",
   "gear-machine-appliance-kitchen-coffeemaker",
-  "gear-machine-appliance-kitchen-microwave",
   "gear-machine-appliance-kitchen-toaster",
-  "gear-machine-appliance-laundry",
-  "gear-machine-appliance-oven",
   "gear-machine-appliance-stove",
   "gear-machine-conveyor",
   "gear-machine-drivethrough",
   "gear-machine-forge",
   "gear-machine-forge-anvil",
   "gear-machine-forge-grinder",
-  "gear-machine-solar",
   "gear-machine-turbine",
   "gear-machine-vending",
   "gear-measure",
-  "gear-measure-clock",
-  "gear-measure-clock-table",
-  "gear-measure-clock-wall",
   "gear-measure-globe",
   "gear-measure-scale",
   "gear-measure-telescope",
@@ -34183,6 +34183,17 @@
    "longest.max": 1.6,
    "tpu.max": 5000
   },
+  "building-fixed": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "building-fixed-antenna": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
   "building-fixed-bath": {
    "high.max": 8,
    "longest.min": 0.9,
@@ -34245,9 +34256,21 @@
    "longest.max": 0.9,
    "tpu.max": 10000
   },
+  "building-fixed-extractor": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.6,
+   "tpu.max": 10000
+  },
   "building-fixed-heating": {
    "high.max": 8,
    "longest.min": 0.2,
+   "longest.max": 0.8,
+   "tpu.max": 10000
+  },
+  "building-fixed-oven": {
+   "high.max": 8,
+   "longest.min": 0.5,
    "longest.max": 0.8,
    "tpu.max": 10000
   },
@@ -34261,6 +34284,12 @@
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 0.9,
+   "tpu.max": 5000
+  },
+  "building-fixed-solar": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 1.6,
    "tpu.max": 5000
   },
   "building-fixed-stove": {
@@ -34341,6 +34370,24 @@
    "longest.max": 0.7,
    "tpu.max": 5000
   },
+  "building-loose-clock": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1,
+   "tpu.max": 5000
+  },
+  "building-loose-clock-table": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.3,
+   "tpu.max": 5000
+  },
+  "building-loose-clock-wall": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.4,
+   "tpu.max": 5000
+  },
   "building-loose-curtain": {
    "high.max": 8,
    "longest.min": 0.6,
@@ -34365,6 +34412,18 @@
    "longest.max": 0.8,
    "tpu.max": 5000
   },
+  "building-loose-fridge": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1,
+   "tpu.max": 10000
+  },
+  "building-loose-laundry": {
+   "high.max": 8,
+   "longest.min": 0.35,
+   "longest.max": 0.5,
+   "tpu.max": 10000
+  },
   "building-loose-locker": {
    "high.max": 8,
    "longest.min": 0.7,
@@ -34376,6 +34435,12 @@
    "longest.min": 0.3,
    "longest.max": 0.6,
    "tpu.max": 5000
+  },
+  "building-loose-microwave": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.35,
+   "tpu.max": 10000
   },
   "building-loose-mirror": {
    "high.max": 8,
@@ -35730,24 +35795,6 @@
    "longest.max": 3,
    "tpu.max": 5000
   },
-  "gear-machine-antenna": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "gear-machine-appliance-extractor": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.6,
-   "tpu.max": 10000
-  },
-  "gear-machine-appliance-fridge": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1,
-   "tpu.max": 10000
-  },
   "gear-machine-appliance-kitchen": {
    "high.max": 8,
    "longest.min": 0.3,
@@ -35766,28 +35813,10 @@
    "longest.max": 0.45,
    "tpu.max": 10000
   },
-  "gear-machine-appliance-kitchen-microwave": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.35,
-   "tpu.max": 10000
-  },
   "gear-machine-appliance-kitchen-toaster": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.35,
-   "tpu.max": 10000
-  },
-  "gear-machine-appliance-laundry": {
-   "high.max": 8,
-   "longest.min": 0.35,
-   "longest.max": 0.5,
-   "tpu.max": 10000
-  },
-  "gear-machine-appliance-oven": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 0.8,
    "tpu.max": 10000
   },
   "gear-machine-appliance-stove": {
@@ -35826,12 +35855,6 @@
    "longest.max": 0.8,
    "tpu.max": 10000
   },
-  "gear-machine-solar": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 1.6,
-   "tpu.max": 5000
-  },
   "gear-machine-turbine": {
    "high.max": 8,
    "longest.min": 3,
@@ -35849,24 +35872,6 @@
    "longest.min": 0.1,
    "longest.max": 0.7,
    "tpu.max": 10000
-  },
-  "gear-measure-clock": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1,
-   "tpu.max": 5000
-  },
-  "gear-measure-clock-table": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.3,
-   "tpu.max": 5000
-  },
-  "gear-measure-clock-wall": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.4,
-   "tpu.max": 5000
   },
   "gear-measure-globe": {
    "high.max": 8,
@@ -37376,12 +37381,6 @@
    "longest.max": 2.75,
    "tpu.max": 5000
   },
-  "gear-machine-appliance-oven scale-big": {
-   "high.max": 8,
-   "longest.min": 0.7,
-   "longest.max": 1.2,
-   "tpu.max": 10000
-  },
   "gear-machine-appliance-stove scale-small": {
    "high.max": 0.4,
    "longest.min": 0.45,
@@ -38012,6 +38011,12 @@
    "longest.max": 1.8,
    "tpu.max": 10000
   },
+  "building-fixed-oven scale-big": {
+   "high.max": 8,
+   "longest.min": 0.7,
+   "longest.max": 1.2,
+   "tpu.max": 10000
+  },
   "building-loose-wardrobe scale-small": {
    "high.max": 8,
    "longest.min": 0.3,
@@ -38083,7 +38088,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.3
   },
   {
    "kit": "3dm-city",
@@ -38883,7 +38888,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.68,
+   "thickRel": 0.69,
    "lint": [
     {
      "level": "warning",
@@ -40994,7 +40999,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.33,
+   "thickRel": 0.34,
    "lint": [
     {
      "level": "warning",
@@ -41098,7 +41103,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.46,
+   "thickRel": 1.53,
    "lint": [
     {
      "level": "warning",
@@ -41163,7 +41168,7 @@
    "collection": "3dm",
    "name": "solar-panel",
    "hash": "5253461687",
-   "kind": "gear-machine-solar",
+   "kind": "building-fixed-solar",
    "size": "l",
    "wdh": [
     1.55,
@@ -41296,7 +41301,7 @@
     "3dm",
     "metal-steel"
    ],
-   "thickRel": 2.14,
+   "thickRel": 2.07,
    "lint": [
     {
      "level": "warning",
@@ -41990,7 +41995,7 @@
     "metal-steel",
     "space"
    ],
-   "thickRel": 1.49
+   "thickRel": 1.56
   },
   {
    "kit": "3dm-scifi",
@@ -42135,7 +42140,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.37
+   "thickRel": 1.44
   },
   {
    "kit": "3dm-scifi",
@@ -42185,7 +42190,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.76
+   "thickRel": 1.78
   },
   {
    "kit": "3dm-scifi",
@@ -42230,7 +42235,7 @@
     "metal-steel",
     "space"
    ],
-   "thickRel": 1.31
+   "thickRel": 1.27
   },
   {
    "kit": "aq-hallow",
@@ -45441,7 +45446,7 @@
     "metal-gold",
     "special-liquid"
    ],
-   "thickRel": 1.4,
+   "thickRel": 1.42,
    "lint": [
     {
      "level": "warning",
@@ -51289,7 +51294,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.07
   },
   {
    "kit": "cafe",
@@ -52167,7 +52172,7 @@
      }
     }
    ],
-   "thickRel": 1.06,
+   "thickRel": 1.17,
    "lint": [
     {
      "level": "warning",
@@ -53007,7 +53012,7 @@
    "kit": "cooking-assets",
    "name": "electric-oven",
    "hash": "1206dd3c59",
-   "kind": "gear-machine-appliance-kitchen",
+   "kind": "building-fixed-oven",
    "size": "m",
    "wdh": [
     0.549,
@@ -53047,7 +53052,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.33
+   "thickRel": 2.23
   },
   {
    "kit": "cooking-assets",
@@ -53092,7 +53097,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.92
+   "thickRel": 1.02
   },
   {
    "kit": "cooking-assets",
@@ -53710,7 +53715,7 @@
    "kit": "cooking-assets",
    "name": "microwave",
    "hash": "7c6dcae9e1",
-   "kind": "gear-machine-appliance-kitchen-microwave",
+   "kind": "building-loose-microwave",
    "size": "s",
    "wdh": [
     0.303,
@@ -53751,7 +53756,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.17,
+   "thickRel": 2.19,
    "lint": [
     {
      "level": "warning",
@@ -54425,7 +54430,7 @@
    "kit": "cooking-assets",
    "name": "refrigerator",
    "hash": "8c1fd95b6b",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.499,
@@ -54516,7 +54521,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.14
   },
   {
    "kit": "cooking-assets",
@@ -55452,7 +55457,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.24
   },
   {
    "kit": "cooking-assets",
@@ -55499,7 +55504,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.63,
+   "thickRel": 0.7,
    "lint": [
     {
      "level": "error",
@@ -57959,7 +57964,7 @@
     "stone-masonry-dark",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.18
   },
   {
    "kit": "dungeon-2",
@@ -59129,12 +59134,12 @@
     "wood-dark"
    ],
    "variant": "emace-80s/telescope-stand",
-   "thickRel": 0.47,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.47 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -61062,7 +61067,7 @@
    "tags": [
     "textile-cloth-dark"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.07
   },
   {
    "kit": "emace-village",
@@ -75929,7 +75934,7 @@
    "collection": "fs-buildings",
    "name": "fridge",
    "hash": "dbbe40d97b",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.405,
@@ -76024,7 +76029,7 @@
    "collection": "fs-buildings",
    "name": "microwave",
    "hash": "df15947636",
-   "kind": "gear-machine-appliance-kitchen-microwave",
+   "kind": "building-loose-microwave",
    "size": "s",
    "wdh": [
     0.27,
@@ -76061,10 +76066,9 @@
     "fs",
     "glass-clear",
     "metal-iron-mid",
-    "metal-steel",
-    "modern"
+    "metal-steel"
    ],
-   "thickRel": 0.97,
+   "thickRel": 1.81,
    "lint": [
     {
      "level": "warning",
@@ -77707,7 +77711,7 @@
     "mounted"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 2.03
+   "thickRel": 2.06
   },
   {
    "kit": "fs-house",
@@ -91686,7 +91690,7 @@
     "wood-dark"
    ],
    "variant": "fs-town/lamp-street",
-   "thickRel": 0.76
+   "thickRel": 0.77
   },
   {
    "kit": "fs-town",
@@ -96578,7 +96582,7 @@
    "kit": "household",
    "name": "alarm-clock",
    "hash": "eb07c90869",
-   "kind": "gear-measure-clock-table",
+   "kind": "building-loose-clock-table",
    "size": "s",
    "wdh": [
     0.166,
@@ -96712,7 +96716,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 0.55
+   "thickRel": 0.67
   },
   {
    "kit": "household",
@@ -96839,7 +96843,7 @@
     "ct",
     "metal-steel"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.78
   },
   {
    "kit": "household",
@@ -98039,7 +98043,7 @@
    "kit": "household",
    "name": "fridge",
    "hash": "2274e74bd6",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.565,
@@ -98220,7 +98224,7 @@
    "kit": "household",
    "name": "grandfather-clock",
    "hash": "7b2ee8c0da",
-   "kind": "gear-measure-clock",
+   "kind": "building-loose-clock",
    "size": "m",
    "wdh": [
     0.21,
@@ -99702,7 +99706,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.65,
+   "thickRel": 0.63,
    "lint": [
     {
      "level": "warning",
@@ -103013,7 +103017,7 @@
    "collection": "isa-tt",
    "name": "bread-oven",
    "hash": "7eb7bfc4a8",
-   "kind": "gear-machine-appliance-oven",
+   "kind": "building-fixed-oven",
    "size": "m",
    "wdh": [
     0.639,
@@ -103056,7 +103060,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 0.97
+   "thickRel": 1.79
   },
   {
    "kit": "isa-bakery",
@@ -103307,7 +103311,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.9
   },
   {
    "kit": "isa-bakery",
@@ -105368,7 +105372,7 @@
     "spin"
    ],
    "variant": "isa-bakery/stand-mixer-anim",
-   "thickRel": 0.6
+   "thickRel": 0.67
   },
   {
    "kit": "isa-bakery",
@@ -105418,7 +105422,7 @@
     "tba"
    ],
    "variant": "isa-bakery/stand-mixer-anim",
-   "thickRel": 0.6
+   "thickRel": 0.67
   },
   {
    "kit": "isa-bakery",
@@ -106884,7 +106888,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.56
   },
   {
    "kit": "isa-bathroom",
@@ -106932,7 +106936,7 @@
     "metal-steel",
     "special-liquid"
    ],
-   "thickRel": 1.17
+   "thickRel": 1.18
   },
   {
    "kit": "isa-bathroom",
@@ -110157,7 +110161,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.83
   },
   {
    "kit": "isa-homely",
@@ -111741,7 +111745,7 @@
    "collection": "isa-tt",
    "name": "extractor-hood",
    "hash": "fe0418fc21",
-   "kind": "gear-machine-appliance-extractor",
+   "kind": "building-fixed-extractor",
    "size": "m",
    "wdh": [
     0.581,
@@ -111777,7 +111781,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 0.56,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "error",
@@ -111833,7 +111837,7 @@
    "collection": "isa-tt",
    "name": "fridge",
    "hash": "5e3956d410",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.593,
@@ -112206,7 +112210,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.18
+   "thickRel": 2.21
   },
   {
    "kit": "isa-kitchen",
@@ -112604,7 +112608,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.57,
+   "thickRel": 0.63,
    "lint": [
     {
      "level": "warning",
@@ -112946,7 +112950,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.69
+   "thickRel": 1.72
   },
   {
    "kit": "isa-kitchen",
@@ -115615,7 +115619,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.55
+   "thickRel": 1.5
   },
   {
    "kit": "isa-picnic",
@@ -115656,7 +115660,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.09
+   "thickRel": 2.03
   },
   {
    "kit": "isa-picnic",
@@ -115697,7 +115701,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.09
+   "thickRel": 2.03
   },
   {
    "kit": "isa-picnic",
@@ -144618,7 +144622,7 @@
    "collection": "kay-interior",
    "name": "extractor-hood",
    "hash": "ecc8825163",
-   "kind": "gear-machine-appliance-extractor",
+   "kind": "building-fixed-extractor",
    "size": "m",
    "wdh": [
     0.6,
@@ -144656,7 +144660,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 0.74
+   "thickRel": 1.36
   },
   {
    "kit": "kay-food",
@@ -146014,7 +146018,7 @@
    "collection": "kay-interior",
    "name": "fridge-a-decorated",
    "hash": "5372d516c8",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.6,
@@ -146077,7 +146081,7 @@
    "collection": "kay-interior",
    "name": "fridge-a",
    "hash": "642b4d72d4",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.6,
@@ -146124,7 +146128,7 @@
    "collection": "kay-interior",
    "name": "fridge-b",
    "hash": "bcf3cc342c",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.6,
@@ -146827,7 +146831,7 @@
    "collection": "kay-interior",
    "name": "oven-door",
    "hash": "00f457f34d",
-   "kind": "gear-machine-appliance-oven",
+   "kind": "building-fixed-oven",
    "size": "s",
    "wdh": [
     0.39,
@@ -146874,7 +146878,7 @@
    "collection": "kay-interior",
    "name": "oven",
    "hash": "caaf3ce36f",
-   "kind": "gear-machine-appliance-oven",
+   "kind": "building-fixed-oven",
    "size": "m",
    "wdh": [
     0.6,
@@ -146920,7 +146924,7 @@
     "tba"
    ],
    "variant": "kay-food/oven",
-   "thickRel": 1.12
+   "thickRel": 2.06
   },
   {
    "kit": "kay-food",
@@ -147128,7 +147132,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.71
+   "thickRel": 1.73
   },
   {
    "kit": "kay-food",
@@ -147709,7 +147713,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.47
+   "thickRel": 1.49
   },
   {
    "kit": "kay-food",
@@ -148648,7 +148652,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.15
   },
   {
    "kit": "kay-food",
@@ -153640,7 +153644,7 @@
     "kay",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.82
   },
   {
    "kit": "kay-furniture",
@@ -168135,7 +168139,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1
+   "thickRel": 1.22
   },
   {
    "kit": "kay-platformer",
@@ -179104,7 +179108,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.85
   },
   {
    "kit": "kay-space",
@@ -179677,7 +179681,7 @@
    "kit": "kay-space",
    "name": "roofmodule-solarpanels",
    "hash": "3540212a55",
-   "kind": "gear-machine-solar",
+   "kind": "building-fixed-solar",
    "size": "l",
    "wdh": [
     1.548,
@@ -179720,7 +179724,7 @@
    "kit": "kay-space",
    "name": "solarpanel",
    "hash": "2be24d868c",
-   "kind": "gear-machine-solar",
+   "kind": "building-fixed-solar",
    "size": "m",
    "wdh": [
     1.218,
@@ -180463,7 +180467,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.99
   },
   {
    "kit": "kay-space",
@@ -180511,7 +180515,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.52
+   "thickRel": 0.55
   },
   {
    "kit": "kay-spook",
@@ -198708,7 +198712,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine",
-   "thickRel": 0.59
+   "thickRel": 0.62
   },
   {
    "kit": "ken-factory",
@@ -198755,7 +198759,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-connection-pipe",
-   "thickRel": 0.59
+   "thickRel": 0.62
   },
   {
    "kit": "ken-factory",
@@ -198802,7 +198806,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-connection-pipe",
-   "thickRel": 0.6
+   "thickRel": 0.62
   },
   {
    "kit": "ken-factory",
@@ -198849,7 +198853,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine",
-   "thickRel": 0.93
+   "thickRel": 0.98
   },
   {
    "kit": "ken-factory",
@@ -198899,7 +198903,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-window",
-   "thickRel": 0.9
+   "thickRel": 0.94
   },
   {
    "kit": "ken-factory",
@@ -198949,7 +198953,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-window",
-   "thickRel": 0.9
+   "thickRel": 0.94
   },
   {
    "kit": "ken-factory",
@@ -198996,7 +199000,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine",
-   "thickRel": 0.74
+   "thickRel": 0.78
   },
   {
    "kit": "ken-factory",
@@ -200074,7 +200078,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.64
   },
   {
    "kit": "ken-factory",
@@ -200116,7 +200120,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.67
+   "thickRel": 0.7
   },
   {
    "kit": "ken-factory",
@@ -207638,7 +207642,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.11
   },
   {
    "kit": "ken-furniture",
@@ -209252,7 +209256,7 @@
    "kit": "ken-furniture",
    "name": "dryer",
    "hash": "8dbba0c9f6",
-   "kind": "gear-machine-appliance-laundry",
+   "kind": "building-loose-laundry",
    "size": "s",
    "wdh": [
     0.374,
@@ -209292,7 +209296,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 1.11
+   "thickRel": 2.3
   },
   {
    "kit": "ken-furniture",
@@ -209382,7 +209386,7 @@
    "kit": "ken-furniture",
    "name": "hood-large",
    "hash": "849695942e",
-   "kind": "gear-machine-appliance-extractor",
+   "kind": "building-fixed-extractor",
    "size": "s",
    "wdh": [
     0.447,
@@ -209418,13 +209422,13 @@
     "mounted"
    ],
    "variant": "ken-furniture/hood-large",
-   "thickRel": 0.71
+   "thickRel": 1.3
   },
   {
    "kit": "ken-furniture",
    "name": "hood-modern",
    "hash": "f5087bc28a",
-   "kind": "gear-machine-appliance-extractor",
+   "kind": "building-fixed-extractor",
    "size": "s",
    "wdh": [
     0.447,
@@ -209460,14 +209464,7 @@
     "mounted"
    ],
    "variant": "ken-furniture/hood-large",
-   "thickRel": 0.48,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.89
   },
   {
    "kit": "ken-furniture",
@@ -209599,7 +209596,7 @@
     "metal-steel",
     "modern"
    ],
-   "thickRel": 0.95
+   "thickRel": 1.05
   },
   {
    "kit": "ken-furniture",
@@ -210050,13 +210047,13 @@
     "metal-steel",
     "modern"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.69
   },
   {
    "kit": "ken-furniture",
    "name": "kitchen-fridge-built-in",
    "hash": "85758c0c1e",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.455,
@@ -210105,7 +210102,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-fridge-large",
    "hash": "410285a61f",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.502,
@@ -210150,7 +210147,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-fridge-small",
    "hash": "e84583e406",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.414,
@@ -210194,7 +210191,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-fridge",
    "hash": "4abda5cecc",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.417,
@@ -210238,7 +210235,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-microwave",
    "hash": "5ee4a0abe2",
-   "kind": "gear-machine-appliance-kitchen-microwave",
+   "kind": "building-loose-microwave",
    "size": "s",
    "wdh": [
     0.349,
@@ -210291,7 +210288,7 @@
      }
     }
    ],
-   "thickRel": 1.1,
+   "thickRel": 2.07,
    "lint": [
     {
      "level": "error",
@@ -211305,7 +211302,7 @@
     "ken",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.09
   },
   {
    "kit": "ken-furniture",
@@ -211531,7 +211528,7 @@
      }
     }
    ],
-   "thickRel": 0.72,
+   "thickRel": 0.73,
    "lint": [
     {
      "level": "warning",
@@ -211591,7 +211588,7 @@
     "modern"
    ],
    "variant": "ken-furniture/shower",
-   "thickRel": 0.68,
+   "thickRel": 0.69,
    "lint": [
     {
      "level": "warning",
@@ -212664,7 +212661,7 @@
     "modern",
     "tba"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.99
   },
   {
    "kit": "ken-furniture",
@@ -212974,7 +212971,7 @@
    "kit": "ken-furniture",
    "name": "washer-dryer-stacked",
    "hash": "b875450a00",
-   "kind": "gear-machine-appliance-laundry",
+   "kind": "building-loose-laundry",
    "size": "m",
    "wdh": [
     0.549,
@@ -213023,7 +213020,7 @@
    "kit": "ken-furniture",
    "name": "washer",
    "hash": "bfb56af48c",
-   "kind": "gear-machine-appliance-laundry",
+   "kind": "building-loose-laundry",
    "size": "s",
    "wdh": [
     0.374,
@@ -213066,7 +213063,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 1.11
+   "thickRel": 2.29
   },
   {
    "kit": "ken-grave",
@@ -220059,7 +220056,7 @@
    "collection": "ken-city",
    "name": "solar-panel-flat",
    "hash": "77963ba610",
-   "kind": "gear-machine-solar",
+   "kind": "building-fixed-solar",
    "size": "l",
    "wdh": [
     0.906,
@@ -220105,7 +220102,7 @@
    "collection": "ken-city",
    "name": "solar-panel-landscape-group",
    "hash": "3b955bc797",
-   "kind": "gear-machine-solar",
+   "kind": "building-fixed-solar",
    "size": "l",
    "wdh": [
     3.28,
@@ -220153,7 +220150,7 @@
    "collection": "ken-city",
    "name": "solar-panel-landscape",
    "hash": "36e692d669",
-   "kind": "gear-machine-solar",
+   "kind": "building-fixed-solar",
    "size": "l",
    "wdh": [
     1.546,
@@ -220202,7 +220199,7 @@
    "collection": "ken-city",
    "name": "solar-panel-portrait-group",
    "hash": "96c5758cb1",
-   "kind": "gear-machine-solar",
+   "kind": "building-fixed-solar",
    "size": "l",
    "wdh": [
     1.99,
@@ -220257,7 +220254,7 @@
    "collection": "ken-city",
    "name": "solar-panel-portrait",
    "hash": "d08396e3b0",
-   "kind": "gear-machine-solar",
+   "kind": "building-fixed-solar",
    "size": "m",
    "wdh": [
     0.906,
@@ -220481,7 +220478,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.52
+   "thickRel": 0.55
   },
   {
    "kit": "ken-industrial",
@@ -220532,7 +220529,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.6
+   "thickRel": 0.63
   },
   {
    "kit": "ken-market",
@@ -221131,7 +221128,7 @@
    "collection": "ken-mini",
    "name": "freezer-chest",
    "hash": "c7ad9dce7c",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.958,
@@ -221175,7 +221172,7 @@
    "collection": "ken-mini",
    "name": "freezers-standing",
    "hash": "77b7741710",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.999,
@@ -236701,7 +236698,7 @@
    "kit": "ken-racing",
    "name": "radar-equipment",
    "hash": "2848af3ecf",
-   "kind": "gear-machine-antenna",
+   "kind": "building-fixed-antenna",
    "size": "m",
    "wdh": [
     0.869,
@@ -244070,7 +244067,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 0.98
+   "thickRel": 1.02
   },
   {
    "kit": "ken-space",
@@ -244123,7 +244120,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.14
+   "thickRel": 1.19
   },
   {
    "kit": "ken-space",
@@ -244177,7 +244174,7 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 0.63
+   "thickRel": 0.66
   },
   {
    "kit": "ken-space",
@@ -244227,7 +244224,7 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 0.74
+   "thickRel": 0.77
   },
   {
    "kit": "ken-space",
@@ -245586,7 +245583,7 @@
    "kit": "ken-space",
    "name": "satellite-dish-detailed",
    "hash": "ad1fe47abe",
-   "kind": "gear-machine-antenna",
+   "kind": "building-fixed-antenna",
    "size": "m",
    "wdh": [
     0.983,
@@ -245638,7 +245635,7 @@
    "kit": "ken-space",
    "name": "satellite-dish-large",
    "hash": "abe9a939ec",
-   "kind": "gear-machine-antenna",
+   "kind": "building-fixed-antenna",
    "size": "m",
    "wdh": [
     1.192,
@@ -245687,7 +245684,7 @@
    "kit": "ken-space",
    "name": "satellite-dish",
    "hash": "3adb68a530",
-   "kind": "gear-machine-antenna",
+   "kind": "building-fixed-antenna",
    "size": "m",
    "wdh": [
     0.966,
@@ -269063,7 +269060,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.65
   },
   {
    "kit": "lpa-construction",
@@ -270577,7 +270574,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 2.02
+   "thickRel": 2.04
   },
   {
    "kit": "lpa-construction",
@@ -270622,7 +270619,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "lpa-construction",
@@ -272956,7 +272953,7 @@
    "kit": "lpa-home",
    "name": "alarm-clock",
    "hash": "2da7252c05",
-   "kind": "gear-measure-clock-table",
+   "kind": "building-loose-clock-table",
    "size": "s",
    "wdh": [
     0.188,
@@ -273209,7 +273206,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "error",
@@ -273406,7 +273403,7 @@
     "metal-steel",
     "modern"
    ],
-   "thickRel": 0.91
+   "thickRel": 1.01
   },
   {
    "kit": "lpa-home",
@@ -273941,7 +273938,7 @@
    "kit": "lpa-home",
    "name": "clock",
    "hash": "1f75289f58",
-   "kind": "gear-measure-clock-wall",
+   "kind": "building-loose-clock-wall",
    "size": "s",
    "wdh": [
     0.364,
@@ -274298,7 +274295,7 @@
    "kit": "lpa-home",
    "name": "dishwasher",
    "hash": "59be04b58d",
-   "kind": "gear-machine-appliance-kitchen",
+   "kind": "building-fixed",
    "size": "s",
    "wdh": [
     0.369,
@@ -274346,12 +274343,17 @@
      }
     }
    ],
-   "thickRel": 1.09,
+   "thickRel": 1.82,
    "lint": [
     {
      "level": "error",
      "check": "backface",
      "text": "1.5% of view 315/50 over 0.5%: open 100.0%"
+    },
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0152 wants min 0.026"
     }
    ],
    "mark": [
@@ -274454,7 +274456,7 @@
      }
     }
    ],
-   "thickRel": 0.55,
+   "thickRel": 0.56,
    "lint": [
     {
      "level": "error",
@@ -274564,7 +274566,7 @@
    "kit": "lpa-home",
    "name": "fridge-a",
    "hash": "c3391757ab",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.554,
@@ -274616,7 +274618,7 @@
    "kit": "lpa-home",
    "name": "fridge-b",
    "hash": "680ae1bcc0",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.444,
@@ -274921,7 +274923,7 @@
     "metal-steel",
     "paper-sheet"
    ],
-   "thickRel": 1.69
+   "thickRel": 1.71
   },
   {
    "kit": "lpa-home",
@@ -275084,13 +275086,13 @@
     "lpa",
     "textile-cloth-dark"
    ],
-   "thickRel": 1
+   "thickRel": 0.97
   },
   {
    "kit": "lpa-home",
    "name": "microwave",
    "hash": "26bac1e01e",
-   "kind": "gear-machine-appliance-kitchen-microwave",
+   "kind": "building-loose-microwave",
    "size": "s",
    "wdh": [
     0.349,
@@ -275130,7 +275132,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.25,
+   "thickRel": 2.34,
    "lint": [
     {
      "level": "warning",
@@ -275576,7 +275578,7 @@
     "mounted"
    ],
    "variant": "lpa-home/radiator-a",
-   "thickRel": 1.27
+   "thickRel": 1.29
   },
   {
    "kit": "lpa-home",
@@ -275619,7 +275621,7 @@
     "mounted"
    ],
    "variant": "lpa-home/radiator-a",
-   "thickRel": 1.01
+   "thickRel": 1.02
   },
   {
    "kit": "lpa-home",
@@ -275852,7 +275854,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 2,
+   "thickRel": 2.03,
    "lint": [
     {
      "level": "warning",
@@ -276502,7 +276504,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.27
   },
   {
    "kit": "lpa-home",
@@ -276683,7 +276685,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.88
   },
   {
    "kit": "lpa-home",
@@ -276898,7 +276900,7 @@
     "special-emissive",
     "wood-mid"
    ],
-   "thickRel": 1.38
+   "thickRel": 1.4
   },
   {
    "kit": "lpa-home",
@@ -277074,7 +277076,7 @@
    "kit": "lpa-home",
    "name": "washing-machine",
    "hash": "597ebc5f72",
-   "kind": "gear-machine-appliance-laundry",
+   "kind": "building-loose-laundry",
    "size": "s",
    "wdh": [
     0.348,
@@ -277114,7 +277116,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.03
+   "thickRel": 2.12
   },
   {
    "kit": "lpa-tools",
@@ -286271,7 +286273,7 @@
     "metal-iron-dark",
     "tba"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.12
   },
   {
    "kit": "lpa-west",
@@ -287081,7 +287083,7 @@
    "kit": "m3-base",
    "name": "antique-clock-01",
    "hash": "4f2e89f461",
-   "kind": "gear-measure-clock-table",
+   "kind": "building-loose-clock-table",
    "size": "s",
    "wdh": [
     0.25,
@@ -291025,7 +291027,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.23
   },
   {
    "kit": "m3-base",
@@ -294265,7 +294267,7 @@
     "textile-cloth-dark"
    ],
    "variant": "m3-base/cushion-01",
-   "thickRel": 1.4
+   "thickRel": 1.35
   },
   {
    "kit": "m3-base",
@@ -294305,7 +294307,7 @@
     "textile-cloth-dark"
    ],
    "variant": "m3-base/cushion-01",
-   "thickRel": 2.2
+   "thickRel": 2.13
   },
   {
    "kit": "m3-base",
@@ -295344,7 +295346,7 @@
    "kit": "m3-base",
    "name": "dish-antenna-01",
    "hash": "afbcca3d94",
-   "kind": "gear-machine-antenna",
+   "kind": "building-fixed-antenna",
    "size": "m",
    "wdh": [
     0.69,
@@ -302843,7 +302845,7 @@
     "special-emissive",
     "wax"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.23
   },
   {
    "kit": "m3-base",
@@ -306683,7 +306685,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 2.95,
+   "thickRel": 2.86,
    "lint": [
     {
      "level": "warning",
@@ -307462,7 +307464,7 @@
    "kit": "m3-base",
    "name": "microwave",
    "hash": "c9fdbdbb11",
-   "kind": "gear-machine-appliance-kitchen-microwave",
+   "kind": "building-loose-microwave",
    "size": "s",
    "wdh": [
     0.25,
@@ -307502,7 +307504,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.06,
+   "thickRel": 1.98,
    "lint": [
     {
      "level": "warning",
@@ -309586,7 +309588,7 @@
      }
     }
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "warning",
@@ -309638,7 +309640,7 @@
     "special-emissive"
    ],
    "variant": "m3-base/outdoor-wall-light",
-   "thickRel": 0.81
+   "thickRel": 0.82
   },
   {
    "kit": "m3-base",
@@ -318012,7 +318014,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 0.72
+   "thickRel": 0.73
   },
   {
    "kit": "m3-base",
@@ -321623,7 +321625,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.07,
+   "thickRel": 1.19,
    "lint": [
     {
      "level": "error",
@@ -321975,12 +321977,12 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 0.45,
+   "thickRel": 0.46,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
+     "text": "I01 thickRel 0.46 wants min 0.5"
     }
    ]
   },
@@ -322024,7 +322026,7 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 1.7
+   "thickRel": 1.72
   },
   {
    "kit": "m3-base",
@@ -323375,7 +323377,7 @@
    "kit": "m3-base",
    "name": "wall-clock",
    "hash": "51c426fe9b",
-   "kind": "gear-measure-clock-wall",
+   "kind": "building-loose-clock-wall",
    "size": "s",
    "wdh": [
     0.298,
@@ -343162,13 +343164,13 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/air-conditioner",
-   "thickRel": 1.32
+   "thickRel": 1.34
   },
   {
    "kit": "quat-cyberpunk",
    "name": "antenna-dish",
    "hash": "56777a1582",
-   "kind": "gear-machine-antenna",
+   "kind": "building-fixed-antenna",
    "size": "m",
    "wdh": [
     0.609,
@@ -348069,7 +348071,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 2
+   "thickRel": 1.93
   },
   {
    "kit": "quat-essentials",
@@ -348378,7 +348380,7 @@
    "kit": "quat-essentials",
    "name": "satellite-dish",
    "hash": "ec9994febf",
-   "kind": "gear-machine-antenna",
+   "kind": "building-fixed-antenna",
    "size": "m",
    "wdh": [
     0.38,
@@ -356465,7 +356467,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "quat-interior",
@@ -358644,7 +358646,7 @@
    "kit": "quat-interior",
    "name": "fridge",
    "hash": "01ab6fe087",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.475,
@@ -359168,7 +359170,7 @@
    "kit": "quat-interior",
    "name": "kitchen-stove",
    "hash": "68aa969055",
-   "kind": "gear-machine-appliance-oven",
+   "kind": "building-fixed-oven",
    "size": "m",
    "wdh": [
     0.383,
@@ -359217,7 +359219,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.03,
+   "thickRel": 1.91,
    "lint": [
     {
      "level": "error",
@@ -360559,7 +360561,7 @@
     "qua",
     "textile-cloth-light"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.82
   },
   {
    "kit": "quat-interior",
@@ -360732,7 +360734,7 @@
    "kit": "quat-interior",
    "name": "washing-machine",
    "hash": "58e3dccfb7",
-   "kind": "gear-machine-appliance-laundry",
+   "kind": "building-loose-laundry",
    "size": "s",
    "wdh": [
     0.436,
@@ -360774,7 +360776,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 1.1
+   "thickRel": 2.27
   },
   {
    "kit": "quat-interior",
@@ -383726,7 +383728,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.35,
+   "thickRel": 1.42,
    "lint": [
     {
      "level": "warning",
@@ -389017,7 +389019,7 @@
    "kit": "quat-space",
    "name": "roof-antenna",
    "hash": "53dcefa733",
-   "kind": "gear-machine-antenna",
+   "kind": "building-fixed-antenna",
    "size": "m",
    "wdh": [
     0.311,
@@ -389070,7 +389072,7 @@
    "kit": "quat-space",
    "name": "roof-radar",
    "hash": "eebacdb6ce",
-   "kind": "gear-machine-antenna",
+   "kind": "building-fixed-antenna",
    "size": "m",
    "wdh": [
     0.366,
@@ -389324,7 +389326,7 @@
    "kit": "quat-space",
    "name": "solar-panel-ground",
    "hash": "6f17381f59",
-   "kind": "gear-machine-solar",
+   "kind": "building-fixed-solar",
    "size": "m",
    "wdh": [
     0.72,
@@ -389376,7 +389378,7 @@
    "kit": "quat-space",
    "name": "solar-panel-structure",
    "hash": "e61cc74695",
-   "kind": "gear-machine-solar",
+   "kind": "building-fixed-solar",
    "size": "l",
    "wdh": [
     1.544,
@@ -389420,7 +389422,7 @@
    "kit": "quat-space",
    "name": "solar-panel",
    "hash": "bcaebdc377",
-   "kind": "gear-machine-solar",
+   "kind": "building-fixed-solar",
    "size": "l",
    "wdh": [
     1.509,
@@ -392462,7 +392464,7 @@
    "kit": "quat-sushi",
    "name": "drinks-fridge-anim",
    "hash": "902a159d79",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.491,
@@ -392525,7 +392527,7 @@
    "kit": "quat-sushi",
    "name": "drinks-fridge-glass",
    "hash": "f85e8f5867",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.491,
@@ -392580,7 +392582,7 @@
    "kit": "quat-sushi",
    "name": "drinks-fridge",
    "hash": "1a9232836a",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.491,
@@ -393052,7 +393054,7 @@
    "kit": "quat-sushi",
    "name": "fridge",
    "hash": "3df41e524f",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.501,
@@ -416980,7 +416982,7 @@
    "collection": "rgp",
    "name": "clock",
    "hash": "f47f6c8dff",
-   "kind": "gear-measure-clock-table",
+   "kind": "building-loose-clock-table",
    "size": "s",
    "wdh": [
     0.226,
@@ -417475,7 +417477,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.6,
+   "thickRel": 0.58,
    "lint": [
     {
      "level": "warning",
@@ -423150,12 +423152,12 @@
     "sq"
    ],
    "variant": "sq-carwash/blower-arch",
-   "thickRel": 0.46,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
+     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -423210,7 +423212,7 @@
     "tba"
    ],
    "variant": "sq-carwash/brush-arch",
-   "thickRel": 0.51
+   "thickRel": 0.53
   },
   {
    "kit": "sq-carwash",
@@ -423309,12 +423311,12 @@
     "sq"
    ],
    "variant": "sq-carwash/blower-arch",
-   "thickRel": 0.42,
+   "thickRel": 0.44,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.42 wants min 0.5"
+     "text": "I01 thickRel 0.44 wants min 0.5"
     },
     {
      "level": "warning",
@@ -423473,12 +423475,12 @@
     "tba"
    ],
    "variant": "sq-carwash/brush-arch",
-   "thickRel": 0.37,
+   "thickRel": 0.38,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.37 wants min 0.5"
+     "text": "I01 thickRel 0.38 wants min 0.5"
     },
     {
      "level": "warning",
@@ -423538,12 +423540,12 @@
     "sq",
     "tba"
    ],
-   "thickRel": 0.43,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.43 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -423598,7 +423600,7 @@
     "rubber",
     "sq"
    ],
-   "thickRel": 0.51
+   "thickRel": 0.53
   },
   {
    "kit": "sq-casino",
@@ -424562,7 +424564,7 @@
    "collection": "sq-props",
    "name": "fryer-bank",
    "hash": "e6fe6195e9",
-   "kind": "gear-machine-appliance-kitchen",
+   "kind": "building-fixed",
    "size": "s",
    "wdh": [
     0.322,
@@ -424607,7 +424609,14 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.91,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0115 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "sq-fastfood",
@@ -425657,7 +425666,7 @@
    "collection": "sq-props",
    "name": "dryer-stack",
    "hash": "2bf708f620",
-   "kind": "gear-machine-appliance-laundry",
+   "kind": "building-loose-laundry",
    "size": "m",
    "wdh": [
     0.302,
@@ -425893,7 +425902,7 @@
    "collection": "sq-props",
    "name": "washer-front",
    "hash": "503d323570",
-   "kind": "gear-machine-appliance-laundry",
+   "kind": "building-loose-laundry",
    "size": "s",
    "wdh": [
     0.362,
@@ -425939,7 +425948,7 @@
     "sq"
    ],
    "variant": "sq-laundry/washer-front",
-   "thickRel": 1.07
+   "thickRel": 2.21
   },
   {
    "kit": "sq-observatory",
@@ -425995,7 +426004,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.54
   },
   {
    "kit": "sq-observatory",
@@ -426097,7 +426106,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.52
+   "thickRel": 0.5
   },
   {
    "kit": "sq-observatory",
@@ -426152,7 +426161,7 @@
     "sq",
     "wood-dark"
    ],
-   "thickRel": 0.72
+   "thickRel": 0.69
   },
   {
    "kit": "sq-observatory",
@@ -426205,7 +426214,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.7
   },
   {
    "kit": "sq-pool",
@@ -426483,7 +426492,7 @@
    "collection": "sq-props",
    "name": "pace-clock",
    "hash": "a5f917bea7",
-   "kind": "gear-measure-clock",
+   "kind": "building-loose-clock",
    "size": "m",
    "wdh": [
     0.245,
@@ -426957,7 +426966,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.7
+   "thickRel": 1.65
   },
   {
    "kit": "sq-rink",
@@ -430391,7 +430400,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.94,
    "lint": [
     {
      "level": "warning",
@@ -434966,7 +434975,7 @@
    "kit": "styloo-furniture",
    "name": "extractor-hood",
    "hash": "4d210ec15a",
-   "kind": "gear-machine-appliance-extractor",
+   "kind": "building-fixed-extractor",
    "size": "m",
    "wdh": [
     0.525,
@@ -435004,7 +435013,7 @@
     "mounted",
     "sty"
    ],
-   "thickRel": 0.61
+   "thickRel": 1.13
   },
   {
    "kit": "styloo-furniture",
@@ -435096,7 +435105,7 @@
    "kit": "styloo-furniture",
    "name": "fridge",
    "hash": "52943da8b2",
-   "kind": "gear-machine-appliance-fridge",
+   "kind": "building-loose-fridge",
    "size": "m",
    "wdh": [
     0.49,
@@ -435521,7 +435530,7 @@
    "kit": "styloo-furniture",
    "name": "washing-machine",
    "hash": "da2813169f",
-   "kind": "gear-machine-appliance-laundry",
+   "kind": "building-loose-laundry",
    "size": "s",
    "wdh": [
     0.386,
@@ -435563,7 +435572,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.14
+   "thickRel": 2.35
   },
   {
    "kit": "styloo-furniture",
@@ -436634,7 +436643,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.92
   },
   {
    "kit": "styloo-kitchen",
@@ -437641,7 +437650,7 @@
     "sty",
     "tba"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.42
   },
   {
    "kit": "styloo-kitchen",
@@ -440462,7 +440471,7 @@
      }
     }
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "warning",
@@ -441373,7 +441382,7 @@
     "sty"
    ],
    "variant": "styloo-school/locker",
-   "thickRel": 2.43,
+   "thickRel": 2.35,
    "mark": [
     "centered"
    ]
@@ -441420,7 +441429,7 @@
     "sty"
    ],
    "variant": "styloo-school/locker",
-   "thickRel": 2.43,
+   "thickRel": 2.35,
    "mark": [
     "centered"
    ]
@@ -444732,7 +444741,7 @@
    "kit": "styloo-school",
    "name": "wall-clock",
    "hash": "e73657196f",
-   "kind": "gear-measure-clock-wall",
+   "kind": "building-loose-clock-wall",
    "size": "s",
    "wdh": [
     0.274,
@@ -446969,7 +446978,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.97
   },
   {
    "kit": "taalei-kit",
@@ -455211,7 +455220,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.5,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "warning",
