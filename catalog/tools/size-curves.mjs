@@ -102,7 +102,7 @@ const SIZES = {
   'actor-worn-apparel-glasses': 0.15,
   'actor-worn-apparel-headgear': 0.3,
   'actor-worn-apparel-quiver': 0.6,
-  'actor-worn-apparel-umbrella': 0.9,
+  'actor-held-umbrella': 0.9,
   'actor-worn-armor': 0.4,
   'actor-held-shield': 0.7,
   'resource-knowledge-book-closed': 0.25,
