@@ -5053,24 +5053,6 @@
      ]
     },
     {
-     "id": "build-towelroll",
-     "longest.min": 0.2,
-     "longest.max": 0.4,
-     "thin.min": 0.005,
-     "band.textile-cloth": [
-      "sienna"
-     ],
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "nouns": [
-      "kitchen roll",
-      "paper towel",
-      "paper towel holder"
-     ]
-    },
-    {
      "id": "build-light",
      "longest.min": 0.5,
      "longest.max": 1.2,
@@ -5079,7 +5061,9 @@
      "band.ceramic": [
       "ivory"
      ],
-     "nouns": [],
+     "nouns": [
+      "lamp"
+     ],
      "children": [
       {
        "id": "build-light-lantern",
@@ -5091,72 +5075,6 @@
         "hand lantern",
         "hanging lantern",
         "standing lantern"
-       ]
-      },
-      {
-       "id": "build-light-lamp",
-       "longest.min": 0.2,
-       "longest.max": 0.6,
-       "thin.min": 0.005,
-       "nouns": [
-        "lamp"
-       ],
-       "children": [
-        {
-         "id": "build-light-lamp-table",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "nouns": [
-          "table lamp",
-          "desk lamp"
-         ]
-        },
-        {
-         "id": "build-light-lamp-floor",
-         "longest.min": 0.6,
-         "longest.max": 0.8,
-         "nouns": [
-          "floor lamp",
-          "standing lamp"
-         ]
-        },
-        {
-         "id": "build-light-lamp-wall",
-         "longest.min": 0.25,
-         "longest.max": 0.5,
-         "nouns": [
-          "wall lamp",
-          "wall light",
-          "sconce"
-         ]
-        },
-        {
-         "id": "build-light-lamp-ceiling",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "nouns": [
-          "ceiling lamp",
-          "ceiling light"
-         ],
-         "children": [
-          {
-           "id": "build-light-lamp-ceiling-fan",
-           "longest.min": 0.45,
-           "longest.max": 0.8,
-           "nouns": [
-            "ceiling fan"
-           ]
-          },
-          {
-           "id": "build-light-lamp-ceiling-chandelier",
-           "longest.min": 0.3,
-           "longest.max": 0.5,
-           "nouns": [
-            "chandelier"
-           ]
-          }
-         ]
-        }
        ]
       }
      ]
@@ -5179,15 +5097,6 @@
        "longest.min": 0.3,
        "longest.max": 0.8,
        "children": [
-        {
-         "id": "build-furniture-seating-sofa",
-         "high.min": 0.35,
-         "high.max": 0.5,
-         "nouns": [
-          "couch",
-          "sofa"
-         ]
-        },
         {
          "id": "build-furniture-seating-bench",
          "high.min": 0.25,
@@ -5214,179 +5123,9 @@
            ]
           }
          ]
-        },
-        {
-         "id": "build-furniture-seating-stool",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "nouns": [
-          "stool"
-         ],
-         "children": [
-          {
-           "id": "build-furniture-seating-stool-bar",
-           "longest.min": 0.35,
-           "longest.max": 0.5,
-           "nouns": [
-            "bar stool",
-            "lab stool",
-            "counter stool",
-            "roller stool"
-           ]
-          },
-          {
-           "id": "build-furniture-seating-stool-foot",
-           "longest.min": 0.35,
-           "longest.max": 0.6,
-           "nouns": [
-            "footstool",
-            "ottoman",
-            "footrest",
-            "pouffe"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-furniture-storage",
-       "nouns": [
-        "plate tree"
-       ],
-       "children": [
-        {
-         "id": "build-furniture-storage-display",
-         "longest.min": 0.5,
-         "longest.max": 1,
-         "nouns": [
-          "display rack",
-          "spinner rack",
-          "slat wall",
-          "prize wall"
-         ]
-        },
-        {
-         "id": "build-furniture-storage-bookcase",
-         "longest.min": 0.4,
-         "longest.max": 1.2,
-         "nouns": [
-          "bookcase",
-          "bookshelf",
-          "shelving unit",
-          "cubby"
-         ]
-        },
-        {
-         "id": "build-furniture-storage-rack",
-         "longest.min": 0.3,
-         "longest.max": 1,
-         "nouns": [
-          "rack",
-          "ball rack",
-          "dumbbell rack",
-          "shelf cart"
-         ],
-         "children": [
-          {
-           "id": "build-furniture-storage-rack-weapon",
-           "longest.min": 0.4,
-           "longest.max": 0.9,
-           "nouns": [
-            "weapon rack",
-            "weapon stand"
-           ]
-          },
-          {
-           "id": "build-furniture-storage-rack-coat",
-           "longest.min": 0.2,
-           "longest.max": 0.9,
-           "nouns": [
-            "coat rack",
-            "coat stand",
-            "hat stand",
-            "coat hooks"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "build-furniture-storage-locker",
-         "longest.min": 0.7,
-         "longest.max": 1,
-         "scale": {
-          "small": 0.5
-         },
-         "nouns": [
-          "locker",
-          "locker bank",
-          "deposit box"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-furniture-counter",
-       "longest.min": 0.35,
-       "longest.max": 1.2,
-       "nouns": [
-        "counter",
-        "kitchen counter",
-        "worktop",
-        "kitchen bar",
-        "prep table"
-       ],
-       "children": [
-        {
-         "id": "build-furniture-counter-display",
-         "longest.min": 0.45,
-         "longest.max": 1.4,
-         "nouns": [
-          "display case",
-          "display counter",
-          "glass counter",
-          "showcase"
-         ]
         }
        ]
       }
-     ]
-    },
-    {
-     "id": "build-towelrail",
-     "longest.min": 0.25,
-     "longest.max": 0.5,
-     "band.textile-cloth": [
-      "sienna"
-     ],
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "nouns": [
-      "towel rail"
-     ]
-    },
-    {
-     "id": "build-chimney",
-     "high.min": 0.5,
-     "high.max": 4.5,
-     "scale": {
-      "small": 0.5,
-      "big": 2
-     },
-     "band.ceramic": [
-      "sienna",
-      "ivory"
-     ],
-     "tpu.max": 5000,
-     "nouns": [
-      "chimney",
-      "roof chimney",
-      "smokestack",
-      "chimney stack",
-      "fireplace chimney"
      ]
     },
     {
@@ -7354,6 +7093,27 @@
          ]
         }
        ]
+      },
+      {
+       "id": "building-structure-chimney",
+       "high.min": 0.5,
+       "high.max": 4.5,
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "band.ceramic": [
+        "sienna",
+        "ivory"
+       ],
+       "tpu.max": 5000,
+       "nouns": [
+        "chimney",
+        "roof chimney",
+        "smokestack",
+        "chimney stack",
+        "fireplace chimney"
+       ]
       }
      ]
     },
@@ -7549,6 +7309,120 @@
          "nouns": [
           "double door",
           "sliding door"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-fixed-counter",
+       "longest.min": 0.35,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "counter",
+        "kitchen counter",
+        "worktop",
+        "kitchen bar",
+        "prep table"
+       ],
+       "children": [
+        {
+         "id": "building-fixed-counter-display",
+         "longest.min": 0.45,
+         "longest.max": 1.4,
+         "nouns": [
+          "display case",
+          "display counter",
+          "glass counter",
+          "showcase"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-fixed-towelrail",
+       "longest.min": 0.25,
+       "longest.max": 0.5,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "towel rail"
+       ]
+      },
+      {
+       "id": "building-fixed-towelroll",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "kitchen roll",
+        "paper towel",
+        "paper towel holder"
+       ]
+      },
+      {
+       "id": "building-fixed-walllamp",
+       "longest.min": 0.25,
+       "longest.max": 0.5,
+       "thin.min": 0.005,
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "wall lamp",
+        "wall light",
+        "sconce"
+       ]
+      },
+      {
+       "id": "building-fixed-ceilinglamp",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "ceiling lamp",
+        "ceiling light"
+       ],
+       "children": [
+        {
+         "id": "building-fixed-ceilinglamp-fan",
+         "longest.min": 0.45,
+         "longest.max": 0.8,
+         "nouns": [
+          "ceiling fan"
+         ]
+        },
+        {
+         "id": "building-fixed-ceilinglamp-chandelier",
+         "longest.min": 0.3,
+         "longest.max": 0.5,
+         "nouns": [
+          "chandelier"
          ]
         }
        ]
@@ -7849,6 +7723,192 @@
        ],
        "nouns": [
         "bathroom mirror"
+       ]
+      },
+      {
+       "id": "building-loose-sofa",
+       "high.min": 0.35,
+       "high.max": 0.5,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "couch",
+        "sofa"
+       ]
+      },
+      {
+       "id": "building-loose-stool",
+       "longest.min": 0.2,
+       "longest.max": 0.3,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "stool"
+       ],
+       "children": [
+        {
+         "id": "building-loose-stool-bar",
+         "longest.min": 0.35,
+         "longest.max": 0.5,
+         "nouns": [
+          "bar stool",
+          "lab stool",
+          "counter stool",
+          "roller stool"
+         ]
+        },
+        {
+         "id": "building-loose-stool-foot",
+         "longest.min": 0.35,
+         "longest.max": 0.6,
+         "nouns": [
+          "footstool",
+          "ottoman",
+          "footrest",
+          "pouffe"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-bookcase",
+       "longest.min": 0.4,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "bookcase",
+        "bookshelf",
+        "shelving unit",
+        "cubby"
+       ]
+      },
+      {
+       "id": "building-loose-rack",
+       "longest.min": 0.3,
+       "longest.max": 1,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "rack",
+        "ball rack",
+        "dumbbell rack",
+        "shelf cart",
+        "plate tree"
+       ],
+       "children": [
+        {
+         "id": "building-loose-rack-weapon",
+         "longest.min": 0.4,
+         "longest.max": 0.9,
+         "nouns": [
+          "weapon rack",
+          "weapon stand"
+         ]
+        },
+        {
+         "id": "building-loose-rack-coat",
+         "longest.min": 0.2,
+         "longest.max": 0.9,
+         "nouns": [
+          "coat rack",
+          "coat stand",
+          "hat stand",
+          "coat hooks"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-locker",
+       "longest.min": 0.7,
+       "longest.max": 1,
+       "scale": {
+        "small": 0.5
+       },
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "locker",
+        "locker bank",
+        "deposit box"
+       ]
+      },
+      {
+       "id": "building-loose-display",
+       "longest.min": 0.5,
+       "longest.max": 1,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "display rack",
+        "spinner rack",
+        "slat wall",
+        "prize wall"
+       ]
+      },
+      {
+       "id": "building-loose-tablelamp",
+       "longest.min": 0.2,
+       "longest.max": 0.35,
+       "thin.min": 0.005,
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "table lamp",
+        "desk lamp"
+       ]
+      },
+      {
+       "id": "building-loose-floorlamp",
+       "longest.min": 0.6,
+       "longest.max": 0.8,
+       "thin.min": 0.005,
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "floor lamp",
+        "standing lamp"
        ]
       }
      ]
