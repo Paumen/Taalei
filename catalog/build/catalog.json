@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 243
+    "kinds": 244
    }
   },
   {
@@ -28322,6 +28322,13 @@
    "count": 6
   },
   {
+   "id": "resource-materials-components-electrical-light",
+   "name": "Light",
+   "type": "kind",
+   "description": "Electrical light parts: bulbs, switches, warning lights.",
+   "count": 4
+  },
+  {
    "id": "resource-materials-components-mechanical",
    "name": "Mechanical",
    "type": "kind",
@@ -36846,6 +36853,11 @@
    "longest.min": 0.05,
    "longest.max": 0.2,
    "tpu.max": 10000
+  },
+  "resource-materials-components-electrical-light": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 1.4
   },
   "resource-materials-components-electrical-switch": {
    "high.max": 8,
@@ -200898,7 +200910,7 @@
    "kit": "ken-factory",
    "name": "warning-orange",
    "hash": "868f7d6442",
-   "kind": "resource-materials-components-electrical",
+   "kind": "resource-materials-components-electrical-light",
    "size": "m",
    "wdh": [
     0.232,
@@ -200942,7 +200954,7 @@
    "kit": "ken-factory",
    "name": "warning-traffic",
    "hash": "b919e0d05e",
-   "kind": "resource-materials-components-electrical",
+   "kind": "resource-materials-components-electrical-light",
    "size": "m",
    "wdh": [
     0.232,
@@ -305976,7 +305988,7 @@
    "kit": "m3-base",
    "name": "light-switch",
    "hash": "4f8c466d3f",
-   "kind": "resource-materials-components-electrical",
+   "kind": "resource-materials-components-electrical-light",
    "size": "s",
    "wdh": [
     0.213,
@@ -306020,7 +306032,7 @@
    "kit": "m3-base",
    "name": "lightbulb",
    "hash": "e0f69ce02d",
-   "kind": "resource-materials-components-electrical",
+   "kind": "resource-materials-components-electrical-light",
    "size": "s",
    "wdh": [
     0.118,
