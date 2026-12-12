@@ -1,9 +1,9 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=812907084d';
-import { makeChipStrip, layoutChips, syncChips, showChipState as showState, chipName, nextState } from './chiprij.js?v=17fbe8789d';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=1aa7131b50';
+import { makeChipStrip, layoutChips, syncChips, showChipState as showState, chipName, nextState } from './chiprij.js?v=56b3c94ba1';
 import { colorSwatches, setBands } from './color-edits.js?v=85211ff018';
 import { renderCommentBox } from './comments.js?v=60f9748d91';
 import { isFlagged, setFlag } from './flags.js?v=4768977657';
-import { mountExtractBar, setPageParts, downloadExtract } from './extract.js?v=22354a4691';
+import { mountExtractBar, setPageParts, downloadExtract } from './extract.js?v=12945f5537';
 import { stamped } from './stamps.js?v=04e3ee3113';
 import {
   number, readableBytes, dimensions, longest, kindParent, kindChain,

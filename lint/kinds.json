@@ -3388,783 +3388,6 @@
    "tpu.max": 10000,
    "children": [
     {
-     "id": "gear-venue",
-     "children": [
-      {
-       "id": "gear-venue-playground",
-       "longest.min": 0.3,
-       "longest.max": 2.5,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "thin.min": 0.012,
-       "tpu.max": 5000,
-       "nouns": [
-        "slide",
-        "swing",
-        "seesaw",
-        "monkey bars",
-        "merry-go-round",
-        "spring rider",
-        "sandbox",
-        "stepping stumps"
-       ],
-       "children": [
-        {
-         "id": "gear-venue-playground-skate",
-         "longest.min": 0.6,
-         "longest.max": 5.5,
-         "nouns": [
-          "skate ramp",
-          "half-pipe",
-          "grind rail"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-venue-vending",
-       "longest.min": 0.6,
-       "longest.max": 1,
-       "thin.min": 0.026,
-       "bands.max": 6,
-       "nouns": [
-        "vending machine",
-        "phone booth",
-        "atm",
-        "kiosk",
-        "coin changer",
-        "token changer",
-        "gacha machine"
-       ]
-      },
-      {
-       "id": "gear-venue-arcade",
-       "longest.min": 0.9,
-       "longest.max": 1.2,
-       "bands.max": 6,
-       "thin.min": 0.026,
-       "nouns": [
-        "arcade machine",
-        "pinball",
-        "claw machine",
-        "slot machine",
-        "air hockey",
-        "ticket machine",
-        "dance machine",
-        "basketball game"
-       ]
-      },
-      {
-       "id": "gear-venue-target",
-       "longest.min": 0.9,
-       "longest.max": 1.6,
-       "children": [
-        {
-         "id": "gear-venue-target-dummy",
-         "longest.min": 0.6,
-         "longest.max": 0.9,
-         "thin.min": 0.005,
-         "bands.max": 8,
-         "nouns": [
-          "training dummy",
-          "training post",
-          "armour stand",
-          "mannequin",
-          "scarecrow"
-         ]
-        },
-        {
-         "id": "gear-venue-target-bullseye",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "band": [
-          "ivory"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.15,
-           "longest.max": 0.45
-          }
-         },
-         "nouns": [
-          "target",
-          "archery target"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-venue-gym",
-       "longest.min": 0.15,
-       "longest.max": 0.7,
-       "thin.min": 0.005,
-       "nouns": [
-        "dumbbell",
-        "barbell",
-        "kettlebell",
-        "weight plate",
-        "treadmill",
-        "exercise bike",
-        "power rack",
-        "punching bag"
-       ]
-      },
-      {
-       "id": "gear-venue-table",
-       "longest.min": 0.45,
-       "longest.max": 1,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "thin.min": 0.005,
-       "nouns": [
-        "casino table",
-        "card table",
-        "poker table",
-        "craps table",
-        "roulette table",
-        "playmat"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "gear-household",
-     "children": [
-      {
-       "id": "gear-household-appliance",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "nouns": [
-        "soda fountain",
-        "drink dispenser",
-        "water cooler",
-        "soda station"
-       ],
-       "children": [
-        {
-         "id": "gear-household-appliance-blender",
-         "longest.min": 0.25,
-         "longest.max": 0.45,
-         "nouns": [
-          "blender",
-          "food processor"
-         ]
-        },
-        {
-         "id": "gear-household-appliance-extractor",
-         "longest.min": 0.4,
-         "longest.max": 0.6,
-         "nouns": [
-          "extractor hood",
-          "range hood",
-          "cooker hood"
-         ]
-        },
-        {
-         "id": "gear-household-appliance-fridge",
-         "longest.min": 0.5,
-         "longest.max": 1,
-         "thin.min": 0.012,
-         "bands.max": 6,
-         "nouns": [
-          "fridge",
-          "refrigerator",
-          "freezer"
-         ]
-        },
-        {
-         "id": "gear-household-appliance-oven",
-         "longest.min": 0.5,
-         "longest.max": 0.8,
-         "thin.min": 0.005,
-         "scale": {
-          "big": {
-           "longest.min": 0.7,
-           "longest.max": 1.2
-          }
-         },
-         "nouns": [
-          "oven"
-         ]
-        },
-        {
-         "id": "gear-household-appliance-stove",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "scale": {
-          "small": {
-           "high.max": 0.4
-          },
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 0.9
-          }
-         },
-         "nouns": [
-          "stove",
-          "wood stove",
-          "log burner",
-          "barbecue"
-         ],
-         "children": [
-          {
-           "id": "gear-household-appliance-stove-range",
-           "longest.min": 0.4,
-           "longest.max": 0.6,
-           "nouns": [
-            "range",
-            "cooktop",
-            "gas stove",
-            "electric stove",
-            "induction hob",
-            "griddle"
-           ],
-           "scale": {
-            "small": {
-             "longest.min": 0.4,
-             "longest.max": 0.7
-            },
-            "big": {
-             "longest.min": 1,
-             "longest.max": 1.6
-            }
-           }
-          }
-         ]
-        },
-        {
-         "id": "gear-household-appliance-toaster",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "nouns": [
-          "toaster"
-         ]
-        },
-        {
-         "id": "gear-household-appliance-laundry",
-         "longest.min": 0.35,
-         "longest.max": 0.5,
-         "nouns": [
-          "washing machine",
-          "washer",
-          "dryer",
-          "washer-dryer"
-         ]
-        },
-        {
-         "id": "gear-household-appliance-kitchen",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "nouns": [
-          "toaster oven",
-          "rice cooker",
-          "stand mixer",
-          "hot plate",
-          "fryer",
-          "popcorn machine"
-         ],
-         "children": [
-          {
-           "id": "gear-household-appliance-kitchen-microwave",
-           "longest.min": 0.25,
-           "longest.max": 0.35,
-           "thin.min": 0.012,
-           "nouns": [
-            "microwave"
-           ]
-          },
-          {
-           "id": "gear-household-appliance-kitchen-coffeemaker",
-           "longest.min": 0.3,
-           "longest.max": 0.45,
-           "nouns": [
-            "coffee machine",
-            "coffee maker"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "gear-household-appliance-climate",
-         "longest.min": 0.2,
-         "longest.max": 0.8,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "nouns": [
-          "air conditioner",
-          "radiator"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-household-electronics",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "thin.min": 0.012,
-       "nouns": [
-        "gramophone",
-        "pos terminal"
-       ],
-       "children": [
-        {
-         "id": "gear-household-electronics-media",
-         "longest.min": 0.1,
-         "longest.max": 0.35,
-         "thin.min": 0.026,
-         "nouns": [
-          "cd",
-          "record",
-          "vinyl",
-          "record sleeve",
-          "game cartridge",
-          "usb stick"
-         ]
-        },
-        {
-         "id": "gear-household-electronics-radio",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "nouns": [
-          "radio"
-         ],
-         "children": [
-          {
-           "id": "gear-household-electronics-radio-walkietalkie",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "nouns": [
-            "walkie-talkie"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "gear-household-electronics-screen",
-         "longest.min": 0.4,
-         "longest.max": 0.7,
-         "thin.min": 0.026,
-         "nouns": [
-          "screen",
-          "display"
-         ],
-         "children": [
-          {
-           "id": "gear-household-electronics-screen-tv",
-           "longest.min": 0.3,
-           "longest.max": 1.4,
-           "thin.min": 0.012,
-           "nouns": [
-            "television",
-            "tv antenna",
-            "tv"
-           ]
-          },
-          {
-           "id": "gear-household-electronics-screen-monitor",
-           "longest.min": 0.3,
-           "longest.max": 0.4,
-           "nouns": [
-            "monitor",
-            "computer screen"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "gear-household-electronics-computer",
-         "longest.min": 0.2,
-         "longest.max": 0.7,
-         "thin.min": 0.005,
-         "nouns": [
-          "computer",
-          "laptop",
-          "computer desk",
-          "router"
-         ],
-         "children": [
-          {
-           "id": "gear-household-electronics-computer-tower",
-           "longest.min": 0.3,
-           "longest.max": 0.4,
-           "nouns": [
-            "pc tower",
-            "computer tower"
-           ]
-          },
-          {
-           "id": "gear-household-electronics-computer-keyboard",
-           "longest.min": 0.1,
-           "longest.max": 0.4,
-           "thin.min": 0.012,
-           "nouns": [
-            "keyboard (computer)",
-            "mouse (computer)"
-           ]
-          },
-          {
-           "id": "gear-household-electronics-computer-terminal",
-           "longest.min": 0.5,
-           "longest.max": 1.4,
-           "thin.min": 0.012,
-           "nouns": [
-            "computer terminal",
-            "control panel",
-            "console (computer)"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "gear-household-electronics-audio",
-         "longest.min": 0.2,
-         "longest.max": 0.8,
-         "thin.min": 0.007,
-         "nouns": [
-          "dj booth"
-         ],
-         "children": [
-          {
-           "id": "gear-household-electronics-audio-speaker",
-           "longest.min": 0.25,
-           "longest.max": 1,
-           "nouns": [
-            "speaker",
-            "studio monitor",
-            "amplifier",
-            "jukebox"
-           ]
-          },
-          {
-           "id": "gear-household-electronics-audio-mic",
-           "longest.min": 0.15,
-           "longest.max": 0.9,
-           "nouns": [
-            "microphone",
-            "mic stand"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "gear-household-electronics-camera",
-         "longest.min": 0.1,
-         "longest.max": 1.8,
-         "thin.min": 0.026,
-         "nouns": [
-          "camera",
-          "security camera",
-          "film camera",
-          "projector"
-         ]
-        },
-        {
-         "id": "gear-household-electronics-phone",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "nouns": [
-          "phone",
-          "telephone",
-          "mobile phone"
-         ]
-        },
-        {
-         "id": "gear-household-electronics-printer",
-         "longest.min": 0.3,
-         "longest.max": 0.8,
-         "nouns": [
-          "printer",
-          "copier",
-          "typewriter"
-         ]
-        },
-        {
-         "id": "gear-household-electronics-console",
-         "longest.min": 0.15,
-         "longest.max": 0.45,
-         "thin.min": 0.005,
-         "nouns": [
-          "game console",
-          "handheld console",
-          "game controller",
-          "joystick"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-household-clock",
-       "longest.min": 0.5,
-       "longest.max": 1,
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
-       "nouns": [
-        "clock",
-        "grandfather clock"
-       ],
-       "children": [
-        {
-         "id": "gear-household-clock-wall",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "nouns": [
-          "wall clock"
-         ]
-        },
-        {
-         "id": "gear-household-clock-table",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "nouns": [
-          "alarm clock"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "gear-instrument",
-     "children": [
-      {
-       "id": "gear-instrument-science",
-       "longest.min": 0.1,
-       "longest.max": 0.7,
-       "thin.min": 0.012,
-       "nouns": [
-        "autoclave",
-        "bunsen burner"
-       ],
-       "children": [
-        {
-         "id": "gear-instrument-science-astro",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "nouns": [
-          "orrery",
-          "armillary sphere",
-          "star projector"
-         ],
-         "children": [
-          {
-           "id": "gear-instrument-science-astro-globe",
-           "longest.min": 0.3,
-           "longest.max": 0.8,
-           "palette.stone-rock": [
-            "nickel"
-           ],
-           "nouns": [
-            "globe"
-           ]
-          },
-          {
-           "id": "gear-instrument-science-astro-telescope",
-           "longest.min": 0.2,
-           "longest.max": 0.8,
-           "nouns": [
-            "telescope"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "gear-instrument-science-scale",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper",
-          "metal-iron-dark"
-         ],
-         "nouns": [
-          "scale (weighing)",
-          "balance scale",
-          "hanging scale",
-          "kitchen scale"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-instrument-music",
-       "longest.min": 0.35,
-       "longest.max": 1.6,
-       "scale": {
-        "small": 0.5
-       },
-       "thin.min": 0.005,
-       "tpu.max": 5000,
-       "nouns": [
-        "gong",
-        "microphone stand"
-       ],
-       "children": [
-        {
-         "id": "gear-instrument-music-bell",
-         "longest.min": 0.2,
-         "longest.max": 0.8,
-         "has": [
-          [
-           "metal-copper",
-           "metal-gold"
-          ]
-         ],
-         "nouns": [
-          "bell"
-         ]
-        },
-        {
-         "id": "gear-instrument-music-string",
-         "longest.min": 0.45,
-         "longest.max": 0.6,
-         "nouns": [
-          "lute",
-          "guitar",
-          "mandolin"
-         ]
-        },
-        {
-         "id": "gear-instrument-music-drum",
-         "longest.min": 0.4,
-         "longest.max": 1,
-         "nouns": [
-          "drum",
-          "drum kit"
-         ]
-        },
-        {
-         "id": "gear-instrument-music-horn",
-         "longest.min": 0.3,
-         "longest.max": 0.5,
-         "nouns": [
-          "horn"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.2,
-           "longest.max": 0.35
-          }
-         }
-        }
-       ]
-      },
-      {
-       "id": "gear-instrument-toy",
-       "longest.min": 0.05,
-       "longest.max": 3.5,
-       "thin.min": 0.005,
-       "bands.max": 9,
-       "nouns": [
-        "toy",
-        "plushie",
-        "puzzle cube",
-        "pacifier",
-        "sled"
-       ],
-       "children": [
-        {
-         "id": "gear-instrument-toy-game",
-         "longest.min": 0.05,
-         "longest.max": 1.2,
-         "nouns": [
-          "dice",
-          "casino chip",
-          "roulette wheel",
-          "prize wheel",
-          "wheel of fortune",
-          "chip tray",
-          "big six wheel",
-          "deck box"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-instrument-trap",
-       "longest.min": 0.2,
-       "longest.max": 1.2,
-       "mat.metal": [
-        "metal-steel"
-       ],
-       "nouns": [
-        "pulley",
-        "bear trap"
-       ]
-      },
-      {
-       "id": "gear-instrument-siege",
-       "longest.min": 1.6,
-       "longest.max": 5,
-       "mat.metal": [
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "thin.min": 0.012,
-       "children": [
-        {
-         "id": "gear-instrument-siege-cannon",
-         "longest.min": 0.5,
-         "longest.max": 1.2,
-         "nouns": [
-          "cannon"
-         ]
-        },
-        {
-         "id": "gear-instrument-siege-ammunition",
-         "longest.min": 0.1,
-         "longest.max": 0.3,
-         "scale": {
-          "big": 3
-         },
-         "children": [
-          {
-           "id": "gear-instrument-siege-ammunition-cannonball",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "scale": {
-            "big": {
-             "longest.min": 0.4,
-             "longest.max": 0.6
-            }
-           },
-           "nouns": [
-            "cannonball",
-            "catapult ball"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "gear-instrument-siege-catapult",
-         "longest.min": 1.6,
-         "longest.max": 5,
-         "nouns": [
-          "catapult",
-          "trebuchet",
-          "mangonel"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "gear-machine",
      "longest.min": 0.5,
      "longest.max": 3,
@@ -4229,42 +3452,814 @@
         "wind pump",
         "windpump"
        ]
+      },
+      {
+       "id": "gear-machine-appliance",
+       "longest.min": 0.2,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "nouns": [
+        "soda fountain",
+        "drink dispenser",
+        "water cooler",
+        "soda station"
+       ],
+       "children": [
+        {
+         "id": "gear-machine-appliance-blender",
+         "longest.min": 0.25,
+         "longest.max": 0.45,
+         "nouns": [
+          "blender",
+          "food processor"
+         ]
+        },
+        {
+         "id": "gear-machine-appliance-extractor",
+         "longest.min": 0.4,
+         "longest.max": 0.6,
+         "nouns": [
+          "extractor hood",
+          "range hood",
+          "cooker hood"
+         ]
+        },
+        {
+         "id": "gear-machine-appliance-fridge",
+         "longest.min": 0.5,
+         "longest.max": 1,
+         "thin.min": 0.012,
+         "bands.max": 6,
+         "nouns": [
+          "fridge",
+          "refrigerator",
+          "freezer"
+         ]
+        },
+        {
+         "id": "gear-machine-appliance-oven",
+         "longest.min": 0.5,
+         "longest.max": 0.8,
+         "thin.min": 0.005,
+         "scale": {
+          "big": {
+           "longest.min": 0.7,
+           "longest.max": 1.2
+          }
+         },
+         "nouns": [
+          "oven"
+         ]
+        },
+        {
+         "id": "gear-machine-appliance-stove",
+         "longest.min": 0.45,
+         "longest.max": 0.7,
+         "scale": {
+          "small": {
+           "high.max": 0.4
+          },
+          "big": {
+           "longest.min": 0.6,
+           "longest.max": 0.9
+          }
+         },
+         "nouns": [
+          "stove",
+          "wood stove",
+          "log burner",
+          "barbecue"
+         ],
+         "children": [
+          {
+           "id": "gear-machine-appliance-stove-range",
+           "longest.min": 0.4,
+           "longest.max": 0.6,
+           "nouns": [
+            "range",
+            "cooktop",
+            "gas stove",
+            "electric stove",
+            "induction hob",
+            "griddle"
+           ],
+           "scale": {
+            "small": {
+             "longest.min": 0.4,
+             "longest.max": 0.7
+            },
+            "big": {
+             "longest.min": 1,
+             "longest.max": 1.6
+            }
+           }
+          }
+         ]
+        },
+        {
+         "id": "gear-machine-appliance-toaster",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "nouns": [
+          "toaster"
+         ]
+        },
+        {
+         "id": "gear-machine-appliance-laundry",
+         "longest.min": 0.35,
+         "longest.max": 0.5,
+         "nouns": [
+          "washing machine",
+          "washer",
+          "dryer",
+          "washer-dryer"
+         ]
+        },
+        {
+         "id": "gear-machine-appliance-kitchen",
+         "longest.min": 0.3,
+         "longest.max": 0.6,
+         "nouns": [
+          "toaster oven",
+          "rice cooker",
+          "stand mixer",
+          "hot plate",
+          "fryer",
+          "popcorn machine"
+         ],
+         "children": [
+          {
+           "id": "gear-machine-appliance-kitchen-microwave",
+           "longest.min": 0.25,
+           "longest.max": 0.35,
+           "thin.min": 0.012,
+           "nouns": [
+            "microwave"
+           ]
+          },
+          {
+           "id": "gear-machine-appliance-kitchen-coffeemaker",
+           "longest.min": 0.3,
+           "longest.max": 0.45,
+           "nouns": [
+            "coffee machine",
+            "coffee maker"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "gear-machine-appliance-climate",
+         "longest.min": 0.2,
+         "longest.max": 0.8,
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "nouns": [
+          "air conditioner",
+          "radiator"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-machine-forge",
+       "longest.min": 0.45,
+       "longest.max": 4,
+       "tpu.max": 10000,
+       "nouns": [
+        "furnace",
+        "smelter",
+        "forge (hearth)",
+        "bellows"
+       ],
+       "children": [
+        {
+         "id": "gear-machine-forge-anvil",
+         "longest.min": 0.45,
+         "longest.max": 0.6,
+         "mat.metal": [
+          "metal-steel"
+         ],
+         "nouns": [
+          "anvil"
+         ]
+        },
+        {
+         "id": "gear-machine-forge-grinder",
+         "longest.min": 0.5,
+         "longest.max": 0.8,
+         "mat.metal": [
+          "metal-steel"
+         ],
+         "nouns": [
+          "grinder",
+          "grindstone",
+          "workbench (grinding)"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-machine-vending",
+       "longest.min": 0.6,
+       "longest.max": 1,
+       "thin.min": 0.026,
+       "bands.max": 6,
+       "tpu.max": 10000,
+       "nouns": [
+        "vending machine",
+        "phone booth",
+        "atm",
+        "kiosk",
+        "coin changer",
+        "token changer",
+        "gacha machine"
+       ]
       }
      ]
     },
     {
-     "id": "gear-forge",
-     "longest.min": 0.45,
-     "longest.max": 4,
-     "nouns": [
-      "furnace",
-      "smelter",
-      "forge (hearth)",
-      "bellows"
-     ],
+     "id": "gear-leisure",
      "children": [
       {
-       "id": "gear-forge-anvil",
-       "longest.min": 0.45,
-       "longest.max": 0.6,
+       "id": "gear-leisure-playground",
+       "longest.min": 0.3,
+       "longest.max": 2.5,
        "mat.metal": [
-        "metal-steel"
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
        ],
+       "thin.min": 0.012,
+       "tpu.max": 5000,
        "nouns": [
-        "anvil"
+        "slide",
+        "swing",
+        "seesaw",
+        "monkey bars",
+        "merry-go-round",
+        "spring rider",
+        "sandbox",
+        "stepping stumps"
+       ],
+       "children": [
+        {
+         "id": "gear-leisure-playground-skate",
+         "longest.min": 0.6,
+         "longest.max": 5.5,
+         "nouns": [
+          "skate ramp",
+          "half-pipe",
+          "grind rail"
+         ]
+        }
        ]
       },
       {
-       "id": "gear-forge-grinder",
-       "longest.min": 0.5,
-       "longest.max": 0.8,
+       "id": "gear-leisure-target",
+       "longest.min": 0.9,
+       "longest.max": 1.6,
+       "children": [
+        {
+         "id": "gear-leisure-target-dummy",
+         "longest.min": 0.6,
+         "longest.max": 0.9,
+         "thin.min": 0.005,
+         "bands.max": 8,
+         "nouns": [
+          "training dummy",
+          "training post",
+          "armour stand",
+          "mannequin",
+          "scarecrow"
+         ]
+        },
+        {
+         "id": "gear-leisure-target-bullseye",
+         "longest.min": 0.45,
+         "longest.max": 0.7,
+         "band": [
+          "ivory"
+         ],
+         "scale": {
+          "small": {
+           "longest.min": 0.15,
+           "longest.max": 0.45
+          }
+         },
+         "nouns": [
+          "target",
+          "archery target"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-leisure-gym",
+       "longest.min": 0.15,
+       "longest.max": 0.7,
+       "thin.min": 0.005,
+       "nouns": [
+        "barbell",
+        "weight plate",
+        "treadmill",
+        "exercise bike",
+        "power rack",
+        "punching bag"
+       ]
+      },
+      {
+       "id": "gear-leisure-table",
+       "longest.min": 0.45,
+       "longest.max": 1,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "thin.min": 0.005,
+       "nouns": [
+        "casino table",
+        "card table",
+        "poker table",
+        "craps table",
+        "roulette table",
+        "playmat"
+       ]
+      },
+      {
+       "id": "gear-leisure-toy",
+       "longest.min": 0.05,
+       "longest.max": 3.5,
+       "thin.min": 0.005,
+       "bands.max": 9,
+       "nouns": [
+        "toy",
+        "plushie",
+        "puzzle cube",
+        "pacifier",
+        "sled"
+       ],
+       "children": [
+        {
+         "id": "gear-leisure-toy-game",
+         "longest.min": 0.05,
+         "longest.max": 1.2,
+         "nouns": [
+          "dice",
+          "casino chip",
+          "roulette wheel",
+          "prize wheel",
+          "wheel of fortune",
+          "chip tray",
+          "big six wheel",
+          "deck box"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-leisure-music",
+       "longest.min": 0.35,
+       "longest.max": 1.6,
+       "scale": {
+        "small": 0.5
+       },
+       "thin.min": 0.005,
+       "tpu.max": 5000,
+       "nouns": [
+        "gong"
+       ],
+       "children": [
+        {
+         "id": "gear-leisure-music-bell",
+         "longest.min": 0.2,
+         "longest.max": 0.8,
+         "has": [
+          [
+           "metal-copper",
+           "metal-gold"
+          ]
+         ],
+         "nouns": [
+          "bell"
+         ]
+        },
+        {
+         "id": "gear-leisure-music-string",
+         "longest.min": 0.45,
+         "longest.max": 0.6,
+         "nouns": [
+          "lute",
+          "guitar",
+          "mandolin"
+         ]
+        },
+        {
+         "id": "gear-leisure-music-drum",
+         "longest.min": 0.4,
+         "longest.max": 1,
+         "nouns": [
+          "drum",
+          "drum kit"
+         ]
+        },
+        {
+         "id": "gear-leisure-music-horn",
+         "longest.min": 0.3,
+         "longest.max": 0.5,
+         "nouns": [
+          "horn"
+         ],
+         "scale": {
+          "small": {
+           "longest.min": 0.2,
+           "longest.max": 0.35
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gear-combat",
+     "children": [
+      {
+       "id": "gear-combat-siege",
+       "longest.min": 1.6,
+       "longest.max": 5,
+       "mat.metal": [
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "thin.min": 0.012,
+       "children": [
+        {
+         "id": "gear-combat-siege-cannon",
+         "longest.min": 0.5,
+         "longest.max": 1.2,
+         "nouns": [
+          "cannon"
+         ]
+        },
+        {
+         "id": "gear-combat-siege-ammunition",
+         "longest.min": 0.1,
+         "longest.max": 0.3,
+         "scale": {
+          "big": 3
+         },
+         "children": [
+          {
+           "id": "gear-combat-siege-ammunition-cannonball",
+           "longest.min": 0.15,
+           "longest.max": 0.2,
+           "scale": {
+            "big": {
+             "longest.min": 0.4,
+             "longest.max": 0.6
+            }
+           },
+           "nouns": [
+            "cannonball",
+            "catapult ball"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "gear-combat-siege-catapult",
+         "longest.min": 1.6,
+         "longest.max": 5,
+         "nouns": [
+          "catapult",
+          "trebuchet",
+          "mangonel"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-combat-trap",
+       "longest.min": 0.2,
+       "longest.max": 1.2,
        "mat.metal": [
         "metal-steel"
        ],
        "nouns": [
-        "grinder",
-        "grindstone",
-        "workbench (grinding)"
+        "pulley",
+        "bear trap"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gear-measure",
+     "longest.min": 0.1,
+     "longest.max": 0.7,
+     "thin.min": 0.012,
+     "nouns": [
+      "autoclave",
+      "bunsen burner"
+     ],
+     "children": [
+      {
+       "id": "gear-measure-astro",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "nouns": [
+        "orrery",
+        "armillary sphere",
+        "star projector"
+       ],
+       "children": [
+        {
+         "id": "gear-measure-astro-globe",
+         "longest.min": 0.3,
+         "longest.max": 0.8,
+         "palette.stone-rock": [
+          "nickel"
+         ],
+         "nouns": [
+          "globe"
+         ]
+        },
+        {
+         "id": "gear-measure-astro-telescope",
+         "longest.min": 0.2,
+         "longest.max": 0.8,
+         "nouns": [
+          "telescope"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-measure-scale",
+       "longest.min": 0.3,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper",
+        "metal-iron-dark"
+       ],
+       "nouns": [
+        "scale (weighing)",
+        "balance scale",
+        "hanging scale",
+        "kitchen scale"
+       ]
+      },
+      {
+       "id": "gear-measure-clock",
+       "longest.min": 0.5,
+       "longest.max": 1,
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "clock",
+        "grandfather clock"
+       ],
+       "children": [
+        {
+         "id": "gear-measure-clock-wall",
+         "longest.min": 0.25,
+         "longest.max": 0.4,
+         "nouns": [
+          "wall clock"
+         ]
+        },
+        {
+         "id": "gear-measure-clock-table",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "nouns": [
+          "alarm clock"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gear-electronics",
+     "longest.min": 0.3,
+     "longest.max": 0.45,
+     "thin.min": 0.012,
+     "nouns": [
+      "gramophone",
+      "pos terminal"
+     ],
+     "children": [
+      {
+       "id": "gear-electronics-media",
+       "longest.min": 0.1,
+       "longest.max": 0.35,
+       "thin.min": 0.026,
+       "nouns": [
+        "cd",
+        "record",
+        "vinyl",
+        "record sleeve",
+        "game cartridge",
+        "usb stick"
+       ]
+      },
+      {
+       "id": "gear-electronics-radio",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "nouns": [
+        "radio"
+       ],
+       "children": [
+        {
+         "id": "gear-electronics-radio-walkietalkie",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "walkie-talkie"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-electronics-screen",
+       "longest.min": 0.4,
+       "longest.max": 0.7,
+       "thin.min": 0.026,
+       "nouns": [
+        "screen",
+        "display"
+       ],
+       "children": [
+        {
+         "id": "gear-electronics-screen-tv",
+         "longest.min": 0.3,
+         "longest.max": 1.4,
+         "thin.min": 0.012,
+         "nouns": [
+          "television",
+          "tv antenna",
+          "tv"
+         ]
+        },
+        {
+         "id": "gear-electronics-screen-monitor",
+         "longest.min": 0.3,
+         "longest.max": 0.4,
+         "nouns": [
+          "monitor",
+          "computer screen"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-electronics-computer",
+       "longest.min": 0.2,
+       "longest.max": 0.7,
+       "thin.min": 0.005,
+       "nouns": [
+        "computer",
+        "laptop",
+        "computer desk",
+        "router"
+       ],
+       "children": [
+        {
+         "id": "gear-electronics-computer-tower",
+         "longest.min": 0.3,
+         "longest.max": 0.4,
+         "nouns": [
+          "pc tower",
+          "computer tower"
+         ]
+        },
+        {
+         "id": "gear-electronics-computer-keyboard",
+         "longest.min": 0.1,
+         "longest.max": 0.4,
+         "thin.min": 0.012,
+         "nouns": [
+          "keyboard (computer)",
+          "mouse (computer)"
+         ]
+        },
+        {
+         "id": "gear-electronics-computer-terminal",
+         "longest.min": 0.5,
+         "longest.max": 1.4,
+         "thin.min": 0.012,
+         "nouns": [
+          "computer terminal",
+          "control panel",
+          "console (computer)"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-electronics-audio",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "thin.min": 0.007,
+       "nouns": [
+        "dj booth"
+       ],
+       "children": [
+        {
+         "id": "gear-electronics-audio-speaker",
+         "longest.min": 0.25,
+         "longest.max": 1,
+         "nouns": [
+          "speaker",
+          "studio monitor",
+          "amplifier",
+          "jukebox"
+         ]
+        },
+        {
+         "id": "gear-electronics-audio-mic",
+         "longest.min": 0.15,
+         "longest.max": 0.9,
+         "nouns": [
+          "microphone",
+          "mic stand"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "gear-electronics-camera",
+       "longest.min": 0.1,
+       "longest.max": 1.8,
+       "thin.min": 0.026,
+       "nouns": [
+        "camera",
+        "security camera",
+        "film camera",
+        "projector"
+       ]
+      },
+      {
+       "id": "gear-electronics-phone",
+       "longest.min": 0.2,
+       "longest.max": 0.35,
+       "thin.min": 0.005,
+       "nouns": [
+        "phone",
+        "telephone",
+        "mobile phone"
+       ]
+      },
+      {
+       "id": "gear-electronics-printer",
+       "longest.min": 0.3,
+       "longest.max": 0.8,
+       "nouns": [
+        "printer",
+        "copier",
+        "typewriter"
+       ]
+      },
+      {
+       "id": "gear-electronics-console",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "nouns": [
+        "game console",
+        "handheld console",
+        "game controller",
+        "joystick"
+       ]
+      },
+      {
+       "id": "gear-electronics-arcade",
+       "longest.min": 0.9,
+       "longest.max": 1.2,
+       "bands.max": 6,
+       "thin.min": 0.026,
+       "nouns": [
+        "arcade machine",
+        "pinball",
+        "claw machine",
+        "slot machine",
+        "air hockey",
+        "ticket machine",
+        "dance machine",
+        "basketball game"
        ]
       }
      ]
@@ -5684,14 +5679,9 @@
           "toilet paper holder",
           "toilet roll holder"
          ]
-        }
-       ]
-      },
-      {
-       "id": "build-interior-kitchen",
-       "children": [
+        },
         {
-         "id": "build-interior-kitchen-towelroll",
+         "id": "build-interior-bathroom-towelroll",
          "longest.min": 0.2,
          "longest.max": 0.4,
          "thin.min": 0.005,
