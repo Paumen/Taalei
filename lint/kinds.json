@@ -2039,7 +2039,8 @@
           "textile",
           "cotton reel",
           "clothes hanger",
-          "clothes peg"
+          "clothes peg",
+          "clothing rack"
          ],
          "children": [
           {
@@ -4176,7 +4177,8 @@
      "thin.min": 0.012,
      "nouns": [
       "gramophone",
-      "pos terminal"
+      "pos terminal",
+      "cash register"
      ],
      "children": [
       {
@@ -5245,10 +5247,7 @@
         {
          "id": "build-prefab-roof-unit",
          "longest.min": 0.5,
-         "longest.max": 2.5
-        },
-        {
-         "id": "build-prefab-roof-trim",
+         "longest.max": 2.5,
          "nouns": [
           "roof tile",
           "ridge tile",
@@ -5767,15 +5766,6 @@
          ]
         },
         {
-         "id": "build-interior-sanitary-sink",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "nouns": [
-          "bathroom sink",
-          "bathroom cabinet"
-         ]
-        },
-        {
          "id": "build-interior-sanitary-shower",
          "longest.min": 0.7,
          "longest.max": 1.2,
@@ -6162,7 +6152,9 @@
            "nouns": [
             "counter sink",
             "kitchen sink",
-            "sink"
+            "sink",
+            "bathroom sink",
+            "bathroom cabinet"
            ]
           },
           {
@@ -6176,32 +6168,6 @@
             "showcase"
            ]
           }
-         ]
-        },
-        {
-         "id": "build-interior-furniture-noticeboard",
-         "longest.min": 0.3,
-         "longest.max": 1.4,
-         "scale": {
-          "small": 0.4,
-          "big": 2
-         },
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "palette.textile-cloth-dark": [
-          "hunter"
-         ],
-         "nouns": [
-          "notice board",
-          "noticeboard",
-          "corkboard",
-          "bulletin board",
-          "chalkboard"
          ]
         }
        ]
@@ -6943,6 +6909,39 @@
        "nouns": [
         "flag",
         "pennant"
+       ]
+      },
+      {
+       "id": "infra-marker-noticeboard",
+       "tpu.max": 5000,
+       "thin.min": 0.005,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "longest.min": 0.3,
+       "longest.max": 1.4,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "scale": {
+        "small": 0.4,
+        "big": 2
+       },
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "nouns": [
+        "notice board",
+        "noticeboard",
+        "corkboard",
+        "bulletin board",
+        "chalkboard"
        ]
       }
      ]

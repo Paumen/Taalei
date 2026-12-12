@@ -917,7 +917,7 @@
    ],
    "kitCheck": {
     "factor": 0.92,
-    "kinds": 51
+    "kinds": 50
    }
   },
   {
@@ -1035,7 +1035,7 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1,
+    "factor": 0.99,
     "kinds": 64
    }
   },
@@ -1491,7 +1491,7 @@
    ],
    "kitCheck": {
     "factor": 0.92,
-    "kinds": 117
+    "kinds": 116
    }
   },
   {
@@ -3012,7 +3012,7 @@
    },
    "kitCheck": {
     "factor": 0.98,
-    "kinds": 59
+    "kinds": 58
    }
   },
   {
@@ -4565,8 +4565,8 @@
     "none": 8
    },
    "kitCheck": {
-    "factor": 1.02,
-    "kinds": 42
+    "factor": 1.03,
+    "kinds": 41
    }
   },
   {
@@ -27597,7 +27597,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 1254
+   "count": 1255
   },
   {
    "id": "resource-food",
@@ -28130,7 +28130,7 @@
    "name": "Materials",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 493
+   "count": 494
   },
   {
    "id": "resource-materials-raw",
@@ -28214,14 +28214,14 @@
    "name": "Components",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 326
+   "count": 327
   },
   {
    "id": "resource-materials-components-textile",
    "name": "Textile",
    "type": "kind",
    "description": "Rope, cloth rolls, textile stacks, thread.",
-   "count": 41
+   "count": 42
   },
   {
    "id": "resource-materials-components-textile-rope",
@@ -28936,7 +28936,7 @@
    "name": "Gear",
    "type": "kind",
    "description": "Things a character operates where they stand. Asked in order, first yes wins: weapon or trap → combat; electronic device → electronics; machine → machine; measures or observes → measure; the rest, unpowered things for fun or sport → leisure. A leaf kind goes where most of its models land.",
-   "count": 734
+   "count": 736
   },
   {
    "id": "gear-machine",
@@ -29357,7 +29357,7 @@
    "name": "Electronics",
    "type": "kind",
    "description": "Electronic device with a screen, speaker or buttons: television, computer, speaker, camera, console, arcade machine.",
-   "count": 154
+   "count": 156
   },
   {
    "id": "gear-electronics-media",
@@ -29673,7 +29673,7 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 2763
+   "count": 2750
   },
   {
    "id": "build-finished",
@@ -30047,14 +30047,7 @@
    "name": "Unit",
    "type": "kind",
    "description": "Roof piece covering one full module of the kit grid.",
-   "count": 46
-  },
-  {
-   "id": "build-prefab-roof-trim",
-   "name": "Trim",
-   "type": "kind",
-   "description": "Single tile or edge strip laid on a roof: roof tile, ridge tile, roof ridge, roof rake.",
-   "count": 9
+   "count": 55
   },
   {
    "id": "build-prefab-roof-tower",
@@ -30286,7 +30279,7 @@
    "name": "Interior",
    "type": "kind",
    "description": "Everything inside a building: furniture, lights, bathroom, textiles, fittings.",
-   "count": 815,
+   "count": 802,
    "color": "#c07c8a"
   },
   {
@@ -30358,7 +30351,7 @@
    "name": "Sanitary",
    "type": "kind",
    "description": "Fixed bathroom fitting: toilet, bathtub, shower, washbasin, bathroom mirror, towel rail, changing stall.",
-   "count": 61
+   "count": 52
   },
   {
    "id": "build-interior-sanitary-bath",
@@ -30379,13 +30372,6 @@
    "name": "Mirror",
    "type": "kind",
    "description": "bathroom mirror",
-   "count": 9
-  },
-  {
-   "id": "build-interior-sanitary-sink",
-   "name": "Sink",
-   "type": "kind",
-   "description": "bathroom sink, bathroom cabinet",
    "count": 9
   },
   {
@@ -30421,7 +30407,7 @@
    "name": "Furniture",
    "type": "kind",
    "description": "Furniture: seating, table, bed, storage.",
-   "count": 617
+   "count": 613
   },
   {
    "id": "build-interior-furniture-seating",
@@ -30568,7 +30554,7 @@
    "name": "Storage",
    "type": "kind",
    "description": "chest of drawers, dresser, coat rack, weapon rack",
-   "count": 185
+   "count": 184
   },
   {
    "id": "build-interior-furniture-storage-dresser",
@@ -30617,7 +30603,7 @@
    "name": "Rack",
    "type": "kind",
    "description": "Open rack for holding goods or gear: ball or dumbbell rack.",
-   "count": 31
+   "count": 30
   },
   {
    "id": "build-interior-furniture-storage-rack-weapon",
@@ -30631,7 +30617,7 @@
    "name": "Coat rack",
    "type": "kind",
    "description": "Standing or wall coat rack with hooks.",
-   "count": 9
+   "count": 8
   },
   {
    "id": "build-interior-furniture-storage-bookcase",
@@ -30645,14 +30631,14 @@
    "name": "Counter",
    "type": "kind",
    "description": "counter, kitchen counter, worktop, kitchen bar, prep table",
-   "count": 46
+   "count": 53
   },
   {
    "id": "build-interior-furniture-counter-sink",
    "name": "Counter sink",
    "type": "kind",
    "description": "Counter or table with a sink basin set in its top.",
-   "count": 10
+   "count": 19
   },
   {
    "id": "build-interior-furniture-counter-display",
@@ -30660,13 +30646,6 @@
    "type": "kind",
    "description": "display case, display counter, glass counter, showcase",
    "count": 5
-  },
-  {
-   "id": "build-interior-furniture-noticeboard",
-   "name": "Noticeboard",
-   "type": "kind",
-   "description": "notice board, noticeboard, corkboard, bulletin board",
-   "count": 10
   },
   {
    "id": "build-interior-textile",
@@ -30715,7 +30694,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 740
+   "count": 750
   },
   {
    "id": "infra-barrier",
@@ -30983,7 +30962,7 @@
    "name": "Marker",
    "type": "kind",
    "description": "",
-   "count": 133
+   "count": 143
   },
   {
    "id": "infra-marker-light",
@@ -31054,6 +31033,13 @@
    "type": "kind",
    "description": "flag, pennant",
    "count": 21
+  },
+  {
+   "id": "infra-marker-noticeboard",
+   "name": "Noticeboard",
+   "type": "kind",
+   "description": "notice board, noticeboard, corkboard, bulletin board",
+   "count": 10
   },
   {
    "id": "env",
@@ -32728,7 +32714,6 @@
     "build-prefab-ladder-steel",
     "build-interior-furniture-storage-cabinet",
     "build-interior-furniture-storage-cabinet-wall",
-    "build-interior-furniture-noticeboard",
     "build-interior-textile-rug",
     "infra-barrier-fence",
     "infra-barrier-crowd",
@@ -32737,6 +32722,7 @@
     "infra-marker-sign-road",
     "infra-marker-sign-signpost",
     "infra-marker-flag",
+    "infra-marker-noticeboard",
     "env-terrain-remains-deadwood-tree",
     "env-living-flora-plant-leafy",
     "env-living-flora-plant-leafy-potted",
@@ -32793,7 +32779,6 @@
     "build-prefab-road",
     "build-prefab-bridge-section",
     "build-prefab-bridge-long",
-    "build-interior-furniture-noticeboard",
     "build-interior-textile-rug",
     "infra-barrier-fence",
     "infra-barrier-crowd",
@@ -32804,6 +32789,7 @@
     "infra-marker-sign-road",
     "infra-marker-sign-signpost",
     "infra-marker-flag",
+    "infra-marker-noticeboard",
     "env-terrain-remains-bones-skull",
     "env-terrain-remains-bones-limb",
     "env-terrain-remains-bones-ribcage",
@@ -33106,7 +33092,6 @@
   "build-interior-furniture-counter",
   "build-interior-furniture-counter-display",
   "build-interior-furniture-counter-sink",
-  "build-interior-furniture-noticeboard",
   "build-interior-furniture-seating-chair",
   "build-interior-furniture-seating-chair-desk",
   "build-interior-furniture-seating-chair-lounge",
@@ -33134,7 +33119,6 @@
   "build-interior-sanitary-bath",
   "build-interior-sanitary-mirror",
   "build-interior-sanitary-shower",
-  "build-interior-sanitary-sink",
   "build-interior-sanitary-toilet",
   "build-interior-sanitary-toiletroll",
   "build-interior-sanitary-towelrail",
@@ -33314,6 +33298,7 @@
   "gear-combat-siege-cannon",
   "gear-combat-siege-catapult",
   "gear-combat-trap",
+  "gear-electronics",
   "gear-electronics-arcade",
   "gear-electronics-audio",
   "gear-electronics-audio-mic",
@@ -33386,6 +33371,7 @@
   "infra-marker-light-street",
   "infra-marker-light-traffic",
   "infra-marker-mailbox",
+  "infra-marker-noticeboard",
   "infra-marker-sign-road",
   "infra-marker-sign-signpost",
   "infra-vehicle-air",
@@ -34257,12 +34243,6 @@
    "longest.max": 0.9,
    "tpu.max": 5000
   },
-  "build-interior-furniture-noticeboard": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 1.4,
-   "tpu.max": 5000
-  },
   "build-interior-furniture-seating-bench-backrest": {
    "high.min": 0.35,
    "high.max": 0.5,
@@ -34486,12 +34466,6 @@
    "high.max": 8,
    "longest.min": 0.7,
    "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "build-interior-sanitary-sink": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.6,
    "tpu.max": 5000
   },
   "build-interior-sanitary-toilet": {
@@ -34743,12 +34717,6 @@
    "tpu.max": 5000
   },
   "build-prefab-roof-tower": {
-   "high.max": 8,
-   "longest.min": 2,
-   "longest.max": 3,
-   "tpu.max": 5000
-  },
-  "build-prefab-roof-trim": {
    "high.max": 8,
    "longest.min": 2,
    "longest.max": 3,
@@ -35739,6 +35707,12 @@
    "longest.max": 1.2,
    "tpu.max": 10000
   },
+  "gear-electronics": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.45,
+   "tpu.max": 10000
+  },
   "gear-electronics-arcade": {
    "high.max": 8,
    "longest.min": 0.9,
@@ -36283,6 +36257,12 @@
    "high.max": 8,
    "longest.min": 0.6,
    "longest.max": 0.9,
+   "tpu.max": 5000
+  },
+  "infra-marker-noticeboard": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 1.4,
    "tpu.max": 5000
   },
   "infra-marker-sign-road": {
@@ -37875,18 +37855,6 @@
    "longest.max": 0.4,
    "tpu.max": 5000
   },
-  "build-interior-furniture-noticeboard scale-small": {
-   "high.max": 8,
-   "longest.min": 0.12,
-   "longest.max": 0.56,
-   "tpu.max": 5000
-  },
-  "build-interior-furniture-noticeboard scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 2.8,
-   "tpu.max": 5000
-  },
   "build-interior-textile-rug scale-small": {
    "high.max": 8,
    "longest.min": 0.25,
@@ -38082,6 +38050,18 @@
   "infra-marker-flag scale-big": {
    "high.max": 8,
    "longest.min": 1.4,
+   "longest.max": 2.8,
+   "tpu.max": 5000
+  },
+  "infra-marker-noticeboard scale-small": {
+   "high.max": 8,
+   "longest.min": 0.12,
+   "longest.max": 0.56,
+   "tpu.max": 5000
+  },
+  "infra-marker-noticeboard scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
    "longest.max": 2.8,
    "tpu.max": 5000
   },
@@ -38563,7 +38543,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.88,
+   "thickRel": 2.92,
    "lint": [
     {
      "level": "warning",
@@ -38919,7 +38899,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 0.95,
+   "thickRel": 0.96,
    "lint": [
     {
      "level": "warning",
@@ -39082,7 +39062,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.75,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "warning",
@@ -45645,7 +45625,7 @@
     "metal-gold",
     "special-liquid"
    ],
-   "thickRel": 1.55,
+   "thickRel": 1.56,
    "lint": [
     {
      "level": "warning",
@@ -51020,7 +51000,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.69
   },
   {
    "kit": "bedroom",
@@ -55791,7 +55771,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.98
   },
   {
    "kit": "cooking-assets",
@@ -64690,7 +64670,7 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 0.66,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "error",
@@ -74636,7 +74616,7 @@
     "stone-masonry-light"
    ],
    "variant": "fs-house/bar-corner-inner",
-   "thickRel": 0.66
+   "thickRel": 0.67
   },
   {
    "kit": "fs-house",
@@ -74681,7 +74661,7 @@
     "stone-masonry-light"
    ],
    "variant": "fs-house/bar-corner-inner",
-   "thickRel": 0.86
+   "thickRel": 0.88
   },
   {
    "kit": "fs-house",
@@ -74770,14 +74750,14 @@
     "stone-masonry-light"
    ],
    "variant": "fs-house/bar-corner-inner",
-   "thickRel": 1.05
+   "thickRel": 1.07
   },
   {
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "bathroom-cabinet-sink",
    "hash": "4aef5ec636",
-   "kind": "build-interior-sanitary-sink",
+   "kind": "build-interior-furniture-counter-sink",
    "size": "s",
    "wdh": [
     0.45,
@@ -74819,7 +74799,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 1.65,
+   "thickRel": 1.26,
    "lint": [
     {
      "level": "warning",
@@ -74875,7 +74855,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/counter",
-   "thickRel": 1.35,
+   "thickRel": 1.38,
    "lint": [
     {
      "level": "warning",
@@ -75421,7 +75401,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 1.15,
+   "thickRel": 1.18,
    "lint": [
     {
      "level": "warning",
@@ -75475,7 +75455,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/counter",
-   "thickRel": 1.09,
+   "thickRel": 1.1,
    "lint": [
     {
      "level": "warning",
@@ -75531,7 +75511,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/counter",
-   "thickRel": 1.17,
+   "thickRel": 1.2,
    "lint": [
     {
      "level": "warning",
@@ -76072,7 +76052,7 @@
     "stone-masonry-mid",
     "wood-mid"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.98
   },
   {
    "kit": "fs-house",
@@ -77756,7 +77736,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 1.9
+   "thickRel": 1.92
   },
   {
    "kit": "fs-house",
@@ -77849,7 +77829,7 @@
     "textile-cloth-dark"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 0.73,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -77899,7 +77879,7 @@
     "mounted"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 2.24
+   "thickRel": 2.25
   },
   {
    "kit": "fs-house",
@@ -91893,7 +91873,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-concave",
    "hash": "48f2e1aea5",
-   "kind": "build-prefab-roof-trim",
+   "kind": "build-prefab-roof-unit",
    "size": "m",
    "wdh": [
     0.5,
@@ -91936,7 +91916,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-convex",
    "hash": "1b41314b09",
-   "kind": "build-prefab-roof-trim",
+   "kind": "build-prefab-roof-unit",
    "size": "m",
    "wdh": [
     0.5,
@@ -91979,7 +91959,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-eave",
    "hash": "87b2802d84",
-   "kind": "build-prefab-roof-trim",
+   "kind": "build-prefab-roof-unit",
    "size": "s",
    "wdh": [
     0.173,
@@ -92022,7 +92002,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-straight",
    "hash": "c7d0ee63cd",
-   "kind": "build-prefab-roof-trim",
+   "kind": "build-prefab-roof-unit",
    "size": "m",
    "wdh": [
     0.5,
@@ -92066,7 +92046,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-ridge-end",
    "hash": "342a9d39ce",
-   "kind": "build-prefab-roof-trim",
+   "kind": "build-prefab-roof-unit",
    "size": "m",
    "wdh": [
     0.75,
@@ -92109,7 +92089,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-ridge",
    "hash": "79db66782e",
-   "kind": "build-prefab-roof-trim",
+   "kind": "build-prefab-roof-unit",
    "size": "m",
    "wdh": [
     0.5,
@@ -96934,7 +96914,7 @@
    "kit": "household",
    "name": "bathroom-sink",
    "hash": "279aba2b82",
-   "kind": "build-interior-sanitary-sink",
+   "kind": "build-interior-furniture-counter-sink",
    "size": "m",
    "wdh": [
     0.5,
@@ -96973,7 +96953,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.58
+   "thickRel": 1.21
   },
   {
    "kit": "household",
@@ -97015,7 +96995,7 @@
     "ct",
     "metal-steel"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.86
   },
   {
    "kit": "household",
@@ -97641,7 +97621,7 @@
     "ct",
     "metal-steel"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.06
   },
   {
    "kit": "household",
@@ -97739,7 +97719,7 @@
    "kit": "household",
    "name": "corkboard",
    "hash": "95356ce840",
-   "kind": "build-interior-furniture-noticeboard",
+   "kind": "infra-marker-noticeboard",
    "size": "m",
    "wdh": [
     0.662,
@@ -98846,7 +98826,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.48,
+   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -104106,7 +104086,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 0.62
+   "thickRel": 0.64
   },
   {
    "kit": "isa-bakery",
@@ -104157,7 +104137,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 0.62
+   "thickRel": 0.64
   },
   {
    "kit": "isa-bakery",
@@ -106767,7 +106747,7 @@
    "collection": "isa-tt",
    "name": "wall-sign-large",
    "hash": "c25b9d0e42",
-   "kind": "build-interior-furniture-noticeboard",
+   "kind": "infra-marker-noticeboard",
    "size": "m",
    "wdh": [
     0.581,
@@ -106812,7 +106792,7 @@
    "collection": "isa-tt",
    "name": "wall-sign-small",
    "hash": "f87c64784c",
-   "kind": "build-interior-furniture-noticeboard",
+   "kind": "infra-marker-noticeboard",
    "size": "s",
    "wdh": [
     0.261,
@@ -107117,7 +107097,7 @@
     "metal-steel",
     "special-liquid"
    ],
-   "thickRel": 1.29
+   "thickRel": 1.3
   },
   {
    "kit": "isa-bathroom",
@@ -107867,7 +107847,7 @@
    "collection": "isa-tt",
    "name": "sink-cabinet",
    "hash": "6136671a82",
-   "kind": "build-interior-sanitary-sink",
+   "kind": "build-interior-furniture-counter-sink",
    "size": "m",
    "wdh": [
     0.581,
@@ -107912,7 +107892,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.14
+   "thickRel": 0.87
   },
   {
    "kit": "isa-bathroom",
@@ -108304,7 +108284,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.57
+   "thickRel": 1.6
   },
   {
    "kit": "isa-bathroom",
@@ -111152,7 +111132,7 @@
     "tba",
     "wood-light"
    ],
-   "thickRel": 1.58,
+   "thickRel": 1.6,
    "lint": [
     {
      "level": "warning",
@@ -111682,7 +111662,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.3
   },
   {
    "kit": "isa-kitchen",
@@ -111734,7 +111714,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "isa-kitchen",
@@ -111860,7 +111840,7 @@
     "isa",
     "wood-dark"
    ],
-   "thickRel": 1.18,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "warning",
@@ -112391,7 +112371,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.4
+   "thickRel": 2.42
   },
   {
    "kit": "isa-kitchen",
@@ -113131,7 +113111,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.88
   },
   {
    "kit": "isa-kitchen",
@@ -136130,7 +136110,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.27
   },
   {
    "kit": "kay-dun-2",
@@ -143794,7 +143774,7 @@
     "wood-mid"
    ],
    "variant": "kay-food/counter-a",
-   "thickRel": 1.02
+   "thickRel": 1.04
   },
   {
    "kit": "kay-food",
@@ -143840,7 +143820,7 @@
     "wood-mid"
    ],
    "variant": "kay-food/counter-a",
-   "thickRel": 1.02
+   "thickRel": 1.05
   },
   {
    "kit": "kay-food",
@@ -143936,7 +143916,7 @@
     "wood-mid"
    ],
    "variant": "kay-food/counter-inner-corner",
-   "thickRel": 1.02
+   "thickRel": 1.04
   },
   {
    "kit": "kay-food",
@@ -143980,7 +143960,7 @@
     "wood-mid"
    ],
    "variant": "kay-food/counter-inner-corner",
-   "thickRel": 0.98
+   "thickRel": 1
   },
   {
    "kit": "kay-food",
@@ -144025,7 +144005,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "kay-food",
@@ -144681,7 +144661,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 0.86,
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "warning",
@@ -147313,7 +147293,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.89
   },
   {
    "kit": "kay-food",
@@ -147880,7 +147860,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.62
+   "thickRel": 1.63
   },
   {
    "kit": "kay-food",
@@ -148768,12 +148748,12 @@
     "metal-steel"
    ],
    "variant": "kay-food/table-sink",
-   "thickRel": 0.45,
+   "thickRel": 0.46,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
+     "text": "I01 thickRel 0.46 wants min 0.5"
     }
    ]
   },
@@ -148819,7 +148799,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.25
+   "thickRel": 1.26
   },
   {
    "kit": "kay-food",
@@ -161248,7 +161228,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 1.31
+   "thickRel": 1.25
   },
   {
    "kit": "kay-hexagon",
@@ -174859,7 +174839,7 @@
     "leather",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.97
+   "thickRel": 3.03
   },
   {
    "kit": "kay-resources",
@@ -186239,7 +186219,7 @@
    "collection": "ken-mini",
    "name": "cash-register",
    "hash": "150923f456",
-   "kind": "build-interior-furniture-counter",
+   "kind": "gear-electronics",
    "size": "m",
    "wdh": [
     1.077,
@@ -186280,8 +186260,13 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.93,
+   "thickRel": 1.27,
    "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 1.077 over max 0.45 (gear-electronics)"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -187736,7 +187721,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.46
+   "thickRel": 1.39
   },
   {
    "kit": "ken-arena",
@@ -207403,7 +207388,7 @@
    "kit": "ken-furniture",
    "name": "bathroom-cabinet-drawer",
    "hash": "edca8a3a38",
-   "kind": "build-interior-sanitary-sink",
+   "kind": "build-interior-furniture-counter-sink",
    "size": "s",
    "wdh": [
     0.425,
@@ -207442,7 +207427,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.62
+   "thickRel": 1.23
   },
   {
    "kit": "ken-furniture",
@@ -207552,7 +207537,7 @@
    "kit": "ken-furniture",
    "name": "bathroom-sink-square",
    "hash": "9189c01f3f",
-   "kind": "build-interior-sanitary-sink",
+   "kind": "build-interior-furniture-counter-sink",
    "size": "s",
    "wdh": [
     0.431,
@@ -207589,13 +207574,13 @@
     "metal-steel"
    ],
    "variant": "ken-furniture/bathroom-sink",
-   "thickRel": 0.76
+   "thickRel": 0.58
   },
   {
    "kit": "ken-furniture",
    "name": "bathroom-sink",
    "hash": "912be61b01",
-   "kind": "build-interior-sanitary-sink",
+   "kind": "build-interior-furniture-counter-sink",
    "size": "s",
    "wdh": [
     0.311,
@@ -207632,7 +207617,14 @@
     "metal-steel"
    ],
    "variant": "ken-furniture/bathroom-sink",
-   "thickRel": 1
+   "thickRel": 0.76,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "longest 0.395 under min 0.4 (build-interior-furniture-counter-sink)"
+    }
+   ]
   },
   {
    "kit": "ken-furniture",
@@ -207674,7 +207666,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.22
   },
   {
    "kit": "ken-furniture",
@@ -208923,7 +208915,7 @@
     "ken",
     "wood-mid"
    ],
-   "thickRel": 1.25
+   "thickRel": 1.17
   },
   {
    "kit": "ken-furniture",
@@ -208966,7 +208958,7 @@
     "mounted",
     "wood-mid"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.92
   },
   {
    "kit": "ken-furniture",
@@ -209585,7 +209577,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-bar",
-   "thickRel": 1.04
+   "thickRel": 1.07
   },
   {
    "kit": "ken-furniture",
@@ -209671,7 +209663,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-cabinet-corner-inner",
-   "thickRel": 1.13
+   "thickRel": 1.15
   },
   {
    "kit": "ken-furniture",
@@ -209714,7 +209706,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-cabinet-corner-inner",
-   "thickRel": 1.1
+   "thickRel": 1.12
   },
   {
    "kit": "ken-furniture",
@@ -209763,7 +209755,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-cabinet",
-   "thickRel": 1.18
+   "thickRel": 1.21
   },
   {
    "kit": "ken-furniture",
@@ -210036,7 +210028,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-cabinet",
-   "thickRel": 1.18
+   "thickRel": 1.2
   },
   {
    "kit": "ken-furniture",
@@ -210381,7 +210373,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.09
+   "thickRel": 1.1
   },
   {
    "kit": "ken-furniture",
@@ -211620,7 +211612,7 @@
     "modern"
    ],
    "variant": "ken-furniture/shower",
-   "thickRel": 0.75,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "warning",
@@ -220607,7 +220599,7 @@
    "collection": "ken-mini",
    "name": "cash-register",
    "hash": "bf703a9b08",
-   "kind": "build-interior-furniture-counter",
+   "kind": "gear-electronics",
    "size": "m",
    "wdh": [
     1.077,
@@ -220646,14 +220638,21 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.82,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 1.077 over max 0.45 (gear-electronics)"
+    }
+   ]
   },
   {
    "kit": "ken-market",
    "collection": "ken-mini",
    "name": "clothing-rack",
    "hash": "99bbe8ffea",
-   "kind": "build-interior-furniture-storage-rack-coat",
+   "kind": "resource-materials-components-textile",
    "size": "m",
    "wdh": [
     0.895,
@@ -220696,7 +220695,14 @@
     "textile-cloth-light",
     "textile-cloth-mid"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.55,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 0.895 over max 0.5 (resource-materials-components-textile)"
+    }
+   ]
   },
   {
    "kit": "ken-market",
@@ -248753,7 +248759,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 0.79
+   "thickRel": 0.8
   },
   {
    "kit": "ken-station",
@@ -248807,7 +248813,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 0.92
+   "thickRel": 0.94
   },
   {
    "kit": "ken-station",
@@ -263886,7 +263892,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-water/buoy",
-   "thickRel": 1.45
+   "thickRel": 1.47
   },
   {
    "kit": "ken-water",
@@ -263933,7 +263939,7 @@
     "tba"
    ],
    "variant": "ken-water/buoy",
-   "thickRel": 2.01
+   "thickRel": 2.04
   },
   {
    "kit": "ken-water",
@@ -270439,7 +270445,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 2.22
+   "thickRel": 2.23
   },
   {
    "kit": "lpa-construction",
@@ -274795,7 +274801,7 @@
     "metal-steel",
     "paper-sheet"
    ],
-   "thickRel": 1.86
+   "thickRel": 1.87
   },
   {
    "kit": "lpa-home",
@@ -275726,7 +275732,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 2.21,
+   "thickRel": 2.22,
    "lint": [
     {
      "level": "warning",
@@ -275739,7 +275745,7 @@
    "kit": "lpa-home",
    "name": "sink",
    "hash": "5d273d3677",
-   "kind": "build-interior-sanitary-sink",
+   "kind": "build-interior-furniture-counter-sink",
    "size": "s",
    "wdh": [
     0.32,
@@ -275781,7 +275787,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.86,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "warning",
@@ -276423,7 +276429,7 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.15
   },
   {
    "kit": "lpa-home",
@@ -276557,7 +276563,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.96
   },
   {
    "kit": "lpa-home",
@@ -280687,7 +280693,7 @@
     "lpa",
     "wood-mid"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.7
   },
   {
    "kit": "lpa-west",
@@ -287798,7 +287804,7 @@
     "m3",
     "textile-cloth-light"
    ],
-   "thickRel": 1.84
+   "thickRel": 1.88
   },
   {
    "kit": "m3-base",
@@ -287837,7 +287843,7 @@
     "m3",
     "textile-cloth-light"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.31
   },
   {
    "kit": "m3-base",
@@ -289644,7 +289650,7 @@
     "plastic"
    ],
    "variant": "m3-base/button",
-   "thickRel": 0.85
+   "thickRel": 0.87
   },
   {
    "kit": "m3-base",
@@ -289686,7 +289692,7 @@
     "plastic"
    ],
    "variant": "m3-base/button",
-   "thickRel": 1.19
+   "thickRel": 1.21
   },
   {
    "kit": "m3-base",
@@ -289731,7 +289737,7 @@
     "textile-cloth-light"
    ],
    "variant": "m3-base/button",
-   "thickRel": 0.67
+   "thickRel": 0.69
   },
   {
    "kit": "m3-base",
@@ -291355,7 +291361,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.72
+   "thickRel": 0.67
   },
   {
    "kit": "m3-base",
@@ -292321,7 +292327,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.9
   },
   {
    "kit": "m3-base",
@@ -292364,7 +292370,7 @@
     "metal-iron-mid",
     "wood-mid"
    ],
-   "thickRel": 2.59
+   "thickRel": 2.65
   },
   {
    "kit": "m3-base",
@@ -292408,7 +292414,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.54
   },
   {
    "kit": "m3-base",
@@ -292490,7 +292496,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/coat-stand-01",
-   "thickRel": 1.63
+   "thickRel": 1.53
   },
   {
    "kit": "m3-base",
@@ -292531,7 +292537,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/coat-stand-01",
-   "thickRel": 1.16
+   "thickRel": 1.08
   },
   {
    "kit": "m3-base",
@@ -293414,7 +293420,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.99
   },
   {
    "kit": "m3-base",
@@ -298387,7 +298393,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.44
+   "thickRel": 0.45
   },
   {
    "kit": "m3-base",
@@ -302158,7 +302164,7 @@
     "wood-light"
    ],
    "variant": "m3-base/industrial-shelving-01",
-   "thickRel": 0.85,
+   "thickRel": 0.81,
    "lint": [
     {
      "level": "warning",
@@ -302209,7 +302215,7 @@
     "wood-light"
    ],
    "variant": "m3-base/industrial-shelving-01",
-   "thickRel": 0.79
+   "thickRel": 0.75
   },
   {
    "kit": "m3-base",
@@ -302301,7 +302307,7 @@
    "kit": "m3-base",
    "name": "interpretation-panel-01",
    "hash": "e9fd69bef4",
-   "kind": "build-interior-furniture-noticeboard",
+   "kind": "infra-marker-noticeboard",
    "size": "m",
    "wdh": [
     0.758,
@@ -305945,7 +305951,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.89,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "warning",
@@ -308351,7 +308357,7 @@
    "kit": "m3-base",
    "name": "noticeboard",
    "hash": "160567e4e3",
-   "kind": "build-interior-furniture-noticeboard",
+   "kind": "infra-marker-noticeboard",
    "size": "m",
    "wdh": [
     0.818,
@@ -309203,7 +309209,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 3,
+   "thickRel": 3.04,
    "lint": [
     {
      "level": "warning",
@@ -313588,7 +313594,7 @@
    "kit": "m3-base",
    "name": "ridge-tile-01",
    "hash": "db76d7c1a8",
-   "kind": "build-prefab-roof-trim",
+   "kind": "build-prefab-roof-unit",
    "size": "m",
    "wdh": [
     0.633,
@@ -313628,7 +313634,7 @@
    "kit": "m3-base",
    "name": "ridge-tile-03",
    "hash": "e8a255f0d5",
-   "kind": "build-prefab-roof-trim",
+   "kind": "build-prefab-roof-unit",
    "size": "m",
    "wdh": [
     0.633,
@@ -314199,7 +314205,7 @@
    "kit": "m3-base",
    "name": "roman-interlocking-tile",
    "hash": "7b6db9f1db",
-   "kind": "build-prefab-roof-trim",
+   "kind": "build-prefab-roof-unit",
    "size": "m",
    "wdh": [
     0.487,
@@ -316922,7 +316928,7 @@
    "kit": "m3-base",
    "name": "sign-shelter-01",
    "hash": "152fed87f3",
-   "kind": "build-interior-furniture-noticeboard",
+   "kind": "infra-marker-noticeboard",
    "size": "m",
    "wdh": [
     1.004,
@@ -317048,7 +317054,7 @@
    "kit": "m3-base",
    "name": "sink-01",
    "hash": "a707f6fa58",
-   "kind": "build-interior-sanitary-sink",
+   "kind": "build-interior-furniture-counter-sink",
    "size": "m",
    "wdh": [
     0.5,
@@ -317082,7 +317088,7 @@
     "m3",
     "mounted"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.68
   },
   {
    "kit": "m3-base",
@@ -321736,7 +321742,7 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 1.87
+   "thickRel": 1.88
   },
   {
    "kit": "m3-base",
@@ -324306,7 +324312,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/wine-rack-01",
-   "thickRel": 0.59,
+   "thickRel": 0.56,
    "mark": [
     "centered"
    ]
@@ -324353,7 +324359,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/wine-rack-01",
-   "thickRel": 0.64
+   "thickRel": 0.61
   },
   {
    "kit": "m3-base",
@@ -324909,7 +324915,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 4.05
+   "thickRel": 4.13
   },
   {
    "kit": "m3-base",
@@ -334838,7 +334844,7 @@
    "kit": "pm-store",
    "name": "notice-board",
    "hash": "1964ed8719",
-   "kind": "build-interior-furniture-noticeboard",
+   "kind": "infra-marker-noticeboard",
    "size": "m",
    "wdh": [
     0.711,
@@ -346691,7 +346697,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "warning",
@@ -348179,7 +348185,7 @@
     "space"
    ],
    "variant": "quat-essentials/shelves-thin-short",
-   "thickRel": 1.15
+   "thickRel": 1.09
   },
   {
    "kit": "quat-essentials",
@@ -348224,7 +348230,7 @@
     "space"
    ],
    "variant": "quat-essentials/shelves-thin-short",
-   "thickRel": 1.1
+   "thickRel": 1.05
   },
   {
    "kit": "quat-essentials",
@@ -348269,7 +348275,7 @@
     "space"
    ],
    "variant": "quat-essentials/shelves-thin-short",
-   "thickRel": 1.32
+   "thickRel": 1.26
   },
   {
    "kit": "quat-essentials",
@@ -348314,7 +348320,7 @@
     "space"
    ],
    "variant": "quat-essentials/shelves-thin-short",
-   "thickRel": 0.87
+   "thickRel": 0.83
   },
   {
    "kit": "quat-essentials",
@@ -356082,7 +356088,7 @@
    "kit": "quat-interior",
    "name": "bathroom-sink",
    "hash": "d8820d0ae6",
-   "kind": "build-interior-sanitary-sink",
+   "kind": "build-interior-furniture-counter-sink",
    "size": "s",
    "wdh": [
     0.29,
@@ -356119,8 +356125,18 @@
     "mounted",
     "qua"
    ],
-   "thickRel": 0.62,
+   "thickRel": 0.47,
    "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "longest 0.309 under min 0.4 (build-interior-furniture-counter-sink)"
+    },
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.47 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -358168,7 +358184,7 @@
     "stone-masonry-dark",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.05
+   "thickRel": 1.04
   },
   {
    "kit": "quat-interior",
@@ -358747,7 +358763,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-interior/kitchen-counter-a",
-   "thickRel": 1.27,
+   "thickRel": 1.3,
    "lint": [
     {
      "level": "error",
@@ -358802,7 +358818,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-interior/kitchen-counter-a",
-   "thickRel": 1.27,
+   "thickRel": 1.3,
    "lint": [
     {
      "level": "error",
@@ -360135,7 +360151,7 @@
     "paper-sheet",
     "qua"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.99
   },
   {
    "kit": "quat-interior",
@@ -372760,7 +372776,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.25
+   "thickRel": 1.23
   },
   {
    "kit": "quat-props",
@@ -375271,7 +375287,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.82
   },
   {
    "kit": "quat-props",
@@ -391613,7 +391629,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-corner",
-   "thickRel": 0.83
+   "thickRel": 0.85
   },
   {
    "kit": "quat-sushi",
@@ -391656,7 +391672,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 1.15
+   "thickRel": 1.18
   },
   {
    "kit": "quat-sushi",
@@ -391700,7 +391716,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 1.44
+   "thickRel": 1.46
   },
   {
    "kit": "quat-sushi",
@@ -391744,7 +391760,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 1.41
+   "thickRel": 1.44
   },
   {
    "kit": "quat-sushi",
@@ -391787,7 +391803,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-corner",
-   "thickRel": 1.11
+   "thickRel": 1.14
   },
   {
    "kit": "quat-sushi",
@@ -391834,7 +391850,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 1.43
+   "thickRel": 1.45
   },
   {
    "kit": "quat-sushi",
@@ -391877,7 +391893,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 0.92,
+   "thickRel": 0.94,
    "lint": [
     {
      "level": "warning",
@@ -391927,7 +391943,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 1.43
+   "thickRel": 1.46
   },
   {
    "kit": "quat-sushi",
@@ -403163,7 +403179,7 @@
    "kit": "rgp-asia",
    "name": "notice-board",
    "hash": "cfe48f9846",
-   "kind": "build-interior-furniture-noticeboard",
+   "kind": "infra-marker-noticeboard",
    "size": "m",
    "wdh": [
     0.738,
@@ -407908,7 +407924,7 @@
     "rgp",
     "textile-cloth-mid"
    ],
-   "thickRel": 3.26
+   "thickRel": 3.32
   },
   {
    "kit": "rgp-medieval",
@@ -407962,7 +407978,7 @@
     "textile-cloth-mid",
     "textile-rope"
    ],
-   "thickRel": 0.98,
+   "thickRel": 1,
    "lint": [
     {
      "level": "error",
@@ -416761,7 +416777,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 1
+   "thickRel": 0.94
   },
   {
    "kit": "rgp-vintage",
@@ -421793,7 +421809,7 @@
     "sq",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.31
+   "thickRel": 1.25
   },
   {
    "kit": "sq-bowling",
@@ -421892,7 +421908,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.59
+   "thickRel": 1.51
   },
   {
    "kit": "sq-bowling",
@@ -424380,7 +424396,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.78
   },
   {
    "kit": "sq-fastfood",
@@ -424521,7 +424537,7 @@
     "metal-iron-mid",
     "sq"
    ],
-   "thickRel": 1
+   "thickRel": 0.95
   },
   {
    "kit": "sq-gym",
@@ -429944,7 +429960,7 @@
      }
     }
    ],
-   "thickRel": 1.2,
+   "thickRel": 1.22,
    "lint": [
     {
      "level": "warning",
@@ -439941,7 +439957,7 @@
    "kit": "styloo-school",
    "name": "chalkboard-large",
    "hash": "17c7188d56",
-   "kind": "build-interior-furniture-noticeboard",
+   "kind": "infra-marker-noticeboard",
    "size": "m",
    "wdh": [
     1.044,
@@ -439986,7 +440002,7 @@
    "kit": "styloo-school",
    "name": "chalkboard",
    "hash": "6eaf0297fd",
-   "kind": "build-interior-furniture-noticeboard",
+   "kind": "infra-marker-noticeboard",
    "size": "m",
    "wdh": [
     0.596,
@@ -440443,7 +440459,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.31
   },
   {
    "kit": "styloo-school",
@@ -441004,7 +441020,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.78
   },
   {
    "kit": "styloo-school",
@@ -443180,7 +443196,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.81
   },
   {
    "kit": "styloo-school",
@@ -443856,7 +443872,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.07
   },
   {
    "kit": "styloo-school",
