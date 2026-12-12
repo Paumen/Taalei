@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 245
+    "kinds": 246
    }
   },
   {
@@ -28371,6 +28371,13 @@
    "count": 11
   },
   {
+   "id": "resource-materials-components-mechanical-spring",
+   "name": "Spring",
+   "type": "kind",
+   "description": "Springs and spring pads.",
+   "count": 4
+  },
+  {
    "id": "resource-consumable",
    "name": "Consumable",
    "type": "kind",
@@ -36910,6 +36917,11 @@
    "longest.min": 0.25,
    "longest.max": 0.6,
    "tpu.max": 10000
+  },
+  "resource-materials-components-mechanical-spring": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 2
   },
   "resource-materials-components-mechanical-wheel": {
    "high.max": 30,
@@ -170811,7 +170823,7 @@
    "collection": "kay-play",
    "name": "spring-pad",
    "hash": "a9e753ed13",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-spring",
    "size": "s",
    "wdh": [
     0.45,
@@ -170855,7 +170867,7 @@
    "collection": "kay-play",
    "name": "spring",
    "hash": "0e52e62a6b",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-spring",
    "size": "m",
    "wdh": [
     0.3,
@@ -232137,7 +232149,7 @@
    "collection": "ken-mini",
    "name": "spring-anim",
    "hash": "cb2b78198f",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-spring",
    "size": "m",
    "wdh": [
     0.897,
@@ -318627,7 +318639,7 @@
    "kit": "m3-base",
    "name": "spring",
    "hash": "d9444e671c",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-spring",
    "size": "s",
    "wdh": [
     0.093,
