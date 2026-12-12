@@ -1670,7 +1670,7 @@
    ],
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 63
+    "kinds": 64
    }
   },
   {
@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 243
+    "kinds": 244
    }
   },
   {
@@ -3723,8 +3723,8 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 0.94,
-    "kinds": 9
+    "factor": 0.97,
+    "kinds": 10
    }
   },
   {
@@ -4007,8 +4007,8 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1.04,
-    "kinds": 16
+    "factor": 1.05,
+    "kinds": 17
    }
   },
   {
@@ -4594,8 +4594,8 @@
     "none": 15
    },
    "kitCheck": {
-    "factor": 0.99,
-    "kinds": 18
+    "factor": 0.95,
+    "kinds": 17
    }
   },
   {
@@ -5999,8 +5999,8 @@
     "none": 6
    },
    "kitCheck": {
-    "factor": 0.96,
-    "kinds": 63
+    "factor": 0.97,
+    "kinds": 64
    }
   },
   {
@@ -26952,7 +26952,7 @@
    "name": "Actor",
    "type": "kind",
    "description": "Characters, what they wear and what they hold in hand.",
-   "count": 1039,
+   "count": 976,
    "color": "#8a6fb0"
   },
   {
@@ -26988,14 +26988,14 @@
    "name": "Held",
    "type": "kind",
    "description": "",
-   "count": 842
+   "count": 779
   },
   {
    "id": "actor-held-weapon",
    "name": "Weapon",
    "type": "kind",
    "description": "",
-   "count": 417
+   "count": 354
   },
   {
    "id": "actor-held-weapon-melee",
@@ -27100,7 +27100,7 @@
    "name": "Ranged",
    "type": "kind",
    "description": "sling, slingshot, dart",
-   "count": 174
+   "count": 156
   },
   {
    "id": "actor-held-weapon-ranged-bow",
@@ -27121,21 +27121,14 @@
    "name": "Arrow",
    "type": "kind",
    "description": "Shaft shot from a bow or crossbow, and the dart thrown by hand.",
-   "count": 28
-  },
-  {
-   "id": "actor-held-weapon-ranged-ammunition",
-   "name": "Ammunition",
-   "type": "kind",
-   "description": "Bullet, cartridge, foam dart, magazine or clip for a gun or blaster.",
-   "count": 8
+   "count": 23
   },
   {
    "id": "actor-held-weapon-ranged-firearm",
    "name": "Firearm",
    "type": "kind",
    "description": "Weapon that fires a shot with powder.",
-   "count": 93
+   "count": 88
   },
   {
    "id": "actor-held-weapon-ranged-firearm-hand",
@@ -27213,41 +27206,6 @@
    "type": "kind",
    "description": "staff, wizard staff",
    "count": 13
-  },
-  {
-   "id": "actor-held-weapon-explosive",
-   "name": "Explosive",
-   "type": "kind",
-   "description": "A charge set off by a fuse, pin or trigger: grenade, molotov, dynamite, fuse bomb, time bomb, claymore.",
-   "count": 45
-  },
-  {
-   "id": "actor-held-weapon-explosive-dynamite",
-   "name": "Dynamite",
-   "type": "kind",
-   "description": "dynamite, time bomb, tnt",
-   "count": 11
-  },
-  {
-   "id": "actor-held-weapon-explosive-grenade",
-   "name": "Grenade",
-   "type": "kind",
-   "description": "grenade, flashbang, smoke grenade",
-   "count": 14
-  },
-  {
-   "id": "actor-held-weapon-explosive-mine",
-   "name": "Mine",
-   "type": "kind",
-   "description": "claymore, landmine",
-   "count": 4
-  },
-  {
-   "id": "actor-held-weapon-explosive-powder",
-   "name": "Powder",
-   "type": "kind",
-   "description": "round powder bomb with a fuse, smoke bomb",
-   "count": 9
   },
   {
    "id": "actor-held-shield",
@@ -28172,7 +28130,7 @@
    "name": "Materials",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 525
+   "count": 530
   },
   {
    "id": "resource-materials-raw",
@@ -28242,7 +28200,7 @@
    "name": "Components",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 430
+   "count": 435
   },
   {
    "id": "resource-materials-components-structural",
@@ -28270,14 +28228,14 @@
    "name": "Textile",
    "type": "kind",
    "description": "Rope, cloth rolls, textile stacks, thread.",
-   "count": 39
+   "count": 38
   },
   {
    "id": "resource-materials-components-textile-rope",
    "name": "Rope",
    "type": "kind",
    "description": "Rope coil, bundle, hanging rope, net or cable drum.",
-   "count": 22
+   "count": 21
   },
   {
    "id": "resource-materials-components-hardware",
@@ -28329,11 +28287,25 @@
    "count": 3
   },
   {
+   "id": "resource-materials-components-plumbing-grate",
+   "name": "Grate",
+   "type": "kind",
+   "description": "Grates, vents and drain covers.",
+   "count": 7
+  },
+  {
+   "id": "resource-materials-components-plumbing-tap",
+   "name": "Tap",
+   "type": "kind",
+   "description": "Taps and faucets.",
+   "count": 3
+  },
+  {
    "id": "resource-materials-components-electrical",
    "name": "Electrical",
    "type": "kind",
    "description": "Batteries, bulbs, cables, switches, circuit boards.",
-   "count": 23
+   "count": 24
   },
   {
    "id": "resource-materials-components-electrical-circuit",
@@ -28350,11 +28322,18 @@
    "count": 5
   },
   {
+   "id": "resource-materials-components-electrical-cable",
+   "name": "Cable",
+   "type": "kind",
+   "description": "Cables and wires: loose cables and overhead power lines.",
+   "count": 6
+  },
+  {
    "id": "resource-materials-components-mechanical",
    "name": "Mechanical",
    "type": "kind",
    "description": "Moving machine parts: cogs, springs, gaskets, pistons, propellers.",
-   "count": 135
+   "count": 140
   },
   {
    "id": "resource-materials-components-mechanical-wheel",
@@ -28389,7 +28368,7 @@
    "name": "Consumable",
    "type": "kind",
    "description": "Small things used up in use: matches, lighters, cigarettes.",
-   "count": 74
+   "count": 69
   },
   {
    "id": "resource-consumable-office",
@@ -28399,11 +28378,18 @@
    "count": 50
   },
   {
+   "id": "resource-consumable-office-writing",
+   "name": "Writing tools",
+   "type": "kind",
+   "description": "Things to write or draw with: pencils, pens, markers, crayons, chalk.",
+   "count": 23
+  },
+  {
    "id": "container",
    "name": "Container",
    "type": "kind",
    "description": "tub, bin",
-   "count": 1271,
+   "count": 1276,
    "color": "#dd9f79"
   },
   {
@@ -28509,7 +28495,7 @@
    "name": "Bottle",
    "type": "kind",
    "description": "bottle, flask",
-   "count": 155
+   "count": 160
   },
   {
    "id": "container-bottle-vial",
@@ -28544,7 +28530,7 @@
    "name": "Squeeze bottle",
    "type": "kind",
    "description": "Plastic bottle with a cone nozzle: ketchup, mustard, glue, eye drops.",
-   "count": 9
+   "count": 14
   },
   {
    "id": "container-bottle-pump",
@@ -28922,7 +28908,7 @@
    "name": "Gear",
    "type": "kind",
    "description": "Things a character operates where they stand. Asked in order, first yes wins: weapon or trap → combat; electronic device → electronics; machine → machine; measures or observes → measure; the rest, unpowered things for fun or sport → leisure. A leaf kind goes where most of its models land.",
-   "count": 676
+   "count": 734
   },
   {
    "id": "gear-machine",
@@ -29196,7 +29182,7 @@
    "name": "Combat",
    "type": "kind",
    "description": "Weapons and traps that stand: siege engines, cannons, turrets, traps.",
-   "count": 39
+   "count": 97
   },
   {
    "id": "gear-combat-siege",
@@ -29239,6 +29225,48 @@
    "type": "kind",
    "description": "Mechanism worked by hand or foot: pulley, crank, trap.",
    "count": 7
+  },
+  {
+   "id": "gear-combat-explosive",
+   "name": "Explosive",
+   "type": "kind",
+   "description": "A charge set off by a fuse, pin or trigger: grenade, molotov, dynamite, fuse bomb, time bomb, claymore.",
+   "count": 45
+  },
+  {
+   "id": "gear-combat-explosive-dynamite",
+   "name": "Dynamite",
+   "type": "kind",
+   "description": "dynamite, time bomb, tnt",
+   "count": 11
+  },
+  {
+   "id": "gear-combat-explosive-grenade",
+   "name": "Grenade",
+   "type": "kind",
+   "description": "grenade, flashbang, smoke grenade",
+   "count": 14
+  },
+  {
+   "id": "gear-combat-explosive-mine",
+   "name": "Mine",
+   "type": "kind",
+   "description": "claymore, landmine",
+   "count": 4
+  },
+  {
+   "id": "gear-combat-explosive-powder",
+   "name": "Powder",
+   "type": "kind",
+   "description": "round powder bomb with a fuse, smoke bomb",
+   "count": 9
+  },
+  {
+   "id": "gear-combat-ammunition",
+   "name": "Ammunition",
+   "type": "kind",
+   "description": "Bullet, cartridge, foam dart, magazine or clip for a gun or blaster.",
+   "count": 13
   },
   {
    "id": "gear-measure",
@@ -32698,8 +32726,6 @@
     "actor-held-weapon-melee-sword",
     "actor-held-weapon-melee-sword-great",
     "actor-held-weapon-melee-sword-short",
-    "actor-held-weapon-explosive",
-    "actor-held-weapon-explosive-powder",
     "actor-held-sport-ball",
     "resource-food-vegetable",
     "resource-food-vegetable-root-carrot",
@@ -32723,6 +32749,8 @@
     "gear-machine-appliance-stove-range",
     "gear-combat-siege-ammunition",
     "gear-combat-siege-ammunition-cannonball",
+    "gear-combat-explosive",
+    "gear-combat-explosive-powder",
     "decor-wall-banner",
     "decor-wall-sign",
     "decor-standing-light-candle",
@@ -32995,11 +33023,6 @@
   "actor-held-utensil-cutlery-fork",
   "actor-held-utensil-cutlery-knife",
   "actor-held-utensil-cutlery-spoon",
-  "actor-held-weapon-explosive",
-  "actor-held-weapon-explosive-dynamite",
-  "actor-held-weapon-explosive-grenade",
-  "actor-held-weapon-explosive-mine",
-  "actor-held-weapon-explosive-powder",
   "actor-held-weapon-magic",
   "actor-held-weapon-magic-staff",
   "actor-held-weapon-melee",
@@ -33016,7 +33039,6 @@
   "actor-held-weapon-melee-sword-short",
   "actor-held-weapon-melee-warhammer",
   "actor-held-weapon-ranged",
-  "actor-held-weapon-ranged-ammunition",
   "actor-held-weapon-ranged-arrow",
   "actor-held-weapon-ranged-bow",
   "actor-held-weapon-ranged-crossbow",
@@ -33252,6 +33274,12 @@
   "env-terrain-rock-cobble",
   "env-terrain-rock-formation",
   "env-terrain-rock-pebble",
+  "gear-combat-ammunition",
+  "gear-combat-explosive",
+  "gear-combat-explosive-dynamite",
+  "gear-combat-explosive-grenade",
+  "gear-combat-explosive-mine",
+  "gear-combat-explosive-powder",
   "gear-combat-siege",
   "gear-combat-siege-ammunition",
   "gear-combat-siege-ammunition-cannonball",
@@ -33415,6 +33443,7 @@
   "resource-knowledge-scroll-open",
   "resource-knowledge-scroll-rolled",
   "resource-materials-components-electrical",
+  "resource-materials-components-electrical-cable",
   "resource-materials-components-electrical-circuit",
   "resource-materials-components-electrical-switch",
   "resource-materials-components-hardware",
@@ -33727,36 +33756,6 @@
    "longest.max": 0.3,
    "tpu.max": 5000
   },
-  "actor-held-weapon-explosive": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.3,
-   "tpu.max": 10000
-  },
-  "actor-held-weapon-explosive-dynamite": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.3,
-   "tpu.max": 10000
-  },
-  "actor-held-weapon-explosive-grenade": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.15,
-   "tpu.max": 10000
-  },
-  "actor-held-weapon-explosive-mine": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.3,
-   "tpu.max": 10000
-  },
-  "actor-held-weapon-explosive-powder": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.25,
-   "tpu.max": 10000
-  },
   "actor-held-weapon-magic": {
    "high.max": 8,
    "longest.min": 0.25,
@@ -33853,12 +33852,6 @@
    "longest.max": 0.4,
    "tpu.max": 10000
   },
-  "actor-held-weapon-ranged-ammunition": {
-   "high.max": 8,
-   "longest.min": 0.12,
-   "longest.max": 0.22,
-   "tpu.max": 10000
-  },
   "actor-held-weapon-ranged-arrow": {
    "high.max": 8,
    "longest.min": 0.35,
@@ -33875,12 +33868,6 @@
    "high.max": 8,
    "longest.min": 0.35,
    "longest.max": 0.5,
-   "tpu.max": 10000
-  },
-  "actor-held-weapon-ranged-firearm": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.4,
    "tpu.max": 10000
   },
   "actor-held-weapon-ranged-firearm-hand": {
@@ -35653,6 +35640,42 @@
    "longest.max": 0.3,
    "tpu.max": 5000
   },
+  "gear-combat-ammunition": {
+   "high.max": 8,
+   "longest.min": 0.12,
+   "longest.max": 0.22,
+   "tpu.max": 10000
+  },
+  "gear-combat-explosive": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.3,
+   "tpu.max": 10000
+  },
+  "gear-combat-explosive-dynamite": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.3,
+   "tpu.max": 10000
+  },
+  "gear-combat-explosive-grenade": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 0.15,
+   "tpu.max": 10000
+  },
+  "gear-combat-explosive-mine": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.3,
+   "tpu.max": 10000
+  },
+  "gear-combat-explosive-powder": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 0.25,
+   "tpu.max": 10000
+  },
   "gear-combat-siege": {
    "high.max": 8,
    "longest.min": 1.6,
@@ -36363,6 +36386,12 @@
    "longest.max": 0.45,
    "tpu.max": 10000
   },
+  "resource-consumable-office-writing": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.45,
+   "tpu.max": 10000
+  },
   "resource-currency": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -36791,6 +36820,11 @@
    "longest.min": 0.15,
    "longest.max": 1.4
   },
+  "resource-materials-components-electrical-cable": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 3
+  },
   "resource-materials-components-electrical-circuit": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -36860,6 +36894,11 @@
    "longest.min": 0.4,
    "longest.max": 0.7
   },
+  "resource-materials-components-plumbing-grate": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.7
+  },
   "resource-materials-components-plumbing-hydrant": {
    "high.max": 8,
    "longest.min": 0.3,
@@ -36871,6 +36910,11 @@
    "longest.min": 0.4,
    "longest.max": 1.2,
    "tpu.max": 5000
+  },
+  "resource-materials-components-plumbing-tap": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.7
   },
   "resource-materials-components-structural": {
    "high.max": 8,
@@ -37015,36 +37059,6 @@
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 0.75,
-   "tpu.max": 10000
-  },
-  "actor-held-weapon-explosive scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 1.4,
-   "tpu.max": 10000
-  },
-  "actor-held-weapon-explosive-dynamite scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 1.4,
-   "tpu.max": 10000
-  },
-  "actor-held-weapon-explosive-grenade scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 1.4,
-   "tpu.max": 10000
-  },
-  "actor-held-weapon-explosive-mine scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 1.4,
-   "tpu.max": 10000
-  },
-  "actor-held-weapon-explosive-powder scale-big": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.4,
    "tpu.max": 10000
   },
   "actor-held-sport-ball scale-big": {
@@ -37288,6 +37302,12 @@
    "tpu.max": 5000
   },
   "resource-consumable-office scale-small": {
+   "high.max": 8,
+   "longest.min": 0.025,
+   "longest.max": 0.225,
+   "tpu.max": 10000
+  },
+  "resource-consumable-office-writing scale-small": {
    "high.max": 8,
    "longest.min": 0.025,
    "longest.max": 0.225,
@@ -37592,6 +37612,36 @@
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 0.6,
+   "tpu.max": 10000
+  },
+  "gear-combat-explosive scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.4,
+   "tpu.max": 10000
+  },
+  "gear-combat-explosive-dynamite scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.4,
+   "tpu.max": 10000
+  },
+  "gear-combat-explosive-grenade scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.4,
+   "tpu.max": 10000
+  },
+  "gear-combat-explosive-mine scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.4,
+   "tpu.max": 10000
+  },
+  "gear-combat-explosive-powder scale-big": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.4,
    "tpu.max": 10000
   },
   "decor-wall-banner scale-big": {
@@ -39619,7 +39669,7 @@
    "collection": "3dm",
    "name": "at-mine",
    "hash": "bdee9199e0",
-   "kind": "actor-held-weapon-explosive-mine",
+   "kind": "gear-combat-explosive-mine",
    "size": "s",
    "wdh": [
     0.26,
@@ -39663,7 +39713,7 @@
    "collection": "3dm",
    "name": "c4",
    "hash": "cd36fc9e8d",
-   "kind": "actor-held-weapon-explosive",
+   "kind": "gear-combat-explosive",
    "size": "s",
    "wdh": [
     0.099,
@@ -39718,7 +39768,7 @@
    "collection": "3dm",
    "name": "claymore",
    "hash": "06b7a1c704",
-   "kind": "actor-held-weapon-explosive-mine",
+   "kind": "gear-combat-explosive-mine",
    "size": "s",
    "wdh": [
     0.196,
@@ -39822,7 +39872,7 @@
    "collection": "3dm",
    "name": "flashbang",
    "hash": "1d80abca40",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.06,
@@ -39871,7 +39921,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.167 over max 0.15 (actor-held-weapon-explosive-grenade)"
+     "text": "longest 0.167 over max 0.15 (gear-combat-explosive-grenade)"
     }
    ]
   },
@@ -39880,7 +39930,7 @@
    "collection": "3dm",
    "name": "frag-grenade",
    "hash": "67646a7f2b",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.077,
@@ -40035,7 +40085,7 @@
    "collection": "3dm",
    "name": "m24-grenade",
    "hash": "cde7269e4c",
-   "kind": "actor-held-weapon-explosive",
+   "kind": "gear-combat-explosive",
    "size": "s",
    "wdh": [
     0.057,
@@ -40189,7 +40239,7 @@
    "collection": "3dm",
    "name": "nuclear-bomb",
    "hash": "08c90fe5f9",
-   "kind": "actor-held-weapon-explosive",
+   "kind": "gear-combat-explosive",
    "size": "m",
    "wdh": [
     0.346,
@@ -40233,7 +40283,7 @@
    "collection": "3dm",
    "name": "pipe-bomb",
    "hash": "071a8fb537",
-   "kind": "actor-held-weapon-explosive",
+   "kind": "gear-combat-explosive",
    "size": "s",
    "wdh": [
     0.052,
@@ -40337,7 +40387,7 @@
    "collection": "3dm",
    "name": "smoke-grenade",
    "hash": "3e61ec7a1e",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.078,
@@ -40381,7 +40431,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.168 over max 0.15 (actor-held-weapon-explosive-grenade)"
+     "text": "longest 0.168 over max 0.15 (gear-combat-explosive-grenade)"
     }
    ]
   },
@@ -40519,7 +40569,7 @@
     "metal-iron-mid",
     "wood-mid"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.34
   },
   {
    "kit": "3dm-industrial",
@@ -40615,7 +40665,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.54
+   "thickRel": 1.65
   },
   {
    "kit": "3dm-industrial",
@@ -55688,7 +55738,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.98
   },
   {
    "kit": "cooking-assets",
@@ -56996,7 +57046,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 1.5,
+   "thickRel": 0.59,
    "lint": [
     {
      "level": "warning",
@@ -57047,8 +57097,13 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 0.52,
+   "thickRel": 0.21,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.21 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -58584,7 +58639,7 @@
     "stone-masonry-light",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.91
   },
   {
    "kit": "dungeon-2",
@@ -59327,7 +59382,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.94
   },
   {
    "kit": "emace-village",
@@ -60674,7 +60729,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.85,
+   "thickRel": 0.84,
    "lint": [
     {
      "level": "error",
@@ -64582,7 +64637,7 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 0.66,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "error",
@@ -71855,7 +71910,7 @@
     "paper-sheet"
    ],
    "variant": "food-pack-2/milk-carton",
-   "thickRel": 1.93
+   "thickRel": 1.92
   },
   {
    "kit": "food-pack-2",
@@ -71898,7 +71953,7 @@
     "plastic"
    ],
    "variant": "food-pack-2/milk-carton",
-   "thickRel": 1.93
+   "thickRel": 1.92
   },
   {
    "kit": "food-pack-2",
@@ -99377,7 +99432,7 @@
     "metal-iron-dark",
     "metal-steel"
    ],
-   "thickRel": 1.47,
+   "thickRel": 1.46,
    "lint": [
     {
      "level": "warning",
@@ -100745,7 +100800,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.58,
+   "thickRel": 0.62,
    "lint": [
     {
      "level": "warning",
@@ -100798,7 +100853,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.47,
+   "thickRel": 1.58,
    "lint": [
     {
      "level": "warning",
@@ -100851,7 +100906,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.53,
+   "thickRel": 0.57,
    "lint": [
     {
      "level": "warning",
@@ -104651,7 +104706,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 1.48,
+   "thickRel": 1.47,
    "lint": [
     {
      "level": "warning",
@@ -107084,7 +107139,7 @@
      }
     }
    ],
-   "thickRel": 1.2,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "warning",
@@ -107147,7 +107202,7 @@
      }
     }
    ],
-   "thickRel": 1.2,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "warning",
@@ -107209,7 +107264,7 @@
      }
     }
    ],
-   "thickRel": 1.2,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "warning",
@@ -107271,7 +107326,7 @@
      }
     }
    ],
-   "thickRel": 1.06,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
@@ -107333,7 +107388,7 @@
      }
     }
    ],
-   "thickRel": 1.06,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
@@ -107396,7 +107451,7 @@
      }
     }
    ],
-   "thickRel": 1.06,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
@@ -108216,7 +108271,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.57
+   "thickRel": 1.6
   },
   {
    "kit": "isa-bathroom",
@@ -111010,11 +111065,6 @@
    ],
    "thickRel": 0.23,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.23 wants min 0.5"
-    },
     {
      "level": "error",
      "check": "measures",
@@ -116118,7 +116168,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.92
   },
   {
    "kit": "isa-picnic",
@@ -124765,7 +124815,7 @@
    "collection": "kay-rpg",
    "name": "smokebomb",
    "hash": "0d4cd79802",
-   "kind": "actor-held-weapon-explosive-powder",
+   "kind": "gear-combat-explosive-powder",
    "size": "s",
    "wdh": [
     0.116,
@@ -146669,7 +146719,7 @@
     "plastic"
    ],
    "variant": "kay-food/ketchup",
-   "thickRel": 1.07
+   "thickRel": 1.14
   },
   {
    "kit": "kay-food",
@@ -146922,7 +146972,7 @@
    ],
    "variant": "kay-food/ketchup",
    "recolourOf": "kay-food/ketchup",
-   "thickRel": 1.07
+   "thickRel": 1.14
   },
   {
    "kit": "kay-food",
@@ -164108,7 +164158,7 @@
    "collection": "kay-play",
    "name": "bomb-red",
    "hash": "76f1cefe06",
-   "kind": "actor-held-weapon-explosive-powder",
+   "kind": "gear-combat-explosive-powder",
    "size": "s",
    "wdh": [
     0.339,
@@ -164157,7 +164207,7 @@
    "collection": "kay-play",
    "name": "bomb",
    "hash": "98699fb25d",
-   "kind": "actor-held-weapon-explosive-powder",
+   "kind": "gear-combat-explosive-powder",
    "size": "s",
    "wdh": [
     0.3,
@@ -164874,7 +164924,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.66
   },
   {
    "kit": "kay-minigame",
@@ -165309,8 +165359,13 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 0.98,
+   "thickRel": 0.38,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.38 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -168098,7 +168153,7 @@
     "plastic"
    ],
    "variant": "kay-mixed/water-bottle-a",
-   "thickRel": 1.18
+   "thickRel": 1.19
   },
   {
    "kit": "kay-mixed",
@@ -168142,7 +168197,7 @@
     "plastic"
    ],
    "variant": "kay-mixed/water-bottle-a",
-   "thickRel": 1.18
+   "thickRel": 1.19
   },
   {
    "kit": "kay-mixed",
@@ -168426,7 +168481,7 @@
    "collection": "kay-play",
    "name": "bomb-striped",
    "hash": "dc1d85cc50",
-   "kind": "actor-held-weapon-explosive-powder",
+   "kind": "gear-combat-explosive-powder",
    "size": "s",
    "wdh": [
     0.24,
@@ -168476,7 +168531,7 @@
    "collection": "kay-play",
    "name": "bomb",
    "hash": "82b60ddf26",
-   "kind": "actor-held-weapon-explosive-powder",
+   "kind": "gear-combat-explosive-powder",
    "size": "s",
    "wdh": [
     0.24,
@@ -168687,7 +168742,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.7
   },
   {
    "kit": "kay-platformer",
@@ -174771,7 +174826,7 @@
     "leather",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.97
+   "thickRel": 3.03
   },
   {
    "kit": "kay-resources",
@@ -182485,14 +182540,7 @@
     "sailing"
    ],
    "variant": "kay-tools/blueprint-stacked",
-   "thickRel": 0.11,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.11 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.11
   },
   {
    "kit": "kay-tools",
@@ -183466,7 +183514,7 @@
    "collection": "kay-rpg",
    "name": "pencil-a-long",
    "hash": "ca2e10abbb",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.026,
@@ -183507,14 +183555,14 @@
    ],
    "specialBand": "6,0",
    "variant": "kay-tools/pencil-a-long",
-   "thickRel": 1.27
+   "thickRel": 1
   },
   {
    "kit": "kay-tools",
    "collection": "kay-rpg",
    "name": "pencil-a-short",
    "hash": "e583b2cb10",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.026,
@@ -183555,14 +183603,14 @@
    ],
    "specialBand": "6,0",
    "variant": "kay-tools/pencil-a-long",
-   "thickRel": 1.07
+   "thickRel": 0.84
   },
   {
    "kit": "kay-tools",
    "collection": "kay-rpg",
    "name": "pencil-b-long",
    "hash": "cc9a58eee2",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.034,
@@ -183608,14 +183656,14 @@
    ],
    "specialBand": "6,0",
    "variant": "kay-tools/pencil-a-long",
-   "thickRel": 1.19
+   "thickRel": 0.93
   },
   {
    "kit": "kay-tools",
    "collection": "kay-rpg",
    "name": "pencil-b-short",
    "hash": "ee367c8ee4",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.034,
@@ -183661,7 +183709,7 @@
    ],
    "specialBand": "6,0",
    "variant": "kay-tools/pencil-a-long",
-   "thickRel": 1.02
+   "thickRel": 0.8
   },
   {
    "kit": "kay-tools",
@@ -183754,7 +183802,7 @@
     "textile-rope"
    ],
    "variant": "kay-tools/rope-bundle-a",
-   "thickRel": 1.58
+   "thickRel": 1.85
   },
   {
    "kit": "kay-tools",
@@ -183797,7 +183845,7 @@
     "textile-rope"
    ],
    "variant": "kay-tools/rope-bundle-a",
-   "thickRel": 0.73
+   "thickRel": 0.85
   },
   {
    "kit": "kay-tools",
@@ -183885,14 +183933,7 @@
     "tba",
     "wood-light"
    ],
-   "thickRel": 0.31,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.31 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.31
   },
   {
    "kit": "kay-tools",
@@ -188569,7 +188610,7 @@
    "kit": "ken-blaster",
    "name": "bullet-foam-tip-thick",
    "hash": "996fe66f06",
-   "kind": "actor-held-weapon-ranged-ammunition",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.03,
@@ -188607,13 +188648,13 @@
     "plastic"
    ],
    "variant": "ken-blaster/bullet-foam-tip",
-   "thickRel": 1.98
+   "thickRel": 1.46
   },
   {
    "kit": "ken-blaster",
    "name": "bullet-foam-tip",
    "hash": "698a64251f",
-   "kind": "actor-held-weapon-ranged-ammunition",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.019,
@@ -188652,13 +188693,13 @@
     "plastic"
    ],
    "variant": "ken-blaster/bullet-foam-tip",
-   "thickRel": 2.22
+   "thickRel": 1.64
   },
   {
    "kit": "ken-blaster",
    "name": "clip-large",
    "hash": "fe81bd18f6",
-   "kind": "actor-held-weapon-ranged-ammunition",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.048,
@@ -188705,7 +188746,7 @@
    "kit": "ken-blaster",
    "name": "clip-small",
    "hash": "4ea0c11a8e",
-   "kind": "actor-held-weapon-ranged-ammunition",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.048,
@@ -188890,7 +188931,7 @@
    "kit": "ken-blaster",
    "name": "grenade-a",
    "hash": "3f80918993",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.084,
@@ -188933,7 +188974,7 @@
    "kit": "ken-blaster",
    "name": "grenade-b",
    "hash": "b82d01b413",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.09,
@@ -188976,7 +189017,7 @@
    "kit": "ken-blaster",
    "name": "scope-large-a",
    "hash": "60e650933a",
-   "kind": "actor-held-weapon-ranged-firearm",
+   "kind": "resource-materials-components-mechanical",
    "size": "s",
    "wdh": [
     0.055,
@@ -189024,7 +189065,7 @@
    "kit": "ken-blaster",
    "name": "scope-large-b",
    "hash": "c6fb8c6460",
-   "kind": "actor-held-weapon-ranged-firearm",
+   "kind": "resource-materials-components-mechanical",
    "size": "s",
    "wdh": [
     0.055,
@@ -189072,7 +189113,7 @@
    "kit": "ken-blaster",
    "name": "scope-small",
    "hash": "c02b16e4fa",
-   "kind": "actor-held-weapon-ranged-firearm",
+   "kind": "resource-materials-components-mechanical",
    "size": "s",
    "wdh": [
     0.055,
@@ -189120,7 +189161,7 @@
    "kit": "ken-blaster",
    "name": "silencer-larger",
    "hash": "8c6b90b6d2",
-   "kind": "actor-held-weapon-ranged-firearm",
+   "kind": "resource-materials-components-mechanical",
    "size": "s",
    "wdh": [
     0.057,
@@ -189165,7 +189206,7 @@
    "kit": "ken-blaster",
    "name": "silencer-small",
    "hash": "e9295089dc",
-   "kind": "actor-held-weapon-ranged-firearm",
+   "kind": "resource-materials-components-mechanical",
    "size": "s",
    "wdh": [
     0.051,
@@ -196404,7 +196445,7 @@
     "tba"
    ],
    "variant": "ken-factory/button-floor-round-small",
-   "thickRel": 0.83
+   "thickRel": 0.89
   },
   {
    "kit": "ken-factory",
@@ -196449,7 +196490,7 @@
     "tba"
    ],
    "variant": "ken-factory/button-floor-round-small",
-   "thickRel": 0.93
+   "thickRel": 1
   },
   {
    "kit": "ken-factory",
@@ -200898,7 +200939,7 @@
     "metal-steel",
     "special-emissive"
    ],
-   "thickRel": 1.78
+   "thickRel": 1.91
   },
   {
    "kit": "ken-factory",
@@ -200948,7 +200989,7 @@
     "plastic",
     "special-emissive"
    ],
-   "thickRel": 1.94
+   "thickRel": 2.08
   },
   {
    "kit": "ken-food",
@@ -201308,7 +201349,7 @@
     "plastic"
    ],
    "variant": "ken-food/bottle-ketchup",
-   "thickRel": 1
+   "thickRel": 1.06
   },
   {
    "kit": "ken-food",
@@ -201349,7 +201390,7 @@
     "plastic"
    ],
    "variant": "ken-food/bottle-ketchup",
-   "thickRel": 1
+   "thickRel": 1.06
   },
   {
    "kit": "ken-food",
@@ -202042,7 +202083,7 @@
     "plastic"
    ],
    "variant": "ken-food/carton",
-   "thickRel": 1.53,
+   "thickRel": 1.52,
    "lint": [
     {
      "level": "warning",
@@ -202093,7 +202134,7 @@
     "plastic"
    ],
    "variant": "ken-food/carton",
-   "thickRel": 1.79,
+   "thickRel": 1.78,
    "lint": [
     {
      "level": "warning",
@@ -237790,7 +237831,7 @@
    "collection": "ken-city",
    "name": "electricity-wires-wide",
    "hash": "acd7a7a304",
-   "kind": "resource-materials-components-electrical",
+   "kind": "resource-materials-components-electrical-cable",
    "size": "l",
    "wdh": [
     2.216,
@@ -237833,7 +237874,7 @@
    "collection": "ken-city",
    "name": "electricity-wires",
    "hash": "3ed4348a25",
-   "kind": "resource-materials-components-electrical",
+   "kind": "resource-materials-components-electrical-cable",
    "size": "m",
    "wdh": [
     1.113,
@@ -251758,7 +251799,7 @@
     "wood-mid"
    ],
    "variant": "ken-survival/campfire-fishing-stand",
-   "thickRel": 0.42,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "error",
@@ -268921,14 +268962,7 @@
     "paper-sheet",
     "wood-mid"
    ],
-   "thickRel": 0.33,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.33 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.33
   },
   {
    "kit": "lpa-construction",
@@ -270988,7 +271022,7 @@
     "wood-light"
    ],
    "variant": "lpa-construction/spool-b",
-   "thickRel": 0.84
+   "thickRel": 0.98
   },
   {
    "kit": "lpa-construction",
@@ -271035,7 +271069,7 @@
     "wood-light"
    ],
    "variant": "lpa-construction/spool-b",
-   "thickRel": 1.74
+   "thickRel": 2.03
   },
   {
    "kit": "lpa-construction",
@@ -275529,7 +275563,7 @@
     "metal-steel"
    ],
    "variant": "lpa-home/safe-a",
-   "thickRel": 1.53,
+   "thickRel": 1.52,
    "lint": [
     {
      "level": "warning",
@@ -275580,7 +275614,7 @@
     "metal-steel"
    ],
    "variant": "lpa-home/safe-a",
-   "thickRel": 1.4,
+   "thickRel": 1.39,
    "lint": [
     {
      "level": "warning",
@@ -281906,7 +281940,7 @@
    "kit": "lpa-west",
    "name": "dynamite-a",
    "hash": "1276001a1f",
-   "kind": "actor-held-weapon-explosive-dynamite",
+   "kind": "gear-combat-explosive-dynamite",
    "size": "s",
    "wdh": [
     0.046,
@@ -281951,7 +281985,7 @@
    "kit": "lpa-west",
    "name": "dynamite-b",
    "hash": "a3f9cf5d42",
-   "kind": "actor-held-weapon-explosive-dynamite",
+   "kind": "gear-combat-explosive-dynamite",
    "size": "s",
    "wdh": [
     0.093,
@@ -285336,7 +285370,7 @@
     "wood-mid"
    ],
    "variant": "lpa-west/trough-b",
-   "thickRel": 1.64
+   "thickRel": 1.62
   },
   {
    "kit": "lpa-west",
@@ -285377,7 +285411,7 @@
     "wood-mid"
    ],
    "variant": "lpa-west/trough-b",
-   "thickRel": 0.94
+   "thickRel": 0.93
   },
   {
    "kit": "lpa-west",
@@ -286480,7 +286514,7 @@
    "kit": "m3-base",
    "name": "9mm-bullet",
    "hash": "d3f36df8c0",
-   "kind": "actor-held-weapon-ranged-ammunition",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.018,
@@ -286518,7 +286552,7 @@
     "metal-gold",
     "pickup"
    ],
-   "thickRel": 2.3
+   "thickRel": 1.69
   },
   {
    "kit": "m3-base",
@@ -286705,7 +286739,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.81
   },
   {
    "kit": "m3-base",
@@ -287204,7 +287238,7 @@
    "kit": "m3-base",
    "name": "arrowhead",
    "hash": "912f67554c",
-   "kind": "actor-held-weapon-ranged-arrow",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.056,
@@ -287705,7 +287739,7 @@
     "m3",
     "textile-cloth-light"
    ],
-   "thickRel": 1.84
+   "thickRel": 1.88
   },
   {
    "kit": "m3-base",
@@ -287744,7 +287778,7 @@
     "m3",
     "textile-cloth-light"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.31
   },
   {
    "kit": "m3-base",
@@ -287846,7 +287880,7 @@
    "kit": "m3-base",
    "name": "barbed-arrowhead",
    "hash": "c89ee52a6b",
-   "kind": "actor-held-weapon-ranged-arrow",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.062,
@@ -288330,7 +288364,7 @@
     "plastic"
    ],
    "variant": "m3-base/bleach-bottle-01",
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -288373,7 +288407,7 @@
     "plastic"
    ],
    "variant": "m3-base/bleach-bottle-01",
-   "thickRel": 1.06
+   "thickRel": 1.07
   },
   {
    "kit": "m3-base",
@@ -289261,7 +289295,7 @@
    "kit": "m3-base",
    "name": "bronze-elliptical-leaf",
    "hash": "b2d8b608f2",
-   "kind": "actor-held-weapon-ranged-arrow",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.066,
@@ -289509,14 +289543,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.27,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.27 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.27
   },
   {
    "kit": "m3-base",
@@ -289558,7 +289585,7 @@
     "plastic"
    ],
    "variant": "m3-base/button",
-   "thickRel": 0.85
+   "thickRel": 0.87
   },
   {
    "kit": "m3-base",
@@ -289600,7 +289627,7 @@
     "plastic"
    ],
    "variant": "m3-base/button",
-   "thickRel": 1.19
+   "thickRel": 1.21
   },
   {
    "kit": "m3-base",
@@ -289645,7 +289672,7 @@
     "textile-cloth-light"
    ],
    "variant": "m3-base/button",
-   "thickRel": 0.67
+   "thickRel": 0.69
   },
   {
    "kit": "m3-base",
@@ -290035,7 +290062,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 0.97,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -290844,7 +290871,7 @@
    "kit": "m3-base",
    "name": "cast-iron-tree-grate-01",
    "hash": "9ccced3135",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-plumbing-grate",
    "size": "m",
    "wdh": [
     0.652,
@@ -291892,7 +291919,7 @@
     "plastic"
    ],
    "variant": "m3-base/bleach-bottle-01",
-   "thickRel": 1.15
+   "thickRel": 1.16
   },
   {
    "kit": "m3-base",
@@ -291935,7 +291962,7 @@
     "plastic"
    ],
    "variant": "m3-base/bleach-bottle-01",
-   "thickRel": 1.16
+   "thickRel": 1.17
   },
   {
    "kit": "m3-base",
@@ -291978,7 +292005,7 @@
     "plastic"
    ],
    "variant": "m3-base/bleach-bottle-01",
-   "thickRel": 1.15
+   "thickRel": 1.16
   },
   {
    "kit": "m3-base",
@@ -292022,7 +292049,7 @@
     "plastic"
    ],
    "variant": "m3-base/bleach-bottle-01",
-   "thickRel": 1.18
+   "thickRel": 1.19
   },
   {
    "kit": "m3-base",
@@ -292065,7 +292092,7 @@
     "plastic"
    ],
    "variant": "m3-base/bleach-bottle-01",
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -292192,14 +292219,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.22,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.22 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.22
   },
   {
    "kit": "m3-base",
@@ -293257,7 +293277,7 @@
    "kit": "m3-base",
    "name": "cosmetic-tube",
    "hash": "c014119022",
-   "kind": "resource-consumable",
+   "kind": "container-bottle-squeeze",
    "size": "s",
    "wdh": [
     0.091,
@@ -293293,7 +293313,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.68
   },
   {
    "kit": "m3-base",
@@ -293335,7 +293355,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.99
   },
   {
    "kit": "m3-base",
@@ -293385,7 +293405,7 @@
    "kit": "m3-base",
    "name": "crayon",
    "hash": "7eb593ad8c",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.037,
@@ -293418,7 +293438,7 @@
     "m3",
     "wax"
    ],
-   "thickRel": 1.23
+   "thickRel": 0.97
   },
   {
    "kit": "m3-base",
@@ -295750,7 +295770,7 @@
    "kit": "m3-base",
    "name": "drain-cover-01",
    "hash": "4b18cc9898",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-plumbing-grate",
    "size": "s",
    "wdh": [
     0.439,
@@ -295790,7 +295810,7 @@
    "kit": "m3-base",
    "name": "drainage-grate-01",
    "hash": "a2a2816c80",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-plumbing-grate",
    "size": "s",
    "wdh": [
     0.408,
@@ -295926,7 +295946,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 1.75
+   "thickRel": 1.74
   },
   {
    "kit": "m3-base",
@@ -296061,7 +296081,7 @@
    "kit": "m3-base",
    "name": "dynamite-stick-bundle",
    "hash": "35b70f80d0",
-   "kind": "actor-held-weapon-explosive-dynamite",
+   "kind": "gear-combat-explosive-dynamite",
    "size": "s",
    "wdh": [
     0.132,
@@ -296115,7 +296135,7 @@
    "kit": "m3-base",
    "name": "dynamite-stick",
    "hash": "cd1f159ec3",
-   "kind": "actor-held-weapon-explosive-dynamite",
+   "kind": "gear-combat-explosive-dynamite",
    "size": "s",
    "wdh": [
     0.112,
@@ -296696,7 +296716,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.94
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -297059,13 +297079,13 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.15
   },
   {
    "kit": "m3-base",
    "name": "fire-arrowhead",
    "hash": "c2fb4cd459",
-   "kind": "actor-held-weapon-ranged-arrow",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.048,
@@ -298481,7 +298501,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.49
+   "thickRel": 0.5
   },
   {
    "kit": "m3-base",
@@ -299600,7 +299620,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.95
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -305355,7 +305375,7 @@
    "kit": "m3-base",
    "name": "kitchen-tap",
    "hash": "6c706168eb",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-plumbing-tap",
    "size": "s",
    "wdh": [
     0.306,
@@ -306005,7 +306025,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 1.89
+   "thickRel": 2.03
   },
   {
    "kit": "m3-base",
@@ -306049,7 +306069,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.21
   },
   {
    "kit": "m3-base",
@@ -306255,14 +306275,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.48,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.48
   },
   {
    "kit": "m3-base",
@@ -308615,14 +308628,7 @@
     "m3",
     "paper-cardboard"
    ],
-   "thickRel": 0.19,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.19 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.19
   },
   {
    "kit": "m3-base",
@@ -309668,7 +309674,7 @@
    "kit": "m3-base",
    "name": "paint-tube-01",
    "hash": "4415fb9d91",
-   "kind": "resource-consumable",
+   "kind": "container-bottle-squeeze",
    "size": "s",
    "wdh": [
     0.069,
@@ -309706,13 +309712,13 @@
     "plastic"
    ],
    "variant": "m3-base/paint-tube-01",
-   "thickRel": 0.93
+   "thickRel": 0.68
   },
   {
    "kit": "m3-base",
    "name": "paint-tube-02",
    "hash": "a652648369",
-   "kind": "resource-consumable",
+   "kind": "container-bottle-squeeze",
    "size": "s",
    "wdh": [
     0.044,
@@ -309750,7 +309756,7 @@
     "plastic"
    ],
    "variant": "m3-base/paint-tube-01",
-   "thickRel": 1.19
+   "thickRel": 0.87
   },
   {
    "kit": "m3-base",
@@ -310689,14 +310695,7 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 0.28,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.28 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.28
   },
   {
    "kit": "m3-base",
@@ -311092,7 +311091,7 @@
    "kit": "m3-base",
    "name": "pen-01",
    "hash": "c2aad22fc9",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.023,
@@ -311128,7 +311127,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.05
+   "thickRel": 0.83
   },
   {
    "kit": "m3-base",
@@ -311182,7 +311181,7 @@
    "kit": "m3-base",
    "name": "pencil",
    "hash": "335fbe24fe",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.029,
@@ -311226,7 +311225,7 @@
     "plastic",
     "wood-light"
    ],
-   "thickRel": 1.25
+   "thickRel": 0.98
   },
   {
    "kit": "m3-base",
@@ -311504,7 +311503,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.29
+   "thickRel": 1.28
   },
   {
    "kit": "m3-base",
@@ -311546,7 +311545,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.14
   },
   {
    "kit": "m3-base",
@@ -311893,7 +311892,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "m3-base",
@@ -313130,11 +313129,6 @@
      "level": "warning",
      "check": "backface",
      "text": "0.4% of view 90/20 over 0.2%: open 100.0%"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.3 wants min 0.5"
     }
    ]
   },
@@ -313621,14 +313615,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 0.19,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.19 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.19
   },
   {
    "kit": "m3-base",
@@ -314922,7 +314909,7 @@
     "m3",
     "textile-rope"
    ],
-   "thickRel": 2.91
+   "thickRel": 3.4
   },
   {
    "kit": "m3-base",
@@ -316039,7 +316026,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.99
+   "thickRel": 1.05
   },
   {
    "kit": "m3-base",
@@ -319606,14 +319593,7 @@
     "m3",
     "paper-sheet"
    ],
-   "thickRel": 0.47,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.47 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.47
   },
   {
    "kit": "m3-base",
@@ -319653,14 +319633,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 0.14,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.14 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.14
   },
   {
    "kit": "m3-base",
@@ -321985,7 +321958,7 @@
    "kit": "m3-base",
    "name": "u-arrowhead",
    "hash": "ac81c167c6",
-   "kind": "actor-held-weapon-ranged-arrow",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.11,
@@ -322412,7 +322385,7 @@
    "kit": "m3-base",
    "name": "vent-cover-01",
    "hash": "ed15794582",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-plumbing-grate",
    "size": "s",
    "wdh": [
     0.433,
@@ -322529,7 +322502,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1.63,
+   "thickRel": 1.67,
    "lint": [
     {
      "level": "error",
@@ -323154,7 +323127,7 @@
    "kit": "m3-base",
    "name": "water-faucet-01",
    "hash": "6c06fdaf37",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-plumbing-tap",
    "size": "s",
    "wdh": [
     0.1,
@@ -325989,7 +325962,7 @@
    "kit": "makeup",
    "name": "lotion-tube-amber",
    "hash": "3b4c23ba57",
-   "kind": "resource-consumable",
+   "kind": "container-bottle-squeeze",
    "size": "s",
    "wdh": [
     0.094,
@@ -326027,13 +326000,13 @@
     "plastic"
    ],
    "variant": "makeup/lotion-tube-azure",
-   "thickRel": 1
+   "thickRel": 0.73
   },
   {
    "kit": "makeup",
    "name": "lotion-tube-azure",
    "hash": "2b1330eb46",
-   "kind": "resource-consumable",
+   "kind": "container-bottle-squeeze",
    "size": "s",
    "wdh": [
     0.054,
@@ -326071,7 +326044,7 @@
     "plastic"
    ],
    "variant": "makeup/lotion-tube-azure",
-   "thickRel": 1.25
+   "thickRel": 0.91
   },
   {
    "kit": "makeup",
@@ -326254,7 +326227,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "makeup",
@@ -330675,7 +330648,7 @@
     "robin-hood",
     "wood-light"
    ],
-   "thickRel": 0.28,
+   "thickRel": 0.27,
    "lint": [
     {
      "level": "error",
@@ -330724,7 +330697,7 @@
     "robin-hood",
     "wood-light"
    ],
-   "thickRel": 0.4,
+   "thickRel": 0.39,
    "lint": [
     {
      "level": "error",
@@ -342873,13 +342846,13 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.86
   },
   {
    "kit": "quat-cyberpunk",
    "name": "cable-long",
    "hash": "96bddf0a98",
-   "kind": "resource-materials-components-electrical",
+   "kind": "resource-materials-components-electrical-cable",
    "size": "m",
    "wdh": [
     0.269,
@@ -342916,13 +342889,13 @@
     "rubber"
    ],
    "variant": "quat-cyberpunk/cable",
-   "thickRel": 1.66
+   "thickRel": 1.78
   },
   {
    "kit": "quat-cyberpunk",
    "name": "cable",
    "hash": "1f7e0446bc",
-   "kind": "resource-materials-components-electrical",
+   "kind": "resource-materials-components-electrical-cable",
    "size": "m",
    "wdh": [
     0.195,
@@ -342958,7 +342931,7 @@
     "rubber"
    ],
    "variant": "quat-cyberpunk/cable",
-   "thickRel": 1.22
+   "thickRel": 1.3
   },
   {
    "kit": "quat-cyberpunk",
@@ -343008,7 +342981,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -344524,7 +344497,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.51
+   "thickRel": 0.54
   },
   {
    "kit": "quat-cyberpunk",
@@ -347467,7 +347440,7 @@
    "kit": "quat-essentials",
    "name": "grenade",
    "hash": "190bedc8d4",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.072,
@@ -347701,7 +347674,7 @@
    "kit": "quat-essentials",
    "name": "mine",
    "hash": "719936b251",
-   "kind": "actor-held-weapon-explosive-mine",
+   "kind": "gear-combat-explosive-mine",
    "size": "s",
    "wdh": [
     0.245,
@@ -348239,7 +348212,7 @@
    "kit": "quat-essentials",
    "name": "smg-magazine",
    "hash": "b26f272a09",
-   "kind": "actor-held-weapon-ranged-ammunition",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.037,
@@ -348277,13 +348250,13 @@
     "qua",
     "space"
    ],
-   "thickRel": 2.03
+   "thickRel": 1.49
   },
   {
    "kit": "quat-essentials",
    "name": "sniper-magazine",
    "hash": "5d89791872",
-   "kind": "actor-held-weapon-ranged-ammunition",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.122,
@@ -348321,7 +348294,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.54
   },
   {
    "kit": "quat-essentials",
@@ -353230,7 +353203,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.15
   },
   {
    "kit": "quat-food",
@@ -362679,7 +362652,7 @@
    "kit": "quat-megakit",
    "name": "cable-1",
    "hash": "3cc9da2041",
-   "kind": "resource-materials-components-electrical",
+   "kind": "resource-materials-components-electrical-cable",
    "size": "m",
    "wdh": [
     0.458,
@@ -362714,13 +362687,13 @@
     "rubber",
     "space"
    ],
-   "thickRel": 0.46
+   "thickRel": 0.5
   },
   {
    "kit": "quat-megakit",
    "name": "cable-3",
    "hash": "4676d62d6f",
-   "kind": "resource-materials-components-textile-rope",
+   "kind": "resource-materials-components-electrical-cable",
    "size": "l",
    "wdh": [
     0.702,
@@ -362755,7 +362728,7 @@
     "rubber",
     "space"
    ],
-   "thickRel": 1.42
+   "thickRel": 0.95
   },
   {
    "kit": "quat-megakit",
@@ -364769,7 +364742,7 @@
    "kit": "quat-megakit",
    "name": "vent-big",
    "hash": "c10756a5b8",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-plumbing-grate",
    "size": "m",
    "wdh": [
     0.754,
@@ -364820,7 +364793,7 @@
    "kit": "quat-megakit",
    "name": "vent-small",
    "hash": "4e13ca8c8d",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-plumbing-grate",
    "size": "s",
    "wdh": [
     0.34,
@@ -364871,7 +364844,7 @@
    "kit": "quat-megakit",
    "name": "vent-wide",
    "hash": "d8fc47f1a9",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-plumbing-grate",
    "size": "m",
    "wdh": [
     0.71,
@@ -368602,7 +368575,7 @@
    "kit": "quat-pirate",
    "name": "bomb",
    "hash": "807dc37dcb",
-   "kind": "actor-held-weapon-explosive-powder",
+   "kind": "gear-combat-explosive-powder",
    "size": "s",
    "wdh": [
     0.175,
@@ -372987,12 +372960,12 @@
     "qua",
     "tba"
    ],
-   "thickRel": 0.33,
+   "thickRel": 0.32,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.33 wants min 0.5"
+     "text": "I01 thickRel 0.32 wants min 0.5"
     },
     {
      "level": "warning",
@@ -374158,7 +374131,7 @@
     "textile-rope"
    ],
    "variant": "quat-props/rope-1",
-   "thickRel": 0.85
+   "thickRel": 0.99
   },
   {
    "kit": "quat-props",
@@ -374198,7 +374171,7 @@
     "textile-rope"
    ],
    "variant": "quat-props/rope-1",
-   "thickRel": 0.64
+   "thickRel": 0.74
   },
   {
    "kit": "quat-props",
@@ -374238,7 +374211,7 @@
     "textile-rope"
    ],
    "variant": "quat-props/rope-1",
-   "thickRel": 0.62
+   "thickRel": 0.72
   },
   {
    "kit": "quat-props",
@@ -379700,8 +379673,13 @@
     "qua"
    ],
    "variant": "quat-ruins/bear-trap-closed",
-   "thickRel": 0.63,
+   "thickRel": 0.25,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.25 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -379748,8 +379726,13 @@
     "qua"
    ],
    "variant": "quat-ruins/bear-trap-closed",
-   "thickRel": 0.64,
+   "thickRel": 0.25,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.25 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -382237,7 +382220,7 @@
    "collection": "quat-guns",
    "name": "grenade",
    "hash": "3170ea7cfa",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.064,
@@ -384800,7 +384783,7 @@
    "kit": "quat-shoot",
    "name": "grenade-fire",
    "hash": "e144c23cc9",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.145,
@@ -384847,7 +384830,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.218 over max 0.15 (actor-held-weapon-explosive-grenade)"
+     "text": "longest 0.218 over max 0.15 (gear-combat-explosive-grenade)"
     }
    ]
   },
@@ -384901,7 +384884,7 @@
    "kit": "quat-shoot",
    "name": "grenade",
    "hash": "be0b4bb8ac",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.144,
@@ -384946,7 +384929,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.156 over max 0.15 (actor-held-weapon-explosive-grenade)"
+     "text": "longest 0.156 over max 0.15 (gear-combat-explosive-grenade)"
     }
    ]
   },
@@ -387363,7 +387346,7 @@
    "kit": "quat-space",
    "name": "pickup-bullets",
    "hash": "ffd8e2dadb",
-   "kind": "actor-held-weapon-ranged-ammunition",
+   "kind": "gear-combat-ammunition",
    "size": "s",
    "wdh": [
     0.182,
@@ -389531,7 +389514,7 @@
     "qua"
    ],
    "variant": "quat-survival/battery",
-   "thickRel": 2.14
+   "thickRel": 2.3
   },
   {
    "kit": "quat-survival",
@@ -389577,7 +389560,7 @@
     "qua"
    ],
    "variant": "quat-survival/battery",
-   "thickRel": 1.98
+   "thickRel": 2.12
   },
   {
    "kit": "quat-survival",
@@ -389626,8 +389609,13 @@
     "reset"
    ],
    "variant": "quat-survival/bear-trap-anim",
-   "thickRel": 0.66,
+   "thickRel": 0.26,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.26 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -389675,8 +389663,13 @@
     "tba"
    ],
    "variant": "quat-survival/bear-trap-anim",
-   "thickRel": 0.7,
+   "thickRel": 0.28,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.28 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -390894,7 +390887,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.17
   },
   {
    "kit": "quat-survival",
@@ -403903,7 +403896,7 @@
     "rgp",
     "textile-rope"
    ],
-   "thickRel": 6.29
+   "thickRel": 7.35
   },
   {
    "kit": "rgp-asia",
@@ -405791,7 +405784,7 @@
    "collection": "rgp",
    "name": "bomb-a",
    "hash": "c321ec00d6",
-   "kind": "actor-held-weapon-explosive-powder",
+   "kind": "gear-combat-explosive-powder",
    "size": "s",
    "wdh": [
     0.187,
@@ -405842,7 +405835,7 @@
    "collection": "rgp",
    "name": "bomb-b",
    "hash": "f7d0e06b36",
-   "kind": "actor-held-weapon-explosive-powder",
+   "kind": "gear-combat-explosive-powder",
    "size": "s",
    "wdh": [
     0.182,
@@ -405893,7 +405886,7 @@
    "collection": "rgp",
    "name": "bomb-c",
    "hash": "f5b0c00a8f",
-   "kind": "actor-held-weapon-explosive-powder",
+   "kind": "gear-combat-explosive-powder",
    "size": "s",
    "wdh": [
     0.179,
@@ -405944,7 +405937,7 @@
    "collection": "rgp",
    "name": "claymore",
    "hash": "9c37f6d329",
-   "kind": "actor-held-weapon-explosive-mine",
+   "kind": "gear-combat-explosive-mine",
    "size": "s",
    "wdh": [
     0.181,
@@ -406001,7 +405994,7 @@
    "collection": "rgp",
    "name": "dynamite-a",
    "hash": "c41047d0b8",
-   "kind": "actor-held-weapon-explosive-dynamite",
+   "kind": "gear-combat-explosive-dynamite",
    "size": "s",
    "wdh": [
     0.05,
@@ -406055,7 +406048,7 @@
    "collection": "rgp",
    "name": "dynamite-b",
    "hash": "2e71422863",
-   "kind": "actor-held-weapon-explosive-dynamite",
+   "kind": "gear-combat-explosive-dynamite",
    "size": "s",
    "wdh": [
     0.053,
@@ -406109,7 +406102,7 @@
    "collection": "rgp",
    "name": "dynamite-bundle-a",
    "hash": "dd9b3322f7",
-   "kind": "actor-held-weapon-explosive-dynamite",
+   "kind": "gear-combat-explosive-dynamite",
    "size": "s",
    "wdh": [
     0.109,
@@ -406166,7 +406159,7 @@
    "collection": "rgp",
    "name": "dynamite-bundle-b",
    "hash": "506a841693",
-   "kind": "actor-held-weapon-explosive-dynamite",
+   "kind": "gear-combat-explosive-dynamite",
    "size": "s",
    "wdh": [
     0.178,
@@ -406225,7 +406218,7 @@
    "collection": "rgp",
    "name": "dynamite-c",
    "hash": "aa6adb8427",
-   "kind": "actor-held-weapon-explosive-dynamite",
+   "kind": "gear-combat-explosive-dynamite",
    "size": "s",
    "wdh": [
     0.071,
@@ -406279,7 +406272,7 @@
    "collection": "rgp",
    "name": "dynamite-d",
    "hash": "187340da85",
-   "kind": "actor-held-weapon-explosive-dynamite",
+   "kind": "gear-combat-explosive-dynamite",
    "size": "s",
    "wdh": [
     0.067,
@@ -406333,7 +406326,7 @@
    "collection": "rgp",
    "name": "grenade-stick",
    "hash": "d110f9145d",
-   "kind": "actor-held-weapon-explosive",
+   "kind": "gear-combat-explosive",
    "size": "s",
    "wdh": [
     0.044,
@@ -407807,7 +407800,7 @@
     "rgp",
     "textile-cloth-mid"
    ],
-   "thickRel": 3.26
+   "thickRel": 3.32
   },
   {
    "kit": "rgp-medieval",
@@ -407861,7 +407854,7 @@
     "textile-cloth-mid",
     "textile-rope"
    ],
-   "thickRel": 0.98,
+   "thickRel": 1,
    "lint": [
     {
      "level": "error",
@@ -412649,7 +412642,7 @@
     "rgp",
     "textile-rope"
    ],
-   "thickRel": 3.94
+   "thickRel": 4.6
   },
   {
    "kit": "rgp-medieval",
@@ -414278,7 +414271,7 @@
     "special-organic",
     "wood-dark"
    ],
-   "thickRel": 1.23,
+   "thickRel": 1.22,
    "lint": [
     {
      "level": "warning",
@@ -416100,7 +416093,7 @@
     "rgp",
     "textile-rope"
    ],
-   "thickRel": 0.86
+   "thickRel": 1
   },
   {
    "kit": "rgp-props",
@@ -416246,7 +416239,7 @@
     "wood-light"
    ],
    "variant": "rgp-props/trough-1-a",
-   "thickRel": 0.96,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -416303,7 +416296,7 @@
     "wood-light"
    ],
    "variant": "rgp-props/trough-1-a",
-   "thickRel": 1.44,
+   "thickRel": 1.43,
    "lint": [
     {
      "level": "warning",
@@ -420290,7 +420283,7 @@
     "antique",
     "ceramic-dark"
    ],
-   "thickRel": 0.67,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "error",
@@ -434577,7 +434570,7 @@
    "kit": "styloo-furniture",
    "name": "faucet",
    "hash": "991a6f6a72",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-plumbing-tap",
    "size": "s",
    "wdh": [
     0.299,
@@ -435483,7 +435476,7 @@
    "collection": "styloo-weapons",
    "name": "grenade-incendiary",
    "hash": "e3f5ec392a",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.049,
@@ -435533,7 +435526,7 @@
    "collection": "styloo-weapons",
    "name": "grenade-pineapple",
    "hash": "d3888d4866",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.1,
@@ -435581,7 +435574,7 @@
    "collection": "styloo-weapons",
    "name": "grenade-smoke",
    "hash": "a64c0d457e",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.049,
@@ -435627,7 +435620,7 @@
    "collection": "styloo-weapons",
    "name": "grenade",
    "hash": "8bbb319bc0",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.092,
@@ -436826,7 +436819,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.9,
+   "thickRel": 1.89,
    "lint": [
     {
      "level": "warning",
@@ -438806,14 +438799,7 @@
    ],
    "variant": "styloo-school/binder-red",
    "recolourOf": "styloo-school/binder-red",
-   "thickRel": 0.4,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.4 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.4
   },
   {
    "kit": "styloo-school",
@@ -438857,14 +438843,7 @@
     "sty"
    ],
    "variant": "styloo-school/binder-red",
-   "thickRel": 0.4,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.4 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.4
   },
   {
    "kit": "styloo-school",
@@ -439772,7 +439751,7 @@
    "kit": "styloo-school",
    "name": "chalk",
    "hash": "512a78f726",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.034,
@@ -439806,7 +439785,7 @@
     "stone-masonry-light",
     "sty"
    ],
-   "thickRel": 1.17
+   "thickRel": 0.92
   },
   {
    "kit": "styloo-school",
@@ -441015,7 +440994,7 @@
    "kit": "styloo-school",
    "name": "marker-black",
    "hash": "6210b83364",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.033,
@@ -441053,13 +441032,13 @@
     "sty"
    ],
    "variant": "styloo-school/marker-black",
-   "thickRel": 1.14
+   "thickRel": 0.89
   },
   {
    "kit": "styloo-school",
    "name": "marker-green",
    "hash": "ca08e4839f",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.033,
@@ -441099,13 +441078,13 @@
     "sty"
    ],
    "variant": "styloo-school/marker-black",
-   "thickRel": 1.12
+   "thickRel": 0.88
   },
   {
    "kit": "styloo-school",
    "name": "marker-red",
    "hash": "39a8a7bd76",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.033,
@@ -441142,7 +441121,7 @@
     "sty"
    ],
    "variant": "styloo-school/marker-black",
-   "thickRel": 1.12
+   "thickRel": 0.88
   },
   {
    "kit": "styloo-school",
@@ -441832,7 +441811,7 @@
    "kit": "styloo-school",
    "name": "pen-blue",
    "hash": "75ed2da073",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.023,
@@ -441873,7 +441852,7 @@
     "sty"
    ],
    "variant": "styloo-school/pen-blue",
-   "thickRel": 1.42
+   "thickRel": 1.12
   },
   {
    "kit": "styloo-school",
@@ -441926,7 +441905,7 @@
    "kit": "styloo-school",
    "name": "pen-four-colour",
    "hash": "856185a116",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.027,
@@ -441968,13 +441947,13 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.16
+   "thickRel": 0.91
   },
   {
    "kit": "styloo-school",
    "name": "pen-green",
    "hash": "fc6fbd728c",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.023,
@@ -442015,13 +441994,13 @@
     "sty"
    ],
    "variant": "styloo-school/pen-blue",
-   "thickRel": 1.43
+   "thickRel": 1.12
   },
   {
    "kit": "styloo-school",
    "name": "pen-red",
    "hash": "793d227cca",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.024,
@@ -442062,13 +442041,13 @@
     "sty"
    ],
    "variant": "styloo-school/pen-blue",
-   "thickRel": 1.37
+   "thickRel": 1.08
   },
   {
    "kit": "styloo-school",
    "name": "pencil-black",
    "hash": "2b706a101b",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.025,
@@ -442106,13 +442085,13 @@
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-red",
-   "thickRel": 1.34
+   "thickRel": 1.05
   },
   {
    "kit": "styloo-school",
    "name": "pencil-blue",
    "hash": "66cebd1280",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.025,
@@ -442149,7 +442128,7 @@
     "wood-light"
    ],
    "variant": "styloo-school/pencil-red",
-   "thickRel": 1.32
+   "thickRel": 1.03
   },
   {
    "kit": "styloo-school",
@@ -442198,7 +442177,7 @@
    "kit": "styloo-school",
    "name": "pencil-green",
    "hash": "f3b747d13d",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.025,
@@ -442236,13 +442215,13 @@
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-blue",
-   "thickRel": 1.32
+   "thickRel": 1.03
   },
   {
    "kit": "styloo-school",
    "name": "pencil-natural",
    "hash": "9d319065dd",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.025,
@@ -442279,13 +442258,13 @@
     "wood-light"
    ],
    "variant": "styloo-school/pencil-red",
-   "thickRel": 1.32
+   "thickRel": 1.03
   },
   {
    "kit": "styloo-school",
    "name": "pencil-pink",
    "hash": "d8a1e30be1",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.025,
@@ -442323,13 +442302,13 @@
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-blue",
-   "thickRel": 1.32
+   "thickRel": 1.03
   },
   {
    "kit": "styloo-school",
    "name": "pencil-red",
    "hash": "525f5bc04c",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.025,
@@ -442366,13 +442345,13 @@
     "wood-light"
    ],
    "variant": "styloo-school/pencil-red",
-   "thickRel": 1.34
+   "thickRel": 1.05
   },
   {
    "kit": "styloo-school",
    "name": "pencil-white",
    "hash": "b409534fc2",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.025,
@@ -442409,13 +442388,13 @@
     "wood-light"
    ],
    "variant": "styloo-school/pencil-red",
-   "thickRel": 1.32
+   "thickRel": 1.03
   },
   {
    "kit": "styloo-school",
    "name": "pencil-yellow",
    "hash": "72803b38f2",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-office-writing",
    "size": "s",
    "wdh": [
     0.025,
@@ -442452,7 +442431,7 @@
     "wood-light"
    ],
    "variant": "styloo-school/pencil-red",
-   "thickRel": 1.34
+   "thickRel": 1.05
   },
   {
    "kit": "styloo-school",
@@ -443049,14 +443028,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.32,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.32 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.32
   },
   {
    "kit": "styloo-school",
@@ -443362,14 +443334,7 @@
     "paper-sheet",
     "sty"
    ],
-   "thickRel": 0.14,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.14 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.14
   },
   {
    "kit": "styloo-school",
@@ -464735,7 +464700,7 @@
     "textile-rope",
     "wizp"
    ],
-   "thickRel": 0.52
+   "thickRel": 0.61
   },
   {
    "kit": "wizp-asia",
@@ -476315,7 +476280,7 @@
    "kit": "zombie-weapons",
    "name": "gas-can-bomb",
    "hash": "093be79a4f",
-   "kind": "actor-held-weapon-explosive",
+   "kind": "gear-combat-explosive",
    "size": "s",
    "wdh": [
     0.109,
@@ -476447,7 +476412,7 @@
    "kit": "zombie-weapons",
    "name": "grenade",
    "hash": "57683765f0",
-   "kind": "actor-held-weapon-explosive-grenade",
+   "kind": "gear-combat-explosive-grenade",
    "size": "s",
    "wdh": [
     0.088,
@@ -476774,7 +476739,7 @@
    "kit": "zombie-weapons",
    "name": "molotov",
    "hash": "19d629e7d5",
-   "kind": "actor-held-weapon-explosive",
+   "kind": "gear-combat-explosive",
    "size": "s",
    "wdh": [
     0.105,
@@ -477711,7 +477676,7 @@
    "kit": "zombie-weapons",
    "name": "time-bomb",
    "hash": "c96fffccd1",
-   "kind": "actor-held-weapon-explosive-dynamite",
+   "kind": "gear-combat-explosive-dynamite",
    "size": "s",
    "wdh": [
     0.074,

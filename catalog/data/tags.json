@@ -20145,7 +20145,12 @@
     "m3-base/sauce-bottle",
     "m3-base/adhesive-bottle",
     "m3-base/glue-bottle-01",
-    "m3-base/eye-drop-bottle"
+    "m3-base/eye-drop-bottle",
+    "makeup/lotion-tube-azure",
+    "makeup/lotion-tube-amber",
+    "m3-base/paint-tube-01",
+    "m3-base/paint-tube-02",
+    "m3-base/cosmetic-tube"
    ]
   },
   {
@@ -25177,8 +25182,7 @@
     "rgp-asia/rope",
     "rgp-props/rope-1-a",
     "lpa-construction/spool-a",
-    "lpa-construction/spool-b",
-    "quat-megakit/cable-3"
+    "lpa-construction/spool-b"
    ]
   },
   {
@@ -26135,18 +26139,13 @@
     "rgp-medieval/arrow",
     "zombie-weapons/arrow",
     "lpa-weapons/arrow",
-    "m3-base/arrowhead",
-    "m3-base/barbed-arrowhead",
-    "m3-base/bronze-elliptical-leaf",
-    "m3-base/fire-arrowhead",
-    "m3-base/u-arrowhead",
     "quat-rpg/dart",
     "avra-weapons/arrow",
     "avra-weapons/bolt"
    ]
   },
   {
-   "id": "actor-held-weapon-ranged-ammunition",
+   "id": "gear-combat-ammunition",
    "name": "Ammunition",
    "type": "kind",
    "description": "Bullet, cartridge, foam dart, magazine or clip for a gun or blaster.",
@@ -26158,7 +26157,12 @@
     "quat-essentials/sniper-magazine",
     "quat-essentials/smg-magazine",
     "ken-blaster/clip-large",
-    "ken-blaster/clip-small"
+    "ken-blaster/clip-small",
+    "m3-base/arrowhead",
+    "m3-base/barbed-arrowhead",
+    "m3-base/u-arrowhead",
+    "m3-base/fire-arrowhead",
+    "m3-base/bronze-elliptical-leaf"
    ]
   },
   {
@@ -26208,13 +26212,7 @@
    "name": "Firearm",
    "type": "kind",
    "description": "Weapon that fires a shot with powder.",
-   "models": [
-    "ken-blaster/scope-large-a",
-    "ken-blaster/scope-large-b",
-    "ken-blaster/scope-small",
-    "ken-blaster/silencer-larger",
-    "ken-blaster/silencer-small"
-   ]
+   "models": []
   },
   {
    "id": "actor-held-weapon-ranged-firearm-shotgun",
@@ -32339,7 +32337,7 @@
    ]
   },
   {
-   "id": "actor-held-weapon-explosive",
+   "id": "gear-combat-explosive",
    "name": "Explosive",
    "type": "kind",
    "description": "A charge set off by a fuse, pin or trigger: grenade, molotov, dynamite, fuse bomb, time bomb, claymore.",
@@ -32354,7 +32352,7 @@
    ]
   },
   {
-   "id": "actor-held-weapon-explosive-dynamite",
+   "id": "gear-combat-explosive-dynamite",
    "name": "Dynamite",
    "type": "kind",
    "description": "dynamite, time bomb, tnt",
@@ -32373,7 +32371,7 @@
    ]
   },
   {
-   "id": "actor-held-weapon-explosive-grenade",
+   "id": "gear-combat-explosive-grenade",
    "name": "Grenade",
    "type": "kind",
    "description": "grenade, flashbang, smoke grenade",
@@ -32395,7 +32393,7 @@
    ]
   },
   {
-   "id": "actor-held-weapon-explosive-mine",
+   "id": "gear-combat-explosive-mine",
    "name": "Mine",
    "type": "kind",
    "description": "claymore, landmine",
@@ -32407,7 +32405,7 @@
    ]
   },
   {
-   "id": "actor-held-weapon-explosive-powder",
+   "id": "gear-combat-explosive-powder",
    "name": "Powder",
    "type": "kind",
    "description": "round powder bomb with a fuse, smoke bomb",
@@ -33030,12 +33028,7 @@
     "quat-survival/battery",
     "quat-survival/battery-slim",
     "m3-base/lightbulb",
-    "quat-cyberpunk/cable",
-    "quat-cyberpunk/cable-long",
     "m3-base/light-switch",
-    "ken-roads/electricity-wires",
-    "ken-roads/electricity-wires-wide",
-    "quat-megakit/cable-1",
     "ken-factory/warning-traffic",
     "ken-factory/warning-orange",
     "quat-cyberpunk/antenna",
@@ -33044,29 +33037,59 @@
    ]
   },
   {
+   "id": "resource-materials-components-electrical-cable",
+   "name": "Cable",
+   "type": "kind",
+   "description": "Cables and wires: loose cables and overhead power lines.",
+   "models": [
+    "ken-roads/electricity-wires",
+    "ken-roads/electricity-wires-wide",
+    "quat-megakit/cable-1",
+    "quat-cyberpunk/cable",
+    "quat-cyberpunk/cable-long",
+    "quat-megakit/cable-3"
+   ]
+  },
+  {
    "id": "resource-materials-components-plumbing",
    "name": "Plumbing",
    "type": "kind",
    "description": "Pipes, taps, valves, drains.",
    "models": [
-    "m3-base/water-faucet-01",
-    "styloo-furniture/faucet",
-    "m3-base/kitchen-tap",
     "m3-base/valve-wheel-01",
     "m3-base/valve-wheel-02",
-    "m3-base/drain-cover-01",
-    "m3-base/drainage-grate-01",
     "lpa-construction/pipe-b",
     "lpa-construction/pipe-holder-a",
     "lpa-construction/pipe-holder-b",
     "quat-megakit/pipe-holder",
     "quat-apocalypse/pipes",
-    "m3-base/pallet-of-pipes",
-    "quat-megakit/vent-wide",
-    "quat-megakit/vent-small",
+    "m3-base/pallet-of-pipes"
+   ]
+  },
+  {
+   "id": "resource-materials-components-plumbing-tap",
+   "name": "Tap",
+   "type": "kind",
+   "description": "Taps and faucets.",
+   "models": [
+    "m3-base/kitchen-tap",
+    "styloo-furniture/faucet",
+    "m3-base/water-faucet-01"
+   ]
+  },
+  {
+   "id": "resource-materials-components-plumbing-grate",
+   "name": "Grate",
+   "type": "kind",
+   "description": "Grates, vents and drain covers.",
+   "models": [
     "quat-megakit/vent-big",
+    "quat-megakit/vent-small",
     "m3-base/vent-cover-01",
-    "m3-base/cast-iron-tree-grate-01"
+    "m3-base/drainage-grate-01",
+    "m3-base/drain-cover-01",
+    "m3-base/cast-iron-tree-grate-01",
+    "quat-megakit/vent-wide"
    ]
   },
   {
@@ -33296,7 +33319,12 @@
     "ken-platformer/spring-anim",
     "kay-platformer/spring-pad",
     "ken-factory/robot-arm-a",
-    "ken-factory/robot-arm-b"
+    "ken-factory/robot-arm-b",
+    "ken-blaster/scope-large-a",
+    "ken-blaster/scope-large-b",
+    "ken-blaster/scope-small",
+    "ken-blaster/silencer-larger",
+    "ken-blaster/silencer-small"
    ]
   },
   {
@@ -33329,11 +33357,6 @@
     "m3-base/cigarette-packet",
     "m3-base/lighter-01",
     "quat-survival/matchbox",
-    "m3-base/paint-tube-01",
-    "m3-base/paint-tube-02",
-    "makeup/lotion-tube-azure",
-    "makeup/lotion-tube-amber",
-    "m3-base/cosmetic-tube",
     "m3-base/capsule",
     "m3-base/pill-01",
     "styloo-school/soap-bar-pink",
@@ -33363,32 +33386,9 @@
     "m3-base/sticky-note-pad",
     "m3-base/sticky-note",
     "m3-base/stapler",
-    "kay-tools/pencil-a-long",
-    "kay-tools/pencil-a-short",
-    "kay-tools/pencil-b-long",
-    "kay-tools/pencil-b-short",
-    "styloo-school/pencil-red",
-    "styloo-school/pencil-blue",
-    "styloo-school/pencil-green",
-    "styloo-school/pencil-natural",
-    "styloo-school/pencil-pink",
-    "styloo-school/pencil-black",
-    "styloo-school/pencil-white",
-    "styloo-school/pencil-yellow",
-    "m3-base/pen-01",
-    "styloo-school/pen-blue",
-    "styloo-school/pen-green",
-    "styloo-school/pen-red",
-    "styloo-school/pen-four-colour",
-    "m3-base/pencil",
     "quat-survival/match",
     "quat-survival/match-burnt",
-    "styloo-school/marker-black",
-    "styloo-school/marker-green",
-    "styloo-school/marker-red",
     "m3-base/lipstick",
-    "m3-base/crayon",
-    "styloo-school/chalk",
     "m3-base/office-folder",
     "m3-base/clipboard",
     "lpa-construction/clipboard",
@@ -33408,6 +33408,37 @@
     "m3-base/wax-melting-spoon",
     "isa-homely/letter",
     "m3-base/paperclip"
+   ]
+  },
+  {
+   "id": "resource-consumable-office-writing",
+   "name": "Writing tools",
+   "type": "kind",
+   "description": "Things to write or draw with: pencils, pens, markers, crayons, chalk.",
+   "models": [
+    "styloo-school/marker-black",
+    "styloo-school/marker-green",
+    "styloo-school/marker-red",
+    "m3-base/crayon",
+    "styloo-school/chalk",
+    "m3-base/pen-01",
+    "styloo-school/pen-blue",
+    "styloo-school/pen-green",
+    "styloo-school/pen-red",
+    "styloo-school/pen-four-colour",
+    "styloo-school/pencil-red",
+    "styloo-school/pencil-blue",
+    "styloo-school/pencil-green",
+    "styloo-school/pencil-natural",
+    "styloo-school/pencil-pink",
+    "styloo-school/pencil-black",
+    "styloo-school/pencil-white",
+    "styloo-school/pencil-yellow",
+    "kay-tools/pencil-a-long",
+    "kay-tools/pencil-a-short",
+    "kay-tools/pencil-b-long",
+    "kay-tools/pencil-b-short",
+    "m3-base/pencil"
    ]
   },
   {
@@ -37637,7 +37668,7 @@
     "gear-electronics-computer",
     "gear-electronics-media",
     "gear-electronics-screen",
-    "actor-held-weapon-explosive-mine",
+    "gear-combat-explosive-mine",
     "build-interior-bathroom-shower",
     "build-interior-light-lamp-ceiling",
     "build-interior-light-lamp-floor",

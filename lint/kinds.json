@@ -280,18 +280,6 @@
            ]
           },
           {
-           "id": "actor-held-weapon-ranged-ammunition",
-           "longest.min": 0.12,
-           "longest.max": 0.22,
-           "nouns": [
-            "bullet",
-            "cartridge",
-            "foam dart",
-            "magazine",
-            "clip (ammunition)"
-           ]
-          },
-          {
            "id": "actor-held-weapon-ranged-firearm",
            "mat.metal": [
             "metal-steel",
@@ -424,75 +412,6 @@
             "staff",
             "wizard staff"
            ]
-          }
-         ]
-        },
-        {
-         "id": "actor-held-weapon-explosive",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-dark",
-          "metal-iron-mid",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "scale": {
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 1.4
-          }
-         },
-         "thin.min": 0.012,
-         "nouns": [
-          "explosive",
-          "molotov cocktail"
-         ],
-         "children": [
-          {
-           "id": "actor-held-weapon-explosive-dynamite",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "nouns": [
-            "dynamite",
-            "time bomb",
-            "tnt"
-           ]
-          },
-          {
-           "id": "actor-held-weapon-explosive-grenade",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "nouns": [
-            "grenade"
-           ],
-           "thin.min": 0.005
-          },
-          {
-           "id": "actor-held-weapon-explosive-mine",
-           "longest.min": 0.15,
-           "longest.max": 0.3,
-           "nouns": [
-            "claymore",
-            "landmine"
-           ]
-          },
-          {
-           "id": "actor-held-weapon-explosive-powder",
-           "longest.min": 0.1,
-           "longest.max": 0.25,
-           "nouns": [
-            "bomb",
-            "fuse bomb",
-            "smoke bomb"
-           ],
-           "scale": {
-            "big": {
-             "longest.min": 0.25,
-             "longest.max": 0.4
-            }
-           }
           }
          ]
         }
@@ -2245,10 +2164,7 @@
          "longest.max": 0.7,
          "thin.min": 0.005,
          "nouns": [
-          "tap",
-          "faucet",
           "valve wheel",
-          "drain cover",
           "pipe holder"
          ],
          "children": [
@@ -2272,6 +2188,22 @@
             "fire hydrant",
             "hydrant"
            ]
+          },
+          {
+           "id": "resource-materials-components-plumbing-grate",
+           "nouns": [
+            "drain cover",
+            "grate",
+            "vent",
+            "tree grate"
+           ]
+          },
+          {
+           "id": "resource-materials-components-plumbing-tap",
+           "nouns": [
+            "tap",
+            "faucet"
+           ]
           }
          ]
         },
@@ -2283,7 +2215,6 @@
          "nouns": [
           "battery",
           "lightbulb",
-          "cable",
           "light switch"
          ],
          "children": [
@@ -2313,6 +2244,15 @@
             "pressure plate",
             "jump pad"
            ]
+          },
+          {
+           "id": "resource-materials-components-electrical-cable",
+           "longest.max": 3,
+           "nouns": [
+            "cable",
+            "power line",
+            "electricity wires"
+           ]
           }
          ]
         },
@@ -2328,7 +2268,9 @@
           "gasket",
           "piston",
           "propeller",
-          "saw blade"
+          "saw blade",
+          "scope",
+          "silencer"
          ],
          "children": [
           {
@@ -2418,11 +2360,6 @@
         "inkwell",
         "magnifying glass",
         "push pin",
-        "pencil",
-        "pen",
-        "marker",
-        "chalk",
-        "crayon",
         "pencil cup",
         "pen cup",
         "pencil case",
@@ -2448,6 +2385,18 @@
         "moss",
         "azure",
         "basalt"
+       ],
+       "children": [
+        {
+         "id": "resource-consumable-office-writing",
+         "nouns": [
+          "pencil",
+          "pen",
+          "marker",
+          "chalk",
+          "crayon"
+         ]
+        }
        ]
       }
      ]
@@ -2767,7 +2716,8 @@
         "ketchup bottle",
         "mustard bottle",
         "sauce bottle",
-        "glue bottle"
+        "glue bottle",
+        "tube"
        ]
       },
       {
@@ -4007,6 +3957,94 @@
        "nouns": [
         "pulley",
         "bear trap"
+       ]
+      },
+      {
+       "id": "gear-combat-explosive",
+       "longest.min": 0.15,
+       "longest.max": 0.3,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-iron-mid",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "scale": {
+        "big": {
+         "longest.min": 0.6,
+         "longest.max": 1.4
+        }
+       },
+       "thin.min": 0.012,
+       "nouns": [
+        "explosive",
+        "molotov cocktail"
+       ],
+       "children": [
+        {
+         "id": "gear-combat-explosive-dynamite",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "dynamite",
+          "time bomb",
+          "tnt"
+         ]
+        },
+        {
+         "id": "gear-combat-explosive-grenade",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "nouns": [
+          "grenade"
+         ],
+         "thin.min": 0.005
+        },
+        {
+         "id": "gear-combat-explosive-mine",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "nouns": [
+          "claymore",
+          "landmine"
+         ]
+        },
+        {
+         "id": "gear-combat-explosive-powder",
+         "longest.min": 0.1,
+         "longest.max": 0.25,
+         "nouns": [
+          "bomb",
+          "fuse bomb",
+          "smoke bomb"
+         ],
+         "scale": {
+          "big": {
+           "longest.min": 0.25,
+           "longest.max": 0.4
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "gear-combat-ammunition",
+       "longest.min": 0.12,
+       "longest.max": 0.22,
+       "nouns": [
+        "bullet",
+        "cartridge",
+        "foam dart",
+        "magazine",
+        "clip (ammunition)",
+        "arrowhead"
+       ],
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
        ]
       }
      ]
