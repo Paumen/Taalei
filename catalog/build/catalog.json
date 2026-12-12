@@ -27583,7 +27583,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 1290
+   "count": 1318
   },
   {
    "id": "resource-food",
@@ -28116,21 +28116,21 @@
    "name": "Materials",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 525
+   "count": 553
   },
   {
    "id": "resource-materials-raw",
    "name": "Raw",
    "type": "kind",
    "description": "Gathered material nobody has worked yet: ore, logs, hides, crops, rubble.",
-   "count": 169
+   "count": 156
   },
   {
    "id": "resource-materials-raw-metal",
    "name": "Metal",
    "type": "kind",
    "description": "nugget, ore lump",
-   "count": 46
+   "count": 35
   },
   {
    "id": "resource-materials-raw-metal-ingot",
@@ -28145,13 +28145,6 @@
    "type": "kind",
    "description": "nugget, ore lump",
    "count": 16
-  },
-  {
-   "id": "resource-materials-raw-metal-bar",
-   "name": "Metal bar",
-   "type": "kind",
-   "description": "Worked metal stock: bars, rods, twisted bars, beams and profiles, alone or stacked.",
-   "count": 11
   },
   {
    "id": "resource-materials-raw-log",
@@ -28203,18 +28196,11 @@
    "count": 31
   },
   {
-   "id": "resource-materials-raw-scrap",
-   "name": "Scrap pile",
-   "type": "kind",
-   "description": "Heap of loose scrap or used machine parts.",
-   "count": 2
-  },
-  {
    "id": "resource-materials-components",
    "name": "Components",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 356
+   "count": 397
   },
   {
    "id": "resource-materials-components-textile",
@@ -28404,6 +28390,34 @@
    "type": "kind",
    "description": "Abstract machine piece with no clear use, made to be combined into larger shapes.",
    "count": 57
+  },
+  {
+   "id": "resource-materials-components-factory",
+   "name": "Factory machine",
+   "type": "kind",
+   "description": "Factory line machine: robot arm, gantry crane, press, hopper.",
+   "count": 13
+  },
+  {
+   "id": "resource-materials-components-bar",
+   "name": "Metal bar",
+   "type": "kind",
+   "description": "Worked metal stock: bars, rods, twisted bars, beams and profiles, alone or stacked.",
+   "count": 11
+  },
+  {
+   "id": "resource-materials-components-scrap",
+   "name": "Scrap pile",
+   "type": "kind",
+   "description": "Heap of loose scrap or used machine parts.",
+   "count": 2
+  },
+  {
+   "id": "resource-materials-components-frame",
+   "name": "Frame",
+   "type": "kind",
+   "description": "Steel support frame, truss or bracing block, as a single part.",
+   "count": 15
   },
   {
    "id": "resource-consumable",
@@ -28964,14 +28978,14 @@
    "name": "Gear",
    "type": "kind",
    "description": "Things a character operates where they stand. Asked in order, first yes wins: weapon or trap → combat; electronic device → electronics; machine → machine; measures or observes → measure; the rest, unpowered things for fun or sport → leisure. A leaf kind goes where most of its models land.",
-   "count": 770
+   "count": 757
   },
   {
    "id": "gear-machine",
    "name": "Machine",
    "type": "kind",
    "description": "Machines with a motor or mechanism that process, make or power: industrial machines, appliances, forge, vending.",
-   "count": 228
+   "count": 215
   },
   {
    "id": "gear-machine-conveyor",
@@ -29126,13 +29140,6 @@
    "type": "kind",
    "description": "Coin or card operated service machine: vending machine, ATM, kiosk, changer.",
    "count": 16
-  },
-  {
-   "id": "gear-machine-factory",
-   "name": "Factory machine",
-   "type": "kind",
-   "description": "Factory line machine: robot arm, gantry crane, press, hopper.",
-   "count": 13
   },
   {
    "id": "gear-leisure",
@@ -29722,7 +29729,7 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 2723
+   "count": 2708
   },
   {
    "id": "build-finished",
@@ -29976,7 +29983,7 @@
    "name": "Prefab",
    "type": "kind",
    "description": "Building pieces that snap together: walls, floors, roofs, doors, stairs, roads, bridges, pipes.",
-   "count": 1377,
+   "count": 1362,
    "color": "#a8762a"
   },
   {
@@ -30173,7 +30180,7 @@
    "name": "Frame",
    "type": "kind",
    "description": "frame, framework, scaffold, structure (open)",
-   "count": 100
+   "count": 85
   },
   {
    "id": "build-prefab-frame-scaffold",
@@ -32742,6 +32749,7 @@
     "resource-food-baked-bread",
     "resource-knowledge-book-closed",
     "resource-materials-raw-metal",
+    "resource-materials-components-bar",
     "resource-consumable-office",
     "container-chest",
     "container-crate",
@@ -33511,11 +33519,14 @@
   "resource-knowledge-book-open",
   "resource-knowledge-scroll-open",
   "resource-knowledge-scroll-rolled",
+  "resource-materials-components-bar",
   "resource-materials-components-beam",
   "resource-materials-components-electrical",
   "resource-materials-components-electrical-cable",
   "resource-materials-components-electrical-circuit",
   "resource-materials-components-electrical-switch",
+  "resource-materials-components-factory",
+  "resource-materials-components-frame",
   "resource-materials-components-gun",
   "resource-materials-components-hardware",
   "resource-materials-components-hardware-chain",
@@ -33531,6 +33542,7 @@
   "resource-materials-components-mechanical-wheel",
   "resource-materials-components-mechanical-wheel-tire",
   "resource-materials-components-pipe",
+  "resource-materials-components-scrap",
   "resource-materials-components-textile",
   "resource-materials-components-textile-rope",
   "resource-materials-components-vehicle",
@@ -33539,10 +33551,8 @@
   "resource-materials-raw-crop-wheat",
   "resource-materials-raw-hide",
   "resource-materials-raw-log",
-  "resource-materials-raw-metal-bar",
   "resource-materials-raw-metal-ingot",
   "resource-materials-raw-plank",
-  "resource-materials-raw-scrap",
   "sym"
  ],
  "limits": {
@@ -36076,12 +36086,6 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
-  "gear-machine-factory": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 3,
-   "tpu.max": 5000
-  },
   "gear-machine-forge": {
    "high.max": 8,
    "longest.min": 0.45,
@@ -36913,6 +36917,12 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
+  "resource-materials-components-bar": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
   "resource-materials-components-beam": {
    "high.max": 8,
    "longest.min": 0.5,
@@ -36944,6 +36954,18 @@
    "longest.min": 0.15,
    "longest.max": 0.9,
    "tpu.max": 10000
+  },
+  "resource-materials-components-factory": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 3,
+   "tpu.max": 5000
+  },
+  "resource-materials-components-frame": {
+   "high.max": 8,
+   "longest.min": 0.7,
+   "longest.max": 3,
+   "tpu.max": 5000
   },
   "resource-materials-components-gun": {
    "high.max": 8,
@@ -37045,6 +37067,11 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
+  "resource-materials-components-scrap": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 1.2
+  },
   "resource-materials-components-textile": {
    "high.max": 8,
    "longest.min": 0.1,
@@ -37096,12 +37123,6 @@
    "longest.max": 0.6,
    "tpu.max": 5000
   },
-  "resource-materials-raw-metal-bar": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
   "resource-materials-raw-metal-ingot": {
    "high.max": 8,
    "longest.min": 0.2,
@@ -37119,11 +37140,6 @@
    "longest.min": 0.45,
    "longest.max": 0.8,
    "tpu.max": 5000
-  },
-  "resource-materials-raw-scrap": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 1.2
   },
   "set": {
    "high.max": 8,
@@ -37429,16 +37445,16 @@
    "longest.max": 30,
    "tpu.max": 5000
   },
-  "resource-materials-raw-metal-bar scale-small": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.4,
-   "tpu.max": 5000
-  },
   "resource-materials-raw-log scale-big": {
    "high.max": 8,
    "longest.min": 0.6,
    "longest.max": 1.4,
+   "tpu.max": 5000
+  },
+  "resource-materials-components-bar scale-small": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.4,
    "tpu.max": 5000
   },
   "resource-consumable-office scale-small": {
@@ -41409,7 +41425,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.43,
+   "thickRel": 1.44,
    "lint": [
     {
      "level": "warning",
@@ -61993,12 +62009,12 @@
     "skin"
    ],
    "variant": "emace-village/hide-light",
-   "thickRel": 0.28,
+   "thickRel": 0.29,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.28 wants min 0.5"
+     "text": "I01 thickRel 0.29 wants min 0.5"
     },
     {
      "level": "warning",
@@ -83467,7 +83483,7 @@
     "stone-masonry-mid"
    ],
    "variant": "fs-temple/rubble-a",
-   "thickRel": 0.4
+   "thickRel": 0.41
   },
   {
    "kit": "fs-temple",
@@ -83509,7 +83525,7 @@
     "stone-masonry-mid"
    ],
    "variant": "fs-temple/rubble-a",
-   "thickRel": 0.52
+   "thickRel": 0.53
   },
   {
    "kit": "fs-temple",
@@ -168763,7 +168779,7 @@
    "collection": "kay-play",
    "name": "bracing-large",
    "hash": "c7c3f3626a",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "s",
    "wdh": [
     0.3,
@@ -168806,7 +168822,7 @@
    "collection": "kay-play",
    "name": "bracing-medium",
    "hash": "1cf85417d8",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "s",
    "wdh": [
     0.18,
@@ -168849,7 +168865,7 @@
    "collection": "kay-play",
    "name": "bracing-small",
    "hash": "ac207c8faf",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "s",
    "wdh": [
     0.06,
@@ -174331,12 +174347,12 @@
     "wood-light"
    ],
    "variant": "kay-resources/pallet-wood-covered-a",
-   "thickRel": 0.34,
+   "thickRel": 0.35,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.34 wants min 0.5"
+     "text": "I01 thickRel 0.35 wants min 0.5"
     },
     {
      "level": "warning",
@@ -174388,12 +174404,12 @@
     "wood-light"
    ],
    "variant": "kay-resources/pallet-wood-covered-a",
-   "thickRel": 0.34,
+   "thickRel": 0.35,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.34 wants min 0.5"
+     "text": "I01 thickRel 0.35 wants min 0.5"
     },
     {
      "level": "warning",
@@ -174488,7 +174504,7 @@
    "collection": "kay-rpg",
    "name": "parts-pile-large",
    "hash": "2e2c7f5e2e",
-   "kind": "resource-materials-raw-scrap",
+   "kind": "resource-materials-components-scrap",
    "size": "m",
    "wdh": [
     0.528,
@@ -174530,7 +174546,7 @@
    "collection": "kay-rpg",
    "name": "parts-pile-medium",
    "hash": "8539113bb8",
-   "kind": "resource-materials-raw-scrap",
+   "kind": "resource-materials-components-scrap",
    "size": "s",
    "wdh": [
     0.308,
@@ -198375,7 +198391,7 @@
    "kit": "ken-factory",
    "name": "crane-lift",
    "hash": "02dda22391",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "m",
    "wdh": [
     0.416,
@@ -198421,7 +198437,7 @@
    "kit": "ken-factory",
    "name": "crane-magnet",
    "hash": "a85e80f4b3",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "m",
    "wdh": [
     0.416,
@@ -198466,7 +198482,7 @@
    "kit": "ken-factory",
    "name": "crane",
    "hash": "29b6655c6e",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "l",
    "wdh": [
     1.117,
@@ -198614,7 +198630,7 @@
    "kit": "ken-factory",
    "name": "hopper-high-round",
    "hash": "1d185e9261",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "m",
    "wdh": [
     0.649,
@@ -198662,7 +198678,7 @@
    "kit": "ken-factory",
    "name": "hopper-high-square",
    "hash": "958f5c0c6c",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "m",
    "wdh": [
     0.648,
@@ -198710,7 +198726,7 @@
    "kit": "ken-factory",
    "name": "hopper-round",
    "hash": "c47d43767a",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "m",
    "wdh": [
     0.649,
@@ -198758,7 +198774,7 @@
    "kit": "ken-factory",
    "name": "hopper-square",
    "hash": "400c389807",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "m",
    "wdh": [
     0.648,
@@ -200006,7 +200022,7 @@
    "kit": "ken-factory",
    "name": "piston-round",
    "hash": "ba0fa9a79e",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "m",
    "wdh": [
     0.58,
@@ -200048,7 +200064,7 @@
    "kit": "ken-factory",
    "name": "piston-square",
    "hash": "454c975d90",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "m",
    "wdh": [
     0.58,
@@ -200090,7 +200106,7 @@
    "kit": "ken-factory",
    "name": "piston-thin-round",
    "hash": "77607c7fdf",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "m",
    "wdh": [
     0.29,
@@ -200133,7 +200149,7 @@
    "kit": "ken-factory",
    "name": "piston-thin-square",
    "hash": "5cb3733736",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "m",
    "wdh": [
     0.29,
@@ -200175,7 +200191,7 @@
    "kit": "ken-factory",
    "name": "robot-arm-a",
    "hash": "f7802fccc4",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "l",
    "wdh": [
     0.58,
@@ -200220,7 +200236,7 @@
    "kit": "ken-factory",
    "name": "robot-arm-b",
    "hash": "30a5c0a4e2",
-   "kind": "gear-machine-factory",
+   "kind": "resource-materials-components-factory",
    "size": "l",
    "wdh": [
     0.58,
@@ -200706,7 +200722,7 @@
    "kit": "ken-factory",
    "name": "structure-high",
    "hash": "c275386511",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200751,7 +200767,7 @@
    "kit": "ken-factory",
    "name": "structure-medium",
    "hash": "82d1dffae9",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200797,7 +200813,7 @@
    "kit": "ken-factory",
    "name": "structure-short",
    "hash": "dcf87a58b0",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200842,7 +200858,7 @@
    "kit": "ken-factory",
    "name": "structure-tall",
    "hash": "d9a95cae9f",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200888,7 +200904,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-high",
    "hash": "9bd999e3d1",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200952,7 +200968,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-medium",
    "hash": "9dbd90ea5f",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -201017,7 +201033,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-short",
    "hash": "a616250984",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -201065,7 +201081,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-tall",
    "hash": "822907e7aa",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -214477,7 +214493,7 @@
     "ken",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.35
+   "thickRel": 0.36
   },
   {
    "kit": "ken-grave",
@@ -271315,7 +271331,7 @@
    "kit": "lpa-construction",
    "name": "steel-a",
    "hash": "1b96063291",
-   "kind": "resource-materials-raw-metal-bar",
+   "kind": "resource-materials-components-bar",
    "size": "m",
    "wdh": [
     0.519,
@@ -271350,13 +271366,13 @@
     "metal-steel"
    ],
    "variant": "lpa-construction/steel-a",
-   "thickRel": 1.97
+   "thickRel": 3.78
   },
   {
    "kit": "lpa-construction",
    "name": "steel-b",
    "hash": "0b38589111",
-   "kind": "resource-materials-raw-metal-bar",
+   "kind": "resource-materials-components-bar",
    "size": "m",
    "wdh": [
     0.623,
@@ -271397,7 +271413,7 @@
    "kit": "lpa-construction",
    "name": "steel-holder",
    "hash": "503b25439c",
-   "kind": "resource-materials-raw-metal-bar",
+   "kind": "resource-materials-components-bar",
    "size": "m",
    "wdh": [
     0.322,
@@ -286551,7 +286567,7 @@
    "kit": "m3-base",
    "name": "180-twist",
    "hash": "29268d6400",
-   "kind": "resource-materials-raw-metal-bar",
+   "kind": "resource-materials-components-bar",
    "size": "m",
    "wdh": [
     0.102,
@@ -286586,7 +286602,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/metal-twist-01",
-   "thickRel": 1.53
+   "thickRel": 2.92
   },
   {
    "kit": "m3-base",
@@ -286684,7 +286700,7 @@
    "kit": "m3-base",
    "name": "360-twist",
    "hash": "62ff6d7331",
-   "kind": "resource-materials-raw-metal-bar",
+   "kind": "resource-materials-components-bar",
    "size": "m",
    "wdh": [
     0.096,
@@ -286719,7 +286735,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/metal-twist-01",
-   "thickRel": 1.84
+   "thickRel": 3.53
   },
   {
    "kit": "m3-base",
@@ -302156,7 +302172,7 @@
    "kit": "m3-base",
    "name": "i-beam",
    "hash": "b3535c80dc",
-   "kind": "resource-materials-raw-metal-bar",
+   "kind": "resource-materials-components-bar",
    "size": "m",
    "wdh": [
     0.048,
@@ -307263,7 +307279,7 @@
    "kit": "m3-base",
    "name": "metal-twist-01",
    "hash": "2c5a704ac7",
-   "kind": "resource-materials-raw-metal-bar",
+   "kind": "resource-materials-components-bar",
    "size": "s",
    "wdh": [
     0.074,
@@ -307311,7 +307327,7 @@
    "kit": "m3-base",
    "name": "metal-twist-02",
    "hash": "456a3f9699",
-   "kind": "resource-materials-raw-metal-bar",
+   "kind": "resource-materials-components-bar",
    "size": "s",
    "wdh": [
     0.052,
@@ -307358,7 +307374,7 @@
    "kit": "m3-base",
    "name": "metal-twist-03",
    "hash": "bbbf493d72",
-   "kind": "resource-materials-raw-metal-bar",
+   "kind": "resource-materials-components-bar",
    "size": "s",
    "wdh": [
     0.061,
@@ -307405,7 +307421,7 @@
    "kit": "m3-base",
    "name": "metal-twist-04",
    "hash": "f2321899c0",
-   "kind": "resource-materials-raw-metal-bar",
+   "kind": "resource-materials-components-bar",
    "size": "s",
    "wdh": [
     0.053,
@@ -312958,7 +312974,7 @@
     "m3",
     "metal-iron-mid"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.61
   },
   {
    "kit": "m3-base",
@@ -313088,7 +313104,7 @@
    "kit": "m3-base",
    "name": "quad-twist",
    "hash": "806be57682",
-   "kind": "resource-materials-raw-metal-bar",
+   "kind": "resource-materials-components-bar",
    "size": "m",
    "wdh": [
     0.151,
@@ -313122,7 +313138,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/metal-twist-01",
-   "thickRel": 1.47
+   "thickRel": 2.81
   },
   {
    "kit": "m3-base",
@@ -324770,7 +324786,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 2.3
+   "thickRel": 2.26
   },
   {
    "kit": "m3-base",
@@ -344658,7 +344674,7 @@
    "kit": "quat-cyberpunk",
    "name": "support-short",
    "hash": "f7d2bf70fd",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     0.444,
@@ -344699,7 +344715,7 @@
    "kit": "quat-cyberpunk",
    "name": "support",
    "hash": "49f004e2e8",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     0.358,
@@ -363273,7 +363289,7 @@
    "kit": "quat-megakit",
    "name": "column-metal-support-curve",
    "hash": "dfd259f51e",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     1.118,
@@ -363316,7 +363332,7 @@
    "kit": "quat-megakit",
    "name": "column-metal-support",
    "hash": "75225f12fe",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-frame",
    "size": "m",
    "wdh": [
     1,
@@ -409471,7 +409487,7 @@
     "leather",
     "rgp"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.35
   },
   {
    "kit": "rgp-medieval",
@@ -416489,12 +416505,12 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 0.22,
+   "thickRel": 0.23,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.22 wants min 0.5"
+     "text": "I01 thickRel 0.23 wants min 0.5"
     },
     {
      "level": "warning",
@@ -416779,7 +416795,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.84
   },
   {
    "kit": "rgp-vintage",
@@ -465121,7 +465137,7 @@
     "wizp"
    ],
    "variant": "wizp-asia/ore-gold",
-   "thickRel": 0.5
+   "thickRel": 0.51
   },
   {
    "kit": "wizp-asia",

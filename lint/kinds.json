@@ -1890,19 +1890,6 @@
             "nugget",
             "ore lump"
            ]
-          },
-          {
-           "id": "resource-materials-raw-metal-bar",
-           "longest.min": 0.4,
-           "longest.max": 0.8,
-           "nouns": [
-            "metal bar",
-            "rod",
-            "metal twist",
-            "i-beam",
-            "steel beam",
-            "steel profile"
-           ]
           }
          ]
         },
@@ -2009,18 +1996,6 @@
           "brick (loose)",
           "cut block",
           "breeze block"
-         ]
-        },
-        {
-         "id": "resource-materials-raw-scrap",
-         "longest.min": 0.3,
-         "longest.max": 1.2,
-         "thin.min": 0.005,
-         "nouns": [
-          "scrap",
-          "scrap pile",
-          "parts pile",
-          "junk"
          ]
         }
        ]
@@ -2406,6 +2381,63 @@
          "nouns": [
           "kitbash",
           "greeble"
+         ]
+        },
+        {
+         "id": "resource-materials-components-factory",
+         "longest.min": 0.5,
+         "longest.max": 3,
+         "tpu.max": 5000,
+         "nouns": [
+          "robot arm",
+          "crane (factory)",
+          "piston",
+          "hopper"
+         ]
+        },
+        {
+         "id": "resource-materials-components-bar",
+         "longest.min": 0.4,
+         "longest.max": 0.8,
+         "scale": {
+          "small": 0.5
+         },
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "metal bar",
+          "rod",
+          "metal twist",
+          "i-beam",
+          "steel beam",
+          "steel profile"
+         ]
+        },
+        {
+         "id": "resource-materials-components-scrap",
+         "longest.min": 0.3,
+         "longest.max": 1.2,
+         "thin.min": 0.005,
+         "nouns": [
+          "scrap",
+          "scrap pile",
+          "parts pile",
+          "junk"
+         ]
+        },
+        {
+         "id": "resource-materials-components-frame",
+         "longest.min": 0.7,
+         "longest.max": 3,
+         "thin.min": 0.012,
+         "bands.max": 6,
+         "tpu.max": 5000,
+         "nouns": [
+          "truss",
+          "steel support",
+          "bracing"
          ]
         }
        ]
@@ -3787,15 +3819,6 @@
         "coin changer",
         "token changer",
         "gacha machine"
-       ]
-      },
-      {
-       "id": "gear-machine-factory",
-       "nouns": [
-        "robot arm",
-        "crane (factory)",
-        "piston",
-        "hopper"
        ]
       }
      ]
@@ -5510,10 +5533,7 @@
        "nouns": [
         "frame",
         "framework",
-        "structure (open)",
-        "truss",
-        "steel support",
-        "bracing"
+        "structure (open)"
        ],
        "children": [
         {
