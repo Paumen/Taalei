@@ -38,8 +38,8 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['container-tableware', 'container-cookware', 'build-interior', 'decor', 'resource-food',
-      'build-interior-light', 'resource', 'sym', 'gear', 'actor-held-utensil', 'tbd'],
+    branches: ['container-tableware', 'container-cookware', 'build-fireplace', 'build-sink', 'build-towelroll', 'build-light', 'build-furniture', 'build-textile', 'build-toilet', 'build-bath', 'build-mirror', 'build-shower', 'build-towelrail', 'decor', 'resource-food',
+      'build-light', 'resource', 'sym', 'gear', 'actor-held-utensil', 'tbd'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
   { id: 'infra-vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-vehicle'] },
@@ -50,9 +50,9 @@ const SCALE_TABS = [
       'resource-currency', 'resource-knowledge', 'resource-consumable', 'sweep',
       'gear-combat-trap'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-machine', 'build-prefab-road', 'build-prefab-path', 'build-prefab-track', 'build-prefab-bridge', 'build-finished-structure-mine', 'resource-material-component-pipe', 'gear-leisure-playground', 'gear-leisure-skatepark',
-    'decor-sign', 'decor-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'build-interior-fireplace'] },
-  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['build-prefab'] },
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-machine', 'build-road', 'build-path', 'build-track', 'build-bridge', 'build-finished-structure-mine', 'resource-material-component-pipe', 'gear-leisure-playground', 'gear-leisure-skatepark',
+    'decor-sign', 'decor-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'build-fireplace'] },
+  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['build-chimney', 'build-window', 'build-pillar', 'build-corridor', 'build-puzzle', 'build-module', 'build-ramp', 'build-door', 'build-gate', 'build-floor', 'build-roof', 'build-wall', 'build-frame', 'build-stairs', 'build-ladder', 'build-platform'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
 ];
@@ -69,8 +69,8 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['container-tableware-plate', 'build-interior-textile-rug', 'build-interior-textile-mat',
-  'build-prefab-floor', 'build-interior', 'env-terrain-remains', 'env-terrain-ground']);
+const TOP_VIEW = new Set(['container-tableware-plate', 'build-textile-rug', 'build-textile-mat',
+  'build-floor', 'env-terrain-remains', 'env-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
@@ -88,7 +88,7 @@ const rulerHeight = (kind) =>
     ? SHORT_RULER_HEIGHT
     : undefined;
 
-const WIDE_ROW = new Set(['infra-vehicle-water-ship', 'infra-vehicle-water-boat', 'build-prefab', 'env-terrain-mountain']);
+const WIDE_ROW = new Set(['infra-vehicle-water-ship', 'infra-vehicle-water-boat', 'env-terrain-mountain']);
 
 const SKIP = new Set([
   'ken-pirate/ship-pirate-small', 'ken-pirate/ship-pirate-medium', 'ken-pirate/ship-pirate-large',

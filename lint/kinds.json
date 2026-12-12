@@ -5092,543 +5092,142 @@
      ]
     },
     {
-     "id": "build-prefab",
-     "longest.min": 4,
-     "longest.max": 6.5,
+     "id": "build-fireplace",
+     "longest.min": 0.4,
+     "longest.max": 1,
+     "thin.min": 0.012,
      "tpu.max": 5000,
-     "nouns": [
-      "room",
-      "cellar",
-      "souterrain",
-      "dungeon"
+     "band.ceramic": [
+      "ivory"
      ],
+     "nouns": [
+      "fireplace",
+      "hearth"
+     ]
+    },
+    {
+     "id": "build-sink",
+     "longest.min": 0.4,
+     "longest.max": 0.9,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "counter sink",
+      "kitchen sink",
+      "sink",
+      "bathroom sink",
+      "bathroom cabinet"
+     ]
+    },
+    {
+     "id": "build-towelroll",
+     "longest.min": 0.2,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "kitchen roll",
+      "paper towel",
+      "paper towel holder"
+     ]
+    },
+    {
+     "id": "build-light",
+     "longest.min": 0.5,
+     "longest.max": 1.2,
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [],
      "children": [
       {
-       "id": "build-prefab-chimney",
-       "high.min": 0.5,
-       "high.max": 4.5,
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "band.ceramic": [
-        "sienna",
-        "ivory"
-       ],
+       "id": "build-light-lantern",
+       "longest.min": 0.25,
+       "longest.max": 0.5,
+       "thin.min": 0.005,
        "nouns": [
-        "chimney",
-        "roof chimney",
-        "smokestack",
-        "chimney stack",
-        "fireplace chimney"
+        "lantern",
+        "hand lantern",
+        "hanging lantern",
+        "standing lantern"
        ]
       },
       {
-       "id": "build-prefab-window",
-       "longest.min": 0.35,
-       "longest.max": 1.2,
-       "nouns": [
-        "window",
-        "shutter"
-       ],
-       "thin.min": 0.012
-      },
-      {
-       "id": "build-prefab-pillar",
-       "longest.min": 0.6,
-       "longest.max": 2.5,
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "nouns": [
-        "pillar",
-        "column"
-       ]
-      },
-      {
-       "id": "build-prefab-corridor",
-       "high.min": 0.45,
-       "high.max": 1.4,
-       "nouns": [
-        "corridor",
-        "tunnel",
-        "hallway"
-       ]
-      },
-      {
-       "id": "build-prefab-puzzle",
+       "id": "build-light-lamp",
        "longest.min": 0.2,
-       "longest.max": 1.4,
-       "thin.min": 0.012,
+       "longest.max": 0.6,
+       "thin.min": 0.005,
        "nouns": [
-        "puzzle tile",
-        "puzzle conduit",
-        "puzzle track",
-        "sliding platform"
-       ]
-      },
-      {
-       "id": "build-prefab-module",
-       "nouns": [
-        "tower section",
-        "building module",
-        "crypt section"
-       ]
-      },
-      {
-       "id": "build-prefab-ramp",
-       "longest.min": 0.5,
-       "longest.max": 1.6,
-       "nouns": [
-        "ramp",
-        "slope (walkway)"
-       ]
-      },
-      {
-       "id": "build-prefab-road",
-       "longest.min": 0.7,
-       "longest.max": 4.5,
-       "scale": {
-        "big": 2
-       },
-       "tpu.max": 5000,
-       "nouns": [
-        "road",
-        "road tile",
-        "driveway",
-        "crossing",
-        "pavement"
-       ]
-      },
-      {
-       "id": "build-prefab-path",
-       "longest.min": 0.5,
-       "longest.max": 2.5,
-       "tpu.max": 3000,
-       "nouns": [
-        "stone path",
-        "cobbled path",
-        "wooden path",
-        "paving stones"
-       ]
-      },
-      {
-       "id": "build-prefab-track",
-       "longest.min": 0.4,
-       "longest.max": 1.6,
-       "tpu.max": 5000,
-       "nouns": [
-        "rail track",
-        "railway track",
-        "minecart track"
-       ]
-      },
-      {
-       "id": "build-prefab-door",
-       "high.min": 0.6,
-       "high.max": 1.2,
-       "tpu.max": 10000,
-       "nouns": [
-        "door"
+        "lamp"
        ],
        "children": [
         {
-         "id": "build-prefab-door-trap",
+         "id": "build-light-lamp-table",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "nouns": [
+          "table lamp",
+          "desk lamp"
+         ]
+        },
+        {
+         "id": "build-light-lamp-floor",
          "longest.min": 0.6,
-         "longest.max": 0.9,
-         "scale": {
-          "big": 2
-         },
+         "longest.max": 0.8,
          "nouns": [
-          "trapdoor",
-          "hatch"
+          "floor lamp",
+          "standing lamp"
          ]
         },
         {
-         "id": "build-prefab-door-single",
-         "high.min": 0.6,
-         "high.max": 1.2
-        },
-        {
-         "id": "build-prefab-door-doorway",
-         "high.min": 0.9,
-         "high.max": 1.4,
+         "id": "build-light-lamp-wall",
+         "longest.min": 0.25,
+         "longest.max": 0.5,
          "nouns": [
-          "doorway"
+          "wall lamp",
+          "wall light",
+          "sconce"
          ]
         },
         {
-         "id": "build-prefab-door-double",
-         "high.min": 0.7,
-         "high.max": 1.2,
+         "id": "build-light-lamp-ceiling",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
          "nouns": [
-          "double door",
-          "sliding door"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-prefab-gate",
-       "nouns": [
-        "gate (building)",
-        "portcullis"
-       ],
-       "children": [
-        {
-         "id": "build-prefab-gate-single",
-         "high.min": 0.8,
-         "high.max": 1.6
-        },
-        {
-         "id": "build-prefab-gate-gateway",
-         "high.min": 0.9,
-         "high.max": 3,
-         "scale": {
-          "small": 0.6
-         },
-         "nouns": [
-          "gateway"
+          "ceiling lamp",
+          "ceiling light"
          ],
          "children": [
           {
-           "id": "build-prefab-gate-gateway-torii",
-           "high.min": 1,
-           "high.max": 1.6,
-           "nouns": [
-            "torii",
-            "shrine gate"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-prefab-floor",
-       "longest.min": 0.7,
-       "longest.max": 1.6,
-       "nouns": [
-        "floor",
-        "ceiling"
-       ],
-       "children": [
-        {
-         "id": "build-prefab-floor-wood",
-         "longest.min": 0.5,
-         "longest.max": 3.5,
-         "nouns": [
-          "wood floor",
-          "plank floor"
-         ]
-        },
-        {
-         "id": "build-prefab-floor-stone",
-         "longest.min": 0.5,
-         "longest.max": 2.5,
-         "thin.min": 0.012,
-         "nouns": [
-          "stone floor",
-          "flagstone floor",
-          "cobblestone floor",
-          "paving"
-         ]
-        },
-        {
-         "id": "build-prefab-floor-dirt",
-         "longest.min": 0.5,
-         "longest.max": 1,
-         "nouns": [
-          "dirt floor",
-          "earth floor"
-         ]
-        },
-        {
-         "id": "build-prefab-floor-tiled",
-         "longest.min": 0.5,
-         "longest.max": 1.2,
-         "nouns": [
-          "tiled floor",
-          "checker floor",
-          "kitchen floor"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-prefab-roof",
-       "longest.min": 2,
-       "longest.max": 3,
-       "band.ceramic": [
-        "sienna"
-       ],
-       "nouns": [
-        "roof",
-        "gable"
-       ],
-       "children": [
-        {
-         "id": "build-prefab-roof-unit",
-         "longest.min": 0.5,
-         "longest.max": 2.5,
-         "nouns": [
-          "roof tile",
-          "ridge tile",
-          "roof ridge",
-          "roof rake",
-          "roof accent"
-         ]
-        },
-        {
-         "id": "build-prefab-roof-tower",
-         "longest.min": 2,
-         "longest.max": 3,
-         "nouns": [
-          "tower roof",
-          "roof spire",
-          "dome roof"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-prefab-wall",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "nouns": [
-        "wall",
-        "wall segment",
-        "corner"
-       ],
-       "children": [
-        {
-         "id": "build-prefab-wall-rampart",
-         "high.min": 0.8,
-         "high.max": 3,
-         "nouns": [
-          "rampart",
-          "curtain wall",
-          "battlement",
-          "perimeter wall",
-          "palisade"
-         ]
-        },
-        {
-         "id": "build-prefab-wall-arch",
-         "longest.min": 0.5,
-         "longest.max": 2.5,
-         "nouns": [
-          "arch (building)",
-          "archway",
-          "freestanding arch",
-          "hoop arch"
-         ]
-        },
-        {
-         "id": "build-prefab-wall-unit",
-         "high.min": 0.5,
-         "high.max": 1.2,
-         "children": [
-          {
-           "id": "build-prefab-wall-unit-doorway",
-           "high.min": 0.9,
-           "high.max": 1.6,
-           "nouns": [
-            "wall with doorway",
-            "door wall",
-            "doorway wall"
-           ]
-          },
-          {
-           "id": "build-prefab-wall-unit-window",
-           "high.min": 0.5,
-           "high.max": 1.4,
-           "thin.min": 0.012,
-           "nouns": [
-            "wall with window",
-            "window wall"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-prefab-frame",
-       "longest.min": 0.7,
-       "longest.max": 3,
-       "thin.min": 0.012,
-       "bands.max": 6,
-       "nouns": [
-        "frame",
-        "framework",
-        "structure (open)"
-       ],
-       "children": [
-        {
-         "id": "build-prefab-frame-scaffold",
-         "longest.min": 0.6,
-         "longest.max": 1.8,
-         "nouns": [
-          "scaffold",
-          "scaffolding"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-prefab-stairs",
-       "longest.min": 0.5,
-       "longest.max": 3,
-       "nouns": [
-        "stairs"
-       ],
-       "children": [
-        {
-         "id": "build-prefab-stairs-curved",
-         "longest.min": 1,
-         "longest.max": 1.6,
-         "nouns": [
-          "spiral stairs",
-          "curved stairs",
-          "winding stairs"
-         ]
-        },
-        {
-         "id": "build-prefab-stairs-open",
-         "longest.min": 0.4,
-         "longest.max": 3,
-         "nouns": [
-          "open stairs",
-          "stair flight (open)",
-          "dock stairs",
-          "boarding stairs",
-          "catwalk stairs"
-         ]
-        },
-        {
-         "id": "build-prefab-stairs-step",
-         "longest.min": 0.5,
-         "longest.max": 1.2,
-         "nouns": [
-          "steps",
-          "step",
-          "step block"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-prefab-ladder",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.7,
-         "longest.max": 1.2
-        },
-        "big": {
-         "longest.min": 0.9,
-         "longest.max": 3
-        }
-       },
-       "nouns": [
-        "ladder",
-        "short ladder",
-        "long ladder"
-       ],
-       "children": [
-        {
-         "id": "build-prefab-ladder-steel",
-         "longest.min": 0.7,
-         "longest.max": 1.2,
-         "nouns": [
-          "steel ladder",
-          "pool ladder",
-          "stepladder"
-         ],
-         "scale": {
-          "small": {
+           "id": "build-light-lamp-ceiling-fan",
            "longest.min": 0.45,
-           "longest.max": 0.7
+           "longest.max": 0.8,
+           "nouns": [
+            "ceiling fan"
+           ]
           },
-          "big": {
-           "longest.min": 0.9,
-           "longest.max": 3
+          {
+           "id": "build-light-lamp-ceiling-chandelier",
+           "longest.min": 0.3,
+           "longest.max": 0.5,
+           "nouns": [
+            "chandelier"
+           ]
           }
-         }
-        }
-       ]
-      },
-      {
-       "id": "build-prefab-platform",
-       "longest.min": 0.6,
-       "longest.max": 3,
-       "children": [
-        {
-         "id": "build-prefab-platform-deck",
-         "nouns": [
-          "deck",
-          "boardwalk"
-         ]
-        },
-        {
-         "id": "build-prefab-platform-dock",
-         "longest.min": 1,
-         "longest.max": 4,
-         "nouns": [
-          "dock",
-          "pier",
-          "jetty"
-         ]
-        },
-        {
-         "id": "build-prefab-platform-catwalk",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "nouns": [
-          "catwalk",
-          "walkway (raised)",
-          "gangway"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-prefab-bridge",
-       "tpu.max": 5000,
-       "nouns": [
-        "bridge",
-        "plank (crossing)",
-        "rope bridge"
-       ],
-       "children": [
-        {
-         "id": "build-prefab-bridge-section",
-         "longest.min": 0.9,
-         "longest.max": 1.4,
-         "scale": {
-          "big": 1.5
-         },
-         "nouns": [
-          "bridge section"
-         ]
-        },
-        {
-         "id": "build-prefab-bridge-long",
-         "longest.min": 1.6,
-         "longest.max": 7,
-         "scale": {
-          "big": 2.5
-         },
-         "nouns": [
-          "long bridge"
          ]
         }
        ]
@@ -5636,7 +5235,12 @@
      ]
     },
     {
-     "id": "build-interior",
+     "id": "build-furniture",
+     "longest.min": 0.5,
+     "longest.max": 1.2,
+     "band.textile-cloth": [
+      "sienna"
+     ],
      "tpu.max": 5000,
      "thin.min": 0.012,
      "band.ceramic": [
@@ -5644,623 +5248,1069 @@
      ],
      "children": [
       {
-       "id": "build-interior-fireplace",
-       "longest.min": 0.4,
-       "longest.max": 1,
-       "thin.min": 0.012,
-       "nouns": [
-        "fireplace",
-        "hearth"
-       ]
-      },
-      {
-       "id": "build-interior-sink",
-       "longest.min": 0.4,
-       "longest.max": 0.9,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "nouns": [
-        "counter sink",
-        "kitchen sink",
-        "sink",
-        "bathroom sink",
-        "bathroom cabinet"
-       ]
-      },
-      {
-       "id": "build-interior-towelroll",
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "nouns": [
-        "kitchen roll",
-        "paper towel",
-        "paper towel holder"
-       ]
-      },
-      {
-       "id": "build-interior-light",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "nouns": [],
+       "id": "build-furniture-seating",
+       "longest.min": 0.3,
+       "longest.max": 0.8,
        "children": [
         {
-         "id": "build-interior-light-lantern",
-         "longest.min": 0.25,
-         "longest.max": 0.5,
-         "thin.min": 0.005,
+         "id": "build-furniture-seating-sofa",
+         "high.min": 0.35,
+         "high.max": 0.5,
          "nouns": [
-          "lantern",
-          "hand lantern",
-          "hanging lantern",
-          "standing lantern"
+          "couch",
+          "sofa"
          ]
         },
         {
-         "id": "build-interior-light-lamp",
-         "longest.min": 0.2,
-         "longest.max": 0.6,
-         "thin.min": 0.005,
+         "id": "build-furniture-seating-bench",
+         "high.min": 0.25,
+         "high.max": 0.6,
          "nouns": [
-          "lamp"
+          "bench",
+          "pew"
          ],
          "children": [
           {
-           "id": "build-interior-light-lamp-table",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "nouns": [
-            "table lamp",
-            "desk lamp"
-           ]
-          },
-          {
-           "id": "build-interior-light-lamp-floor",
-           "longest.min": 0.6,
-           "longest.max": 0.8,
-           "nouns": [
-            "floor lamp",
-            "standing lamp"
-           ]
-          },
-          {
-           "id": "build-interior-light-lamp-wall",
-           "longest.min": 0.25,
-           "longest.max": 0.5,
-           "nouns": [
-            "wall lamp",
-            "wall light",
-            "sconce"
-           ]
-          },
-          {
-           "id": "build-interior-light-lamp-ceiling",
-           "longest.min": 0.2,
-           "longest.max": 0.4,
-           "nouns": [
-            "ceiling lamp",
-            "ceiling light"
-           ],
-           "children": [
-            {
-             "id": "build-interior-light-lamp-ceiling-fan",
-             "longest.min": 0.45,
-             "longest.max": 0.8,
-             "nouns": [
-              "ceiling fan"
-             ]
-            },
-            {
-             "id": "build-interior-light-lamp-ceiling-chandelier",
-             "longest.min": 0.3,
-             "longest.max": 0.5,
-             "nouns": [
-              "chandelier"
-             ]
-            }
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-interior-furniture",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "children": [
-        {
-         "id": "build-interior-furniture-seating",
-         "longest.min": 0.3,
-         "longest.max": 0.8,
-         "children": [
-          {
-           "id": "build-interior-furniture-seating-sofa",
+           "id": "build-furniture-seating-bench-backrest",
            "high.min": 0.35,
            "high.max": 0.5,
            "nouns": [
-            "couch",
-            "sofa"
+            "backed bench"
            ]
           },
           {
-           "id": "build-interior-furniture-seating-bench",
-           "high.min": 0.25,
-           "high.max": 0.6,
+           "id": "build-furniture-seating-bench-nobackrest",
+           "high.min": 0.15,
+           "high.max": 0.2,
            "nouns": [
-            "bench",
-            "pew"
-           ],
-           "children": [
-            {
-             "id": "build-interior-furniture-seating-bench-backrest",
-             "high.min": 0.35,
-             "high.max": 0.5,
-             "nouns": [
-              "backed bench"
-             ]
-            },
-            {
-             "id": "build-interior-furniture-seating-bench-nobackrest",
-             "high.min": 0.15,
-             "high.max": 0.2,
-             "nouns": [
-              "backless bench"
-             ]
-            }
+            "backless bench"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "build-furniture-seating-chair",
+         "longest.min": 0.35,
+         "longest.max": 0.5,
+         "nouns": [
+          "chair",
+          "throne"
+         ],
+         "children": [
+          {
+           "id": "build-furniture-seating-chair-desk",
+           "longest.min": 0.4,
+           "longest.max": 0.6,
+           "nouns": [
+            "desk chair",
+            "office chair"
            ]
           },
           {
-           "id": "build-interior-furniture-seating-chair",
+           "id": "build-furniture-seating-chair-lounge",
+           "longest.min": 0.35,
+           "longest.max": 0.7,
+           "nouns": [
+            "armchair",
+            "lounge chair"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "build-furniture-seating-stool",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "stool"
+         ],
+         "children": [
+          {
+           "id": "build-furniture-seating-stool-bar",
            "longest.min": 0.35,
            "longest.max": 0.5,
            "nouns": [
-            "chair",
-            "throne"
-           ],
-           "children": [
-            {
-             "id": "build-interior-furniture-seating-chair-desk",
-             "longest.min": 0.4,
-             "longest.max": 0.6,
-             "nouns": [
-              "desk chair",
-              "office chair"
-             ]
-            },
-            {
-             "id": "build-interior-furniture-seating-chair-lounge",
-             "longest.min": 0.35,
-             "longest.max": 0.7,
-             "nouns": [
-              "armchair",
-              "lounge chair"
-             ]
-            }
+            "bar stool",
+            "lab stool",
+            "counter stool",
+            "roller stool"
            ]
           },
           {
-           "id": "build-interior-furniture-seating-stool",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
+           "id": "build-furniture-seating-stool-foot",
+           "longest.min": 0.35,
+           "longest.max": 0.6,
            "nouns": [
-            "stool"
-           ],
-           "children": [
-            {
-             "id": "build-interior-furniture-seating-stool-bar",
-             "longest.min": 0.35,
-             "longest.max": 0.5,
-             "nouns": [
-              "bar stool",
-              "lab stool",
-              "counter stool",
-              "roller stool"
-             ]
-            },
-            {
-             "id": "build-interior-furniture-seating-stool-foot",
-             "longest.min": 0.35,
-             "longest.max": 0.6,
-             "nouns": [
-              "footstool",
-              "ottoman",
-              "footrest",
-              "pouffe"
-             ]
-            }
+            "footstool",
+            "ottoman",
+            "footrest",
+            "pouffe"
            ]
           }
          ]
-        },
+        }
+       ]
+      },
+      {
+       "id": "build-furniture-table",
+       "high.min": 0.3,
+       "high.max": 0.4,
+       "nouns": [
+        "table"
+       ],
+       "children": [
         {
-         "id": "build-interior-furniture-table",
+         "id": "build-furniture-table-square",
          "high.min": 0.3,
          "high.max": 0.4,
          "nouns": [
-          "table"
-         ],
-         "children": [
-          {
-           "id": "build-interior-furniture-table-square",
-           "high.min": 0.3,
-           "high.max": 0.4,
-           "nouns": [
-            "square table"
-           ]
-          },
-          {
-           "id": "build-interior-furniture-table-round",
-           "high.min": 0.3,
-           "high.max": 0.4,
-           "nouns": [
-            "round table",
-            "oval table"
-           ]
-          },
-          {
-           "id": "build-interior-furniture-table-side",
-           "high.min": 0.3,
-           "high.max": 0.35,
-           "nouns": [
-            "side table",
-            "nightstand",
-            "bedside table",
-            "end table"
-           ]
-          },
-          {
-           "id": "build-interior-furniture-table-desk",
-           "high.min": 0.35,
-           "high.max": 0.4,
-           "nouns": [
-            "desk",
-            "office desk",
-            "corner desk",
-            "writing desk"
-           ]
-          },
-          {
-           "id": "build-interior-furniture-table-coffee",
-           "high.min": 0.25,
-           "high.max": 0.3,
-           "nouns": [
-            "coffee table",
-            "low table"
-           ]
-          }
+          "square table"
          ]
         },
         {
-         "id": "build-interior-furniture-bed",
+         "id": "build-furniture-table-round",
+         "high.min": 0.3,
+         "high.max": 0.4,
+         "nouns": [
+          "round table",
+          "oval table"
+         ]
+        },
+        {
+         "id": "build-furniture-table-side",
+         "high.min": 0.3,
+         "high.max": 0.35,
+         "nouns": [
+          "side table",
+          "nightstand",
+          "bedside table",
+          "end table"
+         ]
+        },
+        {
+         "id": "build-furniture-table-desk",
+         "high.min": 0.35,
+         "high.max": 0.4,
+         "nouns": [
+          "desk",
+          "office desk",
+          "corner desk",
+          "writing desk"
+         ]
+        },
+        {
+         "id": "build-furniture-table-coffee",
+         "high.min": 0.25,
+         "high.max": 0.3,
+         "nouns": [
+          "coffee table",
+          "low table"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-furniture-bed",
+       "longest.min": 0.9,
+       "longest.max": 1.2,
+       "nouns": [
+        "bed",
+        "bedroll",
+        "cot",
+        "hammock"
+       ],
+       "children": [
+        {
+         "id": "build-furniture-bed-king",
          "longest.min": 0.9,
          "longest.max": 1.2,
          "nouns": [
-          "bed",
-          "bedroll",
-          "cot",
-          "hammock"
-         ],
-         "children": [
-          {
-           "id": "build-interior-furniture-bed-king",
-           "longest.min": 0.9,
-           "longest.max": 1.2,
-           "nouns": [
-            "double bed"
-           ]
-          },
-          {
-           "id": "build-interior-furniture-bed-bunk",
-           "longest.min": 0.9,
-           "longest.max": 1.2,
-           "nouns": [
-            "bunk bed",
-            "bunk"
-           ]
-          }
+          "double bed"
          ]
         },
         {
-         "id": "build-interior-furniture-storage",
-         "nouns": [
-          "plate tree"
-         ],
-         "children": [
-          {
-           "id": "build-interior-furniture-storage-dresser",
-           "longest.min": 0.45,
-           "longest.max": 1,
-           "nouns": [
-            "dresser",
-            "chest of drawers",
-            "sideboard",
-            "tv stand"
-           ]
-          },
-          {
-           "id": "build-interior-furniture-storage-shelf",
-           "longest.min": 0.3,
-           "longest.max": 0.8,
-           "nouns": [
-            "shelf",
-            "wall shelf",
-            "shelving"
-           ]
-          },
-          {
-           "id": "build-interior-furniture-storage-display",
-           "longest.min": 0.5,
-           "longest.max": 1,
-           "nouns": [
-            "display rack",
-            "spinner rack",
-            "slat wall",
-            "prize wall"
-           ]
-          },
-          {
-           "id": "build-interior-furniture-storage-bookcase",
-           "longest.min": 0.4,
-           "longest.max": 1.2,
-           "nouns": [
-            "bookcase",
-            "bookshelf",
-            "shelving unit",
-            "cubby"
-           ]
-          },
-          {
-           "id": "build-interior-furniture-storage-cabinet",
-           "longest.min": 0.6,
-           "longest.max": 0.9,
-           "scale": {
-            "small": 0.5
-           },
-           "nouns": [
-            "cabinet",
-            "wardrobe",
-            "cupboard",
-            "closet"
-           ],
-           "children": [
-            {
-             "id": "build-interior-furniture-storage-cabinet-locker",
-             "longest.min": 0.7,
-             "longest.max": 1,
-             "nouns": [
-              "locker",
-              "locker bank",
-              "deposit box"
-             ]
-            },
-            {
-             "id": "build-interior-furniture-storage-cabinet-wall",
-             "longest.min": 0.4,
-             "longest.max": 0.6,
-             "nouns": [
-              "wall cabinet",
-              "upper cabinet",
-              "kitchen wall cupboard"
-             ],
-             "scale": {
-              "small": {
-               "longest.min": 0.25,
-               "longest.max": 0.4
-              }
-             }
-            }
-           ]
-          },
-          {
-           "id": "build-interior-furniture-storage-rack",
-           "longest.min": 0.3,
-           "longest.max": 1,
-           "nouns": [
-            "rack",
-            "ball rack",
-            "dumbbell rack",
-            "shelf cart"
-           ],
-           "children": [
-            {
-             "id": "build-interior-furniture-storage-rack-weapon",
-             "longest.min": 0.4,
-             "longest.max": 0.9,
-             "nouns": [
-              "weapon rack",
-              "weapon stand"
-             ]
-            },
-            {
-             "id": "build-interior-furniture-storage-rack-coat",
-             "longest.min": 0.2,
-             "longest.max": 0.9,
-             "nouns": [
-              "coat rack",
-              "coat stand",
-              "hat stand",
-              "coat hooks"
-             ]
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "build-interior-furniture-counter",
-         "longest.min": 0.35,
+         "id": "build-furniture-bed-bunk",
+         "longest.min": 0.9,
          "longest.max": 1.2,
          "nouns": [
-          "counter",
-          "kitchen counter",
-          "worktop",
-          "kitchen bar",
-          "prep table"
-         ],
-         "children": [
-          {
-           "id": "build-interior-furniture-counter-display",
-           "longest.min": 0.45,
-           "longest.max": 1.4,
-           "nouns": [
-            "display case",
-            "display counter",
-            "glass counter",
-            "showcase"
-           ]
-          }
+          "bunk bed",
+          "bunk"
          ]
         }
        ]
       },
       {
-       "id": "build-interior-textile",
-       "longest.min": 0.15,
-       "longest.max": 0.25,
+       "id": "build-furniture-storage",
+       "nouns": [
+        "plate tree"
+       ],
        "children": [
         {
-         "id": "build-interior-textile-pillow",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
+         "id": "build-furniture-storage-dresser",
+         "longest.min": 0.45,
+         "longest.max": 1,
          "nouns": [
-          "pillow",
-          "cushion"
-         ],
-         "band.textile-cloth": [
-          "sienna"
+          "dresser",
+          "chest of drawers",
+          "sideboard",
+          "tv stand"
          ]
         },
         {
-         "id": "build-interior-textile-rug",
+         "id": "build-furniture-storage-shelf",
+         "longest.min": 0.3,
+         "longest.max": 0.8,
+         "nouns": [
+          "shelf",
+          "wall shelf",
+          "shelving"
+         ]
+        },
+        {
+         "id": "build-furniture-storage-display",
          "longest.min": 0.5,
+         "longest.max": 1,
+         "nouns": [
+          "display rack",
+          "spinner rack",
+          "slat wall",
+          "prize wall"
+         ]
+        },
+        {
+         "id": "build-furniture-storage-bookcase",
+         "longest.min": 0.4,
          "longest.max": 1.2,
+         "nouns": [
+          "bookcase",
+          "bookshelf",
+          "shelving unit",
+          "cubby"
+         ]
+        },
+        {
+         "id": "build-furniture-storage-cabinet",
+         "longest.min": 0.6,
+         "longest.max": 0.9,
          "scale": {
-          "small": 0.5,
-          "big": 2
+          "small": 0.5
          },
          "nouns": [
-          "rug",
-          "carpet",
-          "picnic blanket",
-          "folded blanket"
+          "cabinet",
+          "wardrobe",
+          "cupboard",
+          "closet"
          ],
-         "band.textile-cloth": [
-          "sienna"
+         "children": [
+          {
+           "id": "build-furniture-storage-cabinet-locker",
+           "longest.min": 0.7,
+           "longest.max": 1,
+           "nouns": [
+            "locker",
+            "locker bank",
+            "deposit box"
+           ]
+          },
+          {
+           "id": "build-furniture-storage-cabinet-wall",
+           "longest.min": 0.4,
+           "longest.max": 0.6,
+           "nouns": [
+            "wall cabinet",
+            "upper cabinet",
+            "kitchen wall cupboard"
+           ],
+           "scale": {
+            "small": {
+             "longest.min": 0.25,
+             "longest.max": 0.4
+            }
+           }
+          }
          ]
         },
         {
-         "id": "build-interior-textile-mat",
+         "id": "build-furniture-storage-rack",
          "longest.min": 0.3,
-         "longest.max": 0.6,
-         "nouns": [
-          "mat",
-          "doormat",
-          "yoga mat"
-         ],
-         "band.textile-cloth": [
-          "sienna"
-         ]
-        },
-        {
-         "id": "build-interior-textile-curtain",
-         "longest.min": 0.6,
          "longest.max": 1,
-         "band.textile-cloth": [
-          "sienna"
-         ],
          "nouns": [
-          "curtain",
-          "curtains",
-          "blinds",
-          "shower curtain"
+          "rack",
+          "ball rack",
+          "dumbbell rack",
+          "shelf cart"
+         ],
+         "children": [
+          {
+           "id": "build-furniture-storage-rack-weapon",
+           "longest.min": 0.4,
+           "longest.max": 0.9,
+           "nouns": [
+            "weapon rack",
+            "weapon stand"
+           ]
+          },
+          {
+           "id": "build-furniture-storage-rack-coat",
+           "longest.min": 0.2,
+           "longest.max": 0.9,
+           "nouns": [
+            "coat rack",
+            "coat stand",
+            "hat stand",
+            "coat hooks"
+           ]
+          }
          ]
         }
        ]
       },
       {
-       "id": "build-interior-toilet",
+       "id": "build-furniture-counter",
+       "longest.min": 0.35,
+       "longest.max": 1.2,
+       "nouns": [
+        "counter",
+        "kitchen counter",
+        "worktop",
+        "kitchen bar",
+        "prep table"
+       ],
        "children": [
         {
-         "id": "build-interior-toilet-toilet",
-         "longest.min": 0.35,
-         "longest.max": 0.5,
-         "band.textile-cloth": [
-          "sienna"
-         ],
+         "id": "build-furniture-counter-display",
+         "longest.min": 0.45,
+         "longest.max": 1.4,
          "nouns": [
-          "toilet",
-          "urinal"
-         ]
-        },
-        {
-         "id": "build-interior-toilet-roll",
-         "longest.min": 0.1,
-         "longest.max": 0.2,
-         "thin.min": 0.005,
-         "band.textile-cloth": [
-          "sienna"
-         ],
-         "nouns": [
-          "toilet roll",
-          "toilet paper",
-          "toilet paper holder",
-          "toilet roll holder"
+          "display case",
+          "display counter",
+          "glass counter",
+          "showcase"
          ]
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "build-textile",
+     "longest.min": 0.15,
+     "longest.max": 0.25,
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "children": [
       {
-       "id": "build-interior-bath",
-       "longest.min": 0.9,
-       "longest.max": 1.2,
+       "id": "build-textile-pillow",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "nouns": [
+        "pillow",
+        "cushion"
+       ],
        "band.textile-cloth": [
         "sienna"
-       ],
-       "nouns": [
-        "bath",
-        "bathtub"
        ]
       },
       {
-       "id": "build-interior-mirror",
-       "longest.min": 0.2,
+       "id": "build-textile-rug",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "nouns": [
+        "rug",
+        "carpet",
+        "picnic blanket",
+        "folded blanket"
+       ],
+       "band.textile-cloth": [
+        "sienna"
+       ]
+      },
+      {
+       "id": "build-textile-mat",
+       "longest.min": 0.3,
        "longest.max": 0.6,
+       "nouns": [
+        "mat",
+        "doormat",
+        "yoga mat"
+       ],
+       "band.textile-cloth": [
+        "sienna"
+       ]
+      },
+      {
+       "id": "build-textile-curtain",
+       "longest.min": 0.6,
+       "longest.max": 1,
        "band.textile-cloth": [
         "sienna"
        ],
        "nouns": [
-        "bathroom mirror"
+        "curtain",
+        "curtains",
+        "blinds",
+        "shower curtain"
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "build-toilet",
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "children": [
       {
-       "id": "build-interior-shower",
-       "longest.min": 0.7,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "nouns": [
-        "shower",
-        "portable toilet"
-       ]
-      },
-      {
-       "id": "build-interior-towelrail",
-       "longest.min": 0.25,
+       "id": "build-toilet-toilet",
+       "longest.min": 0.35,
        "longest.max": 0.5,
        "band.textile-cloth": [
         "sienna"
        ],
        "nouns": [
-        "towel rail"
+        "toilet",
+        "urinal"
+       ]
+      },
+      {
+       "id": "build-toilet-roll",
+       "longest.min": 0.1,
+       "longest.max": 0.2,
+       "thin.min": 0.005,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "nouns": [
+        "toilet roll",
+        "toilet paper",
+        "toilet paper holder",
+        "toilet roll holder"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-bath",
+     "longest.min": 0.9,
+     "longest.max": 1.2,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "bath",
+      "bathtub"
+     ]
+    },
+    {
+     "id": "build-mirror",
+     "longest.min": 0.2,
+     "longest.max": 0.6,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "bathroom mirror"
+     ]
+    },
+    {
+     "id": "build-shower",
+     "longest.min": 0.7,
+     "longest.max": 1.2,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "shower",
+      "portable toilet"
+     ]
+    },
+    {
+     "id": "build-towelrail",
+     "longest.min": 0.25,
+     "longest.max": 0.5,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "towel rail"
+     ]
+    },
+    {
+     "id": "build-chimney",
+     "high.min": 0.5,
+     "high.max": 4.5,
+     "scale": {
+      "small": 0.5,
+      "big": 2
+     },
+     "band.ceramic": [
+      "sienna",
+      "ivory"
+     ],
+     "tpu.max": 5000,
+     "nouns": [
+      "chimney",
+      "roof chimney",
+      "smokestack",
+      "chimney stack",
+      "fireplace chimney"
+     ]
+    },
+    {
+     "id": "build-window",
+     "longest.min": 0.35,
+     "longest.max": 1.2,
+     "thin.min": 0.012,
+     "tpu.max": 5000,
+     "nouns": [
+      "window",
+      "shutter"
+     ]
+    },
+    {
+     "id": "build-pillar",
+     "longest.min": 0.6,
+     "longest.max": 2.5,
+     "scale": {
+      "small": 0.5,
+      "big": 2
+     },
+     "tpu.max": 5000,
+     "nouns": [
+      "pillar",
+      "column"
+     ]
+    },
+    {
+     "id": "build-corridor",
+     "high.min": 0.45,
+     "high.max": 1.4,
+     "tpu.max": 5000,
+     "nouns": [
+      "corridor",
+      "tunnel",
+      "hallway"
+     ]
+    },
+    {
+     "id": "build-puzzle",
+     "longest.min": 0.2,
+     "longest.max": 1.4,
+     "thin.min": 0.012,
+     "tpu.max": 5000,
+     "nouns": [
+      "puzzle tile",
+      "puzzle conduit",
+      "puzzle track",
+      "sliding platform"
+     ]
+    },
+    {
+     "id": "build-module",
+     "longest.min": 4,
+     "longest.max": 6.5,
+     "tpu.max": 5000,
+     "nouns": [
+      "tower section",
+      "building module",
+      "crypt section"
+     ]
+    },
+    {
+     "id": "build-ramp",
+     "longest.min": 0.5,
+     "longest.max": 1.6,
+     "tpu.max": 5000,
+     "nouns": [
+      "ramp",
+      "slope (walkway)"
+     ]
+    },
+    {
+     "id": "build-road",
+     "longest.min": 0.7,
+     "longest.max": 4.5,
+     "scale": {
+      "big": 2
+     },
+     "tpu.max": 5000,
+     "nouns": [
+      "road",
+      "road tile",
+      "driveway",
+      "crossing",
+      "pavement"
+     ]
+    },
+    {
+     "id": "build-path",
+     "longest.min": 0.5,
+     "longest.max": 2.5,
+     "tpu.max": 3000,
+     "nouns": [
+      "stone path",
+      "cobbled path",
+      "wooden path",
+      "paving stones"
+     ]
+    },
+    {
+     "id": "build-track",
+     "longest.min": 0.4,
+     "longest.max": 1.6,
+     "tpu.max": 5000,
+     "nouns": [
+      "rail track",
+      "railway track",
+      "minecart track"
+     ]
+    },
+    {
+     "id": "build-door",
+     "high.min": 0.6,
+     "high.max": 1.2,
+     "tpu.max": 10000,
+     "nouns": [
+      "door"
+     ],
+     "children": [
+      {
+       "id": "build-door-trap",
+       "longest.min": 0.6,
+       "longest.max": 0.9,
+       "scale": {
+        "big": 2
+       },
+       "nouns": [
+        "trapdoor",
+        "hatch"
+       ]
+      },
+      {
+       "id": "build-door-single",
+       "high.min": 0.6,
+       "high.max": 1.2
+      },
+      {
+       "id": "build-door-doorway",
+       "high.min": 0.9,
+       "high.max": 1.4,
+       "nouns": [
+        "doorway"
+       ]
+      },
+      {
+       "id": "build-door-double",
+       "high.min": 0.7,
+       "high.max": 1.2,
+       "nouns": [
+        "double door",
+        "sliding door"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-gate",
+     "longest.min": 4,
+     "longest.max": 6.5,
+     "tpu.max": 5000,
+     "nouns": [
+      "gate (building)",
+      "portcullis"
+     ],
+     "children": [
+      {
+       "id": "build-gate-single",
+       "high.min": 0.8,
+       "high.max": 1.6
+      },
+      {
+       "id": "build-gate-gateway",
+       "high.min": 0.9,
+       "high.max": 3,
+       "scale": {
+        "small": 0.6
+       },
+       "nouns": [
+        "gateway"
+       ],
+       "children": [
+        {
+         "id": "build-gate-gateway-torii",
+         "high.min": 1,
+         "high.max": 1.6,
+         "nouns": [
+          "torii",
+          "shrine gate"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-floor",
+     "longest.min": 0.7,
+     "longest.max": 1.6,
+     "tpu.max": 5000,
+     "nouns": [
+      "floor",
+      "ceiling"
+     ],
+     "children": [
+      {
+       "id": "build-floor-wood",
+       "longest.min": 0.5,
+       "longest.max": 3.5,
+       "nouns": [
+        "wood floor",
+        "plank floor"
+       ]
+      },
+      {
+       "id": "build-floor-stone",
+       "longest.min": 0.5,
+       "longest.max": 2.5,
+       "thin.min": 0.012,
+       "nouns": [
+        "stone floor",
+        "flagstone floor",
+        "cobblestone floor",
+        "paving"
+       ]
+      },
+      {
+       "id": "build-floor-dirt",
+       "longest.min": 0.5,
+       "longest.max": 1,
+       "nouns": [
+        "dirt floor",
+        "earth floor"
+       ]
+      },
+      {
+       "id": "build-floor-tiled",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "nouns": [
+        "tiled floor",
+        "checker floor",
+        "kitchen floor"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-roof",
+     "longest.min": 2,
+     "longest.max": 3,
+     "band.ceramic": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "nouns": [
+      "roof",
+      "gable"
+     ],
+     "children": [
+      {
+       "id": "build-roof-unit",
+       "longest.min": 0.5,
+       "longest.max": 2.5,
+       "nouns": [
+        "roof tile",
+        "ridge tile",
+        "roof ridge",
+        "roof rake",
+        "roof accent"
+       ]
+      },
+      {
+       "id": "build-roof-tower",
+       "longest.min": 2,
+       "longest.max": 3,
+       "nouns": [
+        "tower roof",
+        "roof spire",
+        "dome roof"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-wall",
+     "longest.min": 0.9,
+     "longest.max": 1.4,
+     "tpu.max": 5000,
+     "nouns": [
+      "wall",
+      "wall segment",
+      "corner"
+     ],
+     "children": [
+      {
+       "id": "build-wall-rampart",
+       "high.min": 0.8,
+       "high.max": 3,
+       "nouns": [
+        "rampart",
+        "curtain wall",
+        "battlement",
+        "perimeter wall",
+        "palisade"
+       ]
+      },
+      {
+       "id": "build-wall-arch",
+       "longest.min": 0.5,
+       "longest.max": 2.5,
+       "nouns": [
+        "arch (building)",
+        "archway",
+        "freestanding arch",
+        "hoop arch"
+       ]
+      },
+      {
+       "id": "build-wall-unit",
+       "high.min": 0.5,
+       "high.max": 1.2,
+       "children": [
+        {
+         "id": "build-wall-unit-doorway",
+         "high.min": 0.9,
+         "high.max": 1.6,
+         "nouns": [
+          "wall with doorway",
+          "door wall",
+          "doorway wall"
+         ]
+        },
+        {
+         "id": "build-wall-unit-window",
+         "high.min": 0.5,
+         "high.max": 1.4,
+         "thin.min": 0.012,
+         "nouns": [
+          "wall with window",
+          "window wall"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-frame",
+     "longest.min": 0.7,
+     "longest.max": 3,
+     "thin.min": 0.012,
+     "bands.max": 6,
+     "tpu.max": 5000,
+     "nouns": [
+      "frame",
+      "framework",
+      "structure (open)"
+     ],
+     "children": [
+      {
+       "id": "build-frame-scaffold",
+       "longest.min": 0.6,
+       "longest.max": 1.8,
+       "nouns": [
+        "scaffold",
+        "scaffolding"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-stairs",
+     "longest.min": 0.5,
+     "longest.max": 3,
+     "tpu.max": 5000,
+     "nouns": [
+      "stairs"
+     ],
+     "children": [
+      {
+       "id": "build-stairs-curved",
+       "longest.min": 1,
+       "longest.max": 1.6,
+       "nouns": [
+        "spiral stairs",
+        "curved stairs",
+        "winding stairs"
+       ]
+      },
+      {
+       "id": "build-stairs-open",
+       "longest.min": 0.4,
+       "longest.max": 3,
+       "nouns": [
+        "open stairs",
+        "stair flight (open)",
+        "dock stairs",
+        "boarding stairs",
+        "catwalk stairs"
+       ]
+      },
+      {
+       "id": "build-stairs-step",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "nouns": [
+        "steps",
+        "step",
+        "step block"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-ladder",
+     "longest.min": 0.9,
+     "longest.max": 1.4,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "scale": {
+      "small": {
+       "longest.min": 0.7,
+       "longest.max": 1.2
+      },
+      "big": {
+       "longest.min": 0.9,
+       "longest.max": 3
+      }
+     },
+     "tpu.max": 5000,
+     "nouns": [
+      "ladder",
+      "short ladder",
+      "long ladder"
+     ],
+     "children": [
+      {
+       "id": "build-ladder-steel",
+       "longest.min": 0.7,
+       "longest.max": 1.2,
+       "nouns": [
+        "steel ladder",
+        "pool ladder",
+        "stepladder"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.45,
+         "longest.max": 0.7
+        },
+        "big": {
+         "longest.min": 0.9,
+         "longest.max": 3
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "build-platform",
+     "longest.min": 0.6,
+     "longest.max": 3,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "build-platform-deck",
+       "nouns": [
+        "deck",
+        "boardwalk"
+       ]
+      },
+      {
+       "id": "build-platform-dock",
+       "longest.min": 1,
+       "longest.max": 4,
+       "nouns": [
+        "dock",
+        "pier",
+        "jetty"
+       ]
+      },
+      {
+       "id": "build-platform-catwalk",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "nouns": [
+        "catwalk",
+        "walkway (raised)",
+        "gangway"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-bridge",
+     "tpu.max": 5000,
+     "longest.min": 4,
+     "longest.max": 6.5,
+     "nouns": [
+      "bridge",
+      "plank (crossing)",
+      "rope bridge"
+     ],
+     "children": [
+      {
+       "id": "build-bridge-section",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "scale": {
+        "big": 1.5
+       },
+       "nouns": [
+        "bridge section"
+       ]
+      },
+      {
+       "id": "build-bridge-long",
+       "longest.min": 1.6,
+       "longest.max": 7,
+       "scale": {
+        "big": 2.5
+       },
+       "nouns": [
+        "long bridge"
        ]
       }
      ]
