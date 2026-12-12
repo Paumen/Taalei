@@ -26,7 +26,7 @@ const CHARACTERS = [
   ['kay', 'kay-adventurers/knight'], ['kay', 'kay-adventurers/mage'], ['kay', 'kay-adventurers/barbarian'],
   ['kay', 'kay-adventurers/ranger'], ['kay', 'kay-adventurers/rogue'], ['kay', 'kay-adventurers/rogue-hooded'],
   ['taalei', 'taalei-kit/samurai'], ['taalei', 'taalei-kit/samurai-elder'], ['taalei', 'taalei-kit/ninja'],
-  ['taalei', 'taalei-kit/ninja-master'], ['taalei', 'taalei-kit/shaman'], ['taalei', 'taalei-kit/shaman-mask'],
+  ['taalei', 'taalei-kit/ninja-master'], ['taalei', 'taalei-kit/shaman'], ['taalei', 'taalei-kit/shaman-mask'], ['taalei', 'taalei-kit/chef'],
 ];
 const WEARABLE_KITS = ['kay-adventurers', 'kay-skeleton', 'taalei-kit'];
 const PLAIN = [
