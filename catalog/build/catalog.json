@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 244
+    "kinds": 245
    }
   },
   {
@@ -28364,6 +28364,13 @@
    "count": 12
   },
   {
+   "id": "resource-materials-components-mechanical-cog",
+   "name": "Cog",
+   "type": "kind",
+   "description": "Cogs, gear wheels and toothed blades.",
+   "count": 11
+  },
+  {
    "id": "resource-consumable",
    "name": "Consumable",
    "type": "kind",
@@ -36889,6 +36896,11 @@
    "tpu.max": 10000
   },
   "resource-materials-components-mechanical": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 2
+  },
+  "resource-materials-components-mechanical-cog": {
    "high.max": 8,
    "longest.min": 0.1,
    "longest.max": 2
@@ -174271,7 +174283,7 @@
    "collection": "kay-rpg",
    "name": "parts-cog",
    "hash": "c8583fca45",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-cog",
    "size": "s",
    "wdh": [
     0.113,
@@ -174418,7 +174430,7 @@
    "collection": "kay-rpg",
    "name": "parts-pile-small",
    "hash": "9609a76ffc",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-cog",
    "size": "s",
    "wdh": [
     0.35,
@@ -196771,7 +196783,7 @@
    "kit": "ken-factory",
    "name": "cog-a",
    "hash": "5694be582c",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-cog",
    "size": "m",
    "wdh": [
     0.58,
@@ -196811,7 +196823,7 @@
    "kit": "ken-factory",
    "name": "cog-b",
    "hash": "d396de3aa7",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-cog",
    "size": "m",
    "wdh": [
     0.58,
@@ -196851,7 +196863,7 @@
    "kit": "ken-factory",
    "name": "cog-c",
    "hash": "ef0c4836c8",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-cog",
    "size": "m",
    "wdh": [
     0.58,
@@ -196891,7 +196903,7 @@
    "kit": "ken-factory",
    "name": "cog-d",
    "hash": "7b7934aa9c",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-cog",
    "size": "m",
    "wdh": [
     0.58,
@@ -196931,7 +196943,7 @@
    "kit": "ken-factory",
    "name": "cog-e",
    "hash": "d5c3257a1b",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-cog",
    "size": "m",
    "wdh": [
     0.58,
@@ -299182,7 +299194,7 @@
    "kit": "m3-base",
    "name": "gear-01",
    "hash": "760aeefd40",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-cog",
    "size": "s",
    "wdh": [
     0.321,
@@ -299222,7 +299234,7 @@
    "kit": "m3-base",
    "name": "gear-02",
    "hash": "5728b8b0f2",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-cog",
    "size": "s",
    "wdh": [
     0.322,
@@ -316102,7 +316114,7 @@
    "kit": "m3-base",
    "name": "saw-blade",
    "hash": "c1a5454f15",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-cog",
    "size": "s",
    "wdh": [
     0.321,
@@ -316136,7 +316148,14 @@
     "metal-steel"
    ],
    "variant": "m3-base/gear-01",
-   "thickRel": 0.4
+   "thickRel": 0.4,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.4 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -343071,7 +343090,7 @@
    "kit": "quat-cyberpunk",
    "name": "collectible-gear",
    "hash": "dcb0fb1d79",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-mechanical-cog",
    "size": "s",
    "wdh": [
     0.281,
