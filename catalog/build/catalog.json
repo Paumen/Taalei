@@ -2919,7 +2919,7 @@
     "none": 5
    },
    "kitCheck": {
-    "factor": 0.94,
+    "factor": 0.92,
     "kinds": 15
    }
   },
@@ -3444,7 +3444,7 @@
    },
    "kitCheck": {
     "factor": 0.96,
-    "kinds": 42
+    "kinds": 43
    }
   },
   {
@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 246
+    "kinds": 248
    }
   },
   {
@@ -4007,8 +4007,8 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1.05,
-    "kinds": 17
+    "factor": 1.04,
+    "kinds": 16
    }
   },
   {
@@ -5197,7 +5197,7 @@
    ],
    "kitCheck": {
     "factor": 1.04,
-    "kinds": 94
+    "kinds": 95
    }
   },
   {
@@ -27583,7 +27583,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 1318
+   "count": 1290
   },
   {
    "id": "resource-food",
@@ -28116,14 +28116,14 @@
    "name": "Materials",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 553
+   "count": 525
   },
   {
    "id": "resource-materials-raw",
    "name": "Raw",
    "type": "kind",
    "description": "Gathered material nobody has worked yet: ore, logs, hides, crops, rubble.",
-   "count": 167
+   "count": 169
   },
   {
    "id": "resource-materials-raw-metal",
@@ -28145,6 +28145,13 @@
    "type": "kind",
    "description": "nugget, ore lump",
    "count": 16
+  },
+  {
+   "id": "resource-materials-raw-metal-bar",
+   "name": "Metal bar",
+   "type": "kind",
+   "description": "Worked metal stock: bars, rods, twisted bars, beams and profiles, alone or stacked.",
+   "count": 11
   },
   {
    "id": "resource-materials-raw-log",
@@ -28196,11 +28203,18 @@
    "count": 31
   },
   {
+   "id": "resource-materials-raw-scrap",
+   "name": "Scrap pile",
+   "type": "kind",
+   "description": "Heap of loose scrap or used machine parts.",
+   "count": 2
+  },
+  {
    "id": "resource-materials-components",
    "name": "Components",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 386
+   "count": 356
   },
   {
    "id": "resource-materials-components-textile",
@@ -28221,7 +28235,7 @@
    "name": "Hardware",
    "type": "kind",
    "description": "Fittings: knobs, handles, levers, latches, screws, hooks, chains.",
-   "count": 85
+   "count": 88
   },
   {
    "id": "resource-materials-components-hardware-chain",
@@ -28250,41 +28264,6 @@
    "type": "kind",
    "description": "key",
    "count": 20
-  },
-  {
-   "id": "resource-materials-components-plumbing",
-   "name": "Plumbing",
-   "type": "kind",
-   "description": "Pipes, taps, valves, drains.",
-   "count": 56
-  },
-  {
-   "id": "resource-materials-components-plumbing-pipe",
-   "name": "Pipe",
-   "type": "kind",
-   "description": "Large standing pipework or water channel: straight, bent and branching sections, valves, flume sections.",
-   "count": 34
-  },
-  {
-   "id": "resource-materials-components-plumbing-hydrant",
-   "name": "Hydrant",
-   "type": "kind",
-   "description": "Fire hydrant.",
-   "count": 3
-  },
-  {
-   "id": "resource-materials-components-plumbing-grate",
-   "name": "Grate",
-   "type": "kind",
-   "description": "Grates, vents and drain covers.",
-   "count": 8
-  },
-  {
-   "id": "resource-materials-components-plumbing-tap",
-   "name": "Tap",
-   "type": "kind",
-   "description": "Taps and faucets.",
-   "count": 3
   },
   {
    "id": "resource-materials-components-electrical",
@@ -28325,8 +28304,8 @@
    "id": "resource-materials-components-mechanical",
    "name": "Mechanical",
    "type": "kind",
-   "description": "Moving machine parts: cogs, springs, gaskets, pistons, propellers.",
-   "count": 140
+   "description": "Mechanical parts and water fittings: cogs, springs, gaskets, wheels, levers, hydrants, grates, taps.",
+   "count": 65
   },
   {
    "id": "resource-materials-components-mechanical-wheel",
@@ -28369,6 +28348,62 @@
    "type": "kind",
    "description": "Springs and spring pads.",
    "count": 4
+  },
+  {
+   "id": "resource-materials-components-mechanical-hydrant",
+   "name": "Hydrant",
+   "type": "kind",
+   "description": "Fire hydrant.",
+   "count": 3
+  },
+  {
+   "id": "resource-materials-components-mechanical-grate",
+   "name": "Grate",
+   "type": "kind",
+   "description": "Grates, vents and drain covers.",
+   "count": 8
+  },
+  {
+   "id": "resource-materials-components-mechanical-tap",
+   "name": "Tap",
+   "type": "kind",
+   "description": "Taps and faucets.",
+   "count": 3
+  },
+  {
+   "id": "resource-materials-components-pipe",
+   "name": "Pipe",
+   "type": "kind",
+   "description": "Pipe: single straight, bent and branching pieces, valves and flume sections, pipe runs, and stacks of pipes.",
+   "count": 39
+  },
+  {
+   "id": "resource-materials-components-beam",
+   "name": "Beam",
+   "type": "kind",
+   "description": "Single structural member: timber or steel beam, post, brace or strut.",
+   "count": 16
+  },
+  {
+   "id": "resource-materials-components-vehicle",
+   "name": "Vehicle part",
+   "type": "kind",
+   "description": "Part of a vehicle or boat, loose or wrecked: door, bumper, axle, spoiler, bucket, propeller, helm.",
+   "count": 12
+  },
+  {
+   "id": "resource-materials-components-gun",
+   "name": "Gun part",
+   "type": "kind",
+   "description": "Part fitted to a gun: scope, silencer.",
+   "count": 5
+  },
+  {
+   "id": "resource-materials-components-kitbash",
+   "name": "Kitbash",
+   "type": "kind",
+   "description": "Abstract machine piece with no clear use, made to be combined into larger shapes.",
+   "count": 57
   },
   {
    "id": "resource-consumable",
@@ -28929,14 +28964,14 @@
    "name": "Gear",
    "type": "kind",
    "description": "Things a character operates where they stand. Asked in order, first yes wins: weapon or trap → combat; electronic device → electronics; machine → machine; measures or observes → measure; the rest, unpowered things for fun or sport → leisure. A leaf kind goes where most of its models land.",
-   "count": 757
+   "count": 770
   },
   {
    "id": "gear-machine",
    "name": "Machine",
    "type": "kind",
    "description": "Machines with a motor or mechanism that process, make or power: industrial machines, appliances, forge, vending.",
-   "count": 215
+   "count": 228
   },
   {
    "id": "gear-machine-conveyor",
@@ -29091,6 +29126,13 @@
    "type": "kind",
    "description": "Coin or card operated service machine: vending machine, ATM, kiosk, changer.",
    "count": 16
+  },
+  {
+   "id": "gear-machine-factory",
+   "name": "Factory machine",
+   "type": "kind",
+   "description": "Factory line machine: robot arm, gantry crane, press, hopper.",
+   "count": 13
   },
   {
    "id": "gear-leisure",
@@ -29680,7 +29722,7 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 2708
+   "count": 2723
   },
   {
    "id": "build-finished",
@@ -29934,7 +29976,7 @@
    "name": "Prefab",
    "type": "kind",
    "description": "Building pieces that snap together: walls, floors, roofs, doors, stairs, roads, bridges, pipes.",
-   "count": 1362,
+   "count": 1377,
    "color": "#a8762a"
   },
   {
@@ -30131,7 +30173,7 @@
    "name": "Frame",
    "type": "kind",
    "description": "frame, framework, scaffold, structure (open)",
-   "count": 85
+   "count": 100
   },
   {
    "id": "build-prefab-frame-scaffold",
@@ -31509,7 +31551,7 @@
    "name": "Comp",
    "type": "tag",
    "description": "A part meant to be built into something larger, not to stand on its own, so the size rows do not apply.",
-   "count": 519
+   "count": 520
   },
   {
    "id": "plural",
@@ -33469,31 +33511,38 @@
   "resource-knowledge-book-open",
   "resource-knowledge-scroll-open",
   "resource-knowledge-scroll-rolled",
+  "resource-materials-components-beam",
   "resource-materials-components-electrical",
   "resource-materials-components-electrical-cable",
   "resource-materials-components-electrical-circuit",
   "resource-materials-components-electrical-switch",
+  "resource-materials-components-gun",
   "resource-materials-components-hardware",
   "resource-materials-components-hardware-chain",
   "resource-materials-components-hardware-fastener",
   "resource-materials-components-hardware-hook",
   "resource-materials-components-hardware-key",
+  "resource-materials-components-kitbash",
   "resource-materials-components-mechanical",
+  "resource-materials-components-mechanical-grate",
+  "resource-materials-components-mechanical-hydrant",
   "resource-materials-components-mechanical-lever",
+  "resource-materials-components-mechanical-tap",
   "resource-materials-components-mechanical-wheel",
   "resource-materials-components-mechanical-wheel-tire",
-  "resource-materials-components-plumbing",
-  "resource-materials-components-plumbing-hydrant",
-  "resource-materials-components-plumbing-pipe",
+  "resource-materials-components-pipe",
   "resource-materials-components-textile",
   "resource-materials-components-textile-rope",
+  "resource-materials-components-vehicle",
   "resource-materials-raw-brick",
   "resource-materials-raw-crop-hay",
   "resource-materials-raw-crop-wheat",
   "resource-materials-raw-hide",
   "resource-materials-raw-log",
+  "resource-materials-raw-metal-bar",
   "resource-materials-raw-metal-ingot",
   "resource-materials-raw-plank",
+  "resource-materials-raw-scrap",
   "sym"
  ],
  "limits": {
@@ -36027,6 +36076,12 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
+  "gear-machine-factory": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 3,
+   "tpu.max": 5000
+  },
   "gear-machine-forge": {
    "high.max": 8,
    "longest.min": 0.45,
@@ -36858,6 +36913,11 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
+  "resource-materials-components-beam": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 2
+  },
   "resource-materials-components-electrical": {
    "high.max": 8,
    "longest.min": 0.15,
@@ -36884,6 +36944,11 @@
    "longest.min": 0.15,
    "longest.max": 0.9,
    "tpu.max": 10000
+  },
+  "resource-materials-components-gun": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.6
   },
   "resource-materials-components-hardware": {
    "high.max": 8,
@@ -36914,6 +36979,11 @@
    "longest.max": 0.3,
    "tpu.max": 10000
   },
+  "resource-materials-components-kitbash": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 2
+  },
   "resource-materials-components-mechanical": {
    "high.max": 8,
    "longest.min": 0.1,
@@ -36923,6 +36993,17 @@
    "high.max": 8,
    "longest.min": 0.1,
    "longest.max": 2
+  },
+  "resource-materials-components-mechanical-grate": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.7
+  },
+  "resource-materials-components-mechanical-hydrant": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.45,
+   "tpu.max": 5000
   },
   "resource-materials-components-mechanical-lever": {
    "high.max": 8,
@@ -36934,6 +37015,11 @@
    "high.max": 8,
    "longest.min": 0.1,
    "longest.max": 2
+  },
+  "resource-materials-components-mechanical-tap": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.7
   },
   "resource-materials-components-mechanical-wheel": {
    "high.max": 30,
@@ -36953,32 +37039,11 @@
    "longest.max": 0.5,
    "tpu.max": 10000
   },
-  "resource-materials-components-plumbing": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.7
-  },
-  "resource-materials-components-plumbing-grate": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.7
-  },
-  "resource-materials-components-plumbing-hydrant": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.45,
-   "tpu.max": 5000
-  },
-  "resource-materials-components-plumbing-pipe": {
+  "resource-materials-components-pipe": {
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 1.2,
    "tpu.max": 5000
-  },
-  "resource-materials-components-plumbing-tap": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.7
   },
   "resource-materials-components-textile": {
    "high.max": 8,
@@ -36990,6 +37055,11 @@
    "longest.min": 0.3,
    "longest.max": 3,
    "tpu.max": 10000
+  },
+  "resource-materials-components-vehicle": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 2
   },
   "resource-materials-raw": {
    "high.max": 8,
@@ -37026,10 +37096,10 @@
    "longest.max": 0.6,
    "tpu.max": 5000
   },
-  "resource-materials-raw-metal": {
+  "resource-materials-raw-metal-bar": {
    "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30,
+   "longest.min": 0.4,
+   "longest.max": 0.8,
    "tpu.max": 5000
   },
   "resource-materials-raw-metal-ingot": {
@@ -37049,6 +37119,11 @@
    "longest.min": 0.45,
    "longest.max": 0.8,
    "tpu.max": 5000
+  },
+  "resource-materials-raw-scrap": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 1.2
   },
   "set": {
    "high.max": 8,
@@ -37352,6 +37427,12 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30,
+   "tpu.max": 5000
+  },
+  "resource-materials-raw-metal-bar scale-small": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.4,
    "tpu.max": 5000
   },
   "resource-materials-raw-log scale-big": {
@@ -41328,7 +41409,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.44,
+   "thickRel": 1.43,
    "lint": [
     {
      "level": "warning",
@@ -90436,7 +90517,7 @@
    "collection": "fs-modular",
    "name": "canopy-beam-short",
    "hash": "4ea2481b87",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.061,
@@ -90480,7 +90561,7 @@
    "collection": "fs-modular",
    "name": "canopy-beam",
    "hash": "ae7b92025e",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.061,
@@ -94359,7 +94440,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-angled-large",
    "hash": "c7d8fc305a",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.061,
@@ -94403,7 +94484,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-angled-low",
    "hash": "aa38b6addf",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.061,
@@ -94447,7 +94528,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-angled-small",
    "hash": "df0ee7dba9",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "s",
    "wdh": [
     0.061,
@@ -94491,7 +94572,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-beam-a",
    "hash": "5867c1c711",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.1,
@@ -94534,7 +94615,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-beam-b",
    "hash": "b6b23ad2c1",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.1,
@@ -94577,7 +94658,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-beam-c",
    "hash": "32d74ddf81",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.1,
@@ -94620,7 +94701,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-pillar-a",
    "hash": "abe3b0d53b",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.1,
@@ -94664,7 +94745,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-pillar-b",
    "hash": "1884d1a840",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.1,
@@ -94708,7 +94789,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-pillar-c",
    "hash": "56fd759c8a",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.1,
@@ -96088,7 +96169,7 @@
    "collection": "fs-modular",
    "name": "wood-baseboard",
    "hash": "863c207a42",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.5,
@@ -128584,7 +128665,7 @@
    "kit": "kay-city",
    "name": "fire-hydrant",
    "hash": "225cca4968",
-   "kind": "resource-materials-components-plumbing-hydrant",
+   "kind": "resource-materials-components-mechanical-hydrant",
    "size": "s",
    "wdh": [
     0.198,
@@ -128619,7 +128700,7 @@
     "special"
    ],
    "specialBand": "8,0",
-   "thickRel": 3.42
+   "thickRel": 1.95
   },
   {
    "kit": "kay-city",
@@ -163859,7 +163940,7 @@
    "collection": "kay-play",
    "name": "barrier-floor",
    "hash": "4f7b621784",
-   "kind": "resource-materials-components-plumbing-grate",
+   "kind": "resource-materials-components-mechanical-grate",
    "size": "m",
    "wdh": [
     0.49,
@@ -166403,7 +166484,7 @@
    "kit": "kay-mixed",
    "name": "fire-hydrant",
    "hash": "33cbbf92c8",
-   "kind": "resource-materials-components-plumbing-hydrant",
+   "kind": "resource-materials-components-mechanical-hydrant",
    "size": "s",
    "wdh": [
     0.194,
@@ -166439,7 +166520,7 @@
     "kay",
     "metal-iron-dark"
    ],
-   "thickRel": 3.2
+   "thickRel": 1.83
   },
   {
    "kit": "kay-mixed",
@@ -168682,7 +168763,7 @@
    "collection": "kay-play",
    "name": "bracing-large",
    "hash": "c7c3f3626a",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "s",
    "wdh": [
     0.3,
@@ -168718,21 +168799,14 @@
     "kay",
     "metal-iron-dark"
    ],
-   "variant": "kay-platformer/bracing-large",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0195 wants min 0.026"
-    }
-   ]
+   "variant": "kay-platformer/bracing-large"
   },
   {
    "kit": "kay-platformer",
    "collection": "kay-play",
    "name": "bracing-medium",
    "hash": "1cf85417d8",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "s",
    "wdh": [
     0.18,
@@ -168768,21 +168842,14 @@
     "kay",
     "metal-iron-dark"
    ],
-   "variant": "kay-platformer/bracing-large",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0195 wants min 0.026"
-    }
-   ]
+   "variant": "kay-platformer/bracing-large"
   },
   {
    "kit": "kay-platformer",
    "collection": "kay-play",
    "name": "bracing-small",
    "hash": "ac207c8faf",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "s",
    "wdh": [
     0.06,
@@ -168817,13 +168884,6 @@
     "comp",
     "kay",
     "metal-iron-dark"
-   ],
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0243 wants min 0.026"
-    }
    ]
   },
   {
@@ -170048,7 +170108,7 @@
    "collection": "kay-play",
    "name": "pipe-180-a",
    "hash": "a816b9ce0a",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "l",
    "wdh": [
     0.6,
@@ -170090,7 +170150,7 @@
    "collection": "kay-play",
    "name": "pipe-180-b",
    "hash": "0609969279",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "l",
    "wdh": [
     0.6,
@@ -170132,7 +170192,7 @@
    "collection": "kay-play",
    "name": "pipe-90-b",
    "hash": "2c9ff41808",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.6,
@@ -170174,7 +170234,7 @@
    "collection": "kay-play",
    "name": "pipe-90",
    "hash": "99ebc436ef",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.6,
@@ -170953,7 +171013,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.71
   },
   {
    "kit": "kay-platformer",
@@ -170993,7 +171053,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.78
   },
   {
    "kit": "kay-platformer",
@@ -171042,7 +171102,7 @@
    "collection": "kay-play",
    "name": "strut-horizontal",
    "hash": "37f5fcbbf8",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.6,
@@ -171084,7 +171144,7 @@
    "collection": "kay-play",
    "name": "strut-vertical",
    "hash": "e11c4d3555",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.15,
@@ -174421,14 +174481,14 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.03
   },
   {
    "kit": "kay-resources",
    "collection": "kay-rpg",
    "name": "parts-pile-large",
    "hash": "2e2c7f5e2e",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-raw-scrap",
    "size": "m",
    "wdh": [
     0.528,
@@ -174470,7 +174530,7 @@
    "collection": "kay-rpg",
    "name": "parts-pile-medium",
    "hash": "8539113bb8",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-raw-scrap",
    "size": "s",
    "wdh": [
     0.308,
@@ -189141,7 +189201,7 @@
    "kit": "ken-blaster",
    "name": "scope-large-a",
    "hash": "60e650933a",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-gun",
    "size": "s",
    "wdh": [
     0.055,
@@ -189189,7 +189249,7 @@
    "kit": "ken-blaster",
    "name": "scope-large-b",
    "hash": "c6fb8c6460",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-gun",
    "size": "s",
    "wdh": [
     0.055,
@@ -189237,7 +189297,7 @@
    "kit": "ken-blaster",
    "name": "scope-small",
    "hash": "c02b16e4fa",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-gun",
    "size": "s",
    "wdh": [
     0.055,
@@ -189285,7 +189345,7 @@
    "kit": "ken-blaster",
    "name": "silencer-larger",
    "hash": "8c6b90b6d2",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-gun",
    "size": "s",
    "wdh": [
     0.057,
@@ -189330,7 +189390,7 @@
    "kit": "ken-blaster",
    "name": "silencer-small",
    "hash": "e9295089dc",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-gun",
    "size": "s",
    "wdh": [
     0.051,
@@ -189577,7 +189637,7 @@
    "collection": "ken-city",
    "name": "debris-bumper",
    "hash": "1a091229bd",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "m",
    "wdh": [
     0.529,
@@ -189619,7 +189679,7 @@
    "collection": "ken-city",
    "name": "debris-door-window",
    "hash": "db4e8d6229",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "s",
    "wdh": [
     0.077,
@@ -189668,7 +189728,7 @@
    "collection": "ken-city",
    "name": "debris-door",
    "hash": "19b3f8a1a6",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "s",
    "wdh": [
     0.077,
@@ -189714,7 +189774,7 @@
    "collection": "ken-city",
    "name": "debris-drivetrain-axle",
    "hash": "77ea50831e",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "s",
    "wdh": [
     0.49,
@@ -189757,7 +189817,7 @@
    "collection": "ken-city",
    "name": "debris-drivetrain",
    "hash": "d25f8ded9e",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "m",
    "wdh": [
     0.49,
@@ -189800,7 +189860,7 @@
    "collection": "ken-city",
    "name": "debris-plate-a",
    "hash": "ef4ad5115a",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "s",
    "wdh": [
     0.366,
@@ -189846,7 +189906,7 @@
    "collection": "ken-city",
    "name": "debris-plate-b",
    "hash": "a04fe0ab43",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "s",
    "wdh": [
     0.366,
@@ -189892,7 +189952,7 @@
    "collection": "ken-city",
    "name": "debris-spoiler-a",
    "hash": "86991affb2",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "s",
    "wdh": [
     0.448,
@@ -189938,7 +189998,7 @@
    "collection": "ken-city",
    "name": "debris-spoiler-b",
    "hash": "2b83477dfb",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "s",
    "wdh": [
     0.407,
@@ -190020,7 +190080,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.04
   },
   {
    "kit": "ken-car",
@@ -198315,7 +198375,7 @@
    "kit": "ken-factory",
    "name": "crane-lift",
    "hash": "02dda22391",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "m",
    "wdh": [
     0.416,
@@ -198355,13 +198415,13 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 1.9
+   "thickRel": 1.21
   },
   {
    "kit": "ken-factory",
    "name": "crane-magnet",
    "hash": "a85e80f4b3",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "m",
    "wdh": [
     0.416,
@@ -198400,13 +198460,13 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 1.31
+   "thickRel": 0.83
   },
   {
    "kit": "ken-factory",
    "name": "crane",
    "hash": "29b6655c6e",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "l",
    "wdh": [
     1.117,
@@ -198446,12 +198506,12 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 0.53,
+   "thickRel": 0.33,
    "lint": [
     {
      "level": "warning",
-     "check": "size",
-     "text": "longest 2.135 over max 2 (resource-materials-components-mechanical)"
+     "check": "measures",
+     "text": "I01 thickRel 0.33 wants min 0.5"
     }
    ]
   },
@@ -198554,7 +198614,7 @@
    "kit": "ken-factory",
    "name": "hopper-high-round",
    "hash": "1d185e9261",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "m",
    "wdh": [
     0.649,
@@ -198589,13 +198649,20 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.44,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.44 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "ken-factory",
    "name": "hopper-high-square",
    "hash": "958f5c0c6c",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "m",
    "wdh": [
     0.648,
@@ -198630,13 +198697,20 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.72
+   "thickRel": 0.46,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.46 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "ken-factory",
    "name": "hopper-round",
    "hash": "c47d43767a",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "m",
    "wdh": [
     0.649,
@@ -198671,13 +198745,20 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.4,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.4 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "ken-factory",
    "name": "hopper-square",
    "hash": "400c389807",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "m",
    "wdh": [
     0.648,
@@ -198712,7 +198793,14 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.64
+   "thickRel": 0.41,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.41 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "ken-factory",
@@ -199141,7 +199229,7 @@
    "kit": "ken-factory",
    "name": "pipe-glass-large-bend",
    "hash": "4d7b988067",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.102,
@@ -199179,13 +199267,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-bend",
-   "thickRel": 0.71
+   "thickRel": 0.75
   },
   {
    "kit": "ken-factory",
    "name": "pipe-glass-large-bump",
    "hash": "0f520b04ce",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.58,
@@ -199222,13 +199310,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-bump",
-   "thickRel": 0.9
+   "thickRel": 0.95
   },
   {
    "kit": "ken-factory",
    "name": "pipe-glass-large-cross",
    "hash": "b2a2dd1248",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.16,
@@ -199265,13 +199353,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-cross",
-   "thickRel": 0.66
+   "thickRel": 0.69
   },
   {
    "kit": "ken-factory",
    "name": "pipe-glass-large-curve",
    "hash": "60e4d77aba",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.871,
@@ -199308,13 +199396,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-curve",
-   "thickRel": 0.83
+   "thickRel": 0.87
   },
   {
    "kit": "ken-factory",
    "name": "pipe-glass-large-junction",
    "hash": "9f944a4eea",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.192,
@@ -199363,7 +199451,7 @@
      }
     }
    ],
-   "thickRel": 0.63,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "warning",
@@ -199376,7 +199464,7 @@
    "kit": "ken-factory",
    "name": "pipe-glass-large-long",
    "hash": "325bf15a0d",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.16,
@@ -199413,13 +199501,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-long",
-   "thickRel": 1.3
+   "thickRel": 1.36
   },
   {
    "kit": "ken-factory",
    "name": "pipe-glass-large-side",
    "hash": "24b0754f06",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.16,
@@ -199456,13 +199544,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-side",
-   "thickRel": 0.86
+   "thickRel": 0.91
   },
   {
    "kit": "ken-factory",
    "name": "pipe-glass-large-valve",
    "hash": "57d254a405",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.58,
@@ -199503,13 +199591,13 @@
     "plastic"
    ],
    "variant": "ken-factory/pipe-large-valve",
-   "thickRel": 1.01
+   "thickRel": 1.06
   },
   {
    "kit": "ken-factory",
    "name": "pipe-glass-large",
    "hash": "f1ce9bab14",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.58,
@@ -199546,13 +199634,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large",
-   "thickRel": 0.86
+   "thickRel": 0.9
   },
   {
    "kit": "ken-factory",
    "name": "pipe-large-bend",
    "hash": "70f95b15ff",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.102,
@@ -199587,13 +199675,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-bend",
-   "thickRel": 0.76
+   "thickRel": 0.8
   },
   {
    "kit": "ken-factory",
    "name": "pipe-large-bump",
    "hash": "1c692a1871",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.58,
@@ -199627,13 +199715,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-bump",
-   "thickRel": 1
+   "thickRel": 1.05
   },
   {
    "kit": "ken-factory",
    "name": "pipe-large-cross",
    "hash": "7cd3eb1ad1",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.16,
@@ -199667,13 +199755,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-cross",
-   "thickRel": 0.68
+   "thickRel": 0.72
   },
   {
    "kit": "ken-factory",
    "name": "pipe-large-curve",
    "hash": "3a6f7e93b0",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.871,
@@ -199707,13 +199795,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-curve",
-   "thickRel": 0.88
+   "thickRel": 0.93
   },
   {
    "kit": "ken-factory",
    "name": "pipe-large-junction",
    "hash": "0bc8fae6db",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.192,
@@ -199748,13 +199836,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-junction",
-   "thickRel": 0.66
+   "thickRel": 0.69
   },
   {
    "kit": "ken-factory",
    "name": "pipe-large-long",
    "hash": "bda515bc67",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.16,
@@ -199788,13 +199876,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-long",
-   "thickRel": 1.35
+   "thickRel": 1.42
   },
   {
    "kit": "ken-factory",
    "name": "pipe-large-side",
    "hash": "7f24ab3994",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.16,
@@ -199828,13 +199916,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large-side",
-   "thickRel": 0.91
+   "thickRel": 0.95
   },
   {
    "kit": "ken-factory",
    "name": "pipe-large-valve",
    "hash": "e998631ab9",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.58,
@@ -199872,13 +199960,13 @@
     "plastic"
    ],
    "variant": "ken-factory/pipe-large-valve",
-   "thickRel": 1.02
+   "thickRel": 1.07
   },
   {
    "kit": "ken-factory",
    "name": "pipe-large",
    "hash": "abfe9748f5",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.58,
@@ -199912,13 +200000,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/pipe-large",
-   "thickRel": 0.9
+   "thickRel": 0.94
   },
   {
    "kit": "ken-factory",
    "name": "piston-round",
    "hash": "ba0fa9a79e",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "m",
    "wdh": [
     0.58,
@@ -199954,13 +200042,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 1.94
+   "thickRel": 1.23
   },
   {
    "kit": "ken-factory",
    "name": "piston-square",
    "hash": "454c975d90",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "m",
    "wdh": [
     0.58,
@@ -199996,13 +200084,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 1.91
+   "thickRel": 1.21
   },
   {
    "kit": "ken-factory",
    "name": "piston-thin-round",
    "hash": "77607c7fdf",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "m",
    "wdh": [
     0.29,
@@ -200039,13 +200127,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 2.46
+   "thickRel": 1.56
   },
   {
    "kit": "ken-factory",
    "name": "piston-thin-square",
    "hash": "5cb3733736",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "m",
    "wdh": [
     0.29,
@@ -200081,13 +200169,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 2.56
+   "thickRel": 1.63
   },
   {
    "kit": "ken-factory",
    "name": "robot-arm-a",
    "hash": "f7802fccc4",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "l",
    "wdh": [
     0.58,
@@ -200126,13 +200214,13 @@
     "tba"
    ],
    "variant": "ken-factory/robot-arm-a",
-   "thickRel": 1.63
+   "thickRel": 1.04
   },
   {
    "kit": "ken-factory",
    "name": "robot-arm-b",
    "hash": "30a5c0a4e2",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "gear-machine-factory",
    "size": "l",
    "wdh": [
     0.58,
@@ -200171,7 +200259,7 @@
     "tba"
    ],
    "variant": "ken-factory/robot-arm-a",
-   "thickRel": 1.57
+   "thickRel": 1
   },
   {
    "kit": "ken-factory",
@@ -200618,7 +200706,7 @@
    "kit": "ken-factory",
    "name": "structure-high",
    "hash": "c275386511",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200663,7 +200751,7 @@
    "kit": "ken-factory",
    "name": "structure-medium",
    "hash": "82d1dffae9",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200709,7 +200797,7 @@
    "kit": "ken-factory",
    "name": "structure-short",
    "hash": "dcf87a58b0",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200754,7 +200842,7 @@
    "kit": "ken-factory",
    "name": "structure-tall",
    "hash": "d9a95cae9f",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200800,7 +200888,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-high",
    "hash": "9bd999e3d1",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200864,7 +200952,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-medium",
    "hash": "9dbd90ea5f",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200929,7 +201017,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-short",
    "hash": "a616250984",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -200977,7 +201065,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-tall",
    "hash": "822907e7aa",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.136,
@@ -232296,7 +232384,7 @@
     "boing",
     "wobble"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.24
   },
   {
    "kit": "ken-platformer",
@@ -233423,7 +233511,7 @@
    "collection": "ken-mini",
    "name": "pipe-corner",
    "hash": "0119c696b4",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "s",
    "wdh": [
     0.141,
@@ -233457,14 +233545,14 @@
     "ken",
     "metal-copper"
    ],
-   "thickRel": 1.95
+   "thickRel": 2.05
   },
   {
    "kit": "ken-proto",
    "collection": "ken-mini",
    "name": "pipe-half-section",
    "hash": "5994668e4b",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "s",
    "wdh": [
     0.211,
@@ -233502,14 +233590,14 @@
     "metal-steel"
    ],
    "variant": "ken-proto/pipe-section",
-   "thickRel": 3.8
+   "thickRel": 3.99
   },
   {
    "kit": "ken-proto",
    "collection": "ken-mini",
    "name": "pipe-half",
    "hash": "b1dde39d99",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "s",
    "wdh": [
     0.141,
@@ -233544,14 +233632,14 @@
     "metal-copper"
    ],
    "variant": "ken-proto/pipe",
-   "thickRel": 5.47
+   "thickRel": 5.74
   },
   {
    "kit": "ken-proto",
    "collection": "ken-mini",
    "name": "pipe-section",
    "hash": "c38ece028c",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.211,
@@ -233589,14 +233677,14 @@
     "metal-steel"
    ],
    "variant": "ken-proto/pipe-section",
-   "thickRel": 4.67
+   "thickRel": 4.9
   },
   {
    "kit": "ken-proto",
    "collection": "ken-mini",
    "name": "pipe-split",
    "hash": "bced9cb9ad",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.141,
@@ -233629,14 +233717,14 @@
     "ken",
     "metal-copper"
    ],
-   "thickRel": 2.26
+   "thickRel": 2.37
   },
   {
    "kit": "ken-proto",
    "collection": "ken-mini",
    "name": "pipe",
    "hash": "a1fc73881b",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.141,
@@ -233671,7 +233759,7 @@
     "metal-copper"
    ],
    "variant": "ken-proto/pipe",
-   "thickRel": 6.69
+   "thickRel": 7.02
   },
   {
    "kit": "ken-proto",
@@ -244819,7 +244907,7 @@
    "kit": "ken-space",
    "name": "pipe-corner",
    "hash": "4c3f6cc855",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.123,
@@ -249336,7 +249424,7 @@
    "kit": "ken-station",
    "name": "wall-detail",
    "hash": "d84486553e",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.373,
@@ -270249,7 +270337,7 @@
    "kit": "lpa-construction",
    "name": "pipe-b",
    "hash": "c8b32b567d",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.557,
@@ -270289,7 +270377,7 @@
    "kit": "lpa-construction",
    "name": "pipe-holder-a",
    "hash": "0e06acfabb",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.249,
@@ -270333,7 +270421,7 @@
    "kit": "lpa-construction",
    "name": "pipe-holder-b",
    "hash": "faf0cb0f2b",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.497,
@@ -271227,7 +271315,7 @@
    "kit": "lpa-construction",
    "name": "steel-a",
    "hash": "1b96063291",
-   "kind": "resource-materials-raw-metal",
+   "kind": "resource-materials-raw-metal-bar",
    "size": "m",
    "wdh": [
     0.519,
@@ -271268,7 +271356,7 @@
    "kit": "lpa-construction",
    "name": "steel-b",
    "hash": "0b38589111",
-   "kind": "resource-materials-raw-metal",
+   "kind": "resource-materials-raw-metal-bar",
    "size": "m",
    "wdh": [
     0.623,
@@ -271309,7 +271397,7 @@
    "kit": "lpa-construction",
    "name": "steel-holder",
    "hash": "503b25439c",
-   "kind": "resource-materials-raw-metal",
+   "kind": "resource-materials-raw-metal-bar",
    "size": "m",
    "wdh": [
     0.322,
@@ -286463,7 +286551,7 @@
    "kit": "m3-base",
    "name": "180-twist",
    "hash": "29268d6400",
-   "kind": "resource-materials-raw-metal",
+   "kind": "resource-materials-raw-metal-bar",
    "size": "m",
    "wdh": [
     0.102,
@@ -286596,7 +286684,7 @@
    "kit": "m3-base",
    "name": "360-twist",
    "hash": "62ff6d7331",
-   "kind": "resource-materials-raw-metal",
+   "kind": "resource-materials-raw-metal-bar",
    "size": "m",
    "wdh": [
     0.096,
@@ -290517,7 +290605,7 @@
     "rubber"
    ],
    "variant": "m3-base/car-tire-01",
-   "thickRel": 0.72
+   "thickRel": 0.73
   },
   {
    "kit": "m3-base",
@@ -290558,7 +290646,7 @@
     "rubber"
    ],
    "variant": "m3-base/car-tire-01",
-   "thickRel": 0.72
+   "thickRel": 0.73
   },
   {
    "kit": "m3-base",
@@ -291042,7 +291130,7 @@
    "kit": "m3-base",
    "name": "cast-iron-tree-grate-01",
    "hash": "9ccced3135",
-   "kind": "resource-materials-components-plumbing-grate",
+   "kind": "resource-materials-components-mechanical-grate",
    "size": "m",
    "wdh": [
     0.652,
@@ -291075,7 +291163,14 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.35,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.35 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -295155,7 +295250,7 @@
    "kit": "m3-base",
    "name": "digger-bucket",
    "hash": "294e5e459e",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "m",
    "wdh": [
     0.949,
@@ -295941,7 +296036,7 @@
    "kit": "m3-base",
    "name": "drain-cover-01",
    "hash": "4b18cc9898",
-   "kind": "resource-materials-components-plumbing-grate",
+   "kind": "resource-materials-components-mechanical-grate",
    "size": "s",
    "wdh": [
     0.439,
@@ -295981,7 +296076,7 @@
    "kit": "m3-base",
    "name": "drainage-grate-01",
    "hash": "a2a2816c80",
-   "kind": "resource-materials-components-plumbing-grate",
+   "kind": "resource-materials-components-mechanical-grate",
    "size": "s",
    "wdh": [
     0.408,
@@ -302061,7 +302156,7 @@
    "kit": "m3-base",
    "name": "i-beam",
    "hash": "b3535c80dc",
-   "kind": "resource-materials-raw-metal",
+   "kind": "resource-materials-raw-metal-bar",
    "size": "m",
    "wdh": [
     0.048,
@@ -303224,7 +303319,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-01",
    "hash": "bbfddb6413",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.408,
@@ -303264,7 +303359,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-02",
    "hash": "7f3e4732b5",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.445,
@@ -303304,7 +303399,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-03",
    "hash": "2900a296a1",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.445,
@@ -303344,7 +303439,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-04",
    "hash": "84b659eb2b",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.259,
@@ -303385,7 +303480,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-05",
    "hash": "9ff5169430",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.41,
@@ -303425,7 +303520,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-06",
    "hash": "dff452803b",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.411,
@@ -303465,7 +303560,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-07",
    "hash": "48cbdbbb0a",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.397,
@@ -303505,7 +303600,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-08",
    "hash": "22427480f5",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.414,
@@ -303545,7 +303640,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-09",
    "hash": "edb200c69c",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.443,
@@ -303585,7 +303680,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-10",
    "hash": "5695afa273",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "m",
    "wdh": [
     0.51,
@@ -303625,7 +303720,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-11",
    "hash": "af73fca048",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.174,
@@ -303665,7 +303760,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-12",
    "hash": "dda24737d7",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.129,
@@ -303705,7 +303800,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-13",
    "hash": "db269418b4",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.449,
@@ -303745,7 +303840,7 @@
    "kit": "m3-base",
    "name": "kitbash-b-01",
    "hash": "3905481bbf",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.375,
@@ -303785,7 +303880,7 @@
    "kit": "m3-base",
    "name": "kitbash-b-02",
    "hash": "29eac20fc5",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.394,
@@ -303825,7 +303920,7 @@
    "kit": "m3-base",
    "name": "kitbash-b-03",
    "hash": "e259df2dff",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.38,
@@ -303865,7 +303960,7 @@
    "kit": "m3-base",
    "name": "kitbash-b-04",
    "hash": "6a4c69176f",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "m",
    "wdh": [
     0.531,
@@ -303905,7 +304000,7 @@
    "kit": "m3-base",
    "name": "kitbash-b-05",
    "hash": "c82882b501",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.368,
@@ -303945,7 +304040,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-01",
    "hash": "7d78144b06",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.392,
@@ -303985,7 +304080,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-02",
    "hash": "e1416973b6",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.351,
@@ -304025,7 +304120,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-03",
    "hash": "4f04092b9c",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.179,
@@ -304065,7 +304160,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-04",
    "hash": "b44d3984d3",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.148,
@@ -304105,7 +304200,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-05",
    "hash": "52e0b2be01",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.204,
@@ -304145,7 +304240,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-06",
    "hash": "9b747b9ed1",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.188,
@@ -304185,7 +304280,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-07",
    "hash": "4db4f9b73a",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.135,
@@ -304225,7 +304320,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-08",
    "hash": "4f7a3f0740",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.335,
@@ -304265,7 +304360,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-09",
    "hash": "930b1e62e1",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.385,
@@ -304305,7 +304400,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-10",
    "hash": "0ba83a9111",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.188,
@@ -304345,7 +304440,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-11",
    "hash": "460516884e",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.221,
@@ -304385,7 +304480,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-12",
    "hash": "047addc6c6",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.339,
@@ -304425,7 +304520,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-13",
    "hash": "ab61ac2323",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.179,
@@ -304465,7 +304560,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-14",
    "hash": "92bd82d29e",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.177,
@@ -304505,7 +304600,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-15",
    "hash": "772f3641bb",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.325,
@@ -304545,7 +304640,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-16",
    "hash": "ea9a187a35",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.495,
@@ -304586,7 +304681,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-17",
    "hash": "289ba0b803",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.48,
@@ -304626,7 +304721,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-18",
    "hash": "4d3bf18704",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.128,
@@ -304666,7 +304761,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-19",
    "hash": "0d30f9662e",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.091,
@@ -304707,7 +304802,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-20",
    "hash": "4e123be261",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.224,
@@ -304748,7 +304843,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-21",
    "hash": "69bc94088a",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.058,
@@ -304788,7 +304883,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-22",
    "hash": "4b1bb80625",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.247,
@@ -304828,7 +304923,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-23",
    "hash": "9f9766eb83",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.179,
@@ -304868,7 +304963,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-24",
    "hash": "9958731a69",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.231,
@@ -304909,7 +305004,7 @@
    "kit": "m3-base",
    "name": "kitbash-d-01",
    "hash": "722b19bc12",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "l",
    "wdh": [
     1.579,
@@ -304950,7 +305045,7 @@
    "kit": "m3-base",
    "name": "kitbash-d-02",
    "hash": "eb2640d4df",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "m",
    "wdh": [
     0.55,
@@ -304991,7 +305086,7 @@
    "kit": "m3-base",
    "name": "kitbash-d-03",
    "hash": "3086a11250",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "m",
    "wdh": [
     0.944,
@@ -305032,7 +305127,7 @@
    "kit": "m3-base",
    "name": "kitbash-d-04",
    "hash": "e5f6b83352",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "l",
    "wdh": [
     1.613,
@@ -305073,7 +305168,7 @@
    "kit": "m3-base",
    "name": "kitbash-e-01",
    "hash": "6ea3139dec",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "m",
    "wdh": [
     0.557,
@@ -305113,7 +305208,7 @@
    "kit": "m3-base",
    "name": "kitbash-e-02",
    "hash": "242a25f6f3",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "m",
    "wdh": [
     0.587,
@@ -305155,7 +305250,7 @@
    "kit": "m3-base",
    "name": "kitbash-e-03",
    "hash": "4b5aac7eb4",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.255,
@@ -305196,7 +305291,7 @@
    "kit": "m3-base",
    "name": "kitbash-e-04",
    "hash": "b5fe0261eb",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "m",
    "wdh": [
     0.204,
@@ -305236,7 +305331,7 @@
    "kit": "m3-base",
    "name": "kitbash-e-05",
    "hash": "dbf28a2f4c",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.057,
@@ -305276,7 +305371,7 @@
    "kit": "m3-base",
    "name": "kitbash-f-01",
    "hash": "2b45b2591f",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.22,
@@ -305316,7 +305411,7 @@
    "kit": "m3-base",
    "name": "kitbash-f-02",
    "hash": "524ef900ec",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.058,
@@ -305356,7 +305451,7 @@
    "kit": "m3-base",
    "name": "kitbash-f-03",
    "hash": "fbac7e2d95",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "m",
    "wdh": [
     0.195,
@@ -305397,7 +305492,7 @@
    "kit": "m3-base",
    "name": "kitbash-f-04",
    "hash": "b8c4bfadb2",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.179,
@@ -305437,7 +305532,7 @@
    "kit": "m3-base",
    "name": "kitbash-f-05",
    "hash": "eed63a07ed",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "s",
    "wdh": [
     0.092,
@@ -305477,7 +305572,7 @@
    "kit": "m3-base",
    "name": "kitbash-g-01",
    "hash": "71bd5c5c78",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-kitbash",
    "size": "m",
    "wdh": [
     1.119,
@@ -305560,7 +305655,7 @@
    "kit": "m3-base",
    "name": "kitchen-tap",
    "hash": "6c706168eb",
-   "kind": "resource-materials-components-plumbing-tap",
+   "kind": "resource-materials-components-mechanical-tap",
    "size": "s",
    "wdh": [
     0.306,
@@ -307168,7 +307263,7 @@
    "kit": "m3-base",
    "name": "metal-twist-01",
    "hash": "2c5a704ac7",
-   "kind": "resource-materials-raw-metal",
+   "kind": "resource-materials-raw-metal-bar",
    "size": "s",
    "wdh": [
     0.074,
@@ -307216,7 +307311,7 @@
    "kit": "m3-base",
    "name": "metal-twist-02",
    "hash": "456a3f9699",
-   "kind": "resource-materials-raw-metal",
+   "kind": "resource-materials-raw-metal-bar",
    "size": "s",
    "wdh": [
     0.052,
@@ -307263,7 +307358,7 @@
    "kit": "m3-base",
    "name": "metal-twist-03",
    "hash": "bbbf493d72",
-   "kind": "resource-materials-raw-metal",
+   "kind": "resource-materials-raw-metal-bar",
    "size": "s",
    "wdh": [
     0.061,
@@ -307310,7 +307405,7 @@
    "kit": "m3-base",
    "name": "metal-twist-04",
    "hash": "f2321899c0",
-   "kind": "resource-materials-raw-metal",
+   "kind": "resource-materials-raw-metal-bar",
    "size": "s",
    "wdh": [
     0.053,
@@ -310746,7 +310841,7 @@
    "kit": "m3-base",
    "name": "pallet-of-pipes",
    "hash": "50c5a8af71",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.42,
@@ -312332,7 +312427,7 @@
    "kit": "m3-base",
    "name": "plumbers-pipe",
    "hash": "7c9148b5d8",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.823,
@@ -312366,7 +312461,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.61
+   "thickRel": 1.69
   },
   {
    "kit": "m3-base",
@@ -312830,7 +312925,7 @@
    "kit": "m3-base",
    "name": "propeller-01",
    "hash": "9e3e2c6cc3",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "s",
    "wdh": [
     0.338,
@@ -312863,7 +312958,7 @@
     "m3",
     "metal-iron-mid"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.62
   },
   {
    "kit": "m3-base",
@@ -312993,7 +313088,7 @@
    "kit": "m3-base",
    "name": "quad-twist",
    "hash": "806be57682",
-   "kind": "resource-materials-raw-metal",
+   "kind": "resource-materials-raw-metal-bar",
    "size": "m",
    "wdh": [
     0.151,
@@ -316286,12 +316381,12 @@
     "metal-steel"
    ],
    "variant": "m3-base/gear-01",
-   "thickRel": 0.4,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.4 wants min 0.5"
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -316859,7 +316954,7 @@
    "kit": "m3-base",
    "name": "ship-wheel",
    "hash": "9e412f6bc0",
-   "kind": "resource-materials-components-mechanical",
+   "kind": "resource-materials-components-vehicle",
    "size": "m",
    "wdh": [
     0.653,
@@ -316897,7 +316992,14 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.37
+   "thickRel": 0.38,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.38 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -318799,7 +318901,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.94
   },
   {
    "kit": "m3-base",
@@ -322531,7 +322633,7 @@
    "kit": "m3-base",
    "name": "valve-wheel-01",
    "hash": "cce3074933",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-hardware",
    "size": "m",
    "wdh": [
     0.63,
@@ -322572,7 +322674,7 @@
    "kit": "m3-base",
    "name": "valve-wheel-02",
    "hash": "f15620f159",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-hardware",
    "size": "s",
    "wdh": [
     0.2,
@@ -322612,7 +322714,7 @@
    "kit": "m3-base",
    "name": "vent-cover-01",
    "hash": "ed15794582",
-   "kind": "resource-materials-components-plumbing-grate",
+   "kind": "resource-materials-components-mechanical-grate",
    "size": "s",
    "wdh": [
     0.433,
@@ -323354,7 +323456,7 @@
    "kit": "m3-base",
    "name": "water-faucet-01",
    "hash": "6c06fdaf37",
-   "kind": "resource-materials-components-plumbing-tap",
+   "kind": "resource-materials-components-mechanical-tap",
    "size": "s",
    "wdh": [
     0.1,
@@ -324634,7 +324736,7 @@
    "kit": "m3-base",
    "name": "wood-stake",
    "hash": "4e2489cdd4",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.206,
@@ -324668,7 +324770,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 2.28
+   "thickRel": 2.3
   },
   {
    "kit": "m3-base",
@@ -340233,7 +340335,7 @@
    "kit": "quat-apocalypse",
    "name": "fire-hydrant",
    "hash": "cc128da379",
-   "kind": "resource-materials-components-plumbing-hydrant",
+   "kind": "resource-materials-components-mechanical-hydrant",
    "size": "s",
    "wdh": [
     0.256,
@@ -340268,7 +340370,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 2.67
+   "thickRel": 1.52
   },
   {
    "kit": "quat-apocalypse",
@@ -340479,7 +340581,7 @@
    "kit": "quat-apocalypse",
    "name": "pipes",
    "hash": "22a8a73cc8",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     0.186,
@@ -341637,7 +341739,7 @@
     "rubber"
    ],
    "variant": "quat-apocalypse/wheel",
-   "thickRel": 0.88
+   "thickRel": 0.9
   },
   {
    "kit": "quat-apocalypse",
@@ -343255,7 +343357,7 @@
     "pickup",
     "qua"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.71
   },
   {
    "kit": "quat-cyberpunk",
@@ -343725,7 +343827,7 @@
    "kit": "quat-cyberpunk",
    "name": "pipe",
    "hash": "37e13fa2fa",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-hardware",
    "size": "m",
    "wdh": [
     0.9,
@@ -343755,11 +343857,11 @@
     "#f1a63b"
    ],
    "tags": [
+    "comp",
     "modern",
     "plastic",
     "qua"
-   ],
-   "thickRel": 3.44
+   ]
   },
   {
    "kit": "quat-cyberpunk",
@@ -344556,7 +344658,7 @@
    "kit": "quat-cyberpunk",
    "name": "support-short",
    "hash": "f7d2bf70fd",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.444,
@@ -344597,7 +344699,7 @@
    "kit": "quat-cyberpunk",
    "name": "support",
    "hash": "49f004e2e8",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.358,
@@ -363171,7 +363273,7 @@
    "kit": "quat-megakit",
    "name": "column-metal-support-curve",
    "hash": "dfd259f51e",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     1.118,
@@ -363214,7 +363316,7 @@
    "kit": "quat-megakit",
    "name": "column-metal-support",
    "hash": "75225f12fe",
-   "kind": "resource-materials-components",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     1,
@@ -364106,7 +364208,7 @@
    "kit": "quat-megakit",
    "name": "pipe-holder",
    "hash": "27b82df313",
-   "kind": "resource-materials-components-plumbing",
+   "kind": "resource-materials-components-pipe",
    "size": "l",
    "wdh": [
     0.568,
@@ -364987,7 +365089,7 @@
    "kit": "quat-megakit",
    "name": "vent-big",
    "hash": "c10756a5b8",
-   "kind": "resource-materials-components-plumbing-grate",
+   "kind": "resource-materials-components-mechanical-grate",
    "size": "m",
    "wdh": [
     0.754,
@@ -365025,12 +365127,12 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.05,
+   "thickRel": 0.6,
    "lint": [
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.754 over max 0.7 (resource-materials-components-plumbing)"
+     "text": "longest 0.754 over max 0.7 (resource-materials-components-mechanical-grate)"
     }
    ]
   },
@@ -365038,7 +365140,7 @@
    "kit": "quat-megakit",
    "name": "vent-small",
    "hash": "4e13ca8c8d",
-   "kind": "resource-materials-components-plumbing-grate",
+   "kind": "resource-materials-components-mechanical-grate",
    "size": "s",
    "wdh": [
     0.34,
@@ -365076,12 +365178,12 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.92,
+   "thickRel": 0.52,
    "lint": [
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.34 under min 0.4 (resource-materials-components-plumbing)"
+     "text": "longest 0.34 under min 0.4 (resource-materials-components-mechanical-grate)"
     }
    ]
   },
@@ -365089,7 +365191,7 @@
    "kit": "quat-megakit",
    "name": "vent-wide",
    "hash": "d8fc47f1a9",
-   "kind": "resource-materials-components-plumbing-grate",
+   "kind": "resource-materials-components-mechanical-grate",
    "size": "m",
    "wdh": [
     0.71,
@@ -365127,12 +365229,12 @@
     "qua",
     "space"
    ],
-   "thickRel": 3.93,
+   "thickRel": 2.24,
    "lint": [
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.71 over max 0.7 (resource-materials-components-plumbing)"
+     "text": "longest 0.71 over max 0.7 (resource-materials-components-mechanical-grate)"
     }
    ]
   },
@@ -383469,7 +383571,7 @@
    "kit": "quat-scifi-mod",
    "name": "pipes",
    "hash": "27d876c2cb",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "m",
    "wdh": [
     1.193,
@@ -383505,7 +383607,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 2.04
+   "thickRel": 2.14
   },
   {
    "kit": "quat-scifi-mod",
@@ -385472,7 +385574,7 @@
    "kit": "quat-shoot",
    "name": "pipes",
    "hash": "717dae46e2",
-   "kind": "resource-materials-components-plumbing-pipe",
+   "kind": "resource-materials-components-pipe",
    "size": "l",
    "wdh": [
     0.365,
@@ -416629,7 +416731,7 @@
    "collection": "rgp",
    "name": "beam",
    "hash": "69e73c4ba1",
-   "kind": "resource-materials-components",
+   "kind": "resource-materials-components-beam",
    "size": "m",
    "wdh": [
     0.076,
@@ -416663,7 +416765,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.86
   },
   {
    "kit": "rgp-vintage",
@@ -434795,7 +434897,7 @@
    "kit": "styloo-furniture",
    "name": "faucet",
    "hash": "991a6f6a72",
-   "kind": "resource-materials-components-plumbing-tap",
+   "kind": "resource-materials-components-mechanical-tap",
    "size": "s",
    "wdh": [
     0.299,
@@ -434836,7 +434938,7 @@
     "rubber",
     "sty"
    ],
-   "thickRel": 1.08
+   "thickRel": 0.61
   },
   {
    "kit": "styloo-furniture",
