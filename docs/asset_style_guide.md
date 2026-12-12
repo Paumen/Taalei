@@ -55,7 +55,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 | `D02` | tri budget | `tpu`: tris per unit of footprint × height, each floored so a small model is not read as dense |
 | `D04` | variant group | models that read as one thing; `main` is the one shown |
 | `D05` | longest | an object's largest extent |
-| `D06` | grid part | `kind:building-structure-wall-unit \| kind:building-structure-roof-unit \| kind:build-frame \| kind:infra-barrier-gate-gateway \| kind:building-structure-doorway \| kind:build-corridor \| kind:building-structure-floor \| kind:building-structure-pillar \| kind:building-structure-stairs \| kind:infra-platform-deck \| kind:infra-platform \| kind:infra-ramp` |
+| `D06` | grid part | `kind:building-structure-wall-unit \| kind:building-structure-roof-unit \| kind:build-frame \| kind:infra-barrier-gate-gateway \| kind:building-structure-doorway \| kind:infra-tunnel \| kind:building-structure-floor \| kind:building-structure-pillar \| kind:building-structure-stairs \| kind:infra-platform-deck \| kind:infra-platform \| kind:infra-ramp` |
 
 **Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. Three exceptions, each set by a tool in `tools/import`:
 

@@ -23838,7 +23838,7 @@
    ]
   },
   {
-   "id": "build-lantern",
+   "id": "decor-light-lantern",
    "name": "Lantern",
    "type": "kind",
    "description": "Portable or hanging lantern: hand, hanging or standing lantern.",
@@ -23855,9 +23855,7 @@
     "ken-holiday/lantern-hanging",
     "wizp-grave/lamppost",
     "western/lantern",
-    "lpa-west/lantern",
-    "quat-cyberpunk/light-square",
-    "quat-props/lantern-wall"
+    "lpa-west/lantern"
    ]
   },
   {
@@ -23965,7 +23963,8 @@
     "m3-base/outdoor-wall-light",
     "m3-base/outdoor-wall-light-01",
     "bedroom/wall-lamp",
-    "3dm-scifi/lamp"
+    "3dm-scifi/lamp",
+    "quat-props/lantern-wall"
    ]
   },
   {
@@ -28045,7 +28044,7 @@
    ]
   },
   {
-   "id": "build-ladder",
+   "id": "infra-ladder",
    "name": "Ladder",
    "type": "kind",
    "description": "ladder",
@@ -28073,7 +28072,7 @@
    ]
   },
   {
-   "id": "build-ladder-steel",
+   "id": "infra-ladder-steel",
    "name": "Steel ladder",
    "type": "kind",
    "description": "Ladder of steel tube or section: pool ladder, stepladder, steel rung ladder.",
@@ -28865,55 +28864,13 @@
    "models": [
     "ken-castle/tower-square-mid-open",
     "ken-castle/tower-square-mid-open-simple",
-    "ken-cave/template-floor-layer-hole",
-    "ken-cave/template-floor-layer-raised",
-    "ken-forest-mini/building-structure",
-    "ken-mini-dun/wood-structure",
-    "ken-mini-dun/wood-support",
-    "ken-pirate/structure",
-    "ken-pirate/structure-fence",
-    "ken-pirate/structure-fence-sides",
-    "ken-pirate/structure-roof",
-    "ken-survival/structure",
-    "ken-survival/structure-canvas",
-    "ken-survival/structure-floor",
-    "ken-survival/structure-metal",
-    "ken-survival/structure-metal-floor",
-    "ken-survival/structure-metal-roof",
-    "ken-survival/structure-roof",
-    "kay-hexagon/building-site-a",
-    "kay-hexagon/building-site-b",
-    "kay-hexagon/building-site-c",
-    "kay-minigame/barrier-strut",
-    "ken-skate/structure-wood",
-    "ken-space/structure",
-    "ken-space/structure-closed",
-    "ken-space/structure-detailed",
-    "ken-space/structure-diagonal",
-    "ken-station/structure-barrier-high",
-    "ken-station/structure-barrier",
-    "ken-station/structure",
     "rgp-medieval/drying-rack-a",
-    "rgp-medieval/drying-rack-b",
-    "ken-town/balcony-wall",
-    "ken-space/supports-high",
-    "ken-space/supports-low",
-    "ken-town/balcony-wall-fence",
-    "ken-station/structure-panel",
-    "pm-store/bell-frame",
-    "quat-space/house-support",
-    "emace-village/timber-frame",
-    "fs-terrain/cave-prop-entrance",
-    "kay-space/structure-low",
-    "kay-space/structure-tall",
-    "kay-platformer/frame-a",
-    "kay-platformer/frame-b",
-    "kay-platformer/frame-c"
+    "rgp-medieval/drying-rack-b"
    ]
   },
   {
-   "id": "build-corridor",
-   "name": "Corridor",
+   "id": "infra-tunnel",
+   "name": "Tunnel",
    "type": "kind",
    "description": "Enclosed passage piece: corridor, tunnel.",
    "models": [
@@ -29026,10 +28983,10 @@
    ]
   },
   {
-   "id": "build-frame-scaffold",
-   "name": "Scaffold",
+   "id": "infra-platform-stilt",
+   "name": "Stilt",
    "type": "kind",
-   "description": "Scaffolding: a temporary frame of poles and planks against a build.",
+   "description": "Platform raised on posts or legs, with or without railing.",
    "models": [
     "kay-dun-1/scaffold-high",
     "kay-dun-1/scaffold-high-railing",
@@ -29068,8 +29025,46 @@
     "kay-dun-1/scaffold-small-medium-railing-long",
     "kay-dun-1/scaffold-small-medium-railing",
     "kay-dun-1/scaffold-small-medium",
+    "ken-cave/template-floor-layer-hole",
+    "ken-cave/template-floor-layer-raised",
+    "ken-forest-mini/building-structure",
+    "ken-mini-dun/wood-structure",
+    "ken-mini-dun/wood-support",
+    "ken-pirate/structure",
+    "ken-pirate/structure-fence",
+    "ken-pirate/structure-fence-sides",
+    "ken-skate/structure-wood",
+    "ken-space/structure",
+    "ken-space/structure-closed",
+    "ken-space/structure-detailed",
+    "ken-space/structure-diagonal",
+    "ken-space/supports-high",
+    "ken-space/supports-low",
+    "ken-station/structure",
+    "ken-station/structure-barrier",
+    "ken-station/structure-barrier-high",
+    "ken-station/structure-panel",
+    "ken-survival/structure",
+    "ken-survival/structure-floor",
+    "ken-survival/structure-metal",
+    "ken-survival/structure-metal-floor",
+    "kay-platformer/frame-a",
+    "kay-platformer/frame-b",
+    "kay-platformer/frame-c",
+    "kay-space/structure-low",
+    "kay-space/structure-tall",
+    "quat-space/house-support"
+   ]
+  },
+  {
+   "id": "infra-platform-scaffold",
+   "name": "Scaffold",
+   "type": "kind",
+   "description": "Scaffolding: a temporary frame of poles and planks against a build.",
+   "models": [
     "lpa-construction/scaffolding-a",
-    "lpa-construction/scaffolding-b"
+    "lpa-construction/scaffolding-b",
+    "kay-minigame/barrier-strut"
    ]
   },
   {
@@ -29304,7 +29299,14 @@
    "models": [
     "m3-base/office-cubicle-wall",
     "quat-ruins/curve-1",
-    "quat-ruins/curve-2"
+    "quat-ruins/curve-2",
+    "fs-temple/wall-arch-corner-inner",
+    "fs-temple/wall-arch-corner-outer",
+    "fs-temple/wall-arch-straight",
+    "fs-temple/wall-straight-arch-top",
+    "fs-town/stone-arch",
+    "fs-town/stucco-arch-half",
+    "fs-town/stucco-arch-half-outer"
    ]
   },
   {
@@ -29669,23 +29671,16 @@
    ]
   },
   {
-   "id": "build-arch",
+   "id": "infra-barrier-gate-arch",
    "name": "Arch",
    "type": "kind",
-   "description": "Wall piece shaped as an arch, whole or half.",
+   "description": "Freestanding archway with no door or wall around it.",
    "models": [
     "wizp-grave/arch-stone",
-    "fs-town/stone-arch",
     "m3-base/stone-archway-01",
     "m3-base/stone-archway-02",
     "m3-base/stone-archway-03",
     "m3-base/stone-archway-04",
-    "fs-town/stucco-arch-half-outer",
-    "fs-town/stucco-arch-half",
-    "fs-temple/wall-arch-corner-inner",
-    "fs-temple/wall-arch-corner-outer",
-    "fs-temple/wall-arch-straight",
-    "fs-temple/wall-straight-arch-top",
     "quat-ruins/arch-gothic",
     "quat-ruins/arch-gothic-round",
     "quat-ruins/arch-round",
@@ -29805,11 +29800,7 @@
     "ken-pirate/tower-middle-windows",
     "ken-pirate/tower-middle",
     "ken-pirate/tower-top",
-    "ken-pirate/tower-watch",
-    "ken-grave/crypt-large-roof",
-    "ken-grave/crypt-small-roof",
-    "ken-grave/crypt-small",
-    "styloo-school/cafeteria-room"
+    "ken-pirate/tower-watch"
    ]
   },
   {
@@ -30123,7 +30114,10 @@
    "models": [
     "ken-grave/crypt-large",
     "kay-hallow/crypt",
-    "ken-grave/crypt-small-roofed"
+    "ken-grave/crypt-small-roofed",
+    "ken-grave/crypt-small",
+    "ken-grave/crypt-small-roof",
+    "ken-grave/crypt-large-roof"
    ]
   },
   {
@@ -30216,7 +30210,8 @@
     "ken-skate/structure-platform",
     "ken-skate/structure-wood-platform",
     "wizp-fish/jetty-deck",
-    "ipoly-concert/concert-stage"
+    "ipoly-concert/concert-stage",
+    "emace-village/timber-frame"
    ]
   },
   {
@@ -30332,7 +30327,11 @@
     "lpa-desert/awning-a",
     "lpa-desert/awning-b",
     "3dm-city-2/bus-shelter",
-    "emace-village/balcony"
+    "emace-village/balcony",
+    "ken-pirate/structure-roof",
+    "ken-survival/structure-roof",
+    "ken-survival/structure-metal-roof",
+    "ken-survival/structure-canvas"
    ]
   },
   {
@@ -30517,7 +30516,8 @@
     "m3-base/fire-alarm-bell",
     "m3-base/hand-bell",
     "m3-base/service-bell",
-    "fs-town/bell-a"
+    "fs-town/bell-a",
+    "pm-store/bell-frame"
    ]
   },
   {
@@ -31433,7 +31433,8 @@
     "kay-builder/mine",
     "quat-town/mine",
     "kay-hexagon/mine",
-    "wizp-mediev/mine-entrance"
+    "wizp-mediev/mine-entrance",
+    "fs-terrain/cave-prop-entrance"
    ]
   },
   {
@@ -31628,7 +31629,9 @@
     "quat-cyberpunk/rail",
     "quat-textured/balcony",
     "rgs-proto/railing-corner",
-    "rgs-proto/railing"
+    "rgs-proto/railing",
+    "ken-town/balcony-wall",
+    "ken-town/balcony-wall-fence"
    ]
   },
   {
@@ -31979,7 +31982,8 @@
     "mali/market",
     "quat-buildings/bank",
     "quat-buildings/shop",
-    "rgs-proto/shop"
+    "rgs-proto/shop",
+    "styloo-school/cafeteria-room"
    ]
   },
   {
@@ -32740,7 +32744,10 @@
     "rpg-mini/quill-black-inkbottle",
     "rpg-mini/quill-brown-inkbottle",
     "rpg-mini/quill-white-inkbottle",
-    "m3-base/companion-set"
+    "m3-base/companion-set",
+    "kay-hexagon/building-site-a",
+    "kay-hexagon/building-site-b",
+    "kay-hexagon/building-site-c"
    ]
   },
   {
@@ -32854,7 +32861,8 @@
     "rgp-asia/lantern-paper-a",
     "rgp-asia/lantern-paper-b",
     "ipoly-concert/led-panel",
-    "m3-base/glowstick"
+    "m3-base/glowstick",
+    "quat-cyberpunk/light-square"
    ]
   },
   {
@@ -35670,7 +35678,11 @@
     "food-pack/cheese-wedge-holes",
     "isa-picnic/cheese-wedge",
     "kay-food/food-ingredient-cheese",
-    "styloo-farm/cheese"
+    "styloo-farm/cheese",
+    "ken-grave/crypt-small",
+    "ken-grave/crypt-small-roof",
+    "ken-grave/crypt-large-roof",
+    "styloo-school/cafeteria-room"
    ]
   },
   {
@@ -37591,7 +37603,7 @@
     "infra-vehicle-air-space",
     "infra-vehicle-land-train",
     "infra-vehicle-land-road",
-    "build-ladder-steel",
+    "infra-ladder-steel",
     "infra-barrier-fence-crowd",
     "building-finished-tower-skyscraper",
     "building-finished-work-industrial-factory",
@@ -37603,7 +37615,7 @@
     "building-fixed-antenna",
     "gear-machine-power",
     "building-fixed-solar",
-    "build-corridor"
+    "infra-tunnel"
    ],
    "pairs": [
     {

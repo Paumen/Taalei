@@ -4613,6 +4613,22 @@
         "fire grate",
         "fire bowl"
        ]
+      },
+      {
+       "id": "decor-light-lantern",
+       "longest.min": 0.25,
+       "longest.max": 0.5,
+       "thin.min": 0.005,
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "lantern",
+        "hand lantern",
+        "hanging lantern",
+        "standing lantern"
+       ]
       }
      ]
     }
@@ -4621,17 +4637,6 @@
   {
    "id": "build",
    "children": [
-    {
-     "id": "build-corridor",
-     "high.min": 0.45,
-     "high.max": 1.4,
-     "tpu.max": 5000,
-     "nouns": [
-      "corridor",
-      "tunnel",
-      "hallway"
-     ]
-    },
     {
      "id": "build-puzzle",
      "longest.min": 0.2,
@@ -4667,93 +4672,6 @@
       "frame",
       "framework",
       "structure (open)"
-     ],
-     "children": [
-      {
-       "id": "build-frame-scaffold",
-       "longest.min": 0.6,
-       "longest.max": 1.8,
-       "nouns": [
-        "scaffold",
-        "scaffolding"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "build-ladder",
-     "longest.min": 0.9,
-     "longest.max": 1.4,
-     "mat.metal": [
-      "metal-steel",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "scale": {
-      "small": {
-       "longest.min": 0.7,
-       "longest.max": 1.2
-      },
-      "big": {
-       "longest.min": 0.9,
-       "longest.max": 3
-      }
-     },
-     "tpu.max": 5000,
-     "nouns": [
-      "ladder",
-      "short ladder",
-      "long ladder"
-     ],
-     "children": [
-      {
-       "id": "build-ladder-steel",
-       "longest.min": 0.7,
-       "longest.max": 1.2,
-       "nouns": [
-        "steel ladder",
-        "pool ladder",
-        "stepladder"
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.45,
-         "longest.max": 0.7
-        },
-        "big": {
-         "longest.min": 0.9,
-         "longest.max": 3
-        }
-       }
-      }
-     ]
-    },
-    {
-     "id": "build-arch",
-     "longest.min": 0.5,
-     "longest.max": 2.5,
-     "tpu.max": 5000,
-     "nouns": [
-      "arch (building)",
-      "archway",
-      "freestanding arch",
-      "hoop arch"
-     ]
-    },
-    {
-     "id": "build-lantern",
-     "longest.min": 0.25,
-     "longest.max": 0.5,
-     "thin.min": 0.005,
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "nouns": [
-      "lantern",
-      "hand lantern",
-      "hanging lantern",
-      "standing lantern"
      ]
     }
    ]
@@ -5025,6 +4943,17 @@
             "shrine gate"
            ]
           }
+         ]
+        },
+        {
+         "id": "infra-barrier-gate-arch",
+         "longest.min": 0.5,
+         "longest.max": 2.5,
+         "tpu.max": 5000,
+         "nouns": [
+          "archway",
+          "freestanding arch",
+          "hoop arch"
          ]
         }
        ]
@@ -5531,6 +5460,25 @@
         "walkway (raised)",
         "gangway"
        ]
+      },
+      {
+       "id": "infra-platform-stilt",
+       "longest.min": 0.6,
+       "longest.max": 1.8,
+       "thin.min": 0.012,
+       "bands.max": 6,
+       "nouns": [
+        "stilt platform",
+        "raised platform",
+        "platform on posts"
+       ]
+      },
+      {
+       "id": "infra-platform-scaffold",
+       "nouns": [
+        "scaffold",
+        "scaffolding"
+       ]
       }
      ]
     },
@@ -5651,6 +5599,65 @@
         "backless bench"
        ]
       }
+     ]
+    },
+    {
+     "id": "infra-ladder",
+     "longest.min": 0.9,
+     "longest.max": 1.4,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "scale": {
+      "small": {
+       "longest.min": 0.7,
+       "longest.max": 1.2
+      },
+      "big": {
+       "longest.min": 0.9,
+       "longest.max": 3
+      }
+     },
+     "tpu.max": 5000,
+     "nouns": [
+      "ladder",
+      "short ladder",
+      "long ladder"
+     ],
+     "children": [
+      {
+       "id": "infra-ladder-steel",
+       "longest.min": 0.7,
+       "longest.max": 1.2,
+       "nouns": [
+        "steel ladder",
+        "pool ladder",
+        "stepladder"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.45,
+         "longest.max": 0.7
+        },
+        "big": {
+         "longest.min": 0.9,
+         "longest.max": 3
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "infra-tunnel",
+     "high.min": 0.45,
+     "high.max": 1.4,
+     "tpu.max": 5000,
+     "nouns": [
+      "corridor",
+      "tunnel",
+      "hallway"
      ]
     }
    ]
@@ -6435,7 +6442,8 @@
        "nouns": [
         "wall",
         "wall segment",
-        "corner"
+        "corner",
+        "arch wall piece"
        ],
        "children": [
         {

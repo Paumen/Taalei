@@ -754,7 +754,7 @@
    ],
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 60
+    "kinds": 59
    }
   },
   {
@@ -2892,7 +2892,7 @@
     "none": 2
    },
    "kitCheck": {
-    "factor": 0.76,
+    "factor": 0.79,
     "kinds": 5,
     "level": "warning"
    }
@@ -3099,7 +3099,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.08,
+    "factor": 1.1,
     "kinds": 43
    }
   },
@@ -3190,7 +3190,7 @@
    },
    "kitCheck": {
     "factor": 1.09,
-    "kinds": 15
+    "kinds": 16
    }
   },
   {
@@ -3307,7 +3307,7 @@
    },
    "kitCheck": {
     "factor": 0.97,
-    "kinds": 27
+    "kinds": 28
    }
   },
   {
@@ -3864,8 +3864,8 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1.15,
-    "kinds": 24
+    "factor": 1.19,
+    "kinds": 23
    }
   },
   {
@@ -6000,7 +6000,7 @@
    },
    "kitCheck": {
     "factor": 0.96,
-    "kinds": 61
+    "kinds": 60
    }
   },
   {
@@ -28908,7 +28908,7 @@
    "name": "Gear",
    "type": "kind",
    "description": "Things a character operates where they stand. Asked in order, first yes wins: weapon or trap → combat; electronic device → electronics; machine → machine; measures or observes → measure; the rest, unpowered things for fun or sport → leisure. A leaf kind goes where most of its models land.",
-   "count": 655
+   "count": 656
   },
   {
    "id": "gear-machine",
@@ -29013,7 +29013,7 @@
    "name": "Leisure",
    "type": "kind",
    "description": "Unpowered things for fun or sport: playground, gym, targets, game tables, toys, music instruments.",
-   "count": 245
+   "count": 246
   },
   {
    "id": "gear-leisure-gym",
@@ -29077,14 +29077,14 @@
    "name": "Music",
    "type": "kind",
    "description": "Musical instrument: gong, drum.",
-   "count": 40
+   "count": 41
   },
   {
    "id": "gear-leisure-music-bell",
    "name": "Bell",
    "type": "kind",
    "description": "bell",
-   "count": 11
+   "count": 12
   },
   {
    "id": "gear-leisure-music-string",
@@ -29371,7 +29371,7 @@
    "name": "Decor",
    "type": "kind",
    "description": "",
-   "count": 320
+   "count": 334
   },
   {
    "id": "decor-pictureframe",
@@ -29498,7 +29498,7 @@
    "name": "Light",
    "type": "kind",
    "description": "",
-   "count": 49
+   "count": 63
   },
   {
    "id": "decor-light-candle",
@@ -29515,18 +29515,18 @@
    "count": 10
   },
   {
+   "id": "decor-light-lantern",
+   "name": "Lantern",
+   "type": "kind",
+   "description": "Portable or hanging lantern: hand, hanging or standing lantern.",
+   "count": 13
+  },
+  {
    "id": "build",
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 265
-  },
-  {
-   "id": "build-corridor",
-   "name": "Corridor",
-   "type": "kind",
-   "description": "Enclosed passage piece: corridor, tunnel.",
-   "count": 18
+   "count": 93
   },
   {
    "id": "build-puzzle",
@@ -29540,63 +29540,28 @@
    "name": "Building module",
    "type": "kind",
    "description": "Stackable section of a building: tower base, middle or top, crypt section or crypt roof.",
-   "count": 12
+   "count": 8
   },
   {
    "id": "build-frame",
    "name": "Frame",
    "type": "kind",
    "description": "frame, framework, scaffold, structure (open)",
-   "count": 85
-  },
-  {
-   "id": "build-frame-scaffold",
-   "name": "Scaffold",
-   "type": "kind",
-   "description": "Scaffolding: a temporary frame of poles and planks against a build.",
-   "count": 39
-  },
-  {
-   "id": "build-ladder",
-   "name": "Ladder",
-   "type": "kind",
-   "description": "ladder",
-   "count": 27
-  },
-  {
-   "id": "build-ladder-steel",
-   "name": "Steel ladder",
-   "type": "kind",
-   "description": "Ladder of steel tube or section: pool ladder, stepladder, steel rung ladder.",
-   "count": 7
-  },
-  {
-   "id": "build-arch",
-   "name": "Arch",
-   "type": "kind",
-   "description": "Wall piece shaped as an arch, whole or half.",
-   "count": 27
-  },
-  {
-   "id": "build-lantern",
-   "name": "Lantern",
-   "type": "kind",
-   "description": "Portable or hanging lantern: hand, hanging or standing lantern.",
-   "count": 15
+   "count": 4
   },
   {
    "id": "infra",
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1056
+   "count": 1193
   },
   {
    "id": "infra-barrier",
    "name": "Barrier",
    "type": "kind",
    "description": "barricade, buffer stop",
-   "count": 390,
+   "count": 412,
    "color": "#b08968"
   },
   {
@@ -29709,7 +29674,7 @@
    "name": "Railing",
    "type": "kind",
    "description": "railing, balustrade",
-   "count": 39
+   "count": 41
   },
   {
    "id": "infra-barrier-railing-stairs",
@@ -29730,7 +29695,7 @@
    "name": "Gate",
    "type": "kind",
    "description": "The way through a wall or an enclosure: the gateway with its opening, the leaf or portcullis that closes it, and the free-standing portal.",
-   "count": 47
+   "count": 67
   },
   {
    "id": "infra-barrier-gate-single",
@@ -29752,6 +29717,13 @@
    "type": "kind",
    "description": "Freestanding shrine gateway of two posts under crossbeams.",
    "count": 5
+  },
+  {
+   "id": "infra-barrier-gate-arch",
+   "name": "Arch",
+   "type": "kind",
+   "description": "Freestanding archway with no door or wall around it.",
+   "count": 20
   },
   {
    "id": "infra-vehicle",
@@ -29962,7 +29934,7 @@
    "name": "Platform",
    "type": "kind",
    "description": "Platform with no leaf that fits.",
-   "count": 58,
+   "count": 128,
    "color": "#877a63"
   },
   {
@@ -29970,7 +29942,7 @@
    "name": "Deck",
    "type": "kind",
    "description": "deck, boardwalk",
-   "count": 30
+   "count": 31
   },
   {
    "id": "infra-platform-dock",
@@ -29985,6 +29957,20 @@
    "type": "kind",
    "description": "Raised walkway section with rails: straight, corner, junction and cross pieces.",
    "count": 4
+  },
+  {
+   "id": "infra-platform-stilt",
+   "name": "Stilt",
+   "type": "kind",
+   "description": "Platform raised on posts or legs, with or without railing.",
+   "count": 66
+  },
+  {
+   "id": "infra-platform-scaffold",
+   "name": "Scaffold",
+   "type": "kind",
+   "description": "Scaffolding: a temporary frame of poles and planks against a build.",
+   "count": 3
   },
   {
    "id": "infra-bridge",
@@ -30055,6 +30041,27 @@
    "type": "kind",
    "description": "backless bench",
    "count": 24
+  },
+  {
+   "id": "infra-ladder",
+   "name": "Ladder",
+   "type": "kind",
+   "description": "ladder",
+   "count": 27
+  },
+  {
+   "id": "infra-ladder-steel",
+   "name": "Steel ladder",
+   "type": "kind",
+   "description": "Ladder of steel tube or section: pool ladder, stepladder, steel rung ladder.",
+   "count": 7
+  },
+  {
+   "id": "infra-tunnel",
+   "name": "Tunnel",
+   "type": "kind",
+   "description": "Enclosed passage piece: corridor, tunnel.",
+   "count": 18
   },
   {
    "id": "env",
@@ -30467,7 +30474,7 @@
    "name": "Set",
    "type": "kind",
    "description": "several distinct things, one top-level",
-   "count": 100,
+   "count": 103,
    "color": "#b5651d"
   },
   {
@@ -30510,14 +30517,14 @@
    "name": "Building",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 2235
+   "count": 2252
   },
   {
    "id": "building-structure",
    "name": "Structure",
    "type": "kind",
    "description": "Structure (the shell). If you remove it, the building fails or is open to the weather.",
-   "count": 773
+   "count": 780
   },
   {
    "id": "building-structure-doorway",
@@ -30531,7 +30538,7 @@
    "name": "Wall",
    "type": "kind",
    "description": "wall, wall segment, corner",
-   "count": 305
+   "count": 312
   },
   {
    "id": "building-structure-wall-unit",
@@ -30671,7 +30678,7 @@
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "count": 287
+   "count": 288
   },
   {
    "id": "building-fixed-heating",
@@ -30797,7 +30804,7 @@
    "name": "Wall lamp",
    "type": "kind",
    "description": "wall lamp, wall light, sconce",
-   "count": 7
+   "count": 8
   },
   {
    "id": "building-fixed-ceilinglamp",
@@ -31126,7 +31133,7 @@
    "name": "Finished building",
    "type": "kind",
    "description": "Building with no leaf that fits.",
-   "count": 546,
+   "count": 555,
    "color": "#7d4f3a"
   },
   {
@@ -31197,7 +31204,7 @@
    "name": "Religious",
    "type": "kind",
    "description": "Building or standing structure for worship.",
-   "count": 20
+   "count": 23
   },
   {
    "id": "building-finished-religious-church",
@@ -31211,7 +31218,7 @@
    "name": "Crypt",
    "type": "kind",
    "description": "Grave built as a house: a crypt or mausoleum you could enter.",
-   "count": 3
+   "count": 6
   },
   {
    "id": "building-finished-religious-shrine",
@@ -31225,14 +31232,14 @@
    "name": "Work",
    "type": "kind",
    "description": "Building for work: agricultural, industrial, commercial.",
-   "count": 151
+   "count": 152
   },
   {
    "id": "building-finished-work-commercial",
    "name": "Commercial",
    "type": "kind",
    "description": "inn, tavern, market house, office, shop",
-   "count": 32
+   "count": 33
   },
   {
    "id": "building-finished-work-agricultural",
@@ -31295,7 +31302,7 @@
    "name": "Structure",
    "type": "kind",
    "description": "Open structures without storeys: canopies, stalls, tents, wells, tanks, mine entrances, grandstands, rides.",
-   "count": 117
+   "count": 122
   },
   {
    "id": "building-finished-structure-well",
@@ -31316,14 +31323,14 @@
    "name": "Mine",
    "type": "kind",
    "description": "Mine entrance cut into rock, with its portal frame and the rails, carts and crates around it.",
-   "count": 4
+   "count": 5
   },
   {
    "id": "building-finished-structure-canopy",
    "name": "Canopy",
    "type": "kind",
    "description": "Sheltered pitch under cloth or board: stall, market stand, awning, tent.",
-   "count": 72,
+   "count": 76,
    "color": "#d8a05a"
   },
   {
@@ -31345,7 +31352,7 @@
    "name": "Shelter",
    "type": "kind",
    "description": "shelter, bus shelter, porch, pergola",
-   "count": 9
+   "count": 13
   },
   {
    "id": "building-finished-structure-canopy-tent",
@@ -31422,7 +31429,7 @@
    "name": "Piece",
    "type": "tag",
    "description": "A cut or portion of a whole thing: a slice, a chopped heap, a single bloom off the plant.",
-   "count": 99
+   "count": 103
   },
   {
    "id": "mounted",
@@ -31485,7 +31492,7 @@
    "name": "Modern",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
-   "count": 1983
+   "count": 1984
   },
   {
    "id": "storeys-0-5",
@@ -31679,7 +31686,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31700,7 +31707,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31721,7 +31728,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31742,7 +31749,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31763,7 +31770,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31784,7 +31791,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31805,7 +31812,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31826,7 +31833,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31847,7 +31854,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31868,7 +31875,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31889,7 +31896,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31910,7 +31917,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31931,7 +31938,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31952,7 +31959,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31973,7 +31980,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -31994,7 +32001,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32015,7 +32022,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32036,7 +32043,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32057,7 +32064,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32078,7 +32085,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32099,7 +32106,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32120,7 +32127,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32141,7 +32148,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32162,7 +32169,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32183,7 +32190,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32204,7 +32211,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32225,7 +32232,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32246,7 +32253,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32267,7 +32274,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32288,7 +32295,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32309,7 +32316,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32330,7 +32337,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32351,7 +32358,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32372,7 +32379,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32393,7 +32400,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32414,7 +32421,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32435,7 +32442,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32456,7 +32463,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32477,7 +32484,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32498,7 +32505,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32519,7 +32526,7 @@
     "build-frame",
     "infra-barrier-gate-gateway",
     "building-structure-doorway",
-    "build-corridor",
+    "infra-tunnel",
     "building-structure-floor",
     "building-structure-pillar",
     "building-structure-stairs",
@@ -32563,8 +32570,6 @@
     "gear-leisure-music-horn",
     "decor-easel",
     "decor-sign",
-    "build-ladder",
-    "build-ladder-steel",
     "infra-barrier-post",
     "infra-barrier-hedge",
     "infra-barrier-fence",
@@ -32574,6 +32579,8 @@
     "infra-marker-noticeboard",
     "infra-marker-sign-road",
     "infra-marker-sign-post",
+    "infra-ladder",
+    "infra-ladder-steel",
     "env-terrain-remains-deadwood-tree",
     "env-living-flora-plant-leafy",
     "env-living-flora-plant-leafy-potted",
@@ -32626,8 +32633,6 @@
     "decor-banner",
     "decor-sign",
     "decor-light-candle",
-    "build-ladder",
-    "build-ladder-steel",
     "infra-barrier-fence",
     "infra-barrier-fence-crowd",
     "infra-vehicle-water-ship",
@@ -32641,6 +32646,8 @@
     "infra-bridge-section",
     "infra-bridge-long",
     "infra-road",
+    "infra-ladder",
+    "infra-ladder-steel",
     "env-terrain-remains-bone-limb",
     "env-terrain-remains-bone-ribcage",
     "env-terrain-remains-bone-skull",
@@ -32929,12 +32936,7 @@
   "actor-worn-apparel-headgear",
   "actor-worn-apparel-quiver",
   "actor-worn-armor",
-  "build-arch",
   "build-frame",
-  "build-frame-scaffold",
-  "build-ladder",
-  "build-ladder-steel",
-  "build-lantern",
   "build-module",
   "build-puzzle",
   "building-finished-structure-canopy",
@@ -33079,6 +33081,7 @@
   "decor-easel",
   "decor-light",
   "decor-light-brazier",
+  "decor-light-lantern",
   "decor-monument-altar",
   "decor-monument-birdhouse",
   "decor-monument-grave",
@@ -33204,10 +33207,13 @@
   "gear-measure-telescope",
   "infra-barrier",
   "infra-barrier-gate",
+  "infra-barrier-gate-arch",
   "infra-barrier-railing",
   "infra-barrier-wall",
   "infra-bridge-long",
   "infra-bridge-section",
+  "infra-ladder",
+  "infra-ladder-steel",
   "infra-marker-flag",
   "infra-marker-light-lantern",
   "infra-marker-light-post",
@@ -33221,6 +33227,7 @@
   "infra-platform",
   "infra-platform-catwalk",
   "infra-platform-dock",
+  "infra-platform-stilt",
   "infra-ramp",
   "infra-road",
   "infra-track",
@@ -33828,47 +33835,10 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
-  "build-arch": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 2.5,
-   "tpu.max": 5000
-  },
-  "build-corridor": {
-   "high.min": 0.45,
-   "high.max": 1.4,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 5000
-  },
   "build-frame": {
    "high.max": 8,
    "longest.min": 0.7,
    "longest.max": 3,
-   "tpu.max": 5000
-  },
-  "build-frame-scaffold": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 1.8,
-   "tpu.max": 5000
-  },
-  "build-ladder": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 1.4,
-   "tpu.max": 5000
-  },
-  "build-ladder-steel": {
-   "high.max": 8,
-   "longest.min": 0.7,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "build-lantern": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.5,
    "tpu.max": 5000
   },
   "build-module": {
@@ -35013,6 +34983,12 @@
    "longest.max": 30,
    "tpu.max": 5000
   },
+  "decor-light-lantern": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.5,
+   "tpu.max": 5000
+  },
   "decor-monument-altar": {
    "high.max": 8,
    "longest.min": 0.8,
@@ -35865,6 +35841,12 @@
    "longest.max": 6.5,
    "tpu.max": 5000
   },
+  "infra-barrier-gate-arch": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 2.5,
+   "tpu.max": 5000
+  },
   "infra-barrier-gate-gateway": {
    "high.min": 0.9,
    "high.max": 3,
@@ -35958,6 +35940,18 @@
    "longest.max": 1.4,
    "tpu.max": 5000
   },
+  "infra-ladder": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 1.4,
+   "tpu.max": 5000
+  },
+  "infra-ladder-steel": {
+   "high.max": 8,
+   "longest.min": 0.7,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
   "infra-marker": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -36047,6 +36041,18 @@
    "longest.max": 4,
    "tpu.max": 5000
   },
+  "infra-platform-scaffold": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 3,
+   "tpu.max": 5000
+  },
+  "infra-platform-stilt": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.8,
+   "tpu.max": 5000
+  },
   "infra-ramp": {
    "high.max": 8,
    "longest.min": 0.5,
@@ -36063,6 +36069,13 @@
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 1.6,
+   "tpu.max": 5000
+  },
+  "infra-tunnel": {
+   "high.min": 0.45,
+   "high.max": 1.4,
+   "longest.min": 0.05,
+   "longest.max": 30,
    "tpu.max": 5000
   },
   "infra-vehicle-air": {
@@ -37513,30 +37526,6 @@
    "longest.max": 30,
    "tpu.max": 5000
   },
-  "build-ladder scale-small": {
-   "high.max": 8,
-   "longest.min": 0.7,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "build-ladder scale-big": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 3,
-   "tpu.max": 5000
-  },
-  "build-ladder-steel scale-small": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.7,
-   "tpu.max": 5000
-  },
-  "build-ladder-steel scale-big": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 3,
-   "tpu.max": 5000
-  },
   "infra-barrier-post scale-small": {
    "high.min": 0.2,
    "high.max": 0.4,
@@ -37779,6 +37768,30 @@
    "high.max": 8,
    "longest.min": 1.4,
    "longest.max": 9,
+   "tpu.max": 5000
+  },
+  "infra-ladder scale-small": {
+   "high.max": 8,
+   "longest.min": 0.7,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "infra-ladder scale-big": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 3,
+   "tpu.max": 5000
+  },
+  "infra-ladder-steel scale-small": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.7,
+   "tpu.max": 5000
+  },
+  "infra-ladder-steel scale-big": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 3,
    "tpu.max": 5000
   },
   "env-terrain-remains-bone-limb scale-big": {
@@ -38627,7 +38640,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 1.08,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "warning",
@@ -38835,7 +38848,7 @@
     "plastic",
     "textile-cloth-light"
    ],
-   "thickRel": 0.75,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "warning",
@@ -38941,7 +38954,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.63,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "warning",
@@ -42190,7 +42203,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.78
+   "thickRel": 1.88
   },
   {
    "kit": "3dm-scifi",
@@ -43695,7 +43708,7 @@
    "collection": "aq",
    "name": "lantern-a",
    "hash": "e70f2ee49f",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.178,
@@ -43741,7 +43754,7 @@
    "collection": "aq",
    "name": "lantern-b",
    "hash": "1839d9ea2d",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.209,
@@ -43786,7 +43799,7 @@
    "collection": "aq",
    "name": "lantern-c",
    "hash": "b1a0a51886",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.158,
@@ -47459,7 +47472,7 @@
    "kit": "architecture",
    "name": "arch",
    "hash": "3f78cf90d3",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "m",
    "wdh": [
     0.422,
@@ -51294,7 +51307,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.13
   },
   {
    "kit": "cafe",
@@ -61902,7 +61915,7 @@
    "collection": "emace",
    "name": "ladder",
    "hash": "2fff7634dc",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.39,
@@ -63044,7 +63057,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 1.22,
+   "thickRel": 1.23,
    "lint": [
     {
      "level": "warning",
@@ -63091,7 +63104,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 1.01,
+   "thickRel": 1.02,
    "lint": [
     {
      "level": "warning",
@@ -65574,7 +65587,7 @@
    "collection": "emace",
    "name": "timber-frame",
    "hash": "b5be4cf2b6",
-   "kind": "build-frame",
+   "kind": "infra-platform-deck",
    "size": "l",
    "wdh": [
     2,
@@ -65611,7 +65624,14 @@
     "grid-2x1-5",
     "wood-dark"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.8,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0156 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "emace-village",
@@ -76420,7 +76440,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/railing",
-   "thickRel": 0.45
+   "thickRel": 0.48
   },
   {
    "kit": "fs-house",
@@ -76661,7 +76681,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/railing",
-   "thickRel": 0.76
+   "thickRel": 0.81
   },
   {
    "kit": "fs-house",
@@ -77661,7 +77681,7 @@
     "textile-cloth-dark"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 0.67,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "warning",
@@ -84537,7 +84557,7 @@
    "collection": "fs-buildings",
    "name": "wall-arch-corner-inner",
    "hash": "3b56bd0415",
-   "kind": "build-arch",
+   "kind": "building-structure-wall",
    "size": "m",
    "wdh": [
     0.485,
@@ -84578,7 +84598,7 @@
    "collection": "fs-buildings",
    "name": "wall-arch-corner-outer",
    "hash": "b87189c40e",
-   "kind": "build-arch",
+   "kind": "building-structure-wall",
    "size": "m",
    "wdh": [
     0.882,
@@ -84618,7 +84638,7 @@
    "collection": "fs-buildings",
    "name": "wall-arch-straight",
    "hash": "20317d8bff",
-   "kind": "build-arch",
+   "kind": "building-structure-wall",
    "size": "m",
    "wdh": [
     0.441,
@@ -85277,7 +85297,7 @@
    "collection": "fs-buildings",
    "name": "wall-straight-arch-top",
    "hash": "259bde7d0f",
-   "kind": "build-arch",
+   "kind": "building-structure-wall",
    "size": "m",
    "wdh": [
     0.441,
@@ -86600,7 +86620,7 @@
    "collection": "fs-modular",
    "name": "cave-prop-entrance",
    "hash": "da3180ef05",
-   "kind": "build-frame",
+   "kind": "building-finished-structure-mine",
    "size": "m",
    "wdh": [
     1.28,
@@ -89951,7 +89971,7 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 0.5
+   "thickRel": 0.51
   },
   {
    "kit": "fs-town",
@@ -91544,7 +91564,7 @@
    "collection": "fs-modular",
    "name": "ladder-a",
    "hash": "f439052e87",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "l",
    "wdh": [
     0.555,
@@ -91690,7 +91710,7 @@
     "wood-dark"
    ],
    "variant": "fs-town/lamp-street",
-   "thickRel": 0.77
+   "thickRel": 0.81
   },
   {
    "kit": "fs-town",
@@ -92992,7 +93012,7 @@
    "collection": "fs-modular",
    "name": "stone-arch-outer",
    "hash": "a842511cda",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "l",
    "wdh": [
     1.21,
@@ -93032,7 +93052,7 @@
    "collection": "fs-modular",
    "name": "stone-arch",
    "hash": "ac888ac68b",
-   "kind": "build-arch",
+   "kind": "building-structure-wall",
    "size": "m",
    "wdh": [
     1,
@@ -93921,7 +93941,7 @@
    "collection": "fs-modular",
    "name": "stucco-arch-half-outer",
    "hash": "2d332add43",
-   "kind": "build-arch",
+   "kind": "building-structure-wall",
    "size": "m",
    "wdh": [
     0.55,
@@ -93965,7 +93985,7 @@
    "collection": "fs-modular",
    "name": "stucco-arch-half",
    "hash": "5a3a808f8b",
-   "kind": "build-arch",
+   "kind": "building-structure-wall",
    "size": "m",
    "wdh": [
     0.5,
@@ -96254,7 +96274,7 @@
     "wood-dark"
    ],
    "variant": "fs-town/wood-railing-corner",
-   "thickRel": 0.75,
+   "thickRel": 0.8,
    "mark": [
     "grounded",
     "centered"
@@ -96342,7 +96362,7 @@
     "wood-dark"
    ],
    "variant": "fs-town/wood-railing-straight",
-   "thickRel": 1.18,
+   "thickRel": 1.25,
    "mark": [
     "grounded",
     "centered"
@@ -96389,7 +96409,7 @@
     "wood-dark"
    ],
    "variant": "fs-town/wood-railing-corner",
-   "thickRel": 0.85,
+   "thickRel": 0.9,
    "mark": [
     "grounded",
     "centered"
@@ -99394,7 +99414,7 @@
    "kit": "household",
    "name": "stepladder",
    "hash": "2f636dcea4",
-   "kind": "build-ladder-steel",
+   "kind": "infra-ladder-steel",
    "size": "m",
    "wdh": [
     0.581,
@@ -99889,7 +99909,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.77
   },
   {
    "kit": "household",
@@ -100194,7 +100214,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.99,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -100250,7 +100270,7 @@
     "special-emissive",
     "tba"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "error",
@@ -100441,7 +100461,7 @@
     "special-emissive"
    ],
    "variant": "ipoly-concert/spotlight",
-   "thickRel": 0.69
+   "thickRel": 0.67
   },
   {
    "kit": "ipoly-concert",
@@ -100489,7 +100509,7 @@
     "special-emissive",
     "tba"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.08
   },
   {
    "kit": "ipoly-concert",
@@ -100539,7 +100559,7 @@
     "special-emissive"
    ],
    "variant": "ipoly-concert/spotlight",
-   "thickRel": 1.1,
+   "thickRel": 1.08,
    "lint": [
     {
      "level": "warning",
@@ -100596,7 +100616,7 @@
     "special-emissive"
    ],
    "variant": "ipoly-concert/spotlight",
-   "thickRel": 1.06,
+   "thickRel": 1.04,
    "lint": [
     {
      "level": "error",
@@ -102658,7 +102678,7 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.62
   },
   {
    "kit": "ipoly-torture",
@@ -102702,7 +102722,7 @@
     "metal-iron-dark",
     "wood-dark"
    ],
-   "thickRel": 0.89,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "warning",
@@ -102798,7 +102818,7 @@
     "wood-dark"
    ],
    "variant": "ipoly-torture/pillory",
-   "thickRel": 0.88,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "warning",
@@ -102860,7 +102880,7 @@
      }
     }
    ],
-   "thickRel": 0.73,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -103060,7 +103080,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1.79
+   "thickRel": 1.8
   },
   {
    "kit": "isa-bakery",
@@ -106936,7 +106956,7 @@
     "metal-steel",
     "special-liquid"
    ],
-   "thickRel": 1.18
+   "thickRel": 1.19
   },
   {
    "kit": "isa-bathroom",
@@ -111781,7 +111801,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 1.03,
+   "thickRel": 1.04,
    "lint": [
     {
      "level": "error",
@@ -125997,7 +126017,7 @@
     "stone-rock",
     "wood-dark"
    ],
-   "thickRel": 1.53
+   "thickRel": 1.54
   },
   {
    "kit": "kay-builder",
@@ -133529,7 +133549,7 @@
    "kit": "kay-dun-1",
    "name": "scaffold-high-corner-both",
    "hash": "e80b67a5ca",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     1.334,
@@ -133567,13 +133587,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-high-corner-right",
-   "thickRel": 0.94
+   "thickRel": 0.84
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-high-corner-left",
    "hash": "fbd3face46",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     1.334,
@@ -133611,13 +133631,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-high-corner-right",
-   "thickRel": 0.93
+   "thickRel": 0.84
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-high-corner-right",
    "hash": "7a74805f8d",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     1.334,
@@ -133655,13 +133675,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-high-corner-right",
-   "thickRel": 0.93
+   "thickRel": 0.83
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-high-railing",
    "hash": "8ea182afe7",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     1.334,
@@ -133699,13 +133719,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-high-corner-right",
-   "thickRel": 0.93
+   "thickRel": 0.83
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-high",
    "hash": "efa851d2bc",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -133743,13 +133763,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-high-corner-right",
-   "thickRel": 0.8
+   "thickRel": 0.72
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-low-corner-both",
    "hash": "29fd76c184",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -133787,13 +133807,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-low",
-   "thickRel": 0.71
+   "thickRel": 0.64
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-low-corner-left",
    "hash": "32e912d82b",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -133831,13 +133851,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-low",
-   "thickRel": 0.7
+   "thickRel": 0.63
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-low-corner-right",
    "hash": "1f65ca37e0",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -133875,13 +133895,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-low",
-   "thickRel": 0.7
+   "thickRel": 0.63
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-low-railing",
    "hash": "8fbb1b1974",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -133919,13 +133939,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-low",
-   "thickRel": 0.7
+   "thickRel": 0.63
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-low",
    "hash": "a295a4ae14",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -133960,13 +133980,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-low",
-   "thickRel": 0.66
+   "thickRel": 0.59
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-medium-corner-both",
    "hash": "f2dd2f2962",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -134004,13 +134024,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-medium-corner-left",
-   "thickRel": 0.8
+   "thickRel": 0.72
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-medium-corner-left",
    "hash": "a698c1efbd",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -134048,13 +134068,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-medium-corner-left",
-   "thickRel": 0.8
+   "thickRel": 0.72
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-medium-corner-right",
    "hash": "b680846c25",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -134092,13 +134112,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-medium-corner-left",
-   "thickRel": 0.8
+   "thickRel": 0.72
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-medium-railing",
    "hash": "c631eed810",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -134136,13 +134156,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-medium-corner-left",
-   "thickRel": 0.8
+   "thickRel": 0.72
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-medium",
    "hash": "3e0aad8cfb",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -134180,13 +134200,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-medium-corner-left",
-   "thickRel": 0.79
+   "thickRel": 0.71
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-high-corner-left",
    "hash": "8f233f7d0f",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     0.667,
@@ -134224,13 +134244,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-high-long",
-   "thickRel": 1.86
+   "thickRel": 1.66
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-high-corner-right",
    "hash": "aac0bea55d",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     0.667,
@@ -134268,13 +134288,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-high-long",
-   "thickRel": 1.86
+   "thickRel": 1.66
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-high-long",
    "hash": "0cddfcd27a",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -134312,13 +134332,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-high-long",
-   "thickRel": 0.79
+   "thickRel": 0.71
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-high-railing-long",
    "hash": "2cb1f9db20",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     1.334,
@@ -134356,13 +134376,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-high-long",
-   "thickRel": 0.93
+   "thickRel": 0.83
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-high-railing",
    "hash": "a39fc2c3ef",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     0.667,
@@ -134400,13 +134420,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-high-long",
-   "thickRel": 1.85
+   "thickRel": 1.65
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-high",
    "hash": "d22b965b80",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.667,
@@ -134444,13 +134464,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-high-long",
-   "thickRel": 1.57
+   "thickRel": 1.4
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-low-corner-left",
    "hash": "c361c2bc97",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.667,
@@ -134488,13 +134508,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-low-railing",
-   "thickRel": 1.02
+   "thickRel": 0.91
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-low-corner-right",
    "hash": "68de3b7718",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.667,
@@ -134532,13 +134552,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-low-railing",
-   "thickRel": 1.02
+   "thickRel": 0.91
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-low-long",
    "hash": "2dafe0663d",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -134573,13 +134593,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-low-railing",
-   "thickRel": 1.32
+   "thickRel": 1.18
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-low-railing-long",
    "hash": "27bd9d56cb",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -134617,13 +134637,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-low-railing",
-   "thickRel": 1.4
+   "thickRel": 1.25
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-low-railing",
    "hash": "a3a74a62c0",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.667,
@@ -134661,13 +134681,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-low-railing",
-   "thickRel": 1
+   "thickRel": 0.89
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-low",
    "hash": "aea7c000f6",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.667,
@@ -134701,13 +134721,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-low-railing",
-   "thickRel": 0.95
+   "thickRel": 0.85
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-medium-corner-left",
    "hash": "d0d0a79887",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.667,
@@ -134745,13 +134765,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-medium-corner-right",
-   "thickRel": 1.33
+   "thickRel": 1.19
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-medium-corner-right",
    "hash": "b12b695912",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.667,
@@ -134789,13 +134809,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-medium-corner-right",
-   "thickRel": 1.33
+   "thickRel": 1.19
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-medium-long",
    "hash": "cd2a05938a",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -134833,13 +134853,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-medium-corner-right",
-   "thickRel": 1.51
+   "thickRel": 1.35
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-medium-railing-long",
    "hash": "4008850263",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.334,
@@ -134877,13 +134897,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-medium-corner-right",
-   "thickRel": 1.03
+   "thickRel": 0.92
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-medium-railing",
    "hash": "e4f9395ecc",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.667,
@@ -134921,13 +134941,13 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-medium-corner-right",
-   "thickRel": 1.33
+   "thickRel": 1.19
   },
   {
    "kit": "kay-dun-1",
    "name": "scaffold-small-medium",
    "hash": "5c760baf5c",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.667,
@@ -134965,7 +134985,7 @@
     "wood-mid"
    ],
    "variant": "kay-dun-1/scaffold-small-medium-corner-right",
-   "thickRel": 1.08
+   "thickRel": 0.97
   },
   {
    "kit": "kay-dun-1",
@@ -154257,7 +154277,7 @@
    "kit": "kay-hallow",
    "name": "arch-gate-arch",
    "hash": "14e17d445a",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "m",
    "wdh": [
     1.266,
@@ -155654,7 +155674,7 @@
    "kit": "kay-hallow",
    "name": "lantern-hanging",
    "hash": "fcea91be42",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.192,
@@ -155704,7 +155724,7 @@
    "kit": "kay-hallow",
    "name": "lantern-standing",
    "hash": "b67105cb02",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.192,
@@ -156059,7 +156079,7 @@
    "kit": "kay-hallow",
    "name": "post-lantern-lantern",
    "hash": "f23859b919",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.192,
@@ -157463,7 +157483,7 @@
    "collection": "kay-strategy",
    "name": "building-site-a",
    "hash": "e992213a34",
-   "kind": "build-frame",
+   "kind": "set",
    "size": "l",
    "wdh": [
     1.886,
@@ -157507,15 +157527,14 @@
     "wood-dark",
     "wood-mid"
    ],
-   "variant": "kay-hexagon/building-site-a",
-   "thickRel": 1.64
+   "variant": "kay-hexagon/building-site-a"
   },
   {
    "kit": "kay-hexagon",
    "collection": "kay-strategy",
    "name": "building-site-b",
    "hash": "7c88d17040",
-   "kind": "build-frame",
+   "kind": "set",
    "size": "l",
    "wdh": [
     1.839,
@@ -157559,15 +157578,14 @@
     "wood-dark",
     "wood-mid"
    ],
-   "variant": "kay-hexagon/building-site-a",
-   "thickRel": 1.47
+   "variant": "kay-hexagon/building-site-a"
   },
   {
    "kit": "kay-hexagon",
    "collection": "kay-strategy",
    "name": "building-site-c",
    "hash": "8ae5773d92",
-   "kind": "build-frame",
+   "kind": "set",
    "size": "l",
    "wdh": [
     2.09,
@@ -157611,8 +157629,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "variant": "kay-hexagon/building-site-a",
-   "thickRel": 1.77
+   "variant": "kay-hexagon/building-site-a"
   },
   {
    "kit": "kay-hexagon",
@@ -158998,7 +159015,7 @@
    "collection": "kay-strategy",
    "name": "ladder",
    "hash": "936d4bd63e",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.456,
@@ -159281,7 +159298,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.86
+   "thickRel": 1.87
   },
   {
    "kit": "kay-hexagon",
@@ -161486,7 +161503,7 @@
     "textile-cloth-dark"
    ],
    "variant": "kay-holiday/bell",
-   "thickRel": 1.08
+   "thickRel": 1.09
   },
   {
    "kit": "kay-holiday",
@@ -161532,7 +161549,7 @@
     "textile-cloth-dark"
    ],
    "variant": "kay-holiday/bell",
-   "thickRel": 0.88
+   "thickRel": 0.89
   },
   {
    "kit": "kay-holiday",
@@ -161573,7 +161590,7 @@
     "metal-gold"
    ],
    "variant": "kay-holiday/bell",
-   "thickRel": 1.07
+   "thickRel": 1.08
   },
   {
    "kit": "kay-holiday",
@@ -163643,7 +163660,7 @@
     "special-food",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.76
   },
   {
    "kit": "kay-minigame",
@@ -163693,7 +163710,7 @@
    "collection": "kay-play",
    "name": "barrier-ladder",
    "hash": "6c0d67e942",
-   "kind": "build-ladder-steel",
+   "kind": "infra-ladder-steel",
    "size": "m",
    "wdh": [
     0.252,
@@ -163865,7 +163882,7 @@
    "collection": "kay-play",
    "name": "barrier-strut",
    "hash": "d6feb02ca4",
-   "kind": "build-frame",
+   "kind": "infra-platform-scaffold",
    "size": "m",
    "wdh": [
     0.29,
@@ -164390,7 +164407,7 @@
    "collection": "kay-play",
    "name": "gate-large",
    "hash": "d88a947ea9",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "m",
    "wdh": [
     0.6,
@@ -164432,7 +164449,7 @@
    "collection": "kay-play",
    "name": "gate-small",
    "hash": "48b515b825",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "m",
    "wdh": [
     0.5,
@@ -168146,7 +168163,7 @@
    "collection": "kay-play",
    "name": "arch-tall",
    "hash": "c5d1c3527d",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "m",
    "wdh": [
     1.125,
@@ -168192,7 +168209,7 @@
    "collection": "kay-play",
    "name": "arch-wide",
    "hash": "46b26f2c4f",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "l",
    "wdh": [
     1.725,
@@ -168239,7 +168256,7 @@
    "collection": "kay-play",
    "name": "arch",
    "hash": "f6f0e295c5",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "m",
    "wdh": [
     1.125,
@@ -169005,7 +169022,7 @@
    "collection": "kay-play",
    "name": "frame-a",
    "hash": "9cf7135443",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.6,
@@ -169046,7 +169063,7 @@
    "collection": "kay-play",
    "name": "frame-b",
    "hash": "3544cad7a9",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.6,
@@ -169088,7 +169105,7 @@
    "collection": "kay-play",
    "name": "frame-c",
    "hash": "a29904982e",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.548,
@@ -170024,7 +170041,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/platform-arrow-2x2",
-   "thickRel": 2.79
+   "thickRel": 3
   },
   {
    "kit": "kay-platformer",
@@ -170069,7 +170086,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/platform-arrow-2x2",
-   "thickRel": 1.79
+   "thickRel": 1.93
   },
   {
    "kit": "kay-platformer",
@@ -170115,7 +170132,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/railing-corner-double",
-   "thickRel": 0.63
+   "thickRel": 0.66
   },
   {
    "kit": "kay-platformer",
@@ -170163,7 +170180,7 @@
     "plastic",
     "textile-cloth-light"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.23
   },
   {
    "kit": "kay-platformer",
@@ -170209,7 +170226,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/railing-corner-double",
-   "thickRel": 0.6
+   "thickRel": 0.63
   },
   {
    "kit": "kay-platformer",
@@ -170255,7 +170272,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/railing-double",
-   "thickRel": 1.03
+   "thickRel": 1.09
   },
   {
    "kit": "kay-platformer",
@@ -170303,7 +170320,7 @@
     "plastic",
     "textile-cloth-light"
    ],
-   "thickRel": 1.9
+   "thickRel": 2.02
   },
   {
    "kit": "kay-platformer",
@@ -170349,7 +170366,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/railing-double",
-   "thickRel": 0.97
+   "thickRel": 1.03
   },
   {
    "kit": "kay-platformer",
@@ -179354,7 +179371,7 @@
     "space"
    ],
    "variant": "kay-space/landingpad-large",
-   "thickRel": 1.74
+   "thickRel": 1.75
   },
   {
    "kit": "kay-space",
@@ -179996,7 +180013,7 @@
    "kit": "kay-space",
    "name": "structure-low",
    "hash": "027185bc1a",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     2.368,
@@ -180039,13 +180056,20 @@
     "space"
    ],
    "variant": "kay-space/structure-low",
-   "thickRel": 1.46
+   "thickRel": 1.45,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 2.368 over max 1.8 (infra-platform-stilt)"
+    }
+   ]
   },
   {
    "kit": "kay-space",
    "name": "structure-tall",
    "hash": "5df70c9694",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     2.368,
@@ -180088,7 +180112,14 @@
     "space"
    ],
    "variant": "kay-space/structure-low",
-   "thickRel": 1.42
+   "thickRel": 1.41,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 2.706 over max 1.8 (infra-platform-stilt)"
+    }
+   ]
   },
   {
    "kit": "kay-space",
@@ -180134,7 +180165,7 @@
    "kit": "kay-space",
    "name": "tunnel-diagonal-long-a",
    "hash": "69892d5479",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "l",
    "wdh": [
     3.977,
@@ -180184,7 +180215,7 @@
    "kit": "kay-space",
    "name": "tunnel-diagonal-long-b",
    "hash": "6032099d97",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "l",
    "wdh": [
     3.977,
@@ -180232,7 +180263,7 @@
    "kit": "kay-space",
    "name": "tunnel-diagonal-short-a",
    "hash": "c7c619c109",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.271,
@@ -180279,7 +180310,7 @@
    "kit": "kay-space",
    "name": "tunnel-diagonal-short-b",
    "hash": "dba012da90",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.271,
@@ -180324,7 +180355,7 @@
    "kit": "kay-space",
    "name": "tunnel-straight-a",
    "hash": "29bf0319b6",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "l",
    "wdh": [
     2.706,
@@ -180373,7 +180404,7 @@
    "kit": "kay-space",
    "name": "tunnel-straight-b",
    "hash": "cd8d199a93",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "l",
    "wdh": [
     2.706,
@@ -183079,7 +183110,7 @@
    "collection": "kay-rpg",
    "name": "lantern",
    "hash": "d518176a9d",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.228,
@@ -192775,7 +192806,7 @@
     "wood-light"
    ],
    "variant": "ken-castle/tower-square-mid-open",
-   "thickRel": 0.87
+   "thickRel": 0.56
   },
   {
    "kit": "ken-castle",
@@ -192819,7 +192850,7 @@
     "wood-light"
    ],
    "variant": "ken-castle/tower-square-mid-open",
-   "thickRel": 0.93
+   "thickRel": 0.6
   },
   {
    "kit": "ken-castle",
@@ -193135,7 +193166,7 @@
    "kit": "ken-cave",
    "name": "gate",
    "hash": "eb8c784d3b",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "m",
    "wdh": [
     1,
@@ -193183,7 +193214,7 @@
    "kit": "ken-cave",
    "name": "ladder",
    "hash": "5ef86e62a4",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.288,
@@ -193231,7 +193262,7 @@
    "kit": "ken-cave",
    "name": "template-floor-layer-hole",
    "hash": "63c1094705",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.014,
@@ -193269,13 +193300,13 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.88
   },
   {
    "kit": "ken-cave",
    "name": "template-floor-layer-raised",
    "hash": "3046813457",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.009,
@@ -193313,7 +193344,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.96,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -196495,7 +196526,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.09
   },
   {
    "kit": "ken-factory",
@@ -196539,7 +196570,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.24
   },
   {
    "kit": "ken-factory",
@@ -196583,7 +196614,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.24
   },
   {
    "kit": "ken-factory",
@@ -196717,7 +196748,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.31
   },
   {
    "kit": "ken-factory",
@@ -206833,7 +206864,7 @@
    "collection": "ken-mini",
    "name": "building-structure",
    "hash": "e01c11d2f5",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.197,
@@ -206870,7 +206901,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.15
   },
   {
    "kit": "ken-forest-mini",
@@ -206966,7 +206997,7 @@
    "collection": "ken-mini",
    "name": "ladder",
    "hash": "e2b3733e56",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.604,
@@ -209422,7 +209453,7 @@
     "mounted"
    ],
    "variant": "ken-furniture/hood-large",
-   "thickRel": 1.3
+   "thickRel": 1.31
   },
   {
    "kit": "ken-furniture",
@@ -213900,7 +213931,7 @@
    "collection": "ken-village",
    "name": "crypt-large-roof",
    "hash": "57729fba5c",
-   "kind": "build-module",
+   "kind": "building-finished-religious-crypt",
    "size": "l",
    "wdh": [
     1.779,
@@ -213936,6 +213967,7 @@
     "grave",
     "halloween",
     "ken",
+    "piece",
     "stone-masonry-dark",
     "stone-masonry-mid"
    ]
@@ -213995,7 +214027,7 @@
    "collection": "ken-village",
    "name": "crypt-small-roof",
    "hash": "3d1eded212",
-   "kind": "build-module",
+   "kind": "building-finished-religious-crypt",
    "size": "m",
    "wdh": [
     1.351,
@@ -214031,6 +214063,7 @@
     "grave",
     "halloween",
     "ken",
+    "piece",
     "stone-masonry-dark",
     "stone-masonry-mid"
    ]
@@ -214088,7 +214121,7 @@
    "collection": "ken-village",
    "name": "crypt-small",
    "hash": "b5db86639a",
-   "kind": "build-module",
+   "kind": "building-finished-religious-crypt",
    "size": "m",
    "wdh": [
     1.215,
@@ -214125,6 +214158,7 @@
     "grave",
     "halloween",
     "ken",
+    "piece",
     "stone-masonry-dark",
     "stone-masonry-mid"
    ],
@@ -215328,7 +215362,7 @@
    "collection": "ken-village",
    "name": "lantern-candle",
    "hash": "2d76b13543",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.216,
@@ -215379,7 +215413,7 @@
    "collection": "ken-village",
    "name": "lantern-glass",
    "hash": "b32a40edb2",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.216,
@@ -217592,7 +217626,7 @@
    "kit": "ken-holiday",
    "name": "lantern-hanging",
    "hash": "8d8d028ea2",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.223,
@@ -218481,7 +218515,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-holiday/wreath",
-   "thickRel": 0.98
+   "thickRel": 0.97
   },
   {
    "kit": "ken-holiday",
@@ -218525,7 +218559,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-holiday/wreath",
-   "thickRel": 0.98
+   "thickRel": 0.97
   },
   {
    "kit": "ken-industrial",
@@ -221359,7 +221393,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 1.29
+   "thickRel": 1.36
   },
   {
    "kit": "ken-market",
@@ -222367,7 +222401,7 @@
    "collection": "ken-mini",
    "name": "wood-structure",
    "hash": "bda8a0818f",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1,
@@ -222403,14 +222437,14 @@
     "ken",
     "wood-dark"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.12
   },
   {
    "kit": "ken-mini-dun",
    "collection": "ken-mini",
    "name": "wood-support",
    "hash": "bb22ddc6d1",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1,
@@ -222446,7 +222480,7 @@
     "ken",
     "wood-dark"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.13
   },
   {
    "kit": "ken-modular",
@@ -229892,7 +229926,7 @@
    "kit": "ken-pirate",
    "name": "structure-fence-sides",
    "hash": "0d5a95b7ae",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.75,
@@ -229934,7 +229968,7 @@
    "kit": "ken-pirate",
    "name": "structure-fence",
    "hash": "c7245fbfa0",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.75,
@@ -229970,7 +230004,7 @@
     "wood-dark"
    ],
    "variant": "ken-pirate/structure-fence-sides",
-   "thickRel": 1.04
+   "thickRel": 1.03
   },
   {
    "kit": "ken-pirate",
@@ -230109,7 +230143,7 @@
     "wood-light"
    ],
    "variant": "ken-pirate/structure-platform",
-   "thickRel": 1.22
+   "thickRel": 1.23
   },
   {
    "kit": "ken-pirate",
@@ -230162,7 +230196,7 @@
    "kit": "ken-pirate",
    "name": "structure-roof",
    "hash": "1602f66076",
-   "kind": "build-frame",
+   "kind": "building-finished-structure-canopy-shelter",
    "size": "m",
    "wdh": [
     0.926,
@@ -230200,13 +230234,13 @@
     "wood-light"
    ],
    "variant": "ken-pirate/structure",
-   "thickRel": 2.32
+   "thickRel": 2.65
   },
   {
    "kit": "ken-pirate",
    "name": "structure",
    "hash": "639e561e77",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.75,
@@ -230242,7 +230276,7 @@
     "wood-dark"
    ],
    "variant": "ken-pirate/structure",
-   "thickRel": 1.06
+   "thickRel": 1.05
   },
   {
    "kit": "ken-pirate",
@@ -231633,7 +231667,7 @@
    "collection": "ken-mini",
    "name": "ladder-broken",
    "hash": "c6b5d067a8",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.598,
@@ -231680,7 +231714,7 @@
    "collection": "ken-mini",
    "name": "ladder-long",
    "hash": "1e4814accf",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "l",
    "wdh": [
     0.598,
@@ -231725,7 +231759,7 @@
    "collection": "ken-mini",
    "name": "ladder",
    "hash": "2f43724e84",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.598,
@@ -231909,7 +231943,7 @@
     "wood-light"
    ],
    "variant": "ken-platformer/platform",
-   "thickRel": 0.94
+   "thickRel": 0.95
   },
   {
    "kit": "ken-platformer",
@@ -232775,7 +232809,7 @@
    "collection": "ken-mini",
    "name": "ladder-top",
    "hash": "2ddd49654a",
-   "kind": "build-ladder-steel",
+   "kind": "infra-ladder-steel",
    "size": "m",
    "wdh": [
     0.502,
@@ -232817,7 +232851,7 @@
    "collection": "ken-mini",
    "name": "ladder",
    "hash": "09ff6e5454",
-   "kind": "build-ladder-steel",
+   "kind": "infra-ladder-steel",
    "size": "m",
    "wdh": [
     0.552,
@@ -234788,7 +234822,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 3.53
+   "thickRel": 3.63
   },
   {
    "kit": "ken-racing",
@@ -235450,7 +235484,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 2.02,
+   "thickRel": 2.03,
    "lint": [
     {
      "level": "warning",
@@ -235557,7 +235591,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.89
+   "thickRel": 1.9
   },
   {
    "kit": "ken-racing",
@@ -235651,7 +235685,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 2.02
+   "thickRel": 2.03
   },
   {
    "kit": "ken-racing",
@@ -236788,7 +236822,7 @@
     "plastic"
    ],
    "variant": "ken-racing/rail",
-   "thickRel": 1.19
+   "thickRel": 1.26
   },
   {
    "kit": "ken-racing",
@@ -236830,7 +236864,7 @@
     "plastic"
    ],
    "variant": "ken-racing/rail",
-   "thickRel": 2.03
+   "thickRel": 2.15
   },
   {
    "kit": "ken-racing",
@@ -237504,7 +237538,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 1.97
+   "thickRel": 2.03
   },
   {
    "kit": "ken-roads",
@@ -240546,7 +240580,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.3
   },
   {
    "kit": "ken-skate",
@@ -241826,14 +241860,14 @@
     "ken",
     "wood-dark"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.03
   },
   {
    "kit": "ken-skate",
    "collection": "ken-mini",
    "name": "structure-wood",
    "hash": "53e5724314",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.997,
@@ -241868,7 +241902,7 @@
     "ken",
     "wood-dark"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.82
   },
   {
    "kit": "ken-space",
@@ -242054,7 +242088,7 @@
    "kit": "ken-space",
    "name": "corridor-corner-round-window",
    "hash": "04e9743f52",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.002,
@@ -242105,7 +242139,7 @@
    "kit": "ken-space",
    "name": "corridor-corner-round",
    "hash": "64d95633c1",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.002,
@@ -242153,7 +242187,7 @@
    "kit": "ken-space",
    "name": "corridor-corner",
    "hash": "0b84c0c713",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.002,
@@ -242201,7 +242235,7 @@
    "kit": "ken-space",
    "name": "corridor-cross",
    "hash": "e63aa71b25",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.002,
@@ -242249,7 +242283,7 @@
    "kit": "ken-space",
    "name": "corridor-detailed",
    "hash": "c456ac263c",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1,
@@ -242298,7 +242332,7 @@
    "kit": "ken-space",
    "name": "corridor-end",
    "hash": "5758313410",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.002,
@@ -242348,7 +242382,7 @@
    "kit": "ken-space",
    "name": "corridor-open",
    "hash": "f40174b077",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.002,
@@ -242438,7 +242472,7 @@
    "kit": "ken-space",
    "name": "corridor-split",
    "hash": "3867756a2a",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.002,
@@ -242586,7 +242620,7 @@
    "kit": "ken-space",
    "name": "corridor-window-closed",
    "hash": "c37f46415c",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.002,
@@ -242638,7 +242672,7 @@
    "kit": "ken-space",
    "name": "corridor-window",
    "hash": "d0066c587c",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.002,
@@ -242690,7 +242724,7 @@
    "kit": "ken-space",
    "name": "corridor",
    "hash": "dfe5c5c29f",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.002,
@@ -244818,7 +244852,7 @@
     "space"
    ],
    "variant": "ken-space/platform-high",
-   "thickRel": 0.88
+   "thickRel": 0.95
   },
   {
    "kit": "ken-space",
@@ -244867,7 +244901,7 @@
     "space"
    ],
    "variant": "ken-space/platform-high",
-   "thickRel": 0.95
+   "thickRel": 1.03
   },
   {
    "kit": "ken-space",
@@ -244911,7 +244945,7 @@
     "space"
    ],
    "variant": "ken-space/rail",
-   "thickRel": 0.39
+   "thickRel": 0.42
   },
   {
    "kit": "ken-space",
@@ -244955,7 +244989,7 @@
     "space"
    ],
    "variant": "ken-space/rail",
-   "thickRel": 1.03
+   "thickRel": 1.09
   },
   {
    "kit": "ken-space",
@@ -245875,7 +245909,7 @@
    "kit": "ken-space",
    "name": "structure-closed",
    "hash": "deb5de76a7",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     1.002,
@@ -245931,7 +245965,7 @@
    "kit": "ken-space",
    "name": "structure-detailed",
    "hash": "da72c5f6c0",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     1.002,
@@ -245974,13 +246008,13 @@
     "space"
    ],
    "variant": "ken-space/structure",
-   "thickRel": 1.24
+   "thickRel": 1.23
   },
   {
    "kit": "ken-space",
    "name": "structure-diagonal",
    "hash": "49fae95d56",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     1.002,
@@ -246023,13 +246057,13 @@
     "space"
    ],
    "variant": "ken-space/structure",
-   "thickRel": 1.2
+   "thickRel": 1.19
   },
   {
    "kit": "ken-space",
    "name": "structure",
    "hash": "8274e6acc3",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
     1.002,
@@ -246069,13 +246103,13 @@
     "space"
    ],
    "variant": "ken-space/structure",
-   "thickRel": 1.23
+   "thickRel": 1.22
   },
   {
    "kit": "ken-space",
    "name": "supports-high",
    "hash": "1cdd7e15a5",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.827,
@@ -246116,13 +246150,13 @@
     "space"
    ],
    "variant": "ken-space/supports-high",
-   "thickRel": 1.19
+   "thickRel": 1.18
   },
   {
    "kit": "ken-space",
    "name": "supports-low",
    "hash": "bacf150f4f",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.827,
@@ -246163,7 +246197,7 @@
     "space"
    ],
    "variant": "ken-space/supports-high",
-   "thickRel": 1.02
+   "thickRel": 1.01
   },
   {
    "kit": "ken-space",
@@ -246540,7 +246574,7 @@
     "space"
    ],
    "variant": "ken-station/balcony-rail",
-   "thickRel": 2.42
+   "thickRel": 2.57
   },
   {
    "kit": "ken-station",
@@ -246586,7 +246620,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.97
   },
   {
    "kit": "ken-station",
@@ -246633,7 +246667,7 @@
     "space"
    ],
    "variant": "ken-station/balcony-rail",
-   "thickRel": 1.07
+   "thickRel": 1.13
   },
   {
    "kit": "ken-station",
@@ -247902,7 +247936,7 @@
     "space"
    ],
    "variant": "ken-station/rail",
-   "thickRel": 0.9
+   "thickRel": 0.96
   },
   {
    "kit": "ken-station",
@@ -247948,7 +247982,7 @@
     "space"
    ],
    "variant": "ken-station/rail",
-   "thickRel": 1.31
+   "thickRel": 1.38
   },
   {
    "kit": "ken-station",
@@ -248472,7 +248506,7 @@
    "kit": "ken-station",
    "name": "structure-barrier-high",
    "hash": "814f62cf94",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1,
@@ -248516,13 +248550,13 @@
     "space"
    ],
    "variant": "ken-station/structure",
-   "thickRel": 1.08
+   "thickRel": 1.07
   },
   {
    "kit": "ken-station",
    "name": "structure-barrier",
    "hash": "311545fdc3",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1,
@@ -248566,13 +248600,13 @@
     "space"
    ],
    "variant": "ken-station/structure",
-   "thickRel": 1.01
+   "thickRel": 1
   },
   {
    "kit": "ken-station",
    "name": "structure-panel",
    "hash": "5f36ff0a2a",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.85,
@@ -248615,7 +248649,7 @@
    "kit": "ken-station",
    "name": "structure",
    "hash": "74f41e58b0",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1,
@@ -248655,7 +248689,7 @@
     "space"
    ],
    "variant": "ken-station/structure",
-   "thickRel": 0.94
+   "thickRel": 0.93
   },
   {
    "kit": "ken-station",
@@ -252960,7 +252994,7 @@
    "kit": "ken-survival",
    "name": "structure-canvas",
    "hash": "46bb2b1a84",
-   "kind": "build-frame",
+   "kind": "building-finished-structure-canopy-shelter",
    "size": "m",
    "wdh": [
     1.003,
@@ -253000,12 +253034,12 @@
     "wood-dark"
    ],
    "variant": "ken-survival/structure-canvas",
-   "thickRel": 0.85,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.012"
+     "text": "G27 minWall 0.0064 wants min 0.026"
     }
    ]
   },
@@ -253013,7 +253047,7 @@
    "kit": "ken-survival",
    "name": "structure-floor",
    "hash": "b8f66d4a39",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.003,
@@ -253052,7 +253086,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.52
+   "thickRel": 1.51
   },
   {
    "kit": "ken-survival",
@@ -253101,7 +253135,7 @@
    "kit": "ken-survival",
    "name": "structure-metal-floor",
    "hash": "53f4621d33",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1,
@@ -253140,7 +253174,7 @@
     "metal-iron-mid"
    ],
    "variant": "ken-survival/structure-metal",
-   "thickRel": 2,
+   "thickRel": 1.99,
    "lint": [
     {
      "level": "warning",
@@ -253153,7 +253187,7 @@
    "kit": "ken-survival",
    "name": "structure-metal-roof",
    "hash": "cb1227b3f9",
-   "kind": "build-frame",
+   "kind": "building-finished-structure-canopy-shelter",
    "size": "m",
    "wdh": [
     1,
@@ -253193,7 +253227,7 @@
     "metal-iron-mid"
    ],
    "variant": "ken-survival/structure-metal",
-   "thickRel": 1.21
+   "thickRel": 1.38
   },
   {
    "kit": "ken-survival",
@@ -253242,7 +253276,7 @@
    "kit": "ken-survival",
    "name": "structure-metal",
    "hash": "3c2a91c662",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1,
@@ -253282,13 +253316,13 @@
     "metal-iron-mid"
    ],
    "variant": "ken-survival/structure-metal",
-   "thickRel": 0.99
+   "thickRel": 0.98
   },
   {
    "kit": "ken-survival",
    "name": "structure-roof",
    "hash": "66568c7555",
-   "kind": "build-frame",
+   "kind": "building-finished-structure-canopy-shelter",
    "size": "l",
    "wdh": [
     1,
@@ -253328,13 +253362,13 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.45
   },
   {
    "kit": "ken-survival",
    "name": "structure",
    "hash": "c05192274c",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.003,
@@ -253371,7 +253405,7 @@
     "wood-dark"
    ],
    "variant": "ken-survival/structure-canvas",
-   "thickRel": 0.88
+   "thickRel": 0.87
   },
   {
    "kit": "ken-survival",
@@ -254330,7 +254364,7 @@
    "collection": "ken-village",
    "name": "balcony-wall-fence",
    "hash": "ea8ef86c93",
-   "kind": "build-frame",
+   "kind": "infra-barrier-railing",
    "size": "m",
    "wdh": [
     1,
@@ -254368,14 +254402,24 @@
     "wood-light"
    ],
    "variant": "ken-town/balcony-wall",
-   "thickRel": 0.8
+   "thickRel": 0.5,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0249 wants min 0.026"
+    }
+   ],
+   "mark": [
+    "centered"
+   ]
   },
   {
    "kit": "ken-town",
    "collection": "ken-village",
    "name": "balcony-wall",
    "hash": "350c75ff43",
-   "kind": "build-frame",
+   "kind": "infra-barrier-railing",
    "size": "m",
    "wdh": [
     1,
@@ -254410,7 +254454,10 @@
     "wood-dark"
    ],
    "variant": "ken-town/balcony-wall",
-   "thickRel": 0.79
+   "thickRel": 0.49,
+   "mark": [
+    "centered"
+   ]
   },
   {
    "kit": "ken-town",
@@ -264150,7 +264197,7 @@
     "sailing"
    ],
    "variant": "ken-water/gate",
-   "thickRel": 1.05,
+   "thickRel": 1.14,
    "lint": [
     {
      "level": "warning",
@@ -264202,7 +264249,7 @@
     "sailing"
    ],
    "variant": "ken-water/gate",
-   "thickRel": 1.05,
+   "thickRel": 1.14,
    "lint": [
     {
      "level": "warning",
@@ -268557,7 +268604,7 @@
      }
     }
    ],
-   "thickRel": 0.73,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -268616,7 +268663,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/barrier-c",
-   "thickRel": 0.69
+   "thickRel": 0.71
   },
   {
    "kit": "lpa-construction",
@@ -269942,7 +269989,7 @@
    "kit": "lpa-construction",
    "name": "ladder-a",
    "hash": "c0ec3ef0d6",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.258,
@@ -270054,7 +270101,7 @@
    "kit": "lpa-construction",
    "name": "ladder-c",
    "hash": "8986b5ac91",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.264,
@@ -270574,7 +270621,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 2.04
+   "thickRel": 2.05
   },
   {
    "kit": "lpa-construction",
@@ -270757,7 +270804,7 @@
    "kit": "lpa-construction",
    "name": "scaffolding-a",
    "hash": "550f3a4fbc",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-scaffold",
    "size": "l",
    "wdh": [
     1.5,
@@ -270796,13 +270843,13 @@
     "wood-light"
    ],
    "variant": "lpa-construction/scaffolding-a",
-   "thickRel": 1.4
+   "thickRel": 1.2
   },
   {
    "kit": "lpa-construction",
    "name": "scaffolding-b",
    "hash": "c73ab9b0be",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-scaffold",
    "size": "l",
    "wdh": [
     1.5,
@@ -270841,7 +270888,7 @@
     "wood-light"
    ],
    "variant": "lpa-construction/scaffolding-a",
-   "thickRel": 0.84
+   "thickRel": 0.72
   },
   {
    "kit": "lpa-construction",
@@ -271704,7 +271751,7 @@
     "wood-dark"
    ],
    "variant": "lpa-desert/awning-a",
-   "thickRel": 1
+   "thickRel": 0.94
   },
   {
    "kit": "lpa-desert",
@@ -271748,7 +271795,7 @@
     "wood-dark"
    ],
    "variant": "lpa-desert/awning-a",
-   "thickRel": 1.3
+   "thickRel": 1.23
   },
   {
    "kit": "lpa-desert",
@@ -271990,7 +272037,7 @@
    "kit": "lpa-desert",
    "name": "ladder-a",
    "hash": "3b80761e00",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.353,
@@ -272042,7 +272089,7 @@
    "kit": "lpa-desert",
    "name": "ladder-b",
    "hash": "db66e64d65",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.302,
@@ -274343,7 +274390,7 @@
      }
     }
    ],
-   "thickRel": 1.82,
+   "thickRel": 1.83,
    "lint": [
     {
      "level": "error",
@@ -274968,7 +275015,7 @@
    "kit": "lpa-home",
    "name": "ladder",
    "hash": "02ac5ab6ba",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.402,
@@ -275621,7 +275668,7 @@
     "mounted"
    ],
    "variant": "lpa-home/radiator-a",
-   "thickRel": 1.02
+   "thickRel": 1.03
   },
   {
    "kit": "lpa-home",
@@ -276900,7 +276947,7 @@
     "special-emissive",
     "wood-mid"
    ],
-   "thickRel": 1.4
+   "thickRel": 1.48
   },
   {
    "kit": "lpa-home",
@@ -280368,7 +280415,7 @@
     "wood-light"
    ],
    "variant": "lpa-west/balcony-with-railing-a",
-   "thickRel": 1.14,
+   "thickRel": 1.15,
    "lint": [
     {
      "level": "warning",
@@ -280421,7 +280468,7 @@
     "wood-light"
    ],
    "variant": "lpa-west/balcony-with-railing-a",
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "lpa-west",
@@ -280513,7 +280560,7 @@
     "wood-light"
    ],
    "variant": "lpa-west/balcony-with-railing-a",
-   "thickRel": 0.67
+   "thickRel": 0.68
   },
   {
    "kit": "lpa-west",
@@ -280650,7 +280697,7 @@
     "wood-light"
    ],
    "variant": "lpa-west/balcony-with-railing-a",
-   "thickRel": 0.63
+   "thickRel": 0.64
   },
   {
    "kit": "lpa-west",
@@ -282812,7 +282859,7 @@
     "textile-rope",
     "wood-mid"
    ],
-   "thickRel": 0.51,
+   "thickRel": 0.52,
    "lint": [
     {
      "level": "warning",
@@ -283659,7 +283706,7 @@
    "kit": "lpa-west",
    "name": "ladder",
    "hash": "7eeea2738b",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.311,
@@ -283699,7 +283746,7 @@
    "kit": "lpa-west",
    "name": "lantern",
    "hash": "74e1f63489",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.153,
@@ -288346,7 +288393,7 @@
     "m3",
     "metal-gold"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.24
   },
   {
    "kit": "m3-base",
@@ -296292,7 +296339,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 5.94
+   "thickRel": 5.96
   },
   {
    "kit": "m3-base",
@@ -299862,7 +299909,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 2.3
+   "thickRel": 2.25
   },
   {
    "kit": "m3-base",
@@ -301213,7 +301260,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.98
   },
   {
    "kit": "m3-base",
@@ -302114,7 +302161,7 @@
      }
     }
    ],
-   "thickRel": 0.67,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "warning",
@@ -302845,7 +302892,7 @@
     "special-emissive",
     "wax"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.29
   },
   {
    "kit": "m3-base",
@@ -309588,7 +309635,7 @@
      }
     }
    ],
-   "thickRel": 0.82,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "warning",
@@ -309640,7 +309687,7 @@
     "special-emissive"
    ],
    "variant": "m3-base/outdoor-wall-light",
-   "thickRel": 0.82
+   "thickRel": 0.87
   },
   {
    "kit": "m3-base",
@@ -309816,7 +309863,7 @@
    "kit": "m3-base",
    "name": "pagoda-arch",
    "hash": "c825fb4935",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "l",
    "wdh": [
     1.237,
@@ -311368,7 +311415,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 1.13,
+   "thickRel": 1.2,
    "lint": [
     {
      "level": "error",
@@ -311750,7 +311797,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "m3-base",
@@ -312529,7 +312576,7 @@
    "kit": "m3-base",
    "name": "pool-ladder-01",
    "hash": "6d001c17fc",
-   "kind": "build-ladder-steel",
+   "kind": "infra-ladder-steel",
    "size": "m",
    "wdh": [
     0.289,
@@ -312577,7 +312624,7 @@
    "kit": "m3-base",
    "name": "pool-ladder-02",
    "hash": "fccec44cf7",
-   "kind": "build-ladder-steel",
+   "kind": "infra-ladder-steel",
    "size": "m",
    "wdh": [
     0.3,
@@ -319636,7 +319683,7 @@
    "kit": "m3-base",
    "name": "steel-ladder",
    "hash": "a401173b38",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.293,
@@ -320009,7 +320056,7 @@
    "kit": "m3-base",
    "name": "stone-archway-01",
    "hash": "820653e415",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "m",
    "wdh": [
     0.766,
@@ -320049,7 +320096,7 @@
    "kit": "m3-base",
    "name": "stone-archway-02",
    "hash": "ace2b5b4d0",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "m",
    "wdh": [
     0.726,
@@ -320089,7 +320136,7 @@
    "kit": "m3-base",
    "name": "stone-archway-03",
    "hash": "3cb9150384",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "m",
    "wdh": [
     0.806,
@@ -320129,7 +320176,7 @@
    "kit": "m3-base",
    "name": "stone-archway-04",
    "hash": "cb97c6f241",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "m",
    "wdh": [
     0.717,
@@ -325293,7 +325340,7 @@
    "kit": "m3-base",
    "name": "wooden-ladder",
    "hash": "ba9fcebb79",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.357,
@@ -334542,7 +334589,7 @@
    "kit": "pm-store",
    "name": "bell-frame",
    "hash": "e1a9928e47",
-   "kind": "build-frame",
+   "kind": "gear-leisure-music-bell",
    "size": "m",
    "wdh": [
     0.819,
@@ -334582,7 +334629,19 @@
     "pm",
     "wood-dark"
    ],
-   "thickRel": 1.31
+   "thickRel": 0.45,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "longest 0.819 over max 0.8 (gear-leisure-music-bell)"
+    },
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.45 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "pm-store",
@@ -334626,7 +334685,7 @@
     "mounted",
     "pm"
    ],
-   "thickRel": 1.54
+   "thickRel": 1.55
   },
   {
    "kit": "pm-store",
@@ -335752,7 +335811,7 @@
     "pm",
     "special-emissive"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.08
   },
   {
    "kit": "pm-store",
@@ -339592,7 +339651,7 @@
    "kit": "props",
    "name": "stairs-a",
    "hash": "58926533e5",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "l",
    "wdh": [
     0.527,
@@ -341388,7 +341447,7 @@
     "qua"
    ],
    "variant": "quat-apocalypse/traffic-barrier",
-   "thickRel": 0.6
+   "thickRel": 0.62
   },
   {
    "kit": "quat-apocalypse",
@@ -341435,7 +341494,7 @@
     "qua"
    ],
    "variant": "quat-apocalypse/traffic-barrier",
-   "thickRel": 0.87
+   "thickRel": 0.89
   },
   {
    "kit": "quat-apocalypse",
@@ -341532,7 +341591,7 @@
     "qua",
     "rubber"
    ],
-   "thickRel": 1.56,
+   "thickRel": 1.61,
    "lint": [
     {
      "level": "warning",
@@ -343649,7 +343708,7 @@
    "kit": "quat-cyberpunk",
    "name": "light-square",
    "hash": "fa17bcf1e3",
-   "kind": "build-lantern",
+   "kind": "decor-light",
    "size": "s",
    "wdh": [
     0.19,
@@ -343689,7 +343748,7 @@
     "qua",
     "special-emissive"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.24
   },
   {
    "kit": "quat-cyberpunk",
@@ -344209,7 +344268,7 @@
     "metal-iron-dark",
     "qua"
    ],
-   "thickRel": 3.44,
+   "thickRel": 3.64,
    "lint": [
     {
      "level": "warning",
@@ -345323,7 +345382,7 @@
    "collection": "quat-dun",
    "name": "arch",
    "hash": "17d5e17487",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "l",
    "wdh": [
     2,
@@ -361363,7 +361422,7 @@
     "metal-gold",
     "qua"
    ],
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "quat-medieval",
@@ -365067,7 +365126,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.92
   },
   {
    "kit": "quat-megakit",
@@ -365109,7 +365168,7 @@
     "space"
    ],
    "variant": "quat-megakit/rail-round-big",
-   "thickRel": 0.37
+   "thickRel": 0.39
   },
   {
    "kit": "quat-megakit",
@@ -365151,7 +365210,7 @@
     "space"
    ],
    "variant": "quat-megakit/rail-round-big",
-   "thickRel": 0.48
+   "thickRel": 0.51
   },
   {
    "kit": "quat-megakit",
@@ -373074,7 +373133,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.29
+   "thickRel": 1.27
   },
   {
    "kit": "quat-props",
@@ -374150,7 +374209,7 @@
    "kit": "quat-props",
    "name": "lantern-wall",
    "hash": "60f8c29782",
-   "kind": "build-lantern",
+   "kind": "building-fixed-walllamp",
    "size": "s",
    "wdh": [
     0.199,
@@ -374184,18 +374243,12 @@
    ],
    "tags": [
     "metal-iron-mid",
+    "modern",
     "mounted",
     "qua",
     "special-emissive"
    ],
-   "thickRel": 0.4,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.4 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.63
   },
   {
    "kit": "quat-props",
@@ -379824,7 +379877,7 @@
    "kit": "quat-ruins",
    "name": "arch-gothic-round",
    "hash": "fcd60e7066",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "l",
    "wdh": [
     1.546,
@@ -379871,7 +379924,7 @@
    "kit": "quat-ruins",
    "name": "arch-gothic",
    "hash": "5f08cd010b",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "l",
    "wdh": [
     1.546,
@@ -379912,7 +379965,7 @@
    "kit": "quat-ruins",
    "name": "arch-round-round",
    "hash": "0248011d34",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "l",
    "wdh": [
     1.546,
@@ -379959,7 +380012,7 @@
    "kit": "quat-ruins",
    "name": "arch-round",
    "hash": "6f86ae470f",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "l",
    "wdh": [
     1.546,
@@ -383280,7 +383333,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.07,
+   "thickRel": 1.15,
    "lint": [
     {
      "level": "warning",
@@ -387329,7 +387382,7 @@
    "kit": "quat-space",
    "name": "connector",
    "hash": "c72ffd2b45",
-   "kind": "build-corridor",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     0.741,
@@ -387723,7 +387776,7 @@
    "kit": "quat-space",
    "name": "house-support",
    "hash": "6ed4f2ec53",
-   "kind": "build-frame",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     0.788,
@@ -401361,7 +401414,7 @@
     "rey",
     "wood-mid"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.81
   },
   {
    "kit": "rey-studio",
@@ -403248,7 +403301,7 @@
    "kit": "rgp-asia",
    "name": "ladder",
    "hash": "dd12434193",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "l",
    "wdh": [
     0.408,
@@ -403332,7 +403385,7 @@
     "textile-rope"
    ],
    "variant": "rgp-asia/lantern-paper-a",
-   "thickRel": 1.13,
+   "thickRel": 1.11,
    "lint": [
     {
      "level": "warning",
@@ -403384,7 +403437,7 @@
     "textile-rope"
    ],
    "variant": "rgp-asia/lantern-paper-a",
-   "thickRel": 1.47,
+   "thickRel": 1.44,
    "lint": [
     {
      "level": "warning",
@@ -403728,7 +403781,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.7,
    "lint": [
     {
      "level": "warning",
@@ -403777,7 +403830,7 @@
     "stone-masonry-mid"
    ],
    "variant": "rgp-asia/platform-stone",
-   "thickRel": 1.27
+   "thickRel": 1.28
   },
   {
    "kit": "rgp-asia",
@@ -408731,7 +408784,7 @@
     "textile-rope"
    ],
    "variant": "rgp-medieval/drying-rack-a",
-   "thickRel": 0.85
+   "thickRel": 0.55
   },
   {
    "kit": "rgp-medieval",
@@ -408776,7 +408829,7 @@
     "textile-rope"
    ],
    "variant": "rgp-medieval/drying-rack-a",
-   "thickRel": 0.96
+   "thickRel": 0.62
   },
   {
    "kit": "rgp-medieval",
@@ -410308,7 +410361,7 @@
    "collection": "rgp",
    "name": "ladder-long",
    "hash": "6628087769",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "l",
    "wdh": [
     0.554,
@@ -411508,7 +411561,7 @@
    "collection": "rgp",
    "name": "platform-1",
    "hash": "f6b7956f8c",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.065,
@@ -411546,14 +411599,14 @@
     "wood-mid"
    ],
    "variant": "rgp-medieval/platform-1",
-   "thickRel": 1.15
+   "thickRel": 1.03
   },
   {
    "kit": "rgp-medieval",
    "collection": "rgp",
    "name": "platform-2",
    "hash": "e96defa878",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.065,
@@ -411591,14 +411644,14 @@
     "wood-mid"
    ],
    "variant": "rgp-medieval/platform-1",
-   "thickRel": 1.17
+   "thickRel": 1.04
   },
   {
    "kit": "rgp-medieval",
    "collection": "rgp",
    "name": "platform-3",
    "hash": "5e65442415",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.065,
@@ -411636,14 +411689,14 @@
     "wood-mid"
    ],
    "variant": "rgp-medieval/platform-1",
-   "thickRel": 1.13
+   "thickRel": 1.01
   },
   {
    "kit": "rgp-medieval",
    "collection": "rgp",
    "name": "platform-stairs",
    "hash": "9b3d6ead42",
-   "kind": "build-frame-scaffold",
+   "kind": "infra-platform-stilt",
    "size": "m",
    "wdh": [
     1.055,
@@ -411680,7 +411733,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.1
+   "thickRel": 0.98
   },
   {
    "kit": "rgp-medieval",
@@ -411725,7 +411778,7 @@
     "wood-light"
    ],
    "variant": "rgp-medieval/porch-2-a",
-   "thickRel": 1.27,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "warning",
@@ -411774,7 +411827,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/porch-2-a",
-   "thickRel": 1,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -411827,7 +411880,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/porch-5-a",
-   "thickRel": 1,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -411879,7 +411932,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/porch-5-a",
-   "thickRel": 0.9,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "warning",
@@ -411933,7 +411986,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.93,
+   "thickRel": 0.88,
    "lint": [
     {
      "level": "warning",
@@ -414104,7 +414157,7 @@
     "wood-light"
    ],
    "variant": "rgp-medieval/stakes-a",
-   "thickRel": 0.44,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
@@ -414156,7 +414209,7 @@
     "wood-light"
    ],
    "variant": "rgp-medieval/stakes-a",
-   "thickRel": 0.54,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "warning",
@@ -418822,7 +418875,7 @@
    "kit": "rgs-proto",
    "name": "ladder",
    "hash": "5559062c35",
-   "kind": "build-ladder",
+   "kind": "infra-ladder",
    "size": "m",
    "wdh": [
     0.6,
@@ -418933,7 +418986,7 @@
     "wood-mid"
    ],
    "variant": "rgs-proto/railing",
-   "thickRel": 0.46
+   "thickRel": 0.49
   },
   {
    "kit": "rgs-proto",
@@ -418973,7 +419026,7 @@
     "wood-mid"
    ],
    "variant": "rgs-proto/railing",
-   "thickRel": 1.84
+   "thickRel": 1.95
   },
   {
    "kit": "rgs-proto",
@@ -422757,7 +422810,7 @@
     "sq",
     "wood-mid"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.22
   },
   {
    "kit": "sq-cards",
@@ -423003,7 +423056,7 @@
     "wood-dark"
    ],
    "variant": "sq-cards/play-table",
-   "thickRel": 0.82
+   "thickRel": 0.83
   },
   {
    "kit": "sq-cards",
@@ -423804,7 +423857,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.81
   },
   {
    "kit": "sq-casino",
@@ -423894,7 +423947,7 @@
     "metal-gold",
     "sq"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.89
   },
   {
    "kit": "sq-casino",
@@ -423996,7 +424049,7 @@
     "textile-cloth-light",
     "wood-dark"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.98
   },
   {
    "kit": "sq-casino",
@@ -424609,7 +424662,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.91,
+   "thickRel": 1.92,
    "lint": [
     {
      "level": "warning",
@@ -425014,7 +425067,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "sq-gym",
@@ -425059,7 +425112,7 @@
     "sq",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.75
+   "thickRel": 2.77
   },
   {
    "kit": "sq-gym",
@@ -426263,7 +426316,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.09
+   "thickRel": 0.98
   },
   {
    "kit": "sq-pool",
@@ -426310,7 +426363,7 @@
     "sq"
    ],
    "specialBand": "5,2",
-   "thickRel": 2.03,
+   "thickRel": 2.05,
    "lint": [
     {
      "level": "warning",
@@ -426652,7 +426705,7 @@
    "collection": "sq-props",
    "name": "pool-ladder",
    "hash": "14bdc509d2",
-   "kind": "build-ladder-steel",
+   "kind": "infra-ladder-steel",
    "size": "m",
    "wdh": [
     0.379,
@@ -439772,7 +439825,7 @@
    "kit": "styloo-school",
    "name": "cafeteria-room",
    "hash": "72fc48f47b",
-   "kind": "build-module",
+   "kind": "building-finished-work-commercial",
    "size": "l",
    "wdh": [
     5.015,
@@ -439805,17 +439858,10 @@
     "#dbd0b5"
    ],
    "tags": [
+    "piece",
     "stone-masonry-light",
     "sty",
     "wood-light"
-   ],
-   "thickRel": 0.44,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
-    }
    ]
   },
   {
@@ -441333,7 +441379,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 0.82,
+   "thickRel": 0.81,
    "lint": [
     {
      "level": "warning",
@@ -450668,7 +450714,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.97
+   "thickRel": 3
   },
   {
    "kit": "taalei-kit",
@@ -462407,7 +462453,7 @@
    "kit": "western",
    "name": "lantern",
    "hash": "cc202c69db",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.231,
@@ -462502,7 +462548,7 @@
      }
     }
    ],
-   "thickRel": 1,
+   "thickRel": 1.01,
    "lint": [
     {
      "level": "warning",
@@ -462595,7 +462641,7 @@
     "rubber",
     "wood-dark"
    ],
-   "thickRel": 1.45,
+   "thickRel": 1.46,
    "lint": [
     {
      "level": "warning",
@@ -463272,7 +463318,7 @@
     "metal-gold",
     "wizp"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.14
   },
   {
    "kit": "wizp-asia",
@@ -463711,7 +463757,7 @@
     "wood-dark"
    ],
    "variant": "wizp-asia/drum",
-   "thickRel": 1.54
+   "thickRel": 1.55
   },
   {
    "kit": "wizp-asia",
@@ -466030,7 +466076,7 @@
     "wizp"
    ],
    "variant": "wizp-asia/platform-stone",
-   "thickRel": 1.26
+   "thickRel": 1.27
   },
   {
    "kit": "wizp-asia",
@@ -468533,7 +468579,7 @@
    "collection": "wizp-grave",
    "name": "arch-stone",
    "hash": "22ff3ec97d",
-   "kind": "build-arch",
+   "kind": "infra-barrier-gate-arch",
    "size": "l",
    "wdh": [
     2.07,
@@ -469678,7 +469724,7 @@
    "collection": "wizp-grave",
    "name": "lamppost",
    "hash": "187267f1a9",
-   "kind": "build-lantern",
+   "kind": "decor-light-lantern",
    "size": "s",
    "wdh": [
     0.231,
@@ -475786,7 +475832,7 @@
     "wizp"
    ],
    "variant": "wizp-asia/platform-stone",
-   "thickRel": 1.17
+   "thickRel": 1.18
   },
   {
    "kit": "wizp-village",
