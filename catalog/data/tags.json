@@ -19172,22 +19172,6 @@
    ]
   },
   {
-   "id": "gear-leisure-toy-game",
-   "name": "Gamble",
-   "type": "kind",
-   "description": "dice, casino chip, roulette wheel, prize wheel, wheel of fortune, chip tray, big six wheel, deck box",
-   "models": [
-    "ken-arcade/prize-wheel",
-    "sq-casino/roulette-wheel",
-    "taalei-kit/dice",
-    "taalei-kit/dice-pair",
-    "m3-base/d6-dice",
-    "m3-base/d6-rounded-dice",
-    "kay-mixed/ouija-board",
-    "sq-casino/card-spread"
-   ]
-  },
-  {
    "id": "gear-leisure-table",
    "name": "Table",
    "type": "kind",
@@ -19407,7 +19391,13 @@
     "quat-cyberpunk/computer",
     "quat-cyberpunk/computer-large",
     "quat-scifi-mod/computer",
-    "quat-scifi-mod/computer-small"
+    "quat-scifi-mod/computer-small",
+    "ken-factory/screen-small",
+    "ken-factory/screen-wide",
+    "ken-factory/screen-panel-small",
+    "ken-factory/screen-panel-flat",
+    "ken-factory/screen-panel-wide",
+    "ken-factory/screen-flat"
    ]
   },
   {
@@ -19440,14 +19430,8 @@
    "type": "kind",
    "description": "Standing or hanging display screen or monitor.",
    "models": [
-    "ken-factory/screen-flat",
     "ken-factory/screen-hanging-small",
     "ken-factory/screen-hanging-wide",
-    "ken-factory/screen-panel-flat",
-    "ken-factory/screen-panel-small",
-    "ken-factory/screen-panel-wide",
-    "ken-factory/screen-small",
-    "ken-factory/screen-wide",
     "ken-station/display-wall",
     "sq-bowling/monitor-rig",
     "sq-lab/vitals-console",
@@ -21839,6 +21823,15 @@
    "type": "kind",
    "description": "Everything inside a building: furniture, lights, bathroom, textiles, fittings.",
    "color": "#c07c8a",
+   "models": [
+    "sq-pool/changing-stall"
+   ]
+  },
+  {
+   "id": "build-interior-toilet",
+   "name": "Toilet",
+   "type": "kind",
+   "description": "",
    "models": []
   },
   {
@@ -22125,16 +22118,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary",
-   "name": "Sanitary",
-   "type": "kind",
-   "description": "Fixed bathroom fitting: toilet, bathtub, shower, washbasin, bathroom mirror, towel rail, changing stall.",
-   "models": [
-    "sq-pool/changing-stall"
-   ]
-  },
-  {
-   "id": "build-interior-sanitary-towelrail",
+   "id": "build-interior-towelrail",
    "name": "Towel rail",
    "type": "kind",
    "description": "towel rail",
@@ -22149,7 +22133,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary-toiletroll",
+   "id": "build-interior-toilet-roll",
    "name": "Toilet roll",
    "type": "kind",
    "description": "Toilet roll, a stack of rolls, or a holder with a roll.",
@@ -22178,7 +22162,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary-shower",
+   "id": "build-interior-shower",
    "name": "Shower",
    "type": "kind",
    "description": "shower, portable toilet",
@@ -22192,7 +22176,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary-mirror",
+   "id": "build-interior-mirror",
    "name": "Mirror",
    "type": "kind",
    "description": "bathroom mirror",
@@ -22209,7 +22193,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary-toilet",
+   "id": "build-interior-toilet-toilet",
    "name": "Toilet",
    "type": "kind",
    "description": "toilet, urinal",
@@ -22226,7 +22210,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary-bath",
+   "id": "build-interior-bath",
    "name": "Bath",
    "type": "kind",
    "description": "A bathtub, freestanding or built in.",
@@ -30699,7 +30683,15 @@
     "ken-proto/vehicle",
     "ken-proto/vehicle-convertible",
     "isa-playground/cart",
-    "taalei-kit/newtons-cradle"
+    "taalei-kit/newtons-cradle",
+    "sq-casino/card-spread",
+    "m3-base/d6-dice",
+    "m3-base/d6-rounded-dice",
+    "taalei-kit/dice",
+    "taalei-kit/dice-pair",
+    "kay-mixed/ouija-board",
+    "ken-arcade/prize-wheel",
+    "sq-casino/roulette-wheel"
    ]
   },
   {
@@ -37618,7 +37610,7 @@
     "gear-electronics-media",
     "gear-electronics-screen",
     "gear-combat-explosive-mine",
-    "build-interior-sanitary-shower",
+    "build-interior-shower",
     "build-interior-light-lamp-ceiling",
     "build-interior-light-lamp-floor",
     "build-interior-light-lamp-spot",

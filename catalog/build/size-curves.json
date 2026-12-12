@@ -33,13 +33,13 @@
   {
    "kit": "ken-factory",
    "n": 6,
-   "slope": -0.81,
-   "scatter": 0.038,
+   "slope": -0.712,
+   "scatter": 0.117,
    "range": [
     -0.872,
-    -0.712
+    -0.491
    ],
-   "shaky": false
+   "shaky": true
   },
   {
    "kit": "ken-station",
@@ -679,17 +679,6 @@
    "shaky": true
   },
   {
-   "kit": "sq-props",
-   "n": 30,
-   "slope": -0.381,
-   "scatter": 0.162,
-   "range": [
-    -0.418,
-    -0.342
-   ],
-   "shaky": false
-  },
-  {
    "kit": "pm-store",
    "n": 10,
    "slope": -0.379,
@@ -708,6 +697,17 @@
    "range": [
     -0.391,
     -0.363
+   ],
+   "shaky": false
+  },
+  {
+   "kit": "sq-props",
+   "n": 29,
+   "slope": -0.377,
+   "scatter": 0.162,
+   "range": [
+    -0.411,
+    -0.34
    ],
    "shaky": false
   },
@@ -1820,6 +1820,11 @@
    "reason": "too broad"
   },
   {
+   "kind": "build-interior-bath",
+   "real": 1.7,
+   "curve": true
+  },
+  {
    "kind": "build-interior-fireplace",
    "curve": false,
    "reason": "no real size"
@@ -2053,38 +2058,13 @@
    "curve": true
   },
   {
-   "kind": "build-interior-sanitary",
-   "real": 1.2,
-   "curve": true
-  },
-  {
-   "kind": "build-interior-sanitary-bath",
-   "real": 1.7,
-   "curve": true
-  },
-  {
-   "kind": "build-interior-sanitary-mirror",
+   "kind": "build-interior-mirror",
    "real": 0.6,
    "curve": true
   },
   {
-   "kind": "build-interior-sanitary-shower",
+   "kind": "build-interior-shower",
    "real": 2.1,
-   "curve": true
-  },
-  {
-   "kind": "build-interior-sanitary-toilet",
-   "real": 0.75,
-   "curve": true
-  },
-  {
-   "kind": "build-interior-sanitary-toiletroll",
-   "real": 0.11,
-   "curve": true
-  },
-  {
-   "kind": "build-interior-sanitary-towelrail",
-   "real": 0.6,
    "curve": true
   },
   {
@@ -2119,6 +2099,26 @@
    "scale": {
     "small": 0.5
    },
+   "curve": true
+  },
+  {
+   "kind": "build-interior-toilet",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "build-interior-toilet-roll",
+   "real": 0.11,
+   "curve": true
+  },
+  {
+   "kind": "build-interior-toilet-toilet",
+   "real": 0.75,
+   "curve": true
+  },
+  {
+   "kind": "build-interior-towelrail",
+   "real": 0.6,
    "curve": true
   },
   {
@@ -3414,11 +3414,6 @@
    "real": 0.3,
    "curve": false,
    "reason": "dropped"
-  },
-  {
-   "kind": "gear-leisure-toy-game",
-   "curve": false,
-   "reason": "no real size"
   },
   {
    "kind": "gear-machine",

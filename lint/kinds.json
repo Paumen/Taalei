@@ -3895,24 +3895,15 @@
         "plushie",
         "puzzle cube",
         "pacifier",
-        "sled"
-       ],
-       "children": [
-        {
-         "id": "gear-leisure-toy-game",
-         "longest.min": 0.05,
-         "longest.max": 1.2,
-         "nouns": [
-          "dice",
-          "casino chip",
-          "roulette wheel",
-          "prize wheel",
-          "wheel of fortune",
-          "chip tray",
-          "big six wheel",
-          "deck box"
-         ]
-        }
+        "sled",
+        "dice",
+        "casino chip",
+        "roulette wheel",
+        "prize wheel",
+        "wheel of fortune",
+        "chip tray",
+        "big six wheel",
+        "deck box"
        ]
       },
       {
@@ -5778,71 +5769,6 @@
        ]
       },
       {
-       "id": "build-interior-sanitary",
-       "longest.min": 0.1,
-       "longest.max": 1,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "children": [
-        {
-         "id": "build-interior-sanitary-bath",
-         "longest.min": 0.9,
-         "longest.max": 1.2,
-         "nouns": [
-          "bath",
-          "bathtub"
-         ]
-        },
-        {
-         "id": "build-interior-sanitary-toilet",
-         "longest.min": 0.35,
-         "longest.max": 0.5,
-         "nouns": [
-          "toilet",
-          "urinal"
-         ]
-        },
-        {
-         "id": "build-interior-sanitary-mirror",
-         "longest.min": 0.2,
-         "longest.max": 0.6,
-         "nouns": [
-          "bathroom mirror"
-         ]
-        },
-        {
-         "id": "build-interior-sanitary-shower",
-         "longest.min": 0.7,
-         "longest.max": 1.2,
-         "nouns": [
-          "shower",
-          "portable toilet"
-         ]
-        },
-        {
-         "id": "build-interior-sanitary-towelrail",
-         "longest.min": 0.25,
-         "longest.max": 0.5,
-         "nouns": [
-          "towel rail"
-         ]
-        },
-        {
-         "id": "build-interior-sanitary-toiletroll",
-         "longest.min": 0.1,
-         "longest.max": 0.2,
-         "thin.min": 0.005,
-         "nouns": [
-          "toilet roll",
-          "toilet paper",
-          "toilet paper holder",
-          "toilet roll holder"
-         ]
-        }
-       ]
-      },
-      {
        "id": "build-interior-furniture",
        "longest.min": 0.5,
        "longest.max": 1.2,
@@ -6257,6 +6183,84 @@
           "shower curtain"
          ]
         }
+       ]
+      },
+      {
+       "id": "build-interior-toilet",
+       "children": [
+        {
+         "id": "build-interior-toilet-toilet",
+         "longest.min": 0.35,
+         "longest.max": 0.5,
+         "band.textile-cloth": [
+          "sienna"
+         ],
+         "nouns": [
+          "toilet",
+          "urinal"
+         ]
+        },
+        {
+         "id": "build-interior-toilet-roll",
+         "longest.min": 0.1,
+         "longest.max": 0.2,
+         "thin.min": 0.005,
+         "band.textile-cloth": [
+          "sienna"
+         ],
+         "nouns": [
+          "toilet roll",
+          "toilet paper",
+          "toilet paper holder",
+          "toilet roll holder"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "build-interior-bath",
+       "longest.min": 0.9,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "nouns": [
+        "bath",
+        "bathtub"
+       ]
+      },
+      {
+       "id": "build-interior-mirror",
+       "longest.min": 0.2,
+       "longest.max": 0.6,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "nouns": [
+        "bathroom mirror"
+       ]
+      },
+      {
+       "id": "build-interior-shower",
+       "longest.min": 0.7,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "nouns": [
+        "shower",
+        "portable toilet"
+       ]
+      },
+      {
+       "id": "build-interior-towelrail",
+       "longest.min": 0.25,
+       "longest.max": 0.5,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "nouns": [
+        "towel rail"
        ]
       }
      ]
