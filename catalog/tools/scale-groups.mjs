@@ -38,19 +38,19 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['goods-container-tableware', 'goods-container-cookware', 'build-interior', 'decor', 'goods-food',
-      'build-interior-light', 'goods-raw', 'sym', 'gear', 'actor-held-utensil'],
+    branches: ['container-tableware', 'container-cookware', 'build-interior', 'decor', 'resource-food',
+      'build-interior-light', 'resource', 'sym', 'gear', 'actor-held-utensil'],
   },
-  { id: 'goods-container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['goods-container'] },
+  { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
   { id: 'infra-vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
-    branches: ['actor', 'gear-venue-target', 'gear-instrument-siege', 'gear-instrument-workshop',
-      'gear-instrument-science-scale', 'actor-held-optic', 'gear-instrument-workshop-chain', 'gear-instrument-workshop-fastener', 'gear-instrument-workshop-hook', 'gear-instrument-workshop-rope', 'build-prefab-mechanism',
-      'goods-pocket', 'sweep',
+    branches: ['actor', 'gear-venue-target', 'gear-instrument-siege', 'gear-forge',
+      'gear-instrument-science-scale', 'actor-held-optic', 'resource-materials-components', 'build-prefab-mechanism',
+      'resource-currency', 'resource-knowledge', 'resource-consumable', 'sweep',
       'gear-instrument-trap'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-machine', 'build-prefab-road', 'build-prefab-path', 'build-prefab-track', 'build-prefab-bridge', 'build-finished-structure-mine', 'build-prefab-pipe', 'gear-venue-playground',
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-machine', 'build-prefab-road', 'build-prefab-path', 'build-prefab-track', 'build-prefab-bridge', 'build-finished-structure-mine', 'resource-materials-components-plumbing-pipe', 'gear-venue-playground',
     'decor-wall-sign', 'decor-wall-banner', 'decor-standing-monument-plinth', 'decor-standing-monument-totem', 'decor-standing-monument-altar', 'decor-standing-monument-grave', 'decor-standing-monument-fountain', 'build-interior-fireplace'] },
   { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['build-prefab'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
@@ -69,17 +69,17 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['goods-container-tableware-plate', 'build-interior-textile-rug', 'build-interior-textile-mat',
+const TOP_VIEW = new Set(['container-tableware-plate', 'build-interior-textile-rug', 'build-interior-textile-mat',
   'build-prefab-floor', 'build-interior', 'env-terrain-remains', 'env-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
 const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-deadwood-branch',
-  'env-living-flora-plant-flower', 'env-living-flora-plant-grass', 'env-living-fungi', 'goods-container-bottle',
-  'goods-container-chest', 'goods-container-bucket', 'goods-food',
-  'goods-raw', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
+  'env-living-flora-plant-flower', 'env-living-flora-plant-grass', 'env-living-fungi', 'container-bottle',
+  'container-chest', 'container-bucket', 'resource-food',
+  'resource-materials-raw', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['goods-pocket-coin', 'goods-pocket-scroll', 'actor-held-key', 'goods-pocket-book', 'actor-held-utensil'];
+const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'actor-held-key', 'resource-knowledge-book', 'actor-held-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 
@@ -98,7 +98,7 @@ const SKIP = new Set([
   'quat-rpg/book-3-open', 'quat-rpg/book-4-open',
 ]);
 
-const SKIP_RULE = (m) => m.kind === 'goods-container-bottle' && /(^|-)empty$/.test(m.name);
+const SKIP_RULE = (m) => m.kind === 'container-bottle' && /(^|-)empty$/.test(m.name);
 
 const breadcrumb = (id) => [...kindAncestors(id).reverse(), id].map(kindName).join(' › ');
 

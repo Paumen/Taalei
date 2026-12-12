@@ -192,8 +192,8 @@ Rule of thumb for a model's size against real life:
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
-| `G18` | `kind:goods-container-barrel` | — | `part:side plank` | range | 8–14 |
-| `G20` | `kind:goods-container-barrel \| kind:goods-container-bucket` | — | `part:hoop` | max | 3 |
+| `G18` | `kind:container-barrel` | — | `part:side plank` | range | 8–14 |
+| `G20` | `kind:container-barrel \| kind:container-bucket` | — | `part:hoop` | max | 3 |
 
 ---
 
@@ -243,9 +243,9 @@ Parts, nouns and groups the catalogue does not record. Checked by eye.
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
-| `M10` | `kind:goods-container-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
-| `M12` | `kind:goods-container-tableware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
-| `M13` | `kind:goods-container-tableware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
+| `M10` | `kind:container-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
+| `M12` | `kind:container-tableware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M13` | `kind:container-tableware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
 | `M15` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field` | `part:handle` | is | `wood:`, `textile-cloth:` |
 | `M16` | `kind:actor-held-weapon` | `part:strap` | is | `textile-cloth:`, `leather` |
 | `M17` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field \| kind:actor-held-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
@@ -253,10 +253,10 @@ Parts, nouns and groups the catalogue does not record. Checked by eye.
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
 | `M24` | `kind:infra-vehicle-part` | `part:sail` | is | `textile-cloth:` |
 | `M25` | `kind:infra-vehicle-watercraft` | `mat:wood` | min | 2 |
-| `M28` | `kind:goods-pocket-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M28` | `kind:resource-knowledge-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
 | `M35` | `kind:build-prefab-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
-| `M38` | `kind:build-prefab-wall \| kind:build-prefab-floor \| kind:goods-raw-stone` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
+| `M38` | `kind:build-prefab-wall \| kind:build-prefab-floor \| kind:resource-materials-components-structural-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
 
 ---
 
@@ -282,16 +282,16 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
-| `B32` | `kind:goods-food` fish | model | is | `nickel`, `basalt`, `slate`, `azure`, `amber` |
-| `B35` | `kind:goods-food-vegetable & !carrot & !pumpkin` | model | is | `moss` |
-| `B37` | `kind:goods-food-grain & !wheat & !straw \| kind:goods-food-baked` | model | is | `tan`, `camel`, `chestnut` |
-| `B38` | `kind:goods-food-grain` wheat, straw | model | is | `tan` |
+| `B32` | `kind:resource-food` fish | model | is | `nickel`, `basalt`, `slate`, `azure`, `amber` |
+| `B35` | `kind:resource-food-vegetable & !carrot & !pumpkin` | model | is | `moss` |
+| `B37` | `kind:resource-food-grain & !wheat & !straw \| kind:resource-food-baked` | model | is | `tan`, `camel`, `chestnut` |
+| `B38` | `kind:resource-food-grain` wheat, straw | model | is | `tan` |
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
 | `B40` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:infra-vehicle-watercraft & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
 | `B43` | `kind:infra-vehicle-part` sails \| `kind:build-finished-structure-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
-| `B46` | `kind:goods-pocket-scroll` | `part:text` | is | `slate` |
-| `B47` | `kind:goods-pocket-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
+| `B46` | `kind:resource-knowledge-scroll` | `part:text` | is | `slate` |
+| `B47` | `kind:resource-knowledge-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
 | `B51` | `kind:env-living-flora & !kind:env-living-flora-tree \| kind:env-living-flora & kind:env-living-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
 | `B55` | `kind:env-living-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
 | `B57` | `*` | `part:dried stalk` | is | `taupe` |
@@ -314,7 +314,7 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B75` | `kind:env-living-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
 | `B76` | `kind:env-living-fauna-fish \| kind:env-living-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
 | `B77` | `kind:build-prefab-roof`, and the roof of `kind:build-finished` and `kind:build-finished-structure-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
-| `B78` | `kind:goods-container-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
+| `B78` | `kind:container-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
 
 - **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run light at the top to dark at the eave, flat pieces take one tone, faces under the roof are darkest; values in `roof-tone.mjs --help`.
 - **`B78`** — `ceramic-light` is `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna`; ranges in `ceramic.ranges` in `lint/variables.json`. Body colour by kind in `lint/kinds.json` (`band.ceramic`). `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, named after the pot and its colours (`jug-sienna`), in one `D09` group. Checked by `node lint/ceramic.mjs [ids]`.
