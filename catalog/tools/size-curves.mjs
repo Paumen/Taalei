@@ -353,7 +353,6 @@ const SIZES = {
   'building-fixed-door-single': 2.1,
   'building-fixed-door-trap': 1,
   'building-structure-floor': 3,
-  'build-frame': 2.5,
   'infra-platform-stilt': 3,
   'infra-barrier-gate-gateway': 4.5,
   'infra-barrier-gate-single': 3,
