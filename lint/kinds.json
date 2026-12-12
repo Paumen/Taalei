@@ -1127,964 +1127,10 @@
    ]
   },
   {
-   "id": "goods",
+   "id": "resource",
    "children": [
     {
-     "id": "goods-container",
-     "longest.min": 0.2,
-     "longest.max": 0.3,
-     "tpu.max": 10000,
-     "nouns": [
-      "bin"
-     ],
-     "children": [
-      {
-       "id": "goods-container-chest",
-       "high.min": 0.2,
-       "high.max": 0.6,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark",
-        "metal-gold"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark"
-        ]
-       ],
-       "scale": {
-        "small": 0.5
-       },
-       "nouns": [
-        "chest",
-        "trunk",
-        "coffer",
-        "strong box"
-       ]
-      },
-      {
-       "id": "goods-container-coffin",
-       "longest.min": 0.7,
-       "longest.max": 1,
-       "nouns": [
-        "coffin",
-        "sarcophagus"
-       ]
-      },
-      {
-       "id": "goods-container-barrel",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark",
-         "metal",
-         "plastic"
-        ]
-       ],
-       "nouns": [
-        "barrel",
-        "cask",
-        "keg",
-        "tapped barrel"
-       ],
-       "children": [
-        {
-         "id": "goods-container-barrel-metal",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "nouns": [
-          "metal barrel",
-          "oil drum",
-          "fuel barrel",
-          "chemical drum"
-         ]
-        },
-        {
-         "id": "goods-container-barrel-wood",
-         "longest.min": 0.25,
-         "longest.max": 0.7,
-         "nouns": [
-          "wooden barrel"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-container-bucket",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.012,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark",
-         "metal"
-        ]
-       ],
-       "nouns": [
-        "bucket",
-        "pail",
-        "basin"
-       ],
-       "children": [
-        {
-         "id": "goods-container-bucket-tub",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "nouns": [
-          "tub"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-container-crate",
-       "longest.min": 0.2,
-       "longest.max": 1.2,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark",
-         "paper",
-         "plastic",
-         "metal"
-        ]
-       ],
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "nouns": [
-        "crate",
-        "box",
-        "case"
-       ],
-       "children": [
-        {
-         "id": "goods-container-crate-cube",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "scale": {
-          "big": 2
-         },
-         "nouns": [
-          "cube crate",
-          "cube box"
-         ]
-        },
-        {
-         "id": "goods-container-crate-cardboard",
-         "longest.min": 0.2,
-         "longest.max": 0.9,
-         "nouns": [
-          "cardboard box",
-          "package"
-         ],
-         "children": [
-          {
-           "id": "goods-container-crate-cardboard-takeaway",
-           "longest.min": 0.15,
-           "longest.max": 0.5,
-           "nouns": [
-            "takeaway box",
-            "take-away box",
-            "pizza box",
-            "egg carton"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "goods-container-crate-ammo",
-         "longest.min": 0.35,
-         "longest.max": 0.6,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-mid",
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "nouns": [
-          "ammo box",
-          "ammo can",
-          "ammo crate"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.25,
-           "longest.max": 0.6
-          },
-          "big": 2
-         }
-        },
-        {
-         "id": "goods-container-crate-scifi",
-         "longest.min": 0.4,
-         "longest.max": 0.6,
-         "nouns": [
-          "cargo pod",
-          "supply crate",
-          "cargo canister",
-          "sci-fi crate"
-         ],
-         "scale": {
-          "small": 0.5,
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 1.2
-          }
-         }
-        },
-        {
-         "id": "goods-container-crate-produce",
-         "longest.min": 0.25,
-         "longest.max": 0.8,
-         "nouns": [
-          "produce crate",
-          "fruit crate",
-          "vegetable crate",
-          "bottle crate"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-container-present",
-       "longest.min": 0.15,
-       "longest.max": 0.45,
-       "palette.paper-sheet": [
-        "amber"
-       ],
-       "nouns": [
-        "present",
-        "gift",
-        "gift box"
-       ]
-      },
-      {
-       "id": "goods-container-bottle",
-       "longest.min": 0.1,
-       "longest.max": 0.3,
-       "thin.min": 0.005,
-       "has": [
-        [
-         "glass",
-         "ceramic",
-         "plastic"
-        ]
-       ],
-       "nouns": [
-        "bottle",
-        "flask"
-       ],
-       "children": [
-        {
-         "id": "goods-container-bottle-vial",
-         "longest.min": 0.1,
-         "longest.max": 0.4,
-         "thin.min": 0.012,
-         "scale": {
-          "big": 1.5
-         },
-         "nouns": [
-          "vial",
-          "potion"
-         ]
-        },
-        {
-         "id": "goods-container-bottle-glass",
-         "longest.min": 0.15,
-         "longest.max": 0.35,
-         "nouns": [
-          "glass bottle",
-          "wine bottle",
-          "whiskey bottle",
-          "liquor bottle",
-          "decanter",
-          "soy sauce bottle"
-         ]
-        },
-        {
-         "id": "goods-container-bottle-lab",
-         "longest.min": 0.1,
-         "longest.max": 0.25,
-         "nouns": [
-          "lab flask",
-          "conical flask",
-          "round flask",
-          "beaker"
-         ]
-        },
-        {
-         "id": "goods-container-bottle-drink",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "nouns": [
-          "water bottle",
-          "thermos",
-          "hip flask"
-         ]
-        },
-        {
-         "id": "goods-container-bottle-squeeze",
-         "longest.min": 0.1,
-         "longest.max": 0.3,
-         "nouns": [
-          "squeeze bottle",
-          "ketchup bottle",
-          "mustard bottle",
-          "sauce bottle",
-          "glue bottle"
-         ]
-        },
-        {
-         "id": "goods-container-bottle-pump",
-         "longest.min": 0.15,
-         "longest.max": 0.4,
-         "nouns": [
-          "pump bottle",
-          "soap dispenser",
-          "spray bottle",
-          "perfume bottle"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-container-trash",
-       "nouns": [],
-       "children": [
-        {
-         "id": "goods-container-trash-trashcan",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "thin.min": 0.012,
-         "scale": {
-          "small": 0.5
-         },
-         "nouns": [
-          "trashcan",
-          "trash can",
-          "litter bin"
-         ]
-        },
-        {
-         "id": "goods-container-trash-dumpster",
-         "longest.min": 0.6,
-         "longest.max": 2,
-         "nouns": [
-          "dumpster",
-          "skip"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-container-bag",
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "taupe",
-        "ivory"
-       ],
-       "nouns": [
-        "bag",
-        "suitcase",
-        "luggage"
-       ],
-       "children": [
-        {
-         "id": "goods-container-bag-sack",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "nouns": [
-          "sack",
-          "loot sack",
-          "trash bag"
-         ]
-        },
-        {
-         "id": "goods-container-bag-kit",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "nouns": [
-          "first-aid kit",
-          "health kit",
-          "med kit"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-container-pot",
-       "longest.min": 0.25,
-       "longest.max": 0.45,
-       "scale": {
-        "small": {
-         "longest.min": 0.15,
-         "longest.max": 0.25
-        },
-        "big": 2
-       },
-       "band.ceramic": [
-        "terracotta",
-        "sienna"
-       ],
-       "nouns": [
-        "pot",
-        "amphora"
-       ],
-       "children": [
-        {
-         "id": "goods-container-pot-vase",
-         "longest.min": 0.2,
-         "longest.max": 0.5,
-         "thin.min": 0.012,
-         "nouns": [
-          "vase"
-         ]
-        },
-        {
-         "id": "goods-container-pot-jar",
-         "longest.min": 0.1,
-         "longest.max": 0.25,
-         "band.ceramic": [
-          "terracotta",
-          "sienna",
-          "ivory"
-         ],
-         "nouns": [
-          "jar",
-          "canister",
-          "tin"
-         ]
-        },
-        {
-         "id": "goods-container-pot-urn",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "nouns": [
-          "urn"
-         ]
-        },
-        {
-         "id": "goods-container-pot-planter",
-         "longest.min": 0.25,
-         "longest.max": 0.7,
-         "band.ceramic": [
-          "terracotta",
-          "ivory"
-         ],
-         "nouns": [
-          "planter",
-          "flower pot",
-          "plant pot",
-          "planter box"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.1,
-           "longest.max": 0.15
-          },
-          "big": 2
-         }
-        },
-        {
-         "id": "goods-container-pot-jug",
-         "longest.min": 0.2,
-         "longest.max": 0.45,
-         "nouns": [
-          "jug",
-          "pitcher",
-          "ewer"
-         ]
-        }
-       ],
-       "thin.min": 0.005
-      },
-      {
-       "id": "goods-container-can",
-       "longest.min": 0.2,
-       "longest.max": 0.3,
-       "nouns": [
-        "can"
-       ],
-       "children": [
-        {
-         "id": "goods-container-can-wateringcan",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "nouns": [
-          "watering can"
-         ]
-        },
-        {
-         "id": "goods-container-can-gas",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "nouns": [
-          "gas can",
-          "jerrycan",
-          "fuel can"
-         ]
-        },
-        {
-         "id": "goods-container-can-soda",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "nouns": [
-          "soda can",
-          "drink can",
-          "beer can"
-         ]
-        },
-        {
-         "id": "goods-container-can-food",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "nouns": [
-          "food can",
-          "tin can",
-          "canned food"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-container-carton",
-       "longest.min": 0.1,
-       "longest.max": 0.3,
-       "nouns": [
-        "carton"
-       ],
-       "children": [
-        {
-         "id": "goods-container-carton-drink",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "nouns": [
-          "milk carton",
-          "drink carton",
-          "juice carton"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-container-cargo",
-       "longest.min": 1.8,
-       "longest.max": 2.5,
-       "scale": {
-        "small": {
-         "longest.min": 0.6,
-         "longest.max": 0.9
-        }
-       },
-       "nouns": [
-        "shipping container",
-        "cargo container"
-       ]
-      },
-      {
-       "id": "goods-container-basket",
-       "longest.min": 0.25,
-       "longest.max": 0.45,
-       "nouns": [
-        "basket"
-       ]
-      },
-      {
-       "id": "goods-container-cylinder",
-       "longest.min": 0.4,
-       "longest.max": 0.6,
-       "thin.min": 0.005,
-       "nouns": [
-        "gas cylinder",
-        "vat"
-       ],
-       "children": [
-        {
-         "id": "goods-container-cylinder-tank",
-         "longest.min": 0.15,
-         "longest.max": 0.6,
-         "nouns": [
-          "gas tank",
-          "propane tank",
-          "gas bottle",
-          "gas canister"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-container-cage",
-       "longest.min": 0.5,
-       "longest.max": 2,
-       "nouns": [
-        "cage"
-       ]
-      },
-      {
-       "id": "goods-container-trough",
-       "longest.min": 0.6,
-       "longest.max": 1,
-       "nouns": [
-        "trough"
-       ]
-      },
-      {
-       "id": "goods-container-pallet",
-       "longest.min": 0.45,
-       "longest.max": 0.6,
-       "scale": {
-        "big": 2
-       },
-       "band.wood-mid": [
-        "camel",
-        "chestnut"
-       ],
-       "nouns": [
-        "pallet",
-        "covered pallet"
-       ]
-      },
-      {
-       "id": "goods-container-safe",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "nouns": [
-        "safe"
-       ]
-      },
-      {
-       "id": "goods-container-tableware",
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory",
-        "terracotta"
-       ],
-       "children": [
-        {
-         "id": "goods-container-tableware-plate",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "has": [
-          [
-           "ceramic",
-           "metal-iron-mid",
-           "metal-iron-dark",
-           "metal-steel",
-           "wood",
-           "bark"
-          ]
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.1,
-           "longest.max": 0.2
-          }
-         },
-         "nouns": [
-          "plate",
-          "dish",
-          "saucer"
-         ],
-         "thin.min": 0.005
-        },
-        {
-         "id": "goods-container-tableware-serving",
-         "longest.min": 0.35,
-         "longest.max": 0.6,
-         "children": [
-          {
-           "id": "goods-container-tableware-serving-tray",
-           "longest.min": 0.25,
-           "longest.max": 0.45,
-           "thin.min": 0.005,
-           "nouns": [
-            "tray",
-            "platter",
-            "tea tray"
-           ]
-          },
-          {
-           "id": "goods-container-tableware-serving-stand",
-           "longest.min": 0.2,
-           "longest.max": 0.4,
-           "nouns": [
-            "pastry stand",
-            "cake stand",
-            "tiered stand"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "goods-container-tableware-bowl",
-         "high.min": 0.05,
-         "high.max": 0.15,
-         "has": [
-          [
-           "ceramic",
-           "metal-iron-mid",
-           "metal-iron-dark",
-           "metal-steel",
-           "wood",
-           "bark"
-          ]
-         ],
-         "nouns": [
-          "bowl"
-         ],
-         "thin.min": 0.005
-        },
-        {
-         "id": "goods-container-tableware-drinkware",
-         "longest.min": 0.1,
-         "longest.max": 0.3,
-         "band.wood": [
-          "camel",
-          "chestnut"
-         ],
-         "children": [
-          {
-           "id": "goods-container-tableware-drinkware-mug",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "thin.min": 0.005,
-           "has": [
-            [
-             "wood",
-             "bark",
-             "ceramic"
-            ]
-           ],
-           "nouns": [
-            "mug"
-           ]
-          },
-          {
-           "id": "goods-container-tableware-drinkware-goblet",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "thin.min": 0.005,
-           "scale": {
-            "big": 2
-           },
-           "nouns": [
-            "goblet",
-            "chalice"
-           ]
-          },
-          {
-           "id": "goods-container-tableware-drinkware-tankard",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "has": [
-            [
-             "wood",
-             "bark",
-             "metal"
-            ]
-           ],
-           "nouns": [
-            "tankard",
-            "stein",
-            "ale mug",
-            "flagon"
-           ]
-          },
-          {
-           "id": "goods-container-tableware-drinkware-cup",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "thin.min": 0.005,
-           "nouns": [
-            "cup",
-            "teacup",
-            "demitasse"
-           ]
-          },
-          {
-           "id": "goods-container-tableware-drinkware-glass",
-           "longest.min": 0.1,
-           "longest.max": 0.2,
-           "nouns": [
-            "glass",
-            "drinking glass",
-            "beer glass",
-            "shot glass",
-            "milk glass"
-           ],
-           "thin.min": 0.005
-          },
-          {
-           "id": "goods-container-tableware-drinkware-takeaway",
-           "longest.min": 0.2,
-           "longest.max": 0.25,
-           "thin.min": 0.005,
-           "nouns": [
-            "takeaway cup",
-            "to-go cup",
-            "soda cup",
-            "frappe",
-            "iced coffee"
-           ]
-          },
-          {
-           "id": "goods-container-tableware-drinkware-stemware",
-           "longest.min": 0.1,
-           "longest.max": 0.25,
-           "thin.min": 0.005,
-           "nouns": [
-            "wine glass",
-            "champagne glass",
-            "cocktail glass",
-            "cognac glass"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "goods-container-tableware-condiment",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "scale": {
-          "big": {
-           "longest.min": 0.2,
-           "longest.max": 0.35
-          }
-         },
-         "nouns": [
-          "salt shaker",
-          "pepper shaker",
-          "pepper mill",
-          "pepper grinder",
-          "shaker"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-container-cookware",
-       "longest.min": 0.15,
-       "longest.max": 0.35,
-       "band.ceramic": [
-        "terracotta",
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "nouns": [],
-       "children": [
-        {
-         "id": "goods-container-cookware-pan",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "scale": {
-          "big": 2
-         },
-         "nouns": [
-          "pan"
-         ],
-         "children": [
-          {
-           "id": "goods-container-cookware-pan-frying",
-           "longest.min": 0.35,
-           "longest.max": 0.5,
-           "nouns": [
-            "frying pan",
-            "skillet"
-           ]
-          },
-          {
-           "id": "goods-container-cookware-pan-saucepan",
-           "longest.min": 0.3,
-           "longest.max": 0.4,
-           "nouns": [
-            "saucepan",
-            "sauce pan"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "goods-container-cookware-cookpot",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "thin.min": 0.005,
-         "band.ceramic": [
-          "terracotta"
-         ],
-         "nouns": [
-          "cookpot",
-          "cooking pot",
-          "crockpot"
-         ],
-         "children": [
-          {
-           "id": "goods-container-cookware-cookpot-cauldron",
-           "longest.min": 0.3,
-           "longest.max": 0.45,
-           "nouns": [
-            "cauldron"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "goods-container-cookware-kettle",
-         "longest.min": 0.25,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "nouns": [
-          "kettle",
-          "teapot"
-         ]
-        },
-        {
-         "id": "goods-container-cookware-board",
-         "longest.min": 0.2,
-         "longest.max": 0.45,
-         "nouns": [
-          "cutting board",
-          "chopping board",
-          "charcuterie board"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "goods-food",
+     "id": "resource-food",
      "longest.min": 0.4,
      "longest.max": 0.6,
      "thin.min": 0.012,
@@ -2094,7 +1140,7 @@
      ],
      "children": [
       {
-       "id": "goods-food-meat",
+       "id": "resource-food-meat",
        "longest.min": 0.15,
        "longest.max": 0.3,
        "band": [
@@ -2106,7 +1152,7 @@
        ],
        "children": [
         {
-         "id": "goods-food-meat-patty",
+         "id": "resource-food-meat-patty",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
@@ -2116,7 +1162,7 @@
          ]
         },
         {
-         "id": "goods-food-meat-roast",
+         "id": "resource-food-meat-roast",
          "longest.min": 0.2,
          "longest.max": 0.45,
          "nouns": [
@@ -2128,7 +1174,7 @@
          ]
         },
         {
-         "id": "goods-food-meat-ham",
+         "id": "resource-food-meat-ham",
          "longest.min": 0.2,
          "longest.max": 0.3,
          "nouns": [
@@ -2138,7 +1184,7 @@
          ]
         },
         {
-         "id": "goods-food-meat-steak",
+         "id": "resource-food-meat-steak",
          "longest.min": 0.15,
          "longest.max": 0.35,
          "nouns": [
@@ -2146,7 +1192,7 @@
          ]
         },
         {
-         "id": "goods-food-meat-sausage",
+         "id": "resource-food-meat-sausage",
          "longest.min": 0.2,
          "longest.max": 0.3,
          "band": [
@@ -2164,7 +1210,7 @@
        ]
       },
       {
-       "id": "goods-food-vegetable",
+       "id": "resource-food-vegetable",
        "longest.min": 0.05,
        "longest.max": 0.35,
        "scale": {
@@ -2175,7 +1221,7 @@
        ],
        "children": [
         {
-         "id": "goods-food-vegetable-pumpkin",
+         "id": "resource-food-vegetable-pumpkin",
          "longest.min": 0.2,
          "longest.max": 0.4,
          "band": [
@@ -2187,7 +1233,7 @@
          ]
         },
         {
-         "id": "goods-food-vegetable-tomato",
+         "id": "resource-food-vegetable-tomato",
          "longest.min": 0.1,
          "longest.max": 0.15,
          "band": [
@@ -2198,7 +1244,7 @@
          ]
         },
         {
-         "id": "goods-food-vegetable-eggplant",
+         "id": "resource-food-vegetable-eggplant",
          "longest.min": 0.25,
          "longest.max": 0.3,
          "nouns": [
@@ -2206,7 +1252,7 @@
          ]
         },
         {
-         "id": "goods-food-vegetable-leafy",
+         "id": "resource-food-vegetable-leafy",
          "longest.min": 0.15,
          "longest.max": 0.35,
          "thin.min": 0.005,
@@ -2217,7 +1263,7 @@
          ]
         },
         {
-         "id": "goods-food-vegetable-onion",
+         "id": "resource-food-vegetable-onion",
          "longest.min": 0.1,
          "longest.max": 0.15,
          "nouns": [
@@ -2225,7 +1271,7 @@
          ]
         },
         {
-         "id": "goods-food-vegetable-pepper",
+         "id": "resource-food-vegetable-pepper",
          "longest.min": 0.1,
          "longest.max": 0.15,
          "nouns": [
@@ -2235,7 +1281,7 @@
          ]
         },
         {
-         "id": "goods-food-vegetable-broccoli",
+         "id": "resource-food-vegetable-broccoli",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
@@ -2243,7 +1289,7 @@
          ]
         },
         {
-         "id": "goods-food-vegetable-corn",
+         "id": "resource-food-vegetable-corn",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
@@ -2252,7 +1298,7 @@
          ]
         },
         {
-         "id": "goods-food-vegetable-root",
+         "id": "resource-food-vegetable-root",
          "longest.min": 0.15,
          "longest.max": 0.3,
          "nouns": [
@@ -2262,7 +1308,7 @@
          ],
          "children": [
           {
-           "id": "goods-food-vegetable-root-carrot",
+           "id": "resource-food-vegetable-root-carrot",
            "longest.min": 0.2,
            "longest.max": 0.35,
            "band": [
@@ -2281,7 +1327,7 @@
          ]
         },
         {
-         "id": "goods-food-vegetable-potato",
+         "id": "resource-food-vegetable-potato",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
@@ -2291,7 +1337,7 @@
        ]
       },
       {
-       "id": "goods-food-grain",
+       "id": "resource-food-grain",
        "longest.min": 0.05,
        "longest.max": 0.45,
        "nouns": [
@@ -2300,7 +1346,7 @@
        ]
       },
       {
-       "id": "goods-food-fish",
+       "id": "resource-food-fish",
        "longest.min": 0.4,
        "longest.max": 0.6,
        "scale": {
@@ -2314,7 +1360,7 @@
        ],
        "children": [
         {
-         "id": "goods-food-fish-sushi",
+         "id": "resource-food-fish-sushi",
          "longest.min": 0.05,
          "longest.max": 0.1,
          "nouns": [
@@ -2323,7 +1369,7 @@
          ]
         },
         {
-         "id": "goods-food-fish-fillet",
+         "id": "resource-food-fish-fillet",
          "longest.min": 0.45,
          "longest.max": 0.7,
          "nouns": [
@@ -2335,7 +1381,7 @@
        ]
       },
       {
-       "id": "goods-food-seafood",
+       "id": "resource-food-seafood",
        "longest.min": 0.15,
        "longest.max": 0.6,
        "nouns": [
@@ -2347,7 +1393,7 @@
        ]
       },
       {
-       "id": "goods-food-fruit",
+       "id": "resource-food-fruit",
        "longest.min": 0.05,
        "longest.max": 0.15,
        "nouns": [
@@ -2355,7 +1401,7 @@
        ],
        "children": [
         {
-         "id": "goods-food-fruit-apple",
+         "id": "resource-food-fruit-apple",
          "longest.min": 0.1,
          "longest.max": 0.15,
          "nouns": [
@@ -2363,7 +1409,7 @@
          ]
         },
         {
-         "id": "goods-food-fruit-coconut",
+         "id": "resource-food-fruit-coconut",
          "longest.min": 0.2,
          "longest.max": 0.25,
          "nouns": [
@@ -2371,7 +1417,7 @@
          ]
         },
         {
-         "id": "goods-food-fruit-banana",
+         "id": "resource-food-fruit-banana",
          "longest.min": 0.2,
          "longest.max": 0.3,
          "nouns": [
@@ -2379,7 +1425,7 @@
          ]
         },
         {
-         "id": "goods-food-fruit-grapes",
+         "id": "resource-food-fruit-grapes",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
@@ -2387,7 +1433,7 @@
          ]
         },
         {
-         "id": "goods-food-fruit-lemon",
+         "id": "resource-food-fruit-lemon",
          "longest.min": 0.1,
          "longest.max": 0.15,
          "band": [
@@ -2398,7 +1444,7 @@
          ]
         },
         {
-         "id": "goods-food-fruit-mango",
+         "id": "resource-food-fruit-mango",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
@@ -2406,7 +1452,7 @@
          ]
         },
         {
-         "id": "goods-food-fruit-orange",
+         "id": "resource-food-fruit-orange",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
@@ -2414,7 +1460,7 @@
          ]
         },
         {
-         "id": "goods-food-fruit-pineapple",
+         "id": "resource-food-fruit-pineapple",
          "longest.min": 0.25,
          "longest.max": 0.35,
          "nouns": [
@@ -2422,7 +1468,7 @@
          ]
         },
         {
-         "id": "goods-food-fruit-pear",
+         "id": "resource-food-fruit-pear",
          "longest.min": 0.1,
          "longest.max": 0.15,
          "nouns": [
@@ -2430,7 +1476,7 @@
          ]
         },
         {
-         "id": "goods-food-fruit-melon",
+         "id": "resource-food-fruit-melon",
          "longest.min": 0.2,
          "longest.max": 0.4,
          "nouns": [
@@ -2439,7 +1485,7 @@
          ]
         },
         {
-         "id": "goods-food-fruit-cherry",
+         "id": "resource-food-fruit-cherry",
          "longest.min": 0.1,
          "longest.max": 0.15,
          "thin.min": 0.005,
@@ -2449,7 +1495,7 @@
          ]
         },
         {
-         "id": "goods-food-fruit-avocado",
+         "id": "resource-food-fruit-avocado",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
@@ -2459,7 +1505,7 @@
        ]
       },
       {
-       "id": "goods-food-dairy",
+       "id": "resource-food-dairy",
        "longest.min": 0.1,
        "longest.max": 0.2,
        "nouns": [
@@ -2467,7 +1513,7 @@
        ],
        "children": [
         {
-         "id": "goods-food-dairy-cheese",
+         "id": "resource-food-dairy-cheese",
          "high.min": 0.05,
          "high.max": 0.2,
          "band": [
@@ -2481,7 +1527,7 @@
          ]
         },
         {
-         "id": "goods-food-dairy-yogurt",
+         "id": "resource-food-dairy-yogurt",
          "longest.min": 0.1,
          "longest.max": 0.15,
          "nouns": [
@@ -2493,7 +1539,7 @@
        ]
       },
       {
-       "id": "goods-food-sweet",
+       "id": "resource-food-sweet",
        "longest.min": 0.1,
        "longest.max": 0.2,
        "nouns": [
@@ -2501,7 +1547,7 @@
        ],
        "children": [
         {
-         "id": "goods-food-sweet-cane",
+         "id": "resource-food-sweet-cane",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
@@ -2509,7 +1555,7 @@
          ]
         },
         {
-         "id": "goods-food-sweet-chocolate",
+         "id": "resource-food-sweet-chocolate",
          "longest.min": 0.1,
          "longest.max": 0.15,
          "nouns": [
@@ -2518,7 +1564,7 @@
          ]
         },
         {
-         "id": "goods-food-sweet-icecream",
+         "id": "resource-food-sweet-icecream",
          "longest.min": 0.15,
          "longest.max": 0.25,
          "nouns": [
@@ -2527,7 +1573,7 @@
          ]
         },
         {
-         "id": "goods-food-sweet-lollipop",
+         "id": "resource-food-sweet-lollipop",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "thin.min": 0.005,
@@ -2539,7 +1585,7 @@
        ]
       },
       {
-       "id": "goods-food-egg",
+       "id": "resource-food-egg",
        "longest.min": 0.05,
        "longest.max": 0.1,
        "thin.min": 0.005,
@@ -2554,7 +1600,7 @@
        ]
       },
       {
-       "id": "goods-food-meal",
+       "id": "resource-food-meal",
        "longest.min": 0.15,
        "longest.max": 0.35,
        "nouns": [
@@ -2564,7 +1610,7 @@
        ],
        "children": [
         {
-         "id": "goods-food-meal-burger",
+         "id": "resource-food-meal-burger",
          "longest.min": 0.2,
          "longest.max": 0.25,
          "bands.max": 9,
@@ -2575,7 +1621,7 @@
          ]
         },
         {
-         "id": "goods-food-meal-sandwich",
+         "id": "resource-food-meal-sandwich",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "nouns": [
@@ -2584,7 +1630,7 @@
          ]
         },
         {
-         "id": "goods-food-meal-pizza",
+         "id": "resource-food-meal-pizza",
          "longest.min": 0.3,
          "longest.max": 0.4,
          "nouns": [
@@ -2593,7 +1639,7 @@
          ]
         },
         {
-         "id": "goods-food-meal-fries",
+         "id": "resource-food-meal-fries",
          "longest.min": 0.15,
          "longest.max": 0.35,
          "nouns": [
@@ -2603,7 +1649,7 @@
          ]
         },
         {
-         "id": "goods-food-meal-soup",
+         "id": "resource-food-meal-soup",
          "longest.min": 0.15,
          "longest.max": 0.3,
          "bands.max": 6,
@@ -2617,10 +1663,10 @@
        ]
       },
       {
-       "id": "goods-food-baked",
+       "id": "resource-food-baked",
        "children": [
         {
-         "id": "goods-food-baked-bread",
+         "id": "resource-food-baked-bread",
          "longest.min": 0.2,
          "longest.max": 0.35,
          "band": [
@@ -2636,7 +1682,7 @@
          ],
          "children": [
           {
-           "id": "goods-food-baked-bread-baguette",
+           "id": "resource-food-baked-bread-baguette",
            "longest.min": 0.35,
            "longest.max": 0.4,
            "nouns": [
@@ -2645,7 +1691,7 @@
            ]
           },
           {
-           "id": "goods-food-baked-bread-bun",
+           "id": "resource-food-baked-bread-bun",
            "longest.min": 0.1,
            "longest.max": 0.15,
            "band": [
@@ -2662,7 +1708,7 @@
          ]
         },
         {
-         "id": "goods-food-baked-pie",
+         "id": "resource-food-baked-pie",
          "high.min": 0.05,
          "high.max": 0.1,
          "nouns": [
@@ -2670,7 +1716,7 @@
          ]
         },
         {
-         "id": "goods-food-baked-cake",
+         "id": "resource-food-baked-cake",
          "high.min": 0.1,
          "high.max": 0.25,
          "nouns": [
@@ -2680,7 +1726,7 @@
          ]
         },
         {
-         "id": "goods-food-baked-pastry",
+         "id": "resource-food-baked-pastry",
          "longest.min": 0.05,
          "longest.max": 0.2,
          "bands.max": 6,
@@ -2691,7 +1737,7 @@
          ],
          "children": [
           {
-           "id": "goods-food-baked-pastry-cookie",
+           "id": "resource-food-baked-pastry-cookie",
            "longest.min": 0.1,
            "longest.max": 0.15,
            "nouns": [
@@ -2700,7 +1746,7 @@
            ],
            "children": [
             {
-             "id": "goods-food-baked-pastry-cookie-gingerbread",
+             "id": "resource-food-baked-pastry-cookie-gingerbread",
              "longest.min": 0.2,
              "longest.max": 0.25,
              "nouns": [
@@ -2711,7 +1757,7 @@
            ]
           },
           {
-           "id": "goods-food-baked-pastry-donut",
+           "id": "resource-food-baked-pastry-donut",
            "longest.min": 0.15,
            "longest.max": 0.2,
            "band": [
@@ -2723,7 +1769,7 @@
            ]
           },
           {
-           "id": "goods-food-baked-pastry-waffle",
+           "id": "resource-food-baked-pastry-waffle",
            "longest.min": 0.15,
            "longest.max": 0.2,
            "nouns": [
@@ -2731,7 +1777,7 @@
            ]
           },
           {
-           "id": "goods-food-baked-pastry-croissant",
+           "id": "resource-food-baked-pastry-croissant",
            "longest.min": 0.2,
            "longest.max": 0.25,
            "nouns": [
@@ -2739,7 +1785,7 @@
            ]
           },
           {
-           "id": "goods-food-baked-pastry-cupcake",
+           "id": "resource-food-baked-pastry-cupcake",
            "longest.min": 0.1,
            "longest.max": 0.15,
            "band": [
@@ -2752,7 +1798,7 @@
            ]
           },
           {
-           "id": "goods-food-baked-pastry-pancake",
+           "id": "resource-food-baked-pastry-pancake",
            "longest.min": 0.3,
            "longest.max": 0.35,
            "nouns": [
@@ -2768,155 +1814,46 @@
      ]
     },
     {
-     "id": "goods-raw",
-     "tpu.max": 5000,
-     "band.special-organic": [
-      "tan"
-     ],
+     "id": "resource-currency",
+     "longest.min": 0.05,
+     "longest.max": 0.3,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
      "nouns": [
-      "raw stock"
+      "token",
+      "ticket",
+      "credit card"
      ],
      "children": [
       {
-       "id": "goods-raw-metal",
-       "scale": {
-        "small": 0.5
-       },
-       "nouns": [],
-       "children": [
-        {
-         "id": "goods-raw-metal-ingot",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "nouns": [
-          "ingot",
-          "bar (metal)",
-          "gold bar",
-          "ingot stack"
-         ]
-        },
-        {
-         "id": "goods-raw-metal-nugget",
-         "nouns": [
-          "nugget",
-          "ore lump"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-raw-wood",
-       "children": [
-        {
-         "id": "goods-raw-wood-log",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "has": [
-          [
-           "wood",
-           "bark"
-          ],
-          "bark"
-         ],
-         "scale": {
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 1.4
-          }
-         },
-         "nouns": [
-          "log (cut)",
-          "timber",
-          "firewood",
-          "cordwood"
-         ]
-        },
-        {
-         "id": "goods-raw-wood-plank",
-         "longest.min": 0.45,
-         "longest.max": 0.8,
-         "nouns": [
-          "plank (stock)",
-          "board (loose)"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "goods-raw-stone",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "nouns": [
-        "brick (loose)",
-        "cut block",
-        "breeze block"
-       ]
-      },
-      {
-       "id": "goods-raw-leather",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "nouns": [
-        "hide",
-        "leather",
-        "hide roll",
-        "pelt"
-       ]
-      },
-      {
-       "id": "goods-raw-crop",
-       "children": [
-        {
-         "id": "goods-raw-crop-wheat",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "thin.min": 0.012,
-         "nouns": [
-          "wheat",
-          "wheat sheaf"
-         ]
-        },
-        {
-         "id": "goods-raw-crop-hay",
-         "longest.min": 0.3,
-         "longest.max": 1.2,
-         "thin.min": 0.005,
-         "band": [
-          "tan"
-         ],
-         "nouns": [
-          "haystack",
-          "hay",
-          "hay bale"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "goods-pocket",
-     "children": [
-      {
-       "id": "goods-pocket-coin",
+       "id": "resource-currency-coin",
        "has": [
         "metal-gold"
        ],
-       "longest.min": 0.05,
-       "longest.max": 0.3,
-       "thin.min": 0.005,
        "band.textile-cloth": [
         "ivory"
        ],
-       "tpu.max": 10000,
        "nouns": [
         "coin",
         "gold pile",
         "gem (cut)"
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "resource-knowledge",
+     "longest.min": 0.2,
+     "longest.max": 0.45,
+     "thin.min": 0.005,
+     "nouns": [
+      "blueprint",
+      "letter",
+      "papers"
+     ],
+     "children": [
       {
-       "id": "goods-pocket-book",
+       "id": "resource-knowledge-book",
        "longest.min": 0.15,
        "longest.max": 0.45,
        "thin.min": 0.012,
@@ -2938,7 +1875,7 @@
        ],
        "children": [
         {
-         "id": "goods-pocket-book-closed",
+         "id": "resource-knowledge-book-closed",
          "longest.min": 0.15,
          "longest.max": 0.2,
          "scale": {
@@ -2954,7 +1891,7 @@
          "thin.min": 0.005
         },
         {
-         "id": "goods-pocket-book-open",
+         "id": "resource-knowledge-book-open",
          "longest.min": 0.2,
          "longest.max": 0.35,
          "thin.min": 0.005,
@@ -2965,7 +1902,7 @@
        ]
       },
       {
-       "id": "goods-pocket-scroll",
+       "id": "resource-knowledge-scroll",
        "longest.min": 0.2,
        "longest.max": 0.45,
        "band.paper": [
@@ -2981,7 +1918,7 @@
        ],
        "children": [
         {
-         "id": "goods-pocket-scroll-rolled",
+         "id": "resource-knowledge-scroll-rolled",
          "longest.min": 0.2,
          "longest.max": 0.4,
          "nouns": [
@@ -2990,7 +1927,7 @@
          ]
         },
         {
-         "id": "goods-pocket-scroll-open",
+         "id": "resource-knowledge-scroll-open",
          "longest.min": 0.35,
          "longest.max": 0.6,
          "nouns": [
@@ -3002,8 +1939,1434 @@
         }
        ]
       }
+     ]
+    },
+    {
+     "id": "resource-materials",
+     "children": [
+      {
+       "id": "resource-materials-raw",
+       "nouns": [
+        "rubble",
+        "debris",
+        "stone chunk"
+       ],
+       "children": [
+        {
+         "id": "resource-materials-raw-metal",
+         "scale": {
+          "small": 0.5
+         },
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [],
+         "children": [
+          {
+           "id": "resource-materials-raw-metal-ingot",
+           "longest.min": 0.2,
+           "longest.max": 0.3,
+           "nouns": [
+            "ingot",
+            "bar (metal)",
+            "gold bar",
+            "ingot stack"
+           ]
+          },
+          {
+           "id": "resource-materials-raw-metal-nugget",
+           "nouns": [
+            "nugget",
+            "ore lump"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "resource-materials-raw-log",
+         "longest.min": 0.3,
+         "longest.max": 0.6,
+         "has": [
+          [
+           "wood",
+           "bark"
+          ],
+          "bark"
+         ],
+         "scale": {
+          "big": {
+           "longest.min": 0.6,
+           "longest.max": 1.4
+          }
+         },
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "log (cut)",
+          "timber",
+          "firewood",
+          "cordwood"
+         ]
+        },
+        {
+         "id": "resource-materials-raw-crop",
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "children": [
+          {
+           "id": "resource-materials-raw-crop-wheat",
+           "longest.min": 0.3,
+           "longest.max": 0.45,
+           "thin.min": 0.012,
+           "nouns": [
+            "wheat",
+            "wheat sheaf"
+           ]
+          },
+          {
+           "id": "resource-materials-raw-crop-hay",
+           "longest.min": 0.3,
+           "longest.max": 1.2,
+           "thin.min": 0.005,
+           "band": [
+            "tan"
+           ],
+           "nouns": [
+            "haystack",
+            "hay",
+            "hay bale"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "resource-materials-raw-hide",
+         "longest.min": 0.5,
+         "longest.max": 1.2,
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "hide",
+          "leather",
+          "hide roll",
+          "pelt"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "resource-materials-components",
+       "children": [
+        {
+         "id": "resource-materials-components-structural",
+         "longest.min": 0.5,
+         "longest.max": 0.8,
+         "thin.min": 0.005,
+         "nouns": [
+          "beam",
+          "i-beam",
+          "strut",
+          "bracing",
+          "support beam"
+         ],
+         "children": [
+          {
+           "id": "resource-materials-components-structural-plank",
+           "longest.min": 0.45,
+           "longest.max": 0.8,
+           "tpu.max": 5000,
+           "band.special-organic": [
+            "tan"
+           ],
+           "nouns": [
+            "plank (stock)",
+            "board (loose)"
+           ]
+          },
+          {
+           "id": "resource-materials-components-structural-brick",
+           "longest.min": 0.2,
+           "longest.max": 0.45,
+           "tpu.max": 5000,
+           "band.special-organic": [
+            "tan"
+           ],
+           "nouns": [
+            "brick (loose)",
+            "cut block",
+            "breeze block"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "resource-materials-components-textile",
+         "longest.min": 0.1,
+         "longest.max": 0.5,
+         "thin.min": 0.005,
+         "nouns": [
+          "cloth roll",
+          "textile",
+          "cotton reel"
+         ],
+         "children": [
+          {
+           "id": "resource-materials-components-textile-rope",
+           "longest.min": 0.3,
+           "longest.max": 3,
+           "thin.min": 0.005,
+           "mat.metal": [
+            "metal-iron-mid"
+           ],
+           "tpu.max": 10000,
+           "palette.paper-cardboard": [
+            "amber"
+           ],
+           "band.special-organic": [
+            "tan"
+           ],
+           "nouns": [
+            "rope",
+            "rope coil",
+            "rope bundle",
+            "net",
+            "fishing net",
+            "cable drum"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "resource-materials-components-hardware",
+         "longest.min": 0.05,
+         "longest.max": 0.45,
+         "thin.min": 0.005,
+         "nouns": [
+          "knob",
+          "handle",
+          "latch",
+          "dial",
+          "button (fitting)"
+         ],
+         "children": [
+          {
+           "id": "resource-materials-components-hardware-chain",
+           "longest.min": 0.05,
+           "longest.max": 0.8,
+           "thin.min": 0.005,
+           "mat.metal": [
+            "metal-iron-mid"
+           ],
+           "tpu.max": 10000,
+           "palette.paper-cardboard": [
+            "amber"
+           ],
+           "band.special-organic": [
+            "tan"
+           ],
+           "nouns": [
+            "chain",
+            "chain link",
+            "chain coil",
+            "shackle"
+           ]
+          },
+          {
+           "id": "resource-materials-components-hardware-hook",
+           "longest.min": 0.15,
+           "longest.max": 0.35,
+           "thin.min": 0.005,
+           "mat.metal": [
+            "metal-iron-mid"
+           ],
+           "tpu.max": 10000,
+           "palette.paper-cardboard": [
+            "amber"
+           ],
+           "band.special-organic": [
+            "tan"
+           ],
+           "nouns": [
+            "hook",
+            "meat hook",
+            "fish hook",
+            "fishing lure"
+           ]
+          },
+          {
+           "id": "resource-materials-components-hardware-fastener",
+           "longest.min": 0.05,
+           "longest.max": 0.6,
+           "thin.min": 0.005,
+           "mat.metal": [
+            "metal-iron-mid"
+           ],
+           "tpu.max": 10000,
+           "palette.paper-cardboard": [
+            "amber"
+           ],
+           "band.special-organic": [
+            "tan"
+           ],
+           "nouns": [
+            "screw",
+            "nail",
+            "bolt (fastener)",
+            "pin",
+            "tent peg",
+            "clothes peg"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "resource-materials-components-plumbing",
+         "longest.min": 0.4,
+         "longest.max": 0.7,
+         "thin.min": 0.005,
+         "nouns": [
+          "tap",
+          "faucet",
+          "valve wheel",
+          "drain cover",
+          "pipe holder"
+         ],
+         "children": [
+          {
+           "id": "resource-materials-components-plumbing-pipe",
+           "longest.min": 0.4,
+           "longest.max": 1.2,
+           "tpu.max": 5000,
+           "nouns": [
+            "pipe",
+            "pipe section",
+            "pipe valve"
+           ]
+          },
+          {
+           "id": "resource-materials-components-plumbing-hydrant",
+           "longest.min": 0.3,
+           "longest.max": 0.45,
+           "tpu.max": 5000,
+           "nouns": [
+            "fire hydrant",
+            "hydrant"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "resource-materials-components-electrical",
+         "longest.min": 0.15,
+         "longest.max": 1.4,
+         "thin.min": 0.005,
+         "nouns": [
+          "battery",
+          "lightbulb",
+          "cable",
+          "light switch"
+         ],
+         "children": [
+          {
+           "id": "resource-materials-components-electrical-circuit",
+           "longest.min": 0.05,
+           "longest.max": 0.2,
+           "thin.min": 0.026,
+           "tpu.max": 10000,
+           "nouns": [
+            "circuit board",
+            "microchip",
+            "memory module",
+            "ssd"
+           ]
+          },
+          {
+           "id": "resource-materials-components-electrical-switch",
+           "longest.min": 0.15,
+           "longest.max": 0.9,
+           "mat.metal": [
+            "metal-steel"
+           ],
+           "tpu.max": 10000,
+           "nouns": [
+            "button (floor)",
+            "pressure plate",
+            "jump pad"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "resource-materials-components-mechanical",
+         "longest.min": 0.1,
+         "longest.max": 2,
+         "thin.min": 0.005,
+         "nouns": [
+          "cog",
+          "gear (part)",
+          "spring",
+          "gasket",
+          "piston",
+          "propeller",
+          "saw blade"
+         ],
+         "children": [
+          {
+           "id": "resource-materials-components-mechanical-wheel",
+           "longest.min": 0.25,
+           "longest.max": 0.5,
+           "defaults": {
+            "high.max": 30
+           },
+           "band.wood-mid": [
+            "camel",
+            "chestnut"
+           ],
+           "tpu.max": 10000,
+           "nouns": [
+            "wheel"
+           ],
+           "children": [
+            {
+             "id": "resource-materials-components-mechanical-wheel-wooden",
+             "nouns": [
+              "wooden wheel",
+              "cartwheel"
+             ]
+            },
+            {
+             "id": "resource-materials-components-mechanical-wheel-tire",
+             "longest.min": 0.3,
+             "longest.max": 0.4,
+             "nouns": [
+              "tire",
+              "tyre",
+              "tire stack"
+             ]
+            }
+           ]
+          },
+          {
+           "id": "resource-materials-components-mechanical-lever",
+           "longest.min": 0.25,
+           "longest.max": 0.6,
+           "mat.metal": [
+            "metal-steel"
+           ],
+           "tpu.max": 10000,
+           "nouns": [
+            "lever",
+            "control lever",
+            "switch lever"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "resource-consumable",
+     "longest.min": 0.05,
+     "longest.max": 0.25,
+     "thin.min": 0.005,
+     "nouns": [
+      "match",
+      "matchbox",
+      "lighter",
+      "cigarettes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "container",
+   "longest.min": 0.2,
+   "longest.max": 0.3,
+   "tpu.max": 10000,
+   "nouns": [
+    "bin"
+   ],
+   "children": [
+    {
+     "id": "container-chest",
+     "high.min": 0.2,
+     "high.max": 0.6,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-mid",
+      "metal-iron-dark",
+      "metal-gold"
+     ],
+     "has": [
+      [
+       "wood",
+       "bark"
+      ]
+     ],
+     "scale": {
+      "small": 0.5
+     },
+     "nouns": [
+      "chest",
+      "trunk",
+      "coffer",
+      "strong box"
+     ]
+    },
+    {
+     "id": "container-coffin",
+     "longest.min": 0.7,
+     "longest.max": 1,
+     "nouns": [
+      "coffin",
+      "sarcophagus"
+     ]
+    },
+    {
+     "id": "container-barrel",
+     "longest.min": 0.2,
+     "longest.max": 0.8,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-mid",
+      "metal-iron-dark"
+     ],
+     "has": [
+      [
+       "wood",
+       "bark",
+       "metal",
+       "plastic"
+      ]
+     ],
+     "nouns": [
+      "barrel",
+      "cask",
+      "keg",
+      "tapped barrel"
+     ],
+     "children": [
+      {
+       "id": "container-barrel-metal",
+       "longest.min": 0.3,
+       "longest.max": 0.45,
+       "nouns": [
+        "metal barrel",
+        "oil drum",
+        "fuel barrel",
+        "chemical drum"
+       ]
+      },
+      {
+       "id": "container-barrel-wood",
+       "longest.min": 0.25,
+       "longest.max": 0.7,
+       "nouns": [
+        "wooden barrel"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-bucket",
+     "longest.min": 0.25,
+     "longest.max": 0.4,
+     "thin.min": 0.012,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-mid",
+      "metal-iron-dark"
+     ],
+     "has": [
+      [
+       "wood",
+       "bark",
+       "metal"
+      ]
+     ],
+     "nouns": [
+      "bucket",
+      "pail",
+      "basin"
+     ],
+     "children": [
+      {
+       "id": "container-bucket-tub",
+       "longest.min": 0.3,
+       "longest.max": 0.6,
+       "nouns": [
+        "tub"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-crate",
+     "longest.min": 0.2,
+     "longest.max": 1.2,
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-mid",
+      "metal-iron-dark"
+     ],
+     "has": [
+      [
+       "wood",
+       "bark",
+       "paper",
+       "plastic",
+       "metal"
+      ]
+     ],
+     "scale": {
+      "small": 0.5,
+      "big": 2
+     },
+     "nouns": [
+      "crate",
+      "box",
+      "case"
+     ],
+     "children": [
+      {
+       "id": "container-crate-cube",
+       "longest.min": 0.25,
+       "longest.max": 0.6,
+       "scale": {
+        "big": 2
+       },
+       "nouns": [
+        "cube crate",
+        "cube box"
+       ]
+      },
+      {
+       "id": "container-crate-cardboard",
+       "longest.min": 0.2,
+       "longest.max": 0.9,
+       "nouns": [
+        "cardboard box",
+        "package"
+       ]
+      },
+      {
+       "id": "container-crate-ammo",
+       "longest.min": 0.35,
+       "longest.max": 0.6,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "nouns": [
+        "ammo box",
+        "ammo can",
+        "ammo crate"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.25,
+         "longest.max": 0.6
+        },
+        "big": 2
+       }
+      },
+      {
+       "id": "container-crate-scifi",
+       "longest.min": 0.4,
+       "longest.max": 0.6,
+       "nouns": [
+        "cargo pod",
+        "supply crate",
+        "cargo canister",
+        "sci-fi crate"
+       ],
+       "scale": {
+        "small": 0.5,
+        "big": {
+         "longest.min": 0.6,
+         "longest.max": 1.2
+        }
+       }
+      },
+      {
+       "id": "container-crate-produce",
+       "longest.min": 0.25,
+       "longest.max": 0.8,
+       "nouns": [
+        "produce crate",
+        "fruit crate",
+        "vegetable crate",
+        "bottle crate"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-present",
+     "longest.min": 0.15,
+     "longest.max": 0.45,
+     "palette.paper-sheet": [
+      "amber"
+     ],
+     "nouns": [
+      "present",
+      "gift",
+      "gift box"
+     ]
+    },
+    {
+     "id": "container-bottle",
+     "longest.min": 0.1,
+     "longest.max": 0.3,
+     "thin.min": 0.005,
+     "has": [
+      [
+       "glass",
+       "ceramic",
+       "plastic"
+      ]
+     ],
+     "nouns": [
+      "bottle",
+      "flask"
+     ],
+     "children": [
+      {
+       "id": "container-bottle-vial",
+       "longest.min": 0.1,
+       "longest.max": 0.4,
+       "thin.min": 0.012,
+       "scale": {
+        "big": 1.5
+       },
+       "nouns": [
+        "vial",
+        "potion"
+       ]
+      },
+      {
+       "id": "container-bottle-glass",
+       "longest.min": 0.15,
+       "longest.max": 0.35,
+       "nouns": [
+        "glass bottle",
+        "wine bottle",
+        "whiskey bottle",
+        "liquor bottle",
+        "decanter",
+        "soy sauce bottle"
+       ]
+      },
+      {
+       "id": "container-bottle-lab",
+       "longest.min": 0.1,
+       "longest.max": 0.25,
+       "nouns": [
+        "lab flask",
+        "conical flask",
+        "round flask",
+        "beaker"
+       ]
+      },
+      {
+       "id": "container-bottle-drink",
+       "longest.min": 0.2,
+       "longest.max": 0.3,
+       "nouns": [
+        "water bottle",
+        "thermos",
+        "hip flask"
+       ]
+      },
+      {
+       "id": "container-bottle-squeeze",
+       "longest.min": 0.1,
+       "longest.max": 0.3,
+       "nouns": [
+        "squeeze bottle",
+        "ketchup bottle",
+        "mustard bottle",
+        "sauce bottle",
+        "glue bottle"
+       ]
+      },
+      {
+       "id": "container-bottle-pump",
+       "longest.min": 0.15,
+       "longest.max": 0.4,
+       "nouns": [
+        "pump bottle",
+        "soap dispenser",
+        "spray bottle",
+        "perfume bottle"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-trash",
+     "nouns": [],
+     "children": [
+      {
+       "id": "container-trash-trashcan",
+       "longest.min": 0.25,
+       "longest.max": 0.6,
+       "thin.min": 0.012,
+       "scale": {
+        "small": 0.5
+       },
+       "nouns": [
+        "trashcan",
+        "trash can",
+        "litter bin"
+       ]
+      },
+      {
+       "id": "container-trash-dumpster",
+       "longest.min": 0.6,
+       "longest.max": 2,
+       "nouns": [
+        "dumpster",
+        "skip"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-bag",
+     "thin.min": 0.005,
+     "band.textile-cloth": [
+      "taupe",
+      "ivory"
+     ],
+     "nouns": [
+      "bag",
+      "suitcase",
+      "luggage"
+     ],
+     "children": [
+      {
+       "id": "container-bag-sack",
+       "longest.min": 0.25,
+       "longest.max": 0.6,
+       "nouns": [
+        "sack",
+        "loot sack",
+        "trash bag"
+       ]
+      },
+      {
+       "id": "container-bag-kit",
+       "longest.min": 0.3,
+       "longest.max": 0.45,
+       "nouns": [
+        "first-aid kit",
+        "health kit",
+        "med kit"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-pot",
+     "longest.min": 0.25,
+     "longest.max": 0.45,
+     "scale": {
+      "small": {
+       "longest.min": 0.15,
+       "longest.max": 0.25
+      },
+      "big": 2
+     },
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "nouns": [
+      "pot",
+      "amphora"
+     ],
+     "children": [
+      {
+       "id": "container-pot-vase",
+       "longest.min": 0.2,
+       "longest.max": 0.5,
+       "thin.min": 0.012,
+       "nouns": [
+        "vase"
+       ]
+      },
+      {
+       "id": "container-pot-jar",
+       "longest.min": 0.1,
+       "longest.max": 0.25,
+       "band.ceramic": [
+        "terracotta",
+        "sienna",
+        "ivory"
+       ],
+       "nouns": [
+        "jar",
+        "canister",
+        "tin"
+       ]
+      },
+      {
+       "id": "container-pot-urn",
+       "longest.min": 0.25,
+       "longest.max": 0.4,
+       "nouns": [
+        "urn"
+       ]
+      },
+      {
+       "id": "container-pot-planter",
+       "longest.min": 0.25,
+       "longest.max": 0.7,
+       "band.ceramic": [
+        "terracotta",
+        "ivory"
+       ],
+       "nouns": [
+        "planter",
+        "flower pot",
+        "plant pot",
+        "planter box"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.1,
+         "longest.max": 0.15
+        },
+        "big": 2
+       }
+      },
+      {
+       "id": "container-pot-jug",
+       "longest.min": 0.2,
+       "longest.max": 0.45,
+       "nouns": [
+        "jug",
+        "pitcher",
+        "ewer"
+       ]
+      }
      ],
      "thin.min": 0.005
+    },
+    {
+     "id": "container-can",
+     "longest.min": 0.2,
+     "longest.max": 0.3,
+     "nouns": [
+      "can"
+     ],
+     "children": [
+      {
+       "id": "container-can-wateringcan",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "nouns": [
+        "watering can"
+       ]
+      },
+      {
+       "id": "container-can-gas",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "nouns": [
+        "gas can",
+        "jerrycan",
+        "fuel can"
+       ]
+      },
+      {
+       "id": "container-can-soda",
+       "longest.min": 0.1,
+       "longest.max": 0.15,
+       "nouns": [
+        "soda can",
+        "drink can",
+        "beer can"
+       ]
+      },
+      {
+       "id": "container-can-food",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "nouns": [
+        "food can",
+        "tin can",
+        "canned food"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-carton",
+     "longest.min": 0.1,
+     "longest.max": 0.3,
+     "nouns": [
+      "carton"
+     ],
+     "children": [
+      {
+       "id": "container-carton-drink",
+       "longest.min": 0.15,
+       "longest.max": 0.3,
+       "nouns": [
+        "milk carton",
+        "drink carton",
+        "juice carton"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-cargo",
+     "longest.min": 1.8,
+     "longest.max": 2.5,
+     "scale": {
+      "small": {
+       "longest.min": 0.6,
+       "longest.max": 0.9
+      }
+     },
+     "nouns": [
+      "shipping container",
+      "cargo container"
+     ]
+    },
+    {
+     "id": "container-basket",
+     "longest.min": 0.25,
+     "longest.max": 0.45,
+     "nouns": [
+      "basket"
+     ]
+    },
+    {
+     "id": "container-cylinder",
+     "longest.min": 0.4,
+     "longest.max": 0.6,
+     "thin.min": 0.005,
+     "nouns": [
+      "gas cylinder",
+      "vat"
+     ],
+     "children": [
+      {
+       "id": "container-cylinder-tank",
+       "longest.min": 0.15,
+       "longest.max": 0.6,
+       "nouns": [
+        "gas tank",
+        "propane tank",
+        "gas bottle",
+        "gas canister"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-cage",
+     "longest.min": 0.5,
+     "longest.max": 2,
+     "nouns": [
+      "cage"
+     ]
+    },
+    {
+     "id": "container-trough",
+     "longest.min": 0.6,
+     "longest.max": 1,
+     "nouns": [
+      "trough"
+     ]
+    },
+    {
+     "id": "container-pallet",
+     "longest.min": 0.45,
+     "longest.max": 0.6,
+     "scale": {
+      "big": 2
+     },
+     "band.wood-mid": [
+      "camel",
+      "chestnut"
+     ],
+     "nouns": [
+      "pallet",
+      "covered pallet"
+     ]
+    },
+    {
+     "id": "container-safe",
+     "longest.min": 0.3,
+     "longest.max": 0.45,
+     "nouns": [
+      "safe"
+     ]
+    },
+    {
+     "id": "container-tableware",
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "longest.min": 0.2,
+     "longest.max": 0.4,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "children": [
+      {
+       "id": "container-tableware-plate",
+       "longest.min": 0.2,
+       "longest.max": 0.3,
+       "has": [
+        [
+         "ceramic",
+         "metal-iron-mid",
+         "metal-iron-dark",
+         "metal-steel",
+         "wood",
+         "bark"
+        ]
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.1,
+         "longest.max": 0.2
+        }
+       },
+       "nouns": [
+        "plate",
+        "dish",
+        "saucer"
+       ],
+       "thin.min": 0.005
+      },
+      {
+       "id": "container-tableware-serving",
+       "longest.min": 0.35,
+       "longest.max": 0.6,
+       "children": [
+        {
+         "id": "container-tableware-serving-tray",
+         "longest.min": 0.25,
+         "longest.max": 0.45,
+         "thin.min": 0.005,
+         "nouns": [
+          "tray",
+          "platter",
+          "tea tray"
+         ]
+        },
+        {
+         "id": "container-tableware-serving-stand",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "nouns": [
+          "pastry stand",
+          "cake stand",
+          "tiered stand"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "container-tableware-bowl",
+       "high.min": 0.05,
+       "high.max": 0.15,
+       "has": [
+        [
+         "ceramic",
+         "metal-iron-mid",
+         "metal-iron-dark",
+         "metal-steel",
+         "wood",
+         "bark"
+        ]
+       ],
+       "nouns": [
+        "bowl"
+       ],
+       "thin.min": 0.005
+      },
+      {
+       "id": "container-tableware-drinkware",
+       "longest.min": 0.1,
+       "longest.max": 0.3,
+       "band.wood": [
+        "camel",
+        "chestnut"
+       ],
+       "children": [
+        {
+         "id": "container-tableware-drinkware-mug",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "thin.min": 0.005,
+         "has": [
+          [
+           "wood",
+           "bark",
+           "ceramic"
+          ]
+         ],
+         "nouns": [
+          "mug"
+         ]
+        },
+        {
+         "id": "container-tableware-drinkware-goblet",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "thin.min": 0.005,
+         "scale": {
+          "big": 2
+         },
+         "nouns": [
+          "goblet",
+          "chalice"
+         ]
+        },
+        {
+         "id": "container-tableware-drinkware-tankard",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "has": [
+          [
+           "wood",
+           "bark",
+           "metal"
+          ]
+         ],
+         "nouns": [
+          "tankard",
+          "stein",
+          "ale mug",
+          "flagon"
+         ]
+        },
+        {
+         "id": "container-tableware-drinkware-cup",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "thin.min": 0.005,
+         "nouns": [
+          "cup",
+          "teacup",
+          "demitasse"
+         ]
+        },
+        {
+         "id": "container-tableware-drinkware-glass",
+         "longest.min": 0.1,
+         "longest.max": 0.2,
+         "nouns": [
+          "glass",
+          "drinking glass",
+          "beer glass",
+          "shot glass",
+          "milk glass"
+         ],
+         "thin.min": 0.005
+        },
+        {
+         "id": "container-tableware-drinkware-takeaway",
+         "longest.min": 0.2,
+         "longest.max": 0.25,
+         "thin.min": 0.005,
+         "nouns": [
+          "takeaway cup",
+          "to-go cup",
+          "soda cup",
+          "frappe",
+          "iced coffee"
+         ]
+        },
+        {
+         "id": "container-tableware-drinkware-stemware",
+         "longest.min": 0.1,
+         "longest.max": 0.25,
+         "thin.min": 0.005,
+         "nouns": [
+          "wine glass",
+          "champagne glass",
+          "cocktail glass",
+          "cognac glass"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "container-tableware-condiment",
+       "longest.min": 0.1,
+       "longest.max": 0.15,
+       "scale": {
+        "big": {
+         "longest.min": 0.2,
+         "longest.max": 0.35
+        }
+       },
+       "nouns": [
+        "salt shaker",
+        "pepper shaker",
+        "pepper mill",
+        "pepper grinder",
+        "shaker"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-cookware",
+     "longest.min": 0.15,
+     "longest.max": 0.35,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "nouns": [],
+     "children": [
+      {
+       "id": "container-cookware-pan",
+       "longest.min": 0.25,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "scale": {
+        "big": 2
+       },
+       "nouns": [
+        "pan"
+       ],
+       "children": [
+        {
+         "id": "container-cookware-pan-frying",
+         "longest.min": 0.35,
+         "longest.max": 0.5,
+         "nouns": [
+          "frying pan",
+          "skillet"
+         ]
+        },
+        {
+         "id": "container-cookware-pan-saucepan",
+         "longest.min": 0.3,
+         "longest.max": 0.4,
+         "nouns": [
+          "saucepan",
+          "sauce pan"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "container-cookware-cookpot",
+       "longest.min": 0.3,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "band.ceramic": [
+        "terracotta"
+       ],
+       "nouns": [
+        "cookpot",
+        "cooking pot",
+        "crockpot"
+       ],
+       "children": [
+        {
+         "id": "container-cookware-cookpot-cauldron",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "nouns": [
+          "cauldron"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "container-cookware-kettle",
+       "longest.min": 0.25,
+       "longest.max": 0.35,
+       "thin.min": 0.005,
+       "nouns": [
+        "kettle",
+        "teapot"
+       ]
+      },
+      {
+       "id": "container-cookware-board",
+       "longest.min": 0.2,
+       "longest.max": 0.45,
+       "nouns": [
+        "cutting board",
+        "chopping board",
+        "charcuterie board"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-packaging",
+     "longest.min": 0.1,
+     "longest.max": 0.25,
+     "thin.min": 0.005,
+     "nouns": [
+      "blister pack",
+      "luggage tag"
+     ],
+     "children": [
+      {
+       "id": "container-packaging-takeaway",
+       "longest.min": 0.15,
+       "longest.max": 0.5,
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-iron-dark"
+       ],
+       "has": [
+        [
+         "wood",
+         "bark",
+         "paper",
+         "plastic",
+         "metal"
+        ]
+       ],
+       "nouns": [
+        "takeaway box",
+        "take-away box",
+        "pizza box",
+        "egg carton"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -3523,18 +3886,6 @@
           "game controller",
           "joystick"
          ]
-        },
-        {
-         "id": "gear-household-electronics-circuit",
-         "longest.min": 0.05,
-         "longest.max": 0.2,
-         "thin.min": 0.026,
-         "nouns": [
-          "circuit board",
-          "microchip",
-          "memory module",
-          "ssd"
-         ]
         }
        ]
       },
@@ -3632,126 +3983,6 @@
           "balance scale",
           "hanging scale",
           "kitchen scale"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-instrument-workshop",
-       "longest.min": 0.45,
-       "longest.max": 1.2,
-       "mat.metal": [
-        "metal-steel"
-       ],
-       "children": [
-        {
-         "id": "gear-instrument-workshop-anvil",
-         "longest.min": 0.45,
-         "longest.max": 0.6,
-         "nouns": [
-          "anvil"
-         ]
-        },
-        {
-         "id": "gear-instrument-workshop-grinder",
-         "longest.min": 0.5,
-         "longest.max": 0.8,
-         "nouns": [
-          "grinder",
-          "grindstone",
-          "workbench (grinding)"
-         ]
-        },
-        {
-         "id": "gear-instrument-workshop-chain",
-         "longest.min": 0.05,
-         "longest.max": 0.8,
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-iron-mid"
-         ],
-         "tpu.max": 10000,
-         "palette.paper-cardboard": [
-          "amber"
-         ],
-         "band.special-organic": [
-          "tan"
-         ],
-         "nouns": [
-          "chain",
-          "chain link",
-          "chain coil",
-          "shackle"
-         ]
-        },
-        {
-         "id": "gear-instrument-workshop-hook",
-         "longest.min": 0.15,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-iron-mid"
-         ],
-         "tpu.max": 10000,
-         "palette.paper-cardboard": [
-          "amber"
-         ],
-         "band.special-organic": [
-          "tan"
-         ],
-         "nouns": [
-          "hook",
-          "meat hook",
-          "fish hook",
-          "fishing lure"
-         ]
-        },
-        {
-         "id": "gear-instrument-workshop-fastener",
-         "longest.min": 0.05,
-         "longest.max": 0.6,
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-iron-mid"
-         ],
-         "tpu.max": 10000,
-         "palette.paper-cardboard": [
-          "amber"
-         ],
-         "band.special-organic": [
-          "tan"
-         ],
-         "nouns": [
-          "screw",
-          "nail",
-          "bolt (fastener)",
-          "pin",
-          "tent peg",
-          "clothes peg"
-         ]
-        },
-        {
-         "id": "gear-instrument-workshop-rope",
-         "longest.min": 0.3,
-         "longest.max": 3,
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-iron-mid"
-         ],
-         "tpu.max": 10000,
-         "palette.paper-cardboard": [
-          "amber"
-         ],
-         "band.special-organic": [
-          "tan"
-         ],
-         "nouns": [
-          "rope",
-          "rope coil",
-          "rope bundle",
-          "net",
-          "fishing net",
-          "cable drum"
          ]
         }
        ]
@@ -3929,7 +4160,6 @@
       "machine",
       "industrial machine",
       "press",
-      "piston",
       "scanner (industrial)"
      ],
      "children": [
@@ -3988,6 +4218,43 @@
        ]
       }
      ]
+    },
+    {
+     "id": "gear-forge",
+     "longest.min": 0.45,
+     "longest.max": 4,
+     "nouns": [
+      "furnace",
+      "smelter",
+      "forge (hearth)",
+      "bellows"
+     ],
+     "children": [
+      {
+       "id": "gear-forge-anvil",
+       "longest.min": 0.45,
+       "longest.max": 0.6,
+       "mat.metal": [
+        "metal-steel"
+       ],
+       "nouns": [
+        "anvil"
+       ]
+      },
+      {
+       "id": "gear-forge-grinder",
+       "longest.min": 0.5,
+       "longest.max": 0.8,
+       "mat.metal": [
+        "metal-steel"
+       ],
+       "nouns": [
+        "grinder",
+        "grindstone",
+        "workbench (grinding)"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -3996,6 +4263,7 @@
    "children": [
     {
      "id": "decor-wall",
+     "thin.min": 0.012,
      "children": [
       {
        "id": "decor-wall-frame",
@@ -5141,39 +5409,6 @@
        ]
       },
       {
-       "id": "build-prefab-mechanism",
-       "children": [
-        {
-         "id": "build-prefab-mechanism-lever",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "mat.metal": [
-          "metal-steel"
-         ],
-         "tpu.max": 10000,
-         "nouns": [
-          "lever",
-          "control lever",
-          "switch lever"
-         ]
-        },
-        {
-         "id": "build-prefab-mechanism-button",
-         "longest.min": 0.15,
-         "longest.max": 0.9,
-         "mat.metal": [
-          "metal-steel"
-         ],
-         "tpu.max": 10000,
-         "nouns": [
-          "button (floor)",
-          "pressure plate",
-          "jump pad"
-         ]
-        }
-       ]
-      },
-      {
        "id": "build-prefab-road",
        "longest.min": 0.7,
        "longest.max": 4.5,
@@ -5243,16 +5478,6 @@
           "long bridge"
          ]
         }
-       ]
-      },
-      {
-       "id": "build-prefab-pipe",
-       "longest.min": 0.4,
-       "longest.max": 1.2,
-       "nouns": [
-        "pipe",
-        "pipe section",
-        "pipe valve"
        ]
       }
      ]
@@ -6343,33 +6568,6 @@
            ]
           }
          ]
-        },
-        {
-         "id": "infra-vehicle-land-wheel",
-         "longest.min": 0.25,
-         "longest.max": 0.5,
-         "nouns": [
-          "wheel"
-         ],
-         "children": [
-          {
-           "id": "infra-vehicle-land-wheel-wooden",
-           "nouns": [
-            "wooden wheel",
-            "cartwheel"
-           ]
-          },
-          {
-           "id": "infra-vehicle-land-wheel-tire",
-           "longest.min": 0.3,
-           "longest.max": 0.4,
-           "nouns": [
-            "tire",
-            "tyre",
-            "tire stack"
-           ]
-          }
-         ]
         }
        ]
       }
@@ -6533,16 +6731,6 @@
         "letterbox",
         "post box",
         "night deposit"
-       ]
-      },
-      {
-       "id": "infra-marker-hydrant",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "tpu.max": 5000,
-       "nouns": [
-        "fire hydrant",
-        "hydrant"
        ]
       },
       {
