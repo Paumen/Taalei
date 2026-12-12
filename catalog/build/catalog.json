@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 244
+    "kinds": 245
    }
   },
   {
@@ -26952,7 +26952,7 @@
    "name": "Actor",
    "type": "kind",
    "description": "Characters, what they wear and what they hold in hand.",
-   "count": 1044,
+   "count": 1040,
    "color": "#8a6fb0"
   },
   {
@@ -26988,7 +26988,7 @@
    "name": "Held",
    "type": "kind",
    "description": "",
-   "count": 847
+   "count": 843
   },
   {
    "id": "actor-held-weapon",
@@ -27380,7 +27380,7 @@
    "name": "Sport",
    "type": "kind",
    "description": "",
-   "count": 26
+   "count": 22
   },
   {
    "id": "actor-held-sport-ball",
@@ -28915,14 +28915,14 @@
    "name": "Gear",
    "type": "kind",
    "description": "Things a character operates where they stand: household devices, venue pieces, instruments, machines.",
-   "count": 676
+   "count": 680
   },
   {
    "id": "gear-venue",
    "name": "Venue",
    "type": "kind",
    "description": "",
-   "count": 159
+   "count": 163
   },
   {
    "id": "gear-venue-playground",
@@ -28979,7 +28979,7 @@
    "name": "Gym",
    "type": "kind",
    "description": "Gym weight or machine: dumbbell, barbell, kettlebell, plates, treadmill, exercise bike, power rack, punching bag.",
-   "count": 5
+   "count": 9
   },
   {
    "id": "gear-venue-table",
@@ -30302,7 +30302,7 @@
    "name": "Bathroom",
    "type": "kind",
    "description": "Fixed bathroom fitting: toilet, bathtub, shower, washbasin, bathroom mirror, towel rail, changing stall.",
-   "count": 56
+   "count": 61
   },
   {
    "id": "build-interior-bathroom-bath",
@@ -30354,14 +30354,7 @@
    "count": 8
   },
   {
-   "id": "build-interior-kitchen",
-   "name": "Kitchen",
-   "type": "kind",
-   "description": "Fixed kitchen fitting: kitchen roll holder.",
-   "count": 5
-  },
-  {
-   "id": "build-interior-kitchen-towelroll",
+   "id": "build-interior-bathroom-towelroll",
    "name": "Kitchen roll",
    "type": "kind",
    "description": "Kitchen roll, paper towel, or a standing or wall holder with a roll.",
@@ -33063,6 +33056,7 @@
   "build-interior-bathroom-toilet",
   "build-interior-bathroom-toiletroll",
   "build-interior-bathroom-towelrail",
+  "build-interior-bathroom-towelroll",
   "build-interior-fireplace",
   "build-interior-furniture",
   "build-interior-furniture-bed",
@@ -33088,7 +33082,6 @@
   "build-interior-furniture-storage-rack-coat",
   "build-interior-furniture-storage-rack-weapon",
   "build-interior-furniture-storage-shelf",
-  "build-interior-kitchen-towelroll",
   "build-interior-light-lamp-ceiling",
   "build-interior-light-lamp-ceiling-fan",
   "build-interior-light-lamp-chandelier",
@@ -34251,6 +34244,12 @@
    "longest.max": 0.5,
    "tpu.max": 5000
   },
+  "build-interior-bathroom-towelroll": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.4,
+   "tpu.max": 5000
+  },
   "build-interior-fireplace": {
    "high.max": 8,
    "longest.min": 0.4,
@@ -34462,12 +34461,6 @@
    "high.max": 0.4,
    "longest.min": 0.05,
    "longest.max": 30,
-   "tpu.max": 5000
-  },
-  "build-interior-kitchen-towelroll": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.4,
    "tpu.max": 5000
   },
   "build-interior-light-lamp-ceiling": {
@@ -38987,7 +38980,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.77,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -45531,7 +45524,7 @@
     "metal-gold",
     "special-liquid"
    ],
-   "thickRel": 1.57,
+   "thickRel": 1.55,
    "lint": [
     {
      "level": "warning",
@@ -77630,7 +77623,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 1.94
+   "thickRel": 1.9
   },
   {
    "kit": "fs-house",
@@ -77723,7 +77716,7 @@
     "textile-cloth-dark"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 0.75,
+   "thickRel": 0.73,
    "lint": [
     {
      "level": "warning",
@@ -77773,7 +77766,7 @@
     "mounted"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 2.27
+   "thickRel": 2.24
   },
   {
    "kit": "fs-house",
@@ -96827,7 +96820,7 @@
     "ct",
     "wood-mid"
    ],
-   "thickRel": 1.97
+   "thickRel": 1.93
   },
   {
    "kit": "household",
@@ -96914,7 +96907,7 @@
     "ct",
     "metal-steel"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.85
   },
   {
    "kit": "household",
@@ -97979,7 +97972,7 @@
    "kit": "household",
    "name": "dumbbell",
    "hash": "db4981d1b5",
-   "kind": "actor-held-sport",
+   "kind": "gear-venue-gym",
    "size": "s",
    "wdh": [
     0.259,
@@ -98017,7 +98010,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.68
   },
   {
    "kit": "household",
@@ -99962,7 +99955,14 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.4,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.4 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "household",
@@ -106995,7 +106995,7 @@
     "metal-steel",
     "special-liquid"
    ],
-   "thickRel": 1.31
+   "thickRel": 1.29
   },
   {
    "kit": "isa-bathroom",
@@ -112233,7 +112233,7 @@
    "collection": "isa-tt",
    "name": "paper-towel-holder",
    "hash": "f89f9edce3",
-   "kind": "build-interior-kitchen-towelroll",
+   "kind": "build-interior-bathroom-towelroll",
    "size": "s",
    "wdh": [
     0.099,
@@ -112269,7 +112269,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.39
+   "thickRel": 2.4
   },
   {
    "kit": "isa-kitchen",
@@ -112968,7 +112968,7 @@
    "collection": "isa-tt",
    "name": "wall-paper-towel-holder",
    "hash": "aa7a45179f",
-   "kind": "build-interior-kitchen-towelroll",
+   "kind": "build-interior-bathroom-towelroll",
    "size": "s",
    "wdh": [
     0.397,
@@ -113009,7 +113009,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.86
+   "thickRel": 1.87
   },
   {
    "kit": "isa-kitchen",
@@ -115259,7 +115259,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.41
+   "thickRel": 0.4
   },
   {
    "kit": "isa-picnic",
@@ -147148,7 +147148,7 @@
    "collection": "kay-interior",
    "name": "paper-towel",
    "hash": "96a3e320a9",
-   "kind": "build-interior-kitchen-towelroll",
+   "kind": "build-interior-bathroom-towelroll",
    "size": "s",
    "wdh": [
     0.15,
@@ -147184,7 +147184,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.88
   },
   {
    "kit": "kay-food",
@@ -147710,7 +147710,7 @@
    "collection": "kay-interior",
    "name": "shelf-paper-towel",
    "hash": "9ea87b3cd9",
-   "kind": "build-interior-kitchen-towelroll",
+   "kind": "build-interior-bathroom-towelroll",
    "size": "s",
    "wdh": [
     0.3,
@@ -147751,7 +147751,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.61
+   "thickRel": 1.62
   },
   {
    "kit": "kay-food",
@@ -148690,7 +148690,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.25
   },
   {
    "kit": "kay-food",
@@ -161452,7 +161452,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.02
   },
   {
    "kit": "kay-holiday",
@@ -161955,7 +161955,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.01
   },
   {
    "kit": "kay-holiday",
@@ -163941,7 +163941,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.02
   },
   {
    "kit": "kay-minigame",
@@ -168319,7 +168319,7 @@
    ],
    "variant": "kay-platformer/ball",
    "recolourOf": "kay-platformer/ball",
-   "thickRel": 1.04
+   "thickRel": 1.02
   },
   {
    "kit": "kay-platformer",
@@ -168365,7 +168365,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/ball",
-   "thickRel": 1.04
+   "thickRel": 1.02
   },
   {
    "kit": "kay-platformer",
@@ -207490,7 +207490,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.21
   },
   {
    "kit": "ken-furniture",
@@ -211376,7 +211376,7 @@
      }
     }
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "warning",
@@ -211436,7 +211436,7 @@
     "modern"
    ],
    "variant": "ken-furniture/shower",
-   "thickRel": 0.77,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -241494,7 +241494,7 @@
     "plastic",
     "wood-mid"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.55
   },
   {
    "kit": "ken-skate",
@@ -270357,7 +270357,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 2.26
+   "thickRel": 2.22
   },
   {
    "kit": "lpa-construction",
@@ -270402,7 +270402,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 0.8
+   "thickRel": 0.79
   },
   {
    "kit": "lpa-construction",
@@ -272991,7 +272991,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.91,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "error",
@@ -274678,7 +274678,7 @@
    "kit": "lpa-home",
    "name": "kitchen-roll",
    "hash": "cc17d4afad",
-   "kind": "build-interior-kitchen-towelroll",
+   "kind": "build-interior-bathroom-towelroll",
    "size": "s",
    "wdh": [
     0.178,
@@ -274715,7 +274715,7 @@
     "metal-steel",
     "paper-sheet"
    ],
-   "thickRel": 1.85
+   "thickRel": 1.86
   },
   {
    "kit": "lpa-home",
@@ -275646,7 +275646,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 2.24,
+   "thickRel": 2.21,
    "lint": [
     {
      "level": "warning",
@@ -276343,7 +276343,7 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.14
   },
   {
    "kit": "lpa-home",
@@ -276477,7 +276477,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.95
   },
   {
    "kit": "lpa-home",
@@ -285222,7 +285222,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.58
   },
   {
    "kit": "lpa-west",
@@ -287937,7 +287937,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1.71
+   "thickRel": 1.68
   },
   {
    "kit": "m3-base",
@@ -290041,7 +290041,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 0.97,
+   "thickRel": 0.98,
    "lint": [
     {
      "level": "warning",
@@ -293551,7 +293551,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.36
   },
   {
    "kit": "m3-base",
@@ -294507,7 +294507,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.85
   },
   {
    "kit": "m3-base",
@@ -301116,7 +301116,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.46,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "error",
@@ -301496,7 +301496,7 @@
    "kit": "m3-base",
    "name": "hex-dumbbell",
    "hash": "063040e0af",
-   "kind": "actor-held-sport",
+   "kind": "gear-venue-gym",
    "size": "s",
    "wdh": [
     0.348,
@@ -301534,7 +301534,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.96
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -302789,7 +302789,7 @@
    "kit": "m3-base",
    "name": "kettlebell-01",
    "hash": "04a104bf11",
-   "kind": "actor-held-sport",
+   "kind": "gear-venue-gym",
    "size": "s",
    "wdh": [
     0.202,
@@ -302822,7 +302822,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.99
+   "thickRel": 1.03
   },
   {
    "kit": "m3-base",
@@ -317042,7 +317042,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/skateboard-setup",
-   "thickRel": 0.59
+   "thickRel": 0.58
   },
   {
    "kit": "m3-base",
@@ -317091,7 +317091,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/skateboard-setup",
-   "thickRel": 0.61
+   "thickRel": 0.6
   },
   {
    "kit": "m3-base",
@@ -321407,7 +321407,7 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 1.43
+   "thickRel": 1.41
   },
   {
    "kit": "m3-base",
@@ -321617,7 +321617,7 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 0.51
+   "thickRel": 0.5
   },
   {
    "kit": "m3-base",
@@ -321659,7 +321659,7 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 1.9
+   "thickRel": 1.87
   },
   {
    "kit": "m3-base",
@@ -322536,7 +322536,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1.63,
+   "thickRel": 1.64,
    "lint": [
     {
      "level": "error",
@@ -322834,7 +322834,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.05
+   "thickRel": 1.02
   },
   {
    "kit": "m3-base",
@@ -356128,7 +356128,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.92
   },
   {
    "kit": "quat-interior",
@@ -360094,7 +360094,7 @@
     "paper-sheet",
     "qua"
    ],
-   "thickRel": 1
+   "thickRel": 0.98
   },
   {
    "kit": "quat-interior",
@@ -360221,7 +360221,7 @@
     "qua",
     "textile-cloth-light"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "quat-interior",
@@ -422353,7 +422353,7 @@
     "sq",
     "wood-mid"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.18
   },
   {
    "kit": "sq-cards",
@@ -422599,7 +422599,7 @@
     "wood-dark"
    ],
    "variant": "sq-cards/play-table",
-   "thickRel": 0.82
+   "thickRel": 0.81
   },
   {
    "kit": "sq-cards",
@@ -423376,7 +423376,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.78
   },
   {
    "kit": "sq-casino",
@@ -423568,7 +423568,7 @@
     "textile-cloth-light",
     "wood-dark"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.95
   },
   {
    "kit": "sq-casino",
@@ -424579,7 +424579,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.52
   },
   {
    "kit": "sq-gym",
@@ -424624,7 +424624,7 @@
     "sq",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.74
+   "thickRel": 1.44
   },
   {
    "kit": "sq-gym",
@@ -424674,12 +424674,12 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.41,
+   "thickRel": 0.22,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
+     "text": "I01 thickRel 0.22 wants min 0.5"
     }
    ]
   },
@@ -425828,7 +425828,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.79
   },
   {
    "kit": "sq-pool",
@@ -425875,7 +425875,7 @@
     "sq"
    ],
    "specialBand": "5,2",
-   "thickRel": 2.03,
+   "thickRel": 1.99,
    "lint": [
     {
      "level": "warning",
@@ -443474,12 +443474,12 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.48,
+   "thickRel": 0.47,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
+     "text": "I01 thickRel 0.47 wants min 0.5"
     }
    ]
   },
@@ -443761,7 +443761,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.06
   },
   {
    "kit": "styloo-school",
@@ -443803,7 +443803,7 @@
     "paper-sheet",
     "sty"
    ],
-   "thickRel": 1.51
+   "thickRel": 1.49
   },
   {
    "kit": "styloo-school",
@@ -448540,7 +448540,7 @@
    "kit": "taalei-kit",
    "name": "kettlebell",
    "hash": "58e79d1e9b",
-   "kind": "actor-held-sport",
+   "kind": "gear-venue-gym",
    "size": "s",
    "wdh": [
     0.17,
@@ -448572,7 +448572,7 @@
    "tags": [
     "metal-iron-dark"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.08
   },
   {
    "kit": "taalei-kit",
@@ -450209,7 +450209,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.96
+   "thickRel": 1.56
   },
   {
    "kit": "taalei-kit",
@@ -462081,7 +462081,7 @@
     "rubber",
     "wood-dark"
    ],
-   "thickRel": 1.44,
+   "thickRel": 1.42,
    "lint": [
     {
      "level": "warning",
@@ -476364,7 +476364,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.01
+   "thickRel": 0.99
   },
   {
    "kit": "zombie-weapons",
@@ -476496,7 +476496,7 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.57
   },
   {
    "kit": "zombie-weapons",
