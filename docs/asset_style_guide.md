@@ -252,7 +252,7 @@ Parts, nouns and groups the catalogue does not record. Checked by eye.
 | `M18` | `*` fastener joining `stone`, `bone`, `metal-steel` to `wood` | `part:fastener` | is | `leather` |
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
 | `M24` | `kind:infra-vehicle-part` | `part:sail` | is | `textile-cloth:` |
-| `M25` | `kind:infra-vehicle-watercraft` | `mat:wood` | min | 2 |
+| `M25` | `kind:infra-vehicle-water` | `mat:wood` | min | 2 |
 | `M28` | `kind:resource-knowledge-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
 | `M35` | `kind:build-prefab-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
@@ -288,7 +288,7 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B38` | `kind:resource-food-grain` wheat, straw | model | is | `tan` |
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
 | `B40` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
-| `B42` | `kind:infra-vehicle-watercraft & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
+| `B42` | `kind:infra-vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
 | `B43` | `kind:infra-vehicle-part` sails \| `kind:build-finished-structure-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
 | `B46` | `kind:resource-knowledge-scroll` | `part:text` | is | `slate` |
 | `B47` | `kind:resource-knowledge-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
@@ -307,7 +307,7 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B63` | `kind:env-terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
 | `B64` `B65` `B66` | `kind:build-finished`; `kind:build-prefab-wall \| kind:infra-barrier-wall`; `kind:infra-vehicle & !kind:infra-vehicle-part` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
 | `B67` `B68` `B69` | `kind:build-prefab-roof`; `kind:infra-barrier-fence`; `kind:build-prefab-door \| kind:build-prefab-frame \| kind:build-prefab-pillar \| kind:build-prefab-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
-| `B70` `B74` | `kind:env-living-flora & !kind:env-living-flora-tree & !kind:env-living-flora-coral`; `kind:env-living-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
+| `B70` `B74` | `kind:env-living-flora & !kind:env-living-flora-tree & !kind:env-living-fauna-coral`; `kind:env-living-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
 | `B71` | `kind:env-living-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
 | `B72` | as `B71` | stem | dark under the cap to light at the base |
 | `B73` | `kind:env-terrain-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
