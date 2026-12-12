@@ -280,18 +280,6 @@
            ]
           },
           {
-           "id": "actor-held-weapon-ranged-ammunition",
-           "longest.min": 0.12,
-           "longest.max": 0.22,
-           "nouns": [
-            "bullet",
-            "cartridge",
-            "foam dart",
-            "magazine",
-            "clip (ammunition)"
-           ]
-          },
-          {
            "id": "actor-held-weapon-ranged-firearm",
            "mat.metal": [
             "metal-steel",
@@ -424,75 +412,6 @@
             "staff",
             "wizard staff"
            ]
-          }
-         ]
-        },
-        {
-         "id": "actor-held-weapon-explosive",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-dark",
-          "metal-iron-mid",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "scale": {
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 1.4
-          }
-         },
-         "thin.min": 0.012,
-         "nouns": [
-          "explosive",
-          "molotov cocktail"
-         ],
-         "children": [
-          {
-           "id": "actor-held-weapon-explosive-dynamite",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "nouns": [
-            "dynamite",
-            "time bomb",
-            "tnt"
-           ]
-          },
-          {
-           "id": "actor-held-weapon-explosive-grenade",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "nouns": [
-            "grenade"
-           ],
-           "thin.min": 0.005
-          },
-          {
-           "id": "actor-held-weapon-explosive-mine",
-           "longest.min": 0.15,
-           "longest.max": 0.3,
-           "nouns": [
-            "claymore",
-            "landmine"
-           ]
-          },
-          {
-           "id": "actor-held-weapon-explosive-powder",
-           "longest.min": 0.1,
-           "longest.max": 0.25,
-           "nouns": [
-            "bomb",
-            "fuse bomb",
-            "smoke bomb"
-           ],
-           "scale": {
-            "big": {
-             "longest.min": 0.25,
-             "longest.max": 0.4
-            }
-           }
           }
          ]
         }
@@ -685,47 +604,8 @@
        ]
       },
       {
-       "id": "actor-held-key",
-       "has": [
-        [
-         "metal-iron-mid",
-         "metal-iron-dark",
-         "metal-steel",
-         "metal-gold"
-        ]
-       ],
-       "longest.min": 0.05,
-       "longest.max": 0.3,
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "ivory"
-       ],
-       "nouns": [
-        "key"
-       ]
-      },
-      {
        "id": "actor-held-sport",
-       "thin.min": 0.005,
-       "children": [
-        {
-         "id": "actor-held-sport-ball",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "scale": {
-          "big": 3
-         },
-         "thin.min": 0.005,
-         "nouns": [
-          "ball",
-          "football",
-          "basketball",
-          "beach ball",
-          "bowling ball",
-          "medicine ball"
-         ]
-        }
-       ]
+       "thin.min": 0.005
       },
       {
        "id": "actor-held-craft",
@@ -1974,7 +1854,11 @@
          "band.special-organic": [
           "tan"
          ],
-         "nouns": [],
+         "nouns": [
+          "i-beam",
+          "steel beam",
+          "metal twist"
+         ],
          "children": [
           {
            "id": "resource-materials-raw-metal-ingot",
@@ -2071,54 +1955,48 @@
           "hide roll",
           "pelt"
          ]
+        },
+        {
+         "id": "resource-materials-raw-plank",
+         "longest.min": 0.45,
+         "longest.max": 0.8,
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "thin.min": 0.005,
+         "nouns": [
+          "plank (stock)",
+          "board (loose)"
+         ]
+        },
+        {
+         "id": "resource-materials-raw-brick",
+         "longest.min": 0.2,
+         "longest.max": 0.45,
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "thin.min": 0.005,
+         "nouns": [
+          "brick (loose)",
+          "cut block",
+          "breeze block"
+         ]
         }
        ]
       },
       {
        "id": "resource-materials-components",
+       "nouns": [
+        "beam",
+        "strut",
+        "bracing",
+        "support beam",
+        "truss"
+       ],
        "children": [
-        {
-         "id": "resource-materials-components-structural",
-         "longest.min": 0.5,
-         "longest.max": 0.8,
-         "thin.min": 0.005,
-         "nouns": [
-          "beam",
-          "i-beam",
-          "strut",
-          "bracing",
-          "support beam"
-         ],
-         "children": [
-          {
-           "id": "resource-materials-components-structural-plank",
-           "longest.min": 0.45,
-           "longest.max": 0.8,
-           "tpu.max": 5000,
-           "band.special-organic": [
-            "tan"
-           ],
-           "nouns": [
-            "plank (stock)",
-            "board (loose)"
-           ]
-          },
-          {
-           "id": "resource-materials-components-structural-brick",
-           "longest.min": 0.2,
-           "longest.max": 0.45,
-           "tpu.max": 5000,
-           "band.special-organic": [
-            "tan"
-           ],
-           "nouns": [
-            "brick (loose)",
-            "cut block",
-            "breeze block"
-           ]
-          }
-         ]
-        },
         {
          "id": "resource-materials-components-textile",
          "longest.min": 0.1,
@@ -2127,7 +2005,11 @@
          "nouns": [
           "cloth roll",
           "textile",
-          "cotton reel"
+          "cotton reel",
+          "clothes hanger",
+          "clothes peg",
+          "clothing rack",
+          "laundry"
          ],
          "children": [
           {
@@ -2166,7 +2048,9 @@
           "handle",
           "latch",
           "dial",
-          "button (fitting)"
+          "button (fitting)",
+          "newel cap",
+          "finial"
          ],
          "children": [
           {
@@ -2233,8 +2117,32 @@
             "nail",
             "bolt (fastener)",
             "pin",
-            "tent peg",
-            "clothes peg"
+            "tent peg"
+           ]
+          },
+          {
+           "id": "resource-materials-components-hardware-key",
+           "has": [
+            [
+             "metal-iron-mid",
+             "metal-iron-dark",
+             "metal-steel",
+             "metal-gold"
+            ]
+           ],
+           "longest.min": 0.05,
+           "longest.max": 0.3,
+           "thin.min": 0.005,
+           "band.textile-cloth": [
+            "ivory"
+           ],
+           "tpu.max": 10000,
+           "nouns": [
+            "key",
+            "lock",
+            "padlock",
+            "keycard",
+            "keyring"
            ]
           }
          ]
@@ -2245,10 +2153,7 @@
          "longest.max": 0.7,
          "thin.min": 0.005,
          "nouns": [
-          "tap",
-          "faucet",
           "valve wheel",
-          "drain cover",
           "pipe holder"
          ],
          "children": [
@@ -2272,6 +2177,22 @@
             "fire hydrant",
             "hydrant"
            ]
+          },
+          {
+           "id": "resource-materials-components-plumbing-grate",
+           "nouns": [
+            "drain cover",
+            "grate",
+            "vent",
+            "tree grate"
+           ]
+          },
+          {
+           "id": "resource-materials-components-plumbing-tap",
+           "nouns": [
+            "tap",
+            "faucet"
+           ]
           }
          ]
         },
@@ -2281,10 +2202,7 @@
          "longest.max": 1.4,
          "thin.min": 0.005,
          "nouns": [
-          "battery",
-          "lightbulb",
-          "cable",
-          "light switch"
+          "battery"
          ],
          "children": [
           {
@@ -2313,6 +2231,23 @@
             "pressure plate",
             "jump pad"
            ]
+          },
+          {
+           "id": "resource-materials-components-electrical-cable",
+           "longest.max": 3,
+           "nouns": [
+            "cable",
+            "power line",
+            "electricity wires"
+           ]
+          },
+          {
+           "id": "resource-materials-components-electrical-light",
+           "nouns": [
+            "lightbulb",
+            "light switch",
+            "warning light"
+           ]
           }
          ]
         },
@@ -2322,13 +2257,11 @@
          "longest.max": 2,
          "thin.min": 0.005,
          "nouns": [
-          "cog",
-          "gear (part)",
-          "spring",
           "gasket",
           "piston",
           "propeller",
-          "saw blade"
+          "scope",
+          "silencer"
          ],
          "children": [
           {
@@ -2379,6 +2312,21 @@
             "control lever",
             "switch lever"
            ]
+          },
+          {
+           "id": "resource-materials-components-mechanical-cog",
+           "nouns": [
+            "cog",
+            "gear (part)",
+            "saw blade"
+           ]
+          },
+          {
+           "id": "resource-materials-components-mechanical-spring",
+           "nouns": [
+            "spring",
+            "spring pad"
+           ]
           }
          ]
         }
@@ -2391,11 +2339,90 @@
      "longest.min": 0.05,
      "longest.max": 0.25,
      "thin.min": 0.005,
-     "nouns": [
-      "match",
-      "matchbox",
-      "lighter",
-      "cigarettes"
+     "nouns": [],
+     "children": [
+      {
+       "id": "resource-consumable-office",
+       "longest.min": 0.05,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold"
+       ],
+       "scale": {
+        "small": 0.5
+       },
+       "tpu.max": 10000,
+       "nouns": [
+        "drafting compass",
+        "ruler",
+        "ink bottle",
+        "inkwell",
+        "magnifying glass",
+        "push pin",
+        "pencil cup",
+        "pen cup",
+        "pencil case",
+        "pen holder",
+        "pen tidy",
+        "clipboard",
+        "folder",
+        "ring binder",
+        "paper pad",
+        "paper tidy",
+        "letter rack",
+        "stapler",
+        "sticky note",
+        "paper clip",
+        "bulldog clip",
+        "wax seal stamp",
+        "chalkboard eraser"
+       ],
+       "palette.wax": [
+        "sienna",
+        "terracotta",
+        "amber",
+        "hunter",
+        "moss",
+        "azure",
+        "basalt"
+       ],
+       "children": [
+        {
+         "id": "resource-consumable-office-writing",
+         "nouns": [
+          "pencil",
+          "pen",
+          "marker",
+          "chalk",
+          "crayon"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "resource-consumable-care",
+       "nouns": [
+        "pill",
+        "capsule",
+        "soap bar",
+        "powder compact",
+        "makeup palette",
+        "lipstick"
+       ]
+      },
+      {
+       "id": "resource-consumable-fire",
+       "nouns": [
+        "match",
+        "matchbox",
+        "lighter",
+        "cigarettes",
+        "campfire",
+        "bonfire"
+       ]
+      }
      ]
     }
    ]
@@ -2713,7 +2740,8 @@
         "ketchup bottle",
         "mustard bottle",
         "sauce bottle",
-        "glue bottle"
+        "glue bottle",
+        "tube"
        ]
       },
       {
@@ -3259,7 +3287,10 @@
       "sienna"
      ],
      "tpu.max": 5000,
-     "nouns": [],
+     "nouns": [
+      "mortar and pestle",
+      "cookie cutter"
+     ],
      "children": [
       {
        "id": "container-cookware-pan",
@@ -3881,6 +3912,37 @@
          }
         }
        ]
+      },
+      {
+       "id": "gear-leisure-sport",
+       "thin.min": 0.005,
+       "nouns": [
+        "skateboard",
+        "skateboard part",
+        "frisbee",
+        "table tennis paddle",
+        "air hockey mallet",
+        "hand grip"
+       ],
+       "children": [
+        {
+         "id": "gear-leisure-sport-ball",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "scale": {
+          "big": 3
+         },
+         "thin.min": 0.005,
+         "nouns": [
+          "ball",
+          "football",
+          "basketball",
+          "beach ball",
+          "bowling ball",
+          "medicine ball"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -3952,7 +4014,97 @@
        ],
        "nouns": [
         "pulley",
-        "bear trap"
+        "bear trap",
+        "spike trap",
+        "floor spikes"
+       ]
+      },
+      {
+       "id": "gear-combat-explosive",
+       "longest.min": 0.15,
+       "longest.max": 0.3,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-iron-mid",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "scale": {
+        "big": {
+         "longest.min": 0.6,
+         "longest.max": 1.4
+        }
+       },
+       "thin.min": 0.012,
+       "nouns": [
+        "explosive",
+        "molotov cocktail"
+       ],
+       "children": [
+        {
+         "id": "gear-combat-explosive-dynamite",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "dynamite",
+          "time bomb",
+          "tnt"
+         ]
+        },
+        {
+         "id": "gear-combat-explosive-grenade",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "nouns": [
+          "grenade"
+         ],
+         "thin.min": 0.005
+        },
+        {
+         "id": "gear-combat-explosive-mine",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "nouns": [
+          "claymore",
+          "landmine"
+         ]
+        },
+        {
+         "id": "gear-combat-explosive-powder",
+         "longest.min": 0.1,
+         "longest.max": 0.25,
+         "nouns": [
+          "bomb",
+          "fuse bomb",
+          "smoke bomb"
+         ],
+         "scale": {
+          "big": {
+           "longest.min": 0.25,
+           "longest.max": 0.4
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "gear-combat-ammunition",
+       "longest.min": 0.12,
+       "longest.max": 0.22,
+       "nouns": [
+        "bullet",
+        "cartridge",
+        "foam dart",
+        "magazine",
+        "clip (ammunition)",
+        "arrowhead"
+       ],
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
        ]
       }
      ]
@@ -3964,7 +4116,8 @@
      "thin.min": 0.012,
      "nouns": [
       "autoclave",
-      "bunsen burner"
+      "bunsen burner",
+      "compass"
      ],
      "children": [
       {
@@ -4057,7 +4210,8 @@
      "thin.min": 0.012,
      "nouns": [
       "gramophone",
-      "pos terminal"
+      "pos terminal",
+      "cash register"
      ],
      "children": [
       {
@@ -4072,25 +4226,6 @@
         "record sleeve",
         "game cartridge",
         "usb stick"
-       ]
-      },
-      {
-       "id": "gear-electronics-radio",
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "nouns": [
-        "radio"
-       ],
-       "children": [
-        {
-         "id": "gear-electronics-radio-walkietalkie",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "nouns": [
-          "walkie-talkie"
-         ]
-        }
        ]
       },
       {
@@ -4197,6 +4332,36 @@
           "microphone",
           "mic stand"
          ]
+        },
+        {
+         "id": "gear-electronics-audio-radio",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "thin.min": 0.005,
+         "nouns": [
+          "radio"
+         ],
+         "children": [
+          {
+           "id": "gear-electronics-audio-radio-walkietalkie",
+           "longest.min": 0.2,
+           "longest.max": 0.3,
+           "nouns": [
+            "walkie-talkie"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "gear-electronics-audio-phone",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "thin.min": 0.005,
+         "nouns": [
+          "phone",
+          "telephone",
+          "mobile phone"
+         ]
         }
        ]
       },
@@ -4210,17 +4375,6 @@
         "security camera",
         "film camera",
         "projector"
-       ]
-      },
-      {
-       "id": "gear-electronics-phone",
-       "longest.min": 0.2,
-       "longest.max": 0.35,
-       "thin.min": 0.005,
-       "nouns": [
-        "phone",
-        "telephone",
-        "mobile phone"
        ]
       },
       {
@@ -4272,6 +4426,9 @@
     {
      "id": "decor-wall",
      "thin.min": 0.012,
+     "nouns": [
+      "wall lattice"
+     ],
      "children": [
       {
        "id": "decor-wall-frame",
@@ -4496,7 +4653,10 @@
        ],
        "nouns": [
         "garland",
-        "stocking"
+        "stocking",
+        "garden obelisk",
+        "rose arch",
+        "hourglass"
        ],
        "children": [
         {
@@ -4563,7 +4723,9 @@
        },
        "nouns": [
         "easel",
-        "display easel"
+        "display easel",
+        "lectern",
+        "book stand"
        ],
        "thin.min": 0.005
       },
@@ -5126,10 +5288,7 @@
         {
          "id": "build-prefab-roof-unit",
          "longest.min": 0.5,
-         "longest.max": 2.5
-        },
-        {
-         "id": "build-prefab-roof-trim",
+         "longest.max": 2.5,
          "nouns": [
           "roof tile",
           "ridge tile",
@@ -5609,7 +5768,7 @@
        ]
       },
       {
-       "id": "build-interior-bathroom",
+       "id": "build-interior-sanitary",
        "longest.min": 0.1,
        "longest.max": 1,
        "band.textile-cloth": [
@@ -5617,7 +5776,7 @@
        ],
        "children": [
         {
-         "id": "build-interior-bathroom-bath",
+         "id": "build-interior-sanitary-bath",
          "longest.min": 0.9,
          "longest.max": 1.2,
          "nouns": [
@@ -5626,7 +5785,7 @@
          ]
         },
         {
-         "id": "build-interior-bathroom-toilet",
+         "id": "build-interior-sanitary-toilet",
          "longest.min": 0.35,
          "longest.max": 0.5,
          "nouns": [
@@ -5635,7 +5794,7 @@
          ]
         },
         {
-         "id": "build-interior-bathroom-mirror",
+         "id": "build-interior-sanitary-mirror",
          "longest.min": 0.2,
          "longest.max": 0.6,
          "nouns": [
@@ -5643,16 +5802,7 @@
          ]
         },
         {
-         "id": "build-interior-bathroom-sink",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "nouns": [
-          "bathroom sink",
-          "bathroom cabinet"
-         ]
-        },
-        {
-         "id": "build-interior-bathroom-shower",
+         "id": "build-interior-sanitary-shower",
          "longest.min": 0.7,
          "longest.max": 1.2,
          "nouns": [
@@ -5661,7 +5811,7 @@
          ]
         },
         {
-         "id": "build-interior-bathroom-towelrail",
+         "id": "build-interior-sanitary-towelrail",
          "longest.min": 0.25,
          "longest.max": 0.5,
          "nouns": [
@@ -5669,7 +5819,7 @@
          ]
         },
         {
-         "id": "build-interior-bathroom-toiletroll",
+         "id": "build-interior-sanitary-toiletroll",
          "longest.min": 0.1,
          "longest.max": 0.2,
          "thin.min": 0.005,
@@ -5681,7 +5831,7 @@
          ]
         },
         {
-         "id": "build-interior-bathroom-towelroll",
+         "id": "build-interior-sanitary-towelroll",
          "longest.min": 0.2,
          "longest.max": 0.4,
          "thin.min": 0.005,
@@ -6038,7 +6188,9 @@
            "nouns": [
             "counter sink",
             "kitchen sink",
-            "sink"
+            "sink",
+            "bathroom sink",
+            "bathroom cabinet"
            ]
           },
           {
@@ -6052,32 +6204,6 @@
             "showcase"
            ]
           }
-         ]
-        },
-        {
-         "id": "build-interior-furniture-noticeboard",
-         "longest.min": 0.3,
-         "longest.max": 1.4,
-         "scale": {
-          "small": 0.4,
-          "big": 2
-         },
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "palette.textile-cloth-dark": [
-          "hunter"
-         ],
-         "nouns": [
-          "notice board",
-          "noticeboard",
-          "corkboard",
-          "bulletin board",
-          "chalkboard"
          ]
         }
        ]
@@ -6198,6 +6324,17 @@
           "mid fence",
           "low fence",
           "high fence"
+         ]
+        },
+        {
+         "id": "infra-barrier-fence-postrail",
+         "high.min": 0.35,
+         "high.max": 0.8,
+         "thin.min": 0.012,
+         "nouns": [
+          "post-and-rail fence",
+          "rail fence",
+          "split-rail fence"
          ]
         },
         {
@@ -6345,7 +6482,7 @@
          ]
         },
         {
-         "id": "infra-barrier-traffic-sawhorse",
+         "id": "infra-barrier-traffic-barricade",
          "high.min": 0.3,
          "high.max": 0.6,
          "nouns": [
@@ -6819,6 +6956,39 @@
        "nouns": [
         "flag",
         "pennant"
+       ]
+      },
+      {
+       "id": "infra-marker-noticeboard",
+       "tpu.max": 5000,
+       "thin.min": 0.005,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "longest.min": 0.3,
+       "longest.max": 1.4,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "scale": {
+        "small": 0.4,
+        "big": 2
+       },
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "nouns": [
+        "notice board",
+        "noticeboard",
+        "corkboard",
+        "bulletin board",
+        "chalkboard"
        ]
       }
      ]
@@ -7516,50 +7686,7 @@
   },
   {
    "id": "sweep",
-   "longest.min": 0.05,
-   "longest.max": 0.45,
-   "thin.min": 0.005,
-   "mat.metal": [
-    "metal-steel",
-    "metal-gold"
-   ],
-   "scale": {
-    "small": 0.5
-   },
-   "tpu.max": 10000,
-   "nouns": [
-    "drafting compass",
-    "ruler",
-    "ink bottle",
-    "inkwell",
-    "magnifying glass",
-    "push pin",
-    "pencil",
-    "pen",
-    "marker",
-    "chalk",
-    "crayon",
-    "pencil cup",
-    "pen cup",
-    "pencil case",
-    "pen holder",
-    "pen tidy",
-    "clipboard",
-    "folder",
-    "ring binder",
-    "paper pad",
-    "paper tidy",
-    "letter rack"
-   ],
-   "palette.wax": [
-    "sienna",
-    "terracotta",
-    "amber",
-    "hunter",
-    "moss",
-    "azure",
-    "basalt"
-   ]
+   "nouns": []
   }
  ]
 }
