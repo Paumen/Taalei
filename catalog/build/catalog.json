@@ -4906,8 +4906,8 @@
     "smooth": 33
    },
    "kitCheck": {
-    "factor": 1,
-    "kinds": 24
+    "factor": 1.01,
+    "kinds": 23
    }
   },
   {
@@ -28368,7 +28368,7 @@
    "name": "Office supplies",
    "type": "kind",
    "description": "Office and school supplies: writing tools, paper, folders, binders, staplers, clips, scissors.",
-   "count": 50
+   "count": 47
   },
   {
    "id": "resource-consumable-office-writing",
@@ -28376,6 +28376,20 @@
    "type": "kind",
    "description": "Things to write or draw with: pencils, pens, markers, crayons, chalk.",
    "count": 23
+  },
+  {
+   "id": "resource-consumable-care",
+   "name": "Care",
+   "type": "kind",
+   "description": "Personal care and medicine used up in use: pills, soap, makeup.",
+   "count": 9
+  },
+  {
+   "id": "resource-consumable-fire",
+   "name": "Fire",
+   "type": "kind",
+   "description": "Things to make or keep a fire: matches, lighters, campfires, cigarettes.",
+   "count": 11
   },
   {
    "id": "container",
@@ -36368,6 +36382,16 @@
    "tpu.max": 10000
   },
   "resource-consumable": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.25
+  },
+  "resource-consumable-care": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.25
+  },
+  "resource-consumable-fire": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 0.25
@@ -87290,7 +87314,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-camp-campfire",
    "hash": "3ba117ceed",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-fire",
    "size": "m",
    "wdh": [
     0.757,
@@ -87331,7 +87355,7 @@
     "stone-rock",
     "wood-light"
    ],
-   "thickRel": 0.27,
+   "thickRel": 0.64,
    "lint": [
     {
      "level": "error",
@@ -99504,7 +99528,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.83
   },
   {
    "kit": "household",
@@ -111036,7 +111060,7 @@
     "isa",
     "paper-sheet"
    ],
-   "thickRel": 0.23,
+   "thickRel": 0.22,
    "lint": [
     {
      "level": "error",
@@ -251703,7 +251727,7 @@
    "kit": "ken-survival",
    "name": "campfire-fishing-stand",
    "hash": "9ca2419453",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-fire",
    "size": "m",
    "wdh": [
     0.633,
@@ -251738,7 +251762,7 @@
     "wood-mid"
    ],
    "variant": "ken-survival/campfire-fishing-stand",
-   "thickRel": 0.38,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "error",
@@ -251751,7 +251775,7 @@
    "kit": "ken-survival",
    "name": "campfire-stand",
    "hash": "0cb687e731",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-fire",
    "size": "m",
    "wdh": [
     0.658,
@@ -251786,7 +251810,7 @@
     "wood-mid"
    ],
    "variant": "ken-survival/campfire-fishing-stand",
-   "thickRel": 0.41,
+   "thickRel": 0.99,
    "lint": [
     {
      "level": "error",
@@ -268949,7 +268973,7 @@
     "paper-sheet",
     "wood-mid"
    ],
-   "thickRel": 0.33
+   "thickRel": 0.32
   },
   {
    "kit": "lpa-construction",
@@ -290267,7 +290291,7 @@
    "kit": "m3-base",
    "name": "capsule",
    "hash": "4bbdeb103e",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-care",
    "size": "s",
    "wdh": [
     0.028,
@@ -290304,7 +290328,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.59
+   "thickRel": 2.22
   },
   {
    "kit": "m3-base",
@@ -291737,7 +291761,7 @@
    "kit": "m3-base",
    "name": "cigarette-packet",
    "hash": "7ad9eddc05",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-fire",
    "size": "s",
    "wdh": [
     0.05,
@@ -291776,7 +291800,7 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 0.86,
+   "thickRel": 2.05,
    "lint": [
     {
      "level": "error",
@@ -292218,7 +292242,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.22
+   "thickRel": 0.21
   },
   {
    "kit": "m3-base",
@@ -306037,7 +306061,7 @@
    "kit": "m3-base",
    "name": "lighter-01",
    "hash": "ef15ed71cc",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-fire",
    "size": "s",
    "wdh": [
     0.037,
@@ -306075,7 +306099,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.21
+   "thickRel": 2.91
   },
   {
    "kit": "m3-base",
@@ -306243,7 +306267,7 @@
    "kit": "m3-base",
    "name": "lipstick",
    "hash": "802c26e1f0",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-care",
    "size": "s",
    "wdh": [
     0.057,
@@ -306281,7 +306305,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.48
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -308662,7 +308686,7 @@
     "m3",
     "paper-cardboard"
    ],
-   "thickRel": 0.19
+   "thickRel": 0.18
   },
   {
    "kit": "m3-base",
@@ -310729,7 +310753,7 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 0.28
+   "thickRel": 0.27
   },
   {
    "kit": "m3-base",
@@ -310815,7 +310839,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.58
   },
   {
    "kit": "m3-base",
@@ -311499,7 +311523,7 @@
    "kit": "m3-base",
    "name": "pill-01",
    "hash": "81b4ad1fb8",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-care",
    "size": "s",
    "wdh": [
     0.051,
@@ -311537,7 +311561,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.8
   },
   {
    "kit": "m3-base",
@@ -312761,7 +312785,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.6
   },
   {
    "kit": "m3-base",
@@ -313157,7 +313181,7 @@
      }
     }
    ],
-   "thickRel": 0.3,
+   "thickRel": 0.29,
    "lint": [
     {
      "level": "warning",
@@ -313649,7 +313673,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 0.19
+   "thickRel": 0.18
   },
   {
    "kit": "m3-base",
@@ -319129,7 +319153,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.71
   },
   {
    "kit": "m3-base",
@@ -319627,7 +319651,7 @@
     "m3",
     "paper-sheet"
    ],
-   "thickRel": 0.47
+   "thickRel": 0.46
   },
   {
    "kit": "m3-base",
@@ -323372,7 +323396,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.5
+   "thickRel": 0.49
   },
   {
    "kit": "m3-base",
@@ -323415,7 +323439,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.85
   },
   {
    "kit": "m3-base",
@@ -326267,7 +326291,7 @@
    "kit": "makeup",
    "name": "palette-open-large",
    "hash": "05a9313513",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-care",
    "size": "s",
    "wdh": [
     0.246,
@@ -326312,13 +326336,13 @@
     "plastic"
    ],
    "variant": "makeup/palette-open-large",
-   "thickRel": 0.37
+   "thickRel": 0.51
   },
   {
    "kit": "makeup",
    "name": "palette-open-medium",
    "hash": "7c1d0cddbb",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-care",
    "size": "s",
    "wdh": [
     0.246,
@@ -326362,13 +326386,13 @@
     "plastic"
    ],
    "variant": "makeup/palette-open-large",
-   "thickRel": 0.45
+   "thickRel": 0.63
   },
   {
    "kit": "makeup",
    "name": "palette-open-small",
    "hash": "6ce5a1565c",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-care",
    "size": "s",
    "wdh": [
     0.221,
@@ -326412,7 +326436,14 @@
     "plastic"
    ],
    "variant": "makeup/palette-open-large",
-   "thickRel": 0.34
+   "thickRel": 0.48,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.48 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "makeup",
@@ -326461,7 +326492,7 @@
    "kit": "makeup",
    "name": "powder-compact",
    "hash": "0dff380a84",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-care",
    "size": "s",
    "wdh": [
     0.148,
@@ -326502,7 +326533,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.36
+   "thickRel": 0.5
   },
   {
    "kit": "makeup",
@@ -330645,7 +330676,7 @@
    "kit": "natuur",
    "name": "campfire-star",
    "hash": "b3264395bd",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-fire",
    "size": "m",
    "wdh": [
     0.648,
@@ -330682,7 +330713,7 @@
     "robin-hood",
     "wood-light"
    ],
-   "thickRel": 0.27,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "error",
@@ -330695,7 +330726,7 @@
    "kit": "natuur",
    "name": "campfire-teepee",
    "hash": "a3e3e79428",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-fire",
    "size": "m",
    "wdh": [
     0.495,
@@ -330731,7 +330762,7 @@
     "robin-hood",
     "wood-light"
    ],
-   "thickRel": 0.39,
+   "thickRel": 0.94,
    "lint": [
     {
      "level": "error",
@@ -390250,7 +390281,7 @@
    "kit": "quat-survival",
    "name": "match-burnt",
    "hash": "4cabcaa454",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-fire",
    "size": "s",
    "wdh": [
     0.014,
@@ -390287,13 +390318,13 @@
     "qua"
    ],
    "variant": "quat-survival/match",
-   "thickRel": 0.98
+   "thickRel": 3.51
   },
   {
    "kit": "quat-survival",
    "name": "match",
    "hash": "7481fd356c",
-   "kind": "resource-consumable-office",
+   "kind": "resource-consumable-fire",
    "size": "s",
    "wdh": [
     0.012,
@@ -390331,13 +390362,13 @@
     "wood-light"
    ],
    "variant": "quat-survival/match",
-   "thickRel": 1.28
+   "thickRel": 4.6
   },
   {
    "kit": "quat-survival",
    "name": "matchbox",
    "hash": "8d9f879cab",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-fire",
    "size": "s",
    "wdh": [
     0.083,
@@ -390377,7 +390408,7 @@
     "qua",
     "wood-mid"
    ],
-   "thickRel": 0.74
+   "thickRel": 1.77
   },
   {
    "kit": "quat-survival",
@@ -407583,7 +407614,7 @@
    "collection": "rgp",
    "name": "campfire",
    "hash": "b0175ee65a",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-fire",
    "size": "m",
    "wdh": [
     0.6,
@@ -407623,7 +407654,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.42,
+   "thickRel": 1,
    "lint": [
     {
      "level": "error",
@@ -438833,7 +438864,7 @@
    ],
    "variant": "styloo-school/binder-red",
    "recolourOf": "styloo-school/binder-red",
-   "thickRel": 0.4
+   "thickRel": 0.39
   },
   {
    "kit": "styloo-school",
@@ -438877,7 +438908,7 @@
     "sty"
    ],
    "variant": "styloo-school/binder-red",
-   "thickRel": 0.4
+   "thickRel": 0.39
   },
   {
    "kit": "styloo-school",
@@ -443156,7 +443187,7 @@
    "kit": "styloo-school",
    "name": "soap-bar-pink",
    "hash": "21c609bb4a",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-care",
    "size": "s",
    "wdh": [
     0.1,
@@ -443191,13 +443222,13 @@
     "sty"
    ],
    "variant": "styloo-school/soap-bar-red",
-   "thickRel": 1.15
+   "thickRel": 1.61
   },
   {
    "kit": "styloo-school",
    "name": "soap-bar-red",
    "hash": "9a570bc242",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-care",
    "size": "s",
    "wdh": [
     0.1,
@@ -443231,7 +443262,7 @@
     "wax"
    ],
    "variant": "styloo-school/soap-bar-red",
-   "thickRel": 1.15
+   "thickRel": 1.61
   },
   {
    "kit": "styloo-school",
