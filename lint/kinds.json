@@ -3622,20 +3622,6 @@
          ]
         },
         {
-         "id": "gear-machine-appliance-climate",
-         "longest.min": 0.2,
-         "longest.max": 0.8,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "nouns": [
-          "air conditioner",
-          "radiator"
-         ]
-        },
-        {
          "id": "gear-machine-appliance-stove",
          "longest.min": 0.45,
          "longest.max": 0.7,
@@ -3653,31 +3639,6 @@
           "wood stove",
           "log burner",
           "barbecue"
-         ],
-         "children": [
-          {
-           "id": "gear-machine-appliance-stove-range",
-           "longest.min": 0.4,
-           "longest.max": 0.6,
-           "nouns": [
-            "range",
-            "cooktop",
-            "gas stove",
-            "electric stove",
-            "induction hob",
-            "griddle"
-           ],
-           "scale": {
-            "small": {
-             "longest.min": 0.4,
-             "longest.max": 0.7
-            },
-            "big": {
-             "longest.min": 1,
-             "longest.max": 1.6
-            }
-           }
-          }
          ]
         },
         {
@@ -5092,40 +5053,6 @@
      ]
     },
     {
-     "id": "build-fireplace",
-     "longest.min": 0.4,
-     "longest.max": 1,
-     "thin.min": 0.012,
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "nouns": [
-      "fireplace",
-      "hearth"
-     ]
-    },
-    {
-     "id": "build-sink",
-     "longest.min": 0.4,
-     "longest.max": 0.9,
-     "band.textile-cloth": [
-      "sienna"
-     ],
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "nouns": [
-      "counter sink",
-      "kitchen sink",
-      "sink",
-      "bathroom sink",
-      "bathroom cabinet"
-     ]
-    },
-    {
      "id": "build-towelroll",
      "longest.min": 0.2,
      "longest.max": 0.4,
@@ -5289,35 +5216,6 @@
          ]
         },
         {
-         "id": "build-furniture-seating-chair",
-         "longest.min": 0.35,
-         "longest.max": 0.5,
-         "nouns": [
-          "chair",
-          "throne"
-         ],
-         "children": [
-          {
-           "id": "build-furniture-seating-chair-desk",
-           "longest.min": 0.4,
-           "longest.max": 0.6,
-           "nouns": [
-            "desk chair",
-            "office chair"
-           ]
-          },
-          {
-           "id": "build-furniture-seating-chair-lounge",
-           "longest.min": 0.35,
-           "longest.max": 0.7,
-           "nouns": [
-            "armchair",
-            "lounge chair"
-           ]
-          }
-         ]
-        },
-        {
          "id": "build-furniture-seating-stool",
          "longest.min": 0.2,
          "longest.max": 0.3,
@@ -5352,120 +5250,11 @@
        ]
       },
       {
-       "id": "build-furniture-table",
-       "high.min": 0.3,
-       "high.max": 0.4,
-       "nouns": [
-        "table"
-       ],
-       "children": [
-        {
-         "id": "build-furniture-table-square",
-         "high.min": 0.3,
-         "high.max": 0.4,
-         "nouns": [
-          "square table"
-         ]
-        },
-        {
-         "id": "build-furniture-table-round",
-         "high.min": 0.3,
-         "high.max": 0.4,
-         "nouns": [
-          "round table",
-          "oval table"
-         ]
-        },
-        {
-         "id": "build-furniture-table-side",
-         "high.min": 0.3,
-         "high.max": 0.35,
-         "nouns": [
-          "side table",
-          "nightstand",
-          "bedside table",
-          "end table"
-         ]
-        },
-        {
-         "id": "build-furniture-table-desk",
-         "high.min": 0.35,
-         "high.max": 0.4,
-         "nouns": [
-          "desk",
-          "office desk",
-          "corner desk",
-          "writing desk"
-         ]
-        },
-        {
-         "id": "build-furniture-table-coffee",
-         "high.min": 0.25,
-         "high.max": 0.3,
-         "nouns": [
-          "coffee table",
-          "low table"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "build-furniture-bed",
-       "longest.min": 0.9,
-       "longest.max": 1.2,
-       "nouns": [
-        "bed",
-        "bedroll",
-        "cot",
-        "hammock"
-       ],
-       "children": [
-        {
-         "id": "build-furniture-bed-king",
-         "longest.min": 0.9,
-         "longest.max": 1.2,
-         "nouns": [
-          "double bed"
-         ]
-        },
-        {
-         "id": "build-furniture-bed-bunk",
-         "longest.min": 0.9,
-         "longest.max": 1.2,
-         "nouns": [
-          "bunk bed",
-          "bunk"
-         ]
-        }
-       ]
-      },
-      {
        "id": "build-furniture-storage",
        "nouns": [
         "plate tree"
        ],
        "children": [
-        {
-         "id": "build-furniture-storage-dresser",
-         "longest.min": 0.45,
-         "longest.max": 1,
-         "nouns": [
-          "dresser",
-          "chest of drawers",
-          "sideboard",
-          "tv stand"
-         ]
-        },
-        {
-         "id": "build-furniture-storage-shelf",
-         "longest.min": 0.3,
-         "longest.max": 0.8,
-         "nouns": [
-          "shelf",
-          "wall shelf",
-          "shelving"
-         ]
-        },
         {
          "id": "build-furniture-storage-display",
          "longest.min": 0.5,
@@ -5486,48 +5275,6 @@
           "bookshelf",
           "shelving unit",
           "cubby"
-         ]
-        },
-        {
-         "id": "build-furniture-storage-cabinet",
-         "longest.min": 0.6,
-         "longest.max": 0.9,
-         "scale": {
-          "small": 0.5
-         },
-         "nouns": [
-          "cabinet",
-          "wardrobe",
-          "cupboard",
-          "closet"
-         ],
-         "children": [
-          {
-           "id": "build-furniture-storage-cabinet-locker",
-           "longest.min": 0.7,
-           "longest.max": 1,
-           "nouns": [
-            "locker",
-            "locker bank",
-            "deposit box"
-           ]
-          },
-          {
-           "id": "build-furniture-storage-cabinet-wall",
-           "longest.min": 0.4,
-           "longest.max": 0.6,
-           "nouns": [
-            "wall cabinet",
-            "upper cabinet",
-            "kitchen wall cupboard"
-           ],
-           "scale": {
-            "small": {
-             "longest.min": 0.25,
-             "longest.max": 0.4
-            }
-           }
-          }
          ]
         },
         {
@@ -5562,6 +5309,19 @@
            ]
           }
          ]
+        },
+        {
+         "id": "build-furniture-storage-locker",
+         "longest.min": 0.7,
+         "longest.max": 1,
+         "scale": {
+          "small": 0.5
+         },
+         "nouns": [
+          "locker",
+          "locker bank",
+          "deposit box"
+         ]
         }
        ]
       },
@@ -5590,162 +5350,6 @@
         }
        ]
       }
-     ]
-    },
-    {
-     "id": "build-textile",
-     "longest.min": 0.15,
-     "longest.max": 0.25,
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "children": [
-      {
-       "id": "build-textile-pillow",
-       "longest.min": 0.3,
-       "longest.max": 0.4,
-       "nouns": [
-        "pillow",
-        "cushion"
-       ],
-       "band.textile-cloth": [
-        "sienna"
-       ]
-      },
-      {
-       "id": "build-textile-rug",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "nouns": [
-        "rug",
-        "carpet",
-        "picnic blanket",
-        "folded blanket"
-       ],
-       "band.textile-cloth": [
-        "sienna"
-       ]
-      },
-      {
-       "id": "build-textile-mat",
-       "longest.min": 0.3,
-       "longest.max": 0.6,
-       "nouns": [
-        "mat",
-        "doormat",
-        "yoga mat"
-       ],
-       "band.textile-cloth": [
-        "sienna"
-       ]
-      },
-      {
-       "id": "build-textile-curtain",
-       "longest.min": 0.6,
-       "longest.max": 1,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "nouns": [
-        "curtain",
-        "curtains",
-        "blinds",
-        "shower curtain"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "build-toilet",
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "children": [
-      {
-       "id": "build-toilet-toilet",
-       "longest.min": 0.35,
-       "longest.max": 0.5,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "nouns": [
-        "toilet",
-        "urinal"
-       ]
-      },
-      {
-       "id": "build-toilet-roll",
-       "longest.min": 0.1,
-       "longest.max": 0.2,
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "nouns": [
-        "toilet roll",
-        "toilet paper",
-        "toilet paper holder",
-        "toilet roll holder"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "build-bath",
-     "longest.min": 0.9,
-     "longest.max": 1.2,
-     "band.textile-cloth": [
-      "sienna"
-     ],
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "nouns": [
-      "bath",
-      "bathtub"
-     ]
-    },
-    {
-     "id": "build-mirror",
-     "longest.min": 0.2,
-     "longest.max": 0.6,
-     "band.textile-cloth": [
-      "sienna"
-     ],
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "nouns": [
-      "bathroom mirror"
-     ]
-    },
-    {
-     "id": "build-shower",
-     "longest.min": 0.7,
-     "longest.max": 1.2,
-     "band.textile-cloth": [
-      "sienna"
-     ],
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "nouns": [
-      "shower",
-      "portable toilet"
      ]
     },
     {
@@ -5783,17 +5387,6 @@
       "smokestack",
       "chimney stack",
       "fireplace chimney"
-     ]
-    },
-    {
-     "id": "build-window",
-     "longest.min": 0.35,
-     "longest.max": 1.2,
-     "thin.min": 0.012,
-     "tpu.max": 5000,
-     "nouns": [
-      "window",
-      "shutter"
      ]
     },
     {
@@ -5895,51 +5488,6 @@
      ]
     },
     {
-     "id": "build-door",
-     "high.min": 0.6,
-     "high.max": 1.2,
-     "tpu.max": 10000,
-     "nouns": [
-      "door"
-     ],
-     "children": [
-      {
-       "id": "build-door-trap",
-       "longest.min": 0.6,
-       "longest.max": 0.9,
-       "scale": {
-        "big": 2
-       },
-       "nouns": [
-        "trapdoor",
-        "hatch"
-       ]
-      },
-      {
-       "id": "build-door-single",
-       "high.min": 0.6,
-       "high.max": 1.2
-      },
-      {
-       "id": "build-door-doorway",
-       "high.min": 0.9,
-       "high.max": 1.4,
-       "nouns": [
-        "doorway"
-       ]
-      },
-      {
-       "id": "build-door-double",
-       "high.min": 0.7,
-       "high.max": 1.2,
-       "nouns": [
-        "double door",
-        "sliding door"
-       ]
-      }
-     ]
-    },
-    {
      "id": "build-gate",
      "longest.min": 4,
      "longest.max": 6.5,
@@ -5972,158 +5520,6 @@
          "nouns": [
           "torii",
           "shrine gate"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "build-floor",
-     "longest.min": 0.7,
-     "longest.max": 1.6,
-     "tpu.max": 5000,
-     "nouns": [
-      "floor",
-      "ceiling"
-     ],
-     "children": [
-      {
-       "id": "build-floor-wood",
-       "longest.min": 0.5,
-       "longest.max": 3.5,
-       "nouns": [
-        "wood floor",
-        "plank floor"
-       ]
-      },
-      {
-       "id": "build-floor-stone",
-       "longest.min": 0.5,
-       "longest.max": 2.5,
-       "thin.min": 0.012,
-       "nouns": [
-        "stone floor",
-        "flagstone floor",
-        "cobblestone floor",
-        "paving"
-       ]
-      },
-      {
-       "id": "build-floor-dirt",
-       "longest.min": 0.5,
-       "longest.max": 1,
-       "nouns": [
-        "dirt floor",
-        "earth floor"
-       ]
-      },
-      {
-       "id": "build-floor-tiled",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "nouns": [
-        "tiled floor",
-        "checker floor",
-        "kitchen floor"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "build-roof",
-     "longest.min": 2,
-     "longest.max": 3,
-     "band.ceramic": [
-      "sienna"
-     ],
-     "tpu.max": 5000,
-     "nouns": [
-      "roof",
-      "gable"
-     ],
-     "children": [
-      {
-       "id": "build-roof-unit",
-       "longest.min": 0.5,
-       "longest.max": 2.5,
-       "nouns": [
-        "roof tile",
-        "ridge tile",
-        "roof ridge",
-        "roof rake",
-        "roof accent"
-       ]
-      },
-      {
-       "id": "build-roof-tower",
-       "longest.min": 2,
-       "longest.max": 3,
-       "nouns": [
-        "tower roof",
-        "roof spire",
-        "dome roof"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "build-wall",
-     "longest.min": 0.9,
-     "longest.max": 1.4,
-     "tpu.max": 5000,
-     "nouns": [
-      "wall",
-      "wall segment",
-      "corner"
-     ],
-     "children": [
-      {
-       "id": "build-wall-rampart",
-       "high.min": 0.8,
-       "high.max": 3,
-       "nouns": [
-        "rampart",
-        "curtain wall",
-        "battlement",
-        "perimeter wall",
-        "palisade"
-       ]
-      },
-      {
-       "id": "build-wall-arch",
-       "longest.min": 0.5,
-       "longest.max": 2.5,
-       "nouns": [
-        "arch (building)",
-        "archway",
-        "freestanding arch",
-        "hoop arch"
-       ]
-      },
-      {
-       "id": "build-wall-unit",
-       "high.min": 0.5,
-       "high.max": 1.2,
-       "children": [
-        {
-         "id": "build-wall-unit-doorway",
-         "high.min": 0.9,
-         "high.max": 1.6,
-         "nouns": [
-          "wall with doorway",
-          "door wall",
-          "doorway wall"
-         ]
-        },
-        {
-         "id": "build-wall-unit-window",
-         "high.min": 0.5,
-         "high.max": 1.4,
-         "thin.min": 0.012,
-         "nouns": [
-          "wall with window",
-          "window wall"
          ]
         }
        ]
@@ -6313,6 +5709,31 @@
         "long bridge"
        ]
       }
+     ]
+    },
+    {
+     "id": "build-rampart",
+     "high.min": 0.8,
+     "high.max": 3,
+     "tpu.max": 5000,
+     "nouns": [
+      "rampart",
+      "curtain wall",
+      "battlement",
+      "perimeter wall",
+      "palisade"
+     ]
+    },
+    {
+     "id": "build-arch",
+     "longest.min": 0.5,
+     "longest.max": 2.5,
+     "tpu.max": 5000,
+     "nouns": [
+      "arch (building)",
+      "archway",
+      "freestanding arch",
+      "hoop arch"
      ]
     }
    ]
@@ -7759,6 +7180,675 @@
         "price totem",
         "rate board",
         "price card"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "building",
+   "children": [
+    {
+     "id": "building-structure",
+     "children": [
+      {
+       "id": "building-structure-doorway",
+       "high.min": 0.9,
+       "high.max": 1.4,
+       "tpu.max": 10000,
+       "nouns": [
+        "doorway"
+       ]
+      },
+      {
+       "id": "building-structure-wall",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "tpu.max": 5000,
+       "nouns": [
+        "wall",
+        "wall segment",
+        "corner"
+       ],
+       "children": [
+        {
+         "id": "building-structure-wall-unit",
+         "high.min": 0.5,
+         "high.max": 1.2,
+         "children": [
+          {
+           "id": "building-structure-wall-unit-doorway",
+           "high.min": 0.9,
+           "high.max": 1.6,
+           "nouns": [
+            "wall with doorway",
+            "door wall",
+            "doorway wall"
+           ]
+          },
+          {
+           "id": "building-structure-wall-unit-window",
+           "high.min": 0.5,
+           "high.max": 1.4,
+           "thin.min": 0.012,
+           "nouns": [
+            "wall with window",
+            "window wall"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-structure-floor",
+       "longest.min": 0.7,
+       "longest.max": 1.6,
+       "tpu.max": 5000,
+       "nouns": [
+        "floor",
+        "ceiling"
+       ],
+       "children": [
+        {
+         "id": "building-structure-floor-wood",
+         "longest.min": 0.5,
+         "longest.max": 3.5,
+         "nouns": [
+          "wood floor",
+          "plank floor"
+         ]
+        },
+        {
+         "id": "building-structure-floor-stone",
+         "longest.min": 0.5,
+         "longest.max": 2.5,
+         "thin.min": 0.012,
+         "nouns": [
+          "stone floor",
+          "flagstone floor",
+          "cobblestone floor",
+          "paving"
+         ]
+        },
+        {
+         "id": "building-structure-floor-dirt",
+         "longest.min": 0.5,
+         "longest.max": 1,
+         "nouns": [
+          "dirt floor",
+          "earth floor"
+         ]
+        },
+        {
+         "id": "building-structure-floor-tiled",
+         "longest.min": 0.5,
+         "longest.max": 1.2,
+         "nouns": [
+          "tiled floor",
+          "checker floor",
+          "kitchen floor"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-structure-roof",
+       "longest.min": 2,
+       "longest.max": 3,
+       "band.ceramic": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "nouns": [
+        "roof",
+        "gable"
+       ],
+       "children": [
+        {
+         "id": "building-structure-roof-unit",
+         "longest.min": 0.5,
+         "longest.max": 2.5,
+         "nouns": [
+          "roof tile",
+          "ridge tile",
+          "roof ridge",
+          "roof rake",
+          "roof accent"
+         ]
+        },
+        {
+         "id": "building-structure-roof-tower",
+         "longest.min": 2,
+         "longest.max": 3,
+         "nouns": [
+          "tower roof",
+          "roof spire",
+          "dome roof"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-structure-window",
+       "longest.min": 0.35,
+       "longest.max": 1.2,
+       "thin.min": 0.012,
+       "tpu.max": 5000,
+       "nouns": [
+        "window",
+        "shutter"
+       ]
+      },
+      {
+       "id": "building-structure-fireplace",
+       "longest.min": 0.4,
+       "longest.max": 1,
+       "thin.min": 0.012,
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "fireplace",
+        "hearth"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "building-fixed",
+     "children": [
+      {
+       "id": "building-fixed-heating",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "nouns": [
+        "air conditioner",
+        "radiator"
+       ]
+      },
+      {
+       "id": "building-fixed-cabinet",
+       "longest.min": 0.4,
+       "longest.max": 0.6,
+       "scale": {
+        "small": {
+         "longest.min": 0.25,
+         "longest.max": 0.4
+        }
+       },
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "wall cabinet",
+        "upper cabinet",
+        "kitchen wall cupboard"
+       ]
+      },
+      {
+       "id": "building-fixed-bath",
+       "longest.min": 0.9,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "bath",
+        "bathtub"
+       ]
+      },
+      {
+       "id": "building-fixed-toilet",
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "children": [
+        {
+         "id": "building-fixed-toilet-toilet",
+         "longest.min": 0.35,
+         "longest.max": 0.5,
+         "band.textile-cloth": [
+          "sienna"
+         ],
+         "nouns": [
+          "toilet",
+          "urinal"
+         ]
+        },
+        {
+         "id": "building-fixed-toilet-roll",
+         "longest.min": 0.1,
+         "longest.max": 0.2,
+         "thin.min": 0.005,
+         "band.textile-cloth": [
+          "sienna"
+         ],
+         "nouns": [
+          "toilet roll",
+          "toilet paper",
+          "toilet paper holder",
+          "toilet roll holder"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-fixed-shower",
+       "longest.min": 0.7,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "shower",
+        "portable toilet"
+       ]
+      },
+      {
+       "id": "building-fixed-sink",
+       "longest.min": 0.4,
+       "longest.max": 0.9,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "counter sink",
+        "kitchen sink",
+        "sink",
+        "bathroom sink",
+        "bathroom cabinet"
+       ]
+      },
+      {
+       "id": "building-fixed-stove",
+       "longest.min": 0.4,
+       "longest.max": 0.6,
+       "scale": {
+        "small": {
+         "longest.min": 0.4,
+         "longest.max": 0.7
+        },
+        "big": {
+         "longest.min": 1,
+         "longest.max": 1.6
+        }
+       },
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "nouns": [
+        "range",
+        "cooktop",
+        "gas stove",
+        "electric stove",
+        "induction hob",
+        "griddle"
+       ]
+      },
+      {
+       "id": "building-fixed-door",
+       "high.min": 0.6,
+       "high.max": 1.2,
+       "tpu.max": 10000,
+       "nouns": [
+        "door"
+       ],
+       "children": [
+        {
+         "id": "building-fixed-door-trap",
+         "longest.min": 0.6,
+         "longest.max": 0.9,
+         "scale": {
+          "big": 2
+         },
+         "nouns": [
+          "trapdoor",
+          "hatch"
+         ]
+        },
+        {
+         "id": "building-fixed-door-single",
+         "high.min": 0.6,
+         "high.max": 1.2
+        },
+        {
+         "id": "building-fixed-door-double",
+         "high.min": 0.7,
+         "high.max": 1.2,
+         "nouns": [
+          "double door",
+          "sliding door"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "building-loose",
+     "children": [
+      {
+       "id": "building-loose-bed",
+       "longest.min": 0.9,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "bed",
+        "bedroll",
+        "cot",
+        "hammock"
+       ],
+       "children": [
+        {
+         "id": "building-loose-bed-king",
+         "longest.min": 0.9,
+         "longest.max": 1.2,
+         "nouns": [
+          "double bed"
+         ]
+        },
+        {
+         "id": "building-loose-bed-bunk",
+         "longest.min": 0.9,
+         "longest.max": 1.2,
+         "nouns": [
+          "bunk bed",
+          "bunk"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-chair",
+       "longest.min": 0.35,
+       "longest.max": 0.5,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "chair",
+        "throne"
+       ],
+       "children": [
+        {
+         "id": "building-loose-chair-desk",
+         "longest.min": 0.4,
+         "longest.max": 0.6,
+         "nouns": [
+          "desk chair",
+          "office chair"
+         ]
+        },
+        {
+         "id": "building-loose-chair-lounge",
+         "longest.min": 0.35,
+         "longest.max": 0.7,
+         "nouns": [
+          "armchair",
+          "lounge chair"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-table",
+       "high.min": 0.3,
+       "high.max": 0.4,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "table"
+       ],
+       "children": [
+        {
+         "id": "building-loose-table-square",
+         "high.min": 0.3,
+         "high.max": 0.4,
+         "nouns": [
+          "square table"
+         ]
+        },
+        {
+         "id": "building-loose-table-round",
+         "high.min": 0.3,
+         "high.max": 0.4,
+         "nouns": [
+          "round table",
+          "oval table"
+         ]
+        },
+        {
+         "id": "building-loose-table-side",
+         "high.min": 0.3,
+         "high.max": 0.35,
+         "nouns": [
+          "side table",
+          "nightstand",
+          "bedside table",
+          "end table"
+         ]
+        },
+        {
+         "id": "building-loose-table-desk",
+         "high.min": 0.35,
+         "high.max": 0.4,
+         "nouns": [
+          "desk",
+          "office desk",
+          "corner desk",
+          "writing desk"
+         ]
+        },
+        {
+         "id": "building-loose-table-coffee",
+         "high.min": 0.25,
+         "high.max": 0.3,
+         "nouns": [
+          "coffee table",
+          "low table"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-dresser",
+       "longest.min": 0.45,
+       "longest.max": 1,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "dresser",
+        "chest of drawers",
+        "sideboard",
+        "tv stand"
+       ]
+      },
+      {
+       "id": "building-loose-wardrobe",
+       "longest.min": 0.6,
+       "longest.max": 0.9,
+       "scale": {
+        "small": 0.5
+       },
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "cabinet",
+        "wardrobe",
+        "cupboard",
+        "closet"
+       ]
+      },
+      {
+       "id": "building-loose-shelf",
+       "longest.min": 0.3,
+       "longest.max": 0.8,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "shelf",
+        "wall shelf",
+        "shelving"
+       ]
+      },
+      {
+       "id": "building-loose-rug",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "rug",
+        "carpet",
+        "picnic blanket",
+        "folded blanket"
+       ]
+      },
+      {
+       "id": "building-loose-pillow",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "pillow",
+        "cushion"
+       ]
+      },
+      {
+       "id": "building-loose-curtain",
+       "longest.min": 0.6,
+       "longest.max": 1,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "curtain",
+        "curtains",
+        "blinds",
+        "shower curtain"
+       ]
+      },
+      {
+       "id": "building-loose-mat",
+       "longest.min": 0.3,
+       "longest.max": 0.6,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "mat",
+        "doormat",
+        "yoga mat"
+       ]
+      },
+      {
+       "id": "building-loose-mirror",
+       "longest.min": 0.2,
+       "longest.max": 0.6,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "bathroom mirror"
        ]
       }
      ]

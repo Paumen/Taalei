@@ -55,7 +55,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 | `D02` | tri budget | `tpu`: tris per unit of footprint × height, each floored so a small model is not read as dense |
 | `D04` | variant group | models that read as one thing; `main` is the one shown |
 | `D05` | longest | an object's largest extent |
-| `D06` | grid part | `kind:build-wall-unit \| kind:build-roof-unit \| kind:build-frame \| kind:build-gate-gateway \| kind:build-door-doorway \| kind:build-corridor \| kind:build-floor \| kind:build-pillar \| kind:build-stairs \| kind:build-platform-deck \| kind:build-platform \| kind:build-ramp` |
+| `D06` | grid part | `kind:building-structure-wall-unit \| kind:building-structure-roof-unit \| kind:build-frame \| kind:build-gate-gateway \| kind:building-structure-doorway \| kind:build-corridor \| kind:building-structure-floor \| kind:build-pillar \| kind:build-stairs \| kind:build-platform-deck \| kind:build-platform \| kind:build-ramp` |
 
 **Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. Three exceptions, each set by a tool in `tools/import`:
 
@@ -255,8 +255,8 @@ Parts, nouns and groups the catalogue does not record. Checked by eye.
 | `M25` | `kind:infra-vehicle-water` | `mat:wood` | min | 2 |
 | `M28` | `kind:resource-knowledge-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
-| `M35` | `kind:build-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
-| `M38` | `kind:build-wall \| kind:build-floor \| kind:resource-materials-components-structural-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
+| `M35` | `kind:building-structure-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
+| `M38` | `kind:building-structure-wall \| kind:building-structure-floor \| kind:resource-materials-components-structural-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
 
 ---
 
@@ -305,15 +305,15 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B61` | `kind:env-living-flora-tree & !kind:env-living-flora-tree-conifer & !kind:env-living-flora-tree-palm` | foliage | as `B59`, per canopy blob, to 0.85 at its bottom |
 | `B60` `B62` | the trees of `B59` and `B61` | trunk; for `B62` also branch | UV 0.80 where the foliage starts to 0.20 at the base |
 | `B63` | `kind:env-terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
-| `B64` `B65` `B66` | `kind:build-finished`; `kind:build-wall \| kind:infra-barrier-wall`; `kind:infra-vehicle & !kind:infra-vehicle-part` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
-| `B67` `B68` `B69` | `kind:build-roof`; `kind:infra-barrier-fence`; `kind:build-door \| kind:build-frame \| kind:build-pillar \| kind:build-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
+| `B64` `B65` `B66` | `kind:build-finished`; `kind:building-structure-wall \| kind:infra-barrier-wall`; `kind:infra-vehicle & !kind:infra-vehicle-part` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
+| `B67` `B68` `B69` | `kind:building-structure-roof`; `kind:infra-barrier-fence`; `kind:building-fixed-door \| kind:build-frame \| kind:build-pillar \| kind:build-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
 | `B70` `B74` | `kind:env-living-flora & !kind:env-living-flora-tree & !kind:env-living-fauna-coral`; `kind:env-living-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
 | `B71` | `kind:env-living-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
 | `B72` | as `B71` | stem | dark under the cap to light at the base |
 | `B73` | `kind:env-terrain-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
 | `B75` | `kind:env-living-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
 | `B76` | `kind:env-living-fauna-fish \| kind:env-living-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
-| `B77` | `kind:build-roof`, and the roof of `kind:build-finished` and `kind:build-finished-structure-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
+| `B77` | `kind:building-structure-roof`, and the roof of `kind:build-finished` and `kind:build-finished-structure-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
 | `B78` | `kind:container-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
 
 - **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run light at the top to dark at the eave, flat pieces take one tone, faces under the roof are darkest; values in `roof-tone.mjs --help`.
