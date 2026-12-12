@@ -27633,7 +27633,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 1207
+   "count": 1209
   },
   {
    "id": "resource-food",
@@ -28166,7 +28166,7 @@
    "name": "Materials",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 508
+   "count": 510
   },
   {
    "id": "resource-materials-raw",
@@ -28236,7 +28236,7 @@
    "name": "Components",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 415
+   "count": 417
   },
   {
    "id": "resource-materials-components-structural",
@@ -28264,7 +28264,7 @@
    "name": "Textile",
    "type": "kind",
    "description": "Rope, cloth rolls, textile stacks, thread.",
-   "count": 33
+   "count": 35
   },
   {
    "id": "resource-materials-components-textile-rope",
@@ -29597,7 +29597,7 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 2709
+   "count": 2707
   },
   {
    "id": "build-finished",
@@ -30210,7 +30210,7 @@
    "name": "Interior",
    "type": "kind",
    "description": "Everything inside a building: furniture, lights, bathroom, textiles, fittings.",
-   "count": 800,
+   "count": 798,
    "color": "#c07c8a"
   },
   {
@@ -30590,7 +30590,7 @@
    "name": "Textile",
    "type": "kind",
    "description": "Soft furnishing: pillow, rug, curtain, blinds.",
-   "count": 61
+   "count": 59
   },
   {
    "id": "build-interior-textile-pillow",
@@ -33052,7 +33052,6 @@
   "build-interior-light-lamp-table",
   "build-interior-light-lamp-wall",
   "build-interior-light-lantern",
-  "build-interior-textile",
   "build-interior-textile-curtains",
   "build-interior-textile-pillow",
   "build-prefab-bridge-long",
@@ -34443,12 +34442,6 @@
    "high.max": 8,
    "longest.min": 0.25,
    "longest.max": 0.5,
-   "tpu.max": 5000
-  },
-  "build-interior-textile": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.25,
    "tpu.max": 5000
   },
   "build-interior-textile-curtains": {
@@ -64480,7 +64473,7 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.67,
    "lint": [
     {
      "level": "error",
@@ -108092,7 +108085,7 @@
    "collection": "isa-tt",
    "name": "towel-pink",
    "hash": "4787a5f750",
-   "kind": "build-interior-textile",
+   "kind": "resource-materials-components-textile",
    "size": "s",
    "wdh": [
     0.183,
@@ -108125,14 +108118,14 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.34
+   "thickRel": 1.58
   },
   {
    "kit": "isa-bathroom",
    "collection": "isa-tt",
    "name": "towel-stack",
    "hash": "a2607eea98",
-   "kind": "build-interior-textile",
+   "kind": "resource-materials-components-textile",
    "size": "s",
    "wdh": [
     0.233,
@@ -174697,7 +174690,7 @@
     "leather",
     "textile-cloth-dark"
    ],
-   "thickRel": 3.07
+   "thickRel": 2.99
   },
   {
    "kit": "kay-resources",
@@ -289605,7 +289598,7 @@
     "plastic"
    ],
    "variant": "m3-base/button",
-   "thickRel": 0.88
+   "thickRel": 0.86
   },
   {
    "kit": "m3-base",
@@ -289647,7 +289640,7 @@
     "plastic"
    ],
    "variant": "m3-base/button",
-   "thickRel": 1.23
+   "thickRel": 1.2
   },
   {
    "kit": "m3-base",
@@ -289692,7 +289685,7 @@
     "textile-cloth-light"
    ],
    "variant": "m3-base/button",
-   "thickRel": 0.7
+   "thickRel": 0.68
   },
   {
    "kit": "m3-base",
@@ -293395,7 +293388,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 1
+   "thickRel": 0.97
   },
   {
    "kit": "m3-base",
@@ -407912,7 +407905,7 @@
     "rgp",
     "textile-cloth-mid"
    ],
-   "thickRel": 3.37
+   "thickRel": 3.28
   },
   {
    "kit": "rgp-medieval",
