@@ -1875,7 +1875,7 @@
    ],
    "kitCheck": {
     "factor": 1.04,
-    "kinds": 29
+    "kinds": 30
    }
   },
   {
@@ -4227,7 +4227,7 @@
    ],
    "kitCheck": {
     "factor": 0.93,
-    "kinds": 26
+    "kinds": 27
    }
   },
   {
@@ -5197,7 +5197,7 @@
    ],
    "kitCheck": {
     "factor": 1.04,
-    "kinds": 95
+    "kinds": 96
    }
   },
   {
@@ -5749,7 +5749,7 @@
    },
    "kitCheck": {
     "factor": 0.98,
-    "kinds": 43
+    "kinds": 44
    }
   },
   {
@@ -6457,8 +6457,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.19,
-    "kinds": 13
+    "factor": 1.18,
+    "kinds": 14
    }
   },
   {
@@ -28718,14 +28718,7 @@
    "id": "container-carton",
    "name": "Carton",
    "type": "kind",
-   "description": "carton",
-   "count": 7
-  },
-  {
-   "id": "container-carton-drink",
-   "name": "Drink carton",
-   "type": "kind",
-   "description": "milk carton, drink carton, juice carton",
+   "description": "carton, milk carton, drink carton, juice carton",
    "count": 7
   },
   {
@@ -28744,16 +28737,9 @@
   },
   {
    "id": "container-cylinder",
-   "name": "Cylinder",
+   "name": "Gas cylinder",
    "type": "kind",
-   "description": "gas cylinder, vat",
-   "count": 13
-  },
-  {
-   "id": "container-cylinder-tank",
-   "name": "Gas tank",
-   "type": "kind",
-   "description": "gas tank, propane tank, gas bottle, gas canister",
+   "description": "gas cylinder, vat, gas tank, propane tank, gas bottle, gas canister",
    "count": 13
   },
   {
@@ -29828,7 +29814,7 @@
    "name": "Agricultural",
    "type": "kind",
    "description": "Farm or animal building: farm, farmhouse.",
-   "count": 40
+   "count": 62
   },
   {
    "id": "build-finished-work-agricultural-silo",
@@ -29853,17 +29839,17 @@
   },
   {
    "id": "build-finished-work-agricultural-mill",
-   "name": "Mill part",
+   "name": "Mill",
    "type": "kind",
-   "description": "Part of a mill on its own: waterwheel, windmill sails, flume.",
-   "count": 17
+   "description": "Mill driven by water or by wind, or a part of one: waterwheel, windmill sails, flume.",
+   "count": 39
   },
   {
    "id": "build-finished-work-industrial",
    "name": "Industrial",
    "type": "kind",
    "description": "Building where material is worked or milled, with no leaf that fits.",
-   "count": 79
+   "count": 57
   },
   {
    "id": "build-finished-work-industrial-workshop",
@@ -29871,13 +29857,6 @@
    "type": "kind",
    "description": "Building where material is worked: metal at a forge, timber at a saw.",
    "count": 12
-  },
-  {
-   "id": "build-finished-work-industrial-mill",
-   "name": "Mill",
-   "type": "kind",
-   "description": "Mill driven by water or by wind.",
-   "count": 22
   },
   {
    "id": "build-finished-work-industrial-factory",
@@ -30039,39 +30018,32 @@
    "id": "build-prefab-floor",
    "name": "Floor",
    "type": "kind",
-   "description": "floor, ceiling",
+   "description": "Floor piece covering one full module of the kit grid; floor, ceiling.",
    "count": 147
   },
   {
-   "id": "build-prefab-floor-unit",
-   "name": "Unit",
-   "type": "kind",
-   "description": "Floor piece covering one full module of the kit grid.",
-   "count": 147
-  },
-  {
-   "id": "build-prefab-floor-unit-wood",
+   "id": "build-prefab-floor-wood",
    "name": "Wood",
    "type": "kind",
    "description": "Floor unit whose walking surface reads as wood: planks, boards, parquet.",
    "count": 48
   },
   {
-   "id": "build-prefab-floor-unit-stone",
+   "id": "build-prefab-floor-stone",
    "name": "Stone",
    "type": "kind",
    "description": "stone floor, flagstone floor, cobblestone floor, paving",
    "count": 42
   },
   {
-   "id": "build-prefab-floor-unit-dirt",
+   "id": "build-prefab-floor-dirt",
    "name": "Dirt",
    "type": "kind",
    "description": "dirt floor, earth floor",
    "count": 19
   },
   {
-   "id": "build-prefab-floor-unit-tiled",
+   "id": "build-prefab-floor-tiled",
    "name": "Tiled",
    "type": "kind",
    "description": "tiled floor, checker floor, kitchen floor",
@@ -31824,7 +31796,6 @@
    "description": "Size on the building grid in tiles of 1.0: 0.5 wide and 0.5 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 67,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -31846,7 +31817,6 @@
    "description": "Size on the building grid in tiles of 1.0: 0.5 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 42,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -31868,7 +31838,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1 wide and 0.5 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 18,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -31890,7 +31859,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 237,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -31912,7 +31880,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1 wide and 1.5 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 10,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -31934,7 +31901,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 13,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -31956,7 +31922,6 @@
    "description": "Size on the building grid in tiles of 1.0: 2 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 19,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -31978,7 +31943,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide and 1.5 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 5,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32000,7 +31964,6 @@
    "description": "Size on the building grid in tiles of 1.0: 2.5 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 2,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32022,7 +31985,6 @@
    "description": "Size on the building grid in tiles of 1.0: 2 wide and 1.5 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32044,7 +32006,6 @@
    "description": "Size on the building grid in tiles of 1.0: 3 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 16,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32066,7 +32027,6 @@
    "description": "Size on the building grid in tiles of 1.0: 3.5 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 3,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32088,7 +32048,6 @@
    "description": "Size on the building grid in tiles of 1.0: 2 wide and 2 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 16,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32110,7 +32069,6 @@
    "description": "Size on the building grid in tiles of 1.0: 4 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 6,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32132,7 +32090,6 @@
    "description": "Size on the building grid in tiles of 1.0: 2.5 wide and 2.5 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "count": 0,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32154,7 +32111,6 @@
    "description": "Size on the building grid in tiles of 1.0: 0.5 wide, 0.5 deep and 0.5 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32176,7 +32132,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1 wide, 0.5 deep and 0.5 high. For stairs, platforms and ramps.",
    "count": 7,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32198,7 +32153,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1 wide, 0.5 deep and 1 high. For stairs, platforms and ramps.",
    "count": 3,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32220,7 +32174,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1 wide, 0.5 deep and 1.5 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32242,7 +32195,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 0.5 deep and 0.5 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32264,7 +32216,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 0.5 deep and 1 high. For stairs, platforms and ramps.",
    "count": 2,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32286,7 +32237,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 0.5 deep and 1.5 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32308,7 +32258,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1 wide, 1 deep and 1 high. For stairs, platforms and ramps.",
    "count": 10,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32330,7 +32279,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1 wide, 1 deep and 0.5 high. For stairs, platforms and ramps.",
    "count": 5,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32352,7 +32300,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1 wide, 1 deep and 1.5 high. For stairs, platforms and ramps.",
    "count": 5,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32374,7 +32321,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 1 deep and 1.5 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32396,7 +32342,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 1 deep and 1 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32418,7 +32363,6 @@
    "description": "Size on the building grid in tiles of 1.0: 2 wide, 1 deep and 1.5 high. For stairs, platforms and ramps.",
    "count": 2,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32440,7 +32384,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 1.5 deep and 1 high. For stairs, platforms and ramps.",
    "count": 4,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32462,7 +32405,6 @@
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 1.5 deep and 1.5 high. For stairs, platforms and ramps.",
    "count": 3,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32484,7 +32426,6 @@
    "description": "Size on the building grid in tiles of 1.0: 2.5 wide, 1.5 deep and 1.5 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32506,7 +32447,6 @@
    "description": "Size on the building grid in tiles of 1.0: 3 wide, 1.5 deep and 0.5 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32528,7 +32468,6 @@
    "description": "Size on the building grid in tiles of 1.0: 3 wide, 1.5 deep and 2 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32550,7 +32489,6 @@
    "description": "Size on the building grid in tiles of 1.0: 3 wide, 2.5 deep and 1.5 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32572,7 +32510,6 @@
    "description": "Size on the building grid in tiles of 1.0: 3.5 wide, 2.5 deep and 1 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32594,7 +32531,6 @@
    "description": "Size on the building grid in tiles of 1.0: 6 wide, 4 deep and 0.5 high. For stairs, platforms and ramps.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32616,7 +32552,6 @@
    "description": "Height on the building grid: 0.5 storeys high; width free. For pillars.",
    "count": 10,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32638,7 +32573,6 @@
    "description": "Height on the building grid: 1 storey high; width free. For pillars.",
    "count": 23,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32660,7 +32594,6 @@
    "description": "Height on the building grid: 1.5 storeys high; width free. For pillars.",
    "count": 1,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32682,7 +32615,6 @@
    "description": "Height on the building grid: 2 storeys high; width free. For pillars.",
    "count": 6,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -32704,7 +32636,6 @@
    "description": "Height on the building grid: 2.5 storeys high; width free. For pillars.",
    "count": 2,
    "kinds": [
-    "build-prefab-floor-unit",
     "build-prefab-wall-unit",
     "build-prefab-roof-unit",
     "build-prefab-frame",
@@ -33175,11 +33106,10 @@
   "build-prefab-bridge-long",
   "build-prefab-bridge-section",
   "build-prefab-door-trapdoor",
-  "build-prefab-floor-unit",
-  "build-prefab-floor-unit-dirt",
-  "build-prefab-floor-unit-stone",
-  "build-prefab-floor-unit-tiled",
-  "build-prefab-floor-unit-wood",
+  "build-prefab-floor-dirt",
+  "build-prefab-floor-stone",
+  "build-prefab-floor-tiled",
+  "build-prefab-floor-wood",
   "build-prefab-frame",
   "build-prefab-frame-scaffold",
   "build-prefab-ladder",
@@ -33224,7 +33154,7 @@
   "container-can-soda",
   "container-can-wateringcan",
   "container-cargo",
-  "container-carton-drink",
+  "container-carton",
   "container-coffin",
   "container-cookware-board",
   "container-cookware-cookpot",
@@ -33239,7 +33169,7 @@
   "container-crate-cube",
   "container-crate-produce",
   "container-crate-scifi",
-  "container-cylinder-tank",
+  "container-cylinder",
   "container-packaging",
   "container-packaging-takeaway",
   "container-pallet",
@@ -34223,12 +34153,6 @@
    "longest.max": 30,
    "tpu.max": 10000
   },
-  "build-finished-work-industrial-mill": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 10000
-  },
   "build-finished-work-industrial-workshop": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -34603,31 +34527,31 @@
    "longest.max": 0.9,
    "tpu.max": 10000
   },
-  "build-prefab-floor-unit": {
+  "build-prefab-floor": {
    "high.max": 8,
    "longest.min": 0.7,
    "longest.max": 1.6,
    "tpu.max": 5000
   },
-  "build-prefab-floor-unit-dirt": {
+  "build-prefab-floor-dirt": {
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 1,
    "tpu.max": 5000
   },
-  "build-prefab-floor-unit-stone": {
+  "build-prefab-floor-stone": {
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 2.5,
    "tpu.max": 5000
   },
-  "build-prefab-floor-unit-tiled": {
+  "build-prefab-floor-tiled": {
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 1.2,
    "tpu.max": 5000
   },
-  "build-prefab-floor-unit-wood": {
+  "build-prefab-floor-wood": {
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 3.5,
@@ -34964,7 +34888,7 @@
    "longest.max": 2.5,
    "tpu.max": 10000
   },
-  "container-carton-drink": {
+  "container-carton": {
    "high.max": 8,
    "longest.min": 0.15,
    "longest.max": 0.3,
@@ -35061,7 +34985,7 @@
    "longest.max": 0.6,
    "tpu.max": 10000
   },
-  "container-cylinder-tank": {
+  "container-cylinder": {
    "high.max": 8,
    "longest.min": 0.15,
    "longest.max": 0.6,
@@ -40784,7 +40708,7 @@
    "collection": "3dm",
    "name": "gas-bottle",
    "hash": "cae1ad0389",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "s",
    "wdh": [
     0.155,
@@ -41271,7 +41195,7 @@
    "collection": "3dm",
    "name": "fire-extinguisher",
    "hash": "34312da61f",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "s",
    "wdh": [
     0.181,
@@ -56811,7 +56735,7 @@
    "kit": "dungeon",
    "name": "floor-004",
    "hash": "b5d715cdea",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1.08,
@@ -56852,7 +56776,7 @@
    "kit": "dungeon",
    "name": "floor-005",
    "hash": "6528a9ce0b",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.975,
@@ -58306,7 +58230,7 @@
    "kit": "dungeon-2",
    "name": "floor-grate-round",
    "hash": "c2adba4758",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -58350,7 +58274,7 @@
    "kit": "dungeon-2",
    "name": "floor-grate-square",
    "hash": "88ad7c5450",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -58395,7 +58319,7 @@
    "kit": "dungeon-2",
    "name": "floor-saw-slot-end",
    "hash": "458fadaeb8",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -58438,7 +58362,7 @@
    "kit": "dungeon-2",
    "name": "floor-saw-slot-mid",
    "hash": "a250510679",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -58536,7 +58460,7 @@
    "kit": "dungeon-2",
    "name": "floor-vents",
    "hash": "649161a6cb",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -62106,7 +62030,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.63,
+   "thickRel": 0.69,
    "lint": [
     {
      "level": "warning",
@@ -64708,7 +64632,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.89
   },
   {
    "kit": "emace-village",
@@ -71991,7 +71915,7 @@
    "kit": "food-pack-2",
    "name": "milk-carton-chocolate",
    "hash": "2fa3ba0272",
-   "kind": "container-carton-drink",
+   "kind": "container-carton",
    "size": "s",
    "wdh": [
     0.099,
@@ -72033,7 +71957,7 @@
    "kit": "food-pack-2",
    "name": "milk-carton",
    "hash": "28879b944d",
-   "kind": "container-carton-drink",
+   "kind": "container-carton",
    "size": "s",
    "wdh": [
     0.099,
@@ -76150,7 +76074,7 @@
    "collection": "fs-buildings",
    "name": "floor",
    "hash": "2d4d598c4d",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.5,
@@ -91185,7 +91109,7 @@
    "collection": "fs-modular",
    "name": "cobblestone-dirt-transition-a",
    "hash": "9a7c360fb6",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -91232,7 +91156,7 @@
    "collection": "fs-modular",
    "name": "cobblestone-dirt-transition-b",
    "hash": "ed9cf56c5e",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -91279,7 +91203,7 @@
    "collection": "fs-modular",
    "name": "cobblestone-dirt-transition-c",
    "hash": "92cfd088dc",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -91326,7 +91250,7 @@
    "collection": "fs-modular",
    "name": "cobblestone-dirt-transition-d",
    "hash": "29b2a396a3",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -91373,7 +91297,7 @@
    "collection": "fs-modular",
    "name": "cobblestone-floor-a",
    "hash": "bb11c9aec0",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -91511,7 +91435,7 @@
    "collection": "fs-modular",
    "name": "dirt-fading-gathered",
    "hash": "c1b6f40c56",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     0.75,
@@ -91555,7 +91479,7 @@
    "collection": "fs-modular",
    "name": "dirt-fading",
    "hash": "25347efee9",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     1,
@@ -91600,7 +91524,7 @@
    "collection": "fs-modular",
    "name": "dirt-gathered-corner",
    "hash": "9caa2adcda",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     0.75,
@@ -91643,7 +91567,7 @@
    "collection": "fs-modular",
    "name": "dirt-gathered-straight",
    "hash": "b2f8970797",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     0.5,
@@ -93672,7 +93596,7 @@
    "collection": "fs-modular",
    "name": "stone-floor-a",
    "hash": "0607663230",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -93715,7 +93639,7 @@
    "collection": "fs-modular",
    "name": "stone-floor-b",
    "hash": "7db7d5ad67",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -96169,7 +96093,7 @@
    "collection": "fs-modular",
    "name": "wood-floor-corner",
    "hash": "21f675e8a3",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.5,
@@ -96213,7 +96137,7 @@
    "collection": "fs-modular",
    "name": "wood-floor-straight-a",
    "hash": "532bd98d97",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.5,
@@ -96258,7 +96182,7 @@
    "collection": "fs-modular",
    "name": "wood-floor-straight-b",
    "hash": "3bc697aa72",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.5,
@@ -96303,7 +96227,7 @@
    "collection": "fs-modular",
    "name": "wood-floor-straight-c",
    "hash": "d40b59fa5c",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.5,
@@ -96348,7 +96272,7 @@
    "collection": "fs-modular",
    "name": "wood-floor-straight-d",
    "hash": "eae5b463ec",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.5,
@@ -99327,7 +99251,7 @@
    "kit": "household",
    "name": "propane-tank",
    "hash": "4909e3bdb4",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "s",
    "wdh": [
     0.314,
@@ -104529,7 +104453,7 @@
    "collection": "isa-tt",
    "name": "floor-connection",
    "hash": "5b277ea21c",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.501,
@@ -104574,7 +104498,7 @@
    "collection": "isa-tt",
    "name": "floor-tiled",
    "hash": "86cc4f2533",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     0.501,
@@ -104616,7 +104540,7 @@
    "collection": "isa-tt",
    "name": "floor-wood",
    "hash": "f4f7d70ac5",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.501,
@@ -104789,7 +104713,7 @@
    "collection": "isa-tt",
    "name": "milk-carton",
    "hash": "73b474a047",
-   "kind": "container-carton-drink",
+   "kind": "container-carton",
    "size": "s",
    "wdh": [
     0.121,
@@ -107638,7 +107562,7 @@
    "collection": "isa-tt",
    "name": "floor-tiled",
    "hash": "99dc8fbb94",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     0.501,
@@ -112063,7 +111987,7 @@
    "collection": "isa-tt",
    "name": "floor-tiles",
    "hash": "41e99d1e8d",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     0.501,
@@ -126098,7 +126022,7 @@
    "collection": "kay-strategy",
    "name": "mill-anim",
    "hash": "fbb47e61ed",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     3.219,
@@ -126159,7 +126083,7 @@
    "collection": "kay-strategy",
    "name": "mill",
    "hash": "7832d8bc3a",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     3.219,
@@ -126835,7 +126759,7 @@
    "collection": "kay-strategy",
    "name": "watermill-anim",
    "hash": "ac4e62ecd6",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.927,
@@ -126890,7 +126814,7 @@
    "collection": "kay-strategy",
    "name": "watermill",
    "hash": "a01091d11e",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.927,
@@ -131706,7 +131630,7 @@
    "kit": "kay-dun-1",
    "name": "floor-decoration-tiles-large",
    "hash": "f7b0c40150",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "l",
    "wdh": [
     1.934,
@@ -131747,7 +131671,7 @@
    "kit": "kay-dun-1",
    "name": "floor-decoration-tiles-small",
    "hash": "9e0e810aaa",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.6,
@@ -131787,7 +131711,7 @@
    "kit": "kay-dun-1",
    "name": "floor-decoration-wood-left",
    "hash": "ae82a7a2b3",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.633,
@@ -131827,7 +131751,7 @@
    "kit": "kay-dun-1",
    "name": "floor-decoration-wood-right",
    "hash": "ecc77b7176",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.633,
@@ -131867,7 +131791,7 @@
    "kit": "kay-dun-1",
    "name": "floor-decoration-wood",
    "hash": "1b6f0005c9",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.667,
@@ -135947,7 +135871,7 @@
    "kit": "kay-dun-1",
    "name": "tile-brick-a-large",
    "hash": "6b5db4126f",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "l",
    "wdh": [
     2.017,
@@ -135990,7 +135914,7 @@
    "kit": "kay-dun-1",
    "name": "tile-brick-b-large",
    "hash": "8c61bde1f2",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "l",
    "wdh": [
     2,
@@ -137522,7 +137446,7 @@
    "collection": "kay-interior",
    "name": "ceiling-tile",
    "hash": "11263e8fac",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1,
@@ -137970,7 +137894,7 @@
    "collection": "kay-interior",
    "name": "floor-dirt-large-rocky",
    "hash": "59d6f61058",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     1,
@@ -138014,7 +137938,7 @@
    "collection": "kay-interior",
    "name": "floor-dirt-large",
    "hash": "2d315af622",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     1,
@@ -138058,7 +137982,7 @@
    "collection": "kay-interior",
    "name": "floor-dirt-small-a",
    "hash": "8bbc2b969b",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     0.5,
@@ -138102,7 +138026,7 @@
    "collection": "kay-interior",
    "name": "floor-dirt-small-b",
    "hash": "7e5629f80d",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     0.5,
@@ -138146,7 +138070,7 @@
    "collection": "kay-interior",
    "name": "floor-dirt-small-c",
    "hash": "6e1973e674",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     0.5,
@@ -138190,7 +138114,7 @@
    "collection": "kay-interior",
    "name": "floor-dirt-small-corner",
    "hash": "34287c5b53",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     0.5,
@@ -138233,7 +138157,7 @@
    "collection": "kay-interior",
    "name": "floor-dirt-small-d",
    "hash": "81a68e170d",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     0.5,
@@ -138277,7 +138201,7 @@
    "collection": "kay-interior",
    "name": "floor-dirt-small-weeds",
    "hash": "02c6084500",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     0.5,
@@ -138331,7 +138255,7 @@
    "collection": "kay-interior",
    "name": "floor-foundation-allsides",
    "hash": "829421a17c",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     0.5,
@@ -138374,7 +138298,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.5 under min 0.7 (build-prefab-floor-unit)"
+     "text": "longest 0.5 under min 0.7 (build-prefab-floor)"
     },
     {
      "level": "warning",
@@ -138388,7 +138312,7 @@
    "collection": "kay-interior",
    "name": "floor-foundation-corner",
    "hash": "5bbc76c80b",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     0.5,
@@ -138430,7 +138354,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.5 under min 0.7 (build-prefab-floor-unit)"
+     "text": "longest 0.5 under min 0.7 (build-prefab-floor)"
     },
     {
      "level": "warning",
@@ -138444,7 +138368,7 @@
    "collection": "kay-interior",
    "name": "floor-foundation-diagonal-corner",
    "hash": "a3c8f0e11a",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     0.5,
@@ -138486,7 +138410,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.5 under min 0.7 (build-prefab-floor-unit)"
+     "text": "longest 0.5 under min 0.7 (build-prefab-floor)"
     },
     {
      "level": "warning",
@@ -138500,7 +138424,7 @@
    "collection": "kay-interior",
    "name": "floor-foundation-front-and-back",
    "hash": "629a2f8f67",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     0.5,
@@ -138543,7 +138467,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.5 under min 0.7 (build-prefab-floor-unit)"
+     "text": "longest 0.5 under min 0.7 (build-prefab-floor)"
     },
     {
      "level": "warning",
@@ -138557,7 +138481,7 @@
    "collection": "kay-interior",
    "name": "floor-foundation-front-and-sides",
    "hash": "4aa4bb1ef9",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     0.5,
@@ -138600,7 +138524,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.5 under min 0.7 (build-prefab-floor-unit)"
+     "text": "longest 0.5 under min 0.7 (build-prefab-floor)"
     },
     {
      "level": "warning",
@@ -138614,7 +138538,7 @@
    "collection": "kay-interior",
    "name": "floor-foundation-front",
    "hash": "e3f37dfc7b",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     0.5,
@@ -138657,7 +138581,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.5 under min 0.7 (build-prefab-floor-unit)"
+     "text": "longest 0.5 under min 0.7 (build-prefab-floor)"
     },
     {
      "level": "warning",
@@ -138671,7 +138595,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-big-grate-open",
    "hash": "af8593290b",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1.008,
@@ -138725,7 +138649,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-big-spikes",
    "hash": "93d151e32b",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -138773,7 +138697,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-extralarge-grates-open",
    "hash": "3883ba1d77",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "l",
    "wdh": [
     2,
@@ -138827,7 +138751,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-grate-open",
    "hash": "18bb6e51c2",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1.011,
@@ -138883,7 +138807,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-large-rocks",
    "hash": "b8706dba36",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -138927,7 +138851,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-large",
    "hash": "4fc55c655e",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1,
@@ -138971,7 +138895,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-small-broken-a",
    "hash": "45f5ad2544",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -139016,7 +138940,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-small-broken-b",
    "hash": "d18ad39a4d",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -139061,7 +138985,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-small-corner",
    "hash": "451379b753",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -139104,7 +139028,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-small-decorated",
    "hash": "4589bcd90f",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -139154,7 +139078,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-small-weeds-a",
    "hash": "de9afd2585",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -139208,7 +139132,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-small-weeds-b",
    "hash": "73bdc0a3bc",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -139262,7 +139186,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-small",
    "hash": "b37d00417f",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -139306,7 +139230,7 @@
    "collection": "kay-interior",
    "name": "floor-wood-large-dark",
    "hash": "aa008d5743",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1,
@@ -139349,7 +139273,7 @@
    "collection": "kay-interior",
    "name": "floor-wood-large",
    "hash": "d3181daf2d",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1,
@@ -139392,7 +139316,7 @@
    "collection": "kay-interior",
    "name": "floor-wood-small-dark",
    "hash": "49cbab969d",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.5,
@@ -139436,7 +139360,7 @@
    "collection": "kay-interior",
    "name": "floor-wood-small",
    "hash": "4b02c2f6ba",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.5,
@@ -144935,7 +144859,7 @@
    "collection": "kay-interior",
    "name": "floor-kitchen-small",
    "hash": "bb18eb876a",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     0.5,
@@ -144981,7 +144905,7 @@
    "collection": "kay-interior",
    "name": "floor-kitchen",
    "hash": "3c393eb29b",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     1,
@@ -155504,7 +155428,7 @@
    "kit": "kay-hallow",
    "name": "floor-dirt-grave",
    "hash": "4d9e449765",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     1,
@@ -155555,7 +155479,7 @@
    "kit": "kay-hallow",
    "name": "floor-dirt-small",
    "hash": "f8c8f9c34f",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     0.5,
@@ -155606,7 +155530,7 @@
    "kit": "kay-hallow",
    "name": "floor-dirt",
    "hash": "38f8a7b1cd",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     1,
@@ -161182,7 +161106,7 @@
    "collection": "kay-strategy",
    "name": "watermill-anim",
    "hash": "1f8631deed",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     1.892,
@@ -161245,7 +161169,7 @@
    "collection": "kay-strategy",
    "name": "watermill",
    "hash": "82d1efa873",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     1.892,
@@ -161502,7 +161426,7 @@
    "collection": "kay-strategy",
    "name": "windmill-anim",
    "hash": "c59a373b41",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.029,
@@ -161569,7 +161493,7 @@
    "collection": "kay-strategy",
    "name": "windmill",
    "hash": "9d8946af34",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.029,
@@ -171755,7 +171679,7 @@
    "collection": "kay-play",
    "name": "floor-dirt",
    "hash": "756247ebc4",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     1,
@@ -171798,7 +171722,7 @@
    "collection": "kay-play",
    "name": "floor-prototype",
    "hash": "6ebe13c20c",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -171842,7 +171766,7 @@
    "collection": "kay-play",
    "name": "floor",
    "hash": "35186a2f23",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -178485,7 +178409,7 @@
     "style-scifi"
    ],
    "variant": "kay-space/basemodule-a",
-   "thickRel": 1.14
+   "thickRel": 1.03
   },
   {
    "kit": "kay-space",
@@ -178537,7 +178461,7 @@
     "style-scifi"
    ],
    "variant": "kay-space/basemodule-a",
-   "thickRel": 1.21
+   "thickRel": 1.09
   },
   {
    "kit": "kay-space",
@@ -178589,7 +178513,7 @@
     "style-scifi"
    ],
    "variant": "kay-space/basemodule-a",
-   "thickRel": 1.22
+   "thickRel": 1.09
   },
   {
    "kit": "kay-space",
@@ -178641,7 +178565,7 @@
     "style-scifi"
    ],
    "variant": "kay-space/basemodule-a",
-   "thickRel": 1.17
+   "thickRel": 1.05
   },
   {
    "kit": "kay-space",
@@ -178692,7 +178616,7 @@
     "storeys-1-5",
     "style-scifi"
    ],
-   "thickRel": 1.35
+   "thickRel": 1.22
   },
   {
    "kit": "kay-space",
@@ -178746,7 +178670,7 @@
     "storeys-1",
     "style-scifi"
    ],
-   "thickRel": 1.25
+   "thickRel": 1.12
   },
   {
    "kit": "kay-space",
@@ -181801,7 +181725,7 @@
    "collection": "kay-undead",
    "name": "floor-graveyard",
    "hash": "c982613a63",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     1,
@@ -186604,7 +186528,7 @@
    "collection": "ken-mini",
    "name": "floor",
    "hash": "f62394ba87",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     1,
@@ -187201,7 +187125,7 @@
    "collection": "ken-mini",
    "name": "block",
    "hash": "4f20a202b0",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     0.997,
@@ -193560,7 +193484,7 @@
    "kit": "ken-cave",
    "name": "template-floor-layer",
    "hash": "c3b612030d",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1.009,
@@ -198584,7 +198508,7 @@
    "kit": "ken-factory",
    "name": "floor-checkerboard",
    "hash": "8522d4c092",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     1,
@@ -202268,7 +202192,7 @@
    "kit": "ken-food",
    "name": "carton-small",
    "hash": "f47ef6c65b",
-   "kind": "container-carton-drink",
+   "kind": "container-carton",
    "size": "s",
    "wdh": [
     0.109,
@@ -202319,7 +202243,7 @@
    "kit": "ken-food",
    "name": "carton",
    "hash": "433ebe2953",
-   "kind": "container-carton-drink",
+   "kind": "container-carton",
    "size": "s",
    "wdh": [
     0.109,
@@ -209536,7 +209460,7 @@
    "kit": "ken-furniture",
    "name": "floor-half",
    "hash": "bee809ea97",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.499,
@@ -209578,7 +209502,7 @@
    "kit": "ken-furniture",
    "name": "floor",
    "hash": "10e5f1d282",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.997,
@@ -217474,7 +217398,7 @@
    "kit": "ken-holiday",
    "name": "floor-stone",
    "hash": "91eaf1c4e4",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.991,
@@ -217515,7 +217439,7 @@
    "kit": "ken-holiday",
    "name": "floor-wood-snow",
    "hash": "44692af895",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.991,
@@ -217560,7 +217484,7 @@
    "kit": "ken-holiday",
    "name": "floor-wood",
    "hash": "7c3a228b16",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.991,
@@ -221271,7 +221195,7 @@
    "collection": "ken-mini",
    "name": "floor-tiles",
    "hash": "92fb013036",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     1,
@@ -221313,7 +221237,7 @@
    "collection": "ken-mini",
    "name": "floor-wood",
    "hash": "5c210fe8bd",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.997,
@@ -222369,7 +222293,7 @@
    "collection": "ken-mini",
    "name": "floor-detail",
    "hash": "f537e88992",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.997,
@@ -232916,7 +232840,7 @@
    "collection": "ken-mini",
    "name": "floor-square-small",
    "hash": "69b1d722f3",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     1.004,
@@ -232959,7 +232883,7 @@
    "collection": "ken-mini",
    "name": "floor-square",
    "hash": "f2d286b8c0",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     1.004,
@@ -240764,7 +240688,7 @@
    "collection": "ken-mini",
    "name": "floor-concrete",
    "hash": "d0379fbb08",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     0.997,
@@ -240806,7 +240730,7 @@
    "collection": "ken-mini",
    "name": "floor-wood",
    "hash": "85e6209fc2",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.997,
@@ -243819,7 +243743,7 @@
     "style-scifi"
    ],
    "variant": "ken-space/hangar-large-a",
-   "thickRel": 0.75
+   "thickRel": 0.67
   },
   {
    "kit": "ken-space",
@@ -243874,7 +243798,7 @@
     "style-scifi"
    ],
    "variant": "ken-space/hangar-large-a",
-   "thickRel": 1.27
+   "thickRel": 1.14
   },
   {
    "kit": "ken-space",
@@ -243926,7 +243850,7 @@
     "style-scifi"
    ],
    "variant": "ken-space/hangar-round-a",
-   "thickRel": 1.23
+   "thickRel": 1.11
   },
   {
    "kit": "ken-space",
@@ -243978,7 +243902,7 @@
     "style-scifi"
    ],
    "variant": "ken-space/hangar-round-a",
-   "thickRel": 1.37
+   "thickRel": 1.23
   },
   {
    "kit": "ken-space",
@@ -244029,7 +243953,7 @@
     "style-scifi"
    ],
    "variant": "ken-space/hangar-round-a",
-   "thickRel": 1.14
+   "thickRel": 1.02
   },
   {
    "kit": "ken-space",
@@ -244081,7 +244005,7 @@
     "style-scifi"
    ],
    "variant": "ken-space/hangar-small-a",
-   "thickRel": 1.2
+   "thickRel": 1.08
   },
   {
    "kit": "ken-space",
@@ -244133,7 +244057,7 @@
     "style-scifi"
    ],
    "variant": "ken-space/hangar-small-a",
-   "thickRel": 1.1
+   "thickRel": 0.99
   },
   {
    "kit": "ken-space",
@@ -246578,7 +246502,7 @@
    "kit": "ken-station",
    "name": "balcony-floor-center",
    "hash": "cc0001c1bf",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -246622,7 +246546,7 @@
    "kit": "ken-station",
    "name": "balcony-floor-corner",
    "hash": "470757de1b",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     0.7,
@@ -246665,7 +246589,7 @@
    "kit": "ken-station",
    "name": "balcony-floor",
    "hash": "1e09b20089",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -247982,7 +247906,7 @@
    "kit": "ken-station",
    "name": "floor-detail",
    "hash": "d89b927d93",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -248028,7 +247952,7 @@
    "kit": "ken-station",
    "name": "floor",
    "hash": "0a8c1bca2b",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -252290,7 +252214,7 @@
    "kit": "ken-survival",
    "name": "floor-hole",
    "hash": "50ffbd1f0d",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1.003,
@@ -252332,7 +252256,7 @@
    "kit": "ken-survival",
    "name": "floor-old",
    "hash": "3b4aab5de6",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1.003,
@@ -252382,7 +252306,7 @@
    "kit": "ken-survival",
    "name": "floor",
    "hash": "2a40a7f2ed",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1.003,
@@ -255922,7 +255846,7 @@
    "collection": "ken-village",
    "name": "planks-half",
    "hash": "5160767da7",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.5,
@@ -255972,7 +255896,7 @@
    "collection": "ken-village",
    "name": "planks-opening",
    "hash": "d1a2b0fc8e",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1,
@@ -256023,7 +255947,7 @@
    "collection": "ken-village",
    "name": "planks",
    "hash": "f330eee59b",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1,
@@ -269668,7 +269592,7 @@
    "kit": "lpa-construction",
    "name": "floor-slab",
    "hash": "9ea972c6fe",
-   "kind": "build-prefab-floor-unit-dirt",
+   "kind": "build-prefab-floor-dirt",
    "size": "m",
    "wdh": [
     1,
@@ -269812,7 +269736,7 @@
    "kit": "lpa-construction",
    "name": "gas-tank-a",
    "hash": "bfa8b202b7",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "s",
    "wdh": [
     0.273,
@@ -269856,7 +269780,7 @@
    "kit": "lpa-construction",
    "name": "gas-tank-b",
    "hash": "8cd00825c5",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "m",
    "wdh": [
     0.261,
@@ -282361,7 +282285,7 @@
    "kit": "lpa-west",
    "name": "floor-a",
    "hash": "6fed5ea329",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     2.053,
@@ -282403,7 +282327,7 @@
    "kit": "lpa-west",
    "name": "floor-b",
    "hash": "ec7d4d00ca",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     2.053,
@@ -282445,7 +282369,7 @@
    "kit": "lpa-west",
    "name": "floor-c",
    "hash": "f8adc4b7e3",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     2.053,
@@ -282487,7 +282411,7 @@
    "kit": "lpa-west",
    "name": "floor-d",
    "hash": "50f6a5bf17",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     2.053,
@@ -282536,7 +282460,7 @@
    "kit": "lpa-west",
    "name": "floor-e",
    "hash": "e8a7a3dfaa",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     2.053,
@@ -282578,7 +282502,7 @@
    "kit": "lpa-west",
    "name": "foundation-a",
    "hash": "c219e7aed3",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     2.2,
@@ -282622,7 +282546,7 @@
    "kit": "lpa-west",
    "name": "foundation-b",
    "hash": "667cc577b9",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     2.2,
@@ -282666,7 +282590,7 @@
    "kit": "lpa-west",
    "name": "foundation-c",
    "hash": "eda3b961ac",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     2.2,
@@ -282711,7 +282635,7 @@
    "kit": "lpa-west",
    "name": "foundation-d",
    "hash": "de2982593f",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     2.2,
@@ -282756,7 +282680,7 @@
    "kit": "lpa-west",
    "name": "foundation-e",
    "hash": "6b51d4724c",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     2.2,
@@ -282801,7 +282725,7 @@
    "kit": "lpa-west",
    "name": "foundation-f",
    "hash": "d5a3ed164a",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     2.209,
@@ -284735,7 +284659,7 @@
    "kit": "lpa-west",
    "name": "small-foundation-a",
    "hash": "d233f4f694",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     0.766,
@@ -284785,7 +284709,7 @@
    "kit": "lpa-west",
    "name": "small-foundation-b",
    "hash": "e2fbc70f4c",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     0.766,
@@ -292651,7 +292575,7 @@
    "kit": "m3-base",
    "name": "co2-cartridge",
    "hash": "61029fba12",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "s",
    "wdh": [
     0.07,
@@ -296205,7 +296129,7 @@
    "kit": "m3-base",
    "name": "drink-carton-01",
    "hash": "48ff2acc96",
-   "kind": "container-carton-drink",
+   "kind": "container-carton",
    "size": "s",
    "wdh": [
     0.137,
@@ -299239,7 +299163,7 @@
    "kit": "m3-base",
    "name": "gas-canister",
    "hash": "f44eae0f56",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "s",
    "wdh": [
     0.257,
@@ -303097,7 +303021,7 @@
     "style-farmstead",
     "wood-mid"
    ],
-   "thickRel": 0.89,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
@@ -327144,7 +327068,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.89
   },
   {
    "kit": "mali",
@@ -327313,7 +327237,7 @@
     "textile-cloth-light",
     "wood-dark"
    ],
-   "thickRel": 1,
+   "thickRel": 1.09,
    "lint": [
     {
      "level": "warning",
@@ -327806,7 +327730,7 @@
     "textile-cloth-light",
     "wood-dark"
    ],
-   "thickRel": 0.8,
+   "thickRel": 0.72,
    "lint": [
     {
      "level": "warning",
@@ -344805,7 +344729,7 @@
    "kit": "quat-cyberpunk",
    "name": "tank",
    "hash": "5affebb09a",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "m",
    "wdh": [
     0.398,
@@ -345889,7 +345813,7 @@
    "collection": "quat-dun",
    "name": "floor-modular",
    "hash": "6b500eb845",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     1.002,
@@ -349100,7 +349024,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.65,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "warning",
@@ -349254,7 +349178,7 @@
     "wood-mid"
    ],
    "variant": "quat-farms/silo-house",
-   "thickRel": 1.21,
+   "thickRel": 1.33,
    "lint": [
     {
      "level": "warning",
@@ -349314,14 +349238,14 @@
     "wood-mid"
    ],
    "variant": "quat-farms/silo-house",
-   "thickRel": 1.8
+   "thickRel": 1.97
   },
   {
    "kit": "quat-farms",
    "collection": "quat-medieval",
    "name": "windmill-anim",
    "hash": "bb6a027566",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.366,
@@ -349383,7 +349307,7 @@
    "collection": "quat-medieval",
    "name": "windmill",
    "hash": "185d421dd3",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.357,
@@ -362511,7 +362435,7 @@
    "collection": "quat-medieval",
    "name": "mill",
    "hash": "3c517c5d2d",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     3.77,
@@ -364321,7 +364245,7 @@
    "kit": "quat-megakit",
    "name": "platform-3-plates",
    "hash": "6bb87b84ce",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -364363,7 +364287,7 @@
    "kit": "quat-megakit",
    "name": "platform-center-plate-curve",
    "hash": "31ba09666a",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -364407,7 +364331,7 @@
    "kit": "quat-megakit",
    "name": "platform-center-plate",
    "hash": "bfb2e32479",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -364452,7 +364376,7 @@
    "kit": "quat-megakit",
    "name": "platform-metal-2-curve",
    "hash": "fc34e745b8",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -364630,7 +364554,7 @@
    "kit": "quat-megakit",
    "name": "platform-round-1",
    "hash": "ee444ff8a0",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1.498,
@@ -364675,7 +364599,7 @@
    "kit": "quat-megakit",
    "name": "platform-simple-2-curve",
    "hash": "ad0f35ceda",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -364717,7 +364641,7 @@
    "kit": "quat-megakit",
    "name": "platform-simple",
    "hash": "689756463e",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -364933,7 +364857,7 @@
    "kit": "quat-megakit",
    "name": "platform-window-thin",
    "hash": "3677b71bec",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     0.721,
@@ -364980,7 +364904,7 @@
    "kit": "quat-megakit",
    "name": "platform-window-wide",
    "hash": "ca250756dc",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1,
@@ -380981,7 +380905,7 @@
    "kit": "quat-ruins",
    "name": "floor-squares",
    "hash": "293da0ae9d",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.996,
@@ -381023,7 +380947,7 @@
    "kit": "quat-ruins",
    "name": "floor-standard-half",
    "hash": "8f361a5691",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.998,
@@ -381065,7 +380989,7 @@
    "kit": "quat-ruins",
    "name": "floor-standard",
    "hash": "85365fff2f",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.995,
@@ -383831,7 +383755,7 @@
    "kit": "quat-scifi-mod",
    "name": "vessel-short",
    "hash": "465ca20870",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "s",
    "wdh": [
     0.098,
@@ -383876,7 +383800,7 @@
    "kit": "quat-scifi-mod",
    "name": "vessel-tall",
    "hash": "522d27f371",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "s",
    "wdh": [
     0.098,
@@ -383922,7 +383846,7 @@
    "kit": "quat-scifi-mod",
    "name": "vessel",
    "hash": "55425f7128",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "s",
    "wdh": [
     0.098,
@@ -385147,7 +385071,7 @@
    "kit": "quat-shoot",
    "name": "gas-tank",
    "hash": "1863a1d8e1",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "m",
    "wdh": [
     0.366,
@@ -387219,7 +387143,7 @@
     "storeys-1",
     "style-scifi"
    ],
-   "thickRel": 1.18,
+   "thickRel": 1.06,
    "lint": [
     {
      "level": "warning",
@@ -387274,7 +387198,7 @@
     "storeys-1",
     "style-scifi"
    ],
-   "thickRel": 1.09
+   "thickRel": 0.98
   },
   {
    "kit": "quat-space",
@@ -387410,7 +387334,7 @@
     "storeys-1",
     "style-scifi"
    ],
-   "thickRel": 1.08
+   "thickRel": 0.97
   },
   {
    "kit": "quat-space",
@@ -390915,7 +390839,7 @@
    "kit": "quat-survival",
    "name": "propane-tank",
    "hash": "c6f8de1ac8",
-   "kind": "container-cylinder-tank",
+   "kind": "container-cylinder",
    "size": "s",
    "wdh": [
     0.32,
@@ -392747,7 +392671,7 @@
    "kit": "quat-sushi",
    "name": "floor-checker",
    "hash": "00afe0a4b9",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     1.003,
@@ -392794,7 +392718,7 @@
    "kit": "quat-sushi",
    "name": "floor-kitchen",
    "hash": "4f45040dbb",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     1.003,
@@ -392841,7 +392765,7 @@
    "kit": "quat-sushi",
    "name": "floor-tile",
    "hash": "9b698965f7",
-   "kind": "build-prefab-floor-unit-tiled",
+   "kind": "build-prefab-floor-tiled",
    "size": "m",
    "wdh": [
     1.003,
@@ -392882,7 +392806,7 @@
    "kit": "quat-sushi",
    "name": "floor-wood-broken",
    "hash": "98e2ea9fa7",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1.003,
@@ -392935,7 +392859,7 @@
    "kit": "quat-sushi",
    "name": "floor-wood",
    "hash": "9532b47aee",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1.003,
@@ -397054,7 +396978,7 @@
     "wood-light"
    ],
    "variant": "quat-town/farm-2-b",
-   "thickRel": 0.99,
+   "thickRel": 1.09,
    "lint": [
     {
      "level": "warning",
@@ -397117,7 +397041,7 @@
     "wood-light"
    ],
    "variant": "quat-town/farm-2-b",
-   "thickRel": 0.79,
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "warning",
@@ -397180,7 +397104,7 @@
     "wood-light"
    ],
    "variant": "quat-town/farm-2-b",
-   "thickRel": 0.69,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -399396,7 +399320,7 @@
     "wood-light"
    ],
    "variant": "quat-town/storage-1-b",
-   "thickRel": 0.66,
+   "thickRel": 0.6,
    "lint": [
     {
      "level": "warning",
@@ -399452,7 +399376,7 @@
     "wood-light"
    ],
    "variant": "quat-town/storage-1-b",
-   "thickRel": 0.86,
+   "thickRel": 0.77,
    "lint": [
     {
      "level": "warning",
@@ -399507,7 +399431,7 @@
     "wood-light"
    ],
    "variant": "quat-town/storage-1-b",
-   "thickRel": 1.11,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -399570,7 +399494,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/storage-2-c",
-   "thickRel": 1.16,
+   "thickRel": 1.05,
    "lint": [
     {
      "level": "warning",
@@ -399631,7 +399555,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/storage-2-c",
-   "thickRel": 1.39,
+   "thickRel": 1.25,
    "lint": [
     {
      "level": "warning",
@@ -399693,7 +399617,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/storage-2-c",
-   "thickRel": 1.16,
+   "thickRel": 1.04,
    "lint": [
     {
      "level": "warning",
@@ -400766,7 +400690,7 @@
    "collection": "quat-medieval",
    "name": "windmill-1",
    "hash": "875ea4b76c",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.699,
@@ -400819,7 +400743,7 @@
    "collection": "quat-medieval",
    "name": "windmill-2",
    "hash": "2659756b72",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.671,
@@ -413536,7 +413460,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.46
+   "thickRel": 0.5
   },
   {
    "kit": "rgp-medieval",
@@ -415134,7 +415058,7 @@
    "collection": "rgp",
    "name": "windmill",
    "hash": "db6824d865",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     4.685,
@@ -422391,7 +422315,7 @@
    "collection": "sq-props",
    "name": "lane-approach",
    "hash": "afa321d3f9",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     0.5,
@@ -422479,7 +422403,7 @@
    "collection": "sq-props",
    "name": "lane-section",
    "hash": "00b6275153",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "l",
    "wdh": [
     0.733,
@@ -426519,7 +426443,7 @@
    "collection": "sq-props",
    "name": "pool-edge-corner",
    "hash": "cb70992e9e",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1.003,
@@ -426574,7 +426498,7 @@
    "collection": "sq-props",
    "name": "pool-edge-straight",
    "hash": "45b9dd4d79",
-   "kind": "build-prefab-floor-unit",
+   "kind": "build-prefab-floor",
    "size": "m",
    "wdh": [
     1.222,
@@ -427043,7 +426967,7 @@
    "collection": "sq-props",
    "name": "rink-center-circle",
    "hash": "f2dea7ad79",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1,
@@ -427091,7 +427015,7 @@
    "collection": "sq-props",
    "name": "rink-floor-tile",
    "hash": "bc44eca0e6",
-   "kind": "build-prefab-floor-unit-wood",
+   "kind": "build-prefab-floor-wood",
    "size": "m",
    "wdh": [
     1,
@@ -431854,7 +431778,7 @@
    "kit": "styloo-farm",
    "name": "windmill-anim",
    "hash": "86b2f783e9",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     1.592,
@@ -431911,7 +431835,7 @@
    "kit": "styloo-farm",
    "name": "windmill-large-anim",
    "hash": "49885f9792",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.245,
@@ -431971,7 +431895,7 @@
    "kit": "styloo-farm",
    "name": "windmill-large",
    "hash": "d0b99d61fc",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.245,
@@ -432028,7 +431952,7 @@
    "kit": "styloo-farm",
    "name": "windmill-small-anim",
    "hash": "dca581d8f7",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     1.507,
@@ -432082,7 +432006,7 @@
    "kit": "styloo-farm",
    "name": "windmill-small",
    "hash": "77f5ca21a1",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     1.507,
@@ -432133,7 +432057,7 @@
    "kit": "styloo-farm",
    "name": "windmill",
    "hash": "8e7112aeb3",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     1.592,
@@ -437202,7 +437126,7 @@
    "kit": "styloo-kitchen",
    "name": "milk-carton",
    "hash": "809b852c99",
-   "kind": "container-carton-drink",
+   "kind": "container-carton",
    "size": "s",
    "wdh": [
     0.104,
@@ -450828,7 +450752,7 @@
     "style-classic",
     "wood-dark"
    ],
-   "thickRel": 0.52,
+   "thickRel": 0.47,
    "lint": [
     {
      "level": "warning",
@@ -464281,7 +464205,7 @@
     "wizp",
     "wood-dark"
    ],
-   "thickRel": 1.33,
+   "thickRel": 1.46,
    "lint": [
     {
      "level": "warning",
@@ -468921,7 +468845,7 @@
    "collection": "wizp-grave",
    "name": "floor-tile-a",
    "hash": "009e0566a6",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -468965,7 +468889,7 @@
    "collection": "wizp-grave",
    "name": "floor-tile-b",
    "hash": "1019d40a86",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -469009,7 +468933,7 @@
    "collection": "wizp-grave",
    "name": "floor-tile-c",
    "hash": "ac25c26e28",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -469053,7 +468977,7 @@
    "collection": "wizp-grave",
    "name": "floor-tile-d",
    "hash": "9fe5874766",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -469097,7 +469021,7 @@
    "collection": "wizp-grave",
    "name": "floor-tile-e",
    "hash": "60927cf30a",
-   "kind": "build-prefab-floor-unit-stone",
+   "kind": "build-prefab-floor-stone",
    "size": "m",
    "wdh": [
     0.5,
@@ -473419,7 +473343,7 @@
     "wizp",
     "wood-dark"
    ],
-   "thickRel": 1.62
+   "thickRel": 1.77
   },
   {
    "kit": "wizp-mediev",
@@ -473614,7 +473538,7 @@
    "collection": "wizp-western",
    "name": "windmill-anim",
    "hash": "f0de1c2845",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.095,
@@ -473675,7 +473599,7 @@
    "collection": "wizp-western",
    "name": "windmill",
    "hash": "7c572683bd",
-   "kind": "build-finished-work-industrial-mill",
+   "kind": "build-finished-work-agricultural-mill",
    "size": "l",
    "wdh": [
     2.095,
@@ -475303,7 +475227,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.05
+   "thickRel": 1.16
   },
   {
    "kit": "wizp-village",

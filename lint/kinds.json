@@ -3045,22 +3045,13 @@
     },
     {
      "id": "container-carton",
-     "longest.min": 0.1,
+     "longest.min": 0.15,
      "longest.max": 0.3,
      "nouns": [
-      "carton"
-     ],
-     "children": [
-      {
-       "id": "container-carton-drink",
-       "longest.min": 0.15,
-       "longest.max": 0.3,
-       "nouns": [
-        "milk carton",
-        "drink carton",
-        "juice carton"
-       ]
-      }
+      "carton",
+      "milk carton",
+      "drink carton",
+      "juice carton"
      ]
     },
     {
@@ -3088,25 +3079,16 @@
     },
     {
      "id": "container-cylinder",
-     "longest.min": 0.4,
+     "longest.min": 0.15,
      "longest.max": 0.6,
      "thin.min": 0.005,
      "nouns": [
       "gas cylinder",
-      "vat"
-     ],
-     "children": [
-      {
-       "id": "container-cylinder-tank",
-       "longest.min": 0.15,
-       "longest.max": 0.6,
-       "nouns": [
-        "gas tank",
-        "propane tank",
-        "gas bottle",
-        "gas canister"
-       ]
-      }
+      "vat",
+      "gas tank",
+      "propane tank",
+      "gas bottle",
+      "gas canister"
      ]
     },
     {
@@ -5046,7 +5028,10 @@
             "windmill blade",
             "sail (windmill)",
             "flume",
-            "water channel"
+            "water channel",
+            "watermill",
+            "windmill",
+            "mill"
            ]
           }
          ]
@@ -5066,15 +5051,6 @@
             "forge",
             "sawmill",
             "lumbermill"
-           ]
-          },
-          {
-           "id": "build-finished-work-industrial-mill",
-           "thin.min": 0.005,
-           "nouns": [
-            "watermill",
-            "windmill",
-            "mill"
            ]
           },
           {
@@ -5304,58 +5280,51 @@
       },
       {
        "id": "build-prefab-floor",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
+       "longest.min": 0.7,
+       "longest.max": 1.6,
        "nouns": [
         "floor",
         "ceiling"
        ],
        "children": [
         {
-         "id": "build-prefab-floor-unit",
-         "longest.min": 0.7,
-         "longest.max": 1.6,
-         "children": [
-          {
-           "id": "build-prefab-floor-unit-wood",
-           "longest.min": 0.5,
-           "longest.max": 3.5,
-           "nouns": [
-            "wood floor",
-            "plank floor"
-           ]
-          },
-          {
-           "id": "build-prefab-floor-unit-stone",
-           "longest.min": 0.5,
-           "longest.max": 2.5,
-           "thin.min": 0.012,
-           "nouns": [
-            "stone floor",
-            "flagstone floor",
-            "cobblestone floor",
-            "paving"
-           ]
-          },
-          {
-           "id": "build-prefab-floor-unit-dirt",
-           "longest.min": 0.5,
-           "longest.max": 1,
-           "nouns": [
-            "dirt floor",
-            "earth floor"
-           ]
-          },
-          {
-           "id": "build-prefab-floor-unit-tiled",
-           "longest.min": 0.5,
-           "longest.max": 1.2,
-           "nouns": [
-            "tiled floor",
-            "checker floor",
-            "kitchen floor"
-           ]
-          }
+         "id": "build-prefab-floor-wood",
+         "longest.min": 0.5,
+         "longest.max": 3.5,
+         "nouns": [
+          "wood floor",
+          "plank floor"
+         ]
+        },
+        {
+         "id": "build-prefab-floor-stone",
+         "longest.min": 0.5,
+         "longest.max": 2.5,
+         "thin.min": 0.012,
+         "nouns": [
+          "stone floor",
+          "flagstone floor",
+          "cobblestone floor",
+          "paving"
+         ]
+        },
+        {
+         "id": "build-prefab-floor-dirt",
+         "longest.min": 0.5,
+         "longest.max": 1,
+         "nouns": [
+          "dirt floor",
+          "earth floor"
+         ]
+        },
+        {
+         "id": "build-prefab-floor-tiled",
+         "longest.min": 0.5,
+         "longest.max": 1.2,
+         "nouns": [
+          "tiled floor",
+          "checker floor",
+          "kitchen floor"
          ]
         }
        ]
