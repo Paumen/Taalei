@@ -29367,20 +29367,6 @@
    "count": 8
   },
   {
-   "id": "gear-electronics-radio",
-   "name": "Radio",
-   "type": "kind",
-   "description": "radio",
-   "count": 11
-  },
-  {
-   "id": "gear-electronics-radio-walkietalkie",
-   "name": "Walkie-talkie",
-   "type": "kind",
-   "description": "walkie-talkie",
-   "count": 3
-  },
-  {
    "id": "gear-electronics-screen",
    "name": "Screen",
    "type": "kind",
@@ -29434,7 +29420,7 @@
    "name": "Audio",
    "type": "kind",
    "description": "Audio device with no leaf that fits: turntable, gramophone, mixing desk, DJ booth.",
-   "count": 23
+   "count": 42
   },
   {
    "id": "gear-electronics-audio-speaker",
@@ -29451,18 +29437,32 @@
    "count": 3
   },
   {
+   "id": "gear-electronics-audio-radio",
+   "name": "Radio",
+   "type": "kind",
+   "description": "radio",
+   "count": 11
+  },
+  {
+   "id": "gear-electronics-audio-radio-walkietalkie",
+   "name": "Walkie-talkie",
+   "type": "kind",
+   "description": "walkie-talkie",
+   "count": 3
+  },
+  {
+   "id": "gear-electronics-audio-phone",
+   "name": "Phone",
+   "type": "kind",
+   "description": "Telephone or mobile phone.",
+   "count": 8
+  },
+  {
    "id": "gear-electronics-camera",
    "name": "Camera",
    "type": "kind",
    "description": "Camera or film projector.",
    "count": 10
-  },
-  {
-   "id": "gear-electronics-phone",
-   "name": "Phone",
-   "type": "kind",
-   "description": "Telephone or mobile phone.",
-   "count": 8
   },
   {
    "id": "gear-electronics-printer",
@@ -33317,6 +33317,9 @@
   "gear-electronics-arcade",
   "gear-electronics-audio",
   "gear-electronics-audio-mic",
+  "gear-electronics-audio-phone",
+  "gear-electronics-audio-radio",
+  "gear-electronics-audio-radio-walkietalkie",
   "gear-electronics-audio-speaker",
   "gear-electronics-camera",
   "gear-electronics-computer",
@@ -33325,10 +33328,7 @@
   "gear-electronics-computer-tower",
   "gear-electronics-console",
   "gear-electronics-media",
-  "gear-electronics-phone",
   "gear-electronics-printer",
-  "gear-electronics-radio",
-  "gear-electronics-radio-walkietalkie",
   "gear-electronics-screen",
   "gear-electronics-screen-monitor",
   "gear-electronics-screen-tv",
@@ -35757,6 +35757,24 @@
    "longest.max": 0.9,
    "tpu.max": 10000
   },
+  "gear-electronics-audio-phone": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.35,
+   "tpu.max": 10000
+  },
+  "gear-electronics-audio-radio": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.4,
+   "tpu.max": 10000
+  },
+  "gear-electronics-audio-radio-walkietalkie": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.3,
+   "tpu.max": 10000
+  },
   "gear-electronics-audio-speaker": {
    "high.max": 8,
    "longest.min": 0.25,
@@ -35805,28 +35823,10 @@
    "longest.max": 0.35,
    "tpu.max": 10000
   },
-  "gear-electronics-phone": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.35,
-   "tpu.max": 10000
-  },
   "gear-electronics-printer": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 0.8,
-   "tpu.max": 10000
-  },
-  "gear-electronics-radio": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.4,
-   "tpu.max": 10000
-  },
-  "gear-electronics-radio-walkietalkie": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.3,
    "tpu.max": 10000
   },
   "gear-electronics-screen": {
@@ -39397,14 +39397,14 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.48
+   "thickRel": 1.71
   },
   {
    "kit": "3dm-electronics",
    "collection": "3dm",
    "name": "radio",
    "hash": "9b84b3635b",
-   "kind": "gear-electronics-radio",
+   "kind": "gear-electronics-audio-radio",
    "size": "s",
    "wdh": [
     0.213,
@@ -39598,7 +39598,7 @@
    "collection": "3dm",
    "name": "walkie-talkie",
    "hash": "965ce407a1",
-   "kind": "gear-electronics-radio-walkietalkie",
+   "kind": "gear-electronics-audio-radio-walkietalkie",
    "size": "s",
    "wdh": [
     0.113,
@@ -100483,7 +100483,7 @@
     "metal-steel",
     "modern"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.78
   },
   {
    "kit": "ipoly-concert",
@@ -115974,7 +115974,7 @@
    "collection": "isa-tt",
    "name": "radio",
    "hash": "5eecad730d",
-   "kind": "gear-electronics-radio",
+   "kind": "gear-electronics-audio-radio",
    "size": "s",
    "wdh": [
     0.385,
@@ -211254,7 +211254,7 @@
    "kit": "ken-furniture",
    "name": "radio",
    "hash": "22f5d234c0",
-   "kind": "gear-electronics-radio",
+   "kind": "gear-electronics-audio-radio",
    "size": "s",
    "wdh": [
     0.255,
@@ -270490,7 +270490,7 @@
    "kit": "lpa-construction",
    "name": "radio",
    "hash": "14e688670a",
-   "kind": "gear-electronics-radio-walkietalkie",
+   "kind": "gear-electronics-audio-radio-walkietalkie",
    "size": "s",
    "wdh": [
     0.091,
@@ -275278,7 +275278,7 @@
    "kit": "lpa-home",
    "name": "phone",
    "hash": "04067ea164",
-   "kind": "gear-electronics-phone",
+   "kind": "gear-electronics-audio-phone",
    "size": "s",
    "wdh": [
     0.132,
@@ -276292,7 +276292,7 @@
    "kit": "lpa-home",
    "name": "tablet",
    "hash": "38fef90ba8",
-   "kind": "gear-electronics-phone",
+   "kind": "gear-electronics-audio-phone",
    "size": "s",
    "wdh": [
     0.242,
@@ -322667,7 +322667,7 @@
    "kit": "m3-base",
    "name": "vintage-phone",
    "hash": "0ca82f2162",
-   "kind": "gear-electronics-phone",
+   "kind": "gear-electronics-audio-phone",
    "size": "s",
    "wdh": [
     0.235,
@@ -322914,7 +322914,7 @@
    "kit": "m3-base",
    "name": "walkie-talkie",
    "hash": "ee71908892",
-   "kind": "gear-electronics-radio-walkietalkie",
+   "kind": "gear-electronics-audio-radio-walkietalkie",
    "size": "s",
    "wdh": [
     0.098,
@@ -334478,7 +334478,7 @@
      }
     }
    ],
-   "thickRel": 1.38,
+   "thickRel": 1.59,
    "lint": [
     {
      "level": "warning",
@@ -390501,7 +390501,7 @@
    "kit": "quat-survival",
    "name": "phone",
    "hash": "d704b4cfbf",
-   "kind": "gear-electronics-phone",
+   "kind": "gear-electronics-audio-phone",
    "size": "s",
    "wdh": [
     0.124,
@@ -390670,7 +390670,7 @@
    "kit": "quat-survival",
    "name": "radio",
    "hash": "72392334cc",
-   "kind": "gear-electronics-radio",
+   "kind": "gear-electronics-audio-radio",
    "size": "s",
    "wdh": [
     0.218,
@@ -416905,7 +416905,7 @@
     "wood-dark"
    ],
    "variant": "rgp-vintage/gramophone",
-   "thickRel": 0.52
+   "thickRel": 0.6
   },
   {
    "kit": "rgp-vintage",
@@ -416954,7 +416954,7 @@
     "wood-dark"
    ],
    "variant": "rgp-vintage/gramophone",
-   "thickRel": 0.52
+   "thickRel": 0.6
   },
   {
    "kit": "rgp-vintage",
@@ -426515,7 +426515,7 @@
     "sq",
     "wood-dark"
    ],
-   "thickRel": 0.99,
+   "thickRel": 1.14,
    "lint": [
     {
      "level": "error",
@@ -427260,12 +427260,12 @@
     "modern",
     "sq"
    ],
-   "thickRel": 0.36,
+   "thickRel": 0.42,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.36 wants min 0.5"
+     "text": "I01 thickRel 0.42 wants min 0.5"
     }
    ]
   },
@@ -427322,7 +427322,7 @@
     "sq",
     "wood-dark"
    ],
-   "thickRel": 0.68,
+   "thickRel": 0.79,
    "lint": [
     {
      "level": "error",
@@ -442817,7 +442817,7 @@
    "kit": "styloo-school",
    "name": "radio",
    "hash": "97340e78ff",
-   "kind": "gear-electronics-radio",
+   "kind": "gear-electronics-audio-radio",
    "size": "s",
    "wdh": [
     0.322,
@@ -443582,7 +443582,7 @@
    "kit": "styloo-school",
    "name": "telephone",
    "hash": "e03ed9d182",
-   "kind": "gear-electronics-phone",
+   "kind": "gear-electronics-audio-phone",
    "size": "s",
    "wdh": [
     0.226,
@@ -446762,7 +446762,7 @@
    "kit": "taalei-kit",
    "name": "boombox-compact",
    "hash": "9d925dc047",
-   "kind": "gear-electronics-radio",
+   "kind": "gear-electronics-audio-radio",
    "size": "s",
    "wdh": [
     0.176,
@@ -446810,7 +446810,7 @@
    "kit": "taalei-kit",
    "name": "boombox-doubledeck",
    "hash": "97d1ce78e6",
-   "kind": "gear-electronics-radio",
+   "kind": "gear-electronics-audio-radio",
    "size": "s",
    "wdh": [
     0.361,
@@ -446860,7 +446860,7 @@
    "kit": "taalei-kit",
    "name": "boombox",
    "hash": "3f386c2a3c",
-   "kind": "gear-electronics-radio",
+   "kind": "gear-electronics-audio-radio",
    "size": "s",
    "wdh": [
     0.273,
@@ -446963,7 +446963,7 @@
    "kit": "taalei-kit",
    "name": "desk-phone-retro",
    "hash": "a331f51f82",
-   "kind": "gear-electronics-phone",
+   "kind": "gear-electronics-audio-phone",
    "size": "s",
    "wdh": [
     0.259,
@@ -447014,7 +447014,7 @@
    "kit": "taalei-kit",
    "name": "desk-phone-sleek",
    "hash": "386256121f",
-   "kind": "gear-electronics-phone",
+   "kind": "gear-electronics-audio-phone",
    "size": "s",
    "wdh": [
     0.25,
@@ -447064,7 +447064,7 @@
    "kit": "taalei-kit",
    "name": "desk-phone",
    "hash": "2dcc206456",
-   "kind": "gear-electronics-phone",
+   "kind": "gear-electronics-audio-phone",
    "size": "s",
    "wdh": [
     0.27,
@@ -454447,7 +454447,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.88
   },
   {
    "kit": "taalei-kit",
@@ -454500,7 +454500,7 @@
     "plastic",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.54,
+   "thickRel": 0.62,
    "lint": [
     {
      "level": "error",
@@ -454555,7 +454555,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.74,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "warning",

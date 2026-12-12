@@ -91,7 +91,7 @@ const SIZES = {
   'gear-electronics-audio': 0.5,
   'gear-electronics-computer': 0.5,
   'gear-electronics-computer-tower': 0.45,
-  'gear-electronics-radio': 0.3,
+  'gear-electronics-audio-radio': 0.3,
   'gear-electronics-screen': 0.7,
   'gear-electronics-screen-monitor': 0.55,
   'gear-machine-vending': 1.8,
