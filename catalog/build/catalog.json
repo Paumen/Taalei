@@ -5025,8 +5025,8 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 1.01,
-    "kinds": 43
+    "factor": 1,
+    "kinds": 42
    }
   },
   {
@@ -26988,7 +26988,7 @@
    "name": "Held",
    "type": "kind",
    "description": "",
-   "count": 738
+   "count": 744
   },
   {
    "id": "actor-held-weapon",
@@ -27495,25 +27495,25 @@
    "count": 11
   },
   {
+   "id": "actor-held-umbrella",
+   "name": "Umbrella",
+   "type": "kind",
+   "description": "A hand-held umbrella or parasol, open or closed.",
+   "count": 6
+  },
+  {
    "id": "actor-worn",
    "name": "Worn",
    "type": "kind",
    "description": "",
-   "count": 156
+   "count": 150
   },
   {
    "id": "actor-worn-apparel",
    "name": "Apparel",
    "type": "kind",
    "description": "cape, cloak, robe, belt",
-   "count": 146
-  },
-  {
-   "id": "actor-worn-apparel-umbrella",
-   "name": "Umbrella",
-   "type": "kind",
-   "description": "A hand-held umbrella or parasol, open or closed.",
-   "count": 5
+   "count": 140
   },
   {
    "id": "actor-worn-apparel-quiver",
@@ -33035,6 +33035,7 @@
   "actor-held-optic",
   "actor-held-shield",
   "actor-held-torch",
+  "actor-held-umbrella",
   "actor-held-utensil-cooking",
   "actor-held-utensil-cooking-knife",
   "actor-held-utensil-cooking-knife-block",
@@ -33084,7 +33085,6 @@
   "actor-worn-apparel-glove",
   "actor-worn-apparel-headgear",
   "actor-worn-apparel-quiver",
-  "actor-worn-apparel-umbrella",
   "actor-worn-armor",
   "build-finished-structure-canopy",
   "build-finished-structure-canopy-gazebo",
@@ -33687,6 +33687,12 @@
    "longest.max": 0.4,
    "tpu.max": 5000
   },
+  "actor-held-umbrella": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.6,
+   "tpu.max": 10000
+  },
   "actor-held-utensil-cooking": {
    "high.max": 8,
    "longest.min": 0.15,
@@ -33991,12 +33997,6 @@
    "high.max": 8,
    "longest.min": 0.25,
    "longest.max": 0.45,
-   "tpu.max": 10000
-  },
-  "actor-worn-apparel-umbrella": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.6,
    "tpu.max": 10000
   },
   "actor-worn-armor": {
@@ -50642,7 +50642,7 @@
     "metal-gold",
     "textile-cloth-dark"
    ],
-   "thickRel": 3.15
+   "thickRel": 3.25
   },
   {
    "kit": "avra-weapons",
@@ -100171,7 +100171,7 @@
    "kit": "household",
    "name": "umbrella-closed",
    "hash": "9e6bda169b",
-   "kind": "actor-worn-apparel-umbrella",
+   "kind": "actor-held-umbrella",
    "size": "m",
    "wdh": [
     0.252,
@@ -100212,7 +100212,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 2.26
+   "thickRel": 1.42
   },
   {
    "kit": "household",
@@ -108001,7 +108001,7 @@
     "isa",
     "textile-cloth-light"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.91
   },
   {
    "kit": "isa-bathroom",
@@ -112356,7 +112356,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.67
+   "thickRel": 1.73
   },
   {
    "kit": "isa-kitchen",
@@ -123175,7 +123175,7 @@
    "tags": [
     "kay"
    ],
-   "thickRel": 0.64,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "error",
@@ -123517,7 +123517,7 @@
    "tags": [
     "kay"
    ],
-   "thickRel": 0.67,
+   "thickRel": 0.69,
    "lint": [
     {
      "level": "error",
@@ -123960,7 +123960,7 @@
    "tags": [
     "kay"
    ],
-   "thickRel": 0.64,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "error",
@@ -124207,7 +124207,7 @@
    "tags": [
     "kay"
    ],
-   "thickRel": 0.65,
+   "thickRel": 0.67,
    "lint": [
     {
      "level": "error",
@@ -124255,7 +124255,7 @@
    "tags": [
     "kay"
    ],
-   "thickRel": 0.64,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "error",
@@ -167894,7 +167894,7 @@
     "plastic"
    ],
    "variant": "kay-mixed/rollerskate-a",
-   "thickRel": 1.92
+   "thickRel": 1.98
   },
   {
    "kit": "kay-mixed",
@@ -167940,7 +167940,7 @@
     "plastic"
    ],
    "variant": "kay-mixed/rollerskate-a",
-   "thickRel": 1.27
+   "thickRel": 1.31
   },
   {
    "kit": "kay-mixed",
@@ -168128,7 +168128,7 @@
    "kit": "kay-mixed",
    "name": "umbrella-c",
    "hash": "0b7c4bf1ec",
-   "kind": "actor-worn-apparel-umbrella",
+   "kind": "actor-held-umbrella",
    "size": "m",
    "wdh": [
     0.531,
@@ -168168,13 +168168,13 @@
     "wood-mid"
    ],
    "variant": "kay-mixed/umbrella-c",
-   "thickRel": 1.6
+   "thickRel": 1.01
   },
   {
    "kit": "kay-mixed",
    "name": "umbrella-d",
    "hash": "ad1b05c4fd",
-   "kind": "actor-worn-apparel-umbrella",
+   "kind": "actor-held-umbrella",
    "size": "m",
    "wdh": [
     0.531,
@@ -168214,7 +168214,7 @@
     "wood-mid"
    ],
    "variant": "kay-mixed/umbrella-c",
-   "thickRel": 1.6
+   "thickRel": 1.01
   },
   {
    "kit": "kay-mixed",
@@ -176441,7 +176441,7 @@
    "tags": [
     "kay"
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.93,
    "lint": [
     {
      "level": "error",
@@ -176686,7 +176686,7 @@
    "tags": [
     "kay"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "error",
@@ -176975,7 +176975,7 @@
    "tags": [
     "kay"
    ],
-   "thickRel": 1,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "error",
@@ -289279,7 +289279,7 @@
     "m3",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.47
+   "thickRel": 1.52
   },
   {
    "kit": "m3-base",
@@ -291864,7 +291864,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.77
+   "thickRel": 1.83
   },
   {
    "kit": "m3-base",
@@ -309568,7 +309568,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 1.29
+   "thickRel": 1.34
   },
   {
    "kit": "m3-base",
@@ -316734,7 +316734,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.97
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -320528,7 +320528,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.35
+   "thickRel": 1.39
   },
   {
    "kit": "m3-base",
@@ -322729,7 +322729,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1.66,
+   "thickRel": 1.65,
    "lint": [
     {
      "level": "error",
@@ -323687,7 +323687,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.81
   },
   {
    "kit": "m3-base",
@@ -377174,7 +377174,7 @@
     "leather",
     "qua"
    ],
-   "thickRel": 1.24
+   "thickRel": 1.28
   },
   {
    "kit": "quat-rpg",
@@ -401835,7 +401835,7 @@
    "kit": "rgp-asia",
    "name": "fan",
    "hash": "2fa3c7c189",
-   "kind": "actor-worn-apparel",
+   "kind": "actor-held-umbrella",
    "size": "s",
    "wdh": [
     0.286,
@@ -401875,7 +401875,14 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.53,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 0.286 under min 0.45 (actor-held-umbrella)"
+    }
+   ]
   },
   {
    "kit": "rgp-asia",
@@ -403434,7 +403441,7 @@
    "kit": "rgp-asia",
    "name": "parasol",
    "hash": "399c5776e6",
-   "kind": "actor-worn-apparel-umbrella",
+   "kind": "actor-held-umbrella",
    "size": "m",
    "wdh": [
     0.531,
@@ -403472,7 +403479,14 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.43,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.43 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "rgp-asia",
@@ -417279,7 +417293,7 @@
    "collection": "rgp",
    "name": "umbrella",
    "hash": "b0eefac56c",
-   "kind": "actor-worn-apparel-umbrella",
+   "kind": "actor-held-umbrella",
    "size": "m",
    "wdh": [
     0.269,
@@ -417321,7 +417335,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.19
   },
   {
    "kit": "rgp-vintage",
@@ -449543,7 +449557,7 @@
    ],
    "variant": "taalei-kit/ninja-sash",
    "recolourOf": "taalei-kit/ninja-sash",
-   "thickRel": 1.46,
+   "thickRel": 1.51,
    "lint": [
     {
      "level": "error",
@@ -449828,7 +449842,7 @@
     "#7a3525"
    ],
    "variant": "taalei-kit/ninja-sash",
-   "thickRel": 1.46,
+   "thickRel": 1.51,
    "lint": [
     {
      "level": "error",
