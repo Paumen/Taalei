@@ -679,7 +679,7 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1.04,
+    "factor": 0.98,
     "kinds": 14
    }
   },
@@ -1177,7 +1177,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.01,
+    "factor": 0.98,
     "kinds": 10
    }
   },
@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 243
+    "kinds": 244
    }
   },
   {
@@ -3864,7 +3864,7 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1.19,
+    "factor": 1.15,
     "kinds": 24
    }
   },
@@ -5025,7 +5025,7 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 1.03,
+    "factor": 1.01,
     "kinds": 43
    }
   },
@@ -5223,7 +5223,7 @@
     "smooth": 28
    },
    "kitCheck": {
-    "factor": 1.02,
+    "factor": 0.97,
     "kinds": 19
    }
   },
@@ -29427,7 +29427,7 @@
    "name": "Decor",
    "type": "kind",
    "description": "",
-   "count": 301
+   "count": 321
   },
   {
    "id": "decor-wall",
@@ -29483,7 +29483,7 @@
    "name": "Standing",
    "type": "kind",
    "description": "",
-   "count": 180
+   "count": 200
   },
   {
    "id": "decor-standing-monument",
@@ -29547,7 +29547,7 @@
    "name": "Ornament",
    "type": "kind",
    "description": "Hung or laid decoration: wreath, garland, stocking.",
-   "count": 31
+   "count": 32
   },
   {
    "id": "decor-standing-ornament-trophy",
@@ -29561,7 +29561,7 @@
    "name": "Light",
    "type": "kind",
    "description": "",
-   "count": 30
+   "count": 49
   },
   {
    "id": "decor-standing-light-candle",
@@ -29569,6 +29569,13 @@
    "type": "kind",
    "description": "candle, candlestick, candelabra",
    "count": 30
+  },
+  {
+   "id": "decor-standing-light-brazier",
+   "name": "Brazier",
+   "type": "kind",
+   "description": "brazier, fire pit, fire grate, fire bowl",
+   "count": 10
   },
   {
    "id": "decor-standing-sign",
@@ -31390,7 +31397,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted; now stationery.",
-   "count": 95
+   "count": 75
   },
   {
    "id": "pirate",
@@ -33153,6 +33160,8 @@
   "container-trash-dumpster",
   "container-trash-trashcan",
   "container-trough",
+  "decor-standing-light",
+  "decor-standing-light-brazier",
   "decor-standing-monument-altar",
   "decor-standing-monument-birdhouse",
   "decor-standing-monument-grave",
@@ -35168,6 +35177,18 @@
    "longest.min": 0.6,
    "longest.max": 1,
    "tpu.max": 10000
+  },
+  "decor-standing-light": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "decor-standing-light-brazier": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.7,
+   "tpu.max": 5000
   },
   "decor-standing-light-candle": {
    "high.min": 0.1,
@@ -57814,7 +57835,7 @@
    "kit": "dungeon-2",
    "name": "brazier",
    "hash": "7a5b98932e",
-   "kind": "sweep",
+   "kind": "decor-standing-light-brazier",
    "size": "s",
    "wdh": [
     0.4,
@@ -57846,14 +57867,7 @@
    "tags": [
     "metal-iron-dark"
    ],
-   "thickRel": 0.57,
-   "lint": [
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-steel or metal-gold, has metal-iron-dark (sweep)"
-    }
-   ]
+   "thickRel": 1.01
   },
   {
    "kit": "dungeon-2",
@@ -98912,7 +98926,7 @@
     "ceramic-mid",
     "ct"
    ],
-   "thickRel": 1.76,
+   "thickRel": 1.82,
    "lint": [
     {
      "level": "error",
@@ -99940,7 +99954,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.8
   },
   {
    "kit": "household",
@@ -100213,7 +100227,7 @@
    "collection": "ipoly",
    "name": "led-panel",
    "hash": "c24945aa3b",
-   "kind": "sweep",
+   "kind": "decor-standing-light",
    "size": "s",
    "wdh": [
     0.26,
@@ -100255,7 +100269,14 @@
     "special-emissive",
     "tba"
    ],
-   "thickRel": 1.25
+   "thickRel": 0.69,
+   "lint": [
+    {
+     "level": "error",
+     "check": "tpu",
+     "text": "tpu 6706 over max 5000 (decor-standing-light)"
+    }
+   ]
   },
   {
    "kit": "ipoly-concert",
@@ -100397,7 +100418,7 @@
    "collection": "ipoly",
    "name": "spotlight-barndoor",
    "hash": "402ae44a05",
-   "kind": "sweep",
+   "kind": "decor-standing-light",
    "size": "s",
    "wdh": [
     0.286,
@@ -100439,14 +100460,14 @@
     "special-emissive"
    ],
    "variant": "ipoly-concert/spotlight",
-   "thickRel": 1.24
+   "thickRel": 0.69
   },
   {
    "kit": "ipoly-concert",
    "collection": "ipoly",
    "name": "spotlight-moving",
    "hash": "15b60db1be",
-   "kind": "sweep",
+   "kind": "decor-standing-light",
    "size": "s",
    "wdh": [
     0.221,
@@ -100487,14 +100508,14 @@
     "special-emissive",
     "tba"
    ],
-   "thickRel": 1.98
+   "thickRel": 1.1
   },
   {
    "kit": "ipoly-concert",
    "collection": "ipoly",
    "name": "spotlight-ribbed",
    "hash": "e047c754d0",
-   "kind": "sweep",
+   "kind": "decor-standing-light",
    "size": "s",
    "wdh": [
     0.255,
@@ -100537,14 +100558,21 @@
     "special-emissive"
    ],
    "variant": "ipoly-concert/spotlight",
-   "thickRel": 1.98
+   "thickRel": 1.1,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0118 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "ipoly-concert",
    "collection": "ipoly",
    "name": "spotlight",
    "hash": "1a142a1886",
-   "kind": "sweep",
+   "kind": "decor-standing-light",
    "size": "s",
    "wdh": [
     0.282,
@@ -100587,7 +100615,7 @@
     "special-emissive"
    ],
    "variant": "ipoly-concert/spotlight",
-   "thickRel": 1.91,
+   "thickRel": 1.06,
    "lint": [
     {
      "level": "error",
@@ -187333,7 +187361,7 @@
     "ken",
     "metal-gold"
    ],
-   "thickRel": 0.55
+   "thickRel": 0.56
   },
   {
    "kit": "ken-arena",
@@ -217492,7 +217520,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.83,
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "warning",
@@ -217969,7 +217997,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.07
   },
   {
    "kit": "ken-holiday",
@@ -218014,7 +218042,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 1.42
+   "thickRel": 1.46
   },
   {
    "kit": "ken-holiday",
@@ -283048,7 +283076,7 @@
     "metal-iron-mid",
     "pickup"
    ],
-   "thickRel": 0.39
+   "thickRel": 0.4
   },
   {
    "kit": "lpa-west",
@@ -288665,7 +288693,7 @@
     "textile-cloth-light",
     "wood-mid"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.63
   },
   {
    "kit": "m3-base",
@@ -290647,13 +290675,13 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.31
   },
   {
    "kit": "m3-base",
    "name": "cast-iron-grate",
    "hash": "7ca0f464b5",
-   "kind": "sweep",
+   "kind": "decor-standing-light-brazier",
    "size": "m",
    "wdh": [
     0.6,
@@ -290688,19 +290716,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.55,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "longest 0.647 over max 0.45 (sweep)"
-    },
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-steel or metal-gold, has metal-iron-dark (sweep)"
-    }
-   ]
+   "thickRel": 0.96
   },
   {
    "kit": "m3-base",
@@ -293778,7 +293794,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.32,
+   "thickRel": 1.37,
    "lint": [
     {
      "level": "warning",
@@ -293942,7 +293958,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 0.28
+   "thickRel": 0.29
   },
   {
    "kit": "m3-base",
@@ -296039,7 +296055,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.44
+   "thickRel": 1.49
   },
   {
    "kit": "m3-base",
@@ -298784,7 +298800,7 @@
    "kit": "m3-base",
    "name": "garden-fire-pit",
    "hash": "893ffc199b",
-   "kind": "sweep",
+   "kind": "decor-standing-light-brazier",
    "size": "m",
    "wdh": [
     0.494,
@@ -298820,19 +298836,7 @@
     "m3",
     "metal-iron-mid"
    ],
-   "thickRel": 0.5,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "longest 0.6 over max 0.45 (sweep)"
-    },
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-steel or metal-gold, has metal-iron-mid (sweep)"
-    }
-   ]
+   "thickRel": 0.88
   },
   {
    "kit": "m3-base",
@@ -299524,7 +299528,7 @@
    "kit": "m3-base",
    "name": "glowstick",
    "hash": "ed2fc6155f",
-   "kind": "sweep",
+   "kind": "decor-standing-light",
    "size": "s",
    "wdh": [
     0.021,
@@ -299561,7 +299565,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 4.14
+   "thickRel": 2.3
   },
   {
    "kit": "m3-base",
@@ -301853,7 +301857,7 @@
     "metal-iron-mid",
     "pickup"
    ],
-   "thickRel": 0.36,
+   "thickRel": 0.37,
    "lint": [
     {
      "level": "warning",
@@ -302260,7 +302264,7 @@
    "kit": "m3-base",
    "name": "iron-brazier-01",
    "hash": "dd667102b5",
-   "kind": "sweep",
+   "kind": "decor-standing-light-brazier",
    "size": "s",
    "wdh": [
     0.39,
@@ -302295,25 +302299,13 @@
     "metal-iron-mid"
    ],
    "variant": "m3-base/iron-brazier-01",
-   "thickRel": 0.46,
-   "lint": [
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-steel or metal-gold, has metal-iron-mid (sweep)"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.81
   },
   {
    "kit": "m3-base",
    "name": "iron-brazier-02",
    "hash": "bb2d7e27fd",
-   "kind": "sweep",
+   "kind": "decor-standing-light-brazier",
    "size": "s",
    "wdh": [
     0.27,
@@ -302360,13 +302352,8 @@
      }
     }
    ],
-   "thickRel": 0.56,
+   "thickRel": 0.99,
    "lint": [
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-steel or metal-gold, has metal-iron-mid (sweep)"
-    },
     {
      "level": "warning",
      "check": "backface",
@@ -302378,7 +302365,7 @@
    "kit": "m3-base",
    "name": "iron-brazier-03",
    "hash": "584606871b",
-   "kind": "sweep",
+   "kind": "decor-standing-light-brazier",
    "size": "s",
    "wdh": [
     0.209,
@@ -302413,14 +302400,7 @@
     "metal-iron-mid"
    ],
    "variant": "m3-base/iron-brazier-01",
-   "thickRel": 0.69,
-   "lint": [
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-steel or metal-gold, has metal-iron-mid (sweep)"
-    }
-   ]
+   "thickRel": 1.23
   },
   {
    "kit": "m3-base",
@@ -307230,7 +307210,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 0.3
+   "thickRel": 0.31
   },
   {
    "kit": "m3-base",
@@ -307990,7 +307970,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 2.06
+   "thickRel": 2.12
   },
   {
    "kit": "m3-base",
@@ -313217,7 +313197,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.54,
+   "thickRel": 1.59,
    "lint": [
     {
      "level": "warning",
@@ -314064,7 +314044,7 @@
    "kit": "m3-base",
    "name": "roman-brazier",
    "hash": "037f5b087e",
-   "kind": "sweep",
+   "kind": "decor-standing-light-brazier",
    "size": "s",
    "wdh": [
     0.195,
@@ -314099,14 +314079,7 @@
     "m3",
     "metal-copper"
    ],
-   "thickRel": 0.79,
-   "lint": [
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-steel or metal-gold, has metal-copper (sweep)"
-    }
-   ]
+   "thickRel": 1.4
   },
   {
    "kit": "m3-base",
@@ -321804,7 +321777,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.92
   },
   {
    "kit": "m3-base",
@@ -334610,7 +334583,7 @@
     "plastic",
     "pm"
    ],
-   "thickRel": 1.19,
+   "thickRel": 1.22,
    "lint": [
     {
      "level": "warning",
@@ -335363,13 +335336,13 @@
     "pm",
     "special-liquid"
    ],
-   "thickRel": 1.71
+   "thickRel": 1.77
   },
   {
    "kit": "pm-store",
    "name": "stage-light",
    "hash": "75415c1ebd",
-   "kind": "sweep",
+   "kind": "decor-standing-light",
    "size": "s",
    "wdh": [
     0.338,
@@ -335406,7 +335379,7 @@
     "pm",
     "special-emissive"
    ],
-   "thickRel": 1.99
+   "thickRel": 1.1
   },
   {
    "kit": "pm-store",
@@ -335554,7 +335527,7 @@
     "rubber",
     "special-emissive"
    ],
-   "thickRel": 3.88,
+   "thickRel": 4,
    "lint": [
     {
      "level": "warning",
@@ -401619,7 +401592,7 @@
     "mounted",
     "rgp"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.75
   },
   {
    "kit": "rgp-asia",
@@ -402926,7 +402899,7 @@
    "kit": "rgp-asia",
    "name": "lantern-paper-a",
    "hash": "b0c061a37e",
-   "kind": "sweep",
+   "kind": "decor-standing-light",
    "size": "s",
    "wdh": [
     0.178,
@@ -402968,13 +402941,20 @@
     "textile-rope"
    ],
    "variant": "rgp-asia/lantern-paper-a",
-   "thickRel": 2.04
+   "thickRel": 1.13,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0067 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "rgp-asia",
    "name": "lantern-paper-b",
    "hash": "19ce22cddc",
-   "kind": "sweep",
+   "kind": "decor-standing-light",
    "size": "s",
    "wdh": [
     0.148,
@@ -403013,7 +402993,14 @@
     "textile-rope"
    ],
    "variant": "rgp-asia/lantern-paper-a",
-   "thickRel": 2.64
+   "thickRel": 1.47,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0116 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "rgp-asia",
@@ -407300,7 +407287,7 @@
    "collection": "rgp",
    "name": "brazier",
    "hash": "839ed01674",
-   "kind": "sweep",
+   "kind": "decor-standing-light-brazier",
    "size": "s",
    "wdh": [
     0.35,
@@ -407338,14 +407325,7 @@
     "wood-light"
    ],
    "variant": "rgp-medieval/brazier",
-   "thickRel": 0.53,
-   "lint": [
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-steel or metal-gold, has metal-iron-dark (sweep)"
-    }
-   ]
+   "thickRel": 0.93
   },
   {
    "kit": "rgp-medieval",
@@ -415573,7 +415553,7 @@
    "kit": "rgp-props",
    "name": "fireplace-1-1-a",
    "hash": "904b3f2472",
-   "kind": "sweep",
+   "kind": "decor-standing-light-brazier",
    "size": "s",
    "wdh": [
     0.322,
@@ -415608,14 +415588,7 @@
     "rgp"
    ],
    "variant": "rgp-medieval/brazier",
-   "thickRel": 0.57,
-   "lint": [
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-steel or metal-gold, has metal-iron-dark (sweep)"
-    }
-   ]
+   "thickRel": 1.01
   },
   {
    "kit": "rgp-props",
@@ -439179,7 +439152,7 @@
     "stone-masonry-mid",
     "sty"
    ],
-   "thickRel": 0.97
+   "thickRel": 1
   },
   {
    "kit": "styloo-school",
@@ -441166,7 +441139,7 @@
    "kit": "styloo-school",
    "name": "molecule-model",
    "hash": "11310f4c26",
-   "kind": "sweep",
+   "kind": "decor-standing-ornament",
    "size": "s",
    "wdh": [
     0.427,
@@ -441210,12 +441183,17 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.33,
    "lint": [
     {
      "level": "warning",
+     "check": "tpu",
+     "text": "tpu 8534 over max 7000 (decor-standing-ornament)"
+    },
+    {
+     "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "G27 minWall 0.0116 wants min 0.012"
     }
    ]
   },
@@ -448952,7 +448930,7 @@
      }
     }
    ],
-   "thickRel": 1.75,
+   "thickRel": 1.81,
    "lint": [
     {
      "level": "warning",
@@ -449910,7 +449888,7 @@
    "tags": [
     "metal-gold"
    ],
-   "thickRel": 0.24,
+   "thickRel": 0.25,
    "lint": [
     {
      "level": "warning",
@@ -454277,7 +454255,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.67
+   "thickRel": 0.69
   },
   {
    "kit": "taalei-kit",
@@ -462800,7 +462778,7 @@
    "collection": "wizp-eastern",
    "name": "brazier",
    "hash": "b5d56d6ee7",
-   "kind": "sweep",
+   "kind": "decor-standing-light-brazier",
    "size": "s",
    "wdh": [
     0.32,
@@ -462837,14 +462815,7 @@
     "metal-iron-mid",
     "wizp"
    ],
-   "thickRel": 1.78,
-   "lint": [
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-steel or metal-gold, has metal-iron-dark metal-iron-mid (sweep)"
-    }
-   ]
+   "thickRel": 3.14
   },
   {
    "kit": "wizp-asia",
@@ -466559,7 +466530,7 @@
     "stone-masonry-mid",
     "wizp"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.07
   },
   {
    "kit": "wizp-asia",
@@ -466600,7 +466571,7 @@
     "stone-masonry-mid",
     "wizp"
    ],
-   "thickRel": 1.46
+   "thickRel": 1.51
   },
   {
    "kit": "wizp-asia",

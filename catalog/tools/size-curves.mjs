@@ -246,6 +246,7 @@ const SIZES = {
   'build-interior-furniture-table-side': 0.55,
   'build-interior-furniture-table-square': 0.75,
   'decor-standing-light-candle': 0.2,
+  'decor-standing-light-brazier': 0.7,
   'build-interior-light-lamp-ceiling-fan': 0.9,
   'build-interior-light-lamp-floor': 1.5,
   'build-interior-light-lamp-table': 0.45,
