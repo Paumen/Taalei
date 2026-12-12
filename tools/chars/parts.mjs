@@ -26,7 +26,7 @@ const CHARACTERS = [
   ['kay', 'kay-adventurers/knight'], ['kay', 'kay-adventurers/mage'], ['kay', 'kay-adventurers/barbarian'],
   ['kay', 'kay-adventurers/ranger'], ['kay', 'kay-adventurers/rogue'], ['kay', 'kay-adventurers/rogue-hooded'],
   ['taalei', 'taalei-kit/samurai'], ['taalei', 'taalei-kit/samurai-elder'], ['taalei', 'taalei-kit/ninja'],
-  ['taalei', 'taalei-kit/ninja-master'], ['taalei', 'taalei-kit/shaman'], ['taalei', 'taalei-kit/shaman-mask'],
+  ['taalei', 'taalei-kit/ninja-master'], ['taalei', 'taalei-kit/shaman'], ['taalei', 'taalei-kit/shaman-mask'], ['taalei', 'taalei-kit/kabuki-warrior'],
 ];
 const WEARABLE_KITS = ['kay-adventurers', 'kay-skeleton', 'taalei-kit'];
 const PLAIN = [
@@ -76,7 +76,7 @@ const meshKind = (name) => {
 
 const wearableSlot = (mesh) => {
   const name = mesh.split('_').slice(1).join('_');
-  if (/Helmet|Hat|Hood|Headband|Headdress|Mask|Visor/.test(name)) return 'headwear';
+  if (/Helmet|Hat|Hood|Headband|Headdress|Mask|Visor|Crown/.test(name)) return 'headwear';
   if (/Cape|Cloak|Quiver/.test(name)) return 'back';
   if (/Sash/.test(name)) return 'waist';
   if (/Weapon/.test(name)) return 'weapon';
