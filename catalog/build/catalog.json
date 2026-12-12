@@ -754,7 +754,7 @@
    ],
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 60
+    "kinds": 61
    }
   },
   {
@@ -1001,8 +1001,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 0.94,
-    "kinds": 52
+    "factor": 0.95,
+    "kinds": 51
    }
   },
   {
@@ -2585,7 +2585,7 @@
    ],
    "kitCheck": {
     "factor": 1.2,
-    "kinds": 66
+    "kinds": 67
    }
   },
   {
@@ -3100,7 +3100,7 @@
    ],
    "kitCheck": {
     "factor": 1.09,
-    "kinds": 41
+    "kinds": 42
    }
   },
   {
@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 246
+    "kinds": 247
    }
   },
   {
@@ -30716,14 +30716,21 @@
    "name": "Mid",
    "type": "kind",
    "description": "Fence between knee and chest height, and the gates in such a run.",
-   "count": 80
+   "count": 44
+  },
+  {
+   "id": "infra-barrier-fence-postrail",
+   "name": "Post-and-rail",
+   "type": "kind",
+   "description": "Fences of posts joined by horizontal rails.",
+   "count": 38
   },
   {
    "id": "infra-barrier-fence-gate",
    "name": "Gate",
    "type": "kind",
    "description": "Gate, turnstile or arch set in a fence or hedge run.",
-   "count": 22
+   "count": 20
   },
   {
    "id": "infra-barrier-fence-picket",
@@ -36145,6 +36152,13 @@
    "longest.max": 30,
    "tpu.max": 10000
   },
+  "infra-barrier-fence-postrail": {
+   "high.min": 0.35,
+   "high.max": 0.8,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 10000
+  },
   "infra-barrier-fence-roped": {
    "high.min": 0.4,
    "high.max": 0.6,
@@ -37901,6 +37915,20 @@
    "tpu.max": 10000
   },
   "infra-barrier-fence-mid scale-big": {
+   "high.min": 0.7,
+   "high.max": 1.6,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 10000
+  },
+  "infra-barrier-fence-postrail scale-small": {
+   "high.min": 0.15,
+   "high.max": 0.5,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 10000
+  },
+  "infra-barrier-fence-postrail scale-big": {
    "high.min": 0.7,
    "high.max": 1.6,
    "longest.min": 0.05,
@@ -60214,7 +60242,7 @@
     "stone-masonry-mid",
     "wood-dark"
    ],
-   "thickRel": 1.13,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "warning",
@@ -61518,7 +61546,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.2
   },
   {
    "kit": "emace-village",
@@ -63679,14 +63707,14 @@
     "scale-big",
     "wood-dark"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.86
   },
   {
    "kit": "emace-village",
    "collection": "emace",
    "name": "rail-fence",
    "hash": "567ce5c550",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.064,
@@ -63719,7 +63747,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 1.05,
+   "thickRel": 1.1,
    "lint": [
     {
      "level": "warning",
@@ -66612,7 +66640,7 @@
     "bark",
     "wood-dark"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.64
   },
   {
    "kit": "emace-village",
@@ -87621,7 +87649,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-fence-curve-1x1",
    "hash": "2a38b22852",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.609,
@@ -87658,14 +87686,14 @@
     "wood-light"
    ],
    "variant": "fs-terrain/hilly-prop-fence-curve-2x2",
-   "thickRel": 0.54
+   "thickRel": 0.56
   },
   {
    "kit": "fs-terrain",
    "collection": "fs-modular",
    "name": "hilly-prop-fence-curve-2x2",
    "hash": "c1d15274e8",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.139,
@@ -87702,12 +87730,12 @@
     "wood-light"
    ],
    "variant": "fs-terrain/hilly-prop-fence-curve-2x2",
-   "thickRel": 0.38,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
+     "text": "I01 thickRel 0.4 wants min 0.5"
     }
    ]
   },
@@ -87716,7 +87744,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-fence-curve-3x3",
    "hash": "8d1f9f0bb5",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "l",
    "wdh": [
     1.669,
@@ -87754,12 +87782,12 @@
     "wood-light"
    ],
    "variant": "fs-terrain/hilly-prop-fence-curve-2x2",
-   "thickRel": 0.35,
+   "thickRel": 0.37,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.35 wants min 0.5"
+     "text": "I01 thickRel 0.37 wants min 0.5"
     }
    ]
   },
@@ -87768,7 +87796,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-fence-gate-a",
    "hash": "fefcea0eaf",
-   "kind": "infra-barrier-fence-gate",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.596,
@@ -87806,21 +87834,14 @@
     "wood-light"
    ],
    "variant": "fs-terrain/hilly-prop-fence-gate-a",
-   "thickRel": 1,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0212 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.89
   },
   {
    "kit": "fs-terrain",
    "collection": "fs-modular",
    "name": "hilly-prop-fence-gate-b",
    "hash": "5915d75848",
-   "kind": "infra-barrier-fence-gate",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.596,
@@ -87858,14 +87879,7 @@
     "wood-light"
    ],
    "variant": "fs-terrain/hilly-prop-fence-gate-a",
-   "thickRel": 1,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0211 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.89
   },
   {
    "kit": "fs-terrain",
@@ -110919,7 +110933,7 @@
     "wood-light"
    ],
    "variant": "isa-homely/gate-single",
-   "thickRel": 1.36,
+   "thickRel": 1.59,
    "lint": [
     {
      "level": "warning",
@@ -119368,7 +119382,7 @@
     "isa",
     "wood-mid"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.72
   },
   {
    "kit": "isa-playground",
@@ -119410,7 +119424,7 @@
     "wood-mid"
    ],
    "variant": "isa-playground/fence-straight",
-   "thickRel": 0.78
+   "thickRel": 0.84
   },
   {
    "kit": "isa-playground",
@@ -119536,7 +119550,7 @@
     "wood-mid"
    ],
    "variant": "isa-playground/fence-straight",
-   "thickRel": 0.8
+   "thickRel": 0.86
   },
   {
    "kit": "isa-playground",
@@ -136386,7 +136400,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-dun-2/barrier-column",
-   "thickRel": 1.25
+   "thickRel": 1.34
   },
   {
    "kit": "kay-dun-2",
@@ -136429,7 +136443,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-dun-2/barrier-column",
-   "thickRel": 1.46
+   "thickRel": 1.57
   },
   {
    "kit": "kay-dun-2",
@@ -136472,7 +136486,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-dun-2/barrier-column",
-   "thickRel": 0.69
+   "thickRel": 0.75
   },
   {
    "kit": "kay-dun-2",
@@ -136515,7 +136529,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-dun-2/barrier-column",
-   "thickRel": 1.15
+   "thickRel": 1.24
   },
   {
    "kit": "kay-dun-2",
@@ -136558,7 +136572,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-dun-2/barrier-column",
-   "thickRel": 1.62
+   "thickRel": 1.74
   },
   {
    "kit": "kay-dun-2",
@@ -154525,7 +154539,7 @@
     "tba"
    ],
    "variant": "kay-hallow/arch-gate",
-   "thickRel": 0.63
+   "thickRel": 0.73
   },
   {
    "kit": "kay-hallow",
@@ -155035,7 +155049,7 @@
     "scale-big"
    ],
    "variant": "kay-hallow/fence-gate",
-   "thickRel": 0.85
+   "thickRel": 0.99
   },
   {
    "kit": "kay-hallow",
@@ -155077,7 +155091,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-hallow/fence-gate",
-   "thickRel": 0.9
+   "thickRel": 0.97
   },
   {
    "kit": "kay-hallow",
@@ -155120,7 +155134,7 @@
     "scale-big"
    ],
    "variant": "kay-hallow/fence-gate",
-   "thickRel": 0.85
+   "thickRel": 1
   },
   {
    "kit": "kay-hallow",
@@ -155167,7 +155181,7 @@
     "tba"
    ],
    "variant": "kay-hallow/fence-gate",
-   "thickRel": 0.7
+   "thickRel": 0.82
   },
   {
    "kit": "kay-hallow",
@@ -158735,7 +158749,7 @@
     "stone-masonry-mid",
     "wood-dark"
    ],
-   "thickRel": 2.8
+   "thickRel": 3.28
   },
   {
    "kit": "kay-hexagon",
@@ -158775,7 +158789,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 2.76
+   "thickRel": 2.97
   },
   {
    "kit": "kay-hexagon",
@@ -158823,7 +158837,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.31
   },
   {
    "kit": "kay-hexagon",
@@ -158867,7 +158881,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.05
+   "thickRel": 1.13
   },
   {
    "kit": "kay-hexagon",
@@ -163920,7 +163934,7 @@
     "scale-small"
    ],
    "variant": "kay-minigame/barrier-large",
-   "thickRel": 1.79
+   "thickRel": 1.92
   },
   {
    "kit": "kay-minigame",
@@ -163963,7 +163977,7 @@
     "scale-small"
    ],
    "variant": "kay-minigame/barrier-large",
-   "thickRel": 1.35
+   "thickRel": 1.46
   },
   {
    "kit": "kay-minigame",
@@ -164006,7 +164020,7 @@
     "scale-small"
    ],
    "variant": "kay-minigame/barrier-large",
-   "thickRel": 0.85
+   "thickRel": 0.91
   },
   {
    "kit": "kay-minigame",
@@ -214453,7 +214467,7 @@
    "collection": "ken-village",
    "name": "fence-damaged",
    "hash": "ffca975a13",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.9,
@@ -214492,7 +214506,7 @@
     "wood-mid"
    ],
    "variant": "ken-town/fence-curved",
-   "thickRel": 1
+   "thickRel": 1.05
   },
   {
    "kit": "ken-grave",
@@ -214536,14 +214550,14 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.42
   },
   {
    "kit": "ken-grave",
    "collection": "ken-village",
    "name": "fence",
    "hash": "8fc42359bd",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.9,
@@ -214581,7 +214595,7 @@
     "wood-mid"
    ],
    "variant": "ken-town/fence-curved",
-   "thickRel": 1.14
+   "thickRel": 1.19
   },
   {
    "kit": "ken-grave",
@@ -216580,7 +216594,7 @@
     "scale-small",
     "wood-mid"
    ],
-   "thickRel": 1.43
+   "thickRel": 1.54
   },
   {
    "kit": "ken-holiday",
@@ -221754,7 +221768,7 @@
     "scale-small",
     "tba"
    ],
-   "thickRel": 1.56,
+   "thickRel": 1.83,
    "lint": [
     {
      "level": "warning",
@@ -224576,7 +224590,7 @@
    "kit": "ken-nature",
    "name": "fence-bend-center",
    "hash": "7c36debbfa",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.2,
@@ -224613,12 +224627,12 @@
     "wood-light"
    ],
    "variant": "ken-nature/fence-bend",
-   "thickRel": 0.39,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.39 wants min 0.5"
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -224626,7 +224640,7 @@
    "kit": "ken-nature",
    "name": "fence-bend",
    "hash": "96d73dddae",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.2,
@@ -224663,12 +224677,12 @@
     "wood-light"
    ],
    "variant": "ken-nature/fence-bend",
-   "thickRel": 0.38,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
+     "text": "I01 thickRel 0.4 wants min 0.5"
     }
    ]
   },
@@ -224676,7 +224690,7 @@
    "kit": "ken-nature",
    "name": "fence-corner",
    "hash": "454924d2ff",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.2,
@@ -224713,12 +224727,12 @@
     "wood-light"
    ],
    "variant": "ken-nature/fence-bend",
-   "thickRel": 0.38,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
+     "text": "I01 thickRel 0.4 wants min 0.5"
     }
    ]
   },
@@ -224765,13 +224779,13 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.55
+   "thickRel": 1.82
   },
   {
    "kit": "ken-nature",
    "name": "fence-planks-double",
    "hash": "8431e94b4a",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.2,
@@ -224806,13 +224820,13 @@
     "wood-light"
    ],
    "variant": "ken-nature/fence-planks-double",
-   "thickRel": 1.04
+   "thickRel": 1.09
   },
   {
    "kit": "ken-nature",
    "name": "fence-planks",
    "hash": "b393c635ad",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.2,
@@ -224847,13 +224861,13 @@
     "wood-light"
    ],
    "variant": "ken-nature/fence-planks-double",
-   "thickRel": 1.1
+   "thickRel": 1.15
   },
   {
    "kit": "ken-nature",
    "name": "fence-simple-center",
    "hash": "7281dd75a2",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.2,
@@ -224891,13 +224905,13 @@
     "wood-light"
    ],
    "variant": "ken-nature/fence-simple-center",
-   "thickRel": 1.15
+   "thickRel": 1.2
   },
   {
    "kit": "ken-nature",
    "name": "fence-simple-diagonal-center",
    "hash": "b6f337d127",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.2,
@@ -224935,12 +224949,12 @@
     "wood-light"
    ],
    "variant": "ken-nature/fence-simple-center",
-   "thickRel": 0.41,
+   "thickRel": 0.42,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
+     "text": "I01 thickRel 0.42 wants min 0.5"
     }
    ]
   },
@@ -224948,7 +224962,7 @@
    "kit": "ken-nature",
    "name": "fence-simple-diagonal",
    "hash": "99bf420e26",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.2,
@@ -224986,12 +225000,12 @@
     "wood-light"
    ],
    "variant": "ken-nature/fence-simple-center",
-   "thickRel": 0.39,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.39 wants min 0.5"
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -224999,7 +225013,7 @@
    "kit": "ken-nature",
    "name": "fence-simple-high",
    "hash": "1d86b1ea6c",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.249,
@@ -225034,13 +225048,13 @@
     "wood-light"
    ],
    "variant": "ken-nature/fence-simple-center",
-   "thickRel": 1.19
+   "thickRel": 1.24
   },
   {
    "kit": "ken-nature",
    "name": "fence-simple-low",
    "hash": "9a0e77dd60",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.249,
@@ -225076,13 +225090,13 @@
     "wood-light"
    ],
    "variant": "ken-nature/fence-simple-center",
-   "thickRel": 2.22
+   "thickRel": 2.32
   },
   {
    "kit": "ken-nature",
    "name": "fence-simple",
    "hash": "8ffc801109",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.2,
@@ -225120,7 +225134,7 @@
     "wood-light"
    ],
    "variant": "ken-nature/fence-simple-center",
-   "thickRel": 1.09
+   "thickRel": 1.13
   },
   {
    "kit": "ken-nature",
@@ -231054,7 +231068,7 @@
    "collection": "ken-mini",
    "name": "fence-broken",
    "hash": "7a2443e45d",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.226,
@@ -231091,14 +231105,14 @@
     "wood-light"
    ],
    "variant": "ken-platformer/fence-straight",
-   "thickRel": 1.28
+   "thickRel": 1.34
   },
   {
    "kit": "ken-platformer",
    "collection": "ken-mini",
    "name": "fence-corner-curved",
    "hash": "8bed931cd1",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.184,
@@ -231136,12 +231150,12 @@
     "wood-light"
    ],
    "variant": "ken-platformer/fence-corner",
-   "thickRel": 0.46,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
+     "text": "I01 thickRel 0.49 wants min 0.5"
     }
    ]
   },
@@ -231150,7 +231164,7 @@
    "collection": "ken-mini",
    "name": "fence-corner",
    "hash": "814467f923",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.184,
@@ -231188,14 +231202,7 @@
     "wood-light"
    ],
    "variant": "ken-platformer/fence-corner",
-   "thickRel": 0.49,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.49 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.51
   },
   {
    "kit": "ken-platformer",
@@ -231240,7 +231247,7 @@
     "wood-light"
    ],
    "variant": "ken-platformer/fence-low-corner",
-   "thickRel": 2.21
+   "thickRel": 2.38
   },
   {
    "kit": "ken-platformer",
@@ -231286,7 +231293,7 @@
     "wood-light"
    ],
    "variant": "ken-platformer/fence-low-corner",
-   "thickRel": 0.67
+   "thickRel": 0.72
   },
   {
    "kit": "ken-platformer",
@@ -231332,7 +231339,7 @@
     "wood-light"
    ],
    "variant": "ken-platformer/fence-low-corner",
-   "thickRel": 0.69
+   "thickRel": 0.74
   },
   {
    "kit": "ken-platformer",
@@ -231377,7 +231384,7 @@
     "wood-light"
    ],
    "variant": "ken-platformer/fence-low-corner",
-   "thickRel": 2.27
+   "thickRel": 2.44
   },
   {
    "kit": "ken-platformer",
@@ -231431,7 +231438,7 @@
    "collection": "ken-mini",
    "name": "fence-straight",
    "hash": "c3cd4830fa",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.196,
@@ -231468,7 +231475,7 @@
     "wood-light"
    ],
    "variant": "ken-platformer/fence-straight",
-   "thickRel": 1.29
+   "thickRel": 1.35
   },
   {
    "kit": "ken-platformer",
@@ -251952,7 +251959,7 @@
     "ken",
     "wood-mid"
    ],
-   "thickRel": 0.55
+   "thickRel": 0.64
   },
   {
    "kit": "ken-survival",
@@ -252032,14 +252039,7 @@
     "scale-big",
     "wood-mid"
    ],
-   "thickRel": 0.47,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.47 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.5
   },
   {
    "kit": "ken-survival",
@@ -253284,7 +253284,7 @@
     "metal-iron-mid",
     "scale-big"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.64
   },
   {
    "kit": "ken-survival",
@@ -254923,7 +254923,7 @@
    "collection": "ken-village",
    "name": "fence-broken",
    "hash": "0b1e7d4e19",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.927,
@@ -254960,14 +254960,14 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.15
   },
   {
    "kit": "ken-town",
    "collection": "ken-village",
    "name": "fence-curved",
    "hash": "717a33ed53",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.927,
@@ -255004,12 +255004,12 @@
     "wood-light"
    ],
    "variant": "ken-town/fence-curved",
-   "thickRel": 0.41,
+   "thickRel": 0.43,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
+     "text": "I01 thickRel 0.43 wants min 0.5"
     }
    ]
   },
@@ -255057,7 +255057,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.26,
+   "thickRel": 1.48,
    "lint": [
     {
      "level": "warning",
@@ -255071,7 +255071,7 @@
    "collection": "ken-village",
    "name": "fence",
    "hash": "7c012e8207",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.927,
@@ -255107,7 +255107,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.08
   },
   {
    "kit": "ken-town",
@@ -255939,12 +255939,12 @@
     "scale-big",
     "wood-dark"
    ],
-   "thickRel": 0.45,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
+     "text": "I01 thickRel 0.49 wants min 0.5"
     }
    ]
   },
@@ -269492,7 +269492,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.78,
+   "thickRel": 0.92,
    "lint": [
     {
      "level": "warning",
@@ -315428,7 +315428,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.72,
+   "thickRel": 0.84,
    "lint": [
     {
      "level": "warning",
@@ -322324,7 +322324,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.63
   },
   {
    "kit": "m3-base",
@@ -323060,7 +323060,7 @@
    "kit": "m3-base",
    "name": "walking-trail-fence",
    "hash": "84de288f81",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.347,
@@ -323094,7 +323094,7 @@
     "m3",
     "wood-dark"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.08
   },
   {
    "kit": "m3-base",
@@ -325009,7 +325009,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.71
   },
   {
    "kit": "m3-base",
@@ -325347,7 +325347,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.52,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "warning",
@@ -329471,7 +329471,7 @@
    "kit": "nature-assets",
    "name": "fence",
    "hash": "3a6d550f2e",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "s",
    "wdh": [
     0.399,
@@ -329505,7 +329505,7 @@
     "scale-small",
     "wood-light"
    ],
-   "thickRel": 0.72
+   "thickRel": 0.75
   },
   {
    "kit": "nature-assets",
@@ -338040,7 +338040,7 @@
    "kit": "props",
    "name": "fence-a",
    "hash": "dc736e35d6",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.272,
@@ -338073,7 +338073,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.72
   },
   {
    "kit": "props",
@@ -362063,7 +362063,7 @@
    "collection": "quat-medieval",
    "name": "fence",
    "hash": "ec60aa15de",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.87,
@@ -362097,7 +362097,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.95
   },
   {
    "kit": "quat-medieval",
@@ -401821,7 +401821,7 @@
    "kit": "rgp-asia",
    "name": "fence-rail-a",
    "hash": "7a344aab49",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.998,
@@ -401857,13 +401857,13 @@
     "wood-dark"
    ],
    "variant": "rgp-asia/fence-rail-a",
-   "thickRel": 1.24
+   "thickRel": 1.3
   },
   {
    "kit": "rgp-asia",
    "name": "fence-rail-b",
    "hash": "46d667bf6f",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.014,
@@ -401899,7 +401899,7 @@
     "wood-dark"
    ],
    "variant": "rgp-asia/fence-rail-a",
-   "thickRel": 1.24
+   "thickRel": 1.29
   },
   {
    "kit": "rgp-asia",
@@ -408583,7 +408583,7 @@
     "rgp"
    ],
    "variant": "rgp-medieval/fence-branch-a",
-   "thickRel": 0.85
+   "thickRel": 0.92
   },
   {
    "kit": "rgp-medieval",
@@ -408625,7 +408625,7 @@
     "rgp"
    ],
    "variant": "rgp-medieval/fence-branch-a",
-   "thickRel": 0.85
+   "thickRel": 0.91
   },
   {
    "kit": "rgp-medieval",
@@ -412587,7 +412587,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/rock-fence-a",
-   "thickRel": 2.83
+   "thickRel": 3.05
   },
   {
    "kit": "rgp-medieval",
@@ -412635,7 +412635,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/rock-fence-a",
-   "thickRel": 2.4
+   "thickRel": 2.58
   },
   {
    "kit": "rgp-medieval",
@@ -412683,7 +412683,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/rock-fence-a",
-   "thickRel": 2.8
+   "thickRel": 3.01
   },
   {
    "kit": "rgp-medieval",
@@ -418403,7 +418403,7 @@
    "kit": "rgs-proto",
    "name": "fence-corner",
    "hash": "886cae27c7",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.201,
@@ -418437,13 +418437,13 @@
     "wood-mid"
    ],
    "variant": "rgs-proto/fence",
-   "thickRel": 0.54
+   "thickRel": 0.56
   },
   {
    "kit": "rgs-proto",
    "name": "fence",
    "hash": "69f65634fd",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     1.202,
@@ -418477,7 +418477,7 @@
     "wood-mid"
    ],
    "variant": "rgs-proto/fence",
-   "thickRel": 1.02
+   "thickRel": 1.07
   },
   {
    "kit": "rgs-proto",
@@ -426734,7 +426734,7 @@
     "rubber",
     "sq"
    ],
-   "thickRel": 0.55
+   "thickRel": 0.6
   },
   {
    "kit": "sq-rink",
@@ -426781,7 +426781,7 @@
     "rubber",
     "sq"
    ],
-   "thickRel": 0.93
+   "thickRel": 1
   },
   {
    "kit": "sq-rink",
@@ -429805,7 +429805,7 @@
     "leaf-light",
     "sty"
    ],
-   "thickRel": 1.12,
+   "thickRel": 1.31,
    "lint": [
     {
      "level": "warning",
@@ -461905,7 +461905,7 @@
    "kit": "western",
    "name": "fence-cross",
    "hash": "7423a2994f",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "s",
    "wdh": [
     0.427,
@@ -461940,7 +461940,7 @@
     "wood-dark"
    ],
    "variant": "western/fence-cross",
-   "thickRel": 0.91,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -461953,7 +461953,7 @@
    "kit": "western",
    "name": "fence-rail",
    "hash": "1630029f0a",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "s",
    "wdh": [
     0.418,
@@ -461988,7 +461988,7 @@
     "wood-dark"
    ],
    "variant": "western/fence-cross",
-   "thickRel": 0.87,
+   "thickRel": 0.91,
    "lint": [
     {
      "level": "warning",
@@ -463486,7 +463486,7 @@
     "wood-dark"
    ],
    "variant": "wizp-asia/fence-b",
-   "thickRel": 1.7
+   "thickRel": 1.83
   },
   {
    "kit": "wizp-asia",
@@ -463530,7 +463530,7 @@
     "wood-dark"
    ],
    "variant": "wizp-asia/fence-b",
-   "thickRel": 1.68
+   "thickRel": 1.81
   },
   {
    "kit": "wizp-asia",
@@ -463573,7 +463573,7 @@
     "wizp",
     "wood-dark"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.64
   },
   {
    "kit": "wizp-asia",
@@ -467866,7 +467866,7 @@
    "collection": "wizp-western",
    "name": "rail-fence-a",
    "hash": "40ece423a7",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.882,
@@ -467905,14 +467905,14 @@
     "wood-dark"
    ],
    "variant": "wizp-fish/rail-fence-a",
-   "thickRel": 1.12
+   "thickRel": 1.17
   },
   {
    "kit": "wizp-fish",
    "collection": "wizp-western",
    "name": "rail-fence-b",
    "hash": "22dd4b45b7",
-   "kind": "infra-barrier-fence-mid",
+   "kind": "infra-barrier-fence-postrail",
    "size": "m",
    "wdh": [
     0.845,
@@ -467951,7 +467951,7 @@
     "wood-dark"
    ],
    "variant": "wizp-fish/rail-fence-a",
-   "thickRel": 1.23
+   "thickRel": 1.28
   },
   {
    "kit": "wizp-fish",
