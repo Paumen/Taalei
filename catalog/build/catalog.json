@@ -1177,8 +1177,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.02,
-    "kinds": 11
+    "factor": 1.01,
+    "kinds": 10
    }
   },
   {
@@ -29596,7 +29596,7 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 2720
+   "count": 2719
   },
   {
    "id": "build-finished",
@@ -30209,7 +30209,7 @@
    "name": "Interior",
    "type": "kind",
    "description": "Everything inside a building: furniture, lights, bathroom, textiles, fittings.",
-   "count": 811,
+   "count": 810,
    "color": "#c07c8a"
   },
   {
@@ -30217,7 +30217,7 @@
    "name": "Light",
    "type": "kind",
    "description": "chandelier",
-   "count": 75,
+   "count": 74,
    "color": "#f2cb45"
   },
   {
@@ -30232,7 +30232,7 @@
    "name": "Lamp",
    "type": "kind",
    "description": "Indoor lamp: table, floor, wall or ceiling lamp.",
-   "count": 60
+   "count": 59
   },
   {
    "id": "build-interior-light-lamp-table",
@@ -30253,7 +30253,7 @@
    "name": "Ceiling lamp",
    "type": "kind",
    "description": "ceiling lamp, ceiling light",
-   "count": 26
+   "count": 25
   },
   {
    "id": "build-interior-light-lamp-ceiling-fan",
@@ -31383,7 +31383,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted; now stationery.",
-   "count": 126
+   "count": 127
   },
   {
    "id": "pirate",
@@ -31509,7 +31509,7 @@
    "name": "Modern",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
-   "count": 1982
+   "count": 1981
   },
   {
    "id": "storeys-0-5",
@@ -40521,7 +40521,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.12,
+   "thickRel": 2.11,
    "lint": [
     {
      "level": "error",
@@ -42187,7 +42187,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.8
+   "thickRel": 1.82
   },
   {
    "kit": "3dm-scifi",
@@ -51291,7 +51291,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.09
   },
   {
    "kit": "cafe",
@@ -53831,7 +53831,7 @@
     "mab",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.18
   },
   {
    "kit": "cooking-assets",
@@ -74934,12 +74934,12 @@
     "special-emissive"
    ],
    "variant": "fs-house/ceiling-fan-a",
-   "thickRel": 0.39,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.39 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -74990,14 +74990,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/ceiling-fan-a",
-   "thickRel": 0.44,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.51
   },
   {
    "kit": "fs-house",
@@ -75045,7 +75038,7 @@
     "textile-cloth-light"
    ],
    "variant": "fs-house/ceiling-light",
-   "thickRel": 0.72
+   "thickRel": 0.82
   },
   {
    "kit": "fs-house",
@@ -75091,7 +75084,7 @@
     "textile-cloth-light"
    ],
    "variant": "fs-house/ceiling-light",
-   "thickRel": 2.11
+   "thickRel": 2.42
   },
   {
    "kit": "fs-house",
@@ -86667,7 +86660,7 @@
     "mounted",
     "special-emissive"
    ],
-   "thickRel": 0.74
+   "thickRel": 0.85
   },
   {
    "kit": "fs-terrain",
@@ -91692,7 +91685,7 @@
     "wood-dark"
    ],
    "variant": "fs-town/lamp-street",
-   "thickRel": 0.78
+   "thickRel": 0.79
   },
   {
    "kit": "fs-town",
@@ -97270,7 +97263,7 @@
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.6
   },
   {
    "kit": "household",
@@ -97358,7 +97351,7 @@
     "special-emissive",
     "wax"
    ],
-   "thickRel": 0.4,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "warning",
@@ -97368,7 +97361,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.4 wants min 0.5"
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -100386,7 +100379,7 @@
    "collection": "ipoly",
    "name": "spotlight-barndoor",
    "hash": "402ae44a05",
-   "kind": "build-interior-light-lamp-ceiling",
+   "kind": "sweep",
    "size": "s",
    "wdh": [
     0.286,
@@ -100424,12 +100417,11 @@
     "ipoly",
     "metal-iron-dark",
     "metal-steel",
-    "modern",
     "mounted",
     "special-emissive"
    ],
    "variant": "ipoly-concert/spotlight",
-   "thickRel": 1.2
+   "thickRel": 1.33
   },
   {
    "kit": "ipoly-concert",
@@ -100527,7 +100519,7 @@
     "special-emissive"
    ],
    "variant": "ipoly-concert/spotlight",
-   "thickRel": 2.14
+   "thickRel": 2.13
   },
   {
    "kit": "ipoly-concert",
@@ -112199,7 +112191,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.94
+   "thickRel": 2.93
   },
   {
    "kit": "isa-kitchen",
@@ -182589,7 +182581,7 @@
     "scribe",
     "walk"
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.89,
    "mark": [
     "centered"
    ]
@@ -188516,7 +188508,7 @@
     "plastic"
    ],
    "variant": "ken-blaster/bullet-foam-tip",
-   "thickRel": 3.34
+   "thickRel": 3.33
   },
   {
    "kit": "ken-blaster",
@@ -208344,7 +208336,7 @@
     "spin"
    ],
    "variant": "ken-furniture/ceiling-fan-anim",
-   "thickRel": 0.64
+   "thickRel": 0.74
   },
   {
    "kit": "ken-furniture",
@@ -208392,7 +208384,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/ceiling-fan-anim",
-   "thickRel": 0.64
+   "thickRel": 0.74
   },
   {
    "kit": "ken-furniture",
@@ -210386,7 +210378,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-furniture/lamp-round-table",
-   "thickRel": 2.06
+   "thickRel": 2.37
   },
   {
    "kit": "ken-furniture",
@@ -221089,7 +221081,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 1.45,
+   "thickRel": 1.44,
    "lint": [
     {
      "level": "error",
@@ -237660,7 +237652,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.74,
+   "thickRel": 0.73,
    "lint": [
     {
      "level": "error",
@@ -271299,7 +271291,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "error",
@@ -273588,12 +273580,12 @@
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 0.42,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.42 wants min 0.5"
+     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -273641,7 +273633,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.53
   },
   {
    "kit": "lpa-home",
@@ -276652,7 +276644,7 @@
     "special-emissive",
     "wood-mid"
    ],
-   "thickRel": 1.41
+   "thickRel": 1.43
   },
   {
    "kit": "lpa-home",
@@ -286498,7 +286490,7 @@
     "metal-gold",
     "pickup"
    ],
-   "thickRel": 3.45
+   "thickRel": 3.44
   },
   {
    "kit": "m3-base",
@@ -289020,7 +289012,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 3
+   "thickRel": 2.99
   },
   {
    "kit": "m3-base",
@@ -295191,7 +295183,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.15
+   "thickRel": 2.14
   },
   {
    "kit": "m3-base",
@@ -297974,7 +297966,7 @@
     "mounted",
     "special-emissive"
    ],
-   "thickRel": 3.21
+   "thickRel": 3.68
   },
   {
    "kit": "m3-base",
@@ -299591,7 +299583,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 4.47
+   "thickRel": 4.46
   },
   {
    "kit": "m3-base",
@@ -302497,12 +302489,12 @@
     "special-emissive",
     "wax"
    ],
-   "thickRel": 0.38,
+   "thickRel": 0.39,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
+     "text": "I01 thickRel 0.39 wants min 0.5"
     }
    ]
   },
@@ -302590,7 +302582,7 @@
     "special-emissive",
     "wax"
    ],
-   "thickRel": 1.24
+   "thickRel": 1.25
   },
   {
    "kit": "m3-base",
@@ -309284,7 +309276,7 @@
      }
     }
    ],
-   "thickRel": 0.83,
+   "thickRel": 0.84,
    "lint": [
     {
      "level": "warning",
@@ -309336,7 +309328,7 @@
     "special-emissive"
    ],
    "variant": "m3-base/outdoor-wall-light",
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "m3-base",
@@ -343651,7 +343643,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 1.04,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "error",
@@ -348317,7 +348309,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 3.04
+   "thickRel": 3.03
   },
   {
    "kit": "quat-essentials",
@@ -356451,7 +356443,7 @@
     "special-emissive"
    ],
    "variant": "quat-interior/ceiling-light-cluster-a",
-   "thickRel": 0.64
+   "thickRel": 0.74
   },
   {
    "kit": "quat-interior",
@@ -356498,7 +356490,7 @@
     "special-emissive"
    ],
    "variant": "quat-interior/ceiling-light-cluster-a",
-   "thickRel": 0.85
+   "thickRel": 0.97
   },
   {
    "kit": "quat-interior",
@@ -356546,7 +356538,7 @@
     "special-emissive"
    ],
    "variant": "quat-interior/ceiling-light-cube",
-   "thickRel": 0.52
+   "thickRel": 0.6
   },
   {
    "kit": "quat-interior",
@@ -356594,7 +356586,7 @@
     "special-emissive"
    ],
    "variant": "quat-interior/ceiling-light-cube",
-   "thickRel": 2.26
+   "thickRel": 2.6
   },
   {
    "kit": "quat-interior",
@@ -356640,7 +356632,7 @@
     "special-emissive"
    ],
    "variant": "quat-interior/ceiling-light-dome",
-   "thickRel": 1.31
+   "thickRel": 1.5
   },
   {
    "kit": "quat-interior",
@@ -356687,7 +356679,7 @@
     "qua",
     "special-emissive"
    ],
-   "thickRel": 1.25
+   "thickRel": 1.43
   },
   {
    "kit": "quat-interior",
@@ -356734,7 +356726,7 @@
     "qua",
     "special-emissive"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.66
   },
   {
    "kit": "quat-interior",
@@ -356780,7 +356772,7 @@
     "special-emissive"
    ],
    "variant": "quat-interior/ceiling-light-dome",
-   "thickRel": 2.02
+   "thickRel": 2.32
   },
   {
    "kit": "quat-interior",
@@ -356824,7 +356816,7 @@
     "qua",
     "special-emissive"
    ],
-   "thickRel": 2.19
+   "thickRel": 2.51
   },
   {
    "kit": "quat-interior",
@@ -363873,7 +363865,7 @@
     "special-emissive"
    ],
    "variant": "quat-megakit/light-small",
-   "thickRel": 1.44
+   "thickRel": 1.65
   },
   {
    "kit": "quat-megakit",
@@ -422420,7 +422412,7 @@
     "sq",
     "wood-dark"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "sq-cards",
@@ -426061,7 +426053,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.13,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "error",
@@ -426493,7 +426485,7 @@
     "special-emissive",
     "sq"
    ],
-   "thickRel": 1.13,
+   "thickRel": 1.29,
    "lint": [
     {
      "level": "error",
@@ -434854,7 +434846,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.88
+   "thickRel": 2.16
   },
   {
    "kit": "styloo-furniture",
@@ -439849,7 +439841,7 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 1.94
+   "thickRel": 1.93
   },
   {
    "kit": "styloo-school",
@@ -443040,7 +443032,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.02
   },
   {
    "kit": "styloo-school",
@@ -461900,7 +461892,7 @@
     "mounted",
     "special-emissive"
    ],
-   "thickRel": 0.87
+   "thickRel": 1
   },
   {
    "kit": "western",
@@ -462864,7 +462856,7 @@
     "metal-iron-mid",
     "wizp"
    ],
-   "thickRel": 1.92,
+   "thickRel": 1.91,
    "lint": [
     {
      "level": "error",
