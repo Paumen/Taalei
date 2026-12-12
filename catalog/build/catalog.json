@@ -1670,7 +1670,7 @@
    ],
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 64
+    "kinds": 65
    }
   },
   {
@@ -2978,7 +2978,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 77
+    "kinds": 78
    }
   },
   {
@@ -26952,7 +26952,7 @@
    "name": "Actor",
    "type": "kind",
    "description": "Characters, what they wear and what they hold in hand.",
-   "count": 976,
+   "count": 935,
    "color": "#8a6fb0"
   },
   {
@@ -26988,7 +26988,7 @@
    "name": "Held",
    "type": "kind",
    "description": "",
-   "count": 779
+   "count": 738
   },
   {
    "id": "actor-held-weapon",
@@ -27219,14 +27219,14 @@
    "name": "Utensil",
    "type": "kind",
    "description": "",
-   "count": 124
+   "count": 123
   },
   {
    "id": "actor-held-utensil-cooking",
    "name": "Cooking",
    "type": "kind",
    "description": "rice paddle, wooden paddle",
-   "count": 82
+   "count": 81
   },
   {
    "id": "actor-held-utensil-cooking-spoon",
@@ -27327,25 +27327,11 @@
    "count": 14
   },
   {
-   "id": "actor-held-key",
-   "name": "Key",
-   "type": "kind",
-   "description": "key",
-   "count": 20
-  },
-  {
    "id": "actor-held-sport",
    "name": "Sport",
    "type": "kind",
    "description": "",
-   "count": 26
-  },
-  {
-   "id": "actor-held-sport-ball",
-   "name": "Ball",
-   "type": "kind",
-   "description": "Ball for games or sport: football, basketball, beach ball, bowling ball, medicine ball.",
-   "count": 7
+   "count": 9
   },
   {
    "id": "actor-held-craft",
@@ -27506,7 +27492,7 @@
    "name": "Optic",
    "type": "kind",
    "description": "Optic: a spyglass or binoculars held to the eye.",
-   "count": 14
+   "count": 11
   },
   {
    "id": "actor-worn",
@@ -27597,7 +27583,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 1298
+   "count": 1318
   },
   {
    "id": "resource-food",
@@ -28130,7 +28116,7 @@
    "name": "Materials",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 533
+   "count": 553
   },
   {
    "id": "resource-materials-raw",
@@ -28214,7 +28200,7 @@
    "name": "Components",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 366
+   "count": 386
   },
   {
    "id": "resource-materials-components-textile",
@@ -28235,7 +28221,7 @@
    "name": "Hardware",
    "type": "kind",
    "description": "Fittings: knobs, handles, levers, latches, screws, hooks, chains.",
-   "count": 65
+   "count": 85
   },
   {
    "id": "resource-materials-components-hardware-chain",
@@ -28257,6 +28243,13 @@
    "type": "kind",
    "description": "screw, nail, bolt, pin, tent peg, clothes peg",
    "count": 14
+  },
+  {
+   "id": "resource-materials-components-hardware-key",
+   "name": "Key",
+   "type": "kind",
+   "description": "key",
+   "count": 20
   },
   {
    "id": "resource-materials-components-plumbing",
@@ -28417,7 +28410,7 @@
    "name": "Container",
    "type": "kind",
    "description": "tub, bin",
-   "count": 1280,
+   "count": 1281,
    "color": "#dd9f79"
   },
   {
@@ -28866,7 +28859,7 @@
    "name": "Cookware",
    "type": "kind",
    "description": "",
-   "count": 104
+   "count": 105
   },
   {
    "id": "container-cookware-pan",
@@ -28936,7 +28929,7 @@
    "name": "Gear",
    "type": "kind",
    "description": "Things a character operates where they stand. Asked in order, first yes wins: weapon or trap → combat; electronic device → electronics; machine → machine; measures or observes → measure; the rest, unpowered things for fun or sport → leisure. A leaf kind goes where most of its models land.",
-   "count": 737
+   "count": 757
   },
   {
    "id": "gear-machine",
@@ -29104,7 +29097,7 @@
    "name": "Leisure",
    "type": "kind",
    "description": "Unpowered things for fun or sport: playground, gym, targets, game tables, toys, music instruments.",
-   "count": 219
+   "count": 236
   },
   {
    "id": "gear-leisure-playground",
@@ -29206,6 +29199,20 @@
    "count": 4
   },
   {
+   "id": "gear-leisure-sport",
+   "name": "Sport",
+   "type": "kind",
+   "description": "Sports and game gear: balls, skateboards, frisbees, paddles.",
+   "count": 17
+  },
+  {
+   "id": "gear-leisure-sport-ball",
+   "name": "Ball",
+   "type": "kind",
+   "description": "Ball for games or sport: football, basketball, beach ball, bowling ball, medicine ball.",
+   "count": 7
+  },
+  {
    "id": "gear-combat",
    "name": "Combat",
    "type": "kind",
@@ -29301,7 +29308,7 @@
    "name": "Measure",
    "type": "kind",
    "description": "Measures or observes: lab gear, scales, globes, telescopes, clocks.",
-   "count": 49
+   "count": 52
   },
   {
    "id": "gear-measure-astro",
@@ -32747,7 +32754,6 @@
     "actor-held-weapon-melee-sword",
     "actor-held-weapon-melee-sword-great",
     "actor-held-weapon-melee-sword-short",
-    "actor-held-sport-ball",
     "resource-food-vegetable",
     "resource-food-vegetable-root-carrot",
     "resource-food-fish",
@@ -32768,6 +32774,7 @@
     "gear-machine-appliance-oven",
     "gear-machine-appliance-stove",
     "gear-machine-appliance-stove-range",
+    "gear-leisure-sport-ball",
     "gear-combat-siege-ammunition",
     "gear-combat-siege-ammunition-cannonball",
     "gear-combat-explosive",
@@ -33025,10 +33032,8 @@
   "actor-held-field-rod",
   "actor-held-field-scythe",
   "actor-held-field-shovel",
-  "actor-held-key",
   "actor-held-optic",
   "actor-held-shield",
-  "actor-held-sport-ball",
   "actor-held-torch",
   "actor-held-utensil-cooking",
   "actor-held-utensil-cooking-knife",
@@ -33332,6 +33337,7 @@
   "gear-leisure-music-string",
   "gear-leisure-playground",
   "gear-leisure-playground-skate",
+  "gear-leisure-sport-ball",
   "gear-leisure-table",
   "gear-leisure-target",
   "gear-leisure-target-bullseye",
@@ -33471,6 +33477,7 @@
   "resource-materials-components-hardware-chain",
   "resource-materials-components-hardware-fastener",
   "resource-materials-components-hardware-hook",
+  "resource-materials-components-hardware-key",
   "resource-materials-components-mechanical",
   "resource-materials-components-mechanical-lever",
   "resource-materials-components-mechanical-wheel",
@@ -33656,12 +33663,6 @@
    "longest.max": 0.6,
    "tpu.max": 10000
   },
-  "actor-held-key": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 0.3,
-   "tpu.max": 10000
-  },
   "actor-held-optic": {
    "high.max": 8,
    "longest.min": 0.1,
@@ -33678,12 +33679,6 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30,
-   "tpu.max": 10000
-  },
-  "actor-held-sport-ball": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.4,
    "tpu.max": 10000
   },
   "actor-held-torch": {
@@ -35882,6 +35877,18 @@
    "longest.max": 5.5,
    "tpu.max": 5000
   },
+  "gear-leisure-sport": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 10000
+  },
+  "gear-leisure-sport-ball": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.4,
+   "tpu.max": 10000
+  },
   "gear-leisure-table": {
    "high.max": 8,
    "longest.min": 0.45,
@@ -36901,6 +36908,12 @@
    "longest.max": 0.35,
    "tpu.max": 10000
   },
+  "resource-materials-components-hardware-key": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.3,
+   "tpu.max": 10000
+  },
   "resource-materials-components-mechanical": {
    "high.max": 8,
    "longest.min": 0.1,
@@ -37111,12 +37124,6 @@
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 0.75,
-   "tpu.max": 10000
-  },
-  "actor-held-sport-ball scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 1.2,
    "tpu.max": 10000
   },
   "actor-held-craft scale-small": {
@@ -37653,6 +37660,12 @@
    "longest.min": 0.2,
    "longest.max": 0.35,
    "tpu.max": 5000
+  },
+  "gear-leisure-sport-ball scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.2,
+   "tpu.max": 10000
   },
   "gear-combat-siege-ammunition scale-big": {
    "high.max": 8,
@@ -41938,7 +41951,7 @@
    "collection": "3dm",
    "name": "skeleton-key",
    "hash": "35bead4a59",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.057,
@@ -54046,7 +54059,7 @@
     "mab",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.25,
+   "thickRel": 1.26,
    "lint": [
     {
      "level": "warning",
@@ -54805,7 +54818,7 @@
     "mab",
     "wood-mid"
    ],
-   "thickRel": 2.99
+   "thickRel": 2.98
   },
   {
    "kit": "cooking-assets",
@@ -96964,7 +96977,7 @@
     "ct",
     "wood-mid"
    ],
-   "thickRel": 1.97
+   "thickRel": 1.95
   },
   {
    "kit": "household",
@@ -98154,7 +98167,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.64
   },
   {
    "kit": "household",
@@ -100106,7 +100119,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.79
   },
   {
    "kit": "household",
@@ -105400,7 +105413,7 @@
     "isa",
     "wood-mid"
    ],
-   "thickRel": 2.44
+   "thickRel": 2.43
   },
   {
    "kit": "isa-bakery",
@@ -106929,7 +106942,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.98
   },
   {
    "kit": "isa-bakery",
@@ -115382,7 +115395,7 @@
    "collection": "isa-tt",
    "name": "frisbee",
    "hash": "3fb8479bf3",
-   "kind": "actor-held-sport",
+   "kind": "gear-leisure-sport",
    "size": "s",
    "wdh": [
     0.232,
@@ -115417,7 +115430,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.41
+   "thickRel": 0.47
   },
   {
    "kit": "isa-picnic",
@@ -139535,7 +139548,7 @@
    "collection": "kay-interior",
    "name": "key",
    "hash": "604d467ac1",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.117,
@@ -139577,7 +139590,7 @@
    "collection": "kay-interior",
    "name": "keyring-hanging",
    "hash": "2febf59f8f",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.204,
@@ -139625,7 +139638,7 @@
    "collection": "kay-interior",
    "name": "keyring",
    "hash": "ed7d608ab3",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.309,
@@ -161609,7 +161622,7 @@
    "kit": "kay-holiday",
    "name": "basketball",
    "hash": "835a7f3aa7",
-   "kind": "actor-held-sport-ball",
+   "kind": "gear-leisure-sport-ball",
    "size": "s",
    "wdh": [
     0.222,
@@ -161645,7 +161658,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.2
   },
   {
    "kit": "kay-holiday",
@@ -162112,7 +162125,7 @@
    "kit": "kay-holiday",
    "name": "football",
    "hash": "c552f27e11",
-   "kind": "actor-held-sport-ball",
+   "kind": "gear-leisure-sport-ball",
    "size": "s",
    "wdh": [
     0.205,
@@ -162148,7 +162161,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.19
   },
   {
    "kit": "kay-holiday",
@@ -164102,7 +164115,7 @@
    "collection": "kay-play",
    "name": "beach-ball",
    "hash": "af1d0f085e",
-   "kind": "actor-held-sport-ball",
+   "kind": "gear-leisure-sport-ball",
    "size": "s",
    "wdh": [
     0.357,
@@ -164142,7 +164155,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.2
   },
   {
    "kit": "kay-minigame",
@@ -168482,7 +168495,7 @@
    "collection": "kay-play",
    "name": "ball-azure",
    "hash": "f441c62d60",
-   "kind": "actor-held-sport-ball",
+   "kind": "gear-leisure-sport-ball",
    "size": "s",
    "wdh": [
     0.36,
@@ -168520,14 +168533,14 @@
    ],
    "variant": "kay-platformer/ball",
    "recolourOf": "kay-platformer/ball",
-   "thickRel": 1.04
+   "thickRel": 1.2
   },
   {
    "kit": "kay-platformer",
    "collection": "kay-play",
    "name": "ball",
    "hash": "c0643bb8f1",
-   "kind": "actor-held-sport-ball",
+   "kind": "gear-leisure-sport-ball",
    "size": "s",
    "wdh": [
     0.36,
@@ -168566,7 +168579,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/ball",
-   "thickRel": 1.04
+   "thickRel": 1.2
   },
   {
    "kit": "kay-platformer",
@@ -182747,7 +182760,7 @@
    "collection": "kay-rpg",
    "name": "compass-base",
    "hash": "63d6a487b1",
-   "kind": "actor-held-optic",
+   "kind": "gear-measure",
    "size": "s",
    "wdh": [
     0.104,
@@ -182810,7 +182823,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.08,
+   "thickRel": 1.3,
    "lint": [
     {
      "level": "error",
@@ -183369,8 +183382,13 @@
     "robin-hood",
     "wood-light"
    ],
-   "thickRel": 0.75,
+   "thickRel": 0.42,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.42 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -202761,7 +202779,7 @@
    "kit": "ken-food",
    "name": "cookie-cutter",
    "hash": "deec77e514",
-   "kind": "actor-held-utensil-cooking",
+   "kind": "container-cookware",
    "size": "s",
    "wdh": [
     0.145,
@@ -202794,12 +202812,12 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.34,
+   "thickRel": 0.54,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.006 wants min 0.012"
+     "text": "G27 minWall 0.006 wants min 0.026"
     }
    ]
   },
@@ -202843,7 +202861,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.75,
+   "thickRel": 1.74,
    "lint": [
     {
      "level": "warning",
@@ -205806,7 +205824,7 @@
     "ken",
     "wood-mid"
    ],
-   "thickRel": 2.39
+   "thickRel": 2.38
   },
   {
    "kit": "ken-food",
@@ -206804,7 +206822,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.22
+   "thickRel": 2.21
   },
   {
    "kit": "ken-food",
@@ -231929,7 +231947,7 @@
    "collection": "ken-mini",
    "name": "lock",
    "hash": "5cc11c6b6c",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.19,
@@ -241633,7 +241651,7 @@
    "collection": "ken-mini",
    "name": "skateboard",
    "hash": "60da7f47d0",
-   "kind": "actor-held-sport",
+   "kind": "gear-leisure-sport",
    "size": "m",
    "wdh": [
     0.359,
@@ -241678,7 +241696,7 @@
     "plastic",
     "wood-mid"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.65
   },
   {
    "kit": "ken-skate",
@@ -285389,7 +285407,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.62
   },
   {
    "kit": "lpa-west",
@@ -287720,7 +287738,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.87
   },
   {
    "kit": "m3-base",
@@ -288104,7 +288122,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1.71
+   "thickRel": 1.69
   },
   {
    "kit": "m3-base",
@@ -288422,7 +288440,14 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.46,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.46 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -290208,7 +290233,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1,
+   "thickRel": 0.99,
    "lint": [
     {
      "level": "warning",
@@ -293711,7 +293736,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.37
   },
   {
    "kit": "m3-base",
@@ -294605,7 +294630,7 @@
    "kit": "m3-base",
    "name": "dart",
    "hash": "18e9b2545b",
-   "kind": "actor-held-sport",
+   "kind": "gear-leisure-sport",
    "size": "s",
    "wdh": [
     0.065,
@@ -294643,7 +294668,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.87
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -295910,7 +295935,7 @@
     "metal-iron-mid",
     "mounted"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.76
   },
   {
    "kit": "m3-base",
@@ -301159,7 +301184,14 @@
     "m3",
     "metal-gold"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.38,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.38 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -301207,7 +301239,7 @@
    "kit": "m3-base",
    "name": "hand-strengthener",
    "hash": "de74745523",
-   "kind": "actor-held-sport",
+   "kind": "gear-leisure-sport",
    "size": "s",
    "wdh": [
     0.097,
@@ -301245,7 +301277,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.46,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "error",
@@ -301663,7 +301695,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.95
   },
   {
    "kit": "m3-base",
@@ -302958,13 +302990,13 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.98
   },
   {
    "kit": "m3-base",
    "name": "key-02",
    "hash": "e5106b07dd",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.044,
@@ -303005,7 +303037,7 @@
    "kit": "m3-base",
    "name": "key",
    "hash": "167547e847",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.047,
@@ -306949,7 +306981,14 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.35,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.35 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -307668,7 +307707,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/mortar-and-pestle-01",
-   "thickRel": 1,
+   "thickRel": 1.01,
    "lint": [
     {
      "level": "warning",
@@ -307716,7 +307755,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/mortar-and-pestle-01",
-   "thickRel": 0.96,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
@@ -309017,7 +309056,7 @@
    "kit": "m3-base",
    "name": "ornate-key",
    "hash": "564eab1e4b",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.058,
@@ -309623,7 +309662,7 @@
    "kit": "m3-base",
    "name": "padlock",
    "hash": "83582d4544",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.085,
@@ -311046,7 +311085,7 @@
     "textile-cloth-light",
     "wood-mid"
    ],
-   "thickRel": 2.43
+   "thickRel": 2.42
   },
   {
    "kit": "m3-base",
@@ -314239,7 +314278,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 2.89
+   "thickRel": 2.88
   },
   {
    "kit": "m3-base",
@@ -317175,7 +317214,7 @@
    "kit": "m3-base",
    "name": "skateboard-deck",
    "hash": "6282510af0",
-   "kind": "actor-held-sport",
+   "kind": "gear-leisure-sport",
    "size": "m",
    "wdh": [
     0.61,
@@ -317213,13 +317252,13 @@
     "wood-mid"
    ],
    "variant": "m3-base/skateboard-setup",
-   "thickRel": 0.59
+   "thickRel": 0.68
   },
   {
    "kit": "m3-base",
    "name": "skateboard-setup",
    "hash": "f3412110e6",
-   "kind": "actor-held-sport",
+   "kind": "gear-leisure-sport",
    "size": "m",
    "wdh": [
     0.619,
@@ -317262,13 +317301,13 @@
     "wood-mid"
    ],
    "variant": "m3-base/skateboard-setup",
-   "thickRel": 0.61
+   "thickRel": 0.71
   },
   {
    "kit": "m3-base",
    "name": "skateboard-truck",
    "hash": "43f0d22895",
-   "kind": "actor-held-sport",
+   "kind": "gear-leisure-sport",
    "size": "s",
    "wdh": [
     0.147,
@@ -317308,7 +317347,7 @@
    "kit": "m3-base",
    "name": "skateboard-wheel",
    "hash": "d2568376e6",
-   "kind": "actor-held-sport",
+   "kind": "gear-leisure-sport",
    "size": "s",
    "wdh": [
     0.092,
@@ -320720,7 +320759,7 @@
    "kit": "m3-base",
    "name": "table-tennis-paddle",
    "hash": "6f16079ed2",
-   "kind": "actor-held-sport",
+   "kind": "gear-leisure-sport",
    "size": "s",
    "wdh": [
     0.31,
@@ -320759,7 +320798,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 0.33
+   "thickRel": 0.38
   },
   {
    "kit": "m3-base",
@@ -321483,7 +321522,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.96,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -322690,7 +322729,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1.67,
+   "thickRel": 1.66,
    "lint": [
     {
      "level": "error",
@@ -322957,7 +322996,7 @@
    "kit": "m3-base",
    "name": "volleyball",
    "hash": "335eab7d0e",
-   "kind": "actor-held-sport-ball",
+   "kind": "gear-leisure-sport-ball",
    "size": "s",
    "wdh": [
     0.3,
@@ -322995,7 +323034,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.05
+   "thickRel": 1.21
   },
   {
    "kit": "m3-base",
@@ -324629,7 +324668,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 2.26
+   "thickRel": 2.28
   },
   {
    "kit": "m3-base",
@@ -325999,7 +326038,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.52
   },
   {
    "kit": "makeup",
@@ -347772,7 +347811,7 @@
    "kit": "quat-essentials",
    "name": "keycard",
    "hash": "51d1a7fbfe",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.102,
@@ -373855,7 +373894,7 @@
    "kit": "quat-props",
    "name": "key-gold",
    "hash": "6b0ee5bd69",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.09,
@@ -373898,7 +373937,7 @@
    "kit": "quat-props",
    "name": "key-metal",
    "hash": "af40c6ba2a",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.081,
@@ -377281,7 +377320,7 @@
    "kit": "quat-rpg",
    "name": "key-1",
    "hash": "1d15cdb230",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.076,
@@ -377323,7 +377362,7 @@
    "kit": "quat-rpg",
    "name": "key-2",
    "hash": "debb568cdd",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.104,
@@ -377365,7 +377404,7 @@
    "kit": "quat-rpg",
    "name": "key-3",
    "hash": "ee4ef47b58",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.119,
@@ -377407,7 +377446,7 @@
    "kit": "quat-rpg",
    "name": "key-4",
    "hash": "3e7367b539",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.111,
@@ -377593,7 +377632,7 @@
    "kit": "quat-rpg",
    "name": "padlock",
    "hash": "c90b144ea5",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.159,
@@ -385184,7 +385223,7 @@
    "kit": "quat-shoot",
    "name": "key",
    "hash": "66f21145c9",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.103,
@@ -387735,7 +387774,7 @@
    "kit": "quat-space",
    "name": "pickup-keycard",
    "hash": "086d3d7aee",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.229,
@@ -390005,7 +390044,7 @@
    "kit": "quat-survival",
    "name": "compass-anim",
    "hash": "ea8e8a6400",
-   "kind": "actor-held-optic",
+   "kind": "gear-measure",
    "size": "s",
    "wdh": [
     0.135,
@@ -390057,7 +390096,7 @@
     "hop-settle"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.6,
+   "thickRel": 0.72,
    "lint": [
     {
      "level": "error",
@@ -390070,7 +390109,7 @@
    "kit": "quat-survival",
    "name": "compass",
    "hash": "3acaeee135",
-   "kind": "actor-held-optic",
+   "kind": "gear-measure",
    "size": "s",
    "wdh": [
     0.135,
@@ -390112,7 +390151,7 @@
     "qua"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.6,
+   "thickRel": 0.72,
    "lint": [
     {
      "level": "error",
@@ -416624,7 +416663,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.85
   },
   {
    "kit": "rgp-vintage",
@@ -417039,7 +417078,7 @@
    "collection": "rgp",
    "name": "keys",
    "hash": "ac33005dda",
-   "kind": "actor-held-key",
+   "kind": "resource-materials-components-hardware-key",
    "size": "s",
    "wdh": [
     0.141,
@@ -420791,7 +420830,7 @@
    "collection": "sq-props",
    "name": "air-hockey-gear",
    "hash": "8d03f44435",
-   "kind": "actor-held-sport",
+   "kind": "gear-leisure-sport",
    "size": "s",
    "wdh": [
     0.247,
@@ -422124,7 +422163,7 @@
    "collection": "sq-props",
    "name": "house-balls",
    "hash": "1e6ba15645",
-   "kind": "actor-held-sport-ball",
+   "kind": "gear-leisure-sport-ball",
    "size": "s",
    "wdh": [
     0.32,
@@ -422506,7 +422545,7 @@
     "sq",
     "wood-mid"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.25
   },
   {
    "kit": "sq-cards",
@@ -422752,7 +422791,7 @@
     "wood-dark"
    ],
    "variant": "sq-cards/play-table",
-   "thickRel": 0.9
+   "thickRel": 0.85
   },
   {
    "kit": "sq-cards",
@@ -423553,7 +423592,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.83
   },
   {
    "kit": "sq-casino",
@@ -423745,7 +423784,7 @@
     "textile-cloth-light",
     "wood-dark"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.01
   },
   {
    "kit": "sq-casino",
@@ -424756,7 +424795,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.09
+   "thickRel": 1.03
   },
   {
    "kit": "sq-gym",
@@ -424801,7 +424840,7 @@
     "sq",
     "textile-cloth-dark"
    ],
-   "thickRel": 3.02
+   "thickRel": 2.85
   },
   {
    "kit": "sq-gym",
@@ -424851,12 +424890,12 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.45,
+   "thickRel": 0.43,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
+     "text": "I01 thickRel 0.43 wants min 0.5"
     }
    ]
   },
@@ -425014,7 +425053,7 @@
     "metal-iron-dark",
     "sq"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.7
   },
   {
    "kit": "sq-lab",
@@ -426052,7 +426091,7 @@
     "sq"
    ],
    "specialBand": "5,2",
-   "thickRel": 2.23,
+   "thickRel": 2.11,
    "lint": [
     {
      "level": "warning",
@@ -439931,7 +439970,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.18
+   "thickRel": 1.2
   },
   {
    "kit": "styloo-school",
@@ -441351,7 +441390,7 @@
     "sty",
     "tba"
    ],
-   "thickRel": 1.09,
+   "thickRel": 1.11,
    "lint": [
     {
      "level": "warning",
@@ -443649,7 +443688,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.5
   },
   {
    "kit": "styloo-school",
@@ -443831,7 +443870,7 @@
     "metal-steel",
     "sty"
    ],
-   "thickRel": 0.82,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
@@ -447696,7 +447735,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 1.35
+   "thickRel": 1.5
   },
   {
    "kit": "taalei-kit",
@@ -447733,7 +447772,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 1.13,
+   "thickRel": 1.25,
    "lint": [
     {
      "level": "error",
@@ -447781,7 +447820,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 0.91,
+   "thickRel": 1.01,
    "lint": [
     {
      "level": "error",
@@ -448433,7 +448472,7 @@
     "metal-iron-dark",
     "mounted"
    ],
-   "thickRel": 0.68,
+   "thickRel": 0.75,
    "mark": [
     "grounded",
     "centered"
@@ -448747,7 +448786,7 @@
    "tags": [
     "metal-iron-dark"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.03
   },
   {
    "kit": "taalei-kit",
@@ -450384,7 +450423,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 3.26
+   "thickRel": 3.08
   },
   {
    "kit": "taalei-kit",
@@ -452100,7 +452139,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/spyglass",
-   "thickRel": 1.77
+   "thickRel": 1
   },
   {
    "kit": "taalei-kit",
@@ -452151,7 +452190,7 @@
    ],
    "variant": "taalei-kit/spyglass",
    "recolourOf": "taalei-kit/spyglass",
-   "thickRel": 1.83
+   "thickRel": 1.04
   },
   {
    "kit": "taalei-kit",
@@ -452204,7 +452243,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/spyglass",
-   "thickRel": 2.11
+   "thickRel": 1.19
   },
   {
    "kit": "taalei-kit",
@@ -452250,7 +452289,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 1.95
+   "thickRel": 1.1
   },
   {
    "kit": "taalei-kit",
@@ -452299,7 +452338,7 @@
    ],
    "variant": "taalei-kit/spyglass",
    "recolourOf": "taalei-kit/spyglass",
-   "thickRel": 1.83
+   "thickRel": 1.04
   },
   {
    "kit": "taalei-kit",
@@ -452349,7 +452388,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/spyglass",
-   "thickRel": 1.83
+   "thickRel": 1.04
   },
   {
    "kit": "taalei-kit",
@@ -452587,7 +452626,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 1.68,
+   "thickRel": 1.86,
    "mark": [
     "centered"
    ]
@@ -452638,7 +452677,7 @@
      }
     }
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "error",
@@ -452696,7 +452735,7 @@
      }
     }
    ],
-   "thickRel": 0.5,
+   "thickRel": 0.56,
    "lint": [
     {
      "level": "error",
@@ -452756,7 +452795,7 @@
      }
     }
    ],
-   "thickRel": 1.51,
+   "thickRel": 1.67,
    "lint": [
     {
      "level": "warning",
@@ -452800,7 +452839,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 1.32,
+   "thickRel": 1.46,
    "mark": [
     "grounded",
     "centered"
@@ -452841,7 +452880,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 1.05,
+   "thickRel": 1.17,
    "mark": [
     "grounded",
     "centered"
@@ -454955,7 +454994,7 @@
      }
     }
    ],
-   "thickRel": 1.15,
+   "thickRel": 1.27,
    "lint": [
     {
      "level": "warning",
@@ -454999,7 +455038,7 @@
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 1.46,
+   "thickRel": 1.62,
    "mark": [
     "grounded",
     "centered"
@@ -455040,7 +455079,7 @@
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 1.06,
+   "thickRel": 1.18,
    "mark": [
     "grounded",
     "centered"
@@ -455096,7 +455135,7 @@
      }
     }
    ],
-   "thickRel": 0.4,
+   "thickRel": 0.44,
    "lint": [
     {
      "level": "error",
@@ -462256,7 +462295,7 @@
     "rubber",
     "wood-dark"
    ],
-   "thickRel": 1.59,
+   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -476539,7 +476578,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.01
+   "thickRel": 1
   },
   {
    "kit": "zombie-weapons",
@@ -476671,7 +476710,7 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.57
   },
   {
    "kit": "zombie-weapons",

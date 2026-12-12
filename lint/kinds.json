@@ -604,47 +604,8 @@
        ]
       },
       {
-       "id": "actor-held-key",
-       "has": [
-        [
-         "metal-iron-mid",
-         "metal-iron-dark",
-         "metal-steel",
-         "metal-gold"
-        ]
-       ],
-       "longest.min": 0.05,
-       "longest.max": 0.3,
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "ivory"
-       ],
-       "nouns": [
-        "key"
-       ]
-      },
-      {
        "id": "actor-held-sport",
-       "thin.min": 0.005,
-       "children": [
-        {
-         "id": "actor-held-sport-ball",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "scale": {
-          "big": 3
-         },
-         "thin.min": 0.005,
-         "nouns": [
-          "ball",
-          "football",
-          "basketball",
-          "beach ball",
-          "bowling ball",
-          "medicine ball"
-         ]
-        }
-       ]
+       "thin.min": 0.005
       },
       {
        "id": "actor-held-craft",
@@ -2158,6 +2119,31 @@
             "pin",
             "tent peg"
            ]
+          },
+          {
+           "id": "resource-materials-components-hardware-key",
+           "has": [
+            [
+             "metal-iron-mid",
+             "metal-iron-dark",
+             "metal-steel",
+             "metal-gold"
+            ]
+           ],
+           "longest.min": 0.05,
+           "longest.max": 0.3,
+           "thin.min": 0.005,
+           "band.textile-cloth": [
+            "ivory"
+           ],
+           "tpu.max": 10000,
+           "nouns": [
+            "key",
+            "lock",
+            "padlock",
+            "keycard",
+            "keyring"
+           ]
           }
          ]
         },
@@ -3302,7 +3288,8 @@
      ],
      "tpu.max": 5000,
      "nouns": [
-      "mortar and pestle"
+      "mortar and pestle",
+      "cookie cutter"
      ],
      "children": [
       {
@@ -3925,6 +3912,37 @@
          }
         }
        ]
+      },
+      {
+       "id": "gear-leisure-sport",
+       "thin.min": 0.005,
+       "nouns": [
+        "skateboard",
+        "skateboard part",
+        "frisbee",
+        "table tennis paddle",
+        "air hockey mallet",
+        "hand grip"
+       ],
+       "children": [
+        {
+         "id": "gear-leisure-sport-ball",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "scale": {
+          "big": 3
+         },
+         "thin.min": 0.005,
+         "nouns": [
+          "ball",
+          "football",
+          "basketball",
+          "beach ball",
+          "bowling ball",
+          "medicine ball"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4098,7 +4116,8 @@
      "thin.min": 0.012,
      "nouns": [
       "autoclave",
-      "bunsen burner"
+      "bunsen burner",
+      "compass"
      ],
      "children": [
       {
