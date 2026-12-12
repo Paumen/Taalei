@@ -19623,30 +19623,23 @@
   },
   {
    "id": "container-cylinder",
-   "name": "Cylinder",
+   "name": "Gas cylinder",
    "type": "kind",
-   "description": "gas cylinder, vat",
-   "models": []
-  },
-  {
-   "id": "container-cylinder-tank",
-   "name": "Gas tank",
-   "type": "kind",
-   "description": "gas tank, propane tank, gas bottle, gas canister",
+   "description": "gas cylinder, vat, gas tank, propane tank, gas bottle, gas canister",
    "models": [
-    "quat-survival/propane-tank",
+    "3dm-industrial-2/fire-extinguisher",
+    "3dm-industrial/gas-bottle",
     "household/propane-tank",
     "lpa-construction/gas-tank-a",
     "lpa-construction/gas-tank-b",
-    "quat-shoot/gas-tank",
-    "m3-base/gas-canister",
-    "3dm-industrial/gas-bottle",
     "m3-base/co2-cartridge",
+    "m3-base/gas-canister",
     "quat-cyberpunk/tank",
     "quat-scifi-mod/vessel",
     "quat-scifi-mod/vessel-short",
     "quat-scifi-mod/vessel-tall",
-    "3dm-industrial-2/fire-extinguisher"
+    "quat-shoot/gas-tank",
+    "quat-survival/propane-tank"
    ]
   },
   {
@@ -19768,22 +19761,15 @@
    "id": "container-carton",
    "name": "Carton",
    "type": "kind",
-   "description": "carton",
-   "models": []
-  },
-  {
-   "id": "container-carton-drink",
-   "name": "Drink carton",
-   "type": "kind",
-   "description": "milk carton, drink carton, juice carton",
+   "description": "carton, milk carton, drink carton, juice carton",
    "models": [
-    "styloo-kitchen/milk-carton",
+    "food-pack-2/milk-carton",
+    "food-pack-2/milk-carton-chocolate",
+    "isa-bakery/milk-carton",
     "ken-food/carton",
     "ken-food/carton-small",
     "m3-base/drink-carton-01",
-    "food-pack-2/milk-carton",
-    "food-pack-2/milk-carton-chocolate",
-    "isa-bakery/milk-carton"
+    "styloo-kitchen/milk-carton"
    ]
   },
   {
@@ -28819,25 +28805,22 @@
    "id": "build-prefab-floor",
    "name": "Floor",
    "type": "kind",
-   "description": "floor, ceiling",
-   "models": []
-  },
-  {
-   "id": "build-prefab-floor-unit",
-   "name": "Unit",
-   "type": "kind",
-   "description": "Floor piece covering one full module of the kit grid.",
+   "description": "Floor piece covering one full module of the kit grid; floor, ceiling.",
    "models": [
-    "sq-pool/pool-edge-corner",
-    "sq-pool/pool-edge-straight",
-    "ken-skate/floor-concrete",
+    "kay-dun-2/floor-foundation-allsides",
+    "kay-dun-2/floor-foundation-corner",
+    "kay-dun-2/floor-foundation-diagonal-corner",
+    "kay-dun-2/floor-foundation-front",
+    "kay-dun-2/floor-foundation-front-and-back",
+    "kay-dun-2/floor-foundation-front-and-sides",
     "kay-proto/floor",
     "kay-proto/floor-prototype",
+    "ken-skate/floor-concrete",
+    "ken-station/balcony-floor",
+    "ken-station/balcony-floor-center",
+    "ken-station/balcony-floor-corner",
     "ken-station/floor",
     "ken-station/floor-detail",
-    "ken-station/balcony-floor-corner",
-    "ken-station/balcony-floor-center",
-    "ken-station/balcony-floor",
     "quat-megakit/platform-3-plates",
     "quat-megakit/platform-center-plate",
     "quat-megakit/platform-center-plate-curve",
@@ -28847,16 +28830,12 @@
     "quat-megakit/platform-simple-2-curve",
     "quat-megakit/platform-window-thin",
     "quat-megakit/platform-window-wide",
-    "kay-dun-2/floor-foundation-allsides",
-    "kay-dun-2/floor-foundation-corner",
-    "kay-dun-2/floor-foundation-diagonal-corner",
-    "kay-dun-2/floor-foundation-front-and-back",
-    "kay-dun-2/floor-foundation-front-and-sides",
-    "kay-dun-2/floor-foundation-front"
+    "sq-pool/pool-edge-corner",
+    "sq-pool/pool-edge-straight"
    ]
   },
   {
-   "id": "build-prefab-floor-unit-wood",
+   "id": "build-prefab-floor-wood",
    "name": "Wood",
    "type": "kind",
    "description": "Floor unit whose walking surface reads as wood: planks, boards, parquet.",
@@ -28912,7 +28891,7 @@
    ]
   },
   {
-   "id": "build-prefab-floor-unit-stone",
+   "id": "build-prefab-floor-stone",
    "name": "Stone",
    "type": "kind",
    "description": "stone floor, flagstone floor, cobblestone floor, paving",
@@ -28962,7 +28941,7 @@
    ]
   },
   {
-   "id": "build-prefab-floor-unit-dirt",
+   "id": "build-prefab-floor-dirt",
    "name": "Dirt",
    "type": "kind",
    "description": "dirt floor, earth floor",
@@ -28989,7 +28968,7 @@
    ]
   },
   {
-   "id": "build-prefab-floor-unit-tiled",
+   "id": "build-prefab-floor-tiled",
    "name": "Tiled",
    "type": "kind",
    "description": "tiled floor, checker floor, kitchen floor",
@@ -29899,27 +29878,49 @@
   },
   {
    "id": "build-finished-work-agricultural-mill",
-   "name": "Mill part",
+   "name": "Mill",
    "type": "kind",
-   "description": "Part of a mill on its own: waterwheel, windmill sails, flume.",
+   "description": "Mill driven by water or by wind, or a part of one: waterwheel, windmill sails, flume.",
    "models": [
     "fs-town/waterwheel",
-    "fs-town/windmill-blades",
-    "ken-town/blade",
-    "ken-town/watermill-wide",
-    "ken-town/watermill",
-    "ken-town/windmill",
-    "rgp-medieval/waterwheel",
-    "wizp-asia/waterwheel-anim",
-    "wizp-asia/waterwheel",
-    "fs-town/waterwheel-flume-brace-double",
     "fs-town/waterwheel-flume-brace",
+    "fs-town/waterwheel-flume-brace-double",
     "fs-town/waterwheel-flume-curved",
     "fs-town/waterwheel-flume-end",
     "fs-town/waterwheel-flume-pillar",
-    "fs-town/waterwheel-flume-ramp-supported",
     "fs-town/waterwheel-flume-ramp",
-    "fs-town/waterwheel-flume-straight"
+    "fs-town/waterwheel-flume-ramp-supported",
+    "fs-town/waterwheel-flume-straight",
+    "fs-town/windmill-blades",
+    "kay-builder/mill",
+    "kay-builder/mill-anim",
+    "kay-builder/watermill",
+    "kay-builder/watermill-anim",
+    "kay-hexagon/watermill",
+    "kay-hexagon/watermill-anim",
+    "kay-hexagon/windmill",
+    "kay-hexagon/windmill-anim",
+    "ken-town/blade",
+    "ken-town/watermill",
+    "ken-town/watermill-wide",
+    "ken-town/windmill",
+    "quat-farms/windmill",
+    "quat-farms/windmill-anim",
+    "quat-medieval/mill",
+    "quat-town/windmill-1",
+    "quat-town/windmill-2",
+    "rgp-medieval/waterwheel",
+    "rgp-medieval/windmill",
+    "styloo-farm/windmill",
+    "styloo-farm/windmill-anim",
+    "styloo-farm/windmill-large",
+    "styloo-farm/windmill-large-anim",
+    "styloo-farm/windmill-small",
+    "styloo-farm/windmill-small-anim",
+    "wizp-asia/waterwheel",
+    "wizp-asia/waterwheel-anim",
+    "wizp-mediev/windmill",
+    "wizp-mediev/windmill-anim"
    ]
   },
   {
@@ -30788,36 +30789,6 @@
     "taalei-kit/lighthouse",
     "wizp-mediev/wizard-tower",
     "rgp-medieval/wall-tower"
-   ]
-  },
-  {
-   "id": "build-finished-work-industrial-mill",
-   "name": "Mill",
-   "type": "kind",
-   "description": "Mill driven by water or by wind.",
-   "models": [
-    "kay-builder/mill-anim",
-    "kay-builder/mill",
-    "kay-builder/watermill-anim",
-    "kay-builder/watermill",
-    "kay-hexagon/watermill-anim",
-    "kay-hexagon/watermill",
-    "quat-farms/windmill-anim",
-    "quat-farms/windmill",
-    "quat-medieval/mill",
-    "quat-town/windmill-1",
-    "quat-town/windmill-2",
-    "rgp-medieval/windmill",
-    "styloo-farm/windmill-anim",
-    "styloo-farm/windmill-large-anim",
-    "styloo-farm/windmill-large",
-    "styloo-farm/windmill-small-anim",
-    "styloo-farm/windmill-small",
-    "styloo-farm/windmill",
-    "wizp-mediev/windmill-anim",
-    "wizp-mediev/windmill",
-    "kay-hexagon/windmill-anim",
-    "kay-hexagon/windmill"
    ]
   },
   {

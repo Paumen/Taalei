@@ -55,7 +55,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 | `D02` | tri budget | `tpu`: tris per unit of footprint × height, each floored so a small model is not read as dense |
 | `D04` | variant group | models that read as one thing; `main` is the one shown |
 | `D05` | longest | an object's largest extent |
-| `D06` | grid part | `kind:build-prefab-floor-unit \| kind:build-prefab-wall-unit \| kind:build-prefab-roof-unit \| kind:build-prefab-frame \| kind:build-prefab-gate-gateway \| kind:build-prefab-door-doorway \| kind:build-prefab-corridor \| kind:build-prefab-floor \| kind:build-prefab-pillar \| kind:build-prefab-stairs \| kind:build-prefab-platform-deck \| kind:build-prefab-platform \| kind:build-prefab-ramp` |
+| `D06` | grid part | `kind:build-prefab-wall-unit \| kind:build-prefab-roof-unit \| kind:build-prefab-frame \| kind:build-prefab-gate-gateway \| kind:build-prefab-door-doorway \| kind:build-prefab-corridor \| kind:build-prefab-floor \| kind:build-prefab-pillar \| kind:build-prefab-stairs \| kind:build-prefab-platform-deck \| kind:build-prefab-platform \| kind:build-prefab-ramp` |
 
 **Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. Three exceptions, each set by a tool in `tools/import`:
 
