@@ -575,6 +575,20 @@
    "v": "503222edf2",
    "f": "75ce0425b2"
   },
+  "build-bench-backrest": {
+   "cols": 5,
+   "rows": 4,
+   "key": "132dab7a5b",
+   "v": "c433ac4395",
+   "f": "30d14617ca"
+  },
+  "build-bench-nobackrest": {
+   "cols": 5,
+   "rows": 5,
+   "key": "6642bcc269",
+   "v": "35c3134f3b",
+   "f": "d2187441dc"
+  },
   "build-bridge-long": {
    "cols": 4,
    "rows": 4,
@@ -827,20 +841,6 @@
    "v": "d6870b06a3",
    "f": "70aeb75146"
   },
-  "build-furniture-seating-bench-backrest": {
-   "cols": 5,
-   "rows": 4,
-   "key": "132dab7a5b",
-   "v": "c433ac4395",
-   "f": "30d14617ca"
-  },
-  "build-furniture-seating-bench-nobackrest": {
-   "cols": 5,
-   "rows": 5,
-   "key": "6642bcc269",
-   "v": "35c3134f3b",
-   "f": "d2187441dc"
-  },
   "build-gate": {
    "cols": 2,
    "rows": 1,
@@ -883,7 +883,7 @@
    "v": "cc0f820ac2",
    "f": "4b2a07d94e"
   },
-  "build-light-lantern": {
+  "build-lantern": {
    "cols": 4,
    "rows": 4,
    "key": "7a48508884",
@@ -4108,7 +4108,7 @@
   },
   "3dm-city/bench-street": {
    "glb": "65b449f5cb",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 0
   },
   "3dm-city/dumpster": {
@@ -4438,7 +4438,7 @@
   },
   "3dm-scifi/bench": {
    "glb": "b79bbca7e5",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 0
   },
   "3dm-scifi/chair": {
@@ -4628,17 +4628,17 @@
   },
   "aq-hallow/lantern-a": {
    "glb": "e70f2ee49f",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 0
   },
   "aq-hallow/lantern-b": {
    "glb": "1839d9ea2d",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 1
   },
   "aq-hallow/lantern-c": {
    "glb": "b1a0a51886",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 2
   },
   "aq-hallow/lantern-staff": {
@@ -6383,12 +6383,12 @@
   },
   "emace-village/bench": {
    "glb": "b527fe8e18",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 1
   },
   "emace-village/bench-draped": {
    "glb": "e4e6372648",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 2
   },
   "emace-village/bottle-in-jar": {
@@ -11898,12 +11898,12 @@
   },
   "isa-homely/bench-a": {
    "glb": "30f182a6db",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 1
   },
   "isa-homely/bench-b": {
    "glb": "61f0d1f5a5",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 3
   },
   "isa-homely/boots": {
@@ -12313,7 +12313,7 @@
   },
   "isa-park/bench": {
    "glb": "30d383d354",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 2
   },
   "isa-park/bush": {
@@ -13128,7 +13128,7 @@
   },
   "jb-kitchen/bench": {
    "glb": "257d2d33bc",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 4
   },
   "jb-kitchen/book": {
@@ -13643,7 +13643,7 @@
   },
   "kay-city/bench": {
    "glb": "a39639ab25",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 5
   },
   "kay-city/box-a": {
@@ -13883,7 +13883,7 @@
   },
   "kay-dun-1/bench": {
    "glb": "8287249831",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 6
   },
   "kay-dun-1/bones": {
@@ -16633,7 +16633,7 @@
   },
   "kay-hallow/bench": {
    "glb": "be99a514e7",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 7
   },
   "kay-hallow/bench-decorated": {
@@ -16773,12 +16773,12 @@
   },
   "kay-hallow/lantern-hanging": {
    "glb": "fcea91be42",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 3
   },
   "kay-hallow/lantern-standing": {
    "glb": "b67105cb02",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 4
   },
   "kay-hallow/path-a": {
@@ -16828,7 +16828,7 @@
   },
   "kay-hallow/post-lantern-lantern": {
    "glb": "f23859b919",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 5
   },
   "kay-hallow/post-skull": {
@@ -19608,7 +19608,7 @@
   },
   "kay-tools/lantern": {
    "glb": "d518176a9d",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 6
   },
   "kay-tools/magnifying-glass": {
@@ -22203,17 +22203,17 @@
   },
   "ken-furniture/bench": {
    "glb": "8fdbb4ba44",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 3
   },
   "ken-furniture/bench-cushion": {
    "glb": "664b0b1fd8",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 4
   },
   "ken-furniture/bench-cushion-low": {
    "glb": "9915e1d083",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 8
   },
   "ken-furniture/bookcase-closed": {
@@ -22788,12 +22788,12 @@
   },
   "ken-grave/bench": {
    "glb": "f96077f221",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 5
   },
   "ken-grave/bench-damaged": {
    "glb": "fefbb8c393",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 6
   },
   "ken-grave/brick-wall": {
@@ -23028,12 +23028,12 @@
   },
   "ken-grave/lantern-candle": {
    "glb": "2d76b13543",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 7
   },
   "ken-grave/lantern-glass": {
    "glb": "b32a40edb2",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 8
   },
   "ken-grave/lightpost-double": {
@@ -23133,12 +23133,12 @@
   },
   "ken-holiday/bench": {
    "glb": "c727dac042",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 7
   },
   "ken-holiday/bench-short": {
    "glb": "fe6eefbc41",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 8
   },
   "ken-holiday/cabin-door": {
@@ -23273,7 +23273,7 @@
   },
   "ken-holiday/lantern-hanging": {
    "glb": "8d8d028ea2",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 9
   },
   "ken-holiday/lights-colored": {
@@ -25663,12 +25663,12 @@
   },
   "ken-skate/bench": {
    "glb": "e428ce4679",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 9
   },
   "ken-skate/benches": {
    "glb": "59a5675008",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 9
   },
   "ken-skate/bowl-corner-inner": {
@@ -27453,7 +27453,7 @@
   },
   "ken-town/stall-bench": {
    "glb": "7d36a46cbc",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 10
   },
   "ken-town/stall-red": {
@@ -30243,7 +30243,7 @@
   },
   "lpa-west/lantern": {
    "glb": "74e1f63489",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 10
   },
   "lpa-west/large-wall-a": {
@@ -31283,7 +31283,7 @@
   },
   "m3-base/column-leg-bench": {
    "glb": "b801431229",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 11
   },
   "m3-base/comb": {
@@ -31418,7 +31418,7 @@
   },
   "m3-base/curved-stone-bench": {
    "glb": "2617dfb857",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 12
   },
   "m3-base/curved-trellis": {
@@ -31963,7 +31963,7 @@
   },
   "m3-base/garden-bench-01": {
    "glb": "d7cf7cd3e2",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 10
   },
   "m3-base/garden-edging-tool": {
@@ -33138,7 +33138,7 @@
   },
   "m3-base/ornate-bench": {
    "glb": "b8ca24f5cf",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 11
   },
   "m3-base/ornate-key": {
@@ -33358,7 +33358,7 @@
   },
   "m3-base/park-bench": {
    "glb": "602ec77608",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 12
   },
   "m3-base/pastry-brush": {
@@ -34653,17 +34653,17 @@
   },
   "m3-base/urban-bench-01": {
    "glb": "6eeb283e8a",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 13
   },
   "m3-base/urban-bench-02": {
    "glb": "50628fb79a",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 13
   },
   "m3-base/urban-bench-03": {
    "glb": "34397f7017",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 14
   },
   "m3-base/urban-fence-01": {
@@ -34748,7 +34748,7 @@
   },
   "m3-base/walking-trail-bench": {
    "glb": "c65f67a1e9",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 14
   },
   "m3-base/walking-trail-fence": {
@@ -34758,7 +34758,7 @@
   },
   "m3-base/walking-trail-log-bench": {
    "glb": "0c189cd3fa",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 15
   },
   "m3-base/wall-clock": {
@@ -36313,7 +36313,7 @@
   },
   "props/bench-a": {
    "glb": "32525bbc62",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 16
   },
   "props/bottle-a": {
@@ -36948,7 +36948,7 @@
   },
   "quat-cyberpunk/light-square": {
    "glb": "fa17bcf1e3",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 11
   },
   "quat-cyberpunk/lootbox": {
@@ -38823,12 +38823,12 @@
   },
   "quat-medieval/bench": {
    "glb": "5313a86410",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 15
   },
   "quat-medieval/bench-2": {
    "glb": "a1fcf51608",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 17
   },
   "quat-medieval/blacksmith": {
@@ -40003,7 +40003,7 @@
   },
   "quat-props/bench": {
    "glb": "4cb0e9e550",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 18
   },
   "quat-props/book-5": {
@@ -40183,7 +40183,7 @@
   },
   "quat-props/lantern-wall": {
    "glb": "60f8c29782",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 12
   },
   "quat-props/mug": {
@@ -42023,7 +42023,7 @@
   },
   "quat-sushi/bench": {
    "glb": "e47ddbd8e6",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 19
   },
   "quat-sushi/bottle-crate": {
@@ -43648,12 +43648,12 @@
   },
   "rgp-medieval/bench": {
    "glb": "48ac327060",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 20
   },
   "rgp-medieval/bench-backrest": {
    "glb": "1ffa85f448",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 16
   },
   "rgp-medieval/brazier": {
@@ -45213,7 +45213,7 @@
   },
   "sq-bowling/lane-bench-row": {
    "glb": "79970648b4",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 17
   },
   "sq-bowling/lane-section": {
@@ -45398,7 +45398,7 @@
   },
   "sq-cinema/seat-row": {
    "glb": "63e98dfe45",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 18
   },
   "sq-cinema/single-seat": {
@@ -45448,12 +45448,12 @@
   },
   "sq-gym/flat-bench": {
    "glb": "c84cbae68a",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 21
   },
   "sq-gym/incline-bench": {
    "glb": "187b9ff812",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 22
   },
   "sq-gym/plate-tree": {
@@ -45543,7 +45543,7 @@
   },
   "sq-laundry/waiting-bench": {
    "glb": "dfcaa14bff",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "at": 19
   },
   "sq-laundry/wash-sign": {
@@ -45633,7 +45633,7 @@
   },
   "sq-rink/cubby-bench": {
    "glb": "f436297edd",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "at": 23
   },
   "sq-rink/dj-booth": {
@@ -49163,7 +49163,7 @@
   },
   "western/lantern": {
    "glb": "cc202c69db",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 13
   },
   "western/piano": {
@@ -49938,7 +49938,7 @@
   },
   "wizp-grave/lamppost": {
    "glb": "187267f1a9",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "at": 14
   },
   "wizp-grave/ribs": {

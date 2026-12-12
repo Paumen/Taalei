@@ -1,12 +1,12 @@
-import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=3515074b87';
+import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=07ee443312';
 import {
   layoutChips, chipName, keysWithState as keysWith, matchesState as matches,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
-} from './chiprij.js?v=a75213ae46';
+} from './chiprij.js?v=e8e936700f';
 import { colorSwatches, setBands } from './color-edits.js?v=85211ff018';
 import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=60f9748d91';
 import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=4768977657';
-import { mountExtractBar, setPageParts } from './extract.js?v=6c8ee143eb';
+import { mountExtractBar, setPageParts } from './extract.js?v=862bb8681e';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
   number, unit, dimensions, longest, kindParent, kindChain, rootRank, setKindOrder,

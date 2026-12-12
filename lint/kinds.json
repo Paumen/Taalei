@@ -5053,82 +5053,6 @@
      ]
     },
     {
-     "id": "build-light",
-     "longest.min": 0.5,
-     "longest.max": 1.2,
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "nouns": [
-      "lamp"
-     ],
-     "children": [
-      {
-       "id": "build-light-lantern",
-       "longest.min": 0.25,
-       "longest.max": 0.5,
-       "thin.min": 0.005,
-       "nouns": [
-        "lantern",
-        "hand lantern",
-        "hanging lantern",
-        "standing lantern"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "build-furniture",
-     "longest.min": 0.5,
-     "longest.max": 1.2,
-     "band.textile-cloth": [
-      "sienna"
-     ],
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "children": [
-      {
-       "id": "build-furniture-seating",
-       "longest.min": 0.3,
-       "longest.max": 0.8,
-       "children": [
-        {
-         "id": "build-furniture-seating-bench",
-         "high.min": 0.25,
-         "high.max": 0.6,
-         "nouns": [
-          "bench",
-          "pew"
-         ],
-         "children": [
-          {
-           "id": "build-furniture-seating-bench-backrest",
-           "high.min": 0.35,
-           "high.max": 0.5,
-           "nouns": [
-            "backed bench"
-           ]
-          },
-          {
-           "id": "build-furniture-seating-bench-nobackrest",
-           "high.min": 0.15,
-           "high.max": 0.2,
-           "nouns": [
-            "backless bench"
-           ]
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "build-pillar",
      "longest.min": 0.6,
      "longest.max": 2.5,
@@ -5430,6 +5354,57 @@
       "archway",
       "freestanding arch",
       "hoop arch"
+     ]
+    },
+    {
+     "id": "build-bench",
+     "high.min": 0.25,
+     "high.max": 0.6,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "bench",
+      "pew"
+     ],
+     "children": [
+      {
+       "id": "build-bench-backrest",
+       "high.min": 0.35,
+       "high.max": 0.5,
+       "nouns": [
+        "backed bench"
+       ]
+      },
+      {
+       "id": "build-bench-nobackrest",
+       "high.min": 0.15,
+       "high.max": 0.2,
+       "nouns": [
+        "backless bench"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "build-lantern",
+     "longest.min": 0.25,
+     "longest.max": 0.5,
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "lantern",
+      "hand lantern",
+      "hanging lantern",
+      "standing lantern"
      ]
     }
    ]
@@ -7894,7 +7869,8 @@
        ],
        "nouns": [
         "table lamp",
-        "desk lamp"
+        "desk lamp",
+        "lamp"
        ]
       },
       {

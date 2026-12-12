@@ -29832,56 +29832,6 @@
    "count": 13
   },
   {
-   "id": "build-light",
-   "name": "Light",
-   "type": "kind",
-   "description": "chandelier",
-   "count": 15,
-   "color": "#f2cb45"
-  },
-  {
-   "id": "build-light-lantern",
-   "name": "Lantern",
-   "type": "kind",
-   "description": "Portable or hanging lantern: hand, hanging or standing lantern.",
-   "count": 15
-  },
-  {
-   "id": "build-furniture",
-   "name": "Furniture",
-   "type": "kind",
-   "description": "Furniture: seating, table, bed, storage.",
-   "count": 44
-  },
-  {
-   "id": "build-furniture-seating",
-   "name": "Seating",
-   "type": "kind",
-   "description": "Seating with no leaf that fits.",
-   "count": 44
-  },
-  {
-   "id": "build-furniture-seating-bench",
-   "name": "Bench",
-   "type": "kind",
-   "description": "bench, pew",
-   "count": 44
-  },
-  {
-   "id": "build-furniture-seating-bench-backrest",
-   "name": "Backrest",
-   "type": "kind",
-   "description": "backed bench",
-   "count": 20
-  },
-  {
-   "id": "build-furniture-seating-bench-nobackrest",
-   "name": "No backrest",
-   "type": "kind",
-   "description": "backless bench",
-   "count": 24
-  },
-  {
    "id": "build-pillar",
    "name": "Pillar",
    "type": "kind",
@@ -30056,6 +30006,34 @@
    "type": "kind",
    "description": "Wall piece shaped as an arch, whole or half.",
    "count": 27
+  },
+  {
+   "id": "build-bench",
+   "name": "Bench",
+   "type": "kind",
+   "description": "bench, pew",
+   "count": 44
+  },
+  {
+   "id": "build-bench-backrest",
+   "name": "Backrest",
+   "type": "kind",
+   "description": "backed bench",
+   "count": 20
+  },
+  {
+   "id": "build-bench-nobackrest",
+   "name": "No backrest",
+   "type": "kind",
+   "description": "backless bench",
+   "count": 24
+  },
+  {
+   "id": "build-lantern",
+   "name": "Lantern",
+   "type": "kind",
+   "description": "Portable or hanging lantern: hand, hanging or standing lantern.",
+   "count": 15
   },
   {
    "id": "infra",
@@ -32969,7 +32947,7 @@
   "build-gate",
   "build-ladder",
   "build-ladder-steel",
-  "build-light-lantern",
+  "build-lantern",
   "build-module",
   "build-path",
   "build-pillar",
@@ -33856,6 +33834,20 @@
    "longest.max": 2.5,
    "tpu.max": 5000
   },
+  "build-bench-backrest": {
+   "high.min": 0.35,
+   "high.max": 0.5,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
+  "build-bench-nobackrest": {
+   "high.min": 0.15,
+   "high.max": 0.2,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
   "build-bridge-long": {
    "high.max": 8,
    "longest.min": 1.6,
@@ -34073,20 +34065,6 @@
    "longest.max": 1.8,
    "tpu.max": 5000
   },
-  "build-furniture-seating-bench-backrest": {
-   "high.min": 0.35,
-   "high.max": 0.5,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 5000
-  },
-  "build-furniture-seating-bench-nobackrest": {
-   "high.min": 0.15,
-   "high.max": 0.2,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 5000
-  },
   "build-gate": {
    "high.max": 8,
    "longest.min": 4,
@@ -34126,7 +34104,7 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
-  "build-light-lantern": {
+  "build-lantern": {
    "high.max": 8,
    "longest.min": 0.25,
    "longest.max": 0.5,
@@ -38168,7 +38146,7 @@
    "collection": "3dm",
    "name": "bench-street",
    "hash": "65b449f5cb",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.705,
@@ -41880,7 +41858,7 @@
    "collection": "3dm",
    "name": "bench",
    "hash": "b79bbca7e5",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.905,
@@ -43712,7 +43690,7 @@
    "collection": "aq",
    "name": "lantern-a",
    "hash": "e70f2ee49f",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.178,
@@ -43758,7 +43736,7 @@
    "collection": "aq",
    "name": "lantern-b",
    "hash": "1839d9ea2d",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.209,
@@ -43803,7 +43781,7 @@
    "collection": "aq",
    "name": "lantern-c",
    "hash": "b1a0a51886",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.158,
@@ -59657,7 +59635,7 @@
    "collection": "emace",
    "name": "bench-draped",
    "hash": "e4e6372648",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.6,
@@ -59701,7 +59679,7 @@
    "collection": "emace",
    "name": "bench",
    "hash": "b527fe8e18",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.6,
@@ -109975,7 +109953,7 @@
    "collection": "isa-tt",
    "name": "bench-a",
    "hash": "30f182a6db",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.581,
@@ -110019,7 +109997,7 @@
    "collection": "isa-tt",
    "name": "bench-b",
    "hash": "61f0d1f5a5",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.61,
@@ -113824,7 +113802,7 @@
    "collection": "isa-tt",
    "name": "bench",
    "hash": "30d383d354",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.581,
@@ -121078,7 +121056,7 @@
    "kit": "jb-kitchen",
    "name": "bench",
    "hash": "257d2d33bc",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.541,
@@ -126826,7 +126804,7 @@
    "kit": "kay-city",
    "name": "bench",
    "hash": "a39639ab25",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.607,
@@ -129411,7 +129389,7 @@
    "kit": "kay-dun-1",
    "name": "bench",
    "hash": "8287249831",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.579,
@@ -154426,7 +154404,7 @@
    "kit": "kay-hallow",
    "name": "bench",
    "hash": "be99a514e7",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.6,
@@ -155672,7 +155650,7 @@
    "kit": "kay-hallow",
    "name": "lantern-hanging",
    "hash": "fcea91be42",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.192,
@@ -155722,7 +155700,7 @@
    "kit": "kay-hallow",
    "name": "lantern-standing",
    "hash": "b67105cb02",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.192,
@@ -156077,7 +156055,7 @@
    "kit": "kay-hallow",
    "name": "post-lantern-lantern",
    "hash": "f23859b919",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.192,
@@ -183097,7 +183075,7 @@
    "collection": "kay-rpg",
    "name": "lantern",
    "hash": "d518176a9d",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.228,
@@ -207852,7 +207830,7 @@
    "kit": "ken-furniture",
    "name": "bench-cushion-low",
    "hash": "9915e1d083",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "s",
    "wdh": [
     0.408,
@@ -207895,7 +207873,7 @@
    "kit": "ken-furniture",
    "name": "bench-cushion",
    "hash": "664b0b1fd8",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "s",
    "wdh": [
     0.397,
@@ -207939,7 +207917,7 @@
    "kit": "ken-furniture",
    "name": "bench",
    "hash": "8fdbb4ba44",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "s",
    "wdh": [
     0.394,
@@ -213185,7 +213163,7 @@
    "collection": "ken-village",
    "name": "bench-damaged",
    "hash": "fefbb8c393",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.818,
@@ -213232,7 +213210,7 @@
    "collection": "ken-village",
    "name": "bench",
    "hash": "f96077f221",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.726,
@@ -215353,7 +215331,7 @@
    "collection": "ken-village",
    "name": "lantern-candle",
    "hash": "2d76b13543",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.216,
@@ -215404,7 +215382,7 @@
    "collection": "ken-village",
    "name": "lantern-glass",
    "hash": "b32a40edb2",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.216,
@@ -216326,7 +216304,7 @@
    "kit": "ken-holiday",
    "name": "bench-short",
    "hash": "fe6eefbc41",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "s",
    "wdh": [
     0.326,
@@ -216370,7 +216348,7 @@
    "kit": "ken-holiday",
    "name": "bench",
    "hash": "c727dac042",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.589,
@@ -217617,7 +217595,7 @@
    "kit": "ken-holiday",
    "name": "lantern-hanging",
    "hash": "8d8d028ea2",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.223,
@@ -240116,7 +240094,7 @@
    "collection": "ken-mini",
    "name": "bench",
    "hash": "e428ce4679",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.765,
@@ -240160,7 +240138,7 @@
    "collection": "ken-mini",
    "name": "benches",
    "hash": "59a5675008",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     1.197,
@@ -240202,7 +240180,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "high 0.772 over max 0.2 (build-furniture-seating-bench-nobackrest)"
+     "text": "high 0.772 over max 0.2 (build-bench-nobackrest)"
     },
     {
      "level": "warning",
@@ -257120,7 +257098,7 @@
    "collection": "ken-village",
    "name": "stall-bench",
    "hash": "7d36a46cbc",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.831,
@@ -283719,7 +283697,7 @@
    "kit": "lpa-west",
    "name": "lantern",
    "hash": "74e1f63489",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.153,
@@ -292974,7 +292952,7 @@
    "kit": "m3-base",
    "name": "column-leg-bench",
    "hash": "b801431229",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.857,
@@ -294174,7 +294152,7 @@
    "kit": "m3-base",
    "name": "curved-stone-bench",
    "hash": "2617dfb857",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "s",
    "wdh": [
     0.489,
@@ -298999,7 +298977,7 @@
    "kit": "m3-base",
    "name": "garden-bench-01",
    "hash": "d7cf7cd3e2",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.638,
@@ -309146,7 +309124,7 @@
    "kit": "m3-base",
    "name": "ornate-bench",
    "hash": "b8ca24f5cf",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.7,
@@ -311141,7 +311119,7 @@
    "kit": "m3-base",
    "name": "park-bench",
    "hash": "602ec77608",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.661,
@@ -322408,7 +322386,7 @@
    "kit": "m3-base",
    "name": "urban-bench-01",
    "hash": "6eeb283e8a",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.875,
@@ -322452,7 +322430,7 @@
    "kit": "m3-base",
    "name": "urban-bench-02",
    "hash": "50628fb79a",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.619,
@@ -322495,7 +322473,7 @@
    "kit": "m3-base",
    "name": "urban-bench-03",
    "hash": "34397f7017",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.731,
@@ -323277,7 +323255,7 @@
    "kit": "m3-base",
    "name": "walking-trail-bench",
    "hash": "c65f67a1e9",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.513,
@@ -323357,7 +323335,7 @@
    "kit": "m3-base",
    "name": "walking-trail-log-bench",
    "hash": "0c189cd3fa",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.676,
@@ -337443,7 +337421,7 @@
    "kit": "props",
    "name": "bench-a",
    "hash": "32525bbc62",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.698,
@@ -343669,7 +343647,7 @@
    "kit": "quat-cyberpunk",
    "name": "light-square",
    "hash": "fa17bcf1e3",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.19,
@@ -361390,7 +361368,7 @@
    "collection": "quat-medieval",
    "name": "bench-2",
    "hash": "a1fcf51608",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.673,
@@ -361431,7 +361409,7 @@
    "collection": "quat-medieval",
    "name": "bench",
    "hash": "5313a86410",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.755,
@@ -372488,7 +372466,7 @@
    "kit": "quat-props",
    "name": "bench",
    "hash": "4cb0e9e550",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.805,
@@ -374170,7 +374148,7 @@
    "kit": "quat-props",
    "name": "lantern-wall",
    "hash": "60f8c29782",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.199,
@@ -391463,7 +391441,7 @@
    "kit": "quat-sushi",
    "name": "bench",
    "hash": "e47ddbd8e6",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "s",
    "wdh": [
     0.458,
@@ -407622,7 +407600,7 @@
    "collection": "rgp",
    "name": "bench-backrest",
    "hash": "1ffa85f448",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.627,
@@ -407666,7 +407644,7 @@
    "collection": "rgp",
    "name": "bench",
    "hash": "48ac327060",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.684,
@@ -422485,7 +422463,7 @@
    "collection": "sq-props",
    "name": "lane-bench-row",
    "hash": "79970648b4",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.7,
@@ -424376,7 +424354,7 @@
    "collection": "sq-props",
    "name": "seat-row",
    "hash": "63e98dfe45",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.749,
@@ -424877,7 +424855,7 @@
    "collection": "sq-props",
    "name": "flat-bench",
    "hash": "c84cbae68a",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.509,
@@ -424924,7 +424902,7 @@
    "collection": "sq-props",
    "name": "incline-bench",
    "hash": "187b9ff812",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "s",
    "wdh": [
     0.411,
@@ -424969,7 +424947,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "high 0.25 over max 0.2 (build-furniture-seating-bench-nobackrest)"
+     "text": "high 0.25 over max 0.2 (build-bench-nobackrest)"
     },
     {
      "level": "warning",
@@ -425826,7 +425804,7 @@
    "collection": "sq-props",
    "name": "waiting-bench",
    "hash": "dfcaa14bff",
-   "kind": "build-furniture-seating-bench-backrest",
+   "kind": "build-bench-backrest",
    "size": "m",
    "wdh": [
     0.69,
@@ -426760,7 +426738,7 @@
    "collection": "sq-props",
    "name": "cubby-bench",
    "hash": "f436297edd",
-   "kind": "build-furniture-seating-bench-nobackrest",
+   "kind": "build-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.644,
@@ -462420,7 +462398,7 @@
    "kit": "western",
    "name": "lantern",
    "hash": "cc202c69db",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.231,
@@ -469691,7 +469669,7 @@
    "collection": "wizp-grave",
    "name": "lamppost",
    "hash": "187267f1a9",
-   "kind": "build-light-lantern",
+   "kind": "build-lantern",
    "size": "s",
    "wdh": [
     0.231,
