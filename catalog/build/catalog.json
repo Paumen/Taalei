@@ -27597,7 +27597,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 1255
+   "count": 1269
   },
   {
    "id": "resource-food",
@@ -28130,7 +28130,7 @@
    "name": "Materials",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 494
+   "count": 508
   },
   {
    "id": "resource-materials-raw",
@@ -28214,7 +28214,7 @@
    "name": "Components",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 327
+   "count": 341
   },
   {
    "id": "resource-materials-components-textile",
@@ -29673,7 +29673,7 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 2750
+   "count": 2736
   },
   {
    "id": "build-finished",
@@ -29927,7 +29927,7 @@
    "name": "Prefab",
    "type": "kind",
    "description": "Building pieces that snap together: walls, floors, roofs, doors, stairs, roads, bridges, pipes.",
-   "count": 1402,
+   "count": 1388,
    "color": "#a8762a"
   },
   {
@@ -30124,7 +30124,7 @@
    "name": "Frame",
    "type": "kind",
    "description": "frame, framework, scaffold, structure (open)",
-   "count": 101
+   "count": 87
   },
   {
    "id": "build-prefab-frame-scaffold",
@@ -36831,6 +36831,11 @@
    "longest.min": 0.2,
    "longest.max": 0.4,
    "tpu.max": 10000
+  },
+  "resource-materials-components": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
   },
   "resource-materials-components-electrical": {
    "high.max": 8,
@@ -94308,7 +94313,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-angled-large",
    "hash": "c7d8fc305a",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.061,
@@ -94343,7 +94348,8 @@
    ],
    "variant": "fs-town/stucco-support-angled-large",
    "mark": [
-    "grounded"
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -94351,7 +94357,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-angled-low",
    "hash": "aa38b6addf",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.061,
@@ -94386,7 +94392,8 @@
    ],
    "variant": "fs-town/stucco-support-angled-large",
    "mark": [
-    "grounded"
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -94394,7 +94401,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-angled-small",
    "hash": "df0ee7dba9",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "s",
    "wdh": [
     0.061,
@@ -94428,14 +94435,17 @@
     "fs",
     "wood-dark"
    ],
-   "variant": "fs-town/stucco-support-angled-large"
+   "variant": "fs-town/stucco-support-angled-large",
+   "mark": [
+    "centered"
+   ]
   },
   {
    "kit": "fs-town",
    "collection": "fs-modular",
    "name": "stucco-support-beam-a",
    "hash": "5867c1c711",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.1,
@@ -94469,7 +94479,8 @@
    ],
    "variant": "fs-town/stucco-support-beam-a",
    "mark": [
-    "grounded"
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -94477,7 +94488,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-beam-b",
    "hash": "b6b23ad2c1",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.1,
@@ -94511,7 +94522,8 @@
    ],
    "variant": "fs-town/stucco-support-beam-a",
    "mark": [
-    "grounded"
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -94519,7 +94531,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-beam-c",
    "hash": "32d74ddf81",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.1,
@@ -94553,7 +94565,8 @@
    ],
    "variant": "fs-town/stucco-support-beam-a",
    "mark": [
-    "grounded"
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -168590,7 +168603,7 @@
    "collection": "kay-play",
    "name": "bracing-large",
    "hash": "c7c3f3626a",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "s",
    "wdh": [
     0.3,
@@ -168626,14 +168639,21 @@
     "kay",
     "metal-iron-dark"
    ],
-   "variant": "kay-platformer/bracing-large"
+   "variant": "kay-platformer/bracing-large",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0195 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "kay-platformer",
    "collection": "kay-play",
    "name": "bracing-medium",
    "hash": "1cf85417d8",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "s",
    "wdh": [
     0.18,
@@ -168669,14 +168689,21 @@
     "kay",
     "metal-iron-dark"
    ],
-   "variant": "kay-platformer/bracing-large"
+   "variant": "kay-platformer/bracing-large",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0195 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "kay-platformer",
    "collection": "kay-play",
    "name": "bracing-small",
    "hash": "ac207c8faf",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "s",
    "wdh": [
     0.06,
@@ -168711,6 +168738,13 @@
     "comp",
     "kay",
     "metal-iron-dark"
+   ],
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0243 wants min 0.026"
+    }
    ]
   },
   {
@@ -170929,7 +170963,7 @@
    "collection": "kay-play",
    "name": "strut-horizontal",
    "hash": "37f5fcbbf8",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.6,
@@ -344443,7 +344477,7 @@
    "kit": "quat-cyberpunk",
    "name": "support-short",
    "hash": "f7d2bf70fd",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.444,
@@ -344484,7 +344518,7 @@
    "kit": "quat-cyberpunk",
    "name": "support",
    "hash": "49f004e2e8",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     0.358,
@@ -363051,7 +363085,7 @@
    "kit": "quat-megakit",
    "name": "column-metal-support-curve",
    "hash": "dfd259f51e",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     1.118,
@@ -363094,7 +363128,7 @@
    "kit": "quat-megakit",
    "name": "column-metal-support",
    "hash": "75225f12fe",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components",
    "size": "m",
    "wdh": [
     1,
