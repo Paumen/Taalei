@@ -55,7 +55,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 | `D02` | tri budget | `tpu`: tris per unit of footprint × height, each floored so a small model is not read as dense |
 | `D04` | variant group | models that read as one thing; `main` is the one shown |
 | `D05` | longest | an object's largest extent |
-| `D06` | grid part | `kind:building-structure-wall-unit \| kind:building-structure-roof-unit \| kind:build-frame \| kind:build-gate-gateway \| kind:building-structure-doorway \| kind:build-corridor \| kind:building-structure-floor \| kind:build-pillar \| kind:build-stairs \| kind:build-platform-deck \| kind:build-platform \| kind:build-ramp` |
+| `D06` | grid part | `kind:building-structure-wall-unit \| kind:building-structure-roof-unit \| kind:build-frame \| kind:build-gate-gateway \| kind:building-structure-doorway \| kind:build-corridor \| kind:building-structure-floor \| kind:build-pillar \| kind:building-structure-stairs \| kind:build-platform-deck \| kind:build-platform \| kind:build-ramp` |
 
 **Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. Three exceptions, each set by a tool in `tools/import`:
 
@@ -306,7 +306,7 @@ Checked by eye. Each row names a noun the catalogue does not record, a `part:` t
 | `B60` `B62` | the trees of `B59` and `B61` | trunk; for `B62` also branch | UV 0.80 where the foliage starts to 0.20 at the base |
 | `B63` | `kind:env-terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
 | `B64` `B65` `B66` | `kind:build-finished`; `kind:building-structure-wall \| kind:infra-barrier-wall`; `kind:infra-vehicle & !kind:infra-vehicle-part` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
-| `B67` `B68` `B69` | `kind:building-structure-roof`; `kind:infra-barrier-fence`; `kind:building-fixed-door \| kind:build-frame \| kind:build-pillar \| kind:build-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
+| `B67` `B68` `B69` | `kind:building-structure-roof`; `kind:infra-barrier-fence`; `kind:building-fixed-door \| kind:build-frame \| kind:build-pillar \| kind:building-structure-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
 | `B70` `B74` | `kind:env-living-flora & !kind:env-living-flora-tree & !kind:env-living-fauna-coral`; `kind:env-living-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
 | `B71` | `kind:env-living-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
 | `B72` | as `B71` | stem | dark under the cap to light at the base |

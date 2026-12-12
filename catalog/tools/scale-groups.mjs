@@ -52,7 +52,7 @@ const SCALE_TABS = [
   },
   { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['build', 'infra', 'gear-machine', 'build-road', 'build-path', 'build-track', 'build-bridge', 'build-finished-structure-mine', 'resource-material-component-pipe', 'gear-leisure-playground', 'gear-leisure-skatepark', 'building-fixed-heating', 'building-fixed-stove',
     'decor-sign', 'decor-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'building-structure-fireplace'] },
-  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['build-chimney', 'building-structure-window', 'build-pillar', 'build-corridor', 'build-puzzle', 'build-module', 'build-ramp', 'building-fixed-door', 'build-gate', 'building-structure-floor', 'building-structure-roof', 'building-structure-wall', 'build-rampart', 'build-arch', 'building-structure-doorway', 'build-frame', 'build-stairs', 'build-ladder', 'build-platform'] },
+  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['build-chimney', 'building-structure-window', 'build-pillar', 'build-corridor', 'build-puzzle', 'build-module', 'build-ramp', 'building-fixed-door', 'build-gate', 'building-structure-floor', 'building-structure-roof', 'building-structure-wall', 'build-rampart', 'build-arch', 'building-structure-doorway', 'build-frame', 'building-structure-stairs', 'build-ladder', 'build-platform'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
 ];

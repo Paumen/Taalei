@@ -1100,34 +1100,6 @@
    "v": "1e0aadf95c",
    "f": "67a4d39bfa"
   },
-  "build-stairs": {
-   "cols": 6,
-   "rows": 6,
-   "key": "8c666b4efb",
-   "v": "7b7fb97266",
-   "f": "8ecc369904"
-  },
-  "build-stairs-curved": {
-   "cols": 3,
-   "rows": 2,
-   "key": "1d7861c08f",
-   "v": "9e046b7a6d",
-   "f": "8f5ed7ffaf"
-  },
-  "build-stairs-open": {
-   "cols": 6,
-   "rows": 5,
-   "key": "24a75a6017",
-   "v": "30eef5c884",
-   "f": "bdfa417646"
-  },
-  "build-stairs-step": {
-   "cols": 6,
-   "rows": 5,
-   "key": "a3f03ced0f",
-   "v": "505f0ead80",
-   "f": "e2533f96b5"
-  },
   "build-towelrail": {
    "cols": 3,
    "rows": 3,
@@ -1435,6 +1407,34 @@
    "key": "defaa98cc8",
    "v": "27cb622823",
    "f": "e2a4159d15"
+  },
+  "building-structure-stairs": {
+   "cols": 6,
+   "rows": 6,
+   "key": "8c666b4efb",
+   "v": "7b7fb97266",
+   "f": "8ecc369904"
+  },
+  "building-structure-stairs-curved": {
+   "cols": 3,
+   "rows": 2,
+   "key": "1d7861c08f",
+   "v": "9e046b7a6d",
+   "f": "8f5ed7ffaf"
+  },
+  "building-structure-stairs-open": {
+   "cols": 6,
+   "rows": 5,
+   "key": "24a75a6017",
+   "v": "30eef5c884",
+   "f": "bdfa417646"
+  },
+  "building-structure-stairs-step": {
+   "cols": 6,
+   "rows": 5,
+   "key": "a3f03ced0f",
+   "v": "505f0ead80",
+   "f": "e2533f96b5"
   },
   "building-structure-wall": {
    "cols": 2,
@@ -5273,7 +5273,7 @@
   },
   "avra-nature/steps-dirt": {
    "glb": "ba6e7b9527",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 0
   },
   "avra-nature/stream-rock": {
@@ -6183,7 +6183,7 @@
   },
   "dungeon/stair": {
    "glb": "a8de2924aa",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 0
   },
   "dungeon/trap-001": {
@@ -6508,7 +6508,7 @@
   },
   "emace-village/cobble-stairs": {
    "glb": "9e3bdcc659",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 1
   },
   "emace-village/corner-shelf": {
@@ -6963,12 +6963,12 @@
   },
   "emace-village/stairs-walled": {
    "glb": "e31821c99a",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 0
   },
   "emace-village/step": {
    "glb": "2357c86a0d",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 2
   },
   "emace-village/stone-flat-a": {
@@ -8333,12 +8333,12 @@
   },
   "fs-house/stairs": {
    "glb": "c0b68cd44d",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 3
   },
   "fs-house/stairs-curved": {
    "glb": "958be5e47e",
-   "kind": "build-stairs-curved",
+   "kind": "building-structure-stairs-curved",
    "at": 0
   },
   "fs-house/stool-kitchen-bar": {
@@ -8758,7 +8758,7 @@
   },
   "fs-temple/puzzle-steps-conduit": {
    "glb": "de94e33a6f",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 1
   },
   "fs-temple/puzzle-track-button-corner": {
@@ -9048,17 +9048,17 @@
   },
   "fs-temple/stairs-steps-curved": {
    "glb": "2dba9a80c2",
-   "kind": "build-stairs-curved",
+   "kind": "building-structure-stairs-curved",
    "at": 1
   },
   "fs-temple/stairs-steps-straight": {
    "glb": "4d8502c3eb",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 2
   },
   "fs-temple/tower-bottom": {
    "glb": "b1f5a3a5c5",
-   "kind": "build-stairs-curved",
+   "kind": "building-structure-stairs-curved",
    "at": 2
   },
   "fs-temple/tower-parapet-braced-crowned": {
@@ -9073,7 +9073,7 @@
   },
   "fs-temple/tower-steps": {
    "glb": "6e2300a741",
-   "kind": "build-stairs-curved",
+   "kind": "building-structure-stairs-curved",
    "at": 3
   },
   "fs-temple/tower-wall-normal-plain": {
@@ -9328,7 +9328,7 @@
   },
   "fs-terrain/beach-prop-docks-steps": {
    "glb": "64d70fb2c0",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 1
   },
   "fs-terrain/beach-prop-docks-straight": {
@@ -10143,17 +10143,17 @@
   },
   "fs-town/stone-steps": {
    "glb": "a97e3f7709",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 4
   },
   "fs-town/stone-steps-side-a": {
    "glb": "8d71724651",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 5
   },
   "fs-town/stone-steps-side-b": {
    "glb": "af2eec02ac",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 6
   },
   "fs-town/stone-stucco-doorway-wide-tall-a": {
@@ -10478,12 +10478,12 @@
   },
   "fs-town/wood-steps": {
    "glb": "36dd0556eb",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 7
   },
   "fs-town/wood-steps-stucco": {
    "glb": "e4d188fb0b",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 8
   },
   "household/alarm-clock": {
@@ -14513,7 +14513,7 @@
   },
   "kay-dun-1/scaffold-stairs": {
    "glb": "9b9027d587",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 2
   },
   "kay-dun-1/shield-common": {
@@ -15043,42 +15043,42 @@
   },
   "kay-dun-2/stairs": {
    "glb": "6a1ca9c815",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 3
   },
   "kay-dun-2/stairs-long": {
    "glb": "6a92739be9",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 4
   },
   "kay-dun-2/stairs-narrow": {
    "glb": "28a23def4c",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 5
   },
   "kay-dun-2/stairs-wall-left": {
    "glb": "0e55ec9e82",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 6
   },
   "kay-dun-2/stairs-wall-right": {
    "glb": "1e88f0743d",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 7
   },
   "kay-dun-2/stairs-walled": {
    "glb": "e76c539841",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 8
   },
   "kay-dun-2/stairs-wide": {
    "glb": "7bf5979aaf",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 9
   },
   "kay-dun-2/stairs-wood": {
    "glb": "e3701a2bef",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 3
   },
   "kay-dun-2/stairs-wood-decorated": {
@@ -20028,17 +20028,17 @@
   },
   "ken-arena/stairs": {
    "glb": "81215570a1",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 9
   },
   "ken-arena/stairs-corner": {
    "glb": "aaa9df27ba",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 10
   },
   "ken-arena/stairs-corner-inner": {
    "glb": "d85e861b45",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 11
   },
   "ken-arena/statue": {
@@ -20573,12 +20573,12 @@
   },
   "ken-castle/stairs-stone": {
    "glb": "3ae04a5f35",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 10
   },
   "ken-castle/stairs-stone-square": {
    "glb": "2d3aeb3539",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 11
   },
   "ken-castle/tower-base": {
@@ -20968,12 +20968,12 @@
   },
   "ken-factory/catwalk-stairs": {
    "glb": "14131cccea",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 4
   },
   "ken-factory/catwalk-stairs-loop": {
    "glb": "7838ed360d",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 5
   },
   "ken-factory/catwalk-straight": {
@@ -22633,22 +22633,22 @@
   },
   "ken-furniture/stairs": {
    "glb": "cda7f1f471",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 12
   },
   "ken-furniture/stairs-corner": {
    "glb": "4b15701ca9",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 13
   },
   "ken-furniture/stairs-open": {
    "glb": "568dadbcd3",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 6
   },
   "ken-furniture/stairs-open-single": {
    "glb": "b4534fc134",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 7
   },
   "ken-furniture/stool-bar": {
@@ -23728,7 +23728,7 @@
   },
   "ken-mini-dun/stairs": {
    "glb": "1f6b3d420b",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 14
   },
   "ken-mini-dun/stones": {
@@ -25013,17 +25013,17 @@
   },
   "ken-proto/stairs-diagonal": {
    "glb": "c9b67eb2f8",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 15
   },
   "ken-proto/stairs-diagonal-small": {
    "glb": "0c9e1d76c3",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 16
   },
   "ken-proto/stairs-small": {
    "glb": "45d1061fdf",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 17
   },
   "ken-proto/target-a-round": {
@@ -25833,7 +25833,7 @@
   },
   "ken-skate/steps": {
    "glb": "c03f658317",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 12
   },
   "ken-skate/steps-rail": {
@@ -26253,17 +26253,17 @@
   },
   "ken-space/stairs": {
    "glb": "ab5d172f11",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 8
   },
   "ken-space/stairs-corner": {
    "glb": "eae8e3bf3f",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 9
   },
   "ken-space/stairs-short": {
    "glb": "428c4def19",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 10
   },
   "ken-space/structure": {
@@ -26488,17 +26488,17 @@
   },
   "ken-station/stairs": {
    "glb": "4afca5aae7",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 13
   },
   "ken-station/stairs-corner": {
    "glb": "4b01572ce6",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 14
   },
   "ken-station/stairs-corner-inner": {
    "glb": "b94c9510c5",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 15
   },
   "ken-station/stairs-handrail": {
@@ -26518,27 +26518,27 @@
   },
   "ken-station/stairs-small-corner": {
    "glb": "21b8eef658",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 16
   },
   "ken-station/stairs-small-corner-inner": {
    "glb": "cd33369094",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 17
   },
   "ken-station/stairs-small-edge-handrail": {
    "glb": "2e8beb0b43",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 18
   },
   "ken-station/stairs-small-edges": {
    "glb": "e6a16f405f",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 19
   },
   "ken-station/stairs-small-edges-handrail": {
    "glb": "66225ae97b",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 20
   },
   "ken-station/structure": {
@@ -27403,47 +27403,47 @@
   },
   "ken-town/stairs-full": {
    "glb": "4ce7568cd3",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 21
   },
   "ken-town/stairs-full-corner-inner": {
    "glb": "2f54246148",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 22
   },
   "ken-town/stairs-full-corner-outer": {
    "glb": "06bf61f9fd",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 23
   },
   "ken-town/stairs-stone-corner": {
    "glb": "b8be0cebd2",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 18
   },
   "ken-town/stairs-stone-round": {
    "glb": "47bfcc9f61",
-   "kind": "build-stairs-curved",
+   "kind": "building-structure-stairs-curved",
    "at": 4
   },
   "ken-town/stairs-wide-wood": {
    "glb": "8fabc19194",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 11
   },
   "ken-town/stairs-wide-wood-handrail": {
    "glb": "c005c9e594",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 12
   },
   "ken-town/stairs-wood": {
    "glb": "e516d0a83f",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 13
   },
   "ken-town/stairs-wood-handrail": {
    "glb": "6c186ab46c",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 14
   },
   "ken-town/stall": {
@@ -29938,7 +29938,7 @@
   },
   "lpa-west/big-staircase-a": {
    "glb": "aac93fb33a",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 19
   },
   "lpa-west/bottle-a": {
@@ -30018,17 +30018,17 @@
   },
   "lpa-west/corner-staircase-a": {
    "glb": "d1ff05bd1b",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 20
   },
   "lpa-west/corner-staircase-b": {
    "glb": "99afd04449",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 21
   },
   "lpa-west/corner-stairs": {
    "glb": "77545ba2d4",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 15
   },
   "lpa-west/crate": {
@@ -30363,7 +30363,7 @@
   },
   "lpa-west/small-stairs": {
    "glb": "47aa0d634e",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 24
   },
   "lpa-west/small-wall-a": {
@@ -30393,32 +30393,32 @@
   },
   "lpa-west/staircase-a": {
    "glb": "f43fd769d4",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 22
   },
   "lpa-west/staircase-b": {
    "glb": "d1432ab095",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 23
   },
   "lpa-west/stairs-a": {
    "glb": "4aa15de57c",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 16
   },
   "lpa-west/stairs-b": {
    "glb": "0cf39cf2f8",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 17
   },
   "lpa-west/stairs-c": {
    "glb": "78e6b98056",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 18
   },
   "lpa-west/stairs-d": {
    "glb": "d426b386b6",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 19
   },
   "lpa-west/table-a": {
@@ -32353,7 +32353,7 @@
   },
   "m3-base/industrial-staircase-01": {
    "glb": "3fad43017b",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 20
   },
   "m3-base/ingot": {
@@ -35338,7 +35338,7 @@
   },
   "medieval-forge/stairs": {
    "glb": "5e6bc8d4b5",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 24
   },
   "medieval-forge/stone-bridge": {
@@ -36143,7 +36143,7 @@
   },
   "pm-store/stairs": {
    "glb": "04c7e2a8e3",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 25
   },
   "pm-store/star": {
@@ -37183,17 +37183,17 @@
   },
   "quat-dun-1/stairs-modular": {
    "glb": "a21577751e",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 25
   },
   "quat-dun-1/stairs-side-cover": {
    "glb": "f10b3a0afa",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 26
   },
   "quat-dun-1/stairs-side-cover-wall": {
    "glb": "dd10e1aa1b",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 27
   },
   "quat-dun-1/trapdoor": {
@@ -37608,7 +37608,7 @@
   },
   "quat-fishing/dock-stairs": {
    "glb": "a8ebf4ce18",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 21
   },
   "quat-fishing/dock-wide": {
@@ -39168,22 +39168,22 @@
   },
   "quat-megakit/platform-stairs-2": {
    "glb": "1d04cf0bad",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 28
   },
   "quat-megakit/platform-stairs-4": {
    "glb": "47f1233670",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 29
   },
   "quat-megakit/platform-stairs-4-wide": {
    "glb": "8be6ca8a61",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 30
   },
   "quat-megakit/platform-stairs-4-wide-tall": {
    "glb": "b40574d1be",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 31
   },
   "quat-megakit/platform-window-thin": {
@@ -41038,12 +41038,12 @@
   },
   "quat-ruins/stairs": {
    "glb": "bd3a60fef7",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 32
   },
   "quat-ruins/stairs-2": {
    "glb": "45b20967f5",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 33
   },
   "quat-ruins/statue-fox": {
@@ -41833,7 +41833,7 @@
   },
   "quat-space/stairs": {
    "glb": "126befd72b",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 22
   },
   "quat-space/tree-light-a": {
@@ -43348,7 +43348,7 @@
   },
   "rgp-asia/stairs": {
    "glb": "f7647f6c6e",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 23
   },
   "rgp-asia/stepping-stone-a": {
@@ -44328,12 +44328,12 @@
   },
   "rgp-medieval/stairs-stone": {
    "glb": "b6e701835c",
-   "kind": "build-stairs",
+   "kind": "building-structure-stairs",
    "at": 34
   },
   "rgp-medieval/stairs-wood": {
    "glb": "c25c4bad9f",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 24
   },
   "rgp-medieval/stakes-a": {
@@ -47763,7 +47763,7 @@
   },
   "taalei-kit/boarding-stairs-wooden": {
    "glb": "6434094c4f",
-   "kind": "build-stairs-open",
+   "kind": "building-structure-stairs-open",
    "at": 25
   },
   "taalei-kit/boombox": {
@@ -49668,7 +49668,7 @@
   },
   "wizp-asia/steps-stone": {
    "glb": "dddc49ddbb",
-   "kind": "build-stairs-step",
+   "kind": "building-structure-stairs-step",
    "at": 26
   },
   "wizp-asia/stone-lantern": {
