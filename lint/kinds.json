@@ -1893,7 +1893,11 @@
          "band.special-organic": [
           "tan"
          ],
-         "nouns": [],
+         "nouns": [
+          "i-beam",
+          "steel beam",
+          "metal twist"
+         ],
          "children": [
           {
            "id": "resource-materials-raw-metal-ingot",
@@ -1990,54 +1994,41 @@
           "hide roll",
           "pelt"
          ]
+        },
+        {
+         "id": "resource-materials-raw-plank",
+         "longest.min": 0.45,
+         "longest.max": 0.8,
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "thin.min": 0.005,
+         "nouns": [
+          "plank (stock)",
+          "board (loose)"
+         ]
+        },
+        {
+         "id": "resource-materials-raw-brick",
+         "longest.min": 0.2,
+         "longest.max": 0.45,
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "thin.min": 0.005,
+         "nouns": [
+          "brick (loose)",
+          "cut block",
+          "breeze block"
+         ]
         }
        ]
       },
       {
        "id": "resource-materials-components",
        "children": [
-        {
-         "id": "resource-materials-components-structural",
-         "longest.min": 0.5,
-         "longest.max": 0.8,
-         "thin.min": 0.005,
-         "nouns": [
-          "beam",
-          "i-beam",
-          "strut",
-          "bracing",
-          "support beam"
-         ],
-         "children": [
-          {
-           "id": "resource-materials-components-structural-plank",
-           "longest.min": 0.45,
-           "longest.max": 0.8,
-           "tpu.max": 5000,
-           "band.special-organic": [
-            "tan"
-           ],
-           "nouns": [
-            "plank (stock)",
-            "board (loose)"
-           ]
-          },
-          {
-           "id": "resource-materials-components-structural-brick",
-           "longest.min": 0.2,
-           "longest.max": 0.45,
-           "tpu.max": 5000,
-           "band.special-organic": [
-            "tan"
-           ],
-           "nouns": [
-            "brick (loose)",
-            "cut block",
-            "breeze block"
-           ]
-          }
-         ]
-        },
         {
          "id": "resource-materials-components-textile",
          "longest.min": 0.1,
@@ -2085,7 +2076,9 @@
           "handle",
           "latch",
           "dial",
-          "button (fitting)"
+          "button (fitting)",
+          "newel cap",
+          "finial"
          ],
          "children": [
           {
@@ -5356,7 +5349,12 @@
        "nouns": [
         "frame",
         "framework",
-        "structure (open)"
+        "structure (open)",
+        "beam",
+        "strut",
+        "bracing",
+        "support beam",
+        "truss"
        ],
        "children": [
         {

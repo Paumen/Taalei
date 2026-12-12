@@ -3444,7 +3444,7 @@
    },
    "kitCheck": {
     "factor": 0.96,
-    "kinds": 43
+    "kinds": 42
    }
   },
   {
@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 244
+    "kinds": 243
    }
   },
   {
@@ -5197,7 +5197,7 @@
    ],
    "kitCheck": {
     "factor": 1.04,
-    "kinds": 95
+    "kinds": 94
    }
   },
   {
@@ -27597,7 +27597,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 1291
+   "count": 1254
   },
   {
    "id": "resource-food",
@@ -28130,21 +28130,21 @@
    "name": "Materials",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 530
+   "count": 493
   },
   {
    "id": "resource-materials-raw",
    "name": "Raw",
    "type": "kind",
    "description": "Gathered material nobody has worked yet: ore, logs, hides, crops, rubble.",
-   "count": 95
+   "count": 167
   },
   {
    "id": "resource-materials-raw-metal",
    "name": "Metal",
    "type": "kind",
    "description": "nugget, ore lump",
-   "count": 35
+   "count": 46
   },
   {
    "id": "resource-materials-raw-metal-ingot",
@@ -28196,32 +28196,25 @@
    "count": 7
   },
   {
-   "id": "resource-materials-components",
-   "name": "Components",
-   "type": "kind",
-   "description": "Made pieces that go into something else.",
-   "count": 435
-  },
-  {
-   "id": "resource-materials-components-structural",
-   "name": "Structural",
-   "type": "kind",
-   "description": "Building stock: planks, bricks, beams, struts, supports.",
-   "count": 114
-  },
-  {
-   "id": "resource-materials-components-structural-plank",
+   "id": "resource-materials-raw-plank",
    "name": "Plank",
    "type": "kind",
    "description": "plank (stock), board (loose)",
-   "count": 29
+   "count": 30
   },
   {
-   "id": "resource-materials-components-structural-brick",
+   "id": "resource-materials-raw-brick",
    "name": "Brick",
    "type": "kind",
    "description": "brick (loose), cut block, breeze block, brick bond sample",
    "count": 31
+  },
+  {
+   "id": "resource-materials-components",
+   "name": "Components",
+   "type": "kind",
+   "description": "Made pieces that go into something else.",
+   "count": 326
   },
   {
    "id": "resource-materials-components-textile",
@@ -28242,7 +28235,7 @@
    "name": "Hardware",
    "type": "kind",
    "description": "Fittings: knobs, handles, levers, latches, screws, hooks, chains.",
-   "count": 64
+   "count": 68
   },
   {
    "id": "resource-materials-components-hardware-chain",
@@ -28270,7 +28263,7 @@
    "name": "Plumbing",
    "type": "kind",
    "description": "Pipes, taps, valves, drains.",
-   "count": 55
+   "count": 56
   },
   {
    "id": "resource-materials-components-plumbing-pipe",
@@ -28291,7 +28284,7 @@
    "name": "Grate",
    "type": "kind",
    "description": "Grates, vents and drain covers.",
-   "count": 7
+   "count": 8
   },
   {
    "id": "resource-materials-components-plumbing-tap",
@@ -29645,7 +29638,7 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 2728
+   "count": 2763
   },
   {
    "id": "build-finished",
@@ -29899,7 +29892,7 @@
    "name": "Prefab",
    "type": "kind",
    "description": "Building pieces that snap together: walls, floors, roofs, doors, stairs, roads, bridges, pipes.",
-   "count": 1367,
+   "count": 1402,
    "color": "#a8762a"
   },
   {
@@ -30012,7 +30005,7 @@
    "name": "Roof",
    "type": "kind",
    "description": "roof, gable",
-   "count": 70
+   "count": 77
   },
   {
    "id": "build-prefab-roof-unit",
@@ -30026,7 +30019,7 @@
    "name": "Trim",
    "type": "kind",
    "description": "Single tile or edge strip laid on a roof: roof tile, ridge tile, roof ridge, roof rake.",
-   "count": 2
+   "count": 9
   },
   {
    "id": "build-prefab-roof-tower",
@@ -30096,14 +30089,14 @@
    "name": "Pillar",
    "type": "kind",
    "description": "Upright pillar or column.",
-   "count": 97
+   "count": 108
   },
   {
    "id": "build-prefab-frame",
    "name": "Frame",
    "type": "kind",
    "description": "frame, framework, scaffold, structure (open)",
-   "count": 84
+   "count": 101
   },
   {
    "id": "build-prefab-frame-scaffold",
@@ -30687,7 +30680,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 738
+   "count": 740
   },
   {
    "id": "infra-barrier",
@@ -30828,7 +30821,7 @@
    "name": "Vehicle",
    "type": "kind",
    "description": "saddle",
-   "count": 286,
+   "count": 288,
    "color": "#5a7a9c"
   },
   {
@@ -30836,14 +30829,14 @@
    "name": "Watercraft",
    "type": "kind",
    "description": "jetski, jet ski, submarine",
-   "count": 71
+   "count": 73
   },
   {
    "id": "infra-vehicle-watercraft-ship",
    "name": "Ship",
    "type": "kind",
    "description": "ship, galleon, longship, hull (ship)",
-   "count": 21
+   "count": 23
   },
   {
    "id": "infra-vehicle-watercraft-boat",
@@ -33457,16 +33450,15 @@
   "resource-materials-components-plumbing",
   "resource-materials-components-plumbing-hydrant",
   "resource-materials-components-plumbing-pipe",
-  "resource-materials-components-structural",
-  "resource-materials-components-structural-brick",
-  "resource-materials-components-structural-plank",
   "resource-materials-components-textile",
   "resource-materials-components-textile-rope",
+  "resource-materials-raw-brick",
   "resource-materials-raw-crop-hay",
   "resource-materials-raw-crop-wheat",
   "resource-materials-raw-hide",
   "resource-materials-raw-log",
   "resource-materials-raw-metal-ingot",
+  "resource-materials-raw-plank",
   "sym"
  ],
  "limits": {
@@ -36916,23 +36908,6 @@
    "longest.min": 0.4,
    "longest.max": 0.7
   },
-  "resource-materials-components-structural": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 0.8
-  },
-  "resource-materials-components-structural-brick": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.45,
-   "tpu.max": 5000
-  },
-  "resource-materials-components-structural-plank": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
   "resource-materials-components-textile": {
    "high.max": 8,
    "longest.min": 0.1,
@@ -36948,6 +36923,12 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
+  },
+  "resource-materials-raw-brick": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.45,
+   "tpu.max": 5000
   },
   "resource-materials-raw-crop-hay": {
    "high.max": 8,
@@ -36973,6 +36954,12 @@
    "longest.max": 0.6,
    "tpu.max": 5000
   },
+  "resource-materials-raw-metal": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
   "resource-materials-raw-metal-ingot": {
    "high.max": 8,
    "longest.min": 0.2,
@@ -36983,6 +36970,12 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30,
+   "tpu.max": 5000
+  },
+  "resource-materials-raw-plank": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.8,
    "tpu.max": 5000
   },
   "set": {
@@ -59629,7 +59622,7 @@
    "collection": "emace",
    "name": "beam",
    "hash": "3a14f58ae7",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-plank",
    "size": "l",
    "wdh": [
     0.198,
@@ -61833,12 +61826,12 @@
     "skin"
    ],
    "variant": "emace-village/hide-light",
-   "thickRel": 0.3,
+   "thickRel": 0.28,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.3 wants min 0.5"
+     "text": "I01 thickRel 0.28 wants min 0.5"
     },
     {
      "level": "warning",
@@ -61887,12 +61880,12 @@
     "skin"
    ],
    "variant": "emace-village/hide-light",
-   "thickRel": 0.31,
+   "thickRel": 0.3,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.31 wants min 0.5"
+     "text": "I01 thickRel 0.3 wants min 0.5"
     },
     {
      "level": "warning",
@@ -63246,7 +63239,7 @@
    "collection": "emace",
    "name": "plank",
    "hash": "4521eea4ce",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.16,
@@ -83300,7 +83293,7 @@
     "stone-masonry-mid"
    ],
    "variant": "fs-temple/rubble-a",
-   "thickRel": 0.42
+   "thickRel": 0.4
   },
   {
    "kit": "fs-temple",
@@ -83342,7 +83335,7 @@
     "stone-masonry-mid"
    ],
    "variant": "fs-temple/rubble-a",
-   "thickRel": 0.55
+   "thickRel": 0.52
   },
   {
    "kit": "fs-temple",
@@ -90364,7 +90357,7 @@
    "collection": "fs-modular",
    "name": "canopy-beam-short",
    "hash": "4ea2481b87",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-pillar",
    "size": "m",
    "wdh": [
     0.061,
@@ -90398,17 +90391,14 @@
     "fs",
     "wood-light"
    ],
-   "variant": "fs-town/canopy-beam",
-   "mark": [
-    "centered"
-   ]
+   "variant": "fs-town/canopy-beam"
   },
   {
    "kit": "fs-town",
    "collection": "fs-modular",
    "name": "canopy-beam",
    "hash": "ae7b92025e",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-pillar",
    "size": "m",
    "wdh": [
     0.061,
@@ -90442,10 +90432,7 @@
     "fs",
     "wood-light"
    ],
-   "variant": "fs-town/canopy-beam",
-   "mark": [
-    "centered"
-   ]
+   "variant": "fs-town/canopy-beam"
   },
   {
    "kit": "fs-town",
@@ -91846,7 +91833,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-concave",
    "hash": "48f2e1aea5",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-roof-trim",
    "size": "m",
    "wdh": [
     0.5,
@@ -91881,8 +91868,7 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded",
-    "centered"
+    "grounded"
    ]
   },
   {
@@ -91890,7 +91876,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-convex",
    "hash": "1b41314b09",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-roof-trim",
    "size": "m",
    "wdh": [
     0.5,
@@ -91925,8 +91911,7 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded",
-    "centered"
+    "grounded"
    ]
   },
   {
@@ -91934,7 +91919,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-eave",
    "hash": "87b2802d84",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-roof-trim",
    "size": "s",
    "wdh": [
     0.173,
@@ -91969,8 +91954,7 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded",
-    "centered"
+    "grounded"
    ]
   },
   {
@@ -91978,7 +91962,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-straight",
    "hash": "c7d0ee63cd",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-roof-trim",
    "size": "m",
    "wdh": [
     0.5,
@@ -92014,8 +91998,7 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded",
-    "centered"
+    "grounded"
    ]
   },
   {
@@ -92023,7 +92006,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-ridge-end",
    "hash": "342a9d39ce",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-roof-trim",
    "size": "m",
    "wdh": [
     0.75,
@@ -92058,8 +92041,7 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded",
-    "centered"
+    "grounded"
    ]
   },
   {
@@ -92067,7 +92049,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-ridge",
    "hash": "79db66782e",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-roof-trim",
    "size": "m",
    "wdh": [
     0.5,
@@ -92102,8 +92084,7 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded",
-    "centered"
+    "grounded"
    ]
   },
   {
@@ -93222,7 +93203,7 @@
    "collection": "fs-modular",
    "name": "stone-curb-a",
    "hash": "d993fdd6b4",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.371,
@@ -93263,7 +93244,7 @@
    "collection": "fs-modular",
    "name": "stone-curb-b",
    "hash": "f442c502dd",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.371,
@@ -93304,7 +93285,7 @@
    "collection": "fs-modular",
    "name": "stone-curb-c",
    "hash": "e8110c2ee4",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.371,
@@ -93345,7 +93326,7 @@
    "collection": "fs-modular",
    "name": "stone-curb-d",
    "hash": "c7ae968886",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.371,
@@ -94287,7 +94268,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-angled-large",
    "hash": "c7d8fc305a",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.061,
@@ -94322,8 +94303,7 @@
    ],
    "variant": "fs-town/stucco-support-angled-large",
    "mark": [
-    "grounded",
-    "centered"
+    "grounded"
    ]
   },
   {
@@ -94331,7 +94311,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-angled-low",
    "hash": "aa38b6addf",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.061,
@@ -94366,8 +94346,7 @@
    ],
    "variant": "fs-town/stucco-support-angled-large",
    "mark": [
-    "grounded",
-    "centered"
+    "grounded"
    ]
   },
   {
@@ -94375,7 +94354,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-angled-small",
    "hash": "df0ee7dba9",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "s",
    "wdh": [
     0.061,
@@ -94409,17 +94388,14 @@
     "fs",
     "wood-dark"
    ],
-   "variant": "fs-town/stucco-support-angled-large",
-   "mark": [
-    "centered"
-   ]
+   "variant": "fs-town/stucco-support-angled-large"
   },
   {
    "kit": "fs-town",
    "collection": "fs-modular",
    "name": "stucco-support-beam-a",
    "hash": "5867c1c711",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.1,
@@ -94453,8 +94429,7 @@
    ],
    "variant": "fs-town/stucco-support-beam-a",
    "mark": [
-    "grounded",
-    "centered"
+    "grounded"
    ]
   },
   {
@@ -94462,7 +94437,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-beam-b",
    "hash": "b6b23ad2c1",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.1,
@@ -94496,8 +94471,7 @@
    ],
    "variant": "fs-town/stucco-support-beam-a",
    "mark": [
-    "grounded",
-    "centered"
+    "grounded"
    ]
   },
   {
@@ -94505,7 +94479,7 @@
    "collection": "fs-modular",
    "name": "stucco-support-beam-c",
    "hash": "32d74ddf81",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.1,
@@ -94539,8 +94513,7 @@
    ],
    "variant": "fs-town/stucco-support-beam-a",
    "mark": [
-    "grounded",
-    "centered"
+    "grounded"
    ]
   },
   {
@@ -130346,7 +130319,7 @@
    "kit": "kay-dun-1",
    "name": "bricks",
    "hash": "e4972b9375",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "m",
    "wdh": [
     0.546,
@@ -131533,7 +131506,7 @@
    "kit": "kay-dun-1",
    "name": "floor-decoration-shattered-bricks",
    "hash": "cbf01abb19",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "m",
    "wdh": [
     0.5,
@@ -131573,7 +131546,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.5 over max 0.45 (resource-materials-components-structural-brick)"
+     "text": "longest 0.5 over max 0.45 (resource-materials-raw-brick)"
     },
     {
      "level": "warning",
@@ -132102,7 +132075,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.09
+   "thickRel": 1.1
   },
   {
    "kit": "kay-dun-1",
@@ -137794,7 +137767,7 @@
     "scale-small",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.09
+   "thickRel": 1.1
   },
   {
    "kit": "kay-dun-2",
@@ -159900,7 +159873,7 @@
    "collection": "kay-strategy",
    "name": "stone-blocks",
    "hash": "d04bde8882",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "m",
    "wdh": [
     0.759,
@@ -163749,7 +163722,7 @@
    "collection": "kay-play",
    "name": "barrier-floor",
    "hash": "4f7b621784",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-components-plumbing-grate",
    "size": "m",
    "wdh": [
     0.49,
@@ -168577,7 +168550,7 @@
    "collection": "kay-play",
    "name": "bracing-large",
    "hash": "c7c3f3626a",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "s",
    "wdh": [
     0.3,
@@ -168620,7 +168593,7 @@
    "collection": "kay-play",
    "name": "bracing-medium",
    "hash": "1cf85417d8",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "s",
    "wdh": [
     0.18,
@@ -168663,7 +168636,7 @@
    "collection": "kay-play",
    "name": "bracing-small",
    "hash": "ac207c8faf",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "s",
    "wdh": [
     0.06,
@@ -169109,7 +169082,7 @@
    "collection": "kay-play",
    "name": "frame-a",
    "hash": "9cf7135443",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.6,
@@ -169150,7 +169123,7 @@
    "collection": "kay-play",
    "name": "frame-b",
    "hash": "3544cad7a9",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.6,
@@ -169192,7 +169165,7 @@
    "collection": "kay-play",
    "name": "frame-c",
    "hash": "a29904982e",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.548,
@@ -169855,7 +169828,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-platformer/pillar-1x1x4",
-   "thickRel": 0.87,
+   "thickRel": 0.88,
    "lint": [
     {
      "level": "warning",
@@ -170916,7 +170889,7 @@
    "collection": "kay-play",
    "name": "strut-horizontal",
    "hash": "37f5fcbbf8",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.6,
@@ -174145,12 +174118,12 @@
     "wood-light"
    ],
    "variant": "kay-resources/pallet-wood-covered-a",
-   "thickRel": 0.36,
+   "thickRel": 0.34,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.36 wants min 0.5"
+     "text": "I01 thickRel 0.34 wants min 0.5"
     },
     {
      "level": "warning",
@@ -174202,12 +174175,12 @@
     "wood-light"
    ],
    "variant": "kay-resources/pallet-wood-covered-a",
-   "thickRel": 0.36,
+   "thickRel": 0.34,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.36 wants min 0.5"
+     "text": "I01 thickRel 0.34 wants min 0.5"
     },
     {
      "level": "warning",
@@ -174450,7 +174423,7 @@
    "collection": "kay-rpg",
    "name": "stone-brick",
    "hash": "e7b8c2da85",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.136,
@@ -174490,7 +174463,7 @@
    "collection": "kay-rpg",
    "name": "stone-bricks-stack-large",
    "hash": "49e77bb52f",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.456,
@@ -174534,7 +174507,7 @@
    "collection": "kay-rpg",
    "name": "stone-bricks-stack-medium",
    "hash": "c3c2737eeb",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.456,
@@ -174578,7 +174551,7 @@
    "collection": "kay-rpg",
    "name": "stone-bricks-stack-small",
    "hash": "98f27a3ebf",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.314,
@@ -175090,7 +175063,7 @@
    "collection": "kay-rpg",
    "name": "wood-plank-a",
    "hash": "89216c1491",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "s",
    "wdh": [
     0.121,
@@ -175131,7 +175104,7 @@
    "collection": "kay-rpg",
    "name": "wood-plank-b",
    "hash": "c085db34ff",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "s",
    "wdh": [
     0.121,
@@ -175172,7 +175145,7 @@
    "collection": "kay-rpg",
    "name": "wood-plank-c",
    "hash": "64fd271c3d",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "s",
    "wdh": [
     0.121,
@@ -175213,7 +175186,7 @@
    "collection": "kay-rpg",
    "name": "wood-planks-stack-large",
    "hash": "8ccc2607b3",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.505,
@@ -175255,7 +175228,7 @@
    "collection": "kay-rpg",
    "name": "wood-planks-stack-medium",
    "hash": "9e0d5496c8",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.505,
@@ -175297,7 +175270,7 @@
    "collection": "kay-rpg",
    "name": "wood-planks-stack-small",
    "hash": "b6ae8d3581",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "s",
    "wdh": [
     0.256,
@@ -187158,7 +187131,7 @@
    "collection": "ken-mini",
    "name": "bricks",
    "hash": "b40483e11b",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "m",
    "wdh": [
     0.924,
@@ -187234,7 +187207,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-arena/column",
-   "thickRel": 0.73
+   "thickRel": 0.74
   },
   {
    "kit": "ken-arena",
@@ -200494,7 +200467,7 @@
    "kit": "ken-factory",
    "name": "structure-high",
    "hash": "c275386511",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-pillar",
    "size": "m",
    "wdh": [
     0.136,
@@ -200539,7 +200512,7 @@
    "kit": "ken-factory",
    "name": "structure-medium",
    "hash": "82d1dffae9",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-pillar",
    "size": "m",
    "wdh": [
     0.136,
@@ -200585,7 +200558,7 @@
    "kit": "ken-factory",
    "name": "structure-short",
    "hash": "dcf87a58b0",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-pillar",
    "size": "m",
    "wdh": [
     0.136,
@@ -200630,7 +200603,7 @@
    "kit": "ken-factory",
    "name": "structure-tall",
    "hash": "d9a95cae9f",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-pillar",
    "size": "m",
    "wdh": [
     0.136,
@@ -200676,7 +200649,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-high",
    "hash": "9bd999e3d1",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-pillar",
    "size": "m",
    "wdh": [
     0.136,
@@ -200740,7 +200713,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-medium",
    "hash": "9dbd90ea5f",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-pillar",
    "size": "m",
    "wdh": [
     0.136,
@@ -200805,7 +200778,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-short",
    "hash": "a616250984",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-pillar",
    "size": "m",
    "wdh": [
     0.136,
@@ -200853,7 +200826,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-tall",
    "hash": "822907e7aa",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-pillar",
    "size": "m",
    "wdh": [
     0.136,
@@ -214179,7 +214152,7 @@
    "collection": "ken-village",
    "name": "debris-wood",
    "hash": "bae915e411",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "s",
    "wdh": [
     0.413,
@@ -214258,7 +214231,7 @@
     "ken",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.37
+   "thickRel": 0.35
   },
   {
    "kit": "ken-grave",
@@ -228604,7 +228577,7 @@
    "kit": "ken-pirate",
    "name": "mast-ropes",
    "hash": "9a579a7845",
-   "kind": "resource-materials-components-structural",
+   "kind": "infra-vehicle-watercraft-ship",
    "size": "l",
    "wdh": [
     1.316,
@@ -228649,13 +228622,20 @@
     "textile-rope",
     "wood-dark"
    ],
-   "variant": "ken-pirate/mast"
+   "variant": "ken-pirate/mast",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0066 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "ken-pirate",
    "name": "mast",
    "hash": "1e5863803b",
-   "kind": "resource-materials-components-structural",
+   "kind": "infra-vehicle-watercraft-ship",
    "size": "l",
    "wdh": [
     1.316,
@@ -228699,6 +228679,13 @@
    ],
    "specialBand": "6,1",
    "variant": "ken-pirate/mast",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0064 wants min 0.026"
+    }
+   ],
    "mark": [
     "centered"
    ]
@@ -229051,7 +229038,7 @@
    "kit": "ken-pirate",
    "name": "platform-planks",
    "hash": "543a49c8ad",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.568,
@@ -240983,7 +240970,7 @@
    "collection": "ken-mini",
    "name": "plank",
    "hash": "55ea66c620",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.17,
@@ -252369,7 +252356,7 @@
    "kit": "ken-survival",
    "name": "resource-planks",
    "hash": "9128cd736a",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.599,
@@ -255599,7 +255586,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-town/pillar-stone",
-   "thickRel": 1.47
+   "thickRel": 1.48
   },
   {
    "kit": "ken-town",
@@ -268574,7 +268561,7 @@
    "kit": "lpa-construction",
    "name": "brick",
    "hash": "11ad128b1d",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.375,
@@ -268614,7 +268601,7 @@
    "kit": "lpa-construction",
    "name": "bricks-pallet",
    "hash": "6120ff0346",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.475,
@@ -268660,7 +268647,7 @@
    "kit": "lpa-construction",
    "name": "bricks-pile",
    "hash": "be9481bf77",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "m",
    "wdh": [
     0.354,
@@ -268884,7 +268871,7 @@
    "kit": "lpa-construction",
    "name": "cinderblock",
    "hash": "ed38a4cf1e",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.31,
@@ -270228,7 +270215,7 @@
    "kit": "lpa-construction",
    "name": "plank-a",
    "hash": "992d717ed5",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.055,
@@ -270269,7 +270256,7 @@
    "kit": "lpa-construction",
    "name": "plank-b",
    "hash": "861e3fb043",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.319,
@@ -270310,7 +270297,7 @@
    "kit": "lpa-construction",
    "name": "plank-holder",
    "hash": "9bc8ad53d3",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.677,
@@ -271075,7 +271062,7 @@
    "kit": "lpa-construction",
    "name": "steel-a",
    "hash": "1b96063291",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-metal",
    "size": "m",
    "wdh": [
     0.519,
@@ -271110,13 +271097,13 @@
     "metal-steel"
    ],
    "variant": "lpa-construction/steel-a",
-   "thickRel": 1.78
+   "thickRel": 1.97
   },
   {
    "kit": "lpa-construction",
    "name": "steel-b",
    "hash": "0b38589111",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-metal",
    "size": "m",
    "wdh": [
     0.623,
@@ -271157,7 +271144,7 @@
    "kit": "lpa-construction",
    "name": "steel-holder",
    "hash": "503b25439c",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-metal",
    "size": "m",
    "wdh": [
     0.322,
@@ -271194,6 +271181,18 @@
     "metal-steel",
     "plural",
     "wood-dark"
+   ],
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minTube 0.0126 wants min 0.026"
+    },
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0115 wants min 0.026"
+    }
    ]
   },
   {
@@ -286299,7 +286298,7 @@
    "kit": "m3-base",
    "name": "180-twist",
    "hash": "29268d6400",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-metal",
    "size": "m",
    "wdh": [
     0.102,
@@ -286334,7 +286333,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/metal-twist-01",
-   "thickRel": 1.38
+   "thickRel": 1.53
   },
   {
    "kit": "m3-base",
@@ -286432,7 +286431,7 @@
    "kit": "m3-base",
    "name": "360-twist",
    "hash": "62ff6d7331",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-metal",
    "size": "m",
    "wdh": [
     0.096,
@@ -286467,7 +286466,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/metal-twist-01",
-   "thickRel": 1.66
+   "thickRel": 1.84
   },
   {
    "kit": "m3-base",
@@ -293110,7 +293109,7 @@
    "kit": "m3-base",
    "name": "concrete-block",
    "hash": "349d6d5721",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.377,
@@ -296388,7 +296387,7 @@
    "kit": "m3-base",
    "name": "engineering-brick-01",
    "hash": "59b6349d50",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.291,
@@ -296427,7 +296426,7 @@
    "kit": "m3-base",
    "name": "english-bond-brick",
    "hash": "6cac844b6f",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "m",
    "wdh": [
     0.704,
@@ -297582,7 +297581,7 @@
    "kit": "m3-base",
    "name": "flemish-bond-brick",
    "hash": "89c42cda73",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "m",
    "wdh": [
     0.721,
@@ -299941,7 +299940,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/greek-column-01",
-   "thickRel": 1.03
+   "thickRel": 1.04
   },
   {
    "kit": "m3-base",
@@ -299982,7 +299981,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/greek-column-01",
-   "thickRel": 1.06
+   "thickRel": 1.07
   },
   {
    "kit": "m3-base",
@@ -301883,7 +301882,7 @@
    "kit": "m3-base",
    "name": "i-beam",
    "hash": "b3535c80dc",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-metal",
    "size": "m",
    "wdh": [
     0.048,
@@ -301917,6 +301916,13 @@
     "comp",
     "m3",
     "metal-iron-dark"
+   ],
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0239 wants min 0.026"
+    }
    ]
   },
   {
@@ -306976,7 +306982,7 @@
    "kit": "m3-base",
    "name": "metal-twist-01",
    "hash": "2c5a704ac7",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-metal",
    "size": "s",
    "wdh": [
     0.074,
@@ -307011,13 +307017,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/metal-twist-01"
+   "variant": "m3-base/metal-twist-01",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0111 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "metal-twist-02",
    "hash": "456a3f9699",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-metal",
    "size": "s",
    "wdh": [
     0.052,
@@ -307051,13 +307064,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/metal-twist-01"
+   "variant": "m3-base/metal-twist-01",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0068 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "metal-twist-03",
    "hash": "bbbf493d72",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-metal",
    "size": "s",
    "wdh": [
     0.061,
@@ -307091,13 +307111,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/metal-twist-01"
+   "variant": "m3-base/metal-twist-01",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0069 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "metal-twist-04",
    "hash": "f2321899c0",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-metal",
    "size": "s",
    "wdh": [
     0.053,
@@ -307131,7 +307158,14 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/metal-twist-01"
+   "variant": "m3-base/metal-twist-01",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0159 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -307548,7 +307582,7 @@
    "kit": "m3-base",
    "name": "moulded-breeze-block-01",
    "hash": "df3152eb67",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.349,
@@ -307588,7 +307622,7 @@
    "kit": "m3-base",
    "name": "moulded-breeze-block-02",
    "hash": "9f589ce29c",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.349,
@@ -307628,7 +307662,7 @@
    "kit": "m3-base",
    "name": "moulded-breeze-block-03",
    "hash": "eb8f31114a",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.349,
@@ -308049,7 +308083,7 @@
    "kit": "m3-base",
    "name": "newel-cap-01",
    "hash": "07ffc443a9",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-components-hardware",
    "size": "s",
    "wdh": [
     0.178,
@@ -308090,7 +308124,7 @@
    "kit": "m3-base",
    "name": "newel-cap-02",
    "hash": "d38369e021",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-components-hardware",
    "size": "s",
    "wdh": [
     0.173,
@@ -308131,7 +308165,7 @@
    "kit": "m3-base",
    "name": "newel-cap-03",
    "hash": "570e590ac4",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-components-hardware",
    "size": "s",
    "wdh": [
     0.178,
@@ -308172,7 +308206,7 @@
    "kit": "m3-base",
    "name": "newel-cap-04",
    "hash": "9a701af2ab",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-components-hardware",
    "size": "s",
    "wdh": [
     0.16,
@@ -312773,7 +312807,7 @@
    "kit": "m3-base",
    "name": "quad-twist",
    "hash": "806be57682",
-   "kind": "resource-materials-components-structural",
+   "kind": "resource-materials-raw-metal",
    "size": "m",
    "wdh": [
     0.151,
@@ -312807,7 +312841,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/metal-twist-01",
-   "thickRel": 1.32
+   "thickRel": 1.47
   },
   {
    "kit": "m3-base",
@@ -314105,7 +314139,7 @@
    "kit": "m3-base",
    "name": "roman-interlocking-tile",
    "hash": "7b6db9f1db",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-roof-trim",
    "size": "m",
    "wdh": [
     0.487,
@@ -318407,7 +318441,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.14
   },
   {
    "kit": "m3-base",
@@ -318849,7 +318883,7 @@
    "kit": "m3-base",
    "name": "stack-of-breeze-blocks",
    "hash": "b0bfa62705",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "m",
    "wdh": [
     0.494,
@@ -320225,7 +320259,7 @@
    "kit": "m3-base",
    "name": "stretcher-bond-brick",
    "hash": "a5b8ae24f6",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "m",
    "wdh": [
     0.71,
@@ -334861,7 +334895,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "pm-store",
@@ -339713,7 +339747,7 @@
    "kit": "quat-apocalypse",
    "name": "cinder-block",
    "hash": "24c4a33218",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.294,
@@ -344329,7 +344363,7 @@
    "kit": "quat-cyberpunk",
    "name": "support-short",
    "hash": "f7d2bf70fd",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.444,
@@ -344370,7 +344404,7 @@
    "kit": "quat-cyberpunk",
    "name": "support",
    "hash": "49f004e2e8",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     0.358,
@@ -345402,7 +345436,7 @@
     "scale-big",
     "stone-masonry-dark"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.11
   },
   {
    "kit": "quat-dun-1",
@@ -345453,7 +345487,7 @@
    "collection": "quat-dun",
    "name": "floor-bricks-separate",
    "hash": "830ab452f6",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "m",
    "wdh": [
     0.5,
@@ -362861,7 +362895,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.52,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "warning",
@@ -362927,7 +362961,7 @@
    "kit": "quat-megakit",
    "name": "column-metal-support-curve",
    "hash": "dfd259f51e",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     1.118,
@@ -362970,7 +363004,7 @@
    "kit": "quat-megakit",
    "name": "column-metal-support",
    "hash": "75225f12fe",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-frame",
    "size": "m",
    "wdh": [
     1,
@@ -379858,7 +379892,7 @@
    "kit": "quat-ruins",
    "name": "brick",
    "hash": "40af6db5b0",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.212,
@@ -379898,7 +379932,7 @@
    "kit": "quat-ruins",
    "name": "bricks",
    "hash": "d0a0994c2e",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "m",
    "wdh": [
     0.73,
@@ -380158,7 +380192,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-ruins/column-round",
-   "thickRel": 1.37,
+   "thickRel": 1.38,
    "lint": [
     {
      "level": "warning",
@@ -380206,7 +380240,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.34,
+   "thickRel": 1.35,
    "lint": [
     {
      "level": "warning",
@@ -385320,7 +385354,7 @@
    "kit": "quat-shoot",
    "name": "planks",
    "hash": "a20f67215f",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.261,
@@ -395573,7 +395607,7 @@
    "kit": "quat-textured",
    "name": "bricks-small",
    "hash": "82fa44cb63",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.485,
@@ -403471,7 +403505,7 @@
     "scale-big",
     "wood-dark"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.08
   },
   {
    "kit": "rgp-asia",
@@ -409077,12 +409111,12 @@
     "rgp",
     "textile-rope"
    ],
-   "thickRel": 0.27,
+   "thickRel": 0.26,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.27 wants min 0.5"
+     "text": "I01 thickRel 0.26 wants min 0.5"
     },
     {
      "level": "warning",
@@ -409130,7 +409164,7 @@
     "leather",
     "rgp"
    ],
-   "thickRel": 1.41
+   "thickRel": 1.33
   },
   {
    "kit": "rgp-medieval",
@@ -410773,7 +410807,7 @@
    "collection": "rgp",
    "name": "plank-1",
    "hash": "b3345befd2",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.101,
@@ -410815,7 +410849,7 @@
    "collection": "rgp",
    "name": "plank-2",
    "hash": "fb1a3f3b93",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.098,
@@ -410857,7 +410891,7 @@
    "collection": "rgp",
    "name": "plank-3",
    "hash": "aeb9dd192b",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.102,
@@ -410899,7 +410933,7 @@
    "collection": "rgp",
    "name": "plank-4",
    "hash": "839db99173",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.078,
@@ -410941,7 +410975,7 @@
    "collection": "rgp",
    "name": "plank-5",
    "hash": "18e2a974ac",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.113,
@@ -410983,7 +411017,7 @@
    "collection": "rgp",
    "name": "plank-6",
    "hash": "7146b66154",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.135,
@@ -416141,12 +416175,12 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 0.24,
+   "thickRel": 0.22,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.24 wants min 0.5"
+     "text": "I01 thickRel 0.22 wants min 0.5"
     },
     {
      "level": "warning",
@@ -416397,7 +416431,7 @@
    "collection": "rgp",
    "name": "beam",
    "hash": "69e73c4ba1",
-   "kind": "resource-materials-components-structural",
+   "kind": "build-prefab-pillar",
    "size": "m",
    "wdh": [
     0.076,
@@ -416431,12 +416465,12 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.4,
+   "thickRel": 0.37,
    "lint": [
     {
      "level": "warning",
-     "check": "size",
-     "text": "longest 1 over max 0.8 (resource-materials-components-structural)"
+     "check": "measures",
+     "text": "I01 thickRel 0.37 wants min 0.5"
     }
    ]
   },
@@ -464790,7 +464824,7 @@
     "wizp"
    ],
    "variant": "wizp-asia/ore-gold",
-   "thickRel": 0.53
+   "thickRel": 0.5
   },
   {
    "kit": "wizp-asia",
@@ -464942,7 +464976,7 @@
     "wizp"
    ],
    "variant": "wizp-asia/pillar-b",
-   "thickRel": 0.93,
+   "thickRel": 0.94,
    "lint": [
     {
      "level": "warning",
@@ -465045,7 +465079,7 @@
     "wizp"
    ],
    "variant": "wizp-asia/pillar-a",
-   "thickRel": 0.91
+   "thickRel": 0.92
   },
   {
    "kit": "wizp-asia",
@@ -465140,7 +465174,7 @@
    "collection": "wizp-eastern",
    "name": "plank-a",
    "hash": "711618cc4a",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.202,
@@ -465182,7 +465216,7 @@
    "collection": "wizp-eastern",
    "name": "plank-b",
    "hash": "297a1274b3",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.202,
@@ -465224,7 +465258,7 @@
    "collection": "wizp-eastern",
    "name": "plank-c",
    "hash": "c1125eb3e2",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.195,
@@ -465266,7 +465300,7 @@
    "collection": "wizp-eastern",
    "name": "plank-d",
    "hash": "2222c380b4",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.195,
@@ -468398,7 +468432,7 @@
     "wizp"
    ],
    "variant": "wizp-grave/column-short",
-   "thickRel": 0.92
+   "thickRel": 0.93
   },
   {
    "kit": "wizp-grave",
@@ -469333,7 +469367,7 @@
    "collection": "wizp-grave",
    "name": "stone-block",
    "hash": "de1a143f16",
-   "kind": "resource-materials-components-structural-brick",
+   "kind": "resource-materials-raw-brick",
    "size": "s",
    "wdh": [
     0.433,
@@ -475071,7 +475105,7 @@
    "collection": "wizp-eastern",
    "name": "plank-a",
    "hash": "7b8bcec32b",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.202,
@@ -475112,7 +475146,7 @@
    "collection": "wizp-eastern",
    "name": "plank-b",
    "hash": "9e8e69dd3d",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.202,
@@ -475153,7 +475187,7 @@
    "collection": "wizp-eastern",
    "name": "plank-c",
    "hash": "aae034762b",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.195,
@@ -475195,7 +475229,7 @@
    "collection": "wizp-eastern",
    "name": "plank-d",
    "hash": "2fd6f683b4",
-   "kind": "resource-materials-components-structural-plank",
+   "kind": "resource-materials-raw-plank",
    "size": "m",
    "wdh": [
     0.195,

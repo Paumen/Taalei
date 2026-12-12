@@ -24421,7 +24421,19 @@
    "name": "Metal",
    "type": "kind",
    "description": "nugget, ore lump",
-   "models": []
+   "models": [
+    "lpa-construction/steel-a",
+    "lpa-construction/steel-b",
+    "lpa-construction/steel-holder",
+    "m3-base/180-twist",
+    "m3-base/360-twist",
+    "m3-base/i-beam",
+    "m3-base/metal-twist-01",
+    "m3-base/metal-twist-02",
+    "m3-base/metal-twist-03",
+    "m3-base/metal-twist-04",
+    "m3-base/quad-twist"
+   ]
   },
   {
    "id": "resource-materials-raw-metal-ingot",
@@ -24475,7 +24487,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-structural-brick",
+   "id": "resource-materials-raw-brick",
    "name": "Brick",
    "type": "kind",
    "description": "brick (loose), cut block, breeze block, brick bond sample",
@@ -24571,7 +24583,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-structural-plank",
+   "id": "resource-materials-raw-plank",
    "name": "Plank",
    "type": "kind",
    "description": "plank (stock), board (loose)",
@@ -24604,7 +24616,8 @@
     "lpa-construction/plank-b",
     "emace-village/plank",
     "lpa-construction/plank-holder",
-    "ken-skate/plank"
+    "ken-skate/plank",
+    "emace-village/beam"
    ]
   },
   {
@@ -25642,7 +25655,9 @@
     "ken-water/ship-ocean-liner",
     "ken-water/ship-ocean-liner-anim",
     "ken-water/ship-ocean-liner-small",
-    "ken-water/ship-ocean-liner-small-anim"
+    "ken-water/ship-ocean-liner-small-anim",
+    "ken-pirate/mast",
+    "ken-pirate/mast-ropes"
    ]
   },
   {
@@ -29044,7 +29059,24 @@
     "fs-terrain/cave-prop-entrance",
     "rgp-props/laundry-a",
     "kay-space/structure-low",
-    "kay-space/structure-tall"
+    "kay-space/structure-tall",
+    "fs-town/stucco-support-angled-large",
+    "fs-town/stucco-support-angled-low",
+    "fs-town/stucco-support-angled-small",
+    "fs-town/stucco-support-beam-a",
+    "fs-town/stucco-support-beam-b",
+    "fs-town/stucco-support-beam-c",
+    "kay-platformer/bracing-large",
+    "kay-platformer/bracing-medium",
+    "kay-platformer/bracing-small",
+    "kay-platformer/frame-a",
+    "kay-platformer/frame-b",
+    "kay-platformer/frame-c",
+    "kay-platformer/strut-horizontal",
+    "quat-cyberpunk/support",
+    "quat-cyberpunk/support-short",
+    "quat-megakit/column-metal-support",
+    "quat-megakit/column-metal-support-curve"
    ]
   },
   {
@@ -29310,7 +29342,18 @@
     "fs-town/stucco-support-pillar-b",
     "fs-town/stucco-support-pillar-c",
     "ken-market/column",
-    "rgs-proto/pillar"
+    "rgs-proto/pillar",
+    "fs-town/canopy-beam",
+    "fs-town/canopy-beam-short",
+    "ken-factory/structure-high",
+    "ken-factory/structure-medium",
+    "ken-factory/structure-short",
+    "ken-factory/structure-tall",
+    "ken-factory/structure-yellow-high",
+    "ken-factory/structure-yellow-medium",
+    "ken-factory/structure-yellow-short",
+    "ken-factory/structure-yellow-tall",
+    "rgp-vintage/beam"
    ]
   },
   {
@@ -29343,7 +29386,14 @@
    "description": "Single tile or edge strip laid on a roof: roof tile, ridge tile, roof ridge, roof rake.",
    "models": [
     "m3-base/ridge-tile-01",
-    "m3-base/ridge-tile-03"
+    "m3-base/ridge-tile-03",
+    "fs-town/roof-accent-rake-concave",
+    "fs-town/roof-accent-rake-convex",
+    "fs-town/roof-accent-rake-eave",
+    "fs-town/roof-accent-rake-straight",
+    "fs-town/roof-accent-ridge",
+    "fs-town/roof-accent-ridge-end",
+    "m3-base/roman-interlocking-tile"
    ]
   },
   {
@@ -33089,7 +33139,8 @@
     "m3-base/drainage-grate-01",
     "m3-base/drain-cover-01",
     "m3-base/cast-iron-tree-grate-01",
-    "quat-megakit/vent-wide"
+    "quat-megakit/vent-wide",
+    "kay-minigame/barrier-floor"
    ]
   },
   {
@@ -33121,7 +33172,11 @@
     "quat-megakit/clamp",
     "m3-base/clothes-hanger-01",
     "m3-base/decorative-shelf-bracket",
-    "m3-base/double-coat-hook-01"
+    "m3-base/double-coat-hook-01",
+    "m3-base/newel-cap-01",
+    "m3-base/newel-cap-02",
+    "m3-base/newel-cap-03",
+    "m3-base/newel-cap-04"
    ]
   },
   {
@@ -33147,68 +33202,6 @@
     "m3-base/bandage",
     "cooking-assets/trivet",
     "rgp-medieval/clothesline"
-   ]
-  },
-  {
-   "id": "resource-materials-components-structural",
-   "name": "Structural",
-   "type": "kind",
-   "description": "Building stock: planks, bricks, beams, struts, supports.",
-   "models": [
-    "m3-base/i-beam",
-    "emace-village/beam",
-    "fs-town/canopy-beam",
-    "fs-town/canopy-beam-short",
-    "fs-town/stucco-support-angled-large",
-    "fs-town/stucco-support-angled-low",
-    "fs-town/stucco-support-angled-small",
-    "fs-town/stucco-support-beam-a",
-    "fs-town/stucco-support-beam-b",
-    "fs-town/stucco-support-beam-c",
-    "kay-platformer/bracing-large",
-    "kay-platformer/bracing-medium",
-    "kay-platformer/bracing-small",
-    "kay-platformer/strut-horizontal",
-    "lpa-construction/steel-a",
-    "lpa-construction/steel-b",
-    "quat-megakit/column-metal-support",
-    "quat-megakit/column-metal-support-curve",
-    "quat-cyberpunk/support",
-    "quat-cyberpunk/support-short",
-    "lpa-construction/steel-holder",
-    "m3-base/newel-cap-01",
-    "m3-base/newel-cap-02",
-    "m3-base/newel-cap-03",
-    "m3-base/newel-cap-04",
-    "m3-base/metal-twist-01",
-    "m3-base/360-twist",
-    "m3-base/180-twist",
-    "m3-base/metal-twist-02",
-    "m3-base/metal-twist-03",
-    "m3-base/metal-twist-04",
-    "m3-base/quad-twist",
-    "ken-pirate/mast",
-    "ken-pirate/mast-ropes",
-    "kay-minigame/barrier-floor",
-    "rgp-vintage/beam",
-    "kay-platformer/frame-a",
-    "kay-platformer/frame-b",
-    "kay-platformer/frame-c",
-    "ken-factory/structure-medium",
-    "ken-factory/structure-yellow-medium",
-    "ken-factory/structure-high",
-    "ken-factory/structure-yellow-high",
-    "ken-factory/structure-tall",
-    "ken-factory/structure-yellow-tall",
-    "ken-factory/structure-short",
-    "ken-factory/structure-yellow-short",
-    "fs-town/roof-accent-rake-concave",
-    "fs-town/roof-accent-rake-convex",
-    "fs-town/roof-accent-rake-eave",
-    "fs-town/roof-accent-rake-straight",
-    "fs-town/roof-accent-ridge",
-    "fs-town/roof-accent-ridge-end",
-    "m3-base/roman-interlocking-tile"
    ]
   },
   {
