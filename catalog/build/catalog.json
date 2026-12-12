@@ -1491,7 +1491,7 @@
    ],
    "kitCheck": {
     "factor": 0.92,
-    "kinds": 117
+    "kinds": 118
    }
   },
   {
@@ -2067,7 +2067,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.05,
+    "factor": 1.03,
     "kinds": 73
    }
   },
@@ -4992,7 +4992,7 @@
     "smooth": 6
    },
    "kitCheck": {
-    "factor": 1.12,
+    "factor": 1.07,
     "kinds": 4
    }
   },
@@ -5708,7 +5708,7 @@
    ],
    "kitCheck": {
     "factor": 1.02,
-    "kinds": 54
+    "kinds": 55
    }
   },
   {
@@ -5999,8 +5999,8 @@
     "none": 6
    },
    "kitCheck": {
-    "factor": 0.97,
-    "kinds": 64
+    "factor": 0.98,
+    "kinds": 65
    }
   },
   {
@@ -26952,7 +26952,7 @@
    "name": "Actor",
    "type": "kind",
    "description": "Characters, what they wear and what they hold in hand.",
-   "count": 1036,
+   "count": 1044,
    "color": "#8a6fb0"
   },
   {
@@ -26988,14 +26988,14 @@
    "name": "Held",
    "type": "kind",
    "description": "",
-   "count": 839
+   "count": 847
   },
   {
    "id": "actor-held-weapon",
    "name": "Weapon",
    "type": "kind",
    "description": "",
-   "count": 409
+   "count": 417
   },
   {
    "id": "actor-held-weapon-melee",
@@ -27100,7 +27100,7 @@
    "name": "Ranged",
    "type": "kind",
    "description": "sling, slingshot, dart",
-   "count": 166
+   "count": 174
   },
   {
    "id": "actor-held-weapon-ranged-bow",
@@ -27122,6 +27122,13 @@
    "type": "kind",
    "description": "Shaft shot from a bow or crossbow, and the dart thrown by hand.",
    "count": 28
+  },
+  {
+   "id": "actor-held-weapon-ranged-ammunition",
+   "name": "Ammunition",
+   "type": "kind",
+   "description": "Bullet, cartridge, foam dart, magazine or clip for a gun or blaster.",
+   "count": 8
   },
   {
    "id": "actor-held-weapon-ranged-firearm",
@@ -29427,7 +29434,7 @@
    "name": "Decor",
    "type": "kind",
    "description": "",
-   "count": 321
+   "count": 324
   },
   {
    "id": "decor-wall",
@@ -29483,7 +29490,7 @@
    "name": "Standing",
    "type": "kind",
    "description": "",
-   "count": 200
+   "count": 203
   },
   {
    "id": "decor-standing-monument",
@@ -29578,6 +29585,13 @@
    "count": 10
   },
   {
+   "id": "decor-standing-easel",
+   "name": "Easel",
+   "type": "kind",
+   "description": "Standing easel for a painting, and a small display easel.",
+   "count": 3
+  },
+  {
    "id": "decor-standing-sign",
    "name": "Sign",
    "type": "kind",
@@ -29603,7 +29617,7 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 2723
+   "count": 2728
   },
   {
    "id": "build-finished",
@@ -30216,7 +30230,7 @@
    "name": "Interior",
    "type": "kind",
    "description": "Everything inside a building: furniture, lights, bathroom, textiles, fittings.",
-   "count": 810,
+   "count": 815,
    "color": "#c07c8a"
   },
   {
@@ -30338,6 +30352,20 @@
    "type": "kind",
    "description": "Toilet roll, a stack of rolls, or a holder with a roll.",
    "count": 8
+  },
+  {
+   "id": "build-interior-kitchen",
+   "name": "Kitchen",
+   "type": "kind",
+   "description": "Fixed kitchen fitting: kitchen roll holder.",
+   "count": 5
+  },
+  {
+   "id": "build-interior-kitchen-towelroll",
+   "name": "Kitchen roll",
+   "type": "kind",
+   "description": "Kitchen roll, paper towel, or a standing or wall holder with a roll.",
+   "count": 5
   },
   {
    "id": "build-interior-furniture",
@@ -31397,7 +31425,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted; now stationery.",
-   "count": 71
+   "count": 55
   },
   {
    "id": "pirate",
@@ -32612,7 +32640,7 @@
    "name": "Small version",
    "type": "attribute",
    "description": "A clearly smaller version of its kind: half, low, short or small. Only on kinds that set scale in lint/kinds.json.",
-   "count": 160,
+   "count": 161,
    "kinds": [
     "actor-held-weapon-melee-sword",
     "actor-held-weapon-melee-sword-great",
@@ -32640,6 +32668,7 @@
     "gear-instrument-music-horn",
     "gear-machine-turbine",
     "decor-wall-sign",
+    "decor-standing-easel",
     "decor-standing-sign-floor",
     "decor-standing-sign-menu",
     "build-prefab-gate-gateway",
@@ -32994,6 +33023,7 @@
   "actor-held-weapon-melee-sword-short",
   "actor-held-weapon-melee-warhammer",
   "actor-held-weapon-ranged",
+  "actor-held-weapon-ranged-ammunition",
   "actor-held-weapon-ranged-arrow",
   "actor-held-weapon-ranged-bow",
   "actor-held-weapon-ranged-crossbow",
@@ -33058,6 +33088,7 @@
   "build-interior-furniture-storage-rack-coat",
   "build-interior-furniture-storage-rack-weapon",
   "build-interior-furniture-storage-shelf",
+  "build-interior-kitchen-towelroll",
   "build-interior-light-lamp-ceiling",
   "build-interior-light-lamp-ceiling-fan",
   "build-interior-light-lamp-chandelier",
@@ -33160,6 +33191,7 @@
   "container-trash-dumpster",
   "container-trash-trashcan",
   "container-trough",
+  "decor-standing-easel",
   "decor-standing-light",
   "decor-standing-light-brazier",
   "decor-standing-monument-altar",
@@ -33829,6 +33861,12 @@
    "longest.max": 0.4,
    "tpu.max": 10000
   },
+  "actor-held-weapon-ranged-ammunition": {
+   "high.max": 8,
+   "longest.min": 0.12,
+   "longest.max": 0.22,
+   "tpu.max": 10000
+  },
   "actor-held-weapon-ranged-arrow": {
    "high.max": 8,
    "longest.min": 0.35,
@@ -34424,6 +34462,12 @@
    "high.max": 0.4,
    "longest.min": 0.05,
    "longest.max": 30,
+   "tpu.max": 5000
+  },
+  "build-interior-kitchen-towelroll": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.4,
    "tpu.max": 5000
   },
   "build-interior-light-lamp-ceiling": {
@@ -35177,6 +35221,11 @@
    "longest.min": 0.6,
    "longest.max": 1,
    "tpu.max": 10000
+  },
+  "decor-standing-easel": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 0.9
   },
   "decor-standing-light": {
    "high.max": 8,
@@ -37583,6 +37632,11 @@
    "longest.min": 0.05,
    "longest.max": 30,
    "tpu.max": 5000
+  },
+  "decor-standing-easel scale-small": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.225
   },
   "decor-standing-sign-floor scale-small": {
    "high.max": 8,
@@ -40518,7 +40572,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.98
   },
   {
    "kit": "3dm-industrial",
@@ -40929,7 +40983,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.57,
+   "thickRel": 0.64,
    "lint": [
     {
      "level": "error",
@@ -40981,7 +41035,7 @@
     "plastic",
     "special-emissive"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.63
   },
   {
    "kit": "3dm-industrial-2",
@@ -53865,7 +53919,7 @@
     "mab",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.23
   },
   {
    "kit": "cooking-assets",
@@ -61662,7 +61716,7 @@
      }
     }
    ],
-   "thickRel": 0.84,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
@@ -98352,7 +98406,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.15
   },
   {
    "kit": "household",
@@ -103179,7 +103233,7 @@
     "ka_ching"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.81
+   "thickRel": 2.02
   },
   {
    "kit": "isa-bakery",
@@ -103226,7 +103280,7 @@
     "tba"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.81
+   "thickRel": 2.02
   },
   {
    "kit": "isa-bakery",
@@ -112179,7 +112233,7 @@
    "collection": "isa-tt",
    "name": "paper-towel-holder",
    "hash": "f89f9edce3",
-   "kind": "sweep",
+   "kind": "build-interior-kitchen-towelroll",
    "size": "s",
    "wdh": [
     0.099,
@@ -112215,7 +112269,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.72
+   "thickRel": 2.39
   },
   {
    "kit": "isa-kitchen",
@@ -112914,7 +112968,7 @@
    "collection": "isa-tt",
    "name": "wall-paper-towel-holder",
    "hash": "aa7a45179f",
-   "kind": "sweep",
+   "kind": "build-interior-kitchen-towelroll",
    "size": "s",
    "wdh": [
     0.397,
@@ -112955,14 +113009,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.12,
-   "lint": [
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-steel or metal-gold, has metal-iron-mid (sweep)"
-    }
-   ]
+   "thickRel": 1.86
   },
   {
    "kit": "isa-kitchen",
@@ -147101,7 +147148,7 @@
    "collection": "kay-interior",
    "name": "paper-towel",
    "hash": "96a3e320a9",
-   "kind": "sweep",
+   "kind": "build-interior-kitchen-towelroll",
    "size": "s",
    "wdh": [
     0.15,
@@ -147137,7 +147184,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.13
+   "thickRel": 1.87
   },
   {
    "kit": "kay-food",
@@ -147663,7 +147710,7 @@
    "collection": "kay-interior",
    "name": "shelf-paper-towel",
    "hash": "9ea87b3cd9",
-   "kind": "sweep",
+   "kind": "build-interior-kitchen-towelroll",
    "size": "s",
    "wdh": [
     0.3,
@@ -147704,7 +147751,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.84
+   "thickRel": 1.61
   },
   {
    "kit": "kay-food",
@@ -164773,7 +164820,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.65
   },
   {
    "kit": "kay-minigame",
@@ -182598,7 +182645,7 @@
     "scribe",
     "walk"
    ],
-   "thickRel": 0.83,
+   "thickRel": 0.93,
    "mark": [
     "centered"
    ]
@@ -188442,7 +188489,7 @@
    "kit": "ken-blaster",
    "name": "bullet-foam-tip-thick",
    "hash": "996fe66f06",
-   "kind": "sweep",
+   "kind": "actor-held-weapon-ranged-ammunition",
    "size": "s",
    "wdh": [
     0.03,
@@ -188480,13 +188527,13 @@
     "plastic"
    ],
    "variant": "ken-blaster/bullet-foam-tip",
-   "thickRel": 2.76
+   "thickRel": 1.98
   },
   {
    "kit": "ken-blaster",
    "name": "bullet-foam-tip",
    "hash": "698a64251f",
-   "kind": "sweep",
+   "kind": "actor-held-weapon-ranged-ammunition",
    "size": "s",
    "wdh": [
     0.019,
@@ -188525,13 +188572,13 @@
     "plastic"
    ],
    "variant": "ken-blaster/bullet-foam-tip",
-   "thickRel": 3.09
+   "thickRel": 2.22
   },
   {
    "kit": "ken-blaster",
    "name": "clip-large",
    "hash": "fe81bd18f6",
-   "kind": "sweep",
+   "kind": "actor-held-weapon-ranged-ammunition",
    "size": "s",
    "wdh": [
     0.048,
@@ -188578,7 +188625,7 @@
    "kit": "ken-blaster",
    "name": "clip-small",
    "hash": "4ea0c11a8e",
-   "kind": "sweep",
+   "kind": "actor-held-weapon-ranged-ammunition",
    "size": "s",
    "wdh": [
     0.048,
@@ -234415,7 +234462,7 @@
    ],
    "variant": "ken-racing/banner-tower-red",
    "recolourOf": "ken-racing/banner-tower-red",
-   "thickRel": 1.13,
+   "thickRel": 1.26,
    "lint": [
     {
      "level": "error",
@@ -234471,7 +234518,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/banner-tower-red",
-   "thickRel": 1.13,
+   "thickRel": 1.26,
    "lint": [
     {
      "level": "error",
@@ -234610,7 +234657,7 @@
     "wood-light"
    ],
    "variant": "ken-racing/billboard",
-   "thickRel": 0.43,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "error",
@@ -234625,7 +234672,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.43 wants min 0.5"
+     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -234677,7 +234724,7 @@
     "wood-light"
    ],
    "variant": "ken-racing/billboard",
-   "thickRel": 0.6,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "error",
@@ -234738,7 +234785,7 @@
     "wood-light"
    ],
    "variant": "ken-racing/billboard",
-   "thickRel": 1.08,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "error",
@@ -234800,7 +234847,7 @@
     "wood-light"
    ],
    "variant": "ken-racing/billboard",
-   "thickRel": 0.41,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "error",
@@ -234815,7 +234862,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -237424,7 +237471,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 1.13,
+   "thickRel": 1.26,
    "lint": [
     {
      "level": "error",
@@ -237482,7 +237529,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 0.71,
+   "thickRel": 0.79,
    "lint": [
     {
      "level": "error",
@@ -237540,17 +237587,12 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 0.48,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "error",
      "check": "size",
      "text": "longest 1.274 over max 0.45 (sweep)"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -237600,7 +237642,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.55,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "error",
@@ -237660,7 +237702,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.68,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "error",
@@ -237720,7 +237762,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.45,
+   "thickRel": 0.5,
    "lint": [
     {
      "level": "error",
@@ -237731,11 +237773,6 @@
      "level": "error",
      "check": "mat",
      "text": "metal needs metal-steel or metal-gold, has metal-iron-dark (sweep)"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -269040,7 +269077,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.43,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "error",
@@ -269050,7 +269087,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.43 wants min 0.5"
+     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -271302,7 +271339,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.83,
+   "thickRel": 0.93,
    "lint": [
     {
      "level": "error",
@@ -271355,7 +271392,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/work-light-a",
-   "thickRel": 1.21
+   "thickRel": 1.35
   },
   {
    "kit": "lpa-construction",
@@ -271401,7 +271438,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/work-light-a",
-   "thickRel": 0.74,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
@@ -274641,7 +274678,7 @@
    "kit": "lpa-home",
    "name": "kitchen-roll",
    "hash": "cc17d4afad",
-   "kind": "sweep",
+   "kind": "build-interior-kitchen-towelroll",
    "size": "s",
    "wdh": [
     0.178,
@@ -274678,7 +274715,7 @@
     "metal-steel",
     "paper-sheet"
    ],
-   "thickRel": 2.11
+   "thickRel": 1.85
   },
   {
    "kit": "lpa-home",
@@ -283022,7 +283059,7 @@
     "lpa",
     "wood-light"
    ],
-   "thickRel": 1.15,
+   "thickRel": 1.28,
    "lint": [
     {
      "level": "error",
@@ -286456,7 +286493,7 @@
    "kit": "m3-base",
    "name": "9mm-bullet",
    "hash": "d3f36df8c0",
-   "kind": "sweep",
+   "kind": "actor-held-weapon-ranged-ammunition",
    "size": "s",
    "wdh": [
     0.018,
@@ -286494,7 +286531,7 @@
     "metal-gold",
     "pickup"
    ],
-   "thickRel": 3.2
+   "thickRel": 2.3
   },
   {
    "kit": "m3-base",
@@ -289011,7 +289048,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.78
+   "thickRel": 3.1
   },
   {
    "kit": "m3-base",
@@ -290004,7 +290041,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 0.98,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
@@ -294113,7 +294150,7 @@
     "metal-iron-dark"
    ],
    "variant": "m3-base/cycle-mid-stand",
-   "thickRel": 0.59,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "error",
@@ -294165,7 +294202,7 @@
     "metal-iron-dark"
    ],
    "variant": "m3-base/cycle-mid-stand",
-   "thickRel": 0.53,
+   "thickRel": 0.59,
    "lint": [
     {
      "level": "error",
@@ -295170,7 +295207,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.99
+   "thickRel": 2.22
   },
   {
    "kit": "m3-base",
@@ -307467,7 +307504,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/mortar-and-pestle-01",
-   "thickRel": 0.88
+   "thickRel": 0.98
   },
   {
    "kit": "m3-base",
@@ -307508,7 +307545,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/mortar-and-pestle-01",
-   "thickRel": 0.85
+   "thickRel": 0.94
   },
   {
    "kit": "m3-base",
@@ -315512,7 +315549,7 @@
     "plastic",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.68,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "error",
@@ -316086,7 +316123,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.77,
    "lint": [
     {
      "level": "error",
@@ -318429,7 +318466,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.79
+   "thickRel": 2
   },
   {
    "kit": "m3-base",
@@ -321852,7 +321889,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.38,
+   "thickRel": 0.43,
    "lint": [
     {
      "level": "error",
@@ -321867,7 +321904,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
+     "text": "I01 thickRel 0.43 wants min 0.5"
     }
    ]
   },
@@ -322499,7 +322536,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1.64,
+   "thickRel": 1.63,
    "lint": [
     {
      "level": "error",
@@ -334547,7 +334584,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.87
   },
   {
    "kit": "pm-store",
@@ -337977,7 +338014,7 @@
     "metal-iron-mid",
     "wood-light"
    ],
-   "thickRel": 0.62,
+   "thickRel": 0.69,
    "lint": [
     {
      "level": "error",
@@ -341760,7 +341797,7 @@
     "storeys-4",
     "style-modern"
    ],
-   "thickRel": 1.68,
+   "thickRel": 1.87,
    "lint": [
     {
      "level": "error",
@@ -343614,7 +343651,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 0.96,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "error",
@@ -343675,7 +343712,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 1.24,
+   "thickRel": 1.38,
    "lint": [
     {
      "level": "error",
@@ -343732,7 +343769,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 1.14,
+   "thickRel": 1.27,
    "lint": [
     {
      "level": "error",
@@ -343789,7 +343826,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 0.9,
+   "thickRel": 1,
    "lint": [
     {
      "level": "error",
@@ -348242,7 +348279,7 @@
    "kit": "quat-essentials",
    "name": "smg-magazine",
    "hash": "b26f272a09",
-   "kind": "sweep",
+   "kind": "actor-held-weapon-ranged-ammunition",
    "size": "s",
    "wdh": [
     0.037,
@@ -348280,13 +348317,13 @@
     "qua",
     "space"
    ],
-   "thickRel": 2.82
+   "thickRel": 2.03
   },
   {
    "kit": "quat-essentials",
    "name": "sniper-magazine",
    "hash": "5d89791872",
-   "kind": "sweep",
+   "kind": "actor-held-weapon-ranged-ammunition",
    "size": "s",
    "wdh": [
     0.122,
@@ -348324,7 +348361,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.01
+   "thickRel": 0.73
   },
   {
    "kit": "quat-essentials",
@@ -361179,7 +361216,7 @@
     "stone-rock",
     "wood-light"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.7
   },
   {
    "kit": "quat-medieval",
@@ -363779,7 +363816,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.55,
+   "thickRel": 1.73,
    "lint": [
     {
      "level": "error",
@@ -363885,7 +363922,7 @@
     "special-emissive"
    ],
    "variant": "quat-megakit/light-small",
-   "thickRel": 1.68,
+   "thickRel": 1.88,
    "lint": [
     {
      "level": "error",
@@ -387383,7 +387420,7 @@
    "kit": "quat-space",
    "name": "pickup-bullets",
    "hash": "ffd8e2dadb",
-   "kind": "sweep",
+   "kind": "actor-held-weapon-ranged-ammunition",
    "size": "s",
    "wdh": [
     0.182,
@@ -400941,7 +400978,7 @@
    "kit": "rey-studio",
    "name": "easel-leaning",
    "hash": "9c5ee8356f",
-   "kind": "sweep",
+   "kind": "decor-standing-easel",
    "size": "m",
    "wdh": [
     0.363,
@@ -400975,14 +401012,7 @@
     "rey",
     "wood-mid"
    ],
-   "thickRel": 0.92,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "longest 0.78 over max 0.45 (sweep)"
-    }
-   ]
+   "thickRel": 0.66
   },
   {
    "kit": "rey-studio",
@@ -415300,7 +415330,7 @@
     "sailing",
     "wood-dark"
    ],
-   "thickRel": 0.99
+   "thickRel": 1.1
   },
   {
    "kit": "rgp-props",
@@ -421891,7 +421921,7 @@
     "sq"
    ],
    "variant": "sq-bowling/bowling-pin",
-   "thickRel": 2.85
+   "thickRel": 3.18
   },
   {
    "kit": "sq-bowling",
@@ -422330,7 +422360,7 @@
    "collection": "sq-props",
    "name": "display-easel",
    "hash": "8e8098ea2a",
-   "kind": "sweep",
+   "kind": "decor-standing-easel",
    "size": "s",
    "wdh": [
     0.078,
@@ -422368,10 +422398,11 @@
    ],
    "tags": [
     "paper-sheet",
+    "scale-small",
     "sq",
     "wood-dark"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.6
   },
   {
    "kit": "sq-cards",
@@ -426012,7 +426043,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.04,
+   "thickRel": 1.16,
    "lint": [
     {
      "level": "error",
@@ -439800,7 +439831,7 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 1.8
+   "thickRel": 2
   },
   {
    "kit": "styloo-school",
@@ -440394,13 +440425,13 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.94
+   "thickRel": 1.05
   },
   {
    "kit": "styloo-school",
    "name": "easel",
    "hash": "ce0300ff8b",
-   "kind": "sweep",
+   "kind": "decor-standing-easel",
    "size": "m",
    "wdh": [
     0.593,
@@ -440436,12 +440467,12 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 0.57,
+   "thickRel": 0.41,
    "lint": [
     {
-     "level": "error",
-     "check": "size",
-     "text": "longest 0.72 over max 0.45 (sweep)"
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -447972,7 +448003,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.59
+   "thickRel": 1.77
   },
   {
    "kit": "taalei-kit",
@@ -448590,7 +448621,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.82,
+   "thickRel": 0.92,
    "lint": [
     {
      "level": "warning",
