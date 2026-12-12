@@ -294,6 +294,7 @@ const SIZES = {
   'infra-vehicle-land-road': 4.5,
   'infra-vehicle-land-road-car': 4.5,
   'infra-vehicle-land-wheelchair': 1,
+  'infra-vehicle-land-handcart': 1.4,
   'container-pallet': 1.2,
   'infra-vehicle-watercraft-boat': 4,
   'infra-vehicle-watercraft-ship': 30,
