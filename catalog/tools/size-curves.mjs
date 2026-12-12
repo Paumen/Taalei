@@ -126,7 +126,7 @@ const SIZES = {
   'gear-machine-forge': 0.8,
   'gear-machine-forge-anvil': 0.5,
   'gear-machine-forge-grinder': 0.8,
-  'sweep': 0.15,
+  'resource-consumable-office': 0.15,
   'actor-held-field': 1.5,
   'actor-held-field-broom': 1.3,
   'actor-held-field-pickaxe': 0.9,

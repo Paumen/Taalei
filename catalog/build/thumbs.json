@@ -38,17 +38,17 @@
   },
   "actor-held-craft": {
    "cols": 4,
-   "rows": 4,
-   "key": "48ac1af846",
-   "v": "9339b9ccfe",
-   "f": "2df63036d7"
+   "rows": 3,
+   "key": "ebf4686c8e",
+   "v": "98653d4aff",
+   "f": "0d93c64886"
   },
   "actor-held-craft-blade": {
    "cols": 3,
-   "rows": 3,
-   "key": "034f637fc5",
-   "v": "d02bbc80ec",
-   "f": "5fd98893dd"
+   "rows": 2,
+   "key": "05d93d9d58",
+   "v": "f0180d4b09",
+   "f": "414532baef"
   },
   "actor-held-craft-brush": {
    "cols": 5,
@@ -3348,11 +3348,18 @@
    "f": "d3d791f80a"
   },
   "resource-consumable": {
+   "cols": 5,
+   "rows": 5,
+   "key": "8acf1b4ef0",
+   "v": "684a9bd3f9",
+   "f": "4260bef70d"
+  },
+  "resource-consumable-office": {
    "cols": 8,
    "rows": 7,
-   "key": "4a54717528",
-   "v": "df1e0bf25b",
-   "f": "fcc1ac72bf"
+   "key": "c0501667d9",
+   "v": "1b40932116",
+   "f": "a28f10a2c7"
   },
   "resource-currency": {
    "cols": 3,
@@ -3816,13 +3823,6 @@
    "v": "bdac5e6daa",
    "f": "29890cf654"
   },
-  "resource-knowledge": {
-   "cols": 4,
-   "rows": 3,
-   "key": "303b2c1c60",
-   "v": "9ddb101f22",
-   "f": "8adabbbe7f"
-  },
   "resource-knowledge-book-closed": {
    "cols": 7,
    "rows": 7,
@@ -3873,11 +3873,11 @@
    "f": "27f9311c57"
   },
   "resource-materials-components-hardware": {
-   "cols": 6,
+   "cols": 5,
    "rows": 5,
-   "key": "0b643f9a97",
-   "v": "214f962817",
-   "f": "f2fe90fb51"
+   "key": "be6006a7bd",
+   "v": "f35e032169",
+   "f": "05608a9515"
   },
   "resource-materials-components-hardware-chain": {
    "cols": 4,
@@ -3895,10 +3895,10 @@
   },
   "resource-materials-components-hardware-hook": {
    "cols": 4,
-   "rows": 3,
-   "key": "4edb9d6366",
-   "v": "81d515915f",
-   "f": "14f5053e6d"
+   "rows": 4,
+   "key": "e2d38a8f82",
+   "v": "1c77d72a5b",
+   "f": "1a4edc8bc5"
   },
   "resource-materials-components-mechanical": {
    "cols": 11,
@@ -10785,8 +10785,8 @@
   },
   "household/stapler": {
    "glb": "ab727bd9d3",
-   "kind": "resource-consumable",
-   "at": 2
+   "kind": "resource-consumable-office",
+   "at": 0
   },
   "household/stepladder": {
    "glb": "2f636dcea4",
@@ -12005,8 +12005,8 @@
   },
   "isa-homely/letter": {
    "glb": "e4c43bef2f",
-   "kind": "resource-knowledge",
-   "at": 0
+   "kind": "resource-consumable-office",
+   "at": 1
   },
   "isa-homely/mailbox": {
    "glb": "58ade8f27c",
@@ -19545,13 +19545,13 @@
   },
   "kay-tools/blueprint": {
    "glb": "06c56a09c2",
-   "kind": "resource-knowledge",
-   "at": 1
+   "kind": "resource-consumable-office",
+   "at": 2
   },
   "kay-tools/blueprint-stacked": {
    "glb": "13616774b4",
-   "kind": "resource-knowledge",
-   "at": 2
+   "kind": "resource-consumable-office",
+   "at": 3
   },
   "kay-tools/bucket-metal": {
    "glb": "b4e3555998",
@@ -19650,23 +19650,23 @@
   },
   "kay-tools/pencil-a-long": {
    "glb": "ca2e10abbb",
-   "kind": "resource-consumable",
-   "at": 3
+   "kind": "resource-consumable-office",
+   "at": 4
   },
   "kay-tools/pencil-a-short": {
    "glb": "e583b2cb10",
-   "kind": "resource-consumable",
-   "at": 4
+   "kind": "resource-consumable-office",
+   "at": 5
   },
   "kay-tools/pencil-b-long": {
    "glb": "cc9a58eee2",
-   "kind": "resource-consumable",
-   "at": 5
+   "kind": "resource-consumable-office",
+   "at": 6
   },
   "kay-tools/pencil-b-short": {
    "glb": "ee367c8ee4",
-   "kind": "resource-consumable",
-   "at": 6
+   "kind": "resource-consumable-office",
+   "at": 7
   },
   "kay-tools/pickaxe": {
    "glb": "1f5225e50e",
@@ -19690,8 +19690,8 @@
   },
   "kay-tools/scissors": {
    "glb": "c0a4462ca7",
-   "kind": "actor-held-craft-blade",
-   "at": 2
+   "kind": "resource-consumable-office",
+   "at": 8
   },
   "kay-tools/screw-a": {
    "glb": "e3e795dccd",
@@ -26871,12 +26871,12 @@
   "ken-survival/campfire-fishing-stand": {
    "glb": "9ca2419453",
    "kind": "resource-consumable",
-   "at": 7
+   "at": 2
   },
   "ken-survival/campfire-stand": {
    "glb": "0cb687e731",
    "kind": "resource-consumable",
-   "at": 8
+   "at": 3
   },
   "ken-survival/fence": {
    "glb": "a6aff526f0",
@@ -28680,8 +28680,8 @@
   },
   "lpa-construction/clipboard": {
    "glb": "30d4d0dbad",
-   "kind": "resource-knowledge",
-   "at": 3
+   "kind": "resource-consumable-office",
+   "at": 9
   },
   "lpa-construction/cone-a": {
    "glb": "ef6a2622c7",
@@ -29821,7 +29821,7 @@
   "lpa-weapons/sickle": {
    "glb": "206927418c",
    "kind": "actor-held-craft-blade",
-   "at": 3
+   "at": 2
   },
   "lpa-weapons/siege-tower": {
    "glb": "82d034deb8",
@@ -30615,7 +30615,7 @@
   },
   "m3-base/anchor-01": {
    "glb": "006cba7f17",
-   "kind": "resource-materials-components-hardware",
+   "kind": "resource-materials-components-hardware-hook",
    "at": 0
   },
   "m3-base/antique-clock-01": {
@@ -30691,7 +30691,7 @@
   "m3-base/bale-hook": {
    "glb": "7246cdbeb9",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 0
+   "at": 1
   },
   "m3-base/balloon-whisk": {
    "glb": "718d391dfd",
@@ -30920,8 +30920,8 @@
   },
   "m3-base/bulldog-clip": {
    "glb": "a06de59ea4",
-   "kind": "resource-materials-components-hardware",
-   "at": 1
+   "kind": "resource-consumable-office",
+   "at": 10
   },
   "m3-base/button": {
    "glb": "884101930c",
@@ -31006,7 +31006,7 @@
   "m3-base/capsule": {
    "glb": "4bbdeb103e",
    "kind": "resource-consumable",
-   "at": 9
+   "at": 4
   },
   "m3-base/car-tire-01": {
    "glb": "07c3da371b",
@@ -31176,7 +31176,7 @@
   "m3-base/cigarette-packet": {
    "glb": "7ad9eddc05",
    "kind": "resource-consumable",
-   "at": 10
+   "at": 5
   },
   "m3-base/clamp": {
    "glb": "52ebf25bb5",
@@ -31225,13 +31225,13 @@
   },
   "m3-base/clipboard": {
    "glb": "7dffeac6f0",
-   "kind": "resource-knowledge",
-   "at": 4
+   "kind": "resource-consumable-office",
+   "at": 11
   },
   "m3-base/clothes-hanger-01": {
    "glb": "67b3de113c",
    "kind": "resource-materials-components-hardware",
-   "at": 2
+   "at": 0
   },
   "m3-base/clothes-peg": {
    "glb": "f868b37dac",
@@ -31351,7 +31351,7 @@
   "m3-base/cosmetic-tube": {
    "glb": "c014119022",
    "kind": "resource-consumable",
-   "at": 11
+   "at": 6
   },
   "m3-base/cotton-reel": {
    "glb": "2645955686",
@@ -31361,11 +31361,11 @@
   "m3-base/craft-knife": {
    "glb": "9280c29e95",
    "kind": "actor-held-craft-blade",
-   "at": 4
+   "at": 3
   },
   "m3-base/crayon": {
    "glb": "7eb593ad8c",
-   "kind": "resource-consumable",
+   "kind": "resource-consumable-office",
    "at": 12
   },
   "m3-base/credit-card": {
@@ -31521,7 +31521,7 @@
   "m3-base/decorative-shelf-bracket": {
    "glb": "30bc59d121",
    "kind": "resource-materials-components-hardware",
-   "at": 3
+   "at": 1
   },
   "m3-base/deer-antler": {
    "glb": "8c5a656e6c",
@@ -31611,7 +31611,7 @@
   "m3-base/door-handle": {
    "glb": "f749d91136",
    "kind": "resource-materials-components-hardware",
-   "at": 4
+   "at": 2
   },
   "m3-base/door-hanger": {
    "glb": "3bcd5ec2c0",
@@ -31621,7 +31621,7 @@
   "m3-base/door-knob": {
    "glb": "3840d9a541",
    "kind": "resource-materials-components-hardware",
-   "at": 5
+   "at": 3
   },
   "m3-base/door-stop-wedge": {
    "glb": "cc5199e896",
@@ -31631,7 +31631,7 @@
   "m3-base/double-coat-hook-01": {
    "glb": "0cbe83dd62",
    "kind": "resource-materials-components-hardware",
-   "at": 6
+   "at": 4
   },
   "m3-base/drain-cover-01": {
    "glb": "4b18cc9898",
@@ -31646,7 +31646,7 @@
   "m3-base/drawer-key-hole": {
    "glb": "b2e229bd9c",
    "kind": "resource-materials-components-hardware",
-   "at": 7
+   "at": 5
   },
   "m3-base/drink-carton-01": {
    "glb": "48ff2acc96",
@@ -31816,7 +31816,7 @@
   "m3-base/fishing-hook-01": {
    "glb": "89d1b4b863",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 1
+   "at": 2
   },
   "m3-base/flan-tin": {
    "glb": "aab3b48389",
@@ -32826,7 +32826,7 @@
   "m3-base/lighter-01": {
    "glb": "ef15ed71cc",
    "kind": "resource-consumable",
-   "at": 13
+   "at": 7
   },
   "m3-base/lightning-bolt": {
    "glb": "9381da9b96",
@@ -32850,8 +32850,8 @@
   },
   "m3-base/lipstick": {
    "glb": "802c26e1f0",
-   "kind": "resource-consumable",
-   "at": 14
+   "kind": "resource-consumable-office",
+   "at": 13
   },
   "m3-base/loaf-tin": {
    "glb": "adff927297",
@@ -33121,12 +33121,12 @@
   "m3-base/office-drawer-handle": {
    "glb": "3740fbe488",
    "kind": "resource-materials-components-hardware",
-   "at": 8
+   "at": 6
   },
   "m3-base/office-folder": {
    "glb": "a1ef02688b",
-   "kind": "resource-knowledge",
-   "at": 5
+   "kind": "resource-consumable-office",
+   "at": 14
   },
   "m3-base/oil-barrel": {
    "glb": "0f4bb7230c",
@@ -33241,12 +33241,12 @@
   "m3-base/paint-tube-01": {
    "glb": "4415fb9d91",
    "kind": "resource-consumable",
-   "at": 15
+   "at": 8
   },
   "m3-base/paint-tube-02": {
    "glb": "a652648369",
    "kind": "resource-consumable",
-   "at": 16
+   "at": 9
   },
   "m3-base/paintbrush-01": {
    "glb": "f11adb9410",
@@ -33350,8 +33350,8 @@
   },
   "m3-base/paper-pad": {
    "glb": "a85326e020",
-   "kind": "resource-consumable",
-   "at": 17
+   "kind": "resource-consumable-office",
+   "at": 15
   },
   "m3-base/paper-tidy": {
    "glb": "498e58e4df",
@@ -33360,8 +33360,8 @@
   },
   "m3-base/paperclip": {
    "glb": "35b2533f45",
-   "kind": "resource-materials-components-hardware",
-   "at": 9
+   "kind": "resource-consumable-office",
+   "at": 16
   },
   "m3-base/park-bench": {
    "glb": "602ec77608",
@@ -33400,8 +33400,8 @@
   },
   "m3-base/pen-01": {
    "glb": "c2aad22fc9",
-   "kind": "resource-consumable",
-   "at": 18
+   "kind": "resource-consumable-office",
+   "at": 17
   },
   "m3-base/pen-tidy": {
    "glb": "5ce4c3d504",
@@ -33410,8 +33410,8 @@
   },
   "m3-base/pencil": {
    "glb": "335fbe24fe",
-   "kind": "resource-consumable",
-   "at": 19
+   "kind": "resource-consumable-office",
+   "at": 18
   },
   "m3-base/petri-dish": {
    "glb": "5ceb9ccdb5",
@@ -33441,7 +33441,7 @@
   "m3-base/pill-01": {
    "glb": "81b4ad1fb8",
    "kind": "resource-consumable",
-   "at": 20
+   "at": 10
   },
   "m3-base/pill-bottle": {
    "glb": "1554032955",
@@ -33580,8 +33580,8 @@
   },
   "m3-base/push-pin": {
    "glb": "efad73b1f5",
-   "kind": "resource-materials-components-hardware",
-   "at": 10
+   "kind": "resource-consumable-office",
+   "at": 19
   },
   "m3-base/pyramid-spike": {
    "glb": "c4bcfab072",
@@ -33625,8 +33625,8 @@
   },
   "m3-base/razor-blade": {
    "glb": "c022b887eb",
-   "kind": "actor-held-craft-blade",
-   "at": 5
+   "kind": "resource-consumable-office",
+   "at": 20
   },
   "m3-base/rectangular-planter": {
    "glb": "7c149b2876",
@@ -33685,8 +33685,8 @@
   },
   "m3-base/ring-binder": {
    "glb": "ab99f9cd0f",
-   "kind": "resource-knowledge",
-   "at": 6
+   "kind": "resource-consumable-office",
+   "at": 21
   },
   "m3-base/roasting-tray": {
    "glb": "9ead285dcc",
@@ -33891,7 +33891,7 @@
   "m3-base/round-handrail-bracket": {
    "glb": "078625b021",
    "kind": "resource-materials-components-hardware",
-   "at": 11
+   "at": 7
   },
   "m3-base/round-shield": {
    "glb": "cb6e48c3b6",
@@ -34315,8 +34315,8 @@
   },
   "m3-base/stapler": {
    "glb": "c354e63356",
-   "kind": "resource-consumable",
-   "at": 21
+   "kind": "resource-consumable-office",
+   "at": 22
   },
   "m3-base/star-01": {
    "glb": "76cf3fda9c",
@@ -34375,13 +34375,13 @@
   },
   "m3-base/sticky-note": {
    "glb": "672f5a1c6b",
-   "kind": "resource-consumable",
-   "at": 22
+   "kind": "resource-consumable-office",
+   "at": 23
   },
   "m3-base/sticky-note-pad": {
    "glb": "b0349522a5",
-   "kind": "resource-consumable",
-   "at": 23
+   "kind": "resource-consumable-office",
+   "at": 24
   },
   "m3-base/stone-archway-01": {
    "glb": "820653e415",
@@ -34451,7 +34451,7 @@
   "m3-base/straw": {
    "glb": "e667de1cb7",
    "kind": "resource-consumable",
-   "at": 24
+   "at": 11
   },
   "m3-base/stretcher-bond-brick": {
    "glb": "a5b8ae24f6",
@@ -34581,7 +34581,7 @@
   "m3-base/toggle-latch": {
    "glb": "bcf8af7e1d",
    "kind": "resource-materials-components-hardware",
-   "at": 12
+   "at": 8
   },
   "m3-base/toilet-roll": {
    "glb": "d2770fea0d",
@@ -34731,7 +34731,7 @@
   "m3-base/vintage-sickle-scythe": {
    "glb": "39361a6490",
    "kind": "actor-held-craft-blade",
-   "at": 6
+   "at": 4
   },
   "m3-base/vinyl": {
    "glb": "8280253c93",
@@ -34805,13 +34805,13 @@
   },
   "m3-base/wax-melting-spoon": {
    "glb": "a56f72d4a5",
-   "kind": "actor-held-craft",
-   "at": 9
+   "kind": "resource-consumable-office",
+   "at": 25
   },
   "m3-base/wax-seal-stamp": {
    "glb": "b43c5d28f1",
-   "kind": "actor-held-craft",
-   "at": 10
+   "kind": "resource-consumable-office",
+   "at": 26
   },
   "m3-base/weathertop-chimney": {
    "glb": "5a27e8a282",
@@ -35111,12 +35111,12 @@
   "makeup/lotion-tube-amber": {
    "glb": "3b4c23ba57",
    "kind": "resource-consumable",
-   "at": 25
+   "at": 12
   },
   "makeup/lotion-tube-azure": {
    "glb": "2b1330eb46",
    "kind": "resource-consumable",
-   "at": 26
+   "at": 13
   },
   "makeup/makeup-bag": {
    "glb": "9c5a062368",
@@ -35141,17 +35141,17 @@
   "makeup/palette-open-large": {
    "glb": "05a9313513",
    "kind": "resource-consumable",
-   "at": 27
+   "at": 14
   },
   "makeup/palette-open-medium": {
    "glb": "7c1d0cddbb",
    "kind": "resource-consumable",
-   "at": 28
+   "at": 15
   },
   "makeup/palette-open-small": {
    "glb": "6ce5a1565c",
    "kind": "resource-consumable",
-   "at": 29
+   "at": 16
   },
   "makeup/perfume-bottle": {
    "glb": "6940d7adeb",
@@ -35161,7 +35161,7 @@
   "makeup/powder-compact": {
    "glb": "0dff380a84",
    "kind": "resource-consumable",
-   "at": 30
+   "at": 17
   },
   "makeup/tweezers": {
    "glb": "4a7aeb71cb",
@@ -35616,12 +35616,12 @@
   "natuur/campfire-star": {
    "glb": "b3264395bd",
    "kind": "resource-consumable",
-   "at": 31
+   "at": 18
   },
   "natuur/campfire-teepee": {
    "glb": "a3e3e79428",
    "kind": "resource-consumable",
-   "at": 32
+   "at": 19
   },
   "natuur/cattail-1": {
    "glb": "3fe2306cfe",
@@ -37666,32 +37666,32 @@
   "quat-fishing/lure-a": {
    "glb": "2dffbb4be7",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 2
+   "at": 3
   },
   "quat-fishing/lure-b": {
    "glb": "239c8cd60f",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 3
+   "at": 4
   },
   "quat-fishing/lure-c": {
    "glb": "6debda01d2",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 4
+   "at": 5
   },
   "quat-fishing/lure-d": {
    "glb": "d6c813b2d2",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 5
+   "at": 6
   },
   "quat-fishing/lure-e": {
    "glb": "e99991a1f0",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 6
+   "at": 7
   },
   "quat-fishing/lure-f": {
    "glb": "72e134ea61",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 7
+   "at": 8
   },
   "quat-fishing/moorish-idol": {
    "glb": "707686f00c",
@@ -39011,7 +39011,7 @@
   "quat-megakit/clamp": {
    "glb": "44502df8a6",
    "kind": "resource-materials-components-hardware",
-   "at": 13
+   "at": 9
   },
   "quat-megakit/column-hollow": {
    "glb": "4a7de085b8",
@@ -39641,7 +39641,7 @@
   "quat-pirate/anchor": {
    "glb": "e9abe28be7",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 8
+   "at": 9
   },
   "quat-pirate/axe": {
    "glb": "2c4ad73173",
@@ -39815,8 +39815,8 @@
   },
   "quat-pirate/papers": {
    "glb": "e00594d655",
-   "kind": "resource-knowledge",
-   "at": 7
+   "kind": "resource-consumable-office",
+   "at": 27
   },
   "quat-pirate/pirate-anne": {
    "glb": "ec5d6ee21c",
@@ -41940,18 +41940,18 @@
   },
   "quat-survival/match": {
    "glb": "7481fd356c",
-   "kind": "resource-consumable",
-   "at": 33
+   "kind": "resource-consumable-office",
+   "at": 28
   },
   "quat-survival/match-burnt": {
    "glb": "4cabcaa454",
-   "kind": "resource-consumable",
-   "at": 34
+   "kind": "resource-consumable-office",
+   "at": 29
   },
   "quat-survival/matchbox": {
    "glb": "8d9f879cab",
    "kind": "resource-consumable",
-   "at": 35
+   "at": 20
   },
   "quat-survival/pan": {
    "glb": "71a507380e",
@@ -43011,7 +43011,7 @@
   "rey-studio/carving-knife": {
    "glb": "432a99c547",
    "kind": "actor-held-craft-blade",
-   "at": 7
+   "at": 5
   },
   "rey-studio/easel-leaning": {
    "glb": "9c5ee8356f",
@@ -43701,7 +43701,7 @@
   "rgp-medieval/campfire": {
    "glb": "b0175ee65a",
    "kind": "resource-consumable",
-   "at": 36
+   "at": 21
   },
   "rgp-medieval/cheese-wedge": {
    "glb": "9b71d85698",
@@ -43866,7 +43866,7 @@
   "rgp-medieval/hook": {
    "glb": "bbce514cff",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 9
+   "at": 10
   },
   "rgp-medieval/horse": {
    "glb": "ace535de0d",
@@ -43966,7 +43966,7 @@
   "rgp-medieval/meat-hook": {
    "glb": "f779a315a0",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 10
+   "at": 11
   },
   "rgp-medieval/mushroom-1": {
    "glb": "9f6d89cebe",
@@ -46955,13 +46955,13 @@
   },
   "styloo-school/binder-green": {
    "glb": "f4e626a489",
-   "kind": "resource-knowledge",
-   "at": 8
+   "kind": "resource-consumable-office",
+   "at": 30
   },
   "styloo-school/binder-red": {
    "glb": "76d43ad529",
-   "kind": "resource-knowledge",
-   "at": 9
+   "kind": "resource-consumable-office",
+   "at": 31
   },
   "styloo-school/book-blue": {
    "glb": "c74f0a2543",
@@ -47060,8 +47060,8 @@
   },
   "styloo-school/chalk": {
    "glb": "512a78f726",
-   "kind": "resource-consumable",
-   "at": 37
+   "kind": "resource-consumable-office",
+   "at": 32
   },
   "styloo-school/chalkboard": {
    "glb": "6eaf0297fd",
@@ -47195,18 +47195,18 @@
   },
   "styloo-school/marker-black": {
    "glb": "6210b83364",
-   "kind": "resource-consumable",
-   "at": 38
+   "kind": "resource-consumable-office",
+   "at": 33
   },
   "styloo-school/marker-green": {
    "glb": "ca08e4839f",
-   "kind": "resource-consumable",
-   "at": 39
+   "kind": "resource-consumable-office",
+   "at": 34
   },
   "styloo-school/marker-red": {
    "glb": "39a8a7bd76",
-   "kind": "resource-consumable",
-   "at": 40
+   "kind": "resource-consumable-office",
+   "at": 35
   },
   "styloo-school/microscope": {
    "glb": "fd731c31bc",
@@ -47251,7 +47251,7 @@
   "styloo-school/paint-palette": {
    "glb": "2a340df30a",
    "kind": "actor-held-craft",
-   "at": 11
+   "at": 9
   },
   "styloo-school/paintbrush": {
    "glb": "687bc4f4b3",
@@ -47280,8 +47280,8 @@
   },
   "styloo-school/pen-blue": {
    "glb": "75ed2da073",
-   "kind": "resource-consumable",
-   "at": 41
+   "kind": "resource-consumable-office",
+   "at": 36
   },
   "styloo-school/pen-cup": {
    "glb": "f702bf48b0",
@@ -47290,28 +47290,28 @@
   },
   "styloo-school/pen-four-colour": {
    "glb": "856185a116",
-   "kind": "resource-consumable",
-   "at": 42
+   "kind": "resource-consumable-office",
+   "at": 37
   },
   "styloo-school/pen-green": {
    "glb": "fc6fbd728c",
-   "kind": "resource-consumable",
-   "at": 43
+   "kind": "resource-consumable-office",
+   "at": 38
   },
   "styloo-school/pen-red": {
    "glb": "793d227cca",
-   "kind": "resource-consumable",
-   "at": 44
+   "kind": "resource-consumable-office",
+   "at": 39
   },
   "styloo-school/pencil-black": {
    "glb": "2b706a101b",
-   "kind": "resource-consumable",
-   "at": 45
+   "kind": "resource-consumable-office",
+   "at": 40
   },
   "styloo-school/pencil-blue": {
    "glb": "66cebd1280",
-   "kind": "resource-consumable",
-   "at": 46
+   "kind": "resource-consumable-office",
+   "at": 41
   },
   "styloo-school/pencil-case": {
    "glb": "6cc6bbeeaa",
@@ -47320,33 +47320,33 @@
   },
   "styloo-school/pencil-green": {
    "glb": "f3b747d13d",
-   "kind": "resource-consumable",
-   "at": 47
+   "kind": "resource-consumable-office",
+   "at": 42
   },
   "styloo-school/pencil-natural": {
    "glb": "9d319065dd",
-   "kind": "resource-consumable",
-   "at": 48
+   "kind": "resource-consumable-office",
+   "at": 43
   },
   "styloo-school/pencil-pink": {
    "glb": "d8a1e30be1",
-   "kind": "resource-consumable",
-   "at": 49
+   "kind": "resource-consumable-office",
+   "at": 44
   },
   "styloo-school/pencil-red": {
    "glb": "525f5bc04c",
-   "kind": "resource-consumable",
-   "at": 50
+   "kind": "resource-consumable-office",
+   "at": 45
   },
   "styloo-school/pencil-white": {
    "glb": "b409534fc2",
-   "kind": "resource-consumable",
-   "at": 51
+   "kind": "resource-consumable-office",
+   "at": 46
   },
   "styloo-school/pencil-yellow": {
    "glb": "72803b38f2",
-   "kind": "resource-consumable",
-   "at": 52
+   "kind": "resource-consumable-office",
+   "at": 47
   },
   "styloo-school/picture-frame": {
    "glb": "05a6dddd44",
@@ -47410,8 +47410,8 @@
   },
   "styloo-school/scissors": {
    "glb": "62436801b6",
-   "kind": "actor-held-craft-blade",
-   "at": 8
+   "kind": "resource-consumable-office",
+   "at": 48
   },
   "styloo-school/shelf-cart": {
    "glb": "13b5d16682",
@@ -47426,12 +47426,12 @@
   "styloo-school/soap-bar-pink": {
    "glb": "21c609bb4a",
    "kind": "resource-consumable",
-   "at": 53
+   "at": 22
   },
   "styloo-school/soap-bar-red": {
    "glb": "9a570bc242",
    "kind": "resource-consumable",
-   "at": 54
+   "at": 23
   },
   "styloo-school/soap-dish": {
    "glb": "1c3b206e34",
@@ -47445,8 +47445,8 @@
   },
   "styloo-school/sticky-notes": {
    "glb": "419add8c62",
-   "kind": "resource-consumable",
-   "at": 55
+   "kind": "resource-consumable-office",
+   "at": 49
   },
   "styloo-school/stool": {
    "glb": "766677155c",
@@ -47856,17 +47856,17 @@
   "taalei-kit/gold-handle": {
    "glb": "59ede53492",
    "kind": "resource-materials-components-hardware",
-   "at": 14
+   "at": 10
   },
   "taalei-kit/gold-knob": {
    "glb": "23f978a88a",
    "kind": "resource-materials-components-hardware",
-   "at": 15
+   "at": 11
   },
   "taalei-kit/gold-lever": {
    "glb": "c6d5707d98",
    "kind": "resource-materials-components-hardware",
-   "at": 16
+   "at": 12
   },
   "taalei-kit/graduation-cap": {
    "glb": "19acf877d1",
@@ -47901,7 +47901,7 @@
   "taalei-kit/hook": {
    "glb": "5d6009ad52",
    "kind": "resource-materials-components-hardware-hook",
-   "at": 11
+   "at": 12
   },
   "taalei-kit/hourglass": {
    "glb": "740e26468c",
@@ -47926,7 +47926,7 @@
   "taalei-kit/iron-ring": {
    "glb": "43da9e0756",
    "kind": "resource-materials-components-hardware",
-   "at": 17
+   "at": 13
   },
   "taalei-kit/jet": {
    "glb": "61c6b9e868",
@@ -47971,7 +47971,7 @@
   "taalei-kit/magnet": {
    "glb": "e06cb351e1",
    "kind": "actor-held-craft",
-   "at": 12
+   "at": 10
   },
   "taalei-kit/military-truck": {
    "glb": "587503f91e",
@@ -48076,7 +48076,7 @@
   "taalei-kit/plunger": {
    "glb": "06ddd1e15c",
    "kind": "actor-held-craft",
-   "at": 13
+   "at": 11
   },
   "taalei-kit/punching-bag": {
    "glb": "994afa8f32",
@@ -48236,32 +48236,32 @@
   "taalei-kit/steel-bar": {
    "glb": "d5a06a1c46",
    "kind": "resource-materials-components-hardware",
-   "at": 18
+   "at": 14
   },
   "taalei-kit/steel-button": {
    "glb": "9cc79e189a",
    "kind": "resource-materials-components-hardware",
-   "at": 19
+   "at": 15
   },
   "taalei-kit/steel-dial": {
    "glb": "b98022af84",
    "kind": "resource-materials-components-hardware",
-   "at": 20
+   "at": 16
   },
   "taalei-kit/steel-handle": {
    "glb": "104f2ff6d5",
    "kind": "resource-materials-components-hardware",
-   "at": 21
+   "at": 17
   },
   "taalei-kit/steel-knob": {
    "glb": "2d209c96a3",
    "kind": "resource-materials-components-hardware",
-   "at": 22
+   "at": 18
   },
   "taalei-kit/steel-lever": {
    "glb": "20f44128bc",
    "kind": "resource-materials-components-hardware",
-   "at": 23
+   "at": 19
   },
   "taalei-kit/stepped-pyramid": {
    "glb": "5b2f7a91b2",
@@ -48466,22 +48466,22 @@
   "taalei-kit/wood-handle": {
    "glb": "4f9cea94ac",
    "kind": "resource-materials-components-hardware",
-   "at": 24
+   "at": 20
   },
   "taalei-kit/wood-knob": {
    "glb": "806a04b388",
    "kind": "resource-materials-components-hardware",
-   "at": 25
+   "at": 21
   },
   "taalei-kit/wood-lever": {
    "glb": "4318f117ba",
    "kind": "resource-materials-components-hardware",
-   "at": 26
+   "at": 22
   },
   "taalei-kit/yellow-button": {
    "glb": "08cd5ca94f",
    "kind": "resource-materials-components-hardware",
-   "at": 27
+   "at": 23
   },
   "vases-pots/pot-large": {
    "glb": "79b4a8951e",
