@@ -10,10 +10,10 @@
   { "id": "l", "limit": null }
  ],
  "exemptTags": ["comp", "plural", "pickup", "broken", "piece"],
- "exemptKinds": ["set", "build-finished-tower-skyscraper", "build-finished-military-castle", "build-platform-deck"],
+ "exemptKinds": ["set", "building-finished-tower-skyscraper", "building-finished-military-castle", "infra-platform-deck"],
  "warnBand": 0.25,
  "kit": { "warn": 1.25, "error": 1.4, "minKinds": 3 },
- "attributeKinds": { "storeys": ["build-finished"], "style": ["build-finished"], "grid": ["building-structure-wall-unit", "building-structure-roof-unit", "build-frame", "build-gate-gateway", "building-structure-doorway", "build-corridor", "building-structure-floor", "build-pillar", "building-structure-stairs", "build-platform-deck", "build-platform", "build-ramp"] },
+ "attributeKinds": { "storeys": ["building-finished"], "style": ["building-finished"], "grid": ["building-structure-wall-unit", "building-structure-roof-unit", "infra-barrier-gate-gateway", "building-structure-doorway", "infra-tunnel", "building-structure-floor", "building-structure-pillar", "building-structure-stairs", "infra-platform-deck", "infra-platform", "infra-ramp"] },
  "mark": ["G05", "G06"],
  "tpu": { "exemptTags": ["plural"], "tagFactors": { "hero": 2 } },
  "sides": { "max": 32, "exemptTags": ["hero"] },
@@ -30,8 +30,8 @@
   "below": { "warn": 0.005, "error": 0.05 },
   "worse": 0.002,
   "base": "origin/main",
-  "belowExempt": ["build-finished", "building-structure-chimney", "building-structure-window", "build-pillar", "build-corridor", "build-puzzle", "build-module", "build-ramp", "build-road", "build-path", "build-track", "building-fixed-door", "build-gate", "building-structure-floor", "building-structure-roof", "building-structure-wall", "build-rampart", "build-arch", "building-structure-doorway", "build-frame", "building-structure-stairs", "build-ladder", "build-platform", "build-bridge", "infra", "gear-machine", "building-fixed-solar", "building-fixed-antenna", "gear-leisure-playground", "decor-sign", "decor-banner", "decor-monument-plinth", "decor-monument-totem", "decor-monument-altar", "decor-monument-grave", "decor-monument-fountain", "building-structure-fireplace"],
-  "belowKept": ["infra-vehicle", "gear-machine-appliance", "gear-machine-forge", "gear-machine-vending", "building-structure-stairs", "build-bridge", "build-platform", "build-ramp", "build-frame"]
+  "belowExempt": ["building-finished", "building-structure-chimney", "building-structure-window", "building-structure-pillar", "infra-tunnel", "infra-puzzle", "infra-ramp", "infra-road", "infra-path", "infra-track", "building-fixed-door", "infra-barrier-gate", "building-structure-floor", "building-structure-roof", "building-structure-wall", "infra-barrier-rampart", "infra-barrier-gate-arch", "building-structure-doorway", "building-structure-stairs", "infra-ladder", "infra-platform", "infra-bridge", "infra", "gear-machine", "building-fixed-solar", "building-fixed-antenna", "gear-leisure-playground", "decor-sign", "decor-banner", "decor-monument-plinth", "decor-monument-totem", "decor-monument-altar", "decor-monument-grave", "decor-monument-fountain", "building-structure-fireplace"],
+  "belowKept": ["infra-vehicle", "gear-machine-appliance", "gear-machine-forge", "gear-machine-vending", "building-structure-stairs", "infra-bridge", "infra-platform", "infra-ramp"]
  },
  "palette": {
   "exemptKinds": ["set"]
