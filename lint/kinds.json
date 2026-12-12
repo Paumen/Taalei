@@ -2249,6 +2249,16 @@
             "pipe section",
             "pipe valve"
            ]
+          },
+          {
+           "id": "resource-materials-components-plumbing-hydrant",
+           "longest.min": 0.3,
+           "longest.max": 0.45,
+           "tpu.max": 5000,
+           "nouns": [
+            "fire hydrant",
+            "hydrant"
+           ]
           }
          ]
         },
@@ -2276,13 +2286,27 @@
             "memory module",
             "ssd"
            ]
+          },
+          {
+           "id": "resource-materials-components-electrical-switch",
+           "longest.min": 0.15,
+           "longest.max": 0.9,
+           "mat.metal": [
+            "metal-steel"
+           ],
+           "tpu.max": 10000,
+           "nouns": [
+            "button (floor)",
+            "pressure plate",
+            "jump pad"
+           ]
           }
          ]
         },
         {
          "id": "resource-materials-components-mechanical",
          "longest.min": 0.1,
-         "longest.max": 0.7,
+         "longest.max": 0.9,
          "thin.min": 0.005,
          "nouns": [
           "cog",
@@ -2292,6 +2316,57 @@
           "piston",
           "propeller",
           "saw blade"
+         ],
+         "children": [
+          {
+           "id": "resource-materials-components-mechanical-wheel",
+           "longest.min": 0.25,
+           "longest.max": 0.5,
+           "defaults": {
+            "high.max": 30
+           },
+           "band.wood-mid": [
+            "camel",
+            "chestnut"
+           ],
+           "tpu.max": 10000,
+           "nouns": [
+            "wheel"
+           ],
+           "children": [
+            {
+             "id": "resource-materials-components-mechanical-wheel-wooden",
+             "nouns": [
+              "wooden wheel",
+              "cartwheel"
+             ]
+            },
+            {
+             "id": "resource-materials-components-mechanical-wheel-tire",
+             "longest.min": 0.3,
+             "longest.max": 0.4,
+             "nouns": [
+              "tire",
+              "tyre",
+              "tire stack"
+             ]
+            }
+           ]
+          },
+          {
+           "id": "resource-materials-components-mechanical-lever",
+           "longest.min": 0.25,
+           "longest.max": 0.6,
+           "mat.metal": [
+            "metal-steel"
+           ],
+           "tpu.max": 10000,
+           "nouns": [
+            "lever",
+            "control lever",
+            "switch lever"
+           ]
+          }
          ]
         }
        ]
@@ -4147,7 +4222,7 @@
     {
      "id": "gear-forge",
      "longest.min": 0.45,
-     "longest.max": 4.0,
+     "longest.max": 4,
      "nouns": [
       "furnace",
       "smelter",
@@ -5333,39 +5408,6 @@
        ]
       },
       {
-       "id": "build-prefab-mechanism",
-       "children": [
-        {
-         "id": "build-prefab-mechanism-lever",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "mat.metal": [
-          "metal-steel"
-         ],
-         "tpu.max": 10000,
-         "nouns": [
-          "lever",
-          "control lever",
-          "switch lever"
-         ]
-        },
-        {
-         "id": "build-prefab-mechanism-button",
-         "longest.min": 0.15,
-         "longest.max": 0.9,
-         "mat.metal": [
-          "metal-steel"
-         ],
-         "tpu.max": 10000,
-         "nouns": [
-          "button (floor)",
-          "pressure plate",
-          "jump pad"
-         ]
-        }
-       ]
-      },
-      {
        "id": "build-prefab-road",
        "longest.min": 0.7,
        "longest.max": 4.5,
@@ -6525,33 +6567,6 @@
            ]
           }
          ]
-        },
-        {
-         "id": "infra-vehicle-land-wheel",
-         "longest.min": 0.25,
-         "longest.max": 0.5,
-         "nouns": [
-          "wheel"
-         ],
-         "children": [
-          {
-           "id": "infra-vehicle-land-wheel-wooden",
-           "nouns": [
-            "wooden wheel",
-            "cartwheel"
-           ]
-          },
-          {
-           "id": "infra-vehicle-land-wheel-tire",
-           "longest.min": 0.3,
-           "longest.max": 0.4,
-           "nouns": [
-            "tire",
-            "tyre",
-            "tire stack"
-           ]
-          }
-         ]
         }
        ]
       }
@@ -6715,16 +6730,6 @@
         "letterbox",
         "post box",
         "night deposit"
-       ]
-      },
-      {
-       "id": "infra-marker-hydrant",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "tpu.max": 5000,
-       "nouns": [
-        "fire hydrant",
-        "hydrant"
        ]
       },
       {

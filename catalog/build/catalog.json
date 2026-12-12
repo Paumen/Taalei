@@ -5197,7 +5197,7 @@
    ],
    "kitCheck": {
     "factor": 1.04,
-    "kinds": 91
+    "kinds": 92
    }
   },
   {
@@ -27633,7 +27633,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 1140
+   "count": 1207
   },
   {
    "id": "resource-food",
@@ -28166,7 +28166,7 @@
    "name": "Materials",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 441
+   "count": 508
   },
   {
    "id": "resource-materials-raw",
@@ -28236,14 +28236,14 @@
    "name": "Components",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 348
+   "count": 415
   },
   {
    "id": "resource-materials-components-structural",
    "name": "Structural",
    "type": "kind",
    "description": "Building stock: planks, bricks, beams, struts, supports.",
-   "count": 88
+   "count": 110
   },
   {
    "id": "resource-materials-components-structural-plank",
@@ -28278,7 +28278,7 @@
    "name": "Hardware",
    "type": "kind",
    "description": "Fittings: knobs, handles, levers, latches, screws, hooks, chains.",
-   "count": 63
+   "count": 65
   },
   {
    "id": "resource-materials-components-hardware-chain",
@@ -28306,7 +28306,7 @@
    "name": "Plumbing",
    "type": "kind",
    "description": "Pipes, taps, valves, drains.",
-   "count": 52
+   "count": 55
   },
   {
    "id": "resource-materials-components-plumbing-pipe",
@@ -28316,11 +28316,18 @@
    "count": 34
   },
   {
+   "id": "resource-materials-components-plumbing-hydrant",
+   "name": "Hydrant",
+   "type": "kind",
+   "description": "Fire hydrant.",
+   "count": 3
+  },
+  {
    "id": "resource-materials-components-electrical",
    "name": "Electrical",
    "type": "kind",
    "description": "Batteries, bulbs, cables, switches, circuit boards.",
-   "count": 13
+   "count": 20
   },
   {
    "id": "resource-materials-components-electrical-circuit",
@@ -28330,11 +28337,46 @@
    "count": 4
   },
   {
+   "id": "resource-materials-components-electrical-switch",
+   "name": "Switch",
+   "type": "kind",
+   "description": "Switches you press or step on: buttons, floor buttons, pressure plates, pads.",
+   "count": 5
+  },
+  {
    "id": "resource-materials-components-mechanical",
    "name": "Mechanical",
    "type": "kind",
    "description": "Moving machine parts: cogs, springs, gaskets, pistons, propellers.",
-   "count": 99
+   "count": 132
+  },
+  {
+   "id": "resource-materials-components-mechanical-wheel",
+   "name": "Wheel",
+   "type": "kind",
+   "description": "wheel",
+   "count": 20
+  },
+  {
+   "id": "resource-materials-components-mechanical-wheel-wooden",
+   "name": "Wooden wheel",
+   "type": "kind",
+   "description": "wooden wheel, cartwheel",
+   "count": 6
+  },
+  {
+   "id": "resource-materials-components-mechanical-wheel-tire",
+   "name": "Tire",
+   "type": "kind",
+   "description": "tire, tyre, tire stack",
+   "count": 5
+  },
+  {
+   "id": "resource-materials-components-mechanical-lever",
+   "name": "Lever",
+   "type": "kind",
+   "description": "Lever pulled or pushed by hand, standing on the floor or fixed to a wall.",
+   "count": 11
   },
   {
    "id": "resource-consumable",
@@ -29555,7 +29597,7 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "count": 2749
+   "count": 2709
   },
   {
    "id": "build-finished",
@@ -29809,7 +29851,7 @@
    "name": "Prefab",
    "type": "kind",
    "description": "Building pieces that snap together: walls, floors, roofs, doors, stairs, roads, bridges, pipes.",
-   "count": 1405,
+   "count": 1367,
    "color": "#a8762a"
   },
   {
@@ -29880,14 +29922,14 @@
    "name": "Floor",
    "type": "kind",
    "description": "floor, ceiling",
-   "count": 149
+   "count": 148
   },
   {
    "id": "build-prefab-floor-unit",
    "name": "Unit",
    "type": "kind",
    "description": "Floor piece covering one full module of the kit grid.",
-   "count": 149
+   "count": 148
   },
   {
    "id": "build-prefab-floor-unit-wood",
@@ -29922,7 +29964,7 @@
    "name": "Roof",
    "type": "kind",
    "description": "roof, gable",
-   "count": 77
+   "count": 70
   },
   {
    "id": "build-prefab-roof-unit",
@@ -29936,7 +29978,7 @@
    "name": "Trim",
    "type": "kind",
    "description": "Single tile or edge strip laid on a roof: roof tile, ridge tile, roof ridge, roof rake.",
-   "count": 9
+   "count": 2
   },
   {
    "id": "build-prefab-roof-tower",
@@ -30013,7 +30055,7 @@
    "name": "Frame",
    "type": "kind",
    "description": "frame, framework, scaffold, structure (open)",
-   "count": 96
+   "count": 84
   },
   {
    "id": "build-prefab-frame-scaffold",
@@ -30122,27 +30164,6 @@
    "count": 4
   },
   {
-   "id": "build-prefab-mechanism",
-   "name": "Mechanism",
-   "type": "kind",
-   "description": "",
-   "count": 18
-  },
-  {
-   "id": "build-prefab-mechanism-lever",
-   "name": "Lever",
-   "type": "kind",
-   "description": "Lever pulled or pushed by hand, standing on the floor or fixed to a wall.",
-   "count": 11
-  },
-  {
-   "id": "build-prefab-mechanism-button",
-   "name": "Floor button",
-   "type": "kind",
-   "description": "Button pressed by foot or by stepping on it: floor button, pressure plate, jump pad.",
-   "count": 7
-  },
-  {
    "id": "build-prefab-road",
    "name": "Road",
    "type": "kind",
@@ -30189,7 +30210,7 @@
    "name": "Interior",
    "type": "kind",
    "description": "Everything inside a building: furniture, lights, bathroom, textiles, fittings.",
-   "count": 802,
+   "count": 800,
    "color": "#c07c8a"
   },
   {
@@ -30317,7 +30338,7 @@
    "name": "Furniture",
    "type": "kind",
    "description": "Furniture: seating, table, bed, storage.",
-   "count": 611
+   "count": 609
   },
   {
    "id": "build-interior-furniture-seating",
@@ -30464,7 +30485,7 @@
    "name": "Storage",
    "type": "kind",
    "description": "chest of drawers, dresser, coat rack, weapon rack",
-   "count": 183
+   "count": 181
   },
   {
    "id": "build-interior-furniture-storage-dresser",
@@ -30499,7 +30520,7 @@
    "name": "Shelf",
    "type": "kind",
    "description": "Boards carried on brackets or a frame, open on the front.",
-   "count": 37
+   "count": 36
   },
   {
    "id": "build-interior-furniture-storage-display",
@@ -30513,7 +30534,7 @@
    "name": "Rack",
    "type": "kind",
    "description": "Open rack for holding goods or gear: ball or dumbbell rack.",
-   "count": 31
+   "count": 30
   },
   {
    "id": "build-interior-furniture-storage-rack-weapon",
@@ -30527,7 +30548,7 @@
    "name": "Coat rack",
    "type": "kind",
    "description": "Standing or wall coat rack with hooks.",
-   "count": 10
+   "count": 9
   },
   {
    "id": "build-interior-furniture-storage-bookcase",
@@ -30611,7 +30632,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 751
+   "count": 724
   },
   {
    "id": "infra-barrier",
@@ -30752,7 +30773,7 @@
    "name": "Vehicle",
    "type": "kind",
    "description": "saddle",
-   "count": 296,
+   "count": 274,
    "color": "#5a7a9c"
   },
   {
@@ -30760,7 +30781,7 @@
    "name": "Watercraft",
    "type": "kind",
    "description": "jetski, jet ski, submarine",
-   "count": 73
+   "count": 71
   },
   {
    "id": "infra-vehicle-watercraft-ship",
@@ -30809,7 +30830,7 @@
    "name": "Land vehicle",
    "type": "kind",
    "description": "Vehicle on land: cart, road vehicle, rail vehicle.",
-   "count": 166
+   "count": 146
   },
   {
    "id": "infra-vehicle-land-cart",
@@ -30868,39 +30889,18 @@
    "count": 36
   },
   {
-   "id": "infra-vehicle-land-wheel",
-   "name": "Wheel",
-   "type": "kind",
-   "description": "wheel",
-   "count": 20
-  },
-  {
-   "id": "infra-vehicle-land-wheel-wooden",
-   "name": "Wooden wheel",
-   "type": "kind",
-   "description": "wooden wheel, cartwheel",
-   "count": 6
-  },
-  {
-   "id": "infra-vehicle-land-wheel-tire",
-   "name": "Tire",
-   "type": "kind",
-   "description": "tire, tyre, tire stack",
-   "count": 5
-  },
-  {
    "id": "infra-marker",
    "name": "Marker",
    "type": "kind",
    "description": "",
-   "count": 138
+   "count": 133
   },
   {
    "id": "infra-marker-light",
    "name": "Street light",
    "type": "kind",
    "description": "Light fixed in place: lamp post, street light, warning beacon.",
-   "count": 49
+   "count": 47
   },
   {
    "id": "infra-marker-light-post",
@@ -30957,13 +30957,6 @@
    "type": "kind",
    "description": "Mailbox on a post or stand, or a deposit slot in a wall.",
    "count": 6
-  },
-  {
-   "id": "infra-marker-hydrant",
-   "name": "Hydrant",
-   "type": "kind",
-   "description": "Fire hydrant.",
-   "count": 3
   },
   {
    "id": "infra-marker-flag",
@@ -33074,8 +33067,6 @@
   "build-prefab-frame-scaffold",
   "build-prefab-ladder",
   "build-prefab-ladder-steel",
-  "build-prefab-mechanism-button",
-  "build-prefab-mechanism-lever",
   "build-prefab-path",
   "build-prefab-pillar",
   "build-prefab-platform",
@@ -33293,8 +33284,6 @@
   "infra-barrier-railing",
   "infra-barrier-wall",
   "infra-marker-flag",
-  "infra-marker-hydrant",
-  "infra-marker-light",
   "infra-marker-light-lantern",
   "infra-marker-light-post",
   "infra-marker-light-street",
@@ -33311,8 +33300,6 @@
   "infra-vehicle-land-road",
   "infra-vehicle-land-road-car",
   "infra-vehicle-land-road-truck",
-  "infra-vehicle-land-wheel",
-  "infra-vehicle-land-wheel-tire",
   "infra-vehicle-watercraft",
   "infra-vehicle-watercraft-boat",
   "infra-vehicle-watercraft-boat-rowboat",
@@ -33387,12 +33374,17 @@
   "resource-knowledge-scroll-rolled",
   "resource-materials-components-electrical",
   "resource-materials-components-electrical-circuit",
+  "resource-materials-components-electrical-switch",
   "resource-materials-components-hardware",
   "resource-materials-components-hardware-chain",
   "resource-materials-components-hardware-fastener",
   "resource-materials-components-hardware-hook",
   "resource-materials-components-mechanical",
+  "resource-materials-components-mechanical-lever",
+  "resource-materials-components-mechanical-wheel",
+  "resource-materials-components-mechanical-wheel-tire",
   "resource-materials-components-plumbing",
+  "resource-materials-components-plumbing-hydrant",
   "resource-materials-components-plumbing-pipe",
   "resource-materials-components-structural",
   "resource-materials-components-structural-brick",
@@ -34616,18 +34608,6 @@
    "longest.min": 0.7,
    "longest.max": 1.2,
    "tpu.max": 5000
-  },
-  "build-prefab-mechanism-button": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.9,
-   "tpu.max": 10000
-  },
-  "build-prefab-mechanism-lever": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.6,
-   "tpu.max": 10000
   },
   "build-prefab-module": {
    "high.max": 8,
@@ -36132,18 +36112,6 @@
    "longest.max": 1.4,
    "tpu.max": 5000
   },
-  "infra-marker-hydrant": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.45,
-   "tpu.max": 5000
-  },
-  "infra-marker-light": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 1,
-   "tpu.max": 5000
-  },
   "infra-marker-light-lantern": {
    "high.max": 8,
    "longest.min": 0.5,
@@ -36252,24 +36220,6 @@
    "high.max": 30,
    "longest.min": 1.2,
    "longest.max": 3,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-wheel": {
-   "high.max": 30,
-   "longest.min": 0.25,
-   "longest.max": 0.5,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-wheel-tire": {
-   "high.max": 30,
-   "longest.min": 0.3,
-   "longest.max": 0.4,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-wheel-wooden": {
-   "high.max": 30,
-   "longest.min": 0.25,
-   "longest.max": 0.5,
    "tpu.max": 10000
   },
   "infra-vehicle-land-wheelchair": {
@@ -36747,6 +36697,12 @@
    "longest.max": 0.2,
    "tpu.max": 10000
   },
+  "resource-materials-components-electrical-switch": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.9,
+   "tpu.max": 10000
+  },
   "resource-materials-components-hardware": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -36773,12 +36729,42 @@
   "resource-materials-components-mechanical": {
    "high.max": 8,
    "longest.min": 0.1,
-   "longest.max": 0.7
+   "longest.max": 0.9
+  },
+  "resource-materials-components-mechanical-lever": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.6,
+   "tpu.max": 10000
+  },
+  "resource-materials-components-mechanical-wheel": {
+   "high.max": 30,
+   "longest.min": 0.25,
+   "longest.max": 0.5,
+   "tpu.max": 10000
+  },
+  "resource-materials-components-mechanical-wheel-tire": {
+   "high.max": 30,
+   "longest.min": 0.3,
+   "longest.max": 0.4,
+   "tpu.max": 10000
+  },
+  "resource-materials-components-mechanical-wheel-wooden": {
+   "high.max": 30,
+   "longest.min": 0.25,
+   "longest.max": 0.5,
+   "tpu.max": 10000
   },
   "resource-materials-components-plumbing": {
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 0.7
+  },
+  "resource-materials-components-plumbing-hydrant": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.45,
+   "tpu.max": 5000
   },
   "resource-materials-components-plumbing-pipe": {
    "high.max": 8,
@@ -38370,7 +38356,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.72,
+   "thickRel": 2.88,
    "lint": [
     {
      "level": "warning",
@@ -38726,7 +38712,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -50824,7 +50810,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.69
   },
   {
    "kit": "bedroom",
@@ -56448,7 +56434,7 @@
    "kit": "dungeon",
    "name": "crank-001",
    "hash": "ef28371254",
-   "kind": "build-prefab-mechanism-lever",
+   "kind": "resource-materials-components-mechanical-lever",
    "size": "s",
    "wdh": [
     0.344,
@@ -56492,11 +56478,6 @@
      "level": "warning",
      "check": "measures",
      "text": "I01 thickRel 0.47 wants min 0.5"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0235 wants min 0.026"
     }
    ]
   },
@@ -56504,7 +56485,7 @@
    "kit": "dungeon",
    "name": "crank",
    "hash": "b61716a942",
-   "kind": "build-prefab-mechanism-lever",
+   "kind": "resource-materials-components-mechanical-lever",
    "size": "s",
    "wdh": [
     0.072,
@@ -56546,12 +56527,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.229 under min 0.25 (build-prefab-mechanism-lever)"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0234 wants min 0.026"
+     "text": "longest 0.229 under min 0.25 (resource-materials-components-mechanical-lever)"
     }
    ]
   },
@@ -58427,7 +58403,7 @@
    "kit": "dungeon-2",
    "name": "lever",
    "hash": "80c9bb93e8",
-   "kind": "build-prefab-mechanism-lever",
+   "kind": "resource-materials-components-mechanical-lever",
    "size": "s",
    "wdh": [
     0.305,
@@ -58465,20 +58441,13 @@
     "metal-steel",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.92,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0223 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.92
   },
   {
    "kit": "dungeon-2",
    "name": "pressure-plate",
    "hash": "143a35ba60",
-   "kind": "build-prefab-mechanism-button",
+   "kind": "resource-materials-components-electrical-switch",
    "size": "s",
    "wdh": [
     0.425,
@@ -58513,7 +58482,7 @@
     "stone-masonry-light",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.91
   },
   {
    "kit": "dungeon-2",
@@ -79536,7 +79505,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-control-lever",
    "hash": "68b24a24ee",
-   "kind": "build-prefab-mechanism-lever",
+   "kind": "resource-materials-components-mechanical-lever",
    "size": "s",
    "wdh": [
     0.248,
@@ -91715,7 +91684,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-concave",
    "hash": "48f2e1aea5",
-   "kind": "build-prefab-roof-trim",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.5,
@@ -91750,7 +91719,8 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded"
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -91758,7 +91728,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-convex",
    "hash": "1b41314b09",
-   "kind": "build-prefab-roof-trim",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.5,
@@ -91793,7 +91763,8 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded"
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -91801,7 +91772,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-eave",
    "hash": "87b2802d84",
-   "kind": "build-prefab-roof-trim",
+   "kind": "resource-materials-components-structural",
    "size": "s",
    "wdh": [
     0.173,
@@ -91836,7 +91807,8 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded"
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -91844,7 +91816,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-rake-straight",
    "hash": "c7d0ee63cd",
-   "kind": "build-prefab-roof-trim",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.5,
@@ -91880,7 +91852,8 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded"
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -91888,7 +91861,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-ridge-end",
    "hash": "342a9d39ce",
-   "kind": "build-prefab-roof-trim",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.75,
@@ -91923,7 +91896,8 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded"
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -91931,7 +91905,7 @@
    "collection": "fs-modular",
    "name": "roof-accent-ridge",
    "hash": "79db66782e",
-   "kind": "build-prefab-roof-trim",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.5,
@@ -91966,7 +91940,8 @@
    ],
    "variant": "fs-town/roof-accent-rake-concave",
    "mark": [
-    "grounded"
+    "grounded",
+    "centered"
    ]
   },
   {
@@ -97471,7 +97446,7 @@
     "ct",
     "metal-steel"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.14
   },
   {
    "kit": "household",
@@ -98669,7 +98644,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.4,
+   "thickRel": 1.48,
    "lint": [
     {
      "level": "warning",
@@ -100650,13 +100625,8 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.43,
+   "thickRel": 0.62,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.43 wants min 0.5"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -100708,7 +100678,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.09,
+   "thickRel": 1.58,
    "lint": [
     {
      "level": "warning",
@@ -100761,13 +100731,8 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.4,
+   "thickRel": 0.57,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.4 wants min 0.5"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -111008,7 +110973,7 @@
     "tba",
     "wood-light"
    ],
-   "thickRel": 1.49,
+   "thickRel": 1.58,
    "lint": [
     {
      "level": "warning",
@@ -111716,7 +111681,7 @@
     "isa",
     "wood-dark"
    ],
-   "thickRel": 1.07,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "warning",
@@ -128405,7 +128370,7 @@
    "kit": "kay-city",
    "name": "fire-hydrant",
    "hash": "225cca4968",
-   "kind": "infra-marker-hydrant",
+   "kind": "resource-materials-components-plumbing-hydrant",
    "size": "s",
    "wdh": [
     0.198,
@@ -128440,7 +128405,7 @@
     "special"
    ],
    "specialBand": "8,0",
-   "thickRel": 2.32
+   "thickRel": 3.42
   },
   {
    "kit": "kay-city",
@@ -136000,7 +135965,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.27
   },
   {
    "kit": "kay-dun-2",
@@ -144544,7 +144509,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 0.78,
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "warning",
@@ -157510,7 +157475,7 @@
     "wood-mid"
    ],
    "variant": "kay-hexagon/building-site-a",
-   "thickRel": 1.61
+   "thickRel": 1.62
   },
   {
    "kit": "kay-hexagon",
@@ -157562,7 +157527,7 @@
     "wood-mid"
    ],
    "variant": "kay-hexagon/building-site-a",
-   "thickRel": 1.44
+   "thickRel": 1.45
   },
   {
    "kit": "kay-hexagon",
@@ -157614,7 +157579,7 @@
     "wood-mid"
    ],
    "variant": "kay-hexagon/building-site-a",
-   "thickRel": 1.73
+   "thickRel": 1.75
   },
   {
    "kit": "kay-hexagon",
@@ -161111,7 +161076,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.25
   },
   {
    "kit": "kay-hexagon",
@@ -163644,7 +163609,7 @@
    "collection": "kay-play",
    "name": "barrier-floor",
    "hash": "4f7b621784",
-   "kind": "build-prefab-floor-unit",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.49,
@@ -166195,7 +166160,7 @@
    "kit": "kay-mixed",
    "name": "fire-hydrant",
    "hash": "33cbbf92c8",
-   "kind": "infra-marker-hydrant",
+   "kind": "resource-materials-components-plumbing-hydrant",
    "size": "s",
    "wdh": [
     0.194,
@@ -166231,7 +166196,7 @@
     "kay",
     "metal-iron-dark"
    ],
-   "thickRel": 2.18
+   "thickRel": 3.2
   },
   {
    "kit": "kay-mixed",
@@ -168602,7 +168567,7 @@
    "collection": "kay-play",
    "name": "button-base",
    "hash": "1829f4938b",
-   "kind": "build-prefab-mechanism-button",
+   "kind": "resource-materials-components-electrical-switch",
    "size": "m",
    "wdh": [
     0.525,
@@ -168639,14 +168604,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.75,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.7
   },
   {
    "kit": "kay-platformer",
@@ -169013,7 +168971,7 @@
    "collection": "kay-play",
    "name": "frame-a",
    "hash": "9cf7135443",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.6,
@@ -169054,7 +169012,7 @@
    "collection": "kay-play",
    "name": "frame-b",
    "hash": "3544cad7a9",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.6,
@@ -169096,7 +169054,7 @@
    "collection": "kay-play",
    "name": "frame-c",
    "hash": "a29904982e",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.548,
@@ -169287,7 +169245,7 @@
    "collection": "kay-play",
    "name": "lever-floor",
    "hash": "26f481d276",
-   "kind": "build-prefab-mechanism-lever",
+   "kind": "resource-materials-components-mechanical-lever",
    "size": "m",
    "wdh": [
     0.36,
@@ -169334,7 +169292,7 @@
    "collection": "kay-play",
    "name": "lever-wall-a",
    "hash": "7589c4450b",
-   "kind": "build-prefab-mechanism-lever",
+   "kind": "resource-materials-components-mechanical-lever",
    "size": "s",
    "wdh": [
     0.24,
@@ -169383,7 +169341,7 @@
    "collection": "kay-play",
    "name": "lever-wall-b",
    "hash": "276ec29453",
-   "kind": "build-prefab-mechanism-lever",
+   "kind": "resource-materials-components-mechanical-lever",
    "size": "s",
    "wdh": [
     0.3,
@@ -170708,7 +170666,7 @@
    "collection": "kay-play",
    "name": "spring-pad",
    "hash": "a9e753ed13",
-   "kind": "build-prefab-mechanism-button",
+   "kind": "resource-materials-components-mechanical",
    "size": "s",
    "wdh": [
     0.45,
@@ -170745,7 +170703,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.72
   },
   {
    "kit": "kay-platformer",
@@ -170785,7 +170743,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 1.03
+   "thickRel": 0.8
   },
   {
    "kit": "kay-platformer",
@@ -174208,7 +174166,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.05
   },
   {
    "kit": "kay-resources",
@@ -180037,7 +179995,7 @@
     "space"
    ],
    "variant": "kay-space/structure-low",
-   "thickRel": 1.43
+   "thickRel": 1.44
   },
   {
    "kit": "kay-space",
@@ -180086,7 +180044,7 @@
     "space"
    ],
    "variant": "kay-space/structure-low",
-   "thickRel": 1.39
+   "thickRel": 1.4
   },
   {
    "kit": "kay-space",
@@ -187606,7 +187564,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.39
   },
   {
    "kit": "ken-arena",
@@ -189764,7 +189722,7 @@
    "collection": "ken-city",
    "name": "debris-tire",
    "hash": "aae22f4f31",
-   "kind": "infra-vehicle-land-wheel",
+   "kind": "resource-materials-components-mechanical-wheel",
    "size": "s",
    "wdh": [
     0.142,
@@ -189799,7 +189757,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.58
+   "thickRel": 1.06
   },
   {
    "kit": "ken-car",
@@ -191007,7 +190965,7 @@
    "collection": "ken-city",
    "name": "wheel-dark",
    "hash": "ecedfeee3d",
-   "kind": "infra-vehicle-land-wheel",
+   "kind": "resource-materials-components-mechanical-wheel",
    "size": "s",
    "wdh": [
     0.163,
@@ -191052,7 +191010,7 @@
    "collection": "ken-city",
    "name": "wheel-default",
    "hash": "b781050c80",
-   "kind": "infra-vehicle-land-wheel",
+   "kind": "resource-materials-components-mechanical-wheel",
    "size": "s",
    "wdh": [
     0.163,
@@ -191097,7 +191055,7 @@
    "collection": "ken-city",
    "name": "wheel-racing",
    "hash": "c6ddd76491",
-   "kind": "infra-vehicle-land-wheel",
+   "kind": "resource-materials-components-mechanical-wheel",
    "size": "s",
    "wdh": [
     0.163,
@@ -191145,7 +191103,7 @@
    "collection": "ken-city",
    "name": "wheel-tractor-back",
    "hash": "91db4afaba",
-   "kind": "infra-vehicle-land-wheel",
+   "kind": "resource-materials-components-mechanical-wheel",
    "size": "s",
    "wdh": [
     0.219,
@@ -191193,7 +191151,7 @@
    "collection": "ken-city",
    "name": "wheel-tractor-dark-back",
    "hash": "e364d73f3f",
-   "kind": "infra-vehicle-land-wheel",
+   "kind": "resource-materials-components-mechanical-wheel",
    "size": "s",
    "wdh": [
     0.219,
@@ -191241,7 +191199,7 @@
    "collection": "ken-city",
    "name": "wheel-tractor-dark-front",
    "hash": "2ac095f251",
-   "kind": "infra-vehicle-land-wheel",
+   "kind": "resource-materials-components-mechanical-wheel",
    "size": "s",
    "wdh": [
     0.15,
@@ -191286,7 +191244,7 @@
    "collection": "ken-city",
    "name": "wheel-tractor-front",
    "hash": "1a0b8c63a6",
-   "kind": "infra-vehicle-land-wheel",
+   "kind": "resource-materials-components-mechanical-wheel",
    "size": "s",
    "wdh": [
     0.15,
@@ -191331,7 +191289,7 @@
    "collection": "ken-city",
    "name": "wheel-truck",
    "hash": "35a1d2cac6",
-   "kind": "infra-vehicle-land-wheel",
+   "kind": "resource-materials-components-mechanical-wheel",
    "size": "s",
    "wdh": [
     0.142,
@@ -192717,7 +192675,7 @@
     "wood-light"
    ],
    "variant": "ken-castle/tower-square-mid-open",
-   "thickRel": 0.85
+   "thickRel": 0.86
   },
   {
    "kit": "ken-castle",
@@ -192761,7 +192719,7 @@
     "wood-light"
    ],
    "variant": "ken-castle/tower-square-mid-open",
-   "thickRel": 0.91
+   "thickRel": 0.92
   },
   {
    "kit": "ken-castle",
@@ -193211,7 +193169,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.88
   },
   {
    "kit": "ken-cave",
@@ -193255,7 +193213,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.94,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -193752,7 +193710,7 @@
      }
     }
    ],
-   "thickRel": 0.61,
+   "thickRel": 0.6,
    "lint": [
     {
      "level": "warning",
@@ -193812,7 +193770,7 @@
     "textile-cloth-mid"
    ],
    "variant": "ken-chars/wheelchair-power",
-   "thickRel": 0.58,
+   "thickRel": 0.57,
    "lint": [
     {
      "level": "warning",
@@ -196309,7 +196267,7 @@
    "kit": "ken-factory",
    "name": "button-floor-round-small",
    "hash": "361fa96b06",
-   "kind": "build-prefab-mechanism-button",
+   "kind": "resource-materials-components-electrical-switch",
    "size": "s",
    "wdh": [
     0.174,
@@ -196348,13 +196306,13 @@
     "tba"
    ],
    "variant": "ken-factory/button-floor-round-small",
-   "thickRel": 0.95
+   "thickRel": 0.89
   },
   {
    "kit": "ken-factory",
    "name": "button-floor-round",
    "hash": "7826c0d16d",
-   "kind": "build-prefab-mechanism-button",
+   "kind": "resource-materials-components-electrical-switch",
    "size": "s",
    "wdh": [
     0.29,
@@ -196393,7 +196351,7 @@
     "tba"
    ],
    "variant": "ken-factory/button-floor-round-small",
-   "thickRel": 1.07
+   "thickRel": 1
   },
   {
    "kit": "ken-factory",
@@ -198134,12 +198092,12 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 2.55,
+   "thickRel": 1.96,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.45 over max 0.7 (resource-materials-components-mechanical)"
+     "text": "longest 1.45 over max 0.9 (resource-materials-components-mechanical)"
     }
    ]
   },
@@ -198186,7 +198144,7 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 1.75
+   "thickRel": 1.35
   },
   {
    "kit": "ken-factory",
@@ -198232,12 +198190,12 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 0.71,
+   "thickRel": 0.54,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "longest 2.135 over max 0.7 (resource-materials-components-mechanical)"
+     "text": "longest 2.135 over max 0.9 (resource-materials-components-mechanical)"
     }
    ]
   },
@@ -198375,14 +198333,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.93,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "size",
-     "text": "longest 0.87 over max 0.7 (resource-materials-components-mechanical)"
-    }
-   ]
+   "thickRel": 0.71
   },
   {
    "kit": "ken-factory",
@@ -198423,14 +198374,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.97,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "size",
-     "text": "longest 0.87 over max 0.7 (resource-materials-components-mechanical)"
-    }
-   ]
+   "thickRel": 0.75
   },
   {
    "kit": "ken-factory",
@@ -198471,7 +198415,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.64
   },
   {
    "kit": "ken-factory",
@@ -198512,13 +198456,13 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.66
   },
   {
    "kit": "ken-factory",
    "name": "lever-double",
    "hash": "f99ba22d2e",
-   "kind": "build-prefab-mechanism-lever",
+   "kind": "resource-materials-components-mechanical-lever",
    "size": "s",
    "wdh": [
     0.313,
@@ -198562,7 +198506,7 @@
    "kit": "ken-factory",
    "name": "lever-single",
    "hash": "315f08adbd",
-   "kind": "build-prefab-mechanism-lever",
+   "kind": "resource-materials-components-mechanical-lever",
    "size": "s",
    "wdh": [
     0.29,
@@ -199754,7 +199698,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 2.59
+   "thickRel": 2
   },
   {
    "kit": "ken-factory",
@@ -199796,7 +199740,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 2.56
+   "thickRel": 1.97
   },
   {
    "kit": "ken-factory",
@@ -199839,7 +199783,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 3.29
+   "thickRel": 2.54
   },
   {
    "kit": "ken-factory",
@@ -199881,7 +199825,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 3.43
+   "thickRel": 2.64
   },
   {
    "kit": "ken-factory",
@@ -200418,7 +200362,7 @@
    "kit": "ken-factory",
    "name": "structure-high",
    "hash": "c275386511",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.136,
@@ -200463,7 +200407,7 @@
    "kit": "ken-factory",
    "name": "structure-medium",
    "hash": "82d1dffae9",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.136,
@@ -200509,7 +200453,7 @@
    "kit": "ken-factory",
    "name": "structure-short",
    "hash": "dcf87a58b0",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.136,
@@ -200554,7 +200498,7 @@
    "kit": "ken-factory",
    "name": "structure-tall",
    "hash": "d9a95cae9f",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.136,
@@ -200600,7 +200544,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-high",
    "hash": "9bd999e3d1",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.136,
@@ -200664,7 +200608,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-medium",
    "hash": "9dbd90ea5f",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.136,
@@ -200729,7 +200673,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-short",
    "hash": "a616250984",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.136,
@@ -200777,7 +200721,7 @@
    "kit": "ken-factory",
    "name": "structure-yellow-tall",
    "hash": "822907e7aa",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.136,
@@ -200825,7 +200769,7 @@
    "kit": "ken-factory",
    "name": "warning-orange",
    "hash": "868f7d6442",
-   "kind": "infra-marker-light",
+   "kind": "resource-materials-components-electrical",
    "size": "m",
    "wdh": [
     0.232,
@@ -200863,13 +200807,13 @@
     "metal-steel",
     "special-emissive"
    ],
-   "thickRel": 1.64
+   "thickRel": 1.91
   },
   {
    "kit": "ken-factory",
    "name": "warning-traffic",
    "hash": "b919e0d05e",
-   "kind": "infra-marker-light",
+   "kind": "resource-materials-components-electrical",
    "size": "m",
    "wdh": [
     0.232,
@@ -200913,7 +200857,7 @@
     "plastic",
     "special-emissive"
    ],
-   "thickRel": 1.79
+   "thickRel": 2.08
   },
   {
    "kit": "ken-food",
@@ -208789,7 +208733,7 @@
     "ken",
     "wood-mid"
    ],
-   "thickRel": 1.17
+   "thickRel": 1.25
   },
   {
    "kit": "ken-furniture",
@@ -208832,7 +208776,7 @@
     "mounted",
     "wood-mid"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.98
   },
   {
    "kit": "ken-furniture",
@@ -220574,7 +220518,7 @@
     "textile-cloth-light",
     "textile-cloth-mid"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.57
   },
   {
    "kit": "ken-market",
@@ -222306,7 +222250,7 @@
     "ken",
     "wood-dark"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.11
   },
   {
    "kit": "ken-mini-dun",
@@ -228529,7 +228473,7 @@
    "kit": "ken-pirate",
    "name": "mast-ropes",
    "hash": "9a579a7845",
-   "kind": "infra-vehicle-watercraft",
+   "kind": "resource-materials-components-structural",
    "size": "l",
    "wdh": [
     1.316,
@@ -228574,20 +228518,13 @@
     "textile-rope",
     "wood-dark"
    ],
-   "variant": "ken-pirate/mast",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0066 wants min 0.026"
-    }
-   ]
+   "variant": "ken-pirate/mast"
   },
   {
    "kit": "ken-pirate",
    "name": "mast",
    "hash": "1e5863803b",
-   "kind": "infra-vehicle-watercraft",
+   "kind": "resource-materials-components-structural",
    "size": "l",
    "wdh": [
     1.316,
@@ -228631,13 +228568,6 @@
    ],
    "specialBand": "6,1",
    "variant": "ken-pirate/mast",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
-    }
-   ],
    "mark": [
     "centered"
    ]
@@ -229831,7 +229761,7 @@
     "wood-dark"
    ],
    "variant": "ken-pirate/structure-fence-sides",
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "ken-pirate",
@@ -229873,7 +229803,7 @@
     "wood-dark"
    ],
    "variant": "ken-pirate/structure-fence-sides",
-   "thickRel": 1.02
+   "thickRel": 1.03
   },
   {
    "kit": "ken-pirate",
@@ -230103,7 +230033,7 @@
     "wood-light"
    ],
    "variant": "ken-pirate/structure",
-   "thickRel": 2.27
+   "thickRel": 2.29
   },
   {
    "kit": "ken-pirate",
@@ -231681,7 +231611,7 @@
    "collection": "ken-mini",
    "name": "lever",
    "hash": "9fb9faee91",
-   "kind": "build-prefab-mechanism-lever",
+   "kind": "resource-materials-components-mechanical-lever",
    "size": "m",
    "wdh": [
     0.488,
@@ -232041,7 +231971,7 @@
    "collection": "ken-mini",
    "name": "spring-anim",
    "hash": "cb2b78198f",
-   "kind": "build-prefab-mechanism-button",
+   "kind": "resource-materials-components-mechanical",
    "size": "m",
    "wdh": [
     0.897,
@@ -232083,7 +232013,7 @@
     "boing",
     "wobble"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.26
   },
   {
    "kit": "ken-platformer",
@@ -234500,12 +234430,12 @@
     "rubber",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.3,
+   "thickRel": 0.29,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.3 wants min 0.5"
+     "text": "I01 thickRel 0.29 wants min 0.5"
     }
    ]
   },
@@ -241854,7 +241784,7 @@
     "ken",
     "wood-dark"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.82
   },
   {
    "kit": "ken-space",
@@ -245563,7 +245493,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.77
   },
   {
    "kit": "ken-space",
@@ -245904,7 +245834,7 @@
     "space"
    ],
    "variant": "ken-space/structure",
-   "thickRel": 1.13,
+   "thickRel": 1.14,
    "lint": [
     {
      "level": "warning",
@@ -245960,7 +245890,7 @@
     "space"
    ],
    "variant": "ken-space/structure",
-   "thickRel": 1.21
+   "thickRel": 1.22
   },
   {
    "kit": "ken-space",
@@ -246055,7 +245985,7 @@
     "space"
    ],
    "variant": "ken-space/structure",
-   "thickRel": 1.2
+   "thickRel": 1.21
   },
   {
    "kit": "ken-space",
@@ -246149,7 +246079,7 @@
     "space"
    ],
    "variant": "ken-space/supports-high",
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "ken-space",
@@ -248502,7 +248432,7 @@
     "space"
    ],
    "variant": "ken-station/structure",
-   "thickRel": 1.05
+   "thickRel": 1.06
   },
   {
    "kit": "ken-station",
@@ -248641,7 +248571,7 @@
     "space"
    ],
    "variant": "ken-station/structure",
-   "thickRel": 0.92
+   "thickRel": 0.93
   },
   {
    "kit": "ken-station",
@@ -253038,7 +252968,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.49
+   "thickRel": 1.5
   },
   {
    "kit": "ken-survival",
@@ -253126,7 +253056,7 @@
     "metal-iron-mid"
    ],
    "variant": "ken-survival/structure-metal",
-   "thickRel": 1.96,
+   "thickRel": 1.98,
    "lint": [
     {
      "level": "warning",
@@ -253314,7 +253244,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.24
+   "thickRel": 1.25
   },
   {
    "kit": "ken-survival",
@@ -253357,7 +253287,7 @@
     "wood-dark"
    ],
    "variant": "ken-survival/structure-canvas",
-   "thickRel": 0.86
+   "thickRel": 0.87
   },
   {
    "kit": "ken-survival",
@@ -254396,7 +254326,7 @@
     "wood-dark"
    ],
    "variant": "ken-town/balcony-wall",
-   "thickRel": 0.77
+   "thickRel": 0.78
   },
   {
    "kit": "ken-town",
@@ -258656,7 +258586,7 @@
    "collection": "ken-village",
    "name": "wheel",
    "hash": "0961f45c51",
-   "kind": "infra-vehicle-land-wheel-wooden",
+   "kind": "resource-materials-components-mechanical-wheel-wooden",
    "size": "s",
    "wdh": [
     0.071,
@@ -263884,7 +263814,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-water/buoy",
-   "thickRel": 1.37
+   "thickRel": 1.45
   },
   {
    "kit": "ken-water",
@@ -263931,7 +263861,7 @@
     "tba"
    ],
    "variant": "ken-water/buoy",
-   "thickRel": 1.9
+   "thickRel": 2.01
   },
   {
    "kit": "ken-water",
@@ -286037,7 +285967,7 @@
    "kit": "lpa-west",
    "name": "wheel-a",
    "hash": "4e81908a01",
-   "kind": "infra-vehicle-land-wheel-wooden",
+   "kind": "resource-materials-components-mechanical-wheel-wooden",
    "size": "s",
    "wdh": [
     0.066,
@@ -286078,7 +286008,7 @@
    "kit": "lpa-west",
    "name": "wheel-b",
    "hash": "8153148279",
-   "kind": "infra-vehicle-land-wheel-wooden",
+   "kind": "resource-materials-components-mechanical-wheel-wooden",
    "size": "s",
    "wdh": [
     0.067,
@@ -289633,7 +289563,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.54
   },
   {
    "kit": "m3-base",
@@ -290401,7 +290331,7 @@
    "kit": "m3-base",
    "name": "car-tire-01",
    "hash": "07c3da371b",
-   "kind": "infra-vehicle-land-wheel-tire",
+   "kind": "resource-materials-components-mechanical-wheel-tire",
    "size": "s",
    "wdh": [
     0.152,
@@ -290436,20 +290366,13 @@
     "rubber"
    ],
    "variant": "m3-base/car-tire-01",
-   "thickRel": 0.41,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.74
   },
   {
    "kit": "m3-base",
    "name": "car-tire-02",
    "hash": "f138fcd315",
-   "kind": "infra-vehicle-land-wheel-tire",
+   "kind": "resource-materials-components-mechanical-wheel-tire",
    "size": "s",
    "wdh": [
     0.152,
@@ -290484,14 +290407,7 @@
     "rubber"
    ],
    "variant": "m3-base/car-tire-01",
-   "thickRel": 0.41,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.74
   },
   {
    "kit": "m3-base",
@@ -290754,7 +290670,7 @@
    "kit": "m3-base",
    "name": "cartwheel",
    "hash": "6c519ae8bf",
-   "kind": "infra-vehicle-land-wheel-wooden",
+   "kind": "resource-materials-components-mechanical-wheel-wooden",
    "size": "s",
    "wdh": [
     0.071,
@@ -291020,7 +290936,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.61
   },
   {
    "kit": "m3-base",
@@ -291412,7 +291328,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.67
+   "thickRel": 0.72
   },
   {
    "kit": "m3-base",
@@ -292465,7 +292381,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.54
+   "thickRel": 0.57
   },
   {
    "kit": "m3-base",
@@ -292547,7 +292463,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/coat-stand-01",
-   "thickRel": 1.53
+   "thickRel": 1.63
   },
   {
    "kit": "m3-base",
@@ -292588,7 +292504,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/coat-stand-01",
-   "thickRel": 1.08
+   "thickRel": 1.16
   },
   {
    "kit": "m3-base",
@@ -294917,7 +294833,7 @@
    "kit": "m3-base",
    "name": "decorative-shelf-bracket",
    "hash": "30bc59d121",
-   "kind": "build-interior-furniture-storage-shelf",
+   "kind": "resource-materials-components-hardware",
    "size": "s",
    "wdh": [
     0.042,
@@ -295882,7 +295798,7 @@
    "kit": "m3-base",
    "name": "double-coat-hook-01",
    "hash": "0cbe83dd62",
-   "kind": "build-interior-furniture-storage-rack-coat",
+   "kind": "resource-materials-components-hardware",
    "size": "s",
    "wdh": [
     0.053,
@@ -295917,7 +295833,7 @@
     "metal-iron-mid",
     "mounted"
    ],
-   "thickRel": 1.11
+   "thickRel": 0.68
   },
   {
    "kit": "m3-base",
@@ -299114,7 +299030,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.73
+   "thickRel": 1.74
   },
   {
    "kit": "m3-base",
@@ -302269,7 +302185,7 @@
     "wood-light"
    ],
    "variant": "m3-base/industrial-shelving-01",
-   "thickRel": 0.77,
+   "thickRel": 0.81,
    "lint": [
     {
      "level": "warning",
@@ -302320,7 +302236,7 @@
     "wood-light"
    ],
    "variant": "m3-base/industrial-shelving-01",
-   "thickRel": 0.71
+   "thickRel": 0.75
   },
   {
    "kit": "m3-base",
@@ -302795,7 +302711,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/japanese-stone-lantern-01",
-   "thickRel": 1.81
+   "thickRel": 1.87
   },
   {
    "kit": "m3-base",
@@ -302836,7 +302752,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/japanese-stone-lantern-01",
-   "thickRel": 1.05
+   "thickRel": 1.09
   },
   {
    "kit": "m3-base",
@@ -306209,7 +306125,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 1.41
+   "thickRel": 2.03
   },
   {
    "kit": "m3-base",
@@ -309286,7 +309202,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.83,
+   "thickRel": 3,
    "lint": [
     {
      "level": "warning",
@@ -310958,7 +310874,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.17
   },
   {
    "kit": "m3-base",
@@ -312813,7 +312729,7 @@
     "m3",
     "metal-iron-mid"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.62
   },
   {
    "kit": "m3-base",
@@ -312897,7 +312813,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.21
   },
   {
    "kit": "m3-base",
@@ -314282,7 +314198,7 @@
    "kit": "m3-base",
    "name": "roman-interlocking-tile",
    "hash": "7b6db9f1db",
-   "kind": "build-prefab-roof-trim",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.487,
@@ -316250,7 +316166,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/gear-01",
-   "thickRel": 0.54
+   "thickRel": 0.42
   },
   {
    "kit": "m3-base",
@@ -316854,14 +316770,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.49,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.49 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.38
   },
   {
    "kit": "m3-base",
@@ -318763,7 +318672,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 1.23
+   "thickRel": 0.95
   },
   {
    "kit": "m3-base",
@@ -324401,7 +324310,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/wine-rack-01",
-   "thickRel": 0.54,
+   "thickRel": 0.56,
    "mark": [
     "centered"
    ]
@@ -324448,7 +324357,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/wine-rack-01",
-   "thickRel": 0.58
+   "thickRel": 0.61
   },
   {
    "kit": "m3-base",
@@ -334380,7 +334289,7 @@
     "pm",
     "wood-dark"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.29
   },
   {
    "kit": "pm-store",
@@ -334896,7 +334805,7 @@
      }
     }
    ],
-   "thickRel": 0.83,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "warning",
@@ -340180,7 +340089,7 @@
    "kit": "quat-apocalypse",
    "name": "fire-hydrant",
    "hash": "cc128da379",
-   "kind": "infra-marker-hydrant",
+   "kind": "resource-materials-components-plumbing-hydrant",
    "size": "s",
    "wdh": [
     0.256,
@@ -340215,7 +340124,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 1.81
+   "thickRel": 2.67
   },
   {
    "kit": "quat-apocalypse",
@@ -341546,7 +341455,7 @@
    "kit": "quat-apocalypse",
    "name": "wheel",
    "hash": "08af00a023",
-   "kind": "infra-vehicle-land-wheel-tire",
+   "kind": "resource-materials-components-mechanical-wheel-tire",
    "size": "s",
    "wdh": [
     0.124,
@@ -341584,13 +341493,13 @@
     "rubber"
    ],
    "variant": "quat-apocalypse/wheel",
-   "thickRel": 0.5
+   "thickRel": 0.91
   },
   {
    "kit": "quat-apocalypse",
    "name": "wheels",
    "hash": "0993fe4edc",
-   "kind": "infra-vehicle-land-wheel-tire",
+   "kind": "resource-materials-components-mechanical-wheel-tire",
    "size": "s",
    "wdh": [
     0.347,
@@ -343076,7 +342985,7 @@
     "rubber"
    ],
    "variant": "quat-cyberpunk/cable",
-   "thickRel": 1.23
+   "thickRel": 1.78
   },
   {
    "kit": "quat-cyberpunk",
@@ -343118,7 +343027,7 @@
     "rubber"
    ],
    "variant": "quat-cyberpunk/cable",
-   "thickRel": 0.91
+   "thickRel": 1.3
   },
   {
    "kit": "quat-cyberpunk",
@@ -343168,7 +343077,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.51,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -343215,7 +343124,7 @@
     "pickup",
     "qua"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.72
   },
   {
    "kit": "quat-cyberpunk",
@@ -343390,7 +343299,7 @@
    "kit": "quat-cyberpunk",
    "name": "lever",
    "hash": "b098729e29",
-   "kind": "build-prefab-mechanism-lever",
+   "kind": "resource-materials-components-mechanical-lever",
    "size": "s",
    "wdh": [
     0.464,
@@ -343427,14 +343336,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 1.39,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0208 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.39
   },
   {
    "kit": "quat-cyberpunk",
@@ -344658,7 +344560,7 @@
    "kit": "quat-cyberpunk",
    "name": "teleporter",
    "hash": "e980fe9c6c",
-   "kind": "build-prefab-mechanism-button",
+   "kind": "resource-materials-components-electrical-switch",
    "size": "m",
    "wdh": [
     0.811,
@@ -344698,14 +344600,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.58,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.014 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.54
   },
   {
    "kit": "quat-cyberpunk",
@@ -346791,7 +346686,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.82,
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "warning",
@@ -348279,7 +348174,7 @@
     "space"
    ],
    "variant": "quat-essentials/shelves-thin-short",
-   "thickRel": 1.04
+   "thickRel": 1.09
   },
   {
    "kit": "quat-essentials",
@@ -348324,7 +348219,7 @@
     "space"
    ],
    "variant": "quat-essentials/shelves-thin-short",
-   "thickRel": 1
+   "thickRel": 1.05
   },
   {
    "kit": "quat-essentials",
@@ -348369,7 +348264,7 @@
     "space"
    ],
    "variant": "quat-essentials/shelves-thin-short",
-   "thickRel": 1.2
+   "thickRel": 1.26
   },
   {
    "kit": "quat-essentials",
@@ -348414,7 +348309,7 @@
     "space"
    ],
    "variant": "quat-essentials/shelves-thin-short",
-   "thickRel": 0.79
+   "thickRel": 0.83
   },
   {
    "kit": "quat-essentials",
@@ -362888,7 +362783,7 @@
     "rubber",
     "space"
    ],
-   "thickRel": 0.34
+   "thickRel": 0.5
   },
   {
    "kit": "quat-megakit",
@@ -364987,7 +364882,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.07,
+   "thickRel": 1.05,
    "lint": [
     {
      "level": "warning",
@@ -365038,7 +364933,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.94,
+   "thickRel": 0.92,
    "lint": [
     {
      "level": "warning",
@@ -365089,7 +364984,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 4.01,
+   "thickRel": 3.93,
    "lint": [
     {
      "level": "warning",
@@ -372866,7 +372761,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.25
+   "thickRel": 1.24
   },
   {
    "kit": "quat-props",
@@ -375377,7 +375272,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.82
   },
   {
    "kit": "quat-props",
@@ -386562,7 +386457,7 @@
    "kit": "quat-shoot",
    "name": "tires",
    "hash": "4c739648c2",
-   "kind": "infra-vehicle-land-wheel-tire",
+   "kind": "resource-materials-components-mechanical-wheel-tire",
    "size": "m",
    "wdh": [
     0.645,
@@ -389728,7 +389623,7 @@
     "qua"
    ],
    "variant": "quat-survival/battery",
-   "thickRel": 1.59
+   "thickRel": 2.3
   },
   {
    "kit": "quat-survival",
@@ -389774,7 +389669,7 @@
     "qua"
    ],
    "variant": "quat-survival/battery",
-   "thickRel": 1.47
+   "thickRel": 2.12
   },
   {
    "kit": "quat-survival",
@@ -404726,7 +404621,7 @@
     "rgp",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.47
+   "thickRel": 1.52
   },
   {
    "kit": "rgp-asia",
@@ -414860,7 +414755,7 @@
    "collection": "rgp",
    "name": "wheel",
    "hash": "8ff177e8ba",
-   "kind": "infra-vehicle-land-wheel-wooden",
+   "kind": "resource-materials-components-mechanical-wheel-wooden",
    "size": "s",
    "wdh": [
     0.07,
@@ -415994,7 +415889,7 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 1.47
+   "thickRel": 1.48
   },
   {
    "kit": "rgp-props",
@@ -416548,7 +416443,7 @@
    "kit": "rgp-props",
    "name": "wheel-a",
    "hash": "821f4508f6",
-   "kind": "infra-vehicle-land-wheel-wooden",
+   "kind": "resource-materials-components-mechanical-wheel-wooden",
    "size": "s",
    "wdh": [
     0.065,
@@ -416636,7 +416531,7 @@
    "collection": "rgp",
    "name": "beam",
    "hash": "69e73c4ba1",
-   "kind": "build-prefab-frame",
+   "kind": "resource-materials-components-structural",
    "size": "m",
    "wdh": [
     0.076,
@@ -416670,7 +416565,14 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 1.54
+   "thickRel": 0.4,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "longest 1 over max 0.8 (resource-materials-components-structural)"
+    }
+   ]
   },
   {
    "kit": "rgp-vintage",
@@ -416885,7 +416787,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.94
+   "thickRel": 1
   },
   {
    "kit": "rgp-vintage",
@@ -421881,7 +421783,7 @@
     "sq",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.25
   },
   {
    "kit": "sq-bowling",
@@ -421980,7 +421882,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.44
+   "thickRel": 1.51
   },
   {
    "kit": "sq-bowling",
@@ -424448,7 +424350,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.74
+   "thickRel": 0.78
   },
   {
    "kit": "sq-fastfood",
@@ -424589,7 +424491,7 @@
     "metal-iron-mid",
     "sq"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.95
   },
   {
    "kit": "sq-gym",
@@ -430035,7 +429937,7 @@
      }
     }
    ],
-   "thickRel": 1.14,
+   "thickRel": 1.2,
    "lint": [
     {
      "level": "warning",
@@ -434805,7 +434707,7 @@
     "rubber",
     "sty"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.08
   },
   {
    "kit": "styloo-furniture",
@@ -443234,7 +443136,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.81
   },
   {
    "kit": "styloo-school",
@@ -447672,7 +447574,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 1.32
+   "thickRel": 1.33
   },
   {
    "kit": "taalei-kit",
@@ -447757,7 +447659,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 0.89,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "error",
@@ -448402,7 +448304,7 @@
     "metal-iron-dark",
     "mounted"
    ],
-   "thickRel": 0.66,
+   "thickRel": 0.67,
    "mark": [
     "grounded",
     "centered"
@@ -452561,7 +452463,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 1.65,
+   "thickRel": 1.66,
    "mark": [
     "centered"
    ]
@@ -452612,7 +452514,7 @@
      }
     }
    ],
-   "thickRel": 0.43,
+   "thickRel": 0.44,
    "lint": [
     {
      "level": "error",
@@ -452670,7 +452572,7 @@
      }
     }
    ],
-   "thickRel": 0.49,
+   "thickRel": 0.5,
    "lint": [
     {
      "level": "error",
@@ -452730,7 +452632,7 @@
      }
     }
    ],
-   "thickRel": 1.48,
+   "thickRel": 1.49,
    "lint": [
     {
      "level": "warning",
@@ -452774,7 +452676,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 1.3,
+   "thickRel": 1.31,
    "mark": [
     "grounded",
     "centered"
@@ -452815,7 +452717,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 1.03,
+   "thickRel": 1.04,
    "mark": [
     "grounded",
     "centered"
@@ -454929,7 +454831,7 @@
      }
     }
    ],
-   "thickRel": 1.12,
+   "thickRel": 1.13,
    "lint": [
     {
      "level": "warning",
@@ -454973,7 +454875,7 @@
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 1.43,
+   "thickRel": 1.44,
    "mark": [
     "grounded",
     "centered"
@@ -455014,7 +454916,7 @@
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 1.04,
+   "thickRel": 1.05,
    "mark": [
     "grounded",
     "centered"
@@ -455070,7 +454972,7 @@
      }
     }
    ],
-   "thickRel": 0.39,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "error",
@@ -466849,7 +466751,7 @@
     "stone-masonry-mid",
     "wizp"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.26
   },
   {
    "kit": "wizp-asia",

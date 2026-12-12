@@ -46,7 +46,7 @@ const SCALE_TABS = [
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
     branches: ['actor', 'gear-venue-target', 'gear-instrument-siege', 'gear-forge',
-      'gear-instrument-science-scale', 'actor-held-optic', 'resource-materials-components', 'build-prefab-mechanism',
+      'gear-instrument-science-scale', 'actor-held-optic', 'resource-materials-components',
       'resource-currency', 'resource-knowledge', 'resource-consumable', 'sweep',
       'gear-instrument-trap'],
   },
