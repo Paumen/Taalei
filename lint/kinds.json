@@ -3511,26 +3511,6 @@
        ]
       },
       {
-       "id": "gear-machine-antenna",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "tpu.max": 5000,
-       "nouns": [
-        "satellite dish",
-        "antenna",
-        "radar"
-       ]
-      },
-      {
-       "id": "gear-machine-solar",
-       "longest.min": 0.9,
-       "longest.max": 1.6,
-       "tpu.max": 5000,
-       "nouns": [
-        "solar panel"
-       ]
-      },
-      {
        "id": "gear-machine-turbine",
        "longest.min": 3,
        "longest.max": 5.5,
@@ -3574,54 +3554,6 @@
        ],
        "children": [
         {
-         "id": "gear-machine-appliance-extractor",
-         "longest.min": 0.4,
-         "longest.max": 0.6,
-         "nouns": [
-          "extractor hood",
-          "range hood",
-          "cooker hood"
-         ]
-        },
-        {
-         "id": "gear-machine-appliance-fridge",
-         "longest.min": 0.5,
-         "longest.max": 1,
-         "thin.min": 0.012,
-         "bands.max": 6,
-         "nouns": [
-          "fridge",
-          "refrigerator",
-          "freezer"
-         ]
-        },
-        {
-         "id": "gear-machine-appliance-oven",
-         "longest.min": 0.5,
-         "longest.max": 0.8,
-         "thin.min": 0.005,
-         "scale": {
-          "big": {
-           "longest.min": 0.7,
-           "longest.max": 1.2
-          }
-         },
-         "nouns": [
-          "oven"
-         ]
-        },
-        {
-         "id": "gear-machine-appliance-laundry",
-         "longest.min": 0.35,
-         "longest.max": 0.5,
-         "nouns": [
-          "washing machine",
-          "washer",
-          "dryer",
-          "washer-dryer"
-         ]
-        },
-        {
          "id": "gear-machine-appliance-stove",
          "longest.min": 0.45,
          "longest.max": 0.7,
@@ -3654,15 +3586,6 @@
           "popcorn machine"
          ],
          "children": [
-          {
-           "id": "gear-machine-appliance-kitchen-microwave",
-           "longest.min": 0.25,
-           "longest.max": 0.35,
-           "thin.min": 0.012,
-           "nouns": [
-            "microwave"
-           ]
-          },
           {
            "id": "gear-machine-appliance-kitchen-coffeemaker",
            "longest.min": 0.3,
@@ -4172,38 +4095,6 @@
        "longest.max": 0.8,
        "nouns": [
         "telescope"
-       ]
-      },
-      {
-       "id": "gear-measure-clock",
-       "longest.min": 0.5,
-       "longest.max": 1,
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
-       "nouns": [
-        "clock",
-        "grandfather clock"
-       ],
-       "children": [
-        {
-         "id": "gear-measure-clock-wall",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "nouns": [
-          "wall clock"
-         ]
-        },
-        {
-         "id": "gear-measure-clock-table",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "nouns": [
-          "alarm clock"
-         ]
-        }
        ]
       }
      ]
@@ -7401,6 +7292,54 @@
          ]
         }
        ]
+      },
+      {
+       "id": "building-fixed-solar",
+       "longest.min": 0.9,
+       "longest.max": 1.6,
+       "tpu.max": 5000,
+       "nouns": [
+        "solar panel"
+       ]
+      },
+      {
+       "id": "building-fixed-antenna",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "tpu.max": 5000,
+       "nouns": [
+        "satellite dish",
+        "antenna",
+        "radar"
+       ]
+      },
+      {
+       "id": "building-fixed-oven",
+       "longest.min": 0.5,
+       "longest.max": 0.8,
+       "thin.min": 0.005,
+       "scale": {
+        "big": {
+         "longest.min": 0.7,
+         "longest.max": 1.2
+        }
+       },
+       "tpu.max": 10000,
+       "nouns": [
+        "oven"
+       ]
+      },
+      {
+       "id": "building-fixed-extractor",
+       "longest.min": 0.4,
+       "longest.max": 0.6,
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "nouns": [
+        "extractor hood",
+        "range hood",
+        "cooker hood"
+       ]
       }
      ]
     },
@@ -7885,6 +7824,74 @@
        "nouns": [
         "floor lamp",
         "standing lamp"
+       ]
+      },
+      {
+       "id": "building-loose-clock",
+       "longest.min": 0.5,
+       "longest.max": 1,
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "clock",
+        "grandfather clock"
+       ],
+       "children": [
+        {
+         "id": "building-loose-clock-wall",
+         "longest.min": 0.25,
+         "longest.max": 0.4,
+         "nouns": [
+          "wall clock"
+         ]
+        },
+        {
+         "id": "building-loose-clock-table",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "nouns": [
+          "alarm clock"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-laundry",
+       "longest.min": 0.35,
+       "longest.max": 0.5,
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "nouns": [
+        "washing machine",
+        "washer",
+        "dryer",
+        "washer-dryer"
+       ]
+      },
+      {
+       "id": "building-loose-fridge",
+       "longest.min": 0.5,
+       "longest.max": 1,
+       "thin.min": 0.012,
+       "bands.max": 6,
+       "tpu.max": 10000,
+       "nouns": [
+        "fridge",
+        "refrigerator",
+        "freezer"
+       ]
+      },
+      {
+       "id": "building-loose-microwave",
+       "longest.min": 0.25,
+       "longest.max": 0.35,
+       "thin.min": 0.012,
+       "tpu.max": 10000,
+       "nouns": [
+        "microwave"
        ]
       }
      ]
