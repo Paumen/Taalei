@@ -2121,8 +2121,8 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 1.11,
-    "kinds": 21
+    "factor": 1.14,
+    "kinds": 20
    }
   },
   {
@@ -30730,7 +30730,7 @@
    "name": "Gate",
    "type": "kind",
    "description": "Gate, turnstile or arch set in a fence or hedge run.",
-   "count": 20
+   "count": 16
   },
   {
    "id": "infra-barrier-fence-picket",
@@ -30744,7 +30744,7 @@
    "name": "Iron",
    "type": "kind",
    "description": "iron fence",
-   "count": 20
+   "count": 24
   },
   {
    "id": "infra-barrier-fence-temporary",
@@ -110933,7 +110933,7 @@
     "wood-light"
    ],
    "variant": "isa-homely/gate-single",
-   "thickRel": 1.59,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "warning",
@@ -154497,7 +154497,7 @@
    "kit": "kay-hallow",
    "name": "arch-gate",
    "hash": "31ac40e537",
-   "kind": "infra-barrier-fence-gate",
+   "kind": "infra-barrier-fence-iron",
    "size": "m",
    "wdh": [
     1.266,
@@ -154539,7 +154539,14 @@
     "tba"
    ],
    "variant": "kay-hallow/arch-gate",
-   "thickRel": 0.73
+   "thickRel": 0.74,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "high 1.324 over max 0.8 (infra-barrier-fence-iron)"
+    }
+   ]
   },
   {
    "kit": "kay-hallow",
@@ -155006,13 +155013,13 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-hallow/fence",
-   "thickRel": 1.25
+   "thickRel": 1.27
   },
   {
    "kit": "kay-hallow",
    "name": "fence-gate-left",
    "hash": "4600bf432e",
-   "kind": "infra-barrier-fence-gate",
+   "kind": "infra-barrier-fence-iron",
    "size": "m",
    "wdh": [
     0.483,
@@ -155049,7 +155056,14 @@
     "scale-big"
    ],
    "variant": "kay-hallow/fence-gate",
-   "thickRel": 0.99
+   "thickRel": 1,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "high 0.9 under min 1 (infra-barrier-fence-iron scale-big)"
+    }
+   ]
   },
   {
    "kit": "kay-hallow",
@@ -155097,7 +155111,7 @@
    "kit": "kay-hallow",
    "name": "fence-gate-right",
    "hash": "be5ec259d7",
-   "kind": "infra-barrier-fence-gate",
+   "kind": "infra-barrier-fence-iron",
    "size": "m",
    "wdh": [
     0.483,
@@ -155134,13 +155148,20 @@
     "scale-big"
    ],
    "variant": "kay-hallow/fence-gate",
-   "thickRel": 1
+   "thickRel": 1,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "high 0.9 under min 1 (infra-barrier-fence-iron scale-big)"
+    }
+   ]
   },
   {
    "kit": "kay-hallow",
    "name": "fence-gate",
    "hash": "72935610da",
-   "kind": "infra-barrier-fence-gate",
+   "kind": "infra-barrier-fence-iron",
    "size": "m",
    "wdh": [
     1.2,
@@ -155181,7 +155202,14 @@
     "tba"
    ],
    "variant": "kay-hallow/fence-gate",
-   "thickRel": 0.82
+   "thickRel": 0.82,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "high 0.9 over max 0.8 (infra-barrier-fence-iron)"
+    }
+   ]
   },
   {
    "kit": "kay-hallow",
@@ -155310,7 +155338,7 @@
     "metal-iron-dark"
    ],
    "variant": "kay-hallow/fence-seperate",
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "kay-hallow",
@@ -155353,7 +155381,7 @@
     "metal-iron-dark"
    ],
    "variant": "kay-hallow/fence-seperate",
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "kay-hallow",
@@ -155399,7 +155427,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-hallow/fence",
-   "thickRel": 1.32
+   "thickRel": 1.34
   },
   {
    "kit": "kay-hallow",
@@ -158749,7 +158777,7 @@
     "stone-masonry-mid",
     "wood-dark"
    ],
-   "thickRel": 3.28
+   "thickRel": 2.5
   },
   {
    "kit": "kay-hexagon",
@@ -158837,7 +158865,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.31
+   "thickRel": 1
   },
   {
    "kit": "kay-hexagon",
@@ -181524,7 +181552,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-spook/fence",
-   "thickRel": 0.69
+   "thickRel": 0.7
   },
   {
    "kit": "kay-spook",
@@ -181571,7 +181599,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-spook/fence",
-   "thickRel": 1.54
+   "thickRel": 1.56
   },
   {
    "kit": "kay-spook",
@@ -181660,7 +181688,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-spook/fence",
-   "thickRel": 1.17
+   "thickRel": 1.19
   },
   {
    "kit": "kay-spook",
@@ -181704,7 +181732,7 @@
     "metal-iron-dark"
    ],
    "variant": "kay-spook/fence",
-   "thickRel": 0.7
+   "thickRel": 0.71
   },
   {
    "kit": "kay-spook",
@@ -214550,7 +214578,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 1.42
+   "thickRel": 1.08
   },
   {
    "kit": "ken-grave",
@@ -215131,7 +215159,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-grave/iron-fence-border-column",
-   "thickRel": 0.98
+   "thickRel": 0.99
   },
   {
    "kit": "ken-grave",
@@ -215178,7 +215206,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-grave/iron-fence-border-curve",
-   "thickRel": 0.81
+   "thickRel": 0.82
   },
   {
    "kit": "ken-grave",
@@ -215268,7 +215296,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-grave/iron-fence",
-   "thickRel": 0.87
+   "thickRel": 0.88
   },
   {
    "kit": "ken-grave",
@@ -215356,7 +215384,7 @@
     "metal-iron-dark"
    ],
    "variant": "ken-grave/iron-fence-border-column",
-   "thickRel": 0.66
+   "thickRel": 0.67
   },
   {
    "kit": "ken-grave",
@@ -221768,7 +221796,7 @@
     "scale-small",
     "tba"
    ],
-   "thickRel": 1.83,
+   "thickRel": 1.39,
    "lint": [
     {
      "level": "warning",
@@ -224779,7 +224807,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.82
+   "thickRel": 1.38
   },
   {
    "kit": "ken-nature",
@@ -251959,7 +251987,14 @@
     "ken",
     "wood-mid"
    ],
-   "thickRel": 0.64
+   "thickRel": 0.49,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.49 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "ken-survival",
@@ -255057,7 +255092,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.48,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "warning",
@@ -269492,7 +269527,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.92,
+   "thickRel": 0.7,
    "lint": [
     {
      "level": "warning",
@@ -315428,7 +315463,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.84,
+   "thickRel": 0.64,
    "lint": [
     {
      "level": "warning",
@@ -325009,7 +325044,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.54
   },
   {
    "kit": "m3-base",
@@ -325347,8 +325382,13 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.61,
+   "thickRel": 0.46,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.46 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -429805,7 +429845,7 @@
     "leaf-light",
     "sty"
    ],
-   "thickRel": 1.31,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -468956,7 +468996,7 @@
     "wizp"
    ],
    "variant": "wizp-grave/iron-fence-short",
-   "thickRel": 1.2,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "warning",
@@ -469010,7 +469050,7 @@
     "wizp"
    ],
    "variant": "wizp-grave/iron-fence-large",
-   "thickRel": 2.81,
+   "thickRel": 2.85,
    "lint": [
     {
      "level": "warning",
@@ -469064,7 +469104,7 @@
     "wizp"
    ],
    "variant": "wizp-grave/iron-fence-large",
-   "thickRel": 2.54,
+   "thickRel": 2.57,
    "lint": [
     {
      "level": "warning",
@@ -469248,7 +469288,7 @@
     "wizp"
    ],
    "variant": "wizp-grave/iron-fence-run",
-   "thickRel": 1.36,
+   "thickRel": 1.37,
    "lint": [
     {
      "level": "warning",
@@ -469302,7 +469342,7 @@
     "wizp"
    ],
    "variant": "wizp-grave/iron-fence-short",
-   "thickRel": 2.34,
+   "thickRel": 2.36,
    "lint": [
     {
      "level": "warning",
