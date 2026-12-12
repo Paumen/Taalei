@@ -19038,8 +19038,8 @@
    ]
   },
   {
-   "id": "gear-machine-appliance-climate",
-   "name": "Climate",
+   "id": "building-fixed-heating",
+   "name": "Heating",
    "type": "kind",
    "description": "Climate: air conditioners and radiators.",
    "models": [
@@ -19099,13 +19099,6 @@
    "name": "Measure",
    "type": "kind",
    "description": "Measures or observes: lab gear, scales, globes, telescopes, clocks.",
-   "models": []
-  },
-  {
-   "id": "gear-measure-astro",
-   "name": "Astronomy",
-   "type": "kind",
-   "description": "Astronomy instrument: telescope, orrery, armillary sphere, globe, star projector.",
    "models": [
     "sq-observatory/armillary-sphere",
     "sq-observatory/star-projector",
@@ -19113,7 +19106,7 @@
    ]
   },
   {
-   "id": "gear-measure-astro-telescope",
+   "id": "gear-measure-telescope",
    "name": "Telescope",
    "type": "kind",
    "description": "telescope, binoculars",
@@ -19127,7 +19120,7 @@
    ]
   },
   {
-   "id": "gear-measure-astro-globe",
+   "id": "gear-measure-globe",
    "name": "Globe",
    "type": "kind",
    "description": "globe",
@@ -19179,22 +19172,6 @@
    ]
   },
   {
-   "id": "gear-leisure-toy-game",
-   "name": "Gamble",
-   "type": "kind",
-   "description": "dice, casino chip, roulette wheel, prize wheel, wheel of fortune, chip tray, big six wheel, deck box",
-   "models": [
-    "ken-arcade/prize-wheel",
-    "sq-casino/roulette-wheel",
-    "taalei-kit/dice",
-    "taalei-kit/dice-pair",
-    "m3-base/d6-dice",
-    "m3-base/d6-rounded-dice",
-    "kay-mixed/ouija-board",
-    "sq-casino/card-spread"
-   ]
-  },
-  {
    "id": "gear-leisure-table",
    "name": "Table",
    "type": "kind",
@@ -19224,7 +19201,16 @@
     "sq-arcade/air-hockey-gear",
     "m3-base/dart",
     "m3-base/table-tennis-paddle",
-    "m3-base/hand-strengthener"
+    "m3-base/hand-strengthener",
+    "zombie-weapons/golf-club",
+    "zombie-weapons/hockey-stick",
+    "household/baseball-bat",
+    "m3-base/baseball-bat",
+    "m3-base/cricket-bat",
+    "household/dumbbell",
+    "m3-base/hex-dumbbell",
+    "m3-base/kettlebell-01",
+    "taalei-kit/kettlebell"
    ]
   },
   {
@@ -19253,7 +19239,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-electrical-circuit",
+   "id": "resource-material-component-electrical-circuit",
    "name": "Circuit",
    "type": "kind",
    "description": "Loose electronic part: circuit board, microchip, memory module, ssd.",
@@ -19405,7 +19391,13 @@
     "quat-cyberpunk/computer",
     "quat-cyberpunk/computer-large",
     "quat-scifi-mod/computer",
-    "quat-scifi-mod/computer-small"
+    "quat-scifi-mod/computer-small",
+    "ken-factory/screen-small",
+    "ken-factory/screen-wide",
+    "ken-factory/screen-panel-small",
+    "ken-factory/screen-panel-flat",
+    "ken-factory/screen-panel-wide",
+    "ken-factory/screen-flat"
    ]
   },
   {
@@ -19438,14 +19430,8 @@
    "type": "kind",
    "description": "Standing or hanging display screen or monitor.",
    "models": [
-    "ken-factory/screen-flat",
     "ken-factory/screen-hanging-small",
     "ken-factory/screen-hanging-wide",
-    "ken-factory/screen-panel-flat",
-    "ken-factory/screen-panel-small",
-    "ken-factory/screen-panel-wide",
-    "ken-factory/screen-small",
-    "ken-factory/screen-wide",
     "ken-station/display-wall",
     "sq-bowling/monitor-rig",
     "sq-lab/vitals-console",
@@ -19643,7 +19629,7 @@
    ]
   },
   {
-   "id": "container-trash-dumpster",
+   "id": "container-dumpster",
    "name": "Dumpster",
    "type": "kind",
    "description": "Large wheeled or lidded waste container.",
@@ -19707,7 +19693,7 @@
    ]
   },
   {
-   "id": "container-can-wateringcan",
+   "id": "container-can-water",
    "name": "Watering can",
    "type": "kind",
    "description": "watering can",
@@ -19773,14 +19759,7 @@
    ]
   },
   {
-   "id": "container-trash",
-   "name": "Trash",
-   "type": "kind",
-   "description": "Container for waste.",
-   "models": []
-  },
-  {
-   "id": "container-trash-trashcan",
+   "id": "container-can-trash",
    "name": "Trashcan",
    "type": "kind",
    "description": "trashcan, trash can, litter bin",
@@ -20418,8 +20397,8 @@
    ]
   },
   {
-   "id": "container-crate-scifi",
-   "name": "Sci-fi crate",
+   "id": "container-crate-futuristic",
+   "name": "Futuristic crate",
    "type": "kind",
    "description": "Futuristic cargo pod, supply crate or canister.",
    "models": [
@@ -21578,7 +21557,7 @@
    ]
   },
   {
-   "id": "resource-food-fish-sushi",
+   "id": "resource-food-meal-sushi",
    "name": "Sushi",
    "type": "kind",
    "description": "sushi, sashimi",
@@ -21839,11 +21818,10 @@
    ]
   },
   {
-   "id": "build-interior",
-   "name": "Interior",
+   "id": "building-fixed-toilet",
+   "name": "Toilet",
    "type": "kind",
-   "description": "Everything inside a building: furniture, lights, bathroom, textiles, fittings.",
-   "color": "#c07c8a",
+   "description": "",
    "models": []
   },
   {
@@ -21880,14 +21858,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture",
-   "name": "Furniture",
-   "type": "kind",
-   "description": "Furniture: seating, table, bed, storage.",
-   "models": []
-  },
-  {
-   "id": "build-interior-furniture-counter",
+   "id": "building-fixed-counter",
    "name": "Counter",
    "type": "kind",
    "description": "counter, kitchen counter, worktop, kitchen bar, prep table",
@@ -21924,7 +21895,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-counter-sink",
+   "id": "building-fixed-sink",
    "name": "Counter sink",
    "type": "kind",
    "description": "Counter or table with a sink basin set in its top.",
@@ -21951,7 +21922,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-counter-display",
+   "id": "building-fixed-counter-display",
    "name": "Display",
    "type": "kind",
    "description": "display case, display counter, glass counter, showcase",
@@ -21964,7 +21935,7 @@
    ]
   },
   {
-   "id": "decor-standing-ornament",
+   "id": "decor-ornament",
    "name": "Ornament",
    "type": "kind",
    "description": "Hung or laid decoration: wreath, garland, stocking.",
@@ -22005,7 +21976,7 @@
    ]
   },
   {
-   "id": "decor-wall-mount",
+   "id": "decor-mount",
    "name": "Mounted head",
    "type": "kind",
    "description": "mounted head, hunting trophy, trophy head, antlers (mounted), shield with crossed swords",
@@ -22024,7 +21995,7 @@
    ]
   },
   {
-   "id": "decor-standing-monument-birdhouse",
+   "id": "decor-monument-birdhouse",
    "name": "Birdhouse",
    "type": "kind",
    "description": "Small house for birds, hung or on a post.",
@@ -22035,7 +22006,7 @@
    ]
   },
   {
-   "id": "decor-wall-wreath",
+   "id": "decor-wreath",
    "name": "Wreath",
    "type": "kind",
    "description": "Ring of greenery, leaves or flowers, hung on a door or wall.",
@@ -22047,14 +22018,7 @@
    ]
   },
   {
-   "id": "build-interior-textile",
-   "name": "Textile",
-   "type": "kind",
-   "description": "Soft furnishing: pillow, rug, curtain, blinds.",
-   "models": []
-  },
-  {
-   "id": "build-interior-textile-mat",
+   "id": "building-loose-mat",
    "name": "Mat",
    "type": "kind",
    "description": "Small floor mat: doormat, yoga mat.",
@@ -22067,7 +22031,7 @@
    ]
   },
   {
-   "id": "build-interior-textile-curtains",
+   "id": "building-loose-curtain",
    "name": "Curtains",
    "type": "kind",
    "description": "Curtains, blinds or a shower curtain, usually on a rail.",
@@ -22084,7 +22048,7 @@
    ]
   },
   {
-   "id": "build-interior-textile-rug",
+   "id": "building-loose-rug",
    "name": "Rug",
    "type": "kind",
    "description": "Flat textile on the floor: rug, carpet, doormat, picnic blanket, folded or spread.",
@@ -22130,16 +22094,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary",
-   "name": "Sanitary",
-   "type": "kind",
-   "description": "Fixed bathroom fitting: toilet, bathtub, shower, washbasin, bathroom mirror, towel rail, changing stall.",
-   "models": [
-    "sq-pool/changing-stall"
-   ]
-  },
-  {
-   "id": "build-interior-sanitary-towelrail",
+   "id": "building-fixed-towelrail",
    "name": "Towel rail",
    "type": "kind",
    "description": "towel rail",
@@ -22154,7 +22109,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary-toiletroll",
+   "id": "building-fixed-toilet-roll",
    "name": "Toilet roll",
    "type": "kind",
    "description": "Toilet roll, a stack of rolls, or a holder with a roll.",
@@ -22170,7 +22125,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary-towelroll",
+   "id": "building-fixed-towelroll",
    "name": "Kitchen roll",
    "type": "kind",
    "description": "Kitchen roll, paper towel, or a standing or wall holder with a roll.",
@@ -22183,7 +22138,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary-shower",
+   "id": "building-fixed-shower",
    "name": "Shower",
    "type": "kind",
    "description": "shower, portable toilet",
@@ -22197,7 +22152,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary-mirror",
+   "id": "building-loose-mirror",
    "name": "Mirror",
    "type": "kind",
    "description": "bathroom mirror",
@@ -22214,7 +22169,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary-toilet",
+   "id": "building-fixed-toilet-toilet",
    "name": "Toilet",
    "type": "kind",
    "description": "toilet, urinal",
@@ -22231,7 +22186,7 @@
    ]
   },
   {
-   "id": "build-interior-sanitary-bath",
+   "id": "building-fixed-bath",
    "name": "Bath",
    "type": "kind",
    "description": "A bathtub, freestanding or built in.",
@@ -22246,7 +22201,7 @@
    ]
   },
   {
-   "id": "build-interior-textile-pillow",
+   "id": "building-loose-pillow",
    "name": "Pillow",
    "type": "kind",
    "description": "pillow, cushion",
@@ -22261,7 +22216,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-bed",
+   "id": "building-loose-bed",
    "name": "Bed",
    "type": "kind",
    "description": "bed, bedroll, bunk, cot, hammock",
@@ -22291,8 +22246,8 @@
    ]
   },
   {
-   "id": "build-interior-furniture-bed-double",
-   "name": "Double bed",
+   "id": "building-loose-bed-king",
+   "name": "King bed",
    "type": "kind",
    "description": "double bed",
    "models": [
@@ -22311,7 +22266,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-bed-bunk",
+   "id": "building-loose-bed-bunk",
    "name": "Bunk bed",
    "type": "kind",
    "description": "Two or more beds stacked in one frame.",
@@ -22324,14 +22279,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-seating",
-   "name": "Seating",
-   "type": "kind",
-   "description": "Seating with no leaf that fits.",
-   "models": []
-  },
-  {
-   "id": "build-interior-furniture-seating-sofa",
+   "id": "building-loose-sofa",
    "name": "Sofa",
    "type": "kind",
    "description": "Upholstered seat for several people: couch, sofa, lounge sofa.",
@@ -22365,14 +22313,14 @@
    ]
   },
   {
-   "id": "build-interior-furniture-seating-bench",
+   "id": "build-bench",
    "name": "Bench",
    "type": "kind",
    "description": "bench, pew",
    "models": []
   },
   {
-   "id": "build-interior-furniture-seating-bench-nobackrest",
+   "id": "build-bench-nobackrest",
    "name": "No backrest",
    "type": "kind",
    "description": "backless bench",
@@ -22404,7 +22352,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-seating-bench-backrest",
+   "id": "build-bench-backrest",
    "name": "Backrest",
    "type": "kind",
    "description": "backed bench",
@@ -22432,7 +22380,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-seating-chair",
+   "id": "building-loose-chair",
    "name": "Chair",
    "type": "kind",
    "description": "chair, throne",
@@ -22494,7 +22442,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-seating-chair-desk",
+   "id": "building-loose-chair-desk",
    "name": "Desk chair",
    "type": "kind",
    "description": "desk chair, office chair",
@@ -22520,7 +22468,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-seating-chair-lounge",
+   "id": "building-loose-chair-lounge",
    "name": "Lounge chair",
    "type": "kind",
    "description": "armchair, lounge chair",
@@ -22546,7 +22494,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-seating-stool",
+   "id": "building-loose-stool",
    "name": "Stool",
    "type": "kind",
    "description": "stool",
@@ -22584,7 +22532,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-seating-stool-bar",
+   "id": "building-loose-stool-bar",
    "name": "Bar stool",
    "type": "kind",
    "description": "Tall stool for a bar, counter or lab bench.",
@@ -22606,7 +22554,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-seating-stool-foot",
+   "id": "building-loose-stool-foot",
    "name": "Foot",
    "type": "kind",
    "description": "footstool, ottoman, footrest, pouffe",
@@ -22617,14 +22565,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-storage",
-   "name": "Storage",
-   "type": "kind",
-   "description": "chest of drawers, dresser, coat rack, weapon rack",
-   "models": []
-  },
-  {
-   "id": "build-interior-furniture-storage-bookcase",
+   "id": "building-loose-bookcase",
    "name": "Bookcase",
    "type": "kind",
    "description": "Free-standing shelving unit or bookcase, open or with doors.",
@@ -22675,7 +22616,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-storage-dresser",
+   "id": "building-loose-dresser",
    "name": "Dresser",
    "type": "kind",
    "description": "Chest of drawers, dresser or low sideboard such as a TV stand.",
@@ -22709,8 +22650,8 @@
    ]
   },
   {
-   "id": "build-interior-furniture-storage-cabinet",
-   "name": "Cabinet",
+   "id": "building-loose-wardrobe",
+   "name": "Wardrobe",
    "type": "kind",
    "description": "Closed or open standing case with a carcass: cabinet, bookcase, wardrobe.",
    "models": [
@@ -22726,7 +22667,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-storage-cabinet-locker",
+   "id": "building-loose-locker",
    "name": "Locker",
    "type": "kind",
    "description": "locker, locker bank, deposit box",
@@ -22741,8 +22682,8 @@
    ]
   },
   {
-   "id": "build-interior-furniture-storage-cabinet-wall",
-   "name": "Wall",
+   "id": "building-fixed-cabinet",
+   "name": "Kitchen cabinet",
    "type": "kind",
    "description": "wall cabinet, upper cabinet, kitchen wall cupboard",
    "models": [
@@ -22767,7 +22708,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-storage-shelf",
+   "id": "building-loose-shelf",
    "name": "Shelf",
    "type": "kind",
    "description": "Boards carried on brackets or a frame, open on the front.",
@@ -22811,7 +22752,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-storage-rack",
+   "id": "building-loose-rack",
    "name": "Rack",
    "type": "kind",
    "description": "Open rack for holding goods or gear: ball or dumbbell rack.",
@@ -22838,7 +22779,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-storage-rack-weapon",
+   "id": "building-loose-rack-weapon",
    "name": "Weapon rack",
    "type": "kind",
    "description": "weapon rack, weapon stand",
@@ -22852,7 +22793,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-storage-rack-coat",
+   "id": "building-loose-rack-coat",
    "name": "Coat rack",
    "type": "kind",
    "description": "Standing or wall coat rack with hooks.",
@@ -22868,7 +22809,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-storage-display",
+   "id": "building-loose-display",
    "name": "Display",
    "type": "kind",
    "description": "Rack, shelf or table that shows goods: display rack, spinner rack, slat wall, prize wall.",
@@ -22888,7 +22829,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-table",
+   "id": "building-loose-table",
    "name": "Table",
    "type": "kind",
    "description": "table, desk, workbench",
@@ -22946,7 +22887,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-table-square",
+   "id": "building-loose-table-square",
    "name": "Square",
    "type": "kind",
    "description": "square table",
@@ -22973,7 +22914,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-table-round",
+   "id": "building-loose-table-round",
    "name": "Round table",
    "type": "kind",
    "description": "Table with a round or oval top.",
@@ -22996,7 +22937,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-table-side",
+   "id": "building-loose-table-side",
    "name": "Side table",
    "type": "kind",
    "description": "side table, nightstand, bedside table, end table",
@@ -23023,7 +22964,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-table-desk",
+   "id": "building-loose-table-desk",
    "name": "Desk",
    "type": "kind",
    "description": "Work or office desk, straight or corner.",
@@ -23046,7 +22987,7 @@
    ]
   },
   {
-   "id": "build-interior-furniture-table-coffee",
+   "id": "building-loose-table-coffee",
    "name": "Coffee",
    "type": "kind",
    "description": "coffee table, low table",
@@ -23083,7 +23024,7 @@
    ]
   },
   {
-   "id": "gear-machine-appliance-blender",
+   "id": "gear-machine-appliance-kitchen-blender",
    "name": "Blender",
    "type": "kind",
    "description": "Appliance that blends or chops food in a jug or bowl: blender, food processor.",
@@ -23096,7 +23037,7 @@
    ]
   },
   {
-   "id": "gear-machine-appliance-toaster",
+   "id": "gear-machine-appliance-kitchen-toaster",
    "name": "Toaster",
    "type": "kind",
    "description": "toaster",
@@ -23123,8 +23064,8 @@
    ]
   },
   {
-   "id": "gear-machine-appliance-stove-range",
-   "name": "Range",
+   "id": "building-fixed-stove",
+   "name": "Built-in stove",
    "type": "kind",
    "description": "Gas, electric or induction stove, range or cooktop.",
    "models": [
@@ -23189,29 +23130,7 @@
    ]
   },
   {
-   "id": "actor-held-utensil-cooking",
-   "name": "Cooking",
-   "type": "kind",
-   "description": "rice paddle, wooden paddle",
-   "models": [
-    "ken-food/cheese-slicer",
-    "ken-food/cooking-fork",
-    "ken-food/pizza-cutter",
-    "cooking-assets/funnel",
-    "cooking-assets/ice-cream-scoop",
-    "cooking-assets/bottle-opener",
-    "cooking-assets/measuring-cup-small",
-    "cooking-assets/measuring-cup-large",
-    "m3-base/pastry-brush",
-    "m3-base/toasting-fork",
-    "m3-base/funnel",
-    "emace-village/scoop",
-    "cooking-assets/pizza-cutter",
-    "isa-kitchen/utensil-crock"
-   ]
-  },
-  {
-   "id": "actor-held-utensil-cooking-spoon",
+   "id": "actor-held-utensil-spoon",
    "name": "Spoon",
    "type": "kind",
    "description": "Long spoon for stirring or serving while cooking: wooden spoon, cooking spoon.",
@@ -23231,11 +23150,23 @@
     "cooking-assets/rice-paddle",
     "isa-kitchen/spoon",
     "styloo-food/ramen-spoon",
-    "styloo-kitchen/wooden-ladle"
+    "styloo-kitchen/wooden-ladle",
+    "cooking-assets/spoon",
+    "isa-picnic/spoon",
+    "jb-kitchen/spoon",
+    "ken-food/spoon",
+    "m3-base/spoon",
+    "m3-base/rice-spoon",
+    "quat-food/spoon",
+    "quat-props/table-spoon",
+    "styloo-furniture/spoon",
+    "styloo-kitchen/spoon",
+    "styloo-kitchen/spoon-long",
+    "quat-interior/spoon"
    ]
   },
   {
-   "id": "actor-held-utensil-cooking-spoon-ladle",
+   "id": "actor-held-utensil-spoon-ladle",
    "name": "Ladle",
    "type": "kind",
    "description": "ladle",
@@ -23247,7 +23178,7 @@
    ]
   },
   {
-   "id": "actor-held-utensil-cooking-knife",
+   "id": "actor-held-utensil-knife",
    "name": "Knife",
    "type": "kind",
    "description": "Kitchen knife for cutting food: chef knife, bread knife.",
@@ -23261,11 +23192,20 @@
     "jb-kitchen/kitchen-knife",
     "m3-base/kitchen-knife",
     "isa-kitchen/knife",
-    "kay-food/knife"
+    "kay-food/knife",
+    "cooking-assets/butter-knife",
+    "cooking-assets/steak-knife",
+    "isa-picnic/knife",
+    "ken-food/knife",
+    "m3-base/knife",
+    "quat-food/knife",
+    "quat-props/table-knife",
+    "styloo-kitchen/knife",
+    "quat-interior/knife"
    ]
   },
   {
-   "id": "actor-held-utensil-cooking-knife-cleaver",
+   "id": "actor-held-utensil-knife-cleaver",
    "name": "Cleaver",
    "type": "kind",
    "description": "cleaver, nakiri knife",
@@ -23279,7 +23219,7 @@
    ]
   },
   {
-   "id": "actor-held-utensil-cooking-knife-block",
+   "id": "container-cookware-block",
    "name": "Block",
    "type": "kind",
    "description": "knife block, knife rack",
@@ -23291,7 +23231,7 @@
    ]
   },
   {
-   "id": "actor-held-utensil-cooking-spatula",
+   "id": "actor-held-utensil-spatula",
    "name": "Spatula",
    "type": "kind",
    "description": "spatula, turner",
@@ -23318,7 +23258,7 @@
    ]
   },
   {
-   "id": "actor-held-utensil-cooking-whisk",
+   "id": "actor-held-utensil-whisk",
    "name": "Whisk",
    "type": "kind",
    "description": "whisk",
@@ -23330,7 +23270,7 @@
    ]
   },
   {
-   "id": "actor-held-utensil-cooking-rollingpin",
+   "id": "actor-held-utensil-rollingpin",
    "name": "Rolling pin",
    "type": "kind",
    "description": "rolling pin",
@@ -23384,7 +23324,7 @@
    ]
   },
   {
-   "id": "container-cookware-pan-saucepan",
+   "id": "container-cookware-pan-sauce",
    "name": "Saucepan",
    "type": "kind",
    "description": "saucepan, sauce pan",
@@ -23560,43 +23500,6 @@
     "styloo-furniture/fork",
     "styloo-kitchen/fork",
     "quat-interior/fork"
-   ]
-  },
-  {
-   "id": "actor-held-utensil-cutlery-knife",
-   "name": "Knife",
-   "type": "kind",
-   "description": "knife (table), table knife, butter knife, steak knife",
-   "models": [
-    "cooking-assets/butter-knife",
-    "cooking-assets/steak-knife",
-    "isa-picnic/knife",
-    "ken-food/knife",
-    "m3-base/knife",
-    "quat-food/knife",
-    "quat-props/table-knife",
-    "styloo-kitchen/knife",
-    "quat-interior/knife"
-   ]
-  },
-  {
-   "id": "actor-held-utensil-cutlery-spoon",
-   "name": "Spoon",
-   "type": "kind",
-   "description": "spoon (table), table spoon, teaspoon, soup spoon, rice spoon",
-   "models": [
-    "cooking-assets/spoon",
-    "isa-picnic/spoon",
-    "jb-kitchen/spoon",
-    "ken-food/spoon",
-    "m3-base/spoon",
-    "m3-base/rice-spoon",
-    "quat-food/spoon",
-    "quat-props/table-spoon",
-    "styloo-furniture/spoon",
-    "styloo-kitchen/spoon",
-    "styloo-kitchen/spoon-long",
-    "quat-interior/spoon"
    ]
   },
   {
@@ -23881,15 +23784,7 @@
    ]
   },
   {
-   "id": "build-interior-light",
-   "name": "Light",
-   "type": "kind",
-   "description": "chandelier",
-   "color": "#f2cb45",
-   "models": []
-  },
-  {
-   "id": "decor-standing-light-candle",
+   "id": "decor-light-candle",
    "name": "Candle",
    "type": "kind",
    "description": "candle, candlestick, candelabra",
@@ -23927,7 +23822,7 @@
    ]
   },
   {
-   "id": "decor-standing-light-brazier",
+   "id": "decor-light-brazier",
    "name": "Brazier",
    "type": "kind",
    "description": "brazier, fire pit, fire grate, fire bowl",
@@ -23945,7 +23840,7 @@
    ]
   },
   {
-   "id": "build-interior-light-lantern",
+   "id": "build-lantern",
    "name": "Lantern",
    "type": "kind",
    "description": "Portable or hanging lantern: hand, hanging or standing lantern.",
@@ -23968,14 +23863,7 @@
    ]
   },
   {
-   "id": "build-interior-light-lamp",
-   "name": "Lamp",
-   "type": "kind",
-   "description": "Indoor lamp: table, floor, wall or ceiling lamp.",
-   "models": []
-  },
-  {
-   "id": "build-interior-light-lamp-ceiling",
+   "id": "building-fixed-ceilinglamp",
    "name": "Ceiling lamp",
    "type": "kind",
    "description": "ceiling lamp, ceiling light",
@@ -24003,7 +23891,7 @@
    ]
   },
   {
-   "id": "build-interior-light-lamp-ceiling-fan",
+   "id": "building-fixed-ceilinglamp-fan",
    "name": "Ceiling fan",
    "type": "kind",
    "description": "Ceiling fan, with or without a light.",
@@ -24017,7 +23905,7 @@
    ]
   },
   {
-   "id": "build-interior-light-lamp-chandelier",
+   "id": "building-fixed-ceilinglamp-chandelier",
    "name": "Chandelier",
    "type": "kind",
    "description": "Chandelier with candles or candle-style arms, not electric.",
@@ -24029,7 +23917,7 @@
    ]
   },
   {
-   "id": "build-interior-light-lamp-table",
+   "id": "building-loose-tablelamp",
    "name": "Table lamp",
    "type": "kind",
    "description": "table lamp, desk lamp",
@@ -24051,7 +23939,7 @@
    ]
   },
   {
-   "id": "build-interior-light-lamp-floor",
+   "id": "building-loose-floorlamp",
    "name": "Floor lamp",
    "type": "kind",
    "description": "Standing lamp on a pole, with a shade.",
@@ -24068,8 +23956,8 @@
    ]
   },
   {
-   "id": "build-interior-light-lamp-wall",
-   "name": "Wall",
+   "id": "building-fixed-walllamp",
+   "name": "Wall lamp",
    "type": "kind",
    "description": "wall lamp, wall light, sconce",
    "models": [
@@ -24301,7 +24189,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-hardware-key",
+   "id": "resource-material-component-key",
    "name": "Key",
    "type": "kind",
    "description": "key",
@@ -24399,14 +24287,14 @@
    ]
   },
   {
-   "id": "resource-materials-raw-metal",
+   "id": "resource-material-raw-metal",
    "name": "Metal",
    "type": "kind",
    "description": "nugget, ore lump",
    "models": []
   },
   {
-   "id": "resource-materials-components-bar",
+   "id": "resource-material-component-bar",
    "name": "Metal bar",
    "type": "kind",
    "description": "Worked metal stock: bars, rods, twisted bars, beams and profiles, alone or stacked.",
@@ -24425,7 +24313,7 @@
    ]
   },
   {
-   "id": "resource-materials-raw-metal-ingot",
+   "id": "resource-material-raw-metal-ingot",
    "name": "Ingot",
    "type": "kind",
    "description": "ingot, bar (metal), gold bar, ingot stack",
@@ -24452,7 +24340,7 @@
    ]
   },
   {
-   "id": "resource-materials-raw-metal-nugget",
+   "id": "resource-material-raw-metal-nugget",
    "name": "Nugget",
    "type": "kind",
    "description": "nugget, ore lump",
@@ -24476,7 +24364,7 @@
    ]
   },
   {
-   "id": "resource-materials-raw-brick",
+   "id": "resource-material-raw-brick",
    "name": "Brick",
    "type": "kind",
    "description": "brick (loose), cut block, breeze block, brick bond sample",
@@ -24515,7 +24403,7 @@
    ]
   },
   {
-   "id": "resource-materials-raw-hide",
+   "id": "resource-material-raw-hide",
    "name": "Hide",
    "type": "kind",
    "description": "hide, leather, hide roll, pelt",
@@ -24530,7 +24418,7 @@
    ]
   },
   {
-   "id": "resource-materials-raw-log",
+   "id": "resource-material-raw-log",
    "name": "Log",
    "type": "kind",
    "description": "log (cut), timber, firewood, cordwood",
@@ -24572,7 +24460,7 @@
    ]
   },
   {
-   "id": "resource-materials-raw-plank",
+   "id": "resource-material-raw-plank",
    "name": "Plank",
    "type": "kind",
    "description": "plank (stock), board (loose)",
@@ -24610,14 +24498,14 @@
    ]
   },
   {
-   "id": "resource-materials-raw-crop",
+   "id": "resource-material-raw-crop",
    "name": "Crop",
    "type": "kind",
    "description": "Harvested field crop kept as stock: wheat, hay.",
    "models": []
   },
   {
-   "id": "resource-materials-raw-crop-wheat",
+   "id": "resource-material-raw-crop-wheat",
    "name": "Wheat",
    "type": "kind",
    "description": "wheat",
@@ -24629,7 +24517,7 @@
    ]
   },
   {
-   "id": "resource-materials-raw-crop-hay",
+   "id": "resource-material-raw-crop-hay",
    "name": "Hay",
    "type": "kind",
    "description": "haystack, hay, hay bale",
@@ -24728,7 +24616,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-mechanical-lever",
+   "id": "resource-material-component-mechanical-lever",
    "name": "Lever",
    "type": "kind",
    "description": "Lever pulled or pushed by hand, standing on the floor or fixed to a wall.",
@@ -24748,7 +24636,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-electrical-switch",
+   "id": "resource-material-component-electrical-switch",
    "name": "Switch",
    "type": "kind",
    "description": "Switches you press or step on: buttons, floor buttons, pressure plates, pads.",
@@ -25096,7 +24984,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-hardware-fastener",
+   "id": "resource-material-component-fastener",
    "name": "Fastener",
    "type": "kind",
    "description": "screw, nail, bolt, pin, tent peg, clothes peg",
@@ -25118,7 +25006,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-hardware-chain",
+   "id": "resource-material-component-chain",
    "name": "Chain",
    "type": "kind",
    "description": "Chain coil, hanging chain, single links and shackles.",
@@ -25137,7 +25025,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-hardware-hook",
+   "id": "resource-material-component-hook",
    "name": "Hook",
    "type": "kind",
    "description": "Hook to hang things from, meat hook, or a fishing lure with its hook.",
@@ -25158,7 +25046,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-textile-rope",
+   "id": "resource-material-component-textile-rope",
    "name": "Rope",
    "type": "kind",
    "description": "Rope coil, bundle, hanging rope, net or cable drum.",
@@ -25230,12 +25118,24 @@
    "type": "kind",
    "description": "Vehicle on land: cart, road vehicle, rail vehicle.",
    "models": [
-    "ken-space/rover"
+    "ken-space/rover",
+    "ken-car/tractor-police",
+    "ken-car/tractor-shovel",
+    "ken-car/tractor",
+    "styloo-farm/tractor",
+    "quat-space/rover",
+    "quat-space/rover-long",
+    "quat-space/rover-round",
+    "lowbudget/digger-a",
+    "lowbudget/digger-b",
+    "lowbudget/digger-c",
+    "pm-store/tank",
+    "kay-space/spacetruck-trailer"
    ]
   },
   {
-   "id": "infra-vehicle-land-rail",
-   "name": "Rail vehicle",
+   "id": "infra-vehicle-land-steamtrain",
+   "name": "Steam train",
    "type": "kind",
    "description": "Vehicle running on rails pulled by steam or not powered: steam locomotive, railway carriage, freight wagon. Electric and diesel ones are under Motor rail.",
    "models": [
@@ -25264,8 +25164,8 @@
    ]
   },
   {
-   "id": "infra-vehicle-land-rail-motor",
-   "name": "Motor rail",
+   "id": "infra-vehicle-land-train",
+   "name": "Train",
    "type": "kind",
    "description": "Rail vehicle driven by electric or diesel power: electric or diesel train, tram, subway, bullet train, monorail.",
    "models": [
@@ -25389,27 +25289,7 @@
    ]
   },
   {
-   "id": "infra-vehicle-land-road",
-   "name": "Road vehicle",
-   "type": "kind",
-   "description": "Motor vehicle driven on roads or fields: truck, tractor, rover, digger.",
-   "models": [
-    "ken-car/tractor-police",
-    "ken-car/tractor-shovel",
-    "ken-car/tractor",
-    "styloo-farm/tractor",
-    "quat-space/rover",
-    "quat-space/rover-long",
-    "quat-space/rover-round",
-    "lowbudget/digger-a",
-    "lowbudget/digger-b",
-    "lowbudget/digger-c",
-    "pm-store/tank",
-    "kay-space/spacetruck-trailer"
-   ]
-  },
-  {
-   "id": "infra-vehicle-land-road-car",
+   "id": "infra-vehicle-land-car",
    "name": "Car",
    "type": "kind",
    "description": "car, sedan, hatchback, suv, taxi, police car, sports car, pickup",
@@ -25445,7 +25325,7 @@
    ]
   },
   {
-   "id": "infra-vehicle-land-road-truck",
+   "id": "infra-vehicle-land-truck",
    "name": "Truck",
    "type": "kind",
    "description": "truck, bus, fire truck, garbage truck, ambulance, delivery truck",
@@ -25478,7 +25358,7 @@
    ]
   },
   {
-   "id": "infra-vehicle-watercraft",
+   "id": "infra-vehicle-water",
    "name": "Watercraft",
    "description": "jetski, jet ski, submarine",
    "type": "kind",
@@ -25490,7 +25370,7 @@
    ]
   },
   {
-   "id": "infra-vehicle-watercraft-boat",
+   "id": "infra-vehicle-water-boat",
    "name": "Boat",
    "type": "kind",
    "description": "Boat with no leaf that fits: motorboat, sailboat, tug, houseboat, raft, inflatable lifeboat.",
@@ -25531,7 +25411,7 @@
    ]
   },
   {
-   "id": "infra-vehicle-watercraft-boat-rowboat",
+   "id": "infra-vehicle-water-boat-rowboat",
    "name": "Rowboat",
    "type": "kind",
    "description": "Open boat moved by oars or a pole: rowboat, canoe, skiff, sampan.",
@@ -25576,7 +25456,7 @@
    ]
   },
   {
-   "id": "infra-vehicle-land-cart-wagon",
+   "id": "infra-vehicle-land-wagon",
    "name": "Wagon",
    "type": "kind",
    "description": "covered wagon, prairie wagon, conestoga",
@@ -25618,7 +25498,7 @@
    ]
   },
   {
-   "id": "infra-vehicle-watercraft-ship",
+   "id": "infra-vehicle-water-ship",
    "name": "Ship",
    "type": "kind",
    "description": "ship, galleon, longship, hull (ship)",
@@ -25649,7 +25529,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-mechanical-wheel",
+   "id": "resource-material-component-mechanical-wheel",
    "name": "Wheel",
    "type": "kind",
    "description": "wheel",
@@ -25666,7 +25546,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-mechanical-wheel-wooden",
+   "id": "resource-material-component-mechanical-wheel-wooden",
    "name": "Wooden wheel",
    "type": "kind",
    "description": "wooden wheel, cartwheel",
@@ -25680,8 +25560,8 @@
    ]
   },
   {
-   "id": "resource-materials-components-mechanical-wheel-tire",
-   "name": "Tire",
+   "id": "resource-material-component-mechanical-wheel-rubber",
+   "name": "Rubber wheel",
    "type": "kind",
    "description": "tire, tyre, tire stack",
    "models": [
@@ -25728,16 +25608,7 @@
    ]
   },
   {
-   "id": "gear-combat-siege-ammunition",
-   "name": "Ammunition",
-   "description": "What a siege weapon throws, with no leaf that fits.",
-   "type": "kind",
-   "models": [
-    "lpa-weapons/ballista-bolt"
-   ]
-  },
-  {
-   "id": "gear-combat-siege-ammunition-cannonball",
+   "id": "gear-combat-ammunition-cannonball",
    "name": "Cannonball",
    "type": "kind",
    "description": "cannonball, bomb, catapult ball",
@@ -26165,7 +26036,8 @@
     "m3-base/barbed-arrowhead",
     "m3-base/u-arrowhead",
     "m3-base/fire-arrowhead",
-    "m3-base/bronze-elliptical-leaf"
+    "m3-base/bronze-elliptical-leaf",
+    "lpa-weapons/ballista-bolt"
    ]
   },
   {
@@ -26237,7 +26109,7 @@
    ]
   },
   {
-   "id": "actor-held-weapon-ranged-firearm-hand",
+   "id": "actor-held-weapon-ranged-firearm-handgun",
    "name": "Handgun",
    "type": "kind",
    "description": "pistol, revolver",
@@ -26277,7 +26149,7 @@
    ]
   },
   {
-   "id": "actor-held-weapon-ranged-firearm-hand-revolver",
+   "id": "actor-held-weapon-ranged-firearm-handgun-revolver",
    "name": "Revolver",
    "type": "kind",
    "description": "Handgun with a revolving cylinder.",
@@ -26369,7 +26241,10 @@
    "name": "Decor",
    "type": "kind",
    "description": "",
-   "models": []
+   "models": [
+    "rgp-asia/rope-bells",
+    "quat-sushi/wall-lattice-red"
+   ]
   },
   {
    "id": "actor-worn",
@@ -26389,28 +26264,26 @@
    ]
   },
   {
-   "id": "actor-held-sport",
-   "name": "Sport",
-   "type": "kind",
-   "description": "",
-   "models": [
-    "zombie-weapons/golf-club",
-    "zombie-weapons/hockey-stick",
-    "household/baseball-bat",
-    "m3-base/baseball-bat",
-    "m3-base/cricket-bat",
-    "household/dumbbell",
-    "m3-base/hex-dumbbell",
-    "m3-base/kettlebell-01",
-    "taalei-kit/kettlebell"
-   ]
-  },
-  {
    "id": "actor-held-utensil",
    "name": "Utensil",
    "type": "kind",
    "description": "",
-   "models": []
+   "models": [
+    "ken-food/cheese-slicer",
+    "ken-food/cooking-fork",
+    "ken-food/pizza-cutter",
+    "cooking-assets/funnel",
+    "cooking-assets/ice-cream-scoop",
+    "cooking-assets/bottle-opener",
+    "cooking-assets/measuring-cup-small",
+    "cooking-assets/measuring-cup-large",
+    "m3-base/pastry-brush",
+    "m3-base/toasting-fork",
+    "m3-base/funnel",
+    "emace-village/scoop",
+    "cooking-assets/pizza-cutter",
+    "isa-kitchen/utensil-crock"
+   ]
   },
   {
    "id": "actor-held-weapon",
@@ -26497,7 +26370,9 @@
    "name": "Build",
    "type": "kind",
    "description": "",
-   "models": []
+   "models": [
+    "sq-pool/changing-stall"
+   ]
   },
   {
    "id": "env-living",
@@ -26521,8 +26396,8 @@
    ]
   },
   {
-   "id": "env-living-fauna-fictional",
-   "name": "Fictional",
+   "id": "env-living-fauna-fantasy",
+   "name": "Fantasy",
    "type": "kind",
    "description": "dragon, alien, monster",
    "models": [
@@ -26987,7 +26862,7 @@
    ]
   },
   {
-   "id": "env-living-flora-coral",
+   "id": "env-living-fauna-coral",
    "name": "Coral",
    "type": "kind",
    "description": "coral, reef",
@@ -27380,8 +27255,8 @@
    ]
   },
   {
-   "id": "env-terrain-remains-bones",
-   "name": "Bones",
+   "id": "env-terrain-remains-bone",
+   "name": "Bone",
    "type": "kind",
    "description": "skeleton (prop), ribcage, carcass",
    "models": [
@@ -27410,7 +27285,7 @@
    ]
   },
   {
-   "id": "env-terrain-remains-bones-limb",
+   "id": "env-terrain-remains-bone-limb",
    "name": "Limb",
    "type": "kind",
    "description": "A single bone off a skeleton.",
@@ -27439,7 +27314,7 @@
    ]
   },
   {
-   "id": "env-terrain-remains-bones-skull",
+   "id": "env-terrain-remains-bone-skull",
    "name": "Skull",
    "type": "kind",
    "description": "skull",
@@ -27455,7 +27330,7 @@
    ]
   },
   {
-   "id": "env-terrain-remains-bones-skull-human",
+   "id": "env-terrain-remains-bone-skull-human",
    "name": "Human skull",
    "type": "kind",
    "description": "human skull",
@@ -27856,7 +27731,7 @@
    "models": []
   },
   {
-   "id": "build-prefab-path",
+   "id": "build-path",
    "name": "Path",
    "type": "kind",
    "description": "Laid path to walk on: stone path, cobbled path, wooden path, paving stones.",
@@ -27980,7 +27855,7 @@
    ]
   },
   {
-   "id": "build-interior-fireplace",
+   "id": "building-structure-fireplace",
    "name": "Fireplace",
    "type": "kind",
    "description": "fireplace, hearth",
@@ -28033,7 +27908,7 @@
    ]
   },
   {
-   "id": "build-prefab-road",
+   "id": "build-road",
    "name": "Road",
    "type": "kind",
    "description": "Paved surface for traffic: road tile, driveway, crossing, pavement.",
@@ -28071,7 +27946,7 @@
    ]
   },
   {
-   "id": "build-prefab-track",
+   "id": "build-track",
    "name": "Track",
    "type": "kind",
    "description": "Rails laid on sleepers for carts and trains: straight, curved and end pieces.",
@@ -28109,14 +27984,14 @@
    ]
   },
   {
-   "id": "build-prefab-bridge",
+   "id": "build-bridge",
    "name": "Bridge",
    "type": "kind",
    "description": "bridge, plank (crossing), rope bridge",
    "models": []
   },
   {
-   "id": "build-prefab-bridge-section",
+   "id": "build-bridge-section",
    "name": "Section",
    "type": "kind",
    "description": "Bridge piece that tiles with its own kind into a crossing.",
@@ -28151,7 +28026,7 @@
    ]
   },
   {
-   "id": "build-prefab-bridge-long",
+   "id": "build-bridge-long",
    "name": "Long",
    "type": "kind",
    "description": "Whole crossing in one model, bank to bank.",
@@ -28172,7 +28047,7 @@
    ]
   },
   {
-   "id": "build-prefab-ladder",
+   "id": "build-ladder",
    "name": "Ladder",
    "type": "kind",
    "description": "ladder",
@@ -28200,7 +28075,7 @@
    ]
   },
   {
-   "id": "build-prefab-ladder-steel",
+   "id": "build-ladder-steel",
    "name": "Steel ladder",
    "type": "kind",
    "description": "Ladder of steel tube or section: pool ladder, stepladder, steel rung ladder.",
@@ -28215,7 +28090,7 @@
    ]
   },
   {
-   "id": "build-prefab-stairs",
+   "id": "building-structure-stairs",
    "name": "Stairs",
    "type": "kind",
    "description": "stairs",
@@ -28258,7 +28133,7 @@
    ]
   },
   {
-   "id": "build-prefab-ramp",
+   "id": "build-ramp",
    "name": "Ramp",
    "type": "kind",
    "description": "ramp, slope (walkway)",
@@ -28276,7 +28151,7 @@
    ]
   },
   {
-   "id": "build-prefab-stairs-curved",
+   "id": "building-structure-stairs-curved",
    "name": "Curved stairs",
    "type": "kind",
    "description": "spiral stairs, curved stairs, winding stairs",
@@ -28289,7 +28164,7 @@
    ]
   },
   {
-   "id": "build-prefab-stairs-open",
+   "id": "building-structure-stairs-open",
    "name": "Open stairs",
    "type": "kind",
    "description": "open stairs, stair flight (open), dock stairs, boarding stairs, catwalk stairs",
@@ -28323,7 +28198,7 @@
    ]
   },
   {
-   "id": "build-prefab-stairs-step",
+   "id": "building-structure-stairs-step",
    "name": "Steps",
    "type": "kind",
    "description": "steps, step, step block",
@@ -28365,7 +28240,10 @@
    "color": "#b08968",
    "models": [
     "rgp-medieval/stakes-a",
-    "rgp-medieval/stakes-b"
+    "rgp-medieval/stakes-b",
+    "quat-apocalypse/traffic-drum",
+    "ken-roads/construction-light",
+    "ken-racing/barrier-wall"
    ]
   },
   {
@@ -28386,17 +28264,6 @@
     "ken-town/hedge-gate",
     "ken-town/hedge-curved",
     "ken-town/hedge"
-   ]
-  },
-  {
-   "id": "infra-barrier-traffic",
-   "name": "Traffic",
-   "type": "kind",
-   "description": "Barrier that guides road traffic: traffic barrier, traffic drum.",
-   "models": [
-    "quat-apocalypse/traffic-drum",
-    "ken-roads/construction-light",
-    "ken-racing/barrier-wall"
    ]
   },
   {
@@ -28443,8 +28310,8 @@
    ]
   },
   {
-   "id": "infra-barrier-fence-iron",
-   "name": "Iron",
+   "id": "infra-barrier-fence-ironbar",
+   "name": "Iron bar",
    "type": "kind",
    "description": "iron fence",
    "models": [
@@ -28547,7 +28414,19 @@
     "m3-base/concrete-bollard",
     "wizp-grave/iron-fence-post-a",
     "wizp-grave/iron-fence-post-b",
-    "wizp-grave/iron-fence-post-c"
+    "wizp-grave/iron-fence-post-c",
+    "fs-house/railing-baluster",
+    "fs-house/railing-post",
+    "fs-temple/stairs-newel-base",
+    "fs-temple/stairs-newel-middle",
+    "fs-temple/stairs-newel-top",
+    "m3-base/baluster-colchester",
+    "m3-base/baluster-oxford",
+    "m3-base/baluster-pembroke",
+    "m3-base/spindle-03",
+    "m3-base/spindle-04",
+    "m3-base/spindle-05",
+    "m3-base/spindle-06"
    ]
   },
   {
@@ -28591,22 +28470,14 @@
    "models": []
   },
   {
-   "id": "build-prefab",
-   "name": "Prefab",
-   "type": "kind",
-   "description": "Building pieces that snap together: walls, floors, roofs, doors, stairs, roads, bridges, pipes.",
-   "color": "#a8762a",
-   "models": []
-  },
-  {
-   "id": "build-prefab-door",
+   "id": "building-fixed-door",
    "name": "Door",
    "type": "kind",
    "description": "The way into a room or a house: the leaf, the opening it hangs in, and the hatch in a floor.",
    "models": []
   },
   {
-   "id": "build-prefab-door-doorway",
+   "id": "building-structure-doorway",
    "name": "Doorway",
    "type": "kind",
    "description": "The opening a door hangs in, with the wall piece around it.",
@@ -28620,7 +28491,7 @@
    ]
   },
   {
-   "id": "build-prefab-door-single",
+   "id": "building-fixed-door-single",
    "name": "Single",
    "type": "kind",
    "description": "The door leaf on its own, without the opening it hangs in.",
@@ -28698,7 +28569,7 @@
    ]
   },
   {
-   "id": "build-prefab-door-trapdoor",
+   "id": "building-fixed-door-trap",
    "name": "Trapdoor",
    "type": "kind",
    "description": "Door lying in a floor or a ceiling.",
@@ -28709,7 +28580,7 @@
    ]
   },
   {
-   "id": "build-prefab-door-double",
+   "id": "building-fixed-door-double",
    "name": "Double",
    "type": "kind",
    "description": "Door with two leaves, hinged or sliding.",
@@ -28723,7 +28594,7 @@
    ]
   },
   {
-   "id": "build-prefab-gate",
+   "id": "build-gate",
    "name": "Gate",
    "type": "kind",
    "description": "The way through a wall or an enclosure: the gateway with its opening, the leaf or portcullis that closes it, and the free-standing portal.",
@@ -28733,7 +28604,7 @@
    ]
   },
   {
-   "id": "build-prefab-gate-gateway",
+   "id": "build-gate-gateway",
    "name": "Gateway",
    "type": "kind",
    "description": "The opening a gate hangs in, with the structure around it.",
@@ -28769,7 +28640,7 @@
    ]
   },
   {
-   "id": "build-prefab-gate-gateway-torii",
+   "id": "build-gate-gateway-torii",
    "name": "Torii",
    "type": "kind",
    "description": "Freestanding shrine gateway of two posts under crossbeams.",
@@ -28782,7 +28653,7 @@
    ]
   },
   {
-   "id": "build-prefab-gate-single",
+   "id": "build-gate-single",
    "name": "Single",
    "type": "kind",
    "description": "The gate leaf on its own, without the opening it hangs in.",
@@ -28802,7 +28673,7 @@
    ]
   },
   {
-   "id": "build-prefab-floor",
+   "id": "building-structure-floor",
    "name": "Floor",
    "type": "kind",
    "description": "Floor piece covering one full module of the kit grid; floor, ceiling.",
@@ -28835,7 +28706,7 @@
    ]
   },
   {
-   "id": "build-prefab-floor-wood",
+   "id": "building-structure-floor-wood",
    "name": "Wood",
    "type": "kind",
    "description": "Floor unit whose walking surface reads as wood: planks, boards, parquet.",
@@ -28891,7 +28762,7 @@
    ]
   },
   {
-   "id": "build-prefab-floor-stone",
+   "id": "building-structure-floor-stone",
    "name": "Stone",
    "type": "kind",
    "description": "stone floor, flagstone floor, cobblestone floor, paving",
@@ -28941,7 +28812,7 @@
    ]
   },
   {
-   "id": "build-prefab-floor-dirt",
+   "id": "building-structure-floor-dirt",
    "name": "Dirt",
    "type": "kind",
    "description": "dirt floor, earth floor",
@@ -28968,7 +28839,7 @@
    ]
   },
   {
-   "id": "build-prefab-floor-tiled",
+   "id": "building-structure-floor-tiled",
    "name": "Tiled",
    "type": "kind",
    "description": "tiled floor, checker floor, kitchen floor",
@@ -28989,7 +28860,7 @@
    ]
   },
   {
-   "id": "build-prefab-frame",
+   "id": "build-frame",
    "name": "Frame",
    "type": "kind",
    "description": "frame, framework, scaffold, structure (open)",
@@ -29043,7 +28914,7 @@
    ]
   },
   {
-   "id": "build-prefab-corridor",
+   "id": "build-corridor",
    "name": "Corridor",
    "type": "kind",
    "description": "Enclosed passage piece: corridor, tunnel.",
@@ -29069,7 +28940,7 @@
    ]
   },
   {
-   "id": "build-prefab-puzzle",
+   "id": "build-puzzle",
    "name": "Puzzle",
    "type": "kind",
    "description": "Puzzle mechanism piece for floor or wall: conduit, track, rotating housing, sliding platform.",
@@ -29157,7 +29028,7 @@
    ]
   },
   {
-   "id": "build-prefab-frame-scaffold",
+   "id": "build-frame-scaffold",
    "name": "Scaffold",
    "type": "kind",
    "description": "Scaffolding: a temporary frame of poles and planks against a build.",
@@ -29204,7 +29075,7 @@
    ]
   },
   {
-   "id": "build-prefab-pillar",
+   "id": "build-pillar",
    "name": "Pillar",
    "type": "kind",
    "description": "Upright pillar or column.",
@@ -29305,7 +29176,7 @@
    ]
   },
   {
-   "id": "build-prefab-roof",
+   "id": "building-structure-roof",
    "name": "Roof",
    "type": "kind",
    "description": "roof, gable",
@@ -29328,7 +29199,7 @@
    ]
   },
   {
-   "id": "build-prefab-roof-tower",
+   "id": "building-structure-roof-tower",
    "name": "Tower roof",
    "type": "kind",
    "description": "Roof that caps a tower: tower roof, roof spire, dome roof.",
@@ -29343,7 +29214,7 @@
    ]
   },
   {
-   "id": "build-prefab-chimney",
+   "id": "building-structure-chimney",
    "name": "Chimney",
    "type": "kind",
    "description": "Chimney on a roof or standing free: chimney, roof chimney, smokestack.",
@@ -29371,7 +29242,7 @@
    ]
   },
   {
-   "id": "build-prefab-roof-unit",
+   "id": "building-structure-roof-unit",
    "name": "Unit",
    "type": "kind",
    "description": "Roof piece covering one full module of the kit grid.",
@@ -29428,7 +29299,7 @@
    ]
   },
   {
-   "id": "build-prefab-wall",
+   "id": "building-structure-wall",
    "name": "Wall",
    "type": "kind",
    "description": "wall, wall segment, corner",
@@ -29439,7 +29310,7 @@
    ]
   },
   {
-   "id": "build-prefab-wall-unit",
+   "id": "building-structure-wall-unit",
    "name": "Unit",
    "type": "kind",
    "description": "Wall piece covering one full module of the kit grid.",
@@ -29585,7 +29456,7 @@
    ]
   },
   {
-   "id": "build-prefab-wall-unit-doorway",
+   "id": "building-structure-wall-unit-doorway",
    "name": "Doorway",
    "type": "kind",
    "description": "Wall piece covering one full module of the kit grid, with a doorway in it.",
@@ -29671,7 +29542,7 @@
    ]
   },
   {
-   "id": "build-prefab-wall-unit-window",
+   "id": "building-structure-wall-unit-window",
    "name": "Window",
    "type": "kind",
    "description": "Wall piece covering one full module of the kit grid, with a window in it.",
@@ -29765,7 +29636,7 @@
    ]
   },
   {
-   "id": "build-prefab-wall-rampart",
+   "id": "build-rampart",
    "name": "Rampart",
    "type": "kind",
    "description": "A segment or corner of a free-standing wall that encloses ground: rampart, curtain wall. A wall that carries a building stays on the parent.",
@@ -29800,7 +29671,7 @@
    ]
   },
   {
-   "id": "build-prefab-wall-arch",
+   "id": "build-arch",
    "name": "Arch",
    "type": "kind",
    "description": "Wall piece shaped as an arch, whole or half.",
@@ -29835,7 +29706,7 @@
    ]
   },
   {
-   "id": "build-prefab-window",
+   "id": "building-structure-window",
    "name": "Window",
    "type": "kind",
    "description": "window, shutter",
@@ -29924,7 +29795,7 @@
    ]
   },
   {
-   "id": "build-prefab-module",
+   "id": "build-module",
    "name": "Building module",
    "type": "kind",
    "description": "Stackable section of a building: tower base, middle or top, crypt section or crypt roof.",
@@ -29944,7 +29815,7 @@
    ]
   },
   {
-   "id": "decor-standing-monument-totem",
+   "id": "decor-monument-totem",
    "name": "Totem",
    "type": "kind",
    "description": "totem, totem pole",
@@ -30002,7 +29873,7 @@
    ]
   },
   {
-   "id": "decor-wall-sign",
+   "id": "decor-sign",
    "name": "Sign",
    "type": "kind",
    "description": "sign, signpost, direction arrow",
@@ -30039,7 +29910,7 @@
    ]
   },
   {
-   "id": "decor-standing-easel",
+   "id": "decor-easel",
    "name": "Easel",
    "type": "kind",
    "description": "Standing easel for a painting, and a small display easel.",
@@ -30052,7 +29923,7 @@
    ]
   },
   {
-   "id": "decor-standing-sign-floor",
+   "id": "tbd-sign-floor",
    "name": "Floor sign",
    "type": "kind",
    "description": "Freestanding sign on the floor: wet floor sign, caution sign, A-frame board.",
@@ -30068,7 +29939,7 @@
    ]
   },
   {
-   "id": "decor-wall-sign-lettering",
+   "id": "decor-sign-lettering",
    "name": "Lettering",
    "type": "kind",
    "description": "Sign spelled out in raised letters, or a marquee.",
@@ -30115,7 +29986,7 @@
    ]
   },
   {
-   "id": "infra-marker-sign-signpost",
+   "id": "infra-marker-sign-post",
    "name": "Signpost",
    "type": "kind",
    "description": "Post carrying pointing arrows or a board.",
@@ -30179,7 +30050,7 @@
    ]
   },
   {
-   "id": "decor-standing-sign-menu",
+   "id": "tbd-sign-menu",
    "name": "Menu",
    "type": "kind",
    "description": "menu board, price board, price totem, rate board",
@@ -30191,7 +30062,7 @@
    ]
   },
   {
-   "id": "decor-standing-monument-grave",
+   "id": "decor-monument-grave",
    "name": "Grave",
    "type": "kind",
    "description": "Stone, cross, slab, mound or border that marks a grave.",
@@ -30258,7 +30129,7 @@
    ]
   },
   {
-   "id": "decor-wall-banner",
+   "id": "decor-banner",
    "name": "Banner",
    "type": "kind",
    "description": "Cloth hung from a crossbar or a wall, read from one side.",
@@ -30287,7 +30158,7 @@
    ]
   },
   {
-   "id": "build-prefab-platform",
+   "id": "build-platform",
    "name": "Platform",
    "type": "kind",
    "description": "Platform with no leaf that fits.",
@@ -30301,7 +30172,7 @@
    ]
   },
   {
-   "id": "build-prefab-platform-catwalk",
+   "id": "build-platform-catwalk",
    "name": "Catwalk",
    "type": "kind",
    "description": "Raised walkway section with rails: straight, corner, junction and cross pieces.",
@@ -30313,7 +30184,7 @@
    ]
   },
   {
-   "id": "build-prefab-platform-deck",
+   "id": "build-platform-deck",
    "name": "Deck",
    "type": "kind",
    "description": "deck, boardwalk",
@@ -30351,7 +30222,7 @@
    ]
   },
   {
-   "id": "build-prefab-platform-dock",
+   "id": "build-platform-dock",
    "name": "Dock",
    "type": "kind",
    "description": "dock, pier, jetty",
@@ -30499,7 +30370,7 @@
    ]
   },
   {
-   "id": "decor-standing-monument-plinth",
+   "id": "decor-monument-plinth",
    "name": "Plinth",
    "type": "kind",
    "description": "Block or column base that holds something up: plinth, pedestal, statue base, staddle stone.",
@@ -30582,7 +30453,7 @@
    ]
   },
   {
-   "id": "decor-wall-frame",
+   "id": "decor-pictureframe",
    "name": "Picture frame",
    "type": "kind",
    "description": "Framed picture or photo, hung or standing.",
@@ -30652,7 +30523,7 @@
    ]
   },
   {
-   "id": "decor-standing-monument-statue",
+   "id": "decor-monument-statue",
    "name": "Sculpture",
    "type": "kind",
    "description": "Statue or sculpted figure, including snowmen and sandcastles.",
@@ -30690,7 +30561,7 @@
    ]
   },
   {
-   "id": "decor-standing-ornament-trophy",
+   "id": "decor-ornament-trophy",
    "name": "Prize",
    "type": "kind",
    "description": "trophy, prize cup",
@@ -30753,11 +30624,19 @@
     "ken-proto/vehicle",
     "ken-proto/vehicle-convertible",
     "isa-playground/cart",
-    "taalei-kit/newtons-cradle"
+    "taalei-kit/newtons-cradle",
+    "sq-casino/card-spread",
+    "m3-base/d6-dice",
+    "m3-base/d6-rounded-dice",
+    "taalei-kit/dice",
+    "taalei-kit/dice-pair",
+    "kay-mixed/ouija-board",
+    "ken-arcade/prize-wheel",
+    "sq-casino/roulette-wheel"
    ]
   },
   {
-   "id": "decor-standing-monument-fountain",
+   "id": "decor-monument-fountain",
    "name": "Fountain",
    "type": "kind",
    "description": "Fountain: a standing water feature with a basin.",
@@ -31164,7 +31043,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-mechanical-hydrant",
+   "id": "resource-material-component-mechanical-hydrant",
    "name": "Hydrant",
    "type": "kind",
    "description": "Fire hydrant.",
@@ -31205,7 +31084,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-factory",
+   "id": "resource-material-component-factory",
    "name": "Factory machine",
    "type": "kind",
    "description": "Factory line machine: robot arm, gantry crane, press, hopper.",
@@ -31240,7 +31119,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-pipe",
+   "id": "resource-material-component-pipe",
    "name": "Pipe",
    "type": "kind",
    "description": "Pipe: single straight, bent and branching pieces, valves and flume sections, pipe runs, and stacks of pipes.",
@@ -31403,7 +31282,7 @@
    ]
   },
   {
-   "id": "gear-leisure-playground-skate",
+   "id": "gear-leisure-skatepark",
    "name": "Skate",
    "type": "kind",
    "description": "skate ramp, half-pipe, grind rail",
@@ -31456,7 +31335,7 @@
    ]
   },
   {
-   "id": "decor-standing-monument-altar",
+   "id": "decor-monument-altar",
    "name": "Altar",
    "type": "kind",
    "description": "Altar or altar stone standing free, a small open shrine.",
@@ -31702,7 +31581,7 @@
    ]
   },
   {
-   "id": "infra-barrier-crowd",
+   "id": "infra-barrier-fence-crowd",
    "name": "Crowd barrier",
    "type": "kind",
    "description": "Free-standing steel barrier to hold back crowds: bike-rack barricade, crowd control barrier.",
@@ -31767,26 +31646,6 @@
     "fs-town/wood-rope-stairs",
     "ken-station/stairs-handrail",
     "ken-station/stairs-handrail-single"
-   ]
-  },
-  {
-   "id": "infra-barrier-railing-post",
-   "name": "Railing post",
-   "type": "kind",
-   "description": "Single post of a railing: baluster, spindle or newel post.",
-   "models": [
-    "fs-house/railing-baluster",
-    "fs-house/railing-post",
-    "fs-temple/stairs-newel-base",
-    "fs-temple/stairs-newel-middle",
-    "fs-temple/stairs-newel-top",
-    "m3-base/baluster-colchester",
-    "m3-base/baluster-oxford",
-    "m3-base/baluster-pembroke",
-    "m3-base/spindle-03",
-    "m3-base/spindle-04",
-    "m3-base/spindle-05",
-    "m3-base/spindle-06"
    ]
   },
   {
@@ -32011,7 +31870,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit-grapes",
+   "id": "resource-food-fruit-grape",
    "name": "Grapes",
    "type": "kind",
    "description": "grapes",
@@ -32175,8 +32034,8 @@
    ]
   },
   {
-   "id": "env-terrain-remains-bones-fishbone",
-   "name": "Fish bones",
+   "id": "env-terrain-remains-bone-fish",
+   "name": "Fish bone",
    "type": "kind",
    "description": "fish bones, fish carcass",
    "models": [
@@ -32190,7 +32049,7 @@
    ]
   },
   {
-   "id": "env-terrain-remains-bones-ribcage",
+   "id": "env-terrain-remains-bone-ribcage",
    "name": "Ribcage",
    "type": "kind",
    "description": "ribcage",
@@ -32208,7 +32067,7 @@
    ]
   },
   {
-   "id": "env-terrain-remains-bones-spine",
+   "id": "env-terrain-remains-bone-spine",
    "name": "Spine",
    "type": "kind",
    "description": "spine, vertebrae, backbone",
@@ -32597,7 +32456,7 @@
    ]
   },
   {
-   "id": "infra-barrier-traffic-cone",
+   "id": "infra-barrier-cone",
    "name": "Traffic cone",
    "type": "kind",
    "description": "traffic cone, pylon",
@@ -32618,7 +32477,7 @@
    ]
   },
   {
-   "id": "infra-barrier-traffic-jersey",
+   "id": "infra-barrier-jersey",
    "name": "Jersey barrier",
    "type": "kind",
    "description": "jersey barrier, water-filled barrier, concrete barrier, plastic barrier",
@@ -32636,7 +32495,7 @@
    ]
   },
   {
-   "id": "infra-barrier-traffic-barricade",
+   "id": "infra-barrier-barricade",
    "name": "Barricade",
    "type": "kind",
    "description": "sawhorse barricade, road-closed barrier, striped barricade",
@@ -32977,21 +32836,14 @@
    ]
   },
   {
-   "id": "decor-standing",
-   "name": "Standing",
-   "type": "kind",
-   "description": "",
-   "models": []
-  },
-  {
-   "id": "decor-standing-sign",
+   "id": "tbd-sign",
    "name": "Sign",
    "type": "kind",
    "description": "",
    "models": []
   },
   {
-   "id": "decor-standing-light",
+   "id": "decor-light",
    "name": "Light",
    "type": "kind",
    "description": "",
@@ -33008,21 +32860,11 @@
    ]
   },
   {
-   "id": "decor-standing-monument",
+   "id": "decor-monument",
    "name": "Monument",
    "type": "kind",
    "description": "",
    "models": []
-  },
-  {
-   "id": "decor-wall",
-   "name": "Wall",
-   "type": "kind",
-   "description": "",
-   "models": [
-    "rgp-asia/rope-bells",
-    "quat-sushi/wall-lattice-red"
-   ]
   },
   {
    "id": "resource",
@@ -33032,21 +32874,52 @@
    "models": []
   },
   {
-   "id": "resource-materials",
-   "name": "Materials",
+   "id": "resource-material",
+   "name": "Material",
    "type": "kind",
    "description": "Stock to make or build things from.",
    "models": []
   },
   {
-   "id": "resource-materials-components",
-   "name": "Components",
+   "id": "resource-material-component",
+   "name": "Component",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "models": []
+   "models": [
+    "taalei-kit/gold-handle",
+    "taalei-kit/gold-knob",
+    "taalei-kit/gold-lever",
+    "taalei-kit/iron-ring",
+    "taalei-kit/steel-bar",
+    "taalei-kit/steel-button",
+    "taalei-kit/steel-dial",
+    "taalei-kit/steel-handle",
+    "taalei-kit/steel-knob",
+    "taalei-kit/steel-lever",
+    "taalei-kit/wood-handle",
+    "taalei-kit/wood-knob",
+    "taalei-kit/wood-lever",
+    "taalei-kit/yellow-button",
+    "m3-base/door-handle",
+    "m3-base/door-knob",
+    "m3-base/office-drawer-handle",
+    "m3-base/drawer-key-hole",
+    "m3-base/round-handrail-bracket",
+    "m3-base/decorative-shelf-bracket",
+    "m3-base/double-coat-hook-01",
+    "m3-base/newel-cap-01",
+    "m3-base/newel-cap-02",
+    "m3-base/newel-cap-03",
+    "m3-base/newel-cap-04",
+    "m3-base/valve-wheel-01",
+    "m3-base/valve-wheel-02",
+    "quat-megakit/clamp",
+    "m3-base/toggle-latch",
+    "quat-cyberpunk/pipe"
+   ]
   },
   {
-   "id": "resource-materials-components-frame",
+   "id": "resource-material-component-frame",
    "name": "Frame",
    "type": "kind",
    "description": "Steel support frame, truss or bracing block, as a single part.",
@@ -33069,7 +32942,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-kitbash",
+   "id": "resource-material-component-kitbash",
    "name": "Kitbash",
    "type": "kind",
    "description": "Abstract machine piece with no clear use, made to be combined into larger shapes.",
@@ -33134,7 +33007,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-vehicle",
+   "id": "resource-material-component-vehicle",
    "name": "Vehicle part",
    "type": "kind",
    "description": "Part of a vehicle or boat, loose or wrecked: door, bumper, axle, spoiler, bucket, propeller, helm.",
@@ -33154,7 +33027,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-beam",
+   "id": "resource-material-component-beam",
    "name": "Beam",
    "type": "kind",
    "description": "Single structural member: timber or steel beam, post, brace or strut.",
@@ -33178,7 +33051,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-electrical",
+   "id": "resource-material-component-electrical",
    "name": "Electrical",
    "type": "kind",
    "description": "Batteries, bulbs, cables, switches, circuit boards.",
@@ -33191,7 +33064,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-electrical-light",
+   "id": "resource-material-component-electrical-light",
    "name": "Light",
    "type": "kind",
    "description": "Electrical light parts: bulbs, switches, warning lights.",
@@ -33203,7 +33076,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-electrical-cable",
+   "id": "resource-material-component-electrical-cable",
    "name": "Cable",
    "type": "kind",
    "description": "Cables and wires: loose cables and overhead power lines.",
@@ -33217,7 +33090,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-mechanical-tap",
+   "id": "resource-material-component-mechanical-tap",
    "name": "Tap",
    "type": "kind",
    "description": "Taps and faucets.",
@@ -33228,7 +33101,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-mechanical-grate",
+   "id": "resource-material-component-mechanical-grate",
    "name": "Grate",
    "type": "kind",
    "description": "Grates, vents and drain covers.",
@@ -33244,45 +33117,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-hardware",
-   "name": "Hardware",
-   "type": "kind",
-   "description": "Fittings: knobs, handles, levers, latches, screws, hooks, chains.",
-   "models": [
-    "taalei-kit/gold-handle",
-    "taalei-kit/gold-knob",
-    "taalei-kit/gold-lever",
-    "taalei-kit/iron-ring",
-    "taalei-kit/steel-bar",
-    "taalei-kit/steel-button",
-    "taalei-kit/steel-dial",
-    "taalei-kit/steel-handle",
-    "taalei-kit/steel-knob",
-    "taalei-kit/steel-lever",
-    "taalei-kit/wood-handle",
-    "taalei-kit/wood-knob",
-    "taalei-kit/wood-lever",
-    "taalei-kit/yellow-button",
-    "m3-base/door-handle",
-    "m3-base/door-knob",
-    "m3-base/office-drawer-handle",
-    "m3-base/drawer-key-hole",
-    "m3-base/round-handrail-bracket",
-    "m3-base/decorative-shelf-bracket",
-    "m3-base/double-coat-hook-01",
-    "m3-base/newel-cap-01",
-    "m3-base/newel-cap-02",
-    "m3-base/newel-cap-03",
-    "m3-base/newel-cap-04",
-    "m3-base/valve-wheel-01",
-    "m3-base/valve-wheel-02",
-    "quat-megakit/clamp",
-    "m3-base/toggle-latch",
-    "quat-cyberpunk/pipe"
-   ]
-  },
-  {
-   "id": "resource-materials-components-textile",
+   "id": "resource-material-component-textile",
    "name": "Textile",
    "type": "kind",
    "description": "Rope, cloth rolls, textile stacks, thread.",
@@ -33312,14 +33147,14 @@
    ]
   },
   {
-   "id": "resource-materials-components-mechanical",
+   "id": "resource-material-component-mechanical",
    "name": "Mechanical",
    "type": "kind",
    "description": "Mechanical parts and water fittings: cogs, springs, gaskets, wheels, levers, hydrants, grates, taps.",
    "models": []
   },
   {
-   "id": "resource-materials-components-mechanical-spring",
+   "id": "resource-material-component-mechanical-spring",
    "name": "Spring",
    "type": "kind",
    "description": "Springs and spring pads.",
@@ -33331,7 +33166,7 @@
    ]
   },
   {
-   "id": "resource-materials-components-mechanical-cog",
+   "id": "resource-material-component-mechanical-cog",
    "name": "Cog",
    "type": "kind",
    "description": "Cogs, gear wheels and toothed blades.",
@@ -33350,7 +33185,7 @@
    ]
   },
   {
-   "id": "resource-materials-raw",
+   "id": "resource-material-raw",
    "name": "Raw",
    "type": "kind",
    "description": "Gathered material nobody has worked yet: ore, logs, hides, crops, rubble.",
@@ -33479,6 +33314,41 @@
     "kay-tools/pencil-b-short",
     "m3-base/pencil"
    ]
+  },
+  {
+   "id": "tbd",
+   "name": "TBD",
+   "type": "kind",
+   "description": "",
+   "models": []
+  },
+  {
+   "id": "building",
+   "name": "Building",
+   "type": "kind",
+   "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
+   "models": []
+  },
+  {
+   "id": "building-loose",
+   "name": "Loose",
+   "type": "kind",
+   "description": "Loose (contents). You take it when you move.",
+   "models": []
+  },
+  {
+   "id": "building-fixed",
+   "name": "Fixed",
+   "type": "kind",
+   "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
+   "models": []
+  },
+  {
+   "id": "building-structure",
+   "name": "Structure",
+   "type": "kind",
+   "description": "Structure (the shell). If you remove it, the building fails or is open to the weather.",
+   "models": []
   },
   {
    "id": "pirate",
@@ -37694,14 +37564,14 @@
     "container-cargo",
     "container-carton",
     "container-packaging-takeaway",
-    "container-crate-scifi",
-    "gear-machine-appliance-blender",
+    "container-crate-futuristic",
+    "gear-machine-appliance-kitchen-blender",
     "gear-machine-appliance-extractor",
     "gear-machine-appliance-fridge",
     "gear-machine-appliance-kitchen",
     "gear-machine-appliance-oven",
-    "gear-machine-appliance-stove-range",
-    "gear-machine-appliance-toaster",
+    "building-fixed-stove",
+    "gear-machine-appliance-kitchen-toaster",
     "gear-electronics-audio-mic",
     "gear-electronics-audio-speaker",
     "gear-electronics-camera",
@@ -37709,19 +37579,19 @@
     "gear-electronics-media",
     "gear-electronics-screen",
     "gear-combat-explosive-mine",
-    "build-interior-sanitary-shower",
-    "build-interior-light-lamp-ceiling",
-    "build-interior-light-lamp-floor",
+    "building-fixed-shower",
+    "building-fixed-ceilinglamp",
+    "building-loose-floorlamp",
     "build-interior-light-lamp-spot",
-    "build-interior-light-lamp-table",
-    "build-interior-light-lamp-wall",
+    "building-loose-tablelamp",
+    "building-fixed-walllamp",
     "container-tableware-drinkware-takeaway",
     "infra-vehicle-air-plane",
     "infra-vehicle-air-space",
-    "infra-vehicle-land-rail-motor",
+    "infra-vehicle-land-train",
     "infra-vehicle-land-road",
-    "build-prefab-ladder-steel",
-    "infra-barrier-crowd",
+    "build-ladder-steel",
+    "infra-barrier-fence-crowd",
     "build-finished-tower-skyscraper",
     "build-finished-work-industrial-factory",
     "build-prefab-wall-installation",
@@ -37732,7 +37602,7 @@
     "gear-machine-antenna",
     "gear-machine-power",
     "gear-machine-solar",
-    "build-prefab-corridor"
+    "build-corridor"
    ],
    "pairs": [
     {
