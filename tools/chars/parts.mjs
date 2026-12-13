@@ -3,7 +3,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { readGlb, meshSoups, islands, colormap, subsetSoup, mergeSoups, writeSkinnedPart } from './glb.mjs';
-import { almondEyes } from './almond.mjs';
+import { tracedEyes, tracedBrows } from './traced.mjs';
 
 const HELP = `parts.mjs
 
@@ -218,9 +218,12 @@ for (const plain of PLAIN) {
 
 {
   const eyes = built.get('eyes-knight');
-  const soup = almondEyes(built.get('face-mage').soup, eyes.soup);
-  writeSkinnedPart(join(OUT, 'eyes-almond.glb'), eyes.glb, soup, 'eyes-almond', { taalei: { part: 'eyes', from: 'eyes-knight' } });
-  parts.set('made:eyes-almond', { id: 'eyes-almond', slot: 'eyes', style: 'plain', from: 'eyes-knight', users: [], tris: soup.pos.length / 9, colours: colours(soup) });
+  const face = built.get('face-mage').soup;
+  const src = join(ROOT, 'tools/chars/src/eye-traced.glb');
+  for (const [id, slot, soup] of [['eyes-traced', 'eyes', tracedEyes(src, face, eyes.soup)], ['brows-traced', 'brows', tracedBrows(src, face, eyes.soup)]]) {
+    writeSkinnedPart(join(OUT, `${id}.glb`), eyes.glb, soup, id, { taalei: { part: slot, from: 'tools/chars/src/eye-traced.glb' } });
+    parts.set(`made:${id}`, { id, slot, style: 'plain', from: 'tools/chars/src/eye-traced.glb', users: [], tris: soup.pos.length / 9, colours: colours(soup) });
+  }
 }
 
 for (const { id, slot, rig, drop } of SKINNED) {
