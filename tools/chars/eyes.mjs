@@ -25,7 +25,23 @@ export const DESIGNS = {
     { poly: ellipse(0.0127, 0.0203), off: layer(0), uv: INK },
     { poly: ellipse(0.0045, 0.0053, 0.003 * s, 0.0092, 12), off: layer(1), uv: CREAM },
   ],
+  lash: (s) => [...DESIGNS.bean(s), lash(0.0127, 0.0203, 32, 0.0105, 0.35, 0.0085)],
 };
+
+function lash(rx, ry, deg, len, bend, width) {
+  const a = deg * Math.PI / 180, x = Math.cos(a) * rx, y = Math.sin(a) * ry;
+  const nl = Math.hypot(Math.cos(a) / rx, Math.sin(a) / ry), dx = Math.cos(a) / rx / nl, dy = Math.sin(a) / ry / nl;
+  const pts = Array.from({ length: 7 }, (_, k) => { const t = k / 6; return [x - dx * 0.001 + (dx + bend * t) * len * t, y - dy * 0.001 + (dy - bend * 0.2 * t) * len * t]; });
+  const sides = [[], []];
+  pts.forEach((p, k) => {
+    const q = pts[Math.min(k + 1, 6)], r = pts[Math.max(k - 1, 0)];
+    const l = Math.hypot(q[0] - r[0], q[1] - r[1]), tx = (q[0] - r[0]) / l, ty = (q[1] - r[1]) / l;
+    const w = width / 2 * (1 - k / 6) + 0.00005;
+    sides[0].push([p[0] - ty * w, p[1] + tx * w]);
+    sides[1].push([p[0] + ty * w, p[1] - tx * w]);
+  });
+  return { strip: sides, off: layer(1), uv: INK };
+}
 
 const color = colormap(join(ROOT, 'kits/colormap.png'));
 const isSkin = ([r, g, b]) => r > 195 && g > 165 && g < 200 && b > 115 && b < 150 && r - b > 60;
