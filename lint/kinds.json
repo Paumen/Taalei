@@ -478,6 +478,117 @@
            ]
           }
          ]
+        },
+        {
+         "id": "actor-held-weapon-ammo",
+         "longest.min": 0.12,
+         "longest.max": 0.22,
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "nouns": [
+          "bullet",
+          "cartridge",
+          "foam dart",
+          "magazine",
+          "clip (ammunition)",
+          "arrowhead"
+         ],
+         "children": [
+          {
+           "id": "actor-held-weapon-ammo-cannonball",
+           "longest.min": 0.15,
+           "longest.max": 0.2,
+           "scale": {
+            "big": {
+             "longest.min": 0.4,
+             "longest.max": 0.6
+            }
+           },
+           "mat.metal": [
+            "metal-iron-dark",
+            "metal-gold",
+            "metal-copper"
+           ],
+           "thin.min": 0.012,
+           "nouns": [
+            "cannonball",
+            "catapult ball"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "actor-held-weapon-explosive",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "mat.metal": [
+          "metal-steel",
+          "metal-iron-dark",
+          "metal-iron-mid",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "scale": {
+          "big": {
+           "longest.min": 0.6,
+           "longest.max": 1.4
+          }
+         },
+         "thin.min": 0.012,
+         "nouns": [
+          "explosive",
+          "molotov cocktail"
+         ],
+         "children": [
+          {
+           "id": "actor-held-weapon-explosive-dynamite",
+           "longest.min": 0.2,
+           "longest.max": 0.3,
+           "nouns": [
+            "dynamite",
+            "time bomb",
+            "tnt"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-explosive-grenade",
+           "longest.min": 0.1,
+           "longest.max": 0.15,
+           "nouns": [
+            "grenade"
+           ],
+           "thin.min": 0.005
+          },
+          {
+           "id": "actor-held-weapon-explosive-mine",
+           "longest.min": 0.15,
+           "longest.max": 0.3,
+           "nouns": [
+            "claymore",
+            "landmine"
+           ]
+          },
+          {
+           "id": "actor-held-weapon-explosive-powder",
+           "longest.min": 0.1,
+           "longest.max": 0.25,
+           "nouns": [
+            "bomb",
+            "fuse bomb",
+            "smoke bomb"
+           ],
+           "scale": {
+            "big": {
+             "longest.min": 0.25,
+             "longest.max": 0.4
+            }
+           }
+          }
+         ]
         }
        ]
       },
@@ -865,6 +976,49 @@
           "hand hoe"
          ]
         }
+       ]
+      },
+      {
+       "id": "actor-held-sport",
+       "thin.min": 0.005,
+       "nouns": [
+        "skateboard",
+        "skateboard part",
+        "frisbee",
+        "table tennis paddle",
+        "air hockey mallet",
+        "hand grip"
+       ],
+       "children": [
+        {
+         "id": "actor-held-sport-ball",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "scale": {
+          "big": 3
+         },
+         "thin.min": 0.005,
+         "nouns": [
+          "ball",
+          "football",
+          "basketball",
+          "beach ball",
+          "bowling ball",
+          "medicine ball"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "actor-held-camera",
+       "longest.min": 0.1,
+       "longest.max": 1.8,
+       "thin.min": 0.026,
+       "nouns": [
+        "camera",
+        "security camera",
+        "film camera",
+        "projector"
        ]
       }
      ]
@@ -1843,6 +1997,21 @@
          ]
         }
        ]
+      },
+      {
+       "id": "resource-knowledge-media",
+       "longest.min": 0.1,
+       "longest.max": 0.35,
+       "thin.min": 0.026,
+       "tpu.max": 10000,
+       "nouns": [
+        "cd",
+        "record",
+        "vinyl",
+        "record sleeve",
+        "game cartridge",
+        "usb stick"
+       ]
       }
      ]
     },
@@ -2006,7 +2175,22 @@
         "newel cap",
         "finial",
         "valve wheel",
-        "grab handle"
+        "grab handle",
+        "kitbash",
+        "greeble",
+        "car part",
+        "bumper",
+        "car door",
+        "axle",
+        "spoiler",
+        "digger bucket",
+        "propeller",
+        "ship wheel",
+        "helm",
+        "robot arm",
+        "crane (factory)",
+        "piston",
+        "hopper"
        ],
        "children": [
         {
@@ -2036,45 +2220,6 @@
           "brace",
           "strut",
           "support beam"
-         ]
-        },
-        {
-         "id": "resource-material-component-vehicle",
-         "longest.min": 0.1,
-         "longest.max": 2,
-         "thin.min": 0.005,
-         "nouns": [
-          "car part",
-          "bumper",
-          "car door",
-          "axle",
-          "spoiler",
-          "digger bucket",
-          "propeller",
-          "ship wheel",
-          "helm"
-         ]
-        },
-        {
-         "id": "resource-material-component-kitbash",
-         "longest.min": 0.1,
-         "longest.max": 2,
-         "thin.min": 0.005,
-         "nouns": [
-          "kitbash",
-          "greeble"
-         ]
-        },
-        {
-         "id": "resource-material-component-factory",
-         "longest.min": 0.5,
-         "longest.max": 3,
-         "tpu.max": 5000,
-         "nouns": [
-          "robot arm",
-          "crane (factory)",
-          "piston",
-          "hopper"
          ]
         },
         {
@@ -2175,31 +2320,6 @@
           "bolt (fastener)",
           "pin",
           "tent peg"
-         ]
-        },
-        {
-         "id": "resource-material-component-key",
-         "has": [
-          [
-           "metal-iron-mid",
-           "metal-iron-dark",
-           "metal-steel",
-           "metal-gold"
-          ]
-         ],
-         "longest.min": 0.05,
-         "longest.max": 0.3,
-         "thin.min": 0.005,
-         "band.textile-cloth": [
-          "ivory"
-         ],
-         "tpu.max": 10000,
-         "nouns": [
-          "key",
-          "lock",
-          "padlock",
-          "keycard",
-          "keyring"
          ]
         },
         {
@@ -2497,6 +2617,43 @@
        ]
       }
      ]
+    },
+    {
+     "id": "resource-toy",
+     "longest.min": 0.05,
+     "longest.max": 3.5,
+     "thin.min": 0.005,
+     "bands.max": 9,
+     "tpu.max": 10000,
+     "nouns": [
+      "toy",
+      "plushie",
+      "puzzle cube",
+      "pacifier",
+      "sled",
+      "dice",
+      "casino chip",
+      "roulette wheel",
+      "prize wheel",
+      "wheel of fortune",
+      "chip tray",
+      "big six wheel",
+      "deck box"
+     ],
+     "children": [
+      {
+       "id": "resource-toy-console",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "nouns": [
+        "game console",
+        "handheld console",
+        "game controller",
+        "joystick"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -2506,7 +2663,9 @@
    "longest.max": 0.3,
    "tpu.max": 10000,
    "nouns": [
-    "bin"
+    "bin",
+    "mortar and pestle",
+    "cookie cutter"
    ],
    "children": [
     {
@@ -2542,30 +2701,6 @@
      "nouns": [
       "coffin",
       "sarcophagus"
-     ]
-    },
-    {
-     "id": "container-present",
-     "longest.min": 0.15,
-     "longest.max": 0.45,
-     "palette.paper-sheet": [
-      "amber"
-     ],
-     "nouns": [
-      "present",
-      "gift",
-      "gift box"
-     ]
-    },
-    {
-     "id": "container-carton",
-     "longest.min": 0.15,
-     "longest.max": 0.3,
-     "nouns": [
-      "carton",
-      "milk carton",
-      "drink carton",
-      "juice carton"
      ]
     },
     {
@@ -3112,335 +3247,31 @@
      ]
     },
     {
-     "id": "container-tableware",
-     "mat.metal": [
-      "metal-steel",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "longest.min": 0.2,
-     "longest.max": 0.4,
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "ivory",
-      "terracotta"
-     ],
-     "children": [
-      {
-       "id": "container-tableware-plate",
-       "longest.min": 0.2,
-       "longest.max": 0.3,
-       "has": [
-        [
-         "ceramic",
-         "metal-iron-mid",
-         "metal-iron-dark",
-         "metal-steel",
-         "wood",
-         "bark"
-        ]
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.1,
-         "longest.max": 0.2
-        }
-       },
-       "nouns": [
-        "plate",
-        "dish",
-        "saucer"
-       ],
-       "thin.min": 0.005
-      },
-      {
-       "id": "container-tableware-bowl",
-       "high.min": 0.05,
-       "high.max": 0.15,
-       "has": [
-        [
-         "ceramic",
-         "metal-iron-mid",
-         "metal-iron-dark",
-         "metal-steel",
-         "wood",
-         "bark"
-        ]
-       ],
-       "nouns": [
-        "bowl"
-       ],
-       "thin.min": 0.005
-      },
-      {
-       "id": "container-tableware-condiment",
-       "longest.min": 0.1,
-       "longest.max": 0.15,
-       "scale": {
-        "big": {
-         "longest.min": 0.2,
-         "longest.max": 0.35
-        }
-       },
-       "nouns": [
-        "salt shaker",
-        "pepper shaker",
-        "pepper mill",
-        "pepper grinder",
-        "shaker"
-       ]
-      },
-      {
-       "id": "container-tableware-serving",
-       "longest.min": 0.35,
-       "longest.max": 0.6,
-       "children": [
-        {
-         "id": "container-tableware-serving-tray",
-         "longest.min": 0.25,
-         "longest.max": 0.45,
-         "thin.min": 0.005,
-         "nouns": [
-          "tray",
-          "platter",
-          "tea tray"
-         ]
-        },
-        {
-         "id": "container-tableware-serving-stand",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "nouns": [
-          "pastry stand",
-          "cake stand",
-          "tiered stand"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "container-tableware-drinkware",
-       "longest.min": 0.1,
-       "longest.max": 0.3,
-       "band.wood": [
-        "camel",
-        "chestnut"
-       ],
-       "children": [
-        {
-         "id": "container-tableware-drinkware-mug",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "thin.min": 0.005,
-         "has": [
-          [
-           "wood",
-           "bark",
-           "ceramic"
-          ]
-         ],
-         "nouns": [
-          "mug"
-         ]
-        },
-        {
-         "id": "container-tableware-drinkware-goblet",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "thin.min": 0.005,
-         "scale": {
-          "big": 2
-         },
-         "nouns": [
-          "goblet",
-          "chalice"
-         ]
-        },
-        {
-         "id": "container-tableware-drinkware-tankard",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "has": [
-          [
-           "wood",
-           "bark",
-           "metal"
-          ]
-         ],
-         "nouns": [
-          "tankard",
-          "stein",
-          "ale mug",
-          "flagon"
-         ]
-        },
-        {
-         "id": "container-tableware-drinkware-cup",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "thin.min": 0.005,
-         "nouns": [
-          "cup",
-          "teacup",
-          "demitasse"
-         ]
-        },
-        {
-         "id": "container-tableware-drinkware-glass",
-         "longest.min": 0.1,
-         "longest.max": 0.2,
-         "nouns": [
-          "glass",
-          "drinking glass",
-          "beer glass",
-          "shot glass",
-          "milk glass"
-         ],
-         "thin.min": 0.005
-        },
-        {
-         "id": "container-tableware-drinkware-takeaway",
-         "longest.min": 0.2,
-         "longest.max": 0.25,
-         "thin.min": 0.005,
-         "nouns": [
-          "takeaway cup",
-          "to-go cup",
-          "soda cup",
-          "frappe",
-          "iced coffee"
-         ]
-        },
-        {
-         "id": "container-tableware-drinkware-stemware",
-         "longest.min": 0.1,
-         "longest.max": 0.25,
-         "thin.min": 0.005,
-         "nouns": [
-          "wine glass",
-          "champagne glass",
-          "cocktail glass",
-          "cognac glass"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "container-cookware",
-     "longest.min": 0.15,
-     "longest.max": 0.35,
-     "band.ceramic": [
-      "terracotta",
-      "sienna"
-     ],
-     "tpu.max": 5000,
-     "nouns": [
-      "mortar and pestle",
-      "cookie cutter"
-     ],
-     "children": [
-      {
-       "id": "container-cookware-kettle",
-       "longest.min": 0.25,
-       "longest.max": 0.35,
-       "thin.min": 0.005,
-       "nouns": [
-        "kettle",
-        "teapot"
-       ]
-      },
-      {
-       "id": "container-cookware-board",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "nouns": [
-        "cutting board",
-        "chopping board",
-        "charcuterie board"
-       ]
-      },
-      {
-       "id": "container-cookware-block",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "nouns": [
-        "knife block",
-        "knife rack"
-       ]
-      },
-      {
-       "id": "container-cookware-pan",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "scale": {
-        "big": 2
-       },
-       "nouns": [
-        "pan"
-       ],
-       "children": [
-        {
-         "id": "container-cookware-pan-frying",
-         "longest.min": 0.35,
-         "longest.max": 0.5,
-         "nouns": [
-          "frying pan",
-          "skillet"
-         ]
-        },
-        {
-         "id": "container-cookware-pan-sauce",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "nouns": [
-          "saucepan",
-          "sauce pan"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "container-cookware-cookpot",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "band.ceramic": [
-        "terracotta"
-       ],
-       "nouns": [
-        "cookpot",
-        "cooking pot",
-        "crockpot"
-       ],
-       "children": [
-        {
-         "id": "container-cookware-cookpot-cauldron",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "nouns": [
-          "cauldron"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "container-packaging",
      "longest.min": 0.1,
      "longest.max": 0.25,
      "thin.min": 0.005,
      "nouns": [
-      "blister pack",
-      "luggage tag"
-     ],
+      "luggage tag",
+      "door hanger"
+     ]
+    },
+    {
+     "id": "container-pack",
      "children": [
       {
-       "id": "container-packaging-takeaway",
+       "id": "container-pack-drink",
+       "longest.min": 0.15,
+       "longest.max": 0.3,
+       "nouns": [
+        "carton",
+        "milk carton",
+        "drink carton",
+        "juice carton"
+       ]
+      },
+      {
+       "id": "container-pack-food",
        "longest.min": 0.15,
        "longest.max": 0.5,
        "scale": {
@@ -3466,850 +3297,362 @@
         "takeaway box",
         "take-away box",
         "pizza box",
-        "egg carton"
+        "egg carton",
+        "cupcake case"
+       ]
+      },
+      {
+       "id": "container-pack-gift",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "palette.paper-sheet": [
+        "amber"
+       ],
+       "nouns": [
+        "present",
+        "gift",
+        "gift box"
        ]
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "gear",
-   "tpu.max": 10000,
-   "children": [
+    },
     {
-     "id": "gear-machine",
-     "longest.min": 0.5,
-     "longest.max": 3,
+     "id": "container-plate",
+     "longest.min": 0.2,
+     "longest.max": 0.3,
+     "has": [
+      [
+       "ceramic",
+       "metal-iron-mid",
+       "metal-iron-dark",
+       "metal-steel",
+       "wood",
+       "bark"
+      ]
+     ],
+     "scale": {
+      "small": {
+       "longest.min": 0.1,
+       "longest.max": 0.2
+      }
+     },
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "nouns": [
+      "plate",
+      "dish",
+      "saucer"
+     ]
+    },
+    {
+     "id": "container-bowl",
+     "high.min": 0.05,
+     "high.max": 0.15,
+     "has": [
+      [
+       "ceramic",
+       "metal-iron-mid",
+       "metal-iron-dark",
+       "metal-steel",
+       "wood",
+       "bark"
+      ]
+     ],
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "nouns": [
+      "bowl"
+     ]
+    },
+    {
+     "id": "container-condiment",
+     "longest.min": 0.1,
+     "longest.max": 0.15,
+     "scale": {
+      "big": {
+       "longest.min": 0.2,
+       "longest.max": 0.35
+      }
+     },
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "nouns": [
+      "salt shaker",
+      "pepper shaker",
+      "pepper mill",
+      "pepper grinder",
+      "shaker"
+     ]
+    },
+    {
+     "id": "container-serving",
+     "longest.min": 0.35,
+     "longest.max": 0.6,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "children": [
+      {
+       "id": "container-serving-tray",
+       "longest.min": 0.25,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "nouns": [
+        "tray",
+        "platter",
+        "tea tray"
+       ]
+      },
+      {
+       "id": "container-serving-stand",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "nouns": [
+        "pastry stand",
+        "cake stand",
+        "tiered stand"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-drinkware",
+     "longest.min": 0.1,
+     "longest.max": 0.3,
+     "band.wood": [
+      "camel",
+      "chestnut"
+     ],
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "children": [
+      {
+       "id": "container-drinkware-mug",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "thin.min": 0.005,
+       "has": [
+        [
+         "wood",
+         "bark",
+         "ceramic"
+        ]
+       ],
+       "nouns": [
+        "mug"
+       ]
+      },
+      {
+       "id": "container-drinkware-goblet",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "thin.min": 0.005,
+       "scale": {
+        "big": 2
+       },
+       "nouns": [
+        "goblet",
+        "chalice"
+       ]
+      },
+      {
+       "id": "container-drinkware-tankard",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "has": [
+        [
+         "wood",
+         "bark",
+         "metal"
+        ]
+       ],
+       "nouns": [
+        "tankard",
+        "stein",
+        "ale mug",
+        "flagon"
+       ]
+      },
+      {
+       "id": "container-drinkware-cup",
+       "longest.min": 0.1,
+       "longest.max": 0.15,
+       "thin.min": 0.005,
+       "nouns": [
+        "cup",
+        "teacup",
+        "demitasse"
+       ]
+      },
+      {
+       "id": "container-drinkware-glass",
+       "longest.min": 0.1,
+       "longest.max": 0.2,
+       "nouns": [
+        "glass",
+        "drinking glass",
+        "beer glass",
+        "shot glass",
+        "milk glass"
+       ],
+       "thin.min": 0.005
+      },
+      {
+       "id": "container-drinkware-takeaway",
+       "longest.min": 0.2,
+       "longest.max": 0.25,
+       "thin.min": 0.005,
+       "nouns": [
+        "takeaway cup",
+        "to-go cup",
+        "soda cup",
+        "frappe",
+        "iced coffee"
+       ]
+      },
+      {
+       "id": "container-drinkware-stemware",
+       "longest.min": 0.1,
+       "longest.max": 0.25,
+       "thin.min": 0.005,
+       "nouns": [
+        "wine glass",
+        "champagne glass",
+        "cocktail glass",
+        "cognac glass"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-kettle",
+     "longest.min": 0.25,
+     "longest.max": 0.35,
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
      "tpu.max": 5000,
      "nouns": [
-      "machine",
-      "industrial machine",
-      "press",
-      "scanner (industrial)"
+      "kettle",
+      "teapot"
+     ]
+    },
+    {
+     "id": "container-board",
+     "longest.min": 0.2,
+     "longest.max": 0.45,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
      ],
-     "children": [
-      {
-       "id": "gear-machine-conveyor",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "nouns": [
-        "conveyor",
-        "conveyor belt"
-       ]
-      },
-      {
-       "id": "gear-machine-drivethrough",
-       "longest.min": 0.7,
-       "longest.max": 1.2,
-       "nouns": [
-        "car wash arch",
-        "car wash brush",
-        "car wash curtain",
-        "car wash blower",
-        "vacuum station"
-       ]
-      },
-      {
-       "id": "gear-machine-turbine",
-       "longest.min": 3,
-       "longest.max": 5.5,
-       "scale": {
-        "small": 0.5
-       },
-       "nouns": [
-        "wind turbine",
-        "wind pump",
-        "windpump"
-       ]
-      },
-      {
-       "id": "gear-machine-vending",
-       "longest.min": 0.6,
-       "longest.max": 1,
-       "thin.min": 0.026,
-       "bands.max": 6,
-       "tpu.max": 10000,
-       "nouns": [
-        "vending machine",
-        "phone booth",
-        "atm",
-        "kiosk",
-        "coin changer",
-        "token changer",
-        "gacha machine"
-       ]
-      },
-      {
-       "id": "gear-machine-appliance",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "tpu.max": 10000,
-       "nouns": [
-        "soda fountain",
-        "drink dispenser",
-        "water cooler",
-        "soda station"
-       ],
-       "children": [
-        {
-         "id": "gear-machine-appliance-stove",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "scale": {
-          "small": {
-           "high.max": 0.4
-          },
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 0.9
-          }
-         },
-         "nouns": [
-          "stove",
-          "wood stove",
-          "log burner",
-          "barbecue"
-         ]
-        },
-        {
-         "id": "gear-machine-appliance-kitchen",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "nouns": [
-          "toaster oven",
-          "rice cooker",
-          "stand mixer",
-          "hot plate",
-          "fryer",
-          "popcorn machine"
-         ],
-         "children": [
-          {
-           "id": "gear-machine-appliance-kitchen-coffeemaker",
-           "longest.min": 0.3,
-           "longest.max": 0.45,
-           "nouns": [
-            "coffee machine",
-            "coffee maker"
-           ]
-          },
-          {
-           "id": "gear-machine-appliance-kitchen-toaster",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "nouns": [
-            "toaster"
-           ]
-          },
-          {
-           "id": "gear-machine-appliance-kitchen-blender",
-           "longest.min": 0.25,
-           "longest.max": 0.45,
-           "nouns": [
-            "blender",
-            "food processor"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-machine-forge",
-       "longest.min": 0.45,
-       "longest.max": 4,
-       "tpu.max": 10000,
-       "nouns": [
-        "furnace",
-        "smelter",
-        "forge (hearth)",
-        "bellows"
-       ],
-       "children": [
-        {
-         "id": "gear-machine-forge-anvil",
-         "longest.min": 0.45,
-         "longest.max": 0.6,
-         "mat.metal": [
-          "metal-steel"
-         ],
-         "nouns": [
-          "anvil"
-         ]
-        },
-        {
-         "id": "gear-machine-forge-grinder",
-         "longest.min": 0.5,
-         "longest.max": 0.8,
-         "mat.metal": [
-          "metal-steel"
-         ],
-         "nouns": [
-          "grinder",
-          "grindstone",
-          "workbench (grinding)"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "gear-leisure",
-     "children": [
-      {
-       "id": "gear-leisure-gym",
-       "longest.min": 0.15,
-       "longest.max": 0.7,
-       "thin.min": 0.005,
-       "nouns": [
-        "barbell",
-        "weight plate",
-        "treadmill",
-        "exercise bike",
-        "power rack",
-        "punching bag"
-       ]
-      },
-      {
-       "id": "gear-leisure-table",
-       "longest.min": 0.45,
-       "longest.max": 1,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "thin.min": 0.005,
-       "nouns": [
-        "casino table",
-        "card table",
-        "poker table",
-        "craps table",
-        "roulette table",
-        "playmat"
-       ]
-      },
-      {
-       "id": "gear-leisure-playground",
-       "longest.min": 0.3,
-       "longest.max": 2.5,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "thin.min": 0.012,
-       "tpu.max": 5000,
-       "nouns": [
-        "slide",
-        "swing",
-        "seesaw",
-        "monkey bars",
-        "merry-go-round",
-        "spring rider",
-        "sandbox",
-        "stepping stumps"
-       ]
-      },
-      {
-       "id": "gear-leisure-skatepark",
-       "longest.min": 0.6,
-       "longest.max": 5.5,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "thin.min": 0.012,
-       "tpu.max": 5000,
-       "nouns": [
-        "skate ramp",
-        "half-pipe",
-        "grind rail"
-       ]
-      },
-      {
-       "id": "gear-leisure-target",
-       "longest.min": 0.9,
-       "longest.max": 1.6,
-       "children": [
-        {
-         "id": "gear-leisure-target-dummy",
-         "longest.min": 0.6,
-         "longest.max": 0.9,
-         "thin.min": 0.005,
-         "bands.max": 8,
-         "nouns": [
-          "training dummy",
-          "training post",
-          "armour stand",
-          "mannequin",
-          "scarecrow"
-         ]
-        },
-        {
-         "id": "gear-leisure-target-bullseye",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "band": [
-          "ivory"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.15,
-           "longest.max": 0.45
-          }
-         },
-         "nouns": [
-          "target",
-          "archery target"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-leisure-toy",
-       "longest.min": 0.05,
-       "longest.max": 3.5,
-       "thin.min": 0.005,
-       "bands.max": 9,
-       "nouns": [
-        "toy",
-        "plushie",
-        "puzzle cube",
-        "pacifier",
-        "sled",
-        "dice",
-        "casino chip",
-        "roulette wheel",
-        "prize wheel",
-        "wheel of fortune",
-        "chip tray",
-        "big six wheel",
-        "deck box"
-       ]
-      },
-      {
-       "id": "gear-leisure-music",
-       "longest.min": 0.35,
-       "longest.max": 1.6,
-       "scale": {
-        "small": 0.5
-       },
-       "thin.min": 0.005,
-       "tpu.max": 5000,
-       "nouns": [
-        "gong"
-       ],
-       "children": [
-        {
-         "id": "gear-leisure-music-bell",
-         "longest.min": 0.2,
-         "longest.max": 0.8,
-         "has": [
-          [
-           "metal-copper",
-           "metal-gold"
-          ]
-         ],
-         "nouns": [
-          "bell"
-         ]
-        },
-        {
-         "id": "gear-leisure-music-string",
-         "longest.min": 0.45,
-         "longest.max": 0.6,
-         "nouns": [
-          "lute",
-          "guitar",
-          "mandolin"
-         ]
-        },
-        {
-         "id": "gear-leisure-music-drum",
-         "longest.min": 0.4,
-         "longest.max": 1,
-         "nouns": [
-          "drum",
-          "drum kit"
-         ]
-        },
-        {
-         "id": "gear-leisure-music-horn",
-         "longest.min": 0.3,
-         "longest.max": 0.5,
-         "nouns": [
-          "horn"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.2,
-           "longest.max": 0.35
-          }
-         }
-        }
-       ]
-      },
-      {
-       "id": "gear-leisure-sport",
-       "thin.min": 0.005,
-       "nouns": [
-        "skateboard",
-        "skateboard part",
-        "frisbee",
-        "table tennis paddle",
-        "air hockey mallet",
-        "hand grip"
-       ],
-       "children": [
-        {
-         "id": "gear-leisure-sport-ball",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "scale": {
-          "big": 3
-         },
-         "thin.min": 0.005,
-         "nouns": [
-          "ball",
-          "football",
-          "basketball",
-          "beach ball",
-          "bowling ball",
-          "medicine ball"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "gear-combat",
-     "children": [
-      {
-       "id": "gear-combat-trap",
-       "longest.min": 0.2,
-       "longest.max": 1.2,
-       "mat.metal": [
-        "metal-steel"
-       ],
-       "nouns": [
-        "pulley",
-        "bear trap",
-        "spike trap",
-        "floor spikes"
-       ]
-      },
-      {
-       "id": "gear-combat-ammunition",
-       "longest.min": 0.12,
-       "longest.max": 0.22,
-       "nouns": [
-        "bullet",
-        "cartridge",
-        "foam dart",
-        "magazine",
-        "clip (ammunition)",
-        "arrowhead"
-       ],
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "children": [
-        {
-         "id": "gear-combat-ammunition-cannonball",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "scale": {
-          "big": {
-           "longest.min": 0.4,
-           "longest.max": 0.6
-          }
-         },
-         "mat.metal": [
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "thin.min": 0.012,
-         "nouns": [
-          "cannonball",
-          "catapult ball"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-combat-siege",
-       "longest.min": 1.6,
-       "longest.max": 5,
-       "mat.metal": [
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "thin.min": 0.012,
-       "children": [
-        {
-         "id": "gear-combat-siege-cannon",
-         "longest.min": 0.5,
-         "longest.max": 1.2,
-         "nouns": [
-          "cannon"
-         ]
-        },
-        {
-         "id": "gear-combat-siege-catapult",
-         "longest.min": 1.6,
-         "longest.max": 5,
-         "nouns": [
-          "catapult",
-          "trebuchet",
-          "mangonel"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-combat-explosive",
-       "longest.min": 0.15,
-       "longest.max": 0.3,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-iron-mid",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "scale": {
-        "big": {
-         "longest.min": 0.6,
-         "longest.max": 1.4
-        }
-       },
-       "thin.min": 0.012,
-       "nouns": [
-        "explosive",
-        "molotov cocktail"
-       ],
-       "children": [
-        {
-         "id": "gear-combat-explosive-dynamite",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "nouns": [
-          "dynamite",
-          "time bomb",
-          "tnt"
-         ]
-        },
-        {
-         "id": "gear-combat-explosive-grenade",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "nouns": [
-          "grenade"
-         ],
-         "thin.min": 0.005
-        },
-        {
-         "id": "gear-combat-explosive-mine",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "nouns": [
-          "claymore",
-          "landmine"
-         ]
-        },
-        {
-         "id": "gear-combat-explosive-powder",
-         "longest.min": 0.1,
-         "longest.max": 0.25,
-         "nouns": [
-          "bomb",
-          "fuse bomb",
-          "smoke bomb"
-         ],
-         "scale": {
-          "big": {
-           "longest.min": 0.25,
-           "longest.max": 0.4
-          }
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "gear-measure",
-     "longest.min": 0.1,
-     "longest.max": 0.7,
-     "thin.min": 0.012,
+     "tpu.max": 5000,
      "nouns": [
-      "autoclave",
-      "bunsen burner",
-      "compass",
-      "orrery",
-      "armillary sphere",
-      "star projector"
+      "cutting board",
+      "chopping board",
+      "charcuterie board"
+     ]
+    },
+    {
+     "id": "container-pan",
+     "longest.min": 0.25,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "scale": {
+      "big": 2
+     },
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "nouns": [
+      "pan"
      ],
      "children": [
       {
-       "id": "gear-measure-scale",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper",
-        "metal-iron-dark"
-       ],
+       "id": "container-pan-frying",
+       "longest.min": 0.35,
+       "longest.max": 0.5,
        "nouns": [
-        "scale (weighing)",
-        "balance scale",
-        "hanging scale",
-        "kitchen scale"
+        "frying pan",
+        "skillet"
        ]
       },
       {
-       "id": "gear-measure-globe",
+       "id": "container-pan-sauce",
        "longest.min": 0.3,
-       "longest.max": 0.8,
-       "palette.stone-rock": [
-        "nickel"
-       ],
+       "longest.max": 0.4,
        "nouns": [
-        "globe"
-       ]
-      },
-      {
-       "id": "gear-measure-telescope",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "nouns": [
-        "telescope"
+        "saucepan",
+        "sauce pan"
        ]
       }
      ]
     },
     {
-     "id": "gear-electronics",
+     "id": "container-cookpot",
      "longest.min": 0.3,
      "longest.max": 0.45,
-     "thin.min": 0.012,
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "terracotta"
+     ],
+     "tpu.max": 5000,
      "nouns": [
-      "gramophone",
-      "pos terminal",
-      "cash register"
+      "cookpot",
+      "cooking pot",
+      "crockpot"
      ],
      "children": [
       {
-       "id": "gear-electronics-media",
-       "longest.min": 0.1,
-       "longest.max": 0.35,
-       "thin.min": 0.026,
-       "nouns": [
-        "cd",
-        "record",
-        "vinyl",
-        "record sleeve",
-        "game cartridge",
-        "usb stick"
-       ]
-      },
-      {
-       "id": "gear-electronics-camera",
-       "longest.min": 0.1,
-       "longest.max": 1.8,
-       "thin.min": 0.026,
-       "nouns": [
-        "camera",
-        "security camera",
-        "film camera",
-        "projector"
-       ]
-      },
-      {
-       "id": "gear-electronics-printer",
+       "id": "container-cookpot-cauldron",
        "longest.min": 0.3,
-       "longest.max": 0.8,
-       "nouns": [
-        "printer",
-        "copier",
-        "typewriter"
-       ]
-      },
-      {
-       "id": "gear-electronics-console",
-       "longest.min": 0.15,
        "longest.max": 0.45,
-       "thin.min": 0.005,
        "nouns": [
-        "game console",
-        "handheld console",
-        "game controller",
-        "joystick"
-       ]
-      },
-      {
-       "id": "gear-electronics-arcade",
-       "longest.min": 0.9,
-       "longest.max": 1.2,
-       "bands.max": 6,
-       "thin.min": 0.026,
-       "nouns": [
-        "arcade machine",
-        "pinball",
-        "claw machine",
-        "slot machine",
-        "air hockey",
-        "ticket machine",
-        "dance machine",
-        "basketball game"
-       ]
-      },
-      {
-       "id": "gear-electronics-screen",
-       "longest.min": 0.4,
-       "longest.max": 0.7,
-       "thin.min": 0.026,
-       "nouns": [
-        "screen",
-        "display"
-       ],
-       "children": [
-        {
-         "id": "gear-electronics-screen-tv",
-         "longest.min": 0.3,
-         "longest.max": 1.4,
-         "thin.min": 0.012,
-         "nouns": [
-          "television",
-          "tv antenna",
-          "tv"
-         ]
-        },
-        {
-         "id": "gear-electronics-screen-monitor",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "nouns": [
-          "monitor",
-          "computer screen"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-electronics-computer",
-       "longest.min": 0.2,
-       "longest.max": 0.7,
-       "thin.min": 0.005,
-       "nouns": [
-        "computer",
-        "laptop",
-        "computer desk",
-        "router"
-       ],
-       "children": [
-        {
-         "id": "gear-electronics-computer-tower",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "nouns": [
-          "pc tower",
-          "computer tower"
-         ]
-        },
-        {
-         "id": "gear-electronics-computer-keyboard",
-         "longest.min": 0.1,
-         "longest.max": 0.4,
-         "thin.min": 0.012,
-         "nouns": [
-          "keyboard (computer)",
-          "mouse (computer)"
-         ]
-        },
-        {
-         "id": "gear-electronics-computer-terminal",
-         "longest.min": 0.5,
-         "longest.max": 1.4,
-         "thin.min": 0.012,
-         "nouns": [
-          "computer terminal",
-          "control panel",
-          "console (computer)"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "gear-electronics-audio",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "thin.min": 0.007,
-       "nouns": [
-        "dj booth"
-       ],
-       "children": [
-        {
-         "id": "gear-electronics-audio-speaker",
-         "longest.min": 0.25,
-         "longest.max": 1,
-         "nouns": [
-          "speaker",
-          "studio monitor",
-          "amplifier",
-          "jukebox"
-         ]
-        },
-        {
-         "id": "gear-electronics-audio-mic",
-         "longest.min": 0.15,
-         "longest.max": 0.9,
-         "nouns": [
-          "microphone",
-          "mic stand"
-         ]
-        },
-        {
-         "id": "gear-electronics-audio-phone",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "nouns": [
-          "phone",
-          "telephone",
-          "mobile phone"
-         ]
-        },
-        {
-         "id": "gear-electronics-audio-radio",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "nouns": [
-          "radio"
-         ],
-         "children": [
-          {
-           "id": "gear-electronics-audio-radio-walkietalkie",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "nouns": [
-            "walkie-talkie"
-           ]
-          }
-         ]
-        }
+        "cauldron"
        ]
       }
      ]
@@ -4318,8 +3661,20 @@
   },
   {
    "id": "decor",
+   "thin.min": 0.012,
    "nouns": [
-    "wall lattice"
+    "wall lattice",
+    "autoclave",
+    "bunsen burner",
+    "compass",
+    "orrery",
+    "armillary sphere",
+    "star projector",
+    "garland",
+    "stocking",
+    "garden obelisk",
+    "rose arch",
+    "hourglass"
    ],
    "children": [
     {
@@ -4402,179 +3757,6 @@
      ]
     },
     {
-     "id": "decor-sign",
-     "longest.min": 0.45,
-     "longest.max": 1.2,
-     "thin.min": 0.005,
-     "scale": {
-      "small": 0.4,
-      "big": 2
-     },
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "tpu.max": 5000,
-     "palette.textile-cloth-dark": [
-      "hunter"
-     ],
-     "nouns": [
-      "sign"
-     ],
-     "children": [
-      {
-       "id": "decor-sign-lettering",
-       "longest.min": 0.4,
-       "longest.max": 0.7,
-       "nouns": [
-        "lettering",
-        "letter sign",
-        "name sign",
-        "marquee"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "decor-monument",
-     "children": [
-      {
-       "id": "decor-monument-birdhouse",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "tpu.max": 7000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
-       "nouns": [
-        "birdhouse"
-       ]
-      },
-      {
-       "id": "decor-monument-plinth",
-       "longest.min": 0.45,
-       "longest.max": 1.2,
-       "tpu.max": 5000,
-       "nouns": [
-        "plinth",
-        "pedestal",
-        "statue base",
-        "staddle stone"
-       ]
-      },
-      {
-       "id": "decor-monument-totem",
-       "longest.min": 1.2,
-       "longest.max": 1.8,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "nouns": [
-        "totem",
-        "totem pole"
-       ]
-      },
-      {
-       "id": "decor-monument-altar",
-       "longest.min": 0.8,
-       "longest.max": 1.8,
-       "tpu.max": 5000,
-       "nouns": [
-        "altar",
-        "altar stone"
-       ]
-      },
-      {
-       "id": "decor-monument-fountain",
-       "high.min": 0.25,
-       "high.max": 1.4,
-       "tpu.max": 5000,
-       "nouns": [
-        "fountain"
-       ]
-      },
-      {
-       "id": "decor-monument-grave",
-       "longest.min": 0.45,
-       "longest.max": 1.2,
-       "mat.metal": [
-        "metal-iron-mid",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "nouns": [
-        "grave",
-        "grave marker",
-        "gravestone",
-        "tombstone",
-        "tomb",
-        "cross (grave)",
-        "memorial",
-        "grave border",
-        "grave mound"
-       ]
-      },
-      {
-       "id": "decor-monument-statue",
-       "longest.min": 0.1,
-       "longest.max": 2.5,
-       "thin.min": 0.005,
-       "tpu.max": 10000,
-       "nouns": [
-        "statue",
-        "obelisk",
-        "snowman",
-        "sandcastle"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "decor-ornament",
-     "longest.min": 0.2,
-     "longest.max": 1.2,
-     "tpu.max": 7000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "nouns": [
-      "garland",
-      "stocking",
-      "garden obelisk",
-      "rose arch",
-      "hourglass"
-     ],
-     "children": [
-      {
-       "id": "decor-ornament-trophy",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "tpu.max": 10000,
-       "nouns": [
-        "trophy",
-        "prize cup"
-       ]
-      }
-     ]
-    },
-    {
      "id": "decor-light",
      "longest.min": 0.3,
      "longest.max": 1.2,
@@ -4630,6 +3812,169 @@
         "standing lantern"
        ]
       }
+     ]
+    },
+    {
+     "id": "decor-scale",
+     "longest.min": 0.3,
+     "longest.max": 0.45,
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper",
+      "metal-iron-dark"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "scale (weighing)",
+      "balance scale",
+      "hanging scale",
+      "kitchen scale"
+     ]
+    },
+    {
+     "id": "decor-globe",
+     "longest.min": 0.3,
+     "longest.max": 0.8,
+     "palette.stone-rock": [
+      "nickel"
+     ],
+     "thin.min": 0.012,
+     "tpu.max": 10000,
+     "nouns": [
+      "globe"
+     ]
+    },
+    {
+     "id": "decor-telescope",
+     "longest.min": 0.2,
+     "longest.max": 0.8,
+     "thin.min": 0.012,
+     "tpu.max": 10000,
+     "nouns": [
+      "telescope"
+     ]
+    },
+    {
+     "id": "decor-trophy",
+     "longest.min": 0.25,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "trophy",
+      "prize cup"
+     ]
+    },
+    {
+     "id": "decor-birdhouse",
+     "longest.min": 0.3,
+     "longest.max": 0.45,
+     "tpu.max": 7000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "birdhouse"
+     ]
+    },
+    {
+     "id": "decor-plinth",
+     "longest.min": 0.45,
+     "longest.max": 1.2,
+     "tpu.max": 5000,
+     "thin.min": 0.026,
+     "nouns": [
+      "plinth",
+      "pedestal",
+      "statue base",
+      "staddle stone"
+     ]
+    },
+    {
+     "id": "decor-totem",
+     "longest.min": 1.2,
+     "longest.max": 1.8,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "palette.textile-cloth-dark": [
+      "hunter"
+     ],
+     "thin.min": 0.026,
+     "nouns": [
+      "totem",
+      "totem pole"
+     ]
+    },
+    {
+     "id": "decor-altar",
+     "longest.min": 0.8,
+     "longest.max": 1.8,
+     "tpu.max": 5000,
+     "thin.min": 0.026,
+     "nouns": [
+      "altar",
+      "altar stone"
+     ]
+    },
+    {
+     "id": "decor-fountain",
+     "high.min": 0.25,
+     "high.max": 1.4,
+     "tpu.max": 5000,
+     "thin.min": 0.026,
+     "nouns": [
+      "fountain"
+     ]
+    },
+    {
+     "id": "decor-grave",
+     "longest.min": 0.45,
+     "longest.max": 1.2,
+     "mat.metal": [
+      "metal-iron-mid",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "palette.textile-cloth-dark": [
+      "hunter"
+     ],
+     "thin.min": 0.026,
+     "nouns": [
+      "grave",
+      "grave marker",
+      "gravestone",
+      "tombstone",
+      "tomb",
+      "cross (grave)",
+      "memorial",
+      "grave border",
+      "grave mound"
+     ]
+    },
+    {
+     "id": "decor-statue",
+     "longest.min": 0.1,
+     "longest.max": 2.5,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "nouns": [
+      "statue",
+      "obelisk",
+      "snowman",
+      "sandcastle"
      ]
     }
    ]
@@ -5326,63 +4671,6 @@
          ]
         }
        ]
-      },
-      {
-       "id": "infra-marker-sign",
-       "children": [
-        {
-         "id": "infra-marker-sign-road",
-         "longest.min": 0.8,
-         "longest.max": 2.5,
-         "scale": {
-          "small": 0.4,
-          "big": 2
-         },
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "tpu.max": 5000,
-         "palette.textile-cloth-dark": [
-          "hunter"
-         ],
-         "nouns": [
-          "road sign",
-          "stop sign",
-          "highway sign",
-          "chevron sign"
-         ]
-        },
-        {
-         "id": "infra-marker-sign-post",
-         "longest.min": 0.5,
-         "longest.max": 1.4,
-         "scale": {
-          "small": 0.4,
-          "big": 2
-         },
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "tpu.max": 5000,
-         "palette.textile-cloth-dark": [
-          "hunter"
-         ],
-         "nouns": [
-          "signpost",
-          "direction sign",
-          "direction arrow",
-          "sign on a post"
-         ]
-        }
-       ]
       }
      ]
     },
@@ -5629,6 +4917,169 @@
       "puzzle conduit",
       "puzzle track",
       "sliding platform"
+     ]
+    },
+    {
+     "id": "infra-carwash",
+     "longest.min": 0.7,
+     "longest.max": 1.2,
+     "tpu.max": 5000,
+     "nouns": [
+      "car wash arch",
+      "car wash brush",
+      "car wash curtain",
+      "car wash blower",
+      "vacuum station"
+     ]
+    },
+    {
+     "id": "infra-playground",
+     "longest.min": 0.3,
+     "longest.max": 2.5,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "thin.min": 0.012,
+     "tpu.max": 5000,
+     "nouns": [
+      "slide",
+      "swing",
+      "seesaw",
+      "monkey bars",
+      "merry-go-round",
+      "spring rider",
+      "sandbox",
+      "stepping stumps"
+     ]
+    },
+    {
+     "id": "infra-skatepark",
+     "longest.min": 0.6,
+     "longest.max": 5.5,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "thin.min": 0.012,
+     "tpu.max": 5000,
+     "nouns": [
+      "skate ramp",
+      "half-pipe",
+      "grind rail"
+     ]
+    },
+    {
+     "id": "infra-target",
+     "longest.min": 0.9,
+     "longest.max": 1.6,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "infra-target-dummy",
+       "longest.min": 0.6,
+       "longest.max": 0.9,
+       "thin.min": 0.005,
+       "bands.max": 8,
+       "nouns": [
+        "training dummy",
+        "training post",
+        "armour stand",
+        "mannequin",
+        "scarecrow"
+       ]
+      },
+      {
+       "id": "infra-target-bullseye",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "band": [
+        "ivory"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.15,
+         "longest.max": 0.45
+        }
+       },
+       "nouns": [
+        "target",
+        "archery target"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "infra-trap",
+     "longest.min": 0.2,
+     "longest.max": 1.2,
+     "mat.metal": [
+      "metal-steel"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "pulley",
+      "bear trap",
+      "spike trap",
+      "floor spikes"
+     ]
+    },
+    {
+     "id": "infra-siege",
+     "longest.min": 1.6,
+     "longest.max": 5,
+     "mat.metal": [
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "thin.min": 0.012,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "infra-siege-cannon",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "nouns": [
+        "cannon"
+       ]
+      },
+      {
+       "id": "infra-siege-catapult",
+       "longest.min": 1.6,
+       "longest.max": 5,
+       "nouns": [
+        "catapult",
+        "trebuchet",
+        "mangonel"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "infra-conveyor",
+     "longest.min": 0.5,
+     "longest.max": 1.2,
+     "tpu.max": 5000,
+     "nouns": [
+      "conveyor",
+      "conveyor belt"
+     ]
+    },
+    {
+     "id": "infra-turbine",
+     "longest.min": 3,
+     "longest.max": 5.5,
+     "scale": {
+      "small": 0.5
+     },
+     "tpu.max": 5000,
+     "nouns": [
+      "wind turbine",
+      "wind pump",
+      "windpump"
      ]
     }
    ]
@@ -6325,33 +5776,68 @@
   },
   {
    "id": "sweep",
-   "nouns": []
-  },
-  {
-   "id": "tbd",
+   "nouns": [],
    "children": [
     {
-     "id": "tbd-sign",
+     "id": "sweep-sign",
+     "longest.min": 0.45,
+     "longest.max": 1.2,
+     "thin.min": 0.005,
+     "scale": {
+      "small": 0.4,
+      "big": 2
+     },
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "palette.textile-cloth-dark": [
+      "hunter"
+     ],
+     "nouns": [
+      "sign"
+     ],
      "children": [
       {
-       "id": "tbd-sign-floor",
+       "id": "sweep-sign-lettering",
+       "longest.min": 0.4,
+       "longest.max": 0.7,
+       "nouns": [
+        "lettering",
+        "letter sign",
+        "name sign",
+        "marquee"
+       ]
+      },
+      {
+       "id": "sweep-sign-road",
+       "longest.min": 0.8,
+       "longest.max": 2.5,
+       "nouns": [
+        "road sign",
+        "stop sign",
+        "highway sign",
+        "chevron sign"
+       ]
+      },
+      {
+       "id": "sweep-sign-post",
+       "longest.min": 0.5,
+       "longest.max": 1.4,
+       "nouns": [
+        "signpost",
+        "direction sign",
+        "direction arrow",
+        "sign on a post"
+       ]
+      },
+      {
+       "id": "sweep-sign-floor",
        "longest.min": 0.3,
        "longest.max": 0.9,
-       "scale": {
-        "small": 0.4,
-        "big": 2
-       },
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
        "nouns": [
         "floor sign",
         "wet floor sign",
@@ -6360,24 +5846,9 @@
        ]
       },
       {
-       "id": "tbd-sign-menu",
+       "id": "sweep-sign-menu",
        "longest.min": 0.2,
        "longest.max": 1.2,
-       "scale": {
-        "small": 0.4,
-        "big": 2
-       },
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
        "nouns": [
         "menu board",
         "price board",
@@ -6387,17 +5858,27 @@
        ]
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "building",
-   "children": [
+    },
     {
-     "id": "building-structure",
+     "id": "sweep-gym",
+     "longest.min": 0.15,
+     "longest.max": 0.7,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "nouns": [
+      "barbell",
+      "weight plate",
+      "treadmill",
+      "exercise bike",
+      "power rack",
+      "punching bag"
+     ]
+    },
+    {
+     "id": "sweep-structure",
      "children": [
       {
-       "id": "building-structure-doorway",
+       "id": "sweep-structure-doorway",
        "high.min": 0.9,
        "high.max": 1.4,
        "tpu.max": 10000,
@@ -6406,7 +5887,7 @@
        ]
       },
       {
-       "id": "building-structure-wall",
+       "id": "sweep-structure-wall",
        "longest.min": 0.9,
        "longest.max": 1.4,
        "tpu.max": 5000,
@@ -6418,12 +5899,12 @@
        ],
        "children": [
         {
-         "id": "building-structure-wall-unit",
+         "id": "sweep-structure-wall-unit",
          "high.min": 0.5,
          "high.max": 1.2,
          "children": [
           {
-           "id": "building-structure-wall-unit-doorway",
+           "id": "sweep-structure-wall-unit-doorway",
            "high.min": 0.9,
            "high.max": 1.6,
            "nouns": [
@@ -6433,7 +5914,7 @@
            ]
           },
           {
-           "id": "building-structure-wall-unit-window",
+           "id": "sweep-structure-wall-unit-window",
            "high.min": 0.5,
            "high.max": 1.4,
            "thin.min": 0.012,
@@ -6447,7 +5928,7 @@
        ]
       },
       {
-       "id": "building-structure-floor",
+       "id": "sweep-structure-floor",
        "longest.min": 0.7,
        "longest.max": 1.6,
        "tpu.max": 5000,
@@ -6457,7 +5938,7 @@
        ],
        "children": [
         {
-         "id": "building-structure-floor-wood",
+         "id": "sweep-structure-floor-wood",
          "longest.min": 0.5,
          "longest.max": 3.5,
          "nouns": [
@@ -6466,7 +5947,7 @@
          ]
         },
         {
-         "id": "building-structure-floor-stone",
+         "id": "sweep-structure-floor-stone",
          "longest.min": 0.5,
          "longest.max": 2.5,
          "thin.min": 0.012,
@@ -6478,7 +5959,7 @@
          ]
         },
         {
-         "id": "building-structure-floor-dirt",
+         "id": "sweep-structure-floor-dirt",
          "longest.min": 0.5,
          "longest.max": 1,
          "nouns": [
@@ -6487,7 +5968,7 @@
          ]
         },
         {
-         "id": "building-structure-floor-tiled",
+         "id": "sweep-structure-floor-tiled",
          "longest.min": 0.5,
          "longest.max": 1.2,
          "nouns": [
@@ -6499,7 +5980,7 @@
        ]
       },
       {
-       "id": "building-structure-roof",
+       "id": "sweep-structure-roof",
        "longest.min": 2,
        "longest.max": 3,
        "band.ceramic": [
@@ -6512,7 +5993,7 @@
        ],
        "children": [
         {
-         "id": "building-structure-roof-unit",
+         "id": "sweep-structure-roof-unit",
          "longest.min": 0.5,
          "longest.max": 2.5,
          "nouns": [
@@ -6524,7 +6005,7 @@
          ]
         },
         {
-         "id": "building-structure-roof-tower",
+         "id": "sweep-structure-roof-tower",
          "longest.min": 2,
          "longest.max": 3,
          "nouns": [
@@ -6536,7 +6017,7 @@
        ]
       },
       {
-       "id": "building-structure-window",
+       "id": "sweep-structure-window",
        "longest.min": 0.35,
        "longest.max": 1.2,
        "thin.min": 0.012,
@@ -6547,7 +6028,7 @@
        ]
       },
       {
-       "id": "building-structure-fireplace",
+       "id": "sweep-structure-fireplace",
        "longest.min": 0.4,
        "longest.max": 1,
        "thin.min": 0.012,
@@ -6561,7 +6042,7 @@
        ]
       },
       {
-       "id": "building-structure-stairs",
+       "id": "sweep-structure-stairs",
        "longest.min": 0.5,
        "longest.max": 3,
        "tpu.max": 5000,
@@ -6570,7 +6051,7 @@
        ],
        "children": [
         {
-         "id": "building-structure-stairs-curved",
+         "id": "sweep-structure-stairs-curved",
          "longest.min": 1,
          "longest.max": 1.6,
          "nouns": [
@@ -6580,7 +6061,7 @@
          ]
         },
         {
-         "id": "building-structure-stairs-open",
+         "id": "sweep-structure-stairs-open",
          "longest.min": 0.4,
          "longest.max": 3,
          "nouns": [
@@ -6592,7 +6073,7 @@
          ]
         },
         {
-         "id": "building-structure-stairs-step",
+         "id": "sweep-structure-stairs-step",
          "longest.min": 0.5,
          "longest.max": 1.2,
          "nouns": [
@@ -6604,7 +6085,7 @@
        ]
       },
       {
-       "id": "building-structure-chimney",
+       "id": "sweep-structure-chimney",
        "high.min": 0.5,
        "high.max": 4.5,
        "scale": {
@@ -6625,7 +6106,7 @@
        ]
       },
       {
-       "id": "building-structure-pillar",
+       "id": "sweep-structure-pillar",
        "longest.min": 0.6,
        "longest.max": 2.5,
        "scale": {
@@ -6640,6 +6121,395 @@
       }
      ]
     },
+    {
+     "id": "sweep-stove",
+     "longest.min": 0.45,
+     "longest.max": 0.7,
+     "scale": {
+      "small": {
+       "high.max": 0.4
+      },
+      "big": {
+       "longest.min": 0.6,
+       "longest.max": 0.9
+      }
+     },
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "nouns": [
+      "stove",
+      "wood stove",
+      "log burner",
+      "barbecue"
+     ]
+    },
+    {
+     "id": "sweep-instrument",
+     "longest.min": 0.35,
+     "longest.max": 1.6,
+     "scale": {
+      "small": 0.5
+     },
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "nouns": [
+      "gong"
+     ],
+     "children": [
+      {
+       "id": "sweep-instrument-bell",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "has": [
+        [
+         "metal-copper",
+         "metal-gold"
+        ]
+       ],
+       "nouns": [
+        "bell"
+       ]
+      },
+      {
+       "id": "sweep-instrument-string",
+       "longest.min": 0.45,
+       "longest.max": 0.6,
+       "nouns": [
+        "lute",
+        "guitar",
+        "mandolin"
+       ]
+      },
+      {
+       "id": "sweep-instrument-drum",
+       "longest.min": 0.4,
+       "longest.max": 1,
+       "nouns": [
+        "drum",
+        "drum kit"
+       ]
+      },
+      {
+       "id": "sweep-instrument-horn",
+       "longest.min": 0.3,
+       "longest.max": 0.5,
+       "nouns": [
+        "horn"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.2,
+         "longest.max": 0.35
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "sweep-computer",
+     "longest.min": 0.2,
+     "longest.max": 0.7,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "nouns": [
+      "computer",
+      "laptop",
+      "computer desk",
+      "router"
+     ],
+     "children": [
+      {
+       "id": "sweep-computer-tower",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "nouns": [
+        "pc tower",
+        "computer tower"
+       ]
+      },
+      {
+       "id": "sweep-computer-keyboard",
+       "longest.min": 0.1,
+       "longest.max": 0.4,
+       "thin.min": 0.012,
+       "nouns": [
+        "keyboard (computer)",
+        "mouse (computer)"
+       ]
+      },
+      {
+       "id": "sweep-computer-terminal",
+       "longest.min": 0.5,
+       "longest.max": 1.4,
+       "thin.min": 0.012,
+       "nouns": [
+        "computer terminal",
+        "control panel",
+        "console (computer)",
+        "pos terminal",
+        "cash register"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sweep-audio",
+     "longest.min": 0.2,
+     "longest.max": 0.8,
+     "thin.min": 0.007,
+     "tpu.max": 10000,
+     "nouns": [
+      "dj booth",
+      "gramophone"
+     ],
+     "children": [
+      {
+       "id": "sweep-audio-speaker",
+       "longest.min": 0.25,
+       "longest.max": 1,
+       "nouns": [
+        "speaker",
+        "studio monitor",
+        "amplifier",
+        "jukebox"
+       ]
+      },
+      {
+       "id": "sweep-audio-mic",
+       "longest.min": 0.15,
+       "longest.max": 0.9,
+       "nouns": [
+        "microphone",
+        "mic stand"
+       ]
+      },
+      {
+       "id": "sweep-audio-phone",
+       "longest.min": 0.2,
+       "longest.max": 0.35,
+       "thin.min": 0.005,
+       "nouns": [
+        "phone",
+        "telephone",
+        "mobile phone"
+       ]
+      },
+      {
+       "id": "sweep-audio-radio",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "nouns": [
+        "radio"
+       ],
+       "children": [
+        {
+         "id": "sweep-audio-radio-walkietalkie",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "nouns": [
+          "walkie-talkie"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sweep-screen",
+     "longest.min": 0.4,
+     "longest.max": 0.7,
+     "thin.min": 0.026,
+     "tpu.max": 10000,
+     "nouns": [
+      "screen",
+      "display"
+     ],
+     "children": [
+      {
+       "id": "sweep-screen-tv",
+       "longest.min": 0.3,
+       "longest.max": 1.4,
+       "thin.min": 0.012,
+       "nouns": [
+        "television",
+        "tv antenna",
+        "tv"
+       ]
+      },
+      {
+       "id": "sweep-screen-monitor",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "nouns": [
+        "monitor",
+        "computer screen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sweep-arcade",
+     "longest.min": 0.9,
+     "longest.max": 1.2,
+     "bands.max": 6,
+     "thin.min": 0.026,
+     "tpu.max": 10000,
+     "nouns": [
+      "arcade machine",
+      "pinball",
+      "claw machine",
+      "slot machine",
+      "air hockey",
+      "ticket machine",
+      "dance machine",
+      "basketball game"
+     ]
+    },
+    {
+     "id": "sweep-kitchen",
+     "longest.min": 0.3,
+     "longest.max": 0.6,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "nouns": [
+      "toaster oven",
+      "rice cooker",
+      "stand mixer",
+      "hot plate",
+      "fryer",
+      "popcorn machine",
+      "soda fountain",
+      "drink dispenser",
+      "water cooler",
+      "soda station"
+     ],
+     "children": [
+      {
+       "id": "sweep-kitchen-coffeemaker",
+       "longest.min": 0.3,
+       "longest.max": 0.45,
+       "nouns": [
+        "coffee machine",
+        "coffee maker"
+       ]
+      },
+      {
+       "id": "sweep-kitchen-toaster",
+       "longest.min": 0.2,
+       "longest.max": 0.35,
+       "nouns": [
+        "toaster"
+       ]
+      },
+      {
+       "id": "sweep-kitchen-blender",
+       "longest.min": 0.25,
+       "longest.max": 0.45,
+       "nouns": [
+        "blender",
+        "food processor"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sweep-anvil",
+     "longest.min": 0.45,
+     "longest.max": 0.6,
+     "mat.metal": [
+      "metal-steel"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "anvil"
+     ]
+    },
+    {
+     "id": "sweep-grinder",
+     "longest.min": 0.5,
+     "longest.max": 0.8,
+     "mat.metal": [
+      "metal-steel"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "grinder",
+      "grindstone",
+      "workbench (grinding)"
+     ]
+    },
+    {
+     "id": "sweep-printer",
+     "longest.min": 0.3,
+     "longest.max": 0.8,
+     "thin.min": 0.012,
+     "tpu.max": 10000,
+     "nouns": [
+      "printer",
+      "copier",
+      "typewriter"
+     ]
+    },
+    {
+     "id": "sweep-key",
+     "has": [
+      [
+       "metal-iron-mid",
+       "metal-iron-dark",
+       "metal-steel",
+       "metal-gold"
+      ]
+     ],
+     "longest.min": 0.05,
+     "longest.max": 0.3,
+     "thin.min": 0.005,
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "key",
+      "lock",
+      "padlock",
+      "keycard",
+      "keyring"
+     ]
+    },
+    {
+     "id": "sweep-block",
+     "longest.min": 0.25,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "nouns": [
+      "knife block",
+      "knife rack"
+     ]
+    },
+    {
+     "id": "sweep-pill",
+     "longest.min": 0.1,
+     "longest.max": 0.25,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "nouns": [
+      "blister pack",
+      "pill pack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tbd"
+  },
+  {
+   "id": "building",
+   "children": [
     {
      "id": "building-fixed",
      "children": [
@@ -7141,6 +7011,27 @@
           "coffee table",
           "low table"
          ]
+        },
+        {
+         "id": "building-loose-table-game",
+         "longest.min": 0.45,
+         "longest.max": 1,
+         "palette.textile-cloth-dark": [
+          "hunter"
+         ],
+         "thin.min": 0.005,
+         "tpu.max": 10000,
+         "band.textile-cloth": [
+          "hunter"
+         ],
+         "nouns": [
+          "casino table",
+          "card table",
+          "poker table",
+          "craps table",
+          "roulette table",
+          "playmat"
+         ]
         }
        ]
       },
@@ -7549,6 +7440,32 @@
        "tpu.max": 10000,
        "nouns": [
         "microwave"
+       ]
+      },
+      {
+       "id": "building-loose-vending",
+       "longest.min": 0.6,
+       "longest.max": 1,
+       "thin.min": 0.026,
+       "bands.max": 6,
+       "tpu.max": 10000,
+       "nouns": [
+        "vending machine",
+        "coin changer",
+        "token changer",
+        "gacha machine"
+       ]
+      },
+      {
+       "id": "building-loose-forge",
+       "longest.min": 0.45,
+       "longest.max": 4,
+       "tpu.max": 10000,
+       "nouns": [
+        "furnace",
+        "smelter",
+        "forge (hearth)",
+        "bellows"
        ]
       }
      ]
