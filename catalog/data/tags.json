@@ -19564,19 +19564,20 @@
    "models": []
   },
   {
+   "id": "container-pack",
+   "name": "Pack",
+   "type": "kind",
+   "description": "Packaging: thin paper, card or plastic that wraps or holds goods. Children split by what goes inside.",
+   "models": []
+  },
+  {
    "id": "container-packaging",
    "name": "Packaging",
    "type": "kind",
-   "description": "Throwaway wrapping and labels: takeaway boxes, blister packs, tags.",
+   "description": "luggage tag, door hanger: waiting for a new kind.",
    "models": [
-    "m3-base/blister-pack-01",
-    "m3-base/blister-pack-02",
-    "m3-base/blister-pack-03",
-    "m3-base/blister-pack-04",
-    "m3-base/blister-pack-05",
     "m3-base/luggage-tag",
-    "m3-base/door-hanger",
-    "m3-base/cupcake-case"
+    "m3-base/door-hanger"
    ]
   },
   {
@@ -19741,8 +19742,8 @@
    ]
   },
   {
-   "id": "container-carton",
-   "name": "Carton",
+   "id": "container-pack-drink",
+   "name": "Drink",
    "type": "kind",
    "description": "carton, milk carton, drink carton, juice carton",
    "models": [
@@ -20361,10 +20362,10 @@
    ]
   },
   {
-   "id": "container-packaging-takeaway",
-   "name": "Takeaway",
+   "id": "container-pack-food",
+   "name": "Food",
    "type": "kind",
-   "description": "takeaway box, take-away box, pizza box, egg carton",
+   "description": "takeaway box, take-away box, pizza box, egg carton, cupcake case",
    "models": [
     "m3-base/take-away-box-01",
     "m3-base/take-away-box-02",
@@ -20374,7 +20375,21 @@
     "ken-food/takeaway-box",
     "styloo-food/pizza-box",
     "styloo-kitchen/egg-carton",
-    "ken-food/pizza-box"
+    "ken-food/pizza-box",
+    "m3-base/cupcake-case"
+   ]
+  },
+  {
+   "id": "container-pack-pill",
+   "name": "Pill",
+   "type": "kind",
+   "description": "blister pack, pill pack",
+   "models": [
+    "m3-base/blister-pack-01",
+    "m3-base/blister-pack-02",
+    "m3-base/blister-pack-03",
+    "m3-base/blister-pack-04",
+    "m3-base/blister-pack-05"
    ]
   },
   {
@@ -20467,8 +20482,8 @@
    ]
   },
   {
-   "id": "container-present",
-   "name": "Present",
+   "id": "container-pack-gift",
+   "name": "Gift",
    "type": "kind",
    "description": "present, gift, gift box",
    "models": [
@@ -37551,8 +37566,8 @@
     "actor-figure-robot",
     "container-can-soda",
     "container-cargo",
-    "container-carton",
-    "container-packaging-takeaway",
+    "container-pack-drink",
+    "container-pack-food",
     "container-crate-futuristic",
     "gear-machine-appliance-kitchen-blender",
     "building-fixed-extractor",

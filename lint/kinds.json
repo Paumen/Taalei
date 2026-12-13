@@ -2545,30 +2545,6 @@
      ]
     },
     {
-     "id": "container-present",
-     "longest.min": 0.15,
-     "longest.max": 0.45,
-     "palette.paper-sheet": [
-      "amber"
-     ],
-     "nouns": [
-      "present",
-      "gift",
-      "gift box"
-     ]
-    },
-    {
-     "id": "container-carton",
-     "longest.min": 0.15,
-     "longest.max": 0.3,
-     "nouns": [
-      "carton",
-      "milk carton",
-      "drink carton",
-      "juice carton"
-     ]
-    },
-    {
      "id": "container-cargo",
      "longest.min": 1.8,
      "longest.max": 2.5,
@@ -3435,12 +3411,26 @@
      "longest.max": 0.25,
      "thin.min": 0.005,
      "nouns": [
-      "blister pack",
-      "luggage tag"
-     ],
+      "luggage tag",
+      "door hanger"
+     ]
+    },
+    {
+     "id": "container-pack",
      "children": [
       {
-       "id": "container-packaging-takeaway",
+       "id": "container-pack-drink",
+       "longest.min": 0.15,
+       "longest.max": 0.3,
+       "nouns": [
+        "carton",
+        "milk carton",
+        "drink carton",
+        "juice carton"
+       ]
+      },
+      {
+       "id": "container-pack-food",
        "longest.min": 0.15,
        "longest.max": 0.5,
        "scale": {
@@ -3466,7 +3456,31 @@
         "takeaway box",
         "take-away box",
         "pizza box",
-        "egg carton"
+        "egg carton",
+        "cupcake case"
+       ]
+      },
+      {
+       "id": "container-pack-pill",
+       "longest.min": 0.1,
+       "longest.max": 0.25,
+       "thin.min": 0.005,
+       "nouns": [
+        "blister pack",
+        "pill pack"
+       ]
+      },
+      {
+       "id": "container-pack-gift",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "palette.paper-sheet": [
+        "amber"
+       ],
+       "nouns": [
+        "present",
+        "gift",
+        "gift box"
        ]
       }
      ]

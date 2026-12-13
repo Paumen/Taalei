@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 243
+    "kinds": 244
    }
   },
   {
@@ -28421,20 +28421,6 @@
    "count": 30
   },
   {
-   "id": "container-present",
-   "name": "Present",
-   "type": "kind",
-   "description": "present, gift, gift box",
-   "count": 13
-  },
-  {
-   "id": "container-carton",
-   "name": "Carton",
-   "type": "kind",
-   "description": "carton, milk carton, drink carton, juice carton",
-   "count": 7
-  },
-  {
    "id": "container-cargo",
    "name": "Cargo container",
    "type": "kind",
@@ -28893,15 +28879,43 @@
    "id": "container-packaging",
    "name": "Packaging",
    "type": "kind",
-   "description": "Throwaway wrapping and labels: takeaway boxes, blister packs, tags.",
-   "count": 17
+   "description": "luggage tag, door hanger: waiting for a new kind.",
+   "count": 2
   },
   {
-   "id": "container-packaging-takeaway",
-   "name": "Takeaway",
+   "id": "container-pack",
+   "name": "Pack",
    "type": "kind",
-   "description": "takeaway box, take-away box, pizza box, egg carton",
-   "count": 9
+   "description": "Packaging: thin paper, card or plastic that wraps or holds goods. Children split by what goes inside.",
+   "count": 35
+  },
+  {
+   "id": "container-pack-drink",
+   "name": "Drink",
+   "type": "kind",
+   "description": "carton, milk carton, drink carton, juice carton",
+   "count": 7
+  },
+  {
+   "id": "container-pack-food",
+   "name": "Food",
+   "type": "kind",
+   "description": "takeaway box, take-away box, pizza box, egg carton, cupcake case",
+   "count": 10
+  },
+  {
+   "id": "container-pack-pill",
+   "name": "Pill",
+   "type": "kind",
+   "description": "blister pack, pill pack",
+   "count": 5
+  },
+  {
+   "id": "container-pack-gift",
+   "name": "Gift",
+   "type": "kind",
+   "description": "present, gift, gift box",
+   "count": 13
   },
   {
    "id": "gear",
@@ -31471,7 +31485,7 @@
    "name": "Modern",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
-   "count": 1984
+   "count": 1985
   },
   {
    "id": "storeys-0-5",
@@ -32500,7 +32514,7 @@
     "container-pot-planter",
     "container-can-trash",
     "container-tableware-plate",
-    "container-packaging-takeaway",
+    "container-pack-food",
     "gear-machine-turbine",
     "gear-machine-appliance-stove",
     "gear-leisure-target-bullseye",
@@ -32562,7 +32576,7 @@
     "container-tableware-condiment",
     "container-tableware-drinkware-goblet",
     "container-cookware-pan",
-    "container-packaging-takeaway",
+    "container-pack-food",
     "gear-machine-appliance-stove",
     "gear-leisure-sport-ball",
     "gear-combat-ammunition-cannonball",
@@ -32971,7 +32985,6 @@
   "container-can-trash",
   "container-can-water",
   "container-cargo",
-  "container-carton",
   "container-coffin",
   "container-cookware-block",
   "container-cookware-board",
@@ -32989,8 +33002,11 @@
   "container-crate-produce",
   "container-cylinder",
   "container-dumpster",
+  "container-pack-drink",
+  "container-pack-food",
+  "container-pack-gift",
+  "container-pack-pill",
   "container-packaging",
-  "container-packaging-takeaway",
   "container-pallet",
   "container-pot",
   "container-pot-jar",
@@ -32998,7 +33014,6 @@
   "container-pot-planter",
   "container-pot-urn",
   "container-pot-vase",
-  "container-present",
   "container-safe",
   "container-tableware-condiment",
   "container-tableware-drinkware-cup",
@@ -34595,12 +34610,6 @@
    "longest.max": 2.5,
    "tpu.max": 10000
   },
-  "container-carton": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.3,
-   "tpu.max": 10000
-  },
   "container-chest": {
    "high.min": 0.2,
    "high.max": 0.6,
@@ -34710,16 +34719,34 @@
    "longest.max": 2,
    "tpu.max": 10000
   },
-  "container-packaging": {
+  "container-pack-drink": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.3,
+   "tpu.max": 10000
+  },
+  "container-pack-food": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.5,
+   "tpu.max": 10000
+  },
+  "container-pack-gift": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.45,
+   "tpu.max": 10000
+  },
+  "container-pack-pill": {
    "high.max": 8,
    "longest.min": 0.1,
    "longest.max": 0.25,
    "tpu.max": 10000
   },
-  "container-packaging-takeaway": {
+  "container-packaging": {
    "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.5,
+   "longest.min": 0.1,
+   "longest.max": 0.25,
    "tpu.max": 10000
   },
   "container-pallet": {
@@ -34762,12 +34789,6 @@
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.5,
-   "tpu.max": 10000
-  },
-  "container-present": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.45,
    "tpu.max": 10000
   },
   "container-safe": {
@@ -37295,13 +37316,13 @@
    "longest.max": 0.8,
    "tpu.max": 5000
   },
-  "container-packaging-takeaway scale-small": {
+  "container-pack-food scale-small": {
    "high.max": 8,
    "longest.min": 0.075,
    "longest.max": 0.25,
    "tpu.max": 10000
   },
-  "container-packaging-takeaway scale-big": {
+  "container-pack-food scale-big": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 1,
@@ -71672,7 +71693,7 @@
    "kit": "food-pack-2",
    "name": "milk-carton-chocolate",
    "hash": "2fa3ba0272",
-   "kind": "container-carton",
+   "kind": "container-pack-drink",
    "size": "s",
    "wdh": [
     0.099,
@@ -71708,13 +71729,13 @@
     "paper-sheet"
    ],
    "variant": "food-pack-2/milk-carton",
-   "thickRel": 1.91
+   "thickRel": 1.69
   },
   {
    "kit": "food-pack-2",
    "name": "milk-carton",
    "hash": "28879b944d",
-   "kind": "container-carton",
+   "kind": "container-pack-drink",
    "size": "s",
    "wdh": [
     0.099,
@@ -71751,7 +71772,7 @@
     "plastic"
    ],
    "variant": "food-pack-2/milk-carton",
-   "thickRel": 1.91
+   "thickRel": 1.69
   },
   {
    "kit": "food-pack-2",
@@ -98910,7 +98931,7 @@
    "kit": "household",
    "name": "present",
    "hash": "39f499b0ff",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.301,
@@ -104460,7 +104481,7 @@
    "collection": "isa-tt",
    "name": "milk-carton",
    "hash": "73b474a047",
-   "kind": "container-carton",
+   "kind": "container-pack-drink",
    "size": "s",
    "wdh": [
     0.121,
@@ -104497,7 +104518,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 1.46,
+   "thickRel": 1.3,
    "lint": [
     {
      "level": "warning",
@@ -162673,7 +162694,7 @@
    "kit": "kay-holiday",
    "name": "present-a",
    "hash": "3336925ece",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.169,
@@ -162723,7 +162744,7 @@
    "kit": "kay-holiday",
    "name": "present-b",
    "hash": "e60f0afbc6",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.156,
@@ -162773,7 +162794,7 @@
    "kit": "kay-holiday",
    "name": "present-c",
    "hash": "08001f8218",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.229,
@@ -162823,7 +162844,7 @@
    "kit": "kay-holiday",
    "name": "present-d",
    "hash": "cd1183f8de",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.289,
@@ -162873,7 +162894,7 @@
    "kit": "kay-holiday",
    "name": "present-e",
    "hash": "7c60f11914",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.409,
@@ -162924,7 +162945,7 @@
    "kit": "kay-holiday",
    "name": "present-f",
    "hash": "2fb5d642d7",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.449,
@@ -162974,7 +162995,7 @@
    "kit": "kay-holiday",
    "name": "present-sphere-a",
    "hash": "62631c4faa",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.167,
@@ -163024,7 +163045,7 @@
    "kit": "kay-holiday",
    "name": "present-sphere-b",
    "hash": "99c69fa814",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.238,
@@ -201991,7 +202012,7 @@
    "kit": "ken-food",
    "name": "carton-small",
    "hash": "f47ef6c65b",
-   "kind": "container-carton",
+   "kind": "container-pack-drink",
    "size": "s",
    "wdh": [
     0.109,
@@ -202029,7 +202050,7 @@
     "plastic"
    ],
    "variant": "ken-food/carton",
-   "thickRel": 1.52,
+   "thickRel": 1.34,
    "lint": [
     {
      "level": "warning",
@@ -202042,7 +202063,7 @@
    "kit": "ken-food",
    "name": "carton",
    "hash": "433ebe2953",
-   "kind": "container-carton",
+   "kind": "container-pack-drink",
    "size": "s",
    "wdh": [
     0.109,
@@ -202080,7 +202101,7 @@
     "plastic"
    ],
    "variant": "ken-food/carton",
-   "thickRel": 1.77,
+   "thickRel": 1.57,
    "lint": [
     {
      "level": "warning",
@@ -205143,7 +205164,7 @@
    "kit": "ken-food",
    "name": "pizza-box",
    "hash": "94b80615d9",
-   "kind": "container-packaging-takeaway",
+   "kind": "container-pack-food",
    "size": "s",
    "wdh": [
     0.338,
@@ -206341,7 +206362,7 @@
    "kit": "ken-food",
    "name": "takeaway-box",
    "hash": "bbb843c373",
-   "kind": "container-packaging-takeaway",
+   "kind": "container-pack-food",
    "size": "s",
    "wdh": [
     0.285,
@@ -217746,7 +217767,7 @@
    "kit": "ken-holiday",
    "name": "present-cube",
    "hash": "09d280d1b7",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.236,
@@ -217790,7 +217811,7 @@
    "kit": "ken-holiday",
    "name": "present-rectangle",
    "hash": "999a042559",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.341,
@@ -217834,7 +217855,7 @@
    "kit": "ken-holiday",
    "name": "present-round",
    "hash": "725930d56a",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.288,
@@ -288604,7 +288625,7 @@
    "kit": "m3-base",
    "name": "blister-pack-01",
    "hash": "8501cb8d52",
-   "kind": "container-packaging",
+   "kind": "container-pack-pill",
    "size": "s",
    "wdh": [
     0.108,
@@ -288642,8 +288663,13 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 0.73,
+   "thickRel": 0.28,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.28 wants min 0.5"
+    },
     {
      "level": "error",
      "check": "measures",
@@ -288655,7 +288681,7 @@
    "kit": "m3-base",
    "name": "blister-pack-02",
    "hash": "8db523c21e",
-   "kind": "container-packaging",
+   "kind": "container-pack-pill",
    "size": "s",
    "wdh": [
     0.075,
@@ -288693,8 +288719,13 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 0.96,
+   "thickRel": 0.37,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.37 wants min 0.5"
+    },
     {
      "level": "error",
      "check": "measures",
@@ -288706,7 +288737,7 @@
    "kit": "m3-base",
    "name": "blister-pack-03",
    "hash": "40b1b19a2c",
-   "kind": "container-packaging",
+   "kind": "container-pack-pill",
    "size": "s",
    "wdh": [
     0.053,
@@ -288744,8 +288775,13 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 1.25,
+   "thickRel": 0.48,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.48 wants min 0.5"
+    },
     {
      "level": "error",
      "check": "measures",
@@ -288757,7 +288793,7 @@
    "kit": "m3-base",
    "name": "blister-pack-04",
    "hash": "f73d269844",
-   "kind": "container-packaging",
+   "kind": "container-pack-pill",
    "size": "s",
    "wdh": [
     0.053,
@@ -288795,8 +288831,13 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 1.27,
+   "thickRel": 0.49,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.49 wants min 0.5"
+    },
     {
      "level": "error",
      "check": "measures",
@@ -288808,7 +288849,7 @@
    "kit": "m3-base",
    "name": "blister-pack-05",
    "hash": "dee0d2fd50",
-   "kind": "container-packaging",
+   "kind": "container-pack-pill",
    "size": "s",
    "wdh": [
     0.054,
@@ -288846,7 +288887,7 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 1.38,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "error",
@@ -294088,7 +294129,7 @@
    "kit": "m3-base",
    "name": "cupcake-case",
    "hash": "b6dcd67d01",
-   "kind": "container-packaging",
+   "kind": "container-pack-food",
    "size": "s",
    "wdh": [
     0.13,
@@ -294120,6 +294161,7 @@
    "tags": [
     "comp",
     "m3",
+    "modern",
     "paper-sheet"
    ]
   },
@@ -295859,7 +295901,14 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.42,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.42 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -296138,7 +296187,7 @@
    "kit": "m3-base",
    "name": "drink-carton-01",
    "hash": "48ff2acc96",
-   "kind": "container-carton",
+   "kind": "container-pack-drink",
    "size": "s",
    "wdh": [
     0.137,
@@ -296175,7 +296224,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 1.73
+   "thickRel": 1.53
   },
   {
    "kit": "m3-base",
@@ -306921,7 +306970,7 @@
     "paper-sheet",
     "pickup"
    ],
-   "thickRel": 1.24
+   "thickRel": 0.54
   },
   {
    "kit": "m3-base",
@@ -311941,7 +311990,7 @@
    "kit": "m3-base",
    "name": "pizza-box",
    "hash": "1450fc034b",
-   "kind": "container-packaging-takeaway",
+   "kind": "container-pack-food",
    "size": "s",
    "wdh": [
     0.184,
@@ -320968,7 +321017,7 @@
    "kit": "m3-base",
    "name": "take-away-box-01",
    "hash": "78fe9b2ad6",
-   "kind": "container-packaging-takeaway",
+   "kind": "container-pack-food",
    "size": "s",
    "wdh": [
     0.289,
@@ -321009,7 +321058,7 @@
    "kit": "m3-base",
    "name": "take-away-box-02",
    "hash": "356baac4e6",
-   "kind": "container-packaging-takeaway",
+   "kind": "container-pack-food",
    "size": "s",
    "wdh": [
     0.28,
@@ -321050,7 +321099,7 @@
    "kit": "m3-base",
    "name": "take-away-box-03",
    "hash": "16b3b49df0",
-   "kind": "container-packaging-takeaway",
+   "kind": "container-pack-food",
    "size": "s",
    "wdh": [
     0.227,
@@ -321091,7 +321140,7 @@
    "kit": "m3-base",
    "name": "take-away-box-04",
    "hash": "f8043ab649",
-   "kind": "container-packaging-takeaway",
+   "kind": "container-pack-food",
    "size": "s",
    "wdh": [
     0.211,
@@ -335295,7 +335344,7 @@
    "kit": "pm-store",
    "name": "present",
    "hash": "91f42c0544",
-   "kind": "container-present",
+   "kind": "container-pack-gift",
    "size": "s",
    "wdh": [
     0.308,
@@ -434054,7 +434103,7 @@
    "kit": "styloo-food",
    "name": "pizza-box",
    "hash": "624e011545",
-   "kind": "container-packaging-takeaway",
+   "kind": "container-pack-food",
    "size": "s",
    "wdh": [
     0.273,
@@ -436893,7 +436942,7 @@
    "kit": "styloo-kitchen",
    "name": "egg-carton",
    "hash": "48eeaa72de",
-   "kind": "container-packaging-takeaway",
+   "kind": "container-pack-food",
    "size": "s",
    "wdh": [
     0.19,
@@ -437224,7 +437273,7 @@
    "kit": "styloo-kitchen",
    "name": "milk-carton",
    "hash": "809b852c99",
-   "kind": "container-carton",
+   "kind": "container-pack-drink",
    "size": "s",
    "wdh": [
     0.104,
@@ -437261,7 +437310,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.88,
+   "thickRel": 1.66,
    "lint": [
     {
      "level": "warning",
