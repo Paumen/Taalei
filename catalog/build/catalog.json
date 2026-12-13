@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 244
+    "kinds": 243
    }
   },
   {
@@ -28245,20 +28245,6 @@
    "count": 16
   },
   {
-   "id": "resource-material-component-vehicle",
-   "name": "Vehicle part",
-   "type": "kind",
-   "description": "Part of a vehicle or boat, loose or wrecked: door, bumper, axle, spoiler, bucket, propeller, helm.",
-   "count": 12
-  },
-  {
-   "id": "resource-material-component-kitbash",
-   "name": "Kitbash",
-   "type": "kind",
-   "description": "Abstract machine piece with no clear use, made to be combined into larger shapes.",
-   "count": 57
-  },
-  {
    "id": "resource-material-component-factory",
    "name": "Factory machine",
    "type": "kind",
@@ -33251,7 +33237,6 @@
   "resource-material-component-frame",
   "resource-material-component-hook",
   "resource-material-component-key",
-  "resource-material-component-kitbash",
   "resource-material-component-mechanical-grate",
   "resource-material-component-mechanical-hydrant",
   "resource-material-component-mechanical-lever",
@@ -33261,7 +33246,6 @@
   "resource-material-component-pipe",
   "resource-material-component-textile",
   "resource-material-component-textile-rope",
-  "resource-material-component-vehicle",
   "resource-material-raw-brick",
   "resource-material-raw-crop-hay",
   "resource-material-raw-crop-wheat",
@@ -36601,11 +36585,6 @@
    "longest.max": 0.3,
    "tpu.max": 10000
   },
-  "resource-material-component-kitbash": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 2
-  },
   "resource-material-component-mechanical-cog": {
    "high.max": 8,
    "longest.min": 0.1,
@@ -36672,11 +36651,6 @@
    "longest.min": 0.3,
    "longest.max": 3,
    "tpu.max": 10000
-  },
-  "resource-material-component-vehicle": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 2
   },
   "resource-material-raw": {
    "high.max": 8,
@@ -189319,7 +189293,7 @@
    "collection": "ken-city",
    "name": "debris-bumper",
    "hash": "1a091229bd",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.529,
@@ -189361,7 +189335,7 @@
    "collection": "ken-city",
    "name": "debris-door-window",
    "hash": "db4e8d6229",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.077,
@@ -189403,14 +189377,21 @@
     "modern",
     "plastic"
    ],
-   "variant": "ken-car/debris-door"
+   "variant": "ken-car/debris-door",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0064 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "debris-door",
    "hash": "19b3f8a1a6",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.077,
@@ -189456,7 +189437,7 @@
    "collection": "ken-city",
    "name": "debris-drivetrain-axle",
    "hash": "77ea50831e",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.49,
@@ -189499,7 +189480,7 @@
    "collection": "ken-city",
    "name": "debris-drivetrain",
    "hash": "d25f8ded9e",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.49,
@@ -189542,7 +189523,7 @@
    "collection": "ken-city",
    "name": "debris-plate-a",
    "hash": "ef4ad5115a",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.366,
@@ -189588,7 +189569,7 @@
    "collection": "ken-city",
    "name": "debris-plate-b",
    "hash": "a04fe0ab43",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.366,
@@ -189634,7 +189615,7 @@
    "collection": "ken-city",
    "name": "debris-spoiler-a",
    "hash": "86991affb2",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.448,
@@ -189680,7 +189661,7 @@
    "collection": "ken-city",
    "name": "debris-spoiler-b",
    "hash": "2b83477dfb",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.407,
@@ -295173,7 +295154,7 @@
    "kit": "m3-base",
    "name": "digger-bucket",
    "hash": "294e5e459e",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.949,
@@ -303290,7 +303271,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-01",
    "hash": "bbfddb6413",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.408,
@@ -303324,13 +303305,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-a-02"
+   "variant": "m3-base/kitbash-a-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0105 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-a-02",
    "hash": "7f3e4732b5",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.445,
@@ -303364,13 +303352,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-a-02"
+   "variant": "m3-base/kitbash-a-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0112 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-a-03",
    "hash": "2900a296a1",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.445,
@@ -303404,13 +303399,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-a-02"
+   "variant": "m3-base/kitbash-a-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0112 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-a-04",
    "hash": "84b659eb2b",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.259,
@@ -303451,7 +303453,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-05",
    "hash": "9ff5169430",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.41,
@@ -303491,7 +303493,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-06",
    "hash": "dff452803b",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.411,
@@ -303531,7 +303533,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-07",
    "hash": "48cbdbbb0a",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.397,
@@ -303571,7 +303573,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-08",
    "hash": "22427480f5",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.414,
@@ -303611,7 +303613,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-09",
    "hash": "edb200c69c",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.443,
@@ -303645,13 +303647,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-a-08"
+   "variant": "m3-base/kitbash-a-08",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0142 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-a-10",
    "hash": "5695afa273",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.51,
@@ -303691,7 +303700,7 @@
    "kit": "m3-base",
    "name": "kitbash-a-11",
    "hash": "af73fca048",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.174,
@@ -303725,13 +303734,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-07"
+   "variant": "m3-base/kitbash-c-07",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0242 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-a-12",
    "hash": "dda24737d7",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.129,
@@ -303765,13 +303781,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-07"
+   "variant": "m3-base/kitbash-c-07",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0217 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-a-13",
    "hash": "db269418b4",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.449,
@@ -303805,13 +303828,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-07"
+   "variant": "m3-base/kitbash-c-07",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.007 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-b-01",
    "hash": "3905481bbf",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.375,
@@ -303851,7 +303881,7 @@
    "kit": "m3-base",
    "name": "kitbash-b-02",
    "hash": "29eac20fc5",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.394,
@@ -303891,7 +303921,7 @@
    "kit": "m3-base",
    "name": "kitbash-b-03",
    "hash": "e259df2dff",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.38,
@@ -303931,7 +303961,7 @@
    "kit": "m3-base",
    "name": "kitbash-b-04",
    "hash": "6a4c69176f",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.531,
@@ -303971,7 +304001,7 @@
    "kit": "m3-base",
    "name": "kitbash-b-05",
    "hash": "c82882b501",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.368,
@@ -304005,13 +304035,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-a-08"
+   "variant": "m3-base/kitbash-a-08",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0192 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-01",
    "hash": "7d78144b06",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.392,
@@ -304051,7 +304088,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-02",
    "hash": "e1416973b6",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.351,
@@ -304091,7 +304128,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-03",
    "hash": "4f04092b9c",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.179,
@@ -304125,13 +304162,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-01"
+   "variant": "m3-base/kitbash-c-01",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0166 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-04",
    "hash": "b44d3984d3",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.148,
@@ -304165,13 +304209,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-07"
+   "variant": "m3-base/kitbash-c-07",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0109 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-05",
    "hash": "52e0b2be01",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.204,
@@ -304205,13 +304256,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-01"
+   "variant": "m3-base/kitbash-c-01",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0098 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-06",
    "hash": "9b747b9ed1",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.188,
@@ -304245,13 +304303,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-01"
+   "variant": "m3-base/kitbash-c-01",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0098 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-07",
    "hash": "4db4f9b73a",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.135,
@@ -304285,13 +304350,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-07"
+   "variant": "m3-base/kitbash-c-07",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.024 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-08",
    "hash": "4f7a3f0740",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.335,
@@ -304325,13 +304397,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-d-02"
+   "variant": "m3-base/kitbash-d-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0081 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-09",
    "hash": "930b1e62e1",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.385,
@@ -304371,7 +304450,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-10",
    "hash": "0ba83a9111",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.188,
@@ -304411,7 +304490,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-11",
    "hash": "460516884e",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.221,
@@ -304451,7 +304530,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-12",
    "hash": "047addc6c6",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.339,
@@ -304485,13 +304564,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-f-02"
+   "variant": "m3-base/kitbash-f-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.01 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-13",
    "hash": "ab61ac2323",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.179,
@@ -304531,7 +304617,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-14",
    "hash": "92bd82d29e",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.177,
@@ -304565,13 +304651,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-d-02"
+   "variant": "m3-base/kitbash-d-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0062 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-15",
    "hash": "772f3641bb",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.325,
@@ -304605,13 +304698,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-d-02"
+   "variant": "m3-base/kitbash-d-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0135 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-16",
    "hash": "ea9a187a35",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.495,
@@ -304646,13 +304746,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-01"
+   "variant": "m3-base/kitbash-c-01",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.007 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-17",
    "hash": "289ba0b803",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.48,
@@ -304686,13 +304793,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-01"
+   "variant": "m3-base/kitbash-c-01",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0062 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-18",
    "hash": "4d3bf18704",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.128,
@@ -304726,13 +304840,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-01"
+   "variant": "m3-base/kitbash-c-01",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0115 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-19",
    "hash": "0d30f9662e",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.091,
@@ -304773,7 +304894,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-20",
    "hash": "4e123be261",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.224,
@@ -304814,7 +304935,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-21",
    "hash": "69bc94088a",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.058,
@@ -304848,13 +304969,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-07"
+   "variant": "m3-base/kitbash-c-07",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0087 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-22",
    "hash": "4b1bb80625",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.247,
@@ -304894,7 +305022,7 @@
    "kit": "m3-base",
    "name": "kitbash-c-23",
    "hash": "9f9766eb83",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.179,
@@ -304928,13 +305056,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-a-02"
+   "variant": "m3-base/kitbash-a-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.013 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-c-24",
    "hash": "9958731a69",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.231,
@@ -304969,13 +305104,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-a-02"
+   "variant": "m3-base/kitbash-a-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0139 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-d-01",
    "hash": "722b19bc12",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "l",
    "wdh": [
     1.579,
@@ -305016,7 +305158,7 @@
    "kit": "m3-base",
    "name": "kitbash-d-02",
    "hash": "eb2640d4df",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.55,
@@ -305057,7 +305199,7 @@
    "kit": "m3-base",
    "name": "kitbash-d-03",
    "hash": "3086a11250",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.944,
@@ -305098,7 +305240,7 @@
    "kit": "m3-base",
    "name": "kitbash-d-04",
    "hash": "e5f6b83352",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "l",
    "wdh": [
     1.613,
@@ -305139,7 +305281,7 @@
    "kit": "m3-base",
    "name": "kitbash-e-01",
    "hash": "6ea3139dec",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.557,
@@ -305173,13 +305315,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-f-02"
+   "variant": "m3-base/kitbash-f-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0066 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-e-02",
    "hash": "242a25f6f3",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.587,
@@ -305213,6 +305362,13 @@
     "metal-steel"
    ],
    "variant": "m3-base/kitbash-d-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0066 wants min 0.026"
+    }
+   ],
    "mark": [
     "grounded"
    ]
@@ -305221,7 +305377,7 @@
    "kit": "m3-base",
    "name": "kitbash-e-03",
    "hash": "4b5aac7eb4",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.255,
@@ -305256,13 +305412,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-f-02"
+   "variant": "m3-base/kitbash-f-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0183 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-e-04",
    "hash": "b5fe0261eb",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.204,
@@ -305296,13 +305459,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-f-02"
+   "variant": "m3-base/kitbash-f-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0065 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-e-05",
    "hash": "dbf28a2f4c",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.057,
@@ -305336,13 +305506,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-f-02"
+   "variant": "m3-base/kitbash-f-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0063 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-f-01",
    "hash": "2b45b2591f",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.22,
@@ -305382,7 +305559,7 @@
    "kit": "m3-base",
    "name": "kitbash-f-02",
    "hash": "524ef900ec",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.058,
@@ -305416,13 +305593,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-f-02"
+   "variant": "m3-base/kitbash-f-02",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0112 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-f-03",
    "hash": "fbac7e2d95",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.195,
@@ -305463,7 +305647,7 @@
    "kit": "m3-base",
    "name": "kitbash-f-04",
    "hash": "b8c4bfadb2",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.179,
@@ -305503,7 +305687,7 @@
    "kit": "m3-base",
    "name": "kitbash-f-05",
    "hash": "eed63a07ed",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.092,
@@ -305537,13 +305721,20 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/kitbash-c-07"
+   "variant": "m3-base/kitbash-c-07",
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0062 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "kitbash-g-01",
    "hash": "71bd5c5c78",
-   "kind": "resource-material-component-kitbash",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     1.119,
@@ -312903,7 +313094,7 @@
    "kit": "m3-base",
    "name": "propeller-01",
    "hash": "9e3e2c6cc3",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.338,
@@ -312936,7 +313127,14 @@
     "m3",
     "metal-iron-mid"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.61,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0236 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -316946,7 +317144,7 @@
    "kit": "m3-base",
    "name": "ship-wheel",
    "hash": "9e412f6bc0",
-   "kind": "resource-material-component-vehicle",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.653,
@@ -316984,14 +317182,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.38,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.38
   },
   {
    "kit": "m3-base",
