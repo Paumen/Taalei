@@ -390,20 +390,49 @@ function kindPanels(parts) {
   return [...panels.values()];
 }
 
-function outlineKinds(grid) {
-  const cols = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+function placeKinds(grid, cols) {
   const cells = [...grid.children];
-  const same = (i, j) => cells[j]?.dataset.soort === cells[i].dataset.soort;
+  const at = new Map();
+  const pos = [];
+  let x = 0;
+  let y = 0;
+  for (let i = 0; i < cells.length; ) {
+    const kind = cells[i].dataset.soort;
+    let end = i;
+    while (cells[end]?.dataset.soort === kind) end++;
+    const fresh = x > 0 && end - i > cols - x;
+    if (fresh) { x = 0; y++; }
+    cells[i].style.gridColumnStart = fresh ? '1' : '';
+    const label = cells[i].querySelector('.soort-label');
+    if (label) label.style.maxWidth = `calc(${Math.min(end - i, cols - x) * 100}% - 10px)`;
+    for (; i < end; i++) {
+      at.set(`${x},${y}`, kind);
+      pos[i] = [x, y];
+      if (++x === cols) { x = 0; y++; }
+    }
+  }
   cells.forEach((cell, i) => {
-    const top = !same(i, i - cols);
+    const [cx, cy] = pos[i];
+    const kind = cell.dataset.soort;
+    const top = at.get(`${cx},${cy - 1}`) !== kind;
+    const next = at.get(`${cx + 1},${cy}`) === kind && at.get(`${cx + 1},${cy - 1}`) !== kind;
     cell.toggleAttribute('data-kop', top);
-    cell.toggleAttribute('data-eind', top && (i % cols === cols - 1 || !same(i, i + 1) || same(i + 1, i + 1 - cols)));
+    cell.toggleAttribute('data-eind', top && !next);
   });
 }
 
-new ResizeObserver(() => {
-  for (const grid of panel.querySelectorAll('.rooster.soorten')) outlineKinds(grid);
-}).observe(panel);
+let kindCols = 0;
+
+function layoutKinds(force = false) {
+  const grids = panel.querySelectorAll('.rooster.soorten');
+  if (!grids.length) return;
+  const cols = getComputedStyle(grids[0]).gridTemplateColumns.split(' ').length;
+  if (cols === kindCols && !force) return;
+  kindCols = cols;
+  for (const grid of grids) placeKinds(grid, cols);
+}
+
+new ResizeObserver(() => layoutKinds()).observe(panel);
 
 function sectionsFor(models) {
   const inView = models;
@@ -543,9 +572,9 @@ function buildPanel() {
       });
     });
     panel.append(section);
-    if (byKind) outlineKinds(grid);
     sections.push({ element: section, cards: own, countEl });
   }
+  layoutKinds(true);
 }
 
 function kindLabel(name, kindCards) {
@@ -1149,6 +1178,7 @@ async function start() {
     if (n) document.body.style.setProperty('--per-rij', n);
     else document.body.style.removeProperty('--per-rij');
     document.body.toggleAttribute('data-per-rij', Boolean(n));
+    layoutKinds();
   };
   setPerRow(readStore('catalogus-per-rij').n ?? '');
   perRowChoice.addEventListener('change', () => {
