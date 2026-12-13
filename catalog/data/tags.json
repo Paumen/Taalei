@@ -19140,7 +19140,12 @@
     "sq-gym/spin-bike",
     "taalei-kit/punching-bag",
     "household/treadmill",
-    "sq-gym/punching-bag"
+    "sq-gym/punching-bag",
+    "household/dumbbell",
+    "m3-base/hex-dumbbell",
+    "m3-base/kettlebell-01",
+    "taalei-kit/kettlebell",
+    "m3-base/hand-strengthener"
    ]
   },
   {
@@ -19323,7 +19328,9 @@
     "ken-factory/screen-panel-wide",
     "ken-factory/screen-flat",
     "ken-market/cash-register",
-    "ken-arcade/cash-register"
+    "ken-arcade/cash-register",
+    "isa-bakery/cash-register",
+    "isa-bakery/cash-register-anim"
    ]
   },
   {
@@ -19704,7 +19711,10 @@
    "name": "Bag",
    "type": "kind",
    "description": "bag, satchel",
-   "models": []
+   "models": [
+    "ken-chars/luggage",
+    "ken-chars/luggage-upright"
+   ]
   },
   {
    "id": "container-bag-kit",
@@ -20291,19 +20301,6 @@
     "styloo-kitchen/egg-carton",
     "ken-food/pizza-box",
     "m3-base/cupcake-case"
-   ]
-  },
-  {
-   "id": "sweep-pill",
-   "name": "Pill",
-   "type": "kind",
-   "description": "blister pack, pill pack",
-   "models": [
-    "m3-base/blister-pack-01",
-    "m3-base/blister-pack-02",
-    "m3-base/blister-pack-03",
-    "m3-base/blister-pack-04",
-    "m3-base/blister-pack-05"
    ]
   },
   {
@@ -24441,6 +24438,198 @@
    ]
   },
   {
+   "id": "sweep-explosive",
+   "name": "Explosive",
+   "type": "kind",
+   "description": "grenade, bomb, dynamite, landmine, claymore, molotov, c4",
+   "models": [
+    "3dm-guns/at-mine",
+    "3dm-guns/c4",
+    "3dm-guns/claymore",
+    "3dm-guns/flashbang",
+    "3dm-guns/frag-grenade",
+    "3dm-guns/m24-grenade",
+    "3dm-guns/nuclear-bomb",
+    "3dm-guns/pipe-bomb",
+    "3dm-guns/smoke-grenade",
+    "kay-adventurers/smokebomb",
+    "kay-minigame/bomb-red",
+    "kay-minigame/bomb",
+    "kay-platformer/bomb-striped",
+    "kay-platformer/bomb",
+    "ken-blaster/grenade-a",
+    "ken-blaster/grenade-b",
+    "lpa-west/dynamite-a",
+    "lpa-west/dynamite-b",
+    "m3-base/dynamite-stick-bundle",
+    "m3-base/dynamite-stick",
+    "quat-essentials/grenade",
+    "quat-essentials/mine",
+    "quat-pirate/bomb",
+    "quat-scifi/grenade",
+    "quat-shoot/grenade-fire",
+    "quat-shoot/grenade",
+    "rgp-explosives/bomb-a",
+    "rgp-explosives/bomb-b",
+    "rgp-explosives/bomb-c",
+    "rgp-explosives/claymore",
+    "rgp-explosives/dynamite-a",
+    "rgp-explosives/dynamite-b",
+    "rgp-explosives/dynamite-bundle-a",
+    "rgp-explosives/dynamite-bundle-b",
+    "rgp-explosives/dynamite-c",
+    "rgp-explosives/dynamite-d",
+    "rgp-explosives/grenade-stick",
+    "styloo-guns/grenade-incendiary",
+    "styloo-guns/grenade-pineapple",
+    "styloo-guns/grenade-smoke",
+    "styloo-guns/grenade",
+    "zombie-weapons/gas-can-bomb",
+    "zombie-weapons/grenade",
+    "zombie-weapons/molotov",
+    "zombie-weapons/time-bomb"
+   ]
+  },
+  {
+   "id": "sweep-ammo",
+   "name": "Ammo",
+   "type": "kind",
+   "description": "bullet, magazine, clip (ammo), arrowhead, cannonball, catapult ball, ballista bolt",
+   "models": [
+    "kay-hexagon/catapult-ball",
+    "ken-blaster/bullet-foam-tip-thick",
+    "ken-blaster/bullet-foam-tip",
+    "ken-blaster/clip-large",
+    "ken-blaster/clip-small",
+    "ken-pirate/cannon-ball",
+    "lpa-weapons/ballista-bolt",
+    "lpa-weapons/catapult-boulder",
+    "lpa-weapons/trebuchet-rock",
+    "m3-base/9mm-bullet",
+    "m3-base/arrowhead",
+    "m3-base/barbed-arrowhead",
+    "m3-base/fire-arrowhead",
+    "m3-base/u-arrowhead",
+    "quat-essentials/smg-magazine",
+    "quat-essentials/sniper-magazine",
+    "quat-pirate/cannonball",
+    "quat-space/pickup-bullets"
+   ]
+  },
+  {
+   "id": "sweep-camera",
+   "name": "Camera",
+   "type": "kind",
+   "description": "camera, security camera, movie camera, instant camera",
+   "models": [
+    "3dm-city/security-camera",
+    "3dm-electronics/digital-camera",
+    "kay-mixed/instant-camera-a",
+    "kay-mixed/instant-camera-green",
+    "ken-racing/camera-exclusive",
+    "sq-bank/camera-dome",
+    "taalei-kit/movie-camera-studio",
+    "taalei-kit/movie-camera-tripod",
+    "taalei-kit/movie-camera"
+   ]
+  },
+  {
+   "id": "sweep-execution",
+   "name": "Execution",
+   "type": "kind",
+   "description": "gallows, guillotine, pillory, gibbet",
+   "models": [
+    "3dm-medieval/gallows",
+    "3dm-medieval/guillotine",
+    "ipoly-torture/gallows-platform",
+    "ipoly-torture/gibbet",
+    "ipoly-torture/guillotine",
+    "ipoly-torture/pillory-post",
+    "ipoly-torture/pillory",
+    "lpa-west/gallows"
+   ]
+  },
+  {
+   "id": "sweep-sport",
+   "name": "Sport",
+   "type": "kind",
+   "description": "bat, golf club, hockey stick, frisbee, table tennis paddle, bowling pin, dart, goal, skateboard",
+   "models": [
+    "household/baseball-bat",
+    "m3-base/baseball-bat",
+    "m3-base/cricket-bat",
+    "zombie-weapons/golf-club",
+    "zombie-weapons/hockey-stick",
+    "isa-picnic/frisbee",
+    "m3-base/table-tennis-paddle",
+    "m3-base/bowling-pin",
+    "sq-bowling/bowling-pin",
+    "sq-bowling/pin-formation",
+    "m3-base/dart",
+    "m3-base/rugby-goal",
+    "ken-skate/skateboard",
+    "m3-base/skateboard-deck",
+    "m3-base/skateboard-setup",
+    "m3-base/skateboard-truck",
+    "m3-base/skateboard-wheel"
+   ]
+  },
+  {
+   "id": "sweep-kiosk",
+   "name": "Kiosk",
+   "type": "kind",
+   "description": "atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
+   "models": [
+    "3dm-city/atm",
+    "sq-carwash/pay-kiosk",
+    "ken-market/self-checkout",
+    "sq-arcade/ticket-eater",
+    "ken-market/bottle-return-machine",
+    "3dm-city-2/parking-meter",
+    "ken-arcade/vending-machine",
+    "styloo-school/vending-machine",
+    "ken-market/gacha-machine",
+    "sq-cards/gacha-machine"
+   ]
+  },
+  {
+   "id": "sweep-worklight",
+   "name": "Work light",
+   "type": "kind",
+   "description": "work light, floor light",
+   "models": [
+    "3dm-industrial/work-light-tripod",
+    "3dm-industrial/work-light",
+    "lpa-construction/work-light-a",
+    "lpa-construction/work-light-b",
+    "quat-megakit/light-floor"
+   ]
+  },
+  {
+   "id": "sweep-attachment",
+   "name": "Attachment",
+   "type": "kind",
+   "description": "scope, silencer",
+   "models": [
+    "ken-blaster/scope-large-a",
+    "ken-blaster/scope-large-b",
+    "ken-blaster/scope-small",
+    "ken-blaster/silencer-larger",
+    "ken-blaster/silencer-small"
+   ]
+  },
+  {
+   "id": "sweep-generator",
+   "name": "Generator",
+   "type": "kind",
+   "description": "generator",
+   "models": [
+    "3dm-industrial-2/generator",
+    "ken-space/machine-generator-large",
+    "ken-space/machine-generator"
+   ]
+  },
+  {
    "id": "sweep-anvil",
    "name": "Anvil",
    "type": "kind",
@@ -27703,7 +27892,7 @@
    ]
   },
   {
-   "id": "sweep-structure-fireplace",
+   "id": "building-part-fireplace",
    "name": "Fireplace",
    "type": "kind",
    "description": "fireplace, hearth",
@@ -27938,7 +28127,7 @@
    ]
   },
   {
-   "id": "sweep-structure-stairs",
+   "id": "building-part-stairs",
    "name": "Stairs",
    "type": "kind",
    "description": "stairs",
@@ -27999,7 +28188,7 @@
    ]
   },
   {
-   "id": "sweep-structure-stairs-curved",
+   "id": "building-part-stairs-curved",
    "name": "Curved stairs",
    "type": "kind",
    "description": "spiral stairs, curved stairs, winding stairs",
@@ -28012,7 +28201,7 @@
    ]
   },
   {
-   "id": "sweep-structure-stairs-open",
+   "id": "building-part-stairs-open",
    "name": "Open stairs",
    "type": "kind",
    "description": "open stairs, stair flight (open), dock stairs, boarding stairs, catwalk stairs",
@@ -28046,7 +28235,7 @@
    ]
   },
   {
-   "id": "sweep-structure-stairs-step",
+   "id": "building-part-stairs-step",
    "name": "Steps",
    "type": "kind",
    "description": "steps, step, step block",
@@ -28302,7 +28491,7 @@
    "models": []
   },
   {
-   "id": "sweep-structure-doorway",
+   "id": "building-part-doorway",
    "name": "Doorway",
    "type": "kind",
    "description": "The opening a door hangs in, with the wall piece around it.",
@@ -28498,7 +28687,7 @@
    ]
   },
   {
-   "id": "sweep-structure-floor",
+   "id": "building-part-floor",
    "name": "Floor",
    "type": "kind",
    "description": "Floor piece covering one full module of the kit grid; floor, ceiling.",
@@ -28531,7 +28720,7 @@
    ]
   },
   {
-   "id": "sweep-structure-floor-wood",
+   "id": "building-part-floor-wood",
    "name": "Wood",
    "type": "kind",
    "description": "Floor unit whose walking surface reads as wood: planks, boards, parquet.",
@@ -28587,7 +28776,7 @@
    ]
   },
   {
-   "id": "sweep-structure-floor-stone",
+   "id": "building-part-floor-stone",
    "name": "Stone",
    "type": "kind",
    "description": "stone floor, flagstone floor, cobblestone floor, paving",
@@ -28637,7 +28826,7 @@
    ]
   },
   {
-   "id": "sweep-structure-floor-dirt",
+   "id": "building-part-floor-dirt",
    "name": "Dirt",
    "type": "kind",
    "description": "dirt floor, earth floor",
@@ -28664,7 +28853,7 @@
    ]
   },
   {
-   "id": "sweep-structure-floor-tiled",
+   "id": "building-part-floor-tiled",
    "name": "Tiled",
    "type": "kind",
    "description": "tiled floor, checker floor, kitchen floor",
@@ -28884,7 +29073,7 @@
    ]
   },
   {
-   "id": "sweep-structure-pillar",
+   "id": "building-part-pillar",
    "name": "Pillar",
    "type": "kind",
    "description": "Upright pillar or column.",
@@ -28985,7 +29174,7 @@
    ]
   },
   {
-   "id": "sweep-structure-roof",
+   "id": "building-part-roof",
    "name": "Roof",
    "type": "kind",
    "description": "roof, gable",
@@ -29008,7 +29197,7 @@
    ]
   },
   {
-   "id": "sweep-structure-roof-tower",
+   "id": "building-part-roof-tower",
    "name": "Tower roof",
    "type": "kind",
    "description": "Roof that caps a tower: tower roof, roof spire, dome roof.",
@@ -29023,7 +29212,7 @@
    ]
   },
   {
-   "id": "sweep-structure-chimney",
+   "id": "building-part-chimney",
    "name": "Chimney",
    "type": "kind",
    "description": "Chimney on a roof or standing free: chimney, roof chimney, smokestack.",
@@ -29051,7 +29240,7 @@
    ]
   },
   {
-   "id": "sweep-structure-roof-unit",
+   "id": "building-part-roof-unit",
    "name": "Unit",
    "type": "kind",
    "description": "Roof piece covering one full module of the kit grid.",
@@ -29108,7 +29297,7 @@
    ]
   },
   {
-   "id": "sweep-structure-wall",
+   "id": "building-part-wall",
    "name": "Wall",
    "type": "kind",
    "description": "wall, wall segment, corner",
@@ -29126,7 +29315,7 @@
    ]
   },
   {
-   "id": "sweep-structure-wall-unit",
+   "id": "building-part-wall-unit",
    "name": "Unit",
    "type": "kind",
    "description": "Wall piece covering one full module of the kit grid.",
@@ -29272,7 +29461,7 @@
    ]
   },
   {
-   "id": "sweep-structure-wall-unit-doorway",
+   "id": "building-part-wall-unit-doorway",
    "name": "Doorway",
    "type": "kind",
    "description": "Wall piece covering one full module of the kit grid, with a doorway in it.",
@@ -29358,7 +29547,7 @@
    ]
   },
   {
-   "id": "sweep-structure-wall-unit-window",
+   "id": "building-part-wall-unit-window",
    "name": "Window",
    "type": "kind",
    "description": "Wall piece covering one full module of the kit grid, with a window in it.",
@@ -29525,7 +29714,7 @@
    ]
   },
   {
-   "id": "sweep-structure-window",
+   "id": "building-part-window",
    "name": "Window",
    "type": "kind",
    "description": "window, shutter",
@@ -29672,7 +29861,7 @@
    ]
   },
   {
-   "id": "sweep-sign",
+   "id": "infra-marker-sign",
    "name": "Sign",
    "type": "kind",
    "description": "sign, signpost, direction arrow",
@@ -29682,7 +29871,7 @@
    ]
   },
   {
-   "id": "sweep-sign-road",
+   "id": "infra-marker-sign-road",
    "name": "Road sign",
    "type": "kind",
    "description": "Road, highway or chevron sign.",
@@ -29722,7 +29911,7 @@
    ]
   },
   {
-   "id": "sweep-sign-floor",
+   "id": "infra-marker-sign-floor",
    "name": "Floor sign",
    "type": "kind",
    "description": "Freestanding sign on the floor: wet floor sign, caution sign, A-frame board.",
@@ -29738,7 +29927,7 @@
    ]
   },
   {
-   "id": "sweep-sign-lettering",
+   "id": "infra-marker-sign-lettering",
    "name": "Lettering",
    "type": "kind",
    "description": "Sign spelled out in raised letters, or a marquee.",
@@ -29785,7 +29974,7 @@
    ]
   },
   {
-   "id": "sweep-sign-post",
+   "id": "infra-marker-sign-post",
    "name": "Signpost",
    "type": "kind",
    "description": "Post carrying pointing arrows or a board.",
@@ -29849,7 +30038,7 @@
    ]
   },
   {
-   "id": "sweep-sign-menu",
+   "id": "infra-marker-sign-menu",
    "name": "Menu",
    "type": "kind",
    "description": "menu board, price board, price totem, rate board",
@@ -32431,7 +32620,6 @@
     "ken-roads/electricity-side",
     "ken-roads/electricity-side-single",
     "ken-roads/electricity-side-wide",
-    "m3-base/rugby-goal",
     "quat-buildings/hospital",
     "quat-cyberpunk/platform",
     "quat-cyberpunk/platform-b",
@@ -32442,7 +32630,6 @@
     "rgp-props/boat-frame-a",
     "ken-racing/banner-tower-red",
     "ken-racing/banner-tower-green",
-    "3dm-industrial/work-light-tripod",
     "ken-racing/billboard",
     "ken-racing/billboard-double-exclusive",
     "ken-racing/billboard-low",
@@ -32454,33 +32641,15 @@
     "m3-base/cycle-stand",
     "m3-base/saw-horse",
     "m3-base/trunk-protection-railing",
-    "quat-megakit/light-floor",
-    "sq-bowling/pin-formation",
     "sq-pool/lifeguard-chair",
     "3dm-industrial/car-jack",
-    "3dm-industrial/work-light",
     "household/hair-dryer",
-    "isa-bakery/cash-register",
-    "isa-bakery/cash-register-anim",
-    "lpa-construction/work-light-a",
-    "lpa-construction/work-light-b",
-    "m3-base/bowling-pin",
     "m3-base/dish-sponge",
     "m3-base/sponge",
-    "sq-bowling/bowling-pin",
     "emace-village/chopping-block",
     "m3-base/straw",
     "kay-resources/parts-pile-large",
     "kay-resources/parts-pile-medium",
-    "ken-blaster/scope-large-a",
-    "ken-blaster/scope-large-b",
-    "ken-blaster/scope-small",
-    "ken-blaster/silencer-larger",
-    "ken-blaster/silencer-small",
-    "m3-base/gasket-01",
-    "m3-base/gasket-02",
-    "m3-base/gasket-03",
-    "m3-base/gasket-04",
     "wizp-asia/arch-beam",
     "fs-town/roof-accent-rake-concave",
     "fs-town/roof-accent-rake-convex",
@@ -32510,22 +32679,9 @@
     "taalei-kit/phone-booth-kiosk",
     "taalei-kit/phone-booth-wooden",
     "3dm-city/payphone",
-    "sq-carwash/pay-kiosk",
-    "3dm-city-2/parking-meter",
-    "ken-market/bottle-return-machine",
-    "3dm-city/atm",
-    "ken-market/self-checkout",
-    "ken-market/gacha-machine",
-    "sq-cards/gacha-machine",
     "sq-cinema/ticket-booth",
-    "sq-arcade/ticket-eater",
-    "ken-arcade/vending-machine",
-    "styloo-school/vending-machine",
     "lpa-construction/cement-mixer",
     "3dm-industrial-2/cement-mixer",
-    "3dm-industrial-2/generator",
-    "ken-space/machine-generator",
-    "ken-space/machine-generator-large",
     "ken-factory/machine-window",
     "ken-factory/machine-window-bar",
     "ken-space/machine-wireless",
@@ -32539,118 +32695,18 @@
     "kay-space/drill-structure",
     "ken-factory/scanner-low",
     "ken-factory/scanner-high",
-    "sq-bank/camera-dome",
-    "ken-racing/camera-exclusive",
-    "3dm-electronics/digital-camera",
-    "kay-mixed/instant-camera-a",
-    "kay-mixed/instant-camera-green",
-    "taalei-kit/movie-camera",
-    "taalei-kit/movie-camera-studio",
-    "taalei-kit/movie-camera-tripod",
     "styloo-school/projector",
-    "3dm-city/security-camera",
-    "ken-chars/luggage-upright",
-    "ken-chars/luggage",
     "kay-mixed/ghost-tote",
     "m3-base/paper-bag",
     "sq-arcade/air-hockey-gear",
-    "household/baseball-bat",
-    "m3-base/baseball-bat",
-    "m3-base/cricket-bat",
-    "m3-base/dart",
-    "household/dumbbell",
-    "isa-picnic/frisbee",
-    "zombie-weapons/golf-club",
-    "m3-base/hand-strengthener",
-    "m3-base/hex-dumbbell",
-    "zombie-weapons/hockey-stick",
-    "taalei-kit/kettlebell",
-    "m3-base/kettlebell-01",
-    "ken-skate/skateboard",
-    "m3-base/skateboard-setup",
-    "m3-base/skateboard-deck",
-    "m3-base/skateboard-truck",
-    "m3-base/skateboard-wheel",
-    "m3-base/table-tennis-paddle",
-    "ken-pirate/cannon-ball",
-    "quat-pirate/cannonball",
-    "kay-hexagon/catapult-ball",
-    "lpa-weapons/catapult-boulder",
-    "lpa-weapons/trebuchet-rock",
-    "m3-base/9mm-bullet",
-    "m3-base/arrowhead",
-    "m3-base/barbed-arrowhead",
-    "lpa-weapons/ballista-bolt",
     "m3-base/bronze-elliptical-leaf",
-    "ken-blaster/bullet-foam-tip",
-    "ken-blaster/bullet-foam-tip-thick",
-    "ken-blaster/clip-large",
-    "ken-blaster/clip-small",
-    "m3-base/fire-arrowhead",
-    "quat-space/pickup-bullets",
-    "quat-essentials/smg-magazine",
-    "quat-essentials/sniper-magazine",
-    "m3-base/u-arrowhead",
-    "3dm-guns/at-mine",
-    "3dm-guns/claymore",
-    "rgp-explosives/claymore",
-    "quat-essentials/mine",
-    "kay-minigame/bomb",
-    "kay-minigame/bomb-red",
-    "kay-platformer/bomb",
-    "kay-platformer/bomb-striped",
-    "quat-pirate/bomb",
-    "rgp-explosives/bomb-a",
-    "rgp-explosives/bomb-b",
-    "rgp-explosives/bomb-c",
-    "kay-adventurers/smokebomb",
-    "lpa-west/dynamite-a",
-    "lpa-west/dynamite-b",
-    "rgp-explosives/dynamite-a",
-    "rgp-explosives/dynamite-b",
-    "rgp-explosives/dynamite-c",
-    "rgp-explosives/dynamite-d",
-    "rgp-explosives/dynamite-bundle-a",
-    "rgp-explosives/dynamite-bundle-b",
-    "m3-base/dynamite-stick",
-    "m3-base/dynamite-stick-bundle",
-    "zombie-weapons/time-bomb",
-    "3dm-guns/flashbang",
-    "3dm-guns/smoke-grenade",
-    "3dm-guns/frag-grenade",
-    "quat-essentials/grenade",
-    "quat-scifi/grenade",
-    "quat-shoot/grenade",
-    "quat-shoot/grenade-fire",
-    "styloo-guns/grenade",
-    "styloo-guns/grenade-pineapple",
-    "zombie-weapons/grenade",
-    "ken-blaster/grenade-a",
-    "ken-blaster/grenade-b",
-    "styloo-guns/grenade-incendiary",
-    "styloo-guns/grenade-smoke",
-    "3dm-guns/c4",
-    "zombie-weapons/gas-can-bomb",
-    "rgp-explosives/grenade-stick",
-    "3dm-guns/m24-grenade",
-    "zombie-weapons/molotov",
-    "3dm-guns/nuclear-bomb",
-    "3dm-guns/pipe-bomb",
-    "3dm-medieval/gallows",
     "architecture/ferris-wheel-anim",
     "architecture/ferris-wheel",
-    "ipoly-torture/gallows-platform",
-    "ipoly-torture/gibbet",
     "ken-racing/grand-stand-awning",
     "ken-racing/grand-stand-covered-round",
     "ken-racing/grand-stand-covered",
     "ken-racing/grand-stand-round",
-    "ken-racing/grand-stand",
-    "lpa-west/gallows",
-    "ipoly-torture/pillory",
-    "ipoly-torture/pillory-post",
-    "3dm-medieval/guillotine",
-    "ipoly-torture/guillotine"
+    "ken-racing/grand-stand"
    ]
   },
   {
@@ -32728,7 +32784,11 @@
     "ken-factory/hopper-high-square",
     "3dm-scifi/generator",
     "quat-scifi-mod/pod",
-    "3dm-scifi/chamber"
+    "3dm-scifi/chamber",
+    "m3-base/gasket-01",
+    "m3-base/gasket-02",
+    "m3-base/gasket-03",
+    "m3-base/gasket-04"
    ]
   },
   {
@@ -33049,7 +33109,12 @@
     "makeup/palette-open-large",
     "makeup/palette-open-medium",
     "makeup/palette-open-small",
-    "m3-base/lipstick"
+    "m3-base/lipstick",
+    "m3-base/blister-pack-01",
+    "m3-base/blister-pack-02",
+    "m3-base/blister-pack-03",
+    "m3-base/blister-pack-04",
+    "m3-base/blister-pack-05"
    ]
   },
   {
@@ -33172,8 +33237,8 @@
    ]
   },
   {
-   "id": "sweep-structure",
-   "name": "Structure",
+   "id": "building-part",
+   "name": "Part",
    "type": "kind",
    "description": "Structure (the shell). If you remove it, the building fails or is open to the weather.",
    "models": []

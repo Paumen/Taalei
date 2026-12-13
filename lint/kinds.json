@@ -2440,7 +2440,9 @@
         "soap bar",
         "powder compact",
         "makeup palette",
-        "lipstick"
+        "lipstick",
+        "blister pack",
+        "pill pack"
        ]
       },
       {
@@ -4532,6 +4534,87 @@
          ]
         }
        ]
+      },
+      {
+       "id": "infra-marker-sign",
+       "longest.min": 0.45,
+       "longest.max": 1.2,
+       "thin.min": 0.005,
+       "scale": {
+        "small": 0.4,
+        "big": 2
+       },
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "tpu.max": 5000,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "nouns": [
+        "sign"
+       ],
+       "children": [
+        {
+         "id": "infra-marker-sign-lettering",
+         "longest.min": 0.4,
+         "longest.max": 0.7,
+         "nouns": [
+          "lettering",
+          "letter sign",
+          "name sign",
+          "marquee"
+         ]
+        },
+        {
+         "id": "infra-marker-sign-road",
+         "longest.min": 0.8,
+         "longest.max": 2.5,
+         "nouns": [
+          "road sign",
+          "stop sign",
+          "highway sign",
+          "chevron sign"
+         ]
+        },
+        {
+         "id": "infra-marker-sign-post",
+         "longest.min": 0.5,
+         "longest.max": 1.4,
+         "nouns": [
+          "signpost",
+          "direction sign",
+          "direction arrow",
+          "sign on a post"
+         ]
+        },
+        {
+         "id": "infra-marker-sign-floor",
+         "longest.min": 0.3,
+         "longest.max": 0.9,
+         "nouns": [
+          "floor sign",
+          "wet floor sign",
+          "caution sign",
+          "signboard (freestanding)"
+         ]
+        },
+        {
+         "id": "infra-marker-sign-menu",
+         "longest.min": 0.2,
+         "longest.max": 1.2,
+         "nouns": [
+          "menu board",
+          "price board",
+          "price totem",
+          "rate board",
+          "price card"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -5568,87 +5651,6 @@
    "nouns": [],
    "children": [
     {
-     "id": "sweep-sign",
-     "longest.min": 0.45,
-     "longest.max": 1.2,
-     "thin.min": 0.005,
-     "scale": {
-      "small": 0.4,
-      "big": 2
-     },
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "tpu.max": 5000,
-     "palette.textile-cloth-dark": [
-      "hunter"
-     ],
-     "nouns": [
-      "sign"
-     ],
-     "children": [
-      {
-       "id": "sweep-sign-lettering",
-       "longest.min": 0.4,
-       "longest.max": 0.7,
-       "nouns": [
-        "lettering",
-        "letter sign",
-        "name sign",
-        "marquee"
-       ]
-      },
-      {
-       "id": "sweep-sign-road",
-       "longest.min": 0.8,
-       "longest.max": 2.5,
-       "nouns": [
-        "road sign",
-        "stop sign",
-        "highway sign",
-        "chevron sign"
-       ]
-      },
-      {
-       "id": "sweep-sign-post",
-       "longest.min": 0.5,
-       "longest.max": 1.4,
-       "nouns": [
-        "signpost",
-        "direction sign",
-        "direction arrow",
-        "sign on a post"
-       ]
-      },
-      {
-       "id": "sweep-sign-floor",
-       "longest.min": 0.3,
-       "longest.max": 0.9,
-       "nouns": [
-        "floor sign",
-        "wet floor sign",
-        "caution sign",
-        "signboard (freestanding)"
-       ]
-      },
-      {
-       "id": "sweep-sign-menu",
-       "longest.min": 0.2,
-       "longest.max": 1.2,
-       "nouns": [
-        "menu board",
-        "price board",
-        "price totem",
-        "rate board",
-        "price card"
-       ]
-      }
-     ]
-    },
-    {
      "id": "sweep-gym",
      "longest.min": 0.15,
      "longest.max": 0.7,
@@ -5661,253 +5663,6 @@
       "exercise bike",
       "power rack",
       "punching bag"
-     ]
-    },
-    {
-     "id": "sweep-structure",
-     "children": [
-      {
-       "id": "sweep-structure-doorway",
-       "high.min": 0.9,
-       "high.max": 1.4,
-       "tpu.max": 10000,
-       "nouns": [
-        "doorway"
-       ]
-      },
-      {
-       "id": "sweep-structure-wall",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "tpu.max": 5000,
-       "nouns": [
-        "wall",
-        "wall segment",
-        "corner",
-        "arch wall piece"
-       ],
-       "children": [
-        {
-         "id": "sweep-structure-wall-unit",
-         "high.min": 0.5,
-         "high.max": 1.2,
-         "children": [
-          {
-           "id": "sweep-structure-wall-unit-doorway",
-           "high.min": 0.9,
-           "high.max": 1.6,
-           "nouns": [
-            "wall with doorway",
-            "door wall",
-            "doorway wall"
-           ]
-          },
-          {
-           "id": "sweep-structure-wall-unit-window",
-           "high.min": 0.5,
-           "high.max": 1.4,
-           "thin.min": 0.012,
-           "nouns": [
-            "wall with window",
-            "window wall"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "sweep-structure-floor",
-       "longest.min": 0.7,
-       "longest.max": 1.6,
-       "tpu.max": 5000,
-       "nouns": [
-        "floor",
-        "ceiling"
-       ],
-       "children": [
-        {
-         "id": "sweep-structure-floor-wood",
-         "longest.min": 0.5,
-         "longest.max": 3.5,
-         "nouns": [
-          "wood floor",
-          "plank floor"
-         ]
-        },
-        {
-         "id": "sweep-structure-floor-stone",
-         "longest.min": 0.5,
-         "longest.max": 2.5,
-         "thin.min": 0.012,
-         "nouns": [
-          "stone floor",
-          "flagstone floor",
-          "cobblestone floor",
-          "paving"
-         ]
-        },
-        {
-         "id": "sweep-structure-floor-dirt",
-         "longest.min": 0.5,
-         "longest.max": 1,
-         "nouns": [
-          "dirt floor",
-          "earth floor"
-         ]
-        },
-        {
-         "id": "sweep-structure-floor-tiled",
-         "longest.min": 0.5,
-         "longest.max": 1.2,
-         "nouns": [
-          "tiled floor",
-          "checker floor",
-          "kitchen floor"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "sweep-structure-roof",
-       "longest.min": 2,
-       "longest.max": 3,
-       "band.ceramic": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "nouns": [
-        "roof",
-        "gable"
-       ],
-       "children": [
-        {
-         "id": "sweep-structure-roof-unit",
-         "longest.min": 0.5,
-         "longest.max": 2.5,
-         "nouns": [
-          "roof tile",
-          "ridge tile",
-          "roof ridge",
-          "roof rake",
-          "roof accent"
-         ]
-        },
-        {
-         "id": "sweep-structure-roof-tower",
-         "longest.min": 2,
-         "longest.max": 3,
-         "nouns": [
-          "tower roof",
-          "roof spire",
-          "dome roof"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "sweep-structure-window",
-       "longest.min": 0.35,
-       "longest.max": 1.2,
-       "thin.min": 0.012,
-       "tpu.max": 5000,
-       "nouns": [
-        "window",
-        "shutter"
-       ]
-      },
-      {
-       "id": "sweep-structure-fireplace",
-       "longest.min": 0.4,
-       "longest.max": 1,
-       "thin.min": 0.012,
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory"
-       ],
-       "nouns": [
-        "fireplace",
-        "hearth"
-       ]
-      },
-      {
-       "id": "sweep-structure-stairs",
-       "longest.min": 0.5,
-       "longest.max": 3,
-       "tpu.max": 5000,
-       "nouns": [
-        "stairs"
-       ],
-       "children": [
-        {
-         "id": "sweep-structure-stairs-curved",
-         "longest.min": 1,
-         "longest.max": 1.6,
-         "nouns": [
-          "spiral stairs",
-          "curved stairs",
-          "winding stairs"
-         ]
-        },
-        {
-         "id": "sweep-structure-stairs-open",
-         "longest.min": 0.4,
-         "longest.max": 3,
-         "nouns": [
-          "open stairs",
-          "stair flight (open)",
-          "dock stairs",
-          "boarding stairs",
-          "catwalk stairs"
-         ]
-        },
-        {
-         "id": "sweep-structure-stairs-step",
-         "longest.min": 0.5,
-         "longest.max": 1.2,
-         "nouns": [
-          "steps",
-          "step",
-          "step block"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "sweep-structure-chimney",
-       "high.min": 0.5,
-       "high.max": 4.5,
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "band.ceramic": [
-        "sienna",
-        "ivory"
-       ],
-       "tpu.max": 5000,
-       "nouns": [
-        "chimney",
-        "roof chimney",
-        "smokestack",
-        "chimney stack",
-        "fireplace chimney"
-       ]
-      },
-      {
-       "id": "sweep-structure-pillar",
-       "longest.min": 0.6,
-       "longest.max": 2.5,
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "tpu.max": 5000,
-       "nouns": [
-        "pillar",
-        "column"
-       ]
-      }
      ]
     },
     {
@@ -6281,17 +6036,6 @@
      ]
     },
     {
-     "id": "sweep-pill",
-     "longest.min": 0.1,
-     "longest.max": 0.25,
-     "thin.min": 0.005,
-     "tpu.max": 10000,
-     "nouns": [
-      "blister pack",
-      "pill pack"
-     ]
-    },
-    {
      "id": "sweep-well",
      "longest.min": 0.8,
      "longest.max": 1.2,
@@ -6514,6 +6258,89 @@
         "archery target"
        ]
       }
+     ]
+    },
+    {
+     "id": "sweep-explosive",
+     "nouns": [
+      "grenade",
+      "bomb",
+      "dynamite",
+      "landmine",
+      "claymore",
+      "molotov",
+      "c4"
+     ]
+    },
+    {
+     "id": "sweep-ammo",
+     "nouns": [
+      "bullet",
+      "magazine",
+      "clip (ammo)",
+      "arrowhead",
+      "cannonball",
+      "catapult ball",
+      "ballista bolt"
+     ]
+    },
+    {
+     "id": "sweep-camera",
+     "nouns": [
+      "camera",
+      "security camera",
+      "movie camera",
+      "instant camera"
+     ]
+    },
+    {
+     "id": "sweep-execution",
+     "nouns": [
+      "gallows",
+      "guillotine",
+      "pillory",
+      "gibbet"
+     ]
+    },
+    {
+     "id": "sweep-sport",
+     "nouns": [
+      "bat",
+      "golf club",
+      "hockey stick",
+      "bowling pin",
+      "goal"
+     ]
+    },
+    {
+     "id": "sweep-kiosk",
+     "nouns": [
+      "atm",
+      "pay kiosk",
+      "self-checkout",
+      "ticket eater",
+      "bottle return machine",
+      "parking meter"
+     ]
+    },
+    {
+     "id": "sweep-worklight",
+     "nouns": [
+      "work light",
+      "floor light"
+     ]
+    },
+    {
+     "id": "sweep-attachment",
+     "nouns": [
+      "scope",
+      "silencer"
+     ]
+    },
+    {
+     "id": "sweep-generator",
+     "nouns": [
+      "generator"
      ]
     }
    ]
@@ -7693,6 +7520,253 @@
           }
          ]
         }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "building-part",
+     "children": [
+      {
+       "id": "building-part-doorway",
+       "high.min": 0.9,
+       "high.max": 1.4,
+       "tpu.max": 10000,
+       "nouns": [
+        "doorway"
+       ]
+      },
+      {
+       "id": "building-part-wall",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "tpu.max": 5000,
+       "nouns": [
+        "wall",
+        "wall segment",
+        "corner",
+        "arch wall piece"
+       ],
+       "children": [
+        {
+         "id": "building-part-wall-unit",
+         "high.min": 0.5,
+         "high.max": 1.2,
+         "children": [
+          {
+           "id": "building-part-wall-unit-doorway",
+           "high.min": 0.9,
+           "high.max": 1.6,
+           "nouns": [
+            "wall with doorway",
+            "door wall",
+            "doorway wall"
+           ]
+          },
+          {
+           "id": "building-part-wall-unit-window",
+           "high.min": 0.5,
+           "high.max": 1.4,
+           "thin.min": 0.012,
+           "nouns": [
+            "wall with window",
+            "window wall"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-part-floor",
+       "longest.min": 0.7,
+       "longest.max": 1.6,
+       "tpu.max": 5000,
+       "nouns": [
+        "floor",
+        "ceiling"
+       ],
+       "children": [
+        {
+         "id": "building-part-floor-wood",
+         "longest.min": 0.5,
+         "longest.max": 3.5,
+         "nouns": [
+          "wood floor",
+          "plank floor"
+         ]
+        },
+        {
+         "id": "building-part-floor-stone",
+         "longest.min": 0.5,
+         "longest.max": 2.5,
+         "thin.min": 0.012,
+         "nouns": [
+          "stone floor",
+          "flagstone floor",
+          "cobblestone floor",
+          "paving"
+         ]
+        },
+        {
+         "id": "building-part-floor-dirt",
+         "longest.min": 0.5,
+         "longest.max": 1,
+         "nouns": [
+          "dirt floor",
+          "earth floor"
+         ]
+        },
+        {
+         "id": "building-part-floor-tiled",
+         "longest.min": 0.5,
+         "longest.max": 1.2,
+         "nouns": [
+          "tiled floor",
+          "checker floor",
+          "kitchen floor"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-part-roof",
+       "longest.min": 2,
+       "longest.max": 3,
+       "band.ceramic": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "nouns": [
+        "roof",
+        "gable"
+       ],
+       "children": [
+        {
+         "id": "building-part-roof-unit",
+         "longest.min": 0.5,
+         "longest.max": 2.5,
+         "nouns": [
+          "roof tile",
+          "ridge tile",
+          "roof ridge",
+          "roof rake",
+          "roof accent"
+         ]
+        },
+        {
+         "id": "building-part-roof-tower",
+         "longest.min": 2,
+         "longest.max": 3,
+         "nouns": [
+          "tower roof",
+          "roof spire",
+          "dome roof"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-part-window",
+       "longest.min": 0.35,
+       "longest.max": 1.2,
+       "thin.min": 0.012,
+       "tpu.max": 5000,
+       "nouns": [
+        "window",
+        "shutter"
+       ]
+      },
+      {
+       "id": "building-part-fireplace",
+       "longest.min": 0.4,
+       "longest.max": 1,
+       "thin.min": 0.012,
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "nouns": [
+        "fireplace",
+        "hearth"
+       ]
+      },
+      {
+       "id": "building-part-stairs",
+       "longest.min": 0.5,
+       "longest.max": 3,
+       "tpu.max": 5000,
+       "nouns": [
+        "stairs"
+       ],
+       "children": [
+        {
+         "id": "building-part-stairs-curved",
+         "longest.min": 1,
+         "longest.max": 1.6,
+         "nouns": [
+          "spiral stairs",
+          "curved stairs",
+          "winding stairs"
+         ]
+        },
+        {
+         "id": "building-part-stairs-open",
+         "longest.min": 0.4,
+         "longest.max": 3,
+         "nouns": [
+          "open stairs",
+          "stair flight (open)",
+          "dock stairs",
+          "boarding stairs",
+          "catwalk stairs"
+         ]
+        },
+        {
+         "id": "building-part-stairs-step",
+         "longest.min": 0.5,
+         "longest.max": 1.2,
+         "nouns": [
+          "steps",
+          "step",
+          "step block"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-part-chimney",
+       "high.min": 0.5,
+       "high.max": 4.5,
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "band.ceramic": [
+        "sienna",
+        "ivory"
+       ],
+       "tpu.max": 5000,
+       "nouns": [
+        "chimney",
+        "roof chimney",
+        "smokestack",
+        "chimney stack",
+        "fireplace chimney"
+       ]
+      },
+      {
+       "id": "building-part-pillar",
+       "longest.min": 0.6,
+       "longest.max": 2.5,
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "tpu.max": 5000,
+       "nouns": [
+        "pillar",
+        "column"
        ]
       }
      ]
