@@ -390,20 +390,13 @@ function kindPanels(parts) {
   return [...panels.values()];
 }
 
-const KIND_TINTS = ['#b5651d', '#3b6ea8', '#6b8e23', '#8e44ad', '#c0392b', '#16807a'];
-
 function outlineKinds(grid) {
   const cols = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
   const cells = [...grid.children];
-  const same = (i, j) => cells[j]?.dataset.soort === cells[i].dataset.soort;
   cells.forEach((cell, i) => {
     const x = i % cols;
-    const open = { t: same(i, i - cols), b: same(i, i + cols), l: same(i, i - 1), r: same(i, i + 1) };
-    cell.dataset.open = Object.keys(open).filter((k) => open[k]).join(' ');
-    const notch = [];
-    if (!open.t && open.r && x < cols - 1 && same(i, i + 1 - cols)) notch.push('tr');
-    if (!open.b && open.l && x > 0 && same(i, i - 1 + cols)) notch.push('bl');
-    cell.dataset.hoek = notch.join(' ');
+    const end = x === cols - 1 || cells[i + 1]?.dataset.soort !== cell.dataset.soort;
+    cell.toggleAttribute('data-eind', end);
   });
 }
 
@@ -538,8 +531,10 @@ function buildPanel() {
         const item = makeCard(model, register.kits, variants);
         if (byKind) {
           item.element.dataset.soort = k;
-          item.element.style.setProperty('--soort-kleur', KIND_TINTS[k % KIND_TINTS.length]);
-          if (!at) item.element.append(kindLabel(kind.name, folded.length));
+          if (!at) {
+            item.element.dataset.begin = '';
+            item.element.append(kindLabel(kind.name, folded.length));
+          }
         }
         grid.append(item.element);
         own.push(item);

@@ -518,55 +518,39 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 
 .sectie.paneel .sectie-kop { border-bottom: 0; margin: 0 4px; padding-bottom: 0; }
 
-.rooster.soorten { gap: 0; --rand: 4px; --streep: 1.5px; }
-.soorten > .kaart-houder { padding: 11px 7px 7px; }
-.soorten > .kaart-houder > .kaart { z-index: 1; }
+.rooster.soorten { column-gap: 0; }
+.soorten > .kaart-houder { padding: 16px 5px 0; }
 
 .soorten > .kaart-houder::before {
   content: '';
   position: absolute;
-  inset: var(--rand);
-  border: var(--streep) solid var(--soort-kleur);
-  border-radius: 10px;
-  background: var(--kaart);
+  top: 7px;
+  left: 0;
+  right: 0;
+  border-top: 1px solid var(--raster-fijn);
 }
 
-.soorten > .kaart-houder[data-open~="t"]::before { top: 0; border-top-width: 0; border-top-left-radius: 0; border-top-right-radius: 0; }
-.soorten > .kaart-houder[data-open~="b"]::before { bottom: 0; border-bottom-width: 0; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
-.soorten > .kaart-houder[data-open~="l"]::before { left: 0; border-left-width: 0; border-top-left-radius: 0; border-bottom-left-radius: 0; }
-.soorten > .kaart-houder[data-open~="r"]::before { right: 0; border-right-width: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; }
-
-.soorten > .kaart-houder[data-hoek]:not([data-hoek=""])::after {
-  content: '';
-  position: absolute;
-  z-index: 1;
-  width: var(--rand);
-  height: var(--rand);
-  border: 0 solid var(--soort-kleur);
-  background: var(--papier-diep);
-}
-
-.soorten > .kaart-houder[data-hoek~="tr"]::after { top: 0; right: calc(-1 * (var(--rand) + var(--streep))); border-width: 0 var(--streep) var(--streep) 0; }
-.soorten > .kaart-houder[data-hoek~="bl"]::after { bottom: 0; left: calc(-1 * (var(--rand) + var(--streep))); border-width: var(--streep) 0 0 var(--streep); }
+.soorten > .kaart-houder[data-begin]::before { left: 5px; }
+.soorten > .kaart-houder[data-eind]::before { right: 5px; }
 
 .soort-label {
   position: absolute;
   z-index: 2;
-  top: calc(var(--rand) - 6px);
-  left: 8px;
-  max-width: calc(100% - 12px);
+  top: 0;
+  left: 5px;
+  max-width: calc(100% - 10px);
   overflow: hidden;
-  padding: 0 3px;
-  background: var(--kaart);
-  color: var(--soort-kleur);
+  padding-right: 4px;
+  background: var(--papier-diep);
+  color: var(--inkt);
   font-size: 11px;
   font-weight: 600;
-  line-height: 12px;
+  line-height: 14px;
   white-space: nowrap;
   text-overflow: ellipsis;
 }
 
-.soort-label .aantal { margin-left: 3px; font-weight: 400; opacity: .75; }
+.soort-label .aantal { margin-left: 3px; font-weight: 400; color: var(--inkt-zacht); }
 .kaart-houder[hidden] { display: none; }
 .kaart-houder > .kaart { flex: 1; min-width: 0; }
 
@@ -1092,7 +1076,7 @@ body:has(.selectiebalk:not([hidden])):has(.tagedit-balk:not([hidden])) { padding
     gap: 6px;
   }
 
-  .rooster.soorten { gap: 0; }
+  .rooster.soorten { column-gap: 0; }
 
   .selectiebalk {
     left: 12px;
