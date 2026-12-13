@@ -2617,43 +2617,6 @@
        ]
       }
      ]
-    },
-    {
-     "id": "resource-toy",
-     "longest.min": 0.05,
-     "longest.max": 3.5,
-     "thin.min": 0.005,
-     "bands.max": 9,
-     "tpu.max": 10000,
-     "nouns": [
-      "toy",
-      "plushie",
-      "puzzle cube",
-      "pacifier",
-      "sled",
-      "dice",
-      "casino chip",
-      "roulette wheel",
-      "prize wheel",
-      "wheel of fortune",
-      "chip tray",
-      "big six wheel",
-      "deck box"
-     ],
-     "children": [
-      {
-       "id": "resource-toy-console",
-       "longest.min": 0.15,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "nouns": [
-        "game console",
-        "handheld console",
-        "game controller",
-        "joystick"
-       ]
-      }
-     ]
     }
    ]
   },
@@ -4972,46 +4935,6 @@
      ]
     },
     {
-     "id": "infra-target",
-     "longest.min": 0.9,
-     "longest.max": 1.6,
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "infra-target-dummy",
-       "longest.min": 0.6,
-       "longest.max": 0.9,
-       "thin.min": 0.005,
-       "bands.max": 8,
-       "nouns": [
-        "training dummy",
-        "training post",
-        "armour stand",
-        "mannequin",
-        "scarecrow"
-       ]
-      },
-      {
-       "id": "infra-target-bullseye",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
-       "band": [
-        "ivory"
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.15,
-         "longest.max": 0.45
-        }
-       },
-       "nouns": [
-        "target",
-        "archery target"
-       ]
-      }
-     ]
-    },
-    {
      "id": "infra-trap",
      "longest.min": 0.2,
      "longest.max": 1.2,
@@ -5024,38 +4947,6 @@
       "bear trap",
       "spike trap",
       "floor spikes"
-     ]
-    },
-    {
-     "id": "infra-siege",
-     "longest.min": 1.6,
-     "longest.max": 5,
-     "mat.metal": [
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "thin.min": 0.012,
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "infra-siege-cannon",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "nouns": [
-        "cannon"
-       ]
-      },
-      {
-       "id": "infra-siege-catapult",
-       "longest.min": 1.6,
-       "longest.max": 5,
-       "nouns": [
-        "catapult",
-        "trebuchet",
-        "mangonel"
-       ]
-      }
      ]
     },
     {
@@ -6614,6 +6505,115 @@
           "camping tent"
          ]
         }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sweep-toy",
+     "longest.min": 0.05,
+     "longest.max": 3.5,
+     "thin.min": 0.005,
+     "bands.max": 9,
+     "tpu.max": 10000,
+     "nouns": [
+      "toy",
+      "plushie",
+      "puzzle cube",
+      "pacifier",
+      "sled",
+      "dice",
+      "casino chip",
+      "roulette wheel",
+      "prize wheel",
+      "wheel of fortune",
+      "chip tray",
+      "big six wheel",
+      "deck box"
+     ],
+     "children": [
+      {
+       "id": "sweep-toy-console",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "nouns": [
+        "game console",
+        "handheld console",
+        "game controller",
+        "joystick"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sweep-siege",
+     "longest.min": 1.6,
+     "longest.max": 5,
+     "mat.metal": [
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "thin.min": 0.012,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "sweep-siege-cannon",
+       "longest.min": 0.5,
+       "longest.max": 1.2,
+       "nouns": [
+        "cannon"
+       ]
+      },
+      {
+       "id": "sweep-siege-catapult",
+       "longest.min": 1.6,
+       "longest.max": 5,
+       "nouns": [
+        "catapult",
+        "trebuchet",
+        "mangonel"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sweep-target",
+     "longest.min": 0.9,
+     "longest.max": 1.6,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "sweep-target-dummy",
+       "longest.min": 0.6,
+       "longest.max": 0.9,
+       "thin.min": 0.005,
+       "bands.max": 8,
+       "nouns": [
+        "training dummy",
+        "training post",
+        "armour stand",
+        "mannequin",
+        "scarecrow"
+       ]
+      },
+      {
+       "id": "sweep-target-bullseye",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "band": [
+        "ivory"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.15,
+         "longest.max": 0.45
+        }
+       },
+       "nouns": [
+        "target",
+        "archery target"
        ]
       }
      ]
