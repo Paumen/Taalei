@@ -6033,7 +6033,7 @@
    "name": "taalei-kit",
    "note": "ornament comes from the Scythian Decoration source zip, which has no licence file and no author named; see kits/workfiles/taalei-kit/ornament-LICENSE.txt.",
    "licenseLabel": "CC0",
-   "count": 153,
+   "count": 154,
    "packs": [
     "Scythian Decoration",
     "Taalei"
@@ -6042,7 +6042,7 @@
     "Taalei": 120,
     "procedureel": 5,
     "none": 15,
-    "KayKit Adventurers": 12,
+    "KayKit Adventurers": 13,
     "Scythian Decoration": 1
    },
    "scales": {
@@ -6060,6 +6060,7 @@
     "0.1515": 1,
     "0.9251": 1,
     "1.221": 1,
+    "0.303": 19,
     "1.187": 1,
     "0.4664": 1,
     "0.418": 1,
@@ -6071,7 +6072,6 @@
     "0.968": 1,
     "0.38": 3,
     "0.435": 3,
-    "0.303": 18,
     "0.35": 3,
     "0.88": 1,
     "0.9224": 1,
@@ -6111,7 +6111,7 @@
     "1.595": 1
    },
    "smooth": {
-    "smooth": 144,
+    "smooth": 145,
     "none": 9
    },
    "kitCheck": {
@@ -26807,7 +26807,7 @@
    "name": "Cloth dark",
    "type": "material",
    "description": "Dark cloth: banners, upholstery, cushions, rugs, clothing.",
-   "count": 402,
+   "count": 403,
    "parent": "textile-cloth"
   },
   {
@@ -26870,7 +26870,7 @@
    "name": "Hair",
    "type": "material",
    "description": "Hair and fur.",
-   "count": 37,
+   "count": 38,
    "parent": "animal"
   },
   {
@@ -26878,7 +26878,7 @@
    "name": "Skin",
    "type": "material",
    "description": "Bare skin of a human figure: face, hands, arms.",
-   "count": 40,
+   "count": 41,
    "parent": "animal"
   },
   {
@@ -26952,7 +26952,7 @@
    "name": "Actor",
    "type": "kind",
    "description": "Characters, what they wear and what they hold in hand.",
-   "count": 1022,
+   "count": 1023,
    "color": "#8a6fb0"
   },
   {
@@ -26960,14 +26960,14 @@
    "name": "Figure",
    "type": "kind",
    "description": "playable, npc, skeleton (rigged), animal (rigged)",
-   "count": 41
+   "count": 42
   },
   {
    "id": "actor-figure-human",
    "name": "Human",
    "type": "kind",
    "description": "human",
-   "count": 19
+   "count": 20
   },
   {
    "id": "actor-figure-robot",
@@ -31275,7 +31275,7 @@
    "name": "Hero",
    "type": "tag",
    "description": "A larger set piece built to stand out: houses, ships, the balloon, the lighthouse, the well, the waterwheel, the compass.",
-   "count": 215
+   "count": 216
   },
   {
    "id": "comp",
@@ -31338,7 +31338,7 @@
    "name": "Asia",
    "type": "theme",
    "description": "Buildings, garden pieces and props from the East-Asian kits: pagodas, torii, shoji houses, stone lanterns, paper lanterns and tatami-scale furniture.",
-   "count": 236
+   "count": 237
   },
   {
    "id": "grave",
@@ -32514,7 +32514,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 3604,
+   "count": 3605,
    "derived": true
   },
   {
@@ -32690,7 +32690,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 111,
+   "count": 112,
    "derived": true
   }
  ],
@@ -123715,7 +123715,7 @@
     "Working_B",
     "Working_C"
    ],
-   "thickRel": 0.99,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -340996,7 +340996,7 @@
     "skin",
     "textile-cloth-mid"
    ],
-   "thickRel": 0.54,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "error",
@@ -341058,7 +341058,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.7,
    "lint": [
     {
      "level": "warning",
@@ -448004,6 +448004,191 @@
   },
   {
    "kit": "taalei-kit",
+   "name": "guardian",
+   "hash": "a93756ae69",
+   "kind": "actor-figure-human",
+   "size": "m",
+   "wdh": [
+    0.589,
+    0.307,
+    0.692
+   ],
+   "tris": 5144,
+   "tpu": 14997,
+   "mat": 1,
+   "bands": 5,
+   "calls": 6,
+   "bytes": 4089200,
+   "vtx": 5360,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0123,
+   "thick": 0.129,
+   "avgTri": 0.00029,
+   "anglePct": 20,
+   "pieces": 35,
+   "vpt": 1.04,
+   "cells": [
+    "0,0",
+    "3,1",
+    "6,1",
+    "1,1",
+    "5,2"
+   ],
+   "colors": [
+    "#21552a",
+    "#3a3e4b",
+    "#66852a",
+    "#ca9f6e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "animation",
+    "asia",
+    "hair",
+    "hero",
+    "skin",
+    "textile-cloth-dark"
+   ],
+   "anim": [
+    "Melee_1H_Attack_Chop",
+    "Melee_1H_Attack_Jump_Chop",
+    "Melee_1H_Attack_Slice_Diagonal",
+    "Melee_1H_Attack_Slice_Horizontal",
+    "Melee_1H_Attack_Stab",
+    "Melee_2H_Attack_Chop",
+    "Melee_2H_Attack_Slice",
+    "Melee_2H_Attack_Spin",
+    "Melee_2H_Attack_Spinning",
+    "Melee_2H_Attack_Stab",
+    "Melee_2H_Idle",
+    "Melee_Block",
+    "Melee_Block_Attack",
+    "Melee_Block_Hit",
+    "Melee_Blocking",
+    "Melee_Dualwield_Attack_Chop",
+    "Melee_Dualwield_Attack_Slice",
+    "Melee_Dualwield_Attack_Stab",
+    "Melee_Unarmed_Attack_Kick",
+    "Melee_Unarmed_Attack_Punch_A",
+    "Melee_Unarmed_Idle",
+    "T-Pose",
+    "Ranged_1H_Aiming",
+    "Ranged_1H_Reload",
+    "Ranged_1H_Shoot",
+    "Ranged_1H_Shooting",
+    "Ranged_2H_Aiming",
+    "Ranged_2H_Reload",
+    "Ranged_2H_Shoot",
+    "Ranged_2H_Shooting",
+    "Ranged_Bow_Aiming_Idle",
+    "Ranged_Bow_Draw",
+    "Ranged_Bow_Draw_Up",
+    "Ranged_Bow_Idle",
+    "Ranged_Bow_Release",
+    "Ranged_Bow_Release_Up",
+    "Ranged_Magic_Raise",
+    "Ranged_Magic_Shoot",
+    "Ranged_Magic_Spellcasting",
+    "Ranged_Magic_Spellcasting_Long",
+    "Ranged_Magic_Summon",
+    "Death_A",
+    "Death_A_Pose",
+    "Death_B",
+    "Death_B_Pose",
+    "Hit_A",
+    "Hit_B",
+    "Idle_A",
+    "Idle_B",
+    "Interact",
+    "PickUp",
+    "Spawn_Air",
+    "Spawn_Ground",
+    "Throw",
+    "Use_Item",
+    "Crawling",
+    "Crouching",
+    "Dodge_Backward",
+    "Dodge_Forward",
+    "Dodge_Left",
+    "Dodge_Right",
+    "Running_HoldingBow",
+    "Running_HoldingRifle",
+    "Running_Strafe_Left",
+    "Running_Strafe_Right",
+    "Sneaking",
+    "Walking_Backwards",
+    "Jump_Full_Long",
+    "Jump_Full_Short",
+    "Jump_Idle",
+    "Jump_Land",
+    "Jump_Start",
+    "Running_A",
+    "Running_B",
+    "Walking_A",
+    "Walking_B",
+    "Walking_C",
+    "Cheering",
+    "Lie_Down",
+    "Lie_Idle",
+    "Lie_StandUp",
+    "Push_Ups",
+    "Sit_Chair_Down",
+    "Sit_Chair_Idle",
+    "Sit_Chair_StandUp",
+    "Sit_Floor_Down",
+    "Sit_Floor_Idle",
+    "Sit_Floor_StandUp",
+    "Sit_Ups",
+    "Waving",
+    "EXPERIMENTAL_Medium_Transform",
+    "Skeletons_Awaken_Floor",
+    "Skeletons_Awaken_Floor_Long",
+    "Skeletons_Awaken_Standing",
+    "Skeletons_Death",
+    "Skeletons_Death_Pose",
+    "Skeletons_Death_Resurrect",
+    "Skeletons_Idle",
+    "Skeletons_Inactive_Floor_Pose",
+    "Skeletons_Inactive_Standing_Pose",
+    "Skeletons_Spawn_Ground",
+    "Skeletons_Taunt",
+    "Skeletons_Taunt_Longer",
+    "Skeletons_Walking",
+    "Chop",
+    "Chopping",
+    "Dig",
+    "Digging",
+    "Fishing_Bite",
+    "Fishing_Cast",
+    "Fishing_Catch",
+    "Fishing_Idle",
+    "Fishing_Reeling",
+    "Fishing_Struggling",
+    "Fishing_Tug",
+    "Hammer",
+    "Hammering",
+    "Holding_A",
+    "Holding_B",
+    "Holding_C",
+    "Lockpick",
+    "Lockpicking",
+    "Pickaxe",
+    "Pickaxing",
+    "Saw",
+    "Sawing",
+    "Work_A",
+    "Work_B",
+    "Work_C",
+    "Working_A",
+    "Working_B",
+    "Working_C"
+   ],
+   "thickRel": 0.99
+  },
+  {
+   "kit": "taalei-kit",
    "name": "hanging-scale-apothecary",
    "hash": "ca6e0d605a",
    "kind": "decor-scale",
@@ -451227,7 +451412,7 @@
     "Working_C"
    ],
    "variant": "taalei-kit/samurai",
-   "thickRel": 1.13
+   "thickRel": 1.14
   },
   {
    "kit": "taalei-kit",
@@ -451868,7 +452053,7 @@
     "Working_C"
    ],
    "variant": "taalei-kit/shaman",
-   "thickRel": 1.1
+   "thickRel": 1.11
   },
   {
    "kit": "taalei-kit",
@@ -452108,7 +452293,7 @@
     "Working_C"
    ],
    "variant": "taalei-kit/shaman",
-   "thickRel": 1.02
+   "thickRel": 1.03
   },
   {
    "kit": "taalei-kit",
