@@ -28466,7 +28466,7 @@
    "name": "Container",
    "type": "kind",
    "description": "tub, bin",
-   "count": 1273,
+   "count": 1268,
    "color": "#dd9f79"
   },
   {
@@ -28782,7 +28782,7 @@
    "name": "Pack",
    "type": "kind",
    "description": "Packaging: thin paper, card or plastic that wraps or holds goods. Children split by what goes inside.",
-   "count": 35
+   "count": 30
   },
   {
    "id": "container-pack-drink",
@@ -28797,13 +28797,6 @@
    "type": "kind",
    "description": "takeaway box, take-away box, pizza box, egg carton, cupcake case",
    "count": 10
-  },
-  {
-   "id": "container-pack-pill",
-   "name": "Pill",
-   "type": "kind",
-   "description": "blister pack, pill pack",
-   "count": 5
   },
   {
    "id": "container-pack-gift",
@@ -30132,7 +30125,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 1241
+   "count": 1246
   },
   {
    "id": "sweep-sign",
@@ -30539,6 +30532,13 @@
    "type": "kind",
    "description": "knife block, knife rack",
    "count": 4
+  },
+  {
+   "id": "sweep-pill",
+   "name": "Pill",
+   "type": "kind",
+   "description": "blister pack, pill pack",
+   "count": 5
   },
   {
    "id": "tbd",
@@ -32907,7 +32907,6 @@
   "container-pack-drink",
   "container-pack-food",
   "container-pack-gift",
-  "container-pack-pill",
   "container-packaging",
   "container-pallet",
   "container-pan",
@@ -33164,6 +33163,7 @@
   "sweep-kitchen-blender",
   "sweep-kitchen-coffeemaker",
   "sweep-kitchen-toaster",
+  "sweep-pill",
   "sweep-printer",
   "sweep-screen",
   "sweep-screen-monitor",
@@ -34609,12 +34609,6 @@
    "high.max": 8,
    "longest.min": 0.15,
    "longest.max": 0.45,
-   "tpu.max": 10000
-  },
-  "container-pack-pill": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.25,
    "tpu.max": 10000
   },
   "container-packaging": {
@@ -36458,6 +36452,12 @@
    "longest.max": 0.35,
    "tpu.max": 10000
   },
+  "sweep-pill": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 0.25,
+   "tpu.max": 10000
+  },
   "sweep-printer": {
    "high.max": 8,
    "longest.min": 0.3,
@@ -38049,7 +38049,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.36,
+   "thickRel": 1.35,
    "lint": [
     {
      "level": "warning",
@@ -38239,7 +38239,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.72,
+   "thickRel": 1.73,
    "lint": [
     {
      "level": "error",
@@ -38597,7 +38597,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.29,
+   "thickRel": 2.3,
    "lint": [
     {
      "level": "warning",
@@ -40918,7 +40918,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.18,
+   "thickRel": 2.19,
    "lint": [
     {
      "level": "warning",
@@ -54013,7 +54013,7 @@
     "scale-big",
     "wood-dark"
    ],
-   "thickRel": 1.63,
+   "thickRel": 1.61,
    "lint": [
     {
      "level": "warning",
@@ -54651,7 +54651,7 @@
     "mab",
     "metal-steel"
    ],
-   "thickRel": 1.72,
+   "thickRel": 1.71,
    "lint": [
     {
      "level": "warning",
@@ -71588,7 +71588,7 @@
     "paper-sheet"
    ],
    "variant": "food-pack-2/milk-carton",
-   "thickRel": 1.69
+   "thickRel": 1.63
   },
   {
    "kit": "food-pack-2",
@@ -71631,7 +71631,7 @@
     "plastic"
    ],
    "variant": "food-pack-2/milk-carton",
-   "thickRel": 1.69
+   "thickRel": 1.63
   },
   {
    "kit": "food-pack-2",
@@ -99108,7 +99108,7 @@
     "metal-iron-dark",
     "metal-steel"
    ],
-   "thickRel": 1.45,
+   "thickRel": 1.44,
    "lint": [
     {
      "level": "warning",
@@ -102421,12 +102421,12 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.34,
+   "thickRel": 0.33,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.34 wants min 0.5"
+     "text": "I01 thickRel 0.33 wants min 0.5"
     },
     {
      "level": "warning",
@@ -104377,7 +104377,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 1.3,
+   "thickRel": 1.25,
    "lint": [
     {
      "level": "warning",
@@ -121650,7 +121650,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.35
   },
   {
    "kit": "jb-kitchen",
@@ -128160,7 +128160,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.43
+   "thickRel": 1.42
   },
   {
    "kit": "kay-city",
@@ -167941,7 +167941,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 2.14
+   "thickRel": 2.15
   },
   {
    "kit": "kay-platformer",
@@ -201869,7 +201869,7 @@
     "plastic"
    ],
    "variant": "ken-food/carton",
-   "thickRel": 1.34,
+   "thickRel": 1.3,
    "lint": [
     {
      "level": "warning",
@@ -201920,7 +201920,7 @@
     "plastic"
    ],
    "variant": "ken-food/carton",
-   "thickRel": 1.57,
+   "thickRel": 1.52,
    "lint": [
     {
      "level": "warning",
@@ -204810,7 +204810,7 @@
     "scale-big",
     "wood-dark"
    ],
-   "thickRel": 1.68
+   "thickRel": 1.66
   },
   {
    "kit": "ken-food",
@@ -220363,7 +220363,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.1
+   "thickRel": 2.11
   },
   {
    "kit": "ken-market",
@@ -234423,7 +234423,7 @@
    ],
    "variant": "ken-racing/banner-tower-red",
    "recolourOf": "ken-racing/banner-tower-red",
-   "thickRel": 1.06,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "error",
@@ -234479,7 +234479,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/banner-tower-red",
-   "thickRel": 1.06,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
@@ -237320,7 +237320,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.3
+   "thickRel": 1.29
   },
   {
    "kit": "ken-roads",
@@ -268809,7 +268809,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.93
   },
   {
    "kit": "lpa-construction",
@@ -270780,7 +270780,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.7
   },
   {
    "kit": "lpa-construction",
@@ -275492,7 +275492,7 @@
     "metal-steel"
    ],
    "variant": "lpa-home/safe-a",
-   "thickRel": 1.51,
+   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -275543,7 +275543,7 @@
     "metal-steel"
    ],
    "variant": "lpa-home/safe-a",
-   "thickRel": 1.38,
+   "thickRel": 1.37,
    "lint": [
     {
      "level": "warning",
@@ -285316,7 +285316,7 @@
     "wood-mid"
    ],
    "variant": "lpa-west/trough-b",
-   "thickRel": 1.61
+   "thickRel": 1.6
   },
   {
    "kit": "lpa-west",
@@ -285357,7 +285357,7 @@
     "wood-mid"
    ],
    "variant": "lpa-west/trough-b",
-   "thickRel": 0.93
+   "thickRel": 0.92
   },
   {
    "kit": "lpa-west",
@@ -288366,7 +288366,7 @@
    "kit": "m3-base",
    "name": "blister-pack-01",
    "hash": "8501cb8d52",
-   "kind": "container-pack-pill",
+   "kind": "sweep-pill",
    "size": "s",
    "wdh": [
     0.108,
@@ -288404,13 +288404,8 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 0.28,
+   "thickRel": 0.5,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.28 wants min 0.5"
-    },
     {
      "level": "error",
      "check": "measures",
@@ -288422,7 +288417,7 @@
    "kit": "m3-base",
    "name": "blister-pack-02",
    "hash": "8db523c21e",
-   "kind": "container-pack-pill",
+   "kind": "sweep-pill",
    "size": "s",
    "wdh": [
     0.075,
@@ -288460,13 +288455,8 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 0.37,
+   "thickRel": 0.67,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.37 wants min 0.5"
-    },
     {
      "level": "error",
      "check": "measures",
@@ -288478,7 +288468,7 @@
    "kit": "m3-base",
    "name": "blister-pack-03",
    "hash": "40b1b19a2c",
-   "kind": "container-pack-pill",
+   "kind": "sweep-pill",
    "size": "s",
    "wdh": [
     0.053,
@@ -288516,13 +288506,8 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 0.48,
+   "thickRel": 0.86,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
-    },
     {
      "level": "error",
      "check": "measures",
@@ -288534,7 +288519,7 @@
    "kit": "m3-base",
    "name": "blister-pack-04",
    "hash": "f73d269844",
-   "kind": "container-pack-pill",
+   "kind": "sweep-pill",
    "size": "s",
    "wdh": [
     0.053,
@@ -288572,13 +288557,8 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 0.49,
+   "thickRel": 0.88,
    "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.49 wants min 0.5"
-    },
     {
      "level": "error",
      "check": "measures",
@@ -288590,7 +288570,7 @@
    "kit": "m3-base",
    "name": "blister-pack-05",
    "hash": "dee0d2fd50",
-   "kind": "container-pack-pill",
+   "kind": "sweep-pill",
    "size": "s",
    "wdh": [
     0.054,
@@ -288628,7 +288608,7 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 0.53,
+   "thickRel": 0.96,
    "lint": [
     {
      "level": "error",
@@ -295965,7 +295945,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 1.53
+   "thickRel": 1.48
   },
   {
    "kit": "m3-base",
@@ -306921,7 +306901,7 @@
     "paper-sheet",
     "pickup"
    ],
-   "thickRel": 0.54
+   "thickRel": 0.53
   },
   {
    "kit": "m3-base",
@@ -316305,7 +316285,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 1.35,
+   "thickRel": 1.34,
    "lint": [
     {
      "level": "warning",
@@ -344011,7 +343991,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 1.16,
+   "thickRel": 1.17,
    "lint": [
     {
      "level": "warning",
@@ -384906,7 +384886,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 1.18
+   "thickRel": 1.17
   },
   {
    "kit": "quat-shoot",
@@ -386857,7 +386837,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.76,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -390244,7 +390224,7 @@
     "hop-settle"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.77,
+   "thickRel": 0.78,
    "lint": [
     {
      "level": "error",
@@ -390299,7 +390279,7 @@
     "qua"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.77,
+   "thickRel": 0.78,
    "lint": [
     {
      "level": "error",
@@ -414684,7 +414664,7 @@
     "special-organic",
     "wood-dark"
    ],
-   "thickRel": 1.21,
+   "thickRel": 1.2,
    "lint": [
     {
      "level": "warning",
@@ -416659,7 +416639,7 @@
     "wood-light"
    ],
    "variant": "rgp-props/trough-1-a",
-   "thickRel": 0.95,
+   "thickRel": 0.94,
    "lint": [
     {
      "level": "warning",
@@ -416716,7 +416696,7 @@
     "wood-light"
    ],
    "variant": "rgp-props/trough-1-a",
-   "thickRel": 1.42,
+   "thickRel": 1.41,
    "lint": [
     {
      "level": "warning",
@@ -422287,7 +422267,7 @@
     "sq"
    ],
    "variant": "sq-bowling/bowling-pin",
-   "thickRel": 2.68,
+   "thickRel": 2.69,
    "lint": [
     {
      "level": "warning",
@@ -423351,7 +423331,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 2.34
+   "thickRel": 2.35
   },
   {
    "kit": "sq-carwash",
@@ -426444,7 +426424,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.98,
+   "thickRel": 0.99,
    "lint": [
     {
      "level": "warning",
@@ -434263,7 +434243,7 @@
     "metal-steel",
     "sty"
    ],
-   "thickRel": 1.5,
+   "thickRel": 1.49,
    "lint": [
     {
      "level": "warning",
@@ -437234,7 +437214,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.66,
+   "thickRel": 1.61,
    "lint": [
     {
      "level": "warning",
@@ -450620,7 +450600,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 3.29
+   "thickRel": 3.3
   },
   {
    "kit": "taalei-kit",
