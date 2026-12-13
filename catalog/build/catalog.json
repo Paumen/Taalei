@@ -30146,7 +30146,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 192
+   "count": 197
   },
   {
    "id": "sweep-sign",
@@ -30191,6 +30191,13 @@
    "count": 4
   },
   {
+   "id": "sweep-gym",
+   "name": "Gym",
+   "type": "kind",
+   "description": "Gym weight or machine: dumbbell, barbell, kettlebell, plates, treadmill, exercise bike, power rack, punching bag.",
+   "count": 5
+  },
+  {
    "id": "tbd",
    "name": "TBD",
    "type": "kind",
@@ -30202,7 +30209,7 @@
    "name": "Building",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 2455
+   "count": 2450
   },
   {
    "id": "building-structure",
@@ -30545,7 +30552,7 @@
    "name": "Loose",
    "type": "kind",
    "description": "Loose (contents). You take it when you move.",
-   "count": 831
+   "count": 826
   },
   {
    "id": "building-loose-bed",
@@ -30819,13 +30826,6 @@
    "type": "kind",
    "description": "Coin or card operated service machine: vending machine, ATM, kiosk, changer.",
    "count": 16
-  },
-  {
-   "id": "building-loose-gym",
-   "name": "Gym",
-   "type": "kind",
-   "description": "Gym weight or machine: dumbbell, barbell, kettlebell, plates, treadmill, exercise bike, power rack, punching bag.",
-   "count": 5
   },
   {
    "id": "building-loose-gametable",
@@ -32859,7 +32859,6 @@
   "building-loose-forge-grinder",
   "building-loose-fridge",
   "building-loose-gametable",
-  "building-loose-gym",
   "building-loose-kitchen",
   "building-loose-kitchen-blender",
   "building-loose-kitchen-coffeemaker",
@@ -33184,6 +33183,7 @@
   "resource-material-raw-plank",
   "resource-toy",
   "resource-toy-console",
+  "sweep-gym",
   "sweep-sign",
   "sweep-sign-floor",
   "sweep-sign-lettering",
@@ -34246,12 +34246,6 @@
    "high.max": 8,
    "longest.min": 0.45,
    "longest.max": 1,
-   "tpu.max": 10000
-  },
-  "building-loose-gym": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.7,
    "tpu.max": 10000
   },
   "building-loose-kitchen": {
@@ -36618,6 +36612,12 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
+  },
+  "sweep-gym": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.7,
+   "tpu.max": 10000
   },
   "sweep-sign": {
    "high.max": 8,
@@ -60388,7 +60388,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.73,
+   "thickRel": 1.72,
    "lint": [
     {
      "level": "error",
@@ -98143,7 +98143,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.07,
+   "thickRel": 1.06,
    "lint": [
     {
      "level": "warning",
@@ -99664,7 +99664,7 @@
    "kit": "household",
    "name": "treadmill",
    "hash": "a8bbd09ded",
-   "kind": "building-loose-gym",
+   "kind": "sweep-gym",
    "size": "m",
    "wdh": [
     0.361,
@@ -99701,7 +99701,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.93
   },
   {
    "kit": "household",
@@ -102972,7 +102972,7 @@
     "ka_ching"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.88,
+   "thickRel": 1.87,
    "lint": [
     {
      "level": "warning",
@@ -103026,7 +103026,7 @@
     "tba"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.88,
+   "thickRel": 1.87,
    "lint": [
     {
      "level": "warning",
@@ -147152,7 +147152,7 @@
     "special-food"
    ],
    "variant": "kay-food/pot-a-stew",
-   "thickRel": 1.61,
+   "thickRel": 1.6,
    "lint": [
     {
      "level": "warning",
@@ -147289,7 +147289,7 @@
     "special-food"
    ],
    "variant": "kay-food/pot-a-stew",
-   "thickRel": 1.61,
+   "thickRel": 1.6,
    "lint": [
     {
      "level": "warning",
@@ -167934,7 +167934,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1.93
+   "thickRel": 1.92
   },
   {
    "kit": "kay-platformer",
@@ -182421,7 +182421,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.55,
+   "thickRel": 1.54,
    "lint": [
     {
      "level": "error",
@@ -202467,7 +202467,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.49,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "warning",
@@ -234710,7 +234710,7 @@
     "wood-light"
    ],
    "variant": "ken-racing/billboard",
-   "thickRel": 1.13
+   "thickRel": 1.12
   },
   {
    "kit": "ken-racing",
@@ -237366,7 +237366,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 1.17
+   "thickRel": 1.16
   },
   {
    "kit": "ken-roads",
@@ -237516,7 +237516,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.57
+   "thickRel": 0.56
   },
   {
    "kit": "ken-roads",
@@ -237564,7 +237564,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.71
+   "thickRel": 0.7
   },
   {
    "kit": "ken-roads",
@@ -271349,7 +271349,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/work-light-a",
-   "thickRel": 1.26
+   "thickRel": 1.25
   },
   {
    "kit": "lpa-construction",
@@ -289035,7 +289035,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.89
+   "thickRel": 2.87
   },
   {
    "kit": "m3-base",
@@ -294056,7 +294056,7 @@
     "textile-cloth-dark"
    ],
    "variant": "m3-base/cushion-01",
-   "thickRel": 1.99
+   "thickRel": 1.98
   },
   {
    "kit": "m3-base",
@@ -295183,7 +295183,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.07
+   "thickRel": 2.06
   },
   {
    "kit": "m3-base",
@@ -306651,7 +306651,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 2.67,
+   "thickRel": 2.66,
    "lint": [
     {
      "level": "warning",
@@ -307780,7 +307780,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/mortar-and-pestle-01",
-   "thickRel": 0.92,
+   "thickRel": 0.91,
    "lint": [
     {
      "level": "warning",
@@ -307828,7 +307828,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/mortar-and-pestle-01",
-   "thickRel": 0.88,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "warning",
@@ -315860,7 +315860,7 @@
     "plastic",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.7
   },
   {
    "kit": "m3-base",
@@ -316434,7 +316434,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.72,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "warning",
@@ -318770,7 +318770,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.86
+   "thickRel": 1.85
   },
   {
    "kit": "m3-base",
@@ -342094,7 +342094,7 @@
     "storeys-4",
     "style-modern"
    ],
-   "thickRel": 1.75,
+   "thickRel": 1.73,
    "lint": [
     {
      "level": "error",
@@ -343943,7 +343943,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 1,
+   "thickRel": 0.99,
    "lint": [
     {
      "level": "warning",
@@ -344004,7 +344004,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 1.29,
+   "thickRel": 1.28,
    "lint": [
     {
      "level": "warning",
@@ -344061,7 +344061,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 1.18,
+   "thickRel": 1.17,
    "lint": [
     {
      "level": "warning",
@@ -364119,7 +364119,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.61
+   "thickRel": 1.6
   },
   {
    "kit": "quat-megakit",
@@ -390237,7 +390237,7 @@
     "hop-settle"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.86,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "error",
@@ -390292,7 +390292,7 @@
     "qua"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.86,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "error",
@@ -415657,7 +415657,7 @@
     "sailing",
     "wood-dark"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.02
   },
   {
    "kit": "rgp-props",
@@ -422275,7 +422275,7 @@
     "sq"
    ],
    "variant": "sq-bowling/bowling-pin",
-   "thickRel": 2.96,
+   "thickRel": 2.94,
    "lint": [
     {
      "level": "warning",
@@ -423751,7 +423751,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.79
   },
   {
    "kit": "sq-casino",
@@ -424917,7 +424917,7 @@
    "collection": "sq-props",
    "name": "plate-tree",
    "hash": "299b845488",
-   "kind": "building-loose-gym",
+   "kind": "sweep-gym",
    "size": "m",
    "wdh": [
     0.272,
@@ -424961,14 +424961,14 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.99
+   "thickRel": 1.2
   },
   {
    "kit": "sq-gym",
    "collection": "sq-props",
    "name": "punching-bag",
    "hash": "8d99efb1fd",
-   "kind": "building-loose-gym",
+   "kind": "sweep-gym",
    "size": "m",
    "wdh": [
     0.169,
@@ -425006,14 +425006,14 @@
     "sq",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.74
+   "thickRel": 3.34
   },
   {
    "kit": "sq-gym",
    "collection": "sq-props",
    "name": "spin-bike",
    "hash": "5449570f99",
-   "kind": "building-loose-gym",
+   "kind": "sweep-gym",
    "size": "m",
    "wdh": [
     0.412,
@@ -425056,14 +425056,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.41,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.5
   },
   {
    "kit": "sq-gym",
@@ -425219,7 +425212,7 @@
     "metal-iron-dark",
     "sq"
    ],
-   "thickRel": 0.83,
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "warning",
@@ -426425,7 +426418,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.09,
+   "thickRel": 1.08,
    "lint": [
     {
      "level": "warning",
@@ -426913,7 +426906,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.54
+   "thickRel": 1.53
   },
   {
    "kit": "sq-rink",
@@ -440134,7 +440127,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.43,
+   "thickRel": 1.42,
    "lint": [
     {
      "level": "warning",
@@ -441322,7 +441315,7 @@
     "sty"
    ],
    "variant": "styloo-school/locker",
-   "thickRel": 2.2,
+   "thickRel": 2.19,
    "mark": [
     "centered"
    ]
@@ -441554,7 +441547,7 @@
     "sty",
     "tba"
    ],
-   "thickRel": 1.32,
+   "thickRel": 1.31,
    "lint": [
     {
      "level": "warning",
@@ -444036,7 +444029,7 @@
     "metal-steel",
     "sty"
    ],
-   "thickRel": 0.99,
+   "thickRel": 0.98,
    "lint": [
     {
      "level": "warning",
@@ -446918,7 +446911,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.53
+   "thickRel": 1.52
   },
   {
    "kit": "taalei-kit",
@@ -449020,7 +449013,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.86,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "warning",
@@ -450569,7 +450562,7 @@
    "kit": "taalei-kit",
    "name": "punching-bag",
    "hash": "994afa8f32",
-   "kind": "building-loose-gym",
+   "kind": "sweep-gym",
    "size": "m",
    "wdh": [
     0.131,
@@ -450608,7 +450601,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.96
+   "thickRel": 3.61
   },
   {
    "kit": "taalei-kit",
@@ -451515,7 +451508,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.49,
+   "thickRel": 1.48,
    "lint": [
     {
      "level": "warning",
@@ -451568,7 +451561,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.49,
+   "thickRel": 1.48,
    "lint": [
     {
      "level": "warning",
@@ -451622,7 +451615,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.52,
+   "thickRel": 1.51,
    "lint": [
     {
      "level": "error",
@@ -455046,7 +455039,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 1.16,
+   "thickRel": 1.15,
    "lint": [
     {
      "level": "warning",

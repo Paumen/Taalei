@@ -436,7 +436,7 @@ const DROPPED_KINDS = [
   'infra-barrier-rampart',
   'infra-platform-deck',
   'actor-held-camera',
-  'building-loose-gym',
+  'sweep-gym',
   'infra-vehicle-air',
   'building-structure-chimney',
 ];
