@@ -274,7 +274,7 @@ function project(face, eye, layers, color) {
           const z = l[0] * f.P[0][2] + l[1] * f.P[1][2] + l[2] * f.P[2][2];
           const vn = [0, 1, 2].map((a) => l.reduce((s, w, i) => s + w * face.nrm[(f.t * 3 + i) * 3 + a], 0));
           const len = Math.hypot(...vn) || 1;
-          const n = vn.map((x) => x / len), off = LAYER(k);
+          const n = vn.map((x) => x / len), off = LAYER(k + (layer.base ?? 0));
           pos.push(p[0] + n[0] * off, p[1] + n[1] * off, z + n[2] * off);
           nrm.push(...n);
           uv.push(...cell);
@@ -328,19 +328,19 @@ function mirrored(rings) {
   return [...right, ...right.map(flip)];
 }
 
-const layer = (rgb, rings) => ({ rgb, tris: triangulate(mirrored(rings)) });
+const layer = (rgb, rings, hand) => ({ rgb, tris: triangulate(hand ? rings : mirrored(rings)) });
 const centreV = (r) => r.reduce((s, p) => s + p[1], 0) / r.length;
 
 function designs() {
   const out = [];
   for (const file of readdirSync(SRC).filter((f) => f.endsWith('.svg')).sort()) {
     const name = file.replace(/\.svg$/, '');
-    const paths = readDesign(join(SRC, file));
-    out.push({ id: `paint-${name}`, slot: 'paint', file, layers: paths.filter((p) => !p.liner).map((p) => layer(p.rgb, p.rings)) });
+    const paths = readDesign(join(SRC, file)), hand = readFileSync(join(SRC, file), 'utf8').includes('data-hand');
+    out.push({ id: `paint-${name}`, slot: 'paint', file, layers: paths.filter((p) => !p.liner).map((p) => layer(p.rgb, p.rings, hand)) });
     for (const p of paths.filter((q) => q.liner)) {
       const brows = p.rings.filter((r) => centreV(r) < BROW_V), eyes = p.rings.filter((r) => centreV(r) >= BROW_V);
-      if (eyes.length) out.push({ id: `liner-${name}-eyes`, slot: 'liner', file, layers: [layer(p.rgb, eyes)] });
-      if (brows.length) out.push({ id: `liner-${name}-brows`, slot: 'liner', file, layers: [layer(p.rgb, brows)] });
+      if (eyes.length) out.push({ id: `liner-${name}-eyes`, slot: 'liner', file, layers: [{ ...layer(p.rgb, eyes, hand), base: 4 }] });
+      if (brows.length) out.push({ id: `liner-${name}-brows`, slot: 'liner', file, layers: [{ ...layer(p.rgb, brows, hand), base: 4 }] });
     }
   }
   return out;
