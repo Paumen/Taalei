@@ -31,11 +31,14 @@ const CHARACTERS = [
 ];
 const WEARABLE_KITS = ['kay-adventurers', 'kay-skeleton', 'taalei-kit'];
 const PLAIN = [
-  { id: 'torso-plain', from: 'torso-ninja', moves: [['slate', 'taupe'], ['sienna', 'bark']] },
-  { id: 'arms-plain', from: 'arms-mage', moves: [['slate', 'taupe'], ['nickel', 'taupe-dark']] },
-  { id: 'legs-plain', from: 'legs-rogue', moves: [['bark', 'taupe-dark', 0.095]] },
+  { id: 'torso-hood-brown-belt', from: 'torso-hood-navy', moves: [['slate', 'taupe'], ['sienna', 'bark']] },
+  { id: 'arms-sleeves-taupe', from: 'arms-sleeves-navy-cuff', moves: [['slate', 'taupe'], ['nickel', 'taupe-dark']] },
+  { id: 'legs-boots-umber', from: 'legs-boots-dark', moves: [['bark', 'taupe-dark', 0.095]] },
 ];
-const PLAIN_PRESET = { face: 'face-mage', eyes: 'eyes-knight', brows: 'brows-ranger', nose: 'nose-mage', ears: 'ears-mage', torso: 'torso-plain', arms: 'arms-plain', legs: 'legs-plain' };
+const PLAIN_PRESET = { face: 'face-round', eyes: 'eyes-oval', brows: 'brows-arched-auburn', nose: 'nose-button', ears: 'ears-round', torso: 'torso-hood-brown-belt', arms: 'arms-sleeves-taupe', legs: 'legs-boots-umber' };
+const { merge: MERGE, names: NAMES } = JSON.parse(readFileSync(new URL('./names.json', import.meta.url), 'utf8'));
+const merged = [];
+const mergedKeys = new Map();
 const SKINNED = [{ id: 'isa-homely/boots', slot: 'feet', rig: 'kay-adventurers/knight', drop: 0.003 }];
 const FITS = [
   { id: 'aq-hallow/hat-pirate', slot: 'headwear', bone: 'head', at: [0, 0.57, 0], rot: [-12, 0, 0] },
@@ -183,7 +186,10 @@ for (const [style, path] of CHARACTERS) {
     const shapeKey = `${slot}:${geoHash(soup)}`;
     const key = `${slot}:${fullHash(soup)}`;
     if (parts.has(key)) { parts.get(key).users.push(user); continue; }
-    const id = `${slot}-${user}`;
+    if (mergedKeys.has(key)) { merged.push([mergedKeys.get(key), user]); continue; }
+    if (MERGE[`${slot}-${user}`]) { mergedKeys.set(key, NAMES[MERGE[`${slot}-${user}`]]); merged.push([mergedKeys.get(key), user]); continue; }
+    const id = NAMES[`${slot}-${user}`];
+    if (!id) throw new Error(`no name for ${slot}-${user} in tools/chars/names.json`);
     writeSkinnedPart(join(OUT, `${id}.glb`), glb, soup, id, { taalei: { part: slot, from: path } });
     built.set(id, { glb, soup });
     const entry = { id, slot, style, from: path, users: [user], tris: soup.pos.length / 9, colours: colours(soup) };
@@ -193,6 +199,8 @@ for (const [style, path] of CHARACTERS) {
   }
   if (placed !== original) mismatch.push(`${user}: ${placed} of ${original} triangles placed`);
 }
+
+for (const [id, user] of merged) [...parts.values()].find((p) => p.id === id).users.push(user);
 
 function moveBands(soup, moves) {
   const uv = Float64Array.from(soup.uv);

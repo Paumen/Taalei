@@ -24,40 +24,92 @@
   ],
   "presets": {
     "plain": {
-      "face": "face-mage",
-      "eyes": "eyes-knight",
-      "brows": "brows-ranger",
-      "nose": "nose-mage",
-      "ears": "ears-mage",
-      "torso": "torso-plain",
-      "arms": "arms-plain",
-      "legs": "legs-plain"
+      "face": "face-round",
+      "eyes": "eyes-oval",
+      "brows": "brows-arched-auburn",
+      "nose": "nose-button",
+      "ears": "ears-round",
+      "torso": "torso-hood-brown-belt",
+      "arms": "arms-sleeves-taupe",
+      "legs": "legs-boots-umber"
     }
   },
   "parts": [
     {
-      "id": "face-barbarian",
+      "id": "face-balaclava",
       "slot": "face",
-      "style": "kay",
-      "from": "kay-adventurers/barbarian",
+      "style": "taalei",
+      "from": "taalei-kit/ninja",
       "users": [
-        "barbarian"
+        "ninja"
       ],
-      "tris": 532,
+      "tris": 1462,
       "colours": [
-        "#dfbb8a",
-        "#525664",
-        "#ddb989",
-        "#dbb585",
-        "#deba8a",
-        "#dbb787",
-        "#dab583",
-        "#ddb888",
-        "#dcb887"
+        "#3e404e",
+        "#353745",
+        "#2a2f3b",
+        "#d8b180"
       ]
     },
     {
-      "id": "face-knight",
+      "id": "face-crop-white",
+      "slot": "face",
+      "style": "taalei",
+      "from": "taalei-kit/ninja-master",
+      "users": [
+        "ninja-master"
+      ],
+      "tris": 606,
+      "colours": [
+        "#e2dac2",
+        "#ddb888",
+        "#dbb585",
+        "#d6b07f",
+        "#d4ac7b",
+        "#d1a879"
+      ]
+    },
+    {
+      "id": "face-egg",
+      "slot": "face",
+      "style": "taalei",
+      "from": "taalei-kit/shaman",
+      "users": [
+        "shaman",
+        "shaman-mask"
+      ],
+      "tris": 352,
+      "colours": [
+        "#ddb989"
+      ]
+    },
+    {
+      "id": "face-fringe-auburn",
+      "slot": "face",
+      "style": "kay",
+      "from": "kay-adventurers/ranger",
+      "users": [
+        "ranger"
+      ],
+      "tris": 878,
+      "colours": [
+        "#b58151",
+        "#dfbb8a",
+        "#dbb585",
+        "#dbb787",
+        "#ddb888",
+        "#dab583",
+        "#dcb887",
+        "#dbb685",
+        "#dbb786",
+        "#d5ae7d",
+        "#ddb989",
+        "#dab686",
+        "#deba8a"
+      ]
+    },
+    {
+      "id": "face-quiff",
       "slot": "face",
       "style": "kay",
       "from": "kay-adventurers/knight",
@@ -84,128 +136,7 @@
       ]
     },
     {
-      "id": "face-mage",
-      "slot": "face",
-      "style": "kay",
-      "from": "kay-adventurers/mage",
-      "users": [
-        "mage"
-      ],
-      "tris": 480,
-      "colours": [
-        "#e0bc8b",
-        "#ddb888",
-        "#ddb989",
-        "#deba8a",
-        "#dfbb8a",
-        "#dfbc8b",
-        "#dab686",
-        "#d6b07f"
-      ]
-    },
-    {
-      "id": "face-ninja",
-      "slot": "face",
-      "style": "taalei",
-      "from": "taalei-kit/ninja",
-      "users": [
-        "ninja"
-      ],
-      "tris": 1462,
-      "colours": [
-        "#3e404e",
-        "#353745",
-        "#2a2f3b",
-        "#d8b180"
-      ]
-    },
-    {
-      "id": "face-ninja-master",
-      "slot": "face",
-      "style": "taalei",
-      "from": "taalei-kit/ninja-master",
-      "users": [
-        "ninja-master"
-      ],
-      "tris": 606,
-      "colours": [
-        "#e2dac2",
-        "#ddb888",
-        "#dbb585",
-        "#d6b07f",
-        "#d4ac7b",
-        "#d1a879"
-      ]
-    },
-    {
-      "id": "face-ranger",
-      "slot": "face",
-      "style": "kay",
-      "from": "kay-adventurers/ranger",
-      "users": [
-        "ranger"
-      ],
-      "tris": 878,
-      "colours": [
-        "#b58151",
-        "#dfbb8a",
-        "#dbb585",
-        "#dbb787",
-        "#ddb888",
-        "#dab583",
-        "#dcb887",
-        "#dbb685",
-        "#dbb786",
-        "#d5ae7d",
-        "#ddb989",
-        "#dab686",
-        "#deba8a"
-      ]
-    },
-    {
-      "id": "face-rogue",
-      "slot": "face",
-      "style": "kay",
-      "from": "kay-adventurers/rogue",
-      "users": [
-        "rogue"
-      ],
-      "tris": 480,
-      "colours": [
-        "#dfbb8a",
-        "#dcb887",
-        "#ddb888",
-        "#deba8a",
-        "#ddb989",
-        "#dbb787",
-        "#dbb685",
-        "#d6b07f"
-      ]
-    },
-    {
-      "id": "face-rogue-hooded",
-      "slot": "face",
-      "style": "kay",
-      "from": "kay-adventurers/rogue-hooded",
-      "users": [
-        "rogue-hooded"
-      ],
-      "tris": 480,
-      "colours": [
-        "#dfbb8a",
-        "#dcb887",
-        "#ddb888",
-        "#deba8a",
-        "#dbb585",
-        "#dbb685",
-        "#dab686",
-        "#ddb989",
-        "#d6b07f",
-        "#dbb787"
-      ]
-    },
-    {
-      "id": "face-samurai",
+      "id": "face-quiff-black",
       "slot": "face",
       "style": "taalei",
       "from": "taalei-kit/samurai",
@@ -219,10 +150,10 @@
         "#e0bc8b",
         "#deba8a"
       ],
-      "recolourOf": "face-knight"
+      "recolourOf": "face-quiff"
     },
     {
-      "id": "face-samurai-elder",
+      "id": "face-quiff-cream",
       "slot": "face",
       "style": "taalei",
       "from": "taalei-kit/samurai-elder",
@@ -237,8 +168,51 @@
       ]
     },
     {
-      "id": "face-shaman",
+      "id": "face-round",
       "slot": "face",
+      "style": "kay",
+      "from": "kay-adventurers/mage",
+      "users": [
+        "mage",
+        "rogue",
+        "rogue-hooded"
+      ],
+      "tris": 480,
+      "colours": [
+        "#e0bc8b",
+        "#ddb888",
+        "#ddb989",
+        "#deba8a",
+        "#dfbb8a",
+        "#dfbc8b",
+        "#dab686",
+        "#d6b07f"
+      ]
+    },
+    {
+      "id": "face-veiled",
+      "slot": "face",
+      "style": "kay",
+      "from": "kay-adventurers/barbarian",
+      "users": [
+        "barbarian"
+      ],
+      "tris": 532,
+      "colours": [
+        "#dfbb8a",
+        "#525664",
+        "#ddb989",
+        "#dbb585",
+        "#deba8a",
+        "#dbb787",
+        "#dab583",
+        "#ddb888",
+        "#dcb887"
+      ]
+    },
+    {
+      "id": "hair-bowl",
+      "slot": "hair",
       "style": "taalei",
       "from": "taalei-kit/shaman",
       "users": [
@@ -247,37 +221,22 @@
       ],
       "tris": 352,
       "colours": [
-        "#ddb989"
+        "#402212",
+        "#3f2111",
+        "#3e2011",
+        "#3d2010",
+        "#3c1f0f",
+        "#3a1d0e",
+        "#381c0d",
+        "#371a0c",
+        "#35190b",
+        "#33180a",
+        "#412313",
+        "#331709"
       ]
     },
     {
-      "id": "hair-mage",
-      "slot": "hair",
-      "style": "kay",
-      "from": "kay-adventurers/mage",
-      "users": [
-        "mage"
-      ],
-      "tris": 1382,
-      "colours": [
-        "#242734"
-      ]
-    },
-    {
-      "id": "hair-rogue",
-      "slot": "hair",
-      "style": "kay",
-      "from": "kay-adventurers/rogue",
-      "users": [
-        "rogue"
-      ],
-      "tris": 3280,
-      "colours": [
-        "#b58151"
-      ]
-    },
-    {
-      "id": "hair-rogue-hooded",
+      "id": "hair-hood",
       "slot": "hair",
       "style": "kay",
       "from": "kay-adventurers/rogue-hooded",
@@ -323,135 +282,33 @@
       ]
     },
     {
-      "id": "hair-shaman",
+      "id": "hair-long",
       "slot": "hair",
-      "style": "taalei",
-      "from": "taalei-kit/shaman",
-      "users": [
-        "shaman",
-        "shaman-mask"
-      ],
-      "tris": 352,
-      "colours": [
-        "#402212",
-        "#3f2111",
-        "#3e2011",
-        "#3d2010",
-        "#3c1f0f",
-        "#3a1d0e",
-        "#381c0d",
-        "#371a0c",
-        "#35190b",
-        "#33180a",
-        "#412313",
-        "#331709"
-      ]
-    },
-    {
-      "id": "eyes-barbarian",
-      "slot": "eyes",
-      "style": "kay",
-      "from": "kay-adventurers/barbarian",
-      "users": [
-        "barbarian"
-      ],
-      "tris": 72,
-      "colours": [
-        "#242734",
-        "#f0ecda"
-      ]
-    },
-    {
-      "id": "eyes-knight",
-      "slot": "eyes",
-      "style": "kay",
-      "from": "kay-adventurers/knight",
-      "users": [
-        "knight",
-        "samurai",
-        "samurai-elder",
-        "guardian"
-      ],
-      "tris": 72,
-      "colours": [
-        "#242734",
-        "#f0ecda"
-      ]
-    },
-    {
-      "id": "eyes-mage",
-      "slot": "eyes",
       "style": "kay",
       "from": "kay-adventurers/mage",
       "users": [
         "mage"
       ],
-      "tris": 96,
+      "tris": 1382,
       "colours": [
-        "#242734",
-        "#f0ecda"
+        "#242734"
       ]
     },
     {
-      "id": "eyes-ninja",
-      "slot": "eyes",
-      "style": "taalei",
-      "from": "taalei-kit/ninja",
-      "users": [
-        "ninja"
-      ],
-      "tris": 72,
-      "colours": [
-        "#242734",
-        "#f0ecda"
-      ],
-      "recolourOf": "eyes-ranger"
-    },
-    {
-      "id": "eyes-ranger",
-      "slot": "eyes",
-      "style": "kay",
-      "from": "kay-adventurers/ranger",
-      "users": [
-        "ranger",
-        "ninja-master"
-      ],
-      "tris": 72,
-      "colours": [
-        "#242734",
-        "#f0ecda"
-      ]
-    },
-    {
-      "id": "eyes-rogue",
-      "slot": "eyes",
+      "id": "hair-ponytail",
+      "slot": "hair",
       "style": "kay",
       "from": "kay-adventurers/rogue",
       "users": [
         "rogue"
       ],
-      "tris": 72,
+      "tris": 3280,
       "colours": [
-        "#242734",
-        "#f0ecda"
+        "#b58151"
       ]
     },
     {
-      "id": "eyes-rogue-hooded",
-      "slot": "eyes",
-      "style": "kay",
-      "from": "kay-adventurers/rogue-hooded",
-      "users": [
-        "rogue-hooded"
-      ],
-      "tris": 72,
-      "colours": [
-        "#242734",
-        "#f0ecda"
-      ]
-    },
-    {
-      "id": "eyes-shaman",
+      "id": "eyes-close",
       "slot": "eyes",
       "style": "taalei",
       "from": "taalei-kit/shaman",
@@ -465,7 +322,44 @@
       ]
     },
     {
-      "id": "eyes-shaman-mask",
+      "id": "eyes-lashed",
+      "slot": "eyes",
+      "style": "kay",
+      "from": "kay-adventurers/mage",
+      "users": [
+        "mage"
+      ],
+      "tris": 96,
+      "colours": [
+        "#242734",
+        "#f0ecda"
+      ]
+    },
+    {
+      "id": "eyes-oval",
+      "slot": "eyes",
+      "style": "kay",
+      "from": "kay-adventurers/knight",
+      "users": [
+        "knight",
+        "samurai",
+        "samurai-elder",
+        "guardian",
+        "barbarian",
+        "ranger",
+        "rogue",
+        "rogue-hooded",
+        "ninja",
+        "ninja-master"
+      ],
+      "tris": 72,
+      "colours": [
+        "#242734",
+        "#f0ecda"
+      ]
+    },
+    {
+      "id": "eyes-wide",
       "slot": "eyes",
       "style": "taalei",
       "from": "taalei-kit/shaman-mask",
@@ -479,7 +373,47 @@
       ]
     },
     {
-      "id": "brows-barbarian",
+      "id": "brows-angular-brown",
+      "slot": "brows",
+      "style": "taalei",
+      "from": "taalei-kit/shaman",
+      "users": [
+        "shaman"
+      ],
+      "tris": 48,
+      "colours": [
+        "#3b1e0f"
+      ]
+    },
+    {
+      "id": "brows-arched-auburn",
+      "slot": "brows",
+      "style": "kay",
+      "from": "kay-adventurers/ranger",
+      "users": [
+        "ranger"
+      ],
+      "tris": 176,
+      "colours": [
+        "#b58151"
+      ]
+    },
+    {
+      "id": "brows-arched-white",
+      "slot": "brows",
+      "style": "taalei",
+      "from": "taalei-kit/ninja-master",
+      "users": [
+        "ninja-master"
+      ],
+      "tris": 176,
+      "colours": [
+        "#e6dfc9"
+      ],
+      "recolourOf": "brows-arched-auburn"
+    },
+    {
+      "id": "brows-heavy-grey",
       "slot": "brows",
       "style": "kay",
       "from": "kay-adventurers/barbarian",
@@ -492,7 +426,36 @@
       ]
     },
     {
-      "id": "brows-knight",
+      "id": "brows-puffy-black",
+      "slot": "brows",
+      "style": "taalei",
+      "from": "taalei-kit/samurai",
+      "users": [
+        "samurai",
+        "guardian"
+      ],
+      "tris": 216,
+      "colours": [
+        "#242734"
+      ],
+      "recolourOf": "brows-puffy-tan"
+    },
+    {
+      "id": "brows-puffy-cream",
+      "slot": "brows",
+      "style": "taalei",
+      "from": "taalei-kit/samurai-elder",
+      "users": [
+        "samurai-elder"
+      ],
+      "tris": 216,
+      "colours": [
+        "#dcd2b7"
+      ],
+      "recolourOf": "brows-puffy-tan"
+    },
+    {
+      "id": "brows-puffy-tan",
       "slot": "brows",
       "style": "kay",
       "from": "kay-adventurers/knight",
@@ -511,20 +474,21 @@
       ]
     },
     {
-      "id": "brows-mage",
+      "id": "brows-round-auburn",
       "slot": "brows",
       "style": "kay",
-      "from": "kay-adventurers/mage",
+      "from": "kay-adventurers/rogue",
       "users": [
-        "mage"
+        "rogue",
+        "rogue-hooded"
       ],
       "tris": 248,
       "colours": [
-        "#242734"
+        "#b58151"
       ]
     },
     {
-      "id": "brows-ninja",
+      "id": "brows-sharp-black",
       "slot": "brows",
       "style": "taalei",
       "from": "taalei-kit/ninja",
@@ -537,102 +501,20 @@
       ]
     },
     {
-      "id": "brows-ninja-master",
-      "slot": "brows",
-      "style": "taalei",
-      "from": "taalei-kit/ninja-master",
-      "users": [
-        "ninja-master"
-      ],
-      "tris": 176,
-      "colours": [
-        "#e6dfc9"
-      ],
-      "recolourOf": "brows-ranger"
-    },
-    {
-      "id": "brows-ranger",
+      "id": "brows-slim-black",
       "slot": "brows",
       "style": "kay",
-      "from": "kay-adventurers/ranger",
+      "from": "kay-adventurers/mage",
       "users": [
-        "ranger"
-      ],
-      "tris": 176,
-      "colours": [
-        "#b58151"
-      ]
-    },
-    {
-      "id": "brows-rogue",
-      "slot": "brows",
-      "style": "kay",
-      "from": "kay-adventurers/rogue",
-      "users": [
-        "rogue"
+        "mage"
       ],
       "tris": 248,
-      "colours": [
-        "#b58151"
-      ]
-    },
-    {
-      "id": "brows-rogue-hooded",
-      "slot": "brows",
-      "style": "kay",
-      "from": "kay-adventurers/rogue-hooded",
-      "users": [
-        "rogue-hooded"
-      ],
-      "tris": 248,
-      "colours": [
-        "#b58151"
-      ]
-    },
-    {
-      "id": "brows-samurai",
-      "slot": "brows",
-      "style": "taalei",
-      "from": "taalei-kit/samurai",
-      "users": [
-        "samurai",
-        "guardian"
-      ],
-      "tris": 216,
       "colours": [
         "#242734"
-      ],
-      "recolourOf": "brows-knight"
-    },
-    {
-      "id": "brows-samurai-elder",
-      "slot": "brows",
-      "style": "taalei",
-      "from": "taalei-kit/samurai-elder",
-      "users": [
-        "samurai-elder"
-      ],
-      "tris": 216,
-      "colours": [
-        "#dcd2b7"
-      ],
-      "recolourOf": "brows-knight"
-    },
-    {
-      "id": "brows-shaman",
-      "slot": "brows",
-      "style": "taalei",
-      "from": "taalei-kit/shaman",
-      "users": [
-        "shaman"
-      ],
-      "tris": 48,
-      "colours": [
-        "#3b1e0f"
       ]
     },
     {
-      "id": "nose-barbarian",
+      "id": "nose-broad",
       "slot": "nose",
       "style": "kay",
       "from": "kay-adventurers/barbarian",
@@ -649,7 +531,56 @@
       ]
     },
     {
-      "id": "nose-knight",
+      "id": "nose-button",
+      "slot": "nose",
+      "style": "kay",
+      "from": "kay-adventurers/mage",
+      "users": [
+        "mage",
+        "rogue",
+        "rogue-hooded"
+      ],
+      "tris": 192,
+      "colours": [
+        "#e0bc8b"
+      ]
+    },
+    {
+      "id": "nose-long",
+      "slot": "nose",
+      "style": "kay",
+      "from": "kay-adventurers/ranger",
+      "users": [
+        "ranger",
+        "ninja-master"
+      ],
+      "tris": 204,
+      "colours": [
+        "#dfbb8a",
+        "#dab583",
+        "#deba8a",
+        "#dab686",
+        "#ddb989",
+        "#dbb685",
+        "#dbb786",
+        "#ddb888"
+      ]
+    },
+    {
+      "id": "nose-round",
+      "slot": "nose",
+      "style": "taalei",
+      "from": "taalei-kit/shaman",
+      "users": [
+        "shaman"
+      ],
+      "tris": 100,
+      "colours": [
+        "#dcb887"
+      ]
+    },
+    {
+      "id": "nose-wedge",
       "slot": "nose",
       "style": "kay",
       "from": "kay-adventurers/knight",
@@ -665,163 +596,28 @@
       ]
     },
     {
-      "id": "nose-mage",
-      "slot": "nose",
-      "style": "kay",
-      "from": "kay-adventurers/mage",
-      "users": [
-        "mage"
-      ],
-      "tris": 192,
-      "colours": [
-        "#e0bc8b"
-      ]
-    },
-    {
-      "id": "nose-ninja-master",
-      "slot": "nose",
-      "style": "taalei",
-      "from": "taalei-kit/ninja-master",
-      "users": [
-        "ninja-master"
-      ],
-      "tris": 204,
-      "colours": [
-        "#ddb888",
-        "#d6b07f",
-        "#dbb585"
-      ],
-      "recolourOf": "nose-ranger"
-    },
-    {
-      "id": "nose-ranger",
-      "slot": "nose",
-      "style": "kay",
-      "from": "kay-adventurers/ranger",
-      "users": [
-        "ranger"
-      ],
-      "tris": 204,
-      "colours": [
-        "#dfbb8a",
-        "#dab583",
-        "#deba8a",
-        "#dab686",
-        "#ddb989",
-        "#dbb685",
-        "#dbb786",
-        "#ddb888"
-      ]
-    },
-    {
-      "id": "nose-rogue",
-      "slot": "nose",
+      "id": "ears-earring",
+      "slot": "ears",
       "style": "kay",
       "from": "kay-adventurers/rogue",
       "users": [
         "rogue"
       ],
-      "tris": 192,
-      "colours": [
-        "#dfbb8a"
-      ],
-      "recolourOf": "nose-mage"
-    },
-    {
-      "id": "nose-rogue-hooded",
-      "slot": "nose",
-      "style": "kay",
-      "from": "kay-adventurers/rogue-hooded",
-      "users": [
-        "rogue-hooded"
-      ],
-      "tris": 192,
-      "colours": [
-        "#dfbb8a"
-      ]
-    },
-    {
-      "id": "nose-shaman",
-      "slot": "nose",
-      "style": "taalei",
-      "from": "taalei-kit/shaman",
-      "users": [
-        "shaman"
-      ],
-      "tris": 100,
-      "colours": [
-        "#dcb887"
-      ]
-    },
-    {
-      "id": "ears-barbarian",
-      "slot": "ears",
-      "style": "kay",
-      "from": "kay-adventurers/barbarian",
-      "users": [
-        "barbarian"
-      ],
-      "tris": 112,
+      "tris": 348,
       "colours": [
         "#dfbb8a",
-        "#deba8a",
-        "#dbb685",
-        "#ddb989",
-        "#dbb786",
-        "#ddb888",
-        "#d8b180",
-        "#dcb887"
+        "#525664"
       ]
     },
     {
-      "id": "ears-knight",
-      "slot": "ears",
-      "style": "kay",
-      "from": "kay-adventurers/knight",
-      "users": [
-        "knight"
-      ],
-      "tris": 144,
-      "colours": [
-        "#e0bc8b"
-      ]
-    },
-    {
-      "id": "ears-mage",
-      "slot": "ears",
-      "style": "kay",
-      "from": "kay-adventurers/mage",
-      "users": [
-        "mage"
-      ],
-      "tris": 300,
-      "colours": [
-        "#e0bc8b"
-      ]
-    },
-    {
-      "id": "ears-ninja-master",
-      "slot": "ears",
-      "style": "taalei",
-      "from": "taalei-kit/ninja-master",
-      "users": [
-        "ninja-master"
-      ],
-      "tris": 264,
-      "colours": [
-        "#d6b07f",
-        "#dbb585",
-        "#ddb888"
-      ],
-      "recolourOf": "ears-ranger"
-    },
-    {
-      "id": "ears-ranger",
+      "id": "ears-pointed",
       "slot": "ears",
       "style": "kay",
       "from": "kay-adventurers/ranger",
       "users": [
-        "ranger"
+        "ranger",
+        "barbarian",
+        "ninja-master"
       ],
       "tris": 264,
       "colours": [
@@ -839,25 +635,13 @@
       ]
     },
     {
-      "id": "ears-rogue",
+      "id": "ears-round",
       "slot": "ears",
       "style": "kay",
-      "from": "kay-adventurers/rogue",
+      "from": "kay-adventurers/knight",
       "users": [
-        "rogue"
-      ],
-      "tris": 348,
-      "colours": [
-        "#dfbb8a",
-        "#525664"
-      ]
-    },
-    {
-      "id": "ears-samurai",
-      "slot": "ears",
-      "style": "taalei",
-      "from": "taalei-kit/samurai",
-      "users": [
+        "knight",
+        "mage",
         "samurai",
         "samurai-elder",
         "guardian"
@@ -865,11 +649,10 @@
       "tris": 144,
       "colours": [
         "#e0bc8b"
-      ],
-      "recolourOf": "ears-knight"
+      ]
     },
     {
-      "id": "ears-shaman",
+      "id": "ears-small",
       "slot": "ears",
       "style": "taalei",
       "from": "taalei-kit/shaman",
@@ -883,34 +666,7 @@
       ]
     },
     {
-      "id": "lower-face-ninja-master",
-      "slot": "lower-face",
-      "style": "taalei",
-      "from": "taalei-kit/ninja-master",
-      "users": [
-        "ninja-master"
-      ],
-      "tris": 244,
-      "colours": [
-        "#e6dfc9"
-      ],
-      "recolourOf": "lower-face-ranger"
-    },
-    {
-      "id": "lower-face-ranger",
-      "slot": "lower-face",
-      "style": "kay",
-      "from": "kay-adventurers/ranger",
-      "users": [
-        "ranger"
-      ],
-      "tris": 244,
-      "colours": [
-        "#b58151"
-      ]
-    },
-    {
-      "id": "lower-face-samurai-elder",
+      "id": "lower-face-brow-beard",
       "slot": "lower-face",
       "style": "taalei",
       "from": "taalei-kit/samurai-elder",
@@ -923,7 +679,34 @@
       ]
     },
     {
-      "id": "lower-face-shaman",
+      "id": "lower-face-goatee-auburn",
+      "slot": "lower-face",
+      "style": "kay",
+      "from": "kay-adventurers/ranger",
+      "users": [
+        "ranger"
+      ],
+      "tris": 244,
+      "colours": [
+        "#b58151"
+      ]
+    },
+    {
+      "id": "lower-face-goatee-white",
+      "slot": "lower-face",
+      "style": "taalei",
+      "from": "taalei-kit/ninja-master",
+      "users": [
+        "ninja-master"
+      ],
+      "tris": 244,
+      "colours": [
+        "#e6dfc9"
+      ],
+      "recolourOf": "lower-face-goatee-auburn"
+    },
+    {
+      "id": "lower-face-stripes-red",
       "slot": "lower-face",
       "style": "taalei",
       "from": "taalei-kit/shaman",
@@ -937,733 +720,541 @@
       ]
     },
     {
-      "id": "paint-06-v1",
+      "id": "paint-blue-horns",
       "slot": "paint",
       "style": "paint",
-      "from": "tools/chars/paints/06-v1.svg",
+      "from": "tools/chars/paints/blue-horns.svg",
       "users": [],
-      "tris": 341,
-      "colours": [
-        "#f0ecda"
-      ],
-      "fits": {
-        "face-mage": "paint-06-v1",
-        "face-knight": "paint-06-v1.face-knight",
-        "face-barbarian": "paint-06-v1.face-barbarian",
-        "face-ranger": "paint-06-v1.face-ranger",
-        "face-ninja-master": "paint-06-v1.face-ranger",
-        "face-rogue": "paint-06-v1.face-rogue",
-        "face-rogue-hooded": "paint-06-v1.face-rogue",
-        "face-samurai": "paint-06-v1.face-samurai",
-        "face-samurai-elder": "paint-06-v1.face-samurai-elder",
-        "face-ninja": "paint-06-v1.face-ninja",
-        "face-shaman": "paint-06-v1.face-shaman"
-      }
-    },
-    {
-      "id": "paint-15-v1",
-      "slot": "paint",
-      "style": "paint",
-      "from": "tools/chars/paints/15-v1.svg",
-      "users": [],
-      "tris": 385,
-      "colours": [
-        "#ab4b3c",
-        "#f0ecda"
-      ],
-      "fits": {
-        "face-mage": "paint-15-v1",
-        "face-knight": "paint-15-v1.face-knight",
-        "face-barbarian": "paint-15-v1.face-barbarian",
-        "face-ranger": "paint-15-v1.face-ranger",
-        "face-ninja-master": "paint-15-v1.face-ranger",
-        "face-rogue": "paint-15-v1.face-rogue",
-        "face-rogue-hooded": "paint-15-v1.face-rogue",
-        "face-samurai": "paint-15-v1.face-samurai",
-        "face-samurai-elder": "paint-15-v1.face-samurai-elder",
-        "face-ninja": "paint-15-v1.face-ninja",
-        "face-shaman": "paint-15-v1.face-shaman"
-      }
-    },
-    {
-      "id": "paint-15-v2",
-      "slot": "paint",
-      "style": "paint",
-      "from": "tools/chars/paints/15-v2.svg",
-      "users": [],
-      "tris": 283,
-      "colours": [
-        "#ab4b3c",
-        "#f0ecda"
-      ],
-      "fits": {
-        "face-mage": "paint-15-v2",
-        "face-knight": "paint-15-v2.face-knight",
-        "face-barbarian": "paint-15-v2.face-barbarian",
-        "face-ranger": "paint-15-v2.face-ranger",
-        "face-ninja-master": "paint-15-v2.face-ranger",
-        "face-rogue": "paint-15-v2.face-rogue",
-        "face-rogue-hooded": "paint-15-v2.face-rogue",
-        "face-samurai": "paint-15-v2.face-samurai",
-        "face-samurai-elder": "paint-15-v2.face-samurai-elder",
-        "face-ninja": "paint-15-v2.face-ninja",
-        "face-shaman": "paint-15-v2.face-shaman"
-      }
-    },
-    {
-      "id": "paint-23-v1",
-      "slot": "paint",
-      "style": "paint",
-      "from": "tools/chars/paints/23-v1.svg",
-      "users": [],
-      "tris": 176,
-      "colours": [
-        "#3e404e"
-      ],
-      "fits": {
-        "face-mage": "paint-23-v1",
-        "face-knight": "paint-23-v1.face-knight",
-        "face-barbarian": "paint-23-v1.face-barbarian",
-        "face-ranger": "paint-23-v1.face-ranger",
-        "face-ninja-master": "paint-23-v1.face-ranger",
-        "face-rogue": "paint-23-v1.face-rogue",
-        "face-rogue-hooded": "paint-23-v1.face-rogue",
-        "face-samurai": "paint-23-v1.face-samurai",
-        "face-samurai-elder": "paint-23-v1.face-samurai-elder",
-        "face-ninja": "paint-23-v1.face-ninja",
-        "face-shaman": "paint-23-v1.face-shaman"
-      }
-    },
-    {
-      "id": "paint-36-v1",
-      "slot": "paint",
-      "style": "paint",
-      "from": "tools/chars/paints/36-v1.svg",
-      "users": [],
-      "tris": 309,
-      "colours": [
-        "#ab4b3c",
-        "#f0ecda"
-      ],
-      "fits": {
-        "face-mage": "paint-36-v1",
-        "face-knight": "paint-36-v1.face-knight",
-        "face-barbarian": "paint-36-v1.face-barbarian",
-        "face-ranger": "paint-36-v1.face-ranger",
-        "face-ninja-master": "paint-36-v1.face-ranger",
-        "face-rogue": "paint-36-v1.face-rogue",
-        "face-rogue-hooded": "paint-36-v1.face-rogue",
-        "face-samurai": "paint-36-v1.face-samurai",
-        "face-samurai-elder": "paint-36-v1.face-samurai-elder",
-        "face-ninja": "paint-36-v1.face-ninja",
-        "face-shaman": "paint-36-v1.face-shaman"
-      }
-    },
-    {
-      "id": "paint-43-v1",
-      "slot": "paint",
-      "style": "paint",
-      "from": "tools/chars/paints/43-v1.svg",
-      "users": [],
-      "tris": 193,
-      "colours": [
-        "#3b1e0f",
-        "#8b3c2d"
-      ],
-      "fits": {
-        "face-mage": "paint-43-v1",
-        "face-knight": "paint-43-v1.face-knight",
-        "face-barbarian": "paint-43-v1.face-barbarian",
-        "face-ranger": "paint-43-v1.face-ranger",
-        "face-ninja-master": "paint-43-v1.face-ranger",
-        "face-rogue": "paint-43-v1.face-rogue",
-        "face-rogue-hooded": "paint-43-v1.face-rogue",
-        "face-samurai": "paint-43-v1.face-samurai",
-        "face-samurai-elder": "paint-43-v1.face-samurai-elder",
-        "face-ninja": "paint-43-v1.face-ninja",
-        "face-shaman": "paint-43-v1.face-shaman"
-      }
-    },
-    {
-      "id": "paint-68-v1",
-      "slot": "paint",
-      "style": "paint",
-      "from": "tools/chars/paints/68-v1.svg",
-      "users": [],
-      "tris": 211,
+      "tris": 259,
       "colours": [
         "#0a76b2",
         "#4f596c"
       ],
       "fits": {
-        "face-mage": "paint-68-v1",
-        "face-knight": "paint-68-v1.face-knight",
-        "face-barbarian": "paint-68-v1.face-barbarian",
-        "face-ranger": "paint-68-v1.face-ranger",
-        "face-ninja-master": "paint-68-v1.face-ranger",
-        "face-rogue": "paint-68-v1.face-rogue",
-        "face-rogue-hooded": "paint-68-v1.face-rogue",
-        "face-samurai": "paint-68-v1.face-samurai",
-        "face-samurai-elder": "paint-68-v1.face-samurai-elder",
-        "face-ninja": "paint-68-v1.face-ninja",
-        "face-shaman": "paint-68-v1.face-shaman"
+        "face-round": "paint-blue-horns",
+        "face-quiff": "paint-blue-horns.face-quiff",
+        "face-veiled": "paint-blue-horns.face-veiled",
+        "face-fringe-auburn": "paint-blue-horns.face-fringe-auburn",
+        "face-crop-white": "paint-blue-horns.face-fringe-auburn",
+        "face-quiff-black": "paint-blue-horns.face-quiff-black",
+        "face-quiff-cream": "paint-blue-horns.face-quiff-cream",
+        "face-balaclava": "paint-blue-horns.face-balaclava",
+        "face-egg": "paint-blue-horns.face-egg"
       }
     },
     {
-      "id": "paint-80-v2",
+      "id": "paint-chevron",
       "slot": "paint",
       "style": "paint",
-      "from": "tools/chars/paints/80-v2.svg",
+      "from": "tools/chars/paints/chevron.svg",
       "users": [],
-      "tris": 205,
+      "tris": 198,
       "colours": [
-        "#295e2d"
+        "#3b1e0f",
+        "#8b3c2d"
       ],
       "fits": {
-        "face-mage": "paint-80-v2",
-        "face-knight": "paint-80-v2.face-knight",
-        "face-barbarian": "paint-80-v2.face-barbarian",
-        "face-ranger": "paint-80-v2.face-ranger",
-        "face-ninja-master": "paint-80-v2.face-ranger",
-        "face-rogue": "paint-80-v2.face-rogue",
-        "face-rogue-hooded": "paint-80-v2.face-rogue",
-        "face-samurai": "paint-80-v2.face-samurai",
-        "face-samurai-elder": "paint-80-v2.face-samurai-elder",
-        "face-ninja": "paint-80-v2.face-ninja",
-        "face-shaman": "paint-80-v2.face-shaman"
+        "face-round": "paint-chevron",
+        "face-quiff": "paint-chevron.face-quiff",
+        "face-veiled": "paint-chevron.face-veiled",
+        "face-fringe-auburn": "paint-chevron.face-fringe-auburn",
+        "face-crop-white": "paint-chevron.face-fringe-auburn",
+        "face-quiff-black": "paint-chevron.face-quiff-black",
+        "face-quiff-cream": "paint-chevron.face-quiff-cream",
+        "face-balaclava": "paint-chevron.face-balaclava",
+        "face-egg": "paint-chevron.face-egg"
       }
     },
     {
-      "id": "paint-81-v1",
+      "id": "paint-crescent",
       "slot": "paint",
       "style": "paint",
-      "from": "tools/chars/paints/81-v1.svg",
+      "from": "tools/chars/paints/crescent.svg",
       "users": [],
-      "tris": 213,
+      "tris": 284,
       "colours": [
-        "#62832a"
+        "#f0ecda"
       ],
       "fits": {
-        "face-mage": "paint-81-v1",
-        "face-knight": "paint-81-v1.face-knight",
-        "face-barbarian": "paint-81-v1.face-barbarian",
-        "face-ranger": "paint-81-v1.face-ranger",
-        "face-ninja-master": "paint-81-v1.face-ranger",
-        "face-rogue": "paint-81-v1.face-rogue",
-        "face-rogue-hooded": "paint-81-v1.face-rogue",
-        "face-samurai": "paint-81-v1.face-samurai",
-        "face-samurai-elder": "paint-81-v1.face-samurai-elder",
-        "face-ninja": "paint-81-v1.face-ninja",
-        "face-shaman": "paint-81-v1.face-shaman"
+        "face-round": "paint-crescent",
+        "face-quiff": "paint-crescent.face-quiff",
+        "face-veiled": "paint-crescent.face-veiled",
+        "face-fringe-auburn": "paint-crescent.face-fringe-auburn",
+        "face-crop-white": "paint-crescent.face-fringe-auburn",
+        "face-quiff-black": "paint-crescent.face-quiff-black",
+        "face-quiff-cream": "paint-crescent.face-quiff-cream",
+        "face-balaclava": "paint-crescent.face-balaclava",
+        "face-egg": "paint-crescent.face-egg"
       }
     },
     {
-      "id": "paint-81-v2",
+      "id": "paint-green-crown",
       "slot": "paint",
       "style": "paint",
-      "from": "tools/chars/paints/81-v2.svg",
+      "from": "tools/chars/paints/green-crown.svg",
       "users": [],
-      "tris": 181,
+      "tris": 219,
       "colours": [
         "#62832a"
       ],
       "fits": {
-        "face-mage": "paint-81-v2",
-        "face-knight": "paint-81-v2.face-knight",
-        "face-barbarian": "paint-81-v2.face-barbarian",
-        "face-ranger": "paint-81-v2.face-ranger",
-        "face-ninja-master": "paint-81-v2.face-ranger",
-        "face-rogue": "paint-81-v2.face-rogue",
-        "face-rogue-hooded": "paint-81-v2.face-rogue",
-        "face-samurai": "paint-81-v2.face-samurai",
-        "face-samurai-elder": "paint-81-v2.face-samurai-elder",
-        "face-ninja": "paint-81-v2.face-ninja",
-        "face-shaman": "paint-81-v2.face-shaman"
+        "face-round": "paint-green-crown",
+        "face-quiff": "paint-green-crown.face-quiff",
+        "face-veiled": "paint-green-crown.face-veiled",
+        "face-fringe-auburn": "paint-green-crown.face-fringe-auburn",
+        "face-crop-white": "paint-green-crown.face-fringe-auburn",
+        "face-quiff-black": "paint-green-crown.face-quiff-black",
+        "face-quiff-cream": "paint-green-crown.face-quiff-cream",
+        "face-balaclava": "paint-green-crown.face-balaclava",
+        "face-egg": "paint-green-crown.face-egg"
       }
     },
     {
-      "id": "paint-82-v1",
+      "id": "paint-green-wings",
       "slot": "paint",
       "style": "paint",
-      "from": "tools/chars/paints/82-v1.svg",
+      "from": "tools/chars/paints/green-wings.svg",
       "users": [],
-      "tris": 97,
+      "tris": 207,
+      "colours": [
+        "#62832a"
+      ],
+      "fits": {
+        "face-round": "paint-green-wings",
+        "face-quiff": "paint-green-wings.face-quiff",
+        "face-veiled": "paint-green-wings.face-veiled",
+        "face-fringe-auburn": "paint-green-wings.face-fringe-auburn",
+        "face-crop-white": "paint-green-wings.face-fringe-auburn",
+        "face-quiff-black": "paint-green-wings.face-quiff-black",
+        "face-quiff-cream": "paint-green-wings.face-quiff-cream",
+        "face-balaclava": "paint-green-wings.face-balaclava",
+        "face-egg": "paint-green-wings.face-egg"
+      }
+    },
+    {
+      "id": "paint-kabuki",
+      "slot": "paint",
+      "style": "paint",
+      "from": "tools/chars/paints/kabuki.svg",
+      "users": [],
+      "tris": 318,
+      "colours": [
+        "#ab4b3c",
+        "#f0ecda"
+      ],
+      "fits": {
+        "face-round": "paint-kabuki",
+        "face-quiff": "paint-kabuki.face-quiff",
+        "face-veiled": "paint-kabuki.face-veiled",
+        "face-fringe-auburn": "paint-kabuki.face-fringe-auburn",
+        "face-crop-white": "paint-kabuki.face-fringe-auburn",
+        "face-quiff-black": "paint-kabuki.face-quiff-black",
+        "face-quiff-cream": "paint-kabuki.face-quiff-cream",
+        "face-balaclava": "paint-kabuki.face-balaclava",
+        "face-egg": "paint-kabuki.face-egg"
+      }
+    },
+    {
+      "id": "paint-red-arc",
+      "slot": "paint",
+      "style": "paint",
+      "from": "tools/chars/paints/red-arc.svg",
+      "users": [],
+      "tris": 310,
+      "colours": [
+        "#ab4b3c",
+        "#f0ecda"
+      ],
+      "fits": {
+        "face-round": "paint-red-arc",
+        "face-quiff": "paint-red-arc.face-quiff",
+        "face-veiled": "paint-red-arc.face-veiled",
+        "face-fringe-auburn": "paint-red-arc.face-fringe-auburn",
+        "face-crop-white": "paint-red-arc.face-fringe-auburn",
+        "face-quiff-black": "paint-red-arc.face-quiff-black",
+        "face-quiff-cream": "paint-red-arc.face-quiff-cream",
+        "face-balaclava": "paint-red-arc.face-balaclava",
+        "face-egg": "paint-red-arc.face-egg"
+      }
+    },
+    {
+      "id": "paint-red-crown",
+      "slot": "paint",
+      "style": "paint",
+      "from": "tools/chars/paints/red-crown.svg",
+      "users": [],
+      "tris": 383,
+      "colours": [
+        "#ab4b3c",
+        "#f0ecda"
+      ],
+      "fits": {
+        "face-round": "paint-red-crown",
+        "face-quiff": "paint-red-crown.face-quiff",
+        "face-veiled": "paint-red-crown.face-veiled",
+        "face-fringe-auburn": "paint-red-crown.face-fringe-auburn",
+        "face-crop-white": "paint-red-crown.face-fringe-auburn",
+        "face-quiff-black": "paint-red-crown.face-quiff-black",
+        "face-quiff-cream": "paint-red-crown.face-quiff-cream",
+        "face-balaclava": "paint-red-crown.face-balaclava",
+        "face-egg": "paint-red-crown.face-egg"
+      }
+    },
+    {
+      "id": "paint-runes",
+      "slot": "paint",
+      "style": "paint",
+      "from": "tools/chars/paints/runes.svg",
+      "users": [],
+      "tris": 101,
       "colours": [
         "#2f1407"
       ],
       "fits": {
-        "face-mage": "paint-82-v1",
-        "face-knight": "paint-82-v1.face-knight",
-        "face-barbarian": "paint-82-v1.face-barbarian",
-        "face-ranger": "paint-82-v1.face-ranger",
-        "face-ninja-master": "paint-82-v1.face-ranger",
-        "face-rogue": "paint-82-v1.face-rogue",
-        "face-rogue-hooded": "paint-82-v1.face-rogue",
-        "face-samurai": "paint-82-v1.face-samurai",
-        "face-samurai-elder": "paint-82-v1.face-samurai-elder",
-        "face-ninja": "paint-82-v1.face-ninja",
-        "face-shaman": "paint-82-v1.face-shaman"
+        "face-round": "paint-runes",
+        "face-quiff": "paint-runes.face-quiff",
+        "face-veiled": "paint-runes.face-veiled",
+        "face-fringe-auburn": "paint-runes.face-fringe-auburn",
+        "face-crop-white": "paint-runes.face-fringe-auburn",
+        "face-quiff-black": "paint-runes.face-quiff-black",
+        "face-quiff-cream": "paint-runes.face-quiff-cream",
+        "face-balaclava": "paint-runes.face-balaclava",
+        "face-egg": "paint-runes.face-egg"
       }
     },
     {
-      "id": "paint-87-v1",
+      "id": "paint-tiger",
       "slot": "paint",
       "style": "paint",
-      "from": "tools/chars/paints/87-v1.svg",
+      "from": "tools/chars/paints/tiger.svg",
       "users": [],
-      "tris": 552,
+      "tris": 172,
+      "colours": [
+        "#3e404e"
+      ],
+      "fits": {
+        "face-round": "paint-tiger",
+        "face-quiff": "paint-tiger.face-quiff",
+        "face-veiled": "paint-tiger.face-veiled",
+        "face-fringe-auburn": "paint-tiger.face-fringe-auburn",
+        "face-crop-white": "paint-tiger.face-fringe-auburn",
+        "face-quiff-black": "paint-tiger.face-quiff-black",
+        "face-quiff-cream": "paint-tiger.face-quiff-cream",
+        "face-balaclava": "paint-tiger.face-balaclava",
+        "face-egg": "paint-tiger.face-egg"
+      }
+    },
+    {
+      "id": "paint-vines",
+      "slot": "paint",
+      "style": "paint",
+      "from": "tools/chars/paints/vines.svg",
+      "users": [],
+      "tris": 245,
+      "colours": [
+        "#295e2d"
+      ],
+      "fits": {
+        "face-round": "paint-vines",
+        "face-quiff": "paint-vines.face-quiff",
+        "face-veiled": "paint-vines.face-veiled",
+        "face-fringe-auburn": "paint-vines.face-fringe-auburn",
+        "face-crop-white": "paint-vines.face-fringe-auburn",
+        "face-quiff-black": "paint-vines.face-quiff-black",
+        "face-quiff-cream": "paint-vines.face-quiff-cream",
+        "face-balaclava": "paint-vines.face-balaclava",
+        "face-egg": "paint-vines.face-egg"
+      }
+    },
+    {
+      "id": "paint-white-arrow",
+      "slot": "paint",
+      "style": "paint",
+      "from": "tools/chars/paints/white-arrow.svg",
+      "users": [],
+      "tris": 362,
+      "colours": [
+        "#f0ecda"
+      ],
+      "fits": {
+        "face-round": "paint-white-arrow",
+        "face-quiff": "paint-white-arrow.face-quiff",
+        "face-veiled": "paint-white-arrow.face-veiled",
+        "face-fringe-auburn": "paint-white-arrow.face-fringe-auburn",
+        "face-crop-white": "paint-white-arrow.face-fringe-auburn",
+        "face-quiff-black": "paint-white-arrow.face-quiff-black",
+        "face-quiff-cream": "paint-white-arrow.face-quiff-cream",
+        "face-balaclava": "paint-white-arrow.face-balaclava",
+        "face-egg": "paint-white-arrow.face-egg"
+      }
+    },
+    {
+      "id": "paint-white-tribal",
+      "slot": "paint",
+      "style": "paint",
+      "from": "tools/chars/paints/white-tribal.svg",
+      "users": [],
+      "tris": 553,
       "colours": [
         "#f0ecda",
         "#242734"
       ],
       "fits": {
-        "face-mage": "paint-87-v1",
-        "face-knight": "paint-87-v1.face-knight",
-        "face-barbarian": "paint-87-v1.face-barbarian",
-        "face-ranger": "paint-87-v1.face-ranger",
-        "face-ninja-master": "paint-87-v1.face-ranger",
-        "face-rogue": "paint-87-v1.face-rogue",
-        "face-rogue-hooded": "paint-87-v1.face-rogue",
-        "face-samurai": "paint-87-v1.face-samurai",
-        "face-samurai-elder": "paint-87-v1.face-samurai-elder",
-        "face-ninja": "paint-87-v1.face-ninja",
-        "face-shaman": "paint-87-v1.face-shaman"
+        "face-round": "paint-white-tribal",
+        "face-quiff": "paint-white-tribal.face-quiff",
+        "face-veiled": "paint-white-tribal.face-veiled",
+        "face-fringe-auburn": "paint-white-tribal.face-fringe-auburn",
+        "face-crop-white": "paint-white-tribal.face-fringe-auburn",
+        "face-quiff-black": "paint-white-tribal.face-quiff-black",
+        "face-quiff-cream": "paint-white-tribal.face-quiff-cream",
+        "face-balaclava": "paint-white-tribal.face-balaclava",
+        "face-egg": "paint-white-tribal.face-egg"
       }
     },
     {
-      "id": "paint-95-v1",
-      "slot": "paint",
-      "style": "paint",
-      "from": "tools/chars/paints/95-v1.svg",
-      "users": [],
-      "tris": 279,
-      "colours": [
-        "#f0ecda"
-      ],
-      "fits": {
-        "face-mage": "paint-95-v1",
-        "face-knight": "paint-95-v1.face-knight",
-        "face-barbarian": "paint-95-v1.face-barbarian",
-        "face-ranger": "paint-95-v1.face-ranger",
-        "face-ninja-master": "paint-95-v1.face-ranger",
-        "face-rogue": "paint-95-v1.face-rogue",
-        "face-rogue-hooded": "paint-95-v1.face-rogue",
-        "face-samurai": "paint-95-v1.face-samurai",
-        "face-samurai-elder": "paint-95-v1.face-samurai-elder",
-        "face-ninja": "paint-95-v1.face-ninja",
-        "face-shaman": "paint-95-v1.face-shaman"
-      }
-    },
-    {
-      "id": "liner-15-v1-brows",
+      "id": "liner-chevron-brows",
       "slot": "liner",
       "style": "paint",
-      "from": "tools/chars/paints/15-v1.svg",
-      "users": [],
-      "tris": 40,
-      "colours": [
-        "#2f1407"
-      ],
-      "fits": {
-        "face-mage": "liner-15-v1-brows",
-        "face-knight": "liner-15-v1-brows.face-knight",
-        "face-barbarian": "liner-15-v1-brows.face-barbarian",
-        "face-ranger": "liner-15-v1-brows.face-ranger",
-        "face-ninja-master": "liner-15-v1-brows.face-ranger",
-        "face-rogue": "liner-15-v1-brows.face-rogue",
-        "face-rogue-hooded": "liner-15-v1-brows.face-rogue",
-        "face-samurai": "liner-15-v1-brows.face-samurai",
-        "face-samurai-elder": "liner-15-v1-brows.face-samurai-elder",
-        "face-ninja": "liner-15-v1-brows.face-ninja",
-        "face-shaman": "liner-15-v1-brows.face-shaman"
-      }
-    },
-    {
-      "id": "liner-15-v1-eyes",
-      "slot": "liner",
-      "style": "paint",
-      "from": "tools/chars/paints/15-v1.svg",
-      "users": [],
-      "tris": 90,
-      "colours": [
-        "#2f1407"
-      ],
-      "fits": {
-        "face-mage": "liner-15-v1-eyes",
-        "face-knight": "liner-15-v1-eyes.face-knight",
-        "face-barbarian": "liner-15-v1-eyes.face-barbarian",
-        "face-ranger": "liner-15-v1-eyes.face-ranger",
-        "face-ninja-master": "liner-15-v1-eyes.face-ranger",
-        "face-rogue": "liner-15-v1-eyes.face-rogue",
-        "face-rogue-hooded": "liner-15-v1-eyes.face-rogue",
-        "face-samurai": "liner-15-v1-eyes.face-samurai",
-        "face-samurai-elder": "liner-15-v1-eyes.face-samurai-elder",
-        "face-ninja": "liner-15-v1-eyes.face-ninja",
-        "face-shaman": "liner-15-v1-eyes.face-shaman"
-      }
-    },
-    {
-      "id": "liner-15-v2-brows",
-      "slot": "liner",
-      "style": "paint",
-      "from": "tools/chars/paints/15-v2.svg",
-      "users": [],
-      "tris": 34,
-      "colours": [
-        "#2f1407"
-      ],
-      "fits": {
-        "face-mage": "liner-15-v2-brows",
-        "face-knight": "liner-15-v2-brows.face-knight",
-        "face-barbarian": "liner-15-v2-brows.face-barbarian",
-        "face-ranger": "liner-15-v2-brows.face-ranger",
-        "face-ninja-master": "liner-15-v2-brows.face-ranger",
-        "face-rogue": "liner-15-v2-brows.face-rogue",
-        "face-rogue-hooded": "liner-15-v2-brows.face-rogue",
-        "face-samurai": "liner-15-v2-brows.face-samurai",
-        "face-samurai-elder": "liner-15-v2-brows.face-samurai-elder",
-        "face-ninja": "liner-15-v2-brows.face-ninja",
-        "face-shaman": "liner-15-v2-brows.face-shaman"
-      }
-    },
-    {
-      "id": "liner-15-v2-eyes",
-      "slot": "liner",
-      "style": "paint",
-      "from": "tools/chars/paints/15-v2.svg",
-      "users": [],
-      "tris": 94,
-      "colours": [
-        "#2f1407"
-      ],
-      "fits": {
-        "face-mage": "liner-15-v2-eyes",
-        "face-knight": "liner-15-v2-eyes.face-knight",
-        "face-barbarian": "liner-15-v2-eyes.face-barbarian",
-        "face-ranger": "liner-15-v2-eyes.face-ranger",
-        "face-ninja-master": "liner-15-v2-eyes.face-ranger",
-        "face-rogue": "liner-15-v2-eyes.face-rogue",
-        "face-rogue-hooded": "liner-15-v2-eyes.face-rogue",
-        "face-samurai": "liner-15-v2-eyes.face-samurai",
-        "face-samurai-elder": "liner-15-v2-eyes.face-samurai-elder",
-        "face-ninja": "liner-15-v2-eyes.face-ninja",
-        "face-shaman": "liner-15-v2-eyes.face-shaman"
-      }
-    },
-    {
-      "id": "liner-36-v1-brows",
-      "slot": "liner",
-      "style": "paint",
-      "from": "tools/chars/paints/36-v1.svg",
-      "users": [],
-      "tris": 40,
-      "colours": [
-        "#4d1d10"
-      ],
-      "fits": {
-        "face-mage": "liner-36-v1-brows",
-        "face-knight": "liner-36-v1-brows.face-knight",
-        "face-barbarian": "liner-36-v1-brows.face-barbarian",
-        "face-ranger": "liner-36-v1-brows.face-ranger",
-        "face-ninja-master": "liner-36-v1-brows.face-ranger",
-        "face-rogue": "liner-36-v1-brows.face-rogue",
-        "face-rogue-hooded": "liner-36-v1-brows.face-rogue",
-        "face-samurai": "liner-36-v1-brows.face-samurai",
-        "face-samurai-elder": "liner-36-v1-brows.face-samurai-elder",
-        "face-ninja": "liner-36-v1-brows.face-ninja",
-        "face-shaman": "liner-36-v1-brows.face-shaman"
-      }
-    },
-    {
-      "id": "liner-36-v1-eyes",
-      "slot": "liner",
-      "style": "paint",
-      "from": "tools/chars/paints/36-v1.svg",
-      "users": [],
-      "tris": 102,
-      "colours": [
-        "#4d1d10"
-      ],
-      "fits": {
-        "face-mage": "liner-36-v1-eyes",
-        "face-knight": "liner-36-v1-eyes.face-knight",
-        "face-barbarian": "liner-36-v1-eyes.face-barbarian",
-        "face-ranger": "liner-36-v1-eyes.face-ranger",
-        "face-ninja-master": "liner-36-v1-eyes.face-ranger",
-        "face-rogue": "liner-36-v1-eyes.face-rogue",
-        "face-rogue-hooded": "liner-36-v1-eyes.face-rogue",
-        "face-samurai": "liner-36-v1-eyes.face-samurai",
-        "face-samurai-elder": "liner-36-v1-eyes.face-samurai-elder",
-        "face-ninja": "liner-36-v1-eyes.face-ninja",
-        "face-shaman": "liner-36-v1-eyes.face-shaman"
-      }
-    },
-    {
-      "id": "liner-43-v1-brows",
-      "slot": "liner",
-      "style": "paint",
-      "from": "tools/chars/paints/43-v1.svg",
+      "from": "tools/chars/paints/chevron.svg",
       "users": [],
       "tris": 38,
       "colours": [
         "#3b1e0f"
       ],
       "fits": {
-        "face-mage": "liner-43-v1-brows",
-        "face-knight": "liner-43-v1-brows.face-knight",
-        "face-barbarian": "liner-43-v1-brows.face-barbarian",
-        "face-ranger": "liner-43-v1-brows.face-ranger",
-        "face-ninja-master": "liner-43-v1-brows.face-ranger",
-        "face-rogue": "liner-43-v1-brows.face-rogue",
-        "face-rogue-hooded": "liner-43-v1-brows.face-rogue",
-        "face-samurai": "liner-43-v1-brows.face-samurai",
-        "face-samurai-elder": "liner-43-v1-brows.face-samurai-elder",
-        "face-ninja": "liner-43-v1-brows.face-ninja",
-        "face-shaman": "liner-43-v1-brows.face-shaman"
+        "face-round": "liner-chevron-brows",
+        "face-quiff": "liner-chevron-brows.face-quiff",
+        "face-veiled": "liner-chevron-brows.face-veiled",
+        "face-fringe-auburn": "liner-chevron-brows.face-fringe-auburn",
+        "face-crop-white": "liner-chevron-brows.face-fringe-auburn",
+        "face-quiff-black": "liner-chevron-brows.face-quiff-black",
+        "face-quiff-cream": "liner-chevron-brows.face-quiff-cream",
+        "face-balaclava": "liner-chevron-brows.face-balaclava",
+        "face-egg": "liner-chevron-brows.face-egg"
       }
     },
     {
-      "id": "liner-43-v1-eyes",
+      "id": "liner-chevron-eyes",
       "slot": "liner",
       "style": "paint",
-      "from": "tools/chars/paints/43-v1.svg",
+      "from": "tools/chars/paints/chevron.svg",
       "users": [],
-      "tris": 100,
+      "tris": 96,
       "colours": [
         "#3b1e0f"
       ],
       "fits": {
-        "face-mage": "liner-43-v1-eyes",
-        "face-knight": "liner-43-v1-eyes.face-knight",
-        "face-barbarian": "liner-43-v1-eyes.face-barbarian",
-        "face-ranger": "liner-43-v1-eyes.face-ranger",
-        "face-ninja-master": "liner-43-v1-eyes.face-ranger",
-        "face-rogue": "liner-43-v1-eyes.face-rogue",
-        "face-rogue-hooded": "liner-43-v1-eyes.face-rogue",
-        "face-samurai": "liner-43-v1-eyes.face-samurai",
-        "face-samurai-elder": "liner-43-v1-eyes.face-samurai-elder",
-        "face-ninja": "liner-43-v1-eyes.face-ninja",
-        "face-shaman": "liner-43-v1-eyes.face-shaman"
+        "face-round": "liner-chevron-eyes",
+        "face-quiff": "liner-chevron-eyes.face-quiff",
+        "face-veiled": "liner-chevron-eyes.face-veiled",
+        "face-fringe-auburn": "liner-chevron-eyes.face-fringe-auburn",
+        "face-crop-white": "liner-chevron-eyes.face-fringe-auburn",
+        "face-quiff-black": "liner-chevron-eyes.face-quiff-black",
+        "face-quiff-cream": "liner-chevron-eyes.face-quiff-cream",
+        "face-balaclava": "liner-chevron-eyes.face-balaclava",
+        "face-egg": "liner-chevron-eyes.face-egg"
       }
     },
     {
-      "id": "liner-82-v1-brows",
+      "id": "liner-kabuki-brows",
       "slot": "liner",
       "style": "paint",
-      "from": "tools/chars/paints/82-v1.svg",
+      "from": "tools/chars/paints/kabuki.svg",
+      "users": [],
+      "tris": 40,
+      "colours": [
+        "#4d1d10"
+      ],
+      "fits": {
+        "face-round": "liner-kabuki-brows",
+        "face-quiff": "liner-kabuki-brows.face-quiff",
+        "face-veiled": "liner-kabuki-brows.face-veiled",
+        "face-fringe-auburn": "liner-kabuki-brows.face-fringe-auburn",
+        "face-crop-white": "liner-kabuki-brows.face-fringe-auburn",
+        "face-quiff-black": "liner-kabuki-brows.face-quiff-black",
+        "face-quiff-cream": "liner-kabuki-brows.face-quiff-cream",
+        "face-balaclava": "liner-kabuki-brows.face-balaclava",
+        "face-egg": "liner-kabuki-brows.face-egg"
+      }
+    },
+    {
+      "id": "liner-kabuki-eyes",
+      "slot": "liner",
+      "style": "paint",
+      "from": "tools/chars/paints/kabuki.svg",
+      "users": [],
+      "tris": 102,
+      "colours": [
+        "#4d1d10"
+      ],
+      "fits": {
+        "face-round": "liner-kabuki-eyes",
+        "face-quiff": "liner-kabuki-eyes.face-quiff",
+        "face-veiled": "liner-kabuki-eyes.face-veiled",
+        "face-fringe-auburn": "liner-kabuki-eyes.face-fringe-auburn",
+        "face-crop-white": "liner-kabuki-eyes.face-fringe-auburn",
+        "face-quiff-black": "liner-kabuki-eyes.face-quiff-black",
+        "face-quiff-cream": "liner-kabuki-eyes.face-quiff-cream",
+        "face-balaclava": "liner-kabuki-eyes.face-balaclava",
+        "face-egg": "liner-kabuki-eyes.face-egg"
+      }
+    },
+    {
+      "id": "liner-red-arc-brows",
+      "slot": "liner",
+      "style": "paint",
+      "from": "tools/chars/paints/red-arc.svg",
+      "users": [],
+      "tris": 34,
+      "colours": [
+        "#2f1407"
+      ],
+      "fits": {
+        "face-round": "liner-red-arc-brows",
+        "face-quiff": "liner-red-arc-brows.face-quiff",
+        "face-veiled": "liner-red-arc-brows.face-veiled",
+        "face-fringe-auburn": "liner-red-arc-brows.face-fringe-auburn",
+        "face-crop-white": "liner-red-arc-brows.face-fringe-auburn",
+        "face-quiff-black": "liner-red-arc-brows.face-quiff-black",
+        "face-quiff-cream": "liner-red-arc-brows.face-quiff-cream",
+        "face-balaclava": "liner-red-arc-brows.face-balaclava",
+        "face-egg": "liner-red-arc-brows.face-egg"
+      }
+    },
+    {
+      "id": "liner-red-arc-eyes",
+      "slot": "liner",
+      "style": "paint",
+      "from": "tools/chars/paints/red-arc.svg",
+      "users": [],
+      "tris": 94,
+      "colours": [
+        "#2f1407"
+      ],
+      "fits": {
+        "face-round": "liner-red-arc-eyes",
+        "face-quiff": "liner-red-arc-eyes.face-quiff",
+        "face-veiled": "liner-red-arc-eyes.face-veiled",
+        "face-fringe-auburn": "liner-red-arc-eyes.face-fringe-auburn",
+        "face-crop-white": "liner-red-arc-eyes.face-fringe-auburn",
+        "face-quiff-black": "liner-red-arc-eyes.face-quiff-black",
+        "face-quiff-cream": "liner-red-arc-eyes.face-quiff-cream",
+        "face-balaclava": "liner-red-arc-eyes.face-balaclava",
+        "face-egg": "liner-red-arc-eyes.face-egg"
+      }
+    },
+    {
+      "id": "liner-red-crown-brows",
+      "slot": "liner",
+      "style": "paint",
+      "from": "tools/chars/paints/red-crown.svg",
+      "users": [],
+      "tris": 40,
+      "colours": [
+        "#2f1407"
+      ],
+      "fits": {
+        "face-round": "liner-red-crown-brows",
+        "face-quiff": "liner-red-crown-brows.face-quiff",
+        "face-veiled": "liner-red-crown-brows.face-veiled",
+        "face-fringe-auburn": "liner-red-crown-brows.face-fringe-auburn",
+        "face-crop-white": "liner-red-crown-brows.face-fringe-auburn",
+        "face-quiff-black": "liner-red-crown-brows.face-quiff-black",
+        "face-quiff-cream": "liner-red-crown-brows.face-quiff-cream",
+        "face-balaclava": "liner-red-crown-brows.face-balaclava",
+        "face-egg": "liner-red-crown-brows.face-egg"
+      }
+    },
+    {
+      "id": "liner-red-crown-eyes",
+      "slot": "liner",
+      "style": "paint",
+      "from": "tools/chars/paints/red-crown.svg",
+      "users": [],
+      "tris": 88,
+      "colours": [
+        "#2f1407"
+      ],
+      "fits": {
+        "face-round": "liner-red-crown-eyes",
+        "face-quiff": "liner-red-crown-eyes.face-quiff",
+        "face-veiled": "liner-red-crown-eyes.face-veiled",
+        "face-fringe-auburn": "liner-red-crown-eyes.face-fringe-auburn",
+        "face-crop-white": "liner-red-crown-eyes.face-fringe-auburn",
+        "face-quiff-black": "liner-red-crown-eyes.face-quiff-black",
+        "face-quiff-cream": "liner-red-crown-eyes.face-quiff-cream",
+        "face-balaclava": "liner-red-crown-eyes.face-balaclava",
+        "face-egg": "liner-red-crown-eyes.face-egg"
+      }
+    },
+    {
+      "id": "liner-runes-brows",
+      "slot": "liner",
+      "style": "paint",
+      "from": "tools/chars/paints/runes.svg",
       "users": [],
       "tris": 85,
       "colours": [
         "#2f1407"
       ],
       "fits": {
-        "face-mage": "liner-82-v1-brows",
-        "face-knight": "liner-82-v1-brows.face-knight",
-        "face-barbarian": "liner-82-v1-brows.face-barbarian",
-        "face-ranger": "liner-82-v1-brows.face-ranger",
-        "face-ninja-master": "liner-82-v1-brows.face-ranger",
-        "face-rogue": "liner-82-v1-brows.face-rogue",
-        "face-rogue-hooded": "liner-82-v1-brows.face-rogue",
-        "face-samurai": "liner-82-v1-brows.face-samurai",
-        "face-samurai-elder": "liner-82-v1-brows.face-samurai-elder",
-        "face-ninja": "liner-82-v1-brows.face-ninja",
-        "face-shaman": "liner-82-v1-brows.face-shaman"
+        "face-round": "liner-runes-brows",
+        "face-quiff": "liner-runes-brows.face-quiff",
+        "face-veiled": "liner-runes-brows.face-veiled",
+        "face-fringe-auburn": "liner-runes-brows.face-fringe-auburn",
+        "face-crop-white": "liner-runes-brows.face-fringe-auburn",
+        "face-quiff-black": "liner-runes-brows.face-quiff-black",
+        "face-quiff-cream": "liner-runes-brows.face-quiff-cream",
+        "face-balaclava": "liner-runes-brows.face-balaclava",
+        "face-egg": "liner-runes-brows.face-egg"
       }
     },
     {
-      "id": "liner-82-v1-eyes",
+      "id": "liner-runes-eyes",
       "slot": "liner",
       "style": "paint",
-      "from": "tools/chars/paints/82-v1.svg",
+      "from": "tools/chars/paints/runes.svg",
       "users": [],
       "tris": 129,
       "colours": [
         "#2f1407"
       ],
       "fits": {
-        "face-mage": "liner-82-v1-eyes",
-        "face-knight": "liner-82-v1-eyes.face-knight",
-        "face-barbarian": "liner-82-v1-eyes.face-barbarian",
-        "face-ranger": "liner-82-v1-eyes.face-ranger",
-        "face-ninja-master": "liner-82-v1-eyes.face-ranger",
-        "face-rogue": "liner-82-v1-eyes.face-rogue",
-        "face-rogue-hooded": "liner-82-v1-eyes.face-rogue",
-        "face-samurai": "liner-82-v1-eyes.face-samurai",
-        "face-samurai-elder": "liner-82-v1-eyes.face-samurai-elder",
-        "face-ninja": "liner-82-v1-eyes.face-ninja",
-        "face-shaman": "liner-82-v1-eyes.face-shaman"
+        "face-round": "liner-runes-eyes",
+        "face-quiff": "liner-runes-eyes.face-quiff",
+        "face-veiled": "liner-runes-eyes.face-veiled",
+        "face-fringe-auburn": "liner-runes-eyes.face-fringe-auburn",
+        "face-crop-white": "liner-runes-eyes.face-fringe-auburn",
+        "face-quiff-black": "liner-runes-eyes.face-quiff-black",
+        "face-quiff-cream": "liner-runes-eyes.face-quiff-cream",
+        "face-balaclava": "liner-runes-eyes.face-balaclava",
+        "face-egg": "liner-runes-eyes.face-egg"
       }
     },
     {
-      "id": "liner-87-v1-eyes",
+      "id": "liner-white-tribal-eyes",
       "slot": "liner",
       "style": "paint",
-      "from": "tools/chars/paints/87-v1.svg",
+      "from": "tools/chars/paints/white-tribal.svg",
       "users": [],
       "tris": 108,
       "colours": [
         "#242734"
       ],
       "fits": {
-        "face-mage": "liner-87-v1-eyes",
-        "face-knight": "liner-87-v1-eyes.face-knight",
-        "face-barbarian": "liner-87-v1-eyes.face-barbarian",
-        "face-ranger": "liner-87-v1-eyes.face-ranger",
-        "face-ninja-master": "liner-87-v1-eyes.face-ranger",
-        "face-rogue": "liner-87-v1-eyes.face-rogue",
-        "face-rogue-hooded": "liner-87-v1-eyes.face-rogue",
-        "face-samurai": "liner-87-v1-eyes.face-samurai",
-        "face-samurai-elder": "liner-87-v1-eyes.face-samurai-elder",
-        "face-ninja": "liner-87-v1-eyes.face-ninja",
-        "face-shaman": "liner-87-v1-eyes.face-shaman"
+        "face-round": "liner-white-tribal-eyes",
+        "face-quiff": "liner-white-tribal-eyes.face-quiff",
+        "face-veiled": "liner-white-tribal-eyes.face-veiled",
+        "face-fringe-auburn": "liner-white-tribal-eyes.face-fringe-auburn",
+        "face-crop-white": "liner-white-tribal-eyes.face-fringe-auburn",
+        "face-quiff-black": "liner-white-tribal-eyes.face-quiff-black",
+        "face-quiff-cream": "liner-white-tribal-eyes.face-quiff-cream",
+        "face-balaclava": "liner-white-tribal-eyes.face-balaclava",
+        "face-egg": "liner-white-tribal-eyes.face-egg"
       }
     },
     {
-      "id": "torso-barbarian",
-      "slot": "torso",
-      "style": "kay",
-      "from": "kay-adventurers/barbarian",
-      "users": [
-        "barbarian"
-      ],
-      "tris": 1008,
-      "colours": [
-        "#764d35",
-        "#ae9681",
-        "#65513f",
-        "#2f1407",
-        "#816c58",
-        "#321609",
-        "#472716",
-        "#301507",
-        "#846e5b",
-        "#311608",
-        "#846f5b",
-        "#846f5c",
-        "#9f8a76",
-        "#897460",
-        "#321709",
-        "#957d6b",
-        "#34180a",
-        "#4b2b19",
-        "#897461",
-        "#301508",
-        "#a6917d",
-        "#6e5a47",
-        "#6d5a46",
-        "#6b5945",
-        "#675442",
-        "#695441",
-        "#331709",
-        "#6b5845",
-        "#705c4a",
-        "#482817",
-        "#836d5a",
-        "#66513f",
-        "#6d5946",
-        "#735f4b",
-        "#665240",
-        "#7d6a56",
-        "#7b6855",
-        "#6f5c48",
-        "#6a5744",
-        "#685340",
-        "#6a5644",
-        "#7a6753"
-      ]
-    },
-    {
-      "id": "torso-guardian",
-      "slot": "torso",
-      "style": "taalei",
-      "from": "taalei-kit/guardian",
-      "users": [
-        "guardian"
-      ],
-      "tris": 300,
-      "colours": [
-        "#6a882c",
-        "#476f21",
-        "#66852a",
-        "#618329",
-        "#5d7f28",
-        "#597b26",
-        "#446a20"
-      ]
-    },
-    {
-      "id": "torso-knight",
-      "slot": "torso",
-      "style": "kay",
-      "from": "kay-adventurers/knight",
-      "users": [
-        "knight"
-      ],
-      "tris": 1184,
-      "colours": [
-        "#4f596c",
-        "#774e36",
-        "#7b8794",
-        "#545c6e",
-        "#6f7b88",
-        "#7a8491",
-        "#525f6f",
-        "#565e72",
-        "#6e7988",
-        "#562215",
-        "#535a6d",
-        "#abb3b7",
-        "#7a8693",
-        "#535b6d",
-        "#778391",
-        "#545b6d",
-        "#76818b",
-        "#586276",
-        "#77818f",
-        "#74808c",
-        "#6a7886",
-        "#592416",
-        "#565e70",
-        "#555d6f",
-        "#596375",
-        "#583522",
-        "#a9b1b7",
-        "#a8b1b6",
-        "#566070",
-        "#5a6478",
-        "#576173",
-        "#6d7986",
-        "#6d7887",
-        "#707c89",
-        "#652a1b",
-        "#572315",
-        "#747e8b",
-        "#63707f",
-        "#717d88",
-        "#582315",
-        "#a6aeb4",
-        "#768290",
-        "#737f8a",
-        "#566374",
-        "#606d7c",
-        "#687587",
-        "#5d2618",
-        "#432414",
-        "#633d29",
-        "#603b27",
-        "#aab2b7",
-        "#657281",
-        "#793424",
-        "#331709",
-        "#5b3824",
-        "#5c2517",
-        "#563421",
-        "#5a3623",
-        "#593622"
-      ]
-    },
-    {
-      "id": "torso-mage",
+      "id": "torso-buttons-navy",
       "slot": "torso",
       "style": "kay",
       "from": "kay-adventurers/mage",
@@ -1766,7 +1357,138 @@
       ]
     },
     {
-      "id": "torso-ninja",
+      "id": "torso-collar-steel",
+      "slot": "torso",
+      "style": "kay",
+      "from": "kay-adventurers/knight",
+      "users": [
+        "knight"
+      ],
+      "tris": 1184,
+      "colours": [
+        "#4f596c",
+        "#774e36",
+        "#7b8794",
+        "#545c6e",
+        "#6f7b88",
+        "#7a8491",
+        "#525f6f",
+        "#565e72",
+        "#6e7988",
+        "#562215",
+        "#535a6d",
+        "#abb3b7",
+        "#7a8693",
+        "#535b6d",
+        "#778391",
+        "#545b6d",
+        "#76818b",
+        "#586276",
+        "#77818f",
+        "#74808c",
+        "#6a7886",
+        "#592416",
+        "#565e70",
+        "#555d6f",
+        "#596375",
+        "#583522",
+        "#a9b1b7",
+        "#a8b1b6",
+        "#566070",
+        "#5a6478",
+        "#576173",
+        "#6d7986",
+        "#6d7887",
+        "#707c89",
+        "#652a1b",
+        "#572315",
+        "#747e8b",
+        "#63707f",
+        "#717d88",
+        "#582315",
+        "#a6aeb4",
+        "#768290",
+        "#737f8a",
+        "#566374",
+        "#606d7c",
+        "#687587",
+        "#5d2618",
+        "#432414",
+        "#633d29",
+        "#603b27",
+        "#aab2b7",
+        "#657281",
+        "#793424",
+        "#331709",
+        "#5b3824",
+        "#5c2517",
+        "#563421",
+        "#5a3623",
+        "#593622"
+      ]
+    },
+    {
+      "id": "torso-hood-brown-belt",
+      "slot": "torso",
+      "style": "plain",
+      "from": "torso-hood-navy",
+      "users": [],
+      "tris": 940,
+      "colours": [
+        "#967f6b",
+        "#6d5946",
+        "#86705d",
+        "#846e5b",
+        "#613c27",
+        "#563320",
+        "#816c58",
+        "#897461",
+        "#6e5b47",
+        "#725e4b",
+        "#7a6753",
+        "#583522",
+        "#5b3824",
+        "#8e7965",
+        "#593622",
+        "#796552",
+        "#8c7763",
+        "#7e6a56"
+      ],
+      "recolourOf": "torso-hood-navy"
+    },
+    {
+      "id": "torso-hood-cream-belt",
+      "slot": "torso",
+      "style": "taalei",
+      "from": "taalei-kit/ninja-master",
+      "users": [
+        "ninja-master"
+      ],
+      "tris": 940,
+      "colours": [
+        "#9c8672",
+        "#6e5a47",
+        "#8f7a66",
+        "#8c7764",
+        "#e4dbc4",
+        "#ddd3b9",
+        "#8a7561",
+        "#917b69",
+        "#7a6753",
+        "#7d6a56",
+        "#86705d",
+        "#ded5bb",
+        "#e0d7be",
+        "#957f6b",
+        "#dfd5bc",
+        "#846f5b",
+        "#937d69",
+        "#897461"
+      ],
+      "recolourOf": "torso-hood-navy"
+    },
+    {
+      "id": "torso-hood-navy",
       "slot": "torso",
       "style": "taalei",
       "from": "taalei-kit/ninja",
@@ -1796,128 +1518,13 @@
       ]
     },
     {
-      "id": "torso-ninja-master",
-      "slot": "torso",
-      "style": "taalei",
-      "from": "taalei-kit/ninja-master",
-      "users": [
-        "ninja-master"
-      ],
-      "tris": 940,
-      "colours": [
-        "#9c8672",
-        "#6e5a47",
-        "#8f7a66",
-        "#8c7764",
-        "#e4dbc4",
-        "#ddd3b9",
-        "#8a7561",
-        "#917b69",
-        "#7a6753",
-        "#7d6a56",
-        "#86705d",
-        "#ded5bb",
-        "#e0d7be",
-        "#957f6b",
-        "#dfd5bc",
-        "#846f5b",
-        "#937d69",
-        "#897461"
-      ],
-      "recolourOf": "torso-ninja"
-    },
-    {
-      "id": "torso-plain",
-      "slot": "torso",
-      "style": "plain",
-      "from": "torso-ninja",
-      "users": [],
-      "tris": 940,
-      "colours": [
-        "#967f6b",
-        "#6d5946",
-        "#86705d",
-        "#846e5b",
-        "#613c27",
-        "#563320",
-        "#816c58",
-        "#897461",
-        "#6e5b47",
-        "#725e4b",
-        "#7a6753",
-        "#583522",
-        "#5b3824",
-        "#8e7965",
-        "#593622",
-        "#796552",
-        "#8c7763",
-        "#7e6a56"
-      ],
-      "recolourOf": "torso-ninja"
-    },
-    {
-      "id": "torso-ranger",
-      "slot": "torso",
-      "style": "kay",
-      "from": "kay-adventurers/ranger",
-      "users": [
-        "ranger"
-      ],
-      "tris": 1184,
-      "colours": [
-        "#ae9681",
-        "#2f1407",
-        "#2a602c",
-        "#285d2d",
-        "#3a1d0e",
-        "#295f2c",
-        "#2c622e",
-        "#2b602c",
-        "#295d2c",
-        "#295e2d",
-        "#30662d",
-        "#35190b",
-        "#331709",
-        "#2c622c",
-        "#422413",
-        "#2d632e",
-        "#33180a",
-        "#361a0b",
-        "#2c622d",
-        "#275b2d",
-        "#24592c",
-        "#2b612b",
-        "#285c2d",
-        "#2a5f2c",
-        "#275c2d",
-        "#301508",
-        "#321709",
-        "#371b0c",
-        "#265a2c",
-        "#275b2b",
-        "#2e642c",
-        "#255b2c",
-        "#321609",
-        "#3c1f0f",
-        "#381c0d",
-        "#265b2c",
-        "#2b612d",
-        "#2f652b",
-        "#1d522a",
-        "#22572c",
-        "#1e502a",
-        "#2e632d",
-        "#3f2111",
-        "#34180a"
-      ]
-    },
-    {
-      "id": "torso-rogue",
+      "id": "torso-pouches-green",
       "slot": "torso",
       "style": "kay",
       "from": "kay-adventurers/rogue",
       "users": [
-        "rogue"
+        "rogue",
+        "rogue-hooded"
       ],
       "tris": 1156,
       "colours": [
@@ -2014,98 +1621,181 @@
       ]
     },
     {
-      "id": "torso-rogue-hooded",
+      "id": "torso-smock-red",
       "slot": "torso",
-      "style": "kay",
-      "from": "kay-adventurers/rogue-hooded",
+      "style": "taalei",
+      "from": "taalei-kit/shaman-mask",
       "users": [
-        "rogue-hooded"
+        "shaman-mask"
       ],
-      "tris": 1156,
+      "tris": 320,
       "colours": [
-        "#32662d",
-        "#2f1407",
-        "#1e502a",
-        "#623c28",
-        "#1e512a",
-        "#714932",
-        "#24592c",
-        "#255a2c",
-        "#20542a",
-        "#301507",
-        "#21572b",
-        "#1c4f29",
-        "#23582d",
-        "#1d502a",
-        "#23572b",
-        "#23582c",
-        "#2d632e",
-        "#1c4c28",
-        "#4b2b19",
-        "#35190b",
-        "#402212",
-        "#717d88",
-        "#482817",
-        "#4c2b1a",
-        "#452615",
-        "#623d28",
-        "#1d522a",
-        "#52301d",
-        "#3b1e0f",
-        "#381c0d",
-        "#34180a",
-        "#563320",
-        "#565e72",
-        "#1b4d28",
-        "#1d4d2a",
-        "#255b2c",
-        "#1d4f29",
-        "#1b4c28",
-        "#184927",
-        "#21562b",
-        "#1e5129",
-        "#194927",
-        "#502f1d",
-        "#1d512a",
-        "#1c4e28",
-        "#1e4f29",
-        "#2b602c",
-        "#603b27",
-        "#20532b",
-        "#4e2d1b",
-        "#563421",
-        "#4f596c",
-        "#6e7988",
-        "#5f6c7c",
-        "#535b6d",
-        "#667384",
-        "#5c6679",
-        "#697686",
-        "#778391",
-        "#6d7887",
-        "#5b6578",
-        "#265b2c",
-        "#2c622c",
-        "#1c4d29",
-        "#6a432d",
-        "#2e632d",
-        "#235a2c",
-        "#6d452f",
-        "#2b612b",
-        "#3a1d0e",
-        "#30652c",
-        "#2b612d",
-        "#265a2c",
-        "#1a4b29",
-        "#1e5229",
-        "#194b28",
-        "#5e3a26",
-        "#245a2c"
+        "#501f12",
+        "#833929",
+        "#813828",
+        "#7d3626",
+        "#763323",
+        "#723121",
+        "#6f2f20",
+        "#6a2d1e",
+        "#e4dcc5",
+        "#853a2a"
       ],
-      "recolourOf": "torso-rogue"
+      "recolourOf": "torso-smock-taupe"
     },
     {
-      "id": "torso-samurai",
+      "id": "torso-smock-taupe",
+      "slot": "torso",
+      "style": "taalei",
+      "from": "taalei-kit/shaman",
+      "users": [
+        "shaman"
+      ],
+      "tris": 320,
+      "colours": [
+        "#675442",
+        "#9c8774",
+        "#9c8672",
+        "#98836f",
+        "#937d6a",
+        "#8f7a66",
+        "#8c7764",
+        "#897461",
+        "#e4dcc5",
+        "#9e8974"
+      ]
+    },
+    {
+      "id": "torso-strap-buckle",
+      "slot": "torso",
+      "style": "kay",
+      "from": "kay-adventurers/barbarian",
+      "users": [
+        "barbarian"
+      ],
+      "tris": 1008,
+      "colours": [
+        "#764d35",
+        "#ae9681",
+        "#65513f",
+        "#2f1407",
+        "#816c58",
+        "#321609",
+        "#472716",
+        "#301507",
+        "#846e5b",
+        "#311608",
+        "#846f5b",
+        "#846f5c",
+        "#9f8a76",
+        "#897460",
+        "#321709",
+        "#957d6b",
+        "#34180a",
+        "#4b2b19",
+        "#897461",
+        "#301508",
+        "#a6917d",
+        "#6e5a47",
+        "#6d5a46",
+        "#6b5945",
+        "#675442",
+        "#695441",
+        "#331709",
+        "#6b5845",
+        "#705c4a",
+        "#482817",
+        "#836d5a",
+        "#66513f",
+        "#6d5946",
+        "#735f4b",
+        "#665240",
+        "#7d6a56",
+        "#7b6855",
+        "#6f5c48",
+        "#6a5744",
+        "#685340",
+        "#6a5644",
+        "#7a6753"
+      ]
+    },
+    {
+      "id": "torso-tunic-ragged",
+      "slot": "torso",
+      "style": "kay",
+      "from": "kay-adventurers/ranger",
+      "users": [
+        "ranger"
+      ],
+      "tris": 1184,
+      "colours": [
+        "#ae9681",
+        "#2f1407",
+        "#2a602c",
+        "#285d2d",
+        "#3a1d0e",
+        "#295f2c",
+        "#2c622e",
+        "#2b602c",
+        "#295d2c",
+        "#295e2d",
+        "#30662d",
+        "#35190b",
+        "#331709",
+        "#2c622c",
+        "#422413",
+        "#2d632e",
+        "#33180a",
+        "#361a0b",
+        "#2c622d",
+        "#275b2d",
+        "#24592c",
+        "#2b612b",
+        "#285c2d",
+        "#2a5f2c",
+        "#275c2d",
+        "#301508",
+        "#321709",
+        "#371b0c",
+        "#265a2c",
+        "#275b2b",
+        "#2e642c",
+        "#255b2c",
+        "#321609",
+        "#3c1f0f",
+        "#381c0d",
+        "#265b2c",
+        "#2b612d",
+        "#2f652b",
+        "#1d522a",
+        "#22572c",
+        "#1e502a",
+        "#2e632d",
+        "#3f2111",
+        "#34180a"
+      ]
+    },
+    {
+      "id": "torso-vest-green",
+      "slot": "torso",
+      "style": "taalei",
+      "from": "taalei-kit/guardian",
+      "users": [
+        "guardian"
+      ],
+      "tris": 300,
+      "colours": [
+        "#6a882c",
+        "#476f21",
+        "#66852a",
+        "#618329",
+        "#5d7f28",
+        "#597b26",
+        "#446a20"
+      ]
+    },
+    {
+      "id": "torso-wrap-red",
       "slot": "torso",
       "style": "taalei",
       "from": "taalei-kit/samurai",
@@ -2138,74 +1828,7 @@
       ]
     },
     {
-      "id": "torso-shaman",
-      "slot": "torso",
-      "style": "taalei",
-      "from": "taalei-kit/shaman",
-      "users": [
-        "shaman"
-      ],
-      "tris": 320,
-      "colours": [
-        "#675442",
-        "#9c8774",
-        "#9c8672",
-        "#98836f",
-        "#937d6a",
-        "#8f7a66",
-        "#8c7764",
-        "#897461",
-        "#e4dcc5",
-        "#9e8974"
-      ]
-    },
-    {
-      "id": "torso-shaman-mask",
-      "slot": "torso",
-      "style": "taalei",
-      "from": "taalei-kit/shaman-mask",
-      "users": [
-        "shaman-mask"
-      ],
-      "tris": 320,
-      "colours": [
-        "#501f12",
-        "#833929",
-        "#813828",
-        "#7d3626",
-        "#763323",
-        "#723121",
-        "#6f2f20",
-        "#6a2d1e",
-        "#e4dcc5",
-        "#853a2a"
-      ],
-      "recolourOf": "torso-shaman"
-    },
-    {
-      "id": "chest-barbarian",
-      "slot": "chest",
-      "style": "kay",
-      "from": "kay-adventurers/barbarian",
-      "users": [
-        "barbarian"
-      ],
-      "tris": 832,
-      "colours": [
-        "#65513f",
-        "#764d35",
-        "#ae9681",
-        "#6b5945",
-        "#6e5a47",
-        "#6d5946",
-        "#6a5644",
-        "#6a5744",
-        "#6a5542",
-        "#6b5845"
-      ]
-    },
-    {
-      "id": "chest-guardian",
+      "id": "chest-band-navy",
       "slot": "chest",
       "style": "taalei",
       "from": "taalei-kit/guardian",
@@ -2229,7 +1852,7 @@
       ]
     },
     {
-      "id": "chest-rogue",
+      "id": "chest-bandolier",
       "slot": "chest",
       "style": "kay",
       "from": "kay-adventurers/rogue",
@@ -2293,7 +1916,7 @@
       ]
     },
     {
-      "id": "chest-rogue-hooded",
+      "id": "chest-capelet",
       "slot": "chest",
       "style": "kay",
       "from": "kay-adventurers/rogue-hooded",
@@ -2368,7 +1991,29 @@
       ]
     },
     {
-      "id": "chest-samurai",
+      "id": "chest-pelt",
+      "slot": "chest",
+      "style": "kay",
+      "from": "kay-adventurers/barbarian",
+      "users": [
+        "barbarian"
+      ],
+      "tris": 832,
+      "colours": [
+        "#65513f",
+        "#764d35",
+        "#ae9681",
+        "#6b5945",
+        "#6e5a47",
+        "#6d5946",
+        "#6a5644",
+        "#6a5744",
+        "#6a5542",
+        "#6b5845"
+      ]
+    },
+    {
+      "id": "chest-plates",
       "slot": "chest",
       "style": "taalei",
       "from": "taalei-kit/samurai",
@@ -2383,24 +2028,7 @@
       ]
     },
     {
-      "id": "chest-shaman",
-      "slot": "chest",
-      "style": "taalei",
-      "from": "taalei-kit/shaman",
-      "users": [
-        "shaman"
-      ],
-      "tris": 692,
-      "colours": [
-        "#e8e1cc",
-        "#0e72af",
-        "#5c2517",
-        "#8b3d2d",
-        "#783424"
-      ]
-    },
-    {
-      "id": "chest-shaman-mask",
+      "id": "chest-tusks-bone",
       "slot": "chest",
       "style": "taalei",
       "from": "taalei-kit/shaman-mask",
@@ -2418,319 +2046,24 @@
       ]
     },
     {
-      "id": "waist-guardian",
-      "slot": "waist",
+      "id": "chest-tusks-red",
+      "slot": "chest",
       "style": "taalei",
-      "from": "taalei-kit/guardian",
+      "from": "taalei-kit/shaman",
       "users": [
-        "guardian"
+        "shaman"
       ],
-      "tris": 1000,
+      "tris": 692,
       "colours": [
-        "#484a56",
-        "#879e37",
-        "#476f21",
-        "#7c9633",
-        "#859d36",
-        "#829b34",
-        "#363846",
-        "#819a35",
-        "#265a2c",
-        "#759131",
-        "#6e8c2e",
-        "#21552a",
-        "#21572b",
-        "#1d512a",
-        "#1a4b29",
-        "#446a20",
-        "#1c4c28",
-        "#174627"
+        "#e8e1cc",
+        "#0e72af",
+        "#5c2517",
+        "#8b3d2d",
+        "#783424"
       ]
     },
     {
-      "id": "waist-knight",
-      "slot": "waist",
-      "style": "kay",
-      "from": "kay-adventurers/knight",
-      "users": [
-        "knight"
-      ],
-      "tris": 252,
-      "colours": [
-        "#717d88",
-        "#7b8794",
-        "#667383",
-        "#5a6478",
-        "#6f7b88",
-        "#677484",
-        "#687587",
-        "#8b949f",
-        "#737f8a",
-        "#697686",
-        "#737d8a",
-        "#768290",
-        "#6a7886",
-        "#6e7988",
-        "#89939f",
-        "#87929e",
-        "#778391",
-        "#657281",
-        "#5c697b",
-        "#7d8995",
-        "#7a8491",
-        "#76818b",
-        "#616e7d",
-        "#667384",
-        "#74808c",
-        "#77818f",
-        "#6d7887",
-        "#5d6a7a",
-        "#606d7c",
-        "#828d99",
-        "#7f8c98",
-        "#7a8693",
-        "#848f99",
-        "#6c7787",
-        "#5c6679"
-      ]
-    },
-    {
-      "id": "waist-mage",
-      "slot": "waist",
-      "style": "kay",
-      "from": "kay-adventurers/mage",
-      "users": [
-        "mage"
-      ],
-      "tris": 252,
-      "colours": [
-        "#717d88",
-        "#7b8794",
-        "#697686",
-        "#5a6478",
-        "#667383",
-        "#687587",
-        "#8b949f",
-        "#707c89",
-        "#737f8a",
-        "#6e7988",
-        "#77818f",
-        "#788491",
-        "#89939f",
-        "#6a7886",
-        "#87929e",
-        "#677484",
-        "#657281",
-        "#76818b",
-        "#7a8693",
-        "#747e8b",
-        "#737d8a",
-        "#768290",
-        "#5c6b7b",
-        "#6f7b88",
-        "#626f7e",
-        "#667384",
-        "#6d7986",
-        "#6d7887",
-        "#616e7b",
-        "#848f99",
-        "#5b687a",
-        "#7f8c98",
-        "#7e8896",
-        "#778391",
-        "#85909b",
-        "#5c6679"
-      ]
-    },
-    {
-      "id": "waist-ranger",
-      "slot": "waist",
-      "style": "kay",
-      "from": "kay-adventurers/ranger",
-      "users": [
-        "ranger"
-      ],
-      "tris": 2332,
-      "colours": [
-        "#adb4b9",
-        "#2f1407",
-        "#63707f",
-        "#34180a",
-        "#abb3b7",
-        "#3d2010",
-        "#a4adb3",
-        "#3b1e0f",
-        "#838e99",
-        "#3e2011",
-        "#3a1d0e",
-        "#3f2111",
-        "#472716",
-        "#371b0c",
-        "#acb4b8",
-        "#371a0c",
-        "#391c0d",
-        "#33180a",
-        "#381b0d",
-        "#35190b",
-        "#3c1f0f",
-        "#402212",
-        "#311608",
-        "#9ea7af",
-        "#85909d",
-        "#a2abb1",
-        "#959fa9",
-        "#321709",
-        "#3d1f10",
-        "#482817",
-        "#4b2a19",
-        "#381c0d",
-        "#422413",
-        "#a6aeb4",
-        "#7b8794",
-        "#9da6ae",
-        "#949da7",
-        "#8b949f",
-        "#8c96a0",
-        "#412313",
-        "#472717",
-        "#432414",
-        "#442515",
-        "#361a0b",
-        "#949ca4",
-        "#331709",
-        "#a0a9b1",
-        "#432514",
-        "#492918",
-        "#462616",
-        "#4c2b1a",
-        "#7d8995",
-        "#301507",
-        "#959ea8",
-        "#aab2b7",
-        "#919ba3",
-        "#96a0a8",
-        "#a4adb4",
-        "#a7afb5",
-        "#9da5ae",
-        "#8f98a2",
-        "#98a2ab",
-        "#9ca5ae",
-        "#8d97a1",
-        "#87929d",
-        "#4d2c1b",
-        "#4e2d1b",
-        "#452615",
-        "#422313",
-        "#321609",
-        "#301508",
-        "#9fa8b0",
-        "#85909b",
-        "#86919c",
-        "#89939f"
-      ]
-    },
-    {
-      "id": "waist-rogue",
-      "slot": "waist",
-      "style": "kay",
-      "from": "kay-adventurers/rogue",
-      "users": [
-        "rogue"
-      ],
-      "tris": 252,
-      "colours": [
-        "#717d88",
-        "#7b8794",
-        "#697686",
-        "#5a6478",
-        "#677484",
-        "#667383",
-        "#8b949f",
-        "#77818f",
-        "#737f8a",
-        "#737d8a",
-        "#6e7988",
-        "#6a7886",
-        "#89939f",
-        "#87929e",
-        "#788491",
-        "#657281",
-        "#768290",
-        "#7d8995",
-        "#5d6a7a",
-        "#6f7b88",
-        "#616e7b",
-        "#667384",
-        "#74808c",
-        "#6d7986",
-        "#707c89",
-        "#6d7887",
-        "#5b687a",
-        "#838e99",
-        "#7f8c98",
-        "#5f6c7c",
-        "#7a8693",
-        "#85909b",
-        "#778391",
-        "#6c7787",
-        "#606d7c"
-      ]
-    },
-    {
-      "id": "waist-rogue-hooded",
-      "slot": "waist",
-      "style": "kay",
-      "from": "kay-adventurers/rogue-hooded",
-      "users": [
-        "rogue-hooded"
-      ],
-      "tris": 252,
-      "colours": [
-        "#697686",
-        "#74808c",
-        "#7b8794",
-        "#717d88",
-        "#677484",
-        "#657281",
-        "#87929d",
-        "#6e7988",
-        "#6d7887",
-        "#8b949f",
-        "#838e99",
-        "#616e7b",
-        "#5a6478",
-        "#7d8995",
-        "#6d7986",
-        "#616e7d",
-        "#788491",
-        "#7a8693",
-        "#7e8a98",
-        "#687587",
-        "#747e8b",
-        "#737f8a",
-        "#778391",
-        "#667384",
-        "#667383",
-        "#76818b"
-      ]
-    },
-    {
-      "id": "waist-samurai",
-      "slot": "waist",
-      "style": "taalei",
-      "from": "taalei-kit/samurai",
-      "users": [
-        "samurai",
-        "samurai-elder"
-      ],
-      "tris": 240,
-      "colours": [
-        "#723121",
-        "#984233"
-      ]
-    },
-    {
-      "id": "waist-shaman",
+      "id": "waist-belt-charms",
       "slot": "waist",
       "style": "taalei",
       "from": "taalei-kit/shaman",
@@ -2748,7 +2081,7 @@
       ]
     },
     {
-      "id": "waist-shaman-mask",
+      "id": "waist-belt-feathers",
       "slot": "waist",
       "style": "taalei",
       "from": "taalei-kit/shaman-mask",
@@ -2871,61 +2204,418 @@
       ]
     },
     {
-      "id": "arms-barbarian",
-      "slot": "arms",
+      "id": "waist-belt-pouches",
+      "slot": "waist",
       "style": "kay",
-      "from": "kay-adventurers/barbarian",
+      "from": "kay-adventurers/ranger",
       "users": [
-        "barbarian"
+        "ranger"
       ],
-      "tris": 1404,
+      "tris": 2332,
       "colours": [
-        "#b58151",
-        "#dfbb8a",
-        "#764d35",
-        "#704831",
-        "#6b442e",
-        "#462616",
-        "#69422d",
-        "#422413",
-        "#55321f",
-        "#623d28",
-        "#492918",
-        "#472717",
-        "#66402b",
-        "#3f2111",
-        "#603b27",
-        "#4b2b19",
-        "#4a2918",
-        "#6e4630",
-        "#754c34",
-        "#563320",
-        "#633e29",
-        "#633d29",
-        "#4f2d1b",
-        "#6c452f",
-        "#6d462f",
-        "#432514",
-        "#502f1d",
-        "#583522",
-        "#5c3824",
-        "#482817",
-        "#3d1f10",
-        "#412313",
+        "#adb4b9",
+        "#2f1407",
+        "#63707f",
+        "#34180a",
+        "#abb3b7",
         "#3d2010",
-        "#6e4730",
-        "#744b34",
-        "#6f4731",
-        "#6a432d",
-        "#4f2e1c",
-        "#5e3a26",
-        "#54321f",
-        "#573421",
-        "#563421"
+        "#a4adb3",
+        "#3b1e0f",
+        "#838e99",
+        "#3e2011",
+        "#3a1d0e",
+        "#3f2111",
+        "#472716",
+        "#371b0c",
+        "#acb4b8",
+        "#371a0c",
+        "#391c0d",
+        "#33180a",
+        "#381b0d",
+        "#35190b",
+        "#3c1f0f",
+        "#402212",
+        "#311608",
+        "#9ea7af",
+        "#85909d",
+        "#a2abb1",
+        "#959fa9",
+        "#321709",
+        "#3d1f10",
+        "#482817",
+        "#4b2a19",
+        "#381c0d",
+        "#422413",
+        "#a6aeb4",
+        "#7b8794",
+        "#9da6ae",
+        "#949da7",
+        "#8b949f",
+        "#8c96a0",
+        "#412313",
+        "#472717",
+        "#432414",
+        "#442515",
+        "#361a0b",
+        "#949ca4",
+        "#331709",
+        "#a0a9b1",
+        "#432514",
+        "#492918",
+        "#462616",
+        "#4c2b1a",
+        "#7d8995",
+        "#301507",
+        "#959ea8",
+        "#aab2b7",
+        "#919ba3",
+        "#96a0a8",
+        "#a4adb4",
+        "#a7afb5",
+        "#9da5ae",
+        "#8f98a2",
+        "#98a2ab",
+        "#9ca5ae",
+        "#8d97a1",
+        "#87929d",
+        "#4d2c1b",
+        "#4e2d1b",
+        "#452615",
+        "#422313",
+        "#321609",
+        "#301508",
+        "#9fa8b0",
+        "#85909b",
+        "#86919c",
+        "#89939f"
       ]
     },
     {
-      "id": "arms-guardian",
+      "id": "waist-buckle",
+      "slot": "waist",
+      "style": "kay",
+      "from": "kay-adventurers/rogue",
+      "users": [
+        "rogue",
+        "knight",
+        "rogue-hooded"
+      ],
+      "tris": 252,
+      "colours": [
+        "#717d88",
+        "#7b8794",
+        "#697686",
+        "#5a6478",
+        "#677484",
+        "#667383",
+        "#8b949f",
+        "#77818f",
+        "#737f8a",
+        "#737d8a",
+        "#6e7988",
+        "#6a7886",
+        "#89939f",
+        "#87929e",
+        "#788491",
+        "#657281",
+        "#768290",
+        "#7d8995",
+        "#5d6a7a",
+        "#6f7b88",
+        "#616e7b",
+        "#667384",
+        "#74808c",
+        "#6d7986",
+        "#707c89",
+        "#6d7887",
+        "#5b687a",
+        "#838e99",
+        "#7f8c98",
+        "#5f6c7c",
+        "#7a8693",
+        "#85909b",
+        "#778391",
+        "#6c7787",
+        "#606d7c"
+      ]
+    },
+    {
+      "id": "waist-buckle-high",
+      "slot": "waist",
+      "style": "kay",
+      "from": "kay-adventurers/mage",
+      "users": [
+        "mage"
+      ],
+      "tris": 252,
+      "colours": [
+        "#717d88",
+        "#7b8794",
+        "#697686",
+        "#5a6478",
+        "#667383",
+        "#687587",
+        "#8b949f",
+        "#707c89",
+        "#737f8a",
+        "#6e7988",
+        "#77818f",
+        "#788491",
+        "#89939f",
+        "#6a7886",
+        "#87929e",
+        "#677484",
+        "#657281",
+        "#76818b",
+        "#7a8693",
+        "#747e8b",
+        "#737d8a",
+        "#768290",
+        "#5c6b7b",
+        "#6f7b88",
+        "#626f7e",
+        "#667384",
+        "#6d7986",
+        "#6d7887",
+        "#616e7b",
+        "#848f99",
+        "#5b687a",
+        "#7f8c98",
+        "#7e8896",
+        "#778391",
+        "#85909b",
+        "#5c6679"
+      ]
+    },
+    {
+      "id": "waist-skirt-red",
+      "slot": "waist",
+      "style": "taalei",
+      "from": "taalei-kit/samurai",
+      "users": [
+        "samurai",
+        "samurai-elder"
+      ],
+      "tris": 240,
+      "colours": [
+        "#723121",
+        "#984233"
+      ]
+    },
+    {
+      "id": "waist-tabard",
+      "slot": "waist",
+      "style": "taalei",
+      "from": "taalei-kit/guardian",
+      "users": [
+        "guardian"
+      ],
+      "tris": 1000,
+      "colours": [
+        "#484a56",
+        "#879e37",
+        "#476f21",
+        "#7c9633",
+        "#859d36",
+        "#829b34",
+        "#363846",
+        "#819a35",
+        "#265a2c",
+        "#759131",
+        "#6e8c2e",
+        "#21552a",
+        "#21572b",
+        "#1d512a",
+        "#1a4b29",
+        "#446a20",
+        "#1c4c28",
+        "#174627"
+      ]
+    },
+    {
+      "id": "arms-bracers-green",
+      "slot": "arms",
+      "style": "kay",
+      "from": "kay-adventurers/rogue",
+      "users": [
+        "rogue",
+        "rogue-hooded"
+      ],
+      "tris": 1576,
+      "colours": [
+        "#2f1407",
+        "#32662d",
+        "#764d35",
+        "#31672c",
+        "#402212",
+        "#331709",
+        "#3d2010",
+        "#371a0c",
+        "#422313",
+        "#3b1e0f",
+        "#2b602c",
+        "#35190b",
+        "#31662c",
+        "#30652d",
+        "#3d1f10",
+        "#31662d",
+        "#34180a",
+        "#295e2d",
+        "#2c622e",
+        "#371b0c",
+        "#412313",
+        "#2e632d",
+        "#275c2d",
+        "#361a0b",
+        "#3e2011",
+        "#381b0d",
+        "#381c0d",
+        "#32662b",
+        "#30662d",
+        "#8f98a2",
+        "#a6aeb4",
+        "#9fa8b0",
+        "#285d2d",
+        "#2a602c",
+        "#2d632d",
+        "#295d2c",
+        "#275b2d",
+        "#3a1d0e",
+        "#33180a",
+        "#432514",
+        "#301508",
+        "#321709",
+        "#959fa9",
+        "#8d97a1",
+        "#abb3b7",
+        "#a9b1b7",
+        "#96a0a8",
+        "#a4adb3",
+        "#919ba3",
+        "#3f2111",
+        "#391c0d",
+        "#2c622d",
+        "#2b612c",
+        "#32662c",
+        "#265b2c",
+        "#285c2d",
+        "#442515",
+        "#311608",
+        "#432414",
+        "#3c1f0f",
+        "#8f99a2"
+      ]
+    },
+    {
+      "id": "arms-bracers-tan",
+      "slot": "arms",
+      "style": "kay",
+      "from": "kay-adventurers/ranger",
+      "users": [
+        "ranger"
+      ],
+      "tris": 1640,
+      "colours": [
+        "#ae9681",
+        "#dfbb8a",
+        "#2f1407",
+        "#65513f",
+        "#301508",
+        "#422413",
+        "#33180a",
+        "#adb4b9",
+        "#695643",
+        "#3a1d0e",
+        "#6e5a47",
+        "#371b0c",
+        "#311608",
+        "#301507",
+        "#321609",
+        "#502f1d",
+        "#3f2111",
+        "#381c0d",
+        "#331709",
+        "#3d1f10",
+        "#6a5744",
+        "#685340",
+        "#695441",
+        "#6d5946",
+        "#422313",
+        "#391c0d",
+        "#381b0d",
+        "#4e2d1b",
+        "#321709",
+        "#4a2a19",
+        "#452615",
+        "#482817",
+        "#9ba4ad",
+        "#361a0b",
+        "#735f4b",
+        "#6f5c48",
+        "#4a2918",
+        "#4b2a19",
+        "#34180a",
+        "#371a0c",
+        "#949da7",
+        "#9da6ae",
+        "#a4adb4",
+        "#a6aeb4",
+        "#98a1a9",
+        "#35190b",
+        "#402212",
+        "#3b1e0f",
+        "#a8b0b6",
+        "#acb4b8",
+        "#432414",
+        "#715d49"
+      ]
+    },
+    {
+      "id": "arms-guards-red",
+      "slot": "arms",
+      "style": "taalei",
+      "from": "taalei-kit/samurai",
+      "users": [
+        "samurai",
+        "samurai-elder"
+      ],
+      "tris": 1080,
+      "colours": [
+        "#974233",
+        "#e0bc8b",
+        "#525664",
+        "#ddb888",
+        "#9f4536",
+        "#242734",
+        "#383b4a",
+        "#3f424f",
+        "#743222",
+        "#484a59",
+        "#333544",
+        "#464856",
+        "#a24737",
+        "#282a37",
+        "#363847",
+        "#8b3d2d",
+        "#883b2b",
+        "#934031",
+        "#dbb585",
+        "#903f2f",
+        "#2f333f",
+        "#434653",
+        "#84392a",
+        "#7c3626",
+        "#2b303d",
+        "#2a2d39",
+        "#4d4f5e",
+        "#3b3f4c",
+        "#783424",
+        "#4f5261",
+        "#803728"
+      ]
+    },
+    {
+      "id": "arms-sleeves-green",
       "slot": "arms",
       "style": "taalei",
       "from": "taalei-kit/guardian",
@@ -2951,7 +2641,124 @@
       ]
     },
     {
-      "id": "arms-knight",
+      "id": "arms-sleeves-navy",
+      "slot": "arms",
+      "style": "taalei",
+      "from": "taalei-kit/ninja",
+      "users": [
+        "ninja"
+      ],
+      "tris": 936,
+      "colours": [
+        "#4e5160",
+        "#e0bc8b",
+        "#444753",
+        "#ddb888",
+        "#2b303b",
+        "#373a48",
+        "#3a3e4b",
+        "#3f424e",
+        "#353745",
+        "#3e404e",
+        "#2e313d",
+        "#363846",
+        "#dbb585",
+        "#333544",
+        "#3b3f4c",
+        "#313441",
+        "#303340",
+        "#414450",
+        "#383b4a",
+        "#424552"
+      ],
+      "recolourOf": "arms-sleeves-navy-cuff"
+    },
+    {
+      "id": "arms-sleeves-navy-cuff",
+      "slot": "arms",
+      "style": "kay",
+      "from": "kay-adventurers/mage",
+      "users": [
+        "mage"
+      ],
+      "tris": 936,
+      "colours": [
+        "#abb3b7",
+        "#e0bc8b",
+        "#525664",
+        "#252734",
+        "#ddb888",
+        "#4d515f",
+        "#3b3f4d",
+        "#dab686",
+        "#373a48",
+        "#434755",
+        "#a4adb3",
+        "#262935",
+        "#343745",
+        "#a4adb4",
+        "#444754",
+        "#4e515f",
+        "#a8b1b6",
+        "#ddb989",
+        "#363a46",
+        "#3c3f4d",
+        "#4c505d",
+        "#a8b0b6",
+        "#363847",
+        "#deba8a",
+        "#383a47",
+        "#262834",
+        "#525563",
+        "#3b3f4a",
+        "#8f99a2",
+        "#3b3f4c",
+        "#434653",
+        "#aab2b7",
+        "#9fa8b0",
+        "#dfbc8b",
+        "#dbb786",
+        "#dfbb8a",
+        "#464958",
+        "#2e323d",
+        "#2b303b",
+        "#2c2f3b",
+        "#454756",
+        "#242734",
+        "#959ea8",
+        "#4e5160",
+        "#383b4a",
+        "#2f333f",
+        "#313441",
+        "#505360",
+        "#4f5160",
+        "#dbb685",
+        "#3a3d49",
+        "#3e404e",
+        "#98a1a9",
+        "#454856",
+        "#353845",
+        "#dcb887",
+        "#424552",
+        "#353846",
+        "#4f5261",
+        "#9da5ae",
+        "#8e97a2",
+        "#3b3e4b",
+        "#4a4c5a",
+        "#2a2d39",
+        "#87929d",
+        "#9ca5ae",
+        "#292c39",
+        "#2c313d",
+        "#7f8c98",
+        "#404250",
+        "#98a2ab",
+        "#97a1aa"
+      ]
+    },
+    {
+      "id": "arms-sleeves-steel",
       "slot": "arms",
       "style": "kay",
       "from": "kay-adventurers/knight",
@@ -3039,168 +2846,10 @@
       ]
     },
     {
-      "id": "arms-mage",
-      "slot": "arms",
-      "style": "kay",
-      "from": "kay-adventurers/mage",
-      "users": [
-        "mage"
-      ],
-      "tris": 936,
-      "colours": [
-        "#abb3b7",
-        "#e0bc8b",
-        "#525664",
-        "#252734",
-        "#ddb888",
-        "#4d515f",
-        "#3b3f4d",
-        "#dab686",
-        "#373a48",
-        "#434755",
-        "#a4adb3",
-        "#262935",
-        "#343745",
-        "#a4adb4",
-        "#444754",
-        "#4e515f",
-        "#a8b1b6",
-        "#ddb989",
-        "#363a46",
-        "#3c3f4d",
-        "#4c505d",
-        "#a8b0b6",
-        "#363847",
-        "#deba8a",
-        "#383a47",
-        "#262834",
-        "#525563",
-        "#3b3f4a",
-        "#8f99a2",
-        "#3b3f4c",
-        "#434653",
-        "#aab2b7",
-        "#9fa8b0",
-        "#dfbc8b",
-        "#dbb786",
-        "#dfbb8a",
-        "#464958",
-        "#2e323d",
-        "#2b303b",
-        "#2c2f3b",
-        "#454756",
-        "#242734",
-        "#959ea8",
-        "#4e5160",
-        "#383b4a",
-        "#2f333f",
-        "#313441",
-        "#505360",
-        "#4f5160",
-        "#dbb685",
-        "#3a3d49",
-        "#3e404e",
-        "#98a1a9",
-        "#454856",
-        "#353845",
-        "#dcb887",
-        "#424552",
-        "#353846",
-        "#4f5261",
-        "#9da5ae",
-        "#8e97a2",
-        "#3b3e4b",
-        "#4a4c5a",
-        "#2a2d39",
-        "#87929d",
-        "#9ca5ae",
-        "#292c39",
-        "#2c313d",
-        "#7f8c98",
-        "#404250",
-        "#98a2ab",
-        "#97a1aa"
-      ]
-    },
-    {
-      "id": "arms-ninja",
-      "slot": "arms",
-      "style": "taalei",
-      "from": "taalei-kit/ninja",
-      "users": [
-        "ninja"
-      ],
-      "tris": 936,
-      "colours": [
-        "#4e5160",
-        "#e0bc8b",
-        "#444753",
-        "#ddb888",
-        "#2b303b",
-        "#373a48",
-        "#3a3e4b",
-        "#3f424e",
-        "#353745",
-        "#3e404e",
-        "#2e313d",
-        "#363846",
-        "#dbb585",
-        "#333544",
-        "#3b3f4c",
-        "#313441",
-        "#303340",
-        "#414450",
-        "#383b4a",
-        "#424552"
-      ],
-      "recolourOf": "arms-mage"
-    },
-    {
-      "id": "arms-ninja-master",
-      "slot": "arms",
-      "style": "taalei",
-      "from": "taalei-kit/ninja-master",
-      "users": [
-        "ninja-master"
-      ],
-      "tris": 936,
-      "colours": [
-        "#e2d9c1",
-        "#e0bc8b",
-        "#8f7967",
-        "#ddb888",
-        "#735f4b",
-        "#806b57",
-        "#846f5b",
-        "#8a7562",
-        "#7b6854",
-        "#88735f",
-        "#74604d",
-        "#7d6a56",
-        "#daceb3",
-        "#d7caae",
-        "#dfd6bc",
-        "#dbb585",
-        "#dcd2b7",
-        "#7a6653",
-        "#86705d",
-        "#d4c6a9",
-        "#cfbe9f",
-        "#786451",
-        "#766250",
-        "#8c7763",
-        "#836d5a",
-        "#ccba9a",
-        "#8e7965",
-        "#d2c2a4"
-      ],
-      "recolourOf": "arms-mage"
-    },
-    {
-      "id": "arms-plain",
+      "id": "arms-sleeves-taupe",
       "slot": "arms",
       "style": "plain",
-      "from": "arms-mage",
+      "from": "arms-sleeves-navy-cuff",
       "users": [],
       "tris": 936,
       "colours": [
@@ -3276,263 +2925,51 @@
         "#665648",
         "#655648"
       ],
-      "recolourOf": "arms-mage"
+      "recolourOf": "arms-sleeves-navy-cuff"
     },
     {
-      "id": "arms-ranger",
-      "slot": "arms",
-      "style": "kay",
-      "from": "kay-adventurers/ranger",
-      "users": [
-        "ranger"
-      ],
-      "tris": 1640,
-      "colours": [
-        "#ae9681",
-        "#dfbb8a",
-        "#2f1407",
-        "#65513f",
-        "#301508",
-        "#422413",
-        "#33180a",
-        "#adb4b9",
-        "#695643",
-        "#3a1d0e",
-        "#6e5a47",
-        "#371b0c",
-        "#311608",
-        "#301507",
-        "#321609",
-        "#502f1d",
-        "#3f2111",
-        "#381c0d",
-        "#331709",
-        "#3d1f10",
-        "#6a5744",
-        "#685340",
-        "#695441",
-        "#6d5946",
-        "#422313",
-        "#391c0d",
-        "#381b0d",
-        "#4e2d1b",
-        "#321709",
-        "#4a2a19",
-        "#452615",
-        "#482817",
-        "#9ba4ad",
-        "#361a0b",
-        "#735f4b",
-        "#6f5c48",
-        "#4a2918",
-        "#4b2a19",
-        "#34180a",
-        "#371a0c",
-        "#949da7",
-        "#9da6ae",
-        "#a4adb4",
-        "#a6aeb4",
-        "#98a1a9",
-        "#35190b",
-        "#402212",
-        "#3b1e0f",
-        "#a8b0b6",
-        "#acb4b8",
-        "#432414",
-        "#715d49"
-      ]
-    },
-    {
-      "id": "arms-rogue",
-      "slot": "arms",
-      "style": "kay",
-      "from": "kay-adventurers/rogue",
-      "users": [
-        "rogue"
-      ],
-      "tris": 1576,
-      "colours": [
-        "#2f1407",
-        "#32662d",
-        "#764d35",
-        "#31672c",
-        "#402212",
-        "#331709",
-        "#3d2010",
-        "#371a0c",
-        "#422313",
-        "#3b1e0f",
-        "#2b602c",
-        "#35190b",
-        "#31662c",
-        "#30652d",
-        "#3d1f10",
-        "#31662d",
-        "#34180a",
-        "#295e2d",
-        "#2c622e",
-        "#371b0c",
-        "#412313",
-        "#2e632d",
-        "#275c2d",
-        "#361a0b",
-        "#3e2011",
-        "#381b0d",
-        "#381c0d",
-        "#32662b",
-        "#30662d",
-        "#8f98a2",
-        "#a6aeb4",
-        "#9fa8b0",
-        "#285d2d",
-        "#2a602c",
-        "#2d632d",
-        "#295d2c",
-        "#275b2d",
-        "#3a1d0e",
-        "#33180a",
-        "#432514",
-        "#301508",
-        "#321709",
-        "#959fa9",
-        "#8d97a1",
-        "#abb3b7",
-        "#a9b1b7",
-        "#96a0a8",
-        "#a4adb3",
-        "#919ba3",
-        "#3f2111",
-        "#391c0d",
-        "#2c622d",
-        "#2b612c",
-        "#32662c",
-        "#265b2c",
-        "#285c2d",
-        "#442515",
-        "#311608",
-        "#432414",
-        "#3c1f0f",
-        "#8f99a2"
-      ]
-    },
-    {
-      "id": "arms-rogue-hooded",
-      "slot": "arms",
-      "style": "kay",
-      "from": "kay-adventurers/rogue-hooded",
-      "users": [
-        "rogue-hooded"
-      ],
-      "tris": 1576,
-      "colours": [
-        "#2f1407",
-        "#32662d",
-        "#764d35",
-        "#31672c",
-        "#321609",
-        "#34180a",
-        "#33180a",
-        "#422413",
-        "#52301e",
-        "#3f2111",
-        "#35190b",
-        "#2b602c",
-        "#3d2010",
-        "#402212",
-        "#321709",
-        "#31662c",
-        "#30652d",
-        "#3b1e0f",
-        "#371a0c",
-        "#3a1d0e",
-        "#3c1f0f",
-        "#311608",
-        "#295e2d",
-        "#285d2d",
-        "#2d632d",
-        "#31662d",
-        "#32662c",
-        "#8e97a2",
-        "#2c622e",
-        "#275c2d",
-        "#361a0b",
-        "#3d1f10",
-        "#381c0d",
-        "#32662b",
-        "#583521",
-        "#a0a9b1",
-        "#422313",
-        "#3e2011",
-        "#2a602c",
-        "#265b2c",
-        "#2d632e",
-        "#381b0d",
-        "#2f652b",
-        "#96a0a8",
-        "#98a2ab",
-        "#a8b1b6",
-        "#9ea7af",
-        "#97a1aa",
-        "#a4adb3",
-        "#949ca4",
-        "#2b612c",
-        "#275b2d",
-        "#295d2c",
-        "#412313",
-        "#30662d",
-        "#2e632d",
-        "#8f99a2",
-        "#9da6ae",
-        "#4b2b19"
-      ],
-      "recolourOf": "arms-rogue"
-    },
-    {
-      "id": "arms-samurai",
+      "id": "arms-sleeves-taupe-cuff",
       "slot": "arms",
       "style": "taalei",
-      "from": "taalei-kit/samurai",
+      "from": "taalei-kit/ninja-master",
       "users": [
-        "samurai",
-        "samurai-elder"
+        "ninja-master"
       ],
-      "tris": 1080,
+      "tris": 936,
       "colours": [
-        "#974233",
+        "#e2d9c1",
         "#e0bc8b",
-        "#525664",
+        "#8f7967",
         "#ddb888",
-        "#9f4536",
-        "#242734",
-        "#383b4a",
-        "#3f424f",
-        "#743222",
-        "#484a59",
-        "#333544",
-        "#464856",
-        "#a24737",
-        "#282a37",
-        "#363847",
-        "#8b3d2d",
-        "#883b2b",
-        "#934031",
+        "#735f4b",
+        "#806b57",
+        "#846f5b",
+        "#8a7562",
+        "#7b6854",
+        "#88735f",
+        "#74604d",
+        "#7d6a56",
+        "#daceb3",
+        "#d7caae",
+        "#dfd6bc",
         "#dbb585",
-        "#903f2f",
-        "#2f333f",
-        "#434653",
-        "#84392a",
-        "#7c3626",
-        "#2b303d",
-        "#2a2d39",
-        "#4d4f5e",
-        "#3b3f4c",
-        "#783424",
-        "#4f5261",
-        "#803728"
-      ]
+        "#dcd2b7",
+        "#7a6653",
+        "#86705d",
+        "#d4c6a9",
+        "#cfbe9f",
+        "#786451",
+        "#766250",
+        "#8c7763",
+        "#836d5a",
+        "#ccba9a",
+        "#8e7965",
+        "#d2c2a4"
+      ],
+      "recolourOf": "arms-sleeves-navy-cuff"
     },
     {
-      "id": "arms-shaman",
+      "id": "arms-wraps-blue-bead",
       "slot": "arms",
       "style": "taalei",
       "from": "taalei-kit/shaman",
@@ -3549,7 +2986,61 @@
       ]
     },
     {
-      "id": "arms-shaman-mask",
+      "id": "arms-wraps-fur",
+      "slot": "arms",
+      "style": "kay",
+      "from": "kay-adventurers/barbarian",
+      "users": [
+        "barbarian"
+      ],
+      "tris": 1404,
+      "colours": [
+        "#b58151",
+        "#dfbb8a",
+        "#764d35",
+        "#704831",
+        "#6b442e",
+        "#462616",
+        "#69422d",
+        "#422413",
+        "#55321f",
+        "#623d28",
+        "#492918",
+        "#472717",
+        "#66402b",
+        "#3f2111",
+        "#603b27",
+        "#4b2b19",
+        "#4a2918",
+        "#6e4630",
+        "#754c34",
+        "#563320",
+        "#633e29",
+        "#633d29",
+        "#4f2d1b",
+        "#6c452f",
+        "#6d462f",
+        "#432514",
+        "#502f1d",
+        "#583522",
+        "#5c3824",
+        "#482817",
+        "#3d1f10",
+        "#412313",
+        "#3d2010",
+        "#6e4730",
+        "#744b34",
+        "#6f4731",
+        "#6a432d",
+        "#4f2e1c",
+        "#5e3a26",
+        "#54321f",
+        "#573421",
+        "#563421"
+      ]
+    },
+    {
+      "id": "arms-wraps-red-bead",
       "slot": "arms",
       "style": "taalei",
       "from": "taalei-kit/shaman-mask",
@@ -3564,10 +3055,197 @@
         "#593622",
         "#9c4435"
       ],
-      "recolourOf": "arms-shaman"
+      "recolourOf": "arms-wraps-blue-bead"
     },
     {
-      "id": "legs-barbarian",
+      "id": "legs-boots-brown",
+      "slot": "legs",
+      "style": "kay",
+      "from": "kay-adventurers/ranger",
+      "users": [
+        "ranger"
+      ],
+      "tris": 1860,
+      "colours": [
+        "#764d35",
+        "#34180a",
+        "#2f1407",
+        "#4f2d1b",
+        "#623d28",
+        "#563320",
+        "#311608",
+        "#734b33",
+        "#381c0d",
+        "#35190b",
+        "#502f1d",
+        "#301508",
+        "#6c452f",
+        "#734a33",
+        "#6d452f",
+        "#321609",
+        "#68412c",
+        "#321709",
+        "#4b2b19",
+        "#33180a",
+        "#4d2c1a",
+        "#4d2c1b",
+        "#4f2e1c",
+        "#3b1e0f",
+        "#381b0d",
+        "#4a2918",
+        "#452615",
+        "#5e3a26",
+        "#66402b",
+        "#482817",
+        "#724a33",
+        "#4e2d1b",
+        "#3e2011",
+        "#371a0c",
+        "#462616",
+        "#52301e",
+        "#5a3723",
+        "#623c28",
+        "#331709",
+        "#5b3824",
+        "#603b27",
+        "#55321f",
+        "#563421",
+        "#472716"
+      ],
+      "recolourOf": "legs-boots-navy"
+    },
+    {
+      "id": "legs-boots-dark",
+      "slot": "legs",
+      "style": "kay",
+      "from": "kay-adventurers/rogue",
+      "users": [
+        "rogue",
+        "rogue-hooded"
+      ],
+      "tris": 1860,
+      "colours": [
+        "#764d35",
+        "#2f1407",
+        "#5e3a26",
+        "#55321f",
+        "#35190b",
+        "#321609",
+        "#583521",
+        "#734b33",
+        "#583522",
+        "#34180a",
+        "#754c35",
+        "#754c34",
+        "#593622",
+        "#744b34",
+        "#5a3623",
+        "#5a3723",
+        "#5b3824",
+        "#5d3925",
+        "#381b0d",
+        "#68422c",
+        "#643e29",
+        "#5f3b26",
+        "#5c3824",
+        "#724932",
+        "#371b0c",
+        "#311608",
+        "#6b442e",
+        "#603b27",
+        "#613c27",
+        "#68412c",
+        "#734a33",
+        "#381c0d",
+        "#371a0c",
+        "#633d29"
+      ]
+    },
+    {
+      "id": "legs-boots-navy",
+      "slot": "legs",
+      "style": "kay",
+      "from": "kay-adventurers/mage",
+      "users": [
+        "mage"
+      ],
+      "tris": 1860,
+      "colours": [
+        "#764d35",
+        "#242734",
+        "#5e3a26",
+        "#55321f",
+        "#583521",
+        "#734b33",
+        "#583522",
+        "#754c35",
+        "#754c34",
+        "#593622",
+        "#744b34",
+        "#5a3623",
+        "#5a3723",
+        "#5b3824",
+        "#5d3925",
+        "#68422c",
+        "#643e29",
+        "#5f3b26",
+        "#5c3824",
+        "#724932",
+        "#6b442e",
+        "#603b27",
+        "#613c27",
+        "#68412c",
+        "#734a33",
+        "#633d29"
+      ]
+    },
+    {
+      "id": "legs-boots-umber",
+      "slot": "legs",
+      "style": "plain",
+      "from": "legs-boots-dark",
+      "users": [],
+      "tris": 1860,
+      "colours": [
+        "#764d35",
+        "#41362c",
+        "#5e3a26",
+        "#55321f",
+        "#443830",
+        "#42372d",
+        "#583521",
+        "#734b33",
+        "#583522",
+        "#44382e",
+        "#463a30",
+        "#754c35",
+        "#754c34",
+        "#593622",
+        "#744b34",
+        "#2f1407",
+        "#5a3623",
+        "#5a3723",
+        "#5b3824",
+        "#5d3925",
+        "#68422c",
+        "#643e29",
+        "#5f3b26",
+        "#5c3824",
+        "#724932",
+        "#42362c",
+        "#6b442e",
+        "#6d5c4e",
+        "#603b27",
+        "#613c27",
+        "#68412c",
+        "#734a33",
+        "#463a31",
+        "#633d29"
+      ],
+      "recolourOf": "legs-boots-dark"
+    },
+    {
+      "id": "legs-fur-boots",
       "slot": "legs",
       "style": "kay",
       "from": "kay-adventurers/barbarian",
@@ -3626,7 +3304,50 @@
       ]
     },
     {
-      "id": "legs-guardian",
+      "id": "legs-fur-cuffs",
+      "slot": "legs",
+      "style": "taalei",
+      "from": "taalei-kit/shaman",
+      "users": [
+        "shaman",
+        "shaman-mask"
+      ],
+      "tris": 520,
+      "colours": [
+        "#52301e",
+        "#e4dcc5",
+        "#ddb989",
+        "#35190b"
+      ]
+    },
+    {
+      "id": "legs-greaves-amber",
+      "slot": "legs",
+      "style": "taalei",
+      "from": "taalei-kit/samurai",
+      "users": [
+        "samurai",
+        "samurai-elder"
+      ],
+      "tris": 1256,
+      "colours": [
+        "#252834",
+        "#efa237",
+        "#444754",
+        "#313542",
+        "#353745",
+        "#3a3e4b",
+        "#3c3f4d",
+        "#383b4a",
+        "#323543",
+        "#383a47",
+        "#363847",
+        "#424552"
+      ],
+      "recolourOf": "legs-greaves-steel"
+    },
+    {
+      "id": "legs-greaves-black",
       "slot": "legs",
       "style": "taalei",
       "from": "taalei-kit/guardian",
@@ -3650,7 +3371,7 @@
       ]
     },
     {
-      "id": "legs-knight",
+      "id": "legs-greaves-steel",
       "slot": "legs",
       "style": "kay",
       "from": "kay-adventurers/knight",
@@ -3706,45 +3427,7 @@
       ]
     },
     {
-      "id": "legs-mage",
-      "slot": "legs",
-      "style": "kay",
-      "from": "kay-adventurers/mage",
-      "users": [
-        "mage"
-      ],
-      "tris": 1860,
-      "colours": [
-        "#764d35",
-        "#242734",
-        "#5e3a26",
-        "#55321f",
-        "#583521",
-        "#734b33",
-        "#583522",
-        "#754c35",
-        "#754c34",
-        "#593622",
-        "#744b34",
-        "#5a3623",
-        "#5a3723",
-        "#5b3824",
-        "#5d3925",
-        "#68422c",
-        "#643e29",
-        "#5f3b26",
-        "#5c3824",
-        "#724932",
-        "#6b442e",
-        "#603b27",
-        "#613c27",
-        "#68412c",
-        "#734a33",
-        "#633d29"
-      ]
-    },
-    {
-      "id": "legs-ninja",
+      "id": "legs-wrapped-navy",
       "slot": "legs",
       "style": "taalei",
       "from": "taalei-kit/ninja",
@@ -3764,10 +3447,10 @@
         "#404250",
         "#414450"
       ],
-      "recolourOf": "legs-rogue"
+      "recolourOf": "legs-boots-dark"
     },
     {
-      "id": "legs-ninja-master",
+      "id": "legs-wraps-cream",
       "slot": "legs",
       "style": "taalei",
       "from": "taalei-kit/ninja-master",
@@ -3787,246 +3470,6 @@
         "#907a67",
         "#897460",
         "#8c7763"
-      ]
-    },
-    {
-      "id": "legs-plain",
-      "slot": "legs",
-      "style": "plain",
-      "from": "legs-rogue",
-      "users": [],
-      "tris": 1860,
-      "colours": [
-        "#764d35",
-        "#41362c",
-        "#5e3a26",
-        "#55321f",
-        "#443830",
-        "#42372d",
-        "#583521",
-        "#734b33",
-        "#583522",
-        "#44382e",
-        "#463a30",
-        "#754c35",
-        "#754c34",
-        "#593622",
-        "#744b34",
-        "#2f1407",
-        "#5a3623",
-        "#5a3723",
-        "#5b3824",
-        "#5d3925",
-        "#68422c",
-        "#643e29",
-        "#5f3b26",
-        "#5c3824",
-        "#724932",
-        "#42362c",
-        "#6b442e",
-        "#6d5c4e",
-        "#603b27",
-        "#613c27",
-        "#68412c",
-        "#734a33",
-        "#463a31",
-        "#633d29"
-      ],
-      "recolourOf": "legs-rogue"
-    },
-    {
-      "id": "legs-ranger",
-      "slot": "legs",
-      "style": "kay",
-      "from": "kay-adventurers/ranger",
-      "users": [
-        "ranger"
-      ],
-      "tris": 1860,
-      "colours": [
-        "#764d35",
-        "#34180a",
-        "#2f1407",
-        "#4f2d1b",
-        "#623d28",
-        "#563320",
-        "#311608",
-        "#734b33",
-        "#381c0d",
-        "#35190b",
-        "#502f1d",
-        "#301508",
-        "#6c452f",
-        "#734a33",
-        "#6d452f",
-        "#321609",
-        "#68412c",
-        "#321709",
-        "#4b2b19",
-        "#33180a",
-        "#4d2c1a",
-        "#4d2c1b",
-        "#4f2e1c",
-        "#3b1e0f",
-        "#381b0d",
-        "#4a2918",
-        "#452615",
-        "#5e3a26",
-        "#66402b",
-        "#482817",
-        "#724a33",
-        "#4e2d1b",
-        "#3e2011",
-        "#371a0c",
-        "#462616",
-        "#52301e",
-        "#5a3723",
-        "#623c28",
-        "#331709",
-        "#5b3824",
-        "#603b27",
-        "#55321f",
-        "#563421",
-        "#472716"
-      ],
-      "recolourOf": "legs-mage"
-    },
-    {
-      "id": "legs-rogue",
-      "slot": "legs",
-      "style": "kay",
-      "from": "kay-adventurers/rogue",
-      "users": [
-        "rogue"
-      ],
-      "tris": 1860,
-      "colours": [
-        "#764d35",
-        "#2f1407",
-        "#5e3a26",
-        "#55321f",
-        "#35190b",
-        "#321609",
-        "#583521",
-        "#734b33",
-        "#583522",
-        "#34180a",
-        "#754c35",
-        "#754c34",
-        "#593622",
-        "#744b34",
-        "#5a3623",
-        "#5a3723",
-        "#5b3824",
-        "#5d3925",
-        "#381b0d",
-        "#68422c",
-        "#643e29",
-        "#5f3b26",
-        "#5c3824",
-        "#724932",
-        "#371b0c",
-        "#311608",
-        "#6b442e",
-        "#603b27",
-        "#613c27",
-        "#68412c",
-        "#734a33",
-        "#381c0d",
-        "#371a0c",
-        "#633d29"
-      ]
-    },
-    {
-      "id": "legs-rogue-hooded",
-      "slot": "legs",
-      "style": "kay",
-      "from": "kay-adventurers/rogue-hooded",
-      "users": [
-        "rogue-hooded"
-      ],
-      "tris": 1860,
-      "colours": [
-        "#764d35",
-        "#2f1407",
-        "#6a432d",
-        "#5a3623",
-        "#5e3a26",
-        "#55321f",
-        "#35190b",
-        "#321609",
-        "#34180a",
-        "#6b442e",
-        "#704831",
-        "#754c35",
-        "#744b34",
-        "#724a33",
-        "#734a33",
-        "#52301e",
-        "#5b3824",
-        "#5f3b26",
-        "#371a0c",
-        "#381b0d",
-        "#67412b",
-        "#5e3a25",
-        "#603b27",
-        "#311608",
-        "#5b3723",
-        "#4d2c1b",
-        "#593622",
-        "#68412c",
-        "#6d462f",
-        "#6e4730",
-        "#69422d",
-        "#724932",
-        "#714932",
-        "#381c0d",
-        "#6d452f",
-        "#5c3824"
-      ],
-      "recolourOf": "legs-rogue"
-    },
-    {
-      "id": "legs-samurai",
-      "slot": "legs",
-      "style": "taalei",
-      "from": "taalei-kit/samurai",
-      "users": [
-        "samurai",
-        "samurai-elder"
-      ],
-      "tris": 1256,
-      "colours": [
-        "#252834",
-        "#efa237",
-        "#444754",
-        "#313542",
-        "#353745",
-        "#3a3e4b",
-        "#3c3f4d",
-        "#383b4a",
-        "#323543",
-        "#383a47",
-        "#363847",
-        "#424552"
-      ],
-      "recolourOf": "legs-knight"
-    },
-    {
-      "id": "legs-shaman",
-      "slot": "legs",
-      "style": "taalei",
-      "from": "taalei-kit/shaman",
-      "users": [
-        "shaman",
-        "shaman-mask"
-      ],
-      "tris": 520,
-      "colours": [
-        "#52301e",
-        "#e4dcc5",
-        "#ddb989",
-        "#35190b"
       ]
     },
     {
@@ -4086,7 +3529,7 @@
       ]
     },
     {
-      "id": "back-ranger",
+      "id": "back-quiver",
       "slot": "back",
       "style": "kay",
       "from": "kay-adventurers/ranger",

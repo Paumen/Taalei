@@ -12,6 +12,7 @@ const CELLS = Object.entries(BANDS).filter(([name, cell]) => cell && !['glass', 
 const EYE = { u: 104, v: 146, half: 34 };
 const MOUTH = { v: 193, y: 0.432 };
 const CHIN = { v: 220, y: 0.37 };
+const WIDEN = 0.22;
 const LAYER = (k) => 0.001 + k * 0.0006;
 const MIN_NZ = 0.15;
 const isSkin = ([r, g, b]) => r > 195 && g > 165 && g < 200 && b > 115 && b < 150 && r - b > 60;
@@ -26,7 +27,7 @@ const SYMMETRIC = 0.6;
 const BROW_V = 131;
 
 const toFace = (eye) => ([u, v]) => {
-  const s = eye.x / EYE.half, x = (u - EYE.u) * s;
+  const s = eye.x / EYE.half, x = (u - EYE.u) * s * (1 + WIDEN * Math.min(1, Math.max(0, (v - EYE.v) / (MOUTH.v - EYE.v))));
   if (v <= EYE.v) return [x, eye.y - (v - EYE.v) * s];
   if (v <= MOUTH.v) return [x, eye.y - (v - EYE.v) * (eye.y - MOUTH.y) / (MOUTH.v - EYE.v)];
   return [x, MOUTH.y - (v - MOUTH.v) * (MOUTH.y - CHIN.y) / (CHIN.v - MOUTH.v)];
