@@ -13,7 +13,7 @@ const EYE = { u: 104, v: 146, half: 34 };
 const MOUTH = { v: 193, y: 0.432 };
 const CHIN = { v: 220, y: 0.37 };
 const OUTLINE = 76;
-const LOWER = { grow: 1.3, out: 1.25, down: 1 };
+const LOWER = { grow: 1.5, out: 1.35, down: 1.15 };
 const MAX_ANGLE = 1.9;
 const LAYER = (k) => 0.001 + k * 0.0006;
 const MIN_NZ = 0.15;
@@ -346,7 +346,7 @@ function lower(rings) {
     const o = owner(r);
     if (!o || Math.min(...o.map((p) => p[1])) < EYE.v + 4) return r;
     const c = [0, 1].map((k) => o.reduce((s, p) => s + p[k], 0) / o.length);
-    const to = [EYE.u + (c[0] - EYE.u) * LOWER.out, EYE.v + (c[1] - EYE.v) * LOWER.down];
+    const to = [EYE.u + (c[0] - EYE.u) * LOWER.out, Math.min(EYE.v + (c[1] - EYE.v) * LOWER.down, CHIN.v - (Math.max(...o.map((p) => p[1])) - c[1]) * LOWER.grow)];
     return r.map((p) => [to[0] + (p[0] - c[0]) * LOWER.grow, to[1] + (p[1] - c[1]) * LOWER.grow]);
   });
 }
