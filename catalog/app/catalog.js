@@ -395,8 +395,9 @@ function outlineKinds(grid) {
   const cells = [...grid.children];
   cells.forEach((cell, i) => {
     const x = i % cols;
-    const end = x === cols - 1 || cells[i + 1]?.dataset.soort !== cell.dataset.soort;
-    cell.toggleAttribute('data-eind', end);
+    const last = cells[i + 1]?.dataset.soort !== cell.dataset.soort;
+    cell.toggleAttribute('data-eind', last || x === cols - 1);
+    cell.toggleAttribute('data-slot', last);
   });
 }
 
@@ -531,6 +532,7 @@ function buildPanel() {
         const item = makeCard(model, register.kits, variants);
         if (byKind) {
           item.element.dataset.soort = k;
+          item.element.style.setProperty('--soort-lijn', k % 2 ? 'var(--raster-zwaar)' : 'var(--raster-fijn)');
           if (!at) {
             item.element.dataset.begin = '';
             item.element.append(kindLabel(kind.name, folded.length));

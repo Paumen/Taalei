@@ -524,14 +524,21 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 .soorten > .kaart-houder::before {
   content: '';
   position: absolute;
-  top: 7px;
+  top: 6px;
   left: 0;
   right: 0;
-  border-top: 1px solid var(--raster-fijn);
+  border-top: 3px solid var(--soort-lijn);
 }
 
 .soorten > .kaart-houder[data-begin]::before { left: 5px; }
 .soorten > .kaart-houder[data-eind]::before { right: 5px; }
+
+.soorten > .kaart-houder[data-slot]::before {
+  right: 1px;
+  bottom: 0;
+  border-right: 3px solid var(--soort-lijn);
+  border-top-right-radius: 4px;
+}
 
 .soort-label {
   position: absolute;
