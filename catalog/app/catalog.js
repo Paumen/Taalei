@@ -199,7 +199,7 @@ function cardUnder(x, y) {
 
 panel.addEventListener('pointerdown', (e) => {
   if (!selectMode || e.button !== 0) return;
-  if (e.target.closest('.kaart-kies')) return;
+  if (e.target.closest('.kaart-kies, .soort-label')) return;
   const holder = e.target.closest('.kaart-houder[data-pad]');
   if (!holder) return;
   const path = holder.dataset.pad;
@@ -527,15 +527,15 @@ function buildPanel() {
 
     const own = [];
     block.kinds.forEach((kind, k) => {
-      const folded = foldVariants([...kind.models].sort(order));
-      folded.forEach(({ model, variants }, at) => {
-        const item = makeCard(model, register.kits, variants);
+      const kindCards = foldVariants([...kind.models].sort(order))
+        .map(({ model, variants }) => makeCard(model, register.kits, variants));
+      kindCards.forEach((item, at) => {
         if (byKind) {
           item.element.dataset.soort = k;
           item.element.style.setProperty('--soort-lijn', k % 2 ? 'var(--raster-zwaar)' : 'var(--raster-fijn)');
           if (!at) {
             item.element.dataset.begin = '';
-            item.element.append(kindLabel(kind.name, folded.length));
+            item.element.append(kindLabel(kind.name, kindCards));
           }
         }
         grid.append(item.element);
@@ -548,9 +548,19 @@ function buildPanel() {
   }
 }
 
-function kindLabel(name, count) {
+function kindLabel(name, kindCards) {
   const label = span('soort-label');
-  label.append(document.createTextNode(name), span('aantal', number.format(count)));
+  label.append(span('soort-naam', name));
+  const all = document.createElement('button');
+  all.type = 'button';
+  all.className = 'soort-alles';
+  all.textContent = number.format(kindCards.length);
+  all.title = `Select all ${name}`;
+  all.addEventListener('click', () => {
+    const on = !kindCards.every((k) => chosenPaths.has(k.path));
+    setSelection(kindCards.flatMap((k) => k.paths), on);
+  });
+  label.append(all);
   return label;
 }
 
