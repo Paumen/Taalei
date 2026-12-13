@@ -2479,54 +2479,12 @@
    "v": "db88b62ae6",
    "f": "ee4dc19d29"
   },
-  "infra-siege": {
-   "cols": 3,
-   "rows": 3,
-   "key": "9853ad2533",
-   "v": "4cecc146a2",
-   "f": "466d064f7d"
-  },
-  "infra-siege-cannon": {
-   "cols": 4,
-   "rows": 3,
-   "key": "829b5c8de9",
-   "v": "a80f84edb9",
-   "f": "2eb60e9a6a"
-  },
-  "infra-siege-catapult": {
-   "cols": 3,
-   "rows": 3,
-   "key": "e31ef87890",
-   "v": "4f030afd8e",
-   "f": "227ea62a3b"
-  },
   "infra-skatepark": {
    "cols": 7,
    "rows": 7,
    "key": "01e2e90ae5",
    "v": "9027657eaa",
    "f": "d6d336bb08"
-  },
-  "infra-target": {
-   "cols": 2,
-   "rows": 2,
-   "key": "49130d27eb",
-   "v": "c1c764aa42",
-   "f": "58558f4979"
-  },
-  "infra-target-bullseye": {
-   "cols": 5,
-   "rows": 4,
-   "key": "278f8200fa",
-   "v": "e6fa1bc548",
-   "f": "57ceb361b2"
-  },
-  "infra-target-dummy": {
-   "cols": 4,
-   "rows": 3,
-   "key": "7a5bc41800",
-   "v": "e5cb91bc29",
-   "f": "22aae67c7a"
   },
   "infra-track": {
    "cols": 6,
@@ -3431,20 +3389,6 @@
    "v": "3c19d9bbd3",
    "f": "1c708b1c86"
   },
-  "resource-toy": {
-   "cols": 8,
-   "rows": 7,
-   "key": "a0836eeb4b",
-   "v": "1cf71692e9",
-   "f": "8fac2b5589"
-  },
-  "resource-toy-console": {
-   "cols": 3,
-   "rows": 2,
-   "key": "e50d22284e",
-   "v": "6c74f52438",
-   "f": "2658af5ff2"
-  },
   "set": {
    "cols": 11,
    "rows": 10,
@@ -3718,6 +3662,27 @@
    "v": "8575b3c2d1",
    "f": "470c308c24"
   },
+  "sweep-siege": {
+   "cols": 3,
+   "rows": 3,
+   "key": "9853ad2533",
+   "v": "ca08ac7fc4",
+   "f": "b366aa9bf1"
+  },
+  "sweep-siege-cannon": {
+   "cols": 4,
+   "rows": 3,
+   "key": "829b5c8de9",
+   "v": "ba58548669",
+   "f": "cb1e1bc81b"
+  },
+  "sweep-siege-catapult": {
+   "cols": 3,
+   "rows": 3,
+   "key": "e31ef87890",
+   "v": "6666ba7fc1",
+   "f": "85e061341f"
+  },
   "sweep-sign": {
    "cols": 2,
    "rows": 1,
@@ -3921,6 +3886,41 @@
    "v": "1f1f5604b6",
    "f": "6723b53376"
   },
+  "sweep-target": {
+   "cols": 2,
+   "rows": 2,
+   "key": "49130d27eb",
+   "v": "6c1e9f54ce",
+   "f": "b1fd47969d"
+  },
+  "sweep-target-bullseye": {
+   "cols": 5,
+   "rows": 4,
+   "key": "278f8200fa",
+   "v": "bcc9ff7304",
+   "f": "7bcbf86689"
+  },
+  "sweep-target-dummy": {
+   "cols": 4,
+   "rows": 3,
+   "key": "7a5bc41800",
+   "v": "13024e1d77",
+   "f": "eeb52b8040"
+  },
+  "sweep-toy": {
+   "cols": 8,
+   "rows": 7,
+   "key": "a0836eeb4b",
+   "v": "0628de3faf",
+   "f": "6210435b4c"
+  },
+  "sweep-toy-console": {
+   "cols": 3,
+   "rows": 2,
+   "key": "e50d22284e",
+   "v": "a9fe68f0ac",
+   "f": "b685400cf0"
+  },
   "sweep-well": {
    "cols": 4,
    "rows": 4,
@@ -4034,7 +4034,7 @@
   },
   "3dm-electronics/console": {
    "glb": "cb2053d637",
-   "kind": "resource-toy-console",
+   "kind": "sweep-toy-console",
    "at": 0
   },
   "3dm-electronics/digital-camera": {
@@ -4069,7 +4069,7 @@
   },
   "3dm-electronics/vr-goggles": {
    "glb": "33a3b252b6",
-   "kind": "resource-toy-console",
+   "kind": "sweep-toy-console",
    "at": 1
   },
   "3dm-electronics/walkie-talkie": {
@@ -4264,7 +4264,7 @@
   },
   "3dm-medieval/cannon": {
    "glb": "37eda4e8e9",
-   "kind": "infra-siege-cannon",
+   "kind": "sweep-siege-cannon",
    "at": 0
   },
   "3dm-medieval/crossbow": {
@@ -10499,7 +10499,7 @@
   },
   "household/doll": {
    "glb": "dde9daa70d",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 0
   },
   "household/dresser": {
@@ -10644,7 +10644,7 @@
   },
   "household/rubber-duck": {
    "glb": "5a2fc3f8a0",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 1
   },
   "household/safe": {
@@ -11529,7 +11529,7 @@
   },
   "isa-bathroom/rubber-duck": {
    "glb": "20fc723f81",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 2
   },
   "isa-bathroom/sink-cabinet": {
@@ -12789,7 +12789,7 @@
   },
   "isa-playground/cart": {
    "glb": "ebc4b21bfd",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 3
   },
   "isa-playground/fence-corner": {
@@ -12899,12 +12899,12 @@
   },
   "isa-playground/shovel": {
    "glb": "b62cea99c7",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 4
   },
   "isa-playground/shovel-plastic": {
    "glb": "415628e352",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 5
   },
   "isa-playground/slide-a": {
@@ -13349,12 +13349,12 @@
   },
   "kay-blocks/decorative-block-amber": {
    "glb": "a4048e040d",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 6
   },
   "kay-blocks/decorative-block-azure": {
    "glb": "fea2244ae3",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 7
   },
   "kay-builder/archery-range": {
@@ -16864,7 +16864,7 @@
   },
   "kay-hexagon/catapult": {
    "glb": "e6f2a06de7",
-   "kind": "infra-siege-catapult",
+   "kind": "sweep-siege-catapult",
    "at": 0
   },
   "kay-hexagon/catapult-ball": {
@@ -17104,7 +17104,7 @@
   },
   "kay-hexagon/target": {
    "glb": "f3dea17b46",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 0
   },
   "kay-hexagon/tavern": {
@@ -17444,17 +17444,17 @@
   },
   "kay-holiday/snowball": {
    "glb": "a3b24513b8",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 8
   },
   "kay-holiday/snowball-cannon": {
    "glb": "c103eca8fe",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 9
   },
   "kay-holiday/snowball-pile": {
    "glb": "bcca2352d0",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 10
   },
   "kay-holiday/snowman": {
@@ -17479,7 +17479,7 @@
   },
   "kay-holiday/train-track": {
    "glb": "a72550632a",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 11
   },
   "kay-holiday/tree-stand": {
@@ -17589,7 +17589,7 @@
   },
   "kay-minigame/hoop": {
    "glb": "c3ad267c91",
-   "kind": "infra-target",
+   "kind": "sweep-target",
    "at": 0
   },
   "kay-minigame/lightning": {
@@ -17654,12 +17654,12 @@
   },
   "kay-minigame/target": {
    "glb": "e06509d0d0",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 1
   },
   "kay-minigame/target-stand": {
    "glb": "7d852205f7",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 2
   },
   "kay-mixed/autumn-wreath": {
@@ -17849,12 +17849,12 @@
   },
   "kay-mixed/handheld-console": {
    "glb": "03310587ea",
-   "kind": "resource-toy-console",
+   "kind": "sweep-toy-console",
    "at": 2
   },
   "kay-mixed/haunted-manor": {
    "glb": "b6d195496f",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 12
   },
   "kay-mixed/haunted-manor-house": {
@@ -17894,7 +17894,7 @@
   },
   "kay-mixed/ouija-board": {
    "glb": "312b0fbf13",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 13
   },
   "kay-mixed/pickle-jar": {
@@ -17904,22 +17904,22 @@
   },
   "kay-mixed/plushie-chicken-a": {
    "glb": "e3c0fdbf98",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 14
   },
   "kay-mixed/plushie-chicken-b": {
    "glb": "526291b27a",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 15
   },
   "kay-mixed/puzzle-cube-center": {
    "glb": "c3d6f256e0",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 16
   },
   "kay-mixed/puzzle-cube-incomplete": {
    "glb": "96f4c5dc32",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 17
   },
   "kay-mixed/rollerskate-a": {
@@ -17944,7 +17944,7 @@
   },
   "kay-mixed/sled": {
    "glb": "4c8c28e90d",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 18
   },
   "kay-mixed/taco": {
@@ -18094,12 +18094,12 @@
   },
   "kay-platformer/hoop": {
    "glb": "9d12bc3569",
-   "kind": "infra-target",
+   "kind": "sweep-target",
    "at": 1
   },
   "kay-platformer/hoop-angled": {
    "glb": "e76826104a",
-   "kind": "infra-target",
+   "kind": "sweep-target",
    "at": 2
   },
   "kay-platformer/lever-floor": {
@@ -18339,7 +18339,7 @@
   },
   "kay-proto/dummy-base": {
    "glb": "05d710ed6c",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 0
   },
   "kay-proto/floor": {
@@ -18394,22 +18394,22 @@
   },
   "kay-proto/target": {
    "glb": "d4c1590bc1",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 3
   },
   "kay-proto/target-small": {
    "glb": "06da7cbfc7",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 4
   },
   "kay-proto/target-stand-a": {
    "glb": "c3c06be527",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 5
   },
   "kay-proto/target-stand-a-decorated": {
    "glb": "9eb9664bea",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 6
   },
   "kay-proto/wall": {
@@ -19839,7 +19839,7 @@
   },
   "ken-arcade/prize-wheel": {
    "glb": "d7fbebcb02",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 19
   },
   "ken-arcade/slot-machine": {
@@ -20124,12 +20124,12 @@
   },
   "ken-blaster/target-detail": {
    "glb": "d060390680",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 7
   },
   "ken-blaster/target-large": {
    "glb": "ca3ba3bef8",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 8
   },
   "ken-car/ambulance": {
@@ -20404,52 +20404,52 @@
   },
   "ken-castle/siege-ballista": {
    "glb": "24e26aa22c",
-   "kind": "infra-siege",
+   "kind": "sweep-siege",
    "at": 0
   },
   "ken-castle/siege-ballista-demolished": {
    "glb": "9a58c1fdfe",
-   "kind": "infra-siege",
+   "kind": "sweep-siege",
    "at": 1
   },
   "ken-castle/siege-catapult": {
    "glb": "1fcfe3f952",
-   "kind": "infra-siege-catapult",
+   "kind": "sweep-siege-catapult",
    "at": 1
   },
   "ken-castle/siege-catapult-demolished": {
    "glb": "1e115d5e95",
-   "kind": "infra-siege-catapult",
+   "kind": "sweep-siege-catapult",
    "at": 2
   },
   "ken-castle/siege-ram": {
    "glb": "23f19430a6",
-   "kind": "infra-siege",
+   "kind": "sweep-siege",
    "at": 2
   },
   "ken-castle/siege-ram-demolished": {
    "glb": "2227930294",
-   "kind": "infra-siege",
+   "kind": "sweep-siege",
    "at": 3
   },
   "ken-castle/siege-tower": {
    "glb": "f11432f475",
-   "kind": "infra-siege",
+   "kind": "sweep-siege",
    "at": 4
   },
   "ken-castle/siege-tower-demolished": {
    "glb": "9a9b810684",
-   "kind": "infra-siege",
+   "kind": "sweep-siege",
    "at": 5
   },
   "ken-castle/siege-trebuchet": {
    "glb": "25fdc0a57d",
-   "kind": "infra-siege-catapult",
+   "kind": "sweep-siege-catapult",
    "at": 3
   },
   "ken-castle/siege-trebuchet-demolished": {
    "glb": "1b29a287fe",
-   "kind": "infra-siege-catapult",
+   "kind": "sweep-siege-catapult",
    "at": 4
   },
   "ken-castle/stairs-stone": {
@@ -22014,7 +22014,7 @@
   },
   "ken-forest-mini/target": {
    "glb": "6878b445d7",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 9
   },
   "ken-forest-mini/tent": {
@@ -23164,7 +23164,7 @@
   },
   "ken-holiday/nutcracker": {
    "glb": "80d63b533e",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 20
   },
   "ken-holiday/present-cube": {
@@ -23184,17 +23184,17 @@
   },
   "ken-holiday/reindeer": {
    "glb": "7c4b5bd0ff",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 21
   },
   "ken-holiday/sled": {
    "glb": "0a943b0522",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 22
   },
   "ken-holiday/sled-long": {
    "glb": "219c583c5f",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 23
   },
   "ken-holiday/snowman": {
@@ -23219,7 +23219,7 @@
   },
   "ken-holiday/train-track": {
    "glb": "08b535ece8",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 24
   },
   "ken-holiday/tree": {
@@ -24264,7 +24264,7 @@
   },
   "ken-pirate/cannon": {
    "glb": "f0114e088e",
-   "kind": "infra-siege-cannon",
+   "kind": "sweep-siege-cannon",
    "at": 1
   },
   "ken-pirate/cannon-ball": {
@@ -24274,7 +24274,7 @@
   },
   "ken-pirate/cannon-mobile": {
    "glb": "ddf5b88101",
-   "kind": "infra-siege-cannon",
+   "kind": "sweep-siege-cannon",
    "at": 2
   },
   "ken-pirate/castle-door": {
@@ -24909,22 +24909,22 @@
   },
   "ken-proto/target-a-round": {
    "glb": "cb29b93969",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 10
   },
   "ken-proto/target-b-round": {
    "glb": "3b8caf8e36",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 11
   },
   "ken-proto/vehicle": {
    "glb": "8a032ac3da",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 25
   },
   "ken-proto/vehicle-convertible": {
    "glb": "e5a6370ecd",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 26
   },
   "ken-proto/wall": {
@@ -25699,7 +25699,7 @@
   },
   "ken-skate/scooter": {
    "glb": "d588c95528",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 27
   },
   "ken-skate/skateboard": {
@@ -26179,12 +26179,12 @@
   },
   "ken-space/turret-double": {
    "glb": "10826ccb30",
-   "kind": "infra-siege-cannon",
+   "kind": "sweep-siege-cannon",
    "at": 3
   },
   "ken-space/turret-single": {
    "glb": "20c8b085d0",
-   "kind": "infra-siege-cannon",
+   "kind": "sweep-siege-cannon",
    "at": 4
   },
   "ken-space/weapon-gun": {
@@ -29089,12 +29089,12 @@
   },
   "lpa-home/console-c": {
    "glb": "c42b82dcd4",
-   "kind": "resource-toy-console",
+   "kind": "sweep-toy-console",
    "at": 3
   },
   "lpa-home/console-d": {
    "glb": "72d2953a7a",
-   "kind": "resource-toy-console",
+   "kind": "sweep-toy-console",
    "at": 4
   },
   "lpa-home/cookpot": {
@@ -29534,7 +29534,7 @@
   },
   "lpa-weapons/ballista": {
    "glb": "17e7aa49f8",
-   "kind": "infra-siege",
+   "kind": "sweep-siege",
    "at": 6
   },
   "lpa-weapons/ballista-bolt": {
@@ -29549,7 +29549,7 @@
   },
   "lpa-weapons/battering-ram": {
    "glb": "b87101a93c",
-   "kind": "infra-siege",
+   "kind": "sweep-siege",
    "at": 7
   },
   "lpa-weapons/battle-axe": {
@@ -29564,7 +29564,7 @@
   },
   "lpa-weapons/catapult": {
    "glb": "552d3beb05",
-   "kind": "infra-siege-catapult",
+   "kind": "sweep-siege-catapult",
    "at": 5
   },
   "lpa-weapons/catapult-boulder": {
@@ -29699,7 +29699,7 @@
   },
   "lpa-weapons/siege-tower": {
    "glb": "82d034deb8",
-   "kind": "infra-siege",
+   "kind": "sweep-siege",
    "at": 8
   },
   "lpa-weapons/spear": {
@@ -29739,7 +29739,7 @@
   },
   "lpa-weapons/trebuchet": {
    "glb": "b3bfdedf59",
-   "kind": "infra-siege-catapult",
+   "kind": "sweep-siege-catapult",
    "at": 6
   },
   "lpa-weapons/trebuchet-rock": {
@@ -30459,7 +30459,7 @@
   },
   "m3-base/abacus": {
    "glb": "34de2b894e",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 28
   },
   "m3-base/acorn": {
@@ -30874,7 +30874,7 @@
   },
   "m3-base/cannon-with-base": {
    "glb": "21069f7eb9",
-   "kind": "infra-siege-cannon",
+   "kind": "sweep-siege-cannon",
    "at": 5
   },
   "m3-base/capsule": {
@@ -30914,7 +30914,7 @@
   },
   "m3-base/cartoon-controller": {
    "glb": "205b228a18",
-   "kind": "resource-toy-console",
+   "kind": "sweep-toy-console",
    "at": 5
   },
   "m3-base/cartoon-fish-bone": {
@@ -31259,7 +31259,7 @@
   },
   "m3-base/cricket-wicket": {
    "glb": "6e65ea4246",
-   "kind": "infra-target",
+   "kind": "sweep-target",
    "at": 3
   },
   "m3-base/crowbar": {
@@ -31334,12 +31334,12 @@
   },
   "m3-base/d6-dice": {
    "glb": "bb2f3950c7",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 29
   },
   "m3-base/d6-rounded-dice": {
    "glb": "fb7e1c1e38",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 30
   },
   "m3-base/dagger": {
@@ -31359,7 +31359,7 @@
   },
   "m3-base/dart-board": {
    "glb": "c6c6ad1493",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 12
   },
   "m3-base/decanter": {
@@ -31569,7 +31569,7 @@
   },
   "m3-base/elephant-jigsaw-ornament": {
    "glb": "3fe6a7ed1e",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 31
   },
   "m3-base/engineering-brick-01": {
@@ -31759,7 +31759,7 @@
   },
   "m3-base/foam-finger": {
    "glb": "9de5900b61",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 32
   },
   "m3-base/folded-chair-01": {
@@ -32294,7 +32294,7 @@
   },
   "m3-base/jigsaw-piece": {
    "glb": "1ab6dc0eda",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 33
   },
   "m3-base/kennel-01": {
@@ -33079,12 +33079,12 @@
   },
   "m3-base/pacifier-01": {
    "glb": "2b0393dc0b",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 34
   },
   "m3-base/pacifier-02": {
    "glb": "ac6f7843f0",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 35
   },
   "m3-base/padlock": {
@@ -33269,7 +33269,7 @@
   },
   "m3-base/peg-person": {
    "glb": "d6ae90d323",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 36
   },
   "m3-base/pen-01": {
@@ -33589,12 +33589,12 @@
   },
   "m3-base/rocket-toy-01": {
    "glb": "06a1f73ff0",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 37
   },
   "m3-base/rocket-toy-02": {
    "glb": "9b0d1fb72c",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 38
   },
   "m3-base/roll-top-chimney": {
@@ -34669,7 +34669,7 @@
   },
   "m3-base/water-pistol": {
    "glb": "7db8640b62",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 39
   },
   "m3-base/watering-can-01": {
@@ -35144,7 +35144,7 @@
   },
   "medieval-forge/armor-stand": {
    "glb": "3d6acbe835",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 1
   },
   "medieval-forge/barrel": {
@@ -36949,17 +36949,17 @@
   },
   "quat-cyberpunk/turret-cannon": {
    "glb": "6d291e97fd",
-   "kind": "infra-siege-cannon",
+   "kind": "sweep-siege-cannon",
    "at": 6
   },
   "quat-cyberpunk/turret-gun": {
    "glb": "a012f076e0",
-   "kind": "infra-siege-cannon",
+   "kind": "sweep-siege-cannon",
    "at": 7
   },
   "quat-cyberpunk/turret-gun-double": {
    "glb": "970e1df1ca",
-   "kind": "infra-siege-cannon",
+   "kind": "sweep-siege-cannon",
    "at": 8
   },
   "quat-cyberpunk/tv": {
@@ -39569,7 +39569,7 @@
   },
   "quat-pirate/cannon": {
    "glb": "62ee77111d",
-   "kind": "infra-siege-cannon",
+   "kind": "sweep-siege-cannon",
    "at": 9
   },
   "quat-pirate/cannonball": {
@@ -40199,7 +40199,7 @@
   },
   "quat-props/training-dummy": {
    "glb": "13bfe48d3b",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 2
   },
   "quat-props/vase-2": {
@@ -41404,7 +41404,7 @@
   },
   "quat-shoot/tank": {
    "glb": "cb138355c3",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 40
   },
   "quat-shoot/tires": {
@@ -42899,7 +42899,7 @@
   },
   "rey-studio/mannequin": {
    "glb": "903cfe4405",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 3
   },
   "rey-studio/paintbrush-large": {
@@ -43304,7 +43304,7 @@
   },
   "rgp-asia/training-dummy": {
    "glb": "15b781291a",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 4
   },
   "rgp-asia/tree-bed": {
@@ -43489,12 +43489,12 @@
   },
   "rgp-medieval/archery-target": {
    "glb": "8705df8006",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 13
   },
   "rgp-medieval/archery-target-high": {
    "glb": "ce77d54577",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 14
   },
   "rgp-medieval/arrow": {
@@ -44279,7 +44279,7 @@
   },
   "rgp-medieval/training-dummy": {
    "glb": "2eb2271c20",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 5
   },
   "rgp-medieval/trough-hay": {
@@ -44439,12 +44439,12 @@
   },
   "rgp-props/mannequin-1-a": {
    "glb": "4832063e46",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 6
   },
   "rgp-props/mannequin-2-a": {
    "glb": "82e403191d",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 7
   },
   "rgp-props/nail-a": {
@@ -44459,12 +44459,12 @@
   },
   "rgp-props/practice-target-1-a": {
    "glb": "141c35b3dc",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 15
   },
   "rgp-props/practice-target-2-a": {
    "glb": "fd46091e24",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 16
   },
   "rgp-props/rope-1-a": {
@@ -45204,7 +45204,7 @@
   },
   "sq-casino/card-spread": {
    "glb": "ed0d4326a8",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 41
   },
   "sq-casino/chip-stack-red": {
@@ -45244,7 +45244,7 @@
   },
   "sq-casino/roulette-wheel": {
    "glb": "9e9b188b95",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 42
   },
   "sq-casino/stanchion": {
@@ -45474,7 +45474,7 @@
   },
   "sq-pool/float-stack": {
    "glb": "b7b9beee95",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 43
   },
   "sq-pool/lane-ropes": {
@@ -47594,7 +47594,7 @@
   },
   "taalei-kit/abc-block": {
    "glb": "4b7a0866d2",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 44
   },
   "taalei-kit/balance-scale": {
@@ -47684,12 +47684,12 @@
   },
   "taalei-kit/dice": {
    "glb": "02ad1de8a6",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 45
   },
   "taalei-kit/dice-pair": {
    "glb": "52af1d37d2",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 46
   },
   "taalei-kit/diving-helmet": {
@@ -47699,22 +47699,22 @@
   },
   "taalei-kit/drone": {
    "glb": "6f4e196e27",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 47
   },
   "taalei-kit/drone-canopy": {
    "glb": "06e07cdce7",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 48
   },
   "taalei-kit/drone-gimbal": {
    "glb": "9091360c17",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 49
   },
   "taalei-kit/drone-unibody": {
    "glb": "a13d1c0ed5",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 50
   },
   "taalei-kit/fishing-rod": {
@@ -47889,7 +47889,7 @@
   },
   "taalei-kit/newtons-cradle": {
    "glb": "c566bef1df",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 51
   },
   "taalei-kit/ninja": {
@@ -48004,17 +48004,17 @@
   },
   "taalei-kit/scarecrow": {
    "glb": "0d68f9991d",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 8
   },
   "taalei-kit/scarecrow-pumpkin": {
    "glb": "2010c8de4c",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 9
   },
   "taalei-kit/scarecrow-tattered": {
    "glb": "44bee1bbb0",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 10
   },
   "taalei-kit/sewing-machine": {
@@ -48269,17 +48269,17 @@
   },
   "taalei-kit/tricycle": {
    "glb": "f2414a968c",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 52
   },
   "taalei-kit/tricycle-a": {
    "glb": "a9216ea732",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 53
   },
   "taalei-kit/tricycle-b": {
    "glb": "ca29e483a2",
-   "kind": "resource-toy",
+   "kind": "sweep-toy",
    "at": 54
   },
   "taalei-kit/trident": {
@@ -49574,7 +49574,7 @@
   },
   "wizp-asia/training-post": {
    "glb": "a079215bd3",
-   "kind": "infra-target-dummy",
+   "kind": "sweep-target-dummy",
    "at": 11
   },
   "wizp-asia/tree-garden": {
@@ -50089,7 +50089,7 @@
   },
   "wizp-mediev/archery-target": {
    "glb": "0e3d07b215",
-   "kind": "infra-target-bullseye",
+   "kind": "sweep-target-bullseye",
    "at": 17
   },
   "wizp-mediev/barrel": {
