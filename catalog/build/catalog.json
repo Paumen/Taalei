@@ -28466,7 +28466,7 @@
    "name": "Container",
    "type": "kind",
    "description": "tub, bin",
-   "count": 1277,
+   "count": 1273,
    "color": "#dd9f79"
   },
   {
@@ -28923,13 +28923,6 @@
    "type": "kind",
    "description": "Flat board to cut or serve food on.",
    "count": 13
-  },
-  {
-   "id": "container-block",
-   "name": "Block",
-   "type": "kind",
-   "description": "knife block, knife rack",
-   "count": 4
   },
   {
    "id": "container-pan",
@@ -30139,7 +30132,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 1237
+   "count": 1241
   },
   {
    "id": "sweep-sign",
@@ -30539,6 +30532,13 @@
    "type": "kind",
    "description": "key",
    "count": 20
+  },
+  {
+   "id": "sweep-block",
+   "name": "Block",
+   "type": "kind",
+   "description": "knife block, knife rack",
+   "count": 4
   },
   {
    "id": "tbd",
@@ -32866,7 +32866,6 @@
   "container-barrel-metal",
   "container-barrel-wood",
   "container-basket",
-  "container-block",
   "container-board",
   "container-bottle",
   "container-bottle-drink",
@@ -33148,6 +33147,7 @@
   "sweep-audio-radio",
   "sweep-audio-radio-walkietalkie",
   "sweep-audio-speaker",
+  "sweep-block",
   "sweep-computer",
   "sweep-computer-keyboard",
   "sweep-computer-terminal",
@@ -34350,12 +34350,6 @@
    "longest.min": 0.25,
    "longest.max": 0.45,
    "tpu.max": 10000
-  },
-  "container-block": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.4,
-   "tpu.max": 5000
   },
   "container-board": {
    "high.max": 8,
@@ -36361,6 +36355,12 @@
    "longest.min": 0.25,
    "longest.max": 1,
    "tpu.max": 10000
+  },
+  "sweep-block": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.4,
+   "tpu.max": 5000
   },
   "sweep-computer": {
    "high.max": 8,
@@ -54651,7 +54651,7 @@
     "mab",
     "metal-steel"
    ],
-   "thickRel": 1.73,
+   "thickRel": 1.72,
    "lint": [
     {
      "level": "warning",
@@ -56195,7 +56195,7 @@
     "metal-iron-mid",
     "mounted"
    ],
-   "thickRel": 0.55,
+   "thickRel": 0.54,
    "lint": [
     {
      "level": "warning",
@@ -112683,7 +112683,7 @@
    "collection": "isa-tt",
    "name": "wall-knife-rack",
    "hash": "8cbe2069b9",
-   "kind": "container-block",
+   "kind": "sweep-block",
    "size": "s",
    "wdh": [
     0.465,
@@ -203609,7 +203609,7 @@
    "kit": "ken-food",
    "name": "knife-block",
    "hash": "b2476be365",
-   "kind": "container-block",
+   "kind": "sweep-block",
    "size": "s",
    "wdh": [
     0.297,
@@ -274671,7 +274671,7 @@
    "kit": "lpa-home",
    "name": "knife-block",
    "hash": "ccfd9ac409",
-   "kind": "container-block",
+   "kind": "sweep-block",
    "size": "s",
    "wdh": [
     0.142,
@@ -274704,7 +274704,7 @@
     "lpa",
     "wood-mid"
    ],
-   "thickRel": 0.95
+   "thickRel": 1.52
   },
   {
    "kit": "lpa-home",
@@ -317664,12 +317664,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.34,
+   "thickRel": 0.33,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.34 wants min 0.5"
+     "text": "I01 thickRel 0.33 wants min 0.5"
     },
     {
      "level": "warning",
@@ -393159,7 +393159,7 @@
    "kit": "quat-sushi",
    "name": "knife-block",
    "hash": "08113b1a65",
-   "kind": "container-block",
+   "kind": "sweep-block",
    "size": "s",
    "wdh": [
     0.123,
