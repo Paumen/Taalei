@@ -3,6 +3,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { readGlb, meshSoups, islands, colormap, subsetSoup, mergeSoups, writeSkinnedPart } from './glb.mjs';
+import { buildPaints } from './paint.mjs';
 
 const HELP = `parts.mjs
 
@@ -238,7 +239,16 @@ for (const { id, slot, rig, drop } of SKINNED) {
   parts.set(`skinned:${part}`, { id: part, slot, style: 'catalogue', from: id, users: [], tris: n / 3, colours: colours(skinned) });
 }
 
-const SLOT_ORDER = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'headwear', 'torso', 'chest', 'waist', 'arms', 'legs', 'feet', 'back', 'weapon', 'extra'];
+const eyesOf = (face) => {
+  const user = face === PLAIN_PRESET.face ? null : parts.get([...parts.keys()].find((k) => parts.get(k).id === face)).users[0];
+  const eyes = user && [...parts.values()].find((p) => p.slot === 'eyes' && p.users.includes(user));
+  return built.get(eyes ? eyes.id : PLAIN_PRESET.eyes).soup;
+};
+const faces = new Map([...built].filter(([id]) => id.startsWith('face-')).map(([id, f]) => [id, { ...f, eyes: eyesOf(id) }]));
+const paints = buildPaints(faces, PLAIN_PRESET.face, OUT);
+for (const p of paints.entries) parts.set(`paint:${p.id}`, p);
+
+const SLOT_ORDER = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'paint', 'headwear', 'torso', 'chest', 'waist', 'arms', 'legs', 'feet', 'back', 'weapon', 'extra'];
 const list = [...parts.values()].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
 const fitted = FITS.map(({ id, slot, bone, at, rot }) => ({ id, slot, attach: `bone ${bone}`, fit: { bone, at, ...(rot ? { rot } : {}) }, users: [] }));
 const wearables = [...catalogWearables.values(), ...fitted].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
@@ -248,5 +258,6 @@ const count = {};
 for (const p of list) count[p.slot] = (count[p.slot] ?? 0) + 1;
 console.log(`${list.length} parts written to kits/parts:`, Object.entries(count).map(([k, v]) => `${k} ${v}`).join(', '));
 console.log(`${wearables.length} catalogue wearables referenced`);
+console.log(`${paints.entries.length} face paints, each fitted to ${paints.shapes} face shapes`);
 if (unmatched.length) console.log('worn pieces with no catalogue file, written as parts:', unmatched.join(', '));
 if (mismatch.length) { console.log('triangle check failed:', mismatch.join('; ')); process.exitCode = 1; } else console.log('triangle check: every character fully covered by its parts and wearables');

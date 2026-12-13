@@ -4,7 +4,7 @@ import { GLTFLoader } from './vendor/three-addons/GLTFLoader.js';
 export const PARTS = '../../kits/parts/';
 export const WORK = '../../kits/workfiles/';
 export const BASE = `${WORK}kay-adventurers/knight.glb`;
-export const HEAD_SLOTS = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'headwear'];
+export const HEAD_SLOTS = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'paint', 'headwear'];
 export const MULTI_SLOTS = ['headwear', 'chest', 'waist', 'back'];
 export const REQUIRED_SLOTS = ['face', 'torso', 'arms', 'legs'];
 
@@ -20,7 +20,7 @@ export async function library() {
   const options = {};
   for (const slot of m.slots) options[slot] = [];
   for (const p of m.parts) {
-    options[p.slot].push({ id: p.id, slot: p.slot, label: p.id.slice(p.slot.length + 1), url: `${PARTS}${p.id}.glb`, users: p.users, tris: p.tris, recolourOf: p.recolourOf, style: p.style, catalogue: false });
+    options[p.slot].push({ id: p.id, slot: p.slot, label: p.id.slice(p.slot.length + 1), url: `${PARTS}${p.id}.glb`, users: p.users, tris: p.tris, recolourOf: p.recolourOf, style: p.style, fits: p.fits && Object.fromEntries(Object.entries(p.fits).map(([face, file]) => [face, `${PARTS}${file}.glb`])), catalogue: false });
   }
   for (const w of m.wearables) {
     options[w.slot].push({ id: w.id, slot: w.slot, label: w.id.split('/')[1], url: `${WORK}${w.id}.glb`, users: w.users, fit: w.fit, catalogue: true });
