@@ -23,6 +23,7 @@ const SIGMA = 1;
 const TOL = 0.3;
 const MIN_AREA = 2;
 const SYMMETRIC = 0.6;
+const HAND_TOL = 0.6;
 const BROW_V = 131;
 
 const toFace = (eye) => ([u, v]) => {
@@ -93,10 +94,10 @@ function smooth(ring) {
 }
 
 export function readDesign(file) {
-  const svg = readFileSync(file, 'utf8');
+  const svg = readFileSync(file, 'utf8'), tidy = svg.includes('data-hand') ? (r) => simplify(r, HAND_TOL) : smooth;
   return [...svg.matchAll(/<path d="([^"]+)" fill="(#[0-9a-f]{6})"[^>]*?(data-layer="liner")?\/>/g)].map(([, d, fill, liner]) => {
     const rings = d.split('Z').map((x) => x.trim()).filter(Boolean).map((x) => [...x.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)].map((m) => [Number(m[1]), Number(m[2])]));
-    return { rgb: [1, 3, 5].map((i) => parseInt(fill.slice(i, i + 2), 16)), liner: !!liner, rings: rings.filter((r) => Math.abs(area(r)) > MIN_AREA).map(smooth).filter((r) => r.length >= 3) };
+    return { rgb: [1, 3, 5].map((i) => parseInt(fill.slice(i, i + 2), 16)), liner: !!liner, rings: rings.filter((r) => Math.abs(area(r)) > MIN_AREA).map(tidy).filter((r) => r.length >= 3) };
   });
 }
 
@@ -216,6 +217,33 @@ function loops(polys) {
   return out;
 }
 
+const minAngle = (P, Q, R) => Math.min(...[[P, Q, R], [Q, R, P], [R, P, Q]].map(([a, b, c]) => {
+  const u = [b[0] - a[0], b[1] - a[1]], w = [c[0] - a[0], c[1] - a[1]];
+  return Math.acos(Math.max(-1, Math.min(1, (u[0] * w[0] + u[1] * w[1]) / ((Math.hypot(...u) * Math.hypot(...w)) || 1))));
+}));
+const side = (a, b, p) => Math.sign((b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]));
+function untangle(pts, tris) {
+  for (let pass = 0; pass < tris.length * 4; pass++) {
+    const owners = new Map();
+    tris.forEach((t, i) => t.forEach((a, k) => { const b = t[(k + 1) % 3], e = a < b ? `${a},${b}` : `${b},${a}`; owners.set(e, [...(owners.get(e) ?? []), i]); }));
+    let flipped = false;
+    for (const [e, ij] of owners) {
+      if (ij.length !== 2) continue;
+      const [a, b] = e.split(',').map(Number), [i, j] = ij;
+      const c = tris[i].find((x) => x !== a && x !== b), d = tris[j].find((x) => x !== a && x !== b);
+      if (side(pts[c], pts[d], pts[a]) * side(pts[c], pts[d], pts[b]) >= 0) continue;
+      const before = Math.min(minAngle(pts[a], pts[b], pts[c]), minAngle(pts[a], pts[b], pts[d]));
+      const after = Math.min(minAngle(pts[c], pts[d], pts[a]), minAngle(pts[c], pts[d], pts[b]));
+      if (after <= before + 1e-3) continue;
+      tris[i] = [a, d, c];
+      tris[j] = [b, c, d];
+      flipped = true;
+      break;
+    }
+    if (!flipped) break;
+  }
+  return tris;
+}
 function fill(rings) {
   const outer = rings.filter((r) => area(r) > 0), holes = rings.filter((r) => area(r) < 0);
   const tris = [];
@@ -223,7 +251,7 @@ function fill(rings) {
     const mine = holes.filter((h) => inside(h[0], o) && !outer.some((q) => q !== o && area(q) < area(o) && inside(h[0], q) && inside(q[0], o)));
     const all = [o, ...mine].flat();
     const v2 = (r) => r.map(([x, y]) => new Vector2(x, y));
-    for (const [a, b, c] of ShapeUtils.triangulateShape(v2(o), mine.map(v2))) tris.push([all[a], all[b], all[c]]);
+    for (const [a, b, c] of untangle(all, ShapeUtils.triangulateShape(v2(o), mine.map(v2)))) tris.push([all[a], all[b], all[c]]);
   }
   return tris;
 }
