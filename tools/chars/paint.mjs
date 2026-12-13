@@ -13,7 +13,6 @@ const EYE = { u: 104, v: 146, half: 34 };
 const MOUTH = { v: 193, y: 0.432 };
 const CHIN = { v: 220, y: 0.37 };
 const OUTLINE = 76;
-const LOWER = { grow: 1.5, out: 1.35, down: 1.15 };
 const MAX_ANGLE = 1.9;
 const LAYER = (k) => 0.001 + k * 0.0006;
 const MIN_NZ = 0.15;
@@ -27,6 +26,7 @@ const TOL = 0.3;
 const MIN_AREA = 2;
 const SYMMETRIC = 0.6;
 const BROW_V = 131;
+const LOWER = { grow: 1.4, down: 0.006, gap: 0.004, chin: 0.006 };
 
 const toFace = (eye) => ([u, v]) => {
   const s = eye.x / EYE.half, d = Math.abs(u - EYE.u);
@@ -234,11 +234,47 @@ function fill(rings) {
   return tris;
 }
 
-function project(face, eye, layers, color) {
+function enlarge(front, eye, at, put) {
+  const R = eye.x / Math.sin(eye.a);
+  const parent = at.map((_, i) => i);
+  const find = (x) => { while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; } return x; };
+  const seen = new Map();
+  at.forEach(({ p, k }, v) => {
+    const key = `${k},${p[0].toFixed(6)},${p[1].toFixed(6)}`;
+    if (seen.has(key)) parent[find(v)] = find(seen.get(key)); else seen.set(key, v);
+    if (v % 3) parent[find(v)] = find(v - (v % 3));
+  });
+  const box = new Map();
+  at.forEach(({ p }, v) => { const r = find(v), b = box.get(r) ?? [Infinity, -Infinity, -Infinity]; box.set(r, [Math.min(b[0], p[0]), Math.max(b[1], p[0]), Math.max(b[2], p[1])]); });
+  const group = at.map((_, v) => v).filter((v) => { const b = box.get(find(v)); return b[2] < eye.y - LOWER.gap && b[2] > MOUTH.y && (b[0] > 0 || b[1] < 0); });
+  if (!group.length) return;
+  const w = group.map((v) => [at[v].p[0] * R, at[v].p[1]]);
+  const lo = [Math.min(...w.map((q) => q[0])), Math.min(...w.map((q) => q[1]))], hi = [Math.max(...w.map((q) => q[0])), Math.max(...w.map((q) => q[1]))];
+  const chin = Math.min(...front.filter((f) => f.P.some((q) => Math.abs(q[0]) < 0.2)).flatMap((f) => f.P.map((q) => q[1]))) + LOWER.chin;
+  const roof = eye.y - LOWER.gap;
+  const g = Math.min(LOWER.grow, (roof - chin) / (hi[1] - lo[1]));
+  const c = [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2];
+  const half = (hi[1] - lo[1]) * g / 2;
+  const cy = Math.min(roof - half, Math.max(chin + half, c[1] - LOWER.down));
+  group.forEach((v, i) => {
+    const p = [(c[0] + (w[i][0] - c[0]) * g) / R, cy + (w[i][1] - c[1]) * g];
+    let best = null;
+    for (const f of front) {
+      const l = bary(f.P, p);
+      const worst = Math.min(...l);
+      if (!best || worst > best.worst) best = { f, l, worst };
+    }
+    const l = best.l.map((x) => Math.max(0, x)), sum = l[0] + l[1] + l[2];
+    const f = topAt(front, p) ?? best.f;
+    put(v, f, f === best.f ? l.map((x) => x / sum) : bary(f.P, p), at[v].k);
+  });
+}
+
+function project(face, eye, layers, color, lower) {
   const front = frontTris(face, color);
   const plane = planes(front);
   const map = toFace(eye);
-  const pos = [], nrm = [], uv = [], joints = [], weights = [];
+  const pos = [], nrm = [], uv = [], joints = [], weights = [], at = [];
   const containing = (ids, p) => {
     let best = null;
     for (const i of ids) {
@@ -247,6 +283,16 @@ function project(face, eye, layers, color) {
       if (!best || worst > best.worst) best = { f: front[i], worst };
     }
     return best.f;
+  };
+  const put = (v, f, l, k) => {
+    const q = [0, 1, 2].map((a) => l[0] * f.Q[0][a] + l[1] * f.Q[1][a] + l[2] * f.Q[2][a]);
+    const vn = [0, 1, 2].map((a) => l.reduce((s, w, i) => s + w * face.nrm[(f.t * 3 + i) * 3 + a], 0));
+    const len = Math.hypot(...vn) || 1;
+    const n = vn.map((x) => x / len), off = LAYER(k);
+    pos.splice(v * 3, 3, q[0] + n[0] * off, q[1] + n[1] * off, q[2] + n[2] * off);
+    nrm.splice(v * 3, 3, ...n);
+    joints.splice(v * 4, 4, ...face.joints.subarray(f.t * 12, f.t * 12 + 4));
+    weights.splice(v * 4, 4, ...face.weights.subarray(f.t * 12, f.t * 12 + 4));
   };
   layers.forEach((layer, k) => {
     const cell = snap(layer.rgb, color);
@@ -277,20 +323,14 @@ function project(face, eye, layers, color) {
         const ccw = area(t) > 0 ? t : [t[0], t[2], t[1]];
         for (const p of ccw) {
           const f = containing(ids, p);
-          const l = bary(f.P, p);
-          const q = [0, 1, 2].map((a) => l[0] * f.Q[0][a] + l[1] * f.Q[1][a] + l[2] * f.Q[2][a]);
-          const vn = [0, 1, 2].map((a) => l.reduce((s, w, i) => s + w * face.nrm[(f.t * 3 + i) * 3 + a], 0));
-          const len = Math.hypot(...vn) || 1;
-          const n = vn.map((x) => x / len), off = LAYER(k);
-          pos.push(q[0] + n[0] * off, q[1] + n[1] * off, q[2] + n[2] * off);
-          nrm.push(...n);
+          put(pos.length / 3, f, bary(f.P, p), k);
+          at.push({ p, k });
           uv.push(...cell);
-          joints.push(...face.joints.subarray(f.t * 12, f.t * 12 + 4));
-          weights.push(...face.weights.subarray(f.t * 12, f.t * 12 + 4));
         }
       }
     }
   });
+  if (lower) enlarge(front, eye, at, put);
   const key = new Map(), index = [], keep = [];
   for (let v = 0; v < pos.length / 3; v++) {
     const k = [...pos.slice(v * 3, v * 3 + 3), ...nrm.slice(v * 3, v * 3 + 3)].map((x) => x.toFixed(6)).concat(uv.slice(v * 2, v * 2 + 2), joints.slice(v * 4, v * 4 + 4)).join(',');
@@ -339,24 +379,12 @@ function mirrored(rings) {
 const layer = (rgb, rings) => ({ rgb, tris: triangulate(mirrored(rings)) });
 const centreV = (r) => r.reduce((s, p) => s + p[1], 0) / r.length;
 
-function lower(rings) {
-  const outer = rings.filter((r) => area(r) > 0);
-  const owner = (r) => (area(r) > 0 ? r : outer.filter((o) => inside(r[0], o)).sort((a, b) => area(a) - area(b))[0]);
-  return rings.map((r) => {
-    const o = owner(r);
-    if (!o || Math.min(...o.map((p) => p[1])) < EYE.v + 4) return r;
-    const c = [0, 1].map((k) => o.reduce((s, p) => s + p[k], 0) / o.length);
-    const to = [EYE.u + (c[0] - EYE.u) * LOWER.out, Math.min(EYE.v + (c[1] - EYE.v) * LOWER.down, CHIN.v - (Math.max(...o.map((p) => p[1])) - c[1]) * LOWER.grow)];
-    return r.map((p) => [to[0] + (p[0] - c[0]) * LOWER.grow, to[1] + (p[1] - c[1]) * LOWER.grow]);
-  });
-}
-
 function designs() {
   const out = [];
   for (const file of readdirSync(SRC).filter((f) => f.endsWith('.svg')).sort()) {
     const name = file.replace(/\.svg$/, '');
     const paths = readDesign(join(SRC, file));
-    out.push({ id: `paint-${name}`, slot: 'paint', file, layers: paths.filter((p) => !p.liner).map((p) => layer(p.rgb, lower(p.rings))) });
+    out.push({ id: `paint-${name}`, slot: 'paint', file, layers: paths.filter((p) => !p.liner).map((p) => layer(p.rgb, p.rings)) });
     for (const p of paths.filter((q) => q.liner)) {
       const brows = p.rings.filter((r) => centreV(r) < BROW_V), eyes = p.rings.filter((r) => centreV(r) >= BROW_V);
       if (eyes.length) out.push({ id: `liner-${name}-eyes`, slot: 'liner', file, layers: [layer(p.rgb, eyes)] });
@@ -384,7 +412,7 @@ export function buildPaints(faces, plainFace, out) {
     const colours = new Set();
     for (const { ids, rep, eye } of shapes) {
       const { glb, soup } = faces.get(rep);
-      const paint = project(soup, eye, layers, color);
+      const paint = project(soup, eye, layers, color, slot === 'paint');
       const name = rep === plainFace ? id : `${id}.${rep}`;
       writeSkinnedPart(join(out, `${name}.glb`), glb, paint, name, { taalei: { part: slot, from: `tools/chars/paints/${file}`, face: rep } });
       for (const f of ids) fits[f] = name;
