@@ -38,7 +38,7 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'container-block', 'container-pan', 'container-cookpot', 'building-structure-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'infra-bench', 'decor-light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'building-fixed-walllamp', 'building-fixed-ceilinglamp', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'resource-food',
+    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'container-block', 'container-pan', 'container-cookpot', 'sweep-structure-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'infra-bench', 'decor-light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'building-fixed-walllamp', 'building-fixed-ceilinglamp', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'resource-food',
       'resource', 'sym', 'instrument', 'actor-held-utensil', 'tbd'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
@@ -51,8 +51,8 @@ const SCALE_TABS = [
       'infra-trap'],
   },
   { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building-finished', 'infra', 'infra-road', 'infra-path', 'infra-track', 'infra-bridge', 'building-finished-structure-mine', 'resource-material-component-pipe', 'infra-playground', 'infra-skatepark', 'building-fixed-heating', 'building-fixed-stove', 'building-fixed', 'building-fixed-solar', 'building-fixed-antenna', 'building-fixed-oven', 'building-fixed-extractor', 'building-loose-laundry', 'building-loose-fridge', 'building-loose-microwave',
-    'sweep-sign', 'decor-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'building-structure-fireplace'] },
-  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['building-structure-chimney', 'building-structure-window', 'building-structure-pillar', 'infra-tunnel', 'infra-puzzle', 'infra-ramp', 'building-fixed-door', 'infra-barrier-gate', 'building-structure-floor', 'building-structure-roof', 'building-structure-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'building-structure-doorway', 'building-structure-stairs', 'infra-ladder', 'infra-platform'] },
+    'sweep-sign', 'decor-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'sweep-structure-fireplace'] },
+  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['sweep-structure-chimney', 'sweep-structure-window', 'sweep-structure-pillar', 'infra-tunnel', 'infra-puzzle', 'infra-ramp', 'building-fixed-door', 'infra-barrier-gate', 'sweep-structure-floor', 'sweep-structure-roof', 'sweep-structure-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'sweep-structure-doorway', 'sweep-structure-stairs', 'infra-ladder', 'infra-platform'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
 ];
@@ -70,7 +70,7 @@ const tabOf = (kind) => {
 };
 
 const TOP_VIEW = new Set(['container-plate', 'building-loose-rug', 'building-loose-mat',
-  'building-structure-floor', 'env-terrain-remains', 'env-terrain-ground']);
+  'sweep-structure-floor', 'env-terrain-remains', 'env-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
