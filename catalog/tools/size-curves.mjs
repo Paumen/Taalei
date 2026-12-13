@@ -104,7 +104,7 @@ const SIZES = {
   'actor-held-shield': 0.7,
   'resource-knowledge-book-closed': 0.25,
   'resource-knowledge-book-open': 0.4,
-  'resource-material-component-key': 0.08,
+  'sweep-key': 0.08,
   'resource-knowledge-scroll': 0.3,
   'resource-knowledge-scroll-rolled': 0.3,
   'infra-target-bullseye': 1.2,
