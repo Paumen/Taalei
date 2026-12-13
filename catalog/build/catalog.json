@@ -30668,27 +30668,6 @@
    "count": 5
   },
   {
-   "id": "building-loose-chair",
-   "name": "Chair",
-   "type": "kind",
-   "description": "chair, throne",
-   "count": 90
-  },
-  {
-   "id": "building-loose-chair-desk",
-   "name": "Desk chair",
-   "type": "kind",
-   "description": "desk chair, office chair",
-   "count": 18
-  },
-  {
-   "id": "building-loose-chair-lounge",
-   "name": "Lounge chair",
-   "type": "kind",
-   "description": "armchair, lounge chair",
-   "count": 18
-  },
-  {
    "id": "building-loose-table",
    "name": "Table",
    "type": "kind",
@@ -30792,34 +30771,6 @@
    "type": "kind",
    "description": "bathroom mirror",
    "count": 9
-  },
-  {
-   "id": "building-loose-sofa",
-   "name": "Sofa",
-   "type": "kind",
-   "description": "Upholstered seat for several people: couch, sofa, lounge sofa.",
-   "count": 26
-  },
-  {
-   "id": "building-loose-stool",
-   "name": "Stool",
-   "type": "kind",
-   "description": "stool",
-   "count": 47
-  },
-  {
-   "id": "building-loose-stool-bar",
-   "name": "Bar stool",
-   "type": "kind",
-   "description": "Tall stool for a bar, counter or lab bench.",
-   "count": 14
-  },
-  {
-   "id": "building-loose-stool-foot",
-   "name": "Foot",
-   "type": "kind",
-   "description": "footstool, ottoman, footrest, pouffe",
-   "count": 3
   },
   {
    "id": "building-loose-bookcase",
@@ -30932,6 +30883,62 @@
    "type": "kind",
    "description": "Metalworking: anvils, grinders, furnaces, smelters, bellows.",
    "count": 0
+  },
+  {
+   "id": "building-loose-seating",
+   "name": "Seating",
+   "type": "kind",
+   "description": "",
+   "count": 163
+  },
+  {
+   "id": "building-loose-seating-chair",
+   "name": "Chair",
+   "type": "kind",
+   "description": "chair, throne",
+   "count": 90
+  },
+  {
+   "id": "building-loose-seating-chair-desk",
+   "name": "Desk chair",
+   "type": "kind",
+   "description": "desk chair, office chair",
+   "count": 18
+  },
+  {
+   "id": "building-loose-seating-chair-lounge",
+   "name": "Lounge chair",
+   "type": "kind",
+   "description": "armchair, lounge chair",
+   "count": 18
+  },
+  {
+   "id": "building-loose-seating-sofa",
+   "name": "Sofa",
+   "type": "kind",
+   "description": "Upholstered seat for several people: couch, sofa, lounge sofa.",
+   "count": 26
+  },
+  {
+   "id": "building-loose-seating-stool",
+   "name": "Stool",
+   "type": "kind",
+   "description": "stool",
+   "count": 47
+  },
+  {
+   "id": "building-loose-seating-stool-bar",
+   "name": "Bar stool",
+   "type": "kind",
+   "description": "Tall stool for a bar, counter or lab bench.",
+   "count": 14
+  },
+  {
+   "id": "building-loose-seating-stool-foot",
+   "name": "Foot",
+   "type": "kind",
+   "description": "footstool, ottoman, footrest, pouffe",
+   "count": 3
   },
   {
    "id": "building-finished",
@@ -32800,9 +32807,6 @@
   "building-loose-bed-bunk",
   "building-loose-bed-king",
   "building-loose-bookcase",
-  "building-loose-chair",
-  "building-loose-chair-desk",
-  "building-loose-chair-lounge",
   "building-loose-curtain",
   "building-loose-dresser",
   "building-loose-floorlamp",
@@ -32813,10 +32817,13 @@
   "building-loose-pillow",
   "building-loose-rack",
   "building-loose-rack-coat",
+  "building-loose-seating-chair",
+  "building-loose-seating-chair-desk",
+  "building-loose-seating-chair-lounge",
+  "building-loose-seating-stool",
+  "building-loose-seating-stool-bar",
+  "building-loose-seating-stool-foot",
   "building-loose-shelf",
-  "building-loose-stool",
-  "building-loose-stool-bar",
-  "building-loose-stool-foot",
   "building-loose-table-game",
   "building-loose-tablelamp",
   "building-loose-wardrobe",
@@ -33945,24 +33952,6 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
-  "building-loose-chair": {
-   "high.max": 8,
-   "longest.min": 0.35,
-   "longest.max": 0.5,
-   "tpu.max": 5000
-  },
-  "building-loose-chair-desk": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.6,
-   "tpu.max": 5000
-  },
-  "building-loose-chair-lounge": {
-   "high.max": 8,
-   "longest.min": 0.35,
-   "longest.max": 0.7,
-   "tpu.max": 5000
-  },
   "building-loose-curtain": {
    "high.max": 8,
    "longest.min": 0.6,
@@ -34035,35 +34024,53 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
-  "building-loose-shelf": {
+  "building-loose-seating-chair": {
    "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.8,
+   "longest.min": 0.35,
+   "longest.max": 0.5,
    "tpu.max": 5000
   },
-  "building-loose-sofa": {
+  "building-loose-seating-chair-desk": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.6,
+   "tpu.max": 5000
+  },
+  "building-loose-seating-chair-lounge": {
+   "high.max": 8,
+   "longest.min": 0.35,
+   "longest.max": 0.7,
+   "tpu.max": 5000
+  },
+  "building-loose-seating-sofa": {
    "high.min": 0.35,
    "high.max": 0.5,
    "longest.min": 0.05,
    "longest.max": 30,
    "tpu.max": 5000
   },
-  "building-loose-stool": {
+  "building-loose-seating-stool": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.3,
    "tpu.max": 5000
   },
-  "building-loose-stool-bar": {
+  "building-loose-seating-stool-bar": {
    "high.max": 8,
    "longest.min": 0.35,
    "longest.max": 0.5,
    "tpu.max": 5000
   },
-  "building-loose-stool-foot": {
+  "building-loose-seating-stool-foot": {
    "high.max": 8,
    "longest.min": 0.35,
    "longest.max": 0.6,
+   "tpu.max": 5000
+  },
+  "building-loose-shelf": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.8,
    "tpu.max": 5000
   },
   "building-loose-table": {
@@ -38327,7 +38334,7 @@
    "collection": "3dm",
    "name": "camp-chair",
    "hash": "3d8dcee8fd",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.217,
@@ -41615,7 +41622,7 @@
    "collection": "3dm",
    "name": "chair",
    "hash": "c4b5e3d000",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.338,
@@ -51026,7 +51033,7 @@
    "kit": "cafe",
    "name": "barstool",
    "hash": "87b1115a5d",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.29,
@@ -51106,7 +51113,7 @@
    "kit": "cafe",
    "name": "chair",
    "hash": "54fb0b80d7",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.24,
@@ -57374,7 +57381,7 @@
    "kit": "dungeon",
    "name": "woodchair-001",
    "hash": "838b085e3c",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.214,
@@ -57413,7 +57420,7 @@
    "kit": "dungeon",
    "name": "woodchair",
    "hash": "33723527e5",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.199,
@@ -60187,7 +60194,7 @@
    "collection": "emace",
    "name": "chair",
    "hash": "afcafdf12b",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.222,
@@ -65094,7 +65101,7 @@
    "collection": "emace",
    "name": "stool",
    "hash": "b406f48323",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.25,
@@ -74851,7 +74858,7 @@
    "collection": "fs-buildings",
    "name": "chair-dining",
    "hash": "a6fc52bd3c",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.262,
@@ -76720,7 +76727,7 @@
    "collection": "fs-buildings",
    "name": "sofa-center",
    "hash": "a3d3e8fc8c",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "s",
    "wdh": [
     0.45,
@@ -76764,7 +76771,7 @@
    "collection": "fs-buildings",
    "name": "sofa-corner",
    "hash": "701ad1db25",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "s",
    "wdh": [
     0.45,
@@ -76808,7 +76815,7 @@
    "collection": "fs-buildings",
    "name": "sofa-end",
    "hash": "947ae3df0f",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "s",
    "wdh": [
     0.068,
@@ -76849,7 +76856,7 @@
    "collection": "fs-buildings",
    "name": "sofa-footrest",
    "hash": "ad489a4332",
-   "kind": "building-loose-stool-foot",
+   "kind": "building-loose-seating-stool-foot",
    "size": "s",
    "wdh": [
     0.45,
@@ -76985,7 +76992,7 @@
    "collection": "fs-buildings",
    "name": "stool-kitchen-bar",
    "hash": "0577a94e63",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.191,
@@ -96377,7 +96384,7 @@
    "kit": "household",
    "name": "armchair",
    "hash": "be2b6ed885",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.509,
@@ -97024,7 +97031,7 @@
    "kit": "household",
    "name": "chair",
    "hash": "2c2dac7d03",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.223,
@@ -97354,7 +97361,7 @@
    "kit": "household",
    "name": "couch",
    "hash": "d835a1d3bb",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.931,
@@ -98902,7 +98909,7 @@
    "kit": "household",
    "name": "rocking-chair",
    "hash": "cc9c17e729",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.382,
@@ -99185,7 +99192,7 @@
    "kit": "household",
    "name": "stool",
    "hash": "8ad2329b43",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.155,
@@ -102629,7 +102636,7 @@
    "collection": "ipoly",
    "name": "stool",
    "hash": "6ae573e29f",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.237,
@@ -102988,7 +102995,7 @@
    "collection": "isa-tt",
    "name": "chair",
    "hash": "7644441283",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.265,
@@ -111176,7 +111183,7 @@
    "collection": "isa-tt",
    "name": "chair",
    "hash": "ec3d5fc5f7",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.232,
@@ -121116,7 +121123,7 @@
    "kit": "jb-kitchen",
    "name": "chair",
    "hash": "941c03aedd",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.193,
@@ -121732,7 +121739,7 @@
    "kit": "jb-kitchen",
    "name": "stool",
    "hash": "664d2aa641",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.179,
@@ -130102,7 +130109,7 @@
    "kit": "kay-dun-1",
    "name": "chair-rounded",
    "hash": "77a718d4d6",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.299,
@@ -135193,7 +135200,7 @@
    "kit": "kay-dun-1",
    "name": "stool-rounded",
    "hash": "57d358540a",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.297,
@@ -137127,7 +137134,7 @@
    "collection": "kay-interior",
    "name": "chair",
    "hash": "a0b7649a52",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.225,
@@ -140145,7 +140152,7 @@
    "collection": "kay-interior",
    "name": "stool",
    "hash": "4500af5189",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.225,
@@ -143267,7 +143274,7 @@
    "collection": "kay-interior",
    "name": "chair-a",
    "hash": "880904a8e0",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.225,
@@ -143310,7 +143317,7 @@
    "collection": "kay-interior",
    "name": "chair-b",
    "hash": "8acd005b7f",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.225,
@@ -147543,7 +147550,7 @@
    "collection": "kay-interior",
    "name": "stool",
    "hash": "a334082290",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.225,
@@ -151821,7 +151828,7 @@
    "collection": "kay-interior",
    "name": "armchair-pillows",
    "hash": "2b8c3cbf60",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.54,
@@ -151865,7 +151872,7 @@
    "collection": "kay-interior",
    "name": "armchair",
    "hash": "6766ee3fcf",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.54,
@@ -152570,7 +152577,7 @@
    "collection": "kay-interior",
    "name": "chair-a-wood",
    "hash": "557048cf62",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.225,
@@ -152610,7 +152617,7 @@
    "collection": "kay-interior",
    "name": "chair-a",
    "hash": "9e3b6fe425",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.225,
@@ -152654,7 +152661,7 @@
    "collection": "kay-interior",
    "name": "chair-b-wood",
    "hash": "398da507cc",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.225,
@@ -152695,7 +152702,7 @@
    "collection": "kay-interior",
    "name": "chair-b",
    "hash": "003cc831d4",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.225,
@@ -152739,7 +152746,7 @@
    "collection": "kay-interior",
    "name": "chair-c",
    "hash": "ac8478e291",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.225,
@@ -152783,7 +152790,7 @@
    "collection": "kay-interior",
    "name": "chair-stool-wood",
    "hash": "a038b3036a",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.225,
@@ -152824,7 +152831,7 @@
    "collection": "kay-interior",
    "name": "chair-stool",
    "hash": "3681a23bb6",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.225,
@@ -152868,7 +152875,7 @@
    "collection": "kay-interior",
    "name": "couch-pillows",
    "hash": "4523f3d08a",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.9,
@@ -152913,7 +152920,7 @@
    "collection": "kay-interior",
    "name": "couch",
    "hash": "77e1fa7c3a",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.9,
@@ -161191,7 +161198,7 @@
    "kit": "kay-holiday",
    "name": "armchair",
    "hash": "2d6a7dba07",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.549,
@@ -161778,7 +161785,7 @@
    "kit": "kay-holiday",
    "name": "footstool",
    "hash": "e434cd6bb2",
-   "kind": "building-loose-stool-foot",
+   "kind": "building-loose-seating-stool-foot",
    "size": "s",
    "wdh": [
     0.371,
@@ -163193,7 +163200,7 @@
    "kit": "kay-holiday",
    "name": "stool",
    "hash": "2a16f61182",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.3,
@@ -166394,7 +166401,7 @@
    "kit": "kay-mixed",
    "name": "gamer-chair-a",
    "hash": "09eb70b68a",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.331,
@@ -166442,7 +166449,7 @@
    "kit": "kay-mixed",
    "name": "gamer-chair-b",
    "hash": "7fd8b9a66a",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.331,
@@ -208503,7 +208510,7 @@
    "kit": "ken-furniture",
    "name": "chair-cushion",
    "hash": "76c3e6c5b0",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.211,
@@ -208546,7 +208553,7 @@
    "kit": "ken-furniture",
    "name": "chair-desk",
    "hash": "a2bc462038",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.364,
@@ -208588,7 +208595,7 @@
    "kit": "ken-furniture",
    "name": "chair-modern-cushion",
    "hash": "8937f08217",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.213,
@@ -208631,7 +208638,7 @@
    "kit": "ken-furniture",
    "name": "chair-modern-frame-cushion",
    "hash": "1980f0789f",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.208,
@@ -208674,7 +208681,7 @@
    "kit": "ken-furniture",
    "name": "chair-rounded",
    "hash": "bd96895553",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.193,
@@ -208713,7 +208720,7 @@
    "kit": "ken-furniture",
    "name": "chair",
    "hash": "522bfea95d",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.215,
@@ -210630,7 +210637,7 @@
    "kit": "ken-furniture",
    "name": "lounge-chair-relax",
    "hash": "fd98283a2a",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.459,
@@ -210676,7 +210683,7 @@
    "kit": "ken-furniture",
    "name": "lounge-chair",
    "hash": "28cfdb21ca",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "s",
    "wdh": [
     0.443,
@@ -210719,7 +210726,7 @@
    "kit": "ken-furniture",
    "name": "lounge-design-chair",
    "hash": "944ffcbddb",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.618,
@@ -210761,7 +210768,7 @@
    "kit": "ken-furniture",
    "name": "lounge-design-sofa-corner",
    "hash": "3e805b6ddd",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     1.143,
@@ -210811,7 +210818,7 @@
    "kit": "ken-furniture",
    "name": "lounge-design-sofa",
    "hash": "0e2472b369",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.981,
@@ -210854,7 +210861,7 @@
    "kit": "ken-furniture",
    "name": "lounge-sofa-corner",
    "hash": "ea613a59bd",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.887,
@@ -210898,7 +210905,7 @@
    "kit": "ken-furniture",
    "name": "lounge-sofa-long",
    "hash": "5be66d89c4",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.887,
@@ -210941,7 +210948,7 @@
    "kit": "ken-furniture",
    "name": "lounge-sofa-ottoman",
    "hash": "06b6175328",
-   "kind": "building-loose-stool-foot",
+   "kind": "building-loose-seating-stool-foot",
    "size": "s",
    "wdh": [
     0.398,
@@ -210983,7 +210990,7 @@
    "kit": "ken-furniture",
    "name": "lounge-sofa",
    "hash": "f212efce90",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.887,
@@ -211858,7 +211865,7 @@
    "kit": "ken-furniture",
    "name": "stool-bar-square",
    "hash": "388cc6ec22",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.169,
@@ -211901,7 +211908,7 @@
    "kit": "ken-furniture",
    "name": "stool-bar",
    "hash": "c0effc7693",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.255,
@@ -221885,7 +221892,7 @@
    "collection": "ken-mini",
    "name": "chair",
    "hash": "adcfdd1760",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.308,
@@ -243052,7 +243059,7 @@
    "kit": "ken-space",
    "name": "desk-chair-arms",
    "hash": "cdf9ab8a54",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.435,
@@ -243096,7 +243103,7 @@
    "kit": "ken-space",
    "name": "desk-chair-stool",
    "hash": "9e0ad5fdf4",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.211,
@@ -243140,7 +243147,7 @@
    "kit": "ken-space",
    "name": "desk-chair",
    "hash": "9df9e0a45f",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "s",
    "wdh": [
     0.263,
@@ -246769,7 +246776,7 @@
    "kit": "ken-station",
    "name": "chair-armrest-headrest",
    "hash": "384b85b461",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.427,
@@ -246816,7 +246823,7 @@
    "kit": "ken-station",
    "name": "chair-armrest",
    "hash": "27bd553b76",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.5,
@@ -246863,7 +246870,7 @@
    "kit": "ken-station",
    "name": "chair-cushion-headrest",
    "hash": "1360f7c694",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.256,
@@ -246910,7 +246917,7 @@
    "kit": "ken-station",
    "name": "chair-cushion",
    "hash": "39d37a47bc",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.3,
@@ -246957,7 +246964,7 @@
    "kit": "ken-station",
    "name": "chair-headrest",
    "hash": "f047b98d90",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.256,
@@ -247004,7 +247011,7 @@
    "kit": "ken-station",
    "name": "chair",
    "hash": "c5418f59d9",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.3,
@@ -257052,7 +257059,7 @@
    "collection": "ken-village",
    "name": "stall-stool",
    "hash": "49bd9913f2",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.234,
@@ -269857,7 +269864,7 @@
    "kit": "lpa-construction",
    "name": "ladder-b",
    "hash": "9ff839fcff",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.251,
@@ -272862,7 +272869,7 @@
    "kit": "lpa-home",
    "name": "armchair-a",
    "hash": "4d71be508d",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.615,
@@ -272905,7 +272912,7 @@
    "kit": "lpa-home",
    "name": "armchair-b",
    "hash": "73a8211aa6",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.585,
@@ -272945,7 +272952,7 @@
    "kit": "lpa-home",
    "name": "bar-chair",
    "hash": "76015165fe",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.194,
@@ -272985,7 +272992,7 @@
    "kit": "lpa-home",
    "name": "bar-stool",
    "hash": "8e7b3df1c0",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.254,
@@ -273759,7 +273766,7 @@
    "kit": "lpa-home",
    "name": "chair",
    "hash": "c5a13a2a39",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.203,
@@ -275223,7 +275230,7 @@
    "kit": "lpa-home",
    "name": "office-chair",
    "hash": "109fb3ed76",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "s",
    "wdh": [
     0.439,
@@ -275786,7 +275793,7 @@
    "kit": "lpa-home",
    "name": "sofa-a",
    "hash": "94de391522",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.851,
@@ -275829,7 +275836,7 @@
    "kit": "lpa-home",
    "name": "sofa-b",
    "hash": "325ea7853d",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     1.173,
@@ -275915,7 +275922,7 @@
    "kit": "lpa-home",
    "name": "stool",
    "hash": "9df652f74a",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.25,
@@ -281433,7 +281440,7 @@
    "kit": "lpa-west",
    "name": "chair",
    "hash": "7996945f0b",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.205,
@@ -294679,7 +294686,7 @@
    "kit": "m3-base",
    "name": "deck-chair",
    "hash": "0675ca73e6",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.364,
@@ -295165,7 +295172,7 @@
    "kit": "m3-base",
    "name": "dining-chair-01",
    "hash": "d731018d6a",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.23,
@@ -295206,7 +295213,7 @@
    "kit": "m3-base",
    "name": "dining-chair-02",
    "hash": "1f60e9b487",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.24,
@@ -298199,7 +298206,7 @@
    "kit": "m3-base",
    "name": "folded-chair-01",
    "hash": "356342cbe7",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.192,
@@ -298244,7 +298251,7 @@
    "kit": "m3-base",
    "name": "folded-chair-02",
    "hash": "8d0dcacf43",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.191,
@@ -298289,7 +298296,7 @@
    "kit": "m3-base",
    "name": "folding-camping-stool",
    "hash": "aaf80cf9a3",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.199,
@@ -298332,7 +298339,7 @@
    "kit": "m3-base",
    "name": "folding-chair-01",
    "hash": "e981ade53b",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.213,
@@ -298384,7 +298391,7 @@
    "kit": "m3-base",
    "name": "folding-chair-02",
    "hash": "3a81dd03f8",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.208,
@@ -298429,7 +298436,7 @@
    "kit": "m3-base",
    "name": "folding-stool-01",
    "hash": "9702844788",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.251,
@@ -306328,7 +306335,7 @@
    "kit": "m3-base",
    "name": "library-stool",
    "hash": "0fe3e249de",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.269,
@@ -307005,7 +307012,7 @@
    "kit": "m3-base",
    "name": "lounge-chair-01",
    "hash": "bcb62ab364",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.416,
@@ -308884,7 +308891,7 @@
    "kit": "m3-base",
    "name": "office-chair",
    "hash": "8dd02c683c",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.399,
@@ -309590,7 +309597,7 @@
    "kit": "m3-base",
    "name": "outdoor-folding-chair",
    "hash": "0b6a59c21b",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.254,
@@ -313124,7 +313131,7 @@
    "kit": "m3-base",
    "name": "pub-stool",
    "hash": "7a6f91772a",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.253,
@@ -318075,7 +318082,7 @@
    "kit": "m3-base",
    "name": "small-plastic-chair",
    "hash": "8fea1b190c",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.249,
@@ -319871,7 +319878,7 @@
    "kit": "m3-base",
    "name": "stepstool",
    "hash": "c28d46e065",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.238,
@@ -320480,7 +320487,7 @@
    "kit": "m3-base",
    "name": "stool-01",
    "hash": "a6a8767113",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.176,
@@ -325194,7 +325201,7 @@
    "kit": "m3-base",
    "name": "wooden-chair-01",
    "hash": "b3bd93c5dd",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.244,
@@ -325399,7 +325406,7 @@
    "kit": "m3-base",
    "name": "wooden-lab-stool",
    "hash": "9c433a26de",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.245,
@@ -325855,7 +325862,7 @@
    "kit": "m3-base",
    "name": "wooden-top-stool",
    "hash": "83eb878545",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.213,
@@ -339783,7 +339790,7 @@
    "kit": "props",
    "name": "stool-a",
    "hash": "bab2b5cc40",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.285,
@@ -340395,7 +340402,7 @@
    "kit": "quat-apocalypse",
    "name": "couch-damaged",
    "hash": "ffc21518e3",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.9,
@@ -346760,7 +346767,7 @@
    "collection": "quat-dun",
    "name": "chair",
    "hash": "ee6c76f0d9",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.261,
@@ -347539,7 +347546,7 @@
    "kit": "quat-essentials",
    "name": "chair",
    "hash": "94e4f50496",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.22,
@@ -354997,7 +355004,7 @@
    "kit": "quat-furniture",
    "name": "armchair",
    "hash": "4d1a699d82",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "s",
    "wdh": [
     0.491,
@@ -355258,7 +355265,7 @@
    "kit": "quat-furniture",
    "name": "chair",
    "hash": "16a7987daa",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.242,
@@ -355582,7 +355589,7 @@
    "kit": "quat-furniture",
    "name": "office-chair",
    "hash": "d2e52c48a2",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.382,
@@ -355628,7 +355635,7 @@
    "kit": "quat-furniture",
    "name": "sofa-a",
    "hash": "20140ae7b1",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     1.272,
@@ -355671,7 +355678,7 @@
    "kit": "quat-furniture",
    "name": "sofa-b",
    "hash": "7433c73b55",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     1.201,
@@ -355713,7 +355720,7 @@
    "kit": "quat-furniture",
    "name": "sofa-corner",
    "hash": "7957f75350",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     1.201,
@@ -355754,7 +355761,7 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 5503 over max 5000 (building-loose-sofa)"
+     "text": "tpu 5503 over max 5000 (building-loose-seating-sofa)"
     }
    ]
   },
@@ -355762,7 +355769,7 @@
    "kit": "quat-furniture",
    "name": "stool",
    "hash": "1f3149e0e2",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.224,
@@ -356476,7 +356483,7 @@
    "kit": "quat-interior",
    "name": "armchair-a",
    "hash": "874fb59d54",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.645,
@@ -356518,7 +356525,7 @@
    "kit": "quat-interior",
    "name": "armchair-b",
    "hash": "86751ef17a",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.552,
@@ -357357,7 +357364,7 @@
    "kit": "quat-interior",
    "name": "chair-a",
    "hash": "c5fadbcfa7",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.206,
@@ -357398,7 +357405,7 @@
    "kit": "quat-interior",
    "name": "chair-b",
    "hash": "9d84cae417",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.183,
@@ -357439,7 +357446,7 @@
    "kit": "quat-interior",
    "name": "chair-c",
    "hash": "5e56289ab4",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.214,
@@ -357484,7 +357491,7 @@
    "kit": "quat-interior",
    "name": "chair-d",
    "hash": "aef93f9992",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.214,
@@ -357776,7 +357783,7 @@
    "kit": "quat-interior",
    "name": "couch-corner",
    "hash": "6ad4fa924a",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.972,
@@ -357815,7 +357822,7 @@
    "kit": "quat-interior",
    "name": "couch-large-b",
    "hash": "aec7bc97cc",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     1.23,
@@ -357855,7 +357862,7 @@
    "kit": "quat-interior",
    "name": "couch-large",
    "hash": "70e14bb236",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.96,
@@ -357895,7 +357902,7 @@
    "kit": "quat-interior",
    "name": "couch-low",
    "hash": "aa4dc8a099",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     1.243,
@@ -357934,7 +357941,7 @@
    "kit": "quat-interior",
    "name": "couch-medium-a",
    "hash": "eb564761ec",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.872,
@@ -357978,7 +357985,7 @@
    "kit": "quat-interior",
    "name": "couch-medium-b",
    "hash": "3222b75ae3",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.888,
@@ -360235,7 +360242,7 @@
    "kit": "quat-interior",
    "name": "stool",
    "hash": "27728f1f2f",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.223,
@@ -373881,7 +373888,7 @@
    "kit": "quat-props",
    "name": "chair-1",
    "hash": "8372f55123",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.209,
@@ -375214,7 +375221,7 @@
    "kit": "quat-props",
    "name": "stool",
    "hash": "3ea3850991",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.205,
@@ -386593,7 +386600,7 @@
    "kit": "quat-shoot",
    "name": "sofa-small",
    "hash": "c920987dd4",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.698,
@@ -386633,7 +386640,7 @@
    "kit": "quat-shoot",
    "name": "sofa",
    "hash": "7a9cc21f76",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     1.219,
@@ -392035,7 +392042,7 @@
    "kit": "quat-sushi",
    "name": "chair",
    "hash": "3598ca7b83",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "s",
    "wdh": [
     0.395,
@@ -394598,7 +394605,7 @@
    "kit": "quat-sushi",
    "name": "sofa",
    "hash": "b85672cc7e",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.873,
@@ -394768,7 +394775,7 @@
    "kit": "quat-sushi",
    "name": "stool",
    "hash": "cd2db260e8",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.238,
@@ -405220,7 +405227,7 @@
    "kit": "rgp-asia",
    "name": "stool",
    "hash": "827ba7f8ff",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.265,
@@ -414694,7 +414701,7 @@
    "collection": "rgp",
    "name": "stool",
    "hash": "98cb4d9086",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.25,
@@ -416900,7 +416907,7 @@
    "kit": "rgp-props",
    "name": "stool-a",
    "hash": "d71841c05e",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.206,
@@ -417094,7 +417101,7 @@
    "collection": "rgp",
    "name": "armchair",
    "hash": "64963f4d42",
-   "kind": "building-loose-chair-lounge",
+   "kind": "building-loose-seating-chair-lounge",
    "size": "m",
    "wdh": [
     0.585,
@@ -417222,7 +417229,7 @@
    "collection": "rgp",
    "name": "chair",
    "hash": "1134428fdf",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.225,
@@ -417690,7 +417697,7 @@
    "collection": "rgp",
    "name": "sofa",
    "hash": "572b75f3d6",
-   "kind": "building-loose-sofa",
+   "kind": "building-loose-seating-sofa",
    "size": "m",
    "wdh": [
     0.998,
@@ -422870,7 +422877,7 @@
    "collection": "sq-props",
    "name": "lane-single-seat",
    "hash": "fce9e28917",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "s",
    "wdh": [
     0.301,
@@ -423244,7 +423251,7 @@
    "collection": "sq-props",
    "name": "play-stool",
    "hash": "fffcb6865c",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.211,
@@ -424214,7 +424221,7 @@
    "collection": "sq-props",
    "name": "roller-stool",
    "hash": "3439e1631c",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.249,
@@ -424724,7 +424731,7 @@
    "collection": "sq-props",
    "name": "single-seat",
    "hash": "87b5589cff",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.313,
@@ -425696,7 +425703,7 @@
    "collection": "sq-props",
    "name": "lab-stool",
    "hash": "fa1b17f8fc",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.205,
@@ -426039,7 +426046,7 @@
    "collection": "sq-props",
    "name": "plastic-chair",
    "hash": "03728c96b0",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.242,
@@ -428493,7 +428500,7 @@
    "kit": "styloo-farm",
    "name": "bench-small",
    "hash": "6ac4320b3a",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.284,
@@ -435138,7 +435145,7 @@
    "kit": "styloo-furniture",
    "name": "chair-a",
    "hash": "09bebddbce",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.201,
@@ -435178,7 +435185,7 @@
    "kit": "styloo-furniture",
    "name": "chair-b",
    "hash": "88600f9f1e",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.2,
@@ -435218,7 +435225,7 @@
    "kit": "styloo-furniture",
    "name": "chair-c",
    "hash": "5eb3f6b5f1",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.204,
@@ -440039,7 +440046,7 @@
    "kit": "styloo-school",
    "name": "cafeteria-chair-red",
    "hash": "842af66373",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.196,
@@ -440083,7 +440090,7 @@
    "kit": "styloo-school",
    "name": "cafeteria-chair",
    "hash": "df9edd6f8d",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.209,
@@ -441046,7 +441053,7 @@
    "kit": "styloo-school",
    "name": "desk-chair",
    "hash": "7069738f39",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "m",
    "wdh": [
     0.346,
@@ -441285,7 +441292,7 @@
    "kit": "styloo-school",
    "name": "executive-chair",
    "hash": "20733273bb",
-   "kind": "building-loose-chair-desk",
+   "kind": "building-loose-seating-chair-desk",
    "size": "s",
    "wdh": [
     0.328,
@@ -441605,7 +441612,7 @@
    "kit": "styloo-school",
    "name": "lab-stool",
    "hash": "7dc7be2801",
-   "kind": "building-loose-stool-bar",
+   "kind": "building-loose-seating-stool-bar",
    "size": "s",
    "wdh": [
     0.225,
@@ -443660,7 +443667,7 @@
    "kit": "styloo-school",
    "name": "school-chair",
    "hash": "cb1b4dc88f",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.202,
@@ -444134,7 +444141,7 @@
    "kit": "styloo-school",
    "name": "stool-black",
    "hash": "c2d0fe3813",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.2,
@@ -444177,7 +444184,7 @@
    "kit": "styloo-school",
    "name": "stool",
    "hash": "766677155c",
-   "kind": "building-loose-stool",
+   "kind": "building-loose-seating-stool",
    "size": "s",
    "wdh": [
     0.2,
@@ -445045,7 +445052,7 @@
    "kit": "styloo-school",
    "name": "visitor-chair",
    "hash": "84be95deb5",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.184,
@@ -462767,7 +462774,7 @@
    "kit": "western",
    "name": "chair",
    "hash": "a7cc23a78d",
-   "kind": "building-loose-chair",
+   "kind": "building-loose-seating-chair",
    "size": "s",
    "wdh": [
     0.2,
