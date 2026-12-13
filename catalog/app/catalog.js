@@ -393,12 +393,11 @@ function kindPanels(parts) {
 function outlineKinds(grid) {
   const cols = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
   const cells = [...grid.children];
-  let first = 0;
+  const same = (i, j) => cells[j]?.dataset.soort === cells[i].dataset.soort;
   cells.forEach((cell, i) => {
-    if (cell.dataset.soort !== cells[i - 1]?.dataset.soort) first = i;
-    const x = i % cols;
-    cell.toggleAttribute('data-kop', Math.floor(first / cols) === Math.floor(i / cols));
-    cell.toggleAttribute('data-eind', x === cols - 1 || cells[i + 1]?.dataset.soort !== cell.dataset.soort);
+    const top = !same(i, i - cols);
+    cell.toggleAttribute('data-kop', top);
+    cell.toggleAttribute('data-eind', top && (i % cols === cols - 1 || !same(i, i + 1) || same(i + 1, i + 1 - cols)));
   });
 }
 
