@@ -30381,6 +30381,34 @@
    "count": 18
   },
   {
+   "id": "sweep-explosive",
+   "name": "Explosive",
+   "type": "kind",
+   "description": "grenade, bomb, dynamite, landmine, claymore, molotov, c4",
+   "count": 45
+  },
+  {
+   "id": "sweep-ammo",
+   "name": "Ammo",
+   "type": "kind",
+   "description": "bullet, magazine, clip (ammo), arrowhead, cannonball, catapult ball, ballista bolt",
+   "count": 18
+  },
+  {
+   "id": "sweep-camera",
+   "name": "Camera",
+   "type": "kind",
+   "description": "camera, security camera, movie camera, instant camera",
+   "count": 9
+  },
+  {
+   "id": "sweep-execution",
+   "name": "Execution",
+   "type": "kind",
+   "description": "gallows, guillotine, pillory, gibbet",
+   "count": 8
+  },
+  {
    "id": "tbd",
    "name": "TBD",
    "type": "kind",
@@ -36228,6 +36256,11 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
+  "sweep-ammo": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
   "sweep-anvil": {
    "high.max": 8,
    "longest.min": 0.45,
@@ -36281,6 +36314,11 @@
    "longest.min": 0.25,
    "longest.max": 0.4,
    "tpu.max": 5000
+  },
+  "sweep-camera": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
   },
   "sweep-canopy": {
    "high.max": 8,
@@ -36341,6 +36379,16 @@
    "longest.min": 0.3,
    "longest.max": 0.4,
    "tpu.max": 10000
+  },
+  "sweep-execution": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "sweep-explosive": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
   },
   "sweep-grinder": {
    "high.max": 8,
@@ -38077,7 +38125,7 @@
    "collection": "3dm",
    "name": "security-camera",
    "hash": "feb604655d",
-   "kind": "sweep",
+   "kind": "sweep-camera",
    "size": "s",
    "wdh": [
     0.154,
@@ -38116,7 +38164,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 1.05
+   "thickRel": 1
   },
   {
    "kit": "3dm-city",
@@ -38680,7 +38728,7 @@
    "collection": "3dm",
    "name": "digital-camera",
    "hash": "06fee12253",
-   "kind": "sweep",
+   "kind": "sweep-camera",
    "size": "s",
    "wdh": [
     0.161,
@@ -38723,7 +38771,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.64,
+   "thickRel": 1.56,
    "lint": [
     {
      "level": "warning",
@@ -39157,7 +39205,7 @@
    "collection": "3dm",
    "name": "at-mine",
    "hash": "bdee9199e0",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.26,
@@ -39193,14 +39241,14 @@
     "3dm",
     "metal-steel"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.5
   },
   {
    "kit": "3dm-guns",
    "collection": "3dm",
    "name": "c4",
    "hash": "cd36fc9e8d",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.099,
@@ -39241,7 +39289,7 @@
     "paper-cardboard",
     "plastic"
    ],
-   "thickRel": 1.82,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -39255,7 +39303,7 @@
    "collection": "3dm",
    "name": "claymore",
    "hash": "06b7a1c704",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.196,
@@ -39293,8 +39341,13 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.67,
+   "thickRel": 0.37,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.37 wants min 0.5"
+    },
     {
      "level": "error",
      "check": "measures",
@@ -39359,7 +39412,7 @@
    "collection": "3dm",
    "name": "flashbang",
    "hash": "1d80abca40",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.06,
@@ -39403,14 +39456,14 @@
     "plastic"
    ],
    "variant": "3dm-guns/flashbang",
-   "thickRel": 1.66
+   "thickRel": 0.91
   },
   {
    "kit": "3dm-guns",
    "collection": "3dm",
    "name": "frag-grenade",
    "hash": "67646a7f2b",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.077,
@@ -39450,7 +39503,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.76,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
@@ -39572,7 +39625,7 @@
    "collection": "3dm",
    "name": "m24-grenade",
    "hash": "cde7269e4c",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.057,
@@ -39611,7 +39664,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 2.22
+   "thickRel": 1.22
   },
   {
    "kit": "3dm-guns",
@@ -39726,7 +39779,7 @@
    "collection": "3dm",
    "name": "nuclear-bomb",
    "hash": "08c90fe5f9",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "m",
    "wdh": [
     0.346,
@@ -39763,12 +39816,12 @@
     "special"
    ],
    "specialBand": "1,1",
-   "thickRel": 2.56,
+   "thickRel": 1.41,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "scale-big not on sweep (kind sets no scale)"
+     "text": "scale-big not on sweep-explosive (kind sets no scale)"
     },
     {
      "level": "warning",
@@ -39782,7 +39835,7 @@
    "collection": "3dm",
    "name": "pipe-bomb",
    "hash": "071a8fb537",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.052,
@@ -39819,7 +39872,7 @@
     "metal-steel",
     "wick"
    ],
-   "thickRel": 2.1,
+   "thickRel": 1.16,
    "lint": [
     {
      "level": "warning",
@@ -39886,7 +39939,7 @@
    "collection": "3dm",
    "name": "smoke-grenade",
    "hash": "3e61ec7a1e",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.078,
@@ -39925,7 +39978,7 @@
     "plastic"
    ],
    "variant": "3dm-guns/flashbang",
-   "thickRel": 2.03,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "error",
@@ -41087,7 +41140,7 @@
    "collection": "3dm",
    "name": "gallows",
    "hash": "861326ef2b",
-   "kind": "sweep",
+   "kind": "sweep-execution",
    "size": "l",
    "wdh": [
     2.35,
@@ -41124,7 +41177,7 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 0.74,
+   "thickRel": 1.48,
    "lint": [
     {
      "level": "warning",
@@ -41226,7 +41279,7 @@
    "collection": "3dm",
    "name": "guillotine",
    "hash": "8a567bd7ed",
-   "kind": "sweep",
+   "kind": "sweep-execution",
    "size": "m",
    "wdh": [
     0.432,
@@ -41265,7 +41318,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.49,
+   "thickRel": 0.98,
    "lint": [
     {
      "level": "warning",
@@ -102275,7 +102328,7 @@
    "collection": "ipoly",
    "name": "gallows-platform",
    "hash": "6db6320fac",
-   "kind": "sweep",
+   "kind": "sweep-execution",
    "size": "l",
    "wdh": [
     1.768,
@@ -102312,14 +102365,14 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 0.43
+   "thickRel": 0.86
   },
   {
    "kit": "ipoly-torture",
    "collection": "ipoly",
    "name": "gibbet",
    "hash": "aabe138e85",
-   "kind": "sweep",
+   "kind": "sweep-execution",
    "size": "m",
    "wdh": [
     0.536,
@@ -102356,7 +102409,7 @@
     "metal-iron-dark",
     "wood-dark"
    ],
-   "thickRel": 0.62,
+   "thickRel": 1.25,
    "lint": [
     {
      "level": "warning",
@@ -102370,7 +102423,7 @@
    "collection": "ipoly",
    "name": "guillotine",
    "hash": "fbede07fe0",
-   "kind": "sweep",
+   "kind": "sweep-execution",
    "size": "m",
    "wdh": [
     0.324,
@@ -102407,14 +102460,14 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.36
+   "thickRel": 0.71
   },
   {
    "kit": "ipoly-torture",
    "collection": "ipoly",
    "name": "pillory-post",
    "hash": "b316420350",
-   "kind": "sweep",
+   "kind": "sweep-execution",
    "size": "m",
    "wdh": [
     0.446,
@@ -102452,7 +102505,7 @@
     "wood-dark"
    ],
    "variant": "ipoly-torture/pillory",
-   "thickRel": 0.62,
+   "thickRel": 1.24,
    "lint": [
     {
      "level": "warning",
@@ -102466,7 +102519,7 @@
    "collection": "ipoly",
    "name": "pillory",
    "hash": "e05ed3813b",
-   "kind": "sweep",
+   "kind": "sweep-execution",
    "size": "m",
    "wdh": [
     0.524,
@@ -102514,7 +102567,7 @@
      }
     }
    ],
-   "thickRel": 0.51,
+   "thickRel": 1.02,
    "lint": [
     {
      "level": "warning",
@@ -124367,7 +124420,7 @@
    "collection": "kay-rpg",
    "name": "smokebomb",
    "hash": "0d4cd79802",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.116,
@@ -124403,7 +124456,7 @@
     "kay",
     "metal-iron-dark"
    ],
-   "thickRel": 1.77
+   "thickRel": 0.97
   },
   {
    "kit": "kay-adventurers",
@@ -157401,7 +157454,7 @@
    "collection": "kay-strategy",
    "name": "catapult-ball",
    "hash": "97d9c92d29",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "m",
    "wdh": [
     0.433,
@@ -157435,12 +157488,12 @@
     "metal-iron-dark",
     "scale-big"
    ],
-   "thickRel": 1.51,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "scale-big not on sweep (kind sets no scale)"
+     "text": "scale-big not on sweep-ammo (kind sets no scale)"
     }
    ]
   },
@@ -163783,7 +163836,7 @@
    "collection": "kay-play",
    "name": "bomb-red",
    "hash": "76f1cefe06",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.339,
@@ -163825,12 +163878,12 @@
     "textile-rope"
    ],
    "variant": "kay-minigame/bomb",
-   "thickRel": 1.69,
+   "thickRel": 0.93,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "scale-big not on sweep (kind sets no scale)"
+     "text": "scale-big not on sweep-explosive (kind sets no scale)"
     }
    ]
   },
@@ -163839,7 +163892,7 @@
    "collection": "kay-play",
    "name": "bomb",
    "hash": "98699fb25d",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.3,
@@ -163877,12 +163930,12 @@
     "textile-rope"
    ],
    "variant": "kay-minigame/bomb",
-   "thickRel": 1.93,
+   "thickRel": 1.06,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "scale-big not on sweep (kind sets no scale)"
+     "text": "scale-big not on sweep-explosive (kind sets no scale)"
     }
    ]
   },
@@ -166782,7 +166835,7 @@
    "kit": "kay-mixed",
    "name": "instant-camera-a",
    "hash": "081edfb779",
-   "kind": "sweep",
+   "kind": "sweep-camera",
    "size": "s",
    "wdh": [
     0.18,
@@ -166828,7 +166881,7 @@
     "plastic"
    ],
    "variant": "kay-mixed/instant-camera-a",
-   "thickRel": 1.48,
+   "thickRel": 1.41,
    "lint": [
     {
      "level": "warning",
@@ -166841,7 +166894,7 @@
    "kit": "kay-mixed",
    "name": "instant-camera-green",
    "hash": "f7e810782c",
-   "kind": "sweep",
+   "kind": "sweep-camera",
    "size": "s",
    "wdh": [
     0.18,
@@ -166886,7 +166939,7 @@
     "plastic"
    ],
    "variant": "kay-mixed/instant-camera-a",
-   "thickRel": 1.48,
+   "thickRel": 1.4,
    "lint": [
     {
      "level": "warning",
@@ -168115,7 +168168,7 @@
    "collection": "kay-play",
    "name": "bomb-striped",
    "hash": "dc1d85cc50",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.24,
@@ -168158,12 +168211,12 @@
     "scale-big"
    ],
    "variant": "kay-platformer/bomb",
-   "thickRel": 1.93,
+   "thickRel": 1.06,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "scale-big not on sweep (kind sets no scale)"
+     "text": "scale-big not on sweep-explosive (kind sets no scale)"
     }
    ]
   },
@@ -168172,7 +168225,7 @@
    "collection": "kay-play",
    "name": "bomb",
    "hash": "82b60ddf26",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.24,
@@ -168211,12 +168264,12 @@
     "scale-big"
    ],
    "variant": "kay-platformer/bomb",
-   "thickRel": 1.93,
+   "thickRel": 1.06,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "scale-big not on sweep (kind sets no scale)"
+     "text": "scale-big not on sweep-explosive (kind sets no scale)"
     }
    ]
   },
@@ -188284,7 +188337,7 @@
    "kit": "ken-blaster",
    "name": "bullet-foam-tip-thick",
    "hash": "996fe66f06",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.03,
@@ -188322,13 +188375,13 @@
     "plastic"
    ],
    "variant": "ken-blaster/bullet-foam-tip",
-   "thickRel": 2.2
+   "thickRel": 1.16
   },
   {
    "kit": "ken-blaster",
    "name": "bullet-foam-tip",
    "hash": "698a64251f",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.019,
@@ -188367,7 +188420,7 @@
     "plastic"
    ],
    "variant": "ken-blaster/bullet-foam-tip",
-   "thickRel": 2.47,
+   "thickRel": 1.3,
    "lint": [
     {
      "level": "warning",
@@ -188380,7 +188433,7 @@
    "kit": "ken-blaster",
    "name": "clip-large",
    "hash": "fe81bd18f6",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.048,
@@ -188439,7 +188492,7 @@
    "kit": "ken-blaster",
    "name": "clip-small",
    "hash": "4ea0c11a8e",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.048,
@@ -188636,7 +188689,7 @@
    "kit": "ken-blaster",
    "name": "grenade-a",
    "hash": "3f80918993",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.084,
@@ -188673,7 +188726,7 @@
     "plastic"
    ],
    "variant": "ken-blaster/grenade-a",
-   "thickRel": 1.46,
+   "thickRel": 0.81,
    "lint": [
     {
      "level": "warning",
@@ -188686,7 +188739,7 @@
    "kit": "ken-blaster",
    "name": "grenade-b",
    "hash": "b82d01b413",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.09,
@@ -188723,7 +188776,7 @@
     "plastic"
    ],
    "variant": "ken-blaster/grenade-a",
-   "thickRel": 1.54,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "warning",
@@ -227847,7 +227900,7 @@
    "kit": "ken-pirate",
    "name": "cannon-ball",
    "hash": "84a6aa037c",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.188,
@@ -227882,7 +227935,7 @@
     "pirate",
     "sailing"
    ],
-   "thickRel": 1.85
+   "thickRel": 0.98
   },
   {
    "kit": "ken-pirate",
@@ -234782,7 +234835,7 @@
    "kit": "ken-racing",
    "name": "camera-exclusive",
    "hash": "40973b48e0",
-   "kind": "sweep",
+   "kind": "sweep-camera",
    "size": "m",
    "wdh": [
     0.205,
@@ -234819,7 +234872,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.74
+   "thickRel": 0.71
   },
   {
    "kit": "ken-racing",
@@ -277929,7 +277982,7 @@
    "kit": "lpa-weapons",
    "name": "ballista-bolt",
    "hash": "92f2a95e39",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "m",
    "wdh": [
     0.053,
@@ -277967,12 +278020,12 @@
     "scale-big",
     "wood-mid"
    ],
-   "thickRel": 4.67,
+   "thickRel": 2.46,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "scale-big not on sweep (kind sets no scale)"
+     "text": "scale-big not on sweep-ammo (kind sets no scale)"
     }
    ]
   },
@@ -278207,7 +278260,7 @@
    "kit": "lpa-weapons",
    "name": "catapult-boulder",
    "hash": "07e91a0d98",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.435,
@@ -278242,12 +278295,12 @@
     "stone-rock"
    ],
    "variant": "lpa-weapons/catapult-boulder",
-   "thickRel": 1.83,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "scale-big not on sweep (kind sets no scale)"
+     "text": "scale-big not on sweep-ammo (kind sets no scale)"
     }
    ]
   },
@@ -279910,7 +279963,7 @@
    "kit": "lpa-weapons",
    "name": "trebuchet-rock",
    "hash": "f0804b31bc",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.183,
@@ -279944,7 +279997,7 @@
     "stone-rock"
    ],
    "variant": "lpa-weapons/catapult-boulder",
-   "thickRel": 1.81
+   "thickRel": 0.96
   },
   {
    "kit": "lpa-weapons",
@@ -281914,7 +281967,7 @@
    "kit": "lpa-west",
    "name": "dynamite-a",
    "hash": "1276001a1f",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.046,
@@ -281953,13 +282006,13 @@
     "wick"
    ],
    "variant": "lpa-west/dynamite-a",
-   "thickRel": 2.6
+   "thickRel": 1.43
   },
   {
    "kit": "lpa-west",
    "name": "dynamite-b",
    "hash": "a3f9cf5d42",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.093,
@@ -282550,7 +282603,7 @@
    "kit": "lpa-west",
    "name": "gallows",
    "hash": "56515051a1",
-   "kind": "sweep",
+   "kind": "sweep-execution",
    "size": "m",
    "wdh": [
     1.231,
@@ -282587,7 +282640,7 @@
     "textile-rope",
     "wood-mid"
    ],
-   "thickRel": 0.36,
+   "thickRel": 0.72,
    "lint": [
     {
      "level": "warning",
@@ -286493,7 +286546,7 @@
    "kit": "m3-base",
    "name": "9mm-bullet",
    "hash": "d3f36df8c0",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.018,
@@ -286531,7 +286584,7 @@
     "metal-gold",
     "pickup"
    ],
-   "thickRel": 2.55,
+   "thickRel": 1.35,
    "lint": [
     {
      "level": "warning",
@@ -287224,7 +287277,7 @@
    "kit": "m3-base",
    "name": "arrowhead",
    "hash": "912f67554c",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.056,
@@ -287873,7 +287926,7 @@
    "kit": "m3-base",
    "name": "barbed-arrowhead",
    "hash": "c89ee52a6b",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.062,
@@ -296153,7 +296206,7 @@
    "kit": "m3-base",
    "name": "dynamite-stick-bundle",
    "hash": "35b70f80d0",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.132,
@@ -296207,7 +296260,7 @@
    "kit": "m3-base",
    "name": "dynamite-stick",
    "hash": "cd1f159ec3",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.112,
@@ -296246,7 +296299,7 @@
     "wick"
    ],
    "variant": "m3-base/dynamite-stick",
-   "thickRel": 0.99,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "error",
@@ -297162,7 +297215,7 @@
    "kit": "m3-base",
    "name": "fire-arrowhead",
    "hash": "c2fb4cd459",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.048,
@@ -322386,7 +322439,7 @@
    "kit": "m3-base",
    "name": "u-arrowhead",
    "hash": "ac81c167c6",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.11,
@@ -347892,7 +347945,7 @@
    "kit": "quat-essentials",
    "name": "grenade",
    "hash": "190bedc8d4",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.072,
@@ -347934,7 +347987,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.64,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "warning",
@@ -348133,7 +348186,7 @@
    "kit": "quat-essentials",
    "name": "mine",
    "hash": "719936b251",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.245,
@@ -348175,8 +348228,13 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.67,
+   "thickRel": 0.37,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.37 wants min 0.5"
+    },
     {
      "level": "error",
      "check": "measures",
@@ -348671,7 +348729,7 @@
    "kit": "quat-essentials",
    "name": "smg-magazine",
    "hash": "b26f272a09",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.037,
@@ -348709,7 +348767,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 2.25,
+   "thickRel": 1.19,
    "lint": [
     {
      "level": "warning",
@@ -348722,7 +348780,7 @@
    "kit": "quat-essentials",
    "name": "sniper-magazine",
    "hash": "5d89791872",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.122,
@@ -348760,8 +348818,13 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.43,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.43 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -369094,7 +369157,7 @@
    "kit": "quat-pirate",
    "name": "bomb",
    "hash": "807dc37dcb",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.175,
@@ -369135,12 +369198,12 @@
     "textile-cloth-light",
     "textile-rope"
    ],
-   "thickRel": 1.82,
+   "thickRel": 1,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "scale-big not on sweep (kind sets no scale)"
+     "text": "scale-big not on sweep-explosive (kind sets no scale)"
     },
     {
      "level": "warning",
@@ -369444,7 +369507,7 @@
    "kit": "quat-pirate",
    "name": "cannonball",
    "hash": "e4fe635336",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.158,
@@ -369479,7 +369542,7 @@
     "qua",
     "sailing"
    ],
-   "thickRel": 1.9
+   "thickRel": 1
   },
   {
    "kit": "quat-pirate",
@@ -382734,7 +382797,7 @@
    "collection": "quat-guns",
    "name": "grenade",
    "hash": "3170ea7cfa",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.064,
@@ -382775,7 +382838,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.8,
+   "thickRel": 0.99,
    "lint": [
     {
      "level": "warning",
@@ -385311,7 +385374,7 @@
    "kit": "quat-shoot",
    "name": "grenade-fire",
    "hash": "e144c23cc9",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.145,
@@ -385353,7 +385416,7 @@
     "qua"
    ],
    "variant": "quat-shoot/grenade",
-   "thickRel": 1.72,
+   "thickRel": 0.94,
    "lint": [
     {
      "level": "warning",
@@ -385412,7 +385475,7 @@
    "kit": "quat-shoot",
    "name": "grenade",
    "hash": "be0b4bb8ac",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.144,
@@ -385452,7 +385515,7 @@
     "qua"
    ],
    "variant": "quat-shoot/grenade",
-   "thickRel": 1.49,
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "warning",
@@ -387874,7 +387937,7 @@
    "kit": "quat-space",
    "name": "pickup-bullets",
    "hash": "ffd8e2dadb",
-   "kind": "sweep",
+   "kind": "sweep-ammo",
    "size": "s",
    "wdh": [
     0.182,
@@ -406352,7 +406415,7 @@
    "collection": "rgp",
    "name": "bomb-a",
    "hash": "c321ec00d6",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.187,
@@ -406389,7 +406452,7 @@
     "textile-rope"
    ],
    "variant": "rgp-explosives/bomb-a",
-   "thickRel": 1.86,
+   "thickRel": 1.02,
    "lint": [
     {
      "level": "warning",
@@ -406403,7 +406466,7 @@
    "collection": "rgp",
    "name": "bomb-b",
    "hash": "f7d0e06b36",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.182,
@@ -406440,7 +406503,7 @@
     "textile-rope"
    ],
    "variant": "rgp-explosives/bomb-a",
-   "thickRel": 1.87,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "warning",
@@ -406454,7 +406517,7 @@
    "collection": "rgp",
    "name": "bomb-c",
    "hash": "f5b0c00a8f",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.179,
@@ -406491,7 +406554,7 @@
     "textile-rope"
    ],
    "variant": "rgp-explosives/bomb-a",
-   "thickRel": 1.86,
+   "thickRel": 1.02,
    "lint": [
     {
      "level": "warning",
@@ -406505,7 +406568,7 @@
    "collection": "rgp",
    "name": "claymore",
    "hash": "9c37f6d329",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.181,
@@ -406543,8 +406606,13 @@
     "plastic",
     "rgp"
    ],
-   "thickRel": 0.62,
+   "thickRel": 0.34,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.34 wants min 0.5"
+    },
     {
      "level": "error",
      "check": "measures",
@@ -406562,7 +406630,7 @@
    "collection": "rgp",
    "name": "dynamite-a",
    "hash": "c41047d0b8",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.05,
@@ -406602,7 +406670,7 @@
     "textile-rope"
    ],
    "variant": "rgp-explosives/dynamite-a",
-   "thickRel": 2.91,
+   "thickRel": 1.6,
    "lint": [
     {
      "level": "error",
@@ -406621,7 +406689,7 @@
    "collection": "rgp",
    "name": "dynamite-b",
    "hash": "2e71422863",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.053,
@@ -406661,7 +406729,7 @@
     "textile-rope"
    ],
    "variant": "rgp-explosives/dynamite-a",
-   "thickRel": 2.37,
+   "thickRel": 1.3,
    "lint": [
     {
      "level": "warning",
@@ -406675,7 +406743,7 @@
    "collection": "rgp",
    "name": "dynamite-bundle-a",
    "hash": "dd9b3322f7",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.109,
@@ -406732,7 +406800,7 @@
    "collection": "rgp",
    "name": "dynamite-bundle-b",
    "hash": "506a841693",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.178,
@@ -406791,7 +406859,7 @@
    "collection": "rgp",
    "name": "dynamite-c",
    "hash": "aa6adb8427",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.071,
@@ -406831,7 +406899,7 @@
     "textile-rope"
    ],
    "variant": "rgp-explosives/dynamite-a",
-   "thickRel": 2,
+   "thickRel": 1.1,
    "lint": [
     {
      "level": "warning",
@@ -406845,7 +406913,7 @@
    "collection": "rgp",
    "name": "dynamite-d",
    "hash": "187340da85",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.067,
@@ -406885,7 +406953,7 @@
     "textile-rope"
    ],
    "variant": "rgp-explosives/dynamite-a",
-   "thickRel": 2.22,
+   "thickRel": 1.22,
    "lint": [
     {
      "level": "warning",
@@ -406899,7 +406967,7 @@
    "collection": "rgp",
    "name": "grenade-stick",
    "hash": "d110f9145d",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.044,
@@ -406941,7 +407009,7 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 2.22,
+   "thickRel": 1.22,
    "lint": [
     {
      "level": "error",
@@ -422001,7 +422069,7 @@
    "collection": "sq-props",
    "name": "camera-dome",
    "hash": "4936692547",
-   "kind": "sweep",
+   "kind": "sweep-camera",
    "size": "s",
    "wdh": [
     0.117,
@@ -422042,7 +422110,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 1.49,
+   "thickRel": 1.42,
    "lint": [
     {
      "level": "warning",
@@ -436084,7 +436152,7 @@
    "collection": "styloo-weapons",
    "name": "grenade-incendiary",
    "hash": "e3f5ec392a",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.049,
@@ -436127,7 +436195,7 @@
     "sty"
    ],
    "variant": "styloo-guns/grenade-incendiary",
-   "thickRel": 1.84,
+   "thickRel": 1.01,
    "lint": [
     {
      "level": "warning",
@@ -436141,7 +436209,7 @@
    "collection": "styloo-weapons",
    "name": "grenade-pineapple",
    "hash": "d3888d4866",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.1,
@@ -436182,7 +436250,7 @@
     "sty"
    ],
    "variant": "styloo-guns/grenade",
-   "thickRel": 1.64,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "warning",
@@ -436196,7 +436264,7 @@
    "collection": "styloo-weapons",
    "name": "grenade-smoke",
    "hash": "a64c0d457e",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.049,
@@ -436235,7 +436303,7 @@
     "sty"
    ],
    "variant": "styloo-guns/grenade-incendiary",
-   "thickRel": 1.84,
+   "thickRel": 1.01,
    "lint": [
     {
      "level": "warning",
@@ -436249,7 +436317,7 @@
    "collection": "styloo-weapons",
    "name": "grenade",
    "hash": "8bbb319bc0",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.092,
@@ -436292,7 +436360,7 @@
     "sty"
    ],
    "variant": "styloo-guns/grenade",
-   "thickRel": 1.72,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -449803,7 +449871,7 @@
    "kit": "taalei-kit",
    "name": "movie-camera-studio",
    "hash": "b0612d4c1a",
-   "kind": "sweep",
+   "kind": "sweep-camera",
    "size": "m",
    "wdh": [
     0.313,
@@ -449845,7 +449913,7 @@
     "metal-steel"
    ],
    "variant": "taalei-kit/movie-camera",
-   "thickRel": 1.02,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
@@ -449858,7 +449926,7 @@
    "kit": "taalei-kit",
    "name": "movie-camera-tripod",
    "hash": "96fa0d8150",
-   "kind": "sweep",
+   "kind": "sweep-camera",
    "size": "m",
    "wdh": [
     0.407,
@@ -449903,7 +449971,7 @@
     "wood-dark"
    ],
    "variant": "taalei-kit/movie-camera",
-   "thickRel": 0.88,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
@@ -449916,7 +449984,7 @@
    "kit": "taalei-kit",
    "name": "movie-camera",
    "hash": "0ef14cf1fa",
-   "kind": "sweep",
+   "kind": "sweep-camera",
    "size": "m",
    "wdh": [
     0.385,
@@ -449961,7 +450029,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/movie-camera",
-   "thickRel": 0.88
+   "thickRel": 0.84
   },
   {
    "kit": "taalei-kit",
@@ -477259,7 +477327,7 @@
    "kit": "zombie-weapons",
    "name": "gas-can-bomb",
    "hash": "093be79a4f",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.109,
@@ -477298,7 +477366,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.35,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "error",
@@ -477410,7 +477478,7 @@
    "kit": "zombie-weapons",
    "name": "grenade",
    "hash": "57683765f0",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.088,
@@ -477450,7 +477518,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.8,
+   "thickRel": 0.99,
    "lint": [
     {
      "level": "warning",
@@ -477756,7 +477824,7 @@
    "kit": "zombie-weapons",
    "name": "molotov",
    "hash": "19d629e7d5",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.105,
@@ -477796,7 +477864,7 @@
     "paper-sheet",
     "textile-cloth-mid"
    ],
-   "thickRel": 1.83,
+   "thickRel": 1.01,
    "lint": [
     {
      "level": "warning",
@@ -478693,7 +478761,7 @@
    "kit": "zombie-weapons",
    "name": "time-bomb",
    "hash": "c96fffccd1",
-   "kind": "sweep",
+   "kind": "sweep-explosive",
    "size": "s",
    "wdh": [
     0.074,
