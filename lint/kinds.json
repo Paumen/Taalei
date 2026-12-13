@@ -478,117 +478,6 @@
            ]
           }
          ]
-        },
-        {
-         "id": "actor-held-weapon-ammo",
-         "longest.min": 0.12,
-         "longest.max": 0.22,
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "nouns": [
-          "bullet",
-          "cartridge",
-          "foam dart",
-          "magazine",
-          "clip (ammunition)",
-          "arrowhead"
-         ],
-         "children": [
-          {
-           "id": "actor-held-weapon-ammo-cannonball",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "scale": {
-            "big": {
-             "longest.min": 0.4,
-             "longest.max": 0.6
-            }
-           },
-           "mat.metal": [
-            "metal-iron-dark",
-            "metal-gold",
-            "metal-copper"
-           ],
-           "thin.min": 0.012,
-           "nouns": [
-            "cannonball",
-            "catapult ball"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "actor-held-weapon-explosive",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-dark",
-          "metal-iron-mid",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "scale": {
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 1.4
-          }
-         },
-         "thin.min": 0.012,
-         "nouns": [
-          "explosive",
-          "molotov cocktail"
-         ],
-         "children": [
-          {
-           "id": "actor-held-weapon-explosive-dynamite",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "nouns": [
-            "dynamite",
-            "time bomb",
-            "tnt"
-           ]
-          },
-          {
-           "id": "actor-held-weapon-explosive-grenade",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "nouns": [
-            "grenade"
-           ],
-           "thin.min": 0.005
-          },
-          {
-           "id": "actor-held-weapon-explosive-mine",
-           "longest.min": 0.15,
-           "longest.max": 0.3,
-           "nouns": [
-            "claymore",
-            "landmine"
-           ]
-          },
-          {
-           "id": "actor-held-weapon-explosive-powder",
-           "longest.min": 0.1,
-           "longest.max": 0.25,
-           "nouns": [
-            "bomb",
-            "fuse bomb",
-            "smoke bomb"
-           ],
-           "scale": {
-            "big": {
-             "longest.min": 0.25,
-             "longest.max": 0.4
-            }
-           }
-          }
-         ]
         }
        ]
       },
@@ -1007,18 +896,6 @@
           "medicine ball"
          ]
         }
-       ]
-      },
-      {
-       "id": "actor-held-camera",
-       "longest.min": 0.1,
-       "longest.max": 1.8,
-       "thin.min": 0.026,
-       "nouns": [
-        "camera",
-        "security camera",
-        "film camera",
-        "projector"
        ]
       }
      ]
@@ -2070,35 +1947,6 @@
          ]
         },
         {
-         "id": "resource-material-raw-plank",
-         "longest.min": 0.45,
-         "longest.max": 0.8,
-         "tpu.max": 5000,
-         "band.special-organic": [
-          "tan"
-         ],
-         "thin.min": 0.005,
-         "nouns": [
-          "plank (stock)",
-          "board (loose)"
-         ]
-        },
-        {
-         "id": "resource-material-raw-brick",
-         "longest.min": 0.2,
-         "longest.max": 0.45,
-         "tpu.max": 5000,
-         "band.special-organic": [
-          "tan"
-         ],
-         "thin.min": 0.005,
-         "nouns": [
-          "brick (loose)",
-          "cut block",
-          "breeze block"
-         ]
-        },
-        {
          "id": "resource-material-raw-metal",
          "scale": {
           "small": 0.5
@@ -2109,17 +1957,6 @@
          ],
          "nouns": [],
          "children": [
-          {
-           "id": "resource-material-raw-metal-ingot",
-           "longest.min": 0.2,
-           "longest.max": 0.3,
-           "nouns": [
-            "ingot",
-            "bar (metal)",
-            "gold bar",
-            "ingot stack"
-           ]
-          },
           {
            "id": "resource-material-raw-metal-nugget",
            "nouns": [
@@ -2165,19 +2002,8 @@
        ]
       },
       {
-       "id": "resource-material-component",
+       "id": "resource-material-part",
        "nouns": [
-        "knob",
-        "handle",
-        "latch",
-        "dial",
-        "button (fitting)",
-        "newel cap",
-        "finial",
-        "valve wheel",
-        "grab handle",
-        "kitbash",
-        "greeble",
         "car part",
         "bumper",
         "car door",
@@ -2190,73 +2016,33 @@
         "robot arm",
         "crane (factory)",
         "piston",
-        "hopper"
+        "hopper",
+        "gasket"
        ],
        "children": [
         {
-         "id": "resource-material-component-pipe",
-         "longest.min": 0.4,
-         "longest.max": 1.2,
-         "tpu.max": 5000,
-         "thin.min": 0.005,
+         "id": "resource-material-part-hardware",
          "nouns": [
-          "pipe",
-          "pipe section",
-          "pipe valve",
-          "pipe holder",
-          "pipe stack",
-          "pipe run"
+          "knob",
+          "handle",
+          "latch",
+          "dial",
+          "button (fitting)",
+          "newel cap",
+          "finial",
+          "valve wheel",
+          "grab handle"
          ]
         },
         {
-         "id": "resource-material-component-beam",
-         "longest.min": 0.5,
-         "longest.max": 2,
-         "thin.min": 0.005,
+         "id": "resource-material-part-kitbash",
          "nouns": [
-          "beam",
-          "post (timber)",
-          "pillar (timber)",
-          "brace",
-          "strut",
-          "support beam"
+          "kitbash",
+          "greeble"
          ]
         },
         {
-         "id": "resource-material-component-bar",
-         "longest.min": 0.4,
-         "longest.max": 0.8,
-         "scale": {
-          "small": 0.5
-         },
-         "tpu.max": 5000,
-         "band.special-organic": [
-          "tan"
-         ],
-         "nouns": [
-          "metal bar",
-          "rod",
-          "metal twist",
-          "i-beam",
-          "steel beam",
-          "steel profile"
-         ]
-        },
-        {
-         "id": "resource-material-component-frame",
-         "longest.min": 0.7,
-         "longest.max": 3,
-         "thin.min": 0.012,
-         "bands.max": 6,
-         "tpu.max": 5000,
-         "nouns": [
-          "truss",
-          "steel support",
-          "bracing"
-         ]
-        },
-        {
-         "id": "resource-material-component-chain",
+         "id": "resource-material-part-chain",
          "longest.min": 0.05,
          "longest.max": 0.8,
          "thin.min": 0.005,
@@ -2278,7 +2064,7 @@
          ]
         },
         {
-         "id": "resource-material-component-hook",
+         "id": "resource-material-part-hook",
          "longest.min": 0.15,
          "longest.max": 0.35,
          "thin.min": 0.005,
@@ -2300,7 +2086,7 @@
          ]
         },
         {
-         "id": "resource-material-component-fastener",
+         "id": "resource-material-part-fastener",
          "longest.min": 0.05,
          "longest.max": 0.6,
          "thin.min": 0.005,
@@ -2323,48 +2109,7 @@
          ]
         },
         {
-         "id": "resource-material-component-textile",
-         "longest.min": 0.1,
-         "longest.max": 0.5,
-         "thin.min": 0.005,
-         "nouns": [
-          "cloth roll",
-          "textile",
-          "cotton reel",
-          "clothes hanger",
-          "clothes peg",
-          "clothing rack",
-          "laundry"
-         ],
-         "children": [
-          {
-           "id": "resource-material-component-textile-rope",
-           "longest.min": 0.3,
-           "longest.max": 3,
-           "thin.min": 0.005,
-           "mat.metal": [
-            "metal-iron-mid"
-           ],
-           "tpu.max": 10000,
-           "palette.paper-cardboard": [
-            "amber"
-           ],
-           "band.special-organic": [
-            "tan"
-           ],
-           "nouns": [
-            "rope",
-            "rope coil",
-            "rope bundle",
-            "net",
-            "fishing net",
-            "cable drum"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "resource-material-component-electrical",
+         "id": "resource-material-part-electrical",
          "longest.min": 0.15,
          "longest.max": 1.4,
          "thin.min": 0.005,
@@ -2373,7 +2118,7 @@
          ],
          "children": [
           {
-           "id": "resource-material-component-electrical-circuit",
+           "id": "resource-material-part-electrical-circuit",
            "longest.min": 0.05,
            "longest.max": 0.2,
            "thin.min": 0.026,
@@ -2386,7 +2131,7 @@
            ]
           },
           {
-           "id": "resource-material-component-electrical-switch",
+           "id": "resource-material-part-electrical-switch",
            "longest.min": 0.15,
            "longest.max": 0.9,
            "mat.metal": [
@@ -2400,7 +2145,7 @@
            ]
           },
           {
-           "id": "resource-material-component-electrical-cable",
+           "id": "resource-material-part-electrical-cable",
            "longest.max": 3,
            "nouns": [
             "cable",
@@ -2409,7 +2154,7 @@
            ]
           },
           {
-           "id": "resource-material-component-electrical-light",
+           "id": "resource-material-part-electrical-bulb",
            "nouns": [
             "lightbulb",
             "light switch",
@@ -2419,108 +2164,261 @@
          ]
         },
         {
-         "id": "resource-material-component-mechanical",
+         "id": "resource-material-part-lever",
+         "longest.min": 0.25,
+         "longest.max": 0.6,
+         "mat.metal": [
+          "metal-steel"
+         ],
+         "tpu.max": 10000,
+         "thin.min": 0.005,
+         "nouns": [
+          "lever",
+          "control lever",
+          "switch lever"
+         ]
+        },
+        {
+         "id": "resource-material-part-cog",
          "longest.min": 0.1,
          "longest.max": 2,
          "thin.min": 0.005,
          "nouns": [
-          "gasket"
+          "cog",
+          "gear (part)",
+          "saw blade"
+         ]
+        },
+        {
+         "id": "resource-material-part-spring",
+         "longest.min": 0.1,
+         "longest.max": 2,
+         "thin.min": 0.005,
+         "nouns": [
+          "spring",
+          "spring pad"
+         ]
+        },
+        {
+         "id": "resource-material-part-hydrant",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "tpu.max": 5000,
+         "thin.min": 0.005,
+         "nouns": [
+          "fire hydrant",
+          "hydrant"
+         ]
+        },
+        {
+         "id": "resource-material-part-grate",
+         "longest.min": 0.4,
+         "longest.max": 0.7,
+         "thin.min": 0.005,
+         "nouns": [
+          "drain cover",
+          "grate",
+          "vent",
+          "tree grate"
+         ]
+        },
+        {
+         "id": "resource-material-part-tap",
+         "longest.min": 0.4,
+         "longest.max": 0.7,
+         "thin.min": 0.005,
+         "nouns": [
+          "tap",
+          "faucet"
+         ]
+        },
+        {
+         "id": "resource-material-part-wheel",
+         "longest.min": 0.25,
+         "longest.max": 0.5,
+         "defaults": {
+          "high.max": 30
+         },
+         "band.wood-mid": [
+          "camel",
+          "chestnut"
+         ],
+         "tpu.max": 10000,
+         "thin.min": 0.005,
+         "nouns": [
+          "wheel"
          ],
          "children": [
           {
-           "id": "resource-material-component-mechanical-lever",
-           "longest.min": 0.25,
-           "longest.max": 0.6,
-           "mat.metal": [
-            "metal-steel"
-           ],
-           "tpu.max": 10000,
+           "id": "resource-material-part-wheel-wooden",
            "nouns": [
-            "lever",
-            "control lever",
-            "switch lever"
+            "wooden wheel",
+            "cartwheel"
            ]
           },
           {
-           "id": "resource-material-component-mechanical-cog",
-           "nouns": [
-            "cog",
-            "gear (part)",
-            "saw blade"
-           ]
-          },
-          {
-           "id": "resource-material-component-mechanical-spring",
-           "nouns": [
-            "spring",
-            "spring pad"
-           ]
-          },
-          {
-           "id": "resource-material-component-mechanical-hydrant",
+           "id": "resource-material-part-wheel-rubber",
            "longest.min": 0.3,
-           "longest.max": 0.45,
-           "tpu.max": 5000,
+           "longest.max": 0.4,
            "nouns": [
-            "fire hydrant",
-            "hydrant"
-           ]
-          },
-          {
-           "id": "resource-material-component-mechanical-grate",
-           "longest.min": 0.4,
-           "longest.max": 0.7,
-           "nouns": [
-            "drain cover",
-            "grate",
-            "vent",
-            "tree grate"
-           ]
-          },
-          {
-           "id": "resource-material-component-mechanical-tap",
-           "longest.min": 0.4,
-           "longest.max": 0.7,
-           "nouns": [
-            "tap",
-            "faucet"
-           ]
-          },
-          {
-           "id": "resource-material-component-mechanical-wheel",
-           "longest.min": 0.25,
-           "longest.max": 0.5,
-           "defaults": {
-            "high.max": 30
-           },
-           "band.wood-mid": [
-            "camel",
-            "chestnut"
-           ],
-           "tpu.max": 10000,
-           "nouns": [
-            "wheel"
-           ],
-           "children": [
-            {
-             "id": "resource-material-component-mechanical-wheel-wooden",
-             "nouns": [
-              "wooden wheel",
-              "cartwheel"
-             ]
-            },
-            {
-             "id": "resource-material-component-mechanical-wheel-rubber",
-             "longest.min": 0.3,
-             "longest.max": 0.4,
-             "nouns": [
-              "tire",
-              "tyre",
-              "tire stack"
-             ]
-            }
+            "tire",
+            "tyre",
+            "tire stack"
            ]
           }
+         ]
+        },
+        {
+         "id": "resource-material-part-truss",
+         "longest.min": 0.7,
+         "longest.max": 3,
+         "thin.min": 0.012,
+         "bands.max": 6,
+         "tpu.max": 5000,
+         "nouns": [
+          "truss",
+          "steel support",
+          "bracing"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "resource-material-stock",
+       "children": [
+        {
+         "id": "resource-material-stock-plank",
+         "longest.min": 0.45,
+         "longest.max": 0.8,
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "thin.min": 0.005,
+         "nouns": [
+          "plank (stock)",
+          "board (loose)"
+         ]
+        },
+        {
+         "id": "resource-material-stock-brick",
+         "longest.min": 0.2,
+         "longest.max": 0.45,
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "thin.min": 0.005,
+         "nouns": [
+          "brick (loose)",
+          "cut block",
+          "breeze block"
+         ]
+        },
+        {
+         "id": "resource-material-stock-ingot",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "scale": {
+          "small": 0.5
+         },
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "ingot",
+          "bar (metal)",
+          "gold bar",
+          "ingot stack"
+         ]
+        },
+        {
+         "id": "resource-material-stock-pipe",
+         "longest.min": 0.4,
+         "longest.max": 1.2,
+         "tpu.max": 5000,
+         "thin.min": 0.005,
+         "nouns": [
+          "pipe",
+          "pipe section",
+          "pipe valve",
+          "pipe holder",
+          "pipe stack",
+          "pipe run"
+         ]
+        },
+        {
+         "id": "resource-material-stock-beam",
+         "longest.min": 0.5,
+         "longest.max": 2,
+         "thin.min": 0.005,
+         "nouns": [
+          "beam",
+          "post (timber)",
+          "pillar (timber)",
+          "brace",
+          "strut",
+          "support beam"
+         ]
+        },
+        {
+         "id": "resource-material-stock-bar",
+         "longest.min": 0.4,
+         "longest.max": 0.8,
+         "scale": {
+          "small": 0.5
+         },
+         "tpu.max": 5000,
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "metal bar",
+          "rod",
+          "metal twist",
+          "i-beam",
+          "steel beam",
+          "steel profile"
+         ]
+        },
+        {
+         "id": "resource-material-stock-rope",
+         "longest.min": 0.3,
+         "longest.max": 3,
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-iron-mid"
+         ],
+         "tpu.max": 10000,
+         "palette.paper-cardboard": [
+          "amber"
+         ],
+         "band.special-organic": [
+          "tan"
+         ],
+         "nouns": [
+          "rope",
+          "rope coil",
+          "rope bundle",
+          "net",
+          "fishing net",
+          "cable drum"
+         ]
+        },
+        {
+         "id": "resource-material-stock-cloth",
+         "longest.min": 0.1,
+         "longest.max": 0.5,
+         "thin.min": 0.005,
+         "nouns": [
+          "cloth roll",
+          "textile",
+          "cotton reel",
+          "clothes hanger",
+          "clothes peg",
+          "clothing rack",
+          "laundry"
          ]
         }
        ]
