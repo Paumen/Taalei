@@ -509,6 +509,48 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
   gap: 10px;
 }
 .kaart-houder { position: relative; display: flex; }
+.sectie.paneel {
+  margin-top: 8px;
+  padding: 4px 6px 6px;
+  border-radius: 14px;
+  background: var(--papier-diep);
+}
+
+.sectie.paneel .sectie-kop { border-bottom: 0; margin: 0 4px; padding-bottom: 0; }
+
+.rooster.soorten { column-gap: 0; }
+.soorten > .kaart-houder { padding: 16px 5px 0; }
+
+.soorten > .kaart-houder[data-kop]::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 0;
+  right: 0;
+  border-top: 3px solid var(--soort-lijn);
+}
+
+.soorten > .kaart-houder[data-begin]::before { left: 5px; }
+.soorten > .kaart-houder[data-eind]::before { right: 5px; }
+
+.soort-label {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 5px;
+  max-width: calc(100% - 10px);
+  overflow: hidden;
+  padding-right: 4px;
+  background: var(--papier-diep);
+  color: var(--inkt);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 14px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.soort-label .aantal { margin-left: 3px; font-weight: 400; color: var(--inkt-zacht); }
 .kaart-houder[hidden] { display: none; }
 .kaart-houder > .kaart { flex: 1; min-width: 0; }
 
@@ -1033,6 +1075,8 @@ body:has(.selectiebalk:not([hidden])):has(.tagedit-balk:not([hidden])) { padding
     grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
     gap: 6px;
   }
+
+  .rooster.soorten { column-gap: 0; }
 
   .selectiebalk {
     left: 12px;

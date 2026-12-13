@@ -356,24 +356,54 @@ function kindSections(models, depth, splitOver = 0) {
     }
     return a.localeCompare(b);
   };
-  const title = (id) => {
-    if (id === WITHOUT) return 'No kind';
-    const chain = kindChain(id);
-    const names = chain.map((k) => register.kinds.get(k)?.name ?? k);
-    return chain.length === 1 ? names[0] : names.slice(1).join(' › ');
-  };
-  const color = (id) => {
-    if (id === WITHOUT) return null;
-    for (const k of [...kindChain(id)].reverse()) {
-      const c = register.kinds.get(k)?.color;
-      if (c) return c;
-    }
-    return null;
-  };
   return [...bucket.keys()].sort(compare).map((id) => ({
-    id, title: title(id), color: color(id), models: bucket.get(id),
+    id, title: kindTitle(id), color: kindColor(id), models: bucket.get(id),
   }));
 }
+
+function kindTitle(id) {
+  if (id === WITHOUT) return 'No kind';
+  const chain = kindChain(id);
+  const names = chain.map((k) => register.kinds.get(k)?.name ?? k);
+  return chain.length === 1 ? names[0] : names.slice(1).join(' › ');
+}
+
+function kindColor(id) {
+  if (id === WITHOUT) return null;
+  for (const k of [...kindChain(id)].reverse()) {
+    const c = register.kinds.get(k)?.color;
+    if (c) return c;
+  }
+  return null;
+}
+
+function kindPanels(parts) {
+  const chains = parts.map((p) => (p.id === WITHOUT ? [] : kindChain(p.id)));
+  const panels = new Map();
+  parts.forEach((part, i) => {
+    const holdsOthers = chains.some((chain, j) => j !== i && chain.includes(part.id));
+    const id = part.id === WITHOUT || holdsOthers ? part.id : chains[i].at(-2) ?? part.id;
+    if (!panels.has(id)) panels.set(id, { id, title: kindTitle(id), color: kindColor(id), kinds: [] });
+    const name = part.id === WITHOUT ? 'No kind' : register.kinds.get(part.id)?.name ?? part.id;
+    panels.get(id).kinds.push({ name, models: part.models });
+  });
+  return [...panels.values()];
+}
+
+function outlineKinds(grid) {
+  const cols = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+  const cells = [...grid.children];
+  const same = (i, j) => cells[j]?.dataset.soort === cells[i].dataset.soort;
+  cells.forEach((cell, i) => {
+    const top = !same(i, i - cols);
+    cell.toggleAttribute('data-kop', top);
+    cell.toggleAttribute('data-eind', top && (i % cols === cols - 1 || !same(i, i + 1) || same(i + 1, i + 1 - cols)));
+  });
+}
+
+new ResizeObserver(() => {
+  for (const grid of panel.querySelectorAll('.rooster.soorten')) outlineKinds(grid);
+}).observe(panel);
 
 function sectionsFor(models) {
   const inView = models;
@@ -478,27 +508,50 @@ function buildPanel() {
   const rank = subtypeRank();
   const order = rank ? (a, b) => rank(a) - rank(b) || chosen(a, b) : chosen;
 
-  for (const part of sectionsFor(catalog.models.filter(modelFilter()))) {
-    const sorted = [...part.models].sort(order);
+  const parts = sectionsFor(catalog.models.filter(modelFilter()));
+  const byKind = Boolean(KIND_DEPTH[groupingType()]);
+  const blocks = byKind ? kindPanels(parts) : parts.map((part) => ({ ...part, kinds: [{ models: part.models }] }));
+
+  for (const block of blocks) {
     const { section, grid, countEl } = makeSection({
-      id: `${groupingType()}-${part.id}`,
+      id: `${groupingType()}-${block.id}`,
       type: groupingType(),
-      title: part.title,
-      count: sorted.length,
-      color: part.color,
-      hint: part.hint,
-      source: part.source,
+      title: block.title,
+      count: 0,
+      color: block.color,
+      hint: block.hint,
+      source: block.source,
     });
+    section.classList.toggle('paneel', byKind);
+    grid.classList.toggle('soorten', byKind);
 
     const own = [];
-    for (const { model, variants } of foldVariants(sorted)) {
-      const item = makeCard(model, register.kits, variants);
-      grid.append(item.element);
-      own.push(item);
-    }
+    block.kinds.forEach((kind, k) => {
+      const folded = foldVariants([...kind.models].sort(order));
+      folded.forEach(({ model, variants }, at) => {
+        const item = makeCard(model, register.kits, variants);
+        if (byKind) {
+          item.element.dataset.soort = k;
+          item.element.style.setProperty('--soort-lijn', k % 2 ? 'var(--raster-zwaar)' : 'var(--raster-fijn)');
+          if (!at) {
+            item.element.dataset.begin = '';
+            item.element.append(kindLabel(kind.name, folded.length));
+          }
+        }
+        grid.append(item.element);
+        own.push(item);
+      });
+    });
     panel.append(section);
+    if (byKind) outlineKinds(grid);
     sections.push({ element: section, cards: own, countEl });
   }
+}
+
+function kindLabel(name, count) {
+  const label = span('soort-label');
+  label.append(document.createTextNode(name), span('aantal', number.format(count)));
+  return label;
 }
 
 const detailViewer = document.querySelector('#detail-viewer');
