@@ -13,6 +13,7 @@ const EYE = { u: 104, v: 146, half: 34 };
 const MOUTH = { v: 193, y: 0.432 };
 const CHIN = { v: 220, y: 0.37 };
 const OUTLINE = 76;
+const LOWER = { grow: 1.3, out: 1.25, down: 1 };
 const MAX_ANGLE = 1.9;
 const LAYER = (k) => 0.001 + k * 0.0006;
 const MIN_NZ = 0.15;
@@ -338,12 +339,24 @@ function mirrored(rings) {
 const layer = (rgb, rings) => ({ rgb, tris: triangulate(mirrored(rings)) });
 const centreV = (r) => r.reduce((s, p) => s + p[1], 0) / r.length;
 
+function lower(rings) {
+  const outer = rings.filter((r) => area(r) > 0);
+  const owner = (r) => (area(r) > 0 ? r : outer.filter((o) => inside(r[0], o)).sort((a, b) => area(a) - area(b))[0]);
+  return rings.map((r) => {
+    const o = owner(r);
+    if (!o || Math.min(...o.map((p) => p[1])) < EYE.v + 4) return r;
+    const c = [0, 1].map((k) => o.reduce((s, p) => s + p[k], 0) / o.length);
+    const to = [EYE.u + (c[0] - EYE.u) * LOWER.out, EYE.v + (c[1] - EYE.v) * LOWER.down];
+    return r.map((p) => [to[0] + (p[0] - c[0]) * LOWER.grow, to[1] + (p[1] - c[1]) * LOWER.grow]);
+  });
+}
+
 function designs() {
   const out = [];
   for (const file of readdirSync(SRC).filter((f) => f.endsWith('.svg')).sort()) {
     const name = file.replace(/\.svg$/, '');
     const paths = readDesign(join(SRC, file));
-    out.push({ id: `paint-${name}`, slot: 'paint', file, layers: paths.filter((p) => !p.liner).map((p) => layer(p.rgb, p.rings)) });
+    out.push({ id: `paint-${name}`, slot: 'paint', file, layers: paths.filter((p) => !p.liner).map((p) => layer(p.rgb, lower(p.rings))) });
     for (const p of paths.filter((q) => q.liner)) {
       const brows = p.rings.filter((r) => centreV(r) < BROW_V), eyes = p.rings.filter((r) => centreV(r) >= BROW_V);
       if (eyes.length) out.push({ id: `liner-${name}-eyes`, slot: 'liner', file, layers: [layer(p.rgb, eyes)] });
