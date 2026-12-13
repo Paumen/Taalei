@@ -16,6 +16,7 @@ const LAYER = (k) => 0.001 + k * 0.0006;
 const MIN_NZ = 0.15;
 const isSkin = ([r, g, b]) => r > 195 && g > 165 && g < 200 && b > 115 && b < 150 && r - b > 60;
 const SAME_FRONT = 0.0004;
+const COPLANAR = 0.9995;
 
 const toFace = (eye) => ([u, v]) => {
   const s = eye.x / EYE.half, x = (u - EYE.u) * s;
@@ -148,42 +149,115 @@ function topAt(front, p) {
   return best?.f;
 }
 
+function planes(front) {
+  const parent = front.map((_, i) => i);
+  const find = (x) => { while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; } return x; };
+  const edges = new Map();
+  front.forEach((f, i) => f.P.forEach((a, k) => {
+    const b = f.P[(k + 1) % 3];
+    const key = [a, b].map((p) => p.map((x) => x.toFixed(5)).join(',')).sort().join('|');
+    const j = edges.get(key);
+    if (j == null) { edges.set(key, i); return; }
+    const g = front[j];
+    if (f.n[0] * g.n[0] + f.n[1] * g.n[1] + f.n[2] * g.n[2] > COPLANAR) parent[find(i)] = find(j);
+  }));
+  return front.map((_, i) => find(i));
+}
+
+function loops(polys) {
+  const key = (p) => `${p[0].toFixed(7)},${p[1].toFixed(7)}`;
+  const at = new Map(), next = new Map();
+  const seen = new Map();
+  for (const poly of polys) poly.forEach((p, i) => {
+    const a = key(p), b = key(poly[(i + 1) % poly.length]);
+    if (a === b) return;
+    at.set(a, p);
+    seen.set(`${a}>${b}`, [a, b]);
+  });
+  for (const [k, [a, b]] of seen) if (!seen.has(`${b}>${a}`)) {
+    if (next.has(a)) return null;
+    next.set(a, b);
+  }
+  const out = [];
+  while (next.size) {
+    const [first] = next.keys();
+    const ring = [];
+    let cur = first;
+    while (next.has(cur)) { ring.push(at.get(cur)); const n = next.get(cur); next.delete(cur); cur = n; }
+    if (cur !== first) return null;
+    const clean = ring.filter((p, i) => {
+      const a = ring[(i + ring.length - 1) % ring.length], b = ring[(i + 1) % ring.length];
+      return Math.abs((p[0] - a[0]) * (b[1] - a[1]) - (p[1] - a[1]) * (b[0] - a[0])) > 1e-11;
+    });
+    if (clean.length >= 3) out.push(clean);
+  }
+  return out;
+}
+
+function fill(rings) {
+  const outer = rings.filter((r) => area(r) > 0), holes = rings.filter((r) => area(r) < 0);
+  const tris = [];
+  for (const o of outer) {
+    const mine = holes.filter((h) => inside(h[0], o) && !outer.some((q) => q !== o && area(q) < area(o) && inside(h[0], q) && inside(q[0], o)));
+    const all = [o, ...mine].flat();
+    const v2 = (r) => r.map(([x, y]) => new Vector2(x, y));
+    for (const [a, b, c] of ShapeUtils.triangulateShape(v2(o), mine.map(v2))) tris.push([all[a], all[b], all[c]]);
+  }
+  return tris;
+}
+
 function project(face, eye, layers, color) {
   const front = frontTris(face, color);
+  const plane = planes(front);
   const map = toFace(eye);
   const pos = [], nrm = [], uv = [], joints = [], weights = [];
+  const containing = (ids, p) => {
+    let best = null;
+    for (const i of ids) {
+      const l = bary(front[i].P, p);
+      const worst = Math.min(...l);
+      if (!best || worst > best.worst) best = { f: front[i], worst };
+    }
+    return best.f;
+  };
   layers.forEach((layer, k) => {
     const cell = snap(layer.rgb, color);
+    const groups = new Map();
     for (const tri of layer.tris) {
       const pieces = [EYE.v, MOUTH.v].reduce((list, cut) => list.flatMap((poly) => [clipHalf(poly, [0, cut], [1, cut]), clipHalf(poly, [1, cut], [0, cut])]).filter((p) => p.length >= 3), [tri]);
       for (const piece of pieces) {
         const m = piece.map(map);
         const lo = [Math.min(...m.map((p) => p[0])), Math.min(...m.map((p) => p[1]))], hi = [Math.max(...m.map((p) => p[0])), Math.max(...m.map((p) => p[1]))];
-        for (const f of front) {
-          if (f.max[0] < lo[0] || f.min[0] > hi[0] || f.max[1] < lo[1] || f.min[1] > hi[1]) continue;
+        front.forEach((f, i) => {
+          if (f.max[0] < lo[0] || f.min[0] > hi[0] || f.max[1] < lo[1] || f.min[1] > hi[1]) return;
           const poly = clipTri(m, f.P.map((p) => [p[0], p[1]]));
-          if (poly.length < 3 || Math.abs(area(poly)) < 1e-9) continue;
+          if (poly.length < 3 || Math.abs(area(poly)) < 1e-9) return;
           const c = poly.reduce((s, p) => [s[0] + p[0] / poly.length, s[1] + p[1] / poly.length], [0, 0]);
-          if (topAt(front, c) !== f) continue;
-          const lift = (p) => {
-            const l = bary(f.P, p);
-            const z = l[0] * f.P[0][2] + l[1] * f.P[1][2] + l[2] * f.P[2][2];
-            const off = LAYER(k);
-            const vn = [0, 1, 2].map((a) => l.reduce((s, w, i) => s + w * face.nrm[(f.t * 3 + i) * 3 + a], 0));
-            const len = Math.hypot(...vn) || 1;
-            const n = vn.map((x) => x / len);
-            return { p: [p[0] + n[0] * off, p[1] + n[1] * off, z + n[2] * off], n };
-          };
-          const ccw = area(poly) > 0 ? poly : [...poly].reverse();
-          const L = ccw.map(lift);
-          const src = f.t * 3;
-          for (let i = 1; i < L.length - 1; i++) for (const q of [L[0], L[i], L[i + 1]]) {
-            pos.push(...q.p);
-            nrm.push(...q.n);
-            uv.push(...cell);
-            joints.push(...face.joints.subarray(src * 4, src * 4 + 4));
-            weights.push(...face.weights.subarray(src * 4, src * 4 + 4));
-          }
+          if (topAt(front, c) !== f) return;
+          if (!groups.has(plane[i])) groups.set(plane[i], { ids: new Set(), polys: [] });
+          const g = groups.get(plane[i]);
+          g.ids.add(i);
+          g.polys.push(area(poly) > 0 ? poly : [...poly].reverse());
+        });
+      }
+    }
+    for (const { ids, polys } of groups.values()) {
+      const rings = loops(polys);
+      const tris = rings ? fill(rings) : polys.flatMap((q) => q.slice(1, -1).map((_, i) => [q[0], q[i + 1], q[i + 2]]));
+      for (const t of tris) {
+        const ccw = area(t) > 0 ? t : [t[0], t[2], t[1]];
+        for (const p of ccw) {
+          const f = containing(ids, p);
+          const l = bary(f.P, p);
+          const z = l[0] * f.P[0][2] + l[1] * f.P[1][2] + l[2] * f.P[2][2];
+          const vn = [0, 1, 2].map((a) => l.reduce((s, w, i) => s + w * face.nrm[(f.t * 3 + i) * 3 + a], 0));
+          const len = Math.hypot(...vn) || 1;
+          const n = vn.map((x) => x / len), off = LAYER(k);
+          pos.push(p[0] + n[0] * off, p[1] + n[1] * off, z + n[2] * off);
+          nrm.push(...n);
+          uv.push(...cell);
+          joints.push(...face.joints.subarray(f.t * 12, f.t * 12 + 4));
+          weights.push(...face.weights.subarray(f.t * 12, f.t * 12 + 4));
         }
       }
     }
