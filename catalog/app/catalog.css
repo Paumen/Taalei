@@ -509,6 +509,64 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
   gap: 10px;
 }
 .kaart-houder { position: relative; display: flex; }
+.sectie.paneel {
+  margin-top: 8px;
+  padding: 4px 6px 6px;
+  border-radius: 14px;
+  background: var(--papier-diep);
+}
+
+.sectie.paneel .sectie-kop { border-bottom: 0; margin: 0 4px; padding-bottom: 0; }
+
+.rooster.soorten { gap: 0; --rand: 4px; --streep: 1.5px; }
+.soorten > .kaart-houder { padding: 11px 7px 7px; }
+.soorten > .kaart-houder > .kaart { z-index: 1; }
+
+.soorten > .kaart-houder::before {
+  content: '';
+  position: absolute;
+  inset: var(--rand);
+  border: var(--streep) solid var(--soort-kleur);
+  border-radius: 10px;
+  background: var(--kaart);
+}
+
+.soorten > .kaart-houder[data-open~="t"]::before { top: 0; border-top-width: 0; border-top-left-radius: 0; border-top-right-radius: 0; }
+.soorten > .kaart-houder[data-open~="b"]::before { bottom: 0; border-bottom-width: 0; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.soorten > .kaart-houder[data-open~="l"]::before { left: 0; border-left-width: 0; border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.soorten > .kaart-houder[data-open~="r"]::before { right: 0; border-right-width: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+
+.soorten > .kaart-houder[data-hoek]:not([data-hoek=""])::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  width: var(--rand);
+  height: var(--rand);
+  border: 0 solid var(--soort-kleur);
+  background: var(--papier-diep);
+}
+
+.soorten > .kaart-houder[data-hoek~="tr"]::after { top: 0; right: calc(-1 * (var(--rand) + var(--streep))); border-width: 0 var(--streep) var(--streep) 0; }
+.soorten > .kaart-houder[data-hoek~="bl"]::after { bottom: 0; left: calc(-1 * (var(--rand) + var(--streep))); border-width: var(--streep) 0 0 var(--streep); }
+
+.soort-label {
+  position: absolute;
+  z-index: 2;
+  top: calc(var(--rand) - 6px);
+  left: 8px;
+  max-width: calc(100% - 12px);
+  overflow: hidden;
+  padding: 0 3px;
+  background: var(--kaart);
+  color: var(--soort-kleur);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 12px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.soort-label .aantal { margin-left: 3px; font-weight: 400; opacity: .75; }
 .kaart-houder[hidden] { display: none; }
 .kaart-houder > .kaart { flex: 1; min-width: 0; }
 
@@ -1033,6 +1091,8 @@ body:has(.selectiebalk:not([hidden])):has(.tagedit-balk:not([hidden])) { padding
     grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
     gap: 6px;
   }
+
+  .rooster.soorten { gap: 0; }
 
   .selectiebalk {
     left: 12px;
