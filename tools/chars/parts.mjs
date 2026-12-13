@@ -3,6 +3,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { readGlb, meshSoups, islands, colormap, subsetSoup, mergeSoups, writeSkinnedPart } from './glb.mjs';
+import { almondEyes } from './almond.mjs';
 
 const HELP = `parts.mjs
 
@@ -213,6 +214,13 @@ for (const plain of PLAIN) {
   const slot = plain.id.split('-')[0];
   writeSkinnedPart(join(OUT, `${plain.id}.glb`), source.glb, soup, plain.id, { taalei: { part: slot, from: plain.from, plain: true } });
   parts.set(`plain:${plain.id}`, { id: plain.id, slot, style: 'plain', from: plain.from, users: [], tris: soup.pos.length / 9, colours: colours(soup), recolourOf: [...parts.values()].find((p) => p.id === plain.from).recolourOf ?? plain.from });
+}
+
+{
+  const eyes = built.get('eyes-knight');
+  const soup = almondEyes(built.get('face-mage').soup, eyes.soup);
+  writeSkinnedPart(join(OUT, 'eyes-almond.glb'), eyes.glb, soup, 'eyes-almond', { taalei: { part: 'eyes', from: 'eyes-knight' } });
+  parts.set('made:eyes-almond', { id: 'eyes-almond', slot: 'eyes', style: 'plain', from: 'eyes-knight', users: [], tris: soup.pos.length / 9, colours: colours(soup) });
 }
 
 for (const { id, slot, rig, drop } of SKINNED) {
