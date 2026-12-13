@@ -23,7 +23,6 @@ const SIGMA = 1;
 const TOL = 0.3;
 const MIN_AREA = 2;
 const SYMMETRIC = 0.6;
-const HAND_TOL = 0.6;
 const BROW_V = 131;
 
 const toFace = (eye) => ([u, v]) => {
@@ -94,10 +93,10 @@ function smooth(ring) {
 }
 
 export function readDesign(file) {
-  const svg = readFileSync(file, 'utf8'), tidy = svg.includes('data-hand') ? (r) => simplify(r, HAND_TOL) : smooth;
+  const svg = readFileSync(file, 'utf8');
   return [...svg.matchAll(/<path d="([^"]+)" fill="(#[0-9a-f]{6})"[^>]*?(data-layer="liner")?\/>/g)].map(([, d, fill, liner]) => {
     const rings = d.split('Z').map((x) => x.trim()).filter(Boolean).map((x) => [...x.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)].map((m) => [Number(m[1]), Number(m[2])]));
-    return { rgb: [1, 3, 5].map((i) => parseInt(fill.slice(i, i + 2), 16)), liner: !!liner, rings: rings.filter((r) => Math.abs(area(r)) > MIN_AREA).map(tidy).filter((r) => r.length >= 3) };
+    return { rgb: [1, 3, 5].map((i) => parseInt(fill.slice(i, i + 2), 16)), liner: !!liner, rings: rings.filter((r) => Math.abs(area(r)) > MIN_AREA).map(smooth).filter((r) => r.length >= 3) };
   });
 }
 
@@ -217,33 +216,6 @@ function loops(polys) {
   return out;
 }
 
-const minAngle = (P, Q, R) => Math.min(...[[P, Q, R], [Q, R, P], [R, P, Q]].map(([a, b, c]) => {
-  const u = [b[0] - a[0], b[1] - a[1]], w = [c[0] - a[0], c[1] - a[1]];
-  return Math.acos(Math.max(-1, Math.min(1, (u[0] * w[0] + u[1] * w[1]) / ((Math.hypot(...u) * Math.hypot(...w)) || 1))));
-}));
-const side = (a, b, p) => Math.sign((b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]));
-function untangle(pts, tris) {
-  for (let pass = 0; pass < tris.length * 4; pass++) {
-    const owners = new Map();
-    tris.forEach((t, i) => t.forEach((a, k) => { const b = t[(k + 1) % 3], e = a < b ? `${a},${b}` : `${b},${a}`; owners.set(e, [...(owners.get(e) ?? []), i]); }));
-    let flipped = false;
-    for (const [e, ij] of owners) {
-      if (ij.length !== 2) continue;
-      const [a, b] = e.split(',').map(Number), [i, j] = ij;
-      const c = tris[i].find((x) => x !== a && x !== b), d = tris[j].find((x) => x !== a && x !== b);
-      if (side(pts[c], pts[d], pts[a]) * side(pts[c], pts[d], pts[b]) >= 0) continue;
-      const before = Math.min(minAngle(pts[a], pts[b], pts[c]), minAngle(pts[a], pts[b], pts[d]));
-      const after = Math.min(minAngle(pts[c], pts[d], pts[a]), minAngle(pts[c], pts[d], pts[b]));
-      if (after <= before + 1e-3) continue;
-      tris[i] = [a, d, c];
-      tris[j] = [b, c, d];
-      flipped = true;
-      break;
-    }
-    if (!flipped) break;
-  }
-  return tris;
-}
 function fill(rings) {
   const outer = rings.filter((r) => area(r) > 0), holes = rings.filter((r) => area(r) < 0);
   const tris = [];
@@ -251,7 +223,7 @@ function fill(rings) {
     const mine = holes.filter((h) => inside(h[0], o) && !outer.some((q) => q !== o && area(q) < area(o) && inside(h[0], q) && inside(q[0], o)));
     const all = [o, ...mine].flat();
     const v2 = (r) => r.map(([x, y]) => new Vector2(x, y));
-    for (const [a, b, c] of untangle(all, ShapeUtils.triangulateShape(v2(o), mine.map(v2)))) tris.push([all[a], all[b], all[c]]);
+    for (const [a, b, c] of ShapeUtils.triangulateShape(v2(o), mine.map(v2))) tris.push([all[a], all[b], all[c]]);
   }
   return tris;
 }
@@ -302,7 +274,7 @@ function project(face, eye, layers, color) {
           const z = l[0] * f.P[0][2] + l[1] * f.P[1][2] + l[2] * f.P[2][2];
           const vn = [0, 1, 2].map((a) => l.reduce((s, w, i) => s + w * face.nrm[(f.t * 3 + i) * 3 + a], 0));
           const len = Math.hypot(...vn) || 1;
-          const n = vn.map((x) => x / len), off = LAYER(k + (layer.base ?? 0));
+          const n = vn.map((x) => x / len), off = LAYER(k);
           pos.push(p[0] + n[0] * off, p[1] + n[1] * off, z + n[2] * off);
           nrm.push(...n);
           uv.push(...cell);
@@ -356,19 +328,19 @@ function mirrored(rings) {
   return [...right, ...right.map(flip)];
 }
 
-const layer = (rgb, rings, hand) => ({ rgb, tris: triangulate(hand ? rings : mirrored(rings)) });
+const layer = (rgb, rings) => ({ rgb, tris: triangulate(mirrored(rings)) });
 const centreV = (r) => r.reduce((s, p) => s + p[1], 0) / r.length;
 
 function designs() {
   const out = [];
   for (const file of readdirSync(SRC).filter((f) => f.endsWith('.svg')).sort()) {
     const name = file.replace(/\.svg$/, '');
-    const paths = readDesign(join(SRC, file)), hand = readFileSync(join(SRC, file), 'utf8').includes('data-hand');
-    out.push({ id: `paint-${name}`, slot: 'paint', file, layers: paths.filter((p) => !p.liner).map((p) => layer(p.rgb, p.rings, hand)) });
+    const paths = readDesign(join(SRC, file));
+    out.push({ id: `paint-${name}`, slot: 'paint', file, layers: paths.filter((p) => !p.liner).map((p) => layer(p.rgb, p.rings)) });
     for (const p of paths.filter((q) => q.liner)) {
       const brows = p.rings.filter((r) => centreV(r) < BROW_V), eyes = p.rings.filter((r) => centreV(r) >= BROW_V);
-      if (eyes.length) out.push({ id: `liner-${name}-eyes`, slot: 'liner', file, layers: [{ ...layer(p.rgb, eyes, hand), base: 4 }] });
-      if (brows.length) out.push({ id: `liner-${name}-brows`, slot: 'liner', file, layers: [{ ...layer(p.rgb, brows, hand), base: 4 }] });
+      if (eyes.length) out.push({ id: `liner-${name}-eyes`, slot: 'liner', file, layers: [layer(p.rgb, eyes)] });
+      if (brows.length) out.push({ id: `liner-${name}-brows`, slot: 'liner', file, layers: [layer(p.rgb, brows)] });
     }
   }
   return out;
