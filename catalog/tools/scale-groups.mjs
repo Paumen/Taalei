@@ -38,7 +38,7 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'sweep-block', 'container-pan', 'container-cookpot', 'building-part-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'infra-bench', 'decor-light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'building-fixed-walllamp', 'building-fixed-ceilinglamp', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'resource-food',
+    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'sweep-block', 'container-pan', 'container-cookpot', 'building-part-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'building-loose-seating-bench', 'decor-light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'building-fixed-walllamp', 'building-fixed-ceilinglamp', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'resource-food',
       'resource', 'sym', 'sweep-instrument', 'actor-held-utensil', 'tbd'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },

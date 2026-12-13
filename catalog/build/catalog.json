@@ -29049,7 +29049,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1461
+   "count": 1417
   },
   {
    "id": "infra-barrier",
@@ -29536,27 +29536,6 @@
    "type": "kind",
    "description": "ramp, slope (walkway)",
    "count": 10
-  },
-  {
-   "id": "infra-bench",
-   "name": "Bench",
-   "type": "kind",
-   "description": "bench, pew",
-   "count": 44
-  },
-  {
-   "id": "infra-bench-backrest",
-   "name": "Backrest",
-   "type": "kind",
-   "description": "backed bench",
-   "count": 20
-  },
-  {
-   "id": "infra-bench-nobackrest",
-   "name": "No backrest",
-   "type": "kind",
-   "description": "backless bench",
-   "count": 24
   },
   {
    "id": "infra-ladder",
@@ -30455,7 +30434,7 @@
    "name": "Building",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 2104
+   "count": 2148
   },
   {
    "id": "building-fixed",
@@ -30644,7 +30623,7 @@
    "name": "Loose",
    "type": "kind",
    "description": "Loose (contents). You take it when you move.",
-   "count": 602
+   "count": 646
   },
   {
    "id": "building-loose-bed",
@@ -30889,7 +30868,7 @@
    "name": "Seating",
    "type": "kind",
    "description": "",
-   "count": 163
+   "count": 207
   },
   {
    "id": "building-loose-seating-chair",
@@ -30939,6 +30918,27 @@
    "type": "kind",
    "description": "footstool, ottoman, footrest, pouffe",
    "count": 3
+  },
+  {
+   "id": "building-loose-seating-bench",
+   "name": "Bench",
+   "type": "kind",
+   "description": "bench, pew",
+   "count": 44
+  },
+  {
+   "id": "building-loose-seating-bench-backrest",
+   "name": "Backrest",
+   "type": "kind",
+   "description": "backed bench",
+   "count": 20
+  },
+  {
+   "id": "building-loose-seating-bench-nobackrest",
+   "name": "No backrest",
+   "type": "kind",
+   "description": "backless bench",
+   "count": 24
   },
   {
    "id": "building-finished",
@@ -34024,6 +34024,20 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
+  "building-loose-seating-bench-backrest": {
+   "high.min": 0.35,
+   "high.max": 0.5,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
+  "building-loose-seating-bench-nobackrest": {
+   "high.min": 0.15,
+   "high.max": 0.2,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
   "building-loose-seating-chair": {
    "high.max": 8,
    "longest.min": 0.35,
@@ -35248,20 +35262,6 @@
    "high.max": 8,
    "longest.min": 0.9,
    "longest.max": 3,
-   "tpu.max": 5000
-  },
-  "infra-bench-backrest": {
-   "high.min": 0.35,
-   "high.max": 0.5,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 5000
-  },
-  "infra-bench-nobackrest": {
-   "high.min": 0.15,
-   "high.max": 0.2,
-   "longest.min": 0.05,
-   "longest.max": 30,
    "tpu.max": 5000
   },
   "infra-bridge-long": {
@@ -37844,7 +37844,7 @@
    "collection": "3dm",
    "name": "bench-street",
    "hash": "65b449f5cb",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.705,
@@ -41577,7 +41577,7 @@
    "collection": "3dm",
    "name": "bench",
    "hash": "b79bbca7e5",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.905,
@@ -59380,7 +59380,7 @@
    "collection": "emace",
    "name": "bench-draped",
    "hash": "e4e6372648",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.6,
@@ -59424,7 +59424,7 @@
    "collection": "emace",
    "name": "bench",
    "hash": "b527fe8e18",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.6,
@@ -109724,7 +109724,7 @@
    "collection": "isa-tt",
    "name": "bench-a",
    "hash": "30f182a6db",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.581,
@@ -109768,7 +109768,7 @@
    "collection": "isa-tt",
    "name": "bench-b",
    "hash": "61f0d1f5a5",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.61,
@@ -109928,7 +109928,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.83
   },
   {
    "kit": "isa-homely",
@@ -113573,7 +113573,7 @@
    "collection": "isa-tt",
    "name": "bench",
    "hash": "30d383d354",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.581,
@@ -120834,7 +120834,7 @@
    "kit": "jb-kitchen",
    "name": "bench",
    "hash": "257d2d33bc",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.541,
@@ -126638,7 +126638,7 @@
    "kit": "kay-city",
    "name": "bench",
    "hash": "a39639ab25",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.607,
@@ -129223,7 +129223,7 @@
    "kit": "kay-dun-1",
    "name": "bench",
    "hash": "8287249831",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.579,
@@ -153474,7 +153474,7 @@
     "kay",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.84
+   "thickRel": 1.83
   },
   {
    "kit": "kay-furniture",
@@ -154238,7 +154238,7 @@
    "kit": "kay-hallow",
    "name": "bench",
    "hash": "be99a514e7",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.6,
@@ -207738,7 +207738,7 @@
    "kit": "ken-furniture",
    "name": "bench-cushion-low",
    "hash": "9915e1d083",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "s",
    "wdh": [
     0.408,
@@ -207781,7 +207781,7 @@
    "kit": "ken-furniture",
    "name": "bench-cushion",
    "hash": "664b0b1fd8",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "s",
    "wdh": [
     0.397,
@@ -207825,7 +207825,7 @@
    "kit": "ken-furniture",
    "name": "bench",
    "hash": "8fdbb4ba44",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "s",
    "wdh": [
     0.394,
@@ -209200,7 +209200,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 2.33
+   "thickRel": 2.32
   },
   {
    "kit": "ken-furniture",
@@ -213064,7 +213064,7 @@
    "collection": "ken-village",
    "name": "bench-damaged",
    "hash": "fefbb8c393",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.818,
@@ -213111,7 +213111,7 @@
    "collection": "ken-village",
    "name": "bench",
    "hash": "f96077f221",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.726,
@@ -216208,7 +216208,7 @@
    "kit": "ken-holiday",
    "name": "bench-short",
    "hash": "fe6eefbc41",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "s",
    "wdh": [
     0.326,
@@ -216252,7 +216252,7 @@
    "kit": "ken-holiday",
    "name": "bench",
    "hash": "c727dac042",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.589,
@@ -239973,7 +239973,7 @@
    "collection": "ken-mini",
    "name": "bench",
    "hash": "e428ce4679",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.765,
@@ -240017,7 +240017,7 @@
    "collection": "ken-mini",
    "name": "benches",
    "hash": "59a5675008",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     1.197,
@@ -240059,7 +240059,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "high 0.772 over max 0.2 (infra-bench-nobackrest)"
+     "text": "high 0.772 over max 0.2 (building-loose-seating-bench-nobackrest)"
     },
     {
      "level": "warning",
@@ -256973,7 +256973,7 @@
    "collection": "ken-village",
    "name": "stall-bench",
    "hash": "7d36a46cbc",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.831,
@@ -274957,7 +274957,7 @@
     "lpa",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.97
   },
   {
    "kit": "lpa-home",
@@ -286151,7 +286151,7 @@
     "metal-iron-dark",
     "tba"
    ],
-   "thickRel": 1.73
+   "thickRel": 1.74
   },
   {
    "kit": "lpa-west",
@@ -292853,7 +292853,7 @@
    "kit": "m3-base",
    "name": "column-leg-bench",
    "hash": "b801431229",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.857,
@@ -294054,7 +294054,7 @@
    "kit": "m3-base",
    "name": "curved-stone-bench",
    "hash": "2617dfb857",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "s",
    "wdh": [
     0.489,
@@ -294167,7 +294167,7 @@
     "textile-cloth-dark"
    ],
    "variant": "m3-base/cushion-01",
-   "thickRel": 1.37
+   "thickRel": 1.36
   },
   {
    "kit": "m3-base",
@@ -298910,7 +298910,7 @@
    "kit": "m3-base",
    "name": "garden-bench-01",
    "hash": "d7cf7cd3e2",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.638,
@@ -307645,7 +307645,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2,
+   "thickRel": 1.99,
    "lint": [
     {
      "level": "warning",
@@ -309267,7 +309267,7 @@
    "kit": "m3-base",
    "name": "ornate-bench",
    "hash": "b8ca24f5cf",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.7,
@@ -311262,7 +311262,7 @@
    "kit": "m3-base",
    "name": "park-bench",
    "hash": "602ec77608",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.661,
@@ -322547,7 +322547,7 @@
    "kit": "m3-base",
    "name": "urban-bench-01",
    "hash": "6eeb283e8a",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.875,
@@ -322591,7 +322591,7 @@
    "kit": "m3-base",
    "name": "urban-bench-02",
    "hash": "50628fb79a",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.619,
@@ -322634,7 +322634,7 @@
    "kit": "m3-base",
    "name": "urban-bench-03",
    "hash": "34397f7017",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.731,
@@ -323416,7 +323416,7 @@
    "kit": "m3-base",
    "name": "walking-trail-bench",
    "hash": "c65f67a1e9",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.513,
@@ -323496,7 +323496,7 @@
    "kit": "m3-base",
    "name": "walking-trail-log-bench",
    "hash": "0c189cd3fa",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.676,
@@ -337582,7 +337582,7 @@
    "kit": "props",
    "name": "bench-a",
    "hash": "32525bbc62",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.698,
@@ -361565,7 +361565,7 @@
    "collection": "quat-medieval",
    "name": "bench-2",
    "hash": "a1fcf51608",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.673,
@@ -361606,7 +361606,7 @@
    "collection": "quat-medieval",
    "name": "bench",
    "hash": "5313a86410",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.755,
@@ -372702,7 +372702,7 @@
    "kit": "quat-props",
    "name": "bench",
    "hash": "4cb0e9e550",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.805,
@@ -391690,7 +391690,7 @@
    "kit": "quat-sushi",
    "name": "bench",
    "hash": "e47ddbd8e6",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "s",
    "wdh": [
     0.458,
@@ -407887,7 +407887,7 @@
    "collection": "rgp",
    "name": "bench-backrest",
    "hash": "1ffa85f448",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.627,
@@ -407931,7 +407931,7 @@
    "collection": "rgp",
    "name": "bench",
    "hash": "48ac327060",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.684,
@@ -422776,7 +422776,7 @@
    "collection": "sq-props",
    "name": "lane-bench-row",
    "hash": "79970648b4",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.7,
@@ -423807,7 +423807,7 @@
     "tba"
    ],
    "variant": "sq-carwash/brush-arch",
-   "thickRel": 0.59,
+   "thickRel": 0.6,
    "lint": [
     {
      "level": "warning",
@@ -424683,7 +424683,7 @@
    "collection": "sq-props",
    "name": "seat-row",
    "hash": "63e98dfe45",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.749,
@@ -425191,7 +425191,7 @@
    "collection": "sq-props",
    "name": "flat-bench",
    "hash": "c84cbae68a",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.509,
@@ -425238,7 +425238,7 @@
    "collection": "sq-props",
    "name": "incline-bench",
    "hash": "187b9ff812",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "s",
    "wdh": [
     0.411,
@@ -425283,7 +425283,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "high 0.25 over max 0.2 (infra-bench-nobackrest)"
+     "text": "high 0.25 over max 0.2 (building-loose-seating-bench-nobackrest)"
     },
     {
      "level": "warning",
@@ -426140,7 +426140,7 @@
    "collection": "sq-props",
    "name": "waiting-bench",
    "hash": "dfcaa14bff",
-   "kind": "infra-bench-backrest",
+   "kind": "building-loose-seating-bench-backrest",
    "size": "m",
    "wdh": [
     0.69,
@@ -427081,7 +427081,7 @@
    "collection": "sq-props",
    "name": "cubby-bench",
    "hash": "f436297edd",
-   "kind": "infra-bench-nobackrest",
+   "kind": "building-loose-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
     0.644,
