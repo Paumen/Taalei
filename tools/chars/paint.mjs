@@ -12,7 +12,8 @@ const CELLS = Object.entries(BANDS).filter(([name, cell]) => cell && !['glass', 
 const EYE = { u: 104, v: 146, half: 34 };
 const MOUTH = { v: 193, y: 0.432 };
 const CHIN = { v: 220, y: 0.37 };
-const WIDEN = 0.22;
+const OUTLINE = 76;
+const MAX_ANGLE = 1.9;
 const LAYER = (k) => 0.001 + k * 0.0006;
 const MIN_NZ = 0.15;
 const isSkin = ([r, g, b]) => r > 195 && g > 165 && g < 200 && b > 115 && b < 150 && r - b > 60;
@@ -27,7 +28,8 @@ const SYMMETRIC = 0.6;
 const BROW_V = 131;
 
 const toFace = (eye) => ([u, v]) => {
-  const s = eye.x / EYE.half, x = (u - EYE.u) * s * (1 + WIDEN * Math.min(1, Math.max(0, (v - EYE.v) / (MOUTH.v - EYE.v))));
+  const s = eye.x / EYE.half, d = Math.abs(u - EYE.u);
+  const x = Math.sign(u - EYE.u) * (d <= EYE.half ? eye.a * d / EYE.half : eye.a + (Math.PI / 2 - eye.a) * (d - EYE.half) / (OUTLINE - EYE.half));
   if (v <= EYE.v) return [x, eye.y - (v - EYE.v) * s];
   if (v <= MOUTH.v) return [x, eye.y - (v - EYE.v) * (eye.y - MOUTH.y) / (MOUTH.v - EYE.v)];
   return [x, MOUTH.y - (v - MOUTH.v) * (MOUTH.y - CHIN.y) / (CHIN.v - MOUTH.v)];
@@ -142,12 +144,14 @@ function frontTris(face, color) {
   const out = [];
   for (let t = 0; t < face.pos.length / 9; t++) {
     if (!isSkin(color(face.uv[t * 6], face.uv[t * 6 + 1]))) continue;
-    const P = [0, 1, 2].map((k) => [...face.pos.subarray(t * 9 + k * 3, t * 9 + k * 3 + 3)]);
-    const u = P[1].map((x, i) => x - P[0][i]), v = P[2].map((x, i) => x - P[0][i]);
+    const Q = [0, 1, 2].map((k) => [...face.pos.subarray(t * 9 + k * 3, t * 9 + k * 3 + 3)]);
+    const u = Q[1].map((x, i) => x - Q[0][i]), v = Q[2].map((x, i) => x - Q[0][i]);
     const n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
-    const len = Math.hypot(...n);
-    if (!len || n[2] / len < MIN_NZ) continue;
-    out.push({ t, P, n: n.map((x) => x / len), min: [Math.min(P[0][0], P[1][0], P[2][0]), Math.min(P[0][1], P[1][1], P[2][1])], max: [Math.max(P[0][0], P[1][0], P[2][0]), Math.max(P[0][1], P[1][1], P[2][1])] });
+    const len = Math.hypot(...n), c = [0, 2].map((i) => (Q[0][i] + Q[1][i] + Q[2][i]) / 3), r = Math.hypot(...c);
+    if (!len || (n[0] * c[0] + n[2] * c[1]) / (len * r) < MIN_NZ) continue;
+    const P = Q.map(([x, y, z]) => [Math.atan2(x, z), y, Math.hypot(x, z)]);
+    if (P.some((p) => Math.abs(p[0]) > MAX_ANGLE)) continue;
+    out.push({ t, P, Q, n: n.map((x) => x / len), min: [Math.min(P[0][0], P[1][0], P[2][0]), Math.min(P[0][1], P[1][1], P[2][1])], max: [Math.max(P[0][0], P[1][0], P[2][0]), Math.max(P[0][1], P[1][1], P[2][1])] });
   }
   return out;
 }
@@ -247,7 +251,8 @@ function project(face, eye, layers, color) {
     const cell = snap(layer.rgb, color);
     const groups = new Map();
     for (const tri of layer.tris) {
-      const pieces = [EYE.v, MOUTH.v].reduce((list, cut) => list.flatMap((poly) => [clipHalf(poly, [0, cut], [1, cut]), clipHalf(poly, [1, cut], [0, cut])]).filter((p) => p.length >= 3), [tri]);
+      const cuts = [[0, EYE.v], [0, MOUTH.v], [EYE.u - EYE.half, 0], [EYE.u, 0], [EYE.u + EYE.half, 0]];
+      const pieces = cuts.reduce((list, [cu, cv]) => list.flatMap((poly) => (cv ? [clipHalf(poly, [0, cv], [1, cv]), clipHalf(poly, [1, cv], [0, cv])] : [clipHalf(poly, [cu, 0], [cu, 1]), clipHalf(poly, [cu, 1], [cu, 0])])).filter((p) => p.length >= 3), [tri]);
       for (const piece of pieces) {
         const m = piece.map(map);
         const lo = [Math.min(...m.map((p) => p[0])), Math.min(...m.map((p) => p[1]))], hi = [Math.max(...m.map((p) => p[0])), Math.max(...m.map((p) => p[1]))];
@@ -272,11 +277,11 @@ function project(face, eye, layers, color) {
         for (const p of ccw) {
           const f = containing(ids, p);
           const l = bary(f.P, p);
-          const z = l[0] * f.P[0][2] + l[1] * f.P[1][2] + l[2] * f.P[2][2];
+          const q = [0, 1, 2].map((a) => l[0] * f.Q[0][a] + l[1] * f.Q[1][a] + l[2] * f.Q[2][a]);
           const vn = [0, 1, 2].map((a) => l.reduce((s, w, i) => s + w * face.nrm[(f.t * 3 + i) * 3 + a], 0));
           const len = Math.hypot(...vn) || 1;
           const n = vn.map((x) => x / len), off = LAYER(k);
-          pos.push(p[0] + n[0] * off, p[1] + n[1] * off, z + n[2] * off);
+          pos.push(q[0] + n[0] * off, q[1] + n[1] * off, q[2] + n[2] * off);
           nrm.push(...n);
           uv.push(...cell);
           joints.push(...face.joints.subarray(f.t * 12, f.t * 12 + 4));
@@ -299,7 +304,7 @@ const frontDepth = (face, color) => {
   const front = frontTris(face, color);
   const out = [];
   for (let i = 0; i <= 30; i++) for (let j = 0; j <= 30; j++) {
-    const p = [-0.15 + i * 0.01, 0.35 + j * 0.0115];
+    const p = [-1.5 + i * 0.1, 0.35 + j * 0.0115];
     const f = topAt(front, p);
     const l = f && bary(f.P, p);
     out.push(f ? l[0] * f.P[0][2] + l[1] * f.P[1][2] + l[2] * f.P[2][2] : null);
@@ -310,7 +315,8 @@ const sameFront = (a, b) => a.length === b.length && a.every((z, i) => (z == nul
 
 const eyeAt = (eyes) => {
   const right = islands(eyes).filter((i) => i.min[0] > 0).sort((a, b) => (b.max[0] - b.min[0]) * (b.max[1] - b.min[1]) - (a.max[0] - a.min[0]) * (a.max[1] - a.min[1]))[0];
-  return { x: (right.min[0] + right.max[0]) / 2, y: (right.min[1] + right.max[1]) / 2 };
+  const [x, y, z] = [0, 1, 2].map((k) => (right.min[k] + right.max[k]) / 2);
+  return { x, y, a: Math.atan2(x, z) };
 };
 
 const flip = (ring) => ring.map(([u, v]) => [2 * MID - u, v]).reverse();
