@@ -19323,7 +19323,9 @@
     "ken-factory/screen-panel-wide",
     "ken-factory/screen-flat",
     "ken-market/cash-register",
-    "ken-arcade/cash-register"
+    "ken-arcade/cash-register",
+    "isa-bakery/cash-register",
+    "isa-bakery/cash-register-anim"
    ]
   },
   {
@@ -19704,7 +19706,10 @@
    "name": "Bag",
    "type": "kind",
    "description": "bag, satchel",
-   "models": []
+   "models": [
+    "ken-chars/luggage",
+    "ken-chars/luggage-upright"
+   ]
   },
   {
    "id": "container-bag-kit",
@@ -20291,19 +20296,6 @@
     "styloo-kitchen/egg-carton",
     "ken-food/pizza-box",
     "m3-base/cupcake-case"
-   ]
-  },
-  {
-   "id": "sweep-pill",
-   "name": "Pill",
-   "type": "kind",
-   "description": "blister pack, pill pack",
-   "models": [
-    "m3-base/blister-pack-01",
-    "m3-base/blister-pack-02",
-    "m3-base/blister-pack-03",
-    "m3-base/blister-pack-04",
-    "m3-base/blister-pack-05"
    ]
   },
   {
@@ -27703,7 +27695,7 @@
    ]
   },
   {
-   "id": "sweep-structure-fireplace",
+   "id": "building-part-fireplace",
    "name": "Fireplace",
    "type": "kind",
    "description": "fireplace, hearth",
@@ -27938,7 +27930,7 @@
    ]
   },
   {
-   "id": "sweep-structure-stairs",
+   "id": "building-part-stairs",
    "name": "Stairs",
    "type": "kind",
    "description": "stairs",
@@ -27999,7 +27991,7 @@
    ]
   },
   {
-   "id": "sweep-structure-stairs-curved",
+   "id": "building-part-stairs-curved",
    "name": "Curved stairs",
    "type": "kind",
    "description": "spiral stairs, curved stairs, winding stairs",
@@ -28012,7 +28004,7 @@
    ]
   },
   {
-   "id": "sweep-structure-stairs-open",
+   "id": "building-part-stairs-open",
    "name": "Open stairs",
    "type": "kind",
    "description": "open stairs, stair flight (open), dock stairs, boarding stairs, catwalk stairs",
@@ -28046,7 +28038,7 @@
    ]
   },
   {
-   "id": "sweep-structure-stairs-step",
+   "id": "building-part-stairs-step",
    "name": "Steps",
    "type": "kind",
    "description": "steps, step, step block",
@@ -28302,7 +28294,7 @@
    "models": []
   },
   {
-   "id": "sweep-structure-doorway",
+   "id": "building-part-doorway",
    "name": "Doorway",
    "type": "kind",
    "description": "The opening a door hangs in, with the wall piece around it.",
@@ -28498,7 +28490,7 @@
    ]
   },
   {
-   "id": "sweep-structure-floor",
+   "id": "building-part-floor",
    "name": "Floor",
    "type": "kind",
    "description": "Floor piece covering one full module of the kit grid; floor, ceiling.",
@@ -28531,7 +28523,7 @@
    ]
   },
   {
-   "id": "sweep-structure-floor-wood",
+   "id": "building-part-floor-wood",
    "name": "Wood",
    "type": "kind",
    "description": "Floor unit whose walking surface reads as wood: planks, boards, parquet.",
@@ -28587,7 +28579,7 @@
    ]
   },
   {
-   "id": "sweep-structure-floor-stone",
+   "id": "building-part-floor-stone",
    "name": "Stone",
    "type": "kind",
    "description": "stone floor, flagstone floor, cobblestone floor, paving",
@@ -28637,7 +28629,7 @@
    ]
   },
   {
-   "id": "sweep-structure-floor-dirt",
+   "id": "building-part-floor-dirt",
    "name": "Dirt",
    "type": "kind",
    "description": "dirt floor, earth floor",
@@ -28664,7 +28656,7 @@
    ]
   },
   {
-   "id": "sweep-structure-floor-tiled",
+   "id": "building-part-floor-tiled",
    "name": "Tiled",
    "type": "kind",
    "description": "tiled floor, checker floor, kitchen floor",
@@ -28884,7 +28876,7 @@
    ]
   },
   {
-   "id": "sweep-structure-pillar",
+   "id": "building-part-pillar",
    "name": "Pillar",
    "type": "kind",
    "description": "Upright pillar or column.",
@@ -28985,7 +28977,7 @@
    ]
   },
   {
-   "id": "sweep-structure-roof",
+   "id": "building-part-roof",
    "name": "Roof",
    "type": "kind",
    "description": "roof, gable",
@@ -29008,7 +29000,7 @@
    ]
   },
   {
-   "id": "sweep-structure-roof-tower",
+   "id": "building-part-roof-tower",
    "name": "Tower roof",
    "type": "kind",
    "description": "Roof that caps a tower: tower roof, roof spire, dome roof.",
@@ -29023,7 +29015,7 @@
    ]
   },
   {
-   "id": "sweep-structure-chimney",
+   "id": "building-part-chimney",
    "name": "Chimney",
    "type": "kind",
    "description": "Chimney on a roof or standing free: chimney, roof chimney, smokestack.",
@@ -29051,7 +29043,7 @@
    ]
   },
   {
-   "id": "sweep-structure-roof-unit",
+   "id": "building-part-roof-unit",
    "name": "Unit",
    "type": "kind",
    "description": "Roof piece covering one full module of the kit grid.",
@@ -29108,7 +29100,7 @@
    ]
   },
   {
-   "id": "sweep-structure-wall",
+   "id": "building-part-wall",
    "name": "Wall",
    "type": "kind",
    "description": "wall, wall segment, corner",
@@ -29126,7 +29118,7 @@
    ]
   },
   {
-   "id": "sweep-structure-wall-unit",
+   "id": "building-part-wall-unit",
    "name": "Unit",
    "type": "kind",
    "description": "Wall piece covering one full module of the kit grid.",
@@ -29272,7 +29264,7 @@
    ]
   },
   {
-   "id": "sweep-structure-wall-unit-doorway",
+   "id": "building-part-wall-unit-doorway",
    "name": "Doorway",
    "type": "kind",
    "description": "Wall piece covering one full module of the kit grid, with a doorway in it.",
@@ -29358,7 +29350,7 @@
    ]
   },
   {
-   "id": "sweep-structure-wall-unit-window",
+   "id": "building-part-wall-unit-window",
    "name": "Window",
    "type": "kind",
    "description": "Wall piece covering one full module of the kit grid, with a window in it.",
@@ -29525,7 +29517,7 @@
    ]
   },
   {
-   "id": "sweep-structure-window",
+   "id": "building-part-window",
    "name": "Window",
    "type": "kind",
    "description": "window, shutter",
@@ -29672,7 +29664,7 @@
    ]
   },
   {
-   "id": "sweep-sign",
+   "id": "infra-marker-sign",
    "name": "Sign",
    "type": "kind",
    "description": "sign, signpost, direction arrow",
@@ -29682,7 +29674,7 @@
    ]
   },
   {
-   "id": "sweep-sign-road",
+   "id": "infra-marker-sign-road",
    "name": "Road sign",
    "type": "kind",
    "description": "Road, highway or chevron sign.",
@@ -29722,7 +29714,7 @@
    ]
   },
   {
-   "id": "sweep-sign-floor",
+   "id": "infra-marker-sign-floor",
    "name": "Floor sign",
    "type": "kind",
    "description": "Freestanding sign on the floor: wet floor sign, caution sign, A-frame board.",
@@ -29738,7 +29730,7 @@
    ]
   },
   {
-   "id": "sweep-sign-lettering",
+   "id": "infra-marker-sign-lettering",
    "name": "Lettering",
    "type": "kind",
    "description": "Sign spelled out in raised letters, or a marquee.",
@@ -29785,7 +29777,7 @@
    ]
   },
   {
-   "id": "sweep-sign-post",
+   "id": "infra-marker-sign-post",
    "name": "Signpost",
    "type": "kind",
    "description": "Post carrying pointing arrows or a board.",
@@ -29849,7 +29841,7 @@
    ]
   },
   {
-   "id": "sweep-sign-menu",
+   "id": "infra-marker-sign-menu",
    "name": "Menu",
    "type": "kind",
    "description": "menu board, price board, price totem, rate board",
@@ -32460,8 +32452,6 @@
     "3dm-industrial/car-jack",
     "3dm-industrial/work-light",
     "household/hair-dryer",
-    "isa-bakery/cash-register",
-    "isa-bakery/cash-register-anim",
     "lpa-construction/work-light-a",
     "lpa-construction/work-light-b",
     "m3-base/bowling-pin",
@@ -32477,10 +32467,6 @@
     "ken-blaster/scope-small",
     "ken-blaster/silencer-larger",
     "ken-blaster/silencer-small",
-    "m3-base/gasket-01",
-    "m3-base/gasket-02",
-    "m3-base/gasket-03",
-    "m3-base/gasket-04",
     "wizp-asia/arch-beam",
     "fs-town/roof-accent-rake-concave",
     "fs-town/roof-accent-rake-convex",
@@ -32549,8 +32535,6 @@
     "taalei-kit/movie-camera-tripod",
     "styloo-school/projector",
     "3dm-city/security-camera",
-    "ken-chars/luggage-upright",
-    "ken-chars/luggage",
     "kay-mixed/ghost-tote",
     "m3-base/paper-bag",
     "sq-arcade/air-hockey-gear",
@@ -32728,7 +32712,11 @@
     "ken-factory/hopper-high-square",
     "3dm-scifi/generator",
     "quat-scifi-mod/pod",
-    "3dm-scifi/chamber"
+    "3dm-scifi/chamber",
+    "m3-base/gasket-01",
+    "m3-base/gasket-02",
+    "m3-base/gasket-03",
+    "m3-base/gasket-04"
    ]
   },
   {
@@ -33049,7 +33037,12 @@
     "makeup/palette-open-large",
     "makeup/palette-open-medium",
     "makeup/palette-open-small",
-    "m3-base/lipstick"
+    "m3-base/lipstick",
+    "m3-base/blister-pack-01",
+    "m3-base/blister-pack-02",
+    "m3-base/blister-pack-03",
+    "m3-base/blister-pack-04",
+    "m3-base/blister-pack-05"
    ]
   },
   {
@@ -33172,8 +33165,8 @@
    ]
   },
   {
-   "id": "sweep-structure",
-   "name": "Structure",
+   "id": "building-part",
+   "name": "Part",
    "type": "kind",
    "description": "Structure (the shell). If you remove it, the building fails or is open to the weather.",
    "models": []
