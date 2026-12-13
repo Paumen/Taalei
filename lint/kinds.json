@@ -6501,6 +6501,122 @@
       "blister pack",
       "pill pack"
      ]
+    },
+    {
+     "id": "sweep-well",
+     "longest.min": 0.8,
+     "longest.max": 1.2,
+     "scale": {
+      "big": 2
+     },
+     "bands.max": 6,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "sienna"
+     ],
+     "nouns": [
+      "well"
+     ]
+    },
+    {
+     "id": "sweep-tank",
+     "longest.min": 0.9,
+     "longest.max": 4.5,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "sienna"
+     ],
+     "nouns": [
+      "tank",
+      "storage tank",
+      "water tower"
+     ]
+    },
+    {
+     "id": "sweep-mine",
+     "longest.min": 2.5,
+     "longest.max": 4,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "sienna"
+     ],
+     "nouns": [
+      "mine",
+      "mine entrance",
+      "mine portal"
+     ]
+    },
+    {
+     "id": "sweep-canopy",
+     "longest.min": 0.8,
+     "longest.max": 1.2,
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "sienna"
+     ],
+     "nouns": [
+      "canopy",
+      "parasol"
+     ],
+     "children": [
+      {
+       "id": "sweep-canopy-stall",
+       "longest.min": 0.7,
+       "longest.max": 1.4,
+       "thin.min": 0.005,
+       "nouns": [
+        "stall",
+        "market stand",
+        "awning",
+        "market"
+       ]
+      },
+      {
+       "id": "sweep-canopy-gazebo",
+       "longest.min": 0.9,
+       "longest.max": 3,
+       "nouns": [
+        "gazebo",
+        "event tent",
+        "party tent",
+        "pavilion"
+       ]
+      },
+      {
+       "id": "sweep-canopy-shelter",
+       "longest.min": 1,
+       "longest.max": 1.8,
+       "nouns": [
+        "shelter",
+        "bus shelter",
+        "porch",
+        "pergola"
+       ]
+      },
+      {
+       "id": "sweep-canopy-tent",
+       "longest.min": 1.6,
+       "longest.max": 2.5,
+       "thin.min": 0.012,
+       "nouns": [
+        "tent",
+        "tipi"
+       ],
+       "children": [
+        {
+         "id": "sweep-canopy-tent-camping",
+         "longest.min": 0.8,
+         "longest.max": 1.8,
+         "nouns": [
+          "camping tent"
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -7675,115 +7791,6 @@
            "nouns": [
             "factory",
             "plant"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "building-finished-structure",
-       "children": [
-        {
-         "id": "building-finished-structure-well",
-         "longest.min": 0.8,
-         "longest.max": 1.2,
-         "scale": {
-          "big": 2
-         },
-         "bands.max": 6,
-         "tpu.max": 5000,
-         "nouns": [
-          "well"
-         ]
-        },
-        {
-         "id": "building-finished-structure-tank",
-         "longest.min": 0.9,
-         "longest.max": 4.5,
-         "tpu.max": 5000,
-         "nouns": [
-          "tank",
-          "storage tank",
-          "water tower"
-         ]
-        },
-        {
-         "id": "building-finished-structure-mine",
-         "longest.min": 2.5,
-         "longest.max": 4,
-         "tpu.max": 5000,
-         "nouns": [
-          "mine",
-          "mine entrance",
-          "mine portal"
-         ]
-        },
-        {
-         "id": "building-finished-structure-canopy",
-         "longest.min": 0.8,
-         "longest.max": 1.2,
-         "band.textile-cloth": [
-          "ivory"
-         ],
-         "tpu.max": 5000,
-         "nouns": [
-          "canopy",
-          "parasol"
-         ],
-         "children": [
-          {
-           "id": "building-finished-structure-canopy-stall",
-           "longest.min": 0.7,
-           "longest.max": 1.4,
-           "thin.min": 0.005,
-           "nouns": [
-            "stall",
-            "market stand",
-            "awning",
-            "market"
-           ]
-          },
-          {
-           "id": "building-finished-structure-canopy-gazebo",
-           "longest.min": 0.9,
-           "longest.max": 3,
-           "nouns": [
-            "gazebo",
-            "event tent",
-            "party tent",
-            "pavilion"
-           ]
-          },
-          {
-           "id": "building-finished-structure-canopy-shelter",
-           "longest.min": 1,
-           "longest.max": 1.8,
-           "nouns": [
-            "shelter",
-            "bus shelter",
-            "porch",
-            "pergola"
-           ]
-          },
-          {
-           "id": "building-finished-structure-canopy-tent",
-           "longest.min": 1.6,
-           "longest.max": 2.5,
-           "thin.min": 0.012,
-           "nouns": [
-            "tent",
-            "tipi"
-           ],
-           "children": [
-            {
-             "id": "building-finished-structure-canopy-tent-camping",
-             "longest.min": 0.8,
-             "longest.max": 1.8,
-             "nouns": [
-              "camping tent"
-             ]
-            }
            ]
           }
          ]
