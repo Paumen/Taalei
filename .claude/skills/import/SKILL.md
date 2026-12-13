@@ -8,7 +8,7 @@ description: Bring a source pack into the catalogue — add the pack so its mode
 The steps in order. `docs/asset_style_guide.md` says what a finished model
 must be. Before working a kind, print its limits:
 
-    node lint/kind-rules.mjs <kind | noun | kit/model> [tags]
+    node lint/kind-rules.mjs <kind | kit/model> [tags]
 
 Canon binds every step: ask before reading earlier commits or PRs (C12), and
 no new code comments (C06).

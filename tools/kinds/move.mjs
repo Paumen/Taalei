@@ -36,7 +36,7 @@ const SETTINGS = ['lint/variables.json', 'lint/measures.json', 'lint/rules.mjs',
   'catalog/tools/size-curves.mjs', 'catalog/app/chiprij.js', 'tools/hardware/find.mjs'];
 
 const kinds = readJson(KINDS_FILE);
-const SKIP = new Set(['id', 'nouns', 'children']);
+const SKIP = new Set(['id', 'children']);
 const SIZE = ['high.min', 'high.max', 'longest.min', 'longest.max'];
 const isAccum = (k) => k === 'has' || k.startsWith('palette.');
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -117,7 +117,6 @@ const rebuild = (node, extra) => {
   const out = { id: node.id };
   for (const [k, v] of Object.entries(node)) if (!SKIP.has(k)) out[k] = v;
   Object.assign(out, extra);
-  if (node.nouns) out.nouns = node.nouns;
   if (node.children) out.children = node.children;
   return out;
 };

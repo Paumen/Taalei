@@ -4,12 +4,12 @@ import {
 } from './rules.mjs';
 import { read, VARS } from './report.mjs';
 
-const HELP = `kind-rules.mjs <kind | noun | kit/model> [tag ...] [size:s|m|l]
+const HELP = `kind-rules.mjs <kind | kit/model> [tag ...] [size:s|m|l]
 
 Prints every rule the lint JSON holds for one kind, resolved the way the lints
 read them: size, tri budget, materials, bands, palettes and the rows of
 lint/measures.json. Read it before making or changing a model.
-kind       an id of lint/kinds.json, or a noun that resolves to one.
+kind       an id of lint/kinds.json, or part of one.
 kit/model  a catalogue model: its kind, tags and size are used, and its
            current findings are listed.
 tag ...    the tags a planned model will carry (materials, plural, hero,
@@ -41,13 +41,9 @@ const stop = (text) => { console.log(text); process.exit(1); };
 
 function kindOf(word) {
   if (nodes.has(word)) return word;
-  const noun = word.toLowerCase();
-  const exact = [...nodes].filter(([, { node }]) => (node.nouns ?? []).includes(noun)).map(([id]) => id);
-  if (exact.length === 1) return exact[0];
-  const near = exact.length ? exact : [...nodes]
-    .filter(([id, { node }]) => id.includes(noun) || (node.nouns ?? []).some((n) => n.includes(noun)))
-    .map(([id]) => id);
-  return stop(near.length ? `${word} fits several kinds:\n  ${near.join('\n  ')}` : `no kind or noun: ${word}`);
+  const near = [...nodes.keys()].filter((id) => id.includes(word.toLowerCase()));
+  if (near.length === 1) return near[0];
+  return stop(near.length ? `${word} fits several kinds:\n  ${near.join('\n  ')}` : `no kind: ${word}`);
 }
 
 const [word, ...rest] = args;
@@ -93,7 +89,6 @@ for (let at = kind; at; at = nodes.get(at).parent) chain.unshift(at);
 const { node } = nodes.get(kind);
 out.push(real ? `${word}  (${kind})` : kind);
 if (chain.length > 1) block('under', [chain.slice(0, -1).join(' > ')]);
-if (node.nouns?.length) block('nouns', [node.nouns.join(', ')]);
 if (node.children?.length) block('children', [node.children.map((c) => c.id).join(', ')]);
 if (real) block('model', [`size ${real.size}, w×d×h ${real.wdh.join(' × ')}, ${real.tris} tris, tpu ${real.tpu}, ${real.bands} bands`, `tags ${tags.join(' ') || '—'}`]);
 else if (tags.length || sizeArg) block('planned', [[...tags, sizeArg && `size:${sizeArg}`].filter(Boolean).join(' ')]);
