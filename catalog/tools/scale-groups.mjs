@@ -38,21 +38,21 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['container-tableware', 'container-cookware', 'building-structure-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'infra-bench', 'decor-light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'building-fixed-walllamp', 'building-fixed-ceilinglamp', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'resource-food',
-      'resource', 'sym', 'gear', 'actor-held-utensil', 'tbd'],
+    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'sweep-block', 'container-pan', 'container-cookpot', 'sweep-structure-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'infra-bench', 'decor-light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'building-fixed-walllamp', 'building-fixed-ceilinglamp', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'resource-food',
+      'resource', 'sym', 'sweep-instrument', 'actor-held-utensil', 'tbd'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
   { id: 'infra-vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
-    branches: ['actor', 'gear-leisure-target', 'gear-combat-siege', 'gear-machine-forge',
-      'gear-measure-scale', 'actor-held-optic', 'resource-material-component',
+    branches: ['actor', 'infra-target', 'infra-siege', 'building-loose-forge',
+      'decor-scale', 'actor-held-optic', 'resource-material-component',
       'resource-currency', 'resource-knowledge', 'resource-consumable', 'sweep',
-      'gear-combat-trap'],
+      'infra-trap'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building-finished', 'infra', 'gear-machine', 'infra-road', 'infra-path', 'infra-track', 'infra-bridge', 'building-finished-structure-mine', 'resource-material-component-pipe', 'gear-leisure-playground', 'gear-leisure-skatepark', 'building-fixed-heating', 'building-fixed-stove', 'building-fixed', 'building-fixed-solar', 'building-fixed-antenna', 'building-fixed-oven', 'building-fixed-extractor', 'building-loose-laundry', 'building-loose-fridge', 'building-loose-microwave',
-    'decor-sign', 'decor-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'building-structure-fireplace'] },
-  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['building-structure-chimney', 'building-structure-window', 'building-structure-pillar', 'infra-tunnel', 'infra-puzzle', 'infra-ramp', 'building-fixed-door', 'infra-barrier-gate', 'building-structure-floor', 'building-structure-roof', 'building-structure-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'building-structure-doorway', 'building-structure-stairs', 'infra-ladder', 'infra-platform'] },
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building-finished', 'infra', 'infra-road', 'infra-path', 'infra-track', 'infra-bridge', 'building-finished-structure-mine', 'resource-material-component-pipe', 'infra-playground', 'infra-skatepark', 'building-fixed-heating', 'building-fixed-stove', 'building-fixed', 'building-fixed-solar', 'building-fixed-antenna', 'building-fixed-oven', 'building-fixed-extractor', 'building-loose-laundry', 'building-loose-fridge', 'building-loose-microwave',
+    'sweep-sign', 'decor-banner', 'decor-plinth', 'decor-totem', 'decor-altar', 'decor-grave', 'decor-fountain', 'sweep-structure-fireplace'] },
+  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['sweep-structure-chimney', 'sweep-structure-window', 'sweep-structure-pillar', 'infra-tunnel', 'infra-puzzle', 'infra-ramp', 'building-fixed-door', 'infra-barrier-gate', 'sweep-structure-floor', 'sweep-structure-roof', 'sweep-structure-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'sweep-structure-doorway', 'sweep-structure-stairs', 'infra-ladder', 'infra-platform'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
 ];
@@ -69,8 +69,8 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['container-tableware-plate', 'building-loose-rug', 'building-loose-mat',
-  'building-structure-floor', 'env-terrain-remains', 'env-terrain-ground']);
+const TOP_VIEW = new Set(['container-plate', 'building-loose-rug', 'building-loose-mat',
+  'sweep-structure-floor', 'env-terrain-remains', 'env-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
@@ -79,7 +79,7 @@ const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-dea
   'container-chest', 'container-bucket', 'resource-food',
   'resource-material-raw', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'resource-material-component-key', 'resource-knowledge-book', 'actor-held-utensil'];
+const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'sweep-key', 'resource-knowledge-book', 'actor-held-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 
