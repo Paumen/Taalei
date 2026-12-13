@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.02,
-    "kinds": 241
+    "kinds": 242
    }
   },
   {
@@ -30055,7 +30055,7 @@
    "name": "Gym",
    "type": "kind",
    "description": "Gym weight or machine: dumbbell, barbell, kettlebell, plates, treadmill, exercise bike, power rack, punching bag.",
-   "count": 5
+   "count": 10
   },
   {
    "id": "sweep-stove",
@@ -30407,6 +30407,41 @@
    "type": "kind",
    "description": "gallows, guillotine, pillory, gibbet",
    "count": 8
+  },
+  {
+   "id": "sweep-sport",
+   "name": "Sport",
+   "type": "kind",
+   "description": "bat, golf club, hockey stick, frisbee, table tennis paddle, bowling pin, dart, goal, skateboard",
+   "count": 17
+  },
+  {
+   "id": "sweep-kiosk",
+   "name": "Kiosk",
+   "type": "kind",
+   "description": "atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
+   "count": 10
+  },
+  {
+   "id": "sweep-worklight",
+   "name": "Work light",
+   "type": "kind",
+   "description": "work light, floor light",
+   "count": 5
+  },
+  {
+   "id": "sweep-attachment",
+   "name": "Attachment",
+   "type": "kind",
+   "description": "scope, silencer",
+   "count": 5
+  },
+  {
+   "id": "sweep-generator",
+   "name": "Generator",
+   "type": "kind",
+   "description": "generator",
+   "count": 3
   },
   {
    "id": "tbd",
@@ -36273,6 +36308,11 @@
    "longest.max": 1.2,
    "tpu.max": 10000
   },
+  "sweep-attachment": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
   "sweep-audio": {
    "high.max": 8,
    "longest.min": 0.2,
@@ -36390,6 +36430,11 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
+  "sweep-generator": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
   "sweep-grinder": {
    "high.max": 8,
    "longest.min": 0.5,
@@ -36437,6 +36482,11 @@
    "longest.min": 0.05,
    "longest.max": 0.3,
    "tpu.max": 10000
+  },
+  "sweep-kiosk": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
   },
   "sweep-kitchen": {
    "high.max": 8,
@@ -36510,6 +36560,11 @@
    "longest.max": 5,
    "tpu.max": 10000
   },
+  "sweep-sport": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
   "sweep-stove": {
    "high.max": 8,
    "longest.min": 0.45,
@@ -36557,6 +36612,11 @@
    "longest.min": 0.8,
    "longest.max": 1.2,
    "tpu.max": 5000
+  },
+  "sweep-worklight": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
   },
   "sym": {
    "high.max": 8,
@@ -37777,7 +37837,7 @@
    "collection": "3dm",
    "name": "atm",
    "hash": "54c44edb67",
-   "kind": "sweep",
+   "kind": "sweep-kiosk",
    "size": "m",
    "wdh": [
     0.416,
@@ -37819,7 +37879,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.79,
+   "thickRel": 0.91,
    "lint": [
     {
      "level": "warning",
@@ -38421,7 +38481,7 @@
    "collection": "3dm",
    "name": "parking-meter",
    "hash": "8140464bbe",
-   "kind": "sweep",
+   "kind": "sweep-kiosk",
    "size": "m",
    "wdh": [
     0.363,
@@ -38464,7 +38524,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.94,
+   "thickRel": 0.99,
    "lint": [
     {
      "level": "warning",
@@ -40552,7 +40612,7 @@
    "collection": "3dm",
    "name": "work-light-tripod",
    "hash": "45db3d3105",
-   "kind": "sweep",
+   "kind": "sweep-worklight",
    "size": "m",
    "wdh": [
     0.504,
@@ -40592,6 +40652,11 @@
    "thickRel": 0.46,
    "lint": [
     {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.46 wants min 0.5"
+    },
+    {
      "level": "error",
      "check": "measures",
      "text": "G27 minTube 0.0127 wants min 0.026"
@@ -40608,7 +40673,7 @@
    "collection": "3dm",
    "name": "work-light",
    "hash": "0e225465b0",
-   "kind": "sweep",
+   "kind": "sweep-worklight",
    "size": "s",
    "wdh": [
     0.41,
@@ -40648,6 +40713,11 @@
    ],
    "thickRel": 0.45,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.45 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -40765,7 +40835,7 @@
    "collection": "3dm",
    "name": "generator",
    "hash": "1213045a05",
-   "kind": "sweep",
+   "kind": "sweep-generator",
    "size": "s",
    "wdh": [
     0.252,
@@ -96429,7 +96499,7 @@
    "kit": "household",
    "name": "baseball-bat",
    "hash": "c03655f754",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "m",
    "wdh": [
     0.049,
@@ -96463,7 +96533,7 @@
     "ct",
     "wood-mid"
    ],
-   "thickRel": 3.65
+   "thickRel": 2.66
   },
   {
    "kit": "household",
@@ -97611,7 +97681,7 @@
    "kit": "household",
    "name": "dumbbell",
    "hash": "db4981d1b5",
-   "kind": "sweep",
+   "kind": "sweep-gym",
    "size": "s",
    "wdh": [
     0.259,
@@ -97649,14 +97719,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.21,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0126 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.81
   },
   {
    "kit": "household",
@@ -99596,7 +99659,14 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.72
+   "thickRel": 0.48,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.48 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "household",
@@ -114882,7 +114952,7 @@
    "collection": "isa-tt",
    "name": "frisbee",
    "hash": "3fb8479bf3",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "s",
    "wdh": [
     0.232,
@@ -114917,7 +114987,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.76,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "warning",
@@ -186492,7 +186562,7 @@
    "collection": "ken-mini",
    "name": "vending-machine",
    "hash": "5a8bb4c17c",
-   "kind": "sweep",
+   "kind": "sweep-kiosk",
    "size": "m",
    "wdh": [
     0.599,
@@ -186536,7 +186606,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.12,
+   "thickRel": 1.08,
    "lint": [
     {
      "level": "warning",
@@ -188789,7 +188859,7 @@
    "kit": "ken-blaster",
    "name": "scope-large-a",
    "hash": "60e650933a",
-   "kind": "sweep",
+   "kind": "sweep-attachment",
    "size": "s",
    "wdh": [
     0.055,
@@ -188844,7 +188914,7 @@
    "kit": "ken-blaster",
    "name": "scope-large-b",
    "hash": "c6fb8c6460",
-   "kind": "sweep",
+   "kind": "sweep-attachment",
    "size": "s",
    "wdh": [
     0.055,
@@ -188899,7 +188969,7 @@
    "kit": "ken-blaster",
    "name": "scope-small",
    "hash": "c02b16e4fa",
-   "kind": "sweep",
+   "kind": "sweep-attachment",
    "size": "s",
    "wdh": [
     0.055,
@@ -188954,7 +189024,7 @@
    "kit": "ken-blaster",
    "name": "silencer-larger",
    "hash": "8c6b90b6d2",
-   "kind": "sweep",
+   "kind": "sweep-attachment",
    "size": "s",
    "wdh": [
     0.057,
@@ -188999,7 +189069,7 @@
    "kit": "ken-blaster",
    "name": "silencer-small",
    "hash": "e9295089dc",
-   "kind": "sweep",
+   "kind": "sweep-attachment",
    "size": "s",
    "wdh": [
     0.051,
@@ -220386,7 +220456,7 @@
    "collection": "ken-mini",
    "name": "bottle-return-machine",
    "hash": "5654a16099",
-   "kind": "sweep",
+   "kind": "sweep-kiosk",
    "size": "m",
    "wdh": [
     0.399,
@@ -220425,7 +220495,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.78
+   "thickRel": 0.91
   },
   {
    "kit": "ken-market",
@@ -221063,7 +221133,7 @@
    "collection": "ken-mini",
    "name": "gacha-machine",
    "hash": "47cd04f4d0",
-   "kind": "sweep",
+   "kind": "sweep-kiosk",
    "size": "m",
    "wdh": [
     0.389,
@@ -221108,7 +221178,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 2.05
+   "thickRel": 1.04
   },
   {
    "kit": "ken-market",
@@ -221209,7 +221279,7 @@
    "collection": "ken-mini",
    "name": "self-checkout",
    "hash": "d945dd9cda",
-   "kind": "sweep",
+   "kind": "sweep-kiosk",
    "size": "m",
    "wdh": [
     0.97,
@@ -221249,7 +221319,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.16
+   "thickRel": 0.59
   },
   {
    "kit": "ken-market",
@@ -241373,7 +241443,7 @@
    "collection": "ken-mini",
    "name": "skateboard",
    "hash": "60da7f47d0",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "m",
    "wdh": [
     0.359,
@@ -241418,7 +241488,7 @@
     "plastic",
     "wood-mid"
    ],
-   "thickRel": 1.05
+   "thickRel": 0.77
   },
   {
    "kit": "ken-skate",
@@ -243839,7 +243909,7 @@
    "kit": "ken-space",
    "name": "machine-generator-large",
    "hash": "18c43f58a3",
-   "kind": "sweep",
+   "kind": "sweep-generator",
    "size": "l",
    "wdh": [
     1.404,
@@ -243888,7 +243958,7 @@
    "kit": "ken-space",
    "name": "machine-generator",
    "hash": "c1c1168de6",
-   "kind": "sweep",
+   "kind": "sweep-generator",
    "size": "m",
    "wdh": [
     0.983,
@@ -271395,7 +271465,7 @@
    "kit": "lpa-construction",
    "name": "work-light-a",
    "hash": "f0e22a2916",
-   "kind": "sweep",
+   "kind": "sweep-worklight",
    "size": "s",
    "wdh": [
     0.308,
@@ -271441,7 +271511,7 @@
    "kit": "lpa-construction",
    "name": "work-light-b",
    "hash": "b712f80d59",
-   "kind": "sweep",
+   "kind": "sweep-worklight",
    "size": "s",
    "wdh": [
     0.375,
@@ -287973,7 +288043,7 @@
    "kit": "m3-base",
    "name": "baseball-bat",
    "hash": "bb68503ece",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "m",
    "wdh": [
     0.067,
@@ -288011,7 +288081,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 3.17
+   "thickRel": 2.32
   },
   {
    "kit": "m3-base",
@@ -289093,7 +289163,7 @@
    "kit": "m3-base",
    "name": "bowling-pin",
    "hash": "4fc387d5f9",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "s",
    "wdh": [
     0.095,
@@ -289129,7 +289199,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.22
+   "thickRel": 1.62
   },
   {
    "kit": "m3-base",
@@ -293601,7 +293671,7 @@
    "kit": "m3-base",
    "name": "cricket-bat",
    "hash": "c2cdc8af0f",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "m",
    "wdh": [
     0.088,
@@ -293639,7 +293709,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 2.58
+   "thickRel": 1.88
   },
   {
    "kit": "m3-base",
@@ -294534,7 +294604,7 @@
    "kit": "m3-base",
    "name": "dart",
    "hash": "18e9b2545b",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "s",
    "wdh": [
     0.065,
@@ -294572,7 +294642,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.61,
+   "thickRel": 1.17,
    "lint": [
     {
      "level": "error",
@@ -301233,7 +301303,7 @@
    "kit": "m3-base",
    "name": "hand-strengthener",
    "hash": "de74745523",
-   "kind": "sweep",
+   "kind": "sweep-gym",
    "size": "s",
    "wdh": [
     0.097,
@@ -301271,7 +301341,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.86,
+   "thickRel": 0.57,
    "lint": [
     {
      "level": "error",
@@ -301651,7 +301721,7 @@
    "kit": "m3-base",
    "name": "hex-dumbbell",
    "hash": "063040e0af",
-   "kind": "sweep",
+   "kind": "sweep-gym",
    "size": "s",
    "wdh": [
     0.348,
@@ -301689,7 +301759,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.79
+   "thickRel": 1.19
   },
   {
    "kit": "m3-base",
@@ -302945,7 +303015,7 @@
    "kit": "m3-base",
    "name": "kettlebell-01",
    "hash": "04a104bf11",
-   "kind": "sweep",
+   "kind": "sweep-gym",
    "size": "s",
    "wdh": [
     0.202,
@@ -302978,7 +303048,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 1.84
+   "thickRel": 1.23
   },
   {
    "kit": "m3-base",
@@ -315940,7 +316010,7 @@
    "kit": "m3-base",
    "name": "rugby-goal",
    "hash": "91d498ed9a",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "l",
    "wdh": [
     1.077,
@@ -315978,7 +316048,14 @@
     "plastic",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.54
+   "thickRel": 0.4,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.4 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -317433,7 +317510,7 @@
    "kit": "m3-base",
    "name": "skateboard-deck",
    "hash": "6282510af0",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "m",
    "wdh": [
     0.61,
@@ -317471,7 +317548,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/skateboard-setup",
-   "thickRel": 1.09,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "warning",
@@ -317484,7 +317561,7 @@
    "kit": "m3-base",
    "name": "skateboard-setup",
    "hash": "f3412110e6",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "m",
    "wdh": [
     0.619,
@@ -317527,7 +317604,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/skateboard-setup",
-   "thickRel": 1.13,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
@@ -317540,7 +317617,7 @@
    "kit": "m3-base",
    "name": "skateboard-truck",
    "hash": "43f0d22895",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "s",
    "wdh": [
     0.147,
@@ -317587,7 +317664,7 @@
    "kit": "m3-base",
    "name": "skateboard-wheel",
    "hash": "d2568376e6",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "s",
    "wdh": [
     0.092,
@@ -320999,7 +321076,7 @@
    "kit": "m3-base",
    "name": "table-tennis-paddle",
    "hash": "6f16079ed2",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "s",
    "wdh": [
     0.31,
@@ -321038,8 +321115,13 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 0.62,
+   "thickRel": 0.45,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.45 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -364273,7 +364355,7 @@
    "kit": "quat-megakit",
    "name": "light-floor",
    "hash": "3c2aad05ab",
-   "kind": "sweep",
+   "kind": "sweep-worklight",
    "size": "m",
    "wdh": [
     0.603,
@@ -421957,7 +422039,7 @@
    "collection": "sq-props",
    "name": "ticket-eater",
    "hash": "dfdcc53b30",
-   "kind": "sweep",
+   "kind": "sweep-kiosk",
    "size": "m",
    "wdh": [
     0.261,
@@ -422004,7 +422086,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 2.04,
+   "thickRel": 1.04,
    "lint": [
     {
      "level": "error",
@@ -422511,7 +422593,7 @@
    "collection": "sq-props",
    "name": "bowling-pin",
    "hash": "2e4789f34d",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "s",
    "wdh": [
     0.084,
@@ -422548,7 +422630,7 @@
     "sq"
    ],
    "variant": "sq-bowling/bowling-pin",
-   "thickRel": 2.27,
+   "thickRel": 1.66,
    "lint": [
     {
      "level": "warning",
@@ -422897,7 +422979,7 @@
    "collection": "sq-props",
    "name": "pin-formation",
    "hash": "62a383980d",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "m",
    "wdh": [
     0.693,
@@ -423108,7 +423190,7 @@
    "collection": "sq-props",
    "name": "gacha-machine",
    "hash": "1ac6554743",
-   "kind": "sweep",
+   "kind": "sweep-kiosk",
    "size": "m",
    "wdh": [
     0.358,
@@ -423156,7 +423238,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.7,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "error",
@@ -423569,7 +423651,7 @@
    "collection": "sq-props",
    "name": "pay-kiosk",
    "hash": "5945bf647d",
-   "kind": "sweep",
+   "kind": "sweep-kiosk",
    "size": "m",
    "wdh": [
     0.244,
@@ -423612,7 +423694,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.99
+   "thickRel": 1.01
   },
   {
    "kit": "sq-carwash",
@@ -425241,7 +425323,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.62
   },
   {
    "kit": "sq-gym",
@@ -425286,7 +425368,7 @@
     "sq",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.58
+   "thickRel": 1.72
   },
   {
    "kit": "sq-gym",
@@ -425336,12 +425418,12 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.39,
+   "thickRel": 0.26,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.39 wants min 0.5"
+     "text": "I01 thickRel 0.26 wants min 0.5"
     }
    ]
   },
@@ -444869,7 +444951,7 @@
    "kit": "styloo-school",
    "name": "vending-machine",
    "hash": "ae99d422f4",
-   "kind": "sweep",
+   "kind": "sweep-kiosk",
    "size": "m",
    "wdh": [
     0.432,
@@ -444915,7 +444997,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 2.01,
+   "thickRel": 1.02,
    "lint": [
     {
      "level": "error",
@@ -449420,7 +449502,7 @@
    "kit": "taalei-kit",
    "name": "kettlebell",
    "hash": "58e79d1e9b",
-   "kind": "sweep",
+   "kind": "sweep-gym",
    "size": "s",
    "wdh": [
     0.17,
@@ -449452,14 +449534,7 @@
    "tags": [
     "metal-iron-dark"
    ],
-   "thickRel": 1.92,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0251 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.28
   },
   {
    "kit": "taalei-kit",
@@ -451090,7 +451165,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.79
+   "thickRel": 1.86
   },
   {
    "kit": "taalei-kit",
@@ -477384,7 +477459,7 @@
    "kit": "zombie-weapons",
    "name": "golf-club",
    "hash": "1db7325663",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "m",
    "wdh": [
     0.11,
@@ -477422,7 +477497,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.88,
+   "thickRel": 1.37,
    "lint": [
     {
      "level": "warning",
@@ -477531,7 +477606,7 @@
    "kit": "zombie-weapons",
    "name": "hockey-stick",
    "hash": "a17d14d0d1",
-   "kind": "sweep",
+   "kind": "sweep-sport",
    "size": "m",
    "wdh": [
     0.18,
@@ -477568,7 +477643,7 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 1.07,
+   "thickRel": 0.78,
    "lint": [
     {
      "level": "error",
