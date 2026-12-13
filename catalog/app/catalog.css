@@ -521,7 +521,7 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 .rooster.soorten { column-gap: 0; }
 .soorten > .kaart-houder { padding: 16px 5px 0; }
 
-.soorten > .kaart-houder::before {
+.soorten > .kaart-houder[data-kop]::before {
   content: '';
   position: absolute;
   top: 6px;
@@ -532,13 +532,6 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 
 .soorten > .kaart-houder[data-begin]::before { left: 5px; }
 .soorten > .kaart-houder[data-eind]::before { right: 5px; }
-
-.soorten > .kaart-houder[data-slot]::before {
-  right: 1px;
-  bottom: 0;
-  border-right: 3px solid var(--soort-lijn);
-  border-top-right-radius: 4px;
-}
 
 .soort-label {
   position: absolute;
