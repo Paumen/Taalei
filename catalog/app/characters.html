@@ -105,9 +105,11 @@ let selection = {};
 async function apply(next) {
   selection = next;
   const urlOf = (o) => o.fits?.[next.face?.[0]] ?? o.url;
-  const want = new Set(Object.values(next).flat().filter((id) => lib.byId.has(id)).map((id) => urlOf(lib.byId.get(id))));
+  const paintedBrows = (next.liner ?? []).some((id) => id.endsWith('-brows'));
+  const ids = Object.entries(next).flatMap(([slot, v]) => (slot === 'brows' && paintedBrows ? [] : v)).filter((id) => lib.byId.has(id));
+  const want = new Set(ids.map((id) => urlOf(lib.byId.get(id))));
   for (const [url, meshes] of worn) if (!want.has(url)) { for (const m of meshes) m.removeFromParent(); worn.delete(url); }
-  await Promise.all(Object.values(next).flat().map((id) => lib.byId.get(id)).filter((o) => o && !worn.has(urlOf(o))).map(async (o) => {
+  await Promise.all(ids.map((id) => lib.byId.get(id)).filter((o) => !worn.has(urlOf(o))).map(async (o) => {
     const url = urlOf(o);
     const meshes = wear(target, await load(url), o.fit);
     worn.set(url, meshes);

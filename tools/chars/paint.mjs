@@ -17,8 +17,13 @@ const MIN_NZ = 0.15;
 const isSkin = ([r, g, b]) => r > 195 && g > 165 && g < 200 && b > 115 && b < 150 && r - b > 60;
 const SAME_FRONT = 0.0004;
 const COPLANAR = 0.9995;
-const DOT_SIDES = 8;
-const DOT_STRETCH = [1.46, 0.74];
+const MID = 104;
+const STEP = 0.5;
+const SIGMA = 1;
+const TOL = 0.3;
+const MIN_AREA = 2;
+const SYMMETRIC = 0.6;
+const BROW_V = 131;
 
 const toFace = (eye) => ([u, v]) => {
   const s = eye.x / EYE.half, x = (u - EYE.u) * s;
@@ -59,11 +64,12 @@ function inside([x, y], ring) {
 }
 
 function triangulate(rings) {
-  const depth = rings.map((r, i) => rings.filter((o, j) => j !== i && inside(r[0], o)).length);
+  const probe = (r) => r.find((p) => Math.abs(p[0] - MID) > 1e-6) ?? r[0];
+  const depth = rings.map((r, i) => rings.filter((o, j) => j !== i && inside(probe(r), o)).length);
   const tris = [];
   rings.forEach((outer, i) => {
     if (depth[i] % 2) return;
-    const holes = rings.filter((h, j) => depth[j] === depth[i] + 1 && inside(h[0], outer));
+    const holes = rings.filter((h, j) => depth[j] === depth[i] + 1 && inside(probe(h), outer));
     const v2 = (r) => r.map(([x, y]) => new Vector2(x, y));
     const all = [outer, ...holes].flat();
     for (const [a, b, c] of ShapeUtils.triangulateShape(v2(outer), holes.map(v2))) tris.push([all[a], all[b], all[c]]);
@@ -71,12 +77,26 @@ function triangulate(rings) {
   return tris;
 }
 
+function smooth(ring) {
+  const out = [];
+  let carry = 0;
+  ring.forEach((p, i) => {
+    const q = ring[(i + 1) % ring.length], len = Math.hypot(q[0] - p[0], q[1] - p[1]);
+    for (let t = carry; t < len; t += STEP) out.push([p[0] + (q[0] - p[0]) * (t / len), p[1] + (q[1] - p[1]) * (t / len)]);
+    carry = (((carry - len) % STEP) + STEP) % STEP;
+  });
+  const n = out.length, reach = Math.ceil(SIGMA * 3 / STEP);
+  const w = Array.from({ length: 2 * reach + 1 }, (_, k) => Math.exp(-(((k - reach) * STEP) ** 2) / (2 * SIGMA ** 2)));
+  const sum = w.reduce((x, y) => x + y, 0);
+  const soft = out.map((_, i) => w.reduce((acc, wk, k) => { const o = out[(((i + k - reach) % n) + n) % n]; return [acc[0] + o[0] * wk / sum, acc[1] + o[1] * wk / sum]; }, [0, 0]));
+  return n < 6 ? ring : simplify(soft, TOL);
+}
+
 export function readDesign(file) {
   const svg = readFileSync(file, 'utf8');
-  return [...svg.matchAll(/<path d="([^"]+)" fill="(#[0-9a-f]{6})"/g)].map(([, d, fill]) => {
-    const rings = d.split('Z').map((s) => s.trim()).filter(Boolean).map((s) => [...s.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)].map((m) => [Number(m[1]), Number(m[2])]));
-    const clean = rings.map((r) => simplify(r, 0.8)).filter((r) => r.length >= 3 && Math.abs(area(r)) > 1.5);
-    return { rgb: [1, 3, 5].map((i) => parseInt(fill.slice(i, i + 2), 16)), tris: triangulate(clean) };
+  return [...svg.matchAll(/<path d="([^"]+)" fill="(#[0-9a-f]{6})"[^>]*?(data-layer="liner")?\/>/g)].map(([, d, fill, liner]) => {
+    const rings = d.split('Z').map((x) => x.trim()).filter(Boolean).map((x) => [...x.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)].map((m) => [Number(m[1]), Number(m[2])]));
+    return { rgb: [1, 3, 5].map((i) => parseInt(fill.slice(i, i + 2), 16)), liner: !!liner, rings: rings.filter((r) => Math.abs(area(r)) > MIN_AREA).map(smooth).filter((r) => r.length >= 3) };
   });
 }
 
@@ -292,48 +312,36 @@ const eyeAt = (eyes) => {
   return { x: (right.min[0] + right.max[0]) / 2, y: (right.min[1] + right.max[1]) / 2 };
 };
 
-const MID = 104;
 const flip = (ring) => ring.map(([u, v]) => [2 * MID - u, v]).reverse();
-const ccw = (ring) => (area(ring) < 0 ? ring : [...ring].reverse());
-const cw = (ring) => [...ccw(ring)].reverse();
+const filled = (rings, p) => rings.filter((r) => inside(p, r)).length % 2 === 1;
 
-function shapeRings(s) {
-  if (s.dot) {
-    const [u, v, r] = s.dot;
-    const ry = r * (v <= EYE.v ? 1 : v <= MOUTH.v ? DOT_STRETCH[0] : DOT_STRETCH[1]);
-    return [{ outer: Array.from({ length: DOT_SIDES }, (_, k) => { const a = (k / DOT_SIDES) * Math.PI * 2 + Math.PI / DOT_SIDES; return [u + Math.cos(a) * r, v + Math.sin(a) * ry]; }), holes: [] }];
+function mirrored(rings) {
+  const pts = rings.flat(), lo = [Math.min(...pts.map((p) => p[0])), Math.min(...pts.map((p) => p[1]))], hi = [Math.max(...pts.map((p) => p[0])), Math.max(...pts.map((p) => p[1]))];
+  let both = 0, either = 0;
+  for (let u = Math.min(lo[0], 2 * MID - hi[0]); u <= Math.max(hi[0], 2 * MID - lo[0]); u += 1) for (let v = lo[1]; v <= hi[1]; v += 1) {
+    const a = filled(rings, [u, v]), b = filled(rings, [2 * MID - u, v]);
+    both += a && b;
+    either += a || b;
   }
-  if (s.sym) {
-    const half = s.pts, other = flip(half).slice(1, -1);
-    const holes = (s.holes ?? []).flatMap((h) => (h.every(([u]) => u >= MID) ? [h, flip(h)] : [[...h, ...flip(h).slice(1, -1)]]));
-    return [{ outer: [...half, ...other], holes }];
-  }
-  const one = { outer: s.pts, holes: s.holes ?? [] };
-  return s.mirror ? [one, { outer: flip(s.pts), holes: one.holes.map(flip) }] : [one];
+  if (!either || both / either < SYMMETRIC) return rings;
+  const right = rings.map((r) => clipHalf(r, [MID, 1], [MID, 0])).filter((r) => r.length >= 3 && Math.abs(area(r)) > 0.05);
+  return [...right, ...right.map(flip)];
 }
 
-function readHand(list) {
-  return list.map((layer) => {
-    const tris = [];
-    for (const s of layer.shapes) for (const { outer, holes } of shapeRings(s)) {
-      const o = cw(outer), hs = holes.map(ccw);
-      const all = [o, ...hs].flat();
-      const v2 = (r) => r.map(([x, y]) => new Vector2(x, y));
-      for (const [a, b, c] of ShapeUtils.triangulateShape(v2(o), hs.map(v2))) tris.push([all[a], all[b], all[c]]);
-    }
-    return { rgb: [1, 3, 5].map((i) => parseInt(layer.color.slice(i, i + 2), 16)), tris };
-  });
-}
+const layer = (rgb, rings) => ({ rgb, tris: triangulate(mirrored(rings)) });
+const centreV = (r) => r.reduce((s, p) => s + p[1], 0) / r.length;
 
 function designs() {
   const out = [];
-  for (const file of readdirSync(SRC).sort()) {
-    const name = file.replace(/\.(svg|json)$/, '');
-    if (file.endsWith('.svg')) out.push({ id: `paint-${name}`, slot: 'paint', file, layers: readDesign(join(SRC, file)) });
-    if (!file.endsWith('.json')) continue;
-    const hand = JSON.parse(readFileSync(join(SRC, file), 'utf8'));
-    out.push({ id: `paint-${name}`, slot: 'paint', file, layers: readHand(hand.paint) });
-    for (const part of ['eyes', 'brows']) if (hand[part]) out.push({ id: `liner-${name}-${part}`, slot: 'liner', file, layers: readHand(hand[part]) });
+  for (const file of readdirSync(SRC).filter((f) => f.endsWith('.svg')).sort()) {
+    const name = file.replace(/\.svg$/, '');
+    const paths = readDesign(join(SRC, file));
+    out.push({ id: `paint-${name}`, slot: 'paint', file, layers: paths.filter((p) => !p.liner).map((p) => layer(p.rgb, p.rings)) });
+    for (const p of paths.filter((q) => q.liner)) {
+      const brows = p.rings.filter((r) => centreV(r) < BROW_V), eyes = p.rings.filter((r) => centreV(r) >= BROW_V);
+      if (eyes.length) out.push({ id: `liner-${name}-eyes`, slot: 'liner', file, layers: [layer(p.rgb, eyes)] });
+      if (brows.length) out.push({ id: `liner-${name}-brows`, slot: 'liner', file, layers: [layer(p.rgb, brows)] });
+    }
   }
   return out;
 }
