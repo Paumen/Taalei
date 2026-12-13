@@ -17,6 +17,8 @@ const MIN_NZ = 0.15;
 const isSkin = ([r, g, b]) => r > 195 && g > 165 && g < 200 && b > 115 && b < 150 && r - b > 60;
 const SAME_FRONT = 0.0004;
 const COPLANAR = 0.9995;
+const DOT_SIDES = 8;
+const DOT_STRETCH = [1.46, 0.74];
 
 const toFace = (eye) => ([u, v]) => {
   const s = eye.x / EYE.half, x = (u - EYE.u) * s;
@@ -290,6 +292,52 @@ const eyeAt = (eyes) => {
   return { x: (right.min[0] + right.max[0]) / 2, y: (right.min[1] + right.max[1]) / 2 };
 };
 
+const MID = 104;
+const flip = (ring) => ring.map(([u, v]) => [2 * MID - u, v]).reverse();
+const ccw = (ring) => (area(ring) < 0 ? ring : [...ring].reverse());
+const cw = (ring) => [...ccw(ring)].reverse();
+
+function shapeRings(s) {
+  if (s.dot) {
+    const [u, v, r] = s.dot;
+    const ry = r * (v <= EYE.v ? 1 : v <= MOUTH.v ? DOT_STRETCH[0] : DOT_STRETCH[1]);
+    return [{ outer: Array.from({ length: DOT_SIDES }, (_, k) => { const a = (k / DOT_SIDES) * Math.PI * 2 + Math.PI / DOT_SIDES; return [u + Math.cos(a) * r, v + Math.sin(a) * ry]; }), holes: [] }];
+  }
+  if (s.sym) {
+    const half = s.pts, other = flip(half).slice(1, -1);
+    const holes = (s.holes ?? []).flatMap((h) => (h.every(([u]) => u >= MID) ? [h, flip(h)] : [[...h, ...flip(h).slice(1, -1)]]));
+    return [{ outer: [...half, ...other], holes }];
+  }
+  const one = { outer: s.pts, holes: s.holes ?? [] };
+  return s.mirror ? [one, { outer: flip(s.pts), holes: one.holes.map(flip) }] : [one];
+}
+
+function readHand(list) {
+  return list.map((layer) => {
+    const tris = [];
+    for (const s of layer.shapes) for (const { outer, holes } of shapeRings(s)) {
+      const o = cw(outer), hs = holes.map(ccw);
+      const all = [o, ...hs].flat();
+      const v2 = (r) => r.map(([x, y]) => new Vector2(x, y));
+      for (const [a, b, c] of ShapeUtils.triangulateShape(v2(o), hs.map(v2))) tris.push([all[a], all[b], all[c]]);
+    }
+    return { rgb: [1, 3, 5].map((i) => parseInt(layer.color.slice(i, i + 2), 16)), tris };
+  });
+}
+
+function designs() {
+  const out = [];
+  for (const file of readdirSync(SRC).sort()) {
+    const name = file.replace(/\.(svg|json)$/, '');
+    if (file.endsWith('.svg')) out.push({ id: `paint-${name}`, slot: 'paint', file, layers: readDesign(join(SRC, file)) });
+    if (!file.endsWith('.json')) continue;
+    const hand = JSON.parse(readFileSync(join(SRC, file), 'utf8'));
+    out.push({ id: `paint-${name}`, slot: 'paint', file, layers: readHand(hand.paint) });
+    for (const part of ['eyes', 'brows']) if (hand[part]) out.push({ id: `liner-${name}-${part}`, slot: 'liner', file, layers: readHand(hand[part]) });
+  }
+  return out;
+}
+
 export function buildPaints(faces, plainFace, out) {
   const color = colormap(join(ROOT, 'kits/colormap.png'));
   const order = [...faces.keys()].sort((a, b) => (b === plainFace) - (a === plainFace));
@@ -302,9 +350,7 @@ export function buildPaints(faces, plainFace, out) {
     else shapes.push({ rep: id, ids: [id], depth, eye });
   }
   const entries = [];
-  for (const file of readdirSync(SRC).filter((f) => f.endsWith('.svg')).sort()) {
-    const layers = readDesign(join(SRC, file));
-    const id = `paint-${file.replace(/\.svg$/, '')}`;
+  for (const { id, slot, file, layers } of designs()) {
     const fits = {};
     let tris = 0;
     const colours = new Set();
@@ -312,12 +358,12 @@ export function buildPaints(faces, plainFace, out) {
       const { glb, soup } = faces.get(rep);
       const paint = project(soup, eye, layers, color);
       const name = rep === plainFace ? id : `${id}.${rep}`;
-      writeSkinnedPart(join(out, `${name}.glb`), glb, paint, name, { taalei: { part: 'paint', from: `tools/chars/paints/${file}`, face: rep } });
+      writeSkinnedPart(join(out, `${name}.glb`), glb, paint, name, { taalei: { part: slot, from: `tools/chars/paints/${file}`, face: rep } });
       for (const f of ids) fits[f] = name;
       if (rep === plainFace) tris = paint.index.length / 3;
       for (let t = 0; t < paint.uv.length; t += 2) colours.add('#' + color(paint.uv[t], paint.uv[t + 1]).map((x) => x.toString(16).padStart(2, '0')).join(''));
     }
-    entries.push({ id, slot: 'paint', style: 'paint', from: `tools/chars/paints/${file}`, users: [], tris, colours: [...colours], fits });
+    entries.push({ id, slot, style: 'paint', from: `tools/chars/paints/${file}`, users: [], tris, colours: [...colours], fits });
   }
   return { entries, shapes: shapes.length };
 }

@@ -4,8 +4,8 @@ import { GLTFLoader } from './vendor/three-addons/GLTFLoader.js';
 export const PARTS = '../../kits/parts/';
 export const WORK = '../../kits/workfiles/';
 export const BASE = `${WORK}kay-adventurers/knight.glb`;
-export const HEAD_SLOTS = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'paint', 'headwear'];
-export const MULTI_SLOTS = ['headwear', 'chest', 'waist', 'back'];
+export const HEAD_SLOTS = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'paint', 'liner', 'headwear'];
+export const MULTI_SLOTS = ['liner', 'headwear', 'chest', 'waist', 'back'];
 export const REQUIRED_SLOTS = ['face', 'torso', 'arms', 'legs'];
 
 const loader = new GLTFLoader();
