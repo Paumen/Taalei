@@ -3661,8 +3661,20 @@
   },
   {
    "id": "decor",
+   "thin.min": 0.012,
    "nouns": [
-    "wall lattice"
+    "wall lattice",
+    "autoclave",
+    "bunsen burner",
+    "compass",
+    "orrery",
+    "armillary sphere",
+    "star projector",
+    "garland",
+    "stocking",
+    "garden obelisk",
+    "rose arch",
+    "hourglass"
    ],
    "children": [
     {
@@ -3745,143 +3757,6 @@
      ]
     },
     {
-     "id": "decor-monument",
-     "children": [
-      {
-       "id": "decor-monument-birdhouse",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "tpu.max": 7000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
-       "nouns": [
-        "birdhouse"
-       ]
-      },
-      {
-       "id": "decor-monument-plinth",
-       "longest.min": 0.45,
-       "longest.max": 1.2,
-       "tpu.max": 5000,
-       "nouns": [
-        "plinth",
-        "pedestal",
-        "statue base",
-        "staddle stone"
-       ]
-      },
-      {
-       "id": "decor-monument-totem",
-       "longest.min": 1.2,
-       "longest.max": 1.8,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "nouns": [
-        "totem",
-        "totem pole"
-       ]
-      },
-      {
-       "id": "decor-monument-altar",
-       "longest.min": 0.8,
-       "longest.max": 1.8,
-       "tpu.max": 5000,
-       "nouns": [
-        "altar",
-        "altar stone"
-       ]
-      },
-      {
-       "id": "decor-monument-fountain",
-       "high.min": 0.25,
-       "high.max": 1.4,
-       "tpu.max": 5000,
-       "nouns": [
-        "fountain"
-       ]
-      },
-      {
-       "id": "decor-monument-grave",
-       "longest.min": 0.45,
-       "longest.max": 1.2,
-       "mat.metal": [
-        "metal-iron-mid",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "nouns": [
-        "grave",
-        "grave marker",
-        "gravestone",
-        "tombstone",
-        "tomb",
-        "cross (grave)",
-        "memorial",
-        "grave border",
-        "grave mound"
-       ]
-      },
-      {
-       "id": "decor-monument-statue",
-       "longest.min": 0.1,
-       "longest.max": 2.5,
-       "thin.min": 0.005,
-       "tpu.max": 10000,
-       "nouns": [
-        "statue",
-        "obelisk",
-        "snowman",
-        "sandcastle"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "decor-ornament",
-     "longest.min": 0.2,
-     "longest.max": 1.2,
-     "tpu.max": 7000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "nouns": [
-      "garland",
-      "stocking",
-      "garden obelisk",
-      "rose arch",
-      "hourglass"
-     ],
-     "children": [
-      {
-       "id": "decor-ornament-trophy",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "tpu.max": 10000,
-       "nouns": [
-        "trophy",
-        "prize cup"
-       ]
-      }
-     ]
-    },
-    {
      "id": "decor-light",
      "longest.min": 0.3,
      "longest.max": 1.2,
@@ -3940,57 +3815,166 @@
      ]
     },
     {
-     "id": "decor-science",
-     "longest.min": 0.1,
-     "longest.max": 0.7,
+     "id": "decor-scale",
+     "longest.min": 0.3,
+     "longest.max": 0.45,
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper",
+      "metal-iron-dark"
+     ],
+     "tpu.max": 10000,
+     "nouns": [
+      "scale (weighing)",
+      "balance scale",
+      "hanging scale",
+      "kitchen scale"
+     ]
+    },
+    {
+     "id": "decor-globe",
+     "longest.min": 0.3,
+     "longest.max": 0.8,
+     "palette.stone-rock": [
+      "nickel"
+     ],
      "thin.min": 0.012,
      "tpu.max": 10000,
      "nouns": [
-      "autoclave",
-      "bunsen burner",
-      "compass",
-      "orrery",
-      "armillary sphere",
-      "star projector"
+      "globe"
+     ]
+    },
+    {
+     "id": "decor-telescope",
+     "longest.min": 0.2,
+     "longest.max": 0.8,
+     "thin.min": 0.012,
+     "tpu.max": 10000,
+     "nouns": [
+      "telescope"
+     ]
+    },
+    {
+     "id": "decor-trophy",
+     "longest.min": 0.25,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "band.ceramic": [
+      "ivory"
      ],
-     "children": [
-      {
-       "id": "decor-science-scale",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper",
-        "metal-iron-dark"
-       ],
-       "nouns": [
-        "scale (weighing)",
-        "balance scale",
-        "hanging scale",
-        "kitchen scale"
-       ]
-      },
-      {
-       "id": "decor-science-globe",
-       "longest.min": 0.3,
-       "longest.max": 0.8,
-       "palette.stone-rock": [
-        "nickel"
-       ],
-       "nouns": [
-        "globe"
-       ]
-      },
-      {
-       "id": "decor-science-telescope",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "nouns": [
-        "telescope"
-       ]
-      }
+     "nouns": [
+      "trophy",
+      "prize cup"
+     ]
+    },
+    {
+     "id": "decor-birdhouse",
+     "longest.min": 0.3,
+     "longest.max": 0.45,
+     "tpu.max": 7000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "nouns": [
+      "birdhouse"
+     ]
+    },
+    {
+     "id": "decor-plinth",
+     "longest.min": 0.45,
+     "longest.max": 1.2,
+     "tpu.max": 5000,
+     "thin.min": 0.026,
+     "nouns": [
+      "plinth",
+      "pedestal",
+      "statue base",
+      "staddle stone"
+     ]
+    },
+    {
+     "id": "decor-totem",
+     "longest.min": 1.2,
+     "longest.max": 1.8,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "palette.textile-cloth-dark": [
+      "hunter"
+     ],
+     "thin.min": 0.026,
+     "nouns": [
+      "totem",
+      "totem pole"
+     ]
+    },
+    {
+     "id": "decor-altar",
+     "longest.min": 0.8,
+     "longest.max": 1.8,
+     "tpu.max": 5000,
+     "thin.min": 0.026,
+     "nouns": [
+      "altar",
+      "altar stone"
+     ]
+    },
+    {
+     "id": "decor-fountain",
+     "high.min": 0.25,
+     "high.max": 1.4,
+     "tpu.max": 5000,
+     "thin.min": 0.026,
+     "nouns": [
+      "fountain"
+     ]
+    },
+    {
+     "id": "decor-grave",
+     "longest.min": 0.45,
+     "longest.max": 1.2,
+     "mat.metal": [
+      "metal-iron-mid",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "palette.textile-cloth-dark": [
+      "hunter"
+     ],
+     "thin.min": 0.026,
+     "nouns": [
+      "grave",
+      "grave marker",
+      "gravestone",
+      "tombstone",
+      "tomb",
+      "cross (grave)",
+      "memorial",
+      "grave border",
+      "grave mound"
+     ]
+    },
+    {
+     "id": "decor-statue",
+     "longest.min": 0.1,
+     "longest.max": 2.5,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "nouns": [
+      "statue",
+      "obelisk",
+      "snowman",
+      "sandcastle"
      ]
     }
    ]

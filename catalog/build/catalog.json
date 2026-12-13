@@ -1035,8 +1035,8 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 0.99,
-    "kinds": 64
+    "factor": 1,
+    "kinds": 63
    }
   },
   {
@@ -3127,8 +3127,8 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 0.93,
-    "kinds": 19
+    "factor": 0.96,
+    "kinds": 18
    }
   },
   {
@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 243
+    "kinds": 242
    }
   },
   {
@@ -3865,7 +3865,7 @@
    },
    "kitCheck": {
     "factor": 1.19,
-    "kinds": 23
+    "kinds": 22
    }
   },
   {
@@ -5025,8 +5025,8 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 1,
-    "kinds": 42
+    "factor": 0.99,
+    "kinds": 41
    }
   },
   {
@@ -5708,7 +5708,7 @@
    ],
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 53
+    "kinds": 52
    }
   },
   {
@@ -5999,8 +5999,8 @@
     "none": 6
    },
    "kitCheck": {
-    "factor": 0.96,
-    "kinds": 59
+    "factor": 0.98,
+    "kinds": 58
    }
   },
   {
@@ -6115,8 +6115,8 @@
     "none": 9
    },
    "kitCheck": {
-    "factor": 1.06,
-    "kinds": 38
+    "factor": 1.08,
+    "kinds": 37
    }
   },
   {
@@ -6383,8 +6383,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 0.99,
-    "kinds": 34
+    "factor": 0.97,
+    "kinds": 33
    }
   },
   {
@@ -28995,77 +28995,6 @@
    "count": 5
   },
   {
-   "id": "decor-monument",
-   "name": "Monument",
-   "type": "kind",
-   "description": "",
-   "count": 107
-  },
-  {
-   "id": "decor-monument-birdhouse",
-   "name": "Birdhouse",
-   "type": "kind",
-   "description": "Small house for birds, hung or on a post.",
-   "count": 3
-  },
-  {
-   "id": "decor-monument-plinth",
-   "name": "Plinth",
-   "type": "kind",
-   "description": "Block or column base that holds something up: plinth, pedestal, statue base, staddle stone.",
-   "count": 7
-  },
-  {
-   "id": "decor-monument-totem",
-   "name": "Totem",
-   "type": "kind",
-   "description": "totem, totem pole",
-   "count": 6,
-   "color": "#ffb349"
-  },
-  {
-   "id": "decor-monument-altar",
-   "name": "Altar",
-   "type": "kind",
-   "description": "Altar or altar stone standing free, a small open shrine.",
-   "count": 4
-  },
-  {
-   "id": "decor-monument-fountain",
-   "name": "Fountain",
-   "type": "kind",
-   "description": "Fountain: a standing water feature with a basin.",
-   "count": 9
-  },
-  {
-   "id": "decor-monument-grave",
-   "name": "Grave",
-   "type": "kind",
-   "description": "Stone, cross, slab, mound or border that marks a grave.",
-   "count": 48
-  },
-  {
-   "id": "decor-monument-statue",
-   "name": "Sculpture",
-   "type": "kind",
-   "description": "Statue or sculpted figure, including snowmen and sandcastles.",
-   "count": 30
-  },
-  {
-   "id": "decor-ornament",
-   "name": "Ornament",
-   "type": "kind",
-   "description": "Hung or laid decoration: wreath, garland, stocking.",
-   "count": 37
-  },
-  {
-   "id": "decor-ornament-trophy",
-   "name": "Prize",
-   "type": "kind",
-   "description": "trophy, prize cup",
-   "count": 4
-  },
-  {
    "id": "decor-light",
    "name": "Light",
    "type": "kind",
@@ -29094,32 +29023,82 @@
    "count": 13
   },
   {
-   "id": "decor-science",
-   "name": "Science",
-   "type": "kind",
-   "description": "Instruments to measure or show the world: orrery, armillary sphere, star projector; scales, globes, telescopes below.",
-   "count": 36
-  },
-  {
-   "id": "decor-science-scale",
+   "id": "decor-scale",
    "name": "Scale",
    "type": "kind",
    "description": "Weighing scale: balance scale, hanging scale, kitchen scale.",
    "count": 10
   },
   {
-   "id": "decor-science-globe",
+   "id": "decor-globe",
    "name": "Globe",
    "type": "kind",
    "description": "globe",
    "count": 17
   },
   {
-   "id": "decor-science-telescope",
+   "id": "decor-telescope",
    "name": "Telescope",
    "type": "kind",
    "description": "telescope, binoculars",
    "count": 6
+  },
+  {
+   "id": "decor-trophy",
+   "name": "Prize",
+   "type": "kind",
+   "description": "trophy, prize cup",
+   "count": 4
+  },
+  {
+   "id": "decor-birdhouse",
+   "name": "Birdhouse",
+   "type": "kind",
+   "description": "Small house for birds, hung or on a post.",
+   "count": 3
+  },
+  {
+   "id": "decor-plinth",
+   "name": "Plinth",
+   "type": "kind",
+   "description": "Block or column base that holds something up: plinth, pedestal, statue base, staddle stone.",
+   "count": 7
+  },
+  {
+   "id": "decor-totem",
+   "name": "Totem",
+   "type": "kind",
+   "description": "totem, totem pole",
+   "count": 6,
+   "color": "#ffb349"
+  },
+  {
+   "id": "decor-altar",
+   "name": "Altar",
+   "type": "kind",
+   "description": "Altar or altar stone standing free, a small open shrine.",
+   "count": 4
+  },
+  {
+   "id": "decor-fountain",
+   "name": "Fountain",
+   "type": "kind",
+   "description": "Fountain: a standing water feature with a basin.",
+   "count": 9
+  },
+  {
+   "id": "decor-grave",
+   "name": "Grave",
+   "type": "kind",
+   "description": "Stone, cross, slab, mound or border that marks a grave.",
+   "count": 48
+  },
+  {
+   "id": "decor-statue",
+   "name": "Sculpture",
+   "type": "kind",
+   "description": "Statue or sculpted figure, including snowmen and sandcastles.",
+   "count": 30
   },
   {
    "id": "infra",
@@ -32923,25 +32902,23 @@
   "container-serving-stand",
   "container-serving-tray",
   "container-trough",
+  "decor-altar",
   "decor-banner",
+  "decor-birdhouse",
   "decor-easel",
+  "decor-globe",
+  "decor-grave",
   "decor-light",
   "decor-light-brazier",
   "decor-light-lantern",
-  "decor-monument-altar",
-  "decor-monument-birdhouse",
-  "decor-monument-grave",
-  "decor-monument-plinth",
-  "decor-monument-statue",
-  "decor-monument-totem",
   "decor-mount",
-  "decor-ornament",
-  "decor-ornament-trophy",
   "decor-pictureframe",
-  "decor-science",
-  "decor-science-globe",
-  "decor-science-scale",
-  "decor-science-telescope",
+  "decor-plinth",
+  "decor-scale",
+  "decor-statue",
+  "decor-telescope",
+  "decor-totem",
+  "decor-trophy",
   "decor-wreath",
   "env",
   "env-living-fauna",
@@ -34718,16 +34695,47 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
+  "decor-altar": {
+   "high.max": 8,
+   "longest.min": 0.8,
+   "longest.max": 1.8,
+   "tpu.max": 5000
+  },
   "decor-banner": {
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 0.8,
    "tpu.max": 5000
   },
+  "decor-birdhouse": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.45,
+   "tpu.max": 7000
+  },
   "decor-easel": {
    "high.max": 8,
    "longest.min": 0.6,
    "longest.max": 0.9
+  },
+  "decor-fountain": {
+   "high.min": 0.25,
+   "high.max": 1.4,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
+  "decor-globe": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.8,
+   "tpu.max": 10000
+  },
+  "decor-grave": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 1.2,
+   "tpu.max": 5000
   },
   "decor-light": {
    "high.max": 8,
@@ -34754,66 +34762,11 @@
    "longest.max": 0.5,
    "tpu.max": 5000
   },
-  "decor-monument-altar": {
-   "high.max": 8,
-   "longest.min": 0.8,
-   "longest.max": 1.8,
-   "tpu.max": 5000
-  },
-  "decor-monument-birdhouse": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.45,
-   "tpu.max": 7000
-  },
-  "decor-monument-fountain": {
-   "high.min": 0.25,
-   "high.max": 1.4,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 5000
-  },
-  "decor-monument-grave": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "decor-monument-plinth": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "decor-monument-statue": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 2.5,
-   "tpu.max": 10000
-  },
-  "decor-monument-totem": {
-   "high.max": 8,
-   "longest.min": 1.2,
-   "longest.max": 1.8,
-   "tpu.max": 5000
-  },
   "decor-mount": {
    "high.max": 8,
    "longest.min": 0.25,
    "longest.max": 0.6,
    "tpu.max": 7000
-  },
-  "decor-ornament": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 1.2,
-   "tpu.max": 7000
-  },
-  "decor-ornament-trophy": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.4,
-   "tpu.max": 10000
   },
   "decor-pictureframe": {
    "high.max": 8,
@@ -34821,28 +34774,40 @@
    "longest.max": 0.6,
    "tpu.max": 10000
   },
-  "decor-science": {
+  "decor-plinth": {
    "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.7,
-   "tpu.max": 10000
+   "longest.min": 0.45,
+   "longest.max": 1.2,
+   "tpu.max": 5000
   },
-  "decor-science-globe": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.8,
-   "tpu.max": 10000
-  },
-  "decor-science-scale": {
+  "decor-scale": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 0.45,
    "tpu.max": 10000
   },
-  "decor-science-telescope": {
+  "decor-statue": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 2.5,
+   "tpu.max": 10000
+  },
+  "decor-telescope": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.8,
+   "tpu.max": 10000
+  },
+  "decor-totem": {
+   "high.max": 8,
+   "longest.min": 1.2,
+   "longest.max": 1.8,
+   "tpu.max": 5000
+  },
+  "decor-trophy": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.4,
    "tpu.max": 10000
   },
   "decor-wreath": {
@@ -43011,7 +42976,7 @@
    "collection": "aq",
    "name": "gravestone-a",
    "hash": "aa2063cc71",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.475,
@@ -43054,7 +43019,7 @@
    "collection": "aq",
    "name": "gravestone-b",
    "hash": "ce2b923417",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.475,
@@ -43097,7 +43062,7 @@
    "collection": "aq",
    "name": "gravestone-c",
    "hash": "ccac6d1c84",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "s",
    "wdh": [
     0.475,
@@ -48475,7 +48440,7 @@
    "collection": "avra",
    "name": "scales",
    "hash": "d368450b2f",
-   "kind": "decor-science-scale",
+   "kind": "decor-scale",
    "size": "s",
    "wdh": [
     0.373,
@@ -58856,7 +58821,7 @@
    "collection": "emace",
    "name": "telescope-legs",
    "hash": "578c67317c",
-   "kind": "decor-science-telescope",
+   "kind": "decor-telescope",
    "size": "m",
    "wdh": [
     0.451,
@@ -58903,7 +58868,7 @@
    "collection": "emace",
    "name": "telescope-stand",
    "hash": "b8be05365e",
-   "kind": "decor-science-telescope",
+   "kind": "decor-telescope",
    "size": "m",
    "wdh": [
     0.725,
@@ -58946,12 +58911,12 @@
     "wood-dark"
    ],
    "variant": "emace-80s/telescope-stand",
-   "thickRel": 0.45,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
+     "text": "I01 thickRel 0.49 wants min 0.5"
     }
    ]
   },
@@ -58960,7 +58925,7 @@
    "collection": "emace",
    "name": "telescope",
    "hash": "216f940a10",
-   "kind": "decor-science-telescope",
+   "kind": "decor-telescope",
    "size": "m",
    "wdh": [
     0.725,
@@ -66252,7 +66217,7 @@
    "collection": "emace",
    "name": "wayside-shrine",
    "hash": "7d00441241",
-   "kind": "decor-monument-altar",
+   "kind": "decor-altar",
    "size": "l",
    "wdh": [
     0.82,
@@ -66290,7 +66255,7 @@
     "stone-rock",
     "wood-dark"
    ],
-   "thickRel": 1.02,
+   "thickRel": 1.33,
    "lint": [
     {
      "level": "warning",
@@ -96713,7 +96678,7 @@
    "kit": "household",
    "name": "birdhouse",
    "hash": "e554859efa",
-   "kind": "decor-monument-birdhouse",
+   "kind": "decor-birdhouse",
    "size": "s",
    "wdh": [
     0.134,
@@ -96752,7 +96717,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.48
+   "thickRel": 1.92
   },
   {
    "kit": "household",
@@ -97994,7 +97959,7 @@
    "kit": "household",
    "name": "globe",
    "hash": "2c7266ec8c",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "s",
    "wdh": [
     0.193,
@@ -98698,7 +98663,7 @@
    "kit": "household",
    "name": "piggy-bank",
    "hash": "63dcb87e4b",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.173,
@@ -98731,14 +98696,7 @@
     "ceramic-mid",
     "ct"
    ],
-   "thickRel": 2.04,
-   "lint": [
-    {
-     "level": "error",
-     "check": "bands",
-     "text": "ceramic-mid wants ivory, has terracotta (decor-ornament)"
-    }
-   ]
+   "thickRel": 2.23
   },
   {
    "kit": "household",
@@ -99481,7 +99439,7 @@
    "kit": "household",
    "name": "telescope",
    "hash": "6c279a62dd",
-   "kind": "decor-science-telescope",
+   "kind": "decor-telescope",
    "size": "m",
    "wdh": [
     0.343,
@@ -99525,7 +99483,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.63,
+   "thickRel": 0.7,
    "lint": [
     {
      "level": "warning",
@@ -99714,7 +99672,7 @@
    "kit": "household",
    "name": "trophy",
    "hash": "6e4157e2fc",
-   "kind": "decor-ornament-trophy",
+   "kind": "decor-trophy",
    "size": "s",
    "wdh": [
     0.149,
@@ -99754,7 +99712,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.98
   },
   {
    "kit": "household",
@@ -105052,7 +105010,7 @@
    "collection": "isa-tt",
    "name": "scale",
    "hash": "9a7ff31f14",
-   "kind": "decor-science-scale",
+   "kind": "decor-scale",
    "size": "s",
    "wdh": [
     0.216,
@@ -113999,7 +113957,7 @@
    "collection": "isa-tt",
    "name": "fountain",
    "hash": "a1e387c1b7",
-   "kind": "decor-monument-fountain",
+   "kind": "decor-fountain",
    "size": "m",
    "wdh": [
     1.162,
@@ -119675,7 +119633,7 @@
    "collection": "isa-tt",
    "name": "sandcastle-a",
    "hash": "ecefb3f186",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "s",
    "wdh": [
     0.144,
@@ -119716,7 +119674,7 @@
    "collection": "isa-tt",
    "name": "sandcastle-b",
    "hash": "f8dc855367",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "s",
    "wdh": [
     0.145,
@@ -119757,7 +119715,7 @@
    "collection": "isa-tt",
    "name": "sandcastle-c",
    "hash": "f63c4aee6f",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "s",
    "wdh": [
     0.406,
@@ -155201,7 +155159,7 @@
    "kit": "kay-hallow",
    "name": "grave-a-destroyed",
    "hash": "a3aad11845",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.623,
@@ -155244,7 +155202,7 @@
    "kit": "kay-hallow",
    "name": "grave-a",
    "hash": "9990d1aa75",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.6,
@@ -155286,7 +155244,7 @@
    "kit": "kay-hallow",
    "name": "grave-b",
    "hash": "91b259ac3b",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.6,
@@ -155328,7 +155286,7 @@
    "kit": "kay-hallow",
    "name": "gravemarker-a",
    "hash": "165777c27d",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "s",
    "wdh": [
     0.326,
@@ -155371,7 +155329,7 @@
    "kit": "kay-hallow",
    "name": "gravemarker-b",
    "hash": "2fee11716a",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "s",
    "wdh": [
     0.325,
@@ -155424,7 +155382,7 @@
    "kit": "kay-hallow",
    "name": "gravestone",
    "hash": "bbbcfcc719",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "s",
    "wdh": [
     0.42,
@@ -155830,7 +155788,7 @@
    "kit": "kay-hallow",
    "name": "plaque",
    "hash": "4c8e54f55c",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.6,
@@ -156323,7 +156281,7 @@
    "kit": "kay-hallow",
    "name": "shrine",
    "hash": "4c871a5853",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.33,
@@ -162030,7 +161988,7 @@
    "kit": "kay-holiday",
    "name": "mistletoe-a",
    "hash": "3fcd648a6f",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.22,
@@ -162074,7 +162032,7 @@
    "kit": "kay-holiday",
    "name": "mistletoe-b",
    "hash": "3402f59488",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.298,
@@ -163077,7 +163035,7 @@
    "kit": "kay-holiday",
    "name": "snowman-hat",
    "hash": "a98e7e52a5",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.65,
@@ -163128,7 +163086,7 @@
    "kit": "kay-holiday",
    "name": "snowman",
    "hash": "cb3d80ca22",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.65,
@@ -181408,7 +181366,7 @@
    "collection": "kay-undead",
    "name": "gravestone",
    "hash": "48b3367355",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.56,
@@ -181890,7 +181848,7 @@
    "collection": "kay-undead",
    "name": "shrine",
    "hash": "a2f549a080",
-   "kind": "decor-monument-altar",
+   "kind": "decor-altar",
    "size": "m",
    "wdh": [
     0.382,
@@ -181925,7 +181883,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.43
+   "thickRel": 1.86
   },
   {
    "kit": "kay-spook",
@@ -187134,7 +187092,7 @@
    "collection": "ken-mini",
    "name": "statue",
    "hash": "e7c08a8022",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "l",
    "wdh": [
     0.838,
@@ -187220,7 +187178,7 @@
    "collection": "ken-mini",
    "name": "trophy",
    "hash": "be4a7284c8",
-   "kind": "decor-ornament-trophy",
+   "kind": "decor-trophy",
    "size": "s",
    "wdh": [
     0.351,
@@ -187253,7 +187211,7 @@
     "ken",
     "metal-gold"
    ],
-   "thickRel": 0.63
+   "thickRel": 0.69
   },
   {
    "kit": "ken-arena",
@@ -212862,7 +212820,7 @@
    "collection": "ken-village",
    "name": "altar-stone",
    "hash": "56ee417858",
-   "kind": "decor-monument-altar",
+   "kind": "decor-altar",
    "size": "m",
    "wdh": [
     0.936,
@@ -212898,14 +212856,14 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-grave/altar-stone",
-   "thickRel": 1.34
+   "thickRel": 1.74
   },
   {
    "kit": "ken-grave",
    "collection": "ken-village",
    "name": "altar-wood",
    "hash": "f0d6c59475",
-   "kind": "decor-monument-altar",
+   "kind": "decor-altar",
    "size": "m",
    "wdh": [
     0.941,
@@ -212945,7 +212903,7 @@
     "wood-mid"
    ],
    "variant": "ken-grave/altar-stone",
-   "thickRel": 1.39
+   "thickRel": 1.8
   },
   {
    "kit": "ken-grave",
@@ -213464,7 +213422,7 @@
    "collection": "ken-village",
    "name": "cross-column",
    "hash": "a90431a8f1",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.373,
@@ -213509,7 +213467,7 @@
    "collection": "ken-village",
    "name": "cross-wood",
    "hash": "6fe2946806",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.387,
@@ -213558,7 +213516,7 @@
    "collection": "ken-village",
    "name": "cross",
    "hash": "880700a075",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.602,
@@ -214319,7 +214277,7 @@
    "collection": "ken-village",
    "name": "grave-border",
    "hash": "610dd59b9c",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.686,
@@ -214362,7 +214320,7 @@
    "collection": "ken-village",
    "name": "grave",
    "hash": "12c312f180",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.651,
@@ -214408,7 +214366,7 @@
    "collection": "ken-village",
    "name": "gravestone-bevel",
    "hash": "008a35da17",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "s",
    "wdh": [
     0.405,
@@ -214451,7 +214409,7 @@
    "collection": "ken-village",
    "name": "gravestone-broken",
    "hash": "6c1127379f",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "s",
    "wdh": [
     0.458,
@@ -214494,7 +214452,7 @@
    "collection": "ken-village",
    "name": "gravestone-cross-large",
    "hash": "da604f03c1",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.405,
@@ -214537,7 +214495,7 @@
    "collection": "ken-village",
    "name": "gravestone-cross",
    "hash": "67e957359d",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.405,
@@ -214587,7 +214545,7 @@
    "collection": "ken-village",
    "name": "gravestone-debris",
    "hash": "8d89e7474a",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.446,
@@ -214633,7 +214591,7 @@
    "collection": "ken-village",
    "name": "gravestone-decorative",
    "hash": "9ec83d285b",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.459,
@@ -214676,7 +214634,7 @@
    "collection": "ken-village",
    "name": "gravestone-roof",
    "hash": "f616d67e7f",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.438,
@@ -214722,7 +214680,7 @@
    "collection": "ken-village",
    "name": "gravestone-round",
    "hash": "79511bb265",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.405,
@@ -214765,7 +214723,7 @@
    "collection": "ken-village",
    "name": "gravestone-wide",
    "hash": "60077aae87",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.765,
@@ -215331,7 +215289,7 @@
    "collection": "ken-village",
    "name": "pillar-obelisk",
    "hash": "474cb75682",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.315,
@@ -217472,7 +217430,7 @@
    "kit": "ken-holiday",
    "name": "lights-colored",
    "hash": "6c3b8ba7ec",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.53,
@@ -217514,7 +217472,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.97,
+   "thickRel": 1.05,
    "lint": [
     {
      "level": "warning",
@@ -217854,7 +217812,7 @@
    "kit": "ken-holiday",
    "name": "snowman-hat",
    "hash": "489214f933",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.566,
@@ -217904,7 +217862,7 @@
    "kit": "ken-holiday",
    "name": "snowman",
    "hash": "65470531a7",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.579,
@@ -217951,7 +217909,7 @@
    "kit": "ken-holiday",
    "name": "stocking-cane",
    "hash": "47bc873a8f",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.22,
@@ -217991,13 +217949,13 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.3
   },
   {
    "kit": "ken-holiday",
    "name": "stocking",
    "hash": "0bb32a9f8e",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.161,
@@ -218036,7 +217994,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 1.64
+   "thickRel": 1.79
   },
   {
    "kit": "ken-holiday",
@@ -225443,7 +225401,7 @@
    "kit": "ken-nature",
    "name": "statue-head",
    "hash": "e417c2583e",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.871,
@@ -225482,7 +225440,7 @@
    "kit": "ken-nature",
    "name": "statue-obelisk",
    "hash": "e555303a35",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.368,
@@ -225521,7 +225479,7 @@
    "kit": "ken-nature",
    "name": "statue-ring",
    "hash": "fa2a820781",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.72,
@@ -254815,7 +254773,7 @@
    "collection": "ken-village",
    "name": "fountain-round-detail",
    "hash": "b4fe82a79e",
-   "kind": "decor-monument-fountain",
+   "kind": "decor-fountain",
    "size": "l",
    "wdh": [
     1.796,
@@ -254861,7 +254819,7 @@
    "collection": "ken-village",
    "name": "fountain-round",
    "hash": "56b05ba5ba",
-   "kind": "decor-monument-fountain",
+   "kind": "decor-fountain",
    "size": "l",
    "wdh": [
     1.796,
@@ -254905,7 +254863,7 @@
    "collection": "ken-village",
    "name": "fountain-square-detail",
    "hash": "6c25bb95fa",
-   "kind": "decor-monument-fountain",
+   "kind": "decor-fountain",
    "size": "l",
    "wdh": [
     1.8,
@@ -254956,7 +254914,7 @@
    "collection": "ken-village",
    "name": "fountain-square",
    "hash": "b98b99859b",
-   "kind": "decor-monument-fountain",
+   "kind": "decor-fountain",
    "size": "l",
    "wdh": [
     1.8,
@@ -266424,7 +266382,7 @@
    "kit": "loaf-coffins",
    "name": "coffin-stone-tomb",
    "hash": "9b93d05040",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.489,
@@ -274494,7 +274452,7 @@
    "kit": "lpa-home",
    "name": "globe",
    "hash": "4d1c0ecae8",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "s",
    "wdh": [
     0.273,
@@ -283039,7 +282997,7 @@
    "kit": "lpa-west",
    "name": "horseshoe",
    "hash": "8f31ee134d",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.179,
@@ -283073,7 +283031,7 @@
     "metal-iron-mid",
     "pickup"
    ],
-   "thickRel": 0.45
+   "thickRel": 0.49
   },
   {
    "kit": "lpa-west",
@@ -288235,7 +288193,7 @@
    "kit": "m3-base",
    "name": "birdhouse",
    "hash": "37ed839931",
-   "kind": "decor-monument-birdhouse",
+   "kind": "decor-birdhouse",
    "size": "s",
    "wdh": [
     0.318,
@@ -288274,7 +288232,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.4
+   "thickRel": 1.82
   },
   {
    "kit": "m3-base",
@@ -288660,7 +288618,7 @@
    "kit": "m3-base",
    "name": "boat-ornament",
    "hash": "5050112c88",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.085,
@@ -288697,7 +288655,7 @@
     "textile-cloth-light",
     "wood-mid"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.77
   },
   {
    "kit": "m3-base",
@@ -290646,7 +290604,7 @@
    "kit": "m3-base",
    "name": "carved-bird-ornament",
    "hash": "26acfb4ea0",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.106,
@@ -290679,7 +290637,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 1.47
+   "thickRel": 1.61
   },
   {
    "kit": "m3-base",
@@ -290926,7 +290884,7 @@
    "kit": "m3-base",
    "name": "celestial-globe",
    "hash": "45bde6ecf0",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.549,
@@ -291180,7 +291138,7 @@
    "kit": "m3-base",
    "name": "champion-podium",
    "hash": "e5f40c4ce8",
-   "kind": "decor-monument-plinth",
+   "kind": "decor-plinth",
    "size": "m",
    "wdh": [
     1.186,
@@ -291213,7 +291171,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 1.81
+   "thickRel": 2.36
   },
   {
    "kit": "m3-base",
@@ -293764,7 +293722,7 @@
    "kit": "m3-base",
    "name": "cubed-trellis",
    "hash": "0fcefb570d",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.166,
@@ -293798,7 +293756,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.53,
+   "thickRel": 1.67,
    "lint": [
     {
      "level": "warning",
@@ -293929,7 +293887,7 @@
    "kit": "m3-base",
    "name": "curved-trellis",
    "hash": "67cccfc7a9",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.949,
@@ -293963,7 +293921,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 0.32
+   "thickRel": 0.35
   },
   {
    "kit": "m3-base",
@@ -295951,7 +295909,7 @@
    "kit": "m3-base",
    "name": "drinking-fountain",
    "hash": "287b16c756",
-   "kind": "decor-monument-fountain",
+   "kind": "decor-fountain",
    "size": "m",
    "wdh": [
     0.555,
@@ -296041,7 +295999,7 @@
    "kit": "m3-base",
    "name": "duck-sculpture",
    "hash": "6d50dc98ba",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.125,
@@ -296074,7 +296032,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.67
+   "thickRel": 1.83
   },
   {
    "kit": "m3-base",
@@ -298903,7 +298861,7 @@
    "kit": "m3-base",
    "name": "garden-obelisk-02",
    "hash": "e52d219ac2",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.353,
@@ -298936,7 +298894,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.94
   },
   {
    "kit": "m3-base",
@@ -299469,7 +299427,7 @@
    "kit": "m3-base",
    "name": "globe",
    "hash": "3786122a9c",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "s",
    "wdh": [
     0.238,
@@ -301146,7 +301104,7 @@
    "kit": "m3-base",
    "name": "headstone-01",
    "hash": "82360e2b09",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.539,
@@ -301194,7 +301152,7 @@
    "kit": "m3-base",
    "name": "headstone-02",
    "hash": "0462a458b5",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.53,
@@ -301242,7 +301200,7 @@
    "kit": "m3-base",
    "name": "headstone-03",
    "hash": "aad5af369c",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.539,
@@ -301290,7 +301248,7 @@
    "kit": "m3-base",
    "name": "headstone-04",
    "hash": "d6e0938c54",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.51,
@@ -301339,7 +301297,7 @@
    "kit": "m3-base",
    "name": "headstone-05",
    "hash": "3b9482f882",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.532,
@@ -301469,7 +301427,7 @@
    "kit": "m3-base",
    "name": "heritage-bird-bath",
    "hash": "6bd14c5dd9",
-   "kind": "decor-monument-fountain",
+   "kind": "decor-fountain",
    "size": "m",
    "wdh": [
     0.498,
@@ -301870,7 +301828,7 @@
    "kit": "m3-base",
    "name": "horse-shoe",
    "hash": "fbb4f3fa27",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.212,
@@ -301904,7 +301862,7 @@
     "metal-iron-mid",
     "pickup"
    ],
-   "thickRel": 0.42,
+   "thickRel": 0.46,
    "lint": [
     {
      "level": "warning",
@@ -307470,7 +307428,7 @@
    "kit": "m3-base",
    "name": "mid-century-starburst",
    "hash": "fbf7b085ed",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.306,
@@ -307503,7 +307461,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 0.35
+   "thickRel": 0.38
   },
   {
    "kit": "m3-base",
@@ -308240,7 +308198,7 @@
    "kit": "m3-base",
    "name": "name-plaque",
    "hash": "fdc2ae1002",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.349,
@@ -308277,7 +308235,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 2.39
+   "thickRel": 2.6
   },
   {
    "kit": "m3-base",
@@ -308581,7 +308539,7 @@
    "kit": "m3-base",
    "name": "obelisk-01",
    "hash": "4f2679fd38",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.257,
@@ -308622,7 +308580,7 @@
    "kit": "m3-base",
    "name": "obelisk-02",
    "hash": "fe86f2ea8a",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.286,
@@ -312359,7 +312317,7 @@
    "kit": "m3-base",
    "name": "plinth",
    "hash": "a050b82ab5",
-   "kind": "decor-monument-plinth",
+   "kind": "decor-plinth",
    "size": "m",
    "wdh": [
     0.941,
@@ -312393,7 +312351,7 @@
     "m3",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.55
+   "thickRel": 2.01
   },
   {
    "kit": "m3-base",
@@ -313290,7 +313248,7 @@
    "kit": "m3-base",
    "name": "raised-plaque",
    "hash": "191bc80d93",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.524,
@@ -313474,7 +313432,7 @@
    "kit": "m3-base",
    "name": "reed-diffuser-01",
    "hash": "77a18f2c85",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.127,
@@ -313511,7 +313469,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.78,
+   "thickRel": 1.95,
    "lint": [
     {
      "level": "warning",
@@ -315540,7 +315498,7 @@
    "kit": "m3-base",
    "name": "rose-arch",
    "hash": "90b98db2a0",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.521,
@@ -315575,14 +315533,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.53,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "tpu",
-     "text": "tpu 7776 over max 7000 (decor-ornament)"
-    }
-   ]
+   "thickRel": 0.57
   },
   {
    "kit": "m3-base",
@@ -319021,7 +318972,7 @@
    "kit": "m3-base",
    "name": "square-trellis",
    "hash": "ea0c1262dc",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.828,
@@ -319056,7 +319007,7 @@
     "mounted",
     "wood-mid"
    ],
-   "thickRel": 0.31
+   "thickRel": 0.34
   },
   {
    "kit": "m3-base",
@@ -319236,7 +319187,7 @@
    "kit": "m3-base",
    "name": "staddle-stone-02",
    "hash": "99554f6d7a",
-   "kind": "decor-monument-plinth",
+   "kind": "decor-plinth",
    "size": "s",
    "wdh": [
     0.306,
@@ -319269,7 +319220,7 @@
     "m3",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.51
   },
   {
    "kit": "m3-base",
@@ -319532,7 +319483,7 @@
    "kit": "m3-base",
    "name": "statue-base",
    "hash": "a5a86ec2d8",
-   "kind": "decor-monument-plinth",
+   "kind": "decor-plinth",
    "size": "m",
    "wdh": [
     0.914,
@@ -319568,7 +319519,7 @@
     "metal-gold",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.39
   },
   {
    "kit": "m3-base",
@@ -320188,7 +320139,7 @@
    "kit": "m3-base",
    "name": "stone-tomb-01",
    "hash": "48cb8d2d40",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.356,
@@ -320229,7 +320180,7 @@
    "kit": "m3-base",
    "name": "stone-wall-fountain",
    "hash": "38ba03ba42",
-   "kind": "decor-monument-fountain",
+   "kind": "decor-fountain",
    "size": "m",
    "wdh": [
     0.966,
@@ -321475,7 +321426,7 @@
    "kit": "m3-base",
    "name": "tiered-fountain-01",
    "hash": "8298664a0a",
-   "kind": "decor-monument-fountain",
+   "kind": "decor-fountain",
    "size": "m",
    "wdh": [
     1.445,
@@ -322076,7 +322027,7 @@
    "kit": "m3-base",
    "name": "trophy",
    "hash": "ab8b681a85",
-   "kind": "decor-ornament-trophy",
+   "kind": "decor-trophy",
    "size": "s",
    "wdh": [
     0.178,
@@ -322112,7 +322063,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.13
   },
   {
    "kit": "m3-base",
@@ -322754,7 +322705,7 @@
    "kit": "m3-base",
    "name": "viking-bog-chair",
    "hash": "ad4925e8ea",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.148,
@@ -322787,7 +322738,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.62
   },
   {
    "kit": "m3-base",
@@ -324636,7 +324587,7 @@
    "kit": "m3-base",
    "name": "wood-onlay-01",
    "hash": "ed6548f59a",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.553,
@@ -325481,7 +325432,7 @@
    "kit": "m3-base",
    "name": "wooden-rose-arch",
    "hash": "a9f721e86b",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.831,
@@ -325515,7 +325466,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.38
+   "thickRel": 0.42
   },
   {
    "kit": "m3-base",
@@ -334724,7 +334675,7 @@
    "kit": "pm-store",
    "name": "dragon",
    "hash": "18e4b0e2a6",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.664,
@@ -334864,7 +334815,7 @@
    "kit": "pm-store",
    "name": "frieze",
    "hash": "33ac4bf696",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     1.152,
@@ -334899,7 +334850,7 @@
     "plastic",
     "pm"
    ],
-   "thickRel": 1.37,
+   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -335612,7 +335563,7 @@
    "kit": "pm-store",
    "name": "snow-globe",
    "hash": "9915c7b7bb",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.219,
@@ -335652,7 +335603,7 @@
     "pm",
     "special-liquid"
    ],
-   "thickRel": 1.98
+   "thickRel": 2.16
   },
   {
    "kit": "pm-store",
@@ -335797,7 +335748,7 @@
    "kit": "pm-store",
    "name": "string-lights",
    "hash": "3f3776fbb6",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     1.166,
@@ -335843,7 +335794,7 @@
     "rubber",
     "special-emissive"
    ],
-   "thickRel": 4.49,
+   "thickRel": 4.9,
    "lint": [
     {
      "level": "warning",
@@ -345884,7 +345835,7 @@
    "collection": "quat-dun",
    "name": "pedestal-2",
    "hash": "94625bf5fc",
-   "kind": "decor-monument-plinth",
+   "kind": "decor-plinth",
    "size": "m",
    "wdh": [
     0.732,
@@ -345920,14 +345871,14 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-dun-1/pedestal",
-   "thickRel": 1.4
+   "thickRel": 1.82
   },
   {
    "kit": "quat-dun-1",
    "collection": "quat-dun",
    "name": "pedestal",
    "hash": "8e37115b75",
-   "kind": "decor-monument-plinth",
+   "kind": "decor-plinth",
    "size": "m",
    "wdh": [
     0.818,
@@ -345963,7 +345914,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-dun-1/pedestal",
-   "thickRel": 1.35
+   "thickRel": 1.75
   },
   {
    "kit": "quat-dun-1",
@@ -346764,7 +346715,7 @@
    "collection": "quat-dun",
    "name": "pedestal",
    "hash": "c7c20b63af",
-   "kind": "decor-monument-plinth",
+   "kind": "decor-plinth",
    "size": "m",
    "wdh": [
     0.818,
@@ -346800,7 +346751,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-dun-1/pedestal",
-   "thickRel": 1.35
+   "thickRel": 1.75
   },
   {
    "kit": "quat-dun-2",
@@ -346849,7 +346800,7 @@
    "collection": "quat-dun",
    "name": "statue-horse",
    "hash": "62cc58cedd",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "l",
    "wdh": [
     0.732,
@@ -382104,7 +382055,7 @@
    "kit": "quat-ruins",
    "name": "statue-fox",
    "hash": "c627639694",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "l",
    "wdh": [
     0.54,
@@ -382143,7 +382094,7 @@
    "kit": "quat-ruins",
    "name": "statue-stag",
    "hash": "df481c11af",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "l",
    "wdh": [
     0.923,
@@ -388040,7 +387991,7 @@
    "kit": "quat-space",
    "name": "planet-banded",
    "hash": "933b427ce8",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.795,
@@ -388084,7 +388035,7 @@
    "kit": "quat-space",
    "name": "planet-crater",
    "hash": "7f4577fdc5",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.791,
@@ -388127,7 +388078,7 @@
    "kit": "quat-space",
    "name": "planet-earth",
    "hash": "37c8abc4b5",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.766,
@@ -388173,7 +388124,7 @@
    "kit": "quat-space",
    "name": "planet-ice-spiky",
    "hash": "3a71a64243",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.795,
@@ -388217,7 +388168,7 @@
    "kit": "quat-space",
    "name": "planet-ice",
    "hash": "5ffb20c6b1",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.795,
@@ -388261,7 +388212,7 @@
    "kit": "quat-space",
    "name": "planet-lava",
    "hash": "f8333b9ac7",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.774,
@@ -388305,7 +388256,7 @@
    "kit": "quat-space",
    "name": "planet-red-ring",
    "hash": "e967155869",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.795,
@@ -388355,7 +388306,7 @@
    "kit": "quat-space",
    "name": "planet-ringed",
    "hash": "b50e2c8536",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.794,
@@ -388399,7 +388350,7 @@
    "kit": "quat-space",
    "name": "planet-river",
    "hash": "eb32a34b6a",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.786,
@@ -388443,7 +388394,7 @@
    "kit": "quat-space",
    "name": "planet-spiked",
    "hash": "172b0092c4",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.745,
@@ -388486,7 +388437,7 @@
    "kit": "quat-space",
    "name": "planet-swirl",
    "hash": "8c5c902522",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.732,
@@ -394894,14 +394845,7 @@
     "qua",
     "wood-mid"
    ],
-   "thickRel": 0.4,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0183 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.4
   },
   {
    "kit": "quat-sushi",
@@ -401877,7 +401821,7 @@
    "kit": "rgp-asia",
    "name": "dragon-ornament",
    "hash": "31ee8ed3f3",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.759,
@@ -401913,7 +401857,7 @@
     "mounted",
     "rgp"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.92
   },
   {
    "kit": "rgp-asia",
@@ -402597,7 +402541,7 @@
    "kit": "rgp-asia",
    "name": "geisha-a",
    "hash": "a2ce036194",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.478,
@@ -402639,7 +402583,7 @@
    "kit": "rgp-asia",
    "name": "geisha-b",
    "hash": "423c3d7b83",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.467,
@@ -404226,14 +404170,9 @@
    ],
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.015 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.006 wants min 0.026"
+     "text": "G27 minWall 0.006 wants min 0.012"
     }
    ]
   },
@@ -417098,7 +417037,7 @@
    "collection": "rgp",
    "name": "globe",
    "hash": "d623aa5941",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "m",
    "wdh": [
     0.487,
@@ -417390,7 +417329,7 @@
    "collection": "rgp",
    "name": "telescope",
    "hash": "38e34a0b0b",
-   "kind": "decor-science-telescope",
+   "kind": "decor-telescope",
    "size": "m",
    "wdh": [
     0.237,
@@ -417428,7 +417367,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.58,
+   "thickRel": 0.64,
    "lint": [
     {
      "level": "warning",
@@ -425901,7 +425840,7 @@
    "collection": "sq-props",
    "name": "armillary-sphere",
    "hash": "f5f6d7cd41",
-   "kind": "decor-science",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.34,
@@ -425950,7 +425889,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 0.54
+   "thickRel": 0.6
   },
   {
    "kit": "sq-observatory",
@@ -426004,7 +425943,7 @@
    "collection": "sq-props",
    "name": "orrery",
    "hash": "98d931a2cf",
-   "kind": "decor-science",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.464,
@@ -426052,14 +425991,14 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.5
+   "thickRel": 0.55
   },
   {
    "kit": "sq-observatory",
    "collection": "sq-props",
    "name": "refractor-telescope",
    "hash": "2cf172d10e",
-   "kind": "decor-science-telescope",
+   "kind": "decor-telescope",
    "size": "m",
    "wdh": [
     0.284,
@@ -426107,14 +426046,14 @@
     "sq",
     "wood-dark"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.76
   },
   {
    "kit": "sq-observatory",
    "collection": "sq-props",
    "name": "star-projector",
    "hash": "649bf43d34",
-   "kind": "decor-science",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.418,
@@ -426160,7 +426099,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.78
   },
   {
    "kit": "sq-pool",
@@ -439546,7 +439485,7 @@
    "kit": "styloo-school",
    "name": "bust",
    "hash": "4c87b46f8d",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.355,
@@ -439579,7 +439518,7 @@
     "stone-masonry-mid",
     "sty"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.22
   },
   {
    "kit": "styloo-school",
@@ -440989,7 +440928,7 @@
    "kit": "styloo-school",
    "name": "globe",
    "hash": "fb8f5a5273",
-   "kind": "decor-science-globe",
+   "kind": "decor-globe",
    "size": "s",
    "wdh": [
     0.214,
@@ -441566,7 +441505,7 @@
    "kit": "styloo-school",
    "name": "molecule-model",
    "hash": "11310f4c26",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.427,
@@ -441610,13 +441549,8 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.37,
+   "thickRel": 0.41,
    "lint": [
-    {
-     "level": "warning",
-     "check": "tpu",
-     "text": "tpu 8534 over max 7000 (decor-ornament)"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -446523,7 +446457,7 @@
    "kit": "taalei-kit",
    "name": "balance-scale-chunky",
    "hash": "80aab5dd1e",
-   "kind": "decor-science-scale",
+   "kind": "decor-scale",
    "size": "s",
    "wdh": [
     0.377,
@@ -446567,7 +446501,7 @@
    "kit": "taalei-kit",
    "name": "balance-scale-ornate",
    "hash": "8197c1027c",
-   "kind": "decor-science-scale",
+   "kind": "decor-scale",
    "size": "s",
    "wdh": [
     0.308,
@@ -446612,7 +446546,7 @@
    "kit": "taalei-kit",
    "name": "balance-scale",
    "hash": "2f6238fd66",
-   "kind": "decor-science-scale",
+   "kind": "decor-scale",
    "size": "s",
    "wdh": [
     0.38,
@@ -446916,7 +446850,7 @@
    "kit": "taalei-kit",
    "name": "birdhouse",
    "hash": "c159e2a9b7",
-   "kind": "decor-monument-birdhouse",
+   "kind": "decor-birdhouse",
    "size": "s",
    "wdh": [
     0.243,
@@ -446957,7 +446891,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.3,
+   "thickRel": 1.69,
    "lint": [
     {
      "level": "warning",
@@ -448067,7 +448001,7 @@
    "kit": "taalei-kit",
    "name": "hanging-scale-apothecary",
    "hash": "ca6e0d605a",
-   "kind": "decor-science-scale",
+   "kind": "decor-scale",
    "size": "s",
    "wdh": [
     0.379,
@@ -448112,7 +448046,7 @@
    "kit": "taalei-kit",
    "name": "hanging-scale-chunky",
    "hash": "76f0c538db",
-   "kind": "decor-science-scale",
+   "kind": "decor-scale",
    "size": "s",
    "wdh": [
     0.362,
@@ -448157,7 +448091,7 @@
    "kit": "taalei-kit",
    "name": "hanging-scale-minimal",
    "hash": "52293ef1f1",
-   "kind": "decor-science-scale",
+   "kind": "decor-scale",
    "size": "s",
    "wdh": [
     0.393,
@@ -448201,7 +448135,7 @@
    "kit": "taalei-kit",
    "name": "hanging-scale-wooden",
    "hash": "63a4058ca3",
-   "kind": "decor-science-scale",
+   "kind": "decor-scale",
    "size": "s",
    "wdh": [
     0.389,
@@ -448252,7 +448186,7 @@
    "kit": "taalei-kit",
    "name": "hanging-scale",
    "hash": "4d0f32cea0",
-   "kind": "decor-science-scale",
+   "kind": "decor-scale",
    "size": "s",
    "wdh": [
     0.35,
@@ -448338,7 +448272,7 @@
    "kit": "taalei-kit",
    "name": "hourglass",
    "hash": "740e26468c",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.145,
@@ -448380,7 +448314,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.33,
+   "thickRel": 1.45,
    "lint": [
     {
      "level": "warning",
@@ -449300,7 +449234,7 @@
    "kit": "taalei-kit",
    "name": "mirror-ball",
    "hash": "52d3233a95",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.199,
@@ -449357,7 +449291,7 @@
      }
     }
    ],
-   "thickRel": 2.03,
+   "thickRel": 2.21,
    "lint": [
     {
      "level": "warning",
@@ -450282,7 +450216,7 @@
    "kit": "taalei-kit",
    "name": "ornament",
    "hash": "1d447e5c3a",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.247,
@@ -450315,13 +450249,8 @@
    "tags": [
     "metal-gold"
    ],
-   "thickRel": 0.28,
+   "thickRel": 0.31,
    "lint": [
-    {
-     "level": "warning",
-     "check": "tpu",
-     "text": "tpu 7510 over max 7000 (decor-ornament)"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -453305,7 +453234,7 @@
    "kit": "taalei-kit",
    "name": "sundial-armillary",
    "hash": "4ab9260590",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.534,
@@ -453349,7 +453278,7 @@
    "kit": "taalei-kit",
    "name": "sundial-baluster",
    "hash": "4b89342c71",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.634,
@@ -453393,7 +453322,7 @@
    "kit": "taalei-kit",
    "name": "sundial-luxury",
    "hash": "834fb1abf6",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.818,
@@ -453440,7 +453369,7 @@
    "kit": "taalei-kit",
    "name": "sundial-monument-rough",
    "hash": "73d19ee910",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "l",
    "wdh": [
     2.462,
@@ -453485,7 +453414,7 @@
    "kit": "taalei-kit",
    "name": "sundial-monument",
    "hash": "474f1cde10",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "l",
    "wdh": [
     2.49,
@@ -453532,7 +453461,7 @@
    "kit": "taalei-kit",
    "name": "sundial-obelisk-rough",
    "hash": "621a40838a",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "l",
    "wdh": [
     3.993,
@@ -453575,7 +453504,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 3.993 over max 2.5 (decor-monument-statue)"
+     "text": "longest 3.993 over max 2.5 (decor-statue)"
     },
     {
      "level": "warning",
@@ -453588,7 +453517,7 @@
    "kit": "taalei-kit",
    "name": "sundial-obelisk",
    "hash": "716b33f44a",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "l",
    "wdh": [
     4.001,
@@ -453633,7 +453562,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 4.001 over max 2.5 (decor-monument-statue)"
+     "text": "longest 4.001 over max 2.5 (decor-statue)"
     },
     {
      "level": "warning",
@@ -453646,7 +453575,7 @@
    "kit": "taalei-kit",
    "name": "sundial-slab",
    "hash": "4ffb3186e4",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     1.006,
@@ -453694,7 +453623,7 @@
    "kit": "taalei-kit",
    "name": "sundial-stone-pointer",
    "hash": "0a667585b9",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.817,
@@ -454000,7 +453929,7 @@
    "kit": "taalei-kit",
    "name": "totem-owl-wood",
    "hash": "31b78feb65",
-   "kind": "decor-monument-totem",
+   "kind": "decor-totem",
    "size": "l",
    "wdh": [
     0.37,
@@ -454036,7 +453965,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/totem-owl",
-   "thickRel": 1.96,
+   "thickRel": 2.55,
    "lint": [
     {
      "level": "warning",
@@ -454049,7 +453978,7 @@
    "kit": "taalei-kit",
    "name": "totem-owl",
    "hash": "e687d11274",
-   "kind": "decor-monument-totem",
+   "kind": "decor-totem",
    "size": "l",
    "wdh": [
     0.37,
@@ -454093,7 +454022,7 @@
    ],
    "specialBand": "4,2",
    "variant": "taalei-kit/totem-owl",
-   "thickRel": 1.96,
+   "thickRel": 2.55,
    "lint": [
     {
      "level": "warning",
@@ -454106,7 +454035,7 @@
    "kit": "taalei-kit",
    "name": "totem-raven-wood",
    "hash": "d598d2c842",
-   "kind": "decor-monument-totem",
+   "kind": "decor-totem",
    "size": "l",
    "wdh": [
     1.187,
@@ -454142,7 +454071,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/totem-raven",
-   "thickRel": 0.69,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "warning",
@@ -454155,7 +454084,7 @@
    "kit": "taalei-kit",
    "name": "totem-raven",
    "hash": "c1fd997a02",
-   "kind": "decor-monument-totem",
+   "kind": "decor-totem",
    "size": "l",
    "wdh": [
     1.187,
@@ -454199,7 +454128,7 @@
    ],
    "specialBand": "4,2",
    "variant": "taalei-kit/totem-raven",
-   "thickRel": 0.69,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "warning",
@@ -454212,7 +454141,7 @@
    "kit": "taalei-kit",
    "name": "totem-thunderbird",
    "hash": "aca5f9a521",
-   "kind": "decor-monument-totem",
+   "kind": "decor-totem",
    "size": "l",
    "wdh": [
     1.254,
@@ -454256,7 +454185,7 @@
     "wood-mid"
    ],
    "specialBand": "4,2",
-   "thickRel": 0.67,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "warning",
@@ -454269,7 +454198,7 @@
    "kit": "taalei-kit",
    "name": "totem-wood",
    "hash": "d98a3eb711",
-   "kind": "decor-monument-totem",
+   "kind": "decor-totem",
    "size": "l",
    "wdh": [
     0.933,
@@ -454304,7 +454233,7 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 0.77,
+   "thickRel": 1.01,
    "lint": [
     {
      "level": "warning",
@@ -454673,7 +454602,7 @@
    "kit": "taalei-kit",
    "name": "trophy",
    "hash": "7d11d0cbc5",
-   "kind": "decor-ornament-trophy",
+   "kind": "decor-trophy",
    "size": "s",
    "wdh": [
     0.224,
@@ -454713,7 +454642,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.85
   },
   {
    "kit": "taalei-kit",
@@ -464304,7 +464233,7 @@
    "collection": "wizp-eastern",
    "name": "grave-a",
    "hash": "77f033b316",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "s",
    "wdh": [
     0.332,
@@ -464347,7 +464276,7 @@
    "collection": "wizp-eastern",
    "name": "grave-b",
    "hash": "66056df37d",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "s",
    "wdh": [
     0.35,
@@ -464390,7 +464319,7 @@
    "collection": "wizp-eastern",
    "name": "grave-c",
    "hash": "6c16200c6f",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "s",
    "wdh": [
     0.324,
@@ -464433,7 +464362,7 @@
    "collection": "wizp-eastern",
    "name": "grave-d",
    "hash": "1f707af1d6",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "s",
    "wdh": [
     0.35,
@@ -464624,7 +464553,7 @@
    "collection": "wizp-eastern",
    "name": "graves-a",
    "hash": "d1c7da1af2",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.846,
@@ -464667,7 +464596,7 @@
    "collection": "wizp-eastern",
    "name": "graves-b",
    "hash": "4ccc4333db",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.846,
@@ -466971,7 +466900,7 @@
    "collection": "wizp-eastern",
    "name": "statue-frog",
    "hash": "f535fbb285",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.671,
@@ -467005,14 +466934,14 @@
     "stone-masonry-mid",
     "wizp"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.31
   },
   {
    "kit": "wizp-asia",
    "collection": "wizp-eastern",
    "name": "statue-monk",
    "hash": "7ac4e89b99",
-   "kind": "decor-ornament",
+   "kind": "decor",
    "size": "m",
    "wdh": [
     0.671,
@@ -467046,7 +466975,7 @@
     "stone-masonry-mid",
     "wizp"
    ],
-   "thickRel": 1.69
+   "thickRel": 1.84
   },
   {
    "kit": "wizp-asia",
@@ -469732,7 +469661,7 @@
    "collection": "wizp-grave",
    "name": "statue-mourner",
    "hash": "f68d944d79",
-   "kind": "decor-monument-statue",
+   "kind": "decor-statue",
    "size": "m",
    "wdh": [
     0.4,
@@ -469814,7 +469743,7 @@
    "collection": "wizp-grave",
    "name": "tomb-a",
    "hash": "d5349fc247",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.4,
@@ -469857,7 +469786,7 @@
    "collection": "wizp-grave",
    "name": "tomb-b",
    "hash": "87eb57b571",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.4,
@@ -469900,7 +469829,7 @@
    "collection": "wizp-grave",
    "name": "tomb-obelisk",
    "hash": "fc78d244eb",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.4,
@@ -469943,7 +469872,7 @@
    "collection": "wizp-grave",
    "name": "tombstone-a",
    "hash": "a881401bcd",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.351,
@@ -469986,7 +469915,7 @@
    "collection": "wizp-grave",
    "name": "tombstone-b",
    "hash": "e06b0a2efe",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.483,
@@ -470029,7 +469958,7 @@
    "collection": "wizp-grave",
    "name": "tombstone-c",
    "hash": "a7a5b17a79",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.365,
@@ -470072,7 +470001,7 @@
    "collection": "wizp-grave",
    "name": "tombstone-d",
    "hash": "3157533681",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.411,
@@ -470115,7 +470044,7 @@
    "collection": "wizp-grave",
    "name": "tombstone-e",
    "hash": "65ffa931d9",
-   "kind": "decor-monument-grave",
+   "kind": "decor-grave",
    "size": "m",
    "wdh": [
     0.468,
