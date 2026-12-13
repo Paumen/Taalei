@@ -30146,7 +30146,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 991
+   "count": 1032
   },
   {
    "id": "sweep-sign",
@@ -30357,6 +30357,41 @@
    "type": "kind",
    "description": "Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
    "count": 5
+  },
+  {
+   "id": "sweep-instrument",
+   "name": "Instrument",
+   "type": "kind",
+   "description": "Musical instruments: gong; bells, strings, drums, horns below.",
+   "count": 41
+  },
+  {
+   "id": "sweep-instrument-bell",
+   "name": "Bell",
+   "type": "kind",
+   "description": "bell",
+   "count": 12
+  },
+  {
+   "id": "sweep-instrument-string",
+   "name": "String instrument",
+   "type": "kind",
+   "description": "lute, guitar, mandolin",
+   "count": 11
+  },
+  {
+   "id": "sweep-instrument-drum",
+   "name": "Drum",
+   "type": "kind",
+   "description": "drum, drum kit",
+   "count": 5
+  },
+  {
+   "id": "sweep-instrument-horn",
+   "name": "Horn",
+   "type": "kind",
+   "description": "horn",
+   "count": 4
   },
   {
    "id": "tbd",
@@ -31234,41 +31269,6 @@
    "type": "kind",
    "description": "Tent pitched to sleep in.",
    "count": 13
-  },
-  {
-   "id": "instrument",
-   "name": "Instrument",
-   "type": "kind",
-   "description": "Musical instruments: gong; bells, strings, drums, horns below.",
-   "count": 41
-  },
-  {
-   "id": "instrument-bell",
-   "name": "Bell",
-   "type": "kind",
-   "description": "bell",
-   "count": 12
-  },
-  {
-   "id": "instrument-string",
-   "name": "String instrument",
-   "type": "kind",
-   "description": "lute, guitar, mandolin",
-   "count": 11
-  },
-  {
-   "id": "instrument-drum",
-   "name": "Drum",
-   "type": "kind",
-   "description": "drum, drum kit",
-   "count": 5
-  },
-  {
-   "id": "instrument-horn",
-   "name": "Horn",
-   "type": "kind",
-   "description": "horn",
-   "count": 4
   },
   {
    "id": "pirate",
@@ -32445,13 +32445,13 @@
     "sweep-structure-chimney",
     "sweep-structure-pillar",
     "sweep-stove",
+    "sweep-instrument",
+    "sweep-instrument-horn",
     "building-fixed-cabinet",
     "building-fixed-stove",
     "building-loose-wardrobe",
     "building-loose-rug",
-    "building-loose-locker",
-    "instrument",
-    "instrument-horn"
+    "building-loose-locker"
    ]
   },
   {
@@ -33065,11 +33065,6 @@
   "infra-vehicle-water-boat",
   "infra-vehicle-water-boat-rowboat",
   "infra-vehicle-water-ship",
-  "instrument",
-  "instrument-bell",
-  "instrument-drum",
-  "instrument-horn",
-  "instrument-string",
   "resource-consumable-office",
   "resource-currency",
   "resource-food",
@@ -33168,6 +33163,11 @@
   "resource-toy",
   "resource-toy-console",
   "sweep-gym",
+  "sweep-instrument",
+  "sweep-instrument-bell",
+  "sweep-instrument-drum",
+  "sweep-instrument-horn",
+  "sweep-instrument-string",
   "sweep-sign",
   "sweep-sign-floor",
   "sweep-sign-lettering",
@@ -35780,36 +35780,6 @@
    "longest.max": 7.5,
    "tpu.max": 10000
   },
-  "instrument": {
-   "high.max": 8,
-   "longest.min": 0.35,
-   "longest.max": 1.6,
-   "tpu.max": 5000
-  },
-  "instrument-bell": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
-  "instrument-drum": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 1,
-   "tpu.max": 5000
-  },
-  "instrument-horn": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.5,
-   "tpu.max": 5000
-  },
-  "instrument-string": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.6,
-   "tpu.max": 5000
-  },
   "resource-consumable-care": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -36481,6 +36451,36 @@
    "longest.min": 0.15,
    "longest.max": 0.7,
    "tpu.max": 10000
+  },
+  "sweep-instrument": {
+   "high.max": 8,
+   "longest.min": 0.35,
+   "longest.max": 1.6,
+   "tpu.max": 5000
+  },
+  "sweep-instrument-bell": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
+  "sweep-instrument-drum": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 1,
+   "tpu.max": 5000
+  },
+  "sweep-instrument-horn": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.5,
+   "tpu.max": 5000
+  },
+  "sweep-instrument-string": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.6,
+   "tpu.max": 5000
   },
   "sweep-sign": {
    "high.max": 8,
@@ -37766,6 +37766,36 @@
    "longest.max": 0.9,
    "tpu.max": 10000
   },
+  "sweep-instrument scale-small": {
+   "high.max": 8,
+   "longest.min": 0.175,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
+  "sweep-instrument-bell scale-small": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 0.4,
+   "tpu.max": 5000
+  },
+  "sweep-instrument-string scale-small": {
+   "high.max": 8,
+   "longest.min": 0.225,
+   "longest.max": 0.3,
+   "tpu.max": 5000
+  },
+  "sweep-instrument-drum scale-small": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.5,
+   "tpu.max": 5000
+  },
+  "sweep-instrument-horn scale-small": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.35,
+   "tpu.max": 5000
+  },
   "building-fixed-cabinet scale-small": {
    "high.max": 8,
    "longest.min": 0.25,
@@ -37824,36 +37854,6 @@
    "high.max": 8,
    "longest.min": 1.6,
    "longest.max": 2.4,
-   "tpu.max": 5000
-  },
-  "instrument scale-small": {
-   "high.max": 8,
-   "longest.min": 0.175,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
-  "instrument-bell scale-small": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.4,
-   "tpu.max": 5000
-  },
-  "instrument-string scale-small": {
-   "high.max": 8,
-   "longest.min": 0.225,
-   "longest.max": 0.3,
-   "tpu.max": 5000
-  },
-  "instrument-drum scale-small": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.5,
-   "tpu.max": 5000
-  },
-  "instrument-horn scale-small": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.35,
    "tpu.max": 5000
   }
  },
@@ -37952,7 +37952,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.34,
+   "thickRel": 2.32,
    "lint": [
     {
      "level": "warning",
@@ -38239,7 +38239,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.91,
+   "thickRel": 1.89,
    "lint": [
     {
      "level": "error",
@@ -38597,7 +38597,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.54,
+   "thickRel": 2.52,
    "lint": [
     {
      "level": "warning",
@@ -40283,7 +40283,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.92,
+   "thickRel": 0.91,
    "lint": [
     {
      "level": "warning",
@@ -53646,7 +53646,7 @@
     "mab",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.15,
+   "thickRel": 1.14,
    "lint": [
     {
      "level": "warning",
@@ -60388,7 +60388,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.74,
+   "thickRel": 1.73,
    "lint": [
     {
      "level": "error",
@@ -89721,7 +89721,7 @@
    "collection": "fs-modular",
    "name": "bell-a",
    "hash": "73ead3182d",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "m",
    "wdh": [
     0.504,
@@ -98143,7 +98143,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.07,
+   "thickRel": 1.06,
    "lint": [
     {
      "level": "warning",
@@ -102972,7 +102972,7 @@
     "ka_ching"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.89,
+   "thickRel": 1.88,
    "lint": [
     {
      "level": "warning",
@@ -103026,7 +103026,7 @@
     "tba"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.88,
+   "thickRel": 1.87,
    "lint": [
     {
      "level": "warning",
@@ -147152,7 +147152,7 @@
     "special-food"
    ],
    "variant": "kay-food/pot-a-stew",
-   "thickRel": 1.62,
+   "thickRel": 1.61,
    "lint": [
     {
      "level": "warning",
@@ -147289,7 +147289,7 @@
     "special-food"
    ],
    "variant": "kay-food/pot-a-stew",
-   "thickRel": 1.62,
+   "thickRel": 1.61,
    "lint": [
     {
      "level": "warning",
@@ -161250,7 +161250,7 @@
    "kit": "kay-holiday",
    "name": "bell-banded",
    "hash": "0014bb33c5",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "s",
    "wdh": [
     0.242,
@@ -161294,7 +161294,7 @@
    "kit": "kay-holiday",
    "name": "bell-decorated",
    "hash": "6ea50e4d0e",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "s",
    "wdh": [
     0.242,
@@ -161340,7 +161340,7 @@
    "kit": "kay-holiday",
    "name": "bell",
    "hash": "fff3670ffd",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "s",
    "wdh": [
     0.242,
@@ -166506,7 +166506,7 @@
    "kit": "kay-mixed",
    "name": "guitar-a",
    "hash": "2e73c219a0",
-   "kind": "instrument-string",
+   "kind": "sweep-instrument-string",
    "size": "m",
    "wdh": [
     0.254,
@@ -166574,7 +166574,7 @@
    "kit": "kay-mixed",
    "name": "guitar-b",
    "hash": "cdc3899690",
-   "kind": "instrument-string",
+   "kind": "sweep-instrument-string",
    "size": "m",
    "wdh": [
     0.254,
@@ -166642,7 +166642,7 @@
    "kit": "kay-mixed",
    "name": "guitarcase",
    "hash": "34a9d12a93",
-   "kind": "instrument-string",
+   "kind": "sweep-instrument-string",
    "size": "s",
    "wdh": [
     0.214,
@@ -167934,7 +167934,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 2.37
+   "thickRel": 2.35
   },
   {
    "kit": "kay-platformer",
@@ -182421,7 +182421,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.55,
+   "thickRel": 1.54,
    "lint": [
     {
      "level": "error",
@@ -202467,7 +202467,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.49,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "warning",
@@ -220356,7 +220356,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.33
+   "thickRel": 2.31
   },
   {
    "kit": "ken-market",
@@ -221180,7 +221180,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.51
+   "thickRel": 1.5
   },
   {
    "kit": "ken-market",
@@ -234416,7 +234416,7 @@
    ],
    "variant": "ken-racing/banner-tower-red",
    "recolourOf": "ken-racing/banner-tower-red",
-   "thickRel": 1.18,
+   "thickRel": 1.17,
    "lint": [
     {
      "level": "error",
@@ -234472,7 +234472,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/banner-tower-red",
-   "thickRel": 1.18,
+   "thickRel": 1.17,
    "lint": [
     {
      "level": "warning",
@@ -234710,7 +234710,7 @@
     "wood-light"
    ],
    "variant": "ken-racing/billboard",
-   "thickRel": 1.13
+   "thickRel": 1.12
   },
   {
    "kit": "ken-racing",
@@ -237417,7 +237417,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 0.74
+   "thickRel": 0.73
   },
   {
    "kit": "ken-roads",
@@ -237468,7 +237468,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 0.5
+   "thickRel": 0.49
   },
   {
    "kit": "ken-roads",
@@ -237516,7 +237516,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.57
+   "thickRel": 0.56
   },
   {
    "kit": "ken-roads",
@@ -237612,7 +237612,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.47
+   "thickRel": 0.46
   },
   {
    "kit": "ken-roads",
@@ -271303,7 +271303,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.86
   },
   {
    "kit": "lpa-construction",
@@ -271349,7 +271349,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/work-light-a",
-   "thickRel": 1.26
+   "thickRel": 1.25
   },
   {
    "kit": "lpa-construction",
@@ -271395,7 +271395,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/work-light-a",
-   "thickRel": 0.78
+   "thickRel": 0.77
   },
   {
    "kit": "lpa-desert",
@@ -278811,7 +278811,7 @@
    "kit": "lpa-weapons",
    "name": "mandolin",
    "hash": "201da8ca7f",
-   "kind": "instrument-string",
+   "kind": "sweep-instrument-string",
    "size": "s",
    "wdh": [
     0.151,
@@ -283026,7 +283026,7 @@
     "lpa",
     "wood-light"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.19
   },
   {
    "kit": "lpa-west",
@@ -286594,7 +286594,7 @@
    "kit": "m3-base",
    "name": "acoustic-guitar",
    "hash": "2d4778fa99",
-   "kind": "instrument-string",
+   "kind": "sweep-instrument-string",
    "size": "m",
    "wdh": [
     0.276,
@@ -288041,7 +288041,7 @@
    "kit": "m3-base",
    "name": "bell-01",
    "hash": "9f143f2b8d",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "s",
    "wdh": [
     0.207,
@@ -289035,7 +289035,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.9
+   "thickRel": 2.88
   },
   {
    "kit": "m3-base",
@@ -290775,7 +290775,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 2.39
+   "thickRel": 2.37
   },
   {
    "kit": "m3-base",
@@ -294138,7 +294138,7 @@
     "metal-iron-dark"
    ],
    "variant": "m3-base/cycle-mid-stand",
-   "thickRel": 0.62
+   "thickRel": 0.61
   },
   {
    "kit": "m3-base",
@@ -294178,7 +294178,7 @@
     "metal-iron-dark"
    ],
    "variant": "m3-base/cycle-mid-stand",
-   "thickRel": 0.56
+   "thickRel": 0.55
   },
   {
    "kit": "m3-base",
@@ -295183,7 +295183,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.08
+   "thickRel": 2.06
   },
   {
    "kit": "m3-base",
@@ -296014,7 +296014,7 @@
    "kit": "m3-base",
    "name": "drum-stick",
    "hash": "af4ac47316",
-   "kind": "instrument-drum",
+   "kind": "sweep-instrument-drum",
    "size": "s",
    "wdh": [
     0.409,
@@ -296279,7 +296279,7 @@
    "kit": "m3-base",
    "name": "electric-guitar",
    "hash": "bac49081d1",
-   "kind": "instrument-string",
+   "kind": "sweep-instrument-string",
    "size": "m",
    "wdh": [
     0.205,
@@ -297009,7 +297009,7 @@
    "kit": "m3-base",
    "name": "fire-alarm-bell",
    "hash": "211e318f9c",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "s",
    "wdh": [
     0.31,
@@ -298519,7 +298519,7 @@
    "kit": "m3-base",
    "name": "fretboard",
    "hash": "03cec3bd74",
-   "kind": "instrument-string",
+   "kind": "sweep-instrument-string",
    "size": "m",
    "wdh": [
     0.116,
@@ -299538,7 +299538,7 @@
    "kit": "m3-base",
    "name": "glockenspiel",
    "hash": "2529c4fb18",
-   "kind": "instrument",
+   "kind": "sweep-instrument",
    "size": "s",
    "wdh": [
     0.367,
@@ -300503,7 +300503,7 @@
    "kit": "m3-base",
    "name": "guitar-stand",
    "hash": "00ad472ccb",
-   "kind": "instrument",
+   "kind": "sweep-instrument",
    "size": "m",
    "wdh": [
     0.403,
@@ -300547,7 +300547,7 @@
    "kit": "m3-base",
    "name": "guitar-wall-hanger-01",
    "hash": "26fe3c2db4",
-   "kind": "instrument",
+   "kind": "sweep-instrument",
    "size": "s",
    "wdh": [
     0.19,
@@ -300591,7 +300591,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.3 under min 0.35 (instrument)"
+     "text": "longest 0.3 under min 0.35 (sweep-instrument)"
     }
    ]
   },
@@ -300599,7 +300599,7 @@
    "kit": "m3-base",
    "name": "guitar-wall-hanger-02",
    "hash": "6348224d55",
-   "kind": "instrument",
+   "kind": "sweep-instrument",
    "size": "s",
    "wdh": [
     0.182,
@@ -300643,7 +300643,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.3 under min 0.35 (instrument)"
+     "text": "longest 0.3 under min 0.35 (sweep-instrument)"
     }
    ]
   },
@@ -300933,7 +300933,7 @@
    "kit": "m3-base",
    "name": "hand-bell",
    "hash": "9f07414e29",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "s",
    "wdh": [
     0.163,
@@ -301784,7 +301784,7 @@
    "kit": "m3-base",
    "name": "honk-honk-horn",
    "hash": "74495fdf1a",
-   "kind": "instrument-horn",
+   "kind": "sweep-instrument-horn",
    "size": "s",
    "wdh": [
     0.353,
@@ -301827,7 +301827,7 @@
    "kit": "m3-base",
    "name": "horn",
    "hash": "112dac1bc5",
-   "kind": "instrument-horn",
+   "kind": "sweep-instrument-horn",
    "size": "s",
    "wdh": [
     0.446,
@@ -307780,7 +307780,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/mortar-and-pestle-01",
-   "thickRel": 0.92,
+   "thickRel": 0.91,
    "lint": [
     {
      "level": "warning",
@@ -311673,7 +311673,7 @@
    "kit": "m3-base",
    "name": "piano",
    "hash": "5c6bfac2fc",
-   "kind": "instrument",
+   "kind": "sweep-instrument",
    "size": "m",
    "wdh": [
     0.762,
@@ -312281,7 +312281,7 @@
    "kit": "m3-base",
    "name": "plectrum",
    "hash": "cc8f35f781",
-   "kind": "instrument-string",
+   "kind": "sweep-instrument-string",
    "size": "s",
    "wdh": [
     0.158,
@@ -315860,7 +315860,7 @@
     "plastic",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.7
   },
   {
    "kit": "m3-base",
@@ -316434,7 +316434,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.72,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "warning",
@@ -316717,7 +316717,7 @@
    "kit": "m3-base",
    "name": "service-bell",
    "hash": "83b0c002ad",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "s",
    "wdh": [
     0.211,
@@ -318770,7 +318770,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.86
   },
   {
    "kit": "m3-base",
@@ -322862,7 +322862,7 @@
    "kit": "m3-base",
    "name": "vintage-horn",
    "hash": "d84828fecf",
-   "kind": "instrument-horn",
+   "kind": "sweep-instrument-horn",
    "size": "s",
    "wdh": [
     0.404,
@@ -323068,7 +323068,7 @@
    "kit": "m3-base",
    "name": "violin-bow",
    "hash": "223d1d457d",
-   "kind": "instrument-string",
+   "kind": "sweep-instrument-string",
    "size": "m",
    "wdh": [
     0.016,
@@ -334486,7 +334486,7 @@
    "kit": "pm-store",
    "name": "bell-frame",
    "hash": "e1a9928e47",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "m",
    "wdh": [
     0.819,
@@ -334531,7 +334531,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.819 over max 0.8 (instrument-bell)"
+     "text": "longest 0.819 over max 0.8 (sweep-instrument-bell)"
     },
     {
      "level": "warning",
@@ -334544,7 +334544,7 @@
    "kit": "pm-store",
    "name": "bell",
    "hash": "0d12f2c689",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "s",
    "wdh": [
     0.2,
@@ -338306,7 +338306,7 @@
     "metal-iron-mid",
     "wood-light"
    ],
-   "thickRel": 0.65,
+   "thickRel": 0.64,
    "lint": [
     {
      "level": "error",
@@ -340406,7 +340406,7 @@
    "kit": "quat-apocalypse",
    "name": "guitar",
    "hash": "343c980f83",
-   "kind": "instrument-string",
+   "kind": "sweep-instrument-string",
    "size": "m",
    "wdh": [
     0.227,
@@ -342094,7 +342094,7 @@
     "storeys-4",
     "style-modern"
    ],
-   "thickRel": 1.75,
+   "thickRel": 1.74,
    "lint": [
     {
      "level": "error",
@@ -344004,7 +344004,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 1.29,
+   "thickRel": 1.28,
    "lint": [
     {
      "level": "warning",
@@ -361286,7 +361286,7 @@
    "collection": "quat-medieval",
    "name": "bell",
    "hash": "6a2b6512c1",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "m",
    "wdh": [
     0.69,
@@ -364119,7 +364119,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.62
+   "thickRel": 1.61
   },
   {
    "kit": "quat-megakit",
@@ -370376,7 +370376,7 @@
    "kit": "quat-pirate",
    "name": "lute",
    "hash": "e4a7efa798",
-   "kind": "instrument-string",
+   "kind": "sweep-instrument-string",
    "size": "m",
    "wdh": [
     0.191,
@@ -390237,7 +390237,7 @@
     "hop-settle"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.86,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "error",
@@ -390292,7 +390292,7 @@
     "qua"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.86,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "error",
@@ -401932,7 +401932,7 @@
    "kit": "rgp-asia",
    "name": "drum",
    "hash": "9260d8f173",
-   "kind": "instrument-drum",
+   "kind": "sweep-instrument-drum",
    "size": "m",
    "wdh": [
     0.603,
@@ -402698,7 +402698,7 @@
    "kit": "rgp-asia",
    "name": "gong",
    "hash": "aafd44a88c",
-   "kind": "instrument",
+   "kind": "sweep-instrument",
    "size": "m",
    "wdh": [
     0.953,
@@ -415657,7 +415657,7 @@
     "sailing",
     "wood-dark"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.02
   },
   {
    "kit": "rgp-props",
@@ -418454,7 +418454,7 @@
    "collection": "rgp",
    "name": "war-horn",
    "hash": "f9238b2d20",
-   "kind": "instrument-horn",
+   "kind": "sweep-instrument-horn",
    "size": "s",
    "wdh": [
     0.148,
@@ -422275,7 +422275,7 @@
     "sq"
    ],
    "variant": "sq-bowling/bowling-pin",
-   "thickRel": 2.97,
+   "thickRel": 2.95,
    "lint": [
     {
      "level": "warning",
@@ -423332,7 +423332,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 2.59
+   "thickRel": 2.57
   },
   {
    "kit": "sq-carwash",
@@ -424961,7 +424961,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.21
   },
   {
    "kit": "sq-gym",
@@ -425006,7 +425006,7 @@
     "sq",
     "textile-cloth-dark"
    ],
-   "thickRel": 3.37
+   "thickRel": 3.35
   },
   {
    "kit": "sq-gym",
@@ -425212,7 +425212,7 @@
     "metal-iron-dark",
     "sq"
    ],
-   "thickRel": 0.83,
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "warning",
@@ -426418,7 +426418,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.09,
+   "thickRel": 1.08,
    "lint": [
     {
      "level": "warning",
@@ -427416,7 +427416,7 @@
    "collection": "sq-props",
    "name": "drum-kit",
    "hash": "d89ea36e15",
-   "kind": "instrument-drum",
+   "kind": "sweep-instrument-drum",
    "size": "m",
    "wdh": [
     0.771,
@@ -440127,7 +440127,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.43,
+   "thickRel": 1.42,
    "lint": [
     {
      "level": "warning",
@@ -441547,7 +441547,7 @@
     "sty",
     "tba"
    ],
-   "thickRel": 1.32,
+   "thickRel": 1.31,
    "lint": [
     {
      "level": "warning",
@@ -443616,7 +443616,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.1,
+   "thickRel": 1.09,
    "lint": [
     {
      "level": "warning",
@@ -446904,7 +446904,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.86
   },
   {
    "kit": "taalei-kit",
@@ -449006,7 +449006,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.86,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "warning",
@@ -450371,7 +450371,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/phone-booth",
-   "thickRel": 1.24,
+   "thickRel": 1.23,
    "lint": [
     {
      "level": "warning",
@@ -450433,7 +450433,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/phone-booth",
-   "thickRel": 2.84,
+   "thickRel": 2.82,
    "lint": [
     {
      "level": "error",
@@ -450499,7 +450499,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/phone-booth",
-   "thickRel": 2.73,
+   "thickRel": 2.71,
    "lint": [
     {
      "level": "warning",
@@ -450594,7 +450594,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 3.64
+   "thickRel": 3.62
   },
   {
    "kit": "taalei-kit",
@@ -451501,7 +451501,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.49,
+   "thickRel": 1.48,
    "lint": [
     {
      "level": "warning",
@@ -451554,7 +451554,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.49,
+   "thickRel": 1.48,
    "lint": [
     {
      "level": "warning",
@@ -451608,7 +451608,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.53,
+   "thickRel": 1.51,
    "lint": [
     {
      "level": "error",
@@ -462368,7 +462368,7 @@
    "kit": "western",
    "name": "piano",
    "hash": "7b46f6bfb2",
-   "kind": "instrument",
+   "kind": "sweep-instrument",
    "size": "m",
    "wdh": [
     0.688,
@@ -463157,7 +463157,7 @@
    "collection": "wizp-eastern",
    "name": "bell-loose",
    "hash": "ff72d60ae1",
-   "kind": "instrument-bell",
+   "kind": "sweep-instrument-bell",
    "size": "m",
    "wdh": [
     0.474,
@@ -463198,7 +463198,7 @@
    "collection": "wizp-eastern",
    "name": "bell",
    "hash": "db436fc7a4",
-   "kind": "instrument",
+   "kind": "sweep-instrument",
    "size": "m",
    "wdh": [
     1.467,
@@ -463585,7 +463585,7 @@
    "collection": "wizp-eastern",
    "name": "drum-loose",
    "hash": "c8354df7a2",
-   "kind": "instrument-drum",
+   "kind": "sweep-instrument-drum",
    "size": "m",
    "wdh": [
     0.84,
@@ -463637,7 +463637,7 @@
    "collection": "wizp-eastern",
    "name": "drum",
    "hash": "04aad547be",
-   "kind": "instrument-drum",
+   "kind": "sweep-instrument-drum",
    "size": "m",
    "wdh": [
     0.84,
@@ -464189,7 +464189,7 @@
    "collection": "wizp-eastern",
    "name": "gong",
    "hash": "0caa5f81aa",
-   "kind": "instrument",
+   "kind": "sweep-instrument",
    "size": "m",
    "wdh": [
     1.467,

@@ -6212,6 +6212,68 @@
       "log burner",
       "barbecue"
      ]
+    },
+    {
+     "id": "sweep-instrument",
+     "longest.min": 0.35,
+     "longest.max": 1.6,
+     "scale": {
+      "small": 0.5
+     },
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "nouns": [
+      "gong"
+     ],
+     "children": [
+      {
+       "id": "sweep-instrument-bell",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "has": [
+        [
+         "metal-copper",
+         "metal-gold"
+        ]
+       ],
+       "nouns": [
+        "bell"
+       ]
+      },
+      {
+       "id": "sweep-instrument-string",
+       "longest.min": 0.45,
+       "longest.max": 0.6,
+       "nouns": [
+        "lute",
+        "guitar",
+        "mandolin"
+       ]
+      },
+      {
+       "id": "sweep-instrument-drum",
+       "longest.min": 0.4,
+       "longest.max": 1,
+       "nouns": [
+        "drum",
+        "drum kit"
+       ]
+      },
+      {
+       "id": "sweep-instrument-horn",
+       "longest.min": 0.3,
+       "longest.max": 0.5,
+       "nouns": [
+        "horn"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.2,
+         "longest.max": 0.35
+        }
+       }
+      }
+     ]
     }
    ]
   },
@@ -7748,68 +7810,6 @@
        ]
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "instrument",
-   "longest.min": 0.35,
-   "longest.max": 1.6,
-   "scale": {
-    "small": 0.5
-   },
-   "thin.min": 0.005,
-   "tpu.max": 5000,
-   "nouns": [
-    "gong"
-   ],
-   "children": [
-    {
-     "id": "instrument-bell",
-     "longest.min": 0.2,
-     "longest.max": 0.8,
-     "has": [
-      [
-       "metal-copper",
-       "metal-gold"
-      ]
-     ],
-     "nouns": [
-      "bell"
-     ]
-    },
-    {
-     "id": "instrument-string",
-     "longest.min": 0.45,
-     "longest.max": 0.6,
-     "nouns": [
-      "lute",
-      "guitar",
-      "mandolin"
-     ]
-    },
-    {
-     "id": "instrument-drum",
-     "longest.min": 0.4,
-     "longest.max": 1,
-     "nouns": [
-      "drum",
-      "drum kit"
-     ]
-    },
-    {
-     "id": "instrument-horn",
-     "longest.min": 0.3,
-     "longest.max": 0.5,
-     "nouns": [
-      "horn"
-     ],
-     "scale": {
-      "small": {
-       "longest.min": 0.2,
-       "longest.max": 0.35
-      }
-     }
     }
    ]
   }
