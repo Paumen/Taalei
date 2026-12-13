@@ -17,8 +17,8 @@
   { "id": "G27", "when": "minTube>0", "field": "minTube", "assert": "min", "value": "thinneed" },
   { "id": "G27", "when": "minWall>0", "field": "minWall", "assert": "min", "value": 0.005 },
   { "id": "G27", "when": "minWall>=0.005", "field": "minWall", "assert": "min", "value": "thinneed", "level": "warning" },
-  { "id": "G34", "when": "kind:container-tableware-drinkware-glass | kind:container-tableware-drinkware-cup", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.01, "level": "warning" },
-  { "id": "G34", "when": "kind:container-tableware-drinkware-stemware", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.013, "level": "warning" },
-  { "id": "G34", "when": "kind:container-tableware-drinkware-goblet", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.016, "level": "warning" }
+  { "id": "G34", "when": "kind:container-drinkware-glass | kind:container-drinkware-cup", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.01, "level": "warning" },
+  { "id": "G34", "when": "kind:container-drinkware-stemware", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.013, "level": "warning" },
+  { "id": "G34", "when": "kind:container-drinkware-goblet", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.016, "level": "warning" }
  ]
 }

@@ -244,8 +244,8 @@ Parts, nouns and groups the catalogue does not record. Checked by eye.
 | id | when | subject | assert | value |
 |---|---|---|---|---|
 | `M10` | `kind:container-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
-| `M12` | `kind:container-tableware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
-| `M13` | `kind:container-tableware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
+| `M12` | `kind:container-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M13` | `kind:container-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
 | `M15` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field` | `part:handle` | is | `wood:`, `textile-cloth:` |
 | `M16` | `kind:actor-held-weapon` | `part:strap` | is | `textile-cloth:`, `leather` |
 | `M17` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field \| kind:actor-held-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |

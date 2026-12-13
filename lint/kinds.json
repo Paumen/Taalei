@@ -2159,7 +2159,11 @@
         "digger bucket",
         "propeller",
         "ship wheel",
-        "helm"
+        "helm",
+        "robot arm",
+        "crane (factory)",
+        "piston",
+        "hopper"
        ],
        "children": [
         {
@@ -2189,18 +2193,6 @@
           "brace",
           "strut",
           "support beam"
-         ]
-        },
-        {
-         "id": "resource-material-component-factory",
-         "longest.min": 0.5,
-         "longest.max": 3,
-         "tpu.max": 5000,
-         "nouns": [
-          "robot arm",
-          "crane (factory)",
-          "piston",
-          "hopper"
          ]
         },
         {
@@ -2655,7 +2647,9 @@
    "longest.max": 0.3,
    "tpu.max": 10000,
    "nouns": [
-    "bin"
+    "bin",
+    "mortar and pestle",
+    "cookie cutter"
    ],
    "children": [
     {
@@ -3237,324 +3231,6 @@
      ]
     },
     {
-     "id": "container-tableware",
-     "mat.metal": [
-      "metal-steel",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "longest.min": 0.2,
-     "longest.max": 0.4,
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "ivory",
-      "terracotta"
-     ],
-     "children": [
-      {
-       "id": "container-tableware-plate",
-       "longest.min": 0.2,
-       "longest.max": 0.3,
-       "has": [
-        [
-         "ceramic",
-         "metal-iron-mid",
-         "metal-iron-dark",
-         "metal-steel",
-         "wood",
-         "bark"
-        ]
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.1,
-         "longest.max": 0.2
-        }
-       },
-       "nouns": [
-        "plate",
-        "dish",
-        "saucer"
-       ],
-       "thin.min": 0.005
-      },
-      {
-       "id": "container-tableware-bowl",
-       "high.min": 0.05,
-       "high.max": 0.15,
-       "has": [
-        [
-         "ceramic",
-         "metal-iron-mid",
-         "metal-iron-dark",
-         "metal-steel",
-         "wood",
-         "bark"
-        ]
-       ],
-       "nouns": [
-        "bowl"
-       ],
-       "thin.min": 0.005
-      },
-      {
-       "id": "container-tableware-condiment",
-       "longest.min": 0.1,
-       "longest.max": 0.15,
-       "scale": {
-        "big": {
-         "longest.min": 0.2,
-         "longest.max": 0.35
-        }
-       },
-       "nouns": [
-        "salt shaker",
-        "pepper shaker",
-        "pepper mill",
-        "pepper grinder",
-        "shaker"
-       ]
-      },
-      {
-       "id": "container-tableware-serving",
-       "longest.min": 0.35,
-       "longest.max": 0.6,
-       "children": [
-        {
-         "id": "container-tableware-serving-tray",
-         "longest.min": 0.25,
-         "longest.max": 0.45,
-         "thin.min": 0.005,
-         "nouns": [
-          "tray",
-          "platter",
-          "tea tray"
-         ]
-        },
-        {
-         "id": "container-tableware-serving-stand",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "nouns": [
-          "pastry stand",
-          "cake stand",
-          "tiered stand"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "container-tableware-drinkware",
-       "longest.min": 0.1,
-       "longest.max": 0.3,
-       "band.wood": [
-        "camel",
-        "chestnut"
-       ],
-       "children": [
-        {
-         "id": "container-tableware-drinkware-mug",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "thin.min": 0.005,
-         "has": [
-          [
-           "wood",
-           "bark",
-           "ceramic"
-          ]
-         ],
-         "nouns": [
-          "mug"
-         ]
-        },
-        {
-         "id": "container-tableware-drinkware-goblet",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "thin.min": 0.005,
-         "scale": {
-          "big": 2
-         },
-         "nouns": [
-          "goblet",
-          "chalice"
-         ]
-        },
-        {
-         "id": "container-tableware-drinkware-tankard",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "has": [
-          [
-           "wood",
-           "bark",
-           "metal"
-          ]
-         ],
-         "nouns": [
-          "tankard",
-          "stein",
-          "ale mug",
-          "flagon"
-         ]
-        },
-        {
-         "id": "container-tableware-drinkware-cup",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "thin.min": 0.005,
-         "nouns": [
-          "cup",
-          "teacup",
-          "demitasse"
-         ]
-        },
-        {
-         "id": "container-tableware-drinkware-glass",
-         "longest.min": 0.1,
-         "longest.max": 0.2,
-         "nouns": [
-          "glass",
-          "drinking glass",
-          "beer glass",
-          "shot glass",
-          "milk glass"
-         ],
-         "thin.min": 0.005
-        },
-        {
-         "id": "container-tableware-drinkware-takeaway",
-         "longest.min": 0.2,
-         "longest.max": 0.25,
-         "thin.min": 0.005,
-         "nouns": [
-          "takeaway cup",
-          "to-go cup",
-          "soda cup",
-          "frappe",
-          "iced coffee"
-         ]
-        },
-        {
-         "id": "container-tableware-drinkware-stemware",
-         "longest.min": 0.1,
-         "longest.max": 0.25,
-         "thin.min": 0.005,
-         "nouns": [
-          "wine glass",
-          "champagne glass",
-          "cocktail glass",
-          "cognac glass"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "container-cookware",
-     "longest.min": 0.15,
-     "longest.max": 0.35,
-     "band.ceramic": [
-      "terracotta",
-      "sienna"
-     ],
-     "tpu.max": 5000,
-     "nouns": [
-      "mortar and pestle",
-      "cookie cutter"
-     ],
-     "children": [
-      {
-       "id": "container-cookware-kettle",
-       "longest.min": 0.25,
-       "longest.max": 0.35,
-       "thin.min": 0.005,
-       "nouns": [
-        "kettle",
-        "teapot"
-       ]
-      },
-      {
-       "id": "container-cookware-board",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "nouns": [
-        "cutting board",
-        "chopping board",
-        "charcuterie board"
-       ]
-      },
-      {
-       "id": "container-cookware-block",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "nouns": [
-        "knife block",
-        "knife rack"
-       ]
-      },
-      {
-       "id": "container-cookware-pan",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "scale": {
-        "big": 2
-       },
-       "nouns": [
-        "pan"
-       ],
-       "children": [
-        {
-         "id": "container-cookware-pan-frying",
-         "longest.min": 0.35,
-         "longest.max": 0.5,
-         "nouns": [
-          "frying pan",
-          "skillet"
-         ]
-        },
-        {
-         "id": "container-cookware-pan-sauce",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "nouns": [
-          "saucepan",
-          "sauce pan"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "container-cookware-cookpot",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "band.ceramic": [
-        "terracotta"
-       ],
-       "nouns": [
-        "cookpot",
-        "cooking pot",
-        "crockpot"
-       ],
-       "children": [
-        {
-         "id": "container-cookware-cookpot-cauldron",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "nouns": [
-          "cauldron"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "container-packaging",
      "longest.min": 0.1,
      "longest.max": 0.25,
@@ -3630,6 +3306,362 @@
         "present",
         "gift",
         "gift box"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-plate",
+     "longest.min": 0.2,
+     "longest.max": 0.3,
+     "has": [
+      [
+       "ceramic",
+       "metal-iron-mid",
+       "metal-iron-dark",
+       "metal-steel",
+       "wood",
+       "bark"
+      ]
+     ],
+     "scale": {
+      "small": {
+       "longest.min": 0.1,
+       "longest.max": 0.2
+      }
+     },
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "nouns": [
+      "plate",
+      "dish",
+      "saucer"
+     ]
+    },
+    {
+     "id": "container-bowl",
+     "high.min": 0.05,
+     "high.max": 0.15,
+     "has": [
+      [
+       "ceramic",
+       "metal-iron-mid",
+       "metal-iron-dark",
+       "metal-steel",
+       "wood",
+       "bark"
+      ]
+     ],
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "nouns": [
+      "bowl"
+     ]
+    },
+    {
+     "id": "container-condiment",
+     "longest.min": 0.1,
+     "longest.max": 0.15,
+     "scale": {
+      "big": {
+       "longest.min": 0.2,
+       "longest.max": 0.35
+      }
+     },
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "nouns": [
+      "salt shaker",
+      "pepper shaker",
+      "pepper mill",
+      "pepper grinder",
+      "shaker"
+     ]
+    },
+    {
+     "id": "container-serving",
+     "longest.min": 0.35,
+     "longest.max": 0.6,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "children": [
+      {
+       "id": "container-serving-tray",
+       "longest.min": 0.25,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "nouns": [
+        "tray",
+        "platter",
+        "tea tray"
+       ]
+      },
+      {
+       "id": "container-serving-stand",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "nouns": [
+        "pastry stand",
+        "cake stand",
+        "tiered stand"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-drinkware",
+     "longest.min": 0.1,
+     "longest.max": 0.3,
+     "band.wood": [
+      "camel",
+      "chestnut"
+     ],
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "children": [
+      {
+       "id": "container-drinkware-mug",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "thin.min": 0.005,
+       "has": [
+        [
+         "wood",
+         "bark",
+         "ceramic"
+        ]
+       ],
+       "nouns": [
+        "mug"
+       ]
+      },
+      {
+       "id": "container-drinkware-goblet",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "thin.min": 0.005,
+       "scale": {
+        "big": 2
+       },
+       "nouns": [
+        "goblet",
+        "chalice"
+       ]
+      },
+      {
+       "id": "container-drinkware-tankard",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "has": [
+        [
+         "wood",
+         "bark",
+         "metal"
+        ]
+       ],
+       "nouns": [
+        "tankard",
+        "stein",
+        "ale mug",
+        "flagon"
+       ]
+      },
+      {
+       "id": "container-drinkware-cup",
+       "longest.min": 0.1,
+       "longest.max": 0.15,
+       "thin.min": 0.005,
+       "nouns": [
+        "cup",
+        "teacup",
+        "demitasse"
+       ]
+      },
+      {
+       "id": "container-drinkware-glass",
+       "longest.min": 0.1,
+       "longest.max": 0.2,
+       "nouns": [
+        "glass",
+        "drinking glass",
+        "beer glass",
+        "shot glass",
+        "milk glass"
+       ],
+       "thin.min": 0.005
+      },
+      {
+       "id": "container-drinkware-takeaway",
+       "longest.min": 0.2,
+       "longest.max": 0.25,
+       "thin.min": 0.005,
+       "nouns": [
+        "takeaway cup",
+        "to-go cup",
+        "soda cup",
+        "frappe",
+        "iced coffee"
+       ]
+      },
+      {
+       "id": "container-drinkware-stemware",
+       "longest.min": 0.1,
+       "longest.max": 0.25,
+       "thin.min": 0.005,
+       "nouns": [
+        "wine glass",
+        "champagne glass",
+        "cocktail glass",
+        "cognac glass"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-kettle",
+     "longest.min": 0.25,
+     "longest.max": 0.35,
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "nouns": [
+      "kettle",
+      "teapot"
+     ]
+    },
+    {
+     "id": "container-board",
+     "longest.min": 0.2,
+     "longest.max": 0.45,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "nouns": [
+      "cutting board",
+      "chopping board",
+      "charcuterie board"
+     ]
+    },
+    {
+     "id": "container-block",
+     "longest.min": 0.25,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "nouns": [
+      "knife block",
+      "knife rack"
+     ]
+    },
+    {
+     "id": "container-pan",
+     "longest.min": 0.25,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "scale": {
+      "big": 2
+     },
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "nouns": [
+      "pan"
+     ],
+     "children": [
+      {
+       "id": "container-pan-frying",
+       "longest.min": 0.35,
+       "longest.max": 0.5,
+       "nouns": [
+        "frying pan",
+        "skillet"
+       ]
+      },
+      {
+       "id": "container-pan-sauce",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "nouns": [
+        "saucepan",
+        "sauce pan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "container-cookpot",
+     "longest.min": 0.3,
+     "longest.max": 0.45,
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "terracotta"
+     ],
+     "tpu.max": 5000,
+     "nouns": [
+      "cookpot",
+      "cooking pot",
+      "crockpot"
+     ],
+     "children": [
+      {
+       "id": "container-cookpot-cauldron",
+       "longest.min": 0.3,
+       "longest.max": 0.45,
+       "nouns": [
+        "cauldron"
        ]
       }
      ]

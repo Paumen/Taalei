@@ -38,7 +38,7 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['container-tableware', 'container-cookware', 'building-structure-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'infra-bench', 'decor-light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'building-fixed-walllamp', 'building-fixed-ceilinglamp', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'resource-food',
+    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'container-block', 'container-pan', 'container-cookpot', 'building-structure-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'infra-bench', 'decor-light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'building-fixed-walllamp', 'building-fixed-ceilinglamp', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'resource-food',
       'resource', 'sym', 'device', 'instrument', 'actor-held-utensil', 'tbd'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
@@ -69,7 +69,7 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['container-tableware-plate', 'building-loose-rug', 'building-loose-mat',
+const TOP_VIEW = new Set(['container-plate', 'building-loose-rug', 'building-loose-mat',
   'building-structure-floor', 'env-terrain-remains', 'env-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);

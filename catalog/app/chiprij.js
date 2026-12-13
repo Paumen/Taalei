@@ -11,8 +11,6 @@ const SHORT_NAME = {
   'actor-held-weapon-ammo': 'Ammo',
   'resource-food-vegetable': 'Veget',
   'building-loose-appliance': 'Applnce',
-  'container-cookware': 'Cookw',
-  'container-tableware': 'Tablew',
   'resource-material-raw': 'Raw',
   'infra-vehicle': 'Vehicle',
   'infra-vehicle-water': 'Water',
