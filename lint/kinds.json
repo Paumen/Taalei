@@ -1008,6 +1008,18 @@
          ]
         }
        ]
+      },
+      {
+       "id": "actor-held-camera",
+       "longest.min": 0.1,
+       "longest.max": 1.8,
+       "thin.min": 0.026,
+       "nouns": [
+        "camera",
+        "security camera",
+        "film camera",
+        "projector"
+       ]
       }
      ]
     },
@@ -1985,6 +1997,21 @@
          ]
         }
        ]
+      },
+      {
+       "id": "resource-knowledge-media",
+       "longest.min": 0.1,
+       "longest.max": 0.35,
+       "thin.min": 0.026,
+       "tpu.max": 10000,
+       "nouns": [
+        "cd",
+        "record",
+        "vinyl",
+        "record sleeve",
+        "game cartridge",
+        "usb stick"
+       ]
       }
      ]
     },
@@ -2163,7 +2190,11 @@
         "robot arm",
         "crane (factory)",
         "piston",
-        "hopper"
+        "hopper",
+        "machine",
+        "industrial machine",
+        "press",
+        "scanner (industrial)"
        ],
        "children": [
         {
@@ -2637,6 +2668,20 @@
       "chip tray",
       "big six wheel",
       "deck box"
+     ],
+     "children": [
+      {
+       "id": "resource-toy-console",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "nouns": [
+        "game console",
+        "handheld console",
+        "game controller",
+        "joystick"
+       ]
+      }
      ]
     }
    ]
@@ -5051,80 +5096,6 @@
      ]
     },
     {
-     "id": "infra-industry",
-     "longest.min": 0.5,
-     "longest.max": 3,
-     "tpu.max": 5000,
-     "nouns": [
-      "machine",
-      "industrial machine",
-      "press",
-      "scanner (industrial)"
-     ],
-     "children": [
-      {
-       "id": "infra-industry-conveyor",
-       "longest.min": 0.5,
-       "longest.max": 1.2,
-       "nouns": [
-        "conveyor",
-        "conveyor belt"
-       ]
-      },
-      {
-       "id": "infra-industry-turbine",
-       "longest.min": 3,
-       "longest.max": 5.5,
-       "scale": {
-        "small": 0.5
-       },
-       "nouns": [
-        "wind turbine",
-        "wind pump",
-        "windpump"
-       ]
-      },
-      {
-       "id": "infra-industry-forge",
-       "longest.min": 0.45,
-       "longest.max": 4,
-       "tpu.max": 10000,
-       "nouns": [
-        "furnace",
-        "smelter",
-        "forge (hearth)",
-        "bellows"
-       ],
-       "children": [
-        {
-         "id": "infra-industry-forge-anvil",
-         "longest.min": 0.45,
-         "longest.max": 0.6,
-         "mat.metal": [
-          "metal-steel"
-         ],
-         "nouns": [
-          "anvil"
-         ]
-        },
-        {
-         "id": "infra-industry-forge-grinder",
-         "longest.min": 0.5,
-         "longest.max": 0.8,
-         "mat.metal": [
-          "metal-steel"
-         ],
-         "nouns": [
-          "grinder",
-          "grindstone",
-          "workbench (grinding)"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "infra-playground",
      "longest.min": 0.3,
      "longest.max": 2.5,
@@ -5248,6 +5219,30 @@
         "mangonel"
        ]
       }
+     ]
+    },
+    {
+     "id": "infra-conveyor",
+     "longest.min": 0.5,
+     "longest.max": 1.2,
+     "tpu.max": 5000,
+     "nouns": [
+      "conveyor",
+      "conveyor belt"
+     ]
+    },
+    {
+     "id": "infra-turbine",
+     "longest.min": 3,
+     "longest.max": 5.5,
+     "scale": {
+      "small": 0.5
+     },
+     "tpu.max": 5000,
+     "nouns": [
+      "wind turbine",
+      "wind pump",
+      "windpump"
      ]
     }
    ]
@@ -7188,82 +7183,6 @@
        ]
       },
       {
-       "id": "building-loose-appliance",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "tpu.max": 10000,
-       "nouns": [
-        "soda fountain",
-        "drink dispenser",
-        "water cooler",
-        "soda station"
-       ],
-       "children": [
-        {
-         "id": "building-loose-appliance-stove",
-         "longest.min": 0.45,
-         "longest.max": 0.7,
-         "scale": {
-          "small": {
-           "high.max": 0.4
-          },
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 0.9
-          }
-         },
-         "nouns": [
-          "stove",
-          "wood stove",
-          "log burner",
-          "barbecue"
-         ]
-        },
-        {
-         "id": "building-loose-appliance-kitchen",
-         "longest.min": 0.3,
-         "longest.max": 0.6,
-         "nouns": [
-          "toaster oven",
-          "rice cooker",
-          "stand mixer",
-          "hot plate",
-          "fryer",
-          "popcorn machine"
-         ],
-         "children": [
-          {
-           "id": "building-loose-appliance-kitchen-coffeemaker",
-           "longest.min": 0.3,
-           "longest.max": 0.45,
-           "nouns": [
-            "coffee machine",
-            "coffee maker"
-           ]
-          },
-          {
-           "id": "building-loose-appliance-kitchen-toaster",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "nouns": [
-            "toaster"
-           ]
-          },
-          {
-           "id": "building-loose-appliance-kitchen-blender",
-           "longest.min": 0.25,
-           "longest.max": 0.45,
-           "nouns": [
-            "blender",
-            "food processor"
-           ]
-          }
-         ]
-        }
-       ]
-      },
-      {
        "id": "building-loose-gym",
        "longest.min": 0.15,
        "longest.max": 0.7,
@@ -7294,6 +7213,286 @@
         "craps table",
         "roulette table",
         "playmat"
+       ]
+      },
+      {
+       "id": "building-loose-stove",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "scale": {
+        "small": {
+         "high.max": 0.4
+        },
+        "big": {
+         "longest.min": 0.6,
+         "longest.max": 0.9
+        }
+       },
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "nouns": [
+        "stove",
+        "wood stove",
+        "log burner",
+        "barbecue"
+       ]
+      },
+      {
+       "id": "building-loose-kitchen",
+       "longest.min": 0.3,
+       "longest.max": 0.6,
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "nouns": [
+        "toaster oven",
+        "rice cooker",
+        "stand mixer",
+        "hot plate",
+        "fryer",
+        "popcorn machine",
+        "soda fountain",
+        "drink dispenser",
+        "water cooler",
+        "soda station"
+       ],
+       "children": [
+        {
+         "id": "building-loose-kitchen-coffeemaker",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "nouns": [
+          "coffee machine",
+          "coffee maker"
+         ]
+        },
+        {
+         "id": "building-loose-kitchen-toaster",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "nouns": [
+          "toaster"
+         ]
+        },
+        {
+         "id": "building-loose-kitchen-blender",
+         "longest.min": 0.25,
+         "longest.max": 0.45,
+         "nouns": [
+          "blender",
+          "food processor"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-forge",
+       "longest.min": 0.45,
+       "longest.max": 4,
+       "tpu.max": 10000,
+       "nouns": [
+        "furnace",
+        "smelter",
+        "forge (hearth)",
+        "bellows"
+       ],
+       "children": [
+        {
+         "id": "building-loose-forge-anvil",
+         "longest.min": 0.45,
+         "longest.max": 0.6,
+         "mat.metal": [
+          "metal-steel"
+         ],
+         "nouns": [
+          "anvil"
+         ]
+        },
+        {
+         "id": "building-loose-forge-grinder",
+         "longest.min": 0.5,
+         "longest.max": 0.8,
+         "mat.metal": [
+          "metal-steel"
+         ],
+         "nouns": [
+          "grinder",
+          "grindstone",
+          "workbench (grinding)"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-printer",
+       "longest.min": 0.3,
+       "longest.max": 0.8,
+       "thin.min": 0.012,
+       "tpu.max": 10000,
+       "nouns": [
+        "printer",
+        "copier",
+        "typewriter"
+       ]
+      },
+      {
+       "id": "building-loose-arcade",
+       "longest.min": 0.9,
+       "longest.max": 1.2,
+       "bands.max": 6,
+       "thin.min": 0.026,
+       "tpu.max": 10000,
+       "nouns": [
+        "arcade machine",
+        "pinball",
+        "claw machine",
+        "slot machine",
+        "air hockey",
+        "ticket machine",
+        "dance machine",
+        "basketball game"
+       ]
+      },
+      {
+       "id": "building-loose-screen",
+       "longest.min": 0.4,
+       "longest.max": 0.7,
+       "thin.min": 0.026,
+       "tpu.max": 10000,
+       "nouns": [
+        "screen",
+        "display"
+       ],
+       "children": [
+        {
+         "id": "building-loose-screen-tv",
+         "longest.min": 0.3,
+         "longest.max": 1.4,
+         "thin.min": 0.012,
+         "nouns": [
+          "television",
+          "tv antenna",
+          "tv"
+         ]
+        },
+        {
+         "id": "building-loose-screen-monitor",
+         "longest.min": 0.3,
+         "longest.max": 0.4,
+         "nouns": [
+          "monitor",
+          "computer screen"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-computer",
+       "longest.min": 0.2,
+       "longest.max": 0.7,
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "nouns": [
+        "computer",
+        "laptop",
+        "computer desk",
+        "router"
+       ],
+       "children": [
+        {
+         "id": "building-loose-computer-tower",
+         "longest.min": 0.3,
+         "longest.max": 0.4,
+         "nouns": [
+          "pc tower",
+          "computer tower"
+         ]
+        },
+        {
+         "id": "building-loose-computer-keyboard",
+         "longest.min": 0.1,
+         "longest.max": 0.4,
+         "thin.min": 0.012,
+         "nouns": [
+          "keyboard (computer)",
+          "mouse (computer)"
+         ]
+        },
+        {
+         "id": "building-loose-computer-terminal",
+         "longest.min": 0.5,
+         "longest.max": 1.4,
+         "thin.min": 0.012,
+         "nouns": [
+          "computer terminal",
+          "control panel",
+          "console (computer)",
+          "pos terminal",
+          "cash register"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-audio",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "thin.min": 0.007,
+       "tpu.max": 10000,
+       "nouns": [
+        "dj booth",
+        "gramophone"
+       ],
+       "children": [
+        {
+         "id": "building-loose-audio-speaker",
+         "longest.min": 0.25,
+         "longest.max": 1,
+         "nouns": [
+          "speaker",
+          "studio monitor",
+          "amplifier",
+          "jukebox"
+         ]
+        },
+        {
+         "id": "building-loose-audio-mic",
+         "longest.min": 0.15,
+         "longest.max": 0.9,
+         "nouns": [
+          "microphone",
+          "mic stand"
+         ]
+        },
+        {
+         "id": "building-loose-audio-phone",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "thin.min": 0.005,
+         "nouns": [
+          "phone",
+          "telephone",
+          "mobile phone"
+         ]
+        },
+        {
+         "id": "building-loose-audio-radio",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "thin.min": 0.005,
+         "nouns": [
+          "radio"
+         ],
+         "children": [
+          {
+           "id": "building-loose-audio-radio-walkietalkie",
+           "longest.min": 0.2,
+           "longest.max": 0.3,
+           "nouns": [
+            "walkie-talkie"
+           ]
+          }
+         ]
+        }
        ]
       }
      ]
@@ -7681,222 +7880,6 @@
        "longest.max": 0.35
       }
      }
-    }
-   ]
-  },
-  {
-   "id": "device",
-   "longest.min": 0.3,
-   "longest.max": 0.45,
-   "thin.min": 0.012,
-   "tpu.max": 10000,
-   "nouns": [
-    "gramophone",
-    "pos terminal",
-    "cash register"
-   ],
-   "children": [
-    {
-     "id": "device-media",
-     "longest.min": 0.1,
-     "longest.max": 0.35,
-     "thin.min": 0.026,
-     "nouns": [
-      "cd",
-      "record",
-      "vinyl",
-      "record sleeve",
-      "game cartridge",
-      "usb stick"
-     ]
-    },
-    {
-     "id": "device-camera",
-     "longest.min": 0.1,
-     "longest.max": 1.8,
-     "thin.min": 0.026,
-     "nouns": [
-      "camera",
-      "security camera",
-      "film camera",
-      "projector"
-     ]
-    },
-    {
-     "id": "device-printer",
-     "longest.min": 0.3,
-     "longest.max": 0.8,
-     "nouns": [
-      "printer",
-      "copier",
-      "typewriter"
-     ]
-    },
-    {
-     "id": "device-console",
-     "longest.min": 0.15,
-     "longest.max": 0.45,
-     "thin.min": 0.005,
-     "nouns": [
-      "game console",
-      "handheld console",
-      "game controller",
-      "joystick"
-     ]
-    },
-    {
-     "id": "device-arcade",
-     "longest.min": 0.9,
-     "longest.max": 1.2,
-     "bands.max": 6,
-     "thin.min": 0.026,
-     "nouns": [
-      "arcade machine",
-      "pinball",
-      "claw machine",
-      "slot machine",
-      "air hockey",
-      "ticket machine",
-      "dance machine",
-      "basketball game"
-     ]
-    },
-    {
-     "id": "device-screen",
-     "longest.min": 0.4,
-     "longest.max": 0.7,
-     "thin.min": 0.026,
-     "nouns": [
-      "screen",
-      "display"
-     ],
-     "children": [
-      {
-       "id": "device-screen-tv",
-       "longest.min": 0.3,
-       "longest.max": 1.4,
-       "thin.min": 0.012,
-       "nouns": [
-        "television",
-        "tv antenna",
-        "tv"
-       ]
-      },
-      {
-       "id": "device-screen-monitor",
-       "longest.min": 0.3,
-       "longest.max": 0.4,
-       "nouns": [
-        "monitor",
-        "computer screen"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "device-computer",
-     "longest.min": 0.2,
-     "longest.max": 0.7,
-     "thin.min": 0.005,
-     "nouns": [
-      "computer",
-      "laptop",
-      "computer desk",
-      "router"
-     ],
-     "children": [
-      {
-       "id": "device-computer-tower",
-       "longest.min": 0.3,
-       "longest.max": 0.4,
-       "nouns": [
-        "pc tower",
-        "computer tower"
-       ]
-      },
-      {
-       "id": "device-computer-keyboard",
-       "longest.min": 0.1,
-       "longest.max": 0.4,
-       "thin.min": 0.012,
-       "nouns": [
-        "keyboard (computer)",
-        "mouse (computer)"
-       ]
-      },
-      {
-       "id": "device-computer-terminal",
-       "longest.min": 0.5,
-       "longest.max": 1.4,
-       "thin.min": 0.012,
-       "nouns": [
-        "computer terminal",
-        "control panel",
-        "console (computer)"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "device-audio",
-     "longest.min": 0.2,
-     "longest.max": 0.8,
-     "thin.min": 0.007,
-     "nouns": [
-      "dj booth"
-     ],
-     "children": [
-      {
-       "id": "device-audio-speaker",
-       "longest.min": 0.25,
-       "longest.max": 1,
-       "nouns": [
-        "speaker",
-        "studio monitor",
-        "amplifier",
-        "jukebox"
-       ]
-      },
-      {
-       "id": "device-audio-mic",
-       "longest.min": 0.15,
-       "longest.max": 0.9,
-       "nouns": [
-        "microphone",
-        "mic stand"
-       ]
-      },
-      {
-       "id": "device-audio-phone",
-       "longest.min": 0.2,
-       "longest.max": 0.35,
-       "thin.min": 0.005,
-       "nouns": [
-        "phone",
-        "telephone",
-        "mobile phone"
-       ]
-      },
-      {
-       "id": "device-audio-radio",
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "nouns": [
-        "radio"
-       ],
-       "children": [
-        {
-         "id": "device-audio-radio-walkietalkie",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "nouns": [
-          "walkie-talkie"
-         ]
-        }
-       ]
-      }
-     ]
     }
    ]
   }

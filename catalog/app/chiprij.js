@@ -10,7 +10,6 @@ const SHORT_NAME = {
   'actor-held-weapon-ranged-crossbow': 'Crossbw',
   'actor-held-weapon-ammo': 'Ammo',
   'resource-food-vegetable': 'Veget',
-  'building-loose-appliance': 'Applnce',
   'resource-material-raw': 'Raw',
   'infra-vehicle': 'Vehicle',
   'infra-vehicle-water': 'Water',

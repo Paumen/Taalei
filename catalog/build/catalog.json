@@ -236,8 +236,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 0.96,
-    "kinds": 55
+    "factor": 0.97,
+    "kinds": 54
    }
   },
   {
@@ -679,8 +679,8 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1.04,
-    "kinds": 14
+    "factor": 1.06,
+    "kinds": 13
    }
   },
   {
@@ -2285,8 +2285,8 @@
     "smooth": 48
    },
    "kitCheck": {
-    "factor": 1.07,
-    "kinds": 12
+    "factor": 1.05,
+    "kinds": 11
    }
   },
   {
@@ -2919,8 +2919,8 @@
     "none": 5
    },
    "kitCheck": {
-    "factor": 0.91,
-    "kinds": 15
+    "factor": 0.92,
+    "kinds": 14
    }
   },
   {
@@ -3248,8 +3248,8 @@
     "none": 6
    },
    "kitCheck": {
-    "factor": 1,
-    "kinds": 24
+    "factor": 1.04,
+    "kinds": 23
    }
   },
   {
@@ -3444,7 +3444,7 @@
    },
    "kitCheck": {
     "factor": 0.96,
-    "kinds": 43
+    "kinds": 42
    }
   },
   {
@@ -4778,7 +4778,7 @@
    },
    "kitCheck": {
     "factor": 0.87,
-    "kinds": 7
+    "kinds": 6
    }
   },
   {
@@ -5749,7 +5749,7 @@
    },
    "kitCheck": {
     "factor": 0.98,
-    "kinds": 44
+    "kinds": 43
    }
   },
   {
@@ -26952,7 +26952,7 @@
    "name": "Actor",
    "type": "kind",
    "description": "Characters, what they wear and what they hold in hand.",
-   "count": 1012,
+   "count": 1022,
    "color": "#8a6fb0"
   },
   {
@@ -26988,7 +26988,7 @@
    "name": "Held",
    "type": "kind",
    "description": "Something a character can hold and use, and walk around with. It has a clear grip: one for a one-handed item, two for a two-handed one. It typically sticks out, and looks natural and clear when a Taalei character holds it.",
-   "count": 821
+   "count": 831
   },
   {
    "id": "actor-held-shield",
@@ -27530,6 +27530,13 @@
    "count": 7
   },
   {
+   "id": "actor-held-camera",
+   "name": "Camera",
+   "type": "kind",
+   "description": "Camera or film projector.",
+   "count": 10
+  },
+  {
    "id": "actor-worn",
    "name": "Worn",
    "type": "kind",
@@ -27611,7 +27618,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 1355
+   "count": 1391
   },
   {
    "id": "resource-food",
@@ -28095,7 +28102,7 @@
    "name": "Knowledge",
    "type": "kind",
    "description": "Written or drawn knowledge: books, scrolls, letters, blueprints.",
-   "count": 70
+   "count": 78
   },
   {
    "id": "resource-knowledge-book",
@@ -28140,11 +28147,18 @@
    "count": 6
   },
   {
+   "id": "resource-knowledge-media",
+   "name": "Media",
+   "type": "kind",
+   "description": "cd, record, vinyl, record sleeve, game cartridge, usb stick",
+   "count": 8
+  },
+  {
    "id": "resource-material",
    "name": "Material",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 535
+   "count": 557
   },
   {
    "id": "resource-material-raw",
@@ -28228,7 +28242,7 @@
    "name": "Component",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 379
+   "count": 401
   },
   {
    "id": "resource-material-component-pipe",
@@ -28445,7 +28459,14 @@
    "name": "Toy",
    "type": "kind",
    "description": "toy, plushie, puzzle cube, pacifier, sled",
-   "count": 55
+   "count": 61
+  },
+  {
+   "id": "resource-toy-console",
+   "name": "Game console",
+   "type": "kind",
+   "description": "Video game console, handheld console or game controller.",
+   "count": 6
   },
   {
    "id": "container",
@@ -29140,7 +29161,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1510
+   "count": 1469
   },
   {
    "id": "infra-barrier",
@@ -29664,48 +29685,6 @@
    "count": 6
   },
   {
-   "id": "infra-industry",
-   "name": "Industry",
-   "type": "kind",
-   "description": "Factory machines, generators, mixers, crushers; conveyors, turbines and forges below.",
-   "count": 75
-  },
-  {
-   "id": "infra-industry-conveyor",
-   "name": "Conveyor",
-   "type": "kind",
-   "description": "Belt or roller track that carries goods along a line: straight, sloped or fenced sections.",
-   "count": 28
-  },
-  {
-   "id": "infra-industry-turbine",
-   "name": "Wind turbine",
-   "type": "kind",
-   "description": "Wind turbine or metal wind pump.",
-   "count": 6
-  },
-  {
-   "id": "infra-industry-forge",
-   "name": "Forge",
-   "type": "kind",
-   "description": "Metalworking: anvils, grinders, furnaces, smelters, bellows.",
-   "count": 19
-  },
-  {
-   "id": "infra-industry-forge-anvil",
-   "name": "Anvil",
-   "type": "kind",
-   "description": "anvil",
-   "count": 6
-  },
-  {
-   "id": "infra-industry-forge-grinder",
-   "name": "Grinder",
-   "type": "kind",
-   "description": "grinder, grindstone, workbench (grinding)",
-   "count": 5
-  },
-  {
    "id": "infra-playground",
    "name": "Playground",
    "type": "kind",
@@ -29768,6 +29747,20 @@
    "type": "kind",
    "description": "catapult, trebuchet, mangonel",
    "count": 7
+  },
+  {
+   "id": "infra-conveyor",
+   "name": "Conveyor",
+   "type": "kind",
+   "description": "Belt or roller track that carries goods along a line: straight, sloped or fenced sections.",
+   "count": 28
+  },
+  {
+   "id": "infra-turbine",
+   "name": "Wind turbine",
+   "type": "kind",
+   "description": "Wind turbine or metal wind pump.",
+   "count": 6
   },
   {
    "id": "env",
@@ -30223,7 +30216,7 @@
    "name": "Building",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 2304
+   "count": 2455
   },
   {
    "id": "building-structure",
@@ -30566,7 +30559,7 @@
    "name": "Loose",
    "type": "kind",
    "description": "Loose (contents). You take it when you move.",
-   "count": 680
+   "count": 831
   },
   {
    "id": "building-loose-bed",
@@ -30842,48 +30835,6 @@
    "count": 16
   },
   {
-   "id": "building-loose-appliance",
-   "name": "Appliance",
-   "type": "kind",
-   "description": "soda fountain, drink dispenser, water cooler, soda station",
-   "count": 23
-  },
-  {
-   "id": "building-loose-appliance-stove",
-   "name": "Stove",
-   "type": "kind",
-   "description": "Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
-   "count": 5
-  },
-  {
-   "id": "building-loose-appliance-kitchen",
-   "name": "Kitchen appliance",
-   "type": "kind",
-   "description": "Countertop or catering appliance: coffee machine, microwave, mixer, fryer, popcorn machine.",
-   "count": 18
-  },
-  {
-   "id": "building-loose-appliance-kitchen-coffeemaker",
-   "name": "Coffee maker",
-   "type": "kind",
-   "description": "coffee machine, coffee maker",
-   "count": 3
-  },
-  {
-   "id": "building-loose-appliance-kitchen-toaster",
-   "name": "Toaster",
-   "type": "kind",
-   "description": "toaster",
-   "count": 6
-  },
-  {
-   "id": "building-loose-appliance-kitchen-blender",
-   "name": "Blender",
-   "type": "kind",
-   "description": "Appliance that blends or chops food in a jug or bowl: blender, food processor.",
-   "count": 5
-  },
-  {
    "id": "building-loose-gym",
    "name": "Gym",
    "type": "kind",
@@ -30896,6 +30847,167 @@
    "type": "kind",
    "description": "Table or mat laid out for a game of chance or cards: casino, poker, craps, roulette and card tables, playmats.",
    "count": 7
+  },
+  {
+   "id": "building-loose-stove",
+   "name": "Stove",
+   "type": "kind",
+   "description": "Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
+   "count": 5
+  },
+  {
+   "id": "building-loose-kitchen",
+   "name": "Kitchen appliance",
+   "type": "kind",
+   "description": "Countertop or catering appliance: coffee machine, microwave, mixer, fryer, popcorn machine.",
+   "count": 18
+  },
+  {
+   "id": "building-loose-kitchen-coffeemaker",
+   "name": "Coffee maker",
+   "type": "kind",
+   "description": "coffee machine, coffee maker",
+   "count": 3
+  },
+  {
+   "id": "building-loose-kitchen-toaster",
+   "name": "Toaster",
+   "type": "kind",
+   "description": "toaster",
+   "count": 6
+  },
+  {
+   "id": "building-loose-kitchen-blender",
+   "name": "Blender",
+   "type": "kind",
+   "description": "Appliance that blends or chops food in a jug or bowl: blender, food processor.",
+   "count": 5
+  },
+  {
+   "id": "building-loose-forge",
+   "name": "Forge",
+   "type": "kind",
+   "description": "Metalworking: anvils, grinders, furnaces, smelters, bellows.",
+   "count": 19
+  },
+  {
+   "id": "building-loose-forge-anvil",
+   "name": "Anvil",
+   "type": "kind",
+   "description": "anvil",
+   "count": 6
+  },
+  {
+   "id": "building-loose-forge-grinder",
+   "name": "Grinder",
+   "type": "kind",
+   "description": "grinder, grindstone, workbench (grinding)",
+   "count": 5
+  },
+  {
+   "id": "building-loose-printer",
+   "name": "Printer",
+   "type": "kind",
+   "description": "Printer, copier or typewriter: a machine that puts text on paper.",
+   "count": 6
+  },
+  {
+   "id": "building-loose-arcade",
+   "name": "Arcade machine",
+   "type": "kind",
+   "description": "Coin-operated game cabinet: arcade machine, pinball, claw machine, slot machine.",
+   "count": 19
+  },
+  {
+   "id": "building-loose-screen",
+   "name": "Screen",
+   "type": "kind",
+   "description": "Standing or hanging display screen or monitor.",
+   "count": 26
+  },
+  {
+   "id": "building-loose-screen-tv",
+   "name": "TV",
+   "type": "kind",
+   "description": "television, tv antenna, tv",
+   "count": 12
+  },
+  {
+   "id": "building-loose-screen-monitor",
+   "name": "Monitor",
+   "type": "kind",
+   "description": "monitor, computer screen",
+   "count": 7
+  },
+  {
+   "id": "building-loose-computer",
+   "name": "Computer",
+   "type": "kind",
+   "description": "Computer, laptop, keyboard, router or computer desk.",
+   "count": 39
+  },
+  {
+   "id": "building-loose-computer-tower",
+   "name": "Computer tower",
+   "type": "kind",
+   "description": "pc tower, computer tower",
+   "count": 4
+  },
+  {
+   "id": "building-loose-computer-keyboard",
+   "name": "Keyboard",
+   "type": "kind",
+   "description": "keyboard (computer), mouse (computer)",
+   "count": 7
+  },
+  {
+   "id": "building-loose-computer-terminal",
+   "name": "Terminal",
+   "type": "kind",
+   "description": "computer terminal, control panel, console (computer)",
+   "count": 21
+  },
+  {
+   "id": "building-loose-audio",
+   "name": "Audio",
+   "type": "kind",
+   "description": "Audio device with no leaf that fits: turntable, gramophone, mixing desk, DJ booth.",
+   "count": 42
+  },
+  {
+   "id": "building-loose-audio-speaker",
+   "name": "Speaker",
+   "type": "kind",
+   "description": "Loudspeaker, speaker stack, amplifier or jukebox.",
+   "count": 12
+  },
+  {
+   "id": "building-loose-audio-mic",
+   "name": "Microphone",
+   "type": "kind",
+   "description": "Microphone, on its own or on a stand.",
+   "count": 3
+  },
+  {
+   "id": "building-loose-audio-phone",
+   "name": "Phone",
+   "type": "kind",
+   "description": "Telephone or mobile phone.",
+   "count": 8
+  },
+  {
+   "id": "building-loose-audio-radio",
+   "name": "Radio",
+   "type": "kind",
+   "description": "radio",
+   "count": 11
+  },
+  {
+   "id": "building-loose-audio-radio-walkietalkie",
+   "name": "Walkie-talkie",
+   "type": "kind",
+   "description": "walkie-talkie",
+   "count": 3
   },
   {
    "id": "building-finished",
@@ -31171,139 +31283,6 @@
    "type": "kind",
    "description": "horn",
    "count": 4
-  },
-  {
-   "id": "device",
-   "name": "Device",
-   "type": "kind",
-   "description": "Electronic devices: gramophone; cash registers, media, cameras, screens, computers, audio below.",
-   "count": 156
-  },
-  {
-   "id": "device-media",
-   "name": "Media",
-   "type": "kind",
-   "description": "cd, record, vinyl, record sleeve, game cartridge, usb stick",
-   "count": 8
-  },
-  {
-   "id": "device-camera",
-   "name": "Camera",
-   "type": "kind",
-   "description": "Camera or film projector.",
-   "count": 10
-  },
-  {
-   "id": "device-printer",
-   "name": "Printer",
-   "type": "kind",
-   "description": "Printer, copier or typewriter: a machine that puts text on paper.",
-   "count": 6
-  },
-  {
-   "id": "device-console",
-   "name": "Game console",
-   "type": "kind",
-   "description": "Video game console, handheld console or game controller.",
-   "count": 6
-  },
-  {
-   "id": "device-arcade",
-   "name": "Arcade machine",
-   "type": "kind",
-   "description": "Coin-operated game cabinet: arcade machine, pinball, claw machine, slot machine.",
-   "count": 19
-  },
-  {
-   "id": "device-screen",
-   "name": "Screen",
-   "type": "kind",
-   "description": "Standing or hanging display screen or monitor.",
-   "count": 26
-  },
-  {
-   "id": "device-screen-tv",
-   "name": "TV",
-   "type": "kind",
-   "description": "television, tv antenna, tv",
-   "count": 12
-  },
-  {
-   "id": "device-screen-monitor",
-   "name": "Monitor",
-   "type": "kind",
-   "description": "monitor, computer screen",
-   "count": 7
-  },
-  {
-   "id": "device-computer",
-   "name": "Computer",
-   "type": "kind",
-   "description": "Computer, laptop, keyboard, router or computer desk.",
-   "count": 39
-  },
-  {
-   "id": "device-computer-tower",
-   "name": "Computer tower",
-   "type": "kind",
-   "description": "pc tower, computer tower",
-   "count": 4
-  },
-  {
-   "id": "device-computer-keyboard",
-   "name": "Keyboard",
-   "type": "kind",
-   "description": "keyboard (computer), mouse (computer)",
-   "count": 7
-  },
-  {
-   "id": "device-computer-terminal",
-   "name": "Terminal",
-   "type": "kind",
-   "description": "computer terminal, control panel, console (computer)",
-   "count": 21
-  },
-  {
-   "id": "device-audio",
-   "name": "Audio",
-   "type": "kind",
-   "description": "Audio device with no leaf that fits: turntable, gramophone, mixing desk, DJ booth.",
-   "count": 42
-  },
-  {
-   "id": "device-audio-speaker",
-   "name": "Speaker",
-   "type": "kind",
-   "description": "Loudspeaker, speaker stack, amplifier or jukebox.",
-   "count": 12
-  },
-  {
-   "id": "device-audio-mic",
-   "name": "Microphone",
-   "type": "kind",
-   "description": "Microphone, on its own or on a stand.",
-   "count": 3
-  },
-  {
-   "id": "device-audio-phone",
-   "name": "Phone",
-   "type": "kind",
-   "description": "Telephone or mobile phone.",
-   "count": 8
-  },
-  {
-   "id": "device-audio-radio",
-   "name": "Radio",
-   "type": "kind",
-   "description": "radio",
-   "count": 11
-  },
-  {
-   "id": "device-audio-radio-walkietalkie",
-   "name": "Walkie-talkie",
-   "type": "kind",
-   "description": "walkie-talkie",
-   "count": 3
   },
   {
    "id": "pirate",
@@ -32472,8 +32451,8 @@
     "infra-marker-sign-post",
     "infra-ladder",
     "infra-ladder-steel",
-    "infra-industry-turbine",
     "infra-target-bullseye",
+    "infra-turbine",
     "env-terrain-remains-deadwood-tree",
     "env-living-flora-plant-leafy",
     "env-living-flora-plant-leafy-potted",
@@ -32488,7 +32467,7 @@
     "building-loose-wardrobe",
     "building-loose-rug",
     "building-loose-locker",
-    "building-loose-appliance-stove",
+    "building-loose-stove",
     "instrument",
     "instrument-horn"
    ]
@@ -32561,7 +32540,7 @@
     "building-fixed-door-trap",
     "building-fixed-oven",
     "building-loose-rug",
-    "building-loose-appliance-stove",
+    "building-loose-stove",
     "building-finished-structure-well"
    ]
   },
@@ -32759,6 +32738,7 @@
   }
  ],
  "byLongest": [
+  "actor-held-camera",
   "actor-held-craft",
   "actor-held-craft-blade",
   "actor-held-craft-brush",
@@ -32871,11 +32851,13 @@
   "building-fixed-towelrail",
   "building-fixed-towelroll",
   "building-fixed-walllamp",
-  "building-loose-appliance-kitchen",
-  "building-loose-appliance-kitchen-blender",
-  "building-loose-appliance-kitchen-coffeemaker",
-  "building-loose-appliance-kitchen-toaster",
-  "building-loose-appliance-stove",
+  "building-loose-arcade",
+  "building-loose-audio",
+  "building-loose-audio-mic",
+  "building-loose-audio-phone",
+  "building-loose-audio-radio",
+  "building-loose-audio-radio-walkietalkie",
+  "building-loose-audio-speaker",
   "building-loose-bed",
   "building-loose-bed-bunk",
   "building-loose-bed-king",
@@ -32886,25 +32868,41 @@
   "building-loose-clock",
   "building-loose-clock-table",
   "building-loose-clock-wall",
+  "building-loose-computer",
+  "building-loose-computer-keyboard",
+  "building-loose-computer-terminal",
+  "building-loose-computer-tower",
   "building-loose-curtain",
   "building-loose-display",
   "building-loose-dresser",
   "building-loose-floorlamp",
+  "building-loose-forge",
+  "building-loose-forge-anvil",
+  "building-loose-forge-grinder",
   "building-loose-fridge",
   "building-loose-gametable",
   "building-loose-gym",
+  "building-loose-kitchen",
+  "building-loose-kitchen-blender",
+  "building-loose-kitchen-coffeemaker",
+  "building-loose-kitchen-toaster",
   "building-loose-laundry",
   "building-loose-locker",
   "building-loose-microwave",
   "building-loose-mirror",
   "building-loose-pillow",
+  "building-loose-printer",
   "building-loose-rack",
   "building-loose-rack-coat",
   "building-loose-rack-weapon",
+  "building-loose-screen",
+  "building-loose-screen-monitor",
+  "building-loose-screen-tv",
   "building-loose-shelf",
   "building-loose-stool",
   "building-loose-stool-bar",
   "building-loose-stool-foot",
+  "building-loose-stove",
   "building-loose-tablelamp",
   "building-loose-vending",
   "building-loose-wardrobe",
@@ -33009,24 +33007,6 @@
   "decor-sign",
   "decor-sign-lettering",
   "decor-wreath",
-  "device-arcade",
-  "device-audio",
-  "device-audio-mic",
-  "device-audio-phone",
-  "device-audio-radio",
-  "device-audio-radio-walkietalkie",
-  "device-audio-speaker",
-  "device-camera",
-  "device-computer",
-  "device-computer-keyboard",
-  "device-computer-terminal",
-  "device-computer-tower",
-  "device-console",
-  "device-media",
-  "device-printer",
-  "device-screen",
-  "device-screen-monitor",
-  "device-screen-tv",
   "env",
   "env-living-fauna",
   "env-living-fauna-amphibian",
@@ -33084,12 +33064,7 @@
   "infra-bridge-long",
   "infra-bridge-section",
   "infra-carwash",
-  "infra-industry",
-  "infra-industry-conveyor",
-  "infra-industry-forge",
-  "infra-industry-forge-anvil",
-  "infra-industry-forge-grinder",
-  "infra-industry-turbine",
+  "infra-conveyor",
   "infra-ladder",
   "infra-ladder-steel",
   "infra-marker-flag",
@@ -33119,6 +33094,7 @@
   "infra-target-dummy",
   "infra-track",
   "infra-trap",
+  "infra-turbine",
   "infra-vehicle-air",
   "infra-vehicle-air-plane",
   "infra-vehicle-air-space",
@@ -33202,6 +33178,7 @@
   "resource-food-vegetable-tomato",
   "resource-knowledge-book-closed",
   "resource-knowledge-book-open",
+  "resource-knowledge-media",
   "resource-knowledge-scroll-open",
   "resource-knowledge-scroll-rolled",
   "resource-material-component-bar",
@@ -33232,6 +33209,7 @@
   "resource-material-raw-metal-ingot",
   "resource-material-raw-plank",
   "resource-toy",
+  "resource-toy-console",
   "sym",
   "tbd-sign-floor",
   "tbd-sign-menu"
@@ -33269,6 +33247,12 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30,
+   "tpu.max": 10000
+  },
+  "actor-held-camera": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 1.8,
    "tpu.max": 10000
   },
   "actor-held-craft": {
@@ -34106,34 +34090,46 @@
    "longest.max": 0.5,
    "tpu.max": 5000
   },
-  "building-loose-appliance-kitchen": {
+  "building-loose-arcade": {
    "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.6,
+   "longest.min": 0.9,
+   "longest.max": 1.2,
    "tpu.max": 10000
   },
-  "building-loose-appliance-kitchen-blender": {
+  "building-loose-audio": {
    "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.45,
+   "longest.min": 0.2,
+   "longest.max": 0.8,
    "tpu.max": 10000
   },
-  "building-loose-appliance-kitchen-coffeemaker": {
+  "building-loose-audio-mic": {
    "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.45,
+   "longest.min": 0.15,
+   "longest.max": 0.9,
    "tpu.max": 10000
   },
-  "building-loose-appliance-kitchen-toaster": {
+  "building-loose-audio-phone": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.35,
    "tpu.max": 10000
   },
-  "building-loose-appliance-stove": {
+  "building-loose-audio-radio": {
    "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.7,
+   "longest.min": 0.2,
+   "longest.max": 0.4,
+   "tpu.max": 10000
+  },
+  "building-loose-audio-radio-walkietalkie": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.3,
+   "tpu.max": 10000
+  },
+  "building-loose-audio-speaker": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 1,
    "tpu.max": 10000
   },
   "building-loose-bed": {
@@ -34196,6 +34192,30 @@
    "longest.max": 0.4,
    "tpu.max": 5000
   },
+  "building-loose-computer": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.7,
+   "tpu.max": 10000
+  },
+  "building-loose-computer-keyboard": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 0.4,
+   "tpu.max": 10000
+  },
+  "building-loose-computer-terminal": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1.4,
+   "tpu.max": 10000
+  },
+  "building-loose-computer-tower": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.4,
+   "tpu.max": 10000
+  },
   "building-loose-curtain": {
    "high.max": 8,
    "longest.min": 0.6,
@@ -34220,6 +34240,24 @@
    "longest.max": 0.8,
    "tpu.max": 5000
   },
+  "building-loose-forge": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 4,
+   "tpu.max": 10000
+  },
+  "building-loose-forge-anvil": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.6,
+   "tpu.max": 10000
+  },
+  "building-loose-forge-grinder": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 0.8,
+   "tpu.max": 10000
+  },
   "building-loose-fridge": {
    "high.max": 8,
    "longest.min": 0.5,
@@ -34236,6 +34274,30 @@
    "high.max": 8,
    "longest.min": 0.15,
    "longest.max": 0.7,
+   "tpu.max": 10000
+  },
+  "building-loose-kitchen": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.6,
+   "tpu.max": 10000
+  },
+  "building-loose-kitchen-blender": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.45,
+   "tpu.max": 10000
+  },
+  "building-loose-kitchen-coffeemaker": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.45,
+   "tpu.max": 10000
+  },
+  "building-loose-kitchen-toaster": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.35,
    "tpu.max": 10000
   },
   "building-loose-laundry": {
@@ -34274,6 +34336,12 @@
    "longest.max": 0.4,
    "tpu.max": 5000
   },
+  "building-loose-printer": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.8,
+   "tpu.max": 10000
+  },
   "building-loose-rack": {
    "high.max": 8,
    "longest.min": 0.3,
@@ -34297,6 +34365,24 @@
    "longest.min": 0.5,
    "longest.max": 1.2,
    "tpu.max": 5000
+  },
+  "building-loose-screen": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.7,
+   "tpu.max": 10000
+  },
+  "building-loose-screen-monitor": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.4,
+   "tpu.max": 10000
+  },
+  "building-loose-screen-tv": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 1.4,
+   "tpu.max": 10000
   },
   "building-loose-shelf": {
    "high.max": 8,
@@ -34328,6 +34414,12 @@
    "longest.min": 0.35,
    "longest.max": 0.6,
    "tpu.max": 5000
+  },
+  "building-loose-stove": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.7,
+   "tpu.max": 10000
   },
   "building-loose-table": {
    "high.min": 0.3,
@@ -35074,114 +35166,6 @@
    "longest.max": 0.6,
    "tpu.max": 10000
   },
-  "device-arcade": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 1.2,
-   "tpu.max": 10000
-  },
-  "device-audio": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.8,
-   "tpu.max": 10000
-  },
-  "device-audio-mic": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.9,
-   "tpu.max": 10000
-  },
-  "device-audio-phone": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.35,
-   "tpu.max": 10000
-  },
-  "device-audio-radio": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.4,
-   "tpu.max": 10000
-  },
-  "device-audio-radio-walkietalkie": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.3,
-   "tpu.max": 10000
-  },
-  "device-audio-speaker": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 1,
-   "tpu.max": 10000
-  },
-  "device-camera": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 1.8,
-   "tpu.max": 10000
-  },
-  "device-computer": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.7,
-   "tpu.max": 10000
-  },
-  "device-computer-keyboard": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.4,
-   "tpu.max": 10000
-  },
-  "device-computer-terminal": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1.4,
-   "tpu.max": 10000
-  },
-  "device-computer-tower": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.4,
-   "tpu.max": 10000
-  },
-  "device-console": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.45,
-   "tpu.max": 10000
-  },
-  "device-media": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.35,
-   "tpu.max": 10000
-  },
-  "device-printer": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.8,
-   "tpu.max": 10000
-  },
-  "device-screen": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.7,
-   "tpu.max": 10000
-  },
-  "device-screen-monitor": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.4,
-   "tpu.max": 10000
-  },
-  "device-screen-tv": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 1.4,
-   "tpu.max": 10000
-  },
   "env": {
    "high.max": 8,
    "longest.min": 0.9,
@@ -35676,40 +35660,10 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
-  "infra-industry": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 3,
-   "tpu.max": 5000
-  },
-  "infra-industry-conveyor": {
+  "infra-conveyor": {
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "infra-industry-forge": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 4,
-   "tpu.max": 10000
-  },
-  "infra-industry-forge-anvil": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.6,
-   "tpu.max": 10000
-  },
-  "infra-industry-forge-grinder": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 0.8,
-   "tpu.max": 10000
-  },
-  "infra-industry-turbine": {
-   "high.max": 8,
-   "longest.min": 3,
-   "longest.max": 5.5,
    "tpu.max": 5000
   },
   "infra-ladder": {
@@ -35908,6 +35862,12 @@
    "high.max": 1.4,
    "longest.min": 0.05,
    "longest.max": 30,
+   "tpu.max": 5000
+  },
+  "infra-turbine": {
+   "high.max": 8,
+   "longest.min": 3,
+   "longest.max": 5.5,
    "tpu.max": 5000
   },
   "infra-vehicle-air": {
@@ -36472,6 +36432,12 @@
    "longest.max": 0.35,
    "tpu.max": 10000
   },
+  "resource-knowledge-media": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 0.35,
+   "tpu.max": 10000
+  },
   "resource-knowledge-scroll-open": {
    "high.max": 8,
    "longest.min": 0.35,
@@ -36681,6 +36647,12 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 3.5,
+   "tpu.max": 10000
+  },
+  "resource-toy-console": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.45,
    "tpu.max": 10000
   },
   "set": {
@@ -37592,17 +37564,17 @@
    "longest.max": 3,
    "tpu.max": 5000
   },
-  "infra-industry-turbine scale-small": {
-   "high.max": 8,
-   "longest.min": 1.5,
-   "longest.max": 2.75,
-   "tpu.max": 5000
-  },
   "infra-target-bullseye scale-small": {
    "high.max": 8,
    "longest.min": 0.15,
    "longest.max": 0.45,
    "tpu.max": 10000
+  },
+  "infra-turbine scale-small": {
+   "high.max": 8,
+   "longest.min": 1.5,
+   "longest.max": 2.75,
+   "tpu.max": 5000
   },
   "env-terrain-remains-bone-limb scale-big": {
    "high.max": 8,
@@ -37858,13 +37830,13 @@
    "longest.max": 0.5,
    "tpu.max": 5000
   },
-  "building-loose-appliance-stove scale-small": {
+  "building-loose-stove scale-small": {
    "high.max": 0.4,
    "longest.min": 0.45,
    "longest.max": 0.7,
    "tpu.max": 10000
   },
-  "building-loose-appliance-stove scale-big": {
+  "building-loose-stove scale-big": {
    "high.max": 8,
    "longest.min": 0.6,
    "longest.max": 0.9,
@@ -38308,7 +38280,7 @@
    "collection": "3dm",
    "name": "security-camera",
    "hash": "feb604655d",
-   "kind": "device-camera",
+   "kind": "actor-held-camera",
    "size": "s",
    "wdh": [
     0.154,
@@ -38868,7 +38840,7 @@
    "collection": "3dm",
    "name": "console",
    "hash": "cb2053d637",
-   "kind": "device-console",
+   "kind": "resource-toy-console",
    "size": "s",
    "wdh": [
     0.304,
@@ -38904,14 +38876,14 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.75
+   "thickRel": 0.96
   },
   {
    "kit": "3dm-electronics",
    "collection": "3dm",
    "name": "digital-camera",
    "hash": "06fee12253",
-   "kind": "device-camera",
+   "kind": "actor-held-camera",
    "size": "s",
    "wdh": [
     0.161,
@@ -39025,7 +38997,7 @@
    "collection": "3dm",
    "name": "microphone",
    "hash": "b8cc817e40",
-   "kind": "device-audio-mic",
+   "kind": "building-loose-audio-mic",
    "size": "s",
    "wdh": [
     0.057,
@@ -39070,7 +39042,7 @@
    "collection": "3dm",
    "name": "radio",
    "hash": "9b84b3635b",
-   "kind": "device-audio-radio",
+   "kind": "building-loose-audio-radio",
    "size": "s",
    "wdh": [
     0.213,
@@ -39118,7 +39090,7 @@
    "collection": "3dm",
    "name": "router",
    "hash": "9a79208db5",
-   "kind": "device-computer",
+   "kind": "building-loose-computer",
    "size": "s",
    "wdh": [
     0.22,
@@ -39163,7 +39135,7 @@
    "collection": "3dm",
    "name": "usb-stick",
    "hash": "4baebb8543",
-   "kind": "device-media",
+   "kind": "resource-knowledge-media",
    "size": "s",
    "wdh": [
     0.034,
@@ -39217,7 +39189,7 @@
    "collection": "3dm",
    "name": "vr-goggles",
    "hash": "33a3b252b6",
-   "kind": "device-console",
+   "kind": "resource-toy-console",
    "size": "s",
    "wdh": [
     0.217,
@@ -39257,14 +39229,14 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.92
   },
   {
    "kit": "3dm-electronics",
    "collection": "3dm",
    "name": "walkie-talkie",
    "hash": "965ce407a1",
-   "kind": "device-audio-radio-walkietalkie",
+   "kind": "building-loose-audio-radio-walkietalkie",
    "size": "s",
    "wdh": [
     0.113,
@@ -40822,7 +40794,7 @@
    "collection": "3dm",
    "name": "cement-mixer",
    "hash": "d6f4ed8dd0",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.571,
@@ -40864,7 +40836,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.38,
+   "thickRel": 0.46,
    "lint": [
     {
      "level": "warning",
@@ -40927,7 +40899,7 @@
    "collection": "3dm",
    "name": "generator",
    "hash": "1213045a05",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "s",
    "wdh": [
     0.252,
@@ -40968,18 +40940,8 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.68,
+   "thickRel": 2.06,
    "lint": [
-    {
-     "level": "warning",
-     "check": "size",
-     "text": "longest 0.386 under min 0.5 (infra-industry)"
-    },
-    {
-     "level": "error",
-     "check": "tpu",
-     "text": "tpu 9542 over max 5000 (infra-industry)"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -41166,7 +41128,7 @@
     "3dm",
     "metal-steel"
    ],
-   "thickRel": 1.98,
+   "thickRel": 1.93,
    "lint": [
     {
      "level": "warning",
@@ -41821,7 +41783,7 @@
    "collection": "3dm",
    "name": "chamber",
    "hash": "b9be94e9f6",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.425,
@@ -41860,7 +41822,7 @@
     "metal-steel",
     "space"
    ],
-   "thickRel": 1.72
+   "thickRel": 2.11
   },
   {
    "kit": "3dm-scifi",
@@ -41913,7 +41875,7 @@
    "collection": "3dm",
    "name": "control-panel",
    "hash": "fee8f48759",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.307,
@@ -41961,7 +41923,7 @@
    "collection": "3dm",
    "name": "generator",
    "hash": "1c9aff5f22",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.963,
@@ -42005,7 +41967,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.58
+   "thickRel": 1.93
   },
   {
    "kit": "3dm-scifi",
@@ -42100,7 +42062,7 @@
     "metal-steel",
     "space"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.19
   },
   {
    "kit": "aq-hallow",
@@ -51987,7 +51949,7 @@
    "kit": "cooking-assets",
    "name": "blender",
    "hash": "ec9a6cf876",
-   "kind": "building-loose-appliance-kitchen-blender",
+   "kind": "building-loose-kitchen-blender",
    "size": "s",
    "wdh": [
     0.2,
@@ -52923,7 +52885,7 @@
    "kit": "cooking-assets",
    "name": "food-processor",
    "hash": "f1f3b411b2",
-   "kind": "building-loose-appliance-kitchen-blender",
+   "kind": "building-loose-kitchen-blender",
    "size": "s",
    "wdh": [
     0.249,
@@ -53621,7 +53583,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.09,
+   "thickRel": 2.04,
    "lint": [
     {
      "level": "warning",
@@ -54346,7 +54308,7 @@
    "kit": "cooking-assets",
    "name": "rice-cooker",
    "hash": "ddc70066ab",
-   "kind": "building-loose-appliance-kitchen",
+   "kind": "building-loose-kitchen",
    "size": "s",
    "wdh": [
     0.418,
@@ -55279,7 +55241,7 @@
    "kit": "cooking-assets",
    "name": "toaster-oven",
    "hash": "aa4af631d2",
-   "kind": "building-loose-appliance-kitchen",
+   "kind": "building-loose-kitchen",
    "size": "s",
    "wdh": [
     0.409,
@@ -55328,7 +55290,7 @@
    "kit": "cooking-assets",
    "name": "toaster",
    "hash": "3ad0d8ff9b",
-   "kind": "building-loose-appliance-kitchen-toaster",
+   "kind": "building-loose-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.135,
@@ -57790,7 +57752,7 @@
    "kit": "dungeon-2",
    "name": "crusher",
    "hash": "d4380c4f28",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.658,
@@ -57829,7 +57791,7 @@
     "stone-masonry-dark",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.3
+   "thickRel": 1.59
   },
   {
    "kit": "dungeon-2",
@@ -60932,7 +60894,7 @@
    "tags": [
     "textile-cloth-dark"
    ],
-   "thickRel": 1.02
+   "thickRel": 0.99
   },
   {
    "kit": "emace-village",
@@ -75940,7 +75902,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 1.73,
+   "thickRel": 1.69,
    "lint": [
     {
      "level": "warning",
@@ -77749,7 +77711,7 @@
    "collection": "fs-buildings",
    "name": "tv",
    "hash": "8f28283d30",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "s",
    "wdh": [
     0.45,
@@ -96551,7 +96513,7 @@
    "kit": "household",
    "name": "barbecue",
    "hash": "6037be64a5",
-   "kind": "building-loose-appliance-stove",
+   "kind": "building-loose-stove",
    "size": "m",
    "wdh": [
     0.557,
@@ -96588,7 +96550,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 0.67
+   "thickRel": 1.06
   },
   {
    "kit": "household",
@@ -97343,7 +97305,7 @@
    "kit": "household",
    "name": "computer-mouse",
    "hash": "bb02a1553d",
-   "kind": "device-computer-keyboard",
+   "kind": "building-loose-computer-keyboard",
    "size": "s",
    "wdh": [
     0.124,
@@ -97392,7 +97354,7 @@
    "kit": "household",
    "name": "computer",
    "hash": "5a9681548c",
-   "kind": "device-computer-tower",
+   "kind": "building-loose-computer-tower",
    "size": "s",
    "wdh": [
     0.147,
@@ -97720,7 +97682,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.31
   },
   {
    "kit": "household",
@@ -98555,7 +98517,7 @@
    "kit": "household",
    "name": "monitor",
    "hash": "bf6b30b438",
-   "kind": "device-screen-monitor",
+   "kind": "building-loose-screen-monitor",
    "size": "s",
    "wdh": [
     0.35,
@@ -98893,7 +98855,7 @@
    "kit": "household",
    "name": "printer",
    "hash": "88fa9df6a7",
-   "kind": "device-printer",
+   "kind": "building-loose-printer",
    "size": "m",
    "wdh": [
     0.357,
@@ -98930,7 +98892,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.94
   },
   {
    "kit": "household",
@@ -99120,7 +99082,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.76
+   "thickRel": 1.8
   },
   {
    "kit": "household",
@@ -99761,7 +99723,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.76
   },
   {
    "kit": "household",
@@ -100136,7 +100098,7 @@
    "collection": "ipoly",
    "name": "mic-stand",
    "hash": "84723b50bf",
-   "kind": "device-audio-mic",
+   "kind": "building-loose-audio-mic",
    "size": "m",
    "wdh": [
     0.171,
@@ -100181,7 +100143,7 @@
    "collection": "ipoly",
    "name": "speaker-large",
    "hash": "02dad8ce39",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "s",
    "wdh": [
     0.353,
@@ -100226,7 +100188,7 @@
    "collection": "ipoly",
    "name": "speaker-small",
    "hash": "96bf29132d",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "s",
    "wdh": [
     0.23,
@@ -103142,7 +103104,7 @@
    "collection": "isa-tt",
    "name": "coffee-machine",
    "hash": "49f1aef60a",
-   "kind": "building-loose-appliance-kitchen-coffeemaker",
+   "kind": "building-loose-kitchen-coffeemaker",
    "size": "s",
    "wdh": [
     0.199,
@@ -105198,7 +105160,7 @@
    "collection": "isa-tt",
    "name": "stand-mixer-anim",
    "hash": "dc24234c4a",
-   "kind": "building-loose-appliance-kitchen",
+   "kind": "building-loose-kitchen",
    "size": "s",
    "wdh": [
     0.307,
@@ -105251,7 +105213,7 @@
    "collection": "isa-tt",
    "name": "stand-mixer",
    "hash": "38ae7b5c6e",
-   "kind": "building-loose-appliance-kitchen",
+   "kind": "building-loose-kitchen",
    "size": "s",
    "wdh": [
     0.307,
@@ -106760,7 +106722,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.54
+   "thickRel": 0.53
   },
   {
    "kit": "isa-bathroom",
@@ -107551,7 +107513,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.4
+   "thickRel": 1.43
   },
   {
    "kit": "isa-bathroom",
@@ -110033,7 +109995,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.77
   },
   {
    "kit": "isa-homely",
@@ -112438,7 +112400,7 @@
    "collection": "isa-tt",
    "name": "toaster",
    "hash": "b2e3d39b99",
-   "kind": "building-loose-appliance-kitchen-toaster",
+   "kind": "building-loose-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.109,
@@ -112485,7 +112447,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.196 under min 0.2 (building-loose-appliance-kitchen-toaster)"
+     "text": "longest 0.196 under min 0.2 (building-loose-kitchen-toaster)"
     }
    ]
   },
@@ -115491,7 +115453,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.43
+   "thickRel": 1.4
   },
   {
    "kit": "isa-picnic",
@@ -115532,7 +115494,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.94
+   "thickRel": 1.89
   },
   {
    "kit": "isa-picnic",
@@ -115573,7 +115535,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.94
+   "thickRel": 1.89
   },
   {
    "kit": "isa-picnic",
@@ -115665,7 +115627,7 @@
    "collection": "isa-tt",
    "name": "radio",
    "hash": "5eecad730d",
-   "kind": "device-audio-radio",
+   "kind": "building-loose-audio-radio",
    "size": "s",
    "wdh": [
     0.385,
@@ -119002,7 +118964,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.9
   },
   {
    "kit": "isa-playground",
@@ -119982,7 +119944,7 @@
     "plastic"
    ],
    "variant": "isa-playground/shovel",
-   "thickRel": 1.18
+   "thickRel": 1.2
   },
   {
    "kit": "isa-playground",
@@ -120023,7 +119985,7 @@
     "wood-light"
    ],
    "variant": "isa-playground/shovel",
-   "thickRel": 1.2
+   "thickRel": 1.23
   },
   {
    "kit": "isa-playground",
@@ -124984,7 +124946,7 @@
     "plastic"
    ],
    "variant": "kay-blocks/decorative-block-azure",
-   "thickRel": 2.02
+   "thickRel": 2.07
   },
   {
    "kit": "kay-blocks",
@@ -125028,7 +124990,7 @@
     "plastic"
    ],
    "variant": "kay-blocks/decorative-block-azure",
-   "thickRel": 2.02
+   "thickRel": 2.07
   },
   {
    "kit": "kay-builder",
@@ -153509,7 +153471,7 @@
     "kay",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.73
+   "thickRel": 1.69
   },
   {
    "kit": "kay-furniture",
@@ -163044,7 +163006,7 @@
     "metal-iron-dark",
     "wood-mid"
    ],
-   "thickRel": 1
+   "thickRel": 1.02
   },
   {
    "kit": "kay-holiday",
@@ -163124,7 +163086,7 @@
     "special-liquid"
    ],
    "variant": "kay-holiday/snowball",
-   "thickRel": 2.03
+   "thickRel": 2.08
   },
   {
    "kit": "kay-holiday",
@@ -163368,14 +163330,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.35,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.35 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.36
   },
   {
    "kit": "kay-holiday",
@@ -166756,7 +166711,7 @@
    "kit": "kay-mixed",
    "name": "handheld-console",
    "hash": "03310587ea",
-   "kind": "device-console",
+   "kind": "resource-toy-console",
    "size": "s",
    "wdh": [
     0.114,
@@ -166794,7 +166749,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.88
   },
   {
    "kit": "kay-mixed",
@@ -166900,13 +166855,13 @@
     "stone-masonry-mid",
     "wood-dark"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.16
   },
   {
    "kit": "kay-mixed",
    "name": "instant-camera-a",
    "hash": "081edfb779",
-   "kind": "device-camera",
+   "kind": "actor-held-camera",
    "size": "s",
    "wdh": [
     0.18,
@@ -166965,7 +166920,7 @@
    "kit": "kay-mixed",
    "name": "instant-camera-green",
    "hash": "f7e810782c",
-   "kind": "device-camera",
+   "kind": "actor-held-camera",
    "size": "s",
    "wdh": [
     0.18,
@@ -167248,7 +167203,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.88
   },
   {
    "kit": "kay-mixed",
@@ -167343,7 +167298,7 @@
     "textile-cloth-light"
    ],
    "variant": "kay-mixed/plushie-chicken-a",
-   "thickRel": 1.62
+   "thickRel": 1.66
   },
   {
    "kit": "kay-mixed",
@@ -167391,7 +167346,7 @@
     "textile-cloth-mid"
    ],
    "variant": "kay-mixed/plushie-chicken-a",
-   "thickRel": 1.62
+   "thickRel": 1.65
   },
   {
    "kit": "kay-mixed",
@@ -167446,7 +167401,7 @@
     "tba"
    ],
    "variant": "kay-mixed/puzzle-cube-incomplete",
-   "thickRel": 2.2
+   "thickRel": 2.25
   },
   {
    "kit": "kay-mixed",
@@ -167501,7 +167456,7 @@
     "tba"
    ],
    "variant": "kay-mixed/puzzle-cube-incomplete",
-   "thickRel": 2.2
+   "thickRel": 2.25
   },
   {
    "kit": "kay-mixed",
@@ -167720,7 +167675,7 @@
     "kay",
     "wood-light"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.78
   },
   {
    "kit": "kay-mixed",
@@ -167961,7 +167916,7 @@
    "kit": "kay-mixed",
    "name": "wood-stove",
    "hash": "d04a3348de",
-   "kind": "building-loose-appliance-stove",
+   "kind": "building-loose-stove",
    "size": "m",
    "wdh": [
     0.36,
@@ -168001,7 +167956,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.93
   },
   {
    "kit": "kay-platformer",
@@ -178928,7 +178883,7 @@
    "kit": "kay-space",
    "name": "drill-structure",
    "hash": "fee241256f",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "l",
    "wdh": [
     2.368,
@@ -178970,7 +178925,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 0.93
+   "thickRel": 1.14
   },
   {
    "kit": "kay-space",
@@ -180294,7 +180249,7 @@
    "kit": "kay-space",
    "name": "windturbine-low",
    "hash": "6f2420a511",
-   "kind": "infra-industry-turbine",
+   "kind": "infra-turbine",
    "size": "l",
    "wdh": [
     1.547,
@@ -180343,13 +180298,13 @@
     "space",
     "tba"
    ],
-   "thickRel": 1.09
+   "thickRel": 1.56
   },
   {
    "kit": "kay-space",
    "name": "windturbine-tall",
    "hash": "a3c56e20c2",
-   "kind": "infra-industry-turbine",
+   "kind": "infra-turbine",
    "size": "l",
    "wdh": [
     2.253,
@@ -180391,7 +180346,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.86
   },
   {
    "kit": "kay-spook",
@@ -182166,7 +182121,7 @@
    "collection": "kay-rpg",
    "name": "anvil",
    "hash": "e7c0fb0509",
-   "kind": "infra-industry-forge-anvil",
+   "kind": "building-loose-forge-anvil",
    "size": "s",
    "wdh": [
     0.227,
@@ -182600,7 +182555,7 @@
    "collection": "kay-rpg",
    "name": "grindstone",
    "hash": "eb9d2ff377",
-   "kind": "infra-industry-forge-grinder",
+   "kind": "building-loose-forge-grinder",
    "size": "m",
    "wdh": [
     0.587,
@@ -185813,7 +185768,7 @@
    "collection": "ken-mini",
    "name": "air-hockey",
    "hash": "2636964245",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.766,
@@ -185871,7 +185826,7 @@
    "collection": "ken-mini",
    "name": "arcade-machine",
    "hash": "6c6a031eeb",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.498,
@@ -185930,7 +185885,7 @@
    "collection": "ken-mini",
    "name": "basketball-game",
    "hash": "6c823bcdac",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.712,
@@ -185990,7 +185945,7 @@
    "collection": "ken-mini",
    "name": "cash-register",
    "hash": "150923f456",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     1.077,
@@ -186045,7 +186000,7 @@
    "collection": "ken-mini",
    "name": "claw-machine",
    "hash": "8301dde486",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.657,
@@ -186154,7 +186109,7 @@
    "collection": "ken-mini",
    "name": "dance-machine",
    "hash": "fbfa882b42",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.753,
@@ -186266,7 +186221,7 @@
    "collection": "ken-mini",
    "name": "pinball",
    "hash": "dba7110a65",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.672,
@@ -186422,14 +186377,14 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.98
+   "thickRel": 1
   },
   {
    "kit": "ken-arcade",
    "collection": "ken-mini",
    "name": "slot-machine",
    "hash": "8b3cb1c704",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.593,
@@ -186489,7 +186444,7 @@
    "collection": "ken-mini",
    "name": "ticket-machine",
    "hash": "678242166d",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.474,
@@ -196857,7 +196812,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-fence-slope",
    "hash": "bc1a877fe7",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.583,
@@ -196902,7 +196857,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-fence",
    "hash": "3aef40341a",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.583,
@@ -196947,7 +196902,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-high-slope",
    "hash": "2f24ee76ab",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -196989,7 +196944,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-high",
    "hash": "06f9969fa8",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197031,7 +196986,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-sides",
    "hash": "dfd688b83e",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197076,7 +197031,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe-fence-slope",
    "hash": "74dc63377c",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.583,
@@ -197121,7 +197076,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe-fence",
    "hash": "21ab674393",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.583,
@@ -197166,7 +197121,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe-high-slope",
    "hash": "f69c7d650b",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197208,7 +197163,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe-high",
    "hash": "a4b00e3e49",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197250,7 +197205,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe-side",
    "hash": "fba4346500",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197295,7 +197250,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe",
    "hash": "951902c5d8",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197339,7 +197294,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars",
    "hash": "d6b9961c8d",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197383,7 +197338,7 @@
    "kit": "ken-factory",
    "name": "conveyor-corner",
    "hash": "534e649d9d",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197430,7 +197385,7 @@
    "kit": "ken-factory",
    "name": "conveyor-cross",
    "hash": "11fb7a9fd2",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197472,7 +197427,7 @@
    "kit": "ken-factory",
    "name": "conveyor-junction-t",
    "hash": "721434a4f6",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197516,7 +197471,7 @@
    "kit": "ken-factory",
    "name": "conveyor-long-sides",
    "hash": "a5dc366ca8",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     1.16,
@@ -197561,7 +197516,7 @@
    "kit": "ken-factory",
    "name": "conveyor-long-stripe-sides",
    "hash": "2631820a8a",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     1.16,
@@ -197606,7 +197561,7 @@
    "kit": "ken-factory",
    "name": "conveyor-long-stripe",
    "hash": "d35cd3a359",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     1.16,
@@ -197649,7 +197604,7 @@
    "kit": "ken-factory",
    "name": "conveyor-long",
    "hash": "dcb717ecdc",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     1.16,
@@ -197693,7 +197648,7 @@
    "kit": "ken-factory",
    "name": "conveyor-sides-cross",
    "hash": "b9ae7cb8a3",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197738,7 +197693,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe-corner",
    "hash": "237212bbf0",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197782,7 +197737,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe-cross",
    "hash": "12168def26",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197823,7 +197778,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe-junction-t",
    "hash": "c3ca734854",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197870,7 +197825,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe-sides-cross",
    "hash": "7da42fe7fa",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197911,7 +197866,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe-sides",
    "hash": "4d08576886",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197956,7 +197911,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe",
    "hash": "7566dacb31",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -198000,7 +197955,7 @@
    "kit": "ken-factory",
    "name": "conveyor",
    "hash": "0fecf383dd",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -198084,7 +198039,7 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 1.95
+   "thickRel": 1.87
   },
   {
    "kit": "ken-factory",
@@ -198129,7 +198084,7 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 1.34
+   "thickRel": 1.29
   },
   {
    "kit": "ken-factory",
@@ -198175,7 +198130,7 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 0.54
+   "thickRel": 0.52
   },
   {
    "kit": "ken-factory",
@@ -198311,7 +198266,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.68
   },
   {
    "kit": "ken-factory",
@@ -198352,7 +198307,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.74
+   "thickRel": 0.71
   },
   {
    "kit": "ken-factory",
@@ -198393,7 +198348,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.64
+   "thickRel": 0.61
   },
   {
    "kit": "ken-factory",
@@ -198434,7 +198389,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.63
   },
   {
    "kit": "ken-factory",
@@ -198528,7 +198483,7 @@
    "kit": "ken-factory",
    "name": "machine-bed",
    "hash": "127d845c6a",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     1.363,
@@ -198569,13 +198524,13 @@
     "plastic"
    ],
    "variant": "ken-factory/machine",
-   "thickRel": 0.68
+   "thickRel": 0.83
   },
   {
    "kit": "ken-factory",
    "name": "machine-connection-hole",
    "hash": "094b2de5b0",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.696,
@@ -198616,13 +198571,13 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-connection-pipe",
-   "thickRel": 0.68
+   "thickRel": 0.84
   },
   {
    "kit": "ken-factory",
    "name": "machine-connection-pipe",
    "hash": "4ba2f35eec",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.696,
@@ -198663,13 +198618,13 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-connection-pipe",
-   "thickRel": 0.68
+   "thickRel": 0.84
   },
   {
    "kit": "ken-factory",
    "name": "machine-fortified",
    "hash": "581f8e0793",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.696,
@@ -198710,13 +198665,13 @@
     "plastic"
    ],
    "variant": "ken-factory/machine",
-   "thickRel": 1.07
+   "thickRel": 1.32
   },
   {
    "kit": "ken-factory",
    "name": "machine-window-bar",
    "hash": "72710ef31d",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.696,
@@ -198760,13 +198715,13 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-window",
-   "thickRel": 1.04
+   "thickRel": 1.27
   },
   {
    "kit": "ken-factory",
    "name": "machine-window",
    "hash": "35f2e22e2e",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.696,
@@ -198810,13 +198765,13 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-window",
-   "thickRel": 1.04
+   "thickRel": 1.27
   },
   {
    "kit": "ken-factory",
    "name": "machine",
    "hash": "09fcb26d7e",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.696,
@@ -198857,7 +198812,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine",
-   "thickRel": 0.85
+   "thickRel": 1.05
   },
   {
    "kit": "ken-factory",
@@ -199676,7 +199631,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 1.98
+   "thickRel": 1.91
   },
   {
    "kit": "ken-factory",
@@ -199718,7 +199673,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 1.96
+   "thickRel": 1.88
   },
   {
    "kit": "ken-factory",
@@ -199761,7 +199716,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 2.52
+   "thickRel": 2.42
   },
   {
    "kit": "ken-factory",
@@ -199803,7 +199758,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 2.62
+   "thickRel": 2.52
   },
   {
    "kit": "ken-factory",
@@ -199848,7 +199803,7 @@
     "tba"
    ],
    "variant": "ken-factory/robot-arm-a",
-   "thickRel": 1.67
+   "thickRel": 1.61
   },
   {
    "kit": "ken-factory",
@@ -199893,13 +199848,13 @@
     "tba"
    ],
    "variant": "ken-factory/robot-arm-a",
-   "thickRel": 1.61
+   "thickRel": 1.55
   },
   {
    "kit": "ken-factory",
    "name": "scanner-high",
    "hash": "03370ae6ff",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.281,
@@ -199935,13 +199890,13 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.86
   },
   {
    "kit": "ken-factory",
    "name": "scanner-low",
    "hash": "e844962dbe",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.406,
@@ -199977,13 +199932,13 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.94
   },
   {
    "kit": "ken-factory",
    "name": "screen-flat",
    "hash": "b2895e637c",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -200027,7 +199982,7 @@
    "kit": "ken-factory",
    "name": "screen-hanging-small",
    "hash": "d44caa8623",
-   "kind": "device-screen",
+   "kind": "building-loose-screen",
    "size": "s",
    "wdh": [
     0.348,
@@ -200072,7 +200027,7 @@
    "kit": "ken-factory",
    "name": "screen-hanging-wide",
    "hash": "f19622bc8a",
-   "kind": "device-screen",
+   "kind": "building-loose-screen",
    "size": "m",
    "wdh": [
     0.522,
@@ -200117,7 +200072,7 @@
    "kit": "ken-factory",
    "name": "screen-panel-flat",
    "hash": "03ce38a62c",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -200162,7 +200117,7 @@
    "kit": "ken-factory",
    "name": "screen-panel-small",
    "hash": "7010259dcc",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.348,
@@ -200206,7 +200161,7 @@
    "kit": "ken-factory",
    "name": "screen-panel-wide",
    "hash": "a6b6e0a6a5",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -200251,7 +200206,7 @@
    "kit": "ken-factory",
    "name": "screen-small",
    "hash": "3fc29a987f",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.348,
@@ -200295,7 +200250,7 @@
    "kit": "ken-factory",
    "name": "screen-wide",
    "hash": "274141004a",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -208797,7 +208752,7 @@
    "kit": "ken-furniture",
    "name": "computer-keyboard",
    "hash": "b754a4fcde",
-   "kind": "device-computer-keyboard",
+   "kind": "building-loose-computer-keyboard",
    "size": "s",
    "wdh": [
     0.306,
@@ -208839,7 +208794,7 @@
    "kit": "ken-furniture",
    "name": "computer-screen",
    "hash": "56e71ed744",
-   "kind": "device-screen-monitor",
+   "kind": "building-loose-screen-monitor",
    "size": "s",
    "wdh": [
     0.357,
@@ -209153,7 +209108,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 2.2
+   "thickRel": 2.15
   },
   {
    "kit": "ken-furniture",
@@ -209416,7 +209371,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-blender",
    "hash": "8774751346",
-   "kind": "building-loose-appliance-kitchen-blender",
+   "kind": "building-loose-kitchen-blender",
    "size": "s",
    "wdh": [
     0.185,
@@ -209867,7 +209822,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-coffee-machine",
    "hash": "1ff64c68d1",
-   "kind": "building-loose-appliance-kitchen-coffeemaker",
+   "kind": "building-loose-kitchen-coffeemaker",
    "size": "s",
    "wdh": [
     0.251,
@@ -210145,7 +210100,7 @@
      }
     }
    ],
-   "thickRel": 1.97,
+   "thickRel": 1.93,
    "lint": [
     {
      "level": "error",
@@ -210547,7 +210502,7 @@
    "kit": "ken-furniture",
    "name": "laptop",
    "hash": "fbe87e430d",
-   "kind": "device-computer",
+   "kind": "building-loose-computer",
    "size": "s",
    "wdh": [
     0.333,
@@ -211079,7 +211034,7 @@
    "kit": "ken-furniture",
    "name": "radio",
    "hash": "22f5d234c0",
-   "kind": "device-audio-radio",
+   "kind": "building-loose-audio-radio",
    "size": "s",
    "wdh": [
     0.255,
@@ -211159,7 +211114,7 @@
     "ken",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.02
   },
   {
    "kit": "ken-furniture",
@@ -211542,7 +211497,7 @@
    "kit": "ken-furniture",
    "name": "speaker-small",
    "hash": "cdefb7ec3b",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "s",
    "wdh": [
     0.138,
@@ -211586,7 +211541,7 @@
    "kit": "ken-furniture",
    "name": "speaker",
    "hash": "4ca2a46b05",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "s",
    "wdh": [
     0.106,
@@ -212340,7 +212295,7 @@
    "kit": "ken-furniture",
    "name": "television-antenna",
    "hash": "ddde750ca7",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "s",
    "wdh": [
     0.303,
@@ -212381,7 +212336,7 @@
    "kit": "ken-furniture",
    "name": "television-modern",
    "hash": "9341e84f6c",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "m",
    "wdh": [
     0.626,
@@ -212424,7 +212379,7 @@
    "kit": "ken-furniture",
    "name": "television-vintage",
    "hash": "eb2217ccc5",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "s",
    "wdh": [
     0.419,
@@ -212480,7 +212435,7 @@
    "kit": "ken-furniture",
    "name": "toaster",
    "hash": "e9fb87f13e",
-   "kind": "building-loose-appliance-kitchen-toaster",
+   "kind": "building-loose-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.114,
@@ -212920,7 +212875,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 2.19
+   "thickRel": 2.14
   },
   {
    "kit": "ken-grave",
@@ -217640,7 +217595,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.42
   },
   {
    "kit": "ken-holiday",
@@ -217819,7 +217774,7 @@
     "textile-cloth-light",
     "wood-mid"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.94
   },
   {
    "kit": "ken-holiday",
@@ -217866,7 +217821,7 @@
     "wood-mid"
    ],
    "variant": "ken-holiday/sled",
-   "thickRel": 0.72
+   "thickRel": 0.74
   },
   {
    "kit": "ken-holiday",
@@ -217913,7 +217868,7 @@
     "wood-mid"
    ],
    "variant": "ken-holiday/sled",
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "ken-holiday",
@@ -218154,14 +218109,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.3,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.3 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.3
   },
   {
    "kit": "ken-holiday",
@@ -220294,7 +220242,7 @@
    "collection": "ken-city",
    "name": "wind-turbine-low",
    "hash": "4250f48763",
-   "kind": "infra-industry-turbine",
+   "kind": "infra-turbine",
    "size": "l",
    "wdh": [
     1.33,
@@ -220338,14 +220286,14 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.6
+   "thickRel": 0.86
   },
   {
    "kit": "ken-industrial",
    "collection": "ken-city",
    "name": "wind-turbine",
    "hash": "7ee9e22d30",
-   "kind": "infra-industry-turbine",
+   "kind": "infra-turbine",
    "size": "l",
    "wdh": [
     1.33,
@@ -220389,7 +220337,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.69
+   "thickRel": 0.98
   },
   {
    "kit": "ken-market",
@@ -220442,7 +220390,7 @@
    "collection": "ken-mini",
    "name": "cash-register",
    "hash": "bf703a9b08",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     1.077,
@@ -233856,7 +233804,7 @@
     "plastic"
    ],
    "variant": "ken-proto/vehicle",
-   "thickRel": 1.35
+   "thickRel": 1.37
   },
   {
    "kit": "ken-proto",
@@ -233908,7 +233856,7 @@
     "plastic"
    ],
    "variant": "ken-proto/vehicle",
-   "thickRel": 1.87
+   "thickRel": 1.9
   },
   {
    "kit": "ken-proto",
@@ -234859,7 +234807,7 @@
    "kit": "ken-racing",
    "name": "camera-exclusive",
    "hash": "40973b48e0",
-   "kind": "device-camera",
+   "kind": "actor-held-camera",
    "size": "m",
    "wdh": [
     0.205,
@@ -241387,7 +241335,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.82
   },
   {
    "kit": "ken-skate",
@@ -243163,7 +243111,7 @@
    "kit": "ken-space",
    "name": "desk-computer-corner",
    "hash": "9875f92391",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     1.053,
@@ -243207,7 +243155,7 @@
    "kit": "ken-space",
    "name": "desk-computer-screen",
    "hash": "b94da0b4e8",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.737,
@@ -243253,7 +243201,7 @@
    "kit": "ken-space",
    "name": "desk-computer",
    "hash": "e102eb90e7",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.737,
@@ -243860,7 +243808,7 @@
    "kit": "ken-space",
    "name": "machine-generator-large",
    "hash": "18c43f58a3",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "l",
    "wdh": [
     1.404,
@@ -243903,13 +243851,13 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.12
+   "thickRel": 1.38
   },
   {
    "kit": "ken-space",
    "name": "machine-generator",
    "hash": "c1c1168de6",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.983,
@@ -243956,13 +243904,13 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.31
+   "thickRel": 1.6
   },
   {
    "kit": "ken-space",
    "name": "machine-wireless-cable",
    "hash": "eaad247cda",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     1.053,
@@ -244010,13 +243958,13 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 0.72
+   "thickRel": 0.88
   },
   {
    "kit": "ken-space",
    "name": "machine-wireless",
    "hash": "3fc0275b50",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     1.053,
@@ -244060,7 +244008,7 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 0.85
+   "thickRel": 1.04
   },
   {
    "kit": "ken-space",
@@ -247029,7 +246977,7 @@
    "kit": "ken-station",
    "name": "computer-screen",
    "hash": "3c7d7fd7a0",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.8,
@@ -247081,7 +247029,7 @@
    "kit": "ken-station",
    "name": "computer-system",
    "hash": "3676ba6b13",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.9,
@@ -247133,7 +247081,7 @@
    "kit": "ken-station",
    "name": "computer-wide",
    "hash": "b082e31959",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.8,
@@ -247185,7 +247133,7 @@
    "kit": "ken-station",
    "name": "computer",
    "hash": "e675b18d46",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.4,
@@ -247236,7 +247184,7 @@
    "kit": "ken-station",
    "name": "display-wall-wide",
    "hash": "7b66ec7934",
-   "kind": "device-screen",
+   "kind": "building-loose-screen",
    "size": "m",
    "wdh": [
     0.6,
@@ -247285,7 +247233,7 @@
    "kit": "ken-station",
    "name": "display-wall",
    "hash": "8ef6e44d0c",
-   "kind": "device-screen",
+   "kind": "building-loose-screen",
    "size": "s",
    "wdh": [
     0.4,
@@ -248497,7 +248445,7 @@
    "kit": "ken-station",
    "name": "table-display-planet",
    "hash": "05463d60fc",
-   "kind": "device-screen",
+   "kind": "building-loose-screen",
    "size": "m",
    "wdh": [
     0.5,
@@ -254077,7 +254025,7 @@
    "kit": "ken-survival",
    "name": "workbench-grind",
    "hash": "0281317073",
-   "kind": "infra-industry-forge-grinder",
+   "kind": "building-loose-forge-grinder",
    "size": "m",
    "wdh": [
     0.418,
@@ -268867,7 +268815,7 @@
    "kit": "lpa-construction",
    "name": "cement-mixer",
    "hash": "382547e830",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.374,
@@ -268909,7 +268857,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.87
   },
   {
    "kit": "lpa-construction",
@@ -270474,7 +270422,7 @@
    "kit": "lpa-construction",
    "name": "radio",
    "hash": "14e688670a",
-   "kind": "device-audio-radio-walkietalkie",
+   "kind": "building-loose-audio-radio-walkietalkie",
    "size": "s",
    "wdh": [
     0.091,
@@ -271141,7 +271089,7 @@
     "metal-steel"
    ],
    "variant": "lpa-construction/steel-a",
-   "thickRel": 3.78
+   "thickRel": 3.63
   },
   {
    "kit": "lpa-construction",
@@ -273215,7 +273163,7 @@
    "kit": "lpa-home",
    "name": "blender",
    "hash": "70f6aedfe0",
-   "kind": "building-loose-appliance-kitchen-blender",
+   "kind": "building-loose-kitchen-blender",
    "size": "s",
    "wdh": [
     0.181,
@@ -273884,7 +273832,7 @@
    "kit": "lpa-home",
    "name": "computer",
    "hash": "0d7f9f3a79",
-   "kind": "device-computer-tower",
+   "kind": "building-loose-computer-tower",
    "size": "s",
    "wdh": [
     0.149,
@@ -273930,7 +273878,7 @@
    "kit": "lpa-home",
    "name": "console-c",
    "hash": "c42b82dcd4",
-   "kind": "device-console",
+   "kind": "resource-toy-console",
    "size": "s",
    "wdh": [
     0.136,
@@ -273967,13 +273915,13 @@
     "plastic"
    ],
    "variant": "lpa-home/console-c",
-   "thickRel": 0.8
+   "thickRel": 1.02
   },
   {
    "kit": "lpa-home",
    "name": "console-d",
    "hash": "72d2953a7a",
-   "kind": "device-console",
+   "kind": "resource-toy-console",
    "size": "s",
    "wdh": [
     0.207,
@@ -274008,7 +273956,7 @@
     "plastic"
    ],
    "variant": "lpa-home/console-c",
-   "thickRel": 0.77
+   "thickRel": 0.97
   },
   {
    "kit": "lpa-home",
@@ -274693,7 +274641,7 @@
    "kit": "lpa-home",
    "name": "keyboard",
    "hash": "b9e43d5207",
-   "kind": "device-computer-keyboard",
+   "kind": "building-loose-computer-keyboard",
    "size": "s",
    "wdh": [
     0.3,
@@ -274857,7 +274805,7 @@
    "kit": "lpa-home",
    "name": "laptop",
    "hash": "88f201809e",
-   "kind": "device-computer",
+   "kind": "building-loose-computer",
    "size": "s",
    "wdh": [
     0.401,
@@ -274935,7 +274883,7 @@
     "lpa",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.9
   },
   {
    "kit": "lpa-home",
@@ -274981,7 +274929,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.23,
+   "thickRel": 2.18,
    "lint": [
     {
      "level": "warning",
@@ -275082,7 +275030,7 @@
    "kit": "lpa-home",
    "name": "monitor",
    "hash": "89e6f68f39",
-   "kind": "device-screen-monitor",
+   "kind": "building-loose-screen-monitor",
    "size": "s",
    "wdh": [
     0.35,
@@ -275255,7 +275203,7 @@
    "kit": "lpa-home",
    "name": "phone",
    "hash": "04067ea164",
-   "kind": "device-audio-phone",
+   "kind": "building-loose-audio-phone",
    "size": "s",
    "wdh": [
     0.132,
@@ -275854,7 +275802,7 @@
    "kit": "lpa-home",
    "name": "speaker",
    "hash": "b59dbeda41",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "s",
    "wdh": [
     0.16,
@@ -276269,7 +276217,7 @@
    "kit": "lpa-home",
    "name": "tablet",
    "hash": "38fef90ba8",
-   "kind": "device-audio-phone",
+   "kind": "building-loose-audio-phone",
    "size": "s",
    "wdh": [
     0.242,
@@ -276315,7 +276263,7 @@
    "kit": "lpa-home",
    "name": "toaster",
    "hash": "6d427a8651",
-   "kind": "building-loose-appliance-kitchen-toaster",
+   "kind": "building-loose-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.118,
@@ -276540,7 +276488,7 @@
    "kit": "lpa-home",
    "name": "tv-a",
    "hash": "edcf55c326",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "s",
    "wdh": [
     0.379,
@@ -276584,7 +276532,7 @@
    "kit": "lpa-home",
    "name": "tv-b",
    "hash": "211529a740",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "m",
    "wdh": [
     0.554,
@@ -276965,7 +276913,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.02
+   "thickRel": 1.98
   },
   {
    "kit": "lpa-tools",
@@ -285296,7 +285244,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.59
   },
   {
    "kit": "lpa-west",
@@ -286087,7 +286035,7 @@
    "kit": "lpa-west",
    "name": "windmill",
    "hash": "5466c1fb14",
-   "kind": "infra-industry-turbine",
+   "kind": "infra-turbine",
    "size": "l",
    "wdh": [
     0.855,
@@ -286122,7 +286070,7 @@
     "metal-iron-dark",
     "tba"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.76
   },
   {
    "kit": "lpa-west",
@@ -286387,7 +286335,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/metal-twist-01",
-   "thickRel": 2.92
+   "thickRel": 2.81
   },
   {
    "kit": "m3-base",
@@ -286520,7 +286468,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/metal-twist-01",
-   "thickRel": 3.53
+   "thickRel": 3.39
   },
   {
    "kit": "m3-base",
@@ -286660,14 +286608,7 @@
     "plastic",
     "wood-mid"
    ],
-   "thickRel": 0.45,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.46
   },
   {
    "kit": "m3-base",
@@ -286986,7 +286927,7 @@
    "kit": "m3-base",
    "name": "anvil",
    "hash": "34887c7bbf",
-   "kind": "infra-industry-forge-anvil",
+   "kind": "building-loose-forge-anvil",
    "size": "s",
    "wdh": [
     0.213,
@@ -287199,7 +287140,7 @@
    "kit": "m3-base",
    "name": "arcade-machine-01",
    "hash": "db52ab6348",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.369,
@@ -288201,7 +288142,7 @@
    "kit": "m3-base",
    "name": "bellows",
    "hash": "8fcabb0f66",
-   "kind": "infra-industry-forge",
+   "kind": "building-loose-forge",
    "size": "s",
    "wdh": [
     0.202,
@@ -290652,7 +290593,7 @@
    "kit": "m3-base",
    "name": "cartoon-controller",
    "hash": "205b228a18",
-   "kind": "device-console",
+   "kind": "resource-toy-console",
    "size": "s",
    "wdh": [
     0.144,
@@ -290688,7 +290629,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.25,
+   "thickRel": 1.59,
    "mark": [
     "centered"
    ]
@@ -290860,7 +290801,7 @@
    "kit": "m3-base",
    "name": "cast-iron-log-burner",
    "hash": "53f648801d",
-   "kind": "building-loose-appliance-stove",
+   "kind": "building-loose-stove",
    "size": "s",
    "wdh": [
     0.258,
@@ -290896,13 +290837,13 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.94
   },
   {
    "kit": "m3-base",
    "name": "cast-iron-stove-door",
    "hash": "463829af13",
-   "kind": "building-loose-appliance-stove",
+   "kind": "building-loose-stove",
    "size": "m",
    "wdh": [
     0.582,
@@ -291004,7 +290945,7 @@
    "kit": "m3-base",
    "name": "cd",
    "hash": "ab08c097d9",
-   "kind": "device-media",
+   "kind": "resource-knowledge-media",
    "size": "s",
    "wdh": [
     0.19,
@@ -292998,7 +292939,7 @@
    "kit": "m3-base",
    "name": "computer-keyboard",
    "hash": "6e680be343",
-   "kind": "device-computer-keyboard",
+   "kind": "building-loose-computer-keyboard",
    "size": "s",
    "wdh": [
     0.362,
@@ -293062,7 +293003,7 @@
    "kit": "m3-base",
    "name": "computer-mouse-01",
    "hash": "195bfc12d2",
-   "kind": "device-computer-keyboard",
+   "kind": "building-loose-computer-keyboard",
    "size": "s",
    "wdh": [
     0.094,
@@ -293111,7 +293052,7 @@
    "kit": "m3-base",
    "name": "computer-screen",
    "hash": "240802c118",
-   "kind": "device-screen-monitor",
+   "kind": "building-loose-screen-monitor",
    "size": "s",
    "wdh": [
     0.351,
@@ -293161,7 +293102,7 @@
    "kit": "m3-base",
    "name": "computer-speaker",
    "hash": "9fc13dbe88",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "s",
    "wdh": [
     0.141,
@@ -293846,7 +293787,7 @@
    "kit": "m3-base",
    "name": "crt-monitor",
    "hash": "8d87004e1e",
-   "kind": "device-screen-monitor",
+   "kind": "building-loose-screen-monitor",
    "size": "s",
    "wdh": [
     0.308,
@@ -294137,7 +294078,7 @@
     "textile-cloth-dark"
    ],
    "variant": "m3-base/cushion-01",
-   "thickRel": 1.29
+   "thickRel": 1.26
   },
   {
    "kit": "m3-base",
@@ -294177,7 +294118,7 @@
     "textile-cloth-dark"
    ],
    "variant": "m3-base/cushion-01",
-   "thickRel": 2.03
+   "thickRel": 1.99
   },
   {
    "kit": "m3-base",
@@ -294343,7 +294284,7 @@
     "plastic"
    ],
    "variant": "m3-base/d6-dice",
-   "thickRel": 2.23
+   "thickRel": 2.27
   },
   {
    "kit": "m3-base",
@@ -294387,7 +294328,7 @@
     "plastic"
    ],
    "variant": "m3-base/d6-dice",
-   "thickRel": 2.26
+   "thickRel": 2.31
   },
   {
    "kit": "m3-base",
@@ -295883,7 +295824,7 @@
     "metal-iron-mid",
     "mounted"
    ],
-   "thickRel": 0.94,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "warning",
@@ -296515,7 +296456,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.16
   },
   {
    "kit": "m3-base",
@@ -298146,7 +298087,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -298806,7 +298747,7 @@
    "kit": "m3-base",
    "name": "game-cartridge-01",
    "hash": "af84585e63",
-   "kind": "device-media",
+   "kind": "resource-knowledge-media",
    "size": "s",
    "wdh": [
     0.174,
@@ -302883,7 +302824,7 @@
     "paper-cardboard",
     "pickup"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.82
   },
   {
    "kit": "m3-base",
@@ -306772,7 +306713,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 2.73,
+   "thickRel": 2.67,
    "lint": [
     {
      "level": "warning",
@@ -307591,7 +307532,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.89,
+   "thickRel": 1.84,
    "lint": [
     {
      "level": "warning",
@@ -309813,7 +309754,7 @@
     "plastic"
    ],
    "variant": "m3-base/pacifier-01",
-   "thickRel": 0.92
+   "thickRel": 0.94
   },
   {
    "kit": "m3-base",
@@ -309857,7 +309798,7 @@
     "plastic"
    ],
    "variant": "m3-base/pacifier-01",
-   "thickRel": 0.87
+   "thickRel": 0.89
   },
   {
    "kit": "m3-base",
@@ -311506,7 +311447,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 2.38
+   "thickRel": 2.43
   },
   {
    "kit": "m3-base",
@@ -313064,7 +313005,7 @@
     "m3",
     "metal-iron-mid"
    ],
-   "thickRel": 0.61,
+   "thickRel": 0.59,
    "lint": [
     {
      "level": "warning",
@@ -313235,7 +313176,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/metal-twist-01",
-   "thickRel": 2.81
+   "thickRel": 2.7
   },
   {
    "kit": "m3-base",
@@ -313705,7 +313646,7 @@
    "kit": "m3-base",
    "name": "retro-computer",
    "hash": "404c670e96",
-   "kind": "device-computer",
+   "kind": "building-loose-computer",
    "size": "s",
    "wdh": [
     0.274,
@@ -313750,7 +313691,7 @@
    "kit": "m3-base",
    "name": "retro-tv",
    "hash": "84be825b9b",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "m",
    "wdh": [
     0.5,
@@ -314332,7 +314273,7 @@
     "plastic"
    ],
    "variant": "m3-base/rocket-toy-01",
-   "thickRel": 1.6
+   "thickRel": 1.63
   },
   {
    "kit": "m3-base",
@@ -314375,7 +314316,7 @@
     "plastic"
    ],
    "variant": "m3-base/rocket-toy-01",
-   "thickRel": 1.85
+   "thickRel": 1.89
   },
   {
    "kit": "m3-base",
@@ -317119,7 +317060,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.38
+   "thickRel": 0.36
   },
   {
    "kit": "m3-base",
@@ -321659,7 +321600,7 @@
    "kit": "m3-base",
    "name": "toaster",
    "hash": "edfccdcbee",
-   "kind": "building-loose-appliance-kitchen-toaster",
+   "kind": "building-loose-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.225,
@@ -322715,7 +322656,7 @@
    "kit": "m3-base",
    "name": "usb-stick",
    "hash": "db4f98d7f0",
-   "kind": "device-media",
+   "kind": "resource-knowledge-media",
    "size": "s",
    "wdh": [
     0.049,
@@ -323036,7 +322977,7 @@
    "kit": "m3-base",
    "name": "vintage-phone",
    "hash": "0ca82f2162",
-   "kind": "device-audio-phone",
+   "kind": "building-loose-audio-phone",
    "size": "s",
    "wdh": [
     0.235,
@@ -323085,7 +323026,7 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 11749 over max 10000 (device)"
+     "text": "tpu 11749 over max 10000 (building-loose-audio)"
     }
    ]
   },
@@ -323142,7 +323083,7 @@
    "kit": "m3-base",
    "name": "vinyl",
    "hash": "8280253c93",
-   "kind": "device-media",
+   "kind": "resource-knowledge-media",
    "size": "s",
    "wdh": [
     0.305,
@@ -323283,7 +323224,7 @@
    "kit": "m3-base",
    "name": "walkie-talkie",
    "hash": "ee71908892",
-   "kind": "device-audio-radio-walkietalkie",
+   "kind": "building-loose-audio-radio-walkietalkie",
    "size": "s",
    "wdh": [
     0.098,
@@ -323718,7 +323659,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.94
   },
   {
    "kit": "m3-base",
@@ -324911,7 +324852,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 2.26
+   "thickRel": 2.18
   },
   {
    "kit": "m3-base",
@@ -328523,7 +328464,7 @@
    "kit": "medieval-forge",
    "name": "furnace",
    "hash": "4d85693755",
-   "kind": "infra-industry-forge",
+   "kind": "building-loose-forge",
    "size": "m",
    "wdh": [
     0.983,
@@ -328570,7 +328511,7 @@
    "kit": "medieval-forge",
    "name": "grinder-anim",
    "hash": "31f5576524",
-   "kind": "infra-industry-forge-grinder",
+   "kind": "building-loose-forge-grinder",
    "size": "m",
    "wdh": [
     0.522,
@@ -328630,7 +328571,7 @@
    "kit": "medieval-forge",
    "name": "grinder",
    "hash": "6ffbe3b7e3",
-   "kind": "infra-industry-forge-grinder",
+   "kind": "building-loose-forge-grinder",
    "size": "m",
    "wdh": [
     0.522,
@@ -334802,7 +334743,7 @@
    "kit": "pm-store",
    "name": "dj-booth",
    "hash": "3f78b8a6fc",
-   "kind": "device-audio",
+   "kind": "building-loose-audio",
    "size": "m",
    "wdh": [
     0.768,
@@ -343521,7 +343462,7 @@
    "kit": "quat-cyberpunk",
    "name": "computer-large",
    "hash": "1aae30eb1a",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.674,
@@ -343580,7 +343521,7 @@
    "kit": "quat-cyberpunk",
    "name": "computer",
    "hash": "ec2e94d03c",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.329,
@@ -345155,7 +345096,7 @@
    "kit": "quat-cyberpunk",
    "name": "tv-b",
    "hash": "d6f38ec2b5",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "m",
    "wdh": [
     0.632,
@@ -345201,7 +345142,7 @@
    "kit": "quat-cyberpunk",
    "name": "tv-tower",
    "hash": "c3195766b3",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "m",
    "wdh": [
     0.391,
@@ -345248,7 +345189,7 @@
    "kit": "quat-cyberpunk",
    "name": "tv",
    "hash": "ce3fa1a4b5",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "m",
    "wdh": [
     0.43,
@@ -348155,7 +348096,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.85
+   "thickRel": 1.8
   },
   {
    "kit": "quat-essentials",
@@ -360860,7 +360801,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 2.17
+   "thickRel": 2.12
   },
   {
    "kit": "quat-interior",
@@ -363653,7 +363594,7 @@
    "kit": "quat-megakit",
    "name": "computer",
    "hash": "c48f4cf3e9",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.335,
@@ -372130,7 +372071,7 @@
    "kit": "quat-props",
    "name": "anvil-log",
    "hash": "4d1763d088",
-   "kind": "infra-industry-forge-anvil",
+   "kind": "building-loose-forge-anvil",
    "size": "s",
    "wdh": [
     0.41,
@@ -372177,7 +372118,7 @@
    "kit": "quat-props",
    "name": "anvil",
    "hash": "94727827bf",
-   "kind": "infra-industry-forge-anvil",
+   "kind": "building-loose-forge-anvil",
    "size": "s",
    "wdh": [
     0.476,
@@ -375663,7 +375604,7 @@
    "kit": "quat-props",
    "name": "whetstone",
    "hash": "0d881befd7",
-   "kind": "infra-industry-forge-grinder",
+   "kind": "building-loose-forge-grinder",
    "size": "m",
    "wdh": [
     0.575,
@@ -383463,7 +383404,7 @@
    "kit": "quat-scifi-mod",
    "name": "computer-small",
    "hash": "bfddaa7331",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.255,
@@ -383518,7 +383459,7 @@
    "kit": "quat-scifi-mod",
    "name": "computer",
    "hash": "9f0efb63dd",
-   "kind": "device-computer-terminal",
+   "kind": "building-loose-computer-terminal",
    "size": "m",
    "wdh": [
     0.197,
@@ -383765,7 +383706,7 @@
    "kit": "quat-scifi-mod",
    "name": "pod",
    "hash": "50df788c45",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     0.615,
@@ -383806,7 +383747,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.56,
+   "thickRel": 1.91,
    "lint": [
     {
      "level": "warning",
@@ -386838,7 +386779,7 @@
     "qua",
     "tba"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.18
   },
   {
    "kit": "quat-shoot",
@@ -390894,7 +390835,7 @@
    "kit": "quat-survival",
    "name": "phone",
    "hash": "d704b4cfbf",
-   "kind": "device-audio-phone",
+   "kind": "building-loose-audio-phone",
    "size": "s",
    "wdh": [
     0.124,
@@ -391063,7 +391004,7 @@
    "kit": "quat-survival",
    "name": "radio",
    "hash": "72392334cc",
-   "kind": "device-audio-radio",
+   "kind": "building-loose-audio-radio",
    "size": "s",
    "wdh": [
     0.218,
@@ -407204,7 +407145,7 @@
    "collection": "rgp",
    "name": "anvil",
    "hash": "c610e94bd5",
-   "kind": "infra-industry-forge-anvil",
+   "kind": "building-loose-forge-anvil",
    "size": "m",
    "wdh": [
     0.299,
@@ -407636,7 +407577,7 @@
    "collection": "rgp",
    "name": "bellows",
    "hash": "e019cd5d3a",
-   "kind": "infra-industry-forge",
+   "kind": "building-loose-forge",
    "size": "s",
    "wdh": [
     0.468,
@@ -415535,7 +415476,7 @@
    "kit": "rgp-props",
    "name": "anvil-b",
    "hash": "82fb853b07",
-   "kind": "infra-industry-forge-anvil",
+   "kind": "building-loose-forge-anvil",
    "size": "s",
    "wdh": [
     0.256,
@@ -416972,7 +416913,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.81
   },
   {
    "kit": "rgp-vintage",
@@ -417286,7 +417227,7 @@
    "collection": "rgp",
    "name": "gramophone-record",
    "hash": "1fbb824baf",
-   "kind": "device-audio",
+   "kind": "building-loose-audio",
    "size": "m",
    "wdh": [
     0.374,
@@ -417338,7 +417279,7 @@
    "collection": "rgp",
    "name": "gramophone",
    "hash": "52c5823425",
-   "kind": "device-audio",
+   "kind": "building-loose-audio",
    "size": "m",
    "wdh": [
     0.374,
@@ -417429,7 +417370,7 @@
    "collection": "rgp",
    "name": "record",
    "hash": "39978518a6",
-   "kind": "device-media",
+   "kind": "resource-knowledge-media",
    "size": "s",
    "wdh": [
     0.252,
@@ -421180,7 +421121,7 @@
    "collection": "sq-props",
    "name": "air-hockey-table",
    "hash": "402bc69b66",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.529,
@@ -421231,7 +421172,7 @@
    "collection": "sq-props",
    "name": "arcade-cocktail",
    "hash": "ba6fe2054d",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.715,
@@ -421285,7 +421226,7 @@
    "collection": "sq-props",
    "name": "arcade-upright-alpha",
    "hash": "c17aa59fd5",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.403,
@@ -421341,7 +421282,7 @@
    "collection": "sq-props",
    "name": "arcade-upright-beta",
    "hash": "97e84470c0",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.541,
@@ -421397,7 +421338,7 @@
    "collection": "sq-props",
    "name": "arcade-upright-gamma",
    "hash": "17bb5b8844",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.379,
@@ -421451,7 +421392,7 @@
    "collection": "sq-props",
    "name": "claw-machine",
    "hash": "5b22cadea7",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.454,
@@ -421505,7 +421446,7 @@
    "collection": "sq-props",
    "name": "dance-stage",
    "hash": "281c569ced",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.634,
@@ -421560,7 +421501,7 @@
    "collection": "sq-props",
    "name": "driving-cab",
    "hash": "83954afd84",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.454,
@@ -421611,7 +421552,7 @@
    "collection": "sq-props",
    "name": "pinball",
    "hash": "a74413d8e8",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.415,
@@ -421661,7 +421602,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.888 under min 0.9 (device-arcade)"
+     "text": "longest 0.888 under min 0.9 (building-loose-arcade)"
     },
     {
      "level": "warning",
@@ -421725,7 +421666,7 @@
    "collection": "sq-props",
    "name": "skee-ball",
    "hash": "1c2ce45867",
-   "kind": "device-arcade",
+   "kind": "building-loose-arcade",
    "size": "m",
    "wdh": [
     0.294,
@@ -421924,7 +421865,7 @@
    "collection": "sq-props",
    "name": "camera-dome",
    "hash": "4936692547",
-   "kind": "device-camera",
+   "kind": "actor-held-camera",
    "size": "s",
    "wdh": [
     0.117,
@@ -422703,7 +422644,7 @@
    "collection": "sq-props",
    "name": "monitor-rig",
    "hash": "8ff969307b",
-   "kind": "device-screen",
+   "kind": "building-loose-screen",
    "size": "m",
    "wdh": [
     0.581,
@@ -423102,7 +423043,7 @@
     "wood-dark"
    ],
    "variant": "sq-cards/play-table",
-   "thickRel": 0.84
+   "thickRel": 0.82
   },
   {
    "kit": "sq-cards",
@@ -423251,7 +423192,7 @@
     "sq"
    ],
    "variant": "sq-carwash/blower-arch",
-   "thickRel": 0.74
+   "thickRel": 0.75
   },
   {
    "kit": "sq-carwash",
@@ -423304,14 +423245,14 @@
     "tba"
    ],
    "variant": "sq-carwash/brush-arch",
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "sq-carwash",
    "collection": "sq-props",
    "name": "conveyor-track",
    "hash": "cf2024e432",
-   "kind": "infra-industry-conveyor",
+   "kind": "infra-conveyor",
    "size": "m",
    "wdh": [
     0.175,
@@ -423403,7 +423344,7 @@
     "sq"
    ],
    "variant": "sq-carwash/blower-arch",
-   "thickRel": 0.68,
+   "thickRel": 0.69,
    "lint": [
     {
      "level": "warning",
@@ -423622,7 +423563,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.71
   },
   {
    "kit": "sq-carwash",
@@ -423675,7 +423616,7 @@
     "rubber",
     "sq"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.83
   },
   {
    "kit": "sq-casino",
@@ -423879,7 +423820,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.8
   },
   {
    "kit": "sq-casino",
@@ -424071,7 +424012,7 @@
     "textile-cloth-light",
     "wood-dark"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.97
   },
   {
    "kit": "sq-casino",
@@ -424124,7 +424065,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.7
   },
   {
    "kit": "sq-casino",
@@ -425089,7 +425030,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.01
+   "thickRel": 0.99
   },
   {
    "kit": "sq-gym",
@@ -425134,7 +425075,7 @@
     "sq",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.8
+   "thickRel": 2.74
   },
   {
    "kit": "sq-gym",
@@ -425184,12 +425125,12 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.42,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.42 wants min 0.5"
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -425690,7 +425631,7 @@
    "collection": "sq-props",
    "name": "vitals-console",
    "hash": "0fd0ace8c7",
-   "kind": "device-screen",
+   "kind": "building-loose-screen",
    "size": "s",
    "wdh": [
     0.403,
@@ -426023,7 +425964,7 @@
     "sq"
    ],
    "variant": "sq-laundry/washer-front",
-   "thickRel": 2.11
+   "thickRel": 2.06
   },
   {
    "kit": "sq-observatory",
@@ -426879,7 +426820,7 @@
    "collection": "sq-props",
    "name": "dj-booth",
    "hash": "8741e6a61c",
-   "kind": "device-audio",
+   "kind": "building-loose-audio",
    "size": "m",
    "wdh": [
     0.583,
@@ -427041,7 +426982,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.57
+   "thickRel": 1.54
   },
   {
    "kit": "sq-rink",
@@ -427392,7 +427333,7 @@
    "collection": "sq-props",
    "name": "speaker-stack",
    "hash": "2fa36ecc88",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "m",
    "wdh": [
     0.258,
@@ -427499,7 +427440,7 @@
    "collection": "sq-props",
    "name": "amp-stack",
    "hash": "0237371876",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "m",
    "wdh": [
     0.42,
@@ -427633,7 +427574,7 @@
    "collection": "sq-props",
    "name": "mic-stand",
    "hash": "bdcbe738b4",
-   "kind": "device-audio-mic",
+   "kind": "building-loose-audio-mic",
    "size": "m",
    "wdh": [
     0.316,
@@ -427685,7 +427626,7 @@
    "collection": "sq-props",
    "name": "mixing-console",
    "hash": "5cde4ab822",
-   "kind": "device-audio",
+   "kind": "building-loose-audio",
    "size": "m",
    "wdh": [
     0.604,
@@ -427747,7 +427688,7 @@
    "collection": "sq-props",
    "name": "studio-monitors",
    "hash": "b93fd03f4d",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "s",
    "wdh": [
     0.341,
@@ -430429,7 +430370,7 @@
    "kit": "styloo-farm",
    "name": "mixer",
    "hash": "e2cfa43320",
-   "kind": "infra-industry",
+   "kind": "resource-material-component",
    "size": "m",
    "wdh": [
     1.491,
@@ -430475,7 +430416,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.03,
+   "thickRel": 1.26,
    "lint": [
     {
      "level": "warning",
@@ -431087,7 +431028,7 @@
    "kit": "styloo-farm",
    "name": "smelter-large-anim",
    "hash": "84caaaf5ef",
-   "kind": "infra-industry-forge",
+   "kind": "building-loose-forge",
    "size": "l",
    "wdh": [
     2.678,
@@ -431159,7 +431100,7 @@
    "kit": "styloo-farm",
    "name": "smelter-large",
    "hash": "f08e89ce2c",
-   "kind": "infra-industry-forge",
+   "kind": "building-loose-forge",
    "size": "l",
    "wdh": [
     2.678,
@@ -431225,7 +431166,7 @@
    "kit": "styloo-farm",
    "name": "smelter-medium",
    "hash": "3dba525214",
-   "kind": "infra-industry-forge",
+   "kind": "building-loose-forge",
    "size": "l",
    "wdh": [
     2.101,
@@ -431276,7 +431217,7 @@
    "kit": "styloo-farm",
    "name": "smelter",
    "hash": "63b51e6270",
-   "kind": "infra-industry-forge",
+   "kind": "building-loose-forge",
    "size": "l",
    "wdh": [
     1.929,
@@ -435647,7 +435588,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 2.24
+   "thickRel": 2.19
   },
   {
    "kit": "styloo-furniture",
@@ -436677,7 +436618,7 @@
    "kit": "styloo-kitchen",
    "name": "blender",
    "hash": "57801692e6",
-   "kind": "building-loose-appliance-kitchen-blender",
+   "kind": "building-loose-kitchen-blender",
    "size": "s",
    "wdh": [
     0.149,
@@ -437687,7 +437628,7 @@
    "kit": "styloo-kitchen",
    "name": "toaster",
    "hash": "fbec53c8f0",
-   "kind": "building-loose-appliance-kitchen-toaster",
+   "kind": "building-loose-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.119,
@@ -440486,7 +440427,7 @@
    "kit": "styloo-school",
    "name": "coffee-maker",
    "hash": "15b0c455c1",
-   "kind": "building-loose-appliance-kitchen-coffeemaker",
+   "kind": "building-loose-kitchen-coffeemaker",
    "size": "s",
    "wdh": [
     0.226,
@@ -440595,7 +440536,7 @@
    "kit": "styloo-school",
    "name": "computer-mouse",
    "hash": "e843ebf475",
-   "kind": "device-computer-keyboard",
+   "kind": "building-loose-computer-keyboard",
    "size": "s",
    "wdh": [
     0.07,
@@ -441163,7 +441104,7 @@
    "kit": "styloo-school",
    "name": "keyboard",
    "hash": "7b97eef98b",
-   "kind": "device-computer-keyboard",
+   "kind": "building-loose-computer-keyboard",
    "size": "s",
    "wdh": [
     0.292,
@@ -441450,7 +441391,7 @@
     "sty"
    ],
    "variant": "styloo-school/locker",
-   "thickRel": 2.25,
+   "thickRel": 2.2,
    "mark": [
     "centered"
    ]
@@ -441497,7 +441438,7 @@
     "sty"
    ],
    "variant": "styloo-school/locker",
-   "thickRel": 2.25,
+   "thickRel": 2.2,
    "mark": [
     "centered"
    ]
@@ -441757,7 +441698,7 @@
    "kit": "styloo-school",
    "name": "monitor-crt",
    "hash": "604a4df2d5",
-   "kind": "device-screen-monitor",
+   "kind": "building-loose-screen-monitor",
    "size": "s",
    "wdh": [
     0.299,
@@ -441801,7 +441742,7 @@
    "kit": "styloo-school",
    "name": "monitor",
    "hash": "88a16becc0",
-   "kind": "device-screen-monitor",
+   "kind": "building-loose-screen-monitor",
    "size": "s",
    "wdh": [
     0.396,
@@ -442224,7 +442165,7 @@
    "kit": "styloo-school",
    "name": "pc-tower-old",
    "hash": "d623414dfd",
-   "kind": "device-computer-tower",
+   "kind": "building-loose-computer-tower",
    "size": "s",
    "wdh": [
     0.135,
@@ -442279,7 +442220,7 @@
    "kit": "styloo-school",
    "name": "pc-tower",
    "hash": "c4225e5f17",
-   "kind": "device-computer-tower",
+   "kind": "building-loose-computer-tower",
    "size": "s",
    "wdh": [
     0.176,
@@ -443120,7 +443061,7 @@
    "kit": "styloo-school",
    "name": "printer",
    "hash": "fd2472b47c",
-   "kind": "device-printer",
+   "kind": "building-loose-printer",
    "size": "s",
    "wdh": [
     0.293,
@@ -443161,13 +443102,13 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.42
   },
   {
    "kit": "styloo-school",
    "name": "projector",
    "hash": "41ab376333",
-   "kind": "device-camera",
+   "kind": "actor-held-camera",
    "size": "s",
    "wdh": [
     0.2,
@@ -443221,7 +443162,7 @@
    "kit": "styloo-school",
    "name": "radio",
    "hash": "97340e78ff",
-   "kind": "device-audio-radio",
+   "kind": "building-loose-audio-radio",
    "size": "s",
    "wdh": [
     0.322,
@@ -443265,7 +443206,7 @@
    "kit": "styloo-school",
    "name": "router",
    "hash": "ca657c0bb6",
-   "kind": "device-computer",
+   "kind": "building-loose-computer",
    "size": "s",
    "wdh": [
     0.239,
@@ -443975,12 +443916,12 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.49,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.49 wants min 0.5"
+     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -443988,7 +443929,7 @@
    "kit": "styloo-school",
    "name": "telephone",
    "hash": "e03ed9d182",
-   "kind": "device-audio-phone",
+   "kind": "building-loose-audio-phone",
    "size": "s",
    "wdh": [
     0.226,
@@ -444442,7 +444383,7 @@
    "kit": "styloo-school",
    "name": "tv-crt",
    "hash": "79cbf08388",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "s",
    "wdh": [
     0.414,
@@ -444505,7 +444446,7 @@
    "kit": "styloo-school",
    "name": "tv-flat",
    "hash": "be686bdf47",
-   "kind": "device-screen-tv",
+   "kind": "building-loose-screen-tv",
    "size": "m",
    "wdh": [
     0.573,
@@ -444595,7 +444536,7 @@
    "kit": "styloo-school",
    "name": "usb-stick-swivel",
    "hash": "e533eabbe3",
-   "kind": "device-media",
+   "kind": "resource-knowledge-media",
    "size": "s",
    "wdh": [
     0.063,
@@ -444648,7 +444589,7 @@
    "kit": "styloo-school",
    "name": "usb-stick",
    "hash": "a5bf839b03",
-   "kind": "device-media",
+   "kind": "resource-knowledge-media",
    "size": "s",
    "wdh": [
     0.07,
@@ -446653,7 +446594,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.18
+   "thickRel": 2.22
   },
   {
    "kit": "taalei-kit",
@@ -447007,7 +446948,7 @@
    "kit": "taalei-kit",
    "name": "barbecue",
    "hash": "e7fe9c96ac",
-   "kind": "building-loose-appliance-stove",
+   "kind": "building-loose-stove",
    "size": "m",
    "wdh": [
     0.376,
@@ -447046,7 +446987,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.97
+   "thickRel": 1.53
   },
   {
    "kit": "taalei-kit",
@@ -447168,7 +447109,7 @@
    "kit": "taalei-kit",
    "name": "boombox-compact",
    "hash": "9d925dc047",
-   "kind": "device-audio-radio",
+   "kind": "building-loose-audio-radio",
    "size": "s",
    "wdh": [
     0.176,
@@ -447216,7 +447157,7 @@
    "kit": "taalei-kit",
    "name": "boombox-doubledeck",
    "hash": "97d1ce78e6",
-   "kind": "device-audio-radio",
+   "kind": "building-loose-audio-radio",
    "size": "s",
    "wdh": [
     0.361,
@@ -447266,7 +447207,7 @@
    "kit": "taalei-kit",
    "name": "boombox",
    "hash": "3f386c2a3c",
-   "kind": "device-audio-radio",
+   "kind": "building-loose-audio-radio",
    "size": "s",
    "wdh": [
     0.273,
@@ -447316,7 +447257,7 @@
    "kit": "taalei-kit",
    "name": "copier",
    "hash": "89d8c0a853",
-   "kind": "device-printer",
+   "kind": "building-loose-printer",
    "size": "m",
    "wdh": [
     0.594,
@@ -447356,7 +447297,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.01,
+   "thickRel": 1.2,
    "lint": [
     {
      "level": "warning",
@@ -447369,7 +447310,7 @@
    "kit": "taalei-kit",
    "name": "desk-phone-retro",
    "hash": "a331f51f82",
-   "kind": "device-audio-phone",
+   "kind": "building-loose-audio-phone",
    "size": "s",
    "wdh": [
     0.259,
@@ -447412,7 +447353,7 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 10566 over max 10000 (device)"
+     "text": "tpu 10566 over max 10000 (building-loose-audio)"
     }
    ]
   },
@@ -447420,7 +447361,7 @@
    "kit": "taalei-kit",
    "name": "desk-phone-sleek",
    "hash": "386256121f",
-   "kind": "device-audio-phone",
+   "kind": "building-loose-audio-phone",
    "size": "s",
    "wdh": [
     0.25,
@@ -447470,7 +447411,7 @@
    "kit": "taalei-kit",
    "name": "desk-phone",
    "hash": "2dcc206456",
-   "kind": "device-audio-phone",
+   "kind": "building-loose-audio-phone",
    "size": "s",
    "wdh": [
     0.27,
@@ -447596,7 +447537,7 @@
     "tba"
    ],
    "variant": "taalei-kit/dice",
-   "thickRel": 2.24
+   "thickRel": 2.29
   },
   {
    "kit": "taalei-kit",
@@ -447701,7 +447642,7 @@
     "Figure8"
    ],
    "variant": "taalei-kit/drone",
-   "thickRel": 0.54
+   "thickRel": 0.55
   },
   {
    "kit": "taalei-kit",
@@ -447762,7 +447703,7 @@
     "Figure8"
    ],
    "variant": "taalei-kit/drone",
-   "thickRel": 0.51
+   "thickRel": 0.52
   },
   {
    "kit": "taalei-kit",
@@ -447813,7 +447754,7 @@
    "anim": [
     "PropSpin"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.54
   },
   {
    "kit": "taalei-kit",
@@ -447873,7 +447814,7 @@
     "Figure8"
    ],
    "variant": "taalei-kit/drone",
-   "thickRel": 0.51
+   "thickRel": 0.52
   },
   {
    "kit": "taalei-kit",
@@ -448029,7 +447970,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 1.84,
+   "thickRel": 1.77,
    "lint": [
     {
      "level": "error",
@@ -448078,7 +448019,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 1.54,
+   "thickRel": 1.48,
    "lint": [
     {
      "level": "error",
@@ -448126,7 +448067,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 1.24,
+   "thickRel": 1.2,
    "lint": [
     {
      "level": "error",
@@ -448778,7 +448719,7 @@
     "metal-iron-dark",
     "mounted"
    ],
-   "thickRel": 0.92,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "warning",
@@ -448895,7 +448836,7 @@
    "kit": "taalei-kit",
    "name": "jukebox-diner",
    "hash": "96609aab92",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "m",
    "wdh": [
     0.561,
@@ -448944,7 +448885,7 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 10837 over max 10000 (device)"
+     "text": "tpu 10837 over max 10000 (building-loose-audio)"
     },
     {
      "level": "warning",
@@ -448957,7 +448898,7 @@
    "kit": "taalei-kit",
    "name": "jukebox-space",
    "hash": "d83df15a1f",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "m",
    "wdh": [
     0.648,
@@ -449016,7 +448957,7 @@
    "kit": "taalei-kit",
    "name": "jukebox",
    "hash": "95fb573f0c",
-   "kind": "device-audio-speaker",
+   "kind": "building-loose-audio-speaker",
    "size": "m",
    "wdh": [
     0.576,
@@ -449511,7 +449452,7 @@
    "kit": "taalei-kit",
    "name": "movie-camera-studio",
    "hash": "b0612d4c1a",
-   "kind": "device-camera",
+   "kind": "actor-held-camera",
    "size": "m",
    "wdh": [
     0.313,
@@ -449567,7 +449508,7 @@
    "kit": "taalei-kit",
    "name": "movie-camera-tripod",
    "hash": "96fa0d8150",
-   "kind": "device-camera",
+   "kind": "actor-held-camera",
    "size": "m",
    "wdh": [
     0.407,
@@ -449626,7 +449567,7 @@
    "kit": "taalei-kit",
    "name": "movie-camera",
    "hash": "0ef14cf1fa",
-   "kind": "device-camera",
+   "kind": "actor-held-camera",
    "size": "m",
    "wdh": [
     0.385,
@@ -449720,7 +449661,7 @@
    "anim": [
     "swing"
    ],
-   "thickRel": 0.5,
+   "thickRel": 0.51,
    "lint": [
     {
      "level": "error",
@@ -450736,7 +450677,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 3.03
+   "thickRel": 2.96
   },
   {
    "kit": "taalei-kit",
@@ -450801,7 +450742,7 @@
    "kit": "taalei-kit",
    "name": "retro-laptop",
    "hash": "d3df3002fa",
-   "kind": "device-computer",
+   "kind": "building-loose-computer",
    "size": "s",
    "wdh": [
     0.34,
@@ -450848,7 +450789,7 @@
    "kit": "taalei-kit",
    "name": "retro-pc",
    "hash": "adae741cd0",
-   "kind": "device-computer",
+   "kind": "building-loose-computer",
    "size": "s",
    "wdh": [
     0.324,
@@ -452953,7 +452894,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 2.29,
+   "thickRel": 2.2,
    "mark": [
     "centered"
    ]
@@ -453004,7 +452945,7 @@
      }
     }
    ],
-   "thickRel": 0.6,
+   "thickRel": 0.58,
    "lint": [
     {
      "level": "error",
@@ -453062,7 +453003,7 @@
      }
     }
    ],
-   "thickRel": 0.68,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "error",
@@ -453127,7 +453068,7 @@
      }
     }
    ],
-   "thickRel": 2.06,
+   "thickRel": 1.98,
    "lint": [
     {
      "level": "warning",
@@ -453176,7 +453117,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 1.8,
+   "thickRel": 1.73,
    "mark": [
     "grounded",
     "centered"
@@ -453217,7 +453158,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 1.43,
+   "thickRel": 1.38,
    "lint": [
     {
      "level": "warning",
@@ -454546,7 +454487,7 @@
     "rubber"
    ],
    "variant": "taalei-kit/tricycle",
-   "thickRel": 0.53,
+   "thickRel": 0.54,
    "lint": [
     {
      "level": "warning",
@@ -454602,7 +454543,7 @@
     "rubber"
    ],
    "variant": "taalei-kit/tricycle",
-   "thickRel": 0.54,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "warning",
@@ -454658,14 +454599,7 @@
     "rubber"
    ],
    "variant": "taalei-kit/tricycle",
-   "thickRel": 0.43,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.43 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.44
   },
   {
    "kit": "taalei-kit",
@@ -454862,7 +454796,7 @@
    "kit": "taalei-kit",
    "name": "turntable-dj",
    "hash": "d658f3b63a",
-   "kind": "device-audio",
+   "kind": "building-loose-audio",
    "size": "s",
    "wdh": [
     0.453,
@@ -454911,7 +454845,7 @@
    "kit": "taalei-kit",
    "name": "turntable-retro",
    "hash": "224092f864",
-   "kind": "device-audio",
+   "kind": "building-loose-audio",
    "size": "m",
    "wdh": [
     0.47,
@@ -454971,7 +454905,7 @@
    "kit": "taalei-kit",
    "name": "turntable",
    "hash": "90007ac7bd",
-   "kind": "device-audio",
+   "kind": "building-loose-audio",
    "size": "s",
    "wdh": [
     0.452,
@@ -455026,7 +454960,7 @@
    "kit": "taalei-kit",
    "name": "typewriter-office",
    "hash": "40512e4efe",
-   "kind": "device-printer",
+   "kind": "building-loose-printer",
    "size": "s",
    "wdh": [
     0.47,
@@ -455069,7 +455003,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 0.95,
+   "thickRel": 1.13,
    "lint": [
     {
      "level": "warning",
@@ -455082,7 +455016,7 @@
    "kit": "taalei-kit",
    "name": "typewriter-portable",
    "hash": "ac59222d75",
-   "kind": "device-printer",
+   "kind": "building-loose-printer",
    "size": "s",
    "wdh": [
     0.376,
@@ -455125,7 +455059,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 0.9,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
@@ -455138,7 +455072,7 @@
    "kit": "taalei-kit",
    "name": "typewriter",
    "hash": "1ff9612d9f",
-   "kind": "device-printer",
+   "kind": "building-loose-printer",
    "size": "s",
    "wdh": [
     0.417,
@@ -455181,7 +455115,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 0.97,
+   "thickRel": 1.16,
    "lint": [
     {
      "level": "warning",
@@ -455246,7 +455180,7 @@
    "kit": "taalei-kit",
    "name": "windmill",
    "hash": "92117677a0",
-   "kind": "infra-industry-turbine",
+   "kind": "infra-turbine",
    "size": "l",
    "wdh": [
     1.24,
@@ -455288,7 +455222,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.58,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
@@ -455345,7 +455279,7 @@
      }
     }
    ],
-   "thickRel": 1.56,
+   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -455394,7 +455328,7 @@
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 1.99,
+   "thickRel": 1.92,
    "mark": [
     "grounded",
     "centered"
@@ -455435,7 +455369,7 @@
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 1.45,
+   "thickRel": 1.4,
    "lint": [
     {
      "level": "warning",
@@ -455498,7 +455432,7 @@
      }
     }
    ],
-   "thickRel": 0.55,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "error",
@@ -462663,7 +462597,7 @@
     "rubber",
     "wood-dark"
    ],
-   "thickRel": 1.48,
+   "thickRel": 1.44,
    "lint": [
     {
      "level": "warning",
@@ -464010,7 +463944,7 @@
    "collection": "wizp-eastern",
    "name": "forge",
    "hash": "f0a889d454",
-   "kind": "infra-industry-forge",
+   "kind": "building-loose-forge",
    "size": "s",
    "wdh": [
     0.465,
