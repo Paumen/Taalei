@@ -518,7 +518,7 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 
 .sectie.paneel .sectie-kop { border-bottom: 0; margin: 0 4px; padding-bottom: 0; }
 
-.rooster.soorten { column-gap: 0; }
+.rooster.soorten { grid-template-columns: repeat(var(--kolommen, 1), minmax(0, 1fr)); column-gap: 0; }
 .soorten > .kaart-houder { padding: 16px 5px 0; }
 .soorten > .kaart-houder > .kaart-kies { top: 16px; left: 5px; }
 

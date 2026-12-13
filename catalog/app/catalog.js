@@ -378,31 +378,74 @@ function kindColor(id) {
 }
 
 function kindPanels(parts) {
-  const chains = parts.map((p) => (p.id === WITHOUT ? [] : kindChain(p.id)));
   const panels = new Map();
-  parts.forEach((part, i) => {
-    const holdsOthers = chains.some((chain, j) => j !== i && chain.includes(part.id));
-    const id = part.id === WITHOUT || holdsOthers ? part.id : chains[i].at(-2) ?? part.id;
+  for (const part of parts) {
+    const chain = part.id === WITHOUT ? [] : kindChain(part.id);
+    const id = part.id === WITHOUT ? WITHOUT : chain[Math.min(1, chain.length - 1)];
     if (!panels.has(id)) panels.set(id, { id, title: kindTitle(id), color: kindColor(id), kinds: [] });
-    const name = part.id === WITHOUT ? 'No kind' : register.kinds.get(part.id)?.name ?? part.id;
+    const below = chain.slice(chain.indexOf(id) + 1).map((k) => register.kinds.get(k)?.name ?? k);
+    const name = part.id === WITHOUT ? 'No kind' : below.join(' › ') || register.kinds.get(id)?.name || id;
     panels.get(id).kinds.push({ name, models: part.models });
-  });
+  }
   return [...panels.values()];
 }
 
-function outlineKinds(grid) {
-  const cols = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
-  const cells = [...grid.children];
-  const same = (i, j) => cells[j]?.dataset.soort === cells[i].dataset.soort;
-  cells.forEach((cell, i) => {
-    const top = !same(i, i - cols);
+function placeKinds(grid, cols) {
+  const runs = [];
+  for (const cell of grid.children) {
+    if (runs.at(-1)?.kind !== cell.dataset.soort) runs.push({ kind: cell.dataset.soort, cells: [] });
+    runs.at(-1).cells.push(cell);
+  }
+  const at = new Map();
+  const placed = [];
+  let x = 0;
+  let y = 0;
+  let order = 0;
+  while (runs.length) {
+    let pick = 0;
+    if (x > 0 && runs[0].cells.length > cols - x) {
+      pick = runs.reduce((best, run, i) =>
+        run.cells.length <= cols - x && run.cells.length > (runs[best]?.cells.length ?? 0) ? i : best, -1);
+      if (pick < 0) pick = 0;
+      if (runs[pick].cells.length > cols - x) { x = 0; y++; }
+    }
+    const [run] = runs.splice(pick, 1);
+    const [first] = run.cells;
+    first.style.gridColumnStart = x === 0 && order ? '1' : '';
+    const label = first.querySelector('.soort-label');
+    if (label) label.style.maxWidth = `calc(${Math.min(run.cells.length, cols - x) * 100}% - 10px)`;
+    for (const cell of run.cells) {
+      cell.style.order = order++;
+      at.set(`${x},${y}`, run.kind);
+      placed.push([cell, x, y]);
+      if (++x === cols) { x = 0; y++; }
+    }
+  }
+  for (const [cell, cx, cy] of placed) {
+    const kind = cell.dataset.soort;
+    const top = at.get(`${cx},${cy - 1}`) !== kind;
+    const next = at.get(`${cx + 1},${cy}`) === kind && at.get(`${cx + 1},${cy - 1}`) !== kind;
     cell.toggleAttribute('data-kop', top);
-    cell.toggleAttribute('data-eind', top && (i % cols === cols - 1 || !same(i, i + 1) || same(i + 1, i + 1 - cols)));
-  });
+    cell.toggleAttribute('data-eind', top && !next);
+  }
 }
 
-new ResizeObserver(() => {
-  for (const grid of panel.querySelectorAll('.rooster.soorten')) outlineKinds(grid);
+const narrow = matchMedia('(max-width: 560px)');
+let panelWidth = panel.clientWidth;
+let kindCols = 0;
+
+function layoutKinds(force = false) {
+  const perRow = Number(document.body.style.getPropertyValue('--per-rij')) || 0;
+  const cols = perRow || Math.max(1, Math.floor((panelWidth - 12) / (narrow.matches ? 76 : 112)));
+  if (cols === kindCols && !force) return;
+  kindCols = cols;
+  panel.style.setProperty('--kolommen', cols);
+  for (const grid of panel.querySelectorAll('.rooster.soorten')) placeKinds(grid, cols);
+}
+
+new ResizeObserver(([entry]) => {
+  panelWidth = entry.contentRect.width;
+  layoutKinds();
 }).observe(panel);
 
 function sectionsFor(models) {
@@ -543,9 +586,9 @@ function buildPanel() {
       });
     });
     panel.append(section);
-    if (byKind) outlineKinds(grid);
     sections.push({ element: section, cards: own, countEl });
   }
+  layoutKinds(true);
 }
 
 function kindLabel(name, kindCards) {
@@ -1149,6 +1192,7 @@ async function start() {
     if (n) document.body.style.setProperty('--per-rij', n);
     else document.body.style.removeProperty('--per-rij');
     document.body.toggleAttribute('data-per-rij', Boolean(n));
+    layoutKinds();
   };
   setPerRow(readStore('catalogus-per-rij').n ?? '');
   perRowChoice.addEventListener('change', () => {
