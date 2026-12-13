@@ -3799,42 +3799,6 @@
      ]
     },
     {
-     "id": "decor-sign",
-     "longest.min": 0.45,
-     "longest.max": 1.2,
-     "thin.min": 0.005,
-     "scale": {
-      "small": 0.4,
-      "big": 2
-     },
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "tpu.max": 5000,
-     "palette.textile-cloth-dark": [
-      "hunter"
-     ],
-     "nouns": [
-      "sign"
-     ],
-     "children": [
-      {
-       "id": "decor-sign-lettering",
-       "longest.min": 0.4,
-       "longest.max": 0.7,
-       "nouns": [
-        "lettering",
-        "letter sign",
-        "name sign",
-        "marquee"
-       ]
-      }
-     ]
-    },
-    {
      "id": "decor-monument",
      "children": [
       {
@@ -4774,63 +4738,6 @@
          "nouns": [
           "stone lantern",
           "toro"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "infra-marker-sign",
-       "children": [
-        {
-         "id": "infra-marker-sign-road",
-         "longest.min": 0.8,
-         "longest.max": 2.5,
-         "scale": {
-          "small": 0.4,
-          "big": 2
-         },
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "tpu.max": 5000,
-         "palette.textile-cloth-dark": [
-          "hunter"
-         ],
-         "nouns": [
-          "road sign",
-          "stop sign",
-          "highway sign",
-          "chevron sign"
-         ]
-        },
-        {
-         "id": "infra-marker-sign-post",
-         "longest.min": 0.5,
-         "longest.max": 1.4,
-         "scale": {
-          "small": 0.4,
-          "big": 2
-         },
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "tpu.max": 5000,
-         "palette.textile-cloth-dark": [
-          "hunter"
-         ],
-         "nouns": [
-          "signpost",
-          "direction sign",
-          "direction arrow",
-          "sign on a post"
          ]
         }
        ]
@@ -5939,33 +5846,68 @@
   },
   {
    "id": "sweep",
-   "nouns": []
-  },
-  {
-   "id": "tbd",
+   "nouns": [],
    "children": [
     {
-     "id": "tbd-sign",
+     "id": "sweep-sign",
+     "longest.min": 0.45,
+     "longest.max": 1.2,
+     "thin.min": 0.005,
+     "scale": {
+      "small": 0.4,
+      "big": 2
+     },
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "palette.textile-cloth-dark": [
+      "hunter"
+     ],
+     "nouns": [
+      "sign"
+     ],
      "children": [
       {
-       "id": "tbd-sign-floor",
+       "id": "sweep-sign-lettering",
+       "longest.min": 0.4,
+       "longest.max": 0.7,
+       "nouns": [
+        "lettering",
+        "letter sign",
+        "name sign",
+        "marquee"
+       ]
+      },
+      {
+       "id": "sweep-sign-road",
+       "longest.min": 0.8,
+       "longest.max": 2.5,
+       "nouns": [
+        "road sign",
+        "stop sign",
+        "highway sign",
+        "chevron sign"
+       ]
+      },
+      {
+       "id": "sweep-sign-post",
+       "longest.min": 0.5,
+       "longest.max": 1.4,
+       "nouns": [
+        "signpost",
+        "direction sign",
+        "direction arrow",
+        "sign on a post"
+       ]
+      },
+      {
+       "id": "sweep-sign-floor",
        "longest.min": 0.3,
        "longest.max": 0.9,
-       "scale": {
-        "small": 0.4,
-        "big": 2
-       },
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
        "nouns": [
         "floor sign",
         "wet floor sign",
@@ -5974,24 +5916,9 @@
        ]
       },
       {
-       "id": "tbd-sign-menu",
+       "id": "sweep-sign-menu",
        "longest.min": 0.2,
        "longest.max": 1.2,
-       "scale": {
-        "small": 0.4,
-        "big": 2
-       },
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
        "nouns": [
         "menu board",
         "price board",
@@ -6003,6 +5930,9 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tbd"
   },
   {
    "id": "building",

@@ -51,7 +51,7 @@ const SCALE_TABS = [
       'infra-trap'],
   },
   { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building-finished', 'infra', 'infra-road', 'infra-path', 'infra-track', 'infra-bridge', 'building-finished-structure-mine', 'resource-material-component-pipe', 'infra-playground', 'infra-skatepark', 'building-fixed-heating', 'building-fixed-stove', 'building-fixed', 'building-fixed-solar', 'building-fixed-antenna', 'building-fixed-oven', 'building-fixed-extractor', 'building-loose-laundry', 'building-loose-fridge', 'building-loose-microwave',
-    'decor-sign', 'decor-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'building-structure-fireplace'] },
+    'sweep-sign', 'decor-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'building-structure-fireplace'] },
   { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['building-structure-chimney', 'building-structure-window', 'building-structure-pillar', 'infra-tunnel', 'infra-puzzle', 'infra-ramp', 'building-fixed-door', 'infra-barrier-gate', 'building-structure-floor', 'building-structure-roof', 'building-structure-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'building-structure-doorway', 'building-structure-stairs', 'infra-ladder', 'infra-platform'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
