@@ -27527,7 +27527,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 761
+   "count": 758
   },
   {
    "id": "resource-currency",
@@ -27597,7 +27597,7 @@
    "name": "Material",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 523
+   "count": 520
   },
   {
    "id": "resource-material-raw",
@@ -27660,7 +27660,7 @@
    "name": "Part",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 257
+   "count": 254
   },
   {
    "id": "resource-material-part-hardware",
@@ -27752,13 +27752,6 @@
    "type": "kind",
    "description": "Springs and spring pads.",
    "count": 4
-  },
-  {
-   "id": "resource-material-part-hydrant",
-   "name": "Hydrant",
-   "type": "kind",
-   "description": "Fire hydrant.",
-   "count": 3
   },
   {
    "id": "resource-material-part-grate",
@@ -28530,7 +28523,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1154
+   "count": 1158
   },
   {
    "id": "infra-barrier",
@@ -28967,7 +28960,7 @@
    "name": "Public utility",
    "type": "kind",
    "description": "Power, water and signal: tanks, water towers, turbines, generators, antennas, dishes.",
-   "count": 32
+   "count": 36
   },
   {
    "id": "infra-utility-tank",
@@ -28996,6 +28989,13 @@
    "type": "kind",
    "description": "satellite dish, antenna, radar",
    "count": 10
+  },
+  {
+   "id": "infra-utility-hydrant",
+   "name": "Hydrant",
+   "type": "kind",
+   "description": "Fire hydrant.",
+   "count": 3
   },
   {
    "id": "env",
@@ -30995,7 +30995,7 @@
    "name": "Device",
    "type": "kind",
    "description": "",
-   "count": 243
+   "count": 242
   },
   {
    "id": "device-appliance",
@@ -31100,7 +31100,7 @@
    "name": "Electronics",
    "type": "kind",
    "description": "",
-   "count": 116
+   "count": 115
   },
   {
    "id": "device-electronics-audio",
@@ -33136,6 +33136,7 @@
   "infra-track",
   "infra-trap",
   "infra-utility-antenna",
+  "infra-utility-hydrant",
   "infra-utility-tank",
   "infra-utility-turbine",
   "infra-well",
@@ -33179,7 +33180,6 @@
   "resource-material-part-fastener",
   "resource-material-part-grate",
   "resource-material-part-hook",
-  "resource-material-part-hydrant",
   "resource-material-part-lever",
   "resource-material-part-spring",
   "resource-material-part-tap",
@@ -35998,6 +35998,11 @@
    "longest.max": 30,
    "tpu.max": 5000
   },
+  "infra-utility": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
   "infra-utility-antenna": {
    "high.max": 8,
    "longest.min": 0.3,
@@ -36008,6 +36013,12 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
+  },
+  "infra-utility-hydrant": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.45,
+   "tpu.max": 5000
   },
   "infra-utility-tank": {
    "high.max": 8,
@@ -36324,12 +36335,6 @@
    "longest.min": 0.15,
    "longest.max": 0.35,
    "tpu.max": 10000
-  },
-  "resource-material-part-hydrant": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.45,
-   "tpu.max": 5000
   },
   "resource-material-part-kitbash": {
    "high.max": 8,
@@ -38912,7 +38917,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.75
+   "thickRel": 0.76
   },
   {
    "kit": "3dm-electronics",
@@ -40369,7 +40374,7 @@
    "collection": "3dm",
    "name": "electrical-box",
    "hash": "8c66482128",
-   "kind": "device-electronics",
+   "kind": "infra-utility",
    "size": "m",
    "wdh": [
     0.467,
@@ -40406,7 +40411,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.17
   },
   {
    "kit": "3dm-industrial",
@@ -41000,7 +41005,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.45,
+   "thickRel": 1.38,
    "lint": [
     {
      "level": "warning",
@@ -41882,7 +41887,7 @@
     "metal-steel",
     "space"
    ],
-   "thickRel": 1.76
+   "thickRel": 1.91
   },
   {
    "kit": "3dm-scifi",
@@ -42027,7 +42032,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.62
+   "thickRel": 1.75
   },
   {
    "kit": "3dm-scifi",
@@ -128325,7 +128330,7 @@
    "kit": "kay-city",
    "name": "fire-hydrant",
    "hash": "225cca4968",
-   "kind": "resource-material-part-hydrant",
+   "kind": "infra-utility-hydrant",
    "size": "s",
    "wdh": [
     0.198,
@@ -128360,7 +128365,7 @@
     "special"
    ],
    "specialBand": "8,0",
-   "thickRel": 1.58
+   "thickRel": 1.27
   },
   {
    "kit": "kay-city",
@@ -166181,7 +166186,7 @@
    "kit": "kay-mixed",
    "name": "fire-hydrant",
    "hash": "33cbbf92c8",
-   "kind": "resource-material-part-hydrant",
+   "kind": "infra-utility-hydrant",
    "size": "s",
    "wdh": [
     0.194,
@@ -166217,7 +166222,7 @@
     "kay",
     "metal-iron-dark"
    ],
-   "thickRel": 1.48
+   "thickRel": 1.19
   },
   {
    "kit": "kay-mixed",
@@ -170736,7 +170741,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.62
   },
   {
    "kit": "kay-platformer",
@@ -170776,7 +170781,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 0.63
+   "thickRel": 0.69
   },
   {
    "kit": "kay-platformer",
@@ -174204,7 +174209,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.91
   },
   {
    "kit": "kay-resources",
@@ -180494,7 +180499,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.9
   },
   {
    "kit": "kay-space",
@@ -180542,7 +180547,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.52
+   "thickRel": 0.5
   },
   {
    "kit": "kay-spook",
@@ -189881,7 +189886,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.91
   },
   {
    "kit": "ken-car",
@@ -198264,7 +198269,7 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 1.56
+   "thickRel": 1.7
   },
   {
    "kit": "ken-factory",
@@ -198309,7 +198314,7 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 1.08
+   "thickRel": 1.17
   },
   {
    "kit": "ken-factory",
@@ -198355,7 +198360,7 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 0.43
+   "thickRel": 0.47
   },
   {
    "kit": "ken-factory",
@@ -198491,7 +198496,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.62
   },
   {
    "kit": "ken-factory",
@@ -198532,7 +198537,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.64
   },
   {
    "kit": "ken-factory",
@@ -198573,7 +198578,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.51
+   "thickRel": 0.56
   },
   {
    "kit": "ken-factory",
@@ -198614,7 +198619,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.57
   },
   {
    "kit": "ken-factory",
@@ -199856,7 +199861,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 1.6
+   "thickRel": 1.73
   },
   {
    "kit": "ken-factory",
@@ -199898,7 +199903,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 1.57
+   "thickRel": 1.7
   },
   {
    "kit": "ken-factory",
@@ -199941,7 +199946,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 2.02
+   "thickRel": 2.19
   },
   {
    "kit": "ken-factory",
@@ -199983,7 +199988,7 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 2.11
+   "thickRel": 2.28
   },
   {
    "kit": "ken-factory",
@@ -200028,7 +200033,7 @@
     "tba"
    ],
    "variant": "ken-factory/robot-arm-a",
-   "thickRel": 1.34
+   "thickRel": 1.46
   },
   {
    "kit": "ken-factory",
@@ -200073,7 +200078,7 @@
     "tba"
    ],
    "variant": "ken-factory/robot-arm-a",
-   "thickRel": 1.3
+   "thickRel": 1.4
   },
   {
    "kit": "ken-factory",
@@ -220514,7 +220519,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.52
+   "thickRel": 0.5
   },
   {
    "kit": "ken-industrial",
@@ -220565,7 +220570,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.59
+   "thickRel": 0.57
   },
   {
    "kit": "ken-market",
@@ -232202,7 +232207,7 @@
     "boing",
     "wobble"
    ],
-   "thickRel": 1
+   "thickRel": 1.09
   },
   {
    "kit": "ken-platformer",
@@ -235496,7 +235501,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.98,
+   "thickRel": 1.97,
    "lint": [
     {
      "level": "warning",
@@ -235603,7 +235608,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.85
+   "thickRel": 1.84
   },
   {
    "kit": "ken-racing",
@@ -235697,7 +235702,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.97
+   "thickRel": 1.96
   },
   {
    "kit": "ken-racing",
@@ -244106,7 +244111,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 0.97
+   "thickRel": 0.92
   },
   {
    "kit": "ken-space",
@@ -244159,7 +244164,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.13
+   "thickRel": 1.08
   },
   {
    "kit": "ken-space",
@@ -274149,7 +274154,7 @@
     "plastic"
    ],
    "variant": "lpa-home/console-c",
-   "thickRel": 0.8
+   "thickRel": 0.81
   },
   {
    "kit": "lpa-home",
@@ -286285,7 +286290,7 @@
     "metal-iron-dark",
     "tba"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.01
   },
   {
    "kit": "lpa-west",
@@ -290576,7 +290581,7 @@
     "rubber"
    ],
    "variant": "m3-base/car-tire-01",
-   "thickRel": 0.59
+   "thickRel": 0.64
   },
   {
    "kit": "m3-base",
@@ -290617,7 +290622,7 @@
     "rubber"
    ],
    "variant": "m3-base/car-tire-01",
-   "thickRel": 0.59
+   "thickRel": 0.64
   },
   {
    "kit": "m3-base",
@@ -290831,7 +290836,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.25,
+   "thickRel": 1.26,
    "mark": [
     "centered"
    ]
@@ -291134,12 +291139,12 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.28,
+   "thickRel": 0.3,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.28 wants min 0.5"
+     "text": "I01 thickRel 0.3 wants min 0.5"
     }
    ]
   },
@@ -306654,7 +306659,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.7,
+   "thickRel": 1.71,
    "lint": [
     {
      "level": "warning",
@@ -313294,7 +313299,7 @@
     "m3",
     "metal-iron-mid"
    ],
-   "thickRel": 0.49,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "warning",
@@ -316743,12 +316748,12 @@
     "metal-steel"
    ],
    "variant": "m3-base/gear-01",
-   "thickRel": 0.33,
+   "thickRel": 0.36,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.33 wants min 0.5"
+     "text": "I01 thickRel 0.36 wants min 0.5"
     }
    ]
   },
@@ -317354,7 +317359,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.3
+   "thickRel": 0.33
   },
   {
    "kit": "m3-base",
@@ -319270,7 +319275,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.82
   },
   {
    "kit": "m3-base",
@@ -340771,7 +340776,7 @@
    "kit": "quat-apocalypse",
    "name": "fire-hydrant",
    "hash": "cc128da379",
-   "kind": "resource-material-part-hydrant",
+   "kind": "infra-utility-hydrant",
    "size": "s",
    "wdh": [
     0.256,
@@ -340806,7 +340811,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 1.23
+   "thickRel": 0.99
   },
   {
    "kit": "quat-apocalypse",
@@ -342175,7 +342180,7 @@
     "rubber"
    ],
    "variant": "quat-apocalypse/wheel",
-   "thickRel": 0.73
+   "thickRel": 0.79
   },
   {
    "kit": "quat-apocalypse",
@@ -343786,7 +343791,7 @@
     "pickup",
     "qua"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.62
   },
   {
    "kit": "quat-cyberpunk",
@@ -365568,17 +365573,12 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.48,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "warning",
      "check": "size",
      "text": "longest 0.754 over max 0.7 (resource-material-part-grate)"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -365624,7 +365624,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.42,
+   "thickRel": 0.46,
    "lint": [
     {
      "level": "warning",
@@ -365634,7 +365634,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.42 wants min 0.5"
+     "text": "I01 thickRel 0.46 wants min 0.5"
     }
    ]
   },
@@ -365680,7 +365680,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.81,
+   "thickRel": 1.96,
    "lint": [
     {
      "level": "warning",
@@ -384165,7 +384165,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.6,
+   "thickRel": 1.73,
    "lint": [
     {
      "level": "warning",
@@ -423677,7 +423677,7 @@
     "tba"
    ],
    "variant": "sq-carwash/brush-arch",
-   "thickRel": 0.91
+   "thickRel": 0.9
   },
   {
    "kit": "sq-carwash",
@@ -435538,7 +435538,7 @@
     "rubber",
     "sty"
    ],
-   "thickRel": 0.5
+   "thickRel": 0.54
   },
   {
    "kit": "styloo-furniture",
@@ -443580,7 +443580,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.2
   },
   {
    "kit": "styloo-school",
@@ -443627,7 +443627,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.23
   },
   {
    "kit": "styloo-school",
@@ -455963,8 +455963,13 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.5,
+   "thickRel": 0.48,
    "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.48 wants min 0.5"
+    },
     {
      "level": "warning",
      "check": "measures",
