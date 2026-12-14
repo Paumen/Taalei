@@ -234,47 +234,46 @@ function fill(rings) {
   return tris;
 }
 
-function enlarge(front, eye, at, put) {
-  const R = eye.x / Math.sin(eye.a);
-  const parent = at.map((_, i) => i);
+function enlarge(front, eye, layers, map) {
+  const tris = layers.flatMap((l) => l.tris);
+  const parent = tris.map((_, i) => i);
   const find = (x) => { while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; } return x; };
   const seen = new Map();
-  at.forEach(({ p, k }, v) => {
-    const key = `${k},${p[0].toFixed(6)},${p[1].toFixed(6)}`;
-    if (seen.has(key)) parent[find(v)] = find(seen.get(key)); else seen.set(key, v);
-    if (v % 3) parent[find(v)] = find(v - (v % 3));
-  });
+  tris.forEach((t, i) => t.forEach((p) => {
+    const key = `${p[0].toFixed(4)},${p[1].toFixed(4)}`;
+    if (seen.has(key)) parent[find(i)] = find(seen.get(key)); else seen.set(key, i);
+  }));
   const box = new Map();
-  at.forEach(({ p }, v) => { const r = find(v), b = box.get(r) ?? [Infinity, -Infinity, -Infinity]; box.set(r, [Math.min(b[0], p[0]), Math.max(b[1], p[0]), Math.max(b[2], p[1])]); });
-  const group = at.map((_, v) => v).filter((v) => { const b = box.get(find(v)); return b[2] < eye.y - LOWER.gap && b[2] > MOUTH.y && (b[0] > 0 || b[1] < 0); });
-  if (!group.length) return;
-  const w = group.map((v) => [at[v].p[0] * R, at[v].p[1]]);
+  tris.forEach((t, i) => t.forEach(([u, v]) => {
+    const r = find(i), b = box.get(r) ?? [Infinity, -Infinity, Infinity];
+    box.set(r, [Math.min(b[0], u), Math.max(b[1], u), Math.min(b[2], v)]);
+  }));
+  const R = eye.x / Math.sin(eye.a);
+  const roof = eye.y - LOWER.gap;
+  const group = tris.filter((_, i) => {
+    const [u0, u1, v0] = box.get(find(i));
+    const top = map([EYE.u, v0])[1];
+    return top < roof && top > MOUTH.y && (u0 > EYE.u || u1 < EYE.u);
+  });
+  const out = new Map();
+  if (!group.length) return out;
+  const w = group.flat().map((p) => { const [a, y] = map(p); return [a * R, y]; });
   const lo = [Math.min(...w.map((q) => q[0])), Math.min(...w.map((q) => q[1]))], hi = [Math.max(...w.map((q) => q[0])), Math.max(...w.map((q) => q[1]))];
   const chin = Math.min(...front.filter((f) => f.P.some((q) => Math.abs(q[0]) < 0.2)).flatMap((f) => f.P.map((q) => q[1]))) + LOWER.chin;
-  const roof = eye.y - LOWER.gap;
   const g = Math.min(LOWER.grow, (roof - chin) / (hi[1] - lo[1]));
   const c = [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2];
   const half = (hi[1] - lo[1]) * g / 2;
   const cy = Math.min(roof - half, Math.max(chin + half, c[1] - LOWER.down));
-  group.forEach((v, i) => {
-    const p = [(c[0] + (w[i][0] - c[0]) * g) / R, cy + (w[i][1] - c[1]) * g];
-    let best = null;
-    for (const f of front) {
-      const l = bary(f.P, p);
-      const worst = Math.min(...l);
-      if (!best || worst > best.worst) best = { f, l, worst };
-    }
-    const l = best.l.map((x) => Math.max(0, x)), sum = l[0] + l[1] + l[2];
-    const f = topAt(front, p) ?? best.f;
-    put(v, f, f === best.f ? l.map((x) => x / sum) : bary(f.P, p), at[v].k);
-  });
+  const move = ([a, y]) => [(c[0] + (a * R - c[0]) * g) / R, cy + (y - c[1]) * g];
+  for (const t of group) out.set(t, move);
+  return out;
 }
 
 function project(face, eye, layers, color, lower) {
   const front = frontTris(face, color);
   const plane = planes(front);
   const map = toFace(eye);
-  const pos = [], nrm = [], uv = [], joints = [], weights = [], at = [];
+  const pos = [], nrm = [], uv = [], joints = [], weights = [];
   const containing = (ids, p) => {
     let best = null;
     for (const i of ids) {
@@ -284,24 +283,16 @@ function project(face, eye, layers, color, lower) {
     }
     return best.f;
   };
-  const put = (v, f, l, k) => {
-    const q = [0, 1, 2].map((a) => l[0] * f.Q[0][a] + l[1] * f.Q[1][a] + l[2] * f.Q[2][a]);
-    const vn = [0, 1, 2].map((a) => l.reduce((s, w, i) => s + w * face.nrm[(f.t * 3 + i) * 3 + a], 0));
-    const len = Math.hypot(...vn) || 1;
-    const n = vn.map((x) => x / len), off = LAYER(k);
-    pos.splice(v * 3, 3, q[0] + n[0] * off, q[1] + n[1] * off, q[2] + n[2] * off);
-    nrm.splice(v * 3, 3, ...n);
-    joints.splice(v * 4, 4, ...face.joints.subarray(f.t * 12, f.t * 12 + 4));
-    weights.splice(v * 4, 4, ...face.weights.subarray(f.t * 12, f.t * 12 + 4));
-  };
+  const moved = lower ? enlarge(front, eye, layers, map) : new Map();
   layers.forEach((layer, k) => {
     const cell = snap(layer.rgb, color);
     const groups = new Map();
     for (const tri of layer.tris) {
+      const move = moved.get(tri) ?? ((p) => p);
       const cuts = [[0, EYE.v], [0, MOUTH.v], [EYE.u - EYE.half, 0], [EYE.u, 0], [EYE.u + EYE.half, 0]];
       const pieces = cuts.reduce((list, [cu, cv]) => list.flatMap((poly) => (cv ? [clipHalf(poly, [0, cv], [1, cv]), clipHalf(poly, [1, cv], [0, cv])] : [clipHalf(poly, [cu, 0], [cu, 1]), clipHalf(poly, [cu, 1], [cu, 0])])).filter((p) => p.length >= 3), [tri]);
       for (const piece of pieces) {
-        const m = piece.map(map);
+        const m = piece.map(map).map(move);
         const lo = [Math.min(...m.map((p) => p[0])), Math.min(...m.map((p) => p[1]))], hi = [Math.max(...m.map((p) => p[0])), Math.max(...m.map((p) => p[1]))];
         front.forEach((f, i) => {
           if (f.max[0] < lo[0] || f.min[0] > hi[0] || f.max[1] < lo[1] || f.min[1] > hi[1]) return;
@@ -323,14 +314,20 @@ function project(face, eye, layers, color, lower) {
         const ccw = area(t) > 0 ? t : [t[0], t[2], t[1]];
         for (const p of ccw) {
           const f = containing(ids, p);
-          put(pos.length / 3, f, bary(f.P, p), k);
-          at.push({ p, k });
+          const l = bary(f.P, p);
+          const q = [0, 1, 2].map((a) => l[0] * f.Q[0][a] + l[1] * f.Q[1][a] + l[2] * f.Q[2][a]);
+          const vn = [0, 1, 2].map((a) => l.reduce((s, w, i) => s + w * face.nrm[(f.t * 3 + i) * 3 + a], 0));
+          const len = Math.hypot(...vn) || 1;
+          const n = vn.map((x) => x / len), off = LAYER(k);
+          pos.push(q[0] + n[0] * off, q[1] + n[1] * off, q[2] + n[2] * off);
+          nrm.push(...n);
           uv.push(...cell);
+          joints.push(...face.joints.subarray(f.t * 12, f.t * 12 + 4));
+          weights.push(...face.weights.subarray(f.t * 12, f.t * 12 + 4));
         }
       }
     }
   });
-  if (lower) enlarge(front, eye, at, put);
   const key = new Map(), index = [], keep = [];
   for (let v = 0; v < pos.length / 3; v++) {
     const k = [...pos.slice(v * 3, v * 3 + 3), ...nrm.slice(v * 3, v * 3 + 3)].map((x) => x.toFixed(6)).concat(uv.slice(v * 2, v * 2 + 2), joints.slice(v * 4, v * 4 + 4)).join(',');
