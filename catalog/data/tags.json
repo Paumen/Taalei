@@ -19008,7 +19008,7 @@
    "id": "device-householdappliance-kitchen",
    "name": "Kitchen appliance",
    "type": "kind",
-   "description": "Countertop or catering appliance: coffee machine, microwave, mixer, fryer, popcorn machine.",
+   "description": "Power: always. Countertop or catering appliance: coffee machine, microwave, mixer, fryer, popcorn machine.",
    "models": [
     "cooking-assets/rice-cooker",
     "isa-bakery/stand-mixer-anim",
@@ -19020,14 +19020,12 @@
    "id": "device-householdappliance-heating",
    "name": "Heating",
    "type": "kind",
-   "description": "Climate: air conditioners and radiators.",
+   "description": "Power: always. Climate: air conditioners, fans, smoke detectors. Not: radiators (→ buildpart-fixed).",
    "models": [
     "3dm-city/ac-unit",
     "quat-cyberpunk/ac-stacked",
     "quat-cyberpunk/air-conditioner",
     "quat-cyberpunk/air-conditioner-double",
-    "lpa-home/radiator-a",
-    "lpa-home/radiator-b",
     "m3-base/smoke-detector",
     "lpa-home/fan",
     "quat-megakit/fan-small",
@@ -19043,7 +19041,7 @@
    "id": "device-householdappliance-kitchen-coffeemaker",
    "name": "Coffee maker",
    "type": "kind",
-   "description": "coffee machine, coffee maker",
+   "description": "Power: always. coffee machine, coffee maker",
    "models": [
     "ken-furniture/kitchen-coffee-machine",
     "styloo-school/coffee-maker",
@@ -19054,7 +19052,7 @@
    "id": "device-householdappliance-microwave",
    "name": "Microwave",
    "type": "kind",
-   "description": "microwave",
+   "description": "Power: always. microwave",
    "models": [
     "ken-furniture/kitchen-microwave",
     "lpa-home/microwave",
@@ -19067,7 +19065,7 @@
    "id": "device-householdappliance-laundry",
    "name": "Laundry",
    "type": "kind",
-   "description": "Washing machine or dryer, single or stacked.",
+   "description": "Power: always. Washing machine or dryer, single or stacked.",
    "models": [
     "ken-furniture/washer",
     "ken-furniture/dryer",
@@ -19083,7 +19081,7 @@
    "id": "device-instrument-measuring-telescope",
    "name": "Telescope",
    "type": "kind",
-   "description": "telescope, binoculars",
+   "description": "Power: never. telescope, binoculars",
    "models": [
     "rgp-vintage/telescope",
     "household/telescope",
@@ -19110,7 +19108,7 @@
    "id": "device-consumerelectronics-console",
    "name": "Game console",
    "type": "kind",
-   "description": "Video game console, handheld console or game controller.",
+   "description": "Power: always. Video game console, handheld console or game controller.",
    "models": [
     "3dm-electronics/console",
     "kay-mixed/handheld-console",
@@ -19156,7 +19154,7 @@
    "id": "device-consumerelectronics-media",
    "name": "Media",
    "type": "kind",
-   "description": "cd, record, vinyl, record sleeve, game cartridge, usb stick",
+   "description": "Power: never. cd, record, vinyl, record sleeve, game cartridge, usb stick",
    "models": [
     "m3-base/cd",
     "m3-base/game-cartridge-01",
@@ -19172,7 +19170,7 @@
    "id": "device-consumerelectronics-audio",
    "name": "Audio",
    "type": "kind",
-   "description": "Audio device with no leaf that fits: turntable, gramophone, mixing desk, DJ booth.",
+   "description": "Power: some. Audio device with no leaf that fits: turntable, gramophone, mixing desk, DJ booth.",
    "models": [
     "rgp-vintage/gramophone",
     "rgp-vintage/gramophone-record",
@@ -19185,7 +19183,7 @@
    "id": "device-consumerelectronics-audio-speaker",
    "name": "Speaker",
    "type": "kind",
-   "description": "Loudspeaker, speaker stack, amplifier or jukebox.",
+   "description": "Power: always. Loudspeaker, speaker stack, amplifier or jukebox.",
    "models": [
     "sq-studio/studio-monitors",
     "sq-rink/speaker-stack",
@@ -19205,7 +19203,7 @@
    "id": "device-consumerelectronics-audio-mic",
    "name": "Microphone",
    "type": "kind",
-   "description": "Microphone, on its own or on a stand.",
+   "description": "Power: always. Microphone, on its own or on a stand.",
    "models": [
     "ipoly-concert/mic-stand",
     "sq-studio/mic-stand",
@@ -19216,7 +19214,7 @@
    "id": "device-consumerelectronics-computer",
    "name": "Computer",
    "type": "kind",
-   "description": "Computer, laptop, keyboard, router or computer desk.",
+   "description": "Power: always. Computer, laptop, keyboard, router or computer desk.",
    "models": [
     "ken-furniture/laptop",
     "lpa-home/laptop",
@@ -19231,7 +19229,7 @@
    "id": "device-consumerelectronics-computer-keyboard",
    "name": "Keyboard",
    "type": "kind",
-   "description": "keyboard (computer), mouse (computer)",
+   "description": "Power: always. keyboard (computer), mouse (computer)",
    "models": [
     "styloo-school/keyboard",
     "lpa-home/keyboard",
@@ -19246,7 +19244,7 @@
    "id": "device-consumerelectronics-computer-tower",
    "name": "Computer tower",
    "type": "kind",
-   "description": "pc tower, computer tower",
+   "description": "Power: always. pc tower, computer tower",
    "models": [
     "household/computer",
     "lpa-home/computer",
@@ -19258,7 +19256,7 @@
    "id": "device-controlterminal",
    "name": "Control terminal",
    "type": "kind",
-   "description": "Fixed console or screen desk for work: station, factory, sci-fi, studio, DJ. Not: home computers.",
+   "description": "Power: always. Fixed console or screen desk for work: station, factory, sci-fi, studio, DJ. Not: home computers.",
    "models": [
     "3dm-scifi/control-panel",
     "ken-space/desk-computer-corner",
@@ -19281,14 +19279,16 @@
     "ken-factory/screen-flat",
     "sq-studio/mixing-console",
     "sq-rink/dj-booth",
-    "pm-store/dj-booth"
+    "pm-store/dj-booth",
+    "ken-station/table-display",
+    "ken-station/table-display-small"
    ]
   },
   {
    "id": "device-consumerelectronics-screen",
    "name": "Screen",
    "type": "kind",
-   "description": "Standing or hanging display screen or monitor.",
+   "description": "Power: always. Standing or hanging display screen or monitor.",
    "models": [
     "ken-factory/screen-hanging-small",
     "ken-factory/screen-hanging-wide",
@@ -19303,7 +19303,7 @@
    "id": "device-consumerelectronics-screen-monitor",
    "name": "Monitor",
    "type": "kind",
-   "description": "monitor, computer screen",
+   "description": "Power: always. monitor, computer screen",
    "models": [
     "ken-furniture/computer-screen",
     "household/monitor",
@@ -19318,7 +19318,7 @@
    "id": "device-consumerelectronics-screen-tv",
    "name": "TV",
    "type": "kind",
-   "description": "television, tv antenna, tv",
+   "description": "Power: always. television, tv antenna, tv",
    "models": [
     "lpa-home/tv-a",
     "lpa-home/tv-b",
@@ -19337,7 +19337,7 @@
    "id": "device-commercialmachine-arcade",
    "name": "Arcade machine",
    "type": "kind",
-   "description": "Coin-operated game cabinet: arcade machine, pinball, claw machine, slot machine.",
+   "description": "Power: always. Coin-operated game cabinet: arcade machine, pinball, claw machine, slot machine.",
    "models": [
     "ken-arcade/air-hockey",
     "ken-arcade/arcade-machine",
@@ -19364,7 +19364,7 @@
    "id": "device-consumerelectronics-audio-radio",
    "name": "Radio",
    "type": "kind",
-   "description": "radio",
+   "description": "Power: always. radio",
    "models": [
     "isa-picnic/radio",
     "ken-furniture/radio",
@@ -19380,7 +19380,7 @@
    "id": "device-consumerelectronics-audio-radio-walkietalkie",
    "name": "Walkie-talkie",
    "type": "kind",
-   "description": "walkie-talkie",
+   "description": "Power: always. walkie-talkie",
    "models": [
     "lpa-construction/radio",
     "m3-base/walkie-talkie",
@@ -19391,7 +19391,7 @@
    "id": "device-consumerelectronics-audio-phone",
    "name": "Phone",
    "type": "kind",
-   "description": "Telephone or mobile phone.",
+   "description": "Power: always. Telephone or mobile phone.",
    "models": [
     "lpa-home/phone",
     "quat-survival/phone",
@@ -19407,7 +19407,7 @@
    "id": "device-consumerelectronics-printer",
    "name": "Printer",
    "type": "kind",
-   "description": "Printer, copier or typewriter: a machine that puts text on paper.",
+   "description": "Power: some. Printer, copier or typewriter: a machine that puts text on paper.",
    "models": [
     "styloo-school/printer",
     "household/printer",
@@ -21673,7 +21673,7 @@
    "id": "device-instrument-measuring-clock",
    "name": "Clock",
    "type": "kind",
-   "description": "clock, alarm clock, wall clock, grandfather clock",
+   "description": "Power: some. clock, alarm clock, wall clock, grandfather clock",
    "models": [
     "household/grandfather-clock",
     "sq-pool/pace-clock"
@@ -21683,7 +21683,7 @@
    "id": "device-instrument-measuring-clock-wall",
    "name": "Wall clock",
    "type": "kind",
-   "description": "wall clock",
+   "description": "Power: some. wall clock",
    "models": [
     "lpa-home/clock",
     "m3-base/wall-clock",
@@ -21694,7 +21694,7 @@
    "id": "device-instrument-measuring-clock-table",
    "name": "Table clock",
    "type": "kind",
-   "description": "alarm clock",
+   "description": "Power: some. alarm clock",
    "models": [
     "household/alarm-clock",
     "lpa-home/alarm-clock",
@@ -21707,7 +21707,7 @@
    "id": "device-instrument-measuring-clock-sun",
    "name": "Sundial",
    "type": "kind",
-   "description": "sundial",
+   "description": "Power: never. sundial",
    "models": [
     "taalei-kit/sundial-armillary",
     "taalei-kit/sundial-baluster",
@@ -21800,7 +21800,8 @@
     "wizp-asia/wall-decor-a",
     "wizp-asia/wall-decor-b",
     "wizp-asia/wall-decor-c",
-    "wizp-asia/wall-decor-d"
+    "wizp-asia/wall-decor-d",
+    "quat-dun-2/sword-wall-mount"
    ]
   },
   {
@@ -22592,7 +22593,6 @@
     "kay-dun-1/weapon-rack",
     "kay-hexagon/weapon-rack",
     "ken-arena/weapon-rack",
-    "quat-dun-2/sword-wall-mount",
     "quat-props/weapon-stand"
    ]
   },
@@ -22631,8 +22631,6 @@
     "sq-cards/spinner-rack",
     "styloo-school/display-rack",
     "rey-studio/mannequin",
-    "ken-station/table-display",
-    "ken-station/table-display-small",
     "isa-bakery/display-case-long",
     "isa-bakery/display-case-short",
     "styloo-school/display-counter",
@@ -22821,7 +22819,7 @@
    "id": "device-householdappliance-extractor",
    "name": "Extractor",
    "type": "kind",
-   "description": "Hood that draws cooking fumes away above a stove: extractor hood, range hood.",
+   "description": "Power: always. Hood that draws cooking fumes away above a stove: extractor hood, range hood.",
    "models": [
     "isa-kitchen/extractor-hood",
     "kay-food/extractor-hood",
@@ -22834,7 +22832,7 @@
    "id": "device-householdappliance-kitchen-blender",
    "name": "Blender",
    "type": "kind",
-   "description": "Appliance that blends or chops food in a jug or bowl: blender, food processor.",
+   "description": "Power: always. Appliance that blends or chops food in a jug or bowl: blender, food processor.",
    "models": [
     "cooking-assets/blender",
     "cooking-assets/food-processor",
@@ -22847,7 +22845,7 @@
    "id": "device-householdappliance-kitchen-toaster",
    "name": "Toaster",
    "type": "kind",
-   "description": "toaster",
+   "description": "Power: always. toaster",
    "models": [
     "cooking-assets/toaster",
     "isa-kitchen/toaster",
@@ -22858,23 +22856,10 @@
    ]
   },
   {
-   "id": "device-householdappliance-woodstove",
-   "name": "Wood stove",
-   "type": "kind",
-   "description": "Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
-   "models": [
-    "kay-mixed/wood-stove",
-    "m3-base/cast-iron-log-burner",
-    "m3-base/cast-iron-stove-door",
-    "household/barbecue",
-    "taalei-kit/barbecue"
-   ]
-  },
-  {
    "id": "device-householdappliance-stove",
    "name": "Built-in stove",
    "type": "kind",
-   "description": "Gas, electric or induction stove, range or cooktop.",
+   "description": "Power: always. Gas, electric or induction stove, range or cooktop.",
    "models": [
     "cooking-assets/stove-b",
     "cooking-assets/stove-induction",
@@ -22899,7 +22884,7 @@
    "id": "device-householdappliance-oven",
    "name": "Oven",
    "type": "kind",
-   "description": "Appliance that bakes in a closed chamber: oven, bread oven.",
+   "description": "Power: always. Appliance that bakes in a closed chamber: oven, bread oven.",
    "models": [
     "isa-bakery/bread-oven",
     "kay-food/oven-door",
@@ -22912,7 +22897,7 @@
    "id": "device-householdappliance-fridge",
    "name": "Fridge",
    "type": "kind",
-   "description": "Appliance that keeps food or drink cold: fridge, freezer.",
+   "description": "Power: always. Appliance that keeps food or drink cold: fridge, freezer.",
    "models": [
     "isa-kitchen/fridge",
     "kay-food/fridge-a",
@@ -23460,7 +23445,8 @@
     "styloo-food/iced-coffee",
     "isa-bakery/cup-takeaway-stacked",
     "quat-food/soda",
-    "m3-base/coffee-cup"
+    "m3-base/coffee-cup",
+    "m3-base/straw"
    ]
   },
   {
@@ -23639,7 +23625,9 @@
     "dungeon-2/brazier",
     "rgp-props/fireplace-1-1-a",
     "m3-base/cast-iron-grate",
-    "props/fire-a"
+    "props/fire-a",
+    "household/barbecue",
+    "taalei-kit/barbecue"
    ]
   },
   {
@@ -23821,7 +23809,7 @@
    "id": "device-instrument-measuring-optic",
    "name": "Optic",
    "type": "kind",
-   "description": "Optic: a spyglass or binoculars held to the eye.",
+   "description": "Power: never. Optic: a spyglass or binoculars held to the eye.",
    "models": [
     "m3-base/binoculars",
     "taalei-kit/spyglass",
@@ -23923,7 +23911,9 @@
     "m3-base/credit-card",
     "m3-base/ticket-stub",
     "rgp-asia/token",
-    "rgp-asia/token-hanging"
+    "rgp-asia/token-hanging",
+    "quat-space/pickup-keycard",
+    "quat-essentials/keycard"
    ]
   },
   {
@@ -23965,10 +23955,10 @@
    ]
   },
   {
-   "id": "sweep-key",
+   "id": "resource-key",
    "name": "Key",
    "type": "kind",
-   "description": "key",
+   "description": "Key or ring of keys.",
    "models": [
     "kay-dun-2/key",
     "kay-dun-2/keyring",
@@ -23981,12 +23971,10 @@
     "quat-rpg/key-4",
     "quat-shoot/key",
     "rgp-vintage/keys",
-    "quat-space/pickup-keycard",
     "3dm-medieval/skeleton-key",
     "m3-base/key",
     "m3-base/key-02",
-    "m3-base/ornate-key",
-    "quat-essentials/keycard"
+    "m3-base/ornate-key"
    ]
   },
   {
@@ -24332,7 +24320,7 @@
    "id": "device-instrument-measuring-scale",
    "name": "Scale",
    "type": "kind",
-   "description": "Weighing scale: balance scale, hanging scale, kitchen scale.",
+   "description": "Power: some. Weighing scale: balance scale, hanging scale, kitchen scale.",
    "models": [
     "taalei-kit/balance-scale",
     "taalei-kit/balance-scale-chunky",
@@ -24475,7 +24463,7 @@
    "id": "device-consumerelectronics-camera",
    "name": "Camera",
    "type": "kind",
-   "description": "camera, security camera, movie camera, instant camera",
+   "description": "Power: always. camera, security camera, movie camera, instant camera",
    "models": [
     "3dm-city/security-camera",
     "3dm-electronics/digital-camera",
@@ -24573,7 +24561,7 @@
    "id": "device-commercialmachine-kiosk",
    "name": "Kiosk",
    "type": "kind",
-   "description": "atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
+   "description": "Power: always. atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
    "models": [
     "3dm-city/atm",
     "sq-carwash/pay-kiosk",
@@ -24604,19 +24592,6 @@
    ]
   },
   {
-   "id": "sweep-attachment",
-   "name": "Attachment",
-   "type": "kind",
-   "description": "scope, silencer",
-   "models": [
-    "ken-blaster/scope-large-a",
-    "ken-blaster/scope-large-b",
-    "ken-blaster/scope-small",
-    "ken-blaster/silencer-larger",
-    "ken-blaster/silencer-small"
-   ]
-  },
-  {
    "id": "infra-publicutility-generator",
    "name": "Generator",
    "type": "kind",
@@ -24628,10 +24603,10 @@
    ]
   },
   {
-   "id": "sweep-forge-anvil",
+   "id": "device-workmachine-forge-anvil",
    "name": "Anvil",
    "type": "kind",
-   "description": "anvil",
+   "description": "Power: never. anvil",
    "models": [
     "rgp-medieval/anvil",
     "rgp-props/anvil-b",
@@ -24642,10 +24617,10 @@
    ]
   },
   {
-   "id": "sweep-forge-grinder",
+   "id": "device-workmachine-forge-grinder",
    "name": "Grinder",
    "type": "kind",
-   "description": "grinder, grindstone, workbench (grinding)",
+   "description": "Power: never. grinder, grindstone, workbench (grinding)",
    "models": [
     "kay-tools/grindstone",
     "medieval-forge/grinder-anim",
@@ -25135,10 +25110,10 @@
    "models": []
   },
   {
-   "id": "sweep-forge",
+   "id": "device-workmachine-forge",
    "name": "Forge",
    "type": "kind",
-   "description": "Metalworking: anvils, grinders, furnaces, smelters, bellows.",
+   "description": "Power: never. Metalworking: anvils, grinders, furnaces, smelters, bellows.",
    "models": [
     "m3-base/bellows",
     "medieval-forge/furnace",
@@ -26182,7 +26157,9 @@
     "rgp-medieval/training-dummy",
     "wizp-asia/training-post",
     "kay-proto/dummy-base",
-    "medieval-forge/armor-stand"
+    "medieval-forge/armor-stand",
+    "rgp-props/mannequin-1-a",
+    "rgp-props/mannequin-2-a"
    ]
   },
   {
@@ -27890,7 +27867,28 @@
     "fs-house/fireplace",
     "pm-store/fireplace",
     "quat-interior/fireplace",
-    "emace-village/hearth"
+    "emace-village/hearth",
+    "kay-mixed/wood-stove",
+    "m3-base/cast-iron-log-burner",
+    "m3-base/cast-iron-stove-door"
+   ]
+  },
+  {
+   "id": "buildpart-fixed-awning",
+   "name": "Awning",
+   "type": "kind",
+   "description": "Roof on posts or brackets fixed to a building front: porch, awning, overhang.",
+   "models": [
+    "rgp-medieval/porch-2-a",
+    "rgp-medieval/porch-2-b",
+    "rgp-medieval/porch-5-a",
+    "rgp-medieval/porch-5-b",
+    "rgp-medieval/porch-6",
+    "lpa-desert/awning-a",
+    "lpa-desert/awning-b",
+    "ken-commercial/awning",
+    "ken-commercial/awning-wide",
+    "ken-town/overhang"
    ]
   },
   {
@@ -28067,7 +28065,7 @@
    ]
   },
   {
-   "id": "infra-route-ladder",
+   "id": "sweep-portable-ladder",
    "name": "Ladder",
    "type": "kind",
    "description": "ladder",
@@ -28095,7 +28093,7 @@
    ]
   },
   {
-   "id": "infra-route-ladder-steel",
+   "id": "sweep-portable-ladder-steel",
    "name": "Steel ladder",
    "type": "kind",
    "description": "Ladder of steel tube or section: pool ladder, stepladder, steel rung ladder.",
@@ -28441,7 +28439,8 @@
     "wizp-grave/iron-fence-post-b",
     "wizp-grave/iron-fence-post-c",
     "m3-base/cycle-stand",
-    "m3-base/cycle-mid-stand"
+    "m3-base/cycle-mid-stand",
+    "lpa-west/hitching-post"
    ]
   },
   {
@@ -29028,18 +29027,8 @@
     "lpa-west/balcony-with-railing-a",
     "lpa-west/balcony-with-railing-b",
     "ken-skate/structure-platform",
-    "ken-skate/structure-wood-platform"
-   ]
-  },
-  {
-   "id": "infra-platform-scaffold",
-   "name": "Scaffold",
-   "type": "kind",
-   "description": "Scaffolding: a temporary frame of poles and planks against a build.",
-   "models": [
-    "lpa-construction/scaffolding-a",
-    "lpa-construction/scaffolding-b",
-    "kay-minigame/barrier-strut"
+    "ken-skate/structure-wood-platform",
+    "emace-village/balcony"
    ]
   },
   {
@@ -29888,7 +29877,7 @@
    ]
   },
   {
-   "id": "infra-marker-sign-floor",
+   "id": "sweep-portable-floorsign",
    "name": "Floor sign",
    "type": "kind",
    "description": "Freestanding sign on the floor: wet floor sign, caution sign, A-frame board.",
@@ -30012,18 +30001,6 @@
     "styloo-school/chalkboard-large",
     "isa-bakery/wall-sign-large",
     "isa-bakery/wall-sign-small"
-   ]
-  },
-  {
-   "id": "sweep-menu",
-   "name": "Menu",
-   "type": "kind",
-   "description": "menu board, price board, price totem, rate board",
-   "models": [
-    "kay-food/menu",
-    "m3-base/menu-stand",
-    "sq-carwash/price-totem",
-    "isa-bakery/pricing-card"
    ]
   },
   {
@@ -30189,7 +30166,6 @@
     "emace-village/porch",
     "emace-village/plank-platform",
     "wizp-fish/jetty-deck",
-    "ipoly-concert/concert-stage",
     "emace-village/timber-frame"
    ]
   },
@@ -30221,27 +30197,19 @@
    ]
   },
   {
-   "id": "sweep-canopy",
+   "id": "sweep-portable-canopy",
    "name": "Canopy",
    "type": "kind",
    "description": "Sheltered pitch under cloth or board: stall, market stand, awning, tent.",
    "color": "#d8a05a",
    "models": [
-    "fs-town/canopy-corner",
-    "fs-town/canopy-full",
-    "fs-town/canopy-ramp-corner",
-    "fs-town/canopy-ramp-full",
-    "fs-town/canopy-ramp-mid",
-    "fs-town/canopy-side",
-    "fs-town/canopy-sides-opposite",
-    "fs-town/canopy-top",
     "3dm-city-2/patio-table",
     "ken-commercial/parasol-table-a",
     "ken-commercial/parasol-table-b"
    ]
   },
   {
-   "id": "sweep-canopy-tent",
+   "id": "sweep-portable-canopy-tent",
    "name": "Tent",
    "type": "kind",
    "description": "Tent: a closed shelter of cloth on poles.",
@@ -30255,7 +30223,7 @@
    ]
   },
   {
-   "id": "sweep-canopy-tent-camping",
+   "id": "sweep-portable-canopy-tent-camping",
    "name": "Camping",
    "type": "kind",
    "description": "Tent pitched to sleep in.",
@@ -30276,7 +30244,7 @@
    ]
   },
   {
-   "id": "sweep-canopy-gazebo",
+   "id": "sweep-portable-canopy-gazebo",
    "name": "Gazebo",
    "type": "kind",
    "description": "Open-sided roofed shelter: gazebo, event tent, party tent, pavilion.",
@@ -30293,20 +30261,12 @@
    ]
   },
   {
-   "id": "sweep-canopy-shelter",
+   "id": "sweep-portable-canopy-shelter",
    "name": "Shelter",
    "type": "kind",
    "description": "shelter, bus shelter, porch, pergola",
    "models": [
-    "rgp-medieval/porch-2-a",
-    "rgp-medieval/porch-2-b",
-    "rgp-medieval/porch-5-a",
-    "rgp-medieval/porch-5-b",
-    "rgp-medieval/porch-6",
-    "lpa-desert/awning-a",
-    "lpa-desert/awning-b",
     "3dm-city-2/bus-shelter",
-    "emace-village/balcony",
     "ken-pirate/structure-roof",
     "ken-survival/structure-roof",
     "ken-survival/structure-metal-roof",
@@ -30314,7 +30274,7 @@
    ]
   },
   {
-   "id": "sweep-canopy-stall",
+   "id": "sweep-portable-canopy-stall",
    "name": "Stall",
    "type": "kind",
    "description": "One or more trading pitches: a counter, an awning or a stall on posts.",
@@ -30324,18 +30284,10 @@
     "quat-medieval/market-stand",
     "wizp-mediev/market-stall-red",
     "wizp-mediev/market-stall-green",
-    "quat-town/market-2-b",
-    "quat-town/market-2-a",
-    "quat-town/market-2-c",
-    "quat-town/market-1-b",
-    "quat-town/market-1-a",
-    "quat-town/market-1-c",
     "rgp-medieval/stall",
     "rgp-medieval/stall-cloth",
     "3dm-medieval/market-stall",
-    "quat-props/stall",
-    "ken-commercial/awning-wide",
-    "ken-commercial/awning"
+    "quat-props/stall"
    ]
   },
   {
@@ -30386,19 +30338,13 @@
    "name": "Public utility",
    "type": "kind",
    "description": "Public power, water, sanitation or signal. Not: household appliances, indoor toilets.",
-   "models": [
-    "3dm-industrial/electrical-box",
-    "lpa-construction/portable-toilet-a",
-    "lpa-construction/portable-toilet-b",
-    "3dm-city-2/portable-toilet",
-    "sq-pool/changing-stall"
-   ]
+   "models": []
   },
   {
    "id": "device-instrument-musical",
    "name": "Musical instrument",
    "type": "kind",
-   "description": "Played to make music. Not: stands, cases, picks.",
+   "description": "Power: never. Played to make music. Not: stands, cases, picks.",
    "models": [
     "rgp-asia/gong",
     "wizp-asia/gong",
@@ -30411,7 +30357,7 @@
    "id": "device-instrument-musical-drum",
    "name": "Drum",
    "type": "kind",
-   "description": "drum, drum kit",
+   "description": "Power: never. drum, drum kit",
    "models": [
     "rgp-asia/drum",
     "wizp-asia/drum",
@@ -30423,7 +30369,7 @@
    "id": "device-instrument-musical-horn",
    "name": "Horn",
    "type": "kind",
-   "description": "horn",
+   "description": "Power: never. horn",
    "models": [
     "m3-base/horn",
     "m3-base/honk-honk-horn",
@@ -30435,7 +30381,7 @@
    "id": "device-instrument-musical-string",
    "name": "String instrument",
    "type": "kind",
-   "description": "lute, guitar, mandolin",
+   "description": "Power: some. lute, guitar, mandolin",
    "models": [
     "quat-apocalypse/guitar",
     "kay-mixed/guitar-a",
@@ -30443,7 +30389,8 @@
     "quat-pirate/lute",
     "lpa-weapons/mandolin",
     "m3-base/acoustic-guitar",
-    "m3-base/electric-guitar"
+    "m3-base/electric-guitar",
+    "m3-base/fretboard"
    ]
   },
   {
@@ -30501,7 +30448,7 @@
    "id": "device-instrument-musical-bell",
    "name": "Bell",
    "type": "kind",
-   "description": "bell",
+   "description": "Power: some. bell",
    "models": [
     "kay-holiday/bell-banded",
     "kay-holiday/bell",
@@ -30542,7 +30489,10 @@
     "styloo-school/bust",
     "wizp-asia/statue-frog",
     "wizp-asia/statue-monk",
-    "m3-base/carved-bird-ornament"
+    "m3-base/carved-bird-ornament",
+    "taalei-kit/scarecrow",
+    "taalei-kit/scarecrow-pumpkin",
+    "taalei-kit/scarecrow-tattered"
    ]
   },
   {
@@ -31008,7 +30958,9 @@
     "quat-essentials/satellite-dish",
     "quat-cyberpunk/antenna-dish",
     "ken-furniture/television-antenna",
-    "quat-cyberpunk/antenna"
+    "quat-cyberpunk/antenna",
+    "ken-space/machine-wireless",
+    "ken-space/machine-wireless-cable"
    ]
   },
   {
@@ -31037,10 +30989,10 @@
    ]
   },
   {
-   "id": "infra-carwash",
+   "id": "device-workmachine-line-carwash",
    "name": "Car wash",
    "type": "kind",
-   "description": "car wash arch, brush, curtain, blower, vacuum station",
+   "description": "Power: always. car wash arch, brush, curtain, blower, vacuum station",
    "models": [
     "sq-carwash/mitter-curtain",
     "sq-carwash/rinse-arch",
@@ -31098,10 +31050,10 @@
    ]
   },
   {
-   "id": "infra-conveyor",
+   "id": "device-workmachine-line-conveyor",
    "name": "Conveyor",
    "type": "kind",
-   "description": "Belt or roller track that carries goods along a line: straight, sloped or fenced sections.",
+   "description": "Power: always. Belt or roller track that carries goods along a line: straight, sloped or fenced sections.",
    "models": [
     "ken-factory/conveyor-bars-fence-slope",
     "ken-factory/conveyor-bars-fence",
@@ -32467,7 +32419,8 @@
     "ken-proto/number-6",
     "ken-proto/number-7",
     "ken-proto/number-8",
-    "ken-proto/number-9"
+    "ken-proto/number-9",
+    "quat-medieval/smoke"
    ]
   },
   {
@@ -32503,7 +32456,13 @@
     "quat-cyberpunk/platform",
     "quat-cyberpunk/platform-b",
     "quat-cyberpunk/platform-c",
-    "quat-cyberpunk/platform-d"
+    "quat-cyberpunk/platform-d",
+    "quat-town/market-1-a",
+    "quat-town/market-1-b",
+    "quat-town/market-1-c",
+    "quat-town/market-2-a",
+    "quat-town/market-2-b",
+    "quat-town/market-2-c"
    ]
   },
   {
@@ -32696,47 +32655,38 @@
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
    "models": [
-    "lpa-construction/crane",
     "taalei-kit/lifebuoy",
-    "rgp-props/boat-frame-a",
-    "ken-town/overhang",
     "lpa-construction/wood-stand",
-    "lpa-west/hitching-post",
     "m3-base/saw-horse",
-    "m3-base/dish-sponge",
-    "m3-base/sponge",
-    "m3-base/straw",
-    "wizp-asia/arch-beam",
     "ken-food/cookie-cutter",
-    "sq-cinema/ticket-booth",
-    "ken-space/machine-wireless",
-    "ken-space/machine-wireless-cable",
-    "kay-space/drill-structure",
     "m3-base/funnel",
-    "cooking-assets/funnel",
-    "m3-base/door-hanger",
-    "sq-fastfood/fryer-bank",
-    "quat-medieval/smoke",
-    "rgp-props/mannequin-2-a",
-    "rgp-props/mannequin-1-a"
+    "cooking-assets/funnel"
    ]
   },
   {
-   "id": "sweep-scarecrow",
-   "name": "Scarecrow",
+   "id": "sweep-portable",
+   "name": "Portable",
    "type": "kind",
-   "description": "Scarecrows.",
+   "description": "Set up for a while and taken away again: portable toilets, scaffolding, stages, menus, with ladders, floor signs and canopies below.",
    "models": [
-    "taalei-kit/scarecrow",
-    "taalei-kit/scarecrow-pumpkin",
-    "taalei-kit/scarecrow-tattered"
+    "3dm-city-2/portable-toilet",
+    "lpa-construction/portable-toilet-a",
+    "lpa-construction/portable-toilet-b",
+    "lpa-construction/scaffolding-a",
+    "lpa-construction/scaffolding-b",
+    "kay-minigame/barrier-strut",
+    "ipoly-concert/concert-stage",
+    "kay-food/menu",
+    "m3-base/menu-stand",
+    "sq-carwash/price-totem",
+    "isa-bakery/pricing-card"
    ]
   },
   {
    "id": "device-householdappliance-sewingmachine",
    "name": "Sewing machine",
    "type": "kind",
-   "description": "sewing machine",
+   "description": "Power: always. sewing machine",
    "models": [
     "taalei-kit/sewing-machine",
     "taalei-kit/sewing-machine-mini",
@@ -32744,10 +32694,10 @@
    ]
   },
   {
-   "id": "sweep-machine",
-   "name": "Machine",
+   "id": "device-workmachine-line-station",
+   "name": "Station",
    "type": "kind",
-   "description": "Industrial machine housing on a production line: press, scanner, connection unit.",
+   "description": "Power: always. Industrial machine housing on a production line: press, scanner, connection unit.",
    "models": [
     "ken-factory/machine",
     "ken-factory/machine-bed",
@@ -32761,17 +32711,14 @@
    ]
   },
   {
-   "id": "sweep-musicgear",
+   "id": "device-instrument-musicgear",
    "name": "Music gear",
    "type": "kind",
-   "description": "Thing used with a musical instrument, not an instrument itself: stand, hanger, case, stick, bow, pick, empty frame.",
+   "description": "Power: never. Thing used with a musical instrument, not an instrument itself: stand, case, stick, bow, pick, empty frame.",
    "models": [
     "m3-base/guitar-stand",
-    "m3-base/guitar-wall-hanger-01",
-    "m3-base/guitar-wall-hanger-02",
     "pm-store/bell-frame",
     "m3-base/drum-stick",
-    "m3-base/fretboard",
     "m3-base/plectrum",
     "m3-base/violin-bow",
     "kay-mixed/guitarcase"
@@ -32781,24 +32728,14 @@
    "id": "device-commercialmachine-till",
    "name": "Till",
    "type": "kind",
-   "description": "Cash register or checkout counter worked by staff.",
+   "description": "Power: always. Cash register or checkout counter worked by staff.",
    "models": [
     "isa-bakery/cash-register",
     "isa-bakery/cash-register-anim",
     "ken-arcade/cash-register",
     "ken-market/cash-register",
-    "ken-market/self-checkout"
-   ]
-  },
-  {
-   "id": "sweep-lock",
-   "name": "Lock",
-   "type": "kind",
-   "description": "Lock or padlock.",
-   "models": [
-    "ken-platformer/lock",
-    "m3-base/padlock",
-    "quat-rpg/padlock"
+    "ken-market/self-checkout",
+    "sq-cinema/ticket-booth"
    ]
   },
   {
@@ -32876,19 +32813,6 @@
     "m3-base/digger-bucket",
     "m3-base/propeller-01",
     "m3-base/ship-wheel",
-    "ken-factory/crane",
-    "ken-factory/crane-lift",
-    "ken-factory/crane-magnet",
-    "ken-factory/robot-arm-a",
-    "ken-factory/robot-arm-b",
-    "ken-factory/piston-round",
-    "ken-factory/piston-square",
-    "ken-factory/piston-thin-round",
-    "ken-factory/piston-thin-square",
-    "ken-factory/hopper-round",
-    "ken-factory/hopper-square",
-    "ken-factory/hopper-high-round",
-    "ken-factory/hopper-high-square",
     "quat-scifi-mod/pod",
     "3dm-scifi/chamber",
     "m3-base/gasket-01",
@@ -32964,7 +32888,21 @@
     "fs-town/roof-accent-rake-eave",
     "fs-town/roof-accent-rake-straight",
     "fs-town/roof-accent-ridge",
-    "fs-town/roof-accent-ridge-end"
+    "fs-town/roof-accent-ridge-end",
+    "rgp-props/boat-frame-a",
+    "fs-town/canopy-corner",
+    "fs-town/canopy-full",
+    "fs-town/canopy-ramp-corner",
+    "fs-town/canopy-ramp-full",
+    "fs-town/canopy-ramp-mid",
+    "fs-town/canopy-side",
+    "fs-town/canopy-sides-opposite",
+    "fs-town/canopy-top",
+    "ken-blaster/scope-large-a",
+    "ken-blaster/scope-large-b",
+    "ken-blaster/scope-small",
+    "ken-blaster/silencer-larger",
+    "ken-blaster/silencer-small"
    ]
   },
   {
@@ -33001,7 +32939,12 @@
     "m3-base/valve-wheel-01",
     "m3-base/valve-wheel-02",
     "quat-megakit/clamp",
-    "m3-base/toggle-latch"
+    "m3-base/toggle-latch",
+    "ken-platformer/lock",
+    "m3-base/padlock",
+    "quat-rpg/padlock",
+    "m3-base/guitar-wall-hanger-01",
+    "m3-base/guitar-wall-hanger-02"
    ]
   },
   {
@@ -33048,7 +32991,8 @@
     "kay-platformer/strut-horizontal",
     "kay-platformer/strut-vertical",
     "rgp-vintage/beam",
-    "m3-base/wood-stake"
+    "m3-base/wood-stake",
+    "wizp-asia/arch-beam"
    ]
   },
   {
@@ -33192,7 +33136,7 @@
    ]
   },
   {
-   "id": "sweep-care",
+   "id": "resource-consumable-care",
    "name": "Care",
    "type": "kind",
    "description": "Personal care and medicine used up in use: pills, soap, makeup.",
@@ -33214,7 +33158,9 @@
     "styloo-school/soap-dish",
     "makeup/hand-mirror",
     "m3-base/hand-mirror",
-    "household/tissue-box"
+    "household/tissue-box",
+    "m3-base/dish-sponge",
+    "m3-base/sponge"
    ]
   },
   {
@@ -33271,7 +33217,8 @@
     "styloo-school/drafting-compass",
     "kay-tools/drafting-compass",
     "styloo-school/chalkboard-eraser",
-    "m3-base/luggage-tag"
+    "m3-base/luggage-tag",
+    "m3-base/door-hanger"
    ]
   },
   {
@@ -33354,7 +33301,10 @@
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "models": []
+   "models": [
+    "lpa-home/radiator-a",
+    "lpa-home/radiator-b"
+   ]
   },
   {
    "id": "lighting",
@@ -33372,28 +33322,61 @@
    "id": "device",
    "name": "Device",
    "type": "kind",
-   "description": "Runs on power or coins, operated by a person. Not: hand tools without power, plumbing, public plant.",
+   "description": "Machine, appliance or instrument a person runs, plays or reads. Power means mains, battery, engine, piped gas or coins. Every kind below starts its rule with Power: always, some or never. A direct child that is 90% or more powered is kept at 100%. Not: hand tools, plumbing, public plant.",
+   "models": [
+    "3dm-scifi/generator"
+   ]
+  },
+  {
+   "id": "device-workmachine",
+   "name": "Work machine",
+   "type": "kind",
+   "description": "Power: some. Stands in a workplace and works material or goods: shapes, moves, heats, lifts, mixes.",
    "models": [
     "3dm-industrial/car-jack",
-    "3dm-scifi/generator",
     "3dm-industrial-2/cement-mixer",
-    "lpa-construction/cement-mixer"
+    "lpa-construction/cement-mixer",
+    "lpa-construction/crane",
+    "kay-space/drill-structure",
+    "3dm-industrial/electrical-box"
+   ]
+  },
+  {
+   "id": "device-workmachine-line",
+   "name": "Line",
+   "type": "kind",
+   "description": "Power: always. Production or wash line a thing travels through: conveyors, the stations on them, robot arms, hoppers, pistons, cranes over the line.",
+   "models": [
+    "ken-factory/crane-lift",
+    "ken-factory/crane-magnet",
+    "ken-factory/crane",
+    "ken-factory/hopper-high-round",
+    "ken-factory/hopper-high-square",
+    "ken-factory/hopper-round",
+    "ken-factory/hopper-square",
+    "ken-factory/piston-round",
+    "ken-factory/piston-square",
+    "ken-factory/piston-thin-round",
+    "ken-factory/piston-thin-square",
+    "ken-factory/robot-arm-a",
+    "ken-factory/robot-arm-b"
    ]
   },
   {
    "id": "device-commercialmachine",
    "name": "Commercial service machine",
    "type": "kind",
-   "description": "Serves the public for payment: vending, ATM, kiosk, till, arcade, payphone. Not: shelves without power.",
+   "description": "Power: always. Serves the public for payment: vending, ATM, kiosk, till, arcade, payphone. Not: shelves without power.",
    "models": [
-    "sq-cinema/popcorn-machine"
+    "sq-cinema/popcorn-machine",
+    "sq-fastfood/fryer-bank"
    ]
   },
   {
    "id": "device-consumerelectronics",
    "name": "Consumer electronics",
    "type": "kind",
-   "description": "Audio-visual and computer gear for personal or home use: phone, radio, speaker, camera, computer, TV, printer, console, media. Not: power tools, lighters, work desks.",
+   "description": "Power: some. Audio-visual and computer gear for personal or home use: phone, radio, speaker, camera, computer, TV, printer, console, media. Not: power tools, lighters, work desks.",
    "models": [
     "styloo-school/projector",
     "lpa-construction/drill",
@@ -33405,7 +33388,7 @@
    "id": "device-householdappliance",
    "name": "Household appliance",
    "type": "kind",
-   "description": "Machine for a household chore: cooking, cooling, cleaning, laundry, heating, sewing. Not: things that show, play or compute.",
+   "description": "Power: always. Machine for a household chore: cooking, cooling, cleaning, laundry, heating, sewing. Not: things that show, play or compute.",
    "models": [
     "household/hair-dryer",
     "lpa-home/dishwasher"
@@ -33415,14 +33398,14 @@
    "id": "device-instrument",
    "name": "Instrument",
    "type": "kind",
-   "description": "",
+   "description": "Power: some. Measures, shows far or close, or makes music.",
    "models": []
   },
   {
    "id": "device-instrument-measuring",
    "name": "Measuring instrument",
    "type": "kind",
-   "description": "Measures time, weight, length or direction, or helps you see far or close. Not: decorative globes.",
+   "description": "Power: some. Measures time, weight, length or direction, or helps you see far or close. Not: decorative globes.",
    "models": [
     "styloo-school/centrifuge",
     "styloo-school/microscope",
@@ -33436,7 +33419,7 @@
    "id": "device-instrument-measuring-compass",
    "name": "Compass",
    "type": "kind",
-   "description": "compass",
+   "description": "Power: never. compass",
    "models": [
     "kay-tools/compass-base",
     "quat-survival/compass-anim",
@@ -33448,7 +33431,9 @@
    "name": "Sports and play equipment",
    "type": "kind",
    "description": "Made only for sport or play. Not: spectator seating, camping, care, books.",
-   "models": []
+   "models": [
+    "sq-pool/changing-stall"
+   ]
   },
   {
    "id": "sports-play",
@@ -37764,13 +37749,13 @@
     "vehicle-air-space",
     "vehicle-land-train",
     "infra-vehicle-land-road",
-    "infra-route-ladder-steel",
+    "sweep-portable-ladder-steel",
     "barrier-fence-crowd",
     "building-tower-skyscraper",
     "building-work-industrial-factory",
     "build-prefab-wall-installation",
     "lighting-street",
-    "infra-conveyor",
+    "device-workmachine-line-conveyor",
     "gear-machine-crane",
     "gear-machine-hopper",
     "infra-publicutility-antenna",

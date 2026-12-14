@@ -635,8 +635,32 @@
          "id": "resource-consumable-ammo-ball"
         }
        ]
+      },
+      {
+       "id": "resource-consumable-care",
+       "longest.max": 0.35,
+       "longest.min": 0.05,
+       "thin.min": 0.005
       }
      ]
+    },
+    {
+     "id": "resource-key",
+     "has": [
+      [
+       "metal-iron-mid",
+       "metal-iron-dark",
+       "metal-steel",
+       "metal-gold"
+      ]
+     ],
+     "longest.min": 0.05,
+     "longest.max": 0.3,
+     "thin.min": 0.005,
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 10000
     }
    ]
   },
@@ -920,11 +944,6 @@
          "longest.max": 1.4
         },
         {
-         "id": "infra-marker-sign-floor",
-         "longest.min": 0.3,
-         "longest.max": 0.9
-        },
-        {
          "id": "infra-marker-sign-billboard"
         }
        ]
@@ -1023,9 +1042,6 @@
        "longest.max": 1.8,
        "thin.min": 0.012,
        "bands.max": 6
-      },
-      {
-       "id": "infra-platform-scaffold"
       }
      ]
     },
@@ -1034,12 +1050,6 @@
      "longest.min": 0.2,
      "longest.max": 1.4,
      "thin.min": 0.012,
-     "tpu.max": 5000
-    },
-    {
-     "id": "infra-carwash",
-     "longest.min": 0.7,
-     "longest.max": 1.2,
      "tpu.max": 5000
     },
     {
@@ -1062,12 +1072,6 @@
       "metal-steel"
      ],
      "tpu.max": 10000
-    },
-    {
-     "id": "infra-conveyor",
-     "longest.min": 0.5,
-     "longest.max": 1.2,
-     "tpu.max": 5000
     },
     {
      "id": "infra-execution"
@@ -1191,44 +1195,6 @@
        "longest.min": 0.5,
        "longest.max": 1.6,
        "tpu.max": 5000
-      },
-      {
-       "id": "infra-route-ladder",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.7,
-         "longest.max": 1.2
-        },
-        "big": {
-         "longest.min": 0.9,
-         "longest.max": 3
-        }
-       },
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "infra-route-ladder-steel",
-         "longest.min": 0.7,
-         "longest.max": 1.2,
-         "scale": {
-          "small": {
-           "longest.min": 0.45,
-           "longest.max": 0.7
-          },
-          "big": {
-           "longest.min": 0.9,
-           "longest.max": 3
-          }
-         }
-        }
-       ]
       }
      ]
     }
@@ -1296,96 +1262,6 @@
    "id": "sweep",
    "children": [
     {
-     "id": "sweep-key",
-     "has": [
-      [
-       "metal-iron-mid",
-       "metal-iron-dark",
-       "metal-steel",
-       "metal-gold"
-      ]
-     ],
-     "longest.min": 0.05,
-     "longest.max": 0.3,
-     "thin.min": 0.005,
-     "band.textile-cloth": [
-      "ivory"
-     ],
-     "tpu.max": 10000
-    },
-    {
-     "id": "sweep-canopy",
-     "longest.min": 0.8,
-     "longest.max": 1.2,
-     "band.textile-cloth": [
-      "ivory"
-     ],
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "sienna"
-     ],
-     "children": [
-      {
-       "id": "sweep-canopy-stall",
-       "longest.min": 0.7,
-       "longest.max": 1.4,
-       "thin.min": 0.005
-      },
-      {
-       "id": "sweep-canopy-gazebo",
-       "longest.min": 0.9,
-       "longest.max": 3
-      },
-      {
-       "id": "sweep-canopy-shelter",
-       "longest.min": 1,
-       "longest.max": 1.8
-      },
-      {
-       "id": "sweep-canopy-tent",
-       "longest.min": 1.6,
-       "longest.max": 2.5,
-       "thin.min": 0.012,
-       "children": [
-        {
-         "id": "sweep-canopy-tent-camping",
-         "longest.min": 0.8,
-         "longest.max": 1.8
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "sweep-attachment"
-    },
-    {
-     "id": "sweep-forge",
-     "longest.min": 0.45,
-     "longest.max": 4,
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "sweep-forge-anvil",
-       "longest.min": 0.45,
-       "longest.max": 0.6,
-       "mat.metal": [
-        "metal-steel"
-       ],
-       "tpu.max": 10000
-      },
-      {
-       "id": "sweep-forge-grinder",
-       "longest.min": 0.5,
-       "longest.max": 0.8,
-       "mat.metal": [
-        "metal-steel"
-       ],
-       "tpu.max": 10000
-      }
-     ]
-    },
-    {
      "id": "sweep-weaponrack",
      "longest.min": 0.4,
      "longest.max": 0.9,
@@ -1397,22 +1273,6 @@
      "band.ceramic": [
       "ivory"
      ]
-    },
-    {
-     "id": "sweep-lock"
-    },
-    {
-     "id": "sweep-musicgear"
-    },
-    {
-     "id": "sweep-machine"
-    },
-    {
-     "id": "sweep-scarecrow",
-     "longest.min": 0.6,
-     "longest.max": 0.9,
-     "thin.min": 0.005,
-     "bands.max": 8
     },
     {
      "id": "sweep-shopfitting",
@@ -1431,29 +1291,109 @@
      "bands.max": 6
     },
     {
-     "id": "sweep-care",
-     "longest.max": 0.35,
-     "longest.min": 0.05,
-     "thin.min": 0.005
-    },
-    {
-     "id": "sweep-menu",
-     "longest.min": 0.2,
-     "longest.max": 1.2,
-     "scale": {
-      "small": 0.4,
-      "big": 2
-     },
-     "thin.min": 0.005,
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "tpu.max": 5000,
-     "palette.textile-cloth-dark": [
-      "hunter"
+     "id": "sweep-portable",
+     "children": [
+      {
+       "id": "sweep-portable-canopy",
+       "longest.min": 0.8,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "ivory"
+       ],
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "sienna"
+       ],
+       "children": [
+        {
+         "id": "sweep-portable-canopy-stall",
+         "longest.min": 0.7,
+         "longest.max": 1.4,
+         "thin.min": 0.005
+        },
+        {
+         "id": "sweep-portable-canopy-gazebo",
+         "longest.min": 0.9,
+         "longest.max": 3
+        },
+        {
+         "id": "sweep-portable-canopy-shelter",
+         "longest.min": 1,
+         "longest.max": 1.8
+        },
+        {
+         "id": "sweep-portable-canopy-tent",
+         "longest.min": 1.6,
+         "longest.max": 2.5,
+         "thin.min": 0.012,
+         "children": [
+          {
+           "id": "sweep-portable-canopy-tent-camping",
+           "longest.min": 0.8,
+           "longest.max": 1.8
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "sweep-portable-ladder",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.7,
+         "longest.max": 1.2
+        },
+        "big": {
+         "longest.min": 0.9,
+         "longest.max": 3
+        }
+       },
+       "tpu.max": 5000,
+       "children": [
+        {
+         "id": "sweep-portable-ladder-steel",
+         "longest.min": 0.7,
+         "longest.max": 1.2,
+         "scale": {
+          "small": {
+           "longest.min": 0.45,
+           "longest.max": 0.7
+          },
+          "big": {
+           "longest.min": 0.9,
+           "longest.max": 3
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "sweep-portable-floorsign",
+       "longest.min": 0.3,
+       "longest.max": 0.9,
+       "scale": {
+        "small": 0.4,
+        "big": 2
+       },
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "tpu.max": 5000,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ]
+      }
      ]
     }
    ]
@@ -2251,22 +2191,6 @@
       },
       {
        "id": "device-householdappliance-sewingmachine"
-      },
-      {
-       "id": "device-householdappliance-woodstove",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
-       "scale": {
-        "small": {
-         "high.max": 0.4
-        },
-        "big": {
-         "longest.min": 0.6,
-         "longest.max": 0.9
-        }
-       },
-       "thin.min": 0.005,
-       "tpu.max": 10000
       }
      ]
     },
@@ -2514,6 +2438,60 @@
            "longest.max": 0.35
           }
          }
+        }
+       ]
+      },
+      {
+       "id": "device-instrument-musicgear"
+      }
+     ]
+    },
+    {
+     "id": "device-workmachine",
+     "children": [
+      {
+       "id": "device-workmachine-forge",
+       "longest.min": 0.45,
+       "longest.max": 4,
+       "tpu.max": 10000,
+       "children": [
+        {
+         "id": "device-workmachine-forge-anvil",
+         "longest.min": 0.45,
+         "longest.max": 0.6,
+         "mat.metal": [
+          "metal-steel"
+         ],
+         "tpu.max": 10000
+        },
+        {
+         "id": "device-workmachine-forge-grinder",
+         "longest.min": 0.5,
+         "longest.max": 0.8,
+         "mat.metal": [
+          "metal-steel"
+         ],
+         "tpu.max": 10000
+        }
+       ]
+      },
+      {
+       "id": "device-workmachine-line",
+       "children": [
+        {
+         "id": "device-workmachine-line-conveyor",
+         "longest.min": 0.5,
+         "longest.max": 1.2,
+         "tpu.max": 5000
+        },
+        {
+         "id": "device-workmachine-line-station"
+        },
+        {
+         "id": "device-workmachine-line-carwash",
+         "longest.min": 0.7,
+         "longest.max": 1.2,
+         "tpu.max": 5000
         }
        ]
       }
@@ -3556,6 +3534,9 @@
        "band.ceramic": [
         "ivory"
        ]
+      },
+      {
+       "id": "buildpart-fixed-awning"
       }
      ]
     }
