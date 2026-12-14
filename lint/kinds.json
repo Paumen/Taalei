@@ -587,9 +587,6 @@
      "thin.min": 0.005,
      "children": [
       {
-       "id": "resource-consumable-fire"
-      },
-      {
        "id": "resource-consumable-office",
        "longest.min": 0.05,
        "longest.max": 0.45,
@@ -1356,21 +1353,6 @@
          "longest.max": 1.8
         }
        ]
-      }
-     ]
-    },
-    {
-     "id": "sweep-target",
-     "longest.min": 0.9,
-     "longest.max": 1.6,
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "sweep-target-dummy",
-       "longest.min": 0.6,
-       "longest.max": 0.9,
-       "thin.min": 0.005,
-       "bands.max": 8
       }
      ]
     },
@@ -2759,6 +2741,12 @@
      ],
      "thin.min": 0.005,
      "tpu.max": 5000
+    },
+    {
+     "id": "lighting-fire",
+     "longest.min": 0.05,
+     "longest.max": 0.25,
+     "thin.min": 0.005
     }
    ]
   },

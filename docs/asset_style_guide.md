@@ -180,7 +180,7 @@ Rule of thumb for a model's size against real life:
 | large, 4–6 m: car, small boat, cargo container | × 0.3 |
 | huge, from about 8 m: tree, plane, ship, street light | × 0.2 |
 
-**`P10`** — Building parts share one size system. They are buildpart walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and `str-access` stairs, platforms and ramps.
+**`P10`** — Building parts share one size system. They are buildpart walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and stairs, platforms and ramps.
 
 - A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
 - Parts sit on the grid steps (`T13`).
@@ -202,42 +202,20 @@ Rule of thumb for a model's size against real life:
 
 What a model *is*, before any material or colour question.
 
-The kind tree is `lint/kinds.json`. Match with the deepest kind that fits: ground you walk on is `terrain-ground`, a rock set on it is `terrain-rock`.
-
-Building kinds split by two tests:
-
-- **Structure** (`buildpart`): if you remove it, the building fails or is open to the weather.
-- **Fixed** (`buildpart-fixed`): in a typical Dutch home, it stays when you move house, and removing it takes tools.
-- **Loose** (`building-loose`): it meets all of these:
-  - practically every house has at least one of it, or of its parent kind under `building-loose`, or it can be bought in a furniture store;
-  - it is typically found in one or more specific rooms, or has a specific place in a typical room;
-  - a burglar typically doesn't take it;
-  - when you lay out a 2D floor plan, lighting plan included, you'd typically decide where it goes, or it has a typical fixed spot, or it is typically mounted to the building;
-  - it is typically not placed inside another loose item;
-  - it is functional, not mainly decoration;
-  - it is not a container;
-  - it fails the Structure and Fixed tests.
+The kind tree, how it may change and how a model gets its kind: `docs/kinds.md` (`T01`, `T02`, `T08`–`T11`, the building tests).
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
-| `T01` | `*` | — | `kind` | is | the deepest leaf that fits; the parent is "other" |
-| `T02` | `*` | — | `kind` | not | decided by kit of origin |
 | `T03` | `*` | — | `tags` | is | the artist tag from the kit, only for artists with several kits adopted |
 | `T04` | `tag:plural` | — | model | is | several instances of one thing in one model |
 | `T05` | `mat:special` | — | `specialWhy` | not | empty |
 | `T07` | `kind:building` | — | `storeys` | is | the storeys read from the model, in steps of 0.5; mandatory, and the only size a building is held to |
-| `T08` | a new kind made by Claude | — | `kind` | is | a node holding 3 models from at least 3 kits, or 6 models from at least 2 kits, or at least 9 models. The PO may make a kind without these limits. A kind without models is deleted |
-| `T09` | a variant split on shape | — | the parent | is | empty: the split is exhaustive. A split on kind may leave the parent holding the rest |
-| `T10` | a word two kinds both answer to | — | the specialised `kind` | is | the qualified form (`warhammer`, `cookpot`); the generic one stays plain |
-| `T11` | a model holding things of two or more kinds | `tag:plural` | `kind` | is | `set` |
-| `T12` | a kind with `scale` in `lint/kinds.json` | — | `scale` | is | `scale-small` for a clearly smaller version (half, low, short, small), `scale-big` for a clearly bigger one (double, high, long, tall); none for the regular size. A new split on size is an attribute, not a kind |
+| `T12` | a kind with `scale` in `lint/kinds.json` | — | `scale` | is | `scale-small` for a clearly smaller version (half, low, short, small), `scale-big` for a clearly bigger one (double, high, long, tall); none for the regular size. A new split on size may be an attribute as well as a kind |
 | `T13` | `D06` in a kit of `lint/grid.json` | — | `grid` | is | its size on the building grid in steps of 0.5, as `grid-2x1` |
 | `T14` | `kind:building` | — | `style` | is | one of `style-early-medieval`, `style-high-medieval`, `style-medieval`, `style-castle`, `style-classic`, `style-farmstead`, `style-modern`, `style-scifi`, `style-desert`, `style-other` |
 
-- **Kind splits** — A kind split on material (wood/metal), state (open/closed) or size (big/small) is perfectly fine.
 - **`T06`** — A `tag:pickup` model is deliberately scaled differently when found and when collected, and is exempt from size rules.
 - **`T07`** — Storeys read from door height, wall bands and floor lines; a room in the roof is half a step. Where they do not read, take the height against the kit's own storeyed buildings. Not on `comp`, `plural`, `pickup`, `broken` and `piece`.
-- **`T11`** — A set holds different things: a stall with benches and crates, a mine entrance with rocks and a cart, a table laid with plates. Several of one thing, even in other shapes or colours (graves, pins, stumps, dice, a row of stalls), is not a set: it keeps that thing's kind with `tag:plural`. A thing on its own base, stand or holder is that one thing, not a set.
 - **`T13`** — Width × height for a wall, frame, gateway or doorway; width × depth, longest side first, for a floor, roof or corridor; only the height for a pillar (`grid-h1`); width × depth × height for stairs, platforms and ramps (`grid-1x1x1`). Half steps read `grid-0-5x1`. A model within 20% of the steps sits on them; only trims, eaves and log ends stick out past its cell, by at most 15%. None on corners, end caps and eaves. The floor, wall and roof units carry no `scale`.
 
 ---
@@ -306,7 +284,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
 | `B40` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
-| `B43` | `kind:infra-vehicle-part` sails \| `kind:sweep-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
+| `B43` | `kind:sweep-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
 | `B46` | `kind:resource-knowledge-scroll` | `part:text` | is | `slate` |
 | `B47` | `kind:resource-knowledge-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
 | `B51` | `kind:biota-flora & !kind:biota-flora-tree \| kind:biota-flora & kind:biota-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
