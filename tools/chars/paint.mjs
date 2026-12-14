@@ -9,10 +9,10 @@ const SRC = join(ROOT, 'tools/chars/paints');
 const BANDS = JSON.parse(readFileSync(join(ROOT, 'lint/materials.json'), 'utf8')).bands;
 const CELLS = Object.entries(BANDS).filter(([name, cell]) => cell && !['glass', 'tan'].includes(name)).map(([, cell]) => cell.split(',').map(Number));
 
-const EYE = { u: 104, v: 146, half: 34 };
-const MOUTH = { v: 193, y: 0.432 };
+export const EYE = { u: 104, v: 146, half: 34 };
+export const MOUTH = { v: 193, y: 0.432 };
 const CHIN = { v: 220, y: 0.37 };
-const OUTLINE = 76;
+export const OUTLINE = 76;
 const MAX_ANGLE = 1.9;
 const LAYER = (k) => 0.001 + k * 0.0006;
 const MIN_NZ = 0.15;
@@ -26,11 +26,21 @@ const TOL = 0.3;
 const MIN_AREA = 2;
 const SYMMETRIC = 0.6;
 const BROW_V = 131;
+const MOVE = { from: 15, to: 62, by: 17 / 57.7 };
+export const TALL = 1.3;
+const WARP_V = [[85, 85], [100, 100 - 10 * (TALL - 1)], [136, 146 - 10 * TALL], [161, 146 + 15 * TALL], [193, 193]];
 const LOWER = { grow: 1.4, down: 0.006, gap: 0.004, chin: 0.006 };
 
-const toFace = (eye) => ([u, v]) => {
-  const s = eye.x / EYE.half, d = Math.abs(u - EYE.u);
-  const x = Math.sign(u - EYE.u) * (d <= EYE.half ? eye.a * d / EYE.half : eye.a + (Math.PI / 2 - eye.a) * (d - EYE.half) / (OUTLINE - EYE.half));
+const bend = (pts, x) => {
+  if (x <= pts[0][0] || x >= pts.at(-1)[0]) return x;
+  const i = pts.findIndex((p) => p[0] >= x), [a, b] = [pts[i - 1], pts[i]];
+  return a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]);
+};
+const angle = (eye, d) => (d <= EYE.half ? eye.a * d / EYE.half : eye.a + (Math.PI / 2 - eye.a) * (d - EYE.half) / (OUTLINE - EYE.half));
+
+export const toFace = (eye) => ([u, w]) => {
+  const s = eye.x / EYE.half, v = bend(WARP_V, w), a0 = angle(eye, MOVE.from), a1 = angle(eye, MOVE.to), by = MOVE.by * Math.tan(eye.a);
+  const x = Math.sign(u - EYE.u) * bend([[0, 0], [a0, a0 - by], [a1, a1 - by], [Math.PI / 2, Math.PI / 2]], angle(eye, Math.abs(u - EYE.u)));
   if (v <= EYE.v) return [x, eye.y - (v - EYE.v) * s];
   if (v <= MOUTH.v) return [x, eye.y - (v - EYE.v) * (eye.y - MOUTH.y) / (MOUTH.v - EYE.v)];
   return [x, MOUTH.y - (v - MOUTH.v) * (MOUTH.y - CHIN.y) / (CHIN.v - MOUTH.v)];
@@ -289,7 +299,7 @@ function project(face, eye, layers, color, lower) {
     const groups = new Map();
     for (const tri of layer.tris) {
       const move = moved.get(tri) ?? ((p) => p);
-      const cuts = [[0, EYE.v], [0, MOUTH.v], [EYE.u - EYE.half, 0], [EYE.u, 0], [EYE.u + EYE.half, 0]];
+      const cuts = [[0, EYE.v], [0, MOUTH.v], ...WARP_V.map(([v]) => [0, v]), ...[-MOVE.to, -EYE.half, -MOVE.from, 0, MOVE.from, EYE.half, MOVE.to].map((d) => [EYE.u + d, 0])];
       const pieces = cuts.reduce((list, [cu, cv]) => list.flatMap((poly) => (cv ? [clipHalf(poly, [0, cv], [1, cv]), clipHalf(poly, [1, cv], [0, cv])] : [clipHalf(poly, [cu, 0], [cu, 1]), clipHalf(poly, [cu, 1], [cu, 0])])).filter((p) => p.length >= 3), [tri]);
       for (const piece of pieces) {
         const m = piece.map(map).map(move);
@@ -351,7 +361,7 @@ const frontDepth = (face, color) => {
 };
 const sameFront = (a, b) => a.length === b.length && a.every((z, i) => (z == null) === (b[i] == null) && (z == null || Math.abs(z - b[i]) < SAME_FRONT));
 
-const eyeAt = (eyes) => {
+export const eyeAt = (eyes) => {
   const right = islands(eyes).filter((i) => i.min[0] > 0).sort((a, b) => (b.max[0] - b.min[0]) * (b.max[1] - b.min[1]) - (a.max[0] - a.min[0]) * (a.max[1] - a.min[1]))[0];
   const [x, y, z] = [0, 1, 2].map((k) => (right.min[k] + right.max[k]) / 2);
   return { x, y, a: Math.atan2(x, z) };
