@@ -29436,7 +29436,7 @@
    "name": "Furniture set",
    "type": "kind",
    "description": "Furniture with things on or in it.",
-   "count": 32
+   "count": 33
   },
   {
    "id": "set-furniture-table",
@@ -29457,7 +29457,7 @@
    "name": "Counter set",
    "type": "kind",
    "description": "Counters with things on them.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "set-furniture-shelf",
@@ -29492,7 +29492,7 @@
    "name": "Resource set",
    "type": "kind",
    "description": "Places where raw materials are worked.",
-   "count": 9
+   "count": 20
   },
   {
    "id": "set-resource-wood",
@@ -29507,6 +29507,27 @@
    "type": "kind",
    "description": "Mine entrances and mines.",
    "count": 4
+  },
+  {
+   "id": "set-resource-goods",
+   "name": "Goods set",
+   "type": "kind",
+   "description": "Cargo, pallets, depots and building sites with goods.",
+   "count": 11
+  },
+  {
+   "id": "set-container",
+   "name": "Container set",
+   "type": "kind",
+   "description": "Barrels, boxes, crates and chests with things in or on them.",
+   "count": 8
+  },
+  {
+   "id": "set-display",
+   "name": "Display set",
+   "type": "kind",
+   "description": "Shop displays with goods on them.",
+   "count": 1
   },
   {
    "id": "sweep",
@@ -36631,7 +36652,17 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
+  "set-container": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
   "set-cup": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "set-display": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
@@ -36657,6 +36688,11 @@
    "longest.max": 30
   },
   "set-furniture-table": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "set-resource-goods": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
@@ -136115,7 +136151,7 @@
    "collection": "kay-interior",
    "name": "barrel-large-decorated",
    "hash": "49d1032580",
-   "kind": "set",
+   "kind": "set-container",
    "size": "m",
    "wdh": [
     0.581,
@@ -137039,7 +137075,7 @@
    "collection": "kay-interior",
    "name": "box-small-decorated",
    "hash": "bff3646406",
-   "kind": "set",
+   "kind": "set-container",
    "size": "s",
    "wdh": [
     0.447,
@@ -137082,7 +137118,7 @@
    "collection": "kay-interior",
    "name": "box-stacked",
    "hash": "8b71fc0c06",
-   "kind": "set",
+   "kind": "set-container",
    "size": "m",
    "wdh": [
     1.043,
@@ -137812,7 +137848,7 @@
    "collection": "kay-interior",
    "name": "crates-stacked",
    "hash": "5405ba808f",
-   "kind": "set",
+   "kind": "set-container",
    "size": "m",
    "wdh": [
     0.627,
@@ -139370,7 +139406,7 @@
    "collection": "kay-interior",
    "name": "keg-decorated",
    "hash": "c3ef8e40a6",
-   "kind": "set",
+   "kind": "set-container",
    "size": "m",
    "wdh": [
     1.056,
@@ -144190,7 +144226,7 @@
    "collection": "kay-interior",
    "name": "crate-ham",
    "hash": "66128db965",
-   "kind": "set",
+   "kind": "set-container",
    "size": "m",
    "wdh": [
     0.6,
@@ -147980,7 +148016,7 @@
    "collection": "kay-interior",
    "name": "stove-decorated",
    "hash": "6ee1e61a46",
-   "kind": "set",
+   "kind": "set-furniture-counter",
    "size": "m",
    "wdh": [
     0.66,
@@ -157618,7 +157654,7 @@
    "collection": "kay-strategy",
    "name": "building-site-a",
    "hash": "e992213a34",
-   "kind": "set",
+   "kind": "set-resource-goods",
    "size": "l",
    "wdh": [
     1.886,
@@ -157669,7 +157705,7 @@
    "collection": "kay-strategy",
    "name": "building-site-b",
    "hash": "7c88d17040",
-   "kind": "set",
+   "kind": "set-resource-goods",
    "size": "l",
    "wdh": [
     1.839,
@@ -157720,7 +157756,7 @@
    "collection": "kay-strategy",
    "name": "building-site-c",
    "hash": "8ae5773d92",
-   "kind": "set",
+   "kind": "set-resource-goods",
    "size": "l",
    "wdh": [
     2.09,
@@ -159896,7 +159932,7 @@
    "collection": "kay-strategy",
    "name": "scaffolding",
    "hash": "52d8b7d93e",
-   "kind": "set",
+   "kind": "set-resource-goods",
    "size": "l",
    "wdh": [
     3.431,
@@ -171847,7 +171883,7 @@
    "collection": "kay-play",
    "name": "pallet-small-decorated-b",
    "hash": "32cd739fb4",
-   "kind": "set",
+   "kind": "set-resource-goods",
    "size": "m",
    "wdh": [
     0.6,
@@ -178914,7 +178950,7 @@
    "kit": "kay-space",
    "name": "cargodepot-a",
    "hash": "278c5810c1",
-   "kind": "set",
+   "kind": "set-resource-goods",
    "size": "l",
    "wdh": [
     2.804,
@@ -178962,7 +178998,7 @@
    "kit": "kay-space",
    "name": "cargodepot-b",
    "hash": "51c4388da8",
-   "kind": "set",
+   "kind": "set-resource-goods",
    "size": "l",
    "wdh": [
     2.818,
@@ -179014,7 +179050,7 @@
    "kit": "kay-space",
    "name": "cargodepot-c",
    "hash": "f32362f1ae",
-   "kind": "set",
+   "kind": "set-resource-goods",
    "size": "l",
    "wdh": [
     2.806,
@@ -179663,7 +179699,7 @@
    "kit": "kay-space",
    "name": "roofmodule-cargo-a",
    "hash": "647ab216e0",
-   "kind": "set",
+   "kind": "set-resource-goods",
    "size": "l",
    "wdh": [
     1.888,
@@ -179711,7 +179747,7 @@
    "kit": "kay-space",
    "name": "roofmodule-cargo-b",
    "hash": "f37c858e3d",
-   "kind": "set",
+   "kind": "set-resource-goods",
    "size": "l",
    "wdh": [
     1.888,
@@ -179763,7 +179799,7 @@
    "kit": "kay-space",
    "name": "roofmodule-cargo-c",
    "hash": "17b89aba52",
-   "kind": "set",
+   "kind": "set-resource-goods",
    "size": "l",
    "wdh": [
     1.888,
@@ -221639,7 +221675,7 @@
    "collection": "ken-mini",
    "name": "shelf-end",
    "hash": "d21fce1ae3",
-   "kind": "set",
+   "kind": "set-display",
    "size": "m",
    "wdh": [
     0.958,
@@ -369769,7 +369805,7 @@
    "kit": "quat-pirate",
    "name": "chest-gold",
    "hash": "401b83c5f5",
-   "kind": "set",
+   "kind": "set-container",
    "size": "m",
    "wdh": [
     0.686,
@@ -384711,7 +384747,7 @@
    "kit": "quat-shoot",
    "name": "barrel-spill",
    "hash": "60b4293bcb",
-   "kind": "set",
+   "kind": "set-container",
    "size": "m",
    "wdh": [
     0.918,
