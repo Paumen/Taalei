@@ -68,7 +68,7 @@ Flags for the default run:
 
    - `default` names the board of each wood triangle from its centre `c`,
      normal `n`, `band`, piece number `comp`, `area` and old lightness
-     `light`; `null` leaves it as it is. One key across a door or window
+     `lighting`; `null` leaves it as it is. One key across a door or window
      keeps both halves in one tone.
    - `cut` splits triangles along seam planes first. Use it whenever
      boards are fused into one piece or one triangle spans two boards; no

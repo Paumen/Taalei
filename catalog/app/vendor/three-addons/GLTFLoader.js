@@ -762,7 +762,7 @@ class GLTFLightsExtension {
 
 	getDependency( type, index ) {
 
-		if ( type !== 'light' ) return;
+		if ( type !== 'lighting' ) return;
 
 		return this._loadLight( index );
 

@@ -28499,9 +28499,9 @@
   },
   {
    "id": "decor-seasonal",
-   "name": "Seasonal",
+   "name": "Seasonal decoration",
    "type": "kind",
-   "description": "Holiday and seasonal decoration: Christmas, Halloween, autumn.",
+   "description": "Only makes sense for one holiday or season. Not: everyday decor, plain lights.",
    "count": 69
   },
   {
@@ -28962,49 +28962,49 @@
    "count": 8
   },
   {
-   "id": "infra-utility",
+   "id": "infra-publicutility",
    "name": "Public utility",
    "type": "kind",
-   "description": "Power, water and signal: tanks, water towers, turbines, generators, antennas, dishes.",
+   "description": "Public power, water, sanitation or signal. Not: household appliances, indoor toilets.",
    "count": 51
   },
   {
-   "id": "infra-utility-tank",
+   "id": "infra-publicutility-tank",
    "name": "Tank",
    "type": "kind",
    "description": "Standing store for liquid or gas: storage tank, water tower.",
    "count": 13
   },
   {
-   "id": "infra-utility-turbine",
+   "id": "infra-publicutility-turbine",
    "name": "Wind turbine",
    "type": "kind",
    "description": "Wind turbine or metal wind pump.",
    "count": 6
   },
   {
-   "id": "infra-utility-generator",
+   "id": "infra-publicutility-generator",
    "name": "Generator",
    "type": "kind",
    "description": "generator",
    "count": 3
   },
   {
-   "id": "infra-utility-antenna",
+   "id": "infra-publicutility-antenna",
    "name": "Antenna",
    "type": "kind",
    "description": "satellite dish, antenna, radar",
    "count": 10
   },
   {
-   "id": "infra-utility-hydrant",
+   "id": "infra-publicutility-hydrant",
    "name": "Hydrant",
    "type": "kind",
    "description": "Fire hydrant.",
    "count": 3
   },
   {
-   "id": "infra-utility-solar",
+   "id": "infra-publicutility-solar",
    "name": "Solar panel",
    "type": "kind",
    "description": "Panel that turns sunlight into power, alone or in rows.",
@@ -29629,13 +29629,6 @@
    "count": 5
   },
   {
-   "id": "sweep-shopdisplay",
-   "name": "Shop display",
-   "type": "kind",
-   "description": "Rack, shelf or table that shows goods: display rack, spinner rack, slat wall, prize wall.",
-   "count": 20
-  },
-  {
    "id": "sweep-weaponrack",
    "name": "Weapon rack",
    "type": "kind",
@@ -29669,6 +29662,13 @@
    "type": "kind",
    "description": "Scarecrows.",
    "count": 3
+  },
+  {
+   "id": "sweep-shopfitting",
+   "name": "Shop fittings",
+   "type": "kind",
+   "description": "Shows goods for sale: racks, shelves, cases, mannequins. Not: powered machines, household shelves.",
+   "count": 20
   },
   {
    "id": "building",
@@ -30457,108 +30457,10 @@
    "count": 36
   },
   {
-   "id": "light",
-   "name": "Light",
-   "type": "kind",
-   "description": "Made to give light.",
-   "count": 169
-  },
-  {
-   "id": "light-brazier",
-   "name": "Brazier",
-   "type": "kind",
-   "description": "brazier, fire pit, fire grate, fire bowl",
-   "count": 10
-  },
-  {
-   "id": "light-candle",
-   "name": "Candle",
-   "type": "kind",
-   "description": "candle, candlestick, candelabra",
-   "count": 30
-  },
-  {
-   "id": "light-lantern",
-   "name": "Lantern",
-   "type": "kind",
-   "description": "Portable or hanging lantern: hand, hanging or standing lantern.",
-   "count": 14
-  },
-  {
-   "id": "light-spot",
-   "name": "Spot",
-   "type": "kind",
-   "description": "Directed stage or display light: spotlight, moving head, LED panel.",
-   "count": 6
-  },
-  {
-   "id": "light-ceiling",
-   "name": "Ceiling lamp",
-   "type": "kind",
-   "description": "ceiling lamp, ceiling light",
-   "count": 24
-  },
-  {
-   "id": "light-ceiling-chandelier",
-   "name": "Chandelier",
-   "type": "kind",
-   "description": "Chandelier with candles or candle-style arms, not electric.",
-   "count": 4
-  },
-  {
-   "id": "light-wall",
-   "name": "Wall lamp",
-   "type": "kind",
-   "description": "wall lamp, wall light, sconce",
-   "count": 8
-  },
-  {
-   "id": "light-floor",
-   "name": "Floor lamp",
-   "type": "kind",
-   "description": "Standing lamp on a pole, with a shade.",
-   "count": 9
-  },
-  {
-   "id": "light-table",
-   "name": "Table lamp",
-   "type": "kind",
-   "description": "table lamp, desk lamp",
-   "count": 14
-  },
-  {
-   "id": "light-street",
-   "name": "Street light",
-   "type": "kind",
-   "description": "street light, street lantern",
-   "count": 28
-  },
-  {
-   "id": "light-work",
-   "name": "Work light",
-   "type": "kind",
-   "description": "work light, floor light",
-   "count": 5
-  },
-  {
-   "id": "light-torch",
-   "name": "Torch",
-   "type": "kind",
-   "description": "Torch: a hand-held or mounted stick with a flame.",
-   "count": 14
-  },
-  {
-   "id": "light-stonelantern",
-   "name": "Stone lantern",
-   "type": "kind",
-   "description": "stone lantern, toro",
-   "count": 5
-  },
-  {
    "id": "food",
-   "name": "Food",
+   "name": "Food and drink",
    "type": "kind",
-   "description": "honey",
+   "description": "Eaten or drunk. Not: packaging, holiday sweets.",
    "count": 577,
    "color": "#c25b4e"
   },
@@ -31007,256 +30909,256 @@
    "id": "device",
    "name": "Device",
    "type": "kind",
-   "description": "",
+   "description": "Runs on power or coins, operated by a person. Not: hand tools without power, plumbing, public plant.",
    "count": 280
   },
   {
-   "id": "device-appliance",
-   "name": "Appliance",
+   "id": "device-householdappliance",
+   "name": "Household appliance",
    "type": "kind",
-   "description": "",
+   "description": "Machine for a household chore: cooking, cooling, cleaning, laundry, heating, sewing. Not: things that show, play or compute.",
    "count": 104
   },
   {
-   "id": "device-appliance-fridge",
+   "id": "device-householdappliance-fridge",
    "name": "Fridge",
    "type": "kind",
    "description": "Appliance that keeps food or drink cold: fridge, freezer.",
    "count": 21
   },
   {
-   "id": "device-appliance-stove",
+   "id": "device-householdappliance-stove",
    "name": "Built-in stove",
    "type": "kind",
    "description": "Gas, electric or induction stove, range or cooktop.",
    "count": 17
   },
   {
-   "id": "device-appliance-oven",
+   "id": "device-householdappliance-oven",
    "name": "Oven",
    "type": "kind",
    "description": "Appliance that bakes in a closed chamber: oven, bread oven.",
    "count": 5
   },
   {
-   "id": "device-appliance-microwave",
+   "id": "device-householdappliance-microwave",
    "name": "Microwave",
    "type": "kind",
    "description": "microwave",
    "count": 5
   },
   {
-   "id": "device-appliance-extractor",
+   "id": "device-householdappliance-extractor",
    "name": "Extractor",
    "type": "kind",
    "description": "Hood that draws cooking fumes away above a stove: extractor hood, range hood.",
    "count": 5
   },
   {
-   "id": "device-appliance-heating",
+   "id": "device-householdappliance-heating",
    "name": "Heating",
    "type": "kind",
    "description": "Climate: air conditioners and radiators.",
    "count": 15
   },
   {
-   "id": "device-appliance-laundry",
+   "id": "device-householdappliance-laundry",
    "name": "Laundry",
    "type": "kind",
    "description": "Washing machine or dryer, single or stacked.",
    "count": 8
   },
   {
-   "id": "device-appliance-kitchen",
+   "id": "device-householdappliance-kitchen",
    "name": "Kitchen appliance",
    "type": "kind",
    "description": "Countertop or catering appliance: coffee machine, microwave, mixer, fryer, popcorn machine.",
    "count": 18
   },
   {
-   "id": "device-appliance-kitchen-coffeemaker",
+   "id": "device-householdappliance-kitchen-coffeemaker",
    "name": "Coffee maker",
    "type": "kind",
    "description": "coffee machine, coffee maker",
    "count": 3
   },
   {
-   "id": "device-appliance-kitchen-toaster",
+   "id": "device-householdappliance-kitchen-toaster",
    "name": "Toaster",
    "type": "kind",
    "description": "toaster",
    "count": 6
   },
   {
-   "id": "device-appliance-kitchen-blender",
+   "id": "device-householdappliance-kitchen-blender",
    "name": "Blender",
    "type": "kind",
    "description": "Appliance that blends or chops food in a jug or bowl: blender, food processor.",
    "count": 5
   },
   {
-   "id": "device-appliance-sewingmachine",
+   "id": "device-householdappliance-sewingmachine",
    "name": "Sewing machine",
    "type": "kind",
    "description": "sewing machine",
    "count": 3
   },
   {
-   "id": "device-appliance-woodstove",
+   "id": "device-householdappliance-woodstove",
    "name": "Wood stove",
    "type": "kind",
    "description": "Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
    "count": 5
   },
   {
-   "id": "device-electronics",
-   "name": "Electronics",
+   "id": "device-consumerelectronics",
+   "name": "Consumer electronics",
    "type": "kind",
-   "description": "",
+   "description": "Audio-visual and computer gear for personal or home use: phone, radio, speaker, camera, computer, TV, printer, console, media. Not: power tools, lighters, work desks.",
    "count": 115
   },
   {
-   "id": "device-electronics-audio",
+   "id": "device-consumerelectronics-audio",
    "name": "Audio",
    "type": "kind",
    "description": "Audio device with no leaf that fits: turntable, gramophone, mixing desk, DJ booth.",
    "count": 39
   },
   {
-   "id": "device-electronics-audio-speaker",
+   "id": "device-consumerelectronics-audio-speaker",
    "name": "Speaker",
    "type": "kind",
    "description": "Loudspeaker, speaker stack, amplifier or jukebox.",
    "count": 12
   },
   {
-   "id": "device-electronics-audio-mic",
+   "id": "device-consumerelectronics-audio-mic",
    "name": "Microphone",
    "type": "kind",
    "description": "Microphone, on its own or on a stand.",
    "count": 3
   },
   {
-   "id": "device-electronics-audio-phone",
+   "id": "device-consumerelectronics-audio-phone",
    "name": "Phone",
    "type": "kind",
    "description": "Telephone or mobile phone.",
    "count": 8
   },
   {
-   "id": "device-electronics-audio-radio",
+   "id": "device-consumerelectronics-audio-radio",
    "name": "Radio",
    "type": "kind",
    "description": "radio",
    "count": 11
   },
   {
-   "id": "device-electronics-audio-radio-walkietalkie",
+   "id": "device-consumerelectronics-audio-radio-walkietalkie",
    "name": "Walkie-talkie",
    "type": "kind",
    "description": "walkie-talkie",
    "count": 3
   },
   {
-   "id": "device-electronics-camera",
+   "id": "device-consumerelectronics-camera",
    "name": "Camera",
    "type": "kind",
    "description": "camera, security camera, movie camera, instant camera",
    "count": 9
   },
   {
-   "id": "device-electronics-computer",
+   "id": "device-consumerelectronics-computer",
    "name": "Computer",
    "type": "kind",
    "description": "Computer, laptop, keyboard, router or computer desk.",
    "count": 18
   },
   {
-   "id": "device-electronics-computer-tower",
+   "id": "device-consumerelectronics-computer-tower",
    "name": "Computer tower",
    "type": "kind",
    "description": "pc tower, computer tower",
    "count": 4
   },
   {
-   "id": "device-electronics-computer-keyboard",
+   "id": "device-consumerelectronics-computer-keyboard",
    "name": "Keyboard",
    "type": "kind",
    "description": "keyboard (computer), mouse (computer)",
    "count": 7
   },
   {
-   "id": "device-electronics-screen",
+   "id": "device-consumerelectronics-screen",
    "name": "Screen",
    "type": "kind",
    "description": "Standing or hanging display screen or monitor.",
    "count": 25
   },
   {
-   "id": "device-electronics-screen-tv",
+   "id": "device-consumerelectronics-screen-tv",
    "name": "TV",
    "type": "kind",
    "description": "television, tv antenna, tv",
    "count": 11
   },
   {
-   "id": "device-electronics-screen-monitor",
+   "id": "device-consumerelectronics-screen-monitor",
    "name": "Monitor",
    "type": "kind",
    "description": "monitor, computer screen",
    "count": 7
   },
   {
-   "id": "device-electronics-printer",
+   "id": "device-consumerelectronics-printer",
    "name": "Printer",
    "type": "kind",
    "description": "Printer, copier or typewriter: a machine that puts text on paper.",
    "count": 6
   },
   {
-   "id": "device-electronics-console",
+   "id": "device-consumerelectronics-console",
    "name": "Game console",
    "type": "kind",
    "description": "Video game console, handheld console or game controller.",
    "count": 6
   },
   {
-   "id": "device-electronics-media",
+   "id": "device-consumerelectronics-media",
    "name": "Media",
    "type": "kind",
    "description": "cd, record, vinyl, record sleeve, game cartridge, usb stick",
    "count": 8
   },
   {
-   "id": "device-terminal",
-   "name": "Terminal",
+   "id": "device-controlterminal",
+   "name": "Control terminal",
    "type": "kind",
-   "description": "computer terminal, control panel, console (computer)",
+   "description": "Fixed console or screen desk for work: station, factory, sci-fi, studio, DJ. Not: home computers.",
    "count": 22
   },
   {
-   "id": "device-commercial",
-   "name": "Commercial service",
+   "id": "device-commercialmachine",
+   "name": "Commercial service machine",
    "type": "kind",
-   "description": "Machines that serve customers: self-service and coin-op machines, tills, arcade machines.",
+   "description": "Serves the public for payment: vending, ATM, kiosk, till, arcade, payphone. Not: shelves without power.",
    "count": 38
   },
   {
-   "id": "device-commercial-kiosk",
+   "id": "device-commercialmachine-kiosk",
    "name": "Kiosk",
    "type": "kind",
    "description": "atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
    "count": 13
   },
   {
-   "id": "device-commercial-till",
+   "id": "device-commercialmachine-till",
    "name": "Till",
    "type": "kind",
    "description": "Cash register or checkout counter worked by staff.",
    "count": 5
   },
   {
-   "id": "device-commercial-arcade",
+   "id": "device-commercialmachine-arcade",
    "name": "Arcade machine",
    "type": "kind",
    "description": "Coin-operated game cabinet: arcade machine, pinball, claw machine, slot machine.",
@@ -31270,45 +31172,10 @@
    "count": 83
   },
   {
-   "id": "instrument-music",
-   "name": "Music instrument",
-   "type": "kind",
-   "description": "Musical instruments: gong; bells, strings, drums, horns below.",
-   "count": 31
-  },
-  {
-   "id": "instrument-music-bell",
-   "name": "Bell",
-   "type": "kind",
-   "description": "bell",
-   "count": 11
-  },
-  {
-   "id": "instrument-music-string",
-   "name": "String instrument",
-   "type": "kind",
-   "description": "lute, guitar, mandolin",
-   "count": 7
-  },
-  {
-   "id": "instrument-music-drum",
-   "name": "Drum",
-   "type": "kind",
-   "description": "drum, drum kit",
-   "count": 4
-  },
-  {
-   "id": "instrument-music-horn",
-   "name": "Horn",
-   "type": "kind",
-   "description": "horn",
-   "count": 4
-  },
-  {
    "id": "instrument-measuring",
    "name": "Measuring instrument",
    "type": "kind",
-   "description": "Made to measure or to look closer: clocks, scales, compasses, telescopes, optics.",
+   "description": "Measures time, weight, length or direction, or helps you see far or close. Not: decorative globes.",
    "count": 52
   },
   {
@@ -31368,10 +31235,45 @@
    "count": 3
   },
   {
-   "id": "sports",
-   "name": "Sport and play",
+   "id": "instrument-musical",
+   "name": "Musical instrument",
    "type": "kind",
-   "description": "Sport and play equipment and accessories.",
+   "description": "Played to make music. Not: stands, cases, picks.",
+   "count": 31
+  },
+  {
+   "id": "instrument-musical-bell",
+   "name": "Bell",
+   "type": "kind",
+   "description": "bell",
+   "count": 11
+  },
+  {
+   "id": "instrument-musical-string",
+   "name": "String instrument",
+   "type": "kind",
+   "description": "lute, guitar, mandolin",
+   "count": 7
+  },
+  {
+   "id": "instrument-musical-drum",
+   "name": "Drum",
+   "type": "kind",
+   "description": "drum, drum kit",
+   "count": 4
+  },
+  {
+   "id": "instrument-musical-horn",
+   "name": "Horn",
+   "type": "kind",
+   "description": "horn",
+   "count": 4
+  },
+  {
+   "id": "sports",
+   "name": "Sports and play equipment",
+   "type": "kind",
+   "description": "Made only for sport or play. Not: spectator seating, camping, care, books.",
    "count": 167
   },
   {
@@ -31439,11 +31341,109 @@
    "count": 42
   },
   {
-   "id": "sports-play-gambling",
-   "name": "Gambling",
+   "id": "sports-play-gamblingequipment",
+   "name": "Gambling equipment",
    "type": "kind",
-   "description": "Gambling and table game equipment: casino and card tables, roulette, chips, dice.",
+   "description": "Games of chance and table games, with their pieces. Not: arcade machines.",
    "count": 13
+  },
+  {
+   "id": "lighting",
+   "name": "Lighting",
+   "type": "kind",
+   "description": "Made to give light. Not: fire for heat or cooking, signal lights, holiday lights.",
+   "count": 169
+  },
+  {
+   "id": "lighting-brazier",
+   "name": "Brazier",
+   "type": "kind",
+   "description": "brazier, fire pit, fire grate, fire bowl",
+   "count": 10
+  },
+  {
+   "id": "lighting-candle",
+   "name": "Candle",
+   "type": "kind",
+   "description": "candle, candlestick, candelabra",
+   "count": 30
+  },
+  {
+   "id": "lighting-lantern",
+   "name": "Lantern",
+   "type": "kind",
+   "description": "Portable or hanging lantern: hand, hanging or standing lantern.",
+   "count": 14
+  },
+  {
+   "id": "lighting-spot",
+   "name": "Spot",
+   "type": "kind",
+   "description": "Directed stage or display light: spotlight, moving head, LED panel.",
+   "count": 6
+  },
+  {
+   "id": "lighting-ceiling",
+   "name": "Ceiling lamp",
+   "type": "kind",
+   "description": "ceiling lamp, ceiling light",
+   "count": 24
+  },
+  {
+   "id": "lighting-ceiling-chandelier",
+   "name": "Chandelier",
+   "type": "kind",
+   "description": "Chandelier with candles or candle-style arms, not electric.",
+   "count": 4
+  },
+  {
+   "id": "lighting-wall",
+   "name": "Wall lamp",
+   "type": "kind",
+   "description": "wall lamp, wall light, sconce",
+   "count": 8
+  },
+  {
+   "id": "lighting-floor",
+   "name": "Floor lamp",
+   "type": "kind",
+   "description": "Standing lamp on a pole, with a shade.",
+   "count": 9
+  },
+  {
+   "id": "lighting-table",
+   "name": "Table lamp",
+   "type": "kind",
+   "description": "table lamp, desk lamp",
+   "count": 14
+  },
+  {
+   "id": "lighting-street",
+   "name": "Street light",
+   "type": "kind",
+   "description": "street light, street lantern",
+   "count": 28
+  },
+  {
+   "id": "lighting-work",
+   "name": "Work light",
+   "type": "kind",
+   "description": "work light, floor light",
+   "count": 5
+  },
+  {
+   "id": "lighting-torch",
+   "name": "Torch",
+   "type": "kind",
+   "description": "Torch: a hand-held or mounted stick with a flame.",
+   "count": 14
+  },
+  {
+   "id": "lighting-stonelantern",
+   "name": "Stone lantern",
+   "type": "kind",
+   "description": "stone lantern, toro",
+   "count": 5
   },
   {
    "id": "pirate",
@@ -32612,7 +32612,7 @@
     "infra-marker-sign",
     "infra-ladder",
     "infra-ladder-steel",
-    "infra-utility-turbine",
+    "infra-publicutility-turbine",
     "env-terrain-remains-deadwood-tree",
     "env-living-flora-plant-leafy",
     "env-living-flora-plant-leafy-potted",
@@ -32624,10 +32624,10 @@
     "building-part-chimney",
     "building-part-pillar",
     "food-baked-bread",
-    "device-appliance-stove",
-    "device-appliance-woodstove",
-    "instrument-music",
-    "instrument-music-horn",
+    "device-householdappliance-stove",
+    "device-householdappliance-woodstove",
+    "instrument-musical",
+    "instrument-musical-horn",
     "sports-sport-target"
    ]
   },
@@ -32685,15 +32685,15 @@
     "vehicle-land-cart",
     "vehicle-land-wagon",
     "vehicle-land-car",
-    "light-candle",
     "food-egg",
     "food-vegetable",
     "food-vegetable-root-carrot",
     "food-fish",
     "food-meal-sushi",
-    "device-appliance-stove",
-    "device-appliance-oven",
-    "device-appliance-woodstove"
+    "device-householdappliance-stove",
+    "device-householdappliance-oven",
+    "device-householdappliance-woodstove",
+    "lighting-candle"
    ]
   },
   {
@@ -33083,35 +33083,35 @@
   "decor-seasonal-wreath",
   "decor-statue",
   "decor-totem",
-  "device-appliance-extractor",
-  "device-appliance-fridge",
-  "device-appliance-heating",
-  "device-appliance-kitchen",
-  "device-appliance-kitchen-blender",
-  "device-appliance-kitchen-coffeemaker",
-  "device-appliance-kitchen-toaster",
-  "device-appliance-laundry",
-  "device-appliance-microwave",
-  "device-appliance-oven",
-  "device-appliance-stove",
-  "device-appliance-woodstove",
-  "device-commercial-arcade",
-  "device-electronics-audio",
-  "device-electronics-audio-mic",
-  "device-electronics-audio-phone",
-  "device-electronics-audio-radio",
-  "device-electronics-audio-radio-walkietalkie",
-  "device-electronics-audio-speaker",
-  "device-electronics-computer",
-  "device-electronics-computer-keyboard",
-  "device-electronics-computer-tower",
-  "device-electronics-console",
-  "device-electronics-media",
-  "device-electronics-printer",
-  "device-electronics-screen",
-  "device-electronics-screen-monitor",
-  "device-electronics-screen-tv",
-  "device-terminal",
+  "device-commercialmachine-arcade",
+  "device-consumerelectronics-audio",
+  "device-consumerelectronics-audio-mic",
+  "device-consumerelectronics-audio-phone",
+  "device-consumerelectronics-audio-radio",
+  "device-consumerelectronics-audio-radio-walkietalkie",
+  "device-consumerelectronics-audio-speaker",
+  "device-consumerelectronics-computer",
+  "device-consumerelectronics-computer-keyboard",
+  "device-consumerelectronics-computer-tower",
+  "device-consumerelectronics-console",
+  "device-consumerelectronics-media",
+  "device-consumerelectronics-printer",
+  "device-consumerelectronics-screen",
+  "device-consumerelectronics-screen-monitor",
+  "device-consumerelectronics-screen-tv",
+  "device-controlterminal",
+  "device-householdappliance-extractor",
+  "device-householdappliance-fridge",
+  "device-householdappliance-heating",
+  "device-householdappliance-kitchen",
+  "device-householdappliance-kitchen-blender",
+  "device-householdappliance-kitchen-coffeemaker",
+  "device-householdappliance-kitchen-toaster",
+  "device-householdappliance-laundry",
+  "device-householdappliance-microwave",
+  "device-householdappliance-oven",
+  "device-householdappliance-stove",
+  "device-householdappliance-woodstove",
   "env",
   "env-living-fauna",
   "env-living-fauna-amphibian",
@@ -33245,17 +33245,17 @@
   "infra-platform-catwalk",
   "infra-platform-dock",
   "infra-platform-stilt",
+  "infra-publicutility-antenna",
+  "infra-publicutility-hydrant",
+  "infra-publicutility-solar",
+  "infra-publicutility-tank",
+  "infra-publicutility-turbine",
   "infra-puzzle",
   "infra-ramp",
   "infra-road",
   "infra-skatepark",
   "infra-track",
   "infra-trap",
-  "infra-utility-antenna",
-  "infra-utility-hydrant",
-  "infra-utility-solar",
-  "infra-utility-tank",
-  "infra-utility-turbine",
   "infra-well",
   "instrument-measuring-clock",
   "instrument-measuring-clock-sun",
@@ -33264,22 +33264,22 @@
   "instrument-measuring-optic",
   "instrument-measuring-scale",
   "instrument-measuring-telescope",
-  "instrument-music",
-  "instrument-music-bell",
-  "instrument-music-drum",
-  "instrument-music-horn",
-  "instrument-music-string",
-  "light-brazier",
-  "light-ceiling",
-  "light-ceiling-chandelier",
-  "light-floor",
-  "light-lantern",
-  "light-spot",
-  "light-stonelantern",
-  "light-street",
-  "light-table",
-  "light-torch",
-  "light-wall",
+  "instrument-musical",
+  "instrument-musical-bell",
+  "instrument-musical-drum",
+  "instrument-musical-horn",
+  "instrument-musical-string",
+  "lighting-brazier",
+  "lighting-ceiling",
+  "lighting-ceiling-chandelier",
+  "lighting-floor",
+  "lighting-lantern",
+  "lighting-spot",
+  "lighting-stonelantern",
+  "lighting-street",
+  "lighting-table",
+  "lighting-torch",
+  "lighting-wall",
   "resource-consumable-ammo",
   "resource-consumable-care",
   "resource-consumable-office",
@@ -33331,7 +33331,7 @@
   "sweep-forge-grinder",
   "sweep-key",
   "sweep-scarecrow",
-  "sweep-shopdisplay",
+  "sweep-shopfitting",
   "sweep-siege",
   "sweep-siege-cannon",
   "sweep-siege-catapult",
@@ -34859,213 +34859,213 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
-  "device-appliance": {
+  "device-commercialmachine": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
   },
-  "device-appliance-extractor": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.6,
-   "tpu.max": 10000
-  },
-  "device-appliance-fridge": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1,
-   "tpu.max": 10000
-  },
-  "device-appliance-heating": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.8,
-   "tpu.max": 10000
-  },
-  "device-appliance-kitchen": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.6,
-   "tpu.max": 10000
-  },
-  "device-appliance-kitchen-blender": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.45,
-   "tpu.max": 10000
-  },
-  "device-appliance-kitchen-coffeemaker": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.45,
-   "tpu.max": 10000
-  },
-  "device-appliance-kitchen-toaster": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.35,
-   "tpu.max": 10000
-  },
-  "device-appliance-laundry": {
-   "high.max": 8,
-   "longest.min": 0.35,
-   "longest.max": 0.5,
-   "tpu.max": 10000
-  },
-  "device-appliance-microwave": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.35,
-   "tpu.max": 10000
-  },
-  "device-appliance-oven": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 0.8,
-   "tpu.max": 10000
-  },
-  "device-appliance-sewingmachine": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
-  },
-  "device-appliance-stove": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.6,
-   "tpu.max": 10000
-  },
-  "device-appliance-woodstove": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.7,
-   "tpu.max": 10000
-  },
-  "device-commercial": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
-  },
-  "device-commercial-arcade": {
+  "device-commercialmachine-arcade": {
    "high.max": 8,
    "longest.min": 0.9,
    "longest.max": 1.2,
    "tpu.max": 10000
   },
-  "device-commercial-kiosk": {
+  "device-commercialmachine-kiosk": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
   },
-  "device-commercial-till": {
+  "device-commercialmachine-till": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
   },
-  "device-electronics": {
+  "device-consumerelectronics": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
   },
-  "device-electronics-audio": {
+  "device-consumerelectronics-audio": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.8,
    "tpu.max": 10000
   },
-  "device-electronics-audio-mic": {
+  "device-consumerelectronics-audio-mic": {
    "high.max": 8,
    "longest.min": 0.15,
    "longest.max": 0.9,
    "tpu.max": 10000
   },
-  "device-electronics-audio-phone": {
+  "device-consumerelectronics-audio-phone": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.35,
    "tpu.max": 10000
   },
-  "device-electronics-audio-radio": {
+  "device-consumerelectronics-audio-radio": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.4,
    "tpu.max": 10000
   },
-  "device-electronics-audio-radio-walkietalkie": {
+  "device-consumerelectronics-audio-radio-walkietalkie": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.3,
    "tpu.max": 10000
   },
-  "device-electronics-audio-speaker": {
+  "device-consumerelectronics-audio-speaker": {
    "high.max": 8,
    "longest.min": 0.25,
    "longest.max": 1,
    "tpu.max": 10000
   },
-  "device-electronics-camera": {
+  "device-consumerelectronics-camera": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
   },
-  "device-electronics-computer": {
+  "device-consumerelectronics-computer": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.7,
    "tpu.max": 10000
   },
-  "device-electronics-computer-keyboard": {
+  "device-consumerelectronics-computer-keyboard": {
    "high.max": 8,
    "longest.min": 0.1,
    "longest.max": 0.4,
    "tpu.max": 10000
   },
-  "device-electronics-computer-tower": {
+  "device-consumerelectronics-computer-tower": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 0.4,
    "tpu.max": 10000
   },
-  "device-electronics-console": {
+  "device-consumerelectronics-console": {
    "high.max": 8,
    "longest.min": 0.15,
    "longest.max": 0.45,
    "tpu.max": 10000
   },
-  "device-electronics-media": {
+  "device-consumerelectronics-media": {
    "high.max": 8,
    "longest.min": 0.1,
    "longest.max": 0.35,
    "tpu.max": 10000
   },
-  "device-electronics-printer": {
+  "device-consumerelectronics-printer": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 0.8,
    "tpu.max": 10000
   },
-  "device-electronics-screen": {
+  "device-consumerelectronics-screen": {
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 0.7,
    "tpu.max": 10000
   },
-  "device-electronics-screen-monitor": {
+  "device-consumerelectronics-screen-monitor": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 0.4,
    "tpu.max": 10000
   },
-  "device-electronics-screen-tv": {
+  "device-consumerelectronics-screen-tv": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 1.4,
    "tpu.max": 10000
   },
-  "device-terminal": {
+  "device-controlterminal": {
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 1.4,
+   "tpu.max": 10000
+  },
+  "device-householdappliance": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "device-householdappliance-extractor": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.6,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-fridge": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-heating": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.8,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-kitchen": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.6,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-kitchen-blender": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.45,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-kitchen-coffeemaker": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.45,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-kitchen-toaster": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.35,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-laundry": {
+   "high.max": 8,
+   "longest.min": 0.35,
+   "longest.max": 0.5,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-microwave": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.35,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-oven": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 0.8,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-sewingmachine": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "device-householdappliance-stove": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.6,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-woodstove": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.7,
    "tpu.max": 10000
   },
   "env": {
@@ -36070,6 +36070,46 @@
    "longest.max": 1.8,
    "tpu.max": 5000
   },
+  "infra-publicutility": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "infra-publicutility-antenna": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "infra-publicutility-generator": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "infra-publicutility-hydrant": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.45,
+   "tpu.max": 5000
+  },
+  "infra-publicutility-solar": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 1.6,
+   "tpu.max": 5000
+  },
+  "infra-publicutility-tank": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 4.5,
+   "tpu.max": 5000
+  },
+  "infra-publicutility-turbine": {
+   "high.max": 8,
+   "longest.min": 3,
+   "longest.max": 5.5,
+   "tpu.max": 5000
+  },
   "infra-puzzle": {
    "high.max": 8,
    "longest.min": 0.2,
@@ -36111,46 +36151,6 @@
    "high.max": 1.4,
    "longest.min": 0.05,
    "longest.max": 30,
-   "tpu.max": 5000
-  },
-  "infra-utility": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
-  },
-  "infra-utility-antenna": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "infra-utility-generator": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
-  },
-  "infra-utility-hydrant": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.45,
-   "tpu.max": 5000
-  },
-  "infra-utility-solar": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 1.6,
-   "tpu.max": 5000
-  },
-  "infra-utility-tank": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 4.5,
-   "tpu.max": 5000
-  },
-  "infra-utility-turbine": {
-   "high.max": 8,
-   "longest.min": 3,
-   "longest.max": 5.5,
    "tpu.max": 5000
   },
   "infra-well": {
@@ -36211,115 +36211,115 @@
    "longest.max": 0.8,
    "tpu.max": 10000
   },
-  "instrument-music": {
+  "instrument-musical": {
    "high.max": 8,
    "longest.min": 0.35,
    "longest.max": 1.6,
    "tpu.max": 5000
   },
-  "instrument-music-bell": {
+  "instrument-musical-bell": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.8,
    "tpu.max": 5000
   },
-  "instrument-music-drum": {
+  "instrument-musical-drum": {
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 1,
    "tpu.max": 5000
   },
-  "instrument-music-horn": {
+  "instrument-musical-horn": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 0.5,
    "tpu.max": 5000
   },
-  "instrument-music-string": {
+  "instrument-musical-string": {
    "high.max": 8,
    "longest.min": 0.45,
    "longest.max": 0.6,
    "tpu.max": 5000
   },
-  "light": {
+  "lighting": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
   },
-  "light-brazier": {
+  "lighting-brazier": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 0.7,
    "tpu.max": 5000
   },
-  "light-candle": {
+  "lighting-candle": {
    "high.min": 0.1,
    "high.max": 0.35,
    "longest.min": 0.05,
    "longest.max": 30,
    "tpu.max": 5000
   },
-  "light-ceiling": {
+  "lighting-ceiling": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.4,
    "tpu.max": 5000
   },
-  "light-ceiling-chandelier": {
+  "lighting-ceiling-chandelier": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 0.5,
    "tpu.max": 5000
   },
-  "light-floor": {
+  "lighting-floor": {
    "high.max": 8,
    "longest.min": 0.6,
    "longest.max": 0.8,
    "tpu.max": 5000
   },
-  "light-lantern": {
+  "lighting-lantern": {
    "high.max": 8,
    "longest.min": 0.25,
    "longest.max": 0.5,
    "tpu.max": 5000
   },
-  "light-spot": {
+  "lighting-spot": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 1.2,
    "tpu.max": 5000
   },
-  "light-stonelantern": {
+  "lighting-stonelantern": {
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 0.8,
    "tpu.max": 5000
   },
-  "light-street": {
+  "lighting-street": {
    "high.max": 8,
    "longest.min": 0.8,
    "longest.max": 1.6,
    "tpu.max": 5000
   },
-  "light-table": {
+  "lighting-table": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.35,
    "tpu.max": 5000
   },
-  "light-torch": {
+  "lighting-torch": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 0.4,
    "tpu.max": 5000
   },
-  "light-wall": {
+  "lighting-wall": {
    "high.max": 8,
    "longest.min": 0.25,
    "longest.max": 0.5,
    "tpu.max": 5000
   },
-  "light-work": {
+  "lighting-work": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
@@ -36633,7 +36633,7 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
-  "sports-play-gambling": {
+  "sports-play-gamblingequipment": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
@@ -36773,7 +36773,7 @@
    "longest.min": 0.6,
    "longest.max": 0.9
   },
-  "sweep-shopdisplay": {
+  "sweep-shopfitting": {
    "high.max": 8,
    "longest.min": 0.45,
    "longest.max": 1.4,
@@ -37661,7 +37661,7 @@
    "longest.max": 2.4,
    "tpu.max": 5000
   },
-  "infra-utility-turbine scale-small": {
+  "infra-publicutility-turbine scale-small": {
    "high.max": 8,
    "longest.min": 1.5,
    "longest.max": 2.75,
@@ -37897,13 +37897,6 @@
    "longest.max": 2.24,
    "tpu.max": 10000
   },
-  "light-candle scale-big": {
-   "high.min": 0.2,
-   "high.max": 0.7,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 5000
-  },
   "food-egg scale-big": {
    "high.max": 8,
    "longest.min": 0.2,
@@ -38018,61 +38011,61 @@
    "longest.max": 0.075,
    "tpu.max": 5000
   },
-  "device-appliance-stove scale-small": {
+  "device-householdappliance-stove scale-small": {
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 0.7,
    "tpu.max": 10000
   },
-  "device-appliance-stove scale-big": {
+  "device-householdappliance-stove scale-big": {
    "high.max": 8,
    "longest.min": 1,
    "longest.max": 1.6,
    "tpu.max": 10000
   },
-  "device-appliance-oven scale-big": {
+  "device-householdappliance-oven scale-big": {
    "high.max": 8,
    "longest.min": 0.7,
    "longest.max": 1.2,
    "tpu.max": 10000
   },
-  "device-appliance-woodstove scale-small": {
+  "device-householdappliance-woodstove scale-small": {
    "high.max": 0.4,
    "longest.min": 0.45,
    "longest.max": 0.7,
    "tpu.max": 10000
   },
-  "device-appliance-woodstove scale-big": {
+  "device-householdappliance-woodstove scale-big": {
    "high.max": 8,
    "longest.min": 0.6,
    "longest.max": 0.9,
    "tpu.max": 10000
   },
-  "instrument-music scale-small": {
+  "instrument-musical scale-small": {
    "high.max": 8,
    "longest.min": 0.175,
    "longest.max": 0.8,
    "tpu.max": 5000
   },
-  "instrument-music-bell scale-small": {
+  "instrument-musical-bell scale-small": {
    "high.max": 8,
    "longest.min": 0.1,
    "longest.max": 0.4,
    "tpu.max": 5000
   },
-  "instrument-music-string scale-small": {
+  "instrument-musical-string scale-small": {
    "high.max": 8,
    "longest.min": 0.225,
    "longest.max": 0.3,
    "tpu.max": 5000
   },
-  "instrument-music-drum scale-small": {
+  "instrument-musical-drum scale-small": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.5,
    "tpu.max": 5000
   },
-  "instrument-music-horn scale-small": {
+  "instrument-musical-horn scale-small": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.35,
@@ -38083,6 +38076,13 @@
    "longest.min": 0.15,
    "longest.max": 0.45,
    "tpu.max": 10000
+  },
+  "lighting-candle scale-big": {
+   "high.min": 0.2,
+   "high.max": 0.7,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
   }
  },
  "models": [
@@ -38091,7 +38091,7 @@
    "collection": "3dm",
    "name": "ac-unit",
    "hash": "698a152c4c",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "m",
    "wdh": [
     0.784,
@@ -38138,7 +38138,7 @@
    "collection": "3dm",
    "name": "atm",
    "hash": "54c44edb67",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.416,
@@ -38324,7 +38324,7 @@
    "collection": "3dm",
    "name": "lamp-post",
    "hash": "ab0696be9b",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.223,
@@ -38420,7 +38420,7 @@
    "collection": "3dm",
    "name": "payphone",
    "hash": "f1194da548",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.315,
@@ -38475,7 +38475,7 @@
    "collection": "3dm",
    "name": "security-camera",
    "hash": "feb604655d",
-   "kind": "device-electronics-camera",
+   "kind": "device-consumerelectronics-camera",
    "size": "s",
    "wdh": [
     0.154,
@@ -38571,7 +38571,7 @@
    "collection": "3dm",
    "name": "water-tower",
    "hash": "9eb54aeb92",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "m",
    "wdh": [
     0.528,
@@ -38771,7 +38771,7 @@
    "collection": "3dm",
    "name": "parking-meter",
    "hash": "8140464bbe",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.363,
@@ -38881,7 +38881,7 @@
    "collection": "3dm",
    "name": "portable-toilet",
    "hash": "c647395341",
-   "kind": "infra-utility",
+   "kind": "infra-publicutility",
    "size": "m",
    "wdh": [
     0.528,
@@ -39035,7 +39035,7 @@
    "collection": "3dm",
    "name": "console",
    "hash": "cb2053d637",
-   "kind": "device-electronics-console",
+   "kind": "device-consumerelectronics-console",
    "size": "s",
    "wdh": [
     0.304,
@@ -39078,7 +39078,7 @@
    "collection": "3dm",
    "name": "digital-camera",
    "hash": "06fee12253",
-   "kind": "device-electronics-camera",
+   "kind": "device-consumerelectronics-camera",
    "size": "s",
    "wdh": [
     0.161,
@@ -39128,7 +39128,7 @@
    "collection": "3dm",
    "name": "flashlight",
    "hash": "6675e72bc3",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.068,
@@ -39171,7 +39171,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.251 under min 0.3 (light-torch)"
+     "text": "longest 0.251 under min 0.3 (lighting-torch)"
     },
     {
      "level": "warning",
@@ -39185,7 +39185,7 @@
    "collection": "3dm",
    "name": "microphone",
    "hash": "b8cc817e40",
-   "kind": "device-electronics-audio-mic",
+   "kind": "device-consumerelectronics-audio-mic",
    "size": "s",
    "wdh": [
     0.057,
@@ -39230,7 +39230,7 @@
    "collection": "3dm",
    "name": "radio",
    "hash": "9b84b3635b",
-   "kind": "device-electronics-audio-radio",
+   "kind": "device-consumerelectronics-audio-radio",
    "size": "s",
    "wdh": [
     0.213,
@@ -39278,7 +39278,7 @@
    "collection": "3dm",
    "name": "router",
    "hash": "9a79208db5",
-   "kind": "device-electronics-computer",
+   "kind": "device-consumerelectronics-computer",
    "size": "s",
    "wdh": [
     0.22,
@@ -39323,7 +39323,7 @@
    "collection": "3dm",
    "name": "usb-stick",
    "hash": "4baebb8543",
-   "kind": "device-electronics-media",
+   "kind": "device-consumerelectronics-media",
    "size": "s",
    "wdh": [
     0.034,
@@ -39377,7 +39377,7 @@
    "collection": "3dm",
    "name": "vr-goggles",
    "hash": "33a3b252b6",
-   "kind": "device-electronics-console",
+   "kind": "device-consumerelectronics-console",
    "size": "s",
    "wdh": [
     0.217,
@@ -39424,7 +39424,7 @@
    "collection": "3dm",
    "name": "walkie-talkie",
    "hash": "965ce407a1",
-   "kind": "device-electronics-audio-radio-walkietalkie",
+   "kind": "device-consumerelectronics-audio-radio-walkietalkie",
    "size": "s",
    "wdh": [
     0.113,
@@ -40528,7 +40528,7 @@
    "collection": "3dm",
    "name": "electrical-box",
    "hash": "8c66482128",
-   "kind": "infra-utility",
+   "kind": "infra-publicutility",
    "size": "m",
    "wdh": [
     0.467,
@@ -40895,7 +40895,7 @@
    "collection": "3dm",
    "name": "work-light-tripod",
    "hash": "45db3d3105",
-   "kind": "light-work",
+   "kind": "lighting-work",
    "size": "m",
    "wdh": [
     0.504,
@@ -40951,7 +40951,7 @@
    "collection": "3dm",
    "name": "work-light",
    "hash": "0e225465b0",
-   "kind": "light-work",
+   "kind": "lighting-work",
    "size": "s",
    "wdh": [
     0.41,
@@ -41118,7 +41118,7 @@
    "collection": "3dm",
    "name": "generator",
    "hash": "1213045a05",
-   "kind": "infra-utility-generator",
+   "kind": "infra-publicutility-generator",
    "size": "s",
    "wdh": [
     0.252,
@@ -41214,7 +41214,7 @@
    "collection": "3dm",
    "name": "solar-panel",
    "hash": "5253461687",
-   "kind": "infra-utility-solar",
+   "kind": "infra-publicutility-solar",
    "size": "l",
    "wdh": [
     1.55,
@@ -42094,7 +42094,7 @@
    "collection": "3dm",
    "name": "control-panel",
    "hash": "fee8f48759",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.307,
@@ -42193,7 +42193,7 @@
    "collection": "3dm",
    "name": "lamp",
    "hash": "cf284768c5",
-   "kind": "light-wall",
+   "kind": "lighting-wall",
    "size": "s",
    "wdh": [
     0.4,
@@ -42343,7 +42343,7 @@
    "collection": "aq",
    "name": "candle-a",
    "hash": "768d70fe69",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.142,
@@ -42391,7 +42391,7 @@
    "collection": "aq",
    "name": "candle-b",
    "hash": "5ce44e294b",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.115,
@@ -42439,7 +42439,7 @@
    "collection": "aq",
    "name": "candle-c",
    "hash": "3ee71dd2cb",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.187,
@@ -43696,7 +43696,7 @@
    "collection": "aq",
    "name": "lamp-post",
    "hash": "abfa33db7e",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.345,
@@ -43742,7 +43742,7 @@
    "collection": "aq",
    "name": "lantern-a",
    "hash": "e70f2ee49f",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.178,
@@ -43788,7 +43788,7 @@
    "collection": "aq",
    "name": "lantern-b",
    "hash": "1839d9ea2d",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.209,
@@ -43833,7 +43833,7 @@
    "collection": "aq",
    "name": "lantern-c",
    "hash": "b1a0a51886",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.158,
@@ -43879,7 +43879,7 @@
    "collection": "aq",
    "name": "lantern-staff",
    "hash": "df83d8e965",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.151,
@@ -51069,7 +51069,7 @@
    "kit": "bedroom",
    "name": "floor-lamp",
    "hash": "cd0e97f382",
-   "kind": "light-floor",
+   "kind": "lighting-floor",
    "size": "m",
    "wdh": [
     0.398,
@@ -51248,7 +51248,7 @@
    "kit": "bedroom",
    "name": "table-lamp",
    "hash": "c6d24bd6ae",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.176,
@@ -51291,7 +51291,7 @@
    "kit": "bedroom",
    "name": "wall-lamp",
    "hash": "960c556b61",
-   "kind": "light-wall",
+   "kind": "lighting-wall",
    "size": "s",
    "wdh": [
     0.26,
@@ -52156,7 +52156,7 @@
    "kit": "cooking-assets",
    "name": "blender",
    "hash": "ec9a6cf876",
-   "kind": "device-appliance-kitchen-blender",
+   "kind": "device-householdappliance-kitchen-blender",
    "size": "s",
    "wdh": [
     0.2,
@@ -53046,7 +53046,7 @@
    "kit": "cooking-assets",
    "name": "electric-oven",
    "hash": "1206dd3c59",
-   "kind": "device-appliance-oven",
+   "kind": "device-householdappliance-oven",
    "size": "m",
    "wdh": [
     0.549,
@@ -53092,7 +53092,7 @@
    "kit": "cooking-assets",
    "name": "food-processor",
    "hash": "f1f3b411b2",
-   "kind": "device-appliance-kitchen-blender",
+   "kind": "device-householdappliance-kitchen-blender",
    "size": "s",
    "wdh": [
     0.249,
@@ -53749,7 +53749,7 @@
    "kit": "cooking-assets",
    "name": "microwave",
    "hash": "7c6dcae9e1",
-   "kind": "device-appliance-microwave",
+   "kind": "device-householdappliance-microwave",
    "size": "s",
    "wdh": [
     0.303,
@@ -54016,7 +54016,7 @@
    "kit": "cooking-assets",
    "name": "oven",
    "hash": "51c3a694cd",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.472,
@@ -54464,7 +54464,7 @@
    "kit": "cooking-assets",
    "name": "refrigerator",
    "hash": "8c1fd95b6b",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.499,
@@ -54515,7 +54515,7 @@
    "kit": "cooking-assets",
    "name": "rice-cooker",
    "hash": "ddc70066ab",
-   "kind": "device-appliance-kitchen",
+   "kind": "device-householdappliance-kitchen",
    "size": "s",
    "wdh": [
     0.418,
@@ -55223,7 +55223,7 @@
    "kit": "cooking-assets",
    "name": "stove-b",
    "hash": "d24a30e2fb",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.59,
@@ -55271,7 +55271,7 @@
    "kit": "cooking-assets",
    "name": "stove-induction",
    "hash": "aa2f1a09c1",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "s",
    "wdh": [
     0.274,
@@ -55322,7 +55322,7 @@
    "kit": "cooking-assets",
    "name": "stove",
    "hash": "e5f893d716",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "s",
    "wdh": [
     0.297,
@@ -55448,7 +55448,7 @@
    "kit": "cooking-assets",
    "name": "toaster-oven",
    "hash": "aa4af631d2",
-   "kind": "device-appliance-kitchen",
+   "kind": "device-householdappliance-kitchen",
    "size": "s",
    "wdh": [
     0.409,
@@ -55497,7 +55497,7 @@
    "kit": "cooking-assets",
    "name": "toaster",
    "hash": "3ad0d8ff9b",
-   "kind": "device-appliance-kitchen-toaster",
+   "kind": "device-householdappliance-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.135,
@@ -57840,7 +57840,7 @@
    "kit": "dungeon-2",
    "name": "brazier",
    "hash": "7a5b98932e",
-   "kind": "light-brazier",
+   "kind": "lighting-brazier",
    "size": "s",
    "wdh": [
     0.4,
@@ -58540,7 +58540,7 @@
    "kit": "dungeon-2",
    "name": "torch",
    "hash": "1e3f216986",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.097,
@@ -74947,7 +74947,7 @@
    "collection": "fs-buildings",
    "name": "ceiling-fan-a",
    "hash": "844c5fa5da",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "m",
    "wdh": [
     0.73,
@@ -74995,7 +74995,7 @@
    "collection": "fs-buildings",
    "name": "ceiling-fan-b",
    "hash": "8802b0a469",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "m",
    "wdh": [
     0.55,
@@ -75043,7 +75043,7 @@
    "collection": "fs-buildings",
    "name": "ceiling-light-triple",
    "hash": "f5cf2b4fa7",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.265,
@@ -75091,7 +75091,7 @@
    "collection": "fs-buildings",
    "name": "ceiling-light",
    "hash": "67cf0f0059",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.225,
@@ -75960,7 +75960,7 @@
    "collection": "fs-buildings",
    "name": "fridge",
    "hash": "dbbe40d97b",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.405,
@@ -76002,7 +76002,7 @@
    "collection": "fs-buildings",
    "name": "lamp-table",
    "hash": "3372dba2ac",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.226,
@@ -76046,7 +76046,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.366 over max 0.35 (light-table)"
+     "text": "longest 0.366 over max 0.35 (lighting-table)"
     }
    ]
   },
@@ -76055,7 +76055,7 @@
    "collection": "fs-buildings",
    "name": "microwave",
    "hash": "df15947636",
-   "kind": "device-appliance-microwave",
+   "kind": "device-householdappliance-microwave",
    "size": "s",
    "wdh": [
     0.27,
@@ -77315,7 +77315,7 @@
    "collection": "fs-buildings",
    "name": "stove-hood",
    "hash": "1654779503",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.36,
@@ -77903,7 +77903,7 @@
    "collection": "fs-buildings",
    "name": "tv",
    "hash": "8f28283d30",
-   "kind": "device-electronics-screen-tv",
+   "kind": "device-consumerelectronics-screen-tv",
    "size": "s",
    "wdh": [
     0.45,
@@ -86681,7 +86681,7 @@
    "collection": "fs-modular",
    "name": "cave-prop-hanging-lamp",
    "hash": "ce7af91541",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.143,
@@ -89964,7 +89964,7 @@
    "collection": "fs-modular",
    "name": "bell-a",
    "hash": "73ead3182d",
-   "kind": "instrument-music-bell",
+   "kind": "instrument-musical-bell",
    "size": "m",
    "wdh": [
     0.504,
@@ -91641,7 +91641,7 @@
    "collection": "fs-modular",
    "name": "lamp-street",
    "hash": "29e072de67",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.155,
@@ -91694,7 +91694,7 @@
    "collection": "fs-modular",
    "name": "lamp-wall",
    "hash": "4235189a50",
-   "kind": "light-wall",
+   "kind": "lighting-wall",
    "size": "s",
    "wdh": [
     0.124,
@@ -96728,7 +96728,7 @@
    "kit": "household",
    "name": "barbecue",
    "hash": "6037be64a5",
-   "kind": "device-appliance-woodstove",
+   "kind": "device-householdappliance-woodstove",
    "size": "m",
    "wdh": [
     0.557,
@@ -97288,7 +97288,7 @@
    "kit": "household",
    "name": "ceiling-fan",
    "hash": "c2358a0bd9",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "m",
    "wdh": [
     0.565,
@@ -97331,7 +97331,7 @@
     {
      "level": "error",
      "check": "mat",
-     "text": "metal needs metal-steel or metal-gold or metal-copper, has metal-iron-mid (device-appliance-heating)"
+     "text": "metal needs metal-steel or metal-gold or metal-copper, has metal-iron-mid (device-householdappliance-heating)"
     }
    ]
   },
@@ -97379,7 +97379,7 @@
    "kit": "household",
    "name": "chandelier",
    "hash": "53b7194e52",
-   "kind": "light-ceiling-chandelier",
+   "kind": "lighting-ceiling-chandelier",
    "size": "s",
    "wdh": [
     0.412,
@@ -97427,7 +97427,7 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 6134 over max 5000 (light-ceiling)"
+     "text": "tpu 6134 over max 5000 (lighting-ceiling)"
     },
     {
      "level": "warning",
@@ -97531,7 +97531,7 @@
    "kit": "household",
    "name": "computer-mouse",
    "hash": "bb02a1553d",
-   "kind": "device-electronics-computer-keyboard",
+   "kind": "device-consumerelectronics-computer-keyboard",
    "size": "s",
    "wdh": [
     0.124,
@@ -97580,7 +97580,7 @@
    "kit": "household",
    "name": "computer",
    "hash": "5a9681548c",
-   "kind": "device-electronics-computer-tower",
+   "kind": "device-consumerelectronics-computer-tower",
    "size": "s",
    "wdh": [
     0.147,
@@ -97765,7 +97765,7 @@
    "kit": "household",
    "name": "desk-lamp",
    "hash": "9508ed8308",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.106,
@@ -98103,7 +98103,7 @@
    "kit": "household",
    "name": "fridge",
    "hash": "2274e74bd6",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.565,
@@ -98353,7 +98353,7 @@
    "kit": "household",
    "name": "hair-dryer",
    "hash": "5ec5ed12ec",
-   "kind": "device-appliance",
+   "kind": "device-householdappliance",
    "size": "s",
    "wdh": [
     0.23,
@@ -98736,7 +98736,7 @@
    "kit": "household",
    "name": "monitor",
    "hash": "bf6b30b438",
-   "kind": "device-electronics-screen-monitor",
+   "kind": "device-consumerelectronics-screen-monitor",
    "size": "s",
    "wdh": [
     0.35,
@@ -99060,7 +99060,7 @@
    "kit": "household",
    "name": "printer",
    "hash": "88fa9df6a7",
-   "kind": "device-electronics-printer",
+   "kind": "device-consumerelectronics-printer",
    "size": "m",
    "wdh": [
     0.357,
@@ -99521,7 +99521,7 @@
    "kit": "household",
    "name": "stove",
    "hash": "07f42209f6",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "s",
    "wdh": [
     0.342,
@@ -99575,7 +99575,7 @@
    "kit": "household",
    "name": "table-lamp",
    "hash": "ebb40632b5",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.117,
@@ -100247,7 +100247,7 @@
    "collection": "ipoly",
    "name": "led-panel",
    "hash": "c24945aa3b",
-   "kind": "light-spot",
+   "kind": "lighting-spot",
    "size": "s",
    "wdh": [
     0.26,
@@ -100294,7 +100294,7 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 6706 over max 5000 (light-spot)"
+     "text": "tpu 6706 over max 5000 (lighting-spot)"
     }
    ]
   },
@@ -100303,7 +100303,7 @@
    "collection": "ipoly",
    "name": "mic-stand",
    "hash": "84723b50bf",
-   "kind": "device-electronics-audio-mic",
+   "kind": "device-consumerelectronics-audio-mic",
    "size": "m",
    "wdh": [
     0.171,
@@ -100348,7 +100348,7 @@
    "collection": "ipoly",
    "name": "speaker-large",
    "hash": "02dad8ce39",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "s",
    "wdh": [
     0.353,
@@ -100393,7 +100393,7 @@
    "collection": "ipoly",
    "name": "speaker-small",
    "hash": "96bf29132d",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "s",
    "wdh": [
     0.23,
@@ -100438,7 +100438,7 @@
    "collection": "ipoly",
    "name": "spotlight-barndoor",
    "hash": "402ae44a05",
-   "kind": "light-spot",
+   "kind": "lighting-spot",
    "size": "s",
    "wdh": [
     0.286,
@@ -100487,7 +100487,7 @@
    "collection": "ipoly",
    "name": "spotlight-moving",
    "hash": "15b60db1be",
-   "kind": "light-spot",
+   "kind": "lighting-spot",
    "size": "s",
    "wdh": [
     0.221,
@@ -100535,7 +100535,7 @@
    "collection": "ipoly",
    "name": "spotlight-ribbed",
    "hash": "e047c754d0",
-   "kind": "light-spot",
+   "kind": "lighting-spot",
    "size": "s",
    "wdh": [
     0.255,
@@ -100592,7 +100592,7 @@
    "collection": "ipoly",
    "name": "spotlight",
    "hash": "1a142a1886",
-   "kind": "light-spot",
+   "kind": "lighting-spot",
    "size": "s",
    "wdh": [
     0.282,
@@ -103056,7 +103056,7 @@
    "collection": "isa-tt",
    "name": "bread-oven",
    "hash": "7eb7bfc4a8",
-   "kind": "device-appliance-oven",
+   "kind": "device-householdappliance-oven",
    "size": "m",
    "wdh": [
     0.639,
@@ -103146,7 +103146,7 @@
    "collection": "isa-tt",
    "name": "cash-register-anim",
    "hash": "0b638c6893",
-   "kind": "device-commercial-till",
+   "kind": "device-commercialmachine-till",
    "size": "s",
    "wdh": [
     0.276,
@@ -103213,7 +103213,7 @@
    "collection": "isa-tt",
    "name": "cash-register",
    "hash": "2dec5589dc",
-   "kind": "device-commercial-till",
+   "kind": "device-commercialmachine-till",
    "size": "s",
    "wdh": [
     0.276,
@@ -103309,7 +103309,7 @@
    "collection": "isa-tt",
    "name": "coffee-machine",
    "hash": "49f1aef60a",
-   "kind": "device-appliance-kitchen-coffeemaker",
+   "kind": "device-householdappliance-kitchen-coffeemaker",
    "size": "s",
    "wdh": [
     0.199,
@@ -103919,7 +103919,7 @@
    "collection": "isa-tt",
    "name": "display-case-long",
    "hash": "409a73848c",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.581,
@@ -103971,7 +103971,7 @@
    "collection": "isa-tt",
    "name": "display-case-short",
    "hash": "dafcfb08e9",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "s",
    "wdh": [
     0.291,
@@ -105365,7 +105365,7 @@
    "collection": "isa-tt",
    "name": "stand-mixer-anim",
    "hash": "dc24234c4a",
-   "kind": "device-appliance-kitchen",
+   "kind": "device-householdappliance-kitchen",
    "size": "s",
    "wdh": [
     0.307,
@@ -105418,7 +105418,7 @@
    "collection": "isa-tt",
    "name": "stand-mixer",
    "hash": "38ae7b5c6e",
-   "kind": "device-appliance-kitchen",
+   "kind": "device-householdappliance-kitchen",
    "size": "s",
    "wdh": [
     0.307,
@@ -107356,7 +107356,7 @@
    "collection": "isa-tt",
    "name": "candle",
    "hash": "27fdd2816d",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.111,
@@ -111784,7 +111784,7 @@
    "collection": "isa-tt",
    "name": "extractor-hood",
    "hash": "fe0418fc21",
-   "kind": "device-appliance-extractor",
+   "kind": "device-householdappliance-extractor",
    "size": "m",
    "wdh": [
     0.581,
@@ -111876,7 +111876,7 @@
    "collection": "isa-tt",
    "name": "fridge",
    "hash": "5e3956d410",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.593,
@@ -112421,7 +112421,7 @@
    "collection": "isa-tt",
    "name": "stove",
    "hash": "0a6b4a2cd7",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.581,
@@ -112605,7 +112605,7 @@
    "collection": "isa-tt",
    "name": "toaster",
    "hash": "b2e3d39b99",
-   "kind": "device-appliance-kitchen-toaster",
+   "kind": "device-householdappliance-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.109,
@@ -112652,7 +112652,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.196 under min 0.2 (device-appliance-kitchen-toaster)"
+     "text": "longest 0.196 under min 0.2 (device-householdappliance-kitchen-toaster)"
     }
    ]
   },
@@ -114459,7 +114459,7 @@
    "collection": "isa-tt",
    "name": "street-lantern",
    "hash": "f6d4c21c28",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.25,
@@ -115826,7 +115826,7 @@
    "collection": "isa-tt",
    "name": "radio",
    "hash": "5eecad730d",
-   "kind": "device-electronics-audio-radio",
+   "kind": "device-consumerelectronics-audio-radio",
    "size": "s",
    "wdh": [
     0.385,
@@ -128442,7 +128442,7 @@
    "kit": "kay-city",
    "name": "fire-hydrant",
    "hash": "225cca4968",
-   "kind": "infra-utility-hydrant",
+   "kind": "infra-publicutility-hydrant",
    "size": "s",
    "wdh": [
     0.198,
@@ -128814,7 +128814,7 @@
    "kit": "kay-city",
    "name": "street-light",
    "hash": "2eaf63f1e3",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.455,
@@ -129015,7 +129015,7 @@
    "kit": "kay-city",
    "name": "water-tower",
    "hash": "c4823835e1",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "m",
    "wdh": [
     0.947,
@@ -135853,7 +135853,7 @@
    "kit": "kay-dun-1",
    "name": "torch-wall",
    "hash": "3c30080b7c",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.164,
@@ -135911,7 +135911,7 @@
    "kit": "kay-dun-1",
    "name": "torch",
    "hash": "544ef6b80b",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.167,
@@ -137059,7 +137059,7 @@
    "collection": "kay-interior",
    "name": "candle-lit",
    "hash": "fc986277fa",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.1,
@@ -137108,7 +137108,7 @@
    "collection": "kay-interior",
    "name": "candle-melted",
    "hash": "d3a7a4327a",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.1,
@@ -137154,7 +137154,7 @@
    "collection": "kay-interior",
    "name": "candle-thin-lit",
    "hash": "38c6a208ad",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.058,
@@ -137204,7 +137204,7 @@
    "collection": "kay-interior",
    "name": "candle-thin",
    "hash": "373a8dcf55",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.058,
@@ -137251,7 +137251,7 @@
    "collection": "kay-interior",
    "name": "candle-triple",
    "hash": "267162418a",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.15,
@@ -137297,7 +137297,7 @@
    "collection": "kay-interior",
    "name": "candle",
    "hash": "88cf892f3a",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.1,
@@ -141287,7 +141287,7 @@
    "collection": "kay-interior",
    "name": "torch-lit",
    "hash": "86f9b668de",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.165,
@@ -141336,7 +141336,7 @@
    "collection": "kay-interior",
    "name": "torch-mounted",
    "hash": "5781d392d0",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.165,
@@ -141385,7 +141385,7 @@
    "collection": "kay-interior",
    "name": "torch",
    "hash": "cb10f377e2",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.165,
@@ -144711,7 +144711,7 @@
    "collection": "kay-interior",
    "name": "extractor-hood",
    "hash": "ecc8825163",
-   "kind": "device-appliance-extractor",
+   "kind": "device-householdappliance-extractor",
    "size": "m",
    "wdh": [
     0.6,
@@ -146107,7 +146107,7 @@
    "collection": "kay-interior",
    "name": "fridge-a-decorated",
    "hash": "5372d516c8",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.6,
@@ -146170,7 +146170,7 @@
    "collection": "kay-interior",
    "name": "fridge-a",
    "hash": "642b4d72d4",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.6,
@@ -146217,7 +146217,7 @@
    "collection": "kay-interior",
    "name": "fridge-b",
    "hash": "bcf3cc342c",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.6,
@@ -146920,7 +146920,7 @@
    "collection": "kay-interior",
    "name": "oven-door",
    "hash": "00f457f34d",
-   "kind": "device-appliance-oven",
+   "kind": "device-householdappliance-oven",
    "size": "s",
    "wdh": [
     0.39,
@@ -146967,7 +146967,7 @@
    "collection": "kay-interior",
    "name": "oven",
    "hash": "caaf3ce36f",
-   "kind": "device-appliance-oven",
+   "kind": "device-householdappliance-oven",
    "size": "m",
    "wdh": [
     0.6,
@@ -147862,7 +147862,7 @@
    "collection": "kay-interior",
    "name": "stove-countertop",
    "hash": "5300edb3e1",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.524,
@@ -147956,7 +147956,7 @@
    "collection": "kay-interior",
    "name": "stove-single-countertop",
    "hash": "42dc2ce749",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.524,
@@ -148004,7 +148004,7 @@
    "collection": "kay-interior",
    "name": "stove-single",
    "hash": "a4941a940f",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.6,
@@ -148054,7 +148054,7 @@
    "collection": "kay-interior",
    "name": "stove",
    "hash": "5da0473443",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.6,
@@ -153231,7 +153231,7 @@
    "collection": "kay-interior",
    "name": "lamp-standing",
    "hash": "9f5bad604b",
-   "kind": "light-floor",
+   "kind": "lighting-floor",
    "size": "m",
    "wdh": [
     0.3,
@@ -153276,7 +153276,7 @@
    "collection": "kay-interior",
    "name": "lamp-table",
    "hash": "86c06933e2",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.225,
@@ -155727,7 +155727,7 @@
    "kit": "kay-hallow",
    "name": "lantern-hanging",
    "hash": "fcea91be42",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.192,
@@ -155777,7 +155777,7 @@
    "kit": "kay-hallow",
    "name": "lantern-standing",
    "hash": "b67105cb02",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.192,
@@ -156037,7 +156037,7 @@
    "kit": "kay-hallow",
    "name": "plaque-candles",
    "hash": "f56f88c89f",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "m",
    "wdh": [
     0.6,
@@ -156132,7 +156132,7 @@
    "kit": "kay-hallow",
    "name": "post-lantern-lantern",
    "hash": "f23859b919",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.192,
@@ -156182,7 +156182,7 @@
    "kit": "kay-hallow",
    "name": "post-lantern",
    "hash": "eec3389c9a",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.192,
@@ -161529,7 +161529,7 @@
    "kit": "kay-holiday",
    "name": "bell-banded",
    "hash": "0014bb33c5",
-   "kind": "instrument-music-bell",
+   "kind": "instrument-musical-bell",
    "size": "s",
    "wdh": [
     0.242,
@@ -161619,7 +161619,7 @@
    "kit": "kay-holiday",
    "name": "bell",
    "hash": "fff3670ffd",
-   "kind": "instrument-music-bell",
+   "kind": "instrument-musical-bell",
    "size": "s",
    "wdh": [
     0.242,
@@ -163425,7 +163425,7 @@
    "kit": "kay-holiday",
    "name": "street-lantern",
    "hash": "83b83e8ecd",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.297,
@@ -166244,7 +166244,7 @@
    "kit": "kay-mixed",
    "name": "fire-hydrant",
    "hash": "33cbbf92c8",
-   "kind": "infra-utility-hydrant",
+   "kind": "infra-publicutility-hydrant",
    "size": "s",
    "wdh": [
     0.194,
@@ -166754,7 +166754,7 @@
    "kit": "kay-mixed",
    "name": "guitar-a",
    "hash": "2e73c219a0",
-   "kind": "instrument-music-string",
+   "kind": "instrument-musical-string",
    "size": "m",
    "wdh": [
     0.254,
@@ -166822,7 +166822,7 @@
    "kit": "kay-mixed",
    "name": "guitar-b",
    "hash": "cdc3899690",
-   "kind": "instrument-music-string",
+   "kind": "instrument-musical-string",
    "size": "m",
    "wdh": [
     0.254,
@@ -166944,7 +166944,7 @@
    "kit": "kay-mixed",
    "name": "handheld-console",
    "hash": "03310587ea",
-   "kind": "device-electronics-console",
+   "kind": "device-consumerelectronics-console",
    "size": "s",
    "wdh": [
     0.114,
@@ -167094,7 +167094,7 @@
    "kit": "kay-mixed",
    "name": "instant-camera-a",
    "hash": "081edfb779",
-   "kind": "device-electronics-camera",
+   "kind": "device-consumerelectronics-camera",
    "size": "s",
    "wdh": [
     0.18,
@@ -167153,7 +167153,7 @@
    "kit": "kay-mixed",
    "name": "instant-camera-green",
    "hash": "f7e810782c",
-   "kind": "device-electronics-camera",
+   "kind": "device-consumerelectronics-camera",
    "size": "s",
    "wdh": [
     0.18,
@@ -168149,7 +168149,7 @@
    "kit": "kay-mixed",
    "name": "wood-stove",
    "hash": "d04a3348de",
-   "kind": "device-appliance-woodstove",
+   "kind": "device-householdappliance-woodstove",
    "size": "m",
    "wdh": [
     0.36,
@@ -179424,7 +179424,7 @@
    "kit": "kay-space",
    "name": "lights",
    "hash": "95e46d329b",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.92,
@@ -179745,7 +179745,7 @@
    "kit": "kay-space",
    "name": "roofmodule-solarpanels",
    "hash": "3540212a55",
-   "kind": "infra-utility-solar",
+   "kind": "infra-publicutility-solar",
    "size": "l",
    "wdh": [
     1.548,
@@ -179788,7 +179788,7 @@
    "kit": "kay-space",
    "name": "solarpanel",
    "hash": "2be24d868c",
-   "kind": "infra-utility-solar",
+   "kind": "infra-publicutility-solar",
    "size": "m",
    "wdh": [
     1.218,
@@ -180496,7 +180496,7 @@
    "kit": "kay-space",
    "name": "windturbine-low",
    "hash": "6f2420a511",
-   "kind": "infra-utility-turbine",
+   "kind": "infra-publicutility-turbine",
    "size": "l",
    "wdh": [
     1.547,
@@ -180551,7 +180551,7 @@
    "kit": "kay-space",
    "name": "windturbine-tall",
    "hash": "a3c56e20c2",
-   "kind": "infra-utility-turbine",
+   "kind": "infra-publicutility-turbine",
    "size": "l",
    "wdh": [
     2.253,
@@ -180643,7 +180643,7 @@
    "collection": "kay-undead",
    "name": "candle-bundle",
    "hash": "38b166e291",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.104,
@@ -180698,7 +180698,7 @@
    "collection": "kay-undead",
    "name": "candle-large",
    "hash": "04a6e602b3",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.097,
@@ -180746,7 +180746,7 @@
    "collection": "kay-undead",
    "name": "candle-small",
    "hash": "011300cd55",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.057,
@@ -181866,7 +181866,7 @@
    "collection": "kay-undead",
    "name": "lamp-post",
    "hash": "8205a9d079",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.235,
@@ -183158,7 +183158,7 @@
    "collection": "kay-rpg",
    "name": "lantern",
    "hash": "d518176a9d",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.228,
@@ -184286,7 +184286,7 @@
    "collection": "kay-rpg",
    "name": "torch-burnt",
    "hash": "d1c35e760e",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.064,
@@ -184334,7 +184334,7 @@
    "collection": "kay-rpg",
    "name": "torch",
    "hash": "7eb216a97b",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.064,
@@ -186016,7 +186016,7 @@
    "collection": "ken-mini",
    "name": "air-hockey",
    "hash": "2636964245",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.766,
@@ -186074,7 +186074,7 @@
    "collection": "ken-mini",
    "name": "arcade-machine",
    "hash": "6c6a031eeb",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.498,
@@ -186133,7 +186133,7 @@
    "collection": "ken-mini",
    "name": "basketball-game",
    "hash": "6c823bcdac",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.712,
@@ -186193,7 +186193,7 @@
    "collection": "ken-mini",
    "name": "cash-register",
    "hash": "150923f456",
-   "kind": "device-commercial-till",
+   "kind": "device-commercialmachine-till",
    "size": "m",
    "wdh": [
     1.077,
@@ -186248,7 +186248,7 @@
    "collection": "ken-mini",
    "name": "claw-machine",
    "hash": "8301dde486",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.657,
@@ -186357,7 +186357,7 @@
    "collection": "ken-mini",
    "name": "dance-machine",
    "hash": "fbfa882b42",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.753,
@@ -186469,7 +186469,7 @@
    "collection": "ken-mini",
    "name": "pinball",
    "hash": "dba7110a65",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.672,
@@ -186531,7 +186531,7 @@
    "collection": "ken-mini",
    "name": "prize-shelf",
    "hash": "284cf47bfb",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.938,
@@ -186632,7 +186632,7 @@
    "collection": "ken-mini",
    "name": "slot-machine",
    "hash": "8b3cb1c704",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.593,
@@ -186692,7 +186692,7 @@
    "collection": "ken-mini",
    "name": "ticket-machine",
    "hash": "678242166d",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.474,
@@ -186752,7 +186752,7 @@
    "collection": "ken-mini",
    "name": "vending-machine",
    "hash": "5a8bb4c17c",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.599,
@@ -200214,7 +200214,7 @@
    "kit": "ken-factory",
    "name": "screen-flat",
    "hash": "b2895e637c",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -200258,7 +200258,7 @@
    "kit": "ken-factory",
    "name": "screen-hanging-small",
    "hash": "d44caa8623",
-   "kind": "device-electronics-screen",
+   "kind": "device-consumerelectronics-screen",
    "size": "s",
    "wdh": [
     0.348,
@@ -200303,7 +200303,7 @@
    "kit": "ken-factory",
    "name": "screen-hanging-wide",
    "hash": "f19622bc8a",
-   "kind": "device-electronics-screen",
+   "kind": "device-consumerelectronics-screen",
    "size": "m",
    "wdh": [
     0.522,
@@ -200348,7 +200348,7 @@
    "kit": "ken-factory",
    "name": "screen-panel-flat",
    "hash": "03ce38a62c",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -200393,7 +200393,7 @@
    "kit": "ken-factory",
    "name": "screen-panel-small",
    "hash": "7010259dcc",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.348,
@@ -200437,7 +200437,7 @@
    "kit": "ken-factory",
    "name": "screen-panel-wide",
    "hash": "a6b6e0a6a5",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -200482,7 +200482,7 @@
    "kit": "ken-factory",
    "name": "screen-small",
    "hash": "3fc29a987f",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.348,
@@ -200526,7 +200526,7 @@
    "kit": "ken-factory",
    "name": "screen-wide",
    "hash": "274141004a",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -208582,7 +208582,7 @@
    "kit": "ken-furniture",
    "name": "ceiling-fan-anim",
    "hash": "1d96ce63ac",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "s",
    "wdh": [
     0.41,
@@ -208633,7 +208633,7 @@
    "kit": "ken-furniture",
    "name": "ceiling-fan",
    "hash": "b66c9eb315",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "s",
    "wdh": [
     0.41,
@@ -209014,7 +209014,7 @@
    "kit": "ken-furniture",
    "name": "computer-keyboard",
    "hash": "b754a4fcde",
-   "kind": "device-electronics-computer-keyboard",
+   "kind": "device-consumerelectronics-computer-keyboard",
    "size": "s",
    "wdh": [
     0.306,
@@ -209056,7 +209056,7 @@
    "kit": "ken-furniture",
    "name": "computer-screen",
    "hash": "56e71ed744",
-   "kind": "device-electronics-screen-monitor",
+   "kind": "device-consumerelectronics-screen-monitor",
    "size": "s",
    "wdh": [
     0.357,
@@ -209330,7 +209330,7 @@
    "kit": "ken-furniture",
    "name": "dryer",
    "hash": "8dbba0c9f6",
-   "kind": "device-appliance-laundry",
+   "kind": "device-householdappliance-laundry",
    "size": "s",
    "wdh": [
     0.374,
@@ -209460,7 +209460,7 @@
    "kit": "ken-furniture",
    "name": "hood-large",
    "hash": "849695942e",
-   "kind": "device-appliance-extractor",
+   "kind": "device-householdappliance-extractor",
    "size": "s",
    "wdh": [
     0.447,
@@ -209502,7 +209502,7 @@
    "kit": "ken-furniture",
    "name": "hood-modern",
    "hash": "f5087bc28a",
-   "kind": "device-appliance-extractor",
+   "kind": "device-householdappliance-extractor",
    "size": "s",
    "wdh": [
     0.447,
@@ -209633,7 +209633,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-blender",
    "hash": "8774751346",
-   "kind": "device-appliance-kitchen-blender",
+   "kind": "device-householdappliance-kitchen-blender",
    "size": "s",
    "wdh": [
     0.185,
@@ -210084,7 +210084,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-coffee-machine",
    "hash": "1ff64c68d1",
-   "kind": "device-appliance-kitchen-coffeemaker",
+   "kind": "device-householdappliance-kitchen-coffeemaker",
    "size": "s",
    "wdh": [
     0.251,
@@ -210127,7 +210127,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-fridge-built-in",
    "hash": "85758c0c1e",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.455,
@@ -210176,7 +210176,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-fridge-large",
    "hash": "410285a61f",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.502,
@@ -210221,7 +210221,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-fridge-small",
    "hash": "e84583e406",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.414,
@@ -210265,7 +210265,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-fridge",
    "hash": "4abda5cecc",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.417,
@@ -210309,7 +210309,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-microwave",
    "hash": "5ee4a0abe2",
-   "kind": "device-appliance-microwave",
+   "kind": "device-householdappliance-microwave",
    "size": "s",
    "wdh": [
     0.349,
@@ -210429,7 +210429,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-stove-electric",
    "hash": "80c6d6015e",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.449,
@@ -210484,7 +210484,7 @@
    "kit": "ken-furniture",
    "name": "kitchen-stove",
    "hash": "93ccbb76b7",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.447,
@@ -210538,7 +210538,7 @@
    "kit": "ken-furniture",
    "name": "lamp-round-floor",
    "hash": "df2c6279cc",
-   "kind": "light-floor",
+   "kind": "lighting-floor",
    "size": "m",
    "wdh": [
     0.164,
@@ -210583,7 +210583,7 @@
    "kit": "ken-furniture",
    "name": "lamp-round-table",
    "hash": "51dfc8ca57",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.13,
@@ -210628,7 +210628,7 @@
    "kit": "ken-furniture",
    "name": "lamp-square-ceiling",
    "hash": "60b3e99dcd",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.119,
@@ -210674,7 +210674,7 @@
    "kit": "ken-furniture",
    "name": "lamp-square-floor",
    "hash": "a7f3a155c7",
-   "kind": "light-floor",
+   "kind": "lighting-floor",
    "size": "m",
    "wdh": [
     0.212,
@@ -210719,7 +210719,7 @@
    "kit": "ken-furniture",
    "name": "lamp-square-table",
    "hash": "491242ebfb",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.107,
@@ -210764,7 +210764,7 @@
    "kit": "ken-furniture",
    "name": "laptop",
    "hash": "fbe87e430d",
-   "kind": "device-electronics-computer",
+   "kind": "device-consumerelectronics-computer",
    "size": "s",
    "wdh": [
     0.333,
@@ -211296,7 +211296,7 @@
    "kit": "ken-furniture",
    "name": "radio",
    "hash": "22f5d234c0",
-   "kind": "device-electronics-audio-radio",
+   "kind": "device-consumerelectronics-audio-radio",
    "size": "s",
    "wdh": [
     0.255,
@@ -211759,7 +211759,7 @@
    "kit": "ken-furniture",
    "name": "speaker-small",
    "hash": "cdefb7ec3b",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "s",
    "wdh": [
     0.138,
@@ -211803,7 +211803,7 @@
    "kit": "ken-furniture",
    "name": "speaker",
    "hash": "4ca2a46b05",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "s",
    "wdh": [
     0.106,
@@ -212557,7 +212557,7 @@
    "kit": "ken-furniture",
    "name": "television-antenna",
    "hash": "ddde750ca7",
-   "kind": "infra-utility-antenna",
+   "kind": "infra-publicutility-antenna",
    "size": "s",
    "wdh": [
     0.303,
@@ -212598,7 +212598,7 @@
    "kit": "ken-furniture",
    "name": "television-modern",
    "hash": "9341e84f6c",
-   "kind": "device-electronics-screen-tv",
+   "kind": "device-consumerelectronics-screen-tv",
    "size": "m",
    "wdh": [
     0.626,
@@ -212641,7 +212641,7 @@
    "kit": "ken-furniture",
    "name": "television-vintage",
    "hash": "eb2217ccc5",
-   "kind": "device-electronics-screen-tv",
+   "kind": "device-consumerelectronics-screen-tv",
    "size": "s",
    "wdh": [
     0.419,
@@ -212697,7 +212697,7 @@
    "kit": "ken-furniture",
    "name": "toaster",
    "hash": "e9fb87f13e",
-   "kind": "device-appliance-kitchen-toaster",
+   "kind": "device-householdappliance-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.114,
@@ -213045,7 +213045,7 @@
    "kit": "ken-furniture",
    "name": "washer-dryer-stacked",
    "hash": "b875450a00",
-   "kind": "device-appliance-laundry",
+   "kind": "device-householdappliance-laundry",
    "size": "m",
    "wdh": [
     0.549,
@@ -213094,7 +213094,7 @@
    "kit": "ken-furniture",
    "name": "washer",
    "hash": "bfb56af48c",
-   "kind": "device-appliance-laundry",
+   "kind": "device-householdappliance-laundry",
    "size": "s",
    "wdh": [
     0.374,
@@ -213513,7 +213513,7 @@
    "collection": "ken-village",
    "name": "candle-multiple",
    "hash": "6ac231023d",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.23,
@@ -213559,7 +213559,7 @@
    "collection": "ken-village",
    "name": "candle",
    "hash": "c1562a0887",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.122,
@@ -215405,7 +215405,7 @@
    "collection": "ken-village",
    "name": "lantern-candle",
    "hash": "2d76b13543",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.216,
@@ -215456,7 +215456,7 @@
    "collection": "ken-village",
    "name": "lantern-glass",
    "hash": "b32a40edb2",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.216,
@@ -215506,7 +215506,7 @@
    "collection": "ken-village",
    "name": "lightpost-double",
    "hash": "30cb8c73ec",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.188,
@@ -215556,7 +215556,7 @@
    "collection": "ken-village",
    "name": "lightpost-single",
    "hash": "c034eb7e56",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.188,
@@ -217555,7 +217555,7 @@
    "kit": "ken-holiday",
    "name": "hanukkah-menorah-candles",
    "hash": "87dec11116",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.304,
@@ -217610,7 +217610,7 @@
    "kit": "ken-holiday",
    "name": "hanukkah-menorah",
    "hash": "b9acd53bd1",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.296,
@@ -217652,7 +217652,7 @@
    "kit": "ken-holiday",
    "name": "lantern-hanging",
    "hash": "8d8d028ea2",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.223,
@@ -217695,7 +217695,7 @@
    "kit": "ken-holiday",
    "name": "lantern",
    "hash": "615c3491f3",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.276,
@@ -220126,7 +220126,7 @@
    "collection": "ken-city",
    "name": "solar-panel-flat",
    "hash": "77963ba610",
-   "kind": "infra-utility-solar",
+   "kind": "infra-publicutility-solar",
    "size": "l",
    "wdh": [
     0.906,
@@ -220172,7 +220172,7 @@
    "collection": "ken-city",
    "name": "solar-panel-landscape-group",
    "hash": "3b955bc797",
-   "kind": "infra-utility-solar",
+   "kind": "infra-publicutility-solar",
    "size": "l",
    "wdh": [
     3.28,
@@ -220220,7 +220220,7 @@
    "collection": "ken-city",
    "name": "solar-panel-landscape",
    "hash": "36e692d669",
-   "kind": "infra-utility-solar",
+   "kind": "infra-publicutility-solar",
    "size": "l",
    "wdh": [
     1.546,
@@ -220269,7 +220269,7 @@
    "collection": "ken-city",
    "name": "solar-panel-portrait-group",
    "hash": "96c5758cb1",
-   "kind": "infra-utility-solar",
+   "kind": "infra-publicutility-solar",
    "size": "l",
    "wdh": [
     1.99,
@@ -220324,7 +220324,7 @@
    "collection": "ken-city",
    "name": "solar-panel-portrait",
    "hash": "d08396e3b0",
-   "kind": "infra-utility-solar",
+   "kind": "infra-publicutility-solar",
    "size": "m",
    "wdh": [
     0.906,
@@ -220373,7 +220373,7 @@
    "collection": "ken-city",
    "name": "tank-large",
    "hash": "d105444921",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "l",
    "wdh": [
     3.319,
@@ -220416,7 +220416,7 @@
    "collection": "ken-city",
    "name": "tank",
    "hash": "fd98a6b297",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "l",
    "wdh": [
     1.866,
@@ -220458,7 +220458,7 @@
    "collection": "ken-city",
    "name": "water-tower",
    "hash": "34ae60c2a1",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "l",
    "wdh": [
     1.781,
@@ -220504,7 +220504,7 @@
    "collection": "ken-city",
    "name": "wind-turbine-low",
    "hash": "4250f48763",
-   "kind": "infra-utility-turbine",
+   "kind": "infra-publicutility-turbine",
    "size": "l",
    "wdh": [
     1.33,
@@ -220555,7 +220555,7 @@
    "collection": "ken-city",
    "name": "wind-turbine",
    "hash": "7ee9e22d30",
-   "kind": "infra-utility-turbine",
+   "kind": "infra-publicutility-turbine",
    "size": "l",
    "wdh": [
     1.33,
@@ -220606,7 +220606,7 @@
    "collection": "ken-mini",
    "name": "bottle-return-machine",
    "hash": "5654a16099",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.399,
@@ -220652,7 +220652,7 @@
    "collection": "ken-mini",
    "name": "cash-register",
    "hash": "bf703a9b08",
-   "kind": "device-commercial-till",
+   "kind": "device-commercialmachine-till",
    "size": "m",
    "wdh": [
     1.077,
@@ -220755,7 +220755,7 @@
    "collection": "ken-mini",
    "name": "clothing-table",
    "hash": "c3e6b1dfcc",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     1.053,
@@ -220850,7 +220850,7 @@
    "collection": "ken-mini",
    "name": "display-bread",
    "hash": "feca5d73fe",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.838,
@@ -220900,7 +220900,7 @@
    "collection": "ken-mini",
    "name": "display-cans",
    "hash": "d02328ac92",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.958,
@@ -221055,7 +221055,7 @@
    "collection": "ken-mini",
    "name": "display-small",
    "hash": "e3895c5692",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.468,
@@ -221184,7 +221184,7 @@
    "collection": "ken-mini",
    "name": "freezer-chest",
    "hash": "c7ad9dce7c",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.958,
@@ -221228,7 +221228,7 @@
    "collection": "ken-mini",
    "name": "freezers-standing",
    "hash": "77b7741710",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.999,
@@ -221276,7 +221276,7 @@
    "collection": "ken-mini",
    "name": "gacha-machine",
    "hash": "47cd04f4d0",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.389,
@@ -221422,7 +221422,7 @@
    "collection": "ken-mini",
    "name": "self-checkout",
    "hash": "d945dd9cda",
-   "kind": "device-commercial-till",
+   "kind": "device-commercialmachine-till",
    "size": "m",
    "wdh": [
     0.97,
@@ -221469,7 +221469,7 @@
    "collection": "ken-mini",
    "name": "shelf-bags",
    "hash": "94e9a5888a",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.871,
@@ -221519,7 +221519,7 @@
    "collection": "ken-mini",
    "name": "shelf-boxes",
    "hash": "581e8607de",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.871,
@@ -235079,7 +235079,7 @@
    "kit": "ken-racing",
    "name": "camera-exclusive",
    "hash": "40973b48e0",
-   "kind": "device-electronics-camera",
+   "kind": "device-consumerelectronics-camera",
    "size": "m",
    "wdh": [
     0.205,
@@ -235780,7 +235780,7 @@
    "kit": "ken-racing",
    "name": "light-post-exclusive",
    "hash": "fafdb517fb",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.295,
@@ -235825,7 +235825,7 @@
    "kit": "ken-racing",
    "name": "light-post-large",
    "hash": "54cb9d22fc",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.561,
@@ -235870,7 +235870,7 @@
    "kit": "ken-racing",
    "name": "light-post-modern",
    "hash": "c8f3d93bdb",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.072,
@@ -236771,7 +236771,7 @@
    "kit": "ken-racing",
    "name": "radar-equipment",
    "hash": "2848af3ecf",
-   "kind": "infra-utility-antenna",
+   "kind": "infra-publicutility-antenna",
    "size": "m",
    "wdh": [
     0.869,
@@ -238035,7 +238035,7 @@
    "collection": "ken-city",
    "name": "light-curved-cross",
    "hash": "9715ff3043",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.88,
@@ -238080,7 +238080,7 @@
    "collection": "ken-city",
    "name": "light-curved-double",
    "hash": "fa1e17b10f",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.88,
@@ -238126,7 +238126,7 @@
    "collection": "ken-city",
    "name": "light-curved",
    "hash": "734a35e284",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.495,
@@ -238172,7 +238172,7 @@
    "collection": "ken-city",
    "name": "light-square-cross",
    "hash": "46e0a45f2f",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.935,
@@ -238217,7 +238217,7 @@
    "collection": "ken-city",
    "name": "light-square-double",
    "hash": "93dcecc3f3",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.935,
@@ -238270,7 +238270,7 @@
    "collection": "ken-city",
    "name": "light-square",
    "hash": "67b00d2011",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.523,
@@ -243393,7 +243393,7 @@
    "kit": "ken-space",
    "name": "desk-computer-corner",
    "hash": "9875f92391",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     1.053,
@@ -243437,7 +243437,7 @@
    "kit": "ken-space",
    "name": "desk-computer-screen",
    "hash": "b94da0b4e8",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.737,
@@ -243483,7 +243483,7 @@
    "kit": "ken-space",
    "name": "desk-computer",
    "hash": "e102eb90e7",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.737,
@@ -243994,7 +243994,7 @@
    "kit": "ken-space",
    "name": "machine-barrel-large",
    "hash": "2c52002f74",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "m",
    "wdh": [
     1.059,
@@ -244043,7 +244043,7 @@
    "kit": "ken-space",
    "name": "machine-barrel",
    "hash": "ddaee450b6",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "m",
    "wdh": [
     0.908,
@@ -244090,7 +244090,7 @@
    "kit": "ken-space",
    "name": "machine-generator-large",
    "hash": "18c43f58a3",
-   "kind": "infra-utility-generator",
+   "kind": "infra-publicutility-generator",
    "size": "l",
    "wdh": [
     1.404,
@@ -244139,7 +244139,7 @@
    "kit": "ken-space",
    "name": "machine-generator",
    "hash": "c1c1168de6",
-   "kind": "infra-utility-generator",
+   "kind": "infra-publicutility-generator",
    "size": "m",
    "wdh": [
     0.983,
@@ -245649,7 +245649,7 @@
    "kit": "ken-space",
    "name": "satellite-dish-detailed",
    "hash": "ad1fe47abe",
-   "kind": "infra-utility-antenna",
+   "kind": "infra-publicutility-antenna",
    "size": "m",
    "wdh": [
     0.983,
@@ -245701,7 +245701,7 @@
    "kit": "ken-space",
    "name": "satellite-dish-large",
    "hash": "abe9a939ec",
-   "kind": "infra-utility-antenna",
+   "kind": "infra-publicutility-antenna",
    "size": "m",
    "wdh": [
     1.192,
@@ -245750,7 +245750,7 @@
    "kit": "ken-space",
    "name": "satellite-dish",
    "hash": "3adb68a530",
-   "kind": "infra-utility-antenna",
+   "kind": "infra-publicutility-antenna",
    "size": "m",
    "wdh": [
     0.966,
@@ -247259,7 +247259,7 @@
    "kit": "ken-station",
    "name": "computer-screen",
    "hash": "3c7d7fd7a0",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.8,
@@ -247311,7 +247311,7 @@
    "kit": "ken-station",
    "name": "computer-system",
    "hash": "3676ba6b13",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.9,
@@ -247363,7 +247363,7 @@
    "kit": "ken-station",
    "name": "computer-wide",
    "hash": "b082e31959",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.8,
@@ -247415,7 +247415,7 @@
    "kit": "ken-station",
    "name": "computer",
    "hash": "e675b18d46",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.4,
@@ -247466,7 +247466,7 @@
    "kit": "ken-station",
    "name": "display-wall-wide",
    "hash": "7b66ec7934",
-   "kind": "device-electronics-screen",
+   "kind": "device-consumerelectronics-screen",
    "size": "m",
    "wdh": [
     0.6,
@@ -247515,7 +247515,7 @@
    "kit": "ken-station",
    "name": "display-wall",
    "hash": "8ef6e44d0c",
-   "kind": "device-electronics-screen",
+   "kind": "device-consumerelectronics-screen",
    "size": "s",
    "wdh": [
     0.4,
@@ -248727,7 +248727,7 @@
    "kit": "ken-station",
    "name": "table-display-planet",
    "hash": "05463d60fc",
-   "kind": "device-electronics-screen",
+   "kind": "device-consumerelectronics-screen",
    "size": "m",
    "wdh": [
     0.5,
@@ -248783,7 +248783,7 @@
    "kit": "ken-station",
    "name": "table-display-small",
    "hash": "715c81e620",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.629,
@@ -248837,7 +248837,7 @@
    "kit": "ken-station",
    "name": "table-display",
    "hash": "309428d022",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.928,
@@ -255606,7 +255606,7 @@
    "collection": "ken-village",
    "name": "lantern",
    "hash": "fc896c43fc",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.167,
@@ -269406,7 +269406,7 @@
    "kit": "lpa-construction",
    "name": "drill",
    "hash": "d21071f5a1",
-   "kind": "device-electronics",
+   "kind": "device-consumerelectronics",
    "size": "s",
    "wdh": [
     0.091,
@@ -269722,7 +269722,7 @@
    "kit": "lpa-construction",
    "name": "fuel-tank",
    "hash": "3e0ca4262c",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "m",
    "wdh": [
     0.66,
@@ -270580,7 +270580,7 @@
    "kit": "lpa-construction",
    "name": "portable-toilet-a",
    "hash": "d72af09585",
-   "kind": "infra-utility",
+   "kind": "infra-publicutility",
    "size": "m",
    "wdh": [
     0.56,
@@ -270625,7 +270625,7 @@
    "kit": "lpa-construction",
    "name": "portable-toilet-b",
    "hash": "8dd544a257",
-   "kind": "infra-utility",
+   "kind": "infra-publicutility",
    "size": "m",
    "wdh": [
     0.726,
@@ -270670,7 +270670,7 @@
    "kit": "lpa-construction",
    "name": "radio",
    "hash": "14e688670a",
-   "kind": "device-electronics-audio-radio-walkietalkie",
+   "kind": "device-consumerelectronics-audio-radio-walkietalkie",
    "size": "s",
    "wdh": [
     0.091,
@@ -271619,7 +271619,7 @@
    "kit": "lpa-construction",
    "name": "work-light-a",
    "hash": "f0e22a2916",
-   "kind": "light-work",
+   "kind": "lighting-work",
    "size": "s",
    "wdh": [
     0.308,
@@ -271665,7 +271665,7 @@
    "kit": "lpa-construction",
    "name": "work-light-b",
    "hash": "b712f80d59",
-   "kind": "light-work",
+   "kind": "lighting-work",
    "size": "s",
    "wdh": [
     0.375,
@@ -273411,7 +273411,7 @@
    "kit": "lpa-home",
    "name": "blender",
    "hash": "70f6aedfe0",
-   "kind": "device-appliance-kitchen-blender",
+   "kind": "device-householdappliance-kitchen-blender",
    "size": "s",
    "wdh": [
     0.181,
@@ -273850,7 +273850,7 @@
    "kit": "lpa-home",
    "name": "ceiling-fan",
    "hash": "7c467a7f82",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "m",
    "wdh": [
     0.712,
@@ -273892,7 +273892,7 @@
     {
      "level": "error",
      "check": "mat",
-     "text": "metal needs metal-steel or metal-gold or metal-copper, has metal-iron-mid (device-appliance-heating)"
+     "text": "metal needs metal-steel or metal-gold or metal-copper, has metal-iron-mid (device-householdappliance-heating)"
     }
    ]
   },
@@ -273900,7 +273900,7 @@
    "kit": "lpa-home",
    "name": "ceiling-light",
    "hash": "326b9a9e7b",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.252,
@@ -274086,7 +274086,7 @@
    "kit": "lpa-home",
    "name": "computer",
    "hash": "0d7f9f3a79",
-   "kind": "device-electronics-computer-tower",
+   "kind": "device-consumerelectronics-computer-tower",
    "size": "s",
    "wdh": [
     0.149,
@@ -274132,7 +274132,7 @@
    "kit": "lpa-home",
    "name": "console-c",
    "hash": "c42b82dcd4",
-   "kind": "device-electronics-console",
+   "kind": "device-consumerelectronics-console",
    "size": "s",
    "wdh": [
     0.136,
@@ -274175,7 +274175,7 @@
    "kit": "lpa-home",
    "name": "console-d",
    "hash": "72d2953a7a",
-   "kind": "device-electronics-console",
+   "kind": "device-consumerelectronics-console",
    "size": "s",
    "wdh": [
     0.207,
@@ -274346,7 +274346,7 @@
    "kit": "lpa-home",
    "name": "dishwasher",
    "hash": "59be04b58d",
-   "kind": "device-appliance",
+   "kind": "device-householdappliance",
    "size": "s",
    "wdh": [
     0.369,
@@ -274453,7 +274453,7 @@
    "kit": "lpa-home",
    "name": "fan",
    "hash": "19bb571369",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "s",
    "wdh": [
     0.307,
@@ -274507,7 +274507,7 @@
     {
      "level": "error",
      "check": "mat",
-     "text": "metal needs metal-steel or metal-gold or metal-copper, has metal-iron-mid (device-appliance-heating)"
+     "text": "metal needs metal-steel or metal-gold or metal-copper, has metal-iron-mid (device-householdappliance-heating)"
     },
     {
      "level": "warning",
@@ -274520,7 +274520,7 @@
    "kit": "lpa-home",
    "name": "floor-lamp-a",
    "hash": "71b5279944",
-   "kind": "light-floor",
+   "kind": "lighting-floor",
    "size": "m",
    "wdh": [
     0.35,
@@ -274567,7 +274567,7 @@
    "kit": "lpa-home",
    "name": "floor-lamp-b",
    "hash": "57a2b025e3",
-   "kind": "light-floor",
+   "kind": "lighting-floor",
    "size": "m",
    "wdh": [
     0.375,
@@ -274612,7 +274612,7 @@
    "kit": "lpa-home",
    "name": "fridge-a",
    "hash": "c3391757ab",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.554,
@@ -274664,7 +274664,7 @@
    "kit": "lpa-home",
    "name": "fridge-b",
    "hash": "680ae1bcc0",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.444,
@@ -274890,7 +274890,7 @@
    "kit": "lpa-home",
    "name": "keyboard",
    "hash": "b9e43d5207",
-   "kind": "device-electronics-computer-keyboard",
+   "kind": "device-consumerelectronics-computer-keyboard",
    "size": "s",
    "wdh": [
     0.3,
@@ -275054,7 +275054,7 @@
    "kit": "lpa-home",
    "name": "laptop",
    "hash": "88f201809e",
-   "kind": "device-electronics-computer",
+   "kind": "device-consumerelectronics-computer",
    "size": "s",
    "wdh": [
     0.401,
@@ -275138,7 +275138,7 @@
    "kit": "lpa-home",
    "name": "microwave",
    "hash": "26bac1e01e",
-   "kind": "device-appliance-microwave",
+   "kind": "device-householdappliance-microwave",
    "size": "s",
    "wdh": [
     0.349,
@@ -275279,7 +275279,7 @@
    "kit": "lpa-home",
    "name": "monitor",
    "hash": "89e6f68f39",
-   "kind": "device-electronics-screen-monitor",
+   "kind": "device-consumerelectronics-screen-monitor",
    "size": "s",
    "wdh": [
     0.35,
@@ -275452,7 +275452,7 @@
    "kit": "lpa-home",
    "name": "phone",
    "hash": "04067ea164",
-   "kind": "device-electronics-audio-phone",
+   "kind": "device-consumerelectronics-audio-phone",
    "size": "s",
    "wdh": [
     0.132,
@@ -275587,7 +275587,7 @@
    "kit": "lpa-home",
    "name": "radiator-a",
    "hash": "aefbaa9b8e",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "m",
    "wdh": [
     0.725,
@@ -275630,7 +275630,7 @@
    "kit": "lpa-home",
    "name": "radiator-b",
    "hash": "9f990899f1",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "s",
    "wdh": [
     0.395,
@@ -276051,7 +276051,7 @@
    "kit": "lpa-home",
    "name": "speaker",
    "hash": "b59dbeda41",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "s",
    "wdh": [
     0.16,
@@ -276138,7 +276138,7 @@
    "kit": "lpa-home",
    "name": "stove",
    "hash": "2adca9d428",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.557,
@@ -276289,7 +276289,7 @@
    "kit": "lpa-home",
    "name": "table-lamp",
    "hash": "0e8e7d5e28",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.159,
@@ -276466,7 +276466,7 @@
    "kit": "lpa-home",
    "name": "tablet",
    "hash": "38fef90ba8",
-   "kind": "device-electronics-audio-phone",
+   "kind": "device-consumerelectronics-audio-phone",
    "size": "s",
    "wdh": [
     0.242,
@@ -276512,7 +276512,7 @@
    "kit": "lpa-home",
    "name": "toaster",
    "hash": "6d427a8651",
-   "kind": "device-appliance-kitchen-toaster",
+   "kind": "device-householdappliance-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.118,
@@ -276737,7 +276737,7 @@
    "kit": "lpa-home",
    "name": "tv-a",
    "hash": "edcf55c326",
-   "kind": "device-electronics-screen-tv",
+   "kind": "device-consumerelectronics-screen-tv",
    "size": "s",
    "wdh": [
     0.379,
@@ -276781,7 +276781,7 @@
    "kit": "lpa-home",
    "name": "tv-b",
    "hash": "211529a740",
-   "kind": "device-electronics-screen-tv",
+   "kind": "device-consumerelectronics-screen-tv",
    "size": "m",
    "wdh": [
     0.554,
@@ -276908,7 +276908,7 @@
    "kit": "lpa-home",
    "name": "wall-light",
    "hash": "ee451cf6ab",
-   "kind": "light-wall",
+   "kind": "lighting-wall",
    "size": "s",
    "wdh": [
     0.374,
@@ -277122,7 +277122,7 @@
    "kit": "lpa-home",
    "name": "washing-machine",
    "hash": "597ebc5f72",
-   "kind": "device-appliance-laundry",
+   "kind": "device-householdappliance-laundry",
    "size": "s",
    "wdh": [
     0.348,
@@ -277660,7 +277660,7 @@
    "kit": "lpa-tools",
    "name": "torch",
    "hash": "07d7511fac",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.065,
@@ -279110,7 +279110,7 @@
    "kit": "lpa-weapons",
    "name": "mandolin",
    "hash": "201da8ca7f",
-   "kind": "instrument-music-string",
+   "kind": "instrument-musical-string",
    "size": "s",
    "wdh": [
     0.151,
@@ -283731,7 +283731,7 @@
    "kit": "lpa-west",
    "name": "lantern",
    "hash": "74e1f63489",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.153,
@@ -285442,7 +285442,7 @@
    "kit": "lpa-west",
    "name": "table-b",
    "hash": "f2c9e0ccdb",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "s",
    "wdh": [
     0.495,
@@ -286098,7 +286098,7 @@
    "kit": "lpa-west",
    "name": "water-tank",
    "hash": "fffa5e4bd9",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "m",
    "wdh": [
     0.735,
@@ -286270,7 +286270,7 @@
    "kit": "lpa-west",
    "name": "windmill",
    "hash": "5466c1fb14",
-   "kind": "infra-utility-turbine",
+   "kind": "infra-publicutility-turbine",
    "size": "l",
    "wdh": [
     0.855,
@@ -286898,7 +286898,7 @@
    "kit": "m3-base",
    "name": "acoustic-guitar",
    "hash": "2d4778fa99",
-   "kind": "instrument-music-string",
+   "kind": "instrument-musical-string",
    "size": "m",
    "wdh": [
     0.276,
@@ -287382,7 +287382,7 @@
    "kit": "m3-base",
    "name": "arcade-machine-01",
    "hash": "db52ab6348",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.369,
@@ -288345,7 +288345,7 @@
    "kit": "m3-base",
    "name": "bell-01",
    "hash": "9f143f2b8d",
-   "kind": "instrument-music-bell",
+   "kind": "instrument-musical-bell",
    "size": "s",
    "wdh": [
     0.207,
@@ -290014,7 +290014,7 @@
    "kit": "m3-base",
    "name": "candle-flame-02",
    "hash": "dad30c75e2",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.034,
@@ -290053,7 +290053,7 @@
    "kit": "m3-base",
    "name": "candle-holder-01",
    "hash": "bd892f9374",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.12,
@@ -290100,7 +290100,7 @@
    "kit": "m3-base",
    "name": "candle-holder-02",
    "hash": "b2b5e88f07",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.243,
@@ -290154,7 +290154,7 @@
    "kit": "m3-base",
    "name": "candle-holder-03",
    "hash": "347fa0210a",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.131,
@@ -290194,7 +290194,7 @@
    "kit": "m3-base",
    "name": "candle-holder-04",
    "hash": "1c7d36cc0b",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.133,
@@ -290815,7 +290815,7 @@
    "kit": "m3-base",
    "name": "cartoon-controller",
    "hash": "205b228a18",
-   "kind": "device-electronics-console",
+   "kind": "device-consumerelectronics-console",
    "size": "s",
    "wdh": [
     0.144,
@@ -290982,7 +290982,7 @@
    "kit": "m3-base",
    "name": "cast-iron-grate",
    "hash": "7ca0f464b5",
-   "kind": "light-brazier",
+   "kind": "lighting-brazier",
    "size": "m",
    "wdh": [
     0.6,
@@ -291023,7 +291023,7 @@
    "kit": "m3-base",
    "name": "cast-iron-log-burner",
    "hash": "53f648801d",
-   "kind": "device-appliance-woodstove",
+   "kind": "device-householdappliance-woodstove",
    "size": "s",
    "wdh": [
     0.258,
@@ -291065,7 +291065,7 @@
    "kit": "m3-base",
    "name": "cast-iron-stove-door",
    "hash": "463829af13",
-   "kind": "device-appliance-woodstove",
+   "kind": "device-householdappliance-woodstove",
    "size": "m",
    "wdh": [
     0.582,
@@ -291167,7 +291167,7 @@
    "kit": "m3-base",
    "name": "cd",
    "hash": "ab08c097d9",
-   "kind": "device-electronics-media",
+   "kind": "device-consumerelectronics-media",
    "size": "s",
    "wdh": [
     0.19,
@@ -293161,7 +293161,7 @@
    "kit": "m3-base",
    "name": "computer-keyboard",
    "hash": "6e680be343",
-   "kind": "device-electronics-computer-keyboard",
+   "kind": "device-consumerelectronics-computer-keyboard",
    "size": "s",
    "wdh": [
     0.362,
@@ -293225,7 +293225,7 @@
    "kit": "m3-base",
    "name": "computer-mouse-01",
    "hash": "195bfc12d2",
-   "kind": "device-electronics-computer-keyboard",
+   "kind": "device-consumerelectronics-computer-keyboard",
    "size": "s",
    "wdh": [
     0.094,
@@ -293274,7 +293274,7 @@
    "kit": "m3-base",
    "name": "computer-screen",
    "hash": "240802c118",
-   "kind": "device-electronics-screen-monitor",
+   "kind": "device-consumerelectronics-screen-monitor",
    "size": "s",
    "wdh": [
     0.351,
@@ -293324,7 +293324,7 @@
    "kit": "m3-base",
    "name": "computer-speaker",
    "hash": "9fc13dbe88",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "s",
    "wdh": [
     0.141,
@@ -294002,7 +294002,7 @@
    "kit": "m3-base",
    "name": "crt-monitor",
    "hash": "8d87004e1e",
-   "kind": "device-electronics-screen-monitor",
+   "kind": "device-consumerelectronics-screen-monitor",
    "size": "s",
    "wdh": [
     0.308,
@@ -294482,7 +294482,7 @@
    "kit": "m3-base",
    "name": "d6-dice",
    "hash": "bb2f3950c7",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "s",
    "wdh": [
     0.051,
@@ -294526,7 +294526,7 @@
    "kit": "m3-base",
    "name": "d6-rounded-dice",
    "hash": "fb7e1c1e38",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "s",
    "wdh": [
     0.051,
@@ -295168,7 +295168,7 @@
    "kit": "m3-base",
    "name": "desk-lamp",
    "hash": "fc09153d80",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.145,
@@ -295381,7 +295381,7 @@
    "kit": "m3-base",
    "name": "dish-antenna-01",
    "hash": "afbcca3d94",
-   "kind": "infra-utility-antenna",
+   "kind": "infra-publicutility-antenna",
    "size": "m",
    "wdh": [
     0.69,
@@ -295480,7 +295480,7 @@
    "kit": "m3-base",
    "name": "display-table-01",
    "hash": "9e7183322b",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.613,
@@ -295564,7 +295564,7 @@
    "kit": "m3-base",
    "name": "display-table-04",
    "hash": "648722831f",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.587,
@@ -296587,7 +296587,7 @@
    "kit": "m3-base",
    "name": "electric-guitar",
    "hash": "bac49081d1",
-   "kind": "instrument-music-string",
+   "kind": "instrument-musical-string",
    "size": "m",
    "wdh": [
     0.205,
@@ -297317,7 +297317,7 @@
    "kit": "m3-base",
    "name": "fire-alarm-bell",
    "hash": "211e318f9c",
-   "kind": "instrument-music-bell",
+   "kind": "instrument-musical-bell",
    "size": "s",
    "wdh": [
     0.31,
@@ -298254,7 +298254,7 @@
    "kit": "m3-base",
    "name": "fluorescent-light-fitting",
    "hash": "904f1449d3",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.331,
@@ -299007,7 +299007,7 @@
    "kit": "m3-base",
    "name": "game-cartridge-01",
    "hash": "af84585e63",
-   "kind": "device-electronics-media",
+   "kind": "device-consumerelectronics-media",
    "size": "s",
    "wdh": [
     0.174,
@@ -299147,7 +299147,7 @@
    "kit": "m3-base",
    "name": "garden-fire-pit",
    "hash": "893ffc199b",
-   "kind": "light-brazier",
+   "kind": "lighting-brazier",
    "size": "m",
    "wdh": [
     0.494,
@@ -299860,7 +299860,7 @@
    "kit": "m3-base",
    "name": "glockenspiel",
    "hash": "2529c4fb18",
-   "kind": "instrument-music",
+   "kind": "instrument-musical",
    "size": "s",
    "wdh": [
     0.367,
@@ -301248,7 +301248,7 @@
    "kit": "m3-base",
    "name": "hand-bell",
    "hash": "9f07414e29",
-   "kind": "instrument-music-bell",
+   "kind": "instrument-musical-bell",
    "size": "s",
    "wdh": [
     0.163,
@@ -302092,7 +302092,7 @@
    "kit": "m3-base",
    "name": "honk-honk-horn",
    "hash": "74495fdf1a",
-   "kind": "instrument-music-horn",
+   "kind": "instrument-musical-horn",
    "size": "s",
    "wdh": [
     0.353,
@@ -302135,7 +302135,7 @@
    "kit": "m3-base",
    "name": "horn",
    "hash": "112dac1bc5",
-   "kind": "instrument-music-horn",
+   "kind": "instrument-musical-horn",
    "size": "s",
    "wdh": [
     0.446,
@@ -302639,7 +302639,7 @@
    "kit": "m3-base",
    "name": "iron-brazier-01",
    "hash": "dd667102b5",
-   "kind": "light-brazier",
+   "kind": "lighting-brazier",
    "size": "s",
    "wdh": [
     0.39,
@@ -302680,7 +302680,7 @@
    "kit": "m3-base",
    "name": "iron-brazier-02",
    "hash": "bb2d7e27fd",
-   "kind": "light-brazier",
+   "kind": "lighting-brazier",
    "size": "s",
    "wdh": [
     0.27,
@@ -302740,7 +302740,7 @@
    "kit": "m3-base",
    "name": "iron-brazier-03",
    "hash": "584606871b",
-   "kind": "light-brazier",
+   "kind": "lighting-brazier",
    "size": "s",
    "wdh": [
     0.209,
@@ -302781,7 +302781,7 @@
    "kit": "m3-base",
    "name": "iron-chandelier",
    "hash": "dd187636ee",
-   "kind": "light-ceiling-chandelier",
+   "kind": "lighting-ceiling-chandelier",
    "size": "s",
    "wdh": [
     0.38,
@@ -302836,7 +302836,7 @@
    "kit": "m3-base",
    "name": "iron-flambeaux-01",
    "hash": "2fb319ad44",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.095,
@@ -302875,7 +302875,7 @@
    "kit": "m3-base",
    "name": "iron-wall-light",
    "hash": "8197b6025f",
-   "kind": "light-wall",
+   "kind": "lighting-wall",
    "size": "s",
    "wdh": [
     0.137,
@@ -302922,7 +302922,7 @@
    "kit": "m3-base",
    "name": "japanese-stone-lantern-01",
    "hash": "450b69e4cb",
-   "kind": "light-stonelantern",
+   "kind": "lighting-stonelantern",
    "size": "m",
    "wdh": [
     0.206,
@@ -302963,7 +302963,7 @@
    "kit": "m3-base",
    "name": "japanese-stone-lantern-02",
    "hash": "5e3a572145",
-   "kind": "light-stonelantern",
+   "kind": "lighting-stonelantern",
    "size": "m",
    "wdh": [
     0.395,
@@ -306120,7 +306120,7 @@
    "kit": "m3-base",
    "name": "lamp-post-01",
    "hash": "8aba999465",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.2,
@@ -306564,7 +306564,7 @@
    "kit": "m3-base",
    "name": "lightbulb",
    "hash": "e0f69ce02d",
-   "kind": "light",
+   "kind": "lighting",
    "size": "s",
    "wdh": [
     0.118,
@@ -306605,7 +306605,7 @@
    "kit": "m3-base",
    "name": "lighter-01",
    "hash": "ef15ed71cc",
-   "kind": "device-electronics",
+   "kind": "device-consumerelectronics",
    "size": "s",
    "wdh": [
     0.037,
@@ -307753,7 +307753,7 @@
    "kit": "m3-base",
    "name": "microwave",
    "hash": "c9fdbdbb11",
-   "kind": "device-appliance-microwave",
+   "kind": "device-householdappliance-microwave",
    "size": "s",
    "wdh": [
     0.25,
@@ -309833,7 +309833,7 @@
    "kit": "m3-base",
    "name": "outdoor-wall-light-01",
    "hash": "eb525a3148",
-   "kind": "light-wall",
+   "kind": "lighting-wall",
    "size": "s",
    "wdh": [
     0.36,
@@ -309895,7 +309895,7 @@
    "kit": "m3-base",
    "name": "outdoor-wall-light",
    "hash": "fa4c3f6fe2",
-   "kind": "light-wall",
+   "kind": "lighting-wall",
    "size": "s",
    "wdh": [
     0.36,
@@ -312008,7 +312008,7 @@
    "kit": "m3-base",
    "name": "piano",
    "hash": "5c6bfac2fc",
-   "kind": "instrument-music",
+   "kind": "instrument-musical",
    "size": "m",
    "wdh": [
     0.762,
@@ -313924,7 +313924,7 @@
    "kit": "m3-base",
    "name": "retro-computer",
    "hash": "404c670e96",
-   "kind": "device-electronics-computer",
+   "kind": "device-consumerelectronics-computer",
    "size": "s",
    "wdh": [
     0.274,
@@ -313969,7 +313969,7 @@
    "kit": "m3-base",
    "name": "retro-tv",
    "hash": "84be825b9b",
-   "kind": "device-electronics-screen-tv",
+   "kind": "device-consumerelectronics-screen-tv",
    "size": "m",
    "wdh": [
     0.5,
@@ -314718,7 +314718,7 @@
    "kit": "m3-base",
    "name": "roman-brazier",
    "hash": "037f5b087e",
-   "kind": "light-brazier",
+   "kind": "lighting-brazier",
    "size": "s",
    "wdh": [
     0.195,
@@ -317062,7 +317062,7 @@
    "kit": "m3-base",
    "name": "service-bell",
    "hash": "83b0c002ad",
-   "kind": "instrument-music-bell",
+   "kind": "instrument-musical-bell",
    "size": "s",
    "wdh": [
     0.211,
@@ -318274,7 +318274,7 @@
    "kit": "m3-base",
    "name": "smoke-detector",
    "hash": "66b309447b",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "s",
    "wdh": [
     0.233,
@@ -321581,7 +321581,7 @@
    "kit": "m3-base",
    "name": "tealight",
    "hash": "ff764208d6",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.177,
@@ -321890,7 +321890,7 @@
    "kit": "m3-base",
    "name": "toaster",
    "hash": "edfccdcbee",
-   "kind": "device-appliance-kitchen-toaster",
+   "kind": "device-householdappliance-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.225,
@@ -322951,7 +322951,7 @@
    "kit": "m3-base",
    "name": "usb-stick",
    "hash": "db4f98d7f0",
-   "kind": "device-electronics-media",
+   "kind": "device-consumerelectronics-media",
    "size": "s",
    "wdh": [
     0.049,
@@ -323226,7 +323226,7 @@
    "kit": "m3-base",
    "name": "vintage-horn",
    "hash": "d84828fecf",
-   "kind": "instrument-music-horn",
+   "kind": "instrument-musical-horn",
    "size": "s",
    "wdh": [
     0.404,
@@ -323272,7 +323272,7 @@
    "kit": "m3-base",
    "name": "vintage-phone",
    "hash": "0ca82f2162",
-   "kind": "device-electronics-audio-phone",
+   "kind": "device-consumerelectronics-audio-phone",
    "size": "s",
    "wdh": [
     0.235,
@@ -323321,7 +323321,7 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 11749 over max 10000 (device-electronics-audio)"
+     "text": "tpu 11749 over max 10000 (device-consumerelectronics-audio)"
     }
    ]
   },
@@ -323378,7 +323378,7 @@
    "kit": "m3-base",
    "name": "vinyl",
    "hash": "8280253c93",
-   "kind": "device-electronics-media",
+   "kind": "device-consumerelectronics-media",
    "size": "s",
    "wdh": [
     0.305,
@@ -323531,7 +323531,7 @@
    "kit": "m3-base",
    "name": "walkie-talkie",
    "hash": "ee71908892",
-   "kind": "device-electronics-audio-radio-walkietalkie",
+   "kind": "device-consumerelectronics-audio-radio-walkietalkie",
    "size": "s",
    "wdh": [
     0.098,
@@ -334908,7 +334908,7 @@
    "kit": "pm-store",
    "name": "bell",
    "hash": "0d12f2c689",
-   "kind": "instrument-music-bell",
+   "kind": "instrument-musical-bell",
    "size": "s",
    "wdh": [
     0.2,
@@ -334952,7 +334952,7 @@
    "kit": "pm-store",
    "name": "candle",
    "hash": "a3e3eaa7cc",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.154,
@@ -335038,7 +335038,7 @@
    "kit": "pm-store",
    "name": "dj-booth",
    "hash": "3f78b8a6fc",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.768,
@@ -335392,7 +335392,7 @@
    "kit": "pm-store",
    "name": "lantern-standing",
    "hash": "ecb47e6aa7",
-   "kind": "light-stonelantern",
+   "kind": "lighting-stonelantern",
    "size": "m",
    "wdh": [
     0.453,
@@ -336033,7 +336033,7 @@
    "kit": "pm-store",
    "name": "stage-light",
    "hash": "75415c1ebd",
-   "kind": "light-spot",
+   "kind": "lighting-spot",
    "size": "s",
    "wdh": [
     0.338,
@@ -338119,7 +338119,7 @@
    "kit": "props",
    "name": "candle-a",
    "hash": "8fe448ae8c",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.08,
@@ -338163,7 +338163,7 @@
    "kit": "props",
    "name": "candle-b",
    "hash": "83e906ef68",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.076,
@@ -338206,7 +338206,7 @@
    "kit": "props",
    "name": "candle-c",
    "hash": "101e9a558a",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.087,
@@ -340725,7 +340725,7 @@
    "kit": "quat-apocalypse",
    "name": "fire-hydrant",
    "hash": "cc128da379",
-   "kind": "infra-utility-hydrant",
+   "kind": "infra-publicutility-hydrant",
    "size": "s",
    "wdh": [
     0.256,
@@ -340766,7 +340766,7 @@
    "kit": "quat-apocalypse",
    "name": "guitar",
    "hash": "343c980f83",
-   "kind": "instrument-music-string",
+   "kind": "instrument-musical-string",
    "size": "m",
    "wdh": [
     0.227,
@@ -341320,7 +341320,7 @@
    "kit": "quat-apocalypse",
    "name": "street-light",
    "hash": "3deaffb832",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.087,
@@ -342048,7 +342048,7 @@
    "kit": "quat-apocalypse",
    "name": "water-tower",
    "hash": "d351d4f54a",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "l",
    "wdh": [
     1.02,
@@ -343337,7 +343337,7 @@
    "kit": "quat-cyberpunk",
    "name": "ac-stacked",
    "hash": "d670e2109a",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "m",
    "wdh": [
     0.345,
@@ -343384,7 +343384,7 @@
    "kit": "quat-cyberpunk",
    "name": "air-conditioner-double",
    "hash": "d137ec2a77",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "m",
    "wdh": [
     0.622,
@@ -343431,7 +343431,7 @@
    "kit": "quat-cyberpunk",
    "name": "air-conditioner",
    "hash": "e6c101a5d4",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "s",
    "wdh": [
     0.404,
@@ -343479,7 +343479,7 @@
    "kit": "quat-cyberpunk",
    "name": "antenna-dish",
    "hash": "56777a1582",
-   "kind": "infra-utility-antenna",
+   "kind": "infra-publicutility-antenna",
    "size": "m",
    "wdh": [
     0.609,
@@ -343746,7 +343746,7 @@
    "kit": "quat-cyberpunk",
    "name": "computer-large",
    "hash": "1aae30eb1a",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.674,
@@ -343805,7 +343805,7 @@
    "kit": "quat-cyberpunk",
    "name": "computer",
    "hash": "ec2e94d03c",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.329,
@@ -343958,7 +343958,7 @@
    "kit": "quat-cyberpunk",
    "name": "light-square",
    "hash": "fa17bcf1e3",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.19,
@@ -344919,7 +344919,7 @@
    "kit": "quat-cyberpunk",
    "name": "streetlight-double",
    "hash": "4459d9c693",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.892,
@@ -344964,7 +344964,7 @@
    "kit": "quat-cyberpunk",
    "name": "streetlight",
    "hash": "9b6e2f84eb",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.142,
@@ -345348,7 +345348,7 @@
    "kit": "quat-cyberpunk",
    "name": "tv-b",
    "hash": "d6f38ec2b5",
-   "kind": "device-electronics-screen-tv",
+   "kind": "device-consumerelectronics-screen-tv",
    "size": "m",
    "wdh": [
     0.632,
@@ -345394,7 +345394,7 @@
    "kit": "quat-cyberpunk",
    "name": "tv-tower",
    "hash": "c3195766b3",
-   "kind": "device-electronics-screen-tv",
+   "kind": "device-consumerelectronics-screen-tv",
    "size": "m",
    "wdh": [
     0.391,
@@ -345441,7 +345441,7 @@
    "kit": "quat-cyberpunk",
    "name": "tv",
    "hash": "ce3fa1a4b5",
-   "kind": "device-electronics-screen-tv",
+   "kind": "device-consumerelectronics-screen-tv",
    "size": "m",
    "wdh": [
     0.43,
@@ -348689,7 +348689,7 @@
    "kit": "quat-essentials",
    "name": "satellite-dish",
    "hash": "ec9994febf",
-   "kind": "infra-utility-antenna",
+   "kind": "infra-publicutility-antenna",
    "size": "m",
    "wdh": [
     0.38,
@@ -357059,7 +357059,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-cluster-a",
    "hash": "5f113deb93",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.291,
@@ -357105,7 +357105,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-cluster-b",
    "hash": "9cf3994335",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.26,
@@ -357152,7 +357152,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-cube-frame",
    "hash": "d176aed0fd",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.259,
@@ -357200,7 +357200,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-cube",
    "hash": "b5a4323ec1",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.258,
@@ -357248,7 +357248,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-dome",
    "hash": "3b7c113c67",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.187,
@@ -357294,7 +357294,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-icosahedron-triple",
    "hash": "84cb933dd1",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.399,
@@ -357341,7 +357341,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-icosahedron",
    "hash": "154cff32ab",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.216,
@@ -357388,7 +357388,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-single",
    "hash": "6c14e43e56",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.107,
@@ -357434,7 +357434,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light",
    "hash": "537e5546bc",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.206,
@@ -357650,7 +357650,7 @@
    "kit": "quat-interior",
    "name": "chandelier",
    "hash": "2fa6ddd20e",
-   "kind": "light-ceiling-chandelier",
+   "kind": "lighting-ceiling-chandelier",
    "size": "s",
    "wdh": [
     0.355,
@@ -358260,7 +358260,7 @@
    "kit": "quat-interior",
    "name": "desk-lamp",
    "hash": "a1861267c6",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.101,
@@ -358782,7 +358782,7 @@
    "kit": "quat-interior",
    "name": "floor-lamp-slim",
    "hash": "cd5da34d71",
-   "kind": "light-floor",
+   "kind": "lighting-floor",
    "size": "m",
    "wdh": [
     0.143,
@@ -358827,7 +358827,7 @@
    "kit": "quat-interior",
    "name": "floor-lamp-stand",
    "hash": "517df37213",
-   "kind": "light-floor",
+   "kind": "lighting-floor",
    "size": "m",
    "wdh": [
     0.194,
@@ -358871,7 +358871,7 @@
    "kit": "quat-interior",
    "name": "floor-lamp",
    "hash": "eed50fb7ab",
-   "kind": "light-floor",
+   "kind": "lighting-floor",
    "size": "m",
    "wdh": [
     0.222,
@@ -358955,7 +358955,7 @@
    "kit": "quat-interior",
    "name": "fridge",
    "hash": "01ab6fe087",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.475,
@@ -359479,7 +359479,7 @@
    "kit": "quat-interior",
    "name": "kitchen-stove",
    "hash": "68aa969055",
-   "kind": "device-appliance-oven",
+   "kind": "device-householdappliance-oven",
    "size": "m",
    "wdh": [
     0.383,
@@ -359839,7 +359839,7 @@
    "kit": "quat-interior",
    "name": "oven",
    "hash": "e176b44765",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "s",
    "wdh": [
     0.428,
@@ -360407,7 +360407,7 @@
    "kit": "quat-interior",
    "name": "table-lamp-a",
    "hash": "bbbdd31c07",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.108,
@@ -360452,7 +360452,7 @@
    "kit": "quat-interior",
    "name": "table-lamp-b",
    "hash": "91fd128442",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.115,
@@ -360497,7 +360497,7 @@
    "kit": "quat-interior",
    "name": "table-lamp-c",
    "hash": "fa32fabc6e",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.136,
@@ -361043,7 +361043,7 @@
    "kit": "quat-interior",
    "name": "washing-machine",
    "hash": "58e3dccfb7",
-   "kind": "device-appliance-laundry",
+   "kind": "device-householdappliance-laundry",
    "size": "s",
    "wdh": [
     0.436,
@@ -361639,7 +361639,7 @@
    "collection": "quat-medieval",
    "name": "bell",
    "hash": "6a2b6512c1",
-   "kind": "instrument-music-bell",
+   "kind": "instrument-musical-bell",
    "size": "m",
    "wdh": [
     0.69,
@@ -363895,7 +363895,7 @@
    "kit": "quat-megakit",
    "name": "computer",
    "hash": "c48f4cf3e9",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.335,
@@ -364381,7 +364381,7 @@
    "kit": "quat-megakit",
    "name": "fan-small",
    "hash": "db173e7400",
-   "kind": "device-appliance-heating",
+   "kind": "device-householdappliance-heating",
    "size": "m",
    "wdh": [
     0.755,
@@ -364443,7 +364443,7 @@
    "kit": "quat-megakit",
    "name": "light-floor",
    "hash": "3c2aad05ab",
-   "kind": "light-work",
+   "kind": "lighting-work",
    "size": "m",
    "wdh": [
     0.603,
@@ -364489,7 +364489,7 @@
    "kit": "quat-megakit",
    "name": "light-small",
    "hash": "da676c65ce",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.388,
@@ -364539,7 +364539,7 @@
    "kit": "quat-megakit",
    "name": "light-wide",
    "hash": "cb076eb745",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "m",
    "wdh": [
     0.595,
@@ -364588,7 +364588,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.595 over max 0.4 (light-ceiling)"
+     "text": "longest 0.595 over max 0.4 (lighting-ceiling)"
     }
    ]
   },
@@ -370752,7 +370752,7 @@
    "kit": "quat-pirate",
    "name": "lute",
    "hash": "e4a7efa798",
-   "kind": "instrument-music-string",
+   "kind": "instrument-musical-string",
    "size": "m",
    "wdh": [
     0.191,
@@ -373732,7 +373732,7 @@
    "kit": "quat-props",
    "name": "candelabra",
    "hash": "7e890728e4",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.31,
@@ -373789,7 +373789,7 @@
    "kit": "quat-props",
    "name": "candlestick",
    "hash": "04b522c85c",
-   "kind": "light-candle",
+   "kind": "lighting-candle",
    "size": "s",
    "wdh": [
     0.2,
@@ -374065,7 +374065,7 @@
    "kit": "quat-props",
    "name": "chandelier",
    "hash": "33afc488df",
-   "kind": "light-ceiling-chandelier",
+   "kind": "lighting-ceiling-chandelier",
    "size": "s",
    "wdh": [
     0.374,
@@ -374489,7 +374489,7 @@
    "kit": "quat-props",
    "name": "lantern-wall",
    "hash": "60f8c29782",
-   "kind": "light-wall",
+   "kind": "lighting-wall",
    "size": "s",
    "wdh": [
     0.199,
@@ -375635,7 +375635,7 @@
    "kit": "quat-props",
    "name": "torch-wall",
    "hash": "7e1faad3b5",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.163,
@@ -383746,7 +383746,7 @@
    "kit": "quat-scifi-mod",
    "name": "computer-small",
    "hash": "bfddaa7331",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.255,
@@ -383801,7 +383801,7 @@
    "kit": "quat-scifi-mod",
    "name": "computer",
    "hash": "9f0efb63dd",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.197,
@@ -386795,7 +386795,7 @@
    "kit": "quat-shoot",
    "name": "street-light",
    "hash": "241c705ac6",
-   "kind": "light-street",
+   "kind": "lighting-street",
    "size": "m",
    "wdh": [
     0.554,
@@ -387447,7 +387447,7 @@
    "kit": "quat-shoot",
    "name": "water-tank-floor",
    "hash": "ded2726318",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "l",
    "wdh": [
     0.641,
@@ -387493,7 +387493,7 @@
    "kit": "quat-shoot",
    "name": "water-tank",
    "hash": "cf184ae0db",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "m",
    "wdh": [
     0.59,
@@ -389373,7 +389373,7 @@
    "kit": "quat-space",
    "name": "roof-antenna",
    "hash": "53dcefa733",
-   "kind": "infra-utility-antenna",
+   "kind": "infra-publicutility-antenna",
    "size": "m",
    "wdh": [
     0.311,
@@ -389419,7 +389419,7 @@
    "kit": "quat-space",
    "name": "roof-radar",
    "hash": "eebacdb6ce",
-   "kind": "infra-utility-antenna",
+   "kind": "infra-publicutility-antenna",
    "size": "m",
    "wdh": [
     0.366,
@@ -389666,7 +389666,7 @@
    "kit": "quat-space",
    "name": "solar-panel-ground",
    "hash": "6f17381f59",
-   "kind": "infra-utility-solar",
+   "kind": "infra-publicutility-solar",
    "size": "m",
    "wdh": [
     0.72,
@@ -389711,7 +389711,7 @@
    "kit": "quat-space",
    "name": "solar-panel-structure",
    "hash": "e61cc74695",
-   "kind": "infra-utility-solar",
+   "kind": "infra-publicutility-solar",
    "size": "l",
    "wdh": [
     1.544,
@@ -389755,7 +389755,7 @@
    "kit": "quat-space",
    "name": "solar-panel",
    "hash": "bcaebdc377",
-   "kind": "infra-utility-solar",
+   "kind": "infra-publicutility-solar",
    "size": "l",
    "wdh": [
     1.509,
@@ -390817,7 +390817,7 @@
    "kit": "quat-survival",
    "name": "flashlight",
    "hash": "4262ec84da",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.098,
@@ -391149,7 +391149,7 @@
    "kit": "quat-survival",
    "name": "phone",
    "hash": "d704b4cfbf",
-   "kind": "device-electronics-audio-phone",
+   "kind": "device-consumerelectronics-audio-phone",
    "size": "s",
    "wdh": [
     0.124,
@@ -391318,7 +391318,7 @@
    "kit": "quat-survival",
    "name": "radio",
    "hash": "72392334cc",
-   "kind": "device-electronics-audio-radio",
+   "kind": "device-consumerelectronics-audio-radio",
    "size": "s",
    "wdh": [
     0.218,
@@ -391559,7 +391559,7 @@
    "kit": "quat-survival",
    "name": "torch",
    "hash": "6114c00883",
-   "kind": "light-torch",
+   "kind": "lighting-torch",
    "size": "s",
    "wdh": [
     0.088,
@@ -392797,7 +392797,7 @@
    "kit": "quat-sushi",
    "name": "drinks-fridge-anim",
    "hash": "902a159d79",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.491,
@@ -392860,7 +392860,7 @@
    "kit": "quat-sushi",
    "name": "drinks-fridge-glass",
    "hash": "f85e8f5867",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.491,
@@ -392915,7 +392915,7 @@
    "kit": "quat-sushi",
    "name": "drinks-fridge",
    "hash": "1a9232836a",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.491,
@@ -393387,7 +393387,7 @@
    "kit": "quat-sushi",
    "name": "fridge",
    "hash": "3df41e524f",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.501,
@@ -393863,7 +393863,7 @@
    "kit": "quat-sushi",
    "name": "oven",
    "hash": "76b9bf18bd",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "s",
    "wdh": [
     0.446,
@@ -401751,7 +401751,7 @@
    "kit": "rey-studio",
    "name": "mannequin",
    "hash": "903cfe4405",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.25,
@@ -402320,7 +402320,7 @@
    "kit": "rgp-asia",
    "name": "drum",
    "hash": "9260d8f173",
-   "kind": "instrument-music-drum",
+   "kind": "instrument-musical-drum",
    "size": "m",
    "wdh": [
     0.603,
@@ -403101,7 +403101,7 @@
    "kit": "rgp-asia",
    "name": "gong",
    "hash": "aafd44a88c",
-   "kind": "instrument-music",
+   "kind": "instrument-musical",
    "size": "m",
    "wdh": [
     0.953,
@@ -405251,7 +405251,7 @@
    "kit": "rgp-asia",
    "name": "stone-lantern",
    "hash": "95f92e9109",
-   "kind": "light-stonelantern",
+   "kind": "lighting-stonelantern",
    "size": "m",
    "wdh": [
     0.278,
@@ -408039,7 +408039,7 @@
    "collection": "rgp",
    "name": "brazier",
    "hash": "839ed01674",
-   "kind": "light-brazier",
+   "kind": "lighting-brazier",
    "size": "s",
    "wdh": [
     0.35,
@@ -416300,7 +416300,7 @@
    "kit": "rgp-props",
    "name": "fireplace-1-1-a",
    "hash": "904b3f2472",
-   "kind": "light-brazier",
+   "kind": "lighting-brazier",
    "size": "s",
    "wdh": [
     0.322,
@@ -416559,7 +416559,7 @@
    "kit": "rgp-props",
    "name": "mannequin-1-a",
    "hash": "4832063e46",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.705,
@@ -416615,7 +416615,7 @@
    "kit": "rgp-props",
    "name": "mannequin-2-a",
    "hash": "82e403191d",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.696,
@@ -417543,7 +417543,7 @@
    "collection": "rgp",
    "name": "gramophone-record",
    "hash": "1fbb824baf",
-   "kind": "device-electronics-audio",
+   "kind": "device-consumerelectronics-audio",
    "size": "m",
    "wdh": [
     0.374,
@@ -417595,7 +417595,7 @@
    "collection": "rgp",
    "name": "gramophone",
    "hash": "52c5823425",
-   "kind": "device-electronics-audio",
+   "kind": "device-consumerelectronics-audio",
    "size": "m",
    "wdh": [
     0.374,
@@ -417686,7 +417686,7 @@
    "collection": "rgp",
    "name": "record",
    "hash": "39978518a6",
-   "kind": "device-electronics-media",
+   "kind": "device-consumerelectronics-media",
    "size": "s",
    "wdh": [
     0.252,
@@ -418839,7 +418839,7 @@
    "collection": "rgp",
    "name": "war-horn",
    "hash": "f9238b2d20",
-   "kind": "instrument-music-horn",
+   "kind": "instrument-musical-horn",
    "size": "s",
    "wdh": [
     0.148,
@@ -421437,7 +421437,7 @@
    "collection": "sq-props",
    "name": "air-hockey-table",
    "hash": "402bc69b66",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.529,
@@ -421488,7 +421488,7 @@
    "collection": "sq-props",
    "name": "arcade-cocktail",
    "hash": "ba6fe2054d",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.715,
@@ -421542,7 +421542,7 @@
    "collection": "sq-props",
    "name": "arcade-upright-alpha",
    "hash": "c17aa59fd5",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.403,
@@ -421598,7 +421598,7 @@
    "collection": "sq-props",
    "name": "arcade-upright-beta",
    "hash": "97e84470c0",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.541,
@@ -421654,7 +421654,7 @@
    "collection": "sq-props",
    "name": "arcade-upright-gamma",
    "hash": "17bb5b8844",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.379,
@@ -421708,7 +421708,7 @@
    "collection": "sq-props",
    "name": "claw-machine",
    "hash": "5b22cadea7",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.454,
@@ -421762,7 +421762,7 @@
    "collection": "sq-props",
    "name": "dance-stage",
    "hash": "281c569ced",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.634,
@@ -421817,7 +421817,7 @@
    "collection": "sq-props",
    "name": "driving-cab",
    "hash": "83954afd84",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.454,
@@ -421868,7 +421868,7 @@
    "collection": "sq-props",
    "name": "pinball",
    "hash": "a74413d8e8",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.415,
@@ -421918,7 +421918,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.888 under min 0.9 (device-commercial-arcade)"
+     "text": "longest 0.888 under min 0.9 (device-commercialmachine-arcade)"
     },
     {
      "level": "warning",
@@ -421982,7 +421982,7 @@
    "collection": "sq-props",
    "name": "skee-ball",
    "hash": "1c2ce45867",
-   "kind": "device-commercial-arcade",
+   "kind": "device-commercialmachine-arcade",
    "size": "m",
    "wdh": [
     0.294,
@@ -422074,7 +422074,7 @@
    "collection": "sq-props",
    "name": "ticket-eater",
    "hash": "dfdcc53b30",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.261,
@@ -422140,7 +422140,7 @@
    "collection": "sq-props",
    "name": "bankers-lamp",
    "hash": "0a65ffb728",
-   "kind": "light-table",
+   "kind": "lighting-table",
    "size": "s",
    "wdh": [
     0.166,
@@ -422186,7 +422186,7 @@
    "collection": "sq-props",
    "name": "camera-dome",
    "hash": "4936692547",
-   "kind": "device-electronics-camera",
+   "kind": "device-consumerelectronics-camera",
    "size": "s",
    "wdh": [
     0.117,
@@ -422951,7 +422951,7 @@
    "collection": "sq-props",
    "name": "monitor-rig",
    "hash": "8ff969307b",
-   "kind": "device-electronics-screen",
+   "kind": "device-consumerelectronics-screen",
    "size": "m",
    "wdh": [
     0.581,
@@ -423146,7 +423146,7 @@
    "collection": "sq-props",
    "name": "display-tower",
    "hash": "c9b82722dd",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.31,
@@ -423197,7 +423197,7 @@
    "collection": "sq-props",
    "name": "gacha-machine",
    "hash": "1ac6554743",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.358,
@@ -423302,7 +423302,7 @@
    "collection": "sq-props",
    "name": "play-table",
    "hash": "45272c37be",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "m",
    "wdh": [
     0.769,
@@ -423350,7 +423350,7 @@
    "collection": "sq-props",
    "name": "playmat",
    "hash": "b21e49dbb1",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "s",
    "wdh": [
     0.256,
@@ -423398,7 +423398,7 @@
    "collection": "sq-props",
    "name": "spinner-rack",
    "hash": "64d7c6ed87",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.175,
@@ -423658,7 +423658,7 @@
    "collection": "sq-props",
    "name": "pay-kiosk",
    "hash": "5945bf647d",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.244,
@@ -423923,7 +423923,7 @@
    "collection": "sq-props",
    "name": "card-spread",
    "hash": "ed0d4326a8",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "s",
    "wdh": [
     0.142,
@@ -423965,7 +423965,7 @@
    "collection": "sq-props",
    "name": "chip-stack-red",
    "hash": "6823e891ce",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "s",
    "wdh": [
     0.075,
@@ -424008,7 +424008,7 @@
    "collection": "sq-props",
    "name": "chip-tray",
    "hash": "eb94973b27",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "s",
    "wdh": [
     0.207,
@@ -424076,7 +424076,7 @@
    "collection": "sq-props",
    "name": "craps-table",
    "hash": "a5575c2340",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "m",
    "wdh": [
     0.944,
@@ -424268,7 +424268,7 @@
    "collection": "sq-props",
    "name": "roulette-table",
    "hash": "eb90c364f2",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "m",
    "wdh": [
     0.904,
@@ -424319,7 +424319,7 @@
    "collection": "sq-props",
    "name": "roulette-wheel",
    "hash": "9e9b188b95",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "s",
    "wdh": [
     0.438,
@@ -424562,7 +424562,7 @@
    "collection": "sq-props",
    "name": "popcorn-machine",
    "hash": "2a3361aa1f",
-   "kind": "device-commercial",
+   "kind": "device-commercialmachine",
    "size": "m",
    "wdh": [
     0.316,
@@ -424946,7 +424946,7 @@
    "collection": "sq-props",
    "name": "griddle-station",
    "hash": "f2e773f25c",
-   "kind": "device-appliance-stove",
+   "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
     0.5,
@@ -425950,7 +425950,7 @@
    "collection": "sq-props",
    "name": "vitals-console",
    "hash": "0fd0ace8c7",
-   "kind": "device-electronics-screen",
+   "kind": "device-consumerelectronics-screen",
    "size": "s",
    "wdh": [
     0.403,
@@ -426001,7 +426001,7 @@
    "collection": "sq-props",
    "name": "dryer-stack",
    "hash": "2bf708f620",
-   "kind": "device-appliance-laundry",
+   "kind": "device-householdappliance-laundry",
    "size": "m",
    "wdh": [
     0.302,
@@ -426237,7 +426237,7 @@
    "collection": "sq-props",
    "name": "washer-front",
    "hash": "503d323570",
-   "kind": "device-appliance-laundry",
+   "kind": "device-householdappliance-laundry",
    "size": "s",
    "wdh": [
     0.362,
@@ -426448,7 +426448,7 @@
    "collection": "sq-props",
    "name": "refractor-telescope",
    "hash": "2cf172d10e",
-   "kind": "device-electronics",
+   "kind": "device-consumerelectronics",
    "size": "m",
    "wdh": [
     0.284,
@@ -426503,7 +426503,7 @@
    "collection": "sq-props",
    "name": "star-projector",
    "hash": "649bf43d34",
-   "kind": "light",
+   "kind": "lighting",
    "size": "m",
    "wdh": [
     0.418,
@@ -426556,7 +426556,7 @@
    "collection": "sq-props",
    "name": "changing-stall",
    "hash": "93a72cdad3",
-   "kind": "infra-utility",
+   "kind": "infra-publicutility",
    "size": "m",
    "wdh": [
     0.6,
@@ -427132,7 +427132,7 @@
    "collection": "sq-props",
    "name": "dj-booth",
    "hash": "8741e6a61c",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.583,
@@ -427193,7 +427193,7 @@
    "collection": "sq-props",
    "name": "light-bar",
    "hash": "17e06b5285",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "m",
    "wdh": [
     0.645,
@@ -427243,7 +427243,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.645 over max 0.4 (light-ceiling)"
+     "text": "longest 0.645 over max 0.4 (lighting-ceiling)"
     }
    ]
   },
@@ -427645,7 +427645,7 @@
    "collection": "sq-props",
    "name": "speaker-stack",
    "hash": "2fa36ecc88",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "m",
    "wdh": [
     0.258,
@@ -427752,7 +427752,7 @@
    "collection": "sq-props",
    "name": "amp-stack",
    "hash": "0237371876",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "m",
    "wdh": [
     0.42,
@@ -427804,7 +427804,7 @@
    "collection": "sq-props",
    "name": "drum-kit",
    "hash": "d89ea36e15",
-   "kind": "instrument-music-drum",
+   "kind": "instrument-musical-drum",
    "size": "m",
    "wdh": [
     0.771,
@@ -427886,7 +427886,7 @@
    "collection": "sq-props",
    "name": "mic-stand",
    "hash": "bdcbe738b4",
-   "kind": "device-electronics-audio-mic",
+   "kind": "device-consumerelectronics-audio-mic",
    "size": "m",
    "wdh": [
     0.316,
@@ -427938,7 +427938,7 @@
    "collection": "sq-props",
    "name": "mixing-console",
    "hash": "5cde4ab822",
-   "kind": "device-terminal",
+   "kind": "device-controlterminal",
    "size": "m",
    "wdh": [
     0.604,
@@ -428000,7 +428000,7 @@
    "collection": "sq-props",
    "name": "studio-monitors",
    "hash": "b93fd03f4d",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "s",
    "wdh": [
     0.341,
@@ -435321,7 +435321,7 @@
    "kit": "styloo-furniture",
    "name": "extractor-hood",
    "hash": "4d210ec15a",
-   "kind": "device-appliance-extractor",
+   "kind": "device-householdappliance-extractor",
    "size": "m",
    "wdh": [
     0.525,
@@ -435451,7 +435451,7 @@
    "kit": "styloo-furniture",
    "name": "fridge",
    "hash": "52943da8b2",
-   "kind": "device-appliance-fridge",
+   "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
     0.49,
@@ -435586,7 +435586,7 @@
    "kit": "styloo-furniture",
    "name": "lamp",
    "hash": "e011e89d59",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.205,
@@ -435876,7 +435876,7 @@
    "kit": "styloo-furniture",
    "name": "washing-machine",
    "hash": "da2813169f",
-   "kind": "device-appliance-laundry",
+   "kind": "device-householdappliance-laundry",
    "size": "s",
    "wdh": [
     0.386,
@@ -436976,7 +436976,7 @@
    "kit": "styloo-kitchen",
    "name": "blender",
    "hash": "57801692e6",
-   "kind": "device-appliance-kitchen-blender",
+   "kind": "device-householdappliance-kitchen-blender",
    "size": "s",
    "wdh": [
     0.149,
@@ -437986,7 +437986,7 @@
    "kit": "styloo-kitchen",
    "name": "toaster",
    "hash": "fbec53c8f0",
-   "kind": "device-appliance-kitchen-toaster",
+   "kind": "device-householdappliance-kitchen-toaster",
    "size": "s",
    "wdh": [
     0.119,
@@ -440778,7 +440778,7 @@
    "kit": "styloo-school",
    "name": "coffee-maker",
    "hash": "15b0c455c1",
-   "kind": "device-appliance-kitchen-coffeemaker",
+   "kind": "device-householdappliance-kitchen-coffeemaker",
    "size": "s",
    "wdh": [
     0.226,
@@ -440887,7 +440887,7 @@
    "kit": "styloo-school",
    "name": "computer-mouse",
    "hash": "e843ebf475",
-   "kind": "device-electronics-computer-keyboard",
+   "kind": "device-consumerelectronics-computer-keyboard",
    "size": "s",
    "wdh": [
     0.07,
@@ -441105,7 +441105,7 @@
    "kit": "styloo-school",
    "name": "display-counter",
    "hash": "4d49b29611",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     1.38,
@@ -441157,7 +441157,7 @@
    "kit": "styloo-school",
    "name": "display-rack",
    "hash": "6749925319",
-   "kind": "sweep-shopdisplay",
+   "kind": "sweep-shopfitting",
    "size": "m",
    "wdh": [
     0.704,
@@ -441455,7 +441455,7 @@
    "kit": "styloo-school",
    "name": "keyboard",
    "hash": "7b97eef98b",
-   "kind": "device-electronics-computer-keyboard",
+   "kind": "device-consumerelectronics-computer-keyboard",
    "size": "s",
    "wdh": [
     0.292,
@@ -442044,7 +442044,7 @@
    "kit": "styloo-school",
    "name": "monitor-crt",
    "hash": "604a4df2d5",
-   "kind": "device-electronics-screen-monitor",
+   "kind": "device-consumerelectronics-screen-monitor",
    "size": "s",
    "wdh": [
     0.299,
@@ -442088,7 +442088,7 @@
    "kit": "styloo-school",
    "name": "monitor",
    "hash": "88a16becc0",
-   "kind": "device-electronics-screen-monitor",
+   "kind": "device-consumerelectronics-screen-monitor",
    "size": "s",
    "wdh": [
     0.396,
@@ -442511,7 +442511,7 @@
    "kit": "styloo-school",
    "name": "pc-tower-old",
    "hash": "d623414dfd",
-   "kind": "device-electronics-computer-tower",
+   "kind": "device-consumerelectronics-computer-tower",
    "size": "s",
    "wdh": [
     0.135,
@@ -442566,7 +442566,7 @@
    "kit": "styloo-school",
    "name": "pc-tower",
    "hash": "c4225e5f17",
-   "kind": "device-electronics-computer-tower",
+   "kind": "device-consumerelectronics-computer-tower",
    "size": "s",
    "wdh": [
     0.176,
@@ -443407,7 +443407,7 @@
    "kit": "styloo-school",
    "name": "printer",
    "hash": "fd2472b47c",
-   "kind": "device-electronics-printer",
+   "kind": "device-consumerelectronics-printer",
    "size": "s",
    "wdh": [
     0.293,
@@ -443454,7 +443454,7 @@
    "kit": "styloo-school",
    "name": "projector",
    "hash": "41ab376333",
-   "kind": "device-electronics",
+   "kind": "device-consumerelectronics",
    "size": "s",
    "wdh": [
     0.2,
@@ -443501,7 +443501,7 @@
    "kit": "styloo-school",
    "name": "radio",
    "hash": "97340e78ff",
-   "kind": "device-electronics-audio-radio",
+   "kind": "device-consumerelectronics-audio-radio",
    "size": "s",
    "wdh": [
     0.322,
@@ -443545,7 +443545,7 @@
    "kit": "styloo-school",
    "name": "router",
    "hash": "ca657c0bb6",
-   "kind": "device-electronics-computer",
+   "kind": "device-consumerelectronics-computer",
    "size": "s",
    "wdh": [
     0.239,
@@ -444254,7 +444254,7 @@
    "kit": "styloo-school",
    "name": "telephone",
    "hash": "e03ed9d182",
-   "kind": "device-electronics-audio-phone",
+   "kind": "device-consumerelectronics-audio-phone",
    "size": "s",
    "wdh": [
     0.226,
@@ -444708,7 +444708,7 @@
    "kit": "styloo-school",
    "name": "tv-crt",
    "hash": "79cbf08388",
-   "kind": "device-electronics-screen-tv",
+   "kind": "device-consumerelectronics-screen-tv",
    "size": "s",
    "wdh": [
     0.414,
@@ -444771,7 +444771,7 @@
    "kit": "styloo-school",
    "name": "tv-flat",
    "hash": "be686bdf47",
-   "kind": "device-electronics-screen-tv",
+   "kind": "device-consumerelectronics-screen-tv",
    "size": "m",
    "wdh": [
     0.573,
@@ -444861,7 +444861,7 @@
    "kit": "styloo-school",
    "name": "usb-stick-swivel",
    "hash": "e533eabbe3",
-   "kind": "device-electronics-media",
+   "kind": "device-consumerelectronics-media",
    "size": "s",
    "wdh": [
     0.063,
@@ -444914,7 +444914,7 @@
    "kit": "styloo-school",
    "name": "usb-stick",
    "hash": "a5bf839b03",
-   "kind": "device-electronics-media",
+   "kind": "device-consumerelectronics-media",
    "size": "s",
    "wdh": [
     0.07,
@@ -444967,7 +444967,7 @@
    "kit": "styloo-school",
    "name": "vending-machine",
    "hash": "ae99d422f4",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.432,
@@ -447268,7 +447268,7 @@
    "kit": "taalei-kit",
    "name": "barbecue",
    "hash": "e7fe9c96ac",
-   "kind": "device-appliance-woodstove",
+   "kind": "device-householdappliance-woodstove",
    "size": "m",
    "wdh": [
     0.376,
@@ -447429,7 +447429,7 @@
    "kit": "taalei-kit",
    "name": "boombox-compact",
    "hash": "9d925dc047",
-   "kind": "device-electronics-audio-radio",
+   "kind": "device-consumerelectronics-audio-radio",
    "size": "s",
    "wdh": [
     0.176,
@@ -447477,7 +447477,7 @@
    "kit": "taalei-kit",
    "name": "boombox-doubledeck",
    "hash": "97d1ce78e6",
-   "kind": "device-electronics-audio-radio",
+   "kind": "device-consumerelectronics-audio-radio",
    "size": "s",
    "wdh": [
     0.361,
@@ -447527,7 +447527,7 @@
    "kit": "taalei-kit",
    "name": "boombox",
    "hash": "3f386c2a3c",
-   "kind": "device-electronics-audio-radio",
+   "kind": "device-consumerelectronics-audio-radio",
    "size": "s",
    "wdh": [
     0.273,
@@ -447577,7 +447577,7 @@
    "kit": "taalei-kit",
    "name": "copier",
    "hash": "89d8c0a853",
-   "kind": "device-electronics-printer",
+   "kind": "device-consumerelectronics-printer",
    "size": "m",
    "wdh": [
     0.594,
@@ -447630,7 +447630,7 @@
    "kit": "taalei-kit",
    "name": "desk-phone-retro",
    "hash": "a331f51f82",
-   "kind": "device-electronics-audio-phone",
+   "kind": "device-consumerelectronics-audio-phone",
    "size": "s",
    "wdh": [
     0.259,
@@ -447673,7 +447673,7 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 10566 over max 10000 (device-electronics-audio)"
+     "text": "tpu 10566 over max 10000 (device-consumerelectronics-audio)"
     }
    ]
   },
@@ -447681,7 +447681,7 @@
    "kit": "taalei-kit",
    "name": "desk-phone-sleek",
    "hash": "386256121f",
-   "kind": "device-electronics-audio-phone",
+   "kind": "device-consumerelectronics-audio-phone",
    "size": "s",
    "wdh": [
     0.25,
@@ -447731,7 +447731,7 @@
    "kit": "taalei-kit",
    "name": "desk-phone",
    "hash": "2dcc206456",
-   "kind": "device-electronics-audio-phone",
+   "kind": "device-consumerelectronics-audio-phone",
    "size": "s",
    "wdh": [
     0.27,
@@ -447775,7 +447775,7 @@
    "kit": "taalei-kit",
    "name": "dice-pair",
    "hash": "52af1d37d2",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "s",
    "wdh": [
     0.132,
@@ -447819,7 +447819,7 @@
    "kit": "taalei-kit",
    "name": "dice",
    "hash": "02ad1de8a6",
-   "kind": "sports-play-gambling",
+   "kind": "sports-play-gamblingequipment",
    "size": "s",
    "wdh": [
     0.055,
@@ -449374,7 +449374,7 @@
    "kit": "taalei-kit",
    "name": "jukebox-diner",
    "hash": "96609aab92",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "m",
    "wdh": [
     0.561,
@@ -449423,7 +449423,7 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 10837 over max 10000 (device-electronics-audio)"
+     "text": "tpu 10837 over max 10000 (device-consumerelectronics-audio)"
     },
     {
      "level": "warning",
@@ -449436,7 +449436,7 @@
    "kit": "taalei-kit",
    "name": "jukebox-space",
    "hash": "d83df15a1f",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "m",
    "wdh": [
     0.648,
@@ -449495,7 +449495,7 @@
    "kit": "taalei-kit",
    "name": "jukebox",
    "hash": "95fb573f0c",
-   "kind": "device-electronics-audio-speaker",
+   "kind": "device-consumerelectronics-audio-speaker",
    "size": "m",
    "wdh": [
     0.576,
@@ -449990,7 +449990,7 @@
    "kit": "taalei-kit",
    "name": "movie-camera-studio",
    "hash": "b0612d4c1a",
-   "kind": "device-electronics-camera",
+   "kind": "device-consumerelectronics-camera",
    "size": "m",
    "wdh": [
     0.313,
@@ -450038,7 +450038,7 @@
    "kit": "taalei-kit",
    "name": "movie-camera-tripod",
    "hash": "96fa0d8150",
-   "kind": "device-electronics-camera",
+   "kind": "device-consumerelectronics-camera",
    "size": "m",
    "wdh": [
     0.407,
@@ -450089,7 +450089,7 @@
    "kit": "taalei-kit",
    "name": "movie-camera",
    "hash": "0ef14cf1fa",
-   "kind": "device-electronics-camera",
+   "kind": "device-consumerelectronics-camera",
    "size": "m",
    "wdh": [
     0.385,
@@ -450933,7 +450933,7 @@
    "kit": "taalei-kit",
    "name": "phone-booth-kiosk",
    "hash": "126a616ff3",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.434,
@@ -450995,7 +450995,7 @@
    "kit": "taalei-kit",
    "name": "phone-booth-wooden",
    "hash": "3b5ea7e58d",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.392,
@@ -451062,7 +451062,7 @@
    "kit": "taalei-kit",
    "name": "phone-booth",
    "hash": "34fe2d0656",
-   "kind": "device-commercial-kiosk",
+   "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
     0.406,
@@ -451258,7 +451258,7 @@
    "kit": "taalei-kit",
    "name": "retro-laptop",
    "hash": "d3df3002fa",
-   "kind": "device-electronics-computer",
+   "kind": "device-consumerelectronics-computer",
    "size": "s",
    "wdh": [
     0.34,
@@ -451305,7 +451305,7 @@
    "kit": "taalei-kit",
    "name": "retro-pc",
    "hash": "adae741cd0",
-   "kind": "device-electronics-computer",
+   "kind": "device-consumerelectronics-computer",
    "size": "s",
    "wdh": [
     0.324,
@@ -452061,7 +452061,7 @@
    "kit": "taalei-kit",
    "name": "sewing-machine-mini",
    "hash": "6ad1e5e65d",
-   "kind": "device-appliance-sewingmachine",
+   "kind": "device-householdappliance-sewingmachine",
    "size": "s",
    "wdh": [
     0.288,
@@ -452113,7 +452113,7 @@
    "kit": "taalei-kit",
    "name": "sewing-machine-vintage",
    "hash": "1debec4ec1",
-   "kind": "device-appliance-sewingmachine",
+   "kind": "device-householdappliance-sewingmachine",
    "size": "s",
    "wdh": [
     0.396,
@@ -452166,7 +452166,7 @@
    "kit": "taalei-kit",
    "name": "sewing-machine",
    "hash": "1afba5c0ed",
-   "kind": "device-appliance-sewingmachine",
+   "kind": "device-householdappliance-sewingmachine",
    "size": "s",
    "wdh": [
     0.321,
@@ -455431,7 +455431,7 @@
    "kit": "taalei-kit",
    "name": "turntable-dj",
    "hash": "d658f3b63a",
-   "kind": "device-electronics-audio",
+   "kind": "device-consumerelectronics-audio",
    "size": "s",
    "wdh": [
     0.453,
@@ -455480,7 +455480,7 @@
    "kit": "taalei-kit",
    "name": "turntable-retro",
    "hash": "224092f864",
-   "kind": "device-electronics-audio",
+   "kind": "device-consumerelectronics-audio",
    "size": "m",
    "wdh": [
     0.47,
@@ -455540,7 +455540,7 @@
    "kit": "taalei-kit",
    "name": "turntable",
    "hash": "90007ac7bd",
-   "kind": "device-electronics-audio",
+   "kind": "device-consumerelectronics-audio",
    "size": "s",
    "wdh": [
     0.452,
@@ -455595,7 +455595,7 @@
    "kit": "taalei-kit",
    "name": "typewriter-office",
    "hash": "40512e4efe",
-   "kind": "device-electronics-printer",
+   "kind": "device-consumerelectronics-printer",
    "size": "s",
    "wdh": [
     0.47,
@@ -455651,7 +455651,7 @@
    "kit": "taalei-kit",
    "name": "typewriter-portable",
    "hash": "ac59222d75",
-   "kind": "device-electronics-printer",
+   "kind": "device-consumerelectronics-printer",
    "size": "s",
    "wdh": [
     0.376,
@@ -455707,7 +455707,7 @@
    "kit": "taalei-kit",
    "name": "typewriter",
    "hash": "1ff9612d9f",
-   "kind": "device-electronics-printer",
+   "kind": "device-consumerelectronics-printer",
    "size": "s",
    "wdh": [
     0.417,
@@ -455815,7 +455815,7 @@
    "kit": "taalei-kit",
    "name": "windmill",
    "hash": "92117677a0",
-   "kind": "infra-utility-turbine",
+   "kind": "infra-publicutility-turbine",
    "size": "l",
    "wdh": [
     1.24,
@@ -462998,7 +462998,7 @@
    "kit": "western",
    "name": "lamp-hanging",
    "hash": "660adcb359",
-   "kind": "light-ceiling",
+   "kind": "lighting-ceiling",
    "size": "s",
    "wdh": [
     0.242,
@@ -463042,7 +463042,7 @@
    "kit": "western",
    "name": "lantern",
    "hash": "cc202c69db",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.231,
@@ -463084,7 +463084,7 @@
    "kit": "western",
    "name": "piano",
    "hash": "7b46f6bfb2",
-   "kind": "instrument-music",
+   "kind": "instrument-musical",
    "size": "m",
    "wdh": [
     0.688,
@@ -463319,7 +463319,7 @@
    "kit": "western",
    "name": "water-tower",
    "hash": "b89eb7d980",
-   "kind": "infra-utility-tank",
+   "kind": "infra-publicutility-tank",
    "size": "l",
    "wdh": [
     0.637,
@@ -463859,7 +463859,7 @@
    "collection": "wizp-eastern",
    "name": "bell-loose",
    "hash": "ff72d60ae1",
-   "kind": "instrument-music-bell",
+   "kind": "instrument-musical-bell",
    "size": "m",
    "wdh": [
     0.474,
@@ -463900,7 +463900,7 @@
    "collection": "wizp-eastern",
    "name": "bell",
    "hash": "db436fc7a4",
-   "kind": "instrument-music-bell",
+   "kind": "instrument-musical-bell",
    "size": "m",
    "wdh": [
     1.467,
@@ -463947,7 +463947,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.467 over max 0.8 (instrument-music-bell)"
+     "text": "longest 1.467 over max 0.8 (instrument-musical-bell)"
     }
    ]
   },
@@ -463956,7 +463956,7 @@
    "collection": "wizp-eastern",
    "name": "brazier",
    "hash": "b5d56d6ee7",
-   "kind": "light-brazier",
+   "kind": "lighting-brazier",
    "size": "s",
    "wdh": [
     0.32,
@@ -464294,7 +464294,7 @@
    "collection": "wizp-eastern",
    "name": "drum-loose",
    "hash": "c8354df7a2",
-   "kind": "instrument-music-drum",
+   "kind": "instrument-musical-drum",
    "size": "m",
    "wdh": [
     0.84,
@@ -464346,7 +464346,7 @@
    "collection": "wizp-eastern",
    "name": "drum",
    "hash": "04aad547be",
-   "kind": "instrument-music-drum",
+   "kind": "instrument-musical-drum",
    "size": "m",
    "wdh": [
     0.84,
@@ -464898,7 +464898,7 @@
    "collection": "wizp-eastern",
    "name": "gong",
    "hash": "0caa5f81aa",
-   "kind": "instrument-music",
+   "kind": "instrument-musical",
    "size": "m",
    "wdh": [
     1.467,
@@ -467797,7 +467797,7 @@
    "collection": "wizp-eastern",
    "name": "stone-lantern",
    "hash": "eb3bf8bcbf",
-   "kind": "light-stonelantern",
+   "kind": "lighting-stonelantern",
    "size": "m",
    "wdh": [
     0.303,
@@ -470306,7 +470306,7 @@
    "collection": "wizp-grave",
    "name": "lamppost",
    "hash": "187267f1a9",
-   "kind": "light-lantern",
+   "kind": "lighting-lantern",
    "size": "s",
    "wdh": [
     0.231,
