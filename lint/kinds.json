@@ -944,11 +944,6 @@
          "longest.max": 1.4
         },
         {
-         "id": "infra-marker-sign-floor",
-         "longest.min": 0.3,
-         "longest.max": 0.9
-        },
-        {
          "id": "infra-marker-sign-billboard"
         }
        ]
@@ -1047,9 +1042,6 @@
        "longest.max": 1.8,
        "thin.min": 0.012,
        "bands.max": 6
-      },
-      {
-       "id": "infra-platform-scaffold"
       }
      ]
     },
@@ -1203,44 +1195,6 @@
        "longest.min": 0.5,
        "longest.max": 1.6,
        "tpu.max": 5000
-      },
-      {
-       "id": "infra-route-ladder",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.7,
-         "longest.max": 1.2
-        },
-        "big": {
-         "longest.min": 0.9,
-         "longest.max": 3
-        }
-       },
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "infra-route-ladder-steel",
-         "longest.min": 0.7,
-         "longest.max": 1.2,
-         "scale": {
-          "small": {
-           "longest.min": 0.45,
-           "longest.max": 0.7
-          },
-          "big": {
-           "longest.min": 0.9,
-           "longest.max": 3
-          }
-         }
-        }
-       ]
       }
      ]
     }
@@ -1308,49 +1262,6 @@
    "id": "sweep",
    "children": [
     {
-     "id": "sweep-canopy",
-     "longest.min": 0.8,
-     "longest.max": 1.2,
-     "band.textile-cloth": [
-      "ivory"
-     ],
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "sienna"
-     ],
-     "children": [
-      {
-       "id": "sweep-canopy-stall",
-       "longest.min": 0.7,
-       "longest.max": 1.4,
-       "thin.min": 0.005
-      },
-      {
-       "id": "sweep-canopy-gazebo",
-       "longest.min": 0.9,
-       "longest.max": 3
-      },
-      {
-       "id": "sweep-canopy-shelter",
-       "longest.min": 1,
-       "longest.max": 1.8
-      },
-      {
-       "id": "sweep-canopy-tent",
-       "longest.min": 1.6,
-       "longest.max": 2.5,
-       "thin.min": 0.012,
-       "children": [
-        {
-         "id": "sweep-canopy-tent-camping",
-         "longest.min": 0.8,
-         "longest.max": 1.8
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "sweep-weaponrack",
      "longest.min": 0.4,
      "longest.max": 0.9,
@@ -1380,23 +1291,109 @@
      "bands.max": 6
     },
     {
-     "id": "sweep-menu",
-     "longest.min": 0.2,
-     "longest.max": 1.2,
-     "scale": {
-      "small": 0.4,
-      "big": 2
-     },
-     "thin.min": 0.005,
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "tpu.max": 5000,
-     "palette.textile-cloth-dark": [
-      "hunter"
+     "id": "sweep-portable",
+     "children": [
+      {
+       "id": "sweep-portable-canopy",
+       "longest.min": 0.8,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "ivory"
+       ],
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "sienna"
+       ],
+       "children": [
+        {
+         "id": "sweep-portable-canopy-stall",
+         "longest.min": 0.7,
+         "longest.max": 1.4,
+         "thin.min": 0.005
+        },
+        {
+         "id": "sweep-portable-canopy-gazebo",
+         "longest.min": 0.9,
+         "longest.max": 3
+        },
+        {
+         "id": "sweep-portable-canopy-shelter",
+         "longest.min": 1,
+         "longest.max": 1.8
+        },
+        {
+         "id": "sweep-portable-canopy-tent",
+         "longest.min": 1.6,
+         "longest.max": 2.5,
+         "thin.min": 0.012,
+         "children": [
+          {
+           "id": "sweep-portable-canopy-tent-camping",
+           "longest.min": 0.8,
+           "longest.max": 1.8
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "sweep-portable-ladder",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.7,
+         "longest.max": 1.2
+        },
+        "big": {
+         "longest.min": 0.9,
+         "longest.max": 3
+        }
+       },
+       "tpu.max": 5000,
+       "children": [
+        {
+         "id": "sweep-portable-ladder-steel",
+         "longest.min": 0.7,
+         "longest.max": 1.2,
+         "scale": {
+          "small": {
+           "longest.min": 0.45,
+           "longest.max": 0.7
+          },
+          "big": {
+           "longest.min": 0.9,
+           "longest.max": 3
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": "sweep-portable-floorsign",
+       "longest.min": 0.3,
+       "longest.max": 0.9,
+       "scale": {
+        "small": 0.4,
+        "big": 2
+       },
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "tpu.max": 5000,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ]
+      }
      ]
     }
    ]

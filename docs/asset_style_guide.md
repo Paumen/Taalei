@@ -284,7 +284,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
 | `B40` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
-| `B43` | `kind:sweep-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
+| `B43` | `kind:sweep-portable-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
 | `B46` | `kind:resource-knowledge-scroll` | `part:text` | is | `slate` |
 | `B47` | `kind:resource-knowledge-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
 | `B51` | `kind:biota-flora & !kind:biota-flora-tree \| kind:biota-flora & kind:biota-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
@@ -308,7 +308,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B73` | `kind:terrain-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
 | `B75` | `kind:biota-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
 | `B76` | `kind:biota-fauna-fish \| kind:biota-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
-| `B77` | `kind:buildpart-roof`, and the roof of `kind:building` and `kind:sweep-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
+| `B77` | `kind:buildpart-roof`, and the roof of `kind:building` and `kind:sweep-portable-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
 | `B78` | `kind:vessel-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
 
 - **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run light at the top to dark at the eave, flat pieces take one tone, faces under the roof are darkest; values in `roof-tone.mjs --help`.

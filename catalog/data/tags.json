@@ -28075,7 +28075,7 @@
    ]
   },
   {
-   "id": "infra-route-ladder",
+   "id": "sweep-portable-ladder",
    "name": "Ladder",
    "type": "kind",
    "description": "ladder",
@@ -28103,7 +28103,7 @@
    ]
   },
   {
-   "id": "infra-route-ladder-steel",
+   "id": "sweep-portable-ladder-steel",
    "name": "Steel ladder",
    "type": "kind",
    "description": "Ladder of steel tube or section: pool ladder, stepladder, steel rung ladder.",
@@ -29042,17 +29042,6 @@
    ]
   },
   {
-   "id": "infra-platform-scaffold",
-   "name": "Scaffold",
-   "type": "kind",
-   "description": "Scaffolding: a temporary frame of poles and planks against a build.",
-   "models": [
-    "lpa-construction/scaffolding-a",
-    "lpa-construction/scaffolding-b",
-    "kay-minigame/barrier-strut"
-   ]
-  },
-  {
    "id": "buildpart-pillar",
    "name": "Pillar",
    "type": "kind",
@@ -29898,7 +29887,7 @@
    ]
   },
   {
-   "id": "infra-marker-sign-floor",
+   "id": "sweep-portable-floorsign",
    "name": "Floor sign",
    "type": "kind",
    "description": "Freestanding sign on the floor: wet floor sign, caution sign, A-frame board.",
@@ -30022,18 +30011,6 @@
     "styloo-school/chalkboard-large",
     "isa-bakery/wall-sign-large",
     "isa-bakery/wall-sign-small"
-   ]
-  },
-  {
-   "id": "sweep-menu",
-   "name": "Menu",
-   "type": "kind",
-   "description": "menu board, price board, price totem, rate board",
-   "models": [
-    "kay-food/menu",
-    "m3-base/menu-stand",
-    "sq-carwash/price-totem",
-    "isa-bakery/pricing-card"
    ]
   },
   {
@@ -30199,7 +30176,6 @@
     "emace-village/porch",
     "emace-village/plank-platform",
     "wizp-fish/jetty-deck",
-    "ipoly-concert/concert-stage",
     "emace-village/timber-frame"
    ]
   },
@@ -30231,7 +30207,7 @@
    ]
   },
   {
-   "id": "sweep-canopy",
+   "id": "sweep-portable-canopy",
    "name": "Canopy",
    "type": "kind",
    "description": "Sheltered pitch under cloth or board: stall, market stand, awning, tent.",
@@ -30243,7 +30219,7 @@
    ]
   },
   {
-   "id": "sweep-canopy-tent",
+   "id": "sweep-portable-canopy-tent",
    "name": "Tent",
    "type": "kind",
    "description": "Tent: a closed shelter of cloth on poles.",
@@ -30257,7 +30233,7 @@
    ]
   },
   {
-   "id": "sweep-canopy-tent-camping",
+   "id": "sweep-portable-canopy-tent-camping",
    "name": "Camping",
    "type": "kind",
    "description": "Tent pitched to sleep in.",
@@ -30278,7 +30254,7 @@
    ]
   },
   {
-   "id": "sweep-canopy-gazebo",
+   "id": "sweep-portable-canopy-gazebo",
    "name": "Gazebo",
    "type": "kind",
    "description": "Open-sided roofed shelter: gazebo, event tent, party tent, pavilion.",
@@ -30295,7 +30271,7 @@
    ]
   },
   {
-   "id": "sweep-canopy-shelter",
+   "id": "sweep-portable-canopy-shelter",
    "name": "Shelter",
    "type": "kind",
    "description": "shelter, bus shelter, porch, pergola",
@@ -30308,7 +30284,7 @@
    ]
   },
   {
-   "id": "sweep-canopy-stall",
+   "id": "sweep-portable-canopy-stall",
    "name": "Stall",
    "type": "kind",
    "description": "One or more trading pitches: a counter, an awning or a stall on posts.",
@@ -30373,11 +30349,7 @@
    "type": "kind",
    "description": "Public power, water, sanitation or signal. Not: household appliances, indoor toilets.",
    "models": [
-    "3dm-industrial/electrical-box",
-    "lpa-construction/portable-toilet-a",
-    "lpa-construction/portable-toilet-b",
-    "3dm-city-2/portable-toilet",
-    "sq-pool/changing-stall"
+    "3dm-industrial/electrical-box"
    ]
   },
   {
@@ -32704,6 +32676,25 @@
    ]
   },
   {
+   "id": "sweep-portable",
+   "name": "Portable",
+   "type": "kind",
+   "description": "Set up for a while and taken away again: portable toilets, scaffolding, stages, menus, with ladders, floor signs and canopies below.",
+   "models": [
+    "3dm-city-2/portable-toilet",
+    "lpa-construction/portable-toilet-a",
+    "lpa-construction/portable-toilet-b",
+    "lpa-construction/scaffolding-a",
+    "lpa-construction/scaffolding-b",
+    "kay-minigame/barrier-strut",
+    "ipoly-concert/concert-stage",
+    "kay-food/menu",
+    "m3-base/menu-stand",
+    "sq-carwash/price-totem",
+    "isa-bakery/pricing-card"
+   ]
+  },
+  {
    "id": "device-householdappliance-sewingmachine",
    "name": "Sewing machine",
    "type": "kind",
@@ -33448,7 +33439,9 @@
    "name": "Sports and play equipment",
    "type": "kind",
    "description": "Made only for sport or play. Not: spectator seating, camping, care, books.",
-   "models": []
+   "models": [
+    "sq-pool/changing-stall"
+   ]
   },
   {
    "id": "sports-play",
@@ -37764,7 +37757,7 @@
     "vehicle-air-space",
     "vehicle-land-train",
     "infra-vehicle-land-road",
-    "infra-route-ladder-steel",
+    "sweep-portable-ladder-steel",
     "barrier-fence-crowd",
     "building-tower-skyscraper",
     "building-work-industrial-factory",
