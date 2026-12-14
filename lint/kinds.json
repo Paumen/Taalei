@@ -741,13 +741,6 @@
          "longest.max": 0.6
         }
        ]
-      },
-      {
-       "id": "resource-knowledge-media",
-       "longest.min": 0.1,
-       "longest.max": 0.35,
-       "thin.min": 0.026,
-       "tpu.max": 10000
       }
      ]
     },
@@ -3064,126 +3057,11 @@
      ]
     },
     {
-     "id": "sweep-computer",
-     "longest.min": 0.2,
-     "longest.max": 0.7,
-     "thin.min": 0.005,
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "sweep-computer-tower",
-       "longest.min": 0.3,
-       "longest.max": 0.4
-      },
-      {
-       "id": "sweep-computer-keyboard",
-       "longest.min": 0.1,
-       "longest.max": 0.4,
-       "thin.min": 0.012
-      },
-      {
-       "id": "sweep-computer-terminal",
-       "longest.min": 0.5,
-       "longest.max": 1.4,
-       "thin.min": 0.012
-      }
-     ]
-    },
-    {
-     "id": "sweep-audio",
-     "longest.min": 0.2,
-     "longest.max": 0.8,
-     "thin.min": 0.007,
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "sweep-audio-speaker",
-       "longest.min": 0.25,
-       "longest.max": 1
-      },
-      {
-       "id": "sweep-audio-mic",
-       "longest.min": 0.15,
-       "longest.max": 0.9
-      },
-      {
-       "id": "sweep-audio-phone",
-       "longest.min": 0.2,
-       "longest.max": 0.35,
-       "thin.min": 0.005
-      },
-      {
-       "id": "sweep-audio-radio",
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "children": [
-        {
-         "id": "sweep-audio-radio-walkietalkie",
-         "longest.min": 0.2,
-         "longest.max": 0.3
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "sweep-screen",
-     "longest.min": 0.4,
-     "longest.max": 0.7,
-     "thin.min": 0.026,
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "sweep-screen-tv",
-       "longest.min": 0.3,
-       "longest.max": 1.4,
-       "thin.min": 0.012
-      },
-      {
-       "id": "sweep-screen-monitor",
-       "longest.min": 0.3,
-       "longest.max": 0.4
-      }
-     ]
-    },
-    {
      "id": "sweep-arcade",
      "longest.min": 0.9,
      "longest.max": 1.2,
      "bands.max": 6,
      "thin.min": 0.026,
-     "tpu.max": 10000
-    },
-    {
-     "id": "sweep-kitchen",
-     "longest.min": 0.3,
-     "longest.max": 0.6,
-     "thin.min": 0.005,
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "sweep-kitchen-coffeemaker",
-       "longest.min": 0.3,
-       "longest.max": 0.45
-      },
-      {
-       "id": "sweep-kitchen-toaster",
-       "longest.min": 0.2,
-       "longest.max": 0.35
-      },
-      {
-       "id": "sweep-kitchen-blender",
-       "longest.min": 0.25,
-       "longest.max": 0.45
-      }
-     ]
-    },
-    {
-     "id": "sweep-printer",
-     "longest.min": 0.3,
-     "longest.max": 0.8,
-     "thin.min": 0.012,
      "tpu.max": 10000
     },
     {
@@ -3253,15 +3131,7 @@
      "longest.max": 3.5,
      "thin.min": 0.005,
      "bands.max": 9,
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "sweep-toy-console",
-       "longest.min": 0.15,
-       "longest.max": 0.45,
-       "thin.min": 0.005
-      }
-     ]
+     "tpu.max": 10000
     },
     {
      "id": "sweep-siege",
@@ -3320,9 +3190,6 @@
      "id": "sweep-explosive"
     },
     {
-     "id": "sweep-camera"
-    },
-    {
      "id": "sweep-sport",
      "children": [
       {
@@ -3366,22 +3233,6 @@
      ]
     },
     {
-     "id": "sweep-woodstove",
-     "longest.min": 0.45,
-     "longest.max": 0.7,
-     "scale": {
-      "small": {
-       "high.max": 0.4
-      },
-      "big": {
-       "longest.min": 0.6,
-       "longest.max": 0.9
-      }
-     },
-     "thin.min": 0.005,
-     "tpu.max": 10000
-    },
-    {
      "id": "sweep-shopdisplay",
      "longest.min": 0.5,
      "longest.max": 1,
@@ -3418,9 +3269,6 @@
     },
     {
      "id": "sweep-machine"
-    },
-    {
-     "id": "sweep-sewingmachine"
     }
    ]
   },
@@ -3430,18 +3278,6 @@
     {
      "id": "building-fixed",
      "children": [
-      {
-       "id": "building-fixed-heating",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "thin.min": 0.005,
-       "tpu.max": 10000
-      },
       {
        "id": "building-fixed-cabinet",
        "longest.min": 0.4,
@@ -3528,23 +3364,6 @@
        ]
       },
       {
-       "id": "building-fixed-stove",
-       "longest.min": 0.4,
-       "longest.max": 0.6,
-       "scale": {
-        "small": {
-         "longest.min": 0.4,
-         "longest.max": 0.7
-        },
-        "big": {
-         "longest.min": 1,
-         "longest.max": 1.6
-        }
-       },
-       "thin.min": 0.005,
-       "tpu.max": 10000
-      },
-      {
        "id": "building-fixed-door",
        "high.min": 0.6,
        "high.max": 1.2,
@@ -3620,41 +3439,6 @@
        "longest.min": 0.3,
        "longest.max": 1.2,
        "tpu.max": 5000
-      },
-      {
-       "id": "building-fixed-oven",
-       "longest.min": 0.5,
-       "longest.max": 0.8,
-       "thin.min": 0.005,
-       "scale": {
-        "big": {
-         "longest.min": 0.7,
-         "longest.max": 1.2
-        }
-       },
-       "tpu.max": 10000
-      },
-      {
-       "id": "building-fixed-extractor",
-       "longest.min": 0.4,
-       "longest.max": 0.6,
-       "thin.min": 0.005,
-       "tpu.max": 10000
-      },
-      {
-       "id": "building-fixed-microwave",
-       "longest.min": 0.25,
-       "longest.max": 0.35,
-       "thin.min": 0.012,
-       "tpu.max": 10000
-      },
-      {
-       "id": "building-fixed-fridge",
-       "longest.min": 0.5,
-       "longest.max": 1,
-       "thin.min": 0.012,
-       "bands.max": 6,
-       "tpu.max": 10000
       }
      ]
     },
@@ -3807,13 +3591,6 @@
        "band.ceramic": [
         "ivory"
        ]
-      },
-      {
-       "id": "building-loose-laundry",
-       "longest.min": 0.35,
-       "longest.max": 0.5,
-       "thin.min": 0.005,
-       "tpu.max": 10000
       },
       {
        "id": "building-loose-seating",
@@ -4947,6 +4724,244 @@
          ]
         }
        ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "device",
+   "children": [
+    {
+     "id": "device-appliance",
+     "children": [
+      {
+       "id": "device-appliance-fridge",
+       "longest.min": 0.5,
+       "longest.max": 1,
+       "thin.min": 0.012,
+       "bands.max": 6,
+       "tpu.max": 10000
+      },
+      {
+       "id": "device-appliance-stove",
+       "longest.min": 0.4,
+       "longest.max": 0.6,
+       "scale": {
+        "small": {
+         "longest.min": 0.4,
+         "longest.max": 0.7
+        },
+        "big": {
+         "longest.min": 1,
+         "longest.max": 1.6
+        }
+       },
+       "thin.min": 0.005,
+       "tpu.max": 10000
+      },
+      {
+       "id": "device-appliance-oven",
+       "longest.min": 0.5,
+       "longest.max": 0.8,
+       "thin.min": 0.005,
+       "scale": {
+        "big": {
+         "longest.min": 0.7,
+         "longest.max": 1.2
+        }
+       },
+       "tpu.max": 10000
+      },
+      {
+       "id": "device-appliance-microwave",
+       "longest.min": 0.25,
+       "longest.max": 0.35,
+       "thin.min": 0.012,
+       "tpu.max": 10000
+      },
+      {
+       "id": "device-appliance-extractor",
+       "longest.min": 0.4,
+       "longest.max": 0.6,
+       "thin.min": 0.005,
+       "tpu.max": 10000
+      },
+      {
+       "id": "device-appliance-heating",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "thin.min": 0.005,
+       "tpu.max": 10000
+      },
+      {
+       "id": "device-appliance-laundry",
+       "longest.min": 0.35,
+       "longest.max": 0.5,
+       "thin.min": 0.005,
+       "tpu.max": 10000
+      },
+      {
+       "id": "device-appliance-kitchen",
+       "longest.min": 0.3,
+       "longest.max": 0.6,
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "children": [
+        {
+         "id": "device-appliance-kitchen-coffeemaker",
+         "longest.min": 0.3,
+         "longest.max": 0.45
+        },
+        {
+         "id": "device-appliance-kitchen-toaster",
+         "longest.min": 0.2,
+         "longest.max": 0.35
+        },
+        {
+         "id": "device-appliance-kitchen-blender",
+         "longest.min": 0.25,
+         "longest.max": 0.45
+        }
+       ]
+      },
+      {
+       "id": "device-appliance-sewingmachine"
+      },
+      {
+       "id": "device-appliance-woodstove",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "scale": {
+        "small": {
+         "high.max": 0.4
+        },
+        "big": {
+         "longest.min": 0.6,
+         "longest.max": 0.9
+        }
+       },
+       "thin.min": 0.005,
+       "tpu.max": 10000
+      }
+     ]
+    },
+    {
+     "id": "device-electronics",
+     "children": [
+      {
+       "id": "device-electronics-audio",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "thin.min": 0.007,
+       "tpu.max": 10000,
+       "children": [
+        {
+         "id": "device-electronics-audio-speaker",
+         "longest.min": 0.25,
+         "longest.max": 1
+        },
+        {
+         "id": "device-electronics-audio-mic",
+         "longest.min": 0.15,
+         "longest.max": 0.9
+        },
+        {
+         "id": "device-electronics-audio-phone",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "thin.min": 0.005
+        },
+        {
+         "id": "device-electronics-audio-radio",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "thin.min": 0.005,
+         "children": [
+          {
+           "id": "device-electronics-audio-radio-walkietalkie",
+           "longest.min": 0.2,
+           "longest.max": 0.3
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "device-electronics-camera"
+      },
+      {
+       "id": "device-electronics-computer",
+       "longest.min": 0.2,
+       "longest.max": 0.7,
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "children": [
+        {
+         "id": "device-electronics-computer-tower",
+         "longest.min": 0.3,
+         "longest.max": 0.4
+        },
+        {
+         "id": "device-electronics-computer-keyboard",
+         "longest.min": 0.1,
+         "longest.max": 0.4,
+         "thin.min": 0.012
+        },
+        {
+         "id": "device-electronics-computer-terminal",
+         "longest.min": 0.5,
+         "longest.max": 1.4,
+         "thin.min": 0.012
+        }
+       ]
+      },
+      {
+       "id": "device-electronics-screen",
+       "longest.min": 0.4,
+       "longest.max": 0.7,
+       "thin.min": 0.026,
+       "tpu.max": 10000,
+       "children": [
+        {
+         "id": "device-electronics-screen-tv",
+         "longest.min": 0.3,
+         "longest.max": 1.4,
+         "thin.min": 0.012
+        },
+        {
+         "id": "device-electronics-screen-monitor",
+         "longest.min": 0.3,
+         "longest.max": 0.4
+        }
+       ]
+      },
+      {
+       "id": "device-electronics-printer",
+       "longest.min": 0.3,
+       "longest.max": 0.8,
+       "thin.min": 0.012,
+       "tpu.max": 10000
+      },
+      {
+       "id": "device-electronics-console",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "bands.max": 9,
+       "tpu.max": 10000
+      },
+      {
+       "id": "device-electronics-media",
+       "longest.min": 0.1,
+       "longest.max": 0.35,
+       "thin.min": 0.026,
+       "tpu.max": 10000
       }
      ]
     }
