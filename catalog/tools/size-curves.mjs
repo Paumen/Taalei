@@ -274,7 +274,6 @@ const SIZES = {
   'container-serving-stand': 0.35,
   'container-serving-tray': 0.4,
   'instrument-music-string': 1,
-  'decor-trophy': 0.35,
   'actor-held-sport-ball': 0.22,
   'sweep-toy': 0.3,
   'resource-material-raw-crop-hay': 1.5,
