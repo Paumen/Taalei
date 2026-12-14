@@ -79,7 +79,7 @@ const SHORT_RULER = new Set(['terrain-rock-pebble', 'terrain-remains-deadwood-br
   'storage-box-chest', 'storage-bucket', 'food',
   'resource-material-raw', 'weapon-handheldweapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'sweep-key', 'resource-knowledge-book', 'handheldtool-utensil'];
+const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'resource-key', 'resource-knowledge-book', 'handheldtool-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 

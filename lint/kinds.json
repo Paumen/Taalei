@@ -635,8 +635,32 @@
          "id": "resource-consumable-ammo-ball"
         }
        ]
+      },
+      {
+       "id": "resource-consumable-care",
+       "longest.max": 0.35,
+       "longest.min": 0.05,
+       "thin.min": 0.005
       }
      ]
+    },
+    {
+     "id": "resource-key",
+     "has": [
+      [
+       "metal-iron-mid",
+       "metal-iron-dark",
+       "metal-steel",
+       "metal-gold"
+      ]
+     ],
+     "longest.min": 0.05,
+     "longest.max": 0.3,
+     "thin.min": 0.005,
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 10000
     }
    ]
   },
@@ -1296,24 +1320,6 @@
    "id": "sweep",
    "children": [
     {
-     "id": "sweep-key",
-     "has": [
-      [
-       "metal-iron-mid",
-       "metal-iron-dark",
-       "metal-steel",
-       "metal-gold"
-      ]
-     ],
-     "longest.min": 0.05,
-     "longest.max": 0.3,
-     "thin.min": 0.005,
-     "band.textile-cloth": [
-      "ivory"
-     ],
-     "tpu.max": 10000
-    },
-    {
      "id": "sweep-canopy",
      "longest.min": 0.8,
      "longest.max": 1.2,
@@ -1357,9 +1363,6 @@
      ]
     },
     {
-     "id": "sweep-attachment"
-    },
-    {
      "id": "sweep-forge",
      "longest.min": 0.45,
      "longest.max": 4,
@@ -1399,20 +1402,7 @@
      ]
     },
     {
-     "id": "sweep-lock"
-    },
-    {
-     "id": "sweep-musicgear"
-    },
-    {
      "id": "sweep-machine"
-    },
-    {
-     "id": "sweep-scarecrow",
-     "longest.min": 0.6,
-     "longest.max": 0.9,
-     "thin.min": 0.005,
-     "bands.max": 8
     },
     {
      "id": "sweep-shopfitting",
@@ -1429,12 +1419,6 @@
       "ivory"
      ],
      "bands.max": 6
-    },
-    {
-     "id": "sweep-care",
-     "longest.max": 0.35,
-     "longest.min": 0.05,
-     "thin.min": 0.005
     },
     {
      "id": "sweep-menu",
@@ -2516,6 +2500,9 @@
          }
         }
        ]
+      },
+      {
+       "id": "device-instrument-musicgear"
       }
      ]
     }
@@ -3556,6 +3543,9 @@
        "band.ceramic": [
         "ivory"
        ]
+      },
+      {
+       "id": "buildpart-fixed-awning"
       }
      ]
     }

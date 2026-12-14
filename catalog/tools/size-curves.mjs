@@ -103,7 +103,7 @@ const SIZES = {
   'actor-worn-armor-shield': 0.7,
   'resource-knowledge-book-closed': 0.25,
   'resource-knowledge-book-open': 0.4,
-  'sweep-key': 0.08,
+  'resource-key': 0.08,
   'resource-knowledge-scroll': 0.3,
   'resource-knowledge-scroll-rolled': 0.3,
   'sports-sport-target': 1.2,
