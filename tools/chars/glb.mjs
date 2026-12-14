@@ -141,6 +141,7 @@ export function writeSkinnedPart(file, src, soup, meshName, extras) {
   if (soup.uv) attributes.TEXCOORD_0 = add(new Float32Array(soup.uv), 'VEC2', 5126, 34962);
   attributes.JOINTS_0 = add(new Uint16Array(soup.joints), 'VEC4', 5123, 34962);
   attributes.WEIGHTS_0 = add(new Float32Array(soup.weights), 'VEC4', 5126, 34962);
+  const indices = soup.index ? add(vcount > 65535 ? new Uint32Array(soup.index) : new Uint16Array(soup.index), 'SCALAR', vcount > 65535 ? 5125 : 5123, 34963) : null;
   const ibm = add(new Float32Array(src.accessor(skin.inverseBindMatrices).data), 'MAT4', 5126);
   const bin = Buffer.concat(blobs);
 
@@ -149,7 +150,7 @@ export function writeSkinnedPart(file, src, soup, meshName, extras) {
     scene: 0,
     scenes: [{ nodes: sceneNodes }],
     nodes,
-    meshes: [{ name: meshName, primitives: [{ attributes, material: 0 }] }],
+    meshes: [{ name: meshName, primitives: [{ attributes, ...(indices != null ? { indices } : {}), material: 0 }] }],
     skins: [{ name: skin.name, joints: skin.joints.map((j) => remap.get(j)), inverseBindMatrices: ibm, ...(skin.skeleton != null ? { skeleton: remap.get(skin.skeleton) } : {}) }],
     materials: [sj.materials[soup.material ?? 0]],
     textures: sj.textures,
