@@ -26952,7 +26952,7 @@
    "name": "Actor",
    "type": "kind",
    "description": "Characters, what they wear and what they hold in hand.",
-   "count": 878,
+   "count": 865,
    "color": "#8a6fb0"
   },
   {
@@ -26988,7 +26988,7 @@
    "name": "Held",
    "type": "kind",
    "description": "Something a character can hold and use, and walk around with. It has a clear grip: one for a one-handed item, two for a two-handed one. It typically sticks out, and looks natural and clear when a Taalei character holds it.",
-   "count": 690
+   "count": 677
   },
   {
    "id": "actor-held-shield",
@@ -26996,13 +26996,6 @@
    "type": "kind",
    "description": "shield, buckler",
    "count": 40
-  },
-  {
-   "id": "actor-held-optic",
-   "name": "Optic",
-   "type": "kind",
-   "description": "Optic: a spyglass or binoculars held to the eye.",
-   "count": 11
   },
   {
    "id": "actor-held-umbrella",
@@ -27303,7 +27296,7 @@
    "name": "Craft",
    "type": "kind",
    "description": "magnet",
-   "count": 111
+   "count": 109
   },
   {
    "id": "actor-held-craft-brush",
@@ -28417,7 +28410,7 @@
    "name": "Decor",
    "type": "kind",
    "description": "",
-   "count": 270
+   "count": 233
   },
   {
    "id": "decor-pictureframe",
@@ -28455,24 +28448,10 @@
    "count": 5
   },
   {
-   "id": "decor-scale",
-   "name": "Scale",
-   "type": "kind",
-   "description": "Weighing scale: balance scale, hanging scale, kitchen scale.",
-   "count": 10
-  },
-  {
    "id": "decor-globe",
    "name": "Globe",
    "type": "kind",
    "description": "globe",
-   "count": 6
-  },
-  {
-   "id": "decor-telescope",
-   "name": "Telescope",
-   "type": "kind",
-   "description": "telescope, binoculars",
    "count": 6
   },
   {
@@ -28531,34 +28510,6 @@
    "type": "kind",
    "description": "Statue or sculpted figure, including snowmen and sandcastles.",
    "count": 25
-  },
-  {
-   "id": "decor-clock",
-   "name": "Clock",
-   "type": "kind",
-   "description": "clock, alarm clock, wall clock, grandfather clock",
-   "count": 19
-  },
-  {
-   "id": "decor-clock-wall",
-   "name": "Wall clock",
-   "type": "kind",
-   "description": "wall clock",
-   "count": 3
-  },
-  {
-   "id": "decor-clock-table",
-   "name": "Table clock",
-   "type": "kind",
-   "description": "alarm clock",
-   "count": 5
-  },
-  {
-   "id": "decor-clock-sun",
-   "name": "Sundial",
-   "type": "kind",
-   "description": "sundial",
-   "count": 9
   },
   {
    "id": "decor-planet",
@@ -29444,7 +29395,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 452
+   "count": 415
   },
   {
    "id": "sweep-gym",
@@ -29452,41 +29403,6 @@
    "type": "kind",
    "description": "Gym weight or machine: dumbbell, barbell, kettlebell, plates, treadmill, exercise bike, power rack, punching bag.",
    "count": 10
-  },
-  {
-   "id": "sweep-instrument",
-   "name": "Instrument",
-   "type": "kind",
-   "description": "Musical instruments: gong; bells, strings, drums, horns below.",
-   "count": 32
-  },
-  {
-   "id": "sweep-instrument-bell",
-   "name": "Bell",
-   "type": "kind",
-   "description": "bell",
-   "count": 12
-  },
-  {
-   "id": "sweep-instrument-string",
-   "name": "String instrument",
-   "type": "kind",
-   "description": "lute, guitar, mandolin",
-   "count": 7
-  },
-  {
-   "id": "sweep-instrument-drum",
-   "name": "Drum",
-   "type": "kind",
-   "description": "drum, drum kit",
-   "count": 4
-  },
-  {
-   "id": "sweep-instrument-horn",
-   "name": "Horn",
-   "type": "kind",
-   "description": "horn",
-   "count": 4
   },
   {
    "id": "sweep-arcade",
@@ -31299,6 +31215,111 @@
    "count": 8
   },
   {
+   "id": "instrument",
+   "name": "Instrument",
+   "type": "kind",
+   "description": "",
+   "count": 87
+  },
+  {
+   "id": "instrument-music",
+   "name": "Music instrument",
+   "type": "kind",
+   "description": "Musical instruments: gong; bells, strings, drums, horns below.",
+   "count": 32
+  },
+  {
+   "id": "instrument-music-bell",
+   "name": "Bell",
+   "type": "kind",
+   "description": "bell",
+   "count": 12
+  },
+  {
+   "id": "instrument-music-string",
+   "name": "String instrument",
+   "type": "kind",
+   "description": "lute, guitar, mandolin",
+   "count": 7
+  },
+  {
+   "id": "instrument-music-drum",
+   "name": "Drum",
+   "type": "kind",
+   "description": "drum, drum kit",
+   "count": 4
+  },
+  {
+   "id": "instrument-music-horn",
+   "name": "Horn",
+   "type": "kind",
+   "description": "horn",
+   "count": 4
+  },
+  {
+   "id": "instrument-measuring",
+   "name": "Measuring instrument",
+   "type": "kind",
+   "description": "Made to measure or to look closer: clocks, scales, compasses, telescopes, optics.",
+   "count": 55
+  },
+  {
+   "id": "instrument-measuring-clock",
+   "name": "Clock",
+   "type": "kind",
+   "description": "clock, alarm clock, wall clock, grandfather clock",
+   "count": 19
+  },
+  {
+   "id": "instrument-measuring-clock-wall",
+   "name": "Wall clock",
+   "type": "kind",
+   "description": "wall clock",
+   "count": 3
+  },
+  {
+   "id": "instrument-measuring-clock-table",
+   "name": "Table clock",
+   "type": "kind",
+   "description": "alarm clock",
+   "count": 5
+  },
+  {
+   "id": "instrument-measuring-clock-sun",
+   "name": "Sundial",
+   "type": "kind",
+   "description": "sundial",
+   "count": 9
+  },
+  {
+   "id": "instrument-measuring-scale",
+   "name": "Scale",
+   "type": "kind",
+   "description": "Weighing scale: balance scale, hanging scale, kitchen scale.",
+   "count": 10
+  },
+  {
+   "id": "instrument-measuring-telescope",
+   "name": "Telescope",
+   "type": "kind",
+   "description": "telescope, binoculars",
+   "count": 6
+  },
+  {
+   "id": "instrument-measuring-optic",
+   "name": "Optic",
+   "type": "kind",
+   "description": "Optic: a spyglass or binoculars held to the eye.",
+   "count": 11
+  },
+  {
+   "id": "instrument-measuring-compass",
+   "name": "Compass",
+   "type": "kind",
+   "description": "compass",
+   "count": 3
+  },
+  {
    "id": "pirate",
    "name": "Pirate",
    "type": "theme",
@@ -32471,8 +32492,6 @@
     "env-living-flora-plant-leafy-potted",
     "env-living-flora-plant-cactus",
     "env-living-flora-tree",
-    "sweep-instrument",
-    "sweep-instrument-horn",
     "sweep-target-bullseye",
     "building-fixed-cabinet",
     "building-loose-rug",
@@ -32481,7 +32500,9 @@
     "building-part-pillar",
     "food-baked-bread",
     "device-appliance-stove",
-    "device-appliance-woodstove"
+    "device-appliance-woodstove",
+    "instrument-music",
+    "instrument-music-horn"
    ]
   },
   {
@@ -32765,7 +32786,6 @@
   "actor-held-field-rod",
   "actor-held-field-scythe",
   "actor-held-field-shovel",
-  "actor-held-optic",
   "actor-held-shield",
   "actor-held-umbrella",
   "actor-held-utensil",
@@ -32928,10 +32948,6 @@
   "decor-altar",
   "decor-banner",
   "decor-birdhouse",
-  "decor-clock",
-  "decor-clock-sun",
-  "decor-clock-table",
-  "decor-clock-wall",
   "decor-easel",
   "decor-globe",
   "decor-grave",
@@ -32939,9 +32955,7 @@
   "decor-pictureframe",
   "decor-planet",
   "decor-plinth",
-  "decor-scale",
   "decor-statue",
-  "decor-telescope",
   "decor-totem",
   "decor-trophy",
   "decor-wreath",
@@ -33118,6 +33132,18 @@
   "infra-trap",
   "infra-turbine",
   "infra-well",
+  "instrument-measuring-clock",
+  "instrument-measuring-clock-sun",
+  "instrument-measuring-clock-table",
+  "instrument-measuring-clock-wall",
+  "instrument-measuring-optic",
+  "instrument-measuring-scale",
+  "instrument-measuring-telescope",
+  "instrument-music",
+  "instrument-music-bell",
+  "instrument-music-drum",
+  "instrument-music-horn",
+  "instrument-music-string",
   "light-brazier",
   "light-ceiling",
   "light-ceiling-chandelier",
@@ -33175,11 +33201,6 @@
   "sweep-forge-anvil",
   "sweep-forge-grinder",
   "sweep-gym",
-  "sweep-instrument",
-  "sweep-instrument-bell",
-  "sweep-instrument-drum",
-  "sweep-instrument-horn",
-  "sweep-instrument-string",
   "sweep-key",
   "sweep-shopdisplay",
   "sweep-siege",
@@ -33370,12 +33391,6 @@
    "high.max": 8,
    "longest.min": 0.45,
    "longest.max": 0.6,
-   "tpu.max": 10000
-  },
-  "actor-held-optic": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.8,
    "tpu.max": 10000
   },
   "actor-held-shield": {
@@ -34648,30 +34663,6 @@
    "longest.max": 0.45,
    "tpu.max": 7000
   },
-  "decor-clock": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1,
-   "tpu.max": 5000
-  },
-  "decor-clock-sun": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 2.5,
-   "tpu.max": 10000
-  },
-  "decor-clock-table": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.3,
-   "tpu.max": 5000
-  },
-  "decor-clock-wall": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.4,
-   "tpu.max": 5000
-  },
   "decor-easel": {
    "high.max": 8,
    "longest.min": 0.6,
@@ -34725,22 +34716,10 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
-  "decor-scale": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.45,
-   "tpu.max": 10000
-  },
   "decor-statue": {
    "high.max": 8,
    "longest.min": 0.1,
    "longest.max": 2.5,
-   "tpu.max": 10000
-  },
-  "decor-telescope": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.8,
    "tpu.max": 10000
   },
   "decor-totem": {
@@ -36030,6 +36009,88 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
+  "instrument-measuring": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "instrument-measuring-clock": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1,
+   "tpu.max": 5000
+  },
+  "instrument-measuring-clock-sun": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 2.5,
+   "tpu.max": 10000
+  },
+  "instrument-measuring-clock-table": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.3,
+   "tpu.max": 5000
+  },
+  "instrument-measuring-clock-wall": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.4,
+   "tpu.max": 5000
+  },
+  "instrument-measuring-compass": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "instrument-measuring-optic": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 0.8,
+   "tpu.max": 10000
+  },
+  "instrument-measuring-scale": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.45,
+   "tpu.max": 10000
+  },
+  "instrument-measuring-telescope": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.8,
+   "tpu.max": 10000
+  },
+  "instrument-music": {
+   "high.max": 8,
+   "longest.min": 0.35,
+   "longest.max": 1.6,
+   "tpu.max": 5000
+  },
+  "instrument-music-bell": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
+  "instrument-music-drum": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 1,
+   "tpu.max": 5000
+  },
+  "instrument-music-horn": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.5,
+   "tpu.max": 5000
+  },
+  "instrument-music-string": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.6,
+   "tpu.max": 5000
+  },
   "light": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -36468,36 +36529,6 @@
    "longest.min": 0.15,
    "longest.max": 0.7,
    "tpu.max": 10000
-  },
-  "sweep-instrument": {
-   "high.max": 8,
-   "longest.min": 0.35,
-   "longest.max": 1.6,
-   "tpu.max": 5000
-  },
-  "sweep-instrument-bell": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
-  "sweep-instrument-drum": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 1,
-   "tpu.max": 5000
-  },
-  "sweep-instrument-horn": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.5,
-   "tpu.max": 5000
-  },
-  "sweep-instrument-string": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.6,
-   "tpu.max": 5000
   },
   "sweep-key": {
    "high.max": 8,
@@ -37602,36 +37633,6 @@
    "longest.max": 1.6,
    "tpu.max": 10000
   },
-  "sweep-instrument scale-small": {
-   "high.max": 8,
-   "longest.min": 0.175,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
-  "sweep-instrument-bell scale-small": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.4,
-   "tpu.max": 5000
-  },
-  "sweep-instrument-string scale-small": {
-   "high.max": 8,
-   "longest.min": 0.225,
-   "longest.max": 0.3,
-   "tpu.max": 5000
-  },
-  "sweep-instrument-drum scale-small": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.5,
-   "tpu.max": 5000
-  },
-  "sweep-instrument-horn scale-small": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.35,
-   "tpu.max": 5000
-  },
   "sweep-target-bullseye scale-small": {
    "high.max": 8,
    "longest.min": 0.15,
@@ -37868,6 +37869,36 @@
    "longest.min": 0.6,
    "longest.max": 0.9,
    "tpu.max": 10000
+  },
+  "instrument-music scale-small": {
+   "high.max": 8,
+   "longest.min": 0.175,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
+  "instrument-music-bell scale-small": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 0.4,
+   "tpu.max": 5000
+  },
+  "instrument-music-string scale-small": {
+   "high.max": 8,
+   "longest.min": 0.225,
+   "longest.max": 0.3,
+   "tpu.max": 5000
+  },
+  "instrument-music-drum scale-small": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.5,
+   "tpu.max": 5000
+  },
+  "instrument-music-horn scale-small": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.35,
+   "tpu.max": 5000
   }
  },
  "models": [
@@ -38253,7 +38284,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.52,
+   "thickRel": 1.55,
    "lint": [
     {
      "level": "error",
@@ -40318,7 +40349,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.73,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -40963,7 +40994,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.92,
+   "thickRel": 1.96,
    "lint": [
     {
      "level": "warning",
@@ -48522,7 +48553,7 @@
    "collection": "avra",
    "name": "scales",
    "hash": "d368450b2f",
-   "kind": "decor-scale",
+   "kind": "instrument-measuring-scale",
    "size": "s",
    "wdh": [
     0.373,
@@ -50673,12 +50704,12 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.45,
+   "thickRel": 0.46,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
+     "text": "I01 thickRel 0.46 wants min 0.5"
     }
    ]
   },
@@ -58910,7 +58941,7 @@
    "collection": "emace",
    "name": "telescope-legs",
    "hash": "578c67317c",
-   "kind": "decor-telescope",
+   "kind": "instrument-measuring-telescope",
    "size": "m",
    "wdh": [
     0.451,
@@ -58957,7 +58988,7 @@
    "collection": "emace",
    "name": "telescope-stand",
    "hash": "b8be05365e",
-   "kind": "decor-telescope",
+   "kind": "instrument-measuring-telescope",
    "size": "m",
    "wdh": [
     0.725,
@@ -59000,14 +59031,14 @@
     "wood-dark"
    ],
    "variant": "emace-80s/telescope-stand",
-   "thickRel": 0.54
+   "thickRel": 0.53
   },
   {
    "kit": "emace-80s",
    "collection": "emace",
    "name": "telescope",
    "hash": "216f940a10",
-   "kind": "decor-telescope",
+   "kind": "instrument-measuring-telescope",
    "size": "m",
    "wdh": [
     0.725,
@@ -66338,7 +66369,7 @@
     "stone-rock",
     "wood-dark"
    ],
-   "thickRel": 1.44,
+   "thickRel": 1.41,
    "lint": [
     {
      "level": "warning",
@@ -89789,7 +89820,7 @@
    "collection": "fs-modular",
    "name": "bell-a",
    "hash": "73ead3182d",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "m",
    "wdh": [
     0.504,
@@ -96456,7 +96487,7 @@
    "kit": "household",
    "name": "alarm-clock",
    "hash": "eb07c90869",
-   "kind": "decor-clock-table",
+   "kind": "instrument-measuring-clock-table",
    "size": "s",
    "wdh": [
     0.166,
@@ -96807,7 +96838,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 2.08
+   "thickRel": 2.04
   },
   {
    "kit": "household",
@@ -98103,13 +98134,13 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 1.92
+   "thickRel": 1.89
   },
   {
    "kit": "household",
    "name": "grandfather-clock",
    "hash": "7b2ee8c0da",
-   "kind": "decor-clock",
+   "kind": "instrument-measuring-clock",
    "size": "m",
    "wdh": [
     0.21,
@@ -98797,7 +98828,7 @@
     "ceramic-mid",
     "ct"
    ],
-   "thickRel": 2.42
+   "thickRel": 2.37
   },
   {
    "kit": "household",
@@ -99540,7 +99571,7 @@
    "kit": "household",
    "name": "telescope",
    "hash": "6c279a62dd",
-   "kind": "decor-telescope",
+   "kind": "instrument-measuring-telescope",
    "size": "m",
    "wdh": [
     0.343,
@@ -99584,7 +99615,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.75,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -99820,7 +99851,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.04
   },
   {
    "kit": "household",
@@ -103045,7 +103076,7 @@
     "ka_ching"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.5,
+   "thickRel": 1.53,
    "lint": [
     {
      "level": "warning",
@@ -103099,7 +103130,7 @@
     "tba"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.5,
+   "thickRel": 1.53,
    "lint": [
     {
      "level": "warning",
@@ -103810,7 +103841,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 1
+   "thickRel": 1.02
   },
   {
    "kit": "isa-bakery",
@@ -103861,7 +103892,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 1
+   "thickRel": 1.02
   },
   {
    "kit": "isa-bakery",
@@ -105118,7 +105149,7 @@
    "collection": "isa-tt",
    "name": "scale",
    "hash": "9a7ff31f14",
-   "kind": "decor-scale",
+   "kind": "instrument-measuring-scale",
    "size": "s",
    "wdh": [
     0.216,
@@ -135890,7 +135921,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "kay-dun-2",
@@ -156470,7 +156501,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 2.21,
+   "thickRel": 2.17,
    "lint": [
     {
      "level": "warning",
@@ -161036,7 +161067,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.83
   },
   {
    "kit": "kay-hexagon",
@@ -161375,7 +161406,7 @@
    "kit": "kay-holiday",
    "name": "bell-banded",
    "hash": "0014bb33c5",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "s",
    "wdh": [
     0.242,
@@ -161419,7 +161450,7 @@
    "kit": "kay-holiday",
    "name": "bell-decorated",
    "hash": "6ea50e4d0e",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "s",
    "wdh": [
     0.242,
@@ -161465,7 +161496,7 @@
    "kit": "kay-holiday",
    "name": "bell",
    "hash": "fff3670ffd",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "s",
    "wdh": [
     0.242,
@@ -163572,7 +163603,7 @@
     "special-food",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.83
   },
   {
    "kit": "kay-minigame",
@@ -165170,7 +165201,7 @@
      }
     }
    ],
-   "thickRel": 0.66,
+   "thickRel": 0.64,
    "lint": [
     {
      "level": "warning",
@@ -166673,7 +166704,7 @@
    "kit": "kay-mixed",
    "name": "guitar-a",
    "hash": "2e73c219a0",
-   "kind": "sweep-instrument-string",
+   "kind": "instrument-music-string",
    "size": "m",
    "wdh": [
     0.254,
@@ -166741,7 +166772,7 @@
    "kit": "kay-mixed",
    "name": "guitar-b",
    "hash": "cdc3899690",
-   "kind": "sweep-instrument-string",
+   "kind": "instrument-music-string",
    "size": "m",
    "wdh": [
     0.254,
@@ -166850,7 +166881,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.41,
+   "thickRel": 1.44,
    "lint": [
     {
      "level": "warning",
@@ -179091,7 +179122,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.09
   },
   {
    "kit": "kay-space",
@@ -182107,7 +182138,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 2.02
+   "thickRel": 1.98
   },
   {
    "kit": "kay-spook",
@@ -182547,7 +182578,7 @@
    "collection": "kay-rpg",
    "name": "compass-base",
    "hash": "63d6a487b1",
-   "kind": "sweep",
+   "kind": "instrument-measuring-compass",
    "size": "s",
    "wdh": [
     0.104,
@@ -182610,7 +182641,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.23,
+   "thickRel": 1.45,
    "lint": [
     {
      "level": "error",
@@ -183128,7 +183159,7 @@
    "collection": "kay-rpg",
    "name": "magnifying-glass",
    "hash": "8c69726a20",
-   "kind": "actor-held-optic",
+   "kind": "instrument-measuring-optic",
    "size": "s",
    "wdh": [
     0.14,
@@ -186153,7 +186184,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.49,
+   "thickRel": 1.52,
    "lint": [
     {
      "level": "warning",
@@ -187435,7 +187466,7 @@
     "ken",
     "metal-gold"
    ],
-   "thickRel": 0.75
+   "thickRel": 0.74
   },
   {
    "kit": "ken-arena",
@@ -187609,7 +187640,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.93
   },
   {
    "kit": "ken-arena",
@@ -202684,7 +202715,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.39,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
@@ -213113,7 +213144,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-grave/altar-stone",
-   "thickRel": 1.89
+   "thickRel": 1.85
   },
   {
    "kit": "ken-grave",
@@ -213160,7 +213191,7 @@
     "wood-mid"
    ],
    "variant": "ken-grave/altar-stone",
-   "thickRel": 1.95
+   "thickRel": 1.92
   },
   {
    "kit": "ken-grave",
@@ -218202,7 +218233,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 1.41
+   "thickRel": 1.39
   },
   {
    "kit": "ken-holiday",
@@ -218247,7 +218278,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 1.94
+   "thickRel": 1.91
   },
   {
    "kit": "ken-holiday",
@@ -218487,7 +218518,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-holiday/wreath",
-   "thickRel": 1.08
+   "thickRel": 1.06
   },
   {
    "kit": "ken-holiday",
@@ -218531,7 +218562,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-holiday/wreath",
-   "thickRel": 1.09
+   "thickRel": 1.07
   },
   {
    "kit": "ken-industrial",
@@ -220627,7 +220658,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.97
   },
   {
    "kit": "ken-market",
@@ -231856,7 +231887,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.27,
+   "thickRel": 1.29,
    "lint": [
     {
      "level": "warning",
@@ -244076,7 +244107,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.29
+   "thickRel": 1.31
   },
   {
    "kit": "ken-space",
@@ -244129,7 +244160,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.5
+   "thickRel": 1.53
   },
   {
    "kit": "ken-space",
@@ -244183,7 +244214,7 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "ken-space",
@@ -244233,7 +244264,7 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 0.97
+   "thickRel": 0.99
   },
   {
    "kit": "ken-space",
@@ -248774,7 +248805,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.26
+   "thickRel": 1.28
   },
   {
    "kit": "ken-station",
@@ -248828,7 +248859,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.48
+   "thickRel": 1.51
   },
   {
    "kit": "ken-station",
@@ -269301,7 +269332,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.36
+   "thickRel": 0.37
   },
   {
    "kit": "lpa-construction",
@@ -270090,7 +270121,7 @@
    "kit": "lpa-construction",
    "name": "level",
    "hash": "8ab3893ca5",
-   "kind": "actor-held-craft",
+   "kind": "instrument-measuring",
    "size": "s",
    "wdh": [
     0.417,
@@ -270130,7 +270161,7 @@
     "plastic",
     "special-liquid"
    ],
-   "thickRel": 1.66
+   "thickRel": 2.66
   },
   {
    "kit": "lpa-construction",
@@ -271389,7 +271420,7 @@
    "kit": "lpa-construction",
    "name": "tape-measure",
    "hash": "a172cad70f",
-   "kind": "actor-held-craft",
+   "kind": "instrument-measuring",
    "size": "s",
    "wdh": [
     0.061,
@@ -271429,7 +271460,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 1.11
+   "thickRel": 1.78
   },
   {
    "kit": "lpa-construction",
@@ -271563,7 +271594,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.7
   },
   {
    "kit": "lpa-construction",
@@ -272948,7 +272979,7 @@
    "kit": "lpa-home",
    "name": "alarm-clock",
    "hash": "2da7252c05",
-   "kind": "decor-clock-table",
+   "kind": "instrument-measuring-clock-table",
    "size": "s",
    "wdh": [
     0.188,
@@ -273939,7 +273970,7 @@
    "kit": "lpa-home",
    "name": "clock",
    "hash": "1f75289f58",
-   "kind": "decor-clock-wall",
+   "kind": "instrument-measuring-clock-wall",
    "size": "s",
    "wdh": [
     0.364,
@@ -274793,7 +274824,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.66
+   "thickRel": 1.63
   },
   {
    "kit": "lpa-home",
@@ -279065,7 +279096,7 @@
    "kit": "lpa-weapons",
    "name": "mandolin",
    "hash": "201da8ca7f",
-   "kind": "sweep-instrument-string",
+   "kind": "instrument-music-string",
    "size": "s",
    "wdh": [
     0.151,
@@ -283278,7 +283309,7 @@
     "lpa",
     "wood-light"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.97
   },
   {
    "kit": "lpa-west",
@@ -283318,7 +283349,7 @@
     "metal-iron-mid",
     "pickup"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.52
   },
   {
    "kit": "lpa-west",
@@ -286853,7 +286884,7 @@
    "kit": "m3-base",
    "name": "acoustic-guitar",
    "hash": "2d4778fa99",
-   "kind": "sweep-instrument-string",
+   "kind": "instrument-music-string",
    "size": "m",
    "wdh": [
     0.276,
@@ -287070,7 +287101,7 @@
    "kit": "m3-base",
    "name": "antique-clock-01",
    "hash": "4f2e89f461",
-   "kind": "decor-clock-table",
+   "kind": "instrument-measuring-clock-table",
    "size": "s",
    "wdh": [
     0.25,
@@ -288300,7 +288331,7 @@
    "kit": "m3-base",
    "name": "bell-01",
    "hash": "9f143f2b8d",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "s",
    "wdh": [
     0.207,
@@ -288436,7 +288467,7 @@
    "kit": "m3-base",
    "name": "binoculars",
    "hash": "3f15e51c89",
-   "kind": "actor-held-optic",
+   "kind": "instrument-measuring-optic",
    "size": "s",
    "wdh": [
     0.22,
@@ -288526,7 +288557,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.97
+   "thickRel": 1.93
   },
   {
    "kit": "m3-base",
@@ -288949,7 +288980,7 @@
     "textile-cloth-light",
     "wood-mid"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.82
   },
   {
    "kit": "m3-base",
@@ -291219,7 +291250,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 1.29,
+   "thickRel": 1.27,
    "lint": [
     {
      "level": "warning",
@@ -291465,7 +291496,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 2.56
+   "thickRel": 2.51
   },
   {
    "kit": "m3-base",
@@ -294050,7 +294081,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.82,
+   "thickRel": 1.78,
    "lint": [
     {
      "level": "warning",
@@ -294215,12 +294246,12 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 0.38,
+   "thickRel": 0.37,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
+     "text": "I01 thickRel 0.37 wants min 0.5"
     }
    ]
   },
@@ -295460,7 +295491,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.65
+   "thickRel": 1.68
   },
   {
    "kit": "m3-base",
@@ -295912,7 +295943,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 0.59,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "warning",
@@ -296325,7 +296356,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 6.8,
+   "thickRel": 6.93,
    "lint": [
     {
      "level": "error",
@@ -296573,7 +296604,7 @@
    "kit": "m3-base",
    "name": "electric-guitar",
    "hash": "bac49081d1",
-   "kind": "sweep-instrument-string",
+   "kind": "instrument-music-string",
    "size": "m",
    "wdh": [
     0.205,
@@ -297303,7 +297334,7 @@
    "kit": "m3-base",
    "name": "fire-alarm-bell",
    "hash": "211e318f9c",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "s",
    "wdh": [
     0.31,
@@ -298940,7 +298971,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.32,
+   "thickRel": 0.33,
    "lint": [
     {
      "level": "warning",
@@ -299257,7 +299288,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.02
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -299833,7 +299864,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 2.11,
+   "thickRel": 2.07,
    "lint": [
     {
      "level": "warning",
@@ -299846,7 +299877,7 @@
    "kit": "m3-base",
    "name": "glockenspiel",
    "hash": "2529c4fb18",
-   "kind": "sweep-instrument",
+   "kind": "instrument-music",
    "size": "s",
    "wdh": [
     0.367,
@@ -300849,7 +300880,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.54,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "warning",
@@ -300901,7 +300932,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/guitar-wall-hanger-01",
-   "thickRel": 0.89
+   "thickRel": 0.9
   },
   {
    "kit": "m3-base",
@@ -300946,7 +300977,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/guitar-wall-hanger-01",
-   "thickRel": 0.89
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -301234,7 +301265,7 @@
    "kit": "m3-base",
    "name": "hand-bell",
    "hash": "9f07414e29",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "s",
    "wdh": [
     0.163,
@@ -301318,7 +301349,7 @@
    "kit": "m3-base",
    "name": "hand-mirror",
    "hash": "4665a64d1a",
-   "kind": "actor-held-optic",
+   "kind": "instrument-measuring-optic",
    "size": "s",
    "wdh": [
     0.157,
@@ -302085,7 +302116,7 @@
    "kit": "m3-base",
    "name": "honk-honk-horn",
    "hash": "74495fdf1a",
-   "kind": "sweep-instrument-horn",
+   "kind": "instrument-music-horn",
    "size": "s",
    "wdh": [
     0.353,
@@ -302128,7 +302159,7 @@
    "kit": "m3-base",
    "name": "horn",
    "hash": "112dac1bc5",
-   "kind": "sweep-instrument-horn",
+   "kind": "instrument-music-horn",
    "size": "s",
    "wdh": [
     0.446,
@@ -302218,7 +302249,7 @@
     "metal-iron-mid",
     "pickup"
    ],
-   "thickRel": 0.5,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
@@ -307322,7 +307353,7 @@
    "kit": "m3-base",
    "name": "magnifying-glass",
    "hash": "faa8816ed6",
-   "kind": "actor-held-optic",
+   "kind": "instrument-measuring-optic",
    "size": "s",
    "wdh": [
     0.189,
@@ -307825,7 +307856,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 0.41
+   "thickRel": 0.4
   },
   {
    "kit": "m3-base",
@@ -308604,7 +308635,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 2.82
+   "thickRel": 2.77
   },
   {
    "kit": "m3-base",
@@ -310090,7 +310121,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.14,
+   "thickRel": 1.16,
    "lint": [
     {
      "level": "warning",
@@ -311994,7 +312025,7 @@
    "kit": "m3-base",
    "name": "piano",
    "hash": "5c6bfac2fc",
-   "kind": "sweep-instrument",
+   "kind": "instrument-music",
    "size": "m",
    "wdh": [
     0.762,
@@ -312637,12 +312668,12 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     },
     {
      "level": "warning",
@@ -312732,7 +312763,7 @@
     "m3",
     "stone-masonry-mid"
    ],
-   "thickRel": 2.18
+   "thickRel": 2.14
   },
   {
    "kit": "m3-base",
@@ -313850,7 +313881,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 2.11,
+   "thickRel": 2.07,
    "lint": [
     {
      "level": "warning",
@@ -316765,7 +316796,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.57,
+   "thickRel": 0.58,
    "lint": [
     {
      "level": "warning",
@@ -317048,7 +317079,7 @@
    "kit": "m3-base",
    "name": "service-bell",
    "hash": "83b0c002ad",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "s",
    "wdh": [
     0.211,
@@ -319122,7 +319153,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.49
+   "thickRel": 1.52
   },
   {
    "kit": "m3-base",
@@ -319641,7 +319672,7 @@
     "m3",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.64
+   "thickRel": 1.61
   },
   {
    "kit": "m3-base",
@@ -319940,7 +319971,7 @@
     "metal-gold",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.51
+   "thickRel": 1.48
   },
   {
    "kit": "m3-base",
@@ -322484,7 +322515,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.2
   },
   {
    "kit": "m3-base",
@@ -323233,7 +323264,7 @@
    "kit": "m3-base",
    "name": "vintage-horn",
    "hash": "d84828fecf",
-   "kind": "sweep-instrument-horn",
+   "kind": "instrument-music-horn",
    "size": "s",
    "wdh": [
     0.404,
@@ -323704,7 +323735,7 @@
    "kit": "m3-base",
    "name": "wall-clock",
    "hash": "51c426fe9b",
-   "kind": "decor-clock-wall",
+   "kind": "instrument-measuring-clock-wall",
    "size": "s",
    "wdh": [
     0.298,
@@ -326505,7 +326536,7 @@
    "kit": "makeup",
    "name": "hand-mirror",
    "hash": "4370554257",
-   "kind": "actor-held-optic",
+   "kind": "instrument-measuring-optic",
    "size": "s",
    "wdh": [
     0.111,
@@ -334909,13 +334940,13 @@
     "pm",
     "wood-dark"
    ],
-   "thickRel": 0.63
+   "thickRel": 0.64
   },
   {
    "kit": "pm-store",
    "name": "bell",
    "hash": "0d12f2c689",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "s",
    "wdh": [
     0.2,
@@ -335283,7 +335314,7 @@
     "plastic",
     "pm"
    ],
-   "thickRel": 1.63,
+   "thickRel": 1.6,
    "lint": [
     {
      "level": "warning",
@@ -336036,7 +336067,7 @@
     "pm",
     "special-liquid"
    ],
-   "thickRel": 2.35
+   "thickRel": 2.3
   },
   {
    "kit": "pm-store",
@@ -340782,7 +340813,7 @@
    "kit": "quat-apocalypse",
    "name": "guitar",
    "hash": "343c980f83",
-   "kind": "sweep-instrument-string",
+   "kind": "instrument-music-string",
    "size": "m",
    "wdh": [
     0.227,
@@ -346280,7 +346311,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-dun-1/pedestal",
-   "thickRel": 1.97
+   "thickRel": 1.94
   },
   {
    "kit": "quat-dun-1",
@@ -346323,7 +346354,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-dun-1/pedestal",
-   "thickRel": 1.9
+   "thickRel": 1.86
   },
   {
    "kit": "quat-dun-1",
@@ -347170,7 +347201,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-dun-1/pedestal",
-   "thickRel": 1.9
+   "thickRel": 1.87
   },
   {
    "kit": "quat-dun-2",
@@ -347299,7 +347330,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.56,
+   "thickRel": 0.57,
    "lint": [
     {
      "level": "warning",
@@ -361662,7 +361693,7 @@
    "collection": "quat-medieval",
    "name": "bell",
    "hash": "6a2b6512c1",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "m",
    "wdh": [
     0.69,
@@ -370786,7 +370817,7 @@
    "kit": "quat-pirate",
    "name": "lute",
    "hash": "e4a7efa798",
-   "kind": "sweep-instrument-string",
+   "kind": "instrument-music-string",
    "size": "m",
    "wdh": [
     0.191,
@@ -373440,7 +373471,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.43
+   "thickRel": 1.4
   },
   {
    "kit": "quat-props",
@@ -375963,7 +375994,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.54
+   "thickRel": 0.55
   },
   {
    "kit": "quat-props",
@@ -378224,7 +378255,7 @@
     "pickup",
     "qua"
    ],
-   "thickRel": 1.37,
+   "thickRel": 1.4,
    "lint": [
     {
      "level": "warning",
@@ -390643,7 +390674,7 @@
    "kit": "quat-survival",
    "name": "compass-anim",
    "hash": "ea8e8a6400",
-   "kind": "sweep",
+   "kind": "instrument-measuring-compass",
    "size": "s",
    "wdh": [
     0.135,
@@ -390695,7 +390726,7 @@
     "hop-settle"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.68,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "error",
@@ -390708,7 +390739,7 @@
    "kit": "quat-survival",
    "name": "compass",
    "hash": "3acaeee135",
-   "kind": "sweep",
+   "kind": "instrument-measuring-compass",
    "size": "s",
    "wdh": [
     0.135,
@@ -390750,7 +390781,7 @@
     "qua"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.68,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "error",
@@ -395365,12 +395396,12 @@
     "qua",
     "wood-mid"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.43,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "I01 thickRel 0.43 wants min 0.5"
     }
    ]
   },
@@ -401774,7 +401805,7 @@
     "rey",
     "wood-mid"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.89
   },
   {
    "kit": "rey-studio",
@@ -402389,13 +402420,13 @@
     "mounted",
     "rgp"
    ],
-   "thickRel": 1
+   "thickRel": 0.98
   },
   {
    "kit": "rgp-asia",
    "name": "drum",
    "hash": "9260d8f173",
-   "kind": "sweep-instrument-drum",
+   "kind": "instrument-music-drum",
    "size": "m",
    "wdh": [
     0.603,
@@ -403176,7 +403207,7 @@
    "kit": "rgp-asia",
    "name": "gong",
    "hash": "aafd44a88c",
-   "kind": "sweep-instrument",
+   "kind": "instrument-music",
    "size": "m",
    "wdh": [
     0.953,
@@ -416124,7 +416155,7 @@
     "sailing",
     "wood-dark"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.83
   },
   {
    "kit": "rgp-props",
@@ -417413,7 +417444,7 @@
    "collection": "rgp",
    "name": "clock",
    "hash": "f47f6c8dff",
-   "kind": "decor-clock-table",
+   "kind": "instrument-measuring-clock-table",
    "size": "s",
    "wdh": [
     0.226,
@@ -417618,7 +417649,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.6
+   "thickRel": 1.57
   },
   {
    "kit": "rgp-vintage",
@@ -417870,7 +417901,7 @@
    "collection": "rgp",
    "name": "telescope",
    "hash": "38e34a0b0b",
-   "kind": "decor-telescope",
+   "kind": "instrument-measuring-telescope",
    "size": "m",
    "wdh": [
     0.237,
@@ -417908,7 +417939,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "warning",
@@ -418921,7 +418952,7 @@
    "collection": "rgp",
    "name": "war-horn",
    "hash": "f9238b2d20",
-   "kind": "sweep-instrument-horn",
+   "kind": "instrument-music-horn",
    "size": "s",
    "wdh": [
     0.148,
@@ -423249,7 +423280,7 @@
     "sq",
     "wood-dark"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.81
   },
   {
    "kit": "sq-cards",
@@ -424721,7 +424752,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 2.05,
+   "thickRel": 2.09,
    "lint": [
     {
      "level": "error",
@@ -424930,7 +424961,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.58,
+   "thickRel": 1.61,
    "lint": [
     {
      "level": "warning",
@@ -426393,7 +426424,7 @@
    "collection": "sq-props",
    "name": "armillary-sphere",
    "hash": "f5f6d7cd41",
-   "kind": "decor",
+   "kind": "instrument-measuring",
    "size": "s",
    "wdh": [
     0.34,
@@ -426496,7 +426527,7 @@
    "collection": "sq-props",
    "name": "orrery",
    "hash": "98d931a2cf",
-   "kind": "decor",
+   "kind": "instrument-measuring",
    "size": "s",
    "wdh": [
     0.464,
@@ -426544,14 +426575,14 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.59
   },
   {
    "kit": "sq-observatory",
    "collection": "sq-props",
    "name": "refractor-telescope",
    "hash": "2cf172d10e",
-   "kind": "decor-telescope",
+   "kind": "instrument-measuring-telescope",
    "size": "m",
    "wdh": [
     0.284,
@@ -426599,7 +426630,7 @@
     "sq",
     "wood-dark"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.81
   },
   {
    "kit": "sq-observatory",
@@ -426916,7 +426947,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.87,
+   "thickRel": 0.88,
    "lint": [
     {
      "level": "warning",
@@ -426930,7 +426961,7 @@
    "collection": "sq-props",
    "name": "pace-clock",
    "hash": "a5f917bea7",
-   "kind": "decor-clock",
+   "kind": "instrument-measuring-clock",
    "size": "m",
    "wdh": [
     0.245,
@@ -427914,7 +427945,7 @@
    "collection": "sq-props",
    "name": "drum-kit",
    "hash": "d89ea36e15",
-   "kind": "sweep-instrument-drum",
+   "kind": "instrument-music-drum",
    "size": "m",
    "wdh": [
     0.771,
@@ -440630,7 +440661,7 @@
    "kit": "styloo-school",
    "name": "centrifuge",
    "hash": "8d32338477",
-   "kind": "sweep",
+   "kind": "instrument-measuring",
    "size": "s",
    "wdh": [
     0.226,
@@ -440671,14 +440702,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.14,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0152 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.34
   },
   {
    "kit": "styloo-school",
@@ -441268,7 +441292,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 2.06
+   "thickRel": 2.1
   },
   {
    "kit": "styloo-school",
@@ -441396,7 +441420,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.56
   },
   {
    "kit": "styloo-school",
@@ -441566,7 +441590,7 @@
     "sty",
     "tba"
    ],
-   "thickRel": 2.04
+   "thickRel": 2.01
   },
   {
    "kit": "styloo-school",
@@ -441810,7 +441834,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "warning",
@@ -442048,7 +442072,7 @@
    "kit": "styloo-school",
    "name": "microscope",
    "hash": "fd731c31bc",
-   "kind": "sweep",
+   "kind": "instrument-measuring",
    "size": "s",
    "wdh": [
     0.177,
@@ -442091,12 +442115,12 @@
     "sty",
     "tba"
    ],
-   "thickRel": 1.05,
+   "thickRel": 1.24,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0079 wants min 0.026"
+     "text": "G27 minWall 0.0079 wants min 0.012"
     }
    ]
   },
@@ -442148,7 +442172,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.43,
    "lint": [
     {
      "level": "warning",
@@ -445199,7 +445223,7 @@
    "kit": "styloo-school",
    "name": "wall-clock",
    "hash": "e73657196f",
-   "kind": "decor-clock-wall",
+   "kind": "instrument-measuring-clock-wall",
    "size": "s",
    "wdh": [
     0.274,
@@ -447049,7 +447073,7 @@
    "kit": "taalei-kit",
    "name": "balance-scale-chunky",
    "hash": "80aab5dd1e",
-   "kind": "decor-scale",
+   "kind": "instrument-measuring-scale",
    "size": "s",
    "wdh": [
     0.377,
@@ -447093,7 +447117,7 @@
    "kit": "taalei-kit",
    "name": "balance-scale-ornate",
    "hash": "8197c1027c",
-   "kind": "decor-scale",
+   "kind": "instrument-measuring-scale",
    "size": "s",
    "wdh": [
     0.308,
@@ -447138,7 +447162,7 @@
    "kit": "taalei-kit",
    "name": "balance-scale",
    "hash": "2f6238fd66",
-   "kind": "decor-scale",
+   "kind": "instrument-measuring-scale",
    "size": "s",
    "wdh": [
     0.38,
@@ -447483,7 +447507,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.84,
+   "thickRel": 1.8,
    "lint": [
     {
      "level": "warning",
@@ -448778,7 +448802,7 @@
    "kit": "taalei-kit",
    "name": "hanging-scale-apothecary",
    "hash": "ca6e0d605a",
-   "kind": "decor-scale",
+   "kind": "instrument-measuring-scale",
    "size": "s",
    "wdh": [
     0.379,
@@ -448823,7 +448847,7 @@
    "kit": "taalei-kit",
    "name": "hanging-scale-chunky",
    "hash": "76f0c538db",
-   "kind": "decor-scale",
+   "kind": "instrument-measuring-scale",
    "size": "s",
    "wdh": [
     0.362,
@@ -448868,7 +448892,7 @@
    "kit": "taalei-kit",
    "name": "hanging-scale-minimal",
    "hash": "52293ef1f1",
-   "kind": "decor-scale",
+   "kind": "instrument-measuring-scale",
    "size": "s",
    "wdh": [
     0.393,
@@ -448912,7 +448936,7 @@
    "kit": "taalei-kit",
    "name": "hanging-scale-wooden",
    "hash": "63a4058ca3",
-   "kind": "decor-scale",
+   "kind": "instrument-measuring-scale",
    "size": "s",
    "wdh": [
     0.389,
@@ -448963,7 +448987,7 @@
    "kit": "taalei-kit",
    "name": "hanging-scale",
    "hash": "4d0f32cea0",
-   "kind": "decor-scale",
+   "kind": "instrument-measuring-scale",
    "size": "s",
    "wdh": [
     0.35,
@@ -449049,7 +449073,7 @@
    "kit": "taalei-kit",
    "name": "hourglass",
    "hash": "740e26468c",
-   "kind": "decor-clock-table",
+   "kind": "instrument-measuring-clock-table",
    "size": "s",
    "wdh": [
     0.145,
@@ -449728,7 +449752,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.68,
+   "thickRel": 0.7,
    "lint": [
     {
      "level": "warning",
@@ -450073,7 +450097,7 @@
      }
     }
    ],
-   "thickRel": 2.4,
+   "thickRel": 2.36,
    "lint": [
     {
      "level": "warning",
@@ -453012,7 +453036,7 @@
    "kit": "taalei-kit",
    "name": "spyglass-collapsed",
    "hash": "a4857cf10c",
-   "kind": "actor-held-optic",
+   "kind": "instrument-measuring-optic",
    "size": "s",
    "wdh": [
     0.295,
@@ -453062,7 +453086,7 @@
    "kit": "taalei-kit",
    "name": "spyglass-dark",
    "hash": "74df5206c3",
-   "kind": "actor-held-optic",
+   "kind": "instrument-measuring-optic",
    "size": "s",
    "wdh": [
     0.404,
@@ -453113,7 +453137,7 @@
    "kit": "taalei-kit",
    "name": "spyglass-long",
    "hash": "aeba982fe7",
-   "kind": "actor-held-optic",
+   "kind": "instrument-measuring-optic",
    "size": "m",
    "wdh": [
     0.553,
@@ -453166,7 +453190,7 @@
    "kit": "taalei-kit",
    "name": "spyglass-modern",
    "hash": "dfee66e4ad",
-   "kind": "actor-held-optic",
+   "kind": "instrument-measuring-optic",
    "size": "s",
    "wdh": [
     0.245,
@@ -453212,7 +453236,7 @@
    "kit": "taalei-kit",
    "name": "spyglass-white",
    "hash": "48fb051db4",
-   "kind": "actor-held-optic",
+   "kind": "instrument-measuring-optic",
    "size": "s",
    "wdh": [
     0.404,
@@ -453261,7 +453285,7 @@
    "kit": "taalei-kit",
    "name": "spyglass",
    "hash": "123ae7f326",
-   "kind": "actor-held-optic",
+   "kind": "instrument-measuring-optic",
    "size": "s",
    "wdh": [
     0.404,
@@ -454041,7 +454065,7 @@
    "kit": "taalei-kit",
    "name": "sundial-armillary",
    "hash": "4ab9260590",
-   "kind": "decor-clock-sun",
+   "kind": "instrument-measuring-clock-sun",
    "size": "m",
    "wdh": [
     0.534,
@@ -454085,7 +454109,7 @@
    "kit": "taalei-kit",
    "name": "sundial-baluster",
    "hash": "4b89342c71",
-   "kind": "decor-clock-sun",
+   "kind": "instrument-measuring-clock-sun",
    "size": "m",
    "wdh": [
     0.634,
@@ -454129,7 +454153,7 @@
    "kit": "taalei-kit",
    "name": "sundial-luxury",
    "hash": "834fb1abf6",
-   "kind": "decor-clock-sun",
+   "kind": "instrument-measuring-clock-sun",
    "size": "m",
    "wdh": [
     0.818,
@@ -454176,7 +454200,7 @@
    "kit": "taalei-kit",
    "name": "sundial-monument-rough",
    "hash": "73d19ee910",
-   "kind": "decor-clock-sun",
+   "kind": "instrument-measuring-clock-sun",
    "size": "l",
    "wdh": [
     2.462,
@@ -454221,7 +454245,7 @@
    "kit": "taalei-kit",
    "name": "sundial-monument",
    "hash": "474f1cde10",
-   "kind": "decor-clock-sun",
+   "kind": "instrument-measuring-clock-sun",
    "size": "l",
    "wdh": [
     2.49,
@@ -454268,7 +454292,7 @@
    "kit": "taalei-kit",
    "name": "sundial-obelisk-rough",
    "hash": "621a40838a",
-   "kind": "decor-clock-sun",
+   "kind": "instrument-measuring-clock-sun",
    "size": "l",
    "wdh": [
     3.993,
@@ -454311,7 +454335,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 3.993 over max 2.5 (decor-clock-sun)"
+     "text": "longest 3.993 over max 2.5 (instrument-measuring-clock-sun)"
     },
     {
      "level": "warning",
@@ -454324,7 +454348,7 @@
    "kit": "taalei-kit",
    "name": "sundial-obelisk",
    "hash": "716b33f44a",
-   "kind": "decor-clock-sun",
+   "kind": "instrument-measuring-clock-sun",
    "size": "l",
    "wdh": [
     4.001,
@@ -454369,7 +454393,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 4.001 over max 2.5 (decor-clock-sun)"
+     "text": "longest 4.001 over max 2.5 (instrument-measuring-clock-sun)"
     },
     {
      "level": "warning",
@@ -454382,7 +454406,7 @@
    "kit": "taalei-kit",
    "name": "sundial-slab",
    "hash": "4ffb3186e4",
-   "kind": "decor-clock-sun",
+   "kind": "instrument-measuring-clock-sun",
    "size": "m",
    "wdh": [
     1.006,
@@ -454430,7 +454454,7 @@
    "kit": "taalei-kit",
    "name": "sundial-stone-pointer",
    "hash": "0a667585b9",
-   "kind": "decor-clock-sun",
+   "kind": "instrument-measuring-clock-sun",
    "size": "m",
    "wdh": [
     0.817,
@@ -454853,7 +454877,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/totem-owl",
-   "thickRel": 2.76,
+   "thickRel": 2.71,
    "lint": [
     {
      "level": "warning",
@@ -454910,7 +454934,7 @@
    ],
    "specialBand": "4,2",
    "variant": "taalei-kit/totem-owl",
-   "thickRel": 2.76,
+   "thickRel": 2.71,
    "lint": [
     {
      "level": "warning",
@@ -454959,7 +454983,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/totem-raven",
-   "thickRel": 0.97,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -455016,7 +455040,7 @@
    ],
    "specialBand": "4,2",
    "variant": "taalei-kit/totem-raven",
-   "thickRel": 0.97,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -455073,7 +455097,7 @@
     "wood-mid"
    ],
    "specialBand": "4,2",
-   "thickRel": 0.95,
+   "thickRel": 0.93,
    "lint": [
     {
      "level": "warning",
@@ -455121,7 +455145,7 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 1.09,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
@@ -455537,7 +455561,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.9
   },
   {
    "kit": "taalei-kit",
@@ -463203,7 +463227,7 @@
    "kit": "western",
    "name": "piano",
    "hash": "7b46f6bfb2",
-   "kind": "sweep-instrument",
+   "kind": "instrument-music",
    "size": "m",
    "wdh": [
     0.688,
@@ -463992,7 +464016,7 @@
    "collection": "wizp-eastern",
    "name": "bell-loose",
    "hash": "ff72d60ae1",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "m",
    "wdh": [
     0.474,
@@ -464033,7 +464057,7 @@
    "collection": "wizp-eastern",
    "name": "bell",
    "hash": "db436fc7a4",
-   "kind": "sweep-instrument-bell",
+   "kind": "instrument-music-bell",
    "size": "m",
    "wdh": [
     1.467,
@@ -464080,7 +464104,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.467 over max 0.8 (sweep-instrument-bell)"
+     "text": "longest 1.467 over max 0.8 (instrument-music-bell)"
     }
    ]
   },
@@ -464427,7 +464451,7 @@
    "collection": "wizp-eastern",
    "name": "drum-loose",
    "hash": "c8354df7a2",
-   "kind": "sweep-instrument-drum",
+   "kind": "instrument-music-drum",
    "size": "m",
    "wdh": [
     0.84,
@@ -464479,7 +464503,7 @@
    "collection": "wizp-eastern",
    "name": "drum",
    "hash": "04aad547be",
-   "kind": "sweep-instrument-drum",
+   "kind": "instrument-music-drum",
    "size": "m",
    "wdh": [
     0.84,
@@ -465031,7 +465055,7 @@
    "collection": "wizp-eastern",
    "name": "gong",
    "hash": "0caa5f81aa",
-   "kind": "sweep-instrument",
+   "kind": "instrument-music",
    "size": "m",
    "wdh": [
     1.467,

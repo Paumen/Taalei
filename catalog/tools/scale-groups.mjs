@@ -39,14 +39,14 @@ const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
     branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'container-block', 'container-pan', 'container-cookpot', 'building-part-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'building-loose-seating-bench', 'light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'light-wall', 'light-ceiling', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'food',
-      'resource', 'sym', 'sweep-instrument', 'actor-held-utensil', 'light'],
+      'resource', 'sym', 'instrument-music', 'actor-held-utensil', 'light', 'instrument'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
   { id: 'vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
     branches: ['actor', 'sweep-target', 'sweep-siege', 'sweep-forge',
-      'decor-scale', 'actor-held-optic', 'resource-material-part', 'resource-material-stock-beam', 'resource-material-stock-bar', 'resource-material-stock-rope', 'resource-material-stock-cloth',
+      'instrument-measuring-scale', 'instrument-measuring-optic', 'resource-material-part', 'resource-material-stock-beam', 'resource-material-stock-bar', 'resource-material-stock-rope', 'resource-material-stock-cloth',
       'resource-currency', 'resource-knowledge', 'resource-consumable', 'sweep',
       'infra-trap', 'light-torch', 'light-work', 'device'],
   },

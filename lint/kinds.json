@@ -64,12 +64,6 @@
        ]
       },
       {
-       "id": "actor-held-optic",
-       "longest.min": 0.1,
-       "longest.max": 0.8,
-       "thin.min": 0.012
-      },
-      {
        "id": "actor-held-umbrella",
        "mat.metal": [
         "metal-steel",
@@ -1888,32 +1882,12 @@
      "thin.min": 0.005
     },
     {
-     "id": "decor-scale",
-     "longest.min": 0.3,
-     "longest.max": 0.45,
-     "thin.min": 0.005,
-     "mat.metal": [
-      "metal-steel",
-      "metal-gold",
-      "metal-copper",
-      "metal-iron-dark"
-     ],
-     "tpu.max": 10000
-    },
-    {
      "id": "decor-globe",
      "longest.min": 0.3,
      "longest.max": 0.8,
      "palette.stone-rock": [
       "nickel"
      ],
-     "thin.min": 0.012,
-     "tpu.max": 10000
-    },
-    {
-     "id": "decor-telescope",
-     "longest.min": 0.2,
-     "longest.max": 0.8,
      "thin.min": 0.012,
      "tpu.max": 10000
     },
@@ -1996,35 +1970,6 @@
      "longest.max": 2.5,
      "thin.min": 0.005,
      "tpu.max": 10000
-    },
-    {
-     "id": "decor-clock",
-     "longest.min": 0.5,
-     "longest.max": 1,
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "children": [
-      {
-       "id": "decor-clock-wall",
-       "longest.min": 0.25,
-       "longest.max": 0.4
-      },
-      {
-       "id": "decor-clock-table",
-       "longest.min": 0.15,
-       "longest.max": 0.3
-      },
-      {
-       "id": "decor-clock-sun",
-       "longest.min": 0.1,
-       "longest.max": 2.5,
-       "thin.min": 0.005,
-       "tpu.max": 10000
-      }
-     ]
     },
     {
      "id": "decor-planet",
@@ -3011,50 +2956,6 @@
      "longest.max": 0.7,
      "thin.min": 0.005,
      "tpu.max": 10000
-    },
-    {
-     "id": "sweep-instrument",
-     "longest.min": 0.35,
-     "longest.max": 1.6,
-     "scale": {
-      "small": 0.5
-     },
-     "thin.min": 0.005,
-     "tpu.max": 5000,
-     "children": [
-      {
-       "id": "sweep-instrument-bell",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "has": [
-        [
-         "metal-copper",
-         "metal-gold"
-        ]
-       ]
-      },
-      {
-       "id": "sweep-instrument-string",
-       "longest.min": 0.45,
-       "longest.max": 0.6
-      },
-      {
-       "id": "sweep-instrument-drum",
-       "longest.min": 0.4,
-       "longest.max": 1
-      },
-      {
-       "id": "sweep-instrument-horn",
-       "longest.min": 0.3,
-       "longest.max": 0.5,
-       "scale": {
-        "small": {
-         "longest.min": 0.2,
-         "longest.max": 0.35
-        }
-       }
-      }
-     ]
     },
     {
      "id": "sweep-arcade",
@@ -4962,6 +4863,120 @@
        "longest.max": 0.35,
        "thin.min": 0.026,
        "tpu.max": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "instrument",
+   "children": [
+    {
+     "id": "instrument-music",
+     "longest.min": 0.35,
+     "longest.max": 1.6,
+     "scale": {
+      "small": 0.5
+     },
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "instrument-music-bell",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "has": [
+        [
+         "metal-copper",
+         "metal-gold"
+        ]
+       ]
+      },
+      {
+       "id": "instrument-music-string",
+       "longest.min": 0.45,
+       "longest.max": 0.6
+      },
+      {
+       "id": "instrument-music-drum",
+       "longest.min": 0.4,
+       "longest.max": 1
+      },
+      {
+       "id": "instrument-music-horn",
+       "longest.min": 0.3,
+       "longest.max": 0.5,
+       "scale": {
+        "small": {
+         "longest.min": 0.2,
+         "longest.max": 0.35
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "instrument-measuring",
+     "thin.min": 0.012,
+     "children": [
+      {
+       "id": "instrument-measuring-clock",
+       "longest.min": 0.5,
+       "longest.max": 1,
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "children": [
+        {
+         "id": "instrument-measuring-clock-wall",
+         "longest.min": 0.25,
+         "longest.max": 0.4
+        },
+        {
+         "id": "instrument-measuring-clock-table",
+         "longest.min": 0.15,
+         "longest.max": 0.3
+        },
+        {
+         "id": "instrument-measuring-clock-sun",
+         "longest.min": 0.1,
+         "longest.max": 2.5,
+         "thin.min": 0.005,
+         "tpu.max": 10000
+        }
+       ]
+      },
+      {
+       "id": "instrument-measuring-scale",
+       "longest.min": 0.3,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper",
+        "metal-iron-dark"
+       ],
+       "tpu.max": 10000
+      },
+      {
+       "id": "instrument-measuring-telescope",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "thin.min": 0.012,
+       "tpu.max": 10000
+      },
+      {
+       "id": "instrument-measuring-optic",
+       "longest.min": 0.1,
+       "longest.max": 0.8,
+       "thin.min": 0.012,
+       "tpu.max": 10000
+      },
+      {
+       "id": "instrument-measuring-compass"
       }
      ]
     }
