@@ -45,7 +45,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 3. a row naming a deeper kind over a row naming a shallower kind;
 4. any term over `*`.
 
-**[F10] Rules that live in the JSON.** Measures (§2.2) read `lint/measures.json`. Five tree checks read `lint/kinds.json` and `lint/materials.json`: size and tri budget (§2.3), kind → materials (§4.1), material palettes (§5.1) and kind bands (§5.2). A field set on a kind or a material holds for everything under it; the deepest one is read. Each check reads only its own rows, so §5.1 and §5.2 never widen or fault each other. Exemptions live in `lint/variables.json`. Each lint's `--help` gives its fields and how it reads them. `node lint/kind-rules.mjs <kind | noun | kit/model> [tags]` prints all of them for one kind, resolved: read it before making or changing a model.
+**[F10] Rules that live in the JSON.** Measures (§2.2) read `lint/measures.json`. Five tree checks read `lint/kinds.json` and `lint/materials.json`: size and tri budget (§2.3), kind → materials (§4.1), material palettes (§5.1) and kind bands (§5.2). A field set on a kind or a material holds for everything under it; the deepest one is read. Each check reads only its own rows, so §5.1 and §5.2 never widen or fault each other. Exemptions live in `lint/variables.json`. Each lint's `--help` gives its fields and how it reads them. `node lint/kind-rules.mjs <kind | kit/model> [tags]` prints all of them for one kind, resolved: read it before making or changing a model.
 
 **Definitions**
 
@@ -80,6 +80,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 - **`R09`** — One draw call per model. `glass`, `animation` and `tba` are exempt.
 - **`R10`** — Every workfile has exactly one kind, a node of `lint/kinds.json`, and every tagged model has a workfile.
 - **`R11`** — Every material tag is a node of `lint/materials.json`, and no model carries a material together with a subtype of it.
+- **`R12`** — Every kind in `lint/kinds.json` has a workfile tagged with it or a subkind.
 
 - **`I01`** — Chunky, caricatured; not thin, not primitive.
 - **`I02`** — Few details, chamfered edges, rounded-soft.
@@ -201,11 +202,25 @@ Rule of thumb for a model's size against real life:
 
 What a model *is*, before any material or colour question.
 
-The kind tree is `lint/kinds.json`; each kind lists the `nouns` that resolve to it. A parent's nouns are those with no leaf yet. Match with the deepest kind that fits: ground you walk on is `env-terrain-ground`, a rock set on it is `env-terrain-rock`.
+The kind tree is `lint/kinds.json`. Match with the deepest kind that fits: ground you walk on is `env-terrain-ground`, a rock set on it is `env-terrain-rock`.
+
+Building kinds split by two tests:
+
+- **Structure** (`building-part`): if you remove it, the building fails or is open to the weather.
+- **Fixed** (`building-fixed`): in a typical Dutch home, it stays when you move house, and removing it takes tools.
+- **Loose** (`building-loose`): it meets all of these:
+  - practically every house has at least one of it, or of its parent kind under `building-loose`, or it can be bought in a furniture store;
+  - it is typically found in one or more specific rooms, or has a specific place in a typical room;
+  - a burglar typically doesn't take it;
+  - when you lay out a 2D floor plan, lighting plan included, you'd typically decide where it goes, or it has a typical fixed spot, or it is typically mounted to the building;
+  - it is typically not placed inside another loose item;
+  - it is functional, not mainly decoration;
+  - it is not a container;
+  - it fails the Structure and Fixed tests.
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
-| `T01` | `*` | — | `kind` | is | the kind the glossary resolves the noun to; a noun not in the glossary takes the deepest leaf that fits; the parent is "other" |
+| `T01` | `*` | — | `kind` | is | the deepest leaf that fits; the parent is "other" |
 | `T02` | `*` | — | `kind` | not | decided by kit of origin |
 | `T03` | `*` | — | `tags` | is | the artist tag from the kit, only for artists with several kits adopted |
 | `T04` | `tag:plural` | — | model | is | several instances of one thing in one model |
@@ -240,7 +255,7 @@ On the node of the kind: `mat.«material»` asks a model that already carries th
 
 ### 4.2 The rest
 
-Parts, nouns and groups the catalogue does not record. Checked by eye.
+Parts, things and groups the catalogue does not record. Checked by eye.
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
@@ -279,7 +294,7 @@ The bands a kind may draw from, on its node as `band` or `band.«material»` (`n
 
 ### 5.3 The rest
 
-Checked by eye. Each row names a noun the catalogue does not record, a `part:` the mesh does not label, `any`, or a condition beyond a band list.
+Checked by eye. Each row names a thing the catalogue does not record, a `part:` the mesh does not label, `any`, or a condition beyond a band list.
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|

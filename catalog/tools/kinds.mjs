@@ -10,14 +10,6 @@ const kebab = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/
 const segments = (text) => kebab(text).split('-').filter(Boolean);
 
 const NODES = new Map();
-const NOUNS = [];
-
-const addNoun = (raw, id) => {
-  const [, qualifier = ''] = raw.match(/\(([^)]*)\)/) ?? [];
-  const base = segments(raw.replace(/\([^)]*\)/g, ''));
-  if (!base.length) fail(`noun "${raw}" on ${id} says nothing outside its brackets`);
-  NOUNS.push({ id, raw, base, qualifier: segments(qualifier) });
-};
 
 const addNode = (node, parent) => {
   const { id } = node;
@@ -29,18 +21,10 @@ const addNode = (node, parent) => {
   const self = { id, parent: parent?.id ?? null, depth: parent ? parent.depth + 1 : 1, children: [] };
   NODES.set(id, self);
   parent?.children.push(id);
-  for (const raw of node.nouns ?? []) addNoun(raw, id);
   for (const child of node.children ?? []) addNode(child, self);
 };
 
 for (const root of read('lint/kinds.json').kinds) addNode(root, null);
-
-const seen = new Map();
-for (const { raw, id } of NOUNS) {
-  const key = kebab(raw);
-  if (seen.has(key)) fail(`noun "${raw}" is claimed by both ${seen.get(key)} and ${id}`);
-  seen.set(key, id);
-}
 
 const DISPLAY = read('catalog/data/kind-display.json');
 for (const id of Object.keys(DISPLAY.kinds)) if (!NODES.has(id)) fail(`${id} has display data but is not a kind`);
@@ -76,32 +60,4 @@ export const kindAncestors = (id) => {
   return out;
 };
 
-export function readKindTree() {
-  const nouns = new Map([...NODES.keys()].map((id) => [id, []]));
-  for (const { raw, id } of NOUNS) nouns.get(id).push(raw);
-  return new Map([...nouns].map(([id, list]) => [id, list.join(', ')]));
-}
-
-const matches = (name, base) => {
-  const last = base.length - 1;
-  return name.some((_, at) => base.every((word, i) =>
-    at + i < name.length && (i < last ? name[at + i] === word : new RegExp(`^${word}(s|es)?$`).test(name[at + i]))));
-};
-
-export function kindFromName(name) {
-  const words = segments(name);
-  if (!words.length) return null;
-
-  let best = 0;
-  let found = new Set();
-  for (const { id, base, qualifier } of NOUNS) {
-    if (!matches(words, base)) continue;
-    const score = base.length + (qualifier.length && qualifier.some((word) => words.includes(word)) ? 0.5 : 0);
-    if (score < best) continue;
-    if (score > best) { best = score; found = new Set(); }
-    found.add(id);
-  }
-
-  const [deepest] = [...found].sort((a, b) => node(b).depth - node(a).depth);
-  return found.size && [...found].every((id) => kindIs(deepest, id)) ? deepest : null;
-}
+export const readKindTree = () => new Set(NODES.keys());

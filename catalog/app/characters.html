@@ -104,13 +104,15 @@ const worn = new Map();
 let selection = {};
 async function apply(next) {
   selection = next;
-  const want = new Set(Object.values(next).flat());
-  for (const [id, meshes] of worn) if (!want.has(id)) { for (const m of meshes) m.removeFromParent(); worn.delete(id); }
-  await Promise.all([...want].filter((id) => !worn.has(id)).map(async (id) => {
-    const o = lib.byId.get(id);
-    if (!o) return;
-    const meshes = wear(target, await load(o.url), o.fit);
-    worn.set(id, meshes);
+  const urlOf = (o) => o.fits?.[next.face?.[0]] ?? o.url;
+  const paintedBrows = (next.liner ?? []).some((id) => id.endsWith('-brows'));
+  const ids = Object.entries(next).flatMap(([slot, v]) => (slot === 'brows' && paintedBrows ? [] : v)).filter((id) => lib.byId.has(id));
+  const want = new Set(ids.map((id) => urlOf(lib.byId.get(id))));
+  for (const [url, meshes] of worn) if (!want.has(url)) { for (const m of meshes) m.removeFromParent(); worn.delete(url); }
+  await Promise.all(ids.map((id) => lib.byId.get(id)).filter((o) => !worn.has(urlOf(o))).map(async (o) => {
+    const url = urlOf(o);
+    const meshes = wear(target, await load(url), o.fit);
+    worn.set(url, meshes);
   }));
   let tris = 0;
   for (const meshes of worn.values()) for (const m of meshes) tris += (m.geometry.index ? m.geometry.index.count : m.geometry.attributes.position.count) / 3;

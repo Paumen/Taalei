@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { readGlb, meshSoups, islands, colormap, subsetSoup, mergeSoups, writeSkinnedPart } from './glb.mjs';
 import { tracedEyes, tracedBrows } from './traced.mjs';
+import { buildPaints } from './paint.mjs';
 
 const HELP = `parts.mjs
 
@@ -31,11 +32,14 @@ const CHARACTERS = [
 ];
 const WEARABLE_KITS = ['kay-adventurers', 'kay-skeleton', 'taalei-kit'];
 const PLAIN = [
-  { id: 'torso-plain', from: 'torso-ninja', moves: [['slate', 'taupe'], ['sienna', 'bark']] },
-  { id: 'arms-plain', from: 'arms-mage', moves: [['slate', 'taupe'], ['nickel', 'taupe-dark']] },
-  { id: 'legs-plain', from: 'legs-rogue', moves: [['bark', 'taupe-dark', 0.095]] },
+  { id: 'torso-hood-brown-belt', from: 'torso-hood-navy', moves: [['slate', 'taupe'], ['sienna', 'bark']] },
+  { id: 'arms-sleeves-taupe', from: 'arms-sleeves-navy-cuff', moves: [['slate', 'taupe'], ['nickel', 'taupe-dark']] },
+  { id: 'legs-boots-umber', from: 'legs-boots-dark', moves: [['bark', 'taupe-dark', 0.095]] },
 ];
-const PLAIN_PRESET = { face: 'face-mage', eyes: 'eyes-knight', brows: 'brows-ranger', nose: 'nose-mage', ears: 'ears-mage', torso: 'torso-plain', arms: 'arms-plain', legs: 'legs-plain' };
+const PLAIN_PRESET = { face: 'face-round', eyes: 'eyes-oval', brows: 'brows-arched-auburn', nose: 'nose-button', ears: 'ears-round', torso: 'torso-hood-brown-belt', arms: 'arms-sleeves-taupe', legs: 'legs-boots-umber' };
+const { merge: MERGE, names: NAMES } = JSON.parse(readFileSync(new URL('./names.json', import.meta.url), 'utf8'));
+const merged = [];
+const mergedKeys = new Map();
 const SKINNED = [{ id: 'isa-homely/boots', slot: 'feet', rig: 'kay-adventurers/knight', drop: 0.003 }];
 const FITS = [
   { id: 'aq-hallow/hat-pirate', slot: 'headwear', bone: 'head', at: [0, 0.57, 0], rot: [-12, 0, 0] },
@@ -183,7 +187,10 @@ for (const [style, path] of CHARACTERS) {
     const shapeKey = `${slot}:${geoHash(soup)}`;
     const key = `${slot}:${fullHash(soup)}`;
     if (parts.has(key)) { parts.get(key).users.push(user); continue; }
-    const id = `${slot}-${user}`;
+    if (mergedKeys.has(key)) { merged.push([mergedKeys.get(key), user]); continue; }
+    if (MERGE[`${slot}-${user}`]) { mergedKeys.set(key, NAMES[MERGE[`${slot}-${user}`]]); merged.push([mergedKeys.get(key), user]); continue; }
+    const id = NAMES[`${slot}-${user}`];
+    if (!id) throw new Error(`no name for ${slot}-${user} in tools/chars/names.json`);
     writeSkinnedPart(join(OUT, `${id}.glb`), glb, soup, id, { taalei: { part: slot, from: path } });
     built.set(id, { glb, soup });
     const entry = { id, slot, style, from: path, users: [user], tris: soup.pos.length / 9, colours: colours(soup) };
@@ -193,6 +200,8 @@ for (const [style, path] of CHARACTERS) {
   }
   if (placed !== original) mismatch.push(`${user}: ${placed} of ${original} triangles placed`);
 }
+
+for (const [id, user] of merged) [...parts.values()].find((p) => p.id === id).users.push(user);
 
 function moveBands(soup, moves) {
   const uv = Float64Array.from(soup.uv);
@@ -217,8 +226,8 @@ for (const plain of PLAIN) {
 }
 
 {
-  const eyes = built.get('eyes-knight');
-  const face = built.get('face-mage').soup;
+  const eyes = built.get('eyes-oval');
+  const face = built.get('face-round').soup;
   const src = join(ROOT, 'tools/chars/src/eye-traced.glb');
   for (const [id, slot, soup] of [['eyes-traced', 'eyes', tracedEyes(src, face, eyes.soup)], ['brows-traced', 'brows', tracedBrows(src, face, eyes.soup)]]) {
     writeSkinnedPart(join(OUT, `${id}.glb`), eyes.glb, soup, id, { taalei: { part: slot, from: 'tools/chars/src/eye-traced.glb' } });
@@ -249,7 +258,16 @@ for (const { id, slot, rig, drop } of SKINNED) {
   parts.set(`skinned:${part}`, { id: part, slot, style: 'catalogue', from: id, users: [], tris: n / 3, colours: colours(skinned) });
 }
 
-const SLOT_ORDER = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'headwear', 'torso', 'chest', 'waist', 'arms', 'legs', 'feet', 'back', 'weapon', 'extra'];
+const eyesOf = (face) => {
+  const user = face === PLAIN_PRESET.face ? null : parts.get([...parts.keys()].find((k) => parts.get(k).id === face)).users[0];
+  const eyes = user && [...parts.values()].find((p) => p.slot === 'eyes' && p.users.includes(user));
+  return built.get(eyes ? eyes.id : PLAIN_PRESET.eyes).soup;
+};
+const faces = new Map([...built].filter(([id]) => id.startsWith('face-')).map(([id, f]) => [id, { ...f, eyes: eyesOf(id) }]));
+const paints = buildPaints(faces, PLAIN_PRESET.face, OUT);
+for (const p of paints.entries) parts.set(`paint:${p.id}`, p);
+
+const SLOT_ORDER = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'paint', 'liner', 'headwear', 'torso', 'chest', 'waist', 'arms', 'legs', 'feet', 'back', 'weapon', 'extra'];
 const list = [...parts.values()].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
 const fitted = FITS.map(({ id, slot, bone, at, rot }) => ({ id, slot, attach: `bone ${bone}`, fit: { bone, at, ...(rot ? { rot } : {}) }, users: [] }));
 const wearables = [...catalogWearables.values(), ...fitted].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
@@ -259,5 +277,6 @@ const count = {};
 for (const p of list) count[p.slot] = (count[p.slot] ?? 0) + 1;
 console.log(`${list.length} parts written to kits/parts:`, Object.entries(count).map(([k, v]) => `${k} ${v}`).join(', '));
 console.log(`${wearables.length} catalogue wearables referenced`);
+console.log(`${paints.entries.length} face paint parts, each fitted to ${paints.shapes} face shapes`);
 if (unmatched.length) console.log('worn pieces with no catalogue file, written as parts:', unmatched.join(', '));
 if (mismatch.length) { console.log('triangle check failed:', mismatch.join('; ')); process.exitCode = 1; } else console.log('triangle check: every character fully covered by its parts and wearables');
