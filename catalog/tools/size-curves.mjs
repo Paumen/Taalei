@@ -76,10 +76,10 @@ const SIZES = {
   'container-can-trash': 0.9,
   'sweep-kitchen-blender': 0.4,
   'building-fixed-extractor': 0.9,
-  'building-loose-fridge': 1.8,
+  'building-fixed-fridge': 1.8,
   'sweep-kitchen': 0.4,
   'sweep-kitchen-coffeemaker': 0.35,
-  'building-loose-microwave': 0.5,
+  'building-fixed-microwave': 0.5,
   'building-loose-laundry': 0.85,
   'building-fixed-oven': 0.9,
   'sweep-stove': 0.9,
@@ -363,7 +363,7 @@ const SIZES = {
 
 const HIGH = new Set([
   'container-can-trash',
-  'building-loose-fridge',
+  'building-fixed-fridge',
   'building-loose-laundry',
   'building-fixed-oven',
   'sweep-stove',
