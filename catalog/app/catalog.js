@@ -385,7 +385,7 @@ function kindPanels(parts) {
     if (!panels.has(id)) panels.set(id, { id, title: kindTitle(id), color: kindColor(id), kinds: [] });
     const below = chain.slice(chain.indexOf(id) + 1).map((k) => register.kinds.get(k)?.name ?? k);
     const name = part.id === WITHOUT ? 'No kind' : below.join(' › ') || register.kinds.get(id)?.name || id;
-    panels.get(id).kinds.push({ name, models: part.models });
+    panels.get(id).kinds.push({ name, models: part.models, parent: part.id === WITHOUT ? '' : kindParent(part.id) });
   }
   return [...panels.values()];
 }
@@ -393,7 +393,7 @@ function kindPanels(parts) {
 function placeKinds(grid, cols) {
   const runs = [];
   for (const cell of grid.children) {
-    if (runs.at(-1)?.kind !== cell.dataset.soort) runs.push({ kind: cell.dataset.soort, cells: [] });
+    if (runs.at(-1)?.kind !== cell.dataset.soort) runs.push({ kind: cell.dataset.soort, parent: cell.dataset.ouder, cells: [] });
     runs.at(-1).cells.push(cell);
   }
   const at = new Map();
@@ -405,7 +405,7 @@ function placeKinds(grid, cols) {
     let pick = 0;
     if (x > 0 && runs[0].cells.length > cols - x) {
       pick = runs.reduce((best, run, i) =>
-        run.cells.length <= cols - x && run.cells.length > (runs[best]?.cells.length ?? 0) ? i : best, -1);
+        run.parent === runs[0].parent && run.cells.length <= cols - x && run.cells.length > (runs[best]?.cells.length ?? 0) ? i : best, -1);
       if (pick < 0) pick = 0;
       if (runs[pick].cells.length > cols - x) { x = 0; y++; }
     }
@@ -575,6 +575,7 @@ function buildPanel() {
       kindCards.forEach((item, at) => {
         if (byKind) {
           item.element.dataset.soort = k;
+          item.element.dataset.ouder = kind.parent;
           item.element.style.setProperty('--soort-lijn', k % 2 ? 'var(--raster-zwaar)' : 'var(--raster-fijn)');
           if (!at) {
             item.element.dataset.begin = '';

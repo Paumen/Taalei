@@ -19164,28 +19164,6 @@
    ]
   },
   {
-   "id": "actor-held-sport",
-   "name": "Sport",
-   "type": "kind",
-   "description": "Sports and game gear: balls, skateboards, frisbees, paddles.",
-   "models": []
-  },
-  {
-   "id": "actor-held-sport-ball",
-   "name": "Ball",
-   "type": "kind",
-   "description": "Ball for games or sport: football, basketball, beach ball, bowling ball, medicine ball.",
-   "models": [
-    "kay-holiday/basketball",
-    "kay-holiday/football",
-    "kay-minigame/beach-ball",
-    "kay-platformer/ball-azure",
-    "kay-platformer/ball",
-    "sq-bowling/house-balls",
-    "m3-base/volleyball"
-   ]
-  },
-  {
    "id": "resource-material-part-electrical-circuit",
    "name": "Circuit",
    "type": "kind",
@@ -19481,16 +19459,6 @@
    "type": "kind",
    "description": "Packaging: thin paper, card or plastic that wraps or holds goods. Children split by what goes inside.",
    "models": []
-  },
-  {
-   "id": "container-packaging",
-   "name": "Packaging",
-   "type": "kind",
-   "description": "luggage tag, door hanger: waiting for a new kind.",
-   "models": [
-    "m3-base/luggage-tag",
-    "m3-base/door-hanger"
-   ]
   },
   {
    "id": "container-trough",
@@ -22435,7 +22403,7 @@
    ]
   },
   {
-   "id": "building-loose-bookcase",
+   "id": "building-loose-storage-bookcase",
    "name": "Bookcase",
    "type": "kind",
    "description": "Free-standing shelving unit or bookcase, open or with doors.",
@@ -22486,7 +22454,7 @@
    ]
   },
   {
-   "id": "building-loose-dresser",
+   "id": "building-loose-storage-dresser",
    "name": "Dresser",
    "type": "kind",
    "description": "Chest of drawers, dresser or low sideboard such as a TV stand.",
@@ -22520,7 +22488,7 @@
    ]
   },
   {
-   "id": "building-loose-wardrobe",
+   "id": "building-loose-storage-wardrobe",
    "name": "Wardrobe",
    "type": "kind",
    "description": "Closed or open standing case with a carcass: cabinet, bookcase, wardrobe.",
@@ -22577,7 +22545,7 @@
    ]
   },
   {
-   "id": "building-loose-shelf",
+   "id": "building-loose-storage-shelf",
    "name": "Shelf",
    "type": "kind",
    "description": "Boards carried on brackets or a frame, open on the front.",
@@ -22621,7 +22589,7 @@
    ]
   },
   {
-   "id": "building-loose-rack",
+   "id": "building-loose-storage-rack",
    "name": "Rack",
    "type": "kind",
    "description": "Open rack for holding goods or gear: ball or dumbbell rack.",
@@ -22662,7 +22630,7 @@
    ]
   },
   {
-   "id": "building-loose-rack-coat",
+   "id": "building-loose-storage-rack-coat",
    "name": "Coat rack",
    "type": "kind",
    "description": "Standing or wall coat rack with hooks.",
@@ -26009,37 +25977,6 @@
    ]
   },
   {
-   "id": "actor-held-weapon-ranged-arrow",
-   "name": "Arrow",
-   "type": "kind",
-   "description": "Shaft shot from a bow or crossbow, and the dart thrown by hand.",
-   "models": [
-    "kay-dun-1/arrow",
-    "kay-skeleton/arrow",
-    "kay-adventurers/arrow-bow",
-    "kay-skeleton/arrow-broken",
-    "kay-skeleton/arrow-broken-half",
-    "kay-adventurers/arrow-crossbow",
-    "kay-skeleton/arrow-half",
-    "quat-rpg/arrow",
-    "quat-rpg/arrow-golden",
-    "kay-weapons/arrow-a",
-    "kay-weapons/arrow-b",
-    "lpa-tools/wooden-arrow",
-    "kay-adventurers/arrow-bow-bundle",
-    "kay-adventurers/arrow-crossbow-bundle",
-    "lpa-tools/stone-arrow",
-    "rgp-weapons/arrow-a",
-    "rgp-weapons/arrow-b",
-    "rgp-medieval/arrow",
-    "zombie-weapons/arrow",
-    "lpa-weapons/arrow",
-    "quat-rpg/dart",
-    "avra-weapons/arrow",
-    "avra-weapons/bolt"
-   ]
-  },
-  {
    "id": "actor-held-weapon-ranged-bow",
    "name": "Bow",
    "type": "kind",
@@ -26307,17 +26244,13 @@
     "ken-food/cheese-slicer",
     "ken-food/cooking-fork",
     "ken-food/pizza-cutter",
-    "cooking-assets/funnel",
     "cooking-assets/ice-cream-scoop",
     "cooking-assets/bottle-opener",
     "cooking-assets/measuring-cup-small",
     "cooking-assets/measuring-cup-large",
     "m3-base/pastry-brush",
     "m3-base/toasting-fork",
-    "m3-base/funnel",
-    "emace-village/scoop",
-    "cooking-assets/pizza-cutter",
-    "isa-kitchen/utensil-crock"
+    "cooking-assets/pizza-cutter"
    ]
   },
   {
@@ -32698,7 +32631,43 @@
     "ken-racing/grand-stand-round",
     "ken-racing/grand-stand",
     "sq-cinema/popcorn-machine",
-    "3dm-industrial-2/steel-shelf"
+    "3dm-industrial-2/steel-shelf",
+    "kay-platformer/ball",
+    "kay-platformer/ball-azure",
+    "kay-holiday/basketball",
+    "kay-minigame/beach-ball",
+    "kay-holiday/football",
+    "sq-bowling/house-balls",
+    "m3-base/volleyball",
+    "isa-kitchen/utensil-crock",
+    "m3-base/funnel",
+    "cooking-assets/funnel",
+    "emace-village/scoop",
+    "avra-weapons/arrow",
+    "kay-dun-1/arrow",
+    "kay-skeleton/arrow",
+    "kay-adventurers/arrow-bow",
+    "kay-skeleton/arrow-broken",
+    "kay-skeleton/arrow-broken-half",
+    "kay-adventurers/arrow-crossbow",
+    "kay-skeleton/arrow-half",
+    "lpa-weapons/arrow",
+    "quat-rpg/arrow",
+    "quat-rpg/arrow-golden",
+    "rgp-medieval/arrow",
+    "zombie-weapons/arrow",
+    "kay-weapons/arrow-a",
+    "kay-weapons/arrow-b",
+    "rgp-weapons/arrow-a",
+    "rgp-weapons/arrow-b",
+    "kay-adventurers/arrow-bow-bundle",
+    "kay-adventurers/arrow-crossbow-bundle",
+    "avra-weapons/bolt",
+    "quat-rpg/dart",
+    "lpa-tools/stone-arrow",
+    "lpa-tools/wooden-arrow",
+    "m3-base/door-hanger",
+    "m3-base/luggage-tag"
    ]
   },
   {
@@ -33216,6 +33185,13 @@
    "name": "Loose",
    "type": "kind",
    "description": "Loose (contents). You take it when you move.",
+   "models": []
+  },
+  {
+   "id": "building-loose-storage",
+   "name": "Storage",
+   "type": "kind",
+   "description": "Furniture that holds things: shelves, racks, bookcases, dressers, wardrobes.",
    "models": []
   },
   {
