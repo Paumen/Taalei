@@ -26256,7 +26256,11 @@
     "kay-hallow/shrine-candles",
     "kay-hallow/post-skull",
     "kay-dun-1/chest-common-empty",
-    "kay-hallow/coffin-decorated"
+    "kay-hallow/coffin-decorated",
+    "kay-holiday/snowball-cannon",
+    "kay-holiday/snowball",
+    "kay-holiday/snowball-pile",
+    "ken-holiday/reindeer"
    ]
   },
   {
@@ -30554,17 +30558,13 @@
    "type": "kind",
    "description": "toy, plushie, puzzle cube, pacifier, sled",
    "models": [
-    "kay-holiday/snowball-pile",
-    "kay-holiday/snowball",
     "kay-mixed/plushie-chicken-a",
     "kay-mixed/plushie-chicken-b",
     "kay-mixed/puzzle-cube-center",
     "kay-mixed/puzzle-cube-incomplete",
     "ken-holiday/nutcracker",
-    "ken-holiday/reindeer",
     "kay-blocks/decorative-block-amber",
     "kay-blocks/decorative-block-azure",
-    "kay-holiday/snowball-cannon",
     "household/doll",
     "household/rubber-duck",
     "isa-bathroom/rubber-duck",
@@ -32487,70 +32487,30 @@
    "description": "Things of two or more kinds in one model (T11). Several of one thing is not a set: it keeps that thing's kind with tag plural.",
    "color": "#b5651d",
    "models": [
-    "kay-dun-1/bookcase-filled",
-    "kay-dun-1/bookcase-wide-filled",
-    "kay-dun-1/bookcase-wide-filled-broken",
     "kay-dun-2/barrel-large-decorated",
-    "kay-dun-2/bed-decorated",
     "kay-dun-2/box-small-decorated",
     "kay-dun-2/box-stacked",
     "kay-dun-2/crates-stacked",
     "kay-dun-2/keg-decorated",
     "kay-dun-2/stairs-wood-decorated",
-    "kay-dun-2/table-long-decorated-a",
-    "kay-dun-2/table-long-decorated-c",
-    "kay-dun-2/table-medium-decorated-a",
-    "kay-dun-2/table-small-decorated-a",
-    "kay-dun-2/table-small-decorated-b",
-    "kay-dun-2/wall-shelves",
-    "ken-survival/workbench-anvil",
-    "quat-medieval/sawmill-saw",
     "quat-pirate/chest-gold",
     "styloo-farm/pond-scene",
-    "ken-survival/workbench",
-    "kay-dun-2/table-medium-tablecloth-decorated-b",
-    "kay-dun-2/table-long-tablecloth-decorated-a",
-    "kay-furniture/cabinet-medium-decorated",
-    "kay-furniture/cabinet-small-decorated",
-    "kay-furniture/shelf-b-large-decorated",
-    "kay-furniture/shelf-b-small-decorated",
     "quat-shoot/structure-a",
     "quat-shoot/structure-b",
     "ken-market/shelf-end",
-    "isa-kitchen/wall-shelf-hooks-decorated",
-    "kay-dun-1/bookcase-filled-broken",
-    "kay-food/counter-a-decorated",
-    "kay-food/counter-decorated",
-    "kay-food/table-kitchen-large-decorated",
-    "kay-food/table-sink-large-decorated",
-    "kay-food/shelf-paper-towel-decorated",
     "kay-food/stove-decorated",
-    "kay-food/table-round-a-decorated",
-    "kay-food/wall-order-window-decorated",
-    "kay-food/wall-decorated",
-    "kay-food/table-round-a-small-decorated",
     "quat-shoot/structure-container",
     "quat-shoot/structure-c",
-    "kay-proto/table-medium-decorated",
     "kay-space/cargodepot-a",
     "kay-space/cargodepot-b",
     "kay-space/cargodepot-c",
     "kay-space/roofmodule-cargo-a",
     "kay-space/roofmodule-cargo-b",
     "kay-space/roofmodule-cargo-c",
-    "sq-observatory/chart-desk",
     "quat-town/port-2-a",
     "quat-town/port-2-b",
     "quat-town/town-center-2-a",
     "quat-town/town-center-2-c",
-    "kay-city/building-a",
-    "kay-city/building-b",
-    "kay-city/building-c",
-    "kay-city/building-d",
-    "kay-city/building-e",
-    "kay-city/building-f",
-    "kay-city/building-g",
-    "kay-city/building-h",
     "quat-shoot/barrel-spill",
     "kay-food/fridge-a-decorated-anim",
     "rey-studio/easel-set",
@@ -32561,14 +32521,9 @@
     "quat-town/town-center-1-b",
     "quat-town/town-center-1-c",
     "kay-proto/pallet-small-decorated-b",
-    "quat-town/stumps",
-    "isa-bathroom/toothbrush-cup-brushes",
     "kay-food/crate-ham",
     "rgs-proto/courtyard",
     "rgs-proto/homestead",
-    "quat-pirate/sawmill",
-    "rgp-medieval/log-sawhorse",
-    "household/pencil-cup",
     "rpg-mini/quill-black-inkbottle",
     "rpg-mini/quill-brown-inkbottle",
     "rpg-mini/quill-white-inkbottle",
@@ -32576,16 +32531,147 @@
     "kay-hexagon/building-site-a",
     "kay-hexagon/building-site-b",
     "kay-hexagon/building-site-c",
-    "kay-builder/mine",
-    "kay-hexagon/mine",
-    "quat-town/mine",
-    "wizp-mediev/mine-entrance",
-    "isa-kitchen/utensil-crock",
     "quat-cyberpunk/platform",
     "quat-cyberpunk/platform-b",
     "quat-cyberpunk/platform-c",
-    "quat-cyberpunk/platform-d",
+    "quat-cyberpunk/platform-d"
+   ]
+  },
+  {
+   "id": "set-furniture",
+   "name": "Furniture set",
+   "type": "kind",
+   "description": "Furniture with things on or in it.",
+   "models": []
+  },
+  {
+   "id": "set-furniture-table",
+   "name": "Table set",
+   "type": "kind",
+   "description": "Tables, desks and workbenches with things on them.",
+   "models": [
+    "sq-observatory/chart-desk",
+    "kay-food/table-round-a-decorated",
+    "kay-dun-2/table-medium-decorated-a",
+    "kay-dun-2/table-medium-tablecloth-decorated-b",
+    "kay-proto/table-medium-decorated",
+    "kay-dun-2/table-long-tablecloth-decorated-a",
+    "kay-dun-2/table-long-decorated-a",
+    "kay-dun-2/table-long-decorated-c",
+    "kay-food/table-kitchen-large-decorated",
+    "kay-food/table-sink-large-decorated",
+    "ken-survival/workbench",
+    "ken-survival/workbench-anvil",
+    "kay-dun-2/table-small-decorated-a",
+    "kay-dun-2/table-small-decorated-b",
+    "kay-food/table-round-a-small-decorated"
+   ]
+  },
+  {
+   "id": "set-furniture-cabinet",
+   "name": "Cabinet set",
+   "type": "kind",
+   "description": "Cabinets and beds with things on them.",
+   "models": [
+    "kay-furniture/cabinet-small-decorated",
+    "kay-furniture/cabinet-medium-decorated",
+    "kay-dun-2/bed-decorated"
+   ]
+  },
+  {
+   "id": "set-furniture-counter",
+   "name": "Counter set",
+   "type": "kind",
+   "description": "Counters with things on them.",
+   "models": [
+    "kay-food/counter-decorated",
+    "kay-food/counter-a-decorated"
+   ]
+  },
+  {
+   "id": "set-furniture-shelf",
+   "name": "Shelf set",
+   "type": "kind",
+   "description": "Shelves and wall pieces with things on them.",
+   "models": [
+    "isa-kitchen/wall-shelf-hooks-decorated",
+    "kay-food/shelf-paper-towel-decorated",
+    "kay-furniture/shelf-b-large-decorated",
+    "kay-furniture/shelf-b-small-decorated",
+    "kay-food/wall-order-window-decorated",
+    "kay-food/wall-decorated",
+    "kay-dun-2/wall-shelves"
+   ]
+  },
+  {
+   "id": "set-furniture-bookcase",
+   "name": "Bookcase set",
+   "type": "kind",
+   "description": "Bookcases filled with books.",
+   "models": [
+    "kay-dun-1/bookcase-wide-filled",
+    "kay-dun-1/bookcase-wide-filled-broken",
+    "kay-dun-1/bookcase-filled",
+    "kay-dun-1/bookcase-filled-broken"
+   ]
+  },
+  {
+   "id": "set-cup",
+   "name": "Cup set",
+   "type": "kind",
+   "description": "Cups holding utensils, brushes or pens.",
+   "models": [
+    "isa-kitchen/utensil-crock",
+    "isa-bathroom/toothbrush-cup-brushes",
+    "household/pencil-cup"
+   ]
+  },
+  {
+   "id": "set-building",
+   "name": "Building set",
+   "type": "kind",
+   "description": "Several buildings in one model.",
+   "models": [
+    "kay-city/building-h",
+    "kay-city/building-g",
+    "kay-city/building-f",
+    "kay-city/building-e",
+    "kay-city/building-c",
+    "kay-city/building-d",
+    "kay-city/building-a",
+    "kay-city/building-b"
+   ]
+  },
+  {
+   "id": "set-resource",
+   "name": "Resource set",
+   "type": "kind",
+   "description": "Places where raw materials are worked.",
+   "models": []
+  },
+  {
+   "id": "set-resource-wood",
+   "name": "Wood set",
+   "type": "kind",
+   "description": "Sawmills, stumps, sawhorses and chopping blocks.",
+   "models": [
+    "quat-town/stumps",
+    "quat-medieval/sawmill-saw",
+    "quat-pirate/sawmill",
+    "rgp-medieval/log-sawhorse",
     "emace-village/chopping-block"
+   ]
+  },
+  {
+   "id": "set-resource-mine",
+   "name": "Mine set",
+   "type": "kind",
+   "description": "Mine entrances and mines.",
+   "models": [
+    "wizp-mediev/mine-entrance",
+    "quat-town/mine",
+    "kay-hexagon/mine",
+    "kay-builder/mine"
    ]
   },
   {

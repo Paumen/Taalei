@@ -2150,7 +2150,7 @@
     "smooth": 50
    },
    "kitCheck": {
-    "factor": 1.04,
+    "factor": 1.12,
     "kinds": 16
    }
   },
@@ -28396,7 +28396,7 @@
    "name": "Decor",
    "type": "kind",
    "description": "",
-   "count": 276
+   "count": 280
   },
   {
    "id": "decor-pictureframe",
@@ -28502,7 +28502,7 @@
    "name": "Seasonal",
    "type": "kind",
    "description": "Holiday and seasonal decoration: Christmas, Halloween, autumn.",
-   "count": 61
+   "count": 65
   },
   {
    "id": "decor-seasonal-wreath",
@@ -29416,6 +29416,83 @@
    "description": "Things of two or more kinds in one model (T11). Several of one thing is not a set: it keeps that thing's kind with tag plural.",
    "count": 99,
    "color": "#b5651d"
+  },
+  {
+   "id": "set-furniture",
+   "name": "Furniture set",
+   "type": "kind",
+   "description": "Furniture with things on or in it.",
+   "count": 31
+  },
+  {
+   "id": "set-furniture-table",
+   "name": "Table set",
+   "type": "kind",
+   "description": "Tables, desks and workbenches with things on them.",
+   "count": 15
+  },
+  {
+   "id": "set-furniture-cabinet",
+   "name": "Cabinet set",
+   "type": "kind",
+   "description": "Cabinets and beds with things on them.",
+   "count": 3
+  },
+  {
+   "id": "set-furniture-counter",
+   "name": "Counter set",
+   "type": "kind",
+   "description": "Counters with things on them.",
+   "count": 2
+  },
+  {
+   "id": "set-furniture-shelf",
+   "name": "Shelf set",
+   "type": "kind",
+   "description": "Shelves and wall pieces with things on them.",
+   "count": 7
+  },
+  {
+   "id": "set-furniture-bookcase",
+   "name": "Bookcase set",
+   "type": "kind",
+   "description": "Bookcases filled with books.",
+   "count": 4
+  },
+  {
+   "id": "set-cup",
+   "name": "Cup set",
+   "type": "kind",
+   "description": "Cups holding utensils, brushes or pens.",
+   "count": 3
+  },
+  {
+   "id": "set-building",
+   "name": "Building set",
+   "type": "kind",
+   "description": "Several buildings in one model.",
+   "count": 8
+  },
+  {
+   "id": "set-resource",
+   "name": "Resource set",
+   "type": "kind",
+   "description": "Places where raw materials are worked.",
+   "count": 9
+  },
+  {
+   "id": "set-resource-wood",
+   "name": "Wood set",
+   "type": "kind",
+   "description": "Sawmills, stumps, sawhorses and chopping blocks.",
+   "count": 5
+  },
+  {
+   "id": "set-resource-mine",
+   "name": "Mine set",
+   "type": "kind",
+   "description": "Mine entrances and mines.",
+   "count": 4
   },
   {
    "id": "sweep",
@@ -31288,7 +31365,7 @@
    "name": "Sport and play",
    "type": "kind",
    "description": "Sport and play equipment and accessories.",
-   "count": 172
+   "count": 168
   },
   {
    "id": "sports-sport",
@@ -31337,7 +31414,7 @@
    "name": "Play equipment",
    "type": "kind",
    "description": "",
-   "count": 91
+   "count": 87
   },
   {
    "id": "sports-play-playground",
@@ -31352,7 +31429,7 @@
    "name": "Toy",
    "type": "kind",
    "description": "toy, plushie, puzzle cube, pacifier, sled",
-   "count": 49
+   "count": 45
   },
   {
    "id": "sports-play-gambling",
@@ -36504,6 +36581,51 @@
    "tpu.max": 10000
   },
   "set": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "set-building": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "set-cup": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "set-furniture-bookcase": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "set-furniture-cabinet": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "set-furniture-counter": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "set-furniture-shelf": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "set-furniture-table": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "set-resource-mine": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "set-resource-wood": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
@@ -44119,7 +44241,7 @@
     "special-food",
     "special-organic"
    ],
-   "thickRel": 0.34
+   "thickRel": 0.35
   },
   {
    "kit": "aq-hallow",
@@ -60448,7 +60570,7 @@
    "collection": "emace",
    "name": "chopping-block",
    "hash": "db08793cef",
-   "kind": "set",
+   "kind": "set-resource-wood",
    "size": "m",
    "wdh": [
     0.383,
@@ -96852,7 +96974,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.83
+   "thickRel": 1.84
   },
   {
    "kit": "household",
@@ -97778,7 +97900,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.31
+   "thickRel": 1.35
   },
   {
    "kit": "household",
@@ -98148,7 +98270,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 1.69
+   "thickRel": 1.7
   },
   {
    "kit": "household",
@@ -98747,7 +98869,7 @@
    "kit": "household",
    "name": "pencil-cup",
    "hash": "2653db6374",
-   "kind": "set",
+   "kind": "set-cup",
    "size": "s",
    "wdh": [
     0.091,
@@ -98835,7 +98957,7 @@
     "ceramic-mid",
     "ct"
    ],
-   "thickRel": 2.13
+   "thickRel": 2.14
   },
   {
    "kit": "household",
@@ -99157,7 +99279,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.8
+   "thickRel": 1.85
   },
   {
    "kit": "household",
@@ -107588,7 +107710,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.43
+   "thickRel": 1.47
   },
   {
    "kit": "isa-bathroom",
@@ -107866,7 +107988,7 @@
    "collection": "isa-tt",
    "name": "toothbrush-cup-brushes",
    "hash": "b5a459c543",
-   "kind": "set",
+   "kind": "set-cup",
    "size": "s",
    "wdh": [
     0.084,
@@ -112531,7 +112653,7 @@
    "collection": "isa-tt",
    "name": "utensil-crock",
    "hash": "da9ed8ba6d",
-   "kind": "set",
+   "kind": "set-cup",
    "size": "s",
    "wdh": [
     0.188,
@@ -112998,7 +113120,7 @@
    "collection": "isa-tt",
    "name": "wall-shelf-hooks-decorated",
    "hash": "d13dac340f",
-   "kind": "set",
+   "kind": "set-furniture-shelf",
    "size": "m",
    "wdh": [
     0.581,
@@ -119033,7 +119155,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.93
   },
   {
    "kit": "isa-playground",
@@ -120013,7 +120135,7 @@
     "plastic"
    ],
    "variant": "isa-playground/shovel",
-   "thickRel": 1.2
+   "thickRel": 1.24
   },
   {
    "kit": "isa-playground",
@@ -120054,7 +120176,7 @@
     "wood-light"
    ],
    "variant": "isa-playground/shovel",
-   "thickRel": 1.23
+   "thickRel": 1.26
   },
   {
    "kit": "isa-playground",
@@ -125044,7 +125166,7 @@
     "plastic"
    ],
    "variant": "kay-blocks/decorative-block-azure",
-   "thickRel": 2.07
+   "thickRel": 2.13
   },
   {
    "kit": "kay-blocks",
@@ -125088,7 +125210,7 @@
     "plastic"
    ],
    "variant": "kay-blocks/decorative-block-azure",
-   "thickRel": 2.07
+   "thickRel": 2.13
   },
   {
    "kit": "kay-builder",
@@ -125898,7 +126020,7 @@
    "collection": "kay-strategy",
    "name": "mine",
    "hash": "42a01ac167",
-   "kind": "set",
+   "kind": "set-resource-mine",
    "size": "l",
    "wdh": [
     3.081,
@@ -126955,7 +127077,7 @@
    "kit": "kay-city",
    "name": "building-a",
    "hash": "a585803bf2",
-   "kind": "set",
+   "kind": "set-building",
    "size": "l",
    "wdh": [
     2.92,
@@ -127072,7 +127194,7 @@
    "kit": "kay-city",
    "name": "building-b",
    "hash": "5416ee3ee6",
-   "kind": "set",
+   "kind": "set-building",
    "size": "l",
    "wdh": [
     2.92,
@@ -127188,7 +127310,7 @@
    "kit": "kay-city",
    "name": "building-c",
    "hash": "194c683fdf",
-   "kind": "set",
+   "kind": "set-building",
    "size": "l",
    "wdh": [
     2.92,
@@ -127308,7 +127430,7 @@
    "kit": "kay-city",
    "name": "building-d",
    "hash": "59359ce4f4",
-   "kind": "set",
+   "kind": "set-building",
    "size": "l",
    "wdh": [
     2.92,
@@ -127429,7 +127551,7 @@
    "kit": "kay-city",
    "name": "building-e",
    "hash": "bc1fd56f1b",
-   "kind": "set",
+   "kind": "set-building",
    "size": "l",
    "wdh": [
     2.93,
@@ -127546,7 +127668,7 @@
    "kit": "kay-city",
    "name": "building-f",
    "hash": "db77a672b0",
-   "kind": "set",
+   "kind": "set-building",
    "size": "l",
    "wdh": [
     2.93,
@@ -127666,7 +127788,7 @@
    "kit": "kay-city",
    "name": "building-g",
    "hash": "12043c4b05",
-   "kind": "set",
+   "kind": "set-building",
    "size": "l",
    "wdh": [
     2.93,
@@ -127786,7 +127908,7 @@
    "kit": "kay-city",
    "name": "building-h",
    "hash": "fb4aa63bcf",
-   "kind": "set",
+   "kind": "set-building",
    "size": "l",
    "wdh": [
     2.93,
@@ -129847,7 +129969,7 @@
    "kit": "kay-dun-1",
    "name": "bookcase-filled-broken",
    "hash": "342785d1e8",
-   "kind": "set",
+   "kind": "set-furniture-bookcase",
    "size": "m",
    "wdh": [
     0.398,
@@ -129896,7 +130018,7 @@
    "kit": "kay-dun-1",
    "name": "bookcase-filled",
    "hash": "1b00264606",
-   "kind": "set",
+   "kind": "set-furniture-bookcase",
    "size": "m",
    "wdh": [
     0.398,
@@ -129983,7 +130105,7 @@
    "kit": "kay-dun-1",
    "name": "bookcase-wide-filled-broken",
    "hash": "fae67fea50",
-   "kind": "set",
+   "kind": "set-furniture-bookcase",
    "size": "m",
    "wdh": [
     0.798,
@@ -130030,7 +130152,7 @@
    "kit": "kay-dun-1",
    "name": "bookcase-wide-filled",
    "hash": "870644b9d5",
-   "kind": "set",
+   "kind": "set-furniture-bookcase",
    "size": "m",
    "wdh": [
     0.798,
@@ -130383,7 +130505,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.98
+   "thickRel": 1
   },
   {
    "kit": "kay-dun-1",
@@ -136327,7 +136449,7 @@
    "collection": "kay-interior",
    "name": "bed-decorated",
    "hash": "4361f3ed85",
-   "kind": "set",
+   "kind": "set-furniture-cabinet",
    "size": "m",
    "wdh": [
     0.782,
@@ -140506,7 +140628,7 @@
    "collection": "kay-interior",
    "name": "table-long-decorated-a",
    "hash": "a1e6e73358",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.618,
@@ -140557,7 +140679,7 @@
    "collection": "kay-interior",
    "name": "table-long-decorated-c",
    "hash": "9efd5994c5",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.6,
@@ -140606,7 +140728,7 @@
    "collection": "kay-interior",
    "name": "table-long-tablecloth-decorated-a",
    "hash": "86cb547024",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.618,
@@ -140811,7 +140933,7 @@
    "collection": "kay-interior",
    "name": "table-medium-decorated-a",
    "hash": "c94655f7ad",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.6,
@@ -140862,7 +140984,7 @@
    "collection": "kay-interior",
    "name": "table-medium-tablecloth-decorated-b",
    "hash": "b7afe5ea9a",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.6,
@@ -141024,7 +141146,7 @@
    "collection": "kay-interior",
    "name": "table-small-decorated-a",
    "hash": "c2aad50e11",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "s",
    "wdh": [
     0.312,
@@ -141073,7 +141195,7 @@
    "collection": "kay-interior",
    "name": "table-small-decorated-b",
    "hash": "6649d93ed5",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.304,
@@ -142609,7 +142731,7 @@
    "collection": "kay-interior",
    "name": "wall-shelves",
    "hash": "9ceb824704",
-   "kind": "set",
+   "kind": "set-furniture-shelf",
    "size": "m",
    "wdh": [
     1.2,
@@ -143487,7 +143609,7 @@
    "collection": "kay-interior",
    "name": "counter-a-decorated",
    "hash": "4875b539d3",
-   "kind": "set",
+   "kind": "set-furniture-counter",
    "size": "m",
    "wdh": [
     0.602,
@@ -143625,7 +143747,7 @@
    "collection": "kay-interior",
    "name": "counter-decorated",
    "hash": "f31f2ec297",
-   "kind": "set",
+   "kind": "set-furniture-counter",
    "size": "m",
    "wdh": [
     0.6,
@@ -147591,7 +147713,7 @@
    "collection": "kay-interior",
    "name": "shelf-paper-towel-decorated",
    "hash": "5cef81e668",
-   "kind": "set",
+   "kind": "set-furniture-shelf",
    "size": "m",
    "wdh": [
     0.6,
@@ -148067,7 +148189,7 @@
    "collection": "kay-interior",
    "name": "table-kitchen-large-decorated",
    "hash": "560641461e",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.9,
@@ -148208,7 +148330,7 @@
    "collection": "kay-interior",
    "name": "table-round-a-decorated",
    "hash": "f503007691",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.9,
@@ -148266,7 +148388,7 @@
    "collection": "kay-interior",
    "name": "table-round-a-small-decorated",
    "hash": "297d753909",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.45,
@@ -148447,7 +148569,7 @@
    "collection": "kay-interior",
    "name": "table-sink-large-decorated",
    "hash": "d8fd59e96c",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.9,
@@ -148628,7 +148750,7 @@
    "collection": "kay-interior",
    "name": "wall-decorated",
    "hash": "dcec920561",
-   "kind": "set",
+   "kind": "set-furniture-shelf",
    "size": "m",
    "wdh": [
     1.202,
@@ -148726,7 +148848,7 @@
    "collection": "kay-interior",
    "name": "wall-order-window-decorated",
    "hash": "33097867db",
-   "kind": "set",
+   "kind": "set-furniture-shelf",
    "size": "m",
    "wdh": [
     1.2,
@@ -152334,7 +152456,7 @@
    "collection": "kay-interior",
    "name": "cabinet-medium-decorated",
    "hash": "3066264877",
-   "kind": "set",
+   "kind": "set-furniture-cabinet",
    "size": "m",
    "wdh": [
     0.612,
@@ -152431,7 +152553,7 @@
    "collection": "kay-interior",
    "name": "cabinet-small-decorated",
    "hash": "2fd6a40b27",
-   "kind": "set",
+   "kind": "set-furniture-cabinet",
    "size": "s",
    "wdh": [
     0.314,
@@ -153875,7 +153997,7 @@
    "collection": "kay-interior",
    "name": "shelf-b-large-decorated",
    "hash": "744ecde97d",
-   "kind": "set",
+   "kind": "set-furniture-shelf",
    "size": "m",
    "wdh": [
     0.6,
@@ -153968,7 +154090,7 @@
    "collection": "kay-interior",
    "name": "shelf-b-small-decorated",
    "hash": "75da5dbbe2",
-   "kind": "set",
+   "kind": "set-furniture-shelf",
    "size": "s",
    "wdh": [
     0.3,
@@ -154365,7 +154487,7 @@
     "wick",
     "wood-mid"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.73
   },
   {
    "kit": "kay-hallow",
@@ -154576,7 +154698,7 @@
     "kay",
     "wood-mid"
    ],
-   "thickRel": 0.75
+   "thickRel": 0.77
   },
   {
    "kit": "kay-hallow",
@@ -156187,7 +156309,7 @@
     "metal-iron-mid",
     "wood-dark"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.82
   },
   {
    "kit": "kay-hallow",
@@ -156451,7 +156573,7 @@
     "wax",
     "wick"
    ],
-   "thickRel": 1.3
+   "thickRel": 1.33
   },
   {
    "kit": "kay-hallow",
@@ -156492,7 +156614,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.94,
+   "thickRel": 1.95,
    "lint": [
     {
      "level": "warning",
@@ -156544,7 +156666,7 @@
     "wax",
     "wick"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.12
   },
   {
    "kit": "kay-hallow",
@@ -156638,7 +156760,7 @@
     "metal-steel",
     "special-emissive"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "kay-hallow",
@@ -159185,7 +159307,7 @@
    "collection": "kay-strategy",
    "name": "mine",
    "hash": "ca279381b3",
-   "kind": "set",
+   "kind": "set-resource-mine",
    "size": "l",
    "wdh": [
     2.893,
@@ -161483,7 +161605,7 @@
     "textile-cloth-dark"
    ],
    "variant": "kay-holiday/bell",
-   "thickRel": 0.98
+   "thickRel": 1
   },
   {
    "kit": "kay-holiday",
@@ -161565,7 +161687,7 @@
     "kay",
     "special-food"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.89
   },
   {
    "kit": "kay-holiday",
@@ -161704,7 +161826,7 @@
     "textile-cloth-light"
    ],
    "variant": "kay-holiday/christmas-tree",
-   "thickRel": 0.96
+   "thickRel": 0.98
   },
   {
    "kit": "kay-holiday",
@@ -161759,7 +161881,7 @@
     "textile-cloth-light"
    ],
    "variant": "kay-holiday/christmas-tree",
-   "thickRel": 1.2
+   "thickRel": 1.22
   },
   {
    "kit": "kay-holiday",
@@ -161816,7 +161938,7 @@
     "textile-cloth-light"
    ],
    "variant": "kay-holiday/christmas-tree",
-   "thickRel": 1.2
+   "thickRel": 1.22
   },
   {
    "kit": "kay-holiday",
@@ -161985,7 +162107,7 @@
     "special-food"
    ],
    "variant": "kay-holiday/gingerbread-house",
-   "thickRel": 0.82
+   "thickRel": 0.83
   },
   {
    "kit": "kay-holiday",
@@ -162029,7 +162151,7 @@
     "special-food"
    ],
    "variant": "kay-holiday/gingerbread-house",
-   "thickRel": 1.15
+   "thickRel": 1.18
   },
   {
    "kit": "kay-holiday",
@@ -162072,7 +162194,7 @@
     "kay",
     "special-food"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.6
   },
   {
    "kit": "kay-holiday",
@@ -162124,7 +162246,7 @@
     "special-liquid",
     "special-organic"
    ],
-   "thickRel": 1.3
+   "thickRel": 1.33
   },
   {
    "kit": "kay-holiday",
@@ -162390,7 +162512,7 @@
     "kay",
     "special-food"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.62
   },
   {
    "kit": "kay-holiday",
@@ -163032,7 +163154,7 @@
    "kit": "kay-holiday",
    "name": "snowball-cannon",
    "hash": "c103eca8fe",
-   "kind": "sports-play-toy",
+   "kind": "decor-seasonal",
    "size": "s",
    "wdh": [
     0.18,
@@ -163068,13 +163190,13 @@
     "metal-iron-dark",
     "wood-mid"
    ],
-   "thickRel": 1.02
+   "thickRel": 0.76
   },
   {
    "kit": "kay-holiday",
    "name": "snowball-pile",
    "hash": "bcca2352d0",
-   "kind": "sports-play-toy",
+   "kind": "decor-seasonal",
    "size": "s",
    "wdh": [
     0.356,
@@ -163114,7 +163236,7 @@
    "kit": "kay-holiday",
    "name": "snowball",
    "hash": "a3b24513b8",
-   "kind": "sports-play-toy",
+   "kind": "decor-seasonal",
    "size": "s",
    "wdh": [
     0.086,
@@ -163148,7 +163270,7 @@
     "special-liquid"
    ],
    "variant": "kay-holiday/snowball",
-   "thickRel": 2.08
+   "thickRel": 1.54
   },
   {
    "kit": "kay-holiday",
@@ -163199,7 +163321,7 @@
     "textile-cloth-dark"
    ],
    "variant": "kay-holiday/snowman",
-   "thickRel": 0.98
+   "thickRel": 1
   },
   {
    "kit": "kay-holiday",
@@ -163246,7 +163368,7 @@
     "special-food"
    ],
    "variant": "kay-holiday/snowman",
-   "thickRel": 1.02
+   "thickRel": 1.04
   },
   {
    "kit": "kay-holiday",
@@ -163393,12 +163515,12 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.36,
+   "thickRel": 0.37,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.36 wants min 0.5"
+     "text": "I01 thickRel 0.37 wants min 0.5"
     }
    ]
   },
@@ -163530,7 +163652,7 @@
     "special-food",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.56
+   "thickRel": 0.57
   },
   {
    "kit": "kay-minigame",
@@ -165128,7 +165250,7 @@
      }
     }
    ],
-   "thickRel": 0.43,
+   "thickRel": 0.44,
    "lint": [
     {
      "level": "warning",
@@ -165138,7 +165260,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.43 wants min 0.5"
+     "text": "I01 thickRel 0.44 wants min 0.5"
     }
    ]
   },
@@ -166618,7 +166740,7 @@
     "textile-cloth-light",
     "textile-cloth-mid"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.54
   },
   {
    "kit": "kay-mixed",
@@ -166958,7 +167080,7 @@
     "stone-masonry-mid",
     "wood-dark"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.2
   },
   {
    "kit": "kay-mixed",
@@ -167306,7 +167428,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.9
   },
   {
    "kit": "kay-mixed",
@@ -167401,7 +167523,7 @@
     "textile-cloth-light"
    ],
    "variant": "kay-mixed/plushie-chicken-a",
-   "thickRel": 1.66
+   "thickRel": 1.71
   },
   {
    "kit": "kay-mixed",
@@ -167449,7 +167571,7 @@
     "textile-cloth-mid"
    ],
    "variant": "kay-mixed/plushie-chicken-a",
-   "thickRel": 1.65
+   "thickRel": 1.7
   },
   {
    "kit": "kay-mixed",
@@ -167504,7 +167626,7 @@
     "tba"
    ],
    "variant": "kay-mixed/puzzle-cube-incomplete",
-   "thickRel": 2.25
+   "thickRel": 2.32
   },
   {
    "kit": "kay-mixed",
@@ -167559,7 +167681,7 @@
     "tba"
    ],
    "variant": "kay-mixed/puzzle-cube-incomplete",
-   "thickRel": 2.25
+   "thickRel": 2.32
   },
   {
    "kit": "kay-mixed",
@@ -167778,7 +167900,7 @@
     "kay",
     "wood-light"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.81
   },
   {
    "kit": "kay-mixed",
@@ -171740,7 +171862,7 @@
    "collection": "kay-play",
    "name": "table-medium-decorated",
    "hash": "e667d0079c",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.6,
@@ -186495,7 +186617,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 1
+   "thickRel": 1.03
   },
   {
    "kit": "ken-arcade",
@@ -203436,7 +203558,7 @@
     "ken",
     "special-food"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.54
   },
   {
    "kit": "ken-food",
@@ -213057,7 +213179,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-grave/altar-stone",
-   "thickRel": 1.66
+   "thickRel": 1.67
   },
   {
    "kit": "ken-grave",
@@ -213104,7 +213226,7 @@
     "wood-mid"
    ],
    "variant": "ken-grave/altar-stone",
-   "thickRel": 1.72
+   "thickRel": 1.73
   },
   {
    "kit": "ken-grave",
@@ -217176,7 +217298,7 @@
     "ken",
     "special-food"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.71
   },
   {
    "kit": "ken-holiday",
@@ -217358,7 +217480,7 @@
      }
     }
    ],
-   "thickRel": 0.62,
+   "thickRel": 0.64,
    "lint": [
     {
      "level": "warning",
@@ -217419,7 +217541,7 @@
      }
     }
    ],
-   "thickRel": 0.68,
+   "thickRel": 0.7,
    "lint": [
     {
      "level": "warning",
@@ -217657,7 +217779,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.77
   },
   {
    "kit": "ken-holiday",
@@ -217711,7 +217833,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 1.42
+   "thickRel": 1.46
   },
   {
    "kit": "ken-holiday",
@@ -217848,7 +217970,7 @@
    "kit": "ken-holiday",
    "name": "reindeer",
    "hash": "7c4b5bd0ff",
-   "kind": "sports-play-toy",
+   "kind": "decor-seasonal",
    "size": "m",
    "wdh": [
     0.328,
@@ -217890,7 +218012,7 @@
     "textile-cloth-light",
     "wood-mid"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.7
   },
   {
    "kit": "ken-holiday",
@@ -217937,7 +218059,7 @@
     "wood-mid"
    ],
    "variant": "ken-holiday/sled",
-   "thickRel": 0.74
+   "thickRel": 0.76
   },
   {
    "kit": "ken-holiday",
@@ -217984,7 +218106,7 @@
     "wood-mid"
    ],
    "variant": "ken-holiday/sled",
-   "thickRel": 0.72
+   "thickRel": 0.75
   },
   {
    "kit": "ken-holiday",
@@ -218034,7 +218156,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-holiday/snowman-hat",
-   "thickRel": 0.94
+   "thickRel": 0.96
   },
   {
    "kit": "ken-holiday",
@@ -218081,7 +218203,7 @@
     "special-food"
    ],
    "variant": "ken-holiday/snowman-hat",
-   "thickRel": 0.93
+   "thickRel": 0.95
   },
   {
    "kit": "ken-holiday",
@@ -218127,7 +218249,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.96
   },
   {
    "kit": "ken-holiday",
@@ -218172,7 +218294,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.31
   },
   {
    "kit": "ken-holiday",
@@ -218225,12 +218347,12 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.3,
+   "thickRel": 0.31,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.3 wants min 0.5"
+     "text": "I01 thickRel 0.31 wants min 0.5"
     }
    ]
   },
@@ -218280,7 +218402,7 @@
     "special-liquid"
    ],
    "variant": "ken-holiday/tree-decorated",
-   "thickRel": 1.13,
+   "thickRel": 1.15,
    "lint": [
     {
      "level": "error",
@@ -218332,7 +218454,7 @@
     "leaf-dark"
    ],
    "variant": "ken-holiday/tree-decorated",
-   "thickRel": 1.18,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "error",
@@ -218428,7 +218550,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-holiday/wreath",
-   "thickRel": 0.72
+   "thickRel": 0.73
   },
   {
    "kit": "ken-holiday",
@@ -218472,7 +218594,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-holiday/wreath",
-   "thickRel": 0.72
+   "thickRel": 0.73
   },
   {
    "kit": "ken-industrial",
@@ -233943,7 +234065,7 @@
     "plastic"
    ],
    "variant": "ken-proto/vehicle",
-   "thickRel": 1.37
+   "thickRel": 1.42
   },
   {
    "kit": "ken-proto",
@@ -233995,7 +234117,7 @@
     "plastic"
    ],
    "variant": "ken-proto/vehicle",
-   "thickRel": 1.9
+   "thickRel": 1.96
   },
   {
    "kit": "ken-proto",
@@ -241501,7 +241623,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.85
   },
   {
    "kit": "ken-skate",
@@ -254143,7 +254265,7 @@
    "kit": "ken-survival",
    "name": "workbench-anvil",
    "hash": "7d03d3c198",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.518,
@@ -254227,7 +254349,7 @@
    "kit": "ken-survival",
    "name": "workbench",
    "hash": "ce53ee3f45",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.523,
@@ -286734,12 +286856,12 @@
     "plastic",
     "wood-mid"
    ],
-   "thickRel": 0.46,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
+     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -288885,7 +289007,7 @@
     "textile-cloth-light",
     "wood-mid"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.74
   },
   {
    "kit": "m3-base",
@@ -290160,7 +290282,7 @@
     "m3",
     "special-food"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.86
   },
   {
    "kit": "m3-base",
@@ -291155,7 +291277,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 1.14,
+   "thickRel": 1.15,
    "lint": [
     {
      "level": "warning",
@@ -291401,7 +291523,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 2.25
+   "thickRel": 2.27
   },
   {
    "kit": "m3-base",
@@ -293979,7 +294101,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.6,
+   "thickRel": 1.61,
    "lint": [
     {
      "level": "warning",
@@ -296593,7 +296715,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.19
   },
   {
    "kit": "m3-base",
@@ -298224,7 +298346,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.94
   },
   {
    "kit": "m3-base",
@@ -299738,7 +299860,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 1.86,
+   "thickRel": 1.87,
    "lint": [
     {
      "level": "warning",
@@ -299831,7 +299953,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 2.71
+   "thickRel": 2.77
   },
   {
    "kit": "m3-base",
@@ -302968,7 +303090,7 @@
     "paper-cardboard",
     "pickup"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.84
   },
   {
    "kit": "m3-base",
@@ -308509,7 +308631,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 2.49
+   "thickRel": 2.5
   },
   {
    "kit": "m3-base",
@@ -309911,7 +310033,7 @@
     "plastic"
    ],
    "variant": "m3-base/pacifier-01",
-   "thickRel": 0.94
+   "thickRel": 0.97
   },
   {
    "kit": "m3-base",
@@ -309955,7 +310077,7 @@
     "plastic"
    ],
    "variant": "m3-base/pacifier-01",
-   "thickRel": 0.89
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -311611,7 +311733,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 2.43
+   "thickRel": 2.5
   },
   {
    "kit": "m3-base",
@@ -312637,7 +312759,7 @@
     "m3",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.92
+   "thickRel": 1.93
   },
   {
    "kit": "m3-base",
@@ -313755,7 +313877,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.86,
+   "thickRel": 1.87,
    "lint": [
     {
      "level": "warning",
@@ -314442,7 +314564,7 @@
     "plastic"
    ],
    "variant": "m3-base/rocket-toy-01",
-   "thickRel": 1.63
+   "thickRel": 1.68
   },
   {
    "kit": "m3-base",
@@ -314485,7 +314607,7 @@
     "plastic"
    ],
    "variant": "m3-base/rocket-toy-01",
-   "thickRel": 1.89
+   "thickRel": 1.95
   },
   {
    "kit": "m3-base",
@@ -319525,7 +319647,7 @@
     "m3",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.44
+   "thickRel": 1.45
   },
   {
    "kit": "m3-base",
@@ -319824,7 +319946,7 @@
     "metal-gold",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.34
   },
   {
    "kit": "m3-base",
@@ -323850,7 +323972,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.96
   },
   {
    "kit": "m3-base",
@@ -334916,7 +335038,7 @@
     "pm",
     "special-food"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.9
   },
   {
    "kit": "pm-store",
@@ -335165,7 +335287,7 @@
     "plastic",
     "pm"
    ],
-   "thickRel": 1.43,
+   "thickRel": 1.44,
    "lint": [
     {
      "level": "warning",
@@ -335911,7 +336033,7 @@
     "pm",
     "special-liquid"
    ],
-   "thickRel": 1.55
+   "thickRel": 1.58
   },
   {
    "kit": "pm-store",
@@ -336102,7 +336224,7 @@
     "rubber",
     "special-emissive"
    ],
-   "thickRel": 3.52
+   "thickRel": 3.59
   },
   {
    "kit": "pm-store",
@@ -346148,7 +346270,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-dun-1/pedestal",
-   "thickRel": 1.74
+   "thickRel": 1.75
   },
   {
    "kit": "quat-dun-1",
@@ -346191,7 +346313,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-dun-1/pedestal",
-   "thickRel": 1.67
+   "thickRel": 1.68
   },
   {
    "kit": "quat-dun-1",
@@ -347038,7 +347160,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-dun-1/pedestal",
-   "thickRel": 1.67
+   "thickRel": 1.68
   },
   {
    "kit": "quat-dun-2",
@@ -362918,7 +363040,7 @@
    "collection": "quat-medieval",
    "name": "sawmill-saw",
    "hash": "391cf9aa33",
-   "kind": "set",
+   "kind": "set-resource-wood",
    "size": "l",
    "wdh": [
     0.776,
@@ -371359,7 +371481,7 @@
    "kit": "quat-pirate",
    "name": "sawmill",
    "hash": "ae550941b7",
-   "kind": "set",
+   "kind": "set-resource-wood",
    "size": "m",
    "wdh": [
     0.794,
@@ -387025,7 +387147,7 @@
     "qua",
     "tba"
    ],
-   "thickRel": 1.18
+   "thickRel": 1.22
   },
   {
    "kit": "quat-shoot",
@@ -395222,12 +395344,12 @@
     "qua",
     "wood-mid"
    ],
-   "thickRel": 0.38,
+   "thickRel": 0.39,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
+     "text": "I01 thickRel 0.39 wants min 0.5"
     }
    ]
   },
@@ -399006,7 +399128,7 @@
    "collection": "quat-medieval",
    "name": "mine",
    "hash": "0761e48246",
-   "kind": "set",
+   "kind": "set-resource-mine",
    "size": "l",
    "wdh": [
     2.569,
@@ -400008,7 +400130,7 @@
    "collection": "quat-medieval",
    "name": "stumps",
    "hash": "794fea9e23",
-   "kind": "set",
+   "kind": "set-resource-wood",
    "size": "l",
    "wdh": [
     3.065,
@@ -401631,7 +401753,7 @@
     "rey",
     "wood-mid"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.81
   },
   {
    "kit": "rey-studio",
@@ -403617,7 +403739,7 @@
     "textile-rope"
    ],
    "variant": "rgp-asia/lantern-paper-a",
-   "thickRel": 1.34
+   "thickRel": 1.37
   },
   {
    "kit": "rgp-asia",
@@ -403662,7 +403784,7 @@
     "textile-rope"
    ],
    "variant": "rgp-asia/lantern-paper-a",
-   "thickRel": 1.73
+   "thickRel": 1.77
   },
   {
    "kit": "rgp-asia",
@@ -410648,7 +410770,7 @@
    "collection": "rgp",
    "name": "log-sawhorse",
    "hash": "ced4eb9bed",
-   "kind": "set",
+   "kind": "set-resource-wood",
    "size": "m",
    "wdh": [
     0.7,
@@ -417468,7 +417590,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.41
+   "thickRel": 1.42
   },
   {
    "kit": "rgp-vintage",
@@ -426285,7 +426407,7 @@
    "collection": "sq-props",
    "name": "chart-desk",
    "hash": "2fef695900",
-   "kind": "set",
+   "kind": "set-furniture-table",
    "size": "m",
    "wdh": [
     0.562,
@@ -441395,7 +441517,7 @@
     "sty",
     "tba"
    ],
-   "thickRel": 1.8
+   "thickRel": 1.81
   },
   {
    "kit": "styloo-school",
@@ -446860,7 +446982,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.22
+   "thickRel": 2.29
   },
   {
    "kit": "taalei-kit",
@@ -447300,7 +447422,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.62,
+   "thickRel": 1.63,
    "lint": [
     {
      "level": "warning",
@@ -447908,7 +448030,7 @@
     "Figure8"
    ],
    "variant": "taalei-kit/drone",
-   "thickRel": 0.55
+   "thickRel": 0.57
   },
   {
    "kit": "taalei-kit",
@@ -447969,7 +448091,7 @@
     "Figure8"
    ],
    "variant": "taalei-kit/drone",
-   "thickRel": 0.52
+   "thickRel": 0.54
   },
   {
    "kit": "taalei-kit",
@@ -448020,7 +448142,7 @@
    "anim": [
     "PropSpin"
    ],
-   "thickRel": 0.54
+   "thickRel": 0.56
   },
   {
    "kit": "taalei-kit",
@@ -448080,7 +448202,7 @@
     "Figure8"
    ],
    "variant": "taalei-kit/drone",
-   "thickRel": 0.52
+   "thickRel": 0.54
   },
   {
    "kit": "taalei-kit",
@@ -449890,7 +450012,7 @@
      }
     }
    ],
-   "thickRel": 2.12,
+   "thickRel": 2.13,
    "lint": [
     {
      "level": "warning",
@@ -450100,7 +450222,7 @@
    "anim": [
     "swing"
    ],
-   "thickRel": 0.51,
+   "thickRel": 0.52,
    "lint": [
     {
      "level": "error",
@@ -454644,7 +454766,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/totem-owl",
-   "thickRel": 2.43,
+   "thickRel": 2.45,
    "lint": [
     {
      "level": "warning",
@@ -454701,7 +454823,7 @@
    ],
    "specialBand": "4,2",
    "variant": "taalei-kit/totem-owl",
-   "thickRel": 2.44,
+   "thickRel": 2.45,
    "lint": [
     {
      "level": "warning",
@@ -454864,7 +454986,7 @@
     "wood-mid"
    ],
    "specialBand": "4,2",
-   "thickRel": 0.83,
+   "thickRel": 0.84,
    "lint": [
     {
      "level": "warning",
@@ -454912,7 +455034,7 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 0.96,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
@@ -455018,7 +455140,7 @@
     "rubber"
    ],
    "variant": "taalei-kit/tricycle",
-   "thickRel": 0.54,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "warning",
@@ -455074,7 +455196,7 @@
     "rubber"
    ],
    "variant": "taalei-kit/tricycle",
-   "thickRel": 0.55,
+   "thickRel": 0.56,
    "lint": [
     {
      "level": "warning",
@@ -455130,12 +455252,12 @@
     "rubber"
    ],
    "variant": "taalei-kit/tricycle",
-   "thickRel": 0.44,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -473286,7 +473408,7 @@
    "collection": "wizp-western",
    "name": "mine-entrance",
    "hash": "74c5dbb541",
-   "kind": "set",
+   "kind": "set-resource-mine",
    "size": "l",
    "wdh": [
     3.684,
