@@ -19407,14 +19407,11 @@
    "id": "device-consumerelectronics-printer",
    "name": "Printer",
    "type": "kind",
-   "description": "Power: some. Printer, copier or typewriter: a machine that puts text on paper.",
+   "description": "Power: always. Printer or copier. Not: typewriters (→ writing-tools).",
    "models": [
     "styloo-school/printer",
     "household/printer",
-    "taalei-kit/copier",
-    "taalei-kit/typewriter",
-    "taalei-kit/typewriter-office",
-    "taalei-kit/typewriter-portable"
+    "taalei-kit/copier"
    ]
   },
   {
@@ -19801,7 +19798,6 @@
     "m3-base/plastic-bottle-01",
     "m3-base/pill-bottle",
     "makeup/nail-polish",
-    "rpg-mini/inkbottle",
     "m3-base/freezer-block"
    ]
   },
@@ -20209,8 +20205,7 @@
     "m3-base/cardboard-box-01",
     "m3-base/cardboard-box-02",
     "m3-base/product-box",
-    "m3-base/storage-box",
-    "m3-base/paper-tidy"
+    "m3-base/storage-box"
    ]
   },
   {
@@ -23823,14 +23818,14 @@
    ]
   },
   {
-   "id": "resource-knowledge-book",
+   "id": "writing-written-book",
    "name": "Book",
    "type": "kind",
    "description": "book, tome, journal, spell book",
    "models": []
   },
   {
-   "id": "resource-knowledge-book-open",
+   "id": "writing-written-book-open",
    "name": "Open",
    "type": "kind",
    "description": "open book",
@@ -23851,7 +23846,7 @@
    ]
   },
   {
-   "id": "resource-knowledge-book-closed",
+   "id": "writing-written-book-closed",
    "name": "Closed",
    "type": "kind",
    "description": "closed book, notebook",
@@ -23978,14 +23973,14 @@
    ]
   },
   {
-   "id": "resource-knowledge-scroll",
+   "id": "writing-written-scroll",
    "name": "Scroll",
    "type": "kind",
    "description": "scroll",
    "models": []
   },
   {
-   "id": "resource-knowledge-scroll-rolled",
+   "id": "writing-written-scroll-rolled",
    "name": "Rolled",
    "type": "kind",
    "description": "map (rolled), rolled scroll",
@@ -24000,7 +23995,7 @@
    ]
   },
   {
-   "id": "resource-knowledge-scroll-open",
+   "id": "writing-written-scroll-open",
    "name": "Open",
    "type": "kind",
    "description": "open scroll, unrolled scroll, parchment, map (open)",
@@ -24727,7 +24722,10 @@
     "kay-tools/knife",
     "lpa-weapons/sickle",
     "m3-base/vintage-sickle-scythe",
-    "avra-weapons/knife"
+    "avra-weapons/knife",
+    "kay-tools/scissors",
+    "styloo-school/scissors",
+    "m3-base/razor-blade"
    ]
   },
   {
@@ -29986,10 +29984,10 @@
    ]
   },
   {
-   "id": "infra-marker-noticeboard",
-   "name": "Noticeboard",
+   "id": "writing-board",
+   "name": "Board",
    "type": "kind",
-   "description": "notice board, noticeboard, corkboard, bulletin board",
+   "description": "Board with text read up close that changes: chalkboard, notice board, corkboard, menu, price card. Not: signs that name or point to a place (→ infra-marker).",
    "models": [
     "household/corkboard",
     "m3-base/interpretation-panel-01",
@@ -30000,7 +29998,12 @@
     "styloo-school/chalkboard",
     "styloo-school/chalkboard-large",
     "isa-bakery/wall-sign-large",
-    "isa-bakery/wall-sign-small"
+    "isa-bakery/wall-sign-small",
+    "styloo-school/chalkboard-eraser",
+    "kay-food/menu",
+    "m3-base/menu-stand",
+    "sq-carwash/price-totem",
+    "isa-bakery/pricing-card"
    ]
   },
   {
@@ -32675,11 +32678,7 @@
     "lpa-construction/scaffolding-a",
     "lpa-construction/scaffolding-b",
     "kay-minigame/barrier-strut",
-    "ipoly-concert/concert-stage",
-    "kay-food/menu",
-    "m3-base/menu-stand",
-    "sq-carwash/price-totem",
-    "isa-bakery/pricing-card"
+    "ipoly-concert/concert-stage"
    ]
   },
   {
@@ -32775,7 +32774,7 @@
    "id": "resource",
    "name": "Resource",
    "type": "kind",
-   "description": "Things you gather, earn, use up or build with.",
+   "description": "Things you gather, earn, use up or build with. Not: books and writing (→ writing).",
    "models": []
   },
   {
@@ -33120,11 +33119,18 @@
    ]
   },
   {
-   "id": "resource-knowledge",
-   "name": "Knowledge",
+   "id": "writing-written",
+   "name": "Written",
    "type": "kind",
-   "description": "Written or drawn knowledge: books, scrolls, letters, blueprints.",
-   "models": []
+   "description": "Something to read: books, scrolls, maps, letters, blueprints, notes, tags.",
+   "models": [
+    "isa-homely/letter",
+    "m3-base/luggage-tag",
+    "m3-base/door-hanger",
+    "kay-tools/blueprint",
+    "kay-tools/blueprint-stacked",
+    "quat-pirate/papers"
+   ]
   },
   {
    "id": "resource-consumable",
@@ -33185,10 +33191,10 @@
    ]
   },
   {
-   "id": "resource-consumable-office",
-   "name": "Office supplies",
+   "id": "writing-office",
+   "name": "Office",
    "type": "kind",
-   "description": "Office and school supplies: writing tools, paper, folders, binders, staplers, clips, scissors.",
+   "description": "Office and school supplies to keep, hold or fix paper: binders, folders, clipboards, paper pads, sticky notes, clips, pins, staplers, paper tidy.",
    "models": [
     "household/stapler",
     "styloo-school/sticky-notes",
@@ -33198,34 +33204,21 @@
     "m3-base/office-folder",
     "m3-base/clipboard",
     "lpa-construction/clipboard",
-    "kay-tools/blueprint-stacked",
-    "kay-tools/blueprint",
     "styloo-school/binder-red",
     "styloo-school/binder-green",
-    "quat-pirate/papers",
     "m3-base/ring-binder",
     "m3-base/paper-pad",
     "m3-base/push-pin",
     "m3-base/bulldog-clip",
-    "m3-base/razor-blade",
-    "kay-tools/scissors",
-    "styloo-school/scissors",
-    "m3-base/wax-seal-stamp",
-    "m3-base/wax-melting-spoon",
-    "isa-homely/letter",
     "m3-base/paperclip",
-    "styloo-school/drafting-compass",
-    "kay-tools/drafting-compass",
-    "styloo-school/chalkboard-eraser",
-    "m3-base/luggage-tag",
-    "m3-base/door-hanger"
+    "m3-base/paper-tidy"
    ]
   },
   {
-   "id": "resource-consumable-office-writing",
+   "id": "writing-tools",
    "name": "Writing tools",
    "type": "kind",
-   "description": "Things to write or draw with: pencils, pens, markers, crayons, chalk.",
+   "description": "Something to write or draw with: pens, pencils, markers, crayons, chalk, ink, drafting compass, wax seal, typewriter.",
    "models": [
     "styloo-school/marker-black",
     "styloo-school/marker-green",
@@ -33249,7 +33242,15 @@
     "kay-tools/pencil-a-short",
     "kay-tools/pencil-b-long",
     "kay-tools/pencil-b-short",
-    "m3-base/pencil"
+    "m3-base/pencil",
+    "kay-tools/drafting-compass",
+    "styloo-school/drafting-compass",
+    "m3-base/wax-seal-stamp",
+    "m3-base/wax-melting-spoon",
+    "taalei-kit/typewriter",
+    "taalei-kit/typewriter-office",
+    "taalei-kit/typewriter-portable",
+    "rpg-mini/inkbottle"
    ]
   },
   {
@@ -33503,6 +33504,13 @@
    "name": "Vessel",
    "type": "kind",
    "description": "Hand-sized holder a substance sits in: bottle, jar, can, carton, pot, vase.",
+   "models": []
+  },
+  {
+   "id": "writing",
+   "name": "Writing",
+   "type": "kind",
+   "description": "Made to carry, make or show writing or drawing: things to read, things to write with, and things to write on or pin to. Not: painting gear, cutting tools.",
    "models": []
   },
   {

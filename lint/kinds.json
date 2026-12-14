@@ -198,75 +198,6 @@
      ]
     },
     {
-     "id": "resource-knowledge",
-     "longest.min": 0.2,
-     "longest.max": 0.45,
-     "thin.min": 0.005,
-     "children": [
-      {
-       "id": "resource-knowledge-book",
-       "longest.min": 0.15,
-       "longest.max": 0.45,
-       "thin.min": 0.012,
-       "band": [
-        "bark",
-        "sienna",
-        "hunter",
-        "slate"
-       ],
-       "band.textile-cloth": [
-        "ivory"
-       ],
-       "tpu.max": 10000,
-       "children": [
-        {
-         "id": "resource-knowledge-book-closed",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "scale": {
-          "small": {
-           "longest.min": 0.15,
-           "longest.max": 0.25
-          }
-         },
-         "thin.min": 0.005
-        },
-        {
-         "id": "resource-knowledge-book-open",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "thin.min": 0.005
-        }
-       ]
-      },
-      {
-       "id": "resource-knowledge-scroll",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "band.paper": [
-        "ivory"
-       ],
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "ivory"
-       ],
-       "tpu.max": 10000,
-       "children": [
-        {
-         "id": "resource-knowledge-scroll-rolled",
-         "longest.min": 0.2,
-         "longest.max": 0.4
-        },
-        {
-         "id": "resource-knowledge-scroll-open",
-         "longest.min": 0.35,
-         "longest.max": 0.6
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "resource-material",
      "children": [
       {
@@ -587,34 +518,6 @@
      "thin.min": 0.005,
      "children": [
       {
-       "id": "resource-consumable-office",
-       "longest.min": 0.05,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold"
-       ],
-       "scale": {
-        "small": 0.5
-       },
-       "tpu.max": 10000,
-       "palette.wax": [
-        "sienna",
-        "terracotta",
-        "amber",
-        "hunter",
-        "moss",
-        "azure",
-        "basalt"
-       ],
-       "children": [
-        {
-         "id": "resource-consumable-office-writing"
-        }
-       ]
-      },
-      {
        "id": "resource-consumable-ammo",
        "longest.min": 0.05,
        "longest.max": 0.45,
@@ -883,32 +786,6 @@
         "metal-copper"
        ],
        "tpu.max": 5000,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ]
-      },
-      {
-       "id": "infra-marker-noticeboard",
-       "tpu.max": 5000,
-       "thin.min": 0.005,
-       "band.ceramic": [
-        "ivory"
-       ],
-       "longest.min": 0.3,
-       "longest.max": 1.4,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "scale": {
-        "small": 0.4,
-        "big": 2
-       },
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
        "palette.textile-cloth-dark": [
         "hunter"
        ]
@@ -5181,6 +5058,152 @@
         ]
        ]
       }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "children": [
+    {
+     "id": "writing-tools",
+     "longest.min": 0.05,
+     "longest.max": 0.45,
+     "scale": {
+      "small": 0.5
+     },
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold"
+     ],
+     "tpu.max": 10000,
+     "palette.wax": [
+      "sienna",
+      "terracotta",
+      "amber",
+      "hunter",
+      "moss",
+      "azure",
+      "basalt"
+     ]
+    },
+    {
+     "id": "writing-written",
+     "longest.min": 0.2,
+     "longest.max": 0.45,
+     "thin.min": 0.005,
+     "children": [
+      {
+       "id": "writing-written-book",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "thin.min": 0.012,
+       "band": [
+        "bark",
+        "sienna",
+        "hunter",
+        "slate"
+       ],
+       "band.textile-cloth": [
+        "ivory"
+       ],
+       "tpu.max": 10000,
+       "children": [
+        {
+         "id": "writing-written-book-closed",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "scale": {
+          "small": {
+           "longest.min": 0.15,
+           "longest.max": 0.25
+          }
+         },
+         "thin.min": 0.005
+        },
+        {
+         "id": "writing-written-book-open",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "thin.min": 0.005
+        }
+       ]
+      },
+      {
+       "id": "writing-written-scroll",
+       "longest.min": 0.2,
+       "longest.max": 0.45,
+       "band.paper": [
+        "ivory"
+       ],
+       "thin.min": 0.005,
+       "band.textile-cloth": [
+        "ivory"
+       ],
+       "tpu.max": 10000,
+       "children": [
+        {
+         "id": "writing-written-scroll-rolled",
+         "longest.min": 0.2,
+         "longest.max": 0.4
+        },
+        {
+         "id": "writing-written-scroll-open",
+         "longest.min": 0.35,
+         "longest.max": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "writing-board",
+     "tpu.max": 5000,
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "longest.min": 0.3,
+     "longest.max": 1.4,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "scale": {
+      "small": 0.4,
+      "big": 2
+     },
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "palette.textile-cloth-dark": [
+      "hunter"
+     ]
+    },
+    {
+     "id": "writing-office",
+     "longest.min": 0.05,
+     "longest.max": 0.45,
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold"
+     ],
+     "scale": {
+      "small": 0.5
+     },
+     "tpu.max": 10000,
+     "palette.wax": [
+      "sienna",
+      "terracotta",
+      "amber",
+      "hunter",
+      "moss",
+      "azure",
+      "basalt"
      ]
     }
    ]

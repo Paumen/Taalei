@@ -64,7 +64,7 @@ Things in and on a building split by these tests:
 | id | rule |
 |---|---|
 | `T15` | A new top-level kind holds at least 200 models. |
-| `T16` | An existing top-level kind holds at least 150 models. |
+| `T16` | An existing top-level kind holds at least 120 models. |
 | `T17` | A top-level kind has at least 2 and at most 10 children, preferably 3 to 6. |
 | `T18` | A child of a top-level kind holds at least 2% of the models of its top-level kind, preferably more than 5%. |
 

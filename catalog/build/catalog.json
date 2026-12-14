@@ -2067,8 +2067,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.03,
-    "kinds": 72
+    "factor": 1.02,
+    "kinds": 73
    }
   },
   {
@@ -3695,7 +3695,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 235
+    "kinds": 236
    }
   },
   {
@@ -5707,8 +5707,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 0.95,
-    "kinds": 44
+    "factor": 0.96,
+    "kinds": 45
    }
   },
   {
@@ -6000,7 +6000,7 @@
    },
    "kitCheck": {
     "factor": 0.96,
-    "kinds": 56
+    "kinds": 57
    }
   },
   {
@@ -6115,8 +6115,8 @@
     "none": 9
    },
    "kitCheck": {
-    "factor": 1.13,
-    "kinds": 36
+    "factor": 1.17,
+    "kinds": 37
    }
   },
   {
@@ -27078,8 +27078,8 @@
    "id": "resource",
    "name": "Resource",
    "type": "kind",
-   "description": "Things you gather, earn, use up or build with.",
-   "count": 762
+   "description": "Things you gather, earn, use up or build with. Not: books and writing (→ writing).",
+   "count": 640
   },
   {
    "id": "resource-currency",
@@ -27094,55 +27094,6 @@
    "type": "kind",
    "description": "Coins, gold piles and cut gems.",
    "count": 30
-  },
-  {
-   "id": "resource-knowledge",
-   "name": "Knowledge",
-   "type": "kind",
-   "description": "Written or drawn knowledge: books, scrolls, letters, blueprints.",
-   "count": 70
-  },
-  {
-   "id": "resource-knowledge-book",
-   "name": "Book",
-   "type": "kind",
-   "description": "book, tome, journal, spell book",
-   "count": 57
-  },
-  {
-   "id": "resource-knowledge-book-closed",
-   "name": "Closed",
-   "type": "kind",
-   "description": "closed book, notebook",
-   "count": 44
-  },
-  {
-   "id": "resource-knowledge-book-open",
-   "name": "Open",
-   "type": "kind",
-   "description": "open book",
-   "count": 13
-  },
-  {
-   "id": "resource-knowledge-scroll",
-   "name": "Scroll",
-   "type": "kind",
-   "description": "scroll",
-   "count": 13
-  },
-  {
-   "id": "resource-knowledge-scroll-rolled",
-   "name": "Rolled",
-   "type": "kind",
-   "description": "map (rolled), rolled scroll",
-   "count": 7
-  },
-  {
-   "id": "resource-knowledge-scroll-open",
-   "name": "Open",
-   "type": "kind",
-   "description": "open scroll, unrolled scroll, parchment, map (open)",
-   "count": 6
   },
   {
    "id": "resource-material",
@@ -27401,21 +27352,7 @@
    "name": "Consumable",
    "type": "kind",
    "description": "Small things used up in use: matches, lighters, cigarettes.",
-   "count": 114
-  },
-  {
-   "id": "resource-consumable-office",
-   "name": "Office supplies",
-   "type": "kind",
-   "description": "Office and school supplies: writing tools, paper, folders, binders, staplers, clips, scissors.",
-   "count": 52
-  },
-  {
-   "id": "resource-consumable-office-writing",
-   "name": "Writing tools",
-   "type": "kind",
-   "description": "Things to write or draw with: pencils, pens, markers, crayons, chalk.",
-   "count": 23
+   "count": 62
   },
   {
    "id": "resource-consumable-ammo",
@@ -27619,14 +27556,14 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 687
+   "count": 677
   },
   {
    "id": "infra-marker",
    "name": "Marker",
    "type": "kind",
    "description": "",
-   "count": 190
+   "count": 180
   },
   {
    "id": "infra-marker-mailbox",
@@ -27641,13 +27578,6 @@
    "type": "kind",
    "description": "flag, pennant",
    "count": 21
-  },
-  {
-   "id": "infra-marker-noticeboard",
-   "name": "Noticeboard",
-   "type": "kind",
-   "description": "notice board, noticeboard, corkboard, bulletin board",
-   "count": 10
   },
   {
    "id": "infra-marker-sign",
@@ -28006,7 +27936,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 122
+   "count": 118
   },
   {
    "id": "sweep-weaponrack",
@@ -28027,7 +27957,7 @@
    "name": "Portable",
    "type": "kind",
    "description": "Set up for a while and taken away again: portable toilets, scaffolding, stages, menus, with ladders, floor signs and canopies below.",
-   "count": 91
+   "count": 87
   },
   {
    "id": "sweep-portable-canopy",
@@ -28842,7 +28772,7 @@
    "name": "Device",
    "type": "kind",
    "description": "Machine, appliance or instrument a person runs, plays or reads. Power means mains, battery, engine, piped gas or coins. Every kind below starts its rule with Power: always, some or never. A direct child that is 90% or more powered is kept at 100%. Not: hand tools, plumbing, public plant.",
-   "count": 447
+   "count": 444
   },
   {
    "id": "device-householdappliance",
@@ -28940,7 +28870,7 @@
    "name": "Consumer electronics",
    "type": "kind",
    "description": "Power: some. Audio-visual and computer gear for personal or home use: phone, radio, speaker, camera, computer, TV, printer, console, media. Not: power tools, lighters, work desks.",
-   "count": 115
+   "count": 112
   },
   {
    "id": "device-consumerelectronics-audio",
@@ -29037,8 +28967,8 @@
    "id": "device-consumerelectronics-printer",
    "name": "Printer",
    "type": "kind",
-   "description": "Power: some. Printer, copier or typewriter: a machine that puts text on paper.",
-   "count": 6
+   "description": "Power: always. Printer or copier. Not: typewriters (→ writing-tools).",
+   "count": 3
   },
   {
    "id": "device-consumerelectronics-console",
@@ -30132,14 +30062,14 @@
    "name": "Handheld tool",
    "type": "kind",
    "description": "Something a character can hold and use, and walk around with. It has a clear grip: one for a one-handed item, two for a two-handed one. It typically sticks out, and looks natural and clear when a Taalei character holds it.",
-   "count": 297
+   "count": 300
   },
   {
    "id": "handheldtool-craft",
    "name": "Craft",
    "type": "kind",
    "description": "magnet",
-   "count": 108
+   "count": 111
   },
   {
    "id": "handheldtool-craft-brush",
@@ -30174,7 +30104,7 @@
    "name": "Blade",
    "type": "kind",
    "description": "knife (tool), carving knife, craft knife, razor blade, sickle, scissors",
-   "count": 6
+   "count": 9
   },
   {
    "id": "handheldtool-craft-gripper",
@@ -30986,7 +30916,7 @@
    "name": "Storage",
    "type": "kind",
    "description": "Container for keeping, moving or throwing away goods in bulk.",
-   "count": 433,
+   "count": 432,
    "color": "#dd9f79"
   },
   {
@@ -31022,7 +30952,7 @@
    "name": "Box",
    "type": "kind",
    "description": "Rigid box or crate, closed or caged.",
-   "count": 238
+   "count": 237
   },
   {
    "id": "storage-box-chest",
@@ -31036,7 +30966,7 @@
    "name": "Crate",
    "type": "kind",
    "description": "crate, box, case",
-   "count": 140
+   "count": 139
   },
   {
    "id": "storage-box-crate-cube",
@@ -31050,7 +30980,7 @@
    "name": "Cardboard box",
    "type": "kind",
    "description": "cardboard box, package",
-   "count": 32
+   "count": 31
   },
   {
    "id": "storage-box-crate-ammo",
@@ -31379,14 +31309,14 @@
    "name": "Vessel",
    "type": "kind",
    "description": "Hand-sized holder a substance sits in: bottle, jar, can, carton, pot, vase.",
-   "count": 525
+   "count": 524
   },
   {
    "id": "vessel-bottle",
    "name": "Bottle",
    "type": "kind",
    "description": "bottle, flask",
-   "count": 156
+   "count": 155
   },
   {
    "id": "vessel-bottle-vial",
@@ -31499,6 +31429,83 @@
    "type": "kind",
    "description": "takeaway box, take-away box, pizza box, egg carton, cupcake case",
    "count": 10
+  },
+  {
+   "id": "writing",
+   "name": "Writing",
+   "type": "kind",
+   "description": "Made to carry, make or show writing or drawing: things to read, things to write with, and things to write on or pin to. Not: painting gear, cutting tools.",
+   "count": 138
+  },
+  {
+   "id": "writing-tools",
+   "name": "Writing tools",
+   "type": "kind",
+   "description": "Something to write or draw with: pens, pencils, markers, crayons, chalk, ink, drafting compass, wax seal, typewriter.",
+   "count": 31
+  },
+  {
+   "id": "writing-written",
+   "name": "Written",
+   "type": "kind",
+   "description": "Something to read: books, scrolls, maps, letters, blueprints, notes, tags.",
+   "count": 76
+  },
+  {
+   "id": "writing-written-book",
+   "name": "Book",
+   "type": "kind",
+   "description": "book, tome, journal, spell book",
+   "count": 57
+  },
+  {
+   "id": "writing-written-book-closed",
+   "name": "Closed",
+   "type": "kind",
+   "description": "closed book, notebook",
+   "count": 44
+  },
+  {
+   "id": "writing-written-book-open",
+   "name": "Open",
+   "type": "kind",
+   "description": "open book",
+   "count": 13
+  },
+  {
+   "id": "writing-written-scroll",
+   "name": "Scroll",
+   "type": "kind",
+   "description": "scroll",
+   "count": 13
+  },
+  {
+   "id": "writing-written-scroll-rolled",
+   "name": "Rolled",
+   "type": "kind",
+   "description": "map (rolled), rolled scroll",
+   "count": 7
+  },
+  {
+   "id": "writing-written-scroll-open",
+   "name": "Open",
+   "type": "kind",
+   "description": "open scroll, unrolled scroll, parchment, map (open)",
+   "count": 6
+  },
+  {
+   "id": "writing-board",
+   "name": "Board",
+   "type": "kind",
+   "description": "Board with text read up close that changes: chalkboard, notice board, corkboard, menu, price card. Not: signs that name or point to a place (→ infra-marker).",
+   "count": 15
+  },
+  {
+   "id": "writing-office",
+   "name": "Office",
+   "type": "kind",
+   "description": "Office and school supplies to keep, hold or fix paper: binders, folders, clipboards, paper pads, sticky notes, clips, pins, staplers, paper tidy.",
+   "count": 16
   },
   {
    "id": "pirate",
@@ -32716,14 +32723,11 @@
    "count": 160,
    "kinds": [
     "actor-worn-apparel-quiver",
-    "resource-knowledge-book-closed",
     "resource-material-raw-metal",
     "resource-material-stock-ingot",
     "resource-material-stock-bar",
-    "resource-consumable-office",
     "decor-easel",
     "infra-marker-flag",
-    "infra-marker-noticeboard",
     "infra-marker-sign",
     "infra-marker-lettering",
     "infra-publicutility-turbine",
@@ -32767,7 +32771,11 @@
     "kitchenware-plate",
     "vessel-pot",
     "vessel-pot-planter",
-    "vessel-pack-food"
+    "vessel-pack-food",
+    "writing-tools",
+    "writing-written-book-closed",
+    "writing-board",
+    "writing-office"
    ]
   },
   {
@@ -32780,7 +32788,6 @@
     "resource-material-raw-log",
     "resource-consumable-ammo",
     "infra-marker-flag",
-    "infra-marker-noticeboard",
     "infra-marker-sign",
     "infra-marker-lettering",
     "infra-marker-banner",
@@ -32834,7 +32841,8 @@
     "vessel-bottle-vial",
     "vessel-pot",
     "vessel-pot-planter",
-    "vessel-pack-food"
+    "vessel-pack-food",
+    "writing-board"
    ]
   },
   {
@@ -33274,7 +33282,6 @@
   "infra-marker-flag",
   "infra-marker-lettering",
   "infra-marker-mailbox",
-  "infra-marker-noticeboard",
   "infra-marker-sign",
   "infra-marker-sign-post",
   "infra-marker-sign-road",
@@ -33333,13 +33340,8 @@
   "lighting-wall",
   "resource-consumable",
   "resource-consumable-care",
-  "resource-consumable-office",
   "resource-currency",
   "resource-key",
-  "resource-knowledge-book-closed",
-  "resource-knowledge-book-open",
-  "resource-knowledge-scroll-open",
-  "resource-knowledge-scroll-rolled",
   "resource-material-part-chain",
   "resource-material-part-cog",
   "resource-material-part-electrical",
@@ -33484,7 +33486,15 @@
   "weapon-handheldweapon-ranged-throwing",
   "weapon-siege",
   "weapon-siege-cannon",
-  "weapon-siege-catapult"
+  "weapon-siege-catapult",
+  "writing-board",
+  "writing-office",
+  "writing-tools",
+  "writing-written",
+  "writing-written-book-closed",
+  "writing-written-book-open",
+  "writing-written-scroll-open",
+  "writing-written-scroll-rolled"
  ],
  "limits": {
   "actor-figure": {
@@ -35525,12 +35535,6 @@
    "longest.max": 0.9,
    "tpu.max": 5000
   },
-  "infra-marker-noticeboard": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 1.4,
-   "tpu.max": 5000
-  },
   "infra-marker-sign": {
    "high.max": 8,
    "longest.min": 0.45,
@@ -35950,18 +35954,6 @@
    "longest.min": 0.05,
    "longest.max": 0.35
   },
-  "resource-consumable-office": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 0.45,
-   "tpu.max": 10000
-  },
-  "resource-consumable-office-writing": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 0.45,
-   "tpu.max": 10000
-  },
   "resource-currency": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -35978,30 +35970,6 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 0.3,
-   "tpu.max": 10000
-  },
-  "resource-knowledge-book-closed": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.2,
-   "tpu.max": 10000
-  },
-  "resource-knowledge-book-open": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.35,
-   "tpu.max": 10000
-  },
-  "resource-knowledge-scroll-open": {
-   "high.max": 8,
-   "longest.min": 0.35,
-   "longest.max": 0.6,
-   "tpu.max": 10000
-  },
-  "resource-knowledge-scroll-rolled": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.4,
    "tpu.max": 10000
   },
   "resource-material": {
@@ -37044,16 +37012,57 @@
    "longest.max": 5,
    "tpu.max": 10000
   },
+  "writing-board": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 1.4,
+   "tpu.max": 5000
+  },
+  "writing-office": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.45,
+   "tpu.max": 10000
+  },
+  "writing-tools": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.45,
+   "tpu.max": 10000
+  },
+  "writing-written": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.45
+  },
+  "writing-written-book-closed": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.2,
+   "tpu.max": 10000
+  },
+  "writing-written-book-open": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.35,
+   "tpu.max": 10000
+  },
+  "writing-written-scroll-open": {
+   "high.max": 8,
+   "longest.min": 0.35,
+   "longest.max": 0.6,
+   "tpu.max": 10000
+  },
+  "writing-written-scroll-rolled": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.4,
+   "tpu.max": 10000
+  },
   "actor-worn-apparel-quiver scale-small": {
    "high.max": 8,
    "longest.min": 0.125,
    "longest.max": 0.225,
-   "tpu.max": 10000
-  },
-  "resource-knowledge-book-closed scale-small": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.25,
    "tpu.max": 10000
   },
   "resource-material-raw-log scale-big": {
@@ -37085,18 +37094,6 @@
    "longest.min": 0.2,
    "longest.max": 0.4,
    "tpu.max": 5000
-  },
-  "resource-consumable-office scale-small": {
-   "high.max": 8,
-   "longest.min": 0.025,
-   "longest.max": 0.225,
-   "tpu.max": 10000
-  },
-  "resource-consumable-office-writing scale-small": {
-   "high.max": 8,
-   "longest.min": 0.025,
-   "longest.max": 0.225,
-   "tpu.max": 10000
   },
   "resource-consumable-ammo scale-big": {
    "high.max": 8,
@@ -37132,18 +37129,6 @@
   "infra-marker-flag scale-big": {
    "high.max": 8,
    "longest.min": 1.4,
-   "longest.max": 2.8,
-   "tpu.max": 5000
-  },
-  "infra-marker-noticeboard scale-small": {
-   "high.max": 8,
-   "longest.min": 0.12,
-   "longest.max": 0.56,
-   "tpu.max": 5000
-  },
-  "infra-marker-noticeboard scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
    "longest.max": 2.8,
    "tpu.max": 5000
   },
@@ -38204,6 +38189,36 @@
    "longest.min": 0.3,
    "longest.max": 1,
    "tpu.max": 10000
+  },
+  "writing-tools scale-small": {
+   "high.max": 8,
+   "longest.min": 0.025,
+   "longest.max": 0.225,
+   "tpu.max": 10000
+  },
+  "writing-written-book-closed scale-small": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.25,
+   "tpu.max": 10000
+  },
+  "writing-board scale-small": {
+   "high.max": 8,
+   "longest.min": 0.12,
+   "longest.max": 0.56,
+   "tpu.max": 5000
+  },
+  "writing-board scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 2.8,
+   "tpu.max": 5000
+  },
+  "writing-office scale-small": {
+   "high.max": 8,
+   "longest.min": 0.025,
+   "longest.max": 0.225,
+   "tpu.max": 10000
   }
  },
  "models": [
@@ -38527,7 +38542,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.98,
+   "thickRel": 2.91,
    "lint": [
     {
      "level": "warning",
@@ -38878,7 +38893,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 0.98,
+   "thickRel": 0.96,
    "lint": [
     {
      "level": "warning",
@@ -39202,7 +39217,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.75
   },
   {
    "kit": "3dm-electronics",
@@ -41466,7 +41481,7 @@
     "3dm",
     "metal-steel"
    ],
-   "thickRel": 1.1,
+   "thickRel": 1.09,
    "lint": [
     {
      "level": "warning",
@@ -41848,7 +41863,7 @@
    "collection": "3dm",
    "name": "scroll",
    "hash": "5be78843df",
-   "kind": "resource-knowledge-scroll-rolled",
+   "kind": "writing-written-scroll-rolled",
    "size": "s",
    "wdh": [
     0.077,
@@ -42305,7 +42320,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.44
+   "thickRel": 1.43
   },
   {
    "kit": "3dm-scifi",
@@ -50391,7 +50406,7 @@
     "metal-steel",
     "wood-light"
    ],
-   "thickRel": 1.79
+   "thickRel": 3.08
   },
   {
    "kit": "avra-weapons",
@@ -58963,7 +58978,7 @@
    "collection": "emace",
    "name": "book",
    "hash": "46ecedc1d9",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.039,
@@ -59087,7 +59102,7 @@
    "collection": "emace",
    "name": "books",
    "hash": "045cd8a78a",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.11,
@@ -97112,7 +97127,7 @@
    "kit": "household",
    "name": "books",
    "hash": "daad1432db",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.175,
@@ -97747,7 +97762,7 @@
    "kit": "household",
    "name": "corkboard",
    "hash": "95356ce840",
-   "kind": "infra-marker-noticeboard",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.662,
@@ -97792,7 +97807,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.7
   },
   {
    "kit": "household",
@@ -98847,7 +98862,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.53,
+   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -99506,13 +99521,13 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.89
   },
   {
    "kit": "household",
    "name": "stapler",
    "hash": "ab727bd9d3",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.032,
@@ -99551,7 +99566,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.08
+   "thickRel": 2.79
   },
   {
    "kit": "household",
@@ -105267,7 +105282,7 @@
    "collection": "isa-tt",
    "name": "pricing-card",
    "hash": "fb5db54f0b",
-   "kind": "sweep-portable",
+   "kind": "writing-board",
    "size": "s",
    "wdh": [
     0.072,
@@ -105304,22 +105319,12 @@
     "paper-sheet",
     "scale-small"
    ],
-   "thickRel": 0.92,
+   "thickRel": 1,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "scale-small not on sweep-portable (kind sets no scale)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0124 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0061 wants min 0.026"
+     "text": "longest 0.085 under min 0.12 (writing-board scale-small)"
     }
    ]
   },
@@ -106765,7 +106770,7 @@
    "collection": "isa-tt",
    "name": "wall-sign-large",
    "hash": "c25b9d0e42",
-   "kind": "infra-marker-noticeboard",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.581,
@@ -106803,14 +106808,14 @@
     "wood-dark"
    ],
    "variant": "isa-bakery/wall-sign-large",
-   "thickRel": 1.49
+   "thickRel": 1.09
   },
   {
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "wall-sign-small",
    "hash": "f87c64784c",
-   "kind": "infra-marker-noticeboard",
+   "kind": "writing-board",
    "size": "s",
    "wdh": [
     0.261,
@@ -106847,7 +106852,7 @@
     "wood-dark"
    ],
    "variant": "isa-bakery/wall-sign-large",
-   "thickRel": 1.41
+   "thickRel": 1.04
   },
   {
    "kit": "isa-bakery",
@@ -111057,7 +111062,7 @@
    "collection": "isa-tt",
    "name": "letter",
    "hash": "e4c43bef2f",
-   "kind": "resource-consumable-office",
+   "kind": "writing-written",
    "size": "s",
    "wdh": [
     0.203,
@@ -111094,7 +111099,7 @@
     "isa",
     "paper-sheet"
    ],
-   "thickRel": 0.29,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "error",
@@ -111150,7 +111155,7 @@
     "tba",
     "wood-light"
    ],
-   "thickRel": 1.63,
+   "thickRel": 1.6,
    "lint": [
     {
      "level": "warning",
@@ -121275,7 +121280,7 @@
    "kit": "jb-kitchen",
    "name": "book",
    "hash": "7dcc1b58ef",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.035,
@@ -124912,7 +124917,7 @@
    "collection": "kay-rpg",
    "name": "spellbook-closed",
    "hash": "e2b7a73aba",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.089,
@@ -124962,7 +124967,7 @@
    "collection": "kay-rpg",
    "name": "spellbook-open",
    "hash": "000cd9d382",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.251,
@@ -129702,7 +129707,7 @@
    "kit": "kay-dun-1",
    "name": "book-a",
    "hash": "16749889b0",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.069,
@@ -129747,7 +129752,7 @@
    "kit": "kay-dun-1",
    "name": "book-b",
    "hash": "985bb79da0",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.069,
@@ -129793,7 +129798,7 @@
    "kit": "kay-dun-1",
    "name": "book-c",
    "hash": "9d624ced0a",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.057,
@@ -129836,7 +129841,7 @@
    "kit": "kay-dun-1",
    "name": "book-d",
    "hash": "3a03d902bb",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.057,
@@ -129879,7 +129884,7 @@
    "kit": "kay-dun-1",
    "name": "book-e",
    "hash": "f83bf261a5",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.057,
@@ -129922,7 +129927,7 @@
    "kit": "kay-dun-1",
    "name": "book-f",
    "hash": "f3ff74c903",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.057,
@@ -129966,7 +129971,7 @@
    "kit": "kay-dun-1",
    "name": "book-open-a",
    "hash": "ee04641727",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.281,
@@ -130012,7 +130017,7 @@
    "kit": "kay-dun-1",
    "name": "book-open-b",
    "hash": "1b66a2c488",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.281,
@@ -135397,7 +135402,7 @@
    "kit": "kay-dun-1",
    "name": "spell-book",
    "hash": "3688ebbb0f",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.312,
@@ -146956,7 +146961,7 @@
    "collection": "kay-interior",
    "name": "menu",
    "hash": "161cf51e2f",
-   "kind": "sweep-portable",
+   "kind": "writing-board",
    "size": "s",
    "wdh": [
     0.15,
@@ -146993,17 +146998,12 @@
     "metal-iron-dark",
     "paper-sheet"
    ],
-   "thickRel": 1.35,
+   "thickRel": 1.47,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0253 wants min 0.026"
-    },
-    {
      "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.018 wants min 0.026"
+     "check": "size",
+     "text": "longest 0.24 under min 0.3 (writing-board)"
     }
    ]
   },
@@ -152509,7 +152509,7 @@
    "collection": "kay-interior",
    "name": "book",
    "hash": "0ae33491c1",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.047,
@@ -152553,7 +152553,7 @@
    "collection": "kay-interior",
    "name": "books",
    "hash": "c528a6a514",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.141,
@@ -165501,7 +165501,7 @@
    "kit": "kay-mixed",
    "name": "book-mimic",
    "hash": "189cf9ae66",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.237,
@@ -166109,7 +166109,7 @@
    "kit": "kay-mixed",
    "name": "comic-book-blank",
    "hash": "5f001af5ea",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.019,
@@ -166154,7 +166154,7 @@
    "kit": "kay-mixed",
    "name": "comic-book",
    "hash": "7fd91a65a8",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.019,
@@ -166197,7 +166197,7 @@
    "kit": "kay-mixed",
    "name": "comic-books-stacked",
    "hash": "8bc5193104",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.252,
@@ -167117,7 +167117,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.69
   },
   {
    "kit": "kay-mixed",
@@ -178089,7 +178089,7 @@
    "collection": "kay-undead",
    "name": "spellbook",
    "hash": "e8e9d96981",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.333,
@@ -182599,7 +182599,7 @@
    "collection": "kay-rpg",
    "name": "blueprint-stacked",
    "hash": "13616774b4",
-   "kind": "resource-consumable-office",
+   "kind": "writing-written",
    "size": "m",
    "wdh": [
     0.644,
@@ -182641,7 +182641,7 @@
    "collection": "kay-rpg",
    "name": "blueprint",
    "hash": "06c56a09c2",
-   "kind": "resource-consumable-office",
+   "kind": "writing-written",
    "size": "s",
    "wdh": [
     0.45,
@@ -182676,7 +182676,7 @@
     "sailing"
    ],
    "variant": "kay-tools/blueprint-stacked",
-   "thickRel": 0.14
+   "thickRel": 0.23
   },
   {
    "kit": "kay-tools",
@@ -182847,7 +182847,7 @@
    "collection": "kay-rpg",
    "name": "drafting-compass",
    "hash": "e0f578c749",
-   "kind": "resource-consumable-office",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.139,
@@ -182890,7 +182890,14 @@
     "scribe",
     "walk"
    ],
-   "thickRel": 0.36,
+   "thickRel": 0.24,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.24 wants min 0.5"
+    }
+   ],
    "mark": [
     "centered"
    ]
@@ -183152,7 +183159,7 @@
    "collection": "kay-rpg",
    "name": "journal-closed",
    "hash": "398337e0f1",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.079,
@@ -183200,7 +183207,7 @@
    "collection": "kay-rpg",
    "name": "journal-open",
    "hash": "72d403c997",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.284,
@@ -183286,7 +183293,7 @@
     "metal-steel",
     "wood-light"
    ],
-   "thickRel": 1.29
+   "thickRel": 2.22
   },
   {
    "kit": "kay-tools",
@@ -183445,7 +183452,7 @@
    "collection": "kay-rpg",
    "name": "map-empty",
    "hash": "0dd89912e0",
-   "kind": "resource-knowledge-scroll-open",
+   "kind": "writing-written-scroll-open",
    "size": "m",
    "wdh": [
     0.587,
@@ -183498,7 +183505,7 @@
    "collection": "kay-rpg",
    "name": "map-rolled",
    "hash": "10439bdef4",
-   "kind": "resource-knowledge-scroll-rolled",
+   "kind": "writing-written-scroll-rolled",
    "size": "s",
    "wdh": [
     0.37,
@@ -183544,7 +183551,7 @@
    "collection": "kay-rpg",
    "name": "map",
    "hash": "910b4943a5",
-   "kind": "resource-knowledge-scroll-open",
+   "kind": "writing-written-scroll-open",
    "size": "m",
    "wdh": [
     0.587,
@@ -183636,7 +183643,7 @@
    "collection": "kay-rpg",
    "name": "pencil-a-long",
    "hash": "ca2e10abbb",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.026,
@@ -183677,14 +183684,14 @@
    ],
    "specialBand": "6,0",
    "variant": "kay-tools/pencil-a-long",
-   "thickRel": 1
+   "thickRel": 1.09
   },
   {
    "kit": "kay-tools",
    "collection": "kay-rpg",
    "name": "pencil-a-short",
    "hash": "e583b2cb10",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.026,
@@ -183725,14 +183732,14 @@
    ],
    "specialBand": "6,0",
    "variant": "kay-tools/pencil-a-long",
-   "thickRel": 0.84
+   "thickRel": 0.92
   },
   {
    "kit": "kay-tools",
    "collection": "kay-rpg",
    "name": "pencil-b-long",
    "hash": "cc9a58eee2",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.034,
@@ -183778,14 +183785,14 @@
    ],
    "specialBand": "6,0",
    "variant": "kay-tools/pencil-a-long",
-   "thickRel": 0.93
+   "thickRel": 1.01
   },
   {
    "kit": "kay-tools",
    "collection": "kay-rpg",
    "name": "pencil-b-short",
    "hash": "ee367c8ee4",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.034,
@@ -183831,7 +183838,7 @@
    ],
    "specialBand": "6,0",
    "variant": "kay-tools/pencil-a-long",
-   "thickRel": 0.8
+   "thickRel": 0.87
   },
   {
    "kit": "kay-tools",
@@ -184018,7 +184025,7 @@
    "collection": "kay-rpg",
    "name": "scissors",
    "hash": "c0a4462ca7",
-   "kind": "resource-consumable-office",
+   "kind": "handheldtool-craft-blade",
    "size": "s",
    "wdh": [
     0.138,
@@ -184055,7 +184062,7 @@
     "tba",
     "wood-light"
    ],
-   "thickRel": 0.4
+   "thickRel": 0.98
   },
   {
    "kit": "kay-tools",
@@ -184182,7 +184189,7 @@
     "wood-light"
    ],
    "variant": "kay-tools/screwdriver-a-long",
-   "thickRel": 2.14
+   "thickRel": 2.15
   },
   {
    "kit": "kay-tools",
@@ -184318,7 +184325,7 @@
     "wood-light"
    ],
    "variant": "kay-tools/screwdriver-a-long",
-   "thickRel": 2.08
+   "thickRel": 2.09
   },
   {
    "kit": "kay-tools",
@@ -235705,7 +235712,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.5
+   "thickRel": 1.49
   },
   {
    "kit": "ken-racing",
@@ -235802,7 +235809,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.59
+   "thickRel": 1.58
   },
   {
    "kit": "ken-racing",
@@ -264202,7 +264209,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-water/buoy",
-   "thickRel": 1.5
+   "thickRel": 1.46
   },
   {
    "kit": "ken-water",
@@ -264249,7 +264256,7 @@
     "tba"
    ],
    "variant": "ken-water/buoy",
-   "thickRel": 2.08
+   "thickRel": 2.03
   },
   {
    "kit": "ken-water",
@@ -269289,7 +269296,7 @@
    "kit": "lpa-construction",
    "name": "clipboard",
    "hash": "30d4d0dbad",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.294,
@@ -269328,7 +269335,7 @@
     "paper-sheet",
     "wood-mid"
    ],
-   "thickRel": 0.42
+   "thickRel": 1.08
   },
   {
    "kit": "lpa-construction",
@@ -271057,7 +271064,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.36
+   "thickRel": 2.37
   },
   {
    "kit": "lpa-construction",
@@ -271251,7 +271258,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.9
   },
   {
    "kit": "lpa-construction",
@@ -273709,7 +273716,7 @@
    "kit": "lpa-home",
    "name": "books-a",
    "hash": "a4305a4540",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.306,
@@ -273756,7 +273763,7 @@
    "kit": "lpa-home",
    "name": "books-b",
    "hash": "bf694b7c3f",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.271,
@@ -274301,7 +274308,7 @@
     "plastic"
    ],
    "variant": "lpa-home/console-c",
-   "thickRel": 0.81
+   "thickRel": 0.8
   },
   {
    "kit": "lpa-home",
@@ -274342,7 +274349,7 @@
     "plastic"
    ],
    "variant": "lpa-home/console-c",
-   "thickRel": 0.77
+   "thickRel": 0.76
   },
   {
    "kit": "lpa-home",
@@ -275993,7 +276000,7 @@
     "metal-steel"
    ],
    "variant": "lpa-home/safe-a",
-   "thickRel": 1.14,
+   "thickRel": 1.13,
    "lint": [
     {
      "level": "warning",
@@ -279586,7 +279593,7 @@
    "kit": "lpa-weapons",
    "name": "scroll",
    "hash": "304ea0ebc2",
-   "kind": "resource-knowledge-scroll-rolled",
+   "kind": "writing-written-scroll-rolled",
    "size": "s",
    "wdh": [
     0.203,
@@ -279924,14 +279931,7 @@
     "metal-steel",
     "wood-light"
    ],
-   "thickRel": 0.35,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.35 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.6
   },
   {
    "kit": "lpa-weapons",
@@ -280040,7 +280040,7 @@
    "kit": "lpa-weapons",
    "name": "spellbook-open",
    "hash": "0482f7c4ae",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.18,
@@ -280087,7 +280087,7 @@
    "kit": "lpa-weapons",
    "name": "spellbook",
    "hash": "2666e080ce",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.051,
@@ -285759,7 +285759,7 @@
     "wood-mid"
    ],
    "variant": "lpa-west/trough-b",
-   "thickRel": 1.36
+   "thickRel": 1.35
   },
   {
    "kit": "lpa-west",
@@ -289192,7 +289192,7 @@
    "kit": "m3-base",
    "name": "book-01",
    "hash": "0cfbd762e7",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.039,
@@ -289911,7 +289911,7 @@
    "kit": "m3-base",
    "name": "bulldog-clip",
    "hash": "a06de59ea4",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.082,
@@ -289946,7 +289946,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.35
+   "thickRel": 0.89
   },
   {
    "kit": "m3-base",
@@ -291004,7 +291004,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.26,
+   "thickRel": 1.25,
    "mark": [
     "centered"
    ]
@@ -292594,7 +292594,7 @@
    "kit": "m3-base",
    "name": "clipboard",
    "hash": "7dffeac6f0",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.179,
@@ -292631,7 +292631,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.28
+   "thickRel": 0.71
   },
   {
    "kit": "m3-base",
@@ -293811,13 +293811,13 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.88
+   "thickRel": 4.95
   },
   {
    "kit": "m3-base",
    "name": "crayon",
    "hash": "7eb593ad8c",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.037,
@@ -293850,7 +293850,7 @@
     "m3",
     "wax"
    ],
-   "thickRel": 0.97
+   "thickRel": 1.05
   },
   {
    "kit": "m3-base",
@@ -296047,7 +296047,7 @@
    "kit": "m3-base",
    "name": "door-hanger",
    "hash": "3bcd5ec2c0",
-   "kind": "resource-consumable-office",
+   "kind": "writing-written",
    "size": "s",
    "wdh": [
     0.138,
@@ -296081,7 +296081,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 0.31
+   "thickRel": 0.51
   },
   {
    "kit": "m3-base",
@@ -302738,7 +302738,7 @@
    "kit": "m3-base",
    "name": "interpretation-panel-01",
    "hash": "e9fd69bef4",
-   "kind": "infra-marker-noticeboard",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.758,
@@ -302774,7 +302774,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.18
+   "thickRel": 0.86
   },
   {
    "kit": "m3-base",
@@ -306784,7 +306784,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.71,
+   "thickRel": 1.69,
    "lint": [
     {
      "level": "warning",
@@ -307344,7 +307344,7 @@
    "kit": "m3-base",
    "name": "luggage-tag",
    "hash": "1ba8fbdc35",
-   "kind": "resource-consumable-office",
+   "kind": "writing-written",
    "size": "s",
    "wdh": [
     0.062,
@@ -307378,7 +307378,7 @@
     "paper-sheet",
     "pickup"
    ],
-   "thickRel": 0.39
+   "thickRel": 0.65
   },
   {
    "kit": "m3-base",
@@ -307571,7 +307571,7 @@
    "kit": "m3-base",
    "name": "menu-stand",
    "hash": "db27872cf1",
-   "kind": "sweep-portable",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.541,
@@ -307608,7 +307608,7 @@
     "metal-iron-dark",
     "paper-sheet"
    ],
-   "thickRel": 0.92
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -308970,7 +308970,7 @@
    "kit": "m3-base",
    "name": "notebook-01",
    "hash": "bba5ff1460",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.029,
@@ -309014,7 +309014,7 @@
    "kit": "m3-base",
    "name": "noticeboard",
    "hash": "160567e4e3",
-   "kind": "infra-marker-noticeboard",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.818,
@@ -309052,7 +309052,7 @@
     "mounted",
     "wood-mid"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.62
   },
   {
    "kit": "m3-base",
@@ -309359,7 +309359,7 @@
    "kit": "m3-base",
    "name": "office-folder",
    "hash": "a1ef02688b",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.185,
@@ -309392,7 +309392,7 @@
     "m3",
     "paper-cardboard"
    ],
-   "thickRel": 0.24
+   "thickRel": 0.61
   },
   {
    "kit": "m3-base",
@@ -309873,7 +309873,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 3.09,
+   "thickRel": 3.02,
    "lint": [
     {
      "level": "warning",
@@ -311423,7 +311423,7 @@
    "kit": "m3-base",
    "name": "paper-pad",
    "hash": "a85326e020",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.157,
@@ -311459,13 +311459,13 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 0.36
+   "thickRel": 0.92
   },
   {
    "kit": "m3-base",
    "name": "paper-tidy",
    "hash": "498e58e4df",
-   "kind": "storage-box-crate-cardboard",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.08,
@@ -311498,20 +311498,13 @@
     "m3",
     "paper-cardboard"
    ],
-   "thickRel": 0.24,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.24 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.61
   },
   {
    "kit": "m3-base",
    "name": "paperclip",
    "hash": "35b2533f45",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.112,
@@ -311545,7 +311538,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 0.75
+   "thickRel": 1.93
   },
   {
    "kit": "m3-base",
@@ -311855,7 +311848,7 @@
    "kit": "m3-base",
    "name": "pen-01",
    "hash": "c2aad22fc9",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.023,
@@ -311891,7 +311884,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.9
   },
   {
    "kit": "m3-base",
@@ -311945,7 +311938,7 @@
    "kit": "m3-base",
    "name": "pencil",
    "hash": "335fbe24fe",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.029,
@@ -311989,7 +311982,7 @@
     "plastic",
     "wood-light"
    ],
-   "thickRel": 0.98
+   "thickRel": 1.07
   },
   {
    "kit": "m3-base",
@@ -313465,7 +313458,7 @@
    "kit": "m3-base",
    "name": "push-pin",
    "hash": "efad73b1f5",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.032,
@@ -313503,7 +313496,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.77
+   "thickRel": 2
   },
   {
    "kit": "m3-base",
@@ -313855,7 +313848,7 @@
    "kit": "m3-base",
    "name": "razor-blade",
    "hash": "c022b887eb",
-   "kind": "resource-consumable-office",
+   "kind": "handheldtool-craft-blade",
    "size": "s",
    "wdh": [
     0.15,
@@ -313899,7 +313892,7 @@
      }
     }
    ],
-   "thickRel": 0.37,
+   "thickRel": 0.92,
    "lint": [
     {
      "level": "warning",
@@ -314358,7 +314351,7 @@
    "kit": "m3-base",
    "name": "ring-binder",
    "hash": "ab99f9cd0f",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.067,
@@ -314398,7 +314391,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 0.24
+   "thickRel": 0.61
   },
   {
    "kit": "m3-base",
@@ -317004,7 +316997,7 @@
    "kit": "m3-base",
    "name": "scroll-01",
    "hash": "83d5b16c5d",
-   "kind": "resource-knowledge-scroll-open",
+   "kind": "writing-written-scroll-open",
    "size": "s",
    "wdh": [
     0.274,
@@ -317051,7 +317044,7 @@
    "kit": "m3-base",
    "name": "scroll-02",
    "hash": "2463fc0283",
-   "kind": "resource-knowledge-scroll-open",
+   "kind": "writing-written-scroll-open",
    "size": "s",
    "wdh": [
     0.298,
@@ -317098,7 +317091,7 @@
    "kit": "m3-base",
    "name": "scroll-03",
    "hash": "b8306b540b",
-   "kind": "resource-knowledge-scroll-open",
+   "kind": "writing-written-scroll-open",
    "size": "m",
    "wdh": [
     0.538,
@@ -317148,7 +317141,7 @@
    "kit": "m3-base",
    "name": "scroll-04",
    "hash": "e7c417a294",
-   "kind": "resource-knowledge-scroll-rolled",
+   "kind": "writing-written-scroll-rolled",
    "size": "s",
    "wdh": [
     0.222,
@@ -317623,7 +317616,7 @@
    "kit": "m3-base",
    "name": "sign-shelter-01",
    "hash": "152fed87f3",
-   "kind": "infra-marker-noticeboard",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     1.004,
@@ -317660,7 +317653,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.68
   },
   {
    "kit": "m3-base",
@@ -318131,12 +318124,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.28,
+   "thickRel": 0.27,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.28 wants min 0.5"
+     "text": "I01 thickRel 0.27 wants min 0.5"
     },
     {
      "level": "warning",
@@ -318226,7 +318219,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.03
   },
   {
    "kit": "m3-base",
@@ -319859,7 +319852,7 @@
    "kit": "m3-base",
    "name": "stapler",
    "hash": "c354e63356",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.035,
@@ -319897,7 +319890,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.92
+   "thickRel": 2.38
   },
   {
    "kit": "m3-base",
@@ -320362,7 +320355,7 @@
    "kit": "m3-base",
    "name": "sticky-note-pad",
    "hash": "b0349522a5",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.151,
@@ -320395,13 +320388,13 @@
     "m3",
     "paper-sheet"
    ],
-   "thickRel": 0.6
+   "thickRel": 1.55
   },
   {
    "kit": "m3-base",
    "name": "sticky-note",
    "hash": "672f5a1c6b",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.178,
@@ -320435,7 +320428,14 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 0.18
+   "thickRel": 0.47,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.47 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -323480,14 +323480,7 @@
     "metal-steel",
     "wood-light"
    ],
-   "thickRel": 0.38,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.38 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.65
   },
   {
    "kit": "m3-base",
@@ -324134,7 +324127,7 @@
    "kit": "m3-base",
    "name": "wax-melting-spoon",
    "hash": "a56f72d4a5",
-   "kind": "resource-consumable-office",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.058,
@@ -324171,13 +324164,20 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.63
+   "thickRel": 0.43,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.43 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "wax-seal-stamp",
    "hash": "b43c5d28f1",
-   "kind": "resource-consumable-office",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.046,
@@ -324214,7 +324214,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 1.1
+   "thickRel": 0.74
   },
   {
    "kit": "m3-base",
@@ -335554,7 +335554,7 @@
    "kit": "pm-store",
    "name": "notice-board",
    "hash": "1964ed8719",
-   "kind": "infra-marker-noticeboard",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.711,
@@ -335595,7 +335595,7 @@
     "pm",
     "wood-dark"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.69
   },
   {
    "kit": "pm-store",
@@ -370890,7 +370890,7 @@
    "kit": "quat-pirate",
    "name": "papers",
    "hash": "e00594d655",
-   "kind": "resource-consumable-office",
+   "kind": "writing-written",
    "size": "s",
    "wdh": [
     0.219,
@@ -372934,7 +372934,7 @@
    "kit": "quat-props",
    "name": "book-5",
    "hash": "13671ff9bc",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.038,
@@ -372976,7 +372976,7 @@
    "kit": "quat-props",
    "name": "book-7",
    "hash": "a498121734",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.04,
@@ -373022,7 +373022,7 @@
    "kit": "quat-props",
    "name": "book-group-medium-1",
    "hash": "e1707c240b",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "m",
    "wdh": [
     0.751,
@@ -373070,7 +373070,7 @@
    "kit": "quat-props",
    "name": "book-group-medium-2",
    "hash": "5d35f020e6",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "m",
    "wdh": [
     0.774,
@@ -373118,7 +373118,7 @@
    "kit": "quat-props",
    "name": "book-group-medium-3",
    "hash": "b4173c1456",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "m",
    "wdh": [
     0.73,
@@ -373164,7 +373164,7 @@
    "kit": "quat-props",
    "name": "book-group-small-1",
    "hash": "0527eb3fdc",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.21,
@@ -373212,7 +373212,7 @@
    "kit": "quat-props",
    "name": "book-group-small-2",
    "hash": "12a7703f2b",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.166,
@@ -373257,7 +373257,7 @@
    "kit": "quat-props",
    "name": "book-group-small-3",
    "hash": "2789dcea52",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.178,
@@ -373320,7 +373320,7 @@
    "kit": "quat-props",
    "name": "book-simplified-single",
    "hash": "82c594276d",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.041,
@@ -373361,7 +373361,7 @@
    "kit": "quat-props",
    "name": "book-stack-1",
    "hash": "e18214a3d2",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.199,
@@ -373410,7 +373410,7 @@
    "kit": "quat-props",
    "name": "book-stack-2",
    "hash": "8e20446b49",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.192,
@@ -375058,7 +375058,7 @@
    "kit": "quat-props",
    "name": "scroll-1",
    "hash": "540a162b99",
-   "kind": "resource-knowledge-scroll-rolled",
+   "kind": "writing-written-scroll-rolled",
    "size": "s",
    "wdh": [
     0.287,
@@ -375102,7 +375102,7 @@
    "kit": "quat-props",
    "name": "scroll-2",
    "hash": "04f98fe2d0",
-   "kind": "resource-knowledge-scroll-rolled",
+   "kind": "writing-written-scroll-rolled",
    "size": "s",
    "wdh": [
     0.2,
@@ -376761,7 +376761,7 @@
    "kit": "quat-rpg",
    "name": "book-1-closed",
    "hash": "db95ef6e3b",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.045,
@@ -376805,7 +376805,7 @@
    "kit": "quat-rpg",
    "name": "book-1-open",
    "hash": "f3e203d848",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.225,
@@ -376849,7 +376849,7 @@
    "kit": "quat-rpg",
    "name": "book-2-closed",
    "hash": "60379db527",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.047,
@@ -376893,7 +376893,7 @@
    "kit": "quat-rpg",
    "name": "book-2-open",
    "hash": "e99cffa183",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.239,
@@ -376938,7 +376938,7 @@
    "kit": "quat-rpg",
    "name": "book-3-closed",
    "hash": "2974fd3596",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.078,
@@ -376989,7 +376989,7 @@
    "kit": "quat-rpg",
    "name": "book-3-open",
    "hash": "157dbd49ff",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.227,
@@ -377037,7 +377037,7 @@
    "kit": "quat-rpg",
    "name": "book-4-closed",
    "hash": "b84d2fb215",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.052,
@@ -377084,7 +377084,7 @@
    "kit": "quat-rpg",
    "name": "book-4-open",
    "hash": "d69af38e95",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.227,
@@ -378288,7 +378288,7 @@
    "kit": "quat-rpg",
    "name": "parchment",
    "hash": "f1dc3315b4",
-   "kind": "resource-knowledge-scroll-open",
+   "kind": "writing-written-scroll-open",
    "size": "s",
    "wdh": [
     0.345,
@@ -378328,7 +378328,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.349 under min 0.35 (resource-knowledge-scroll-open)"
+     "text": "longest 0.349 under min 0.35 (writing-written-scroll-open)"
     },
     {
      "level": "warning",
@@ -379951,7 +379951,7 @@
    "kit": "quat-rpg",
    "name": "scroll",
    "hash": "eb8adf512a",
-   "kind": "resource-knowledge-scroll-rolled",
+   "kind": "writing-written-scroll-rolled",
    "size": "s",
    "wdh": [
     0.382,
@@ -401744,7 +401744,7 @@
     "rey",
     "wood-light"
    ],
-   "thickRel": 2.02
+   "thickRel": 3.47
   },
   {
    "kit": "rey-studio",
@@ -403909,7 +403909,7 @@
    "kit": "rgp-asia",
    "name": "notice-board",
    "hash": "cfe48f9846",
-   "kind": "infra-marker-noticeboard",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.738,
@@ -403947,7 +403947,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 1.04
+   "thickRel": 0.76
   },
   {
    "kit": "rgp-asia",
@@ -417135,7 +417135,7 @@
     "wood-light"
    ],
    "variant": "rgp-props/trough-1-a",
-   "thickRel": 0.8,
+   "thickRel": 0.79,
    "lint": [
     {
      "level": "warning",
@@ -417334,7 +417334,7 @@
    "collection": "rgp",
    "name": "book-open",
    "hash": "fca1107583",
-   "kind": "resource-knowledge-book-open",
+   "kind": "writing-written-book-open",
    "size": "s",
    "wdh": [
     0.275,
@@ -421134,7 +421134,7 @@
    "kit": "rpg-mini",
    "name": "inkbottle",
    "hash": "edf6f68ef5",
-   "kind": "vessel-bottle",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.072,
@@ -421167,12 +421167,12 @@
     "antique",
     "ceramic-dark"
    ],
-   "thickRel": 0.68,
+   "thickRel": 0.47,
    "lint": [
     {
-     "level": "error",
-     "check": "size",
-     "text": "longest 0.072 under min 0.1 (vessel-bottle)"
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.47 wants min 0.5"
     }
    ]
   },
@@ -423799,7 +423799,7 @@
    "collection": "sq-props",
    "name": "price-totem",
    "hash": "760bf343e2",
-   "kind": "sweep-portable",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.357,
@@ -423843,7 +423843,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.77
+   "thickRel": 1.92
   },
   {
    "kit": "sq-carwash",
@@ -430647,7 +430647,7 @@
      }
     }
    ],
-   "thickRel": 1.24,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "warning",
@@ -439597,7 +439597,7 @@
    "kit": "styloo-school",
    "name": "binder-green",
    "hash": "f4e626a489",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.261,
@@ -439636,13 +439636,13 @@
    ],
    "variant": "styloo-school/binder-red",
    "recolourOf": "styloo-school/binder-red",
-   "thickRel": 0.5
+   "thickRel": 1.3
   },
   {
    "kit": "styloo-school",
    "name": "binder-red",
    "hash": "76d43ad529",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.261,
@@ -439680,13 +439680,13 @@
     "sty"
    ],
    "variant": "styloo-school/binder-red",
-   "thickRel": 0.5
+   "thickRel": 1.3
   },
   {
    "kit": "styloo-school",
    "name": "book-blue-small",
    "hash": "1fb1cf6525",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.056,
@@ -439730,7 +439730,7 @@
    "kit": "styloo-school",
    "name": "book-blue",
    "hash": "c74f0a2543",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.073,
@@ -439773,7 +439773,7 @@
    "kit": "styloo-school",
    "name": "book-green",
    "hash": "045e123922",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.073,
@@ -439816,7 +439816,7 @@
    "kit": "styloo-school",
    "name": "book-red-small",
    "hash": "f63d5edb39",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.056,
@@ -439860,7 +439860,7 @@
    "kit": "styloo-school",
    "name": "book-red",
    "hash": "f1a9d9c4d8",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.073,
@@ -440581,7 +440581,7 @@
    "kit": "styloo-school",
    "name": "chalk",
    "hash": "512a78f726",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.034,
@@ -440615,13 +440615,13 @@
     "stone-masonry-light",
     "sty"
    ],
-   "thickRel": 0.92
+   "thickRel": 1
   },
   {
    "kit": "styloo-school",
    "name": "chalkboard-eraser",
    "hash": "17fd908c13",
-   "kind": "resource-consumable-office",
+   "kind": "writing-board",
    "size": "s",
    "wdh": [
     0.193,
@@ -440657,13 +440657,25 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 0.77
+   "thickRel": 2.19,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 0.193 under min 0.3 (writing-board)"
+    },
+    {
+     "level": "error",
+     "check": "bands",
+     "text": "textile-cloth-mid wants sienna, has camel taupe (writing-board)"
+    }
+   ]
   },
   {
    "kit": "styloo-school",
    "name": "chalkboard-large",
    "hash": "17c7188d56",
-   "kind": "infra-marker-noticeboard",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     1.044,
@@ -440702,13 +440714,13 @@
     "wood-mid"
    ],
    "variant": "styloo-school/chalkboard",
-   "thickRel": 1.9
+   "thickRel": 1.39
   },
   {
    "kit": "styloo-school",
    "name": "chalkboard",
    "hash": "6eaf0297fd",
-   "kind": "infra-marker-noticeboard",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.596,
@@ -440746,7 +440758,7 @@
     "wood-mid"
    ],
    "variant": "styloo-school/chalkboard",
-   "thickRel": 0.94
+   "thickRel": 0.69
   },
   {
    "kit": "styloo-school",
@@ -441211,7 +441223,7 @@
    "kit": "styloo-school",
    "name": "drafting-compass",
    "hash": "b5a167cf56",
-   "kind": "resource-consumable-office",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.122,
@@ -441251,7 +441263,14 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.4
+   "thickRel": 0.27,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.27 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "styloo-school",
@@ -441819,7 +441838,7 @@
    "kit": "styloo-school",
    "name": "marker-black",
    "hash": "6210b83364",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.033,
@@ -441857,13 +441876,13 @@
     "sty"
    ],
    "variant": "styloo-school/marker-black",
-   "thickRel": 0.89
+   "thickRel": 0.97
   },
   {
    "kit": "styloo-school",
    "name": "marker-green",
    "hash": "ca08e4839f",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.033,
@@ -441903,13 +441922,13 @@
     "sty"
    ],
    "variant": "styloo-school/marker-black",
-   "thickRel": 0.88
+   "thickRel": 0.96
   },
   {
    "kit": "styloo-school",
    "name": "marker-red",
    "hash": "39a8a7bd76",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.033,
@@ -441946,7 +441965,7 @@
     "sty"
    ],
    "variant": "styloo-school/marker-black",
-   "thickRel": 0.88
+   "thickRel": 0.96
   },
   {
    "kit": "styloo-school",
@@ -442154,7 +442173,7 @@
    "kit": "styloo-school",
    "name": "notebook-green",
    "hash": "be4135218a",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.049,
@@ -442199,7 +442218,7 @@
    "kit": "styloo-school",
    "name": "notebook-red",
    "hash": "e287b1c026",
-   "kind": "resource-knowledge-book-closed",
+   "kind": "writing-written-book-closed",
    "size": "s",
    "wdh": [
     0.049,
@@ -442631,7 +442650,7 @@
    "kit": "styloo-school",
    "name": "pen-blue",
    "hash": "75ed2da073",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.023,
@@ -442672,7 +442691,7 @@
     "sty"
    ],
    "variant": "styloo-school/pen-blue",
-   "thickRel": 1.12
+   "thickRel": 1.22
   },
   {
    "kit": "styloo-school",
@@ -442725,7 +442744,7 @@
    "kit": "styloo-school",
    "name": "pen-four-colour",
    "hash": "856185a116",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.027,
@@ -442767,13 +442786,20 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.99,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G12 bands 5 wants max 3"
+    }
+   ]
   },
   {
    "kit": "styloo-school",
    "name": "pen-green",
    "hash": "fc6fbd728c",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.023,
@@ -442814,13 +442840,13 @@
     "sty"
    ],
    "variant": "styloo-school/pen-blue",
-   "thickRel": 1.12
+   "thickRel": 1.22
   },
   {
    "kit": "styloo-school",
    "name": "pen-red",
    "hash": "793d227cca",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.024,
@@ -442861,13 +442887,13 @@
     "sty"
    ],
    "variant": "styloo-school/pen-blue",
-   "thickRel": 1.08
+   "thickRel": 1.18
   },
   {
    "kit": "styloo-school",
    "name": "pencil-black",
    "hash": "2b706a101b",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.025,
@@ -442905,13 +442931,13 @@
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-red",
-   "thickRel": 1.05
+   "thickRel": 1.15
   },
   {
    "kit": "styloo-school",
    "name": "pencil-blue",
    "hash": "66cebd1280",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.025,
@@ -442948,7 +442974,7 @@
     "wood-light"
    ],
    "variant": "styloo-school/pencil-red",
-   "thickRel": 1.03
+   "thickRel": 1.13
   },
   {
    "kit": "styloo-school",
@@ -442997,7 +443023,7 @@
    "kit": "styloo-school",
    "name": "pencil-green",
    "hash": "f3b747d13d",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.025,
@@ -443035,13 +443061,13 @@
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-blue",
-   "thickRel": 1.03
+   "thickRel": 1.13
   },
   {
    "kit": "styloo-school",
    "name": "pencil-natural",
    "hash": "9d319065dd",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.025,
@@ -443078,13 +443104,13 @@
     "wood-light"
    ],
    "variant": "styloo-school/pencil-red",
-   "thickRel": 1.03
+   "thickRel": 1.13
   },
   {
    "kit": "styloo-school",
    "name": "pencil-pink",
    "hash": "d8a1e30be1",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.025,
@@ -443122,13 +443148,13 @@
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-blue",
-   "thickRel": 1.03
+   "thickRel": 1.13
   },
   {
    "kit": "styloo-school",
    "name": "pencil-red",
    "hash": "525f5bc04c",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.025,
@@ -443165,13 +443191,13 @@
     "wood-light"
    ],
    "variant": "styloo-school/pencil-red",
-   "thickRel": 1.05
+   "thickRel": 1.15
   },
   {
    "kit": "styloo-school",
    "name": "pencil-white",
    "hash": "b409534fc2",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.025,
@@ -443208,13 +443234,13 @@
     "wood-light"
    ],
    "variant": "styloo-school/pencil-red",
-   "thickRel": 1.03
+   "thickRel": 1.13
   },
   {
    "kit": "styloo-school",
    "name": "pencil-yellow",
    "hash": "72803b38f2",
-   "kind": "resource-consumable-office-writing",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.025,
@@ -443251,7 +443277,7 @@
     "wood-light"
    ],
    "variant": "styloo-school/pencil-red",
-   "thickRel": 1.05
+   "thickRel": 1.15
   },
   {
    "kit": "styloo-school",
@@ -443469,7 +443495,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.19
   },
   {
    "kit": "styloo-school",
@@ -443516,7 +443542,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.22
   },
   {
    "kit": "styloo-school",
@@ -443804,7 +443830,7 @@
    "kit": "styloo-school",
    "name": "scissors",
    "hash": "62436801b6",
-   "kind": "resource-consumable-office",
+   "kind": "handheldtool-craft-blade",
    "size": "s",
    "wdh": [
     0.117,
@@ -443841,7 +443867,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.41
+   "thickRel": 1
   },
   {
    "kit": "styloo-school",
@@ -444101,7 +444127,7 @@
    "kit": "styloo-school",
    "name": "sticky-notes",
    "hash": "419add8c62",
-   "kind": "resource-consumable-office",
+   "kind": "writing-office",
    "size": "s",
    "wdh": [
     0.175,
@@ -444135,7 +444161,14 @@
     "paper-sheet",
     "sty"
    ],
-   "thickRel": 0.18
+   "thickRel": 0.47,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.47 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "styloo-school",
@@ -447650,7 +447683,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.01,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -451181,7 +451214,7 @@
     "plastic",
     "wood-light"
    ],
-   "thickRel": 1.26
+   "thickRel": 1.27
   },
   {
    "kit": "taalei-kit",
@@ -455659,7 +455692,7 @@
    "kit": "taalei-kit",
    "name": "typewriter-office",
    "hash": "40512e4efe",
-   "kind": "device-consumerelectronics-printer",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.47,
@@ -455702,12 +455735,17 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 0.95,
+   "thickRel": 0.39,
    "lint": [
     {
      "level": "warning",
+     "check": "size",
+     "text": "longest 0.47 over max 0.45 (writing-tools)"
+    },
+    {
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.012"
+     "text": "I01 thickRel 0.39 wants min 0.5"
     }
    ]
   },
@@ -455715,7 +455753,7 @@
    "kit": "taalei-kit",
    "name": "typewriter-portable",
    "hash": "ac59222d75",
-   "kind": "device-consumerelectronics-printer",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.376,
@@ -455758,12 +455796,12 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 0.9,
+   "thickRel": 0.37,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.012"
+     "text": "I01 thickRel 0.37 wants min 0.5"
     }
    ]
   },
@@ -455771,7 +455809,7 @@
    "kit": "taalei-kit",
    "name": "typewriter",
    "hash": "1ff9612d9f",
-   "kind": "device-consumerelectronics-printer",
+   "kind": "writing-tools",
    "size": "s",
    "wdh": [
     0.417,
@@ -455814,12 +455852,12 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 0.97,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.012"
+     "text": "I01 thickRel 0.4 wants min 0.5"
     }
    ]
   },
@@ -477385,7 +477423,7 @@
     "ct",
     "metal-steel"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "zombie-weapons",
@@ -478704,7 +478742,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.04
   },
   {
    "kit": "zombie-weapons",
