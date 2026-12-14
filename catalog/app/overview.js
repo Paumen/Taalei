@@ -160,7 +160,7 @@ function rulesByKind() {
   return out;
 }
 
-const OWN_SKIP = new Set(['id', 'nouns', 'children', 'high.min', 'high.max', 'longest.min', 'longest.max', 'tpu.max', ...KIND_FIELDS]);
+const OWN_SKIP = new Set(['id', 'children', 'high.min', 'high.max', 'longest.min', 'longest.max', 'tpu.max', ...KIND_FIELDS]);
 const scaleRule = (value) => {
   if (typeof value === 'number') return `×${value}`;
   const fields = Object.entries(value);

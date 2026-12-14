@@ -10,7 +10,8 @@ const { workfiles, minLongest, texture, atlas, maxCalls, except } = VARS.golden;
 const TAGS = read('catalog/data/tags.json').tags;
 const KINDS = new Set();
 const walkKinds = (node) => { KINDS.add(node.id); (node.children ?? []).forEach(walkKinds); };
-read(VARS.kinds).kinds.forEach(walkKinds);
+const KIND_ROOTS = read(VARS.kinds).kinds;
+KIND_ROOTS.forEach(walkKinds);
 const PARENT = new Map();
 const walkMaterials = (node, parent) => { PARENT.set(node.id, parent); (node.children ?? []).forEach((c) => walkMaterials(c, node.id)); };
 read(VARS.materials).materials.forEach((m) => walkMaterials(m, null));
@@ -162,9 +163,17 @@ for (const file of files) {
 for (const id of tagsOf.keys()) {
   if (!ids.has(id)) findings.push({ id, rule: 'R10', text: 'tagged, but no workfile' });
 }
+const usedKinds = new Set(TAGS.filter((t) => t.type === 'kind' && t.models.some((m) => ids.has(m))).map((t) => t.id));
+const filled = (node) => {
+  const below = (node.children ?? []).map(filled).some(Boolean);
+  const has = usedKinds.has(node.id) || below;
+  if (!has) findings.push({ id: node.id, rule: 'R12', text: 'kind with no workfile in it or a subkind' });
+  return has;
+};
+KIND_ROOTS.forEach(filled);
 
 const w = Math.max(0, ...findings.map((f) => f.id.length));
 for (const f of findings) console.log(`error  ${f.id.padEnd(w)}  ${f.rule}  ${f.text}`);
-console.log(`\n${files.length} checked, ${RULES.length} rules, ${findings.length} errors`);
+console.log(`\n${files.length} checked, ${RULES.length + 1} rules, ${findings.length} errors`);
 
 process.exitCode = findings.length ? 1 : 0;

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { readGlb, writeGlb, measureScene, trianglesPerUnit } from './glb.mjs';
 import { readPng, writePng } from './png.mjs';
-import { readKindTree, kindName, kindFromName } from './kinds.mjs';
+import { readKindTree, kindName } from './kinds.mjs';
 import { BRONKITS } from './bronkits.mjs';
 import { alleBestanden, bronModellen, bronId, meet, kebab } from './bronmodellen.mjs';
 import { hashOf, stampPages } from './stamp.mjs';
@@ -680,7 +680,7 @@ for (const bronkit of BRONKITS) {
       const regel = {
         kit: bronId(bronkit),
         name: model.naam,
-        kind: kindFromName(kebab(model.naam)),
+        kind: null,
         wdh: wdh.map(round1),
         tris: driehoeken,
         tpu: trianglesPerUnit(driehoeken, wdh),

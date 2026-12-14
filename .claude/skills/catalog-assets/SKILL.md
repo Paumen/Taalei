@@ -63,9 +63,7 @@ The printout's `measures` rows on `bands` are the caps that hold for the kind
 
 Set in `catalog/data/tags.json`, per model, as `<kit>/<name>`:
 
-- **kind** — mandatory, exactly one, the deepest leaf that fits. Resolve
-  the noun against the Appendix glossary; add a noun to a leaf when it clearly
-  belongs there. `set` is a kind, not a tag: several distinct things in one
+- **kind** — mandatory, exactly one, the deepest leaf that fits. `set` is a kind, not a tag: several distinct things in one
   model.
 - **material** — what it is made of; the subtype, never the parent on top.
   `build-catalog.mjs` and `zet-catalogus.mjs` throw on a parent carried with its
@@ -99,7 +97,7 @@ measured, never set.
 
 A source name is not a kind: a pack's "stage" is a construction site, its
 "tent" may be a market canopy. A render settles it. Where two or three models
-still resolve badly against the glossary, put them to the PO in one question
+still fit no kind clearly, put them to the PO in one question
 rather than guessing each.
 
 `tools/importer/zet-catalogus.mjs` throws on any kind, material or flag id that
