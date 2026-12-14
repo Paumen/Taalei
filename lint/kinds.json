@@ -3976,6 +3976,81 @@
     },
     {
      "id": "sweep-generator"
+    },
+    {
+     "id": "sweep-clock",
+     "longest.min": 0.5,
+     "longest.max": 1,
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "children": [
+      {
+       "id": "sweep-clock-wall",
+       "longest.min": 0.25,
+       "longest.max": 0.4
+      },
+      {
+       "id": "sweep-clock-table",
+       "longest.min": 0.15,
+       "longest.max": 0.3
+      }
+     ]
+    },
+    {
+     "id": "sweep-locker",
+     "longest.min": 0.7,
+     "longest.max": 1,
+     "scale": {
+      "small": 0.5
+     },
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "sweep-rack",
+     "children": [
+      {
+       "id": "sweep-rack-weapon",
+       "longest.min": 0.4,
+       "longest.max": 0.9,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sweep-display",
+     "longest.min": 0.5,
+     "longest.max": 1,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "sweep-forge",
+     "longest.min": 0.45,
+     "longest.max": 4,
+     "tpu.max": 10000
     }
    ]
   },
@@ -4459,44 +4534,10 @@
        ],
        "children": [
         {
-         "id": "building-loose-rack-weapon",
-         "longest.min": 0.4,
-         "longest.max": 0.9
-        },
-        {
          "id": "building-loose-rack-coat",
          "longest.min": 0.2,
          "longest.max": 0.9
         }
-       ]
-      },
-      {
-       "id": "building-loose-locker",
-       "longest.min": 0.7,
-       "longest.max": 1,
-       "scale": {
-        "small": 0.5
-       },
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-loose-display",
-       "longest.min": 0.5,
-       "longest.max": 1,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
        ]
       },
       {
@@ -4517,28 +4558,6 @@
        "tpu.max": 5000,
        "band.ceramic": [
         "ivory"
-       ]
-      },
-      {
-       "id": "building-loose-clock",
-       "longest.min": 0.5,
-       "longest.max": 1,
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
-       "children": [
-        {
-         "id": "building-loose-clock-wall",
-         "longest.min": 0.25,
-         "longest.max": 0.4
-        },
-        {
-         "id": "building-loose-clock-table",
-         "longest.min": 0.15,
-         "longest.max": 0.3
-        }
        ]
       },
       {
@@ -4569,12 +4588,6 @@
        "longest.max": 1,
        "thin.min": 0.026,
        "bands.max": 6,
-       "tpu.max": 10000
-      },
-      {
-       "id": "building-loose-forge",
-       "longest.min": 0.45,
-       "longest.max": 4,
        "tpu.max": 10000
       },
       {

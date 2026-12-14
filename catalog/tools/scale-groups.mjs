@@ -45,7 +45,7 @@ const SCALE_TABS = [
   { id: 'infra-vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
-    branches: ['actor', 'sweep-target', 'sweep-siege', 'building-loose-forge',
+    branches: ['actor', 'sweep-target', 'sweep-siege', 'sweep-forge',
       'decor-scale', 'actor-held-optic', 'resource-material-part', 'resource-material-stock-beam', 'resource-material-stock-bar', 'resource-material-stock-rope', 'resource-material-stock-cloth',
       'resource-currency', 'resource-knowledge', 'resource-consumable', 'sweep',
       'infra-trap'],
