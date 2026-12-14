@@ -252,31 +252,12 @@
             {
              "id": "actor-held-weapon-ranged-firearm-handgun",
              "longest.min": 0.2,
-             "longest.max": 0.35,
-             "children": [
-              {
-               "id": "actor-held-weapon-ranged-firearm-handgun-revolver",
-               "longest.min": 0.2,
-               "longest.max": 0.35
-              }
-             ]
+             "longest.max": 0.35
             },
             {
              "id": "actor-held-weapon-ranged-firearm-rifle",
              "longest.min": 0.4,
-             "longest.max": 0.6,
-             "children": [
-              {
-               "id": "actor-held-weapon-ranged-firearm-rifle-sniper",
-               "longest.min": 0.6,
-               "longest.max": 0.8
-              },
-              {
-               "id": "actor-held-weapon-ranged-firearm-rifle-assault",
-               "longest.min": 0.4,
-               "longest.max": 0.6
-              }
-             ]
+             "longest.max": 0.8
             }
            ]
           }
@@ -2021,184 +2002,6 @@
    "id": "infra",
    "children": [
     {
-     "id": "infra-barrier",
-     "longest.min": 0.5,
-     "longest.max": 1.8,
-     "tpu.max": 5000,
-     "children": [
-      {
-       "id": "infra-barrier-post",
-       "high.min": 0.4,
-       "high.max": 0.8,
-       "has": [
-        [
-         "wood",
-         "bark",
-         "metal",
-         "stone"
-        ]
-       ],
-       "scale": {
-        "small": 0.5
-       }
-      },
-      {
-       "id": "infra-barrier-hedge",
-       "high.min": 0.35,
-       "high.max": 0.6,
-       "band": [
-        "moss"
-       ],
-       "scale": {
-        "small": 0.5
-       }
-      },
-      {
-       "id": "infra-barrier-wall",
-       "longest.min": 0.9,
-       "longest.max": 3
-      },
-      {
-       "id": "infra-barrier-cone",
-       "high.min": 0.1,
-       "high.max": 0.25,
-       "band": [
-        "terracotta"
-       ]
-      },
-      {
-       "id": "infra-barrier-jersey",
-       "high.min": 0.2,
-       "high.max": 0.45
-      },
-      {
-       "id": "infra-barrier-barricade",
-       "high.min": 0.3,
-       "high.max": 0.6
-      },
-      {
-       "id": "infra-barrier-fence",
-       "high.min": 0.35,
-       "high.max": 1.2,
-       "tpu.max": 10000,
-       "scale": {
-        "small": {
-         "high.min": 0.15,
-         "high.max": 0.5
-        },
-        "big": 2
-       },
-       "children": [
-        {
-         "id": "infra-barrier-fence-postrail",
-         "high.min": 0.35,
-         "high.max": 0.8,
-         "thin.min": 0.012
-        },
-        {
-         "id": "infra-barrier-fence-gate",
-         "high.min": 0.35,
-         "high.max": 1.4
-        },
-        {
-         "id": "infra-barrier-fence-picket",
-         "high.min": 0.35,
-         "high.max": 0.8
-        },
-        {
-         "id": "infra-barrier-fence-ironbar",
-         "high.min": 0.5,
-         "high.max": 0.8
-        },
-        {
-         "id": "infra-barrier-fence-temporary",
-         "high.min": 0.35,
-         "high.max": 1
-        },
-        {
-         "id": "infra-barrier-fence-roped",
-         "high.min": 0.4,
-         "high.max": 0.6
-        },
-        {
-         "id": "infra-barrier-fence-crowd",
-         "high.min": 0.35,
-         "high.max": 0.6,
-         "scale": {
-          "small": {
-           "high.min": 0.15,
-           "high.max": 0.5
-          },
-          "big": 2
-         },
-         "tpu.max": 5000
-        }
-       ]
-      },
-      {
-       "id": "infra-barrier-railing",
-       "longest.min": 0.5,
-       "longest.max": 1.6,
-       "scale": {
-        "small": {
-         "high.min": 0.15,
-         "high.max": 0.5
-        }
-       },
-       "children": [
-        {
-         "id": "infra-barrier-railing-stairs"
-        }
-       ]
-      },
-      {
-       "id": "infra-barrier-rampart",
-       "high.min": 0.8,
-       "high.max": 3,
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "infra-barrier-rampart-tower"
-        }
-       ]
-      },
-      {
-       "id": "infra-barrier-gate",
-       "longest.min": 4,
-       "longest.max": 6.5,
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "infra-barrier-gate-single",
-         "high.min": 0.8,
-         "high.max": 1.6
-        },
-        {
-         "id": "infra-barrier-gate-gateway",
-         "high.min": 0.9,
-         "high.max": 3,
-         "scale": {
-          "small": 0.6
-         },
-         "children": [
-          {
-           "id": "infra-barrier-gate-gateway-torii",
-           "high.min": 1,
-           "high.max": 1.6
-          }
-         ]
-        },
-        {
-         "id": "infra-barrier-gate-arch",
-         "longest.min": 0.5,
-         "longest.max": 2.5,
-         "tpu.max": 5000
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "infra-marker",
      "children": [
       {
@@ -3242,419 +3045,128 @@
   },
   {
    "id": "building",
+   "tpu.max": 10000,
+   "band.ceramic": [
+    "sienna"
+   ],
    "children": [
     {
-     "id": "building-fixed",
-     "children": [
-      {
-       "id": "building-fixed-cabinet",
-       "longest.min": 0.4,
-       "longest.max": 0.6,
-       "scale": {
-        "small": {
-         "longest.min": 0.25,
-         "longest.max": 0.4
-        }
-       },
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-fixed-bath",
-       "longest.min": 0.9,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-fixed-toilet",
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
-       "children": [
-        {
-         "id": "building-fixed-toilet-toilet",
-         "longest.min": 0.35,
-         "longest.max": 0.5,
-         "band.textile-cloth": [
-          "sienna"
-         ]
-        },
-        {
-         "id": "building-fixed-toilet-roll",
-         "longest.min": 0.1,
-         "longest.max": 0.2,
-         "thin.min": 0.005,
-         "band.textile-cloth": [
-          "sienna"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "building-fixed-shower",
-       "longest.min": 0.7,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-fixed-sink",
-       "longest.min": 0.4,
-       "longest.max": 0.9,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-fixed-door",
-       "high.min": 0.6,
-       "high.max": 1.2,
-       "tpu.max": 10000,
-       "children": [
-        {
-         "id": "building-fixed-door-trap",
-         "longest.min": 0.6,
-         "longest.max": 0.9,
-         "scale": {
-          "big": 2
-         }
-        },
-        {
-         "id": "building-fixed-door-single",
-         "high.min": 0.6,
-         "high.max": 1.2
-        },
-        {
-         "id": "building-fixed-door-double",
-         "high.min": 0.7,
-         "high.max": 1.2
-        }
-       ]
-      },
-      {
-       "id": "building-fixed-counter",
-       "longest.min": 0.35,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-fixed-towelrail",
-       "longest.min": 0.25,
-       "longest.max": 0.5,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-fixed-towelroll",
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "building-finished",
+     "id": "building-residential",
+     "band.leaf": [
+      "moss"
+     ],
      "tpu.max": 10000,
      "band.ceramic": [
       "sienna"
      ],
      "children": [
       {
-       "id": "building-finished-residential",
-       "band.leaf": [
-        "moss"
-       ],
-       "children": [
-        {
-         "id": "building-finished-residential-house"
-        },
-        {
-         "id": "building-finished-residential-apartment"
-        }
-       ]
+       "id": "building-residential-house"
       },
       {
-       "id": "building-finished-military",
-       "children": [
-        {
-         "id": "building-finished-military-barracks",
-         "thin.min": 0.005
-        },
-        {
-         "id": "building-finished-military-castle"
-        }
-       ]
-      },
-      {
-       "id": "building-finished-tower",
-       "children": [
-        {
-         "id": "building-finished-tower-skyscraper",
-         "band": [
-          [
-           "ivory"
-          ],
-          [
-           "nickel"
-          ]
-         ]
-        },
-        {
-         "id": "building-finished-tower-watch"
-        }
-       ]
-      },
-      {
-       "id": "building-finished-religious",
-       "children": [
-        {
-         "id": "building-finished-religious-church",
-         "thin.min": 0.005
-        },
-        {
-         "id": "building-finished-religious-crypt"
-        },
-        {
-         "id": "building-finished-religious-shrine"
-        }
-       ]
-      },
-      {
-       "id": "building-finished-work",
-       "children": [
-        {
-         "id": "building-finished-work-commercial"
-        },
-        {
-         "id": "building-finished-work-agricultural",
-         "children": [
-          {
-           "id": "building-finished-work-agricultural-silo"
-          },
-          {
-           "id": "building-finished-work-agricultural-barn"
-          },
-          {
-           "id": "building-finished-work-agricultural-coop"
-          },
-          {
-           "id": "building-finished-work-agricultural-mill",
-           "thin.min": 0.005,
-           "longest.min": 4,
-           "longest.max": 6.5,
-           "tpu.max": 5000
-          }
-         ]
-        },
-        {
-         "id": "building-finished-work-industrial",
-         "children": [
-          {
-           "id": "building-finished-work-industrial-workshop"
-          },
-          {
-           "id": "building-finished-work-industrial-factory"
-          }
-         ]
-        }
-       ]
+       "id": "building-residential-apartment"
       }
      ]
     },
     {
-     "id": "building-part",
+     "id": "building-military",
+     "tpu.max": 10000,
+     "band.ceramic": [
+      "sienna"
+     ],
      "children": [
       {
-       "id": "building-part-doorway",
-       "high.min": 0.9,
-       "high.max": 1.4,
-       "tpu.max": 10000
+       "id": "building-military-barracks",
+       "thin.min": 0.005
       },
       {
-       "id": "building-part-wall",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "tpu.max": 5000,
+       "id": "building-military-castle"
+      }
+     ]
+    },
+    {
+     "id": "building-tower",
+     "tpu.max": 10000,
+     "band.ceramic": [
+      "sienna"
+     ],
+     "children": [
+      {
+       "id": "building-tower-skyscraper",
+       "band": [
+        [
+         "ivory"
+        ],
+        [
+         "nickel"
+        ]
+       ]
+      },
+      {
+       "id": "building-tower-watch"
+      }
+     ]
+    },
+    {
+     "id": "building-religious",
+     "tpu.max": 10000,
+     "band.ceramic": [
+      "sienna"
+     ],
+     "children": [
+      {
+       "id": "building-religious-church",
+       "thin.min": 0.005
+      },
+      {
+       "id": "building-religious-crypt"
+      },
+      {
+       "id": "building-religious-shrine"
+      }
+     ]
+    },
+    {
+     "id": "building-work",
+     "tpu.max": 10000,
+     "band.ceramic": [
+      "sienna"
+     ],
+     "children": [
+      {
+       "id": "building-work-commercial"
+      },
+      {
+       "id": "building-work-agricultural",
        "children": [
         {
-         "id": "building-part-wall-unit",
-         "high.min": 0.5,
-         "high.max": 1.2,
-         "children": [
-          {
-           "id": "building-part-wall-unit-doorway",
-           "high.min": 0.9,
-           "high.max": 1.6
-          },
-          {
-           "id": "building-part-wall-unit-window",
-           "high.min": 0.5,
-           "high.max": 1.4,
-           "thin.min": 0.012
-          }
-         ]
+         "id": "building-work-agricultural-silo"
+        },
+        {
+         "id": "building-work-agricultural-barn"
+        },
+        {
+         "id": "building-work-agricultural-coop"
+        },
+        {
+         "id": "building-work-agricultural-mill",
+         "thin.min": 0.005,
+         "longest.min": 4,
+         "longest.max": 6.5,
+         "tpu.max": 5000
         }
        ]
       },
       {
-       "id": "building-part-floor",
-       "longest.min": 0.7,
-       "longest.max": 1.6,
-       "tpu.max": 5000,
+       "id": "building-work-industrial",
        "children": [
         {
-         "id": "building-part-floor-wood",
-         "longest.min": 0.5,
-         "longest.max": 3.5
+         "id": "building-work-industrial-workshop"
         },
         {
-         "id": "building-part-floor-stone",
-         "longest.min": 0.5,
-         "longest.max": 2.5,
-         "thin.min": 0.012
-        },
-        {
-         "id": "building-part-floor-dirt",
-         "longest.min": 0.5,
-         "longest.max": 1
-        },
-        {
-         "id": "building-part-floor-tiled",
-         "longest.min": 0.5,
-         "longest.max": 1.2
+         "id": "building-work-industrial-factory"
         }
        ]
-      },
-      {
-       "id": "building-part-roof",
-       "longest.min": 2,
-       "longest.max": 3,
-       "band.ceramic": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "building-part-roof-unit",
-         "longest.min": 0.5,
-         "longest.max": 2.5
-        },
-        {
-         "id": "building-part-roof-tower",
-         "longest.min": 2,
-         "longest.max": 3
-        }
-       ]
-      },
-      {
-       "id": "building-part-window",
-       "longest.min": 0.35,
-       "longest.max": 1.2,
-       "thin.min": 0.012,
-       "tpu.max": 5000
-      },
-      {
-       "id": "building-part-fireplace",
-       "longest.min": 0.4,
-       "longest.max": 1,
-       "thin.min": 0.012,
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-part-stairs",
-       "longest.min": 0.5,
-       "longest.max": 3,
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "building-part-stairs-curved",
-         "longest.min": 1,
-         "longest.max": 1.6
-        },
-        {
-         "id": "building-part-stairs-open",
-         "longest.min": 0.4,
-         "longest.max": 3
-        },
-        {
-         "id": "building-part-stairs-step",
-         "longest.min": 0.5,
-         "longest.max": 1.2
-        }
-       ]
-      },
-      {
-       "id": "building-part-chimney",
-       "high.min": 0.5,
-       "high.max": 4.5,
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "band.ceramic": [
-        "sienna",
-        "ivory"
-       ],
-       "tpu.max": 5000
-      },
-      {
-       "id": "building-part-pillar",
-       "longest.min": 0.6,
-       "longest.max": 2.5,
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "tpu.max": 5000
       }
      ]
     }
@@ -4469,118 +3981,119 @@
        "tpu.max": 10000
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "instrument",
-   "children": [
-    {
-     "id": "instrument-measuring",
-     "thin.min": 0.012,
-     "children": [
-      {
-       "id": "instrument-measuring-clock",
-       "longest.min": 0.5,
-       "longest.max": 1,
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
-       "children": [
-        {
-         "id": "instrument-measuring-clock-wall",
-         "longest.min": 0.25,
-         "longest.max": 0.4
-        },
-        {
-         "id": "instrument-measuring-clock-table",
-         "longest.min": 0.15,
-         "longest.max": 0.3
-        },
-        {
-         "id": "instrument-measuring-clock-sun",
-         "longest.min": 0.1,
-         "longest.max": 2.5,
-         "thin.min": 0.005,
-         "tpu.max": 10000
-        }
-       ]
-      },
-      {
-       "id": "instrument-measuring-scale",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper",
-        "metal-iron-dark"
-       ],
-       "tpu.max": 10000
-      },
-      {
-       "id": "instrument-measuring-telescope",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "thin.min": 0.012,
-       "tpu.max": 10000
-      },
-      {
-       "id": "instrument-measuring-optic",
-       "longest.min": 0.1,
-       "longest.max": 0.8,
-       "thin.min": 0.012,
-       "tpu.max": 10000
-      },
-      {
-       "id": "instrument-measuring-compass"
-      }
-     ]
     },
     {
-     "id": "instrument-musical",
-     "longest.min": 0.35,
-     "longest.max": 1.6,
-     "scale": {
-      "small": 0.5
-     },
-     "thin.min": 0.005,
-     "tpu.max": 5000,
+     "id": "device-instrument",
+     "thin.min": 0.026,
      "children": [
       {
-       "id": "instrument-musical-bell",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "has": [
-        [
-         "metal-copper",
-         "metal-gold"
-        ]
+       "id": "device-instrument-measuring",
+       "thin.min": 0.012,
+       "children": [
+        {
+         "id": "device-instrument-measuring-clock",
+         "longest.min": 0.5,
+         "longest.max": 1,
+         "tpu.max": 5000,
+         "thin.min": 0.012,
+         "band.ceramic": [
+          "ivory"
+         ],
+         "children": [
+          {
+           "id": "device-instrument-measuring-clock-wall",
+           "longest.min": 0.25,
+           "longest.max": 0.4
+          },
+          {
+           "id": "device-instrument-measuring-clock-table",
+           "longest.min": 0.15,
+           "longest.max": 0.3
+          },
+          {
+           "id": "device-instrument-measuring-clock-sun",
+           "longest.min": 0.1,
+           "longest.max": 2.5,
+           "thin.min": 0.005,
+           "tpu.max": 10000
+          }
+         ]
+        },
+        {
+         "id": "device-instrument-measuring-scale",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper",
+          "metal-iron-dark"
+         ],
+         "tpu.max": 10000
+        },
+        {
+         "id": "device-instrument-measuring-telescope",
+         "longest.min": 0.2,
+         "longest.max": 0.8,
+         "thin.min": 0.012,
+         "tpu.max": 10000
+        },
+        {
+         "id": "device-instrument-measuring-optic",
+         "longest.min": 0.1,
+         "longest.max": 0.8,
+         "thin.min": 0.012,
+         "tpu.max": 10000
+        },
+        {
+         "id": "device-instrument-measuring-compass"
+        }
        ]
       },
       {
-       "id": "instrument-musical-string",
-       "longest.min": 0.45,
-       "longest.max": 0.6
-      },
-      {
-       "id": "instrument-musical-drum",
-       "longest.min": 0.4,
-       "longest.max": 1
-      },
-      {
-       "id": "instrument-musical-horn",
-       "longest.min": 0.3,
-       "longest.max": 0.5,
+       "id": "device-instrument-musical",
+       "longest.min": 0.35,
+       "longest.max": 1.6,
        "scale": {
-        "small": {
+        "small": 0.5
+       },
+       "thin.min": 0.005,
+       "tpu.max": 5000,
+       "children": [
+        {
+         "id": "device-instrument-musical-bell",
          "longest.min": 0.2,
-         "longest.max": 0.35
+         "longest.max": 0.8,
+         "has": [
+          [
+           "metal-copper",
+           "metal-gold"
+          ]
+         ]
+        },
+        {
+         "id": "device-instrument-musical-string",
+         "longest.min": 0.45,
+         "longest.max": 0.6
+        },
+        {
+         "id": "device-instrument-musical-drum",
+         "longest.min": 0.4,
+         "longest.max": 1
+        },
+        {
+         "id": "device-instrument-musical-horn",
+         "longest.min": 0.3,
+         "longest.max": 0.5,
+         "scale": {
+          "small": {
+           "longest.min": 0.2,
+           "longest.max": 0.35
+          }
+         }
         }
-       }
+       ]
       }
      ]
     }
@@ -5125,6 +4638,490 @@
           "ivory"
          ]
         }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barrier",
+   "longest.min": 0.5,
+   "longest.max": 1.8,
+   "tpu.max": 5000,
+   "children": [
+    {
+     "id": "barrier-post",
+     "high.min": 0.4,
+     "high.max": 0.8,
+     "has": [
+      [
+       "wood",
+       "bark",
+       "metal",
+       "stone"
+      ]
+     ],
+     "scale": {
+      "small": 0.5
+     }
+    },
+    {
+     "id": "barrier-hedge",
+     "high.min": 0.35,
+     "high.max": 0.6,
+     "band": [
+      "moss"
+     ],
+     "scale": {
+      "small": 0.5
+     }
+    },
+    {
+     "id": "barrier-wall",
+     "longest.min": 0.9,
+     "longest.max": 3
+    },
+    {
+     "id": "barrier-cone",
+     "high.min": 0.1,
+     "high.max": 0.25,
+     "band": [
+      "terracotta"
+     ]
+    },
+    {
+     "id": "barrier-jersey",
+     "high.min": 0.2,
+     "high.max": 0.45
+    },
+    {
+     "id": "barrier-barricade",
+     "high.min": 0.3,
+     "high.max": 0.6
+    },
+    {
+     "id": "barrier-fence",
+     "high.min": 0.35,
+     "high.max": 1.2,
+     "tpu.max": 10000,
+     "scale": {
+      "small": {
+       "high.min": 0.15,
+       "high.max": 0.5
+      },
+      "big": 2
+     },
+     "children": [
+      {
+       "id": "barrier-fence-postrail",
+       "high.min": 0.35,
+       "high.max": 0.8,
+       "thin.min": 0.012
+      },
+      {
+       "id": "barrier-fence-gate",
+       "high.min": 0.35,
+       "high.max": 1.4
+      },
+      {
+       "id": "barrier-fence-picket",
+       "high.min": 0.35,
+       "high.max": 0.8
+      },
+      {
+       "id": "barrier-fence-ironbar",
+       "high.min": 0.5,
+       "high.max": 0.8
+      },
+      {
+       "id": "barrier-fence-temporary",
+       "high.min": 0.35,
+       "high.max": 1
+      },
+      {
+       "id": "barrier-fence-roped",
+       "high.min": 0.4,
+       "high.max": 0.6
+      },
+      {
+       "id": "barrier-fence-crowd",
+       "high.min": 0.35,
+       "high.max": 0.6,
+       "scale": {
+        "small": {
+         "high.min": 0.15,
+         "high.max": 0.5
+        },
+        "big": 2
+       },
+       "tpu.max": 5000
+      }
+     ]
+    },
+    {
+     "id": "barrier-railing",
+     "longest.min": 0.5,
+     "longest.max": 1.6,
+     "scale": {
+      "small": {
+       "high.min": 0.15,
+       "high.max": 0.5
+      }
+     },
+     "children": [
+      {
+       "id": "barrier-railing-stairs"
+      }
+     ]
+    },
+    {
+     "id": "barrier-rampart",
+     "high.min": 0.8,
+     "high.max": 3,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "barrier-rampart-tower"
+      }
+     ]
+    },
+    {
+     "id": "barrier-gate",
+     "longest.min": 4,
+     "longest.max": 6.5,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "barrier-gate-single",
+       "high.min": 0.8,
+       "high.max": 1.6
+      },
+      {
+       "id": "barrier-gate-gateway",
+       "high.min": 0.9,
+       "high.max": 3,
+       "scale": {
+        "small": 0.6
+       },
+       "children": [
+        {
+         "id": "barrier-gate-gateway-torii",
+         "high.min": 1,
+         "high.max": 1.6
+        }
+       ]
+      },
+      {
+       "id": "barrier-gate-arch",
+       "longest.min": 0.5,
+       "longest.max": 2.5,
+       "tpu.max": 5000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buildpart",
+   "children": [
+    {
+     "id": "buildpart-doorway",
+     "high.min": 0.9,
+     "high.max": 1.4,
+     "tpu.max": 10000
+    },
+    {
+     "id": "buildpart-wall",
+     "longest.min": 0.9,
+     "longest.max": 1.4,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "buildpart-wall-unit",
+       "high.min": 0.5,
+       "high.max": 1.2,
+       "children": [
+        {
+         "id": "buildpart-wall-unit-doorway",
+         "high.min": 0.9,
+         "high.max": 1.6
+        },
+        {
+         "id": "buildpart-wall-unit-window",
+         "high.min": 0.5,
+         "high.max": 1.4,
+         "thin.min": 0.012
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "buildpart-floor",
+     "longest.min": 0.7,
+     "longest.max": 1.6,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "buildpart-floor-wood",
+       "longest.min": 0.5,
+       "longest.max": 3.5
+      },
+      {
+       "id": "buildpart-floor-stone",
+       "longest.min": 0.5,
+       "longest.max": 2.5,
+       "thin.min": 0.012
+      },
+      {
+       "id": "buildpart-floor-dirt",
+       "longest.min": 0.5,
+       "longest.max": 1
+      },
+      {
+       "id": "buildpart-floor-tiled",
+       "longest.min": 0.5,
+       "longest.max": 1.2
+      }
+     ]
+    },
+    {
+     "id": "buildpart-roof",
+     "longest.min": 2,
+     "longest.max": 3,
+     "band.ceramic": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "buildpart-roof-unit",
+       "longest.min": 0.5,
+       "longest.max": 2.5
+      },
+      {
+       "id": "buildpart-roof-tower",
+       "longest.min": 2,
+       "longest.max": 3
+      }
+     ]
+    },
+    {
+     "id": "buildpart-window",
+     "longest.min": 0.35,
+     "longest.max": 1.2,
+     "thin.min": 0.012,
+     "tpu.max": 5000
+    },
+    {
+     "id": "buildpart-fireplace",
+     "longest.min": 0.4,
+     "longest.max": 1,
+     "thin.min": 0.012,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "buildpart-stairs",
+     "longest.min": 0.5,
+     "longest.max": 3,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "buildpart-stairs-curved",
+       "longest.min": 1,
+       "longest.max": 1.6
+      },
+      {
+       "id": "buildpart-stairs-open",
+       "longest.min": 0.4,
+       "longest.max": 3
+      },
+      {
+       "id": "buildpart-stairs-step",
+       "longest.min": 0.5,
+       "longest.max": 1.2
+      }
+     ]
+    },
+    {
+     "id": "buildpart-chimney",
+     "high.min": 0.5,
+     "high.max": 4.5,
+     "scale": {
+      "small": 0.5,
+      "big": 2
+     },
+     "band.ceramic": [
+      "sienna",
+      "ivory"
+     ],
+     "tpu.max": 5000
+    },
+    {
+     "id": "buildpart-pillar",
+     "longest.min": 0.6,
+     "longest.max": 2.5,
+     "scale": {
+      "small": 0.5,
+      "big": 2
+     },
+     "tpu.max": 5000
+    },
+    {
+     "id": "buildpart-fixed",
+     "children": [
+      {
+       "id": "buildpart-fixed-cabinet",
+       "longest.min": 0.4,
+       "longest.max": 0.6,
+       "scale": {
+        "small": {
+         "longest.min": 0.25,
+         "longest.max": 0.4
+        }
+       },
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ]
+      },
+      {
+       "id": "buildpart-fixed-bath",
+       "longest.min": 0.9,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ]
+      },
+      {
+       "id": "buildpart-fixed-toilet",
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "children": [
+        {
+         "id": "buildpart-fixed-toilet-toilet",
+         "longest.min": 0.35,
+         "longest.max": 0.5,
+         "band.textile-cloth": [
+          "sienna"
+         ]
+        },
+        {
+         "id": "buildpart-fixed-toilet-roll",
+         "longest.min": 0.1,
+         "longest.max": 0.2,
+         "thin.min": 0.005,
+         "band.textile-cloth": [
+          "sienna"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "buildpart-fixed-shower",
+       "longest.min": 0.7,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ]
+      },
+      {
+       "id": "buildpart-fixed-sink",
+       "longest.min": 0.4,
+       "longest.max": 0.9,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ]
+      },
+      {
+       "id": "buildpart-fixed-door",
+       "high.min": 0.6,
+       "high.max": 1.2,
+       "tpu.max": 10000,
+       "children": [
+        {
+         "id": "buildpart-fixed-door-trap",
+         "longest.min": 0.6,
+         "longest.max": 0.9,
+         "scale": {
+          "big": 2
+         }
+        },
+        {
+         "id": "buildpart-fixed-door-single",
+         "high.min": 0.6,
+         "high.max": 1.2
+        },
+        {
+         "id": "buildpart-fixed-door-double",
+         "high.min": 0.7,
+         "high.max": 1.2
+        }
+       ]
+      },
+      {
+       "id": "buildpart-fixed-counter",
+       "longest.min": 0.35,
+       "longest.max": 1.2,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ]
+      },
+      {
+       "id": "buildpart-fixed-towelrail",
+       "longest.min": 0.25,
+       "longest.max": 0.5,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ]
+      },
+      {
+       "id": "buildpart-fixed-towelroll",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "ivory"
        ]
       }
      ]
