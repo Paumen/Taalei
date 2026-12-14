@@ -1832,25 +1832,6 @@
      ]
     },
     {
-     "id": "decor-banner",
-     "longest.min": 0.5,
-     "longest.max": 0.8,
-     "thin.min": 0.012,
-     "scale": {
-      "big": 2
-     },
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "tpu.max": 5000,
-     "palette.textile-cloth-dark": [
-      "hunter"
-     ]
-    },
-    {
      "id": "decor-easel",
      "longest.min": 0.6,
      "longest.max": 0.9,
@@ -1878,66 +1859,6 @@
      "band.ceramic": [
       "ivory"
      ]
-    },
-    {
-     "id": "decor-plinth",
-     "longest.min": 0.45,
-     "longest.max": 1.2,
-     "tpu.max": 5000,
-     "thin.min": 0.026
-    },
-    {
-     "id": "decor-totem",
-     "longest.min": 1.2,
-     "longest.max": 1.8,
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "tpu.max": 5000,
-     "palette.textile-cloth-dark": [
-      "hunter"
-     ],
-     "thin.min": 0.026
-    },
-    {
-     "id": "decor-altar",
-     "longest.min": 0.8,
-     "longest.max": 1.8,
-     "tpu.max": 5000,
-     "thin.min": 0.026
-    },
-    {
-     "id": "decor-fountain",
-     "high.min": 0.25,
-     "high.max": 1.4,
-     "tpu.max": 5000,
-     "thin.min": 0.026
-    },
-    {
-     "id": "decor-grave",
-     "longest.min": 0.45,
-     "longest.max": 1.2,
-     "mat.metal": [
-      "metal-iron-mid",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "tpu.max": 5000,
-     "palette.textile-cloth-dark": [
-      "hunter"
-     ],
-     "thin.min": 0.026
-    },
-    {
-     "id": "decor-statue",
-     "longest.min": 0.1,
-     "longest.max": 2.5,
-     "thin.min": 0.005,
-     "tpu.max": 10000
     },
     {
      "id": "decor-planet",
@@ -1997,23 +1918,68 @@
      ]
     },
     {
-     "id": "decor-lettering",
-     "longest.min": 0.4,
-     "longest.max": 0.7,
-     "scale": {
-      "small": 0.4,
-      "big": 2
-     },
-     "thin.min": 0.005,
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "tpu.max": 5000,
-     "palette.textile-cloth-dark": [
-      "hunter"
+     "id": "decor-monument",
+     "children": [
+      {
+       "id": "decor-monument-statue",
+       "longest.min": 0.1,
+       "longest.max": 2.5,
+       "thin.min": 0.005,
+       "tpu.max": 10000
+      },
+      {
+       "id": "decor-monument-grave",
+       "longest.min": 0.45,
+       "longest.max": 1.2,
+       "mat.metal": [
+        "metal-iron-mid",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "tpu.max": 5000,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "thin.min": 0.026
+      },
+      {
+       "id": "decor-monument-fountain",
+       "high.min": 0.25,
+       "high.max": 1.4,
+       "tpu.max": 5000,
+       "thin.min": 0.026
+      },
+      {
+       "id": "decor-monument-plinth",
+       "longest.min": 0.45,
+       "longest.max": 1.2,
+       "tpu.max": 5000,
+       "thin.min": 0.026
+      },
+      {
+       "id": "decor-monument-totem",
+       "longest.min": 1.2,
+       "longest.max": 1.8,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "tpu.max": 5000,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "thin.min": 0.026
+      },
+      {
+       "id": "decor-monument-altar",
+       "longest.min": 0.8,
+       "longest.max": 1.8,
+       "tpu.max": 5000,
+       "thin.min": 0.026
+      }
      ]
     }
    ]
@@ -2160,6 +2126,45 @@
        ],
        "thin.min": 0.005,
        "tpu.max": 5000
+      },
+      {
+       "id": "infra-marker-lettering",
+       "longest.min": 0.4,
+       "longest.max": 0.7,
+       "scale": {
+        "small": 0.4,
+        "big": 2
+       },
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "tpu.max": 5000,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ]
+      },
+      {
+       "id": "infra-marker-banner",
+       "longest.min": 0.5,
+       "longest.max": 0.8,
+       "thin.min": 0.012,
+       "scale": {
+        "big": 2
+       },
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "tpu.max": 5000,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ]
       }
      ]
     },
@@ -2193,101 +2198,6 @@
        "id": "infra-platform-scaffold"
       }
      ]
-    },
-    {
-     "id": "infra-bridge",
-     "tpu.max": 5000,
-     "longest.min": 4,
-     "longest.max": 6.5,
-     "children": [
-      {
-       "id": "infra-bridge-section",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "scale": {
-        "big": 1.5
-       }
-      },
-      {
-       "id": "infra-bridge-long",
-       "longest.min": 1.6,
-       "longest.max": 7,
-       "scale": {
-        "big": 2.5
-       }
-      }
-     ]
-    },
-    {
-     "id": "infra-road",
-     "longest.min": 0.7,
-     "longest.max": 4.5,
-     "scale": {
-      "big": 2
-     },
-     "tpu.max": 5000
-    },
-    {
-     "id": "infra-path",
-     "longest.min": 0.5,
-     "longest.max": 2.5,
-     "tpu.max": 3000
-    },
-    {
-     "id": "infra-track",
-     "longest.min": 0.4,
-     "longest.max": 1.6,
-     "tpu.max": 5000
-    },
-    {
-     "id": "infra-ramp",
-     "longest.min": 0.5,
-     "longest.max": 1.6,
-     "tpu.max": 5000
-    },
-    {
-     "id": "infra-ladder",
-     "longest.min": 0.9,
-     "longest.max": 1.4,
-     "mat.metal": [
-      "metal-steel",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "scale": {
-      "small": {
-       "longest.min": 0.7,
-       "longest.max": 1.2
-      },
-      "big": {
-       "longest.min": 0.9,
-       "longest.max": 3
-      }
-     },
-     "tpu.max": 5000,
-     "children": [
-      {
-       "id": "infra-ladder-steel",
-       "longest.min": 0.7,
-       "longest.max": 1.2,
-       "scale": {
-        "small": {
-         "longest.min": 0.45,
-         "longest.max": 0.7
-        },
-        "big": {
-         "longest.min": 0.9,
-         "longest.max": 3
-        }
-       }
-      }
-     ]
-    },
-    {
-     "id": "infra-tunnel",
-     "high.min": 0.45,
-     "high.max": 1.4,
-     "tpu.max": 5000
     },
     {
      "id": "infra-puzzle",
@@ -2328,19 +2238,6 @@
      "longest.min": 0.5,
      "longest.max": 1.2,
      "tpu.max": 5000
-    },
-    {
-     "id": "infra-well",
-     "longest.min": 0.8,
-     "longest.max": 1.2,
-     "scale": {
-      "big": 2
-     },
-     "bands.max": 6,
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "sienna"
-     ]
     },
     {
      "id": "infra-execution"
@@ -2388,6 +2285,120 @@
        "longest.min": 0.9,
        "longest.max": 1.6,
        "tpu.max": 5000
+      },
+      {
+       "id": "infra-publicutility-well",
+       "longest.min": 0.8,
+       "longest.max": 1.2,
+       "scale": {
+        "big": 2
+       },
+       "bands.max": 6,
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "sienna"
+       ],
+       "thin.min": 0.026
+      }
+     ]
+    },
+    {
+     "id": "infra-route",
+     "children": [
+      {
+       "id": "infra-route-road",
+       "longest.min": 0.7,
+       "longest.max": 4.5,
+       "scale": {
+        "big": 2
+       },
+       "tpu.max": 5000
+      },
+      {
+       "id": "infra-route-path",
+       "longest.min": 0.5,
+       "longest.max": 2.5,
+       "tpu.max": 3000
+      },
+      {
+       "id": "infra-route-track",
+       "longest.min": 0.4,
+       "longest.max": 1.6,
+       "tpu.max": 5000
+      },
+      {
+       "id": "infra-route-bridge",
+       "tpu.max": 5000,
+       "longest.min": 4,
+       "longest.max": 6.5,
+       "children": [
+        {
+         "id": "infra-route-bridge-section",
+         "longest.min": 0.9,
+         "longest.max": 1.4,
+         "scale": {
+          "big": 1.5
+         }
+        },
+        {
+         "id": "infra-route-bridge-long",
+         "longest.min": 1.6,
+         "longest.max": 7,
+         "scale": {
+          "big": 2.5
+         }
+        }
+       ]
+      },
+      {
+       "id": "infra-route-tunnel",
+       "high.min": 0.45,
+       "high.max": 1.4,
+       "tpu.max": 5000
+      },
+      {
+       "id": "infra-route-ramp",
+       "longest.min": 0.5,
+       "longest.max": 1.6,
+       "tpu.max": 5000
+      },
+      {
+       "id": "infra-route-ladder",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.7,
+         "longest.max": 1.2
+        },
+        "big": {
+         "longest.min": 0.9,
+         "longest.max": 3
+        }
+       },
+       "tpu.max": 5000,
+       "children": [
+        {
+         "id": "infra-route-ladder-steel",
+         "longest.min": 0.7,
+         "longest.max": 1.2,
+         "scale": {
+          "small": {
+           "longest.min": 0.45,
+           "longest.max": 0.7
+          },
+          "big": {
+           "longest.min": 0.9,
+           "longest.max": 3
+          }
+         }
+        }
+       ]
       }
      ]
     }
@@ -3332,14 +3343,29 @@
    "tpu.max": 5000,
    "children": [
     {
-     "id": "food-grain",
-     "longest.min": 0.05,
-     "longest.max": 0.45
-    },
-    {
      "id": "food-seafood",
      "longest.min": 0.15,
-     "longest.max": 0.6
+     "longest.max": 0.6,
+     "children": [
+      {
+       "id": "food-seafood-fish",
+       "longest.min": 0.4,
+       "longest.max": 0.6,
+       "scale": {
+        "big": {
+         "longest.min": 0.6,
+         "longest.max": 0.9
+        }
+       },
+       "children": [
+        {
+         "id": "food-seafood-fish-fillet",
+         "longest.min": 0.45,
+         "longest.max": 0.7
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "food-egg",
@@ -3390,178 +3416,6 @@
         "camel",
         "chestnut"
        ]
-      }
-     ]
-    },
-    {
-     "id": "food-vegetable",
-     "longest.min": 0.05,
-     "longest.max": 0.35,
-     "scale": {
-      "big": 2.5
-     },
-     "children": [
-      {
-       "id": "food-vegetable-pumpkin",
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "band": [
-        "terracotta"
-       ]
-      },
-      {
-       "id": "food-vegetable-tomato",
-       "longest.min": 0.1,
-       "longest.max": 0.15,
-       "band": [
-        "sienna"
-       ]
-      },
-      {
-       "id": "food-vegetable-eggplant",
-       "longest.min": 0.25,
-       "longest.max": 0.3
-      },
-      {
-       "id": "food-vegetable-leafy",
-       "longest.min": 0.15,
-       "longest.max": 0.35,
-       "thin.min": 0.005
-      },
-      {
-       "id": "food-vegetable-onion",
-       "longest.min": 0.1,
-       "longest.max": 0.15
-      },
-      {
-       "id": "food-vegetable-pepper",
-       "longest.min": 0.1,
-       "longest.max": 0.15
-      },
-      {
-       "id": "food-vegetable-broccoli",
-       "longest.min": 0.15,
-       "longest.max": 0.2
-      },
-      {
-       "id": "food-vegetable-corn",
-       "longest.min": 0.15,
-       "longest.max": 0.2
-      },
-      {
-       "id": "food-vegetable-potato",
-       "longest.min": 0.15,
-       "longest.max": 0.2
-      },
-      {
-       "id": "food-vegetable-root",
-       "longest.min": 0.15,
-       "longest.max": 0.3,
-       "children": [
-        {
-         "id": "food-vegetable-root-carrot",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "band": [
-          "terracotta"
-         ],
-         "scale": {
-          "big": {
-           "longest.min": 0.3,
-           "longest.max": 0.7
-          }
-         }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "food-fish",
-     "longest.min": 0.4,
-     "longest.max": 0.6,
-     "scale": {
-      "big": {
-       "longest.min": 0.6,
-       "longest.max": 0.9
-      }
-     },
-     "children": [
-      {
-       "id": "food-fish-fillet",
-       "longest.min": 0.45,
-       "longest.max": 0.7
-      }
-     ]
-    },
-    {
-     "id": "food-fruit",
-     "longest.min": 0.05,
-     "longest.max": 0.15,
-     "children": [
-      {
-       "id": "food-fruit-apple",
-       "longest.min": 0.1,
-       "longest.max": 0.15
-      },
-      {
-       "id": "food-fruit-coconut",
-       "longest.min": 0.2,
-       "longest.max": 0.25
-      },
-      {
-       "id": "food-fruit-banana",
-       "longest.min": 0.2,
-       "longest.max": 0.3
-      },
-      {
-       "id": "food-fruit-grape",
-       "longest.min": 0.15,
-       "longest.max": 0.2
-      },
-      {
-       "id": "food-fruit-lemon",
-       "longest.min": 0.1,
-       "longest.max": 0.15,
-       "band": [
-        "amber"
-       ]
-      },
-      {
-       "id": "food-fruit-mango",
-       "longest.min": 0.15,
-       "longest.max": 0.2
-      },
-      {
-       "id": "food-fruit-orange",
-       "longest.min": 0.15,
-       "longest.max": 0.2
-      },
-      {
-       "id": "food-fruit-pineapple",
-       "longest.min": 0.25,
-       "longest.max": 0.35
-      },
-      {
-       "id": "food-fruit-pear",
-       "longest.min": 0.1,
-       "longest.max": 0.15
-      },
-      {
-       "id": "food-fruit-melon",
-       "longest.min": 0.2,
-       "longest.max": 0.4
-      },
-      {
-       "id": "food-fruit-cherry",
-       "longest.min": 0.1,
-       "longest.max": 0.15,
-       "thin.min": 0.005
-      },
-      {
-       "id": "food-fruit-avocado",
-       "longest.min": 0.15,
-       "longest.max": 0.2
       }
      ]
     },
@@ -3738,6 +3592,170 @@
          "id": "food-baked-pastry-cookie",
          "longest.min": 0.1,
          "longest.max": 0.15
+        }
+       ]
+      },
+      {
+       "id": "food-baked-grain",
+       "longest.min": 0.05,
+       "longest.max": 0.45
+      }
+     ]
+    },
+    {
+     "id": "food-produce",
+     "children": [
+      {
+       "id": "food-produce-fruit",
+       "longest.min": 0.05,
+       "longest.max": 0.15,
+       "children": [
+        {
+         "id": "food-produce-fruit-apple",
+         "longest.min": 0.1,
+         "longest.max": 0.15
+        },
+        {
+         "id": "food-produce-fruit-coconut",
+         "longest.min": 0.2,
+         "longest.max": 0.25
+        },
+        {
+         "id": "food-produce-fruit-banana",
+         "longest.min": 0.2,
+         "longest.max": 0.3
+        },
+        {
+         "id": "food-produce-fruit-grape",
+         "longest.min": 0.15,
+         "longest.max": 0.2
+        },
+        {
+         "id": "food-produce-fruit-lemon",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "band": [
+          "amber"
+         ]
+        },
+        {
+         "id": "food-produce-fruit-mango",
+         "longest.min": 0.15,
+         "longest.max": 0.2
+        },
+        {
+         "id": "food-produce-fruit-orange",
+         "longest.min": 0.15,
+         "longest.max": 0.2
+        },
+        {
+         "id": "food-produce-fruit-pineapple",
+         "longest.min": 0.25,
+         "longest.max": 0.35
+        },
+        {
+         "id": "food-produce-fruit-pear",
+         "longest.min": 0.1,
+         "longest.max": 0.15
+        },
+        {
+         "id": "food-produce-fruit-melon",
+         "longest.min": 0.2,
+         "longest.max": 0.4
+        },
+        {
+         "id": "food-produce-fruit-cherry",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "thin.min": 0.005
+        },
+        {
+         "id": "food-produce-fruit-avocado",
+         "longest.min": 0.15,
+         "longest.max": 0.2
+        }
+       ]
+      },
+      {
+       "id": "food-produce-vegetable",
+       "longest.min": 0.05,
+       "longest.max": 0.35,
+       "scale": {
+        "big": 2.5
+       },
+       "children": [
+        {
+         "id": "food-produce-vegetable-pumpkin",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "band": [
+          "terracotta"
+         ]
+        },
+        {
+         "id": "food-produce-vegetable-tomato",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "band": [
+          "sienna"
+         ]
+        },
+        {
+         "id": "food-produce-vegetable-eggplant",
+         "longest.min": 0.25,
+         "longest.max": 0.3
+        },
+        {
+         "id": "food-produce-vegetable-leafy",
+         "longest.min": 0.15,
+         "longest.max": 0.35,
+         "thin.min": 0.005
+        },
+        {
+         "id": "food-produce-vegetable-onion",
+         "longest.min": 0.1,
+         "longest.max": 0.15
+        },
+        {
+         "id": "food-produce-vegetable-pepper",
+         "longest.min": 0.1,
+         "longest.max": 0.15
+        },
+        {
+         "id": "food-produce-vegetable-broccoli",
+         "longest.min": 0.15,
+         "longest.max": 0.2
+        },
+        {
+         "id": "food-produce-vegetable-corn",
+         "longest.min": 0.15,
+         "longest.max": 0.2
+        },
+        {
+         "id": "food-produce-vegetable-potato",
+         "longest.min": 0.15,
+         "longest.max": 0.2
+        },
+        {
+         "id": "food-produce-vegetable-root",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "children": [
+          {
+           "id": "food-produce-vegetable-root-carrot",
+           "longest.min": 0.2,
+           "longest.max": 0.35,
+           "band": [
+            "terracotta"
+           ],
+           "scale": {
+            "big": {
+             "longest.min": 0.3,
+             "longest.max": 0.7
+            }
+           }
+          }
+         ]
         }
        ]
       }
@@ -4703,24 +4721,6 @@
      "longest.max": 3
     },
     {
-     "id": "barrier-cone",
-     "high.min": 0.1,
-     "high.max": 0.25,
-     "band": [
-      "terracotta"
-     ]
-    },
-    {
-     "id": "barrier-jersey",
-     "high.min": 0.2,
-     "high.max": 0.45
-    },
-    {
-     "id": "barrier-barricade",
-     "high.min": 0.3,
-     "high.max": 0.6
-    },
-    {
      "id": "barrier-fence",
      "high.min": 0.35,
      "high.max": 1.2,
@@ -4839,6 +4839,29 @@
        "tpu.max": 5000
       }
      ]
+    },
+    {
+     "id": "barrier-roadblock",
+     "children": [
+      {
+       "id": "barrier-roadblock-jersey",
+       "high.min": 0.2,
+       "high.max": 0.45
+      },
+      {
+       "id": "barrier-roadblock-barricade",
+       "high.min": 0.3,
+       "high.max": 0.6
+      },
+      {
+       "id": "barrier-roadblock-cone",
+       "high.min": 0.1,
+       "high.max": 0.25,
+       "band": [
+        "terracotta"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -4933,16 +4956,6 @@
      "longest.max": 1.2,
      "thin.min": 0.012,
      "tpu.max": 5000
-    },
-    {
-     "id": "buildpart-fireplace",
-     "longest.min": 0.4,
-     "longest.max": 1,
-     "thin.min": 0.012,
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "ivory"
-     ]
     },
     {
      "id": "buildpart-stairs",
@@ -5139,6 +5152,16 @@
        "band.textile-cloth": [
         "sienna"
        ],
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "ivory"
+       ]
+      },
+      {
+       "id": "buildpart-fixed-fireplace",
+       "longest.min": 0.4,
+       "longest.max": 1,
+       "thin.min": 0.012,
        "tpu.max": 5000,
        "band.ceramic": [
         "ivory"
