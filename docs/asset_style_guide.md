@@ -208,6 +208,15 @@ Building kinds split by two tests:
 
 - **Structure** (`building-part`): if you remove it, the building fails or is open to the weather.
 - **Fixed** (`building-fixed`): in a typical Dutch home, it stays when you move house, and removing it takes tools.
+- **Loose** (`building-loose`): it meets all of these:
+  - practically every house has at least one of it, or of its parent kind under `building-loose`, or it can be bought in a furniture store;
+  - it is typically found in one or more specific rooms, or has a specific place in a typical room;
+  - a burglar typically doesn't take it;
+  - when you lay out a 2D floor plan, lighting plan included, you'd typically decide where it goes, or it has a typical fixed spot, or it is typically mounted to the building;
+  - it is typically not placed inside another loose item;
+  - it is functional, not mainly decoration;
+  - it is not a container;
+  - it fails the Structure and Fixed tests.
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|

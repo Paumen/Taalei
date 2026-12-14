@@ -28880,7 +28880,7 @@
    "name": "Decor",
    "type": "kind",
    "description": "",
-   "count": 329
+   "count": 338
   },
   {
    "id": "decor-pictureframe",
@@ -29022,6 +29022,27 @@
    "type": "kind",
    "description": "Statue or sculpted figure, including snowmen and sandcastles.",
    "count": 30
+  },
+  {
+   "id": "decor-clock",
+   "name": "Clock",
+   "type": "kind",
+   "description": "clock, alarm clock, wall clock, grandfather clock",
+   "count": 9
+  },
+  {
+   "id": "decor-clock-wall",
+   "name": "Wall clock",
+   "type": "kind",
+   "description": "wall clock",
+   "count": 3
+  },
+  {
+   "id": "decor-clock-table",
+   "name": "Table clock",
+   "type": "kind",
+   "description": "alarm clock",
+   "count": 4
   },
   {
    "id": "infra",
@@ -30020,7 +30041,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 713
+   "count": 704
   },
   {
    "id": "sweep-gym",
@@ -30400,27 +30421,6 @@
    "type": "kind",
    "description": "generator",
    "count": 3
-  },
-  {
-   "id": "sweep-clock",
-   "name": "Clock",
-   "type": "kind",
-   "description": "clock, alarm clock, wall clock, grandfather clock",
-   "count": 9
-  },
-  {
-   "id": "sweep-clock-wall",
-   "name": "Wall clock",
-   "type": "kind",
-   "description": "wall clock",
-   "count": 3
-  },
-  {
-   "id": "sweep-clock-table",
-   "name": "Table clock",
-   "type": "kind",
-   "description": "alarm clock",
-   "count": 4
   },
   {
    "id": "sweep-rack",
@@ -32884,6 +32884,9 @@
   "decor-altar",
   "decor-banner",
   "decor-birdhouse",
+  "decor-clock",
+  "decor-clock-table",
+  "decor-clock-wall",
   "decor-easel",
   "decor-globe",
   "decor-grave",
@@ -33111,9 +33114,6 @@
   "sweep-canopy-stall",
   "sweep-canopy-tent",
   "sweep-canopy-tent-camping",
-  "sweep-clock",
-  "sweep-clock-table",
-  "sweep-clock-wall",
   "sweep-computer",
   "sweep-computer-keyboard",
   "sweep-computer-terminal",
@@ -34675,6 +34675,24 @@
    "longest.min": 0.3,
    "longest.max": 0.45,
    "tpu.max": 7000
+  },
+  "decor-clock": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1,
+   "tpu.max": 5000
+  },
+  "decor-clock-table": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.3,
+   "tpu.max": 5000
+  },
+  "decor-clock-wall": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.4,
+   "tpu.max": 5000
   },
   "decor-easel": {
    "high.max": 8,
@@ -36334,24 +36352,6 @@
    "high.max": 8,
    "longest.min": 0.8,
    "longest.max": 1.8,
-   "tpu.max": 5000
-  },
-  "sweep-clock": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1,
-   "tpu.max": 5000
-  },
-  "sweep-clock-table": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.3,
-   "tpu.max": 5000
-  },
-  "sweep-clock-wall": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.4,
    "tpu.max": 5000
   },
   "sweep-computer": {
@@ -40839,7 +40839,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.83,
+   "thickRel": 1.82,
    "lint": [
     {
      "level": "warning",
@@ -41027,7 +41027,7 @@
     "3dm",
     "metal-steel"
    ],
-   "thickRel": 1.8,
+   "thickRel": 1.79,
    "lint": [
     {
      "level": "warning",
@@ -66249,7 +66249,7 @@
     "stone-rock",
     "wood-dark"
    ],
-   "thickRel": 1.33,
+   "thickRel": 1.32,
    "lint": [
     {
      "level": "warning",
@@ -96360,7 +96360,7 @@
    "kit": "household",
    "name": "alarm-clock",
    "hash": "eb07c90869",
-   "kind": "sweep-clock-table",
+   "kind": "decor-clock-table",
    "size": "s",
    "wdh": [
     0.166,
@@ -96494,7 +96494,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.98
   },
   {
    "kit": "household",
@@ -96711,7 +96711,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.92
+   "thickRel": 1.91
   },
   {
    "kit": "household",
@@ -98002,7 +98002,7 @@
    "kit": "household",
    "name": "grandfather-clock",
    "hash": "7b2ee8c0da",
-   "kind": "sweep-clock",
+   "kind": "decor-clock",
    "size": "m",
    "wdh": [
     0.21,
@@ -98690,7 +98690,7 @@
     "ceramic-mid",
     "ct"
    ],
-   "thickRel": 2.23
+   "thickRel": 2.22
   },
   {
    "kit": "household",
@@ -99477,7 +99477,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.7,
+   "thickRel": 0.69,
    "lint": [
     {
      "level": "warning",
@@ -128890,7 +128890,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.45,
+   "thickRel": 1.44,
    "lint": [
     {
      "level": "warning",
@@ -163839,7 +163839,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.91,
+   "thickRel": 1.9,
    "lint": [
     {
      "level": "error",
@@ -165127,7 +165127,7 @@
      }
     }
    ],
-   "thickRel": 0.61,
+   "thickRel": 0.6,
    "lint": [
     {
      "level": "warning",
@@ -182070,7 +182070,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.86
+   "thickRel": 1.85
   },
   {
    "kit": "kay-spook",
@@ -184494,7 +184494,7 @@
     "wood-dark"
    ],
    "variant": "kay-weapons/arrow-a",
-   "thickRel": 2.27,
+   "thickRel": 2.26,
    "lint": [
     {
      "level": "error",
@@ -198826,7 +198826,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-connection-pipe",
-   "thickRel": 0.75
+   "thickRel": 0.74
   },
   {
    "kit": "ken-factory",
@@ -271557,7 +271557,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.65
   },
   {
    "kit": "lpa-construction",
@@ -272942,7 +272942,7 @@
    "kit": "lpa-home",
    "name": "alarm-clock",
    "hash": "2da7252c05",
-   "kind": "sweep-clock-table",
+   "kind": "decor-clock-table",
    "size": "s",
    "wdh": [
     0.188,
@@ -273927,7 +273927,7 @@
    "kit": "lpa-home",
    "name": "clock",
    "hash": "1f75289f58",
-   "kind": "sweep-clock-wall",
+   "kind": "decor-clock-wall",
    "size": "s",
    "wdh": [
     0.364,
@@ -277207,7 +277207,7 @@
     "wood-dark"
    ],
    "variant": "lpa-tools/stone-arrow",
-   "thickRel": 3.02,
+   "thickRel": 3.01,
    "lint": [
     {
      "level": "warning",
@@ -287110,7 +287110,7 @@
    "kit": "m3-base",
    "name": "antique-clock-01",
    "hash": "4f2e89f461",
-   "kind": "sweep-clock-table",
+   "kind": "decor-clock-table",
    "size": "s",
    "wdh": [
     0.25,
@@ -287197,7 +287197,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 1.3
+   "thickRel": 1.29
   },
   {
    "kit": "m3-base",
@@ -288580,7 +288580,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.82
+   "thickRel": 1.81
   },
   {
    "kit": "m3-base",
@@ -290992,7 +290992,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 1.61
+   "thickRel": 1.6
   },
   {
    "kit": "m3-base",
@@ -291526,7 +291526,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 2.36
+   "thickRel": 2.35
   },
   {
    "kit": "m3-base",
@@ -294438,7 +294438,7 @@
     "metal-iron-dark"
    ],
    "variant": "m3-base/cycle-mid-stand",
-   "thickRel": 0.47
+   "thickRel": 0.46
   },
   {
    "kit": "m3-base",
@@ -296399,7 +296399,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.83
+   "thickRel": 1.82
   },
   {
    "kit": "m3-base",
@@ -308626,7 +308626,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 2.6
+   "thickRel": 2.59
   },
   {
    "kit": "m3-base",
@@ -312742,7 +312742,7 @@
     "m3",
     "stone-masonry-mid"
    ],
-   "thickRel": 2.01
+   "thickRel": 2
   },
   {
    "kit": "m3-base",
@@ -313860,7 +313860,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.95,
+   "thickRel": 1.94,
    "lint": [
     {
      "level": "warning",
@@ -319426,7 +319426,7 @@
     "mounted",
     "wood-mid"
    ],
-   "thickRel": 0.34
+   "thickRel": 0.33
   },
   {
    "kit": "m3-base",
@@ -322494,7 +322494,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.12
   },
   {
    "kit": "m3-base",
@@ -323697,7 +323697,7 @@
    "kit": "m3-base",
    "name": "wall-clock",
    "hash": "51c426fe9b",
-   "kind": "sweep-clock-wall",
+   "kind": "decor-clock-wall",
    "size": "s",
    "wdh": [
     0.298,
@@ -325904,7 +325904,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.42
+   "thickRel": 0.41
   },
   {
    "kit": "m3-base",
@@ -335281,7 +335281,7 @@
     "plastic",
     "pm"
    ],
-   "thickRel": 1.5,
+   "thickRel": 1.49,
    "lint": [
     {
      "level": "warning",
@@ -336034,7 +336034,7 @@
     "pm",
     "special-liquid"
    ],
-   "thickRel": 2.16
+   "thickRel": 2.15
   },
   {
    "kit": "pm-store",
@@ -336225,7 +336225,7 @@
     "rubber",
     "special-emissive"
    ],
-   "thickRel": 4.9,
+   "thickRel": 4.89,
    "lint": [
     {
      "level": "warning",
@@ -346307,7 +346307,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-dun-1/pedestal",
-   "thickRel": 1.82
+   "thickRel": 1.81
   },
   {
    "kit": "quat-dun-1",
@@ -346350,7 +346350,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-dun-1/pedestal",
-   "thickRel": 1.75
+   "thickRel": 1.74
   },
   {
    "kit": "quat-dun-1",
@@ -417483,7 +417483,7 @@
    "collection": "rgp",
    "name": "clock",
    "hash": "f47f6c8dff",
-   "kind": "sweep-clock-table",
+   "kind": "decor-clock-table",
    "size": "s",
    "wdh": [
     0.226,
@@ -427031,7 +427031,7 @@
    "collection": "sq-props",
    "name": "pace-clock",
    "hash": "a5f917bea7",
-   "kind": "sweep-clock",
+   "kind": "decor-clock",
    "size": "m",
    "wdh": [
     0.245,
@@ -442236,7 +442236,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.41,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
@@ -443700,7 +443700,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.36,
+   "thickRel": 1.35,
    "lint": [
     {
      "level": "warning",
@@ -445287,7 +445287,7 @@
    "kit": "styloo-school",
    "name": "wall-clock",
    "hash": "e73657196f",
-   "kind": "sweep-clock-wall",
+   "kind": "decor-clock-wall",
    "size": "s",
    "wdh": [
     0.274,
@@ -449179,7 +449179,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.45,
+   "thickRel": 1.44,
    "lint": [
     {
      "level": "warning",
@@ -451113,7 +451113,7 @@
    "tags": [
     "metal-gold"
    ],
-   "thickRel": 0.31,
+   "thickRel": 0.3,
    "lint": [
     {
      "level": "warning",
@@ -452353,7 +452353,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.13,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "warning",
@@ -454931,7 +454931,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/totem-owl",
-   "thickRel": 2.55,
+   "thickRel": 2.54,
    "lint": [
     {
      "level": "warning",
@@ -454988,7 +454988,7 @@
    ],
    "specialBand": "4,2",
    "variant": "taalei-kit/totem-owl",
-   "thickRel": 2.55,
+   "thickRel": 2.54,
    "lint": [
     {
      "level": "warning",
@@ -455037,7 +455037,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/totem-raven",
-   "thickRel": 0.9,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "warning",
@@ -455094,7 +455094,7 @@
    ],
    "specialBand": "4,2",
    "variant": "taalei-kit/totem-raven",
-   "thickRel": 0.9,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "warning",
@@ -455199,7 +455199,7 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 1.01,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -455608,7 +455608,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.84
   },
   {
    "kit": "taalei-kit",
@@ -455933,7 +455933,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 1.08,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
