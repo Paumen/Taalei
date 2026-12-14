@@ -1,7 +1,7 @@
 import { readGlb, meshSoups } from './glb.mjs';
-import { toFace, EYE, MOUTH, OUTLINE } from './paint.mjs';
+import { toFace, EYE, MOUTH, OUTLINE, TALL } from './paint.mjs';
 
-const SCALE = 0.5, IN = 0.009, LIFT = 0.001, STEP = 0.0006, GRID = 2, WALL = 4;
+const SCALE = 0.5, OUT = 0.008, LIFT = 0.001, STEP = 0.0006, GRID = 2, WALL = 4;
 const LAYER = { eye_white: 0, iris: 1, pupil: 2, highlight: 3, liner: 4, brow: 0 };
 const UV = { eye_white: [0.3438, 0.5125], highlight: [0.3438, 0.5125], iris: [13.5 / 16, 0.9], pupil: [0.4063, 0.4875], liner: [0.4063, 0.4875], brow: [3.5 / 16, 0.23] };
 
@@ -55,7 +55,9 @@ function fit(src, face, ref, eye, plain, names) {
   let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
   for (let i = 0; i < white.pos.length; i += 3) { x0 = Math.min(x0, white.pos[i]); x1 = Math.max(x1, white.pos[i]); y0 = Math.min(y0, white.pos[i + 1]); y1 = Math.max(y1, white.pos[i + 1]); }
   const ex = (x0 + x1) / 2, ey = (y0 + y1) / 2;
-  const base = nearEyes(plain.face, plain.eye.y), from = plain.eye, cx = from.x - IN;
+  const iris = all.find((s) => s.name === 'iris').pos.filter((_, i) => i % 3 === 0), ix = (Math.min(...iris) + Math.max(...iris)) / 2;
+  const round = (name, x) => (['iris', 'pupil', 'highlight'].includes(name) ? ix + (x - ix) * TALL : x);
+  const base = nearEyes(plain.face, plain.eye.y), from = plain.eye, cx = from.x + OUT;
   const toSvg = (x, y) => {
     const X = cx - (x - ex) * SCALE, Y = from.y + (y - ey) * SCALE, a = Math.atan2(X, surfaceZ(base, X, Y));
     const d = a <= from.a ? a / from.a * EYE.half : EYE.half + (a - from.a) / (Math.PI / 2 - from.a) * (OUTLINE - EYE.half);
@@ -78,7 +80,7 @@ function fit(src, face, ref, eye, plain, names) {
   };
   for (const s of all.filter((m) => names.includes(m.name))) {
     const k = LAYER[s.name], caps = [];
-    for (let t = 0; t < s.pos.length / 9; t++) if (s.nrm[t * 9 + 2] >= 0.5) caps.push([0, 1, 2].map((v) => toSvg(s.pos[t * 9 + v * 3], s.pos[t * 9 + v * 3 + 1])));
+    for (let t = 0; t < s.pos.length / 9; t++) if (s.nrm[t * 9 + 2] >= 0.5) caps.push([0, 1, 2].map((v) => toSvg(round(s.name, s.pos[t * 9 + v * 3]), s.pos[t * 9 + v * 3 + 1])));
     const key = (p) => p.map((v) => v.toFixed(5)).join();
     const edges = new Map();
     for (const tri of caps) tri.forEach((p, i) => { const q = tri[(i + 1) % 3], id = [key(p), key(q)].sort().join('|'); edges.set(id, edges.has(id) ? null : [p, q, tri[(i + 2) % 3]]); });

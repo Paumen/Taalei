@@ -26,12 +26,21 @@ const TOL = 0.3;
 const MIN_AREA = 2;
 const SYMMETRIC = 0.6;
 const BROW_V = 131;
-const LINER_IN = 8.7;
+const MOVE = { from: 15, to: 62, by: 17 / 57.7 };
+export const TALL = 1.3;
+const WARP_V = [[85, 85], [100, 100 - 10 * (TALL - 1)], [136, 146 - 10 * TALL], [161, 146 + 15 * TALL], [193, 193]];
 const LOWER = { grow: 1.4, down: 0.006, gap: 0.004, chin: 0.006 };
 
-export const toFace = (eye) => ([u, v]) => {
-  const s = eye.x / EYE.half, d = Math.abs(u - EYE.u);
-  const x = Math.sign(u - EYE.u) * (d <= EYE.half ? eye.a * d / EYE.half : eye.a + (Math.PI / 2 - eye.a) * (d - EYE.half) / (OUTLINE - EYE.half));
+const bend = (pts, x) => {
+  if (x <= pts[0][0] || x >= pts.at(-1)[0]) return x;
+  const i = pts.findIndex((p) => p[0] >= x), [a, b] = [pts[i - 1], pts[i]];
+  return a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]);
+};
+const angle = (eye, d) => (d <= EYE.half ? eye.a * d / EYE.half : eye.a + (Math.PI / 2 - eye.a) * (d - EYE.half) / (OUTLINE - EYE.half));
+
+export const toFace = (eye) => ([u, w]) => {
+  const s = eye.x / EYE.half, v = bend(WARP_V, w), a0 = angle(eye, MOVE.from), a1 = angle(eye, MOVE.to), by = MOVE.by * Math.tan(eye.a);
+  const x = Math.sign(u - EYE.u) * bend([[0, 0], [a0, a0 - by], [a1, a1 - by], [Math.PI / 2, Math.PI / 2]], angle(eye, Math.abs(u - EYE.u)));
   if (v <= EYE.v) return [x, eye.y - (v - EYE.v) * s];
   if (v <= MOUTH.v) return [x, eye.y - (v - EYE.v) * (eye.y - MOUTH.y) / (MOUTH.v - EYE.v)];
   return [x, MOUTH.y - (v - MOUTH.v) * (MOUTH.y - CHIN.y) / (CHIN.v - MOUTH.v)];
@@ -290,7 +299,7 @@ function project(face, eye, layers, color, lower) {
     const groups = new Map();
     for (const tri of layer.tris) {
       const move = moved.get(tri) ?? ((p) => p);
-      const cuts = [[0, EYE.v], [0, MOUTH.v], [EYE.u - EYE.half, 0], [EYE.u, 0], [EYE.u + EYE.half, 0]];
+      const cuts = [[0, EYE.v], [0, MOUTH.v], ...WARP_V.map(([v]) => [0, v]), ...[-MOVE.to, -EYE.half, -MOVE.from, 0, MOVE.from, EYE.half, MOVE.to].map((d) => [EYE.u + d, 0])];
       const pieces = cuts.reduce((list, [cu, cv]) => list.flatMap((poly) => (cv ? [clipHalf(poly, [0, cv], [1, cv]), clipHalf(poly, [1, cv], [0, cv])] : [clipHalf(poly, [cu, 0], [cu, 1]), clipHalf(poly, [cu, 1], [cu, 0])])).filter((p) => p.length >= 3), [tri]);
       for (const piece of pieces) {
         const m = piece.map(map).map(move);
@@ -376,7 +385,6 @@ function mirrored(rings) {
 
 const layer = (rgb, rings) => ({ rgb, tris: triangulate(mirrored(rings)) });
 const centreV = (r) => r.reduce((s, p) => s + p[1], 0) / r.length;
-const inward = (r) => { const d = r.reduce((s, p) => s + p[0], 0) / r.length > MID ? -LINER_IN : LINER_IN; return r.map(([u, v]) => [u + d, v]); };
 
 function designs() {
   const out = [];
@@ -385,7 +393,7 @@ function designs() {
     const paths = readDesign(join(SRC, file));
     out.push({ id: `paint-${name}`, slot: 'paint', file, layers: paths.filter((p) => !p.liner).map((p) => layer(p.rgb, p.rings)) });
     for (const p of paths.filter((q) => q.liner)) {
-      const rings = p.rings.map(inward), brows = rings.filter((r) => centreV(r) < BROW_V), eyes = rings.filter((r) => centreV(r) >= BROW_V);
+      const brows = p.rings.filter((r) => centreV(r) < BROW_V), eyes = p.rings.filter((r) => centreV(r) >= BROW_V);
       if (eyes.length) out.push({ id: `liner-${name}-eyes`, slot: 'liner', file, layers: [layer(p.rgb, eyes)] });
       if (brows.length) out.push({ id: `liner-${name}-brows`, slot: 'liner', file, layers: [layer(p.rgb, brows)] });
     }
