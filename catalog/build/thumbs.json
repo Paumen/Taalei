@@ -526,20 +526,6 @@
    "v": "8f2d107e7e",
    "f": "3f2d986d44"
   },
-  "barrier-barricade": {
-   "cols": 3,
-   "rows": 2,
-   "key": "8b0ed60eb4",
-   "v": "727a2cd763",
-   "f": "cd0dca6f3f"
-  },
-  "barrier-cone": {
-   "cols": 4,
-   "rows": 4,
-   "key": "e7a514590b",
-   "v": "04f673f19b",
-   "f": "ce9b35b451"
-  },
   "barrier-fence": {
    "cols": 3,
    "rows": 2,
@@ -631,13 +617,6 @@
    "v": "f1ccfb9050",
    "f": "572e5564cc"
   },
-  "barrier-jersey": {
-   "cols": 4,
-   "rows": 3,
-   "key": "1f47fc8e7b",
-   "v": "b8ea8b355b",
-   "f": "41f3339e0d"
-  },
   "barrier-post": {
    "cols": 6,
    "rows": 5,
@@ -672,6 +651,27 @@
    "key": "bb0509de80",
    "v": "adfe31c9c7",
    "f": "6a5de12072"
+  },
+  "barrier-roadblock-barricade": {
+   "cols": 3,
+   "rows": 2,
+   "key": "8b0ed60eb4",
+   "v": "6067bd18ef",
+   "f": "f9b26734e1"
+  },
+  "barrier-roadblock-cone": {
+   "cols": 4,
+   "rows": 4,
+   "key": "e7a514590b",
+   "v": "912b5b33d6",
+   "f": "ce94a0bb1d"
+  },
+  "barrier-roadblock-jersey": {
+   "cols": 4,
+   "rows": 3,
+   "key": "1f47fc8e7b",
+   "v": "36a37ab1f3",
+   "f": "fff298c8c4"
   },
   "barrier-wall": {
    "cols": 5,
@@ -841,13 +841,6 @@
    "v": "7fb5ec219f",
    "f": "f719ac9356"
   },
-  "buildpart-fireplace": {
-   "cols": 2,
-   "rows": 2,
-   "key": "91fd83550b",
-   "v": "0a5c42585e",
-   "f": "c9e31ab299"
-  },
   "buildpart-fixed-bath": {
    "cols": 3,
    "rows": 3,
@@ -889,6 +882,13 @@
    "key": "f4a9bdc6b6",
    "v": "dfa7cebaea",
    "f": "ca2275b55b"
+  },
+  "buildpart-fixed-fireplace": {
+   "cols": 2,
+   "rows": 2,
+   "key": "91fd83550b",
+   "v": "7674077867",
+   "f": "dfa2293b71"
   },
   "buildpart-fixed-shower": {
    "cols": 2,
@@ -1534,20 +1534,6 @@
    "v": "2e5ee5bba7",
    "f": "bd92c11e31"
   },
-  "decor-altar": {
-   "cols": 3,
-   "rows": 2,
-   "key": "b2255b5bcd",
-   "v": "01e3908f3f",
-   "f": "190948c4f2"
-  },
-  "decor-banner": {
-   "cols": 5,
-   "rows": 5,
-   "key": "08f8b14bef",
-   "v": "4c3431163e",
-   "f": "82a63a5f31"
-  },
   "decor-birdhouse": {
    "cols": 2,
    "rows": 2,
@@ -1562,26 +1548,12 @@
    "v": "2f84a26763",
    "f": "bc0d37b7b2"
   },
-  "decor-fountain": {
-   "cols": 3,
-   "rows": 3,
-   "key": "1311ff9d9b",
-   "v": "2b8e6b5b76",
-   "f": "61b566e40f"
-  },
   "decor-globe": {
    "cols": 3,
    "rows": 2,
    "key": "a0de9ca695",
    "v": "b7935ca8f1",
    "f": "82cfac322c"
-  },
-  "decor-grave": {
-   "cols": 7,
-   "rows": 7,
-   "key": "de0d3009be",
-   "v": "a3d8e22733",
-   "f": "a1f9ad3f0c"
   },
   "decor-lattice": {
    "cols": 3,
@@ -1590,12 +1562,47 @@
    "v": "f788314009",
    "f": "a22f0cb178"
   },
-  "decor-lettering": {
+  "decor-monument-altar": {
+   "cols": 3,
+   "rows": 2,
+   "key": "b2255b5bcd",
+   "v": "914b834c10",
+   "f": "63d8db3ea4"
+  },
+  "decor-monument-fountain": {
+   "cols": 3,
+   "rows": 3,
+   "key": "1311ff9d9b",
+   "v": "b8b47b7994",
+   "f": "14a450dcc6"
+  },
+  "decor-monument-grave": {
    "cols": 7,
-   "rows": 6,
-   "key": "2fc7bced56",
-   "v": "ec0c64dd4f",
-   "f": "28b9d80cfa"
+   "rows": 7,
+   "key": "de0d3009be",
+   "v": "5f3dd3dfb0",
+   "f": "2a45b4ec90"
+  },
+  "decor-monument-plinth": {
+   "cols": 3,
+   "rows": 3,
+   "key": "0364c46b0e",
+   "v": "a0b21866ff",
+   "f": "a077947d89"
+  },
+  "decor-monument-statue": {
+   "cols": 5,
+   "rows": 5,
+   "key": "64ff112bad",
+   "v": "a003e51c13",
+   "f": "8f49121eea"
+  },
+  "decor-monument-totem": {
+   "cols": 3,
+   "rows": 2,
+   "key": "2eb22f6e38",
+   "v": "8a27a062f2",
+   "f": "846988668b"
   },
   "decor-mount": {
    "cols": 4,
@@ -1617,13 +1624,6 @@
    "key": "e0b65dc9e0",
    "v": "8c9e239e16",
    "f": "b2325ef554"
-  },
-  "decor-plinth": {
-   "cols": 3,
-   "rows": 3,
-   "key": "0364c46b0e",
-   "v": "781a0a7044",
-   "f": "34750554e2"
   },
   "decor-seasonal": {
    "cols": 5,
@@ -1673,20 +1673,6 @@
    "key": "2d63a31c39",
    "v": "8345bd9667",
    "f": "762e10916a"
-  },
-  "decor-statue": {
-   "cols": 5,
-   "rows": 5,
-   "key": "64ff112bad",
-   "v": "b9bbef69f0",
-   "f": "1b9d1453f0"
-  },
-  "decor-totem": {
-   "cols": 3,
-   "rows": 2,
-   "key": "2eb22f6e38",
-   "v": "2a2764a312",
-   "f": "b6c16c6778"
   },
   "device": {
    "cols": 2,
@@ -2437,6 +2423,13 @@
    "v": "5795db6486",
    "f": "47f8f7b8f6"
   },
+  "food-baked-grain": {
+   "cols": 3,
+   "rows": 3,
+   "key": "4184ea2e5d",
+   "v": "05050ede7f",
+   "f": "1939c720f3"
+  },
   "food-baked-pastry": {
    "cols": 3,
    "rows": 2,
@@ -2513,118 +2506,6 @@
    "key": "7752644ed7",
    "v": "4682ac7f3a",
    "f": "8788fda9dc"
-  },
-  "food-fish": {
-   "cols": 2,
-   "rows": 2,
-   "key": "04899e0f16",
-   "v": "3333564531",
-   "f": "f8f2714956"
-  },
-  "food-fish-fillet": {
-   "cols": 3,
-   "rows": 2,
-   "key": "d67d54bf50",
-   "v": "39de3cf13f",
-   "f": "ba342c26ed"
-  },
-  "food-fruit": {
-   "cols": 4,
-   "rows": 4,
-   "key": "2c8f335ae1",
-   "v": "51d6fa0242",
-   "f": "28f1020991"
-  },
-  "food-fruit-apple": {
-   "cols": 5,
-   "rows": 5,
-   "key": "1dd04da258",
-   "v": "294603c3bb",
-   "f": "d3f7e51bec"
-  },
-  "food-fruit-avocado": {
-   "cols": 3,
-   "rows": 3,
-   "key": "3c4a1f4628",
-   "v": "f070329484",
-   "f": "649a2369f8"
-  },
-  "food-fruit-banana": {
-   "cols": 3,
-   "rows": 3,
-   "key": "2ccf7a61d5",
-   "v": "7d7e405189",
-   "f": "36cadb5766"
-  },
-  "food-fruit-cherry": {
-   "cols": 2,
-   "rows": 2,
-   "key": "65cc133acf",
-   "v": "4242f8b029",
-   "f": "00a871000f"
-  },
-  "food-fruit-coconut": {
-   "cols": 4,
-   "rows": 3,
-   "key": "d8a701ba84",
-   "v": "087808b1c7",
-   "f": "7b4e911316"
-  },
-  "food-fruit-grape": {
-   "cols": 3,
-   "rows": 2,
-   "key": "703df9b414",
-   "v": "5502b37974",
-   "f": "7dd149f8ac"
-  },
-  "food-fruit-lemon": {
-   "cols": 4,
-   "rows": 3,
-   "key": "091e9e4972",
-   "v": "0764bcd839",
-   "f": "f03fb5b719"
-  },
-  "food-fruit-mango": {
-   "cols": 2,
-   "rows": 2,
-   "key": "70533235d5",
-   "v": "0e4c8ef3a1",
-   "f": "025eb69dbd"
-  },
-  "food-fruit-melon": {
-   "cols": 3,
-   "rows": 2,
-   "key": "a68a8e53f5",
-   "v": "bb12b2335e",
-   "f": "5945742072"
-  },
-  "food-fruit-orange": {
-   "cols": 3,
-   "rows": 2,
-   "key": "19929da919",
-   "v": "d5185aece5",
-   "f": "a7db4dffa6"
-  },
-  "food-fruit-pear": {
-   "cols": 3,
-   "rows": 2,
-   "key": "2a705126c9",
-   "v": "40952bd2c3",
-   "f": "f37e5cfa1f"
-  },
-  "food-fruit-pineapple": {
-   "cols": 2,
-   "rows": 2,
-   "key": "c19545fcc7",
-   "v": "67a0a3d207",
-   "f": "460e38f4e2"
-  },
-  "food-grain": {
-   "cols": 3,
-   "rows": 3,
-   "key": "4184ea2e5d",
-   "v": "8dfed881f3",
-   "f": "9ca37ad0e2"
   },
   "food-meal": {
    "cols": 5,
@@ -2717,12 +2598,201 @@
    "v": "432c3d939e",
    "f": "5f4bf1d800"
   },
+  "food-produce-fruit": {
+   "cols": 4,
+   "rows": 4,
+   "key": "2c8f335ae1",
+   "v": "78a038c332",
+   "f": "5936f4b936"
+  },
+  "food-produce-fruit-apple": {
+   "cols": 5,
+   "rows": 5,
+   "key": "1dd04da258",
+   "v": "d6a64081d5",
+   "f": "6cb9948308"
+  },
+  "food-produce-fruit-avocado": {
+   "cols": 3,
+   "rows": 3,
+   "key": "3c4a1f4628",
+   "v": "f631da4b7d",
+   "f": "c244beb92c"
+  },
+  "food-produce-fruit-banana": {
+   "cols": 3,
+   "rows": 3,
+   "key": "2ccf7a61d5",
+   "v": "7229be6a70",
+   "f": "beb0fa4edf"
+  },
+  "food-produce-fruit-cherry": {
+   "cols": 2,
+   "rows": 2,
+   "key": "65cc133acf",
+   "v": "5f1dddb10c",
+   "f": "3cac25da86"
+  },
+  "food-produce-fruit-coconut": {
+   "cols": 4,
+   "rows": 3,
+   "key": "d8a701ba84",
+   "v": "c182b4ec65",
+   "f": "58a0e8c460"
+  },
+  "food-produce-fruit-grape": {
+   "cols": 3,
+   "rows": 2,
+   "key": "703df9b414",
+   "v": "32f6134198",
+   "f": "b53417ad4e"
+  },
+  "food-produce-fruit-lemon": {
+   "cols": 4,
+   "rows": 3,
+   "key": "091e9e4972",
+   "v": "5ac1a292ff",
+   "f": "3257d637bf"
+  },
+  "food-produce-fruit-mango": {
+   "cols": 2,
+   "rows": 2,
+   "key": "70533235d5",
+   "v": "708dcadf32",
+   "f": "1f9611fdca"
+  },
+  "food-produce-fruit-melon": {
+   "cols": 3,
+   "rows": 2,
+   "key": "a68a8e53f5",
+   "v": "e90c501f39",
+   "f": "bf85b3bc26"
+  },
+  "food-produce-fruit-orange": {
+   "cols": 3,
+   "rows": 2,
+   "key": "19929da919",
+   "v": "97f1ebf5f3",
+   "f": "edccac2846"
+  },
+  "food-produce-fruit-pear": {
+   "cols": 3,
+   "rows": 2,
+   "key": "2a705126c9",
+   "v": "905e21adb4",
+   "f": "34847644de"
+  },
+  "food-produce-fruit-pineapple": {
+   "cols": 2,
+   "rows": 2,
+   "key": "c19545fcc7",
+   "v": "8d094a0c83",
+   "f": "abcda026d0"
+  },
+  "food-produce-vegetable": {
+   "cols": 3,
+   "rows": 3,
+   "key": "baccc8aff4",
+   "v": "5b4dbd9881",
+   "f": "b81ef02ea6"
+  },
+  "food-produce-vegetable-broccoli": {
+   "cols": 2,
+   "rows": 2,
+   "key": "c33ba9ed17",
+   "v": "b3dac9461e",
+   "f": "3b8646dfeb"
+  },
+  "food-produce-vegetable-corn": {
+   "cols": 2,
+   "rows": 2,
+   "key": "86622ea8fc",
+   "v": "9dde13e405",
+   "f": "44f40c2a93"
+  },
+  "food-produce-vegetable-eggplant": {
+   "cols": 2,
+   "rows": 2,
+   "key": "b8902fbe84",
+   "v": "3641efa817",
+   "f": "fcc5d12075"
+  },
+  "food-produce-vegetable-leafy": {
+   "cols": 3,
+   "rows": 3,
+   "key": "270441b992",
+   "v": "3e17a36056",
+   "f": "dd743df6a4"
+  },
+  "food-produce-vegetable-onion": {
+   "cols": 4,
+   "rows": 4,
+   "key": "76fa596cfa",
+   "v": "da4c5e9f30",
+   "f": "72a8dfa78a"
+  },
+  "food-produce-vegetable-pepper": {
+   "cols": 3,
+   "rows": 3,
+   "key": "e519882056",
+   "v": "3db74fc841",
+   "f": "a57155be66"
+  },
+  "food-produce-vegetable-potato": {
+   "cols": 3,
+   "rows": 2,
+   "key": "0aab658d41",
+   "v": "b0463615da",
+   "f": "de3a76b4d1"
+  },
+  "food-produce-vegetable-pumpkin": {
+   "cols": 5,
+   "rows": 5,
+   "key": "857f8d3012",
+   "v": "2d245d35ab",
+   "f": "fc3b3a823a"
+  },
+  "food-produce-vegetable-root": {
+   "cols": 3,
+   "rows": 2,
+   "key": "4c880405a0",
+   "v": "16358fa809",
+   "f": "dbd6458ef8"
+  },
+  "food-produce-vegetable-root-carrot": {
+   "cols": 4,
+   "rows": 3,
+   "key": "b48dd93606",
+   "v": "190f6a89d1",
+   "f": "4e965e72a2"
+  },
+  "food-produce-vegetable-tomato": {
+   "cols": 4,
+   "rows": 4,
+   "key": "3ec24dd710",
+   "v": "a9c87ec483",
+   "f": "e4f400deb3"
+  },
   "food-seafood": {
    "cols": 3,
    "rows": 2,
    "key": "b9280d2c40",
    "v": "0eb191238e",
    "f": "6d5bb601d0"
+  },
+  "food-seafood-fish": {
+   "cols": 2,
+   "rows": 2,
+   "key": "04899e0f16",
+   "v": "7f13ffccd0",
+   "f": "5af3887591"
+  },
+  "food-seafood-fish-fillet": {
+   "cols": 3,
+   "rows": 2,
+   "key": "d67d54bf50",
+   "v": "b69dfcfe3c",
+   "f": "c60e74325c"
   },
   "food-sweet": {
    "cols": 3,
@@ -2751,90 +2821,6 @@
    "key": "bfc92c75ac",
    "v": "8f121f3d73",
    "f": "ef72e0ece1"
-  },
-  "food-vegetable": {
-   "cols": 3,
-   "rows": 3,
-   "key": "baccc8aff4",
-   "v": "a60417c275",
-   "f": "628b1616dd"
-  },
-  "food-vegetable-broccoli": {
-   "cols": 2,
-   "rows": 2,
-   "key": "c33ba9ed17",
-   "v": "34a8aec36e",
-   "f": "3656d1dc8a"
-  },
-  "food-vegetable-corn": {
-   "cols": 2,
-   "rows": 2,
-   "key": "86622ea8fc",
-   "v": "1e5d6fddd0",
-   "f": "2a7e9fc761"
-  },
-  "food-vegetable-eggplant": {
-   "cols": 2,
-   "rows": 2,
-   "key": "b8902fbe84",
-   "v": "3733e0252a",
-   "f": "f10bb01603"
-  },
-  "food-vegetable-leafy": {
-   "cols": 3,
-   "rows": 3,
-   "key": "270441b992",
-   "v": "6365ac3d86",
-   "f": "671dcbbe87"
-  },
-  "food-vegetable-onion": {
-   "cols": 4,
-   "rows": 4,
-   "key": "76fa596cfa",
-   "v": "329b776e2c",
-   "f": "3611a87be1"
-  },
-  "food-vegetable-pepper": {
-   "cols": 3,
-   "rows": 3,
-   "key": "e519882056",
-   "v": "7f119da926",
-   "f": "0d7131b58f"
-  },
-  "food-vegetable-potato": {
-   "cols": 3,
-   "rows": 2,
-   "key": "0aab658d41",
-   "v": "92bc974ae2",
-   "f": "2fe4b6638b"
-  },
-  "food-vegetable-pumpkin": {
-   "cols": 5,
-   "rows": 5,
-   "key": "857f8d3012",
-   "v": "af72d8d5f1",
-   "f": "d20d714862"
-  },
-  "food-vegetable-root": {
-   "cols": 3,
-   "rows": 2,
-   "key": "4c880405a0",
-   "v": "4fc59ee1a0",
-   "f": "25bbb8ae75"
-  },
-  "food-vegetable-root-carrot": {
-   "cols": 4,
-   "rows": 3,
-   "key": "b48dd93606",
-   "v": "4f4da48331",
-   "f": "ce33f85fb4"
-  },
-  "food-vegetable-tomato": {
-   "cols": 4,
-   "rows": 4,
-   "key": "3ec24dd710",
-   "v": "c39e0f188b",
-   "f": "15837f5ce6"
   },
   "householdfurnishing-furniture-bed": {
    "cols": 5,
@@ -3046,20 +3032,6 @@
    "v": "6c51f7a78c",
    "f": "209c65056a"
   },
-  "infra-bridge-long": {
-   "cols": 4,
-   "rows": 4,
-   "key": "0a950af744",
-   "v": "beebffe296",
-   "f": "160f8047e8"
-  },
-  "infra-bridge-section": {
-   "cols": 6,
-   "rows": 5,
-   "key": "e1af90136a",
-   "v": "51feaa7868",
-   "f": "6503dffcdf"
-  },
   "infra-carwash": {
    "cols": 3,
    "rows": 2,
@@ -3081,26 +3053,19 @@
    "v": "1cb1d09b88",
    "f": "6374c6cf77"
   },
-  "infra-ladder": {
-   "cols": 5,
-   "rows": 4,
-   "key": "5e92c29c23",
-   "v": "7e5f9ef580",
-   "f": "5636799329"
-  },
-  "infra-ladder-steel": {
-   "cols": 3,
-   "rows": 3,
-   "key": "ce5cc97d9e",
-   "v": "7c7766849b",
-   "f": "b9b8600586"
-  },
   "infra-marker": {
    "cols": 2,
    "rows": 1,
    "key": "c0a2c171cf",
    "v": "f416c6beb5",
    "f": "c78add75f6"
+  },
+  "infra-marker-banner": {
+   "cols": 5,
+   "rows": 5,
+   "key": "08f8b14bef",
+   "v": "5d46ea0906",
+   "f": "3b04d55d44"
   },
   "infra-marker-course": {
    "cols": 4,
@@ -3115,6 +3080,13 @@
    "key": "e1f3796de5",
    "v": "8c84b4d818",
    "f": "066558ae8b"
+  },
+  "infra-marker-lettering": {
+   "cols": 7,
+   "rows": 6,
+   "key": "2fc7bced56",
+   "v": "129d5d658b",
+   "f": "3ec4432d16"
   },
   "infra-marker-mailbox": {
    "cols": 3,
@@ -3171,13 +3143,6 @@
    "key": "a1550704c4",
    "v": "7508a2313d",
    "f": "f7cbf7aa9b"
-  },
-  "infra-path": {
-   "cols": 5,
-   "rows": 5,
-   "key": "11067ce63d",
-   "v": "81a4f0b823",
-   "f": "d26b68b998"
   },
   "infra-platform": {
    "cols": 3,
@@ -3270,6 +3235,13 @@
    "v": "8afde39deb",
    "f": "b957dc1bd4"
   },
+  "infra-publicutility-well": {
+   "cols": 4,
+   "rows": 4,
+   "key": "68982ce311",
+   "v": "3c0947da12",
+   "f": "592082a7bf"
+  },
   "infra-puzzle": {
    "cols": 9,
    "rows": 9,
@@ -3277,19 +3249,68 @@
    "v": "e4f21f2d76",
    "f": "49699bd734"
   },
-  "infra-ramp": {
+  "infra-route-bridge-long": {
+   "cols": 4,
+   "rows": 4,
+   "key": "0a950af744",
+   "v": "e49ef6842c",
+   "f": "2c9c7b37c6"
+  },
+  "infra-route-bridge-section": {
+   "cols": 6,
+   "rows": 5,
+   "key": "e1af90136a",
+   "v": "8fe5992379",
+   "f": "21c6c64d64"
+  },
+  "infra-route-ladder": {
+   "cols": 5,
+   "rows": 4,
+   "key": "5e92c29c23",
+   "v": "39ec264a01",
+   "f": "7878c3dc10"
+  },
+  "infra-route-ladder-steel": {
+   "cols": 3,
+   "rows": 3,
+   "key": "ce5cc97d9e",
+   "v": "6909f6a791",
+   "f": "4b2a07d94e"
+  },
+  "infra-route-path": {
+   "cols": 5,
+   "rows": 5,
+   "key": "11067ce63d",
+   "v": "4003aa2ba3",
+   "f": "8771f8bc1b"
+  },
+  "infra-route-ramp": {
    "cols": 4,
    "rows": 3,
    "key": "0bdf473887",
-   "v": "5f64df36c0",
-   "f": "9604c54f4a"
+   "v": "5b0547c795",
+   "f": "5b3bad44f3"
   },
-  "infra-road": {
+  "infra-route-road": {
    "cols": 6,
    "rows": 5,
    "key": "1727c9f74e",
-   "v": "db88b62ae6",
-   "f": "035b19c8d3"
+   "v": "81e9d6cb64",
+   "f": "67a4d39bfa"
+  },
+  "infra-route-track": {
+   "cols": 6,
+   "rows": 5,
+   "key": "22a4ad75f6",
+   "v": "ac982aef24",
+   "f": "7c0e78636e"
+  },
+  "infra-route-tunnel": {
+   "cols": 5,
+   "rows": 4,
+   "key": "d21e96582c",
+   "v": "db7225f9eb",
+   "f": "032df5843c"
   },
   "infra-skatepark": {
    "cols": 7,
@@ -3298,33 +3319,12 @@
    "v": "9027657eaa",
    "f": "3fa53d89b1"
   },
-  "infra-track": {
-   "cols": 6,
-   "rows": 5,
-   "key": "22a4ad75f6",
-   "v": "d7ac6fda3f",
-   "f": "85bff686c9"
-  },
   "infra-trap": {
    "cols": 4,
    "rows": 3,
    "key": "a4cd417d5b",
    "v": "6d681ed6e5",
    "f": "f7666177e6"
-  },
-  "infra-tunnel": {
-   "cols": 5,
-   "rows": 4,
-   "key": "d21e96582c",
-   "v": "397086cb41",
-   "f": "e95ab61fc0"
-  },
-  "infra-well": {
-   "cols": 4,
-   "rows": 4,
-   "key": "68982ce311",
-   "v": "4c85223290",
-   "f": "b1df3771a1"
   },
   "lighting": {
    "cols": 2,
@@ -4214,7 +4214,7 @@
   },
   "3dm-city-2/road-closed-barrier": {
    "glb": "fb278f523e",
-   "kind": "barrier-barricade",
+   "kind": "barrier-roadblock-barricade",
    "at": 0
   },
   "3dm-city-2/wheelie-bin": {
@@ -4244,7 +4244,7 @@
   },
   "3dm-city/jersey-barrier": {
    "glb": "b482269ec4",
-   "kind": "barrier-jersey",
+   "kind": "barrier-roadblock-jersey",
    "at": 0
   },
   "3dm-city/lamp-post": {
@@ -4269,7 +4269,7 @@
   },
   "3dm-city/traffic-cone": {
    "glb": "483b3d93e9",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 0
   },
   "3dm-city/water-tower": {
@@ -4704,17 +4704,17 @@
   },
   "aq-hallow/gravestone-a": {
    "glb": "aa2063cc71",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 0
   },
   "aq-hallow/gravestone-b": {
    "glb": "ce2b923417",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 1
   },
   "aq-hallow/gravestone-c": {
    "glb": "ccac6d1c84",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 2
   },
   "aq-hallow/hat-pirate": {
@@ -4734,17 +4734,17 @@
   },
   "aq-hallow/jackolantern-a": {
    "glb": "3980d444f6",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 0
   },
   "aq-hallow/jackolantern-b": {
    "glb": "ec14c31917",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 1
   },
   "aq-hallow/jackolantern-c": {
    "glb": "04aa1d34d2",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 2
   },
   "aq-hallow/lamp-post": {
@@ -4789,12 +4789,12 @@
   },
   "aq-hallow/pumpkin-a": {
    "glb": "e549765676",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 3
   },
   "aq-hallow/pumpkin-b": {
    "glb": "8b47aa8880",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 4
   },
   "aq-hallow/pumpkin-basket": {
@@ -4809,7 +4809,7 @@
   },
   "aq-hallow/pumpkin-c": {
    "glb": "d0ddd26c24",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 5
   },
   "aq-hallow/scythe": {
@@ -5174,7 +5174,7 @@
   },
   "architecture/bridge": {
    "glb": "1ef2662174",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 0
   },
   "architecture/cabin": {
@@ -5219,7 +5219,7 @@
   },
   "avra-food/apple": {
    "glb": "983c089eb8",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 0
   },
   "avra-food/bowl": {
@@ -5229,7 +5229,7 @@
   },
   "avra-food/cabbage": {
    "glb": "2cd69f18e7",
-   "kind": "food-vegetable-leafy",
+   "kind": "food-produce-vegetable-leafy",
    "at": 0
   },
   "avra-food/cask": {
@@ -5249,12 +5249,12 @@
   },
   "avra-food/fish": {
    "glb": "a9ecf9a63b",
-   "kind": "food-fish",
+   "kind": "food-seafood-fish",
    "at": 0
   },
   "avra-food/grapes": {
    "glb": "b33fb24e5a",
-   "kind": "food-fruit-grape",
+   "kind": "food-produce-fruit-grape",
    "at": 0
   },
   "avra-food/herb-bundle": {
@@ -5264,7 +5264,7 @@
   },
   "avra-food/onion": {
    "glb": "a7d055a7ce",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 0
   },
   "avra-food/plate": {
@@ -5294,7 +5294,7 @@
   },
   "avra-nature/bridge-plank": {
    "glb": "7f4592b829",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 1
   },
   "avra-nature/cave": {
@@ -5324,7 +5324,7 @@
   },
   "avra-nature/cobble": {
    "glb": "feb276e35d",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 0
   },
   "avra-nature/dead-tree": {
@@ -5359,7 +5359,7 @@
   },
   "avra-nature/paving": {
    "glb": "9a865972c8",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 1
   },
   "avra-nature/pebbles": {
@@ -5414,7 +5414,7 @@
   },
   "avra-nature/walkway": {
    "glb": "347eb46a0c",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 2
   },
   "avra-nature/worn-ground": {
@@ -6619,17 +6619,17 @@
   },
   "emace-village/cobble-path-a": {
    "glb": "f197f7a538",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 3
   },
   "emace-village/cobble-path-b": {
    "glb": "9441aa6e05",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 4
   },
   "emace-village/cobble-path-corner": {
    "glb": "722eb682fd",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 5
   },
   "emace-village/cobble-stairs": {
@@ -6724,7 +6724,7 @@
   },
   "emace-village/hearth": {
    "glb": "a83c8c8140",
-   "kind": "buildpart-fireplace",
+   "kind": "buildpart-fixed-fireplace",
    "at": 0
   },
   "emace-village/hide-dark": {
@@ -6754,7 +6754,7 @@
   },
   "emace-village/ladder": {
    "glb": "2fff7634dc",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 0
   },
   "emace-village/lean-to": {
@@ -7239,67 +7239,67 @@
   },
   "emace-village/wayside-shrine": {
    "glb": "7d00441241",
-   "kind": "decor-altar",
+   "kind": "decor-monument-altar",
    "at": 0
   },
   "emace-village/well": {
    "glb": "b94a47e387",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 0
   },
   "food-pack-2/apple-green-leaf": {
    "glb": "be2a50acc2",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 1
   },
   "food-pack-2/apple-red": {
    "glb": "8d6f2fb927",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 2
   },
   "food-pack-2/apple-red-leaf": {
    "glb": "50efd140e9",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 3
   },
   "food-pack-2/apple-yellow": {
    "glb": "273fe6fb41",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 4
   },
   "food-pack-2/apricot": {
    "glb": "aa4bd1314b",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 0
   },
   "food-pack-2/apricot-leaf": {
    "glb": "379df8e2da",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 1
   },
   "food-pack-2/asparagus": {
    "glb": "c9e92f5fc2",
-   "kind": "food-vegetable",
+   "kind": "food-produce-vegetable",
    "at": 0
   },
   "food-pack-2/avocado": {
    "glb": "16f61551ce",
-   "kind": "food-fruit-avocado",
+   "kind": "food-produce-fruit-avocado",
    "at": 0
   },
   "food-pack-2/avocado-half-a": {
    "glb": "e65ceccc49",
-   "kind": "food-fruit-avocado",
+   "kind": "food-produce-fruit-avocado",
    "at": 1
   },
   "food-pack-2/avocado-half-b": {
    "glb": "385780ddf6",
-   "kind": "food-fruit-avocado",
+   "kind": "food-produce-fruit-avocado",
    "at": 2
   },
   "food-pack-2/avocado-seed": {
    "glb": "b00b5a849e",
-   "kind": "food-fruit-avocado",
+   "kind": "food-produce-fruit-avocado",
    "at": 3
   },
   "food-pack-2/baguette": {
@@ -7309,47 +7309,47 @@
   },
   "food-pack-2/banana": {
    "glb": "d8fe90bb01",
-   "kind": "food-fruit-banana",
+   "kind": "food-produce-fruit-banana",
    "at": 0
   },
   "food-pack-2/banana-half-peeled": {
    "glb": "0f92bbc2c9",
-   "kind": "food-fruit-banana",
+   "kind": "food-produce-fruit-banana",
    "at": 1
   },
   "food-pack-2/banana-peel": {
    "glb": "3b93d606ac",
-   "kind": "food-fruit-banana",
+   "kind": "food-produce-fruit-banana",
    "at": 2
   },
   "food-pack-2/bananas": {
    "glb": "d44519a224",
-   "kind": "food-fruit-banana",
+   "kind": "food-produce-fruit-banana",
    "at": 3
   },
   "food-pack-2/beetroot": {
    "glb": "3ade4b99e7",
-   "kind": "food-vegetable-root",
+   "kind": "food-produce-vegetable-root",
    "at": 0
   },
   "food-pack-2/bell-pepper-green": {
    "glb": "6f20b33d64",
-   "kind": "food-vegetable-pepper",
+   "kind": "food-produce-vegetable-pepper",
    "at": 0
   },
   "food-pack-2/bell-pepper-red": {
    "glb": "28868c8f54",
-   "kind": "food-vegetable-pepper",
+   "kind": "food-produce-vegetable-pepper",
    "at": 1
   },
   "food-pack-2/bell-pepper-yellow": {
    "glb": "5ecb1b9e86",
-   "kind": "food-vegetable-pepper",
+   "kind": "food-produce-vegetable-pepper",
    "at": 2
   },
   "food-pack-2/blackberry": {
    "glb": "ea4da49265",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 2
   },
   "food-pack-2/bread": {
@@ -7369,7 +7369,7 @@
   },
   "food-pack-2/broccoli": {
    "glb": "b18cba1b7e",
-   "kind": "food-vegetable-broccoli",
+   "kind": "food-produce-vegetable-broccoli",
    "at": 0
   },
   "food-pack-2/bun": {
@@ -7449,7 +7449,7 @@
   },
   "food-pack-2/carrot": {
    "glb": "7827bc27e5",
-   "kind": "food-vegetable-root-carrot",
+   "kind": "food-produce-vegetable-root-carrot",
    "at": 0
   },
   "food-pack-2/cheese-block": {
@@ -7469,12 +7469,12 @@
   },
   "food-pack-2/cherries": {
    "glb": "f8922c9770",
-   "kind": "food-fruit-cherry",
+   "kind": "food-produce-fruit-cherry",
    "at": 0
   },
   "food-pack-2/cherry": {
    "glb": "7d974d805e",
-   "kind": "food-fruit-cherry",
+   "kind": "food-produce-fruit-cherry",
    "at": 1
   },
   "food-pack-2/chicken": {
@@ -7489,12 +7489,12 @@
   },
   "food-pack-2/chili-green": {
    "glb": "7d95e54619",
-   "kind": "food-vegetable-pepper",
+   "kind": "food-produce-vegetable-pepper",
    "at": 3
   },
   "food-pack-2/chili-red": {
    "glb": "e5336e47ae",
-   "kind": "food-vegetable-pepper",
+   "kind": "food-produce-vegetable-pepper",
    "at": 4
   },
   "food-pack-2/cinnamon-roll": {
@@ -7504,32 +7504,32 @@
   },
   "food-pack-2/coconut": {
    "glb": "740c49caae",
-   "kind": "food-fruit-coconut",
+   "kind": "food-produce-fruit-coconut",
    "at": 0
   },
   "food-pack-2/coconut-drink": {
    "glb": "c3b06045f0",
-   "kind": "food-fruit-coconut",
+   "kind": "food-produce-fruit-coconut",
    "at": 1
   },
   "food-pack-2/coconut-green": {
    "glb": "ef4878be39",
-   "kind": "food-fruit-coconut",
+   "kind": "food-produce-fruit-coconut",
    "at": 2
   },
   "food-pack-2/coconut-green-drink": {
    "glb": "1695fc552a",
-   "kind": "food-fruit-coconut",
+   "kind": "food-produce-fruit-coconut",
    "at": 3
   },
   "food-pack-2/coconut-half-a": {
    "glb": "b059e86de4",
-   "kind": "food-fruit-coconut",
+   "kind": "food-produce-fruit-coconut",
    "at": 4
   },
   "food-pack-2/coconut-half-b": {
    "glb": "7710af4c6b",
-   "kind": "food-fruit-coconut",
+   "kind": "food-produce-fruit-coconut",
    "at": 5
   },
   "food-pack-2/cookie": {
@@ -7564,12 +7564,12 @@
   },
   "food-pack-2/corn": {
    "glb": "152724fe64",
-   "kind": "food-vegetable-corn",
+   "kind": "food-produce-vegetable-corn",
    "at": 0
   },
   "food-pack-2/courgette": {
    "glb": "836d5a0631",
-   "kind": "food-vegetable",
+   "kind": "food-produce-vegetable",
    "at": 1
   },
   "food-pack-2/croissant": {
@@ -7584,7 +7584,7 @@
   },
   "food-pack-2/cucumber": {
    "glb": "09f94cf345",
-   "kind": "food-vegetable",
+   "kind": "food-produce-vegetable",
    "at": 2
   },
   "food-pack-2/donut": {
@@ -7679,12 +7679,12 @@
   },
   "food-pack-2/eggplant": {
    "glb": "07c493165b",
-   "kind": "food-vegetable-eggplant",
+   "kind": "food-produce-vegetable-eggplant",
    "at": 0
   },
   "food-pack-2/garlic": {
    "glb": "0e977e42da",
-   "kind": "food-vegetable",
+   "kind": "food-produce-vegetable",
    "at": 3
   },
   "food-pack-2/icecream-chocolate": {
@@ -7714,32 +7714,32 @@
   },
   "food-pack-2/kiwi": {
    "glb": "1e43eefa3b",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 3
   },
   "food-pack-2/lemon": {
    "glb": "d5f27b268c",
-   "kind": "food-fruit-lemon",
+   "kind": "food-produce-fruit-lemon",
    "at": 0
   },
   "food-pack-2/lemon-leaf": {
    "glb": "29afde0b26",
-   "kind": "food-fruit-lemon",
+   "kind": "food-produce-fruit-lemon",
    "at": 1
   },
   "food-pack-2/lemon-leaves": {
    "glb": "c9c6bea5b0",
-   "kind": "food-fruit-lemon",
+   "kind": "food-produce-fruit-lemon",
    "at": 2
   },
   "food-pack-2/mango": {
    "glb": "2078964e90",
-   "kind": "food-fruit-mango",
+   "kind": "food-produce-fruit-mango",
    "at": 0
   },
   "food-pack-2/mango-leaf": {
    "glb": "6393fa5a4e",
-   "kind": "food-fruit-mango",
+   "kind": "food-produce-fruit-mango",
    "at": 1
   },
   "food-pack-2/meat-chunk": {
@@ -7749,12 +7749,12 @@
   },
   "food-pack-2/melon": {
    "glb": "d0ad405300",
-   "kind": "food-fruit-melon",
+   "kind": "food-produce-fruit-melon",
    "at": 0
   },
   "food-pack-2/melon-yellow": {
    "glb": "0feeb520ea",
-   "kind": "food-fruit-melon",
+   "kind": "food-produce-fruit-melon",
    "at": 1
   },
   "food-pack-2/milk-carton": {
@@ -7814,17 +7814,17 @@
   },
   "food-pack-2/onion-red": {
    "glb": "1cb06662d6",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 1
   },
   "food-pack-2/orange": {
    "glb": "21f3cc55d5",
-   "kind": "food-fruit-orange",
+   "kind": "food-produce-fruit-orange",
    "at": 0
   },
   "food-pack-2/orange-leaf": {
    "glb": "61e61a5d88",
-   "kind": "food-fruit-orange",
+   "kind": "food-produce-fruit-orange",
    "at": 1
   },
   "food-pack-2/pancake": {
@@ -7854,32 +7854,32 @@
   },
   "food-pack-2/peach": {
    "glb": "8aa33c9338",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 4
   },
   "food-pack-2/peach-half-a": {
    "glb": "3e8c629572",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 5
   },
   "food-pack-2/peach-half-b": {
    "glb": "4cffb4fabc",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 6
   },
   "food-pack-2/peach-leaf": {
    "glb": "a6be0f7008",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 7
   },
   "food-pack-2/pear": {
    "glb": "e2e7ad6dc0",
-   "kind": "food-fruit-pear",
+   "kind": "food-produce-fruit-pear",
    "at": 0
   },
   "food-pack-2/pear-leaf": {
    "glb": "c4684a7978",
-   "kind": "food-fruit-pear",
+   "kind": "food-produce-fruit-pear",
    "at": 1
   },
   "food-pack-2/pie-a-blue": {
@@ -7909,7 +7909,7 @@
   },
   "food-pack-2/pineapple": {
    "glb": "24e8900251",
-   "kind": "food-fruit-pineapple",
+   "kind": "food-produce-fruit-pineapple",
    "at": 0
   },
   "food-pack-2/pizza": {
@@ -7934,32 +7934,32 @@
   },
   "food-pack-2/potato": {
    "glb": "4291bc8c53",
-   "kind": "food-vegetable-potato",
+   "kind": "food-produce-vegetable-potato",
    "at": 0
   },
   "food-pack-2/prickly-pear": {
    "glb": "53efeaa6a6",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 8
   },
   "food-pack-2/pumpkin": {
    "glb": "459cc3ba16",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 6
   },
   "food-pack-2/radish-red": {
    "glb": "a6cf63b494",
-   "kind": "food-vegetable-root",
+   "kind": "food-produce-vegetable-root",
    "at": 1
   },
   "food-pack-2/radish-white": {
    "glb": "4a1b0988ba",
-   "kind": "food-vegetable-root",
+   "kind": "food-produce-vegetable-root",
    "at": 2
   },
   "food-pack-2/raspberry": {
    "glb": "4750b6b4d9",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 9
   },
   "food-pack-2/rib": {
@@ -7974,7 +7974,7 @@
   },
   "food-pack-2/salmon": {
    "glb": "c169641f74",
-   "kind": "food-fish-fillet",
+   "kind": "food-seafood-fish-fillet",
    "at": 0
   },
   "food-pack-2/sandwich": {
@@ -7999,17 +7999,17 @@
   },
   "food-pack-2/spring-onion": {
    "glb": "a567390e48",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 2
   },
   "food-pack-2/squash": {
    "glb": "7baf22a284",
-   "kind": "food-vegetable",
+   "kind": "food-produce-vegetable",
    "at": 4
   },
   "food-pack-2/strawberry": {
    "glb": "82a0658da9",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 10
   },
   "food-pack-2/t-bone": {
@@ -8034,7 +8034,7 @@
   },
   "food-pack-2/tomato": {
    "glb": "997e431282",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 0
   },
   "food-pack-2/waffle": {
@@ -8049,7 +8049,7 @@
   },
   "food-pack-2/watermelon": {
    "glb": "6f1a7413aa",
-   "kind": "food-fruit-melon",
+   "kind": "food-produce-fruit-melon",
    "at": 2
   },
   "food-pack-2/yogurt-azure": {
@@ -8069,7 +8069,7 @@
   },
   "food-pack/apple": {
    "glb": "afb5fc0388",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 5
   },
   "food-pack/burger": {
@@ -8134,27 +8134,27 @@
   },
   "food-pack/onion": {
    "glb": "bfd351e6a5",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 3
   },
   "food-pack/onion-white": {
    "glb": "de6700f8fb",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 4
   },
   "food-pack/orange": {
    "glb": "d62cf04ac1",
-   "kind": "food-fruit-orange",
+   "kind": "food-produce-fruit-orange",
    "at": 2
   },
   "food-pack/pear": {
    "glb": "e3f6769fc7",
-   "kind": "food-fruit-pear",
+   "kind": "food-produce-fruit-pear",
    "at": 2
   },
   "food-pack/pineapple": {
    "glb": "b884540581",
-   "kind": "food-fruit-pineapple",
+   "kind": "food-produce-fruit-pineapple",
    "at": 1
   },
   "food-pack/sausage": {
@@ -8169,7 +8169,7 @@
   },
   "food-pack/tomato": {
    "glb": "73331093fb",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 1
   },
   "fs-house/bar-corner-inner": {
@@ -8314,7 +8314,7 @@
   },
   "fs-house/fireplace": {
    "glb": "f862e2cdb7",
-   "kind": "buildpart-fireplace",
+   "kind": "buildpart-fixed-fireplace",
    "at": 1
   },
   "fs-house/fireplace-chimney": {
@@ -8599,42 +8599,42 @@
   },
   "fs-temple/flag-a": {
    "glb": "3e60e42d56",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 0
   },
   "fs-temple/flag-b": {
    "glb": "d0efb3a8ce",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 1
   },
   "fs-temple/flag-c": {
    "glb": "b58459f115",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 2
   },
   "fs-temple/flag-eclipse": {
    "glb": "a0d35919fd",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 3
   },
   "fs-temple/flag-moon": {
    "glb": "d91077ab65",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 4
   },
   "fs-temple/flag-stars": {
    "glb": "70a5031e04",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 5
   },
   "fs-temple/flag-sun": {
    "glb": "e705328679",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 6
   },
   "fs-temple/floor-bridge-ramp": {
    "glb": "9fe08d97ad",
-   "kind": "infra-ramp",
+   "kind": "infra-route-ramp",
    "at": 0
   },
   "fs-temple/pillar-large-arch": {
@@ -8689,12 +8689,12 @@
   },
   "fs-temple/prop-flag-stand-extension": {
    "glb": "0a40f0828b",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 7
   },
   "fs-temple/prop-flag-stand-top": {
    "glb": "bb565d98a6",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 8
   },
   "fs-temple/puzzle-closed-conduit-control-connector": {
@@ -9439,7 +9439,7 @@
   },
   "fs-terrain/beach-prop-coconut": {
    "glb": "f1766f1a2b",
-   "kind": "food-fruit-coconut",
+   "kind": "food-produce-fruit-coconut",
    "at": 6
   },
   "fs-terrain/beach-prop-docks-corner": {
@@ -9504,7 +9504,7 @@
   },
   "fs-terrain/cave-prop-entrance": {
    "glb": "da3180ef05",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 0
   },
   "fs-terrain/cave-prop-hanging-lamp": {
@@ -9529,7 +9529,7 @@
   },
   "fs-terrain/cave-prop-railway-bumpstop": {
    "glb": "85d6f72844",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 0
   },
   "fs-terrain/hilly-prop-branch-a": {
@@ -10054,7 +10054,7 @@
   },
   "fs-town/ladder-a": {
    "glb": "f439052e87",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 1
   },
   "fs-town/lamp-street": {
@@ -10494,27 +10494,27 @@
   },
   "fs-town/well-a": {
    "glb": "5b10ff5a77",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 1
   },
   "fs-town/well-base-cobblestone": {
    "glb": "1ed86391fb",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 2
   },
   "fs-town/well-base-dirt": {
    "glb": "058f32fd68",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 3
   },
   "fs-town/well-base-grass": {
    "glb": "07cdc6f703",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 4
   },
   "fs-town/well-inside": {
    "glb": "deb5230935",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 5
   },
   "fs-town/windmill-blades": {
@@ -10774,7 +10774,7 @@
   },
   "household/fruit-bowl": {
    "glb": "b9dac6f8aa",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 11
   },
   "household/frying-pan": {
@@ -10824,7 +10824,7 @@
   },
   "household/jack-o-lantern": {
    "glb": "4060db1b13",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 7
   },
   "household/mailbox": {
@@ -10909,7 +10909,7 @@
   },
   "household/stepladder": {
    "glb": "2f636dcea4",
-   "kind": "infra-ladder-steel",
+   "kind": "infra-route-ladder-steel",
    "at": 0
   },
   "household/stool": {
@@ -11399,17 +11399,17 @@
   },
   "isa-bakery/dough-ball": {
    "glb": "47e5952400",
-   "kind": "food-grain",
+   "kind": "food-baked-grain",
    "at": 0
   },
   "isa-bakery/dough-rolled-a": {
    "glb": "c77843cd0c",
-   "kind": "food-grain",
+   "kind": "food-baked-grain",
    "at": 1
   },
   "isa-bakery/dough-rolled-b": {
    "glb": "47bea9e77f",
-   "kind": "food-grain",
+   "kind": "food-baked-grain",
    "at": 2
   },
   "isa-bakery/egg-camel": {
@@ -11439,12 +11439,12 @@
   },
   "isa-bakery/flour-sack": {
    "glb": "28ca900fc7",
-   "kind": "food-grain",
+   "kind": "food-baked-grain",
    "at": 3
   },
   "isa-bakery/flour-sack-open": {
    "glb": "7d182793d0",
-   "kind": "food-grain",
+   "kind": "food-baked-grain",
    "at": 4
   },
   "isa-bakery/macaron-pink": {
@@ -12484,7 +12484,7 @@
   },
   "isa-park/fountain": {
    "glb": "a1e387c1b7",
-   "kind": "decor-fountain",
+   "kind": "decor-monument-fountain",
    "at": 0
   },
   "isa-park/grass-a": {
@@ -12534,17 +12534,17 @@
   },
   "isa-picnic/apple": {
    "glb": "d44e7830f4",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 6
   },
   "isa-picnic/apple-cut": {
    "glb": "9d546c5a50",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 7
   },
   "isa-picnic/apple-piece": {
    "glb": "30819caa80",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 8
   },
   "isa-picnic/basket-round": {
@@ -12599,7 +12599,7 @@
   },
   "isa-picnic/grapes": {
    "glb": "409985f5ae",
-   "kind": "food-fruit-grape",
+   "kind": "food-produce-fruit-grape",
    "at": 1
   },
   "isa-picnic/grapes-bowl": {
@@ -13119,17 +13119,17 @@
   },
   "isa-playground/sandcastle-a": {
    "glb": "ecefb3f186",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 0
   },
   "isa-playground/sandcastle-b": {
    "glb": "f8dc855367",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 1
   },
   "isa-playground/sandcastle-c": {
    "glb": "f63c4aee6f",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 2
   },
   "isa-playground/seesaw-large": {
@@ -13614,12 +13614,12 @@
   },
   "kay-builder/bridge": {
    "glb": "2b67e2bb53",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 2
   },
   "kay-builder/bridge-roofed": {
    "glb": "8ef4c16cbd",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 3
   },
   "kay-builder/castle": {
@@ -13759,12 +13759,12 @@
   },
   "kay-builder/well": {
    "glb": "307b5540f5",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 6
   },
   "kay-builder/well-anim": {
    "glb": "58af9f3fed",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 7
   },
   "kay-city/bench": {
@@ -13904,37 +13904,37 @@
   },
   "kay-city/pavement": {
    "glb": "fa0fc309b5",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 0
   },
   "kay-city/road-corner": {
    "glb": "d2755ccda4",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 1
   },
   "kay-city/road-corner-curved": {
    "glb": "3e1e48101e",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 2
   },
   "kay-city/road-junction": {
    "glb": "9e37b8e281",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 3
   },
   "kay-city/road-straight": {
    "glb": "1c69ad6f30",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 4
   },
   "kay-city/road-straight-crossing": {
    "glb": "17dc2fd566",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 5
   },
   "kay-city/road-tsplit": {
    "glb": "0b6b55d1df",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 6
   },
   "kay-city/street-light": {
@@ -15699,17 +15699,17 @@
   },
   "kay-food/food-ingredient-carrot": {
    "glb": "9beebda0f9",
-   "kind": "food-vegetable-root-carrot",
+   "kind": "food-produce-vegetable-root-carrot",
    "at": 1
   },
   "kay-food/food-ingredient-carrot-chopped": {
    "glb": "14014b99eb",
-   "kind": "food-vegetable-root-carrot",
+   "kind": "food-produce-vegetable-root-carrot",
    "at": 2
   },
   "kay-food/food-ingredient-carrot-pieces": {
    "glb": "6a6191edc8",
-   "kind": "food-vegetable-root-carrot",
+   "kind": "food-produce-vegetable-root-carrot",
    "at": 3
   },
   "kay-food/food-ingredient-cheese": {
@@ -15729,27 +15729,27 @@
   },
   "kay-food/food-ingredient-lettuce": {
    "glb": "8ed87ea03d",
-   "kind": "food-vegetable-leafy",
+   "kind": "food-produce-vegetable-leafy",
    "at": 1
   },
   "kay-food/food-ingredient-lettuce-chopped": {
    "glb": "42eeafd57c",
-   "kind": "food-vegetable-leafy",
+   "kind": "food-produce-vegetable-leafy",
    "at": 2
   },
   "kay-food/food-ingredient-onion": {
    "glb": "52055b6c42",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 5
   },
   "kay-food/food-ingredient-onion-chopped": {
    "glb": "235a8eb3d5",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 6
   },
   "kay-food/food-ingredient-onion-rings": {
    "glb": "4ae0d3acb5",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 7
   },
   "kay-food/food-ingredient-patty": {
@@ -15759,12 +15759,12 @@
   },
   "kay-food/food-ingredient-potato": {
    "glb": "88b115a958",
-   "kind": "food-vegetable-potato",
+   "kind": "food-produce-vegetable-potato",
    "at": 1
   },
   "kay-food/food-ingredient-potato-chopped": {
    "glb": "ad8117f48b",
-   "kind": "food-vegetable-potato",
+   "kind": "food-produce-vegetable-potato",
    "at": 2
   },
   "kay-food/food-ingredient-steak": {
@@ -15774,22 +15774,22 @@
   },
   "kay-food/food-ingredient-tomato": {
    "glb": "d7ca9e4735",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 2
   },
   "kay-food/food-ingredient-tomato-slice": {
    "glb": "9583425adb",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 3
   },
   "kay-food/food-ingredient-tomato-slices": {
    "glb": "e3bdaaebe5",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 4
   },
   "kay-food/food-ingredient-veggie-patty": {
    "glb": "70703b2a2c",
-   "kind": "food-vegetable",
+   "kind": "food-produce-vegetable",
    "at": 5
   },
   "kay-food/food-stew": {
@@ -16869,32 +16869,32 @@
   },
   "kay-hallow/grave-a": {
    "glb": "9990d1aa75",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 3
   },
   "kay-hallow/grave-a-destroyed": {
    "glb": "a3aad11845",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 4
   },
   "kay-hallow/grave-b": {
    "glb": "91b259ac3b",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 5
   },
   "kay-hallow/gravemarker-a": {
    "glb": "165777c27d",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 6
   },
   "kay-hallow/gravemarker-b": {
    "glb": "2fee11716a",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 7
   },
   "kay-hallow/gravestone": {
    "glb": "bbbcfcc719",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 8
   },
   "kay-hallow/lantern-hanging": {
@@ -16909,22 +16909,22 @@
   },
   "kay-hallow/path-a": {
    "glb": "3a021d900d",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 6
   },
   "kay-hallow/path-b": {
    "glb": "13c2189742",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 7
   },
   "kay-hallow/path-c": {
    "glb": "4249b13bf7",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 8
   },
   "kay-hallow/path-d": {
    "glb": "c2370562cb",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 9
   },
   "kay-hallow/pillar": {
@@ -16934,7 +16934,7 @@
   },
   "kay-hallow/plaque": {
    "glb": "4c8e54f55c",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 9
   },
   "kay-hallow/plaque-candles": {
@@ -16969,17 +16969,17 @@
   },
   "kay-hallow/pumpkin-orange": {
    "glb": "f246a71459",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 8
   },
   "kay-hallow/pumpkin-orange-jackolantern": {
    "glb": "a7fbac36be",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 9
   },
   "kay-hallow/pumpkin-orange-small": {
    "glb": "6c1bf72e35",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 10
   },
   "kay-hallow/ribcage": {
@@ -16989,7 +16989,7 @@
   },
   "kay-hallow/shrine": {
    "glb": "4c871a5853",
-   "kind": "decor-altar",
+   "kind": "decor-monument-altar",
    "at": 1
   },
   "kay-hallow/shrine-candles": {
@@ -17069,7 +17069,7 @@
   },
   "kay-hexagon/bridge-a": {
    "glb": "7b38ec5d41",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 4
   },
   "kay-hexagon/bucket": {
@@ -17249,7 +17249,7 @@
   },
   "kay-hexagon/ladder": {
    "glb": "936d4bd63e",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 2
   },
   "kay-hexagon/lumbermill": {
@@ -17474,7 +17474,7 @@
   },
   "kay-hexagon/well-anim": {
    "glb": "3564293843",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 8
   },
   "kay-hexagon/wheelbarrow": {
@@ -17749,7 +17749,7 @@
   },
   "kay-minigame/barrier-ladder": {
    "glb": "6c0d67e942",
-   "kind": "infra-ladder-steel",
+   "kind": "infra-route-ladder-steel",
    "at": 1
   },
   "kay-minigame/barrier-large": {
@@ -18279,7 +18279,7 @@
   },
   "kay-platformer/cone": {
    "glb": "1773b7cee6",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 1
   },
   "kay-platformer/crate": {
@@ -19434,32 +19434,32 @@
   },
   "kay-space/tunnel-diagonal-long-a": {
    "glb": "69892d5479",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 1
   },
   "kay-space/tunnel-diagonal-long-b": {
    "glb": "6032099d97",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 2
   },
   "kay-space/tunnel-diagonal-short-a": {
    "glb": "c7c619c109",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 3
   },
   "kay-space/tunnel-diagonal-short-b": {
    "glb": "dba012da90",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 4
   },
   "kay-space/tunnel-straight-a": {
    "glb": "29bf0319b6",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 5
   },
   "kay-space/tunnel-straight-b": {
    "glb": "cd8d199a93",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 6
   },
   "kay-space/windturbine-low": {
@@ -19579,7 +19579,7 @@
   },
   "kay-spook/gravestone": {
    "glb": "48b3367355",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 10
   },
   "kay-spook/jack": {
@@ -19589,12 +19589,12 @@
   },
   "kay-spook/jackolantern-large": {
    "glb": "58bcb84f1e",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 11
   },
   "kay-spook/jackolantern-small": {
    "glb": "bf25488d6c",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 12
   },
   "kay-spook/lamp-post": {
@@ -19614,22 +19614,22 @@
   },
   "kay-spook/path-cobbled": {
    "glb": "0ce425e8e9",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 10
   },
   "kay-spook/pumpkin-large": {
    "glb": "6defaf1238",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 13
   },
   "kay-spook/pumpkin-small": {
    "glb": "4812a08686",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 14
   },
   "kay-spook/shrine": {
    "glb": "a2f549a080",
-   "kind": "decor-altar",
+   "kind": "decor-monument-altar",
    "at": 2
   },
   "kay-spook/tree-dead-a": {
@@ -20119,7 +20119,7 @@
   },
   "ken-arena/banner": {
    "glb": "f4e3278bbb",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 9
   },
   "ken-arena/block": {
@@ -20169,7 +20169,7 @@
   },
   "ken-arena/statue": {
    "glb": "e7c08a8022",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 3
   },
   "ken-arena/tree": {
@@ -20519,12 +20519,12 @@
   },
   "ken-car/traffic-cone": {
    "glb": "249ecfed4e",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 2
   },
   "ken-car/traffic-cone-flat": {
    "glb": "7b4ed8373c",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 3
   },
   "ken-car/truck": {
@@ -20584,17 +20584,17 @@
   },
   "ken-castle/bridge-draw": {
    "glb": "aef3bee266",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 0
   },
   "ken-castle/bridge-straight": {
    "glb": "1d6cc937ff",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 1
   },
   "ken-castle/bridge-straight-pillar": {
    "glb": "0e87a3b45c",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 2
   },
   "ken-castle/door": {
@@ -20609,12 +20609,12 @@
   },
   "ken-castle/flag-banner-long": {
    "glb": "02e8e7b527",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 10
   },
   "ken-castle/flag-banner-short": {
    "glb": "2fcf686255",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 11
   },
   "ken-castle/flag-pennant": {
@@ -20769,7 +20769,7 @@
   },
   "ken-cave/ladder": {
    "glb": "5ef86e62a4",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 3
   },
   "ken-cave/template-floor-layer": {
@@ -21134,7 +21134,7 @@
   },
   "ken-factory/cone": {
    "glb": "38add1aba0",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 4
   },
   "ken-factory/conveyor": {
@@ -21584,12 +21584,12 @@
   },
   "ken-food/apple": {
    "glb": "83fe1be3ef",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 9
   },
   "ken-food/apple-half": {
    "glb": "bd93a8377d",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 10
   },
   "ken-food/bag": {
@@ -21609,7 +21609,7 @@
   },
   "ken-food/banana": {
    "glb": "89dac0b460",
-   "kind": "food-fruit-banana",
+   "kind": "food-produce-fruit-banana",
    "at": 4
   },
   "ken-food/barrel": {
@@ -21639,7 +21639,7 @@
   },
   "ken-food/broccoli": {
    "glb": "0fe53b856b",
-   "kind": "food-vegetable-broccoli",
+   "kind": "food-produce-vegetable-broccoli",
    "at": 1
   },
   "ken-food/burger": {
@@ -21654,7 +21654,7 @@
   },
   "ken-food/cabbage": {
    "glb": "f3b3822b95",
-   "kind": "food-vegetable-leafy",
+   "kind": "food-produce-vegetable-leafy",
    "at": 3
   },
   "ken-food/cake-birthday": {
@@ -21689,12 +21689,12 @@
   },
   "ken-food/capsicum": {
    "glb": "2be795d444",
-   "kind": "food-vegetable-pepper",
+   "kind": "food-produce-vegetable-pepper",
    "at": 5
   },
   "ken-food/carrot": {
    "glb": "139257440a",
-   "kind": "food-vegetable-root-carrot",
+   "kind": "food-produce-vegetable-root-carrot",
    "at": 4
   },
   "ken-food/carton": {
@@ -21709,7 +21709,7 @@
   },
   "ken-food/cauliflower": {
    "glb": "225d45e678",
-   "kind": "food-vegetable-leafy",
+   "kind": "food-produce-vegetable-leafy",
    "at": 4
   },
   "ken-food/cheese-cut": {
@@ -21724,7 +21724,7 @@
   },
   "ken-food/cherries": {
    "glb": "825149f606",
-   "kind": "food-fruit-cherry",
+   "kind": "food-produce-fruit-cherry",
    "at": 2
   },
   "ken-food/chinese": {
@@ -21754,7 +21754,7 @@
   },
   "ken-food/coconut-half": {
    "glb": "9b82c95584",
-   "kind": "food-fruit-coconut",
+   "kind": "food-produce-fruit-coconut",
    "at": 7
   },
   "ken-food/cookie-chocolate": {
@@ -21774,7 +21774,7 @@
   },
   "ken-food/corn": {
    "glb": "a2482c3751",
-   "kind": "food-vegetable-corn",
+   "kind": "food-produce-vegetable-corn",
    "at": 1
   },
   "ken-food/corn-dog": {
@@ -21824,7 +21824,7 @@
   },
   "ken-food/eggplant": {
    "glb": "44c6cfd651",
-   "kind": "food-vegetable-eggplant",
+   "kind": "food-produce-vegetable-eggplant",
    "at": 1
   },
   "ken-food/fish": {
@@ -21864,7 +21864,7 @@
   },
   "ken-food/grapes": {
    "glb": "88a8150079",
-   "kind": "food-fruit-grape",
+   "kind": "food-produce-fruit-grape",
    "at": 2
   },
   "ken-food/ham": {
@@ -21914,17 +21914,17 @@
   },
   "ken-food/leek": {
    "glb": "e2361a7f0b",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 8
   },
   "ken-food/lemon": {
    "glb": "c9e5be6738",
-   "kind": "food-fruit-lemon",
+   "kind": "food-produce-fruit-lemon",
    "at": 3
   },
   "ken-food/lemon-half": {
    "glb": "947011877a",
-   "kind": "food-fruit-lemon",
+   "kind": "food-produce-fruit-lemon",
    "at": 4
   },
   "ken-food/loaf": {
@@ -21974,17 +21974,17 @@
   },
   "ken-food/onion": {
    "glb": "cee62d08c6",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 9
   },
   "ken-food/onion-half": {
    "glb": "99cc98df3d",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 10
   },
   "ken-food/orange": {
    "glb": "3b5ca71cee",
-   "kind": "food-fruit-orange",
+   "kind": "food-produce-fruit-orange",
    "at": 3
   },
   "ken-food/pan": {
@@ -22014,17 +22014,17 @@
   },
   "ken-food/pear": {
    "glb": "51a741002b",
-   "kind": "food-fruit-pear",
+   "kind": "food-produce-fruit-pear",
    "at": 3
   },
   "ken-food/pear-half": {
    "glb": "451674048c",
-   "kind": "food-fruit-pear",
+   "kind": "food-produce-fruit-pear",
    "at": 4
   },
   "ken-food/pepper": {
    "glb": "21dc13ead2",
-   "kind": "food-vegetable-pepper",
+   "kind": "food-produce-vegetable-pepper",
    "at": 6
   },
   "ken-food/pepper-mill": {
@@ -22039,7 +22039,7 @@
   },
   "ken-food/pineapple": {
    "glb": "fd3c4013ee",
-   "kind": "food-fruit-pineapple",
+   "kind": "food-produce-fruit-pineapple",
    "at": 2
   },
   "ken-food/pizza": {
@@ -22074,17 +22074,17 @@
   },
   "ken-food/pumpkin": {
    "glb": "70c1e86e77",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 15
   },
   "ken-food/pumpkin-basic": {
    "glb": "d3fa5ca68b",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 16
   },
   "ken-food/radish": {
    "glb": "69f5c102d5",
-   "kind": "food-vegetable-root",
+   "kind": "food-produce-vegetable-root",
    "at": 3
   },
   "ken-food/rice-ball": {
@@ -22174,12 +22174,12 @@
   },
   "ken-food/tomato": {
    "glb": "d9a8ba35c7",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 5
   },
   "ken-food/tomato-slice": {
    "glb": "53ff7a92b8",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 6
   },
   "ken-food/turkey": {
@@ -22194,7 +22194,7 @@
   },
   "ken-food/watermelon": {
    "glb": "d5057a733e",
-   "kind": "food-fruit-melon",
+   "kind": "food-produce-fruit-melon",
    "at": 3
   },
   "ken-food/whisk": {
@@ -22209,7 +22209,7 @@
   },
   "ken-forest-mini/bridge": {
    "glb": "814d196782",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 3
   },
   "ken-forest-mini/building-roof": {
@@ -22234,7 +22234,7 @@
   },
   "ken-forest-mini/ladder": {
    "glb": "e2b3733e56",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 4
   },
   "ken-forest-mini/patch-dirt": {
@@ -22904,12 +22904,12 @@
   },
   "ken-grave/altar-stone": {
    "glb": "56ee417858",
-   "kind": "decor-altar",
+   "kind": "decor-monument-altar",
    "at": 3
   },
   "ken-grave/altar-wood": {
    "glb": "f0d6c59475",
-   "kind": "decor-altar",
+   "kind": "decor-monument-altar",
    "at": 4
   },
   "ken-grave/bench": {
@@ -22969,17 +22969,17 @@
   },
   "ken-grave/cross": {
    "glb": "880700a075",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 11
   },
   "ken-grave/cross-column": {
    "glb": "a90431a8f1",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 12
   },
   "ken-grave/cross-wood": {
    "glb": "6fe2946806",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 13
   },
   "ken-grave/crypt": {
@@ -23064,57 +23064,57 @@
   },
   "ken-grave/grave": {
    "glb": "12c312f180",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 14
   },
   "ken-grave/grave-border": {
    "glb": "610dd59b9c",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 15
   },
   "ken-grave/gravestone-bevel": {
    "glb": "008a35da17",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 16
   },
   "ken-grave/gravestone-broken": {
    "glb": "6c1127379f",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 17
   },
   "ken-grave/gravestone-cross": {
    "glb": "67e957359d",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 18
   },
   "ken-grave/gravestone-cross-large": {
    "glb": "da604f03c1",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 19
   },
   "ken-grave/gravestone-debris": {
    "glb": "8d89e7474a",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 20
   },
   "ken-grave/gravestone-decorative": {
    "glb": "9ec83d285b",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 21
   },
   "ken-grave/gravestone-roof": {
    "glb": "f616d67e7f",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 22
   },
   "ken-grave/gravestone-round": {
    "glb": "79511bb265",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 23
   },
   "ken-grave/gravestone-wide": {
    "glb": "60077aae87",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 24
   },
   "ken-grave/iron-fence": {
@@ -23174,7 +23174,7 @@
   },
   "ken-grave/pillar-obelisk": {
    "glb": "474cb75682",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 25
   },
   "ken-grave/pillar-small": {
@@ -23189,27 +23189,27 @@
   },
   "ken-grave/pumpkin": {
    "glb": "204c7a1716",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 17
   },
   "ken-grave/pumpkin-carved": {
    "glb": "ccb422883e",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 18
   },
   "ken-grave/pumpkin-tall": {
    "glb": "9f9c9fbf3f",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 19
   },
   "ken-grave/pumpkin-tall-carved": {
    "glb": "088eefc3e9",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 20
   },
   "ken-grave/road": {
    "glb": "a39dd51423",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 11
   },
   "ken-grave/rocks": {
@@ -23719,7 +23719,7 @@
   },
   "ken-market/display-fruit": {
    "glb": "51e1c85f36",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 11
   },
   "ken-market/display-small": {
@@ -23819,7 +23819,7 @@
   },
   "ken-mini-dun/banner": {
    "glb": "9f2b2c2868",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 12
   },
   "ken-mini-dun/barrel": {
@@ -23989,82 +23989,82 @@
   },
   "ken-nature/bridge-stone": {
    "glb": "8981adc6ca",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 4
   },
   "ken-nature/bridge-stone-center": {
    "glb": "ea9c5c3464",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 5
   },
   "ken-nature/bridge-stone-center-round": {
    "glb": "97b1d6c9ff",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 6
   },
   "ken-nature/bridge-stone-narrow": {
    "glb": "fef0d76bea",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 7
   },
   "ken-nature/bridge-stone-round": {
    "glb": "1270e590e7",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 8
   },
   "ken-nature/bridge-stone-round-narrow": {
    "glb": "df401d5ffc",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 9
   },
   "ken-nature/bridge-stone-side": {
    "glb": "15e795c523",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 10
   },
   "ken-nature/bridge-stone-side-round": {
    "glb": "a66f5f141e",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 11
   },
   "ken-nature/bridge-wood": {
    "glb": "5b05070c19",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 12
   },
   "ken-nature/bridge-wood-center": {
    "glb": "e517f687f5",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 13
   },
   "ken-nature/bridge-wood-center-round": {
    "glb": "f70fad4aba",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 14
   },
   "ken-nature/bridge-wood-narrow": {
    "glb": "15b960d07c",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 15
   },
   "ken-nature/bridge-wood-round": {
    "glb": "6e5f9fd837",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 16
   },
   "ken-nature/bridge-wood-round-narrow": {
    "glb": "5712d72ed7",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 17
   },
   "ken-nature/bridge-wood-side": {
    "glb": "7f1f1535de",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 18
   },
   "ken-nature/bridge-wood-side-round": {
    "glb": "1aeab024ce",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 19
   },
   "ken-nature/canoe": {
@@ -24074,7 +24074,7 @@
   },
   "ken-nature/carrot": {
    "glb": "5dc8c97198",
-   "kind": "food-vegetable-root-carrot",
+   "kind": "food-produce-vegetable-root-carrot",
    "at": 5
   },
   "ken-nature/corn": {
@@ -24169,37 +24169,37 @@
   },
   "ken-nature/path-stone": {
    "glb": "3179945ecf",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 12
   },
   "ken-nature/path-stone-circle": {
    "glb": "4e84796257",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 13
   },
   "ken-nature/path-stone-corner": {
    "glb": "5fbd36bc70",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 14
   },
   "ken-nature/path-stone-end": {
    "glb": "4ed1e502a9",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 15
   },
   "ken-nature/path-wood": {
    "glb": "8870b9a6f7",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 16
   },
   "ken-nature/path-wood-corner": {
    "glb": "96d06c1d69",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 17
   },
   "ken-nature/path-wood-end": {
    "glb": "06632d1f67",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 18
   },
   "ken-nature/platform-grass": {
@@ -24229,17 +24229,17 @@
   },
   "ken-nature/statue-head": {
    "glb": "e417c2583e",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 4
   },
   "ken-nature/statue-obelisk": {
    "glb": "e555303a35",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 5
   },
   "ken-nature/statue-ring": {
    "glb": "fa2a820781",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 6
   },
   "ken-nature/stone-large-a": {
@@ -24474,7 +24474,7 @@
   },
   "ken-nature/turnip": {
    "glb": "64748a0883",
-   "kind": "food-vegetable-root",
+   "kind": "food-produce-vegetable-root",
    "at": 4
   },
   "ken-pirate/barrel": {
@@ -24899,17 +24899,17 @@
   },
   "ken-platformer/ladder": {
    "glb": "2f43724e84",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 5
   },
   "ken-platformer/ladder-broken": {
    "glb": "c6b5d067a8",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 6
   },
   "ken-platformer/ladder-long": {
    "glb": "1e4814accf",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 7
   },
   "ken-platformer/lever": {
@@ -24939,7 +24939,7 @@
   },
   "ken-platformer/platform-ramp": {
    "glb": "cef0e9d3ef",
-   "kind": "infra-ramp",
+   "kind": "infra-route-ramp",
    "at": 1
   },
   "ken-platformer/rocks": {
@@ -25029,12 +25029,12 @@
   },
   "ken-proto/ladder": {
    "glb": "09ff6e5454",
-   "kind": "infra-ladder-steel",
+   "kind": "infra-route-ladder-steel",
    "at": 2
   },
   "ken-proto/ladder-top": {
    "glb": "2ddd49654a",
-   "kind": "infra-ladder-steel",
+   "kind": "infra-route-ladder-steel",
    "at": 3
   },
   "ken-proto/number-0": {
@@ -25244,7 +25244,7 @@
   },
   "ken-racing/barrier-red": {
    "glb": "93903f6a23",
-   "kind": "barrier-jersey",
+   "kind": "barrier-roadblock-jersey",
    "at": 1
   },
   "ken-racing/barrier-wall": {
@@ -25414,7 +25414,7 @@
   },
   "ken-racing/pylon": {
    "glb": "43cf4e2b3b",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 5
   },
   "ken-racing/race-car-green": {
@@ -25454,12 +25454,12 @@
   },
   "ken-racing/ramp": {
    "glb": "316659e4cd",
-   "kind": "infra-ramp",
+   "kind": "infra-route-ramp",
    "at": 2
   },
   "ken-racing/road-start": {
    "glb": "7adab4fa73",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 7
   },
   "ken-racing/tent": {
@@ -25509,12 +25509,12 @@
   },
   "ken-roads/construction-barrier": {
    "glb": "b67f6cd59a",
-   "kind": "barrier-jersey",
+   "kind": "barrier-roadblock-jersey",
    "at": 2
   },
   "ken-roads/construction-cone": {
    "glb": "a9cfeb9500",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 6
   },
   "ken-roads/construction-fence": {
@@ -25604,82 +25604,82 @@
   },
   "ken-roads/road-bend": {
    "glb": "910803dc0f",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 8
   },
   "ken-roads/road-bridge": {
    "glb": "fc4261f394",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 5
   },
   "ken-roads/road-crossing": {
    "glb": "888a48a773",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 9
   },
   "ken-roads/road-crossroad": {
    "glb": "b351eaf5ff",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 10
   },
   "ken-roads/road-crossroad-line": {
    "glb": "7d6ca3df69",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 11
   },
   "ken-roads/road-crossroad-path": {
    "glb": "8ed54c8a0d",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 12
   },
   "ken-roads/road-curve": {
    "glb": "b2b774ab85",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 13
   },
   "ken-roads/road-curve-intersection": {
    "glb": "853faa7cdd",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 14
   },
   "ken-roads/road-driveway-double": {
    "glb": "a3974a4cc2",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 15
   },
   "ken-roads/road-driveway-single": {
    "glb": "0e3516fbf7",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 16
   },
   "ken-roads/road-end": {
    "glb": "2cad546a8a",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 17
   },
   "ken-roads/road-end-round": {
    "glb": "2cc48f965b",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 18
   },
   "ken-roads/road-intersection": {
    "glb": "283da1b1cc",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 19
   },
   "ken-roads/road-intersection-line": {
    "glb": "77ad433fe5",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 20
   },
   "ken-roads/road-intersection-path": {
    "glb": "3f4707b613",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 21
   },
   "ken-roads/road-roundabout": {
    "glb": "e08b2b0407",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 22
   },
   "ken-roads/road-sign-empty": {
@@ -25724,27 +25724,27 @@
   },
   "ken-roads/road-slant-curve": {
    "glb": "36fe761e2a",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 23
   },
   "ken-roads/road-slant-flat-curve": {
    "glb": "1a517ae367",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 24
   },
   "ken-roads/road-split": {
    "glb": "50ae02d546",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 25
   },
   "ken-roads/road-straight": {
    "glb": "b3d7046976",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 26
   },
   "ken-roads/road-straight-half": {
    "glb": "cf1f5f02a2",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 27
   },
   "ken-roads/sign-highway": {
@@ -26004,42 +26004,42 @@
   },
   "ken-space/corridor": {
    "glb": "dfe5c5c29f",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 7
   },
   "ken-space/corridor-corner": {
    "glb": "0b84c0c713",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 8
   },
   "ken-space/corridor-corner-round": {
    "glb": "64d95633c1",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 9
   },
   "ken-space/corridor-corner-round-window": {
    "glb": "04e9743f52",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 10
   },
   "ken-space/corridor-cross": {
    "glb": "e63aa71b25",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 11
   },
   "ken-space/corridor-detailed": {
    "glb": "c456ac263c",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 12
   },
   "ken-space/corridor-end": {
    "glb": "5758313410",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 13
   },
   "ken-space/corridor-open": {
    "glb": "f40174b077",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 14
   },
   "ken-space/corridor-roof": {
@@ -26049,7 +26049,7 @@
   },
   "ken-space/corridor-split": {
    "glb": "3867756a2a",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 15
   },
   "ken-space/corridor-wall": {
@@ -26064,12 +26064,12 @@
   },
   "ken-space/corridor-window": {
    "glb": "d0066c587c",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 16
   },
   "ken-space/corridor-window-closed": {
    "glb": "c37f46415c",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 17
   },
   "ken-space/craft-cargo-a": {
@@ -26639,7 +26639,7 @@
   },
   "ken-station/stairs-ramp": {
    "glb": "73a54a4c31",
-   "kind": "infra-ramp",
+   "kind": "infra-route-ramp",
    "at": 3
   },
   "ken-station/stairs-small-corner": {
@@ -26809,12 +26809,12 @@
   },
   "ken-suburban/driveway-long": {
    "glb": "a4fa1fed45",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 28
   },
   "ken-suburban/driveway-short": {
    "glb": "1eb86b77c0",
-   "kind": "infra-road",
+   "kind": "infra-route-road",
    "at": 29
   },
   "ken-suburban/house-a": {
@@ -27284,12 +27284,12 @@
   },
   "ken-town/banner-green": {
    "glb": "969a2b78e6",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 13
   },
   "ken-town/banner-red": {
    "glb": "00ef8e9d4b",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 14
   },
   "ken-town/blade": {
@@ -27354,22 +27354,22 @@
   },
   "ken-town/fountain-round": {
    "glb": "56b05ba5ba",
-   "kind": "decor-fountain",
+   "kind": "decor-monument-fountain",
    "at": 1
   },
   "ken-town/fountain-round-detail": {
    "glb": "b4fe82a79e",
-   "kind": "decor-fountain",
+   "kind": "decor-monument-fountain",
    "at": 2
   },
   "ken-town/fountain-square": {
    "glb": "b98b99859b",
-   "kind": "decor-fountain",
+   "kind": "decor-monument-fountain",
    "at": 3
   },
   "ken-town/fountain-square-detail": {
    "glb": "6c25bb95fa",
-   "kind": "decor-fountain",
+   "kind": "decor-monument-fountain",
    "at": 4
   },
   "ken-town/hedge": {
@@ -27904,117 +27904,117 @@
   },
   "ken-train/railroad-corner-large": {
    "glb": "6cc762fbb1",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 1
   },
   "ken-train/railroad-corner-large-ramp": {
    "glb": "47b5c39828",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 2
   },
   "ken-train/railroad-corner-small": {
    "glb": "195ef764c9",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 3
   },
   "ken-train/railroad-curve": {
    "glb": "48153d6f53",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 4
   },
   "ken-train/railroad-damaged-corner-large": {
    "glb": "e204fef186",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 5
   },
   "ken-train/railroad-damaged-corner-small": {
    "glb": "33720c49bb",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 6
   },
   "ken-train/railroad-damaged-curve": {
    "glb": "63ee39020a",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 7
   },
   "ken-train/railroad-damaged-straight": {
    "glb": "c7184ca349",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 8
   },
   "ken-train/railroad-damaged-straight-bump-down": {
    "glb": "9330ebc1eb",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 9
   },
   "ken-train/railroad-damaged-straight-bump-up": {
    "glb": "fc0d0e0829",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 10
   },
   "ken-train/railroad-damaged-straight-hill-complete": {
    "glb": "dc2cdc715c",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 11
   },
   "ken-train/railroad-damaged-straight-hill-complete-half": {
    "glb": "05a290fa04",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 12
   },
   "ken-train/railroad-straight": {
    "glb": "c1de21c4cc",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 13
   },
   "ken-train/railroad-straight-bump-down": {
    "glb": "d063b13797",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 14
   },
   "ken-train/railroad-straight-bump-up": {
    "glb": "d5e40713b1",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 15
   },
   "ken-train/railroad-straight-hill-beginning": {
    "glb": "a806b87ce5",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 16
   },
   "ken-train/railroad-straight-hill-complete": {
    "glb": "01772313ae",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 17
   },
   "ken-train/railroad-straight-hill-complete-half": {
    "glb": "98cb146906",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 18
   },
   "ken-train/railroad-straight-hill-end": {
    "glb": "524f5cf94b",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 19
   },
   "ken-train/railroad-straight-skew-left": {
    "glb": "fe03abd86f",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 20
   },
   "ken-train/railroad-straight-skew-right": {
    "glb": "9be32a6168",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 21
   },
   "ken-train/track-detailed": {
    "glb": "540e3fdd30",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 22
   },
   "ken-train/track-single-detailed": {
    "glb": "bd848e1807",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 23
   },
   "ken-train/train-bullet": {
@@ -28284,12 +28284,12 @@
   },
   "ken-water/ramp": {
    "glb": "15488ade67",
-   "kind": "infra-ramp",
+   "kind": "infra-route-ramp",
    "at": 4
   },
   "ken-water/ramp-wide": {
    "glb": "305f2aab85",
-   "kind": "infra-ramp",
+   "kind": "infra-route-ramp",
    "at": 5
   },
   "ken-water/ship-cargo-a": {
@@ -28554,7 +28554,7 @@
   },
   "loaf-coffins/coffin-stone-tomb": {
    "glb": "9b93d05040",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 26
   },
   "loaf-coffins/coffin-wood-a": {
@@ -28729,17 +28729,17 @@
   },
   "lpa-construction/barrier-b": {
    "glb": "90854fd60a",
-   "kind": "barrier-jersey",
+   "kind": "barrier-roadblock-jersey",
    "at": 3
   },
   "lpa-construction/barrier-c": {
    "glb": "8d61bcfb2f",
-   "kind": "barrier-barricade",
+   "kind": "barrier-roadblock-barricade",
    "at": 1
   },
   "lpa-construction/barrier-d": {
    "glb": "926f58a6a2",
-   "kind": "barrier-barricade",
+   "kind": "barrier-roadblock-barricade",
    "at": 2
   },
   "lpa-construction/bin": {
@@ -28804,12 +28804,12 @@
   },
   "lpa-construction/cone-a": {
    "glb": "ef6a2622c7",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 7
   },
   "lpa-construction/cone-b": {
    "glb": "71f3249e02",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 8
   },
   "lpa-construction/crane": {
@@ -28889,7 +28889,7 @@
   },
   "lpa-construction/ladder-a": {
    "glb": "c0ec3ef0d6",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 8
   },
   "lpa-construction/ladder-b": {
@@ -28899,7 +28899,7 @@
   },
   "lpa-construction/ladder-c": {
    "glb": "8986b5ac91",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 9
   },
   "lpa-construction/level": {
@@ -29114,12 +29114,12 @@
   },
   "lpa-desert/ladder-a": {
    "glb": "3b80761e00",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 10
   },
   "lpa-desert/ladder-b": {
    "glb": "db66e64d65",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 11
   },
   "lpa-desert/large-building-a": {
@@ -29204,7 +29204,7 @@
   },
   "lpa-desert/well": {
    "glb": "d93dcbfc17",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 9
   },
   "lpa-home/alarm-clock": {
@@ -29429,7 +29429,7 @@
   },
   "lpa-home/ladder": {
    "glb": "02ac5ab6ba",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 12
   },
   "lpa-home/laptop": {
@@ -30039,17 +30039,17 @@
   },
   "lpa-west/bank-sign-a": {
    "glb": "c0ebddbcce",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 0
   },
   "lpa-west/bank-sign-b": {
    "glb": "e460ed3e92",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 1
   },
   "lpa-west/bank-sign-c": {
    "glb": "6d5081652b",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 2
   },
   "lpa-west/bar": {
@@ -30164,17 +30164,17 @@
   },
   "lpa-west/doctor-sign-a": {
    "glb": "4910f440d5",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 3
   },
   "lpa-west/doctor-sign-b": {
    "glb": "630de47257",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 4
   },
   "lpa-west/doctor-sign-c": {
    "glb": "9920daf0b2",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 5
   },
   "lpa-west/door-a": {
@@ -30274,12 +30274,12 @@
   },
   "lpa-west/general-sign-a": {
    "glb": "9d3481f8f0",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 6
   },
   "lpa-west/general-sign-b": {
    "glb": "c7eddada71",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 7
   },
   "lpa-west/gold-bar": {
@@ -30289,17 +30289,17 @@
   },
   "lpa-west/gun-sign-a": {
    "glb": "a6ff597ab0",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 8
   },
   "lpa-west/gun-sign-b": {
    "glb": "9de10ccde2",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 9
   },
   "lpa-west/gun-sign-c": {
    "glb": "af6b3ae4ac",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 10
   },
   "lpa-west/hat-a": {
@@ -30329,17 +30329,17 @@
   },
   "lpa-west/hotel-sign-a": {
    "glb": "0a79715efd",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 11
   },
   "lpa-west/hotel-sign-b": {
    "glb": "17d7e39ea4",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 12
   },
   "lpa-west/hotel-sign-c": {
    "glb": "a892b815d5",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 13
   },
   "lpa-west/int-door-a": {
@@ -30364,7 +30364,7 @@
   },
   "lpa-west/ladder": {
    "glb": "7eeea2738b",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 13
   },
   "lpa-west/lantern": {
@@ -30414,47 +30414,47 @@
   },
   "lpa-west/saloon-sign-a": {
    "glb": "05fb2b0752",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 14
   },
   "lpa-west/saloon-sign-b": {
    "glb": "ad2b01b9c8",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 15
   },
   "lpa-west/saloon-sign-c": {
    "glb": "a15d4b1c4d",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 16
   },
   "lpa-west/sheriff-sign-a": {
    "glb": "af89d3c306",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 17
   },
   "lpa-west/sheriff-sign-b": {
    "glb": "25bdb5f886",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 18
   },
   "lpa-west/sheriff-sign-c": {
    "glb": "f17f978079",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 19
   },
   "lpa-west/sign-a": {
    "glb": "cfb6825ee7",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 20
   },
   "lpa-west/sign-b": {
    "glb": "3f5235f9f7",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 21
   },
   "lpa-west/sign-c": {
    "glb": "d427f61c72",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 22
   },
   "lpa-west/sign-f": {
@@ -30749,22 +30749,22 @@
   },
   "m3-base/apple": {
    "glb": "e88329635b",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 12
   },
   "m3-base/apple-core": {
    "glb": "d64d0b145e",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 13
   },
   "m3-base/apple-slice": {
    "glb": "4252947f3c",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 14
   },
   "m3-base/apple-sliced": {
    "glb": "cf8c894134",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 15
   },
   "m3-base/arcade-machine-01": {
@@ -30789,17 +30789,17 @@
   },
   "m3-base/avocado": {
    "glb": "e759fac320",
-   "kind": "food-fruit-avocado",
+   "kind": "food-produce-fruit-avocado",
    "at": 4
   },
   "m3-base/avocado-half": {
    "glb": "a48be9d188",
-   "kind": "food-fruit-avocado",
+   "kind": "food-produce-fruit-avocado",
    "at": 5
   },
   "m3-base/avocado-slice": {
    "glb": "0a856c87b3",
-   "kind": "food-fruit-avocado",
+   "kind": "food-produce-fruit-avocado",
    "at": 6
   },
   "m3-base/axe": {
@@ -31034,7 +31034,7 @@
   },
   "m3-base/bull-head-rail": {
    "glb": "609e3748e0",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 24
   },
   "m3-base/bulldog-clip": {
@@ -31174,7 +31174,7 @@
   },
   "m3-base/carved-bird-ornament": {
    "glb": "26acfb4ea0",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 7
   },
   "m3-base/cast-iron-grate": {
@@ -31234,7 +31234,7 @@
   },
   "m3-base/champion-podium": {
    "glb": "e5f40c4ce8",
-   "kind": "decor-plinth",
+   "kind": "decor-monument-plinth",
    "at": 0
   },
   "m3-base/changing-room-bench": {
@@ -31404,7 +31404,7 @@
   },
   "m3-base/colorado-barrier": {
    "glb": "7e6b32ad8e",
-   "kind": "barrier-jersey",
+   "kind": "barrier-roadblock-jersey",
    "at": 4
   },
   "m3-base/column-leg-bench": {
@@ -31774,7 +31774,7 @@
   },
   "m3-base/drinking-fountain": {
    "glb": "287b16c756",
-   "kind": "decor-fountain",
+   "kind": "decor-monument-fountain",
    "at": 5
   },
   "m3-base/drum-stick": {
@@ -31784,7 +31784,7 @@
   },
   "m3-base/duck-sculpture": {
    "glb": "6d50dc98ba",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 8
   },
   "m3-base/dynamite-stick": {
@@ -31944,7 +31944,7 @@
   },
   "m3-base/flat-bottom-rail": {
    "glb": "2484057c06",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 25
   },
   "m3-base/flat-bottomed-flask": {
@@ -32364,27 +32364,27 @@
   },
   "m3-base/headstone-01": {
    "glb": "82360e2b09",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 27
   },
   "m3-base/headstone-02": {
    "glb": "0462a458b5",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 28
   },
   "m3-base/headstone-03": {
    "glb": "aad5af369c",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 29
   },
   "m3-base/headstone-04": {
    "glb": "d6e0938c54",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 30
   },
   "m3-base/headstone-05": {
    "glb": "3b9482f882",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 31
   },
   "m3-base/health": {
@@ -32399,7 +32399,7 @@
   },
   "m3-base/heritage-bird-bath": {
    "glb": "6bd14c5dd9",
-   "kind": "decor-fountain",
+   "kind": "decor-monument-fountain",
    "at": 6
   },
   "m3-base/hex-dumbbell": {
@@ -32534,7 +32534,7 @@
   },
   "m3-base/jersey-barrier": {
    "glb": "8a0ecb4f43",
-   "kind": "barrier-jersey",
+   "kind": "barrier-roadblock-jersey",
    "at": 5
   },
   "m3-base/jigsaw-piece": {
@@ -32919,7 +32919,7 @@
   },
   "m3-base/lemon": {
    "glb": "1a01076aaa",
-   "kind": "food-fruit-lemon",
+   "kind": "food-produce-fruit-lemon",
    "at": 5
   },
   "m3-base/letter-rack-01": {
@@ -33209,12 +33209,12 @@
   },
   "m3-base/obelisk-01": {
    "glb": "4f2679fd38",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 9
   },
   "m3-base/obelisk-02": {
    "glb": "fe86f2ea8a",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 10
   },
   "m3-base/octagonal-dish": {
@@ -33499,7 +33499,7 @@
   },
   "m3-base/paving-circle": {
    "glb": "ca873e5ad1",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 19
   },
   "m3-base/peace-sign": {
@@ -33629,7 +33629,7 @@
   },
   "m3-base/plinth": {
    "glb": "a050b82ab5",
-   "kind": "decor-plinth",
+   "kind": "decor-monument-plinth",
    "at": 1
   },
   "m3-base/plumbers-pipe": {
@@ -33644,12 +33644,12 @@
   },
   "m3-base/pool-ladder-01": {
    "glb": "6d001c17fc",
-   "kind": "infra-ladder-steel",
+   "kind": "infra-route-ladder-steel",
    "at": 4
   },
   "m3-base/pool-ladder-02": {
    "glb": "fccec44cf7",
-   "kind": "infra-ladder-steel",
+   "kind": "infra-route-ladder-steel",
    "at": 5
   },
   "m3-base/poster": {
@@ -33659,7 +33659,7 @@
   },
   "m3-base/potato-waffle": {
    "glb": "f8da4b69e8",
-   "kind": "food-vegetable-potato",
+   "kind": "food-produce-vegetable-potato",
    "at": 3
   },
   "m3-base/potion-bottle": {
@@ -33734,7 +33734,7 @@
   },
   "m3-base/raised-plaque": {
    "glb": "191bc80d93",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 32
   },
   "m3-base/rattlesnake-head": {
@@ -34069,12 +34069,12 @@
   },
   "m3-base/salmon-fillet": {
    "glb": "4105fdfd8d",
-   "kind": "food-fish-fillet",
+   "kind": "food-seafood-fish-fillet",
    "at": 1
   },
   "m3-base/salmon-steak": {
    "glb": "87d39ea362",
-   "kind": "food-fish-fillet",
+   "kind": "food-seafood-fish-fillet",
    "at": 2
   },
   "m3-base/salt-shaker": {
@@ -34254,12 +34254,12 @@
   },
   "m3-base/small-banner": {
    "glb": "61c403bf47",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 15
   },
   "m3-base/small-garden-bridge": {
    "glb": "3b1f86943c",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 20
   },
   "m3-base/small-plastic-chair": {
@@ -34419,7 +34419,7 @@
   },
   "m3-base/staddle-stone-02": {
    "glb": "99554f6d7a",
-   "kind": "decor-plinth",
+   "kind": "decor-monument-plinth",
    "at": 2
   },
   "m3-base/standing-floor-chalkboard-01": {
@@ -34454,12 +34454,12 @@
   },
   "m3-base/statue-base": {
    "glb": "a5a86ec2d8",
-   "kind": "decor-plinth",
+   "kind": "decor-monument-plinth",
    "at": 3
   },
   "m3-base/steel-ladder": {
    "glb": "a401173b38",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 14
   },
   "m3-base/stem-bar-table": {
@@ -34524,22 +34524,22 @@
   },
   "m3-base/stone-tile-arrangement-01": {
    "glb": "cdbe0f20d5",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 20
   },
   "m3-base/stone-tile-arrangement-02": {
    "glb": "366c9e340f",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 21
   },
   "m3-base/stone-tomb-01": {
    "glb": "48cb8d2d40",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 33
   },
   "m3-base/stone-wall-fountain": {
    "glb": "38ba03ba42",
-   "kind": "decor-fountain",
+   "kind": "decor-monument-fountain",
    "at": 7
   },
   "m3-base/stool-01": {
@@ -34584,7 +34584,7 @@
   },
   "m3-base/sun-paving-circle": {
    "glb": "7316be8510",
-   "kind": "infra-path",
+   "kind": "infra-route-path",
    "at": 22
   },
   "m3-base/swing-bin": {
@@ -34604,7 +34604,7 @@
   },
   "m3-base/t-wall": {
    "glb": "d8b6aa5612",
-   "kind": "barrier-jersey",
+   "kind": "barrier-roadblock-jersey",
    "at": 6
   },
   "m3-base/table-tennis-paddle": {
@@ -34684,7 +34684,7 @@
   },
   "m3-base/tiered-fountain-01": {
    "glb": "8298664a0a",
-   "kind": "decor-fountain",
+   "kind": "decor-monument-fountain",
    "at": 8
   },
   "m3-base/toaster": {
@@ -34739,12 +34739,12 @@
   },
   "m3-base/traffic-cone-01": {
    "glb": "408280ca39",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 9
   },
   "m3-base/traffic-cone-02": {
    "glb": "9a46465337",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 10
   },
   "m3-base/trophy": {
@@ -34909,7 +34909,7 @@
   },
   "m3-base/water-filled-barrier-01": {
    "glb": "55762effd6",
-   "kind": "barrier-jersey",
+   "kind": "barrier-roadblock-jersey",
    "at": 7
   },
   "m3-base/water-pistol": {
@@ -35109,7 +35109,7 @@
   },
   "m3-base/wooden-ladder": {
    "glb": "ba9fcebb79",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 15
   },
   "m3-base/wooden-mallet": {
@@ -35414,12 +35414,12 @@
   },
   "medieval-forge/bridge": {
    "glb": "16768165ef",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 21
   },
   "medieval-forge/bridge-2": {
    "glb": "cce94152d3",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 22
   },
   "medieval-forge/door": {
@@ -35469,12 +35469,12 @@
   },
   "medieval-forge/stone-bridge": {
    "glb": "ee1d36975e",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 6
   },
   "medieval-forge/stone-bridge-2": {
    "glb": "9212315cdc",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 7
   },
   "medieval-forge/wall-1": {
@@ -35769,7 +35769,7 @@
   },
   "natuur/coconut": {
    "glb": "e7e86b27d2",
-   "kind": "food-fruit-coconut",
+   "kind": "food-produce-fruit-coconut",
    "at": 8
   },
   "natuur/flower-balloon-1": {
@@ -36169,17 +36169,17 @@
   },
   "pm-store/dragon": {
    "glb": "18e4b0e2a6",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 11
   },
   "pm-store/emblem-tiger": {
    "glb": "d4f51bd657",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 23
   },
   "pm-store/fireplace": {
    "glb": "f4acba6d7a",
-   "kind": "buildpart-fireplace",
+   "kind": "buildpart-fixed-fireplace",
    "at": 2
   },
   "pm-store/frieze": {
@@ -36504,7 +36504,7 @@
   },
   "props/carrot-a": {
    "glb": "6396f8adbe",
-   "kind": "food-vegetable-root-carrot",
+   "kind": "food-produce-vegetable-root-carrot",
    "at": 6
   },
   "props/chicken-leg-a": {
@@ -36644,7 +36644,7 @@
   },
   "props/onion-a": {
    "glb": "527ae186b7",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 11
   },
   "props/plate-a": {
@@ -36684,7 +36684,7 @@
   },
   "props/stairs-a": {
    "glb": "58926533e5",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 16
   },
   "props/stool-a": {
@@ -36699,7 +36699,7 @@
   },
   "props/tomato-a": {
    "glb": "4051900036",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 7
   },
   "quat-apocalypse/axe": {
@@ -36799,7 +36799,7 @@
   },
   "quat-apocalypse/plastic-barrier": {
    "glb": "3f8c6db8dd",
-   "kind": "barrier-jersey",
+   "kind": "barrier-roadblock-jersey",
    "at": 8
   },
   "quat-apocalypse/rifle": {
@@ -36854,17 +36854,17 @@
   },
   "quat-apocalypse/traffic-barrier": {
    "glb": "5ab7e6ce01",
-   "kind": "barrier-barricade",
+   "kind": "barrier-roadblock-barricade",
    "at": 3
   },
   "quat-apocalypse/traffic-barrier-triple": {
    "glb": "66abce9982",
-   "kind": "barrier-barricade",
+   "kind": "barrier-roadblock-barricade",
    "at": 4
   },
   "quat-apocalypse/traffic-cone": {
    "glb": "08ce73f6a9",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 11
   },
   "quat-apocalypse/traffic-drum": {
@@ -37299,12 +37299,12 @@
   },
   "quat-dun-1/pedestal": {
    "glb": "8e37115b75",
-   "kind": "decor-plinth",
+   "kind": "decor-monument-plinth",
    "at": 4
   },
   "quat-dun-1/pedestal-2": {
    "glb": "94625bf5fc",
-   "kind": "decor-plinth",
+   "kind": "decor-monument-plinth",
    "at": 5
   },
   "quat-dun-1/stairs-modular": {
@@ -37394,7 +37394,7 @@
   },
   "quat-dun-2/pedestal": {
    "glb": "c7c20b63af",
-   "kind": "decor-plinth",
+   "kind": "decor-monument-plinth",
    "at": 6
   },
   "quat-dun-2/skull": {
@@ -37404,7 +37404,7 @@
   },
   "quat-dun-2/statue-horse": {
    "glb": "62cc58cedd",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 12
   },
   "quat-dun-2/sword-wall-mount": {
@@ -37859,17 +37859,17 @@
   },
   "quat-food/apple": {
    "glb": "935a2a9fab",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 16
   },
   "quat-food/apple-green": {
    "glb": "7c61edc028",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 17
   },
   "quat-food/avocado": {
    "glb": "8b8d8a277d",
-   "kind": "food-fruit-avocado",
+   "kind": "food-produce-fruit-avocado",
    "at": 7
   },
   "quat-food/bacon-cooked": {
@@ -37884,7 +37884,7 @@
   },
   "quat-food/banana": {
    "glb": "b4e00e82a6",
-   "kind": "food-fruit-banana",
+   "kind": "food-produce-fruit-banana",
    "at": 5
   },
   "quat-food/bottle-1": {
@@ -37909,7 +37909,7 @@
   },
   "quat-food/broccoli": {
    "glb": "de08668414",
-   "kind": "food-vegetable-broccoli",
+   "kind": "food-produce-vegetable-broccoli",
    "at": 2
   },
   "quat-food/burger": {
@@ -37924,7 +37924,7 @@
   },
   "quat-food/carrot": {
    "glb": "d744ca58e1",
-   "kind": "food-vegetable-root-carrot",
+   "kind": "food-produce-vegetable-root-carrot",
    "at": 7
   },
   "quat-food/cheeseburger": {
@@ -37949,12 +37949,12 @@
   },
   "quat-food/coconut": {
    "glb": "0e41ed1e98",
-   "kind": "food-fruit-coconut",
+   "kind": "food-produce-fruit-coconut",
    "at": 9
   },
   "quat-food/coconut-half": {
    "glb": "f1a3473c1d",
-   "kind": "food-fruit-coconut",
+   "kind": "food-produce-fruit-coconut",
    "at": 10
   },
   "quat-food/cooking-pot": {
@@ -38039,12 +38039,12 @@
   },
   "quat-food/eggplant": {
    "glb": "84e5de5de3",
-   "kind": "food-vegetable-eggplant",
+   "kind": "food-produce-vegetable-eggplant",
    "at": 2
   },
   "quat-food/fish": {
    "glb": "cbc6811060",
-   "kind": "food-fish-fillet",
+   "kind": "food-seafood-fish-fillet",
    "at": 3
   },
   "quat-food/fish-bone": {
@@ -38119,7 +38119,7 @@
   },
   "quat-food/lettuce-whole": {
    "glb": "81dc7c398d",
-   "kind": "food-vegetable-leafy",
+   "kind": "food-produce-vegetable-leafy",
    "at": 5
   },
   "quat-food/mushroom": {
@@ -38149,12 +38149,12 @@
   },
   "quat-food/pepper-green": {
    "glb": "dcf9ffeb75",
-   "kind": "food-vegetable-pepper",
+   "kind": "food-produce-vegetable-pepper",
    "at": 7
   },
   "quat-food/pepper-red": {
    "glb": "3dc435d5e4",
-   "kind": "food-vegetable-pepper",
+   "kind": "food-produce-vegetable-pepper",
    "at": 8
   },
   "quat-food/plate": {
@@ -38179,7 +38179,7 @@
   },
   "quat-food/pumpkin": {
    "glb": "2c5256fe28",
-   "kind": "food-vegetable-pumpkin",
+   "kind": "food-produce-vegetable-pumpkin",
    "at": 21
   },
   "quat-food/sashimi-salmon": {
@@ -38229,12 +38229,12 @@
   },
   "quat-food/tomato-slice": {
    "glb": "1ba39127fb",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 8
   },
   "quat-food/turnip": {
    "glb": "c6e494c953",
-   "kind": "food-vegetable-root",
+   "kind": "food-produce-vegetable-root",
    "at": 5
   },
   "quat-food/waffle": {
@@ -38629,7 +38629,7 @@
   },
   "quat-interior/fireplace": {
    "glb": "9f97a51e1b",
-   "kind": "buildpart-fireplace",
+   "kind": "buildpart-fixed-fireplace",
    "at": 3
   },
   "quat-interior/floor-lamp": {
@@ -39089,12 +39089,12 @@
   },
   "quat-medieval/well": {
    "glb": "1b2e5f9d00",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 10
   },
   "quat-medieval/well-anim": {
    "glb": "6137d49bc4",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 11
   },
   "quat-medieval/window-2": {
@@ -39264,17 +39264,17 @@
   },
   "quat-megakit/platform-ramp-2": {
    "glb": "4c9b9d2221",
-   "kind": "infra-ramp",
+   "kind": "infra-route-ramp",
    "at": 6
   },
   "quat-megakit/platform-ramp-4": {
    "glb": "13d5a812f4",
-   "kind": "infra-ramp",
+   "kind": "infra-route-ramp",
    "at": 7
   },
   "quat-megakit/platform-ramp-4-wide": {
    "glb": "c8b71477bb",
-   "kind": "infra-ramp",
+   "kind": "infra-route-ramp",
    "at": 8
   },
   "quat-megakit/platform-round-1": {
@@ -40104,12 +40104,12 @@
   },
   "quat-props/banner-1": {
    "glb": "6370e49477",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 16
   },
   "quat-props/banner-2": {
    "glb": "fca64cb598",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 17
   },
   "quat-props/barrel": {
@@ -40239,7 +40239,7 @@
   },
   "quat-props/carrot": {
    "glb": "86ce002005",
-   "kind": "food-vegetable-root-carrot",
+   "kind": "food-produce-vegetable-root-carrot",
    "at": 8
   },
   "quat-props/cauldron": {
@@ -40969,7 +40969,7 @@
   },
   "quat-ruins/bridge-section": {
    "glb": "505351d884",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 23
   },
   "quat-ruins/cart": {
@@ -41174,12 +41174,12 @@
   },
   "quat-ruins/statue-fox": {
    "glb": "c627639694",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 13
   },
   "quat-ruins/statue-stag": {
    "glb": "df481c11af",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 14
   },
   "quat-ruins/wall": {
@@ -41419,7 +41419,7 @@
   },
   "quat-shoot/barrier-single": {
    "glb": "33f9078815",
-   "kind": "barrier-jersey",
+   "kind": "barrier-roadblock-jersey",
    "at": 9
   },
   "quat-shoot/carbine": {
@@ -41659,7 +41659,7 @@
   },
   "quat-shoot/traffic-cone": {
    "glb": "7744a70812",
-   "kind": "barrier-cone",
+   "kind": "barrier-roadblock-cone",
    "at": 12
   },
   "quat-shoot/trash-container-open": {
@@ -41714,7 +41714,7 @@
   },
   "quat-space/connector": {
    "glb": "c72ffd2b45",
-   "kind": "infra-tunnel",
+   "kind": "infra-route-tunnel",
    "at": 18
   },
   "quat-space/geodesic-dome": {
@@ -41859,7 +41859,7 @@
   },
   "quat-space/ramp": {
    "glb": "04b6a219f0",
-   "kind": "infra-ramp",
+   "kind": "infra-route-ramp",
    "at": 9
   },
   "quat-space/rock-a": {
@@ -42144,7 +42144,7 @@
   },
   "quat-sushi/avocado": {
    "glb": "5cccdab14e",
-   "kind": "food-fruit-avocado",
+   "kind": "food-produce-fruit-avocado",
    "at": 8
   },
   "quat-sushi/bench": {
@@ -42244,12 +42244,12 @@
   },
   "quat-sushi/cucumber": {
    "glb": "1af8969855",
-   "kind": "food-vegetable",
+   "kind": "food-produce-vegetable",
    "at": 6
   },
   "quat-sushi/cucumber-slices": {
    "glb": "baad270ad1",
-   "kind": "food-vegetable",
+   "kind": "food-produce-vegetable",
    "at": 7
   },
   "quat-sushi/dango": {
@@ -42409,12 +42409,12 @@
   },
   "quat-sushi/rice-mound": {
    "glb": "03b95383b0",
-   "kind": "food-grain",
+   "kind": "food-baked-grain",
    "at": 5
   },
   "quat-sushi/salmon-fillet": {
    "glb": "e66546040c",
-   "kind": "food-fish-fillet",
+   "kind": "food-seafood-fish-fillet",
    "at": 4
   },
   "quat-sushi/salmon-nigiri": {
@@ -42444,7 +42444,7 @@
   },
   "quat-sushi/shimesaba": {
    "glb": "2f25cd3095",
-   "kind": "food-fish-fillet",
+   "kind": "food-seafood-fish-fillet",
    "at": 5
   },
   "quat-sushi/shoji-interior": {
@@ -42624,32 +42624,32 @@
   },
   "quat-textured/sign-bakery": {
    "glb": "487d7eef38",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 24
   },
   "quat-textured/sign-barbershop": {
    "glb": "19708b866e",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 25
   },
   "quat-textured/sign-bookshop": {
    "glb": "4caa88f241",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 26
   },
   "quat-textured/sign-casino": {
    "glb": "636d63e6e3",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 27
   },
   "quat-textured/sign-hardware": {
    "glb": "d157fa1b66",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 28
   },
   "quat-textured/sign-pharmacy": {
    "glb": "6fd7bd08e1",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 29
   },
   "quat-town/archery-1-a": {
@@ -43159,7 +43159,7 @@
   },
   "rgp-asia/banner": {
    "glb": "956d07cca8",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 18
   },
   "rgp-asia/boat": {
@@ -43274,12 +43274,12 @@
   },
   "rgp-asia/geisha-a": {
    "glb": "a2ce036194",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 15
   },
   "rgp-asia/geisha-b": {
    "glb": "423c3d7b83",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 16
   },
   "rgp-asia/gong": {
@@ -43329,7 +43329,7 @@
   },
   "rgp-asia/ladder": {
    "glb": "dd12434193",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 17
   },
   "rgp-asia/lantern-paper-a": {
@@ -43404,7 +43404,7 @@
   },
   "rgp-asia/river-bridge": {
    "glb": "1109d1ea1d",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 8
   },
   "rgp-asia/rock-formation-a": {
@@ -43569,7 +43569,7 @@
   },
   "rgp-asia/walkway": {
    "glb": "b99222491a",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 9
   },
   "rgp-cars/ambulance": {
@@ -43729,7 +43729,7 @@
   },
   "rgp-medieval/apple": {
    "glb": "6ac44016dc",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 18
   },
   "rgp-medieval/archery-target": {
@@ -43754,7 +43754,7 @@
   },
   "rgp-medieval/banner": {
    "glb": "e6ebfa7f67",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 19
   },
   "rgp-medieval/barrel": {
@@ -43799,12 +43799,12 @@
   },
   "rgp-medieval/bridge": {
    "glb": "c3eb7ce93f",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 10
   },
   "rgp-medieval/bridge-planks": {
    "glb": "a34ec59815",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 11
   },
   "rgp-medieval/broom": {
@@ -43934,12 +43934,12 @@
   },
   "rgp-medieval/fish-hanging": {
    "glb": "70e3117aa9",
-   "kind": "food-fish",
+   "kind": "food-seafood-fish",
    "at": 1
   },
   "rgp-medieval/fish-rack": {
    "glb": "47a3a6206e",
-   "kind": "food-fish",
+   "kind": "food-seafood-fish",
    "at": 2
   },
   "rgp-medieval/fishing-rod": {
@@ -44054,7 +44054,7 @@
   },
   "rgp-medieval/ladder-long": {
    "glb": "6628087769",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 18
   },
   "rgp-medieval/log-sawhorse": {
@@ -44484,7 +44484,7 @@
   },
   "rgp-medieval/standard": {
    "glb": "7b6a0297ed",
-   "kind": "decor-banner",
+   "kind": "infra-marker-banner",
    "at": 20
   },
   "rgp-medieval/stone-1": {
@@ -44654,7 +44654,7 @@
   },
   "rgp-props/dried-fish-1-a": {
    "glb": "3955af5e27",
-   "kind": "food-fish",
+   "kind": "food-seafood-fish",
    "at": 3
   },
   "rgp-props/fireplace-1-1-a": {
@@ -44949,7 +44949,7 @@
   },
   "rgs-proto/ladder": {
    "glb": "5559062c35",
-   "kind": "infra-ladder",
+   "kind": "infra-route-ladder",
    "at": 19
   },
   "rgs-proto/pillar": {
@@ -45254,7 +45254,7 @@
   },
   "sq-arcade/play-sign": {
    "glb": "42f2f8ebff",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 30
   },
   "sq-arcade/skee-ball": {
@@ -45314,7 +45314,7 @@
   },
   "sq-bowling/bowl-sign": {
    "glb": "d2870e0f16",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 31
   },
   "sq-bowling/bowling-pin": {
@@ -45464,7 +45464,7 @@
   },
   "sq-casino/marquee-star": {
    "glb": "2c9c3f0dbc",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 32
   },
   "sq-casino/rail-section": {
@@ -45494,17 +45494,17 @@
   },
   "sq-cinema/exit-sign": {
    "glb": "0fe63ee948",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 33
   },
   "sq-cinema/letter-rows": {
    "glb": "b7e26a0ed1",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 34
   },
   "sq-cinema/now-sign": {
    "glb": "9b9758c141",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 35
   },
   "sq-cinema/popcorn-machine": {
@@ -45669,7 +45669,7 @@
   },
   "sq-laundry/wash-sign": {
    "glb": "16b63013e9",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 36
   },
   "sq-laundry/washer-front": {
@@ -45744,12 +45744,12 @@
   },
   "sq-pool/pool-ladder": {
    "glb": "14bdc509d2",
-   "kind": "infra-ladder-steel",
+   "kind": "infra-route-ladder-steel",
    "at": 6
   },
   "sq-pool/swim-sign": {
    "glb": "78f6a2c607",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 37
   },
   "sq-rink/cubby-bench": {
@@ -45794,7 +45794,7 @@
   },
   "sq-rink/skate-sign": {
    "glb": "e60a83c5e0",
-   "kind": "decor-lettering",
+   "kind": "infra-marker-lettering",
    "at": 38
   },
   "sq-rink/skates-pair-a": {
@@ -45844,12 +45844,12 @@
   },
   "styloo-farm/apple": {
    "glb": "689979daad",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 19
   },
   "styloo-farm/apple-moss": {
    "glb": "d85d2d016d",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 20
   },
   "styloo-farm/axe": {
@@ -45859,12 +45859,12 @@
   },
   "styloo-farm/banana": {
    "glb": "b64cd648df",
-   "kind": "food-fruit-banana",
+   "kind": "food-produce-fruit-banana",
    "at": 6
   },
   "styloo-farm/banana-moss": {
    "glb": "1760300c3f",
-   "kind": "food-fruit-banana",
+   "kind": "food-produce-fruit-banana",
    "at": 7
   },
   "styloo-farm/barn": {
@@ -45909,7 +45909,7 @@
   },
   "styloo-farm/carrot": {
    "glb": "777cf9a2dd",
-   "kind": "food-vegetable-root-carrot",
+   "kind": "food-produce-vegetable-root-carrot",
    "at": 9
   },
   "styloo-farm/cart": {
@@ -45924,12 +45924,12 @@
   },
   "styloo-farm/cherries": {
    "glb": "2d4410ad40",
-   "kind": "food-fruit-cherry",
+   "kind": "food-produce-fruit-cherry",
    "at": 3
   },
   "styloo-farm/corn": {
    "glb": "fc82fe08f7",
-   "kind": "food-vegetable-corn",
+   "kind": "food-produce-vegetable-corn",
    "at": 2
   },
   "styloo-farm/crate": {
@@ -45969,7 +45969,7 @@
   },
   "styloo-farm/eggplant": {
    "glb": "0e2d2c6e94",
-   "kind": "food-vegetable-eggplant",
+   "kind": "food-produce-vegetable-eggplant",
    "at": 3
   },
   "styloo-farm/fence-post": {
@@ -46049,12 +46049,12 @@
   },
   "styloo-farm/grapes": {
    "glb": "0fac20368d",
-   "kind": "food-fruit-grape",
+   "kind": "food-produce-fruit-grape",
    "at": 3
   },
   "styloo-farm/grapes-sienna": {
    "glb": "fb530ac415",
-   "kind": "food-fruit-grape",
+   "kind": "food-produce-fruit-grape",
    "at": 4
   },
   "styloo-farm/haystack-cube": {
@@ -46104,7 +46104,7 @@
   },
   "styloo-farm/mango": {
    "glb": "500b4b8cf7",
-   "kind": "food-fruit-mango",
+   "kind": "food-produce-fruit-mango",
    "at": 2
   },
   "styloo-farm/mixer": {
@@ -46214,7 +46214,7 @@
   },
   "styloo-farm/tomato": {
    "glb": "9990123024",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 9
   },
   "styloo-farm/tractor": {
@@ -46379,12 +46379,12 @@
   },
   "styloo-food/flour-sack": {
    "glb": "2cce4e0bc3",
-   "kind": "food-grain",
+   "kind": "food-baked-grain",
    "at": 6
   },
   "styloo-food/flour-sack-open": {
    "glb": "1a60f75baa",
-   "kind": "food-grain",
+   "kind": "food-baked-grain",
    "at": 7
   },
   "styloo-food/fries-pocket": {
@@ -46429,27 +46429,27 @@
   },
   "styloo-food/lemon": {
    "glb": "dd4e39396a",
-   "kind": "food-fruit-lemon",
+   "kind": "food-produce-fruit-lemon",
    "at": 6
   },
   "styloo-food/lemon-half": {
    "glb": "5637a54f40",
-   "kind": "food-fruit-lemon",
+   "kind": "food-produce-fruit-lemon",
    "at": 7
   },
   "styloo-food/lemon-slice": {
    "glb": "b30bb12599",
-   "kind": "food-fruit-lemon",
+   "kind": "food-produce-fruit-lemon",
    "at": 8
   },
   "styloo-food/lemon-slice-half": {
    "glb": "3beda2b2ae",
-   "kind": "food-fruit-lemon",
+   "kind": "food-produce-fruit-lemon",
    "at": 9
   },
   "styloo-food/lettuce-leaf": {
    "glb": "fe4b2c96c2",
-   "kind": "food-vegetable-leafy",
+   "kind": "food-produce-vegetable-leafy",
    "at": 6
   },
   "styloo-food/lollipop-amber": {
@@ -46484,7 +46484,7 @@
   },
   "styloo-food/onion-slice": {
    "glb": "8ddf226182",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 12
   },
   "styloo-food/pain-au-chocolat": {
@@ -46559,7 +46559,7 @@
   },
   "styloo-food/strawberry": {
    "glb": "d348469329",
-   "kind": "food-fruit",
+   "kind": "food-produce-fruit",
    "at": 12
   },
   "styloo-food/sunflower": {
@@ -46579,12 +46579,12 @@
   },
   "styloo-food/tomato": {
    "glb": "705823afee",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 10
   },
   "styloo-food/tomato-half": {
    "glb": "2912962aef",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 11
   },
   "styloo-furniture/chair-a": {
@@ -46774,12 +46774,12 @@
   },
   "styloo-kitchen/apple": {
    "glb": "13555c9506",
-   "kind": "food-fruit-apple",
+   "kind": "food-produce-fruit-apple",
    "at": 21
   },
   "styloo-kitchen/banana": {
    "glb": "f40df34fa0",
-   "kind": "food-fruit-banana",
+   "kind": "food-produce-fruit-banana",
    "at": 8
   },
   "styloo-kitchen/blender": {
@@ -46844,7 +46844,7 @@
   },
   "styloo-kitchen/grapes": {
    "glb": "3fc3368846",
-   "kind": "food-fruit-grape",
+   "kind": "food-produce-fruit-grape",
    "at": 5
   },
   "styloo-kitchen/knife": {
@@ -46854,7 +46854,7 @@
   },
   "styloo-kitchen/mango": {
    "glb": "ccbecdc4e0",
-   "kind": "food-fruit-mango",
+   "kind": "food-produce-fruit-mango",
    "at": 3
   },
   "styloo-kitchen/milk-carton": {
@@ -46869,7 +46869,7 @@
   },
   "styloo-kitchen/orange": {
    "glb": "1058c89ce5",
-   "kind": "food-fruit-orange",
+   "kind": "food-produce-fruit-orange",
    "at": 4
   },
   "styloo-kitchen/plate": {
@@ -46914,7 +46914,7 @@
   },
   "styloo-kitchen/watermelon": {
    "glb": "abd63e98f5",
-   "kind": "food-fruit-melon",
+   "kind": "food-produce-fruit-melon",
    "at": 4
   },
   "styloo-kitchen/wooden-ladle": {
@@ -47114,7 +47114,7 @@
   },
   "styloo-school/bust": {
    "glb": "4c87b46f8d",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 17
   },
   "styloo-school/cactus-pot": {
@@ -47164,7 +47164,7 @@
   },
   "styloo-school/carrot": {
    "glb": "6b1bfef318",
-   "kind": "food-vegetable-root-carrot",
+   "kind": "food-produce-vegetable-root-carrot",
    "at": 10
   },
   "styloo-school/centrifuge": {
@@ -47359,7 +47359,7 @@
   },
   "styloo-school/onion": {
    "glb": "2e184c0976",
-   "kind": "food-vegetable-onion",
+   "kind": "food-produce-vegetable-onion",
    "at": 13
   },
   "styloo-school/paint-palette": {
@@ -47474,7 +47474,7 @@
   },
   "styloo-school/potato": {
    "glb": "f8d6e44792",
-   "kind": "food-vegetable-potato",
+   "kind": "food-produce-vegetable-potato",
    "at": 4
   },
   "styloo-school/principal-desk": {
@@ -47619,7 +47619,7 @@
   },
   "styloo-school/tomato": {
    "glb": "4ffcacad58",
-   "kind": "food-vegetable-tomato",
+   "kind": "food-produce-vegetable-tomato",
    "at": 12
   },
   "styloo-school/tray": {
@@ -48474,32 +48474,32 @@
   },
   "taalei-kit/totem-owl": {
    "glb": "e687d11274",
-   "kind": "decor-totem",
+   "kind": "decor-monument-totem",
    "at": 0
   },
   "taalei-kit/totem-owl-wood": {
    "glb": "31b78feb65",
-   "kind": "decor-totem",
+   "kind": "decor-monument-totem",
    "at": 1
   },
   "taalei-kit/totem-raven": {
    "glb": "c1fd997a02",
-   "kind": "decor-totem",
+   "kind": "decor-monument-totem",
    "at": 2
   },
   "taalei-kit/totem-raven-wood": {
    "glb": "d598d2c842",
-   "kind": "decor-totem",
+   "kind": "decor-monument-totem",
    "at": 3
   },
   "taalei-kit/totem-thunderbird": {
    "glb": "aca5f9a521",
-   "kind": "decor-totem",
+   "kind": "decor-monument-totem",
    "at": 4
   },
   "taalei-kit/totem-wood": {
    "glb": "d98a3eb711",
-   "kind": "decor-totem",
+   "kind": "decor-monument-totem",
    "at": 5
   },
   "taalei-kit/tribal-mask": {
@@ -49389,12 +49389,12 @@
   },
   "wizp-asia/bridge-stone": {
    "glb": "ab59c8594a",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 24
   },
   "wizp-asia/bridge-wood": {
    "glb": "1f14ee2cbe",
-   "kind": "infra-bridge-long",
+   "kind": "infra-route-bridge-long",
    "at": 12
   },
   "wizp-asia/cart": {
@@ -49494,22 +49494,22 @@
   },
   "wizp-asia/grave-a": {
    "glb": "77f033b316",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 34
   },
   "wizp-asia/grave-b": {
    "glb": "66056df37d",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 35
   },
   "wizp-asia/grave-c": {
    "glb": "6c16200c6f",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 36
   },
   "wizp-asia/grave-d": {
    "glb": "1f707af1d6",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 37
   },
   "wizp-asia/gravel-a": {
@@ -49529,12 +49529,12 @@
   },
   "wizp-asia/graves-a": {
    "glb": "d1c7da1af2",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 38
   },
   "wizp-asia/graves-b": {
    "glb": "4ccc4333db",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 39
   },
   "wizp-asia/hive": {
@@ -49784,12 +49784,12 @@
   },
   "wizp-asia/statue-frog": {
    "glb": "f535fbb285",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 18
   },
   "wizp-asia/statue-monk": {
    "glb": "7ac4e89b99",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 19
   },
   "wizp-asia/steps-stone": {
@@ -49869,7 +49869,7 @@
   },
   "wizp-asia/well": {
    "glb": "dcdb2aab63",
-   "kind": "infra-well",
+   "kind": "infra-publicutility-well",
    "at": 12
   },
   "wizp-fish/boat-oars": {
@@ -50079,7 +50079,7 @@
   },
   "wizp-grave/statue-mourner": {
    "glb": "f68d944d79",
-   "kind": "decor-statue",
+   "kind": "decor-monument-statue",
    "at": 20
   },
   "wizp-grave/stone-block": {
@@ -50089,42 +50089,42 @@
   },
   "wizp-grave/tomb-a": {
    "glb": "d5349fc247",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 40
   },
   "wizp-grave/tomb-b": {
    "glb": "87eb57b571",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 41
   },
   "wizp-grave/tomb-obelisk": {
    "glb": "fc78d244eb",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 42
   },
   "wizp-grave/tombstone-a": {
    "glb": "a881401bcd",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 43
   },
   "wizp-grave/tombstone-b": {
    "glb": "e06b0a2efe",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 44
   },
   "wizp-grave/tombstone-c": {
    "glb": "a7a5b17a79",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 45
   },
   "wizp-grave/tombstone-d": {
    "glb": "3157533681",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 46
   },
   "wizp-grave/tombstone-e": {
    "glb": "65ffa931d9",
-   "kind": "decor-grave",
+   "kind": "decor-monument-grave",
    "at": 47
   },
   "wizp-lava/bone-a": {
@@ -50444,22 +50444,22 @@
   },
   "wizp-mediev/rail-curve": {
    "glb": "2f0359e086",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 26
   },
   "wizp-mediev/rail-long": {
    "glb": "2701776b78",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 27
   },
   "wizp-mediev/rail-short": {
    "glb": "8369a6ca04",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 28
   },
   "wizp-mediev/rail-straight": {
    "glb": "06d7ed8ee9",
-   "kind": "infra-track",
+   "kind": "infra-route-track",
    "at": 29
   },
   "wizp-mediev/rock-a": {
@@ -50669,12 +50669,12 @@
   },
   "wizp-village/bridge-arched-a": {
    "glb": "980b75865e",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 25
   },
   "wizp-village/bridge-arched-b": {
    "glb": "8a595ac8ea",
-   "kind": "infra-bridge-section",
+   "kind": "infra-route-bridge-section",
    "at": 26
   },
   "wizp-village/granary-large": {

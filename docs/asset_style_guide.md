@@ -55,7 +55,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 | `D02` | tri budget | `tpu`: tris per unit of footprint × height, each floored so a small model is not read as dense |
 | `D04` | variant group | models that read as one thing; `main` is the one shown |
 | `D05` | longest | an object's largest extent |
-| `D06` | grid part | `kind:buildpart-wall-unit \| kind:buildpart-roof-unit \| kind:barrier-gate-gateway \| kind:buildpart-doorway \| kind:infra-tunnel \| kind:buildpart-floor \| kind:buildpart-pillar \| kind:buildpart-stairs \| kind:infra-platform-deck \| kind:infra-platform \| kind:infra-ramp` |
+| `D06` | grid part | `kind:buildpart-wall-unit \| kind:buildpart-roof-unit \| kind:barrier-gate-gateway \| kind:buildpart-doorway \| kind:infra-route-tunnel \| kind:buildpart-floor \| kind:buildpart-pillar \| kind:buildpart-stairs \| kind:infra-platform-deck \| kind:infra-platform \| kind:infra-route-ramp` |
 
 **Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. Three exceptions, each set by a tool in `tools/import`:
 
@@ -300,9 +300,9 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
 | `B32` | `kind:food` fish | model | is | `nickel`, `basalt`, `slate`, `azure`, `amber` |
-| `B35` | `kind:food-vegetable & !carrot & !pumpkin` | model | is | `moss` |
-| `B37` | `kind:food-grain & !wheat & !straw \| kind:food-baked` | model | is | `tan`, `camel`, `chestnut` |
-| `B38` | `kind:food-grain` wheat, straw | model | is | `tan` |
+| `B35` | `kind:food-produce-vegetable & !carrot & !pumpkin` | model | is | `moss` |
+| `B37` | `kind:food-baked-grain & !wheat & !straw \| kind:food-baked` | model | is | `tan`, `camel`, `chestnut` |
+| `B38` | `kind:food-baked-grain` wheat, straw | model | is | `tan` |
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
 | `B40` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
