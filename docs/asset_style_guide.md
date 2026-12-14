@@ -193,8 +193,8 @@ Rule of thumb for a model's size against real life:
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
-| `G18` | `kind:container-vessel-barrel` | — | `part:side plank` | range | 8–14 |
-| `G20` | `kind:container-vessel-barrel \| kind:container-vessel-bucket` | — | `part:hoop` | max | 3 |
+| `G18` | `kind:storage-barrel` | — | `part:side plank` | range | 8–14 |
+| `G20` | `kind:storage-barrel \| kind:storage-bucket` | — | `part:hoop` | max | 3 |
 
 ---
 
@@ -260,9 +260,9 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
-| `M10` | `kind:container-carrier-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
-| `M12` | `kind:container-vessel-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
-| `M13` | `kind:container-vessel-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
+| `M10` | `kind:storage-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
+| `M12` | `kind:kitchenware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M13` | `kind:kitchenware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
 | `M15` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:handle` | is | `wood:`, `textile-cloth:` |
 | `M16` | `kind:weapon-handheldweapon` | `part:strap` | is | `textile-cloth:`, `leather` |
 | `M17` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field \| kind:actor-worn-armor-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
@@ -331,7 +331,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B75` | `kind:biota-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
 | `B76` | `kind:biota-fauna-fish \| kind:biota-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
 | `B77` | `kind:buildpart-roof`, and the roof of `kind:building` and `kind:sweep-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
-| `B78` | `kind:container-vessel-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
+| `B78` | `kind:vessel-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
 
 - **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run light at the top to dark at the eave, flat pieces take one tone, faces under the roof are darkest; values in `roof-tone.mjs --help`.
 - **`B78`** — `ceramic-light` is `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna`; ranges in `ceramic.ranges` in `lint/variables.json`. Body colour by kind in `lint/kinds.json` (`band.ceramic`). `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, named after the pot and its colours (`jug-sienna`), in one `D09` group. Checked by `node lint/ceramic.mjs [ids]`.

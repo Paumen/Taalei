@@ -1,9 +1,8 @@
 const SHORT_NAME = {
-  env: 'Env',
   set: 'Set',
   'terrain-remains-deadwood': 'Deadwd',
   'terrain-rock-formation': 'Formatn',
-  'container': 'Contnr',
+  kitchenware: 'Kitchen',
   'actor-worn-apparel': 'Apparel',
   'actor-worn-apparel-jewellery': 'Jewel',
   'weapon-handheldweapon-melee-warhammer': 'Warhmr',
