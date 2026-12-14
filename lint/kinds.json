@@ -1072,7 +1072,8 @@
      "thin.min": 0.005,
      "children": [
       {
-       "id": "resource-consumable-care"
+       "id": "resource-consumable-care",
+       "longest.max": 0.35
       },
       {
        "id": "resource-consumable-fire"
@@ -4632,6 +4633,7 @@
   },
   {
    "id": "device",
+   "thin.min": 0.012,
    "children": [
     {
      "id": "device-appliance",
@@ -4813,12 +4815,6 @@
          "longest.min": 0.1,
          "longest.max": 0.4,
          "thin.min": 0.012
-        },
-        {
-         "id": "device-electronics-computer-terminal",
-         "longest.min": 0.5,
-         "longest.max": 1.4,
-         "thin.min": 0.012
         }
        ]
       },
@@ -4865,6 +4861,13 @@
        "tpu.max": 10000
       }
      ]
+    },
+    {
+     "id": "device-terminal",
+     "longest.min": 0.5,
+     "longest.max": 1.4,
+     "thin.min": 0.012,
+     "tpu.max": 10000
     }
    ]
   },
