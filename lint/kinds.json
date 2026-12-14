@@ -1526,14 +1526,6 @@
          "metal"
         ]
        ]
-      },
-      {
-       "id": "container-pack-gift",
-       "longest.min": 0.15,
-       "longest.max": 0.45,
-       "palette.paper-sheet": [
-        "amber"
-       ]
       }
      ]
     },
@@ -1838,16 +1830,6 @@
      ]
     },
     {
-     "id": "decor-wreath",
-     "longest.min": 0.35,
-     "longest.max": 0.6,
-     "tpu.max": 10000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ]
-    },
-    {
      "id": "decor-banner",
      "longest.min": 0.5,
      "longest.max": 0.8,
@@ -1967,6 +1949,44 @@
     },
     {
      "id": "decor-lattice"
+    },
+    {
+     "id": "decor-seasonal",
+     "thin.min": 0.005,
+     "children": [
+      {
+       "id": "decor-seasonal-wreath",
+       "longest.min": 0.35,
+       "longest.max": 0.6,
+       "tpu.max": 10000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ]
+      },
+      {
+       "id": "decor-seasonal-gift",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "palette.paper-sheet": [
+        "amber"
+       ],
+       "tpu.max": 10000
+      },
+      {
+       "id": "decor-seasonal-gingerbread",
+       "longest.min": 0.2,
+       "longest.max": 0.25,
+       "bands.max": 6,
+       "tpu.max": 5000
+      },
+      {
+       "id": "decor-seasonal-candycane",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "tpu.max": 5000
+      }
+     ]
     }
    ]
   },
@@ -4385,11 +4405,6 @@
      "longest.max": 0.2,
      "children": [
       {
-       "id": "food-sweet-cane",
-       "longest.min": 0.15,
-       "longest.max": 0.2
-      },
-      {
        "id": "food-sweet-chocolate",
        "longest.min": 0.1,
        "longest.max": 0.15
@@ -4535,14 +4550,7 @@
         {
          "id": "food-baked-pastry-cookie",
          "longest.min": 0.1,
-         "longest.max": 0.15,
-         "children": [
-          {
-           "id": "food-baked-pastry-cookie-gingerbread",
-           "longest.min": 0.2,
-           "longest.max": 0.25
-          }
-         ]
+         "longest.max": 0.15
         }
        ]
       }
