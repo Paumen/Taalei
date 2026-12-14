@@ -49,493 +49,6 @@
      ]
     },
     {
-     "id": "actor-held",
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "actor-held-shield",
-       "longest.min": 0.25,
-       "longest.max": 0.45,
-       "thin.min": 0.012,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ]
-      },
-      {
-       "id": "actor-held-umbrella",
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 10000,
-       "longest.min": 0.45,
-       "longest.max": 0.6,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "ivory",
-        "hunter",
-        "sienna",
-        "basalt"
-       ]
-      },
-      {
-       "id": "actor-held-weapon",
-       "children": [
-        {
-         "id": "actor-held-weapon-melee",
-         "longest.min": 0.25,
-         "longest.max": 0.7,
-         "band.textile-cloth": [
-          "taupe"
-         ],
-         "thin.min": 0.012,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "children": [
-          {
-           "id": "actor-held-weapon-melee-dagger",
-           "longest.min": 0.25,
-           "longest.max": 0.5
-          },
-          {
-           "id": "actor-held-weapon-melee-warhammer",
-           "longest.min": 0.3,
-           "longest.max": 0.5
-          },
-          {
-           "id": "actor-held-weapon-melee-spear",
-           "longest.min": 0.7,
-           "longest.max": 1.2
-          },
-          {
-           "id": "actor-held-weapon-melee-club",
-           "longest.min": 0.35,
-           "longest.max": 0.6,
-           "mat.metal": [
-            "metal-steel",
-            "metal-iron-mid",
-            "metal-gold",
-            "metal-copper"
-           ]
-          },
-          {
-           "id": "actor-held-weapon-melee-fist",
-           "longest.min": 0.05,
-           "longest.max": 0.2
-          },
-          {
-           "id": "actor-held-weapon-melee-sword",
-           "longest.min": 0.4,
-           "longest.max": 0.7,
-           "scale": {
-            "small": 0.75,
-            "big": 1.25
-           },
-           "children": [
-            {
-             "id": "actor-held-weapon-melee-sword-broad",
-             "longest.min": 0.45,
-             "longest.max": 0.7
-            },
-            {
-             "id": "actor-held-weapon-melee-sword-curved",
-             "longest.min": 0.45,
-             "longest.max": 0.8
-            },
-            {
-             "id": "actor-held-weapon-melee-sword-great",
-             "scale": {
-              "small": 0.75,
-              "big": {
-               "longest.min": 0.5,
-               "longest.max": 1
-              }
-             }
-            },
-            {
-             "id": "actor-held-weapon-melee-sword-short",
-             "longest.min": 0.4,
-             "longest.max": 0.6,
-             "scale": {
-              "small": {
-               "longest.min": 0.35,
-               "longest.max": 0.6
-              },
-              "big": 1.25
-             }
-            }
-           ]
-          },
-          {
-           "id": "actor-held-weapon-melee-axe",
-           "longest.min": 0.3,
-           "longest.max": 0.7,
-           "children": [
-            {
-             "id": "actor-held-weapon-melee-axe-single",
-             "longest.min": 0.3,
-             "longest.max": 0.6
-            },
-            {
-             "id": "actor-held-weapon-melee-axe-double",
-             "longest.min": 0.35,
-             "longest.max": 0.6
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "actor-held-weapon-ranged",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "children": [
-          {
-           "id": "actor-held-weapon-ranged-bow",
-           "longest.min": 0.45,
-           "longest.max": 0.7,
-           "thin.min": 0.005,
-           "band.textile-cloth": [
-            "taupe"
-           ]
-          },
-          {
-           "id": "actor-held-weapon-ranged-crossbow",
-           "longest.min": 0.35,
-           "longest.max": 0.5,
-           "thin.min": 0.005
-          },
-          {
-           "id": "actor-held-weapon-ranged-throwing",
-           "longest.min": 0.1,
-           "longest.max": 0.6
-          },
-          {
-           "id": "actor-held-weapon-ranged-launcher",
-           "longest.min": 0.45,
-           "longest.max": 0.6
-          },
-          {
-           "id": "actor-held-weapon-ranged-firearm",
-           "mat.metal": [
-            "metal-steel",
-            "metal-gold",
-            "metal-copper",
-            "metal-iron-mid"
-           ],
-           "children": [
-            {
-             "id": "actor-held-weapon-ranged-firearm-smg",
-             "longest.min": 0.35,
-             "longest.max": 0.5
-            },
-            {
-             "id": "actor-held-weapon-ranged-firearm-shotgun",
-             "longest.min": 0.5,
-             "longest.max": 0.7
-            },
-            {
-             "id": "actor-held-weapon-ranged-firearm-handgun",
-             "longest.min": 0.2,
-             "longest.max": 0.35
-            },
-            {
-             "id": "actor-held-weapon-ranged-firearm-rifle",
-             "longest.min": 0.4,
-             "longest.max": 0.8
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "actor-held-weapon-magic",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "band.textile-cloth": [
-          "taupe"
-         ],
-         "thin.min": 0.012,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "children": [
-          {
-           "id": "actor-held-weapon-magic-staff",
-           "longest.min": 0.5,
-           "longest.max": 0.8
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "actor-held-utensil",
-       "longest.min": 0.15,
-       "tpu.max": 5000,
-       "longest.max": 0.3,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "terracotta",
-        "sienna"
-       ],
-       "children": [
-        {
-         "id": "actor-held-utensil-spatula",
-         "longest.min": 0.25,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "band.ceramic": [
-          "terracotta",
-          "sienna"
-         ]
-        },
-        {
-         "id": "actor-held-utensil-whisk",
-         "longest.min": 0.25,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "band.ceramic": [
-          "terracotta",
-          "sienna"
-         ]
-        },
-        {
-         "id": "actor-held-utensil-rollingpin",
-         "longest.min": 0.3,
-         "longest.max": 0.4,
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "terracotta",
-          "sienna"
-         ]
-        },
-        {
-         "id": "actor-held-utensil-cutlery",
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "band.ceramic": [
-          "ivory",
-          "terracotta"
-         ],
-         "children": [
-          {
-           "id": "actor-held-utensil-cutlery-chopsticks",
-           "longest.min": 0.2,
-           "longest.max": 0.3
-          },
-          {
-           "id": "actor-held-utensil-cutlery-fork",
-           "longest.min": 0.2,
-           "longest.max": 0.25
-          }
-         ]
-        },
-        {
-         "id": "actor-held-utensil-spoon",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "thin.min": 0.005,
-         "band.ceramic": [
-          "terracotta",
-          "sienna"
-         ],
-         "children": [
-          {
-           "id": "actor-held-utensil-spoon-ladle",
-           "longest.min": 0.3,
-           "longest.max": 0.4
-          }
-         ]
-        },
-        {
-         "id": "actor-held-utensil-knife",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "band.ceramic": [
-          "terracotta",
-          "sienna"
-         ],
-         "children": [
-          {
-           "id": "actor-held-utensil-knife-cleaver",
-           "longest.min": 0.25,
-           "longest.max": 0.35
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "actor-held-craft",
-       "longest.min": 0.15,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "mat.wood": "wood-light",
-       "scale": {
-        "small": 0.5
-       },
-       "mat.metal": [
-        "metal-steel"
-       ],
-       "children": [
-        {
-         "id": "actor-held-craft-brush",
-         "longest.min": 0.15,
-         "longest.max": 0.35
-        },
-        {
-         "id": "actor-held-craft-saw",
-         "longest.min": 0.35,
-         "longest.max": 0.5
-        },
-        {
-         "id": "actor-held-craft-wrench",
-         "longest.min": 0.2,
-         "longest.max": 0.3
-        },
-        {
-         "id": "actor-held-craft-screwdriver",
-         "longest.min": 0.2,
-         "longest.max": 0.3
-        },
-        {
-         "id": "actor-held-craft-blade",
-         "longest.min": 0.15,
-         "longest.max": 0.45
-        },
-        {
-         "id": "actor-held-craft-gripper",
-         "longest.min": 0.15,
-         "longest.max": 0.4
-        },
-        {
-         "id": "actor-held-craft-crowbar",
-         "longest.min": 0.35,
-         "longest.max": 0.5
-        },
-        {
-         "id": "actor-held-craft-sledgehammer",
-         "longest.min": 0.45,
-         "longest.max": 0.6,
-         "mat.wood": "wood-dark"
-        },
-        {
-         "id": "actor-held-craft-hammer",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "children": [
-          {
-           "id": "actor-held-craft-hammer-mallet",
-           "longest.min": 0.25,
-           "longest.max": 0.35
-          }
-         ]
-        },
-        {
-         "id": "actor-held-craft-shaping",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "children": [
-          {
-           "id": "actor-held-craft-shaping-trowel",
-           "longest.min": 0.3,
-           "longest.max": 0.5
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "actor-held-field",
-       "longest.min": 0.5,
-       "longest.max": 0.8,
-       "mat.wood": "wood-dark",
-       "mat.metal": [
-        "metal-steel"
-       ],
-       "children": [
-        {
-         "id": "actor-held-field-pitchfork",
-         "longest.min": 0.5,
-         "longest.max": 1
-        },
-        {
-         "id": "actor-held-field-scythe",
-         "longest.min": 0.7,
-         "longest.max": 1
-        },
-        {
-         "id": "actor-held-field-pickaxe",
-         "longest.min": 0.35,
-         "longest.max": 0.5,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold"
-         ],
-         "thin.min": 0.005
-        },
-        {
-         "id": "actor-held-field-shovel",
-         "longest.min": 0.45,
-         "longest.max": 0.6
-        },
-        {
-         "id": "actor-held-field-broom",
-         "longest.min": 0.6,
-         "longest.max": 0.8,
-         "thin.min": 0.012
-        },
-        {
-         "id": "actor-held-field-rod",
-         "longest.min": 0.6,
-         "longest.max": 1.2,
-         "thin.min": 0.005
-        },
-        {
-         "id": "actor-held-field-rake",
-         "longest.min": 0.6,
-         "longest.max": 0.9,
-         "thin.min": 0.012
-        },
-        {
-         "id": "actor-held-field-garden",
-         "longest.min": 0.25,
-         "longest.max": 0.4,
-         "scale": {
-          "small": 0.5
-         },
-         "thin.min": 0.005,
-         "mat.wood": "wood-light"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "actor-worn",
      "mat.metal": [
       "metal-steel",
@@ -547,7 +60,20 @@
       {
        "id": "actor-worn-armor",
        "longest.min": 0.35,
-       "longest.max": 0.6
+       "longest.max": 0.6,
+       "children": [
+        {
+         "id": "actor-worn-armor-shield",
+         "longest.min": 0.25,
+         "longest.max": 0.45,
+         "thin.min": 0.012,
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper"
+         ]
+        }
+       ]
       },
       {
        "id": "actor-worn-apparel",
@@ -623,6 +149,27 @@
           }
          ]
         }
+       ]
+      },
+      {
+       "id": "actor-worn-umbrella",
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "tpu.max": 10000,
+       "longest.min": 0.45,
+       "longest.max": 0.6,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "thin.min": 0.005,
+       "band.textile-cloth": [
+        "ivory",
+        "hunter",
+        "sienna",
+        "basalt"
        ]
       }
      ]
@@ -2405,410 +1952,6 @@
    ]
   },
   {
-   "id": "env",
-   "longest.min": 0.9,
-   "longest.max": 1.4,
-   "tpu.max": 5000,
-   "children": [
-    {
-     "id": "env-terrain",
-     "tpu.max": 3000,
-     "children": [
-      {
-       "id": "env-terrain-mountain",
-       "high.min": 2,
-       "high.max": 4
-      },
-      {
-       "id": "env-terrain-rock",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "env-terrain-rock-formation",
-         "longest.min": 0.6,
-         "longest.max": 5
-        },
-        {
-         "id": "env-terrain-rock-boulder",
-         "longest.min": 0.35,
-         "longest.max": 1.6
-        },
-        {
-         "id": "env-terrain-rock-cobble",
-         "longest.min": 0.15,
-         "longest.max": 0.6
-        },
-        {
-         "id": "env-terrain-rock-pebble",
-         "longest.min": 0.1,
-         "longest.max": 0.3
-        }
-       ]
-      },
-      {
-       "id": "env-terrain-ground",
-       "children": [
-        {
-         "id": "env-terrain-ground-field",
-         "longest.min": 1,
-         "longest.max": 4
-        },
-        {
-         "id": "env-terrain-ground-patch",
-         "longest.min": 0.5,
-         "longest.max": 3
-        },
-        {
-         "id": "env-terrain-ground-pit",
-         "longest.min": 1.2,
-         "longest.max": 3
-        }
-       ]
-      },
-      {
-       "id": "env-terrain-remains",
-       "longest.min": 0.1,
-       "longest.max": 1,
-       "thin.min": 0.005,
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "env-terrain-remains-shell",
-         "longest.min": 0.1,
-         "longest.max": 0.3,
-         "thin.min": 0.005
-        },
-        {
-         "id": "env-terrain-remains-bone",
-         "longest.min": 0.45,
-         "longest.max": 3,
-         "children": [
-          {
-           "id": "env-terrain-remains-bone-limb",
-           "longest.min": 0.15,
-           "longest.max": 0.35,
-           "scale": {
-            "big": 1.5
-           }
-          },
-          {
-           "id": "env-terrain-remains-bone-fish",
-           "longest.min": 0.25,
-           "longest.max": 0.5,
-           "thin.min": 0.005
-          },
-          {
-           "id": "env-terrain-remains-bone-ribcage",
-           "longest.min": 0.25,
-           "longest.max": 0.4,
-           "scale": {
-            "big": 3
-           }
-          },
-          {
-           "id": "env-terrain-remains-bone-spine",
-           "longest.min": 0.45,
-           "longest.max": 1.2
-          },
-          {
-           "id": "env-terrain-remains-bone-skull",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "tpu.max": 10000,
-           "scale": {
-            "big": 4
-           },
-           "children": [
-            {
-             "id": "env-terrain-remains-bone-skull-human",
-             "longest.min": 0.15,
-             "longest.max": 0.4
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "env-terrain-remains-deadwood",
-         "longest.min": 0.45,
-         "longest.max": 1.8,
-         "children": [
-          {
-           "id": "env-terrain-remains-deadwood-tree",
-           "longest.min": 0.7,
-           "longest.max": 3,
-           "scale": {
-            "small": 0.5
-           }
-          },
-          {
-           "id": "env-terrain-remains-deadwood-stump",
-           "longest.min": 0.3,
-           "longest.max": 0.45,
-           "scale": {
-            "big": 2
-           }
-          },
-          {
-           "id": "env-terrain-remains-deadwood-branch",
-           "longest.min": 0.35,
-           "longest.max": 1.2,
-           "thin.min": 0.005
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "env-living",
-     "children": [
-      {
-       "id": "env-living-fungi",
-       "longest.min": 0.05,
-       "longest.max": 0.3,
-       "band": [
-        "ivory"
-       ],
-       "thin.min": 0.005
-      },
-      {
-       "id": "env-living-flora",
-       "children": [
-        {
-         "id": "env-living-flora-plant",
-         "longest.min": 0.45,
-         "longest.max": 1,
-         "thin.min": 0.005,
-         "tpu.max": 10000,
-         "band.leaf": [
-          "moss"
-         ],
-         "children": [
-          {
-           "id": "env-living-flora-plant-bamboo",
-           "longest.min": 0.7,
-           "longest.max": 2
-          },
-          {
-           "id": "env-living-flora-plant-bush",
-           "longest.min": 0.25,
-           "longest.max": 0.9
-          },
-          {
-           "id": "env-living-flora-plant-flower",
-           "longest.min": 0.2,
-           "longest.max": 0.45,
-           "thin.min": 0.005
-          },
-          {
-           "id": "env-living-flora-plant-grass",
-           "longest.min": 0.1,
-           "longest.max": 0.4,
-           "thin.min": 0.005,
-           "band": [
-            "moss"
-           ]
-          },
-          {
-           "id": "env-living-flora-plant-leafy",
-           "longest.min": 0.35,
-           "longest.max": 0.7,
-           "thin.min": 0.005,
-           "scale": {
-            "small": {
-             "longest.min": 0.15,
-             "longest.max": 0.35
-            },
-            "big": 2
-           },
-           "children": [
-            {
-             "id": "env-living-flora-plant-leafy-potted",
-             "longest.min": 0.3,
-             "longest.max": 0.8,
-             "scale": {
-              "small": {
-               "longest.min": 0.25,
-               "longest.max": 0.4
-              },
-              "big": 2
-             }
-            }
-           ]
-          },
-          {
-           "id": "env-living-flora-plant-cactus",
-           "longest.min": 0.3,
-           "longest.max": 0.5,
-           "scale": {
-            "small": {
-             "longest.min": 0.1,
-             "longest.max": 0.4
-            },
-            "big": {
-             "longest.min": 0.4,
-             "longest.max": 1.6
-            }
-           },
-           "children": [
-            {
-             "id": "env-living-flora-plant-cactus-potted",
-             "longest.min": 0.2,
-             "longest.max": 0.35
-            },
-            {
-             "id": "env-living-flora-plant-cactus-saguaro",
-             "longest.min": 0.3,
-             "longest.max": 0.5
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "env-living-flora-tree",
-         "longest.min": 1,
-         "longest.max": 3,
-         "band": [
-          "hunter"
-         ],
-         "scale": {
-          "small": 0.5
-         },
-         "children": [
-          {
-           "id": "env-living-flora-tree-conifer",
-           "longest.min": 0.8,
-           "longest.max": 3
-          },
-          {
-           "id": "env-living-flora-tree-palm",
-           "longest.min": 1,
-           "longest.max": 2.5,
-           "band": [
-            "moss"
-           ]
-          },
-          {
-           "id": "env-living-flora-tree-poplar",
-           "longest.min": 1.2,
-           "longest.max": 2.5
-          }
-         ]
-        },
-        {
-         "id": "env-living-flora-waterplant",
-         "longest.min": 0.1,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "band.leaf": [
-          "moss"
-         ],
-         "children": [
-          {
-           "id": "env-living-flora-waterplant-cattail",
-           "longest.min": 0.3,
-           "longest.max": 0.6
-          },
-          {
-           "id": "env-living-flora-waterplant-lilypad",
-           "longest.min": 0.15,
-           "longest.max": 0.5
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "env-living-fauna",
-       "longest.min": 0.05,
-       "longest.max": 0.6,
-       "thin.min": 0.005,
-       "tpu.max": 10000,
-       "children": [
-        {
-         "id": "env-living-fauna-starfish",
-         "longest.min": 0.15,
-         "longest.max": 0.25,
-         "scale": {
-          "big": {
-           "longest.min": 0.15,
-           "longest.max": 0.25
-          }
-         }
-        },
-        {
-         "id": "env-living-fauna-bird",
-         "longest.min": 0.1,
-         "longest.max": 0.2,
-         "scale": {
-          "big": {
-           "longest.min": 0.45,
-           "longest.max": 0.7
-          }
-         }
-        },
-        {
-         "id": "env-living-fauna-insect",
-         "longest.min": 0.05,
-         "longest.max": 0.1
-        },
-        {
-         "id": "env-living-fauna-mammal",
-         "longest.min": 0.4,
-         "longest.max": 3
-        },
-        {
-         "id": "env-living-fauna-fantasy",
-         "longest.min": 1.4,
-         "longest.max": 6.5
-        },
-        {
-         "id": "env-living-fauna-amphibian",
-         "longest.min": 0.05,
-         "longest.max": 0.6
-        },
-        {
-         "id": "env-living-fauna-coral",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "tpu.max": 5000
-        },
-        {
-         "id": "env-living-fauna-fish",
-         "longest.min": 0.2,
-         "longest.max": 0.6,
-         "scale": {
-          "big": {
-           "longest.min": 0.7,
-           "longest.max": 1.6
-          }
-         },
-         "children": [
-          {
-           "id": "env-living-fauna-fish-shark",
-           "longest.min": 1,
-           "longest.max": 2
-          },
-          {
-           "id": "env-living-fauna-fish-reef",
-           "longest.min": 0.15,
-           "longest.max": 0.5
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "sym",
    "longest.min": 0.2,
    "longest.max": 1.2,
@@ -2931,30 +2074,6 @@
      ]
     },
     {
-     "id": "sweep-siege",
-     "longest.min": 1.6,
-     "longest.max": 5,
-     "mat.metal": [
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "thin.min": 0.012,
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "sweep-siege-cannon",
-       "longest.min": 0.5,
-       "longest.max": 1.2
-      },
-      {
-       "id": "sweep-siege-catapult",
-       "longest.min": 1.6,
-       "longest.max": 5
-      }
-     ]
-    },
-    {
      "id": "sweep-target",
      "longest.min": 0.9,
      "longest.max": 1.6,
@@ -2968,9 +2087,6 @@
        "bands.max": 8
       }
      ]
-    },
-    {
-     "id": "sweep-explosive"
     },
     {
      "id": "sweep-attachment"
@@ -5165,6 +4281,896 @@
        "tpu.max": 5000,
        "band.ceramic": [
         "ivory"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "handheldtool",
+   "children": [
+    {
+     "id": "handheldtool-craft",
+     "longest.min": 0.15,
+     "longest.max": 0.45,
+     "thin.min": 0.005,
+     "mat.wood": "wood-light",
+     "scale": {
+      "small": 0.5
+     },
+     "mat.metal": [
+      "metal-steel"
+     ],
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "handheldtool-craft-brush",
+       "longest.min": 0.15,
+       "longest.max": 0.35
+      },
+      {
+       "id": "handheldtool-craft-saw",
+       "longest.min": 0.35,
+       "longest.max": 0.5
+      },
+      {
+       "id": "handheldtool-craft-wrench",
+       "longest.min": 0.2,
+       "longest.max": 0.3
+      },
+      {
+       "id": "handheldtool-craft-screwdriver",
+       "longest.min": 0.2,
+       "longest.max": 0.3
+      },
+      {
+       "id": "handheldtool-craft-blade",
+       "longest.min": 0.15,
+       "longest.max": 0.45
+      },
+      {
+       "id": "handheldtool-craft-gripper",
+       "longest.min": 0.15,
+       "longest.max": 0.4
+      },
+      {
+       "id": "handheldtool-craft-crowbar",
+       "longest.min": 0.35,
+       "longest.max": 0.5
+      },
+      {
+       "id": "handheldtool-craft-sledgehammer",
+       "longest.min": 0.45,
+       "longest.max": 0.6,
+       "mat.wood": "wood-dark"
+      },
+      {
+       "id": "handheldtool-craft-hammer",
+       "longest.min": 0.2,
+       "longest.max": 0.3,
+       "children": [
+        {
+         "id": "handheldtool-craft-hammer-mallet",
+         "longest.min": 0.25,
+         "longest.max": 0.35
+        }
+       ]
+      },
+      {
+       "id": "handheldtool-craft-shaping",
+       "longest.min": 0.2,
+       "longest.max": 0.35,
+       "children": [
+        {
+         "id": "handheldtool-craft-shaping-trowel",
+         "longest.min": 0.3,
+         "longest.max": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "handheldtool-field",
+     "longest.min": 0.5,
+     "longest.max": 0.8,
+     "mat.wood": "wood-dark",
+     "mat.metal": [
+      "metal-steel"
+     ],
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "handheldtool-field-pitchfork",
+       "longest.min": 0.5,
+       "longest.max": 1
+      },
+      {
+       "id": "handheldtool-field-scythe",
+       "longest.min": 0.7,
+       "longest.max": 1
+      },
+      {
+       "id": "handheldtool-field-pickaxe",
+       "longest.min": 0.35,
+       "longest.max": 0.5,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold"
+       ],
+       "thin.min": 0.005
+      },
+      {
+       "id": "handheldtool-field-shovel",
+       "longest.min": 0.45,
+       "longest.max": 0.6
+      },
+      {
+       "id": "handheldtool-field-broom",
+       "longest.min": 0.6,
+       "longest.max": 0.8,
+       "thin.min": 0.012
+      },
+      {
+       "id": "handheldtool-field-rod",
+       "longest.min": 0.6,
+       "longest.max": 1.2,
+       "thin.min": 0.005
+      },
+      {
+       "id": "handheldtool-field-rake",
+       "longest.min": 0.6,
+       "longest.max": 0.9,
+       "thin.min": 0.012
+      },
+      {
+       "id": "handheldtool-field-garden",
+       "longest.min": 0.25,
+       "longest.max": 0.4,
+       "scale": {
+        "small": 0.5
+       },
+       "thin.min": 0.005,
+       "mat.wood": "wood-light"
+      }
+     ]
+    },
+    {
+     "id": "handheldtool-utensil",
+     "longest.min": 0.15,
+     "tpu.max": 5000,
+     "longest.max": 0.3,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "children": [
+      {
+       "id": "handheldtool-utensil-spatula",
+       "longest.min": 0.25,
+       "longest.max": 0.35,
+       "thin.min": 0.005,
+       "band.ceramic": [
+        "terracotta",
+        "sienna"
+       ]
+      },
+      {
+       "id": "handheldtool-utensil-whisk",
+       "longest.min": 0.25,
+       "longest.max": 0.35,
+       "thin.min": 0.005,
+       "band.ceramic": [
+        "terracotta",
+        "sienna"
+       ]
+      },
+      {
+       "id": "handheldtool-utensil-rollingpin",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "terracotta",
+        "sienna"
+       ]
+      },
+      {
+       "id": "handheldtool-utensil-cutlery",
+       "longest.max": 0.35,
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "band.ceramic": [
+        "ivory",
+        "terracotta"
+       ],
+       "children": [
+        {
+         "id": "handheldtool-utensil-cutlery-chopsticks",
+         "longest.min": 0.2,
+         "longest.max": 0.3
+        },
+        {
+         "id": "handheldtool-utensil-cutlery-fork",
+         "longest.min": 0.2,
+         "longest.max": 0.25
+        }
+       ]
+      },
+      {
+       "id": "handheldtool-utensil-spoon",
+       "longest.min": 0.2,
+       "longest.max": 0.3,
+       "thin.min": 0.005,
+       "band.ceramic": [
+        "terracotta",
+        "sienna"
+       ],
+       "children": [
+        {
+         "id": "handheldtool-utensil-spoon-ladle",
+         "longest.min": 0.3,
+         "longest.max": 0.4
+        }
+       ]
+      },
+      {
+       "id": "handheldtool-utensil-knife",
+       "longest.min": 0.2,
+       "longest.max": 0.35,
+       "thin.min": 0.005,
+       "band.ceramic": [
+        "terracotta",
+        "sienna"
+       ],
+       "children": [
+        {
+         "id": "handheldtool-utensil-knife-cleaver",
+         "longest.min": 0.25,
+         "longest.max": 0.35
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weapon",
+   "children": [
+    {
+     "id": "weapon-handheldweapon",
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "weapon-handheldweapon-melee",
+       "longest.min": 0.25,
+       "longest.max": 0.7,
+       "band.textile-cloth": [
+        "taupe"
+       ],
+       "thin.min": 0.012,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "children": [
+        {
+         "id": "weapon-handheldweapon-melee-dagger",
+         "longest.min": 0.25,
+         "longest.max": 0.5
+        },
+        {
+         "id": "weapon-handheldweapon-melee-warhammer",
+         "longest.min": 0.3,
+         "longest.max": 0.5
+        },
+        {
+         "id": "weapon-handheldweapon-melee-spear",
+         "longest.min": 0.7,
+         "longest.max": 1.2
+        },
+        {
+         "id": "weapon-handheldweapon-melee-club",
+         "longest.min": 0.35,
+         "longest.max": 0.6,
+         "mat.metal": [
+          "metal-steel",
+          "metal-iron-mid",
+          "metal-gold",
+          "metal-copper"
+         ]
+        },
+        {
+         "id": "weapon-handheldweapon-melee-fist",
+         "longest.min": 0.05,
+         "longest.max": 0.2
+        },
+        {
+         "id": "weapon-handheldweapon-melee-sword",
+         "longest.min": 0.4,
+         "longest.max": 0.7,
+         "scale": {
+          "small": 0.75,
+          "big": 1.25
+         },
+         "children": [
+          {
+           "id": "weapon-handheldweapon-melee-sword-broad",
+           "longest.min": 0.45,
+           "longest.max": 0.7
+          },
+          {
+           "id": "weapon-handheldweapon-melee-sword-curved",
+           "longest.min": 0.45,
+           "longest.max": 0.8
+          },
+          {
+           "id": "weapon-handheldweapon-melee-sword-great",
+           "scale": {
+            "small": 0.75,
+            "big": {
+             "longest.min": 0.5,
+             "longest.max": 1
+            }
+           }
+          },
+          {
+           "id": "weapon-handheldweapon-melee-sword-short",
+           "longest.min": 0.4,
+           "longest.max": 0.6,
+           "scale": {
+            "small": {
+             "longest.min": 0.35,
+             "longest.max": 0.6
+            },
+            "big": 1.25
+           }
+          }
+         ]
+        },
+        {
+         "id": "weapon-handheldweapon-melee-axe",
+         "longest.min": 0.3,
+         "longest.max": 0.7,
+         "children": [
+          {
+           "id": "weapon-handheldweapon-melee-axe-single",
+           "longest.min": 0.3,
+           "longest.max": 0.6
+          },
+          {
+           "id": "weapon-handheldweapon-melee-axe-double",
+           "longest.min": 0.35,
+           "longest.max": 0.6
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "weapon-handheldweapon-ranged",
+       "longest.min": 0.25,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "children": [
+        {
+         "id": "weapon-handheldweapon-ranged-bow",
+         "longest.min": 0.45,
+         "longest.max": 0.7,
+         "thin.min": 0.005,
+         "band.textile-cloth": [
+          "taupe"
+         ]
+        },
+        {
+         "id": "weapon-handheldweapon-ranged-crossbow",
+         "longest.min": 0.35,
+         "longest.max": 0.5,
+         "thin.min": 0.005
+        },
+        {
+         "id": "weapon-handheldweapon-ranged-throwing",
+         "longest.min": 0.1,
+         "longest.max": 0.6
+        },
+        {
+         "id": "weapon-handheldweapon-ranged-launcher",
+         "longest.min": 0.45,
+         "longest.max": 0.6
+        },
+        {
+         "id": "weapon-handheldweapon-ranged-firearm",
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper",
+          "metal-iron-mid"
+         ],
+         "children": [
+          {
+           "id": "weapon-handheldweapon-ranged-firearm-smg",
+           "longest.min": 0.35,
+           "longest.max": 0.5
+          },
+          {
+           "id": "weapon-handheldweapon-ranged-firearm-shotgun",
+           "longest.min": 0.5,
+           "longest.max": 0.7
+          },
+          {
+           "id": "weapon-handheldweapon-ranged-firearm-handgun",
+           "longest.min": 0.2,
+           "longest.max": 0.35
+          },
+          {
+           "id": "weapon-handheldweapon-ranged-firearm-rifle",
+           "longest.min": 0.4,
+           "longest.max": 0.8
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "weapon-handheldweapon-magic",
+       "longest.min": 0.25,
+       "longest.max": 0.4,
+       "band.textile-cloth": [
+        "taupe"
+       ],
+       "thin.min": 0.012,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "children": [
+        {
+         "id": "weapon-handheldweapon-magic-staff",
+         "longest.min": 0.5,
+         "longest.max": 0.8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "weapon-explosives"
+    },
+    {
+     "id": "weapon-siege",
+     "longest.min": 1.6,
+     "longest.max": 5,
+     "mat.metal": [
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "thin.min": 0.012,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "weapon-siege-cannon",
+       "longest.min": 0.5,
+       "longest.max": 1.2
+      },
+      {
+       "id": "weapon-siege-catapult",
+       "longest.min": 1.6,
+       "longest.max": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "biota",
+   "longest.min": 0.9,
+   "longest.max": 1.4,
+   "tpu.max": 5000,
+   "children": [
+    {
+     "id": "biota-fungi",
+     "longest.min": 0.05,
+     "longest.max": 0.3,
+     "band": [
+      "ivory"
+     ],
+     "thin.min": 0.005
+    },
+    {
+     "id": "biota-flora",
+     "children": [
+      {
+       "id": "biota-flora-plant",
+       "longest.min": 0.45,
+       "longest.max": 1,
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "band.leaf": [
+        "moss"
+       ],
+       "children": [
+        {
+         "id": "biota-flora-plant-bamboo",
+         "longest.min": 0.7,
+         "longest.max": 2
+        },
+        {
+         "id": "biota-flora-plant-bush",
+         "longest.min": 0.25,
+         "longest.max": 0.9
+        },
+        {
+         "id": "biota-flora-plant-flower",
+         "longest.min": 0.2,
+         "longest.max": 0.45,
+         "thin.min": 0.005
+        },
+        {
+         "id": "biota-flora-plant-grass",
+         "longest.min": 0.1,
+         "longest.max": 0.4,
+         "thin.min": 0.005,
+         "band": [
+          "moss"
+         ]
+        },
+        {
+         "id": "biota-flora-plant-leafy",
+         "longest.min": 0.35,
+         "longest.max": 0.7,
+         "thin.min": 0.005,
+         "scale": {
+          "small": {
+           "longest.min": 0.15,
+           "longest.max": 0.35
+          },
+          "big": 2
+         },
+         "children": [
+          {
+           "id": "biota-flora-plant-leafy-potted",
+           "longest.min": 0.3,
+           "longest.max": 0.8,
+           "scale": {
+            "small": {
+             "longest.min": 0.25,
+             "longest.max": 0.4
+            },
+            "big": 2
+           }
+          }
+         ]
+        },
+        {
+         "id": "biota-flora-plant-cactus",
+         "longest.min": 0.3,
+         "longest.max": 0.5,
+         "scale": {
+          "small": {
+           "longest.min": 0.1,
+           "longest.max": 0.4
+          },
+          "big": {
+           "longest.min": 0.4,
+           "longest.max": 1.6
+          }
+         },
+         "children": [
+          {
+           "id": "biota-flora-plant-cactus-potted",
+           "longest.min": 0.2,
+           "longest.max": 0.35
+          },
+          {
+           "id": "biota-flora-plant-cactus-saguaro",
+           "longest.min": 0.3,
+           "longest.max": 0.5
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "biota-flora-tree",
+       "longest.min": 1,
+       "longest.max": 3,
+       "band": [
+        "hunter"
+       ],
+       "scale": {
+        "small": 0.5
+       },
+       "children": [
+        {
+         "id": "biota-flora-tree-conifer",
+         "longest.min": 0.8,
+         "longest.max": 3
+        },
+        {
+         "id": "biota-flora-tree-palm",
+         "longest.min": 1,
+         "longest.max": 2.5,
+         "band": [
+          "moss"
+         ]
+        },
+        {
+         "id": "biota-flora-tree-poplar",
+         "longest.min": 1.2,
+         "longest.max": 2.5
+        }
+       ]
+      },
+      {
+       "id": "biota-flora-waterplant",
+       "longest.min": 0.1,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "band.leaf": [
+        "moss"
+       ],
+       "children": [
+        {
+         "id": "biota-flora-waterplant-cattail",
+         "longest.min": 0.3,
+         "longest.max": 0.6
+        },
+        {
+         "id": "biota-flora-waterplant-lilypad",
+         "longest.min": 0.15,
+         "longest.max": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "biota-fauna",
+     "longest.min": 0.05,
+     "longest.max": 0.6,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "biota-fauna-starfish",
+       "longest.min": 0.15,
+       "longest.max": 0.25,
+       "scale": {
+        "big": {
+         "longest.min": 0.15,
+         "longest.max": 0.25
+        }
+       }
+      },
+      {
+       "id": "biota-fauna-bird",
+       "longest.min": 0.1,
+       "longest.max": 0.2,
+       "scale": {
+        "big": {
+         "longest.min": 0.45,
+         "longest.max": 0.7
+        }
+       }
+      },
+      {
+       "id": "biota-fauna-insect",
+       "longest.min": 0.05,
+       "longest.max": 0.1
+      },
+      {
+       "id": "biota-fauna-mammal",
+       "longest.min": 0.4,
+       "longest.max": 3
+      },
+      {
+       "id": "biota-fauna-fantasy",
+       "longest.min": 1.4,
+       "longest.max": 6.5
+      },
+      {
+       "id": "biota-fauna-amphibian",
+       "longest.min": 0.05,
+       "longest.max": 0.6
+      },
+      {
+       "id": "biota-fauna-coral",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "tpu.max": 5000
+      },
+      {
+       "id": "biota-fauna-fish",
+       "longest.min": 0.2,
+       "longest.max": 0.6,
+       "scale": {
+        "big": {
+         "longest.min": 0.7,
+         "longest.max": 1.6
+        }
+       },
+       "children": [
+        {
+         "id": "biota-fauna-fish-shark",
+         "longest.min": 1,
+         "longest.max": 2
+        },
+        {
+         "id": "biota-fauna-fish-reef",
+         "longest.min": 0.15,
+         "longest.max": 0.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terrain",
+   "tpu.max": 3000,
+   "longest.min": 0.9,
+   "longest.max": 1.4,
+   "children": [
+    {
+     "id": "terrain-mountain",
+     "high.min": 2,
+     "high.max": 4
+    },
+    {
+     "id": "terrain-rock",
+     "longest.min": 0.45,
+     "longest.max": 0.7,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "terrain-rock-formation",
+       "longest.min": 0.6,
+       "longest.max": 5
+      },
+      {
+       "id": "terrain-rock-boulder",
+       "longest.min": 0.35,
+       "longest.max": 1.6
+      },
+      {
+       "id": "terrain-rock-cobble",
+       "longest.min": 0.15,
+       "longest.max": 0.6
+      },
+      {
+       "id": "terrain-rock-pebble",
+       "longest.min": 0.1,
+       "longest.max": 0.3
+      }
+     ]
+    },
+    {
+     "id": "terrain-ground",
+     "children": [
+      {
+       "id": "terrain-ground-field",
+       "longest.min": 1,
+       "longest.max": 4
+      },
+      {
+       "id": "terrain-ground-patch",
+       "longest.min": 0.5,
+       "longest.max": 3
+      },
+      {
+       "id": "terrain-ground-pit",
+       "longest.min": 1.2,
+       "longest.max": 3
+      }
+     ]
+    },
+    {
+     "id": "terrain-remains",
+     "longest.min": 0.1,
+     "longest.max": 1,
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "terrain-remains-shell",
+       "longest.min": 0.1,
+       "longest.max": 0.3,
+       "thin.min": 0.005
+      },
+      {
+       "id": "terrain-remains-bone",
+       "longest.min": 0.45,
+       "longest.max": 3,
+       "children": [
+        {
+         "id": "terrain-remains-bone-limb",
+         "longest.min": 0.15,
+         "longest.max": 0.35,
+         "scale": {
+          "big": 1.5
+         }
+        },
+        {
+         "id": "terrain-remains-bone-fish",
+         "longest.min": 0.25,
+         "longest.max": 0.5,
+         "thin.min": 0.005
+        },
+        {
+         "id": "terrain-remains-bone-ribcage",
+         "longest.min": 0.25,
+         "longest.max": 0.4,
+         "scale": {
+          "big": 3
+         }
+        },
+        {
+         "id": "terrain-remains-bone-spine",
+         "longest.min": 0.45,
+         "longest.max": 1.2
+        },
+        {
+         "id": "terrain-remains-bone-skull",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "tpu.max": 10000,
+         "scale": {
+          "big": 4
+         },
+         "children": [
+          {
+           "id": "terrain-remains-bone-skull-human",
+           "longest.min": 0.15,
+           "longest.max": 0.4
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "terrain-remains-deadwood",
+       "longest.min": 0.45,
+       "longest.max": 1.8,
+       "children": [
+        {
+         "id": "terrain-remains-deadwood-tree",
+         "longest.min": 0.7,
+         "longest.max": 3,
+         "scale": {
+          "small": 0.5
+         }
+        },
+        {
+         "id": "terrain-remains-deadwood-stump",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "scale": {
+          "big": 2
+         }
+        },
+        {
+         "id": "terrain-remains-deadwood-branch",
+         "longest.min": 0.35,
+         "longest.max": 1.2,
+         "thin.min": 0.005
+        }
        ]
       }
      ]

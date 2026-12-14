@@ -39,13 +39,13 @@ const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
     branches: ['container-dish-plate', 'container-vessel-bowl', 'container-dish-condiment', 'container-dish-serving', 'container-vessel-drinkware', 'container-vessel-kettle', 'container-dish-board', 'container-dish-block', 'container-vessel-pan', 'container-vessel-cookpot', 'buildpart-fixed-fireplace', 'buildpart-fixed-sink', 'buildpart-fixed-towelroll', 'householdfurnishing-furniture-seating-bench', 'lighting-lantern', 'householdfurnishing', 'buildpart-fixed-counter', 'buildpart-fixed-towelrail', 'lighting-wall', 'lighting-ceiling', 'buildpart-fixed-cabinet', 'buildpart-fixed-toilet', 'buildpart-fixed-bath', 'householdfurnishing-furniture-mirror', 'buildpart-fixed-shower', 'buildpart-fixed-towelrail', 'decor', 'food',
-      'resource', 'sym', 'device-instrument-musical', 'actor-held-utensil', 'lighting', 'device-instrument'],
+      'resource', 'sym', 'device-instrument-musical', 'handheldtool-utensil', 'lighting', 'device-instrument'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
   { id: 'vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
-    branches: ['actor', 'sweep-target', 'sweep-siege', 'sweep-forge',
+    branches: ['actor', 'handheldtool', 'weapon', 'sweep-target', 'sweep-forge',
       'device-instrument-measuring-scale', 'device-instrument-measuring-optic', 'resource-material-part', 'resource-material-stock-beam', 'resource-material-stock-bar', 'resource-material-stock-rope', 'resource-material-stock-cloth',
       'resource-currency', 'resource-knowledge', 'resource-consumable', 'sweep',
       'infra-trap', 'lighting-torch', 'lighting-work', 'device', 'sports'],
@@ -53,8 +53,8 @@ const SCALE_TABS = [
   { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building', 'infra', 'barrier', 'lighting-street', 'lighting-stonelantern', 'infra-route-road', 'infra-route-path', 'infra-route-track', 'infra-route-bridge', 'resource-material-stock-pipe', 'sports-play-playground', 'infra-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'buildpart-fixed', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',
     'infra-marker-sign', 'infra-marker-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'buildpart-fixed-fireplace'] },
   { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['buildpart-chimney', 'buildpart-window', 'buildpart-pillar', 'infra-route-tunnel', 'infra-puzzle', 'infra-route-ramp', 'buildpart-fixed-door', 'barrier-gate', 'buildpart-floor', 'buildpart-roof', 'buildpart-wall', 'barrier-rampart', 'barrier-gate-arch', 'buildpart-doorway', 'buildpart-stairs', 'infra-route-ladder', 'infra-platform'] },
-  { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
-  { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['env'] },
+  { id: 'biota-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['biota-flora', 'biota-fungi'] },
+  { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['terrain', 'biota'] },
 ];
 
 const tabOf = (kind) => {
@@ -70,16 +70,16 @@ const tabOf = (kind) => {
 };
 
 const TOP_VIEW = new Set(['container-dish-plate', 'householdfurnishing-softfurnishing-rug', 'householdfurnishing-softfurnishing-mat',
-  'buildpart-floor', 'env-terrain-remains', 'env-terrain-ground']);
+  'buildpart-floor', 'terrain-remains', 'terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
-const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-deadwood-branch',
-  'env-living-flora-plant-flower', 'env-living-flora-plant-grass', 'env-living-fungi', 'container-vessel-bottle',
+const SHORT_RULER = new Set(['terrain-rock-pebble', 'terrain-remains-deadwood-branch',
+  'biota-flora-plant-flower', 'biota-flora-plant-grass', 'biota-fungi', 'container-vessel-bottle',
   'container-box-chest', 'container-vessel-bucket', 'food',
-  'resource-material-raw', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
+  'resource-material-raw', 'weapon-handheldweapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'sweep-key', 'resource-knowledge-book', 'actor-held-utensil'];
+const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'sweep-key', 'resource-knowledge-book', 'handheldtool-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 
@@ -88,7 +88,7 @@ const rulerHeight = (kind) =>
     ? SHORT_RULER_HEIGHT
     : undefined;
 
-const WIDE_ROW = new Set(['vehicle-water-ship', 'vehicle-water-boat', 'env-terrain-mountain']);
+const WIDE_ROW = new Set(['vehicle-water-ship', 'vehicle-water-boat', 'terrain-mountain']);
 
 const SKIP = new Set([
   'ken-pirate/ship-pirate-small', 'ken-pirate/ship-pirate-medium', 'ken-pirate/ship-pirate-large',
