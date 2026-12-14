@@ -19125,7 +19125,7 @@
    ]
   },
   {
-   "id": "sweep-gym",
+   "id": "sports-sport-gear-gym",
    "name": "Gym",
    "type": "kind",
    "description": "Gym weight or machine: dumbbell, barbell, kettlebell, plates, treadmill, exercise bike, power rack, punching bag.",
@@ -19139,7 +19139,9 @@
     "m3-base/hex-dumbbell",
     "m3-base/kettlebell-01",
     "taalei-kit/kettlebell",
-    "m3-base/hand-strengthener"
+    "m3-base/hand-strengthener",
+    "sq-gym/yoga-mats",
+    "sq-gym/dumbbell-rack"
    ]
   },
   {
@@ -21850,7 +21852,6 @@
    "models": [
     "isa-homely/doormat",
     "ken-furniture/rug-doormat",
-    "sq-gym/yoga-mats",
     "lpa-home/mat",
     "isa-bathroom/bath-mat"
    ]
@@ -22585,7 +22586,6 @@
    "description": "Open rack for holding goods or gear: ball or dumbbell rack.",
    "models": [
     "sq-bowling/ball-rack",
-    "sq-gym/dumbbell-rack",
     "sq-fastfood/pass-shelf",
     "styloo-school/shelf-cart",
     "m3-base/wine-rack-01",
@@ -24496,8 +24496,8 @@
    ]
   },
   {
-   "id": "sweep-sport",
-   "name": "Sport",
+   "id": "sports-sport-gear",
+   "name": "Sport gear",
    "type": "kind",
    "description": "bat, golf club, hockey stick, frisbee, table tennis paddle, bowling pin, dart, goal, skateboard",
    "models": [
@@ -24529,8 +24529,6 @@
     "kay-mixed/rollerskate-pair",
     "sq-rink/skates-pair-a",
     "sq-rink/skates-pair-b",
-    "sq-casino/chip-tray",
-    "sq-casino/chip-stack-red",
     "quat-fishing/lure-a",
     "quat-fishing/lure-b",
     "quat-fishing/lure-c",
@@ -24541,18 +24539,12 @@
     "ken-arena/trophy",
     "m3-base/trophy",
     "taalei-kit/trophy",
-    "sq-casino/craps-table",
-    "sq-cards/play-table",
-    "sq-cards/playmat",
     "western/pool-table",
-    "sq-casino/roulette-table",
-    "lpa-west/table-b",
-    "styloo-school/table-tennis",
-    "sq-casino/roulette-wheel"
+    "styloo-school/table-tennis"
    ]
   },
   {
-   "id": "sweep-sport-ball",
+   "id": "sports-sport-ball",
    "name": "Ball",
    "type": "kind",
    "description": "Ball for a sport or game.",
@@ -26162,14 +26154,9 @@
    "type": "kind",
    "description": "Body-shaped or post-shaped stand to strike in practice.",
    "models": [
-    "rgp-asia/training-dummy",
-    "quat-props/training-dummy",
-    "wizp-asia/training-post",
     "medieval-forge/armor-stand",
     "rgp-props/mannequin-2-a",
     "rgp-props/mannequin-1-a",
-    "kay-proto/dummy-base",
-    "rgp-medieval/training-dummy",
     "rey-studio/mannequin",
     "taalei-kit/scarecrow",
     "taalei-kit/scarecrow-pumpkin",
@@ -26177,8 +26164,8 @@
    ]
   },
   {
-   "id": "sweep-target-bullseye",
-   "name": "Bullseye",
+   "id": "sports-sport-target",
+   "name": "Target",
    "type": "kind",
    "description": "Ringed face to shoot or throw at.",
    "models": [
@@ -26199,6 +26186,19 @@
     "ken-blaster/target-large",
     "rgp-medieval/archery-target-high",
     "rgp-medieval/archery-target"
+   ]
+  },
+  {
+   "id": "sports-sport-dummy",
+   "name": "Training dummy",
+   "type": "kind",
+   "description": "training dummy, training post",
+   "models": [
+    "quat-props/training-dummy",
+    "rgp-asia/training-dummy",
+    "rgp-medieval/training-dummy",
+    "wizp-asia/training-post",
+    "kay-proto/dummy-base"
    ]
   },
   {
@@ -30503,7 +30503,28 @@
    ]
   },
   {
-   "id": "sweep-toy",
+   "id": "sports-play-gambling",
+   "name": "Gambling",
+   "type": "kind",
+   "description": "Gambling and table game equipment: casino and card tables, roulette, chips, dice.",
+   "models": [
+    "sq-casino/craps-table",
+    "sq-casino/roulette-table",
+    "sq-casino/roulette-wheel",
+    "sq-casino/chip-tray",
+    "sq-casino/chip-stack-red",
+    "sq-cards/play-table",
+    "sq-cards/playmat",
+    "lpa-west/table-b",
+    "sq-casino/card-spread",
+    "m3-base/d6-dice",
+    "m3-base/d6-rounded-dice",
+    "taalei-kit/dice",
+    "taalei-kit/dice-pair"
+   ]
+  },
+  {
+   "id": "sports-play-toy",
    "name": "Toy",
    "type": "kind",
    "description": "toy, plushie, puzzle cube, pacifier, sled",
@@ -30555,11 +30576,6 @@
     "ken-proto/vehicle-convertible",
     "isa-playground/cart",
     "taalei-kit/newtons-cradle",
-    "sq-casino/card-spread",
-    "m3-base/d6-dice",
-    "m3-base/d6-rounded-dice",
-    "taalei-kit/dice",
-    "taalei-kit/dice-pair",
     "kay-mixed/ouija-board",
     "ken-arcade/prize-wheel"
    ]
@@ -31122,8 +31138,8 @@
    ]
   },
   {
-   "id": "infra-playground",
-   "name": "Playground",
+   "id": "sports-play-playground",
+   "name": "Playground equipment",
    "type": "kind",
    "description": "Fixed play equipment: slides, swings, seesaws, climbing frames, roundabouts, spring riders, sandboxes, stepping stumps.",
    "color": "#e0a93b",
@@ -33315,6 +33331,27 @@
     "quat-survival/compass-anim",
     "quat-survival/compass"
    ]
+  },
+  {
+   "id": "sports",
+   "name": "Sport and play",
+   "type": "kind",
+   "description": "Sport and play equipment and accessories.",
+   "models": []
+  },
+  {
+   "id": "sports-play",
+   "name": "Play equipment",
+   "type": "kind",
+   "description": "",
+   "models": []
+  },
+  {
+   "id": "sports-sport",
+   "name": "Sport equipment",
+   "type": "kind",
+   "description": "",
+   "models": []
   },
   {
    "id": "pirate",

@@ -2443,18 +2443,6 @@
      "tpu.max": 5000
     },
     {
-     "id": "infra-playground",
-     "longest.min": 0.3,
-     "longest.max": 2.5,
-     "mat.metal": [
-      "metal-steel",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "thin.min": 0.012,
-     "tpu.max": 5000
-    },
-    {
      "id": "infra-skatepark",
      "longest.min": 0.6,
      "longest.max": 5.5,
@@ -2956,13 +2944,6 @@
    "id": "sweep",
    "children": [
     {
-     "id": "sweep-gym",
-     "longest.min": 0.15,
-     "longest.max": 0.7,
-     "thin.min": 0.005,
-     "tpu.max": 10000
-    },
-    {
      "id": "sweep-key",
      "has": [
       [
@@ -3024,14 +3005,6 @@
      ]
     },
     {
-     "id": "sweep-toy",
-     "longest.min": 0.05,
-     "longest.max": 3.5,
-     "thin.min": 0.005,
-     "bands.max": 9,
-     "tpu.max": 10000
-    },
-    {
      "id": "sweep-siege",
      "longest.min": 1.6,
      "longest.max": 5,
@@ -3067,37 +3040,11 @@
        "longest.max": 0.9,
        "thin.min": 0.005,
        "bands.max": 8
-      },
-      {
-       "id": "sweep-target-bullseye",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
-       "band": [
-        "ivory"
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.15,
-         "longest.max": 0.45
-        }
-       }
       }
      ]
     },
     {
      "id": "sweep-explosive"
-    },
-    {
-     "id": "sweep-sport",
-     "thin.min": 0.005,
-     "palette.textile-cloth-dark": [
-      "hunter"
-     ],
-     "children": [
-      {
-       "id": "sweep-sport-ball"
-      }
-     ]
     },
     {
      "id": "sweep-attachment"
@@ -4971,6 +4918,94 @@
       },
       {
        "id": "instrument-measuring-compass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "children": [
+    {
+     "id": "sports-sport",
+     "children": [
+      {
+       "id": "sports-sport-ball",
+       "thin.min": 0.005,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ]
+      },
+      {
+       "id": "sports-sport-gear",
+       "thin.min": 0.005,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "children": [
+        {
+         "id": "sports-sport-gear-gym",
+         "longest.min": 0.15,
+         "longest.max": 0.7,
+         "thin.min": 0.005,
+         "tpu.max": 10000
+        }
+       ]
+      },
+      {
+       "id": "sports-sport-target",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "band": [
+        "ivory"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.15,
+         "longest.max": 0.45
+        }
+       },
+       "tpu.max": 10000
+      },
+      {
+       "id": "sports-sport-dummy",
+       "longest.min": 0.6,
+       "longest.max": 0.9,
+       "thin.min": 0.005,
+       "bands.max": 8,
+       "tpu.max": 10000
+      }
+     ]
+    },
+    {
+     "id": "sports-play",
+     "children": [
+      {
+       "id": "sports-play-playground",
+       "longest.min": 0.3,
+       "longest.max": 2.5,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "thin.min": 0.012,
+       "tpu.max": 5000
+      },
+      {
+       "id": "sports-play-toy",
+       "longest.min": 0.05,
+       "longest.max": 3.5,
+       "thin.min": 0.005,
+       "bands.max": 9,
+       "tpu.max": 10000
+      },
+      {
+       "id": "sports-play-gambling",
+       "thin.min": 0.005,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ]
       }
      ]
     }
