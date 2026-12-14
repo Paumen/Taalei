@@ -248,7 +248,7 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
 | `M24` | `kind:infra-vehicle-part` | `part:sail` | is | `textile-cloth:` |
 | `M25` | `kind:vehicle-water` | `mat:wood` | min | 2 |
-| `M28` | `kind:resource-knowledge-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M28` | `kind:writing-written-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
 | `M35` | `kind:buildpart-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
 | `M38` | `kind:buildpart-wall \| kind:buildpart-floor \| kind:resource-materials-components-structural-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
@@ -285,8 +285,8 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B40` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
 | `B43` | `kind:sweep-portable-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
-| `B46` | `kind:resource-knowledge-scroll` | `part:text` | is | `slate` |
-| `B47` | `kind:resource-knowledge-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
+| `B46` | `kind:writing-written-scroll` | `part:text` | is | `slate` |
+| `B47` | `kind:writing-written-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
 | `B51` | `kind:biota-flora & !kind:biota-flora-tree \| kind:biota-flora & kind:biota-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
 | `B55` | `kind:biota-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
 | `B57` | `*` | `part:dried stalk` | is | `taupe` |
