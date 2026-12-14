@@ -29416,7 +29416,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 411
+   "count": 373
   },
   {
    "id": "sweep-gym",
@@ -29424,13 +29424,6 @@
    "type": "kind",
    "description": "Gym weight or machine: dumbbell, barbell, kettlebell, plates, treadmill, exercise bike, power rack, punching bag.",
    "count": 10
-  },
-  {
-   "id": "sweep-arcade",
-   "name": "Arcade machine",
-   "type": "kind",
-   "description": "Coin-operated game cabinet: arcade machine, pinball, claw machine, slot machine.",
-   "count": 19
   },
   {
    "id": "sweep-key",
@@ -29553,13 +29546,6 @@
    "count": 7
   },
   {
-   "id": "sweep-kiosk",
-   "name": "Kiosk",
-   "type": "kind",
-   "description": "atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
-   "count": 13
-  },
-  {
    "id": "sweep-attachment",
    "name": "Attachment",
    "type": "kind",
@@ -29607,13 +29593,6 @@
    "type": "kind",
    "description": "Lock or padlock.",
    "count": 3
-  },
-  {
-   "id": "sweep-till",
-   "name": "Till",
-   "type": "kind",
-   "description": "Cash register or checkout counter worked by staff.",
-   "count": 4
   },
   {
    "id": "sweep-musicgear",
@@ -30995,7 +30974,7 @@
    "name": "Device",
    "type": "kind",
    "description": "",
-   "count": 242
+   "count": 280
   },
   {
    "id": "device-appliance",
@@ -31220,6 +31199,34 @@
    "type": "kind",
    "description": "computer terminal, control panel, console (computer)",
    "count": 22
+  },
+  {
+   "id": "device-commercial",
+   "name": "Commercial service",
+   "type": "kind",
+   "description": "Machines that serve customers: self-service and coin-op machines, tills, arcade machines.",
+   "count": 38
+  },
+  {
+   "id": "device-commercial-kiosk",
+   "name": "Kiosk",
+   "type": "kind",
+   "description": "atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
+   "count": 13
+  },
+  {
+   "id": "device-commercial-till",
+   "name": "Till",
+   "type": "kind",
+   "description": "Cash register or checkout counter worked by staff.",
+   "count": 5
+  },
+  {
+   "id": "device-commercial-arcade",
+   "name": "Arcade machine",
+   "type": "kind",
+   "description": "Coin-operated game cabinet: arcade machine, pinball, claw machine, slot machine.",
+   "count": 19
   },
   {
    "id": "instrument",
@@ -32977,6 +32984,7 @@
   "device-appliance-oven",
   "device-appliance-stove",
   "device-appliance-woodstove",
+  "device-commercial-arcade",
   "device-electronics-audio",
   "device-electronics-audio-mic",
   "device-electronics-audio-phone",
@@ -33198,7 +33206,6 @@
   "resource-material-stock-pipe",
   "resource-material-stock-plank",
   "resource-material-stock-rope",
-  "sweep-arcade",
   "sweep-canopy",
   "sweep-canopy-gazebo",
   "sweep-canopy-shelter",
@@ -34828,6 +34835,27 @@
    "longest.min": 0.45,
    "longest.max": 0.7,
    "tpu.max": 10000
+  },
+  "device-commercial": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "device-commercial-arcade": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 1.2,
+   "tpu.max": 10000
+  },
+  "device-commercial-kiosk": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "device-commercial-till": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
   },
   "device-electronics": {
    "high.max": 8,
@@ -36472,12 +36500,6 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
-  "sweep-arcade": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 1.2,
-   "tpu.max": 10000
-  },
   "sweep-attachment": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -36554,11 +36576,6 @@
    "longest.max": 0.3,
    "tpu.max": 10000
   },
-  "sweep-kiosk": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
-  },
   "sweep-lock": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -36625,11 +36642,6 @@
    "longest.min": 0.6,
    "longest.max": 0.9,
    "tpu.max": 10000
-  },
-  "sweep-till": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
   },
   "sweep-toy": {
    "high.max": 8,
@@ -37972,7 +37984,7 @@
    "collection": "3dm",
    "name": "atm",
    "hash": "54c44edb67",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.416,
@@ -38014,14 +38026,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.9,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0157 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.9
   },
   {
    "kit": "3dm-city",
@@ -38261,7 +38266,7 @@
    "collection": "3dm",
    "name": "payphone",
    "hash": "f1194da548",
-   "kind": "sweep",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.315,
@@ -38302,17 +38307,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.56,
+   "thickRel": 0.74,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.023 wants min 0.026"
-    },
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0119 wants min 0.026"
+     "text": "G27 minWall 0.0119 wants min 0.012"
     }
    ]
   },
@@ -38617,7 +38617,7 @@
    "collection": "3dm",
    "name": "parking-meter",
    "hash": "8140464bbe",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.363,
@@ -38665,7 +38665,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.009 wants min 0.026"
+     "text": "G27 minWall 0.009 wants min 0.012"
     }
    ]
   },
@@ -40360,7 +40360,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.53,
+   "thickRel": 0.51,
    "lint": [
     {
      "level": "warning",
@@ -50715,12 +50715,12 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.46,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
+     "text": "I01 thickRel 0.49 wants min 0.5"
     }
    ]
   },
@@ -53120,7 +53120,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.36,
+   "thickRel": 0.38,
    "lint": [
     {
      "level": "warning",
@@ -103027,7 +103027,7 @@
    "collection": "isa-tt",
    "name": "cash-register-anim",
    "hash": "0b638c6893",
-   "kind": "sweep-till",
+   "kind": "device-commercial-till",
    "size": "s",
    "wdh": [
     0.276,
@@ -103080,12 +103080,12 @@
     "ka_ching"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.54,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0061 wants min 0.026"
+     "text": "G27 minWall 0.0061 wants min 0.012"
     }
    ]
   },
@@ -103094,7 +103094,7 @@
    "collection": "isa-tt",
    "name": "cash-register",
    "hash": "2dec5589dc",
-   "kind": "sweep-till",
+   "kind": "device-commercial-till",
    "size": "s",
    "wdh": [
     0.276,
@@ -103134,12 +103134,12 @@
     "tba"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.54,
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -103845,7 +103845,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 1.03
+   "thickRel": 1.09
   },
   {
    "kit": "isa-bakery",
@@ -103896,7 +103896,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 1.03
+   "thickRel": 1.09
   },
   {
    "kit": "isa-bakery",
@@ -135925,7 +135925,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.9
   },
   {
    "kit": "kay-dun-2",
@@ -161071,7 +161071,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.89
   },
   {
    "kit": "kay-hexagon",
@@ -166885,7 +166885,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.45,
+   "thickRel": 1.54,
    "lint": [
     {
      "level": "warning",
@@ -179126,7 +179126,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.17
   },
   {
    "kit": "kay-space",
@@ -185970,7 +185970,7 @@
    "collection": "ken-mini",
    "name": "air-hockey",
    "hash": "2636964245",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.766,
@@ -186028,7 +186028,7 @@
    "collection": "ken-mini",
    "name": "arcade-machine",
    "hash": "6c6a031eeb",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.498,
@@ -186087,7 +186087,7 @@
    "collection": "ken-mini",
    "name": "basketball-game",
    "hash": "6c823bcdac",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.712,
@@ -186147,7 +186147,7 @@
    "collection": "ken-mini",
    "name": "cash-register",
    "hash": "150923f456",
-   "kind": "sweep-till",
+   "kind": "device-commercial-till",
    "size": "m",
    "wdh": [
     1.077,
@@ -186188,12 +186188,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.53,
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
@@ -186202,7 +186202,7 @@
    "collection": "ken-mini",
    "name": "claw-machine",
    "hash": "8301dde486",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.657,
@@ -186311,7 +186311,7 @@
    "collection": "ken-mini",
    "name": "dance-machine",
    "hash": "fbfa882b42",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.753,
@@ -186423,7 +186423,7 @@
    "collection": "ken-mini",
    "name": "pinball",
    "hash": "dba7110a65",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.672,
@@ -186586,7 +186586,7 @@
    "collection": "ken-mini",
    "name": "slot-machine",
    "hash": "8b3cb1c704",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.593,
@@ -186646,7 +186646,7 @@
    "collection": "ken-mini",
    "name": "ticket-machine",
    "hash": "678242166d",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.474,
@@ -186706,7 +186706,7 @@
    "collection": "ken-mini",
    "name": "vending-machine",
    "hash": "5a8bb4c17c",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.599,
@@ -186755,7 +186755,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0088 wants min 0.026"
+     "text": "G27 minWall 0.0088 wants min 0.012"
     }
    ]
   },
@@ -187644,7 +187644,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.99
   },
   {
    "kit": "ken-arena",
@@ -202719,7 +202719,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.4,
+   "thickRel": 0.42,
    "lint": [
     {
      "level": "warning",
@@ -220577,7 +220577,7 @@
    "collection": "ken-mini",
    "name": "bottle-return-machine",
    "hash": "5654a16099",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.399,
@@ -220623,7 +220623,7 @@
    "collection": "ken-mini",
    "name": "cash-register",
    "hash": "bf703a9b08",
-   "kind": "sweep-till",
+   "kind": "device-commercial-till",
    "size": "m",
    "wdh": [
     1.077,
@@ -220662,7 +220662,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.55
   },
   {
    "kit": "ken-market",
@@ -221254,7 +221254,7 @@
    "collection": "ken-mini",
    "name": "gacha-machine",
    "hash": "47cd04f4d0",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.389,
@@ -221400,7 +221400,7 @@
    "collection": "ken-mini",
    "name": "self-checkout",
    "hash": "d945dd9cda",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-till",
    "size": "m",
    "wdh": [
     0.97,
@@ -221440,7 +221440,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.69
   },
   {
    "kit": "ken-market",
@@ -231891,7 +231891,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.3,
+   "thickRel": 1.38,
    "lint": [
     {
      "level": "warning",
@@ -244218,7 +244218,7 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 0.85
+   "thickRel": 0.9
   },
   {
    "kit": "ken-space",
@@ -244268,7 +244268,7 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 1
+   "thickRel": 1.06
   },
   {
    "kit": "ken-space",
@@ -248809,7 +248809,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.29
+   "thickRel": 1.37
   },
   {
    "kit": "ken-station",
@@ -248863,7 +248863,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.52
+   "thickRel": 1.61
   },
   {
    "kit": "ken-station",
@@ -269336,7 +269336,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.37
+   "thickRel": 0.39
   },
   {
    "kit": "lpa-construction",
@@ -271598,7 +271598,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.75
   },
   {
    "kit": "lpa-construction",
@@ -283308,7 +283308,7 @@
     "lpa",
     "wood-light"
    ],
-   "thickRel": 0.98
+   "thickRel": 1.04
   },
   {
    "kit": "lpa-west",
@@ -287367,7 +287367,7 @@
    "kit": "m3-base",
    "name": "arcade-machine-01",
    "hash": "db52ab6348",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.369,
@@ -295490,7 +295490,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.7
+   "thickRel": 1.8
   },
   {
    "kit": "m3-base",
@@ -295942,7 +295942,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 0.61,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "warning",
@@ -296355,7 +296355,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 6.98,
+   "thickRel": 7.41,
    "lint": [
     {
      "level": "error",
@@ -298970,7 +298970,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.33,
+   "thickRel": 0.35,
    "lint": [
     {
      "level": "warning",
@@ -300879,7 +300879,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.55,
+   "thickRel": 0.58,
    "lint": [
     {
      "level": "warning",
@@ -300931,7 +300931,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/guitar-wall-hanger-01",
-   "thickRel": 0.91
+   "thickRel": 0.97
   },
   {
    "kit": "m3-base",
@@ -300976,7 +300976,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/guitar-wall-hanger-01",
-   "thickRel": 0.91
+   "thickRel": 0.97
   },
   {
    "kit": "m3-base",
@@ -310120,7 +310120,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.17,
+   "thickRel": 1.24,
    "lint": [
     {
      "level": "warning",
@@ -312667,12 +312667,12 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.45,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
+     "text": "I01 thickRel 0.48 wants min 0.5"
     },
     {
      "level": "warning",
@@ -316795,7 +316795,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.59,
+   "thickRel": 0.62,
    "lint": [
     {
      "level": "warning",
@@ -319152,7 +319152,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.53
+   "thickRel": 1.62
   },
   {
    "kit": "m3-base",
@@ -334939,7 +334939,7 @@
     "pm",
     "wood-dark"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.69
   },
   {
    "kit": "pm-store",
@@ -347334,7 +347334,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.57,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "warning",
@@ -375992,7 +375992,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.55
+   "thickRel": 0.59
   },
   {
    "kit": "quat-props",
@@ -378253,7 +378253,7 @@
     "pickup",
     "qua"
    ],
-   "thickRel": 1.41,
+   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -416153,7 +416153,7 @@
     "sailing",
     "wood-dark"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.89
   },
   {
    "kit": "rgp-props",
@@ -421555,7 +421555,7 @@
    "collection": "sq-props",
    "name": "air-hockey-table",
    "hash": "402bc69b66",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.529,
@@ -421606,7 +421606,7 @@
    "collection": "sq-props",
    "name": "arcade-cocktail",
    "hash": "ba6fe2054d",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.715,
@@ -421660,7 +421660,7 @@
    "collection": "sq-props",
    "name": "arcade-upright-alpha",
    "hash": "c17aa59fd5",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.403,
@@ -421716,7 +421716,7 @@
    "collection": "sq-props",
    "name": "arcade-upright-beta",
    "hash": "97e84470c0",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.541,
@@ -421772,7 +421772,7 @@
    "collection": "sq-props",
    "name": "arcade-upright-gamma",
    "hash": "17bb5b8844",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.379,
@@ -421826,7 +421826,7 @@
    "collection": "sq-props",
    "name": "claw-machine",
    "hash": "5b22cadea7",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.454,
@@ -421880,7 +421880,7 @@
    "collection": "sq-props",
    "name": "dance-stage",
    "hash": "281c569ced",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.634,
@@ -421935,7 +421935,7 @@
    "collection": "sq-props",
    "name": "driving-cab",
    "hash": "83954afd84",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.454,
@@ -421986,7 +421986,7 @@
    "collection": "sq-props",
    "name": "pinball",
    "hash": "a74413d8e8",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.415,
@@ -422036,7 +422036,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.888 under min 0.9 (sweep-arcade)"
+     "text": "longest 0.888 under min 0.9 (device-commercial-arcade)"
     },
     {
      "level": "warning",
@@ -422100,7 +422100,7 @@
    "collection": "sq-props",
    "name": "skee-ball",
    "hash": "1c2ce45867",
-   "kind": "sweep-arcade",
+   "kind": "device-commercial-arcade",
    "size": "m",
    "wdh": [
     0.294,
@@ -422192,7 +422192,7 @@
    "collection": "sq-props",
    "name": "ticket-eater",
    "hash": "dfdcc53b30",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.261,
@@ -422249,7 +422249,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0069 wants min 0.026"
+     "text": "G27 minWall 0.0069 wants min 0.012"
     }
    ]
   },
@@ -423329,7 +423329,7 @@
    "collection": "sq-props",
    "name": "gacha-machine",
    "hash": "1ac6554743",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.358,
@@ -423790,7 +423790,7 @@
    "collection": "sq-props",
    "name": "pay-kiosk",
    "hash": "5945bf647d",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.244,
@@ -424694,7 +424694,7 @@
    "collection": "sq-props",
    "name": "popcorn-machine",
    "hash": "2a3361aa1f",
-   "kind": "sweep",
+   "kind": "device-commercial",
    "size": "m",
    "wdh": [
     0.316,
@@ -424743,7 +424743,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 2.11,
+   "thickRel": 1.18,
    "lint": [
     {
      "level": "error",
@@ -424952,7 +424952,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.62,
+   "thickRel": 1.73,
    "lint": [
     {
      "level": "warning",
@@ -426938,7 +426938,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.89,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -441283,7 +441283,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 2.11
+   "thickRel": 2.24
   },
   {
    "kit": "styloo-school",
@@ -445099,7 +445099,7 @@
    "kit": "styloo-school",
    "name": "vending-machine",
    "hash": "ae99d422f4",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.432,
@@ -445147,11 +445147,6 @@
    ],
    "thickRel": 1.01,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.012 wants min 0.026"
-    },
     {
      "level": "error",
      "check": "measures",
@@ -449736,7 +449731,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.7,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -451037,7 +451032,7 @@
    "kit": "taalei-kit",
    "name": "phone-booth-kiosk",
    "hash": "126a616ff3",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.434,
@@ -451091,7 +451086,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0069 wants min 0.026"
+     "text": "G27 minWall 0.0069 wants min 0.012"
     }
    ]
   },
@@ -451099,7 +451094,7 @@
    "kit": "taalei-kit",
    "name": "phone-booth-wooden",
    "hash": "3b5ea7e58d",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.392,
@@ -451156,14 +451151,9 @@
      "text": "G13 bands 6 wants max 5"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.017 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0104 wants min 0.026"
+     "text": "G27 minWall 0.0104 wants min 0.012"
     }
    ]
   },
@@ -451171,7 +451161,7 @@
    "kit": "taalei-kit",
    "name": "phone-booth",
    "hash": "34fe2d0656",
-   "kind": "sweep-kiosk",
+   "kind": "device-commercial-kiosk",
    "size": "m",
    "wdh": [
     0.406,
@@ -451214,14 +451204,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/phone-booth",
-   "thickRel": 1.05,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0174 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.05
   },
   {
    "kit": "taalei-kit",

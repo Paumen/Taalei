@@ -19351,7 +19351,7 @@
    ]
   },
   {
-   "id": "sweep-arcade",
+   "id": "device-commercial-arcade",
    "name": "Arcade machine",
    "type": "kind",
    "description": "Coin-operated game cabinet: arcade machine, pinball, claw machine, slot machine.",
@@ -24559,14 +24559,13 @@
    ]
   },
   {
-   "id": "sweep-kiosk",
+   "id": "device-commercial-kiosk",
    "name": "Kiosk",
    "type": "kind",
    "description": "atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
    "models": [
     "3dm-city/atm",
     "sq-carwash/pay-kiosk",
-    "ken-market/self-checkout",
     "sq-arcade/ticket-eater",
     "ken-market/bottle-return-machine",
     "3dm-city-2/parking-meter",
@@ -24576,7 +24575,8 @@
     "sq-cards/gacha-machine",
     "taalei-kit/phone-booth-kiosk",
     "taalei-kit/phone-booth-wooden",
-    "taalei-kit/phone-booth"
+    "taalei-kit/phone-booth",
+    "3dm-city/payphone"
    ]
   },
   {
@@ -32597,13 +32597,11 @@
     "m3-base/straw",
     "wizp-asia/arch-beam",
     "ken-food/cookie-cutter",
-    "3dm-city/payphone",
     "sq-cinema/ticket-booth",
     "ken-space/machine-wireless",
     "ken-space/machine-wireless-cable",
     "kay-space/drill-structure",
     "sq-arcade/air-hockey-gear",
-    "sq-cinema/popcorn-machine",
     "m3-base/funnel",
     "cooking-assets/funnel",
     "m3-base/door-hanger",
@@ -32660,7 +32658,7 @@
    ]
   },
   {
-   "id": "sweep-till",
+   "id": "device-commercial-till",
    "name": "Till",
    "type": "kind",
    "description": "Cash register or checkout counter worked by staff.",
@@ -32668,7 +32666,8 @@
     "isa-bakery/cash-register",
     "isa-bakery/cash-register-anim",
     "ken-arcade/cash-register",
-    "ken-market/cash-register"
+    "ken-market/cash-register",
+    "ken-market/self-checkout"
    ]
   },
   {
@@ -33269,6 +33268,15 @@
    "description": "",
    "models": [
     "3dm-industrial/car-jack"
+   ]
+  },
+  {
+   "id": "device-commercial",
+   "name": "Commercial service",
+   "type": "kind",
+   "description": "Machines that serve customers: self-service and coin-op machines, tills, arcade machines.",
+   "models": [
+    "sq-cinema/popcorn-machine"
    ]
   },
   {

@@ -2973,14 +2973,6 @@
      "tpu.max": 10000
     },
     {
-     "id": "sweep-arcade",
-     "longest.min": 0.9,
-     "longest.max": 1.2,
-     "bands.max": 6,
-     "thin.min": 0.026,
-     "tpu.max": 10000
-    },
-    {
      "id": "sweep-key",
      "has": [
       [
@@ -3114,9 +3106,6 @@
      ]
     },
     {
-     "id": "sweep-kiosk"
-    },
-    {
      "id": "sweep-attachment"
     },
     {
@@ -3173,9 +3162,6 @@
     },
     {
      "id": "sweep-lock"
-    },
-    {
-     "id": "sweep-till"
     },
     {
      "id": "sweep-musicgear"
@@ -4873,6 +4859,25 @@
      "longest.max": 1.4,
      "thin.min": 0.012,
      "tpu.max": 10000
+    },
+    {
+     "id": "device-commercial",
+     "children": [
+      {
+       "id": "device-commercial-kiosk"
+      },
+      {
+       "id": "device-commercial-till"
+      },
+      {
+       "id": "device-commercial-arcade",
+       "longest.min": 0.9,
+       "longest.max": 1.2,
+       "bands.max": 6,
+       "thin.min": 0.026,
+       "tpu.max": 10000
+      }
+     ]
     }
    ]
   },
