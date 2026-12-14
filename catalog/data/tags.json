@@ -19009,7 +19009,7 @@
    "models": []
   },
   {
-   "id": "sweep-kitchen",
+   "id": "device-appliance-kitchen",
    "name": "Kitchen appliance",
    "type": "kind",
    "description": "Countertop or catering appliance: coffee machine, microwave, mixer, fryer, popcorn machine.",
@@ -19021,7 +19021,7 @@
    ]
   },
   {
-   "id": "building-fixed-heating",
+   "id": "device-appliance-heating",
    "name": "Heating",
    "type": "kind",
    "description": "Climate: air conditioners and radiators.",
@@ -19034,11 +19034,17 @@
     "lpa-home/radiator-b",
     "m3-base/smoke-detector",
     "lpa-home/fan",
-    "quat-megakit/fan-small"
+    "quat-megakit/fan-small",
+    "fs-house/ceiling-fan-a",
+    "fs-house/ceiling-fan-b",
+    "household/ceiling-fan",
+    "ken-furniture/ceiling-fan-anim",
+    "ken-furniture/ceiling-fan",
+    "lpa-home/ceiling-fan"
    ]
   },
   {
-   "id": "sweep-kitchen-coffeemaker",
+   "id": "device-appliance-kitchen-coffeemaker",
    "name": "Coffee maker",
    "type": "kind",
    "description": "coffee machine, coffee maker",
@@ -19049,7 +19055,7 @@
    ]
   },
   {
-   "id": "building-fixed-microwave",
+   "id": "device-appliance-microwave",
    "name": "Microwave",
    "type": "kind",
    "description": "microwave",
@@ -19062,7 +19068,7 @@
    ]
   },
   {
-   "id": "building-loose-laundry",
+   "id": "device-appliance-laundry",
    "name": "Laundry",
    "type": "kind",
    "description": "Washing machine or dryer, single or stacked.",
@@ -19078,14 +19084,13 @@
    ]
   },
   {
-   "id": "decor-telescope",
+   "id": "instrument-measuring-telescope",
    "name": "Telescope",
    "type": "kind",
    "description": "telescope, binoculars",
    "models": [
     "rgp-vintage/telescope",
     "household/telescope",
-    "sq-observatory/refractor-telescope",
     "emace-80s/telescope-legs",
     "emace-80s/telescope",
     "emace-80s/telescope-stand"
@@ -19106,7 +19111,7 @@
    ]
   },
   {
-   "id": "sweep-toy-console",
+   "id": "device-electronics-console",
    "name": "Game console",
    "type": "kind",
    "description": "Video game console, handheld console or game controller.",
@@ -19120,7 +19125,7 @@
    ]
   },
   {
-   "id": "sweep-gym",
+   "id": "sports-sport-gear-gym",
    "name": "Gym",
    "type": "kind",
    "description": "Gym weight or machine: dumbbell, barbell, kettlebell, plates, treadmill, exercise bike, power rack, punching bag.",
@@ -19134,22 +19139,9 @@
     "m3-base/hex-dumbbell",
     "m3-base/kettlebell-01",
     "taalei-kit/kettlebell",
-    "m3-base/hand-strengthener"
-   ]
-  },
-  {
-   "id": "building-loose-table-game",
-   "name": "Game",
-   "type": "kind",
-   "description": "Table or mat laid out for a game of chance or cards: casino, poker, craps, roulette and card tables, playmats.",
-   "models": [
-    "lpa-west/table-b",
-    "sq-cards/play-table",
-    "sq-cards/playmat",
-    "sq-casino/craps-table",
-    "sq-casino/roulette-table",
-    "western/pool-table",
-    "styloo-school/table-tennis"
+    "m3-base/hand-strengthener",
+    "sq-gym/yoga-mats",
+    "sq-gym/dumbbell-rack"
    ]
   },
   {
@@ -19165,7 +19157,7 @@
    ]
   },
   {
-   "id": "resource-knowledge-media",
+   "id": "device-electronics-media",
    "name": "Media",
    "type": "kind",
    "description": "cd, record, vinyl, record sleeve, game cartridge, usb stick",
@@ -19181,14 +19173,11 @@
    ]
   },
   {
-   "id": "sweep-audio",
+   "id": "device-electronics-audio",
    "name": "Audio",
    "type": "kind",
    "description": "Audio device with no leaf that fits: turntable, gramophone, mixing desk, DJ booth.",
    "models": [
-    "sq-rink/dj-booth",
-    "pm-store/dj-booth",
-    "sq-studio/mixing-console",
     "rgp-vintage/gramophone",
     "rgp-vintage/gramophone-record",
     "taalei-kit/turntable",
@@ -19197,7 +19186,7 @@
    ]
   },
   {
-   "id": "sweep-audio-speaker",
+   "id": "device-electronics-audio-speaker",
    "name": "Speaker",
    "type": "kind",
    "description": "Loudspeaker, speaker stack, amplifier or jukebox.",
@@ -19217,7 +19206,7 @@
    ]
   },
   {
-   "id": "sweep-audio-mic",
+   "id": "device-electronics-audio-mic",
    "name": "Microphone",
    "type": "kind",
    "description": "Microphone, on its own or on a stand.",
@@ -19228,7 +19217,7 @@
    ]
   },
   {
-   "id": "sweep-computer",
+   "id": "device-electronics-computer",
    "name": "Computer",
    "type": "kind",
    "description": "Computer, laptop, keyboard, router or computer desk.",
@@ -19243,7 +19232,7 @@
    ]
   },
   {
-   "id": "sweep-computer-keyboard",
+   "id": "device-electronics-computer-keyboard",
    "name": "Keyboard",
    "type": "kind",
    "description": "keyboard (computer), mouse (computer)",
@@ -19258,7 +19247,7 @@
    ]
   },
   {
-   "id": "sweep-computer-tower",
+   "id": "device-electronics-computer-tower",
    "name": "Computer tower",
    "type": "kind",
    "description": "pc tower, computer tower",
@@ -19270,7 +19259,7 @@
    ]
   },
   {
-   "id": "sweep-computer-terminal",
+   "id": "device-terminal",
    "name": "Terminal",
    "type": "kind",
    "description": "computer terminal, control panel, console (computer)",
@@ -19293,11 +19282,14 @@
     "ken-factory/screen-panel-small",
     "ken-factory/screen-panel-flat",
     "ken-factory/screen-panel-wide",
-    "ken-factory/screen-flat"
+    "ken-factory/screen-flat",
+    "sq-studio/mixing-console",
+    "sq-rink/dj-booth",
+    "pm-store/dj-booth"
    ]
   },
   {
-   "id": "sweep-screen",
+   "id": "device-electronics-screen",
    "name": "Screen",
    "type": "kind",
    "description": "Standing or hanging display screen or monitor.",
@@ -19312,7 +19304,7 @@
    ]
   },
   {
-   "id": "sweep-screen-monitor",
+   "id": "device-electronics-screen-monitor",
    "name": "Monitor",
    "type": "kind",
    "description": "monitor, computer screen",
@@ -19327,7 +19319,7 @@
    ]
   },
   {
-   "id": "sweep-screen-tv",
+   "id": "device-electronics-screen-tv",
    "name": "TV",
    "type": "kind",
    "description": "television, tv antenna, tv",
@@ -19346,7 +19338,7 @@
    ]
   },
   {
-   "id": "sweep-arcade",
+   "id": "device-commercial-arcade",
    "name": "Arcade machine",
    "type": "kind",
    "description": "Coin-operated game cabinet: arcade machine, pinball, claw machine, slot machine.",
@@ -19373,7 +19365,7 @@
    ]
   },
   {
-   "id": "sweep-audio-radio",
+   "id": "device-electronics-audio-radio",
    "name": "Radio",
    "type": "kind",
    "description": "radio",
@@ -19389,7 +19381,7 @@
    ]
   },
   {
-   "id": "sweep-audio-radio-walkietalkie",
+   "id": "device-electronics-audio-radio-walkietalkie",
    "name": "Walkie-talkie",
    "type": "kind",
    "description": "walkie-talkie",
@@ -19400,7 +19392,7 @@
    ]
   },
   {
-   "id": "sweep-audio-phone",
+   "id": "device-electronics-audio-phone",
    "name": "Phone",
    "type": "kind",
    "description": "Telephone or mobile phone.",
@@ -19416,7 +19408,7 @@
    ]
   },
   {
-   "id": "sweep-printer",
+   "id": "device-electronics-printer",
    "name": "Printer",
    "type": "kind",
    "description": "Printer, copier or typewriter: a machine that puts text on paper.",
@@ -19445,7 +19437,6 @@
     "styloo-school/test-tube-rack",
     "lpa-construction/cement-mixer",
     "3dm-industrial-2/cement-mixer",
-    "kay-mixed/ghost-tote",
     "m3-base/paper-bag"
    ]
   },
@@ -19528,7 +19519,6 @@
     "isa-bakery/basket-a",
     "isa-bakery/basket-b",
     "ken-market/shopping-basket",
-    "aq-hallow/pumpkin-basket",
     "emace-village/basket-lidded",
     "emace-village/basket-handled",
     "emace-village/basket-kindling",
@@ -20348,7 +20338,7 @@
    ]
   },
   {
-   "id": "container-pack-gift",
+   "id": "decor-seasonal-gift",
    "name": "Gift",
    "type": "kind",
    "description": "present, gift, gift box",
@@ -20883,11 +20873,6 @@
    "description": "Shoes, boots, slippers and skates, single or as a pair.",
    "models": [
     "isa-bathroom/slippers",
-    "sq-rink/skates-pair-a",
-    "sq-rink/skates-pair-b",
-    "kay-mixed/rollerskate-a",
-    "kay-mixed/rollerskate-b",
-    "kay-mixed/rollerskate-pair",
     "isa-homely/boots",
     "m3-base/chunky-loafer",
     "m3-base/sheepskin-boot",
@@ -20979,7 +20964,7 @@
    ]
   },
   {
-   "id": "resource-food",
+   "id": "food",
    "name": "Food",
    "type": "kind",
    "description": "honey",
@@ -20989,7 +20974,7 @@
    ]
   },
   {
-   "id": "resource-food-egg",
+   "id": "food-egg",
    "name": "Egg",
    "type": "kind",
    "description": "egg",
@@ -21013,7 +20998,7 @@
    ]
   },
   {
-   "id": "resource-food-meal",
+   "id": "food-meal",
    "name": "Meal",
    "type": "kind",
    "description": "Prepared meal served as one, such as a plate of food or a taco.",
@@ -21034,13 +21019,12 @@
     "styloo-food/sushi-board-full",
     "ken-food/bowl-soup",
     "kay-food/bowl-dirty",
-    "kay-holiday/plate-cocoa",
     "kay-food/pot-a-stew",
     "kay-food/pot-b-stew"
    ]
   },
   {
-   "id": "resource-food-fruit-coconut",
+   "id": "food-fruit-coconut",
    "name": "Coconut",
    "type": "kind",
    "description": "coconut",
@@ -21059,7 +21043,7 @@
    ]
   },
   {
-   "id": "resource-food-grain",
+   "id": "food-grain",
    "name": "Grain",
    "type": "kind",
    "description": "Unbaked grain: flour and dough.",
@@ -21075,7 +21059,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-bread",
+   "id": "food-baked-bread",
    "name": "Bread",
    "type": "kind",
    "description": "bread, loaf, roll, baguette",
@@ -21103,7 +21087,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-bread-bun",
+   "id": "food-baked-bread-bun",
    "name": "Bun",
    "type": "kind",
    "description": "Bun or bread roll, whole or as burger top and bottom.",
@@ -21122,7 +21106,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-bread-baguette",
+   "id": "food-baked-bread-baguette",
    "name": "Baguette",
    "type": "kind",
    "description": "Baguette, whole or cut.",
@@ -21135,7 +21119,7 @@
    ]
   },
   {
-   "id": "resource-food-meal-burger",
+   "id": "food-meal-burger",
    "name": "Burger",
    "type": "kind",
    "description": "burger, hamburger, cheeseburger",
@@ -21157,7 +21141,7 @@
    ]
   },
   {
-   "id": "resource-food-meal-sandwich",
+   "id": "food-meal-sandwich",
    "name": "Sandwich",
    "type": "kind",
    "description": "sandwich, sub",
@@ -21171,7 +21155,7 @@
    ]
   },
   {
-   "id": "resource-food-meal-pizza",
+   "id": "food-meal-pizza",
    "name": "Pizza",
    "type": "kind",
    "description": "pizza, pizza slice",
@@ -21185,7 +21169,7 @@
    ]
   },
   {
-   "id": "resource-food-meal-fries",
+   "id": "food-meal-fries",
    "name": "Fries",
    "type": "kind",
    "description": "fries, french fries, chips (fries)",
@@ -21197,7 +21181,7 @@
    ]
   },
   {
-   "id": "resource-food-meal-soup",
+   "id": "food-meal-soup",
    "name": "Soup",
    "type": "kind",
    "description": "soup, stew, ramen, noodle soup",
@@ -21209,7 +21193,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-pastry",
+   "id": "food-baked-pastry",
    "name": "Pastry",
    "type": "kind",
    "description": "Baked goods beyond plain bread and pie: cookies, donuts and the like.",
@@ -21223,7 +21207,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-pie",
+   "id": "food-baked-pie",
    "name": "Pie",
    "type": "kind",
    "description": "pie",
@@ -21243,7 +21227,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-cake",
+   "id": "food-baked-cake",
    "name": "Cake",
    "type": "kind",
    "description": "cake, birthday cake, cake slice",
@@ -21272,7 +21256,7 @@
    ]
   },
   {
-   "id": "resource-food-meat",
+   "id": "food-meat",
    "name": "Meat",
    "type": "kind",
    "description": "meat, sausage, roast, leg",
@@ -21283,7 +21267,7 @@
    ]
   },
   {
-   "id": "resource-food-meat-roast",
+   "id": "food-meat-roast",
    "name": "Roast",
    "type": "kind",
    "description": "A whole roasted bird or joint: roast chicken, turkey, rib roast.",
@@ -21296,7 +21280,7 @@
    ]
   },
   {
-   "id": "resource-food-meat-patty",
+   "id": "food-meat-patty",
    "name": "Patty",
    "type": "kind",
    "description": "A flat round of minced meat: burger patty.",
@@ -21307,7 +21291,7 @@
    ]
   },
   {
-   "id": "resource-food-meat-sausage",
+   "id": "food-meat-sausage",
    "name": "Sausage",
    "type": "kind",
    "description": "Sausage, on its own or in a bun: sausage, hot dog.",
@@ -21323,7 +21307,7 @@
    ]
   },
   {
-   "id": "resource-food-meat-ham",
+   "id": "food-meat-ham",
    "name": "Ham",
    "type": "kind",
    "description": "ham, drumstick, chicken leg",
@@ -21338,7 +21322,7 @@
    ]
   },
   {
-   "id": "resource-food-meat-steak",
+   "id": "food-meat-steak",
    "name": "Steak",
    "type": "kind",
    "description": "steak",
@@ -21356,7 +21340,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable",
+   "id": "food-vegetable",
    "name": "Vegetable",
    "type": "kind",
    "description": "cabbage, onion, tomato",
@@ -21372,7 +21356,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable-pumpkin",
+   "id": "food-vegetable-pumpkin",
    "name": "Pumpkin",
    "type": "kind",
    "description": "pumpkin, jackolantern",
@@ -21402,7 +21386,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable-root-carrot",
+   "id": "food-vegetable-root-carrot",
    "name": "Carrot",
    "type": "kind",
    "description": "carrot",
@@ -21421,7 +21405,7 @@
    ]
   },
   {
-   "id": "resource-food-fish",
+   "id": "food-fish",
    "name": "Prepared fish",
    "type": "kind",
    "description": "cured fish",
@@ -21433,7 +21417,7 @@
    ]
   },
   {
-   "id": "resource-food-meal-sushi",
+   "id": "food-meal-sushi",
    "name": "Sushi",
    "type": "kind",
    "description": "sushi, sashimi",
@@ -21463,7 +21447,7 @@
    ]
   },
   {
-   "id": "resource-food-fish-fillet",
+   "id": "food-fish-fillet",
    "name": "Fillet",
    "type": "kind",
    "description": "fish fillet, fish steak, salmon fillet",
@@ -21477,7 +21461,7 @@
    ]
   },
   {
-   "id": "resource-food-seafood",
+   "id": "food-seafood",
    "name": "Seafood",
    "type": "kind",
    "description": "squid, octopus (as food), tentacle, sea urchin, shellfish",
@@ -21491,7 +21475,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit",
+   "id": "food-fruit",
    "name": "Fruit",
    "type": "kind",
    "description": "Fruit, whole or cut.",
@@ -21512,14 +21496,14 @@
    ]
   },
   {
-   "id": "resource-food-dairy",
+   "id": "food-dairy",
    "name": "Dairy",
    "type": "kind",
    "description": "Dairy food, with yogurt and cheese in their own leaves.",
    "models": []
   },
   {
-   "id": "resource-food-fruit-apple",
+   "id": "food-fruit-apple",
    "name": "Apple",
    "type": "kind",
    "description": "apple",
@@ -21549,7 +21533,7 @@
    ]
   },
   {
-   "id": "resource-food-dairy-cheese",
+   "id": "food-dairy-cheese",
    "name": "Cheese",
    "type": "kind",
    "description": "Cheese, whole or portioned.",
@@ -21586,7 +21570,7 @@
    ]
   },
   {
-   "id": "resource-food-dairy-yogurt",
+   "id": "food-dairy-yogurt",
    "name": "Yogurt",
    "type": "kind",
    "description": "yogurt, yoghurt, yogurt cup",
@@ -21601,25 +21585,23 @@
    ]
   },
   {
-   "id": "resource-food-sweet",
+   "id": "food-sweet",
    "name": "Sweet",
    "type": "kind",
    "description": "Confectionery.",
    "models": [
-    "aq-hallow/pumpkin-basket-full",
     "kay-spook/candy-a",
     "kay-spook/candy-b",
     "aq-hallow/candy-b",
     "quat-sushi/dango",
     "aq-hallow/candy-b-moss",
-    "kay-spook/candy-bag",
     "kay-spook/candy-bucket",
     "aq-hallow/candy-a",
     "aq-hallow/candy-a-sienna"
    ]
   },
   {
-   "id": "resource-food-sweet-cane",
+   "id": "decor-seasonal-candycane",
    "name": "Candy cane",
    "type": "kind",
    "description": "candy cane",
@@ -21631,7 +21613,7 @@
    ]
   },
   {
-   "id": "resource-food-sweet-chocolate",
+   "id": "food-sweet-chocolate",
    "name": "Chocolate",
    "type": "kind",
    "description": "chocolate, chocolate bar",
@@ -21644,7 +21626,7 @@
    ]
   },
   {
-   "id": "resource-food-sweet-lollipop",
+   "id": "food-sweet-lollipop",
    "name": "Lollipop",
    "type": "kind",
    "description": "Candy on a stick: lollipop.",
@@ -21661,7 +21643,7 @@
    ]
   },
   {
-   "id": "resource-food-sweet-icecream",
+   "id": "food-sweet-icecream",
    "name": "Ice cream",
    "type": "kind",
    "description": "ice cream, popsicle",
@@ -21701,7 +21683,7 @@
    "models": []
   },
   {
-   "id": "decor-clock",
+   "id": "instrument-measuring-clock",
    "name": "Clock",
    "type": "kind",
    "description": "clock, alarm clock, wall clock, grandfather clock",
@@ -21711,7 +21693,7 @@
    ]
   },
   {
-   "id": "decor-clock-wall",
+   "id": "instrument-measuring-clock-wall",
    "name": "Wall clock",
    "type": "kind",
    "description": "wall clock",
@@ -21722,7 +21704,7 @@
    ]
   },
   {
-   "id": "decor-clock-table",
+   "id": "instrument-measuring-clock-table",
    "name": "Table clock",
    "type": "kind",
    "description": "alarm clock",
@@ -21735,7 +21717,7 @@
    ]
   },
   {
-   "id": "decor-clock-sun",
+   "id": "instrument-measuring-clock-sun",
    "name": "Sundial",
    "type": "kind",
    "description": "sundial",
@@ -21846,7 +21828,7 @@
    ]
   },
   {
-   "id": "decor-wreath",
+   "id": "decor-seasonal-wreath",
    "name": "Wreath",
    "type": "kind",
    "description": "Ring of greenery, leaves or flowers, hung on a door or wall.",
@@ -21865,7 +21847,6 @@
    "models": [
     "isa-homely/doormat",
     "ken-furniture/rug-doormat",
-    "sq-gym/yoga-mats",
     "lpa-home/mat",
     "isa-bathroom/bath-mat"
    ]
@@ -21983,13 +21964,9 @@
    "type": "kind",
    "description": "shower, portable toilet",
    "models": [
-    "lpa-construction/portable-toilet-a",
-    "lpa-construction/portable-toilet-b",
     "ken-furniture/shower",
     "ken-furniture/shower-round",
-    "lpa-home/shower",
-    "3dm-city-2/portable-toilet",
-    "sq-pool/changing-stall"
+    "lpa-home/shower"
    ]
   },
   {
@@ -22437,7 +22414,6 @@
     "m3-base/shelving-unit",
     "sq-bowling/cubby-wall",
     "quat-ruins/bookcase-empty",
-    "quat-ruins/bookcase-full",
     "quat-interior/shelf-wide",
     "quat-interior/shelf-narrow-a",
     "quat-interior/shelf-narrow-b",
@@ -22600,7 +22576,6 @@
    "description": "Open rack for holding goods or gear: ball or dumbbell rack.",
    "models": [
     "sq-bowling/ball-rack",
-    "sq-gym/dumbbell-rack",
     "sq-fastfood/pass-shelf",
     "styloo-school/shelf-cart",
     "m3-base/wine-rack-01",
@@ -22667,7 +22642,15 @@
     "m3-base/display-table-04",
     "sq-cards/display-tower",
     "sq-cards/spinner-rack",
-    "styloo-school/display-rack"
+    "styloo-school/display-rack",
+    "rey-studio/mannequin",
+    "rgp-props/mannequin-2-a",
+    "rgp-props/mannequin-1-a",
+    "ken-station/table-display",
+    "ken-station/table-display-small",
+    "isa-bakery/display-case-long",
+    "isa-bakery/display-case-short",
+    "styloo-school/display-counter"
    ]
   },
   {
@@ -22846,7 +22829,7 @@
    ]
   },
   {
-   "id": "building-fixed-extractor",
+   "id": "device-appliance-extractor",
    "name": "Extractor",
    "type": "kind",
    "description": "Hood that draws cooking fumes away above a stove: extractor hood, range hood.",
@@ -22859,7 +22842,7 @@
    ]
   },
   {
-   "id": "sweep-kitchen-blender",
+   "id": "device-appliance-kitchen-blender",
    "name": "Blender",
    "type": "kind",
    "description": "Appliance that blends or chops food in a jug or bowl: blender, food processor.",
@@ -22872,7 +22855,7 @@
    ]
   },
   {
-   "id": "sweep-kitchen-toaster",
+   "id": "device-appliance-kitchen-toaster",
    "name": "Toaster",
    "type": "kind",
    "description": "toaster",
@@ -22886,7 +22869,7 @@
    ]
   },
   {
-   "id": "sweep-woodstove",
+   "id": "device-appliance-woodstove",
    "name": "Wood stove",
    "type": "kind",
    "description": "Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
@@ -22899,7 +22882,7 @@
    ]
   },
   {
-   "id": "building-fixed-stove",
+   "id": "device-appliance-stove",
    "name": "Built-in stove",
    "type": "kind",
    "description": "Gas, electric or induction stove, range or cooktop.",
@@ -22924,7 +22907,7 @@
    ]
   },
   {
-   "id": "building-fixed-oven",
+   "id": "device-appliance-oven",
    "name": "Oven",
    "type": "kind",
    "description": "Appliance that bakes in a closed chamber: oven, bread oven.",
@@ -22937,7 +22920,7 @@
    ]
   },
   {
-   "id": "building-fixed-fridge",
+   "id": "device-appliance-fridge",
    "name": "Fridge",
    "type": "kind",
    "description": "Appliance that keeps food or drink cold: fridge, freezer.",
@@ -23614,7 +23597,7 @@
    ]
   },
   {
-   "id": "decor-light-candle",
+   "id": "light-candle",
    "name": "Candle",
    "type": "kind",
    "description": "candle, candlestick, candelabra",
@@ -23652,7 +23635,7 @@
    ]
   },
   {
-   "id": "decor-light-brazier",
+   "id": "light-brazier",
    "name": "Brazier",
    "type": "kind",
    "description": "brazier, fire pit, fire grate, fire bowl",
@@ -23670,7 +23653,7 @@
    ]
   },
   {
-   "id": "decor-light-lantern",
+   "id": "light-lantern",
    "name": "Lantern",
    "type": "kind",
    "description": "Portable or hanging lantern: hand, hanging or standing lantern.",
@@ -23688,13 +23671,11 @@
     "wizp-grave/lamppost",
     "western/lantern",
     "lpa-west/lantern",
-    "rgp-asia/lantern-paper-a",
-    "rgp-asia/lantern-paper-b",
     "quat-cyberpunk/light-square"
    ]
   },
   {
-   "id": "building-loose-lamp-ceiling",
+   "id": "light-ceiling",
    "name": "Ceiling lamp",
    "type": "kind",
    "description": "ceiling lamp, ceiling light",
@@ -23722,21 +23703,7 @@
    ]
   },
   {
-   "id": "building-loose-lamp-ceiling-fan",
-   "name": "Ceiling fan",
-   "type": "kind",
-   "description": "Ceiling fan, with or without a light.",
-   "models": [
-    "fs-house/ceiling-fan-a",
-    "fs-house/ceiling-fan-b",
-    "lpa-home/ceiling-fan",
-    "ken-furniture/ceiling-fan-anim",
-    "ken-furniture/ceiling-fan",
-    "household/ceiling-fan"
-   ]
-  },
-  {
-   "id": "building-loose-lamp-ceiling-chandelier",
+   "id": "light-ceiling-chandelier",
    "name": "Chandelier",
    "type": "kind",
    "description": "Chandelier with candles or candle-style arms, not electric.",
@@ -23748,7 +23715,7 @@
    ]
   },
   {
-   "id": "building-loose-lamp-table",
+   "id": "light-table",
    "name": "Table lamp",
    "type": "kind",
    "description": "table lamp, desk lamp",
@@ -23770,7 +23737,7 @@
    ]
   },
   {
-   "id": "building-loose-lamp-floor",
+   "id": "light-floor",
    "name": "Floor lamp",
    "type": "kind",
    "description": "Standing lamp on a pole, with a shade.",
@@ -23787,7 +23754,7 @@
    ]
   },
   {
-   "id": "building-loose-lamp-wall",
+   "id": "light-wall",
    "name": "Wall lamp",
    "type": "kind",
    "description": "wall lamp, wall light, sconce",
@@ -23803,7 +23770,7 @@
    ]
   },
   {
-   "id": "infra-marker-light-street",
+   "id": "light-street",
    "name": "Street light",
    "type": "kind",
    "description": "street light, street lantern",
@@ -23829,7 +23796,6 @@
     "fs-town/lamp-street",
     "isa-park/street-lantern",
     "kay-hallow/post-lantern",
-    "kay-holiday/lantern-decorated",
     "kay-holiday/street-lantern",
     "kay-spook/lamp-post",
     "ken-grave/lightpost-double",
@@ -23840,7 +23806,7 @@
    ]
   },
   {
-   "id": "actor-held-torch",
+   "id": "light-torch",
    "name": "Torch",
    "type": "kind",
    "description": "Torch: a hand-held or mounted stick with a flame.",
@@ -23862,7 +23828,7 @@
    ]
   },
   {
-   "id": "actor-held-optic",
+   "id": "instrument-measuring-optic",
    "name": "Optic",
    "type": "kind",
    "description": "Optic: a spyglass or binoculars held to the eye.",
@@ -23875,9 +23841,7 @@
     "taalei-kit/spyglass-modern",
     "taalei-kit/spyglass-white",
     "kay-tools/magnifying-glass",
-    "m3-base/magnifying-glass",
-    "m3-base/hand-mirror",
-    "makeup/hand-mirror"
+    "m3-base/magnifying-glass"
    ]
   },
   {
@@ -23969,9 +23933,7 @@
     "m3-base/credit-card",
     "m3-base/ticket-stub",
     "rgp-asia/token",
-    "rgp-asia/token-hanging",
-    "sq-casino/chip-tray",
-    "sq-casino/chip-stack-red"
+    "rgp-asia/token-hanging"
    ]
   },
   {
@@ -24376,7 +24338,7 @@
    ]
   },
   {
-   "id": "decor-scale",
+   "id": "instrument-measuring-scale",
    "name": "Scale",
    "type": "kind",
    "description": "Weighing scale: balance scale, hanging scale, kitchen scale.",
@@ -24496,7 +24458,7 @@
    ]
   },
   {
-   "id": "sweep-camera",
+   "id": "device-electronics-camera",
    "name": "Camera",
    "type": "kind",
    "description": "camera, security camera, movie camera, instant camera",
@@ -24529,8 +24491,8 @@
    ]
   },
   {
-   "id": "sweep-sport",
-   "name": "Sport",
+   "id": "sports-sport-gear",
+   "name": "Sport gear",
    "type": "kind",
    "description": "bat, golf club, hockey stick, frisbee, table tennis paddle, bowling pin, dart, goal, skateboard",
    "models": [
@@ -24551,11 +24513,35 @@
     "m3-base/skateboard-setup",
     "m3-base/skateboard-truck",
     "m3-base/skateboard-wheel",
-    "sq-bowling/pinsetter"
+    "sq-bowling/pinsetter",
+    "kay-platformer/hoop",
+    "kay-platformer/hoop-angled",
+    "kay-minigame/hoop",
+    "m3-base/cricket-wicket",
+    "m3-base/dart-board",
+    "kay-mixed/rollerskate-a",
+    "kay-mixed/rollerskate-b",
+    "kay-mixed/rollerskate-pair",
+    "sq-rink/skates-pair-a",
+    "sq-rink/skates-pair-b",
+    "quat-fishing/lure-a",
+    "quat-fishing/lure-b",
+    "quat-fishing/lure-c",
+    "quat-fishing/lure-d",
+    "quat-fishing/lure-e",
+    "quat-fishing/lure-f",
+    "household/trophy",
+    "ken-arena/trophy",
+    "m3-base/trophy",
+    "taalei-kit/trophy",
+    "western/pool-table",
+    "styloo-school/table-tennis",
+    "sq-arcade/air-hockey-gear",
+    "sq-pool/lifeguard-chair"
    ]
   },
   {
-   "id": "sweep-sport-ball",
+   "id": "sports-sport-ball",
    "name": "Ball",
    "type": "kind",
    "description": "Ball for a sport or game.",
@@ -24570,14 +24556,13 @@
    ]
   },
   {
-   "id": "sweep-kiosk",
+   "id": "device-commercial-kiosk",
    "name": "Kiosk",
    "type": "kind",
    "description": "atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
    "models": [
     "3dm-city/atm",
     "sq-carwash/pay-kiosk",
-    "ken-market/self-checkout",
     "sq-arcade/ticket-eater",
     "ken-market/bottle-return-machine",
     "3dm-city-2/parking-meter",
@@ -24587,11 +24572,12 @@
     "sq-cards/gacha-machine",
     "taalei-kit/phone-booth-kiosk",
     "taalei-kit/phone-booth-wooden",
-    "taalei-kit/phone-booth"
+    "taalei-kit/phone-booth",
+    "3dm-city/payphone"
    ]
   },
   {
-   "id": "sweep-worklight",
+   "id": "light-work",
    "name": "Work light",
    "type": "kind",
    "description": "work light, floor light",
@@ -24617,7 +24603,7 @@
    ]
   },
   {
-   "id": "sweep-generator",
+   "id": "infra-utility-generator",
    "name": "Generator",
    "type": "kind",
    "description": "generator",
@@ -24715,14 +24701,11 @@
    "models": [
     "kay-tools/handdrill",
     "taalei-kit/plunger",
-    "lpa-construction/drill",
-    "lpa-construction/level",
     "m3-base/fireplace-poker",
     "m3-base/fireplace-shovel",
     "m3-base/plunger",
     "m3-base/magnet",
     "taalei-kit/magnet",
-    "lpa-construction/tape-measure",
     "m3-base/painters-palette-01",
     "styloo-school/paint-palette"
    ]
@@ -25092,12 +25075,6 @@
     "rgp-medieval/hook",
     "rgp-medieval/meat-hook",
     "taalei-kit/hook",
-    "quat-fishing/lure-a",
-    "quat-fishing/lure-b",
-    "quat-fishing/lure-c",
-    "quat-fishing/lure-d",
-    "quat-fishing/lure-e",
-    "quat-fishing/lure-f",
     "m3-base/bale-hook",
     "m3-base/fishing-hook-01",
     "quat-pirate/anchor",
@@ -26166,12 +26143,7 @@
    "name": "Target",
    "type": "kind",
    "description": "Target with no leaf that fits.",
-   "models": [
-    "m3-base/cricket-wicket",
-    "kay-minigame/hoop",
-    "kay-platformer/hoop",
-    "kay-platformer/hoop-angled"
-   ]
+   "models": []
   },
   {
    "id": "sweep-target-dummy",
@@ -26179,23 +26151,12 @@
    "type": "kind",
    "description": "Body-shaped or post-shaped stand to strike in practice.",
    "models": [
-    "rgp-asia/training-dummy",
-    "quat-props/training-dummy",
-    "wizp-asia/training-post",
-    "medieval-forge/armor-stand",
-    "rgp-props/mannequin-2-a",
-    "rgp-props/mannequin-1-a",
-    "kay-proto/dummy-base",
-    "rgp-medieval/training-dummy",
-    "rey-studio/mannequin",
-    "taalei-kit/scarecrow",
-    "taalei-kit/scarecrow-pumpkin",
-    "taalei-kit/scarecrow-tattered"
+    "medieval-forge/armor-stand"
    ]
   },
   {
-   "id": "sweep-target-bullseye",
-   "name": "Bullseye",
+   "id": "sports-sport-target",
+   "name": "Target",
    "type": "kind",
    "description": "Ringed face to shoot or throw at.",
    "models": [
@@ -26215,8 +26176,20 @@
     "ken-blaster/target-detail",
     "ken-blaster/target-large",
     "rgp-medieval/archery-target-high",
-    "rgp-medieval/archery-target",
-    "m3-base/dart-board"
+    "rgp-medieval/archery-target"
+   ]
+  },
+  {
+   "id": "sports-sport-dummy",
+   "name": "Training dummy",
+   "type": "kind",
+   "description": "training dummy, training post",
+   "models": [
+    "quat-props/training-dummy",
+    "rgp-asia/training-dummy",
+    "rgp-medieval/training-dummy",
+    "wizp-asia/training-post",
+    "kay-proto/dummy-base"
    ]
   },
   {
@@ -26225,36 +26198,85 @@
    "type": "kind",
    "description": "",
    "models": [
-    "rgp-asia/rope-bells",
-    "quat-sushi/wall-lattice-red",
-    "sq-observatory/armillary-sphere",
-    "sq-observatory/star-projector",
-    "sq-observatory/orrery",
-    "kay-holiday/mistletoe-a",
-    "kay-holiday/mistletoe-b",
     "pm-store/frieze",
-    "pm-store/snow-globe",
     "m3-base/mid-century-starburst",
     "m3-base/name-plaque",
-    "m3-base/wood-onlay-01",
     "m3-base/reed-diffuser-01",
-    "ken-holiday/stocking",
-    "ken-holiday/stocking-cane",
-    "m3-base/cubed-trellis",
     "lpa-west/horseshoe",
     "m3-base/horse-shoe",
     "household/piggy-bank",
     "rgp-asia/dragon-ornament",
     "m3-base/boat-ornament",
     "taalei-kit/ornament",
-    "m3-base/curved-trellis",
-    "m3-base/square-trellis",
     "taalei-kit/mirror-ball",
-    "ken-holiday/lights-colored",
-    "pm-store/string-lights",
     "styloo-school/molecule-model",
     "m3-base/garden-obelisk-02",
     "m3-base/bronze-elliptical-leaf"
+   ]
+  },
+  {
+   "id": "decor-seasonal",
+   "name": "Seasonal",
+   "type": "kind",
+   "description": "Holiday and seasonal decoration: Christmas, Halloween, autumn.",
+   "models": [
+    "ken-holiday/snowman-hat",
+    "ken-holiday/snowman",
+    "kay-holiday/snowman",
+    "kay-holiday/snowman-hat",
+    "kay-holiday/mistletoe-a",
+    "kay-holiday/mistletoe-b",
+    "pm-store/snow-globe",
+    "ken-holiday/stocking",
+    "ken-holiday/stocking-cane",
+    "rgp-asia/rope-bells",
+    "kay-mixed/ghost-tote",
+    "aq-hallow/pumpkin-basket",
+    "rgp-asia/lantern-paper-a",
+    "rgp-asia/lantern-paper-b",
+    "ken-holiday/lights-colored",
+    "m3-base/glowstick",
+    "pm-store/string-lights",
+    "aq-hallow/pumpkin-basket-full",
+    "kay-spook/candy-bag",
+    "kay-holiday/plate-cocoa",
+    "kay-holiday/bell-decorated",
+    "kay-holiday/lantern-decorated",
+    "ken-holiday/tree-decorated",
+    "ken-holiday/tree-decorated-snow",
+    "kay-holiday/christmas-tree",
+    "kay-holiday/christmas-tree-decorated",
+    "kay-holiday/christmas-tree-unlit",
+    "kay-holiday/gingerbread-house",
+    "kay-holiday/gingerbread-house-decorated",
+    "kay-hallow/bench-decorated",
+    "kay-hallow/tree-dead-large-decorated",
+    "kay-hallow/skull-candle",
+    "kay-hallow/shrine-candles",
+    "kay-hallow/post-skull",
+    "kay-dun-1/chest-common-empty",
+    "kay-hallow/coffin-decorated",
+    "kay-holiday/snowball-cannon",
+    "kay-holiday/snowball",
+    "kay-holiday/snowball-pile",
+    "ken-holiday/reindeer",
+    "ken-holiday/sled",
+    "ken-holiday/sled-long",
+    "kay-mixed/sled",
+    "kay-hallow/post-skull-skull"
+   ]
+  },
+  {
+   "id": "decor-lattice",
+   "name": "Lattice",
+   "type": "kind",
+   "description": "lattice, trellis, carved wood panel",
+   "models": [
+    "m3-base/wood-onlay-01",
+    "quat-sushi/wall-lattice-red",
+    "m3-base/curved-trellis",
+    "m3-base/cubed-trellis",
+    "m3-base/square-trellis"
    ]
   },
   {
@@ -27338,7 +27360,6 @@
     "kay-skeleton-1/skull-broken",
     "kay-hallow/skull",
     "kay-dun-1/skull",
-    "kay-hallow/post-skull-skull",
     "kay-skeleton/skull",
     "quat-rpg/skull",
     "quat-rpg/skull-2",
@@ -27866,14 +27887,7 @@
    ]
   },
   {
-   "id": "infra-marker-light",
-   "name": "Street light",
-   "type": "kind",
-   "description": "Light fixed in place: lamp post, street light, warning beacon.",
-   "models": []
-  },
-  {
-   "id": "infra-marker-light-traffic",
+   "id": "infra-marker-traffic",
    "name": "Traffic light",
    "type": "kind",
    "description": "Traffic light or race start light.",
@@ -27894,8 +27908,8 @@
    ]
   },
   {
-   "id": "infra-marker-light-lantern",
-   "name": "Lantern",
+   "id": "light-stonelantern",
+   "name": "Stone lantern",
    "type": "kind",
    "description": "stone lantern, toro",
    "models": [
@@ -30360,8 +30374,21 @@
    ]
   },
   {
-   "id": "sweep-instrument",
-   "name": "Instrument",
+   "id": "infra-utility",
+   "name": "Public utility",
+   "type": "kind",
+   "description": "Power, water and signal: tanks, water towers, turbines, generators, antennas, dishes.",
+   "models": [
+    "3dm-industrial/electrical-box",
+    "lpa-construction/portable-toilet-a",
+    "lpa-construction/portable-toilet-b",
+    "3dm-city-2/portable-toilet",
+    "sq-pool/changing-stall"
+   ]
+  },
+  {
+   "id": "instrument-music",
+   "name": "Music instrument",
    "type": "kind",
    "description": "Musical instruments: gong; bells, strings, drums, horns below.",
    "models": [
@@ -30373,7 +30400,7 @@
    ]
   },
   {
-   "id": "sweep-instrument-drum",
+   "id": "instrument-music-drum",
    "name": "Drum",
    "type": "kind",
    "description": "drum, drum kit",
@@ -30385,7 +30412,7 @@
    ]
   },
   {
-   "id": "sweep-instrument-horn",
+   "id": "instrument-music-horn",
    "name": "Horn",
    "type": "kind",
    "description": "horn",
@@ -30397,7 +30424,7 @@
    ]
   },
   {
-   "id": "sweep-instrument-string",
+   "id": "instrument-music-string",
    "name": "String instrument",
    "type": "kind",
    "description": "lute, guitar, mandolin",
@@ -30463,13 +30490,12 @@
    ]
   },
   {
-   "id": "sweep-instrument-bell",
+   "id": "instrument-music-bell",
    "name": "Bell",
    "type": "kind",
    "description": "bell",
    "models": [
     "kay-holiday/bell-banded",
-    "kay-holiday/bell-decorated",
     "kay-holiday/bell",
     "quat-medieval/bell",
     "wizp-asia/bell-loose",
@@ -30488,11 +30514,7 @@
    "type": "kind",
    "description": "Statue or sculpted figure, including snowmen and sandcastles.",
    "models": [
-    "kay-holiday/snowman-hat",
-    "kay-holiday/snowman",
     "ken-arena/statue",
-    "ken-holiday/snowman-hat",
-    "ken-holiday/snowman",
     "ken-nature/statue-head",
     "ken-nature/statue-obelisk",
     "ken-nature/statue-ring",
@@ -30516,34 +30538,39 @@
    ]
   },
   {
-   "id": "decor-trophy",
-   "name": "Prize",
+   "id": "sports-play-gambling",
+   "name": "Gambling",
    "type": "kind",
-   "description": "trophy, prize cup",
+   "description": "Gambling and table game equipment: casino and card tables, roulette, chips, dice.",
    "models": [
-    "taalei-kit/trophy",
-    "ken-arena/trophy",
-    "household/trophy",
-    "m3-base/trophy"
+    "sq-casino/craps-table",
+    "sq-casino/roulette-table",
+    "sq-casino/roulette-wheel",
+    "sq-casino/chip-tray",
+    "sq-casino/chip-stack-red",
+    "sq-cards/play-table",
+    "sq-cards/playmat",
+    "lpa-west/table-b",
+    "sq-casino/card-spread",
+    "m3-base/d6-dice",
+    "m3-base/d6-rounded-dice",
+    "taalei-kit/dice",
+    "taalei-kit/dice-pair"
    ]
   },
   {
-   "id": "sweep-toy",
+   "id": "sports-play-toy",
    "name": "Toy",
    "type": "kind",
    "description": "toy, plushie, puzzle cube, pacifier, sled",
    "models": [
-    "kay-holiday/snowball-pile",
-    "kay-holiday/snowball",
     "kay-mixed/plushie-chicken-a",
     "kay-mixed/plushie-chicken-b",
     "kay-mixed/puzzle-cube-center",
     "kay-mixed/puzzle-cube-incomplete",
     "ken-holiday/nutcracker",
-    "ken-holiday/reindeer",
     "kay-blocks/decorative-block-amber",
     "kay-blocks/decorative-block-azure",
-    "kay-holiday/snowball-cannon",
     "household/doll",
     "household/rubber-duck",
     "isa-bathroom/rubber-duck",
@@ -30572,22 +30599,13 @@
     "taalei-kit/tricycle",
     "taalei-kit/tricycle-a",
     "taalei-kit/tricycle-b",
-    "ken-holiday/sled",
-    "ken-holiday/sled-long",
     "kay-mixed/haunted-manor",
-    "kay-mixed/sled",
     "ken-proto/vehicle",
     "ken-proto/vehicle-convertible",
     "isa-playground/cart",
     "taalei-kit/newtons-cradle",
-    "sq-casino/card-spread",
-    "m3-base/d6-dice",
-    "m3-base/d6-rounded-dice",
-    "taalei-kit/dice",
-    "taalei-kit/dice-pair",
     "kay-mixed/ouija-board",
-    "ken-arcade/prize-wheel",
-    "sq-casino/roulette-wheel"
+    "ken-arcade/prize-wheel"
    ]
   },
   {
@@ -30960,14 +30978,14 @@
    ]
   },
   {
-   "id": "resource-food-baked",
+   "id": "food-baked",
    "name": "Baked",
    "type": "kind",
    "description": "Food baked from dough: bread, pie and pastry.",
    "models": []
   },
   {
-   "id": "building-fixed-antenna",
+   "id": "infra-utility-antenna",
    "name": "Antenna",
    "type": "kind",
    "description": "satellite dish, antenna, radar",
@@ -30985,7 +31003,7 @@
    ]
   },
   {
-   "id": "infra-turbine",
+   "id": "infra-utility-turbine",
    "name": "Wind turbine",
    "type": "kind",
    "description": "Wind turbine or metal wind pump.",
@@ -30999,7 +31017,7 @@
    ]
   },
   {
-   "id": "resource-material-part-hydrant",
+   "id": "infra-utility-hydrant",
    "name": "Hydrant",
    "type": "kind",
    "description": "Fire hydrant.",
@@ -31108,7 +31126,7 @@
    ]
   },
   {
-   "id": "building-fixed-solar",
+   "id": "infra-utility-solar",
    "name": "Solar panel",
    "type": "kind",
    "description": "Panel that turns sunlight into power, alone or in rows.",
@@ -31127,7 +31145,7 @@
    ]
   },
   {
-   "id": "infra-tank",
+   "id": "infra-utility-tank",
    "name": "Tank",
    "type": "kind",
    "description": "Standing store for liquid or gas: storage tank, water tower.",
@@ -31148,8 +31166,8 @@
    ]
   },
   {
-   "id": "infra-playground",
-   "name": "Playground",
+   "id": "sports-play-playground",
+   "name": "Playground equipment",
    "type": "kind",
    "description": "Fixed play equipment: slides, swings, seesaws, climbing frames, roundabouts, spring riders, sandboxes, stepping stumps.",
    "color": "#e0a93b",
@@ -31547,7 +31565,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable-tomato",
+   "id": "food-vegetable-tomato",
    "name": "Tomato",
    "type": "kind",
    "description": "tomato",
@@ -31568,7 +31586,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable-eggplant",
+   "id": "food-vegetable-eggplant",
    "name": "Eggplant",
    "type": "kind",
    "description": "eggplant",
@@ -31580,7 +31598,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable-leafy",
+   "id": "food-vegetable-leafy",
    "name": "Leafy vegetable",
    "type": "kind",
    "description": "lettuce, cauliflower, cabbage",
@@ -31595,7 +31613,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable-onion",
+   "id": "food-vegetable-onion",
    "name": "Onion",
    "type": "kind",
    "description": "onion",
@@ -31617,7 +31635,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable-pepper",
+   "id": "food-vegetable-pepper",
    "name": "Pepper",
    "type": "kind",
    "description": "pepper, capsicum, bell pepper",
@@ -31634,7 +31652,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-pastry-cookie",
+   "id": "food-baked-pastry-cookie",
    "name": "Cookie",
    "type": "kind",
    "description": "cookie, gingerbread house",
@@ -31652,7 +31670,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-pastry-cookie-gingerbread",
+   "id": "decor-seasonal-gingerbread",
    "name": "Gingerbread",
    "type": "kind",
    "description": "gingerbread man, gingerbread woman",
@@ -31664,7 +31682,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-pastry-donut",
+   "id": "food-baked-pastry-donut",
    "name": "Donut",
    "type": "kind",
    "description": "donut",
@@ -31691,7 +31709,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-pastry-waffle",
+   "id": "food-baked-pastry-waffle",
    "name": "Waffle",
    "type": "kind",
    "description": "waffle",
@@ -31704,7 +31722,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-pastry-croissant",
+   "id": "food-baked-pastry-croissant",
    "name": "Croissant",
    "type": "kind",
    "description": "croissant",
@@ -31720,7 +31738,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-pastry-cupcake",
+   "id": "food-baked-pastry-cupcake",
    "name": "Cupcake",
    "type": "kind",
    "description": "cupcake, muffin",
@@ -31738,7 +31756,7 @@
    ]
   },
   {
-   "id": "resource-food-baked-pastry-pancake",
+   "id": "food-baked-pastry-pancake",
    "name": "Pancake",
    "type": "kind",
    "description": "pancake, pancake stack, crepe",
@@ -31751,7 +31769,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit-banana",
+   "id": "food-fruit-banana",
    "name": "Banana",
    "type": "kind",
    "description": "banana",
@@ -31768,7 +31786,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit-grape",
+   "id": "food-fruit-grape",
    "name": "Grapes",
    "type": "kind",
    "description": "grapes",
@@ -32094,7 +32112,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable-broccoli",
+   "id": "food-vegetable-broccoli",
    "name": "Broccoli",
    "type": "kind",
    "description": "broccoli",
@@ -32105,7 +32123,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable-corn",
+   "id": "food-vegetable-corn",
    "name": "Corn",
    "type": "kind",
    "description": "corn, maize",
@@ -32116,7 +32134,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable-root",
+   "id": "food-vegetable-root",
    "name": "Root vegetable",
    "type": "kind",
    "description": "turnip, radish, beetroot",
@@ -32130,7 +32148,7 @@
    ]
   },
   {
-   "id": "resource-food-vegetable-potato",
+   "id": "food-vegetable-potato",
    "name": "Potato",
    "type": "kind",
    "description": "potato",
@@ -32143,7 +32161,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit-lemon",
+   "id": "food-fruit-lemon",
    "name": "Lemon",
    "type": "kind",
    "description": "lemon",
@@ -32161,7 +32179,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit-mango",
+   "id": "food-fruit-mango",
    "name": "Mango",
    "type": "kind",
    "description": "mango",
@@ -32173,7 +32191,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit-orange",
+   "id": "food-fruit-orange",
    "name": "Orange",
    "type": "kind",
    "description": "orange",
@@ -32186,7 +32204,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit-pineapple",
+   "id": "food-fruit-pineapple",
    "name": "Pineapple",
    "type": "kind",
    "description": "pineapple",
@@ -32197,7 +32215,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit-pear",
+   "id": "food-fruit-pear",
    "name": "Pear",
    "type": "kind",
    "description": "pear",
@@ -32210,7 +32228,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit-melon",
+   "id": "food-fruit-melon",
    "name": "Melon",
    "type": "kind",
    "description": "melon, watermelon",
@@ -32223,7 +32241,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit-cherry",
+   "id": "food-fruit-cherry",
    "name": "Cherry",
    "type": "kind",
    "description": "cherry, cherries",
@@ -32235,7 +32253,7 @@
    ]
   },
   {
-   "id": "resource-food-fruit-avocado",
+   "id": "food-fruit-avocado",
    "name": "Avocado",
    "type": "kind",
    "description": "avocado",
@@ -32472,84 +32490,30 @@
    "description": "Things of two or more kinds in one model (T11). Several of one thing is not a set: it keeps that thing's kind with tag plural.",
    "color": "#b5651d",
    "models": [
-    "kay-dun-1/bookcase-filled",
-    "kay-dun-1/bookcase-wide-filled",
-    "kay-dun-1/bookcase-wide-filled-broken",
-    "kay-dun-1/chest-common-empty",
     "kay-dun-2/barrel-large-decorated",
-    "kay-dun-2/bed-decorated",
     "kay-dun-2/box-small-decorated",
     "kay-dun-2/box-stacked",
     "kay-dun-2/crates-stacked",
     "kay-dun-2/keg-decorated",
     "kay-dun-2/stairs-wood-decorated",
-    "kay-dun-2/table-long-decorated-a",
-    "kay-dun-2/table-long-decorated-c",
-    "kay-dun-2/table-medium-decorated-a",
-    "kay-dun-2/table-small-decorated-a",
-    "kay-dun-2/table-small-decorated-b",
-    "kay-dun-2/wall-shelves",
-    "kay-hallow/bench-decorated",
-    "kay-hallow/coffin-decorated",
-    "kay-hallow/post-skull",
-    "kay-hallow/shrine-candles",
-    "kay-hallow/skull-candle",
-    "kay-hallow/tree-dead-large-decorated",
-    "ken-survival/workbench-anvil",
-    "quat-medieval/sawmill-saw",
     "quat-pirate/chest-gold",
     "styloo-farm/pond-scene",
-    "kay-holiday/gingerbread-house",
-    "kay-holiday/gingerbread-house-decorated",
-    "ken-survival/workbench",
-    "kay-dun-2/table-medium-tablecloth-decorated-b",
-    "kay-dun-2/table-long-tablecloth-decorated-a",
-    "kay-furniture/cabinet-medium-decorated",
-    "kay-furniture/cabinet-small-decorated",
-    "kay-furniture/shelf-b-large-decorated",
-    "kay-furniture/shelf-b-small-decorated",
     "quat-shoot/structure-a",
     "quat-shoot/structure-b",
-    "kay-holiday/christmas-tree",
-    "kay-holiday/christmas-tree-decorated",
-    "kay-holiday/christmas-tree-unlit",
     "ken-market/shelf-end",
-    "isa-kitchen/wall-shelf-hooks-decorated",
-    "kay-dun-1/bookcase-filled-broken",
-    "kay-food/counter-a-decorated",
-    "kay-food/counter-decorated",
-    "kay-food/table-kitchen-large-decorated",
-    "kay-food/table-sink-large-decorated",
-    "kay-food/shelf-paper-towel-decorated",
     "kay-food/stove-decorated",
-    "kay-food/table-round-a-decorated",
-    "kay-food/wall-order-window-decorated",
-    "kay-food/wall-decorated",
-    "kay-food/table-round-a-small-decorated",
-    "ken-holiday/tree-decorated",
-    "ken-holiday/tree-decorated-snow",
     "quat-shoot/structure-container",
     "quat-shoot/structure-c",
-    "kay-proto/table-medium-decorated",
     "kay-space/cargodepot-a",
     "kay-space/cargodepot-b",
     "kay-space/cargodepot-c",
     "kay-space/roofmodule-cargo-a",
     "kay-space/roofmodule-cargo-b",
     "kay-space/roofmodule-cargo-c",
-    "sq-observatory/chart-desk",
     "quat-town/port-2-a",
     "quat-town/port-2-b",
     "quat-town/town-center-2-a",
     "quat-town/town-center-2-c",
-    "kay-city/building-a",
-    "kay-city/building-b",
-    "kay-city/building-c",
-    "kay-city/building-d",
-    "kay-city/building-e",
-    "kay-city/building-f",
-    "kay-city/building-g",
-    "kay-city/building-h",
     "quat-shoot/barrel-spill",
     "kay-food/fridge-a-decorated-anim",
     "rey-studio/easel-set",
@@ -32560,14 +32524,9 @@
     "quat-town/town-center-1-b",
     "quat-town/town-center-1-c",
     "kay-proto/pallet-small-decorated-b",
-    "quat-town/stumps",
-    "isa-bathroom/toothbrush-cup-brushes",
     "kay-food/crate-ham",
     "rgs-proto/courtyard",
     "rgs-proto/homestead",
-    "quat-pirate/sawmill",
-    "rgp-medieval/log-sawhorse",
-    "household/pencil-cup",
     "rpg-mini/quill-black-inkbottle",
     "rpg-mini/quill-brown-inkbottle",
     "rpg-mini/quill-white-inkbottle",
@@ -32575,16 +32534,148 @@
     "kay-hexagon/building-site-a",
     "kay-hexagon/building-site-b",
     "kay-hexagon/building-site-c",
-    "kay-builder/mine",
-    "kay-hexagon/mine",
-    "quat-town/mine",
-    "wizp-mediev/mine-entrance",
-    "isa-kitchen/utensil-crock",
     "quat-cyberpunk/platform",
     "quat-cyberpunk/platform-b",
     "quat-cyberpunk/platform-c",
-    "quat-cyberpunk/platform-d",
+    "quat-cyberpunk/platform-d"
+   ]
+  },
+  {
+   "id": "set-furniture",
+   "name": "Furniture set",
+   "type": "kind",
+   "description": "Furniture with things on or in it.",
+   "models": []
+  },
+  {
+   "id": "set-furniture-table",
+   "name": "Table set",
+   "type": "kind",
+   "description": "Tables, desks and workbenches with things on them.",
+   "models": [
+    "sq-observatory/chart-desk",
+    "kay-food/table-round-a-decorated",
+    "kay-dun-2/table-medium-decorated-a",
+    "kay-dun-2/table-medium-tablecloth-decorated-b",
+    "kay-proto/table-medium-decorated",
+    "kay-dun-2/table-long-tablecloth-decorated-a",
+    "kay-dun-2/table-long-decorated-a",
+    "kay-dun-2/table-long-decorated-c",
+    "kay-food/table-kitchen-large-decorated",
+    "kay-food/table-sink-large-decorated",
+    "ken-survival/workbench",
+    "ken-survival/workbench-anvil",
+    "kay-dun-2/table-small-decorated-a",
+    "kay-dun-2/table-small-decorated-b",
+    "kay-food/table-round-a-small-decorated"
+   ]
+  },
+  {
+   "id": "set-furniture-cabinet",
+   "name": "Cabinet set",
+   "type": "kind",
+   "description": "Cabinets and beds with things on them.",
+   "models": [
+    "kay-furniture/cabinet-small-decorated",
+    "kay-furniture/cabinet-medium-decorated",
+    "kay-dun-2/bed-decorated"
+   ]
+  },
+  {
+   "id": "set-furniture-counter",
+   "name": "Counter set",
+   "type": "kind",
+   "description": "Counters with things on them.",
+   "models": [
+    "kay-food/counter-decorated",
+    "kay-food/counter-a-decorated"
+   ]
+  },
+  {
+   "id": "set-furniture-shelf",
+   "name": "Shelf set",
+   "type": "kind",
+   "description": "Shelves and wall pieces with things on them.",
+   "models": [
+    "isa-kitchen/wall-shelf-hooks-decorated",
+    "kay-food/shelf-paper-towel-decorated",
+    "kay-furniture/shelf-b-large-decorated",
+    "kay-furniture/shelf-b-small-decorated",
+    "kay-food/wall-order-window-decorated",
+    "kay-food/wall-decorated",
+    "kay-dun-2/wall-shelves"
+   ]
+  },
+  {
+   "id": "set-furniture-bookcase",
+   "name": "Bookcase set",
+   "type": "kind",
+   "description": "Bookcases filled with books.",
+   "models": [
+    "kay-dun-1/bookcase-wide-filled",
+    "kay-dun-1/bookcase-wide-filled-broken",
+    "kay-dun-1/bookcase-filled",
+    "kay-dun-1/bookcase-filled-broken",
+    "quat-ruins/bookcase-full"
+   ]
+  },
+  {
+   "id": "set-cup",
+   "name": "Cup set",
+   "type": "kind",
+   "description": "Cups holding utensils, brushes or pens.",
+   "models": [
+    "isa-kitchen/utensil-crock",
+    "isa-bathroom/toothbrush-cup-brushes",
+    "household/pencil-cup"
+   ]
+  },
+  {
+   "id": "set-building",
+   "name": "Building set",
+   "type": "kind",
+   "description": "Several buildings in one model.",
+   "models": [
+    "kay-city/building-h",
+    "kay-city/building-g",
+    "kay-city/building-f",
+    "kay-city/building-e",
+    "kay-city/building-c",
+    "kay-city/building-d",
+    "kay-city/building-a",
+    "kay-city/building-b"
+   ]
+  },
+  {
+   "id": "set-resource",
+   "name": "Resource set",
+   "type": "kind",
+   "description": "Places where raw materials are worked.",
+   "models": []
+  },
+  {
+   "id": "set-resource-wood",
+   "name": "Wood set",
+   "type": "kind",
+   "description": "Sawmills, stumps, sawhorses and chopping blocks.",
+   "models": [
+    "quat-town/stumps",
+    "quat-medieval/sawmill-saw",
+    "quat-pirate/sawmill",
+    "rgp-medieval/log-sawhorse",
     "emace-village/chopping-block"
+   ]
+  },
+  {
+   "id": "set-resource-mine",
+   "name": "Mine set",
+   "type": "kind",
+   "description": "Mine entrances and mines.",
+   "models": [
+    "wizp-mediev/mine-entrance",
+    "quat-town/mine",
+    "kay-hexagon/mine",
+    "kay-builder/mine"
    ]
   },
   {
@@ -32600,38 +32691,41 @@
     "lpa-construction/wood-stand",
     "lpa-west/hitching-post",
     "m3-base/saw-horse",
-    "sq-pool/lifeguard-chair",
-    "3dm-industrial/car-jack",
-    "household/hair-dryer",
     "m3-base/dish-sponge",
     "m3-base/sponge",
     "m3-base/straw",
     "wizp-asia/arch-beam",
     "ken-food/cookie-cutter",
-    "styloo-school/centrifuge",
-    "quat-survival/compass-anim",
-    "quat-survival/compass",
-    "kay-tools/compass-base",
-    "styloo-school/microscope",
-    "taalei-kit/sewing-machine",
-    "taalei-kit/sewing-machine-mini",
-    "taalei-kit/sewing-machine-vintage",
-    "3dm-city/payphone",
     "sq-cinema/ticket-booth",
     "ken-space/machine-wireless",
     "ken-space/machine-wireless-cable",
     "kay-space/drill-structure",
-    "styloo-school/projector",
-    "sq-arcade/air-hockey-gear",
-    "sq-cinema/popcorn-machine",
     "m3-base/funnel",
     "cooking-assets/funnel",
     "m3-base/door-hanger",
-    "ken-station/table-display",
-    "ken-station/table-display-small",
-    "isa-bakery/display-case-long",
-    "isa-bakery/display-case-short",
-    "styloo-school/display-counter"
+    "sq-fastfood/fryer-bank"
+   ]
+  },
+  {
+   "id": "sweep-scarecrow",
+   "name": "Scarecrow",
+   "type": "kind",
+   "description": "Scarecrows.",
+   "models": [
+    "taalei-kit/scarecrow",
+    "taalei-kit/scarecrow-pumpkin",
+    "taalei-kit/scarecrow-tattered"
+   ]
+  },
+  {
+   "id": "device-appliance-sewingmachine",
+   "name": "Sewing machine",
+   "type": "kind",
+   "description": "sewing machine",
+   "models": [
+    "taalei-kit/sewing-machine",
+    "taalei-kit/sewing-machine-mini",
+    "taalei-kit/sewing-machine-vintage"
    ]
   },
   {
@@ -32669,7 +32763,7 @@
    ]
   },
   {
-   "id": "sweep-till",
+   "id": "device-commercial-till",
    "name": "Till",
    "type": "kind",
    "description": "Cash register or checkout counter worked by staff.",
@@ -32677,7 +32771,8 @@
     "isa-bakery/cash-register",
     "isa-bakery/cash-register-anim",
     "ken-arcade/cash-register",
-    "ken-market/cash-register"
+    "ken-market/cash-register",
+    "ken-market/self-checkout"
    ]
   },
   {
@@ -32692,16 +32787,7 @@
    ]
   },
   {
-   "id": "decor-light",
-   "name": "Light",
-   "type": "kind",
-   "description": "",
-   "models": [
-    "m3-base/glowstick"
-   ]
-  },
-  {
-   "id": "decor-light-spot",
+   "id": "light-spot",
    "name": "Spot",
    "type": "kind",
    "description": "Directed stage or display light: spotlight, moving head, LED panel.",
@@ -32966,8 +33052,7 @@
     "quat-survival/battery",
     "quat-survival/battery-slim",
     "quat-cyberpunk/antenna",
-    "m3-base/fire-alarm-system",
-    "3dm-industrial/electrical-box"
+    "m3-base/fire-alarm-system"
    ]
   },
   {
@@ -32977,7 +33062,6 @@
    "description": "Electrical light parts: bulbs, switches, warning lights.",
    "models": [
     "m3-base/light-switch",
-    "m3-base/lightbulb",
     "ken-factory/warning-traffic",
     "ken-factory/warning-orange"
    ]
@@ -33132,7 +33216,9 @@
     "m3-base/blister-pack-03",
     "m3-base/blister-pack-04",
     "m3-base/blister-pack-05",
-    "styloo-school/soap-dish"
+    "styloo-school/soap-dish",
+    "makeup/hand-mirror",
+    "m3-base/hand-mirror"
    ]
   },
   {
@@ -33149,7 +33235,6 @@
     "natuur/campfire-star",
     "natuur/campfire-teepee",
     "fs-terrain/hilly-prop-camp-campfire",
-    "m3-base/lighter-01",
     "quat-survival/matchbox",
     "m3-base/cigarette-packet",
     "quat-medieval/bonfire",
@@ -33239,13 +33324,6 @@
    "models": []
   },
   {
-   "id": "building-loose-lamp",
-   "name": "Lamp",
-   "type": "kind",
-   "description": "Indoor lamps and light fittings: table, floor, ceiling and wall lamps.",
-   "models": []
-  },
-  {
    "id": "building-loose-storage",
    "name": "Storage",
    "type": "kind",
@@ -33264,16 +33342,116 @@
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "models": [
-    "sq-fastfood/fryer-bank",
-    "lpa-home/dishwasher"
-   ]
+   "models": []
   },
   {
    "id": "building-part",
    "name": "Part",
    "type": "kind",
    "description": "Structure (the shell). If you remove it, the building fails or is open to the weather.",
+   "models": []
+  },
+  {
+   "id": "light",
+   "name": "Light",
+   "type": "kind",
+   "description": "Made to give light.",
+   "models": [
+    "sq-observatory/star-projector",
+    "m3-base/lightbulb"
+   ]
+  },
+  {
+   "id": "device",
+   "name": "Device",
+   "type": "kind",
+   "description": "",
+   "models": [
+    "3dm-industrial/car-jack"
+   ]
+  },
+  {
+   "id": "device-commercial",
+   "name": "Commercial service",
+   "type": "kind",
+   "description": "Machines that serve customers: self-service and coin-op machines, tills, arcade machines.",
+   "models": [
+    "sq-cinema/popcorn-machine"
+   ]
+  },
+  {
+   "id": "device-electronics",
+   "name": "Electronics",
+   "type": "kind",
+   "description": "",
+   "models": [
+    "styloo-school/projector",
+    "lpa-construction/drill",
+    "m3-base/lighter-01",
+    "sq-observatory/refractor-telescope"
+   ]
+  },
+  {
+   "id": "device-appliance",
+   "name": "Appliance",
+   "type": "kind",
+   "description": "",
+   "models": [
+    "household/hair-dryer",
+    "lpa-home/dishwasher"
+   ]
+  },
+  {
+   "id": "instrument",
+   "name": "Instrument",
+   "type": "kind",
+   "description": "",
+   "models": []
+  },
+  {
+   "id": "instrument-measuring",
+   "name": "Measuring instrument",
+   "type": "kind",
+   "description": "Made to measure or to look closer: clocks, scales, compasses, telescopes, optics.",
+   "models": [
+    "styloo-school/centrifuge",
+    "styloo-school/microscope",
+    "sq-observatory/armillary-sphere",
+    "sq-observatory/orrery",
+    "lpa-construction/tape-measure",
+    "lpa-construction/level"
+   ]
+  },
+  {
+   "id": "instrument-measuring-compass",
+   "name": "Compass",
+   "type": "kind",
+   "description": "compass",
+   "models": [
+    "kay-tools/compass-base",
+    "quat-survival/compass-anim",
+    "quat-survival/compass"
+   ]
+  },
+  {
+   "id": "sports",
+   "name": "Sport and play",
+   "type": "kind",
+   "description": "Sport and play equipment and accessories.",
+   "models": []
+  },
+  {
+   "id": "sports-play",
+   "name": "Play equipment",
+   "type": "kind",
+   "description": "",
+   "models": []
+  },
+  {
+   "id": "sports-sport",
+   "name": "Sport equipment",
+   "type": "kind",
+   "description": "",
    "models": []
   },
   {
@@ -37497,24 +37675,24 @@
     "container-pack-drink",
     "container-pack-food",
     "container-crate-futuristic",
-    "sweep-kitchen-blender",
-    "building-fixed-extractor",
-    "building-fixed-fridge",
-    "sweep-kitchen",
-    "building-fixed-oven",
-    "building-fixed-stove",
-    "sweep-kitchen-toaster",
-    "sweep-audio-mic",
-    "sweep-audio-speaker",
-    "sweep-computer",
-    "resource-knowledge-media",
-    "sweep-screen",
+    "device-appliance-kitchen-blender",
+    "device-appliance-extractor",
+    "device-appliance-fridge",
+    "device-appliance-kitchen",
+    "device-appliance-oven",
+    "device-appliance-stove",
+    "device-appliance-kitchen-toaster",
+    "device-electronics-audio-mic",
+    "device-electronics-audio-speaker",
+    "device-electronics-computer",
+    "device-electronics-media",
+    "device-electronics-screen",
     "building-fixed-shower",
-    "building-loose-lamp-ceiling",
-    "building-loose-lamp-floor",
+    "light-ceiling",
+    "light-floor",
     "build-interior-light-lamp-spot",
-    "building-loose-lamp-table",
-    "building-loose-lamp-wall",
+    "light-table",
+    "light-wall",
     "container-drinkware-takeaway",
     "vehicle-air-plane",
     "vehicle-air-space",
@@ -37525,13 +37703,13 @@
     "building-finished-tower-skyscraper",
     "building-finished-work-industrial-factory",
     "build-prefab-wall-installation",
-    "infra-marker-light-street",
+    "light-street",
     "infra-conveyor",
     "gear-machine-crane",
     "gear-machine-hopper",
-    "building-fixed-antenna",
+    "infra-utility-antenna",
     "gear-machine-power",
-    "building-fixed-solar",
+    "infra-utility-solar",
     "infra-tunnel"
    ],
    "pairs": [
