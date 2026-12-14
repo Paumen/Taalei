@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { readGlb, meshSoups, islands, colormap, subsetSoup, mergeSoups, writeSkinnedPart } from './glb.mjs';
 import { tracedEyes, tracedBrows } from './traced.mjs';
-import { buildPaints } from './paint.mjs';
+import { buildPaints, eyeAt } from './paint.mjs';
 
 const HELP = `parts.mjs
 
@@ -261,8 +261,8 @@ const faces = new Map([...built].filter(([id]) => id.startsWith('face-')).map(([
   for (const [id, slot, make] of [['eyes-traced', 'eyes', tracedEyes], ['brows-traced', 'brows', tracedBrows]]) {
     const fits = {}, made = [];
     let tris = 0, cols = [];
-    for (const [face, { soup: faceSoup }] of faces) {
-      const soup = make(src, faceSoup, eyes.soup);
+    for (const [face, { soup: faceSoup, eyes: own }] of faces) {
+      const soup = make(src, faceSoup, eyes.soup, eyeAt(own), { face: faces.get(PLAIN_PRESET.face).soup, eye: eyeAt(faces.get(PLAIN_PRESET.face).eyes) });
       const same = made.find((m) => m.soup.pos.length === soup.pos.length && m.soup.pos.every((v, i) => v === soup.pos[i]));
       if (same) { fits[face] = same.name; continue; }
       const name = face === PLAIN_PRESET.face ? id : `${id}.${face}`;

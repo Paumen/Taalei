@@ -9,10 +9,10 @@ const SRC = join(ROOT, 'tools/chars/paints');
 const BANDS = JSON.parse(readFileSync(join(ROOT, 'lint/materials.json'), 'utf8')).bands;
 const CELLS = Object.entries(BANDS).filter(([name, cell]) => cell && !['glass', 'tan'].includes(name)).map(([, cell]) => cell.split(',').map(Number));
 
-const EYE = { u: 104, v: 146, half: 34 };
-const MOUTH = { v: 193, y: 0.432 };
+export const EYE = { u: 104, v: 146, half: 34 };
+export const MOUTH = { v: 193, y: 0.432 };
 const CHIN = { v: 220, y: 0.37 };
-const OUTLINE = 76;
+export const OUTLINE = 76;
 const MAX_ANGLE = 1.9;
 const LAYER = (k) => 0.001 + k * 0.0006;
 const MIN_NZ = 0.15;
@@ -26,9 +26,10 @@ const TOL = 0.3;
 const MIN_AREA = 2;
 const SYMMETRIC = 0.6;
 const BROW_V = 131;
+const LINER_IN = 8.7;
 const LOWER = { grow: 1.4, down: 0.006, gap: 0.004, chin: 0.006 };
 
-const toFace = (eye) => ([u, v]) => {
+export const toFace = (eye) => ([u, v]) => {
   const s = eye.x / EYE.half, d = Math.abs(u - EYE.u);
   const x = Math.sign(u - EYE.u) * (d <= EYE.half ? eye.a * d / EYE.half : eye.a + (Math.PI / 2 - eye.a) * (d - EYE.half) / (OUTLINE - EYE.half));
   if (v <= EYE.v) return [x, eye.y - (v - EYE.v) * s];
@@ -351,7 +352,7 @@ const frontDepth = (face, color) => {
 };
 const sameFront = (a, b) => a.length === b.length && a.every((z, i) => (z == null) === (b[i] == null) && (z == null || Math.abs(z - b[i]) < SAME_FRONT));
 
-const eyeAt = (eyes) => {
+export const eyeAt = (eyes) => {
   const right = islands(eyes).filter((i) => i.min[0] > 0).sort((a, b) => (b.max[0] - b.min[0]) * (b.max[1] - b.min[1]) - (a.max[0] - a.min[0]) * (a.max[1] - a.min[1]))[0];
   const [x, y, z] = [0, 1, 2].map((k) => (right.min[k] + right.max[k]) / 2);
   return { x, y, a: Math.atan2(x, z) };
@@ -375,6 +376,7 @@ function mirrored(rings) {
 
 const layer = (rgb, rings) => ({ rgb, tris: triangulate(mirrored(rings)) });
 const centreV = (r) => r.reduce((s, p) => s + p[1], 0) / r.length;
+const inward = (r) => { const d = r.reduce((s, p) => s + p[0], 0) / r.length > MID ? -LINER_IN : LINER_IN; return r.map(([u, v]) => [u + d, v]); };
 
 function designs() {
   const out = [];
@@ -383,7 +385,7 @@ function designs() {
     const paths = readDesign(join(SRC, file));
     out.push({ id: `paint-${name}`, slot: 'paint', file, layers: paths.filter((p) => !p.liner).map((p) => layer(p.rgb, p.rings)) });
     for (const p of paths.filter((q) => q.liner)) {
-      const brows = p.rings.filter((r) => centreV(r) < BROW_V), eyes = p.rings.filter((r) => centreV(r) >= BROW_V);
+      const rings = p.rings.map(inward), brows = rings.filter((r) => centreV(r) < BROW_V), eyes = rings.filter((r) => centreV(r) >= BROW_V);
       if (eyes.length) out.push({ id: `liner-${name}-eyes`, slot: 'liner', file, layers: [layer(p.rgb, eyes)] });
       if (brows.length) out.push({ id: `liner-${name}-brows`, slot: 'liner', file, layers: [layer(p.rgb, brows)] });
     }
