@@ -19418,61 +19418,21 @@
    ]
   },
   {
-   "id": "container",
-   "name": "Container",
-   "type": "kind",
-   "description": "tub, bin",
-   "color": "#dd9f79",
-   "models": [
-    "m3-base/mortar-and-pestle-01",
-    "m3-base/mortar-and-pestle-02",
-    "cooking-assets/mortar-and-pestle",
-    "styloo-farm/mixer",
-    "props/fire-a",
-    "sq-lab/funnel-stand",
-    "styloo-school/test-tube-rack",
-    "lpa-construction/cement-mixer",
-    "3dm-industrial-2/cement-mixer",
-    "m3-base/paper-bag"
-   ]
-  },
-  {
-   "id": "container-dish",
-   "name": "Dish",
-   "type": "kind",
-   "description": "Flat or small piece that holds food at the table.",
-   "models": []
-  },
-  {
-   "id": "container-carrier",
-   "name": "Carrier",
-   "type": "kind",
-   "description": "Soft or handled thing to carry goods in.",
-   "models": []
-  },
-  {
-   "id": "container-vessel",
-   "name": "Vessel",
-   "type": "kind",
-   "description": "Hollow vessel that holds liquid or loose goods.",
-   "models": []
-  },
-  {
-   "id": "container-box",
+   "id": "storage-box",
    "name": "Box",
    "type": "kind",
    "description": "Rigid box or crate, closed or caged.",
    "models": []
   },
   {
-   "id": "container-carrier-pack",
+   "id": "vessel-pack",
    "name": "Pack",
    "type": "kind",
    "description": "Packaging: thin paper, card or plastic that wraps or holds goods. Children split by what goes inside.",
    "models": []
   },
   {
-   "id": "container-vessel-trough",
+   "id": "storage-trough",
    "name": "Trough",
    "type": "kind",
    "description": "trough",
@@ -19485,7 +19445,7 @@
    ]
   },
   {
-   "id": "container-box-cage",
+   "id": "storage-box-cage",
    "name": "Cage",
    "type": "kind",
    "description": "cage",
@@ -19497,7 +19457,7 @@
    ]
   },
   {
-   "id": "container-vessel-cylinder",
+   "id": "storage-cylinder",
    "name": "Gas cylinder",
    "type": "kind",
    "description": "gas cylinder, vat, gas tank, propane tank, gas bottle, gas canister",
@@ -19518,7 +19478,7 @@
    ]
   },
   {
-   "id": "container-box-dumpster",
+   "id": "storage-box-dumpster",
    "name": "Dumpster",
    "type": "kind",
    "description": "Large wheeled or lidded waste container.",
@@ -19533,7 +19493,7 @@
    ]
   },
   {
-   "id": "container-carrier-basket",
+   "id": "storage-basket",
    "name": "Basket",
    "type": "kind",
    "description": "Basket or carrier with a handle: basket, shopping basket.",
@@ -19552,7 +19512,7 @@
    ]
   },
   {
-   "id": "container-vessel-can",
+   "id": "vessel-can",
    "name": "Can",
    "type": "kind",
    "description": "can",
@@ -19564,7 +19524,7 @@
    ]
   },
   {
-   "id": "container-vessel-can-gas",
+   "id": "storage-can-gas",
    "name": "Gas can",
    "type": "kind",
    "description": "Can for fuel: gas can, jerrycan.",
@@ -19581,7 +19541,7 @@
    ]
   },
   {
-   "id": "container-vessel-can-water",
+   "id": "storage-can-water",
    "name": "Watering can",
    "type": "kind",
    "description": "watering can",
@@ -19599,7 +19559,7 @@
    ]
   },
   {
-   "id": "container-vessel-can-soda",
+   "id": "vessel-can-soda",
    "name": "Soda",
    "type": "kind",
    "description": "soda can, drink can, beer can",
@@ -19615,7 +19575,7 @@
    ]
   },
   {
-   "id": "container-vessel-can-food",
+   "id": "vessel-can-food",
    "name": "Food",
    "type": "kind",
    "description": "food can, tin can, canned food",
@@ -19632,7 +19592,7 @@
    ]
   },
   {
-   "id": "container-carrier-pack-drink",
+   "id": "vessel-pack-drink",
    "name": "Drink",
    "type": "kind",
    "description": "carton, milk carton, drink carton, juice carton",
@@ -19647,7 +19607,7 @@
    ]
   },
   {
-   "id": "container-vessel-can-trash",
+   "id": "storage-can-trash",
    "name": "Trashcan",
    "type": "kind",
    "description": "trashcan, trash can, litter bin",
@@ -19676,17 +19636,18 @@
    ]
   },
   {
-   "id": "container-carrier-bag",
+   "id": "storage-bag",
    "name": "Bag",
    "type": "kind",
    "description": "bag, satchel",
    "models": [
     "ken-chars/luggage",
-    "ken-chars/luggage-upright"
+    "ken-chars/luggage-upright",
+    "m3-base/paper-bag"
    ]
   },
   {
-   "id": "container-carrier-bag-kit",
+   "id": "storage-bag-kit",
    "name": "Kit",
    "type": "kind",
    "description": "first-aid kit, health kit, med kit",
@@ -19701,7 +19662,7 @@
    ]
   },
   {
-   "id": "container-carrier-bag-sack",
+   "id": "storage-bag-sack",
    "name": "Sack",
    "type": "kind",
    "description": "sack, loot sack, trash bag",
@@ -19726,23 +19687,21 @@
     "rgp-medieval/sack-dark",
     "rgp-medieval/sack-grain",
     "rgp-medieval/sack",
-    "lpa-construction/cement-bag",
     "3dm-medieval/grain-sack",
     "emace-village/sack-open",
     "emace-village/cloth-bale",
-    "quat-medieval/bag-open",
-    "lpa-construction/cement-bags-pallet"
+    "quat-medieval/bag-open"
    ]
   },
   {
-   "id": "container-vessel-barrel",
+   "id": "storage-barrel",
    "name": "Barrel",
    "type": "kind",
    "description": "Barrel or cask, tapped keg included.",
    "models": []
   },
   {
-   "id": "container-vessel-barrel-metal",
+   "id": "storage-barrel-metal",
    "name": "Metal barrel",
    "type": "kind",
    "description": "metal barrel, oil drum, fuel barrel, chemical drum",
@@ -19764,7 +19723,6 @@
     "3dm-industrial/oil-drum",
     "3dm-scifi/barrel",
     "m3-base/oil-barrel",
-    "kay-proto/pallet-small-decorated-a",
     "lpa-construction/barrels-pallet",
     "3dm-industrial/water-drum",
     "quat-megakit/barrel-large",
@@ -19775,7 +19733,7 @@
    ]
   },
   {
-   "id": "container-vessel-barrel-wood",
+   "id": "storage-barrel-wood",
    "name": "Wood barrel",
    "type": "kind",
    "description": "wooden barrel",
@@ -19822,7 +19780,7 @@
    ]
   },
   {
-   "id": "container-vessel-bottle",
+   "id": "vessel-bottle",
    "name": "Bottle",
    "type": "kind",
    "description": "bottle, flask",
@@ -19848,7 +19806,7 @@
    ]
   },
   {
-   "id": "container-vessel-bottle-vial",
+   "id": "vessel-bottle-vial",
    "name": "Vial",
    "type": "kind",
    "description": "Small stoppered bottle: potion, phial, sample.",
@@ -19925,7 +19883,7 @@
    ]
   },
   {
-   "id": "container-vessel-bottle-glass",
+   "id": "vessel-bottle-glass",
    "name": "Glass bottle",
    "type": "kind",
    "description": "glass bottle, wine bottle, whiskey bottle, liquor bottle, decanter, soy sauce bottle",
@@ -19967,7 +19925,7 @@
    ]
   },
   {
-   "id": "container-vessel-bottle-lab",
+   "id": "vessel-bottle-lab",
    "name": "Lab flask",
    "type": "kind",
    "description": "lab flask, conical flask, round flask, beaker",
@@ -19981,12 +19939,14 @@
     "m3-base/petri-dish",
     "m3-base/petri-dish-lid",
     "m3-base/pipette",
+    "quat-essentials/syringe",
     "sq-lab/syringe",
-    "quat-essentials/syringe"
+    "sq-lab/funnel-stand",
+    "styloo-school/test-tube-rack"
    ]
   },
   {
-   "id": "container-vessel-bottle-drink",
+   "id": "kitchenware-bottle",
    "name": "Drink bottle",
    "type": "kind",
    "description": "water bottle, thermos, hip flask",
@@ -20000,7 +19960,7 @@
    ]
   },
   {
-   "id": "container-vessel-bottle-squeeze",
+   "id": "vessel-bottle-squeeze",
    "name": "Squeeze bottle",
    "type": "kind",
    "description": "Plastic bottle with a cone nozzle: ketchup, mustard, glue, eye drops.",
@@ -20022,7 +19982,7 @@
    ]
   },
   {
-   "id": "container-vessel-bottle-pump",
+   "id": "vessel-bottle-pump",
    "name": "Pump",
    "type": "kind",
    "description": "Bottle with a pump or spray head: soap, lotion, cleaning spray, perfume.",
@@ -20038,7 +19998,7 @@
    ]
   },
   {
-   "id": "container-vessel-bucket",
+   "id": "storage-bucket",
    "name": "Bucket",
    "type": "kind",
    "description": "bucket, pail",
@@ -20068,7 +20028,7 @@
    ]
   },
   {
-   "id": "container-vessel-bucket-tub",
+   "id": "storage-bucket-tub",
    "name": "Tub",
    "type": "kind",
    "description": "tub",
@@ -20082,7 +20042,7 @@
    ]
   },
   {
-   "id": "container-box-chest",
+   "id": "storage-box-chest",
    "name": "Chest",
    "type": "kind",
    "description": "chest, trunk, coffer, strongbox",
@@ -20114,7 +20074,7 @@
    ]
   },
   {
-   "id": "container-box-coffin",
+   "id": "storage-box-coffin",
    "name": "Coffin",
    "type": "kind",
    "description": "Coffin, and the lid of one.",
@@ -20152,7 +20112,7 @@
    ]
   },
   {
-   "id": "container-box-crate",
+   "id": "storage-box-crate",
    "name": "Crate",
    "type": "kind",
    "description": "crate, box, case",
@@ -20171,7 +20131,7 @@
    ]
   },
   {
-   "id": "container-box-crate-cube",
+   "id": "storage-box-crate-cube",
    "name": "Cube",
    "type": "kind",
    "description": "cube crate, cube box",
@@ -20214,7 +20174,7 @@
    ]
   },
   {
-   "id": "container-box-crate-cardboard",
+   "id": "storage-box-crate-cardboard",
    "name": "Cardboard box",
    "type": "kind",
    "description": "cardboard box, package",
@@ -20254,7 +20214,7 @@
    ]
   },
   {
-   "id": "container-carrier-pack-food",
+   "id": "vessel-pack-food",
    "name": "Food",
    "type": "kind",
    "description": "takeaway box, take-away box, pizza box, egg carton, cupcake case",
@@ -20272,7 +20232,7 @@
    ]
   },
   {
-   "id": "container-box-crate-ammo",
+   "id": "storage-box-crate-ammo",
    "name": "Ammo box",
    "type": "kind",
    "description": "Box or can for ammunition, metal, plastic or wood.",
@@ -20288,7 +20248,7 @@
    ]
   },
   {
-   "id": "container-box-crate-futuristic",
+   "id": "storage-box-crate-futuristic",
    "name": "Futuristic crate",
    "type": "kind",
    "description": "Futuristic cargo pod, supply crate or canister.",
@@ -20324,7 +20284,7 @@
    ]
   },
   {
-   "id": "container-box-crate-produce",
+   "id": "storage-box-crate-produce",
    "name": "Produce crate",
    "type": "kind",
    "description": "Shallow open crate for fruit, vegetables or bottles, and its lid.",
@@ -20379,7 +20339,7 @@
    ]
   },
   {
-   "id": "container-vessel-pot",
+   "id": "vessel-pot",
    "name": "Pot",
    "type": "kind",
    "description": "pot, amphora",
@@ -20506,7 +20466,7 @@
    ]
   },
   {
-   "id": "container-vessel-pot-jar",
+   "id": "vessel-pot-jar",
    "name": "Jar",
    "type": "kind",
    "description": "jar, canister, tin",
@@ -20560,7 +20520,7 @@
    ]
   },
   {
-   "id": "container-vessel-pot-vase",
+   "id": "vessel-pot-vase",
    "name": "Vase",
    "type": "kind",
    "description": "Vase: a narrow-necked open vessel for display.",
@@ -20702,7 +20662,7 @@
    ]
   },
   {
-   "id": "container-vessel-pot-urn",
+   "id": "vessel-pot-urn",
    "name": "Urn",
    "type": "kind",
    "description": "urn",
@@ -20718,7 +20678,7 @@
    ]
   },
   {
-   "id": "container-vessel-pot-planter",
+   "id": "vessel-pot-planter",
    "name": "Planter",
    "type": "kind",
    "description": "planter, flower pot, plant pot, planter box",
@@ -20750,7 +20710,7 @@
    ]
   },
   {
-   "id": "container-vessel-pot-jug",
+   "id": "kitchenware-jug",
    "name": "Jug",
    "type": "kind",
    "description": "jug, pitcher, ewer",
@@ -20770,7 +20730,7 @@
    ]
   },
   {
-   "id": "container-box-cargo",
+   "id": "storage-box-cargo",
    "name": "Cargo container",
    "type": "kind",
    "description": "Container shipped as freight: shipping container, cargo container.",
@@ -20787,7 +20747,7 @@
    ]
   },
   {
-   "id": "container-box-safe",
+   "id": "storage-box-safe",
    "name": "Safe",
    "type": "kind",
    "description": "Metal box with a locked door for valuables.",
@@ -22512,7 +22472,7 @@
    ]
   },
   {
-   "id": "container-box-locker",
+   "id": "storage-box-locker",
    "name": "Locker",
    "type": "kind",
    "description": "locker, locker bank, deposit box",
@@ -23069,7 +23029,7 @@
    ]
   },
   {
-   "id": "container-dish-block",
+   "id": "kitchenware-block",
    "name": "Block",
    "type": "kind",
    "description": "knife block, knife rack",
@@ -23132,7 +23092,7 @@
    ]
   },
   {
-   "id": "container-vessel-pan",
+   "id": "kitchenware-pan",
    "name": "Pan",
    "type": "kind",
    "description": "pan",
@@ -23148,7 +23108,7 @@
    ]
   },
   {
-   "id": "container-vessel-pan-frying",
+   "id": "kitchenware-pan-frying",
    "name": "Frying pan",
    "type": "kind",
    "description": "Shallow pan with one long handle, for frying.",
@@ -23174,7 +23134,7 @@
    ]
   },
   {
-   "id": "container-vessel-pan-sauce",
+   "id": "kitchenware-pan-sauce",
    "name": "Saucepan",
    "type": "kind",
    "description": "saucepan, sauce pan",
@@ -23189,7 +23149,7 @@
    ]
   },
   {
-   "id": "container-vessel-cookpot",
+   "id": "kitchenware-cookpot",
    "name": "Cookpot",
    "type": "kind",
    "description": "Deep pot cooked in over heat: cooking pot, crockpot, stockpot.",
@@ -23232,7 +23192,7 @@
    ]
   },
   {
-   "id": "container-vessel-kettle",
+   "id": "kitchenware-kettle",
    "name": "Kettle",
    "type": "kind",
    "description": "Closed pot with a spout, for boiling or pouring.",
@@ -23248,7 +23208,7 @@
    ]
   },
   {
-   "id": "container-dish-board",
+   "id": "kitchenware-board",
    "name": "Board",
    "type": "kind",
    "description": "Flat board to cut or serve food on.",
@@ -23269,7 +23229,7 @@
    ]
   },
   {
-   "id": "container-vessel-cookpot-cauldron",
+   "id": "kitchenware-cookpot-cauldron",
    "name": "Cauldron",
    "type": "kind",
    "description": "Wide-bellied cookpot on legs or a hook.",
@@ -23287,7 +23247,7 @@
    ]
   },
   {
-   "id": "container-dish-condiment",
+   "id": "kitchenware-condiment",
    "name": "Condiment",
    "type": "kind",
    "description": "salt shaker, pepper shaker, pepper mill, pepper grinder, shaker",
@@ -23346,7 +23306,7 @@
    ]
   },
   {
-   "id": "container-dish-plate",
+   "id": "kitchenware-plate",
    "name": "Plate",
    "type": "kind",
    "description": "plate, dish, saucer",
@@ -23400,7 +23360,7 @@
    ]
   },
   {
-   "id": "container-dish-serving",
+   "id": "kitchenware-serving",
    "name": "Serving",
    "type": "kind",
    "description": "Plate or stand that carries food to the table rather than holding one portion.",
@@ -23409,7 +23369,7 @@
    ]
   },
   {
-   "id": "container-dish-serving-tray",
+   "id": "kitchenware-serving-tray",
    "name": "Serving tray",
    "type": "kind",
    "description": "tray, platter, tea tray",
@@ -23428,7 +23388,7 @@
    ]
   },
   {
-   "id": "container-dish-serving-stand",
+   "id": "kitchenware-serving-stand",
    "name": "Serving stand",
    "type": "kind",
    "description": "pastry stand, cake stand, tiered stand",
@@ -23442,7 +23402,7 @@
    ]
   },
   {
-   "id": "container-vessel-bowl",
+   "id": "kitchenware-bowl",
    "name": "Bowl",
    "type": "kind",
    "description": "bowl",
@@ -23484,14 +23444,14 @@
    ]
   },
   {
-   "id": "container-vessel-drinkware",
+   "id": "kitchenware-drinkware",
    "name": "Drinkware",
    "type": "kind",
    "description": "cup, tankard, glass",
    "models": []
   },
   {
-   "id": "container-vessel-drinkware-takeaway",
+   "id": "kitchenware-drinkware-takeaway",
    "name": "Takeaway cup",
    "type": "kind",
    "description": "Disposable drink cup, often with lid and straw.",
@@ -23506,7 +23466,7 @@
    ]
   },
   {
-   "id": "container-vessel-drinkware-glass",
+   "id": "kitchenware-drinkware-glass",
    "name": "Glass",
    "type": "kind",
    "description": "Drinking glass: tumbler, beer glass, shot glass, glass of milk.",
@@ -23525,7 +23485,7 @@
    ]
   },
   {
-   "id": "container-vessel-drinkware-cup",
+   "id": "kitchenware-drinkware-cup",
    "name": "Cup",
    "type": "kind",
    "description": "Cup or teacup, with or without a handle.",
@@ -23540,7 +23500,7 @@
    ]
   },
   {
-   "id": "container-vessel-drinkware-mug",
+   "id": "kitchenware-drinkware-mug",
    "name": "Mug",
    "type": "kind",
    "description": "mug",
@@ -23563,7 +23523,7 @@
    ]
   },
   {
-   "id": "container-vessel-drinkware-goblet",
+   "id": "kitchenware-drinkware-goblet",
    "name": "Goblet",
    "type": "kind",
    "description": "Metal, wooden or clay cup on a foot: goblet, chalice.",
@@ -23585,7 +23545,7 @@
    ]
   },
   {
-   "id": "container-vessel-drinkware-tankard",
+   "id": "kitchenware-drinkware-tankard",
    "name": "Tankard",
    "type": "kind",
    "description": "Ale vessel of staves or metal with a handle, lidded or open.",
@@ -23606,7 +23566,7 @@
    ]
   },
   {
-   "id": "container-vessel-drinkware-stemware",
+   "id": "kitchenware-drinkware-stemware",
    "name": "Stemware",
    "type": "kind",
    "description": "Glass on a thin stem: wine, champagne, cocktail or cognac glass.",
@@ -23680,7 +23640,8 @@
     "rgp-medieval/brazier",
     "dungeon-2/brazier",
     "rgp-props/fireplace-1-1-a",
-    "m3-base/cast-iron-grate"
+    "m3-base/cast-iron-grate",
+    "props/fire-a"
    ]
   },
   {
@@ -24348,7 +24309,7 @@
    ]
   },
   {
-   "id": "container-box-pallet",
+   "id": "storage-box-pallet",
    "name": "Pallet",
    "type": "kind",
    "description": "pallet",
@@ -24365,7 +24326,8 @@
     "lpa-construction/pallet",
     "3dm-industrial-2/pallet",
     "m3-base/large-pallet",
-    "m3-base/pallet"
+    "m3-base/pallet",
+    "kay-proto/pallet-small-decorated-a"
    ]
   },
   {
@@ -32901,7 +32863,10 @@
    "name": "Material",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "models": []
+   "models": [
+    "lpa-construction/cement-bag",
+    "lpa-construction/cement-bags-pallet"
+   ]
   },
   {
    "id": "resource-material-stock",
@@ -33425,7 +33390,9 @@
    "description": "Runs on power or coins, operated by a person. Not: hand tools without power, plumbing, public plant.",
    "models": [
     "3dm-industrial/car-jack",
-    "3dm-scifi/generator"
+    "3dm-scifi/generator",
+    "3dm-industrial-2/cement-mixer",
+    "lpa-construction/cement-mixer"
    ]
   },
   {
@@ -33531,6 +33498,41 @@
    "name": "Weapon",
    "type": "kind",
    "description": "Weapons: handheld, explosives and siege.",
+   "models": []
+  },
+  {
+   "id": "storage",
+   "name": "Storage",
+   "type": "kind",
+   "description": "Container for keeping, moving or throwing away goods in bulk.",
+   "models": [
+    "styloo-farm/mixer"
+   ],
+   "color": "#dd9f79"
+  },
+  {
+   "id": "storage-can",
+   "name": "Can",
+   "type": "kind",
+   "description": "Large can for fuel, waste or water.",
+   "models": []
+  },
+  {
+   "id": "kitchenware",
+   "name": "Kitchenware",
+   "type": "kind",
+   "description": "Thing you cook in, serve on, or eat or drink from.",
+   "models": [
+    "cooking-assets/mortar-and-pestle",
+    "m3-base/mortar-and-pestle-01",
+    "m3-base/mortar-and-pestle-02"
+   ]
+  },
+  {
+   "id": "vessel",
+   "name": "Vessel",
+   "type": "kind",
+   "description": "Hand-sized holder a substance sits in: bottle, jar, can, carton, pot, vase.",
    "models": []
   },
   {
@@ -37749,11 +37751,11 @@
    ],
    "kinds": [
     "actor-figure-robot",
-    "container-vessel-can-soda",
-    "container-box-cargo",
-    "container-carrier-pack-drink",
-    "container-carrier-pack-food",
-    "container-box-crate-futuristic",
+    "vessel-can-soda",
+    "storage-box-cargo",
+    "vessel-pack-drink",
+    "vessel-pack-food",
+    "storage-box-crate-futuristic",
     "device-householdappliance-kitchen-blender",
     "device-householdappliance-extractor",
     "device-householdappliance-fridge",
@@ -37772,7 +37774,7 @@
     "build-interior-light-lamp-spot",
     "lighting-table",
     "lighting-wall",
-    "container-vessel-drinkware-takeaway",
+    "kitchenware-drinkware-takeaway",
     "vehicle-air-plane",
     "vehicle-air-space",
     "vehicle-land-train",

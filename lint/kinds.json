@@ -644,720 +644,6 @@
    ]
   },
   {
-   "id": "container",
-   "longest.min": 0.2,
-   "longest.max": 0.3,
-   "tpu.max": 10000,
-   "children": [
-    {
-     "id": "container-box",
-     "children": [
-      {
-       "id": "container-box-chest",
-       "high.min": 0.2,
-       "high.max": 0.6,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark",
-        "metal-gold"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark"
-        ]
-       ],
-       "scale": {
-        "small": 0.5
-       }
-      },
-      {
-       "id": "container-box-crate",
-       "longest.min": 0.2,
-       "longest.max": 1.2,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark",
-         "paper",
-         "plastic",
-         "metal"
-        ]
-       ],
-       "scale": {
-        "small": 0.5,
-        "big": 2
-       },
-       "children": [
-        {
-         "id": "container-box-crate-cube",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "scale": {
-          "big": 2
-         }
-        },
-        {
-         "id": "container-box-crate-cardboard",
-         "longest.min": 0.2,
-         "longest.max": 0.9
-        },
-        {
-         "id": "container-box-crate-ammo",
-         "longest.min": 0.35,
-         "longest.max": 0.6,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-mid",
-          "metal-iron-dark",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.25,
-           "longest.max": 0.6
-          },
-          "big": 2
-         }
-        },
-        {
-         "id": "container-box-crate-futuristic",
-         "longest.min": 0.4,
-         "longest.max": 0.6,
-         "scale": {
-          "small": 0.5,
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 1.2
-          }
-         }
-        },
-        {
-         "id": "container-box-crate-produce",
-         "longest.min": 0.25,
-         "longest.max": 0.8
-        }
-       ]
-      },
-      {
-       "id": "container-box-safe",
-       "longest.min": 0.3,
-       "longest.max": 0.45
-      },
-      {
-       "id": "container-box-locker",
-       "longest.min": 0.7,
-       "longest.max": 1,
-       "scale": {
-        "small": 0.5
-       },
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "container-box-coffin",
-       "longest.min": 0.7,
-       "longest.max": 1
-      },
-      {
-       "id": "container-box-cargo",
-       "longest.min": 1.8,
-       "longest.max": 2.5,
-       "scale": {
-        "small": {
-         "longest.min": 0.6,
-         "longest.max": 0.9
-        }
-       }
-      },
-      {
-       "id": "container-box-dumpster",
-       "longest.min": 0.6,
-       "longest.max": 2
-      },
-      {
-       "id": "container-box-cage",
-       "longest.min": 0.5,
-       "longest.max": 2
-      },
-      {
-       "id": "container-box-pallet",
-       "longest.min": 0.45,
-       "longest.max": 0.6,
-       "scale": {
-        "big": 2
-       },
-       "band.wood-mid": [
-        "camel",
-        "chestnut"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "container-vessel",
-     "children": [
-      {
-       "id": "container-vessel-barrel",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark",
-         "metal",
-         "plastic"
-        ]
-       ],
-       "children": [
-        {
-         "id": "container-vessel-barrel-metal",
-         "longest.min": 0.3,
-         "longest.max": 0.45
-        },
-        {
-         "id": "container-vessel-barrel-wood",
-         "longest.min": 0.25,
-         "longest.max": 0.7
-        }
-       ]
-      },
-      {
-       "id": "container-vessel-cylinder",
-       "longest.min": 0.15,
-       "longest.max": 0.6,
-       "thin.min": 0.005
-      },
-      {
-       "id": "container-vessel-bottle",
-       "longest.min": 0.1,
-       "longest.max": 0.3,
-       "thin.min": 0.005,
-       "has": [
-        [
-         "glass",
-         "ceramic",
-         "plastic"
-        ]
-       ],
-       "children": [
-        {
-         "id": "container-vessel-bottle-vial",
-         "longest.min": 0.1,
-         "longest.max": 0.4,
-         "thin.min": 0.012,
-         "scale": {
-          "big": 1.5
-         }
-        },
-        {
-         "id": "container-vessel-bottle-glass",
-         "longest.min": 0.15,
-         "longest.max": 0.35
-        },
-        {
-         "id": "container-vessel-bottle-lab",
-         "longest.min": 0.1,
-         "longest.max": 0.25
-        },
-        {
-         "id": "container-vessel-bottle-drink",
-         "longest.min": 0.2,
-         "longest.max": 0.3
-        },
-        {
-         "id": "container-vessel-bottle-squeeze",
-         "longest.min": 0.1,
-         "longest.max": 0.3
-        },
-        {
-         "id": "container-vessel-bottle-pump",
-         "longest.min": 0.15,
-         "longest.max": 0.4
-        }
-       ]
-      },
-      {
-       "id": "container-vessel-pot",
-       "longest.min": 0.25,
-       "longest.max": 0.45,
-       "scale": {
-        "small": {
-         "longest.min": 0.15,
-         "longest.max": 0.25
-        },
-        "big": 2
-       },
-       "band.ceramic": [
-        "terracotta",
-        "sienna"
-       ],
-       "thin.min": 0.005,
-       "children": [
-        {
-         "id": "container-vessel-pot-vase",
-         "longest.min": 0.2,
-         "longest.max": 0.5,
-         "thin.min": 0.012
-        },
-        {
-         "id": "container-vessel-pot-jar",
-         "longest.min": 0.1,
-         "longest.max": 0.25,
-         "band.ceramic": [
-          "terracotta",
-          "sienna",
-          "ivory"
-         ]
-        },
-        {
-         "id": "container-vessel-pot-urn",
-         "longest.min": 0.25,
-         "longest.max": 0.4
-        },
-        {
-         "id": "container-vessel-pot-planter",
-         "longest.min": 0.25,
-         "longest.max": 0.7,
-         "band.ceramic": [
-          "terracotta",
-          "ivory"
-         ],
-         "scale": {
-          "small": {
-           "longest.min": 0.1,
-           "longest.max": 0.15
-          },
-          "big": 2
-         }
-        },
-        {
-         "id": "container-vessel-pot-jug",
-         "longest.min": 0.2,
-         "longest.max": 0.45
-        }
-       ]
-      },
-      {
-       "id": "container-vessel-can",
-       "longest.min": 0.2,
-       "longest.max": 0.3,
-       "children": [
-        {
-         "id": "container-vessel-can-water",
-         "longest.min": 0.3,
-         "longest.max": 0.4
-        },
-        {
-         "id": "container-vessel-can-gas",
-         "longest.min": 0.3,
-         "longest.max": 0.4
-        },
-        {
-         "id": "container-vessel-can-soda",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        },
-        {
-         "id": "container-vessel-can-food",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "container-vessel-can-trash",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "thin.min": 0.012,
-         "scale": {
-          "small": 0.5
-         }
-        }
-       ]
-      },
-      {
-       "id": "container-vessel-bucket",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.012,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark",
-         "metal"
-        ]
-       ],
-       "children": [
-        {
-         "id": "container-vessel-bucket-tub",
-         "longest.min": 0.3,
-         "longest.max": 0.6
-        }
-       ]
-      },
-      {
-       "id": "container-vessel-trough",
-       "longest.min": 0.6,
-       "longest.max": 1
-      },
-      {
-       "id": "container-vessel-kettle",
-       "longest.min": 0.25,
-       "longest.max": 0.35,
-       "thin.min": 0.005,
-       "band.ceramic": [
-        "terracotta",
-        "sienna"
-       ],
-       "tpu.max": 5000
-      },
-      {
-       "id": "container-vessel-cookpot",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "thin.min": 0.005,
-       "band.ceramic": [
-        "terracotta"
-       ],
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "container-vessel-cookpot-cauldron",
-         "longest.min": 0.3,
-         "longest.max": 0.45
-        }
-       ]
-      },
-      {
-       "id": "container-vessel-pan",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "scale": {
-        "big": 2
-       },
-       "band.ceramic": [
-        "terracotta",
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "container-vessel-pan-frying",
-         "longest.min": 0.35,
-         "longest.max": 0.5
-        },
-        {
-         "id": "container-vessel-pan-sauce",
-         "longest.min": 0.3,
-         "longest.max": 0.4
-        }
-       ]
-      },
-      {
-       "id": "container-vessel-drinkware",
-       "longest.min": 0.1,
-       "longest.max": 0.3,
-       "band.wood": [
-        "camel",
-        "chestnut"
-       ],
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory",
-        "terracotta"
-       ],
-       "children": [
-        {
-         "id": "container-vessel-drinkware-mug",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "thin.min": 0.005,
-         "has": [
-          [
-           "wood",
-           "bark",
-           "ceramic"
-          ]
-         ]
-        },
-        {
-         "id": "container-vessel-drinkware-goblet",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "thin.min": 0.005,
-         "scale": {
-          "big": 2
-         }
-        },
-        {
-         "id": "container-vessel-drinkware-tankard",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "has": [
-          [
-           "wood",
-           "bark",
-           "metal"
-          ]
-         ]
-        },
-        {
-         "id": "container-vessel-drinkware-cup",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "thin.min": 0.005
-        },
-        {
-         "id": "container-vessel-drinkware-glass",
-         "longest.min": 0.1,
-         "longest.max": 0.2,
-         "thin.min": 0.005
-        },
-        {
-         "id": "container-vessel-drinkware-takeaway",
-         "longest.min": 0.2,
-         "longest.max": 0.25,
-         "thin.min": 0.005
-        },
-        {
-         "id": "container-vessel-drinkware-stemware",
-         "longest.min": 0.1,
-         "longest.max": 0.25,
-         "thin.min": 0.005
-        }
-       ]
-      },
-      {
-       "id": "container-vessel-bowl",
-       "high.min": 0.05,
-       "high.max": 0.15,
-       "has": [
-        [
-         "ceramic",
-         "metal-iron-mid",
-         "metal-iron-dark",
-         "metal-steel",
-         "wood",
-         "bark"
-        ]
-       ],
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory",
-        "terracotta"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "container-carrier",
-     "children": [
-      {
-       "id": "container-carrier-bag",
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "taupe",
-        "ivory"
-       ],
-       "children": [
-        {
-         "id": "container-carrier-bag-sack",
-         "longest.min": 0.25,
-         "longest.max": 0.6
-        },
-        {
-         "id": "container-carrier-bag-kit",
-         "longest.min": 0.3,
-         "longest.max": 0.45
-        }
-       ]
-      },
-      {
-       "id": "container-carrier-basket",
-       "longest.min": 0.25,
-       "longest.max": 0.45
-      },
-      {
-       "id": "container-carrier-pack",
-       "children": [
-        {
-         "id": "container-carrier-pack-drink",
-         "longest.min": 0.15,
-         "longest.max": 0.3
-        },
-        {
-         "id": "container-carrier-pack-food",
-         "longest.min": 0.15,
-         "longest.max": 0.5,
-         "scale": {
-          "small": 0.5,
-          "big": 2
-         },
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-mid",
-          "metal-iron-dark"
-         ],
-         "has": [
-          [
-           "wood",
-           "bark",
-           "paper",
-           "plastic",
-           "metal"
-          ]
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "container-dish",
-     "children": [
-      {
-       "id": "container-dish-plate",
-       "longest.min": 0.2,
-       "longest.max": 0.3,
-       "has": [
-        [
-         "ceramic",
-         "metal-iron-mid",
-         "metal-iron-dark",
-         "metal-steel",
-         "wood",
-         "bark"
-        ]
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.1,
-         "longest.max": 0.2
-        }
-       },
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory",
-        "terracotta"
-       ]
-      },
-      {
-       "id": "container-dish-serving",
-       "longest.min": 0.35,
-       "longest.max": 0.6,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory",
-        "terracotta"
-       ],
-       "children": [
-        {
-         "id": "container-dish-serving-tray",
-         "longest.min": 0.25,
-         "longest.max": 0.45,
-         "thin.min": 0.005
-        },
-        {
-         "id": "container-dish-serving-stand",
-         "longest.min": 0.2,
-         "longest.max": 0.4
-        }
-       ]
-      },
-      {
-       "id": "container-dish-board",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "band.ceramic": [
-        "terracotta",
-        "sienna"
-       ],
-       "tpu.max": 5000
-      },
-      {
-       "id": "container-dish-block",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "band.ceramic": [
-        "terracotta",
-        "sienna"
-       ],
-       "tpu.max": 5000
-      },
-      {
-       "id": "container-dish-condiment",
-       "longest.min": 0.1,
-       "longest.max": 0.15,
-       "scale": {
-        "big": {
-         "longest.min": 0.2,
-         "longest.max": 0.35
-        }
-       },
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory",
-        "terracotta"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "decor",
    "thin.min": 0.012,
    "children": [
@@ -5171,6 +4457,759 @@
          "longest.max": 1.2,
          "thin.min": 0.005
         }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "storage",
+   "children": [
+    {
+     "id": "storage-can",
+     "children": [
+      {
+       "id": "storage-can-gas",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "tpu.max": 10000
+      },
+      {
+       "id": "storage-can-trash",
+       "longest.min": 0.25,
+       "longest.max": 0.6,
+       "thin.min": 0.012,
+       "scale": {
+        "small": 0.5
+       },
+       "tpu.max": 10000
+      },
+      {
+       "id": "storage-can-water",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "tpu.max": 10000
+      }
+     ]
+    },
+    {
+     "id": "storage-box",
+     "longest.min": 0.2,
+     "longest.max": 0.3,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "storage-box-chest",
+       "high.min": 0.2,
+       "high.max": 0.6,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-iron-dark",
+        "metal-gold"
+       ],
+       "has": [
+        [
+         "wood",
+         "bark"
+        ]
+       ],
+       "scale": {
+        "small": 0.5
+       }
+      },
+      {
+       "id": "storage-box-crate",
+       "longest.min": 0.2,
+       "longest.max": 1.2,
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-iron-dark"
+       ],
+       "has": [
+        [
+         "wood",
+         "bark",
+         "paper",
+         "plastic",
+         "metal"
+        ]
+       ],
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "children": [
+        {
+         "id": "storage-box-crate-cube",
+         "longest.min": 0.25,
+         "longest.max": 0.6,
+         "scale": {
+          "big": 2
+         }
+        },
+        {
+         "id": "storage-box-crate-cardboard",
+         "longest.min": 0.2,
+         "longest.max": 0.9
+        },
+        {
+         "id": "storage-box-crate-ammo",
+         "longest.min": 0.35,
+         "longest.max": 0.6,
+         "mat.metal": [
+          "metal-steel",
+          "metal-iron-mid",
+          "metal-iron-dark",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "scale": {
+          "small": {
+           "longest.min": 0.25,
+           "longest.max": 0.6
+          },
+          "big": 2
+         }
+        },
+        {
+         "id": "storage-box-crate-futuristic",
+         "longest.min": 0.4,
+         "longest.max": 0.6,
+         "scale": {
+          "small": 0.5,
+          "big": {
+           "longest.min": 0.6,
+           "longest.max": 1.2
+          }
+         }
+        },
+        {
+         "id": "storage-box-crate-produce",
+         "longest.min": 0.25,
+         "longest.max": 0.8
+        }
+       ]
+      },
+      {
+       "id": "storage-box-safe",
+       "longest.min": 0.3,
+       "longest.max": 0.45
+      },
+      {
+       "id": "storage-box-locker",
+       "longest.min": 0.7,
+       "longest.max": 1,
+       "scale": {
+        "small": 0.5
+       },
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012,
+       "band.ceramic": [
+        "ivory"
+       ]
+      },
+      {
+       "id": "storage-box-coffin",
+       "longest.min": 0.7,
+       "longest.max": 1
+      },
+      {
+       "id": "storage-box-cargo",
+       "longest.min": 1.8,
+       "longest.max": 2.5,
+       "scale": {
+        "small": {
+         "longest.min": 0.6,
+         "longest.max": 0.9
+        }
+       }
+      },
+      {
+       "id": "storage-box-dumpster",
+       "longest.min": 0.6,
+       "longest.max": 2
+      },
+      {
+       "id": "storage-box-cage",
+       "longest.min": 0.5,
+       "longest.max": 2
+      },
+      {
+       "id": "storage-box-pallet",
+       "longest.min": 0.45,
+       "longest.max": 0.6,
+       "scale": {
+        "big": 2
+       },
+       "band.wood-mid": [
+        "camel",
+        "chestnut"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "storage-barrel",
+     "longest.min": 0.2,
+     "longest.max": 0.8,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-mid",
+      "metal-iron-dark"
+     ],
+     "has": [
+      [
+       "wood",
+       "bark",
+       "metal",
+       "plastic"
+      ]
+     ],
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "storage-barrel-metal",
+       "longest.min": 0.3,
+       "longest.max": 0.45
+      },
+      {
+       "id": "storage-barrel-wood",
+       "longest.min": 0.25,
+       "longest.max": 0.7
+      }
+     ]
+    },
+    {
+     "id": "storage-cylinder",
+     "longest.min": 0.15,
+     "longest.max": 0.6,
+     "thin.min": 0.005,
+     "tpu.max": 10000
+    },
+    {
+     "id": "storage-bucket",
+     "longest.min": 0.25,
+     "longest.max": 0.4,
+     "thin.min": 0.012,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-mid",
+      "metal-iron-dark"
+     ],
+     "has": [
+      [
+       "wood",
+       "bark",
+       "metal"
+      ]
+     ],
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "storage-bucket-tub",
+       "longest.min": 0.3,
+       "longest.max": 0.6
+      }
+     ]
+    },
+    {
+     "id": "storage-trough",
+     "longest.min": 0.6,
+     "longest.max": 1,
+     "tpu.max": 10000
+    },
+    {
+     "id": "storage-bag",
+     "thin.min": 0.005,
+     "band.textile-cloth": [
+      "taupe",
+      "ivory"
+     ],
+     "longest.min": 0.2,
+     "longest.max": 0.3,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "storage-bag-sack",
+       "longest.min": 0.25,
+       "longest.max": 0.6
+      },
+      {
+       "id": "storage-bag-kit",
+       "longest.min": 0.3,
+       "longest.max": 0.45
+      }
+     ]
+    },
+    {
+     "id": "storage-basket",
+     "longest.min": 0.25,
+     "longest.max": 0.45,
+     "tpu.max": 10000
+    }
+   ]
+  },
+  {
+   "id": "kitchenware",
+   "children": [
+    {
+     "id": "kitchenware-jug",
+     "longest.min": 0.2,
+     "longest.max": 0.45,
+     "scale": {
+      "small": {
+       "longest.min": 0.15,
+       "longest.max": 0.25
+      },
+      "big": 2
+     },
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "thin.min": 0.005,
+     "tpu.max": 10000
+    },
+    {
+     "id": "kitchenware-bottle",
+     "longest.min": 0.2,
+     "longest.max": 0.3,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "has": [
+      [
+       "glass",
+       "ceramic",
+       "plastic"
+      ]
+     ]
+    },
+    {
+     "id": "kitchenware-cookpot",
+     "longest.min": 0.3,
+     "longest.max": 0.45,
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "terracotta"
+     ],
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "kitchenware-cookpot-cauldron",
+       "longest.min": 0.3,
+       "longest.max": 0.45
+      }
+     ]
+    },
+    {
+     "id": "kitchenware-pan",
+     "longest.min": 0.25,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "scale": {
+      "big": 2
+     },
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "kitchenware-pan-frying",
+       "longest.min": 0.35,
+       "longest.max": 0.5
+      },
+      {
+       "id": "kitchenware-pan-sauce",
+       "longest.min": 0.3,
+       "longest.max": 0.4
+      }
+     ]
+    },
+    {
+     "id": "kitchenware-kettle",
+     "longest.min": 0.25,
+     "longest.max": 0.35,
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000
+    },
+    {
+     "id": "kitchenware-drinkware",
+     "longest.min": 0.1,
+     "longest.max": 0.3,
+     "band.wood": [
+      "camel",
+      "chestnut"
+     ],
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "children": [
+      {
+       "id": "kitchenware-drinkware-mug",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "thin.min": 0.005,
+       "has": [
+        [
+         "wood",
+         "bark",
+         "ceramic"
+        ]
+       ]
+      },
+      {
+       "id": "kitchenware-drinkware-goblet",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "thin.min": 0.005,
+       "scale": {
+        "big": 2
+       }
+      },
+      {
+       "id": "kitchenware-drinkware-tankard",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "has": [
+        [
+         "wood",
+         "bark",
+         "metal"
+        ]
+       ]
+      },
+      {
+       "id": "kitchenware-drinkware-cup",
+       "longest.min": 0.1,
+       "longest.max": 0.15,
+       "thin.min": 0.005
+      },
+      {
+       "id": "kitchenware-drinkware-glass",
+       "longest.min": 0.1,
+       "longest.max": 0.2,
+       "thin.min": 0.005
+      },
+      {
+       "id": "kitchenware-drinkware-takeaway",
+       "longest.min": 0.2,
+       "longest.max": 0.25,
+       "thin.min": 0.005
+      },
+      {
+       "id": "kitchenware-drinkware-stemware",
+       "longest.min": 0.1,
+       "longest.max": 0.25,
+       "thin.min": 0.005
+      }
+     ]
+    },
+    {
+     "id": "kitchenware-bowl",
+     "high.min": 0.05,
+     "high.max": 0.15,
+     "has": [
+      [
+       "ceramic",
+       "metal-iron-mid",
+       "metal-iron-dark",
+       "metal-steel",
+       "wood",
+       "bark"
+      ]
+     ],
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ]
+    },
+    {
+     "id": "kitchenware-plate",
+     "longest.min": 0.2,
+     "longest.max": 0.3,
+     "has": [
+      [
+       "ceramic",
+       "metal-iron-mid",
+       "metal-iron-dark",
+       "metal-steel",
+       "wood",
+       "bark"
+      ]
+     ],
+     "scale": {
+      "small": {
+       "longest.min": 0.1,
+       "longest.max": 0.2
+      }
+     },
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ]
+    },
+    {
+     "id": "kitchenware-serving",
+     "longest.min": 0.35,
+     "longest.max": 0.6,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ],
+     "children": [
+      {
+       "id": "kitchenware-serving-tray",
+       "longest.min": 0.25,
+       "longest.max": 0.45,
+       "thin.min": 0.005
+      },
+      {
+       "id": "kitchenware-serving-stand",
+       "longest.min": 0.2,
+       "longest.max": 0.4
+      }
+     ]
+    },
+    {
+     "id": "kitchenware-board",
+     "longest.min": 0.2,
+     "longest.max": 0.45,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000
+    },
+    {
+     "id": "kitchenware-block",
+     "longest.min": 0.25,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000
+    },
+    {
+     "id": "kitchenware-condiment",
+     "longest.min": 0.1,
+     "longest.max": 0.15,
+     "scale": {
+      "big": {
+       "longest.min": 0.2,
+       "longest.max": 0.35
+      }
+     },
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory",
+      "terracotta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vessel",
+   "children": [
+    {
+     "id": "vessel-bottle",
+     "longest.min": 0.1,
+     "longest.max": 0.3,
+     "thin.min": 0.005,
+     "has": [
+      [
+       "glass",
+       "ceramic",
+       "plastic"
+      ]
+     ],
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "vessel-bottle-vial",
+       "longest.min": 0.1,
+       "longest.max": 0.4,
+       "thin.min": 0.012,
+       "scale": {
+        "big": 1.5
+       }
+      },
+      {
+       "id": "vessel-bottle-glass",
+       "longest.min": 0.15,
+       "longest.max": 0.35
+      },
+      {
+       "id": "vessel-bottle-lab",
+       "longest.min": 0.1,
+       "longest.max": 0.25
+      },
+      {
+       "id": "vessel-bottle-squeeze",
+       "longest.min": 0.1,
+       "longest.max": 0.3
+      },
+      {
+       "id": "vessel-bottle-pump",
+       "longest.min": 0.15,
+       "longest.max": 0.4
+      }
+     ]
+    },
+    {
+     "id": "vessel-pot",
+     "longest.min": 0.25,
+     "longest.max": 0.45,
+     "scale": {
+      "small": {
+       "longest.min": 0.15,
+       "longest.max": 0.25
+      },
+      "big": 2
+     },
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "vessel-pot-vase",
+       "longest.min": 0.2,
+       "longest.max": 0.5,
+       "thin.min": 0.012
+      },
+      {
+       "id": "vessel-pot-jar",
+       "longest.min": 0.1,
+       "longest.max": 0.25,
+       "band.ceramic": [
+        "terracotta",
+        "sienna",
+        "ivory"
+       ]
+      },
+      {
+       "id": "vessel-pot-urn",
+       "longest.min": 0.25,
+       "longest.max": 0.4
+      },
+      {
+       "id": "vessel-pot-planter",
+       "longest.min": 0.25,
+       "longest.max": 0.7,
+       "band.ceramic": [
+        "terracotta",
+        "ivory"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.1,
+         "longest.max": 0.15
+        },
+        "big": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "vessel-can",
+     "longest.min": 0.2,
+     "longest.max": 0.3,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "vessel-can-soda",
+       "longest.min": 0.1,
+       "longest.max": 0.15
+      },
+      {
+       "id": "vessel-can-food",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      }
+     ]
+    },
+    {
+     "id": "vessel-pack",
+     "longest.min": 0.2,
+     "longest.max": 0.3,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "vessel-pack-drink",
+       "longest.min": 0.15,
+       "longest.max": 0.3
+      },
+      {
+       "id": "vessel-pack-food",
+       "longest.min": 0.15,
+       "longest.max": 0.5,
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-iron-dark"
+       ],
+       "has": [
+        [
+         "wood",
+         "bark",
+         "paper",
+         "plastic",
+         "metal"
+        ]
        ]
       }
      ]

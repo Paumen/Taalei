@@ -38,10 +38,10 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['container-dish-plate', 'container-vessel-bowl', 'container-dish-condiment', 'container-dish-serving', 'container-vessel-drinkware', 'container-vessel-kettle', 'container-dish-board', 'container-dish-block', 'container-vessel-pan', 'container-vessel-cookpot', 'buildpart-fixed-fireplace', 'buildpart-fixed-sink', 'buildpart-fixed-towelroll', 'householdfurnishing-furniture-seating-bench', 'lighting-lantern', 'householdfurnishing', 'buildpart-fixed-counter', 'buildpart-fixed-towelrail', 'lighting-wall', 'lighting-ceiling', 'buildpart-fixed-cabinet', 'buildpart-fixed-toilet', 'buildpart-fixed-bath', 'householdfurnishing-furniture-mirror', 'buildpart-fixed-shower', 'buildpart-fixed-towelrail', 'decor', 'food',
+    branches: ['kitchenware-plate', 'kitchenware-bowl', 'kitchenware-condiment', 'kitchenware-serving', 'kitchenware-drinkware', 'kitchenware-kettle', 'kitchenware-board', 'kitchenware-block', 'kitchenware-pan', 'kitchenware-cookpot', 'buildpart-fixed-fireplace', 'buildpart-fixed-sink', 'buildpart-fixed-towelroll', 'householdfurnishing-furniture-seating-bench', 'lighting-lantern', 'householdfurnishing', 'buildpart-fixed-counter', 'buildpart-fixed-towelrail', 'lighting-wall', 'lighting-ceiling', 'buildpart-fixed-cabinet', 'buildpart-fixed-toilet', 'buildpart-fixed-bath', 'householdfurnishing-furniture-mirror', 'buildpart-fixed-shower', 'buildpart-fixed-towelrail', 'decor', 'food',
       'resource', 'sym', 'device-instrument-musical', 'handheldtool-utensil', 'lighting', 'device-instrument'],
   },
-  { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
+  { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['storage', 'kitchenware', 'vessel'] },
   { id: 'vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
@@ -69,14 +69,14 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['container-dish-plate', 'householdfurnishing-softfurnishing-rug', 'householdfurnishing-softfurnishing-mat',
+const TOP_VIEW = new Set(['kitchenware-plate', 'householdfurnishing-softfurnishing-rug', 'householdfurnishing-softfurnishing-mat',
   'buildpart-floor', 'terrain-remains', 'terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
 const SHORT_RULER = new Set(['terrain-rock-pebble', 'terrain-remains-deadwood-branch',
-  'biota-flora-plant-flower', 'biota-flora-plant-grass', 'biota-fungi', 'container-vessel-bottle',
-  'container-box-chest', 'container-vessel-bucket', 'food',
+  'biota-flora-plant-flower', 'biota-flora-plant-grass', 'biota-fungi', 'vessel-bottle',
+  'storage-box-chest', 'storage-bucket', 'food',
   'resource-material-raw', 'weapon-handheldweapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
 const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'sweep-key', 'resource-knowledge-book', 'handheldtool-utensil'];
@@ -98,7 +98,7 @@ const SKIP = new Set([
   'quat-rpg/book-3-open', 'quat-rpg/book-4-open',
 ]);
 
-const SKIP_RULE = (m) => m.kind === 'container-vessel-bottle' && /(^|-)empty$/.test(m.name);
+const SKIP_RULE = (m) => m.kind === 'vessel-bottle' && /(^|-)empty$/.test(m.name);
 
 const breadcrumb = (id) => [...kindAncestors(id).reverse(), id].map(kindName).join(' › ');
 

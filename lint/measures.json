@@ -12,13 +12,13 @@
   { "id": "G15", "when": "size:l", "except": "kind:building | kind:vehicle-land-car | kind:vehicle-land-truck | kind:sports-play-toy | tag:plural | kind:set", "field": "bands", "assert": "max", "value": 6 },
   { "id": "G17", "when": "size:l & kind:building", "except": "tag:plural | kind:set", "field": "bands", "assert": "max", "value": 7 },
   { "id": "G31", "when": "size:s", "except": "mat:earth-soil | kind:sports-sport-target | tag:plural | kind:set", "field": "band:taupe-dark", "assert": "is", "value": false },
-  { "id": "G19", "when": "kind:container-vessel-barrel", "except": "kind:container-vessel-barrel-metal | tag:plural | kind:set", "field": "tris", "assert": "range", "value": "100–1500" },
-  { "id": "G32", "when": "kind:container-vessel-barrel-metal", "except": "tag:plural | kind:set", "field": "tris", "assert": "range", "value": "100–2200" },
+  { "id": "G19", "when": "kind:storage-barrel", "except": "kind:storage-barrel-metal | tag:plural | kind:set", "field": "tris", "assert": "range", "value": "100–1500" },
+  { "id": "G32", "when": "kind:storage-barrel-metal", "except": "tag:plural | kind:set", "field": "tris", "assert": "range", "value": "100–2200" },
   { "id": "G27", "when": "minTube>0", "field": "minTube", "assert": "min", "value": "thinneed" },
   { "id": "G27", "when": "minWall>0", "field": "minWall", "assert": "min", "value": 0.005 },
   { "id": "G27", "when": "minWall>=0.005", "field": "minWall", "assert": "min", "value": "thinneed", "level": "warning" },
-  { "id": "G34", "when": "kind:container-vessel-drinkware-glass | kind:container-vessel-drinkware-cup", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.01, "level": "warning" },
-  { "id": "G34", "when": "kind:container-vessel-drinkware-stemware", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.013, "level": "warning" },
-  { "id": "G34", "when": "kind:container-vessel-drinkware-goblet", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.016, "level": "warning" }
+  { "id": "G34", "when": "kind:kitchenware-drinkware-glass | kind:kitchenware-drinkware-cup", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.01, "level": "warning" },
+  { "id": "G34", "when": "kind:kitchenware-drinkware-stemware", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.013, "level": "warning" },
+  { "id": "G34", "when": "kind:kitchenware-drinkware-goblet", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.016, "level": "warning" }
  ]
 }
