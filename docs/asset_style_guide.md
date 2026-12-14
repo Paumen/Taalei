@@ -202,7 +202,7 @@ Rule of thumb for a model's size against real life:
 
 What a model *is*, before any material or colour question.
 
-The kind tree is `lint/kinds.json`. Match with the deepest kind that fits: ground you walk on is `env-terrain-ground`, a rock set on it is `env-terrain-rock`.
+The kind tree is `lint/kinds.json`. Match with the deepest kind that fits: ground you walk on is `terrain-ground`, a rock set on it is `terrain-rock`.
 
 Building kinds split by two tests:
 
@@ -309,8 +309,8 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B43` | `kind:infra-vehicle-part` sails \| `kind:sweep-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
 | `B46` | `kind:resource-knowledge-scroll` | `part:text` | is | `slate` |
 | `B47` | `kind:resource-knowledge-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
-| `B51` | `kind:env-living-flora & !kind:env-living-flora-tree \| kind:env-living-flora & kind:env-living-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
-| `B55` | `kind:env-living-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
+| `B51` | `kind:biota-flora & !kind:biota-flora-tree \| kind:biota-flora & kind:biota-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
+| `B55` | `kind:biota-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
 | `B57` | `*` | `part:dried stalk` | is | `taupe` |
 | `B58` | `*` | `part:flame, glow, light` | is | `amber`, with the lane's UV range not 0 |
 
@@ -318,18 +318,18 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 
 | id | when | part | shading |
 |---|---|---|---|
-| `B59` | `kind:env-living-flora-tree-conifer` | foliage | per tier, UV 0.08 at the top to 0.85 at its rim; undersides 0.92. A tier is foliage bounded by undersides |
-| `B61` | `kind:env-living-flora-tree & !kind:env-living-flora-tree-conifer & !kind:env-living-flora-tree-palm` | foliage | as `B59`, per canopy blob, to 0.85 at its bottom |
+| `B59` | `kind:biota-flora-tree-conifer` | foliage | per tier, UV 0.08 at the top to 0.85 at its rim; undersides 0.92. A tier is foliage bounded by undersides |
+| `B61` | `kind:biota-flora-tree & !kind:biota-flora-tree-conifer & !kind:biota-flora-tree-palm` | foliage | as `B59`, per canopy blob, to 0.85 at its bottom |
 | `B60` `B62` | the trees of `B59` and `B61` | trunk; for `B62` also branch | UV 0.80 where the foliage starts to 0.20 at the base |
-| `B63` | `kind:env-terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
+| `B63` | `kind:terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
 | `B64` `B65` `B66` | `kind:building`; `kind:buildpart-wall \| kind:barrier-wall`; `kind:vehicle & !kind:infra-vehicle-part` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
 | `B67` `B68` `B69` | `kind:buildpart-roof`; `kind:barrier-fence`; `kind:buildpart-fixed-door \| kind:infra-platform-stilt \| kind:buildpart-pillar \| kind:buildpart-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
-| `B70` `B74` | `kind:env-living-flora & !kind:env-living-flora-tree & !kind:env-living-fauna-coral`; `kind:env-living-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
-| `B71` | `kind:env-living-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
+| `B70` `B74` | `kind:biota-flora & !kind:biota-flora-tree & !kind:biota-fauna-coral`; `kind:biota-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
+| `B71` | `kind:biota-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
 | `B72` | as `B71` | stem | dark under the cap to light at the base |
-| `B73` | `kind:env-terrain-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
-| `B75` | `kind:env-living-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
-| `B76` | `kind:env-living-fauna-fish \| kind:env-living-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
+| `B73` | `kind:terrain-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
+| `B75` | `kind:biota-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
+| `B76` | `kind:biota-fauna-fish \| kind:biota-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
 | `B77` | `kind:buildpart-roof`, and the roof of `kind:building` and `kind:sweep-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
 | `B78` | `kind:container-vessel-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
 

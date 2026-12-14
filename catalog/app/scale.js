@@ -1,6 +1,6 @@
 import {
   layoutChips, chipName, matchesState as matches, buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
-} from './chiprij.js?v=9c8d5f0507';
+} from './chiprij.js?v=5ae2714a3f';
 import { drawFamily, loadModel } from './scale-draw.js?v=06ac3f1fd6';
 import { stamped } from './stamps.js?v=04e3ee3113';
 import { WORKFILES, SIZE_CLASSES, TAG_TYPES, withParents, collectColors, readStore } from './shared.js?v=5fe4866914';

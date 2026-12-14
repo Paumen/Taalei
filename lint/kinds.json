@@ -1952,410 +1952,6 @@
    ]
   },
   {
-   "id": "env",
-   "longest.min": 0.9,
-   "longest.max": 1.4,
-   "tpu.max": 5000,
-   "children": [
-    {
-     "id": "env-terrain",
-     "tpu.max": 3000,
-     "children": [
-      {
-       "id": "env-terrain-mountain",
-       "high.min": 2,
-       "high.max": 4
-      },
-      {
-       "id": "env-terrain-rock",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "env-terrain-rock-formation",
-         "longest.min": 0.6,
-         "longest.max": 5
-        },
-        {
-         "id": "env-terrain-rock-boulder",
-         "longest.min": 0.35,
-         "longest.max": 1.6
-        },
-        {
-         "id": "env-terrain-rock-cobble",
-         "longest.min": 0.15,
-         "longest.max": 0.6
-        },
-        {
-         "id": "env-terrain-rock-pebble",
-         "longest.min": 0.1,
-         "longest.max": 0.3
-        }
-       ]
-      },
-      {
-       "id": "env-terrain-ground",
-       "children": [
-        {
-         "id": "env-terrain-ground-field",
-         "longest.min": 1,
-         "longest.max": 4
-        },
-        {
-         "id": "env-terrain-ground-patch",
-         "longest.min": 0.5,
-         "longest.max": 3
-        },
-        {
-         "id": "env-terrain-ground-pit",
-         "longest.min": 1.2,
-         "longest.max": 3
-        }
-       ]
-      },
-      {
-       "id": "env-terrain-remains",
-       "longest.min": 0.1,
-       "longest.max": 1,
-       "thin.min": 0.005,
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "env-terrain-remains-shell",
-         "longest.min": 0.1,
-         "longest.max": 0.3,
-         "thin.min": 0.005
-        },
-        {
-         "id": "env-terrain-remains-bone",
-         "longest.min": 0.45,
-         "longest.max": 3,
-         "children": [
-          {
-           "id": "env-terrain-remains-bone-limb",
-           "longest.min": 0.15,
-           "longest.max": 0.35,
-           "scale": {
-            "big": 1.5
-           }
-          },
-          {
-           "id": "env-terrain-remains-bone-fish",
-           "longest.min": 0.25,
-           "longest.max": 0.5,
-           "thin.min": 0.005
-          },
-          {
-           "id": "env-terrain-remains-bone-ribcage",
-           "longest.min": 0.25,
-           "longest.max": 0.4,
-           "scale": {
-            "big": 3
-           }
-          },
-          {
-           "id": "env-terrain-remains-bone-spine",
-           "longest.min": 0.45,
-           "longest.max": 1.2
-          },
-          {
-           "id": "env-terrain-remains-bone-skull",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "tpu.max": 10000,
-           "scale": {
-            "big": 4
-           },
-           "children": [
-            {
-             "id": "env-terrain-remains-bone-skull-human",
-             "longest.min": 0.15,
-             "longest.max": 0.4
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "env-terrain-remains-deadwood",
-         "longest.min": 0.45,
-         "longest.max": 1.8,
-         "children": [
-          {
-           "id": "env-terrain-remains-deadwood-tree",
-           "longest.min": 0.7,
-           "longest.max": 3,
-           "scale": {
-            "small": 0.5
-           }
-          },
-          {
-           "id": "env-terrain-remains-deadwood-stump",
-           "longest.min": 0.3,
-           "longest.max": 0.45,
-           "scale": {
-            "big": 2
-           }
-          },
-          {
-           "id": "env-terrain-remains-deadwood-branch",
-           "longest.min": 0.35,
-           "longest.max": 1.2,
-           "thin.min": 0.005
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "env-living",
-     "children": [
-      {
-       "id": "env-living-fungi",
-       "longest.min": 0.05,
-       "longest.max": 0.3,
-       "band": [
-        "ivory"
-       ],
-       "thin.min": 0.005
-      },
-      {
-       "id": "env-living-flora",
-       "children": [
-        {
-         "id": "env-living-flora-plant",
-         "longest.min": 0.45,
-         "longest.max": 1,
-         "thin.min": 0.005,
-         "tpu.max": 10000,
-         "band.leaf": [
-          "moss"
-         ],
-         "children": [
-          {
-           "id": "env-living-flora-plant-bamboo",
-           "longest.min": 0.7,
-           "longest.max": 2
-          },
-          {
-           "id": "env-living-flora-plant-bush",
-           "longest.min": 0.25,
-           "longest.max": 0.9
-          },
-          {
-           "id": "env-living-flora-plant-flower",
-           "longest.min": 0.2,
-           "longest.max": 0.45,
-           "thin.min": 0.005
-          },
-          {
-           "id": "env-living-flora-plant-grass",
-           "longest.min": 0.1,
-           "longest.max": 0.4,
-           "thin.min": 0.005,
-           "band": [
-            "moss"
-           ]
-          },
-          {
-           "id": "env-living-flora-plant-leafy",
-           "longest.min": 0.35,
-           "longest.max": 0.7,
-           "thin.min": 0.005,
-           "scale": {
-            "small": {
-             "longest.min": 0.15,
-             "longest.max": 0.35
-            },
-            "big": 2
-           },
-           "children": [
-            {
-             "id": "env-living-flora-plant-leafy-potted",
-             "longest.min": 0.3,
-             "longest.max": 0.8,
-             "scale": {
-              "small": {
-               "longest.min": 0.25,
-               "longest.max": 0.4
-              },
-              "big": 2
-             }
-            }
-           ]
-          },
-          {
-           "id": "env-living-flora-plant-cactus",
-           "longest.min": 0.3,
-           "longest.max": 0.5,
-           "scale": {
-            "small": {
-             "longest.min": 0.1,
-             "longest.max": 0.4
-            },
-            "big": {
-             "longest.min": 0.4,
-             "longest.max": 1.6
-            }
-           },
-           "children": [
-            {
-             "id": "env-living-flora-plant-cactus-potted",
-             "longest.min": 0.2,
-             "longest.max": 0.35
-            },
-            {
-             "id": "env-living-flora-plant-cactus-saguaro",
-             "longest.min": 0.3,
-             "longest.max": 0.5
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "id": "env-living-flora-tree",
-         "longest.min": 1,
-         "longest.max": 3,
-         "band": [
-          "hunter"
-         ],
-         "scale": {
-          "small": 0.5
-         },
-         "children": [
-          {
-           "id": "env-living-flora-tree-conifer",
-           "longest.min": 0.8,
-           "longest.max": 3
-          },
-          {
-           "id": "env-living-flora-tree-palm",
-           "longest.min": 1,
-           "longest.max": 2.5,
-           "band": [
-            "moss"
-           ]
-          },
-          {
-           "id": "env-living-flora-tree-poplar",
-           "longest.min": 1.2,
-           "longest.max": 2.5
-          }
-         ]
-        },
-        {
-         "id": "env-living-flora-waterplant",
-         "longest.min": 0.1,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "band.leaf": [
-          "moss"
-         ],
-         "children": [
-          {
-           "id": "env-living-flora-waterplant-cattail",
-           "longest.min": 0.3,
-           "longest.max": 0.6
-          },
-          {
-           "id": "env-living-flora-waterplant-lilypad",
-           "longest.min": 0.15,
-           "longest.max": 0.5
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "env-living-fauna",
-       "longest.min": 0.05,
-       "longest.max": 0.6,
-       "thin.min": 0.005,
-       "tpu.max": 10000,
-       "children": [
-        {
-         "id": "env-living-fauna-starfish",
-         "longest.min": 0.15,
-         "longest.max": 0.25,
-         "scale": {
-          "big": {
-           "longest.min": 0.15,
-           "longest.max": 0.25
-          }
-         }
-        },
-        {
-         "id": "env-living-fauna-bird",
-         "longest.min": 0.1,
-         "longest.max": 0.2,
-         "scale": {
-          "big": {
-           "longest.min": 0.45,
-           "longest.max": 0.7
-          }
-         }
-        },
-        {
-         "id": "env-living-fauna-insect",
-         "longest.min": 0.05,
-         "longest.max": 0.1
-        },
-        {
-         "id": "env-living-fauna-mammal",
-         "longest.min": 0.4,
-         "longest.max": 3
-        },
-        {
-         "id": "env-living-fauna-fantasy",
-         "longest.min": 1.4,
-         "longest.max": 6.5
-        },
-        {
-         "id": "env-living-fauna-amphibian",
-         "longest.min": 0.05,
-         "longest.max": 0.6
-        },
-        {
-         "id": "env-living-fauna-coral",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "tpu.max": 5000
-        },
-        {
-         "id": "env-living-fauna-fish",
-         "longest.min": 0.2,
-         "longest.max": 0.6,
-         "scale": {
-          "big": {
-           "longest.min": 0.7,
-           "longest.max": 1.6
-          }
-         },
-         "children": [
-          {
-           "id": "env-living-fauna-fish-shark",
-           "longest.min": 1,
-           "longest.max": 2
-          },
-          {
-           "id": "env-living-fauna-fish-reef",
-           "longest.min": 0.15,
-           "longest.max": 0.5
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "sym",
    "longest.min": 0.2,
    "longest.max": 1.2,
@@ -5175,6 +4771,407 @@
        "id": "weapon-siege-catapult",
        "longest.min": 1.6,
        "longest.max": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "biota",
+   "longest.min": 0.9,
+   "longest.max": 1.4,
+   "tpu.max": 5000,
+   "children": [
+    {
+     "id": "biota-fungi",
+     "longest.min": 0.05,
+     "longest.max": 0.3,
+     "band": [
+      "ivory"
+     ],
+     "thin.min": 0.005
+    },
+    {
+     "id": "biota-flora",
+     "children": [
+      {
+       "id": "biota-flora-plant",
+       "longest.min": 0.45,
+       "longest.max": 1,
+       "thin.min": 0.005,
+       "tpu.max": 10000,
+       "band.leaf": [
+        "moss"
+       ],
+       "children": [
+        {
+         "id": "biota-flora-plant-bamboo",
+         "longest.min": 0.7,
+         "longest.max": 2
+        },
+        {
+         "id": "biota-flora-plant-bush",
+         "longest.min": 0.25,
+         "longest.max": 0.9
+        },
+        {
+         "id": "biota-flora-plant-flower",
+         "longest.min": 0.2,
+         "longest.max": 0.45,
+         "thin.min": 0.005
+        },
+        {
+         "id": "biota-flora-plant-grass",
+         "longest.min": 0.1,
+         "longest.max": 0.4,
+         "thin.min": 0.005,
+         "band": [
+          "moss"
+         ]
+        },
+        {
+         "id": "biota-flora-plant-leafy",
+         "longest.min": 0.35,
+         "longest.max": 0.7,
+         "thin.min": 0.005,
+         "scale": {
+          "small": {
+           "longest.min": 0.15,
+           "longest.max": 0.35
+          },
+          "big": 2
+         },
+         "children": [
+          {
+           "id": "biota-flora-plant-leafy-potted",
+           "longest.min": 0.3,
+           "longest.max": 0.8,
+           "scale": {
+            "small": {
+             "longest.min": 0.25,
+             "longest.max": 0.4
+            },
+            "big": 2
+           }
+          }
+         ]
+        },
+        {
+         "id": "biota-flora-plant-cactus",
+         "longest.min": 0.3,
+         "longest.max": 0.5,
+         "scale": {
+          "small": {
+           "longest.min": 0.1,
+           "longest.max": 0.4
+          },
+          "big": {
+           "longest.min": 0.4,
+           "longest.max": 1.6
+          }
+         },
+         "children": [
+          {
+           "id": "biota-flora-plant-cactus-potted",
+           "longest.min": 0.2,
+           "longest.max": 0.35
+          },
+          {
+           "id": "biota-flora-plant-cactus-saguaro",
+           "longest.min": 0.3,
+           "longest.max": 0.5
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "biota-flora-tree",
+       "longest.min": 1,
+       "longest.max": 3,
+       "band": [
+        "hunter"
+       ],
+       "scale": {
+        "small": 0.5
+       },
+       "children": [
+        {
+         "id": "biota-flora-tree-conifer",
+         "longest.min": 0.8,
+         "longest.max": 3
+        },
+        {
+         "id": "biota-flora-tree-palm",
+         "longest.min": 1,
+         "longest.max": 2.5,
+         "band": [
+          "moss"
+         ]
+        },
+        {
+         "id": "biota-flora-tree-poplar",
+         "longest.min": 1.2,
+         "longest.max": 2.5
+        }
+       ]
+      },
+      {
+       "id": "biota-flora-waterplant",
+       "longest.min": 0.1,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "band.leaf": [
+        "moss"
+       ],
+       "children": [
+        {
+         "id": "biota-flora-waterplant-cattail",
+         "longest.min": 0.3,
+         "longest.max": 0.6
+        },
+        {
+         "id": "biota-flora-waterplant-lilypad",
+         "longest.min": 0.15,
+         "longest.max": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "biota-fauna",
+     "longest.min": 0.05,
+     "longest.max": 0.6,
+     "thin.min": 0.005,
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "biota-fauna-starfish",
+       "longest.min": 0.15,
+       "longest.max": 0.25,
+       "scale": {
+        "big": {
+         "longest.min": 0.15,
+         "longest.max": 0.25
+        }
+       }
+      },
+      {
+       "id": "biota-fauna-bird",
+       "longest.min": 0.1,
+       "longest.max": 0.2,
+       "scale": {
+        "big": {
+         "longest.min": 0.45,
+         "longest.max": 0.7
+        }
+       }
+      },
+      {
+       "id": "biota-fauna-insect",
+       "longest.min": 0.05,
+       "longest.max": 0.1
+      },
+      {
+       "id": "biota-fauna-mammal",
+       "longest.min": 0.4,
+       "longest.max": 3
+      },
+      {
+       "id": "biota-fauna-fantasy",
+       "longest.min": 1.4,
+       "longest.max": 6.5
+      },
+      {
+       "id": "biota-fauna-amphibian",
+       "longest.min": 0.05,
+       "longest.max": 0.6
+      },
+      {
+       "id": "biota-fauna-coral",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "tpu.max": 5000
+      },
+      {
+       "id": "biota-fauna-fish",
+       "longest.min": 0.2,
+       "longest.max": 0.6,
+       "scale": {
+        "big": {
+         "longest.min": 0.7,
+         "longest.max": 1.6
+        }
+       },
+       "children": [
+        {
+         "id": "biota-fauna-fish-shark",
+         "longest.min": 1,
+         "longest.max": 2
+        },
+        {
+         "id": "biota-fauna-fish-reef",
+         "longest.min": 0.15,
+         "longest.max": 0.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terrain",
+   "tpu.max": 3000,
+   "longest.min": 0.9,
+   "longest.max": 1.4,
+   "children": [
+    {
+     "id": "terrain-mountain",
+     "high.min": 2,
+     "high.max": 4
+    },
+    {
+     "id": "terrain-rock",
+     "longest.min": 0.45,
+     "longest.max": 0.7,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "terrain-rock-formation",
+       "longest.min": 0.6,
+       "longest.max": 5
+      },
+      {
+       "id": "terrain-rock-boulder",
+       "longest.min": 0.35,
+       "longest.max": 1.6
+      },
+      {
+       "id": "terrain-rock-cobble",
+       "longest.min": 0.15,
+       "longest.max": 0.6
+      },
+      {
+       "id": "terrain-rock-pebble",
+       "longest.min": 0.1,
+       "longest.max": 0.3
+      }
+     ]
+    },
+    {
+     "id": "terrain-ground",
+     "children": [
+      {
+       "id": "terrain-ground-field",
+       "longest.min": 1,
+       "longest.max": 4
+      },
+      {
+       "id": "terrain-ground-patch",
+       "longest.min": 0.5,
+       "longest.max": 3
+      },
+      {
+       "id": "terrain-ground-pit",
+       "longest.min": 1.2,
+       "longest.max": 3
+      }
+     ]
+    },
+    {
+     "id": "terrain-remains",
+     "longest.min": 0.1,
+     "longest.max": 1,
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "terrain-remains-shell",
+       "longest.min": 0.1,
+       "longest.max": 0.3,
+       "thin.min": 0.005
+      },
+      {
+       "id": "terrain-remains-bone",
+       "longest.min": 0.45,
+       "longest.max": 3,
+       "children": [
+        {
+         "id": "terrain-remains-bone-limb",
+         "longest.min": 0.15,
+         "longest.max": 0.35,
+         "scale": {
+          "big": 1.5
+         }
+        },
+        {
+         "id": "terrain-remains-bone-fish",
+         "longest.min": 0.25,
+         "longest.max": 0.5,
+         "thin.min": 0.005
+        },
+        {
+         "id": "terrain-remains-bone-ribcage",
+         "longest.min": 0.25,
+         "longest.max": 0.4,
+         "scale": {
+          "big": 3
+         }
+        },
+        {
+         "id": "terrain-remains-bone-spine",
+         "longest.min": 0.45,
+         "longest.max": 1.2
+        },
+        {
+         "id": "terrain-remains-bone-skull",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "tpu.max": 10000,
+         "scale": {
+          "big": 4
+         },
+         "children": [
+          {
+           "id": "terrain-remains-bone-skull-human",
+           "longest.min": 0.15,
+           "longest.max": 0.4
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "terrain-remains-deadwood",
+       "longest.min": 0.45,
+       "longest.max": 1.8,
+       "children": [
+        {
+         "id": "terrain-remains-deadwood-tree",
+         "longest.min": 0.7,
+         "longest.max": 3,
+         "scale": {
+          "small": 0.5
+         }
+        },
+        {
+         "id": "terrain-remains-deadwood-stump",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "scale": {
+          "big": 2
+         }
+        },
+        {
+         "id": "terrain-remains-deadwood-branch",
+         "longest.min": 0.35,
+         "longest.max": 1.2,
+         "thin.min": 0.005
+        }
+       ]
       }
      ]
     }
