@@ -207,7 +207,7 @@ The kind tree is `lint/kinds.json`. Match with the deepest kind that fits: groun
 Building kinds split by two tests:
 
 - **Structure** (`building-part`): if you remove it, the building fails or is open to the weather.
-- **Fixed** (`building-fixed`): it stays when you move house, and removing it takes tools.
+- **Fixed** (`building-fixed`): in a typical Dutch home, it stays when you move house, and removing it takes tools.
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
