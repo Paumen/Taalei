@@ -63,8 +63,7 @@ The printout's `measures` rows on `bands` are the caps that hold for the kind
 
 Set in `catalog/data/tags.json`, per model, as `<kit>/<name>`:
 
-- **kind** — mandatory, exactly one, the deepest leaf that fits. `set` is a kind, not a tag: several distinct things in one
-  model.
+- **kind** — mandatory, exactly one; the rules are in `docs/kinds.md`.
 - **material** — what it is made of; the subtype, never the parent on top.
   `build-catalog.mjs` and `zet-catalogus.mjs` throw on a parent carried with its
   subtype; the tag editor drops the other one when either is picked.
@@ -94,11 +93,6 @@ Set in `catalog/data/tags.json`, per model, as `<kit>/<name>`:
 rules: propose, never set. Artist tags (`kay`, `ken`, `qua`, …) are derived by
 `build-catalog.mjs` from the kit — do not write them by hand. `size` is
 measured, never set.
-
-A source name is not a kind: a pack's "stage" is a construction site, its
-"tent" may be a market canopy. A render settles it. Where two or three models
-still fit no kind clearly, put them to the PO in one question
-rather than guessing each.
 
 `tools/importer/zet-catalogus.mjs` throws on any kind, material or flag id that
 is not already a row in `catalog/data/tags.json`. Check the whole set of ids against that file before the
@@ -190,9 +184,7 @@ at every step that compares models.
    the model is an intended larger or smaller version: a small and a large
    variant in the same kit, a ladder with clearly more or fewer steps than
    usual, and the like.
-5. **Kind.** Is the model in the right kind? Move it to a better fit. When
-   none fits, propose a new kind if similar models from other kits would join
-   it; otherwise consider the parent kind.
+5. **Kind.** Is the model in the right kind? See `docs/kinds.md` §3.
 
 ### A model over its band budget
 

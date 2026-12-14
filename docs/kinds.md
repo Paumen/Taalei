@@ -1,0 +1,84 @@
+# Kinds
+
+The one source for how the kind tree works, how it may change, and how a model gets its kind. Other files point here and do not restate these rules.
+
+A kind says what a model *is*, before any material or colour question.
+
+## 1. Where things live
+
+| what | where |
+|---|---|
+| the tree, with the lint limits per kind | `lint/kinds.json` |
+| per kind: its description and its models | `catalog/data/tags.json`, rows of type `kind` |
+| display names | `catalog/data/kind-display.json` |
+| every tree change made so far | `tools/kinds/moves.json` |
+
+A kind's **description** in `catalog/data/tags.json` is its membership rule: it says what the kind may hold, and "Not:" says what it may not. It states the rule, not the members; the `models` list is the membership.
+
+## 2. How the tree works
+
+- A kind's id is its path: the parent is the id minus its last segment, and each level adds exactly one segment without a hyphen. `catalog/tools/kinds.mjs` throws otherwise, and on an id that appears twice.
+- Every rule on a kind also holds for the kinds under it; the deepest one is read (style guide `F10`).
+- A parent holds what fits none of its children: it is "other" (`T01`).
+- `set` holds models made of two or more kinds of thing (`T11`).
+- `sweep` is a holding kind for models still to be sorted. It is not a destination.
+- **`R10`** — Every workfile has exactly one kind, a node of the tree. Checked by `lint/golden.mjs`.
+- **`R12`** — Every kind has a workfile in it or in a kind under it. Checked by `lint/golden.mjs`.
+
+## 3. Giving a model its kind
+
+| id | rule |
+|---|---|
+| `T01` | The kind is the deepest leaf that fits: ground you walk on is `terrain-ground`, a rock set on it is `terrain-rock`. |
+| `T02` | The kind is never decided by the kit a model comes from. |
+| `T10` | Where two kinds both answer to one word, the specialised kind takes the qualified form (`warhammer`, `cookpot`); the generic one stays plain. |
+| `T11` | A model holding things of two or more kinds is a `set`. |
+
+- **Read the description.** A model goes where the description of the kind, and of every kind above it, lets it in.
+- **A name is not a kind.** A pack's "stage" is a construction site, its "tent" may be a market canopy. A render settles it.
+- **`T11`** — A set holds different things: a stall with benches and crates, a mine entrance with rocks and a cart, a table laid with plates. Several of one thing, even in other shapes or colours (graves, pins, stumps, dice, a row of stalls), is not a set: it keeps that thing's kind with `tag:plural`. A thing on its own base, stand or holder is that one thing, not a set.
+- **No kind fits.** Move the model to a better fit. When none fits, propose a new kind if similar models from other kits would join it; otherwise take the parent kind. Where two or three models still fit no kind clearly, put them to the PO in one question rather than guessing each.
+
+### Building tests
+
+Things in and on a building split by these tests:
+
+- **Structure** (`buildpart`): if you remove it, the building fails or is open to the weather.
+- **Fixed** (`buildpart-fixed`): in a typical Dutch home, it stays when you move house, and removing it takes tools.
+- **Loose**: it meets all of these:
+  - practically every house has at least one of it, or of its parent kind, or it can be bought in a furniture store;
+  - it is typically found in one or more specific rooms, or has a specific place in a typical room;
+  - a burglar typically doesn't take it;
+  - when you lay out a 2D floor plan, lighting plan included, you'd typically decide where it goes, or it has a typical fixed spot, or it is typically mounted to the building;
+  - it is typically not placed inside another loose item;
+  - it is functional, not mainly decoration;
+  - it is not a container;
+  - it fails the Structure and Fixed tests.
+
+## 4. Changing the tree
+
+| id | rule |
+|---|---|
+| `T08` | A new kind made by Claude holds 3 models from at least 3 kits, or 6 models from at least 2 kits, or at least 9 models. The PO may make a kind without these limits. A kind without models is deleted. |
+| `T09` | A split on shape is exhaustive: the parent is left empty. A split on kind may leave the parent holding the rest. |
+
+- **Kind splits** — A kind split on material (wood/metal), state (open/closed) or size (big/small) is perfectly fine.
+- A proposal to the PO for a new kind goes on a review page of its own, never with other changes (review skill).
+- A new or changed kind gets a description that states its membership rule.
+
+### Tools
+
+- `node tools/kinds/assign.mjs kit/model=kind [...]` gives models another kind.
+- `node tools/kinds/move.mjs old=new [...] [rules:from=to] [hoist:id] [drop:id] [--write]` moves, renames or drops kind branches. It renames the ids in every tracked text file outside `kits/`, keeps the lint rules a branch would lose, and logs to `tools/kinds/moves.json`. Without `--write` it only prints the plan.
+- `node tools/kinds/check.mjs snap <file>` before and `diff <file>` after a tree change lists models whose lint findings or rules changed.
+- After either tool: `node catalog/tools/build-catalog.mjs`, `node catalog/tools/build-thumbs.mjs`, `node lint/golden.mjs`.
+
+## 5. Open points
+
+Left as found; each needs a PO decision.
+
+- **Top-level kinds without a rule.** `decor` and `infra` have no description. `barrier`, `terrain` and `vehicle` only list leftover examples.
+- **Loose has no kind.** The Loose test was written for `building-loose`, which no longer exists: its kinds went to `householdfurnishing`, `lighting`, `device` and `sweep`.
+- **Size splits.** "Kind splits" allows a split on size; `T12` in the style guide says a new split on size is an attribute, not a kind.
+- **Stale ids in the style guide.** `P10` names `str-access`, `B43` names `infra-vehicle-part`; neither is in the tree.
+- **Kinds that mean the same.** `sweep-target-dummy` and `sports-sport-dummy`.
