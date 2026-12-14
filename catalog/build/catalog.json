@@ -30051,13 +30051,6 @@
    "count": 10
   },
   {
-   "id": "sweep-stove",
-   "name": "Stove",
-   "type": "kind",
-   "description": "Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
-   "count": 5
-  },
-  {
    "id": "sweep-instrument",
    "name": "Instrument",
    "type": "kind",
@@ -30254,13 +30247,6 @@
    "count": 4
   },
   {
-   "id": "sweep-mine",
-   "name": "Mine",
-   "type": "kind",
-   "description": "Mine entrance cut into rock, with its portal frame and the rails, carts and crates around it.",
-   "count": 5
-  },
-  {
    "id": "sweep-canopy",
    "name": "Canopy",
    "type": "kind",
@@ -30423,32 +30409,39 @@
    "count": 3
   },
   {
-   "id": "sweep-rack",
-   "name": "Rack",
-   "type": "kind",
-   "description": "",
-   "count": 6
-  },
-  {
-   "id": "sweep-rack-weapon",
-   "name": "Weapon rack",
-   "type": "kind",
-   "description": "weapon rack, weapon stand",
-   "count": 6
-  },
-  {
-   "id": "sweep-display",
-   "name": "Display",
-   "type": "kind",
-   "description": "Rack, shelf or table that shows goods: display rack, spinner rack, slat wall, prize wall.",
-   "count": 12
-  },
-  {
    "id": "sweep-forge",
    "name": "Forge",
    "type": "kind",
    "description": "Metalworking: anvils, grinders, furnaces, smelters, bellows.",
    "count": 8
+  },
+  {
+   "id": "sweep-woodstove",
+   "name": "Wood stove",
+   "type": "kind",
+   "description": "Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
+   "count": 5
+  },
+  {
+   "id": "sweep-mineshaft",
+   "name": "Mine shaft",
+   "type": "kind",
+   "description": "Mine entrance cut into rock, with its portal frame and the rails, carts and crates around it.",
+   "count": 5
+  },
+  {
+   "id": "sweep-shopdisplay",
+   "name": "Shop display",
+   "type": "kind",
+   "description": "Rack, shelf or table that shows goods: display rack, spinner rack, slat wall, prize wall.",
+   "count": 12
+  },
+  {
+   "id": "sweep-weaponrack",
+   "name": "Weapon rack",
+   "type": "kind",
+   "description": "weapon rack, weapon stand",
+   "count": 6
   },
   {
    "id": "building",
@@ -32415,10 +32408,10 @@
     "env-living-flora-plant-leafy-potted",
     "env-living-flora-plant-cactus",
     "env-living-flora-tree",
-    "sweep-stove",
     "sweep-instrument",
     "sweep-instrument-horn",
     "sweep-target-bullseye",
+    "sweep-woodstove",
     "building-fixed-cabinet",
     "building-fixed-stove",
     "building-loose-rug",
@@ -32482,7 +32475,7 @@
     "env-living-fauna-starfish",
     "env-living-fauna-bird",
     "env-living-fauna-fish",
-    "sweep-stove",
+    "sweep-woodstove",
     "building-fixed-stove",
     "building-fixed-door-trap",
     "building-fixed-oven",
@@ -33118,7 +33111,6 @@
   "sweep-computer-keyboard",
   "sweep-computer-terminal",
   "sweep-computer-tower",
-  "sweep-display",
   "sweep-forge",
   "sweep-grinder",
   "sweep-gym",
@@ -33132,21 +33124,22 @@
   "sweep-kitchen-blender",
   "sweep-kitchen-coffeemaker",
   "sweep-kitchen-toaster",
-  "sweep-mine",
+  "sweep-mineshaft",
   "sweep-printer",
-  "sweep-rack-weapon",
   "sweep-screen",
   "sweep-screen-monitor",
   "sweep-screen-tv",
+  "sweep-shopdisplay",
   "sweep-siege",
   "sweep-siege-cannon",
   "sweep-siege-catapult",
-  "sweep-stove",
   "sweep-target",
   "sweep-target-bullseye",
   "sweep-target-dummy",
   "sweep-toy",
   "sweep-toy-console",
+  "sweep-weaponrack",
+  "sweep-woodstove",
   "sym"
  ],
  "limits": {
@@ -36383,12 +36376,6 @@
    "longest.max": 0.4,
    "tpu.max": 10000
   },
-  "sweep-display": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1,
-   "tpu.max": 5000
-  },
   "sweep-execution": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -36487,7 +36474,7 @@
    "longest.max": 0.35,
    "tpu.max": 10000
   },
-  "sweep-mine": {
+  "sweep-mineshaft": {
    "high.max": 8,
    "longest.min": 2.5,
    "longest.max": 4,
@@ -36498,12 +36485,6 @@
    "longest.min": 0.3,
    "longest.max": 0.8,
    "tpu.max": 10000
-  },
-  "sweep-rack-weapon": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.9,
-   "tpu.max": 5000
   },
   "sweep-screen": {
    "high.max": 8,
@@ -36522,6 +36503,12 @@
    "longest.min": 0.3,
    "longest.max": 1.4,
    "tpu.max": 10000
+  },
+  "sweep-shopdisplay": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1,
+   "tpu.max": 5000
   },
   "sweep-siege": {
    "high.max": 8,
@@ -36545,12 +36532,6 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
-  },
-  "sweep-stove": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.7,
-   "tpu.max": 10000
   },
   "sweep-target": {
    "high.max": 8,
@@ -36580,6 +36561,18 @@
    "high.max": 8,
    "longest.min": 0.15,
    "longest.max": 0.45,
+   "tpu.max": 10000
+  },
+  "sweep-weaponrack": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.9,
+   "tpu.max": 5000
+  },
+  "sweep-woodstove": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.7,
    "tpu.max": 10000
   },
   "sweep-worklight": {
@@ -37624,18 +37617,6 @@
    "longest.max": 1.6,
    "tpu.max": 10000
   },
-  "sweep-stove scale-small": {
-   "high.max": 0.4,
-   "longest.min": 0.45,
-   "longest.max": 0.7,
-   "tpu.max": 10000
-  },
-  "sweep-stove scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 0.9,
-   "tpu.max": 10000
-  },
   "sweep-instrument scale-small": {
    "high.max": 8,
    "longest.min": 0.175,
@@ -37670,6 +37651,18 @@
    "high.max": 8,
    "longest.min": 0.15,
    "longest.max": 0.45,
+   "tpu.max": 10000
+  },
+  "sweep-woodstove scale-small": {
+   "high.max": 0.4,
+   "longest.min": 0.45,
+   "longest.max": 0.7,
+   "tpu.max": 10000
+  },
+  "sweep-woodstove scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 0.9,
    "tpu.max": 10000
   },
   "building-fixed-cabinet scale-small": {
@@ -50540,7 +50533,7 @@
    "collection": "avra",
    "name": "weapon-rack",
    "hash": "f845b9eb65",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "size": "m",
    "wdh": [
     0.686,
@@ -86383,7 +86376,7 @@
    "collection": "fs-modular",
    "name": "cave-prop-entrance",
    "hash": "da3180ef05",
-   "kind": "sweep-mine",
+   "kind": "sweep-mineshaft",
    "size": "m",
    "wdh": [
     1.28,
@@ -96462,7 +96455,7 @@
    "kit": "household",
    "name": "barbecue",
    "hash": "6037be64a5",
-   "kind": "sweep-stove",
+   "kind": "sweep-woodstove",
    "size": "m",
    "wdh": [
     0.557,
@@ -125828,7 +125821,7 @@
    "collection": "kay-strategy",
    "name": "mine",
    "hash": "42a01ac167",
-   "kind": "sweep-mine",
+   "kind": "sweep-mineshaft",
    "size": "l",
    "wdh": [
     3.081,
@@ -135811,7 +135804,7 @@
    "kit": "kay-dun-1",
    "name": "weapon-rack",
    "hash": "0743343ddc",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "size": "s",
    "wdh": [
     0.462,
@@ -159143,7 +159136,7 @@
    "collection": "kay-strategy",
    "name": "mine",
    "hash": "ca279381b3",
-   "kind": "sweep-mine",
+   "kind": "sweep-mineshaft",
    "size": "l",
    "wdh": [
     2.893,
@@ -160986,7 +160979,7 @@
    "collection": "kay-strategy",
    "name": "weapon-rack",
    "hash": "df2ae7e0a2",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "size": "s",
    "wdh": [
     0.36,
@@ -168028,7 +168021,7 @@
    "kit": "kay-mixed",
    "name": "wood-stove",
    "hash": "d04a3348de",
-   "kind": "sweep-stove",
+   "kind": "sweep-woodstove",
    "size": "m",
    "wdh": [
     0.36,
@@ -186452,7 +186445,7 @@
    "collection": "ken-mini",
    "name": "prize-shelf",
    "hash": "284cf47bfb",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.938,
@@ -187575,7 +187568,7 @@
    "collection": "ken-mini",
    "name": "weapon-rack",
    "hash": "82e919b081",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "size": "m",
    "wdh": [
     0.862,
@@ -220716,7 +220709,7 @@
    "collection": "ken-mini",
    "name": "clothing-table",
    "hash": "c3e6b1dfcc",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     1.053,
@@ -220764,7 +220757,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 1.053 over max 1 (sweep-display)"
+     "text": "longest 1.053 over max 1 (sweep-shopdisplay)"
     }
    ]
   },
@@ -220818,7 +220811,7 @@
    "collection": "ken-mini",
    "name": "display-bread",
    "hash": "feca5d73fe",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.838,
@@ -220868,7 +220861,7 @@
    "collection": "ken-mini",
    "name": "display-cans",
    "hash": "d02328ac92",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.958,
@@ -221023,7 +221016,7 @@
    "collection": "ken-mini",
    "name": "display-small",
    "hash": "e3895c5692",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.468,
@@ -221437,7 +221430,7 @@
    "collection": "ken-mini",
    "name": "shelf-bags",
    "hash": "94e9a5888a",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.871,
@@ -221487,7 +221480,7 @@
    "collection": "ken-mini",
    "name": "shelf-boxes",
    "hash": "581e8607de",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.871,
@@ -291080,7 +291073,7 @@
    "kit": "m3-base",
    "name": "cast-iron-log-burner",
    "hash": "53f648801d",
-   "kind": "sweep-stove",
+   "kind": "sweep-woodstove",
    "size": "s",
    "wdh": [
     0.258,
@@ -291122,7 +291115,7 @@
    "kit": "m3-base",
    "name": "cast-iron-stove-door",
    "hash": "463829af13",
-   "kind": "sweep-stove",
+   "kind": "sweep-woodstove",
    "size": "m",
    "wdh": [
     0.582,
@@ -295542,7 +295535,7 @@
    "kit": "m3-base",
    "name": "display-table-01",
    "hash": "9e7183322b",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.613,
@@ -295626,7 +295619,7 @@
    "kit": "m3-base",
    "name": "display-table-04",
    "hash": "648722831f",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.587,
@@ -347318,7 +347311,7 @@
    "collection": "quat-dun",
    "name": "sword-wall-mount",
    "hash": "ebc4afd351",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "size": "s",
    "wdh": [
     0.449,
@@ -375977,7 +375970,7 @@
    "kit": "quat-props",
    "name": "weapon-stand",
    "hash": "bbb71f30a8",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "size": "m",
    "wdh": [
     0.557,
@@ -399212,7 +399205,7 @@
    "collection": "quat-medieval",
    "name": "mine",
    "hash": "0761e48246",
-   "kind": "sweep-mine",
+   "kind": "sweep-mineshaft",
    "size": "l",
    "wdh": [
     2.569,
@@ -423398,7 +423391,7 @@
    "collection": "sq-props",
    "name": "display-tower",
    "hash": "c9b82722dd",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.31,
@@ -423650,7 +423643,7 @@
    "collection": "sq-props",
    "name": "spinner-rack",
    "hash": "64d7c6ed87",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.175,
@@ -441403,7 +441396,7 @@
    "kit": "styloo-school",
    "name": "display-rack",
    "hash": "6749925319",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.704,
@@ -447526,7 +447519,7 @@
    "kit": "taalei-kit",
    "name": "barbecue",
    "hash": "e7fe9c96ac",
-   "kind": "sweep-stove",
+   "kind": "sweep-woodstove",
    "size": "m",
    "wdh": [
     0.376,
@@ -473607,7 +473600,7 @@
    "collection": "wizp-western",
    "name": "mine-entrance",
    "hash": "74c5dbb541",
-   "kind": "sweep-mine",
+   "kind": "sweep-mineshaft",
    "size": "l",
    "wdh": [
     3.684,

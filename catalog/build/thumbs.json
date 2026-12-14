@@ -3746,13 +3746,6 @@
    "v": "638c4547af",
    "f": "5bb215ffa0"
   },
-  "sweep-display": {
-   "cols": 4,
-   "rows": 3,
-   "key": "9af990e1b5",
-   "v": "ec37805a74",
-   "f": "c151e070d9"
-  },
   "sweep-execution": {
    "cols": 3,
    "rows": 3,
@@ -3872,12 +3865,12 @@
    "v": "0ddfdb9a93",
    "f": "301f2ba7df"
   },
-  "sweep-mine": {
+  "sweep-mineshaft": {
    "cols": 3,
    "rows": 2,
    "key": "9eb20ae9bc",
-   "v": "54d1311d49",
-   "f": "790a7b8460"
+   "v": "bb73d38d98",
+   "f": "c6aa8a53ae"
   },
   "sweep-printer": {
    "cols": 3,
@@ -3885,13 +3878,6 @@
    "key": "de2824f9e7",
    "v": "5ab7e9fd26",
    "f": "664f1900a8"
-  },
-  "sweep-rack-weapon": {
-   "cols": 3,
-   "rows": 2,
-   "key": "6181a340a5",
-   "v": "35a14d99af",
-   "f": "c18a9cc19a"
   },
   "sweep-screen": {
    "cols": 3,
@@ -3913,6 +3899,13 @@
    "key": "4b5bcba8c9",
    "v": "8575b3c2d1",
    "f": "507342b41e"
+  },
+  "sweep-shopdisplay": {
+   "cols": 4,
+   "rows": 3,
+   "key": "9af990e1b5",
+   "v": "d0c6a163c4",
+   "f": "3f5e9fbbe8"
   },
   "sweep-siege": {
    "cols": 3,
@@ -3941,13 +3934,6 @@
    "key": "33d65030c0",
    "v": "80ffda9bfb",
    "f": "30eee88a77"
-  },
-  "sweep-stove": {
-   "cols": 3,
-   "rows": 2,
-   "key": "b632d3ddfb",
-   "v": "e0ab19b009",
-   "f": "64c959223f"
   },
   "sweep-target": {
    "cols": 2,
@@ -3983,6 +3969,20 @@
    "key": "e50d22284e",
    "v": "a9fe68f0ac",
    "f": "90726679c8"
+  },
+  "sweep-weaponrack": {
+   "cols": 3,
+   "rows": 2,
+   "key": "6181a340a5",
+   "v": "3688b89ff4",
+   "f": "2284f37f9f"
+  },
+  "sweep-woodstove": {
+   "cols": 3,
+   "rows": 2,
+   "key": "b632d3ddfb",
+   "v": "b6260f9473",
+   "f": "3f9557b97d"
   },
   "sweep-worklight": {
    "cols": 3,
@@ -5327,7 +5327,7 @@
   },
   "avra-weapons/weapon-rack": {
    "glb": "f845b9eb65",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "at": 0
   },
   "bedroom/bed": {
@@ -9322,7 +9322,7 @@
   },
   "fs-terrain/cave-prop-entrance": {
    "glb": "da3180ef05",
-   "kind": "sweep-mine",
+   "kind": "sweep-mineshaft",
    "at": 0
   },
   "fs-terrain/cave-prop-hanging-lamp": {
@@ -10442,7 +10442,7 @@
   },
   "household/barbecue": {
    "glb": "6037be64a5",
-   "kind": "sweep-stove",
+   "kind": "sweep-woodstove",
    "at": 0
   },
   "household/baseball-bat": {
@@ -13497,7 +13497,7 @@
   },
   "kay-builder/mine": {
    "glb": "42a01ac167",
-   "kind": "sweep-mine",
+   "kind": "sweep-mineshaft",
    "at": 1
   },
   "kay-builder/mountain": {
@@ -14562,7 +14562,7 @@
   },
   "kay-dun-1/weapon-rack": {
    "glb": "0743343ddc",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "at": 1
   },
   "kay-dun-2/barrel-large": {
@@ -17087,7 +17087,7 @@
   },
   "kay-hexagon/mine": {
    "glb": "ca279381b3",
-   "kind": "sweep-mine",
+   "kind": "sweep-mineshaft",
    "at": 2
   },
   "kay-hexagon/mountain-a": {
@@ -17287,7 +17287,7 @@
   },
   "kay-hexagon/weapon-rack": {
    "glb": "df2ae7e0a2",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "at": 2
   },
   "kay-hexagon/well-anim": {
@@ -18037,7 +18037,7 @@
   },
   "kay-mixed/wood-stove": {
    "glb": "d04a3348de",
-   "kind": "sweep-stove",
+   "kind": "sweep-woodstove",
    "at": 1
   },
   "kay-platformer/arch": {
@@ -19897,7 +19897,7 @@
   },
   "ken-arcade/prize-shelf": {
    "glb": "284cf47bfb",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 0
   },
   "ken-arcade/prize-wheel": {
@@ -20017,7 +20017,7 @@
   },
   "ken-arena/weapon-rack": {
    "glb": "82e919b081",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "at": 3
   },
   "ken-arena/weapon-sword": {
@@ -23512,7 +23512,7 @@
   },
   "ken-market/clothing-table": {
    "glb": "c3e6b1dfcc",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 1
   },
   "ken-market/column": {
@@ -23522,12 +23522,12 @@
   },
   "ken-market/display-bread": {
    "glb": "feca5d73fe",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 2
   },
   "ken-market/display-cans": {
    "glb": "d02328ac92",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 3
   },
   "ken-market/display-flowers": {
@@ -23542,7 +23542,7 @@
   },
   "ken-market/display-small": {
    "glb": "e3895c5692",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 4
   },
   "ken-market/floor-tiles": {
@@ -23587,12 +23587,12 @@
   },
   "ken-market/shelf-bags": {
    "glb": "94e9a5888a",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 5
   },
   "ken-market/shelf-boxes": {
    "glb": "581e8607de",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 6
   },
   "ken-market/shelf-end": {
@@ -31002,12 +31002,12 @@
   },
   "m3-base/cast-iron-log-burner": {
    "glb": "53f648801d",
-   "kind": "sweep-stove",
+   "kind": "sweep-woodstove",
    "at": 2
   },
   "m3-base/cast-iron-stove-door": {
    "glb": "463829af13",
-   "kind": "sweep-stove",
+   "kind": "sweep-woodstove",
    "at": 3
   },
   "m3-base/cast-iron-tree-grate-01": {
@@ -31507,7 +31507,7 @@
   },
   "m3-base/display-table-01": {
    "glb": "9e7183322b",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 7
   },
   "m3-base/display-table-03": {
@@ -31517,7 +31517,7 @@
   },
   "m3-base/display-table-04": {
    "glb": "648722831f",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 8
   },
   "m3-base/dog-collar-tag": {
@@ -37227,7 +37227,7 @@
   },
   "quat-dun-2/sword-wall-mount": {
    "glb": "ebc4afd351",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "at": 4
   },
   "quat-dun-2/table-big": {
@@ -40287,7 +40287,7 @@
   },
   "quat-props/weapon-stand": {
    "glb": "bbb71f30a8",
-   "kind": "sweep-rack-weapon",
+   "kind": "sweep-weaponrack",
    "at": 5
   },
   "quat-props/whetstone": {
@@ -42687,7 +42687,7 @@
   },
   "quat-town/mine": {
    "glb": "0761e48246",
-   "kind": "sweep-mine",
+   "kind": "sweep-mineshaft",
    "at": 3
   },
   "quat-town/ore-gold-a": {
@@ -45192,7 +45192,7 @@
   },
   "sq-cards/display-tower": {
    "glb": "c9b82722dd",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 9
   },
   "sq-cards/gacha-machine": {
@@ -45217,7 +45217,7 @@
   },
   "sq-cards/spinner-rack": {
    "glb": "64d7c6ed87",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 10
   },
   "sq-carwash/blower-arch": {
@@ -47062,7 +47062,7 @@
   },
   "styloo-school/display-rack": {
    "glb": "6749925319",
-   "kind": "sweep-display",
+   "kind": "sweep-shopdisplay",
    "at": 11
   },
   "styloo-school/drafting-compass": {
@@ -47697,7 +47697,7 @@
   },
   "taalei-kit/barbecue": {
    "glb": "e7fe9c96ac",
-   "kind": "sweep-stove",
+   "kind": "sweep-woodstove",
    "at": 4
   },
   "taalei-kit/birdhouse": {
@@ -50232,7 +50232,7 @@
   },
   "wizp-mediev/mine-entrance": {
    "glb": "74c5dbb541",
-   "kind": "sweep-mine",
+   "kind": "sweep-mineshaft",
    "at": 4
   },
   "wizp-mediev/minecart": {
