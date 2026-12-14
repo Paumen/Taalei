@@ -2499,15 +2499,6 @@
      "tpu.max": 5000
     },
     {
-     "id": "infra-turbine",
-     "longest.min": 3,
-     "longest.max": 5.5,
-     "scale": {
-      "small": 0.5
-     },
-     "tpu.max": 5000
-    },
-    {
      "id": "infra-well",
      "longest.min": 0.8,
      "longest.max": 1.2,
@@ -2521,16 +2512,39 @@
      ]
     },
     {
-     "id": "infra-tank",
-     "longest.min": 0.9,
-     "longest.max": 4.5,
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "sienna"
-     ]
+     "id": "infra-execution"
     },
     {
-     "id": "infra-execution"
+     "id": "infra-utility",
+     "children": [
+      {
+       "id": "infra-utility-tank",
+       "longest.min": 0.9,
+       "longest.max": 4.5,
+       "tpu.max": 5000,
+       "band.ceramic": [
+        "sienna"
+       ]
+      },
+      {
+       "id": "infra-utility-turbine",
+       "longest.min": 3,
+       "longest.max": 5.5,
+       "scale": {
+        "small": 0.5
+       },
+       "tpu.max": 5000
+      },
+      {
+       "id": "infra-utility-generator"
+      },
+      {
+       "id": "infra-utility-antenna",
+       "longest.min": 0.3,
+       "longest.max": 1.2,
+       "tpu.max": 5000
+      }
+     ]
     }
    ]
   },
@@ -3106,9 +3120,6 @@
      "id": "sweep-attachment"
     },
     {
-     "id": "sweep-generator"
-    },
-    {
      "id": "sweep-forge",
      "longest.min": 0.45,
      "longest.max": 4,
@@ -3334,12 +3345,6 @@
        "id": "building-fixed-solar",
        "longest.min": 0.9,
        "longest.max": 1.6,
-       "tpu.max": 5000
-      },
-      {
-       "id": "building-fixed-antenna",
-       "longest.min": 0.3,
-       "longest.max": 1.2,
        "tpu.max": 5000
       }
      ]

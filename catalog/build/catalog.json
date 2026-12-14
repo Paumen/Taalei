@@ -28530,7 +28530,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1141
+   "count": 1154
   },
   {
    "id": "infra-barrier",
@@ -28949,24 +28949,10 @@
    "count": 28
   },
   {
-   "id": "infra-turbine",
-   "name": "Wind turbine",
-   "type": "kind",
-   "description": "Wind turbine or metal wind pump.",
-   "count": 6
-  },
-  {
    "id": "infra-well",
    "name": "Well",
    "type": "kind",
    "description": "Well: a shaft sunk for water, with its housing.",
-   "count": 13
-  },
-  {
-   "id": "infra-tank",
-   "name": "Tank",
-   "type": "kind",
-   "description": "Standing store for liquid or gas: storage tank, water tower.",
    "count": 13
   },
   {
@@ -28975,6 +28961,41 @@
    "type": "kind",
    "description": "gallows, guillotine, pillory, gibbet",
    "count": 8
+  },
+  {
+   "id": "infra-utility",
+   "name": "Public utility",
+   "type": "kind",
+   "description": "Power, water and signal: tanks, water towers, turbines, generators, antennas, dishes.",
+   "count": 32
+  },
+  {
+   "id": "infra-utility-tank",
+   "name": "Tank",
+   "type": "kind",
+   "description": "Standing store for liquid or gas: storage tank, water tower.",
+   "count": 13
+  },
+  {
+   "id": "infra-utility-turbine",
+   "name": "Wind turbine",
+   "type": "kind",
+   "description": "Wind turbine or metal wind pump.",
+   "count": 6
+  },
+  {
+   "id": "infra-utility-generator",
+   "name": "Generator",
+   "type": "kind",
+   "description": "generator",
+   "count": 3
+  },
+  {
+   "id": "infra-utility-antenna",
+   "name": "Antenna",
+   "type": "kind",
+   "description": "satellite dish, antenna, radar",
+   "count": 10
   },
   {
    "id": "env",
@@ -29395,7 +29416,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 414
+   "count": 411
   },
   {
    "id": "sweep-gym",
@@ -29546,13 +29567,6 @@
    "count": 5
   },
   {
-   "id": "sweep-generator",
-   "name": "Generator",
-   "type": "kind",
-   "description": "generator",
-   "count": 3
-  },
-  {
    "id": "sweep-forge",
    "name": "Forge",
    "type": "kind",
@@ -29620,14 +29634,14 @@
    "name": "Building",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 2024
+   "count": 2014
   },
   {
    "id": "building-fixed",
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "count": 219
+   "count": 209
   },
   {
    "id": "building-fixed-cabinet",
@@ -29733,13 +29747,6 @@
    "type": "kind",
    "description": "Panel that turns sunlight into power, alone or in rows.",
    "count": 11
-  },
-  {
-   "id": "building-fixed-antenna",
-   "name": "Antenna",
-   "type": "kind",
-   "description": "satellite dish, antenna, radar",
-   "count": 10
   },
   {
    "id": "building-loose",
@@ -32486,7 +32493,7 @@
     "infra-marker-sign",
     "infra-ladder",
     "infra-ladder-steel",
-    "infra-turbine",
+    "infra-utility-turbine",
     "env-terrain-remains-deadwood-tree",
     "env-living-flora-plant-leafy",
     "env-living-flora-plant-leafy-potted",
@@ -32835,7 +32842,6 @@
   "actor-worn-apparel-quiver",
   "actor-worn-armor",
   "building-finished-work-agricultural-mill",
-  "building-fixed-antenna",
   "building-fixed-bath",
   "building-fixed-cabinet",
   "building-fixed-counter",
@@ -33127,10 +33133,11 @@
   "infra-ramp",
   "infra-road",
   "infra-skatepark",
-  "infra-tank",
   "infra-track",
   "infra-trap",
-  "infra-turbine",
+  "infra-utility-antenna",
+  "infra-utility-tank",
+  "infra-utility-turbine",
   "infra-well",
   "instrument-measuring-clock",
   "instrument-measuring-clock-sun",
@@ -33824,12 +33831,6 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
-  },
-  "building-fixed-antenna": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 1.2,
-   "tpu.max": 5000
   },
   "building-fixed-bath": {
    "high.max": 8,
@@ -35978,12 +35979,6 @@
    "longest.max": 5.5,
    "tpu.max": 5000
   },
-  "infra-tank": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 4.5,
-   "tpu.max": 5000
-  },
   "infra-track": {
    "high.max": 8,
    "longest.min": 0.4,
@@ -36003,7 +35998,24 @@
    "longest.max": 30,
    "tpu.max": 5000
   },
-  "infra-turbine": {
+  "infra-utility-antenna": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "infra-utility-generator": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "infra-utility-tank": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 4.5,
+   "tpu.max": 5000
+  },
+  "infra-utility-turbine": {
    "high.max": 8,
    "longest.min": 3,
    "longest.max": 5.5,
@@ -36524,11 +36536,6 @@
    "longest.min": 0.5,
    "longest.max": 0.8,
    "tpu.max": 10000
-  },
-  "sweep-generator": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
   },
   "sweep-gym": {
    "high.max": 8,
@@ -37477,16 +37484,16 @@
    "longest.max": 3,
    "tpu.max": 5000
   },
-  "infra-turbine scale-small": {
-   "high.max": 8,
-   "longest.min": 1.5,
-   "longest.max": 2.75,
-   "tpu.max": 5000
-  },
   "infra-well scale-big": {
    "high.max": 8,
    "longest.min": 1.6,
    "longest.max": 2.4,
+   "tpu.max": 5000
+  },
+  "infra-utility-turbine scale-small": {
+   "high.max": 8,
+   "longest.min": 1.5,
+   "longest.max": 2.75,
    "tpu.max": 5000
   },
   "env-terrain-remains-bone-limb scale-big": {
@@ -38290,7 +38297,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.54,
+   "thickRel": 1.56,
    "lint": [
     {
      "level": "error",
@@ -38405,7 +38412,7 @@
    "collection": "3dm",
    "name": "water-tower",
    "hash": "9eb54aeb92",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "m",
    "wdh": [
     0.528,
@@ -38754,7 +38761,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.77,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "warning",
@@ -40952,7 +40959,7 @@
    "collection": "3dm",
    "name": "generator",
    "hash": "1213045a05",
-   "kind": "sweep-generator",
+   "kind": "infra-utility-generator",
    "size": "s",
    "wdh": [
     0.252,
@@ -40993,7 +41000,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.95,
+   "thickRel": 1.45,
    "lint": [
     {
      "level": "warning",
@@ -45328,7 +45335,7 @@
     "metal-gold",
     "special-liquid"
    ],
-   "thickRel": 1.57,
+   "thickRel": 1.55,
    "lint": [
     {
      "level": "warning",
@@ -53108,7 +53115,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.35,
+   "thickRel": 0.36,
    "lint": [
     {
      "level": "warning",
@@ -77542,7 +77549,7 @@
     "textile-cloth-dark"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 0.75,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -77592,7 +77599,7 @@
     "mounted"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 2.27
+   "thickRel": 2.25
   },
   {
    "kit": "fs-house",
@@ -103068,7 +103075,7 @@
     "ka_ching"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.53,
+   "thickRel": 1.54,
    "lint": [
     {
      "level": "warning",
@@ -103122,7 +103129,7 @@
     "tba"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.52,
+   "thickRel": 1.54,
    "lint": [
     {
      "level": "warning",
@@ -103833,7 +103840,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 1.01
+   "thickRel": 1.03
   },
   {
    "kit": "isa-bakery",
@@ -103884,7 +103891,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 1.02
+   "thickRel": 1.03
   },
   {
    "kit": "isa-bakery",
@@ -106844,7 +106851,7 @@
     "metal-steel",
     "special-liquid"
    ],
-   "thickRel": 1.31
+   "thickRel": 1.3
   },
   {
    "kit": "isa-bathroom",
@@ -112118,7 +112125,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.44
+   "thickRel": 2.41
   },
   {
    "kit": "isa-kitchen",
@@ -112851,7 +112858,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.9
+   "thickRel": 1.88
   },
   {
    "kit": "isa-kitchen",
@@ -128891,7 +128898,7 @@
    "kit": "kay-city",
    "name": "water-tower",
    "hash": "c4823835e1",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "m",
    "wdh": [
     0.947,
@@ -135913,7 +135920,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.85
   },
   {
    "kit": "kay-dun-2",
@@ -147096,7 +147103,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.91
+   "thickRel": 1.89
   },
   {
    "kit": "kay-food",
@@ -147687,7 +147694,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.65
+   "thickRel": 1.63
   },
   {
    "kit": "kay-food",
@@ -148626,7 +148633,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.25
   },
   {
    "kit": "kay-food",
@@ -161059,7 +161066,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "kay-hexagon",
@@ -166873,7 +166880,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.44,
+   "thickRel": 1.45,
    "lint": [
     {
      "level": "warning",
@@ -179114,7 +179121,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.1
   },
   {
    "kit": "kay-space",
@@ -180438,7 +180445,7 @@
    "kit": "kay-space",
    "name": "windturbine-low",
    "hash": "6f2420a511",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "size": "l",
    "wdh": [
     1.547,
@@ -180487,13 +180494,13 @@
     "space",
     "tba"
    ],
-   "thickRel": 1.69
+   "thickRel": 0.94
   },
   {
    "kit": "kay-space",
    "name": "windturbine-tall",
    "hash": "a3c56e20c2",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "size": "l",
    "wdh": [
     2.253,
@@ -180535,7 +180542,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.52
   },
   {
    "kit": "kay-spook",
@@ -186176,7 +186183,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.51,
+   "thickRel": 1.53,
    "lint": [
     {
      "level": "warning",
@@ -187632,7 +187639,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.93
   },
   {
    "kit": "ken-arena",
@@ -202707,7 +202714,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.39,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
@@ -207667,7 +207674,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.21
   },
   {
    "kit": "ken-furniture",
@@ -211551,7 +211558,7 @@
      }
     }
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "warning",
@@ -211611,7 +211618,7 @@
     "modern"
    ],
    "variant": "ken-furniture/shower",
-   "thickRel": 0.77,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "warning",
@@ -212506,7 +212513,7 @@
    "kit": "ken-furniture",
    "name": "television-antenna",
    "hash": "ddde750ca7",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "size": "s",
    "wdh": [
     0.303,
@@ -220332,7 +220339,7 @@
    "collection": "ken-city",
    "name": "tank-large",
    "hash": "d105444921",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "l",
    "wdh": [
     3.319,
@@ -220375,7 +220382,7 @@
    "collection": "ken-city",
    "name": "tank",
    "hash": "fd98a6b297",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "l",
    "wdh": [
     1.866,
@@ -220417,7 +220424,7 @@
    "collection": "ken-city",
    "name": "water-tower",
    "hash": "34ae60c2a1",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "l",
    "wdh": [
     1.781,
@@ -220463,7 +220470,7 @@
    "collection": "ken-city",
    "name": "wind-turbine-low",
    "hash": "4250f48763",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "size": "l",
    "wdh": [
     1.33,
@@ -220507,14 +220514,14 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.93
+   "thickRel": 0.52
   },
   {
    "kit": "ken-industrial",
    "collection": "ken-city",
    "name": "wind-turbine",
    "hash": "7ee9e22d30",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "size": "l",
    "wdh": [
     1.33,
@@ -220558,7 +220565,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 1.06
+   "thickRel": 0.59
   },
   {
    "kit": "ken-market",
@@ -220650,7 +220657,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.98
   },
   {
    "kit": "ken-market",
@@ -231879,7 +231886,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.29,
+   "thickRel": 1.3,
    "lint": [
     {
      "level": "warning",
@@ -235546,7 +235553,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.35
+   "thickRel": 1.34
   },
   {
    "kit": "ken-racing",
@@ -235643,7 +235650,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.43
+   "thickRel": 1.42
   },
   {
    "kit": "ken-racing",
@@ -236737,7 +236744,7 @@
    "kit": "ken-racing",
    "name": "radar-equipment",
    "hash": "2848af3ecf",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "size": "m",
    "wdh": [
     0.869,
@@ -243960,7 +243967,7 @@
    "kit": "ken-space",
    "name": "machine-barrel-large",
    "hash": "2c52002f74",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "m",
    "wdh": [
     1.059,
@@ -244009,7 +244016,7 @@
    "kit": "ken-space",
    "name": "machine-barrel",
    "hash": "ddaee450b6",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "m",
    "wdh": [
     0.908,
@@ -244056,7 +244063,7 @@
    "kit": "ken-space",
    "name": "machine-generator-large",
    "hash": "18c43f58a3",
-   "kind": "sweep-generator",
+   "kind": "infra-utility-generator",
    "size": "l",
    "wdh": [
     1.404,
@@ -244099,13 +244106,13 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.31
+   "thickRel": 0.97
   },
   {
    "kit": "ken-space",
    "name": "machine-generator",
    "hash": "c1c1168de6",
-   "kind": "sweep-generator",
+   "kind": "infra-utility-generator",
    "size": "m",
    "wdh": [
     0.983,
@@ -244152,7 +244159,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.52
+   "thickRel": 1.13
   },
   {
    "kit": "ken-space",
@@ -244206,7 +244213,7 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 0.84
+   "thickRel": 0.85
   },
   {
    "kit": "ken-space",
@@ -244256,7 +244263,7 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "ken-space",
@@ -245615,7 +245622,7 @@
    "kit": "ken-space",
    "name": "satellite-dish-detailed",
    "hash": "ad1fe47abe",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "size": "m",
    "wdh": [
     0.983,
@@ -245667,7 +245674,7 @@
    "kit": "ken-space",
    "name": "satellite-dish-large",
    "hash": "abe9a939ec",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "size": "m",
    "wdh": [
     1.192,
@@ -245716,7 +245723,7 @@
    "kit": "ken-space",
    "name": "satellite-dish",
    "hash": "3adb68a530",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "size": "m",
    "wdh": [
     0.966,
@@ -248797,7 +248804,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.28
+   "thickRel": 1.29
   },
   {
    "kit": "ken-station",
@@ -248851,7 +248858,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.5
+   "thickRel": 1.52
   },
   {
    "kit": "ken-station",
@@ -269324,7 +269331,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.36
+   "thickRel": 0.37
   },
   {
    "kit": "lpa-construction",
@@ -269688,7 +269695,7 @@
    "kit": "lpa-construction",
    "name": "fuel-tank",
    "hash": "3e0ca4262c",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "m",
    "wdh": [
     0.66,
@@ -270592,7 +270599,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 2.26
+   "thickRel": 2.23
   },
   {
    "kit": "lpa-construction",
@@ -270637,7 +270644,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 0.8
+   "thickRel": 0.79
   },
   {
    "kit": "lpa-construction",
@@ -271586,7 +271593,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.71
   },
   {
    "kit": "lpa-construction",
@@ -273224,7 +273231,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.91,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "error",
@@ -274942,7 +274949,7 @@
     "metal-steel",
     "paper-sheet"
    ],
-   "thickRel": 1.89
+   "thickRel": 1.87
   },
   {
    "kit": "lpa-home",
@@ -275873,7 +275880,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 2.24,
+   "thickRel": 2.22,
    "lint": [
     {
      "level": "warning",
@@ -276704,7 +276711,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.96
   },
   {
    "kit": "lpa-home",
@@ -283296,7 +283303,7 @@
     "lpa",
     "wood-light"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.98
   },
   {
    "kit": "lpa-west",
@@ -286071,7 +286078,7 @@
    "kit": "lpa-west",
    "name": "water-tank",
    "hash": "fffa5e4bd9",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "m",
    "wdh": [
     0.735,
@@ -286243,7 +286250,7 @@
    "kit": "lpa-west",
    "name": "windmill",
    "hash": "5466c1fb14",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "size": "l",
    "wdh": [
     0.855,
@@ -286278,7 +286285,7 @@
     "metal-iron-dark",
     "tba"
    ],
-   "thickRel": 1.9
+   "thickRel": 1.06
   },
   {
    "kit": "lpa-west",
@@ -295385,7 +295392,7 @@
    "kit": "m3-base",
    "name": "dish-antenna-01",
    "hash": "afbcca3d94",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "size": "m",
    "wdh": [
     0.69,
@@ -295478,7 +295485,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.68
+   "thickRel": 1.7
   },
   {
    "kit": "m3-base",
@@ -295930,7 +295937,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 0.6,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "warning",
@@ -296343,7 +296350,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 6.9,
+   "thickRel": 6.98,
    "lint": [
     {
      "level": "error",
@@ -300867,7 +300874,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.54,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "warning",
@@ -300919,7 +300926,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/guitar-wall-hanger-01",
-   "thickRel": 0.9
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -300964,7 +300971,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/guitar-wall-hanger-01",
-   "thickRel": 0.9
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -310108,7 +310115,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.16,
+   "thickRel": 1.17,
    "lint": [
     {
      "level": "warning",
@@ -316783,7 +316790,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.58,
+   "thickRel": 0.59,
    "lint": [
     {
      "level": "warning",
@@ -319140,7 +319147,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.51
+   "thickRel": 1.53
   },
   {
    "kit": "m3-base",
@@ -322312,7 +322319,7 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 0.51
+   "thickRel": 0.5
   },
   {
    "kit": "m3-base",
@@ -322354,7 +322361,7 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 1.9
+   "thickRel": 1.88
   },
   {
    "kit": "m3-base",
@@ -334927,7 +334934,7 @@
     "pm",
     "wood-dark"
    ],
-   "thickRel": 0.64
+   "thickRel": 0.65
   },
   {
    "kit": "pm-store",
@@ -342087,7 +342094,7 @@
    "kit": "quat-apocalypse",
    "name": "water-tower",
    "hash": "d351d4f54a",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "l",
    "wdh": [
     1.02,
@@ -343518,7 +343525,7 @@
    "kit": "quat-cyberpunk",
    "name": "antenna-dish",
    "hash": "56777a1582",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "size": "m",
    "wdh": [
     0.609,
@@ -348728,7 +348735,7 @@
    "kit": "quat-essentials",
    "name": "satellite-dish",
    "hash": "ec9994febf",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "size": "m",
    "wdh": [
     0.38,
@@ -356822,7 +356829,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.92
   },
   {
    "kit": "quat-interior",
@@ -360916,7 +360923,7 @@
     "qua",
     "textile-cloth-light"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "quat-interior",
@@ -375985,7 +375992,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.54
+   "thickRel": 0.55
   },
   {
    "kit": "quat-props",
@@ -378246,7 +378253,7 @@
     "pickup",
     "qua"
    ],
-   "thickRel": 1.39,
+   "thickRel": 1.41,
    "lint": [
     {
      "level": "warning",
@@ -387516,7 +387523,7 @@
    "kit": "quat-shoot",
    "name": "water-tank-floor",
    "hash": "ded2726318",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "l",
    "wdh": [
     0.641,
@@ -387562,7 +387569,7 @@
    "kit": "quat-shoot",
    "name": "water-tank",
    "hash": "cf184ae0db",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "m",
    "wdh": [
     0.59,
@@ -389449,7 +389456,7 @@
    "kit": "quat-space",
    "name": "roof-antenna",
    "hash": "53dcefa733",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "size": "m",
    "wdh": [
     0.311,
@@ -389502,7 +389509,7 @@
    "kit": "quat-space",
    "name": "roof-radar",
    "hash": "eebacdb6ce",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "size": "m",
    "wdh": [
     0.366,
@@ -416146,7 +416153,7 @@
     "sailing",
     "wood-dark"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "rgp-props",
@@ -424736,7 +424743,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 2.08,
+   "thickRel": 2.11,
    "lint": [
     {
      "level": "error",
@@ -424945,7 +424952,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.61,
+   "thickRel": 1.62,
    "lint": [
     {
      "level": "warning",
@@ -425057,7 +425064,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 2.11,
+   "thickRel": 2.09,
    "lint": [
     {
      "level": "warning",
@@ -426716,7 +426723,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.79
   },
   {
    "kit": "sq-pool",
@@ -426931,7 +426938,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.88,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "warning",
@@ -441276,7 +441283,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 2.09
+   "thickRel": 2.11
   },
   {
    "kit": "styloo-school",
@@ -449729,7 +449736,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.7,
    "lint": [
     {
      "level": "warning",
@@ -455914,7 +455921,7 @@
    "kit": "taalei-kit",
    "name": "windmill",
    "hash": "92117677a0",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "size": "l",
    "wdh": [
     1.24,
@@ -455956,7 +455963,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.5,
    "lint": [
     {
      "level": "warning",
@@ -463432,7 +463439,7 @@
    "kit": "western",
    "name": "water-tower",
    "hash": "b89eb7d980",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "size": "l",
    "wdh": [
     0.637,

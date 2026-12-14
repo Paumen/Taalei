@@ -694,13 +694,6 @@
    "v": "7992f5ad56",
    "f": "a0e04ff8fe"
   },
-  "building-fixed-antenna": {
-   "cols": 4,
-   "rows": 3,
-   "key": "9c6e60dbb7",
-   "v": "b3c145f3d8",
-   "f": "bf887a1146"
-  },
   "building-fixed-bath": {
    "cols": 3,
    "rows": 3,
@@ -3172,13 +3165,6 @@
    "v": "9027657eaa",
    "f": "3fa53d89b1"
   },
-  "infra-tank": {
-   "cols": 4,
-   "rows": 4,
-   "key": "655e235970",
-   "v": "70a9ead7bc",
-   "f": "ce7578a00c"
-  },
   "infra-track": {
    "cols": 6,
    "rows": 5,
@@ -3200,12 +3186,33 @@
    "v": "397086cb41",
    "f": "a5e36acbbc"
   },
-  "infra-turbine": {
+  "infra-utility-antenna": {
+   "cols": 4,
+   "rows": 3,
+   "key": "9c6e60dbb7",
+   "v": "22d283f5ce",
+   "f": "d139198e60"
+  },
+  "infra-utility-generator": {
+   "cols": 2,
+   "rows": 2,
+   "key": "e5fee85d07",
+   "v": "97beffcd94",
+   "f": "8d61a0fddc"
+  },
+  "infra-utility-tank": {
+   "cols": 4,
+   "rows": 4,
+   "key": "655e235970",
+   "v": "e2f4466cb0",
+   "f": "6723b53376"
+  },
+  "infra-utility-turbine": {
    "cols": 3,
    "rows": 2,
    "key": "749e312656",
-   "v": "b5e214c92c",
-   "f": "b957dc1bd4"
+   "v": "8afde39deb",
+   "f": "95490f8e7e"
   },
   "infra-well": {
    "cols": 4,
@@ -3837,13 +3844,6 @@
    "v": "e4d648bc59",
    "f": "d7ced3dd8b"
   },
-  "sweep-generator": {
-   "cols": 2,
-   "rows": 2,
-   "key": "e5fee85d07",
-   "v": "9c7c12476d",
-   "f": "4f398c8dbe"
-  },
   "sweep-gym": {
    "cols": 4,
    "rows": 3,
@@ -4183,7 +4183,7 @@
   },
   "3dm-city/water-tower": {
    "glb": "9eb54aeb92",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 0
   },
   "3dm-electronics/console": {
@@ -4333,7 +4333,7 @@
   },
   "3dm-industrial-2/generator": {
    "glb": "1213045a05",
-   "kind": "sweep-generator",
+   "kind": "infra-utility-generator",
    "at": 0
   },
   "3dm-industrial-2/pallet": {
@@ -13868,7 +13868,7 @@
   },
   "kay-city/water-tower": {
    "glb": "c4823835e1",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 1
   },
   "kay-dun-1/arrow": {
@@ -19373,12 +19373,12 @@
   },
   "kay-space/windturbine-low": {
    "glb": "6f2420a511",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "at": 0
   },
   "kay-space/windturbine-tall": {
    "glb": "a3c56e20c2",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "at": 1
   },
   "kay-spook/branches": {
@@ -22748,7 +22748,7 @@
   },
   "ken-furniture/television-antenna": {
    "glb": "ddde750ca7",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "at": 0
   },
   "ken-furniture/television-modern": {
@@ -23563,27 +23563,27 @@
   },
   "ken-industrial/tank": {
    "glb": "fd98a6b297",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 2
   },
   "ken-industrial/tank-large": {
    "glb": "d105444921",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 3
   },
   "ken-industrial/water-tower": {
    "glb": "34ae60c2a1",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 4
   },
   "ken-industrial/wind-turbine": {
    "glb": "7ee9e22d30",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "at": 2
   },
   "ken-industrial/wind-turbine-low": {
    "glb": "4250f48763",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "at": 3
   },
   "ken-market/bottle-return-machine": {
@@ -25348,7 +25348,7 @@
   },
   "ken-racing/radar-equipment": {
    "glb": "2848af3ecf",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "at": 1
   },
   "ken-racing/rail": {
@@ -26103,22 +26103,22 @@
   },
   "ken-space/machine-barrel": {
    "glb": "ddaee450b6",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 5
   },
   "ken-space/machine-barrel-large": {
    "glb": "2c52002f74",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 6
   },
   "ken-space/machine-generator": {
    "glb": "c1c1168de6",
-   "kind": "sweep-generator",
+   "kind": "infra-utility-generator",
    "at": 1
   },
   "ken-space/machine-generator-large": {
    "glb": "18c43f58a3",
-   "kind": "sweep-generator",
+   "kind": "infra-utility-generator",
    "at": 2
   },
   "ken-space/machine-wireless": {
@@ -26273,17 +26273,17 @@
   },
   "ken-space/satellite-dish": {
    "glb": "3adb68a530",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "at": 2
   },
   "ken-space/satellite-dish-detailed": {
    "glb": "ad1fe47abe",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "at": 3
   },
   "ken-space/satellite-dish-large": {
    "glb": "abe9a939ec",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "at": 4
   },
   "ken-space/stairs": {
@@ -28768,7 +28768,7 @@
   },
   "lpa-construction/fuel-tank": {
    "glb": "3e0ca4262c",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 7
   },
   "lpa-construction/gas-tank-a": {
@@ -30538,7 +30538,7 @@
   },
   "lpa-west/water-tank": {
    "glb": "fffa5e4bd9",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 8
   },
   "lpa-west/welcome-sign": {
@@ -30558,7 +30558,7 @@
   },
   "lpa-west/windmill": {
    "glb": "5466c1fb14",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "at": 4
   },
   "lpa-west/window-a": {
@@ -31588,7 +31588,7 @@
   },
   "m3-base/dish-antenna-01": {
    "glb": "afbcca3d94",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "at": 5
   },
   "m3-base/dish-sponge": {
@@ -36803,7 +36803,7 @@
   },
   "quat-apocalypse/water-tower": {
    "glb": "d351d4f54a",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 9
   },
   "quat-apocalypse/wheel": {
@@ -36938,7 +36938,7 @@
   },
   "quat-cyberpunk/antenna-dish": {
    "glb": "56777a1582",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "at": 6
   },
   "quat-cyberpunk/cable": {
@@ -37468,7 +37468,7 @@
   },
   "quat-essentials/satellite-dish": {
    "glb": "ec9994febf",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "at": 7
   },
   "quat-essentials/shelves-thin-short": {
@@ -41598,12 +41598,12 @@
   },
   "quat-shoot/water-tank": {
    "glb": "cf184ae0db",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 10
   },
   "quat-shoot/water-tank-floor": {
    "glb": "ded2726318",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 11
   },
   "quat-space/base-large": {
@@ -41808,12 +41808,12 @@
   },
   "quat-space/roof-antenna": {
    "glb": "53dcefa733",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "at": 8
   },
   "quat-space/roof-radar": {
    "glb": "eebacdb6ce",
-   "kind": "building-fixed-antenna",
+   "kind": "infra-utility-antenna",
    "at": 9
   },
   "quat-space/rover": {
@@ -48493,7 +48493,7 @@
   },
   "taalei-kit/windmill": {
    "glb": "92117677a0",
-   "kind": "infra-turbine",
+   "kind": "infra-utility-turbine",
    "at": 5
   },
   "taalei-kit/wood-handle": {
@@ -49233,7 +49233,7 @@
   },
   "western/water-tower": {
    "glb": "b89eb7d980",
-   "kind": "infra-tank",
+   "kind": "infra-utility-tank",
    "at": 12
   },
   "wizp-arena/grass-tuft": {
