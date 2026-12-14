@@ -342,7 +342,7 @@ const SIZES = {
   'resource-material-part-hydrant': 0.8,
   'infra-carwash': 3,
   'building-fixed-solar': 1.7,
-  'sweep-well': 2,
+  'infra-well': 2,
   'building-fixed-door': 2.1,
   'building-part-doorway': 3,
   'building-fixed-door-single': 2.1,

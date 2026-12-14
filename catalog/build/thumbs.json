@@ -1590,6 +1590,13 @@
    "v": "7a7b917c3b",
    "f": "3b2ab2f4bd"
   },
+  "container-locker": {
+   "cols": 3,
+   "rows": 2,
+   "key": "e11054f54f",
+   "v": "04a4856e98",
+   "f": "10c2309582"
+  },
   "container-pack-drink": {
    "cols": 3,
    "rows": 3,
@@ -2612,6 +2619,13 @@
    "v": "9027657eaa",
    "f": "3fa53d89b1"
   },
+  "infra-tank": {
+   "cols": 4,
+   "rows": 4,
+   "key": "655e235970",
+   "v": "70a9ead7bc",
+   "f": "ce7578a00c"
+  },
   "infra-track": {
    "cols": 6,
    "rows": 5,
@@ -2751,6 +2765,13 @@
    "key": "e9d4112bc8",
    "v": "1e0216b6e4",
    "f": "544b341e92"
+  },
+  "infra-well": {
+   "cols": 4,
+   "rows": 4,
+   "key": "68982ce311",
+   "v": "4c85223290",
+   "f": "592082a7bf"
   },
   "resource": {
    "cols": 4,
@@ -3844,13 +3865,6 @@
    "v": "0ddfdb9a93",
    "f": "301f2ba7df"
   },
-  "sweep-locker": {
-   "cols": 3,
-   "rows": 2,
-   "key": "e11054f54f",
-   "v": "9abba5161e",
-   "f": "c8e8d4b6ab"
-  },
   "sweep-mine": {
    "cols": 3,
    "rows": 2,
@@ -3928,13 +3942,6 @@
    "v": "e0ab19b009",
    "f": "64c959223f"
   },
-  "sweep-tank": {
-   "cols": 4,
-   "rows": 4,
-   "key": "655e235970",
-   "v": "1f1f5604b6",
-   "f": "9442d4492a"
-  },
   "sweep-target": {
    "cols": 2,
    "rows": 2,
@@ -3969,13 +3976,6 @@
    "key": "e50d22284e",
    "v": "a9fe68f0ac",
    "f": "90726679c8"
-  },
-  "sweep-well": {
-   "cols": 4,
-   "rows": 4,
-   "key": "68982ce311",
-   "v": "e988bbe745",
-   "f": "b1df3771a1"
   },
   "sweep-worklight": {
    "cols": 3,
@@ -4085,7 +4085,7 @@
   },
   "3dm-city/water-tower": {
    "glb": "9eb54aeb92",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 0
   },
   "3dm-electronics/console": {
@@ -4410,7 +4410,7 @@
   },
   "3dm-scifi/locker": {
    "glb": "c0cc52f849",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "at": 0
   },
   "aq-hallow/broom": {
@@ -7055,7 +7055,7 @@
   },
   "emace-village/well": {
    "glb": "b94a47e387",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 0
   },
   "food-pack-2/apple-green-leaf": {
@@ -10305,27 +10305,27 @@
   },
   "fs-town/well-a": {
    "glb": "5b10ff5a77",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 1
   },
   "fs-town/well-base-cobblestone": {
    "glb": "1ed86391fb",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 2
   },
   "fs-town/well-base-dirt": {
    "glb": "058f32fd68",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 3
   },
   "fs-town/well-base-grass": {
    "glb": "07cdc6f703",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 4
   },
   "fs-town/well-inside": {
    "glb": "deb5230935",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 5
   },
   "fs-town/windmill-blades": {
@@ -13570,12 +13570,12 @@
   },
   "kay-builder/well": {
    "glb": "307b5540f5",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 6
   },
   "kay-builder/well-anim": {
    "glb": "58af9f3fed",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 7
   },
   "kay-city/bench": {
@@ -13770,7 +13770,7 @@
   },
   "kay-city/water-tower": {
    "glb": "c4823835e1",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 1
   },
   "kay-dun-1/arrow": {
@@ -17285,7 +17285,7 @@
   },
   "kay-hexagon/well-anim": {
    "glb": "3564293843",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 8
   },
   "kay-hexagon/wheelbarrow": {
@@ -23465,17 +23465,17 @@
   },
   "ken-industrial/tank": {
    "glb": "fd98a6b297",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 2
   },
   "ken-industrial/tank-large": {
    "glb": "d105444921",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 3
   },
   "ken-industrial/water-tower": {
    "glb": "34ae60c2a1",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 4
   },
   "ken-industrial/wind-turbine": {
@@ -26005,12 +26005,12 @@
   },
   "ken-space/machine-barrel": {
    "glb": "ddaee450b6",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 5
   },
   "ken-space/machine-barrel-large": {
    "glb": "2c52002f74",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 6
   },
   "ken-space/machine-generator": {
@@ -28670,7 +28670,7 @@
   },
   "lpa-construction/fuel-tank": {
    "glb": "3e0ca4262c",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 7
   },
   "lpa-construction/gas-tank-a": {
@@ -29015,7 +29015,7 @@
   },
   "lpa-desert/well": {
    "glb": "d93dcbfc17",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 9
   },
   "lpa-home/alarm-clock": {
@@ -30440,7 +30440,7 @@
   },
   "lpa-west/water-tank": {
    "glb": "fffa5e4bd9",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 8
   },
   "lpa-west/welcome-sign": {
@@ -32795,7 +32795,7 @@
   },
   "m3-base/locker": {
    "glb": "c840839ab6",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "at": 1
   },
   "m3-base/log-01": {
@@ -36705,7 +36705,7 @@
   },
   "quat-apocalypse/water-tower": {
    "glb": "d351d4f54a",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 9
   },
   "quat-apocalypse/wheel": {
@@ -37335,7 +37335,7 @@
   },
   "quat-essentials/locker": {
    "glb": "4fd6aab5d9",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "at": 2
   },
   "quat-essentials/mine": {
@@ -38900,12 +38900,12 @@
   },
   "quat-medieval/well": {
    "glb": "1b2e5f9d00",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 10
   },
   "quat-medieval/well-anim": {
    "glb": "6137d49bc4",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 11
   },
   "quat-medieval/window-2": {
@@ -41500,12 +41500,12 @@
   },
   "quat-shoot/water-tank": {
    "glb": "cf184ae0db",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 10
   },
   "quat-shoot/water-tank-floor": {
    "glb": "ded2726318",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 11
   },
   "quat-space/base-large": {
@@ -45585,7 +45585,7 @@
   },
   "sq-rink/locker-bank": {
    "glb": "3fa0362065",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "at": 3
   },
   "sq-rink/rink-barrier-corner": {
@@ -47115,12 +47115,12 @@
   },
   "styloo-school/locker": {
    "glb": "8b81d90ea1",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "at": 4
   },
   "styloo-school/locker-black": {
    "glb": "717c1da4d8",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "at": 5
   },
   "styloo-school/marker-black": {
@@ -49135,7 +49135,7 @@
   },
   "western/water-tower": {
    "glb": "b89eb7d980",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "at": 12
   },
   "wizp-arena/grass-tuft": {
@@ -49685,7 +49685,7 @@
   },
   "wizp-asia/well": {
    "glb": "dcdb2aab63",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "at": 12
   },
   "wizp-fish/boat-oars": {

@@ -28389,7 +28389,7 @@
    "name": "Container",
    "type": "kind",
    "description": "tub, bin",
-   "count": 1279,
+   "count": 1285,
    "color": "#dd9f79"
   },
   {
@@ -28869,6 +28869,13 @@
    "count": 10
   },
   {
+   "id": "container-locker",
+   "name": "Locker",
+   "type": "kind",
+   "description": "locker, locker bank, deposit box",
+   "count": 6
+  },
+  {
    "id": "decor",
    "name": "Decor",
    "type": "kind",
@@ -29021,7 +29028,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1417
+   "count": 1443
   },
   {
    "id": "infra-barrier",
@@ -29581,6 +29588,20 @@
    "count": 6
   },
   {
+   "id": "infra-well",
+   "name": "Well",
+   "type": "kind",
+   "description": "Well: a shaft sunk for water, with its housing.",
+   "count": 13
+  },
+  {
+   "id": "infra-tank",
+   "name": "Tank",
+   "type": "kind",
+   "description": "Standing store for liquid or gas: storage tank, water tower.",
+   "count": 13
+  },
+  {
    "id": "env",
    "name": "Environment",
    "type": "kind",
@@ -29999,7 +30020,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 745
+   "count": 713
   },
   {
    "id": "sweep-gym",
@@ -30212,20 +30233,6 @@
    "count": 4
   },
   {
-   "id": "sweep-well",
-   "name": "Well",
-   "type": "kind",
-   "description": "Well: a shaft sunk for water, with its housing.",
-   "count": 13
-  },
-  {
-   "id": "sweep-tank",
-   "name": "Tank",
-   "type": "kind",
-   "description": "Standing store for liquid or gas: storage tank, water tower.",
-   "count": 13
-  },
-  {
    "id": "sweep-mine",
    "name": "Mine",
    "type": "kind",
@@ -30414,13 +30421,6 @@
    "type": "kind",
    "description": "alarm clock",
    "count": 4
-  },
-  {
-   "id": "sweep-locker",
-   "name": "Locker",
-   "type": "kind",
-   "description": "locker, locker bank, deposit box",
-   "count": 6
   },
   {
    "id": "sweep-rack",
@@ -32397,6 +32397,7 @@
     "container-can-trash",
     "container-pack-food",
     "container-plate",
+    "container-locker",
     "decor-easel",
     "infra-barrier-post",
     "infra-barrier-hedge",
@@ -32418,7 +32419,6 @@
     "sweep-instrument",
     "sweep-instrument-horn",
     "sweep-target-bullseye",
-    "sweep-locker",
     "building-fixed-cabinet",
     "building-fixed-stove",
     "building-loose-rug",
@@ -32471,6 +32471,7 @@
     "infra-road",
     "infra-ladder",
     "infra-ladder-steel",
+    "infra-well",
     "env-terrain-remains-bone-limb",
     "env-terrain-remains-bone-ribcage",
     "env-terrain-remains-bone-skull",
@@ -32482,7 +32483,6 @@
     "env-living-fauna-bird",
     "env-living-fauna-fish",
     "sweep-stove",
-    "sweep-well",
     "building-fixed-stove",
     "building-fixed-door-trap",
     "building-fixed-oven",
@@ -32862,6 +32862,7 @@
   "container-drinkware-tankard",
   "container-dumpster",
   "container-kettle",
+  "container-locker",
   "container-pack-drink",
   "container-pack-food",
   "container-pack-gift",
@@ -32981,6 +32982,7 @@
   "infra-ramp",
   "infra-road",
   "infra-skatepark",
+  "infra-tank",
   "infra-track",
   "infra-trap",
   "infra-turbine",
@@ -32997,6 +32999,7 @@
   "infra-vehicle-water-boat",
   "infra-vehicle-water-boat-rowboat",
   "infra-vehicle-water-ship",
+  "infra-well",
   "resource-consumable-office",
   "resource-currency",
   "resource-food",
@@ -33129,7 +33132,6 @@
   "sweep-kitchen-blender",
   "sweep-kitchen-coffeemaker",
   "sweep-kitchen-toaster",
-  "sweep-locker",
   "sweep-mine",
   "sweep-printer",
   "sweep-rack-weapon",
@@ -33140,13 +33142,11 @@
   "sweep-siege-cannon",
   "sweep-siege-catapult",
   "sweep-stove",
-  "sweep-tank",
   "sweep-target",
   "sweep-target-bullseye",
   "sweep-target-dummy",
   "sweep-toy",
   "sweep-toy-console",
-  "sweep-well",
   "sym"
  ],
  "limits": {
@@ -34533,6 +34533,12 @@
    "longest.max": 0.35,
    "tpu.max": 5000
   },
+  "container-locker": {
+   "high.max": 8,
+   "longest.min": 0.7,
+   "longest.max": 1,
+   "tpu.max": 5000
+  },
   "container-pack-drink": {
    "high.max": 8,
    "longest.min": 0.15,
@@ -35426,6 +35432,12 @@
    "longest.max": 5.5,
    "tpu.max": 5000
   },
+  "infra-tank": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 4.5,
+   "tpu.max": 5000
+  },
   "infra-track": {
    "high.max": 8,
    "longest.min": 0.4,
@@ -35549,6 +35561,12 @@
    "longest.min": 5,
    "longest.max": 7.5,
    "tpu.max": 10000
+  },
+  "infra-well": {
+   "high.max": 8,
+   "longest.min": 0.8,
+   "longest.max": 1.2,
+   "tpu.max": 5000
   },
   "resource": {
    "high.max": 8,
@@ -36464,12 +36482,6 @@
    "longest.max": 0.35,
    "tpu.max": 10000
   },
-  "sweep-locker": {
-   "high.max": 8,
-   "longest.min": 0.7,
-   "longest.max": 1,
-   "tpu.max": 5000
-  },
   "sweep-mine": {
    "high.max": 8,
    "longest.min": 2.5,
@@ -36535,12 +36547,6 @@
    "longest.max": 0.7,
    "tpu.max": 10000
   },
-  "sweep-tank": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 4.5,
-   "tpu.max": 5000
-  },
   "sweep-target": {
    "high.max": 8,
    "longest.min": 0.9,
@@ -36570,12 +36576,6 @@
    "longest.min": 0.15,
    "longest.max": 0.45,
    "tpu.max": 10000
-  },
-  "sweep-well": {
-   "high.max": 8,
-   "longest.min": 0.8,
-   "longest.max": 1.2,
-   "tpu.max": 5000
   },
   "sweep-worklight": {
    "high.max": 8,
@@ -37117,6 +37117,12 @@
    "longest.max": 0.8,
    "tpu.max": 5000
   },
+  "container-locker scale-small": {
+   "high.max": 8,
+   "longest.min": 0.35,
+   "longest.max": 0.5,
+   "tpu.max": 5000
+  },
   "decor-banner scale-big": {
    "high.max": 8,
    "longest.min": 1,
@@ -37457,6 +37463,12 @@
    "longest.max": 2.75,
    "tpu.max": 5000
   },
+  "infra-well scale-big": {
+   "high.max": 8,
+   "longest.min": 1.6,
+   "longest.max": 2.4,
+   "tpu.max": 5000
+  },
   "env-terrain-remains-bone-limb scale-big": {
    "high.max": 8,
    "longest.min": 0.225,
@@ -37649,23 +37661,11 @@
    "longest.max": 0.35,
    "tpu.max": 5000
   },
-  "sweep-well scale-big": {
-   "high.max": 8,
-   "longest.min": 1.6,
-   "longest.max": 2.4,
-   "tpu.max": 5000
-  },
   "sweep-target-bullseye scale-small": {
    "high.max": 8,
    "longest.min": 0.15,
    "longest.max": 0.45,
    "tpu.max": 10000
-  },
-  "sweep-locker scale-small": {
-   "high.max": 8,
-   "longest.min": 0.35,
-   "longest.max": 0.5,
-   "tpu.max": 5000
   },
   "building-fixed-cabinet scale-small": {
    "high.max": 8,
@@ -37934,7 +37934,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.38,
+   "thickRel": 1.36,
    "lint": [
     {
      "level": "warning",
@@ -38124,7 +38124,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.43,
+   "thickRel": 1.44,
    "lint": [
     {
      "level": "error",
@@ -38239,7 +38239,7 @@
    "collection": "3dm",
    "name": "water-tower",
    "hash": "9eb54aeb92",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "m",
    "wdh": [
     0.528,
@@ -40669,12 +40669,12 @@
     "plastic",
     "special-emissive"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     },
     {
      "level": "warning",
@@ -40730,7 +40730,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.31,
+   "thickRel": 0.3,
    "lint": [
     {
      "level": "error",
@@ -40839,7 +40839,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.81,
+   "thickRel": 1.83,
    "lint": [
     {
      "level": "warning",
@@ -41027,7 +41027,7 @@
     "3dm",
     "metal-steel"
    ],
-   "thickRel": 1.78,
+   "thickRel": 1.8,
    "lint": [
     {
      "level": "warning",
@@ -41923,7 +41923,7 @@
    "collection": "3dm",
    "name": "locker",
    "hash": "c0cc52f849",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "size": "m",
    "wdh": [
     0.325,
@@ -41961,7 +41961,7 @@
     "metal-steel",
     "space"
    ],
-   "thickRel": 1.1
+   "thickRel": 0.82
   },
   {
    "kit": "aq-hallow",
@@ -49717,7 +49717,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 2.54,
+   "thickRel": 2.55,
    "lint": [
     {
      "level": "error",
@@ -49779,7 +49779,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.73,
+   "thickRel": 1.74,
    "lint": [
     {
      "level": "error",
@@ -53598,7 +53598,7 @@
     "mab",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.65,
+   "thickRel": 0.64,
    "lint": [
     {
      "level": "warning",
@@ -53965,7 +53965,7 @@
     "scale-big",
     "wood-dark"
    ],
-   "thickRel": 1.64,
+   "thickRel": 1.63,
    "lint": [
     {
      "level": "warning",
@@ -54603,7 +54603,7 @@
     "mab",
     "metal-steel"
    ],
-   "thickRel": 1.74,
+   "thickRel": 1.72,
    "lint": [
     {
      "level": "warning",
@@ -56147,7 +56147,7 @@
     "metal-iron-mid",
     "mounted"
    ],
-   "thickRel": 0.55,
+   "thickRel": 0.54,
    "lint": [
     {
      "level": "warning",
@@ -60347,7 +60347,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.3,
+   "thickRel": 1.31,
    "lint": [
     {
      "level": "error",
@@ -66263,7 +66263,7 @@
    "collection": "emace",
    "name": "well",
    "hash": "b94a47e387",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "m",
    "wdh": [
     1.02,
@@ -95255,7 +95255,7 @@
    "collection": "fs-modular",
    "name": "well-a",
    "hash": "5b10ff5a77",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "m",
    "wdh": [
     0.578,
@@ -95323,7 +95323,7 @@
    "collection": "fs-modular",
    "name": "well-base-cobblestone",
    "hash": "1ed86391fb",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "m",
    "wdh": [
     0.53,
@@ -95366,7 +95366,7 @@
    "collection": "fs-modular",
    "name": "well-base-dirt",
    "hash": "058f32fd68",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "m",
    "wdh": [
     0.53,
@@ -95409,7 +95409,7 @@
    "collection": "fs-modular",
    "name": "well-base-grass",
    "hash": "07cdc6f703",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "m",
    "wdh": [
     0.53,
@@ -95450,7 +95450,7 @@
    "collection": "fs-modular",
    "name": "well-inside",
    "hash": "deb5230935",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "m",
    "wdh": [
     0.352,
@@ -96494,7 +96494,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.99
   },
   {
    "kit": "household",
@@ -98109,7 +98109,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.8,
+   "thickRel": 0.81,
    "lint": [
     {
      "level": "warning",
@@ -99060,7 +99060,7 @@
     "metal-iron-dark",
     "metal-steel"
    ],
-   "thickRel": 1.46,
+   "thickRel": 1.45,
    "lint": [
     {
      "level": "warning",
@@ -102321,12 +102321,12 @@
     "metal-iron-dark",
     "metal-steel"
    ],
-   "thickRel": 0.34,
+   "thickRel": 0.33,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.34 wants min 0.5"
+     "text": "I01 thickRel 0.33 wants min 0.5"
     },
     {
      "level": "warning",
@@ -121626,7 +121626,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 1.37
+   "thickRel": 1.36
   },
   {
    "kit": "jb-kitchen",
@@ -122033,7 +122033,7 @@
     "wood-dark"
    ],
    "variant": "kay-skeleton/arrow",
-   "thickRel": 2.14,
+   "thickRel": 2.15,
    "lint": [
     {
      "level": "warning",
@@ -122148,7 +122148,7 @@
     "wood-dark"
    ],
    "variant": "kay-skeleton/arrow",
-   "thickRel": 1.86,
+   "thickRel": 1.88,
    "lint": [
     {
      "level": "warning",
@@ -126553,7 +126553,7 @@
    "collection": "kay-strategy",
    "name": "well-anim",
    "hash": "58af9f3fed",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "l",
    "wdh": [
     1.642,
@@ -126622,7 +126622,7 @@
    "collection": "kay-strategy",
    "name": "well",
    "hash": "307b5540f5",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "l",
    "wdh": [
     1.642,
@@ -128227,7 +128227,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.44
+   "thickRel": 1.43
   },
   {
    "kit": "kay-city",
@@ -128806,7 +128806,7 @@
    "kit": "kay-city",
    "name": "water-tower",
    "hash": "c4823835e1",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "m",
    "wdh": [
     0.947,
@@ -128890,7 +128890,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.44,
+   "thickRel": 1.45,
    "lint": [
     {
      "level": "warning",
@@ -135835,7 +135835,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.79
   },
   {
    "kit": "kay-dun-2",
@@ -159181,7 +159181,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.28
   },
   {
    "kit": "kay-hexagon",
@@ -161016,7 +161016,7 @@
    "collection": "kay-strategy",
    "name": "well-anim",
    "hash": "3564293843",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "m",
    "wdh": [
     1.082,
@@ -161342,7 +161342,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.89
+   "thickRel": 1.9
   },
   {
    "kit": "kay-holiday",
@@ -161845,7 +161845,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.89
   },
   {
    "kit": "kay-holiday",
@@ -163839,7 +163839,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.89,
+   "thickRel": 1.91,
    "lint": [
     {
      "level": "error",
@@ -168058,7 +168058,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1.78
+   "thickRel": 1.79
   },
   {
    "kit": "kay-platformer",
@@ -168243,7 +168243,7 @@
    ],
    "variant": "kay-platformer/ball",
    "recolourOf": "kay-platformer/ball",
-   "thickRel": 1.89
+   "thickRel": 1.9
   },
   {
    "kit": "kay-platformer",
@@ -168289,7 +168289,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/ball",
-   "thickRel": 1.89
+   "thickRel": 1.9
   },
   {
    "kit": "kay-platformer",
@@ -175220,7 +175220,7 @@
     "wood-dark"
    ],
    "variant": "kay-skeleton/arrow",
-   "thickRel": 0.59,
+   "thickRel": 0.6,
    "lint": [
     {
      "level": "warning",
@@ -175329,7 +175329,7 @@
     "wood-dark"
    ],
    "variant": "kay-skeleton/arrow",
-   "thickRel": 1.14,
+   "thickRel": 1.15,
    "lint": [
     {
      "level": "warning",
@@ -175385,7 +175385,7 @@
     "wood-dark"
    ],
    "variant": "kay-skeleton/arrow",
-   "thickRel": 1.87,
+   "thickRel": 1.88,
    "lint": [
     {
      "level": "warning",
@@ -182284,7 +182284,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 1.47
+   "thickRel": 1.48
   },
   {
    "kit": "kay-tools",
@@ -182573,7 +182573,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.16,
+   "thickRel": 1.17,
    "lint": [
     {
      "level": "error",
@@ -182738,7 +182738,7 @@
    "anim": [
     "spin"
    ],
-   "thickRel": 0.8,
+   "thickRel": 0.81,
    "lint": [
     {
      "level": "warning",
@@ -184435,7 +184435,7 @@
     "wood-dark"
    ],
    "variant": "kay-weapons/arrow-a",
-   "thickRel": 2.18,
+   "thickRel": 2.19,
    "lint": [
     {
      "level": "warning",
@@ -184494,7 +184494,7 @@
     "wood-dark"
    ],
    "variant": "kay-weapons/arrow-a",
-   "thickRel": 2.25,
+   "thickRel": 2.27,
    "lint": [
     {
      "level": "error",
@@ -198826,7 +198826,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-connection-pipe",
-   "thickRel": 0.74
+   "thickRel": 0.75
   },
   {
    "kit": "ken-factory",
@@ -198873,7 +198873,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine",
-   "thickRel": 1.16
+   "thickRel": 1.17
   },
   {
    "kit": "ken-factory",
@@ -198923,7 +198923,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-window",
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "ken-factory",
@@ -198973,7 +198973,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine-window",
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "ken-factory",
@@ -199020,7 +199020,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine",
-   "thickRel": 0.92
+   "thickRel": 0.93
   },
   {
    "kit": "ken-factory",
@@ -205033,7 +205033,7 @@
     "scale-big",
     "wood-dark"
    ],
-   "thickRel": 1.69
+   "thickRel": 1.68
   },
   {
    "kit": "ken-food",
@@ -220314,7 +220314,7 @@
    "collection": "ken-city",
    "name": "tank-large",
    "hash": "d105444921",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "l",
    "wdh": [
     3.319,
@@ -220357,7 +220357,7 @@
    "collection": "ken-city",
    "name": "tank",
    "hash": "fd98a6b297",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "l",
    "wdh": [
     1.866,
@@ -220399,7 +220399,7 @@
    "collection": "ken-city",
    "name": "water-tower",
    "hash": "34ae60c2a1",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "l",
    "wdh": [
     1.781,
@@ -234646,7 +234646,7 @@
    ],
    "variant": "ken-racing/banner-tower-red",
    "recolourOf": "ken-racing/banner-tower-red",
-   "thickRel": 0.88,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "error",
@@ -234702,7 +234702,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/banner-tower-red",
-   "thickRel": 0.88,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "warning",
@@ -235440,7 +235440,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.38,
+   "thickRel": 1.39,
    "lint": [
     {
      "level": "warning",
@@ -235497,7 +235497,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 0.94
+   "thickRel": 0.95
   },
   {
    "kit": "ken-racing",
@@ -235547,7 +235547,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.29
+   "thickRel": 1.3
   },
   {
    "kit": "ken-racing",
@@ -235641,7 +235641,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.38
+   "thickRel": 1.39
   },
   {
    "kit": "ken-racing",
@@ -237560,7 +237560,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.31
+   "thickRel": 1.3
   },
   {
    "kit": "ken-roads",
@@ -237613,7 +237613,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 0.88
+   "thickRel": 0.89
   },
   {
    "kit": "ken-roads",
@@ -237664,7 +237664,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 0.55
+   "thickRel": 0.56
   },
   {
    "kit": "ken-roads",
@@ -237811,7 +237811,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.53
+   "thickRel": 0.54
   },
   {
    "kit": "ken-roads",
@@ -243904,7 +243904,7 @@
    "kit": "ken-space",
    "name": "machine-barrel-large",
    "hash": "2c52002f74",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "m",
    "wdh": [
     1.059,
@@ -243953,7 +243953,7 @@
    "kit": "ken-space",
    "name": "machine-barrel",
    "hash": "ddaee450b6",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "m",
    "wdh": [
     0.908,
@@ -244043,7 +244043,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.21
+   "thickRel": 1.22
   },
   {
    "kit": "ken-space",
@@ -244096,7 +244096,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.41
+   "thickRel": 1.42
   },
   {
    "kit": "ken-space",
@@ -248795,7 +248795,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.39
+   "thickRel": 1.4
   },
   {
    "kit": "ken-station",
@@ -269049,7 +269049,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.58,
+   "thickRel": 0.57,
    "lint": [
     {
      "level": "error",
@@ -269659,7 +269659,7 @@
    "kit": "lpa-construction",
    "name": "fuel-tank",
    "hash": "3e0ca4262c",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "m",
    "wdh": [
     0.66,
@@ -271027,7 +271027,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.72
+   "thickRel": 0.71
   },
   {
    "kit": "lpa-construction",
@@ -271557,7 +271557,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.66
   },
   {
    "kit": "lpa-construction",
@@ -271649,7 +271649,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/work-light-a",
-   "thickRel": 0.58
+   "thickRel": 0.59
   },
   {
    "kit": "lpa-desert",
@@ -272898,7 +272898,7 @@
    "kit": "lpa-desert",
    "name": "well",
    "hash": "d93dcbfc17",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "m",
    "wdh": [
     1.144,
@@ -274956,7 +274956,7 @@
     "lpa",
     "wood-mid"
    ],
-   "thickRel": 1.26
+   "thickRel": 1.27
   },
   {
    "kit": "lpa-home",
@@ -275744,7 +275744,7 @@
     "metal-steel"
    ],
    "variant": "lpa-home/safe-a",
-   "thickRel": 1.52,
+   "thickRel": 1.51,
    "lint": [
     {
      "level": "warning",
@@ -275795,7 +275795,7 @@
     "metal-steel"
    ],
    "variant": "lpa-home/safe-a",
-   "thickRel": 1.4,
+   "thickRel": 1.38,
    "lint": [
     {
      "level": "warning",
@@ -277207,7 +277207,7 @@
     "wood-dark"
    ],
    "variant": "lpa-tools/stone-arrow",
-   "thickRel": 3,
+   "thickRel": 3.02,
    "lint": [
     {
      "level": "warning",
@@ -277698,7 +277698,7 @@
     "wood-mid"
    ],
    "variant": "lpa-tools/stone-arrow",
-   "thickRel": 3.34,
+   "thickRel": 3.36,
    "lint": [
     {
      "level": "warning",
@@ -278120,7 +278120,7 @@
     "textile-cloth-light",
     "wood-mid"
    ],
-   "thickRel": 2,
+   "thickRel": 2.01,
    "lint": [
     {
      "level": "error",
@@ -285601,7 +285601,7 @@
     "wood-mid"
    ],
    "variant": "lpa-west/trough-b",
-   "thickRel": 1.63
+   "thickRel": 1.61
   },
   {
    "kit": "lpa-west",
@@ -285642,7 +285642,7 @@
     "wood-mid"
    ],
    "variant": "lpa-west/trough-b",
-   "thickRel": 0.94
+   "thickRel": 0.93
   },
   {
    "kit": "lpa-west",
@@ -286093,7 +286093,7 @@
    "kit": "lpa-west",
    "name": "water-tank",
    "hash": "fffa5e4bd9",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "m",
    "wdh": [
     0.735,
@@ -286300,7 +286300,7 @@
     "metal-iron-dark",
     "tba"
    ],
-   "thickRel": 1.74
+   "thickRel": 1.73
   },
   {
    "kit": "lpa-west",
@@ -287197,7 +287197,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 1.29
+   "thickRel": 1.3
   },
   {
    "kit": "m3-base",
@@ -291075,7 +291075,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 1.79
+   "thickRel": 1.8
   },
   {
    "kit": "m3-base",
@@ -294438,7 +294438,7 @@
     "metal-iron-dark"
    ],
    "variant": "m3-base/cycle-mid-stand",
-   "thickRel": 0.46
+   "thickRel": 0.47
   },
   {
    "kit": "m3-base",
@@ -295495,7 +295495,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.56
+   "thickRel": 1.57
   },
   {
    "kit": "m3-base",
@@ -306942,7 +306942,7 @@
    "kit": "m3-base",
    "name": "locker",
    "hash": "c840839ab6",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "size": "m",
    "wdh": [
     0.263,
@@ -306975,7 +306975,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 2.46,
+   "thickRel": 1.84,
    "lint": [
     {
      "level": "warning",
@@ -311282,7 +311282,7 @@
     "m3",
     "paper-cardboard"
    ],
-   "thickRel": 0.38,
+   "thickRel": 0.37,
    "lint": [
     {
      "level": "warning",
@@ -316634,7 +316634,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 1.37,
+   "thickRel": 1.35,
    "lint": [
     {
      "level": "warning",
@@ -318014,12 +318014,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.34,
+   "thickRel": 0.33,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.34 wants min 0.5"
+     "text": "I01 thickRel 0.33 wants min 0.5"
     },
     {
      "level": "warning",
@@ -319127,7 +319127,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.4
+   "thickRel": 1.41
   },
   {
    "kit": "m3-base",
@@ -323525,7 +323525,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.9
+   "thickRel": 1.91
   },
   {
    "kit": "m3-base",
@@ -328915,7 +328915,7 @@
     "wood-dark"
    ],
    "variant": "medieval-forge/grinder-anim",
-   "thickRel": 0.88,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "warning",
@@ -338675,7 +338675,7 @@
     "metal-iron-mid",
     "wood-light"
    ],
-   "thickRel": 0.37,
+   "thickRel": 0.36,
    "lint": [
     {
      "level": "warning",
@@ -342062,7 +342062,7 @@
    "kit": "quat-apocalypse",
    "name": "water-tower",
    "hash": "d351d4f54a",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "l",
    "wdh": [
     1.02,
@@ -342468,7 +342468,7 @@
     "storeys-4",
     "style-modern"
    ],
-   "thickRel": 1.31,
+   "thickRel": 1.32,
    "lint": [
     {
      "level": "error",
@@ -344317,7 +344317,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 0.75,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "warning",
@@ -344492,7 +344492,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/platform",
-   "thickRel": 0.7,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "warning",
@@ -348373,7 +348373,7 @@
    "kit": "quat-essentials",
    "name": "locker",
    "hash": "4fd6aab5d9",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "size": "m",
    "wdh": [
     0.481,
@@ -348408,7 +348408,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.67
+   "thickRel": 1.25
   },
   {
    "kit": "quat-essentials",
@@ -363167,7 +363167,7 @@
    "collection": "quat-medieval",
    "name": "well-anim",
    "hash": "6137d49bc4",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "m",
    "wdh": [
     0.75,
@@ -363230,7 +363230,7 @@
    "collection": "quat-medieval",
    "name": "well",
    "hash": "1b2e5f9d00",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "m",
    "wdh": [
     0.75,
@@ -364541,7 +364541,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.22
   },
   {
    "kit": "quat-megakit",
@@ -372487,7 +372487,7 @@
     "wood-mid"
    ],
    "variant": "quat-props/anvil",
-   "thickRel": 1.34
+   "thickRel": 1.35
   },
   {
    "kit": "quat-props",
@@ -372527,7 +372527,7 @@
     "qua"
    ],
    "variant": "quat-props/anvil",
-   "thickRel": 1.19
+   "thickRel": 1.2
   },
   {
    "kit": "quat-props",
@@ -376362,7 +376362,7 @@
     "wood-dark"
    ],
    "variant": "quat-rpg/arrow",
-   "thickRel": 2.37,
+   "thickRel": 2.39,
    "lint": [
     {
      "level": "error",
@@ -376421,7 +376421,7 @@
     "wood-dark"
    ],
    "variant": "quat-rpg/arrow",
-   "thickRel": 2.37,
+   "thickRel": 2.39,
    "lint": [
     {
      "level": "error",
@@ -377724,7 +377724,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.42,
+   "thickRel": 1.43,
    "lint": [
     {
      "level": "error",
@@ -385386,7 +385386,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.18
   },
   {
    "kit": "quat-shoot",
@@ -387337,7 +387337,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.77,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "warning",
@@ -387523,7 +387523,7 @@
    "kit": "quat-shoot",
    "name": "water-tank-floor",
    "hash": "ded2726318",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "l",
    "wdh": [
     0.641,
@@ -387569,7 +387569,7 @@
    "kit": "quat-shoot",
    "name": "water-tank",
    "hash": "cf184ae0db",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "m",
    "wdh": [
     0.59,
@@ -390724,7 +390724,7 @@
     "hop-settle"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.64,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "error",
@@ -390779,7 +390779,7 @@
     "qua"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.64,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "error",
@@ -399220,7 +399220,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.23,
+   "thickRel": 1.24,
    "lint": [
     {
      "level": "warning",
@@ -407638,7 +407638,7 @@
     "rgp"
    ],
    "variant": "rgp-medieval/anvil",
-   "thickRel": 1.19
+   "thickRel": 1.2
   },
   {
    "kit": "rgp-medieval",
@@ -407828,7 +407828,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 2.32,
+   "thickRel": 2.33,
    "lint": [
     {
      "level": "error",
@@ -415214,7 +415214,7 @@
     "special-organic",
     "wood-dark"
    ],
-   "thickRel": 1.23,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "warning",
@@ -415981,7 +415981,7 @@
     "rgp"
    ],
    "variant": "rgp-medieval/anvil",
-   "thickRel": 1.22
+   "thickRel": 1.23
   },
   {
    "kit": "rgp-props",
@@ -416194,7 +416194,7 @@
     "sailing",
     "wood-dark"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.78
   },
   {
    "kit": "rgp-props",
@@ -417189,7 +417189,7 @@
     "wood-light"
    ],
    "variant": "rgp-props/trough-1-a",
-   "thickRel": 0.96,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -417246,7 +417246,7 @@
     "wood-light"
    ],
    "variant": "rgp-props/trough-1-a",
-   "thickRel": 1.43,
+   "thickRel": 1.42,
    "lint": [
     {
      "level": "warning",
@@ -418136,7 +418136,7 @@
     "wood-dark"
    ],
    "variant": "rgp-weapons/arrow-a",
-   "thickRel": 1.64,
+   "thickRel": 1.65,
    "lint": [
     {
      "level": "error",
@@ -418196,7 +418196,7 @@
     "wood-dark"
    ],
    "variant": "rgp-weapons/arrow-a",
-   "thickRel": 1.64,
+   "thickRel": 1.65,
    "lint": [
     {
      "level": "error",
@@ -424014,7 +424014,7 @@
     "tba"
    ],
    "variant": "sq-carwash/brush-arch",
-   "thickRel": 0.6,
+   "thickRel": 0.59,
    "lint": [
     {
      "level": "warning",
@@ -424822,7 +424822,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 1.93,
+   "thickRel": 1.95,
    "lint": [
     {
      "level": "error",
@@ -425031,7 +425031,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.49,
+   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -425806,7 +425806,7 @@
     "metal-iron-dark",
     "sq"
    ],
-   "thickRel": 0.47,
+   "thickRel": 0.46,
    "lint": [
     {
      "level": "warning",
@@ -427463,7 +427463,7 @@
    "collection": "sq-props",
    "name": "locker-bank",
    "hash": "3fa0362065",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "size": "m",
    "wdh": [
     0.717,
@@ -427505,7 +427505,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.42
+   "thickRel": 1.06
   },
   {
    "kit": "sq-rink",
@@ -430939,7 +430939,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.84,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "error",
@@ -434841,7 +434841,7 @@
     "metal-steel",
     "sty"
    ],
-   "thickRel": 1.52,
+   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -440759,7 +440759,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.07,
+   "thickRel": 1.08,
    "lint": [
     {
      "level": "warning",
@@ -441356,7 +441356,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 1.94
+   "thickRel": 1.95
   },
   {
    "kit": "styloo-school",
@@ -441911,7 +441911,7 @@
    "kit": "styloo-school",
    "name": "locker-black",
    "hash": "717c1da4d8",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "size": "m",
    "wdh": [
     0.508,
@@ -441947,7 +441947,7 @@
     "sty"
    ],
    "variant": "styloo-school/locker",
-   "thickRel": 2.03,
+   "thickRel": 1.52,
    "mark": [
     "centered"
    ]
@@ -441956,7 +441956,7 @@
    "kit": "styloo-school",
    "name": "locker",
    "hash": "8b81d90ea1",
-   "kind": "sweep-locker",
+   "kind": "container-locker",
    "size": "m",
    "wdh": [
     0.508,
@@ -441994,7 +441994,7 @@
     "sty"
    ],
    "variant": "styloo-school/locker",
-   "thickRel": 2.03,
+   "thickRel": 1.52,
    "mark": [
     "centered"
    ]
@@ -442179,7 +442179,7 @@
     "sty",
     "tba"
    ],
-   "thickRel": 0.99,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -443653,7 +443653,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.31
+   "thickRel": 1.32
   },
   {
    "kit": "styloo-school",
@@ -443700,7 +443700,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.35,
+   "thickRel": 1.36,
    "lint": [
     {
      "level": "warning",
@@ -447524,7 +447524,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.41
+   "thickRel": 1.42
   },
   {
    "kit": "taalei-kit",
@@ -447834,7 +447834,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.11,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "warning",
@@ -449811,7 +449811,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.64,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "warning",
@@ -451170,7 +451170,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/phone-booth",
-   "thickRel": 0.93,
+   "thickRel": 0.94,
    "lint": [
     {
      "level": "warning",
@@ -451232,7 +451232,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/phone-booth",
-   "thickRel": 2.13,
+   "thickRel": 2.14,
    "lint": [
     {
      "level": "error",
@@ -451298,7 +451298,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/phone-booth",
-   "thickRel": 2.05,
+   "thickRel": 2.06,
    "lint": [
     {
      "level": "warning",
@@ -452300,7 +452300,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.12,
+   "thickRel": 1.13,
    "lint": [
     {
      "level": "warning",
@@ -452353,7 +452353,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.12,
+   "thickRel": 1.13,
    "lint": [
     {
      "level": "warning",
@@ -452407,7 +452407,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.14,
+   "thickRel": 1.15,
    "lint": [
     {
      "level": "error",
@@ -455877,7 +455877,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 0.99,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -455933,7 +455933,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 1.07,
+   "thickRel": 1.08,
    "lint": [
     {
      "level": "warning",
@@ -463516,7 +463516,7 @@
    "kit": "western",
    "name": "water-tower",
    "hash": "b89eb7d980",
-   "kind": "sweep-tank",
+   "kind": "infra-tank",
    "size": "l",
    "wdh": [
     0.637,
@@ -468647,7 +468647,7 @@
    "collection": "wizp-eastern",
    "name": "well",
    "hash": "dcdb2aab63",
-   "kind": "sweep-well",
+   "kind": "infra-well",
    "size": "m",
    "wdh": [
     0.799,
@@ -473630,7 +473630,7 @@
      }
     }
    ],
-   "thickRel": 0.94,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "error",
@@ -477118,7 +477118,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 3.26,
+   "thickRel": 3.28,
    "lint": [
     {
      "level": "error",
