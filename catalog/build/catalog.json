@@ -29063,7 +29063,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1458
+   "count": 1459
   },
   {
    "id": "infra-barrier",
@@ -29577,7 +29577,7 @@
    "name": "Tunnel",
    "type": "kind",
    "description": "Enclosed passage piece: corridor, tunnel.",
-   "count": 18
+   "count": 19
   },
   {
    "id": "infra-puzzle",
@@ -30062,7 +30062,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 684
+   "count": 683
   },
   {
    "id": "sweep-gym",
@@ -30442,13 +30442,6 @@
    "type": "kind",
    "description": "Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
    "count": 5
-  },
-  {
-   "id": "sweep-mineshaft",
-   "name": "Mine shaft",
-   "type": "kind",
-   "description": "Mine entrance cut into rock, with its portal frame and the rails, carts and crates around it.",
-   "count": 1
   },
   {
    "id": "sweep-shopdisplay",
@@ -31380,7 +31373,7 @@
    "name": "Modern",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
-   "count": 1995
+   "count": 1996
   },
   {
    "id": "storeys-0-5",
@@ -33146,7 +33139,6 @@
   "sweep-kitchen-blender",
   "sweep-kitchen-coffeemaker",
   "sweep-kitchen-toaster",
-  "sweep-mineshaft",
   "sweep-printer",
   "sweep-screen",
   "sweep-screen-monitor",
@@ -36514,12 +36506,6 @@
    "longest.min": 0.2,
    "longest.max": 0.35,
    "tpu.max": 10000
-  },
-  "sweep-mineshaft": {
-   "high.max": 8,
-   "longest.min": 2.5,
-   "longest.max": 4,
-   "tpu.max": 5000
   },
   "sweep-printer": {
    "high.max": 8,
@@ -86432,7 +86418,7 @@
    "collection": "fs-modular",
    "name": "cave-prop-entrance",
    "hash": "da3180ef05",
-   "kind": "sweep-mineshaft",
+   "kind": "infra-tunnel",
    "size": "m",
    "wdh": [
     1.28,
@@ -86464,6 +86450,7 @@
    "tags": [
     "comp",
     "fs",
+    "modern",
     "wood-light"
    ]
   },
