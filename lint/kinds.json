@@ -1560,6 +1560,17 @@
          "id": "resource-consumable-office-writing"
         }
        ]
+      },
+      {
+       "id": "resource-consumable-ammo",
+       "longest.min": 0.05,
+       "longest.max": 0.45,
+       "scale": {
+        "big": {
+         "longest.min": 0.4,
+         "longest.max": 1
+        }
+       }
       }
      ]
     }
@@ -2253,6 +2264,17 @@
      "band.ceramic": [
       "ivory"
      ]
+    },
+    {
+     "id": "container-block",
+     "longest.min": 0.25,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "terracotta",
+      "sienna"
+     ],
+     "tpu.max": 5000
     }
    ]
   },
@@ -2691,138 +2713,6 @@
      ]
     },
     {
-     "id": "infra-vehicle",
-     "defaults": {
-      "high.max": 30
-     },
-     "band.wood-mid": [
-      "camel",
-      "chestnut"
-     ],
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "infra-vehicle-water",
-       "longest.min": 1.4,
-       "longest.max": 2.5,
-       "children": [
-        {
-         "id": "infra-vehicle-water-ship",
-         "longest.min": 5,
-         "longest.max": 7.5,
-         "scale": {
-          "big": {
-           "longest.min": 9,
-           "longest.max": 24.5
-          }
-         }
-        },
-        {
-         "id": "infra-vehicle-water-boat",
-         "longest.min": 1.6,
-         "longest.max": 4,
-         "children": [
-          {
-           "id": "infra-vehicle-water-boat-rowboat",
-           "longest.min": 0.9,
-           "longest.max": 2.5
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "infra-vehicle-air",
-       "longest.min": 4,
-       "longest.max": 6,
-       "thin.min": 0.005,
-       "children": [
-        {
-         "id": "infra-vehicle-air-plane",
-         "longest.min": 1.2,
-         "longest.max": 3.5
-        },
-        {
-         "id": "infra-vehicle-air-space",
-         "longest.min": 1.6,
-         "longest.max": 6
-        }
-       ]
-      },
-      {
-       "id": "infra-vehicle-land",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
-       "children": [
-        {
-         "id": "infra-vehicle-land-wheelchair",
-         "high.min": 0.5,
-         "high.max": 0.7
-        },
-        {
-         "id": "infra-vehicle-land-handcart",
-         "longest.min": 0.5,
-         "longest.max": 0.95
-        },
-        {
-         "id": "infra-vehicle-land-cart",
-         "longest.min": 0.9,
-         "longest.max": 1.4,
-         "scale": {
-          "big": 2
-         },
-         "bands.max": 6
-        },
-        {
-         "id": "infra-vehicle-land-steamtrain",
-         "high.min": 0.7,
-         "high.max": 1.2,
-         "band": [
-          "nickel",
-          "slate"
-         ]
-        },
-        {
-         "id": "infra-vehicle-land-wagon",
-         "longest.min": 0.9,
-         "longest.max": 1.4,
-         "scale": {
-          "big": {
-           "longest.min": 1.4,
-           "longest.max": 2.5
-          }
-         },
-         "bands.max": 6
-        },
-        {
-         "id": "infra-vehicle-land-car",
-         "longest.min": 1,
-         "longest.max": 1.4,
-         "scale": {
-          "big": 1.6
-         },
-         "bands.max": 7
-        },
-        {
-         "id": "infra-vehicle-land-truck",
-         "longest.min": 1.2,
-         "longest.max": 3,
-         "bands.max": 7
-        },
-        {
-         "id": "infra-vehicle-land-train",
-         "high.min": 0.8,
-         "high.max": 1.4,
-         "band": [
-          "nickel",
-          "slate"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "infra-marker",
      "children": [
       {
@@ -3205,6 +3095,9 @@
      "band.ceramic": [
       "sienna"
      ]
+    },
+    {
+     "id": "infra-execution"
     }
    ]
   },
@@ -3818,17 +3711,6 @@
      "tpu.max": 10000
     },
     {
-     "id": "sweep-block",
-     "longest.min": 0.25,
-     "longest.max": 0.4,
-     "thin.min": 0.005,
-     "band.ceramic": [
-      "terracotta",
-      "sienna"
-     ],
-     "tpu.max": 5000
-    },
-    {
      "id": "sweep-canopy",
      "longest.min": 0.8,
      "longest.max": 1.2,
@@ -3944,13 +3826,7 @@
      "id": "sweep-explosive"
     },
     {
-     "id": "sweep-ammo"
-    },
-    {
      "id": "sweep-camera"
-    },
-    {
-     "id": "sweep-execution"
     },
     {
      "id": "sweep-sport",
@@ -4934,6 +4810,138 @@
         "big": 2
        },
        "tpu.max": 5000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vehicle",
+   "defaults": {
+    "high.max": 30
+   },
+   "band.wood-mid": [
+    "camel",
+    "chestnut"
+   ],
+   "tpu.max": 10000,
+   "children": [
+    {
+     "id": "vehicle-water",
+     "longest.min": 1.4,
+     "longest.max": 2.5,
+     "children": [
+      {
+       "id": "vehicle-water-ship",
+       "longest.min": 5,
+       "longest.max": 7.5,
+       "scale": {
+        "big": {
+         "longest.min": 9,
+         "longest.max": 24.5
+        }
+       }
+      },
+      {
+       "id": "vehicle-water-boat",
+       "longest.min": 1.6,
+       "longest.max": 4,
+       "children": [
+        {
+         "id": "vehicle-water-boat-rowboat",
+         "longest.min": 0.9,
+         "longest.max": 2.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vehicle-air",
+     "longest.min": 4,
+     "longest.max": 6,
+     "thin.min": 0.005,
+     "children": [
+      {
+       "id": "vehicle-air-plane",
+       "longest.min": 1.2,
+       "longest.max": 3.5
+      },
+      {
+       "id": "vehicle-air-space",
+       "longest.min": 1.6,
+       "longest.max": 6
+      }
+     ]
+    },
+    {
+     "id": "vehicle-land",
+     "longest.min": 0.45,
+     "longest.max": 0.7,
+     "children": [
+      {
+       "id": "vehicle-land-wheelchair",
+       "high.min": 0.5,
+       "high.max": 0.7
+      },
+      {
+       "id": "vehicle-land-handcart",
+       "longest.min": 0.5,
+       "longest.max": 0.95
+      },
+      {
+       "id": "vehicle-land-cart",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "scale": {
+        "big": 2
+       },
+       "bands.max": 6
+      },
+      {
+       "id": "vehicle-land-steamtrain",
+       "high.min": 0.7,
+       "high.max": 1.2,
+       "band": [
+        "nickel",
+        "slate"
+       ]
+      },
+      {
+       "id": "vehicle-land-wagon",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "scale": {
+        "big": {
+         "longest.min": 1.4,
+         "longest.max": 2.5
+        }
+       },
+       "bands.max": 6
+      },
+      {
+       "id": "vehicle-land-car",
+       "longest.min": 1,
+       "longest.max": 1.4,
+       "scale": {
+        "big": 1.6
+       },
+       "bands.max": 7
+      },
+      {
+       "id": "vehicle-land-truck",
+       "longest.min": 1.2,
+       "longest.max": 3,
+       "bands.max": 7
+      },
+      {
+       "id": "vehicle-land-train",
+       "high.min": 0.8,
+       "high.max": 1.4,
+       "band": [
+        "nickel",
+        "slate"
+       ]
       }
      ]
     }

@@ -357,11 +357,11 @@
   {
    "kit": "m3-base",
    "n": 152,
-   "slope": -0.477,
-   "scatter": 0.185,
+   "slope": -0.478,
+   "scatter": 0.183,
    "range": [
-    -0.482,
-    -0.472
+    -0.483,
+    -0.473
    ],
    "shaky": false
   },
@@ -397,14 +397,6 @@
     -0.442
    ],
    "shaky": false
-  },
-  {
-   "kit": "quat-buildings",
-   "n": 3,
-   "slope": -0.469,
-   "scatter": 0,
-   "range": null,
-   "shaky": true
   },
   {
    "kit": "kay-holiday",
@@ -1003,8 +995,8 @@
    "slope": -0.283,
    "scatter": 0.24,
    "range": [
-    -0.296,
-    -0.273
+    -0.293,
+    -0.268
    ],
    "shaky": false
   },
@@ -1097,6 +1089,14 @@
    "kit": "vases-pots",
    "n": 3,
    "slope": -0.216,
+   "scatter": 0,
+   "range": null,
+   "shaky": true
+  },
+  {
+   "kit": "quat-buildings",
+   "n": 3,
+   "slope": -0.181,
    "scatter": 0,
    "range": null,
    "shaky": true
@@ -2249,6 +2249,11 @@
    "curve": true
   },
   {
+   "kind": "container-block",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
    "kind": "container-board",
    "real": 0.4,
    "curve": true
@@ -3157,6 +3162,11 @@
    "reason": "too broad"
   },
   {
+   "kind": "infra-execution",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
    "kind": "infra-ladder",
    "scale": {
     "small": 2,
@@ -3348,94 +3358,6 @@
    "reason": "too broad"
   },
   {
-   "kind": "infra-vehicle",
-   "curve": false,
-   "reason": "too broad"
-  },
-  {
-   "kind": "infra-vehicle-air",
-   "curve": false,
-   "reason": "dropped"
-  },
-  {
-   "kind": "infra-vehicle-air-plane",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "infra-vehicle-air-space",
-   "real": 20,
-   "curve": true
-  },
-  {
-   "kind": "infra-vehicle-land",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "infra-vehicle-land-car",
-   "real": 4.5,
-   "curve": true
-  },
-  {
-   "kind": "infra-vehicle-land-cart",
-   "real": 2.5,
-   "curve": true
-  },
-  {
-   "kind": "infra-vehicle-land-handcart",
-   "real": 1.4,
-   "curve": true
-  },
-  {
-   "kind": "infra-vehicle-land-steamtrain",
-   "curve": false,
-   "reason": "dropped"
-  },
-  {
-   "kind": "infra-vehicle-land-train",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "infra-vehicle-land-truck",
-   "real": 4.5,
-   "curve": true
-  },
-  {
-   "kind": "infra-vehicle-land-wagon",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "infra-vehicle-land-wheelchair",
-   "real": 1,
-   "curve": true
-  },
-  {
-   "kind": "infra-vehicle-water",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "infra-vehicle-water-boat",
-   "real": 4,
-   "curve": true
-  },
-  {
-   "kind": "infra-vehicle-water-boat-rowboat",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "infra-vehicle-water-ship",
-   "real": 30,
-   "scale": {
-    "big": 250
-   },
-   "curve": true
-  },
-  {
    "kind": "infra-well",
    "real": 2,
    "curve": true
@@ -3449,6 +3371,11 @@
    "kind": "resource-consumable",
    "curve": false,
    "reason": "too broad"
+  },
+  {
+   "kind": "resource-consumable-ammo",
+   "curve": false,
+   "reason": "no real size"
   },
   {
    "kind": "resource-consumable-care",
@@ -4063,11 +3990,6 @@
    "reason": "too broad"
   },
   {
-   "kind": "sweep-ammo",
-   "curve": false,
-   "reason": "too broad"
-  },
-  {
    "kind": "sweep-arcade",
    "real": 1.8,
    "high": true,
@@ -4108,11 +4030,6 @@
    "kind": "sweep-audio-speaker",
    "curve": false,
    "reason": "no real size"
-  },
-  {
-   "kind": "sweep-block",
-   "curve": false,
-   "reason": "too broad"
   },
   {
    "kind": "sweep-camera",
@@ -4168,11 +4085,6 @@
    "kind": "sweep-computer-tower",
    "real": 0.45,
    "curve": true
-  },
-  {
-   "kind": "sweep-execution",
-   "curve": false,
-   "reason": "too broad"
   },
   {
    "kind": "sweep-explosive",
@@ -4378,6 +4290,94 @@
    "kind": "sym",
    "curve": false,
    "reason": "too broad"
+  },
+  {
+   "kind": "vehicle",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "vehicle-air",
+   "curve": false,
+   "reason": "dropped"
+  },
+  {
+   "kind": "vehicle-air-plane",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "vehicle-air-space",
+   "real": 20,
+   "curve": true
+  },
+  {
+   "kind": "vehicle-land",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "vehicle-land-car",
+   "real": 4.5,
+   "curve": true
+  },
+  {
+   "kind": "vehicle-land-cart",
+   "real": 2.5,
+   "curve": true
+  },
+  {
+   "kind": "vehicle-land-handcart",
+   "real": 1.4,
+   "curve": true
+  },
+  {
+   "kind": "vehicle-land-steamtrain",
+   "curve": false,
+   "reason": "dropped"
+  },
+  {
+   "kind": "vehicle-land-train",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "vehicle-land-truck",
+   "real": 4.5,
+   "curve": true
+  },
+  {
+   "kind": "vehicle-land-wagon",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "vehicle-land-wheelchair",
+   "real": 1,
+   "curve": true
+  },
+  {
+   "kind": "vehicle-water",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "vehicle-water-boat",
+   "real": 4,
+   "curve": true
+  },
+  {
+   "kind": "vehicle-water-boat-rowboat",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "vehicle-water-ship",
+   "real": 30,
+   "scale": {
+    "big": 250
+   },
+   "curve": true
   }
  ]
 }
