@@ -204,6 +204,11 @@ What a model *is*, before any material or colour question.
 
 The kind tree is `lint/kinds.json`. Match with the deepest kind that fits: ground you walk on is `env-terrain-ground`, a rock set on it is `env-terrain-rock`.
 
+Building kinds split by two tests:
+
+- **Structure** (`building-part`): if you remove it, the building fails or is open to the weather.
+- **Fixed** (`building-fixed`): it stays when you move house, and removing it takes tools.
+
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
 | `T01` | `*` | — | `kind` | is | the deepest leaf that fits; the parent is "other" |
