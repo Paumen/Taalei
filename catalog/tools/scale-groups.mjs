@@ -38,11 +38,11 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'sweep-block', 'container-pan', 'container-cookpot', 'building-part-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'building-loose-seating-bench', 'decor-light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'building-loose-lamp-wall', 'building-loose-lamp-ceiling', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'resource-food',
+    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'container-block', 'container-pan', 'container-cookpot', 'building-part-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'building-loose-seating-bench', 'decor-light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'building-loose-lamp-wall', 'building-loose-lamp-ceiling', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'resource-food',
       'resource', 'sym', 'sweep-instrument', 'actor-held-utensil'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
-  { id: 'infra-vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-vehicle'] },
+  { id: 'vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
     branches: ['actor', 'sweep-target', 'sweep-siege', 'sweep-forge',
@@ -88,7 +88,7 @@ const rulerHeight = (kind) =>
     ? SHORT_RULER_HEIGHT
     : undefined;
 
-const WIDE_ROW = new Set(['infra-vehicle-water-ship', 'infra-vehicle-water-boat', 'env-terrain-mountain']);
+const WIDE_ROW = new Set(['vehicle-water-ship', 'vehicle-water-boat', 'env-terrain-mountain']);
 
 const SKIP = new Set([
   'ken-pirate/ship-pirate-small', 'ken-pirate/ship-pirate-medium', 'ken-pirate/ship-pirate-large',

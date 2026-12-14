@@ -236,7 +236,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 0.97,
+    "factor": 0.96,
     "kinds": 50
    }
   },
@@ -484,7 +484,7 @@
    ],
    "kitCheck": {
     "factor": 1.09,
-    "kinds": 41
+    "kinds": 42
    }
   },
   {
@@ -1670,7 +1670,7 @@
    ],
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 62
+    "kinds": 63
    }
   },
   {
@@ -1874,8 +1874,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.06,
-    "kinds": 29
+    "factor": 1.04,
+    "kinds": 30
    }
   },
   {
@@ -1943,8 +1943,8 @@
     "none": 37
    },
    "kitCheck": {
-    "factor": 1.03,
-    "kinds": 39
+    "factor": 1.04,
+    "kinds": 40
    }
   },
   {
@@ -3189,8 +3189,8 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 1.06,
-    "kinds": 15
+    "factor": 1.09,
+    "kinds": 16
    }
   },
   {
@@ -3535,8 +3535,8 @@
     "smooth": 20
    },
    "kitCheck": {
-    "factor": 1.11,
-    "kinds": 11
+    "factor": 1.12,
+    "kinds": 12
    }
   },
   {
@@ -3572,8 +3572,8 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 0.91,
-    "kinds": 26
+    "factor": 0.93,
+    "kinds": 27
    }
   },
   {
@@ -4118,8 +4118,8 @@
     "none": 4
    },
    "kitCheck": {
-    "factor": 1.02,
-    "kinds": 15
+    "factor": 1,
+    "kinds": 16
    }
   },
   {
@@ -4651,8 +4651,8 @@
     "smooth": 65
    },
    "kitCheck": {
-    "factor": 0.97,
-    "kinds": 30
+    "factor": 0.98,
+    "kinds": 31
    }
   },
   {
@@ -4726,8 +4726,8 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 1,
-    "kinds": 18
+    "factor": 1.02,
+    "kinds": 19
    }
   },
   {
@@ -5197,7 +5197,7 @@
    ],
    "kitCheck": {
     "factor": 1.05,
-    "kinds": 91
+    "kinds": 92
    }
   },
   {
@@ -6513,8 +6513,8 @@
     "smooth": 46
    },
    "kitCheck": {
-    "factor": 1.03,
-    "kinds": 26
+    "factor": 1.04,
+    "kinds": 27
    }
   }
  ],
@@ -27541,7 +27541,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 1316
+   "count": 1358
   },
   {
    "id": "resource-food",
@@ -28354,7 +28354,7 @@
    "name": "Consumable",
    "type": "kind",
    "description": "Small things used up in use: matches, lighters, cigarettes.",
-   "count": 79
+   "count": 121
   },
   {
    "id": "resource-consumable-care",
@@ -28375,7 +28375,7 @@
    "name": "Office supplies",
    "type": "kind",
    "description": "Office and school supplies: writing tools, paper, folders, binders, staplers, clips, scissors.",
-   "count": 50
+   "count": 51
   },
   {
    "id": "resource-consumable-office-writing",
@@ -28385,11 +28385,18 @@
    "count": 23
   },
   {
+   "id": "resource-consumable-ammo",
+   "name": "Ammo",
+   "type": "kind",
+   "description": "bullet, magazine, clip (ammo), arrowhead, cannonball, catapult ball, ballista bolt",
+   "count": 41
+  },
+  {
    "id": "container",
    "name": "Container",
    "type": "kind",
    "description": "tub, bin",
-   "count": 1285,
+   "count": 1291,
    "color": "#dd9f79"
   },
   {
@@ -28733,7 +28740,7 @@
    "name": "Bowl",
    "type": "kind",
    "description": "bowl",
-   "count": 33
+   "count": 34
   },
   {
    "id": "container-condiment",
@@ -28873,14 +28880,21 @@
    "name": "Locker",
    "type": "kind",
    "description": "locker, locker bank, deposit box",
-   "count": 6
+   "count": 7
+  },
+  {
+   "id": "container-block",
+   "name": "Block",
+   "type": "kind",
+   "description": "knife block, knife rack",
+   "count": 4
   },
   {
    "id": "decor",
    "name": "Decor",
    "type": "kind",
    "description": "",
-   "count": 335
+   "count": 336
   },
   {
    "id": "decor-pictureframe",
@@ -29070,14 +29084,14 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1454
+   "count": 1175
   },
   {
    "id": "infra-barrier",
    "name": "Barrier",
    "type": "kind",
    "description": "barricade, buffer stop",
-   "count": 397,
+   "count": 400,
    "color": "#b08968"
   },
   {
@@ -29085,7 +29099,7 @@
    "name": "Post",
    "type": "kind",
    "description": "post, bollard, stake",
-   "count": 28
+   "count": 30
   },
   {
    "id": "infra-barrier-hedge",
@@ -29183,7 +29197,7 @@
    "name": "Railing",
    "type": "kind",
    "description": "railing, balustrade",
-   "count": 62
+   "count": 63
   },
   {
    "id": "infra-barrier-railing-stairs",
@@ -29240,126 +29254,6 @@
    "type": "kind",
    "description": "Freestanding archway with no door or wall around it.",
    "count": 18
-  },
-  {
-   "id": "infra-vehicle",
-   "name": "Vehicle",
-   "type": "kind",
-   "description": "saddle",
-   "count": 292,
-   "color": "#5a7a9c"
-  },
-  {
-   "id": "infra-vehicle-water",
-   "name": "Watercraft",
-   "type": "kind",
-   "description": "jetski, jet ski, submarine",
-   "count": 73
-  },
-  {
-   "id": "infra-vehicle-water-ship",
-   "name": "Ship",
-   "type": "kind",
-   "description": "ship, galleon, longship, hull (ship)",
-   "count": 23
-  },
-  {
-   "id": "infra-vehicle-water-boat",
-   "name": "Boat",
-   "type": "kind",
-   "description": "Boat with no leaf that fits: motorboat, sailboat, tug, houseboat, raft, inflatable lifeboat.",
-   "count": 46
-  },
-  {
-   "id": "infra-vehicle-water-boat-rowboat",
-   "name": "Rowboat",
-   "type": "kind",
-   "description": "Open boat moved by oars or a pole: rowboat, canoe, skiff, sampan.",
-   "count": 13
-  },
-  {
-   "id": "infra-vehicle-air",
-   "name": "Air",
-   "type": "kind",
-   "description": "Aircraft: airplane, airliner, hot-air balloon.",
-   "count": 57
-  },
-  {
-   "id": "infra-vehicle-air-plane",
-   "name": "Airplane",
-   "type": "kind",
-   "description": "airplane, plane, airliner, jet, glider",
-   "count": 23
-  },
-  {
-   "id": "infra-vehicle-air-space",
-   "name": "Space",
-   "type": "kind",
-   "description": "Spacecraft: rocket, spaceship, lander, ufo, rover.",
-   "count": 30
-  },
-  {
-   "id": "infra-vehicle-land",
-   "name": "Land vehicle",
-   "type": "kind",
-   "description": "Vehicle on land: cart, road vehicle, rail vehicle.",
-   "count": 162
-  },
-  {
-   "id": "infra-vehicle-land-wheelchair",
-   "name": "Wheelchair",
-   "type": "kind",
-   "description": "wheelchair, power wheelchair",
-   "count": 6
-  },
-  {
-   "id": "infra-vehicle-land-handcart",
-   "name": "Hand cart",
-   "type": "kind",
-   "description": "wheelbarrow, hand truck, sack truck, pallet jack, trolley, shopping cart",
-   "count": 13
-  },
-  {
-   "id": "infra-vehicle-land-cart",
-   "name": "Cart",
-   "type": "kind",
-   "description": "cart, wagon, carriage",
-   "count": 16
-  },
-  {
-   "id": "infra-vehicle-land-steamtrain",
-   "name": "Steam train",
-   "type": "kind",
-   "description": "Vehicle running on rails pulled by steam or not powered: steam locomotive, railway carriage, freight wagon. Electric and diesel ones are under Motor rail.",
-   "count": 22
-  },
-  {
-   "id": "infra-vehicle-land-wagon",
-   "name": "Wagon",
-   "type": "kind",
-   "description": "covered wagon, prairie wagon, conestoga",
-   "count": 3
-  },
-  {
-   "id": "infra-vehicle-land-car",
-   "name": "Car",
-   "type": "kind",
-   "description": "car, sedan, hatchback, suv, taxi, police car, sports car, pickup",
-   "count": 28
-  },
-  {
-   "id": "infra-vehicle-land-truck",
-   "name": "Truck",
-   "type": "kind",
-   "description": "truck, bus, fire truck, garbage truck, ambulance, delivery truck",
-   "count": 25
-  },
-  {
-   "id": "infra-vehicle-land-train",
-   "name": "Train",
-   "type": "kind",
-   "description": "Rail vehicle driven by electric or diesel power: electric or diesel train, tram, subway, bullet train, monorail.",
-   "count": 36
   },
   {
    "id": "infra-marker",
@@ -29649,6 +29543,13 @@
    "type": "kind",
    "description": "Standing store for liquid or gas: storage tank, water tower.",
    "count": 13
+  },
+  {
+   "id": "infra-execution",
+   "name": "Execution",
+   "type": "kind",
+   "description": "gallows, guillotine, pillory, gibbet",
+   "count": 8
   },
   {
    "id": "env",
@@ -30069,7 +29970,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 674
+   "count": 610
   },
   {
    "id": "sweep-gym",
@@ -30254,13 +30155,6 @@
    "count": 17
   },
   {
-   "id": "sweep-block",
-   "name": "Block",
-   "type": "kind",
-   "description": "knife block, knife rack",
-   "count": 4
-  },
-  {
    "id": "sweep-canopy",
    "name": "Canopy",
    "type": "kind",
@@ -30367,25 +30261,11 @@
    "count": 45
   },
   {
-   "id": "sweep-ammo",
-   "name": "Ammo",
-   "type": "kind",
-   "description": "bullet, magazine, clip (ammo), arrowhead, cannonball, catapult ball, ballista bolt",
-   "count": 40
-  },
-  {
    "id": "sweep-camera",
    "name": "Camera",
    "type": "kind",
    "description": "camera, security camera, movie camera, instant camera",
    "count": 9
-  },
-  {
-   "id": "sweep-execution",
-   "name": "Execution",
-   "type": "kind",
-   "description": "gallows, guillotine, pillory, gibbet",
-   "count": 8
   },
   {
    "id": "sweep-sport",
@@ -30504,7 +30384,7 @@
    "name": "Building",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 2154
+   "count": 2156
   },
   {
    "id": "building-fixed",
@@ -30966,7 +30846,7 @@
    "name": "Finished building",
    "type": "kind",
    "description": "Building with no leaf that fits.",
-   "count": 433,
+   "count": 434,
    "color": "#7d4f3a"
   },
   {
@@ -31065,14 +30945,14 @@
    "name": "Work",
    "type": "kind",
    "description": "Building for work: agricultural, industrial, commercial.",
-   "count": 152
+   "count": 153
   },
   {
    "id": "building-finished-work-commercial",
    "name": "Commercial",
    "type": "kind",
    "description": "inn, tavern, market house, office, shop",
-   "count": 33
+   "count": 34
   },
   {
    "id": "building-finished-work-agricultural",
@@ -31135,7 +31015,7 @@
    "name": "Part",
    "type": "kind",
    "description": "Structure (the shell). If you remove it, the building fails or is open to the weather.",
-   "count": 780
+   "count": 781
   },
   {
    "id": "building-part-doorway",
@@ -31177,7 +31057,7 @@
    "name": "Floor",
    "type": "kind",
    "description": "Floor piece covering one full module of the kit grid; floor, ceiling.",
-   "count": 147
+   "count": 148
   },
   {
    "id": "building-part-floor-wood",
@@ -31191,7 +31071,7 @@
    "name": "Stone",
    "type": "kind",
    "description": "stone floor, flagstone floor, cobblestone floor, paving",
-   "count": 42
+   "count": 43
   },
   {
    "id": "building-part-floor-dirt",
@@ -31283,6 +31163,126 @@
    "type": "kind",
    "description": "Upright pillar or column.",
    "count": 93
+  },
+  {
+   "id": "vehicle",
+   "name": "Vehicle",
+   "type": "kind",
+   "description": "saddle",
+   "count": 292,
+   "color": "#5a7a9c"
+  },
+  {
+   "id": "vehicle-water",
+   "name": "Watercraft",
+   "type": "kind",
+   "description": "jetski, jet ski, submarine",
+   "count": 73
+  },
+  {
+   "id": "vehicle-water-ship",
+   "name": "Ship",
+   "type": "kind",
+   "description": "ship, galleon, longship, hull (ship)",
+   "count": 23
+  },
+  {
+   "id": "vehicle-water-boat",
+   "name": "Boat",
+   "type": "kind",
+   "description": "Boat with no leaf that fits: motorboat, sailboat, tug, houseboat, raft, inflatable lifeboat.",
+   "count": 46
+  },
+  {
+   "id": "vehicle-water-boat-rowboat",
+   "name": "Rowboat",
+   "type": "kind",
+   "description": "Open boat moved by oars or a pole: rowboat, canoe, skiff, sampan.",
+   "count": 13
+  },
+  {
+   "id": "vehicle-air",
+   "name": "Air",
+   "type": "kind",
+   "description": "Aircraft: airplane, airliner, hot-air balloon.",
+   "count": 57
+  },
+  {
+   "id": "vehicle-air-plane",
+   "name": "Airplane",
+   "type": "kind",
+   "description": "airplane, plane, airliner, jet, glider",
+   "count": 23
+  },
+  {
+   "id": "vehicle-air-space",
+   "name": "Space",
+   "type": "kind",
+   "description": "Spacecraft: rocket, spaceship, lander, ufo, rover.",
+   "count": 30
+  },
+  {
+   "id": "vehicle-land",
+   "name": "Land vehicle",
+   "type": "kind",
+   "description": "Vehicle on land: cart, road vehicle, rail vehicle.",
+   "count": 162
+  },
+  {
+   "id": "vehicle-land-wheelchair",
+   "name": "Wheelchair",
+   "type": "kind",
+   "description": "wheelchair, power wheelchair",
+   "count": 6
+  },
+  {
+   "id": "vehicle-land-handcart",
+   "name": "Hand cart",
+   "type": "kind",
+   "description": "wheelbarrow, hand truck, sack truck, pallet jack, trolley, shopping cart",
+   "count": 13
+  },
+  {
+   "id": "vehicle-land-cart",
+   "name": "Cart",
+   "type": "kind",
+   "description": "cart, wagon, carriage",
+   "count": 16
+  },
+  {
+   "id": "vehicle-land-steamtrain",
+   "name": "Steam train",
+   "type": "kind",
+   "description": "Vehicle running on rails pulled by steam or not powered: steam locomotive, railway carriage, freight wagon. Electric and diesel ones are under Motor rail.",
+   "count": 22
+  },
+  {
+   "id": "vehicle-land-wagon",
+   "name": "Wagon",
+   "type": "kind",
+   "description": "covered wagon, prairie wagon, conestoga",
+   "count": 3
+  },
+  {
+   "id": "vehicle-land-car",
+   "name": "Car",
+   "type": "kind",
+   "description": "car, sedan, hatchback, suv, taxi, police car, sports car, pickup",
+   "count": 28
+  },
+  {
+   "id": "vehicle-land-truck",
+   "name": "Truck",
+   "type": "kind",
+   "description": "truck, bus, fire truck, garbage truck, ambulance, delivery truck",
+   "count": 25
+  },
+  {
+   "id": "vehicle-land-train",
+   "name": "Train",
+   "type": "kind",
+   "description": "Rail vehicle driven by electric or diesel power: electric or diesel train, tram, subway, bullet train, monorail.",
+   "count": 36
   },
   {
    "id": "pirate",
@@ -32486,6 +32486,7 @@
     "resource-food-fish",
     "resource-food-meal-sushi",
     "resource-material-raw-log",
+    "resource-consumable-ammo",
     "container-pallet",
     "container-crate",
     "container-crate-cube",
@@ -32502,10 +32503,6 @@
     "decor-light-candle",
     "infra-barrier-fence",
     "infra-barrier-fence-crowd",
-    "infra-vehicle-water-ship",
-    "infra-vehicle-land-cart",
-    "infra-vehicle-land-wagon",
-    "infra-vehicle-land-car",
     "infra-marker-flag",
     "infra-marker-noticeboard",
     "infra-marker-sign",
@@ -32531,7 +32528,11 @@
     "building-fixed-oven",
     "building-loose-rug",
     "building-part-chimney",
-    "building-part-pillar"
+    "building-part-pillar",
+    "vehicle-water-ship",
+    "vehicle-land-cart",
+    "vehicle-land-wagon",
+    "vehicle-land-car"
    ]
   },
   {
@@ -32866,6 +32867,7 @@
   "container-barrel-metal",
   "container-barrel-wood",
   "container-basket",
+  "container-block",
   "container-board",
   "container-bottle",
   "container-bottle-drink",
@@ -33031,20 +33033,8 @@
   "infra-track",
   "infra-trap",
   "infra-turbine",
-  "infra-vehicle-air",
-  "infra-vehicle-air-plane",
-  "infra-vehicle-air-space",
-  "infra-vehicle-land",
-  "infra-vehicle-land-car",
-  "infra-vehicle-land-cart",
-  "infra-vehicle-land-handcart",
-  "infra-vehicle-land-truck",
-  "infra-vehicle-land-wagon",
-  "infra-vehicle-water",
-  "infra-vehicle-water-boat",
-  "infra-vehicle-water-boat-rowboat",
-  "infra-vehicle-water-ship",
   "infra-well",
+  "resource-consumable-ammo",
   "resource-consumable-office",
   "resource-currency",
   "resource-food",
@@ -33148,7 +33138,6 @@
   "sweep-audio-radio",
   "sweep-audio-radio-walkietalkie",
   "sweep-audio-speaker",
-  "sweep-block",
   "sweep-canopy",
   "sweep-canopy-gazebo",
   "sweep-canopy-shelter",
@@ -33188,7 +33177,20 @@
   "sweep-toy-console",
   "sweep-weaponrack",
   "sweep-woodstove",
-  "sym"
+  "sym",
+  "vehicle-air",
+  "vehicle-air-plane",
+  "vehicle-air-space",
+  "vehicle-land",
+  "vehicle-land-car",
+  "vehicle-land-cart",
+  "vehicle-land-handcart",
+  "vehicle-land-truck",
+  "vehicle-land-wagon",
+  "vehicle-water",
+  "vehicle-water-boat",
+  "vehicle-water-boat-rowboat",
+  "vehicle-water-ship"
  ],
  "limits": {
   "actor-figure": {
@@ -34326,6 +34328,12 @@
    "longest.max": 0.45,
    "tpu.max": 10000
   },
+  "container-block": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.4,
+   "tpu.max": 5000
+  },
   "container-board": {
    "high.max": 8,
    "longest.min": 0.2,
@@ -35342,6 +35350,11 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
+  "infra-execution": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
   "infra-ladder": {
    "high.max": 8,
    "longest.min": 0.9,
@@ -35545,105 +35558,6 @@
    "longest.max": 5.5,
    "tpu.max": 5000
   },
-  "infra-vehicle-air": {
-   "high.max": 30,
-   "longest.min": 4,
-   "longest.max": 6,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-air-plane": {
-   "high.max": 30,
-   "longest.min": 1.2,
-   "longest.max": 3.5,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-air-space": {
-   "high.max": 30,
-   "longest.min": 1.6,
-   "longest.max": 6,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land": {
-   "high.max": 30,
-   "longest.min": 0.45,
-   "longest.max": 0.7,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-car": {
-   "high.max": 30,
-   "longest.min": 1,
-   "longest.max": 1.4,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-cart": {
-   "high.max": 30,
-   "longest.min": 0.9,
-   "longest.max": 1.4,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-handcart": {
-   "high.max": 30,
-   "longest.min": 0.5,
-   "longest.max": 0.95,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-steamtrain": {
-   "high.min": 0.7,
-   "high.max": 1.2,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-train": {
-   "high.min": 0.8,
-   "high.max": 1.4,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-truck": {
-   "high.max": 30,
-   "longest.min": 1.2,
-   "longest.max": 3,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-wagon": {
-   "high.max": 30,
-   "longest.min": 0.9,
-   "longest.max": 1.4,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-wheelchair": {
-   "high.min": 0.5,
-   "high.max": 0.7,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-water": {
-   "high.max": 30,
-   "longest.min": 1.4,
-   "longest.max": 2.5,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-water-boat": {
-   "high.max": 30,
-   "longest.min": 1.6,
-   "longest.max": 4,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-water-boat-rowboat": {
-   "high.max": 30,
-   "longest.min": 0.9,
-   "longest.max": 2.5,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-water-ship": {
-   "high.max": 30,
-   "longest.min": 5,
-   "longest.max": 7.5,
-   "tpu.max": 10000
-  },
   "infra-well": {
    "high.max": 8,
    "longest.min": 0.8,
@@ -35654,6 +35568,11 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
+  },
+  "resource-consumable-ammo": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.45
   },
   "resource-consumable-care": {
    "high.max": 8,
@@ -36313,11 +36232,6 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
-  "sweep-ammo": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
-  },
   "sweep-arcade": {
    "high.max": 8,
    "longest.min": 0.9,
@@ -36364,12 +36278,6 @@
    "longest.min": 0.25,
    "longest.max": 1,
    "tpu.max": 10000
-  },
-  "sweep-block": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.4,
-   "tpu.max": 5000
   },
   "sweep-camera": {
    "high.max": 8,
@@ -36435,11 +36343,6 @@
    "longest.min": 0.3,
    "longest.max": 0.4,
    "tpu.max": 10000
-  },
-  "sweep-execution": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
   },
   "sweep-explosive": {
    "high.max": 8,
@@ -36669,6 +36572,105 @@
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 1.2,
+   "tpu.max": 10000
+  },
+  "vehicle-air": {
+   "high.max": 30,
+   "longest.min": 4,
+   "longest.max": 6,
+   "tpu.max": 10000
+  },
+  "vehicle-air-plane": {
+   "high.max": 30,
+   "longest.min": 1.2,
+   "longest.max": 3.5,
+   "tpu.max": 10000
+  },
+  "vehicle-air-space": {
+   "high.max": 30,
+   "longest.min": 1.6,
+   "longest.max": 6,
+   "tpu.max": 10000
+  },
+  "vehicle-land": {
+   "high.max": 30,
+   "longest.min": 0.45,
+   "longest.max": 0.7,
+   "tpu.max": 10000
+  },
+  "vehicle-land-car": {
+   "high.max": 30,
+   "longest.min": 1,
+   "longest.max": 1.4,
+   "tpu.max": 10000
+  },
+  "vehicle-land-cart": {
+   "high.max": 30,
+   "longest.min": 0.9,
+   "longest.max": 1.4,
+   "tpu.max": 10000
+  },
+  "vehicle-land-handcart": {
+   "high.max": 30,
+   "longest.min": 0.5,
+   "longest.max": 0.95,
+   "tpu.max": 10000
+  },
+  "vehicle-land-steamtrain": {
+   "high.min": 0.7,
+   "high.max": 1.2,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 10000
+  },
+  "vehicle-land-train": {
+   "high.min": 0.8,
+   "high.max": 1.4,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 10000
+  },
+  "vehicle-land-truck": {
+   "high.max": 30,
+   "longest.min": 1.2,
+   "longest.max": 3,
+   "tpu.max": 10000
+  },
+  "vehicle-land-wagon": {
+   "high.max": 30,
+   "longest.min": 0.9,
+   "longest.max": 1.4,
+   "tpu.max": 10000
+  },
+  "vehicle-land-wheelchair": {
+   "high.min": 0.5,
+   "high.max": 0.7,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 10000
+  },
+  "vehicle-water": {
+   "high.max": 30,
+   "longest.min": 1.4,
+   "longest.max": 2.5,
+   "tpu.max": 10000
+  },
+  "vehicle-water-boat": {
+   "high.max": 30,
+   "longest.min": 1.6,
+   "longest.max": 4,
+   "tpu.max": 10000
+  },
+  "vehicle-water-boat-rowboat": {
+   "high.max": 30,
+   "longest.min": 0.9,
+   "longest.max": 2.5,
+   "tpu.max": 10000
+  },
+  "vehicle-water-ship": {
+   "high.max": 30,
+   "longest.min": 5,
+   "longest.max": 7.5,
    "tpu.max": 10000
   },
   "actor-held-weapon-melee-sword scale-small": {
@@ -36982,6 +36984,11 @@
    "longest.min": 0.025,
    "longest.max": 0.225,
    "tpu.max": 10000
+  },
+  "resource-consumable-ammo scale-big": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 1
   },
   "container-chest scale-small": {
    "high.min": 0.1,
@@ -37377,30 +37384,6 @@
    "longest.min": 0.05,
    "longest.max": 30,
    "tpu.max": 5000
-  },
-  "infra-vehicle-water-ship scale-big": {
-   "high.max": 30,
-   "longest.min": 9,
-   "longest.max": 24.5,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-cart scale-big": {
-   "high.max": 30,
-   "longest.min": 1.8,
-   "longest.max": 2.8,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-wagon scale-big": {
-   "high.max": 30,
-   "longest.min": 1.4,
-   "longest.max": 2.5,
-   "tpu.max": 10000
-  },
-  "infra-vehicle-land-car scale-big": {
-   "high.max": 30,
-   "longest.min": 1.6,
-   "longest.max": 2.24,
-   "tpu.max": 10000
   },
   "infra-marker-flag scale-small": {
    "high.max": 8,
@@ -37835,6 +37818,30 @@
    "longest.min": 1.2,
    "longest.max": 5,
    "tpu.max": 5000
+  },
+  "vehicle-water-ship scale-big": {
+   "high.max": 30,
+   "longest.min": 9,
+   "longest.max": 24.5,
+   "tpu.max": 10000
+  },
+  "vehicle-land-cart scale-big": {
+   "high.max": 30,
+   "longest.min": 1.8,
+   "longest.max": 2.8,
+   "tpu.max": 10000
+  },
+  "vehicle-land-wagon scale-big": {
+   "high.max": 30,
+   "longest.min": 1.4,
+   "longest.max": 2.5,
+   "tpu.max": 10000
+  },
+  "vehicle-land-car scale-big": {
+   "high.max": 30,
+   "longest.min": 1.6,
+   "longest.max": 2.24,
+   "tpu.max": 10000
   }
  },
  "models": [
@@ -38220,7 +38227,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.42,
+   "thickRel": 1.44,
    "lint": [
     {
      "level": "error",
@@ -40285,7 +40292,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.68,
+   "thickRel": 0.69,
    "lint": [
     {
      "level": "warning",
@@ -40495,7 +40502,7 @@
    "collection": "3dm",
    "name": "pallet-jack",
    "hash": "9ee4df1ee5",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.577,
@@ -40566,7 +40573,7 @@
    "collection": "3dm",
    "name": "platform-trolley",
    "hash": "5f1fe53cb9",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.526,
@@ -40703,12 +40710,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     },
     {
      "level": "error",
@@ -40765,12 +40772,12 @@
     "plastic",
     "special-emissive"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     },
     {
      "level": "warning",
@@ -40935,7 +40942,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.8,
+   "thickRel": 1.82,
    "lint": [
     {
      "level": "warning",
@@ -41090,7 +41097,7 @@
    "collection": "3dm",
    "name": "steel-shelf",
    "hash": "42f1f2e982",
-   "kind": "sweep",
+   "kind": "container-locker",
    "size": "m",
    "wdh": [
     0.175,
@@ -41123,12 +41130,12 @@
     "3dm",
     "metal-steel"
    ],
-   "thickRel": 1.77,
+   "thickRel": 1.34,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.007 wants min 0.026"
+     "text": "G27 minWall 0.007 wants min 0.012"
     }
    ]
   },
@@ -41269,7 +41276,7 @@
    "collection": "3dm",
    "name": "gallows",
    "hash": "861326ef2b",
-   "kind": "sweep-execution",
+   "kind": "infra-execution",
    "size": "l",
    "wdh": [
     2.35,
@@ -41408,7 +41415,7 @@
    "collection": "3dm",
    "name": "guillotine",
    "hash": "8a567bd7ed",
-   "kind": "sweep-execution",
+   "kind": "infra-execution",
    "size": "m",
    "wdh": [
     0.432,
@@ -47630,7 +47637,7 @@
    "kit": "architecture",
    "name": "ferris-wheel-anim",
    "hash": "d525d43051",
-   "kind": "sweep",
+   "kind": "infra",
    "size": "l",
    "wdh": [
     2.503,
@@ -47680,7 +47687,7 @@
     "spin"
    ],
    "variant": "architecture/ferris-wheel-anim",
-   "thickRel": 0.39,
+   "thickRel": 0.56,
    "lint": [
     {
      "level": "error",
@@ -47698,7 +47705,7 @@
    "kit": "architecture",
    "name": "ferris-wheel",
    "hash": "a4f8746fc9",
-   "kind": "sweep",
+   "kind": "infra",
    "size": "l",
    "wdh": [
     2.503,
@@ -47745,7 +47752,7 @@
     "tba"
    ],
    "variant": "architecture/ferris-wheel-anim",
-   "thickRel": 0.39,
+   "thickRel": 0.56,
    "lint": [
     {
      "level": "error",
@@ -47946,7 +47953,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 2.85
+   "thickRel": 2.82
   },
   {
    "kit": "avra-food",
@@ -49772,7 +49779,7 @@
    "collection": "avra",
    "name": "arrow",
    "hash": "d17c3ef641",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.041,
@@ -49815,26 +49822,14 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.27,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0076 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.31
   },
   {
    "kit": "avra-weapons",
    "collection": "avra",
    "name": "bolt",
    "hash": "7dcb08e83d",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.057,
@@ -49877,19 +49872,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.86,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0139 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0099 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.89
   },
   {
    "kit": "avra-weapons",
@@ -50669,12 +50652,12 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.42,
+   "thickRel": 0.43,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.42 wants min 0.5"
+     "text": "I01 thickRel 0.43 wants min 0.5"
     }
    ]
   },
@@ -51437,7 +51420,7 @@
     "ceramic-mid",
     "shm"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.8
   },
   {
    "kit": "clay-props",
@@ -53074,7 +53057,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.32,
+   "thickRel": 0.33,
    "lint": [
     {
      "level": "warning",
@@ -53657,7 +53640,7 @@
     "ceramic-light",
     "mab"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.95
   },
   {
    "kit": "cooking-assets",
@@ -54657,7 +54640,7 @@
     "ceramic-mid",
     "mab"
    ],
-   "thickRel": 2.48
+   "thickRel": 2.45
   },
   {
    "kit": "cooking-assets",
@@ -54701,7 +54684,7 @@
     "mab",
     "metal-steel"
    ],
-   "thickRel": 1.72,
+   "thickRel": 1.73,
    "lint": [
     {
      "level": "warning",
@@ -56245,7 +56228,7 @@
     "metal-iron-mid",
     "mounted"
    ],
-   "thickRel": 0.54,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "warning",
@@ -59755,7 +59738,7 @@
     "wood-mid"
    ],
    "variant": "emace-village/bowl",
-   "thickRel": 1.74
+   "thickRel": 1.71
   },
   {
    "kit": "emace-village",
@@ -59795,7 +59778,7 @@
     "wood-mid"
    ],
    "variant": "emace-village/bowl",
-   "thickRel": 1.15
+   "thickRel": 1.14
   },
   {
    "kit": "emace-village",
@@ -63226,7 +63209,7 @@
     "textile-rope"
    ],
    "variant": "emace-village/post",
-   "thickRel": 0.68
+   "thickRel": 0.7
   },
   {
    "kit": "emace-village",
@@ -63267,7 +63250,7 @@
     "bark"
    ],
    "variant": "emace-village/post",
-   "thickRel": 0.87
+   "thickRel": 0.9
   },
   {
    "kit": "emace-village",
@@ -63308,7 +63291,7 @@
     "bark"
    ],
    "variant": "emace-village/post",
-   "thickRel": 1
+   "thickRel": 1.03
   },
   {
    "kit": "emace-village",
@@ -64226,7 +64209,7 @@
    "collection": "emace",
    "name": "scoop",
    "hash": "a93f94cf5d",
-   "kind": "sweep",
+   "kind": "container-bowl",
    "size": "s",
    "wdh": [
     0.189,
@@ -64258,14 +64241,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 0.68,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0143 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.49
   },
   {
    "kit": "emace-village",
@@ -64986,7 +64962,7 @@
    "collection": "emace",
    "name": "stone-footing",
    "hash": "2fef32c601",
-   "kind": "sweep",
+   "kind": "building-part-floor-stone",
    "size": "l",
    "wdh": [
     2.398,
@@ -65041,7 +65017,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
@@ -65162,7 +65138,7 @@
     "stone-rock",
     "wood-dark"
    ],
-   "thickRel": 0.73,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -65210,7 +65186,7 @@
    "tags": [
     "stone-rock"
    ],
-   "thickRel": 0.64,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "warning",
@@ -65587,7 +65563,7 @@
      }
     }
    ],
-   "thickRel": 1,
+   "thickRel": 1.01,
    "lint": [
     {
      "level": "warning",
@@ -76297,7 +76273,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/railing",
-   "thickRel": 0.44
+   "thickRel": 0.45
   },
   {
    "kit": "fs-house",
@@ -76538,7 +76514,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/railing",
-   "thickRel": 0.74
+   "thickRel": 0.76
   },
   {
    "kit": "fs-house",
@@ -86578,7 +86554,7 @@
    "collection": "fs-modular",
    "name": "cave-prop-minecart",
    "hash": "707fea4c75",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "m",
    "wdh": [
     0.371,
@@ -86619,7 +86595,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "high 0.456 under min 0.7 (infra-vehicle-land-steamtrain)"
+     "text": "high 0.456 under min 0.7 (vehicle-land-steamtrain)"
     },
     {
      "level": "warning",
@@ -89864,7 +89840,7 @@
    "collection": "fs-modular",
    "name": "boat-a",
    "hash": "cd1667b664",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "m",
    "wdh": [
     0.596,
@@ -89919,7 +89895,7 @@
    "collection": "fs-modular",
    "name": "boat-b",
    "hash": "741049750c",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "m",
    "wdh": [
     0.566,
@@ -90583,7 +90559,7 @@
    "collection": "fs-modular",
    "name": "cart-a-barrels",
    "hash": "dfdb1ff5ae",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.725,
@@ -90638,7 +90614,7 @@
    "collection": "fs-modular",
    "name": "cart-a",
    "hash": "7a08139dbb",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.725,
@@ -96066,7 +96042,7 @@
     "wood-dark"
    ],
    "variant": "fs-town/wood-post-large",
-   "thickRel": 1.3,
+   "thickRel": 1.34,
    "mark": [
     "grounded",
     "centered"
@@ -96111,7 +96087,7 @@
     "wood-dark"
    ],
    "variant": "fs-town/wood-post-large",
-   "thickRel": 1.22,
+   "thickRel": 1.25,
    "mark": [
     "centered"
    ]
@@ -96154,7 +96130,7 @@
     "wood-dark"
    ],
    "variant": "fs-town/wood-railing-corner",
-   "thickRel": 0.74,
+   "thickRel": 0.75,
    "mark": [
     "grounded",
     "centered"
@@ -96242,7 +96218,7 @@
     "wood-dark"
    ],
    "variant": "fs-town/wood-railing-straight",
-   "thickRel": 1.15,
+   "thickRel": 1.18,
    "mark": [
     "grounded",
     "centered"
@@ -96289,7 +96265,7 @@
     "wood-dark"
    ],
    "variant": "fs-town/wood-railing-corner",
-   "thickRel": 0.82,
+   "thickRel": 0.85,
    "mark": [
     "grounded",
     "centered"
@@ -96616,7 +96592,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.98
   },
   {
    "kit": "household",
@@ -98231,7 +98207,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.8,
+   "thickRel": 0.81,
    "lint": [
     {
      "level": "warning",
@@ -98951,7 +98927,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.87
   },
   {
    "kit": "household",
@@ -99281,7 +99257,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "household",
@@ -102521,7 +102497,7 @@
    "collection": "ipoly",
    "name": "gallows-platform",
    "hash": "6db6320fac",
-   "kind": "sweep-execution",
+   "kind": "infra-execution",
    "size": "l",
    "wdh": [
     1.768,
@@ -102565,7 +102541,7 @@
    "collection": "ipoly",
    "name": "gibbet",
    "hash": "aabe138e85",
-   "kind": "sweep-execution",
+   "kind": "infra-execution",
    "size": "m",
    "wdh": [
     0.536,
@@ -102616,7 +102592,7 @@
    "collection": "ipoly",
    "name": "guillotine",
    "hash": "fbede07fe0",
-   "kind": "sweep-execution",
+   "kind": "infra-execution",
    "size": "m",
    "wdh": [
     0.324,
@@ -102660,7 +102636,7 @@
    "collection": "ipoly",
    "name": "pillory-post",
    "hash": "b316420350",
-   "kind": "sweep-execution",
+   "kind": "infra-execution",
    "size": "m",
    "wdh": [
     0.446,
@@ -102712,7 +102688,7 @@
    "collection": "ipoly",
    "name": "pillory",
    "hash": "e05ed3813b",
-   "kind": "sweep-execution",
+   "kind": "infra-execution",
    "size": "m",
    "wdh": [
     0.524,
@@ -103060,7 +103036,7 @@
     "ka_ching"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.41,
+   "thickRel": 1.43,
    "lint": [
     {
      "level": "warning",
@@ -103114,7 +103090,7 @@
     "tba"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.4,
+   "thickRel": 1.42,
    "lint": [
     {
      "level": "warning",
@@ -103825,7 +103801,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 0.93
+   "thickRel": 0.95
   },
   {
    "kit": "isa-bakery",
@@ -103876,7 +103852,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 0.94
+   "thickRel": 0.95
   },
   {
    "kit": "isa-bakery",
@@ -104505,7 +104481,7 @@
     "ceramic-light",
     "isa"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.15
   },
   {
    "kit": "isa-bakery",
@@ -112757,7 +112733,7 @@
    "collection": "isa-tt",
    "name": "wall-knife-rack",
    "hash": "8cbe2069b9",
-   "kind": "sweep-block",
+   "kind": "container-block",
    "size": "s",
    "wdh": [
     0.465,
@@ -114782,7 +114758,7 @@
     "isa"
    ],
    "variant": "isa-picnic/bowl",
-   "thickRel": 1.18
+   "thickRel": 1.17
   },
   {
    "kit": "isa-picnic",
@@ -115145,7 +115121,7 @@
     "special-food"
    ],
    "variant": "isa-picnic/bowl",
-   "thickRel": 2.36
+   "thickRel": 2.33
   },
   {
    "kit": "isa-picnic",
@@ -121244,7 +121220,7 @@
    "tags": [
     "ceramic-mid"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.19
   },
   {
    "kit": "jb-kitchen",
@@ -122038,7 +122014,7 @@
    "collection": "kay-rpg",
    "name": "arrow-bow-bundle",
    "hash": "417762108a",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.133,
@@ -122083,21 +122059,14 @@
     "robin-hood",
     "wood-dark"
    ],
-   "variant": "kay-adventurers/arrow-bow-bundle",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0116 wants min 0.026"
-    }
-   ]
+   "variant": "kay-adventurers/arrow-bow-bundle"
   },
   {
    "kit": "kay-adventurers",
    "collection": "kay-rpg",
    "name": "arrow-bow",
    "hash": "c958d93856",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.05,
@@ -122139,21 +122108,14 @@
     "wood-dark"
    ],
    "variant": "kay-skeleton/arrow",
-   "thickRel": 1.07,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0135 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.11
   },
   {
    "kit": "kay-adventurers",
    "collection": "kay-rpg",
    "name": "arrow-crossbow-bundle",
    "hash": "adbd87cf99",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.088,
@@ -122198,21 +122160,14 @@
     "robin-hood",
     "wood-dark"
    ],
-   "variant": "kay-adventurers/arrow-bow-bundle",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0077 wants min 0.026"
-    }
-   ]
+   "variant": "kay-adventurers/arrow-bow-bundle"
   },
   {
    "kit": "kay-adventurers",
    "collection": "kay-rpg",
    "name": "arrow-crossbow",
    "hash": "f6b7268edb",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.055,
@@ -122254,14 +122209,7 @@
     "wood-dark"
    ],
    "variant": "kay-skeleton/arrow",
-   "thickRel": 0.93,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.015 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.96
   },
   {
    "kit": "kay-adventurers",
@@ -127917,7 +127865,7 @@
    "kit": "kay-city",
    "name": "car-hatchback",
    "hash": "b869ebf8cd",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.612,
@@ -127987,7 +127935,7 @@
    "kit": "kay-city",
    "name": "car-police",
    "hash": "65996d8545",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.612,
@@ -128060,7 +128008,7 @@
    "kit": "kay-city",
    "name": "car-sedan",
    "hash": "50dffd1c9b",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.612,
@@ -128141,7 +128089,7 @@
    "kit": "kay-city",
    "name": "car-stationwagon",
    "hash": "517a6f8212",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.612,
@@ -128220,7 +128168,7 @@
    "kit": "kay-city",
    "name": "car-taxi",
    "hash": "530991c38a",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.612,
@@ -128955,7 +128903,7 @@
    "kit": "kay-dun-1",
    "name": "arrow",
    "hash": "ef4717368f",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.078,
@@ -128995,14 +128943,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.72,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.011 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.74
   },
   {
    "kit": "kay-dun-1",
@@ -135940,7 +135881,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.79
   },
   {
    "kit": "kay-dun-2",
@@ -136180,7 +136121,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-dun-2/barrier-column",
-   "thickRel": 1.27
+   "thickRel": 1.3
   },
   {
    "kit": "kay-dun-2",
@@ -136223,7 +136164,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-dun-2/barrier-column",
-   "thickRel": 1.48
+   "thickRel": 1.52
   },
   {
    "kit": "kay-dun-2",
@@ -136266,7 +136207,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-dun-2/barrier-column",
-   "thickRel": 0.7
+   "thickRel": 0.72
   },
   {
    "kit": "kay-dun-2",
@@ -136309,7 +136250,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-dun-2/barrier-column",
-   "thickRel": 1.17
+   "thickRel": 1.2
   },
   {
    "kit": "kay-dun-2",
@@ -136352,7 +136293,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-dun-2/barrier-column",
-   "thickRel": 1.64
+   "thickRel": 1.69
   },
   {
    "kit": "kay-dun-2",
@@ -143179,7 +143120,7 @@
     "kay"
    ],
    "variant": "kay-food/bowl",
-   "thickRel": 0.94
+   "thickRel": 0.93
   },
   {
    "kit": "kay-food",
@@ -143220,7 +143161,7 @@
     "kay"
    ],
    "variant": "kay-food/bowl",
-   "thickRel": 0.87
+   "thickRel": 0.86
   },
   {
    "kit": "kay-food",
@@ -155028,7 +154969,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-hallow/fence-pillar",
-   "thickRel": 1.04
+   "thickRel": 1.08
   },
   {
    "kit": "kay-hallow",
@@ -155070,7 +155011,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-hallow/fence-pillar",
-   "thickRel": 1.19
+   "thickRel": 1.22
   },
   {
    "kit": "kay-hallow",
@@ -157655,7 +157596,7 @@
    "collection": "kay-strategy",
    "name": "catapult-ball",
    "hash": "97d9c92d29",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "m",
    "wdh": [
     0.433,
@@ -157689,14 +157630,7 @@
     "metal-iron-dark",
     "scale-big"
    ],
-   "thickRel": 0.74,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "scale-big not on sweep-ammo (kind sets no scale)"
-    }
-   ]
+   "thickRel": 0.76
   },
   {
    "kit": "kay-hexagon",
@@ -161093,7 +161027,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.77
   },
   {
    "kit": "kay-hexagon",
@@ -161172,7 +161106,7 @@
    "collection": "kay-strategy",
    "name": "wheelbarrow",
    "hash": "6bc69b6458",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.429,
@@ -163751,7 +163685,7 @@
     "scale-small"
    ],
    "variant": "kay-minigame/barrier-large",
-   "thickRel": 1.81,
+   "thickRel": 1.86,
    "lint": [
     {
      "level": "warning",
@@ -163801,7 +163735,7 @@
     "scale-small"
    ],
    "variant": "kay-minigame/barrier-large",
-   "thickRel": 1.37
+   "thickRel": 1.41
   },
   {
    "kit": "kay-minigame",
@@ -163844,7 +163778,7 @@
     "scale-small"
    ],
    "variant": "kay-minigame/barrier-large",
-   "thickRel": 0.86
+   "thickRel": 0.88
   },
   {
    "kit": "kay-minigame",
@@ -166900,7 +166834,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.32,
+   "thickRel": 1.34,
    "lint": [
     {
      "level": "warning",
@@ -168158,7 +168092,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1.76
+   "thickRel": 1.79
   },
   {
    "kit": "kay-platformer",
@@ -170148,7 +170082,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/railing-corner-double",
-   "thickRel": 0.61
+   "thickRel": 0.63
   },
   {
    "kit": "kay-platformer",
@@ -170196,7 +170130,7 @@
     "plastic",
     "textile-cloth-light"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.16
   },
   {
    "kit": "kay-platformer",
@@ -170242,7 +170176,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/railing-corner-double",
-   "thickRel": 0.58
+   "thickRel": 0.6
   },
   {
    "kit": "kay-platformer",
@@ -170288,7 +170222,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/railing-double",
-   "thickRel": 1
+   "thickRel": 1.03
   },
   {
    "kit": "kay-platformer",
@@ -170336,7 +170270,7 @@
     "plastic",
     "textile-cloth-light"
    ],
-   "thickRel": 1.86
+   "thickRel": 1.9
   },
   {
    "kit": "kay-platformer",
@@ -170382,7 +170316,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/railing-double",
-   "thickRel": 0.95
+   "thickRel": 0.97
   },
   {
    "kit": "kay-platformer",
@@ -175281,7 +175215,7 @@
    "collection": "kay-rpg",
    "name": "arrow-broken-half",
    "hash": "e90f3d3779",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.153,
@@ -175320,17 +175254,12 @@
     "wood-dark"
    ],
    "variant": "kay-skeleton/arrow",
-   "thickRel": 0.3,
+   "thickRel": 0.31,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.3 wants min 0.5"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0163 wants min 0.026"
+     "text": "I01 thickRel 0.31 wants min 0.5"
     }
    ]
   },
@@ -175339,7 +175268,7 @@
    "collection": "kay-rpg",
    "name": "arrow-broken",
    "hash": "02857d82d2",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.162,
@@ -175381,17 +175310,12 @@
     "wood-dark"
    ],
    "variant": "kay-skeleton/arrow",
-   "thickRel": 0.32,
+   "thickRel": 0.33,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.32 wants min 0.5"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0163 wants min 0.026"
+     "text": "I01 thickRel 0.33 wants min 0.5"
     }
    ]
   },
@@ -175400,7 +175324,7 @@
    "collection": "kay-rpg",
    "name": "arrow-half",
    "hash": "3da285b38d",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.06,
@@ -175439,21 +175363,14 @@
     "wood-dark"
    ],
    "variant": "kay-skeleton/arrow",
-   "thickRel": 0.57,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0163 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.59
   },
   {
    "kit": "kay-skeleton",
    "collection": "kay-rpg",
    "name": "arrow",
    "hash": "c502aedac6",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.06,
@@ -175495,14 +175412,7 @@
     "wood-dark"
    ],
    "variant": "kay-skeleton/arrow",
-   "thickRel": 0.93,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0163 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.97
   },
   {
    "kit": "kay-skeleton",
@@ -179165,13 +179075,13 @@
     "plastic",
     "space"
    ],
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "kay-space",
    "name": "lander-a",
    "hash": "08757a9071",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     1.856,
@@ -179224,7 +179134,7 @@
    "kit": "kay-space",
    "name": "lander-b",
    "hash": "fac04ed661",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     1.856,
@@ -179278,7 +179188,7 @@
    "kit": "kay-space",
    "name": "lander-base",
    "hash": "f3eb9bc031",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     1.818,
@@ -179824,7 +179734,7 @@
    "kit": "kay-space",
    "name": "spacetruck-large",
    "hash": "a78d065f73",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "m",
    "wdh": [
     0.683,
@@ -179881,7 +179791,7 @@
    "kit": "kay-space",
    "name": "spacetruck-trailer",
    "hash": "07311d6fa0",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "m",
    "wdh": [
     0.649,
@@ -179932,7 +179842,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.353 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 1.353 over max 0.7 (vehicle-land)"
     }
    ]
   },
@@ -179940,7 +179850,7 @@
    "kit": "kay-space",
    "name": "spacetruck-with-trailer",
    "hash": "f5d5caf4ec",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.662,
@@ -179997,7 +179907,7 @@
    "kit": "kay-space",
    "name": "spacetruck",
    "hash": "918b044fc0",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "m",
    "wdh": [
     0.662,
@@ -180538,7 +180448,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 1.53
+   "thickRel": 1.67
   },
   {
    "kit": "kay-space",
@@ -180586,7 +180496,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.92
   },
   {
    "kit": "kay-spook",
@@ -181520,7 +181430,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.07
   },
   {
    "kit": "kay-spook",
@@ -182684,7 +182594,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.15,
+   "thickRel": 1.17,
    "lint": [
     {
      "level": "error",
@@ -184504,7 +184414,7 @@
    "collection": "kay-rpg",
    "name": "arrow-a",
    "hash": "693f0e202a",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.047,
@@ -184546,21 +184456,14 @@
     "wood-dark"
    ],
    "variant": "kay-weapons/arrow-a",
-   "thickRel": 1.09,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0118 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.13
   },
   {
    "kit": "kay-weapons",
    "collection": "kay-rpg",
    "name": "arrow-b",
    "hash": "4ca4e5a512",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.055,
@@ -184605,19 +184508,7 @@
     "wood-dark"
    ],
    "variant": "kay-weapons/arrow-a",
-   "thickRel": 1.12,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0093 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0063 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.16
   },
   {
    "kit": "kay-weapons",
@@ -186246,7 +186137,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.39,
+   "thickRel": 1.41,
    "lint": [
     {
      "level": "warning",
@@ -187702,7 +187593,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.86
   },
   {
    "kit": "ken-arena",
@@ -188609,7 +188500,7 @@
    "kit": "ken-blaster",
    "name": "bullet-foam-tip-thick",
    "hash": "996fe66f06",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.03,
@@ -188647,13 +188538,13 @@
     "plastic"
    ],
    "variant": "ken-blaster/bullet-foam-tip",
-   "thickRel": 1.08
+   "thickRel": 1.12
   },
   {
    "kit": "ken-blaster",
    "name": "bullet-foam-tip",
    "hash": "698a64251f",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.019,
@@ -188692,20 +188583,13 @@
     "plastic"
    ],
    "variant": "ken-blaster/bullet-foam-tip",
-   "thickRel": 1.21,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0182 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.25
   },
   {
    "kit": "ken-blaster",
    "name": "clip-large",
    "hash": "fe81bd18f6",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.048,
@@ -188746,25 +188630,13 @@
     "modern",
     "plastic"
    ],
-   "variant": "ken-blaster/clip-large",
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0238 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.016 wants min 0.026"
-    }
-   ]
+   "variant": "ken-blaster/clip-large"
   },
   {
    "kit": "ken-blaster",
    "name": "clip-small",
    "hash": "4ea0c11a8e",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.048,
@@ -188805,19 +188677,7 @@
     "modern",
     "plastic"
    ],
-   "variant": "ken-blaster/clip-large",
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0238 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.024 wants min 0.026"
-    }
-   ]
+   "variant": "ken-blaster/clip-large"
   },
   {
    "kit": "ken-blaster",
@@ -189419,7 +189279,7 @@
    "collection": "ken-city",
    "name": "ambulance",
    "hash": "d1f9837095",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.733,
@@ -189982,7 +189842,7 @@
    "collection": "ken-city",
    "name": "delivery-flat",
    "hash": "b624b4a846",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.733,
@@ -190040,7 +189900,7 @@
    "collection": "ken-city",
    "name": "delivery",
    "hash": "c27569db0c",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.733,
@@ -190104,7 +189964,7 @@
    "collection": "ken-city",
    "name": "firetruck",
    "hash": "af7c47a8f8",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.733,
@@ -190161,7 +190021,7 @@
    "collection": "ken-city",
    "name": "garbage-truck",
    "hash": "1cf0d0af19",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.781,
@@ -190225,7 +190085,7 @@
    "collection": "ken-city",
    "name": "hatchback-sports",
    "hash": "1e81dec2e8",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.529,
@@ -190281,7 +190141,7 @@
    "collection": "ken-city",
    "name": "police",
    "hash": "7c3ce96c7b",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.61,
@@ -190345,7 +190205,7 @@
    "collection": "ken-city",
    "name": "race-future",
    "hash": "3b664456ec",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.488,
@@ -190401,7 +190261,7 @@
    "collection": "ken-city",
    "name": "race",
    "hash": "dbb9f79552",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.529,
@@ -190457,7 +190317,7 @@
    "collection": "ken-city",
    "name": "sedan-sports",
    "hash": "92019ba05a",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.529,
@@ -190519,7 +190379,7 @@
    "collection": "ken-city",
    "name": "sedan",
    "hash": "39edf984d7",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.61,
@@ -190574,7 +190434,7 @@
    "collection": "ken-city",
    "name": "suv-luxury",
    "hash": "2dbb3d4b3d",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.61,
@@ -190629,7 +190489,7 @@
    "collection": "ken-city",
    "name": "suv",
    "hash": "046af58c32",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.61,
@@ -190684,7 +190544,7 @@
    "collection": "ken-city",
    "name": "taxi",
    "hash": "702bfe3b64",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.61,
@@ -190738,7 +190598,7 @@
    "collection": "ken-city",
    "name": "tractor-police",
    "hash": "9f6deeb927",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "m",
    "wdh": [
     0.546,
@@ -190791,7 +190651,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.937 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 0.937 over max 0.7 (vehicle-land)"
     },
     {
      "level": "error",
@@ -190810,7 +190670,7 @@
    "collection": "ken-city",
    "name": "tractor-shovel",
    "hash": "21c68e3b31",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "m",
    "wdh": [
     0.676,
@@ -190862,7 +190722,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.005 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 1.005 over max 0.7 (vehicle-land)"
     },
     {
      "level": "error",
@@ -190881,7 +190741,7 @@
    "collection": "ken-city",
    "name": "tractor",
    "hash": "f8da28161a",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "m",
    "wdh": [
     0.546,
@@ -190932,7 +190792,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.896 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 0.896 over max 0.7 (vehicle-land)"
     },
     {
      "level": "warning",
@@ -191034,7 +190894,7 @@
    "collection": "ken-city",
    "name": "truck-flat",
    "hash": "14128f79a1",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.61,
@@ -191090,7 +190950,7 @@
    "collection": "ken-city",
    "name": "truck",
    "hash": "33f8085733",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.61,
@@ -191147,7 +191007,7 @@
    "collection": "ken-city",
    "name": "van",
    "hash": "604b5f536d",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.61,
@@ -193869,7 +193729,7 @@
    "collection": "ken-mini",
    "name": "wheelchair-deluxe",
    "hash": "7263640867",
-   "kind": "infra-vehicle-land-wheelchair",
+   "kind": "vehicle-land-wheelchair",
    "size": "m",
    "wdh": [
     0.693,
@@ -193924,7 +193784,7 @@
    "collection": "ken-mini",
    "name": "wheelchair-power-deluxe",
    "hash": "1a8d239bc7",
-   "kind": "infra-vehicle-land-wheelchair",
+   "kind": "vehicle-land-wheelchair",
    "size": "m",
    "wdh": [
     0.461,
@@ -193995,7 +193855,7 @@
    "collection": "ken-mini",
    "name": "wheelchair-power",
    "hash": "0f6da71fea",
-   "kind": "infra-vehicle-land-wheelchair",
+   "kind": "vehicle-land-wheelchair",
    "size": "m",
    "wdh": [
     0.575,
@@ -194050,7 +193910,7 @@
    "collection": "ken-mini",
    "name": "wheelchair",
    "hash": "84ac0f1bca",
-   "kind": "infra-vehicle-land-wheelchair",
+   "kind": "vehicle-land-wheelchair",
    "size": "m",
    "wdh": [
     0.599,
@@ -194312,7 +194172,7 @@
     "style-modern"
    ],
    "variant": "ken-commercial/building-b",
-   "thickRel": 1.07
+   "thickRel": 1.08
   },
   {
    "kit": "ken-commercial",
@@ -194374,7 +194234,7 @@
     "style-modern"
    ],
    "variant": "ken-commercial/building-b",
-   "thickRel": 1.09
+   "thickRel": 1.1
   },
   {
    "kit": "ken-commercial",
@@ -194435,7 +194295,7 @@
     "storeys-3",
     "style-modern"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.11
   },
   {
    "kit": "ken-commercial",
@@ -194675,7 +194535,7 @@
     "style-modern"
    ],
    "variant": "ken-commercial/building-h",
-   "thickRel": 1.09
+   "thickRel": 1.1
   },
   {
    "kit": "ken-commercial",
@@ -194735,7 +194595,7 @@
     "style-modern"
    ],
    "variant": "ken-commercial/building-h",
-   "thickRel": 1.23
+   "thickRel": 1.24
   },
   {
    "kit": "ken-commercial",
@@ -194796,7 +194656,7 @@
     "storeys-4",
     "style-modern"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.03
   },
   {
    "kit": "ken-commercial",
@@ -194855,7 +194715,7 @@
     "storeys-3",
     "style-modern"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.98
   },
   {
    "kit": "ken-commercial",
@@ -194914,7 +194774,7 @@
     "storeys-5",
     "style-modern"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.24
   },
   {
    "kit": "ken-commercial",
@@ -194973,7 +194833,7 @@
     "storeys-6",
     "style-modern"
    ],
-   "thickRel": 1.54
+   "thickRel": 1.55
   },
   {
    "kit": "ken-commercial",
@@ -195032,7 +194892,7 @@
     "storeys-6",
     "style-modern"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.92
   },
   {
    "kit": "ken-commercial",
@@ -202808,7 +202668,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.36,
+   "thickRel": 0.37,
    "lint": [
     {
      "level": "warning",
@@ -203943,7 +203803,7 @@
    "kit": "ken-food",
    "name": "knife-block",
    "hash": "b2476be365",
-   "kind": "sweep-block",
+   "kind": "container-block",
    "size": "s",
    "wdh": [
     0.297,
@@ -214435,7 +214295,7 @@
     "ceramic-light",
     "ken"
    ],
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "ken-grave",
@@ -220603,7 +220463,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.84
+   "thickRel": 0.92
   },
   {
    "kit": "ken-industrial",
@@ -220654,7 +220514,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.97
+   "thickRel": 1.05
   },
   {
    "kit": "ken-market",
@@ -220746,7 +220606,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.91
   },
   {
    "kit": "ken-market",
@@ -221390,7 +221250,7 @@
    "collection": "ken-mini",
    "name": "hand-truck",
    "hash": "81dd38c591",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.446,
@@ -221477,7 +221337,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 1.26
+   "thickRel": 1.29
   },
   {
    "kit": "ken-market",
@@ -221728,7 +221588,7 @@
    "collection": "ken-mini",
    "name": "shopping-cart",
    "hash": "d1f07f211c",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.419,
@@ -224382,7 +224242,7 @@
    "kit": "ken-nature",
    "name": "canoe",
    "hash": "168431c126",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "m",
    "wdh": [
     0.36,
@@ -227948,7 +227808,7 @@
    "kit": "ken-pirate",
    "name": "boat-row-large",
    "hash": "c87cb5c6a8",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "l",
    "wdh": [
     1.512,
@@ -227995,7 +227855,7 @@
    "kit": "ken-pirate",
    "name": "boat-row-small",
    "hash": "c28efc1193",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "l",
    "wdh": [
     1.512,
@@ -228175,7 +228035,7 @@
    "kit": "ken-pirate",
    "name": "cannon-ball",
    "hash": "84a6aa037c",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.188,
@@ -228210,7 +228070,7 @@
     "pirate",
     "sailing"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.94
   },
   {
    "kit": "ken-pirate",
@@ -228744,7 +228604,7 @@
    "kit": "ken-pirate",
    "name": "mast-ropes",
    "hash": "9a579a7845",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     1.316,
@@ -228802,7 +228662,7 @@
    "kit": "ken-pirate",
    "name": "mast",
    "hash": "1e5863803b",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     1.316,
@@ -229528,7 +229388,7 @@
    "kit": "ken-pirate",
    "name": "ship-ghost",
    "hash": "fa7f22f966",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.64,
@@ -229581,7 +229441,7 @@
    "kit": "ken-pirate",
    "name": "ship-large",
    "hash": "b708b785a2",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.64,
@@ -229642,7 +229502,7 @@
    "kit": "ken-pirate",
    "name": "ship-medium",
    "hash": "c1293f667e",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.64,
@@ -229703,7 +229563,7 @@
    "kit": "ken-pirate",
    "name": "ship-pirate-large",
    "hash": "0b199d0609",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.64,
@@ -229766,7 +229626,7 @@
    "kit": "ken-pirate",
    "name": "ship-pirate-medium",
    "hash": "840f958a50",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.64,
@@ -229829,7 +229689,7 @@
    "kit": "ken-pirate",
    "name": "ship-pirate-small",
    "hash": "1b2045f6f4",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.64,
@@ -229894,7 +229754,7 @@
    "kit": "ken-pirate",
    "name": "ship-small",
    "hash": "e496512e27",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.64,
@@ -229957,7 +229817,7 @@
    "kit": "ken-pirate",
    "name": "ship-wreck",
    "hash": "0ed37022f8",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.64,
@@ -231975,7 +231835,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.19,
+   "thickRel": 1.2,
    "lint": [
     {
      "level": "warning",
@@ -234664,7 +234524,7 @@
    "collection": "ken-mini",
    "name": "wheelchair",
    "hash": "1c39447247",
-   "kind": "infra-vehicle-land-wheelchair",
+   "kind": "vehicle-land-wheelchair",
    "size": "m",
    "wdh": [
     0.515,
@@ -234906,7 +234766,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 3.55
+   "thickRel": 3.58
   },
   {
    "kit": "ken-racing",
@@ -235585,7 +235445,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.8,
+   "thickRel": 1.96,
    "lint": [
     {
      "level": "warning",
@@ -235642,7 +235502,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.22
+   "thickRel": 1.33
   },
   {
    "kit": "ken-racing",
@@ -235692,7 +235552,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.68
+   "thickRel": 1.83
   },
   {
    "kit": "ken-racing",
@@ -235739,7 +235599,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.29
+   "thickRel": 1.41
   },
   {
    "kit": "ken-racing",
@@ -235786,7 +235646,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.79
+   "thickRel": 1.95
   },
   {
    "kit": "ken-racing",
@@ -236327,7 +236187,7 @@
     "style-other"
    ],
    "variant": "ken-racing/pits-garage",
-   "thickRel": 1.05
+   "thickRel": 1.06
   },
   {
    "kit": "ken-racing",
@@ -236380,7 +236240,7 @@
     "storeys-1",
     "style-other"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.07
   },
   {
    "kit": "ken-racing",
@@ -236479,7 +236339,7 @@
     "storeys-1",
     "style-other"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.79
   },
   {
    "kit": "ken-racing",
@@ -236633,7 +236493,7 @@
    "kit": "ken-racing",
    "name": "race-car-green",
    "hash": "45fd708cb4",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "l",
    "wdh": [
     1.076,
@@ -236684,7 +236544,7 @@
    "kit": "ken-racing",
    "name": "race-car-orange",
    "hash": "8cb2e3078f",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "l",
    "wdh": [
     1.076,
@@ -236735,7 +236595,7 @@
    "kit": "ken-racing",
    "name": "race-car-red",
    "hash": "be99e88892",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "l",
    "wdh": [
     1.076,
@@ -236786,7 +236646,7 @@
    "kit": "ken-racing",
    "name": "race-car-white",
    "hash": "4c4a077505",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "l",
    "wdh": [
     1.076,
@@ -236923,7 +236783,7 @@
     "plastic"
    ],
    "variant": "ken-racing/rail",
-   "thickRel": 1.16
+   "thickRel": 1.19
   },
   {
    "kit": "ken-racing",
@@ -236965,7 +236825,7 @@
     "plastic"
    ],
    "variant": "ken-racing/rail",
-   "thickRel": 1.98
+   "thickRel": 2.03
   },
   {
    "kit": "ken-racing",
@@ -237656,7 +237516,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 1.99
+   "thickRel": 2
   },
   {
    "kit": "ken-roads",
@@ -237758,7 +237618,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 1.15
+   "thickRel": 1.25
   },
   {
    "kit": "ken-roads",
@@ -237809,7 +237669,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 0.72
+   "thickRel": 0.78
   },
   {
    "kit": "ken-roads",
@@ -237860,7 +237720,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 0.48
+   "thickRel": 0.53
   },
   {
    "kit": "ken-roads",
@@ -237908,7 +237768,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.55
+   "thickRel": 0.6
   },
   {
    "kit": "ken-roads",
@@ -237956,7 +237816,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.69
+   "thickRel": 0.76
   },
   {
    "kit": "ken-roads",
@@ -238004,7 +237864,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.45
+   "thickRel": 0.5
   },
   {
    "kit": "ken-roads",
@@ -240674,7 +240534,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.22
   },
   {
    "kit": "ken-skate",
@@ -242867,7 +242727,7 @@
    "kit": "ken-space",
    "name": "craft-cargo-a",
    "hash": "2794d254fc",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.246,
@@ -242919,7 +242779,7 @@
    "kit": "ken-space",
    "name": "craft-cargo-b",
    "hash": "edc26310fd",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.106,
@@ -242971,7 +242831,7 @@
    "kit": "ken-space",
    "name": "craft-miner",
    "hash": "1f0931c710",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.527,
@@ -243022,7 +242882,7 @@
    "kit": "ken-space",
    "name": "craft-racer",
    "hash": "ea5eb7ca2d",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     1.685,
@@ -243073,7 +242933,7 @@
    "kit": "ken-space",
    "name": "craft-speeder-a",
    "hash": "d03deb7126",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.808,
@@ -243125,7 +242985,7 @@
    "kit": "ken-space",
    "name": "craft-speeder-b",
    "hash": "49faa93eda",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.808,
@@ -243177,7 +243037,7 @@
    "kit": "ken-space",
    "name": "craft-speeder-c",
    "hash": "649346bd92",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     3.931,
@@ -243229,7 +243089,7 @@
    "kit": "ken-space",
    "name": "craft-speeder-d",
    "hash": "b52abedf87",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     3.931,
@@ -244195,7 +244055,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.2
+   "thickRel": 1.22
   },
   {
    "kit": "ken-space",
@@ -244248,7 +244108,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.4
+   "thickRel": 1.42
   },
   {
    "kit": "ken-space",
@@ -244302,7 +244162,7 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 0.77
+   "thickRel": 0.78
   },
   {
    "kit": "ken-space",
@@ -244352,7 +244212,7 @@
     "space"
    ],
    "variant": "ken-space/machine-wireless",
-   "thickRel": 0.91
+   "thickRel": 0.92
   },
   {
    "kit": "ken-space",
@@ -244446,7 +244306,7 @@
    "kit": "ken-space",
    "name": "monorail-train-box",
    "hash": "b18b081c9c",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "m",
    "wdh": [
     0.702,
@@ -244493,7 +244353,7 @@
    "kit": "ken-space",
    "name": "monorail-train-cargo",
    "hash": "febd677741",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "m",
    "wdh": [
     0.702,
@@ -244544,7 +244404,7 @@
    "kit": "ken-space",
    "name": "monorail-train-commuter",
    "hash": "6d4f612645",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.842,
@@ -244597,7 +244457,7 @@
    "kit": "ken-space",
    "name": "monorail-train-end",
    "hash": "5ed85c6349",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "m",
    "wdh": [
     0.702,
@@ -244649,7 +244509,7 @@
    "kit": "ken-space",
    "name": "monorail-train-flat",
    "hash": "e7fc8c12c8",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "m",
    "wdh": [
     0.702,
@@ -244696,7 +244556,7 @@
    "kit": "ken-space",
    "name": "monorail-train-freight",
    "hash": "f930c7403b",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.842,
@@ -244752,7 +244612,7 @@
    "kit": "ken-space",
    "name": "monorail-train-front",
    "hash": "b845fddbc9",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "m",
    "wdh": [
     0.842,
@@ -244802,7 +244662,7 @@
    "kit": "ken-space",
    "name": "monorail-train-passenger",
    "hash": "68b4fce0eb",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "m",
    "wdh": [
     0.702,
@@ -245039,7 +244899,7 @@
     "space"
    ],
    "variant": "ken-space/rail",
-   "thickRel": 0.38
+   "thickRel": 0.39
   },
   {
    "kit": "ken-space",
@@ -245083,13 +244943,13 @@
     "space"
    ],
    "variant": "ken-space/rail",
-   "thickRel": 1.01
+   "thickRel": 1.03
   },
   {
    "kit": "ken-space",
    "name": "rocket-a",
    "hash": "cddfe7a93e",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.527,
@@ -245144,7 +245004,7 @@
    "kit": "ken-space",
    "name": "rocket-b",
    "hash": "0760b3b787",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.243,
@@ -245195,7 +245055,7 @@
    "kit": "ken-space",
    "name": "rocket-base-a",
    "hash": "58117031cf",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.527,
@@ -245242,7 +245102,7 @@
    "kit": "ken-space",
    "name": "rocket-base-b",
    "hash": "9db25b09cf",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.527,
@@ -245289,7 +245149,7 @@
    "kit": "ken-space",
    "name": "rocket-fins-a",
    "hash": "01b103272d",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     1.685,
@@ -245336,7 +245196,7 @@
    "kit": "ken-space",
    "name": "rocket-fins-b",
    "hash": "b4492abad9",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     1.685,
@@ -245383,7 +245243,7 @@
    "kit": "ken-space",
    "name": "rocket-fuel-a",
    "hash": "109a8b5835",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "m",
    "wdh": [
     1.404,
@@ -245428,7 +245288,7 @@
    "kit": "ken-space",
    "name": "rocket-fuel-b",
    "hash": "afbeddb186",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "m",
    "wdh": [
     1.404,
@@ -245473,7 +245333,7 @@
    "kit": "ken-space",
    "name": "rocket-sides-a",
    "hash": "db21965fdc",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "m",
    "wdh": [
     1.404,
@@ -245521,7 +245381,7 @@
    "kit": "ken-space",
    "name": "rocket-sides-b",
    "hash": "deefbcf835",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     1.825,
@@ -245568,7 +245428,7 @@
    "kit": "ken-space",
    "name": "rocket-top-a",
    "hash": "ae8f50d6ac",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "m",
    "wdh": [
     1.404,
@@ -245617,7 +245477,7 @@
    "kit": "ken-space",
    "name": "rocket-top-b",
    "hash": "31e1b72659",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     1.404,
@@ -245663,7 +245523,7 @@
    "kit": "ken-space",
    "name": "rover",
    "hash": "937cb5f204",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "m",
    "wdh": [
     0.421,
@@ -246668,7 +246528,7 @@
     "space"
    ],
    "variant": "ken-station/balcony-rail",
-   "thickRel": 2.36
+   "thickRel": 2.42
   },
   {
    "kit": "ken-station",
@@ -246714,7 +246574,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.91
   },
   {
    "kit": "ken-station",
@@ -246761,7 +246621,7 @@
     "space"
    ],
    "variant": "ken-station/balcony-rail",
-   "thickRel": 1.04
+   "thickRel": 1.07
   },
   {
    "kit": "ken-station",
@@ -248030,7 +247890,7 @@
     "space"
    ],
    "variant": "ken-station/rail",
-   "thickRel": 0.88
+   "thickRel": 0.9
   },
   {
    "kit": "ken-station",
@@ -248076,7 +247936,7 @@
     "space"
    ],
    "variant": "ken-station/rail",
-   "thickRel": 1.27
+   "thickRel": 1.31
   },
   {
    "kit": "ken-station",
@@ -248893,7 +248753,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.18
+   "thickRel": 1.19
   },
   {
    "kit": "ken-station",
@@ -248947,7 +248807,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.38
+   "thickRel": 1.4
   },
   {
    "kit": "ken-station",
@@ -254489,7 +254349,7 @@
     "wood-light"
    ],
    "variant": "ken-town/balcony-wall",
-   "thickRel": 0.46,
+   "thickRel": 0.47,
    "lint": [
     {
      "level": "warning",
@@ -254541,7 +254401,7 @@
     "wood-dark"
    ],
    "variant": "ken-town/balcony-wall",
-   "thickRel": 0.45,
+   "thickRel": 0.46,
    "mark": [
     "centered"
    ]
@@ -254690,7 +254550,7 @@
    "collection": "ken-village",
    "name": "cart-high-empty",
    "hash": "2362f8abb4",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.804,
@@ -254739,7 +254599,7 @@
    "collection": "ken-village",
    "name": "cart-high",
    "hash": "d4ceeec033",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.804,
@@ -254791,7 +254651,7 @@
    "collection": "ken-village",
    "name": "cart",
    "hash": "503c766900",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.804,
@@ -258897,7 +258757,7 @@
    "collection": "ken-city",
    "name": "carriage-box",
    "hash": "b086f933f7",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.726,
@@ -258940,7 +258800,7 @@
    "collection": "ken-city",
    "name": "carriage-coal",
    "hash": "83ca44d4b1",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.726,
@@ -258983,7 +258843,7 @@
    "collection": "ken-city",
    "name": "carriage-container-blue",
    "hash": "1dfc92de3a",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.605,
@@ -259027,7 +258887,7 @@
    "collection": "ken-city",
    "name": "carriage-container-green",
    "hash": "2f46890b4e",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.605,
@@ -259071,7 +258931,7 @@
    "collection": "ken-city",
    "name": "carriage-container-red",
    "hash": "65b080759c",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.605,
@@ -259115,7 +258975,7 @@
    "collection": "ken-city",
    "name": "carriage-dirt",
    "hash": "0352c064b0",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.726,
@@ -259161,7 +259021,7 @@
    "collection": "ken-city",
    "name": "carriage-flatbed-wood",
    "hash": "f8d1b51396",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.665,
@@ -259215,7 +259075,7 @@
    "collection": "ken-city",
    "name": "carriage-flatbed",
    "hash": "994eec8934",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.665,
@@ -259265,7 +259125,7 @@
    "collection": "ken-city",
    "name": "carriage-lumber",
    "hash": "1414e1e78d",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.665,
@@ -259320,7 +259180,7 @@
    "collection": "ken-city",
    "name": "carriage-tank-large",
    "hash": "aa008e393f",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.839,
@@ -259363,7 +259223,7 @@
    "collection": "ken-city",
    "name": "carriage-tank",
    "hash": "395aaaf0b4",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.839,
@@ -259406,7 +259266,7 @@
    "collection": "ken-city",
    "name": "carriage-wood",
    "hash": "a3e52756de",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.726,
@@ -259455,7 +259315,7 @@
    "collection": "ken-city",
    "name": "diesel-a-train",
    "hash": "6d2c03be75",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.839,
@@ -259504,7 +259364,7 @@
    "collection": "ken-city",
    "name": "diesel-a",
    "hash": "42f048d02e",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "m",
    "wdh": [
     0.726,
@@ -259562,7 +259422,7 @@
    "collection": "ken-city",
    "name": "diesel-b",
    "hash": "e9992a5bc9",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "m",
    "wdh": [
     0.605,
@@ -259621,7 +259481,7 @@
    "collection": "ken-city",
    "name": "diesel-box-b",
    "hash": "f4026853eb",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.786,
@@ -259675,7 +259535,7 @@
    "collection": "ken-city",
    "name": "diesel-box-c",
    "hash": "88fbae1815",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.817,
@@ -259734,7 +259594,7 @@
    "collection": "ken-city",
    "name": "diesel-box-passenger-train",
    "hash": "4432e9da7f",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.817,
@@ -259798,7 +259658,7 @@
    "collection": "ken-city",
    "name": "diesel-box-train",
    "hash": "936e2a8891",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.817,
@@ -259859,7 +259719,7 @@
    "collection": "ken-city",
    "name": "diesel-box",
    "hash": "2f695c297a",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.817,
@@ -259923,7 +259783,7 @@
    "collection": "ken-city",
    "name": "diesel-c-train",
    "hash": "6210f77443",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.839,
@@ -259982,7 +259842,7 @@
    "collection": "ken-city",
    "name": "diesel-c",
    "hash": "4bf637ce39",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "m",
    "wdh": [
     0.605,
@@ -260032,7 +259892,7 @@
    "collection": "ken-city",
    "name": "locomotive-a-train",
    "hash": "c722d3fa18",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.865,
@@ -260083,7 +259943,7 @@
    "collection": "ken-city",
    "name": "locomotive-a",
    "hash": "7bc656e167",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.865,
@@ -260132,7 +259992,7 @@
    "collection": "ken-city",
    "name": "locomotive-b-passenger-train",
    "hash": "bf7115fc69",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.796,
@@ -260182,7 +260042,7 @@
    "collection": "ken-city",
    "name": "locomotive-b",
    "hash": "21d0af6caa",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.796,
@@ -260231,7 +260091,7 @@
    "collection": "ken-city",
    "name": "locomotive-c",
    "hash": "3f614c945e",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.865,
@@ -260300,7 +260160,7 @@
    "collection": "ken-city",
    "name": "locomotive-passenger-a",
    "hash": "ab8d27c21d",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.722,
@@ -260348,7 +260208,7 @@
    "collection": "ken-city",
    "name": "locomotive-passenger-b",
    "hash": "c3a40e2bff",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "l",
    "wdh": [
     0.754,
@@ -261472,7 +261332,7 @@
    "collection": "ken-city",
    "name": "train-bullet",
    "hash": "3b4f19e2cc",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.799,
@@ -261523,7 +261383,7 @@
    "collection": "ken-city",
    "name": "train-city",
    "hash": "e8b12e74d6",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.787,
@@ -261577,7 +261437,7 @@
    "collection": "ken-city",
    "name": "train-double",
    "hash": "d67d204d39",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.777,
@@ -261631,7 +261491,7 @@
    "collection": "ken-city",
    "name": "train-electric-bullet-b",
    "hash": "fd830496bc",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.787,
@@ -261689,7 +261549,7 @@
    "collection": "ken-city",
    "name": "train-electric-bullet-c",
    "hash": "d1ec7dfb8c",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.787,
@@ -261748,7 +261608,7 @@
    "collection": "ken-city",
    "name": "train-electric-city-b",
    "hash": "3f73c8fff1",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.787,
@@ -261807,7 +261667,7 @@
    "collection": "ken-city",
    "name": "train-electric-city-c",
    "hash": "02d2297104",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.665,
@@ -261865,7 +261725,7 @@
    "collection": "ken-city",
    "name": "train-electric-double-b",
    "hash": "b75ea9d2fa",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.777,
@@ -261917,7 +261777,7 @@
    "collection": "ken-city",
    "name": "train-electric-double-c",
    "hash": "2436533404",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.777,
@@ -261970,7 +261830,7 @@
    "collection": "ken-city",
    "name": "train-electric-square-b",
    "hash": "88abe4c0f1",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.787,
@@ -262029,7 +261889,7 @@
    "collection": "ken-city",
    "name": "train-electric-square-c",
    "hash": "ffe361a444",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.665,
@@ -262088,7 +261948,7 @@
    "collection": "ken-city",
    "name": "train-electric-subway-b",
    "hash": "1245b340d9",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.665,
@@ -262137,7 +261997,7 @@
    "collection": "ken-city",
    "name": "train-electric-subway-c",
    "hash": "eeca60ed19",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.817,
@@ -262194,7 +262054,7 @@
    "collection": "ken-city",
    "name": "train-square",
    "hash": "c720f71cbd",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.782,
@@ -262253,7 +262113,7 @@
    "collection": "ken-city",
    "name": "train-subway",
    "hash": "717c2786eb",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.923,
@@ -262314,7 +262174,7 @@
    "collection": "ken-city",
    "name": "tram-classic",
    "hash": "d174be4e8d",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "m",
    "wdh": [
     0.693,
@@ -262372,7 +262232,7 @@
    "collection": "ken-city",
    "name": "tram-modern",
    "hash": "6264f915d0",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "l",
    "wdh": [
     0.682,
@@ -262430,7 +262290,7 @@
    "collection": "ken-city",
    "name": "tram-round",
    "hash": "1a57b64972",
-   "kind": "infra-vehicle-land-train",
+   "kind": "vehicle-land-train",
    "size": "m",
    "wdh": [
     0.702,
@@ -262578,7 +262438,7 @@
    "collection": "ken-city",
    "name": "boat-fan-anim",
    "hash": "23f793cb2d",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -262631,7 +262491,7 @@
    "collection": "ken-city",
    "name": "boat-fan",
    "hash": "7944149575",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -262681,7 +262541,7 @@
    "collection": "ken-city",
    "name": "boat-fishing-small",
    "hash": "ad42023787",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -262732,7 +262592,7 @@
    "collection": "ken-city",
    "name": "boat-house-a",
    "hash": "2329f60d63",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.62,
@@ -262784,7 +262644,7 @@
    "collection": "ken-city",
    "name": "boat-house-b",
    "hash": "f93c6a4919",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.62,
@@ -262842,7 +262702,7 @@
    "collection": "ken-city",
    "name": "boat-house-c",
    "hash": "24417d92f4",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.62,
@@ -262898,7 +262758,7 @@
    "collection": "ken-city",
    "name": "boat-house-d",
    "hash": "aedc6b2688",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.62,
@@ -262955,7 +262815,7 @@
    "collection": "ken-city",
    "name": "boat-sail-a",
    "hash": "8307c0b277",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263005,7 +262865,7 @@
    "collection": "ken-city",
    "name": "boat-sail-b",
    "hash": "5a8ce3ab5c",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263057,7 +262917,7 @@
    "collection": "ken-city",
    "name": "boat-speed-a",
    "hash": "86e3813539",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263107,7 +262967,7 @@
    "collection": "ken-city",
    "name": "boat-speed-b",
    "hash": "5d77819a0f",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263161,7 +263021,7 @@
    "collection": "ken-city",
    "name": "boat-speed-c",
    "hash": "5db27b6d4e",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263215,7 +263075,7 @@
    "collection": "ken-city",
    "name": "boat-speed-d",
    "hash": "5f8a550f92",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.209,
@@ -263266,7 +263126,7 @@
    "collection": "ken-city",
    "name": "boat-speed-e",
    "hash": "a0e8314d93",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.209,
@@ -263317,7 +263177,7 @@
    "collection": "ken-city",
    "name": "boat-speed-f",
    "hash": "4ff8058ae8",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.33,
@@ -263371,7 +263231,7 @@
    "collection": "ken-city",
    "name": "boat-speed-g",
    "hash": "d81fc3d9bd",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263421,7 +263281,7 @@
    "collection": "ken-city",
    "name": "boat-speed-h",
    "hash": "61e0823a3a",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263475,7 +263335,7 @@
    "collection": "ken-city",
    "name": "boat-speed-i",
    "hash": "ad713cb5fc",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263525,7 +263385,7 @@
    "collection": "ken-city",
    "name": "boat-speed-j",
    "hash": "aeb524ec5e",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263576,7 +263436,7 @@
    "collection": "ken-city",
    "name": "boat-tow-a-anim",
    "hash": "11b813d4ff",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.655,
@@ -263639,7 +263499,7 @@
    "collection": "ken-city",
    "name": "boat-tow-a",
    "hash": "119d851182",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.655,
@@ -263694,7 +263554,7 @@
    "collection": "ken-city",
    "name": "boat-tow-b-anim",
    "hash": "2ebc7a61e0",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.655,
@@ -263755,7 +263615,7 @@
    "collection": "ken-city",
    "name": "boat-tow-b",
    "hash": "be501a747d",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.655,
@@ -263810,7 +263670,7 @@
    "collection": "ken-city",
    "name": "boat-tug-a-anim",
    "hash": "90eb3033d3",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263872,7 +263732,7 @@
    "collection": "ken-city",
    "name": "boat-tug-a",
    "hash": "d70124cb5a",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263926,7 +263786,7 @@
    "collection": "ken-city",
    "name": "boat-tug-b-anim",
    "hash": "fb4cca68e1",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -263989,7 +263849,7 @@
    "collection": "ken-city",
    "name": "boat-tug-b",
    "hash": "051a433950",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -264044,7 +263904,7 @@
    "collection": "ken-city",
    "name": "boat-tug-c",
    "hash": "3eabe6cbe1",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.08,
@@ -264422,7 +264282,7 @@
    "collection": "ken-city",
    "name": "ship-cargo-a-anim",
    "hash": "fbfdb8f45b",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.37,
@@ -264484,7 +264344,7 @@
    "collection": "ken-city",
    "name": "ship-cargo-a",
    "hash": "a375ffd2e1",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.37,
@@ -264540,7 +264400,7 @@
    "collection": "ken-city",
    "name": "ship-cargo-b-anim",
    "hash": "69cb3e3462",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.37,
@@ -264603,7 +264463,7 @@
    "collection": "ken-city",
    "name": "ship-cargo-b",
    "hash": "26ce4eec5b",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.37,
@@ -264660,7 +264520,7 @@
    "collection": "ken-city",
    "name": "ship-cargo-c",
    "hash": "58dab25436",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.37,
@@ -264712,7 +264572,7 @@
    "collection": "ken-city",
    "name": "ship-ocean-liner-anim",
    "hash": "fa6e5803a3",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.88,
@@ -264775,7 +264635,7 @@
    "collection": "ken-city",
    "name": "ship-ocean-liner-small-anim",
    "hash": "9b13ac4b7f",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.937,
@@ -264842,7 +264702,7 @@
    "collection": "ken-city",
    "name": "ship-ocean-liner-small",
    "hash": "2671ff2eaf",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.937,
@@ -264903,7 +264763,7 @@
    "collection": "ken-city",
    "name": "ship-ocean-liner",
    "hash": "06ba8aa6c3",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.88,
@@ -268055,7 +267915,7 @@
    "kit": "lowbudget",
    "name": "digger-a",
    "hash": "0da7e28d2c",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "m",
    "wdh": [
     0.551,
@@ -268101,7 +267961,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.032 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 1.032 over max 0.7 (vehicle-land)"
     }
    ]
   },
@@ -268109,7 +267969,7 @@
    "kit": "lowbudget",
    "name": "digger-b",
    "hash": "0d7632c8f7",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "l",
    "wdh": [
     0.622,
@@ -268155,7 +268015,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.617 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 1.617 over max 0.7 (vehicle-land)"
     },
     {
      "level": "warning",
@@ -268168,7 +268028,7 @@
    "kit": "lowbudget",
    "name": "digger-c",
    "hash": "dfa92f733b",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "m",
    "wdh": [
     0.551,
@@ -268213,7 +268073,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.967 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 0.967 over max 0.7 (vehicle-land)"
     },
     {
      "level": "warning",
@@ -268671,7 +268531,7 @@
      }
     }
    ],
-   "thickRel": 0.73,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -271599,7 +271459,7 @@
    "kit": "lpa-construction",
    "name": "wheelbarrow",
    "hash": "bf2521abd3",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.358,
@@ -271728,7 +271588,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/work-light-a",
-   "thickRel": 0.94
+   "thickRel": 0.95
   },
   {
    "kit": "lpa-construction",
@@ -271774,7 +271634,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/work-light-a",
-   "thickRel": 0.58
+   "thickRel": 0.59
   },
   {
    "kit": "lpa-desert",
@@ -273776,7 +273636,7 @@
     "ceramic-light",
     "lpa"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.96
   },
   {
    "kit": "lpa-home",
@@ -275043,7 +274903,7 @@
    "kit": "lpa-home",
    "name": "knife-block",
    "hash": "ccfd9ac409",
-   "kind": "sweep-block",
+   "kind": "container-block",
    "size": "s",
    "wdh": [
     0.142,
@@ -275076,7 +274936,7 @@
     "lpa",
     "wood-mid"
    ],
-   "thickRel": 1.25
+   "thickRel": 0.95
   },
   {
    "kit": "lpa-home",
@@ -277283,7 +277143,7 @@
    "kit": "lpa-tools",
    "name": "stone-arrow",
    "hash": "26f436f0d9",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.034,
@@ -277327,14 +277187,7 @@
     "wood-dark"
    ],
    "variant": "lpa-tools/stone-arrow",
-   "thickRel": 1.5,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0061 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.55
   },
   {
    "kit": "lpa-tools",
@@ -277777,7 +277630,7 @@
    "kit": "lpa-tools",
    "name": "wooden-arrow",
    "hash": "4c1dd4da25",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.028,
@@ -277818,14 +277671,7 @@
     "wood-mid"
    ],
    "variant": "lpa-tools/stone-arrow",
-   "thickRel": 1.67,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0117 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.73
   },
   {
    "kit": "lpa-tools",
@@ -278199,7 +278045,7 @@
    "kit": "lpa-weapons",
    "name": "arrow",
    "hash": "d6ebc8bf9a",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.053,
@@ -278240,19 +278086,7 @@
     "textile-cloth-light",
     "wood-mid"
    ],
-   "thickRel": 1,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0114 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.03
   },
   {
    "kit": "lpa-weapons",
@@ -278301,7 +278135,7 @@
    "kit": "lpa-weapons",
    "name": "ballista-bolt",
    "hash": "92f2a95e39",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "m",
    "wdh": [
     0.053,
@@ -278339,14 +278173,7 @@
     "scale-big",
     "wood-mid"
    ],
-   "thickRel": 2.29,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "scale-big not on sweep-ammo (kind sets no scale)"
-    }
-   ]
+   "thickRel": 2.37
   },
   {
    "kit": "lpa-weapons",
@@ -278579,7 +278406,7 @@
    "kit": "lpa-weapons",
    "name": "catapult-boulder",
    "hash": "07e91a0d98",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.435,
@@ -278614,14 +278441,7 @@
     "stone-rock"
    ],
    "variant": "lpa-weapons/catapult-boulder",
-   "thickRel": 0.9,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "scale-big not on sweep-ammo (kind sets no scale)"
-    }
-   ]
+   "thickRel": 0.93
   },
   {
    "kit": "lpa-weapons",
@@ -280282,7 +280102,7 @@
    "kit": "lpa-weapons",
    "name": "trebuchet-rock",
    "hash": "f0804b31bc",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.183,
@@ -280316,7 +280136,7 @@
     "stone-rock"
    ],
    "variant": "lpa-weapons/catapult-boulder",
-   "thickRel": 0.89
+   "thickRel": 0.92
   },
   {
    "kit": "lpa-weapons",
@@ -281460,7 +281280,7 @@
    "kit": "lpa-west",
    "name": "cart-a",
    "hash": "5bd989f0e2",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.439,
@@ -281511,7 +281331,7 @@
    "kit": "lpa-west",
    "name": "cart-b",
    "hash": "e2cf0a71cc",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.444,
@@ -281562,7 +281382,7 @@
    "kit": "lpa-west",
    "name": "cart-c",
    "hash": "f06a34f62d",
-   "kind": "infra-vehicle-land-wagon",
+   "kind": "vehicle-land-wagon",
    "size": "m",
    "wdh": [
     0.462,
@@ -282915,7 +282735,7 @@
    "kit": "lpa-west",
    "name": "gallows",
    "hash": "56515051a1",
-   "kind": "sweep-execution",
+   "kind": "infra-execution",
    "size": "m",
    "wdh": [
     1.231,
@@ -283431,7 +283251,7 @@
     "lpa",
     "wood-light"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.9
   },
   {
    "kit": "lpa-west",
@@ -285187,7 +285007,7 @@
    "kit": "lpa-west",
    "name": "stagecoach",
    "hash": "ee1cf80e2c",
-   "kind": "infra-vehicle-land-wagon",
+   "kind": "vehicle-land-wagon",
    "size": "l",
    "wdh": [
     1.61,
@@ -286413,7 +286233,7 @@
     "metal-iron-dark",
     "tba"
    ],
-   "thickRel": 1.73
+   "thickRel": 1.88
   },
   {
    "kit": "lpa-west",
@@ -286858,7 +286678,7 @@
    "kit": "m3-base",
    "name": "9mm-bullet",
    "hash": "d3f36df8c0",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.018,
@@ -286896,14 +286716,7 @@
     "metal-gold",
     "pickup"
    ],
-   "thickRel": 1.25,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0158 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.29
   },
   {
    "kit": "m3-base",
@@ -287589,7 +287402,7 @@
    "kit": "m3-base",
    "name": "arrowhead",
    "hash": "912f67554c",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.056,
@@ -287623,14 +287436,7 @@
     "m3",
     "stone-rock"
    ],
-   "variant": "m3-base/arrowhead",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0067 wants min 0.026"
-    }
-   ]
+   "variant": "m3-base/arrowhead"
   },
   {
    "kit": "m3-base",
@@ -288238,7 +288044,7 @@
    "kit": "m3-base",
    "name": "barbed-arrowhead",
    "hash": "c89ee52a6b",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.062,
@@ -288272,14 +288078,7 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/arrowhead",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0066 wants min 0.026"
-    }
-   ]
+   "variant": "m3-base/arrowhead"
   },
   {
    "kit": "m3-base",
@@ -289359,7 +289158,7 @@
     "m3"
    ],
    "variant": "m3-base/bowl-01",
-   "thickRel": 0.98
+   "thickRel": 0.97
   },
   {
    "kit": "m3-base",
@@ -289399,7 +289198,7 @@
     "m3"
    ],
    "variant": "m3-base/bowl-01",
-   "thickRel": 0.92
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -289667,7 +289466,7 @@
    "kit": "m3-base",
    "name": "bronze-elliptical-leaf",
    "hash": "b2d8b608f2",
-   "kind": "sweep",
+   "kind": "decor",
    "size": "s",
    "wdh": [
     0.066,
@@ -289700,13 +289499,6 @@
     "comp",
     "m3",
     "metal-gold"
-   ],
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0156 wants min 0.026"
-    }
    ]
   },
   {
@@ -291188,7 +290980,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 1.78
+   "thickRel": 1.8
   },
   {
    "kit": "m3-base",
@@ -292605,7 +292397,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.25
+   "thickRel": 0.26
   },
   {
    "kit": "m3-base",
@@ -293571,7 +293363,7 @@
     "metal-iron-mid",
     "stone-masonry-light"
    ],
-   "thickRel": 0.89,
+   "thickRel": 0.92,
    "lint": [
     {
      "level": "warning",
@@ -294516,7 +294308,7 @@
    "kit": "m3-base",
    "name": "cycle-mid-stand",
    "hash": "4d44262460",
-   "kind": "sweep",
+   "kind": "infra-barrier-post",
    "size": "m",
    "wdh": [
     0.542,
@@ -294551,13 +294343,20 @@
     "metal-iron-dark"
    ],
    "variant": "m3-base/cycle-mid-stand",
-   "thickRel": 0.46
+   "thickRel": 0.22,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.22 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "cycle-stand",
    "hash": "0dd96d5955",
-   "kind": "sweep",
+   "kind": "infra-barrier-post",
    "size": "m",
    "wdh": [
     0.538,
@@ -294591,7 +294390,14 @@
     "metal-iron-dark"
    ],
    "variant": "m3-base/cycle-mid-stand",
-   "thickRel": 0.41
+   "thickRel": 0.2,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.2 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -295034,7 +294840,7 @@
     "metal-iron-dark"
    ],
    "variant": "m3-base/decorative-bollard-01",
-   "thickRel": 1.07
+   "thickRel": 1.1
   },
   {
    "kit": "m3-base",
@@ -295076,7 +294882,7 @@
     "metal-iron-dark"
    ],
    "variant": "m3-base/decorative-bollard-01",
-   "thickRel": 0.97
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -295613,7 +295419,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.55
+   "thickRel": 1.57
   },
   {
    "kit": "m3-base",
@@ -295819,7 +295625,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.34
   },
   {
    "kit": "m3-base",
@@ -296478,7 +296284,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 6.35,
+   "thickRel": 6.44,
    "lint": [
     {
      "level": "error",
@@ -297544,7 +297350,7 @@
    "kit": "m3-base",
    "name": "fire-arrowhead",
    "hash": "c2fb4cd459",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.048,
@@ -297577,13 +297383,6 @@
     "comp",
     "m3",
     "metal-steel"
-   ],
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0069 wants min 0.026"
-    }
    ]
   },
   {
@@ -299061,7 +298860,7 @@
     "ceramic-light",
     "m3"
    ],
-   "thickRel": 1.35
+   "thickRel": 1.33
   },
   {
    "kit": "m3-base",
@@ -299907,7 +299706,7 @@
    "kit": "m3-base",
    "name": "glider",
    "hash": "9cbdf01093",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     2.5,
@@ -301009,7 +300808,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.5,
+   "thickRel": 0.51,
    "lint": [
     {
      "level": "warning",
@@ -301061,7 +300860,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/guitar-wall-hanger-01",
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "m3-base",
@@ -301106,7 +300905,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/guitar-wall-hanger-01",
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "m3-base",
@@ -307342,7 +307141,7 @@
    "kit": "m3-base",
    "name": "luggage-tag",
    "hash": "1ba8fbdc35",
-   "kind": "sweep",
+   "kind": "resource-consumable-office",
    "size": "s",
    "wdh": [
     0.062,
@@ -307376,14 +307175,7 @@
     "paper-sheet",
     "pickup"
    ],
-   "thickRel": 0.71,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.006 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.36
   },
   {
    "kit": "m3-base",
@@ -310250,7 +310042,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.07,
+   "thickRel": 1.08,
    "lint": [
     {
      "level": "warning",
@@ -311815,7 +311607,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 1.1,
+   "thickRel": 1.13,
    "lint": [
     {
      "level": "error",
@@ -312797,12 +312589,12 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.41,
+   "thickRel": 0.42,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
+     "text": "I01 thickRel 0.42 wants min 0.5"
     },
     {
      "level": "warning",
@@ -313520,7 +313312,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "m3-base",
@@ -313916,7 +313708,7 @@
      }
     }
    ],
-   "thickRel": 0.34,
+   "thickRel": 0.35,
    "lint": [
     {
      "level": "warning",
@@ -315548,7 +315340,7 @@
     "m3"
    ],
    "variant": "m3-base/roman-pottery-08",
-   "thickRel": 0.83
+   "thickRel": 0.82
   },
   {
    "kit": "m3-base",
@@ -315589,7 +315381,7 @@
     "m3"
    ],
    "variant": "m3-base/roman-pottery-08",
-   "thickRel": 0.86
+   "thickRel": 0.85
   },
   {
    "kit": "m3-base",
@@ -315629,7 +315421,7 @@
     "m3"
    ],
    "variant": "m3-base/roman-pottery-08",
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "m3-base",
@@ -315669,7 +315461,7 @@
     "m3"
    ],
    "variant": "m3-base/roman-pottery-08",
-   "thickRel": 0.91
+   "thickRel": 0.9
   },
   {
    "kit": "m3-base",
@@ -316460,7 +316252,7 @@
    "kit": "m3-base",
    "name": "sack-truck",
    "hash": "af198c6b8e",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.266,
@@ -316925,7 +316717,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.53,
+   "thickRel": 0.54,
    "lint": [
     {
      "level": "warning",
@@ -318087,7 +317879,7 @@
    "kit": "m3-base",
    "name": "skiff-01",
    "hash": "b4c0e73161",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "l",
    "wdh": [
     0.524,
@@ -318169,12 +317961,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.33,
+   "thickRel": 0.34,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.33 wants min 0.5"
+     "text": "I01 thickRel 0.34 wants min 0.5"
     },
     {
      "level": "warning",
@@ -319282,7 +319074,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.41
   },
   {
    "kit": "m3-base",
@@ -319928,7 +319720,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.85
   },
   {
    "kit": "m3-base",
@@ -320426,7 +320218,7 @@
     "m3",
     "paper-sheet"
    ],
-   "thickRel": 0.55
+   "thickRel": 0.56
   },
   {
    "kit": "m3-base",
@@ -322692,7 +322484,7 @@
    "kit": "m3-base",
    "name": "trunk-protection-railing",
    "hash": "6a1d28c028",
-   "kind": "sweep",
+   "kind": "infra-barrier-railing",
    "size": "m",
    "wdh": [
     1.05,
@@ -322726,7 +322518,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.3
+   "thickRel": 0.39
   },
   {
    "kit": "m3-base",
@@ -322812,7 +322604,7 @@
    "kit": "m3-base",
    "name": "u-arrowhead",
    "hash": "ac81c167c6",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.11,
@@ -322845,13 +322637,6 @@
     "comp",
     "m3",
     "metal-steel"
-   ],
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
-    }
    ]
   },
   {
@@ -323024,7 +322809,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.6,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "error",
@@ -324273,7 +324058,7 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.02
   },
   {
    "kit": "m3-base",
@@ -324416,7 +324201,7 @@
    "kit": "m3-base",
    "name": "wheelbarrow",
    "hash": "7c59956d26",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.424,
@@ -324470,7 +324255,7 @@
    "kit": "m3-base",
    "name": "wheelchair-01",
    "hash": "fe66f499a9",
-   "kind": "infra-vehicle-land-wheelchair",
+   "kind": "vehicle-land-wheelchair",
    "size": "m",
    "wdh": [
     0.464,
@@ -325293,7 +325078,7 @@
     "m3",
     "wood-dark"
    ],
-   "thickRel": 1.09
+   "thickRel": 1.12
   },
   {
    "kit": "m3-base",
@@ -325495,7 +325280,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/wooden-bowl-01",
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "m3-base",
@@ -325535,7 +325320,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/wooden-bowl-01",
-   "thickRel": 0.91
+   "thickRel": 0.9
   },
   {
    "kit": "m3-base",
@@ -325989,7 +325774,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 0.54
+   "thickRel": 0.55
   },
   {
    "kit": "m3-base",
@@ -326203,7 +325988,7 @@
     "m3",
     "wood-dark"
    ],
-   "thickRel": 1.29
+   "thickRel": 1.33
   },
   {
    "kit": "m3-base",
@@ -328179,7 +327964,7 @@
      }
     }
    ],
-   "thickRel": 0.26,
+   "thickRel": 0.27,
    "lint": [
     {
      "level": "warning",
@@ -328189,7 +327974,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.26 wants min 0.5"
+     "text": "I01 thickRel 0.27 wants min 0.5"
     },
     {
      "level": "warning",
@@ -335076,7 +334861,7 @@
     "pm",
     "wood-dark"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.6
   },
   {
    "kit": "pm-store",
@@ -336460,7 +336245,7 @@
    "kit": "pm-store",
    "name": "tank",
    "hash": "49aa6ab79d",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "l",
    "wdh": [
     0.903,
@@ -336516,7 +336301,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.726 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 1.726 over max 0.7 (vehicle-land)"
     },
     {
      "level": "warning",
@@ -339873,7 +339658,7 @@
     "ceramic-light"
    ],
    "variant": "props/plate-b",
-   "thickRel": 0.95
+   "thickRel": 0.94
   },
   {
    "kit": "props",
@@ -339912,7 +339697,7 @@
     "ceramic-light"
    ],
    "variant": "props/plate-b",
-   "thickRel": 0.67
+   "thickRel": 0.66
   },
   {
    "kit": "props",
@@ -341934,7 +341719,7 @@
     "qua"
    ],
    "variant": "quat-apocalypse/traffic-barrier",
-   "thickRel": 0.87
+   "thickRel": 0.88
   },
   {
    "kit": "quat-apocalypse",
@@ -342031,7 +341816,7 @@
     "qua",
     "rubber"
    ],
-   "thickRel": 1.57,
+   "thickRel": 1.59,
    "lint": [
     {
      "level": "warning",
@@ -342585,7 +342370,7 @@
    "kit": "quat-buildings",
    "name": "hospital",
    "hash": "0f1eb85666",
-   "kind": "sweep",
+   "kind": "building-finished-work-commercial",
    "size": "l",
    "wdh": [
     4.098,
@@ -342637,14 +342422,7 @@
     "storeys-4",
     "style-modern"
    ],
-   "thickRel": 1.3,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G15 bands 7 wants max 6"
-    }
-   ]
+   "thickRel": 0.83
   },
   {
    "kit": "quat-buildings",
@@ -342997,7 +342775,7 @@
     "style-modern",
     "textile-cloth-dark"
    ],
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "quat-buildings-2",
@@ -344676,7 +344454,7 @@
     "metal-iron-dark",
     "qua"
    ],
-   "thickRel": 3.35,
+   "thickRel": 3.44,
    "lint": [
     {
      "level": "warning",
@@ -347473,7 +347251,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.52,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "warning",
@@ -349114,7 +348892,7 @@
    "kit": "quat-essentials",
    "name": "smg-magazine",
    "hash": "b26f272a09",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.037,
@@ -349152,20 +348930,13 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.1,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0087 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.14
   },
   {
    "kit": "quat-essentials",
    "name": "sniper-magazine",
    "hash": "5d89791872",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.122,
@@ -349203,17 +348974,12 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.4,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.4 wants min 0.5"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0089 wants min 0.026"
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -351576,7 +351342,7 @@
    "collection": "quat-sea",
    "name": "rowboat",
    "hash": "de04228e45",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "m",
    "wdh": [
     0.514,
@@ -354884,7 +354650,7 @@
     "qua",
     "special-liquid"
    ],
-   "thickRel": 1.99,
+   "thickRel": 1.96,
    "lint": [
     {
      "level": "warning",
@@ -362088,7 +361854,7 @@
    "collection": "quat-medieval",
    "name": "cart",
    "hash": "d7ab9c2460",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.508,
@@ -362679,7 +362445,7 @@
     "style-medieval",
     "wood-dark"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.71
   },
   {
    "kit": "quat-medieval",
@@ -364698,7 +364464,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.22
   },
   {
    "kit": "quat-megakit",
@@ -365602,7 +365368,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.86
   },
   {
    "kit": "quat-megakit",
@@ -365644,7 +365410,7 @@
     "space"
    ],
    "variant": "quat-megakit/rail-round-big",
-   "thickRel": 0.36
+   "thickRel": 0.37
   },
   {
    "kit": "quat-megakit",
@@ -365686,7 +365452,7 @@
     "space"
    ],
    "variant": "quat-megakit/rail-round-big",
-   "thickRel": 0.47
+   "thickRel": 0.48
   },
   {
    "kit": "quat-megakit",
@@ -369892,7 +369658,7 @@
    "kit": "quat-pirate",
    "name": "cannonball",
    "hash": "e4fe635336",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.158,
@@ -369927,7 +369693,7 @@
     "qua",
     "sailing"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.96
   },
   {
    "kit": "quat-pirate",
@@ -371798,7 +371564,7 @@
    "kit": "quat-pirate",
    "name": "ship-large",
    "hash": "dd16bc13b1",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.018,
@@ -371863,7 +371629,7 @@
    "kit": "quat-pirate",
    "name": "ship-small",
    "hash": "5659016e41",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.413,
@@ -375450,7 +375216,7 @@
    "kit": "quat-props",
    "name": "stall-cart",
    "hash": "d88d889947",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     1.136,
@@ -375496,7 +375262,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 1.136 over max 0.95 (infra-vehicle-land-handcart)"
+     "text": "longest 1.136 over max 0.95 (vehicle-land-handcart)"
     },
     {
      "level": "error",
@@ -376147,7 +375913,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.5
+   "thickRel": 0.51
   },
   {
    "kit": "quat-props",
@@ -376497,7 +376263,7 @@
    "kit": "quat-rpg",
    "name": "arrow-golden",
    "hash": "afeb9ed5c0",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.035,
@@ -376536,25 +376302,13 @@
     "wood-dark"
    ],
    "variant": "quat-rpg/arrow",
-   "thickRel": 1.19,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0115 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0067 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.23
   },
   {
    "kit": "quat-rpg",
    "name": "arrow",
    "hash": "a1de54dfcd",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.035,
@@ -376595,19 +376349,7 @@
     "wood-dark"
    ],
    "variant": "quat-rpg/arrow",
-   "thickRel": 1.19,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0115 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0067 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.23
   },
   {
    "kit": "quat-rpg",
@@ -377858,7 +377600,7 @@
    "kit": "quat-rpg",
    "name": "dart",
    "hash": "a62ba6ae7d",
-   "kind": "sweep",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.064,
@@ -377898,19 +377640,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.41,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.016 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0095 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.74
   },
   {
    "kit": "quat-rpg",
@@ -378444,7 +378174,7 @@
     "pickup",
     "qua"
    ],
-   "thickRel": 1.28,
+   "thickRel": 1.3,
    "lint": [
     {
      "level": "warning",
@@ -380994,7 +380724,7 @@
    "kit": "quat-ruins",
    "name": "cart",
    "hash": "d1be297159",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     1.131,
@@ -384604,7 +384334,7 @@
    "kit": "quat-ships",
    "name": "boat-sail",
    "hash": "9c7cd49f7c",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     0.872,
@@ -384663,7 +384393,7 @@
    "kit": "quat-ships",
    "name": "boat",
    "hash": "dae362d091",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "m",
    "wdh": [
     0.493,
@@ -384714,7 +384444,7 @@
    "kit": "quat-ships",
    "name": "cruise-ship",
    "hash": "907a80d3fe",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     5.5,
@@ -384761,7 +384491,7 @@
    "kit": "quat-ships",
    "name": "lifeboat",
    "hash": "e3c2fc8c98",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     0.944,
@@ -384808,7 +384538,7 @@
    "kit": "quat-ships",
    "name": "ship-sail",
    "hash": "7eb7e6e942",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.286,
@@ -384863,7 +384593,7 @@
    "kit": "quat-ships",
    "name": "viking-boat",
    "hash": "5de0e84fb1",
-   "kind": "infra-vehicle-water-ship",
+   "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
     2.127,
@@ -388392,7 +388122,7 @@
    "kit": "quat-space",
    "name": "pickup-bullets",
    "hash": "ffd8e2dadb",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.182,
@@ -389754,7 +389484,7 @@
    "kit": "quat-space",
    "name": "rover-long",
    "hash": "d2a8be5fef",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "m",
    "wdh": [
     1.008,
@@ -389809,7 +389539,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.448 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 1.448 over max 0.7 (vehicle-land)"
     },
     {
      "level": "warning",
@@ -389822,7 +389552,7 @@
    "kit": "quat-space",
    "name": "rover-round",
    "hash": "00fbe84467",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "m",
    "wdh": [
     1.273,
@@ -389873,7 +389603,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.273 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 1.273 over max 0.7 (vehicle-land)"
     },
     {
      "level": "warning",
@@ -389886,7 +389616,7 @@
    "kit": "quat-space",
    "name": "rover",
    "hash": "a96617fb10",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "m",
    "wdh": [
     1.008,
@@ -389941,7 +389671,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.135 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 1.135 over max 0.7 (vehicle-land)"
     },
     {
      "level": "warning",
@@ -390095,7 +389825,7 @@
    "kit": "quat-space",
    "name": "spaceship-a",
    "hash": "add6d4e242",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.189,
@@ -390151,7 +389881,7 @@
    "kit": "quat-space",
    "name": "spaceship-b",
    "hash": "666fe8e582",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.451,
@@ -390202,7 +389932,7 @@
    "kit": "quat-space",
    "name": "spaceship-c",
    "hash": "5f8f4c2305",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.557,
@@ -390255,7 +389985,7 @@
    "kit": "quat-space",
    "name": "spaceship-d",
    "hash": "b6d4c414ac",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     1.614,
@@ -390915,7 +390645,7 @@
     "hop-settle"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.64,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "error",
@@ -390970,7 +390700,7 @@
     "qua"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.64,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "error",
@@ -391711,7 +391441,7 @@
    "kit": "quat-survival",
    "name": "raft",
    "hash": "f074ee74e4",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     0.853,
@@ -392195,7 +391925,7 @@
     "ceramic-mid",
     "qua"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.01
   },
   {
    "kit": "quat-sushi",
@@ -393830,7 +393560,7 @@
    "kit": "quat-sushi",
    "name": "knife-block",
    "hash": "08113b1a65",
-   "kind": "sweep-block",
+   "kind": "container-block",
    "size": "s",
    "wdh": [
     0.123,
@@ -395199,7 +394929,7 @@
    "kit": "quat-sushi",
    "name": "sushi-truck",
    "hash": "a870f8c9cc",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     1.062,
@@ -402218,7 +401948,7 @@
    "kit": "rgp-asia",
    "name": "boat",
    "hash": "e6f1edf2ef",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "l",
    "wdh": [
     0.725,
@@ -402268,7 +401998,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 3.318 over max 2.5 (infra-vehicle-water-boat-rowboat)"
+     "text": "longest 3.318 over max 2.5 (vehicle-water-boat-rowboat)"
     },
     {
      "level": "warning",
@@ -402317,7 +402047,7 @@
     "rgp"
    ],
    "variant": "rgp-asia/bowl",
-   "thickRel": 1.39
+   "thickRel": 1.37
   },
   {
    "kit": "rgp-asia",
@@ -402358,13 +402088,13 @@
     "rgp"
    ],
    "variant": "rgp-asia/bowl",
-   "thickRel": 1.08
+   "thickRel": 1.06
   },
   {
    "kit": "rgp-asia",
    "name": "cart",
    "hash": "eb3a3dcb34",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.637,
@@ -406068,7 +405798,7 @@
    "kit": "rgp-cars",
    "name": "ambulance",
    "hash": "c88077a599",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.712,
@@ -406131,7 +405861,7 @@
    "kit": "rgp-cars",
    "name": "bus",
    "hash": "5d9699c8ac",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.857,
@@ -406193,7 +405923,7 @@
    "kit": "rgp-cars",
    "name": "hatchback",
    "hash": "2c09952bde",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.628,
@@ -406250,7 +405980,7 @@
    "kit": "rgp-cars",
    "name": "ice-cream-truck-azure",
    "hash": "4b11eb6b48",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "m",
    "wdh": [
     0.801,
@@ -406313,7 +406043,7 @@
    "kit": "rgp-cars",
    "name": "ice-cream-truck-ivory",
    "hash": "f7a8803986",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "m",
    "wdh": [
     0.801,
@@ -406374,7 +406104,7 @@
    "kit": "rgp-cars",
    "name": "pickup",
    "hash": "76da940851",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.652,
@@ -406437,7 +406167,7 @@
    "kit": "rgp-cars",
    "name": "police-car",
    "hash": "b4c65560f7",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.589,
@@ -406507,7 +406237,7 @@
    "kit": "rgp-cars",
    "name": "sedan",
    "hash": "39fb00a2db",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.652,
@@ -406570,7 +406300,7 @@
    "kit": "rgp-cars",
    "name": "sports-car",
    "hash": "82b3dfcf7c",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.672,
@@ -406632,7 +406362,7 @@
    "kit": "rgp-cars",
    "name": "swat-truck",
    "hash": "d52bf17087",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.737,
@@ -406689,7 +406419,7 @@
    "kit": "rgp-cars",
    "name": "taxi",
    "hash": "3efcce73df",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "m",
    "wdh": [
     0.652,
@@ -407957,7 +407687,7 @@
    "collection": "rgp",
    "name": "arrow",
    "hash": "4a92b97ca0",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.044,
@@ -407997,19 +407727,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 1.16,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0106 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0077 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.2
   },
   {
    "kit": "rgp-medieval",
@@ -410019,7 +409737,7 @@
    "collection": "rgp",
    "name": "handcart",
    "hash": "20eca72c87",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.587,
@@ -413747,7 +413465,7 @@
    "collection": "rgp",
    "name": "rowboat",
    "hash": "9fb0497a61",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "l",
    "wdh": [
     0.908,
@@ -414760,7 +414478,7 @@
     "wood-light"
    ],
    "variant": "rgp-medieval/stakes-a",
-   "thickRel": 0.44,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
@@ -414812,7 +414530,7 @@
     "wood-light"
    ],
    "variant": "rgp-medieval/stakes-a",
-   "thickRel": 0.54,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "warning",
@@ -415485,7 +415203,7 @@
    "collection": "rgp",
    "name": "wagon",
    "hash": "a1b81f74f7",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.577,
@@ -415775,7 +415493,7 @@
    "collection": "rgp",
    "name": "wheelbarrow",
    "hash": "91402cbc33",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.276,
@@ -416349,7 +416067,7 @@
     "sailing",
     "wood-dark"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.78
   },
   {
    "kit": "rgp-props",
@@ -416444,7 +416162,7 @@
    "kit": "rgp-props",
    "name": "cart-1-a",
    "hash": "c73ed25eae",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.625,
@@ -418250,7 +417968,7 @@
    "collection": "rgp",
    "name": "arrow-a",
    "hash": "a0f26bce9d",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.054,
@@ -418291,26 +418009,14 @@
     "wood-dark"
    ],
    "variant": "rgp-weapons/arrow-a",
-   "thickRel": 0.82,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0154 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0076 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.85
   },
   {
    "kit": "rgp-weapons",
    "collection": "rgp",
    "name": "arrow-b",
    "hash": "6557799459",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.053,
@@ -418351,19 +418057,7 @@
     "wood-dark"
    ],
    "variant": "rgp-weapons/arrow-a",
-   "thickRel": 0.82,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0147 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0079 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.85
   },
   {
    "kit": "rgp-weapons",
@@ -419613,7 +419307,7 @@
     "wood-mid"
    ],
    "variant": "rgs-proto/railing",
-   "thickRel": 0.45
+   "thickRel": 0.46
   },
   {
    "kit": "rgs-proto",
@@ -419653,7 +419347,7 @@
     "wood-mid"
    ],
    "variant": "rgs-proto/railing",
-   "thickRel": 1.79
+   "thickRel": 1.84
   },
   {
    "kit": "rgs-proto",
@@ -419718,7 +419412,7 @@
    "kit": "rgs-vehicles",
    "name": "bus",
    "hash": "770ba87a1a",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.836,
@@ -419784,7 +419478,7 @@
    "kit": "rgs-vehicles",
    "name": "firetruck",
    "hash": "00ed08de81",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.752,
@@ -419846,7 +419540,7 @@
    "kit": "rgs-vehicles",
    "name": "limousine",
    "hash": "7cdb1b0096",
-   "kind": "infra-vehicle-land-car",
+   "kind": "vehicle-land-car",
    "size": "l",
    "wdh": [
     0.615,
@@ -419898,7 +419592,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 2.251 over max 2.24 (infra-vehicle-land-car scale-big)"
+     "text": "longest 2.251 over max 2.24 (vehicle-land-car scale-big)"
     },
     {
      "level": "warning",
@@ -419911,7 +419605,7 @@
    "kit": "rgs-vehicles",
    "name": "monster-truck",
    "hash": "9189457a4c",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "m",
    "wdh": [
     0.979,
@@ -419976,7 +419670,7 @@
    "kit": "rgs-vehicles",
    "name": "truck-with-trailer",
    "hash": "3825eb6e62",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.748,
@@ -423851,7 +423545,7 @@
     "sq"
    ],
    "variant": "sq-carwash/blower-arch",
-   "thickRel": 0.74
+   "thickRel": 0.8
   },
   {
    "kit": "sq-carwash",
@@ -423904,7 +423598,7 @@
     "tba"
    ],
    "variant": "sq-carwash/brush-arch",
-   "thickRel": 0.82
+   "thickRel": 0.9
   },
   {
    "kit": "sq-carwash",
@@ -424003,7 +423697,7 @@
     "sq"
    ],
    "variant": "sq-carwash/blower-arch",
-   "thickRel": 0.67,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -424162,7 +423856,7 @@
     "tba"
    ],
    "variant": "sq-carwash/brush-arch",
-   "thickRel": 0.59,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "warning",
@@ -424222,7 +423916,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.76
   },
   {
    "kit": "sq-carwash",
@@ -424275,7 +423969,7 @@
     "rubber",
     "sq"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.89
   },
   {
    "kit": "sq-casino",
@@ -424569,7 +424263,7 @@
     "metal-gold",
     "sq"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.84
   },
   {
    "kit": "sq-casino",
@@ -424764,7 +424458,7 @@
     "metal-gold",
     "sq"
    ],
-   "thickRel": 0.64
+   "thickRel": 0.66
   },
   {
    "kit": "sq-cinema",
@@ -424970,7 +424664,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 1.92,
+   "thickRel": 1.95,
    "lint": [
     {
      "level": "error",
@@ -425179,7 +424873,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.48,
+   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -425954,7 +425648,7 @@
     "metal-iron-dark",
     "sq"
    ],
-   "thickRel": 0.46,
+   "thickRel": 0.47,
    "lint": [
     {
      "level": "warning",
@@ -427165,7 +426859,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "warning",
@@ -429073,7 +428767,7 @@
    "kit": "styloo-farm",
    "name": "cart",
    "hash": "cafbb5aad7",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.633,
@@ -429727,7 +429421,7 @@
     "wood-dark"
    ],
    "variant": "styloo-farm/fence-post",
-   "thickRel": 1.08
+   "thickRel": 1.11
   },
   {
    "kit": "styloo-farm",
@@ -429768,7 +429462,7 @@
     "wood-dark"
    ],
    "variant": "styloo-farm/fence-post",
-   "thickRel": 1.08
+   "thickRel": 1.11
   },
   {
    "kit": "styloo-farm",
@@ -432090,7 +431784,7 @@
    "kit": "styloo-farm",
    "name": "tractor",
    "hash": "5bcd12463d",
-   "kind": "infra-vehicle-land",
+   "kind": "vehicle-land",
    "size": "m",
    "wdh": [
     1.014,
@@ -432149,7 +431843,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 1.442 over max 0.7 (infra-vehicle-land)"
+     "text": "longest 1.442 over max 0.7 (vehicle-land)"
     },
     {
      "level": "warning",
@@ -433077,7 +432771,7 @@
     "ceramic-light",
     "sty"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.25
   },
   {
    "kit": "styloo-food",
@@ -434921,7 +434615,7 @@
     "sty"
    ],
    "variant": "styloo-kitchen/bowl",
-   "thickRel": 0.97
+   "thickRel": 0.96
   },
   {
    "kit": "styloo-food",
@@ -437416,7 +437110,7 @@
     "sty"
    ],
    "variant": "styloo-kitchen/bowl",
-   "thickRel": 1.21
+   "thickRel": 1.19
   },
   {
    "kit": "styloo-kitchen",
@@ -438710,7 +438404,7 @@
    "kit": "styloo-planes",
    "name": "airliner",
    "hash": "e7bd9faedc",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     2.118,
@@ -438768,7 +438462,7 @@
    "kit": "styloo-planes",
    "name": "plane-animal-b",
    "hash": "414fc37f83",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     2.055,
@@ -438812,7 +438506,7 @@
    "kit": "styloo-planes",
    "name": "plane-animal",
    "hash": "81882d75c2",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     2.051,
@@ -438856,7 +438550,7 @@
    "kit": "styloo-planes",
    "name": "plane-azer-anim",
    "hash": "5ec7e1c968",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     1.626,
@@ -438912,7 +438606,7 @@
    "kit": "styloo-planes",
    "name": "plane-azer-hunter-anim",
    "hash": "d5cc725c53",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     1.626,
@@ -438969,7 +438663,7 @@
    "kit": "styloo-planes",
    "name": "plane-azer-hunter",
    "hash": "e02afe7545",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     1.622,
@@ -439022,7 +438716,7 @@
    "kit": "styloo-planes",
    "name": "plane-azer",
    "hash": "8fb0451f9e",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     1.611,
@@ -439075,7 +438769,7 @@
    "kit": "styloo-planes",
    "name": "plane-helice-b",
    "hash": "7346df8a27",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     3.42,
@@ -439121,7 +438815,7 @@
    "kit": "styloo-planes",
    "name": "plane-helice",
    "hash": "d8b663dbcd",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     3.42,
@@ -439167,7 +438861,7 @@
    "kit": "styloo-planes",
    "name": "plane-sty-anim",
    "hash": "a11a800009",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     2.186,
@@ -439220,7 +438914,7 @@
    "kit": "styloo-planes",
    "name": "plane-sty-b-anim",
    "hash": "ad2f41d11f",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     2.172,
@@ -439275,7 +438969,7 @@
    "kit": "styloo-planes",
    "name": "plane-sty-b",
    "hash": "cedffd51f0",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     2.172,
@@ -439327,7 +439021,7 @@
    "kit": "styloo-planes",
    "name": "plane-sty-hunter-anim",
    "hash": "c8d7746773",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     2.172,
@@ -439383,7 +439077,7 @@
    "kit": "styloo-planes",
    "name": "plane-sty-hunter",
    "hash": "033193ddf1",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     2.178,
@@ -439436,7 +439130,7 @@
    "kit": "styloo-planes",
    "name": "plane-sty",
    "hash": "3843eda619",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     2.186,
@@ -439486,7 +439180,7 @@
    "kit": "styloo-planes",
    "name": "plane-stylized-amber-anim",
    "hash": "8bfcc43205",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     1.855,
@@ -439542,7 +439236,7 @@
    "kit": "styloo-planes",
    "name": "plane-stylized-amber",
    "hash": "d0bc40ee79",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     1.855,
@@ -439595,7 +439289,7 @@
    "kit": "styloo-planes",
    "name": "plane-stylized-anim",
    "hash": "dda7ff99d6",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     1.855,
@@ -439651,7 +439345,7 @@
    "kit": "styloo-planes",
    "name": "plane-stylized-sienna-anim",
    "hash": "929672cb95",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     1.855,
@@ -439705,7 +439399,7 @@
    "kit": "styloo-planes",
    "name": "plane-stylized-sienna",
    "hash": "087f079a33",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     1.855,
@@ -439756,7 +439450,7 @@
    "kit": "styloo-planes",
    "name": "plane-stylized",
    "hash": "e29d00f9b8",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     1.855,
@@ -439981,7 +439675,7 @@
    ],
    "variant": "styloo-school/binder-red",
    "recolourOf": "styloo-school/binder-red",
-   "thickRel": 0.46
+   "thickRel": 0.47
   },
   {
    "kit": "styloo-school",
@@ -440025,7 +439719,7 @@
     "sty"
    ],
    "variant": "styloo-school/binder-red",
-   "thickRel": 0.46
+   "thickRel": 0.47
   },
   {
    "kit": "styloo-school",
@@ -440920,7 +440614,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.06,
+   "thickRel": 1.08,
    "lint": [
     {
      "level": "warning",
@@ -441517,7 +441211,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 1.92
+   "thickRel": 1.95
   },
   {
    "kit": "styloo-school",
@@ -441603,7 +441297,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.37
+   "thickRel": 0.38
   },
   {
    "kit": "styloo-school",
@@ -442340,7 +442034,7 @@
     "sty",
     "tba"
    ],
-   "thickRel": 0.98,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -443814,7 +443508,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.3
+   "thickRel": 1.32
   },
   {
    "kit": "styloo-school",
@@ -443861,7 +443555,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.34,
+   "thickRel": 1.35,
    "lint": [
     {
      "level": "warning",
@@ -443963,7 +443657,7 @@
    "kit": "styloo-school",
    "name": "school-bus",
    "hash": "347a20bb2f",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.62,
@@ -444193,7 +443887,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.37
+   "thickRel": 0.38
   },
   {
    "kit": "styloo-school",
@@ -447432,7 +447126,7 @@
    "kit": "taalei-kit",
    "name": "balloon-basket-round",
    "hash": "bb9a353afc",
-   "kind": "infra-vehicle-air",
+   "kind": "vehicle-air",
    "size": "l",
    "wdh": [
     3.294,
@@ -447488,7 +447182,7 @@
    "kit": "taalei-kit",
    "name": "balloon-basket-square",
    "hash": "82d19bec00",
-   "kind": "infra-vehicle-air",
+   "kind": "vehicle-air",
    "size": "l",
    "wdh": [
     3.294,
@@ -447544,7 +447238,7 @@
    "kit": "taalei-kit",
    "name": "balloon-net",
    "hash": "7c296137f4",
-   "kind": "infra-vehicle-air",
+   "kind": "vehicle-air",
    "size": "l",
    "wdh": [
     2.287,
@@ -447594,7 +447288,7 @@
    "kit": "taalei-kit",
    "name": "balloon",
    "hash": "3bd56f9602",
-   "kind": "infra-vehicle-air",
+   "kind": "vehicle-air",
    "size": "l",
    "wdh": [
     3.294,
@@ -447685,7 +447379,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.4
+   "thickRel": 1.42
   },
   {
    "kit": "taalei-kit",
@@ -447995,7 +447689,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.1,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "warning",
@@ -449353,7 +449047,7 @@
    "kit": "taalei-kit",
    "name": "ice-cream-cart-deluxe",
    "hash": "342c282e19",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.465,
@@ -449430,7 +449124,7 @@
    "kit": "taalei-kit",
    "name": "ice-cream-cart-parasol",
    "hash": "aa05b6b570",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.625,
@@ -449502,7 +449196,7 @@
    "kit": "taalei-kit",
    "name": "ice-cream-cart",
    "hash": "3f67e5a9f9",
-   "kind": "infra-vehicle-land-handcart",
+   "kind": "vehicle-land-handcart",
    "size": "m",
    "wdh": [
     0.421,
@@ -449624,7 +449318,7 @@
    "kit": "taalei-kit",
    "name": "jet",
    "hash": "61c6b9e868",
-   "kind": "infra-vehicle-air-plane",
+   "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
     2.319,
@@ -449668,7 +449362,7 @@
    "kit": "taalei-kit",
    "name": "jetski",
    "hash": "ffdc527636",
-   "kind": "infra-vehicle-water",
+   "kind": "vehicle-water",
    "size": "m",
    "wdh": [
     0.537,
@@ -449977,7 +449671,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.64,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "warning",
@@ -450086,7 +449780,7 @@
    "kit": "taalei-kit",
    "name": "military-truck-desert",
    "hash": "0c98aebd6e",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     1.094,
@@ -450147,7 +449841,7 @@
    "kit": "taalei-kit",
    "name": "military-truck-winter",
    "hash": "0c5a8e9ffc",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     1.094,
@@ -450206,7 +449900,7 @@
    "kit": "taalei-kit",
    "name": "military-truck",
    "hash": "587503f91e",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     1.094,
@@ -451570,7 +451264,7 @@
    "kit": "taalei-kit",
    "name": "raft",
    "hash": "2a13ae849f",
-   "kind": "infra-vehicle-water-boat",
+   "kind": "vehicle-water-boat",
    "size": "l",
    "wdh": [
     1.096,
@@ -452471,7 +452165,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.11,
+   "thickRel": 1.13,
    "lint": [
     {
      "level": "warning",
@@ -452524,7 +452218,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.11,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "warning",
@@ -452578,7 +452272,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.14,
+   "thickRel": 1.15,
    "lint": [
     {
      "level": "error",
@@ -453155,7 +452849,7 @@
    "kit": "taalei-kit",
    "name": "space-shuttle-cartoon",
    "hash": "d6f47f9efe",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.332,
@@ -453208,7 +452902,7 @@
    "kit": "taalei-kit",
    "name": "space-shuttle",
    "hash": "d8f7ec8f71",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.42,
@@ -453560,7 +453254,7 @@
    "kit": "taalei-kit",
    "name": "stair-truck-regional",
    "hash": "20455c9466",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     1.074,
@@ -453627,7 +453321,7 @@
    "kit": "taalei-kit",
    "name": "stair-truck-widebody",
    "hash": "4407fc8cd6",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     0.98,
@@ -453693,7 +453387,7 @@
    "kit": "taalei-kit",
    "name": "stair-truck",
    "hash": "d8eb1edfd5",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "vehicle-land-truck",
    "size": "l",
    "wdh": [
     1.074,
@@ -454133,7 +453827,7 @@
    "kit": "taalei-kit",
    "name": "submarine-abyss",
    "hash": "7715c762dc",
-   "kind": "infra-vehicle-water",
+   "kind": "vehicle-water",
    "size": "l",
    "wdh": [
     1.64,
@@ -454183,7 +453877,7 @@
    "kit": "taalei-kit",
    "name": "submarine-rescue",
    "hash": "683d651461",
-   "kind": "infra-vehicle-water",
+   "kind": "vehicle-water",
    "size": "l",
    "wdh": [
     1.48,
@@ -454242,7 +453936,7 @@
    "kit": "taalei-kit",
    "name": "submarine",
    "hash": "70595a7559",
-   "kind": "infra-vehicle-water",
+   "kind": "vehicle-water",
    "size": "l",
    "wdh": [
     1.54,
@@ -455992,7 +455686,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 1.04,
+   "thickRel": 1.05,
    "lint": [
     {
      "level": "warning",
@@ -456048,7 +455742,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 0.98,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -456104,7 +455798,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/typewriter",
-   "thickRel": 1.06,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
@@ -456117,7 +455811,7 @@
    "kit": "taalei-kit",
    "name": "ufo",
    "hash": "d63a7de3dc",
-   "kind": "infra-vehicle-air-space",
+   "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
     2.763,
@@ -456211,7 +455905,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.82,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "warning",
@@ -463013,7 +462707,7 @@
    "kit": "western",
    "name": "cart-covered",
    "hash": "5d4ae8f208",
-   "kind": "infra-vehicle-land-wagon",
+   "kind": "vehicle-land-wagon",
    "size": "m",
    "wdh": [
     0.475,
@@ -463070,7 +462764,7 @@
    "kit": "western",
    "name": "cart",
    "hash": "3fb84572ef",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.406,
@@ -464462,7 +464156,7 @@
    "collection": "wizp-eastern",
    "name": "cart",
    "hash": "7a756f44a8",
-   "kind": "infra-vehicle-land-cart",
+   "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
     0.481,
@@ -467080,7 +466774,7 @@
     "wood-dark"
    ],
    "variant": "wizp-asia/post-a",
-   "thickRel": 0.88
+   "thickRel": 0.91
   },
   {
    "kit": "wizp-asia",
@@ -467125,12 +466819,12 @@
     "wood-dark"
    ],
    "variant": "wizp-asia/post-a",
-   "thickRel": 0.44,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     },
     {
      "level": "warning",
@@ -468870,7 +468564,7 @@
    "collection": "wizp-western",
    "name": "boat-oars",
    "hash": "2986dbb5ae",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "l",
    "wdh": [
     0.927,
@@ -468929,7 +468623,7 @@
    "collection": "wizp-western",
    "name": "boat-poles",
    "hash": "df9beaf4ba",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "l",
    "wdh": [
     1.318,
@@ -468988,7 +468682,7 @@
    "collection": "wizp-western",
    "name": "boat-rack",
    "hash": "1c3847444f",
-   "kind": "infra-vehicle-water-boat-rowboat",
+   "kind": "vehicle-water-boat-rowboat",
    "size": "l",
    "wdh": [
     1.447,
@@ -473821,7 +473515,7 @@
    "collection": "wizp-western",
    "name": "minecart-ore",
    "hash": "162e340f4d",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "m",
    "wdh": [
     0.441,
@@ -473864,7 +473558,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "high 0.548 under min 0.7 (infra-vehicle-land-steamtrain)"
+     "text": "high 0.548 under min 0.7 (vehicle-land-steamtrain)"
     },
     {
      "level": "warning",
@@ -473878,7 +473572,7 @@
    "collection": "wizp-western",
    "name": "minecart",
    "hash": "13c5273ac7",
-   "kind": "infra-vehicle-land-steamtrain",
+   "kind": "vehicle-land-steamtrain",
    "size": "m",
    "wdh": [
     0.441,
@@ -473918,7 +473612,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "high 0.438 under min 0.7 (infra-vehicle-land-steamtrain)"
+     "text": "high 0.438 under min 0.7 (vehicle-land-steamtrain)"
     }
    ]
   },
@@ -477251,7 +476945,7 @@
    "kit": "zombie-weapons",
    "name": "arrow",
    "hash": "8987147e4a",
-   "kind": "sweep-ammo",
+   "kind": "resource-consumable-ammo",
    "size": "s",
    "wdh": [
     0.029,
@@ -477290,19 +476984,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.63,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0077 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0069 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.69
   },
   {
    "kit": "zombie-weapons",
