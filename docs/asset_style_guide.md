@@ -229,7 +229,7 @@ Building kinds split by two tests:
 | `T08` | a new kind made by Claude | — | `kind` | is | a node holding 3 models from at least 3 kits, or 6 models from at least 2 kits, or at least 9 models. The PO may make a kind without these limits. A kind without models is deleted |
 | `T09` | a variant split on shape | — | the parent | is | empty: the split is exhaustive. A split on kind may leave the parent holding the rest |
 | `T10` | a word two kinds both answer to | — | the specialised `kind` | is | the qualified form (`warhammer`, `cookpot`); the generic one stays plain |
-| `T11` | a model reading as two or more kinds from different nodes | — | `kind` | is | `set` |
+| `T11` | a model holding things of two or more kinds | `tag:plural` | `kind` | is | `set` |
 | `T12` | a kind with `scale` in `lint/kinds.json` | — | `scale` | is | `scale-small` for a clearly smaller version (half, low, short, small), `scale-big` for a clearly bigger one (double, high, long, tall); none for the regular size. A new split on size is an attribute, not a kind |
 | `T13` | `D06` in a kit of `lint/grid.json` | — | `grid` | is | its size on the building grid in steps of 0.5, as `grid-2x1` |
 | `T14` | `kind:building-finished` | — | `style` | is | one of `style-early-medieval`, `style-high-medieval`, `style-medieval`, `style-castle`, `style-classic`, `style-farmstead`, `style-modern`, `style-scifi`, `style-desert`, `style-other` |
@@ -237,6 +237,7 @@ Building kinds split by two tests:
 - **Kind splits** — A kind split on material (wood/metal), state (open/closed) or size (big/small) is perfectly fine.
 - **`T06`** — A `tag:pickup` model is deliberately scaled differently when found and when collected, and is exempt from size rules.
 - **`T07`** — Storeys read from door height, wall bands and floor lines; a room in the roof is half a step. Where they do not read, take the height against the kit's own storeyed buildings. Not on `comp`, `plural`, `pickup`, `broken` and `piece`.
+- **`T11`** — A set holds different things: a stall with benches and crates, a mine entrance with rocks and a cart, a table laid with plates. Several of one thing, even in other shapes or colours (graves, pins, stumps, dice, a row of stalls), is not a set: it keeps that thing's kind with `tag:plural`. A thing on its own base, stand or holder is that one thing, not a set.
 - **`T13`** — Width × height for a wall, frame, gateway or doorway; width × depth, longest side first, for a floor, roof or corridor; only the height for a pillar (`grid-h1`); width × depth × height for stairs, platforms and ramps (`grid-1x1x1`). Half steps read `grid-0-5x1`. A model within 20% of the steps sits on them; only trims, eaves and log ends stick out past its cell, by at most 15%. None on corners, end caps and eaves. The floor, wall and roof units carry no `scale`.
 
 ---

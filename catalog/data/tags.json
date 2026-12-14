@@ -19102,18 +19102,7 @@
     "lpa-home/globe",
     "household/globe",
     "m3-base/globe",
-    "m3-base/celestial-globe",
-    "quat-space/planet-lava",
-    "quat-space/planet-crater",
-    "quat-space/planet-swirl",
-    "quat-space/planet-ringed",
-    "quat-space/planet-earth",
-    "quat-space/planet-ice-spiky",
-    "quat-space/planet-banded",
-    "quat-space/planet-red-ring",
-    "quat-space/planet-ice",
-    "quat-space/planet-river",
-    "quat-space/planet-spiked"
+    "m3-base/celestial-globe"
    ]
   },
   {
@@ -21746,7 +21735,25 @@
     "household/alarm-clock",
     "lpa-home/alarm-clock",
     "m3-base/antique-clock-01",
-    "rgp-vintage/clock"
+    "rgp-vintage/clock",
+    "taalei-kit/hourglass"
+   ]
+  },
+  {
+   "id": "decor-clock-sun",
+   "name": "Sundial",
+   "type": "kind",
+   "description": "sundial",
+   "models": [
+    "taalei-kit/sundial-armillary",
+    "taalei-kit/sundial-baluster",
+    "taalei-kit/sundial-luxury",
+    "taalei-kit/sundial-monument",
+    "taalei-kit/sundial-monument-rough",
+    "taalei-kit/sundial-obelisk",
+    "taalei-kit/sundial-obelisk-rough",
+    "taalei-kit/sundial-slab",
+    "taalei-kit/sundial-stone-pointer"
    ]
   },
   {
@@ -21811,16 +21818,6 @@
     "ken-furniture/bathroom-cabinet-drawer",
     "quat-interior/bathroom-sink",
     "m3-base/sink-01"
-   ]
-  },
-  {
-   "id": "building-fixed-counter-display",
-   "name": "Display",
-   "type": "kind",
-   "description": "display case, display counter, glass counter, showcase",
-   "models": [
-    "isa-bakery/display-case-long",
-    "isa-bakery/display-case-short"
    ]
   },
   {
@@ -23805,28 +23802,6 @@
    ]
   },
   {
-   "id": "infra-marker-light-post",
-   "name": "Lamp post",
-   "type": "kind",
-   "description": "lamp post, street lamp, lantern post",
-   "models": [
-    "aq-hallow/lamp-post",
-    "aq-hallow/lantern-staff",
-    "fs-town/lamp-street",
-    "isa-park/street-lantern",
-    "kay-hallow/post-lantern",
-    "kay-holiday/lantern-decorated",
-    "kay-holiday/street-lantern",
-    "kay-spook/lamp-post",
-    "ken-grave/lightpost-double",
-    "ken-grave/lightpost-single",
-    "ken-holiday/lantern",
-    "ken-town/lantern",
-    "3dm-city/lamp-post",
-    "m3-base/lamp-post-01"
-   ]
-  },
-  {
    "id": "infra-marker-light-street",
    "name": "Street light",
    "type": "kind",
@@ -23846,7 +23821,21 @@
     "quat-shoot/street-light",
     "quat-apocalypse/street-light",
     "quat-cyberpunk/streetlight",
-    "quat-cyberpunk/streetlight-double"
+    "quat-cyberpunk/streetlight-double",
+    "3dm-city/lamp-post",
+    "aq-hallow/lamp-post",
+    "aq-hallow/lantern-staff",
+    "fs-town/lamp-street",
+    "isa-park/street-lantern",
+    "kay-hallow/post-lantern",
+    "kay-holiday/lantern-decorated",
+    "kay-holiday/street-lantern",
+    "kay-spook/lamp-post",
+    "ken-grave/lightpost-double",
+    "ken-grave/lightpost-single",
+    "ken-holiday/lantern",
+    "ken-town/lantern",
+    "m3-base/lamp-post-01"
    ]
   },
   {
@@ -26256,8 +26245,7 @@
     "m3-base/garden-obelisk-02",
     "m3-base/wooden-rose-arch",
     "m3-base/rose-arch",
-    "m3-base/viking-bog-chair",
-    "taalei-kit/hourglass"
+    "m3-base/viking-bog-chair"
    ]
   },
   {
@@ -28600,7 +28588,6 @@
     "quat-town/wall-towers-gate-1",
     "quat-town/wall-towers-door-2",
     "quat-town/wall-towers-gate-2",
-    "ken-pirate/castle-door",
     "ken-pirate/castle-gate",
     "kay-platformer/finish-line",
     "kay-platformer/finish-line-wide",
@@ -28861,7 +28848,8 @@
     "ken-space/corridor-window-closed",
     "kay-space/tunnel-diagonal-short-b",
     "kay-space/tunnel-straight-b",
-    "quat-space/connector"
+    "quat-space/connector",
+    "fs-terrain/cave-prop-entrance"
    ]
   },
   {
@@ -29620,7 +29608,6 @@
     "kay-hexagon/wall-corner-b-inside",
     "kay-hexagon/wall-corner-b-outside",
     "kay-hexagon/wall",
-    "ken-castle/wall",
     "quat-town/wall-1",
     "quat-town/wall-2",
     "quat-town/wall-towers-2",
@@ -29634,20 +29621,30 @@
     "rgp-medieval/palisade-a",
     "rgp-medieval/palisade-b",
     "rgp-medieval/rampart-gate",
-    "ken-pirate/castle-wall",
-    "ken-pirate/castle-window",
     "emace-village/log-wall",
-    "emace-village/log-wall-short",
+    "emace-village/log-wall-short"
+   ]
+  },
+  {
+   "id": "infra-barrier-rampart-tower",
+   "name": "Rampart tower",
+   "type": "kind",
+   "description": "A stacking piece of a defensive tower: base, middle, top or a section with a door or window.",
+   "models": [
+    "ken-pirate/castle-door",
     "ken-castle/tower-base",
     "ken-castle/tower-hexagon-base",
+    "ken-castle/tower-square-mid-open",
+    "ken-castle/tower-square-mid-open-simple",
+    "ken-castle/wall",
+    "ken-pirate/castle-wall",
+    "ken-pirate/castle-window",
     "ken-pirate/tower-base",
     "ken-pirate/tower-base-door",
     "ken-pirate/tower-middle",
     "ken-pirate/tower-middle-windows",
     "ken-pirate/tower-top",
-    "ken-pirate/tower-watch",
-    "ken-castle/tower-square-mid-open",
-    "ken-castle/tower-square-mid-open-simple"
+    "ken-pirate/tower-watch"
    ]
   },
   {
@@ -29832,11 +29829,7 @@
    "description": "sign, signpost, direction arrow",
    "models": [
     "lpa-west/sign-f",
-    "quat-cyberpunk/signs",
-    "ken-racing/billboard-double-exclusive",
-    "ken-racing/billboard-low",
-    "ken-racing/billboard-lower",
-    "ken-racing/billboard"
+    "quat-cyberpunk/signs"
    ]
   },
   {
@@ -30016,6 +30009,18 @@
     "m3-base/menu-stand",
     "sq-carwash/price-totem",
     "isa-bakery/pricing-card"
+   ]
+  },
+  {
+   "id": "infra-marker-sign-billboard",
+   "name": "Billboard",
+   "type": "kind",
+   "description": "A large advertising board on legs or posts.",
+   "models": [
+    "ken-racing/billboard",
+    "ken-racing/billboard-double-exclusive",
+    "ken-racing/billboard-low",
+    "ken-racing/billboard-lower"
    ]
   },
   {
@@ -30520,15 +30525,6 @@
     "m3-base/obelisk-02",
     "quat-ruins/statue-fox",
     "quat-ruins/statue-stag",
-    "taalei-kit/sundial-armillary",
-    "taalei-kit/sundial-baluster",
-    "taalei-kit/sundial-luxury",
-    "taalei-kit/sundial-monument",
-    "taalei-kit/sundial-monument-rough",
-    "taalei-kit/sundial-obelisk",
-    "taalei-kit/sundial-obelisk-rough",
-    "taalei-kit/sundial-slab",
-    "taalei-kit/sundial-stone-pointer",
     "isa-playground/sandcastle-a",
     "isa-playground/sandcastle-b",
     "isa-playground/sandcastle-c",
@@ -31354,19 +31350,6 @@
     "taalei-kit/roundhouse",
     "emace-village/shed",
     "mali/storehouse"
-   ]
-  },
-  {
-   "id": "sweep-mineshaft",
-   "name": "Mine shaft",
-   "type": "kind",
-   "description": "Mine entrance cut into rock, with its portal frame and the rails, carts and crates around it.",
-   "models": [
-    "kay-builder/mine",
-    "quat-town/mine",
-    "kay-hexagon/mine",
-    "wizp-mediev/mine-entrance",
-    "fs-terrain/cave-prop-entrance"
    ]
   },
   {
@@ -32480,7 +32463,7 @@
    "id": "set",
    "name": "Set",
    "type": "kind",
-   "description": "several distinct things, one top-level",
+   "description": "Things of two or more kinds in one model (T11). Several of one thing is not a set: it keeps that thing's kind with tag plural.",
    "color": "#b5651d",
    "models": [
     "kay-dun-1/bookcase-filled",
@@ -32585,7 +32568,17 @@
     "m3-base/companion-set",
     "kay-hexagon/building-site-a",
     "kay-hexagon/building-site-b",
-    "kay-hexagon/building-site-c"
+    "kay-hexagon/building-site-c",
+    "kay-builder/mine",
+    "kay-hexagon/mine",
+    "quat-town/mine",
+    "wizp-mediev/mine-entrance",
+    "isa-kitchen/utensil-crock",
+    "quat-cyberpunk/platform",
+    "quat-cyberpunk/platform-b",
+    "quat-cyberpunk/platform-c",
+    "quat-cyberpunk/platform-d",
+    "emace-village/chopping-block"
    ]
   },
   {
@@ -32596,10 +32589,6 @@
    "models": [
     "lpa-construction/crane",
     "quat-buildings/hospital",
-    "quat-cyberpunk/platform",
-    "quat-cyberpunk/platform-b",
-    "quat-cyberpunk/platform-c",
-    "quat-cyberpunk/platform-d",
     "emace-village/stone-footing",
     "taalei-kit/lifebuoy",
     "rgp-props/boat-frame-a",
@@ -32617,7 +32606,6 @@
     "household/hair-dryer",
     "m3-base/dish-sponge",
     "m3-base/sponge",
-    "emace-village/chopping-block",
     "m3-base/straw",
     "wizp-asia/arch-beam",
     "ken-food/cookie-cutter",
@@ -32651,16 +32639,17 @@
     "sq-cinema/popcorn-machine",
     "3dm-industrial-2/steel-shelf",
     "sq-bowling/house-balls",
-    "isa-kitchen/utensil-crock",
     "m3-base/funnel",
     "cooking-assets/funnel",
     "emace-village/scoop",
     "quat-rpg/dart",
     "m3-base/door-hanger",
     "m3-base/luggage-tag",
-    "styloo-school/display-counter",
     "ken-station/table-display",
-    "ken-station/table-display-small"
+    "ken-station/table-display-small",
+    "isa-bakery/display-case-long",
+    "isa-bakery/display-case-short",
+    "styloo-school/display-counter"
    ]
   },
   {
@@ -32679,6 +32668,25 @@
     "ipoly-concert/led-panel",
     "m3-base/glowstick",
     "quat-cyberpunk/light-square"
+   ]
+  },
+  {
+   "id": "decor-planet",
+   "name": "Planet",
+   "type": "kind",
+   "description": "A planet or moon on its own, a sphere without stand or axis.",
+   "models": [
+    "quat-space/planet-banded",
+    "quat-space/planet-crater",
+    "quat-space/planet-earth",
+    "quat-space/planet-ice",
+    "quat-space/planet-ice-spiky",
+    "quat-space/planet-lava",
+    "quat-space/planet-red-ring",
+    "quat-space/planet-ringed",
+    "quat-space/planet-river",
+    "quat-space/planet-spiked",
+    "quat-space/planet-swirl"
    ]
   },
   {
