@@ -91,7 +91,6 @@ const SIZES = {
   'sweep-audio-radio': 0.3,
   'sweep-screen': 0.7,
   'sweep-screen-monitor': 0.55,
-  'building-loose-vending': 1.8,
   'decor-telescope': 1.2,
   'actor-worn-apparel': 0.7,
   'actor-worn-apparel-bag': 0.3,
