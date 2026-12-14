@@ -19020,14 +19020,12 @@
    "id": "device-householdappliance-heating",
    "name": "Heating",
    "type": "kind",
-   "description": "Power: some. Climate: air conditioners and radiators.",
+   "description": "Power: always. Climate: air conditioners, fans, smoke detectors. Not: radiators (→ buildpart-fixed).",
    "models": [
     "3dm-city/ac-unit",
     "quat-cyberpunk/ac-stacked",
     "quat-cyberpunk/air-conditioner",
     "quat-cyberpunk/air-conditioner-double",
-    "lpa-home/radiator-a",
-    "lpa-home/radiator-b",
     "m3-base/smoke-detector",
     "lpa-home/fan",
     "quat-megakit/fan-small",
@@ -22858,23 +22856,10 @@
    ]
   },
   {
-   "id": "device-householdappliance-woodstove",
-   "name": "Wood stove",
-   "type": "kind",
-   "description": "Power: never. Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
-   "models": [
-    "kay-mixed/wood-stove",
-    "m3-base/cast-iron-log-burner",
-    "m3-base/cast-iron-stove-door",
-    "household/barbecue",
-    "taalei-kit/barbecue"
-   ]
-  },
-  {
    "id": "device-householdappliance-stove",
    "name": "Built-in stove",
    "type": "kind",
-   "description": "Power: some. Gas, electric or induction stove, range or cooktop.",
+   "description": "Power: always. Gas, electric or induction stove, range or cooktop.",
    "models": [
     "cooking-assets/stove-b",
     "cooking-assets/stove-induction",
@@ -22899,7 +22884,7 @@
    "id": "device-householdappliance-oven",
    "name": "Oven",
    "type": "kind",
-   "description": "Power: some. Appliance that bakes in a closed chamber: oven, bread oven.",
+   "description": "Power: always. Appliance that bakes in a closed chamber: oven, bread oven.",
    "models": [
     "isa-bakery/bread-oven",
     "kay-food/oven-door",
@@ -23640,7 +23625,9 @@
     "dungeon-2/brazier",
     "rgp-props/fireplace-1-1-a",
     "m3-base/cast-iron-grate",
-    "props/fire-a"
+    "props/fire-a",
+    "household/barbecue",
+    "taalei-kit/barbecue"
    ]
   },
   {
@@ -27880,7 +27867,10 @@
     "fs-house/fireplace",
     "pm-store/fireplace",
     "quat-interior/fireplace",
-    "emace-village/hearth"
+    "emace-village/hearth",
+    "kay-mixed/wood-stove",
+    "m3-base/cast-iron-log-burner",
+    "m3-base/cast-iron-stove-door"
    ]
   },
   {
@@ -30348,9 +30338,7 @@
    "name": "Public utility",
    "type": "kind",
    "description": "Public power, water, sanitation or signal. Not: household appliances, indoor toilets.",
-   "models": [
-    "3dm-industrial/electrical-box"
-   ]
+   "models": []
   },
   {
    "id": "device-instrument-musical",
@@ -32698,7 +32686,7 @@
    "id": "device-householdappliance-sewingmachine",
    "name": "Sewing machine",
    "type": "kind",
-   "description": "Power: some. sewing machine",
+   "description": "Power: always. sewing machine",
    "models": [
     "taalei-kit/sewing-machine",
     "taalei-kit/sewing-machine-mini",
@@ -33313,7 +33301,10 @@
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "models": []
+   "models": [
+    "lpa-home/radiator-a",
+    "lpa-home/radiator-b"
+   ]
   },
   {
    "id": "lighting",
@@ -33331,7 +33322,7 @@
    "id": "device",
    "name": "Device",
    "type": "kind",
-   "description": "Machine, appliance or instrument a person runs, plays or reads. Power means mains, battery, engine, piped gas or coins. Every kind below starts its rule with Power: always, some or never. Not: hand tools, plumbing, public plant.",
+   "description": "Machine, appliance or instrument a person runs, plays or reads. Power means mains, battery, engine, piped gas or coins. Every kind below starts its rule with Power: always, some or never. A direct child that is 90% or more powered is kept at 100%. Not: hand tools, plumbing, public plant.",
    "models": [
     "3dm-scifi/generator"
    ]
@@ -33346,7 +33337,8 @@
     "3dm-industrial-2/cement-mixer",
     "lpa-construction/cement-mixer",
     "lpa-construction/crane",
-    "kay-space/drill-structure"
+    "kay-space/drill-structure",
+    "3dm-industrial/electrical-box"
    ]
   },
   {
@@ -33396,7 +33388,7 @@
    "id": "device-householdappliance",
    "name": "Household appliance",
    "type": "kind",
-   "description": "Power: some. Machine for a household chore: cooking, cooling, cleaning, laundry, heating, sewing. Not: things that show, play or compute.",
+   "description": "Power: always. Machine for a household chore: cooking, cooling, cleaning, laundry, heating, sewing. Not: things that show, play or compute.",
    "models": [
     "household/hair-dryer",
     "lpa-home/dishwasher"

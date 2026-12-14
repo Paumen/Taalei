@@ -2183,7 +2183,7 @@
    },
    "kitCheck": {
     "factor": 1.06,
-    "kinds": 22
+    "kinds": 21
    }
   },
   {
@@ -6115,7 +6115,7 @@
     "none": 9
    },
    "kitCheck": {
-    "factor": 1.1,
+    "factor": 1.13,
     "kinds": 36
    }
   },
@@ -27619,7 +27619,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 688
+   "count": 687
   },
   {
    "id": "infra-marker",
@@ -27774,7 +27774,7 @@
    "name": "Public utility",
    "type": "kind",
    "description": "Public power, water, sanitation or signal. Not: household appliances, indoor toilets.",
-   "count": 63
+   "count": 62
   },
   {
    "id": "infra-publicutility-tank",
@@ -28841,15 +28841,15 @@
    "id": "device",
    "name": "Device",
    "type": "kind",
-   "description": "Machine, appliance or instrument a person runs, plays or reads. Power means mains, battery, engine, piped gas or coins. Every kind below starts its rule with Power: always, some or never. Not: hand tools, plumbing, public plant.",
-   "count": 453
+   "description": "Machine, appliance or instrument a person runs, plays or reads. Power means mains, battery, engine, piped gas or coins. Every kind below starts its rule with Power: always, some or never. A direct child that is 90% or more powered is kept at 100%. Not: hand tools, plumbing, public plant.",
+   "count": 447
   },
   {
    "id": "device-householdappliance",
    "name": "Household appliance",
    "type": "kind",
-   "description": "Power: some. Machine for a household chore: cooking, cooling, cleaning, laundry, heating, sewing. Not: things that show, play or compute.",
-   "count": 104
+   "description": "Power: always. Machine for a household chore: cooking, cooling, cleaning, laundry, heating, sewing. Not: things that show, play or compute.",
+   "count": 97
   },
   {
    "id": "device-householdappliance-fridge",
@@ -28862,14 +28862,14 @@
    "id": "device-householdappliance-stove",
    "name": "Built-in stove",
    "type": "kind",
-   "description": "Power: some. Gas, electric or induction stove, range or cooktop.",
+   "description": "Power: always. Gas, electric or induction stove, range or cooktop.",
    "count": 17
   },
   {
    "id": "device-householdappliance-oven",
    "name": "Oven",
    "type": "kind",
-   "description": "Power: some. Appliance that bakes in a closed chamber: oven, bread oven.",
+   "description": "Power: always. Appliance that bakes in a closed chamber: oven, bread oven.",
    "count": 5
   },
   {
@@ -28890,8 +28890,8 @@
    "id": "device-householdappliance-heating",
    "name": "Heating",
    "type": "kind",
-   "description": "Power: some. Climate: air conditioners and radiators.",
-   "count": 15
+   "description": "Power: always. Climate: air conditioners, fans, smoke detectors. Not: radiators (→ buildpart-fixed).",
+   "count": 13
   },
   {
    "id": "device-householdappliance-laundry",
@@ -28932,15 +28932,8 @@
    "id": "device-householdappliance-sewingmachine",
    "name": "Sewing machine",
    "type": "kind",
-   "description": "Power: some. sewing machine",
+   "description": "Power: always. sewing machine",
    "count": 3
-  },
-  {
-   "id": "device-householdappliance-woodstove",
-   "name": "Wood stove",
-   "type": "kind",
-   "description": "Power: never. Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
-   "count": 5
   },
   {
    "id": "device-consumerelectronics",
@@ -29213,7 +29206,7 @@
    "name": "Work machine",
    "type": "kind",
    "description": "Power: some. Stands in a workplace and works material or goods: shapes, moves, heats, lifts, mixes.",
-   "count": 79
+   "count": 80
   },
   {
    "id": "device-workmachine-forge",
@@ -29347,14 +29340,14 @@
    "name": "Lighting",
    "type": "kind",
    "description": "Gives light or fire: lamps, lanterns, candles, fires, warning lights. Not: holiday lights.",
-   "count": 185
+   "count": 187
   },
   {
    "id": "lighting-brazier",
    "name": "Brazier",
    "type": "kind",
    "description": "brazier, fire pit, fire grate, fire bowl",
-   "count": 11
+   "count": 13
   },
   {
    "id": "lighting-candle",
@@ -29873,7 +29866,7 @@
    "name": "Building part",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 984
+   "count": 989
   },
   {
    "id": "buildpart-doorway",
@@ -30020,7 +30013,7 @@
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "count": 207
+   "count": 212
   },
   {
    "id": "buildpart-fixed-cabinet",
@@ -30125,7 +30118,7 @@
    "name": "Fireplace",
    "type": "kind",
    "description": "fireplace, hearth",
-   "count": 4
+   "count": 7
   },
   {
    "id": "buildpart-fixed-awning",
@@ -32739,7 +32732,6 @@
     "sweep-portable-floorsign",
     "food-baked-bread",
     "device-householdappliance-stove",
-    "device-householdappliance-woodstove",
     "device-instrument-musical",
     "device-instrument-musical-horn",
     "sports-sport-target",
@@ -32810,7 +32802,6 @@
     "food-produce-vegetable-root-carrot",
     "device-householdappliance-stove",
     "device-householdappliance-oven",
-    "device-householdappliance-woodstove",
     "lighting-candle",
     "householdfurnishing-softfurnishing-rug",
     "barrier-fence",
@@ -33152,7 +33143,6 @@
   "device-householdappliance-microwave",
   "device-householdappliance-oven",
   "device-householdappliance-stove",
-  "device-householdappliance-woodstove",
   "device-instrument-measuring-clock",
   "device-instrument-measuring-clock-sun",
   "device-instrument-measuring-clock-table",
@@ -34073,6 +34063,11 @@
    "longest.max": 30,
    "tpu.max": 10000
   },
+  "buildpart-fixed": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
   "buildpart-fixed-awning": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -34596,12 +34591,6 @@
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 0.6,
-   "tpu.max": 10000
-  },
-  "device-householdappliance-woodstove": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.7,
    "tpu.max": 10000
   },
   "device-instrument-measuring": {
@@ -35601,11 +35590,6 @@
    "longest.min": 0.6,
    "longest.max": 1.8,
    "tpu.max": 5000
-  },
-  "infra-publicutility": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
   },
   "infra-publicutility-antenna": {
    "high.max": 8,
@@ -37449,18 +37433,6 @@
    "high.max": 8,
    "longest.min": 0.7,
    "longest.max": 1.2,
-   "tpu.max": 10000
-  },
-  "device-householdappliance-woodstove scale-small": {
-   "high.max": 0.4,
-   "longest.min": 0.45,
-   "longest.max": 0.7,
-   "tpu.max": 10000
-  },
-  "device-householdappliance-woodstove scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 0.9,
    "tpu.max": 10000
   },
   "device-instrument-musical scale-small": {
@@ -40673,7 +40645,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.74,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "warning",
@@ -40687,7 +40659,7 @@
    "collection": "3dm",
    "name": "electrical-box",
    "hash": "8c66482128",
-   "kind": "infra-publicutility",
+   "kind": "device-workmachine",
    "size": "m",
    "wdh": [
     0.467,
@@ -40724,7 +40696,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.91
+   "thickRel": 1.59
   },
   {
    "kit": "3dm-industrial",
@@ -41209,7 +41181,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.44
+   "thickRel": 0.42
   },
   {
    "kit": "3dm-industrial-2",
@@ -41306,7 +41278,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.25,
+   "thickRel": 2.26,
    "lint": [
     {
      "level": "warning",
@@ -45634,7 +45606,7 @@
     "metal-gold",
     "special-liquid"
    ],
-   "thickRel": 1.55,
+   "thickRel": 1.54,
    "lint": [
     {
      "level": "warning",
@@ -53240,7 +53212,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.26
   },
   {
    "kit": "cooking-assets",
@@ -53944,7 +53916,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.12,
+   "thickRel": 1.11,
    "lint": [
     {
      "level": "warning",
@@ -74926,7 +74898,7 @@
     "fs",
     "metal-steel"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.52
   },
   {
    "kit": "fs-house",
@@ -75766,7 +75738,7 @@
     "stone-masonry-light"
    ],
    "variant": "fs-house/doorway",
-   "thickRel": 0.86
+   "thickRel": 0.85
   },
   {
    "kit": "fs-house",
@@ -75809,7 +75781,7 @@
     "stone-masonry-light"
    ],
    "variant": "fs-house/doorway",
-   "thickRel": 0.83
+   "thickRel": 0.82
   },
   {
    "kit": "fs-house",
@@ -76063,7 +76035,7 @@
     "stone-masonry-mid",
     "wood-mid"
    ],
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "fs-house",
@@ -76246,7 +76218,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 0.93,
+   "thickRel": 0.92,
    "lint": [
     {
      "level": "warning",
@@ -77839,7 +77811,7 @@
     "textile-cloth-dark"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 0.74,
+   "thickRel": 0.73,
    "lint": [
     {
      "level": "warning",
@@ -77889,7 +77861,7 @@
     "mounted"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 2.25
+   "thickRel": 2.24
   },
   {
    "kit": "fs-house",
@@ -96880,7 +96852,7 @@
    "kit": "household",
    "name": "barbecue",
    "hash": "6037be64a5",
-   "kind": "device-householdappliance-woodstove",
+   "kind": "lighting-brazier",
    "size": "m",
    "wdh": [
     0.557,
@@ -96917,7 +96889,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 0.58
+   "thickRel": 2.19
   },
   {
    "kit": "household",
@@ -98543,7 +98515,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.48
+   "thickRel": 0.47
   },
   {
    "kit": "household",
@@ -103250,7 +103222,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.02
   },
   {
    "kit": "isa-bakery",
@@ -111988,7 +111960,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 0.6,
+   "thickRel": 0.59,
    "lint": [
     {
      "level": "error",
@@ -112417,7 +112389,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.41
+   "thickRel": 2.4
   },
   {
    "kit": "isa-kitchen",
@@ -113150,7 +113122,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.86
   },
   {
    "kit": "isa-kitchen",
@@ -144900,7 +144872,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.77
   },
   {
    "kit": "kay-food",
@@ -147176,7 +147148,7 @@
     "tba"
    ],
    "variant": "kay-food/oven",
-   "thickRel": 1.19
+   "thickRel": 1.17
   },
   {
    "kit": "kay-food",
@@ -147384,7 +147356,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.89
+   "thickRel": 1.88
   },
   {
    "kit": "kay-food",
@@ -147975,7 +147947,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.63
+   "thickRel": 1.62
   },
   {
    "kit": "kay-food",
@@ -168312,7 +168284,7 @@
    "kit": "kay-mixed",
    "name": "wood-stove",
    "hash": "d04a3348de",
-   "kind": "device-householdappliance-woodstove",
+   "kind": "buildpart-fixed-fireplace",
    "size": "m",
    "wdh": [
     0.36,
@@ -168352,7 +168324,14 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1.06
+   "thickRel": 2,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "scale-big not on buildpart-fixed-fireplace (kind sets no scale)"
+    }
+   ]
   },
   {
    "kit": "kay-platformer",
@@ -179335,7 +179314,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 1.09
+   "thickRel": 1.04
   },
   {
    "kit": "kay-space",
@@ -209526,7 +209505,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 1.18
+   "thickRel": 1.16
   },
   {
    "kit": "ken-furniture",
@@ -209652,7 +209631,7 @@
     "mounted"
    ],
    "variant": "ken-furniture/hood-large",
-   "thickRel": 0.75
+   "thickRel": 0.74
   },
   {
    "kit": "ken-furniture",
@@ -210518,7 +210497,7 @@
      }
     }
    ],
-   "thickRel": 1.06,
+   "thickRel": 1.05,
    "lint": [
     {
      "level": "error",
@@ -211758,7 +211737,7 @@
      }
     }
    ],
-   "thickRel": 0.8,
+   "thickRel": 0.79,
    "lint": [
     {
      "level": "warning",
@@ -211818,7 +211797,7 @@
     "modern"
    ],
    "variant": "ken-furniture/shower",
-   "thickRel": 0.76,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -213293,7 +213272,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 1.18
+   "thickRel": 1.16
   },
   {
    "kit": "ken-grave",
@@ -220755,7 +220734,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.92
+   "thickRel": 0.93
   },
   {
    "kit": "ken-market",
@@ -235823,7 +235802,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.58
+   "thickRel": 1.59
   },
   {
    "kit": "ken-racing",
@@ -244332,7 +244311,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.75
+   "thickRel": 1.76
   },
   {
    "kit": "ken-space",
@@ -269265,7 +269244,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.79
   },
   {
    "kit": "lpa-construction",
@@ -269504,7 +269483,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.37
+   "thickRel": 0.35
   },
   {
    "kit": "lpa-construction",
@@ -271895,12 +271874,12 @@
     "wood-dark"
    ],
    "variant": "lpa-desert/awning-a",
-   "thickRel": 0.43,
+   "thickRel": 0.42,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.43 wants min 0.5"
+     "text": "I01 thickRel 0.42 wants min 0.5"
     }
    ]
   },
@@ -271946,7 +271925,7 @@
     "wood-dark"
    ],
    "variant": "lpa-desert/awning-a",
-   "thickRel": 0.56
+   "thickRel": 0.55
   },
   {
    "kit": "lpa-desert",
@@ -273404,7 +273383,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "error",
@@ -274547,7 +274526,7 @@
      }
     }
    ],
-   "thickRel": 1.05,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "error",
@@ -275122,7 +275101,7 @@
     "metal-steel",
     "paper-sheet"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.86
   },
   {
    "kit": "lpa-home",
@@ -275331,7 +275310,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.2,
+   "thickRel": 1.18,
    "lint": [
     {
      "level": "warning",
@@ -275740,7 +275719,7 @@
    "kit": "lpa-home",
    "name": "radiator-a",
    "hash": "aefbaa9b8e",
-   "kind": "device-householdappliance-heating",
+   "kind": "buildpart-fixed",
    "size": "m",
    "wdh": [
     0.725,
@@ -275777,13 +275756,20 @@
     "mounted"
    ],
    "variant": "lpa-home/radiator-a",
-   "thickRel": 2.41
+   "thickRel": 1.4,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0205 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "lpa-home",
    "name": "radiator-b",
    "hash": "9f990899f1",
-   "kind": "device-householdappliance-heating",
+   "kind": "buildpart-fixed",
    "size": "s",
    "wdh": [
     0.395,
@@ -275820,7 +275806,14 @@
     "mounted"
    ],
    "variant": "lpa-home/radiator-a",
-   "thickRel": 1.92
+   "thickRel": 1.11,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0204 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "lpa-home",
@@ -276053,7 +276046,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 2.22,
+   "thickRel": 2.2,
    "lint": [
     {
      "level": "warning",
@@ -276884,7 +276877,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.95
   },
   {
    "kit": "lpa-home",
@@ -277315,7 +277308,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.09
+   "thickRel": 1.07
   },
   {
    "kit": "lpa-tools",
@@ -291177,13 +291170,13 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.95
   },
   {
    "kit": "m3-base",
    "name": "cast-iron-log-burner",
    "hash": "53f648801d",
-   "kind": "device-householdappliance-woodstove",
+   "kind": "buildpart-fixed-fireplace",
    "size": "s",
    "wdh": [
     0.258,
@@ -291219,13 +291212,25 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 1.07
+   "thickRel": 2.02,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "tpu",
+     "text": "tpu 6169 over max 5000 (buildpart-fixed-fireplace)"
+    },
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.006 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "m3-base",
    "name": "cast-iron-stove-door",
    "hash": "463829af13",
-   "kind": "device-householdappliance-woodstove",
+   "kind": "buildpart-fixed-fireplace",
    "size": "m",
    "wdh": [
     0.582,
@@ -291259,21 +291264,11 @@
     "m3",
     "metal-iron-dark"
    ],
-   "backface": [
-    {
-     "side": "below",
-     "share": 0.0241,
-     "view": "0/-89.9",
-     "causes": {
-      "inverted": 1
-     }
-    }
-   ],
    "lint": [
     {
      "level": "warning",
-     "check": "backface",
-     "text": "2.4% of view 0/-89.9 over 0.5%: inverted 100.0%"
+     "check": "measures",
+     "text": "G27 minWall 0.0067 wants min 0.012"
     }
    ]
   },
@@ -302921,7 +302916,7 @@
     "metal-iron-mid"
    ],
    "variant": "m3-base/iron-brazier-01",
-   "thickRel": 1.22
+   "thickRel": 1.21
   },
   {
    "kit": "m3-base",
@@ -307939,7 +307934,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.02,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -314887,7 +314882,7 @@
     "m3",
     "metal-copper"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.38
   },
   {
    "kit": "m3-base",
@@ -322449,7 +322444,7 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 1.88
+   "thickRel": 1.87
   },
   {
    "kit": "m3-base",
@@ -356873,7 +356868,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.91
   },
   {
    "kit": "quat-interior",
@@ -358873,7 +358868,7 @@
     "stone-masonry-dark",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.05
   },
   {
    "kit": "quat-interior",
@@ -359625,7 +359620,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.1,
+   "thickRel": 1.08,
    "lint": [
     {
      "level": "error",
@@ -361182,7 +361177,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 1.17
+   "thickRel": 1.15
   },
   {
    "kit": "quat-interior",
@@ -364225,7 +364220,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.92
   },
   {
    "kit": "quat-megakit",
@@ -392881,7 +392876,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.59
   },
   {
    "kit": "quat-sushi",
@@ -412157,7 +412152,7 @@
     "wood-light"
    ],
    "variant": "rgp-medieval/porch-2-a",
-   "thickRel": 0.55,
+   "thickRel": 0.54,
    "lint": [
     {
      "level": "warning",
@@ -412321,12 +412316,12 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/porch-5-a",
-   "thickRel": 0.39,
+   "thickRel": 0.38,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.39 wants min 0.5"
+     "text": "I01 thickRel 0.38 wants min 0.5"
     },
     {
      "level": "warning",
@@ -426314,7 +426309,7 @@
     "sq"
    ],
    "variant": "sq-laundry/washer-front",
-   "thickRel": 1.13
+   "thickRel": 1.12
   },
   {
    "kit": "sq-observatory",
@@ -435385,7 +435380,7 @@
     "mounted",
     "sty"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.64
   },
   {
    "kit": "styloo-furniture",
@@ -435944,7 +435939,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.19
   },
   {
    "kit": "styloo-furniture",
@@ -447299,7 +447294,7 @@
    "kit": "taalei-kit",
    "name": "barbecue",
    "hash": "e7fe9c96ac",
-   "kind": "device-householdappliance-woodstove",
+   "kind": "lighting-brazier",
    "size": "m",
    "wdh": [
     0.376,
@@ -447338,7 +447333,14 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.84
+   "thickRel": 3.15,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0062 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -452162,7 +452164,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 0.67,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "warning",
@@ -452215,7 +452217,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 0.67,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "warning",
@@ -452269,7 +452271,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 0.68,
+   "thickRel": 0.67,
    "lint": [
     {
      "level": "error",
@@ -464055,7 +464057,7 @@
     "metal-iron-mid",
     "wizp"
    ],
-   "thickRel": 3.12
+   "thickRel": 3.11
   },
   {
    "kit": "wizp-asia",

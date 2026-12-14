@@ -645,6 +645,13 @@
    "v": "7fb5ec219f",
    "f": "f719ac9356"
   },
+  "buildpart-fixed": {
+   "cols": 2,
+   "rows": 1,
+   "key": "4965681987",
+   "v": "88ac092dcf",
+   "f": "ab7e13058e"
+  },
   "buildpart-fixed-awning": {
    "cols": 4,
    "rows": 3,
@@ -695,11 +702,11 @@
    "f": "ca2275b55b"
   },
   "buildpart-fixed-fireplace": {
-   "cols": 2,
-   "rows": 2,
-   "key": "91fd83550b",
-   "v": "7674077867",
-   "f": "dfa2293b71"
+   "cols": 3,
+   "rows": 3,
+   "key": "312bf7219e",
+   "v": "76cd760910",
+   "f": "21a0a2d0a5"
   },
   "buildpart-fixed-shower": {
    "cols": 2,
@@ -1201,9 +1208,9 @@
   "device-householdappliance-heating": {
    "cols": 4,
    "rows": 4,
-   "key": "7f1a4ad94f",
-   "v": "e17f6cc9f8",
-   "f": "86534dc2fa"
+   "key": "08b8503f6b",
+   "v": "88e9e27746",
+   "f": "b2e3a32820"
   },
   "device-householdappliance-kitchen": {
    "cols": 2,
@@ -1267,13 +1274,6 @@
    "key": "3d42890a70",
    "v": "b14c7424ce",
    "f": "487ea358bb"
-  },
-  "device-householdappliance-woodstove": {
-   "cols": 3,
-   "rows": 2,
-   "key": "b632d3ddfb",
-   "v": "eee0debf82",
-   "f": "64c959223f"
   },
   "device-instrument-measuring": {
    "cols": 3,
@@ -1383,9 +1383,9 @@
   "device-workmachine": {
    "cols": 3,
    "rows": 2,
-   "key": "1444b9ae89",
-   "v": "2fc87ce795",
-   "f": "4cf1babefe"
+   "key": "83f9ab8e60",
+   "v": "191862e15b",
+   "f": "66a023d2a7"
   },
   "device-workmachine-forge": {
    "cols": 3,
@@ -2437,13 +2437,6 @@
    "v": "f48bb3a0f0",
    "f": "4116bb7409"
   },
-  "infra-publicutility": {
-   "cols": 1,
-   "rows": 1,
-   "key": "4913342d9f",
-   "v": "3545812eac",
-   "f": "a90281181d"
-  },
   "infra-publicutility-antenna": {
    "cols": 4,
    "rows": 4,
@@ -2740,10 +2733,10 @@
   },
   "lighting-brazier": {
    "cols": 4,
-   "rows": 3,
-   "key": "06871a923e",
-   "v": "7e91743ad2",
-   "f": "91b1a9d6d5"
+   "rows": 4,
+   "key": "471c69276e",
+   "v": "de8a1b3868",
+   "f": "39c94371e2"
   },
   "lighting-candle": {
    "cols": 6,
@@ -4464,8 +4457,8 @@
   },
   "3dm-industrial/electrical-box": {
    "glb": "8c66482128",
-   "kind": "infra-publicutility",
-   "at": 0
+   "kind": "device-workmachine",
+   "at": 2
   },
   "3dm-industrial/gas-bottle": {
    "glb": "cae1ad0389",
@@ -10624,8 +10617,8 @@
   },
   "household/barbecue": {
    "glb": "6037be64a5",
-   "kind": "device-householdappliance-woodstove",
-   "at": 0
+   "kind": "lighting-brazier",
+   "at": 1
   },
   "household/baseball-bat": {
    "glb": "c03655f754",
@@ -18219,8 +18212,8 @@
   },
   "kay-mixed/wood-stove": {
    "glb": "d04a3348de",
-   "kind": "device-householdappliance-woodstove",
-   "at": 1
+   "kind": "buildpart-fixed-fireplace",
+   "at": 2
   },
   "kay-platformer/arch": {
    "glb": "f6f0e295c5",
@@ -19325,7 +19318,7 @@
   "kay-space/drill-structure": {
    "glb": "fee241256f",
    "kind": "device-workmachine",
-   "at": 2
+   "at": 3
   },
   "kay-space/lander-a": {
    "glb": "08757a9071",
@@ -28790,7 +28783,7 @@
   "lpa-construction/cement-mixer": {
    "glb": "382547e830",
    "kind": "device-workmachine",
-   "at": 3
+   "at": 4
   },
   "lpa-construction/cinderblock": {
    "glb": "ed38a4cf1e",
@@ -28815,7 +28808,7 @@
   "lpa-construction/crane": {
    "glb": "00850f463c",
    "kind": "device-workmachine",
-   "at": 4
+   "at": 5
   },
   "lpa-construction/crate-slatted": {
    "glb": "db86cff6ef",
@@ -29494,13 +29487,13 @@
   },
   "lpa-home/radiator-a": {
    "glb": "aefbaa9b8e",
-   "kind": "device-householdappliance-heating",
-   "at": 8
+   "kind": "buildpart-fixed",
+   "at": 0
   },
   "lpa-home/radiator-b": {
    "glb": "9f990899f1",
-   "kind": "device-householdappliance-heating",
-   "at": 9
+   "kind": "buildpart-fixed",
+   "at": 1
   },
   "lpa-home/rug-a": {
    "glb": "d7a0dced32",
@@ -31180,17 +31173,17 @@
   "m3-base/cast-iron-grate": {
    "glb": "7ca0f464b5",
    "kind": "lighting-brazier",
-   "at": 1
+   "at": 2
   },
   "m3-base/cast-iron-log-burner": {
    "glb": "53f648801d",
-   "kind": "device-householdappliance-woodstove",
-   "at": 2
+   "kind": "buildpart-fixed-fireplace",
+   "at": 3
   },
   "m3-base/cast-iron-stove-door": {
    "glb": "463829af13",
-   "kind": "device-householdappliance-woodstove",
-   "at": 3
+   "kind": "buildpart-fixed-fireplace",
+   "at": 4
   },
   "m3-base/cast-iron-tree-grate-01": {
    "glb": "9ccced3135",
@@ -32100,7 +32093,7 @@
   "m3-base/garden-fire-pit": {
    "glb": "893ffc199b",
    "kind": "lighting-brazier",
-   "at": 2
+   "at": 3
   },
   "m3-base/garden-fork": {
    "glb": "68d1a81f53",
@@ -32495,17 +32488,17 @@
   "m3-base/iron-brazier-01": {
    "glb": "dd667102b5",
    "kind": "lighting-brazier",
-   "at": 3
+   "at": 4
   },
   "m3-base/iron-brazier-02": {
    "glb": "bb2d7e27fd",
    "kind": "lighting-brazier",
-   "at": 4
+   "at": 5
   },
   "m3-base/iron-brazier-03": {
    "glb": "584606871b",
    "kind": "lighting-brazier",
-   "at": 5
+   "at": 6
   },
   "m3-base/iron-chandelier": {
    "glb": "dd187636ee",
@@ -33860,7 +33853,7 @@
   "m3-base/roman-brazier": {
    "glb": "037f5b087e",
    "kind": "lighting-brazier",
-   "at": 6
+   "at": 7
   },
   "m3-base/roman-interlocking-tile": {
    "glb": "7b6db9f1db",
@@ -34270,7 +34263,7 @@
   "m3-base/smoke-detector": {
    "glb": "66b309447b",
    "kind": "device-householdappliance-heating",
-   "at": 10
+   "at": 8
   },
   "m3-base/snapback-cap": {
    "glb": "eb888051a4",
@@ -36180,7 +36173,7 @@
   "pm-store/fireplace": {
    "glb": "f4acba6d7a",
    "kind": "buildpart-fixed-fireplace",
-   "at": 2
+   "at": 5
   },
   "pm-store/frieze": {
    "glb": "33ac4bf696",
@@ -36545,7 +36538,7 @@
   "props/fire-a": {
    "glb": "efbf53bed7",
    "kind": "lighting-brazier",
-   "at": 7
+   "at": 8
   },
   "props/firewood-a": {
    "glb": "5913d3eed2",
@@ -37010,17 +37003,17 @@
   "quat-cyberpunk/ac-stacked": {
    "glb": "d670e2109a",
    "kind": "device-householdappliance-heating",
-   "at": 11
+   "at": 9
   },
   "quat-cyberpunk/air-conditioner": {
    "glb": "e6c101a5d4",
    "kind": "device-householdappliance-heating",
-   "at": 12
+   "at": 10
   },
   "quat-cyberpunk/air-conditioner-double": {
    "glb": "d137ec2a77",
    "kind": "device-householdappliance-heating",
-   "at": 13
+   "at": 11
   },
   "quat-cyberpunk/antenna": {
    "glb": "50f5b36135",
@@ -38630,7 +38623,7 @@
   "quat-interior/fireplace": {
    "glb": "9f97a51e1b",
    "kind": "buildpart-fixed-fireplace",
-   "at": 3
+   "at": 6
   },
   "quat-interior/floor-lamp": {
    "glb": "eed50fb7ab",
@@ -39220,7 +39213,7 @@
   "quat-megakit/fan-small": {
    "glb": "db173e7400",
    "kind": "device-householdappliance-heating",
-   "at": 14
+   "at": 12
   },
   "quat-megakit/light-floor": {
    "glb": "3c2aad05ab",
@@ -43785,7 +43778,7 @@
   "rgp-medieval/brazier": {
    "glb": "839ed01674",
    "kind": "lighting-brazier",
-   "at": 8
+   "at": 9
   },
   "rgp-medieval/bread-loaf": {
    "glb": "fa5797812a",
@@ -44660,7 +44653,7 @@
   "rgp-props/fireplace-1-1-a": {
    "glb": "904b3f2472",
    "kind": "lighting-brazier",
-   "at": 9
+   "at": 10
   },
   "rgp-props/fishing-rod-a": {
    "glb": "768aadd3b5",
@@ -47874,8 +47867,8 @@
   },
   "taalei-kit/barbecue": {
    "glb": "e7fe9c96ac",
-   "kind": "device-householdappliance-woodstove",
-   "at": 4
+   "kind": "lighting-brazier",
+   "at": 11
   },
   "taalei-kit/birdhouse": {
    "glb": "c159e2a9b7",
@@ -49385,7 +49378,7 @@
   "wizp-asia/brazier": {
    "glb": "b5d56d6ee7",
    "kind": "lighting-brazier",
-   "at": 10
+   "at": 12
   },
   "wizp-asia/bridge-stone": {
    "glb": "ab59c8594a",
