@@ -2237,6 +2237,22 @@
        "longest.max": 0.45
       }
      ]
+    },
+    {
+     "id": "container-locker",
+     "longest.min": 0.7,
+     "longest.max": 1,
+     "scale": {
+      "small": 0.5
+     },
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ]
     }
    ]
   },
@@ -3124,6 +3140,28 @@
       "small": 0.5
      },
      "tpu.max": 5000
+    },
+    {
+     "id": "infra-well",
+     "longest.min": 0.8,
+     "longest.max": 1.2,
+     "scale": {
+      "big": 2
+     },
+     "bands.max": 6,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "sienna"
+     ]
+    },
+    {
+     "id": "infra-tank",
+     "longest.min": 0.9,
+     "longest.max": 4.5,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "sienna"
+     ]
     }
    ]
   },
@@ -3782,28 +3820,6 @@
      "tpu.max": 5000
     },
     {
-     "id": "sweep-well",
-     "longest.min": 0.8,
-     "longest.max": 1.2,
-     "scale": {
-      "big": 2
-     },
-     "bands.max": 6,
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "sienna"
-     ]
-    },
-    {
-     "id": "sweep-tank",
-     "longest.min": 0.9,
-     "longest.max": 4.5,
-     "tpu.max": 5000,
-     "band.ceramic": [
-      "sienna"
-     ]
-    },
-    {
      "id": "sweep-mine",
      "longest.min": 2.5,
      "longest.max": 4,
@@ -3971,22 +3987,6 @@
        "longest.min": 0.15,
        "longest.max": 0.3
       }
-     ]
-    },
-    {
-     "id": "sweep-locker",
-     "longest.min": 0.7,
-     "longest.max": 1,
-     "scale": {
-      "small": 0.5
-     },
-     "band.textile-cloth": [
-      "sienna"
-     ],
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
      ]
     },
     {
@@ -4221,38 +4221,6 @@
        ]
       },
       {
-       "id": "building-fixed-walllamp",
-       "longest.min": 0.25,
-       "longest.max": 0.5,
-       "thin.min": 0.005,
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-fixed-ceilinglamp",
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory"
-       ],
-       "children": [
-        {
-         "id": "building-fixed-ceilinglamp-fan",
-         "longest.min": 0.45,
-         "longest.max": 0.8
-        },
-        {
-         "id": "building-fixed-ceilinglamp-chandelier",
-         "longest.min": 0.3,
-         "longest.max": 0.5
-        }
-       ]
-      },
-      {
        "id": "building-fixed-solar",
        "longest.min": 0.9,
        "longest.max": 1.6,
@@ -4282,6 +4250,21 @@
        "longest.min": 0.4,
        "longest.max": 0.6,
        "thin.min": 0.005,
+       "tpu.max": 10000
+      },
+      {
+       "id": "building-fixed-microwave",
+       "longest.min": 0.25,
+       "longest.max": 0.35,
+       "thin.min": 0.012,
+       "tpu.max": 10000
+      },
+      {
+       "id": "building-fixed-fridge",
+       "longest.min": 0.5,
+       "longest.max": 1,
+       "thin.min": 0.012,
+       "bands.max": 6,
        "tpu.max": 10000
       }
      ]
@@ -4437,45 +4420,10 @@
        ]
       },
       {
-       "id": "building-loose-tablelamp",
-       "longest.min": 0.2,
-       "longest.max": 0.35,
-       "thin.min": 0.005,
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-loose-floorlamp",
-       "longest.min": 0.6,
-       "longest.max": 0.8,
-       "thin.min": 0.005,
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
        "id": "building-loose-laundry",
        "longest.min": 0.35,
        "longest.max": 0.5,
        "thin.min": 0.005,
-       "tpu.max": 10000
-      },
-      {
-       "id": "building-loose-fridge",
-       "longest.min": 0.5,
-       "longest.max": 1,
-       "thin.min": 0.012,
-       "bands.max": 6,
-       "tpu.max": 10000
-      },
-      {
-       "id": "building-loose-microwave",
-       "longest.min": 0.25,
-       "longest.max": 0.35,
-       "thin.min": 0.012,
        "tpu.max": 10000
       },
       {
@@ -4645,6 +4593,63 @@
          ],
          "tpu.max": 5000,
          "thin.min": 0.012,
+         "band.ceramic": [
+          "ivory"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-lamp",
+       "children": [
+        {
+         "id": "building-loose-lamp-table",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "thin.min": 0.005,
+         "tpu.max": 5000,
+         "band.ceramic": [
+          "ivory"
+         ]
+        },
+        {
+         "id": "building-loose-lamp-floor",
+         "longest.min": 0.6,
+         "longest.max": 0.8,
+         "thin.min": 0.005,
+         "tpu.max": 5000,
+         "band.ceramic": [
+          "ivory"
+         ]
+        },
+        {
+         "id": "building-loose-lamp-ceiling",
+         "longest.min": 0.2,
+         "longest.max": 0.4,
+         "thin.min": 0.005,
+         "tpu.max": 5000,
+         "band.ceramic": [
+          "ivory"
+         ],
+         "children": [
+          {
+           "id": "building-loose-lamp-ceiling-fan",
+           "longest.min": 0.45,
+           "longest.max": 0.8
+          },
+          {
+           "id": "building-loose-lamp-ceiling-chandelier",
+           "longest.min": 0.3,
+           "longest.max": 0.5
+          }
+         ]
+        },
+        {
+         "id": "building-loose-lamp-wall",
+         "longest.min": 0.25,
+         "longest.max": 0.5,
+         "thin.min": 0.005,
+         "tpu.max": 5000,
          "band.ceramic": [
           "ivory"
          ]

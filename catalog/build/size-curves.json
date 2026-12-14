@@ -366,6 +366,17 @@
    "shaky": false
   },
   {
+   "kit": "kay-interior",
+   "n": 56,
+   "slope": -0.474,
+   "scatter": 0.147,
+   "range": [
+    -0.487,
+    -0.464
+   ],
+   "shaky": false
+  },
+  {
    "kit": "kay-forest",
    "n": 6,
    "slope": -0.474,
@@ -405,17 +416,6 @@
    "scatter": 0,
    "range": null,
    "shaky": true
-  },
-  {
-   "kit": "kay-interior",
-   "n": 56,
-   "slope": -0.468,
-   "scatter": 0.15,
-   "range": [
-    -0.487,
-    -0.461
-   ],
-   "shaky": false
   },
   {
    "kit": "fs-modular",
@@ -1753,21 +1753,6 @@
    "reason": "no real size"
   },
   {
-   "kind": "building-fixed-ceilinglamp",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "building-fixed-ceilinglamp-chandelier",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "building-fixed-ceilinglamp-fan",
-   "real": 0.9,
-   "curve": true
-  },
-  {
    "kind": "building-fixed-counter",
    "real": 0.9,
    "high": true,
@@ -1806,9 +1791,20 @@
    "curve": true
   },
   {
+   "kind": "building-fixed-fridge",
+   "real": 1.8,
+   "high": true,
+   "curve": true
+  },
+  {
    "kind": "building-fixed-heating",
    "curve": false,
    "reason": "no real size"
+  },
+  {
+   "kind": "building-fixed-microwave",
+   "real": 0.5,
+   "curve": true
   },
   {
    "kind": "building-fixed-oven",
@@ -1863,11 +1859,6 @@
    "reason": "no real size"
   },
   {
-   "kind": "building-fixed-walllamp",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
    "kind": "building-loose",
    "curve": false,
    "reason": "too broad"
@@ -1893,15 +1884,39 @@
    "curve": true
   },
   {
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "building-loose-lamp-ceiling",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "building-loose-lamp-ceiling-chandelier",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "building-loose-lamp-ceiling-fan",
+   "real": 0.9,
+   "curve": true
+  },
+  {
+   "kind": "building-loose-lamp-floor",
    "real": 1.5,
    "curve": true
   },
   {
-   "kind": "building-loose-fridge",
-   "real": 1.8,
-   "high": true,
+   "kind": "building-loose-lamp-table",
+   "real": 0.45,
    "curve": true
+  },
+  {
+   "kind": "building-loose-lamp-wall",
+   "curve": false,
+   "reason": "no real size"
   },
   {
    "kind": "building-loose-laundry",
@@ -1913,11 +1928,6 @@
    "kind": "building-loose-mat",
    "curve": false,
    "reason": "no real size"
-  },
-  {
-   "kind": "building-loose-microwave",
-   "real": 0.5,
-   "curve": true
   },
   {
    "kind": "building-loose-mirror",
@@ -2072,11 +2082,6 @@
    "kind": "building-loose-table-square",
    "real": 0.75,
    "high": true,
-   "curve": true
-  },
-  {
-   "kind": "building-loose-tablelamp",
-   "real": 0.45,
    "curve": true
   },
   {
@@ -2460,6 +2465,11 @@
    "kind": "container-kettle",
    "real": 0.25,
    "curve": true
+  },
+  {
+   "kind": "container-locker",
+   "curve": false,
+   "reason": "too broad"
   },
   {
    "kind": "container-pack",
@@ -3288,6 +3298,11 @@
    "reason": "too broad"
   },
   {
+   "kind": "infra-tank",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
    "kind": "infra-track",
    "curve": false,
    "reason": "too broad"
@@ -3393,6 +3408,11 @@
    "scale": {
     "big": 250
    },
+   "curve": true
+  },
+  {
+   "kind": "infra-well",
+   "real": 2,
    "curve": true
   },
   {
@@ -4235,11 +4255,6 @@
    "curve": true
   },
   {
-   "kind": "sweep-locker",
-   "curve": false,
-   "reason": "too broad"
-  },
-  {
    "kind": "sweep-mine",
    "curve": false,
    "reason": "too broad"
@@ -4301,11 +4316,6 @@
    "curve": true
   },
   {
-   "kind": "sweep-tank",
-   "curve": false,
-   "reason": "too broad"
-  },
-  {
    "kind": "sweep-target",
    "curve": false,
    "reason": "too broad"
@@ -4333,11 +4343,6 @@
    "kind": "sweep-toy-console",
    "curve": false,
    "reason": "no real size"
-  },
-  {
-   "kind": "sweep-well",
-   "real": 2,
-   "curve": true
   },
   {
    "kind": "sweep-worklight",
