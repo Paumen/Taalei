@@ -729,27 +729,6 @@
    "v": "e478488fe3",
    "f": "d8609af303"
   },
-  "building-fixed-ceilinglamp": {
-   "cols": 5,
-   "rows": 4,
-   "key": "dec0c8af23",
-   "v": "23a414e27f",
-   "f": "b0f2a19c94"
-  },
-  "building-fixed-ceilinglamp-chandelier": {
-   "cols": 2,
-   "rows": 2,
-   "key": "cd3ef18f31",
-   "v": "370c09e276",
-   "f": "622f2e872a"
-  },
-  "building-fixed-ceilinglamp-fan": {
-   "cols": 3,
-   "rows": 2,
-   "key": "c34a0c08fd",
-   "v": "c025128805",
-   "f": "32c30dfb37"
-  },
   "building-fixed-counter": {
    "cols": 6,
    "rows": 5,
@@ -862,13 +841,6 @@
    "v": "bee0660475",
    "f": "ea0f1cddd5"
   },
-  "building-fixed-walllamp": {
-   "cols": 3,
-   "rows": 3,
-   "key": "41aa75b1c6",
-   "v": "3ebd8a7903",
-   "f": "825c027f14"
-  },
   "building-loose-bed": {
    "cols": 5,
    "rows": 5,
@@ -897,19 +869,54 @@
    "v": "61d7fe4448",
    "f": "c1061b9d12"
   },
-  "building-loose-floorlamp": {
-   "cols": 3,
-   "rows": 3,
-   "key": "7947bbe7fb",
-   "v": "3e2916b1ff",
-   "f": "d39007f382"
-  },
   "building-loose-fridge": {
    "cols": 5,
    "rows": 5,
    "key": "f36d56bbd9",
    "v": "3a8ec756c5",
    "f": "1d71faaefe"
+  },
+  "building-loose-lamp-ceiling": {
+   "cols": 5,
+   "rows": 4,
+   "key": "dec0c8af23",
+   "v": "4b2dcfdde5",
+   "f": "6a15640ae1"
+  },
+  "building-loose-lamp-ceiling-chandelier": {
+   "cols": 2,
+   "rows": 2,
+   "key": "cd3ef18f31",
+   "v": "5ed96c4e57",
+   "f": "5ef7ae2249"
+  },
+  "building-loose-lamp-ceiling-fan": {
+   "cols": 3,
+   "rows": 2,
+   "key": "c34a0c08fd",
+   "v": "95e3879780",
+   "f": "8acea6a118"
+  },
+  "building-loose-lamp-floor": {
+   "cols": 3,
+   "rows": 3,
+   "key": "7947bbe7fb",
+   "v": "be12c8b866",
+   "f": "86faafd5b1"
+  },
+  "building-loose-lamp-table": {
+   "cols": 4,
+   "rows": 4,
+   "key": "d72e041794",
+   "v": "4752f1f767",
+   "f": "8ddb6b578c"
+  },
+  "building-loose-lamp-wall": {
+   "cols": 3,
+   "rows": 3,
+   "key": "41aa75b1c6",
+   "v": "c9e267e6c8",
+   "f": "e18db0cb3f"
   },
   "building-loose-laundry": {
    "cols": 3,
@@ -1106,13 +1113,6 @@
    "key": "ed67ad20d4",
    "v": "0287d17c5e",
    "f": "5ab9ed6ff7"
-  },
-  "building-loose-tablelamp": {
-   "cols": 4,
-   "rows": 4,
-   "key": "d72e041794",
-   "v": "67ef35a2dd",
-   "f": "ebc76e55c5"
   },
   "building-part-chimney": {
    "cols": 5,
@@ -4398,7 +4398,7 @@
   },
   "3dm-scifi/lamp": {
    "glb": "cf284768c5",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "at": 0
   },
   "3dm-scifi/locker": {
@@ -5343,7 +5343,7 @@
   },
   "bedroom/floor-lamp": {
    "glb": "cd0e97f382",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "at": 0
   },
   "bedroom/large-drawer": {
@@ -5363,12 +5363,12 @@
   },
   "bedroom/table-lamp": {
    "glb": "c6d24bd6ae",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 0
   },
   "bedroom/wall-lamp": {
    "glb": "960c556b61",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "at": 1
   },
   "cafe/barstool": {
@@ -8028,22 +8028,22 @@
   },
   "fs-house/ceiling-fan-a": {
    "glb": "844c5fa5da",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "at": 0
   },
   "fs-house/ceiling-fan-b": {
    "glb": "8802b0a469",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "at": 1
   },
   "fs-house/ceiling-light": {
    "glb": "67cf0f0059",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 0
   },
   "fs-house/ceiling-light-triple": {
    "glb": "f5cf2b4fa7",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 1
   },
   "fs-house/chair-dining": {
@@ -8138,7 +8138,7 @@
   },
   "fs-house/lamp-table": {
    "glb": "3372dba2ac",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 1
   },
   "fs-house/microwave": {
@@ -9313,7 +9313,7 @@
   },
   "fs-terrain/cave-prop-hanging-lamp": {
    "glb": "ce7af91541",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 2
   },
   "fs-terrain/cave-prop-minecart": {
@@ -9868,7 +9868,7 @@
   },
   "fs-town/lamp-wall": {
    "glb": "4235189a50",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "at": 2
   },
   "fs-town/roof-accent-rake-concave": {
@@ -10488,7 +10488,7 @@
   },
   "household/ceiling-fan": {
    "glb": "c2358a0bd9",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "at": 2
   },
   "household/chair": {
@@ -10498,7 +10498,7 @@
   },
   "household/chandelier": {
    "glb": "53b7194e52",
-   "kind": "building-fixed-ceilinglamp-chandelier",
+   "kind": "building-loose-lamp-ceiling-chandelier",
    "at": 0
   },
   "household/chips": {
@@ -10543,7 +10543,7 @@
   },
   "household/desk-lamp": {
    "glb": "9508ed8308",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 2
   },
   "household/doll": {
@@ -10733,7 +10733,7 @@
   },
   "household/table-lamp": {
    "glb": "ebb40632b5",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 3
   },
   "household/table-round": {
@@ -16428,12 +16428,12 @@
   },
   "kay-furniture/lamp-standing": {
    "glb": "9f5bad604b",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "at": 1
   },
   "kay-furniture/lamp-table": {
    "glb": "86c06933e2",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 4
   },
   "kay-furniture/picture-frame-large-a": {
@@ -22208,12 +22208,12 @@
   },
   "ken-furniture/ceiling-fan": {
    "glb": "b66c9eb315",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "at": 3
   },
   "ken-furniture/ceiling-fan-anim": {
    "glb": "1d96ce63ac",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "at": 4
   },
   "ken-furniture/chair": {
@@ -22418,27 +22418,27 @@
   },
   "ken-furniture/lamp-round-floor": {
    "glb": "df2c6279cc",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "at": 2
   },
   "ken-furniture/lamp-round-table": {
    "glb": "51dfc8ca57",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 5
   },
   "ken-furniture/lamp-square-ceiling": {
    "glb": "60b3e99dcd",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 3
   },
   "ken-furniture/lamp-square-floor": {
    "glb": "a7f3a155c7",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "at": 3
   },
   "ken-furniture/lamp-square-table": {
    "glb": "491242ebfb",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 6
   },
   "ken-furniture/laptop": {
@@ -29108,12 +29108,12 @@
   },
   "lpa-home/ceiling-fan": {
    "glb": "7c467a7f82",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "at": 5
   },
   "lpa-home/ceiling-light": {
    "glb": "326b9a9e7b",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 4
   },
   "lpa-home/chair": {
@@ -29178,12 +29178,12 @@
   },
   "lpa-home/floor-lamp-a": {
    "glb": "71b5279944",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "at": 4
   },
   "lpa-home/floor-lamp-b": {
    "glb": "57a2b025e3",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "at": 5
   },
   "lpa-home/fridge-a": {
@@ -29373,7 +29373,7 @@
   },
   "lpa-home/table-lamp": {
    "glb": "0e8e7d5e28",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 7
   },
   "lpa-home/table-oval": {
@@ -29443,7 +29443,7 @@
   },
   "lpa-home/wall-light": {
    "glb": "ee451cf6ab",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "at": 3
   },
   "lpa-home/wall-shelf-a": {
@@ -31458,7 +31458,7 @@
   },
   "m3-base/desk-lamp": {
    "glb": "fc09153d80",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 8
   },
   "m3-base/diamond": {
@@ -31803,7 +31803,7 @@
   },
   "m3-base/fluorescent-light-fitting": {
    "glb": "904f1449d3",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 5
   },
   "m3-base/foam-finger": {
@@ -32313,7 +32313,7 @@
   },
   "m3-base/iron-chandelier": {
    "glb": "dd187636ee",
-   "kind": "building-fixed-ceilinglamp-chandelier",
+   "kind": "building-loose-lamp-ceiling-chandelier",
    "at": 1
   },
   "m3-base/iron-flambeaux-01": {
@@ -32323,7 +32323,7 @@
   },
   "m3-base/iron-wall-light": {
    "glb": "8197b6025f",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "at": 4
   },
   "m3-base/japanese-stone-lantern-01": {
@@ -33113,12 +33113,12 @@
   },
   "m3-base/outdoor-wall-light": {
    "glb": "fa4c3f6fe2",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "at": 5
   },
   "m3-base/outdoor-wall-light-01": {
    "glb": "eb525a3148",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "at": 6
   },
   "m3-base/oven-glove": {
@@ -38248,47 +38248,47 @@
   },
   "quat-interior/ceiling-light": {
    "glb": "537e5546bc",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 6
   },
   "quat-interior/ceiling-light-cluster-a": {
    "glb": "5f113deb93",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 7
   },
   "quat-interior/ceiling-light-cluster-b": {
    "glb": "9cf3994335",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 8
   },
   "quat-interior/ceiling-light-cube": {
    "glb": "b5a4323ec1",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 9
   },
   "quat-interior/ceiling-light-cube-frame": {
    "glb": "d176aed0fd",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 10
   },
   "quat-interior/ceiling-light-dome": {
    "glb": "3b7c113c67",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 11
   },
   "quat-interior/ceiling-light-icosahedron": {
    "glb": "154cff32ab",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 12
   },
   "quat-interior/ceiling-light-icosahedron-triple": {
    "glb": "84cb933dd1",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 13
   },
   "quat-interior/ceiling-light-single": {
    "glb": "6c14e43e56",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 14
   },
   "quat-interior/chair-a": {
@@ -38313,7 +38313,7 @@
   },
   "quat-interior/chandelier": {
    "glb": "2fa6ddd20e",
-   "kind": "building-fixed-ceilinglamp-chandelier",
+   "kind": "building-loose-lamp-ceiling-chandelier",
    "at": 2
   },
   "quat-interior/column-round": {
@@ -38383,7 +38383,7 @@
   },
   "quat-interior/desk-lamp": {
    "glb": "a1861267c6",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 9
   },
   "quat-interior/door-double": {
@@ -38438,17 +38438,17 @@
   },
   "quat-interior/floor-lamp": {
    "glb": "eed50fb7ab",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "at": 6
   },
   "quat-interior/floor-lamp-slim": {
    "glb": "cd5da34d71",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "at": 7
   },
   "quat-interior/floor-lamp-stand": {
    "glb": "517df37213",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "at": 8
   },
   "quat-interior/fork": {
@@ -38608,17 +38608,17 @@
   },
   "quat-interior/table-lamp-a": {
    "glb": "bbbdd31c07",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 10
   },
   "quat-interior/table-lamp-b": {
    "glb": "91fd128442",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 11
   },
   "quat-interior/table-lamp-c": {
    "glb": "fa32fabc6e",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 12
   },
   "quat-interior/table-oval": {
@@ -39033,12 +39033,12 @@
   },
   "quat-megakit/light-small": {
    "glb": "da676c65ce",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 15
   },
   "quat-megakit/light-wide": {
    "glb": "cb076eb745",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 16
   },
   "quat-megakit/pipe-holder": {
@@ -40068,7 +40068,7 @@
   },
   "quat-props/chandelier": {
    "glb": "33afc488df",
-   "kind": "building-fixed-ceilinglamp-chandelier",
+   "kind": "building-loose-lamp-ceiling-chandelier",
    "at": 3
   },
   "quat-props/chest": {
@@ -40113,7 +40113,7 @@
   },
   "quat-props/lantern-wall": {
    "glb": "60f8c29782",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "at": 7
   },
   "quat-props/mug": {
@@ -45073,7 +45073,7 @@
   },
   "sq-bank/bankers-lamp": {
    "glb": "0a65ffb728",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "at": 13
   },
   "sq-bank/camera-dome": {
@@ -45573,7 +45573,7 @@
   },
   "sq-rink/light-bar": {
    "glb": "17e06b5285",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 17
   },
   "sq-rink/locker-bank": {
@@ -46448,7 +46448,7 @@
   },
   "styloo-furniture/lamp": {
    "glb": "e011e89d59",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 18
   },
   "styloo-furniture/plate": {
@@ -49093,7 +49093,7 @@
   },
   "western/lamp-hanging": {
    "glb": "660adcb359",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "at": 19
   },
   "western/lantern": {

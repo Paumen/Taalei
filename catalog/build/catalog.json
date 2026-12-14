@@ -30462,7 +30462,7 @@
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "count": 289
+   "count": 251
   },
   {
    "id": "building-fixed-heating",
@@ -30584,34 +30584,6 @@
    "count": 5
   },
   {
-   "id": "building-fixed-walllamp",
-   "name": "Wall lamp",
-   "type": "kind",
-   "description": "wall lamp, wall light, sconce",
-   "count": 8
-  },
-  {
-   "id": "building-fixed-ceilinglamp",
-   "name": "Ceiling lamp",
-   "type": "kind",
-   "description": "ceiling lamp, ceiling light",
-   "count": 30
-  },
-  {
-   "id": "building-fixed-ceilinglamp-fan",
-   "name": "Ceiling fan",
-   "type": "kind",
-   "description": "Ceiling fan, with or without a light.",
-   "count": 6
-  },
-  {
-   "id": "building-fixed-ceilinglamp-chandelier",
-   "name": "Chandelier",
-   "type": "kind",
-   "description": "Chandelier with candles or candle-style arms, not electric.",
-   "count": 4
-  },
-  {
    "id": "building-fixed-solar",
    "name": "Solar panel",
    "type": "kind",
@@ -30644,7 +30616,7 @@
    "name": "Loose",
    "type": "kind",
    "description": "Loose (contents). You take it when you move.",
-   "count": 646
+   "count": 684
   },
   {
    "id": "building-loose-bed",
@@ -30749,20 +30721,6 @@
    "name": "Mirror",
    "type": "kind",
    "description": "bathroom mirror",
-   "count": 9
-  },
-  {
-   "id": "building-loose-tablelamp",
-   "name": "Table lamp",
-   "type": "kind",
-   "description": "table lamp, desk lamp",
-   "count": 14
-  },
-  {
-   "id": "building-loose-floorlamp",
-   "name": "Floor lamp",
-   "type": "kind",
-   "description": "Standing lamp on a pole, with a shade.",
    "count": 9
   },
   {
@@ -30911,6 +30869,55 @@
    "type": "kind",
    "description": "Closed or open standing case with a carcass: cabinet, bookcase, wardrobe.",
    "count": 9
+  },
+  {
+   "id": "building-loose-lamp",
+   "name": "Lamp",
+   "type": "kind",
+   "description": "Indoor lamps and light fittings: table, floor, ceiling and wall lamps.",
+   "count": 61
+  },
+  {
+   "id": "building-loose-lamp-table",
+   "name": "Table lamp",
+   "type": "kind",
+   "description": "table lamp, desk lamp",
+   "count": 14
+  },
+  {
+   "id": "building-loose-lamp-floor",
+   "name": "Floor lamp",
+   "type": "kind",
+   "description": "Standing lamp on a pole, with a shade.",
+   "count": 9
+  },
+  {
+   "id": "building-loose-lamp-ceiling",
+   "name": "Ceiling lamp",
+   "type": "kind",
+   "description": "ceiling lamp, ceiling light",
+   "count": 30
+  },
+  {
+   "id": "building-loose-lamp-ceiling-fan",
+   "name": "Ceiling fan",
+   "type": "kind",
+   "description": "Ceiling fan, with or without a light.",
+   "count": 6
+  },
+  {
+   "id": "building-loose-lamp-ceiling-chandelier",
+   "name": "Chandelier",
+   "type": "kind",
+   "description": "Chandelier with candles or candle-style arms, not electric.",
+   "count": 4
+  },
+  {
+   "id": "building-loose-lamp-wall",
+   "name": "Wall lamp",
+   "type": "kind",
+   "description": "wall lamp, wall light, sconce",
+   "count": 8
   },
   {
    "id": "building-finished",
@@ -32754,9 +32761,6 @@
   "building-fixed-antenna",
   "building-fixed-bath",
   "building-fixed-cabinet",
-  "building-fixed-ceilinglamp",
-  "building-fixed-ceilinglamp-chandelier",
-  "building-fixed-ceilinglamp-fan",
   "building-fixed-counter",
   "building-fixed-counter-display",
   "building-fixed-door-trap",
@@ -32771,13 +32775,17 @@
   "building-fixed-toilet-toilet",
   "building-fixed-towelrail",
   "building-fixed-towelroll",
-  "building-fixed-walllamp",
   "building-loose-bed",
   "building-loose-bed-bunk",
   "building-loose-bed-king",
   "building-loose-curtain",
-  "building-loose-floorlamp",
   "building-loose-fridge",
+  "building-loose-lamp-ceiling",
+  "building-loose-lamp-ceiling-chandelier",
+  "building-loose-lamp-ceiling-fan",
+  "building-loose-lamp-floor",
+  "building-loose-lamp-table",
+  "building-loose-lamp-wall",
   "building-loose-laundry",
   "building-loose-microwave",
   "building-loose-mirror",
@@ -32795,7 +32803,6 @@
   "building-loose-storage-shelf",
   "building-loose-storage-wardrobe",
   "building-loose-table-game",
-  "building-loose-tablelamp",
   "building-part-fireplace",
   "building-part-floor-dirt",
   "building-part-floor-stone",
@@ -33769,24 +33776,6 @@
    "longest.max": 0.6,
    "tpu.max": 5000
   },
-  "building-fixed-ceilinglamp": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.4,
-   "tpu.max": 5000
-  },
-  "building-fixed-ceilinglamp-chandelier": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.5,
-   "tpu.max": 5000
-  },
-  "building-fixed-ceilinglamp-fan": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
   "building-fixed-counter": {
    "high.max": 8,
    "longest.min": 0.35,
@@ -33885,12 +33874,6 @@
    "longest.max": 0.4,
    "tpu.max": 5000
   },
-  "building-fixed-walllamp": {
-   "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.5,
-   "tpu.max": 5000
-  },
   "building-loose-bed": {
    "high.max": 8,
    "longest.min": 0.9,
@@ -33915,17 +33898,47 @@
    "longest.max": 1,
    "tpu.max": 5000
   },
-  "building-loose-floorlamp": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
   "building-loose-fridge": {
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 1,
    "tpu.max": 10000
+  },
+  "building-loose-lamp-ceiling": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.4,
+   "tpu.max": 5000
+  },
+  "building-loose-lamp-ceiling-chandelier": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.5,
+   "tpu.max": 5000
+  },
+  "building-loose-lamp-ceiling-fan": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
+  "building-loose-lamp-floor": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
+  "building-loose-lamp-table": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.35,
+   "tpu.max": 5000
+  },
+  "building-loose-lamp-wall": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.5,
+   "tpu.max": 5000
   },
   "building-loose-laundry": {
    "high.max": 8,
@@ -34102,12 +34115,6 @@
    "high.max": 0.4,
    "longest.min": 0.05,
    "longest.max": 30,
-   "tpu.max": 5000
-  },
-  "building-loose-tablelamp": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.35,
    "tpu.max": 5000
   },
   "building-part-chimney": {
@@ -37774,7 +37781,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.3
+   "thickRel": 1.28
   },
   {
    "kit": "3dm-city",
@@ -38574,7 +38581,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.7,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "warning",
@@ -41854,7 +41861,7 @@
    "collection": "3dm",
    "name": "lamp",
    "hash": "cf284768c5",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "size": "s",
    "wdh": [
     0.4,
@@ -45153,7 +45160,7 @@
     "metal-gold",
     "special-liquid"
    ],
-   "thickRel": 1.43,
+   "thickRel": 1.4,
    "lint": [
     {
      "level": "warning",
@@ -50773,7 +50780,7 @@
    "kit": "bedroom",
    "name": "floor-lamp",
    "hash": "cd0e97f382",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "size": "m",
    "wdh": [
     0.398,
@@ -50952,7 +50959,7 @@
    "kit": "bedroom",
    "name": "table-lamp",
    "hash": "c6d24bd6ae",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.176,
@@ -50995,7 +51002,7 @@
    "kit": "bedroom",
    "name": "wall-lamp",
    "hash": "960c556b61",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "size": "s",
    "wdh": [
     0.26,
@@ -52790,7 +52797,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.24
+   "thickRel": 2.2
   },
   {
    "kit": "cooking-assets",
@@ -74671,7 +74678,7 @@
    "collection": "fs-buildings",
    "name": "ceiling-fan-a",
    "hash": "844c5fa5da",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "size": "m",
    "wdh": [
     0.73,
@@ -74727,7 +74734,7 @@
    "collection": "fs-buildings",
    "name": "ceiling-fan-b",
    "hash": "8802b0a469",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "size": "m",
    "wdh": [
     0.55,
@@ -74776,7 +74783,7 @@
    "collection": "fs-buildings",
    "name": "ceiling-light-triple",
    "hash": "f5cf2b4fa7",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.265,
@@ -74824,7 +74831,7 @@
    "collection": "fs-buildings",
    "name": "ceiling-light",
    "hash": "67cf0f0059",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.225,
@@ -75735,7 +75742,7 @@
    "collection": "fs-buildings",
    "name": "lamp-table",
    "hash": "3372dba2ac",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.226,
@@ -75779,7 +75786,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.366 over max 0.35 (building-loose-tablelamp)"
+     "text": "longest 0.366 over max 0.35 (building-loose-lamp-table)"
     }
    ]
   },
@@ -75827,7 +75834,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 1.83,
+   "thickRel": 1.84,
    "lint": [
     {
      "level": "warning",
@@ -77420,7 +77427,7 @@
     "textile-cloth-dark"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 0.68,
+   "thickRel": 0.67,
    "lint": [
     {
      "level": "warning",
@@ -77470,7 +77477,7 @@
     "mounted"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 2.07
+   "thickRel": 2.03
   },
   {
    "kit": "fs-house",
@@ -86399,7 +86406,7 @@
    "collection": "fs-modular",
    "name": "cave-prop-hanging-lamp",
    "hash": "ce7af91541",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.143,
@@ -91404,7 +91411,7 @@
    "collection": "fs-modular",
    "name": "lamp-wall",
    "hash": "4235189a50",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "size": "s",
    "wdh": [
     0.124,
@@ -96602,7 +96609,7 @@
     "ct",
     "metal-steel"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.77
   },
   {
    "kit": "household",
@@ -96998,7 +97005,7 @@
    "kit": "household",
    "name": "ceiling-fan",
    "hash": "c2358a0bd9",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "size": "m",
    "wdh": [
     0.565,
@@ -97083,7 +97090,7 @@
    "kit": "household",
    "name": "chandelier",
    "hash": "53b7194e52",
-   "kind": "building-fixed-ceilinglamp-chandelier",
+   "kind": "building-loose-lamp-ceiling-chandelier",
    "size": "s",
    "wdh": [
     0.412,
@@ -97131,7 +97138,7 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 6134 over max 5000 (building-fixed-ceilinglamp)"
+     "text": "tpu 6134 over max 5000 (building-loose-lamp-ceiling)"
     }
    ]
   },
@@ -97464,7 +97471,7 @@
    "kit": "household",
    "name": "desk-lamp",
    "hash": "9508ed8308",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.106,
@@ -99288,7 +99295,7 @@
    "kit": "household",
    "name": "table-lamp",
    "hash": "ebb40632b5",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.117,
@@ -102819,7 +102826,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1.8
+   "thickRel": 1.77
   },
   {
    "kit": "isa-bakery",
@@ -106705,7 +106712,7 @@
     "metal-steel",
     "special-liquid"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.17
   },
   {
    "kit": "isa-bathroom",
@@ -109930,7 +109937,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "isa-homely",
@@ -111550,7 +111557,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 1.04,
+   "thickRel": 1.02,
    "lint": [
     {
      "level": "error",
@@ -111979,7 +111986,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.22
+   "thickRel": 2.18
   },
   {
    "kit": "isa-kitchen",
@@ -112719,7 +112726,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.72
+   "thickRel": 1.69
   },
   {
    "kit": "isa-kitchen",
@@ -144527,7 +144534,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.34
   },
   {
    "kit": "kay-food",
@@ -146791,7 +146798,7 @@
     "tba"
    ],
    "variant": "kay-food/oven",
-   "thickRel": 2.07
+   "thickRel": 2.03
   },
   {
    "kit": "kay-food",
@@ -146999,7 +147006,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.74
+   "thickRel": 1.71
   },
   {
    "kit": "kay-food",
@@ -147580,7 +147587,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.49
+   "thickRel": 1.47
   },
   {
    "kit": "kay-food",
@@ -148519,7 +148526,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.13
   },
   {
    "kit": "kay-food",
@@ -152999,7 +153006,7 @@
    "collection": "kay-interior",
    "name": "lamp-standing",
    "hash": "9f5bad604b",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "size": "m",
    "wdh": [
     0.3,
@@ -153044,7 +153051,7 @@
    "collection": "kay-interior",
    "name": "lamp-table",
    "hash": "86c06933e2",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.225,
@@ -153511,7 +153518,7 @@
     "kay",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.83
+   "thickRel": 1.84
   },
   {
    "kit": "kay-furniture",
@@ -207623,7 +207630,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 1.11
+   "thickRel": 1.1
   },
   {
    "kit": "ken-furniture",
@@ -208487,7 +208494,7 @@
    "kit": "ken-furniture",
    "name": "ceiling-fan-anim",
    "hash": "1d96ce63ac",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "size": "s",
    "wdh": [
     0.41,
@@ -208539,7 +208546,7 @@
    "kit": "ken-furniture",
    "name": "ceiling-fan",
    "hash": "b66c9eb315",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "size": "s",
    "wdh": [
     0.41,
@@ -209277,7 +209284,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 2.32
+   "thickRel": 2.33
   },
   {
    "kit": "ken-furniture",
@@ -209403,7 +209410,7 @@
     "mounted"
    ],
    "variant": "ken-furniture/hood-large",
-   "thickRel": 1.31
+   "thickRel": 1.29
   },
   {
    "kit": "ken-furniture",
@@ -209445,7 +209452,7 @@
     "mounted"
    ],
    "variant": "ken-furniture/hood-large",
-   "thickRel": 0.9
+   "thickRel": 0.88
   },
   {
    "kit": "ken-furniture",
@@ -210445,7 +210452,7 @@
    "kit": "ken-furniture",
    "name": "lamp-round-floor",
    "hash": "df2c6279cc",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "size": "m",
    "wdh": [
     0.164,
@@ -210490,7 +210497,7 @@
    "kit": "ken-furniture",
    "name": "lamp-round-table",
    "hash": "51dfc8ca57",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.13,
@@ -210535,7 +210542,7 @@
    "kit": "ken-furniture",
    "name": "lamp-square-ceiling",
    "hash": "60b3e99dcd",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.119,
@@ -210581,7 +210588,7 @@
    "kit": "ken-furniture",
    "name": "lamp-square-floor",
    "hash": "a7f3a155c7",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "size": "m",
    "wdh": [
     0.212,
@@ -210626,7 +210633,7 @@
    "kit": "ken-furniture",
    "name": "lamp-square-table",
    "hash": "491242ebfb",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.107,
@@ -211283,7 +211290,7 @@
     "ken",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.11
   },
   {
    "kit": "ken-furniture",
@@ -211509,7 +211516,7 @@
      }
     }
    ],
-   "thickRel": 0.73,
+   "thickRel": 0.72,
    "lint": [
     {
      "level": "warning",
@@ -211569,7 +211576,7 @@
     "modern"
    ],
    "variant": "ken-furniture/shower",
-   "thickRel": 0.7,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "warning",
@@ -213044,7 +213051,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 2.31
+   "thickRel": 2.32
   },
   {
    "kit": "ken-grave",
@@ -270522,7 +270529,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 2.05
+   "thickRel": 2.02
   },
   {
    "kit": "lpa-construction",
@@ -270567,7 +270574,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 0.72
+   "thickRel": 0.71
   },
   {
    "kit": "lpa-construction",
@@ -273154,7 +273161,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.83,
+   "thickRel": 0.81,
    "lint": [
     {
      "level": "error",
@@ -273753,7 +273760,7 @@
    "kit": "lpa-home",
    "name": "ceiling-fan",
    "hash": "7c467a7f82",
-   "kind": "building-fixed-ceilinglamp-fan",
+   "kind": "building-loose-lamp-ceiling-fan",
    "size": "m",
    "wdh": [
     0.712,
@@ -273797,7 +273804,7 @@
    "kit": "lpa-home",
    "name": "ceiling-light",
    "hash": "326b9a9e7b",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.252,
@@ -274291,7 +274298,7 @@
      }
     }
    ],
-   "thickRel": 1.83,
+   "thickRel": 1.8,
    "lint": [
     {
      "level": "error",
@@ -274404,7 +274411,7 @@
      }
     }
    ],
-   "thickRel": 0.56,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "error",
@@ -274422,7 +274429,7 @@
    "kit": "lpa-home",
    "name": "floor-lamp-a",
    "hash": "71b5279944",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "size": "m",
    "wdh": [
     0.35,
@@ -274469,7 +274476,7 @@
    "kit": "lpa-home",
    "name": "floor-lamp-b",
    "hash": "57a2b025e3",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "size": "m",
    "wdh": [
     0.375,
@@ -274871,7 +274878,7 @@
     "metal-steel",
     "paper-sheet"
    ],
-   "thickRel": 1.72
+   "thickRel": 1.69
   },
   {
    "kit": "lpa-home",
@@ -275034,7 +275041,7 @@
     "lpa",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.98
   },
   {
    "kit": "lpa-home",
@@ -275080,7 +275087,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.36,
+   "thickRel": 2.37,
    "lint": [
     {
      "level": "warning",
@@ -275526,7 +275533,7 @@
     "mounted"
    ],
    "variant": "lpa-home/radiator-a",
-   "thickRel": 1.29
+   "thickRel": 1.27
   },
   {
    "kit": "lpa-home",
@@ -275569,7 +275576,7 @@
     "mounted"
    ],
    "variant": "lpa-home/radiator-a",
-   "thickRel": 1.03
+   "thickRel": 1.01
   },
   {
    "kit": "lpa-home",
@@ -275802,7 +275809,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 2.03,
+   "thickRel": 2,
    "lint": [
     {
      "level": "warning",
@@ -276191,7 +276198,7 @@
    "kit": "lpa-home",
    "name": "table-lamp",
    "hash": "0e8e7d5e28",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.159,
@@ -276633,7 +276640,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.87
   },
   {
    "kit": "lpa-home",
@@ -276810,7 +276817,7 @@
    "kit": "lpa-home",
    "name": "wall-light",
    "hash": "ee451cf6ab",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "size": "s",
    "wdh": [
     0.374,
@@ -277064,7 +277071,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.14
+   "thickRel": 2.15
   },
   {
    "kit": "lpa-tools",
@@ -294270,7 +294277,7 @@
     "textile-cloth-dark"
    ],
    "variant": "m3-base/cushion-01",
-   "thickRel": 1.36
+   "thickRel": 1.37
   },
   {
    "kit": "m3-base",
@@ -294310,7 +294317,7 @@
     "textile-cloth-dark"
    ],
    "variant": "m3-base/cushion-01",
-   "thickRel": 2.15
+   "thickRel": 2.16
   },
   {
    "kit": "m3-base",
@@ -295148,7 +295155,7 @@
    "kit": "m3-base",
    "name": "desk-lamp",
    "hash": "fc09153d80",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.145,
@@ -298224,7 +298231,7 @@
    "kit": "m3-base",
    "name": "fluorescent-light-fitting",
    "hash": "904f1449d3",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.331,
@@ -302751,7 +302758,7 @@
    "kit": "m3-base",
    "name": "iron-chandelier",
    "hash": "dd187636ee",
-   "kind": "building-fixed-ceilinglamp-chandelier",
+   "kind": "building-loose-lamp-ceiling-chandelier",
    "size": "s",
    "wdh": [
     0.38,
@@ -302838,7 +302845,7 @@
    "kit": "m3-base",
    "name": "iron-wall-light",
    "hash": "8197b6025f",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "size": "s",
    "wdh": [
     0.137,
@@ -307755,7 +307762,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.99,
+   "thickRel": 2,
    "lint": [
     {
      "level": "warning",
@@ -309790,7 +309797,7 @@
    "kit": "m3-base",
    "name": "outdoor-wall-light-01",
    "hash": "eb525a3148",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "size": "s",
    "wdh": [
     0.36,
@@ -309852,7 +309859,7 @@
    "kit": "m3-base",
    "name": "outdoor-wall-light",
    "hash": "fa4c3f6fe2",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "size": "s",
    "wdh": [
     0.36,
@@ -318271,7 +318278,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.72
   },
   {
    "kit": "m3-base",
@@ -322246,12 +322253,12 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 0.46,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -322295,7 +322302,7 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 1.72
+   "thickRel": 1.7
   },
   {
    "kit": "m3-base",
@@ -343438,7 +343445,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/air-conditioner",
-   "thickRel": 1.35
+   "thickRel": 1.32
   },
   {
    "kit": "quat-cyberpunk",
@@ -356772,7 +356779,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.83
   },
   {
    "kit": "quat-interior",
@@ -357055,7 +357062,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-cluster-a",
    "hash": "5f113deb93",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.291,
@@ -357101,7 +357108,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-cluster-b",
    "hash": "9cf3994335",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.26,
@@ -357148,7 +357155,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-cube-frame",
    "hash": "d176aed0fd",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.259,
@@ -357196,7 +357203,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-cube",
    "hash": "b5a4323ec1",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.258,
@@ -357244,7 +357251,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-dome",
    "hash": "3b7c113c67",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.187,
@@ -357290,7 +357297,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-icosahedron-triple",
    "hash": "84cb933dd1",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.399,
@@ -357337,7 +357344,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-icosahedron",
    "hash": "154cff32ab",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.216,
@@ -357384,7 +357391,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light-single",
    "hash": "6c14e43e56",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.107,
@@ -357430,7 +357437,7 @@
    "kit": "quat-interior",
    "name": "ceiling-light",
    "hash": "537e5546bc",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.206,
@@ -357646,7 +357653,7 @@
    "kit": "quat-interior",
    "name": "chandelier",
    "hash": "2fa6ddd20e",
-   "kind": "building-fixed-ceilinglamp-chandelier",
+   "kind": "building-loose-lamp-ceiling-chandelier",
    "size": "s",
    "wdh": [
     0.355,
@@ -358256,7 +358263,7 @@
    "kit": "quat-interior",
    "name": "desk-lamp",
    "hash": "a1861267c6",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.101,
@@ -358778,7 +358785,7 @@
    "kit": "quat-interior",
    "name": "floor-lamp-slim",
    "hash": "cd5da34d71",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "size": "m",
    "wdh": [
     0.143,
@@ -358823,7 +358830,7 @@
    "kit": "quat-interior",
    "name": "floor-lamp-stand",
    "hash": "517df37213",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "size": "m",
    "wdh": [
     0.194,
@@ -358867,7 +358874,7 @@
    "kit": "quat-interior",
    "name": "floor-lamp",
    "hash": "eed50fb7ab",
-   "kind": "building-loose-floorlamp",
+   "kind": "building-loose-lamp-floor",
    "size": "m",
    "wdh": [
     0.222,
@@ -359524,7 +359531,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.92,
+   "thickRel": 1.88,
    "lint": [
     {
      "level": "error",
@@ -360403,7 +360410,7 @@
    "kit": "quat-interior",
    "name": "table-lamp-a",
    "hash": "bbbdd31c07",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.108,
@@ -360448,7 +360455,7 @@
    "kit": "quat-interior",
    "name": "table-lamp-b",
    "hash": "91fd128442",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.115,
@@ -360493,7 +360500,7 @@
    "kit": "quat-interior",
    "name": "table-lamp-c",
    "hash": "fa32fabc6e",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.136,
@@ -360866,7 +360873,7 @@
     "qua",
     "textile-cloth-light"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.81
   },
   {
    "kit": "quat-interior",
@@ -361081,7 +361088,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 2.29
+   "thickRel": 2.3
   },
   {
    "kit": "quat-interior",
@@ -364491,7 +364498,7 @@
    "kit": "quat-megakit",
    "name": "light-small",
    "hash": "da676c65ce",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.388,
@@ -364541,7 +364548,7 @@
    "kit": "quat-megakit",
    "name": "light-wide",
    "hash": "cb076eb745",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "m",
    "wdh": [
     0.595,
@@ -364590,7 +364597,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.595 over max 0.4 (building-fixed-ceilinglamp)"
+     "text": "longest 0.595 over max 0.4 (building-loose-lamp-ceiling)"
     }
    ]
   },
@@ -374077,7 +374084,7 @@
    "kit": "quat-props",
    "name": "chandelier",
    "hash": "33afc488df",
-   "kind": "building-fixed-ceilinglamp-chandelier",
+   "kind": "building-loose-lamp-ceiling-chandelier",
    "size": "s",
    "wdh": [
     0.374,
@@ -374494,7 +374501,7 @@
    "kit": "quat-props",
    "name": "lantern-wall",
    "hash": "60f8c29782",
-   "kind": "building-fixed-walllamp",
+   "kind": "building-loose-lamp-wall",
    "size": "s",
    "wdh": [
     0.199,
@@ -422267,7 +422274,7 @@
    "collection": "sq-props",
    "name": "bankers-lamp",
    "hash": "0a65ffb728",
-   "kind": "building-loose-tablelamp",
+   "kind": "building-loose-lamp-table",
    "size": "s",
    "wdh": [
     0.166,
@@ -425087,7 +425094,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.92,
+   "thickRel": 1.89,
    "lint": [
     {
      "level": "warning",
@@ -426741,7 +426748,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.72
   },
   {
    "kit": "sq-pool",
@@ -427343,7 +427350,7 @@
    "collection": "sq-props",
    "name": "light-bar",
    "hash": "17e06b5285",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "m",
    "wdh": [
     0.645,
@@ -427393,7 +427400,7 @@
     {
      "level": "error",
      "check": "size",
-     "text": "longest 0.645 over max 0.4 (building-fixed-ceilinglamp)"
+     "text": "longest 0.645 over max 0.4 (building-loose-lamp-ceiling)"
     }
    ]
   },
@@ -435491,7 +435498,7 @@
     "mounted",
     "sty"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.11
   },
   {
    "kit": "styloo-furniture",
@@ -435718,7 +435725,7 @@
    "kit": "styloo-furniture",
    "name": "lamp",
    "hash": "e011e89d59",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.205,
@@ -436050,7 +436057,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 2.37
+   "thickRel": 2.38
   },
   {
    "kit": "styloo-furniture",
@@ -463129,7 +463136,7 @@
    "kit": "western",
    "name": "lamp-hanging",
    "hash": "660adcb359",
-   "kind": "building-fixed-ceilinglamp",
+   "kind": "building-loose-lamp-ceiling",
    "size": "s",
    "wdh": [
     0.242,
