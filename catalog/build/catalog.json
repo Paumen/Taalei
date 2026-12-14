@@ -1491,7 +1491,7 @@
    ],
    "kitCheck": {
     "factor": 0.92,
-    "kinds": 114
+    "kinds": 113
    }
   },
   {
@@ -6000,7 +6000,7 @@
    },
    "kitCheck": {
     "factor": 1,
-    "kinds": 58
+    "kinds": 57
    }
   },
   {
@@ -30054,7 +30054,7 @@
    "name": "Set",
    "type": "kind",
    "description": "Things of two or more kinds in one model (T11). Several of one thing is not a set: it keeps that thing's kind with tag plural.",
-   "count": 107,
+   "count": 113,
    "color": "#b5651d"
   },
   {
@@ -30062,7 +30062,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 683
+   "count": 680
   },
   {
    "id": "sweep-gym",
@@ -30462,14 +30462,14 @@
    "name": "Building",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 2146
+   "count": 2143
   },
   {
    "id": "building-fixed",
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "count": 275
+   "count": 272
   },
   {
    "id": "building-fixed-heating",
@@ -30567,14 +30567,7 @@
    "name": "Counter",
    "type": "kind",
    "description": "counter, kitchen counter, worktop, kitchen bar, prep table",
-   "count": 32
-  },
-  {
-   "id": "building-fixed-counter-display",
-   "name": "Display",
-   "type": "kind",
-   "description": "display case, display counter, glass counter, showcase",
-   "count": 3
+   "count": 29
   },
   {
    "id": "building-fixed-towelrail",
@@ -32769,7 +32762,6 @@
   "building-fixed-bath",
   "building-fixed-cabinet",
   "building-fixed-counter",
-  "building-fixed-counter-display",
   "building-fixed-door-trap",
   "building-fixed-extractor",
   "building-fixed-fridge",
@@ -33788,12 +33780,6 @@
    "high.max": 8,
    "longest.min": 0.35,
    "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "building-fixed-counter-display": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 1.4,
    "tpu.max": 5000
   },
   "building-fixed-door-double": {
@@ -37825,7 +37811,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.12
   },
   {
    "kit": "3dm-city",
@@ -52849,7 +52835,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.93
+   "thickRel": 1.92
   },
   {
    "kit": "cooking-assets",
@@ -53553,7 +53539,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.69,
+   "thickRel": 1.68,
    "lint": [
     {
      "level": "warning",
@@ -60348,7 +60334,7 @@
    "collection": "emace",
    "name": "chopping-block",
    "hash": "db08793cef",
-   "kind": "sweep",
+   "kind": "set",
    "size": "m",
    "wdh": [
     0.383,
@@ -60386,19 +60372,6 @@
     "metal-iron-mid",
     "metal-steel",
     "wood-dark"
-   ],
-   "thickRel": 1.31,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.022 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0071 wants min 0.026"
-    }
    ]
   },
   {
@@ -74305,7 +74278,7 @@
     "stone-masonry-light"
    ],
    "variant": "fs-house/bar-corner-inner",
-   "thickRel": 0.78
+   "thickRel": 0.77
   },
   {
    "kit": "fs-house",
@@ -74499,7 +74472,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/counter",
-   "thickRel": 1.22,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "warning",
@@ -75162,7 +75135,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/counter",
-   "thickRel": 1.06,
+   "thickRel": 1.05,
    "lint": [
     {
      "level": "warning",
@@ -77529,7 +77502,7 @@
     "mounted"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 1.78
+   "thickRel": 1.77
   },
   {
    "kit": "fs-house",
@@ -96656,7 +96629,7 @@
     "ct",
     "metal-steel"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.67
   },
   {
    "kit": "household",
@@ -102873,7 +102846,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1.56
+   "thickRel": 1.55
   },
   {
    "kit": "isa-bakery",
@@ -103703,7 +103676,7 @@
    "collection": "isa-tt",
    "name": "display-case-long",
    "hash": "409a73848c",
-   "kind": "building-fixed-counter-display",
+   "kind": "sweep",
    "size": "m",
    "wdh": [
     0.581,
@@ -103748,14 +103721,14 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 0.56
+   "thickRel": 0.94
   },
   {
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "display-case-short",
    "hash": "dafcfb08e9",
-   "kind": "building-fixed-counter-display",
+   "kind": "sweep",
    "size": "s",
    "wdh": [
     0.291,
@@ -103799,7 +103772,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 0.56
+   "thickRel": 0.94
   },
   {
    "kit": "isa-bakery",
@@ -106759,7 +106732,7 @@
     "metal-steel",
     "special-liquid"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.02
   },
   {
    "kit": "isa-bathroom",
@@ -111324,7 +111297,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.14
   },
   {
    "kit": "isa-kitchen",
@@ -111604,7 +111577,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.89,
    "lint": [
     {
      "level": "error",
@@ -112033,7 +112006,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.91
+   "thickRel": 1.9
   },
   {
    "kit": "isa-kitchen",
@@ -112445,7 +112418,7 @@
    "collection": "isa-tt",
    "name": "utensil-crock",
    "hash": "da9ed8ba6d",
-   "kind": "sweep",
+   "kind": "set",
    "size": "s",
    "wdh": [
     0.188,
@@ -112487,13 +112460,6 @@
     "plural",
     "wood-dark",
     "wood-mid"
-   ],
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0089 wants min 0.026"
-    }
    ]
   },
   {
@@ -112773,7 +112739,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.49
+   "thickRel": 1.48
   },
   {
    "kit": "isa-kitchen",
@@ -143585,7 +143551,7 @@
     "wood-mid"
    ],
    "variant": "kay-food/counter-a",
-   "thickRel": 0.93
+   "thickRel": 0.92
   },
   {
    "kit": "kay-food",
@@ -144586,7 +144552,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 1.18
+   "thickRel": 1.17
   },
   {
    "kit": "kay-food",
@@ -146850,7 +146816,7 @@
     "tba"
    ],
    "variant": "kay-food/oven",
-   "thickRel": 1.79
+   "thickRel": 1.78
   },
   {
    "kit": "kay-food",
@@ -147058,7 +147024,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.5
+   "thickRel": 1.49
   },
   {
    "kit": "kay-food",
@@ -147649,7 +147615,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.29
+   "thickRel": 1.28
   },
   {
    "kit": "kay-food",
@@ -182626,7 +182592,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.17,
+   "thickRel": 1.16,
    "lint": [
     {
      "level": "error",
@@ -209490,7 +209456,7 @@
     "mounted"
    ],
    "variant": "ken-furniture/hood-large",
-   "thickRel": 1.13
+   "thickRel": 1.12
   },
   {
    "kit": "ken-furniture",
@@ -209799,7 +209765,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-cabinet",
-   "thickRel": 1.07
+   "thickRel": 1.06
   },
   {
    "kit": "ken-furniture",
@@ -210072,7 +210038,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-cabinet",
-   "thickRel": 1.07
+   "thickRel": 1.06
   },
   {
    "kit": "ken-furniture",
@@ -210356,7 +210322,7 @@
      }
     }
    ],
-   "thickRel": 1.6,
+   "thickRel": 1.59,
    "lint": [
     {
      "level": "error",
@@ -234695,7 +234661,7 @@
    ],
    "variant": "ken-racing/banner-tower-red",
    "recolourOf": "ken-racing/banner-tower-red",
-   "thickRel": 0.89,
+   "thickRel": 0.88,
    "lint": [
     {
      "level": "error",
@@ -234751,7 +234717,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/banner-tower-red",
-   "thickRel": 0.89,
+   "thickRel": 0.88,
    "lint": [
     {
      "level": "warning",
@@ -244130,7 +244096,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.22
+   "thickRel": 1.21
   },
   {
    "kit": "ken-space",
@@ -270651,7 +270617,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 1.77
+   "thickRel": 1.76
   },
   {
    "kit": "lpa-construction",
@@ -270696,7 +270662,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 0.63
+   "thickRel": 0.62
   },
   {
    "kit": "lpa-construction",
@@ -274420,7 +274386,7 @@
      }
     }
    ],
-   "thickRel": 1.58,
+   "thickRel": 1.57,
    "lint": [
     {
      "level": "error",
@@ -274533,7 +274499,7 @@
      }
     }
    ],
-   "thickRel": 0.49,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "error",
@@ -274548,7 +274514,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.49 wants min 0.5"
+     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -275005,7 +274971,7 @@
     "metal-steel",
     "paper-sheet"
    ],
-   "thickRel": 1.48
+   "thickRel": 1.47
   },
   {
    "kit": "lpa-home",
@@ -275044,7 +275010,7 @@
     "lpa",
     "wood-mid"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.26
   },
   {
    "kit": "lpa-home",
@@ -275214,7 +275180,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.81,
+   "thickRel": 1.8,
    "lint": [
     {
      "level": "warning",
@@ -275660,7 +275626,7 @@
     "mounted"
    ],
    "variant": "lpa-home/radiator-a",
-   "thickRel": 1.12
+   "thickRel": 1.11
   },
   {
    "kit": "lpa-home",
@@ -275703,7 +275669,7 @@
     "mounted"
    ],
    "variant": "lpa-home/radiator-a",
-   "thickRel": 0.89
+   "thickRel": 0.88
   },
   {
    "kit": "lpa-home",
@@ -275936,7 +275902,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.76,
+   "thickRel": 1.75,
    "lint": [
     {
      "level": "warning",
@@ -280937,7 +280903,7 @@
     "lpa",
     "wood-mid"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.61
   },
   {
    "kit": "lpa-west",
@@ -298752,7 +298718,14 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.4
+   "thickRel": 0.4,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.4 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -307890,7 +307863,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.53,
+   "thickRel": 1.52,
    "lint": [
     {
      "level": "warning",
@@ -319216,7 +319189,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.41
+   "thickRel": 1.4
   },
   {
    "kit": "m3-base",
@@ -322435,7 +322408,7 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 1.49
+   "thickRel": 1.48
   },
   {
    "kit": "m3-base",
@@ -342557,7 +342530,7 @@
     "storeys-4",
     "style-modern"
    ],
-   "thickRel": 1.32,
+   "thickRel": 1.31,
    "lint": [
     {
      "level": "error",
@@ -344360,7 +344333,7 @@
    "kit": "quat-cyberpunk",
    "name": "platform-b",
    "hash": "f9b71ada37",
-   "kind": "sweep",
+   "kind": "set",
    "size": "l",
    "wdh": [
     2.239,
@@ -344405,21 +344378,13 @@
     "plastic",
     "qua"
    ],
-   "variant": "quat-cyberpunk/platform",
-   "thickRel": 0.75,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0106 wants min 0.026"
-    }
-   ]
+   "variant": "quat-cyberpunk/platform"
   },
   {
    "kit": "quat-cyberpunk",
    "name": "platform-c",
    "hash": "2145dc6abd",
-   "kind": "sweep",
+   "kind": "set",
    "size": "l",
    "wdh": [
     1.88,
@@ -344466,21 +344431,13 @@
     "plastic",
     "qua"
    ],
-   "variant": "quat-cyberpunk/platform",
-   "thickRel": 0.97,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0082 wants min 0.026"
-    }
-   ]
+   "variant": "quat-cyberpunk/platform"
   },
   {
    "kit": "quat-cyberpunk",
    "name": "platform-d",
    "hash": "34044aba46",
-   "kind": "sweep",
+   "kind": "set",
    "size": "l",
    "wdh": [
     1.39,
@@ -344523,21 +344480,13 @@
     "plastic",
     "qua"
    ],
-   "variant": "quat-cyberpunk/platform",
-   "thickRel": 0.89,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0106 wants min 0.026"
-    }
-   ]
+   "variant": "quat-cyberpunk/platform"
   },
   {
    "kit": "quat-cyberpunk",
    "name": "platform",
    "hash": "c7fbed275e",
-   "kind": "sweep",
+   "kind": "set",
    "size": "l",
    "wdh": [
     1.623,
@@ -344580,15 +344529,7 @@
     "plastic",
     "qua"
    ],
-   "variant": "quat-cyberpunk/platform",
-   "thickRel": 0.7,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0063 wants min 0.026"
-    }
-   ]
+   "variant": "quat-cyberpunk/platform"
   },
   {
    "kit": "quat-cyberpunk",
@@ -359496,7 +359437,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-interior/kitchen-counter-a",
-   "thickRel": 1.15,
+   "thickRel": 1.14,
    "lint": [
     {
      "level": "error",
@@ -359551,7 +359492,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-interior/kitchen-counter-a",
-   "thickRel": 1.15,
+   "thickRel": 1.14,
    "lint": [
     {
      "level": "error",
@@ -361011,7 +360952,7 @@
     "qua",
     "textile-cloth-light"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.7
   },
   {
    "kit": "quat-interior",
@@ -364630,7 +364571,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.21
   },
   {
    "kit": "quat-megakit",
@@ -372616,7 +372557,7 @@
     "qua"
    ],
    "variant": "quat-props/anvil",
-   "thickRel": 1.2
+   "thickRel": 1.19
   },
   {
    "kit": "quat-props",
@@ -377813,7 +377754,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.43,
+   "thickRel": 1.42,
    "lint": [
     {
      "level": "error",
@@ -392497,7 +392438,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 1.04
+   "thickRel": 1.03
   },
   {
    "kit": "quat-sushi",
@@ -392541,7 +392482,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 1.3
+   "thickRel": 1.29
   },
   {
    "kit": "quat-sushi",
@@ -392585,7 +392526,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 1.28
+   "thickRel": 1.27
   },
   {
    "kit": "quat-sushi",
@@ -392628,7 +392569,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-corner",
-   "thickRel": 1.01
+   "thickRel": 1
   },
   {
    "kit": "quat-sushi",
@@ -425210,7 +425151,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.66,
+   "thickRel": 1.65,
    "lint": [
     {
      "level": "warning",
@@ -426869,7 +426810,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.63
+   "thickRel": 0.62
   },
   {
    "kit": "sq-pool",
@@ -435624,7 +435565,7 @@
     "mounted",
     "sty"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.97
   },
   {
    "kit": "styloo-furniture",
@@ -440826,7 +440767,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.08,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
@@ -441377,7 +441318,7 @@
    "kit": "styloo-school",
    "name": "display-counter",
    "hash": "4d49b29611",
-   "kind": "building-fixed-counter-display",
+   "kind": "sweep",
    "size": "m",
    "wdh": [
     1.38,
@@ -441423,7 +441364,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.94
   },
   {
    "kit": "styloo-school",
@@ -443720,7 +443661,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.32
+   "thickRel": 1.31
   },
   {
    "kit": "styloo-school",
