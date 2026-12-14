@@ -1864,6 +1864,7 @@
       "terracotta",
       "sienna"
      ],
+     "thin.min": 0.005,
      "children": [
       {
        "id": "container-pot-vase",
@@ -1907,8 +1908,7 @@
        "longest.min": 0.2,
        "longest.max": 0.45
       }
-     ],
-     "thin.min": 0.005
+     ]
     },
     {
      "id": "container-can",
@@ -2352,6 +2352,9 @@
        "band.ceramic": [
         "ivory"
        ]
+      },
+      {
+       "id": "decor-light-spot"
       }
      ]
     },
@@ -2567,7 +2570,7 @@
       },
       {
        "id": "infra-barrier-fence",
-       "high.min": 0.8,
+       "high.min": 0.35,
        "high.max": 1.2,
        "tpu.max": 10000,
        "scale": {
@@ -2578,12 +2581,6 @@
         "big": 2
        },
        "children": [
-        {
-         "id": "infra-barrier-fence-mid",
-         "high.min": 0.35,
-         "high.max": 0.8,
-         "thin.min": 0.012
-        },
         {
          "id": "infra-barrier-fence-postrail",
          "high.min": 0.35,
@@ -2634,6 +2631,12 @@
        "id": "infra-barrier-railing",
        "longest.min": 0.5,
        "longest.max": 1.6,
+       "scale": {
+        "small": {
+         "high.min": 0.15,
+         "high.max": 0.5
+        }
+       },
        "children": [
         {
          "id": "infra-barrier-railing-stairs"
@@ -2988,6 +2991,9 @@
          "id": "infra-marker-sign-billboard"
         }
        ]
+      },
+      {
+       "id": "infra-marker-course"
       }
      ]
     },
@@ -3157,7 +3163,7 @@
     {
      "id": "infra-trap",
      "longest.min": 0.2,
-     "longest.max": 1.2,
+     "longest.max": 1.8,
      "mat.metal": [
       "metal-steel"
      ],
@@ -3787,24 +3793,6 @@
      ]
     },
     {
-     "id": "sweep-anvil",
-     "longest.min": 0.45,
-     "longest.max": 0.6,
-     "mat.metal": [
-      "metal-steel"
-     ],
-     "tpu.max": 10000
-    },
-    {
-     "id": "sweep-grinder",
-     "longest.min": 0.5,
-     "longest.max": 0.8,
-     "mat.metal": [
-      "metal-steel"
-     ],
-     "tpu.max": 10000
-    },
-    {
      "id": "sweep-printer",
      "longest.min": 0.3,
      "longest.max": 0.8,
@@ -3965,7 +3953,12 @@
      "id": "sweep-execution"
     },
     {
-     "id": "sweep-sport"
+     "id": "sweep-sport",
+     "children": [
+      {
+       "id": "sweep-sport-ball"
+      }
+     ]
     },
     {
      "id": "sweep-kiosk"
@@ -3983,7 +3976,27 @@
      "id": "sweep-forge",
      "longest.min": 0.45,
      "longest.max": 4,
-     "tpu.max": 10000
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "sweep-forge-anvil",
+       "longest.min": 0.45,
+       "longest.max": 0.6,
+       "mat.metal": [
+        "metal-steel"
+       ],
+       "tpu.max": 10000
+      },
+      {
+       "id": "sweep-forge-grinder",
+       "longest.min": 0.5,
+       "longest.max": 0.8,
+       "mat.metal": [
+        "metal-steel"
+       ],
+       "tpu.max": 10000
+      }
+     ]
     },
     {
      "id": "sweep-woodstove",
@@ -4026,6 +4039,18 @@
      "band.ceramic": [
       "ivory"
      ]
+    },
+    {
+     "id": "sweep-lock"
+    },
+    {
+     "id": "sweep-till"
+    },
+    {
+     "id": "sweep-musicgear"
+    },
+    {
+     "id": "sweep-machine"
     }
    ]
   },
@@ -4222,7 +4247,7 @@
       },
       {
        "id": "building-fixed-antenna",
-       "longest.min": 0.5,
+       "longest.min": 0.3,
        "longest.max": 1.2,
        "tpu.max": 5000
       },
