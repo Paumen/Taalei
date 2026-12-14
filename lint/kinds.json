@@ -237,11 +237,6 @@
            "thin.min": 0.005
           },
           {
-           "id": "actor-held-weapon-ranged-arrow",
-           "longest.min": 0.35,
-           "longest.max": 0.4
-          },
-          {
            "id": "actor-held-weapon-ranged-throwing",
            "longest.min": 0.1,
            "longest.max": 0.6
@@ -570,21 +565,6 @@
          },
          "thin.min": 0.005,
          "mat.wood": "wood-light"
-        }
-       ]
-      },
-      {
-       "id": "actor-held-sport",
-       "thin.min": 0.005,
-       "children": [
-        {
-         "id": "actor-held-sport-ball",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "scale": {
-          "big": 3
-         },
-         "thin.min": 0.005
         }
        ]
       }
@@ -1965,12 +1945,6 @@
        }
       }
      ]
-    },
-    {
-     "id": "container-packaging",
-     "longest.min": 0.1,
-     "longest.max": 0.25,
-     "thin.min": 0.005
     },
     {
      "id": "container-pack",
@@ -4394,48 +4368,6 @@
        ]
       },
       {
-       "id": "building-loose-dresser",
-       "longest.min": 0.45,
-       "longest.max": 1,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-loose-wardrobe",
-       "longest.min": 0.6,
-       "longest.max": 0.9,
-       "scale": {
-        "small": 0.5
-       },
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-loose-shelf",
-       "longest.min": 0.3,
-       "longest.max": 0.8,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
        "id": "building-loose-rug",
        "longest.min": 0.5,
        "longest.max": 1.2,
@@ -4502,39 +4434,6 @@
        "thin.min": 0.012,
        "band.ceramic": [
         "ivory"
-       ]
-      },
-      {
-       "id": "building-loose-bookcase",
-       "longest.min": 0.4,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "building-loose-rack",
-       "longest.min": 0.3,
-       "longest.max": 1,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
-       "children": [
-        {
-         "id": "building-loose-rack-coat",
-         "longest.min": 0.2,
-         "longest.max": 0.9
-        }
        ]
       },
       {
@@ -4668,6 +4567,86 @@
            "high.min": 0.15,
            "high.max": 0.2
           }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "building-loose-storage",
+       "children": [
+        {
+         "id": "building-loose-storage-rack",
+         "longest.min": 0.3,
+         "longest.max": 1,
+         "band.textile-cloth": [
+          "sienna"
+         ],
+         "tpu.max": 5000,
+         "thin.min": 0.012,
+         "band.ceramic": [
+          "ivory"
+         ],
+         "children": [
+          {
+           "id": "building-loose-storage-rack-coat",
+           "longest.min": 0.2,
+           "longest.max": 0.9
+          }
+         ]
+        },
+        {
+         "id": "building-loose-storage-shelf",
+         "longest.min": 0.3,
+         "longest.max": 0.8,
+         "band.textile-cloth": [
+          "sienna"
+         ],
+         "tpu.max": 5000,
+         "thin.min": 0.012,
+         "band.ceramic": [
+          "ivory"
+         ]
+        },
+        {
+         "id": "building-loose-storage-dresser",
+         "longest.min": 0.45,
+         "longest.max": 1,
+         "band.textile-cloth": [
+          "sienna"
+         ],
+         "tpu.max": 5000,
+         "thin.min": 0.012,
+         "band.ceramic": [
+          "ivory"
+         ]
+        },
+        {
+         "id": "building-loose-storage-bookcase",
+         "longest.min": 0.4,
+         "longest.max": 1.2,
+         "band.textile-cloth": [
+          "sienna"
+         ],
+         "tpu.max": 5000,
+         "thin.min": 0.012,
+         "band.ceramic": [
+          "ivory"
+         ]
+        },
+        {
+         "id": "building-loose-storage-wardrobe",
+         "longest.min": 0.6,
+         "longest.max": 0.9,
+         "scale": {
+          "small": 0.5
+         },
+         "band.textile-cloth": [
+          "sienna"
+         ],
+         "tpu.max": 5000,
+         "thin.min": 0.012,
+         "band.ceramic": [
+          "ivory"
          ]
         }
        ]
