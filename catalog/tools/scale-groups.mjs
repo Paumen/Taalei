@@ -38,8 +38,8 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'container-block', 'container-pan', 'container-cookpot', 'building-part-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'building-loose-seating-bench', 'light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'light-wall', 'light-ceiling', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'food',
-      'resource', 'sym', 'instrument-music', 'actor-held-utensil', 'light', 'instrument'],
+    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'container-block', 'container-pan', 'container-cookpot', 'building-part-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'householdfurnishing-furniture-seating-bench', 'lighting-lantern', 'householdfurnishing', 'building-fixed-counter', 'building-fixed-towelrail', 'lighting-wall', 'lighting-ceiling', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'householdfurnishing-furniture-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'food',
+      'resource', 'sym', 'instrument-musical', 'actor-held-utensil', 'lighting', 'instrument'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
   { id: 'vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['vehicle'] },
@@ -48,9 +48,9 @@ const SCALE_TABS = [
     branches: ['actor', 'sweep-target', 'sweep-siege', 'sweep-forge',
       'instrument-measuring-scale', 'instrument-measuring-optic', 'resource-material-part', 'resource-material-stock-beam', 'resource-material-stock-bar', 'resource-material-stock-rope', 'resource-material-stock-cloth',
       'resource-currency', 'resource-knowledge', 'resource-consumable', 'sweep',
-      'infra-trap', 'light-torch', 'light-work', 'device', 'sports'],
+      'infra-trap', 'lighting-torch', 'lighting-work', 'device', 'sports'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building-finished', 'infra', 'light-street', 'light-stonelantern', 'infra-road', 'infra-path', 'infra-track', 'infra-bridge', 'resource-material-stock-pipe', 'sports-play-playground', 'infra-skatepark', 'device-appliance-heating', 'device-appliance-stove', 'building-fixed', 'infra-utility-solar', 'infra-utility-antenna', 'device-appliance-oven', 'device-appliance-extractor', 'device-appliance-laundry', 'device-appliance-fridge', 'device-appliance-microwave',
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building-finished', 'infra', 'lighting-street', 'lighting-stonelantern', 'infra-road', 'infra-path', 'infra-track', 'infra-bridge', 'resource-material-stock-pipe', 'sports-play-playground', 'infra-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'building-fixed', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',
     'infra-marker-sign', 'decor-banner', 'decor-plinth', 'decor-totem', 'decor-altar', 'decor-grave', 'decor-fountain', 'building-part-fireplace'] },
   { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['building-part-chimney', 'building-part-window', 'building-part-pillar', 'infra-tunnel', 'infra-puzzle', 'infra-ramp', 'building-fixed-door', 'infra-barrier-gate', 'building-part-floor', 'building-part-roof', 'building-part-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'building-part-doorway', 'building-part-stairs', 'infra-ladder', 'infra-platform'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
@@ -69,7 +69,7 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['container-plate', 'building-loose-rug', 'building-loose-mat',
+const TOP_VIEW = new Set(['container-plate', 'householdfurnishing-softfurnishing-rug', 'householdfurnishing-softfurnishing-mat',
   'building-part-floor', 'env-terrain-remains', 'env-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
