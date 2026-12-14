@@ -45,15 +45,6 @@ Things in and on a building split by these tests:
 
 - **Structure** (`buildpart`): if you remove it, the building fails or is open to the weather.
 - **Fixed** (`buildpart-fixed`): in a typical Dutch home, it stays when you move house, and removing it takes tools.
-- **Loose**: it meets all of these:
-  - practically every house has at least one of it, or of its parent kind, or it can be bought in a furniture store;
-  - it is typically found in one or more specific rooms, or has a specific place in a typical room;
-  - a burglar typically doesn't take it;
-  - when you lay out a 2D floor plan, lighting plan included, you'd typically decide where it goes, or it has a typical fixed spot, or it is typically mounted to the building;
-  - it is typically not placed inside another loose item;
-  - it is functional, not mainly decoration;
-  - it is not a container;
-  - it fails the Structure and Fixed tests.
 
 ## 4. Changing the tree
 
@@ -62,9 +53,20 @@ Things in and on a building split by these tests:
 | `T08` | A new kind made by Claude holds 3 models from at least 3 kits, or 6 models from at least 2 kits, or at least 9 models. The PO may make a kind without these limits. A kind without models is deleted. |
 | `T09` | A split on shape is exhaustive: the parent is left empty. A split on kind may leave the parent holding the rest. |
 
-- **Kind splits** — A kind split on material (wood/metal), state (open/closed) or size (big/small) is perfectly fine.
+- **Kind splits** — A kind split on material (wood/metal), state (open/closed) or size (big/small) is perfectly fine. A size split may also be an attribute (`T12` in the style guide).
 - A proposal to the PO for a new kind goes on a review page of its own, never with other changes (review skill).
 - A new or changed kind gets a description that states its membership rule.
+
+### Top-level kinds
+
+`set` and `sym` sit at the top level but are not real kinds: the rules below do not hold for them, and they may hold fewer models.
+
+| id | rule |
+|---|---|
+| `T15` | A new top-level kind holds at least 200 models. |
+| `T16` | An existing top-level kind holds at least 150 models. |
+| `T17` | A top-level kind has at least 2 and at most 10 children, preferably 3 to 6. |
+| `T18` | A child of a top-level kind holds at least 2 models, preferably more than 5% of the models of its top-level kind. |
 
 ### Tools
 
@@ -78,7 +80,3 @@ Things in and on a building split by these tests:
 Left as found; each needs a PO decision.
 
 - **Top-level kinds without a rule.** `decor` and `infra` have no description. `barrier`, `terrain` and `vehicle` only list leftover examples.
-- **Loose has no kind.** The Loose test was written for `building-loose`, which no longer exists: its kinds went to `householdfurnishing`, `lighting`, `device` and `sweep`.
-- **Size splits.** "Kind splits" allows a split on size; `T12` in the style guide says a new split on size is an attribute, not a kind.
-- **Stale ids in the style guide.** `P10` names `str-access`, `B43` names `infra-vehicle-part`; neither is in the tree.
-- **Kinds that mean the same.** `sweep-target-dummy` and `sports-sport-dummy`.
