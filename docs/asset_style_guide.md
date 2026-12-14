@@ -263,9 +263,9 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 | `M10` | `kind:container-carrier-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
 | `M12` | `kind:container-vessel-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M13` | `kind:container-vessel-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
-| `M15` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field` | `part:handle` | is | `wood:`, `textile-cloth:` |
-| `M16` | `kind:actor-held-weapon` | `part:strap` | is | `textile-cloth:`, `leather` |
-| `M17` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field \| kind:actor-held-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
+| `M15` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:handle` | is | `wood:`, `textile-cloth:` |
+| `M16` | `kind:weapon-handheldweapon` | `part:strap` | is | `textile-cloth:`, `leather` |
+| `M17` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field \| kind:actor-worn-armor-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
 | `M18` | `*` fastener joining `stone`, `bone`, `metal-steel` to `wood` | `part:fastener` | is | `leather` |
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
 | `M24` | `kind:infra-vehicle-part` | `part:sail` | is | `textile-cloth:` |
@@ -304,7 +304,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B37` | `kind:food-baked-grain & !wheat & !straw \| kind:food-baked` | model | is | `tan`, `camel`, `chestnut` |
 | `B38` | `kind:food-baked-grain` wheat, straw | model | is | `tan` |
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
-| `B40` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
+| `B40` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
 | `B43` | `kind:infra-vehicle-part` sails \| `kind:sweep-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
 | `B46` | `kind:resource-knowledge-scroll` | `part:text` | is | `slate` |

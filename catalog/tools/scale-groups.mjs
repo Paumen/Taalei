@@ -39,13 +39,13 @@ const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
     branches: ['container-dish-plate', 'container-vessel-bowl', 'container-dish-condiment', 'container-dish-serving', 'container-vessel-drinkware', 'container-vessel-kettle', 'container-dish-board', 'container-dish-block', 'container-vessel-pan', 'container-vessel-cookpot', 'buildpart-fixed-fireplace', 'buildpart-fixed-sink', 'buildpart-fixed-towelroll', 'householdfurnishing-furniture-seating-bench', 'lighting-lantern', 'householdfurnishing', 'buildpart-fixed-counter', 'buildpart-fixed-towelrail', 'lighting-wall', 'lighting-ceiling', 'buildpart-fixed-cabinet', 'buildpart-fixed-toilet', 'buildpart-fixed-bath', 'householdfurnishing-furniture-mirror', 'buildpart-fixed-shower', 'buildpart-fixed-towelrail', 'decor', 'food',
-      'resource', 'sym', 'device-instrument-musical', 'actor-held-utensil', 'lighting', 'device-instrument'],
+      'resource', 'sym', 'device-instrument-musical', 'handheldtool-utensil', 'lighting', 'device-instrument'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
   { id: 'vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
-    branches: ['actor', 'sweep-target', 'sweep-siege', 'sweep-forge',
+    branches: ['actor', 'handheldtool', 'weapon', 'sweep-target', 'sweep-forge',
       'device-instrument-measuring-scale', 'device-instrument-measuring-optic', 'resource-material-part', 'resource-material-stock-beam', 'resource-material-stock-bar', 'resource-material-stock-rope', 'resource-material-stock-cloth',
       'resource-currency', 'resource-knowledge', 'resource-consumable', 'sweep',
       'infra-trap', 'lighting-torch', 'lighting-work', 'device', 'sports'],
@@ -77,9 +77,9 @@ export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-deadwood-branch',
   'env-living-flora-plant-flower', 'env-living-flora-plant-grass', 'env-living-fungi', 'container-vessel-bottle',
   'container-box-chest', 'container-vessel-bucket', 'food',
-  'resource-material-raw', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
+  'resource-material-raw', 'weapon-handheldweapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'sweep-key', 'resource-knowledge-book', 'actor-held-utensil'];
+const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'sweep-key', 'resource-knowledge-book', 'handheldtool-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 
