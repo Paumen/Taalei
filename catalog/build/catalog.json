@@ -365,7 +365,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 0.99,
+    "factor": 0.98,
     "kinds": 33
    }
   },
@@ -1901,7 +1901,7 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1.13,
+    "factor": 1.14,
     "kinds": 10
    }
   },
@@ -2150,7 +2150,7 @@
     "smooth": 50
    },
    "kitCheck": {
-    "factor": 1.13,
+    "factor": 1.12,
     "kinds": 18
    }
   },
@@ -2260,7 +2260,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.05,
+    "factor": 1.04,
     "kinds": 25
    }
   },
@@ -2285,7 +2285,7 @@
     "smooth": 48
    },
    "kitCheck": {
-    "factor": 1.05,
+    "factor": 1.08,
     "kinds": 11
    }
   },
@@ -3099,7 +3099,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.1,
+    "factor": 1.08,
     "kinds": 43
    }
   },
@@ -3127,7 +3127,7 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 0.96,
+    "factor": 0.95,
     "kinds": 18
    }
   },
@@ -4007,7 +4007,7 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1.04,
+    "factor": 1.08,
     "kinds": 16
    }
   },
@@ -6000,7 +6000,7 @@
    },
    "kitCheck": {
     "factor": 1,
-    "kinds": 57
+    "kinds": 58
    }
   },
   {
@@ -6115,8 +6115,8 @@
     "none": 9
    },
    "kitCheck": {
-    "factor": 1.06,
-    "kinds": 36
+    "factor": 1.08,
+    "kinds": 37
    }
   },
   {
@@ -28957,7 +28957,7 @@
    "name": "Globe",
    "type": "kind",
    "description": "globe",
-   "count": 17
+   "count": 6
   },
   {
    "id": "decor-telescope",
@@ -29021,14 +29021,14 @@
    "name": "Sculpture",
    "type": "kind",
    "description": "Statue or sculpted figure, including snowmen and sandcastles.",
-   "count": 30
+   "count": 21
   },
   {
    "id": "decor-clock",
    "name": "Clock",
    "type": "kind",
    "description": "clock, alarm clock, wall clock, grandfather clock",
-   "count": 9
+   "count": 19
   },
   {
    "id": "decor-clock-wall",
@@ -29042,7 +29042,21 @@
    "name": "Table clock",
    "type": "kind",
    "description": "alarm clock",
-   "count": 4
+   "count": 5
+  },
+  {
+   "id": "decor-clock-sun",
+   "name": "Sundial",
+   "type": "kind",
+   "description": "sundial",
+   "count": 9
+  },
+  {
+   "id": "decor-planet",
+   "name": "Planet",
+   "type": "kind",
+   "description": "A planet or moon on its own, a sphere without stand or axis.",
+   "count": 11
   },
   {
    "id": "infra",
@@ -29183,14 +29197,21 @@
    "name": "Rampart",
    "type": "kind",
    "description": "A segment or corner of a free-standing wall that encloses ground: rampart, curtain wall. A wall that carries a building stays on the parent.",
-   "count": 37
+   "count": 38
+  },
+  {
+   "id": "infra-barrier-rampart-tower",
+   "name": "Rampart tower",
+   "type": "kind",
+   "description": "A stacking piece of a defensive tower: base, middle, top or a section with a door or window.",
+   "count": 14
   },
   {
    "id": "infra-barrier-gate",
    "name": "Gate",
    "type": "kind",
    "description": "The way through a wall or an enclosure: the gateway with its opening, the leaf or portcullis that closes it, and the free-standing portal.",
-   "count": 67
+   "count": 66
   },
   {
    "id": "infra-barrier-gate-single",
@@ -29204,7 +29225,7 @@
    "name": "Gateway",
    "type": "kind",
    "description": "The opening a gate hangs in, with the structure around it.",
-   "count": 33
+   "count": 32
   },
   {
    "id": "infra-barrier-gate-gateway-torii",
@@ -29376,18 +29397,11 @@
    "count": 47
   },
   {
-   "id": "infra-marker-light-post",
-   "name": "Lamp post",
-   "type": "kind",
-   "description": "lamp post, street lamp, lantern post",
-   "count": 14
-  },
-  {
    "id": "infra-marker-light-street",
    "name": "Street light",
    "type": "kind",
    "description": "street light, street lantern",
-   "count": 15
+   "count": 29
   },
   {
    "id": "infra-marker-light-traffic",
@@ -29443,6 +29457,13 @@
    "name": "Menu",
    "type": "kind",
    "description": "menu board, price board, price totem, rate board",
+   "count": 4
+  },
+  {
+   "id": "infra-marker-sign-billboard",
+   "name": "Billboard",
+   "type": "kind",
+   "description": "A large advertising board on legs or posts.",
    "count": 4
   },
   {
@@ -30041,7 +30062,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 689
+   "count": 688
   },
   {
    "id": "sweep-gym",
@@ -30448,14 +30469,14 @@
    "name": "Building",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 2145
+   "count": 2146
   },
   {
    "id": "building-fixed",
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "count": 274
+   "count": 275
   },
   {
    "id": "building-fixed-heating",
@@ -30553,14 +30574,14 @@
    "name": "Counter",
    "type": "kind",
    "description": "counter, kitchen counter, worktop, kitchen bar, prep table",
-   "count": 31
+   "count": 32
   },
   {
    "id": "building-fixed-counter-display",
    "name": "Display",
    "type": "kind",
    "description": "display case, display counter, glass counter, showcase",
-   "count": 2
+   "count": 3
   },
   {
    "id": "building-fixed-towelrail",
@@ -31359,7 +31380,7 @@
    "name": "Modern",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
-   "count": 1981
+   "count": 1995
   },
   {
    "id": "storeys-0-5",
@@ -32878,6 +32899,7 @@
   "decor-banner",
   "decor-birdhouse",
   "decor-clock",
+  "decor-clock-sun",
   "decor-clock-table",
   "decor-clock-wall",
   "decor-easel",
@@ -32888,6 +32910,7 @@
   "decor-light-lantern",
   "decor-mount",
   "decor-pictureframe",
+  "decor-planet",
   "decor-plinth",
   "decor-scale",
   "decor-statue",
@@ -32957,7 +32980,6 @@
   "infra-ladder-steel",
   "infra-marker-flag",
   "infra-marker-light-lantern",
-  "infra-marker-light-post",
   "infra-marker-light-street",
   "infra-marker-light-traffic",
   "infra-marker-mailbox",
@@ -34675,6 +34697,12 @@
    "longest.max": 1,
    "tpu.max": 5000
   },
+  "decor-clock-sun": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 2.5,
+   "tpu.max": 10000
+  },
   "decor-clock-table": {
    "high.max": 8,
    "longest.min": 0.15,
@@ -34746,6 +34774,12 @@
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.6,
+   "tpu.max": 10000
+  },
+  "decor-planet": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.8,
    "tpu.max": 10000
   },
   "decor-plinth": {
@@ -35251,6 +35285,13 @@
    "longest.max": 30,
    "tpu.max": 5000
   },
+  "infra-barrier-rampart-tower": {
+   "high.min": 0.8,
+   "high.max": 3,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
   "infra-barrier-wall": {
    "high.max": 8,
    "longest.min": 0.9,
@@ -35310,15 +35351,9 @@
    "longest.max": 0.8,
    "tpu.max": 5000
   },
-  "infra-marker-light-post": {
-   "high.max": 8,
-   "longest.min": 0.8,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
   "infra-marker-light-street": {
    "high.max": 8,
-   "longest.min": 1,
+   "longest.min": 0.8,
    "longest.max": 1.6,
    "tpu.max": 5000
   },
@@ -35341,6 +35376,12 @@
    "tpu.max": 5000
   },
   "infra-marker-sign": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "infra-marker-sign-billboard": {
    "high.max": 8,
    "longest.min": 0.45,
    "longest.max": 1.2,
@@ -37413,6 +37454,18 @@
    "longest.max": 2.4,
    "tpu.max": 5000
   },
+  "infra-marker-sign-billboard scale-small": {
+   "high.max": 8,
+   "longest.min": 0.18,
+   "longest.max": 0.48,
+   "tpu.max": 5000
+  },
+  "infra-marker-sign-billboard scale-big": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 2.4,
+   "tpu.max": 5000
+  },
   "infra-bridge-section scale-big": {
    "high.max": 8,
    "longest.min": 1.35,
@@ -37986,7 +38039,7 @@
    "collection": "3dm",
    "name": "lamp-post",
    "hash": "ab0696be9b",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.223,
@@ -38021,9 +38074,10 @@
    "tags": [
     "3dm",
     "metal-iron-mid",
+    "modern",
     "special-emissive"
    ],
-   "thickRel": 1.38
+   "thickRel": 2.18
   },
   {
    "kit": "3dm-city",
@@ -40837,7 +40891,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.81,
+   "thickRel": 1.82,
    "lint": [
     {
      "level": "warning",
@@ -41025,7 +41079,7 @@
     "3dm",
     "metal-steel"
    ],
-   "thickRel": 1.78,
+   "thickRel": 1.79,
    "lint": [
     {
      "level": "warning",
@@ -43374,7 +43428,7 @@
    "collection": "aq",
    "name": "lamp-post",
    "hash": "abfa33db7e",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.345,
@@ -43410,9 +43464,10 @@
     "aq",
     "halloween",
     "metal-iron-mid",
+    "modern",
     "special-emissive"
    ],
-   "thickRel": 0.76
+   "thickRel": 1.2
   },
   {
    "kit": "aq-hallow",
@@ -43556,7 +43611,7 @@
    "collection": "aq",
    "name": "lantern-staff",
    "hash": "df83d8e965",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.151,
@@ -43591,9 +43646,10 @@
     "aq",
     "halloween",
     "metal-iron-mid",
+    "modern",
     "special-emissive"
    ],
-   "thickRel": 0.8
+   "thickRel": 1.27
   },
   {
    "kit": "aq-hallow",
@@ -45170,7 +45226,7 @@
     "metal-gold",
     "special-liquid"
    ],
-   "thickRel": 1.24,
+   "thickRel": 1.23,
    "lint": [
     {
      "level": "warning",
@@ -52807,7 +52863,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.94
+   "thickRel": 1.93
   },
   {
    "kit": "cooking-assets",
@@ -53511,7 +53567,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.7,
+   "thickRel": 1.69,
    "lint": [
     {
      "level": "warning",
@@ -60345,7 +60401,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.3,
+   "thickRel": 1.31,
    "lint": [
     {
      "level": "error",
@@ -61838,7 +61894,7 @@
     "wood-mid"
    ],
    "variant": "emace-village/log-wall",
-   "thickRel": 0.83
+   "thickRel": 0.82
   },
   {
    "kit": "emace-village",
@@ -61885,7 +61941,7 @@
     "wood-mid"
    ],
    "variant": "emace-village/log-wall",
-   "thickRel": 0.7
+   "thickRel": 0.69
   },
   {
    "kit": "emace-village",
@@ -65007,7 +65063,7 @@
      }
     }
    ],
-   "thickRel": 0.68,
+   "thickRel": 0.69,
    "lint": [
     {
      "level": "warning",
@@ -74218,7 +74274,7 @@
     "stone-masonry-light"
    ],
    "variant": "fs-house/bar-corner-inner",
-   "thickRel": 0.6
+   "thickRel": 0.59
   },
   {
    "kit": "fs-house",
@@ -74352,7 +74408,7 @@
     "stone-masonry-light"
    ],
    "variant": "fs-house/bar-corner-inner",
-   "thickRel": 0.95
+   "thickRel": 0.94
   },
   {
    "kit": "fs-house",
@@ -74457,7 +74513,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/counter",
-   "thickRel": 1.23,
+   "thickRel": 1.22,
    "lint": [
     {
      "level": "warning",
@@ -75010,7 +75066,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 1.05,
+   "thickRel": 1.04,
    "lint": [
     {
      "level": "warning",
@@ -75844,7 +75900,7 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 1.41,
+   "thickRel": 1.4,
    "lint": [
     {
      "level": "warning",
@@ -77437,7 +77493,7 @@
     "textile-cloth-dark"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 0.59,
+   "thickRel": 0.58,
    "lint": [
     {
      "level": "warning",
@@ -77487,7 +77543,7 @@
     "mounted"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 1.79
+   "thickRel": 1.78
   },
   {
    "kit": "fs-house",
@@ -91362,7 +91418,7 @@
    "collection": "fs-modular",
    "name": "lamp-street",
    "hash": "29e072de67",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.155,
@@ -91400,18 +91456,12 @@
    "tags": [
     "fs",
     "metal-iron-mid",
+    "modern",
     "special-emissive",
     "wood-dark"
    ],
    "variant": "fs-town/lamp-street",
-   "thickRel": 0.48,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
-    }
-   ],
+   "thickRel": 0.76,
    "mark": [
     "centered"
    ]
@@ -96400,7 +96450,7 @@
     "paper-sheet",
     "tba"
    ],
-   "thickRel": 1.46,
+   "thickRel": 1.56,
    "lint": [
     {
      "level": "warning",
@@ -97994,7 +98044,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.94
+   "thickRel": 1.76
   },
   {
    "kit": "household",
@@ -98056,7 +98106,7 @@
      }
     }
    ],
-   "thickRel": 2.29,
+   "thickRel": 2.44,
    "lint": [
     {
      "level": "warning",
@@ -102836,7 +102886,7 @@
     "scale-big",
     "tba"
    ],
-   "thickRel": 1.57
+   "thickRel": 1.56
   },
   {
    "kit": "isa-bakery",
@@ -103711,7 +103761,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 0.57
+   "thickRel": 0.56
   },
   {
    "kit": "isa-bakery",
@@ -103762,7 +103812,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 0.57
+   "thickRel": 0.56
   },
   {
    "kit": "isa-bakery",
@@ -111996,7 +112046,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.92
+   "thickRel": 1.91
   },
   {
    "kit": "isa-kitchen",
@@ -112736,7 +112786,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.5
+   "thickRel": 1.49
   },
   {
    "kit": "isa-kitchen",
@@ -114213,7 +114263,7 @@
    "collection": "isa-tt",
    "name": "street-lantern",
    "hash": "f6d4c21c28",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.25,
@@ -114249,9 +114299,10 @@
    "tags": [
     "isa",
     "metal-iron-mid",
+    "modern",
     "special-emissive"
    ],
-   "thickRel": 1.41
+   "thickRel": 2.23
   },
   {
    "kit": "isa-park",
@@ -119688,7 +119739,7 @@
     "isa"
    ],
    "variant": "isa-playground/sandcastle-b",
-   "thickRel": 1.52
+   "thickRel": 1.29
   },
   {
    "kit": "isa-playground",
@@ -119729,7 +119780,7 @@
     "isa"
    ],
    "variant": "isa-playground/sandcastle-b",
-   "thickRel": 1.52
+   "thickRel": 1.29
   },
   {
    "kit": "isa-playground",
@@ -119770,7 +119821,7 @@
     "isa"
    ],
    "variant": "isa-playground/sandcastle-b",
-   "thickRel": 1.76
+   "thickRel": 1.5
   },
   {
    "kit": "isa-playground",
@@ -126181,7 +126232,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-builder/wall-hex-corner-a",
-   "thickRel": 0.5
+   "thickRel": 0.49
   },
   {
    "kit": "kay-builder",
@@ -126228,7 +126279,7 @@
     "wood-dark"
    ],
    "variant": "kay-builder/wall-gate",
-   "thickRel": 1.13
+   "thickRel": 1.14
   },
   {
    "kit": "kay-builder",
@@ -126271,7 +126322,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-builder/wall-gate",
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "kay-builder",
@@ -126312,7 +126363,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-builder/wall-hex-corner-a",
-   "thickRel": 0.56
+   "thickRel": 0.55
   },
   {
    "kit": "kay-builder",
@@ -126393,7 +126444,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.65
   },
   {
    "kit": "kay-builder",
@@ -128645,7 +128696,7 @@
     "modern",
     "special-emissive"
    ],
-   "thickRel": 1.37
+   "thickRel": 1.05
   },
   {
    "kit": "kay-city",
@@ -143502,7 +143553,7 @@
     "wood-mid"
    ],
    "variant": "kay-food/counter-a",
-   "thickRel": 0.93
+   "thickRel": 0.92
   },
   {
    "kit": "kay-food",
@@ -143644,7 +143695,7 @@
     "wood-mid"
    ],
    "variant": "kay-food/counter-inner-corner",
-   "thickRel": 0.93
+   "thickRel": 0.92
   },
   {
    "kit": "kay-food",
@@ -143688,7 +143739,7 @@
     "wood-mid"
    ],
    "variant": "kay-food/counter-inner-corner",
-   "thickRel": 0.89
+   "thickRel": 0.88
   },
   {
    "kit": "kay-food",
@@ -144549,7 +144600,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.18
   },
   {
    "kit": "kay-food",
@@ -146813,7 +146864,7 @@
     "tba"
    ],
    "variant": "kay-food/oven",
-   "thickRel": 1.8
+   "thickRel": 1.79
   },
   {
    "kit": "kay-food",
@@ -147021,7 +147072,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.51
+   "thickRel": 1.5
   },
   {
    "kit": "kay-food",
@@ -147612,7 +147663,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.3
+   "thickRel": 1.29
   },
   {
    "kit": "kay-food",
@@ -148551,7 +148602,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "kay-food",
@@ -156008,7 +156059,7 @@
    "kit": "kay-hallow",
    "name": "post-lantern",
    "hash": "eec3389c9a",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.192,
@@ -156046,10 +156097,11 @@
     "halloween",
     "kay",
     "metal-iron-mid",
+    "modern",
     "special-emissive",
     "wood-dark"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.93
   },
   {
    "kit": "kay-hallow",
@@ -156445,7 +156497,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.56
+   "thickRel": 1.33
   },
   {
    "kit": "kay-hallow",
@@ -160506,7 +160558,7 @@
     "wood-dark"
    ],
    "variant": "kay-hexagon/wall-corner-a-outside",
-   "thickRel": 0.89
+   "thickRel": 0.88
   },
   {
    "kit": "kay-hexagon",
@@ -160550,7 +160602,7 @@
     "wood-dark"
    ],
    "variant": "kay-hexagon/wall-corner-a-outside",
-   "thickRel": 0.86
+   "thickRel": 0.85
   },
   {
    "kit": "kay-hexagon",
@@ -160594,7 +160646,7 @@
     "wood-dark"
    ],
    "variant": "kay-hexagon/wall-corner-a-outside",
-   "thickRel": 1.06
+   "thickRel": 1.05
   },
   {
    "kit": "kay-hexagon",
@@ -160638,7 +160690,7 @@
     "wood-dark"
    ],
    "variant": "kay-hexagon/wall-corner-a-outside",
-   "thickRel": 1.02
+   "thickRel": 1.01
   },
   {
    "kit": "kay-hexagon",
@@ -160684,7 +160736,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.2
   },
   {
    "kit": "kay-hexagon",
@@ -160727,7 +160779,7 @@
     "stone-masonry-mid",
     "wood-dark"
    ],
-   "thickRel": 1.18
+   "thickRel": 1.17
   },
   {
    "kit": "kay-hexagon",
@@ -162032,7 +162084,7 @@
    "kit": "kay-holiday",
    "name": "lantern-decorated",
    "hash": "5ab4aefd1d",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.297,
@@ -162074,11 +162126,12 @@
     "kay",
     "leaf-dark",
     "metal-iron-mid",
+    "modern",
     "special-emissive",
     "special-liquid",
     "special-organic"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.77
   },
   {
    "kit": "kay-holiday",
@@ -163216,7 +163269,7 @@
     "textile-cloth-dark"
    ],
    "variant": "kay-holiday/snowman",
-   "thickRel": 1.04
+   "thickRel": 0.89
   },
   {
    "kit": "kay-holiday",
@@ -163263,7 +163316,7 @@
     "special-food"
    ],
    "variant": "kay-holiday/snowman",
-   "thickRel": 1.09
+   "thickRel": 0.93
   },
   {
    "kit": "kay-holiday",
@@ -163312,7 +163365,7 @@
    "kit": "kay-holiday",
    "name": "street-lantern",
    "hash": "83b83e8ecd",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.297,
@@ -163347,9 +163400,10 @@
    "tags": [
     "kay",
     "metal-iron-mid",
+    "modern",
     "special-emissive"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.6
   },
   {
    "kit": "kay-holiday",
@@ -168749,7 +168803,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/finish-line",
-   "thickRel": 0.78
+   "thickRel": 0.79
   },
   {
    "kit": "kay-platformer",
@@ -179361,7 +179415,7 @@
     "special-emissive",
     "stone-masonry-light"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.64
   },
   {
    "kit": "kay-space",
@@ -181762,7 +181816,7 @@
    "collection": "kay-undead",
    "name": "lamp-post",
    "hash": "8205a9d079",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.235,
@@ -181798,9 +181852,10 @@
     "halloween",
     "kay",
     "metal-iron-mid",
+    "modern",
     "special-emissive"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.77
   },
   {
    "kit": "kay-spook",
@@ -182751,7 +182806,7 @@
    "anim": [
     "spin"
    ],
-   "thickRel": 0.8,
+   "thickRel": 0.81,
    "lint": [
     {
      "level": "warning",
@@ -187347,7 +187402,7 @@
     "metal-gold",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.08
   },
   {
    "kit": "ken-arena",
@@ -187519,7 +187574,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.2
   },
   {
    "kit": "ken-arena",
@@ -192645,7 +192700,7 @@
    "kit": "ken-castle",
    "name": "tower-base",
    "hash": "ad577506c4",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     1,
@@ -192688,7 +192743,7 @@
    "kit": "ken-castle",
    "name": "tower-hexagon-base",
    "hash": "9cdd9cb31a",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     0.9,
@@ -192777,7 +192832,7 @@
    "kit": "ken-castle",
    "name": "tower-square-mid-open-simple",
    "hash": "df4d35f4ae",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     0.93,
@@ -192828,7 +192883,7 @@
    "kit": "ken-castle",
    "name": "tower-square-mid-open",
    "hash": "3d4bddb6b3",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     0.93,
@@ -193074,13 +193129,13 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-castle/wall",
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "ken-castle",
    "name": "wall",
    "hash": "2ef2b80be5",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     1,
@@ -193115,7 +193170,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-castle/wall",
-   "thickRel": 1.57
+   "thickRel": 1.56
   },
   {
    "kit": "ken-cave",
@@ -193171,7 +193226,7 @@
      }
     }
    ],
-   "thickRel": 0.73,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -199033,7 +199088,7 @@
     "plastic"
    ],
    "variant": "ken-factory/machine",
-   "thickRel": 0.92
+   "thickRel": 0.93
   },
   {
    "kit": "ken-factory",
@@ -207670,7 +207725,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.96
   },
   {
    "kit": "ken-furniture",
@@ -209450,7 +209505,7 @@
     "mounted"
    ],
    "variant": "ken-furniture/hood-large",
-   "thickRel": 1.14
+   "thickRel": 1.13
   },
   {
    "kit": "ken-furniture",
@@ -209492,7 +209547,7 @@
     "mounted"
    ],
    "variant": "ken-furniture/hood-large",
-   "thickRel": 0.78
+   "thickRel": 0.77
   },
   {
    "kit": "ken-furniture",
@@ -209581,7 +209636,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-bar",
-   "thickRel": 0.95
+   "thickRel": 0.94
   },
   {
    "kit": "ken-furniture",
@@ -209667,7 +209722,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-cabinet-corner-inner",
-   "thickRel": 1.03
+   "thickRel": 1.02
   },
   {
    "kit": "ken-furniture",
@@ -209710,7 +209765,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/kitchen-cabinet-corner-inner",
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "ken-furniture",
@@ -210316,7 +210371,7 @@
      }
     }
    ],
-   "thickRel": 1.61,
+   "thickRel": 1.6,
    "lint": [
     {
      "level": "error",
@@ -211556,7 +211611,7 @@
      }
     }
    ],
-   "thickRel": 0.64,
+   "thickRel": 0.63,
    "lint": [
     {
      "level": "warning",
@@ -215460,7 +215515,7 @@
    "collection": "ken-village",
    "name": "lightpost-double",
    "hash": "30cb8c73ec",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.188,
@@ -215499,24 +215554,18 @@
     "halloween",
     "ken",
     "metal-iron-mid",
+    "modern",
     "special-emissive"
    ],
    "variant": "ken-grave/lightpost-single",
-   "thickRel": 0.49,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.49 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.77
   },
   {
    "kit": "ken-grave",
    "collection": "ken-village",
    "name": "lightpost-single",
    "hash": "c034eb7e56",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.188,
@@ -215554,10 +215603,11 @@
     "halloween",
     "ken",
     "metal-iron-mid",
+    "modern",
     "special-emissive"
    ],
    "variant": "ken-grave/lightpost-single",
-   "thickRel": 0.75,
+   "thickRel": 1.19,
    "mark": [
     "centered"
    ]
@@ -217666,7 +217716,7 @@
    "kit": "ken-holiday",
    "name": "lantern",
    "hash": "615c3491f3",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.276,
@@ -217700,9 +217750,10 @@
    "tags": [
     "ken",
     "metal-iron-mid",
+    "modern",
     "special-emissive"
    ],
-   "thickRel": 0.99
+   "thickRel": 1.56
   },
   {
    "kit": "ken-holiday",
@@ -218134,7 +218185,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-holiday/snowman-hat",
-   "thickRel": 1.01
+   "thickRel": 0.86
   },
   {
    "kit": "ken-holiday",
@@ -218181,7 +218232,7 @@
     "special-food"
    ],
    "variant": "ken-holiday/snowman-hat",
-   "thickRel": 0.99
+   "thickRel": 0.84
   },
   {
    "kit": "ken-holiday",
@@ -225712,7 +225763,7 @@
     "ken",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.05
   },
   {
    "kit": "ken-nature",
@@ -225751,7 +225802,7 @@
     "ken",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.46
+   "thickRel": 1.24
   },
   {
    "kit": "ken-nature",
@@ -225790,7 +225841,7 @@
     "ken",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.81
   },
   {
    "kit": "ken-nature",
@@ -228210,7 +228261,7 @@
    "kit": "ken-pirate",
    "name": "castle-door",
    "hash": "fe1d02ecff",
-   "kind": "infra-barrier-gate-gateway",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     0.6,
@@ -228246,7 +228297,7 @@
     "stone-masonry-mid",
     "wood-light"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.15
   },
   {
    "kit": "ken-pirate",
@@ -228285,13 +228336,13 @@
     "ken",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.26
+   "thickRel": 1.27
   },
   {
    "kit": "ken-pirate",
    "name": "castle-wall",
    "hash": "029a13e388",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     0.6,
@@ -228325,13 +228376,13 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-pirate/castle-wall",
-   "thickRel": 1.33
+   "thickRel": 1.32
   },
   {
    "kit": "ken-pirate",
    "name": "castle-window",
    "hash": "2ef17c296d",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     0.6,
@@ -228367,7 +228418,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-pirate/castle-wall",
-   "thickRel": 1.35
+   "thickRel": 1.33
   },
   {
    "kit": "ken-pirate",
@@ -230316,7 +230367,7 @@
    "kit": "ken-pirate",
    "name": "tower-base-door",
    "hash": "567a11857a",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     0.948,
@@ -230359,7 +230410,7 @@
    "kit": "ken-pirate",
    "name": "tower-base",
    "hash": "b54571ea75",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     0.948,
@@ -230494,7 +230545,7 @@
    "kit": "ken-pirate",
    "name": "tower-middle-windows",
    "hash": "eaa4dd1862",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     0.85,
@@ -230536,7 +230587,7 @@
    "kit": "ken-pirate",
    "name": "tower-middle",
    "hash": "b18bb231a9",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     0.916,
@@ -230618,7 +230669,7 @@
    "kit": "ken-pirate",
    "name": "tower-top",
    "hash": "92d0313f62",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     1.006,
@@ -230659,7 +230710,7 @@
    "kit": "ken-pirate",
    "name": "tower-watch",
    "hash": "11ff8c6734",
-   "kind": "infra-barrier-rampart",
+   "kind": "infra-barrier-rampart-tower",
    "size": "m",
    "wdh": [
     0.915,
@@ -234811,7 +234862,7 @@
    "kit": "ken-racing",
    "name": "billboard-double-exclusive",
    "hash": "01c4dd36b2",
-   "kind": "infra-marker-sign",
+   "kind": "infra-marker-sign-billboard",
    "size": "m",
    "wdh": [
     1.476,
@@ -234860,6 +234911,11 @@
      "level": "warning",
      "check": "size",
      "text": "longest 1.476 over max 1.2 (infra-marker-sign)"
+    },
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.46 wants min 0.5"
     }
    ]
   },
@@ -234867,7 +234923,7 @@
    "kit": "ken-racing",
    "name": "billboard-low",
    "hash": "ddeb09ce6f",
-   "kind": "infra-marker-sign",
+   "kind": "infra-marker-sign-billboard",
    "size": "m",
    "wdh": [
     1.476,
@@ -234924,7 +234980,7 @@
    "kit": "ken-racing",
    "name": "billboard-lower",
    "hash": "66c0f4a7d4",
-   "kind": "infra-marker-sign",
+   "kind": "infra-marker-sign-billboard",
    "size": "m",
    "wdh": [
     0.738,
@@ -234973,7 +235029,7 @@
    "kit": "ken-racing",
    "name": "billboard",
    "hash": "e4db3b5b7c",
-   "kind": "infra-marker-sign",
+   "kind": "infra-marker-sign-billboard",
    "size": "m",
    "wdh": [
     1.476,
@@ -235023,6 +235079,11 @@
      "level": "warning",
      "check": "size",
      "text": "longest 1.476 over max 1.2 (infra-marker-sign)"
+    },
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.43 wants min 0.5"
     }
    ]
   },
@@ -235770,7 +235831,7 @@
     "special-emissive"
    ],
    "variant": "ken-racing/light-post-large",
-   "thickRel": 1.77
+   "thickRel": 1.35
   },
   {
    "kit": "ken-racing",
@@ -235815,7 +235876,7 @@
     "special-emissive"
    ],
    "variant": "ken-racing/light-post-large",
-   "thickRel": 1
+   "thickRel": 0.77
   },
   {
    "kit": "ken-racing",
@@ -235860,7 +235921,7 @@
     "special-emissive"
    ],
    "variant": "ken-racing/light-post-large",
-   "thickRel": 1.73
+   "thickRel": 1.32
   },
   {
    "kit": "ken-racing",
@@ -236014,7 +236075,7 @@
      }
     }
    ],
-   "thickRel": 0.94,
+   "thickRel": 0.95,
    "lint": [
     {
      "level": "warning",
@@ -236065,7 +236126,7 @@
     "plastic"
    ],
    "variant": "ken-racing/overhead-round",
-   "thickRel": 1.42
+   "thickRel": 1.43
   },
   {
    "kit": "ken-racing",
@@ -236118,7 +236179,7 @@
      }
     }
    ],
-   "thickRel": 1.42,
+   "thickRel": 1.43,
    "lint": [
     {
      "level": "warning",
@@ -236166,7 +236227,7 @@
     "plastic"
    ],
    "variant": "ken-racing/overhead",
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "ken-racing",
@@ -238024,7 +238085,7 @@
     "special-emissive"
    ],
    "variant": "ken-roads/light-curved",
-   "thickRel": 0.74
+   "thickRel": 0.56
   },
   {
    "kit": "ken-roads",
@@ -238070,7 +238131,7 @@
     "special-emissive"
    ],
    "variant": "ken-roads/light-curved",
-   "thickRel": 0.73
+   "thickRel": 0.56
   },
   {
    "kit": "ken-roads",
@@ -238116,7 +238177,7 @@
     "special-emissive"
    ],
    "variant": "ken-roads/light-curved",
-   "thickRel": 1.3
+   "thickRel": 1
   },
   {
    "kit": "ken-roads",
@@ -238161,7 +238222,7 @@
     "special-emissive"
    ],
    "variant": "ken-roads/light-square",
-   "thickRel": 0.66
+   "thickRel": 0.51
   },
   {
    "kit": "ken-roads",
@@ -238207,7 +238268,14 @@
     "special-emissive"
    ],
    "variant": "ken-roads/light-square",
-   "thickRel": 0.63
+   "thickRel": 0.49,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.49 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "ken-roads",
@@ -238253,7 +238321,7 @@
     "special-emissive"
    ],
    "variant": "ken-roads/light-square",
-   "thickRel": 1.13
+   "thickRel": 0.86
   },
   {
    "kit": "ken-roads",
@@ -243517,7 +243585,7 @@
     "space"
    ],
    "variant": "ken-space/gate-complex",
-   "thickRel": 0.8
+   "thickRel": 0.81
   },
   {
    "kit": "ken-space",
@@ -248829,7 +248897,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.39
+   "thickRel": 1.4
   },
   {
    "kit": "ken-station",
@@ -255557,7 +255625,7 @@
    "collection": "ken-village",
    "name": "lantern",
    "hash": "fc896c43fc",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.167,
@@ -255592,9 +255660,10 @@
    "tags": [
     "ken",
     "metal-iron-mid",
+    "modern",
     "special-emissive"
    ],
-   "thickRel": 1.77
+   "thickRel": 2.79
   },
   {
    "kit": "ken-town",
@@ -270597,7 +270666,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 1.78
+   "thickRel": 1.77
   },
   {
    "kit": "lpa-construction",
@@ -273015,7 +273084,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 2.37
+   "thickRel": 2.52
   },
   {
    "kit": "lpa-home",
@@ -273229,7 +273298,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.72,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "error",
@@ -274002,7 +274071,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 0.62,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "warning",
@@ -274366,7 +274435,7 @@
      }
     }
    ],
-   "thickRel": 1.59,
+   "thickRel": 1.58,
    "lint": [
     {
      "level": "error",
@@ -274820,7 +274889,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 0.81
+   "thickRel": 1.53
   },
   {
    "kit": "lpa-home",
@@ -274951,7 +275020,7 @@
     "metal-steel",
     "paper-sheet"
    ],
-   "thickRel": 1.49
+   "thickRel": 1.48
   },
   {
    "kit": "lpa-home",
@@ -275160,7 +275229,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.82,
+   "thickRel": 1.81,
    "lint": [
     {
      "level": "warning",
@@ -275882,7 +275951,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.77,
+   "thickRel": 1.76,
    "lint": [
     {
      "level": "warning",
@@ -287185,7 +287254,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 1.5,
+   "thickRel": 1.59,
    "lint": [
     {
      "level": "warning",
@@ -291314,7 +291383,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 0.63,
+   "thickRel": 1.19,
    "lint": [
     {
      "level": "warning",
@@ -299883,7 +299952,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 1.03,
+   "thickRel": 1.94,
    "lint": [
     {
      "level": "warning",
@@ -306163,7 +306232,7 @@
    "kit": "m3-base",
    "name": "lamp-post-01",
    "hash": "8aba999465",
-   "kind": "infra-marker-light-post",
+   "kind": "infra-marker-light-street",
    "size": "m",
    "wdh": [
     0.2,
@@ -306197,9 +306266,10 @@
    "tags": [
     "m3",
     "metal-iron-mid",
+    "modern",
     "special-emissive"
    ],
-   "thickRel": 1.33
+   "thickRel": 2.1
   },
   {
    "kit": "m3-base",
@@ -307835,7 +307905,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.54,
+   "thickRel": 1.53,
    "lint": [
     {
      "level": "warning",
@@ -308999,7 +309069,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/obelisk-01",
-   "thickRel": 1.82
+   "thickRel": 1.55
   },
   {
    "kit": "m3-base",
@@ -309039,7 +309109,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/obelisk-01",
-   "thickRel": 1.84
+   "thickRel": 1.57
   },
   {
    "kit": "m3-base",
@@ -322290,7 +322360,7 @@
     "wood-dark"
    ],
    "variant": "m3-base/torii-gate-01",
-   "thickRel": 0.58
+   "thickRel": 0.59
   },
   {
    "kit": "m3-base",
@@ -322380,7 +322450,7 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 1.5
+   "thickRel": 1.49
   },
   {
    "kit": "m3-base",
@@ -323771,12 +323841,12 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 0.34,
+   "thickRel": 0.36,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.34 wants min 0.5"
+     "text": "I01 thickRel 0.36 wants min 0.5"
     },
     {
      "level": "warning",
@@ -328253,7 +328323,7 @@
     "earth-sand",
     "wood-dark"
    ],
-   "thickRel": 1.59
+   "thickRel": 1.6
   },
   {
    "kit": "mali",
@@ -335182,7 +335252,7 @@
     "metal-gold",
     "pm"
    ],
-   "thickRel": 0.64
+   "thickRel": 0.54
   },
   {
    "kit": "pm-store",
@@ -341407,7 +341477,7 @@
     "special-emissive"
    ],
    "variant": "quat-apocalypse/street-light",
-   "thickRel": 0.96
+   "thickRel": 0.74
   },
   {
    "kit": "quat-apocalypse",
@@ -343528,7 +343598,7 @@
     "qua"
    ],
    "variant": "quat-cyberpunk/air-conditioner",
-   "thickRel": 1.17
+   "thickRel": 1.16
   },
   {
    "kit": "quat-cyberpunk",
@@ -345045,7 +345115,7 @@
     "special-emissive"
    ],
    "variant": "quat-cyberpunk/streetlight",
-   "thickRel": 0.69
+   "thickRel": 0.53
   },
   {
    "kit": "quat-cyberpunk",
@@ -345090,7 +345160,7 @@
     "special-emissive"
    ],
    "variant": "quat-cyberpunk/streetlight",
-   "thickRel": 1.3
+   "thickRel": 1
   },
   {
    "kit": "quat-cyberpunk",
@@ -347304,7 +347374,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.68
   },
   {
    "kit": "quat-dun-2",
@@ -359496,7 +359566,7 @@
     "stone-masonry-mid"
    ],
    "variant": "quat-interior/kitchen-counter-a",
-   "thickRel": 1.16,
+   "thickRel": 1.15,
    "lint": [
     {
      "level": "error",
@@ -359614,7 +359684,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.66,
+   "thickRel": 1.65,
    "lint": [
     {
      "level": "error",
@@ -382664,7 +382734,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.18
+   "thickRel": 1
   },
   {
    "kit": "quat-ruins",
@@ -382703,7 +382773,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.73
   },
   {
    "kit": "quat-ruins",
@@ -386943,7 +387013,7 @@
     "special-emissive"
    ],
    "variant": "quat-apocalypse/street-light",
-   "thickRel": 1.13
+   "thickRel": 0.87
   },
   {
    "kit": "quat-shoot",
@@ -388574,7 +388644,7 @@
    "kit": "quat-space",
    "name": "planet-banded",
    "hash": "933b427ce8",
-   "kind": "decor-globe",
+   "kind": "decor-planet",
    "size": "m",
    "wdh": [
     0.795,
@@ -388612,13 +388682,13 @@
     "space"
    ],
    "variant": "quat-space/planet-banded",
-   "thickRel": 1.18
+   "thickRel": 1.08
   },
   {
    "kit": "quat-space",
    "name": "planet-crater",
    "hash": "7f4577fdc5",
-   "kind": "decor-globe",
+   "kind": "decor-planet",
    "size": "m",
    "wdh": [
     0.791,
@@ -388655,13 +388725,13 @@
     "stone-rock"
    ],
    "variant": "quat-space/planet-lava",
-   "thickRel": 1.06
+   "thickRel": 0.97
   },
   {
    "kit": "quat-space",
    "name": "planet-earth",
    "hash": "37c8abc4b5",
-   "kind": "decor-globe",
+   "kind": "decor-planet",
    "size": "m",
    "wdh": [
     0.766,
@@ -388701,13 +388771,13 @@
     "space",
     "special-liquid"
    ],
-   "thickRel": 1.16
+   "thickRel": 1.07
   },
   {
    "kit": "quat-space",
    "name": "planet-ice-spiky",
    "hash": "3a71a64243",
-   "kind": "decor-globe",
+   "kind": "decor-planet",
    "size": "m",
    "wdh": [
     0.795,
@@ -388745,13 +388815,13 @@
     "space"
    ],
    "variant": "quat-space/planet-lava",
-   "thickRel": 0.9
+   "thickRel": 0.83
   },
   {
    "kit": "quat-space",
    "name": "planet-ice",
    "hash": "5ffb20c6b1",
-   "kind": "decor-globe",
+   "kind": "decor-planet",
    "size": "m",
    "wdh": [
     0.795,
@@ -388789,13 +388859,13 @@
     "space"
    ],
    "variant": "quat-space/planet-lava",
-   "thickRel": 1.16
+   "thickRel": 1.07
   },
   {
    "kit": "quat-space",
    "name": "planet-lava",
    "hash": "f8333b9ac7",
-   "kind": "decor-globe",
+   "kind": "decor-planet",
    "size": "m",
    "wdh": [
     0.774,
@@ -388833,13 +388903,13 @@
     "space"
    ],
    "variant": "quat-space/planet-lava",
-   "thickRel": 1.09
+   "thickRel": 1
   },
   {
    "kit": "quat-space",
    "name": "planet-red-ring",
    "hash": "e967155869",
-   "kind": "decor-globe",
+   "kind": "decor-planet",
    "size": "m",
    "wdh": [
     0.795,
@@ -388876,12 +388946,12 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.43,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.43 wants min 0.5"
+     "text": "I01 thickRel 0.4 wants min 0.5"
     }
    ]
   },
@@ -388889,7 +388959,7 @@
    "kit": "quat-space",
    "name": "planet-ringed",
    "hash": "b50e2c8536",
-   "kind": "decor-globe",
+   "kind": "decor-planet",
    "size": "m",
    "wdh": [
     0.794,
@@ -388927,13 +388997,13 @@
     "space"
    ],
    "variant": "quat-space/planet-banded",
-   "thickRel": 0.54
+   "thickRel": 0.5
   },
   {
    "kit": "quat-space",
    "name": "planet-river",
    "hash": "eb32a34b6a",
-   "kind": "decor-globe",
+   "kind": "decor-planet",
    "size": "m",
    "wdh": [
     0.786,
@@ -388971,13 +389041,13 @@
     "space"
    ],
    "variant": "quat-space/planet-lava",
-   "thickRel": 1.12
+   "thickRel": 1.03
   },
   {
    "kit": "quat-space",
    "name": "planet-spiked",
    "hash": "172b0092c4",
-   "kind": "decor-globe",
+   "kind": "decor-planet",
    "size": "m",
    "wdh": [
     0.745,
@@ -389014,13 +389084,13 @@
     "stone-rock"
    ],
    "variant": "quat-space/planet-lava",
-   "thickRel": 0.84
+   "thickRel": 0.77
   },
   {
    "kit": "quat-space",
    "name": "planet-swirl",
    "hash": "8c5c902522",
-   "kind": "decor-globe",
+   "kind": "decor-planet",
    "size": "m",
    "wdh": [
     0.732,
@@ -389057,7 +389127,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.09
+   "thickRel": 1
   },
   {
    "kit": "quat-space",
@@ -391864,7 +391934,7 @@
     "qua",
     "wood-mid"
    ],
-   "thickRel": 0.44
+   "thickRel": 0.45
   },
   {
    "kit": "quat-sushi",
@@ -392399,7 +392469,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-corner",
-   "thickRel": 0.76
+   "thickRel": 0.75
   },
   {
    "kit": "quat-sushi",
@@ -392442,7 +392512,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 1.05
+   "thickRel": 1.04
   },
   {
    "kit": "quat-sushi",
@@ -392663,7 +392733,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 0.84,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
@@ -392713,7 +392783,7 @@
     "wood-mid"
    ],
    "variant": "quat-sushi/counter-straight",
-   "thickRel": 1.3
+   "thickRel": 1.29
   },
   {
    "kit": "quat-sushi",
@@ -399254,7 +399324,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.23,
+   "thickRel": 1.24,
    "lint": [
     {
      "level": "warning",
@@ -400631,7 +400701,7 @@
     "wood-light"
    ],
    "variant": "quat-town/wall-1",
-   "thickRel": 0.63
+   "thickRel": 0.62
   },
   {
    "kit": "quat-town",
@@ -400678,7 +400748,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/wall-1",
-   "thickRel": 1.3
+   "thickRel": 1.28
   },
   {
    "kit": "quat-town",
@@ -400723,7 +400793,7 @@
     "wood-light"
    ],
    "variant": "quat-town/wall-towers-door-1",
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "quat-town",
@@ -400767,7 +400837,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/wall-towers-door-2",
-   "thickRel": 1.04
+   "thickRel": 1.03
   },
   {
    "kit": "quat-town",
@@ -400812,7 +400882,7 @@
     "wood-light"
    ],
    "variant": "quat-town/wall-towers-door-1",
-   "thickRel": 1.61
+   "thickRel": 1.62
   },
   {
    "kit": "quat-town",
@@ -400858,7 +400928,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/wall-towers-door-2",
-   "thickRel": 1.66
+   "thickRel": 1.67
   },
   {
    "kit": "quat-town",
@@ -400903,7 +400973,7 @@
     "wood-light"
    ],
    "variant": "quat-town/wall-towers-door-1",
-   "thickRel": 1.59
+   "thickRel": 1.61
   },
   {
    "kit": "quat-town",
@@ -400952,7 +401022,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/wall-towers-door-2",
-   "thickRel": 1.74
+   "thickRel": 1.75
   },
   {
    "kit": "quat-town",
@@ -402933,7 +403003,7 @@
     "wood-light"
    ],
    "variant": "rgp-asia/garden-wall-gate-a",
-   "thickRel": 1.08
+   "thickRel": 1.09
   },
   {
    "kit": "rgp-asia",
@@ -403188,7 +403258,7 @@
     "wood-light"
    ],
    "variant": "rgp-asia/geisha-b",
-   "thickRel": 0.79
+   "thickRel": 0.67
   },
   {
    "kit": "rgp-asia",
@@ -403234,7 +403304,7 @@
     "wood-light"
    ],
    "variant": "rgp-asia/geisha-b",
-   "thickRel": 0.73
+   "thickRel": 0.62
   },
   {
    "kit": "rgp-asia",
@@ -411546,14 +411616,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/palisade-a",
-   "thickRel": 0.41,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.41
   },
   {
    "kit": "rgp-medieval",
@@ -411601,14 +411664,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/palisade-a",
-   "thickRel": 0.41,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.41
   },
   {
    "kit": "rgp-medieval",
@@ -412654,7 +412710,7 @@
     "stone-masonry-mid",
     "wood-dark"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.64
   },
   {
    "kit": "rgp-medieval",
@@ -412709,7 +412765,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.01
   },
   {
    "kit": "rgp-medieval",
@@ -412756,7 +412812,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/rampart",
-   "thickRel": 1.36
+   "thickRel": 1.34
   },
   {
    "kit": "rgp-medieval",
@@ -412803,7 +412859,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/rampart-stairs-a",
-   "thickRel": 1.02
+   "thickRel": 1.01
   },
   {
    "kit": "rgp-medieval",
@@ -412848,7 +412904,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/rampart-stairs-a",
-   "thickRel": 1.23
+   "thickRel": 1.21
   },
   {
    "kit": "rgp-medieval",
@@ -412893,7 +412949,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/rampart-stairs-a",
-   "thickRel": 1.27
+   "thickRel": 1.25
   },
   {
    "kit": "rgp-medieval",
@@ -412940,7 +412996,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/rampart",
-   "thickRel": 1.04
+   "thickRel": 1.03
   },
   {
    "kit": "rgp-medieval",
@@ -417572,7 +417628,7 @@
      }
     }
    ],
-   "thickRel": 0.88,
+   "thickRel": 0.94,
    "lint": [
     {
      "level": "warning",
@@ -417722,7 +417778,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 0.78
+   "thickRel": 1.47
   },
   {
    "kit": "rgp-vintage",
@@ -424856,7 +424912,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 1.93,
+   "thickRel": 1.94,
    "lint": [
     {
      "level": "error",
@@ -425177,7 +425233,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.67,
+   "thickRel": 1.66,
    "lint": [
     {
      "level": "warning",
@@ -427109,7 +427165,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 1
+   "thickRel": 1.07
   },
   {
    "kit": "sq-pool",
@@ -441344,7 +441400,7 @@
    "kit": "styloo-school",
    "name": "display-counter",
    "hash": "4d49b29611",
-   "kind": "sweep",
+   "kind": "building-fixed-counter-display",
    "size": "m",
    "wdh": [
     1.38,
@@ -441390,7 +441446,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 1.94
+   "thickRel": 1.16
   },
   {
    "kit": "styloo-school",
@@ -441688,7 +441744,7 @@
     "sty",
     "tba"
    ],
-   "thickRel": 1
+   "thickRel": 1.88
   },
   {
    "kit": "styloo-school",
@@ -445361,7 +445417,7 @@
     "sty",
     "tba"
    ],
-   "thickRel": 0.52,
+   "thickRel": 0.56,
    "lint": [
     {
      "level": "warning",
@@ -449171,7 +449227,7 @@
    "kit": "taalei-kit",
    "name": "hourglass",
    "hash": "740e26468c",
-   "kind": "decor",
+   "kind": "decor-clock-table",
    "size": "s",
    "wdh": [
     0.145,
@@ -449213,7 +449269,7 @@
    ],
    "alpha": true,
    "pbr": true,
-   "thickRel": 1.44,
+   "thickRel": 1.45,
    "lint": [
     {
      "level": "warning",
@@ -449845,7 +449901,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.64,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "warning",
@@ -452446,7 +452502,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.14,
+   "thickRel": 1.15,
    "lint": [
     {
      "level": "error",
@@ -454158,7 +454214,7 @@
    "kit": "taalei-kit",
    "name": "sundial-armillary",
    "hash": "4ab9260590",
-   "kind": "decor-statue",
+   "kind": "decor-clock-sun",
    "size": "m",
    "wdh": [
     0.534,
@@ -454196,13 +454252,13 @@
     "metal-gold",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.96
+   "thickRel": 1.36
   },
   {
    "kit": "taalei-kit",
    "name": "sundial-baluster",
    "hash": "4b89342c71",
-   "kind": "decor-statue",
+   "kind": "decor-clock-sun",
    "size": "m",
    "wdh": [
     0.634,
@@ -454240,13 +454296,13 @@
     "metal-gold",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.24
+   "thickRel": 1.75
   },
   {
    "kit": "taalei-kit",
    "name": "sundial-luxury",
    "hash": "834fb1abf6",
-   "kind": "decor-statue",
+   "kind": "decor-clock-sun",
    "size": "m",
    "wdh": [
     0.818,
@@ -454287,13 +454343,13 @@
     "stone-masonry-light",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.71
+   "thickRel": 1
   },
   {
    "kit": "taalei-kit",
    "name": "sundial-monument-rough",
    "hash": "73d19ee910",
-   "kind": "decor-statue",
+   "kind": "decor-clock-sun",
    "size": "l",
    "wdh": [
     2.462,
@@ -454332,13 +454388,13 @@
     "stone-masonry-mid"
    ],
    "variant": "taalei-kit/sundial-monument",
-   "thickRel": 0.59
+   "thickRel": 0.83
   },
   {
    "kit": "taalei-kit",
    "name": "sundial-monument",
    "hash": "474f1cde10",
-   "kind": "decor-statue",
+   "kind": "decor-clock-sun",
    "size": "l",
    "wdh": [
     2.49,
@@ -454379,13 +454435,13 @@
     "stone-masonry-mid"
    ],
    "variant": "taalei-kit/sundial-monument",
-   "thickRel": 0.55
+   "thickRel": 0.77
   },
   {
    "kit": "taalei-kit",
    "name": "sundial-obelisk-rough",
    "hash": "621a40838a",
-   "kind": "decor-statue",
+   "kind": "decor-clock-sun",
    "size": "l",
    "wdh": [
     3.993,
@@ -454423,17 +454479,17 @@
     "stone-masonry-mid"
    ],
    "variant": "taalei-kit/sundial-obelisk",
-   "thickRel": 0.25,
+   "thickRel": 0.35,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "longest 3.993 over max 2.5 (decor-statue)"
+     "text": "longest 3.993 over max 2.5 (decor-clock-sun)"
     },
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.25 wants min 0.5"
+     "text": "I01 thickRel 0.35 wants min 0.5"
     }
    ]
   },
@@ -454441,7 +454497,7 @@
    "kit": "taalei-kit",
    "name": "sundial-obelisk",
    "hash": "716b33f44a",
-   "kind": "decor-statue",
+   "kind": "decor-clock-sun",
    "size": "l",
    "wdh": [
     4.001,
@@ -454481,17 +454537,17 @@
     "stone-masonry-mid"
    ],
    "variant": "taalei-kit/sundial-obelisk",
-   "thickRel": 0.23,
+   "thickRel": 0.32,
    "lint": [
     {
      "level": "error",
      "check": "size",
-     "text": "longest 4.001 over max 2.5 (decor-statue)"
+     "text": "longest 4.001 over max 2.5 (decor-clock-sun)"
     },
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.23 wants min 0.5"
+     "text": "I01 thickRel 0.32 wants min 0.5"
     }
    ]
   },
@@ -454499,7 +454555,7 @@
    "kit": "taalei-kit",
    "name": "sundial-slab",
    "hash": "4ffb3186e4",
-   "kind": "decor-statue",
+   "kind": "decor-clock-sun",
    "size": "m",
    "wdh": [
     1.006,
@@ -454541,13 +454597,13 @@
     "stone-masonry-light",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.76
+   "thickRel": 1.08
   },
   {
    "kit": "taalei-kit",
    "name": "sundial-stone-pointer",
    "hash": "0a667585b9",
-   "kind": "decor-statue",
+   "kind": "decor-clock-sun",
    "size": "m",
    "wdh": [
     0.817,
@@ -454583,7 +454639,7 @@
     "stone-masonry-mid",
     "stone-rock"
    ],
-   "thickRel": 0.91
+   "thickRel": 1.29
   },
   {
    "kit": "taalei-kit",
@@ -468116,7 +468172,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.7
   },
   {
    "kit": "wizp-asia",
@@ -470705,7 +470761,7 @@
     "stone-masonry-mid",
     "wizp"
    ],
-   "thickRel": 1.44
+   "thickRel": 1.22
   },
   {
    "kit": "wizp-grave",

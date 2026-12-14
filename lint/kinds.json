@@ -2484,8 +2484,25 @@
        "id": "decor-clock-table",
        "longest.min": 0.15,
        "longest.max": 0.3
+      },
+      {
+       "id": "decor-clock-sun",
+       "longest.min": 0.1,
+       "longest.max": 2.5,
+       "thin.min": 0.005,
+       "tpu.max": 10000
       }
      ]
+    },
+    {
+     "id": "decor-planet",
+     "longest.min": 0.3,
+     "longest.max": 0.8,
+     "palette.stone-rock": [
+      "nickel"
+     ],
+     "thin.min": 0.012,
+     "tpu.max": 10000
     }
    ]
   },
@@ -2627,7 +2644,12 @@
        "id": "infra-barrier-rampart",
        "high.min": 0.8,
        "high.max": 3,
-       "tpu.max": 5000
+       "tpu.max": 5000,
+       "children": [
+        {
+         "id": "infra-barrier-rampart-tower"
+        }
+       ]
       },
       {
        "id": "infra-barrier-gate",
@@ -2883,19 +2905,9 @@
        "tpu.max": 5000,
        "children": [
         {
-         "id": "infra-marker-light-post",
-         "longest.min": 0.8,
-         "longest.max": 1.2
-        },
-        {
          "id": "infra-marker-light-street",
-         "longest.min": 1,
-         "longest.max": 1.6,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ]
+         "longest.min": 0.8,
+         "longest.max": 1.6
         },
         {
          "id": "infra-marker-light-traffic",
@@ -2971,6 +2983,9 @@
          "id": "infra-marker-sign-menu",
          "longest.min": 0.2,
          "longest.max": 1.2
+        },
+        {
+         "id": "infra-marker-sign-billboard"
         }
        ]
       }

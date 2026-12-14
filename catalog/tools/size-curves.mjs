@@ -327,7 +327,6 @@ const SIZES = {
   'sweep-canopy-tent-camping': 2.5,
   'building-part-chimney': 20,
   'infra-playground': 3,
-  'infra-marker-light-post': 2.5,
   'infra-marker-light-street': 4.5,
   'infra-marker-light-traffic': 3.5,
   'decor-banner': 2,
