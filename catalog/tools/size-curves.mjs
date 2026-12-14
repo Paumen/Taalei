@@ -337,7 +337,7 @@ const SIZES = {
   'decor-fountain': 3,
   'infra-utility-hydrant': 0.8,
   'infra-carwash': 3,
-  'building-fixed-solar': 1.7,
+  'infra-utility-solar': 1.7,
   'infra-well': 2,
   'building-fixed-door': 2.1,
   'building-part-doorway': 3,

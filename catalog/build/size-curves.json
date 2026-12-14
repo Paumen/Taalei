@@ -149,6 +149,17 @@
    "shaky": false
   },
   {
+   "kit": "lpa-construction",
+   "n": 29,
+   "slope": -0.573,
+   "scatter": 0.21,
+   "range": [
+    -0.596,
+    -0.522
+   ],
+   "shaky": false
+  },
+  {
    "kit": "rgs-proto",
    "n": 5,
    "slope": -0.569,
@@ -222,17 +233,6 @@
    "range": [
     -0.6,
     -0.425
-   ],
-   "shaky": false
-  },
-  {
-   "kit": "lpa-construction",
-   "n": 30,
-   "slope": -0.537,
-   "scatter": 0.231,
-   "range": [
-    -0.576,
-    -0.509
    ],
    "shaky": false
   },
@@ -773,6 +773,17 @@
    "shaky": false
   },
   {
+   "kit": "sq-props",
+   "n": 27,
+   "slope": -0.349,
+   "scatter": 0.156,
+   "range": [
+    -0.371,
+    -0.313
+   ],
+   "shaky": false
+  },
+  {
    "kit": "aq",
    "n": 28,
    "slope": -0.345,
@@ -802,17 +813,6 @@
    "range": [
     -0.459,
     -0.248
-   ],
-   "shaky": false
-  },
-  {
-   "kit": "sq-props",
-   "n": 28,
-   "slope": -0.343,
-   "scatter": 0.175,
-   "range": [
-    -0.366,
-    -0.303
    ],
    "shaky": false
   },
@@ -895,12 +895,12 @@
   },
   {
    "kit": "3dm",
-   "n": 36,
-   "slope": -0.316,
-   "scatter": 0.261,
+   "n": 35,
+   "slope": -0.321,
+   "scatter": 0.247,
    "range": [
-    -0.328,
-    -0.296
+    -0.341,
+    -0.3
    ],
    "shaky": false
   },
@@ -1766,11 +1766,6 @@
    "kind": "building-fixed-sink",
    "real": 0.9,
    "high": true,
-   "curve": true
-  },
-  {
-   "kind": "building-fixed-solar",
-   "real": 1.7,
    "curve": true
   },
   {
@@ -3719,6 +3714,11 @@
    "curve": true
   },
   {
+   "kind": "infra-utility-solar",
+   "real": 1.7,
+   "curve": true
+  },
+  {
    "kind": "infra-utility-tank",
    "curve": false,
    "reason": "no real size"
@@ -4350,6 +4350,11 @@
   },
   {
    "kind": "sweep-musicgear",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "sweep-scarecrow",
    "curve": false,
    "reason": "too broad"
   },

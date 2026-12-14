@@ -237,7 +237,7 @@
    ],
    "kitCheck": {
     "factor": 0.96,
-    "kinds": 49
+    "kinds": 48
    }
   },
   {
@@ -3444,7 +3444,7 @@
    },
    "kitCheck": {
     "factor": 0.96,
-    "kinds": 42
+    "kinds": 41
    }
   },
   {
@@ -5707,8 +5707,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 1,
-    "kinds": 47
+    "factor": 0.98,
+    "kinds": 46
    }
   },
   {
@@ -6115,8 +6115,8 @@
     "none": 9
    },
    "kitCheck": {
-    "factor": 1.08,
-    "kinds": 35
+    "factor": 1.1,
+    "kinds": 36
    }
   },
   {
@@ -28537,7 +28537,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1129
+   "count": 1144
   },
   {
    "id": "infra-barrier",
@@ -28966,7 +28966,7 @@
    "name": "Public utility",
    "type": "kind",
    "description": "Power, water and signal: tanks, water towers, turbines, generators, antennas, dishes.",
-   "count": 36
+   "count": 51
   },
   {
    "id": "infra-utility-tank",
@@ -29002,6 +29002,13 @@
    "type": "kind",
    "description": "Fire hydrant.",
    "count": 3
+  },
+  {
+   "id": "infra-utility-solar",
+   "name": "Solar panel",
+   "type": "kind",
+   "description": "Panel that turns sunlight into power, alone or in rows.",
+   "count": 11
   },
   {
    "id": "env",
@@ -29499,7 +29506,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 254
+   "count": 255
   },
   {
    "id": "sweep-key",
@@ -29657,18 +29664,25 @@
    "count": 9
   },
   {
+   "id": "sweep-scarecrow",
+   "name": "Scarecrow",
+   "type": "kind",
+   "description": "Scarecrows.",
+   "count": 3
+  },
+  {
    "id": "building",
    "name": "Building",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 2004
+   "count": 1988
   },
   {
    "id": "building-fixed",
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "count": 209
+   "count": 193
   },
   {
    "id": "building-fixed-cabinet",
@@ -29710,7 +29724,7 @@
    "name": "Shower",
    "type": "kind",
    "description": "shower, portable toilet",
-   "count": 7
+   "count": 3
   },
   {
    "id": "building-fixed-sink",
@@ -29767,13 +29781,6 @@
    "type": "kind",
    "description": "Kitchen roll, paper towel, or a standing or wall holder with a roll.",
    "count": 5
-  },
-  {
-   "id": "building-fixed-solar",
-   "name": "Solar panel",
-   "type": "kind",
-   "description": "Panel that turns sunlight into power, alone or in rows.",
-   "count": 11
   },
   {
    "id": "building-loose",
@@ -32960,7 +32967,6 @@
   "building-fixed-door-trap",
   "building-fixed-shower",
   "building-fixed-sink",
-  "building-fixed-solar",
   "building-fixed-toilet-roll",
   "building-fixed-toilet-toilet",
   "building-fixed-towelrail",
@@ -33247,6 +33253,7 @@
   "infra-trap",
   "infra-utility-antenna",
   "infra-utility-hydrant",
+  "infra-utility-solar",
   "infra-utility-tank",
   "infra-utility-turbine",
   "infra-well",
@@ -33323,6 +33330,7 @@
   "sweep-forge-anvil",
   "sweep-forge-grinder",
   "sweep-key",
+  "sweep-scarecrow",
   "sweep-shopdisplay",
   "sweep-siege",
   "sweep-siege-cannon",
@@ -33937,11 +33945,6 @@
    "longest.max": 30,
    "tpu.max": 10000
   },
-  "building-fixed": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
-  },
   "building-fixed-bath": {
    "high.max": 8,
    "longest.min": 0.9,
@@ -33990,12 +33993,6 @@
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 0.9,
-   "tpu.max": 5000
-  },
-  "building-fixed-solar": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 1.6,
    "tpu.max": 5000
   },
   "building-fixed-toilet-roll": {
@@ -36138,6 +36135,12 @@
    "longest.max": 0.45,
    "tpu.max": 5000
   },
+  "infra-utility-solar": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 1.6,
+   "tpu.max": 5000
+  },
   "infra-utility-tank": {
    "high.max": 8,
    "longest.min": 0.9,
@@ -36764,6 +36767,11 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
+  },
+  "sweep-scarecrow": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 0.9
   },
   "sweep-shopdisplay": {
    "high.max": 8,
@@ -38873,7 +38881,7 @@
    "collection": "3dm",
    "name": "portable-toilet",
    "hash": "c647395341",
-   "kind": "building-fixed-shower",
+   "kind": "infra-utility",
    "size": "m",
    "wdh": [
     0.528,
@@ -38912,7 +38920,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.76,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "warning",
@@ -40557,7 +40565,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.17
+   "thickRel": 1.49
   },
   {
    "kit": "3dm-industrial",
@@ -41151,12 +41159,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.38,
+   "thickRel": 1.75,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0087 wants min 0.026"
+     "text": "G27 minWall 0.0087 wants min 0.012"
     }
    ]
   },
@@ -41206,7 +41214,7 @@
    "collection": "3dm",
    "name": "solar-panel",
    "hash": "5253461687",
-   "kind": "building-fixed-solar",
+   "kind": "infra-utility-solar",
    "size": "l",
    "wdh": [
     1.55,
@@ -45472,7 +45480,7 @@
     "metal-gold",
     "special-liquid"
    ],
-   "thickRel": 1.55,
+   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -74766,7 +74774,7 @@
     "fs",
     "metal-steel"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.51
   },
   {
    "kit": "fs-house",
@@ -77679,7 +77687,7 @@
     "textile-cloth-dark"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 0.74,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "warning",
@@ -77729,7 +77737,7 @@
     "mounted"
    ],
    "variant": "fs-house/towel-rail",
-   "thickRel": 2.25
+   "thickRel": 2.17
   },
   {
    "kit": "fs-house",
@@ -96884,7 +96892,7 @@
     "ct",
     "metal-steel"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.82
   },
   {
    "kit": "household",
@@ -106967,7 +106975,7 @@
     "metal-steel",
     "special-liquid"
    ],
-   "thickRel": 1.3
+   "thickRel": 1.25
   },
   {
    "kit": "isa-bathroom",
@@ -112241,7 +112249,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 2.41
+   "thickRel": 2.33
   },
   {
    "kit": "isa-kitchen",
@@ -112974,7 +112982,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.81
   },
   {
    "kit": "isa-kitchen",
@@ -128469,7 +128477,7 @@
     "special"
    ],
    "specialBand": "8,0",
-   "thickRel": 1.27
+   "thickRel": 1.61
   },
   {
    "kit": "kay-city",
@@ -147213,7 +147221,7 @@
     "paper-sheet",
     "wood-dark"
    ],
-   "thickRel": 1.89
+   "thickRel": 1.82
   },
   {
    "kit": "kay-food",
@@ -147804,7 +147812,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.63
+   "thickRel": 1.57
   },
   {
    "kit": "kay-food",
@@ -148743,7 +148751,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.25
+   "thickRel": 1.21
   },
   {
    "kit": "kay-food",
@@ -166272,7 +166280,7 @@
     "kay",
     "metal-iron-dark"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.51
   },
   {
    "kit": "kay-mixed",
@@ -179737,7 +179745,7 @@
    "kit": "kay-space",
    "name": "roofmodule-solarpanels",
    "hash": "3540212a55",
-   "kind": "building-fixed-solar",
+   "kind": "infra-utility-solar",
    "size": "l",
    "wdh": [
     1.548,
@@ -179780,7 +179788,7 @@
    "kit": "kay-space",
    "name": "solarpanel",
    "hash": "2be24d868c",
-   "kind": "building-fixed-solar",
+   "kind": "infra-utility-solar",
    "size": "m",
    "wdh": [
     1.218,
@@ -180537,7 +180545,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.9
+   "thickRel": 1.14
   },
   {
    "kit": "kay-space",
@@ -180585,7 +180593,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.5
+   "thickRel": 0.63
   },
   {
    "kit": "kay-spook",
@@ -207710,7 +207718,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.17
   },
   {
    "kit": "ken-furniture",
@@ -211594,7 +211602,7 @@
      }
     }
    ],
-   "thickRel": 0.8,
+   "thickRel": 0.77,
    "lint": [
     {
      "level": "warning",
@@ -211654,7 +211662,7 @@
     "modern"
    ],
    "variant": "ken-furniture/shower",
-   "thickRel": 0.76,
+   "thickRel": 0.73,
    "lint": [
     {
      "level": "warning",
@@ -212584,14 +212592,7 @@
     "modern"
    ],
    "variant": "ken-furniture/television-vintage",
-   "thickRel": 1.6,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0241 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.6
   },
   {
    "kit": "ken-furniture",
@@ -220125,7 +220126,7 @@
    "collection": "ken-city",
    "name": "solar-panel-flat",
    "hash": "77963ba610",
-   "kind": "building-fixed-solar",
+   "kind": "infra-utility-solar",
    "size": "l",
    "wdh": [
     0.906,
@@ -220171,7 +220172,7 @@
    "collection": "ken-city",
    "name": "solar-panel-landscape-group",
    "hash": "3b955bc797",
-   "kind": "building-fixed-solar",
+   "kind": "infra-utility-solar",
    "size": "l",
    "wdh": [
     3.28,
@@ -220219,7 +220220,7 @@
    "collection": "ken-city",
    "name": "solar-panel-landscape",
    "hash": "36e692d669",
-   "kind": "building-fixed-solar",
+   "kind": "infra-utility-solar",
    "size": "l",
    "wdh": [
     1.546,
@@ -220268,7 +220269,7 @@
    "collection": "ken-city",
    "name": "solar-panel-portrait-group",
    "hash": "96c5758cb1",
-   "kind": "building-fixed-solar",
+   "kind": "infra-utility-solar",
    "size": "l",
    "wdh": [
     1.99,
@@ -220314,7 +220315,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -220323,7 +220324,7 @@
    "collection": "ken-city",
    "name": "solar-panel-portrait",
    "hash": "d08396e3b0",
-   "kind": "building-fixed-solar",
+   "kind": "infra-utility-solar",
    "size": "m",
    "wdh": [
     0.906,
@@ -220547,7 +220548,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.5
+   "thickRel": 0.63
   },
   {
    "kit": "ken-industrial",
@@ -220598,7 +220599,7 @@
     "tba"
    ],
    "variant": "ken-industrial/wind-turbine",
-   "thickRel": 0.57
+   "thickRel": 0.72
   },
   {
    "kit": "ken-market",
@@ -235636,7 +235637,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.83
+   "thickRel": 1.84
   },
   {
    "kit": "ken-racing",
@@ -236823,7 +236824,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0077 wants min 0.026"
+     "text": "G27 minWall 0.0077 wants min 0.012"
     }
    ]
   },
@@ -237852,7 +237853,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.6
+   "thickRel": 0.61
   },
   {
    "kit": "ken-roads",
@@ -237948,7 +237949,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.49
+   "thickRel": 0.5
   },
   {
    "kit": "ken-roads",
@@ -244139,7 +244140,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 0.92
+   "thickRel": 1.17
   },
   {
    "kit": "ken-space",
@@ -244192,7 +244193,7 @@
     "space"
    ],
    "variant": "ken-space/machine-generator",
-   "thickRel": 1.08
+   "thickRel": 1.36
   },
   {
    "kit": "ken-space",
@@ -269769,14 +269770,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.33,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0231 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.33
   },
   {
    "kit": "lpa-construction",
@@ -270593,7 +270587,7 @@
    "kit": "lpa-construction",
    "name": "portable-toilet-a",
    "hash": "d72af09585",
-   "kind": "building-fixed-shower",
+   "kind": "infra-utility",
    "size": "m",
    "wdh": [
     0.56,
@@ -270632,13 +270626,13 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 2.23
+   "thickRel": 1.9
   },
   {
    "kit": "lpa-construction",
    "name": "portable-toilet-b",
    "hash": "8dd544a257",
-   "kind": "building-fixed-shower",
+   "kind": "infra-utility",
    "size": "m",
    "wdh": [
     0.726,
@@ -270677,7 +270671,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 0.79
+   "thickRel": 0.67
   },
   {
    "kit": "lpa-construction",
@@ -271626,7 +271620,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.75
   },
   {
    "kit": "lpa-construction",
@@ -273264,7 +273258,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "error",
@@ -274982,7 +274976,7 @@
     "metal-steel",
     "paper-sheet"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.8
   },
   {
    "kit": "lpa-home",
@@ -275913,7 +275907,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 2.22,
+   "thickRel": 2.14,
    "lint": [
     {
      "level": "warning",
@@ -276744,7 +276738,7 @@
     "mounted",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.92
   },
   {
    "kit": "lpa-home",
@@ -286318,7 +286312,7 @@
     "metal-iron-dark",
     "tba"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.28
   },
   {
    "kit": "lpa-west",
@@ -295443,7 +295437,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.011 wants min 0.026"
+     "text": "G27 minWall 0.011 wants min 0.012"
     }
    ]
   },
@@ -296352,7 +296346,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 7.44,
+   "thickRel": 7.43,
    "lint": [
     {
      "level": "error",
@@ -322293,7 +322287,14 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 0.5
+   "thickRel": 0.48,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.48 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -322335,7 +322336,7 @@
     "mounted"
    ],
    "variant": "m3-base/towel-holder",
-   "thickRel": 1.88
+   "thickRel": 1.81
   },
   {
    "kit": "m3-base",
@@ -340766,7 +340767,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 0.99
+   "thickRel": 1.25
   },
   {
    "kit": "quat-apocalypse",
@@ -348737,14 +348738,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.85,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0122 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.85
   },
   {
    "kit": "quat-essentials",
@@ -356789,7 +356783,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.89
   },
   {
    "kit": "quat-interior",
@@ -360883,7 +360877,7 @@
     "qua",
     "textile-cloth-light"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.86
   },
   {
    "kit": "quat-interior",
@@ -387547,14 +387541,7 @@
     "qua"
    ],
    "variant": "quat-shoot/water-tank",
-   "thickRel": 0.85,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0232 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.85
   },
   {
    "kit": "quat-space",
@@ -389433,14 +389420,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 2.32,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0152 wants min 0.026"
-    }
-   ]
+   "thickRel": 2.32
   },
   {
    "kit": "quat-space",
@@ -389487,14 +389467,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 1.71,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0241 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.71
   },
   {
    "kit": "quat-space",
@@ -389700,7 +389673,7 @@
    "kit": "quat-space",
    "name": "solar-panel-ground",
    "hash": "6f17381f59",
-   "kind": "building-fixed-solar",
+   "kind": "infra-utility-solar",
    "size": "m",
    "wdh": [
     0.72,
@@ -389739,20 +389712,13 @@
     "space"
    ],
    "variant": "quat-space/solar-panel",
-   "thickRel": 0.74,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0227 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.74
   },
   {
    "kit": "quat-space",
    "name": "solar-panel-structure",
    "hash": "e61cc74695",
-   "kind": "building-fixed-solar",
+   "kind": "infra-utility-solar",
    "size": "l",
    "wdh": [
     1.544,
@@ -389796,7 +389762,7 @@
    "kit": "quat-space",
    "name": "solar-panel",
    "hash": "bcaebdc377",
-   "kind": "building-fixed-solar",
+   "kind": "infra-utility-solar",
    "size": "l",
    "wdh": [
     1.509,
@@ -401829,14 +401795,7 @@
     "textile-cloth-light",
     "wood-mid"
    ],
-   "thickRel": 1.75,
-   "lint": [
-    {
-     "level": "error",
-     "check": "bands",
-     "text": "textile-cloth-light wants sienna, has camel ivory (sweep-shopdisplay)"
-    }
-   ]
+   "thickRel": 1.75
   },
   {
    "kit": "rey-studio",
@@ -416090,7 +416049,7 @@
     "sailing",
     "wood-dark"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "rgp-props",
@@ -416657,14 +416616,7 @@
     "wood-light"
    ],
    "variant": "rgp-props/mannequin-2-a",
-   "thickRel": 0.67,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G13 bands 6 wants max 5"
-    }
-   ]
+   "thickRel": 0.67
   },
   {
    "kit": "rgp-props",
@@ -423547,7 +423499,7 @@
     "sq"
    ],
    "variant": "sq-carwash/blower-arch",
-   "thickRel": 0.8
+   "thickRel": 0.81
   },
   {
    "kit": "sq-carwash",
@@ -423699,7 +423651,7 @@
     "sq"
    ],
    "variant": "sq-carwash/blower-arch",
-   "thickRel": 0.73,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -424942,7 +424894,7 @@
    "collection": "sq-props",
    "name": "fryer-bank",
    "hash": "e6fe6195e9",
-   "kind": "building-fixed",
+   "kind": "sweep",
    "size": "s",
    "wdh": [
     0.322,
@@ -424987,7 +424939,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 2.09,
+   "thickRel": 2.14,
    "lint": [
     {
      "level": "warning",
@@ -426611,7 +426563,7 @@
    "collection": "sq-props",
    "name": "changing-stall",
    "hash": "93a72cdad3",
-   "kind": "building-fixed-shower",
+   "kind": "infra-utility",
    "size": "m",
    "wdh": [
     0.6,
@@ -426653,7 +426605,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.68
   },
   {
    "kit": "sq-pool",
@@ -451947,7 +451899,7 @@
    "kit": "taalei-kit",
    "name": "scarecrow-pumpkin",
    "hash": "2010c8de4c",
-   "kind": "sweep",
+   "kind": "sweep-scarecrow",
    "size": "m",
    "wdh": [
     0.807,
@@ -452000,30 +451952,13 @@
     "wood-dark"
    ],
    "variant": "taalei-kit/scarecrow",
-   "thickRel": 0.59,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G13 bands 8 wants max 5"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0078 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0067 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.59
   },
   {
    "kit": "taalei-kit",
    "name": "scarecrow-tattered",
    "hash": "44bee1bbb0",
-   "kind": "sweep",
+   "kind": "sweep-scarecrow",
    "size": "m",
    "wdh": [
     0.706,
@@ -452076,30 +452011,13 @@
     "wood-dark"
    ],
    "variant": "taalei-kit/scarecrow",
-   "thickRel": 0.66,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G13 bands 8 wants max 5"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0066 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.66
   },
   {
    "kit": "taalei-kit",
    "name": "scarecrow",
    "hash": "0d68f9991d",
-   "kind": "sweep",
+   "kind": "sweep-scarecrow",
    "size": "m",
    "wdh": [
     0.688,
@@ -452144,19 +452062,7 @@
     "wood-dark"
    ],
    "variant": "taalei-kit/scarecrow",
-   "thickRel": 0.63,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0066 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0066 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.63
   },
   {
    "kit": "taalei-kit",
@@ -455958,19 +455864,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.48,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0245 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.61
   },
   {
    "kit": "taalei-kit",
@@ -463468,14 +463362,7 @@
     "metal-iron-dark",
     "wood-dark"
    ],
-   "thickRel": 0.61,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0257 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.61
   },
   {
    "kit": "wizp-arena",

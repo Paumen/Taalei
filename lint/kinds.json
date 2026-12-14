@@ -2541,8 +2541,15 @@
        "longest.max": 0.45,
        "tpu.max": 5000,
        "thin.min": 0.005
+      },
+      {
+       "id": "infra-utility-solar",
+       "longest.min": 0.9,
+       "longest.max": 1.6,
+       "tpu.max": 5000
       }
-     ]
+     ],
+     "thin.min": 0.012
     }
    ]
   },
@@ -3139,13 +3146,16 @@
      "longest.min": 0.5,
      "longest.max": 1,
      "band.textile-cloth": [
-      "sienna"
+      "sienna",
+      "camel",
+      "ivory"
      ],
      "tpu.max": 5000,
      "thin.min": 0.012,
      "band.ceramic": [
       "ivory"
-     ]
+     ],
+     "bands.max": 6
     },
     {
      "id": "sweep-weaponrack",
@@ -3168,6 +3178,13 @@
     },
     {
      "id": "sweep-machine"
+    },
+    {
+     "id": "sweep-scarecrow",
+     "longest.min": 0.6,
+     "longest.max": 0.9,
+     "thin.min": 0.005,
+     "bands.max": 8
     }
    ]
   },
@@ -3326,12 +3343,6 @@
        "band.ceramic": [
         "ivory"
        ]
-      },
-      {
-       "id": "building-fixed-solar",
-       "longest.min": 0.9,
-       "longest.max": 1.6,
-       "tpu.max": 5000
       }
      ]
     },

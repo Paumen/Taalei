@@ -21964,13 +21964,9 @@
    "type": "kind",
    "description": "shower, portable toilet",
    "models": [
-    "lpa-construction/portable-toilet-a",
-    "lpa-construction/portable-toilet-b",
     "ken-furniture/shower",
     "ken-furniture/shower-round",
-    "lpa-home/shower",
-    "3dm-city-2/portable-toilet",
-    "sq-pool/changing-stall"
+    "lpa-home/shower"
    ]
   },
   {
@@ -30378,7 +30374,11 @@
    "type": "kind",
    "description": "Power, water and signal: tanks, water towers, turbines, generators, antennas, dishes.",
    "models": [
-    "3dm-industrial/electrical-box"
+    "3dm-industrial/electrical-box",
+    "lpa-construction/portable-toilet-a",
+    "lpa-construction/portable-toilet-b",
+    "3dm-city-2/portable-toilet",
+    "sq-pool/changing-stall"
    ]
   },
   {
@@ -31121,7 +31121,7 @@
    ]
   },
   {
-   "id": "building-fixed-solar",
+   "id": "infra-utility-solar",
    "name": "Solar panel",
    "type": "kind",
    "description": "Panel that turns sunlight into power, alone or in rows.",
@@ -32703,6 +32703,15 @@
     "isa-bakery/display-case-long",
     "isa-bakery/display-case-short",
     "styloo-school/display-counter",
+    "sq-fastfood/fryer-bank"
+   ]
+  },
+  {
+   "id": "sweep-scarecrow",
+   "name": "Scarecrow",
+   "type": "kind",
+   "description": "Scarecrows.",
+   "models": [
     "taalei-kit/scarecrow",
     "taalei-kit/scarecrow-pumpkin",
     "taalei-kit/scarecrow-tattered"
@@ -33333,9 +33342,7 @@
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "models": [
-    "sq-fastfood/fryer-bank"
-   ]
+   "models": []
   },
   {
    "id": "building-part",
@@ -37702,7 +37709,7 @@
     "gear-machine-hopper",
     "infra-utility-antenna",
     "gear-machine-power",
-    "building-fixed-solar",
+    "infra-utility-solar",
     "infra-tunnel"
    ],
    "pairs": [
