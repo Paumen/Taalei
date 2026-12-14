@@ -38,7 +38,7 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'container-block', 'container-pan', 'container-cookpot', 'buildpart-fireplace', 'buildpart-fixed-sink', 'buildpart-fixed-towelroll', 'householdfurnishing-furniture-seating-bench', 'lighting-lantern', 'householdfurnishing', 'buildpart-fixed-counter', 'buildpart-fixed-towelrail', 'lighting-wall', 'lighting-ceiling', 'buildpart-fixed-cabinet', 'buildpart-fixed-toilet', 'buildpart-fixed-bath', 'householdfurnishing-furniture-mirror', 'buildpart-fixed-shower', 'buildpart-fixed-towelrail', 'decor', 'food',
+    branches: ['container-dish-plate', 'container-vessel-bowl', 'container-dish-condiment', 'container-dish-serving', 'container-vessel-drinkware', 'container-vessel-kettle', 'container-dish-board', 'container-dish-block', 'container-vessel-pan', 'container-vessel-cookpot', 'buildpart-fireplace', 'buildpart-fixed-sink', 'buildpart-fixed-towelroll', 'householdfurnishing-furniture-seating-bench', 'lighting-lantern', 'householdfurnishing', 'buildpart-fixed-counter', 'buildpart-fixed-towelrail', 'lighting-wall', 'lighting-ceiling', 'buildpart-fixed-cabinet', 'buildpart-fixed-toilet', 'buildpart-fixed-bath', 'householdfurnishing-furniture-mirror', 'buildpart-fixed-shower', 'buildpart-fixed-towelrail', 'decor', 'food',
       'resource', 'sym', 'device-instrument-musical', 'actor-held-utensil', 'lighting', 'device-instrument'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
@@ -69,14 +69,14 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['container-plate', 'householdfurnishing-softfurnishing-rug', 'householdfurnishing-softfurnishing-mat',
+const TOP_VIEW = new Set(['container-dish-plate', 'householdfurnishing-softfurnishing-rug', 'householdfurnishing-softfurnishing-mat',
   'buildpart-floor', 'env-terrain-remains', 'env-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
 const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-deadwood-branch',
-  'env-living-flora-plant-flower', 'env-living-flora-plant-grass', 'env-living-fungi', 'container-bottle',
-  'container-chest', 'container-bucket', 'food',
+  'env-living-flora-plant-flower', 'env-living-flora-plant-grass', 'env-living-fungi', 'container-vessel-bottle',
+  'container-box-chest', 'container-vessel-bucket', 'food',
   'resource-material-raw', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
 const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'sweep-key', 'resource-knowledge-book', 'actor-held-utensil'];
@@ -98,7 +98,7 @@ const SKIP = new Set([
   'quat-rpg/book-3-open', 'quat-rpg/book-4-open',
 ]);
 
-const SKIP_RULE = (m) => m.kind === 'container-bottle' && /(^|-)empty$/.test(m.name);
+const SKIP_RULE = (m) => m.kind === 'container-vessel-bottle' && /(^|-)empty$/.test(m.name);
 
 const breadcrumb = (id) => [...kindAncestors(id).reverse(), id].map(kindName).join(' › ');
 
