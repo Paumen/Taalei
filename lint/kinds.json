@@ -823,9 +823,6 @@
          "id": "resource-material-part-hardware"
         },
         {
-         "id": "resource-material-part-kitbash"
-        },
-        {
          "id": "resource-material-part-chain",
          "longest.min": 0.05,
          "longest.max": 0.8,
@@ -898,9 +895,6 @@
           {
            "id": "resource-material-part-electrical-cable",
            "longest.max": 3
-          },
-          {
-           "id": "resource-material-part-electrical-bulb"
           }
          ]
         },
@@ -1065,10 +1059,6 @@
      "thin.min": 0.005,
      "children": [
       {
-       "id": "resource-consumable-care",
-       "longest.max": 0.35
-      },
-      {
        "id": "resource-consumable-fire"
       },
       {
@@ -1108,7 +1098,18 @@
          "longest.min": 0.4,
          "longest.max": 1
         }
-       }
+       },
+       "children": [
+        {
+         "id": "resource-consumable-ammo-arrow"
+        },
+        {
+         "id": "resource-consumable-ammo-bullet"
+        },
+        {
+         "id": "resource-consumable-ammo-ball"
+        }
+       ]
       }
      ]
     }
@@ -1976,16 +1977,42 @@
       {
        "id": "decor-seasonal-gingerbread",
        "longest.min": 0.2,
-       "longest.max": 0.25,
+       "longest.max": 0.5,
        "bands.max": 6,
-       "tpu.max": 5000
+       "tpu.max": 10000
       },
       {
        "id": "decor-seasonal-candycane",
        "longest.min": 0.15,
        "longest.max": 0.2,
        "tpu.max": 5000
+      },
+      {
+       "id": "decor-seasonal-halloween"
+      },
+      {
+       "id": "decor-seasonal-snow"
       }
+     ]
+    },
+    {
+     "id": "decor-lettering",
+     "longest.min": 0.4,
+     "longest.max": 0.7,
+     "scale": {
+      "small": 0.4,
+      "big": 2
+     },
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "palette.textile-cloth-dark": [
+      "hunter"
      ]
     }
    ]
@@ -2264,11 +2291,6 @@
        ],
        "children": [
         {
-         "id": "infra-marker-sign-lettering",
-         "longest.min": 0.4,
-         "longest.max": 0.7
-        },
-        {
          "id": "infra-marker-sign-road",
          "longest.min": 0.8,
          "longest.max": 2.5
@@ -2282,11 +2304,6 @@
          "id": "infra-marker-sign-floor",
          "longest.min": 0.3,
          "longest.max": 0.9
-        },
-        {
-         "id": "infra-marker-sign-menu",
-         "longest.min": 0.2,
-         "longest.max": 1.2
         },
         {
          "id": "infra-marker-sign-billboard"
@@ -3185,6 +3202,32 @@
       "ivory"
      ],
      "bands.max": 6
+    },
+    {
+     "id": "sweep-care",
+     "longest.max": 0.35,
+     "longest.min": 0.05,
+     "thin.min": 0.005
+    },
+    {
+     "id": "sweep-menu",
+     "longest.min": 0.2,
+     "longest.max": 1.2,
+     "scale": {
+      "small": 0.4,
+      "big": 2
+     },
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "palette.textile-cloth-dark": [
+      "hunter"
+     ]
     }
    ]
   },

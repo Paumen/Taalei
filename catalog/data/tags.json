@@ -1089,7 +1089,6 @@
     "sq-carwash/price-totem",
     "sq-carwash/rinse-arch",
     "sq-carwash/side-brushes",
-    "sq-carwash/wand-bay",
     "sq-casino/roulette-wheel",
     "sq-cinema/seat-row",
     "sq-cinema/single-seat",
@@ -3495,7 +3494,6 @@
     "sq-carwash/mitter-curtain",
     "sq-carwash/pay-kiosk",
     "sq-carwash/side-brushes",
-    "sq-carwash/wand-bay",
     "sq-casino/roller-stool",
     "sq-cinema/letter-rows",
     "sq-cinema/now-sign",
@@ -17191,7 +17189,6 @@
     "sq-carwash/price-totem",
     "sq-carwash/rinse-arch",
     "sq-carwash/side-brushes",
-    "sq-carwash/wand-bay",
     "sq-casino/chip-stack-red",
     "sq-casino/chip-tray",
     "sq-casino/marquee-star",
@@ -17476,7 +17473,6 @@
     "sq-bowling/pinsetter",
     "sq-carwash/blower-arch",
     "sq-carwash/conveyor-track",
-    "sq-carwash/wand-bay",
     "sq-casino/marquee-star",
     "sq-cinema/exit-sign",
     "sq-cinema/letter-rows",
@@ -20210,7 +20206,6 @@
     "quat-shoot/cardboard-boxes-a",
     "quat-shoot/cardboard-boxes-b",
     "household/cardboard-box-open",
-    "household/tissue-box",
     "kay-proto/box-a",
     "quat-medieval/package",
     "quat-medieval/package-2",
@@ -20310,9 +20305,6 @@
     "kay-food/crate-closed",
     "kay-food/crate-lid",
     "kay-hexagon/crate-long",
-    "kay-hexagon/crate-long-a",
-    "kay-hexagon/crate-long-b",
-    "kay-hexagon/crate-long-c",
     "lpa-west/crate",
     "ken-pirate/crate",
     "rgp-medieval/crate-open",
@@ -22650,7 +22642,11 @@
     "ken-station/table-display-small",
     "isa-bakery/display-case-long",
     "isa-bakery/display-case-short",
-    "styloo-school/display-counter"
+    "styloo-school/display-counter",
+    "ken-market/clothing-rack",
+    "kay-hexagon/crate-long-c",
+    "kay-hexagon/crate-long-a",
+    "kay-hexagon/crate-long-b"
    ]
   },
   {
@@ -24413,25 +24409,43 @@
    "name": "Ammo",
    "type": "kind",
    "description": "bullet, magazine, clip (ammo), arrowhead, cannonball, catapult ball, ballista bolt",
+   "models": []
+  },
+  {
+   "id": "resource-consumable-ammo-ball",
+   "name": "Ball",
+   "type": "kind",
+   "description": "Cannonballs and thrown stones for siege engines.",
    "models": [
     "kay-hexagon/catapult-ball",
+    "ken-pirate/cannon-ball",
+    "lpa-weapons/catapult-boulder",
+    "lpa-weapons/trebuchet-rock",
+    "quat-pirate/cannonball"
+   ]
+  },
+  {
+   "id": "resource-consumable-ammo-bullet",
+   "name": "Bullet",
+   "type": "kind",
+   "description": "Bullets, clips and magazines.",
+   "models": [
     "ken-blaster/bullet-foam-tip-thick",
     "ken-blaster/bullet-foam-tip",
     "ken-blaster/clip-large",
     "ken-blaster/clip-small",
-    "ken-pirate/cannon-ball",
-    "lpa-weapons/ballista-bolt",
-    "lpa-weapons/catapult-boulder",
-    "lpa-weapons/trebuchet-rock",
     "m3-base/9mm-bullet",
-    "m3-base/arrowhead",
-    "m3-base/barbed-arrowhead",
-    "m3-base/fire-arrowhead",
-    "m3-base/u-arrowhead",
     "quat-essentials/smg-magazine",
     "quat-essentials/sniper-magazine",
-    "quat-pirate/cannonball",
-    "quat-space/pickup-bullets",
+    "quat-space/pickup-bullets"
+   ]
+  },
+  {
+   "id": "resource-consumable-ammo-arrow",
+   "name": "Arrow",
+   "type": "kind",
+   "description": "Arrows, bolts, darts and arrowheads.",
+   "models": [
     "avra-weapons/arrow",
     "avra-weapons/bolt",
     "kay-adventurers/arrow-bow-bundle",
@@ -24448,13 +24462,18 @@
     "lpa-tools/stone-arrow",
     "lpa-tools/wooden-arrow",
     "lpa-weapons/arrow",
+    "lpa-weapons/ballista-bolt",
+    "m3-base/arrowhead",
+    "m3-base/barbed-arrowhead",
+    "m3-base/fire-arrowhead",
+    "m3-base/u-arrowhead",
     "quat-rpg/arrow-golden",
     "quat-rpg/arrow",
+    "quat-rpg/dart",
     "rgp-medieval/arrow",
     "rgp-weapons/arrow-a",
     "rgp-weapons/arrow-b",
-    "zombie-weapons/arrow",
-    "quat-rpg/dart"
+    "zombie-weapons/arrow"
    ]
   },
   {
@@ -24690,7 +24709,9 @@
     "ken-factory/button-floor-round-small",
     "ken-factory/button-floor-round",
     "quat-cyberpunk/teleporter",
-    "dungeon-2/pressure-plate"
+    "dungeon-2/pressure-plate",
+    "m3-base/light-switch",
+    "m3-base/fire-alarm-system"
    ]
   },
   {
@@ -26220,26 +26241,16 @@
    "type": "kind",
    "description": "Only makes sense for one holiday or season. Not: everyday decor, plain lights.",
    "models": [
-    "ken-holiday/snowman-hat",
-    "ken-holiday/snowman",
-    "kay-holiday/snowman",
-    "kay-holiday/snowman-hat",
     "kay-holiday/mistletoe-a",
     "kay-holiday/mistletoe-b",
-    "pm-store/snow-globe",
     "ken-holiday/stocking",
     "ken-holiday/stocking-cane",
     "rgp-asia/rope-bells",
-    "kay-mixed/ghost-tote",
-    "aq-hallow/pumpkin-basket",
     "rgp-asia/lantern-paper-a",
     "rgp-asia/lantern-paper-b",
     "ken-holiday/lights-colored",
     "m3-base/glowstick",
     "pm-store/string-lights",
-    "aq-hallow/pumpkin-basket-full",
-    "kay-spook/candy-bag",
-    "kay-holiday/plate-cocoa",
     "kay-holiday/bell-decorated",
     "kay-holiday/lantern-decorated",
     "ken-holiday/tree-decorated",
@@ -26247,23 +26258,46 @@
     "kay-holiday/christmas-tree",
     "kay-holiday/christmas-tree-decorated",
     "kay-holiday/christmas-tree-unlit",
-    "kay-holiday/gingerbread-house",
-    "kay-holiday/gingerbread-house-decorated",
-    "kay-hallow/bench-decorated",
-    "kay-hallow/tree-dead-large-decorated",
-    "kay-hallow/skull-candle",
-    "kay-hallow/shrine-candles",
-    "kay-hallow/post-skull",
-    "kay-dun-1/chest-common-empty",
-    "kay-hallow/coffin-decorated",
+    "ken-holiday/reindeer"
+   ]
+  },
+  {
+   "id": "decor-seasonal-snow",
+   "name": "Snow",
+   "type": "kind",
+   "description": "Winter and snow: snowmen, snowballs, sleds, snow globes.",
+   "models": [
+    "kay-holiday/snowman",
+    "kay-holiday/snowman-hat",
     "kay-holiday/snowball-cannon",
     "kay-holiday/snowball",
     "kay-holiday/snowball-pile",
-    "ken-holiday/reindeer",
+    "pm-store/snow-globe",
     "ken-holiday/sled",
     "ken-holiday/sled-long",
     "kay-mixed/sled",
-    "kay-hallow/post-skull-skull"
+    "ken-holiday/snowman-hat",
+    "ken-holiday/snowman"
+   ]
+  },
+  {
+   "id": "decor-seasonal-halloween",
+   "name": "Halloween",
+   "type": "kind",
+   "description": "Halloween decoration.",
+   "models": [
+    "aq-hallow/pumpkin-basket-full",
+    "aq-hallow/pumpkin-basket",
+    "kay-hallow/post-skull",
+    "kay-hallow/post-skull-skull",
+    "kay-hallow/skull-candle",
+    "kay-hallow/shrine-candles",
+    "kay-mixed/ghost-tote",
+    "kay-hallow/coffin-decorated",
+    "kay-dun-1/chest-common-empty",
+    "kay-spook/candy-bag",
+    "kay-hallow/bench-decorated",
+    "kay-hallow/tree-dead-large-decorated"
    ]
   },
   {
@@ -29840,7 +29874,9 @@
    "description": "sign, signpost, direction arrow",
    "models": [
     "lpa-west/sign-f",
-    "quat-cyberpunk/signs"
+    "quat-cyberpunk/signs",
+    "ken-factory/warning-traffic",
+    "ken-factory/warning-orange"
    ]
   },
   {
@@ -29900,7 +29936,7 @@
    ]
   },
   {
-   "id": "infra-marker-sign-lettering",
+   "id": "decor-lettering",
    "name": "Lettering",
    "type": "kind",
    "description": "Sign spelled out in raised letters, or a marquee.",
@@ -30011,7 +30047,7 @@
    ]
   },
   {
-   "id": "infra-marker-sign-menu",
+   "id": "sweep-menu",
    "name": "Menu",
    "type": "kind",
    "description": "menu board, price board, price totem, rate board",
@@ -30999,7 +31035,8 @@
     "m3-base/dish-antenna-01",
     "quat-essentials/satellite-dish",
     "quat-cyberpunk/antenna-dish",
-    "ken-furniture/television-antenna"
+    "ken-furniture/television-antenna",
+    "quat-cyberpunk/antenna"
    ]
   },
   {
@@ -31037,8 +31074,7 @@
     "sq-carwash/rinse-arch",
     "sq-carwash/brush-arch",
     "sq-carwash/blower-arch",
-    "sq-carwash/side-brushes",
-    "sq-carwash/wand-bay"
+    "sq-carwash/side-brushes"
    ]
   },
   {
@@ -31678,7 +31714,10 @@
     "ken-holiday/gingerbread-man",
     "ken-holiday/gingerbread-woman",
     "ken-food/gingerbread-man",
-    "kay-holiday/gingerbread-man"
+    "kay-holiday/gingerbread-man",
+    "kay-holiday/plate-cocoa",
+    "kay-holiday/gingerbread-house",
+    "kay-holiday/gingerbread-house-decorated"
    ]
   },
   {
@@ -32824,18 +32863,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "models": [
-    "ken-arena/border-straight",
-    "ken-arena/border-corner",
-    "kay-resources/parts-pile-large",
-    "kay-resources/parts-pile-medium",
-    "fs-town/roof-accent-rake-concave",
-    "fs-town/roof-accent-rake-convex",
-    "fs-town/roof-accent-rake-eave",
-    "fs-town/roof-accent-rake-straight",
-    "fs-town/roof-accent-ridge",
-    "fs-town/roof-accent-ridge-end"
-   ]
+   "models": []
   },
   {
    "id": "resource-material",
@@ -32882,13 +32910,82 @@
     "ken-factory/hopper-square",
     "ken-factory/hopper-high-round",
     "ken-factory/hopper-high-square",
-    "3dm-scifi/generator",
     "quat-scifi-mod/pod",
     "3dm-scifi/chamber",
     "m3-base/gasket-01",
     "m3-base/gasket-02",
     "m3-base/gasket-03",
-    "m3-base/gasket-04"
+    "m3-base/gasket-04",
+    "m3-base/kitbash-a-01",
+    "m3-base/kitbash-a-02",
+    "m3-base/kitbash-a-03",
+    "m3-base/kitbash-a-04",
+    "m3-base/kitbash-a-05",
+    "m3-base/kitbash-a-06",
+    "m3-base/kitbash-a-07",
+    "m3-base/kitbash-a-08",
+    "m3-base/kitbash-a-09",
+    "m3-base/kitbash-a-10",
+    "m3-base/kitbash-a-11",
+    "m3-base/kitbash-a-12",
+    "m3-base/kitbash-a-13",
+    "m3-base/kitbash-b-01",
+    "m3-base/kitbash-b-02",
+    "m3-base/kitbash-b-03",
+    "m3-base/kitbash-b-04",
+    "m3-base/kitbash-b-05",
+    "m3-base/kitbash-c-01",
+    "m3-base/kitbash-c-02",
+    "m3-base/kitbash-c-03",
+    "m3-base/kitbash-c-04",
+    "m3-base/kitbash-c-05",
+    "m3-base/kitbash-c-06",
+    "m3-base/kitbash-c-07",
+    "m3-base/kitbash-c-08",
+    "m3-base/kitbash-c-09",
+    "m3-base/kitbash-c-10",
+    "m3-base/kitbash-c-11",
+    "m3-base/kitbash-c-12",
+    "m3-base/kitbash-c-13",
+    "m3-base/kitbash-c-14",
+    "m3-base/kitbash-c-15",
+    "m3-base/kitbash-c-16",
+    "m3-base/kitbash-c-17",
+    "m3-base/kitbash-c-18",
+    "m3-base/kitbash-c-19",
+    "m3-base/kitbash-c-20",
+    "m3-base/kitbash-c-21",
+    "m3-base/kitbash-c-22",
+    "m3-base/kitbash-c-23",
+    "m3-base/kitbash-c-24",
+    "m3-base/kitbash-d-01",
+    "m3-base/kitbash-d-02",
+    "m3-base/kitbash-d-03",
+    "m3-base/kitbash-d-04",
+    "m3-base/kitbash-e-01",
+    "m3-base/kitbash-e-02",
+    "m3-base/kitbash-e-03",
+    "m3-base/kitbash-e-04",
+    "m3-base/kitbash-e-05",
+    "m3-base/kitbash-f-01",
+    "m3-base/kitbash-f-02",
+    "m3-base/kitbash-f-03",
+    "m3-base/kitbash-f-04",
+    "m3-base/kitbash-f-05",
+    "m3-base/kitbash-g-01",
+    "styloo-farm/fence-rail-clean",
+    "styloo-farm/fence-rail-mirror",
+    "styloo-farm/fence-rail",
+    "ken-arena/border-straight",
+    "ken-arena/border-corner",
+    "kay-resources/parts-pile-large",
+    "kay-resources/parts-pile-medium",
+    "fs-town/roof-accent-rake-concave",
+    "fs-town/roof-accent-rake-convex",
+    "fs-town/roof-accent-rake-eave",
+    "fs-town/roof-accent-rake-straight",
+    "fs-town/roof-accent-ridge",
+    "fs-town/roof-accent-ridge-end"
    ]
   },
   {
@@ -32926,74 +33023,6 @@
     "m3-base/valve-wheel-02",
     "quat-megakit/clamp",
     "m3-base/toggle-latch"
-   ]
-  },
-  {
-   "id": "resource-material-part-kitbash",
-   "name": "Kitbash",
-   "type": "kind",
-   "description": "Greebles and kitbash pieces.",
-   "models": [
-    "m3-base/kitbash-a-02",
-    "m3-base/kitbash-a-01",
-    "m3-base/kitbash-a-03",
-    "m3-base/kitbash-a-05",
-    "m3-base/kitbash-a-06",
-    "m3-base/kitbash-a-07",
-    "m3-base/kitbash-b-01",
-    "m3-base/kitbash-c-13",
-    "m3-base/kitbash-c-23",
-    "m3-base/kitbash-c-24",
-    "m3-base/kitbash-f-02",
-    "m3-base/kitbash-c-11",
-    "m3-base/kitbash-c-12",
-    "m3-base/kitbash-c-22",
-    "m3-base/kitbash-e-01",
-    "m3-base/kitbash-e-03",
-    "m3-base/kitbash-e-04",
-    "m3-base/kitbash-e-05",
-    "m3-base/kitbash-f-01",
-    "m3-base/kitbash-a-04",
-    "m3-base/kitbash-f-03",
-    "m3-base/kitbash-f-04",
-    "m3-base/kitbash-a-08",
-    "m3-base/kitbash-a-09",
-    "m3-base/kitbash-a-10",
-    "m3-base/kitbash-b-02",
-    "m3-base/kitbash-b-03",
-    "m3-base/kitbash-b-04",
-    "m3-base/kitbash-b-05",
-    "m3-base/kitbash-c-09",
-    "m3-base/kitbash-c-07",
-    "m3-base/kitbash-a-12",
-    "m3-base/kitbash-a-13",
-    "m3-base/kitbash-c-04",
-    "m3-base/kitbash-a-11",
-    "m3-base/kitbash-c-10",
-    "m3-base/kitbash-c-19",
-    "m3-base/kitbash-c-20",
-    "m3-base/kitbash-c-21",
-    "m3-base/kitbash-f-05",
-    "m3-base/kitbash-c-01",
-    "m3-base/kitbash-c-02",
-    "m3-base/kitbash-c-03",
-    "m3-base/kitbash-c-05",
-    "m3-base/kitbash-c-06",
-    "m3-base/kitbash-c-16",
-    "m3-base/kitbash-c-17",
-    "m3-base/kitbash-c-18",
-    "m3-base/kitbash-g-01",
-    "m3-base/kitbash-d-02",
-    "m3-base/kitbash-c-14",
-    "m3-base/kitbash-c-15",
-    "m3-base/kitbash-d-01",
-    "m3-base/kitbash-c-08",
-    "m3-base/kitbash-d-03",
-    "m3-base/kitbash-d-04",
-    "m3-base/kitbash-e-02",
-    "styloo-farm/fence-rail",
-    "styloo-farm/fence-rail-clean",
-    "styloo-farm/fence-rail-mirror"
    ]
   },
   {
@@ -33049,21 +33078,7 @@
    "type": "kind",
    "description": "Batteries, bulbs, cables, switches, circuit boards.",
    "models": [
-    "quat-survival/battery",
-    "quat-survival/battery-slim",
-    "quat-cyberpunk/antenna",
-    "m3-base/fire-alarm-system"
-   ]
-  },
-  {
-   "id": "resource-material-part-electrical-bulb",
-   "name": "Bulb",
-   "type": "kind",
-   "description": "Electrical light parts: bulbs, switches, warning lights.",
-   "models": [
-    "m3-base/light-switch",
-    "ken-factory/warning-traffic",
-    "ken-factory/warning-orange"
+    "quat-survival/battery"
    ]
   },
   {
@@ -33133,7 +33148,6 @@
     "m3-base/clothes-hanger-01",
     "m3-base/clothes-peg",
     "m3-base/wooden-dolly-peg",
-    "ken-market/clothing-rack",
     "rgp-props/laundry-a"
    ]
   },
@@ -33194,10 +33208,12 @@
    "name": "Consumable",
    "type": "kind",
    "description": "Small things used up in use: matches, lighters, cigarettes.",
-   "models": []
+   "models": [
+    "quat-survival/battery-slim"
+   ]
   },
   {
-   "id": "resource-consumable-care",
+   "id": "sweep-care",
    "name": "Care",
    "type": "kind",
    "description": "Personal care and medicine used up in use: pills, soap, makeup.",
@@ -33218,7 +33234,8 @@
     "m3-base/blister-pack-05",
     "styloo-school/soap-dish",
     "makeup/hand-mirror",
-    "m3-base/hand-mirror"
+    "m3-base/hand-mirror",
+    "household/tissue-box"
    ]
   },
   {
@@ -33381,7 +33398,8 @@
    "type": "kind",
    "description": "Runs on power or coins, operated by a person. Not: hand tools without power, plumbing, public plant.",
    "models": [
-    "3dm-industrial/car-jack"
+    "3dm-industrial/car-jack",
+    "3dm-scifi/generator"
    ]
   },
   {
@@ -39599,7 +39617,6 @@
     "fs-temple/rug-stars",
     "fs-temple/rug-sun",
     "fs-town/wood-post-small",
-    "household/tissue-box",
     "isa-kitchen/wall-cabinet-left",
     "isa-kitchen/wall-cabinet-right",
     "isa-picnic/picnic-blanket-sienna-folded",
