@@ -1491,7 +1491,7 @@
    ],
    "kitCheck": {
     "factor": 0.92,
-    "kinds": 113
+    "kinds": 114
    }
   },
   {
@@ -3275,8 +3275,8 @@
     "smooth": 63
    },
    "kitCheck": {
-    "factor": 0.99,
-    "kinds": 16
+    "factor": 0.96,
+    "kinds": 17
    }
   },
   {
@@ -4992,7 +4992,7 @@
     "smooth": 6
    },
    "kitCheck": {
-    "factor": 1.1,
+    "factor": 1.03,
     "kinds": 4
    }
   },
@@ -29633,7 +29633,7 @@
    "name": "Shop display",
    "type": "kind",
    "description": "Rack, shelf or table that shows goods: display rack, spinner rack, slat wall, prize wall.",
-   "count": 15
+   "count": 20
   },
   {
    "id": "sweep-weaponrack",
@@ -36775,8 +36775,8 @@
   },
   "sweep-shopdisplay": {
    "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1,
+   "longest.min": 0.45,
+   "longest.max": 1.4,
    "tpu.max": 5000
   },
   "sweep-siege": {
@@ -103919,7 +103919,7 @@
    "collection": "isa-tt",
    "name": "display-case-long",
    "hash": "409a73848c",
-   "kind": "sweep",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.581,
@@ -103964,14 +103964,14 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 1.09
+   "thickRel": 0.99
   },
   {
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "display-case-short",
    "hash": "dafcfb08e9",
-   "kind": "sweep",
+   "kind": "sweep-shopdisplay",
    "size": "s",
    "wdh": [
     0.291,
@@ -104015,7 +104015,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 1.09
+   "thickRel": 0.99
   },
   {
    "kit": "isa-bakery",
@@ -186573,7 +186573,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.75
+   "thickRel": 0.74
   },
   {
    "kit": "ken-arcade",
@@ -220798,14 +220798,7 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 1.01,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "size",
-     "text": "longest 1.053 over max 1 (sweep-shopdisplay)"
-    }
-   ]
+   "thickRel": 1
   },
   {
    "kit": "ken-market",
@@ -221519,7 +221512,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.8
   },
   {
    "kit": "ken-market",
@@ -221569,7 +221562,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.88
   },
   {
    "kit": "ken-market",
@@ -248790,7 +248783,7 @@
    "kit": "ken-station",
    "name": "table-display-small",
    "hash": "715c81e620",
-   "kind": "sweep",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.629,
@@ -248838,13 +248831,13 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.38
+   "thickRel": 1.24
   },
   {
    "kit": "ken-station",
    "name": "table-display",
    "hash": "309428d022",
-   "kind": "sweep",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     0.928,
@@ -248892,7 +248885,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.62
+   "thickRel": 1.46
   },
   {
    "kit": "ken-station",
@@ -295521,7 +295514,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/display-table-01",
-   "thickRel": 1.07
+   "thickRel": 1.06
   },
   {
    "kit": "m3-base",
@@ -295605,7 +295598,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/display-table-01",
-   "thickRel": 1.04
+   "thickRel": 1.03
   },
   {
    "kit": "m3-base",
@@ -401795,7 +401788,7 @@
     "textile-cloth-light",
     "wood-mid"
    ],
-   "thickRel": 1.75
+   "thickRel": 1.74
   },
   {
    "kit": "rey-studio",
@@ -423197,7 +423190,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.9
   },
   {
    "kit": "sq-cards",
@@ -441112,7 +441105,7 @@
    "kit": "styloo-school",
    "name": "display-counter",
    "hash": "4d49b29611",
-   "kind": "sweep",
+   "kind": "sweep-shopdisplay",
    "size": "m",
    "wdh": [
     1.38,
@@ -441158,7 +441151,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 2.25
+   "thickRel": 2.03
   },
   {
    "kit": "styloo-school",
@@ -441198,7 +441191,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 1.56
+   "thickRel": 1.55
   },
   {
    "kit": "styloo-school",
