@@ -1061,12 +1061,6 @@
      "tpu.max": 5000
     },
     {
-     "id": "infra-carwash",
-     "longest.min": 0.7,
-     "longest.max": 1.2,
-     "tpu.max": 5000
-    },
-    {
      "id": "infra-skatepark",
      "longest.min": 0.6,
      "longest.max": 5.5,
@@ -1086,12 +1080,6 @@
       "metal-steel"
      ],
      "tpu.max": 10000
-    },
-    {
-     "id": "infra-conveyor",
-     "longest.min": 0.5,
-     "longest.max": 1.2,
-     "tpu.max": 5000
     },
     {
      "id": "infra-execution"
@@ -1363,32 +1351,6 @@
      ]
     },
     {
-     "id": "sweep-forge",
-     "longest.min": 0.45,
-     "longest.max": 4,
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "sweep-forge-anvil",
-       "longest.min": 0.45,
-       "longest.max": 0.6,
-       "mat.metal": [
-        "metal-steel"
-       ],
-       "tpu.max": 10000
-      },
-      {
-       "id": "sweep-forge-grinder",
-       "longest.min": 0.5,
-       "longest.max": 0.8,
-       "mat.metal": [
-        "metal-steel"
-       ],
-       "tpu.max": 10000
-      }
-     ]
-    },
-    {
      "id": "sweep-weaponrack",
      "longest.min": 0.4,
      "longest.max": 0.9,
@@ -1400,9 +1362,6 @@
      "band.ceramic": [
       "ivory"
      ]
-    },
-    {
-     "id": "sweep-machine"
     },
     {
      "id": "sweep-shopfitting",
@@ -2503,6 +2462,57 @@
       },
       {
        "id": "device-instrument-musicgear"
+      }
+     ]
+    },
+    {
+     "id": "device-workmachine",
+     "children": [
+      {
+       "id": "device-workmachine-forge",
+       "longest.min": 0.45,
+       "longest.max": 4,
+       "tpu.max": 10000,
+       "children": [
+        {
+         "id": "device-workmachine-forge-anvil",
+         "longest.min": 0.45,
+         "longest.max": 0.6,
+         "mat.metal": [
+          "metal-steel"
+         ],
+         "tpu.max": 10000
+        },
+        {
+         "id": "device-workmachine-forge-grinder",
+         "longest.min": 0.5,
+         "longest.max": 0.8,
+         "mat.metal": [
+          "metal-steel"
+         ],
+         "tpu.max": 10000
+        }
+       ]
+      },
+      {
+       "id": "device-workmachine-line",
+       "children": [
+        {
+         "id": "device-workmachine-line-conveyor",
+         "longest.min": 0.5,
+         "longest.max": 1.2,
+         "tpu.max": 5000
+        },
+        {
+         "id": "device-workmachine-line-station"
+        },
+        {
+         "id": "device-workmachine-line-carwash",
+         "longest.min": 0.7,
+         "longest.max": 1.2,
+         "tpu.max": 5000
+        }
+       ]
       }
      ]
     }

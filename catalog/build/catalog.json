@@ -27079,7 +27079,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with.",
-   "count": 775
+   "count": 762
   },
   {
    "id": "resource-currency",
@@ -27149,7 +27149,7 @@
    "name": "Material",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 540
+   "count": 527
   },
   {
    "id": "resource-material-raw",
@@ -27212,7 +27212,7 @@
    "name": "Part",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 272
+   "count": 259
   },
   {
    "id": "resource-material-part-hardware",
@@ -27619,7 +27619,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 764
+   "count": 731
   },
   {
    "id": "infra-marker",
@@ -27763,13 +27763,6 @@
    "count": 80
   },
   {
-   "id": "infra-carwash",
-   "name": "Car wash",
-   "type": "kind",
-   "description": "car wash arch, brush, curtain, blower, vacuum station",
-   "count": 5
-  },
-  {
    "id": "infra-skatepark",
    "name": "Skate",
    "type": "kind",
@@ -27782,13 +27775,6 @@
    "type": "kind",
    "description": "Trap or hazard that hurts or holds whoever steps in or passes: bear trap, floor spikes, crusher, pendulum, sweeper.",
    "count": 12
-  },
-  {
-   "id": "infra-conveyor",
-   "name": "Conveyor",
-   "type": "kind",
-   "description": "Belt or roller track that carries goods along a line: straight, sloped or fenced sections.",
-   "count": 28
   },
   {
    "id": "infra-execution",
@@ -28048,7 +28034,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 109
+   "count": 80
   },
   {
    "id": "sweep-canopy",
@@ -28094,39 +28080,11 @@
    "count": 13
   },
   {
-   "id": "sweep-forge",
-   "name": "Forge",
-   "type": "kind",
-   "description": "Metalworking: anvils, grinders, furnaces, smelters, bellows.",
-   "count": 19
-  },
-  {
-   "id": "sweep-forge-anvil",
-   "name": "Anvil",
-   "type": "kind",
-   "description": "anvil",
-   "count": 6
-  },
-  {
-   "id": "sweep-forge-grinder",
-   "name": "Grinder",
-   "type": "kind",
-   "description": "grinder, grindstone, workbench (grinding)",
-   "count": 5
-  },
-  {
    "id": "sweep-weaponrack",
    "name": "Weapon rack",
    "type": "kind",
    "description": "weapon rack, weapon stand",
    "count": 5
-  },
-  {
-   "id": "sweep-machine",
-   "name": "Machine",
-   "type": "kind",
-   "description": "Industrial machine housing on a production line: press, scanner, connection unit.",
-   "count": 9
   },
   {
    "id": "sweep-shopfitting",
@@ -28890,372 +28848,428 @@
    "id": "device",
    "name": "Device",
    "type": "kind",
-   "description": "Runs on power or coins, operated by a person. Not: hand tools without power, plumbing, public plant.",
-   "count": 378
+   "description": "Machine, appliance or instrument a person runs, plays or reads. Power means mains, battery, engine, piped gas or coins. Every kind below starts its rule with Power: always, some or never. Not: hand tools, plumbing, public plant.",
+   "count": 453
   },
   {
    "id": "device-householdappliance",
    "name": "Household appliance",
    "type": "kind",
-   "description": "Machine for a household chore: cooking, cooling, cleaning, laundry, heating, sewing. Not: things that show, play or compute.",
+   "description": "Power: some. Machine for a household chore: cooking, cooling, cleaning, laundry, heating, sewing. Not: things that show, play or compute.",
    "count": 104
   },
   {
    "id": "device-householdappliance-fridge",
    "name": "Fridge",
    "type": "kind",
-   "description": "Appliance that keeps food or drink cold: fridge, freezer.",
+   "description": "Power: always. Appliance that keeps food or drink cold: fridge, freezer.",
    "count": 21
   },
   {
    "id": "device-householdappliance-stove",
    "name": "Built-in stove",
    "type": "kind",
-   "description": "Gas, electric or induction stove, range or cooktop.",
+   "description": "Power: some. Gas, electric or induction stove, range or cooktop.",
    "count": 17
   },
   {
    "id": "device-householdappliance-oven",
    "name": "Oven",
    "type": "kind",
-   "description": "Appliance that bakes in a closed chamber: oven, bread oven.",
+   "description": "Power: some. Appliance that bakes in a closed chamber: oven, bread oven.",
    "count": 5
   },
   {
    "id": "device-householdappliance-microwave",
    "name": "Microwave",
    "type": "kind",
-   "description": "microwave",
+   "description": "Power: always. microwave",
    "count": 5
   },
   {
    "id": "device-householdappliance-extractor",
    "name": "Extractor",
    "type": "kind",
-   "description": "Hood that draws cooking fumes away above a stove: extractor hood, range hood.",
+   "description": "Power: always. Hood that draws cooking fumes away above a stove: extractor hood, range hood.",
    "count": 5
   },
   {
    "id": "device-householdappliance-heating",
    "name": "Heating",
    "type": "kind",
-   "description": "Climate: air conditioners and radiators.",
+   "description": "Power: some. Climate: air conditioners and radiators.",
    "count": 15
   },
   {
    "id": "device-householdappliance-laundry",
    "name": "Laundry",
    "type": "kind",
-   "description": "Washing machine or dryer, single or stacked.",
+   "description": "Power: always. Washing machine or dryer, single or stacked.",
    "count": 8
   },
   {
    "id": "device-householdappliance-kitchen",
    "name": "Kitchen appliance",
    "type": "kind",
-   "description": "Countertop or catering appliance: coffee machine, microwave, mixer, fryer, popcorn machine.",
+   "description": "Power: always. Countertop or catering appliance: coffee machine, microwave, mixer, fryer, popcorn machine.",
    "count": 18
   },
   {
    "id": "device-householdappliance-kitchen-coffeemaker",
    "name": "Coffee maker",
    "type": "kind",
-   "description": "coffee machine, coffee maker",
+   "description": "Power: always. coffee machine, coffee maker",
    "count": 3
   },
   {
    "id": "device-householdappliance-kitchen-toaster",
    "name": "Toaster",
    "type": "kind",
-   "description": "toaster",
+   "description": "Power: always. toaster",
    "count": 6
   },
   {
    "id": "device-householdappliance-kitchen-blender",
    "name": "Blender",
    "type": "kind",
-   "description": "Appliance that blends or chops food in a jug or bowl: blender, food processor.",
+   "description": "Power: always. Appliance that blends or chops food in a jug or bowl: blender, food processor.",
    "count": 5
   },
   {
    "id": "device-householdappliance-sewingmachine",
    "name": "Sewing machine",
    "type": "kind",
-   "description": "sewing machine",
+   "description": "Power: some. sewing machine",
    "count": 3
   },
   {
    "id": "device-householdappliance-woodstove",
    "name": "Wood stove",
    "type": "kind",
-   "description": "Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
+   "description": "Power: never. Stove that burns wood or charcoal: wood stove, log burner, barbecue. Gas and electric ones are under Range.",
    "count": 5
   },
   {
    "id": "device-consumerelectronics",
    "name": "Consumer electronics",
    "type": "kind",
-   "description": "Audio-visual and computer gear for personal or home use: phone, radio, speaker, camera, computer, TV, printer, console, media. Not: power tools, lighters, work desks.",
+   "description": "Power: some. Audio-visual and computer gear for personal or home use: phone, radio, speaker, camera, computer, TV, printer, console, media. Not: power tools, lighters, work desks.",
    "count": 115
   },
   {
    "id": "device-consumerelectronics-audio",
    "name": "Audio",
    "type": "kind",
-   "description": "Audio device with no leaf that fits: turntable, gramophone, mixing desk, DJ booth.",
+   "description": "Power: some. Audio device with no leaf that fits: turntable, gramophone, mixing desk, DJ booth.",
    "count": 39
   },
   {
    "id": "device-consumerelectronics-audio-speaker",
    "name": "Speaker",
    "type": "kind",
-   "description": "Loudspeaker, speaker stack, amplifier or jukebox.",
+   "description": "Power: always. Loudspeaker, speaker stack, amplifier or jukebox.",
    "count": 12
   },
   {
    "id": "device-consumerelectronics-audio-mic",
    "name": "Microphone",
    "type": "kind",
-   "description": "Microphone, on its own or on a stand.",
+   "description": "Power: always. Microphone, on its own or on a stand.",
    "count": 3
   },
   {
    "id": "device-consumerelectronics-audio-phone",
    "name": "Phone",
    "type": "kind",
-   "description": "Telephone or mobile phone.",
+   "description": "Power: always. Telephone or mobile phone.",
    "count": 8
   },
   {
    "id": "device-consumerelectronics-audio-radio",
    "name": "Radio",
    "type": "kind",
-   "description": "radio",
+   "description": "Power: always. radio",
    "count": 11
   },
   {
    "id": "device-consumerelectronics-audio-radio-walkietalkie",
    "name": "Walkie-talkie",
    "type": "kind",
-   "description": "walkie-talkie",
+   "description": "Power: always. walkie-talkie",
    "count": 3
   },
   {
    "id": "device-consumerelectronics-camera",
    "name": "Camera",
    "type": "kind",
-   "description": "camera, security camera, movie camera, instant camera",
+   "description": "Power: always. camera, security camera, movie camera, instant camera",
    "count": 9
   },
   {
    "id": "device-consumerelectronics-computer",
    "name": "Computer",
    "type": "kind",
-   "description": "Computer, laptop, keyboard, router or computer desk.",
+   "description": "Power: always. Computer, laptop, keyboard, router or computer desk.",
    "count": 18
   },
   {
    "id": "device-consumerelectronics-computer-tower",
    "name": "Computer tower",
    "type": "kind",
-   "description": "pc tower, computer tower",
+   "description": "Power: always. pc tower, computer tower",
    "count": 4
   },
   {
    "id": "device-consumerelectronics-computer-keyboard",
    "name": "Keyboard",
    "type": "kind",
-   "description": "keyboard (computer), mouse (computer)",
+   "description": "Power: always. keyboard (computer), mouse (computer)",
    "count": 7
   },
   {
    "id": "device-consumerelectronics-screen",
    "name": "Screen",
    "type": "kind",
-   "description": "Standing or hanging display screen or monitor.",
+   "description": "Power: always. Standing or hanging display screen or monitor.",
    "count": 25
   },
   {
    "id": "device-consumerelectronics-screen-tv",
    "name": "TV",
    "type": "kind",
-   "description": "television, tv antenna, tv",
+   "description": "Power: always. television, tv antenna, tv",
    "count": 11
   },
   {
    "id": "device-consumerelectronics-screen-monitor",
    "name": "Monitor",
    "type": "kind",
-   "description": "monitor, computer screen",
+   "description": "Power: always. monitor, computer screen",
    "count": 7
   },
   {
    "id": "device-consumerelectronics-printer",
    "name": "Printer",
    "type": "kind",
-   "description": "Printer, copier or typewriter: a machine that puts text on paper.",
+   "description": "Power: some. Printer, copier or typewriter: a machine that puts text on paper.",
    "count": 6
   },
   {
    "id": "device-consumerelectronics-console",
    "name": "Game console",
    "type": "kind",
-   "description": "Video game console, handheld console or game controller.",
+   "description": "Power: always. Video game console, handheld console or game controller.",
    "count": 6
   },
   {
    "id": "device-consumerelectronics-media",
    "name": "Media",
    "type": "kind",
-   "description": "cd, record, vinyl, record sleeve, game cartridge, usb stick",
+   "description": "Power: never. cd, record, vinyl, record sleeve, game cartridge, usb stick",
    "count": 8
   },
   {
    "id": "device-controlterminal",
    "name": "Control terminal",
    "type": "kind",
-   "description": "Fixed console or screen desk for work: station, factory, sci-fi, studio, DJ. Not: home computers.",
+   "description": "Power: always. Fixed console or screen desk for work: station, factory, sci-fi, studio, DJ. Not: home computers.",
    "count": 24
   },
   {
    "id": "device-commercialmachine",
    "name": "Commercial service machine",
    "type": "kind",
-   "description": "Serves the public for payment: vending, ATM, kiosk, till, arcade, payphone. Not: shelves without power.",
-   "count": 39
+   "description": "Power: always. Serves the public for payment: vending, ATM, kiosk, till, arcade, payphone. Not: shelves without power.",
+   "count": 40
   },
   {
    "id": "device-commercialmachine-kiosk",
    "name": "Kiosk",
    "type": "kind",
-   "description": "atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
+   "description": "Power: always. atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
    "count": 13
   },
   {
    "id": "device-commercialmachine-till",
    "name": "Till",
    "type": "kind",
-   "description": "Cash register or checkout counter worked by staff.",
+   "description": "Power: always. Cash register or checkout counter worked by staff.",
    "count": 6
   },
   {
    "id": "device-commercialmachine-arcade",
    "name": "Arcade machine",
    "type": "kind",
-   "description": "Coin-operated game cabinet: arcade machine, pinball, claw machine, slot machine.",
+   "description": "Power: always. Coin-operated game cabinet: arcade machine, pinball, claw machine, slot machine.",
    "count": 19
   },
   {
    "id": "device-instrument",
    "name": "Instrument",
    "type": "kind",
-   "description": "",
+   "description": "Power: some. Measures, shows far or close, or makes music.",
    "count": 90
   },
   {
    "id": "device-instrument-measuring",
    "name": "Measuring instrument",
    "type": "kind",
-   "description": "Measures time, weight, length or direction, or helps you see far or close. Not: decorative globes.",
+   "description": "Power: some. Measures time, weight, length or direction, or helps you see far or close. Not: decorative globes.",
    "count": 52
   },
   {
    "id": "device-instrument-measuring-clock",
    "name": "Clock",
    "type": "kind",
-   "description": "clock, alarm clock, wall clock, grandfather clock",
+   "description": "Power: some. clock, alarm clock, wall clock, grandfather clock",
    "count": 19
   },
   {
    "id": "device-instrument-measuring-clock-wall",
    "name": "Wall clock",
    "type": "kind",
-   "description": "wall clock",
+   "description": "Power: some. wall clock",
    "count": 3
   },
   {
    "id": "device-instrument-measuring-clock-table",
    "name": "Table clock",
    "type": "kind",
-   "description": "alarm clock",
+   "description": "Power: some. alarm clock",
    "count": 5
   },
   {
    "id": "device-instrument-measuring-clock-sun",
    "name": "Sundial",
    "type": "kind",
-   "description": "sundial",
+   "description": "Power: never. sundial",
    "count": 9
   },
   {
    "id": "device-instrument-measuring-scale",
    "name": "Scale",
    "type": "kind",
-   "description": "Weighing scale: balance scale, hanging scale, kitchen scale.",
+   "description": "Power: some. Weighing scale: balance scale, hanging scale, kitchen scale.",
    "count": 10
   },
   {
    "id": "device-instrument-measuring-telescope",
    "name": "Telescope",
    "type": "kind",
-   "description": "telescope, binoculars",
+   "description": "Power: never. telescope, binoculars",
    "count": 5
   },
   {
    "id": "device-instrument-measuring-optic",
    "name": "Optic",
    "type": "kind",
-   "description": "Optic: a spyglass or binoculars held to the eye.",
+   "description": "Power: never. Optic: a spyglass or binoculars held to the eye.",
    "count": 9
   },
   {
    "id": "device-instrument-measuring-compass",
    "name": "Compass",
    "type": "kind",
-   "description": "compass",
+   "description": "Power: never. compass",
    "count": 3
   },
   {
    "id": "device-instrument-musical",
    "name": "Musical instrument",
    "type": "kind",
-   "description": "Played to make music. Not: stands, cases, picks.",
+   "description": "Power: never. Played to make music. Not: stands, cases, picks.",
    "count": 32
   },
   {
    "id": "device-instrument-musical-bell",
    "name": "Bell",
    "type": "kind",
-   "description": "bell",
+   "description": "Power: some. bell",
    "count": 11
   },
   {
    "id": "device-instrument-musical-string",
    "name": "String instrument",
    "type": "kind",
-   "description": "lute, guitar, mandolin",
+   "description": "Power: some. lute, guitar, mandolin",
    "count": 8
   },
   {
    "id": "device-instrument-musical-drum",
    "name": "Drum",
    "type": "kind",
-   "description": "drum, drum kit",
+   "description": "Power: never. drum, drum kit",
    "count": 4
   },
   {
    "id": "device-instrument-musical-horn",
    "name": "Horn",
    "type": "kind",
-   "description": "horn",
+   "description": "Power: never. horn",
    "count": 4
   },
   {
    "id": "device-instrument-musicgear",
    "name": "Music gear",
    "type": "kind",
-   "description": "Thing used with a musical instrument, not an instrument itself: stand, case, stick, bow, pick, empty frame.",
+   "description": "Power: never. Thing used with a musical instrument, not an instrument itself: stand, case, stick, bow, pick, empty frame.",
    "count": 6
+  },
+  {
+   "id": "device-workmachine",
+   "name": "Work machine",
+   "type": "kind",
+   "description": "Power: some. Stands in a workplace and works material or goods: shapes, moves, heats, lifts, mixes.",
+   "count": 79
+  },
+  {
+   "id": "device-workmachine-forge",
+   "name": "Forge",
+   "type": "kind",
+   "description": "Power: never. Metalworking: anvils, grinders, furnaces, smelters, bellows.",
+   "count": 19
+  },
+  {
+   "id": "device-workmachine-forge-anvil",
+   "name": "Anvil",
+   "type": "kind",
+   "description": "Power: never. anvil",
+   "count": 6
+  },
+  {
+   "id": "device-workmachine-forge-grinder",
+   "name": "Grinder",
+   "type": "kind",
+   "description": "Power: never. grinder, grindstone, workbench (grinding)",
+   "count": 5
+  },
+  {
+   "id": "device-workmachine-line",
+   "name": "Line",
+   "type": "kind",
+   "description": "Power: always. Production or wash line a thing travels through: conveyors, the stations on them, robot arms, hoppers, pistons, cranes over the line.",
+   "count": 55
+  },
+  {
+   "id": "device-workmachine-line-conveyor",
+   "name": "Conveyor",
+   "type": "kind",
+   "description": "Power: always. Belt or roller track that carries goods along a line: straight, sloped or fenced sections.",
+   "count": 28
+  },
+  {
+   "id": "device-workmachine-line-station",
+   "name": "Station",
+   "type": "kind",
+   "description": "Power: always. Industrial machine housing on a production line: press, scanner, connection unit.",
+   "count": 9
+  },
+  {
+   "id": "device-workmachine-line-carwash",
+   "name": "Car wash",
+   "type": "kind",
+   "description": "Power: always. car wash arch, brush, curtain, blower, vacuum station",
+   "count": 5
   },
   {
    "id": "sports",
@@ -33158,6 +33172,11 @@
   "device-instrument-musical-drum",
   "device-instrument-musical-horn",
   "device-instrument-musical-string",
+  "device-workmachine-forge",
+  "device-workmachine-forge-anvil",
+  "device-workmachine-forge-grinder",
+  "device-workmachine-line-carwash",
+  "device-workmachine-line-conveyor",
   "food",
   "food-baked-bread",
   "food-baked-bread-baguette",
@@ -33268,8 +33287,6 @@
   "householdfurnishing-furniture-storage-wardrobe",
   "householdfurnishing-softfurnishing-curtain",
   "householdfurnishing-softfurnishing-pillow",
-  "infra-carwash",
-  "infra-conveyor",
   "infra-marker-banner",
   "infra-marker-flag",
   "infra-marker-lettering",
@@ -33407,9 +33424,6 @@
   "sweep-canopy-stall",
   "sweep-canopy-tent",
   "sweep-canopy-tent-camping",
-  "sweep-forge",
-  "sweep-forge-anvil",
-  "sweep-forge-grinder",
   "sweep-menu",
   "sweep-shopfitting",
   "sweep-weaponrack",
@@ -34685,6 +34699,51 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
+  "device-workmachine": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "device-workmachine-forge": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 4,
+   "tpu.max": 10000
+  },
+  "device-workmachine-forge-anvil": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.6,
+   "tpu.max": 10000
+  },
+  "device-workmachine-forge-grinder": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 0.8,
+   "tpu.max": 10000
+  },
+  "device-workmachine-line": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "device-workmachine-line-carwash": {
+   "high.max": 8,
+   "longest.min": 0.7,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "device-workmachine-line-conveyor": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "device-workmachine-line-station": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
   "food": {
    "high.max": 8,
    "longest.min": 0.4,
@@ -35445,18 +35504,6 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
-  },
-  "infra-carwash": {
-   "high.max": 8,
-   "longest.min": 0.7,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "infra-conveyor": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1.2,
-   "tpu.max": 5000
   },
   "infra-execution": {
    "high.max": 8,
@@ -36509,29 +36556,6 @@
    "longest.min": 0.8,
    "longest.max": 1.8,
    "tpu.max": 5000
-  },
-  "sweep-forge": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 4,
-   "tpu.max": 10000
-  },
-  "sweep-forge-anvil": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.6,
-   "tpu.max": 10000
-  },
-  "sweep-forge-grinder": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 0.8,
-   "tpu.max": 10000
-  },
-  "sweep-machine": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
   },
   "sweep-menu": {
    "high.max": 8,
@@ -40628,7 +40652,7 @@
    "collection": "3dm",
    "name": "car-jack",
    "hash": "13f9c43985",
-   "kind": "device",
+   "kind": "device-workmachine",
    "size": "s",
    "wdh": [
     0.4,
@@ -40666,7 +40690,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.55,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -41160,7 +41184,7 @@
    "collection": "3dm",
    "name": "cement-mixer",
    "hash": "d6f4ed8dd0",
-   "kind": "device",
+   "kind": "device-workmachine",
    "size": "m",
    "wdh": [
     0.571,
@@ -41202,7 +41226,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.32
+   "thickRel": 0.44
   },
   {
    "kit": "3dm-industrial-2",
@@ -42181,7 +42205,7 @@
     "metal-steel",
     "space"
    ],
-   "thickRel": 2.11
+   "thickRel": 2.12
   },
   {
    "kit": "3dm-scifi",
@@ -42326,7 +42350,7 @@
     "space",
     "special-emissive"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.44
   },
   {
    "kit": "3dm-scifi",
@@ -48037,7 +48061,7 @@
     "spin"
    ],
    "variant": "architecture/ferris-wheel-anim",
-   "thickRel": 0.6,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "error",
@@ -48102,7 +48126,7 @@
     "tba"
    ],
    "variant": "architecture/ferris-wheel-anim",
-   "thickRel": 0.6,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "error",
@@ -51002,7 +51026,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.51
+   "thickRel": 0.6
   },
   {
    "kit": "bedroom",
@@ -53400,7 +53424,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.39,
+   "thickRel": 0.46,
    "lint": [
     {
      "level": "warning",
@@ -103343,7 +103367,7 @@
     "ka_ching"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 0.88,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "warning",
@@ -103397,7 +103421,7 @@
     "tba"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 0.88,
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "warning",
@@ -105325,7 +105349,7 @@
     "paper-sheet",
     "scale-small"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.9
   },
   {
    "kit": "isa-bakery",
@@ -136165,7 +136189,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 0.93
+   "thickRel": 1.1
   },
   {
    "kit": "kay-dun-2",
@@ -146997,7 +147021,7 @@
     "metal-iron-dark",
     "paper-sheet"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.33
   },
   {
    "kit": "kay-food",
@@ -161317,7 +161341,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 0.92
+   "thickRel": 1.09
   },
   {
    "kit": "kay-hexagon",
@@ -170914,7 +170938,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.69
   },
   {
    "kit": "kay-platformer",
@@ -170954,7 +170978,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.77
   },
   {
    "kit": "kay-platformer",
@@ -174382,7 +174406,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "kay-resources",
@@ -179257,7 +179281,7 @@
    "kit": "kay-space",
    "name": "drill-structure",
    "hash": "fee241256f",
-   "kind": "device",
+   "kind": "device-workmachine",
    "size": "l",
    "wdh": [
     2.368,
@@ -179299,7 +179323,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 0.8
+   "thickRel": 1.09
   },
   {
    "kit": "kay-space",
@@ -182496,7 +182520,7 @@
    "collection": "kay-rpg",
    "name": "anvil",
    "hash": "e7c0fb0509",
-   "kind": "sweep-forge-anvil",
+   "kind": "device-workmachine-forge-anvil",
    "size": "s",
    "wdh": [
     0.227,
@@ -182930,7 +182954,7 @@
    "collection": "kay-rpg",
    "name": "grindstone",
    "hash": "eb9d2ff377",
-   "kind": "sweep-forge-grinder",
+   "kind": "device-workmachine-forge-grinder",
    "size": "m",
    "wdh": [
     0.587,
@@ -182983,14 +183007,7 @@
    "anim": [
     "spin"
    ],
-   "thickRel": 0.73,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0151 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.73
   },
   {
    "kit": "kay-tools",
@@ -186361,7 +186378,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.87,
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "warning",
@@ -187817,7 +187834,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.21
   },
   {
    "kit": "ken-arena",
@@ -190059,7 +190076,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.02
   },
   {
    "kit": "ken-car",
@@ -197215,7 +197232,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-fence-slope",
    "hash": "bc1a877fe7",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.583,
@@ -197260,7 +197277,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-fence",
    "hash": "3aef40341a",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.583,
@@ -197305,7 +197322,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-high-slope",
    "hash": "2f24ee76ab",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197347,7 +197364,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-high",
    "hash": "06f9969fa8",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197389,7 +197406,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-sides",
    "hash": "dfd688b83e",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197434,7 +197451,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe-fence-slope",
    "hash": "74dc63377c",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.583,
@@ -197479,7 +197496,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe-fence",
    "hash": "21ab674393",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.583,
@@ -197524,7 +197541,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe-high-slope",
    "hash": "f69c7d650b",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197566,7 +197583,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe-high",
    "hash": "a4b00e3e49",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197608,7 +197625,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe-side",
    "hash": "fba4346500",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197653,7 +197670,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars-stripe",
    "hash": "951902c5d8",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197697,7 +197714,7 @@
    "kit": "ken-factory",
    "name": "conveyor-bars",
    "hash": "d6b9961c8d",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197741,7 +197758,7 @@
    "kit": "ken-factory",
    "name": "conveyor-corner",
    "hash": "534e649d9d",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197788,7 +197805,7 @@
    "kit": "ken-factory",
    "name": "conveyor-cross",
    "hash": "11fb7a9fd2",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197830,7 +197847,7 @@
    "kit": "ken-factory",
    "name": "conveyor-junction-t",
    "hash": "721434a4f6",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -197874,7 +197891,7 @@
    "kit": "ken-factory",
    "name": "conveyor-long-sides",
    "hash": "a5dc366ca8",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     1.16,
@@ -197919,7 +197936,7 @@
    "kit": "ken-factory",
    "name": "conveyor-long-stripe-sides",
    "hash": "2631820a8a",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     1.16,
@@ -197964,7 +197981,7 @@
    "kit": "ken-factory",
    "name": "conveyor-long-stripe",
    "hash": "d35cd3a359",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     1.16,
@@ -198007,7 +198024,7 @@
    "kit": "ken-factory",
    "name": "conveyor-long",
    "hash": "dcb717ecdc",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     1.16,
@@ -198051,7 +198068,7 @@
    "kit": "ken-factory",
    "name": "conveyor-sides-cross",
    "hash": "b9ae7cb8a3",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -198096,7 +198113,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe-corner",
    "hash": "237212bbf0",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -198140,7 +198157,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe-cross",
    "hash": "12168def26",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -198181,7 +198198,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe-junction-t",
    "hash": "c3ca734854",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -198228,7 +198245,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe-sides-cross",
    "hash": "7da42fe7fa",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -198269,7 +198286,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe-sides",
    "hash": "4d08576886",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -198314,7 +198331,7 @@
    "kit": "ken-factory",
    "name": "conveyor-stripe",
    "hash": "7566dacb31",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -198358,7 +198375,7 @@
    "kit": "ken-factory",
    "name": "conveyor",
    "hash": "0fecf383dd",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.58,
@@ -198402,7 +198419,7 @@
    "kit": "ken-factory",
    "name": "crane-lift",
    "hash": "02dda22391",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
     0.416,
@@ -198442,13 +198459,13 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 1.87
+   "thickRel": 1.78
   },
   {
    "kit": "ken-factory",
    "name": "crane-magnet",
    "hash": "a85e80f4b3",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
     0.416,
@@ -198487,13 +198504,13 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 1.29
+   "thickRel": 1.23
   },
   {
    "kit": "ken-factory",
    "name": "crane",
    "hash": "29b6655c6e",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "l",
    "wdh": [
     1.117,
@@ -198533,7 +198550,7 @@
     "tba"
    ],
    "variant": "ken-factory/crane",
-   "thickRel": 0.52
+   "thickRel": 0.49
   },
   {
    "kit": "ken-factory",
@@ -198634,7 +198651,7 @@
    "kit": "ken-factory",
    "name": "hopper-high-round",
    "hash": "1d185e9261",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
     0.649,
@@ -198669,13 +198686,13 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.65
   },
   {
    "kit": "ken-factory",
    "name": "hopper-high-square",
    "hash": "958f5c0c6c",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
     0.648,
@@ -198710,13 +198727,13 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.68
   },
   {
    "kit": "ken-factory",
    "name": "hopper-round",
    "hash": "c47d43767a",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
     0.649,
@@ -198751,13 +198768,13 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.58
   },
   {
    "kit": "ken-factory",
    "name": "hopper-square",
    "hash": "400c389807",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
     0.648,
@@ -198792,7 +198809,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.63
+   "thickRel": 0.6
   },
   {
    "kit": "ken-factory",
@@ -198886,7 +198903,7 @@
    "kit": "ken-factory",
    "name": "machine-bed",
    "hash": "127d845c6a",
-   "kind": "sweep-machine",
+   "kind": "device-workmachine-line-station",
    "size": "m",
    "wdh": [
     1.363,
@@ -198933,7 +198950,7 @@
    "kit": "ken-factory",
    "name": "machine-connection-hole",
    "hash": "094b2de5b0",
-   "kind": "sweep-machine",
+   "kind": "device-workmachine-line-station",
    "size": "m",
    "wdh": [
     0.696,
@@ -198980,7 +198997,7 @@
    "kit": "ken-factory",
    "name": "machine-connection-pipe",
    "hash": "4ba2f35eec",
-   "kind": "sweep-machine",
+   "kind": "device-workmachine-line-station",
    "size": "m",
    "wdh": [
     0.696,
@@ -199027,7 +199044,7 @@
    "kit": "ken-factory",
    "name": "machine-fortified",
    "hash": "581f8e0793",
-   "kind": "sweep-machine",
+   "kind": "device-workmachine-line-station",
    "size": "m",
    "wdh": [
     0.696,
@@ -199074,7 +199091,7 @@
    "kit": "ken-factory",
    "name": "machine-window-bar",
    "hash": "72710ef31d",
-   "kind": "sweep-machine",
+   "kind": "device-workmachine-line-station",
    "size": "m",
    "wdh": [
     0.696,
@@ -199124,7 +199141,7 @@
    "kit": "ken-factory",
    "name": "machine-window",
    "hash": "35f2e22e2e",
-   "kind": "sweep-machine",
+   "kind": "device-workmachine-line-station",
    "size": "m",
    "wdh": [
     0.696,
@@ -199174,7 +199191,7 @@
    "kit": "ken-factory",
    "name": "machine",
    "hash": "09fcb26d7e",
-   "kind": "sweep-machine",
+   "kind": "device-workmachine-line-station",
    "size": "m",
    "wdh": [
     0.696,
@@ -199998,7 +200015,7 @@
    "kit": "ken-factory",
    "name": "piston-round",
    "hash": "ba0fa9a79e",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
     0.58,
@@ -200034,13 +200051,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 1.91
+   "thickRel": 1.82
   },
   {
    "kit": "ken-factory",
    "name": "piston-square",
    "hash": "454c975d90",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
     0.58,
@@ -200076,13 +200093,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 1.88
+   "thickRel": 1.79
   },
   {
    "kit": "ken-factory",
    "name": "piston-thin-round",
    "hash": "77607c7fdf",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
     0.29,
@@ -200119,13 +200136,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 2.42
+   "thickRel": 2.31
   },
   {
    "kit": "ken-factory",
    "name": "piston-thin-square",
    "hash": "5cb3733736",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
     0.29,
@@ -200161,13 +200178,13 @@
     "metal-steel"
    ],
    "variant": "ken-factory/piston-round",
-   "thickRel": 2.52
+   "thickRel": 2.4
   },
   {
    "kit": "ken-factory",
    "name": "robot-arm-a",
    "hash": "f7802fccc4",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "l",
    "wdh": [
     0.58,
@@ -200206,13 +200223,13 @@
     "tba"
    ],
    "variant": "ken-factory/robot-arm-a",
-   "thickRel": 1.61
+   "thickRel": 1.53
   },
   {
    "kit": "ken-factory",
    "name": "robot-arm-b",
    "hash": "30a5c0a4e2",
-   "kind": "resource-material-part",
+   "kind": "device-workmachine-line",
    "size": "l",
    "wdh": [
     0.58,
@@ -200251,13 +200268,13 @@
     "tba"
    ],
    "variant": "ken-factory/robot-arm-a",
-   "thickRel": 1.55
+   "thickRel": 1.48
   },
   {
    "kit": "ken-factory",
    "name": "scanner-high",
    "hash": "03370ae6ff",
-   "kind": "sweep-machine",
+   "kind": "device-workmachine-line-station",
    "size": "m",
    "wdh": [
     0.281,
@@ -200299,7 +200316,7 @@
    "kit": "ken-factory",
    "name": "scanner-low",
    "hash": "e844962dbe",
-   "kind": "sweep-machine",
+   "kind": "device-workmachine-line-station",
    "size": "m",
    "wdh": [
     0.406,
@@ -202892,7 +202909,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.52,
    "lint": [
     {
      "level": "warning",
@@ -220818,7 +220835,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.56
+   "thickRel": 0.55
   },
   {
    "kit": "ken-market",
@@ -221589,7 +221606,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.69
   },
   {
    "kit": "ken-market",
@@ -232356,7 +232373,7 @@
     "boing",
     "wobble"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.21
   },
   {
    "kit": "ken-platformer",
@@ -235640,7 +235657,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 2.08,
+   "thickRel": 2.14,
    "lint": [
     {
      "level": "warning",
@@ -235697,7 +235714,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.41
+   "thickRel": 1.45
   },
   {
    "kit": "ken-racing",
@@ -235747,7 +235764,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.95
+   "thickRel": 2
   },
   {
    "kit": "ken-racing",
@@ -235794,7 +235811,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.5
+   "thickRel": 1.54
   },
   {
    "kit": "ken-racing",
@@ -235841,7 +235858,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 2.07
+   "thickRel": 2.13
   },
   {
    "kit": "ken-racing",
@@ -237813,7 +237830,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 1.33
+   "thickRel": 1.36
   },
   {
    "kit": "ken-roads",
@@ -237864,7 +237881,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 0.83
+   "thickRel": 0.85
   },
   {
    "kit": "ken-roads",
@@ -237915,7 +237932,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 0.56
+   "thickRel": 0.57
   },
   {
    "kit": "ken-roads",
@@ -237963,7 +237980,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.64
+   "thickRel": 0.66
   },
   {
    "kit": "ken-roads",
@@ -238011,7 +238028,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.8
+   "thickRel": 0.82
   },
   {
    "kit": "ken-roads",
@@ -238059,7 +238076,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-side",
-   "thickRel": 0.53
+   "thickRel": 0.54
   },
   {
    "kit": "ken-roads",
@@ -254417,7 +254434,7 @@
    "kit": "ken-survival",
    "name": "workbench-grind",
    "hash": "0281317073",
-   "kind": "sweep-forge-grinder",
+   "kind": "device-workmachine-forge-grinder",
    "size": "m",
    "wdh": [
     0.418,
@@ -269131,7 +269148,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 1.17
+   "thickRel": 1.18
   },
   {
    "kit": "lpa-construction",
@@ -269194,7 +269211,7 @@
    "kit": "lpa-construction",
    "name": "cement-mixer",
    "hash": "382547e830",
-   "kind": "device",
+   "kind": "device-workmachine",
    "size": "m",
    "wdh": [
     0.374,
@@ -269236,7 +269253,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.83
   },
   {
    "kit": "lpa-construction",
@@ -269429,7 +269446,7 @@
    "kit": "lpa-construction",
    "name": "crane",
    "hash": "00850f463c",
-   "kind": "device",
+   "kind": "device-workmachine",
    "size": "l",
    "wdh": [
     6.736,
@@ -269475,7 +269492,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.27
+   "thickRel": 0.37
   },
   {
    "kit": "lpa-construction",
@@ -271730,7 +271747,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.92
   },
   {
    "kit": "lpa-construction",
@@ -287300,7 +287317,7 @@
    "kit": "m3-base",
    "name": "anvil",
    "hash": "34887c7bbf",
-   "kind": "sweep-forge-anvil",
+   "kind": "device-workmachine-forge-anvil",
    "size": "s",
    "wdh": [
     0.213,
@@ -287904,7 +287921,7 @@
     "metal-iron-mid",
     "wood-mid"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.78
   },
   {
    "kit": "m3-base",
@@ -288515,7 +288532,7 @@
    "kit": "m3-base",
    "name": "bellows",
    "hash": "8fcabb0f66",
-   "kind": "sweep-forge",
+   "kind": "device-workmachine-forge",
    "size": "s",
    "wdh": [
     0.202,
@@ -288563,7 +288580,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0105 wants min 0.026"
+     "text": "G27 minWall 0.0105 wants min 0.012"
     }
    ]
   },
@@ -290727,7 +290744,7 @@
     "rubber"
    ],
    "variant": "m3-base/car-tire-01",
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "m3-base",
@@ -290768,7 +290785,7 @@
     "rubber"
    ],
    "variant": "m3-base/car-tire-01",
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "m3-base",
@@ -297850,7 +297867,7 @@
     "m3",
     "metal-iron-mid"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.59
   },
   {
    "kit": "m3-base",
@@ -299071,7 +299088,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.36,
+   "thickRel": 0.43,
    "lint": [
     {
      "level": "warning",
@@ -307584,7 +307601,7 @@
     "metal-iron-dark",
     "paper-sheet"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -316884,7 +316901,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.64,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "warning",
@@ -317448,7 +317465,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.36
+   "thickRel": 0.37
   },
   {
    "kit": "m3-base",
@@ -319343,7 +319360,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.92
   },
   {
    "kit": "m3-base",
@@ -328862,7 +328879,7 @@
    "kit": "medieval-forge",
    "name": "furnace",
    "hash": "4d85693755",
-   "kind": "sweep-forge",
+   "kind": "device-workmachine-forge",
    "size": "m",
    "wdh": [
     0.983,
@@ -328909,7 +328926,7 @@
    "kit": "medieval-forge",
    "name": "grinder-anim",
    "hash": "31f5576524",
-   "kind": "sweep-forge-grinder",
+   "kind": "device-workmachine-forge-grinder",
    "size": "m",
    "wdh": [
     0.522,
@@ -328956,20 +328973,13 @@
     "spin"
    ],
    "variant": "medieval-forge/grinder-anim",
-   "thickRel": 0.8,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0226 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.8
   },
   {
    "kit": "medieval-forge",
    "name": "grinder",
    "hash": "6ffbe3b7e3",
-   "kind": "sweep-forge-grinder",
+   "kind": "device-workmachine-forge-grinder",
    "size": "m",
    "wdh": [
     0.522,
@@ -329013,14 +329023,7 @@
     "wood-dark"
    ],
    "variant": "medieval-forge/grinder-anim",
-   "thickRel": 0.8,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0223 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.8
   },
   {
    "kit": "medieval-forge",
@@ -342210,7 +342213,7 @@
     "rubber"
    ],
    "variant": "quat-apocalypse/wheel",
-   "thickRel": 0.87
+   "thickRel": 0.88
   },
   {
    "kit": "quat-apocalypse",
@@ -365699,7 +365702,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 2.17,
+   "thickRel": 2.19,
    "lint": [
     {
      "level": "warning",
@@ -372460,7 +372463,7 @@
    "kit": "quat-props",
    "name": "anvil-log",
    "hash": "4d1763d088",
-   "kind": "sweep-forge-anvil",
+   "kind": "device-workmachine-forge-anvil",
    "size": "s",
    "wdh": [
     0.41,
@@ -372507,7 +372510,7 @@
    "kit": "quat-props",
    "name": "anvil",
    "hash": "94727827bf",
-   "kind": "sweep-forge-anvil",
+   "kind": "device-workmachine-forge-anvil",
    "size": "s",
    "wdh": [
     0.476,
@@ -376011,13 +376014,13 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.71
   },
   {
    "kit": "quat-props",
    "name": "whetstone",
    "hash": "0d881befd7",
-   "kind": "sweep-forge-grinder",
+   "kind": "device-workmachine-forge-grinder",
    "size": "m",
    "wdh": [
     0.575,
@@ -376057,14 +376060,7 @@
     "stone-rock",
     "wood-dark"
    ],
-   "thickRel": 0.52,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0208 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.52
   },
   {
    "kit": "quat-props",
@@ -384171,7 +384167,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.91,
+   "thickRel": 1.93,
    "lint": [
     {
      "level": "warning",
@@ -407550,7 +407546,7 @@
    "collection": "rgp",
    "name": "anvil",
    "hash": "c610e94bd5",
-   "kind": "sweep-forge-anvil",
+   "kind": "device-workmachine-forge-anvil",
    "size": "m",
    "wdh": [
     0.299,
@@ -407982,7 +407978,7 @@
    "collection": "rgp",
    "name": "bellows",
    "hash": "e019cd5d3a",
-   "kind": "sweep-forge",
+   "kind": "device-workmachine-forge",
    "size": "s",
    "wdh": [
     0.468,
@@ -410052,7 +410048,7 @@
     "mounted",
     "rgp"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.81
   },
   {
    "kit": "rgp-medieval",
@@ -411052,7 +411048,7 @@
     "rgp",
     "textile-rope"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "rgp-medieval",
@@ -415887,7 +415883,7 @@
    "kit": "rgp-props",
    "name": "anvil-b",
    "hash": "82fb853b07",
-   "kind": "sweep-forge-anvil",
+   "kind": "device-workmachine-forge-anvil",
    "size": "s",
    "wdh": [
     0.256,
@@ -416137,7 +416133,7 @@
     "sailing",
     "wood-dark"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.88
   },
   {
    "kit": "rgp-props",
@@ -423545,7 +423541,7 @@
    "collection": "sq-props",
    "name": "blower-arch",
    "hash": "f083d7eee2",
-   "kind": "infra-carwash",
+   "kind": "device-workmachine-line-carwash",
    "size": "m",
    "wdh": [
     0.876,
@@ -423587,14 +423583,14 @@
     "sq"
    ],
    "variant": "sq-carwash/blower-arch",
-   "thickRel": 0.85
+   "thickRel": 0.61
   },
   {
    "kit": "sq-carwash",
    "collection": "sq-props",
    "name": "brush-arch",
    "hash": "5a1f080b94",
-   "kind": "infra-carwash",
+   "kind": "device-workmachine-line-carwash",
    "size": "m",
    "wdh": [
     0.876,
@@ -423640,14 +423636,14 @@
     "tba"
    ],
    "variant": "sq-carwash/brush-arch",
-   "thickRel": 0.95
+   "thickRel": 0.69
   },
   {
    "kit": "sq-carwash",
    "collection": "sq-props",
    "name": "conveyor-track",
    "hash": "cf2024e432",
-   "kind": "infra-conveyor",
+   "kind": "device-workmachine-line-conveyor",
    "size": "m",
    "wdh": [
     0.175,
@@ -423695,7 +423691,7 @@
    "collection": "sq-props",
    "name": "mitter-curtain",
    "hash": "a1a3fa65e0",
-   "kind": "infra-carwash",
+   "kind": "device-workmachine-line-carwash",
    "size": "m",
    "wdh": [
     0.87,
@@ -423739,14 +423735,7 @@
     "sq"
    ],
    "variant": "sq-carwash/blower-arch",
-   "thickRel": 0.78,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.02 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.56
   },
   {
    "kit": "sq-carwash",
@@ -423847,14 +423836,14 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 1.47
+   "thickRel": 1.73
   },
   {
    "kit": "sq-carwash",
    "collection": "sq-props",
    "name": "rinse-arch",
    "hash": "79dfb02f46",
-   "kind": "infra-carwash",
+   "kind": "device-workmachine-line-carwash",
    "size": "m",
    "wdh": [
     0.825,
@@ -423898,12 +423887,12 @@
     "tba"
    ],
    "variant": "sq-carwash/brush-arch",
-   "thickRel": 0.69,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0235 wants min 0.026"
+     "text": "I01 thickRel 0.49 wants min 0.5"
     }
    ]
   },
@@ -423912,7 +423901,7 @@
    "collection": "sq-props",
    "name": "side-brushes",
    "hash": "a955e2800c",
-   "kind": "infra-carwash",
+   "kind": "device-workmachine-line-carwash",
    "size": "m",
    "wdh": [
     0.87,
@@ -423958,7 +423947,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.58
   },
   {
    "kit": "sq-casino",
@@ -424653,7 +424642,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 1.2,
+   "thickRel": 1.18,
    "lint": [
     {
      "level": "error",
@@ -424862,7 +424851,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.91
   },
   {
    "kit": "sq-fastfood",
@@ -424922,7 +424911,7 @@
    "collection": "sq-props",
    "name": "fryer-bank",
    "hash": "e6fe6195e9",
-   "kind": "sweep",
+   "kind": "device-commercialmachine",
    "size": "s",
    "wdh": [
     0.322,
@@ -424967,12 +424956,12 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 2.21,
+   "thickRel": 1.13,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0115 wants min 0.026"
+     "text": "G27 minWall 0.0115 wants min 0.012"
     }
    ]
   },
@@ -431383,7 +431372,7 @@
    "kit": "styloo-farm",
    "name": "smelter-large-anim",
    "hash": "84caaaf5ef",
-   "kind": "sweep-forge",
+   "kind": "device-workmachine-forge",
    "size": "l",
    "wdh": [
     2.678,
@@ -431455,7 +431444,7 @@
    "kit": "styloo-farm",
    "name": "smelter-large",
    "hash": "f08e89ce2c",
-   "kind": "sweep-forge",
+   "kind": "device-workmachine-forge",
    "size": "l",
    "wdh": [
     2.678,
@@ -431521,7 +431510,7 @@
    "kit": "styloo-farm",
    "name": "smelter-medium",
    "hash": "3dba525214",
-   "kind": "sweep-forge",
+   "kind": "device-workmachine-forge",
    "size": "l",
    "wdh": [
     2.101,
@@ -431564,7 +431553,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0067 wants min 0.026"
+     "text": "G27 minWall 0.0067 wants min 0.012"
     }
    ]
   },
@@ -431572,7 +431561,7 @@
    "kit": "styloo-farm",
    "name": "smelter",
    "hash": "63b51e6270",
-   "kind": "sweep-forge",
+   "kind": "device-workmachine-forge",
    "size": "l",
    "wdh": [
     1.929,
@@ -431615,7 +431604,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -448972,7 +448961,7 @@
     "metal-iron-mid",
     "mounted"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.86
   },
   {
    "kit": "taalei-kit",
@@ -449657,7 +449646,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.77,
+   "thickRel": 0.91,
    "lint": [
     {
      "level": "warning",
@@ -464631,7 +464620,7 @@
    "collection": "wizp-eastern",
    "name": "forge",
    "hash": "f0a889d454",
-   "kind": "sweep-forge",
+   "kind": "device-workmachine-forge",
    "size": "s",
    "wdh": [
     0.465,
@@ -464672,14 +464661,7 @@
     "stone-masonry-mid",
     "wizp"
    ],
-   "thickRel": 1,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0213 wants min 0.026"
-    }
-   ]
+   "thickRel": 1
   },
   {
    "kit": "wizp-asia",
