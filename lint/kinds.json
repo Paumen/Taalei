@@ -64,16 +64,6 @@
        ]
       },
       {
-       "id": "actor-held-torch",
-       "longest.min": 0.3,
-       "longest.max": 0.4,
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
        "id": "actor-held-optic",
        "longest.min": 0.1,
        "longest.max": 0.8,
@@ -667,439 +657,6 @@
   {
    "id": "resource",
    "children": [
-    {
-     "id": "resource-food",
-     "longest.min": 0.4,
-     "longest.max": 0.6,
-     "thin.min": 0.012,
-     "tpu.max": 5000,
-     "children": [
-      {
-       "id": "resource-food-grain",
-       "longest.min": 0.05,
-       "longest.max": 0.45
-      },
-      {
-       "id": "resource-food-seafood",
-       "longest.min": 0.15,
-       "longest.max": 0.6
-      },
-      {
-       "id": "resource-food-egg",
-       "longest.min": 0.05,
-       "longest.max": 0.1,
-       "thin.min": 0.005,
-       "scale": {
-        "big": {
-         "longest.min": 0.2,
-         "longest.max": 0.3
-        }
-       }
-      },
-      {
-       "id": "resource-food-meat",
-       "longest.min": 0.15,
-       "longest.max": 0.3,
-       "band": [
-        "sienna"
-       ],
-       "children": [
-        {
-         "id": "resource-food-meat-patty",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "resource-food-meat-roast",
-         "longest.min": 0.2,
-         "longest.max": 0.45
-        },
-        {
-         "id": "resource-food-meat-ham",
-         "longest.min": 0.2,
-         "longest.max": 0.3
-        },
-        {
-         "id": "resource-food-meat-steak",
-         "longest.min": 0.15,
-         "longest.max": 0.35
-        },
-        {
-         "id": "resource-food-meat-sausage",
-         "longest.min": 0.2,
-         "longest.max": 0.3,
-         "band": [
-          "sienna",
-          "camel",
-          "chestnut"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "resource-food-vegetable",
-       "longest.min": 0.05,
-       "longest.max": 0.35,
-       "scale": {
-        "big": 2.5
-       },
-       "children": [
-        {
-         "id": "resource-food-vegetable-pumpkin",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "band": [
-          "terracotta"
-         ]
-        },
-        {
-         "id": "resource-food-vegetable-tomato",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "band": [
-          "sienna"
-         ]
-        },
-        {
-         "id": "resource-food-vegetable-eggplant",
-         "longest.min": 0.25,
-         "longest.max": 0.3
-        },
-        {
-         "id": "resource-food-vegetable-leafy",
-         "longest.min": 0.15,
-         "longest.max": 0.35,
-         "thin.min": 0.005
-        },
-        {
-         "id": "resource-food-vegetable-onion",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        },
-        {
-         "id": "resource-food-vegetable-pepper",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        },
-        {
-         "id": "resource-food-vegetable-broccoli",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "resource-food-vegetable-corn",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "resource-food-vegetable-potato",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "resource-food-vegetable-root",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "children": [
-          {
-           "id": "resource-food-vegetable-root-carrot",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "band": [
-            "terracotta"
-           ],
-           "scale": {
-            "big": {
-             "longest.min": 0.3,
-             "longest.max": 0.7
-            }
-           }
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "resource-food-fish",
-       "longest.min": 0.4,
-       "longest.max": 0.6,
-       "scale": {
-        "big": {
-         "longest.min": 0.6,
-         "longest.max": 0.9
-        }
-       },
-       "children": [
-        {
-         "id": "resource-food-fish-fillet",
-         "longest.min": 0.45,
-         "longest.max": 0.7
-        }
-       ]
-      },
-      {
-       "id": "resource-food-fruit",
-       "longest.min": 0.05,
-       "longest.max": 0.15,
-       "children": [
-        {
-         "id": "resource-food-fruit-apple",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        },
-        {
-         "id": "resource-food-fruit-coconut",
-         "longest.min": 0.2,
-         "longest.max": 0.25
-        },
-        {
-         "id": "resource-food-fruit-banana",
-         "longest.min": 0.2,
-         "longest.max": 0.3
-        },
-        {
-         "id": "resource-food-fruit-grape",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "resource-food-fruit-lemon",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "band": [
-          "amber"
-         ]
-        },
-        {
-         "id": "resource-food-fruit-mango",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "resource-food-fruit-orange",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "resource-food-fruit-pineapple",
-         "longest.min": 0.25,
-         "longest.max": 0.35
-        },
-        {
-         "id": "resource-food-fruit-pear",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        },
-        {
-         "id": "resource-food-fruit-melon",
-         "longest.min": 0.2,
-         "longest.max": 0.4
-        },
-        {
-         "id": "resource-food-fruit-cherry",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "thin.min": 0.005
-        },
-        {
-         "id": "resource-food-fruit-avocado",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        }
-       ]
-      },
-      {
-       "id": "resource-food-dairy",
-       "longest.min": 0.1,
-       "longest.max": 0.2,
-       "children": [
-        {
-         "id": "resource-food-dairy-cheese",
-         "high.min": 0.05,
-         "high.max": 0.2,
-         "band": [
-          "amber",
-          "ivory"
-         ]
-        },
-        {
-         "id": "resource-food-dairy-yogurt",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        }
-       ]
-      },
-      {
-       "id": "resource-food-sweet",
-       "longest.min": 0.1,
-       "longest.max": 0.2,
-       "children": [
-        {
-         "id": "resource-food-sweet-cane",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "resource-food-sweet-chocolate",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        },
-        {
-         "id": "resource-food-sweet-icecream",
-         "longest.min": 0.15,
-         "longest.max": 0.25
-        },
-        {
-         "id": "resource-food-sweet-lollipop",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "thin.min": 0.005
-        }
-       ]
-      },
-      {
-       "id": "resource-food-meal",
-       "longest.min": 0.15,
-       "longest.max": 0.35,
-       "children": [
-        {
-         "id": "resource-food-meal-burger",
-         "longest.min": 0.2,
-         "longest.max": 0.25,
-         "bands.max": 9
-        },
-        {
-         "id": "resource-food-meal-sandwich",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "resource-food-meal-pizza",
-         "longest.min": 0.3,
-         "longest.max": 0.4
-        },
-        {
-         "id": "resource-food-meal-fries",
-         "longest.min": 0.15,
-         "longest.max": 0.35
-        },
-        {
-         "id": "resource-food-meal-soup",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "bands.max": 6
-        },
-        {
-         "id": "resource-food-meal-sushi",
-         "longest.min": 0.05,
-         "longest.max": 0.1,
-         "scale": {
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 0.9
-          }
-         }
-        }
-       ]
-      },
-      {
-       "id": "resource-food-baked",
-       "children": [
-        {
-         "id": "resource-food-baked-pie",
-         "high.min": 0.05,
-         "high.max": 0.1
-        },
-        {
-         "id": "resource-food-baked-cake",
-         "high.min": 0.1,
-         "high.max": 0.25
-        },
-        {
-         "id": "resource-food-baked-bread",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "band": [
-          "camel",
-          "chestnut"
-         ],
-         "scale": {
-          "small": 0.5
-         },
-         "children": [
-          {
-           "id": "resource-food-baked-bread-baguette",
-           "longest.min": 0.35,
-           "longest.max": 0.4
-          },
-          {
-           "id": "resource-food-baked-bread-bun",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "band": [
-            "tan",
-            "camel"
-           ]
-          }
-         ]
-        },
-        {
-         "id": "resource-food-baked-pastry",
-         "longest.min": 0.05,
-         "longest.max": 0.2,
-         "bands.max": 6,
-         "children": [
-          {
-           "id": "resource-food-baked-pastry-donut",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "band": [
-            "tan",
-            "camel"
-           ]
-          },
-          {
-           "id": "resource-food-baked-pastry-waffle",
-           "longest.min": 0.15,
-           "longest.max": 0.2
-          },
-          {
-           "id": "resource-food-baked-pastry-croissant",
-           "longest.min": 0.2,
-           "longest.max": 0.25
-          },
-          {
-           "id": "resource-food-baked-pastry-cupcake",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "band": [
-            "tan",
-            "camel"
-           ]
-          },
-          {
-           "id": "resource-food-baked-pastry-pancake",
-           "longest.min": 0.3,
-           "longest.max": 0.35
-          },
-          {
-           "id": "resource-food-baked-pastry-cookie",
-           "longest.min": 0.1,
-           "longest.max": 0.15,
-           "children": [
-            {
-             "id": "resource-food-baked-pastry-cookie-gingerbread",
-             "longest.min": 0.2,
-             "longest.max": 0.25
-            }
-           ]
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
     {
      "id": "resource-currency",
      "longest.min": 0.05,
@@ -2338,49 +1895,6 @@
      "thin.min": 0.005
     },
     {
-     "id": "decor-light",
-     "longest.min": 0.3,
-     "longest.max": 1.2,
-     "tpu.max": 5000,
-     "thin.min": 0.012,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "children": [
-      {
-       "id": "decor-light-candle",
-       "high.min": 0.1,
-       "high.max": 0.35,
-       "scale": {
-        "big": 2
-       },
-       "tpu.max": 5000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "decor-light-brazier",
-       "longest.min": 0.3,
-       "longest.max": 0.7
-      },
-      {
-       "id": "decor-light-lantern",
-       "longest.min": 0.25,
-       "longest.max": 0.5,
-       "thin.min": 0.005,
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "decor-light-spot"
-      }
-     ]
-    },
-    {
      "id": "decor-scale",
      "longest.min": 0.3,
      "longest.max": 0.45,
@@ -2528,6 +2042,9 @@
      ],
      "thin.min": 0.012,
      "tpu.max": 10000
+    },
+    {
+     "id": "decor-lattice"
     }
    ]
   },
@@ -2785,54 +2302,6 @@
        ]
       },
       {
-       "id": "infra-marker-light",
-       "longest.min": 0.6,
-       "longest.max": 1,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-iron-mid",
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "infra-marker-light-street",
-         "longest.min": 0.8,
-         "longest.max": 1.6
-        },
-        {
-         "id": "infra-marker-light-traffic",
-         "longest.min": 0.9,
-         "longest.max": 1.6,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-mid",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "band": [
-          [
-           "sienna"
-          ],
-          [
-           "amber"
-          ],
-          [
-           "hunter",
-           "slate"
-          ]
-         ]
-        },
-        {
-         "id": "infra-marker-light-lantern",
-         "longest.min": 0.5,
-         "longest.max": 0.8
-        }
-       ]
-      },
-      {
        "id": "infra-marker-sign",
        "longest.min": 0.45,
        "longest.max": 1.2,
@@ -2884,6 +2353,31 @@
       },
       {
        "id": "infra-marker-course"
+      },
+      {
+       "id": "infra-marker-traffic",
+       "longest.min": 0.9,
+       "longest.max": 1.6,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "band": [
+        [
+         "sienna"
+        ],
+        [
+         "amber"
+        ],
+        [
+         "hunter",
+         "slate"
+        ]
+       ],
+       "thin.min": 0.005,
+       "tpu.max": 5000
       }
      ]
     },
@@ -3840,9 +3334,6 @@
      "id": "sweep-kiosk"
     },
     {
-     "id": "sweep-worklight"
-    },
-    {
      "id": "sweep-attachment"
     },
     {
@@ -3927,6 +3418,9 @@
     },
     {
      "id": "sweep-machine"
+    },
+    {
+     "id": "sweep-sewingmachine"
     }
    ]
   },
@@ -4493,63 +3987,6 @@
          ]
         }
        ]
-      },
-      {
-       "id": "building-loose-lamp",
-       "children": [
-        {
-         "id": "building-loose-lamp-table",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "thin.min": 0.005,
-         "tpu.max": 5000,
-         "band.ceramic": [
-          "ivory"
-         ]
-        },
-        {
-         "id": "building-loose-lamp-floor",
-         "longest.min": 0.6,
-         "longest.max": 0.8,
-         "thin.min": 0.005,
-         "tpu.max": 5000,
-         "band.ceramic": [
-          "ivory"
-         ]
-        },
-        {
-         "id": "building-loose-lamp-ceiling",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "thin.min": 0.005,
-         "tpu.max": 5000,
-         "band.ceramic": [
-          "ivory"
-         ],
-         "children": [
-          {
-           "id": "building-loose-lamp-ceiling-fan",
-           "longest.min": 0.45,
-           "longest.max": 0.8
-          },
-          {
-           "id": "building-loose-lamp-ceiling-chandelier",
-           "longest.min": 0.3,
-           "longest.max": 0.5
-          }
-         ]
-        },
-        {
-         "id": "building-loose-lamp-wall",
-         "longest.min": 0.25,
-         "longest.max": 0.5,
-         "thin.min": 0.005,
-         "tpu.max": 5000,
-         "band.ceramic": [
-          "ivory"
-         ]
-        }
-       ]
       }
      ]
     },
@@ -4941,6 +4378,574 @@
        "band": [
         "nickel",
         "slate"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "thin.min": 0.012,
+   "children": [
+    {
+     "id": "light-brazier",
+     "longest.min": 0.3,
+     "longest.max": 0.7,
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "light-candle",
+     "high.min": 0.1,
+     "high.max": 0.35,
+     "scale": {
+      "big": 2
+     },
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "light-lantern",
+     "longest.min": 0.25,
+     "longest.max": 0.5,
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "light-spot",
+     "longest.min": 0.3,
+     "longest.max": 1.2,
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "light-ceiling",
+     "longest.min": 0.2,
+     "longest.max": 0.4,
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "children": [
+      {
+       "id": "light-ceiling-chandelier",
+       "longest.min": 0.3,
+       "longest.max": 0.5
+      }
+     ]
+    },
+    {
+     "id": "light-wall",
+     "longest.min": 0.25,
+     "longest.max": 0.5,
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "light-floor",
+     "longest.min": 0.6,
+     "longest.max": 0.8,
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "light-table",
+     "longest.min": 0.2,
+     "longest.max": 0.35,
+     "thin.min": 0.005,
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "light-street",
+     "longest.min": 0.8,
+     "longest.max": 1.6,
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-iron-mid",
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000
+    },
+    {
+     "id": "light-work"
+    },
+    {
+     "id": "light-torch",
+     "longest.min": 0.3,
+     "longest.max": 0.4,
+     "tpu.max": 5000,
+     "thin.min": 0.012,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "light-stonelantern",
+     "longest.min": 0.5,
+     "longest.max": 0.8,
+     "mat.metal": [
+      "metal-iron-mid",
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "thin.min": 0.005,
+     "tpu.max": 5000
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "longest.min": 0.4,
+   "longest.max": 0.6,
+   "thin.min": 0.012,
+   "tpu.max": 5000,
+   "children": [
+    {
+     "id": "food-grain",
+     "longest.min": 0.05,
+     "longest.max": 0.45
+    },
+    {
+     "id": "food-seafood",
+     "longest.min": 0.15,
+     "longest.max": 0.6
+    },
+    {
+     "id": "food-egg",
+     "longest.min": 0.05,
+     "longest.max": 0.1,
+     "thin.min": 0.005,
+     "scale": {
+      "big": {
+       "longest.min": 0.2,
+       "longest.max": 0.3
+      }
+     }
+    },
+    {
+     "id": "food-meat",
+     "longest.min": 0.15,
+     "longest.max": 0.3,
+     "band": [
+      "sienna"
+     ],
+     "children": [
+      {
+       "id": "food-meat-patty",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      },
+      {
+       "id": "food-meat-roast",
+       "longest.min": 0.2,
+       "longest.max": 0.45
+      },
+      {
+       "id": "food-meat-ham",
+       "longest.min": 0.2,
+       "longest.max": 0.3
+      },
+      {
+       "id": "food-meat-steak",
+       "longest.min": 0.15,
+       "longest.max": 0.35
+      },
+      {
+       "id": "food-meat-sausage",
+       "longest.min": 0.2,
+       "longest.max": 0.3,
+       "band": [
+        "sienna",
+        "camel",
+        "chestnut"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "food-vegetable",
+     "longest.min": 0.05,
+     "longest.max": 0.35,
+     "scale": {
+      "big": 2.5
+     },
+     "children": [
+      {
+       "id": "food-vegetable-pumpkin",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "band": [
+        "terracotta"
+       ]
+      },
+      {
+       "id": "food-vegetable-tomato",
+       "longest.min": 0.1,
+       "longest.max": 0.15,
+       "band": [
+        "sienna"
+       ]
+      },
+      {
+       "id": "food-vegetable-eggplant",
+       "longest.min": 0.25,
+       "longest.max": 0.3
+      },
+      {
+       "id": "food-vegetable-leafy",
+       "longest.min": 0.15,
+       "longest.max": 0.35,
+       "thin.min": 0.005
+      },
+      {
+       "id": "food-vegetable-onion",
+       "longest.min": 0.1,
+       "longest.max": 0.15
+      },
+      {
+       "id": "food-vegetable-pepper",
+       "longest.min": 0.1,
+       "longest.max": 0.15
+      },
+      {
+       "id": "food-vegetable-broccoli",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      },
+      {
+       "id": "food-vegetable-corn",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      },
+      {
+       "id": "food-vegetable-potato",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      },
+      {
+       "id": "food-vegetable-root",
+       "longest.min": 0.15,
+       "longest.max": 0.3,
+       "children": [
+        {
+         "id": "food-vegetable-root-carrot",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "band": [
+          "terracotta"
+         ],
+         "scale": {
+          "big": {
+           "longest.min": 0.3,
+           "longest.max": 0.7
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "food-fish",
+     "longest.min": 0.4,
+     "longest.max": 0.6,
+     "scale": {
+      "big": {
+       "longest.min": 0.6,
+       "longest.max": 0.9
+      }
+     },
+     "children": [
+      {
+       "id": "food-fish-fillet",
+       "longest.min": 0.45,
+       "longest.max": 0.7
+      }
+     ]
+    },
+    {
+     "id": "food-fruit",
+     "longest.min": 0.05,
+     "longest.max": 0.15,
+     "children": [
+      {
+       "id": "food-fruit-apple",
+       "longest.min": 0.1,
+       "longest.max": 0.15
+      },
+      {
+       "id": "food-fruit-coconut",
+       "longest.min": 0.2,
+       "longest.max": 0.25
+      },
+      {
+       "id": "food-fruit-banana",
+       "longest.min": 0.2,
+       "longest.max": 0.3
+      },
+      {
+       "id": "food-fruit-grape",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      },
+      {
+       "id": "food-fruit-lemon",
+       "longest.min": 0.1,
+       "longest.max": 0.15,
+       "band": [
+        "amber"
+       ]
+      },
+      {
+       "id": "food-fruit-mango",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      },
+      {
+       "id": "food-fruit-orange",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      },
+      {
+       "id": "food-fruit-pineapple",
+       "longest.min": 0.25,
+       "longest.max": 0.35
+      },
+      {
+       "id": "food-fruit-pear",
+       "longest.min": 0.1,
+       "longest.max": 0.15
+      },
+      {
+       "id": "food-fruit-melon",
+       "longest.min": 0.2,
+       "longest.max": 0.4
+      },
+      {
+       "id": "food-fruit-cherry",
+       "longest.min": 0.1,
+       "longest.max": 0.15,
+       "thin.min": 0.005
+      },
+      {
+       "id": "food-fruit-avocado",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      }
+     ]
+    },
+    {
+     "id": "food-dairy",
+     "longest.min": 0.1,
+     "longest.max": 0.2,
+     "children": [
+      {
+       "id": "food-dairy-cheese",
+       "high.min": 0.05,
+       "high.max": 0.2,
+       "band": [
+        "amber",
+        "ivory"
+       ]
+      },
+      {
+       "id": "food-dairy-yogurt",
+       "longest.min": 0.1,
+       "longest.max": 0.15
+      }
+     ]
+    },
+    {
+     "id": "food-sweet",
+     "longest.min": 0.1,
+     "longest.max": 0.2,
+     "children": [
+      {
+       "id": "food-sweet-cane",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      },
+      {
+       "id": "food-sweet-chocolate",
+       "longest.min": 0.1,
+       "longest.max": 0.15
+      },
+      {
+       "id": "food-sweet-icecream",
+       "longest.min": 0.15,
+       "longest.max": 0.25
+      },
+      {
+       "id": "food-sweet-lollipop",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "thin.min": 0.005
+      }
+     ]
+    },
+    {
+     "id": "food-meal",
+     "longest.min": 0.15,
+     "longest.max": 0.35,
+     "children": [
+      {
+       "id": "food-meal-burger",
+       "longest.min": 0.2,
+       "longest.max": 0.25,
+       "bands.max": 9
+      },
+      {
+       "id": "food-meal-sandwich",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      },
+      {
+       "id": "food-meal-pizza",
+       "longest.min": 0.3,
+       "longest.max": 0.4
+      },
+      {
+       "id": "food-meal-fries",
+       "longest.min": 0.15,
+       "longest.max": 0.35
+      },
+      {
+       "id": "food-meal-soup",
+       "longest.min": 0.15,
+       "longest.max": 0.3,
+       "bands.max": 6
+      },
+      {
+       "id": "food-meal-sushi",
+       "longest.min": 0.05,
+       "longest.max": 0.1,
+       "scale": {
+        "big": {
+         "longest.min": 0.6,
+         "longest.max": 0.9
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "food-baked",
+     "children": [
+      {
+       "id": "food-baked-pie",
+       "high.min": 0.05,
+       "high.max": 0.1
+      },
+      {
+       "id": "food-baked-cake",
+       "high.min": 0.1,
+       "high.max": 0.25
+      },
+      {
+       "id": "food-baked-bread",
+       "longest.min": 0.2,
+       "longest.max": 0.35,
+       "band": [
+        "camel",
+        "chestnut"
+       ],
+       "scale": {
+        "small": 0.5
+       },
+       "children": [
+        {
+         "id": "food-baked-bread-baguette",
+         "longest.min": 0.35,
+         "longest.max": 0.4
+        },
+        {
+         "id": "food-baked-bread-bun",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "band": [
+          "tan",
+          "camel"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "food-baked-pastry",
+       "longest.min": 0.05,
+       "longest.max": 0.2,
+       "bands.max": 6,
+       "children": [
+        {
+         "id": "food-baked-pastry-donut",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "band": [
+          "tan",
+          "camel"
+         ]
+        },
+        {
+         "id": "food-baked-pastry-waffle",
+         "longest.min": 0.15,
+         "longest.max": 0.2
+        },
+        {
+         "id": "food-baked-pastry-croissant",
+         "longest.min": 0.2,
+         "longest.max": 0.25
+        },
+        {
+         "id": "food-baked-pastry-cupcake",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "band": [
+          "tan",
+          "camel"
+         ]
+        },
+        {
+         "id": "food-baked-pastry-pancake",
+         "longest.min": 0.3,
+         "longest.max": 0.35
+        },
+        {
+         "id": "food-baked-pastry-cookie",
+         "longest.min": 0.1,
+         "longest.max": 0.15,
+         "children": [
+          {
+           "id": "food-baked-pastry-cookie-gingerbread",
+           "longest.min": 0.2,
+           "longest.max": 0.25
+          }
+         ]
+        }
        ]
       }
      ]

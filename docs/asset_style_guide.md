@@ -299,10 +299,10 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
-| `B32` | `kind:resource-food` fish | model | is | `nickel`, `basalt`, `slate`, `azure`, `amber` |
-| `B35` | `kind:resource-food-vegetable & !carrot & !pumpkin` | model | is | `moss` |
-| `B37` | `kind:resource-food-grain & !wheat & !straw \| kind:resource-food-baked` | model | is | `tan`, `camel`, `chestnut` |
-| `B38` | `kind:resource-food-grain` wheat, straw | model | is | `tan` |
+| `B32` | `kind:food` fish | model | is | `nickel`, `basalt`, `slate`, `azure`, `amber` |
+| `B35` | `kind:food-vegetable & !carrot & !pumpkin` | model | is | `moss` |
+| `B37` | `kind:food-grain & !wheat & !straw \| kind:food-baked` | model | is | `tan`, `camel`, `chestnut` |
+| `B38` | `kind:food-grain` wheat, straw | model | is | `tan` |
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
 | `B40` | `kind:actor-held-weapon \| kind:actor-held-craft \| kind:actor-held-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |

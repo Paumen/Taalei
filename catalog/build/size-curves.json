@@ -718,6 +718,17 @@
    "shaky": false
   },
   {
+   "kit": "household",
+   "n": 45,
+   "slope": -0.363,
+   "scatter": 0.171,
+   "range": [
+    -0.374,
+    -0.346
+   ],
+   "shaky": false
+  },
+  {
    "kit": "rgp-props",
    "n": 14,
    "slope": -0.363,
@@ -740,17 +751,6 @@
    "shaky": true
   },
   {
-   "kit": "household",
-   "n": 46,
-   "slope": -0.359,
-   "scatter": 0.172,
-   "range": [
-    -0.374,
-    -0.343
-   ],
-   "shaky": false
-  },
-  {
    "kit": "food-pack-2",
    "n": 45,
    "slope": -0.356,
@@ -758,17 +758,6 @@
    "range": [
     -0.374,
     -0.337
-   ],
-   "shaky": false
-  },
-  {
-   "kit": "fs-buildings",
-   "n": 37,
-   "slope": -0.354,
-   "scatter": 0.226,
-   "range": [
-    -0.381,
-    -0.299
    ],
    "shaky": false
   },
@@ -799,6 +788,17 @@
    "range": [
     -0.377,
     -0.315
+   ],
+   "shaky": false
+  },
+  {
+   "kit": "fs-buildings",
+   "n": 36,
+   "slope": -0.345,
+   "scatter": 0.224,
+   "range": [
+    -0.375,
+    -0.291
    ],
    "shaky": false
   },
@@ -936,12 +936,23 @@
   },
   {
    "kit": "lpa-home",
-   "n": 47,
+   "n": 46,
    "slope": -0.303,
-   "scatter": 0.183,
+   "scatter": 0.177,
    "range": [
     -0.317,
     -0.284
+   ],
+   "shaky": false
+  },
+  {
+   "kit": "ken-furniture",
+   "n": 46,
+   "slope": -0.299,
+   "scatter": 0.163,
+   "range": [
+    -0.315,
+    -0.287
    ],
    "shaky": false
   },
@@ -964,17 +975,6 @@
    "range": [
     -0.322,
     -0.275
-   ],
-   "shaky": false
-  },
-  {
-   "kit": "ken-furniture",
-   "n": 47,
-   "slope": -0.297,
-   "scatter": 0.164,
-   "range": [
-    -0.315,
-    -0.285
    ],
    "shaky": false
   },
@@ -1293,11 +1293,6 @@
   {
    "kind": "actor-held-shield",
    "real": 0.7,
-   "curve": true
-  },
-  {
-   "kind": "actor-held-torch",
-   "real": 0.6,
    "curve": true
   },
   {
@@ -1877,41 +1872,6 @@
    "kind": "building-loose-curtain",
    "real": 1.2,
    "curve": true
-  },
-  {
-   "kind": "building-loose-lamp",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "building-loose-lamp-ceiling",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "building-loose-lamp-ceiling-chandelier",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "building-loose-lamp-ceiling-fan",
-   "real": 0.9,
-   "curve": true
-  },
-  {
-   "kind": "building-loose-lamp-floor",
-   "real": 1.5,
-   "curve": true
-  },
-  {
-   "kind": "building-loose-lamp-table",
-   "real": 0.45,
-   "curve": true
-  },
-  {
-   "kind": "building-loose-lamp-wall",
-   "curve": false,
-   "reason": "no real size"
   },
   {
    "kind": "building-loose-laundry",
@@ -2636,31 +2596,6 @@
    "curve": true
   },
   {
-   "kind": "decor-light",
-   "curve": false,
-   "reason": "too broad"
-  },
-  {
-   "kind": "decor-light-brazier",
-   "real": 0.7,
-   "curve": true
-  },
-  {
-   "kind": "decor-light-candle",
-   "real": 0.2,
-   "curve": true
-  },
-  {
-   "kind": "decor-light-lantern",
-   "real": 0.3,
-   "curve": true
-  },
-  {
-   "kind": "decor-light-spot",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
    "kind": "decor-mount",
    "real": 0.6,
    "curve": true
@@ -2998,6 +2933,336 @@
    "curve": true
   },
   {
+   "kind": "food",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "food-baked",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "food-baked-bread",
+   "real": 0.3,
+   "curve": true
+  },
+  {
+   "kind": "food-baked-bread-baguette",
+   "real": 0.6,
+   "curve": true
+  },
+  {
+   "kind": "food-baked-bread-bun",
+   "real": 0.1,
+   "curve": true
+  },
+  {
+   "kind": "food-baked-cake",
+   "real": 0.25,
+   "curve": true
+  },
+  {
+   "kind": "food-baked-pastry",
+   "real": 0.25,
+   "curve": true
+  },
+  {
+   "kind": "food-baked-pastry-cookie",
+   "real": 0.08,
+   "curve": true
+  },
+  {
+   "kind": "food-baked-pastry-cookie-gingerbread",
+   "real": 0.12,
+   "curve": true
+  },
+  {
+   "kind": "food-baked-pastry-croissant",
+   "real": 0.15,
+   "curve": true
+  },
+  {
+   "kind": "food-baked-pastry-cupcake",
+   "real": 0.07,
+   "curve": true
+  },
+  {
+   "kind": "food-baked-pastry-donut",
+   "real": 0.1,
+   "curve": true
+  },
+  {
+   "kind": "food-baked-pastry-pancake",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-baked-pastry-waffle",
+   "real": 0.15,
+   "curve": true
+  },
+  {
+   "kind": "food-baked-pie",
+   "real": 0.25,
+   "curve": true
+  },
+  {
+   "kind": "food-dairy",
+   "real": 0.1,
+   "curve": true
+  },
+  {
+   "kind": "food-dairy-cheese",
+   "real": 0.25,
+   "curve": true
+  },
+  {
+   "kind": "food-dairy-yogurt",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-egg",
+   "real": 0.06,
+   "curve": true
+  },
+  {
+   "kind": "food-fish",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "food-fish-fillet",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-fruit",
+   "real": 0.1,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-apple",
+   "real": 0.08,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-avocado",
+   "real": 0.12,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-banana",
+   "real": 0.2,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-cherry",
+   "real": 0.06,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-coconut",
+   "real": 0.15,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-grape",
+   "real": 0.15,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-lemon",
+   "real": 0.08,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-mango",
+   "real": 0.12,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-melon",
+   "real": 0.3,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-orange",
+   "real": 0.08,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-pear",
+   "real": 0.1,
+   "curve": true
+  },
+  {
+   "kind": "food-fruit-pineapple",
+   "real": 0.3,
+   "curve": true
+  },
+  {
+   "kind": "food-grain",
+   "curve": false,
+   "reason": "dropped"
+  },
+  {
+   "kind": "food-meal",
+   "real": 0.25,
+   "curve": true
+  },
+  {
+   "kind": "food-meal-burger",
+   "real": 0.12,
+   "curve": true
+  },
+  {
+   "kind": "food-meal-fries",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-meal-pizza",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-meal-sandwich",
+   "real": 0.15,
+   "curve": true
+  },
+  {
+   "kind": "food-meal-soup",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-meal-sushi",
+   "real": 0.06,
+   "curve": true
+  },
+  {
+   "kind": "food-meat",
+   "real": 0.3,
+   "curve": true
+  },
+  {
+   "kind": "food-meat-ham",
+   "real": 0.2,
+   "curve": true
+  },
+  {
+   "kind": "food-meat-patty",
+   "real": 0.1,
+   "curve": true
+  },
+  {
+   "kind": "food-meat-roast",
+   "real": 0.35,
+   "curve": true
+  },
+  {
+   "kind": "food-meat-sausage",
+   "real": 0.18,
+   "curve": true
+  },
+  {
+   "kind": "food-meat-steak",
+   "real": 0.2,
+   "curve": true
+  },
+  {
+   "kind": "food-seafood",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "food-sweet",
+   "real": 0.12,
+   "curve": true
+  },
+  {
+   "kind": "food-sweet-cane",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-sweet-chocolate",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-sweet-icecream",
+   "real": 0.12,
+   "curve": true
+  },
+  {
+   "kind": "food-sweet-lollipop",
+   "real": 0.15,
+   "curve": true
+  },
+  {
+   "kind": "food-vegetable",
+   "curve": false,
+   "reason": "dropped"
+  },
+  {
+   "kind": "food-vegetable-broccoli",
+   "real": 0.18,
+   "curve": true
+  },
+  {
+   "kind": "food-vegetable-corn",
+   "real": 0.25,
+   "curve": true
+  },
+  {
+   "kind": "food-vegetable-eggplant",
+   "real": 0.2,
+   "curve": true
+  },
+  {
+   "kind": "food-vegetable-leafy",
+   "real": 0.25,
+   "curve": true
+  },
+  {
+   "kind": "food-vegetable-onion",
+   "real": 0.08,
+   "curve": true
+  },
+  {
+   "kind": "food-vegetable-pepper",
+   "real": 0.12,
+   "curve": true
+  },
+  {
+   "kind": "food-vegetable-potato",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-vegetable-pumpkin",
+   "real": 0.3,
+   "curve": true
+  },
+  {
+   "kind": "food-vegetable-root",
+   "real": 0.15,
+   "curve": true
+  },
+  {
+   "kind": "food-vegetable-root-carrot",
+   "real": 0.2,
+   "curve": true
+  },
+  {
+   "kind": "food-vegetable-tomato",
+   "real": 0.08,
+   "curve": true
+  },
+  {
    "kind": "infra",
    "curve": false,
    "reason": "too broad"
@@ -3200,27 +3465,6 @@
    "curve": true
   },
   {
-   "kind": "infra-marker-light",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "infra-marker-light-lantern",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "infra-marker-light-street",
-   "real": 4.5,
-   "curve": true
-  },
-  {
-   "kind": "infra-marker-light-traffic",
-   "real": 3.5,
-   "high": true,
-   "curve": true
-  },
-  {
    "kind": "infra-marker-mailbox",
    "real": 1.2,
    "high": true,
@@ -3269,6 +3513,12 @@
   {
    "kind": "infra-marker-sign-road",
    "real": 2.5,
+   "high": true,
+   "curve": true
+  },
+  {
+   "kind": "infra-marker-traffic",
+   "real": 3.5,
    "high": true,
    "curve": true
   },
@@ -3363,6 +3613,76 @@
    "curve": true
   },
   {
+   "kind": "light",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "light-brazier",
+   "real": 0.7,
+   "curve": true
+  },
+  {
+   "kind": "light-candle",
+   "real": 0.2,
+   "curve": true
+  },
+  {
+   "kind": "light-ceiling",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "light-ceiling-chandelier",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "light-floor",
+   "real": 1.5,
+   "curve": true
+  },
+  {
+   "kind": "light-lantern",
+   "real": 0.3,
+   "curve": true
+  },
+  {
+   "kind": "light-spot",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "light-stonelantern",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "light-street",
+   "real": 4.5,
+   "curve": true
+  },
+  {
+   "kind": "light-table",
+   "real": 0.45,
+   "curve": true
+  },
+  {
+   "kind": "light-torch",
+   "real": 0.6,
+   "curve": true
+  },
+  {
+   "kind": "light-wall",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "light-work",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
    "kind": "resource",
    "curve": false,
    "reason": "too broad"
@@ -3406,336 +3726,6 @@
    "kind": "resource-currency-coin",
    "curve": false,
    "reason": "no real size"
-  },
-  {
-   "kind": "resource-food",
-   "curve": false,
-   "reason": "too broad"
-  },
-  {
-   "kind": "resource-food-baked",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-baked-bread",
-   "real": 0.3,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-baked-bread-baguette",
-   "real": 0.6,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-baked-bread-bun",
-   "real": 0.1,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-baked-cake",
-   "real": 0.25,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-baked-pastry",
-   "real": 0.25,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-baked-pastry-cookie",
-   "real": 0.08,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-baked-pastry-cookie-gingerbread",
-   "real": 0.12,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-baked-pastry-croissant",
-   "real": 0.15,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-baked-pastry-cupcake",
-   "real": 0.07,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-baked-pastry-donut",
-   "real": 0.1,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-baked-pastry-pancake",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-baked-pastry-waffle",
-   "real": 0.15,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-baked-pie",
-   "real": 0.25,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-dairy",
-   "real": 0.1,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-dairy-cheese",
-   "real": 0.25,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-dairy-yogurt",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-egg",
-   "real": 0.06,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fish",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-fish-fillet",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-fruit",
-   "real": 0.1,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-apple",
-   "real": 0.08,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-avocado",
-   "real": 0.12,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-banana",
-   "real": 0.2,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-cherry",
-   "real": 0.06,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-coconut",
-   "real": 0.15,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-grape",
-   "real": 0.15,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-lemon",
-   "real": 0.08,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-mango",
-   "real": 0.12,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-melon",
-   "real": 0.3,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-orange",
-   "real": 0.08,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-pear",
-   "real": 0.1,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-fruit-pineapple",
-   "real": 0.3,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-grain",
-   "curve": false,
-   "reason": "dropped"
-  },
-  {
-   "kind": "resource-food-meal",
-   "real": 0.25,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-meal-burger",
-   "real": 0.12,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-meal-fries",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-meal-pizza",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-meal-sandwich",
-   "real": 0.15,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-meal-soup",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-meal-sushi",
-   "real": 0.06,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-meat",
-   "real": 0.3,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-meat-ham",
-   "real": 0.2,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-meat-patty",
-   "real": 0.1,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-meat-roast",
-   "real": 0.35,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-meat-sausage",
-   "real": 0.18,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-meat-steak",
-   "real": 0.2,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-seafood",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-sweet",
-   "real": 0.12,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-sweet-cane",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-sweet-chocolate",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-sweet-icecream",
-   "real": 0.12,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-sweet-lollipop",
-   "real": 0.15,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-vegetable",
-   "curve": false,
-   "reason": "dropped"
-  },
-  {
-   "kind": "resource-food-vegetable-broccoli",
-   "real": 0.18,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-vegetable-corn",
-   "real": 0.25,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-vegetable-eggplant",
-   "real": 0.2,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-vegetable-leafy",
-   "real": 0.25,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-vegetable-onion",
-   "real": 0.08,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-vegetable-pepper",
-   "real": 0.12,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-vegetable-potato",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "resource-food-vegetable-pumpkin",
-   "real": 0.3,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-vegetable-root",
-   "real": 0.15,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-vegetable-root-carrot",
-   "real": 0.2,
-   "curve": true
-  },
-  {
-   "kind": "resource-food-vegetable-tomato",
-   "real": 0.08,
-   "curve": true
   },
   {
    "kind": "resource-knowledge",
@@ -4280,11 +4270,6 @@
    "real": 0.9,
    "high": true,
    "curve": true
-  },
-  {
-   "kind": "sweep-worklight",
-   "curve": false,
-   "reason": "too broad"
   },
   {
    "kind": "sym",

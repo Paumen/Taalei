@@ -8,7 +8,7 @@ const SHORT_NAME = {
   'actor-worn-apparel-jewellery': 'Jewel',
   'actor-held-weapon-melee-warhammer': 'Warhmr',
   'actor-held-weapon-ranged-crossbow': 'Crossbw',
-  'resource-food-vegetable': 'Veget',
+  'food-vegetable': 'Veget',
   'resource-material-raw': 'Raw',
   'vehicle': 'Vehicle',
   'vehicle-water': 'Water',

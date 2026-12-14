@@ -38,8 +38,8 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'container-block', 'container-pan', 'container-cookpot', 'building-part-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'building-loose-seating-bench', 'decor-light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'building-loose-lamp-wall', 'building-loose-lamp-ceiling', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'resource-food',
-      'resource', 'sym', 'sweep-instrument', 'actor-held-utensil'],
+    branches: ['container-plate', 'container-bowl', 'container-condiment', 'container-serving', 'container-drinkware', 'container-kettle', 'container-board', 'container-block', 'container-pan', 'container-cookpot', 'building-part-fireplace', 'building-fixed-sink', 'building-fixed-towelroll', 'building-loose-seating-bench', 'light-lantern', 'building-loose', 'building-fixed-counter', 'building-fixed-towelrail', 'light-wall', 'light-ceiling', 'building-fixed-cabinet', 'building-fixed-toilet', 'building-fixed-bath', 'building-loose-mirror', 'building-fixed-shower', 'building-fixed-towelrail', 'decor', 'food',
+      'resource', 'sym', 'sweep-instrument', 'actor-held-utensil', 'light'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
   { id: 'vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['vehicle'] },
@@ -48,9 +48,9 @@ const SCALE_TABS = [
     branches: ['actor', 'sweep-target', 'sweep-siege', 'sweep-forge',
       'decor-scale', 'actor-held-optic', 'resource-material-part', 'resource-material-stock-beam', 'resource-material-stock-bar', 'resource-material-stock-rope', 'resource-material-stock-cloth',
       'resource-currency', 'resource-knowledge', 'resource-consumable', 'sweep',
-      'infra-trap'],
+      'infra-trap', 'light-torch', 'light-work'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building-finished', 'infra', 'infra-road', 'infra-path', 'infra-track', 'infra-bridge', 'resource-material-stock-pipe', 'infra-playground', 'infra-skatepark', 'building-fixed-heating', 'building-fixed-stove', 'building-fixed', 'building-fixed-solar', 'building-fixed-antenna', 'building-fixed-oven', 'building-fixed-extractor', 'building-loose-laundry', 'building-fixed-fridge', 'building-fixed-microwave',
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building-finished', 'infra', 'light-street', 'light-stonelantern', 'infra-road', 'infra-path', 'infra-track', 'infra-bridge', 'resource-material-stock-pipe', 'infra-playground', 'infra-skatepark', 'building-fixed-heating', 'building-fixed-stove', 'building-fixed', 'building-fixed-solar', 'building-fixed-antenna', 'building-fixed-oven', 'building-fixed-extractor', 'building-loose-laundry', 'building-fixed-fridge', 'building-fixed-microwave',
     'infra-marker-sign', 'decor-banner', 'decor-plinth', 'decor-totem', 'decor-altar', 'decor-grave', 'decor-fountain', 'building-part-fireplace'] },
   { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['building-part-chimney', 'building-part-window', 'building-part-pillar', 'infra-tunnel', 'infra-puzzle', 'infra-ramp', 'building-fixed-door', 'infra-barrier-gate', 'building-part-floor', 'building-part-roof', 'building-part-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'building-part-doorway', 'building-part-stairs', 'infra-ladder', 'infra-platform'] },
   { id: 'env-living-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['env-living-flora', 'env-living-fungi'] },
@@ -76,7 +76,7 @@ export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
 const SHORT_RULER = new Set(['env-terrain-rock-pebble', 'env-terrain-remains-deadwood-branch',
   'env-living-flora-plant-flower', 'env-living-flora-plant-grass', 'env-living-fungi', 'container-bottle',
-  'container-chest', 'container-bucket', 'resource-food',
+  'container-chest', 'container-bucket', 'food',
   'resource-material-raw', 'actor-held-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
 const SHORT_RULER_BRANCHES = ['resource-currency', 'resource-knowledge-scroll', 'sweep-key', 'resource-knowledge-book', 'actor-held-utensil'];
