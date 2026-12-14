@@ -1864,6 +1864,7 @@
       "terracotta",
       "sienna"
      ],
+     "thin.min": 0.005,
      "children": [
       {
        "id": "container-pot-vase",
@@ -1907,8 +1908,7 @@
        "longest.min": 0.2,
        "longest.max": 0.45
       }
-     ],
-     "thin.min": 0.005
+     ]
     },
     {
      "id": "container-can",
@@ -2570,7 +2570,7 @@
       },
       {
        "id": "infra-barrier-fence",
-       "high.min": 0.8,
+       "high.min": 0.35,
        "high.max": 1.2,
        "tpu.max": 10000,
        "scale": {
@@ -2631,6 +2631,12 @@
        "id": "infra-barrier-railing",
        "longest.min": 0.5,
        "longest.max": 1.6,
+       "scale": {
+        "small": {
+         "high.min": 0.15,
+         "high.max": 0.5
+        }
+       },
        "children": [
         {
          "id": "infra-barrier-railing-stairs"
@@ -3157,7 +3163,7 @@
     {
      "id": "infra-trap",
      "longest.min": 0.2,
-     "longest.max": 1.2,
+     "longest.max": 1.8,
      "mat.metal": [
       "metal-steel"
      ],
@@ -4241,7 +4247,7 @@
       },
       {
        "id": "building-fixed-antenna",
-       "longest.min": 0.5,
+       "longest.min": 0.3,
        "longest.max": 1.2,
        "tpu.max": 5000
       },

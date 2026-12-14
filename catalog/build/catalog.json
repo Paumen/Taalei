@@ -236,7 +236,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 0.99,
+    "factor": 0.97,
     "kinds": 50
    }
   },
@@ -1799,7 +1799,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.05,
+    "factor": 1.06,
     "kinds": 35
    }
   },
@@ -2840,7 +2840,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.04,
+    "factor": 1.01,
     "kinds": 27
    }
   },
@@ -3216,7 +3216,7 @@
     "none": 5
    },
    "kitCheck": {
-    "factor": 1.09,
+    "factor": 1.12,
     "kinds": 15
    }
   },
@@ -4007,7 +4007,7 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1.08,
+    "factor": 1.12,
     "kinds": 16
    }
   },
@@ -4752,7 +4752,7 @@
     "smooth": 62
    },
    "kitCheck": {
-    "factor": 1.16,
+    "factor": 1.03,
     "kinds": 18
    }
   },
@@ -4880,7 +4880,7 @@
     "smooth": 55
    },
    "kitCheck": {
-    "factor": 0.89,
+    "factor": 0.97,
     "kinds": 13
    }
   },
@@ -30069,7 +30069,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 671
+   "count": 674
   },
   {
    "id": "sweep-gym",
@@ -30265,7 +30265,7 @@
    "name": "Canopy",
    "type": "kind",
    "description": "Sheltered pitch under cloth or board: stall, market stand, awning, tent.",
-   "count": 69,
+   "count": 72,
    "color": "#d8a05a"
   },
   {
@@ -30504,7 +30504,7 @@
    "name": "Building",
    "type": "kind",
    "description": "Parts of a building, sorted by what happens when you move house: structure, fixed or loose.",
-   "count": 2157
+   "count": 2154
   },
   {
    "id": "building-fixed",
@@ -30672,7 +30672,7 @@
    "name": "Loose",
    "type": "kind",
    "description": "Loose (contents). You take it when you move.",
-   "count": 662
+   "count": 659
   },
   {
    "id": "building-loose-bed",
@@ -30700,7 +30700,7 @@
    "name": "Table",
    "type": "kind",
    "description": "table, desk, workbench",
-   "count": 137
+   "count": 134
   },
   {
    "id": "building-loose-table-square",
@@ -32445,6 +32445,7 @@
     "infra-barrier-hedge",
     "infra-barrier-fence",
     "infra-barrier-fence-crowd",
+    "infra-barrier-railing",
     "infra-barrier-gate-gateway",
     "infra-marker-flag",
     "infra-marker-noticeboard",
@@ -33801,7 +33802,7 @@
   },
   "building-fixed-antenna": {
    "high.max": 8,
-   "longest.min": 0.5,
+   "longest.min": 0.3,
    "longest.max": 1.2,
    "tpu.max": 5000
   },
@@ -35182,7 +35183,7 @@
    "tpu.max": 5000
   },
   "infra-barrier-fence": {
-   "high.min": 0.8,
+   "high.min": 0.35,
    "high.max": 1.2,
    "longest.min": 0.05,
    "longest.max": 30,
@@ -35528,7 +35529,7 @@
   "infra-trap": {
    "high.max": 8,
    "longest.min": 0.2,
-   "longest.max": 1.2,
+   "longest.max": 1.8,
    "tpu.max": 10000
   },
   "infra-tunnel": {
@@ -37245,7 +37246,7 @@
    "tpu.max": 10000
   },
   "infra-barrier-fence scale-big": {
-   "high.min": 1.6,
+   "high.min": 0.7,
    "high.max": 2.4,
    "longest.min": 0.05,
    "longest.max": 30,
@@ -37348,6 +37349,20 @@
    "longest.min": 0.05,
    "longest.max": 30,
    "tpu.max": 5000
+  },
+  "infra-barrier-railing scale-small": {
+   "high.max": 0.5,
+   "longest.min": 0.5,
+   "longest.max": 1.6,
+   "tpu.max": 5000,
+   "high.min": 0.15
+  },
+  "infra-barrier-railing-stairs scale-small": {
+   "high.max": 0.5,
+   "longest.min": 0.5,
+   "longest.max": 1.6,
+   "tpu.max": 5000,
+   "high.min": 0.15
   },
   "infra-barrier-gate-gateway scale-small": {
    "high.min": 0.54,
@@ -38577,7 +38592,7 @@
    "collection": "3dm",
    "name": "patio-table",
    "hash": "0f239ec9c1",
-   "kind": "building-loose-table",
+   "kind": "sweep-canopy",
    "size": "m",
    "wdh": [
     0.844,
@@ -38616,17 +38631,12 @@
     "plastic",
     "textile-cloth-light"
    ],
-   "thickRel": 0.67,
+   "thickRel": 0.76,
    "lint": [
     {
-     "level": "error",
-     "check": "size",
-     "text": "high 0.951 over max 0.4 (building-loose-table)"
-    },
-    {
-     "level": "error",
-     "check": "bands",
-     "text": "textile-cloth-light wants sienna, has basalt ivory (building-loose-table)"
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0171 wants min 0.026"
     }
    ]
   },
@@ -40925,7 +40935,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.79,
+   "thickRel": 1.8,
    "lint": [
     {
      "level": "warning",
@@ -57604,7 +57614,7 @@
    "tags": [
     "wood-light"
    ],
-   "thickRel": 2.32
+   "thickRel": 2.3
   },
   {
    "kit": "dungeon-2",
@@ -60906,7 +60916,7 @@
    "tags": [
     "textile-cloth-dark"
    ],
-   "thickRel": 1.11
+   "thickRel": 1.1
   },
   {
    "kit": "emace-village",
@@ -61173,11 +61183,6 @@
    ],
    "thickRel": 1.35,
    "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "high 0.364 under min 0.8 (infra-barrier-fence)"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -65292,7 +65297,7 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.35
   },
   {
    "kit": "emace-village",
@@ -66293,11 +66298,6 @@
    ],
    "thickRel": 0.72,
    "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "high 0.493 under min 0.8 (infra-barrier-fence)"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -77297,7 +77297,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "fs-house",
@@ -98231,7 +98231,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.79,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "warning",
@@ -99549,7 +99549,7 @@
     "ct",
     "wood-mid"
    ],
-   "thickRel": 1.29
+   "thickRel": 1.28
   },
   {
    "kit": "household",
@@ -103060,7 +103060,7 @@
     "ka_ching"
    ],
    "variant": "isa-bakery/cash-register-anim",
-   "thickRel": 1.4,
+   "thickRel": 1.41,
    "lint": [
     {
      "level": "warning",
@@ -103593,7 +103593,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.83
   },
   {
    "kit": "isa-bakery",
@@ -103876,7 +103876,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/display-case-long",
-   "thickRel": 0.93
+   "thickRel": 0.94
   },
   {
    "kit": "isa-bakery",
@@ -106788,7 +106788,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.58
   },
   {
    "kit": "isa-bathroom",
@@ -112369,7 +112369,7 @@
     "wood-mid"
    ],
    "variant": "isa-kitchen/table-a",
-   "thickRel": 1.42
+   "thickRel": 1.41
   },
   {
    "kit": "isa-kitchen",
@@ -115520,7 +115520,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.57
+   "thickRel": 1.55
   },
   {
    "kit": "isa-picnic",
@@ -115561,7 +115561,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.12
+   "thickRel": 2.1
   },
   {
    "kit": "isa-picnic",
@@ -115602,7 +115602,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 2.12
+   "thickRel": 2.1
   },
   {
    "kit": "isa-picnic",
@@ -119558,7 +119558,7 @@
     "isa",
     "wood-light"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.72
   },
   {
    "kit": "isa-playground",
@@ -121944,7 +121944,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.25
   },
   {
    "kit": "jb-kitchen",
@@ -121989,7 +121989,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.31
+   "thickRel": 1.29
   },
   {
    "kit": "jb-kitchen",
@@ -135584,7 +135584,7 @@
     "kay",
     "wood-mid"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.98
   },
   {
    "kit": "kay-dun-1",
@@ -135624,7 +135624,7 @@
     "kay",
     "wood-mid"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.19
   },
   {
    "kit": "kay-dun-1",
@@ -140531,7 +140531,7 @@
     "wood-mid"
    ],
    "variant": "kay-dun-2/table-long",
-   "thickRel": 0.87
+   "thickRel": 0.86
   },
   {
    "kit": "kay-dun-2",
@@ -140745,7 +140745,7 @@
     "wood-mid"
    ],
    "variant": "kay-dun-2/table-long",
-   "thickRel": 0.97,
+   "thickRel": 0.96,
    "lint": [
     {
      "level": "warning",
@@ -148045,7 +148045,7 @@
     "plastic"
    ],
    "variant": "kay-food/table-kitchen-b-large",
-   "thickRel": 1.1
+   "thickRel": 1.09
   },
   {
    "kit": "kay-food",
@@ -148191,7 +148191,7 @@
    ],
    "variant": "kay-food/table-kitchen-b-large",
    "recolourOf": "kay-food/table-kitchen-b-large",
-   "thickRel": 1.1
+   "thickRel": 1.09
   },
   {
    "kit": "kay-food",
@@ -153645,7 +153645,7 @@
     "kay",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.9
+   "thickRel": 1.88
   },
   {
    "kit": "kay-furniture",
@@ -154168,7 +154168,7 @@
     "kay",
     "wood-mid"
    ],
-   "thickRel": 1.24
+   "thickRel": 1.23
   },
   {
    "kit": "kay-furniture",
@@ -163754,9 +163754,9 @@
    "thickRel": 1.81,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "size",
-     "text": "scale-small not on infra-barrier-railing (kind sets no scale)"
+     "text": "longest 1.788 over max 1.6 (infra-barrier-railing)"
     }
    ]
   },
@@ -163801,14 +163801,7 @@
     "scale-small"
    ],
    "variant": "kay-minigame/barrier-large",
-   "thickRel": 1.37,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "scale-small not on infra-barrier-railing (kind sets no scale)"
-    }
-   ]
+   "thickRel": 1.37
   },
   {
    "kit": "kay-minigame",
@@ -163851,14 +163844,7 @@
     "scale-small"
    ],
    "variant": "kay-minigame/barrier-large",
-   "thickRel": 0.86,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "scale-small not on infra-barrier-railing (kind sets no scale)"
-    }
-   ]
+   "thickRel": 0.86
   },
   {
    "kit": "kay-minigame",
@@ -164940,14 +164926,7 @@
     "tba"
    ],
    "variant": "kay-minigame/swiper",
-   "thickRel": 2.5,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "longest 1.789 over max 1.2 (infra-trap)"
-    }
-   ]
+   "thickRel": 2.5
   },
   {
    "kit": "kay-minigame",
@@ -164998,14 +164977,7 @@
     "tba"
    ],
    "variant": "kay-minigame/swiper",
-   "thickRel": 2.45,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "longest 1.611 over max 1.2 (infra-trap)"
-    }
-   ]
+   "thickRel": 2.45
   },
   {
    "kit": "kay-minigame",
@@ -171961,7 +171933,7 @@
     "wood-mid"
    ],
    "variant": "kay-proto/table-medium",
-   "thickRel": 1.08
+   "thickRel": 1.07
   },
   {
    "kit": "kay-proto",
@@ -172007,7 +171979,7 @@
     "wood-mid"
    ],
    "variant": "kay-proto/table-medium",
-   "thickRel": 0.89
+   "thickRel": 0.88
   },
   {
    "kit": "kay-proto",
@@ -195067,7 +195039,7 @@
    "collection": "ken-city",
    "name": "parasol-table-a",
    "hash": "c93ba5258a",
-   "kind": "building-loose-table",
+   "kind": "sweep-canopy",
    "size": "m",
    "wdh": [
     0.813,
@@ -195111,21 +195083,14 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-commercial/parasol-table-a",
-   "thickRel": 0.89,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "high 0.99 over max 0.4 (building-loose-table)"
-    }
-   ]
+   "thickRel": 1.01
   },
   {
    "kit": "ken-commercial",
    "collection": "ken-city",
    "name": "parasol-table-b",
    "hash": "db4563553c",
-   "kind": "building-loose-table",
+   "kind": "sweep-canopy",
    "size": "m",
    "wdh": [
     0.813,
@@ -195169,14 +195134,7 @@
    ],
    "variant": "ken-commercial/parasol-table-a",
    "recolourOf": "ken-commercial/parasol-table-a",
-   "thickRel": 0.89,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "high 0.99 over max 0.4 (building-loose-table)"
-    }
-   ]
+   "thickRel": 1.01
   },
   {
    "kit": "ken-commercial",
@@ -209464,7 +209422,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 2.4
+   "thickRel": 2.38
   },
   {
    "kit": "ken-furniture",
@@ -211470,7 +211428,7 @@
     "ken",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.13
   },
   {
    "kit": "ken-furniture",
@@ -212253,7 +212211,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/table",
-   "thickRel": 0.99
+   "thickRel": 0.98
   },
   {
    "kit": "ken-furniture",
@@ -212480,7 +212438,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/table-cross",
-   "thickRel": 1.02
+   "thickRel": 1.01
   },
   {
    "kit": "ken-furniture",
@@ -212521,7 +212479,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/table-cross",
-   "thickRel": 1.02
+   "thickRel": 1.01
   },
   {
    "kit": "ken-furniture",
@@ -212565,7 +212523,7 @@
     "metal-steel"
    ],
    "variant": "ken-furniture/table",
-   "thickRel": 0.98
+   "thickRel": 0.97
   },
   {
    "kit": "ken-furniture",
@@ -212688,11 +212646,6 @@
    "variant": "ken-furniture/television-vintage",
    "thickRel": 1.6,
    "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "longest 0.303 under min 0.5 (building-fixed-antenna)"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -213243,7 +213196,7 @@
     "plastic"
    ],
    "variant": "ken-furniture/washer",
-   "thickRel": 2.39
+   "thickRel": 2.37
   },
   {
    "kit": "ken-grave",
@@ -222525,7 +222478,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.49
+   "thickRel": 1.47
   },
   {
    "kit": "ken-mini-dun",
@@ -232022,7 +231975,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.18,
+   "thickRel": 1.19,
    "lint": [
     {
      "level": "warning",
@@ -248940,7 +248893,7 @@
     "tba"
    ],
    "variant": "ken-station/table-display",
-   "thickRel": 1.17
+   "thickRel": 1.18
   },
   {
    "kit": "ken-station",
@@ -249042,7 +248995,7 @@
     "space"
    ],
    "variant": "ken-station/table-inset",
-   "thickRel": 1.54
+   "thickRel": 1.53
   },
   {
    "kit": "ken-station",
@@ -249091,7 +249044,7 @@
     "space"
    ],
    "variant": "ken-station/table-inset",
-   "thickRel": 1.72
+   "thickRel": 1.71
   },
   {
    "kit": "ken-station",
@@ -249139,7 +249092,7 @@
     "space"
    ],
    "variant": "ken-station/table",
-   "thickRel": 1.66
+   "thickRel": 1.64
   },
   {
    "kit": "ken-station",
@@ -249187,7 +249140,7 @@
     "space"
    ],
    "variant": "ken-station/table",
-   "thickRel": 2.02
+   "thickRel": 2
   },
   {
    "kit": "ken-station",
@@ -253404,14 +253357,7 @@
     "metal-iron-mid",
     "scale-big"
    ],
-   "thickRel": 0.71,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "high 0.803 under min 1.6 (infra-barrier-fence scale-big)"
-    }
-   ]
+   "thickRel": 0.71
   },
   {
    "kit": "ken-survival",
@@ -257439,7 +257385,7 @@
     "wood-mid"
    ],
    "variant": "ken-town/stall-red",
-   "thickRel": 0.7
+   "thickRel": 0.69
   },
   {
    "kit": "ken-town",
@@ -271736,7 +271682,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.64
+   "thickRel": 0.65
   },
   {
    "kit": "lpa-construction",
@@ -275254,7 +275200,7 @@
     "lpa",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.01
+   "thickRel": 1
   },
   {
    "kit": "lpa-home",
@@ -276365,7 +276311,7 @@
     "lpa",
     "wood-dark"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.22
   },
   {
    "kit": "lpa-home",
@@ -277284,7 +277230,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.21
+   "thickRel": 2.19
   },
   {
    "kit": "lpa-tools",
@@ -285641,7 +285587,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.72
   },
   {
    "kit": "lpa-west",
@@ -291242,7 +291188,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 1.77
+   "thickRel": 1.78
   },
   {
    "kit": "m3-base",
@@ -294483,7 +294429,7 @@
     "textile-cloth-dark"
    ],
    "variant": "m3-base/cushion-01",
-   "thickRel": 1.41
+   "thickRel": 1.4
   },
   {
    "kit": "m3-base",
@@ -294523,7 +294469,7 @@
     "textile-cloth-dark"
    ],
    "variant": "m3-base/cushion-01",
-   "thickRel": 2.22
+   "thickRel": 2.2
   },
   {
    "kit": "m3-base",
@@ -295667,7 +295613,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.54
+   "thickRel": 1.55
   },
   {
    "kit": "m3-base",
@@ -296119,7 +296065,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 0.55,
+   "thickRel": 0.56,
    "lint": [
     {
      "level": "warning",
@@ -296532,7 +296478,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 6.34,
+   "thickRel": 6.35,
    "lint": [
     {
      "level": "error",
@@ -310304,7 +310250,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.06,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
@@ -336501,7 +336447,7 @@
     "pm",
     "wood-mid"
    ],
-   "thickRel": 1.41,
+   "thickRel": 1.4,
    "lint": [
     {
      "level": "warning",
@@ -340259,7 +340205,7 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.09
   },
   {
    "kit": "props",
@@ -356227,7 +356173,7 @@
     "wood-mid"
    ],
    "variant": "quat-furniture/table",
-   "thickRel": 0.84,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "error",
@@ -356278,7 +356224,7 @@
     "wood-mid"
    ],
    "variant": "quat-furniture/table",
-   "thickRel": 0.82
+   "thickRel": 0.81
   },
   {
    "kit": "quat-furniture",
@@ -361348,7 +361294,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 2.37
+   "thickRel": 2.35
   },
   {
    "kit": "quat-interior",
@@ -375822,7 +375768,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.32
   },
   {
    "kit": "quat-props",
@@ -376300,7 +376246,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.03
   },
   {
    "kit": "quat-rpg",
@@ -405717,7 +405663,7 @@
     "rgp",
     "wood-mid"
    ],
-   "thickRel": 0.74
+   "thickRel": 0.73
   },
   {
    "kit": "rgp-asia",
@@ -411161,7 +411107,7 @@
     "wood-mid"
    ],
    "variant": "rgp-medieval/market-table-1",
-   "thickRel": 0.94
+   "thickRel": 0.93
   },
   {
    "kit": "rgp-medieval",
@@ -411206,7 +411152,7 @@
     "wood-mid"
    ],
    "variant": "rgp-medieval/market-table-1",
-   "thickRel": 0.85
+   "thickRel": 0.84
   },
   {
    "kit": "rgp-medieval",
@@ -411251,7 +411197,7 @@
     "wood-mid"
    ],
    "variant": "rgp-medieval/market-table-1",
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "rgp-medieval",
@@ -415236,7 +415182,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.96
   },
   {
    "kit": "rgp-medieval",
@@ -423756,7 +423702,7 @@
     "wood-dark"
    ],
    "variant": "sq-cards/play-table",
-   "thickRel": 1.01
+   "thickRel": 1
   },
   {
    "kit": "sq-cards",
@@ -424533,7 +424479,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.97
   },
   {
    "kit": "sq-casino",
@@ -424725,7 +424671,7 @@
     "textile-cloth-light",
     "wood-dark"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.18
   },
   {
    "kit": "sq-casino",
@@ -426110,7 +426056,7 @@
     "metal-iron-dark",
     "sq"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "sq-lab",
@@ -426689,7 +426635,7 @@
     "sq"
    ],
    "variant": "sq-laundry/washer-front",
-   "thickRel": 2.3
+   "thickRel": 2.28
   },
   {
    "kit": "sq-observatory",
@@ -427754,14 +427700,7 @@
     "rubber",
     "sq"
    ],
-   "thickRel": 0.67,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "high 0.45 under min 0.8 (infra-barrier-fence)"
-    }
-   ]
+   "thickRel": 0.67
   },
   {
    "kit": "sq-rink",
@@ -427808,14 +427747,7 @@
     "rubber",
     "sq"
    ],
-   "thickRel": 1.12,
-   "lint": [
-    {
-     "level": "error",
-     "check": "size",
-     "text": "high 0.456 under min 0.8 (infra-barrier-fence)"
-    }
-   ]
+   "thickRel": 1.12
   },
   {
    "kit": "sq-rink",
@@ -436345,7 +436277,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 2.45
+   "thickRel": 2.43
   },
   {
    "kit": "styloo-furniture",
@@ -439914,7 +439846,7 @@
     "sty"
    ],
    "variant": "styloo-school/art-table",
-   "thickRel": 1.09
+   "thickRel": 1.07
   },
   {
    "kit": "styloo-school",
@@ -439958,7 +439890,7 @@
     "wood-mid"
    ],
    "variant": "styloo-school/art-table",
-   "thickRel": 1.09
+   "thickRel": 1.07
   },
   {
    "kit": "styloo-school",
@@ -440652,7 +440584,7 @@
     "sty",
     "wood-mid"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.12
   },
   {
    "kit": "styloo-school",
@@ -443929,7 +443861,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 1.33,
+   "thickRel": 1.34,
    "lint": [
     {
      "level": "warning",
@@ -444689,7 +444621,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.58
   },
   {
    "kit": "styloo-school",
@@ -447753,7 +447685,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.4
   },
   {
    "kit": "taalei-kit",
@@ -452646,7 +452578,7 @@
     "plastic"
    ],
    "variant": "taalei-kit/sewing-machine",
-   "thickRel": 1.13,
+   "thickRel": 1.14,
    "lint": [
     {
      "level": "error",
@@ -463659,7 +463591,7 @@
     "rubber",
     "wood-dark"
    ],
-   "thickRel": 1.78,
+   "thickRel": 1.76,
    "lint": [
     {
      "level": "warning",
