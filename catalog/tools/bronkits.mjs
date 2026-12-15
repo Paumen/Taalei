@@ -260,4 +260,7 @@ export const BRONKITS = [
   { map: 'Low_Poly_Bedroom_Kyle_Fuji', naam: 'Low Poly Bedroom Asset Pack', kit: 'bedroom', formaat: 'fbx', alleMappen: true, schaalPerFormaat: { fbx: 0.01 } },
   { map: 'Cozy_Cafe_Furniture_Oceanic', naam: 'Low-Poly Cozy Cafe Furniture (Free)', kit: 'cafe', formaat: 'fbx', schaalPerFormaat: { fbx: 0.01 } },
   { map: 'Modular_Prototyping_Rgsdev', naam: 'Free 3D Modular Game Assets For Prototyping', kit: 'rgs-proto', formaat: 'fbx', alleMappen: true, schaalPerFormaat: { fbx: 0.01 } },
+  { map: 'Vegetation', naam: 'Vegetation', kit: null, formaat: 'fbx', splitsPerMesh: true },
+  { map: 'Zombies_Polyy', naam: '3D Zombies Pack (Polyy)', kit: null, formaat: 'glb' },
+  { map: 'Mythical_Creatures_Stuffin3D', naam: 'Mythical Creatures (Stuffin3D)', kit: null, formaat: 'glb' },
 ];
