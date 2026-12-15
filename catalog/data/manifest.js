@@ -1216,6 +1216,12 @@ window.KENNEY_KITS = [
   "note": "Quaternius; Ultimate Monsters Bundle; source zip carries no licence file."
  },
  {
+  "slug": "mythical",
+  "url": "https://stuffin3d.com/en",
+  "licenseLabel": "CC0",
+  "note": "Stuffin3D Mythical Creatures, the low-poly griffin and phoenix."
+ },
+ {
   "slug": "highlands",
   "url": null,
   "licenseLabel": "CC0 1.0",
