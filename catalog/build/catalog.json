@@ -4965,7 +4965,7 @@
     "smooth": 65
    },
    "kitCheck": {
-    "factor": 0.96,
+    "factor": 0.93,
     "kinds": 14
    }
   },
@@ -33112,7 +33112,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 112,
+   "count": 206,
    "derived": true
   }
  ],
@@ -341923,12 +341923,12 @@
   {
    "kit": "quat-apocalypse",
    "name": "survivor-lis",
-   "hash": "fa14e67603",
+   "hash": "d238a8f3ee",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
-    0.655,
-    0.463,
+    0.815,
+    0.236,
     0.551
    ],
    "tris": 3085,
@@ -341936,16 +341936,16 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 139492,
+   "bytes": 664884,
    "vtx": 3735,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0263,
    "minWall": 0.002,
-   "thick": 0.0715,
+   "thick": 0.0798,
    "avgTri": 0.00016,
-   "anglePct": 8,
+   "anglePct": 5,
    "pieces": 31,
    "vpt": 1.21,
    "cells": [
@@ -341965,6 +341965,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "leather",
     "metal-steel",
@@ -341972,7 +341973,29 @@
     "skin",
     "textile-cloth-mid"
    ],
-   "thickRel": 0.55,
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Gun",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Gun",
+    "Run_Slash",
+    "Run_Stab",
+    "Slash",
+    "Stab",
+    "Walk",
+    "Walk_Gun",
+    "Wave",
+    "Yes"
+   ],
+   "thickRel": 0.62,
    "lint": [
     {
      "level": "error",
@@ -341984,12 +342007,12 @@
   {
    "kit": "quat-apocalypse",
    "name": "survivor-matt",
-   "hash": "98ee12cb2e",
+   "hash": "4c0d7c2bfa",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
     0.65,
-    0.289,
+    0.307,
     0.486
    ],
    "tris": 2980,
@@ -341997,16 +342020,16 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 120180,
+   "bytes": 631496,
    "vtx": 3150,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0267,
    "minWall": 0.0067,
-   "thick": 0.091,
+   "thick": 0.0916,
    "avgTri": 0.00014,
-   "anglePct": 6,
+   "anglePct": 8,
    "pieces": 14,
    "vpt": 1.06,
    "cells": [
@@ -342026,6 +342049,7 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "hero",
     "leather",
     "metal-steel",
@@ -342033,6 +342057,28 @@
     "skin",
     "textile-cloth-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Gun",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Gun",
+    "Run_Slash",
+    "Run_Stab",
+    "Slash",
+    "Stab",
+    "Walk",
+    "Walk_Gun",
+    "Wave",
+    "Yes"
    ],
    "thickRel": 0.71,
    "lint": [
@@ -342046,12 +342092,12 @@
   {
    "kit": "quat-apocalypse",
    "name": "survivor-sam",
-   "hash": "8167c727ae",
+   "hash": "cc39337e41",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
-    0.655,
-    0.394,
+    0.684,
+    0.417,
     0.491
    ],
    "tris": 4657,
@@ -342059,16 +342105,16 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 172036,
+   "bytes": 712456,
    "vtx": 4456,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0261,
    "minWall": 0.0067,
-   "thick": 0.0902,
+   "thick": 0.0923,
    "avgTri": 0.00014,
-   "anglePct": 4,
+   "anglePct": 9,
    "pieces": 43,
    "vpt": 0.96,
    "cells": [
@@ -342086,6 +342132,7 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "hero",
     "leather",
     "metal-steel",
@@ -342094,7 +342141,29 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 0.7,
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Gun",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Gun",
+    "Run_Slash",
+    "Run_Stab",
+    "Slash",
+    "Stab",
+    "Walk",
+    "Walk_Gun",
+    "Wave",
+    "Yes"
+   ],
+   "thickRel": 0.72,
    "lint": [
     {
      "level": "warning",
@@ -342106,12 +342175,12 @@
   {
    "kit": "quat-apocalypse",
    "name": "survivor-shaun",
-   "hash": "0c78052401",
+   "hash": "9f689388d8",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
-    0.65,
-    0.434,
+    0.662,
+    0.483,
     0.496
    ],
    "tris": 10460,
@@ -342119,16 +342188,16 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 507456,
+   "bytes": 1228572,
    "vtx": 11889,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minTube": 0.0438,
+   "minTube": 0.026,
    "minWall": 0.0017,
-   "thick": 0.0946,
+   "thick": 0.0979,
    "avgTri": 0.00009,
-   "anglePct": 6,
+   "anglePct": 10,
    "pieces": 56,
    "vpt": 1.14,
    "cells": [
@@ -342148,6 +342217,7 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "hero",
     "leather",
     "metal-steel",
@@ -342156,7 +342226,29 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 0.73,
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Gun",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Gun",
+    "Run_Slash",
+    "Run_Stab",
+    "Slash",
+    "Stab",
+    "Walk",
+    "Walk_Gun",
+    "Wave",
+    "Yes"
+   ],
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "error",
@@ -342744,7 +342836,7 @@
   {
    "kit": "quat-apocalypse",
    "name": "zombie-blue",
-   "hash": "3bd3a2af2d",
+   "hash": "045bed8b2f",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -342757,7 +342849,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 214640,
+   "bytes": 770648,
    "vtx": 5502,
    "grounded": true,
    "centered": true,
@@ -342786,10 +342878,29 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin",
     "textile-cloth-dark"
+   ],
+   "anim": [
+    "Crawl",
+    "Death",
+    "HitReact",
+    "Idle",
+    "Idle_Attack",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Arms",
+    "Run_Attack",
+    "Walk",
+    "Wave",
+    "Yes"
    ],
    "backface": [
     {
@@ -342823,7 +342934,7 @@
   {
    "kit": "quat-apocalypse",
    "name": "zombie-brute",
-   "hash": "121c3b7bd4",
+   "hash": "7ef63fc0ec",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -342836,7 +342947,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 185872,
+   "bytes": 810268,
    "vtx": 4697,
    "grounded": true,
    "centered": true,
@@ -342858,10 +342969,27 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin",
     "textile-cloth-dark"
+   ],
+   "anim": [
+    "Death",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Arms",
+    "Run_Attack",
+    "Walk",
+    "Wave",
+    "Yes"
    ],
    "backface": [
     {
@@ -342890,7 +343018,7 @@
   {
    "kit": "quat-apocalypse",
    "name": "zombie-green",
-   "hash": "5bb66724cd",
+   "hash": "a688deab45",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -342903,7 +343031,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 268028,
+   "bytes": 848896,
    "vtx": 6861,
    "gridMod": true,
    "grounded": true,
@@ -342932,11 +343060,30 @@
     "#88735f"
    ],
    "tags": [
+    "animation",
     "hero",
     "leather",
     "qua",
     "skin",
     "textile-cloth-dark"
+   ],
+   "anim": [
+    "Crawl",
+    "Death",
+    "HitReact",
+    "Idle",
+    "Idle_Attack",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Arms",
+    "Walk",
+    "Wave",
+    "Yes",
+    "Run_Attack"
    ],
    "backface": [
     {
@@ -342966,7 +343113,7 @@
   {
    "kit": "quat-apocalypse",
    "name": "zombie-half",
-   "hash": "1bfa505cb8",
+   "hash": "2a590a31d2",
    "kind": "actor-figure-undead",
    "size": "s",
    "wdh": [
@@ -342979,7 +343126,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 67664,
+   "bytes": 188684,
    "vtx": 1699,
    "grounded": true,
    "centered": true,
@@ -343005,6 +343152,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "bone",
     "broken",
     "hero",
@@ -343012,6 +343160,17 @@
     "qua",
     "skin",
     "textile-cloth-dark"
+   ],
+   "anim": [
+    "Crawl",
+    "Death",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "Run",
+    "Walk"
    ],
    "thickRel": 1.36,
    "lint": [
@@ -345329,7 +345488,7 @@
   {
    "kit": "quat-cyberpunk",
    "name": "robot-flying-gun",
-   "hash": "52eba34e93",
+   "hash": "8f0aa0cd1a",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -345342,7 +345501,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 219104,
+   "bytes": 396392,
    "vtx": 5929,
    "grounded": true,
    "centered": true,
@@ -345369,11 +345528,20 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
     "metal-steel",
     "modern",
     "plastic",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Dead",
+    "Idle",
+    "Run",
+    "Shoot",
+    "Walk"
    ],
    "variant": "quat-cyberpunk/robot-flying",
    "thickRel": 0.85,
@@ -345393,7 +345561,7 @@
   {
    "kit": "quat-cyberpunk",
    "name": "robot-flying",
-   "hash": "2c32f14bdb",
+   "hash": "93dd3a6f85",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -345406,14 +345574,14 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 214408,
+   "bytes": 385948,
    "vtx": 5783,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0308,
    "minWall": 0.0065,
-   "thick": 0.2055,
+   "thick": 0.2054,
    "avgTri": 0.0001,
    "anglePct": 19,
    "pieces": 33,
@@ -345433,11 +345601,20 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
     "metal-steel",
     "modern",
     "plastic",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Dead",
+    "Idle",
+    "Run",
+    "Shoot",
+    "Walk"
    ],
    "variant": "quat-cyberpunk/robot-flying",
    "thickRel": 1.68,
@@ -345457,7 +345634,7 @@
   {
    "kit": "quat-cyberpunk",
    "name": "robot-large-gun",
-   "hash": "5d06a4e200",
+   "hash": "aef758ec50",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -345470,7 +345647,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 320504,
+   "bytes": 604420,
    "vtx": 8680,
    "grounded": true,
    "centered": true,
@@ -345499,11 +345676,22 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
     "metal-steel",
     "modern",
     "plastic",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Attack.001",
+    "Death",
+    "Idle",
+    "Jump",
+    "Run",
+    "Shoot",
+    "Walk"
    ],
    "variant": "quat-cyberpunk/robot-large",
    "thickRel": 1.16,
@@ -345518,7 +345706,7 @@
   {
    "kit": "quat-cyberpunk",
    "name": "robot-large",
-   "hash": "e1d17e4522",
+   "hash": "b2936efc22",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -345531,7 +345719,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 183104,
+   "bytes": 375556,
    "vtx": 4870,
    "grounded": true,
    "centered": true,
@@ -345558,11 +345746,22 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
     "metal-steel",
     "modern",
     "plastic",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Attack.001",
+    "Death",
+    "Idle",
+    "Jump",
+    "Run",
+    "Shoot",
+    "Walk"
    ],
    "variant": "quat-cyberpunk/robot-large",
    "thickRel": 1.71,
@@ -345577,7 +345776,7 @@
   {
    "kit": "quat-cyberpunk",
    "name": "robot-legs-gun",
-   "hash": "93cd83b3a3",
+   "hash": "65f49f6527",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -345590,7 +345789,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 211696,
+   "bytes": 419196,
    "vtx": 5690,
    "grounded": true,
    "centered": true,
@@ -345617,11 +345816,21 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
     "metal-steel",
     "modern",
     "plastic",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Idle",
+    "Jump",
+    "Run",
+    "Shoot",
+    "Walk"
    ],
    "variant": "quat-cyberpunk/robot-legs",
    "thickRel": 1,
@@ -345636,7 +345845,7 @@
   {
    "kit": "quat-cyberpunk",
    "name": "robot-legs",
-   "hash": "3521757838",
+   "hash": "b3ed25c9c2",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -345649,7 +345858,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 195196,
+   "bytes": 397336,
    "vtx": 5235,
    "grounded": true,
    "centered": true,
@@ -345676,11 +345885,21 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
     "metal-steel",
     "modern",
     "plastic",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Idle",
+    "Jump",
+    "Run",
+    "Shoot",
+    "Walk"
    ],
    "variant": "quat-cyberpunk/robot-legs",
    "thickRel": 1.4,
@@ -348214,7 +348433,7 @@
   {
    "kit": "quat-enemies",
    "name": "bee",
-   "hash": "c7d38b9044",
+   "hash": "f936ec87a2",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -348227,7 +348446,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 99088,
+   "bytes": 181132,
    "vtx": 2479,
    "grounded": true,
    "centered": true,
@@ -348253,11 +348472,18 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "bone",
     "glass-clear",
     "hair",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Death",
+    "Flying",
+    "HitRecieve"
    ],
    "thickRel": 1.59,
    "lint": [
@@ -348276,7 +348502,7 @@
   {
    "kit": "quat-enemies",
    "name": "crab",
-   "hash": "6e1f7bac26",
+   "hash": "cd3a7431b2",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -348289,7 +348515,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 127112,
+   "bytes": 268960,
    "vtx": 3245,
    "grounded": true,
    "centered": true,
@@ -348312,9 +348538,22 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "shell"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Bite_InPlace",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.88,
    "lint": [
@@ -348333,7 +348572,7 @@
   {
    "kit": "quat-enemies",
    "name": "frog",
-   "hash": "7dead431a0",
+   "hash": "3ddb8b5232",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -348346,7 +348585,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 180580,
+   "bytes": 385120,
    "vtx": 4673,
    "grounded": true,
    "centered": true,
@@ -348370,9 +348609,16 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Frog_Attack",
+    "Frog_Death",
+    "Frog_Idle",
+    "Frog_Jump"
    ],
    "thickRel": 0.72,
    "lint": [
@@ -348391,7 +348637,7 @@
   {
    "kit": "quat-enemies",
    "name": "rat",
-   "hash": "95ff7b8c6a",
+   "hash": "b6f359bc58",
    "kind": "actor-figure",
    "size": "l",
    "wdh": [
@@ -348404,7 +348650,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 143060,
+   "bytes": 401316,
    "vtx": 3673,
    "grounded": true,
    "centered": true,
@@ -348424,16 +348670,25 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Rat_Attack",
+    "Rat_Death",
+    "Rat_Idle",
+    "Rat_Jump",
+    "Rat_Run",
+    "Rat_Walk"
    ],
    "thickRel": 1.68
   },
   {
    "kit": "quat-enemies",
    "name": "skull",
-   "hash": "7289ab45c1",
+   "hash": "fd6dd23c83",
    "kind": "actor-figure-undead",
    "size": "s",
    "wdh": [
@@ -348446,7 +348701,7 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 51696,
+   "bytes": 116540,
    "vtx": 1230,
    "grounded": true,
    "centered": true,
@@ -348464,17 +348719,30 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "bone",
     "halloween",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Bite_InPlace",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.8
   },
   {
    "kit": "quat-enemies",
    "name": "slime",
-   "hash": "0961c46995",
+   "hash": "9ba095b50b",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -348487,7 +348755,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 65880,
+   "bytes": 169256,
    "vtx": 1642,
    "grounded": true,
    "centered": true,
@@ -348515,10 +348783,23 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "bone",
     "hero",
     "qua",
     "special-liquid"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Bite_InPlace",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.71,
    "lint": [
@@ -348537,7 +348818,7 @@
   {
    "kit": "quat-enemies",
    "name": "snake",
-   "hash": "1a2ca6e63c",
+   "hash": "e389aa86a6",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -348550,7 +348831,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 52908,
+   "bytes": 130856,
    "vtx": 1303,
    "grounded": true,
    "centered": true,
@@ -348578,9 +348859,16 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Snake_Attack",
+    "Snake_Idle",
+    "Snake_Jump",
+    "Snake_Walk"
    ],
    "thickRel": 0.67,
    "lint": [
@@ -348599,7 +348887,7 @@
   {
    "kit": "quat-enemies",
    "name": "spider",
-   "hash": "8ac5b29077",
+   "hash": "ea17295dc5",
    "kind": "actor-figure",
    "size": "l",
    "wdh": [
@@ -348612,7 +348900,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 132824,
+   "bytes": 421180,
    "vtx": 3595,
    "grounded": true,
    "centered": true,
@@ -348633,17 +348921,25 @@
     "#7a3525"
    ],
    "tags": [
+    "animation",
     "hair",
     "halloween",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Spider_Attack",
+    "Spider_Death",
+    "Spider_Idle",
+    "Spider_Jump",
+    "Spider_Walk"
    ],
    "thickRel": 0.64
   },
   {
    "kit": "quat-enemies",
    "name": "wasp",
-   "hash": "22ffb143b3",
+   "hash": "4554ff1ad3",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -348656,7 +348952,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 147060,
+   "bytes": 299564,
    "vtx": 3848,
    "grounded": true,
    "centered": true,
@@ -348680,10 +348976,16 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "hair",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Wasp_Attack",
+    "Wasp_Death",
+    "Wasp_Flying"
    ],
    "thickRel": 0.57,
    "lint": [
@@ -349411,7 +349713,7 @@
   {
    "kit": "quat-essentials",
    "name": "eye-drone",
-   "hash": "42e5668175",
+   "hash": "fb51ebcb78",
    "kind": "actor-figure-robot",
    "size": "s",
    "wdh": [
@@ -349424,13 +349726,13 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 123020,
+   "bytes": 290824,
    "vtx": 3134,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0524,
-   "thick": 0.247,
+   "thick": 0.2469,
    "avgTri": 0.00027,
    "anglePct": 1,
    "pieces": 11,
@@ -349446,12 +349748,21 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
     "metal-steel",
     "modern",
     "plastic",
     "qua",
     "space"
+   ],
+   "anim": [
+    "Attack",
+    "BackFlip",
+    "Charging",
+    "Hit",
+    "Idle",
+    "Look"
    ],
    "thickRel": 2.02
   },
@@ -349852,7 +350163,7 @@
   {
    "kit": "quat-essentials",
    "name": "quad-shell",
-   "hash": "e70d6f2b71",
+   "hash": "efcfd367b9",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -349865,7 +350176,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 306752,
+   "bytes": 856908,
    "vtx": 8133,
    "grounded": true,
    "centered": true,
@@ -349888,12 +350199,23 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
     "metal-steel",
     "modern",
     "plastic",
     "qua",
     "space"
+   ],
+   "anim": [
+    "Attack",
+    "Charge",
+    "Hit",
+    "Idle",
+    "Look",
+    "Run",
+    "TurnOff",
+    "Walk"
    ],
    "thickRel": 0.62,
    "lint": [
@@ -350427,7 +350749,7 @@
   {
    "kit": "quat-essentials",
    "name": "trilobite",
-   "hash": "8bb7663f7c",
+   "hash": "9354f38cd7",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -350440,7 +350762,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 342440,
+   "bytes": 908136,
    "vtx": 9150,
    "grounded": true,
    "centered": true,
@@ -350461,11 +350783,23 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
     "metal-steel",
     "modern",
     "qua",
     "space"
+   ],
+   "anim": [
+    "Attack",
+    "AttackAuto",
+    "Hanging",
+    "Hit",
+    "Idle",
+    "Look",
+    "Run",
+    "TurnOff",
+    "Walk"
    ],
    "thickRel": 0.76,
    "lint": [
@@ -364596,7 +364930,7 @@
   {
    "kit": "quat-megakit",
    "name": "alien-cyclop",
-   "hash": "69787f7df9",
+   "hash": "1696f23936",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -364609,13 +364943,13 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 74264,
+   "bytes": 145328,
    "vtx": 1882,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
    "minWall": 0.0922,
-   "thick": 0.2172,
+   "thick": 0.2171,
    "avgTri": 0.00018,
    "anglePct": 2,
    "pieces": 2,
@@ -364629,10 +364963,14 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin",
     "space"
+   ],
+   "anim": [
+    "Alien_Idle"
    ],
    "thickRel": 1.72,
    "lint": [
@@ -364651,7 +364989,7 @@
   {
    "kit": "quat-megakit",
    "name": "alien-oculichrysalis",
-   "hash": "1355271cac",
+   "hash": "b44c6ebf7e",
    "kind": "actor-figure",
    "size": "s",
    "wdh": [
@@ -364664,7 +365002,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 186896,
+   "bytes": 324028,
    "vtx": 4584,
    "grounded": true,
    "centered": true,
@@ -364684,10 +365022,14 @@
     "#7a3525"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin",
     "space"
+   ],
+   "anim": [
+    "Alien_Idle"
    ],
    "thickRel": 2.05,
    "lint": [
@@ -367051,7 +367393,7 @@
   {
    "kit": "quat-monsters",
    "name": "alien-blob",
-   "hash": "aa93905041",
+   "hash": "e0f54a9e88",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367064,7 +367406,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 94080,
+   "bytes": 175672,
    "vtx": 2402,
    "grounded": true,
    "centered": true,
@@ -367088,9 +367430,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.11,
    "lint": [
@@ -367104,7 +367458,7 @@
   {
    "kit": "quat-monsters",
    "name": "alien",
-   "hash": "0aa11d42a1",
+   "hash": "6c5da7604e",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367117,7 +367471,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 253368,
+   "bytes": 637216,
    "vtx": 6430,
    "grounded": true,
    "centered": true,
@@ -367143,9 +367497,26 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.7,
    "lint": [
@@ -367164,7 +367535,7 @@
   {
    "kit": "quat-monsters",
    "name": "alpaking-evolved",
-   "hash": "2d1d214044",
+   "hash": "8931476d07",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367177,7 +367548,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 177108,
+   "bytes": 362196,
    "vtx": 4608,
    "grounded": true,
    "centered": true,
@@ -367203,9 +367574,20 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1.06,
    "lint": [
@@ -367224,7 +367606,7 @@
   {
    "kit": "quat-monsters",
    "name": "alpaking",
-   "hash": "ce6a7b7f90",
+   "hash": "6074ab2a0c",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367237,7 +367619,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 89236,
+   "bytes": 217592,
    "vtx": 2271,
    "grounded": true,
    "centered": true,
@@ -367263,9 +367645,20 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1.34,
    "lint": [
@@ -367284,7 +367677,7 @@
   {
    "kit": "quat-monsters",
    "name": "armabee-evolved",
-   "hash": "fc7bd6f65c",
+   "hash": "ec56f99d8a",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367297,7 +367690,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 108964,
+   "bytes": 249628,
    "vtx": 2757,
    "grounded": true,
    "centered": true,
@@ -367325,9 +367718,20 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1.46,
    "lint": [
@@ -367346,7 +367750,7 @@
   {
    "kit": "quat-monsters",
    "name": "armabee",
-   "hash": "547580ccf3",
+   "hash": "9a30238eb7",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367359,7 +367763,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 70892,
+   "bytes": 187144,
    "vtx": 1740,
    "grounded": true,
    "centered": true,
@@ -367383,9 +367787,20 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1.35,
    "lint": [
@@ -367404,7 +367819,7 @@
   {
    "kit": "quat-monsters",
    "name": "birb",
-   "hash": "d9550bbf99",
+   "hash": "9aa9dadb0d",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367417,7 +367832,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 103876,
+   "bytes": 190316,
    "vtx": 2605,
    "grounded": true,
    "centered": true,
@@ -367443,9 +367858,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "feather",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.48,
    "lint": [
@@ -367459,7 +367886,7 @@
   {
    "kit": "quat-monsters",
    "name": "blue-demon",
-   "hash": "193bb39cd2",
+   "hash": "4be844385e",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367472,7 +367899,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 173116,
+   "bytes": 536788,
    "vtx": 4274,
    "grounded": true,
    "centered": true,
@@ -367499,10 +367926,28 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic",
     "wood-mid"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run2",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "backface": [
     {
@@ -367531,7 +367976,7 @@
   {
    "kit": "quat-monsters",
    "name": "bunny",
-   "hash": "644195de9c",
+   "hash": "527e4baf81",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367544,7 +367989,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 243276,
+   "bytes": 654808,
    "vtx": 6001,
    "grounded": true,
    "centered": true,
@@ -367573,9 +368018,26 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.69,
    "lint": [
@@ -367594,7 +368056,7 @@
   {
    "kit": "quat-monsters",
    "name": "cactoro-blob",
-   "hash": "6a7bf3f814",
+   "hash": "c30295469e",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367607,7 +368069,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 78724,
+   "bytes": 149796,
    "vtx": 1964,
    "grounded": true,
    "centered": true,
@@ -367633,9 +368095,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 0.99,
    "lint": [
@@ -367654,7 +368128,7 @@
   {
    "kit": "quat-monsters",
    "name": "cactoro",
-   "hash": "dc35279215",
+   "hash": "598a00b9f2",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367667,7 +368141,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 218116,
+   "bytes": 606164,
    "vtx": 5568,
    "grounded": true,
    "centered": true,
@@ -367693,9 +368167,26 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.64,
    "lint": [
@@ -367714,7 +368205,7 @@
   {
    "kit": "quat-monsters",
    "name": "cat",
-   "hash": "6e0f07cc19",
+   "hash": "428af8066c",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367727,7 +368218,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 56380,
+   "bytes": 113416,
    "vtx": 1382,
    "grounded": true,
    "centered": true,
@@ -367753,9 +368244,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.83,
    "lint": [
@@ -367774,7 +368277,7 @@
   {
    "kit": "quat-monsters",
    "name": "chicken",
-   "hash": "7ed0dc348a",
+   "hash": "af4b064841",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367787,7 +368290,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 98740,
+   "bytes": 182488,
    "vtx": 2493,
    "grounded": true,
    "centered": true,
@@ -367814,9 +368317,21 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "feather",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.45,
    "lint": [
@@ -367830,7 +368345,7 @@
   {
    "kit": "quat-monsters",
    "name": "demon-flying",
-   "hash": "6c47ae1469",
+   "hash": "ea9fc5ab4e",
    "kind": "actor-figure",
    "size": "l",
    "wdh": [
@@ -367843,7 +368358,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 162368,
+   "bytes": 394740,
    "vtx": 4129,
    "grounded": true,
    "centered": true,
@@ -367865,10 +368380,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "halloween",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1.19,
    "lint": [
@@ -367892,7 +368418,7 @@
   {
    "kit": "quat-monsters",
    "name": "demon",
-   "hash": "2cdfbfaec9",
+   "hash": "2f4c8d9109",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367905,7 +368431,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 229320,
+   "bytes": 613092,
    "vtx": 5860,
    "grounded": true,
    "centered": true,
@@ -367928,10 +368454,27 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "halloween",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.79,
    "lint": [
@@ -367950,7 +368493,7 @@
   {
    "kit": "quat-monsters",
    "name": "dino",
-   "hash": "b993e68120",
+   "hash": "fb0cb27c74",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -367963,7 +368506,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 177552,
+   "bytes": 514772,
    "vtx": 4486,
    "grounded": true,
    "centered": true,
@@ -367989,9 +368532,26 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.79,
    "lint": [
@@ -368010,7 +368570,7 @@
   {
    "kit": "quat-monsters",
    "name": "dragon-evolved",
-   "hash": "08c669cad9",
+   "hash": "2be45d4973",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368023,7 +368583,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 257928,
+   "bytes": 581848,
    "vtx": 6617,
    "grounded": true,
    "centered": true,
@@ -368047,9 +368607,20 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1,
    "lint": [
@@ -368068,7 +368639,7 @@
   {
    "kit": "quat-monsters",
    "name": "dragon",
-   "hash": "563727b224",
+   "hash": "b66f3b7c36",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368081,13 +368652,13 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 153572,
+   "bytes": 321572,
    "vtx": 3896,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minWall": 0.0109,
-   "thick": 0.1413,
+   "thick": 0.1412,
    "avgTri": 0.00033,
    "anglePct": 3,
    "pieces": 7,
@@ -368105,9 +368676,20 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1.12,
    "lint": [
@@ -368131,7 +368713,7 @@
   {
    "kit": "quat-monsters",
    "name": "fish-blob",
-   "hash": "f21269bcd4",
+   "hash": "e8ea217e1d",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368144,7 +368726,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 111972,
+   "bytes": 203684,
    "vtx": 2824,
    "grounded": true,
    "centered": true,
@@ -368172,9 +368754,21 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.15,
    "lint": [
@@ -368193,7 +368787,7 @@
   {
    "kit": "quat-monsters",
    "name": "fish",
-   "hash": "5fcf1298eb",
+   "hash": "dadd710883",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368206,7 +368800,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 234092,
+   "bytes": 627120,
    "vtx": 5982,
    "grounded": true,
    "centered": true,
@@ -368234,9 +368828,26 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.71,
    "lint": [
@@ -368255,7 +368866,7 @@
   {
    "kit": "quat-monsters",
    "name": "frog",
-   "hash": "fd51c14986",
+   "hash": "96753777fd",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368268,7 +368879,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 160008,
+   "bytes": 485836,
    "vtx": 4012,
    "grounded": true,
    "centered": true,
@@ -368292,9 +368903,26 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.88,
    "lint": [
@@ -368308,7 +368936,7 @@
   {
    "kit": "quat-monsters",
    "name": "ghost-skull",
-   "hash": "37c7849ee9",
+   "hash": "81357945b2",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -368321,7 +368949,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 111548,
+   "bytes": 290468,
    "vtx": 2848,
    "grounded": true,
    "centered": true,
@@ -368341,17 +368969,28 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "bone",
     "halloween",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 0.99
   },
   {
    "kit": "quat-monsters",
    "name": "ghost",
-   "hash": "a6d9fed693",
+   "hash": "d2743ef1c1",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -368364,7 +369003,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 106760,
+   "bytes": 281892,
    "vtx": 2690,
    "grounded": true,
    "centered": true,
@@ -368386,10 +369025,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "halloween",
     "hero",
     "qua",
     "special"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 0.95,
    "lint": [
@@ -368403,7 +369053,7 @@
   {
    "kit": "quat-monsters",
    "name": "glub-evolved",
-   "hash": "516264c945",
+   "hash": "18375b1551",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368416,7 +369066,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 125940,
+   "bytes": 273716,
    "vtx": 3053,
    "grounded": true,
    "centered": true,
@@ -368440,9 +369090,20 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 0.71,
    "lint": [
@@ -368461,7 +369122,7 @@
   {
    "kit": "quat-monsters",
    "name": "glub",
-   "hash": "ee9c996431",
+   "hash": "293dbf5773",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368474,13 +369135,13 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 80740,
+   "bytes": 203280,
    "vtx": 2002,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minWall": 0.0119,
-   "thick": 0.1402,
+   "thick": 0.1401,
    "avgTri": 0.00031,
    "anglePct": 1,
    "pieces": 5,
@@ -368498,9 +369159,20 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1.11,
    "lint": [
@@ -368519,7 +369191,7 @@
   {
    "kit": "quat-monsters",
    "name": "goleling-evolved",
-   "hash": "532fa8fc9d",
+   "hash": "c3f66620a6",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368532,7 +369204,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 214332,
+   "bytes": 422024,
    "vtx": 5550,
    "grounded": true,
    "centered": true,
@@ -368560,9 +369232,20 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1.25,
    "lint": [
@@ -368581,7 +369264,7 @@
   {
    "kit": "quat-monsters",
    "name": "goleling",
-   "hash": "bf42f8a56f",
+   "hash": "bf9bf6f55c",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368594,7 +369277,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 118176,
+   "bytes": 263516,
    "vtx": 2952,
    "grounded": true,
    "centered": true,
@@ -368618,9 +369301,20 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1.25,
    "lint": [
@@ -368644,7 +369338,7 @@
   {
    "kit": "quat-monsters",
    "name": "green-blob",
-   "hash": "b0abb29d52",
+   "hash": "cf2806207d",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368657,7 +369351,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 55704,
+   "bytes": 113324,
    "vtx": 1407,
    "grounded": true,
    "centered": true,
@@ -368679,9 +369373,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.76,
    "lint": [
@@ -368700,7 +369406,7 @@
   {
    "kit": "quat-monsters",
    "name": "green-spiky-blob",
-   "hash": "89903428bf",
+   "hash": "5c59fb5ece",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368713,7 +369419,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 157304,
+   "bytes": 276068,
    "vtx": 3951,
    "grounded": true,
    "centered": true,
@@ -368735,9 +369441,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.46,
    "lint": [
@@ -368756,7 +369474,7 @@
   {
    "kit": "quat-monsters",
    "name": "hywirl",
-   "hash": "da300e8d68",
+   "hash": "fc4228d5fa",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368769,7 +369487,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 123676,
+   "bytes": 311040,
    "vtx": 3199,
    "grounded": true,
    "centered": true,
@@ -368791,9 +369509,20 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1,
    "lint": [
@@ -368807,7 +369536,7 @@
   {
    "kit": "quat-monsters",
    "name": "monkroose",
-   "hash": "068e6665fb",
+   "hash": "cf02e1835c",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368820,7 +369549,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 193224,
+   "bytes": 540316,
    "vtx": 4898,
    "grounded": true,
    "centered": true,
@@ -368846,9 +369575,26 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.87,
    "lint": [
@@ -368862,7 +369608,7 @@
   {
    "kit": "quat-monsters",
    "name": "mushnub-evolved",
-   "hash": "4cf355d922",
+   "hash": "fa66f2ce22",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368875,7 +369621,7 @@
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 115100,
+   "bytes": 210348,
    "vtx": 2972,
    "grounded": true,
    "centered": true,
@@ -368905,9 +369651,21 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.47,
    "lint": [
@@ -368926,7 +369684,7 @@
   {
    "kit": "quat-monsters",
    "name": "mushnub",
-   "hash": "91ba9a500f",
+   "hash": "cecf07d6f5",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368939,7 +369697,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 33096,
+   "bytes": 75052,
    "vtx": 753,
    "grounded": true,
    "centered": true,
@@ -368963,9 +369721,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.48,
    "lint": [
@@ -368979,7 +369749,7 @@
   {
    "kit": "quat-monsters",
    "name": "mushroom-king",
-   "hash": "f13677faff",
+   "hash": "b7911960f2",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -368992,7 +369762,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 198384,
+   "bytes": 567772,
    "vtx": 5018,
    "grounded": true,
    "centered": true,
@@ -369018,9 +369788,26 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "backface": [
     {
@@ -369054,7 +369841,7 @@
   {
    "kit": "quat-monsters",
    "name": "ninja-blob",
-   "hash": "415e2b5522",
+   "hash": "24de59543b",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -369067,7 +369854,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 67936,
+   "bytes": 131944,
    "vtx": 1670,
    "grounded": true,
    "centered": true,
@@ -369092,10 +369879,22 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin",
     "textile-cloth"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.7,
    "lint": [
@@ -369114,7 +369913,7 @@
   {
    "kit": "quat-monsters",
    "name": "ninja",
-   "hash": "9c4f4f66fc",
+   "hash": "d3235211cd",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -369127,7 +369926,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 201508,
+   "bytes": 567760,
    "vtx": 5131,
    "grounded": true,
    "centered": true,
@@ -369156,11 +369955,28 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "metal-steel",
     "qua",
     "skin",
     "textile-cloth"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.82,
    "lint": [
@@ -369179,7 +369995,7 @@
   {
    "kit": "quat-monsters",
    "name": "orc-blob",
-   "hash": "9a0850a441",
+   "hash": "1752dde5f6",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -369192,7 +370008,7 @@
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 78652,
+   "bytes": 150088,
    "vtx": 1979,
    "grounded": true,
    "centered": true,
@@ -369223,9 +370039,21 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.44,
    "lint": [
@@ -369249,7 +370077,7 @@
   {
    "kit": "quat-monsters",
    "name": "orc",
-   "hash": "6cabf3ee5e",
+   "hash": "a8c5839142",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -369262,7 +370090,7 @@
    "mat": 1,
    "bands": 10,
    "calls": 1,
-   "bytes": 264924,
+   "bytes": 674712,
    "vtx": 6854,
    "grounded": true,
    "centered": true,
@@ -369299,11 +370127,28 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "leather",
     "qua",
     "skin",
     "wood-mid"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.81,
    "lint": [
@@ -369332,7 +370177,7 @@
   {
    "kit": "quat-monsters",
    "name": "pigeon",
-   "hash": "ecb24093b9",
+   "hash": "830e0652b6",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -369345,14 +370190,14 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 70540,
+   "bytes": 136412,
    "vtx": 1747,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
    "minTube": 0.0463,
    "minWall": 0.0411,
-   "thick": 0.2217,
+   "thick": 0.2216,
    "avgTri": 0.00073,
    "anglePct": 3,
    "pieces": 11,
@@ -369370,9 +370215,21 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "feather",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.76,
    "lint": [
@@ -369391,7 +370248,7 @@
   {
    "kit": "quat-monsters",
    "name": "pink-blob",
-   "hash": "97f6e7669b",
+   "hash": "3d94e08ff3",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -369404,7 +370261,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 26528,
+   "bytes": 64504,
    "vtx": 588,
    "grounded": true,
    "centered": true,
@@ -369428,9 +370285,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 2.03,
    "lint": [
@@ -369444,7 +370313,7 @@
   {
    "kit": "quat-monsters",
    "name": "squidle",
-   "hash": "4ba40f4289",
+   "hash": "bb492b0ab0",
    "kind": "actor-figure",
    "size": "l",
    "wdh": [
@@ -369457,7 +370326,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 163072,
+   "bytes": 395524,
    "vtx": 4133,
    "grounded": true,
    "centered": true,
@@ -369485,9 +370354,20 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 1.25,
    "lint": [
@@ -369506,7 +370386,7 @@
   {
    "kit": "quat-monsters",
    "name": "tribal",
-   "hash": "b4b3524d62",
+   "hash": "2c92c04d89",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -369519,7 +370399,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 171680,
+   "bytes": 386264,
    "vtx": 4333,
    "grounded": true,
    "centered": true,
@@ -369545,9 +370425,20 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "special-organic"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 0.69,
    "lint": [
@@ -369566,7 +370457,7 @@
   {
    "kit": "quat-monsters",
    "name": "wizard",
-   "hash": "e41d0ff3d3",
+   "hash": "4e8b85b410",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -369579,7 +370470,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 50880,
+   "bytes": 101988,
    "vtx": 1228,
    "grounded": true,
    "centered": true,
@@ -369603,11 +370494,23 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "halloween",
     "hero",
     "qua",
     "special-organic",
     "textile-cloth"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "backface": [
     {
@@ -369636,7 +370539,7 @@
   {
    "kit": "quat-monsters",
    "name": "yeti-blob",
-   "hash": "86a7f62823",
+   "hash": "2af636ee5e",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -369649,7 +370552,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 78308,
+   "bytes": 150220,
    "vtx": 1999,
    "grounded": true,
    "centered": true,
@@ -369677,9 +370580,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Bite_Front",
+    "Dance",
+    "Death",
+    "HitRecieve",
+    "Idle",
+    "Jump",
+    "No",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 1.75,
    "lint": [
@@ -369693,7 +370608,7 @@
   {
    "kit": "quat-monsters",
    "name": "yeti",
-   "hash": "93d74c9121",
+   "hash": "df8f2fcc55",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -369706,7 +370621,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 214840,
+   "bytes": 576936,
    "vtx": 5523,
    "grounded": true,
    "centered": true,
@@ -369735,9 +370650,26 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.91,
    "lint": [
@@ -375649,29 +376581,29 @@
   {
    "kit": "quat-pirate",
    "name": "shark-mako",
-   "hash": "c5106b21fb",
+   "hash": "f82e462a21",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
     0.942,
-    0.552,
+    0.567,
     0.612
    ],
    "tris": 13172,
-   "tpu": 36188,
+   "tpu": 35231,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 456948,
+   "bytes": 1342536,
    "vtx": 11762,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0223,
+   "minTube": 0.0349,
    "minWall": 0.0116,
-   "thick": 0.0952,
+   "thick": 0.0957,
    "avgTri": 0.00006,
-   "anglePct": 2,
+   "anglePct": 14,
    "pieces": 34,
    "vpt": 0.89,
    "cells": [
@@ -375689,6 +376621,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "leather",
     "metal-steel",
@@ -375697,14 +376630,30 @@
     "skin",
     "textile-cloth-mid"
    ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Sword",
+    "Walk",
+    "Wave",
+    "Yes"
+   ],
    "backface": [
     {
      "side": "below",
-     "share": 0.0372,
+     "share": 0.0361,
      "view": "0/-89.9",
      "causes": {
-      "inverted": 0.28,
-      "open": 0.72
+      "inverted": 0.26,
+      "open": 0.74
      }
     }
    ],
@@ -375713,12 +376662,7 @@
     {
      "level": "warning",
      "check": "backface",
-     "text": "3.7% of view 0/-89.9 over 0.5%: open 72.0%, inverted 28.0%"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0223 wants min 0.026"
+     "text": "3.6% of view 0/-89.9 over 0.5%: open 74.0%, inverted 26.0%"
     },
     {
      "level": "warning",
@@ -375730,12 +376674,12 @@
   {
    "kit": "quat-pirate",
    "name": "shark-sharky",
-   "hash": "63ba149b30",
+   "hash": "6893bf2b02",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
     0.737,
-    0.625,
+    0.628,
     0.598
    ],
    "tris": 14594,
@@ -375743,16 +376687,16 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 485904,
+   "bytes": 1386816,
    "vtx": 12400,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0293,
    "minWall": 0.0086,
-   "thick": 0.0836,
+   "thick": 0.0835,
    "avgTri": 0.00005,
-   "anglePct": 4,
+   "anglePct": 16,
    "pieces": 36,
    "vpt": 0.85,
    "cells": [
@@ -375772,6 +376716,7 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "leather",
     "metal-gold",
@@ -375780,13 +376725,30 @@
     "skin",
     "textile-cloth-mid"
    ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Sword",
+    "Walk",
+    "Wave",
+    "Yes"
+   ],
    "backface": [
     {
      "side": "below",
-     "share": 0.0415,
+     "share": 0.0428,
      "view": "0/-89.9",
      "causes": {
-      "open": 1
+      "open": 1,
+      "inverted": 0
      }
     }
    ],
@@ -375800,7 +376762,7 @@
     {
      "level": "warning",
      "check": "backface",
-     "text": "4.2% of view 0/-89.9 over 0.5%: open 100.0%"
+     "text": "4.3% of view 0/-89.9 over 0.5%: open 100.0%"
     },
     {
      "level": "warning",
@@ -389476,29 +390438,29 @@
   {
    "kit": "quat-shoot",
    "name": "character-enemy",
-   "hash": "3013fe99a6",
+   "hash": "1dda276fa0",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
-    0.992,
-    0.858,
+    1.469,
+    0.565,
     0.835
    ],
    "tris": 19478,
-   "tpu": 27407,
+   "tpu": 28105,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 776148,
+   "bytes": 1516844,
    "vtx": 20554,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0298,
    "minWall": 0.0032,
-   "thick": 0.0834,
+   "thick": 0.099,
    "avgTri": 0.00021,
-   "anglePct": 2,
+   "anglePct": 9,
    "pieces": 149,
    "vpt": 1.06,
    "cells": [
@@ -389518,6 +390480,7 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "hero",
     "metal-steel",
     "modern",
@@ -389526,7 +390489,26 @@
     "skin",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.65,
+   "anim": [
+    "Idle",
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle_Shoot",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Gun",
+    "Run_Shoot",
+    "Walk",
+    "Walk_Shoot",
+    "Wave",
+    "Yes"
+   ],
+   "thickRel": 0.77,
    "lint": [
     {
      "level": "error",
@@ -389538,30 +390520,30 @@
   {
    "kit": "quat-shoot",
    "name": "character-hazmat",
-   "hash": "9e7a5256ac",
+   "hash": "22879c7175",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
-    0.992,
-    0.879,
+    1.469,
+    0.565,
     0.778
    ],
    "tris": 20346,
-   "tpu": 29992,
+   "tpu": 31509,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 808464,
+   "bytes": 1558692,
    "vtx": 21401,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0298,
    "minWall": 0.0032,
-   "thick": 0.0793,
+   "thick": 0.1052,
    "avgTri": 0.00019,
-   "anglePct": 2,
-   "pieces": 151,
+   "anglePct": 10,
+   "pieces": 152,
    "vpt": 1.05,
    "cells": [
     "1,0",
@@ -389580,6 +390562,7 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "metal-steel",
     "modern",
@@ -389587,7 +390570,26 @@
     "qua",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.62,
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Shoot",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Gun",
+    "Run_Shoot",
+    "Walk",
+    "Walk_Shoot",
+    "Wave",
+    "Yes"
+   ],
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "error",
@@ -389599,29 +390601,29 @@
   {
    "kit": "quat-shoot",
    "name": "character-soldier",
-   "hash": "a7a3627ae2",
+   "hash": "595b6575c1",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
-    0.992,
-    0.885,
-    0.809
+    1.469,
+    0.567,
+    0.841
    ],
    "tris": 20712,
-   "tpu": 29162,
+   "tpu": 29568,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 825128,
+   "bytes": 1534572,
    "vtx": 21853,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0298,
    "minWall": 0.0022,
-   "thick": 0.0806,
+   "thick": 0.0995,
    "avgTri": 0.00021,
-   "anglePct": 2,
+   "anglePct": 9,
    "pieces": 159,
    "vpt": 1.06,
    "cells": [
@@ -389641,6 +390643,7 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "hero",
     "metal-steel",
     "modern",
@@ -389649,7 +390652,23 @@
     "skin",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.63,
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Shoot",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Gun",
+    "Wave",
+    "Yes"
+   ],
+   "thickRel": 0.77,
    "lint": [
     {
      "level": "error",
@@ -392019,7 +393038,7 @@
   {
    "kit": "quat-space",
    "name": "alien-flying",
-   "hash": "f1a6ee1566",
+   "hash": "a089e03840",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -392032,7 +393051,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 102712,
+   "bytes": 182880,
    "vtx": 2445,
    "grounded": true,
    "centered": true,
@@ -392054,10 +393073,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin",
     "space"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 2.14,
    "lint": [
@@ -392076,7 +393106,7 @@
   {
    "kit": "quat-space",
    "name": "alien-large",
-   "hash": "dad8e837a2",
+   "hash": "46bb299d6d",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -392089,7 +393119,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 148292,
+   "bytes": 491516,
    "vtx": 3700,
    "grounded": true,
    "centered": true,
@@ -392111,10 +393141,27 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin",
     "space"
+   ],
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Walk",
+    "Wave",
+    "Weapon",
+    "Yes"
    ],
    "thickRel": 0.68,
    "lint": [
@@ -392133,7 +393180,7 @@
   {
    "kit": "quat-space",
    "name": "alien-small",
-   "hash": "ba7fb58d01",
+   "hash": "359c077828",
    "kind": "actor-figure",
    "size": "s",
    "wdh": [
@@ -392146,7 +393193,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 42084,
+   "bytes": 96456,
    "vtx": 973,
    "grounded": true,
    "centered": true,
@@ -392168,10 +393215,21 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "qua",
     "skin",
     "space"
+   ],
+   "anim": [
+    "Death",
+    "Fast_Flying",
+    "Flying_Idle",
+    "Headbutt",
+    "HitReact",
+    "No",
+    "Punch",
+    "Yes"
    ],
    "thickRel": 2.13,
    "lint": [
@@ -392195,26 +393253,26 @@
   {
    "kit": "quat-space",
    "name": "astronaut-bug",
-   "hash": "0fd19a0117",
+   "hash": "0c131c4a60",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
-    1.023,
-    0.257,
-    0.693
+    1.153,
+    0.24,
+    0.615
    ],
    "tris": 8562,
    "tpu": 24962,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 301488,
+   "bytes": 830872,
    "vtx": 7768,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0026,
-   "thick": 0.0903,
+   "thick": 0.1088,
    "avgTri": 0.0001,
    "anglePct": 2,
    "pieces": 19,
@@ -392234,6 +393292,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "modern",
     "plastic",
@@ -392241,7 +393300,27 @@
     "space",
     "textile-cloth-light"
    ],
-   "thickRel": 0.72,
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Gun",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Gun",
+    "Run_Gun_Shoot",
+    "Walk",
+    "Walk_Gun",
+    "Wave",
+    "Weapon",
+    "Yes"
+   ],
+   "thickRel": 0.86,
    "lint": [
     {
      "level": "error",
@@ -392253,28 +393332,28 @@
   {
    "kit": "quat-space",
    "name": "astronaut-flamingo",
-   "hash": "1cbb5107d9",
+   "hash": "0560fd9aa2",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
-    1.023,
-    0.269,
-    0.701
+    1.153,
+    0.24,
+    0.619
    ],
    "tris": 7938,
-   "tpu": 23110,
+   "tpu": 23143,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 285164,
+   "bytes": 805552,
    "vtx": 7375,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0033,
-   "thick": 0.0867,
+   "thick": 0.1059,
    "avgTri": 0.00011,
-   "anglePct": 2,
+   "anglePct": 3,
    "pieces": 16,
    "vpt": 0.93,
    "cells": [
@@ -392292,6 +393371,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "feather",
     "hero",
     "modern",
@@ -392300,7 +393380,27 @@
     "space",
     "textile-cloth-light"
    ],
-   "thickRel": 0.69,
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Gun",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Gun",
+    "Run_Gun_Shoot",
+    "Walk",
+    "Walk_Gun",
+    "Wave",
+    "Weapon",
+    "Yes"
+   ],
+   "thickRel": 0.84,
    "lint": [
     {
      "level": "error",
@@ -392312,26 +393412,26 @@
   {
    "kit": "quat-space",
    "name": "astronaut-frog",
-   "hash": "28454082b3",
+   "hash": "4421738a35",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
-    1.023,
+    1.153,
     0.317,
-    0.673
+    0.591
    ],
    "tris": 8606,
    "tpu": 25090,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 304760,
+   "bytes": 836836,
    "vtx": 7862,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0033,
-   "thick": 0.0946,
+   "thick": 0.1151,
    "avgTri": 0.0001,
    "anglePct": 2,
    "pieces": 15,
@@ -392353,6 +393453,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "modern",
     "plastic",
@@ -392361,8 +393462,33 @@
     "space",
     "textile-cloth-light"
    ],
-   "thickRel": 0.75,
+   "anim": [
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Gun",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Punch",
+    "Run",
+    "Run_Gun",
+    "Run_Gun_Shoot",
+    "Walk",
+    "Walk_Gun",
+    "Wave",
+    "Weapon",
+    "Yes"
+   ],
+   "thickRel": 0.91,
    "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "high 0.591 under min 0.6 (actor-figure)"
+    },
     {
      "level": "error",
      "check": "palette",
@@ -392956,7 +394082,7 @@
   {
    "kit": "quat-space",
    "name": "mech-bug",
-   "hash": "7391869d63",
+   "hash": "4bfb68cbca",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -392969,7 +394095,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 206568,
+   "bytes": 488200,
    "vtx": 5140,
    "grounded": true,
    "centered": true,
@@ -392996,12 +394122,32 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hero",
     "metal-steel",
     "modern",
     "plastic",
     "qua",
     "space"
+   ],
+   "anim": [
+    "Dance",
+    "Death",
+    "Hello",
+    "HitRecieve_1",
+    "HitRecieve_2",
+    "Idle",
+    "Jump",
+    "Jump_Landing",
+    "Jump_NoHeight",
+    "Kick",
+    "No",
+    "Pickup",
+    "Run",
+    "Shoot_Big",
+    "Shoot_Small",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 0.81,
    "lint": [
@@ -393015,7 +394161,7 @@
   {
    "kit": "quat-space",
    "name": "mech-flamingo",
-   "hash": "cbd57b8f61",
+   "hash": "8156b70dd9",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -393028,14 +394174,14 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 165472,
+   "bytes": 427540,
    "vtx": 4357,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0701,
    "minWall": 0.0084,
-   "thick": 0.1129,
+   "thick": 0.1128,
    "avgTri": 0.00056,
    "anglePct": 54,
    "pieces": 36,
@@ -393055,6 +394201,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "feather",
     "hero",
     "metal-steel",
@@ -393062,6 +394209,25 @@
     "plastic",
     "qua",
     "space"
+   ],
+   "anim": [
+    "Dance",
+    "Death",
+    "Hello",
+    "HitRecieve_1",
+    "HitRecieve_2",
+    "Idle",
+    "Jump",
+    "Jump_Landing",
+    "Jump_NoHeight",
+    "Kick",
+    "No",
+    "Pickup",
+    "Run",
+    "Shoot_Big",
+    "Shoot_Small",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 0.92,
    "lint": [
@@ -393075,7 +394241,7 @@
   {
    "kit": "quat-space",
    "name": "mech-fox",
-   "hash": "95cbf1df1e",
+   "hash": "a1d2cd61fe",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -393088,7 +394254,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 163248,
+   "bytes": 424788,
    "vtx": 4302,
    "grounded": true,
    "centered": true,
@@ -393115,6 +394281,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "metal-steel",
@@ -393122,6 +394289,25 @@
     "plastic",
     "qua",
     "space"
+   ],
+   "anim": [
+    "Dance",
+    "Death",
+    "Hello",
+    "HitRecieve_1",
+    "HitRecieve_2",
+    "Idle",
+    "Jump",
+    "Jump_Landing",
+    "Jump_NoHeight",
+    "Kick",
+    "No",
+    "Pickup",
+    "Run",
+    "Shoot_Big",
+    "Shoot_Small",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 0.78,
    "lint": [
@@ -393135,7 +394321,7 @@
   {
    "kit": "quat-space",
    "name": "mech-frog",
-   "hash": "80cb4dd3b3",
+   "hash": "3e66ccf337",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -393148,7 +394334,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 222400,
+   "bytes": 519256,
    "vtx": 5806,
    "grounded": true,
    "centered": true,
@@ -393177,12 +394363,32 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hero",
     "metal-steel",
     "modern",
     "plastic",
     "qua",
     "space"
+   ],
+   "anim": [
+    "Dance",
+    "Death",
+    "Hello",
+    "HitRecieve_1",
+    "HitRecieve_2",
+    "Idle",
+    "Jump",
+    "Jump_Landing",
+    "Jump_NoHeight",
+    "Kick",
+    "No",
+    "Pickup",
+    "Run",
+    "Shoot_Big",
+    "Shoot_Small",
+    "Walk",
+    "Yes"
    ],
    "thickRel": 0.76,
    "lint": [
@@ -399016,7 +400222,7 @@
   {
    "kit": "quat-sushi",
    "name": "panda",
-   "hash": "d43f6daff1",
+   "hash": "c7c277d746",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -399029,7 +400235,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 38692,
+   "bytes": 544032,
    "vtx": 956,
    "grounded": true,
    "centered": true,
@@ -399053,6 +400259,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua",
@@ -399060,6 +400267,38 @@
     "textile-cloth-light"
    ],
    "specialBand": "13,3",
+   "anim": [
+    "Assembly_End",
+    "Assembly_Loop",
+    "Assembly_Start",
+    "Chop_End",
+    "Chop_Loop",
+    "Chop_Start",
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Holding",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Pan_End",
+    "Pan_Loop",
+    "Pan_Start",
+    "Punch",
+    "Run",
+    "Run_Holding",
+    "Sitting_Eating",
+    "Sitting_End",
+    "Sitting_Idle",
+    "Sitting_Start",
+    "Sword",
+    "Walk",
+    "Walk_Holding",
+    "Wave",
+    "Yes"
+   ],
    "thickRel": 0.93,
    "lint": [
     {
@@ -399154,7 +400393,7 @@
   {
    "kit": "quat-sushi",
    "name": "rabbit-blond",
-   "hash": "4b034d66d7",
+   "hash": "c029b3c2ab",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -399167,7 +400406,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 199084,
+   "bytes": 850832,
    "vtx": 5137,
    "grounded": true,
    "centered": true,
@@ -399193,10 +400432,43 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua",
     "textile-cloth-dark"
+   ],
+   "anim": [
+    "Assembly_End",
+    "Assembly_Loop",
+    "Assembly_Start",
+    "Chop_End",
+    "Chop_Loop",
+    "Chop_Start",
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Holding",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Pan_End",
+    "Pan_Loop",
+    "Pan_Start",
+    "Punch",
+    "Run",
+    "Run_Holding",
+    "Sitting_Eating",
+    "Sitting_End",
+    "Sitting_Idle",
+    "Sitting_Start",
+    "Sword",
+    "Walk",
+    "Walk_Holding",
+    "Wave",
+    "Yes"
    ],
    "thickRel": 0.79,
    "lint": [
@@ -399215,7 +400487,7 @@
   {
    "kit": "quat-sushi",
    "name": "rabbit-cyan",
-   "hash": "20868f4f32",
+   "hash": "92c7361718",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -399228,7 +400500,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 104220,
+   "bytes": 697220,
    "vtx": 2689,
    "grounded": true,
    "centered": true,
@@ -399254,10 +400526,43 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua",
     "textile-cloth-dark"
+   ],
+   "anim": [
+    "Assembly_End",
+    "Assembly_Loop",
+    "Assembly_Start",
+    "Chop_End",
+    "Chop_Loop",
+    "Chop_Start",
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Holding",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Pan_End",
+    "Pan_Loop",
+    "Pan_Start",
+    "Punch",
+    "Run",
+    "Run_Holding",
+    "Sitting_Eating",
+    "Sitting_End",
+    "Sitting_Idle",
+    "Sitting_Start",
+    "Sword",
+    "Walk",
+    "Walk_Holding",
+    "Wave",
+    "Yes"
    ],
    "thickRel": 0.72,
    "lint": [
@@ -399276,7 +400581,7 @@
   {
    "kit": "quat-sushi",
    "name": "rabbit-grey",
-   "hash": "37a73cc976",
+   "hash": "f692a35dd1",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -399289,7 +400594,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 188900,
+   "bytes": 834964,
    "vtx": 4900,
    "grounded": true,
    "centered": true,
@@ -399315,10 +400620,43 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua",
     "textile-cloth-dark"
+   ],
+   "anim": [
+    "Assembly_End",
+    "Assembly_Loop",
+    "Assembly_Start",
+    "Chop_End",
+    "Chop_Loop",
+    "Chop_Start",
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Holding",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Pan_End",
+    "Pan_Loop",
+    "Pan_Start",
+    "Punch",
+    "Run",
+    "Run_Holding",
+    "Sitting_Eating",
+    "Sitting_End",
+    "Sitting_Idle",
+    "Sitting_Start",
+    "Sword",
+    "Walk",
+    "Walk_Holding",
+    "Wave",
+    "Yes"
    ],
    "thickRel": 0.76,
    "lint": [
@@ -399342,7 +400680,7 @@
   {
    "kit": "quat-sushi",
    "name": "rabbit-pigtails",
-   "hash": "d6405a4d59",
+   "hash": "50f93162bc",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -399355,7 +400693,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 194084,
+   "bytes": 840624,
    "vtx": 4920,
    "grounded": true,
    "centered": true,
@@ -399379,10 +400717,43 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua",
     "textile-cloth-dark"
+   ],
+   "anim": [
+    "Assembly_End",
+    "Assembly_Loop",
+    "Assembly_Start",
+    "Chop_End",
+    "Chop_Loop",
+    "Chop_Start",
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Holding",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Pan_End",
+    "Pan_Loop",
+    "Pan_Start",
+    "Punch",
+    "Run",
+    "Run_Holding",
+    "Sitting_Eating",
+    "Sitting_End",
+    "Sitting_Idle",
+    "Sitting_Start",
+    "Sword",
+    "Walk",
+    "Walk_Holding",
+    "Wave",
+    "Yes"
    ],
    "thickRel": 0.75,
    "lint": [
@@ -399396,7 +400767,7 @@
   {
    "kit": "quat-sushi",
    "name": "rabbit",
-   "hash": "7e62329e1a",
+   "hash": "64c68ca8c2",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -399409,7 +400780,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 36940,
+   "bytes": 586644,
    "vtx": 896,
    "grounded": true,
    "centered": true,
@@ -399433,6 +400804,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "qua",
@@ -399440,6 +400812,38 @@
     "textile-cloth-light"
    ],
    "specialBand": "5,2",
+   "anim": [
+    "Assembly_End",
+    "Assembly_Loop",
+    "Assembly_Start",
+    "Chop_End",
+    "Chop_Loop",
+    "Chop_Start",
+    "Death",
+    "Duck",
+    "HitReact",
+    "Idle",
+    "Idle_Holding",
+    "Jump",
+    "Jump_Idle",
+    "Jump_Land",
+    "No",
+    "Pan_End",
+    "Pan_Loop",
+    "Pan_Start",
+    "Punch",
+    "Run",
+    "Run_Holding",
+    "Sitting_Eating",
+    "Sitting_End",
+    "Sitting_Idle",
+    "Sitting_Start",
+    "Sword",
+    "Walk",
+    "Walk_Holding",
+    "Wave",
+    "Yes"
+   ],
    "thickRel": 0.72
   },
   {
