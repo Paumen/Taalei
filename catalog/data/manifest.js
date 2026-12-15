@@ -1214,5 +1214,17 @@ window.KENNEY_KITS = [
   "slug": "quat-monsters",
   "url": "https://quaternius.com/",
   "note": "Quaternius; Ultimate Monsters Bundle; source zip carries no licence file."
+ },
+ {
+  "slug": "highlands",
+  "url": null,
+  "licenseLabel": "CC0 1.0",
+  "note": "Hand-painted fantasy village buildings and props."
+ },
+ {
+  "slug": "zombies",
+  "url": "https://polyy.ai",
+  "licenseLabel": "CC0 1.0",
+  "note": "Polyy.AI 3D Zombies Pack; rigged, with idle, shamble, drag, reach and attack clips."
  }
 ]
