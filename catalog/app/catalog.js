@@ -1,12 +1,12 @@
-import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=83b855d0b6';
+import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=7f8b603835';
 import {
   layoutChips, chipName, keysWithState as keysWith, matchesState as matches,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
 } from './chiprij.js?v=9aee449527';
-import { colorSwatches, setBands } from './color-edits.js?v=85211ff018';
-import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=60f9748d91';
-import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=4768977657';
-import { mountExtractBar, setPageParts } from './extract.js?v=1eaf24cc61';
+import { colorSwatches, setBands } from './color-edits.js?v=4a7604e8f3';
+import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=44c5830ef9';
+import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=97f280a2cc';
+import { mountExtractBar, setPageParts } from './extract.js?v=f00fdb519f';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
   number, unit, dimensions, longest, kindParent, kindChain, rootRank, setKindOrder,
@@ -14,8 +14,8 @@ import {
   withParents as withParentsIn, collectColors, hydrate, WORKFILES, modelUrl, foldVariants as foldVariantsBy,
   span, glyph, flatMode, setLighting, attachViewer, watchViewers,
   makeSelection, choiceChip as makeChoiceChip, copyPathsOnClick, readStore, writeStore,
-} from './shared.js?v=5fe4866914';
-import './bouwstempel.js?v=b06f2d3fcd';
+} from './shared.js?v=07d168564d';
+import './bouwstempel.js?v=43fb072b2c';
 
 const KIT_COLORS = {
   'survival-kit': '#6cb588',
