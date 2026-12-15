@@ -308,6 +308,14 @@ const overwrite = (index, values) => {
   Buffer.from(values.buffer).copy(work.bin, (view.byteOffset ?? 0) + (acc.byteOffset ?? 0));
   return true;
 };
+if (moved.some(Boolean)) {
+  const after = box(W);
+  const delta = [(bw.lo[0] + bw.hi[0] - after.lo[0] - after.hi[0]) / 2, bw.lo[1] - after.lo[1], (bw.lo[2] + bw.hi[2] - after.lo[2] - after.hi[2]) / 2];
+  for (let v = 0; v < nv; v++) for (let k = 0; k < 3; k++) W[v * 3 + k] += delta[k];
+  for (const o of tops) wj.nodes[newIndex.get(o)].translation = wj.nodes[newIndex.get(o)].translation.map((x, k) => x + delta[k]);
+  const shift = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -delta[0], -delta[1], -delta[2], 1];
+  ibmList.forEach((m, k) => ibm.set(multiplyMatrix(m, shift), k * 16));
+}
 const pos = new Float32Array(W);
 const posBox = box(W);
 if (overwrite(prim.attributes.POSITION, pos)) Object.assign(wj.accessors[prim.attributes.POSITION], { min: posBox.lo, max: posBox.hi });
