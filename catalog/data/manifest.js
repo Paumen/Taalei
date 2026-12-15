@@ -1204,5 +1204,10 @@ window.KENNEY_KITS = [
   "url": "https://www.patreon.com/rgsdev",
   "licenseLabel": "CC0 1.0",
   "note": "By Raphael Gonçalves (Rgsdev); see kits/workfiles/rgs-proto/LICENSE.txt."
+ },
+ {
+  "slug": "quat-enemies",
+  "url": "https://quaternius.com/",
+  "note": "Quaternius; Enemies Pack and Animated Enemies; source zips carry no licence file."
  }
 ]

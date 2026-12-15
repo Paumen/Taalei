@@ -219,8 +219,8 @@ export const BRONKITS = [
   { map: 'Modular_SciFi_MegaKit', naam: 'Modular SciFi MegaKit', kit: 'quat-megakit', source: 'qua', formaat: 'gltf', alleMappen: true },
   { map: 'SciFi_Essentials_Kit', naam: 'SciFi Essentials Kit', kit: 'quat-essentials', source: 'qua', formaat: 'gltf' },
   { map: 'Cyberpunk_Game_Kit', naam: 'Cyberpunk Game Kit', kit: 'quat-cyberpunk', source: 'qua', formaat: 'glb' },
-  { map: 'Enemies_Pack', naam: 'Enemies Pack', kit: null, formaat: 'glb' },
-  { map: 'Animated_Enemies', naam: 'Animated Enemies', kit: null, formaat: 'glb' },
+  { map: 'Enemies_Pack', naam: 'Enemies Pack', kit: 'quat-enemies', source: 'qua', formaat: 'glb' },
+  { map: 'Animated_Enemies', naam: 'Animated Enemies', kit: 'quat-enemies', source: 'qua', formaat: 'glb' },
   { map: 'Lava_Tileset', naam: 'Lava Tileset', kit: 'wizp-lava', source: 'wizp', formaat: 'glb', splitsPerMesh: true },
 
   { map: 'Lowpoly_3D_Swords_CC0', naam: 'Lowpoly 3D Swords', kit: 'swords-50', formaat: 'glb' },
