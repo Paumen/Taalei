@@ -27247,7 +27247,7 @@
    "name": "Skin",
    "type": "material",
    "description": "Bare skin of a human figure: face, hands, arms.",
-   "count": 89,
+   "count": 83,
    "parent": "animal"
   },
   {
@@ -27314,7 +27314,7 @@
    "name": "Organic",
    "type": "material",
    "description": "Plant matter that is neither leaf nor wood: blooms, mushroom caps and stems, dried stalks, husks, grain.",
-   "count": 263
+   "count": 269
   },
   {
    "id": "actor",
@@ -116075,11 +116075,6 @@
      "text": "high 0.128 under min 0.6 (actor-figure)"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 3 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0114 wants min 0.026"
@@ -166498,11 +166493,6 @@
      "level": "warning",
      "check": "size",
      "text": "high 0.568 under min 0.6 (actor-figure)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 3 wants max 2"
     },
     {
      "level": "warning",
@@ -347354,12 +347344,22 @@
     "Wave",
     "Yes"
    ],
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.1272,
+     "view": "0/-89.9",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 1.06,
    "lint": [
     {
      "level": "error",
-     "check": "measures",
-     "text": "G11 bands 6 wants max 4"
+     "check": "backface",
+     "text": "12.7% of view 0/-89.9 over 5.0%: open 100.0%"
     },
     {
      "level": "warning",
@@ -347428,8 +347428,23 @@
     "Wave",
     "Yes"
    ],
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.0489,
+     "view": "0/-89.9",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 1.11,
    "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "4.9% of view 0/-89.9 over 0.5%: open 100.0%"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -347508,8 +347523,24 @@
     "Yes",
     "Run_Attack"
    ],
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.032,
+     "view": "0/-89.9",
+     "causes": {
+      "inverted": 0.27,
+      "open": 0.73
+     }
+    }
+   ],
    "thickRel": 0.92,
    "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "3.2% of view 0/-89.9 over 0.5%: open 73.0%, inverted 27.0%"
+    },
     {
      "level": "error",
      "check": "measures",
@@ -352971,11 +353002,6 @@
      "level": "warning",
      "check": "size",
      "text": "high 0.484 under min 0.6 (actor-figure)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 3 wants max 2"
     }
    ]
   },
@@ -353036,11 +353062,6 @@
      "level": "warning",
      "check": "size",
      "text": "high 0.48 under min 0.6 (actor-figure)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
     }
    ]
   },
@@ -353217,11 +353238,6 @@
      "level": "warning",
      "check": "size",
      "text": "high 0.527 under min 0.6 (actor-figure)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 6 wants max 4"
     }
    ]
   },
@@ -353286,11 +353302,6 @@
      "level": "warning",
      "check": "size",
      "text": "high 0.972 over max 0.9 (actor-figure)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 6 wants max 2"
     }
    ]
   },
@@ -369382,8 +369393,8 @@
     "animation",
     "hero",
     "qua",
-    "skin",
-    "space"
+    "space",
+    "special-organic"
    ],
    "anim": [
     "Alien_Idle"
@@ -369398,7 +369409,7 @@
     {
      "level": "error",
      "check": "palette",
-     "text": "skin wants tan taupe bark, has slate nickel"
+     "text": "special-organic wants tan camel chestnut bark terracotta amber sienna hunter moss azure ivory basalt taupe taupe-dark, has slate nickel"
     }
    ]
   },
@@ -369441,8 +369452,8 @@
     "animation",
     "hero",
     "qua",
-    "skin",
-    "space"
+    "space",
+    "special-organic"
    ],
    "anim": [
     "Alien_Idle"
@@ -369453,11 +369464,6 @@
      "level": "error",
      "check": "size",
      "text": "high 0.382 under min 0.6 (actor-figure)"
-    },
-    {
-     "level": "error",
-     "check": "palette",
-     "text": "skin wants tan taupe bark, has sienna slate"
     },
     {
      "level": "warning",
@@ -371864,14 +371870,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.17,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
-    }
-   ]
+   "thickRel": 1.17
   },
   {
    "kit": "quat-monsters",
@@ -371939,11 +371938,6 @@
    "thickRel": 0.74,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0153 wants min 0.026"
@@ -372010,11 +372004,6 @@
    "thickRel": 1.11,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0091 wants min 0.026"
@@ -372080,11 +372069,6 @@
    ],
    "thickRel": 1.41,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 2"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -372154,11 +372138,6 @@
    "thickRel": 1.53,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 6 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0137 wants min 0.026"
@@ -372222,11 +372201,6 @@
    ],
    "thickRel": 1.41,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -372292,14 +372266,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.54,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 2"
-    }
-   ]
+   "thickRel": 1.54
   },
   {
    "kit": "quat-monsters",
@@ -372367,24 +372334,34 @@
     "Weapon",
     "Yes"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0094,
+     "view": "180/20",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 0.89,
    "lint": [
     {
      "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 4"
+     "check": "backface",
+     "text": "0.9% of view 180/20 over 0.5%: open 100.0%"
     }
    ]
   },
   {
    "kit": "quat-monsters",
    "name": "bunny",
-   "hash": "89ec6b3b9c",
+   "hash": "5b06b54008",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
     0.958,
-    0.361,
+    0.362,
     0.688
    ],
    "tris": 3141,
@@ -372392,13 +372369,13 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 441220,
+   "bytes": 461216,
    "vtx": 3105,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0116,
-   "minWall": 0.0031,
+   "minWall": 0.005,
    "thick": 0.0867,
    "avgTri": 0.00021,
    "anglePct": 2,
@@ -372447,17 +372424,12 @@
     {
      "level": "error",
      "check": "measures",
-     "text": "G11 bands 6 wants max 2"
-    },
-    {
-     "level": "error",
-     "check": "measures",
      "text": "G27 minTube 0.0116 wants min 0.026"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0031 wants min 0.005"
+     "text": "G27 minWall 0.005 wants min 0.026"
     }
    ]
   },
@@ -372522,11 +372494,6 @@
    "thickRel": 1.04,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0082 wants min 0.026"
@@ -372536,7 +372503,7 @@
   {
    "kit": "quat-monsters",
    "name": "cactoro",
-   "hash": "75e2102f84",
+   "hash": "44e98e427d",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -372549,13 +372516,13 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 490596,
+   "bytes": 510072,
    "vtx": 4135,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minWall": 0.0048,
-   "thick": 0.0812,
+   "minWall": 0.0057,
+   "thick": 0.0811,
    "avgTri": 0.0003,
    "anglePct": 3,
    "pieces": 8,
@@ -372599,14 +372566,9 @@
    "thickRel": 0.67,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G11 bands 5 wants max 2"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0048 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.026"
     }
    ]
   },
@@ -372670,11 +372632,6 @@
    ],
    "thickRel": 1.91,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 2"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -372741,14 +372698,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.51,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 2"
-    }
-   ]
+   "thickRel": 1.51
   },
   {
    "kit": "quat-monsters",
@@ -372812,11 +372762,6 @@
      "text": "high 0.536 under min 0.6 (actor-figure)"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 3 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0097 wants min 0.026"
@@ -372826,7 +372771,7 @@
   {
    "kit": "quat-monsters",
    "name": "demon",
-   "hash": "79f1f99701",
+   "hash": "b0313cd0d2",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -372839,14 +372784,14 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 469100,
+   "bytes": 487504,
    "vtx": 3961,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
+   "minEdge": 0,
    "minTube": 0.0373,
-   "minWall": 0.0049,
-   "thick": 0.0999,
+   "minWall": 0.0052,
+   "thick": 0.0998,
    "avgTri": 0.0002,
    "anglePct": 2,
    "pieces": 14,
@@ -372887,14 +372832,9 @@
    "thickRel": 0.83,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G11 bands 3 wants max 2"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0049 wants min 0.005"
+     "text": "G27 minWall 0.0052 wants min 0.026"
     }
    ]
   },
@@ -372964,11 +372904,6 @@
    "thickRel": 0.83,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0143 wants min 0.026"
@@ -373032,11 +372967,6 @@
    ],
    "thickRel": 1.05,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -373107,11 +373037,6 @@
      "text": "high 0.493 under min 0.6 (actor-figure)"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0121 wants min 0.026"
@@ -373180,11 +373105,6 @@
    ],
    "thickRel": 1.2,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 6 wants max 2"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -373260,11 +373180,6 @@
    "thickRel": 0.74,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 6 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0108 wants min 0.026"
@@ -373332,14 +373247,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.92,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
-    }
-   ]
+   "thickRel": 0.92
   },
   {
    "kit": "quat-monsters",
@@ -373516,11 +373424,6 @@
    "thickRel": 0.74,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.009 wants min 0.026"
@@ -373584,11 +373487,6 @@
    ],
    "thickRel": 1.16,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -373657,11 +373555,6 @@
    ],
    "thickRel": 1.31,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 6 wants max 2"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -373732,11 +373625,6 @@
      "text": "high 0.497 under min 0.6 (actor-figure)"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0107 wants min 0.026"
@@ -373803,11 +373691,6 @@
      "level": "warning",
      "check": "size",
      "text": "high 0.593 under min 0.6 (actor-figure)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 3 wants max 2"
     }
    ]
   },
@@ -373868,11 +373751,6 @@
    "thickRel": 1.52,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 3 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0185 wants min 0.026"
@@ -373932,14 +373810,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.05,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 3 wants max 2"
-    }
-   ]
+   "thickRel": 1.05
   },
   {
    "kit": "quat-monsters",
@@ -374006,11 +373877,6 @@
    ],
    "thickRel": 0.91,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 2"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -374085,11 +373951,6 @@
     {
      "level": "error",
      "check": "measures",
-     "text": "G11 bands 7 wants max 2"
-    },
-    {
-     "level": "error",
-     "check": "measures",
      "text": "G14 bands 7 wants max 6"
     }
    ]
@@ -374150,14 +374011,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.55,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
-    }
-   ]
+   "thickRel": 1.55
   },
   {
    "kit": "quat-monsters",
@@ -374222,12 +374076,22 @@
     "Weapon",
     "Yes"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0064,
+     "view": "180/20",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 0.87,
    "lint": [
     {
      "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 2"
+     "check": "backface",
+     "text": "0.6% of view 180/20 over 0.5%: open 100.0%"
     },
     {
      "level": "warning",
@@ -374239,12 +374103,12 @@
   {
    "kit": "quat-monsters",
    "name": "ninja-blob",
-   "hash": "1a5ff737d2",
+   "hash": "a0cae977cb",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
     0.497,
-    0.533,
+    0.538,
     0.602
    ],
    "tris": 1712,
@@ -374256,11 +374120,11 @@
    "vtx": 1446,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minTube": 0.0156,
-   "minWall": 0.0132,
-   "thick": 0.2144,
-   "avgTri": 0.00057,
+   "minEdge": 0.004,
+   "minTube": 0.0269,
+   "minWall": 0.0212,
+   "thick": 0.2114,
+   "avgTri": 0.00058,
    "anglePct": 4,
    "pieces": 9,
    "vpt": 0.84,
@@ -374294,33 +374158,28 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.78,
+   "thickRel": 1.75,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0156 wants min 0.026"
-    },
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0132 wants min 0.026"
+     "text": "G27 minWall 0.0212 wants min 0.026"
     }
    ]
   },
   {
    "kit": "quat-monsters",
    "name": "ninja",
-   "hash": "c43bdcef3a",
+   "hash": "7cf28cba2e",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
     0.93,
-    0.61,
+    0.611,
     0.604
    ],
    "tris": 3054,
-   "tpu": 7691,
+   "tpu": 7678,
    "mat": 1,
    "bands": 6,
    "calls": 1,
@@ -374329,10 +374188,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0131,
-   "minWall": 0.0111,
-   "thick": 0.1033,
-   "avgTri": 0.00025,
+   "minTube": 0.0269,
+   "minWall": 0.0123,
+   "thick": 0.1025,
+   "avgTri": 0.00026,
    "anglePct": 2,
    "pieces": 14,
    "vpt": 1.11,
@@ -374376,17 +374235,12 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.86,
+   "thickRel": 0.85,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0131 wants min 0.026"
-    },
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0111 wants min 0.026"
+     "text": "G27 minWall 0.0123 wants min 0.026"
     }
    ]
   },
@@ -374458,11 +374312,6 @@
     {
      "level": "error",
      "check": "measures",
-     "text": "G11 bands 7 wants max 2"
-    },
-    {
-     "level": "error",
-     "check": "measures",
      "text": "G14 bands 7 wants max 6"
     },
     {
@@ -374475,7 +374324,7 @@
   {
    "kit": "quat-monsters",
    "name": "orc",
-   "hash": "3cd4afafd5",
+   "hash": "be8be019f4",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -374493,7 +374342,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0157,
+   "minTube": 0.0336,
    "minWall": 0.007,
    "thick": 0.1016,
    "avgTri": 0.00019,
@@ -374553,17 +374402,7 @@
     {
      "level": "error",
      "check": "measures",
-     "text": "G11 bands 10 wants max 6"
-    },
-    {
-     "level": "error",
-     "check": "measures",
      "text": "G14 bands 10 wants max 6"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0157 wants min 0.026"
     },
     {
      "level": "warning",
@@ -374635,11 +374474,6 @@
      "level": "warning",
      "check": "size",
      "text": "high 0.577 under min 0.6 (actor-figure)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
     }
    ]
   },
@@ -374699,14 +374533,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 2.12,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 4 wants max 2"
-    }
-   ]
+   "thickRel": 2.12
   },
   {
    "kit": "quat-monsters",
@@ -374770,11 +374597,6 @@
    "thickRel": 1.31,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 6 wants max 2"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0104 wants min 0.026"
@@ -374784,7 +374606,7 @@
   {
    "kit": "quat-monsters",
    "name": "tribal",
-   "hash": "30961c1845",
+   "hash": "d2e3a8643a",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -374797,13 +374619,13 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 253648,
+   "bytes": 260988,
    "vtx": 2419,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0028,
-   "thick": 0.0864,
+   "minWall": 0.0051,
+   "thick": 0.0862,
    "avgTri": 0.0004,
    "anglePct": 3,
    "pieces": 11,
@@ -374841,21 +374663,16 @@
    "thickRel": 0.72,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G11 bands 5 wants max 2"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0028 wants min 0.005"
+     "text": "G27 minWall 0.0051 wants min 0.026"
     }
    ]
   },
   {
    "kit": "quat-monsters",
    "name": "wizard",
-   "hash": "527957901b",
+   "hash": "79ab62d3f9",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -374863,22 +374680,22 @@
     0.55,
     0.619
    ],
-   "tris": 1226,
-   "tpu": 3574,
+   "tris": 1308,
+   "tpu": 3813,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 86780,
-   "vtx": 1004,
+   "bytes": 94888,
+   "vtx": 1140,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0167,
-   "thick": 0.1862,
-   "avgTri": 0.0009,
+   "minWall": 0.0194,
+   "thick": 0.1865,
+   "avgTri": 0.00096,
    "anglePct": 2,
    "pieces": 4,
-   "vpt": 0.82,
+   "vpt": 0.87,
    "cells": [
     "6,1",
     "3,1",
@@ -374910,27 +374727,12 @@
     "Walk",
     "Yes"
    ],
-   "backface": [
-    {
-     "side": "below",
-     "share": 0.0551,
-     "view": "0/-89.9",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
    "thickRel": 1.55,
    "lint": [
     {
-     "level": "error",
-     "check": "backface",
-     "text": "5.5% of view 0/-89.9 over 5.0%: open 100.0%"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0167 wants min 0.026"
+     "text": "G27 minWall 0.0194 wants min 0.026"
     }
    ]
   },
@@ -374994,14 +374796,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.82,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 6 wants max 2"
-    }
-   ]
+   "thickRel": 1.82
   },
   {
    "kit": "quat-monsters",
@@ -375070,11 +374865,6 @@
    ],
    "thickRel": 0.96,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 6 wants max 2"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -380973,7 +380763,7 @@
   {
    "kit": "quat-pirate",
    "name": "shark-mako",
-   "hash": "f3dc28b593",
+   "hash": "6247c6dc14",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -380991,7 +380781,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0223,
+   "minTube": 0.027,
    "minWall": 0.0116,
    "thick": 0.0955,
    "avgTri": 0.00014,
@@ -381038,12 +380828,23 @@
     "Wave",
     "Yes"
    ],
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.0363,
+     "view": "0/-89.9",
+     "causes": {
+      "inverted": 0.26,
+      "open": 0.74
+     }
+    }
+   ],
    "thickRel": 0.79,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0223 wants min 0.026"
+     "level": "warning",
+     "check": "backface",
+     "text": "3.6% of view 0/-89.9 over 0.5%: open 74.0%, inverted 26.0%"
     },
     {
      "level": "warning",
@@ -381122,12 +380923,28 @@
     "Wave",
     "Yes"
    ],
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.0423,
+     "view": "0/-89.9",
+     "causes": {
+      "open": 1,
+      "inverted": 0
+     }
+    }
+   ],
    "thickRel": 0.69,
    "lint": [
     {
      "level": "warning",
      "check": "size",
      "text": "high 0.598 under min 0.6 (actor-figure)"
+    },
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "4.2% of view 0/-89.9 over 0.5%: open 100.0%"
     },
     {
      "level": "warning",
@@ -397443,8 +397260,8 @@
     "animation",
     "hero",
     "qua",
-    "skin",
-    "space"
+    "space",
+    "special-organic"
    ],
    "anim": [
     "Death",
@@ -397456,19 +397273,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 2.23,
-   "lint": [
-    {
-     "level": "error",
-     "check": "palette",
-     "text": "skin wants tan taupe bark, has hunter slate ivory"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 3 wants max 2"
-    }
-   ]
+   "thickRel": 2.23
   },
   {
    "kit": "quat-space",
@@ -397511,8 +397316,8 @@
     "animation",
     "hero",
     "qua",
-    "skin",
-    "space"
+    "space",
+    "special-organic"
    ],
    "anim": [
     "Death",
@@ -397530,19 +397335,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.71,
-   "lint": [
-    {
-     "level": "error",
-     "check": "palette",
-     "text": "skin wants tan taupe bark, has hunter slate ivory"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 3 wants max 2"
-    }
-   ]
+   "thickRel": 0.71
   },
   {
    "kit": "quat-space",
@@ -397585,8 +397378,8 @@
     "animation",
     "hero",
     "qua",
-    "skin",
-    "space"
+    "space",
+    "special-organic"
    ],
    "anim": [
     "Death",
@@ -397604,27 +397397,17 @@
      "level": "error",
      "check": "size",
      "text": "high 0.369 under min 0.6 (actor-figure)"
-    },
-    {
-     "level": "error",
-     "check": "palette",
-     "text": "skin wants tan taupe bark, has hunter slate ivory"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 3 wants max 2"
     }
    ]
   },
   {
    "kit": "quat-space",
    "name": "astronaut-bug",
-   "hash": "4884fdd453",
+   "hash": "45a778a9bd",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
-    1.153,
+    1.154,
     0.239,
     0.615
    ],
@@ -397633,14 +397416,14 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 611944,
+   "bytes": 639048,
    "vtx": 4801,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0334,
-   "minWall": 0.0021,
-   "thick": 0.1084,
+   "minWall": 0.0056,
+   "thick": 0.1085,
    "avgTri": 0.0002,
    "anglePct": 2,
    "pieces": 19,
@@ -397691,16 +397474,16 @@
    "thickRel": 0.9,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0021 wants min 0.005"
+     "text": "G27 minWall 0.0056 wants min 0.026"
     }
    ]
   },
   {
    "kit": "quat-space",
    "name": "astronaut-flamingo",
-   "hash": "871106bda1",
+   "hash": "30331d9728",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -397713,13 +397496,13 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 602688,
+   "bytes": 629796,
    "vtx": 4651,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0289,
-   "minWall": 0.0032,
+   "minWall": 0.0057,
    "thick": 0.1058,
    "avgTri": 0.0002,
    "anglePct": 3,
@@ -397772,16 +397555,16 @@
    "thickRel": 0.88,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0032 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.026"
     }
    ]
   },
   {
    "kit": "quat-space",
    "name": "astronaut-frog",
-   "hash": "e5957ba3d3",
+   "hash": "fcd58b5ac9",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -397794,13 +397577,13 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 620740,
+   "bytes": 647844,
    "vtx": 4939,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0285,
-   "minWall": 0.003,
+   "minWall": 0.006,
    "thick": 0.115,
    "avgTri": 0.0002,
    "anglePct": 3,
@@ -397828,8 +397611,8 @@
     "modern",
     "plastic",
     "qua",
-    "skin",
     "space",
+    "special-organic",
     "textile-cloth-light"
    ],
    "anim": [
@@ -397860,14 +397643,9 @@
      "text": "high 0.591 under min 0.6 (actor-figure)"
     },
     {
-     "level": "error",
-     "check": "palette",
-     "text": "skin wants tan taupe bark, has ivory slate basalt nickel moss terracotta"
-    },
-    {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.003 wants min 0.005"
+     "text": "G27 minWall 0.006 wants min 0.026"
     }
    ]
   },
@@ -404843,11 +404621,6 @@
    "thickRel": 0.82,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 4"
-    },
-    {
      "level": "warning",
      "check": "measures",
      "text": "G27 minWall 0.0112 wants min 0.026"
@@ -404857,7 +404630,7 @@
   {
    "kit": "quat-sushi",
    "name": "rabbit-cyan",
-   "hash": "33b21891c5",
+   "hash": "987243a81e",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -404882,7 +404655,7 @@
    "pieces": 9,
    "vpt": 1.06,
    "cells": [
-    "15,3",
+    "1,1",
     "6,1",
     "5,2",
     "5,0",
@@ -404890,8 +404663,8 @@
    ],
    "colors": [
     "#1564a4",
+    "#21552a",
     "#3a3e4b",
-    "#7a8491",
     "#c8714b",
     "#dbd0b5"
    ],
@@ -404934,24 +404707,12 @@
     "Wave",
     "Yes"
    ],
-   "thickRel": 0.75,
-   "lint": [
-    {
-     "level": "error",
-     "check": "palette",
-     "text": "textile-cloth-dark wants sienna hunter, has nickel slate ivory terracotta azure"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 4"
-    }
-   ]
+   "thickRel": 0.75
   },
   {
    "kit": "quat-sushi",
    "name": "rabbit-grey",
-   "hash": "f80bc6b7c3",
+   "hash": "fd28579e74",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -404976,15 +404737,15 @@
    "pieces": 23,
    "vpt": 1.03,
    "cells": [
-    "13,3",
+    "1,1",
     "6,1",
     "5,2",
     "5,0",
     "15,3"
    ],
    "colors": [
+    "#21552a",
     "#3a3e4b",
-    "#59534e",
     "#7a8491",
     "#c8714b",
     "#dbd0b5"
@@ -405030,16 +404791,6 @@
    ],
    "thickRel": 0.79,
    "lint": [
-    {
-     "level": "error",
-     "check": "palette",
-     "text": "textile-cloth-dark wants sienna hunter, has basalt slate ivory terracotta nickel"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G11 bands 5 wants max 4"
-    },
     {
      "level": "warning",
      "check": "measures",
