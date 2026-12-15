@@ -29,7 +29,6 @@ const BROW_V = 131;
 const MOVE = { from: 15, to: 62, by: 17 / 57.7 };
 export const TALL = 1.3;
 const WARP_V = [[85, 85], [100, 100 - 10 * (TALL - 1)], [136, 146 - 10 * TALL], [161, 146 + 15 * TALL], [193, 193]];
-const LOWER = { grow: 1.4, down: 0.006, gap: 0.004, chin: 0.006 };
 
 const bend = (pts, x) => {
   if (x <= pts[0][0] || x >= pts.at(-1)[0]) return x;
@@ -45,6 +44,8 @@ export const toFace = (eye) => ([u, w]) => {
   if (v <= MOUTH.v) return [x, eye.y - (v - EYE.v) * (eye.y - MOUTH.y) / (MOUTH.v - EYE.v)];
   return [x, MOUTH.y - (v - MOUTH.v) * (MOUTH.y - CHIN.y) / (CHIN.v - MOUTH.v)];
 };
+
+const frontOn = (eye) => ([u, w]) => [eye.x * (u - EYE.u) / EYE.half, eye.y - (w - EYE.v) * eye.x / EYE.half];
 
 const area = (ring) => ring.reduce((s, p, i) => { const q = ring[(i + 1) % ring.length]; return s + p[0] * q[1] - q[0] * p[1]; }, 0) / 2;
 
@@ -160,8 +161,8 @@ function frontTris(face, color) {
     const n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
     const len = Math.hypot(...n), c = [0, 2].map((i) => (Q[0][i] + Q[1][i] + Q[2][i]) / 3), r = Math.hypot(...c);
     if (!len || (n[0] * c[0] + n[2] * c[1]) / (len * r) < MIN_NZ) continue;
-    const P = Q.map(([x, y, z]) => [Math.atan2(x, z), y, Math.hypot(x, z)]);
-    if (P.some((p) => Math.abs(p[0]) > MAX_ANGLE)) continue;
+    if (Q.some(([x, , z]) => Math.abs(Math.atan2(x, z)) > MAX_ANGLE)) continue;
+    const P = Q.map((q) => [...q]);
     out.push({ t, P, Q, n: n.map((x) => x / len), min: [Math.min(P[0][0], P[1][0], P[2][0]), Math.min(P[0][1], P[1][1], P[2][1])], max: [Math.max(P[0][0], P[1][0], P[2][0]), Math.max(P[0][1], P[1][1], P[2][1])] });
   }
   return out;
@@ -244,45 +245,10 @@ function fill(rings) {
   return tris;
 }
 
-function enlarge(front, eye, layers, map) {
-  const tris = layers.flatMap((l) => l.tris);
-  const parent = tris.map((_, i) => i);
-  const find = (x) => { while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; } return x; };
-  const seen = new Map();
-  tris.forEach((t, i) => t.forEach((p) => {
-    const key = `${p[0].toFixed(4)},${p[1].toFixed(4)}`;
-    if (seen.has(key)) parent[find(i)] = find(seen.get(key)); else seen.set(key, i);
-  }));
-  const box = new Map();
-  tris.forEach((t, i) => t.forEach(([u, v]) => {
-    const r = find(i), b = box.get(r) ?? [Infinity, -Infinity, Infinity];
-    box.set(r, [Math.min(b[0], u), Math.max(b[1], u), Math.min(b[2], v)]);
-  }));
-  const R = eye.x / Math.sin(eye.a);
-  const roof = eye.y - LOWER.gap;
-  const group = tris.filter((_, i) => {
-    const [u0, u1, v0] = box.get(find(i));
-    const top = map([EYE.u, v0])[1];
-    return top < roof && top > MOUTH.y && (u0 > EYE.u || u1 < EYE.u);
-  });
-  const out = new Map();
-  if (!group.length) return out;
-  const w = group.flat().map((p) => { const [a, y] = map(p); return [a * R, y]; });
-  const lo = [Math.min(...w.map((q) => q[0])), Math.min(...w.map((q) => q[1]))], hi = [Math.max(...w.map((q) => q[0])), Math.max(...w.map((q) => q[1]))];
-  const chin = Math.min(...front.filter((f) => f.P.some((q) => Math.abs(q[0]) < 0.2)).flatMap((f) => f.P.map((q) => q[1]))) + LOWER.chin;
-  const g = Math.min(LOWER.grow, (roof - chin) / (hi[1] - lo[1]));
-  const c = [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2];
-  const half = (hi[1] - lo[1]) * g / 2;
-  const cy = Math.min(roof - half, Math.max(chin + half, c[1] - LOWER.down));
-  const move = ([a, y]) => [(c[0] + (a * R - c[0]) * g) / R, cy + (y - c[1]) * g];
-  for (const t of group) out.set(t, move);
-  return out;
-}
-
-function project(face, eye, layers, color, lower) {
+function project(face, eye, layers, color) {
   const front = frontTris(face, color);
   const plane = planes(front);
-  const map = toFace(eye);
+  const map = frontOn(eye);
   const pos = [], nrm = [], uv = [], joints = [], weights = [];
   const containing = (ids, p) => {
     let best = null;
@@ -293,16 +259,12 @@ function project(face, eye, layers, color, lower) {
     }
     return best.f;
   };
-  const moved = lower ? enlarge(front, eye, layers, map) : new Map();
   layers.forEach((layer, k) => {
     const cell = snap(layer.rgb, color);
     const groups = new Map();
     for (const tri of layer.tris) {
-      const move = moved.get(tri) ?? ((p) => p);
-      const cuts = [[0, EYE.v], [0, MOUTH.v], ...WARP_V.map(([v]) => [0, v]), ...[-MOVE.to, -EYE.half, -MOVE.from, 0, MOVE.from, EYE.half, MOVE.to].map((d) => [EYE.u + d, 0])];
-      const pieces = cuts.reduce((list, [cu, cv]) => list.flatMap((poly) => (cv ? [clipHalf(poly, [0, cv], [1, cv]), clipHalf(poly, [1, cv], [0, cv])] : [clipHalf(poly, [cu, 0], [cu, 1]), clipHalf(poly, [cu, 1], [cu, 0])])).filter((p) => p.length >= 3), [tri]);
-      for (const piece of pieces) {
-        const m = piece.map(map).map(move);
+      {
+        const m = tri.map(map);
         const lo = [Math.min(...m.map((p) => p[0])), Math.min(...m.map((p) => p[1]))], hi = [Math.max(...m.map((p) => p[0])), Math.max(...m.map((p) => p[1]))];
         front.forEach((f, i) => {
           if (f.max[0] < lo[0] || f.min[0] > hi[0] || f.max[1] < lo[1] || f.min[1] > hi[1]) return;
@@ -352,7 +314,7 @@ const frontDepth = (face, color) => {
   const front = frontTris(face, color);
   const out = [];
   for (let i = 0; i <= 30; i++) for (let j = 0; j <= 30; j++) {
-    const p = [-1.5 + i * 0.1, 0.35 + j * 0.0115];
+    const p = [-0.15 + i * 0.01, 0.35 + j * 0.0115];
     const f = topAt(front, p);
     const l = f && bary(f.P, p);
     out.push(f ? l[0] * f.P[0][2] + l[1] * f.P[1][2] + l[2] * f.P[2][2] : null);
@@ -419,7 +381,7 @@ export function buildPaints(faces, plainFace, out) {
     const colours = new Set();
     for (const { ids, rep, eye } of shapes) {
       const { glb, soup } = faces.get(rep);
-      const paint = project(soup, eye, layers, color, slot === 'paint');
+      const paint = project(soup, eye, layers, color);
       const name = rep === plainFace ? id : `${id}.${rep}`;
       writeSkinnedPart(join(out, `${name}.glb`), glb, paint, name, { taalei: { part: slot, from: `tools/chars/paints/${file}`, face: rep } });
       for (const f of ids) fits[f] = name;
