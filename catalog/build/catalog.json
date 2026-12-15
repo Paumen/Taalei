@@ -237,7 +237,7 @@
    ],
    "kitCheck": {
     "factor": 0.96,
-    "kinds": 46
+    "kinds": 45
    }
   },
   {
@@ -3191,7 +3191,7 @@
    },
    "kitCheck": {
     "factor": 1.09,
-    "kinds": 16
+    "kinds": 15
    }
   },
   {
@@ -3308,7 +3308,7 @@
    },
    "kitCheck": {
     "factor": 0.97,
-    "kinds": 29
+    "kinds": 28
    }
   },
   {
@@ -4252,7 +4252,7 @@
    ],
    "kitCheck": {
     "factor": 0.93,
-    "kinds": 26
+    "kinds": 25
    }
   },
   {
@@ -5051,8 +5051,8 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 1,
-    "kinds": 40
+    "factor": 0.99,
+    "kinds": 39
    }
   },
   {
@@ -27582,7 +27582,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 677
+   "count": 684
   },
   {
    "id": "infra-marker",
@@ -27962,7 +27962,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 118
+   "count": 105
   },
   {
    "id": "sweep-weaponrack",
@@ -27983,14 +27983,14 @@
    "name": "Portable",
    "type": "kind",
    "description": "Set up for a while and taken away again: portable toilets, scaffolding, stages, menus, with ladders, floor signs and canopies below.",
-   "count": 87
+   "count": 77
   },
   {
    "id": "sweep-portable-canopy",
    "name": "Canopy",
    "type": "kind",
    "description": "Sheltered pitch under cloth or board: stall, market stand, awning, tent.",
-   "count": 45,
+   "count": 38,
    "color": "#d8a05a"
   },
   {
@@ -28005,14 +28005,7 @@
    "name": "Gazebo",
    "type": "kind",
    "description": "Open-sided roofed shelter: gazebo, event tent, party tent, pavilion.",
-   "count": 9
-  },
-  {
-   "id": "sweep-portable-canopy-shelter",
-   "name": "Shelter",
-   "type": "kind",
-   "description": "shelter, bus shelter, porch, pergola",
-   "count": 5
+   "count": 7
   },
   {
    "id": "sweep-portable-canopy-tent",
@@ -28047,7 +28040,7 @@
    "name": "Floor sign",
    "type": "kind",
    "description": "Freestanding sign on the floor: wet floor sign, caution sign, A-frame board.",
-   "count": 8
+   "count": 5
   },
   {
    "id": "building",
@@ -31160,7 +31153,7 @@
    "name": "Kitchenware",
    "type": "kind",
    "description": "Thing you cook in, serve on, or eat or drink from.",
-   "count": 310
+   "count": 313
   },
   {
    "id": "kitchenware-jug",
@@ -31461,7 +31454,7 @@
    "name": "Writing",
    "type": "kind",
    "description": "Made to carry, make or show writing or drawing: things to read, things to write with, and things to write on or pin to. Not: painting gear, cutting tools.",
-   "count": 138
+   "count": 141
   },
   {
    "id": "writing-tools",
@@ -31524,7 +31517,7 @@
    "name": "Board",
    "type": "kind",
    "description": "Board with text read up close that changes: chalkboard, notice board, corkboard, menu, price card. Not: signs that name or point to a place (→ infra-marker).",
-   "count": 15
+   "count": 18
   },
   {
    "id": "writing-office",
@@ -33428,7 +33421,6 @@
   "storage-trough",
   "sweep-portable-canopy",
   "sweep-portable-canopy-gazebo",
-  "sweep-portable-canopy-shelter",
   "sweep-portable-canopy-stall",
   "sweep-portable-canopy-tent",
   "sweep-portable-canopy-tent-camping",
@@ -36489,12 +36481,6 @@
    "longest.max": 3,
    "tpu.max": 5000
   },
-  "sweep-portable-canopy-shelter": {
-   "high.max": 8,
-   "longest.min": 1,
-   "longest.max": 1.8,
-   "tpu.max": 5000
-  },
   "sweep-portable-canopy-stall": {
    "high.max": 8,
    "longest.min": 0.7,
@@ -38780,7 +38766,7 @@
    "collection": "3dm",
    "name": "bus-shelter",
    "hash": "d51eba0820",
-   "kind": "sweep-portable-canopy-shelter",
+   "kind": "infra",
    "size": "m",
    "wdh": [
     1.202,
@@ -38821,7 +38807,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.61,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "warning",
@@ -39029,7 +39015,7 @@
     "plastic",
     "textile-cloth-light"
    ],
-   "thickRel": 0.75,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -39082,7 +39068,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.96,
+   "thickRel": 0.93,
    "lint": [
     {
      "level": "error",
@@ -41555,7 +41541,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.78
   },
   {
    "kit": "3dm-medieval",
@@ -51155,7 +51141,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.55
   },
   {
    "kit": "bedroom",
@@ -53519,7 +53505,7 @@
    "kit": "cooking-assets",
    "name": "funnel",
    "hash": "49e4b39ac7",
-   "kind": "sweep",
+   "kind": "kitchenware",
    "size": "s",
    "wdh": [
     0.16,
@@ -53553,7 +53539,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.45,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "warning",
@@ -54175,7 +54161,7 @@
     "mab",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.38,
+   "thickRel": 1.4,
    "lint": [
     {
      "level": "warning",
@@ -54542,7 +54528,7 @@
     "scale-big",
     "wood-dark"
    ],
-   "thickRel": 3.49,
+   "thickRel": 3.52,
    "lint": [
     {
      "level": "warning",
@@ -55180,7 +55166,7 @@
     "mab",
     "metal-steel"
    ],
-   "thickRel": 3.71,
+   "thickRel": 3.74,
    "lint": [
     {
      "level": "warning",
@@ -59575,7 +59561,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.79
+   "thickRel": 2.82
   },
   {
    "kit": "emace-village",
@@ -100530,7 +100516,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.73,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "warning",
@@ -107011,7 +106997,7 @@
     "wood-dark"
    ],
    "variant": "isa-bakery/wall-sign-large",
-   "thickRel": 1.04
+   "thickRel": 1.03
   },
   {
    "kit": "isa-bakery",
@@ -116419,7 +116405,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.73
+   "thickRel": 2.76
   },
   {
    "kit": "isa-picnic",
@@ -122230,7 +122216,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 2.91
+   "thickRel": 2.94
   },
   {
    "kit": "jb-kitchen",
@@ -136387,7 +136373,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.01
   },
   {
    "kit": "kay-dun-2",
@@ -160500,7 +160486,7 @@
     "textile-cloth-light",
     "wood-dark"
    ],
-   "thickRel": 1.34
+   "thickRel": 1.47
   },
   {
    "kit": "kay-hexagon",
@@ -161546,7 +161532,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 1.05
+   "thickRel": 1
   },
   {
    "kit": "kay-hexagon",
@@ -168517,7 +168503,7 @@
     "plastic"
    ],
    "variant": "kay-mixed/water-bottle-a",
-   "thickRel": 3.52
+   "thickRel": 3.55
   },
   {
    "kit": "kay-mixed",
@@ -168561,7 +168547,7 @@
     "plastic"
    ],
    "variant": "kay-mixed/water-bottle-a",
-   "thickRel": 3.52
+   "thickRel": 3.55
   },
   {
    "kit": "kay-mixed",
@@ -171168,7 +171154,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.03
+   "thickRel": 0.97
   },
   {
    "kit": "kay-platformer",
@@ -188115,7 +188101,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.17
+   "thickRel": 1.11
   },
   {
    "kit": "ken-arena",
@@ -195519,7 +195505,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-commercial/parasol-table-a",
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "ken-commercial",
@@ -195570,7 +195556,7 @@
    ],
    "variant": "ken-commercial/parasol-table-a",
    "recolourOf": "ken-commercial/parasol-table-a",
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "ken-commercial",
@@ -203211,7 +203197,7 @@
    "kit": "ken-food",
    "name": "cookie-cutter",
    "hash": "deec77e514",
-   "kind": "sweep",
+   "kind": "kitchenware",
    "size": "s",
    "wdh": [
     0.145,
@@ -203244,7 +203230,7 @@
     "ken",
     "metal-steel"
    ],
-   "thickRel": 0.5,
+   "thickRel": 0.59,
    "lint": [
     {
      "level": "warning",
@@ -205573,7 +205559,7 @@
     "scale-big",
     "wood-dark"
    ],
-   "thickRel": 3.6
+   "thickRel": 3.64
   },
   {
    "kit": "ken-food",
@@ -230811,7 +230797,7 @@
    "kit": "ken-pirate",
    "name": "structure-roof",
    "hash": "1602f66076",
-   "kind": "sweep-portable-canopy-shelter",
+   "kind": "infra",
    "size": "m",
    "wdh": [
     0.926,
@@ -230849,7 +230835,7 @@
     "wood-light"
    ],
    "variant": "ken-pirate/structure",
-   "thickRel": 1.58
+   "thickRel": 1.69
   },
   {
    "kit": "ken-pirate",
@@ -236106,7 +236092,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 2.2,
+   "thickRel": 2.21,
    "lint": [
     {
      "level": "warning",
@@ -236163,7 +236149,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.49
+   "thickRel": 1.5
   },
   {
    "kit": "ken-racing",
@@ -236260,7 +236246,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.58
+   "thickRel": 1.59
   },
   {
    "kit": "ken-racing",
@@ -236307,7 +236293,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 2.19
+   "thickRel": 2.2
   },
   {
    "kit": "ken-racing",
@@ -237618,7 +237604,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/tent",
-   "thickRel": 1.27,
+   "thickRel": 1.39,
    "lint": [
     {
      "level": "warning",
@@ -237668,7 +237654,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/tent",
-   "thickRel": 0.91,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -237718,7 +237704,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/tent",
-   "thickRel": 1.35
+   "thickRel": 1.49
   },
   {
    "kit": "ken-racing",
@@ -237762,7 +237748,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/tent-roof",
-   "thickRel": 0.91,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -237822,7 +237808,7 @@
      }
     }
    ],
-   "thickRel": 1.27,
+   "thickRel": 1.39,
    "lint": [
     {
      "level": "error",
@@ -237872,7 +237858,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/tent",
-   "thickRel": 1
+   "thickRel": 1.1
   },
   {
    "kit": "ken-racing",
@@ -238279,7 +238265,7 @@
     "wood-mid"
    ],
    "variant": "ken-roads/electricity-pole",
-   "thickRel": 1.4
+   "thickRel": 1.41
   },
   {
    "kit": "ken-roads",
@@ -253602,7 +253588,7 @@
    "kit": "ken-survival",
    "name": "structure-canvas",
    "hash": "46bb2b1a84",
-   "kind": "sweep-portable-canopy-shelter",
+   "kind": "infra",
    "size": "m",
    "wdh": [
     1.003,
@@ -253642,7 +253628,7 @@
     "wood-dark"
    ],
    "variant": "ken-survival/structure-canvas",
-   "thickRel": 0.58,
+   "thickRel": 0.62,
    "lint": [
     {
      "level": "warning",
@@ -253795,7 +253781,7 @@
    "kit": "ken-survival",
    "name": "structure-metal-roof",
    "hash": "cb1227b3f9",
-   "kind": "sweep-portable-canopy-shelter",
+   "kind": "infra",
    "size": "m",
    "wdh": [
     1,
@@ -253835,7 +253821,7 @@
     "metal-iron-mid"
    ],
    "variant": "ken-survival/structure-metal",
-   "thickRel": 0.82
+   "thickRel": 0.88
   },
   {
    "kit": "ken-survival",
@@ -253930,7 +253916,7 @@
    "kit": "ken-survival",
    "name": "structure-roof",
    "hash": "66568c7555",
-   "kind": "sweep-portable-canopy-shelter",
+   "kind": "infra",
    "size": "l",
    "wdh": [
     1,
@@ -253970,7 +253956,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.92
   },
   {
    "kit": "ken-survival",
@@ -271202,7 +271188,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 2.83
+   "thickRel": 2.75
   },
   {
    "kit": "lpa-construction",
@@ -271247,7 +271233,7 @@
     "plastic"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 1
+   "thickRel": 0.97
   },
   {
    "kit": "lpa-construction",
@@ -271424,7 +271410,7 @@
     "wood-light"
    ],
    "variant": "lpa-construction/scaffolding-a",
-   "thickRel": 0.83
+   "thickRel": 0.81
   },
   {
    "kit": "lpa-construction",
@@ -271469,7 +271455,7 @@
     "wood-light"
    ],
    "variant": "lpa-construction/scaffolding-a",
-   "thickRel": 0.49
+   "thickRel": 0.48
   },
   {
    "kit": "lpa-construction",
@@ -272196,7 +272182,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.84
   },
   {
    "kit": "lpa-construction",
@@ -275598,7 +275584,7 @@
     "lpa",
     "wood-mid"
    ],
-   "thickRel": 2.03
+   "thickRel": 2.05
   },
   {
    "kit": "lpa-home",
@@ -299513,7 +299499,7 @@
    "kit": "m3-base",
    "name": "funnel",
    "hash": "a98175ebbe",
-   "kind": "sweep",
+   "kind": "kitchenware",
    "size": "s",
    "wdh": [
     0.23,
@@ -299546,7 +299532,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.41,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
@@ -302630,7 +302616,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.52
+   "thickRel": 1.53
   },
   {
    "kit": "m3-base",
@@ -308695,7 +308681,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/mortar-and-pestle-01",
-   "thickRel": 1.11,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "warning",
@@ -308743,7 +308729,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/mortar-and-pestle-01",
-   "thickRel": 1.06,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
@@ -312079,7 +312065,7 @@
    "kit": "m3-base",
    "name": "pavement-sign",
    "hash": "2184f7b415",
-   "kind": "sweep-portable-floorsign",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.57,
@@ -312116,7 +312102,7 @@
     "metal-iron-dark",
     "wood-mid"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -317216,7 +317202,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 2.91,
+   "thickRel": 2.94,
    "lint": [
     {
      "level": "warning",
@@ -317352,7 +317338,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.74,
+   "thickRel": 0.7,
    "lint": [
     {
      "level": "warning",
@@ -320213,7 +320199,7 @@
    "kit": "m3-base",
    "name": "standing-floor-chalkboard-01",
    "hash": "c1a9fd3d76",
-   "kind": "sweep-portable-floorsign",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.437,
@@ -320252,13 +320238,13 @@
     "wood-mid"
    ],
    "variant": "m3-base/standing-floor-chalkboard-01",
-   "thickRel": 1.21
+   "thickRel": 1.26
   },
   {
    "kit": "m3-base",
    "name": "standing-floor-chalkboard-02",
    "hash": "c351a75e96",
-   "kind": "sweep-portable-floorsign",
+   "kind": "writing-board",
    "size": "m",
    "wdh": [
     0.45,
@@ -320297,7 +320283,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/standing-floor-chalkboard-01",
-   "thickRel": 1.19
+   "thickRel": 1.24
   },
   {
    "kit": "m3-base",
@@ -324795,7 +324781,7 @@
      }
     }
    ],
-   "thickRel": 1.08,
+   "thickRel": 1.01,
    "lint": [
     {
      "level": "warning",
@@ -342914,8 +342900,24 @@
     "skin",
     "textile-cloth-dark"
    ],
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.0326,
+     "view": "0/-89.9",
+     "causes": {
+      "inverted": 0.26,
+      "open": 0.74
+     }
+    }
+   ],
    "thickRel": 0.78,
    "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "3.3% of view 0/-89.9 over 0.5%: open 74.0%, inverted 26.0%"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -363879,7 +363881,7 @@
    "collection": "quat-medieval",
    "name": "gazebo",
    "hash": "10cf666acd",
-   "kind": "sweep-portable-canopy-gazebo",
+   "kind": "infra",
    "size": "m",
    "wdh": [
     1.185,
@@ -363916,24 +363918,7 @@
     "qua",
     "wood-dark"
    ],
-   "backface": [
-    {
-     "side": "below",
-     "share": 0.0329,
-     "view": "0/-89.9",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
-   "thickRel": 0.72,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "3.3% of view 0/-89.9 over 0.5%: open 100.0%"
-    }
-   ]
+   "thickRel": 0.86
   },
   {
    "kit": "quat-medieval",
@@ -372917,8 +372902,24 @@
     "skin",
     "textile-cloth-mid"
    ],
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.0372,
+     "view": "0/-89.9",
+     "causes": {
+      "inverted": 0.28,
+      "open": 0.72
+     }
+    }
+   ],
    "thickRel": 0.8,
    "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "3.7% of view 0/-89.9 over 0.5%: open 72.0%, inverted 28.0%"
+    },
     {
      "level": "error",
      "check": "measures",
@@ -372984,12 +372985,27 @@
     "skin",
     "textile-cloth-mid"
    ],
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.0415,
+     "view": "0/-89.9",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 0.7,
    "lint": [
     {
      "level": "warning",
      "check": "size",
      "text": "high 0.598 under min 0.6 (actor-figure)"
+    },
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "4.2% of view 0/-89.9 over 0.5%: open 100.0%"
     },
     {
      "level": "warning",
@@ -377413,7 +377429,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.66
   },
   {
    "kit": "quat-props",
@@ -388236,7 +388252,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.9
   },
   {
    "kit": "quat-shoot",
@@ -393904,7 +393920,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 3.46
+   "thickRel": 3.5
   },
   {
    "kit": "quat-survival",
@@ -405447,7 +405463,7 @@
    "kit": "rgp-asia",
    "name": "gazebo",
    "hash": "47a7f3a84e",
-   "kind": "sweep-portable-canopy-gazebo",
+   "kind": "infra",
    "size": "l",
    "wdh": [
     2.96,
@@ -405488,23 +405504,8 @@
     "wood-dark",
     "wood-light"
    ],
-   "backface": [
-    {
-     "side": "below",
-     "share": 0.698,
-     "view": "0/-89.9",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
-   "thickRel": 0.69,
+   "thickRel": 0.82,
    "lint": [
-    {
-     "level": "error",
-     "check": "backface",
-     "text": "69.8% of view 0/-89.9 over 5.0%: open 100.0%"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -428104,7 +428105,7 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.85
   },
   {
    "kit": "sq-lab",
@@ -437082,7 +437083,7 @@
     "metal-steel",
     "sty"
    ],
-   "thickRel": 3.23,
+   "thickRel": 3.26,
    "lint": [
     {
      "level": "warning",
@@ -452111,7 +452112,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.88,
+   "thickRel": 0.84,
    "lint": [
     {
      "level": "warning",
