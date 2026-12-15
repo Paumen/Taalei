@@ -17,10 +17,8 @@
     "waist",
     "arms",
     "legs",
-    "feet",
     "back",
-    "weapon",
-    "extra"
+    "gear"
   ],
   "presets": {
     "plain": {
@@ -36,37 +34,28 @@
   },
   "parts": [
     {
-      "id": "face-balaclava",
+      "id": "face-angular",
       "slot": "face",
-      "style": "taalei",
-      "from": "taalei-kit/ninja",
+      "style": "kay",
+      "from": "kay-adventurers/ranger",
       "users": [
-        "ninja"
-      ],
-      "tris": 1462,
-      "colours": [
-        "#3e404e",
-        "#353745",
-        "#2a2f3b",
-        "#d8b180"
-      ]
-    },
-    {
-      "id": "face-crop-white",
-      "slot": "face",
-      "style": "taalei",
-      "from": "taalei-kit/ninja-master",
-      "users": [
+        "ranger",
         "ninja-master"
       ],
-      "tris": 606,
+      "tris": 336,
       "colours": [
-        "#e2dac2",
-        "#ddb888",
+        "#dfbb8a",
         "#dbb585",
-        "#d6b07f",
-        "#d4ac7b",
-        "#d1a879"
+        "#dcb887",
+        "#dbb787",
+        "#ddb888",
+        "#dab583",
+        "#ddb989",
+        "#dbb685",
+        "#dbb786",
+        "#d5ae7d",
+        "#deba8a",
+        "#dab686"
       ]
     },
     {
@@ -84,87 +73,45 @@
       ]
     },
     {
-      "id": "face-fringe-auburn",
-      "slot": "face",
-      "style": "kay",
-      "from": "kay-adventurers/ranger",
-      "users": [
-        "ranger"
-      ],
-      "tris": 878,
-      "colours": [
-        "#b58151",
-        "#dfbb8a",
-        "#dbb585",
-        "#dbb787",
-        "#ddb888",
-        "#dab583",
-        "#dcb887",
-        "#dbb685",
-        "#dbb786",
-        "#d5ae7d",
-        "#ddb989",
-        "#dab686",
-        "#deba8a"
-      ]
-    },
-    {
-      "id": "face-quiff",
+      "id": "face-flat",
       "slot": "face",
       "style": "kay",
       "from": "kay-adventurers/knight",
       "users": [
-        "knight"
+        "knight",
+        "samurai",
+        "samurai-elder",
+        "guardian"
       ],
-      "tris": 576,
+      "tris": 326,
       "colours": [
         "#e0bc8b",
         "#deba8a",
         "#dfbc8b",
-        "#ddb888",
-        "#d1a879",
-        "#dab583",
-        "#ddb989",
-        "#dbb685",
         "#dcb887",
-        "#dfbb8a",
-        "#dbb585",
-        "#dbb786",
-        "#d3aa7a",
-        "#dab686",
-        "#d8b180"
+        "#ddb989",
+        "#dfbb8a"
       ]
     },
     {
-      "id": "face-quiff-black",
+      "id": "face-heavy",
       "slot": "face",
-      "style": "taalei",
-      "from": "taalei-kit/samurai",
+      "style": "kay",
+      "from": "kay-adventurers/barbarian",
       "users": [
-        "samurai",
-        "guardian"
+        "barbarian"
       ],
-      "tris": 576,
+      "tris": 466,
       "colours": [
-        "#262834",
-        "#e0bc8b",
-        "#deba8a"
-      ],
-      "recolourOf": "face-quiff"
-    },
-    {
-      "id": "face-quiff-cream",
-      "slot": "face",
-      "style": "taalei",
-      "from": "taalei-kit/samurai-elder",
-      "users": [
-        "samurai-elder"
-      ],
-      "tris": 576,
-      "colours": [
-        "#ddd2b8",
-        "#e0bc8b",
-        "#deba8a"
+        "#dfbb8a",
+        "#ddb989",
+        "#dbb585",
+        "#deba8a",
+        "#dab583",
+        "#dbb787",
+        "#ddb888",
+        "#dcb887",
+        "#dab686"
       ]
     },
     {
@@ -187,27 +134,6 @@
         "#dfbc8b",
         "#dab686",
         "#d6b07f"
-      ]
-    },
-    {
-      "id": "face-veiled",
-      "slot": "face",
-      "style": "kay",
-      "from": "kay-adventurers/barbarian",
-      "users": [
-        "barbarian"
-      ],
-      "tris": 532,
-      "colours": [
-        "#dfbb8a",
-        "#525664",
-        "#ddb989",
-        "#dbb585",
-        "#deba8a",
-        "#dbb787",
-        "#dab583",
-        "#ddb888",
-        "#dcb887"
       ]
     },
     {
@@ -236,7 +162,33 @@
       ]
     },
     {
-      "id": "hair-hood",
+      "id": "hair-crop-white",
+      "slot": "hair",
+      "style": "taalei",
+      "from": "taalei-kit/ninja-master",
+      "users": [
+        "ninja-master"
+      ],
+      "tris": 354,
+      "colours": [
+        "#e2dac2"
+      ]
+    },
+    {
+      "id": "hair-fringe-auburn",
+      "slot": "hair",
+      "style": "kay",
+      "from": "kay-adventurers/ranger",
+      "users": [
+        "ranger"
+      ],
+      "tris": 626,
+      "colours": [
+        "#b58151"
+      ]
+    },
+    {
+      "id": "hair-hood-green",
       "slot": "hair",
       "style": "kay",
       "from": "kay-adventurers/rogue-hooded",
@@ -282,6 +234,22 @@
       ]
     },
     {
+      "id": "hair-hood-navy",
+      "slot": "hair",
+      "style": "taalei",
+      "from": "taalei-kit/ninja",
+      "users": [
+        "ninja"
+      ],
+      "tris": 1462,
+      "colours": [
+        "#3e404e",
+        "#353745",
+        "#2a2f3b",
+        "#d8b180"
+      ]
+    },
+    {
       "id": "hair-long",
       "slot": "hair",
       "style": "kay",
@@ -305,6 +273,62 @@
       "tris": 3280,
       "colours": [
         "#b58151"
+      ]
+    },
+    {
+      "id": "hair-quiff-black",
+      "slot": "hair",
+      "style": "taalei",
+      "from": "taalei-kit/samurai",
+      "users": [
+        "samurai",
+        "guardian"
+      ],
+      "tris": 334,
+      "colours": [
+        "#262834"
+      ],
+      "recolourOf": "hair-quiff-tan"
+    },
+    {
+      "id": "hair-quiff-cream",
+      "slot": "hair",
+      "style": "taalei",
+      "from": "taalei-kit/samurai-elder",
+      "users": [
+        "samurai-elder"
+      ],
+      "tris": 334,
+      "colours": [
+        "#ddd2b8"
+      ],
+      "recolourOf": "hair-quiff-tan"
+    },
+    {
+      "id": "hair-quiff-tan",
+      "slot": "hair",
+      "style": "kay",
+      "from": "kay-adventurers/knight",
+      "users": [
+        "knight"
+      ],
+      "tris": 334,
+      "colours": [
+        "#e0bc8b",
+        "#deba8a",
+        "#ddb888",
+        "#d1a879",
+        "#dfbc8b",
+        "#dab583",
+        "#ddb989",
+        "#dbb685",
+        "#dcb887",
+        "#dbb585",
+        "#dfbb8a",
+        "#dbb786",
+        "#d3aa7a",
+        "#dab686",
+        "#d8b180"
       ]
     },
     {
@@ -371,14 +395,10 @@
         "#544f4a"
       ],
       "fits": {
-        "face-quiff": "eyes-traced.face-quiff",
+        "face-flat": "eyes-traced.face-flat",
         "face-round": "eyes-traced",
-        "face-veiled": "eyes-traced.face-veiled",
-        "face-fringe-auburn": "eyes-traced.face-fringe-auburn",
-        "face-quiff-black": "eyes-traced.face-quiff",
-        "face-quiff-cream": "eyes-traced.face-quiff",
-        "face-balaclava": "eyes-traced.face-balaclava",
-        "face-crop-white": "eyes-traced.face-fringe-auburn",
+        "face-heavy": "eyes-traced.face-heavy",
+        "face-angular": "eyes-traced.face-angular",
         "face-egg": "eyes-traced.face-egg"
       }
     },
@@ -548,14 +568,10 @@
         "#321609"
       ],
       "fits": {
-        "face-quiff": "brows-traced.face-quiff",
+        "face-flat": "brows-traced.face-flat",
         "face-round": "brows-traced",
-        "face-veiled": "brows-traced.face-veiled",
-        "face-fringe-auburn": "brows-traced.face-fringe-auburn",
-        "face-quiff-black": "brows-traced.face-quiff",
-        "face-quiff-cream": "brows-traced.face-quiff",
-        "face-balaclava": "brows-traced.face-balaclava",
-        "face-crop-white": "brows-traced.face-crop-white",
+        "face-heavy": "brows-traced.face-heavy",
+        "face-angular": "brows-traced.face-angular",
         "face-egg": "brows-traced.face-egg"
       }
     },
@@ -766,6 +782,19 @@
       ]
     },
     {
+      "id": "lower-face-veil",
+      "slot": "lower-face",
+      "style": "kay",
+      "from": "kay-adventurers/barbarian",
+      "users": [
+        "barbarian"
+      ],
+      "tris": 144,
+      "colours": [
+        "#525664"
+      ]
+    },
+    {
       "id": "paint-blue-horns",
       "slot": "paint",
       "style": "paint",
@@ -777,13 +806,9 @@
       ],
       "fits": {
         "face-round": "paint-blue-horns",
-        "face-quiff": "paint-blue-horns.face-quiff",
-        "face-veiled": "paint-blue-horns.face-veiled",
-        "face-fringe-auburn": "paint-blue-horns.face-fringe-auburn",
-        "face-crop-white": "paint-blue-horns.face-fringe-auburn",
-        "face-quiff-black": "paint-blue-horns.face-quiff-black",
-        "face-quiff-cream": "paint-blue-horns.face-quiff-cream",
-        "face-balaclava": "paint-blue-horns.face-balaclava",
+        "face-flat": "paint-blue-horns.face-flat",
+        "face-heavy": "paint-blue-horns.face-heavy",
+        "face-angular": "paint-blue-horns.face-angular",
         "face-egg": "paint-blue-horns.face-egg"
       }
     },
@@ -800,13 +825,9 @@
       ],
       "fits": {
         "face-round": "paint-chevron",
-        "face-quiff": "paint-chevron.face-quiff",
-        "face-veiled": "paint-chevron.face-veiled",
-        "face-fringe-auburn": "paint-chevron.face-fringe-auburn",
-        "face-crop-white": "paint-chevron.face-fringe-auburn",
-        "face-quiff-black": "paint-chevron.face-quiff-black",
-        "face-quiff-cream": "paint-chevron.face-quiff-cream",
-        "face-balaclava": "paint-chevron.face-balaclava",
+        "face-flat": "paint-chevron.face-flat",
+        "face-heavy": "paint-chevron.face-heavy",
+        "face-angular": "paint-chevron.face-angular",
         "face-egg": "paint-chevron.face-egg"
       }
     },
@@ -822,13 +843,9 @@
       ],
       "fits": {
         "face-round": "paint-crescent",
-        "face-quiff": "paint-crescent.face-quiff",
-        "face-veiled": "paint-crescent.face-veiled",
-        "face-fringe-auburn": "paint-crescent.face-fringe-auburn",
-        "face-crop-white": "paint-crescent.face-fringe-auburn",
-        "face-quiff-black": "paint-crescent.face-quiff-black",
-        "face-quiff-cream": "paint-crescent.face-quiff-cream",
-        "face-balaclava": "paint-crescent.face-balaclava",
+        "face-flat": "paint-crescent.face-flat",
+        "face-heavy": "paint-crescent.face-heavy",
+        "face-angular": "paint-crescent.face-angular",
         "face-egg": "paint-crescent.face-egg"
       }
     },
@@ -844,13 +861,9 @@
       ],
       "fits": {
         "face-round": "paint-green-crown",
-        "face-quiff": "paint-green-crown.face-quiff",
-        "face-veiled": "paint-green-crown.face-veiled",
-        "face-fringe-auburn": "paint-green-crown.face-fringe-auburn",
-        "face-crop-white": "paint-green-crown.face-fringe-auburn",
-        "face-quiff-black": "paint-green-crown.face-quiff-black",
-        "face-quiff-cream": "paint-green-crown.face-quiff-cream",
-        "face-balaclava": "paint-green-crown.face-balaclava",
+        "face-flat": "paint-green-crown.face-flat",
+        "face-heavy": "paint-green-crown.face-heavy",
+        "face-angular": "paint-green-crown.face-angular",
         "face-egg": "paint-green-crown.face-egg"
       }
     },
@@ -866,13 +879,9 @@
       ],
       "fits": {
         "face-round": "paint-green-wings",
-        "face-quiff": "paint-green-wings.face-quiff",
-        "face-veiled": "paint-green-wings.face-veiled",
-        "face-fringe-auburn": "paint-green-wings.face-fringe-auburn",
-        "face-crop-white": "paint-green-wings.face-fringe-auburn",
-        "face-quiff-black": "paint-green-wings.face-quiff-black",
-        "face-quiff-cream": "paint-green-wings.face-quiff-cream",
-        "face-balaclava": "paint-green-wings.face-balaclava",
+        "face-flat": "paint-green-wings.face-flat",
+        "face-heavy": "paint-green-wings.face-heavy",
+        "face-angular": "paint-green-wings.face-angular",
         "face-egg": "paint-green-wings.face-egg"
       }
     },
@@ -889,13 +898,9 @@
       ],
       "fits": {
         "face-round": "paint-kabuki",
-        "face-quiff": "paint-kabuki.face-quiff",
-        "face-veiled": "paint-kabuki.face-veiled",
-        "face-fringe-auburn": "paint-kabuki.face-fringe-auburn",
-        "face-crop-white": "paint-kabuki.face-fringe-auburn",
-        "face-quiff-black": "paint-kabuki.face-quiff-black",
-        "face-quiff-cream": "paint-kabuki.face-quiff-cream",
-        "face-balaclava": "paint-kabuki.face-balaclava",
+        "face-flat": "paint-kabuki.face-flat",
+        "face-heavy": "paint-kabuki.face-heavy",
+        "face-angular": "paint-kabuki.face-angular",
         "face-egg": "paint-kabuki.face-egg"
       }
     },
@@ -912,13 +917,9 @@
       ],
       "fits": {
         "face-round": "paint-red-arc",
-        "face-quiff": "paint-red-arc.face-quiff",
-        "face-veiled": "paint-red-arc.face-veiled",
-        "face-fringe-auburn": "paint-red-arc.face-fringe-auburn",
-        "face-crop-white": "paint-red-arc.face-fringe-auburn",
-        "face-quiff-black": "paint-red-arc.face-quiff-black",
-        "face-quiff-cream": "paint-red-arc.face-quiff-cream",
-        "face-balaclava": "paint-red-arc.face-balaclava",
+        "face-flat": "paint-red-arc.face-flat",
+        "face-heavy": "paint-red-arc.face-heavy",
+        "face-angular": "paint-red-arc.face-angular",
         "face-egg": "paint-red-arc.face-egg"
       }
     },
@@ -935,13 +936,9 @@
       ],
       "fits": {
         "face-round": "paint-red-crown",
-        "face-quiff": "paint-red-crown.face-quiff",
-        "face-veiled": "paint-red-crown.face-veiled",
-        "face-fringe-auburn": "paint-red-crown.face-fringe-auburn",
-        "face-crop-white": "paint-red-crown.face-fringe-auburn",
-        "face-quiff-black": "paint-red-crown.face-quiff-black",
-        "face-quiff-cream": "paint-red-crown.face-quiff-cream",
-        "face-balaclava": "paint-red-crown.face-balaclava",
+        "face-flat": "paint-red-crown.face-flat",
+        "face-heavy": "paint-red-crown.face-heavy",
+        "face-angular": "paint-red-crown.face-angular",
         "face-egg": "paint-red-crown.face-egg"
       }
     },
@@ -957,13 +954,9 @@
       ],
       "fits": {
         "face-round": "paint-runes",
-        "face-quiff": "paint-runes.face-quiff",
-        "face-veiled": "paint-runes.face-veiled",
-        "face-fringe-auburn": "paint-runes.face-fringe-auburn",
-        "face-crop-white": "paint-runes.face-fringe-auburn",
-        "face-quiff-black": "paint-runes.face-quiff-black",
-        "face-quiff-cream": "paint-runes.face-quiff-cream",
-        "face-balaclava": "paint-runes.face-balaclava",
+        "face-flat": "paint-runes.face-flat",
+        "face-heavy": "paint-runes.face-heavy",
+        "face-angular": "paint-runes.face-angular",
         "face-egg": "paint-runes.face-egg"
       }
     },
@@ -979,13 +972,9 @@
       ],
       "fits": {
         "face-round": "paint-tiger",
-        "face-quiff": "paint-tiger.face-quiff",
-        "face-veiled": "paint-tiger.face-veiled",
-        "face-fringe-auburn": "paint-tiger.face-fringe-auburn",
-        "face-crop-white": "paint-tiger.face-fringe-auburn",
-        "face-quiff-black": "paint-tiger.face-quiff-black",
-        "face-quiff-cream": "paint-tiger.face-quiff-cream",
-        "face-balaclava": "paint-tiger.face-balaclava",
+        "face-flat": "paint-tiger.face-flat",
+        "face-heavy": "paint-tiger.face-heavy",
+        "face-angular": "paint-tiger.face-angular",
         "face-egg": "paint-tiger.face-egg"
       }
     },
@@ -1001,13 +990,9 @@
       ],
       "fits": {
         "face-round": "paint-vines",
-        "face-quiff": "paint-vines.face-quiff",
-        "face-veiled": "paint-vines.face-veiled",
-        "face-fringe-auburn": "paint-vines.face-fringe-auburn",
-        "face-crop-white": "paint-vines.face-fringe-auburn",
-        "face-quiff-black": "paint-vines.face-quiff-black",
-        "face-quiff-cream": "paint-vines.face-quiff-cream",
-        "face-balaclava": "paint-vines.face-balaclava",
+        "face-flat": "paint-vines.face-flat",
+        "face-heavy": "paint-vines.face-heavy",
+        "face-angular": "paint-vines.face-angular",
         "face-egg": "paint-vines.face-egg"
       }
     },
@@ -1023,13 +1008,9 @@
       ],
       "fits": {
         "face-round": "paint-white-arrow",
-        "face-quiff": "paint-white-arrow.face-quiff",
-        "face-veiled": "paint-white-arrow.face-veiled",
-        "face-fringe-auburn": "paint-white-arrow.face-fringe-auburn",
-        "face-crop-white": "paint-white-arrow.face-fringe-auburn",
-        "face-quiff-black": "paint-white-arrow.face-quiff-black",
-        "face-quiff-cream": "paint-white-arrow.face-quiff-cream",
-        "face-balaclava": "paint-white-arrow.face-balaclava",
+        "face-flat": "paint-white-arrow.face-flat",
+        "face-heavy": "paint-white-arrow.face-heavy",
+        "face-angular": "paint-white-arrow.face-angular",
         "face-egg": "paint-white-arrow.face-egg"
       }
     },
@@ -1046,13 +1027,9 @@
       ],
       "fits": {
         "face-round": "paint-white-tribal",
-        "face-quiff": "paint-white-tribal.face-quiff",
-        "face-veiled": "paint-white-tribal.face-veiled",
-        "face-fringe-auburn": "paint-white-tribal.face-fringe-auburn",
-        "face-crop-white": "paint-white-tribal.face-fringe-auburn",
-        "face-quiff-black": "paint-white-tribal.face-quiff-black",
-        "face-quiff-cream": "paint-white-tribal.face-quiff-cream",
-        "face-balaclava": "paint-white-tribal.face-balaclava",
+        "face-flat": "paint-white-tribal.face-flat",
+        "face-heavy": "paint-white-tribal.face-heavy",
+        "face-angular": "paint-white-tribal.face-angular",
         "face-egg": "paint-white-tribal.face-egg"
       }
     },
@@ -1068,13 +1045,9 @@
       ],
       "fits": {
         "face-round": "liner-chevron-brows",
-        "face-quiff": "liner-chevron-brows.face-quiff",
-        "face-veiled": "liner-chevron-brows.face-veiled",
-        "face-fringe-auburn": "liner-chevron-brows.face-fringe-auburn",
-        "face-crop-white": "liner-chevron-brows.face-fringe-auburn",
-        "face-quiff-black": "liner-chevron-brows.face-quiff-black",
-        "face-quiff-cream": "liner-chevron-brows.face-quiff-cream",
-        "face-balaclava": "liner-chevron-brows.face-balaclava",
+        "face-flat": "liner-chevron-brows.face-flat",
+        "face-heavy": "liner-chevron-brows.face-heavy",
+        "face-angular": "liner-chevron-brows.face-angular",
         "face-egg": "liner-chevron-brows.face-egg"
       }
     },
@@ -1090,13 +1063,9 @@
       ],
       "fits": {
         "face-round": "liner-chevron-eyes",
-        "face-quiff": "liner-chevron-eyes.face-quiff",
-        "face-veiled": "liner-chevron-eyes.face-veiled",
-        "face-fringe-auburn": "liner-chevron-eyes.face-fringe-auburn",
-        "face-crop-white": "liner-chevron-eyes.face-fringe-auburn",
-        "face-quiff-black": "liner-chevron-eyes.face-quiff-black",
-        "face-quiff-cream": "liner-chevron-eyes.face-quiff-cream",
-        "face-balaclava": "liner-chevron-eyes.face-balaclava",
+        "face-flat": "liner-chevron-eyes.face-flat",
+        "face-heavy": "liner-chevron-eyes.face-heavy",
+        "face-angular": "liner-chevron-eyes.face-angular",
         "face-egg": "liner-chevron-eyes.face-egg"
       }
     },
@@ -1112,13 +1081,9 @@
       ],
       "fits": {
         "face-round": "liner-kabuki-brows",
-        "face-quiff": "liner-kabuki-brows.face-quiff",
-        "face-veiled": "liner-kabuki-brows.face-veiled",
-        "face-fringe-auburn": "liner-kabuki-brows.face-fringe-auburn",
-        "face-crop-white": "liner-kabuki-brows.face-fringe-auburn",
-        "face-quiff-black": "liner-kabuki-brows.face-quiff-black",
-        "face-quiff-cream": "liner-kabuki-brows.face-quiff-cream",
-        "face-balaclava": "liner-kabuki-brows.face-balaclava",
+        "face-flat": "liner-kabuki-brows.face-flat",
+        "face-heavy": "liner-kabuki-brows.face-heavy",
+        "face-angular": "liner-kabuki-brows.face-angular",
         "face-egg": "liner-kabuki-brows.face-egg"
       }
     },
@@ -1134,13 +1099,9 @@
       ],
       "fits": {
         "face-round": "liner-kabuki-eyes",
-        "face-quiff": "liner-kabuki-eyes.face-quiff",
-        "face-veiled": "liner-kabuki-eyes.face-veiled",
-        "face-fringe-auburn": "liner-kabuki-eyes.face-fringe-auburn",
-        "face-crop-white": "liner-kabuki-eyes.face-fringe-auburn",
-        "face-quiff-black": "liner-kabuki-eyes.face-quiff-black",
-        "face-quiff-cream": "liner-kabuki-eyes.face-quiff-cream",
-        "face-balaclava": "liner-kabuki-eyes.face-balaclava",
+        "face-flat": "liner-kabuki-eyes.face-flat",
+        "face-heavy": "liner-kabuki-eyes.face-heavy",
+        "face-angular": "liner-kabuki-eyes.face-angular",
         "face-egg": "liner-kabuki-eyes.face-egg"
       }
     },
@@ -1156,13 +1117,9 @@
       ],
       "fits": {
         "face-round": "liner-red-arc-brows",
-        "face-quiff": "liner-red-arc-brows.face-quiff",
-        "face-veiled": "liner-red-arc-brows.face-veiled",
-        "face-fringe-auburn": "liner-red-arc-brows.face-fringe-auburn",
-        "face-crop-white": "liner-red-arc-brows.face-fringe-auburn",
-        "face-quiff-black": "liner-red-arc-brows.face-quiff-black",
-        "face-quiff-cream": "liner-red-arc-brows.face-quiff-cream",
-        "face-balaclava": "liner-red-arc-brows.face-balaclava",
+        "face-flat": "liner-red-arc-brows.face-flat",
+        "face-heavy": "liner-red-arc-brows.face-heavy",
+        "face-angular": "liner-red-arc-brows.face-angular",
         "face-egg": "liner-red-arc-brows.face-egg"
       }
     },
@@ -1178,13 +1135,9 @@
       ],
       "fits": {
         "face-round": "liner-red-arc-eyes",
-        "face-quiff": "liner-red-arc-eyes.face-quiff",
-        "face-veiled": "liner-red-arc-eyes.face-veiled",
-        "face-fringe-auburn": "liner-red-arc-eyes.face-fringe-auburn",
-        "face-crop-white": "liner-red-arc-eyes.face-fringe-auburn",
-        "face-quiff-black": "liner-red-arc-eyes.face-quiff-black",
-        "face-quiff-cream": "liner-red-arc-eyes.face-quiff-cream",
-        "face-balaclava": "liner-red-arc-eyes.face-balaclava",
+        "face-flat": "liner-red-arc-eyes.face-flat",
+        "face-heavy": "liner-red-arc-eyes.face-heavy",
+        "face-angular": "liner-red-arc-eyes.face-angular",
         "face-egg": "liner-red-arc-eyes.face-egg"
       }
     },
@@ -1200,13 +1153,9 @@
       ],
       "fits": {
         "face-round": "liner-red-crown-brows",
-        "face-quiff": "liner-red-crown-brows.face-quiff",
-        "face-veiled": "liner-red-crown-brows.face-veiled",
-        "face-fringe-auburn": "liner-red-crown-brows.face-fringe-auburn",
-        "face-crop-white": "liner-red-crown-brows.face-fringe-auburn",
-        "face-quiff-black": "liner-red-crown-brows.face-quiff-black",
-        "face-quiff-cream": "liner-red-crown-brows.face-quiff-cream",
-        "face-balaclava": "liner-red-crown-brows.face-balaclava",
+        "face-flat": "liner-red-crown-brows.face-flat",
+        "face-heavy": "liner-red-crown-brows.face-heavy",
+        "face-angular": "liner-red-crown-brows.face-angular",
         "face-egg": "liner-red-crown-brows.face-egg"
       }
     },
@@ -1222,13 +1171,9 @@
       ],
       "fits": {
         "face-round": "liner-red-crown-eyes",
-        "face-quiff": "liner-red-crown-eyes.face-quiff",
-        "face-veiled": "liner-red-crown-eyes.face-veiled",
-        "face-fringe-auburn": "liner-red-crown-eyes.face-fringe-auburn",
-        "face-crop-white": "liner-red-crown-eyes.face-fringe-auburn",
-        "face-quiff-black": "liner-red-crown-eyes.face-quiff-black",
-        "face-quiff-cream": "liner-red-crown-eyes.face-quiff-cream",
-        "face-balaclava": "liner-red-crown-eyes.face-balaclava",
+        "face-flat": "liner-red-crown-eyes.face-flat",
+        "face-heavy": "liner-red-crown-eyes.face-heavy",
+        "face-angular": "liner-red-crown-eyes.face-angular",
         "face-egg": "liner-red-crown-eyes.face-egg"
       }
     },
@@ -1244,13 +1189,9 @@
       ],
       "fits": {
         "face-round": "liner-runes-brows",
-        "face-quiff": "liner-runes-brows.face-quiff",
-        "face-veiled": "liner-runes-brows.face-veiled",
-        "face-fringe-auburn": "liner-runes-brows.face-fringe-auburn",
-        "face-crop-white": "liner-runes-brows.face-fringe-auburn",
-        "face-quiff-black": "liner-runes-brows.face-quiff-black",
-        "face-quiff-cream": "liner-runes-brows.face-quiff-cream",
-        "face-balaclava": "liner-runes-brows.face-balaclava",
+        "face-flat": "liner-runes-brows.face-flat",
+        "face-heavy": "liner-runes-brows.face-heavy",
+        "face-angular": "liner-runes-brows.face-angular",
         "face-egg": "liner-runes-brows.face-egg"
       }
     },
@@ -1266,13 +1207,9 @@
       ],
       "fits": {
         "face-round": "liner-runes-eyes",
-        "face-quiff": "liner-runes-eyes.face-quiff",
-        "face-veiled": "liner-runes-eyes.face-veiled",
-        "face-fringe-auburn": "liner-runes-eyes.face-fringe-auburn",
-        "face-crop-white": "liner-runes-eyes.face-fringe-auburn",
-        "face-quiff-black": "liner-runes-eyes.face-quiff-black",
-        "face-quiff-cream": "liner-runes-eyes.face-quiff-cream",
-        "face-balaclava": "liner-runes-eyes.face-balaclava",
+        "face-flat": "liner-runes-eyes.face-flat",
+        "face-heavy": "liner-runes-eyes.face-heavy",
+        "face-angular": "liner-runes-eyes.face-angular",
         "face-egg": "liner-runes-eyes.face-egg"
       }
     },
@@ -1288,13 +1225,9 @@
       ],
       "fits": {
         "face-round": "liner-white-tribal-eyes",
-        "face-quiff": "liner-white-tribal-eyes.face-quiff",
-        "face-veiled": "liner-white-tribal-eyes.face-veiled",
-        "face-fringe-auburn": "liner-white-tribal-eyes.face-fringe-auburn",
-        "face-crop-white": "liner-white-tribal-eyes.face-fringe-auburn",
-        "face-quiff-black": "liner-white-tribal-eyes.face-quiff-black",
-        "face-quiff-cream": "liner-white-tribal-eyes.face-quiff-cream",
-        "face-balaclava": "liner-white-tribal-eyes.face-balaclava",
+        "face-flat": "liner-white-tribal-eyes.face-flat",
+        "face-heavy": "liner-white-tribal-eyes.face-heavy",
+        "face-angular": "liner-white-tribal-eyes.face-angular",
         "face-egg": "liner-white-tribal-eyes.face-egg"
       }
     },
@@ -3160,6 +3093,71 @@
       "recolourOf": "legs-boots-navy"
     },
     {
+      "id": "legs-boots-cuffed",
+      "slot": "legs",
+      "style": "plain",
+      "from": "legs-boots-umber + isa-homely/boots",
+      "users": [],
+      "tris": 1028,
+      "colours": [
+        "#41362c",
+        "#443830",
+        "#5d3925",
+        "#42372d",
+        "#6b442e",
+        "#6e4630",
+        "#563421",
+        "#44382e",
+        "#583522",
+        "#553320",
+        "#6d462f",
+        "#463a30",
+        "#6a432d",
+        "#4f2d1b",
+        "#573421",
+        "#5e3a25",
+        "#6d452f",
+        "#5c3824",
+        "#2f1407",
+        "#583521",
+        "#623c28",
+        "#54321f",
+        "#5b3824",
+        "#53311e",
+        "#3f2111",
+        "#4b2a19",
+        "#5e3a26",
+        "#4a2a19",
+        "#4e2d1b",
+        "#5f3b26",
+        "#67412b",
+        "#69422d",
+        "#6c452f",
+        "#5a3723",
+        "#653f2a",
+        "#42362c",
+        "#603b27",
+        "#4f2e1c",
+        "#4b2b19",
+        "#633d29",
+        "#402212",
+        "#4c2b1a",
+        "#4a2918",
+        "#4d2c1a",
+        "#613c27",
+        "#463a31",
+        "#52301e",
+        "#5b3723",
+        "#412313",
+        "#55321f",
+        "#66402b",
+        "#452615",
+        "#422313",
+        "#502f1d"
+      ],
+      "recolourOf": "legs-boots-umber"
+    },
+    {
       "id": "legs-boots-dark",
       "slot": "legs",
       "style": "kay",
@@ -3518,64 +3516,8 @@
       ]
     },
     {
-      "id": "feet-boots",
-      "slot": "feet",
-      "style": "catalogue",
-      "from": "isa-homely/boots",
-      "users": [],
-      "tris": 644,
-      "colours": [
-        "#5d3925",
-        "#6b442e",
-        "#6e4630",
-        "#563421",
-        "#583522",
-        "#553320",
-        "#6d462f",
-        "#6a432d",
-        "#4f2d1b",
-        "#573421",
-        "#5e3a25",
-        "#6d452f",
-        "#5c3824",
-        "#583521",
-        "#623c28",
-        "#54321f",
-        "#5b3824",
-        "#53311e",
-        "#3f2111",
-        "#4b2a19",
-        "#5e3a26",
-        "#4a2a19",
-        "#4e2d1b",
-        "#5f3b26",
-        "#67412b",
-        "#69422d",
-        "#6c452f",
-        "#5a3723",
-        "#653f2a",
-        "#603b27",
-        "#4f2e1c",
-        "#4b2b19",
-        "#633d29",
-        "#402212",
-        "#4c2b1a",
-        "#4a2918",
-        "#4d2c1a",
-        "#613c27",
-        "#52301e",
-        "#5b3723",
-        "#412313",
-        "#55321f",
-        "#66402b",
-        "#452615",
-        "#422313",
-        "#502f1d"
-      ]
-    },
-    {
-      "id": "back-quiver",
-      "slot": "back",
+      "id": "gear-quiver",
+      "slot": "gear",
       "style": "kay",
       "from": "kay-adventurers/ranger",
       "users": [
@@ -3599,6 +3541,24 @@
     }
   ],
   "wearables": [
+    {
+      "id": "kay-adventurers/knight-helmet-visor",
+      "mesh": "Knight_HelmetVisor",
+      "slot": "lower-face",
+      "attach": "skin",
+      "users": [
+        "knight"
+      ]
+    },
+    {
+      "id": "kay-adventurers/rogue-hooded-mask",
+      "mesh": "RogueHooded_Mask",
+      "slot": "lower-face",
+      "attach": "skin",
+      "users": [
+        "rogue-hooded"
+      ]
+    },
     {
       "id": "aq-hallow/hat-pirate",
       "slot": "headwear",
@@ -3675,30 +3635,12 @@
       ]
     },
     {
-      "id": "kay-adventurers/knight-helmet-visor",
-      "mesh": "Knight_HelmetVisor",
-      "slot": "headwear",
-      "attach": "skin",
-      "users": [
-        "knight"
-      ]
-    },
-    {
       "id": "kay-adventurers/mage-hat",
       "mesh": "Mage_Hat",
       "slot": "headwear",
       "attach": "skin",
       "users": [
         "mage"
-      ]
-    },
-    {
-      "id": "kay-adventurers/rogue-hooded-mask",
-      "mesh": "RogueHooded_Mask",
-      "slot": "headwear",
-      "attach": "skin",
-      "users": [
-        "rogue-hooded"
       ]
     },
     {
@@ -3967,101 +3909,6 @@
       "users": []
     },
     {
-      "id": "m3-base/compass-pouch",
-      "slot": "waist",
-      "attach": "bone hips",
-      "fit": {
-        "bone": "hips",
-        "at": [
-          0.035,
-          0.12,
-          -0.119
-        ],
-        "rot": [
-          0,
-          165,
-          0
-        ]
-      },
-      "users": []
-    },
-    {
-      "id": "m3-base/pouch-01",
-      "slot": "waist",
-      "attach": "bone hips",
-      "fit": {
-        "bone": "hips",
-        "at": [
-          -0.034,
-          0.18,
-          -0.094
-        ],
-        "rot": [
-          90,
-          -160,
-          0
-        ]
-      },
-      "users": []
-    },
-    {
-      "id": "m3-base/pouch-02",
-      "slot": "waist",
-      "attach": "bone hips",
-      "fit": {
-        "bone": "hips",
-        "at": [
-          0,
-          0.18,
-          -0.095
-        ],
-        "rot": [
-          90,
-          180,
-          0
-        ]
-      },
-      "users": []
-    },
-    {
-      "id": "quat-props/pouch-large",
-      "slot": "waist",
-      "attach": "bone hips",
-      "fit": {
-        "bone": "hips",
-        "at": [
-          0.08,
-          0.12,
-          -0.098
-        ],
-        "rot": [
-          -9.2,
-          139.4,
-          7.8
-        ]
-      },
-      "users": []
-    },
-    {
-      "id": "quat-rpg/bag",
-      "slot": "waist",
-      "attach": "bone hips",
-      "fit": {
-        "bone": "hips",
-        "at": [
-          -0.105,
-          0.15,
-          -0.1
-        ],
-        "rot": [
-          0,
-          -140,
-          0
-        ]
-      },
-      "users": []
-    },
-    {
       "id": "taalei-kit/ninja-master-sash",
       "mesh": "Ninja_Sash",
       "slot": "waist",
@@ -4146,8 +3993,84 @@
       "users": []
     },
     {
+      "id": "m3-base/compass-pouch",
+      "slot": "gear",
+      "attach": "bone hips",
+      "fit": {
+        "bone": "hips",
+        "at": [
+          0.035,
+          0.12,
+          -0.119
+        ],
+        "rot": [
+          0,
+          165,
+          0
+        ]
+      },
+      "users": []
+    },
+    {
+      "id": "m3-base/pouch-01",
+      "slot": "gear",
+      "attach": "bone hips",
+      "fit": {
+        "bone": "hips",
+        "at": [
+          -0.034,
+          0.18,
+          -0.094
+        ],
+        "rot": [
+          90,
+          -160,
+          0
+        ]
+      },
+      "users": []
+    },
+    {
+      "id": "m3-base/pouch-02",
+      "slot": "gear",
+      "attach": "bone hips",
+      "fit": {
+        "bone": "hips",
+        "at": [
+          0,
+          0.18,
+          -0.095
+        ],
+        "rot": [
+          90,
+          180,
+          0
+        ]
+      },
+      "users": []
+    },
+    {
+      "id": "quat-props/pouch-large",
+      "slot": "gear",
+      "attach": "bone hips",
+      "fit": {
+        "bone": "hips",
+        "at": [
+          0.08,
+          0.12,
+          -0.098
+        ],
+        "rot": [
+          -9.2,
+          139.4,
+          7.8
+        ]
+      },
+      "users": []
+    },
+    {
       "id": "quat-rpg/backpack",
-      "slot": "back",
+      "slot": "gear",
       "attach": "bone chest",
       "fit": {
         "bone": "chest",
@@ -4165,8 +4088,27 @@
       "users": []
     },
     {
+      "id": "quat-rpg/bag",
+      "slot": "gear",
+      "attach": "bone hips",
+      "fit": {
+        "bone": "hips",
+        "at": [
+          -0.105,
+          0.15,
+          -0.1
+        ],
+        "rot": [
+          0,
+          -140,
+          0
+        ]
+      },
+      "users": []
+    },
+    {
       "id": "quat-survival/backpack",
-      "slot": "back",
+      "slot": "gear",
       "attach": "bone chest",
       "fit": {
         "bone": "chest",
@@ -4186,7 +4128,7 @@
     {
       "id": "taalei-kit/ninja-master-weapon",
       "mesh": "Ninja_Weapon",
-      "slot": "weapon",
+      "slot": "gear",
       "attach": "skin",
       "users": [
         "ninja-master"
@@ -4195,7 +4137,7 @@
     {
       "id": "taalei-kit/ninja-weapon",
       "mesh": "Ninja_Weapon",
-      "slot": "weapon",
+      "slot": "gear",
       "attach": "skin",
       "users": [
         "ninja"
