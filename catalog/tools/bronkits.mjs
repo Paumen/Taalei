@@ -198,6 +198,7 @@ export const BRONKITS = [
   { map: 'Low_Poly_Weapons_Blendswap', naam: 'Low-Poly Weapons (Blend Swap)', kit: null, formaat: 'glb' },
   { map: 'Village_on_stilts', naam: 'Village on Stilts (Blend Swap)', kit: null, formaat: 'glb' },
   { map: 'Low_Poly_Dragon', naam: 'Low-Poly Dragon (Blend Swap)', kit: 'dragon', formaat: 'glb' },
+  { map: 'HighLands_Fantasy_Buildings', naam: 'HighLands Fantasy Buildings', kit: null, formaat: 'glb' },
   { map: 'Victorian_Style_House', naam: 'Victorian Style House (Blend Swap)', kit: null, formaat: 'glb' },
   { map: 'Avramania_Food_Market', naam: 'Avramania Food & Market', kit: 'avra-food', formaat: 'glb' },
   { map: 'Avramania_Nature_Terrain', naam: 'Avramania Nature & Terrain', kit: 'avra-nature', formaat: 'glb' },
