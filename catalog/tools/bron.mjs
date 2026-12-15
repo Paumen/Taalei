@@ -121,14 +121,16 @@ export function leesGltf(pad) {
   const nodes = json.nodes ?? [];
 
   const wereld = new Array(nodes.length).fill(null);
-  const zet = (index, ouder) => {
+  const wortels = new Array(nodes.length).fill(null);
+  const zet = (index, ouder, wortel) => {
     const node = nodes[index];
     if (!node) return;
     wereld[index] = multiplyMatrix(ouder, nodeMatrix(node));
-    for (const kind of node.children ?? []) zet(kind, wereld[index]);
+    wortels[index] = wortel;
+    for (const kind of node.children ?? []) zet(kind, wereld[index], wortel);
   };
   const scene = json.scenes?.[json.scene ?? 0];
-  for (const wortel of scene?.nodes ?? nodes.map((_, i) => i)) zet(wortel, IDENTITY_MATRIX);
+  for (const wortel of scene?.nodes ?? nodes.map((_, i) => i)) zet(wortel, IDENTITY_MATRIX, nodes[wortel]?.name ?? null);
 
   const primitieven = [];
   nodes.forEach((node, index) => {
@@ -192,6 +194,7 @@ export function leesGltf(pad) {
 
       primitieven.push({
         naam: node.name ?? json.meshes[node.mesh].name ?? 'mesh',
+        wortel: wortels[index],
         posities,
         normalen,
         uvs,
