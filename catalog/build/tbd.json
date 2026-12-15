@@ -68,8 +68,18 @@
    "name": "Modular SciFi MegaKit"
   },
   {
+   "slug": "Ultimate_Monsters_Bundle",
+   "name": "Ultimate Monsters Bundle",
+   "note": "This pack was never imported — nothing from it is in the catalog."
+  },
+  {
    "slug": "Base_Meshes_M3-org",
    "name": "Base Meshes"
+  },
+  {
+   "slug": "Furnitures_loafbrr",
+   "name": "Furnitures (loafbrr)",
+   "note": "This pack was never imported — nothing from it is in the catalog."
   },
   {
    "slug": "Dungeon_Set_2",
@@ -263,6 +273,14 @@
    "folder": "Modular_SciFi_MegaKit/glTF"
   },
   {
+   "slug": "Ultimate_Monsters_Bundle",
+   "name": "Ultimate Monsters Bundle",
+   "format": "glb",
+   "inSource": 45,
+   "inCatalog": 0,
+   "listed": 45
+  },
+  {
    "slug": "Base_Meshes_M3-org",
    "name": "Base Meshes",
    "kit": "m3-base",
@@ -272,6 +290,15 @@
    "listed": 1,
    "scale": 0.87,
    "folder": "models"
+  },
+  {
+   "slug": "Furnitures_loafbrr",
+   "name": "Furnitures (loafbrr)",
+   "format": "gltf",
+   "inSource": 53,
+   "inCatalog": 0,
+   "listed": 53,
+   "folder": "Furnitures/GLTF"
   },
   {
    "slug": "Dungeon_Set_2",
@@ -331,632 +358,28 @@
  ],
  "kinds": [
   {
-   "id": "obj",
-   "name": "Object"
+   "id": "actor",
+   "name": "Actor"
   },
   {
-   "id": "container",
-   "name": "Container"
+   "id": "actor-figure",
+   "name": "Figure"
   },
   {
-   "id": "storage-box-chest",
-   "name": "Chest"
+   "id": "actor-figure-human",
+   "name": "Human"
   },
   {
-   "id": "storage-box-coffin",
-   "name": "Coffin"
+   "id": "actor-figure-robot",
+   "name": "Robot"
   },
   {
-   "id": "storage-barrel",
-   "name": "Barrel"
+   "id": "actor-figure-undead",
+   "name": "Undead"
   },
   {
-   "id": "storage-barrel-metal",
-   "name": "Metal"
-  },
-  {
-   "id": "storage-barrel-wood",
-   "name": "Wood"
-  },
-  {
-   "id": "storage-bucket",
-   "name": "Bucket"
-  },
-  {
-   "id": "storage-bucket-tub",
-   "name": "Tub"
-  },
-  {
-   "id": "storage-box-crate",
-   "name": "Crate"
-  },
-  {
-   "id": "storage-box-crate-cube",
-   "name": "Cube"
-  },
-  {
-   "id": "storage-box-crate-cardboard",
-   "name": "Cardboard"
-  },
-  {
-   "id": "vessel-pack-food",
-   "name": "Takeaway"
-  },
-  {
-   "id": "storage-box-crate-ammo",
-   "name": "Ammo"
-  },
-  {
-   "id": "storage-box-crate-futuristic",
-   "name": "Scifi"
-  },
-  {
-   "id": "storage-box-crate-produce",
-   "name": "Produce"
-  },
-  {
-   "id": "decor-seasonal-gift",
-   "name": "Present"
-  },
-  {
-   "id": "vessel-bottle",
-   "name": "Bottle"
-  },
-  {
-   "id": "vessel-bottle-vial",
-   "name": "Vial"
-  },
-  {
-   "id": "vessel-bottle-glass",
-   "name": "Glass"
-  },
-  {
-   "id": "vessel-bottle-lab",
-   "name": "Lab"
-  },
-  {
-   "id": "kitchenware-bottle",
-   "name": "Drink"
-  },
-  {
-   "id": "vessel-bottle-squeeze",
-   "name": "Squeeze"
-  },
-  {
-   "id": "vessel-bottle-pump",
-   "name": "Pump"
-  },
-  {
-   "id": "container-trash",
-   "name": "Trash"
-  },
-  {
-   "id": "storage-can-trash",
-   "name": "Trashcan"
-  },
-  {
-   "id": "storage-box-dumpster",
-   "name": "Dumpster"
-  },
-  {
-   "id": "storage-bag",
-   "name": "Bag"
-  },
-  {
-   "id": "storage-bag-sack",
-   "name": "Sack"
-  },
-  {
-   "id": "storage-bag-kit",
-   "name": "Kit"
-  },
-  {
-   "id": "vessel-pot",
-   "name": "Pot"
-  },
-  {
-   "id": "vessel-pot-vase",
-   "name": "Vase"
-  },
-  {
-   "id": "vessel-pot-jar",
-   "name": "Jar"
-  },
-  {
-   "id": "vessel-pot-urn",
-   "name": "Urn"
-  },
-  {
-   "id": "vessel-pot-planter",
-   "name": "Planter"
-  },
-  {
-   "id": "kitchenware-jug",
-   "name": "Jug"
-  },
-  {
-   "id": "vessel-can",
-   "name": "Can"
-  },
-  {
-   "id": "storage-can-water",
-   "name": "Wateringcan"
-  },
-  {
-   "id": "storage-can-gas",
-   "name": "Gas can"
-  },
-  {
-   "id": "vessel-can-soda",
-   "name": "Soda"
-  },
-  {
-   "id": "vessel-can-food",
-   "name": "Food"
-  },
-  {
-   "id": "vessel-pack-drink",
-   "name": "Carton"
-  },
-  {
-   "id": "container-carton-drink",
-   "name": "Drink"
-  },
-  {
-   "id": "storage-box-cargo",
-   "name": "Cargo"
-  },
-  {
-   "id": "storage-basket",
-   "name": "Basket"
-  },
-  {
-   "id": "storage-cylinder",
-   "name": "Cylinder"
-  },
-  {
-   "id": "container-cylinder-tank",
-   "name": "Tank"
-  },
-  {
-   "id": "storage-box-cage",
-   "name": "Cage"
-  },
-  {
-   "id": "storage-trough",
-   "name": "Trough"
-  },
-  {
-   "id": "storage-box-pallet",
-   "name": "Pallet"
-  },
-  {
-   "id": "storage-box-safe",
-   "name": "Safe"
-  },
-  {
-   "id": "goods-kitchenware",
-   "name": "Kitchenware"
-  },
-  {
-   "id": "container-tableware",
-   "name": "Tableware"
-  },
-  {
-   "id": "handheldtool-utensil-cutlery",
-   "name": "Cutlery"
-  },
-  {
-   "id": "handheldtool-utensil-cutlery-chopsticks",
-   "name": "Chopsticks"
-  },
-  {
-   "id": "handheldtool-utensil-cutlery-fork",
-   "name": "Fork"
-  },
-  {
-   "id": "actor-held-utensil-cutlery-knife",
-   "name": "Knife"
-  },
-  {
-   "id": "actor-held-utensil-cutlery-spoon",
-   "name": "Spoon"
-  },
-  {
-   "id": "kitchenware-plate",
-   "name": "Plate"
-  },
-  {
-   "id": "kitchenware-serving",
-   "name": "Serving"
-  },
-  {
-   "id": "kitchenware-serving-tray",
-   "name": "Tray"
-  },
-  {
-   "id": "kitchenware-serving-stand",
-   "name": "Stand"
-  },
-  {
-   "id": "kitchenware-bowl",
-   "name": "Bowl"
-  },
-  {
-   "id": "kitchenware-drinkware",
-   "name": "Drinkware"
-  },
-  {
-   "id": "kitchenware-drinkware-mug",
-   "name": "Mug"
-  },
-  {
-   "id": "kitchenware-drinkware-goblet",
-   "name": "Goblet"
-  },
-  {
-   "id": "kitchenware-drinkware-tankard",
-   "name": "Tankard"
-  },
-  {
-   "id": "kitchenware-drinkware-cup",
-   "name": "Cup"
-  },
-  {
-   "id": "kitchenware-drinkware-glass",
-   "name": "Glass"
-  },
-  {
-   "id": "kitchenware-drinkware-takeaway",
-   "name": "Takeaway"
-  },
-  {
-   "id": "kitchenware-drinkware-stemware",
-   "name": "Stemware"
-  },
-  {
-   "id": "kitchenware-condiment",
-   "name": "Condiment"
-  },
-  {
-   "id": "container-cookware",
-   "name": "Cookware"
-  },
-  {
-   "id": "kitchenware-pan",
-   "name": "Pan"
-  },
-  {
-   "id": "kitchenware-pan-frying",
-   "name": "Frying"
-  },
-  {
-   "id": "kitchenware-pan-sauce",
-   "name": "Saucepan"
-  },
-  {
-   "id": "kitchenware-cookpot",
-   "name": "Cookpot"
-  },
-  {
-   "id": "kitchenware-cookpot-cauldron",
-   "name": "Cauldron"
-  },
-  {
-   "id": "kitchenware-kettle",
-   "name": "Kettle"
-  },
-  {
-   "id": "kitchenware-board",
-   "name": "Board"
-  },
-  {
-   "id": "actor-held-utensil-cooking",
-   "name": "Utensil"
-  },
-  {
-   "id": "handheldtool-utensil-spoon",
-   "name": "Spoon"
-  },
-  {
-   "id": "handheldtool-utensil-spoon-ladle",
-   "name": "Ladle"
-  },
-  {
-   "id": "handheldtool-utensil-spatula",
-   "name": "Spatula"
-  },
-  {
-   "id": "handheldtool-utensil-whisk",
-   "name": "Whisk"
-  },
-  {
-   "id": "handheldtool-utensil-rollingpin",
-   "name": "Rolling pin"
-  },
-  {
-   "id": "handheldtool-utensil-knife",
-   "name": "Knife"
-  },
-  {
-   "id": "handheldtool-utensil-knife-cleaver",
-   "name": "Cleaver"
-  },
-  {
-   "id": "kitchenware-block",
-   "name": "Block"
-  },
-  {
-   "id": "goods-kitchenware-papertowel",
-   "name": "Paper towel"
-  },
-  {
-   "id": "food",
-   "name": "Food"
-  },
-  {
-   "id": "food-meat",
-   "name": "Meat"
-  },
-  {
-   "id": "food-meat-patty",
-   "name": "Patty"
-  },
-  {
-   "id": "food-meat-roast",
-   "name": "Roast"
-  },
-  {
-   "id": "food-meat-ham",
-   "name": "Ham"
-  },
-  {
-   "id": "food-meat-steak",
-   "name": "Steak"
-  },
-  {
-   "id": "food-meat-sausage",
-   "name": "Sausage"
-  },
-  {
-   "id": "food-produce-vegetable",
-   "name": "Vegetable"
-  },
-  {
-   "id": "food-produce-vegetable-pumpkin",
-   "name": "Pumpkin"
-  },
-  {
-   "id": "food-produce-vegetable-tomato",
-   "name": "Tomato"
-  },
-  {
-   "id": "food-produce-vegetable-eggplant",
-   "name": "Eggplant"
-  },
-  {
-   "id": "food-produce-vegetable-leafy",
-   "name": "Leafy"
-  },
-  {
-   "id": "food-produce-vegetable-onion",
-   "name": "Onion"
-  },
-  {
-   "id": "food-produce-vegetable-pepper",
-   "name": "Pepper"
-  },
-  {
-   "id": "food-produce-vegetable-broccoli",
-   "name": "Broccoli"
-  },
-  {
-   "id": "food-produce-vegetable-corn",
-   "name": "Corn"
-  },
-  {
-   "id": "food-produce-vegetable-root",
-   "name": "Root"
-  },
-  {
-   "id": "food-produce-vegetable-root-carrot",
-   "name": "Carrot"
-  },
-  {
-   "id": "food-produce-vegetable-potato",
-   "name": "Potato"
-  },
-  {
-   "id": "food-baked-grain",
-   "name": "Grain"
-  },
-  {
-   "id": "food-seafood-fish",
-   "name": "Fish"
-  },
-  {
-   "id": "food-meal-sushi",
-   "name": "Sushi"
-  },
-  {
-   "id": "food-seafood-fish-fillet",
-   "name": "Fillet"
-  },
-  {
-   "id": "food-seafood",
-   "name": "Seafood"
-  },
-  {
-   "id": "food-produce-fruit",
-   "name": "Fruit"
-  },
-  {
-   "id": "food-produce-fruit-apple",
-   "name": "Apple"
-  },
-  {
-   "id": "food-produce-fruit-coconut",
-   "name": "Coconut"
-  },
-  {
-   "id": "food-produce-fruit-banana",
-   "name": "Banana"
-  },
-  {
-   "id": "food-produce-fruit-grape",
-   "name": "Grapes"
-  },
-  {
-   "id": "food-produce-fruit-lemon",
-   "name": "Lemon"
-  },
-  {
-   "id": "food-produce-fruit-mango",
-   "name": "Mango"
-  },
-  {
-   "id": "food-produce-fruit-orange",
-   "name": "Orange"
-  },
-  {
-   "id": "food-produce-fruit-pineapple",
-   "name": "Pineapple"
-  },
-  {
-   "id": "food-produce-fruit-pear",
-   "name": "Pear"
-  },
-  {
-   "id": "food-produce-fruit-melon",
-   "name": "Melon"
-  },
-  {
-   "id": "food-produce-fruit-cherry",
-   "name": "Cherry"
-  },
-  {
-   "id": "food-produce-fruit-avocado",
-   "name": "Avocado"
-  },
-  {
-   "id": "food-dairy",
-   "name": "Dairy"
-  },
-  {
-   "id": "food-dairy-cheese",
-   "name": "Cheese"
-  },
-  {
-   "id": "food-dairy-yogurt",
-   "name": "Yogurt"
-  },
-  {
-   "id": "food-sweet",
-   "name": "Sweet"
-  },
-  {
-   "id": "decor-seasonal-candycane",
-   "name": "Cane"
-  },
-  {
-   "id": "food-sweet-chocolate",
-   "name": "Chocolate"
-  },
-  {
-   "id": "food-sweet-icecream",
-   "name": "Ice cream"
-  },
-  {
-   "id": "food-sweet-lollipop",
-   "name": "Lollipop"
-  },
-  {
-   "id": "food-egg",
-   "name": "Egg"
-  },
-  {
-   "id": "food-meal",
-   "name": "Meal"
-  },
-  {
-   "id": "food-meal-burger",
-   "name": "Burger"
-  },
-  {
-   "id": "food-meal-sandwich",
-   "name": "Sandwich"
-  },
-  {
-   "id": "food-meal-pizza",
-   "name": "Pizza"
-  },
-  {
-   "id": "food-meal-fries",
-   "name": "Fries"
-  },
-  {
-   "id": "food-meal-soup",
-   "name": "Soup"
-  },
-  {
-   "id": "food-baked",
-   "name": "Baked"
-  },
-  {
-   "id": "food-baked-bread",
-   "name": "Bread"
-  },
-  {
-   "id": "food-baked-bread-baguette",
-   "name": "Baguette"
-  },
-  {
-   "id": "food-baked-bread-bun",
-   "name": "Bun"
-  },
-  {
-   "id": "food-baked-pie",
-   "name": "Pie"
-  },
-  {
-   "id": "food-baked-cake",
-   "name": "Cake"
-  },
-  {
-   "id": "food-baked-pastry",
-   "name": "Pastry"
-  },
-  {
-   "id": "food-baked-pastry-cookie",
-   "name": "Cookie"
-  },
-  {
-   "id": "decor-seasonal-gingerbread",
-   "name": "Gingerbread"
-  },
-  {
-   "id": "food-baked-pastry-donut",
-   "name": "Donut"
-  },
-  {
-   "id": "food-baked-pastry-waffle",
-   "name": "Waffle"
-  },
-  {
-   "id": "food-baked-pastry-croissant",
-   "name": "Croissant"
-  },
-  {
-   "id": "food-baked-pastry-cupcake",
-   "name": "Cupcake"
-  },
-  {
-   "id": "food-baked-pastry-pancake",
-   "name": "Pancake"
-  },
-  {
-   "id": "obj-equipment",
-   "name": "Equipment"
+   "id": "actor-worn",
+   "name": "Worn"
   },
   {
    "id": "actor-worn-armor",
@@ -967,192 +390,8 @@
    "name": "Shield"
   },
   {
-   "id": "obj-equipment-weapon",
-   "name": "Weapon"
-  },
-  {
-   "id": "weapon-handheldweapon-melee",
-   "name": "Melee"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-sword",
-   "name": "Sword"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-sword-broad",
-   "name": "Broad"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-sword-curved",
-   "name": "Curved"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-sword-great",
-   "name": "Great"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-sword-short",
-   "name": "Short"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-dagger",
-   "name": "Dagger"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-axe",
-   "name": "Axe"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-axe-single",
-   "name": "Single"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-axe-double",
-   "name": "Double"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-warhammer",
-   "name": "Warhammer"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-spear",
-   "name": "Spear"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-club",
-   "name": "Club"
-  },
-  {
-   "id": "weapon-handheldweapon-melee-fist",
-   "name": "Fist"
-  },
-  {
-   "id": "weapon-handheldweapon-ranged",
-   "name": "Ranged"
-  },
-  {
-   "id": "weapon-handheldweapon-ranged-bow",
-   "name": "Bow"
-  },
-  {
-   "id": "weapon-handheldweapon-ranged-crossbow",
-   "name": "Crossbow"
-  },
-  {
-   "id": "actor-held-weapon-ranged-arrow",
-   "name": "Arrow"
-  },
-  {
-   "id": "weapon-handheldweapon-ranged-firearm",
-   "name": "Firearm"
-  },
-  {
-   "id": "weapon-handheldweapon-ranged-firearm-handgun",
-   "name": "Handgun"
-  },
-  {
-   "id": "actor-held-weapon-ranged-firearm-handgun-revolver",
-   "name": "Revolver"
-  },
-  {
-   "id": "weapon-handheldweapon-ranged-firearm-smg",
-   "name": "SMG"
-  },
-  {
-   "id": "weapon-handheldweapon-ranged-firearm-shotgun",
-   "name": "Shotgun"
-  },
-  {
-   "id": "weapon-handheldweapon-ranged-firearm-rifle",
-   "name": "Rifle"
-  },
-  {
-   "id": "actor-held-weapon-ranged-firearm-rifle-sniper",
-   "name": "Sniper rifle"
-  },
-  {
-   "id": "actor-held-weapon-ranged-firearm-rifle-assault",
-   "name": "Assault"
-  },
-  {
-   "id": "actor-held-weapon-ranged-firearm-part",
-   "name": "Part"
-  },
-  {
-   "id": "weapon-handheldweapon-ranged-throwing",
-   "name": "Throwing"
-  },
-  {
-   "id": "weapon-handheldweapon-ranged-launcher",
-   "name": "Launcher"
-  },
-  {
-   "id": "actor-held-weapon-explosive",
-   "name": "Explosive"
-  },
-  {
-   "id": "actor-held-weapon-explosive-dynamite",
-   "name": "Dynamite"
-  },
-  {
-   "id": "actor-held-weapon-explosive-grenade",
-   "name": "Grenade"
-  },
-  {
-   "id": "actor-held-weapon-explosive-mine",
-   "name": "Mine"
-  },
-  {
-   "id": "actor-held-weapon-explosive-powder",
-   "name": "Powder"
-  },
-  {
-   "id": "weapon-handheldweapon-magic",
-   "name": "Magic"
-  },
-  {
-   "id": "weapon-handheldweapon-magic-staff",
-   "name": "Staff"
-  },
-  {
-   "id": "weapon-siege",
-   "name": "Siege"
-  },
-  {
-   "id": "weapon-siege-cannon",
-   "name": "Cannon"
-  },
-  {
-   "id": "gear-combat-siege-ammunition",
-   "name": "Ammunition"
-  },
-  {
-   "id": "actor-held-weapon-ammo-cannonball",
-   "name": "Cannonball"
-  },
-  {
-   "id": "weapon-siege-catapult",
-   "name": "Catapult"
-  },
-  {
-   "id": "sweep-target",
-   "name": "Target"
-  },
-  {
-   "id": "sweep-target-dummy",
-   "name": "Dummy"
-  },
-  {
-   "id": "sports-sport-target",
-   "name": "Bullseye"
-  },
-  {
    "id": "actor-worn-apparel",
    "name": "Apparel"
-  },
-  {
-   "id": "actor-worn-apparel-umbrella",
-   "name": "Umbrella"
   },
   {
    "id": "actor-worn-apparel-quiver",
@@ -1175,6 +414,10 @@
    "name": "Glasses"
   },
   {
+   "id": "actor-worn-apparel-bag",
+   "name": "Bag"
+  },
+  {
    "id": "actor-worn-apparel-jewellery",
    "name": "Jewellery"
   },
@@ -1183,360 +426,44 @@
    "name": "Ring"
   },
   {
-   "id": "actor-worn-apparel-bag",
-   "name": "Bag"
+   "id": "actor-worn-umbrella",
+   "name": "Umbrella"
   },
   {
-   "id": "obj-equipment-pocketitem",
-   "name": "Pocket item"
-  },
-  {
-   "id": "resource-currency",
-   "name": "Coin"
-  },
-  {
-   "id": "actor-held-key",
-   "name": "Key"
-  },
-  {
-   "id": "goods-pocket-medicine",
-   "name": "Medicine"
-  },
-  {
-   "id": "writing-written-book",
-   "name": "Book"
-  },
-  {
-   "id": "writing-written-book-closed",
-   "name": "Closed"
-  },
-  {
-   "id": "writing-written-book-open",
-   "name": "Open"
-  },
-  {
-   "id": "writing-written-scroll",
-   "name": "Scroll"
-  },
-  {
-   "id": "writing-written-scroll-rolled",
-   "name": "Rolled"
-  },
-  {
-   "id": "writing-written-scroll-open",
-   "name": "Open"
-  },
-  {
-   "id": "goods-pocket-tag",
-   "name": "Tag"
-  },
-  {
-   "id": "goods-pocket-cosmetic",
-   "name": "Cosmetic"
-  },
-  {
-   "id": "obj-equipment-tool",
-   "name": "Tool"
-  },
-  {
-   "id": "handheldtool-craft",
-   "name": "Hand"
-  },
-  {
-   "id": "handheldtool-craft-brush",
-   "name": "Brush"
-  },
-  {
-   "id": "handheldtool-craft-hammer",
-   "name": "Hammer"
-  },
-  {
-   "id": "handheldtool-craft-hammer-mallet",
-   "name": "Mallet"
-  },
-  {
-   "id": "handheldtool-craft-saw",
-   "name": "Saw"
-  },
-  {
-   "id": "handheldtool-craft-wrench",
-   "name": "Wrench"
-  },
-  {
-   "id": "handheldtool-craft-screwdriver",
-   "name": "Screwdriver"
-  },
-  {
-   "id": "handheldtool-craft-blade",
-   "name": "Blade"
-  },
-  {
-   "id": "handheldtool-craft-shaping",
-   "name": "Shaping"
-  },
-  {
-   "id": "handheldtool-craft-shaping-trowel",
-   "name": "Trowel"
-  },
-  {
-   "id": "handheldtool-craft-gripper",
-   "name": "Gripper"
-  },
-  {
-   "id": "handheldtool-field-garden",
-   "name": "Garden"
-  },
-  {
-   "id": "handheldtool-craft-crowbar",
-   "name": "Crowbar"
-  },
-  {
-   "id": "handheldtool-field",
-   "name": "Two-hand"
-  },
-  {
-   "id": "handheldtool-field-pitchfork",
-   "name": "Pitchfork"
-  },
-  {
-   "id": "handheldtool-field-scythe",
-   "name": "Scythe"
-  },
-  {
-   "id": "handheldtool-field-pickaxe",
-   "name": "Pickaxe"
-  },
-  {
-   "id": "handheldtool-field-shovel",
-   "name": "Shovel"
-  },
-  {
-   "id": "handheldtool-field-broom",
-   "name": "Broom"
-  },
-  {
-   "id": "handheldtool-field-rod",
-   "name": "Rod"
-  },
-  {
-   "id": "handheldtool-field-rake",
-   "name": "Rake"
-  },
-  {
-   "id": "handheldtool-craft-sledgehammer",
-   "name": "Sledgehammer"
-  },
-  {
-   "id": "goods-supply",
-   "name": "Supplies"
-  },
-  {
-   "id": "resource-material-part-fastener",
-   "name": "Fastener"
-  },
-  {
-   "id": "resource-material-part-chain",
-   "name": "Chain"
-  },
-  {
-   "id": "resource-material-part-hook",
-   "name": "Hook"
-  },
-  {
-   "id": "resource-material-stock-rope",
-   "name": "Rope"
-  },
-  {
-   "id": "gear-instrument-workshop",
-   "name": "Station"
-  },
-  {
-   "id": "device-workmachine-forge-anvil",
-   "name": "Anvil"
-  },
-  {
-   "id": "device-workmachine-forge-grinder",
-   "name": "Grinder"
-  },
-  {
-   "id": "infra-trap",
-   "name": "Mechanism"
-  },
-  {
-   "id": "resource-material-part-lever",
-   "name": "Lever"
-  },
-  {
-   "id": "goods-supply-lock",
-   "name": "Lock"
-  },
-  {
-   "id": "resource-material-part-electrical-switch",
-   "name": "Button"
-  },
-  {
-   "id": "sweep",
-   "name": "Stationery"
-  },
-  {
-   "id": "sweep-holder",
-   "name": "Holder"
-  },
-  {
-   "id": "sweep-writing",
-   "name": "Writing"
-  },
-  {
-   "id": "sweep-filing",
-   "name": "Filing"
-  },
-  {
-   "id": "device-instrument-measuring-scale",
-   "name": "Scale"
-  },
-  {
-   "id": "vehicle",
-   "name": "Transport"
-  },
-  {
-   "id": "vehicle-water",
-   "name": "Watercraft"
-  },
-  {
-   "id": "vehicle-water-ship",
-   "name": "Ship"
-  },
-  {
-   "id": "vehicle-water-boat",
-   "name": "Boat"
-  },
-  {
-   "id": "vehicle-water-boat-rowboat",
-   "name": "Rowboat"
-  },
-  {
-   "id": "infra-vehicle-part",
-   "name": "Part"
-  },
-  {
-   "id": "resource-material-part-wheel",
-   "name": "Wheel"
-  },
-  {
-   "id": "resource-material-part-wheel-wooden",
-   "name": "Wooden"
-  },
-  {
-   "id": "resource-material-part-wheel-rubber",
-   "name": "Tire"
-  },
-  {
-   "id": "vehicle-air",
-   "name": "Air"
-  },
-  {
-   "id": "vehicle-air-plane",
-   "name": "Plane"
-  },
-  {
-   "id": "vehicle-air-space",
-   "name": "Space"
-  },
-  {
-   "id": "vehicle-land",
-   "name": "Land"
-  },
-  {
-   "id": "vehicle-land-cart",
-   "name": "Cart"
-  },
-  {
-   "id": "gear-instrument-cart",
-   "name": "Small cart"
-  },
-  {
-   "id": "gear-instrument-cart-wheelbarrow",
-   "name": "Wheelbarrow"
-  },
-  {
-   "id": "gear-instrument-cart-trolley",
-   "name": "Trolley"
-  },
-  {
-   "id": "vehicle-land-wagon",
-   "name": "Wagon"
-  },
-  {
-   "id": "vehicle-land-wheelchair",
-   "name": "Wheelchair"
-  },
-  {
-   "id": "infra-vehicle-land-road",
-   "name": "Road vehicle"
-  },
-  {
-   "id": "vehicle-land-car",
-   "name": "Car"
-  },
-  {
-   "id": "vehicle-land-truck",
-   "name": "Truck"
-  },
-  {
-   "id": "vehicle-land-steamtrain",
-   "name": "Rail"
-  },
-  {
-   "id": "vehicle-land-train",
-   "name": "Motor"
-  },
-  {
-   "id": "goods-raw",
+   "id": "resource",
    "name": "Resource"
   },
   {
-   "id": "resource-material-raw-metal",
-   "name": "Metal"
+   "id": "resource-currency",
+   "name": "Currency"
   },
   {
-   "id": "build-prefab-frame-kitbash",
-   "name": "Parts"
+   "id": "resource-currency-coin",
+   "name": "Coin"
   },
   {
-   "id": "build-prefab-frame-kitbash-pipe",
-   "name": "Pipe"
+   "id": "resource-material",
+   "name": "Material"
   },
   {
-   "id": "build-prefab-frame-kitbash-gear",
-   "name": "Gear"
-  },
-  {
-   "id": "resource-material-stock-ingot",
-   "name": "Ingot"
-  },
-  {
-   "id": "goods-raw-wood",
-   "name": "Wood"
+   "id": "resource-material-raw",
+   "name": "Raw"
   },
   {
    "id": "resource-material-raw-log",
    "name": "Log"
   },
   {
-   "id": "resource-materials-components-structural-plank",
-   "name": "Plank"
-  },
-  {
-   "id": "resource-materials-components-structural-brick",
-   "name": "Stone"
-  },
-  {
-   "id": "build-interior-textile-cloth",
-   "name": "Textile"
-  },
-  {
    "id": "resource-material-raw-hide",
-   "name": "Leather"
+   "name": "Hide"
+  },
+  {
+   "id": "resource-material-raw-metal",
+   "name": "Metal"
+  },
+  {
+   "id": "resource-material-raw-metal-nugget",
+   "name": "Nugget"
   },
   {
    "id": "resource-material-raw-crop",
@@ -1551,651 +478,499 @@
    "name": "Hay"
   },
   {
-   "id": "build-interior",
-   "name": "Furnishing"
+   "id": "resource-material-part",
+   "name": "Part"
   },
   {
-   "id": "build-light",
-   "name": "Light"
+   "id": "resource-material-part-hardware",
+   "name": "Hardware"
   },
   {
-   "id": "lighting-lantern",
-   "name": "Lantern"
+   "id": "resource-material-part-chain",
+   "name": "Chain"
   },
   {
-   "id": "build-light-lamp",
-   "name": "Lamp"
+   "id": "resource-material-part-hook",
+   "name": "Hook"
   },
   {
-   "id": "lighting-table",
-   "name": "Table"
+   "id": "resource-material-part-fastener",
+   "name": "Fastener"
   },
   {
-   "id": "lighting-floor",
-   "name": "Floor"
-  },
-  {
-   "id": "lighting-ceiling",
-   "name": "Ceiling"
-  },
-  {
-   "id": "building-loose-lamp-ceiling-fan",
-   "name": "Fan"
-  },
-  {
-   "id": "lighting-ceiling-chandelier",
-   "name": "Chandelier"
-  },
-  {
-   "id": "build-interior-light-lamp-spot",
-   "name": "Spot"
-  },
-  {
-   "id": "lighting-wall",
-   "name": "Wall"
-  },
-  {
-   "id": "lighting-torch",
-   "name": "Torch"
-  },
-  {
-   "id": "lighting-candle",
-   "name": "Candle"
-  },
-  {
-   "id": "build-interior-bathroom",
-   "name": "Bathroom"
-  },
-  {
-   "id": "build-interior-bathroom-bath",
-   "name": "Bath"
-  },
-  {
-   "id": "build-interior-bathroom-toilet",
-   "name": "Toilet"
-  },
-  {
-   "id": "build-interior-bathroom-mirror",
-   "name": "Mirror"
-  },
-  {
-   "id": "build-interior-bathroom-sink",
-   "name": "Sink"
-  },
-  {
-   "id": "build-interior-bathroom-shower",
-   "name": "Shower"
-  },
-  {
-   "id": "build-interior-bathroom-towelrail",
-   "name": "Towel rail"
-  },
-  {
-   "id": "build-interior-bathroom-toiletroll",
-   "name": "Toilet roll"
-  },
-  {
-   "id": "build-furniture",
-   "name": "Furniture"
-  },
-  {
-   "id": "build-furniture-seating",
-   "name": "Seating"
-  },
-  {
-   "id": "householdfurnishing-furniture-seating-bench",
-   "name": "Bench"
-  },
-  {
-   "id": "householdfurnishing-furniture-seating-bench-backrest",
-   "name": "Backrest"
-  },
-  {
-   "id": "householdfurnishing-furniture-seating-bench-nobackrest",
-   "name": "No backrest"
-  },
-  {
-   "id": "householdfurnishing-furniture-seating-chair",
-   "name": "Chair"
-  },
-  {
-   "id": "householdfurnishing-furniture-seating-chair-desk",
-   "name": "Desk"
-  },
-  {
-   "id": "householdfurnishing-furniture-seating-chair-lounge",
-   "name": "Lounge"
-  },
-  {
-   "id": "householdfurnishing-furniture-seating-stool",
-   "name": "Stool"
-  },
-  {
-   "id": "householdfurnishing-furniture-seating-stool-bar",
-   "name": "Bar"
-  },
-  {
-   "id": "householdfurnishing-furniture-seating-stool-foot",
-   "name": "Foot"
-  },
-  {
-   "id": "householdfurnishing-furniture-seating-sofa",
-   "name": "Sofa"
-  },
-  {
-   "id": "householdfurnishing-furniture-table",
-   "name": "Table"
-  },
-  {
-   "id": "householdfurnishing-furniture-table-square",
-   "name": "Square"
-  },
-  {
-   "id": "householdfurnishing-furniture-table-round",
-   "name": "Round"
-  },
-  {
-   "id": "householdfurnishing-furniture-table-side",
-   "name": "Side"
-  },
-  {
-   "id": "householdfurnishing-furniture-table-desk",
-   "name": "Desk"
-  },
-  {
-   "id": "householdfurnishing-furniture-table-coffee",
-   "name": "Coffee"
-  },
-  {
-   "id": "householdfurnishing-furniture-bed",
-   "name": "Bed"
-  },
-  {
-   "id": "householdfurnishing-furniture-bed-king",
-   "name": "Double"
-  },
-  {
-   "id": "householdfurnishing-furniture-bed-bunk",
-   "name": "Bunk"
-  },
-  {
-   "id": "build-furniture-storage",
-   "name": "Storage"
-  },
-  {
-   "id": "householdfurnishing-furniture-storage-dresser",
-   "name": "Dresser"
-  },
-  {
-   "id": "householdfurnishing-furniture-storage-wardrobe",
-   "name": "Cabinet"
-  },
-  {
-   "id": "storage-box-locker",
-   "name": "Locker"
-  },
-  {
-   "id": "buildpart-fixed-cabinet",
-   "name": "Wall"
-  },
-  {
-   "id": "householdfurnishing-furniture-storage-shelf",
-   "name": "Shelf"
-  },
-  {
-   "id": "sweep-shopfitting",
-   "name": "Display"
-  },
-  {
-   "id": "householdfurnishing-furniture-storage-rack",
-   "name": "Rack"
-  },
-  {
-   "id": "sweep-weaponrack",
-   "name": "Weapon"
-  },
-  {
-   "id": "householdfurnishing-furniture-storage-rack-coat",
-   "name": "Coat"
-  },
-  {
-   "id": "householdfurnishing-furniture-storage-bookcase",
-   "name": "Bookcase"
-  },
-  {
-   "id": "buildpart-fixed-counter",
-   "name": "Counter"
-  },
-  {
-   "id": "buildpart-fixed-sink",
-   "name": "Sink"
-  },
-  {
-   "id": "building-fixed-counter-display",
-   "name": "Display"
-  },
-  {
-   "id": "decor-ornament",
-   "name": "Decor"
-  },
-  {
-   "id": "decor-mount",
-   "name": "Mount"
-  },
-  {
-   "id": "decor-birdhouse",
-   "name": "Birdhouse"
-  },
-  {
-   "id": "decor-seasonal-wreath",
-   "name": "Wreath"
-  },
-  {
-   "id": "build-textile",
-   "name": "Textile"
-  },
-  {
-   "id": "householdfurnishing-softfurnishing-pillow",
-   "name": "Pillow"
-  },
-  {
-   "id": "householdfurnishing-softfurnishing-rug",
-   "name": "Rug"
-  },
-  {
-   "id": "householdfurnishing-softfurnishing-mat",
-   "name": "Mat"
-  },
-  {
-   "id": "householdfurnishing-softfurnishing-curtain",
-   "name": "Curtains"
-  },
-  {
-   "id": "device-instrument-measuring-clock",
-   "name": "Clock"
-  },
-  {
-   "id": "device-instrument-measuring-clock-wall",
-   "name": "Wall"
-  },
-  {
-   "id": "device-instrument-measuring-clock-table",
-   "name": "Table"
-  },
-  {
-   "id": "gear",
-   "name": "Device"
-  },
-  {
-   "id": "building-loose-appliance",
-   "name": "Appliance"
-  },
-  {
-   "id": "device-householdappliance-kitchen-blender",
-   "name": "Blender"
-  },
-  {
-   "id": "device-householdappliance-extractor",
-   "name": "Extractor"
-  },
-  {
-   "id": "device-householdappliance-fridge",
-   "name": "Fridge"
-  },
-  {
-   "id": "device-householdappliance-oven",
-   "name": "Oven"
-  },
-  {
-   "id": "device-householdappliance-woodstove",
-   "name": "Stove"
-  },
-  {
-   "id": "device-householdappliance-stove",
-   "name": "Range"
-  },
-  {
-   "id": "device-householdappliance-kitchen-toaster",
-   "name": "Toaster"
-  },
-  {
-   "id": "device-householdappliance-laundry",
-   "name": "Laundry"
-  },
-  {
-   "id": "device-householdappliance-kitchen",
-   "name": "Kitchen"
-  },
-  {
-   "id": "device-householdappliance-microwave",
-   "name": "Microwave"
-  },
-  {
-   "id": "device-householdappliance-kitchen-coffeemaker",
-   "name": "Coffee maker"
-  },
-  {
-   "id": "device",
-   "name": "Electronics"
-  },
-  {
-   "id": "device-consumerelectronics-media",
-   "name": "Media"
-  },
-  {
-   "id": "gear-electronics-radio",
-   "name": "Radio"
-  },
-  {
-   "id": "gear-electronics-radio-walkietalkie",
-   "name": "Walkietalkie"
-  },
-  {
-   "id": "device-consumerelectronics-screen",
-   "name": "Screen"
-  },
-  {
-   "id": "device-consumerelectronics-screen-tv",
-   "name": "TV"
-  },
-  {
-   "id": "device-consumerelectronics-screen-monitor",
-   "name": "Monitor"
-  },
-  {
-   "id": "building-loose-vending",
-   "name": "Vending"
-  },
-  {
-   "id": "device-consumerelectronics-computer",
-   "name": "Computer"
-  },
-  {
-   "id": "device-consumerelectronics-computer-tower",
-   "name": "Tower"
-  },
-  {
-   "id": "device-consumerelectronics-computer-keyboard",
-   "name": "Keyboard"
-  },
-  {
-   "id": "device-controlterminal",
-   "name": "Terminal"
-  },
-  {
-   "id": "device-consumerelectronics-audio",
-   "name": "Audio"
-  },
-  {
-   "id": "device-consumerelectronics-audio-speaker",
-   "name": "Speaker"
-  },
-  {
-   "id": "device-consumerelectronics-audio-mic",
-   "name": "Microphone"
-  },
-  {
-   "id": "actor-held-camera",
-   "name": "Camera"
-  },
-  {
-   "id": "gear-electronics-phone",
-   "name": "Phone"
+   "id": "resource-material-part-electrical",
+   "name": "Electrical"
   },
   {
    "id": "resource-material-part-electrical-circuit",
-   "name": "Component"
+   "name": "Circuit"
   },
   {
-   "id": "device-consumerelectronics-printer",
-   "name": "Printer"
+   "id": "resource-material-part-electrical-switch",
+   "name": "Switch"
   },
   {
-   "id": "decor-science",
-   "name": "Science"
+   "id": "resource-material-part-electrical-cable",
+   "name": "Cable"
   },
   {
-   "id": "gear-measure-astro",
-   "name": "Astro"
+   "id": "resource-material-part-lever",
+   "name": "Lever"
   },
   {
-   "id": "decor-globe",
-   "name": "Globe"
+   "id": "resource-material-part-cog",
+   "name": "Cog"
   },
   {
-   "id": "device-instrument-measuring-telescope",
-   "name": "Telescope"
+   "id": "resource-material-part-spring",
+   "name": "Spring"
   },
   {
-   "id": "obj-leisure",
-   "name": "Leisure"
+   "id": "resource-material-part-grate",
+   "name": "Grate"
   },
   {
-   "id": "obj-leisure-art",
-   "name": "Art"
+   "id": "resource-material-part-tap",
+   "name": "Tap"
   },
   {
-   "id": "decor-monument-statue",
-   "name": "Sculpture"
+   "id": "resource-material-part-wheel",
+   "name": "Wheel"
   },
   {
-   "id": "decor-trophy",
-   "name": "Prize"
+   "id": "resource-material-part-wheel-wooden",
+   "name": "Wooden"
   },
   {
-   "id": "device-instrument-musical",
-   "name": "Instrument"
+   "id": "resource-material-part-wheel-rubber",
+   "name": "Rubber"
   },
   {
-   "id": "device-instrument-musical-bell",
-   "name": "Bell"
+   "id": "resource-material-part-truss",
+   "name": "Truss"
   },
   {
-   "id": "device-instrument-musical-string",
-   "name": "String"
+   "id": "resource-material-stock",
+   "name": "Stock"
   },
   {
-   "id": "device-instrument-musical-drum",
-   "name": "Drum"
+   "id": "resource-material-stock-plank",
+   "name": "Plank"
   },
   {
-   "id": "device-instrument-musical-horn",
-   "name": "Horn"
+   "id": "resource-material-stock-brick",
+   "name": "Brick"
+  },
+  {
+   "id": "resource-material-stock-ingot",
+   "name": "Ingot"
+  },
+  {
+   "id": "resource-material-stock-pipe",
+   "name": "Pipe"
+  },
+  {
+   "id": "resource-material-stock-beam",
+   "name": "Beam"
+  },
+  {
+   "id": "resource-material-stock-bar",
+   "name": "Bar"
+  },
+  {
+   "id": "resource-material-stock-rope",
+   "name": "Rope"
+  },
+  {
+   "id": "resource-material-stock-cloth",
+   "name": "Cloth"
+  },
+  {
+   "id": "resource-consumable",
+   "name": "Consumable"
+  },
+  {
+   "id": "resource-consumable-ammo",
+   "name": "Ammo"
+  },
+  {
+   "id": "resource-consumable-ammo-arrow",
+   "name": "Arrow"
+  },
+  {
+   "id": "resource-consumable-ammo-bullet",
+   "name": "Bullet"
+  },
+  {
+   "id": "resource-consumable-ammo-ball",
+   "name": "Ball"
+  },
+  {
+   "id": "resource-consumable-care",
+   "name": "Care"
+  },
+  {
+   "id": "resource-key",
+   "name": "Key"
+  },
+  {
+   "id": "decor",
+   "name": "Decor"
   },
   {
    "id": "decor-pictureframe",
    "name": "Picture frame"
   },
   {
-   "id": "gear-instrument-easel",
+   "id": "decor-mount",
+   "name": "Mount"
+  },
+  {
+   "id": "decor-easel",
    "name": "Easel"
   },
   {
-   "id": "sports-play-toy",
-   "name": "Toy"
+   "id": "decor-globe",
+   "name": "Globe"
   },
   {
-   "id": "obj-leisure-game",
-   "name": "Game"
+   "id": "decor-birdhouse",
+   "name": "Birdhouse"
   },
   {
-   "id": "actor-held-sport-ball",
-   "name": "Ball"
+   "id": "decor-planet",
+   "name": "Planet"
   },
   {
-   "id": "sports-sport-gear-gym",
-   "name": "Gym"
+   "id": "decor-lattice",
+   "name": "Lattice"
   },
   {
-   "id": "gear-leisure-toy-game",
-   "name": "Gamble"
+   "id": "decor-seasonal",
+   "name": "Seasonal"
   },
   {
-   "id": "building-loose-table-game",
-   "name": "Table"
+   "id": "decor-seasonal-wreath",
+   "name": "Wreath"
   },
   {
-   "id": "device-commercialmachine-arcade",
-   "name": "Arcade"
+   "id": "decor-seasonal-gift",
+   "name": "Gift"
   },
   {
-   "id": "device-consumerelectronics-console",
-   "name": "Console"
+   "id": "decor-seasonal-gingerbread",
+   "name": "Gingerbread"
   },
   {
-   "id": "str",
-   "name": "Structure"
+   "id": "decor-seasonal-candycane",
+   "name": "Candycane"
   },
   {
-   "id": "build-prefab",
-   "name": "Part"
+   "id": "decor-seasonal-halloween",
+   "name": "Halloween"
   },
   {
-   "id": "buildpart-fixed-door",
-   "name": "Door"
+   "id": "decor-seasonal-snow",
+   "name": "Snow"
   },
   {
-   "id": "buildpart-fixed-door-trap",
-   "name": "Trapdoor"
+   "id": "decor-monument",
+   "name": "Monument"
   },
   {
-   "id": "buildpart-fixed-door-single",
-   "name": "Single"
+   "id": "decor-monument-statue",
+   "name": "Statue"
   },
   {
-   "id": "buildpart-doorway",
-   "name": "Doorway"
+   "id": "decor-monument-grave",
+   "name": "Grave"
   },
   {
-   "id": "buildpart-fixed-door-double",
-   "name": "Double"
+   "id": "decor-monument-fountain",
+   "name": "Fountain"
   },
   {
-   "id": "barrier-gate",
-   "name": "Gate"
+   "id": "decor-monument-plinth",
+   "name": "Plinth"
   },
   {
-   "id": "barrier-gate-single",
-   "name": "Single"
+   "id": "decor-monument-totem",
+   "name": "Totem"
   },
   {
-   "id": "barrier-gate-gateway",
-   "name": "Gateway"
+   "id": "decor-monument-altar",
+   "name": "Altar"
   },
   {
-   "id": "barrier-gate-gateway-torii",
-   "name": "Torii"
+   "id": "infra",
+   "name": "Infra"
   },
   {
-   "id": "buildpart-floor",
-   "name": "Floor"
+   "id": "infra-marker",
+   "name": "Marker"
   },
   {
-   "id": "build-prefab-floor-unit",
-   "name": "Unit"
+   "id": "infra-marker-mailbox",
+   "name": "Mailbox"
   },
   {
-   "id": "buildpart-floor-wood",
-   "name": "Wood"
+   "id": "infra-marker-flag",
+   "name": "Flag"
   },
   {
-   "id": "buildpart-floor-stone",
-   "name": "Stone"
+   "id": "infra-marker-sign",
+   "name": "Sign"
   },
   {
-   "id": "buildpart-floor-dirt",
-   "name": "Dirt"
+   "id": "infra-marker-sign-road",
+   "name": "Road"
   },
   {
-   "id": "buildpart-floor-tiled",
-   "name": "Tiled"
+   "id": "infra-marker-sign-post",
+   "name": "Post"
   },
   {
-   "id": "buildpart-roof",
-   "name": "Roof"
+   "id": "infra-marker-sign-billboard",
+   "name": "Billboard"
   },
   {
-   "id": "buildpart-roof-unit",
-   "name": "Unit"
+   "id": "infra-marker-course",
+   "name": "Course"
   },
   {
-   "id": "build-prefab-roof-trim",
-   "name": "Trim"
+   "id": "infra-marker-traffic",
+   "name": "Traffic"
   },
   {
-   "id": "buildpart-roof-tower",
-   "name": "Tower"
+   "id": "infra-marker-lettering",
+   "name": "Lettering"
   },
   {
-   "id": "buildpart-chimney",
-   "name": "Chimney"
+   "id": "infra-marker-banner",
+   "name": "Banner"
   },
   {
-   "id": "buildpart-window",
-   "name": "Window"
+   "id": "infra-platform",
+   "name": "Platform"
   },
   {
-   "id": "buildpart-wall",
-   "name": "Wall"
+   "id": "infra-platform-deck",
+   "name": "Deck"
   },
   {
-   "id": "buildpart-wall-unit",
-   "name": "Unit"
+   "id": "infra-platform-dock",
+   "name": "Dock"
   },
   {
-   "id": "buildpart-wall-unit-doorway",
-   "name": "Doorway"
-  },
-  {
-   "id": "buildpart-wall-unit-window",
-   "name": "Window"
-  },
-  {
-   "id": "barrier-rampart",
-   "name": "Rampart"
-  },
-  {
-   "id": "barrier-gate-arch",
-   "name": "Arch"
-  },
-  {
-   "id": "buildpart-pillar",
-   "name": "Pillar"
-  },
-  {
-   "id": "build-frame",
-   "name": "Frame"
+   "id": "infra-platform-catwalk",
+   "name": "Catwalk"
   },
   {
    "id": "infra-platform-stilt",
-   "name": "Scaffold"
-  },
-  {
-   "id": "infra-route-tunnel",
-   "name": "Corridor"
+   "name": "Stilt"
   },
   {
    "id": "infra-puzzle",
    "name": "Puzzle"
   },
   {
-   "id": "build-prefab-beam",
-   "name": "Beam"
+   "id": "infra-skatepark",
+   "name": "Skatepark"
   },
   {
-   "id": "build-prefab-bracket",
-   "name": "Bracket"
+   "id": "infra-trap",
+   "name": "Trap"
   },
   {
-   "id": "building-work-agricultural-mill",
-   "name": "Mill"
+   "id": "infra-execution",
+   "name": "Execution"
   },
   {
-   "id": "build-module",
-   "name": "Module"
+   "id": "infra-publicutility",
+   "name": "Publicutility"
   },
   {
-   "id": "building-finished",
+   "id": "infra-publicutility-tank",
+   "name": "Tank"
+  },
+  {
+   "id": "infra-publicutility-turbine",
+   "name": "Turbine"
+  },
+  {
+   "id": "infra-publicutility-generator",
+   "name": "Generator"
+  },
+  {
+   "id": "infra-publicutility-antenna",
+   "name": "Antenna"
+  },
+  {
+   "id": "infra-publicutility-hydrant",
+   "name": "Hydrant"
+  },
+  {
+   "id": "infra-publicutility-solar",
+   "name": "Solar"
+  },
+  {
+   "id": "infra-publicutility-well",
+   "name": "Well"
+  },
+  {
+   "id": "infra-route",
+   "name": "Route"
+  },
+  {
+   "id": "infra-route-road",
+   "name": "Road"
+  },
+  {
+   "id": "infra-route-path",
+   "name": "Path"
+  },
+  {
+   "id": "infra-route-track",
+   "name": "Track"
+  },
+  {
+   "id": "infra-route-bridge",
+   "name": "Bridge"
+  },
+  {
+   "id": "infra-route-bridge-section",
+   "name": "Section"
+  },
+  {
+   "id": "infra-route-bridge-long",
+   "name": "Long"
+  },
+  {
+   "id": "infra-route-tunnel",
+   "name": "Tunnel"
+  },
+  {
+   "id": "infra-route-ramp",
+   "name": "Ramp"
+  },
+  {
+   "id": "sym",
+   "name": "Symbol"
+  },
+  {
+   "id": "set",
+   "name": "Set"
+  },
+  {
+   "id": "set-furniture",
+   "name": "Furniture"
+  },
+  {
+   "id": "set-furniture-table",
+   "name": "Table"
+  },
+  {
+   "id": "set-furniture-cabinet",
+   "name": "Cabinet"
+  },
+  {
+   "id": "set-furniture-counter",
+   "name": "Counter"
+  },
+  {
+   "id": "set-furniture-shelf",
+   "name": "Shelf"
+  },
+  {
+   "id": "set-furniture-bookcase",
+   "name": "Bookcase"
+  },
+  {
+   "id": "set-cup",
+   "name": "Cup"
+  },
+  {
+   "id": "set-building",
+   "name": "Building"
+  },
+  {
+   "id": "set-resource",
+   "name": "Resource"
+  },
+  {
+   "id": "set-resource-wood",
+   "name": "Wood"
+  },
+  {
+   "id": "set-resource-mine",
+   "name": "Mine"
+  },
+  {
+   "id": "set-resource-goods",
+   "name": "Goods"
+  },
+  {
+   "id": "set-container",
+   "name": "Container"
+  },
+  {
+   "id": "set-display",
+   "name": "Display"
+  },
+  {
+   "id": "sweep",
+   "name": "Sweep"
+  },
+  {
+   "id": "sweep-weaponrack",
+   "name": "Weaponrack"
+  },
+  {
+   "id": "sweep-shopfitting",
+   "name": "Shopfitting"
+  },
+  {
+   "id": "sweep-portable",
+   "name": "Portable"
+  },
+  {
+   "id": "sweep-portable-canopy",
+   "name": "Canopy"
+  },
+  {
+   "id": "sweep-portable-canopy-stall",
+   "name": "Stall"
+  },
+  {
+   "id": "sweep-portable-canopy-gazebo",
+   "name": "Gazebo"
+  },
+  {
+   "id": "sweep-portable-canopy-shelter",
+   "name": "Shelter"
+  },
+  {
+   "id": "sweep-portable-canopy-tent",
+   "name": "Tent"
+  },
+  {
+   "id": "sweep-portable-canopy-tent-camping",
+   "name": "Camping"
+  },
+  {
+   "id": "sweep-portable-ladder",
+   "name": "Ladder"
+  },
+  {
+   "id": "sweep-portable-ladder-steel",
+   "name": "Steel"
+  },
+  {
+   "id": "sweep-portable-floorsign",
+   "name": "Floorsign"
+  },
+  {
+   "id": "building",
    "name": "Building"
   },
   {
@@ -2255,6 +1030,10 @@
    "name": "Work"
   },
   {
+   "id": "building-work-commercial",
+   "name": "Commercial"
+  },
+  {
    "id": "building-work-agricultural",
    "name": "Agricultural"
   },
@@ -2271,6 +1050,10 @@
    "name": "Coop"
   },
   {
+   "id": "building-work-agricultural-mill",
+   "name": "Mill"
+  },
+  {
    "id": "building-work-industrial",
    "name": "Industrial"
   },
@@ -2279,28 +1062,844 @@
    "name": "Workshop"
   },
   {
-   "id": "build-finished-work-industrial-mill",
-   "name": "Mill"
-  },
-  {
    "id": "building-work-industrial-factory",
    "name": "Factory"
   },
   {
-   "id": "building-work-commercial",
-   "name": "Commercial"
+   "id": "vehicle",
+   "name": "Vehicle"
+  },
+  {
+   "id": "vehicle-water",
+   "name": "Water"
+  },
+  {
+   "id": "vehicle-water-ship",
+   "name": "Ship"
+  },
+  {
+   "id": "vehicle-water-boat",
+   "name": "Boat"
+  },
+  {
+   "id": "vehicle-water-boat-rowboat",
+   "name": "Rowboat"
+  },
+  {
+   "id": "vehicle-air",
+   "name": "Air"
+  },
+  {
+   "id": "vehicle-air-plane",
+   "name": "Plane"
+  },
+  {
+   "id": "vehicle-air-space",
+   "name": "Space"
+  },
+  {
+   "id": "vehicle-land",
+   "name": "Land"
+  },
+  {
+   "id": "vehicle-land-wheelchair",
+   "name": "Wheelchair"
+  },
+  {
+   "id": "vehicle-land-handcart",
+   "name": "Handcart"
+  },
+  {
+   "id": "vehicle-land-cart",
+   "name": "Cart"
+  },
+  {
+   "id": "vehicle-land-steamtrain",
+   "name": "Steamtrain"
+  },
+  {
+   "id": "vehicle-land-wagon",
+   "name": "Wagon"
+  },
+  {
+   "id": "vehicle-land-car",
+   "name": "Car"
+  },
+  {
+   "id": "vehicle-land-truck",
+   "name": "Truck"
+  },
+  {
+   "id": "vehicle-land-train",
+   "name": "Train"
+  },
+  {
+   "id": "food",
+   "name": "Food"
+  },
+  {
+   "id": "food-seafood",
+   "name": "Seafood"
+  },
+  {
+   "id": "food-seafood-fish",
+   "name": "Fish"
+  },
+  {
+   "id": "food-seafood-fish-fillet",
+   "name": "Fillet"
+  },
+  {
+   "id": "food-egg",
+   "name": "Egg"
+  },
+  {
+   "id": "food-meat",
+   "name": "Meat"
+  },
+  {
+   "id": "food-meat-patty",
+   "name": "Patty"
+  },
+  {
+   "id": "food-meat-roast",
+   "name": "Roast"
+  },
+  {
+   "id": "food-meat-ham",
+   "name": "Ham"
+  },
+  {
+   "id": "food-meat-steak",
+   "name": "Steak"
+  },
+  {
+   "id": "food-meat-sausage",
+   "name": "Sausage"
+  },
+  {
+   "id": "food-dairy",
+   "name": "Dairy"
+  },
+  {
+   "id": "food-dairy-cheese",
+   "name": "Cheese"
+  },
+  {
+   "id": "food-dairy-yogurt",
+   "name": "Yogurt"
+  },
+  {
+   "id": "food-sweet",
+   "name": "Sweet"
+  },
+  {
+   "id": "food-sweet-chocolate",
+   "name": "Chocolate"
+  },
+  {
+   "id": "food-sweet-icecream",
+   "name": "Ice cream"
+  },
+  {
+   "id": "food-sweet-lollipop",
+   "name": "Lollipop"
+  },
+  {
+   "id": "food-meal",
+   "name": "Meal"
+  },
+  {
+   "id": "food-meal-burger",
+   "name": "Burger"
+  },
+  {
+   "id": "food-meal-sandwich",
+   "name": "Sandwich"
+  },
+  {
+   "id": "food-meal-pizza",
+   "name": "Pizza"
+  },
+  {
+   "id": "food-meal-fries",
+   "name": "Fries"
+  },
+  {
+   "id": "food-meal-soup",
+   "name": "Soup"
+  },
+  {
+   "id": "food-meal-sushi",
+   "name": "Sushi"
+  },
+  {
+   "id": "food-baked",
+   "name": "Baked"
+  },
+  {
+   "id": "food-baked-pie",
+   "name": "Pie"
+  },
+  {
+   "id": "food-baked-cake",
+   "name": "Cake"
+  },
+  {
+   "id": "food-baked-bread",
+   "name": "Bread"
+  },
+  {
+   "id": "food-baked-bread-baguette",
+   "name": "Baguette"
+  },
+  {
+   "id": "food-baked-bread-bun",
+   "name": "Bun"
+  },
+  {
+   "id": "food-baked-pastry",
+   "name": "Pastry"
+  },
+  {
+   "id": "food-baked-pastry-donut",
+   "name": "Donut"
+  },
+  {
+   "id": "food-baked-pastry-waffle",
+   "name": "Waffle"
+  },
+  {
+   "id": "food-baked-pastry-croissant",
+   "name": "Croissant"
+  },
+  {
+   "id": "food-baked-pastry-cupcake",
+   "name": "Cupcake"
+  },
+  {
+   "id": "food-baked-pastry-pancake",
+   "name": "Pancake"
+  },
+  {
+   "id": "food-baked-pastry-cookie",
+   "name": "Cookie"
+  },
+  {
+   "id": "food-baked-grain",
+   "name": "Grain"
+  },
+  {
+   "id": "food-produce",
+   "name": "Produce"
+  },
+  {
+   "id": "food-produce-fruit",
+   "name": "Fruit"
+  },
+  {
+   "id": "food-produce-fruit-apple",
+   "name": "Apple"
+  },
+  {
+   "id": "food-produce-fruit-coconut",
+   "name": "Coconut"
+  },
+  {
+   "id": "food-produce-fruit-banana",
+   "name": "Banana"
+  },
+  {
+   "id": "food-produce-fruit-grape",
+   "name": "Grape"
+  },
+  {
+   "id": "food-produce-fruit-lemon",
+   "name": "Lemon"
+  },
+  {
+   "id": "food-produce-fruit-mango",
+   "name": "Mango"
+  },
+  {
+   "id": "food-produce-fruit-orange",
+   "name": "Orange"
+  },
+  {
+   "id": "food-produce-fruit-pineapple",
+   "name": "Pineapple"
+  },
+  {
+   "id": "food-produce-fruit-pear",
+   "name": "Pear"
+  },
+  {
+   "id": "food-produce-fruit-melon",
+   "name": "Melon"
+  },
+  {
+   "id": "food-produce-fruit-cherry",
+   "name": "Cherry"
+  },
+  {
+   "id": "food-produce-fruit-avocado",
+   "name": "Avocado"
+  },
+  {
+   "id": "food-produce-vegetable",
+   "name": "Vegetable"
+  },
+  {
+   "id": "food-produce-vegetable-pumpkin",
+   "name": "Pumpkin"
+  },
+  {
+   "id": "food-produce-vegetable-tomato",
+   "name": "Tomato"
+  },
+  {
+   "id": "food-produce-vegetable-eggplant",
+   "name": "Eggplant"
+  },
+  {
+   "id": "food-produce-vegetable-leafy",
+   "name": "Leafy"
+  },
+  {
+   "id": "food-produce-vegetable-onion",
+   "name": "Onion"
+  },
+  {
+   "id": "food-produce-vegetable-pepper",
+   "name": "Pepper"
+  },
+  {
+   "id": "food-produce-vegetable-broccoli",
+   "name": "Broccoli"
+  },
+  {
+   "id": "food-produce-vegetable-corn",
+   "name": "Corn"
+  },
+  {
+   "id": "food-produce-vegetable-potato",
+   "name": "Potato"
+  },
+  {
+   "id": "food-produce-vegetable-root",
+   "name": "Root"
+  },
+  {
+   "id": "food-produce-vegetable-root-carrot",
+   "name": "Carrot"
+  },
+  {
+   "id": "device",
+   "name": "Device"
+  },
+  {
+   "id": "device-householdappliance",
+   "name": "Householdappliance"
+  },
+  {
+   "id": "device-householdappliance-fridge",
+   "name": "Fridge"
+  },
+  {
+   "id": "device-householdappliance-stove",
+   "name": "Stove"
+  },
+  {
+   "id": "device-householdappliance-oven",
+   "name": "Oven"
+  },
+  {
+   "id": "device-householdappliance-microwave",
+   "name": "Microwave"
+  },
+  {
+   "id": "device-householdappliance-extractor",
+   "name": "Extractor"
+  },
+  {
+   "id": "device-householdappliance-heating",
+   "name": "Heating"
+  },
+  {
+   "id": "device-householdappliance-laundry",
+   "name": "Laundry"
+  },
+  {
+   "id": "device-householdappliance-kitchen",
+   "name": "Kitchen"
+  },
+  {
+   "id": "device-householdappliance-kitchen-coffeemaker",
+   "name": "Coffee maker"
+  },
+  {
+   "id": "device-householdappliance-kitchen-toaster",
+   "name": "Toaster"
+  },
+  {
+   "id": "device-householdappliance-kitchen-blender",
+   "name": "Blender"
+  },
+  {
+   "id": "device-householdappliance-sewingmachine",
+   "name": "Sewingmachine"
+  },
+  {
+   "id": "device-consumerelectronics",
+   "name": "Consumerelectronics"
+  },
+  {
+   "id": "device-consumerelectronics-audio",
+   "name": "Audio"
+  },
+  {
+   "id": "device-consumerelectronics-audio-speaker",
+   "name": "Speaker"
+  },
+  {
+   "id": "device-consumerelectronics-audio-mic",
+   "name": "Microphone"
+  },
+  {
+   "id": "device-consumerelectronics-audio-phone",
+   "name": "Phone"
+  },
+  {
+   "id": "device-consumerelectronics-audio-radio",
+   "name": "Radio"
+  },
+  {
+   "id": "device-consumerelectronics-audio-radio-walkietalkie",
+   "name": "Walkietalkie"
+  },
+  {
+   "id": "device-consumerelectronics-camera",
+   "name": "Camera"
+  },
+  {
+   "id": "device-consumerelectronics-computer",
+   "name": "Computer"
+  },
+  {
+   "id": "device-consumerelectronics-computer-tower",
+   "name": "Tower"
+  },
+  {
+   "id": "device-consumerelectronics-computer-keyboard",
+   "name": "Keyboard"
+  },
+  {
+   "id": "device-consumerelectronics-screen",
+   "name": "Screen"
+  },
+  {
+   "id": "device-consumerelectronics-screen-tv",
+   "name": "TV"
+  },
+  {
+   "id": "device-consumerelectronics-screen-monitor",
+   "name": "Monitor"
+  },
+  {
+   "id": "device-consumerelectronics-printer",
+   "name": "Printer"
+  },
+  {
+   "id": "device-consumerelectronics-console",
+   "name": "Console"
+  },
+  {
+   "id": "device-consumerelectronics-media",
+   "name": "Media"
+  },
+  {
+   "id": "device-controlterminal",
+   "name": "Controlterminal"
+  },
+  {
+   "id": "device-commercialmachine",
+   "name": "Commercialmachine"
+  },
+  {
+   "id": "device-commercialmachine-kiosk",
+   "name": "Kiosk"
+  },
+  {
+   "id": "device-commercialmachine-till",
+   "name": "Till"
+  },
+  {
+   "id": "device-commercialmachine-arcade",
+   "name": "Arcade"
+  },
+  {
+   "id": "device-instrument",
+   "name": "Instrument"
+  },
+  {
+   "id": "device-instrument-measuring",
+   "name": "Measuring"
+  },
+  {
+   "id": "device-instrument-measuring-clock",
+   "name": "Clock"
+  },
+  {
+   "id": "device-instrument-measuring-clock-wall",
+   "name": "Wall"
+  },
+  {
+   "id": "device-instrument-measuring-clock-table",
+   "name": "Table"
+  },
+  {
+   "id": "device-instrument-measuring-clock-sun",
+   "name": "Sun"
+  },
+  {
+   "id": "device-instrument-measuring-scale",
+   "name": "Scale"
+  },
+  {
+   "id": "device-instrument-measuring-telescope",
+   "name": "Telescope"
+  },
+  {
+   "id": "device-instrument-measuring-optic",
+   "name": "Optic"
+  },
+  {
+   "id": "device-instrument-measuring-compass",
+   "name": "Compass"
+  },
+  {
+   "id": "device-instrument-musical",
+   "name": "Musical"
+  },
+  {
+   "id": "device-instrument-musical-bell",
+   "name": "Bell"
+  },
+  {
+   "id": "device-instrument-musical-string",
+   "name": "String"
+  },
+  {
+   "id": "device-instrument-musical-drum",
+   "name": "Drum"
+  },
+  {
+   "id": "device-instrument-musical-horn",
+   "name": "Horn"
+  },
+  {
+   "id": "device-instrument-musicgear",
+   "name": "Musicgear"
+  },
+  {
+   "id": "device-workmachine",
+   "name": "Workmachine"
+  },
+  {
+   "id": "device-workmachine-forge",
+   "name": "Forge"
+  },
+  {
+   "id": "device-workmachine-forge-anvil",
+   "name": "Anvil"
+  },
+  {
+   "id": "device-workmachine-forge-grinder",
+   "name": "Grinder"
+  },
+  {
+   "id": "device-workmachine-line",
+   "name": "Line"
+  },
+  {
+   "id": "device-workmachine-line-conveyor",
+   "name": "Conveyor"
+  },
+  {
+   "id": "device-workmachine-line-station",
+   "name": "Station"
+  },
+  {
+   "id": "device-workmachine-line-carwash",
+   "name": "Carwash"
+  },
+  {
+   "id": "sports",
+   "name": "Sports"
+  },
+  {
+   "id": "sports-sport",
+   "name": "Sport"
+  },
+  {
+   "id": "sports-sport-ball",
+   "name": "Ball"
+  },
+  {
+   "id": "sports-sport-gear",
+   "name": "Gear"
+  },
+  {
+   "id": "sports-sport-gear-gym",
+   "name": "Gym"
+  },
+  {
+   "id": "sports-sport-target",
+   "name": "Target"
+  },
+  {
+   "id": "sports-sport-dummy",
+   "name": "Dummy"
+  },
+  {
+   "id": "sports-play",
+   "name": "Play"
+  },
+  {
+   "id": "sports-play-playground",
+   "name": "Playground"
+  },
+  {
+   "id": "sports-play-toy",
+   "name": "Toy"
+  },
+  {
+   "id": "sports-play-gamblingequipment",
+   "name": "Gamblingequipment"
+  },
+  {
+   "id": "lighting",
+   "name": "Lighting"
+  },
+  {
+   "id": "lighting-brazier",
+   "name": "Brazier"
+  },
+  {
+   "id": "lighting-candle",
+   "name": "Candle"
+  },
+  {
+   "id": "lighting-lantern",
+   "name": "Lantern"
+  },
+  {
+   "id": "lighting-spot",
+   "name": "Spot"
+  },
+  {
+   "id": "lighting-ceiling",
+   "name": "Ceiling"
+  },
+  {
+   "id": "lighting-ceiling-chandelier",
+   "name": "Chandelier"
+  },
+  {
+   "id": "lighting-wall",
+   "name": "Wall"
+  },
+  {
+   "id": "lighting-floor",
+   "name": "Floor"
+  },
+  {
+   "id": "lighting-table",
+   "name": "Table"
+  },
+  {
+   "id": "lighting-street",
+   "name": "Street"
+  },
+  {
+   "id": "lighting-work",
+   "name": "Work"
+  },
+  {
+   "id": "lighting-torch",
+   "name": "Torch"
+  },
+  {
+   "id": "lighting-stonelantern",
+   "name": "Stonelantern"
+  },
+  {
+   "id": "lighting-fire",
+   "name": "Fire"
+  },
+  {
+   "id": "householdfurnishing",
+   "name": "Householdfurnishing"
+  },
+  {
+   "id": "householdfurnishing-softfurnishing",
+   "name": "Softfurnishing"
+  },
+  {
+   "id": "householdfurnishing-softfurnishing-rug",
+   "name": "Rug"
+  },
+  {
+   "id": "householdfurnishing-softfurnishing-mat",
+   "name": "Mat"
+  },
+  {
+   "id": "householdfurnishing-softfurnishing-curtain",
+   "name": "Curtain"
+  },
+  {
+   "id": "householdfurnishing-softfurnishing-pillow",
+   "name": "Pillow"
+  },
+  {
+   "id": "householdfurnishing-furniture",
+   "name": "Furniture"
+  },
+  {
+   "id": "householdfurnishing-furniture-bed",
+   "name": "Bed"
+  },
+  {
+   "id": "householdfurnishing-furniture-bed-king",
+   "name": "King"
+  },
+  {
+   "id": "householdfurnishing-furniture-bed-bunk",
+   "name": "Bunk"
+  },
+  {
+   "id": "householdfurnishing-furniture-table",
+   "name": "Table"
+  },
+  {
+   "id": "householdfurnishing-furniture-table-square",
+   "name": "Square"
+  },
+  {
+   "id": "householdfurnishing-furniture-table-round",
+   "name": "Round"
+  },
+  {
+   "id": "householdfurnishing-furniture-table-side",
+   "name": "Side"
+  },
+  {
+   "id": "householdfurnishing-furniture-table-desk",
+   "name": "Desk"
+  },
+  {
+   "id": "householdfurnishing-furniture-table-coffee",
+   "name": "Coffee"
+  },
+  {
+   "id": "householdfurnishing-furniture-mirror",
+   "name": "Mirror"
+  },
+  {
+   "id": "householdfurnishing-furniture-seating",
+   "name": "Seating"
+  },
+  {
+   "id": "householdfurnishing-furniture-seating-chair",
+   "name": "Chair"
+  },
+  {
+   "id": "householdfurnishing-furniture-seating-chair-desk",
+   "name": "Desk"
+  },
+  {
+   "id": "householdfurnishing-furniture-seating-chair-lounge",
+   "name": "Lounge"
+  },
+  {
+   "id": "householdfurnishing-furniture-seating-sofa",
+   "name": "Sofa"
+  },
+  {
+   "id": "householdfurnishing-furniture-seating-stool",
+   "name": "Stool"
+  },
+  {
+   "id": "householdfurnishing-furniture-seating-stool-bar",
+   "name": "Bar"
+  },
+  {
+   "id": "householdfurnishing-furniture-seating-stool-foot",
+   "name": "Foot"
+  },
+  {
+   "id": "householdfurnishing-furniture-seating-bench",
+   "name": "Bench"
+  },
+  {
+   "id": "householdfurnishing-furniture-seating-bench-backrest",
+   "name": "Backrest"
+  },
+  {
+   "id": "householdfurnishing-furniture-seating-bench-nobackrest",
+   "name": "No backrest"
+  },
+  {
+   "id": "householdfurnishing-furniture-storage",
+   "name": "Storage"
+  },
+  {
+   "id": "householdfurnishing-furniture-storage-rack",
+   "name": "Rack"
+  },
+  {
+   "id": "householdfurnishing-furniture-storage-rack-coat",
+   "name": "Coat"
+  },
+  {
+   "id": "householdfurnishing-furniture-storage-shelf",
+   "name": "Shelf"
+  },
+  {
+   "id": "householdfurnishing-furniture-storage-dresser",
+   "name": "Dresser"
+  },
+  {
+   "id": "householdfurnishing-furniture-storage-bookcase",
+   "name": "Bookcase"
+  },
+  {
+   "id": "householdfurnishing-furniture-storage-wardrobe",
+   "name": "Wardrobe"
   },
   {
    "id": "barrier",
    "name": "Barrier"
   },
   {
+   "id": "barrier-post",
+   "name": "Post"
+  },
+  {
+   "id": "barrier-hedge",
+   "name": "Hedge"
+  },
+  {
+   "id": "barrier-wall",
+   "name": "Wall"
+  },
+  {
    "id": "barrier-fence",
    "name": "Fence"
   },
   {
-   "id": "infra-barrier-fence-mid",
-   "name": "Mid"
+   "id": "barrier-fence-postrail",
+   "name": "Postrail"
   },
   {
    "id": "barrier-fence-gate",
@@ -2312,7 +1911,7 @@
   },
   {
    "id": "barrier-fence-ironbar",
-   "name": "Iron"
+   "name": "Ironbar"
   },
   {
    "id": "barrier-fence-temporary",
@@ -2331,60 +1930,112 @@
    "name": "Railing"
   },
   {
-   "id": "infra-barrier-railing-post",
-   "name": "Post"
-  },
-  {
    "id": "barrier-railing-stairs",
    "name": "Stairs"
   },
   {
-   "id": "barrier-post",
-   "name": "Post"
+   "id": "barrier-rampart",
+   "name": "Rampart"
   },
   {
-   "id": "infra-barrier-traffic",
-   "name": "Traffic"
+   "id": "barrier-rampart-tower",
+   "name": "Tower"
   },
   {
-   "id": "barrier-roadblock-cone",
-   "name": "Cone"
+   "id": "barrier-gate",
+   "name": "Gate"
+  },
+  {
+   "id": "barrier-gate-single",
+   "name": "Single"
+  },
+  {
+   "id": "barrier-gate-gateway",
+   "name": "Gateway"
+  },
+  {
+   "id": "barrier-gate-gateway-torii",
+   "name": "Torii"
+  },
+  {
+   "id": "barrier-gate-arch",
+   "name": "Arch"
+  },
+  {
+   "id": "barrier-roadblock",
+   "name": "Roadblock"
   },
   {
    "id": "barrier-roadblock-jersey",
    "name": "Jersey"
   },
   {
-   "id": "infra-barrier-traffic-sawhorse",
-   "name": "Sawhorse"
+   "id": "barrier-roadblock-barricade",
+   "name": "Barricade"
   },
   {
-   "id": "barrier-hedge",
-   "name": "Hedge"
+   "id": "barrier-roadblock-cone",
+   "name": "Cone"
   },
   {
-   "id": "barrier-wall",
+   "id": "buildpart",
+   "name": "Buildpart"
+  },
+  {
+   "id": "buildpart-doorway",
+   "name": "Doorway"
+  },
+  {
+   "id": "buildpart-wall",
    "name": "Wall"
   },
   {
-   "id": "str-access",
-   "name": "Access"
+   "id": "buildpart-wall-unit",
+   "name": "Unit"
   },
   {
-   "id": "infra-platform",
-   "name": "Platform"
+   "id": "buildpart-wall-unit-doorway",
+   "name": "Doorway"
   },
   {
-   "id": "infra-platform-deck",
-   "name": "Deck"
+   "id": "buildpart-wall-unit-window",
+   "name": "Window"
   },
   {
-   "id": "infra-platform-dock",
-   "name": "Dock"
+   "id": "buildpart-floor",
+   "name": "Floor"
   },
   {
-   "id": "infra-platform-catwalk",
-   "name": "Catwalk"
+   "id": "buildpart-floor-wood",
+   "name": "Wood"
+  },
+  {
+   "id": "buildpart-floor-stone",
+   "name": "Stone"
+  },
+  {
+   "id": "buildpart-floor-dirt",
+   "name": "Dirt"
+  },
+  {
+   "id": "buildpart-floor-tiled",
+   "name": "Tiled"
+  },
+  {
+   "id": "buildpart-roof",
+   "name": "Roof"
+  },
+  {
+   "id": "buildpart-roof-unit",
+   "name": "Unit"
+  },
+  {
+   "id": "buildpart-roof-tower",
+   "name": "Tower"
+  },
+  {
+   "id": "buildpart-window",
+   "name": "Window"
   },
   {
    "id": "buildpart-stairs",
@@ -2403,408 +2054,356 @@
    "name": "Step"
   },
   {
-   "id": "infra-route-ramp",
-   "name": "Ramp"
+   "id": "buildpart-chimney",
+   "name": "Chimney"
   },
   {
-   "id": "sweep-portable-ladder",
-   "name": "Ladder"
+   "id": "buildpart-pillar",
+   "name": "Pillar"
   },
   {
-   "id": "sweep-portable-ladder-steel",
-   "name": "Steel"
+   "id": "buildpart-fixed",
+   "name": "Fixed"
   },
   {
-   "id": "infra-route-bridge",
-   "name": "Bridge"
+   "id": "buildpart-fixed-cabinet",
+   "name": "Cabinet"
   },
   {
-   "id": "infra-route-bridge-section",
-   "name": "Section"
+   "id": "buildpart-fixed-bath",
+   "name": "Bath"
   },
   {
-   "id": "infra-route-bridge-long",
-   "name": "Long"
+   "id": "buildpart-fixed-toilet",
+   "name": "Toilet"
   },
   {
-   "id": "infra-route-road",
-   "name": "Road"
+   "id": "buildpart-fixed-toilet-toilet",
+   "name": "Toilet"
   },
   {
-   "id": "infra-route-path",
-   "name": "Path"
+   "id": "buildpart-fixed-toilet-roll",
+   "name": "Toilet roll"
   },
   {
-   "id": "infra-route-track",
-   "name": "Track"
+   "id": "buildpart-fixed-shower",
+   "name": "Shower"
   },
   {
-   "id": "sweep-mineshaft",
-   "name": "Mine"
+   "id": "buildpart-fixed-sink",
+   "name": "Sink"
   },
   {
-   "id": "sweep-portable-canopy",
-   "name": "Canopy"
+   "id": "buildpart-fixed-door",
+   "name": "Door"
   },
   {
-   "id": "sweep-portable-canopy-stall",
-   "name": "Stall"
+   "id": "buildpart-fixed-door-trap",
+   "name": "Trap"
   },
   {
-   "id": "sweep-portable-canopy-tent",
-   "name": "Tent"
+   "id": "buildpart-fixed-door-single",
+   "name": "Single"
   },
   {
-   "id": "sweep-portable-canopy-tent-camping",
-   "name": "Camping"
+   "id": "buildpart-fixed-door-double",
+   "name": "Double"
   },
   {
-   "id": "sweep-portable-canopy-gazebo",
-   "name": "Gazebo"
+   "id": "buildpart-fixed-counter",
+   "name": "Counter"
   },
   {
-   "id": "sweep-portable-canopy-shelter",
-   "name": "Shelter"
+   "id": "buildpart-fixed-towelrail",
+   "name": "Towel rail"
   },
   {
-   "id": "str-fixture",
-   "name": "Fixture"
-  },
-  {
-   "id": "infra-barrier-marker",
-   "name": "Marker"
-  },
-  {
-   "id": "infra-marker-sign",
-   "name": "Sign"
-  },
-  {
-   "id": "infra-marker-sign-post",
-   "name": "Signpost"
-  },
-  {
-   "id": "infra-marker-lettering",
-   "name": "Lettering"
-  },
-  {
-   "id": "infra-marker-sign-road",
-   "name": "Road"
-  },
-  {
-   "id": "sweep-portable-floorsign",
-   "name": "Floor"
-  },
-  {
-   "id": "build-interior-furniture-noticeboard",
-   "name": "Noticeboard"
-  },
-  {
-   "id": "sweep-menu",
-   "name": "Menu"
-  },
-  {
-   "id": "infra-marker-flag",
-   "name": "Flag"
-  },
-  {
-   "id": "decor-monument-grave",
-   "name": "Grave"
-  },
-  {
-   "id": "infra-marker-banner",
-   "name": "Banner"
-  },
-  {
-   "id": "infra-marker-mailbox",
-   "name": "Mailbox"
-  },
-  {
-   "id": "decor-monument-totem",
-   "name": "Totem"
-  },
-  {
-   "id": "infra-publicutility",
-   "name": "Utility"
-  },
-  {
-   "id": "gear-machine-power",
-   "name": "Power"
-  },
-  {
-   "id": "infra-publicutility-well",
-   "name": "Well"
-  },
-  {
-   "id": "decor-monument-fountain",
-   "name": "Fountain"
-  },
-  {
-   "id": "infra-publicutility-tank",
-   "name": "Tank"
-  },
-  {
-   "id": "infra-publicutility-solar",
-   "name": "Solar"
-  },
-  {
-   "id": "resource-material-stock-pipe",
-   "name": "Pipe"
-  },
-  {
-   "id": "infra-publicutility-hydrant",
-   "name": "Hydrant"
-  },
-  {
-   "id": "infra-publicutility-turbine",
-   "name": "Turbine"
-  },
-  {
-   "id": "infra-publicutility-antenna",
-   "name": "Antenna"
-  },
-  {
-   "id": "infra-industry",
-   "name": "Machinery"
-  },
-  {
-   "id": "device-workmachine-line-conveyor",
-   "name": "Conveyor"
-  },
-  {
-   "id": "gear-machine-hopper",
-   "name": "Hopper"
-  },
-  {
-   "id": "gear-machine-crane",
-   "name": "Crane"
-  },
-  {
-   "id": "device-workmachine-line-carwash",
-   "name": "Drivethrough"
-  },
-  {
-   "id": "gear-machine-smelter",
-   "name": "Smelter"
-  },
-  {
-   "id": "build-finished-structure-leisure",
-   "name": "Leisure"
-  },
-  {
-   "id": "sports-play-playground",
-   "name": "Playground"
-  },
-  {
-   "id": "infra-skatepark",
-   "name": "Skate"
-  },
-  {
-   "id": "infra-marker-light",
-   "name": "Light"
-  },
-  {
-   "id": "infra-marker-light-post",
-   "name": "Lamp post"
-  },
-  {
-   "id": "lighting-street",
-   "name": "Street"
-  },
-  {
-   "id": "infra-marker-traffic",
-   "name": "Traffic"
-  },
-  {
-   "id": "lighting-stonelantern",
-   "name": "Lantern"
-  },
-  {
-   "id": "decor-standing-monument-punishment",
-   "name": "Punishment"
-  },
-  {
-   "id": "str-fixture-fire",
-   "name": "Fire"
-  },
-  {
-   "id": "decor-standing-fire-campfire",
-   "name": "Campfire"
-  },
-  {
-   "id": "decor-standing-fire-brazier",
-   "name": "Brazier"
+   "id": "buildpart-fixed-towelroll",
+   "name": "Towelroll"
   },
   {
    "id": "buildpart-fixed-fireplace",
    "name": "Fireplace"
   },
   {
-   "id": "build-prefab-wall-installation",
-   "name": "Installation"
+   "id": "buildpart-fixed-awning",
+   "name": "Awning"
   },
   {
-   "id": "decor-monument-altar",
-   "name": "Altar"
+   "id": "handheldtool",
+   "name": "Handheldtool"
   },
   {
-   "id": "str-stage",
-   "name": "Stage"
+   "id": "handheldtool-craft",
+   "name": "Craft"
   },
   {
-   "id": "decor-monument-plinth",
-   "name": "Plinth"
+   "id": "handheldtool-craft-brush",
+   "name": "Brush"
   },
   {
-   "id": "env",
-   "name": "Environment"
+   "id": "handheldtool-craft-saw",
+   "name": "Saw"
+  },
+  {
+   "id": "handheldtool-craft-wrench",
+   "name": "Wrench"
+  },
+  {
+   "id": "handheldtool-craft-screwdriver",
+   "name": "Screwdriver"
+  },
+  {
+   "id": "handheldtool-craft-blade",
+   "name": "Blade"
+  },
+  {
+   "id": "handheldtool-craft-gripper",
+   "name": "Gripper"
+  },
+  {
+   "id": "handheldtool-craft-crowbar",
+   "name": "Crowbar"
+  },
+  {
+   "id": "handheldtool-craft-sledgehammer",
+   "name": "Sledgehammer"
+  },
+  {
+   "id": "handheldtool-craft-hammer",
+   "name": "Hammer"
+  },
+  {
+   "id": "handheldtool-craft-hammer-mallet",
+   "name": "Mallet"
+  },
+  {
+   "id": "handheldtool-craft-shaping",
+   "name": "Shaping"
+  },
+  {
+   "id": "handheldtool-craft-shaping-trowel",
+   "name": "Trowel"
+  },
+  {
+   "id": "handheldtool-field",
+   "name": "Two-hand"
+  },
+  {
+   "id": "handheldtool-field-pitchfork",
+   "name": "Pitchfork"
+  },
+  {
+   "id": "handheldtool-field-scythe",
+   "name": "Scythe"
+  },
+  {
+   "id": "handheldtool-field-pickaxe",
+   "name": "Pickaxe"
+  },
+  {
+   "id": "handheldtool-field-shovel",
+   "name": "Shovel"
+  },
+  {
+   "id": "handheldtool-field-broom",
+   "name": "Broom"
+  },
+  {
+   "id": "handheldtool-field-rod",
+   "name": "Rod"
+  },
+  {
+   "id": "handheldtool-field-rake",
+   "name": "Rake"
+  },
+  {
+   "id": "handheldtool-field-garden",
+   "name": "Garden"
+  },
+  {
+   "id": "handheldtool-utensil",
+   "name": "Utensil"
+  },
+  {
+   "id": "handheldtool-utensil-spatula",
+   "name": "Spatula"
+  },
+  {
+   "id": "handheldtool-utensil-whisk",
+   "name": "Whisk"
+  },
+  {
+   "id": "handheldtool-utensil-rollingpin",
+   "name": "Rolling pin"
+  },
+  {
+   "id": "handheldtool-utensil-cutlery",
+   "name": "Cutlery"
+  },
+  {
+   "id": "handheldtool-utensil-cutlery-chopsticks",
+   "name": "Chopsticks"
+  },
+  {
+   "id": "handheldtool-utensil-cutlery-fork",
+   "name": "Fork"
+  },
+  {
+   "id": "handheldtool-utensil-spoon",
+   "name": "Spoon"
+  },
+  {
+   "id": "handheldtool-utensil-spoon-ladle",
+   "name": "Ladle"
+  },
+  {
+   "id": "handheldtool-utensil-knife",
+   "name": "Knife"
+  },
+  {
+   "id": "handheldtool-utensil-knife-cleaver",
+   "name": "Cleaver"
+  },
+  {
+   "id": "weapon",
+   "name": "Weapon"
+  },
+  {
+   "id": "weapon-handheldweapon",
+   "name": "Handheldweapon"
+  },
+  {
+   "id": "weapon-handheldweapon-melee",
+   "name": "Melee"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-dagger",
+   "name": "Dagger"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-warhammer",
+   "name": "Warhammer"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-spear",
+   "name": "Spear"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-club",
+   "name": "Club"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-fist",
+   "name": "Fist"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-sword",
+   "name": "Sword"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-sword-broad",
+   "name": "Broad"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-sword-curved",
+   "name": "Curved"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-sword-great",
+   "name": "Great"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-sword-short",
+   "name": "Short"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-axe",
+   "name": "Axe"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-axe-single",
+   "name": "Single"
+  },
+  {
+   "id": "weapon-handheldweapon-melee-axe-double",
+   "name": "Double"
+  },
+  {
+   "id": "weapon-handheldweapon-ranged",
+   "name": "Ranged"
+  },
+  {
+   "id": "weapon-handheldweapon-ranged-bow",
+   "name": "Bow"
+  },
+  {
+   "id": "weapon-handheldweapon-ranged-crossbow",
+   "name": "Crossbow"
+  },
+  {
+   "id": "weapon-handheldweapon-ranged-throwing",
+   "name": "Throwing"
+  },
+  {
+   "id": "weapon-handheldweapon-ranged-launcher",
+   "name": "Launcher"
+  },
+  {
+   "id": "weapon-handheldweapon-ranged-firearm",
+   "name": "Firearm"
+  },
+  {
+   "id": "weapon-handheldweapon-ranged-firearm-smg",
+   "name": "SMG"
+  },
+  {
+   "id": "weapon-handheldweapon-ranged-firearm-shotgun",
+   "name": "Shotgun"
+  },
+  {
+   "id": "weapon-handheldweapon-ranged-firearm-handgun",
+   "name": "Handgun"
+  },
+  {
+   "id": "weapon-handheldweapon-ranged-firearm-rifle",
+   "name": "Rifle"
+  },
+  {
+   "id": "weapon-handheldweapon-magic",
+   "name": "Magic"
+  },
+  {
+   "id": "weapon-handheldweapon-magic-staff",
+   "name": "Staff"
+  },
+  {
+   "id": "weapon-explosives",
+   "name": "Explosives"
+  },
+  {
+   "id": "weapon-siege",
+   "name": "Siege"
+  },
+  {
+   "id": "weapon-siege-cannon",
+   "name": "Cannon"
+  },
+  {
+   "id": "weapon-siege-catapult",
+   "name": "Catapult"
+  },
+  {
+   "id": "biota",
+   "name": "Biota"
   },
   {
    "id": "biota-fungi",
    "name": "Fungi"
   },
   {
-   "id": "biota-fauna",
-   "name": "Fauna"
-  },
-  {
-   "id": "biota-fauna-fish",
-   "name": "Fish"
-  },
-  {
-   "id": "biota-fauna-fish-shark",
-   "name": "Shark"
-  },
-  {
-   "id": "biota-fauna-fish-reef",
-   "name": "Reef"
-  },
-  {
-   "id": "biota-fauna-starfish",
-   "name": "Starfish"
-  },
-  {
-   "id": "biota-fauna-bird",
-   "name": "Bird"
-  },
-  {
-   "id": "biota-fauna-insect",
-   "name": "Insect"
-  },
-  {
-   "id": "biota-fauna-mammal",
-   "name": "Mammal"
-  },
-  {
-   "id": "biota-fauna-fantasy",
-   "name": "Fictional"
-  },
-  {
-   "id": "biota-fauna-amphibian",
-   "name": "Amphibian"
-  },
-  {
-   "id": "terrain-remains",
-   "name": "Remains"
-  },
-  {
-   "id": "terrain-remains-bone",
-   "name": "Bones"
-  },
-  {
-   "id": "terrain-remains-bone-skull",
-   "name": "Skull"
-  },
-  {
-   "id": "terrain-remains-bone-skull-human",
-   "name": "Human"
-  },
-  {
-   "id": "terrain-remains-bone-limb",
-   "name": "Limb"
-  },
-  {
-   "id": "terrain-remains-bone-fish",
-   "name": "Fishbone"
-  },
-  {
-   "id": "terrain-remains-bone-ribcage",
-   "name": "Ribcage"
-  },
-  {
-   "id": "terrain-remains-bone-spine",
-   "name": "Spine"
-  },
-  {
-   "id": "terrain-remains-deadwood",
-   "name": "Deadwood"
-  },
-  {
-   "id": "terrain-remains-deadwood-tree",
-   "name": "Dead tree"
-  },
-  {
-   "id": "terrain-remains-deadwood-stump",
-   "name": "Stump"
-  },
-  {
-   "id": "terrain-remains-deadwood-branch",
-   "name": "Branch"
-  },
-  {
-   "id": "terrain-remains-shell",
-   "name": "Shell"
-  },
-  {
-   "id": "terrain",
-   "name": "Terrain"
-  },
-  {
-   "id": "terrain-rock",
-   "name": "Rock"
-  },
-  {
-   "id": "terrain-rock-formation",
-   "name": "Formation"
-  },
-  {
-   "id": "terrain-rock-boulder",
-   "name": "Boulder"
-  },
-  {
-   "id": "terrain-rock-cobble",
-   "name": "Cobble"
-  },
-  {
-   "id": "terrain-rock-pebble",
-   "name": "Pebble"
-  },
-  {
-   "id": "terrain-mountain",
-   "name": "Mountain"
-  },
-  {
-   "id": "terrain-ground",
-   "name": "Ground"
-  },
-  {
-   "id": "terrain-ground-field",
-   "name": "Field"
-  },
-  {
-   "id": "terrain-ground-patch",
-   "name": "Patch"
-  },
-  {
-   "id": "terrain-ground-pit",
-   "name": "Pit"
-  },
-  {
    "id": "biota-flora",
    "name": "Flora"
-  },
-  {
-   "id": "biota-fauna-coral",
-   "name": "Coral"
   },
   {
    "id": "biota-flora-plant",
@@ -2817,6 +2416,14 @@
   {
    "id": "biota-flora-plant-bush",
    "name": "Bush"
+  },
+  {
+   "id": "biota-flora-plant-flower",
+   "name": "Flower"
+  },
+  {
+   "id": "biota-flora-plant-grass",
+   "name": "Grass"
   },
   {
    "id": "biota-flora-plant-leafy",
@@ -2837,14 +2444,6 @@
   {
    "id": "biota-flora-plant-cactus-saguaro",
    "name": "Saguaro"
-  },
-  {
-   "id": "biota-flora-plant-flower",
-   "name": "Flower"
-  },
-  {
-   "id": "biota-flora-plant-grass",
-   "name": "Grass"
   },
   {
    "id": "biota-flora-tree",
@@ -2875,44 +2474,484 @@
    "name": "Lily pad"
   },
   {
-   "id": "set",
-   "name": "Set"
+   "id": "biota-fauna",
+   "name": "Fauna"
   },
   {
-   "id": "actor",
-   "name": "Character"
+   "id": "biota-fauna-starfish",
+   "name": "Starfish"
   },
   {
-   "id": "actor-figure-robot",
-   "name": "Robot"
+   "id": "biota-fauna-bird",
+   "name": "Bird"
   },
   {
-   "id": "actor-figure-human",
+   "id": "biota-fauna-insect",
+   "name": "Insect"
+  },
+  {
+   "id": "biota-fauna-mammal",
+   "name": "Mammal"
+  },
+  {
+   "id": "biota-fauna-fantasy",
+   "name": "Fantasy"
+  },
+  {
+   "id": "biota-fauna-amphibian",
+   "name": "Amphibian"
+  },
+  {
+   "id": "biota-fauna-coral",
+   "name": "Coral"
+  },
+  {
+   "id": "biota-fauna-fish",
+   "name": "Fish"
+  },
+  {
+   "id": "biota-fauna-fish-shark",
+   "name": "Shark"
+  },
+  {
+   "id": "biota-fauna-fish-reef",
+   "name": "Reef"
+  },
+  {
+   "id": "terrain",
+   "name": "Terrain"
+  },
+  {
+   "id": "terrain-mountain",
+   "name": "Mountain"
+  },
+  {
+   "id": "terrain-rock",
+   "name": "Rock"
+  },
+  {
+   "id": "terrain-rock-formation",
+   "name": "Formation"
+  },
+  {
+   "id": "terrain-rock-boulder",
+   "name": "Boulder"
+  },
+  {
+   "id": "terrain-rock-cobble",
+   "name": "Cobble"
+  },
+  {
+   "id": "terrain-rock-pebble",
+   "name": "Pebble"
+  },
+  {
+   "id": "terrain-ground",
+   "name": "Ground"
+  },
+  {
+   "id": "terrain-ground-field",
+   "name": "Field"
+  },
+  {
+   "id": "terrain-ground-patch",
+   "name": "Patch"
+  },
+  {
+   "id": "terrain-ground-pit",
+   "name": "Pit"
+  },
+  {
+   "id": "terrain-remains",
+   "name": "Remains"
+  },
+  {
+   "id": "terrain-remains-shell",
+   "name": "Shell"
+  },
+  {
+   "id": "terrain-remains-bone",
+   "name": "Bone"
+  },
+  {
+   "id": "terrain-remains-bone-limb",
+   "name": "Limb"
+  },
+  {
+   "id": "terrain-remains-bone-fish",
+   "name": "Fish"
+  },
+  {
+   "id": "terrain-remains-bone-ribcage",
+   "name": "Ribcage"
+  },
+  {
+   "id": "terrain-remains-bone-spine",
+   "name": "Spine"
+  },
+  {
+   "id": "terrain-remains-bone-skull",
+   "name": "Skull"
+  },
+  {
+   "id": "terrain-remains-bone-skull-human",
    "name": "Human"
   },
   {
-   "id": "actor-figure-undead",
-   "name": "Undead"
+   "id": "terrain-remains-deadwood",
+   "name": "Deadwood"
   },
   {
-   "id": "sym",
-   "name": "Symbol"
+   "id": "terrain-remains-deadwood-tree",
+   "name": "Dead tree"
   },
   {
-   "id": "sym-pickup",
-   "name": "Pickup"
+   "id": "terrain-remains-deadwood-stump",
+   "name": "Stump"
   },
   {
-   "id": "sym-pointer",
-   "name": "Pointer"
+   "id": "terrain-remains-deadwood-branch",
+   "name": "Branch"
   },
   {
-   "id": "sym-icon",
-   "name": "Icon"
+   "id": "storage",
+   "name": "Storage"
   },
   {
-   "id": "sym-emblem",
-   "name": "Emblem"
+   "id": "storage-can",
+   "name": "Can"
+  },
+  {
+   "id": "storage-can-gas",
+   "name": "Gas can"
+  },
+  {
+   "id": "storage-can-trash",
+   "name": "Trash"
+  },
+  {
+   "id": "storage-can-water",
+   "name": "Water"
+  },
+  {
+   "id": "storage-box",
+   "name": "Box"
+  },
+  {
+   "id": "storage-box-chest",
+   "name": "Chest"
+  },
+  {
+   "id": "storage-box-crate",
+   "name": "Crate"
+  },
+  {
+   "id": "storage-box-crate-cube",
+   "name": "Cube"
+  },
+  {
+   "id": "storage-box-crate-cardboard",
+   "name": "Cardboard"
+  },
+  {
+   "id": "storage-box-crate-ammo",
+   "name": "Ammo"
+  },
+  {
+   "id": "storage-box-crate-futuristic",
+   "name": "Futuristic"
+  },
+  {
+   "id": "storage-box-crate-produce",
+   "name": "Produce"
+  },
+  {
+   "id": "storage-box-safe",
+   "name": "Safe"
+  },
+  {
+   "id": "storage-box-locker",
+   "name": "Locker"
+  },
+  {
+   "id": "storage-box-coffin",
+   "name": "Coffin"
+  },
+  {
+   "id": "storage-box-cargo",
+   "name": "Cargo"
+  },
+  {
+   "id": "storage-box-dumpster",
+   "name": "Dumpster"
+  },
+  {
+   "id": "storage-box-cage",
+   "name": "Cage"
+  },
+  {
+   "id": "storage-box-pallet",
+   "name": "Pallet"
+  },
+  {
+   "id": "storage-barrel",
+   "name": "Barrel"
+  },
+  {
+   "id": "storage-barrel-metal",
+   "name": "Metal"
+  },
+  {
+   "id": "storage-barrel-wood",
+   "name": "Wood"
+  },
+  {
+   "id": "storage-cylinder",
+   "name": "Cylinder"
+  },
+  {
+   "id": "storage-bucket",
+   "name": "Bucket"
+  },
+  {
+   "id": "storage-bucket-tub",
+   "name": "Tub"
+  },
+  {
+   "id": "storage-trough",
+   "name": "Trough"
+  },
+  {
+   "id": "storage-bag",
+   "name": "Bag"
+  },
+  {
+   "id": "storage-bag-sack",
+   "name": "Sack"
+  },
+  {
+   "id": "storage-bag-kit",
+   "name": "Kit"
+  },
+  {
+   "id": "storage-basket",
+   "name": "Basket"
+  },
+  {
+   "id": "kitchenware",
+   "name": "Kitchenware"
+  },
+  {
+   "id": "kitchenware-jug",
+   "name": "Jug"
+  },
+  {
+   "id": "kitchenware-bottle",
+   "name": "Bottle"
+  },
+  {
+   "id": "kitchenware-cookpot",
+   "name": "Cookpot"
+  },
+  {
+   "id": "kitchenware-cookpot-cauldron",
+   "name": "Cauldron"
+  },
+  {
+   "id": "kitchenware-pan",
+   "name": "Pan"
+  },
+  {
+   "id": "kitchenware-pan-frying",
+   "name": "Frying"
+  },
+  {
+   "id": "kitchenware-pan-sauce",
+   "name": "Sauce"
+  },
+  {
+   "id": "kitchenware-kettle",
+   "name": "Kettle"
+  },
+  {
+   "id": "kitchenware-drinkware",
+   "name": "Drinkware"
+  },
+  {
+   "id": "kitchenware-drinkware-mug",
+   "name": "Mug"
+  },
+  {
+   "id": "kitchenware-drinkware-goblet",
+   "name": "Goblet"
+  },
+  {
+   "id": "kitchenware-drinkware-tankard",
+   "name": "Tankard"
+  },
+  {
+   "id": "kitchenware-drinkware-cup",
+   "name": "Cup"
+  },
+  {
+   "id": "kitchenware-drinkware-glass",
+   "name": "Glass"
+  },
+  {
+   "id": "kitchenware-drinkware-takeaway",
+   "name": "Takeaway"
+  },
+  {
+   "id": "kitchenware-drinkware-stemware",
+   "name": "Stemware"
+  },
+  {
+   "id": "kitchenware-bowl",
+   "name": "Bowl"
+  },
+  {
+   "id": "kitchenware-plate",
+   "name": "Plate"
+  },
+  {
+   "id": "kitchenware-serving",
+   "name": "Serving"
+  },
+  {
+   "id": "kitchenware-serving-tray",
+   "name": "Tray"
+  },
+  {
+   "id": "kitchenware-serving-stand",
+   "name": "Stand"
+  },
+  {
+   "id": "kitchenware-board",
+   "name": "Board"
+  },
+  {
+   "id": "kitchenware-block",
+   "name": "Block"
+  },
+  {
+   "id": "kitchenware-condiment",
+   "name": "Condiment"
+  },
+  {
+   "id": "vessel",
+   "name": "Vessel"
+  },
+  {
+   "id": "vessel-bottle",
+   "name": "Bottle"
+  },
+  {
+   "id": "vessel-bottle-vial",
+   "name": "Vial"
+  },
+  {
+   "id": "vessel-bottle-glass",
+   "name": "Glass"
+  },
+  {
+   "id": "vessel-bottle-lab",
+   "name": "Lab"
+  },
+  {
+   "id": "vessel-bottle-squeeze",
+   "name": "Squeeze"
+  },
+  {
+   "id": "vessel-bottle-pump",
+   "name": "Pump"
+  },
+  {
+   "id": "vessel-pot",
+   "name": "Pot"
+  },
+  {
+   "id": "vessel-pot-vase",
+   "name": "Vase"
+  },
+  {
+   "id": "vessel-pot-jar",
+   "name": "Jar"
+  },
+  {
+   "id": "vessel-pot-urn",
+   "name": "Urn"
+  },
+  {
+   "id": "vessel-pot-planter",
+   "name": "Planter"
+  },
+  {
+   "id": "vessel-can",
+   "name": "Can"
+  },
+  {
+   "id": "vessel-can-soda",
+   "name": "Soda"
+  },
+  {
+   "id": "vessel-can-food",
+   "name": "Food"
+  },
+  {
+   "id": "vessel-pack",
+   "name": "Pack"
+  },
+  {
+   "id": "vessel-pack-drink",
+   "name": "Drink"
+  },
+  {
+   "id": "vessel-pack-food",
+   "name": "Food"
+  },
+  {
+   "id": "writing",
+   "name": "Writing"
+  },
+  {
+   "id": "writing-tools",
+   "name": "Tools"
+  },
+  {
+   "id": "writing-written",
+   "name": "Written"
+  },
+  {
+   "id": "writing-written-book",
+   "name": "Book"
+  },
+  {
+   "id": "writing-written-book-closed",
+   "name": "Closed"
+  },
+  {
+   "id": "writing-written-book-open",
+   "name": "Open"
+  },
+  {
+   "id": "writing-written-scroll",
+   "name": "Scroll"
+  },
+  {
+   "id": "writing-written-scroll-rolled",
+   "name": "Rolled"
+  },
+  {
+   "id": "writing-written-scroll-open",
+   "name": "Open"
+  },
+  {
+   "id": "writing-board",
+   "name": "Board"
+  },
+  {
+   "id": "writing-office",
+   "name": "Office"
   }
  ],
  "variants": [
@@ -2977,7 +3016,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "corridor-end",
-   "kind": "infra-route-tunnel",
    "wdh": [
     1,
     1,
@@ -2994,7 +3032,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "corridor-intersection",
-   "kind": "infra-route-tunnel",
    "wdh": [
     1,
     1,
@@ -3011,7 +3048,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "corridor-junction",
-   "kind": "infra-route-tunnel",
    "wdh": [
     1,
     1,
@@ -3028,7 +3064,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "corridor-transition",
-   "kind": "infra-route-tunnel",
    "wdh": [
     2,
     1,
@@ -3061,7 +3096,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "corridor-wide-end",
-   "kind": "infra-route-tunnel",
    "wdh": [
     2,
     1.1,
@@ -3078,7 +3112,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "corridor-wide-intersection",
-   "kind": "infra-route-tunnel",
    "wdh": [
     2,
     1,
@@ -3095,7 +3128,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "corridor-wide-junction",
-   "kind": "infra-route-tunnel",
    "wdh": [
     2,
     1.1,
@@ -3112,7 +3144,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "corridor-wide",
-   "kind": "infra-route-tunnel",
    "wdh": [
     2,
     1.1,
@@ -3129,7 +3160,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "corridor",
-   "kind": "infra-route-tunnel",
    "wdh": [
     1,
     1,
@@ -3178,7 +3208,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "room-corner",
-   "kind": "buildpart-wall",
    "wdh": [
     3,
     1.1,
@@ -3195,7 +3224,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "room-large-variation",
-   "kind": "build-prefab",
    "wdh": [
     5,
     1.1,
@@ -3212,7 +3240,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "room-large",
-   "kind": "build-prefab",
    "wdh": [
     5,
     1.1,
@@ -3229,7 +3256,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "room-small-variation",
-   "kind": "build-prefab",
    "wdh": [
     3,
     1.1,
@@ -3246,7 +3272,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "room-small",
-   "kind": "build-prefab",
    "wdh": [
     3,
     1.1,
@@ -3263,7 +3288,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "room-wide-variation",
-   "kind": "build-prefab",
    "wdh": [
     5,
     1.1,
@@ -3280,7 +3304,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "room-wide",
-   "kind": "build-prefab",
    "wdh": [
     5,
     1.1,
@@ -3297,7 +3320,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "stairs-wide",
-   "kind": "buildpart-stairs",
    "wdh": [
     2,
     2.1,
@@ -3314,7 +3336,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "template-corner",
-   "kind": "buildpart-wall",
    "wdh": [
     1,
     1.1,
@@ -3331,7 +3352,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "template-floor-detail-a",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.1,
@@ -3348,7 +3368,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "template-floor-detail",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.1,
@@ -3365,7 +3384,6 @@
   {
    "kit": "kenney_modular-cave-kit_1.0",
    "name": "template-floor",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.1,
@@ -3477,7 +3495,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-hexagon-mid",
-   "kind": "building-tower",
    "wdh": [
     1,
     0.5,
@@ -3526,7 +3543,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-hexagon-top-wood",
-   "kind": "building-tower",
    "wdh": [
     0.9,
     0.5,
@@ -3543,7 +3559,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-hexagon-top",
-   "kind": "building-tower",
    "wdh": [
     0.9,
     0.1,
@@ -3576,7 +3591,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-square-base-border",
-   "kind": "building-tower",
    "wdh": [
     1,
     0.4,
@@ -3593,7 +3607,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-square-base-color",
-   "kind": "building-tower",
    "wdh": [
     1,
     1,
@@ -3610,7 +3623,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-square-base",
-   "kind": "building-tower",
    "wdh": [
     1,
     1,
@@ -3627,7 +3639,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-square-mid-color",
-   "kind": "building-tower",
    "wdh": [
     0.9,
     0.2,
@@ -3676,7 +3687,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-square-mid",
-   "kind": "building-tower",
    "wdh": [
     0.9,
     1,
@@ -3709,7 +3719,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-square-top-color",
-   "kind": "building-tower",
    "wdh": [
     1,
     0.4,
@@ -3790,7 +3799,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-square-top",
-   "kind": "building-tower",
    "wdh": [
     1,
     0.3,
@@ -3807,7 +3815,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-square",
-   "kind": "building-tower",
    "wdh": [
     1,
     1.3,
@@ -3824,7 +3831,6 @@
   {
    "kit": "kenney_castlekit",
    "name": "tower-top",
-   "kind": "building-tower",
    "wdh": [
     1,
     0.1,
@@ -4177,7 +4183,6 @@
   {
    "kit": "nature_kit",
    "name": "Tree_Cedar_1",
-   "kind": "biota-flora-tree",
    "wdh": [
     0.6,
     1.5,
@@ -4194,7 +4199,6 @@
   {
    "kit": "nature_kit",
    "name": "Tree_Cedar_2",
-   "kind": "biota-flora-tree",
    "wdh": [
     0.6,
     1.5,
@@ -4211,7 +4215,6 @@
   {
    "kit": "nature_kit",
    "name": "Tree_Oak_2",
-   "kind": "biota-flora-tree",
    "wdh": [
     0.9,
     2.1,
@@ -4228,7 +4231,6 @@
   {
    "kit": "nature_kit",
    "name": "Tree_Oak_4",
-   "kind": "biota-flora-tree",
    "wdh": [
     0.7,
     2.4,
@@ -4245,7 +4247,6 @@
   {
    "kit": "nature_kit",
    "name": "Tree_Oak_6",
-   "kind": "biota-flora-tree",
    "wdh": [
     1.4,
     2.6,
@@ -4262,7 +4263,6 @@
   {
    "kit": "nature_kit",
    "name": "Tree_Oak_7",
-   "kind": "biota-flora-tree",
    "wdh": [
     1.2,
     3.1,
@@ -4327,7 +4327,6 @@
   {
    "kit": "kenney_factory-kit_3.0",
    "name": "conveyor-long-part-end",
-   "kind": "device-workmachine-line-conveyor",
    "wdh": [
     0.3,
     0.2,
@@ -4344,7 +4343,6 @@
   {
    "kit": "kenney_factory-kit_3.0",
    "name": "conveyor-long-part-middle",
-   "kind": "device-workmachine-line-conveyor",
    "wdh": [
     0.3,
     0.2,
@@ -4361,7 +4359,6 @@
   {
    "kit": "kenney_factory-kit_3.0",
    "name": "conveyor-long-sides-part-end",
-   "kind": "device-workmachine-line-conveyor",
    "wdh": [
     0.3,
     0.2,
@@ -4378,7 +4375,6 @@
   {
    "kit": "kenney_factory-kit_3.0",
    "name": "conveyor-long-sides-part-middle",
-   "kind": "device-workmachine-line-conveyor",
    "wdh": [
     0.3,
     0.2,
@@ -4395,7 +4391,6 @@
   {
    "kit": "kenney_factory-kit_3.0",
    "name": "conveyor-long-stripe-sides-part-end",
-   "kind": "device-workmachine-line-conveyor",
    "wdh": [
     0.3,
     0.2,
@@ -4412,7 +4407,6 @@
   {
    "kit": "kenney_factory-kit_3.0",
    "name": "conveyor-long-stripe-sides-part-middle",
-   "kind": "device-workmachine-line-conveyor",
    "wdh": [
     0.3,
     0.2,
@@ -4429,7 +4423,6 @@
   {
    "kit": "kenney_factory-kit_3.0",
    "name": "conveyor-sides-junction-t",
-   "kind": "device-workmachine-line-conveyor",
    "wdh": [
     0.6,
     0.2,
@@ -4446,7 +4439,6 @@
   {
    "kit": "kenney_factory-kit_3.0",
    "name": "conveyor-sides",
-   "kind": "device-workmachine-line-conveyor",
    "wdh": [
     0.6,
     0.2,
@@ -4463,7 +4455,6 @@
   {
    "kit": "kenney_factory-kit_3.0",
    "name": "conveyor-stripe-part-end",
-   "kind": "device-workmachine-line-conveyor",
    "wdh": [
     0.3,
     0.2,
@@ -4480,7 +4471,6 @@
   {
    "kit": "kenney_factory-kit_3.0",
    "name": "conveyor-stripe-part-middle",
-   "kind": "device-workmachine-line-conveyor",
    "wdh": [
     0.3,
     0.2,
@@ -4497,7 +4487,6 @@
   {
    "kit": "kenney_factory-kit_3.0",
    "name": "conveyor-stripe-sides-junction-t",
-   "kind": "device-workmachine-line-conveyor",
    "wdh": [
     0.6,
     0.2,
@@ -4514,7 +4503,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadBump",
-   "kind": "infra-route-road",
    "wdh": [
     1.5,
     0.1,
@@ -4723,7 +4711,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadCrossing",
-   "kind": "infra-route-road",
    "wdh": [
     3,
     0.1,
@@ -4740,7 +4727,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadCurved",
-   "kind": "infra-route-road",
    "wdh": [
     2.2,
     0.1,
@@ -4757,7 +4743,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadCurvedSplit",
-   "kind": "infra-route-road",
    "wdh": [
     3,
     0.1,
@@ -4774,7 +4759,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadEnd",
-   "kind": "infra-route-road",
    "wdh": [
     1.5,
     0.1,
@@ -4887,7 +4871,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadSplitLarge",
-   "kind": "infra-route-road",
    "wdh": [
     3,
     0.1,
@@ -4904,7 +4887,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadSplitLarger",
-   "kind": "infra-route-road",
    "wdh": [
     4.4,
     0.1,
@@ -4921,7 +4903,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadSplitRound",
-   "kind": "infra-route-road",
    "wdh": [
     4.4,
     0.1,
@@ -4938,7 +4919,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadSplitRoundLarge",
-   "kind": "infra-route-road",
    "wdh": [
     7.4,
     0.1,
@@ -4955,7 +4935,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadStartPositions",
-   "kind": "infra-route-road",
    "wdh": [
     1.5,
     0.1,
@@ -4972,7 +4951,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadStraight",
-   "kind": "infra-route-road",
    "wdh": [
     1.5,
     0.1,
@@ -5037,7 +5015,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadStraightLong",
-   "kind": "infra-route-road",
    "wdh": [
     1.5,
     0.1,
@@ -5054,7 +5031,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadStraightLongBump",
-   "kind": "infra-route-road",
    "wdh": [
     1.5,
     0.4,
@@ -5071,7 +5047,6 @@
   {
    "kit": "kenney_racing-kit",
    "name": "roadStraightLongBumpRound",
-   "kind": "infra-route-road",
    "wdh": [
     1.5,
     0.1,
@@ -5120,7 +5095,6 @@
   {
    "kit": "kenney_space-kit",
    "name": "monorail_trackStraight",
-   "kind": "vehicle-land-train",
    "wdh": [
     0.3,
     0.2,
@@ -5377,7 +5351,6 @@
   {
    "kit": "kenney_space-kit",
    "name": "platform_corner",
-   "kind": "buildpart-wall",
    "wdh": [
     1.4,
     0.1,
@@ -5394,7 +5367,6 @@
   {
    "kit": "kenney_space-kit",
    "name": "platform_cornerOpen",
-   "kind": "buildpart-wall",
    "wdh": [
     1.4,
     0.1,
@@ -5411,7 +5383,6 @@
   {
    "kit": "kenney_space-kit",
    "name": "platform_cornerRound",
-   "kind": "buildpart-wall",
    "wdh": [
     1.4,
     0.1,
@@ -5572,7 +5543,6 @@
   {
    "kit": "kenney_space-station-kit",
    "name": "floor-panel-end",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.3,
@@ -5589,7 +5559,6 @@
   {
    "kit": "kenney_space-station-kit",
    "name": "floor-panel-straight",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.3,
@@ -5606,7 +5575,6 @@
   {
    "kit": "kenney_space-station-kit",
    "name": "floor-panel",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.3,
@@ -5735,7 +5703,6 @@
   {
    "kit": "kenney_space-station-kit",
    "name": "skip",
-   "kind": "storage-box-dumpster",
    "wdh": [
     0.7,
     0.5,
@@ -5784,7 +5751,6 @@
   {
    "kit": "KayKit_Prototype_Bits_1.1_FREE",
    "name": "Pillar_A",
-   "kind": "buildpart-pillar",
    "wdh": [
     0.2,
     1.2,
@@ -5801,7 +5767,6 @@
   {
    "kit": "KayKit_Prototype_Bits_1.1_FREE",
    "name": "Pillar_B",
-   "kind": "buildpart-pillar",
    "wdh": [
     0.3,
     1.2,
@@ -5818,7 +5783,6 @@
   {
    "kit": "KayKit_Prototype_Bits_1.1_FREE",
    "name": "Primitive_Doorway",
-   "kind": "buildpart-doorway",
    "wdh": [
     1.2,
     1.2,
@@ -5835,7 +5799,6 @@
   {
    "kit": "KayKit_Prototype_Bits_1.1_FREE",
    "name": "Primitive_Floor_Hole",
-   "kind": "buildpart-floor",
    "wdh": [
     1.2,
     0.3,
@@ -5852,7 +5815,6 @@
   {
    "kit": "KayKit_Prototype_Bits_1.1_FREE",
    "name": "Primitive_Slope",
-   "kind": "infra-route-ramp",
    "wdh": [
     1.2,
     1.2,
@@ -5869,7 +5831,6 @@
   {
    "kit": "KayKit_Prototype_Bits_1.1_FREE",
    "name": "Primitive_Slope_Half",
-   "kind": "infra-route-ramp",
    "wdh": [
     1.2,
     1.2,
@@ -5950,7 +5911,6 @@
   {
    "kit": "KayKit_Prototype_Bits_1.1_FREE",
    "name": "Primitive_Stairs",
-   "kind": "buildpart-stairs",
    "wdh": [
     1.2,
     1.2,
@@ -5967,7 +5927,6 @@
   {
    "kit": "KayKit_Prototype_Bits_1.1_FREE",
    "name": "Primitive_Stairs_Half",
-   "kind": "buildpart-stairs",
    "wdh": [
     0.6,
     0.6,
@@ -6048,7 +6007,6 @@
   {
    "kit": "KayKit_Prototype_Bits_1.1_FREE",
    "name": "Primitive_Window",
-   "kind": "buildpart-window",
    "wdh": [
     1.2,
     1.2,
@@ -6113,7 +6071,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Balcony_Base_Tower",
-   "kind": "building-tower",
    "wdh": [
     1,
     0.2,
@@ -6146,7 +6103,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Balcony_Railing_Curved_Large",
-   "kind": "barrier-railing",
    "wdh": [
     1,
     0.2,
@@ -6179,7 +6135,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Floor_Curved_Large",
-   "kind": "buildpart-floor",
    "wdh": [
     0.9,
     0.1,
@@ -6196,7 +6151,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Floor_Curved_Large_Outer",
-   "kind": "buildpart-floor",
    "wdh": [
     0.5,
     0.1,
@@ -6213,7 +6167,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Floor_Curved_Small",
-   "kind": "buildpart-floor",
    "wdh": [
     0.5,
     0.1,
@@ -6230,7 +6183,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Floor_Curved_Small_Outer",
-   "kind": "buildpart-floor",
    "wdh": [
     0.3,
     0.1,
@@ -6247,7 +6199,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Floor_Normal_Square",
-   "kind": "buildpart-floor",
    "wdh": [
     0.5,
     0.1,
@@ -6328,7 +6279,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Floor_Ruined_Straight_1",
-   "kind": "buildpart-floor",
    "wdh": [
     0.5,
     0.1,
@@ -6345,7 +6295,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Floor_Ruined_Straight_2",
-   "kind": "buildpart-floor",
    "wdh": [
     0.5,
     0.1,
@@ -6474,7 +6423,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Tower_Decoration_Base",
-   "kind": "building-tower",
    "wdh": [
     1.1,
     0.1,
@@ -6491,7 +6439,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Tower_Landing",
-   "kind": "building-tower",
    "wdh": [
     1,
     0.1,
@@ -6508,7 +6455,6 @@
   {
    "kit": "modular_temple_collection",
    "name": "Tower_Top",
-   "kind": "building-tower",
    "wdh": [
     1,
     1,
@@ -6765,7 +6711,6 @@
   {
    "kit": "modular_house_collection",
    "name": "Prop_Exterior_Shutter_Louvered",
-   "kind": "buildpart-window",
    "wdh": [
     0.2,
     0.7,
@@ -6782,7 +6727,6 @@
   {
    "kit": "modular_house_collection",
    "name": "Structure_Balcony_1_Edge",
-   "kind": "build-frame",
    "wdh": [
     0.5,
     0.1,
@@ -6815,7 +6759,6 @@
   {
    "kit": "modular_house_collection",
    "name": "Structure_Balcony_2_Edges_Opposite",
-   "kind": "build-frame",
    "wdh": [
     0.5,
     0.1,
@@ -6832,7 +6775,6 @@
   {
    "kit": "modular_house_collection",
    "name": "Structure_Balcony_3_Edges",
-   "kind": "build-frame",
    "wdh": [
     0.5,
     0.1,
@@ -6849,7 +6791,6 @@
   {
    "kit": "modular_house_collection",
    "name": "Structure_Balcony_4_Edges",
-   "kind": "build-frame",
    "wdh": [
     0.5,
     0.1,
@@ -6932,7 +6873,6 @@
   {
    "kit": "modular_house_collection",
    "name": "Structure_Kitchen_Bar_Center",
-   "kind": "buildpart-fixed-counter",
    "wdh": [
     0.5,
     0.5,
@@ -7121,7 +7061,6 @@
   {
    "kit": "Village_on_stilts",
    "name": "village_on_stilts_deck",
-   "kind": "infra-platform-deck",
    "wdh": [
     19.4,
     2.1,
@@ -7167,7 +7106,6 @@
   {
    "kit": "Village_on_stilts",
    "name": "village_on_stilts_orange",
-   "kind": "food-produce-fruit-orange",
    "wdh": [
     3.8,
     2.6,
@@ -7228,7 +7166,6 @@
   {
    "kit": "Victorian_Style_House",
    "name": "victorian_house",
-   "kind": "building-residential-house",
    "wdh": [
     50.5,
     16.4,
@@ -7730,7 +7667,6 @@
   {
    "kit": "Modular_SciFi_MegaKit",
    "name": "TopAstra_Corner_Round_Inner",
-   "kind": "buildpart-wall",
    "wdh": [
     1,
     0.5,
@@ -7779,7 +7715,6 @@
   {
    "kit": "Modular_SciFi_MegaKit",
    "name": "TopCables_Corner_Round_Inner",
-   "kind": "buildpart-wall",
    "wdh": [
     1,
     0.5,
@@ -7796,7 +7731,6 @@
   {
    "kit": "Modular_SciFi_MegaKit",
    "name": "TopCables_Corner_Round_Outer",
-   "kind": "buildpart-wall",
    "wdh": [
     1.1,
     0.5,
@@ -7813,7 +7747,6 @@
   {
    "kit": "Modular_SciFi_MegaKit",
    "name": "TopCables_Corner_Square_Inner",
-   "kind": "buildpart-wall",
    "wdh": [
     1,
     0.5,
@@ -7830,7 +7763,6 @@
   {
    "kit": "Modular_SciFi_MegaKit",
    "name": "TopCables_Corner_Square_Outer",
-   "kind": "buildpart-wall",
    "wdh": [
     1.1,
     0.5,
@@ -7879,7 +7811,6 @@
   {
    "kit": "Modular_SciFi_MegaKit",
    "name": "TopPlastic_Corner_Outer",
-   "kind": "buildpart-wall",
    "wdh": [
     0.1,
     0.4,
@@ -7896,7 +7827,6 @@
   {
    "kit": "Modular_SciFi_MegaKit",
    "name": "TopPlastic_Corner_Round_Inner",
-   "kind": "buildpart-wall",
    "wdh": [
     1,
     0.5,
@@ -7913,7 +7843,6 @@
   {
    "kit": "Modular_SciFi_MegaKit",
    "name": "TopPlastic_Corner_Round_Outer",
-   "kind": "buildpart-wall",
    "wdh": [
     1.1,
     0.5,
@@ -7946,7 +7875,6 @@
   {
    "kit": "Modular_SciFi_MegaKit",
    "name": "TopSimple_Corner_Round_Inner",
-   "kind": "buildpart-wall",
    "wdh": [
     1,
     0.5,
@@ -7963,7 +7891,6 @@
   {
    "kit": "Modular_SciFi_MegaKit",
    "name": "TopSimple_Corner_Round_Outer",
-   "kind": "buildpart-wall",
    "wdh": [
     1,
     0.5,
@@ -8027,7 +7954,6 @@
   {
    "kit": "Modular_SciFi_MegaKit",
    "name": "TopWindow_Straight",
-   "kind": "buildpart-window",
    "wdh": [
     0.2,
     0.5,
@@ -8410,6 +8336,681 @@
    "file": "Walls/WallWindow_Straight.gltf"
   },
   {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Alien-RRliSQBP7r",
+   "wdh": [
+    4.6,
+    3.5,
+    1.5
+   ],
+   "tris": 7676,
+   "tpu": 313,
+   "mat": 5,
+   "hash": "b4a2f14515",
+   "bytes": 151792,
+   "file": "Alien-RRliSQBP7r.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Alien",
+   "wdh": [
+    3.9,
+    3.2,
+    1.9
+   ],
+   "tris": 2616,
+   "tpu": 107,
+   "mat": 4,
+   "hash": "c518e4c875",
+   "bytes": 53504,
+   "file": "Alien.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Alpaking Evolved",
+   "wdh": [
+    4.3,
+    3.2,
+    3
+   ],
+   "tris": 4684,
+   "tpu": 115,
+   "mat": 5,
+   "hash": "323485c16b",
+   "bytes": 107508,
+   "file": "Alpaking Evolved.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Alpaking",
+   "wdh": [
+    4.3,
+    2.1,
+    2.2
+   ],
+   "tris": 2508,
+   "tpu": 122,
+   "mat": 5,
+   "hash": "b2d5a5e03f",
+   "bytes": 50716,
+   "file": "Alpaking.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Armabee Evolved",
+   "wdh": [
+    4.3,
+    2.1,
+    2
+   ],
+   "tris": 3200,
+   "tpu": 170,
+   "mat": 7,
+   "hash": "b2cac20efb",
+   "bytes": 71120,
+   "file": "Armabee Evolved.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Armabee",
+   "wdh": [
+    4.3,
+    1.9,
+    2.1
+   ],
+   "tris": 2280,
+   "tpu": 136,
+   "mat": 5,
+   "hash": "fe9634f37e",
+   "bytes": 48100,
+   "file": "Armabee.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Birb",
+   "wdh": [
+    2.8,
+    2.6,
+    2.8
+   ],
+   "tris": 3164,
+   "tpu": 157,
+   "mat": 5,
+   "hash": "5d75999f07",
+   "bytes": 75380,
+   "file": "Birb.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Blue Demon",
+   "wdh": [
+    4.6,
+    2.8,
+    2.2
+   ],
+   "tris": 5800,
+   "tpu": 205,
+   "mat": 6,
+   "hash": "f92bd526f3",
+   "bytes": 117204,
+   "file": "Blue Demon.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Bunny",
+   "wdh": [
+    4.8,
+    3.4,
+    1.8
+   ],
+   "tris": 8284,
+   "tpu": 277,
+   "mat": 6,
+   "hash": "ad05b74bb2",
+   "bytes": 163860,
+   "file": "Bunny.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Cactoro-IGn9lhdama",
+   "wdh": [
+    4.6,
+    4,
+    2.1
+   ],
+   "tris": 6398,
+   "tpu": 163,
+   "mat": 6,
+   "hash": "ffba5a81a3",
+   "bytes": 135408,
+   "file": "Cactoro-IGn9lhdama.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Cactoro",
+   "wdh": [
+    4.1,
+    3.6,
+    3.7
+   ],
+   "tris": 2388,
+   "tpu": 45,
+   "mat": 7,
+   "hash": "3fa322b9f7",
+   "bytes": 60012,
+   "file": "Cactoro.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Cat",
+   "wdh": [
+    2.1,
+    1.9,
+    1.7
+   ],
+   "tris": 1772,
+   "tpu": 252,
+   "mat": 5,
+   "hash": "8d028380b3",
+   "bytes": 45364,
+   "file": "Cat.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Chicken",
+   "wdh": [
+    2.3,
+    2.3,
+    2.1
+   ],
+   "tris": 2904,
+   "tpu": 251,
+   "mat": 5,
+   "hash": "461b7993d7",
+   "bytes": 61356,
+   "file": "Chicken.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Demon-LnfIziKv4o",
+   "wdh": [
+    4.7,
+    3.1,
+    2.3
+   ],
+   "tris": 6712,
+   "tpu": 199,
+   "mat": 5,
+   "hash": "6fc04d7ea0",
+   "bytes": 144576,
+   "file": "Demon-LnfIziKv4o.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Demon",
+   "wdh": [
+    5.5,
+    1.7,
+    2.1
+   ],
+   "tris": 4784,
+   "tpu": 253,
+   "mat": 7,
+   "hash": "a62b39b165",
+   "bytes": 103904,
+   "file": "Demon.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Dino",
+   "wdh": [
+    4.6,
+    3.2,
+    1.9
+   ],
+   "tris": 5414,
+   "tpu": 188,
+   "mat": 6,
+   "hash": "3d29bfe314",
+   "bytes": 111156,
+   "file": "Dino.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Dragon Evolved",
+   "wdh": [
+    5.5,
+    2.9,
+    2.4
+   ],
+   "tris": 7438,
+   "tpu": 197,
+   "mat": 5,
+   "hash": "aaa34a3883",
+   "bytes": 153324,
+   "file": "Dragon Evolved.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Dragon",
+   "wdh": [
+    4.4,
+    1.5,
+    2.4
+   ],
+   "tris": 4562,
+   "tpu": 278,
+   "mat": 5,
+   "hash": "c876e16f87",
+   "bytes": 97428,
+   "file": "Dragon.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Fish-ypEYhCImAB",
+   "wdh": [
+    4.7,
+    3.8,
+    2.4
+   ],
+   "tris": 6854,
+   "tpu": 166,
+   "mat": 6,
+   "hash": "fb5b631697",
+   "bytes": 134184,
+   "file": "Fish-ypEYhCImAB.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Fish",
+   "wdh": [
+    2.8,
+    2.7,
+    2.8
+   ],
+   "tris": 3344,
+   "tpu": 155,
+   "mat": 7,
+   "hash": "6dfe5028d5",
+   "bytes": 69788,
+   "file": "Fish.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Frog",
+   "wdh": [
+    4.6,
+    2.7,
+    1.6
+   ],
+   "tris": 5016,
+   "tpu": 257,
+   "mat": 4,
+   "hash": "6074a1323b",
+   "bytes": 99180,
+   "file": "Frog.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Ghost Skull",
+   "wdh": [
+    5.5,
+    3.1,
+    1.5
+   ],
+   "tris": 3144,
+   "tpu": 120,
+   "mat": 2,
+   "hash": "bbfb6a50a4",
+   "bytes": 78540,
+   "file": "Ghost Skull.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Ghost",
+   "wdh": [
+    5.5,
+    3.1,
+    1.2
+   ],
+   "tris": 3192,
+   "tpu": 151,
+   "mat": 3,
+   "hash": "62f23935f8",
+   "bytes": 64264,
+   "file": "Ghost.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Glub Evolved",
+   "wdh": [
+    4.3,
+    3.7,
+    2
+   ],
+   "tris": 4452,
+   "tpu": 139,
+   "mat": 4,
+   "hash": "95ce6ff8d5",
+   "bytes": 88448,
+   "file": "Glub Evolved.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Glub",
+   "wdh": [
+    4.3,
+    2.4,
+    2.2
+   ],
+   "tris": 2528,
+   "tpu": 115,
+   "mat": 4,
+   "hash": "ed00ac3e09",
+   "bytes": 51036,
+   "file": "Glub.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Goleling Evolved",
+   "wdh": [
+    4.4,
+    2.6,
+    2.2
+   ],
+   "tris": 5864,
+   "tpu": 238,
+   "mat": 6,
+   "hash": "0049b26e03",
+   "bytes": 127424,
+   "file": "Goleling Evolved.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Goleling",
+   "wdh": [
+    4.4,
+    1.6,
+    1.9
+   ],
+   "tris": 3696,
+   "tpu": 280,
+   "mat": 4,
+   "hash": "400c9d4be1",
+   "bytes": 79660,
+   "file": "Goleling.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Green Blob",
+   "wdh": [
+    2.2,
+    1.9,
+    2.2
+   ],
+   "tris": 1520,
+   "tpu": 166,
+   "mat": 3,
+   "hash": "9089d03cb1",
+   "bytes": 31088,
+   "file": "Green Blob.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Green Spiky Blob",
+   "wdh": [
+    3.5,
+    4.1,
+    4.2
+   ],
+   "tris": 4888,
+   "tpu": 81,
+   "mat": 4,
+   "hash": "4a49b8c731",
+   "bytes": 96952,
+   "file": "Green Spiky Blob.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Hywirl",
+   "wdh": [
+    5.5,
+    2.7,
+    1.8
+   ],
+   "tris": 3296,
+   "tpu": 123,
+   "mat": 3,
+   "hash": "c0f0d33162",
+   "bytes": 63352,
+   "file": "Hywirl.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Monkroose",
+   "wdh": [
+    4.6,
+    3,
+    1.5
+   ],
+   "tris": 5824,
+   "tpu": 281,
+   "mat": 5,
+   "hash": "f032df81b5",
+   "bytes": 119764,
+   "file": "Monkroose.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Mushnub Evolved",
+   "wdh": [
+    3.4,
+    4.4,
+    3.5
+   ],
+   "tris": 3072,
+   "tpu": 58,
+   "mat": 8,
+   "hash": "db080ec8f6",
+   "bytes": 73360,
+   "file": "Mushnub Evolved.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Mushnub",
+   "wdh": [
+    2.8,
+    3.3,
+    2.8
+   ],
+   "tris": 1248,
+   "tpu": 50,
+   "mat": 4,
+   "hash": "44a6acd44d",
+   "bytes": 27240,
+   "file": "Mushnub.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Mushroom King",
+   "wdh": [
+    4.6,
+    3.6,
+    2.1
+   ],
+   "tris": 6044,
+   "tpu": 175,
+   "mat": 7,
+   "hash": "3ee65c7883",
+   "bytes": 123024,
+   "file": "Mushroom King.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Ninja-xGYmeDpfTu",
+   "wdh": [
+    4.6,
+    3,
+    3
+   ],
+   "tris": 5964,
+   "tpu": 139,
+   "mat": 7,
+   "hash": "a0a9d8bf9d",
+   "bytes": 131480,
+   "file": "Ninja-xGYmeDpfTu.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Ninja",
+   "wdh": [
+    2.5,
+    3,
+    2.7
+   ],
+   "tris": 2160,
+   "tpu": 109,
+   "mat": 5,
+   "hash": "939a23484b",
+   "bytes": 49228,
+   "file": "Ninja.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Orc Enemy",
+   "wdh": [
+    2.6,
+    2.3,
+    1.7
+   ],
+   "tris": 2296,
+   "tpu": 224,
+   "mat": 7,
+   "hash": "ccdf168610",
+   "bytes": 62152,
+   "file": "Orc Enemy.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Orc",
+   "wdh": [
+    4.7,
+    3.2,
+    1.9
+   ],
+   "tris": 7344,
+   "tpu": 261,
+   "mat": 11,
+   "hash": "a846964053",
+   "bytes": 158268,
+   "file": "Orc.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Pigeon",
+   "wdh": [
+    2.3,
+    1.8,
+    2
+   ],
+   "tris": 2184,
+   "tpu": 256,
+   "mat": 4,
+   "hash": "0d28633b64",
+   "bytes": 46112,
+   "file": "Pigeon.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Pink Blob",
+   "wdh": [
+    1.8,
+    2,
+    1.7
+   ],
+   "tris": 1030,
+   "tpu": 161,
+   "mat": 4,
+   "hash": "5b5c1a85df",
+   "bytes": 23600,
+   "file": "Pink Blob.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Squidle",
+   "wdh": [
+    5.5,
+    2,
+    2.1
+   ],
+   "tris": 4880,
+   "tpu": 211,
+   "mat": 6,
+   "hash": "f962d8ad4e",
+   "bytes": 101328,
+   "file": "Squidle.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Tribal",
+   "wdh": [
+    5.5,
+    4.1,
+    1.4
+   ],
+   "tris": 5252,
+   "tpu": 169,
+   "mat": 5,
+   "hash": "ff3d663c5e",
+   "bytes": 119596,
+   "file": "Tribal.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Wizard",
+   "wdh": [
+    2.3,
+    2.6,
+    2.3
+   ],
+   "tris": 1674,
+   "tpu": 120,
+   "mat": 6,
+   "hash": "a036451d29",
+   "bytes": 40356,
+   "file": "Wizard.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Yeti-ceRHrn8HHE",
+   "wdh": [
+    4.6,
+    2.8,
+    1.5
+   ],
+   "tris": 6094,
+   "tpu": 315,
+   "mat": 6,
+   "hash": "334f37e60f",
+   "bytes": 121580,
+   "file": "Yeti-ceRHrn8HHE.glb"
+  },
+  {
+   "kit": "Ultimate_Monsters_Bundle",
+   "name": "Yeti",
+   "wdh": [
+    2.5,
+    2.4,
+    2.6
+   ],
+   "tris": 2136,
+   "tpu": 133,
+   "mat": 6,
+   "hash": "e971262274",
+   "bytes": 51740,
+   "file": "Yeti.glb"
+  },
+  {
    "kit": "Base_Meshes_M3-org",
    "name": "pagoda_pillar",
    "wdh": [
@@ -8424,6 +9025,801 @@
    "bytes": 33964,
    "scaled": true,
    "file": "pagoda_pillar/pagoda_pillar.glb"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Table_4",
+   "wdh": [
+    2,
+    1,
+    2
+   ],
+   "tris": 116,
+   "tpu": 28,
+   "mat": 1,
+   "hash": "0af89b20f3",
+   "bytes": 7212,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Chair_2",
+   "wdh": [
+    0.6,
+    1.2,
+    0.6
+   ],
+   "tris": 168,
+   "tpu": 360,
+   "mat": 1,
+   "hash": "7c8c36ba34",
+   "bytes": 9472,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Stool_1",
+   "wdh": [
+    0.5,
+    0.7,
+    0.5
+   ],
+   "tris": 92,
+   "tpu": 268,
+   "mat": 1,
+   "hash": "24b10e4c8b",
+   "bytes": 6084,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Stool_2",
+   "wdh": [
+    0.7,
+    0.6,
+    0.7
+   ],
+   "tris": 260,
+   "tpu": 758,
+   "mat": 1,
+   "hash": "072353ad8e",
+   "bytes": 10744,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Shelf_1",
+   "wdh": [
+    1.4,
+    2.2,
+    0.8
+   ],
+   "tris": 68,
+   "tpu": 28,
+   "mat": 1,
+   "hash": "d26409b0e9",
+   "bytes": 4592,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Desk_1",
+   "wdh": [
+    0.9,
+    1.1,
+    0.7
+   ],
+   "tris": 132,
+   "tpu": 181,
+   "mat": 1,
+   "hash": "9e9d031649",
+   "bytes": 8048,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Table_8",
+   "wdh": [
+    2,
+    1,
+    1.1
+   ],
+   "tris": 44,
+   "tpu": 20,
+   "mat": 1,
+   "hash": "53a17d0679",
+   "bytes": 3160,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Bench_5",
+   "wdh": [
+    1.5,
+    0.6,
+    0.4
+   ],
+   "tris": 44,
+   "tpu": 70,
+   "mat": 1,
+   "hash": "a8e7492055",
+   "bytes": 3200,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Cabinet_1",
+   "wdh": [
+    1.1,
+    2,
+    0.7
+   ],
+   "tris": 190,
+   "tpu": 120,
+   "mat": 4,
+   "hash": "4763da178b",
+   "bytes": 12340,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Cabinet_5",
+   "wdh": [
+    2.1,
+    1.1,
+    0.7
+   ],
+   "tris": 352,
+   "tpu": 222,
+   "mat": 3,
+   "hash": "01fe12a3b4",
+   "bytes": 18812,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_DeskDrawers_2",
+   "wdh": [
+    0.7,
+    1.1,
+    1
+   ],
+   "tris": 342,
+   "tpu": 433,
+   "mat": 2,
+   "hash": "46a4fb2efb",
+   "bytes": 17716,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_MiniTables_3",
+   "wdh": [
+    0.8,
+    0.5,
+    0.8
+   ],
+   "tris": 488,
+   "tpu": 1255,
+   "mat": 1,
+   "hash": "0bfd4c1dbc",
+   "bytes": 14928,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Table_5",
+   "wdh": [
+    2,
+    1.1,
+    2
+   ],
+   "tris": 316,
+   "tpu": 73,
+   "mat": 1,
+   "hash": "ce9d5314ca",
+   "bytes": 13072,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Chair_4",
+   "wdh": [
+    0.6,
+    1.4,
+    0.7
+   ],
+   "tris": 998,
+   "tpu": 1570,
+   "mat": 1,
+   "hash": "cd98d1434b",
+   "bytes": 26404,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_StepLadder_1",
+   "wdh": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "tris": 112,
+   "tpu": 261,
+   "mat": 1,
+   "hash": "bf70f9ed41",
+   "bytes": 6980,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_StepLadder_2",
+   "wdh": [
+    0.6,
+    2,
+    1.3
+   ],
+   "tris": 320,
+   "tpu": 227,
+   "mat": 1,
+   "hash": "5266506ada",
+   "bytes": 16388,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Ladder",
+   "wdh": [
+    0.6,
+    2.4,
+    0.1
+   ],
+   "tris": 120,
+   "tpu": 110,
+   "mat": 1,
+   "hash": "6d923ad8f9",
+   "bytes": 7400,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Shelf_4",
+   "wdh": [
+    2.1,
+    2.4,
+    0.9
+   ],
+   "tris": 160,
+   "tpu": 37,
+   "mat": 1,
+   "hash": "895a7ae927",
+   "bytes": 9132,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Shelf_5",
+   "wdh": [
+    1.4,
+    1.4,
+    0.9
+   ],
+   "tris": 128,
+   "tpu": 81,
+   "mat": 1,
+   "hash": "090e9243c0",
+   "bytes": 7496,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Table_6",
+   "wdh": [
+    2,
+    1.1,
+    1.3
+   ],
+   "tris": 450,
+   "tpu": 157,
+   "mat": 1,
+   "hash": "7b4284d40c",
+   "bytes": 18504,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Chair_3",
+   "wdh": [
+    0.7,
+    1.3,
+    0.6
+   ],
+   "tris": 380,
+   "tpu": 583,
+   "mat": 1,
+   "hash": "c401e5c29a",
+   "bytes": 18372,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_RockingChair_1",
+   "wdh": [
+    1.1,
+    1.3,
+    0.8
+   ],
+   "tris": 896,
+   "tpu": 853,
+   "mat": 1,
+   "hash": "d50283d67c",
+   "bytes": 48416,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_CoatHanger_1",
+   "wdh": [
+    0.8,
+    2.2,
+    0.8
+   ],
+   "tris": 3404,
+   "tpu": 2489,
+   "mat": 1,
+   "hash": "9fa1f43675",
+   "bytes": 68072,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Bench_3",
+   "wdh": [
+    0.6,
+    0.5,
+    1.8
+   ],
+   "tris": 168,
+   "tpu": 196,
+   "mat": 1,
+   "hash": "5e925dc030",
+   "bytes": 10092,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Table_1",
+   "wdh": [
+    2,
+    1,
+    1.1
+   ],
+   "tris": 188,
+   "tpu": 84,
+   "mat": 1,
+   "hash": "31b18e4610",
+   "bytes": 11136,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Bench_7",
+   "wdh": [
+    0.7,
+    0.6,
+    0.5
+   ],
+   "tris": 50,
+   "tpu": 146,
+   "mat": 1,
+   "hash": "429c7a79fd",
+   "bytes": 3816,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Bench_6",
+   "wdh": [
+    2.2,
+    0.6,
+    0.5
+   ],
+   "tris": 50,
+   "tpu": 57,
+   "mat": 1,
+   "hash": "7d955e7d24",
+   "bytes": 3816,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Crib",
+   "wdh": [
+    1,
+    1,
+    1.7
+   ],
+   "tris": 872,
+   "tpu": 518,
+   "mat": 1,
+   "hash": "82a6425793",
+   "bytes": 45900,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Bed_1",
+   "wdh": [
+    1.4,
+    1.1,
+    2.3
+   ],
+   "tris": 124,
+   "tpu": 35,
+   "mat": 1,
+   "hash": "e5d169f89a",
+   "bytes": 7516,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Bed_2",
+   "wdh": [
+    1.5,
+    1.1,
+    2.3
+   ],
+   "tris": 360,
+   "tpu": 102,
+   "mat": 1,
+   "hash": "f2ce6c7f6b",
+   "bytes": 17912,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Cabinet_6",
+   "wdh": [
+    0.6,
+    1.5,
+    1
+   ],
+   "tris": 630,
+   "tpu": 679,
+   "mat": 6,
+   "hash": "587e51f6b2",
+   "bytes": 34900,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Cabinet_2",
+   "wdh": [
+    1.3,
+    2.1,
+    0.9
+   ],
+   "tris": 712,
+   "tpu": 301,
+   "mat": 5,
+   "hash": "464bf6b5ef",
+   "bytes": 41176,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Cabinet_4",
+   "wdh": [
+    2.5,
+    1.3,
+    1.1
+   ],
+   "tris": 3570,
+   "tpu": 1030,
+   "mat": 10,
+   "hash": "d0e1cb9a79",
+   "bytes": 195072,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Bench_1",
+   "wdh": [
+    1,
+    1.4,
+    2
+   ],
+   "tris": 332,
+   "tpu": 122,
+   "mat": 1,
+   "hash": "ea27b0006f",
+   "bytes": 17124,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Shelf_3",
+   "wdh": [
+    1.7,
+    2,
+    0.9
+   ],
+   "tris": 344,
+   "tpu": 115,
+   "mat": 1,
+   "hash": "07a012a64b",
+   "bytes": 18060,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_DeskDrawers_5",
+   "wdh": [
+    0.8,
+    0.8,
+    0.7
+   ],
+   "tris": 254,
+   "tpu": 610,
+   "mat": 2,
+   "hash": "fe22ed9e50",
+   "bytes": 14408,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_DeskDrawers_1",
+   "wdh": [
+    0.7,
+    0.9,
+    0.6
+   ],
+   "tris": 248,
+   "tpu": 527,
+   "mat": 3,
+   "hash": "a50aab60c0",
+   "bytes": 13652,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_DeskDrawers_3",
+   "wdh": [
+    0.8,
+    0.8,
+    0.7
+   ],
+   "tris": 235,
+   "tpu": 564,
+   "mat": 2,
+   "hash": "5a667b6b8f",
+   "bytes": 13220,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Table_3",
+   "wdh": [
+    2.2,
+    1,
+    1.8
+   ],
+   "tris": 172,
+   "tpu": 45,
+   "mat": 1,
+   "hash": "2e70495e64",
+   "bytes": 10404,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Bench_4",
+   "wdh": [
+    2.2,
+    0.6,
+    0.8
+   ],
+   "tris": 172,
+   "tpu": 151,
+   "mat": 1,
+   "hash": "fc13b2041e",
+   "bytes": 10404,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_DeskDrawers_4",
+   "wdh": [
+    1.4,
+    1,
+    0.6
+   ],
+   "tris": 302,
+   "tpu": 307,
+   "mat": 2,
+   "hash": "b315779ca5",
+   "bytes": 15896,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_MiniTables_2",
+   "wdh": [
+    1.5,
+    0.5,
+    0.8
+   ],
+   "tris": 132,
+   "tpu": 196,
+   "mat": 1,
+   "hash": "af3f0b1781",
+   "bytes": 7960,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_MiniStool_1",
+   "wdh": [
+    0.4,
+    0.3,
+    0.4
+   ],
+   "tris": 60,
+   "tpu": 175,
+   "mat": 1,
+   "hash": "f61bcb5977",
+   "bytes": 4364,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_MiniStool_2",
+   "wdh": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "tris": 180,
+   "tpu": 525,
+   "mat": 1,
+   "hash": "108123fc3c",
+   "bytes": 8352,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Shelf_2",
+   "wdh": [
+    1,
+    2.4,
+    1.8
+   ],
+   "tris": 228,
+   "tpu": 54,
+   "mat": 1,
+   "hash": "aa5740a967",
+   "bytes": 11412,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Cabinet_3",
+   "wdh": [
+    0.8,
+    2.3,
+    0.6
+   ],
+   "tris": 412,
+   "tpu": 343,
+   "mat": 3,
+   "hash": "3150fc2671",
+   "bytes": 17632,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Bench_2",
+   "wdh": [
+    0.6,
+    1.1,
+    1.6
+   ],
+   "tris": 570,
+   "tpu": 514,
+   "mat": 1,
+   "hash": "ea02f034df",
+   "bytes": 17400,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Table_7",
+   "wdh": [
+    2,
+    1,
+    1.4
+   ],
+   "tris": 3280,
+   "tpu": 1157,
+   "mat": 2,
+   "hash": "c3e0eb821a",
+   "bytes": 77980,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Chair_5",
+   "wdh": [
+    0.5,
+    1.2,
+    0.5
+   ],
+   "tris": 756,
+   "tpu": 1880,
+   "mat": 1,
+   "hash": "03a1c3386d",
+   "bytes": 23320,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_PoolChair_1",
+   "wdh": [
+    0.9,
+    1.1,
+    2.1
+   ],
+   "tris": 596,
+   "tpu": 282,
+   "mat": 1,
+   "hash": "3a4ed172a2",
+   "bytes": 26236,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Chair_1",
+   "wdh": [
+    0.6,
+    1.1,
+    0.5
+   ],
+   "tris": 346,
+   "tpu": 733,
+   "mat": 1,
+   "hash": "739131d7b7",
+   "bytes": 13464,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_Table_2",
+   "wdh": [
+    2,
+    1,
+    1
+   ],
+   "tris": 96,
+   "tpu": 47,
+   "mat": 1,
+   "hash": "68b78643bc",
+   "bytes": 6168,
+   "file": "Furnitures.gltf"
+  },
+  {
+   "kit": "Furnitures_loafbrr",
+   "name": "Furniture_MiniTables_1",
+   "wdh": [
+    1.5,
+    0.5,
+    0.8
+   ],
+   "tris": 1246,
+   "tpu": 1852,
+   "mat": 2,
+   "hash": "0c7beb9615",
+   "bytes": 25996,
+   "file": "Furnitures.gltf"
   },
   {
    "kit": "Dungeon_Set_2",
@@ -8508,7 +9904,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_floor_cracked_1",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.2,
@@ -8525,7 +9920,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_floor_cracked_2",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.2,
@@ -8542,7 +9936,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_floor_cracked_3",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.2,
@@ -8559,7 +9952,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_floor_cracked_4",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.2,
@@ -8576,7 +9968,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_floor_curved",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.2,
@@ -8593,7 +9984,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_floor_normal",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.2,
@@ -8610,7 +10000,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_floor_tapered",
-   "kind": "buildpart-floor",
    "wdh": [
     1,
     0.2,
@@ -8627,7 +10016,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_large_curved_floor",
-   "kind": "buildpart-floor",
    "wdh": [
     1.5,
     0.2,
@@ -8644,7 +10032,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_large_curved_ramp",
-   "kind": "infra-route-ramp",
    "wdh": [
     1.5,
     1.2,
@@ -8661,7 +10048,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_large_curved_steps",
-   "kind": "buildpart-stairs-step",
    "wdh": [
     1.5,
     1,
@@ -8758,7 +10144,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_large_straight_ramp",
-   "kind": "infra-route-ramp",
    "wdh": [
     0.9,
     1.2,
@@ -8775,7 +10160,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_large_straight_steps",
-   "kind": "buildpart-stairs-step",
    "wdh": [
     1,
     1,
@@ -8856,7 +10240,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_pillar_angled_base",
-   "kind": "buildpart-pillar",
    "wdh": [
     1,
     0.3,
@@ -8873,7 +10256,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_pillar_angled_main",
-   "kind": "buildpart-pillar",
    "wdh": [
     0.7,
     1,
@@ -8890,7 +10272,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_pillar_angled_top",
-   "kind": "buildpart-pillar",
    "wdh": [
     1,
     0.3,
@@ -8907,7 +10288,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_pillar_angled_topper",
-   "kind": "buildpart-pillar",
    "wdh": [
     1,
     0.2,
@@ -9052,7 +10432,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_steps_curved_inner",
-   "kind": "buildpart-stairs-step",
    "wdh": [
     1,
     1.2,
@@ -9069,7 +10448,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "struct_steps_curved_outer",
-   "kind": "buildpart-stairs-step",
    "wdh": [
     1,
     1,
@@ -9454,7 +10832,6 @@
   {
    "kit": "Dungeon_Set_2",
    "name": "trap_ceiling_crusher_arm",
-   "kind": "buildpart-floor",
    "wdh": [
     0.6,
     1,
@@ -9487,7 +10864,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Column_1",
-   "kind": "buildpart-pillar",
    "wdh": [
     0.2,
     1.5,
@@ -9504,7 +10880,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Column_2",
-   "kind": "buildpart-pillar",
    "wdh": [
     0.2,
     1.5,
@@ -9521,7 +10896,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Column_3",
-   "kind": "buildpart-pillar",
    "wdh": [
     0.2,
     1.5,
@@ -9538,7 +10912,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Column_Slim",
-   "kind": "buildpart-pillar",
    "wdh": [
     0.2,
     1.5,
@@ -9795,7 +11168,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Details_Plate_Details",
-   "kind": "kitchenware-plate",
    "wdh": [
     0.2,
     0.2,
@@ -9812,7 +11184,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Details_Plate_Large",
-   "kind": "kitchenware-plate",
    "wdh": [
     0.4,
     0.4,
@@ -9829,7 +11200,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Details_Plate_Long",
-   "kind": "kitchenware-plate",
    "wdh": [
     0.4,
     0.1,
@@ -9846,7 +11216,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Details_Plate_Small",
-   "kind": "kitchenware-plate",
    "wdh": [
     0.1,
     0.1,
@@ -10071,7 +11440,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Door_Double",
-   "kind": "buildpart-fixed-door",
    "wdh": [
     0.9,
     0.9,
@@ -10088,7 +11456,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Door_Single",
-   "kind": "buildpart-fixed-door",
    "wdh": [
     0.6,
     0.9,
@@ -10105,7 +11472,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "FloorTile_Basic",
-   "kind": "buildpart-floor",
    "wdh": [
     0.7,
     0.1,
@@ -10122,7 +11488,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "FloorTile_Basic2",
-   "kind": "buildpart-floor",
    "wdh": [
     0.7,
     0.1,
@@ -10139,7 +11504,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "FloorTile_Corner",
-   "kind": "buildpart-floor",
    "wdh": [
     0.7,
     0.1,
@@ -10156,7 +11520,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "FloorTile_Double_Hallway",
-   "kind": "buildpart-floor",
    "wdh": [
     1.4,
     0.1,
@@ -10173,7 +11536,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "FloorTile_Empty",
-   "kind": "buildpart-floor",
    "wdh": [
     0.7,
     0.1,
@@ -10191,7 +11553,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "FloorTile_InnerCorner",
-   "kind": "buildpart-floor",
    "wdh": [
     0.7,
     0.1,
@@ -10208,7 +11569,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "FloorTile_Side",
-   "kind": "buildpart-floor",
    "wdh": [
     0.7,
     0.1,
@@ -10225,7 +11585,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "LongWindow_Wall_SideA",
-   "kind": "buildpart-wall-unit-window",
    "wdh": [
     1.4,
     1.5,
@@ -10242,7 +11601,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "LongWindow_Wall_SideB",
-   "kind": "buildpart-wall-unit-window",
    "wdh": [
     1.4,
     1.5,
@@ -10275,7 +11633,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Props_Statue",
-   "kind": "decor-monument-statue",
    "wdh": [
     0.4,
     0.9,
@@ -10324,7 +11681,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_Corner_Pipes",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10341,7 +11697,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_Details",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10358,7 +11713,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_Empty",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10376,7 +11730,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_InnerCorner_Pipes",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10393,7 +11746,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_OrangeVent",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10410,7 +11762,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_Pipes1",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10427,7 +11778,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_Pipes2",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10444,7 +11794,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_Plate",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10461,7 +11810,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_Plate2",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10478,7 +11826,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_Sides_Pipes",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10495,7 +11842,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_SmallVents",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10512,7 +11858,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "RoofTile_Vents",
-   "kind": "build-prefab-roof-trim",
    "wdh": [
     0.7,
     0.1,
@@ -10705,7 +12050,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Window_Wall_SideA",
-   "kind": "buildpart-wall-unit-window",
    "wdh": [
     1.4,
     1.5,
@@ -10722,7 +12066,6 @@
   {
    "kit": "Ultimate_Modular_Sci-Fi",
    "name": "Window_Wall_SideB",
-   "kind": "buildpart-wall-unit-window",
    "wdh": [
     1.4,
     1.5,
@@ -10787,7 +12130,6 @@
   {
    "kit": "Ultimate_Modular_Ruins_Pack",
    "name": "Flag_Wall2",
-   "kind": "infra-marker-flag",
    "wdh": [
     0.5,
     0.9,
@@ -10804,7 +12146,6 @@
   {
    "kit": "Ultimate_Modular_Ruins_Pack",
    "name": "Floor_Diamond",
-   "kind": "buildpart-floor",
    "wdh": [
     0.8,
     0.1,
@@ -10837,7 +12178,6 @@
   {
    "kit": "Ultimate_Modular_Ruins_Pack",
    "name": "Floor_Hole_Straight",
-   "kind": "buildpart-floor",
    "wdh": [
     0.8,
     0.1,
@@ -10854,7 +12194,6 @@
   {
    "kit": "Ultimate_Modular_Ruins_Pack",
    "name": "Floor_SquareLarge",
-   "kind": "buildpart-floor",
    "wdh": [
     0.8,
     0.1,
@@ -10887,7 +12226,6 @@
   {
    "kit": "Ultimate_Modular_Ruins_Pack",
    "name": "Rail_Corner",
-   "kind": "buildpart-wall",
    "wdh": [
     0.5,
     0.2,
@@ -11000,7 +12338,6 @@
   {
    "kit": "Ultimate_Textured_Building_Pack",
    "name": "Bricks_Single",
-   "kind": "resource-materials-components-structural-brick",
    "wdh": [
     0.2,
     0.1,
@@ -11097,7 +12434,6 @@
   {
    "kit": "Ultimate_Textured_Building_Pack",
    "name": "Door_Double",
-   "kind": "buildpart-fixed-door",
    "wdh": [
     0.6,
     0.8,
@@ -11130,7 +12466,6 @@
   {
    "kit": "Ultimate_Textured_Building_Pack",
    "name": "Door_Window2",
-   "kind": "buildpart-fixed-door",
    "wdh": [
     0.4,
     0.7,
@@ -11227,7 +12562,6 @@
   {
    "kit": "Ultimate_Textured_Building_Pack",
    "name": "Window",
-   "kind": "buildpart-window",
    "wdh": [
     0.2,
     0.3,
@@ -11244,7 +12578,6 @@
   {
    "kit": "Ultimate_Textured_Building_Pack",
    "name": "Window_Double",
-   "kind": "buildpart-window",
    "wdh": [
     0.2,
     0.4,
@@ -11309,7 +12642,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "coin",
-   "kind": "resource-currency",
    "wdh": [
     0.2,
     0.3,
@@ -11614,7 +12946,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "door",
-   "kind": "buildpart-fixed-door",
    "wdh": [
     0.6,
     0.6,
@@ -11679,7 +13010,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "fence wood",
-   "kind": "barrier-fence",
    "wdh": [
     0.1,
     0.6,
@@ -11696,7 +13026,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "fence",
-   "kind": "barrier-fence",
    "wdh": [
     1.2,
     0.6,
@@ -11745,7 +13074,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "ground",
-   "kind": "terrain-ground",
    "wdh": [
     0.6,
     0.1,
@@ -11778,7 +13106,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "key",
-   "kind": "actor-held-key",
    "wdh": [
     0.3,
     0.1,
@@ -11795,7 +13122,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "ladder",
-   "kind": "sweep-portable-ladder",
    "wdh": [
     0.6,
     0.6,
@@ -11812,7 +13138,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "pillar",
-   "kind": "buildpart-pillar",
    "wdh": [
     0.3,
     0.6,
@@ -11877,7 +13202,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "ramp",
-   "kind": "infra-route-ramp",
    "wdh": [
     0.6,
     0.6,
@@ -12022,7 +13346,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "stairs corner1",
-   "kind": "buildpart-stairs",
    "wdh": [
     0.6,
     0.6,
@@ -12039,7 +13362,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "stairs",
-   "kind": "buildpart-stairs",
    "wdh": [
     0.6,
     0.6,
@@ -12360,7 +13682,6 @@
   {
    "kit": "Modular_Prototyping_Rgsdev",
    "name": "window",
-   "kind": "buildpart-window",
    "wdh": [
     0.6,
     0.6,

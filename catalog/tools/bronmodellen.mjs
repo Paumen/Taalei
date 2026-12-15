@@ -101,7 +101,7 @@ function bronFormaatModellen(bronkit, uitgepakt, formaat) {
       if (bronkit.splitsPerMesh) {
         const perMesh = new Map();
         for (const primitief of primitieven) {
-          const naam = grofsteWeg(primitief.naam);
+          const naam = grofsteWeg(bronkit.splitsPerMesh === 'wortel' ? primitief.wortel ?? primitief.naam : primitief.naam);
           if (!naam) continue;
           if (perMesh.has(naam)) perMesh.get(naam).push(primitief);
           else perMesh.set(naam, [primitief]);
