@@ -141,6 +141,18 @@ export function setLighting(viewer, shadow = '0.7') {
   }
 }
 
+export const wireMode = { on: false };
+
+export function setWire(viewer) {
+  const apply = () => {
+    const scene = viewer[Object.getOwnPropertySymbols(viewer).find((s) => s.description === 'scene')];
+    scene?.traverse((o) => { for (const m of [o.material ?? []].flat()) m.wireframe = wireMode.on; });
+    scene?.queueRender();
+  };
+  if (viewer.loaded) apply();
+  else viewer.addEventListener('load', apply, { once: true });
+}
+
 export function attachViewer(box) {
   if (box.querySelector('model-viewer')) return;
   const viewer = document.createElement('model-viewer');
@@ -149,6 +161,7 @@ export function attachViewer(box) {
   viewer.setAttribute('camera-orbit', '35deg 68deg auto');
   viewer.setAttribute('shadow-softness', '0.9');
   setLighting(viewer, '0.6');
+  setWire(viewer);
   viewer.setAttribute('interaction-prompt', 'none');
   viewer.setAttribute('disable-zoom', '');
   viewer.setAttribute('loading', 'eager');

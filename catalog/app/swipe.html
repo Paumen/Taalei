@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Taaleiland — Swipe models</title>
-<meta name="catalogus-gebouwd" content="2026-12-15T13:18:12Z">
-<meta name="catalogus-versie" content="d7da174b9c">
-<meta name="catalogus-hashes" content="catalog.json:b6e5341e70 thumbs.json:b753c3c867 scale-groups.json:71e686a00c size-curves.json:f2b42fccf1 tbd.json:07442a2a39 reject.json:6d320979f9 npc.json:63a00d9cd7 packs.json:d52237ffad kinds.json:1081ffd6e0 measures.json:88644b1a5b variables.json:13479eda0c">
+<meta name="catalogus-gebouwd" content="2026-12-15T13:21:36Z">
+<meta name="catalogus-versie" content="56406eb53a">
+<meta name="catalogus-hashes" content="catalog.json:b6e5341e70 thumbs.json:b753c3c867 scale-groups.json:71e686a00c size-curves.json:f2b42fccf1 tbd.json:9ef8a5017b reject.json:6d320979f9 npc.json:63a00d9cd7 packs.json:d52237ffad kinds.json:1081ffd6e0 measures.json:88644b1a5b variables.json:13479eda0c">
 <meta name="description" content="A tool to judge catalog models one at a time: swipe left, right, up or down, then export a list of paths per direction — for selections, tags, kinds or adjustments.">
 <link rel="stylesheet" href="catalog.css?v=a39b637c51">
 <link rel="stylesheet" href="swipe.css?v=68fabaa892"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
@@ -37,6 +37,8 @@
     <button class="knop" type="button" id="instellingen" title="Adjust labels and selection">⚙<span class="breed">Settings</span></button>
     <button class="knop" type="button" id="licht" aria-pressed="false"
             title="Shows the models unlit: only the atlas colours, with the shading baked into them">Flat</button>
+    <button class="knop" type="button" id="wire" aria-pressed="false"
+            title="Shows the models as wireframe: every triangle edge">Wire</button>
     <button class="knop primair" type="button" id="naar-uitslag">Results</button>
   </div>
   <span class="bouwstempel" id="bouwstempel"></span>
@@ -131,5 +133,5 @@
 
 <script type="importmap">{"imports": {"three": "./vendor/three.module.min.js"}}</script>
 <script src="vendor/model-viewer.min.js" type="module"></script>
-<script src="swipe.js?v=e9145ea71f" type="module"></script></body>
+<script src="swipe.js?v=8f74b8b890" type="module"></script></body>
 </html>
