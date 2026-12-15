@@ -263,5 +263,5 @@ export const BRONKITS = [
   { map: 'Modular_Prototyping_Rgsdev', naam: 'Free 3D Modular Game Assets For Prototyping', kit: 'rgs-proto', formaat: 'fbx', alleMappen: true, schaalPerFormaat: { fbx: 0.01 } },
   { map: 'Vegetation', naam: 'Vegetation', kit: null, formaat: 'fbx', splitsPerMesh: true },
   { map: 'Zombies_Polyy', naam: '3D Zombies Pack (Polyy)', kit: null, formaat: 'glb' },
-  { map: 'Mythical_Creatures_Stuffin3D', naam: 'Mythical Creatures (Stuffin3D)', kit: null, formaat: 'glb' },
+  { map: 'Mythical_Creatures_Stuffin3D', naam: 'Mythical Creatures (Stuffin3D)', kit: 'mythical', formaat: 'glb' },
 ];
