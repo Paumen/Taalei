@@ -12,7 +12,7 @@ import {
   number, unit, dimensions, longest, kindParent, kindChain, rootRank, setKindOrder,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, lintLevels, lintChecks, lintText, TAG_TYPES,
   withParents as withParentsIn, collectColors, hydrate, WORKFILES, modelUrl, foldVariants as foldVariantsBy,
-  span, glyph, flatMode, setLighting, attachViewer, watchViewers,
+  span, glyph, flatMode, setLighting, wireMode, setWire, attachViewer, watchViewers,
   makeSelection, choiceChip as makeChoiceChip, copyPathsOnClick, readStore, writeStore,
 } from './shared.js?v=07d168564d';
 import './bouwstempel.js?v=43fb072b2c';
@@ -118,6 +118,7 @@ function makeCard(model, kits, variants = []) {
   const thumb = thumbs.get(model.id);
   if (thumb) {
     box.dataset.thumb = thumb.kind;
+    box.dataset.at = thumb.at;
     showThumb(box, thumb.at);
   }
 
@@ -189,7 +190,7 @@ function makeCard(model, kits, variants = []) {
   });
 
   holder.dataset.pad = model.path;
-  if (!thumb) observer.observe(box);
+  if (!thumb || wireMode.on) observer.observe(box);
   return item;
 }
 
@@ -736,6 +737,7 @@ function showDetail(model) {
   viewer.setAttribute('camera-orbit', '35deg 68deg auto');
   viewer.setAttribute('shadow-softness', '0.9');
   setLighting(viewer, '0.7');
+  setWire(viewer);
 
   const clips = model.anim ?? [];
   viewer.setAttribute('auto-rotate', '');
@@ -1172,6 +1174,29 @@ async function start() {
     }
     const detailViewerEl = detailViewer.querySelector('model-viewer');
     if (detailViewerEl) setLighting(detailViewerEl, '0.7');
+  });
+
+  const wireButton = document.querySelector('#wire');
+  wireButton.addEventListener('click', () => {
+    wireMode.on = !wireMode.on;
+    wireButton.setAttribute('aria-pressed', String(wireMode.on));
+
+    for (const box of document.querySelectorAll('.kaart-viewer')) {
+      delete box.dataset.momentopname;
+      if (box.dataset.thumb) {
+        if (wireMode.on) observer.observe(box);
+        else {
+          observer.unobserve(box);
+          showThumb(box, Number(box.dataset.at));
+        }
+        continue;
+      }
+      const viewer = box.querySelector('model-viewer');
+      if (viewer) setWire(viewer);
+      else if (box.querySelector('img')) box.replaceChildren();
+    }
+    const detailViewerEl = detailViewer.querySelector('model-viewer');
+    if (detailViewerEl) setWire(detailViewerEl);
   });
 
   const groupingChoice = document.querySelector('#groepering');
