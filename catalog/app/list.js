@@ -1,10 +1,10 @@
 import { stamped } from './stamps.js?v=04e3ee3113';
 import {
   number, unit, readableBytes, longest, kindChain, rootRank, setKindOrder, modelUrl, foldVariants,
-  span, glyph, flatMode, setLighting, watchViewers,
+  span, glyph, flatMode, setLighting, wireMode, setWire, watchViewers,
   makeSelection, choiceChip, copyPathsOnClick, copyWithFeedback,
-} from './shared.js?v=5fe4866914';
-import './bouwstempel.js?v=b06f2d3fcd';
+} from './shared.js?v=07d168564d';
+import './bouwstempel.js?v=43fb072b2c';
 
 const el = (sel) => document.querySelector(sel);
 
@@ -98,6 +98,7 @@ function showDetail(model) {
   viewer.setAttribute('camera-controls', '');
   viewer.setAttribute('shadow-softness', '0.9');
   setLighting(viewer, '0.7');
+  setWire(viewer);
   el('#detail-viewer').replaceChildren(viewer);
 
   const list = el('#detail-gegevens');
@@ -466,6 +467,18 @@ async function start() {
       else if (card.box.querySelector('img')) card.box.replaceChildren();
     }
     for (const viewer of document.querySelectorAll('.detail-viewer model-viewer')) setLighting(viewer, '0.7');
+  });
+
+  el('#wire')?.addEventListener('click', (e) => {
+    wireMode.on = !wireMode.on;
+    e.currentTarget.setAttribute('aria-pressed', String(wireMode.on));
+    for (const card of cards) {
+      delete card.box.dataset.momentopname;
+      const viewer = card.box.querySelector('model-viewer');
+      if (viewer) setWire(viewer);
+      else if (card.box.querySelector('img')) card.box.replaceChildren();
+    }
+    for (const viewer of document.querySelectorAll('.detail-viewer model-viewer')) setWire(viewer);
   });
 
   draw();
