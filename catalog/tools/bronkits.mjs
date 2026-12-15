@@ -198,7 +198,7 @@ export const BRONKITS = [
   { map: 'Low_Poly_Weapons_Blendswap', naam: 'Low-Poly Weapons (Blend Swap)', kit: null, formaat: 'glb' },
   { map: 'Village_on_stilts', naam: 'Village on Stilts (Blend Swap)', kit: null, formaat: 'glb' },
   { map: 'Low_Poly_Dragon', naam: 'Low-Poly Dragon (Blend Swap)', kit: 'dragon', formaat: 'glb' },
-  { map: 'HighLands_Fantasy_Buildings', naam: 'HighLands Fantasy Buildings', kit: null, formaat: 'glb' },
+  { map: 'HighLands_Fantasy_Buildings', naam: 'HighLands Fantasy Buildings', kit: 'highlands', formaat: 'glb' },
   { map: 'Victorian_Style_House', naam: 'Victorian Style House (Blend Swap)', kit: null, formaat: 'glb' },
   { map: 'Avramania_Food_Market', naam: 'Avramania Food & Market', kit: 'avra-food', formaat: 'glb' },
   { map: 'Avramania_Nature_Terrain', naam: 'Avramania Nature & Terrain', kit: 'avra-nature', formaat: 'glb' },
@@ -262,6 +262,6 @@ export const BRONKITS = [
   { map: 'Cozy_Cafe_Furniture_Oceanic', naam: 'Low-Poly Cozy Cafe Furniture (Free)', kit: 'cafe', formaat: 'fbx', schaalPerFormaat: { fbx: 0.01 } },
   { map: 'Modular_Prototyping_Rgsdev', naam: 'Free 3D Modular Game Assets For Prototyping', kit: 'rgs-proto', formaat: 'fbx', alleMappen: true, schaalPerFormaat: { fbx: 0.01 } },
   { map: 'Vegetation', naam: 'Vegetation', kit: null, formaat: 'fbx', splitsPerMesh: true },
-  { map: 'Zombies_Polyy', naam: '3D Zombies Pack (Polyy)', kit: null, formaat: 'glb' },
+  { map: 'Zombies_Polyy', naam: '3D Zombies Pack (Polyy)', kit: 'zombies', formaat: 'glb' },
   { map: 'Mythical_Creatures_Stuffin3D', naam: 'Mythical Creatures (Stuffin3D)', kit: 'mythical', formaat: 'glb' },
 ];

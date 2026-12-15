@@ -1220,5 +1220,17 @@ window.KENNEY_KITS = [
   "url": "https://stuffin3d.com/en",
   "licenseLabel": "CC0",
   "note": "Stuffin3D Mythical Creatures, the low-poly griffin and phoenix."
+ },
+ {
+  "slug": "highlands",
+  "url": null,
+  "licenseLabel": "CC0 1.0",
+  "note": "Hand-painted fantasy village buildings and props."
+ },
+ {
+  "slug": "zombies",
+  "url": "https://polyy.ai",
+  "licenseLabel": "CC0 1.0",
+  "note": "Polyy.AI 3D Zombies Pack; rigged, with idle, shamble, drag, reach and attack clips."
  }
 ]
