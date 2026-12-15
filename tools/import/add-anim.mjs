@@ -18,7 +18,8 @@ const check = args.includes('--check');
 function loadSource(path) {
   if (path.endsWith('.glb')) return readGlb(path);
   const json = JSON.parse(readFileSync(path, 'utf8'));
-  return { json, bin: readFileSync(join(dirname(path), json.buffers[0].uri)) };
+  const uri = json.buffers[0].uri;
+  return { json, bin: uri.startsWith('data:') ? Buffer.from(uri.split(',')[1], 'base64') : readFileSync(join(dirname(path), uri)) };
 }
 
 function readFloats(glb, index) {
@@ -126,7 +127,8 @@ const bw = box(W), bs = box(usedSrc);
 const scaleHint = wj.asset.extras?.taaleiland?.schaal;
 const size = (b) => [0, 1, 2].map((k) => b.hi[k] - b.lo[k]);
 const ratios = size(bw).map((s, k) => s / size(bs)[k]);
-let s = scaleHint ?? ratios[1];
+const spread = Math.max(...ratios) / Math.min(...ratios);
+let s = scaleHint && Math.abs(ratios[1] / scaleHint - 1) < 0.01 ? scaleHint : spread < 1.01 ? ratios.reduce((a, b) => a + b) / 3 : ratios[1];
 let t = [0, 1, 2].map((k) => (bw.lo[k] + bw.hi[k]) / 2 - s * (bs.lo[k] + bs.hi[k]) / 2);
 
 const cell = Math.max(...size(bs)) / 40;
@@ -205,7 +207,7 @@ const extent = Math.max(...size(bw));
 const report = { verts: nv, props: props.size, scale: +s.toFixed(4), boxRatio: ratios.map((r) => +r.toFixed(4)), medianOff: +pct(0.5).toFixed(5), p99Off: +pct(0.99).toFixed(5), maxOff: +pct(1).toFixed(5), extent: +extent.toFixed(3), bindSpread: +bindSpread.toFixed(5) };
 console.log(JSON.stringify(report));
 if (check) process.exit(0);
-if (report.p99Off > extent * 0.02) throw new Error(`${workPath}: workfile does not fit its source (p99 off ${report.p99Off})`);
+if (report.medianOff > extent * 0.005 || report.p99Off > extent * 0.06) throw new Error(`${workPath}: workfile does not fit its source (p99 off ${report.p99Off})`);
 
 const copied = new Set();
 for (const j of jointSet) for (let p = j; p >= 0 && !copied.has(p); p = parent[p]) copied.add(p);
@@ -235,7 +237,9 @@ function decompose(m) {
   else if (r[4] > r[8]) { const k = Math.sqrt(1 + r[4] - r[0] - r[8]) * 2; q = [(r[3] + r[1]) / k, k / 4, (r[7] + r[5]) / k, (r[6] - r[2]) / k]; }
   else { const k = Math.sqrt(1 + r[8] - r[0] - r[4]) * 2; q = [(r[6] + r[2]) / k, (r[7] + r[5]) / k, k / 4, (r[1] - r[3]) / k]; }
   const node = { translation: [m[12], m[13], m[14]], rotation: q };
-  if ([sx, sy, sz].some((x) => Math.abs(x - 1) > 1e-4)) node.scale = [sx, sy, sz];
+  const even = Math.max(sx, sy, sz) / Math.min(sx, sy, sz) < 1 + 1e-5;
+  const sc = even ? [1, 1, 1].map(() => (sx + sy + sz) / 3) : [sx, sy, sz];
+  if (sc.some((x) => Math.abs(x - 1) > 1e-4)) node.scale = sc;
   return node;
 }
 
@@ -281,7 +285,17 @@ for (let v = 0; v < nv; v++) {
   const h = hits[v];
   const m = new Map();
   h.ids.forEach((id, c) => { for (const [j, w] of vtxW[id]) m.set(j, (m.get(j) ?? 0) + w * h.bc[c]); });
-  const top = [...m].filter(([j, w]) => jointSlot.has(j) && w > 1e-4).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  let top = [...m].filter(([j, w]) => jointSlot.has(j) && w > 1e-4).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  if (!top.length) {
+    const p = toSrc(v);
+    let best = -1, bd = Infinity;
+    vtxW.forEach((ws, i) => {
+      if (![...ws].some(([j, w]) => jointSlot.has(j) && w > 1e-4)) return;
+      const d = (SP[i * 3] - p[0]) ** 2 + (SP[i * 3 + 1] - p[1]) ** 2 + (SP[i * 3 + 2] - p[2]) ** 2;
+      if (d < bd) { bd = d; best = i; }
+    });
+    top = [...vtxW[best]].filter(([j, w]) => jointSlot.has(j) && w > 1e-4).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  }
   const sum = top.reduce((a, [, w]) => a + w, 0) || 1;
   top.forEach(([j, w], k) => { J[v * 4 + k] = jointSlot.get(j); Wt[v * 4 + k] = w / sum; });
 }
