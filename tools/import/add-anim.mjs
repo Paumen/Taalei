@@ -266,15 +266,8 @@ for (const j of [...jointSet].filter((x) => copied.has(x)).sort((x, y) => x - y)
   jointNodes.push(newIndex.get(j));
   ibmList.push(invert(placed(restWorld(j))));
 }
-for (const p of props) {
-  const idx = wj.nodes.length;
-  wj.nodes.push({ name: `${sj.nodes[p].name}-prop` });
-  const host = wj.nodes[newIndex.get(p)];
-  host.children = [...(host.children ?? []), idx];
-  slots.push(`prop:${p}`);
-  jointNodes.push(idx);
-  ibmList.push(invert(placed(sWorld[p])));
-}
+const propMove = new Map([...props].map((p) => [p, multiplyMatrix(placed(restWorld(p)), invert(placed(sWorld[p])))]));
+const moved = new Array(nv).fill(null);
 const jointSlot = new Map(slots.map((j, k) => [j, k]));
 const ibm = new Float32Array(ibmList.length * 16);
 ibmList.forEach((m, k) => ibm.set(m, k * 16));
@@ -285,7 +278,7 @@ for (let v = 0; v < nv; v++) {
   const h = hits[v];
   const m = new Map();
   h.ids.forEach((id, c) => { for (const [j, w] of vtxW[id]) m.set(j, (m.get(j) ?? 0) + w * h.bc[c]); });
-  let top = [...m].filter(([j, w]) => jointSlot.has(j) && w > 1e-4).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  let top = [...m].filter(([j, w]) => (jointSlot.has(j) || String(j).startsWith('prop:')) && w > 1e-4).sort((a, b) => b[1] - a[1]).slice(0, 4);
   if (!top.length) {
     const p = toSrc(v);
     let best = -1, bd = Infinity;
@@ -296,6 +289,14 @@ for (let v = 0; v < nv; v++) {
     });
     top = [...vtxW[best]].filter(([j, w]) => jointSlot.has(j) && w > 1e-4).sort((a, b) => b[1] - a[1]).slice(0, 4);
   }
+  const prop = top.find(([j, w]) => typeof j === 'string' && w > 0.5);
+  if (prop) {
+    const host = Number(prop[0].slice(5));
+    moved[v] = propMove.get(host);
+    W.set(apply(moved[v], W[v * 3], W[v * 3 + 1], W[v * 3 + 2]), v * 3);
+    top = [[host, 1]];
+  }
+  top = top.filter(([j]) => typeof j !== 'string');
   const sum = top.reduce((a, [, w]) => a + w, 0) || 1;
   top.forEach(([j, w], k) => { J[v * 4 + k] = jointSlot.get(j); Wt[v * 4 + k] = w / sum; });
 }
@@ -313,7 +314,7 @@ if (overwrite(prim.attributes.POSITION, pos)) Object.assign(wj.accessors[prim.at
 else prim.attributes.POSITION = push(pos, { componentType: 5126, count: nv, type: 'VEC3', min: posBox.lo, max: posBox.hi });
 if (WN) {
   const N = new Float32Array(WN.length);
-  for (let v = 0; v < nv; v++) { const r = apply(workWorld, WN[v * 3], WN[v * 3 + 1], WN[v * 3 + 2]); const o = [workWorld[12], workWorld[13], workWorld[14]]; const d = [r[0] - o[0], r[1] - o[1], r[2] - o[2]]; const l = Math.hypot(...d) || 1; N.set(d.map((x) => x / l), v * 3); }
+  for (let v = 0; v < nv; v++) { const r = apply(workWorld, WN[v * 3], WN[v * 3 + 1], WN[v * 3 + 2]); const o = [workWorld[12], workWorld[13], workWorld[14]]; let d = [r[0] - o[0], r[1] - o[1], r[2] - o[2]]; if (moved[v]) { const q = apply(moved[v], ...d); d = [q[0] - moved[v][12], q[1] - moved[v][13], q[2] - moved[v][14]]; } const l = Math.hypot(...d) || 1; N.set(d.map((x) => x / l), v * 3); }
   if (!overwrite(prim.attributes.NORMAL, N)) prim.attributes.NORMAL = push(N, { componentType: 5126, count: nv, type: 'VEC3' });
 }
 prim.attributes.JOINTS_0 = push(J, { componentType: 5123, count: nv, type: 'VEC4' });
