@@ -95,3 +95,4 @@ Things in and on a building split by these tests:
 Left as found; each needs a PO decision.
 
 - **Top-level kinds without a rule.** `decor` and `infra` have no description. `barrier` and `terrain` only list leftover examples.
+- **`portable` is under the top-level limits.** Made by the PO with 77 models; `T15` and `T16` ask for 200 and 120.
