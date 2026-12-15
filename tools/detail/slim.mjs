@@ -53,6 +53,7 @@ const N = prim.attributes.NORMAL === undefined ? null : readAccessor(glb, prim.a
 const UV = readAccessor(glb, prim.attributes.TEXCOORD_0).data;
 const I = readAccessor(glb, prim.indices).data;
 const T = I.length / 3;
+const EXTRA = Object.entries(prim.attributes).filter(([n]) => !['POSITION', 'NORMAL', 'TEXCOORD_0'].includes(n)).map(([name, acc]) => { const r = readAccessor(glb, acc); return { name, acc, w: r.width, data: Array.from(r.data) }; });
 
 const key = (v) => `${Math.round(P[v * 3] * 1e5)},${Math.round(P[v * 3 + 1] * 1e5)},${Math.round(P[v * 3 + 2] * 1e5)}`;
 const posId = new Map();
@@ -196,7 +197,13 @@ const before = worldBounds(P);
 
 let out = parts.map((tris) => ({ tris: tris.map((t) => [0, 1, 2].map((k) => I[t * 3 + k])), extra: null }));
 const pos = Array.from(P), nrm = N ? Array.from(N) : null, uvs = Array.from(UV);
-const addV = (p, n, uv) => { pos.push(...p); if (nrm) nrm.push(...n); uvs.push(...uv); return pos.length / 3 - 1; };
+let srcVerts = [];
+const fromTris = (tris) => { srcVerts = [...new Set(tris.flatMap((t) => [I[t * 3], I[t * 3 + 1], I[t * 3 + 2]]))]; };
+const nearestSrc = (p) => { let b = srcVerts[0], bd = Infinity; for (const v of srcVerts) { const d = (P[v * 3] - p[0]) ** 2 + (P[v * 3 + 1] - p[1]) ** 2 + (P[v * 3 + 2] - p[2]) ** 2; if (d < bd) { bd = d; b = v; } } return b; };
+const addV = (p, n, uv) => {
+  if (EXTRA.length) { const s = nearestSrc(p); for (const e of EXTRA) e.data.push(...e.data.slice(s * e.w, s * e.w + e.w)); }
+  pos.push(...p); if (nrm) nrm.push(...n); uvs.push(...uv); return pos.length / 3 - 1;
+};
 
 for (const op of ops) {
   if (op.keep) { const keep = new Set(op.keep); out = out.map((p, i) => (keep.has(i) ? p : null)); }
@@ -234,6 +241,7 @@ function rings(tris, A, c, size) {
 }
 
 function lathe(tris, o) {
+  fromTris(tris);
   const f = frame(tris), n = o.segs ?? 16;
   const cands = [];
   for (const A of f.axes) {
@@ -325,6 +333,7 @@ function faceN(a, b, c) {
 }
 
 function shape(tris, o) {
+  fromTris(tris);
   const f = frame(tris);
   const uvAt = o.uv ? () => o.uv : uvFit(tris);
   let order = [0, 1, 2].sort((a, b) => f.size[b] - f.size[a]);
@@ -392,6 +401,7 @@ function shape(tris, o) {
 
 function net(o) {
   const tris = o.ids.flatMap((i) => parts[i]);
+  fromTris(tris);
   const vs = [...new Set(tris.flatMap((t) => [I[t * 3], I[t * 3 + 1], I[t * 3 + 2]]))].map(vtx);
   const cx = vs.reduce((a, p) => a + p[0], 0) / vs.length, cz = vs.reduce((a, p) => a + p[2], 0) / vs.length;
   const ys = vs.map((p) => p[1]); const y0 = Math.min(...ys), y1 = Math.max(...ys), H = y1 - y0;
@@ -454,7 +464,12 @@ const floats = (a) => Buffer.from(a.buffer, a.byteOffset, a.byteLength);
 const replaced = new Map([[prim.attributes.POSITION, floats(nP)], [prim.attributes.TEXCOORD_0, floats(nU)]]);
 if (nN) replaced.set(prim.attributes.NORMAL, floats(nN));
 for (const a of [prim.attributes.POSITION, prim.attributes.TEXCOORD_0, ...(nN ? [prim.attributes.NORMAL] : [])]) json.accessors[a].count = used.length;
-for (const a of Object.entries(prim.attributes).filter(([n]) => !['POSITION', 'NORMAL', 'TEXCOORD_0'].includes(n))) throw new Error(`${input}: attribute ${a[0]} is not supported`);
+const COMP = { 5120: Int8Array, 5121: Uint8Array, 5122: Int16Array, 5123: Uint16Array, 5125: Uint32Array, 5126: Float32Array };
+for (const e of EXTRA) {
+  const a = COMP[json.accessors[e.acc].componentType].from(used.flatMap((v) => e.data.slice(v * e.w, v * e.w + e.w)));
+  replaced.set(e.acc, Buffer.from(a.buffer, a.byteOffset, a.byteLength));
+  json.accessors[e.acc].count = used.length;
+}
 const big = used.length > 65535;
 const idx = big ? nI : Uint16Array.from(nI);
 json.accessors[prim.indices].componentType = big ? 5125 : 5123;
@@ -465,7 +480,7 @@ const after = worldBounds(nP);
 const shift = [0, 0, 0];
 if (Math.abs(before.lo[1]) < 1e-4) shift[1] = -after.lo[1];
 for (const k of [0, 2]) if (Math.abs((before.lo[k] + before.hi[k]) / 2) < 1e-3) shift[k] = -(after.lo[k] + after.hi[k]) / 2;
-for (const r of json.scenes[json.scene ?? 0].nodes) {
+if (prim.attributes.JOINTS_0 === undefined) for (const r of json.scenes[json.scene ?? 0].nodes) {
   const t = json.nodes[r].translation ?? [0, 0, 0];
   json.nodes[r].translation = t.map((x, k) => x + shift[k]);
 }
