@@ -39,6 +39,20 @@ A kind's **description** in `catalog/data/tags.json` is its membership rule: it 
 - **`T11`** — A set holds different things: a stall with benches and crates, a mine entrance with rocks and a cart, a table laid with plates. Several of one thing, even in other shapes or colours (graves, pins, stumps, dice, a row of stalls), is not a set: it keeps that thing's kind with `tag:plural`. A thing on its own base, stand or holder is that one thing, not a set.
 - **No kind fits.** Move the model to a better fit. When none fits, propose a new kind if similar models from other kits would join it; otherwise take the parent kind. Where two or three models still fit no kind clearly, put them to the PO in one question rather than guessing each.
 
+### Top-level tests
+
+A model enters a top-level kind, or any kind under it, only if it passes that kind's tests.
+
+| id | kind | rule |
+|---|---|---|
+| `T19` | `vehicle` | It is a vehicle. |
+| `T20` | `infra` | It is fixed physical infrastructure. |
+| `T21` | `handheldtool`, `weapon-handheldweapon` | It has a grip. |
+| `T22` | `handheldtool`, `weapon-handheldweapon` | It is at least twice as long as a Taalei character. |
+| `T23` | `buildpart` | It is fixed. |
+| `T24` | `householdfurnishing` | It is a household item. |
+| `T25` | `householdfurnishing` | In the real world, most things of its kind are in a house. |
+
 ### Building tests
 
 Things in and on a building split by these tests:
