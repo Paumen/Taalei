@@ -8,7 +8,7 @@ import { stamped } from './stamps.js?v=04e3ee3113';
 import {
   number, readableBytes, dimensions, longest, kindParent, kindChain,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, lintLevels, lintChecks, lintText,
-  withParents, collectColors, hydrate, WORKFILES, modelUrl, flatMode, setLighting, copyWithFeedback, saveFile,
+  withParents, collectColors, hydrate, WORKFILES, modelUrl, flatMode, setLighting, wireMode, setWire, copyWithFeedback, saveFile,
 } from './shared.js?v=07d168564d';
 import './bouwstempel.js?v=43fb072b2c';
 
@@ -469,6 +469,7 @@ function makeCard(model, depth) {
   viewer.setAttribute('interaction-prompt', 'none');
   viewer.setAttribute('loading', 'eager');
   setLighting(viewer);
+  setWire(viewer);
   const before = LIST_BEFORE.has(model.id) ? makeBeforeViewer(viewer, LIST_BEFORE.get(model.id), model.name) : null;
 
   const text = document.createElement('div');
@@ -582,6 +583,7 @@ function makeBeforeViewer(after, src, name) {
   viewer.alt = `3D model ${name} before the change`;
   for (const attr of ['camera-orbit', 'shadow-softness', 'interaction-prompt', 'loading']) viewer.setAttribute(attr, after.getAttribute(attr));
   setLighting(viewer);
+  setWire(viewer);
   const pair = [viewer, after];
   const follow = (from, to) => {
     to.cameraOrbit = from.getCameraOrbit().toString();
@@ -1048,6 +1050,12 @@ async function start() {
     flatMode.on = !flatMode.on;
     lightButton.setAttribute('aria-pressed', String(flatMode.on));
     for (const viewer of document.querySelectorAll('model-viewer')) setLighting(viewer);
+  });
+
+  el('#wire').addEventListener('click', (e) => {
+    wireMode.on = !wireMode.on;
+    e.currentTarget.setAttribute('aria-pressed', String(wireMode.on));
+    for (const viewer of document.querySelectorAll('model-viewer')) setWire(viewer);
   });
 
   addEventListener('keydown', (e) => {
