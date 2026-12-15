@@ -52,6 +52,7 @@ A model enters a top-level kind, or any kind under it, only if it passes that ki
 | `T23` | `buildpart` | It is fixed. |
 | `T24` | `householdfurnishing` | It is a household item. |
 | `T25` | `householdfurnishing` | In the real world, most things of its kind are in a house. |
+| `T26` | `building` | It is fixed. |
 
 ### Building tests
 
@@ -93,4 +94,4 @@ Things in and on a building split by these tests:
 
 Left as found; each needs a PO decision.
 
-- **Top-level kinds without a rule.** `decor` and `infra` have no description. `barrier`, `terrain` and `vehicle` only list leftover examples.
+- **Top-level kinds without a rule.** `decor` and `infra` have no description. `barrier` and `terrain` only list leftover examples.
