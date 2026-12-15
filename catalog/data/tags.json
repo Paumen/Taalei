@@ -22662,10 +22662,10 @@
    ]
   },
   {
-   "id": "sweep-weaponrack",
+   "id": "householdfurnishing-furniture-storage-rack-weapon",
    "name": "Weapon rack",
    "type": "kind",
-   "description": "weapon rack, weapon stand",
+   "description": "Rack or stand that holds weapons upright or across: weapon rack, weapon stand.",
    "models": [
     "avra-weapons/weapon-rack",
     "kay-dun-1/weapon-rack",
@@ -22691,31 +22691,19 @@
    ]
   },
   {
-   "id": "sweep-shopfitting",
+   "id": "householdfurnishing-furniture-storage-shopfitting",
    "name": "Shop fittings",
    "type": "kind",
-   "description": "Shows goods for sale: racks, shelves, cases, mannequins. Not: powered machines, household shelves.",
+   "description": "Empty shop fitting that shows goods for sale: display table, display case, rack, mannequin, shop counter. Not: with goods on it (→ set-display), powered machines, household shelves.",
    "models": [
-    "ken-arcade/prize-shelf",
-    "ken-market/clothing-table",
-    "ken-market/display-bread",
-    "ken-market/display-cans",
     "ken-market/display-small",
-    "ken-market/shelf-bags",
-    "ken-market/shelf-boxes",
     "m3-base/display-table-01",
     "m3-base/display-table-04",
-    "sq-cards/display-tower",
-    "sq-cards/spinner-rack",
     "styloo-school/display-rack",
     "rey-studio/mannequin",
     "isa-bakery/display-case-long",
     "isa-bakery/display-case-short",
-    "styloo-school/display-counter",
-    "ken-market/clothing-rack",
-    "kay-hexagon/crate-long-c",
-    "kay-hexagon/crate-long-a",
-    "kay-hexagon/crate-long-b"
+    "styloo-school/display-counter"
    ]
   },
   {
@@ -26262,7 +26250,8 @@
     "taalei-kit/mirror-ball",
     "styloo-school/molecule-model",
     "m3-base/garden-obelisk-02",
-    "m3-base/bronze-elliptical-leaf"
+    "m3-base/bronze-elliptical-leaf",
+    "taalei-kit/lifebuoy"
    ]
   },
   {
@@ -28193,12 +28182,6 @@
    "models": [
     "rgp-asia/ladder",
     "fs-town/ladder-a",
-    "kay-hexagon/ladder",
-    "ken-cave/ladder",
-    "ken-forest-mini/ladder",
-    "ken-platformer/ladder",
-    "ken-platformer/ladder-broken",
-    "ken-platformer/ladder-long",
     "lpa-desert/ladder-a",
     "lpa-desert/ladder-b",
     "props/stairs-a",
@@ -28209,8 +28192,7 @@
     "lpa-west/ladder",
     "emace-village/ladder",
     "m3-base/steel-ladder",
-    "m3-base/wooden-ladder",
-    "rgs-proto/ladder"
+    "m3-base/wooden-ladder"
    ]
   },
   {
@@ -28220,11 +28202,6 @@
    "description": "Ladder of steel tube or section: pool ladder, stepladder, steel rung ladder.",
    "models": [
     "kay-minigame/barrier-ladder",
-    "ken-proto/ladder",
-    "ken-proto/ladder-top",
-    "sq-pool/pool-ladder",
-    "m3-base/pool-ladder-01",
-    "m3-base/pool-ladder-02",
     "household/stepladder"
    ]
   },
@@ -28287,6 +28264,26 @@
     "quat-megakit/platform-ramp-4",
     "quat-megakit/platform-ramp-4-wide",
     "ken-platformer/platform-ramp"
+   ]
+  },
+  {
+   "id": "infra-route-fixedladder",
+   "name": "Fixed ladder",
+   "type": "kind",
+   "description": "Ladder fixed in place to climb: pool ladder, wall ladder, ladder section bolted to a structure. Not: loose ladders and stepladders (→ portable-ladder).",
+   "models": [
+    "sq-pool/pool-ladder",
+    "m3-base/pool-ladder-01",
+    "m3-base/pool-ladder-02",
+    "ken-proto/ladder",
+    "ken-proto/ladder-top",
+    "ken-forest-mini/ladder",
+    "kay-hexagon/ladder",
+    "ken-cave/ladder",
+    "ken-platformer/ladder",
+    "ken-platformer/ladder-broken",
+    "ken-platformer/ladder-long",
+    "rgs-proto/ladder"
    ]
   },
   {
@@ -30328,11 +30325,7 @@
    "type": "kind",
    "description": "Sheltered pitch under cloth or board: stall, market stand, awning, tent.",
    "color": "#d8a05a",
-   "models": [
-    "3dm-city-2/patio-table",
-    "ken-commercial/parasol-table-a",
-    "ken-commercial/parasol-table-b"
-   ]
+   "models": []
   },
   {
    "id": "portable-canopy-tent",
@@ -30375,7 +30368,6 @@
    "type": "kind",
    "description": "Open-sided roofed shelter: gazebo, event tent, party tent, pavilion.",
    "models": [
-    "kay-hexagon/tent",
     "ken-racing/tent",
     "ken-racing/tent-closed",
     "ken-racing/tent-closed-long",
@@ -30441,7 +30433,8 @@
     "ken-pirate/structure-roof",
     "ken-survival/structure-roof",
     "rgp-asia/gazebo",
-    "quat-medieval/gazebo"
+    "quat-medieval/gazebo",
+    "kay-hexagon/tent"
    ]
   },
   {
@@ -32590,7 +32583,16 @@
    "description": "Shop displays with goods on them.",
    "models": [
     "ken-market/shelf-end",
-    "wizp-asia/market-stand"
+    "wizp-asia/market-stand",
+    "ken-arcade/prize-shelf",
+    "ken-market/clothing-table",
+    "ken-market/display-bread",
+    "ken-market/display-cans",
+    "ken-market/shelf-bags",
+    "ken-market/shelf-boxes",
+    "sq-cards/display-tower",
+    "sq-cards/spinner-rack",
+    "ken-market/clothing-rack"
    ]
   },
   {
@@ -32606,7 +32608,10 @@
     "kay-dun-2/box-small-decorated",
     "kay-dun-2/crates-stacked",
     "kay-food/crate-ham",
-    "quat-pirate/chest-gold"
+    "quat-pirate/chest-gold",
+    "kay-hexagon/crate-long-a",
+    "kay-hexagon/crate-long-b",
+    "kay-hexagon/crate-long-c"
    ]
   },
   {
@@ -32636,7 +32641,10 @@
     "ken-survival/workbench-anvil",
     "kay-dun-2/table-small-decorated-a",
     "kay-dun-2/table-small-decorated-b",
-    "kay-food/table-round-a-small-decorated"
+    "kay-food/table-round-a-small-decorated",
+    "3dm-city-2/patio-table",
+    "ken-commercial/parasol-table-a",
+    "ken-commercial/parasol-table-b"
    ]
   },
   {
@@ -32768,17 +32776,6 @@
    ]
   },
   {
-   "id": "sweep",
-   "name": "Sweep",
-   "type": "kind",
-   "description": "Holding kind for models still to be sorted.",
-   "models": [
-    "taalei-kit/lifebuoy",
-    "lpa-construction/wood-stand",
-    "m3-base/saw-horse"
-   ]
-  },
-  {
    "id": "portable",
    "name": "Portable",
    "type": "kind",
@@ -32789,7 +32786,6 @@
     "lpa-construction/portable-toilet-b",
     "lpa-construction/scaffolding-a",
     "lpa-construction/scaffolding-b",
-    "kay-minigame/barrier-strut",
     "ipoly-concert/concert-stage"
    ]
   },
@@ -33078,7 +33074,8 @@
     "ken-factory/structure-yellow-tall",
     "kay-platformer/bracing-small",
     "kay-platformer/bracing-medium",
-    "kay-platformer/bracing-large"
+    "kay-platformer/bracing-large",
+    "kay-minigame/barrier-strut"
    ]
   },
   {
@@ -33451,7 +33448,9 @@
     "lpa-construction/cement-mixer",
     "lpa-construction/crane",
     "kay-space/drill-structure",
-    "3dm-industrial/electrical-box"
+    "3dm-industrial/electrical-box",
+    "m3-base/saw-horse",
+    "lpa-construction/wood-stand"
    ]
   },
   {

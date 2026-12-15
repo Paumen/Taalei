@@ -47,7 +47,7 @@ const SCALE_TABS = [
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
     branches: ['actor', 'handheldtool', 'weapon', 'sweep-target', 'device-workmachine-forge',
       'device-instrument-measuring-scale', 'device-instrument-measuring-optic', 'resource-material-part', 'resource-material-stock-beam', 'resource-material-stock-bar', 'resource-material-stock-rope', 'resource-material-stock-cloth',
-      'resource-currency', 'writing', 'resource-consumable', 'sweep', 'portable',
+      'resource-currency', 'writing', 'resource-consumable', 'portable',
       'infra-trap', 'lighting-torch', 'lighting-work', 'device', 'sports'],
   },
   { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building', 'infra', 'writing-board', 'device-workmachine-line', 'barrier', 'lighting-street', 'lighting-stonelantern', 'infra-route-road', 'infra-route-path', 'infra-route-track', 'infra-route-bridge', 'resource-material-stock-pipe', 'sports-play-playground', 'infra-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'buildpart-fixed', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',

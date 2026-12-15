@@ -231,7 +231,7 @@ const SIZES = {
   'householdfurnishing-furniture-storage-shelf': 0.8,
   'householdfurnishing-furniture-storage-rack': 1.8,
   'householdfurnishing-furniture-storage-rack-coat': 1.7,
-  'sweep-weaponrack': 1.2,
+  'householdfurnishing-furniture-storage-rack-weapon': 1.2,
   'householdfurnishing-furniture-table': 0.75,
   'householdfurnishing-furniture-table-desk': 0.75,
   'householdfurnishing-furniture-table-round': 0.75,
