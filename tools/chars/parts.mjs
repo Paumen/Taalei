@@ -40,7 +40,7 @@ const PLAIN_PRESET = { face: 'face-round', eyes: 'eyes-oval', brows: 'brows-arch
 const { merge: MERGE, names: NAMES } = JSON.parse(readFileSync(new URL('./names.json', import.meta.url), 'utf8'));
 const merged = [];
 const mergedKeys = new Map();
-const SKINNED = [{ id: 'isa-homely/boots', slot: 'feet', rig: 'kay-adventurers/knight', drop: 0.003 }];
+const BOOTS = { id: 'isa-homely/boots', rig: 'kay-adventurers/rogue', legs: 'legs-boots-umber', part: 'legs-boots-cuffed', drop: 0.003 };
 const FITS = [
   { id: 'aq-hallow/hat-pirate', slot: 'headwear', bone: 'head', at: [0, 0.57, 0], rot: [-12, 0, 0] },
   { id: 'aq-hallow/hat-top', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [-22, 0, 0] },
@@ -55,13 +55,13 @@ const FITS = [
   { id: 'quat-rpg/crown-2', slot: 'headwear', bone: 'head', at: [0, 0.565, 0], rot: [-22, 0, 0] },
   { id: 'taalei-kit/graduation-cap', slot: 'headwear', bone: 'head', at: [0, 0.59, 0], rot: [-22, 0, 0] },
   { id: 'western/cowboy-hat', slot: 'headwear', bone: 'head', at: [0, 0.594, 0], rot: [-22, 0, 0] },
-  { id: 'm3-base/compass-pouch', slot: 'waist', bone: 'hips', at: [0.035, 0.12, -0.119], rot: [0, 165, 0] },
-  { id: 'm3-base/pouch-01', slot: 'waist', bone: 'hips', at: [-0.034, 0.18, -0.094], rot: [90, -160, 0] },
-  { id: 'm3-base/pouch-02', slot: 'waist', bone: 'hips', at: [0, 0.18, -0.095], rot: [90, 180, 0] },
-  { id: 'quat-props/pouch-large', slot: 'waist', bone: 'hips', at: [0.08, 0.12, -0.098], rot: [-9.2, 139.4, 7.8] },
-  { id: 'quat-rpg/bag', slot: 'waist', bone: 'hips', at: [-0.105, 0.15, -0.1], rot: [0, -140, 0] },
-  { id: 'quat-rpg/backpack', slot: 'back', bone: 'chest', at: [0, 0.18, -0.12], rot: [0, 180, 0] },
-  { id: 'quat-survival/backpack', slot: 'back', bone: 'chest', at: [0, 0.13, -0.151], rot: [-10, 180, 0] },
+  { id: 'm3-base/compass-pouch', slot: 'gear', bone: 'hips', at: [0.035, 0.12, -0.119], rot: [0, 165, 0] },
+  { id: 'm3-base/pouch-01', slot: 'gear', bone: 'hips', at: [-0.034, 0.18, -0.094], rot: [90, -160, 0] },
+  { id: 'm3-base/pouch-02', slot: 'gear', bone: 'hips', at: [0, 0.18, -0.095], rot: [90, 180, 0] },
+  { id: 'quat-props/pouch-large', slot: 'gear', bone: 'hips', at: [0.08, 0.12, -0.098], rot: [-9.2, 139.4, 7.8] },
+  { id: 'quat-rpg/bag', slot: 'gear', bone: 'hips', at: [-0.105, 0.15, -0.1], rot: [0, -140, 0] },
+  { id: 'quat-rpg/backpack', slot: 'gear', bone: 'chest', at: [0, 0.18, -0.12], rot: [0, 180, 0] },
+  { id: 'quat-survival/backpack', slot: 'gear', bone: 'chest', at: [0, 0.13, -0.151], rot: [-10, 180, 0] },
 ];
 const BANDS = JSON.parse(readFileSync(join(ROOT, 'lint/materials.json'), 'utf8')).bands;
 
@@ -81,17 +81,16 @@ const meshKind = (name) => {
 
 const wearableSlot = (mesh) => {
   const name = mesh.split('_').slice(1).join('_');
-  if (/Helmet|Hat|Hood|Headband|Headdress|Mask|Visor/.test(name)) return 'headwear';
-  if (/Cape|Cloak|Quiver/.test(name)) return 'back';
+  if (/Mask$|Visor/.test(name)) return 'lower-face';
+  if (/Helmet|Hat|Hood|Headband|Headdress/.test(name)) return 'headwear';
+  if (/Cape|Cloak/.test(name)) return 'back';
   if (/Sash/.test(name)) return 'waist';
-  if (/Weapon/.test(name)) return 'weapon';
-  return 'extra';
+  return 'gear';
 };
 
-function headSlot(isl, face, skin) {
+function headSlot(isl, skin) {
   const cx = (isl.min[0] + isl.max[0]) / 2;
   const h = isl.max[1] - isl.min[1];
-  if (isl === face) return 'face';
   if (Math.abs(cx) > 0.11 && isl.max[2] < 0.06 && h < 0.13) return 'ears';
   if (isl.min[2] > 0.07 && h < 0.1) {
     if (Math.abs(cx) < 0.012 && isl.min[1] > 0.4 && skin) return 'nose';
@@ -102,13 +101,63 @@ function headSlot(isl, face, skin) {
   return 'hair';
 }
 
-function splitHead(soup) {
+const faceIsland = (soup, isl) => isl.filter((i) => i.max[1] - i.min[1] > 0.2).find((i) => isSkin(islandColor(soup, i))) ?? isl[0];
+const centroidKey = (soup, t) => [0, 1, 2].map((a) => Math.round((soup.pos[t * 9 + a] + soup.pos[t * 9 + 3 + a] + soup.pos[t * 9 + 6 + a]) / 3 * 1e4)).join(',');
+const isSkinTri = (soup, t) => isSkin(color(soup.uv[t * 6], soup.uv[t * 6 + 1]));
+
+function splitHead(soup, cover) {
   const isl = islands(soup);
-  const tall = isl.filter((i) => i.max[1] - i.min[1] > 0.2);
-  const face = tall.find((i) => isSkin(islandColor(soup, i))) ?? isl[0];
+  const face = faceIsland(soup, isl);
   const groups = {};
-  for (const i of isl) (groups[headSlot(i, face, isSkin(islandColor(soup, i)))] ??= []).push(...i.tris);
+  for (const i of isl) if (i !== face) (groups[headSlot(i, isSkin(islandColor(soup, i)))] ??= []).push(...i.tris);
+  const covered = face.tris.filter((t) => cover.has(centroidKey(soup, t)));
+  const bare = face.tris.filter((t) => !cover.has(centroidKey(soup, t)));
+  if (bare.length < face.tris.length / 4) { (groups.hair ??= []).push(...face.tris); return groups; }
+  groups.face = bare;
+  for (const i of islands(subsetSoup(soup, covered))) (groups[i.max[1] <= 0.47 ? 'lower-face' : 'hair'] ??= []).push(...i.tris.map((k) => covered[k]));
   return groups;
+}
+
+function capHoles(soup) {
+  const n = soup.pos.length / 3;
+  const P = (i) => [soup.pos[3 * i], soup.pos[3 * i + 1], soup.pos[3 * i + 2]];
+  const key = (i) => P(i).map((x) => Math.round(x * 1e4)).join(',');
+  const edges = new Map();
+  for (let t = 0; t < n / 3; t++) for (let k = 0; k < 3; k++) {
+    const a = 3 * t + k, b = 3 * t + (k + 1) % 3, ka = key(a), kb = key(b);
+    if (edges.has(`${kb}|${ka}`)) edges.delete(`${kb}|${ka}`); else edges.set(`${ka}|${kb}`, { a, ka, kb });
+  }
+  const next = new Map([...edges.values()].map((e) => [e.ka, e]));
+  const C = [0, 1, 2].map((a) => soup.pos.filter((_, i) => i % 3 === a).reduce((s, x) => s + x, 0) / n);
+  const sub = (p, q) => p.map((x, i) => x - q[i]);
+  const len = (p) => Math.hypot(...p);
+  const onSphere = (p, r) => { const d = sub(p, C); return C.map((c, i) => c + d[i] / len(d) * r); };
+  const add = { pos: [], nrm: [], uv: [], joints: [], weights: [] };
+  const N = (i) => [soup.nrm[3 * i], soup.nrm[3 * i + 1], soup.nrm[3 * i + 2]];
+  const vert = (p, from, w) => {
+    const d = sub(p, C), m = d.map((x, k) => x / len(d) * (1 - w) + N(from)[k] * w);
+    add.pos.push(...p); add.nrm.push(...m.map((x) => x / len(m)));
+    add.uv.push(...soup.uv.subarray(2 * from, 2 * from + 2));
+    add.joints.push(...soup.joints.subarray(4 * from, 4 * from + 4)); add.weights.push(...soup.weights.subarray(4 * from, 4 * from + 4));
+  };
+  const seen = new Set();
+  for (const e of edges.values()) {
+    if (seen.has(e.ka)) continue;
+    const loop = [];
+    for (let c = e; c && !seen.has(c.ka); c = next.get(c.kb)) { seen.add(c.ka); loop.push(c.a); }
+    const mid = [0, 1, 2].map((a) => loop.reduce((s, i) => s + P(i)[a], 0) / loop.length);
+    const R = loop.reduce((s, i) => s + len(sub(P(i), C)), 0) / loop.length;
+    const apex = onSphere(mid, R);
+    const ring = loop.map((i) => { const p = P(i), q = p.map((x, k) => (x + apex[k]) / 2); return onSphere(q, (len(sub(p, C)) + R) / 2); });
+    loop.forEach((a, k) => {
+      const k2 = (k + 1) % loop.length, b = loop[k2];
+      vert(P(b), b, 1); vert(P(a), a, 1); vert(ring[k], a, 0.5);
+      vert(P(b), b, 1); vert(ring[k], a, 0.5); vert(ring[k2], b, 0.5);
+      vert(ring[k2], b, 0.5); vert(ring[k], a, 0.5); vert(apex, a, 0);
+    });
+  }
+  const cat = (arr, extra) => Float64Array.from([...arr, ...extra]);
+  return { ...soup, pos: cat(soup.pos, add.pos), nrm: cat(soup.nrm, add.nrm), uv: cat(soup.uv, add.uv), joints: cat(soup.joints, add.joints), weights: cat(soup.weights, add.weights) };
 }
 
 function splitBody(soup) {
@@ -156,6 +205,12 @@ if (existsSync(OUT)) for (const f of readdirSync(OUT)) if (f.endsWith('.glb') ||
 mkdirSync(join(OUT, 'Textures'), { recursive: true });
 copyFileSync(join(ROOT, 'kits/colormap.png'), join(OUT, 'Textures/colormap.png'));
 
+const cover = new Set();
+for (const [, path] of CHARACTERS) for (const soup of meshSoups(readGlb(join(WORK, `${path}.glb`)))) {
+  if (meshKind(soup.name) !== 'head') continue;
+  for (const t of faceIsland(soup, islands(soup)).tris) if (!isSkinTri(soup, t)) cover.add(centroidKey(soup, t));
+}
+
 const parts = new Map();
 const built = new Map();
 const shapes = new Map();
@@ -178,12 +233,14 @@ for (const [style, path] of CHARACTERS) {
       continue;
     }
     if (kind === 'arms' || kind === 'legs') { (bySlot[kind] ??= []).push(soup); continue; }
-    const groups = kind === 'head' ? splitHead(soup) : splitBody(soup);
+    const groups = kind === 'head' ? splitHead(soup, cover) : splitBody(soup);
     for (const [slot, tris] of Object.entries(groups)) (bySlot[slot] ??= []).push(subsetSoup(soup, tris.sort((a, b) => a - b)));
   }
   for (const [slot, list] of Object.entries(bySlot)) {
-    const soup = mergeSoups(list);
-    placed += soup.pos.length / 9;
+    const open = mergeSoups(list);
+    let soup = open;
+    placed += open.pos.length / 9;
+    if (slot === 'face') soup = capHoles(open);
     const shapeKey = `${slot}:${geoHash(soup)}`;
     const key = `${slot}:${fullHash(soup)}`;
     if (parts.has(key)) { parts.get(key).users.push(user); continue; }
@@ -192,7 +249,7 @@ for (const [style, path] of CHARACTERS) {
     const id = NAMES[`${slot}-${user}`];
     if (!id) throw new Error(`no name for ${slot}-${user} in tools/chars/names.json`);
     writeSkinnedPart(join(OUT, `${id}.glb`), glb, soup, id, { taalei: { part: slot, from: path } });
-    built.set(id, { glb, soup });
+    built.set(id, { glb, soup, open });
     const entry = { id, slot, style, from: path, users: [user], tris: soup.pos.length / 9, colours: colours(soup) };
     if (shapes.has(shapeKey)) entry.recolourOf = shapes.get(shapeKey);
     else shapes.set(shapeKey, id);
@@ -222,11 +279,13 @@ for (const plain of PLAIN) {
   const soup = moveBands(source.soup, plain.moves);
   const slot = plain.id.split('-')[0];
   writeSkinnedPart(join(OUT, `${plain.id}.glb`), source.glb, soup, plain.id, { taalei: { part: slot, from: plain.from, plain: true } });
+  built.set(plain.id, { glb: source.glb, soup });
   parts.set(`plain:${plain.id}`, { id: plain.id, slot, style: 'plain', from: plain.from, users: [], tris: soup.pos.length / 9, colours: colours(soup), recolourOf: [...parts.values()].find((p) => p.id === plain.from).recolourOf ?? plain.from });
 }
 
 
-for (const { id, slot, rig, drop } of SKINNED) {
+{
+  const { id, rig, legs: base, part, drop } = BOOTS;
   const src = readGlb(join(WORK, `${rig}.glb`));
   const legs = meshSoups(src).filter((s) => meshKind(s.name) === 'legs');
   const names = src.json.skins[legs[0].skin].joints.map((j) => src.json.nodes[j].name);
@@ -242,11 +301,14 @@ for (const { id, slot, rig, drop } of SKINNED) {
       if (d < best) { best = d; joints.set(l.joints.subarray(4 * u, 4 * u + 4), 4 * v); weights.set(l.weights.subarray(4 * u, 4 * u + 4), 4 * v); }
     }
   }
-  const part = `${slot}-${id.split('/')[1]}`;
   const pos = soup.pos.map((v, i) => (i % 3 === 1 ? v - drop : v));
-  const skinned = { ...soup, pos, skin: legs[0].skin, joints, weights };
-  writeSkinnedPart(join(OUT, `${part}.glb`), src, skinned, part, { taalei: { part: slot, from: id } });
-  parts.set(`skinned:${part}`, { id: part, slot, style: 'catalogue', from: id, users: [], tris: n / 3, colours: colours(skinned) });
+  const top = Math.max(...pos.filter((_, i) => i % 3 === 1));
+  const trousers = built.get(base);
+  const keep = [];
+  for (let t = 0; t < trousers.soup.pos.length / 9; t++) if (Math.max(...[1, 4, 7].map((k) => trousers.soup.pos[t * 9 + k])) > top) keep.push(t);
+  const merged = mergeSoups([subsetSoup(trousers.soup, keep), { ...trousers.soup, pos, nrm: soup.nrm, uv: soup.uv, joints, weights }]);
+  writeSkinnedPart(join(OUT, `${part}.glb`), trousers.glb, merged, part, { taalei: { part: 'legs', from: `${base} + ${id}` } });
+  parts.set(`skinned:${part}`, { id: part, slot: 'legs', style: 'plain', from: `${base} + ${id}`, users: [], tris: merged.pos.length / 9, colours: colours(merged), recolourOf: base });
 }
 
 const eyesOf = (face) => {
@@ -254,7 +316,7 @@ const eyesOf = (face) => {
   const eyes = user && [...parts.values()].find((p) => p.slot === 'eyes' && p.users.includes(user));
   return built.get(eyes ? eyes.id : PLAIN_PRESET.eyes).soup;
 };
-const faces = new Map([...built].filter(([id]) => id.startsWith('face-')).map(([id, f]) => [id, { ...f, eyes: eyesOf(id) }]));
+const faces = new Map([...built].filter(([id]) => id.startsWith('face-')).map(([id, f]) => [id, { ...f, soup: f.open, eyes: eyesOf(id) }]));
 {
   const eyes = built.get('eyes-oval');
   const src = join(ROOT, 'tools/chars/src/eye-traced.glb');
@@ -277,7 +339,7 @@ const faces = new Map([...built].filter(([id]) => id.startsWith('face-')).map(([
 const paints = buildPaints(faces, PLAIN_PRESET.face, OUT);
 for (const p of paints.entries) parts.set(`paint:${p.id}`, p);
 
-const SLOT_ORDER = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'paint', 'liner', 'headwear', 'torso', 'chest', 'waist', 'arms', 'legs', 'feet', 'back', 'weapon', 'extra'];
+const SLOT_ORDER = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'paint', 'liner', 'headwear', 'torso', 'chest', 'waist', 'arms', 'legs', 'back', 'gear'];
 const list = [...parts.values()].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
 const fitted = FITS.map(({ id, slot, bone, at, rot }) => ({ id, slot, attach: `bone ${bone}`, fit: { bone, at, ...(rot ? { rot } : {}) }, users: [] }));
 const wearables = [...catalogWearables.values(), ...fitted].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));

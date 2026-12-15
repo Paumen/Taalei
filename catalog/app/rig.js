@@ -5,7 +5,7 @@ export const PARTS = '../../kits/parts/';
 export const WORK = '../../kits/workfiles/';
 export const BASE = `${WORK}kay-adventurers/knight.glb`;
 export const HEAD_SLOTS = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'paint', 'liner', 'headwear'];
-export const MULTI_SLOTS = ['liner', 'headwear', 'chest', 'waist', 'back'];
+export const MULTI_SLOTS = ['gear'];
 export const REQUIRED_SLOTS = ['face', 'torso', 'arms', 'legs'];
 
 const loader = new GLTFLoader();

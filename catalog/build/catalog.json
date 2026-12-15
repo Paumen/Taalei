@@ -39717,6 +39717,17 @@
     "metal-steel",
     "wood-mid"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0039,
+     "view": "180/50",
+     "causes": {
+      "open": 0.92,
+      "inverted": 0.08
+     }
+    }
+   ],
    "thickRel": 0.94,
    "lint": [
     {
@@ -39728,6 +39739,11 @@
      "level": "error",
      "check": "palette",
      "text": "wood-mid wants camel, has basalt chestnut"
+    },
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.4% of view 180/50 over 0.2%: open 92.0%, inverted 8.0%"
     }
    ]
   },
@@ -124344,7 +124360,7 @@
     "Working_B",
     "Working_C"
    ],
-   "thickRel": 1.11,
+   "thickRel": 1.1,
    "lint": [
     {
      "level": "error",
@@ -125982,7 +125998,7 @@
     "Working_C"
    ],
    "variant": "kay-adventurers/rogue-hooded",
-   "thickRel": 1.05,
+   "thickRel": 1.04,
    "lint": [
     {
      "level": "warning",
@@ -270229,7 +270245,24 @@
     "glass-clear",
     "wood-mid"
    ],
-   "thickRel": 0.84
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.049,
+     "view": "0/-89.9",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
+   "thickRel": 0.84,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "4.9% of view 0/-89.9 over 0.5%: open 100.0%"
+    }
+   ]
   },
   {
    "kit": "loaf-furniture",
@@ -270717,12 +270750,27 @@
    "tags": [
     "wood-mid"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.002,
+     "view": "315/50",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 0.53,
    "lint": [
     {
      "level": "warning",
      "check": "size",
      "text": "longest 0.795 under min 0.9 (portable-ladder)"
+    },
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.2% of view 315/50 over 0.2%: open 100.0%"
     }
    ]
   },
@@ -346327,8 +346375,24 @@
     "Yes",
     "Run_Attack"
    ],
+   "backface": [
+    {
+     "side": "below",
+     "share": 0.032,
+     "view": "0/-89.9",
+     "causes": {
+      "inverted": 0.27,
+      "open": 0.73
+     }
+    }
+   ],
    "thickRel": 0.92,
    "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "3.2% of view 0/-89.9 over 0.5%: open 73.0%, inverted 27.0%"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -426464,8 +426528,23 @@
     "tba",
     "wood-dark"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0053,
+     "view": "180/20",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 0.94,
    "lint": [
+    {
+     "level": "error",
+     "check": "backface",
+     "text": "0.5% of view 180/20 over 0.5%: open 100.0%"
+    },
     {
      "level": "warning",
      "check": "measures",
@@ -457410,7 +457489,7 @@
   {
    "kit": "taalei-kit",
    "name": "guardian",
-   "hash": "be744b4ad4",
+   "hash": "c5d10a8c61",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
@@ -457428,11 +457507,11 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0123,
-   "thick": 0.1289,
-   "avgTri": 0.0003,
+   "minWall": 0.0099,
+   "thick": 0.1292,
+   "avgTri": 0.00031,
    "anglePct": 20,
-   "pieces": 35,
+   "pieces": 34,
    "vpt": 1.01,
    "cells": [
     "0,0",
@@ -457590,7 +457669,14 @@
     "Working_B",
     "Working_C"
    ],
-   "thickRel": 1
+   "thickRel": 1,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0099 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -459457,7 +459543,7 @@
     "Working_C"
    ],
    "variant": "taalei-kit/ninja",
-   "thickRel": 0.87
+   "thickRel": 0.86
   },
   {
    "kit": "taalei-kit",
