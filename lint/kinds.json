@@ -1166,107 +1166,6 @@
       "ivory"
      ],
      "bands.max": 6
-    },
-    {
-     "id": "sweep-portable",
-     "children": [
-      {
-       "id": "sweep-portable-canopy",
-       "longest.min": 0.8,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "ivory"
-       ],
-       "tpu.max": 5000,
-       "band.ceramic": [
-        "sienna"
-       ],
-       "children": [
-        {
-         "id": "sweep-portable-canopy-stall",
-         "longest.min": 0.7,
-         "longest.max": 1.4,
-         "thin.min": 0.005
-        },
-        {
-         "id": "sweep-portable-canopy-gazebo",
-         "longest.min": 0.9,
-         "longest.max": 3
-        },
-        {
-         "id": "sweep-portable-canopy-tent",
-         "longest.min": 1.6,
-         "longest.max": 2.5,
-         "thin.min": 0.012,
-         "children": [
-          {
-           "id": "sweep-portable-canopy-tent-camping",
-           "longest.min": 0.8,
-           "longest.max": 1.8
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "sweep-portable-ladder",
-       "longest.min": 0.9,
-       "longest.max": 1.4,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.7,
-         "longest.max": 1.2
-        },
-        "big": {
-         "longest.min": 0.9,
-         "longest.max": 3
-        }
-       },
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "sweep-portable-ladder-steel",
-         "longest.min": 0.7,
-         "longest.max": 1.2,
-         "scale": {
-          "small": {
-           "longest.min": 0.45,
-           "longest.max": 0.7
-          },
-          "big": {
-           "longest.min": 0.9,
-           "longest.max": 3
-          }
-         }
-        }
-       ]
-      },
-      {
-       "id": "sweep-portable-floorsign",
-       "longest.min": 0.3,
-       "longest.max": 0.9,
-       "scale": {
-        "small": 0.4,
-        "big": 2
-       },
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "tpu.max": 5000,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ]
-      }
-     ]
     }
    ]
   },
@@ -5199,6 +5098,107 @@
       "moss",
       "azure",
       "basalt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "portable",
+   "children": [
+    {
+     "id": "portable-canopy",
+     "longest.min": 0.8,
+     "longest.max": 1.2,
+     "band.textile-cloth": [
+      "ivory"
+     ],
+     "tpu.max": 5000,
+     "band.ceramic": [
+      "sienna"
+     ],
+     "children": [
+      {
+       "id": "portable-canopy-stall",
+       "longest.min": 0.7,
+       "longest.max": 1.4,
+       "thin.min": 0.005
+      },
+      {
+       "id": "portable-canopy-gazebo",
+       "longest.min": 0.9,
+       "longest.max": 3
+      },
+      {
+       "id": "portable-canopy-tent",
+       "longest.min": 1.6,
+       "longest.max": 2.5,
+       "thin.min": 0.012,
+       "children": [
+        {
+         "id": "portable-canopy-tent-camping",
+         "longest.min": 0.8,
+         "longest.max": 1.8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "portable-ladder",
+     "longest.min": 0.9,
+     "longest.max": 1.4,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "scale": {
+      "small": {
+       "longest.min": 0.7,
+       "longest.max": 1.2
+      },
+      "big": {
+       "longest.min": 0.9,
+       "longest.max": 3
+      }
+     },
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "portable-ladder-steel",
+       "longest.min": 0.7,
+       "longest.max": 1.2,
+       "scale": {
+        "small": {
+         "longest.min": 0.45,
+         "longest.max": 0.7
+        },
+        "big": {
+         "longest.min": 0.9,
+         "longest.max": 3
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "portable-floorsign",
+     "longest.min": 0.3,
+     "longest.max": 0.9,
+     "scale": {
+      "small": 0.4,
+      "big": 2
+     },
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "tpu.max": 5000,
+     "palette.textile-cloth-dark": [
+      "hunter"
      ]
     }
    ]

@@ -27962,7 +27962,7 @@
    "name": "Sweep",
    "type": "kind",
    "description": "Holding kind for models still to be sorted.",
-   "count": 105
+   "count": 28
   },
   {
    "id": "sweep-weaponrack",
@@ -27977,70 +27977,6 @@
    "type": "kind",
    "description": "Shows goods for sale: racks, shelves, cases, mannequins. Not: powered machines, household shelves.",
    "count": 20
-  },
-  {
-   "id": "sweep-portable",
-   "name": "Portable",
-   "type": "kind",
-   "description": "Set up for a while and taken away again: portable toilets, scaffolding, stages, menus, with ladders, floor signs and canopies below.",
-   "count": 77
-  },
-  {
-   "id": "sweep-portable-canopy",
-   "name": "Canopy",
-   "type": "kind",
-   "description": "Sheltered pitch under cloth or board: stall, market stand, awning, tent.",
-   "count": 38,
-   "color": "#d8a05a"
-  },
-  {
-   "id": "sweep-portable-canopy-stall",
-   "name": "Stall",
-   "type": "kind",
-   "description": "One or more trading pitches: a counter, an awning or a stall on posts.",
-   "count": 9
-  },
-  {
-   "id": "sweep-portable-canopy-gazebo",
-   "name": "Gazebo",
-   "type": "kind",
-   "description": "Open-sided roofed shelter: gazebo, event tent, party tent, pavilion.",
-   "count": 7
-  },
-  {
-   "id": "sweep-portable-canopy-tent",
-   "name": "Tent",
-   "type": "kind",
-   "description": "Tent: a closed shelter of cloth on poles.",
-   "count": 19
-  },
-  {
-   "id": "sweep-portable-canopy-tent-camping",
-   "name": "Camping",
-   "type": "kind",
-   "description": "Tent pitched to sleep in.",
-   "count": 13
-  },
-  {
-   "id": "sweep-portable-ladder",
-   "name": "Ladder",
-   "type": "kind",
-   "description": "ladder",
-   "count": 27
-  },
-  {
-   "id": "sweep-portable-ladder-steel",
-   "name": "Steel ladder",
-   "type": "kind",
-   "description": "Ladder of steel tube or section: pool ladder, stepladder, steel rung ladder.",
-   "count": 7
-  },
-  {
-   "id": "sweep-portable-floorsign",
-   "name": "Floor sign",
-   "type": "kind",
-   "description": "Freestanding sign on the floor: wet floor sign, caution sign, A-frame board.",
-   "count": 5
   },
   {
    "id": "building",
@@ -31527,6 +31463,70 @@
    "count": 16
   },
   {
+   "id": "portable",
+   "name": "Portable",
+   "type": "kind",
+   "description": "Set up for a while and taken away again: portable toilets, scaffolding, stages, with ladders, floor signs and canopies below. Not: things fixed in place (→ infra, building, buildpart).",
+   "count": 77
+  },
+  {
+   "id": "portable-canopy",
+   "name": "Canopy",
+   "type": "kind",
+   "description": "Sheltered pitch under cloth or board: stall, market stand, awning, tent.",
+   "count": 38,
+   "color": "#d8a05a"
+  },
+  {
+   "id": "portable-canopy-stall",
+   "name": "Stall",
+   "type": "kind",
+   "description": "One or more trading pitches: a counter, an awning or a stall on posts.",
+   "count": 9
+  },
+  {
+   "id": "portable-canopy-gazebo",
+   "name": "Gazebo",
+   "type": "kind",
+   "description": "Open-sided roofed shelter: gazebo, event tent, party tent, pavilion.",
+   "count": 7
+  },
+  {
+   "id": "portable-canopy-tent",
+   "name": "Tent",
+   "type": "kind",
+   "description": "Tent: a closed shelter of cloth on poles.",
+   "count": 19
+  },
+  {
+   "id": "portable-canopy-tent-camping",
+   "name": "Camping",
+   "type": "kind",
+   "description": "Tent pitched to sleep in.",
+   "count": 13
+  },
+  {
+   "id": "portable-ladder",
+   "name": "Ladder",
+   "type": "kind",
+   "description": "ladder",
+   "count": 27
+  },
+  {
+   "id": "portable-ladder-steel",
+   "name": "Steel ladder",
+   "type": "kind",
+   "description": "Ladder of steel tube or section: pool ladder, stepladder, steel rung ladder.",
+   "count": 7
+  },
+  {
+   "id": "portable-floorsign",
+   "name": "Floor sign",
+   "type": "kind",
+   "description": "Freestanding sign on the floor: wet floor sign, caution sign, A-frame board.",
+   "count": 5
+  },
+  {
    "id": "pirate",
    "name": "Pirate",
    "type": "theme",
@@ -32750,9 +32750,6 @@
     "infra-marker-sign",
     "infra-marker-lettering",
     "infra-publicutility-turbine",
-    "sweep-portable-ladder",
-    "sweep-portable-ladder-steel",
-    "sweep-portable-floorsign",
     "food-baked-bread",
     "device-householdappliance-stove",
     "device-instrument-musical",
@@ -32794,7 +32791,10 @@
     "writing-tools",
     "writing-written-book-closed",
     "writing-board",
-    "writing-office"
+    "writing-office",
+    "portable-ladder",
+    "portable-ladder-steel",
+    "portable-floorsign"
    ]
   },
   {
@@ -32814,9 +32814,6 @@
     "infra-route-road",
     "infra-route-bridge-section",
     "infra-route-bridge-long",
-    "sweep-portable-ladder",
-    "sweep-portable-ladder-steel",
-    "sweep-portable-floorsign",
     "vehicle-water-ship",
     "vehicle-land-cart",
     "vehicle-land-wagon",
@@ -32861,7 +32858,10 @@
     "vessel-pot",
     "vessel-pot-planter",
     "vessel-pack-food",
-    "writing-board"
+    "writing-board",
+    "portable-ladder",
+    "portable-ladder-steel",
+    "portable-floorsign"
    ]
   },
   {
@@ -33357,6 +33357,14 @@
   "lighting-table",
   "lighting-torch",
   "lighting-wall",
+  "portable-canopy",
+  "portable-canopy-gazebo",
+  "portable-canopy-stall",
+  "portable-canopy-tent",
+  "portable-canopy-tent-camping",
+  "portable-floorsign",
+  "portable-ladder",
+  "portable-ladder-steel",
   "resource-consumable",
   "resource-consumable-care",
   "resource-currency",
@@ -33419,14 +33427,6 @@
   "storage-can-water",
   "storage-cylinder",
   "storage-trough",
-  "sweep-portable-canopy",
-  "sweep-portable-canopy-gazebo",
-  "sweep-portable-canopy-stall",
-  "sweep-portable-canopy-tent",
-  "sweep-portable-canopy-tent-camping",
-  "sweep-portable-floorsign",
-  "sweep-portable-ladder",
-  "sweep-portable-ladder-steel",
   "sweep-shopfitting",
   "sweep-weaponrack",
   "sym",
@@ -35947,6 +35947,59 @@
    "longest.min": 0.05,
    "longest.max": 30
   },
+  "portable": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 30
+  },
+  "portable-canopy": {
+   "high.max": 8,
+   "longest.min": 0.8,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "portable-canopy-gazebo": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 3,
+   "tpu.max": 5000
+  },
+  "portable-canopy-stall": {
+   "high.max": 8,
+   "longest.min": 0.7,
+   "longest.max": 1.4,
+   "tpu.max": 5000
+  },
+  "portable-canopy-tent": {
+   "high.max": 8,
+   "longest.min": 1.6,
+   "longest.max": 2.5,
+   "tpu.max": 5000
+  },
+  "portable-canopy-tent-camping": {
+   "high.max": 8,
+   "longest.min": 0.8,
+   "longest.max": 1.8,
+   "tpu.max": 5000
+  },
+  "portable-floorsign": {
+   "high.max": 8,
+   "longest.min": 0.3,
+   "longest.max": 0.9,
+   "tpu.max": 5000
+  },
+  "portable-ladder": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 1.4,
+   "tpu.max": 5000
+  },
+  "portable-ladder-steel": {
+   "high.max": 8,
+   "longest.min": 0.7,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
   "resource-consumable": {
    "high.max": 8,
    "longest.min": 0.05,
@@ -36463,59 +36516,6 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30
-  },
-  "sweep-portable": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 30
-  },
-  "sweep-portable-canopy": {
-   "high.max": 8,
-   "longest.min": 0.8,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "sweep-portable-canopy-gazebo": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 3,
-   "tpu.max": 5000
-  },
-  "sweep-portable-canopy-stall": {
-   "high.max": 8,
-   "longest.min": 0.7,
-   "longest.max": 1.4,
-   "tpu.max": 5000
-  },
-  "sweep-portable-canopy-tent": {
-   "high.max": 8,
-   "longest.min": 1.6,
-   "longest.max": 2.5,
-   "tpu.max": 5000
-  },
-  "sweep-portable-canopy-tent-camping": {
-   "high.max": 8,
-   "longest.min": 0.8,
-   "longest.max": 1.8,
-   "tpu.max": 5000
-  },
-  "sweep-portable-floorsign": {
-   "high.max": 8,
-   "longest.min": 0.3,
-   "longest.max": 0.9,
-   "tpu.max": 5000
-  },
-  "sweep-portable-ladder": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 1.4,
-   "tpu.max": 5000
-  },
-  "sweep-portable-ladder-steel": {
-   "high.max": 8,
-   "longest.min": 0.7,
-   "longest.max": 1.2,
-   "tpu.max": 5000
   },
   "sweep-shopfitting": {
    "high.max": 8,
@@ -37238,42 +37238,6 @@
    "high.max": 8,
    "longest.min": 4,
    "longest.max": 17.5,
-   "tpu.max": 5000
-  },
-  "sweep-portable-ladder scale-small": {
-   "high.max": 8,
-   "longest.min": 0.7,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "sweep-portable-ladder scale-big": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 3,
-   "tpu.max": 5000
-  },
-  "sweep-portable-ladder-steel scale-small": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.7,
-   "tpu.max": 5000
-  },
-  "sweep-portable-ladder-steel scale-big": {
-   "high.max": 8,
-   "longest.min": 0.9,
-   "longest.max": 3,
-   "tpu.max": 5000
-  },
-  "sweep-portable-floorsign scale-small": {
-   "high.max": 8,
-   "longest.min": 0.12,
-   "longest.max": 0.36,
-   "tpu.max": 5000
-  },
-  "sweep-portable-floorsign scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 1.8,
    "tpu.max": 5000
   },
   "vehicle-water-ship scale-big": {
@@ -38231,6 +38195,42 @@
    "longest.min": 0.025,
    "longest.max": 0.225,
    "tpu.max": 10000
+  },
+  "portable-ladder scale-small": {
+   "high.max": 8,
+   "longest.min": 0.7,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "portable-ladder scale-big": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 3,
+   "tpu.max": 5000
+  },
+  "portable-ladder-steel scale-small": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.7,
+   "tpu.max": 5000
+  },
+  "portable-ladder-steel scale-big": {
+   "high.max": 8,
+   "longest.min": 0.9,
+   "longest.max": 3,
+   "tpu.max": 5000
+  },
+  "portable-floorsign scale-small": {
+   "high.max": 8,
+   "longest.min": 0.12,
+   "longest.max": 0.36,
+   "tpu.max": 5000
+  },
+  "portable-floorsign scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.8,
+   "tpu.max": 5000
   }
  },
  "models": [
@@ -38976,7 +38976,7 @@
    "collection": "3dm",
    "name": "patio-table",
    "hash": "0f239ec9c1",
-   "kind": "sweep-portable-canopy",
+   "kind": "portable-canopy",
    "size": "m",
    "wdh": [
     0.844,
@@ -39029,7 +39029,7 @@
    "collection": "3dm",
    "name": "portable-toilet",
    "hash": "c647395341",
-   "kind": "sweep-portable",
+   "kind": "portable",
    "size": "m",
    "wdh": [
     0.528,
@@ -41507,7 +41507,7 @@
    "collection": "3dm",
    "name": "wet-floor-sign",
    "hash": "ac777ee498",
-   "kind": "sweep-portable-floorsign",
+   "kind": "portable-floorsign",
    "size": "s",
    "wdh": [
     0.187,
@@ -41831,7 +41831,7 @@
    "collection": "3dm",
    "name": "market-stall",
    "hash": "c04b52c638",
-   "kind": "sweep-portable-canopy-stall",
+   "kind": "portable-canopy-stall",
    "size": "m",
    "wdh": [
     0.885,
@@ -51141,7 +51141,14 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.55
+   "thickRel": 0.47,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.47 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "bedroom",
@@ -62214,7 +62221,7 @@
    "collection": "emace",
    "name": "ladder",
    "hash": "2fff7634dc",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.39,
@@ -87542,7 +87549,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-camp-lean-to",
    "hash": "ec1eccb8dd",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "m",
    "wdh": [
     0.814,
@@ -91883,7 +91890,7 @@
    "collection": "fs-modular",
    "name": "ladder-a",
    "hash": "f439052e87",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "l",
    "wdh": [
     0.555,
@@ -99717,7 +99724,7 @@
    "kit": "household",
    "name": "stepladder",
    "hash": "2f636dcea4",
-   "kind": "sweep-portable-ladder-steel",
+   "kind": "portable-ladder-steel",
    "size": "m",
    "wdh": [
     0.581,
@@ -100478,7 +100485,7 @@
    "collection": "ipoly",
    "name": "concert-stage",
    "hash": "399e6fab2b",
-   "kind": "sweep-portable",
+   "kind": "portable",
    "size": "l",
    "wdh": [
     2.948,
@@ -136373,7 +136380,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 1.01
+   "thickRel": 0.87
   },
   {
    "kit": "kay-dun-2",
@@ -159422,7 +159429,7 @@
    "collection": "kay-strategy",
    "name": "ladder",
    "hash": "936d4bd63e",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.456,
@@ -160449,7 +160456,7 @@
    "collection": "kay-strategy",
    "name": "tent",
    "hash": "e181e1c9b2",
-   "kind": "sweep-portable-canopy-gazebo",
+   "kind": "portable-canopy-gazebo",
    "size": "m",
    "wdh": [
     0.93,
@@ -161532,7 +161539,7 @@
     "kay",
     "wood-dark"
    ],
-   "thickRel": 1
+   "thickRel": 0.85
   },
   {
    "kit": "kay-hexagon",
@@ -164052,7 +164059,7 @@
    "collection": "kay-play",
    "name": "barrier-ladder",
    "hash": "6c0d67e942",
-   "kind": "sweep-portable-ladder-steel",
+   "kind": "portable-ladder-steel",
    "size": "m",
    "wdh": [
     0.252,
@@ -164231,7 +164238,7 @@
    "collection": "kay-play",
    "name": "barrier-strut",
    "hash": "d6feb02ca4",
-   "kind": "sweep-portable",
+   "kind": "portable",
    "size": "m",
    "wdh": [
     0.29,
@@ -166163,7 +166170,7 @@
    "kit": "kay-mixed",
    "name": "circus-tent",
    "hash": "a7c8ac0f02",
-   "kind": "sweep-portable-canopy-tent",
+   "kind": "portable-canopy-tent",
    "size": "l",
    "wdh": [
     2.086,
@@ -171116,7 +171123,7 @@
    "collection": "kay-play",
    "name": "sign-caution",
    "hash": "639b2fcab5",
-   "kind": "sweep-portable-floorsign",
+   "kind": "portable-floorsign",
    "size": "s",
    "wdh": [
     0.23,
@@ -188101,7 +188108,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.11
+   "thickRel": 0.95
   },
   {
    "kit": "ken-arena",
@@ -193703,7 +193710,7 @@
    "kit": "ken-cave",
    "name": "ladder",
    "hash": "5ef86e62a4",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.288,
@@ -195461,7 +195468,7 @@
    "collection": "ken-city",
    "name": "parasol-table-a",
    "hash": "c93ba5258a",
-   "kind": "sweep-portable-canopy",
+   "kind": "portable-canopy",
    "size": "m",
    "wdh": [
     0.813,
@@ -195512,7 +195519,7 @@
    "collection": "ken-city",
    "name": "parasol-table-b",
    "hash": "db4563553c",
-   "kind": "sweep-portable-canopy",
+   "kind": "portable-canopy",
    "size": "m",
    "wdh": [
     0.813,
@@ -207507,7 +207514,7 @@
    "collection": "ken-mini",
    "name": "ladder",
    "hash": "e2b3733e56",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.604,
@@ -207770,7 +207777,7 @@
    "collection": "ken-mini",
    "name": "tent",
    "hash": "9420d864e6",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "l",
    "wdh": [
     1.511,
@@ -227634,7 +227641,7 @@
    "kit": "ken-nature",
    "name": "tent-large-closed",
    "hash": "c835cbdd97",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "m",
    "wdh": [
     1.05,
@@ -227685,7 +227692,7 @@
    "kit": "ken-nature",
    "name": "tent-large-open",
    "hash": "c20d456778",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "m",
    "wdh": [
     1.05,
@@ -227751,7 +227758,7 @@
    "kit": "ken-nature",
    "name": "tent-small-closed",
    "hash": "461b3b7338",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "m",
    "wdh": [
     0.691,
@@ -227802,7 +227809,7 @@
    "kit": "ken-nature",
    "name": "tent-small-open",
    "hash": "8f78fa2b71",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "m",
    "wdh": [
     0.701,
@@ -232261,7 +232268,7 @@
    "collection": "ken-mini",
    "name": "ladder-broken",
    "hash": "c6b5d067a8",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.598,
@@ -232308,7 +232315,7 @@
    "collection": "ken-mini",
    "name": "ladder-long",
    "hash": "1e4814accf",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "l",
    "wdh": [
     0.598,
@@ -232353,7 +232360,7 @@
    "collection": "ken-mini",
    "name": "ladder",
    "hash": "2f43724e84",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.598,
@@ -233410,7 +233417,7 @@
    "collection": "ken-mini",
    "name": "ladder-top",
    "hash": "2ddd49654a",
-   "kind": "sweep-portable-ladder-steel",
+   "kind": "portable-ladder-steel",
    "size": "m",
    "wdh": [
     0.502,
@@ -233452,7 +233459,7 @@
    "collection": "ken-mini",
    "name": "ladder",
    "hash": "09ff6e5454",
-   "kind": "sweep-portable-ladder-steel",
+   "kind": "portable-ladder-steel",
    "size": "m",
    "wdh": [
     0.552,
@@ -237567,7 +237574,7 @@
    "kit": "ken-racing",
    "name": "tent-closed-long",
    "hash": "110ec99970",
-   "kind": "sweep-portable-canopy-gazebo",
+   "kind": "portable-canopy-gazebo",
    "size": "l",
    "wdh": [
     2.952,
@@ -237617,7 +237624,7 @@
    "kit": "ken-racing",
    "name": "tent-closed",
    "hash": "3226e8fda1",
-   "kind": "sweep-portable-canopy-gazebo",
+   "kind": "portable-canopy-gazebo",
    "size": "m",
    "wdh": [
     1.476,
@@ -237667,7 +237674,7 @@
    "kit": "ken-racing",
    "name": "tent-long",
    "hash": "a6d3b5e253",
-   "kind": "sweep-portable-canopy-gazebo",
+   "kind": "portable-canopy-gazebo",
    "size": "l",
    "wdh": [
     2.952,
@@ -237710,7 +237717,7 @@
    "kit": "ken-racing",
    "name": "tent-roof-double",
    "hash": "3a1314ce1e",
-   "kind": "sweep-portable-canopy-gazebo",
+   "kind": "portable-canopy-gazebo",
    "size": "l",
    "wdh": [
     1.657,
@@ -237761,7 +237768,7 @@
    "kit": "ken-racing",
    "name": "tent-roof",
    "hash": "fcb12b781a",
-   "kind": "sweep-portable-canopy-gazebo",
+   "kind": "portable-canopy-gazebo",
    "size": "m",
    "wdh": [
     0.827,
@@ -237821,7 +237828,7 @@
    "kit": "ken-racing",
    "name": "tent",
    "hash": "446f9faf86",
-   "kind": "sweep-portable-canopy-gazebo",
+   "kind": "portable-canopy-gazebo",
    "size": "m",
    "wdh": [
     1.476,
@@ -254005,7 +254012,7 @@
    "kit": "ken-survival",
    "name": "tent-canvas-half",
    "hash": "eb30bdb179",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "m",
    "wdh": [
     0.903,
@@ -254061,7 +254068,7 @@
    "kit": "ken-survival",
    "name": "tent-canvas",
    "hash": "055977bcb0",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "m",
    "wdh": [
     0.906,
@@ -254117,7 +254124,7 @@
    "kit": "ken-survival",
    "name": "tent",
    "hash": "c47cb8f384",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "m",
    "wdh": [
     0.9,
@@ -257771,7 +257778,7 @@
    "collection": "ken-village",
    "name": "stall-red",
    "hash": "ad1fd3eb1b",
-   "kind": "sweep-portable-canopy-stall",
+   "kind": "portable-canopy-stall",
    "size": "m",
    "wdh": [
     0.901,
@@ -270556,7 +270563,7 @@
    "kit": "lpa-construction",
    "name": "ladder-a",
    "hash": "c0ec3ef0d6",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.258,
@@ -270668,7 +270675,7 @@
    "kit": "lpa-construction",
    "name": "ladder-c",
    "hash": "8986b5ac91",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.264,
@@ -271149,7 +271156,7 @@
    "kit": "lpa-construction",
    "name": "portable-toilet-a",
    "hash": "d72af09585",
-   "kind": "sweep-portable",
+   "kind": "portable",
    "size": "m",
    "wdh": [
     0.56,
@@ -271194,7 +271201,7 @@
    "kit": "lpa-construction",
    "name": "portable-toilet-b",
    "hash": "8dd544a257",
-   "kind": "sweep-portable",
+   "kind": "portable",
    "size": "m",
    "wdh": [
     0.726,
@@ -271371,7 +271378,7 @@
    "kit": "lpa-construction",
    "name": "scaffolding-a",
    "hash": "550f3a4fbc",
-   "kind": "sweep-portable",
+   "kind": "portable",
    "size": "l",
    "wdh": [
     1.5,
@@ -271416,7 +271423,7 @@
    "kit": "lpa-construction",
    "name": "scaffolding-b",
    "hash": "c73ab9b0be",
-   "kind": "sweep-portable",
+   "kind": "portable",
    "size": "l",
    "wdh": [
     1.5,
@@ -272182,7 +272189,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.72
   },
   {
    "kit": "lpa-construction",
@@ -272611,7 +272618,7 @@
    "kit": "lpa-desert",
    "name": "ladder-a",
    "hash": "3b80761e00",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.353,
@@ -272663,7 +272670,7 @@
    "kit": "lpa-desert",
    "name": "ladder-b",
    "hash": "db66e64d65",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.302,
@@ -275590,7 +275597,7 @@
    "kit": "lpa-home",
    "name": "ladder",
    "hash": "02ac5ab6ba",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.402,
@@ -284281,7 +284288,7 @@
    "kit": "lpa-west",
    "name": "ladder",
    "hash": "7eeea2738b",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.311,
@@ -313394,7 +313401,7 @@
    "kit": "m3-base",
    "name": "pool-ladder-01",
    "hash": "6d001c17fc",
-   "kind": "sweep-portable-ladder-steel",
+   "kind": "portable-ladder-steel",
    "size": "m",
    "wdh": [
     0.289,
@@ -313442,7 +313449,7 @@
    "kit": "m3-base",
    "name": "pool-ladder-02",
    "hash": "fccec44cf7",
-   "kind": "sweep-portable-ladder-steel",
+   "kind": "portable-ladder-steel",
    "size": "m",
    "wdh": [
     0.3,
@@ -317338,7 +317345,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 0.7,
+   "thickRel": 0.6,
    "lint": [
     {
      "level": "warning",
@@ -320498,7 +320505,7 @@
    "kit": "m3-base",
    "name": "steel-ladder",
    "hash": "a401173b38",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.293,
@@ -324736,7 +324743,7 @@
    "kit": "m3-base",
    "name": "wet-floor-sign",
    "hash": "28b271f0cb",
-   "kind": "sweep-portable-floorsign",
+   "kind": "portable-floorsign",
    "size": "m",
    "wdh": [
     0.32,
@@ -326165,7 +326172,7 @@
    "kit": "m3-base",
    "name": "wooden-ladder",
    "hash": "ba9fcebb79",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.357,
@@ -332878,7 +332885,7 @@
    "kit": "natuur",
    "name": "lean-to-1",
    "hash": "b7c012da07",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "m",
    "wdh": [
     0.93,
@@ -332923,7 +332930,7 @@
    "kit": "natuur",
    "name": "lean-to-2",
    "hash": "db82211642",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "l",
    "wdh": [
     1.648,
@@ -340429,7 +340436,7 @@
    "kit": "props",
    "name": "stairs-a",
    "hash": "58926533e5",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "l",
    "wdh": [
     0.527,
@@ -363966,7 +363973,7 @@
    "collection": "quat-medieval",
    "name": "market-stand-2",
    "hash": "37602816dc",
-   "kind": "sweep-portable-canopy-stall",
+   "kind": "portable-canopy-stall",
    "size": "m",
    "wdh": [
     1.054,
@@ -364014,7 +364021,7 @@
    "collection": "quat-medieval",
    "name": "market-stand",
    "hash": "2e756a87fc",
-   "kind": "sweep-portable-canopy-stall",
+   "kind": "portable-canopy-stall",
    "size": "m",
    "wdh": [
     1.301,
@@ -376796,7 +376803,7 @@
    "kit": "quat-props",
    "name": "stall",
    "hash": "35d476cdab",
-   "kind": "sweep-portable-canopy-stall",
+   "kind": "portable-canopy-stall",
    "size": "m",
    "wdh": [
     0.793,
@@ -377429,7 +377436,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.56
   },
   {
    "kit": "quat-props",
@@ -388216,7 +388223,7 @@
    "kit": "quat-shoot",
    "name": "sign-floor",
    "hash": "d52ffda318",
-   "kind": "sweep-portable-floorsign",
+   "kind": "portable-floorsign",
    "size": "s",
    "wdh": [
     0.207,
@@ -393790,7 +393797,7 @@
    "kit": "quat-survival",
    "name": "tent",
    "hash": "2c5c155bf2",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "m",
    "wdh": [
     0.85,
@@ -406105,7 +406112,7 @@
    "kit": "rgp-asia",
    "name": "ladder",
    "hash": "dd12434193",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "l",
    "wdh": [
     0.408,
@@ -413168,7 +413175,7 @@
    "collection": "rgp",
    "name": "ladder-long",
    "hash": "6628087769",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "l",
    "wdh": [
     0.554,
@@ -417036,7 +417043,7 @@
    "collection": "rgp",
    "name": "stall-cloth",
    "hash": "e46c02174b",
-   "kind": "sweep-portable-canopy-stall",
+   "kind": "portable-canopy-stall",
    "size": "m",
    "wdh": [
     1.176,
@@ -417084,7 +417091,7 @@
    "collection": "rgp",
    "name": "stall",
    "hash": "7ded4ff783",
-   "kind": "sweep-portable-canopy-stall",
+   "kind": "portable-canopy-stall",
    "size": "m",
    "wdh": [
     1.018,
@@ -417449,7 +417456,7 @@
    "collection": "rgp",
    "name": "tent",
    "hash": "522bdd6cc5",
-   "kind": "sweep-portable-canopy-tent-camping",
+   "kind": "portable-canopy-tent-camping",
    "size": "l",
    "wdh": [
     1.129,
@@ -421688,7 +421695,7 @@
    "kit": "rgs-proto",
    "name": "ladder",
    "hash": "5559062c35",
-   "kind": "sweep-portable-ladder",
+   "kind": "portable-ladder",
    "size": "m",
    "wdh": [
     0.6,
@@ -428066,7 +428073,7 @@
    "collection": "sq-props",
    "name": "hazard-sign",
    "hash": "a22238963a",
-   "kind": "sweep-portable-floorsign",
+   "kind": "portable-floorsign",
    "size": "s",
    "wdh": [
     0.232,
@@ -429425,7 +429432,7 @@
    "collection": "sq-props",
    "name": "pool-ladder",
    "hash": "14bdc509d2",
-   "kind": "sweep-portable-ladder-steel",
+   "kind": "portable-ladder-steel",
    "size": "m",
    "wdh": [
     0.379,
@@ -452112,7 +452119,7 @@
     "sailing",
     "textile-rope"
    ],
-   "thickRel": 0.84,
+   "thickRel": 0.72,
    "lint": [
     {
      "level": "warning",
@@ -456866,7 +456873,7 @@
    "kit": "taalei-kit",
    "name": "tipi-a",
    "hash": "0ebdacf642",
-   "kind": "sweep-portable-canopy-tent",
+   "kind": "portable-canopy-tent",
    "size": "l",
    "wdh": [
     1.704,
@@ -456934,7 +456941,7 @@
    "kit": "taalei-kit",
    "name": "tipi-b",
    "hash": "243fce7bdd",
-   "kind": "sweep-portable-canopy-tent",
+   "kind": "portable-canopy-tent",
    "size": "l",
    "wdh": [
     1.417,
@@ -456999,7 +457006,7 @@
    "kit": "taalei-kit",
    "name": "tipi-c",
    "hash": "da6b1edcbf",
-   "kind": "sweep-portable-canopy-tent",
+   "kind": "portable-canopy-tent",
    "size": "l",
    "wdh": [
     1.78,
@@ -457064,7 +457071,7 @@
    "kit": "taalei-kit",
    "name": "tipi-d",
    "hash": "3e852e0643",
-   "kind": "sweep-portable-canopy-tent",
+   "kind": "portable-canopy-tent",
    "size": "l",
    "wdh": [
     1.407,
@@ -457134,7 +457141,7 @@
    "kit": "taalei-kit",
    "name": "tipi-e",
    "hash": "7793721ca7",
-   "kind": "sweep-portable-canopy-tent",
+   "kind": "portable-canopy-tent",
    "size": "l",
    "wdh": [
     1.659,
@@ -475782,7 +475789,7 @@
    "collection": "wizp-western",
    "name": "market-stall-green",
    "hash": "86fef7b54a",
-   "kind": "sweep-portable-canopy-stall",
+   "kind": "portable-canopy-stall",
    "size": "m",
    "wdh": [
     1.078,
@@ -475829,7 +475836,7 @@
    "collection": "wizp-western",
    "name": "market-stall-red",
    "hash": "0eedb48ffd",
-   "kind": "sweep-portable-canopy-stall",
+   "kind": "portable-canopy-stall",
    "size": "m",
    "wdh": [
     1.078,
