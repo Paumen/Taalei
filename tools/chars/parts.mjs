@@ -237,9 +237,10 @@ for (const [style, path] of CHARACTERS) {
     for (const [slot, tris] of Object.entries(groups)) (bySlot[slot] ??= []).push(subsetSoup(soup, tris.sort((a, b) => a - b)));
   }
   for (const [slot, list] of Object.entries(bySlot)) {
-    let soup = mergeSoups(list);
-    placed += soup.pos.length / 9;
-    if (slot === 'face') soup = capHoles(soup);
+    const open = mergeSoups(list);
+    let soup = open;
+    placed += open.pos.length / 9;
+    if (slot === 'face') soup = capHoles(open);
     const shapeKey = `${slot}:${geoHash(soup)}`;
     const key = `${slot}:${fullHash(soup)}`;
     if (parts.has(key)) { parts.get(key).users.push(user); continue; }
@@ -248,7 +249,7 @@ for (const [style, path] of CHARACTERS) {
     const id = NAMES[`${slot}-${user}`];
     if (!id) throw new Error(`no name for ${slot}-${user} in tools/chars/names.json`);
     writeSkinnedPart(join(OUT, `${id}.glb`), glb, soup, id, { taalei: { part: slot, from: path } });
-    built.set(id, { glb, soup });
+    built.set(id, { glb, soup, open });
     const entry = { id, slot, style, from: path, users: [user], tris: soup.pos.length / 9, colours: colours(soup) };
     if (shapes.has(shapeKey)) entry.recolourOf = shapes.get(shapeKey);
     else shapes.set(shapeKey, id);
@@ -315,7 +316,7 @@ const eyesOf = (face) => {
   const eyes = user && [...parts.values()].find((p) => p.slot === 'eyes' && p.users.includes(user));
   return built.get(eyes ? eyes.id : PLAIN_PRESET.eyes).soup;
 };
-const faces = new Map([...built].filter(([id]) => id.startsWith('face-')).map(([id, f]) => [id, { ...f, eyes: eyesOf(id) }]));
+const faces = new Map([...built].filter(([id]) => id.startsWith('face-')).map(([id, f]) => [id, { ...f, soup: f.open, eyes: eyesOf(id) }]));
 {
   const eyes = built.get('eyes-oval');
   const src = join(ROOT, 'tools/chars/src/eye-traced.glb');
