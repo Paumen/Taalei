@@ -1209,5 +1209,10 @@ window.KENNEY_KITS = [
   "slug": "quat-enemies",
   "url": "https://quaternius.com/",
   "note": "Quaternius; Enemies Pack and Animated Enemies; source zips carry no licence file."
+ },
+ {
+  "slug": "quat-monsters",
+  "url": "https://quaternius.com/",
+  "note": "Quaternius; Ultimate Monsters Bundle; source zip carries no licence file."
  }
 ]
