@@ -235,15 +235,22 @@ function rings(tris, A, c, size) {
 
 function lathe(tris, o) {
   const f = frame(tris), n = o.segs ?? 16;
-  let best = null;
+  const cands = [];
   for (const A of f.axes) {
     const R = rings(tris, A, f.centre, f.size);
     if (!R) continue;
     const counts = R.list.filter((g) => g[0].r > R.tol).map((g) => g.length).sort((a, b) => a - b);
-    const segs = counts[counts.length >> 1] ?? 0;
-    if (!best || segs > best.segs) best = { A, R, segs };
+    cands.push({ A, R, segs: counts[counts.length >> 1] ?? 0 });
   }
-  if (!best || best.segs <= n) return null;
+  for (const c of cands.sort((a, b) => b.segs - a.segs)) {
+    if (c.segs <= n) break;
+    const r = latheOn(tris, f, n, c);
+    if (r) return r;
+  }
+  return null;
+}
+
+function latheOn(tris, f, n, best) {
   const { A, R } = best, tol = R.tol, C0 = R.c;
   const ringOf = new Map(); R.list.forEach((g, k) => g.forEach((p) => ringOf.set(p.pid, k)));
   const flatCap = new Set(), bandTris = new Map();
