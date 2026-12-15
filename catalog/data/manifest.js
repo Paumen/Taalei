@@ -1232,5 +1232,17 @@ window.KENNEY_KITS = [
   "url": "https://polyy.ai",
   "licenseLabel": "CC0 1.0",
   "note": "Polyy.AI 3D Zombies Pack; rigged, with idle, shamble, drag, reach and attack clips."
+ },
+ {
+  "slug": "loaf-furniture",
+  "url": "https://loafbrr.itch.io/",
+  "licenseLabel": "CC0 1.0",
+  "note": "Furnitures by loafbrr; the pack README states CC0."
+ },
+ {
+  "slug": "cabin",
+  "url": null,
+  "licenseLabel": "CC0 1.0",
+  "note": "Cabin models from the pack Vegetation; author and source unknown, licence CC0 as stated by the PO."
  }
 ]

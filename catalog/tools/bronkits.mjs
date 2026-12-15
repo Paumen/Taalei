@@ -241,7 +241,7 @@ export const BRONKITS = [
   { map: 'Bones_Asset_loafbrr', naam: 'Bones 3D Asset', kit: 'loaf-bones', formaat: 'fbx' },
   { map: 'Base_Meshes_M3-org', naam: 'Base Meshes', kit: 'm3-base', source: 'm3', formaat: 'glb', alleMappen: true },
   { map: 'TheBaseMesh_Kitbash', naam: 'The Base Mesh Kitbash', kit: 'm3-base', source: 'm3', formaat: 'glb' },
-  { map: 'Furnitures_loafbrr', naam: 'Furnitures (loafbrr)', kit: null, formaat: 'gltf', splitsPerMesh: 'wortel' },
+  { map: 'Furnitures_loafbrr', naam: 'Furnitures (loafbrr)', kit: 'loaf-furniture', formaat: 'gltf', splitsPerMesh: 'wortel' },
   { map: 'Coffin_and_Flowers_loafbrr', naam: 'Coffin and Flowers', kit: 'loaf-coffins', formaat: 'glb', splitsPerMesh: true },
   { map: 'Lowbudget_Game_Assets_britdawgmasterfunk', naam: 'Lowbudget Game Assets', kit: 'lowbudget', formaat: 'glb', splitsPerMesh: true },
   { map: 'Stylized_Vases_And_Pots', naam: 'Stylized Vases And Pots', kit: 'vases-pots', formaat: 'obj', alleMappen: true },
@@ -261,7 +261,7 @@ export const BRONKITS = [
   { map: 'Low_Poly_Bedroom_Kyle_Fuji', naam: 'Low Poly Bedroom Asset Pack', kit: 'bedroom', formaat: 'fbx', alleMappen: true, schaalPerFormaat: { fbx: 0.01 } },
   { map: 'Cozy_Cafe_Furniture_Oceanic', naam: 'Low-Poly Cozy Cafe Furniture (Free)', kit: 'cafe', formaat: 'fbx', schaalPerFormaat: { fbx: 0.01 } },
   { map: 'Modular_Prototyping_Rgsdev', naam: 'Free 3D Modular Game Assets For Prototyping', kit: 'rgs-proto', formaat: 'fbx', alleMappen: true, schaalPerFormaat: { fbx: 0.01 } },
-  { map: 'Vegetation', naam: 'Vegetation', kit: null, formaat: 'fbx', splitsPerMesh: true },
+  { map: 'Vegetation', naam: 'Vegetation', kit: 'cabin', formaat: 'fbx', splitsPerMesh: true },
   { map: 'Zombies_Polyy', naam: '3D Zombies Pack (Polyy)', kit: 'zombies', formaat: 'glb' },
   { map: 'Mythical_Creatures_Stuffin3D', naam: 'Mythical Creatures (Stuffin3D)', kit: 'mythical', formaat: 'glb' },
 ];
