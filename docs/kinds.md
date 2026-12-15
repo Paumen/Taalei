@@ -48,7 +48,7 @@ A model enters a top-level kind, or any kind under it, only if it passes that ki
 | `T19` | `vehicle` | It is a vehicle. |
 | `T20` | `infra` | It is fixed physical infrastructure. |
 | `T21` | `handheldtool`, `weapon-handheldweapon` | It has a grip. |
-| `T22` | `handheldtool`, `weapon-handheldweapon` | It is at least twice as long as a Taalei character. |
+| `T22` | `handheldtool`, `weapon-handheldweapon` | It is at least twice as long as a Taalei character's hand. |
 | `T23` | `buildpart` | It is fixed. |
 | `T24` | `householdfurnishing` | It is a household item. |
 | `T25` | `householdfurnishing` | In the real world, most things of its kind are in a house. |
