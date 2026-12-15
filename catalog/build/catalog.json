@@ -38639,14 +38639,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.91,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0159 wants min 0.026"
-    }
-   ]
+   "thickRel": 2.91
   },
   {
    "kit": "3dm-city",
@@ -38892,14 +38885,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.64,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.025 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.64
   },
   {
    "kit": "3dm-city-2",
@@ -38990,14 +38976,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 0.96,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.014 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.96
   },
   {
    "kit": "3dm-city-2",
@@ -39148,14 +39127,9 @@
    "thickRel": 0.93,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.012 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0098 wants min 0.026"
+     "text": "G27 minWall 0.0098 wants min 0.012"
     }
    ]
   },
@@ -39705,7 +39679,7 @@
    "kit": "3dm-guns",
    "collection": "3dm",
    "name": "ak-47",
-   "hash": "0c508955d4",
+   "hash": "3eac585713",
    "kind": "weapon-handheldweapon-ranged-firearm-rifle",
    "size": "s",
    "wdh": [
@@ -39724,10 +39698,10 @@
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0139,
-   "minWall": 0.0008,
-   "thick": 0.139,
+   "minWall": 0.0054,
+   "thick": 0.1389,
    "avgTri": 0.00004,
-   "anglePct": 62,
+   "anglePct": 58,
    "pieces": 18,
    "vpt": 1.08,
    "cells": [
@@ -39750,7 +39724,8 @@
      "share": 0.0039,
      "view": "180/50",
      "causes": {
-      "open": 1
+      "open": 0.92,
+      "inverted": 0.08
      }
     }
    ],
@@ -39769,12 +39744,7 @@
     {
      "level": "warning",
      "check": "backface",
-     "text": "0.4% of view 180/50 over 0.2%: open 100.0%"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0008 wants min 0.005"
+     "text": "0.4% of view 180/50 over 0.2%: open 92.0%, inverted 8.0%"
     }
    ]
   },
@@ -39872,7 +39842,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0055 wants min 0.026"
+     "text": "G27 minWall 0.0055 wants min 0.012"
     }
    ]
   },
@@ -39927,14 +39897,9 @@
      "text": "I01 thickRel 0.37 wants min 0.5"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0139 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0088 wants min 0.026"
+     "text": "G27 minWall 0.0088 wants min 0.012"
     }
    ]
   },
@@ -40086,7 +40051,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
+     "text": "G27 minWall 0.0065 wants min 0.012"
     }
    ]
   },
@@ -40094,13 +40059,13 @@
    "kit": "3dm-guns",
    "collection": "3dm",
    "name": "grease-gun",
-   "hash": "d7f67e2558",
+   "hash": "9a74d58c9c",
    "kind": "weapon-handheldweapon-ranged-firearm-smg",
    "size": "s",
    "wdh": [
     0.049,
     0.37,
-    0.206
+    0.207
    ],
    "tris": 5280,
    "tpu": 15394,
@@ -40112,9 +40077,9 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0049,
-   "minWall": 0.0026,
-   "thick": 0.0887,
+   "minTube": 0.0063,
+   "minWall": 0.0054,
+   "thick": 0.0883,
    "avgTri": 0.00003,
    "anglePct": 36,
    "pieces": 25,
@@ -40138,16 +40103,6 @@
      "level": "error",
      "check": "tpu",
      "text": "tpu 15394 over max 10000 (weapon)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0049 wants min 0.005"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0026 wants min 0.005"
     }
    ]
   },
@@ -40248,7 +40203,7 @@
    "kit": "3dm-guns",
    "collection": "3dm",
    "name": "m4a1",
-   "hash": "e5ab30b72e",
+   "hash": "253c2b0b17",
    "kind": "weapon-handheldweapon-ranged-firearm-rifle",
    "size": "s",
    "wdh": [
@@ -40266,11 +40221,11 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0029,
-   "minWall": 0.0012,
-   "thick": 0.1386,
-   "avgTri": 0.00002,
-   "anglePct": 52,
+   "minTube": 0.0055,
+   "minWall": 0.0051,
+   "thick": 0.1387,
+   "avgTri": 0.00003,
+   "anglePct": 49,
    "pieces": 87,
    "vpt": 1.18,
    "cells": [
@@ -40292,16 +40247,6 @@
      "level": "error",
      "check": "tpu",
      "text": "tpu 19726 over max 10000 (weapon)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0029 wants min 0.005"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0012 wants min 0.005"
     }
    ]
   },
@@ -40393,14 +40338,7 @@
     "special"
    ],
    "specialBand": "1,1",
-   "thickRel": 1.41,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0188 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.41
   },
   {
    "kit": "3dm-guns",
@@ -40449,7 +40387,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0073 wants min 0.026"
+     "text": "G27 minWall 0.0073 wants min 0.012"
     }
    ]
   },
@@ -40457,7 +40395,7 @@
    "kit": "3dm-guns",
    "collection": "3dm",
    "name": "shotgun",
-   "hash": "2aabcf444b",
+   "hash": "7a990981a8",
    "kind": "weapon-handheldweapon-ranged-firearm-shotgun",
    "size": "m",
    "wdh": [
@@ -40475,8 +40413,8 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minTube": 0.011,
-   "minWall": 0.0011,
+   "minTube": 0.0289,
+   "minWall": 0.0056,
    "thick": 0.166,
    "avgTri": 0.00022,
    "anglePct": 68,
@@ -40497,20 +40435,13 @@
     "metal-iron-mid",
     "metal-steel"
    ],
-   "thickRel": 1.02,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0011 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.02
   },
   {
    "kit": "3dm-guns",
    "collection": "3dm",
    "name": "smoke-grenade",
-   "hash": "3e61ec7a1e",
+   "hash": "465e1b9db3",
    "kind": "weapon-explosives",
    "size": "s",
    "wdh": [
@@ -40528,8 +40459,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0063,
-   "minWall": 0.006,
+   "minWall": 0.0062,
    "thick": 0.2739,
    "avgTri": 0.00004,
    "anglePct": 18,
@@ -40553,14 +40483,9 @@
    "thickRel": 1.12,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0063 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.006 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
@@ -40800,7 +40725,7 @@
    "kit": "3dm-industrial",
    "collection": "3dm",
    "name": "gas-bottle",
-   "hash": "cae1ad0389",
+   "hash": "0c3b2ba966",
    "kind": "storage-cylinder",
    "size": "s",
    "wdh": [
@@ -40819,10 +40744,10 @@
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.012,
-   "minWall": 0.0007,
+   "minWall": 0.0055,
    "thick": 0.3029,
    "avgTri": 0.00008,
-   "anglePct": 6,
+   "anglePct": 7,
    "pieces": 8,
    "vpt": 0.93,
    "cells": [
@@ -40839,20 +40764,13 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.1,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0007 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.1
   },
   {
    "kit": "3dm-industrial",
    "collection": "3dm",
    "name": "jerrycan",
-   "hash": "b06e97b6d4",
+   "hash": "69fecdc3b3",
    "kind": "storage-can-gas",
    "size": "s",
    "wdh": [
@@ -40870,7 +40788,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0049,
+   "minWall": 0.0055,
    "thick": 0.2054,
    "avgTri": 0.00012,
    "anglePct": 61,
@@ -40890,9 +40808,9 @@
    "thickRel": 1.07,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0049 wants min 0.005"
+     "text": "G27 minWall 0.0055 wants min 0.026"
     }
    ]
   },
@@ -41015,7 +40933,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0079 wants min 0.026"
+     "text": "G27 minWall 0.0079 wants min 0.012"
     }
    ]
   },
@@ -41070,7 +40988,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
@@ -41757,7 +41675,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.006 wants min 0.026"
+     "text": "G27 minWall 0.006 wants min 0.012"
     }
    ]
   },
@@ -41898,7 +41816,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.006 wants min 0.026"
+     "text": "G27 minWall 0.006 wants min 0.012"
     }
    ]
   },
@@ -43473,7 +43391,7 @@
    "kit": "aq-hallow",
    "collection": "aq",
    "name": "ghost-witch",
-   "hash": "a97a104dd8",
+   "hash": "315a56c8c2",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -43491,10 +43409,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minTube": 0.005,
-   "minWall": 0.0021,
-   "thick": 0.169,
-   "avgTri": 0.00018,
+   "minTube": 0.0122,
+   "minWall": 0.0054,
+   "thick": 0.1689,
+   "avgTri": 0.00019,
    "anglePct": 3,
    "pieces": 33,
    "vpt": 1.33,
@@ -43530,14 +43448,9 @@
      "text": "high 0.893 over max 0.8 (actor-figure-undead)"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minTube 0.005 wants min 0.026"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0021 wants min 0.005"
+     "text": "G27 minWall 0.0054 wants min 0.012"
     }
    ]
   },
@@ -44405,7 +44318,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0078 wants min 0.026"
+     "text": "G27 minWall 0.0078 wants min 0.012"
     }
    ]
   },
@@ -45576,12 +45489,12 @@
    "kit": "aq-mushroom",
    "collection": "aq",
    "name": "inkcap-group-a",
-   "hash": "1a01202d0b",
+   "hash": "8b7c2361cb",
    "kind": "biota-fungi",
    "size": "s",
    "wdh": [
-    0.073,
-    0.065,
+    0.071,
+    0.064,
     0.102
    ],
    "tris": 396,
@@ -45594,10 +45507,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
-   "minWall": 0.0022,
-   "thick": 0.127,
+   "minWall": 0.0057,
+   "thick": 0.1305,
    "avgTri": 0.00004,
-   "anglePct": 3,
+   "anglePct": 2,
    "pieces": 2,
    "vpt": 0.85,
    "cells": [
@@ -45614,20 +45527,13 @@
     "special-food",
     "special-organic"
    ],
-   "variant": "aq-mushroom/inkcap",
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0022 wants min 0.005"
-    }
-   ]
+   "variant": "aq-mushroom/inkcap"
   },
   {
    "kit": "aq-mushroom",
    "collection": "aq",
    "name": "inkcap-group-b",
-   "hash": "e1eec93840",
+   "hash": "98235b80c4",
    "kind": "biota-fungi",
    "size": "s",
    "wdh": [
@@ -45645,8 +45551,8 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minWall": 0.0022,
-   "thick": 0.0733,
+   "minWall": 0.0059,
+   "thick": 0.074,
    "avgTri": 0.00006,
    "anglePct": 4,
    "pieces": 3,
@@ -45665,14 +45571,7 @@
     "special-food",
     "special-organic"
    ],
-   "variant": "aq-mushroom/inkcap",
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0022 wants min 0.005"
-    }
-   ]
+   "variant": "aq-mushroom/inkcap"
   },
   {
    "kit": "aq-mushroom",
@@ -45766,12 +45665,12 @@
    "kit": "aq-mushroom",
    "collection": "aq",
    "name": "inkcap",
-   "hash": "80d4cdda07",
+   "hash": "1dfb402531",
    "kind": "biota-fungi",
    "size": "s",
    "wdh": [
-    0.053,
-    0.052,
+    0.057,
+    0.057,
     0.103
    ],
    "tris": 172,
@@ -45784,10 +45683,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.005,
-   "minWall": 0.0022,
-   "thick": 0.1917,
+   "minWall": 0.0129,
+   "thick": 0.1833,
    "avgTri": 0.00007,
-   "anglePct": 6,
+   "anglePct": 9,
    "pieces": 1,
    "vpt": 1.02,
    "cells": [
@@ -45804,14 +45703,7 @@
     "special-organic"
    ],
    "variant": "aq-mushroom/inkcap",
-   "thickRel": 1.13,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0022 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.08
   },
   {
    "kit": "aq-pond",
@@ -47991,7 +47883,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0063 wants min 0.026"
+     "text": "G27 minWall 0.0063 wants min 0.012"
     }
    ]
   },
@@ -48247,19 +48139,7 @@
     "spin"
    ],
    "variant": "architecture/ferris-wheel-anim",
-   "thickRel": 0.62,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.024 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0184 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.62
   },
   {
    "kit": "architecture",
@@ -48312,19 +48192,7 @@
     "tba"
    ],
    "variant": "architecture/ferris-wheel-anim",
-   "thickRel": 0.62,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0239 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0184 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.62
   },
   {
    "kit": "architecture",
@@ -49759,14 +49627,7 @@
     "stone-masonry-dark",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.26,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0246 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.26
   },
   {
    "kit": "avra-nature",
@@ -50815,7 +50676,7 @@
     "metal-gold",
     "textile-cloth-dark"
    ],
-   "thickRel": 3.28
+   "thickRel": 3.26
   },
   {
    "kit": "avra-weapons",
@@ -51739,7 +51600,7 @@
   {
    "kit": "cabin",
    "name": "bed-2",
-   "hash": "94db8ddff4",
+   "hash": "dd626b98e9",
    "kind": "householdfurnishing-furniture-bed",
    "size": "m",
    "wdh": [
@@ -51757,10 +51618,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.007,
-   "minTube": 0.0105,
+   "minTube": 0.0127,
    "minWall": 0.0272,
-   "thick": 0.1047,
-   "avgTri": 0.00534,
+   "thick": 0.1046,
+   "avgTri": 0.00535,
    "anglePct": 84,
    "pieces": 8,
    "vpt": 1.41,
@@ -51779,19 +51640,12 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 0.79,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0105 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.79
   },
   {
    "kit": "cabin",
    "name": "bed",
-   "hash": "2b5a4c34ee",
+   "hash": "7b7572849a",
    "kind": "householdfurnishing-furniture-bed",
    "size": "m",
    "wdh": [
@@ -51809,10 +51663,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.007,
-   "minTube": 0.0105,
+   "minTube": 0.0127,
    "minWall": 0.0272,
-   "thick": 0.105,
-   "avgTri": 0.00534,
+   "thick": 0.1049,
+   "avgTri": 0.00535,
    "anglePct": 84,
    "pieces": 8,
    "vpt": 1.41,
@@ -51831,14 +51685,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 0.8,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0105 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.8
   },
   {
    "kit": "cabin",
@@ -51888,7 +51735,7 @@
   {
    "kit": "cabin",
    "name": "chair",
-   "hash": "5e68ba5556",
+   "hash": "b7f11af39a",
    "kind": "householdfurnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
@@ -51906,11 +51753,11 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.01,
-   "minTube": 0.0095,
-   "minWall": 0.0095,
-   "thick": 0.0827,
-   "avgTri": 0.00154,
-   "anglePct": 38,
+   "minTube": 0.0129,
+   "minWall": 0.0104,
+   "thick": 0.0828,
+   "avgTri": 0.00156,
+   "anglePct": 37,
    "pieces": 15,
    "vpt": 1.9,
    "cells": [
@@ -51925,14 +51772,9 @@
    "thickRel": 0.67,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0095 wants min 0.012"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0095 wants min 0.012"
+     "text": "G27 minWall 0.0104 wants min 0.012"
     }
    ]
   },
@@ -52176,12 +52018,12 @@
   {
    "kit": "cabin",
    "name": "shovel",
-   "hash": "4b33174ae6",
+   "hash": "96bd8634a8",
    "kind": "handheldtool-field-shovel",
    "size": "s",
    "wdh": [
     0.069,
-    0.108,
+    0.109,
     0.49
    ],
    "tris": 156,
@@ -52195,9 +52037,9 @@
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.014,
-   "minWall": 0.0049,
-   "thick": 0.1602,
-   "avgTri": 0.00032,
+   "minWall": 0.0057,
+   "thick": 0.1613,
+   "avgTri": 0.00033,
    "anglePct": 13,
    "pieces": 2,
    "vpt": 1.28,
@@ -52213,17 +52055,12 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.01,
+   "thickRel": 1.02,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minTube 0.014 wants min 0.026"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0049 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.012"
     }
    ]
   },
@@ -52287,16 +52124,6 @@
      "level": "warning",
      "check": "backface",
      "text": "0.3% of view 0/20 over 0.2%: open 79.0%, inverted 18.0%, other 3.0%"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0137 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0142 wants min 0.026"
     }
    ]
   },
@@ -52381,7 +52208,7 @@
   {
    "kit": "cabin",
    "name": "table",
-   "hash": "5af4b8eb6f",
+   "hash": "3db275e719",
    "kind": "householdfurnishing-furniture-table",
    "size": "s",
    "wdh": [
@@ -52394,17 +52221,17 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 10728,
+   "bytes": 10732,
    "vtx": 264,
    "gridMod": true,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.006,
-   "minTube": 0.0061,
-   "minWall": 0.0061,
-   "thick": 0.0737,
-   "avgTri": 0.00572,
-   "anglePct": 100,
+   "minEdge": 0.009,
+   "minTube": 0.013,
+   "minWall": 0.0088,
+   "thick": 0.0744,
+   "avgTri": 0.00582,
+   "anglePct": 95,
    "pieces": 12,
    "vpt": 2,
    "cells": [
@@ -52428,14 +52255,9 @@
      "text": "high 0.414 over max 0.4 (householdfurnishing-furniture-table)"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0061 wants min 0.012"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0061 wants min 0.012"
+     "text": "G27 minWall 0.0088 wants min 0.012"
     }
    ]
   },
@@ -55078,7 +54900,7 @@
   {
    "kit": "cooking-assets",
    "name": "oven-mitts",
-   "hash": "9826d9e9bf",
+   "hash": "05dd469706",
    "kind": "actor-worn-apparel-glove",
    "size": "s",
    "wdh": [
@@ -55095,11 +54917,11 @@
    "vtx": 320,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minWall": 0.0043,
-   "thick": 0.1024,
+   "minEdge": 0,
+   "minWall": 0.0052,
+   "thick": 0.1029,
    "avgTri": 0.00013,
-   "anglePct": 8,
+   "anglePct": 6,
    "pieces": 2,
    "vpt": 0.51,
    "cells": [
@@ -55112,19 +54934,12 @@
     "mab",
     "plural",
     "textile-cloth-dark"
-   ],
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0043 wants min 0.005"
-    }
    ]
   },
   {
    "kit": "cooking-assets",
    "name": "oven",
-   "hash": "51c3a694cd",
+   "hash": "3afb1fa52a",
    "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
@@ -55141,9 +54956,9 @@
    "vtx": 2124,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
+   "minEdge": 0.002,
    "minTube": 0.0059,
-   "minWall": 0.0029,
+   "minWall": 0.0121,
    "thick": 0.2109,
    "avgTri": 0.00181,
    "anglePct": 93,
@@ -55174,11 +54989,6 @@
      "level": "error",
      "check": "palette",
      "text": "metal-iron-dark wants slate, has nickel glass basalt"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0029 wants min 0.005"
     }
    ]
   },
@@ -56605,7 +56415,7 @@
   {
    "kit": "cooking-assets",
    "name": "toaster",
-   "hash": "3ad0d8ff9b",
+   "hash": "3849d7dcab",
    "kind": "device-householdappliance-kitchen-toaster",
    "size": "s",
    "wdh": [
@@ -56624,8 +56434,8 @@
    "centered": true,
    "minEdge": 0.003,
    "minTube": 0.0197,
-   "minWall": 0.0046,
-   "thick": 0.1395,
+   "minWall": 0.0057,
+   "thick": 0.1394,
    "avgTri": 0.00108,
    "anglePct": 76,
    "pieces": 6,
@@ -56647,14 +56457,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.69,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0046 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.68
   },
   {
    "kit": "cooking-assets",
@@ -58048,7 +57851,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
@@ -58104,7 +57907,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
+     "text": "G27 minWall 0.0065 wants min 0.012"
     }
    ]
   },
@@ -59421,11 +59224,6 @@
      "level": "error",
      "check": "mat",
      "text": "metal needs metal-steel, has metal-iron-dark (infra-trap)"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.025 wants min 0.026"
     }
    ]
   },
@@ -61217,18 +61015,6 @@
     "plural",
     "textile-rope",
     "wood-light"
-   ],
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0259 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0196 wants min 0.026"
-    }
    ]
   },
   {
@@ -61810,7 +61596,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0073 wants min 0.026"
+     "text": "G27 minWall 0.0073 wants min 0.012"
     }
    ]
   },
@@ -62316,7 +62102,7 @@
    "kit": "emace-village",
    "collection": "emace",
    "name": "firewood-rack",
-   "hash": "e23b1cae34",
+   "hash": "66d9d9d44f",
    "kind": "resource-material-raw-log",
    "size": "m",
    "wdh": [
@@ -62334,9 +62120,9 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0313,
-   "minWall": 0.0007,
-   "thick": 0.1277,
+   "minTube": 0.0267,
+   "minWall": 0.0057,
+   "thick": 0.1276,
    "avgTri": 0.00134,
    "anglePct": 25,
    "pieces": 29,
@@ -62359,9 +62145,9 @@
    ],
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0007 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.012"
     }
    ]
   },
@@ -64172,14 +63958,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 1.21,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0238 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.21
   },
   {
    "kit": "emace-village",
@@ -64219,14 +63998,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 1,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0256 wants min 0.026"
-    }
-   ]
+   "thickRel": 1
   },
   {
    "kit": "emace-village",
@@ -64445,14 +64217,9 @@
    ],
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0122 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0061 wants min 0.026"
+     "text": "G27 minWall 0.0061 wants min 0.012"
     }
    ]
   },
@@ -66112,7 +65879,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0071 wants min 0.026"
+     "text": "G27 minWall 0.0071 wants min 0.012"
     }
    ]
   },
@@ -66732,14 +66499,7 @@
     "grid-2x1-5",
     "wood-dark"
    ],
-   "thickRel": 0.79,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0156 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.79
   },
   {
    "kit": "emace-village",
@@ -66855,7 +66615,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -67504,14 +67264,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.96,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0174 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.96
   },
   {
    "kit": "emace-village",
@@ -67659,14 +67412,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.43,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.024 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.43
   },
   {
    "kit": "food-pack",
@@ -68730,31 +68476,30 @@
   {
    "kit": "food-pack-2",
    "name": "apricot-leaf",
-   "hash": "379df8e2da",
+   "hash": "dce7bcf4b0",
    "kind": "food-produce-fruit",
    "size": "s",
    "wdh": [
-    0.078,
+    0.08,
     0.064,
     0.075
    ],
-   "tris": 804,
-   "tpu": 2344,
+   "tris": 492,
+   "tpu": 1434,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 45368,
+   "bytes": 43496,
    "vtx": 1223,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0067,
-   "minWall": 0.0026,
-   "thick": 0.215,
+   "minWall": 0.0056,
+   "thick": 0.2108,
    "avgTri": 0.00003,
    "anglePct": 2,
-   "pieces": 4,
-   "vpt": 1.52,
+   "pieces": 5,
+   "vpt": 2.49,
    "cells": [
     "5,0",
     "3,1",
@@ -68771,17 +68516,12 @@
     "special-food"
    ],
    "variant": "food-pack-2/apricot",
-   "thickRel": 0.89,
+   "thickRel": 0.87,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minTube 0.0067 wants min 0.012"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0026 wants min 0.005"
+     "text": "G27 minWall 0.0056 wants min 0.012"
     }
    ]
   },
@@ -96663,13 +96403,6 @@
    ],
    "variant": "fs-town/well-a",
    "thickRel": 1.11,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0189 wants min 0.026"
-    }
-   ],
    "mark": [
     "centered"
    ]
@@ -97814,7 +97547,7 @@
   {
    "kit": "highlands",
    "name": "barrel",
-   "hash": "f982c6a125",
+   "hash": "80db8e9705",
    "kind": "storage-barrel-wood",
    "size": "s",
    "wdh": [
@@ -97832,7 +97565,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0024,
+   "minWall": 0.0057,
    "thick": 0.2308,
    "avgTri": 0.0008,
    "anglePct": 6,
@@ -97853,9 +97586,9 @@
    "thickRel": 0.93,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0024 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.026"
     }
    ]
   },
@@ -97939,11 +97672,6 @@
     "special-organic"
    ],
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0121 wants min 0.026"
-    },
     {
      "level": "error",
      "check": "measures",
@@ -98308,19 +98036,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.96,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0199 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0199 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.96
   },
   {
    "kit": "highlands",
@@ -98372,19 +98088,7 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.55,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0161 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0233 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.55
   },
   {
    "kit": "highlands",
@@ -98479,45 +98183,33 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.83,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0161 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.016 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.83
   },
   {
    "kit": "highlands",
    "name": "windmill-sails",
-   "hash": "f3d97fb377",
+   "hash": "11799c8f6c",
    "kind": "building-work-agricultural-mill",
    "size": "l",
    "wdh": [
-    1.985,
-    1.13,
-    1.918
+    1.994,
+    1.138,
+    1.928
    ],
    "tris": 2836,
-   "tpu": 659,
+   "tpu": 648,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 159436,
+   "bytes": 159432,
    "vtx": 3870,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minTube": 0.0221,
-   "minWall": 0.0002,
-   "thick": 0.038,
-   "avgTri": 0.00204,
+   "minEdge": 0.004,
+   "minTube": 0.0458,
+   "minWall": 0.0058,
+   "thick": 0.0383,
+   "avgTri": 0.00214,
    "anglePct": 2,
    "pieces": 23,
    "vpt": 1.36,
@@ -98534,13 +98226,6 @@
     "mounted",
     "textile-cloth-light",
     "wood-dark"
-   ],
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0002 wants min 0.005"
-    }
    ]
   },
   {
@@ -99678,13 +99363,13 @@
   {
    "kit": "household",
    "name": "cup-of-tea",
-   "hash": "c30bf64922",
+   "hash": "2c756a182d",
    "kind": "kitchenware-drinkware-cup",
    "size": "s",
    "wdh": [
     0.149,
     0.148,
-    0.067
+    0.068
    ],
    "tris": 796,
    "tpu": 2321,
@@ -99696,10 +99381,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minWall": 0.0035,
-   "thick": 0.1069,
+   "minWall": 0.0057,
+   "thick": 0.1061,
    "avgTri": 0.00009,
-   "anglePct": 39,
+   "anglePct": 38,
    "pieces": 3,
    "vpt": 0.81,
    "cells": [
@@ -99715,14 +99400,7 @@
     "ct",
     "special-liquid"
    ],
-   "thickRel": 1.15,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0035 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.14
   },
   {
    "kit": "household",
@@ -100686,14 +100364,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.5,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0126 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.5
   },
   {
    "kit": "household",
@@ -101431,14 +101102,7 @@
     "metal-steel",
     "modern"
    ],
-   "thickRel": 0.6,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0255 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.6
   },
   {
    "kit": "household",
@@ -101483,7 +101147,7 @@
   {
    "kit": "household",
    "name": "stove",
-   "hash": "07f42209f6",
+   "hash": "e3fb753c7f",
    "kind": "device-householdappliance-stove",
    "size": "s",
    "wdh": [
@@ -101502,10 +101166,10 @@
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0376,
-   "minWall": 0.0045,
+   "minWall": 0.0053,
    "thick": 0.2182,
    "avgTri": 0.00086,
-   "anglePct": 73,
+   "anglePct": 72,
    "pieces": 35,
    "vpt": 1.91,
    "cells": [
@@ -101525,14 +101189,7 @@
     "metal-steel",
     "modern"
    ],
-   "thickRel": 0.97,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0045 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.97
   },
   {
    "kit": "household",
@@ -102195,14 +101852,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.71,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0252 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.71
   },
   {
    "kit": "ipoly-concert",
@@ -102546,7 +102196,7 @@
    "kit": "ipoly-concert",
    "collection": "ipoly",
    "name": "spotlight",
-   "hash": "61c37b53c9",
+   "hash": "8af874c0ff",
    "kind": "lighting-spot",
    "size": "s",
    "wdh": [
@@ -102564,7 +102214,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minWall": 0.0049,
+   "minWall": 0.0057,
    "thick": 0.206,
    "avgTri": 0.00058,
    "anglePct": 54,
@@ -102591,9 +102241,9 @@
    "thickRel": 1.34,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0049 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.012"
     }
    ]
   },
@@ -104706,7 +104356,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -104802,7 +104452,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0099 wants min 0.026"
+     "text": "G27 minWall 0.0099 wants min 0.012"
     }
    ]
   },
@@ -104865,11 +104515,6 @@
      "level": "warning",
      "check": "backface",
      "text": "0.3% of view 315/20 over 0.2%: doubled 100.0%"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0146 wants min 0.026"
     }
    ]
   },
@@ -109770,7 +109415,7 @@
     "isa",
     "textile-cloth-light"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.91
   },
   {
    "kit": "isa-bathroom",
@@ -112970,14 +112615,7 @@
     "tba",
     "wood-light"
    ],
-   "thickRel": 1.6,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.013 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.6
   },
   {
    "kit": "isa-homely",
@@ -114125,7 +113763,7 @@
     "isa",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.74
+   "thickRel": 1.73
   },
   {
    "kit": "isa-kitchen",
@@ -116979,7 +116617,7 @@
    "kit": "isa-picnic",
    "collection": "isa-tt",
    "name": "cheese-wheel",
-   "hash": "16d788483c",
+   "hash": "3a60907a42",
    "kind": "food-dairy-cheese",
    "size": "s",
    "wdh": [
@@ -116997,9 +116635,9 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0117,
+   "minTube": 0.0125,
    "minWall": 0.0842,
-   "thick": 0.1597,
+   "thick": 0.1607,
    "avgTri": 0.00037,
    "anglePct": 76,
    "pieces": 7,
@@ -117014,14 +116652,7 @@
     "isa",
     "special-food"
    ],
-   "thickRel": 0.88,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0117 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.89
   },
   {
    "kit": "isa-picnic",
@@ -125014,7 +124645,7 @@
     "kay"
    ],
    "variant": "kay-adventurers/knight-cape",
-   "thickRel": 0.67,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "error",
@@ -126062,7 +125693,7 @@
     "kay"
    ],
    "variant": "kay-adventurers/knight-cape",
-   "thickRel": 0.68,
+   "thickRel": 0.67,
    "lint": [
     {
      "level": "error",
@@ -127258,7 +126889,7 @@
    "kit": "kay-builder",
    "collection": "kay-strategy",
    "name": "archery-range",
-   "hash": "833e33da27",
+   "hash": "118ccb570d",
    "kind": "building-military-barracks",
    "size": "l",
    "wdh": [
@@ -127277,9 +126908,9 @@
    "centered": true,
    "minEdge": 0.004,
    "minTube": 0.0397,
-   "minWall": 0.0005,
+   "minWall": 0.0052,
    "thick": 0.106,
-   "avgTri": 0.03157,
+   "avgTri": 0.03158,
    "anglePct": 82,
    "pieces": 54,
    "vpt": 1.16,
@@ -127308,14 +126939,7 @@
     "textile-cloth-mid",
     "wood-dark"
    ],
-   "thickRel": 0.77,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0005 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.77
   },
   {
    "kit": "kay-builder",
@@ -128836,7 +128460,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0061 wants min 0.026"
+     "text": "G27 minWall 0.0061 wants min 0.012"
     }
    ],
    "mark": [
@@ -128902,7 +128526,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ],
    "mark": [
@@ -163282,19 +162906,7 @@
    "anim": [
     "spin"
    ],
-   "thickRel": 0.98,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0208 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0208 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.98
   },
   {
    "kit": "kay-hexagon",
@@ -166361,14 +165973,7 @@
     "hero",
     "kay"
    ],
-   "thickRel": 1.82,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.018 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.82
   },
   {
    "kit": "kay-minigame",
@@ -167399,14 +167004,7 @@
     "kay",
     "metal-steel"
    ],
-   "thickRel": 0.9,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.017 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.9
   },
   {
    "kit": "kay-mixed",
@@ -169025,7 +168623,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
@@ -174189,7 +173787,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0109 wants min 0.026"
+     "text": "G27 minWall 0.0109 wants min 0.012"
     }
    ]
   },
@@ -177016,7 +176614,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0072 wants min 0.026"
+     "text": "G27 minWall 0.0072 wants min 0.012"
     }
    ]
   },
@@ -177109,18 +176707,6 @@
     "plural",
     "robin-hood",
     "wood-light"
-   ],
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0249 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0238 wants min 0.026"
-    }
    ]
   },
   {
@@ -178313,7 +177899,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0085 wants min 0.026"
+     "text": "G27 minWall 0.0085 wants min 0.012"
     }
    ]
   },
@@ -178354,7 +177940,7 @@
     "kay"
    ],
    "variant": "kay-skeleton/skeleton-warrior-cloak",
-   "thickRel": 0.94,
+   "thickRel": 0.93,
    "lint": [
     {
      "level": "error",
@@ -178553,14 +178139,7 @@
     "Working_B",
     "Working_C"
    ],
-   "thickRel": 1.1,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0145 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.1
   },
   {
    "kit": "kay-skeleton",
@@ -178600,7 +178179,7 @@
     "kay"
    ],
    "variant": "kay-adventurers/knight-cape",
-   "thickRel": 0.46,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "error",
@@ -178850,7 +178429,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.006 wants min 0.026"
+     "text": "G27 minWall 0.006 wants min 0.012"
     }
    ]
   },
@@ -178891,7 +178470,7 @@
     "kay"
    ],
    "variant": "kay-skeleton/skeleton-warrior-cloak",
-   "thickRel": 1.04,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "error",
@@ -179141,14 +178720,7 @@
     "Working_B",
     "Working_C"
    ],
-   "thickRel": 1.28,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0213 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.28
   },
   {
    "kit": "kay-skeleton",
@@ -179521,14 +179093,7 @@
     "metal-steel"
    ],
    "variant": "kay-skeleton-1/helmet-horned",
-   "thickRel": 1.6,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0242 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.6
   },
   {
    "kit": "kay-skeleton-1",
@@ -179576,13 +179141,6 @@
    ],
    "variant": "kay-skeleton-1/helmet-horned",
    "thickRel": 2.32,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0233 wants min 0.026"
-    }
-   ],
    "mark": [
     "grounded"
    ]
@@ -184107,14 +183665,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.69,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0199 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.69
   },
   {
    "kit": "kay-spook",
@@ -186296,14 +185847,7 @@
     "textile-cloth-mid",
     "wood-dark"
    ],
-   "thickRel": 0.87,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0144 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.87
   },
   {
    "kit": "kay-tools",
@@ -191017,7 +190561,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0063 wants min 0.026"
+     "text": "G27 minWall 0.0063 wants min 0.012"
     }
    ]
   },
@@ -191067,7 +190611,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0099 wants min 0.026"
+     "text": "G27 minWall 0.0099 wants min 0.012"
     }
    ]
   },
@@ -191375,14 +190919,7 @@
     "scale-small"
    ],
    "variant": "ken-blaster/target-large",
-   "thickRel": 0.98,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0185 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.98
   },
   {
    "kit": "ken-blaster",
@@ -191482,14 +191019,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.13,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0244 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.13
   },
   {
    "kit": "ken-car",
@@ -192104,14 +191634,7 @@
     "plastic"
    ],
    "variant": "ken-car/delivery",
-   "thickRel": 1.22,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0244 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.22
   },
   {
    "kit": "ken-car",
@@ -192225,14 +191748,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.12,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0232 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.12
   },
   {
    "kit": "ken-car",
@@ -195360,7 +194876,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -204495,7 +204011,7 @@
   {
    "kit": "ken-food",
    "name": "chinese",
-   "hash": "40bc73806a",
+   "hash": "739f721c00",
    "kind": "food-meal",
    "size": "s",
    "wdh": [
@@ -204513,10 +204029,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minTube": 0.0089,
+   "minTube": 0.0122,
    "minWall": 0.0063,
-   "thick": 0.1389,
-   "avgTri": 0.0004,
+   "thick": 0.1371,
+   "avgTri": 0.00041,
    "anglePct": 13,
    "pieces": 11,
    "vpt": 1.35,
@@ -204538,13 +204054,8 @@
     "special-food",
     "wood-mid"
    ],
-   "thickRel": 0.71,
+   "thickRel": 0.7,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0089 wants min 0.012"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -214018,14 +213529,7 @@
     "wood-mid"
    ],
    "variant": "ken-furniture/stairs-open",
-   "thickRel": 1.49,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0227 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.49
   },
   {
    "kit": "ken-furniture",
@@ -214069,14 +213573,7 @@
     "wood-dark"
    ],
    "variant": "ken-furniture/stairs-open",
-   "thickRel": 1.39,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0227 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.39
   },
   {
    "kit": "ken-furniture",
@@ -216732,14 +216229,7 @@
     "ken",
     "textile-cloth-light"
    ],
-   "thickRel": 1.81,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0124 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.81
   },
   {
    "kit": "ken-grave",
@@ -218235,7 +217725,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0117 wants min 0.026"
+     "text": "G27 minWall 0.0117 wants min 0.012"
     }
    ]
   },
@@ -226591,13 +226081,13 @@
   {
    "kit": "ken-nature",
    "name": "carrot",
-   "hash": "5dc8c97198",
+   "hash": "82e04b0376",
    "kind": "food-produce-vegetable-root-carrot",
    "size": "s",
    "wdh": [
-    0.193,
-    0.202,
-    0.32
+    0.196,
+    0.208,
+    0.322
    ],
    "tris": 260,
    "tpu": 758,
@@ -226608,11 +226098,11 @@
    "vtx": 370,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minTube": 0.041,
-   "minWall": 0.0031,
-   "thick": 0.1038,
-   "avgTri": 0.00031,
+   "minEdge": 0.005,
+   "minTube": 0.0444,
+   "minWall": 0.0051,
+   "thick": 0.0987,
+   "avgTri": 0.00034,
    "anglePct": 8,
    "pieces": 6,
    "vpt": 1.42,
@@ -226629,12 +226119,12 @@
     "leaf-light",
     "special-food"
    ],
-   "thickRel": 0.86,
+   "thickRel": 0.82,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0031 wants min 0.005"
+     "text": "G27 minWall 0.0051 wants min 0.012"
     }
    ]
   },
@@ -227688,14 +227178,7 @@
     "wood-light"
    ],
    "variant": "ken-nature/path-wood",
-   "thickRel": 0.99,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.02 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.99
   },
   {
    "kit": "ken-nature",
@@ -232609,12 +232092,12 @@
     "pirate",
     "wood-dark"
    ],
-   "thickRel": 0.99,
+   "thickRel": 0.98,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.011 wants min 0.026"
+     "text": "G27 minWall 0.011 wants min 0.012"
     }
    ]
   },
@@ -234186,14 +233669,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 0.99,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0207 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.99
   },
   {
    "kit": "ken-platformer",
@@ -236976,11 +236452,6 @@
      "level": "error",
      "check": "palette",
      "text": "textile-cloth-dark wants sienna, has hunter ivory"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0207 wants min 0.026"
     }
    ]
   },
@@ -237026,14 +236497,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/banner-tower-red",
-   "thickRel": 1.32,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0207 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.32
   },
   {
    "kit": "ken-racing",
@@ -237771,14 +237235,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 2.17,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0207 wants min 0.026"
-    }
-   ]
+   "thickRel": 2.17
   },
   {
    "kit": "ken-racing",
@@ -239289,7 +238746,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -239339,7 +238796,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -239433,7 +238890,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0061 wants min 0.026"
+     "text": "G27 minWall 0.0061 wants min 0.012"
     }
    ]
   },
@@ -241382,7 +240839,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
@@ -253881,7 +253338,7 @@
   {
    "kit": "ken-survival",
    "name": "box-large-open",
-   "hash": "7f52cea702",
+   "hash": "0af38f985a",
    "kind": "storage-box-crate-cardboard",
    "size": "m",
    "wdh": [
@@ -253898,10 +253355,10 @@
    "vtx": 200,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
-   "minWall": 0.0048,
-   "thick": 0.1282,
-   "avgTri": 0.01016,
+   "minEdge": 0.006,
+   "minWall": 0.0057,
+   "thick": 0.1281,
+   "avgTri": 0.01017,
    "anglePct": 64,
    "pieces": 3,
    "vpt": 1.19,
@@ -253925,11 +253382,6 @@
      "level": "warning",
      "check": "size",
      "text": "longest 0.626 over max 0.6 (storage-box-crate-cardboard)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0048 wants min 0.005"
     }
    ]
   },
@@ -255336,7 +254788,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
+     "text": "G27 minWall 0.0064 wants min 0.012"
     }
    ]
   },
@@ -256255,14 +255707,7 @@
     "wood-dark"
    ],
    "variant": "ken-survival/tool-shovel",
-   "thickRel": 0.96,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0138 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.95
   },
   {
    "kit": "ken-survival",
@@ -256316,7 +255761,7 @@
      }
     }
    ],
-   "thickRel": 1.39,
+   "thickRel": 1.38,
    "lint": [
     {
      "level": "warning",
@@ -256326,7 +255771,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0116 wants min 0.026"
+     "text": "G27 minWall 0.0116 wants min 0.012"
     }
    ]
   },
@@ -269542,7 +268987,7 @@
   {
    "kit": "loaf-furniture",
    "name": "bench-3",
-   "hash": "9ecbaa94ab",
+   "hash": "cd89db4fec",
    "kind": "householdfurnishing-furniture-seating-bench-nobackrest",
    "size": "m",
    "wdh": [
@@ -269560,10 +269005,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minTube": 0.0118,
-   "minWall": 0.0118,
+   "minTube": 0.0122,
+   "minWall": 0.0122,
    "thick": 0.1204,
-   "avgTri": 0.0031,
+   "avgTri": 0.00312,
    "anglePct": 100,
    "pieces": 11,
    "vpt": 1.98,
@@ -269582,16 +269027,6 @@
      "level": "warning",
      "check": "size",
      "text": "high 0.215 over max 0.21 (householdfurnishing-furniture-seating-bench-nobackrest)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0118 wants min 0.012"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0118 wants min 0.012"
     }
    ]
   },
@@ -269865,7 +269300,7 @@
   {
    "kit": "loaf-furniture",
    "name": "cabinet-3",
-   "hash": "1b6dc7291f",
+   "hash": "b3cea177e6",
    "kind": "householdfurnishing-furniture-storage-wardrobe",
    "size": "m",
    "wdh": [
@@ -269883,8 +269318,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0184,
-   "minWall": 0.0046,
+   "minWall": 0.0057,
    "thick": 0.2687,
    "avgTri": 0.00422,
    "anglePct": 97,
@@ -269910,9 +269344,9 @@
      "text": "longest 0.91 over max 0.9 (householdfurnishing-furniture-storage-wardrobe)"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0046 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.012"
     }
    ]
   },
@@ -270008,7 +269442,7 @@
   {
    "kit": "loaf-furniture",
    "name": "cabinet-6",
-   "hash": "f185f65915",
+   "hash": "baed366450",
    "kind": "householdfurnishing-furniture-storage-dresser",
    "size": "m",
    "wdh": [
@@ -270021,15 +269455,14 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 39872,
+   "bytes": 39876,
    "vtx": 1080,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minTube": 0.0089,
    "minWall": 0.0128,
    "thick": 0.2191,
-   "avgTri": 0.0043,
+   "avgTri": 0.00431,
    "anglePct": 99,
    "pieces": 17,
    "vpt": 1.71,
@@ -270042,19 +269475,12 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 0.9,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0089 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.9
   },
   {
    "kit": "loaf-furniture",
    "name": "chair-1",
-   "hash": "0fd5e2d7c3",
+   "hash": "5590ff7f7b",
    "kind": "householdfurnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
@@ -270067,16 +269493,16 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 21860,
+   "bytes": 21864,
    "vtx": 572,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0096,
+   "minTube": 0.0122,
    "minWall": 0.0096,
-   "thick": 0.0992,
-   "avgTri": 0.00097,
-   "anglePct": 81,
+   "thick": 0.0991,
+   "avgTri": 0.001,
+   "anglePct": 80,
    "pieces": 17,
    "vpt": 1.65,
    "cells": [
@@ -270090,11 +269516,6 @@
    ],
    "thickRel": 0.8,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0096 wants min 0.012"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -270242,7 +269663,7 @@
   {
    "kit": "loaf-furniture",
    "name": "chair-5",
-   "hash": "c9a6d9eb68",
+   "hash": "508e9ddebc",
    "kind": "householdfurnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
@@ -270255,16 +269676,16 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 35976,
+   "bytes": 35972,
    "vtx": 936,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minTube": 0.0067,
-   "minWall": 0.0067,
-   "thick": 0.1002,
-   "avgTri": 0.00021,
-   "anglePct": 38,
+   "minEdge": 0.004,
+   "minTube": 0.0122,
+   "minWall": 0.0115,
+   "thick": 0.1003,
+   "avgTri": 0.00023,
+   "anglePct": 35,
    "pieces": 12,
    "vpt": 1.24,
    "cells": [
@@ -270279,14 +269700,9 @@
    "thickRel": 0.81,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0067 wants min 0.012"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0067 wants min 0.012"
+     "text": "G27 minWall 0.0115 wants min 0.012"
     }
    ]
   },
@@ -270532,7 +269948,7 @@
   {
    "kit": "loaf-furniture",
    "name": "desk-drawers-3",
-   "hash": "08f5131cc2",
+   "hash": "fb6b49231e",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -270550,7 +269966,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minTube": 0.0079,
+   "minTube": 0.0122,
    "minWall": 0.0121,
    "thick": 0.1147,
    "avgTri": 0.00318,
@@ -270566,14 +269982,7 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 0.73,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0079 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.73
   },
   {
    "kit": "loaf-furniture",
@@ -270624,7 +270033,7 @@
   {
    "kit": "loaf-furniture",
    "name": "desk-drawers-5",
-   "hash": "9c19f8b63e",
+   "hash": "88586fc61d",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -270642,9 +270051,9 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0114,
+   "minTube": 0.0123,
    "minWall": 0.0068,
-   "thick": 0.1301,
+   "thick": 0.1302,
    "avgTri": 0.00293,
    "anglePct": 100,
    "pieces": 4,
@@ -270660,11 +270069,6 @@
    ],
    "thickRel": 0.82,
    "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0114 wants min 0.012"
-    },
     {
      "level": "warning",
      "check": "measures",
@@ -270805,7 +270209,7 @@
   {
    "kit": "loaf-furniture",
    "name": "mini-tables-1",
-   "hash": "cd0af73ea4",
+   "hash": "64f1958971",
    "kind": "householdfurnishing-furniture-table-coffee",
    "size": "m",
    "wdh": [
@@ -270823,10 +270227,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minTube": 0.0047,
-   "minWall": 0.0047,
-   "thick": 0.0839,
-   "avgTri": 0.00079,
+   "minTube": 0.0122,
+   "minWall": 0.0122,
+   "thick": 0.084,
+   "avgTri": 0.00081,
    "anglePct": 96,
    "pieces": 15,
    "vpt": 1.41,
@@ -270845,7 +270249,7 @@
    "backface": [
     {
      "side": "below",
-     "share": 0.0504,
+     "share": 0.049,
      "view": "0/-89.9",
      "causes": {
       "open": 1
@@ -270855,26 +270259,16 @@
    "thickRel": 0.84,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "backface",
-     "text": "5.0% of view 0/-89.9 over 5.0%: open 100.0%"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0047 wants min 0.012"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0047 wants min 0.005"
+     "text": "4.9% of view 0/-89.9 over 0.5%: open 100.0%"
     }
    ]
   },
   {
    "kit": "loaf-furniture",
    "name": "mini-tables-2",
-   "hash": "878385f207",
+   "hash": "ef077b676e",
    "kind": "householdfurnishing-furniture-table-coffee",
    "size": "m",
    "wdh": [
@@ -270892,8 +270286,8 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
-   "minTube": 0.0115,
-   "minWall": 0.0115,
+   "minTube": 0.0122,
+   "minWall": 0.0122,
    "thick": 0.1008,
    "avgTri": 0.0077,
    "anglePct": 100,
@@ -270908,19 +270302,7 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 1.01,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0115 wants min 0.012"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0115 wants min 0.012"
-    }
-   ]
+   "thickRel": 1.01
   },
   {
    "kit": "loaf-furniture",
@@ -270975,7 +270357,7 @@
   {
    "kit": "loaf-furniture",
    "name": "pool-chair-1",
-   "hash": "66a9fef47e",
+   "hash": "c57160f50f",
    "kind": "householdfurnishing-furniture-seating-chair-lounge",
    "size": "m",
    "wdh": [
@@ -270993,8 +270375,8 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minTube": 0.0083,
-   "minWall": 0.0083,
+   "minTube": 0.0122,
+   "minWall": 0.0122,
    "thick": 0.0783,
    "avgTri": 0.00175,
    "anglePct": 95,
@@ -271015,16 +270397,6 @@
      "level": "warning",
      "check": "size",
      "text": "longest 0.83 over max 0.7 (householdfurnishing-furniture-seating-chair-lounge)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0083 wants min 0.012"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0083 wants min 0.012"
     }
    ]
   },
@@ -271306,7 +270678,7 @@
   {
    "kit": "loaf-furniture",
    "name": "step-ladder-1",
-   "hash": "5083fb909e",
+   "hash": "501cf46e74",
    "kind": "householdfurnishing-furniture-seating-stool-foot",
    "size": "s",
    "wdh": [
@@ -271324,10 +270696,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minTube": 0.0072,
-   "minWall": 0.0072,
-   "thick": 0.0732,
-   "avgTri": 0.00196,
+   "minTube": 0.0122,
+   "minWall": 0.0121,
+   "thick": 0.0733,
+   "avgTri": 0.00198,
    "anglePct": 83,
    "pieces": 8,
    "vpt": 1.93,
@@ -271340,24 +270712,12 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 0.7,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0072 wants min 0.012"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0072 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.7
   },
   {
    "kit": "loaf-furniture",
    "name": "step-ladder-2",
-   "hash": "aca792e6e2",
+   "hash": "5b125163ec",
    "kind": "portable-ladder",
    "size": "m",
    "wdh": [
@@ -271375,11 +270735,11 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minTube": 0.005,
-   "minWall": 0.005,
-   "thick": 0.0682,
-   "avgTri": 0.00274,
-   "anglePct": 76,
+   "minTube": 0.0122,
+   "minWall": 0.0121,
+   "thick": 0.0681,
+   "avgTri": 0.00283,
+   "anglePct": 74,
    "pieces": 20,
    "vpt": 1.65,
    "cells": [
@@ -271391,6 +270751,16 @@
    "tags": [
     "wood-mid"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.002,
+     "view": "315/50",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
    "thickRel": 0.53,
    "lint": [
     {
@@ -271399,14 +270769,9 @@
      "text": "longest 0.795 under min 0.9 (portable-ladder)"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.005 wants min 0.026"
-    },
-    {
      "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.005 wants min 0.026"
+     "check": "backface",
+     "text": "0.2% of view 315/50 over 0.2%: open 100.0%"
     }
    ]
   },
@@ -274774,14 +274139,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.83,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0204 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.83
   },
   {
    "kit": "lpa-construction",
@@ -275785,12 +275143,12 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.22,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0112 wants min 0.026"
+     "text": "G27 minWall 0.0112 wants min 0.012"
     }
    ]
   },
@@ -276173,14 +275531,9 @@
    ],
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0126 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0115 wants min 0.026"
+     "text": "G27 minWall 0.0115 wants min 0.012"
     }
    ]
   },
@@ -276830,14 +276183,7 @@
     "wood-mid"
    ],
    "variant": "lpa-desert/ladder-a",
-   "thickRel": 1.24,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0254 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.24
   },
   {
    "kit": "lpa-desert",
@@ -277965,7 +277311,7 @@
   {
    "kit": "lpa-home",
    "name": "bath",
-   "hash": "593cc5d027",
+   "hash": "18054666d5",
    "kind": "buildpart-fixed-bath",
    "size": "m",
    "wdh": [
@@ -277984,7 +277330,7 @@
    "centered": true,
    "minEdge": 0.003,
    "minTube": 0.0178,
-   "minWall": 0.004,
+   "minWall": 0.0056,
    "thick": 0.1093,
    "avgTri": 0.00263,
    "anglePct": 92,
@@ -278010,9 +277356,9 @@
    "thickRel": 0.89,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.004 wants min 0.005"
+     "text": "G27 minWall 0.0056 wants min 0.012"
     }
    ]
   },
@@ -282368,7 +281714,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0115 wants min 0.026"
+     "text": "G27 minWall 0.0115 wants min 0.012"
     }
    ]
   },
@@ -282831,14 +282177,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.05,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0125 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.05
   },
   {
    "kit": "lpa-tools",
@@ -283970,7 +283309,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.005 wants min 0.026"
+     "text": "G27 minWall 0.005 wants min 0.012"
     }
    ]
   },
@@ -284553,7 +283892,7 @@
   {
    "kit": "lpa-weapons",
    "name": "siege-tower",
-   "hash": "82d034deb8",
+   "hash": "54f962bdc6",
    "kind": "weapon-siege",
    "size": "l",
    "wdh": [
@@ -284571,7 +283910,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minTube": 0.0092,
+   "minTube": 0.0122,
    "minWall": 0.0128,
    "thick": 0.0575,
    "avgTri": 0.00694,
@@ -284594,14 +283933,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.73,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0092 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.73
   },
   {
    "kit": "lpa-weapons",
@@ -284976,7 +284308,7 @@
   {
    "kit": "lpa-weapons",
    "name": "trebuchet",
-   "hash": "b3bfdedf59",
+   "hash": "612947407d",
    "kind": "weapon-siege-catapult",
    "size": "l",
    "wdh": [
@@ -284994,12 +284326,12 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.007,
-   "minTube": 0.0086,
+   "minTube": 0.012,
    "minWall": 0.0129,
    "thick": 0.0629,
    "avgTri": 0.00604,
    "anglePct": 79,
-   "pieces": 97,
+   "pieces": 99,
    "vpt": 2.04,
    "cells": [
     "1,0",
@@ -285018,14 +284350,7 @@
     "textile-rope",
     "wood-mid"
    ],
-   "thickRel": 0.8,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0086 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.8
   },
   {
    "kit": "lpa-weapons",
@@ -286537,14 +285862,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.69,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0156 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.69
   },
   {
    "kit": "lpa-west",
@@ -287029,14 +286347,9 @@
    "variant": "lpa-west/dynamite-a",
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0171 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0075 wants min 0.026"
+     "text": "G27 minWall 0.0075 wants min 0.012"
     }
    ]
   },
@@ -287619,7 +286932,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0063 wants min 0.026"
+     "text": "G27 minWall 0.0063 wants min 0.012"
     }
    ]
   },
@@ -290062,14 +289375,7 @@
     "wood-light"
    ],
    "variant": "lpa-west/stairs-d",
-   "thickRel": 1.51,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0157 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.51
   },
   {
    "kit": "lpa-west",
@@ -290113,14 +289419,7 @@
     "wood-light"
    ],
    "variant": "lpa-west/stairs-d",
-   "thickRel": 1.51,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0157 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.51
   },
   {
    "kit": "lpa-west",
@@ -294100,7 +293399,7 @@
     "m3",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.53
+   "thickRel": 1.52
   },
   {
    "kit": "m3-base",
@@ -294141,14 +293440,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/breastplate-armour-01",
-   "thickRel": 0.83,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0229 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.83
   },
   {
    "kit": "m3-base",
@@ -294188,14 +293480,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/breastplate-armour-01",
-   "thickRel": 0.76,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0254 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.76
   },
   {
    "kit": "m3-base",
@@ -295054,14 +294339,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1.81,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0173 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.81
   },
   {
    "kit": "m3-base",
@@ -296695,7 +295973,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.84
+   "thickRel": 1.83
   },
   {
    "kit": "m3-base",
@@ -299403,7 +298681,7 @@
   {
    "kit": "m3-base",
    "name": "dart-board",
-   "hash": "c6c6ad1493",
+   "hash": "7cdbbd0e37",
    "kind": "sports-sport-target",
    "size": "m",
    "wdh": [
@@ -299421,8 +298699,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0103,
-   "minWall": 0.0061,
+   "minWall": 0.0051,
    "thick": 0.0717,
    "avgTri": 0.00018,
    "anglePct": 68,
@@ -299449,14 +298726,9 @@
    "thickRel": 0.73,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0103 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0061 wants min 0.026"
+     "text": "G27 minWall 0.0051 wants min 0.012"
     }
    ]
   },
@@ -300374,7 +299646,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "m3-base",
@@ -300617,7 +299889,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0117 wants min 0.026"
+     "text": "G27 minWall 0.0117 wants min 0.012"
     }
    ]
   },
@@ -300779,14 +300051,7 @@
     "metal-iron-mid",
     "mounted"
    ],
-   "thickRel": 0.66,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0128 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.66
   },
   {
    "kit": "m3-base",
@@ -300925,13 +300190,6 @@
     "m3",
     "metal-iron-mid",
     "metal-steel"
-   ],
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0126 wants min 0.026"
-    }
    ]
   },
   {
@@ -301156,7 +300414,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0078 wants min 0.026"
+     "text": "G27 minWall 0.0078 wants min 0.012"
     }
    ]
   },
@@ -301208,7 +300466,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
+     "text": "G27 minWall 0.0064 wants min 0.012"
     }
    ]
   },
@@ -302515,14 +301773,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "variant": "m3-base/bull-head-rail",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0132 wants min 0.026"
-    }
-   ]
+   "variant": "m3-base/bull-head-rail"
   },
   {
    "kit": "m3-base",
@@ -303836,14 +303087,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.09,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0252 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.08
   },
   {
    "kit": "m3-base",
@@ -303932,7 +303176,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0051 wants min 0.026"
+     "text": "G27 minWall 0.0051 wants min 0.012"
     }
    ]
   },
@@ -305565,14 +304809,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.55,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0253 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.55
   },
   {
    "kit": "m3-base",
@@ -306967,13 +306204,6 @@
     "comp",
     "m3",
     "metal-iron-dark"
-   ],
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0239 wants min 0.026"
-    }
    ]
   },
   {
@@ -307252,14 +306482,7 @@
     "m3",
     "metal-iron-dark"
    ],
-   "thickRel": 0.83,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0192 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.83
   },
   {
    "kit": "m3-base",
@@ -312293,7 +311516,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0111 wants min 0.026"
+     "text": "G27 minWall 0.0111 wants min 0.012"
     }
    ]
   },
@@ -312340,7 +311563,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -312387,7 +311610,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0069 wants min 0.026"
+     "text": "G27 minWall 0.0069 wants min 0.012"
     }
    ]
   },
@@ -312429,14 +311652,7 @@
     "m3",
     "metal-steel"
    ],
-   "variant": "m3-base/metal-twist-01",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0159 wants min 0.026"
-    }
-   ]
+   "variant": "m3-base/metal-twist-01"
   },
   {
    "kit": "m3-base",
@@ -312568,7 +311784,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.51,
+   "thickRel": 1.49,
    "lint": [
     {
      "level": "error",
@@ -313341,14 +312557,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.84,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.024 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.84
   },
   {
    "kit": "m3-base",
@@ -313899,7 +313108,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
+     "text": "G27 minWall 0.0064 wants min 0.012"
     }
    ]
   },
@@ -314421,14 +313630,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 3.02,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0184 wants min 0.026"
-    }
-   ]
+   "thickRel": 3.02
   },
   {
    "kit": "m3-base",
@@ -314660,7 +313862,7 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
-   "thickRel": 1.35
+   "thickRel": 1.34
   },
   {
    "kit": "m3-base",
@@ -314793,7 +313995,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0104 wants min 0.026"
+     "text": "G27 minWall 0.0104 wants min 0.012"
     }
    ]
   },
@@ -317327,7 +316529,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0117 wants min 0.026"
+     "text": "G27 minWall 0.0117 wants min 0.012"
     }
    ]
   },
@@ -317535,14 +316737,7 @@
     "metal-steel"
    ],
    "variant": "m3-base/pool-ladder-01",
-   "thickRel": 0.74,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0202 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.74
   },
   {
    "kit": "m3-base",
@@ -317588,7 +316783,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
+     "text": "G27 minWall 0.0065 wants min 0.012"
     }
    ]
   },
@@ -320630,13 +319825,6 @@
     "m3",
     "metal-iron-dark",
     "mounted"
-   ],
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0209 wants min 0.026"
-    }
    ]
   },
   {
@@ -321003,14 +320191,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.9,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.016 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.9
   },
   {
    "kit": "m3-base",
@@ -321830,7 +321011,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.01
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -322099,7 +321280,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0077 wants min 0.026"
+     "text": "G27 minWall 0.0077 wants min 0.012"
     }
    ]
   },
@@ -324555,7 +323736,7 @@
     "metal-gold",
     "pickup"
    ],
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "m3-base",
@@ -324647,7 +323828,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
+     "text": "G27 minWall 0.0065 wants min 0.012"
     }
    ]
   },
@@ -325645,7 +324826,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 1.4
+   "thickRel": 1.39
   },
   {
    "kit": "m3-base",
@@ -326676,7 +325857,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0074 wants min 0.026"
+     "text": "G27 minWall 0.0074 wants min 0.012"
     }
    ]
   },
@@ -327721,7 +326902,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0078 wants min 0.026"
+     "text": "G27 minWall 0.0078 wants min 0.012"
     }
    ]
   },
@@ -327849,14 +327030,9 @@
    "thickRel": 3.1,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.014 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0104 wants min 0.026"
+     "text": "G27 minWall 0.0104 wants min 0.012"
     }
    ]
   },
@@ -328062,13 +327238,13 @@
   {
    "kit": "m3-base",
    "name": "violin-bow",
-   "hash": "1fd8a17152",
+   "hash": "d9d6af2167",
    "kind": "device-instrument-musicgear",
    "size": "m",
    "wdh": [
     0.016,
     0.535,
-    0.037
+    0.039
    ],
    "tris": 1424,
    "tpu": 4152,
@@ -328080,11 +327256,11 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0101,
-   "minWall": 0.0061,
-   "thick": 0.4841,
+   "minTube": 0.0122,
+   "minWall": 0.0078,
+   "thick": 0.4621,
    "avgTri": 0.00003,
-   "anglePct": 18,
+   "anglePct": 25,
    "pieces": 9,
    "vpt": 1.02,
    "cells": [
@@ -328103,14 +327279,9 @@
    ],
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0101 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0061 wants min 0.026"
+     "text": "G27 minWall 0.0078 wants min 0.012"
     }
    ]
   },
@@ -328423,7 +327594,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 1.08,
+   "thickRel": 1.07,
    "lint": [
     {
      "level": "error",
@@ -328816,7 +327987,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.81
   },
   {
    "kit": "m3-base",
@@ -328921,14 +328092,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 0.92,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0132 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.92
   },
   {
    "kit": "m3-base",
@@ -331226,7 +330390,7 @@
   {
    "kit": "makeup",
    "name": "lotion-pump-large",
-   "hash": "89889bf7b5",
+   "hash": "58193af7fa",
    "kind": "vessel-bottle-pump",
    "size": "s",
    "wdh": [
@@ -331245,8 +330409,8 @@
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0702,
-   "minWall": 0.0047,
-   "thick": 0.3002,
+   "minWall": 0.0057,
+   "thick": 0.3007,
    "avgTri": 0.0002,
    "anglePct": 13,
    "pieces": 7,
@@ -331266,14 +330430,7 @@
     "plastic"
    ],
    "variant": "makeup/lotion-pump-large",
-   "thickRel": 1.07,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0047 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.07
   },
   {
    "kit": "makeup",
@@ -332065,7 +331222,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0099 wants min 0.026"
+     "text": "G27 minWall 0.0099 wants min 0.012"
     }
    ]
   },
@@ -332171,7 +331328,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0105 wants min 0.026"
+     "text": "G27 minWall 0.0105 wants min 0.012"
     }
    ]
   },
@@ -332670,7 +331827,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0097 wants min 0.026"
+     "text": "G27 minWall 0.0097 wants min 0.012"
     }
    ]
   },
@@ -332723,7 +331880,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0087 wants min 0.026"
+     "text": "G27 minWall 0.0087 wants min 0.012"
     }
    ]
   },
@@ -333798,7 +332955,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ],
    "mark": [
@@ -340117,7 +339274,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0069 wants min 0.026"
+     "text": "G27 minWall 0.0069 wants min 0.012"
     }
    ]
   },
@@ -340470,7 +339627,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0119 wants min 0.026"
+     "text": "G27 minWall 0.0119 wants min 0.012"
     }
    ]
   },
@@ -346074,7 +345231,7 @@
   {
    "kit": "quat-apocalypse",
    "name": "survivor-lis",
-   "hash": "7278780517",
+   "hash": "10078ad5e1",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
@@ -346087,13 +345244,13 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 622400,
+   "bytes": 656604,
    "vtx": 3608,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0263,
-   "minWall": 0.0046,
+   "minWall": 0.0056,
    "thick": 0.0798,
    "avgTri": 0.00017,
    "anglePct": 5,
@@ -346149,9 +345306,9 @@
    "thickRel": 0.62,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0046 wants min 0.005"
+     "text": "G27 minWall 0.0056 wants min 0.012"
     }
    ]
   },
@@ -346243,7 +345400,7 @@
   {
    "kit": "quat-apocalypse",
    "name": "survivor-sam",
-   "hash": "a1b78c56ac",
+   "hash": "3c66a75a9a",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
@@ -346256,13 +345413,13 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 672340,
+   "bytes": 706348,
    "vtx": 4369,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0261,
-   "minWall": 0.0029,
+   "minWall": 0.0054,
    "thick": 0.0924,
    "avgTri": 0.00015,
    "anglePct": 10,
@@ -346317,9 +345474,9 @@
    "thickRel": 0.72,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0029 wants min 0.005"
+     "text": "G27 minWall 0.0054 wants min 0.012"
     }
    ]
   },
@@ -347061,11 +346218,6 @@
      "level": "error",
      "check": "backface",
      "text": "12.7% of view 0/-89.9 over 5.0%: open 100.0%"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0155 wants min 0.026"
     }
    ]
   },
@@ -347149,14 +346301,14 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0119 wants min 0.026"
+     "text": "G27 minWall 0.0119 wants min 0.012"
     }
    ]
   },
   {
    "kit": "quat-apocalypse",
    "name": "zombie-green",
-   "hash": "265a0953ca",
+   "hash": "cdd9170cd2",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -347169,14 +346321,14 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 689000,
+   "bytes": 718724,
    "vtx": 4875,
    "gridMod": true,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
+   "minEdge": 0.001,
    "minTube": 0.0381,
-   "minWall": 0.0041,
+   "minWall": 0.008,
    "thick": 0.1001,
    "avgTri": 0.00011,
    "anglePct": 3,
@@ -347243,9 +346395,9 @@
      "text": "3.2% of view 0/-89.9 over 0.5%: open 73.0%, inverted 27.0%"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0041 wants min 0.005"
+     "text": "G27 minWall 0.008 wants min 0.012"
     }
    ]
   },
@@ -347316,7 +346468,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0115 wants min 0.026"
+     "text": "G27 minWall 0.0115 wants min 0.012"
     }
    ]
   },
@@ -349687,7 +348839,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
+     "text": "G27 minWall 0.0065 wants min 0.012"
     }
    ]
   },
@@ -349755,7 +348907,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0063 wants min 0.026"
+     "text": "G27 minWall 0.0063 wants min 0.012"
     }
    ]
   },
@@ -349827,7 +348979,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -349892,19 +349044,12 @@
     "Walk"
    ],
    "variant": "quat-cyberpunk/robot-large",
-   "thickRel": 1.72,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0254 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.72
   },
   {
    "kit": "quat-cyberpunk",
    "name": "robot-legs-gun",
-   "hash": "f1a4747af1",
+   "hash": "b2cb5f4d16",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -349917,13 +349062,13 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 271812,
+   "bytes": 276700,
    "vtx": 3321,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0319,
-   "minWall": 0.0044,
+   "minWall": 0.0055,
    "thick": 0.1217,
    "avgTri": 0.00042,
    "anglePct": 35,
@@ -349964,9 +349109,9 @@
    "thickRel": 1,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0044 wants min 0.005"
+     "text": "G27 minWall 0.0055 wants min 0.012"
     }
    ]
   },
@@ -350030,14 +349175,7 @@
     "Walk"
    ],
    "variant": "quat-cyberpunk/robot-legs",
-   "thickRel": 1.4,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0134 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.4
   },
   {
    "kit": "quat-cyberpunk",
@@ -352620,14 +351758,7 @@
     "Flying",
     "HitRecieve"
    ],
-   "thickRel": 1.67,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0169 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.67
   },
   {
    "kit": "quat-enemies",
@@ -353081,11 +352212,6 @@
      "level": "warning",
      "check": "size",
      "text": "high 0.968 over max 0.9 (actor-figure)"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0137 wants min 0.026"
     }
    ]
   },
@@ -353906,7 +353032,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
+     "text": "G27 minWall 0.0064 wants min 0.012"
     }
    ]
   },
@@ -354150,14 +353276,9 @@
      "text": "I01 thickRel 0.37 wants min 0.5"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.012 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
@@ -354311,7 +353432,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0063 wants min 0.026"
+     "text": "G27 minWall 0.0063 wants min 0.012"
     }
    ]
   },
@@ -354890,7 +354011,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0077 wants min 0.026"
+     "text": "G27 minWall 0.0077 wants min 0.012"
     }
    ]
   },
@@ -356093,14 +355214,7 @@
     "wood-light"
    ],
    "variant": "quat-fishing/dock-long",
-   "thickRel": 1.59,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0228 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.59
   },
   {
    "kit": "quat-fishing",
@@ -356149,14 +355263,7 @@
     "wood-light"
    ],
    "variant": "quat-fishing/dock-long",
-   "thickRel": 1.56,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0242 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.56
   },
   {
    "kit": "quat-fishing",
@@ -356201,14 +355308,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.84,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0152 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.84
   },
   {
    "kit": "quat-fishing",
@@ -356257,14 +355357,7 @@
     "wood-light"
    ],
    "variant": "quat-fishing/dock-long",
-   "thickRel": 0.95,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0241 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.95
   },
   {
    "kit": "quat-fishing",
@@ -359098,7 +358191,7 @@
     "qua",
     "special-food"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.62
   },
   {
    "kit": "quat-food",
@@ -360424,13 +359517,13 @@
   {
    "kit": "quat-food",
    "name": "spoon",
-   "hash": "84d143a437",
+   "hash": "1bc0a522d9",
    "kind": "handheldtool-utensil-spoon",
    "size": "s",
    "wdh": [
     0.075,
-    0.017,
-    0.24
+    0.018,
+    0.241
    ],
    "tris": 132,
    "tpu": 385,
@@ -360442,11 +359535,11 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.005,
-   "minTube": 0.0048,
-   "minWall": 0.0046,
-   "thick": 0.1188,
-   "avgTri": 0.00013,
-   "anglePct": 31,
+   "minTube": 0.0059,
+   "minWall": 0.0053,
+   "thick": 0.1222,
+   "avgTri": 0.00014,
+   "anglePct": 21,
    "pieces": 2,
    "vpt": 2.58,
    "cells": [
@@ -360460,19 +359553,7 @@
     "qua"
    ],
    "variant": "quat-food/cutlery-set",
-   "thickRel": 0.79,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0048 wants min 0.005"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0046 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.81
   },
   {
    "kit": "quat-food",
@@ -360763,26 +359844,26 @@
   {
    "kit": "quat-food",
    "name": "turnip",
-   "hash": "c6e494c953",
+   "hash": "b2c87305be",
    "kind": "food-produce-vegetable-root",
    "size": "s",
    "wdh": [
+    0.126,
     0.125,
-    0.123,
-    0.28
+    0.281
    ],
    "tris": 976,
    "tpu": 2845,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 69764,
+   "bytes": 69760,
    "vtx": 1953,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0038,
-   "thick": 0.1216,
+   "minWall": 0.0053,
+   "thick": 0.1203,
    "avgTri": 0.00006,
    "anglePct": 2,
    "pieces": 5,
@@ -360802,12 +359883,12 @@
     "qua",
     "special-food"
    ],
-   "thickRel": 1,
+   "thickRel": 0.99,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0038 wants min 0.005"
+     "text": "G27 minWall 0.0053 wants min 0.012"
     }
    ]
   },
@@ -361159,7 +360240,7 @@
   {
    "kit": "quat-furniture",
    "name": "desk",
-   "hash": "067bad01ba",
+   "hash": "4272c9df14",
    "kind": "householdfurnishing-furniture-table-desk",
    "size": "m",
    "wdh": [
@@ -361167,23 +360248,23 @@
     0.411,
     0.352
    ],
-   "tris": 1824,
-   "tpu": 5318,
+   "tris": 1554,
+   "tpu": 4531,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 79044,
+   "bytes": 77424,
    "vtx": 2064,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0022,
+   "minTube": 0.015,
    "minWall": 0.0148,
    "thick": 0.1636,
-   "avgTri": 0.00152,
+   "avgTri": 0.00169,
    "anglePct": 86,
-   "pieces": 9,
-   "vpt": 1.13,
+   "pieces": 10,
+   "vpt": 1.33,
    "cells": [
     "1,0",
     "2,0",
@@ -361200,19 +360281,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.23,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "tpu",
-     "text": "tpu 5318 over max 5000 (householdfurnishing-furniture-table)"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0022 wants min 0.012"
-    }
-   ]
+   "thickRel": 1.23
   },
   {
    "kit": "quat-furniture",
@@ -361662,7 +360731,7 @@
   {
    "kit": "quat-furniture",
    "name": "table-2",
-   "hash": "d7a43a4b70",
+   "hash": "b282b3ea29",
    "kind": "householdfurnishing-furniture-table",
    "size": "m",
    "wdh": [
@@ -361680,7 +360749,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minTube": 0.011,
+   "minTube": 0.0123,
    "minWall": 0.0132,
    "thick": 0.0862,
    "avgTri": 0.00195,
@@ -361701,14 +360770,7 @@
     "wood-mid"
    ],
    "variant": "quat-furniture/table",
-   "thickRel": 0.85,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.011 wants min 0.012"
-    }
-   ]
+   "thickRel": 0.85
   },
   {
    "kit": "quat-furniture",
@@ -364088,19 +363150,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.81,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.017 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0139 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.81
   },
   {
    "kit": "quat-interior",
@@ -368887,14 +367937,7 @@
     "spin"
    ],
    "variant": "quat-medieval/well-anim",
-   "thickRel": 1,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0169 wants min 0.026"
-    }
-   ]
+   "thickRel": 1
   },
   {
    "kit": "quat-medieval",
@@ -368947,14 +367990,7 @@
     "wood-dark"
    ],
    "variant": "quat-medieval/well-anim",
-   "thickRel": 0.99,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0169 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.99
   },
   {
    "kit": "quat-medieval",
@@ -369113,14 +368149,7 @@
    "anim": [
     "Alien_Idle"
    ],
-   "thickRel": 2.15,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0125 wants min 0.026"
-    }
-   ]
+   "thickRel": 2.15
   },
   {
    "kit": "quat-megakit",
@@ -371599,14 +370628,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.74,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0153 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.74
   },
   {
    "kit": "quat-monsters",
@@ -371665,12 +370687,12 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.12,
+   "thickRel": 1.11,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0091 wants min 0.026"
+     "text": "G27 minWall 0.0091 wants min 0.012"
     }
    ]
   },
@@ -371731,14 +370753,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.41,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0127 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.41
   },
   {
    "kit": "quat-monsters",
@@ -371799,14 +370814,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.53,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0137 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.53
   },
   {
    "kit": "quat-monsters",
@@ -371863,14 +370871,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.41,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.015 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.41
   },
   {
    "kit": "quat-monsters",
@@ -372020,7 +371021,7 @@
   {
    "kit": "quat-monsters",
    "name": "bunny",
-   "hash": "5b06b54008",
+   "hash": "4fb5b4db93",
    "kind": "actor-figure",
    "size": "m",
    "wdh": [
@@ -372038,7 +371039,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minTube": 0.0116,
+   "minTube": 0.0124,
    "minWall": 0.005,
    "thick": 0.0867,
    "avgTri": 0.00021,
@@ -372086,14 +371087,9 @@
    "thickRel": 0.72,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0116 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.005 wants min 0.026"
+     "text": "G27 minWall 0.005 wants min 0.012"
     }
    ]
   },
@@ -372160,7 +371156,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0082 wants min 0.026"
+     "text": "G27 minWall 0.0082 wants min 0.012"
     }
    ]
   },
@@ -372232,7 +371228,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0057 wants min 0.026"
+     "text": "G27 minWall 0.0057 wants min 0.012"
     }
    ]
   },
@@ -372294,12 +371290,12 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.92,
+   "thickRel": 1.91,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.01 wants min 0.026"
+     "text": "G27 minWall 0.01 wants min 0.012"
     }
    ]
   },
@@ -372423,7 +371419,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0097 wants min 0.026"
+     "text": "G27 minWall 0.0097 wants min 0.012"
     }
    ]
   },
@@ -372493,7 +371489,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0052 wants min 0.026"
+     "text": "G27 minWall 0.0052 wants min 0.012"
     }
    ]
   },
@@ -372560,14 +371556,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.83,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0143 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.83
   },
   {
    "kit": "quat-monsters",
@@ -372629,7 +371618,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.008 wants min 0.026"
+     "text": "G27 minWall 0.008 wants min 0.012"
     }
    ]
   },
@@ -372688,14 +371677,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.17,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0121 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.17
   },
   {
    "kit": "quat-monsters",
@@ -372757,14 +371739,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.2,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0224 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.2
   },
   {
    "kit": "quat-monsters",
@@ -372836,7 +371811,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0108 wants min 0.026"
+     "text": "G27 minWall 0.0108 wants min 0.012"
     }
    ]
   },
@@ -373011,14 +371986,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.08,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0127 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.08
   },
   {
    "kit": "quat-monsters",
@@ -373080,7 +372048,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.009 wants min 0.026"
+     "text": "G27 minWall 0.009 wants min 0.012"
     }
    ]
   },
@@ -373139,14 +372107,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.16,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.012 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.16
   },
   {
    "kit": "quat-monsters",
@@ -373212,7 +372173,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0078 wants min 0.026"
+     "text": "G27 minWall 0.0078 wants min 0.012"
     }
    ]
   },
@@ -373276,7 +372237,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0107 wants min 0.026"
+     "text": "G27 minWall 0.0107 wants min 0.012"
     }
    ]
   },
@@ -373390,14 +372351,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.53,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0185 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.53
   },
   {
    "kit": "quat-monsters",
@@ -373452,7 +372406,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.05
   },
   {
    "kit": "quat-monsters",
@@ -373517,14 +372471,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.91,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0188 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.91
   },
   {
    "kit": "quat-monsters",
@@ -373588,7 +372535,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.54,
+   "thickRel": 1.53,
    "lint": [
     {
      "level": "error",
@@ -373734,11 +372681,6 @@
      "level": "error",
      "check": "backface",
      "text": "0.6% of view 180/20 over 0.5%: open 100.0%"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0242 wants min 0.026"
     }
    ]
   },
@@ -373800,14 +372742,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.76,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0212 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.76
   },
   {
    "kit": "quat-monsters",
@@ -373877,14 +372812,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.85,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0123 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.85
   },
   {
    "kit": "quat-monsters",
@@ -373955,11 +372883,6 @@
      "level": "error",
      "check": "measures",
      "text": "G14 bands 7 wants max 6"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0222 wants min 0.026"
     }
    ]
   },
@@ -374049,7 +372972,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.007 wants min 0.026"
+     "text": "G27 minWall 0.007 wants min 0.012"
     }
    ]
   },
@@ -374234,7 +373157,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0104 wants min 0.026"
+     "text": "G27 minWall 0.0104 wants min 0.012"
     }
    ]
   },
@@ -374300,7 +373223,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0051 wants min 0.026"
+     "text": "G27 minWall 0.0051 wants min 0.012"
     }
    ]
   },
@@ -374362,14 +373285,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.55,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.017 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.55
   },
   {
    "kit": "quat-monsters",
@@ -374503,7 +373419,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0097 wants min 0.026"
+     "text": "G27 minWall 0.0097 wants min 0.012"
     }
    ]
   },
@@ -378245,14 +377161,7 @@
     "textile-cloth-light",
     "textile-rope"
    ],
-   "thickRel": 1,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0236 wants min 0.026"
-    }
-   ]
+   "thickRel": 1
   },
   {
    "kit": "quat-pirate",
@@ -380492,7 +379401,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0116 wants min 0.026"
+     "text": "G27 minWall 0.0116 wants min 0.012"
     }
    ]
   },
@@ -380587,7 +379496,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0084 wants min 0.026"
+     "text": "G27 minWall 0.0084 wants min 0.012"
     }
    ]
   },
@@ -380883,7 +379792,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0056 wants min 0.026"
+     "text": "G27 minWall 0.0056 wants min 0.012"
     }
    ],
    "mark": [
@@ -380962,7 +379871,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0055 wants min 0.026"
+     "text": "G27 minWall 0.0055 wants min 0.012"
     }
    ],
    "mark": [
@@ -383868,7 +382777,7 @@
   {
    "kit": "quat-props",
    "name": "pouch-large",
-   "hash": "4e3f1bc3c5",
+   "hash": "412d45aed1",
    "kind": "actor-worn-apparel-bag",
    "size": "s",
    "wdh": [
@@ -383885,11 +382794,11 @@
    "vtx": 1137,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minWall": 0.0036,
-   "thick": 0.2169,
+   "minEdge": 0.001,
+   "minWall": 0.0054,
+   "thick": 0.2182,
    "avgTri": 0.00006,
-   "anglePct": 17,
+   "anglePct": 15,
    "pieces": 11,
    "vpt": 1.21,
    "cells": [
@@ -383905,14 +382814,7 @@
     "metal-iron-mid",
     "qua"
    ],
-   "thickRel": 1.12,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0036 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.12
   },
   {
    "kit": "quat-props",
@@ -384353,14 +383255,9 @@
      "text": "longest 1.136 over max 0.95 (vehicle-land-handcart)"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.012 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -385142,7 +384039,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0066 wants min 0.026"
+     "text": "G27 minWall 0.0066 wants min 0.012"
     }
    ]
   },
@@ -385188,14 +384085,7 @@
     "qua"
    ],
    "variant": "quat-rpg/armor-horned",
-   "thickRel": 1.36,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0191 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.36
   },
   {
    "kit": "quat-rpg",
@@ -385240,7 +384130,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0067 wants min 0.026"
+     "text": "G27 minWall 0.0067 wants min 0.012"
     }
    ]
   },
@@ -385288,7 +384178,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0066 wants min 0.026"
+     "text": "G27 minWall 0.0066 wants min 0.012"
     }
    ]
   },
@@ -385336,7 +384226,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0066 wants min 0.026"
+     "text": "G27 minWall 0.0066 wants min 0.012"
     }
    ]
   },
@@ -385539,7 +384429,7 @@
   {
    "kit": "quat-rpg",
    "name": "backpack",
-   "hash": "329ea50358",
+   "hash": "105abd5595",
    "kind": "actor-worn-apparel-bag",
    "size": "s",
    "wdh": [
@@ -385558,7 +384448,7 @@
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0069,
-   "minWall": 0.0046,
+   "minWall": 0.005,
    "thick": 0.1873,
    "avgTri": 0.0001,
    "anglePct": 15,
@@ -385579,23 +384469,16 @@
     "qua",
     "robin-hood"
    ],
-   "thickRel": 0.96,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0046 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.96
   },
   {
    "kit": "quat-rpg",
    "name": "bag",
-   "hash": "7cced21194",
+   "hash": "ee53a10178",
    "kind": "actor-worn-apparel-bag",
    "size": "s",
    "wdh": [
-    0.114,
+    0.116,
     0.069,
     0.089
    ],
@@ -385609,9 +384492,8 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0084,
-   "minWall": 0.0037,
-   "thick": 0.2252,
+   "minWall": 0.0055,
+   "thick": 0.2259,
    "avgTri": 0.00005,
    "anglePct": 11,
    "pieces": 6,
@@ -385631,14 +384513,7 @@
     "qua",
     "robin-hood"
    ],
-   "thickRel": 1.16,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0037 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.16
   },
   {
    "kit": "quat-rpg",
@@ -386403,7 +385278,7 @@
   {
    "kit": "quat-rpg",
    "name": "coin-skull",
-   "hash": "dd0ee0dafa",
+   "hash": "c169c55fb0",
    "kind": "resource-currency-coin",
    "size": "s",
    "wdh": [
@@ -386421,10 +385296,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minWall": 0.0045,
-   "thick": 0.094,
+   "minWall": 0.0055,
+   "thick": 0.0941,
    "avgTri": 0.00004,
-   "anglePct": 43,
+   "anglePct": 41,
    "pieces": 2,
    "vpt": 1.68,
    "cells": [
@@ -386439,14 +385314,7 @@
     "qua"
    ],
    "variant": "quat-rpg/coin",
-   "thickRel": 0.8,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0045 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.8
   },
   {
    "kit": "quat-rpg",
@@ -386755,7 +385623,7 @@
     "leather",
     "qua"
    ],
-   "thickRel": 1.29
+   "thickRel": 1.28
   },
   {
    "kit": "quat-rpg",
@@ -387110,7 +385978,7 @@
     "textile-rope"
    ],
    "variant": "quat-rpg/necklace-1",
-   "thickRel": 0.65
+   "thickRel": 0.64
   },
   {
    "kit": "quat-rpg",
@@ -387207,7 +386075,7 @@
     "textile-rope"
    ],
    "variant": "quat-rpg/necklace-1",
-   "thickRel": 0.59
+   "thickRel": 0.58
   },
   {
    "kit": "quat-rpg",
@@ -387250,14 +386118,7 @@
     "pickup",
     "qua"
    ],
-   "thickRel": 1.07,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0179 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.07
   },
   {
    "kit": "quat-rpg",
@@ -388584,28 +387445,28 @@
   {
    "kit": "quat-rpg",
    "name": "ring-1",
-   "hash": "8d1f448863",
+   "hash": "6b9e06f8ef",
    "kind": "actor-worn-apparel-jewellery-ring",
    "size": "s",
    "wdh": [
-    0.069,
+    0.071,
     0.013,
-    0.068
+    0.07
    ],
    "tris": 150,
    "tpu": 437,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 6600,
+   "bytes": 6668,
    "vtx": 135,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0036,
-   "thick": 0.049,
-   "avgTri": 0.00004,
-   "anglePct": 8,
+   "minEdge": 0.005,
+   "minWall": 0.0056,
+   "thick": 0.0582,
+   "avgTri": 0.00005,
+   "anglePct": 7,
    "pieces": 1,
    "vpt": 0.9,
    "cells": [
@@ -388620,23 +387481,16 @@
     "qua"
    ],
    "variant": "quat-rpg/ring-2",
-   "thickRel": 0.73,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0036 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.87
   },
   {
    "kit": "quat-rpg",
    "name": "ring-2",
-   "hash": "8c5e08a5fa",
+   "hash": "f1cbef25d9",
    "kind": "actor-worn-apparel-jewellery-ring",
    "size": "s",
    "wdh": [
-    0.07,
+    0.071,
     0.03,
     0.069
    ],
@@ -388649,11 +387503,11 @@
    "vtx": 442,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0034,
-   "thick": 0.0466,
-   "avgTri": 0.00003,
-   "anglePct": 2,
+   "minEdge": 0.005,
+   "minWall": 0.0057,
+   "thick": 0.0572,
+   "avgTri": 0.00004,
+   "anglePct": 4,
    "pieces": 1,
    "vpt": 2.05,
    "cells": [
@@ -388668,14 +387522,7 @@
     "qua"
    ],
    "variant": "quat-rpg/ring-2",
-   "thickRel": 0.7,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0034 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.85
   },
   {
    "kit": "quat-rpg",
@@ -388724,27 +387571,27 @@
   {
    "kit": "quat-rpg",
    "name": "ring-4",
-   "hash": "07c719b03c",
+   "hash": "cb4c19197a",
    "kind": "actor-worn-apparel-jewellery-ring",
    "size": "s",
    "wdh": [
-    0.069,
+    0.071,
     0.013,
-    0.08
+    0.081
    ],
    "tris": 396,
    "tpu": 1155,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 20948,
+   "bytes": 21012,
    "vtx": 537,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0036,
-   "thick": 0.0604,
-   "avgTri": 0.00002,
+   "minWall": 0.005,
+   "thick": 0.066,
+   "avgTri": 0.00003,
    "anglePct": 10,
    "pieces": 4,
    "vpt": 1.36,
@@ -388763,24 +387610,17 @@
     "qua"
    ],
    "variant": "quat-rpg/ring-3",
-   "thickRel": 0.9,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0036 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.99
   },
   {
    "kit": "quat-rpg",
    "name": "ring-5",
-   "hash": "507b5fc64a",
+   "hash": "b567d27773",
    "kind": "actor-worn-apparel-jewellery-ring",
    "size": "s",
    "wdh": [
     0.068,
-    0.031,
+    0.032,
     0.08
    ],
    "tris": 386,
@@ -388788,15 +387628,15 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 30332,
+   "bytes": 30328,
    "vtx": 832,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0036,
-   "thick": 0.0879,
+   "minWall": 0.0056,
+   "thick": 0.0939,
    "avgTri": 0.00003,
-   "anglePct": 19,
+   "anglePct": 18,
    "pieces": 4,
    "vpt": 2.16,
    "cells": [
@@ -388814,19 +387654,12 @@
     "qua"
    ],
    "variant": "quat-rpg/ring-3",
-   "thickRel": 1.31,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0036 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.4
   },
   {
    "kit": "quat-rpg",
    "name": "ring-6",
-   "hash": "d51db2fd32",
+   "hash": "da3ff9ffed",
    "kind": "actor-worn-apparel-jewellery-ring",
    "size": "s",
    "wdh": [
@@ -388844,10 +387677,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minWall": 0.0034,
-   "thick": 0.0747,
-   "avgTri": 0.00003,
-   "anglePct": 15,
+   "minWall": 0.0055,
+   "thick": 0.0769,
+   "avgTri": 0.00004,
+   "anglePct": 13,
    "pieces": 3,
    "vpt": 2.01,
    "cells": [
@@ -388865,24 +387698,17 @@
     "qua"
    ],
    "variant": "quat-rpg/ring-3",
-   "thickRel": 1.11,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0034 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.15
   },
   {
    "kit": "quat-rpg",
    "name": "ring-7",
-   "hash": "d2f5ad0420",
+   "hash": "6119327ae8",
    "kind": "actor-worn-apparel-jewellery-ring",
    "size": "s",
    "wdh": [
     0.067,
-    0.021,
+    0.023,
     0.067
    ],
    "tris": 270,
@@ -388890,15 +387716,15 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 11168,
+   "bytes": 11164,
    "vtx": 255,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minWall": 0.0027,
-   "thick": 0.05,
+   "minWall": 0.0056,
+   "thick": 0.0648,
    "avgTri": 0.00004,
-   "anglePct": 9,
+   "anglePct": 8,
    "pieces": 1,
    "vpt": 0.94,
    "cells": [
@@ -388913,14 +387739,7 @@
     "qua"
    ],
    "variant": "quat-rpg/ring-2",
-   "thickRel": 0.75,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0027 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.97
   },
   {
    "kit": "quat-rpg",
@@ -389511,7 +388330,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
+     "text": "G27 minWall 0.0065 wants min 0.012"
     }
    ]
   },
@@ -389559,7 +388378,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
+     "text": "G27 minWall 0.0065 wants min 0.012"
     }
    ]
   },
@@ -390337,11 +389156,6 @@
      "level": "warning",
      "check": "size",
      "text": "high 1.589 over max 1.3 (buildpart-fixed-door-double)"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.02 wants min 0.026"
     }
    ]
   },
@@ -392098,7 +390912,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
+     "text": "G27 minWall 0.0064 wants min 0.012"
     }
    ]
   },
@@ -392708,14 +391522,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.15,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0226 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.15
   },
   {
    "kit": "quat-scifi-mod",
@@ -394257,7 +393064,7 @@
   {
    "kit": "quat-shoot",
    "name": "character-enemy",
-   "hash": "b25d40f3a4",
+   "hash": "a190bf4b06",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
@@ -394270,13 +393077,13 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 820872,
+   "bytes": 839292,
    "vtx": 9693,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0287,
-   "minWall": 0.0035,
+   "minTube": 0.0286,
+   "minWall": 0.005,
    "thick": 0.0989,
    "avgTri": 0.00042,
    "anglePct": 10,
@@ -394330,16 +393137,16 @@
    "thickRel": 0.77,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0035 wants min 0.005"
+     "text": "G27 minWall 0.005 wants min 0.012"
     }
    ]
   },
   {
    "kit": "quat-shoot",
    "name": "character-hazmat",
-   "hash": "8fb4d73df6",
+   "hash": "ae166c88c7",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
@@ -394352,13 +393159,13 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 833760,
+   "bytes": 851348,
    "vtx": 10068,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0287,
-   "minWall": 0.0035,
+   "minWall": 0.0053,
    "thick": 0.1047,
    "avgTri": 0.00038,
    "anglePct": 10,
@@ -394411,16 +393218,16 @@
    "thickRel": 0.81,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0035 wants min 0.005"
+     "text": "G27 minWall 0.0053 wants min 0.012"
     }
    ]
   },
   {
    "kit": "quat-shoot",
    "name": "character-soldier",
-   "hash": "707a7f1b8b",
+   "hash": "fc62fa0df0",
    "kind": "actor-figure-human",
    "size": "m",
    "wdh": [
@@ -394433,13 +393240,13 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 827348,
+   "bytes": 840788,
    "vtx": 10741,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0287,
-   "minWall": 0.0018,
+   "minTube": 0.0286,
+   "minWall": 0.0053,
    "thick": 0.0993,
    "avgTri": 0.0004,
    "anglePct": 10,
@@ -394490,9 +393297,9 @@
    "thickRel": 0.77,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0018 wants min 0.005"
+     "text": "G27 minWall 0.0053 wants min 0.012"
     }
    ]
   },
@@ -394927,7 +393734,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
@@ -395026,7 +393833,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
@@ -395843,12 +394650,12 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.76,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0074 wants min 0.026"
+     "text": "G27 minWall 0.0074 wants min 0.012"
     }
    ]
   },
@@ -397104,7 +395911,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0056 wants min 0.026"
+     "text": "G27 minWall 0.0056 wants min 0.012"
     }
    ]
   },
@@ -397185,7 +395992,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0057 wants min 0.026"
+     "text": "G27 minWall 0.0057 wants min 0.012"
     }
    ]
   },
@@ -397268,7 +396075,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.006 wants min 0.026"
+     "text": "G27 minWall 0.006 wants min 0.012"
     }
    ]
   },
@@ -397853,7 +396660,7 @@
   {
    "kit": "quat-space",
    "name": "mech-bug",
-   "hash": "33053eefcf",
+   "hash": "71f8b26f49",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -397866,13 +396673,13 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 351424,
+   "bytes": 363252,
    "vtx": 3244,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minTube": 0.026,
-   "minWall": 0.0027,
+   "minTube": 0.0272,
+   "minWall": 0.0057,
    "thick": 0.0986,
    "avgTri": 0.00057,
    "anglePct": 37,
@@ -397923,9 +396730,9 @@
    "thickRel": 0.81,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0027 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.012"
     }
    ]
   },
@@ -398005,7 +396812,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -398085,14 +396892,14 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0084 wants min 0.026"
+     "text": "G27 minWall 0.0084 wants min 0.012"
     }
    ]
   },
   {
    "kit": "quat-space",
    "name": "mech-frog",
-   "hash": "1d04833a85",
+   "hash": "2b8823eb11",
    "kind": "actor-figure-robot",
    "size": "m",
    "wdh": [
@@ -398105,16 +396912,16 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 403196,
+   "bytes": 414964,
    "vtx": 4185,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0559,
-   "minWall": 0.0021,
-   "thick": 0.0924,
+   "minTube": 0.0578,
+   "minWall": 0.0052,
+   "thick": 0.0923,
    "avgTri": 0.00086,
-   "anglePct": 50,
+   "anglePct": 49,
    "pieces": 53,
    "vpt": 1.15,
    "cells": [
@@ -398164,9 +396971,9 @@
    "thickRel": 0.76,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0021 wants min 0.005"
+     "text": "G27 minWall 0.0052 wants min 0.012"
     }
    ]
   },
@@ -399134,7 +397941,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
+     "text": "G27 minWall 0.0064 wants min 0.012"
     }
    ]
   },
@@ -400069,14 +398876,7 @@
     "space"
    ],
    "variant": "quat-space/ramp",
-   "thickRel": 1.4,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0165 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.4
   },
   {
    "kit": "quat-space",
@@ -400400,7 +399200,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
+     "text": "G27 minWall 0.0065 wants min 0.012"
     }
    ]
   },
@@ -400449,7 +399249,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0095 wants min 0.026"
+     "text": "G27 minWall 0.0095 wants min 0.012"
     }
    ]
   },
@@ -400587,7 +399387,7 @@
   {
    "kit": "quat-survival",
    "name": "compass-anim",
-   "hash": "ea8e8a6400",
+   "hash": "2ba2644b89",
    "kind": "device-instrument-measuring-compass",
    "size": "s",
    "wdh": [
@@ -400605,10 +399405,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0029,
-   "thick": 0.0885,
+   "minWall": 0.0054,
+   "thick": 0.0886,
    "avgTri": 0.00007,
-   "anglePct": 45,
+   "anglePct": 43,
    "pieces": 10,
    "vpt": 0.99,
    "cells": [
@@ -400643,16 +399443,16 @@
    "thickRel": 0.8,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0029 wants min 0.005"
+     "text": "G27 minWall 0.0054 wants min 0.012"
     }
    ]
   },
   {
    "kit": "quat-survival",
    "name": "compass",
-   "hash": "3acaeee135",
+   "hash": "13803ceb0b",
    "kind": "device-instrument-measuring-compass",
    "size": "s",
    "wdh": [
@@ -400669,11 +399469,11 @@
    "vtx": 692,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minWall": 0.0029,
-   "thick": 0.0885,
+   "minEdge": 0,
+   "minWall": 0.0056,
+   "thick": 0.0895,
    "avgTri": 0.00007,
-   "anglePct": 45,
+   "anglePct": 44,
    "pieces": 10,
    "vpt": 0.99,
    "cells": [
@@ -400695,12 +399495,12 @@
     "qua"
    ],
    "variant": "quat-survival/compass-anim",
-   "thickRel": 0.8,
+   "thickRel": 0.81,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0029 wants min 0.005"
+     "text": "G27 minWall 0.0056 wants min 0.012"
     }
    ]
   },
@@ -401520,14 +400320,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.16,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0121 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.15
   },
   {
    "kit": "quat-survival",
@@ -404054,7 +402847,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0067 wants min 0.026"
+     "text": "G27 minWall 0.0067 wants min 0.012"
     }
    ]
   },
@@ -404225,7 +403018,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0112 wants min 0.026"
+     "text": "G27 minWall 0.0112 wants min 0.012"
     }
    ]
   },
@@ -404391,14 +403184,7 @@
     "Wave",
     "Yes"
    ],
-   "thickRel": 0.79,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0173 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.79
   },
   {
    "kit": "quat-sushi",
@@ -404483,7 +403269,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.011 wants min 0.026"
+     "text": "G27 minWall 0.011 wants min 0.012"
     }
    ]
   },
@@ -405392,7 +404178,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.011 wants min 0.026"
+     "text": "G27 minWall 0.011 wants min 0.012"
     }
    ]
   },
@@ -408074,14 +406860,7 @@
     "plural",
     "qua"
    ],
-   "variant": "quat-town/farm-field-c",
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0155 wants min 0.026"
-    }
-   ]
+   "variant": "quat-town/farm-field-c"
   },
   {
    "kit": "quat-town",
@@ -408136,7 +406915,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0065 wants min 0.026"
+     "text": "G27 minWall 0.0065 wants min 0.012"
     }
    ]
   },
@@ -409935,19 +408714,7 @@
     "wood-light"
    ],
    "variant": "quat-town/port-2-a",
-   "thickRel": 0.97,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0228 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0131 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.97
   },
   {
    "kit": "quat-town",
@@ -410004,14 +408771,7 @@
     "wood-light"
    ],
    "variant": "quat-town/port-2-a",
-   "thickRel": 1.13,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0227 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.13
   },
   {
    "kit": "quat-town",
@@ -411538,7 +410298,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0071 wants min 0.026"
+     "text": "G27 minWall 0.0071 wants min 0.012"
     }
    ],
    "mark": [
@@ -411600,7 +410360,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0071 wants min 0.026"
+     "text": "G27 minWall 0.0071 wants min 0.012"
     }
    ]
   },
@@ -412901,14 +411661,9 @@
    "thickRel": 0.97,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0167 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0067 wants min 0.026"
+     "text": "G27 minWall 0.0067 wants min 0.012"
     }
    ]
   },
@@ -413477,14 +412232,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.81,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0229 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.81
   },
   {
    "kit": "rgp-asia",
@@ -414542,7 +413290,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.01 wants min 0.026"
+     "text": "G27 minWall 0.01 wants min 0.012"
     }
    ]
   },
@@ -416230,14 +414978,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 1.8,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0143 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.8
   },
   {
    "kit": "rgp-cars",
@@ -416293,14 +415034,7 @@
     "plastic",
     "rgp"
    ],
-   "thickRel": 1.23,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0255 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.23
   },
   {
    "kit": "rgp-cars",
@@ -416360,7 +415094,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0101 wants min 0.026"
+     "text": "G27 minWall 0.0101 wants min 0.012"
     }
    ]
   },
@@ -416475,14 +415209,7 @@
     "rgp"
    ],
    "variant": "rgp-cars/ice-cream-truck-ivory",
-   "thickRel": 0.65,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0217 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.65
   },
   {
    "kit": "rgp-cars",
@@ -416536,14 +415263,7 @@
     "rgp"
    ],
    "variant": "rgp-cars/ice-cream-truck-ivory",
-   "thickRel": 0.65,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0216 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.65
   },
   {
    "kit": "rgp-cars",
@@ -417065,7 +415785,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0113 wants min 0.026"
+     "text": "G27 minWall 0.0113 wants min 0.012"
     }
    ]
   },
@@ -417116,7 +415836,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0111 wants min 0.026"
+     "text": "G27 minWall 0.0111 wants min 0.012"
     }
    ]
   },
@@ -417167,7 +415887,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.011 wants min 0.026"
+     "text": "G27 minWall 0.011 wants min 0.012"
     }
    ]
   },
@@ -417222,14 +415942,9 @@
      "text": "I01 thickRel 0.34 wants min 0.5"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0128 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
+     "text": "G27 minWall 0.0064 wants min 0.012"
     }
    ]
   },
@@ -417281,14 +415996,9 @@
    "thickRel": 1.6,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0134 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0113 wants min 0.026"
+     "text": "G27 minWall 0.0113 wants min 0.012"
     }
    ]
   },
@@ -417342,7 +416052,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0114 wants min 0.026"
+     "text": "G27 minWall 0.0114 wants min 0.012"
     }
    ]
   },
@@ -417399,7 +416109,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0072 wants min 0.026"
+     "text": "G27 minWall 0.0072 wants min 0.012"
     }
    ]
   },
@@ -417458,7 +416168,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0086 wants min 0.026"
+     "text": "G27 minWall 0.0086 wants min 0.012"
     }
    ]
   },
@@ -417512,7 +416222,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0101 wants min 0.026"
+     "text": "G27 minWall 0.0101 wants min 0.012"
     }
    ]
   },
@@ -417566,7 +416276,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0106 wants min 0.026"
+     "text": "G27 minWall 0.0106 wants min 0.012"
     }
    ]
   },
@@ -417617,19 +416327,7 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 1.22,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0247 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0207 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.22
   },
   {
    "kit": "rgp-medieval",
@@ -422000,14 +420698,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/pitchfork",
-   "thickRel": 1.01,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0239 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.01
   },
   {
    "kit": "rgp-medieval",
@@ -424447,7 +423138,7 @@
    "kit": "rgp-medieval",
    "collection": "rgp",
    "name": "shutter",
-   "hash": "6887a69937",
+   "hash": "0666065b9d",
    "kind": "buildpart-window",
    "size": "s",
    "wdh": [
@@ -424465,10 +423156,10 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minTube": 0.0091,
-   "minWall": 0.009,
-   "thick": 0.0933,
-   "avgTri": 0.00116,
+   "minTube": 0.0207,
+   "minWall": 0.0099,
+   "thick": 0.0934,
+   "avgTri": 0.00117,
    "anglePct": 86,
    "pieces": 30,
    "vpt": 1.7,
@@ -424489,14 +423180,9 @@
    ],
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0091 wants min 0.012"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.009 wants min 0.012"
+     "text": "G27 minWall 0.0099 wants min 0.012"
     }
    ]
   },
@@ -424872,11 +423558,6 @@
      "level": "warning",
      "check": "backface",
      "text": "0.4% of view 0/50 over 0.2%: open 100.0%"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0218 wants min 0.026"
     }
    ]
   },
@@ -425995,7 +424676,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.011 wants min 0.026"
+     "text": "G27 minWall 0.011 wants min 0.012"
     }
    ]
   },
@@ -427231,14 +425912,7 @@
     "wood-dark"
    ],
    "variant": "rgp-medieval/pitchfork",
-   "thickRel": 1,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0247 wants min 0.026"
-    }
-   ]
+   "thickRel": 1
   },
   {
    "kit": "rgp-props",
@@ -427816,7 +426490,7 @@
    "kit": "rgp-vintage",
    "collection": "rgp",
    "name": "clock",
-   "hash": "f47f6c8dff",
+   "hash": "9d5e129379",
    "kind": "device-instrument-measuring-clock-table",
    "size": "s",
    "wdh": [
@@ -427834,7 +426508,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0109,
+   "minTube": 0.0125,
    "minWall": 0.0064,
    "thick": 0.1102,
    "avgTri": 0.0003,
@@ -427865,7 +426539,7 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.0049,
+     "share": 0.0053,
      "view": "180/20",
      "causes": {
       "open": 1
@@ -427875,14 +426549,9 @@
    "thickRel": 0.94,
    "lint": [
     {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.5% of view 180/20 over 0.2%: open 100.0%"
-    },
-    {
      "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0109 wants min 0.012"
+     "check": "backface",
+     "text": "0.5% of view 180/20 over 0.5%: open 100.0%"
     },
     {
      "level": "warning",
@@ -429921,19 +428590,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.34,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0139 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0139 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.34
   },
   {
    "kit": "rgs-vehicles",
@@ -429988,14 +428645,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.02,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.024 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.02
   },
   {
    "kit": "rgs-vehicles",
@@ -430119,11 +428769,6 @@
      "level": "warning",
      "check": "measures",
      "text": "I01 thickRel 0.48 wants min 0.5"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0214 wants min 0.026"
     }
    ]
   },
@@ -430177,14 +428822,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.41,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0244 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.41
   },
   {
    "kit": "rocks",
@@ -437446,14 +436084,7 @@
     "metal-steel",
     "sq"
    ],
-   "thickRel": 0.84,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0194 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.84
   },
   {
    "kit": "sq-pool",
@@ -439368,7 +437999,7 @@
   {
    "kit": "styloo-farm",
    "name": "crate-open-slate",
-   "hash": "2f48c67828",
+   "hash": "dc51ecbb51",
    "kind": "storage-box-crate",
    "size": "m",
    "wdh": [
@@ -439387,9 +438018,9 @@
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0163,
-   "minWall": 0.0039,
+   "minWall": 0.0061,
    "thick": 0.0497,
-   "avgTri": 0.00157,
+   "avgTri": 0.00158,
    "anglePct": 63,
    "pieces": 36,
    "vpt": 1.56,
@@ -439407,19 +438038,12 @@
     "wood-mid"
    ],
    "variant": "styloo-farm/crate-open",
-   "thickRel": 0.22,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0039 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.22
   },
   {
    "kit": "styloo-farm",
    "name": "crate-open",
-   "hash": "52110178f2",
+   "hash": "5213cea5ae",
    "kind": "storage-box-crate",
    "size": "m",
    "wdh": [
@@ -439438,7 +438062,7 @@
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0159,
-   "minWall": 0.0046,
+   "minWall": 0.0056,
    "thick": 0.0497,
    "avgTri": 0.00128,
    "anglePct": 63,
@@ -439461,14 +438085,7 @@
     "wood-mid"
    ],
    "variant": "styloo-farm/crate-open",
-   "thickRel": 0.22,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0046 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.22
   },
   {
    "kit": "styloo-farm",
@@ -441055,14 +439672,14 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0066 wants min 0.026"
+     "text": "G27 minWall 0.0066 wants min 0.012"
     }
    ]
   },
   {
    "kit": "styloo-farm",
    "name": "mango",
-   "hash": "500b4b8cf7",
+   "hash": "16142c53c5",
    "kind": "food-produce-fruit-mango",
    "size": "s",
    "wdh": [
@@ -441080,9 +439697,8 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0071,
-   "minWall": 0.0062,
-   "thick": 0.2711,
+   "minWall": 0.0107,
+   "thick": 0.2709,
    "avgTri": 0.0004,
    "anglePct": 5,
    "pieces": 3,
@@ -441104,14 +439720,9 @@
    "thickRel": 1.12,
    "lint": [
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0071 wants min 0.012"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.012"
+     "text": "G27 minWall 0.0107 wants min 0.012"
     }
    ]
   },
@@ -442048,7 +440659,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
+     "text": "G27 minWall 0.0064 wants min 0.012"
     }
    ]
   },
@@ -446617,7 +445228,7 @@
    "kit": "styloo-guns",
    "collection": "styloo-weapons",
    "name": "assault-rifle",
-   "hash": "7b2eb8c18e",
+   "hash": "c0790630c5",
    "kind": "weapon-handheldweapon-ranged-firearm-rifle",
    "size": "m",
    "wdh": [
@@ -446636,7 +445247,7 @@
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0179,
-   "minWall": 0.004,
+   "minWall": 0.006,
    "thick": 0.1256,
    "avgTri": 0.00017,
    "anglePct": 46,
@@ -446659,14 +445270,7 @@
     "wood-mid"
    ],
    "variant": "styloo-guns/assault-rifle",
-   "thickRel": 0.85,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.004 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.85
   },
   {
    "kit": "styloo-guns",
@@ -446721,7 +445325,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0061 wants min 0.026"
+     "text": "G27 minWall 0.0061 wants min 0.012"
     }
    ]
   },
@@ -446776,7 +445380,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
@@ -446829,7 +445433,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0061 wants min 0.026"
+     "text": "G27 minWall 0.0061 wants min 0.012"
     }
    ]
   },
@@ -446886,7 +445490,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.006 wants min 0.026"
+     "text": "G27 minWall 0.006 wants min 0.012"
     }
    ]
   },
@@ -448752,7 +447356,7 @@
   {
    "kit": "styloo-planes",
    "name": "airliner",
-   "hash": "e7bd9faedc",
+   "hash": "3569a5ae2b",
    "kind": "vehicle-air-plane",
    "size": "l",
    "wdh": [
@@ -448771,7 +447375,7 @@
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0835,
-   "minWall": 0.0027,
+   "minWall": 0.0055,
    "thick": 0.0755,
    "avgTri": 0.00122,
    "anglePct": 44,
@@ -448798,14 +447402,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.96,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0027 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.96
   },
   {
    "kit": "styloo-planes",
@@ -452924,7 +451521,7 @@
   {
    "kit": "styloo-school",
    "name": "pc-tower-old",
-   "hash": "d623414dfd",
+   "hash": "1b09fd6f67",
    "kind": "device-consumerelectronics-computer-tower",
    "size": "s",
    "wdh": [
@@ -452941,8 +451538,8 @@
    "vtx": 1351,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minWall": 0.0043,
+   "minEdge": 0.001,
+   "minWall": 0.0086,
    "thick": 0.1832,
    "avgTri": 0.0005,
    "anglePct": 68,
@@ -452967,14 +451564,7 @@
     "sty"
    ],
    "variant": "styloo-school/pc-tower",
-   "thickRel": 1.07,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0043 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.07
   },
   {
    "kit": "styloo-school",
@@ -454066,7 +452656,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0077 wants min 0.026"
+     "text": "G27 minWall 0.0077 wants min 0.012"
     }
    ]
   },
@@ -455288,13 +453878,13 @@
   {
    "kit": "styloo-school",
    "name": "usb-stick-swivel",
-   "hash": "e533eabbe3",
+   "hash": "ab83de7353",
    "kind": "device-consumerelectronics-media",
    "size": "s",
    "wdh": [
     0.063,
-    0.139,
-    0.048
+    0.14,
+    0.049
    ],
    "tris": 746,
    "tpu": 2175,
@@ -455306,8 +453896,8 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0044,
-   "thick": 0.2495,
+   "minWall": 0.0057,
+   "thick": 0.2486,
    "avgTri": 0.00007,
    "anglePct": 69,
    "pieces": 2,
@@ -455329,12 +453919,12 @@
     "sty"
    ],
    "variant": "styloo-school/usb-stick",
-   "thickRel": 1.65,
+   "thickRel": 1.64,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0044 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.026"
     }
    ]
   },
@@ -457851,14 +456441,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.78,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0127 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.78
   },
   {
    "kit": "taalei-kit",
@@ -458753,29 +457336,17 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 1.29,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.017 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.014 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.29
   },
   {
    "kit": "taalei-kit",
    "name": "gold-knob",
-   "hash": "23f978a88a",
+   "hash": "9230074651",
    "kind": "resource-material-part-hardware",
    "size": "s",
    "wdh": [
     0.05,
-    0.043,
+    0.047,
     0.05
    ],
    "tris": 128,
@@ -458785,11 +457356,11 @@
    "calls": 1,
    "bytes": 4464,
    "vtx": 74,
-   "minEdge": 0.002,
-   "minWall": 0.0017,
-   "thick": 0.1795,
+   "minEdge": 0.006,
+   "minWall": 0.0055,
+   "thick": 0.1724,
    "avgTri": 0.00006,
-   "anglePct": 26,
+   "anglePct": 24,
    "pieces": 1,
    "vpt": 0.58,
    "cells": [
@@ -458802,12 +457373,12 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 1.08,
+   "thickRel": 1.04,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0017 wants min 0.005"
+     "text": "G27 minWall 0.0055 wants min 0.012"
     }
    ],
    "mark": [
@@ -458818,7 +457389,7 @@
   {
    "kit": "taalei-kit",
    "name": "gold-lever",
-   "hash": "c6d5707d98",
+   "hash": "f355750d3d",
    "kind": "resource-material-part-hardware",
    "size": "s",
    "wdh": [
@@ -458831,13 +457402,13 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 5096,
+   "bytes": 5136,
    "vtx": 88,
    "minEdge": 0,
-   "minWall": 0.0035,
-   "thick": 0.145,
+   "minWall": 0.0057,
+   "thick": 0.1439,
    "avgTri": 0.00011,
-   "anglePct": 32,
+   "anglePct": 31,
    "pieces": 2,
    "vpt": 0.57,
    "cells": [
@@ -458853,9 +457424,9 @@
    "thickRel": 0.87,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0035 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.012"
     }
    ],
    "mark": [
@@ -459514,7 +458085,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0093 wants min 0.026"
+     "text": "G27 minWall 0.0093 wants min 0.012"
     }
    ]
   },
@@ -459586,7 +458157,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0068 wants min 0.026"
+     "text": "G27 minWall 0.0068 wants min 0.012"
     }
    ]
   },
@@ -459660,7 +458231,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
+     "text": "G27 minWall 0.0064 wants min 0.012"
     }
    ]
   },
@@ -459704,7 +458275,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.008 wants min 0.026"
+     "text": "G27 minWall 0.008 wants min 0.012"
     }
    ],
    "mark": [
@@ -460226,14 +458797,7 @@
    ],
    "variant": "taalei-kit/military-truck",
    "recolourOf": "taalei-kit/military-truck",
-   "thickRel": 0.91,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0227 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.91
   },
   {
    "kit": "taalei-kit",
@@ -460285,14 +458849,7 @@
    ],
    "variant": "taalei-kit/military-truck",
    "recolourOf": "taalei-kit/military-truck",
-   "thickRel": 0.91,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0227 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.91
   },
   {
    "kit": "taalei-kit",
@@ -460344,14 +458901,7 @@
     "rubber"
    ],
    "variant": "taalei-kit/military-truck",
-   "thickRel": 0.91,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0227 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.91
   },
   {
    "kit": "taalei-kit",
@@ -460760,7 +459310,7 @@
    ],
    "variant": "taalei-kit/ninja-sash",
    "recolourOf": "taalei-kit/ninja-sash",
-   "thickRel": 1.52,
+   "thickRel": 1.51,
    "lint": [
     {
      "level": "error",
@@ -461040,7 +459590,7 @@
     "#7a3525"
    ],
    "variant": "taalei-kit/ninja-sash",
-   "thickRel": 1.52,
+   "thickRel": 1.51,
    "lint": [
     {
      "level": "error",
@@ -462613,7 +461163,7 @@
   {
    "kit": "taalei-kit",
    "name": "sewing-machine",
-   "hash": "1afba5c0ed",
+   "hash": "0ea3cd1e1b",
    "kind": "device-householdappliance-sewingmachine",
    "size": "s",
    "wdh": [
@@ -462631,7 +461181,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
-   "minWall": 0.0045,
+   "minWall": 0.0056,
    "thick": 0.1575,
    "avgTri": 0.00119,
    "anglePct": 98,
@@ -462658,9 +461208,9 @@
    "thickRel": 0.67,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0045 wants min 0.005"
+     "text": "G27 minWall 0.0056 wants min 0.012"
     }
    ]
   },
@@ -463692,7 +462242,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0087 wants min 0.026"
+     "text": "G27 minWall 0.0087 wants min 0.012"
     }
    ]
   },
@@ -463758,7 +462308,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.008 wants min 0.026"
+     "text": "G27 minWall 0.008 wants min 0.012"
     }
    ]
   },
@@ -463824,7 +462374,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0109 wants min 0.026"
+     "text": "G27 minWall 0.0109 wants min 0.012"
     }
    ]
   },
@@ -463994,7 +462544,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0115 wants min 0.026"
+     "text": "G27 minWall 0.0115 wants min 0.012"
     }
    ],
    "mark": [
@@ -464055,11 +462605,6 @@
      "level": "warning",
      "check": "backface",
      "text": "0.2% of view 135/20 over 0.2%: inverted 51.0%, other 49.0%"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0143 wants min 0.026"
     }
    ]
   },
@@ -464144,7 +462689,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0076 wants min 0.026"
+     "text": "G27 minWall 0.0076 wants min 0.012"
     }
    ],
    "mark": [
@@ -466352,11 +464897,6 @@
      "level": "warning",
      "check": "backface",
      "text": "0.2% of view 135/20 over 0.2%: inverted 77.0%, other 23.0%"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0142 wants min 0.026"
     }
    ]
   },
@@ -466437,13 +464977,6 @@
     "wood-dark"
    ],
    "thickRel": 1.02,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.012 wants min 0.026"
-    }
-   ],
    "mark": [
     "grounded",
     "centered"
@@ -476127,11 +474660,6 @@
      "level": "warning",
      "check": "measures",
      "text": "I01 thickRel 0.48 wants min 0.5"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0189 wants min 0.026"
     }
    ]
   },
@@ -484942,7 +483470,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.006 wants min 0.026"
+     "text": "G27 minWall 0.006 wants min 0.012"
     }
    ]
   },
@@ -487000,11 +485528,6 @@
      "level": "warning",
      "check": "measures",
      "text": "I01 thickRel 0.48 wants min 0.5"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0189 wants min 0.026"
     }
    ]
   },
@@ -487906,19 +486429,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.74,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0188 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0251 wants min 0.026"
-    }
-   ]
+   "thickRel": 0.74
   },
   {
    "kit": "zombie-weapons",
@@ -488056,7 +486567,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
+     "text": "G27 minWall 0.0064 wants min 0.012"
     }
    ]
   },
@@ -488390,7 +486901,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0064 wants min 0.026"
+     "text": "G27 minWall 0.0064 wants min 0.012"
     }
    ]
   },
@@ -488607,19 +487118,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.44,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0195 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0172 wants min 0.026"
-    }
-   ]
+   "thickRel": 1.44
   },
   {
    "kit": "zombie-weapons",
@@ -489228,7 +487727,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0113 wants min 0.026"
+     "text": "G27 minWall 0.0113 wants min 0.012"
     }
    ]
   },
@@ -489343,44 +487842,38 @@
      "text": "1.1% of view 0/-89.9 over 0.5%: open 66.0%, inverted 34.0%"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0251 wants min 0.026"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0062 wants min 0.012"
     }
    ]
   },
   {
    "kit": "zombies",
    "name": "bathrobe",
-   "hash": "9a29d22163",
+   "hash": "820d72af35",
    "kind": "actor-figure-undead",
    "size": "s",
    "wdh": [
     0.476,
-    0.172,
+    0.174,
     0.468
    ],
-   "tris": 18917,
-   "tpu": 55152,
+   "tris": 18909,
+   "tpu": 55128,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 1909448,
-   "vtx": 23037,
+   "bytes": 1908612,
+   "vtx": 23023,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.001,
-   "minWall": 0.0009,
-   "thick": 0.0763,
+   "minWall": 0.0053,
+   "thick": 0.0774,
    "avgTri": 0.00002,
-   "anglePct": 3,
-   "pieces": 15,
+   "anglePct": 2,
+   "pieces": 14,
    "vpt": 1.22,
    "cells": [
     "15,3",
@@ -489409,29 +487902,24 @@
     "reach",
     "shamble"
    ],
-   "thickRel": 0.7,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 55152 over max 30000 (actor-figure)"
+     "text": "tpu 55128 over max 30000 (actor-figure)"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minTube 0.001 wants min 0.026"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0009 wants min 0.005"
+     "text": "G27 minWall 0.0053 wants min 0.012"
     }
    ]
   },
   {
    "kit": "zombies",
    "name": "bloater",
-   "hash": "4290e76156",
+   "hash": "6e5d25a574",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -489444,12 +487932,12 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 1116424,
+   "bytes": 1116440,
    "vtx": 9897,
    "grounded": true,
    "minEdge": 0,
-   "minWall": 0.0014,
-   "thick": 0.1258,
+   "minWall": 0.0053,
+   "thick": 0.1254,
    "avgTri": 0.00009,
    "anglePct": 3,
    "pieces": 7,
@@ -489478,27 +487966,12 @@
     "reach",
     "shamble"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0041,
-     "view": "180/20",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
    "thickRel": 1.16,
    "lint": [
     {
      "level": "warning",
-     "check": "backface",
-     "text": "0.4% of view 180/20 over 0.2%: open 100.0%"
-    },
-    {
-     "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0014 wants min 0.005"
+     "text": "G27 minWall 0.0053 wants min 0.012"
     }
    ],
    "mark": [
@@ -489508,7 +487981,7 @@
   {
    "kit": "zombies",
    "name": "brute",
-   "hash": "0a4b96b711",
+   "hash": "f3c651808e",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -489525,9 +487998,9 @@
    "vtx": 11763,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minWall": 0.0019,
-   "thick": 0.1221,
+   "minEdge": 0,
+   "minWall": 0.0056,
+   "thick": 0.1218,
    "avgTri": 0.00012,
    "anglePct": 3,
    "pieces": 5,
@@ -489559,7 +488032,7 @@
     "reach",
     "shamble"
    ],
-   "thickRel": 1.13,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "warning",
@@ -489567,16 +488040,16 @@
      "text": "tpu 30458 over max 30000 (actor-figure)"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0019 wants min 0.005"
+     "text": "G27 minWall 0.0056 wants min 0.012"
     }
    ]
   },
   {
    "kit": "zombies",
    "name": "butcher",
-   "hash": "2ddac54967",
+   "hash": "8ecc8c92de",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -489589,12 +488062,12 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 1125236,
+   "bytes": 1125232,
    "vtx": 10041,
    "grounded": true,
-   "minEdge": 0.001,
-   "minWall": 0.0035,
-   "thick": 0.1205,
+   "minEdge": 0,
+   "minWall": 0.0051,
+   "thick": 0.1206,
    "avgTri": 0.0001,
    "anglePct": 3,
    "pieces": 14,
@@ -489626,9 +488099,9 @@
    "thickRel": 1.11,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0035 wants min 0.005"
+     "text": "G27 minWall 0.0051 wants min 0.012"
     }
    ],
    "mark": [
@@ -489638,7 +488111,7 @@
   {
    "kit": "zombies",
    "name": "chef",
-   "hash": "f77c8d5b14",
+   "hash": "6f7f05a886",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -489651,12 +488124,12 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 1056536,
+   "bytes": 1056532,
    "vtx": 9035,
    "grounded": true,
    "minEdge": 0,
-   "minWall": 0.0043,
-   "thick": 0.0513,
+   "minWall": 0.0057,
+   "thick": 0.0514,
    "avgTri": 0.00005,
    "anglePct": 2,
    "pieces": 5,
@@ -489699,9 +488172,9 @@
      "text": "I01 thickRel 0.47 wants min 0.5"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0043 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.012"
     }
    ],
    "mark": [
@@ -489711,12 +488184,12 @@
   {
    "kit": "zombies",
    "name": "cop",
-   "hash": "52d1c75f63",
+   "hash": "f68ef15403",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
     0.676,
-    0.182,
+    0.183,
     0.648
    ],
    "tris": 11437,
@@ -489729,8 +488202,8 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0021,
-   "thick": 0.0805,
+   "minWall": 0.005,
+   "thick": 0.0809,
    "avgTri": 0.00006,
    "anglePct": 3,
    "pieces": 7,
@@ -489760,7 +488233,7 @@
     "reach",
     "shamble"
    ],
-   "thickRel": 0.74,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -489778,16 +488251,16 @@
      "text": "textile-cloth-dark wants ivory hunter taupe sienna, has moss bark slate basalt (actor-figure)"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0021 wants min 0.005"
+     "text": "G27 minWall 0.005 wants min 0.012"
     }
    ]
   },
   {
    "kit": "zombies",
    "name": "green-sweater",
-   "hash": "b5400ddb4e",
+   "hash": "b33fbcf242",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -489804,7 +488277,7 @@
    "vtx": 12370,
    "grounded": true,
    "minEdge": 0,
-   "minWall": 0.0009,
+   "minWall": 0.0057,
    "thick": 0.0502,
    "avgTri": 0.00004,
    "anglePct": 3,
@@ -489850,9 +488323,9 @@
      "text": "I01 thickRel 0.46 wants min 0.5"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0009 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.012"
     }
    ],
    "mark": [
@@ -489862,12 +488335,12 @@
   {
    "kit": "zombies",
    "name": "grocer",
-   "hash": "479d724eff",
+   "hash": "62dda32c03",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
     0.718,
-    0.198,
+    0.203,
     0.666
    ],
    "tris": 15317,
@@ -489879,8 +488352,8 @@
    "vtx": 21498,
    "grounded": true,
    "minEdge": 0,
-   "minWall": 0.0008,
-   "thick": 0.0514,
+   "minWall": 0.0052,
+   "thick": 0.052,
    "avgTri": 0.00003,
    "anglePct": 2,
    "pieces": 8,
@@ -489909,18 +488382,7 @@
     "reach",
     "shamble"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0033,
-     "view": "45/20",
-     "causes": {
-      "open": 0.97,
-      "doubled": 0.03
-     }
-    }
-   ],
-   "thickRel": 0.47,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "error",
@@ -489929,18 +488391,13 @@
     },
     {
      "level": "warning",
-     "check": "backface",
-     "text": "0.3% of view 45/20 over 0.2%: open 97.0%, doubled 3.0%"
+     "check": "measures",
+     "text": "I01 thickRel 0.48 wants min 0.5"
     },
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.47 wants min 0.5"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0008 wants min 0.005"
+     "text": "G27 minWall 0.0052 wants min 0.012"
     }
    ],
    "mark": [
@@ -489950,25 +488407,25 @@
   {
    "kit": "zombies",
    "name": "office-clerk",
-   "hash": "0d68f162b6",
+   "hash": "4b1b9929d7",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
     0.65,
     0.187,
-    0.63
+    0.629
    ],
    "tris": 13033,
    "tpu": 37997,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 1486236,
+   "bytes": 1486248,
    "vtx": 16113,
    "grounded": true,
    "minEdge": 0,
-   "minWall": 0.0012,
-   "thick": 0.0585,
+   "minWall": 0.0052,
+   "thick": 0.0595,
    "avgTri": 0.00004,
    "anglePct": 3,
    "pieces": 11,
@@ -489999,7 +488456,7 @@
     "reach",
     "shamble"
    ],
-   "thickRel": 0.54,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "error",
@@ -490007,9 +488464,9 @@
      "text": "tpu 37997 over max 30000 (actor-figure)"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0012 wants min 0.005"
+     "text": "G27 minWall 0.0052 wants min 0.012"
     }
    ],
    "mark": [
@@ -490019,7 +488476,7 @@
   {
    "kit": "zombies",
    "name": "overalls",
-   "hash": "7d382b3a5a",
+   "hash": "b30080def7",
    "kind": "actor-figure-undead",
    "size": "s",
    "wdh": [
@@ -490032,12 +488489,12 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 1039212,
+   "bytes": 1039216,
    "vtx": 8698,
    "grounded": true,
    "minEdge": 0,
-   "minWall": 0.0007,
-   "thick": 0.0618,
+   "minWall": 0.0053,
+   "thick": 0.0621,
    "avgTri": 0.00003,
    "anglePct": 2,
    "pieces": 17,
@@ -490077,9 +488534,9 @@
      "text": "textile-cloth-mid wants ivory hunter taupe sienna, has moss bark terracotta (actor-figure)"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0007 wants min 0.005"
+     "text": "G27 minWall 0.0053 wants min 0.012"
     }
    ],
    "mark": [
@@ -490089,7 +488546,7 @@
   {
    "kit": "zombies",
    "name": "ragged",
-   "hash": "f695206fdd",
+   "hash": "b27be51d31",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -490097,20 +488554,20 @@
     0.225,
     0.612
    ],
-   "tris": 11176,
-   "tpu": 32583,
+   "tris": 11110,
+   "tpu": 32391,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 1303732,
-   "vtx": 13055,
+   "bytes": 1299020,
+   "vtx": 12978,
    "grounded": true,
    "minEdge": 0,
-   "minWall": 0.0011,
+   "minWall": 0.0055,
    "thick": 0.0535,
    "avgTri": 0.00003,
    "anglePct": 2,
-   "pieces": 7,
+   "pieces": 6,
    "vpt": 1.17,
    "cells": [
     "14,3",
@@ -490141,7 +488598,7 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 32583 over max 30000 (actor-figure)"
+     "text": "tpu 32391 over max 30000 (actor-figure)"
     },
     {
      "level": "warning",
@@ -490149,9 +488606,9 @@
      "text": "I01 thickRel 0.49 wants min 0.5"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0011 wants min 0.005"
+     "text": "G27 minWall 0.0055 wants min 0.012"
     }
    ],
    "mark": [
@@ -490161,12 +488618,12 @@
   {
    "kit": "zombies",
    "name": "red-dress",
-   "hash": "d61ab0309c",
+   "hash": "3171817f27",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
     0.651,
-    0.162,
+    0.165,
     0.594
    ],
    "tris": 9650,
@@ -490174,13 +488631,13 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 1237864,
+   "bytes": 1237860,
    "vtx": 12044,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.001,
-   "thick": 0.0547,
+   "minWall": 0.0053,
+   "thick": 0.0551,
    "avgTri": 0.00004,
    "anglePct": 3,
    "pieces": 4,
@@ -490207,37 +488664,37 @@
     "reach",
     "shamble"
    ],
-   "thickRel": 0.5,
+   "thickRel": 0.51,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.001 wants min 0.005"
+     "text": "G27 minWall 0.0053 wants min 0.012"
     }
    ]
   },
   {
    "kit": "zombies",
    "name": "red-hoodie",
-   "hash": "5ddf92db9f",
+   "hash": "8838ce7c26",
    "kind": "actor-figure-undead",
    "size": "s",
    "wdh": [
     0.474,
-    0.15,
-    0.468
+    0.152,
+    0.47
    ],
    "tris": 12888,
    "tpu": 37574,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 1458720,
+   "bytes": 1458716,
    "vtx": 15637,
    "grounded": true,
    "minEdge": 0,
-   "minWall": 0.0008,
-   "thick": 0.0572,
+   "minWall": 0.0053,
+   "thick": 0.0589,
    "avgTri": 0.00002,
    "anglePct": 3,
    "pieces": 4,
@@ -490266,7 +488723,7 @@
     "reach",
     "shamble"
    ],
-   "thickRel": 0.53,
+   "thickRel": 0.54,
    "lint": [
     {
      "level": "error",
@@ -490274,9 +488731,9 @@
      "text": "tpu 37574 over max 30000 (actor-figure)"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0008 wants min 0.005"
+     "text": "G27 minWall 0.0053 wants min 0.012"
     }
    ],
    "mark": [
@@ -490336,7 +488793,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0055 wants min 0.026"
+     "text": "G27 minWall 0.0055 wants min 0.012"
     }
    ],
    "mark": [
@@ -490409,11 +488866,6 @@
      "level": "warning",
      "check": "measures",
      "text": "I01 thickRel 0.46 wants min 0.5"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0131 wants min 0.026"
     }
    ],
    "mark": [
@@ -490423,7 +488875,7 @@
   {
    "kit": "zombies",
    "name": "yellow-hoodie",
-   "hash": "ebf14f4a93",
+   "hash": "82b4bf9dcc",
    "kind": "actor-figure-undead",
    "size": "m",
    "wdh": [
@@ -490440,11 +488892,11 @@
    "vtx": 26271,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minWall": 0.0015,
-   "thick": 0.0528,
-   "avgTri": 0.00002,
-   "anglePct": 7,
+   "minEdge": 0,
+   "minWall": 0.0056,
+   "thick": 0.0539,
+   "avgTri": 0.00003,
+   "anglePct": 6,
    "pieces": 10,
    "vpt": 1.32,
    "cells": [
@@ -490474,7 +488926,7 @@
     "reach",
     "shamble"
    ],
-   "thickRel": 0.49,
+   "thickRel": 0.5,
    "lint": [
     {
      "level": "error",
@@ -490484,12 +488936,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.49 wants min 0.5"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0015 wants min 0.005"
+     "text": "G27 minWall 0.0056 wants min 0.012"
     }
    ]
   }
