@@ -318,7 +318,6 @@ const SIZES = {
   'building-work-agricultural-mill': 10,
   'building-work-industrial-workshop': 6,
   'sweep-portable-canopy-gazebo': 3,
-  'sweep-portable-canopy-shelter': 3,
   'sweep-portable-canopy-stall': 2.5,
   'sweep-portable-canopy-tent-camping': 2.5,
   'buildpart-chimney': 20,
