@@ -3624,7 +3624,7 @@
     "The Base Mesh Kitbash": 46
    },
    "scales": {
-    "0.87": 800,
+    "0.87": 801,
     "0.5336": 1,
     "0.5936": 1,
     "0.5359": 1,
@@ -3664,7 +3664,6 @@
     "1.566": 1,
     "0.3872": 1,
     "0.6151": 3,
-    "1.479": 1,
     "0.9222": 1,
     "0.9589": 1,
     "0.9048": 1,
@@ -303675,28 +303674,28 @@
   {
    "kit": "m3-base",
    "name": "key-02",
-   "hash": "5528668977",
+   "hash": "e5106b07dd",
    "kind": "resource-key",
    "size": "s",
    "wdh": [
-    0.075,
-    0.158,
-    0.017
+    0.044,
+    0.093,
+    0.007
    ],
    "tris": 598,
    "tpu": 1743,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 23572,
+   "bytes": 23576,
    "vtx": 578,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0137,
-   "thick": 0.1268,
-   "avgTri": 0.00004,
-   "anglePct": 49,
+   "minWall": 0.0062,
+   "thick": 0.1148,
+   "avgTri": 0.00001,
+   "anglePct": 52,
    "pieces": 1,
    "vpt": 0.97,
    "cells": [
@@ -303711,7 +303710,7 @@
     "pickup"
    ],
    "variant": "m3-base/key",
-   "thickRel": 1.15
+   "thickRel": 1.04
   },
   {
    "kit": "m3-base",
@@ -425788,7 +425787,7 @@
    "kit": "sq-cards",
    "collection": "sq-props",
    "name": "gacha-machine",
-   "hash": "61a59e4b5b",
+   "hash": "1ac6554743",
    "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
@@ -425799,7 +425798,7 @@
    "tris": 1444,
    "tpu": 4210,
    "mat": 1,
-   "bands": 5,
+   "bands": 6,
    "calls": 1,
    "bytes": 44720,
    "vtx": 1070,
@@ -425818,11 +425817,13 @@
     "4,2",
     "3,2",
     "6,0",
+    "3,1",
     "15,3"
    ],
    "colors": [
     "#1564a4",
     "#3a3e4b",
+    "#66852a",
     "#7a8491",
     "#b5d5e3",
     "#f1a63b"
@@ -425835,7 +425836,14 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.87,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G13 bands 6 wants max 5"
+    }
+   ]
   },
   {
    "kit": "sq-cards",
