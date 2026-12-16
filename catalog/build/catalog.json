@@ -27102,7 +27102,7 @@
    "name": "Wood dark",
    "type": "material",
    "description": "Dark wood: posts, beams, pillars, frames, masts, shafts and hafts.",
-   "count": 1753,
+   "count": 1752,
    "parent": "wood"
   },
   {
@@ -466198,7 +466198,7 @@
   {
    "kit": "valley",
    "name": "mud-house-large",
-   "hash": "d147c4b2d8",
+   "hash": "8518a656b8",
    "kind": "building-residential-house",
    "size": "l",
    "wdh": [
@@ -466206,70 +466206,61 @@
     3.6,
     3.256
    ],
-   "tris": 60911,
-   "tpu": 1446,
+   "tris": 42412,
+   "tpu": 1007,
    "mat": 1,
-   "bands": 3,
+   "bands": 5,
    "calls": 1,
-   "bytes": 2915348,
-   "vtx": 68214,
+   "bytes": 1469408,
+   "vtx": 29567,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0384,
-   "minWall": 0.0037,
+   "minWall": 0.0057,
    "thick": 0.1499,
-   "avgTri": 0.00289,
+   "avgTri": 0.00415,
    "anglePct": 30,
-   "pieces": 145,
-   "vpt": 1.12,
+   "pieces": 144,
+   "vpt": 0.7,
    "cells": [
-    "2,0",
+    "3,0",
+    "1,0",
     "0,0",
-    "8,0"
+    "8,0",
+    "5,2"
    ],
    "colors": [
-    "#713e14",
+    "#52301e",
     "#7a3525",
-    "#ca9f6e"
+    "#9e6d44",
+    "#ca9f6e",
+    "#dbd0b5"
    ],
    "tags": [
     "earth-sand",
     "storeys-2",
     "style-desert",
-    "textile-cloth-dark",
-    "wood-dark"
-   ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.009,
-     "view": "180/20",
-     "causes": {
-      "inverted": 0.69,
-      "open": 0.29,
-      "inside-out": 0.02
-     }
-    }
+    "textile-cloth-dark"
    ],
    "thickRel": 0.8,
    "lint": [
     {
      "level": "error",
-     "check": "backface",
-     "text": "0.9% of view 180/20 over 0.5%: inverted 69.0%, open 29.0%, inside-out 2.0%"
+     "check": "measures",
+     "text": "G11 bands 5 wants max 4"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0037 wants min 0.005"
+     "text": "G27 minWall 0.0057 wants min 0.026"
     }
    ]
   },
   {
    "kit": "valley",
    "name": "mud-house",
-   "hash": "6cb8bb1a8d",
+   "hash": "aa795ef321",
    "kind": "building-residential-house",
    "size": "l",
    "wdh": [
@@ -466277,29 +466268,37 @@
     2.12,
     1.719
    ],
-   "tris": 40140,
-   "tpu": 3934,
+   "tris": 38148,
+   "tpu": 3739,
    "mat": 1,
-   "bands": 2,
+   "bands": 6,
    "calls": 1,
-   "bytes": 1565848,
-   "vtx": 41358,
+   "bytes": 1263780,
+   "vtx": 24741,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0645,
-   "minWall": 0.0032,
+   "minTube": 0.0639,
+   "minWall": 0.0035,
    "thick": 0.2241,
-   "avgTri": 0.00184,
+   "avgTri": 0.00194,
    "anglePct": 47,
-   "pieces": 68,
-   "vpt": 1.03,
+   "pieces": 67,
+   "vpt": 0.65,
    "cells": [
+    "1,0",
     "2,0",
-    "0,0"
+    "0,0",
+    "3,0",
+    "13,3",
+    "5,0"
    ],
    "colors": [
+    "#52301e",
+    "#59534e",
     "#713e14",
+    "#9e6d44",
+    "#c8714b",
     "#ca9f6e"
    ],
    "tags": [
@@ -466311,11 +466310,11 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.0034,
+     "share": 0.0023,
      "view": "90/50",
      "causes": {
-      "inverted": 0.9,
-      "open": 0.1,
+      "doubled": 0.99,
+      "open": 0.01,
       "inside-out": 0
      }
     }
@@ -466325,12 +466324,17 @@
     {
      "level": "warning",
      "check": "backface",
-     "text": "0.3% of view 90/50 over 0.2%: inverted 90.0%, open 10.0%"
+     "text": "0.2% of view 90/50 over 0.2%: doubled 99.0%, open 1.0%"
     },
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0032 wants min 0.005"
+     "text": "G11 bands 6 wants max 4"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0035 wants min 0.005"
     }
    ]
   },
