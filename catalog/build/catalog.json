@@ -465135,37 +465135,38 @@
   {
    "kit": "valley",
    "name": "camel-saddled",
-   "hash": "4105168073",
+   "hash": "67bb598d3f",
    "kind": "biota-fauna-mammal",
    "size": "m",
    "wdh": [
-    0.422,
+    0.421,
     0.873,
-    0.88
+    0.879
    ],
-   "tris": 53533,
-   "tpu": 124149,
+   "tris": 9969,
+   "tpu": 23146,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 1976456,
-   "vtx": 41242,
+   "bytes": 341764,
+   "vtx": 8396,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
+   "minTube": 0.0038,
    "minWall": 0.001,
-   "thick": 0.1004,
-   "avgTri": 0.00007,
-   "anglePct": 3,
-   "pieces": 73,
-   "vpt": 0.77,
+   "thick": 0.1,
+   "avgTri": 0.00038,
+   "anglePct": 2,
+   "pieces": 55,
+   "vpt": 0.84,
    "cells": [
-    "3,0",
     "5,2",
     "4,2",
+    "3,0",
     "0,0",
-    "8,0",
     "12,3",
+    "8,0",
     "6,0"
    ],
    "colors": [
@@ -465183,17 +465184,56 @@
     "textile-cloth-dark",
     "textile-cloth-light"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0188,
+     "view": "0/20",
+     "causes": {
+      "open": 0.76,
+      "doubled": 0.15,
+      "inside-out": 0.1,
+      "inverted": 0
+     }
+    },
+    {
+     "side": "below",
+     "share": 0.0202,
+     "view": "0/-89.9",
+     "causes": {
+      "open": 0.76,
+      "doubled": 0.14,
+      "inside-out": 0.1,
+      "inverted": 0
+     }
+    }
+   ],
    "thickRel": 0.78,
    "lint": [
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 124149 over max 10000 (biota-fauna)"
+     "text": "tpu 23146 over max 10000 (biota-fauna)"
+    },
+    {
+     "level": "error",
+     "check": "backface",
+     "text": "1.9% of view 0/20 over 0.5%: open 76.0%, doubled 15.0%, inside-out 10.0%"
+    },
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "2.0% of view 0/-89.9 over 0.5%: open 76.0%, doubled 14.0%, inside-out 10.0%"
     },
     {
      "level": "error",
      "check": "measures",
      "text": "G13 bands 7 wants max 5"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minTube 0.0038 wants min 0.005"
     },
     {
      "level": "error",
@@ -465205,7 +465245,7 @@
   {
    "kit": "valley",
    "name": "camel",
-   "hash": "7ddd03fe6e",
+   "hash": "94ae9b314c",
    "kind": "biota-fauna-mammal",
    "size": "m",
    "wdh": [
@@ -465213,29 +465253,29 @@
     0.978,
     0.84
    ],
-   "tris": 29982,
-   "tpu": 72843,
+   "tris": 5000,
+   "tpu": 12148,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 887660,
-   "vtx": 16050,
+   "bytes": 133800,
+   "vtx": 2830,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minWall": 0.0011,
-   "thick": 0.0952,
-   "avgTri": 0.00007,
+   "minEdge": 0.001,
+   "minWall": 0.001,
+   "thick": 0.0951,
+   "avgTri": 0.00043,
    "anglePct": 2,
    "pieces": 1,
-   "vpt": 0.54,
+   "vpt": 0.57,
    "cells": [
     "12,3",
     "0,0",
-    "3,0",
-    "5,2",
     "1,0",
-    "14,3"
+    "3,0",
+    "14,3",
+    "5,2"
    ],
    "colors": [
     "#52301e",
@@ -465251,9 +465291,9 @@
    "thickRel": 0.74,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "tpu",
-     "text": "tpu 72843 over max 10000 (biota-fauna)"
+     "text": "tpu 12148 over max 10000 (biota-fauna)"
     },
     {
      "level": "error",
@@ -465268,7 +465308,7 @@
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0011 wants min 0.005"
+     "text": "G27 minWall 0.001 wants min 0.005"
     }
    ]
   },
@@ -465332,38 +465372,38 @@
   {
    "kit": "valley",
    "name": "crocodile",
-   "hash": "383d17f010",
+   "hash": "5a15d72800",
    "kind": "biota-fauna-amphibian",
    "size": "m",
    "wdh": [
     0.602,
-    0.599,
-    0.119
+    0.597,
+    0.118
    ],
-   "tris": 40008,
-   "tpu": 116641,
+   "tris": 5000,
+   "tpu": 14577,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 1306072,
-   "vtx": 25365,
+   "bytes": 157272,
+   "vtx": 3563,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0007,
+   "minWall": 0.0005,
    "thick": 0.0715,
-   "avgTri": 0.00002,
-   "anglePct": 3,
-   "pieces": 22,
-   "vpt": 0.63,
+   "avgTri": 0.00014,
+   "anglePct": 5,
+   "pieces": 12,
+   "vpt": 0.71,
    "cells": [
-    "3,1",
     "0,0",
-    "1,1",
     "12,3",
+    "3,1",
     "6,0",
-    "3,0",
-    "5,2"
+    "5,2",
+    "1,1",
+    "3,0"
    ],
    "colors": [
     "#21552a",
@@ -465377,6 +465417,28 @@
    "tags": [
     "special-organic"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0051,
+     "view": "180/50",
+     "causes": {
+      "inverted": 0.91,
+      "doubled": 0.04,
+      "inside-out": 0.05
+     }
+    },
+    {
+     "side": "below",
+     "share": 0.0244,
+     "view": "0/-89.9",
+     "causes": {
+      "inverted": 0.94,
+      "doubled": 0.02,
+      "inside-out": 0.04
+     }
+    }
+   ],
    "thickRel": 0.56,
    "lint": [
     {
@@ -465387,7 +465449,17 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 116641 over max 10000 (biota-fauna)"
+     "text": "tpu 14577 over max 10000 (biota-fauna)"
+    },
+    {
+     "level": "error",
+     "check": "backface",
+     "text": "0.5% of view 180/50 over 0.5%: inverted 91.0%, inside-out 5.0%, doubled 4.0%"
+    },
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "2.4% of view 0/-89.9 over 0.5%: inverted 94.0%, inside-out 4.0%, doubled 2.0%"
     },
     {
      "level": "error",
@@ -465402,7 +465474,7 @@
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0007 wants min 0.005"
+     "text": "G27 minWall 0.0005 wants min 0.005"
     }
    ]
   },
@@ -465528,35 +465600,35 @@
   {
    "kit": "valley",
    "name": "elephant",
-   "hash": "13e78bd46a",
+   "hash": "86fe8469a1",
    "kind": "biota-fauna-mammal",
    "size": "l",
    "wdh": [
     1.383,
-    1.607,
-    1.28
+    1.605,
+    1.279
    ],
-   "tris": 30777,
-   "tpu": 10819,
+   "tris": 4997,
+   "tpu": 1760,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 919996,
-   "vtx": 16762,
+   "bytes": 134720,
+   "vtx": 2859,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minWall": 0.0017,
+   "minEdge": 0.001,
+   "minWall": 0.0014,
    "thick": 0.1304,
-   "avgTri": 0.00057,
+   "avgTri": 0.00345,
    "anglePct": 3,
-   "pieces": 46,
-   "vpt": 0.54,
+   "pieces": 17,
+   "vpt": 0.57,
    "cells": [
     "13,3",
     "14,3",
-    "0,0",
-    "6,1"
+    "6,1",
+    "0,0"
    ],
    "colors": [
     "#3a3e4b",
@@ -465567,12 +465639,24 @@
    "tags": [
     "special-organic"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0147,
+     "view": "90/50",
+     "causes": {
+      "inside-out": 0.78,
+      "doubled": 0.21,
+      "inverted": 0.01
+     }
+    }
+   ],
    "thickRel": 1.01,
    "lint": [
     {
-     "level": "warning",
-     "check": "tpu",
-     "text": "tpu 10819 over max 10000 (biota-fauna)"
+     "level": "error",
+     "check": "backface",
+     "text": "1.5% of view 90/50 over 0.5%: inside-out 78.0%, doubled 21.0%, inverted 1.0%"
     },
     {
      "level": "error",
@@ -465582,7 +465666,7 @@
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0017 wants min 0.005"
+     "text": "G27 minWall 0.0014 wants min 0.005"
     }
    ]
   },
@@ -465666,30 +465750,30 @@
   {
    "kit": "valley",
    "name": "giraffe",
-   "hash": "2085a66d01",
+   "hash": "6399af7939",
    "kind": "biota-fauna-mammal",
    "size": "l",
    "wdh": [
-    1.144,
+    1.143,
     0.504,
-    2
+    1.999
    ],
-   "tris": 42037,
-   "tpu": 36454,
+   "tris": 4997,
+   "tpu": 4339,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 1421576,
-   "vtx": 28214,
+   "bytes": 160192,
+   "vtx": 3655,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0722,
+   "minWall": 0.0668,
    "thick": 0.1053,
-   "avgTri": 0.00011,
+   "avgTri": 0.00094,
    "anglePct": 3,
    "pieces": 2,
-   "vpt": 0.67,
+   "vpt": 0.73,
    "cells": [
     "2,0",
     "0,0",
@@ -465703,14 +465787,7 @@
    "tags": [
     "special-organic"
    ],
-   "thickRel": 0.82,
-   "lint": [
-    {
-     "level": "error",
-     "check": "tpu",
-     "text": "tpu 36454 over max 10000 (biota-fauna)"
-    }
-   ]
+   "thickRel": 0.82
   },
   {
    "kit": "valley",
@@ -465985,7 +466062,7 @@
   {
    "kit": "valley",
    "name": "kangaroo",
-   "hash": "cc5052cb8f",
+   "hash": "72eb101ef5",
    "kind": "biota-fauna-mammal",
    "size": "m",
    "wdh": [
@@ -465993,26 +466070,26 @@
     0.591,
     0.64
    ],
-   "tris": 35209,
-   "tpu": 102650,
+   "tris": 4999,
+   "tpu": 14574,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 1128640,
-   "vtx": 21620,
+   "bytes": 152340,
+   "vtx": 3409,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0007,
-   "thick": 0.0828,
-   "avgTri": 0.00002,
+   "minWall": 0.0006,
+   "thick": 0.0826,
+   "avgTri": 0.00016,
    "anglePct": 5,
-   "pieces": 7,
-   "vpt": 0.61,
+   "pieces": 3,
+   "vpt": 0.68,
    "cells": [
-    "1,0",
     "3,0",
     "0,0",
+    "1,0",
     "2,0"
    ],
    "colors": [
@@ -466029,7 +466106,7 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 102650 over max 10000 (biota-fauna)"
+     "text": "tpu 14574 over max 10000 (biota-fauna)"
     },
     {
      "level": "error",
@@ -466039,7 +466116,7 @@
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0007 wants min 0.005"
+     "text": "G27 minWall 0.0006 wants min 0.005"
     }
    ]
   },
