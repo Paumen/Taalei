@@ -6298,13 +6298,9 @@
     "3D Valley": 32
    },
    "scales": {
-    "0.4": 26,
+    "0.4": 30,
     "0.32000000000000006": 1,
-    "0.30000000000000004": 1,
-    "0.66": 1,
-    "0.7200000000000001": 1,
-    "0.22000000000000003": 1,
-    "0.8": 1
+    "0.7200000000000001": 1
    },
    "smooth": {
     "smooth": 32
@@ -26883,7 +26879,7 @@
    "name": "Iron mid",
    "type": "material",
    "description": "Wrought iron forge work: hoops, straps, fittings, chain, nails, lantern frames.",
-   "count": 597,
+   "count": 596,
    "parent": "metal"
   },
   {
@@ -26915,7 +26911,7 @@
    "name": "Copper",
    "type": "material",
    "description": "Copper: bars, nuggets and their stacks.",
-   "count": 53,
+   "count": 52,
    "parent": "metal"
   },
   {
@@ -26947,7 +26943,7 @@
    "name": "Masonry dark",
    "type": "material",
    "description": "Dark stone someone has laid or hewn: walls, bricks, floors, columns, stairs, paving.",
-   "count": 231,
+   "count": 230,
    "parent": "stone"
   },
   {
@@ -27098,7 +27094,7 @@
    "name": "Wood mid",
    "type": "material",
    "description": "Mid wood: barrels, kegs, buckets, crates, chests, furniture.",
-   "count": 1376,
+   "count": 1375,
    "parent": "wood"
   },
   {
@@ -27249,7 +27245,7 @@
    "name": "Bone",
    "type": "material",
    "description": "Bone as bone: loose bones, ribcages, skulls, the bone in a joint of meat.",
-   "count": 167,
+   "count": 166,
    "parent": "animal"
   },
   {
@@ -465066,7 +465062,7 @@
   {
    "kit": "valley",
    "name": "bedouin-tent",
-   "hash": "48f0534cce",
+   "hash": "6379e25cf1",
    "kind": "portable-canopy-tent",
    "size": "l",
    "wdh": [
@@ -465281,7 +465277,7 @@
   {
    "kit": "valley",
    "name": "chariot",
-   "hash": "a69faf6536",
+   "hash": "3fde806f6b",
    "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
@@ -465532,7 +465528,7 @@
   {
    "kit": "valley",
    "name": "elephant",
-   "hash": "102706eb3b",
+   "hash": "13e78bd46a",
    "kind": "biota-fauna-mammal",
    "size": "l",
    "wdh": [
@@ -465540,32 +465536,35 @@
     1.607,
     1.28
    ],
-   "tris": 28998,
-   "tpu": 10193,
+   "tris": 30777,
+   "tpu": 10819,
    "mat": 1,
-   "bands": 2,
+   "bands": 4,
    "calls": 1,
-   "bytes": 1019752,
-   "vtx": 26382,
+   "bytes": 919996,
+   "vtx": 16762,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0018,
+   "minWall": 0.0017,
    "thick": 0.1304,
-   "avgTri": 0.00061,
+   "avgTri": 0.00057,
    "anglePct": 3,
-   "pieces": 54,
-   "vpt": 0.91,
+   "pieces": 46,
+   "vpt": 0.54,
    "cells": [
     "13,3",
-    "5,2"
+    "14,3",
+    "0,0",
+    "6,1"
    ],
    "colors": [
+    "#3a3e4b",
     "#59534e",
-    "#dbd0b5"
+    "#88735f",
+    "#ca9f6e"
    ],
    "tags": [
-    "bone",
     "special-organic"
    ],
    "thickRel": 1.01,
@@ -465573,19 +465572,24 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 10193 over max 10000 (biota-fauna)"
+     "text": "tpu 10819 over max 10000 (biota-fauna)"
     },
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0018 wants min 0.005"
+     "text": "G12 bands 4 wants max 3"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0017 wants min 0.005"
     }
    ]
   },
   {
    "kit": "valley",
    "name": "galley-ship",
-   "hash": "f37fcabd79",
+   "hash": "6c677ad2da",
    "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
@@ -465593,63 +465597,59 @@
     3.506,
     4.541
    ],
-   "tris": 35606,
-   "tpu": 339,
+   "tris": 39569,
+   "tpu": 377,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 1503548,
-   "vtx": 40261,
+   "bytes": 1302120,
+   "vtx": 25406,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.01,
-   "minWall": 0.0083,
+   "minWall": 0.0082,
    "thick": 0.0804,
-   "avgTri": 0.00427,
+   "avgTri": 0.00384,
    "anglePct": 19,
    "pieces": 98,
-   "vpt": 1.13,
+   "vpt": 0.64,
    "cells": [
-    "8,0",
+    "6,1",
     "2,0",
-    "13,3",
-    "1,0",
+    "8,0",
+    "0,0",
     "5,2"
    ],
    "colors": [
-    "#59534e",
+    "#3a3e4b",
     "#713e14",
     "#7a3525",
-    "#9e6d44",
+    "#ca9f6e",
     "#dbd0b5"
    ],
    "tags": [
-    "metal-iron-mid",
     "textile-cloth-dark",
     "textile-cloth-light",
-    "wood-dark",
-    "wood-mid"
+    "wood-dark"
    ],
    "backface": [
     {
      "side": "above",
-     "share": 0.0136,
-     "view": "270/20",
+     "share": 0.0022,
+     "view": "270/50",
      "causes": {
-      "inverted": 0.72,
-      "open": 0.27,
-      "inside-out": 0.01,
-      "other": 0
+      "doubled": 0.99,
+      "open": 0.01
      }
     }
    ],
    "thickRel": 0.82,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "backface",
-     "text": "1.4% of view 270/20 over 0.5%: inverted 72.0%, open 27.0%, inside-out 1.0%"
+     "text": "0.2% of view 270/50 over 0.2%: doubled 99.0%, open 1.0%"
     },
     {
      "level": "error",
@@ -465659,14 +465659,14 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0083 wants min 0.026"
+     "text": "G27 minWall 0.0082 wants min 0.026"
     }
    ]
   },
   {
    "kit": "valley",
    "name": "giraffe",
-   "hash": "e534c5b403",
+   "hash": "2085a66d01",
    "kind": "biota-fauna-mammal",
    "size": "l",
    "wdh": [
@@ -465674,26 +465674,26 @@
     0.504,
     2
    ],
-   "tris": 53420,
-   "tpu": 46325,
+   "tris": 42037,
+   "tpu": 36454,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 1795404,
-   "vtx": 46042,
+   "bytes": 1421576,
+   "vtx": 28214,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0521,
-   "thick": 0.1054,
-   "avgTri": 0.00009,
+   "minWall": 0.0722,
+   "thick": 0.1053,
+   "avgTri": 0.00011,
    "anglePct": 3,
    "pieces": 2,
-   "vpt": 0.86,
+   "vpt": 0.67,
    "cells": [
-    "3,0",
+    "2,0",
     "0,0",
-    "2,0"
+    "3,0"
    ],
    "colors": [
     "#52301e",
@@ -465708,14 +465708,14 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 46325 over max 10000 (biota-fauna)"
+     "text": "tpu 36454 over max 10000 (biota-fauna)"
     }
    ]
   },
   {
    "kit": "valley",
    "name": "globe",
-   "hash": "d5d4a6748c",
+   "hash": "097ecdde1d",
    "kind": "decor-globe",
    "size": "s",
    "wdh": [
@@ -465723,34 +465723,34 @@
     0.182,
     0.297
    ],
-   "tris": 46474,
-   "tpu": 135493,
+   "tris": 47798,
+   "tpu": 139353,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 1475804,
-   "vtx": 37357,
+   "bytes": 1672176,
+   "vtx": 33885,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0003,
-   "thick": 0.2344,
+   "thick": 0.2343,
    "avgTri": 0.00001,
    "anglePct": 10,
    "pieces": 6,
-   "vpt": 0.8,
+   "vpt": 0.71,
    "cells": [
     "4,2",
     "3,1",
-    "6,0",
-    "5,0",
-    "2,0"
+    "0,0",
+    "2,0",
+    "6,0"
    ],
    "colors": [
     "#1564a4",
     "#66852a",
     "#713e14",
-    "#c8714b",
+    "#ca9f6e",
     "#f1a63b"
    ],
    "tags": [
@@ -465769,7 +465769,7 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 135493 over max 10000 (decor-globe)"
+     "text": "tpu 139353 over max 10000 (decor-globe)"
     },
     {
      "level": "error",
@@ -465781,7 +465781,7 @@
   {
    "kit": "valley",
    "name": "greek-temple",
-   "hash": "bcaa434cdc",
+   "hash": "5ec8074926",
    "kind": "building-religious",
    "size": "l",
    "wdh": [
@@ -465789,31 +465789,35 @@
     7.616,
     7.087
    ],
-   "tris": 61552,
-   "tpu": 143,
+   "tris": 35323,
+   "tpu": 82,
    "mat": 1,
-   "bands": 3,
+   "bands": 5,
    "calls": 1,
-   "bytes": 2385016,
-   "vtx": 62942,
+   "bytes": 1128484,
+   "vtx": 21572,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0,
-   "minWall": 0.0138,
+   "minWall": 0.0136,
    "thick": 0.1597,
-   "avgTri": 0.01545,
+   "avgTri": 0.02693,
    "anglePct": 41,
    "pieces": 28,
-   "vpt": 1.02,
+   "vpt": 0.61,
    "cells": [
-    "14,3",
     "5,2",
+    "0,0",
+    "13,3",
+    "14,3",
     "6,1"
    ],
    "colors": [
     "#3a3e4b",
+    "#59534e",
     "#88735f",
+    "#ca9f6e",
     "#dbd0b5"
    ],
    "tags": [
@@ -465826,27 +465830,26 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.0078,
-     "view": "135/20",
+     "share": 0.002,
+     "view": "180/20",
      "causes": {
-      "inverted": 0.58,
-      "open": 0.41,
-      "other": 0,
-      "inside-out": 0
+      "doubled": 0.91,
+      "open": 0.08,
+      "inside-out": 0.01
      }
     }
    ],
    "thickRel": 1.04,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "backface",
-     "text": "0.8% of view 135/20 over 0.5%: inverted 58.0%, open 41.0%"
+     "text": "0.2% of view 180/20 over 0.2%: doubled 91.0%, open 8.0%, inside-out 1.0%"
     },
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0138 wants min 0.026"
+     "text": "G27 minWall 0.0136 wants min 0.026"
     }
    ]
   },
@@ -465993,7 +465996,7 @@
   {
    "kit": "valley",
    "name": "kangaroo",
-   "hash": "dbbd23a688",
+   "hash": "cc5052cb8f",
    "kind": "biota-fauna-mammal",
    "size": "m",
    "wdh": [
@@ -466001,28 +466004,32 @@
     0.591,
     0.64
    ],
-   "tris": 30487,
-   "tpu": 88883,
+   "tris": 35209,
+   "tpu": 102650,
    "mat": 1,
-   "bands": 2,
+   "bands": 4,
    "calls": 1,
-   "bytes": 936980,
-   "vtx": 23516,
+   "bytes": 1128640,
+   "vtx": 21620,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0007,
    "thick": 0.0828,
-   "avgTri": 0.00003,
+   "avgTri": 0.00002,
    "anglePct": 5,
    "pieces": 7,
-   "vpt": 0.77,
+   "vpt": 0.61,
    "cells": [
+    "1,0",
+    "3,0",
     "0,0",
-    "3,0"
+    "2,0"
    ],
    "colors": [
     "#52301e",
+    "#713e14",
+    "#9e6d44",
     "#ca9f6e"
    ],
    "tags": [
@@ -466033,7 +466040,12 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 88883 over max 10000 (biota-fauna)"
+     "text": "tpu 102650 over max 10000 (biota-fauna)"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G12 bands 4 wants max 3"
     },
     {
      "level": "error",
@@ -466126,7 +466138,7 @@
   {
    "kit": "valley",
    "name": "microphone",
-   "hash": "a957932922",
+   "hash": "9f6dfd1d63",
    "kind": "device-consumerelectronics-audio-mic",
    "size": "m",
    "wdh": [
@@ -466134,32 +466146,33 @@
     0.19,
     0.64
    ],
-   "tris": 30927,
-   "tpu": 90166,
+   "tris": 31838,
+   "tpu": 92822,
    "mat": 1,
-   "bands": 2,
+   "bands": 3,
    "calls": 1,
-   "bytes": 979432,
-   "vtx": 24760,
+   "bytes": 981412,
+   "vtx": 18283,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0008,
+   "minWall": 0.0007,
    "thick": 0.1456,
    "avgTri": 0.00001,
    "anglePct": 7,
    "pieces": 14,
-   "vpt": 0.8,
+   "vpt": 0.57,
    "cells": [
     "6,1",
-    "5,0"
+    "0,0",
+    "1,0"
    ],
    "colors": [
     "#3a3e4b",
-    "#c8714b"
+    "#9e6d44",
+    "#ca9f6e"
    ],
    "tags": [
-    "metal-copper",
     "metal-iron-dark",
     "modern"
    ],
@@ -466168,12 +466181,17 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 90166 over max 10000 (device)"
+     "text": "tpu 92822 over max 10000 (device)"
     },
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0008 wants min 0.005"
+     "text": "G11 bands 3 wants max 2"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0007 wants min 0.005"
     }
    ]
   },
@@ -466319,7 +466337,7 @@
   {
    "kit": "valley",
    "name": "noahs-ark",
-   "hash": "1ba6896119",
+   "hash": "91db7493da",
    "kind": "vehicle-water-ship",
    "size": "l",
    "wdh": [
@@ -466327,28 +466345,30 @@
     6.6,
     3.615
    ],
-   "tris": 41779,
-   "tpu": 542,
+   "tris": 33716,
+   "tpu": 437,
    "mat": 1,
-   "bands": 2,
+   "bands": 3,
    "calls": 1,
-   "bytes": 1705876,
-   "vtx": 45426,
+   "bytes": 1169252,
+   "vtx": 23449,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0354,
-   "minWall": 0.0056,
+   "minWall": 0.0077,
    "thick": 0.2529,
-   "avgTri": 0.00834,
+   "avgTri": 0.01033,
    "anglePct": 21,
    "pieces": 218,
-   "vpt": 1.09,
+   "vpt": 0.7,
    "cells": [
     "2,0",
-    "1,0"
+    "1,0",
+    "6,1"
    ],
    "colors": [
+    "#3a3e4b",
     "#713e14",
     "#9e6d44"
    ],
@@ -466356,28 +466376,12 @@
     "wood-dark",
     "wood-mid"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0022,
-     "view": "180/50",
-     "causes": {
-      "inverted": 0.95,
-      "inside-out": 0.05
-     }
-    }
-   ],
    "thickRel": 2.58,
    "lint": [
     {
      "level": "warning",
-     "check": "backface",
-     "text": "0.2% of view 180/50 over 0.2%: inverted 95.0%, inside-out 5.0%"
-    },
-    {
-     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0056 wants min 0.026"
+     "text": "G27 minWall 0.0077 wants min 0.026"
     }
    ]
   },
@@ -466714,7 +466718,7 @@
   {
    "kit": "valley",
    "name": "sneakers",
-   "hash": "c28ebd0182",
+   "hash": "635110bc9e",
    "kind": "actor-worn-apparel-footwear",
    "size": "s",
    "wdh": [
@@ -466722,29 +466726,29 @@
     0.256,
     0.113
    ],
-   "tris": 43807,
-   "tpu": 127717,
+   "tris": 48700,
+   "tpu": 141983,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 1877952,
-   "vtx": 50424,
+   "bytes": 1696840,
+   "vtx": 34317,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0003,
-   "thick": 0.1034,
+   "thick": 0.1035,
    "avgTri": 0.00001,
    "anglePct": 4,
    "pieces": 6,
-   "vpt": 1.15,
+   "vpt": 0.7,
    "cells": [
-    "5,0",
+    "6,0",
     "5,2"
    ],
    "colors": [
-    "#c8714b",
-    "#dbd0b5"
+    "#dbd0b5",
+    "#f1a63b"
    ],
    "tags": [
     "modern",
@@ -466755,35 +466759,36 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.0143,
+     "share": 0.0043,
      "view": "180/50",
      "causes": {
-      "inverted": 0.97,
-      "inside-out": 0.02,
-      "other": 0.01
+      "open": 0.34,
+      "doubled": 0.45,
+      "inside-out": 0.22
      }
     },
     {
      "side": "below",
-     "share": 0.0571,
+     "share": 0.0348,
      "view": "0/-89.9",
      "causes": {
-      "inverted": 0.98,
-      "inside-out": 0.01,
-      "other": 0.01
+      "doubled": 0.79,
+      "open": 0.14,
+      "inside-out": 0.07,
+      "inverted": 0
      }
     }
    ],
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "backface",
-     "text": "1.4% of view 180/50 over 0.5%: inverted 97.0%, inside-out 2.0%, other 1.0%"
+     "text": "0.4% of view 180/50 over 0.2%: doubled 45.0%, open 34.0%, inside-out 22.0%"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "backface",
-     "text": "5.7% of view 0/-89.9 over 5.0%: inverted 98.0%, inside-out 1.0%, other 1.0%"
+     "text": "3.5% of view 0/-89.9 over 0.5%: doubled 79.0%, open 14.0%, inside-out 7.0%"
     },
     {
      "level": "error",
@@ -467147,7 +467152,6 @@
    ],
    "tags": [
     "earth-sand",
-    "stone-masonry-dark",
     "storeys-5",
     "style-desert"
    ],
@@ -467155,8 +467159,8 @@
    "lint": [
     {
      "level": "error",
-     "check": "palette",
-     "text": "stone-masonry-dark wants taupe-dark slate, has tan camel azure bark"
+     "check": "measures",
+     "text": "G11 bands 4 wants max 2"
     },
     {
      "level": "warning",
