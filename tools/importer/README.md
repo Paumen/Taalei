@@ -42,19 +42,20 @@ A config is a JSON object:
   UV within the band, per corner, so the gradient carries over; 0 by default.
   `verloopRijen` is the number of strip rows in the texture (4 by default).
   A row may set its own `verloop`.
-- `splits`: for textured sources whose colour detail is finer than their
-  triangles, how many times (0 to 3) a triangle spanning two texture colours
-  is cut in four; the last level cuts along the colour line itself, read from
-  a lightly blurred mask per colour, so edges come out straight rather than
-  stepped. Needs a texture of at most 16 flat colours. Raises the triangle
-  count a lot at 3. A row may set its own.
-- `samenvoegen`: after `splits`, merges triangles back with meshoptimizer up to
-  this error (share of the model's size, e.g. 0.001); colour edges and the
-  outline stay, since vertices with different colour or normal are not merged.
-  0 by default. A row may set its own.
 - `binnenstebuiten: false` skips turning faces that a ray test reads as inside
   out; for sources whose own normals are right and whose parts overlap, where
   the ray test flips good faces. A row may set its own.
+- `glb`: a row's own source glb, read in place of the pack's model (path from
+  the config file); the pack's `texture-map.json` is skipped for it. Made by
+  `kleurvlakken.py` for textured sources whose painted colour borders ignore the
+  mesh edges: `python3 tools/importer/kleurvlakken.py <source.glb>
+  <colours.png> <out.glb> ['{"aandeel": 0.00005}']`. `colours.png` is the
+  source texture reduced to flat colours (one per band). The tool blurs each
+  colour lightly (`sigma`, px), merges patches under `aandeel` of the model's
+  surface into their neighbour, traces the outlines (`eps`, px), cuts each
+  triangle along them on the original surface, and gives every piece one flat
+  colour. Neighbouring triangles share every cut point, so no gaps open.
+  Needs `pip install opencv-python-headless shapely pygltflib`.
 - `varianten`: groups of `leden` (workfile names) with a `type`, `detail-variant`
   when left out.
 

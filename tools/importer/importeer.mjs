@@ -8,7 +8,7 @@ import { writeGlb } from '../../catalog/tools/glb.mjs';
 import { readPng } from '../../catalog/tools/png.mjs';
 import { BRONKITS } from '../../catalog/tools/bronkits.mjs';
 import { alleBestanden, bronModellen } from '../../catalog/tools/bronmodellen.mjs';
-import { MeshoptSimplifier } from 'meshoptimizer';
+import { leesGltf } from '../../catalog/tools/bron.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const WERK_DIR = join(ROOT, 'kits', 'workfiles');
@@ -25,11 +25,6 @@ const MONSTERPUNTEN = [
   [1 / 6, 5 / 12, 5 / 12], [5 / 12, 1 / 6, 5 / 12], [5 / 12, 5 / 12, 1 / 6],
 ];
 const SPREIDING = 0.6;
-const PROEFPUNTEN = [
-  [1 / 3, 1 / 3, 1 / 3],
-  [0.6, 0.2, 0.2], [0.2, 0.6, 0.2], [0.2, 0.2, 0.6],
-  [0.5, 0.5, 0], [0, 0.5, 0.5], [0.5, 0, 0.5],
-];
 
 const atlassen = new Map();
 function alsPng(pad) {
@@ -46,56 +41,6 @@ function monster(pad, u, v) {
   const y = Math.min(Math.max(Math.floor(v * png.height), 0), png.height - 1);
   const i = (y * png.width + x) * 4;
   return `${png.pixels[i]},${png.pixels[i + 1]},${png.pixels[i + 2]}`;
-}
-
-const veldCache = new Map();
-function velden(pad) {
-  if (veldCache.has(pad)) return veldCache.get(pad);
-  const png = readPng(alsPng(pad));
-  const { width: W, height: H } = png;
-  const opKleur = new Map();
-  const label = new Uint8Array(W * H);
-  for (let i = 0; i < W * H; i++) {
-    const k = `${png.pixels[i * 4]},${png.pixels[i * 4 + 1]},${png.pixels[i * 4 + 2]}`;
-    if (!opKleur.has(k)) {
-      if (opKleur.size >= 16) return veldCache.set(pad, null).get(pad);
-      opKleur.set(k, opKleur.size);
-    }
-    label[i] = opKleur.get(k);
-  }
-  const R = Math.max(1, Math.round(W / 512));
-  const vervaag = (a) => {
-    const b = new Float32Array(W * H);
-    for (let ronde = 0; ronde < 3; ronde++) {
-      for (let y = 0; y < H; y++) {
-        let som = 0;
-        for (let x = -R; x <= R; x++) som += a[y * W + Math.min(W - 1, Math.max(0, x))];
-        for (let x = 0; x < W; x++) {
-          b[y * W + x] = som / (2 * R + 1);
-          som += a[y * W + Math.min(W - 1, x + R + 1)] - a[y * W + Math.max(0, x - R)];
-        }
-      }
-      for (let x = 0; x < W; x++) {
-        let som = 0;
-        for (let y = -R; y <= R; y++) som += b[Math.min(H - 1, Math.max(0, y)) * W + x];
-        for (let y = 0; y < H; y++) {
-          a[y * W + x] = som / (2 * R + 1);
-          som += b[Math.min(H - 1, y + R + 1) * W + x] - b[Math.max(0, y - R) * W + x];
-        }
-      }
-    }
-    return a;
-  };
-  const F = [...opKleur.keys()].map((_, k) => vervaag(Float32Array.from(label, (l) => (l === k ? 1 : 0))));
-  const uit = { W, H, F, kleuren: [...opKleur.keys()] };
-  veldCache.set(pad, uit);
-  return uit;
-}
-
-function veldOp({ W, H, F }, u, v) {
-  const x = Math.min(Math.max(u * W - 0.5, 0), W - 1.001), y = Math.min(Math.max(v * H - 0.5, 0), H - 1.001);
-  const x0 = Math.floor(x), y0 = Math.floor(y), fx = x - x0, fy = y - y0, i = y0 * W + x0;
-  return F.map((a) => (a[i] * (1 - fx) + a[i + 1] * fx) * (1 - fy) + (a[i + W] * (1 - fx) + a[i + W + 1] * fx) * fy);
 }
 
 function vlakNormaal(p, a, b, c) {
@@ -223,7 +168,7 @@ function cutAlongV(corners, cuts) {
   return pieces.flatMap((poly) => poly.slice(2).map((_, i) => [poly[0], poly[i + 1], poly[i + 2]]));
 }
 
-function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepakt, monsters = 1, cuts = [], { rijen = 4, binnenstebuiten = true, splits = 0 } = {}) {
+function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepakt, monsters = 1, cuts = [], { rijen = 4, binnenstebuiten = true, eigen = false } = {}) {
   const eigenMap = dirname(join(wortel, model.bestand ?? ''));
   const opNaam = new Map(
     alleBestanden(uitgepakt)
@@ -231,7 +176,7 @@ function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepa
       .map((pad) => [basename(pad).toLowerCase(), pad]),
   );
   const gevraagd = (pad) => texturen[basename(pad)] ?? basename(pad);
-  const regel = textuurkaart(uitgepakt).get(basename(model.bestand ?? ''));
+  const regel = eigen ? null : textuurkaart(uitgepakt).get(basename(model.bestand ?? ''));
   const driehoeken = [];
   const posities = [];
   const index = new Map();
@@ -283,56 +228,6 @@ function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepa
           );
           driehoeken.push({ hoeken: sub, kleur: kleuren[0], kleuren });
         }
-        continue;
-      }
-      const veld = textuur && p.uvs && splits ? velden(textuur) : null;
-      if (veld) {
-        const flipped = hoeken[0] !== punt(p, p.indices[t]);
-        const hoek = (u, v, pos) => ({ pos, uv: [u, v], f: veldOp(veld, u, v) });
-        const corners = [0, 1, 2].map((k) => {
-          const i = p.indices[t + k];
-          return hoek(p.uvs[i * 2], p.uvs[i * 2 + 1], [0, 1, 2].map((a) => p.posities[i * 3 + a]));
-        });
-        const label = (f) => f.indexOf(Math.max(...f));
-        const opUv = (tri, w) => label(veldOp(veld, w.reduce((s, x, k) => s + x * tri[k].uv[0], 0), w.reduce((s, x, k) => s + x * tri[k].uv[1], 0)));
-        const midden = (a, b) => hoek((a.uv[0] + b.uv[0]) / 2, (a.uv[1] + b.uv[1]) / 2, a.pos.map((v, k) => (v + b.pos[k]) / 2));
-        const leg = (poly, l) => {
-          if (poly.length < 3) return;
-          const order = flipped ? [...poly].reverse() : poly;
-          for (let i = 1; i < order.length - 1; i++) {
-            const stuk = [order[0], order[i], order[i + 1]];
-            if (Math.hypot(...vlakNormaal(stuk.flatMap((q) => q.pos), 0, 1, 2)) < 1e-12) continue;
-            driehoeken.push({ hoeken: stuk.map((q) => punt({ posities: q.pos }, 0)), kleur: veld.kleuren[l], kleuren: [veld.kleuren[l]] });
-          }
-        };
-        const knip = (poly, g) => {
-          const uit = [];
-          for (let i = 0; i < poly.length; i++) {
-            const a = poly[i], b = poly[(i + 1) % poly.length], ga = g(a), gb = g(b);
-            if (ga >= 0) uit.push(a);
-            if (ga >= 0 !== gb >= 0) {
-              const x = ga / (ga - gb);
-              uit.push({ pos: a.pos.map((v, k) => v + (b.pos[k] - v) * x), uv: a.uv.map((v, k) => v + (b.uv[k] - v) * x), f: a.f.map((v, k) => v + (b.f[k] - v) * x) });
-            }
-          }
-          return uit;
-        };
-        const deel = (tri, diepte) => {
-          const labels = new Set([...PROEFPUNTEN.map((w) => opUv(tri, w)), ...tri.map((q) => label(q.f))]);
-          if (labels.size === 1) return leg(tri, [...labels][0]);
-          if (diepte > 0) {
-            const [a, b, c] = tri;
-            const ab = midden(a, b), bc = midden(b, c), ca = midden(c, a);
-            for (const kind of [[a, ab, ca], [ab, b, bc], [ca, bc, c], [ab, bc, ca]]) deel(kind, diepte - 1);
-            return;
-          }
-          for (const l of labels) {
-            let poly = tri;
-            for (const m of labels) if (m !== l) poly = knip(poly, (q) => q.f[l] - q.f[m]);
-            leg(poly, l);
-          }
-        };
-        deel(corners, splits);
         continue;
       }
       let kleuren;
@@ -463,7 +358,7 @@ function ruimEilanden(bron, banden, aandeel) {
   }
 }
 
-function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, verloop = 0, samenvoegen = 0) {
+function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, verloop = 0) {
   const { posities, driehoeken } = bron;
   const normalen = gladdeNormalen(posities, driehoeken, drempel);
 
@@ -490,22 +385,6 @@ function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, v
         uitUv.push(...uv);
       }
       uitIndex.push(i);
-    }
-  }
-
-  if (samenvoegen) {
-    const [kort] = MeshoptSimplifier.simplify(Uint32Array.from(uitIndex), Float32Array.from(uitPositie), 3, 0, samenvoegen, []);
-    const nieuw = new Map();
-    const [p, n, u] = [[...uitPositie], [...uitNormaal], [...uitUv]];
-    uitPositie.length = uitNormaal.length = uitUv.length = uitIndex.length = 0;
-    for (const i of kort) {
-      if (!nieuw.has(i)) {
-        nieuw.set(i, nieuw.size);
-        uitPositie.push(p[i * 3], p[i * 3 + 1], p[i * 3 + 2]);
-        uitNormaal.push(n[i * 3], n[i * 3 + 1], n[i * 3 + 2]);
-        uitUv.push(u[i * 2], u[i * 2 + 1]);
-      }
-      uitIndex.push(nieuw.get(i));
     }
   }
 
@@ -586,7 +465,6 @@ function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, v
   return { json, bin: Buffer.concat(delen) };
 }
 
-await MeshoptSimplifier.ready;
 const config = JSON.parse(readFileSync(process.argv[2], 'utf8'));
 const bronkit = BRONKITS.find((b) => b.map === config.map);
 if (!bronkit) throw new Error(`${config.map}: no row in BRONKITS`);
@@ -602,12 +480,13 @@ if (config.licentie && existsSync(join(ROOT, config.licentie))) {
 }
 
 for (const rij of config.modellen) {
-  const model = opBronnaam.get(rij.bron);
-  if (!model) throw new Error(`${config.map}: no source model named ${rij.bron}`);
+  const bronmodel = opBronnaam.get(rij.bron);
+  if (!bronmodel) throw new Error(`${config.map}: no source model named ${rij.bron}`);
+  const model = rij.glb ? { ...bronmodel, primitieven: leesGltf(resolve(dirname(resolve(process.argv[2])), rij.glb)) } : bronmodel;
   const bron = bronVanModel(bronkit, uitgepakt, model, config.texturen, wortel, config.monsters ?? 1, rij.cuts ?? config.cuts ?? [], {
     rijen: config.verloopRijen ?? 4,
     binnenstebuiten: rij.binnenstebuiten ?? config.binnenstebuiten ?? true,
-    splits: rij.splits ?? config.splits ?? 0,
+    eigen: Boolean(rij.glb),
   });
   const banden = { ...(config.banden ?? {}), ...(rij.banden ?? {}) };
   for (const kleur of new Set(bron.driehoeken.flatMap((tri) => tri.kleuren))) {
@@ -625,8 +504,7 @@ for (const rij of config.modellen) {
     config.bron,
     bronkit.splitsPerMesh ? model.naam : model.bestand,
     rij.verloop ?? config.verloop ?? 0,
-    rij.samenvoegen ?? config.samenvoegen ?? 0,
   );
   writeGlb(join(doel, `${rij.naam}.glb`), json, bin, writeFileSync);
-  console.log(`${config.kit}/${rij.naam}  ${json.accessors[3].count / 3} tris`);
+  console.log(`${config.kit}/${rij.naam}  ${bron.driehoeken.length} tris`);
 }
