@@ -45,6 +45,17 @@ A config is a JSON object:
 - `binnenstebuiten: false` skips turning faces that a ray test reads as inside
   out; for sources whose own normals are right and whose parts overlap, where
   the ray test flips good faces. A row may set its own.
+- `glb`: a row's own source glb, read in place of the pack's model (path from
+  the config file); the pack's `texture-map.json` is skipped for it. Made by
+  `kleurvlakken.py` for textured sources whose painted colour borders ignore the
+  mesh edges: `python3 tools/importer/kleurvlakken.py <source.glb>
+  <colours.png> <out.glb> ['{"aandeel": 0.00005}']`. `colours.png` is the
+  source texture reduced to flat colours (one per band). The tool blurs each
+  colour lightly (`sigma`, px), merges patches under `aandeel` of the model's
+  surface into their neighbour, traces the outlines (`eps`, px), cuts each
+  triangle along them on the original surface, and gives every piece one flat
+  colour. Neighbouring triangles share every cut point, so no gaps open.
+  Needs `pip install opencv-python-headless shapely pygltflib`.
 - `varianten`: groups of `leden` (workfile names) with a `type`, `detail-variant`
   when left out.
 

@@ -8,6 +8,7 @@ import { writeGlb } from '../../catalog/tools/glb.mjs';
 import { readPng } from '../../catalog/tools/png.mjs';
 import { BRONKITS } from '../../catalog/tools/bronkits.mjs';
 import { alleBestanden, bronModellen } from '../../catalog/tools/bronmodellen.mjs';
+import { leesGltf } from '../../catalog/tools/bron.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const WERK_DIR = join(ROOT, 'kits', 'workfiles');
@@ -167,7 +168,7 @@ function cutAlongV(corners, cuts) {
   return pieces.flatMap((poly) => poly.slice(2).map((_, i) => [poly[0], poly[i + 1], poly[i + 2]]));
 }
 
-function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepakt, monsters = 1, cuts = [], { rijen = 4, binnenstebuiten = true } = {}) {
+function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepakt, monsters = 1, cuts = [], { rijen = 4, binnenstebuiten = true, eigen = false } = {}) {
   const eigenMap = dirname(join(wortel, model.bestand ?? ''));
   const opNaam = new Map(
     alleBestanden(uitgepakt)
@@ -175,7 +176,7 @@ function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepa
       .map((pad) => [basename(pad).toLowerCase(), pad]),
   );
   const gevraagd = (pad) => texturen[basename(pad)] ?? basename(pad);
-  const regel = textuurkaart(uitgepakt).get(basename(model.bestand ?? ''));
+  const regel = eigen ? null : textuurkaart(uitgepakt).get(basename(model.bestand ?? ''));
   const driehoeken = [];
   const posities = [];
   const index = new Map();
@@ -479,11 +480,13 @@ if (config.licentie && existsSync(join(ROOT, config.licentie))) {
 }
 
 for (const rij of config.modellen) {
-  const model = opBronnaam.get(rij.bron);
-  if (!model) throw new Error(`${config.map}: no source model named ${rij.bron}`);
+  const bronmodel = opBronnaam.get(rij.bron);
+  if (!bronmodel) throw new Error(`${config.map}: no source model named ${rij.bron}`);
+  const model = rij.glb ? { ...bronmodel, primitieven: leesGltf(resolve(dirname(resolve(process.argv[2])), rij.glb)) } : bronmodel;
   const bron = bronVanModel(bronkit, uitgepakt, model, config.texturen, wortel, config.monsters ?? 1, rij.cuts ?? config.cuts ?? [], {
     rijen: config.verloopRijen ?? 4,
     binnenstebuiten: rij.binnenstebuiten ?? config.binnenstebuiten ?? true,
+    eigen: Boolean(rij.glb),
   });
   const banden = { ...(config.banden ?? {}), ...(rij.banden ?? {}) };
   for (const kleur of new Set(bron.driehoeken.flatMap((tri) => tri.kleuren))) {
