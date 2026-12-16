@@ -466716,37 +466716,37 @@
   {
    "kit": "valley",
    "name": "pagoda",
-   "hash": "b24ce2b014",
+   "hash": "afef7439a4",
    "kind": "building-religious",
    "size": "l",
    "wdh": [
-    2.704,
-    2.704,
+    2.716,
+    2.715,
     7.2
    ],
-   "tris": 7142,
-   "tpu": 136,
+   "tris": 33434,
+   "tpu": 630,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 438444,
-   "vtx": 10969,
+   "bytes": 1183520,
+   "vtx": 24393,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
-   "minTube": 0.0319,
-   "minWall": 0.011,
-   "thick": 0.1996,
-   "avgTri": 0.01634,
-   "anglePct": 51,
-   "pieces": 274,
-   "vpt": 1.54,
+   "minEdge": 0,
+   "minTube": 0.033,
+   "minWall": 0.009,
+   "thick": 0.1992,
+   "avgTri": 0.0053,
+   "anglePct": 23,
+   "pieces": 74,
+   "vpt": 0.73,
    "cells": [
     "6,1",
     "8,0",
+    "5,2",
     "13,3",
     "6,0",
-    "5,2",
     "3,0"
    ],
    "colors": [
@@ -466768,10 +466768,11 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.0055,
-     "view": "270/20",
+     "share": 0.0042,
+     "view": "0/20",
      "causes": {
-      "open": 1,
+      "doubled": 0.62,
+      "open": 0.38,
       "inverted": 0
      }
     }
@@ -466779,14 +466780,14 @@
    "thickRel": 1.3,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "backface",
-     "text": "0.5% of view 270/20 over 0.5%: open 100.0%"
+     "text": "0.4% of view 0/20 over 0.2%: doubled 62.0%, open 38.0%"
     },
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.011 wants min 0.026"
+     "text": "G27 minWall 0.009 wants min 0.026"
     }
    ]
   },
