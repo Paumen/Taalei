@@ -6298,8 +6298,7 @@
     "3D Valley": 32
    },
    "scales": {
-    "0.4": 23,
-    "0.17200000000000001": 1,
+    "0.4": 24,
     "0.32000000000000006": 1,
     "0.30000000000000004": 1,
     "0.66": 1,
@@ -27197,7 +27196,7 @@
    "name": "Cloth light",
    "type": "material",
    "description": "Light cloth: canvas, sails, bedding, bandages, shirts.",
-   "count": 331,
+   "count": 332,
    "parent": "textile-cloth"
   },
   {
@@ -27205,7 +27204,7 @@
    "name": "Cloth mid",
    "type": "material",
    "description": "Mid cloth: sacks, hessian, grips, wraps.",
-   "count": 226,
+   "count": 225,
    "parent": "textile-cloth"
   },
   {
@@ -465136,7 +465135,7 @@
   {
    "kit": "valley",
    "name": "camel-saddled",
-   "hash": "b25dcd9ee4",
+   "hash": "4105168073",
    "kind": "biota-fauna-mammal",
    "size": "m",
    "wdh": [
@@ -465144,77 +465143,69 @@
     0.873,
     0.88
    ],
-   "tris": 53198,
-   "tpu": 123372,
+   "tris": 53533,
+   "tpu": 124149,
    "mat": 1,
-   "bands": 5,
+   "bands": 7,
    "calls": 1,
-   "bytes": 2256588,
-   "vtx": 60495,
+   "bytes": 1976456,
+   "vtx": 41242,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0011,
+   "minWall": 0.001,
    "thick": 0.1004,
    "avgTri": 0.00007,
    "anglePct": 3,
-   "pieces": 74,
-   "vpt": 1.14,
+   "pieces": 73,
+   "vpt": 0.77,
    "cells": [
-    "14,3",
+    "3,0",
+    "5,2",
     "4,2",
-    "8,0",
     "0,0",
-    "3,0"
+    "8,0",
+    "12,3",
+    "6,0"
    ],
    "colors": [
     "#1564a4",
     "#52301e",
+    "#57493d",
     "#7a3525",
-    "#88735f",
-    "#ca9f6e"
+    "#ca9f6e",
+    "#dbd0b5",
+    "#f1a63b"
    ],
    "tags": [
     "hair",
     "leather",
     "textile-cloth-dark",
-    "textile-cloth-mid"
-   ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.008,
-     "view": "270/20",
-     "causes": {
-      "inverted": 0.6,
-      "open": 0.32,
-      "inside-out": 0.08
-     }
-    }
+    "textile-cloth-light"
    ],
    "thickRel": 0.78,
    "lint": [
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 123372 over max 10000 (biota-fauna)"
-    },
-    {
-     "level": "error",
-     "check": "backface",
-     "text": "0.8% of view 270/20 over 0.5%: inverted 60.0%, open 32.0%, inside-out 8.0%"
+     "text": "tpu 124149 over max 10000 (biota-fauna)"
     },
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0011 wants min 0.005"
+     "text": "G13 bands 7 wants max 5"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.001 wants min 0.005"
     }
    ]
   },
   {
    "kit": "valley",
    "name": "camel",
-   "hash": "5a7a451061",
+   "hash": "7ddd03fe6e",
    "kind": "biota-fauna-mammal",
    "size": "m",
    "wdh": [
@@ -465222,13 +465213,13 @@
     0.978,
     0.84
    ],
-   "tris": 29412,
-   "tpu": 71458,
+   "tris": 29982,
+   "tpu": 72843,
    "mat": 1,
-   "bands": 2,
+   "bands": 6,
    "calls": 1,
-   "bytes": 896116,
-   "vtx": 22441,
+   "bytes": 887660,
+   "vtx": 16050,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
@@ -465237,14 +465228,22 @@
    "avgTri": 0.00007,
    "anglePct": 2,
    "pieces": 1,
-   "vpt": 0.76,
+   "vpt": 0.54,
    "cells": [
+    "12,3",
+    "0,0",
     "3,0",
-    "0,0"
+    "5,2",
+    "1,0",
+    "14,3"
    ],
    "colors": [
     "#52301e",
-    "#ca9f6e"
+    "#57493d",
+    "#88735f",
+    "#9e6d44",
+    "#ca9f6e",
+    "#dbd0b5"
    ],
    "tags": [
     "hair"
@@ -465254,7 +465253,17 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 71458 over max 10000 (biota-fauna)"
+     "text": "tpu 72843 over max 10000 (biota-fauna)"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G12 bands 6 wants max 3"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G13 bands 6 wants max 5"
     },
     {
      "level": "error",
@@ -465355,7 +465364,7 @@
   {
    "kit": "valley",
    "name": "crocodile",
-   "hash": "ef25af54e3",
+   "hash": "383d17f010",
    "kind": "biota-fauna-amphibian",
    "size": "m",
    "wdh": [
@@ -465363,31 +465372,39 @@
     0.599,
     0.119
    ],
-   "tris": 50863,
-   "tpu": 148289,
+   "tris": 40008,
+   "tpu": 116641,
    "mat": 1,
-   "bands": 3,
+   "bands": 7,
    "calls": 1,
-   "bytes": 1915160,
-   "vtx": 50263,
+   "bytes": 1306072,
+   "vtx": 25365,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0007,
    "thick": 0.0715,
-   "avgTri": 0.00001,
+   "avgTri": 0.00002,
    "anglePct": 3,
    "pieces": 22,
-   "vpt": 0.99,
+   "vpt": 0.63,
    "cells": [
     "3,1",
+    "0,0",
     "1,1",
-    "0,0"
+    "12,3",
+    "6,0",
+    "3,0",
+    "5,2"
    ],
    "colors": [
     "#21552a",
+    "#52301e",
+    "#57493d",
     "#66852a",
-    "#ca9f6e"
+    "#ca9f6e",
+    "#dbd0b5",
+    "#f1a63b"
    ],
    "tags": [
     "special-organic"
@@ -465402,7 +465419,17 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 148289 over max 10000 (biota-fauna)"
+     "text": "tpu 116641 over max 10000 (biota-fauna)"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G12 bands 7 wants max 3"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G13 bands 7 wants max 5"
     },
     {
      "level": "error",
