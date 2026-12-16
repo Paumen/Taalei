@@ -6298,15 +6298,13 @@
     "3D Valley": 32
    },
    "scales": {
-    "0.4": 24,
+    "0.4": 26,
     "0.32000000000000006": 1,
     "0.30000000000000004": 1,
     "0.66": 1,
     "0.7200000000000001": 1,
     "0.22000000000000003": 1,
-    "0.26": 1,
-    "0.8": 1,
-    "0.124": 1
+    "0.8": 1
    },
    "smooth": {
     "smooth": 32
@@ -26893,7 +26891,7 @@
    "name": "Iron dark",
    "type": "material",
    "description": "Cast iron: cannon and shot, gratings, gates, fences, cooking pots.",
-   "count": 909,
+   "count": 908,
    "parent": "metal"
   },
   {
@@ -27100,7 +27098,7 @@
    "name": "Wood mid",
    "type": "material",
    "description": "Mid wood: barrels, kegs, buckets, crates, chests, furniture.",
-   "count": 1375,
+   "count": 1376,
    "parent": "wood"
   },
   {
@@ -27108,7 +27106,7 @@
    "name": "Wood dark",
    "type": "material",
    "description": "Dark wood: posts, beams, pillars, frames, masts, shafts and hafts.",
-   "count": 1754,
+   "count": 1753,
    "parent": "wood"
   },
   {
@@ -27220,7 +27218,7 @@
    "name": "Rope",
    "type": "material",
    "description": "Rope and cord: bundles, rigging, rope fences and railings, bell pulls, well ropes.",
-   "count": 231,
+   "count": 230,
    "parent": "textile"
   },
   {
@@ -465068,7 +465066,7 @@
   {
    "kit": "valley",
    "name": "bedouin-tent",
-   "hash": "d5227ece90",
+   "hash": "48f0534cce",
    "kind": "portable-canopy-tent",
    "size": "l",
    "wdh": [
@@ -465076,37 +465074,40 @@
     2.8,
     1.388
    ],
-   "tris": 62044,
-   "tpu": 5966,
+   "tris": 54808,
+   "tpu": 5270,
    "mat": 1,
-   "bands": 3,
+   "bands": 5,
    "calls": 1,
-   "bytes": 2321400,
-   "vtx": 60862,
+   "bytes": 1977508,
+   "vtx": 40797,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0024,
-   "minWall": 0.0035,
-   "thick": 0.0558,
-   "avgTri": 0.00095,
+   "minWall": 0.0034,
+   "thick": 0.0559,
+   "avgTri": 0.00108,
    "anglePct": 29,
-   "pieces": 63,
-   "vpt": 0.98,
+   "pieces": 62,
+   "vpt": 0.74,
    "cells": [
-    "2,0",
-    "14,2",
-    "3,0"
+    "1,0",
+    "0,0",
+    "3,0",
+    "8,0",
+    "14,3"
    ],
    "colors": [
     "#52301e",
-    "#713e14",
-    "#907a66"
+    "#7a3525",
+    "#88735f",
+    "#9e6d44",
+    "#ca9f6e"
    ],
    "tags": [
     "hair",
-    "textile-rope",
-    "wood-dark"
+    "wood-mid"
    ],
    "thickRel": 0.55,
    "lint": [
@@ -465118,7 +465119,12 @@
     {
      "level": "warning",
      "check": "tpu",
-     "text": "tpu 5966 over max 5000 (portable)"
+     "text": "tpu 5270 over max 5000 (portable)"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G11 bands 5 wants max 4"
     },
     {
      "level": "error",
@@ -465128,7 +465134,7 @@
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0035 wants min 0.005"
+     "text": "G27 minWall 0.0034 wants min 0.005"
     }
    ]
   },
@@ -465275,7 +465281,7 @@
   {
    "kit": "valley",
    "name": "chariot",
-   "hash": "3d05668505",
+   "hash": "a69faf6536",
    "kind": "vehicle-land-cart",
    "size": "m",
    "wdh": [
@@ -465283,23 +465289,23 @@
     1.04,
     0.55
    ],
-   "tris": 69580,
-   "tpu": 117706,
+   "tris": 43670,
+   "tpu": 73875,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 3370288,
-   "vtx": 79181,
+   "bytes": 1471576,
+   "vtx": 29164,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minTube": 0.0296,
    "minWall": 0.001,
-   "thick": 0.056,
-   "avgTri": 0.00007,
+   "thick": 0.0559,
+   "avgTri": 0.00011,
    "anglePct": 8,
    "pieces": 66,
-   "vpt": 1.14,
+   "vpt": 0.67,
    "cells": [
     "6,0",
     "2,0",
@@ -465315,44 +465321,12 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0023,
-     "view": "315/50",
-     "causes": {
-      "open": 0.43,
-      "inverted": 0.53,
-      "inside-out": 0.04
-     }
-    },
-    {
-     "side": "below",
-     "share": 0.0055,
-     "view": "0/-89.9",
-     "causes": {
-      "open": 0.42,
-      "inverted": 0.55,
-      "inside-out": 0.03
-     }
-    }
-   ],
    "thickRel": 0.56,
    "lint": [
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 117706 over max 10000 (vehicle)"
-    },
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.2% of view 315/50 over 0.2%: inverted 53.0%, open 43.0%, inside-out 4.0%"
-    },
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.5% of view 0/-89.9 over 0.5%: inverted 55.0%, open 42.0%, inside-out 3.0%"
+     "text": "tpu 73875 over max 10000 (vehicle)"
     },
     {
      "level": "error",
@@ -466410,7 +466384,7 @@
   {
    "kit": "valley",
    "name": "olive-tree",
-   "hash": "5009d455cb",
+   "hash": "5233a3caf1",
    "kind": "biota-flora-tree",
    "size": "l",
    "wdh": [
@@ -466418,27 +466392,26 @@
     1.85,
     2
    ],
-   "tris": 34288,
-   "tpu": 5596,
+   "tris": 28502,
+   "tpu": 4652,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 1892836,
-   "vtx": 52675,
+   "bytes": 833500,
+   "vtx": 14913,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0006,
-   "minWall": 0.0011,
+   "minWall": 0.0019,
    "thick": 0.0612,
-   "avgTri": 0.00043,
+   "avgTri": 0.00052,
    "anglePct": 5,
-   "pieces": 52,
-   "vpt": 1.54,
+   "pieces": 51,
+   "vpt": 0.52,
    "cells": [
     "1,1",
-    "3,0",
-    "3,1"
+    "3,1",
+    "3,0"
    ],
    "colors": [
     "#21552a",
@@ -466453,44 +466426,32 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.0288,
-     "view": "180/50",
+     "share": 0.0455,
+     "view": "90/50",
      "causes": {
-      "inverted": 0.93,
-      "open": 0.06,
-      "other": 0,
-      "inside-out": 0.01
+      "doubled": 1,
+      "inverted": 0
      }
     }
    ],
    "thickRel": 0.33,
    "lint": [
     {
-     "level": "warning",
-     "check": "tpu",
-     "text": "tpu 5596 over max 5000 (biota)"
-    },
-    {
      "level": "error",
      "check": "backface",
-     "text": "2.9% of view 180/50 over 0.5%: inverted 93.0%, open 6.0%, inside-out 1.0%"
+     "text": "4.5% of view 90/50 over 0.5%: doubled 100.0%"
     },
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minTube 0.0006 wants min 0.026"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0011 wants min 0.005"
+     "text": "G27 minWall 0.0019 wants min 0.005"
     }
    ]
   },
   {
    "kit": "valley",
    "name": "pagoda",
-   "hash": "0ee9b1abfb",
+   "hash": "6305125580",
    "kind": "building-religious",
    "size": "l",
    "wdh": [
@@ -466498,34 +466459,38 @@
     2.715,
     7.2
    ],
-   "tris": 44847,
-   "tpu": 845,
+   "tris": 54345,
+   "tpu": 1024,
    "mat": 1,
-   "bands": 4,
+   "bands": 6,
    "calls": 1,
-   "bytes": 2115856,
-   "vtx": 57664,
+   "bytes": 1960116,
+   "vtx": 40428,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0007,
-   "minWall": 0.0085,
+   "minTube": 0.0232,
+   "minWall": 0.0083,
    "thick": 0.1992,
-   "avgTri": 0.0044,
+   "avgTri": 0.00363,
    "anglePct": 23,
    "pieces": 63,
-   "vpt": 1.29,
+   "vpt": 0.74,
    "cells": [
     "6,1",
     "8,0",
+    "13,3",
+    "6,0",
     "5,2",
-    "13,3"
+    "3,0"
    ],
    "colors": [
     "#3a3e4b",
+    "#52301e",
     "#59534e",
     "#7a3525",
-    "#dbd0b5"
+    "#dbd0b5",
+    "#f1a63b"
    ],
    "tags": [
     "ceramic-dark",
@@ -466538,38 +466503,39 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.0094,
+     "share": 0.0039,
      "view": "0/20",
      "causes": {
-      "inverted": 0.64,
-      "open": 0.35,
-      "inside-out": 0.01
+      "doubled": 0.59,
+      "open": 0.4,
+      "inside-out": 0.01,
+      "inverted": 0
      }
     }
    ],
    "thickRel": 1.3,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "backface",
-     "text": "0.9% of view 0/20 over 0.5%: inverted 64.0%, open 35.0%, inside-out 1.0%"
+     "text": "0.4% of view 0/20 over 0.2%: doubled 59.0%, open 40.0%, inside-out 1.0%"
     },
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minTube 0.0007 wants min 0.026"
+     "text": "G27 minTube 0.0232 wants min 0.026"
     },
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0085 wants min 0.026"
+     "text": "G27 minWall 0.0083 wants min 0.026"
     }
    ]
   },
   {
    "kit": "valley",
    "name": "pharaoh-throne",
-   "hash": "360cf60d5d",
+   "hash": "3bcc42a858",
    "kind": "householdfurnishing-furniture-seating-chair",
    "size": "s",
    "wdh": [
@@ -466577,26 +466543,26 @@
     0.348,
     0.468
    ],
-   "tris": 47333,
-   "tpu": 137997,
+   "tris": 60863,
+   "tpu": 177443,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 1539900,
-   "vtx": 39198,
+   "bytes": 2252228,
+   "vtx": 47111,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0006,
    "thick": 0.1078,
-   "avgTri": 0.00003,
+   "avgTri": 0.00002,
    "anglePct": 40,
    "pieces": 6,
-   "vpt": 0.83,
+   "vpt": 0.77,
    "cells": [
     "6,0",
-    "4,2",
-    "8,0"
+    "8,0",
+    "4,2"
    ],
    "colors": [
     "#1564a4",
@@ -466612,7 +466578,7 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 137997 over max 5000 (householdfurnishing-furniture-seating-chair)"
+     "text": "tpu 177443 over max 5000 (householdfurnishing-furniture-seating-chair)"
     },
     {
      "level": "error",
@@ -466698,7 +466664,7 @@
   {
    "kit": "valley",
    "name": "pyramid",
-   "hash": "3888cdc5ed",
+   "hash": "e86c066627",
    "kind": "building-religious",
    "size": "l",
    "wdh": [
@@ -466706,22 +466672,22 @@
     14.342,
     13.001
    ],
-   "tris": 29973,
+   "tris": 29846,
    "tpu": 10,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 905768,
-   "vtx": 22637,
+   "bytes": 876460,
+   "vtx": 15751,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0207,
+   "minWall": 0.0206,
    "thick": 0.1702,
-   "avgTri": 0.04837,
+   "avgTri": 0.04858,
    "anglePct": 66,
    "pieces": 1,
-   "vpt": 0.76,
+   "vpt": 0.53,
    "cells": [
     "0,0",
     "6,0"
@@ -466741,7 +466707,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0207 wants min 0.026"
+     "text": "G27 minWall 0.0206 wants min 0.026"
     }
    ]
   },
@@ -466829,7 +466795,7 @@
   {
    "kit": "valley",
    "name": "sphinx",
-   "hash": "201f46a053",
+   "hash": "83798e5fdf",
    "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
@@ -466837,29 +466803,31 @@
     2.48,
     1.832
    ],
-   "tris": 37390,
-   "tpu": 5286,
+   "tris": 39631,
+   "tpu": 5602,
    "mat": 1,
-   "bands": 2,
+   "bands": 3,
    "calls": 1,
-   "bytes": 1169392,
-   "vtx": 29485,
+   "bytes": 1317436,
+   "vtx": 25862,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0031,
+   "minWall": 0.003,
    "thick": 0.1559,
-   "avgTri": 0.00073,
+   "avgTri": 0.00069,
    "anglePct": 17,
    "pieces": 2,
-   "vpt": 0.79,
+   "vpt": 0.65,
    "cells": [
     "0,0",
+    "6,0",
     "4,2"
    ],
    "colors": [
     "#1564a4",
-    "#ca9f6e"
+    "#ca9f6e",
+    "#f1a63b"
    ],
    "tags": [
     "earth-sand",
@@ -466870,14 +466838,14 @@
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0031 wants min 0.005"
+     "text": "G27 minWall 0.003 wants min 0.005"
     }
    ]
   },
   {
    "kit": "valley",
    "name": "stable",
-   "hash": "5e6b6f950a",
+   "hash": "8a448aaf80",
    "kind": "building-work-agricultural",
    "size": "l",
    "wdh": [
@@ -466885,28 +466853,30 @@
     2.386,
     2.361
    ],
-   "tris": 69713,
-   "tpu": 5156,
+   "tris": 28939,
+   "tpu": 2140,
    "mat": 1,
-   "bands": 2,
+   "bands": 3,
    "calls": 1,
-   "bytes": 3689224,
-   "vtx": 89098,
+   "bytes": 755632,
+   "vtx": 12315,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0852,
-   "minWall": 0.0048,
-   "thick": 0.056,
-   "avgTri": 0.00109,
+   "minTube": 0.0817,
+   "minWall": 0.0054,
+   "thick": 0.0559,
+   "avgTri": 0.00264,
    "anglePct": 13,
-   "pieces": 38,
-   "vpt": 1.28,
+   "pieces": 37,
+   "vpt": 0.43,
    "cells": [
     "6,0",
-    "2,0"
+    "2,0",
+    "3,0"
    ],
    "colors": [
+    "#52301e",
     "#713e14",
     "#f1a63b"
    ],
@@ -466919,13 +466889,13 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.1117,
+     "share": 0.1045,
      "view": "90/50",
      "causes": {
-      "inverted": 0.8,
-      "open": 0.14,
-      "inside-out": 0.06,
-      "other": 0
+      "doubled": 0.98,
+      "open": 0.01,
+      "inside-out": 0,
+      "inverted": 0.01
      }
     }
    ],
@@ -466934,19 +466904,19 @@
     {
      "level": "error",
      "check": "backface",
-     "text": "11.2% of view 90/50 over 0.5%: inverted 80.0%, open 14.0%, inside-out 6.0%"
+     "text": "10.4% of view 90/50 over 0.5%: doubled 98.0%, open 1.0%, inverted 1.0%"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0048 wants min 0.005"
+     "text": "G27 minWall 0.0054 wants min 0.026"
     }
    ]
   },
   {
    "kit": "valley",
    "name": "stone-tablets",
-   "hash": "6f3d59249e",
+   "hash": "1d802caf11",
    "kind": "writing-written",
    "size": "s",
    "wdh": [
@@ -466954,23 +466924,23 @@
     0.047,
     0.28
    ],
-   "tris": 51407,
-   "tpu": 149875,
+   "tris": 29202,
+   "tpu": 85137,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 2015288,
-   "vtx": 53290,
+   "bytes": 940352,
+   "vtx": 17988,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0067,
+   "minTube": 0.0066,
    "minWall": 0.0003,
    "thick": 0.0903,
    "avgTri": 0.00001,
    "anglePct": 35,
    "pieces": 2,
-   "vpt": 1.04,
+   "vpt": 0.62,
    "cells": [
     "14,3",
     "12,3"
@@ -466984,24 +466954,7 @@
     "stone-masonry-dark",
     "stone-masonry-mid"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.002,
-     "view": "180/20",
-     "causes": {
-      "inverted": 0.65,
-      "open": 0.35,
-      "inside-out": 0
-     }
-    }
-   ],
    "lint": [
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.2% of view 180/20 over 0.2%: inverted 65.0%, open 35.0%"
-    },
     {
      "level": "error",
      "check": "measures",
@@ -467012,7 +466965,7 @@
   {
    "kit": "valley",
    "name": "telescope",
-   "hash": "39e57a5b28",
+   "hash": "f07c3042d8",
    "kind": "device-instrument-measuring-telescope",
    "size": "m",
    "wdh": [
@@ -467020,35 +466973,36 @@
     0.564,
     0.56
    ],
-   "tris": 34910,
-   "tpu": 101778,
+   "tris": 33036,
+   "tpu": 96315,
    "mat": 1,
-   "bands": 3,
+   "bands": 4,
    "calls": 1,
-   "bytes": 1239456,
-   "vtx": 32139,
+   "bytes": 1023336,
+   "vtx": 19144,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0006,
+   "minWall": 0.0007,
    "thick": 0.0523,
    "avgTri": 0.00002,
    "anglePct": 4,
    "pieces": 9,
-   "vpt": 0.92,
+   "vpt": 0.58,
    "cells": [
     "6,0",
     "2,0",
-    "6,1"
+    "1,0",
+    "4,2"
    ],
    "colors": [
-    "#3a3e4b",
+    "#1564a4",
     "#713e14",
+    "#9e6d44",
     "#f1a63b"
    ],
    "tags": [
     "metal-gold",
-    "metal-iron-dark",
     "wood-dark"
    ],
    "thickRel": 0.48,
@@ -467056,7 +467010,7 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 101778 over max 10000 (device)"
+     "text": "tpu 96315 over max 10000 (device)"
     },
     {
      "level": "warning",
@@ -467066,14 +467020,14 @@
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0006 wants min 0.005"
+     "text": "G27 minWall 0.0007 wants min 0.005"
     }
    ]
   },
   {
    "kit": "valley",
    "name": "wheat-sheaf",
-   "hash": "849bc4abc2",
+   "hash": "4ea11afd68",
    "kind": "resource-material-raw-crop-wheat",
    "size": "s",
    "wdh": [
@@ -467081,28 +467035,28 @@
     0.274,
     0.48
    ],
-   "tris": 55688,
-   "tpu": 162356,
+   "tris": 29542,
+   "tpu": 86128,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 3131540,
-   "vtx": 76929,
+   "bytes": 826088,
+   "vtx": 14290,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0005,
-   "thick": 0.1495,
-   "avgTri": 0.00002,
+   "thick": 0.1492,
+   "avgTri": 0.00004,
    "anglePct": 2,
    "pieces": 52,
-   "vpt": 1.38,
+   "vpt": 0.48,
    "cells": [
-    "0,0",
-    "6,0"
+    "6,0",
+    "2,0"
    ],
    "colors": [
-    "#ca9f6e",
+    "#713e14",
     "#f1a63b"
    ],
    "tags": [
@@ -467111,12 +467065,13 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.02,
-     "view": "0/20",
+     "share": 0.0158,
+     "view": "45/20",
      "causes": {
-      "inside-out": 0.35,
-      "inverted": 0.64,
-      "other": 0.01
+      "inside-out": 0.51,
+      "inverted": 0.45,
+      "doubled": 0.04,
+      "other": 0
      }
     }
    ],
@@ -467130,12 +467085,17 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 162356 over max 5000 (resource)"
+     "text": "tpu 86128 over max 5000 (resource)"
+    },
+    {
+     "level": "error",
+     "check": "bands",
+     "text": "special-organic wants tan, has amber chestnut (resource-material-raw-crop)"
     },
     {
      "level": "error",
      "check": "backface",
-     "text": "2.0% of view 0/20 over 0.5%: inverted 64.0%, inside-out 35.0%, other 1.0%"
+     "text": "1.6% of view 45/20 over 0.5%: inside-out 51.0%, inverted 45.0%, doubled 4.0%"
     },
     {
      "level": "error",
@@ -467147,7 +467107,7 @@
   {
    "kit": "valley",
    "name": "ziggurat",
-   "hash": "b7521bdf09",
+   "hash": "7e63649df2",
    "kind": "building-religious",
    "size": "l",
    "wdh": [
@@ -467155,28 +467115,32 @@
     16,
     10.978
    ],
-   "tris": 33034,
-   "tpu": 15,
+   "tris": 35848,
+   "tpu": 16,
    "mat": 1,
-   "bands": 2,
+   "bands": 4,
    "calls": 1,
-   "bytes": 1181472,
-   "vtx": 30679,
+   "bytes": 1191628,
+   "vtx": 23349,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0211,
-   "thick": 0.1779,
-   "avgTri": 0.07215,
+   "minWall": 0.0207,
+   "thick": 0.178,
+   "avgTri": 0.06649,
    "anglePct": 53,
    "pieces": 16,
-   "vpt": 0.93,
+   "vpt": 0.65,
    "cells": [
     "0,0",
-    "6,1"
+    "1,0",
+    "4,2",
+    "3,0"
    ],
    "colors": [
-    "#3a3e4b",
+    "#1564a4",
+    "#52301e",
+    "#9e6d44",
     "#ca9f6e"
    ],
    "tags": [
@@ -467185,28 +467149,17 @@
     "storeys-5",
     "style-desert"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0027,
-     "view": "90/20",
-     "causes": {
-      "inverted": 0.92,
-      "open": 0.08
-     }
-    }
-   ],
    "thickRel": 1.16,
    "lint": [
     {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.3% of view 90/20 over 0.2%: inverted 92.0%, open 8.0%"
+     "level": "error",
+     "check": "palette",
+     "text": "stone-masonry-dark wants taupe-dark slate, has tan camel azure bark"
     },
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0211 wants min 0.026"
+     "text": "G27 minWall 0.0207 wants min 0.026"
     }
    ]
   },
