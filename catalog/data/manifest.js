@@ -1244,5 +1244,9 @@ window.KENNEY_KITS = [
   "url": null,
   "licenseLabel": "CC0 1.0",
   "note": "Cabin models from the pack Vegetation; author and source unknown, licence CC0 as stated by the PO."
+ },
+ {
+  "slug": "valley",
+  "url": null
  }
 ]
