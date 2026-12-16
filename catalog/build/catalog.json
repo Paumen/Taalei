@@ -6298,9 +6298,7 @@
     "3D Valley": 32
    },
    "scales": {
-    "0.4": 30,
-    "0.32000000000000006": 1,
-    "0.7200000000000001": 1
+    "0.4": 32
    },
    "smooth": {
     "smooth": 32
@@ -26927,7 +26925,7 @@
    "name": "Masonry light",
    "type": "material",
    "description": "Light stone someone has laid or hewn: walls, bricks, floors, columns, stairs, paving.",
-   "count": 331,
+   "count": 332,
    "parent": "stone"
   },
   {
@@ -26935,7 +26933,7 @@
    "name": "Masonry mid",
    "type": "material",
    "description": "Mid-grey stone someone has laid or hewn: walls, bricks, floors, columns, stairs, paving.",
-   "count": 1016,
+   "count": 1015,
    "parent": "stone"
   },
   {
@@ -27214,7 +27212,7 @@
    "name": "Rope",
    "type": "material",
    "description": "Rope and cord: bundles, rigging, rope fences and railings, bell pulls, well ropes.",
-   "count": 230,
+   "count": 229,
    "parent": "textile"
   },
   {
@@ -465411,7 +465409,7 @@
   {
    "kit": "valley",
    "name": "egyptian-column",
-   "hash": "6b0d1a665b",
+   "hash": "27dc572768",
    "kind": "buildpart-pillar",
    "size": "l",
    "wdh": [
@@ -465419,45 +465417,47 @@
     0.601,
     1.92
    ],
-   "tris": 57796,
-   "tpu": 61433,
+   "tris": 67527,
+   "tpu": 71776,
    "mat": 1,
-   "bands": 4,
+   "bands": 5,
    "calls": 1,
-   "bytes": 1878880,
-   "vtx": 47829,
+   "bytes": 2540036,
+   "vtx": 53606,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
    "minWall": 0.0024,
-   "thick": 0.2336,
-   "avgTri": 0.00009,
+   "thick": 0.2337,
+   "avgTri": 0.00008,
    "anglePct": 8,
    "pieces": 3,
-   "vpt": 0.83,
+   "vpt": 0.79,
    "cells": [
-    "6,0",
-    "14,3",
     "8,0",
-    "1,1"
+    "6,0",
+    "1,1",
+    "5,2",
+    "4,2"
    ],
    "colors": [
+    "#1564a4",
     "#21552a",
     "#7a3525",
-    "#88735f",
+    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "gemstone",
     "metal-gold",
-    "stone-masonry-mid"
+    "stone-masonry-light"
    ],
    "thickRel": 0.88,
    "lint": [
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 61433 over max 5000 (buildpart)"
+     "text": "tpu 71776 over max 5000 (buildpart)"
     },
     {
      "level": "error",
@@ -465856,7 +465856,7 @@
   {
    "kit": "valley",
    "name": "hand-drum",
-   "hash": "0305e2bd1c",
+   "hash": "358000aebc",
    "kind": "device-instrument-musical-drum",
    "size": "s",
    "wdh": [
@@ -465864,13 +465864,13 @@
     0.333,
     0.432
    ],
-   "tris": 49395,
-   "tpu": 144009,
+   "tris": 44525,
+   "tpu": 129810,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 2082604,
-   "vtx": 55771,
+   "bytes": 1555672,
+   "vtx": 31471,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
@@ -465878,42 +465878,31 @@
    "thick": 0.2161,
    "avgTri": 0.00003,
    "anglePct": 9,
-   "pieces": 16,
-   "vpt": 1.13,
+   "pieces": 15,
+   "vpt": 0.71,
    "cells": [
-    "14,2",
+    "0,0",
     "2,0",
-    "0,0"
+    "3,0"
    ],
    "colors": [
+    "#52301e",
     "#713e14",
-    "#907a66",
     "#ca9f6e"
    ],
    "tags": [
     "skin",
-    "textile-rope",
     "wood-dark"
    ],
    "backface": [
     {
-     "side": "above",
-     "share": 0.0108,
-     "view": "90/20",
-     "causes": {
-      "inverted": 0.74,
-      "open": 0.26,
-      "inside-out": 0
-     }
-    },
-    {
      "side": "below",
-     "share": 0.0334,
+     "share": 0.0083,
      "view": "0/-89.9",
      "causes": {
-      "inverted": 0.76,
-      "open": 0.23,
-      "inside-out": 0
+      "doubled": 0.86,
+      "open": 0.13,
+      "inside-out": 0.01
      }
     }
    ],
@@ -465922,17 +465911,12 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 144009 over max 5000 (device-instrument-musical)"
-    },
-    {
-     "level": "error",
-     "check": "backface",
-     "text": "1.1% of view 90/20 over 0.5%: inverted 74.0%, open 26.0%"
+     "text": "tpu 129810 over max 5000 (device-instrument-musical)"
     },
     {
      "level": "warning",
      "check": "backface",
-     "text": "3.3% of view 0/-89.9 over 0.5%: inverted 76.0%, open 23.0%"
+     "text": "0.8% of view 0/-89.9 over 0.5%: doubled 86.0%, open 13.0%, inside-out 1.0%"
     },
     {
      "level": "error",
@@ -465944,7 +465928,7 @@
   {
    "kit": "valley",
    "name": "igloo",
-   "hash": "9b65e07339",
+   "hash": "8069ab162e",
    "kind": "building-residential-house",
    "size": "l",
    "wdh": [
@@ -465952,13 +465936,13 @@
     1.6,
     0.96
    ],
-   "tris": 29302,
-   "tpu": 13976,
+   "tris": 29244,
+   "tpu": 13948,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 942140,
-   "vtx": 23900,
+   "bytes": 837712,
+   "vtx": 14766,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
@@ -465966,13 +465950,13 @@
    "thick": 0.2025,
    "avgTri": 0.00082,
    "anglePct": 10,
-   "pieces": 105,
-   "vpt": 0.82,
+   "pieces": 99,
+   "vpt": 0.5,
    "cells": [
-    "5,2"
+    "3,2"
    ],
    "colors": [
-    "#dbd0b5"
+    "#b5d5e3"
    ],
    "tags": [
     "special-liquid",
@@ -465984,7 +465968,12 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 13976 over max 10000 (building)"
+     "text": "tpu 13948 over max 10000 (building)"
+    },
+    {
+     "level": "error",
+     "check": "palette",
+     "text": "special-liquid wants sienna hunter azure ivory, has glass"
     },
     {
      "level": "error",
@@ -466057,7 +466046,7 @@
   {
    "kit": "valley",
    "name": "manger",
-   "hash": "b030c76a4d",
+   "hash": "d5b5c9cb73",
    "kind": "storage-trough",
    "size": "m",
    "wdh": [
@@ -466065,29 +466054,30 @@
     0.366,
     0.356
    ],
-   "tris": 30993,
-   "tpu": 90359,
+   "tris": 32780,
+   "tpu": 95569,
    "mat": 1,
-   "bands": 2,
+   "bands": 3,
    "calls": 1,
-   "bytes": 1219944,
-   "vtx": 32264,
+   "bytes": 977172,
+   "vtx": 17798,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0002,
-   "minWall": 0.0007,
+   "minWall": 0.0006,
    "thick": 0.1544,
    "avgTri": 0.00007,
    "anglePct": 10,
-   "pieces": 35,
-   "vpt": 1.04,
+   "pieces": 30,
+   "vpt": 0.54,
    "cells": [
     "2,0",
+    "1,0",
     "6,0"
    ],
    "colors": [
     "#713e14",
+    "#9e6d44",
     "#f1a63b"
    ],
    "tags": [
@@ -466097,11 +466087,11 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.0152,
-     "view": "270/50",
+     "share": 0.0058,
+     "view": "225/50",
      "causes": {
-      "inverted": 0.98,
-      "other": 0.01,
+      "doubled": 1,
+      "open": 0,
       "inside-out": 0
      }
     }
@@ -466116,22 +466106,17 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 90359 over max 10000 (storage-trough)"
+     "text": "tpu 95569 over max 10000 (storage-trough)"
     },
     {
      "level": "error",
      "check": "backface",
-     "text": "1.5% of view 270/50 over 0.5%: inverted 98.0%, other 1.0%"
+     "text": "0.6% of view 225/50 over 0.5%: doubled 100.0%"
     },
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minTube 0.0002 wants min 0.026"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0007 wants min 0.005"
+     "text": "G27 minWall 0.0006 wants min 0.005"
     }
    ]
   },
