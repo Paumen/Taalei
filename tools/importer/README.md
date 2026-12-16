@@ -42,6 +42,16 @@ A config is a JSON object:
   UV within the band, per corner, so the gradient carries over; 0 by default.
   `verloopRijen` is the number of strip rows in the texture (4 by default).
   A row may set its own `verloop`.
+- `splits`: for textured sources whose colour detail is finer than their
+  triangles, how many times (0 to 3) a triangle spanning two texture colours
+  is cut in four; the last level cuts along the colour line itself, read from
+  a lightly blurred mask per colour, so edges come out straight rather than
+  stepped. Needs a texture of at most 16 flat colours. Raises the triangle
+  count a lot at 3. A row may set its own.
+- `samenvoegen`: after `splits`, merges triangles back with meshoptimizer up to
+  this error (share of the model's size, e.g. 0.001); colour edges and the
+  outline stay, since vertices with different colour or normal are not merged.
+  0 by default. A row may set its own.
 - `binnenstebuiten: false` skips turning faces that a ray test reads as inside
   out; for sources whose own normals are right and whose parts overlap, where
   the ray test flips good faces. A row may set its own.
