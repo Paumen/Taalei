@@ -295,16 +295,20 @@ function groupsFor(models) {
 
   const per = new Map();
   for (const model of models) {
-    if (!per.has(model.kit)) per.set(model.kit, []);
-    per.get(model.kit).push(model);
+    const key = model.section ? `${model.kit}/${model.section}` : model.kit;
+    if (!per.has(key)) per.set(key, []);
+    per.get(key).push(model);
   }
-  return [...per].map(([slug, own]) => {
+  return [...per].map(([key, own]) => {
+    const { kit: slug, section } = own[0];
     const pack = register.packs.get(slug);
     const listed = pack?.listed ?? own.length;
     return {
-      key: slug,
-      title: pack?.name ?? slug,
-      hint: PAGE.reject
+      key,
+      title: section ? `${pack?.name ?? slug}: ${section}` : pack?.name ?? slug,
+      hint: section
+        ? `${own.length} models split off from the rest of this pack.`
+        : PAGE.reject
         ? `${listed} of the ${pack?.inSource ?? own.length} models in this pack ${listed === 1 ? 'was' : 'were'} turned down: ${reasonBreakdown(own)}.`
         : pack?.kit
           ? `${listed} of ${pack.inSource} models in this pack are not in the catalog — the other ${pack.inCatalog} were imported as “${pack.kit}”.`
