@@ -466258,31 +466258,31 @@
   {
    "kit": "valley",
    "name": "manger",
-   "hash": "6da15f78e4",
+   "hash": "1e6849f19d",
    "kind": "storage-trough",
    "size": "m",
    "wdh": [
-    0.52,
-    0.366,
-    0.355
+    0.53,
+    0.369,
+    0.362
    ],
-   "tris": 10514,
-   "tpu": 30653,
+   "tris": 1016,
+   "tpu": 2962,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 315704,
-   "vtx": 5869,
+   "bytes": 56808,
+   "vtx": 1536,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minTube": 0.0003,
-   "minWall": 0.0006,
-   "thick": 0.1546,
-   "avgTri": 0.00019,
-   "anglePct": 10,
-   "pieces": 34,
-   "vpt": 0.56,
+   "minEdge": 0.005,
+   "minTube": 0.0059,
+   "minWall": 0.008,
+   "thick": 0.1593,
+   "avgTri": 0.0014,
+   "anglePct": 57,
+   "pieces": 50,
+   "vpt": 1.51,
    "cells": [
     "2,0",
     "1,0",
@@ -466297,44 +466297,22 @@
     "special-organic",
     "wood-dark"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.011,
-     "view": "270/20",
-     "causes": {
-      "doubled": 0.69,
-      "open": 0.31,
-      "inverted": 0
-     }
-    }
-   ],
-   "thickRel": 0.7,
+   "thickRel": 0.73,
    "lint": [
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.52 under min 0.6 (storage-trough)"
-    },
-    {
-     "level": "error",
-     "check": "tpu",
-     "text": "tpu 30653 over max 10000 (storage-trough)"
-    },
-    {
-     "level": "error",
-     "check": "backface",
-     "text": "1.1% of view 270/20 over 0.5%: doubled 69.0%, open 31.0%"
+     "text": "longest 0.53 under min 0.6 (storage-trough)"
     },
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minTube 0.0003 wants min 0.026"
+     "text": "G27 minTube 0.0059 wants min 0.026"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0006 wants min 0.005"
+     "text": "G27 minWall 0.008 wants min 0.026"
     }
    ]
   },
@@ -466949,40 +466927,40 @@
   {
    "kit": "valley",
    "name": "stable",
-   "hash": "5ee814a8aa",
+   "hash": "e21d1f8e28",
    "kind": "building-work-agricultural",
    "size": "l",
    "wdh": [
     2.4,
     2.386,
-    2.361
+    2.371
    ],
-   "tris": 19598,
-   "tpu": 1450,
+   "tris": 3783,
+   "tpu": 279,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 530836,
-   "vtx": 9185,
+   "bytes": 160464,
+   "vtx": 4256,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0334,
-   "minWall": 0.0049,
-   "thick": 0.0559,
-   "avgTri": 0.00313,
-   "anglePct": 14,
-   "pieces": 45,
-   "vpt": 0.47,
+   "minTube": 0.06,
+   "minWall": 0.003,
+   "thick": 0.057,
+   "avgTri": 0.01432,
+   "anglePct": 53,
+   "pieces": 37,
+   "vpt": 1.13,
    "cells": [
-    "6,0",
     "2,0",
+    "0,0",
     "3,0"
    ],
    "colors": [
     "#52301e",
     "#713e14",
-    "#f1a63b"
+    "#ca9f6e"
    ],
    "tags": [
     "special-organic",
@@ -466993,11 +466971,11 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.1052,
+     "share": 0.0728,
      "view": "90/50",
      "causes": {
       "doubled": 0.98,
-      "open": 0.01,
+      "open": 0.02,
       "inverted": 0
      }
     }
@@ -467007,12 +466985,12 @@
     {
      "level": "error",
      "check": "backface",
-     "text": "10.5% of view 90/50 over 0.5%: doubled 98.0%, open 1.0%"
+     "text": "7.3% of view 90/50 over 0.5%: doubled 98.0%, open 2.0%"
     },
     {
      "level": "error",
      "check": "measures",
-     "text": "G27 minWall 0.0049 wants min 0.005"
+     "text": "G27 minWall 0.003 wants min 0.005"
     }
    ]
   },
@@ -467146,94 +467124,58 @@
   {
    "kit": "valley",
    "name": "wheat-sheaf",
-   "hash": "97ff66cbfd",
+   "hash": "3e6fcb0780",
    "kind": "resource-material-raw-crop-wheat",
    "size": "s",
    "wdh": [
-    0.285,
-    0.274,
-    0.48
+    0.288,
+    0.275,
+    0.481
    ],
-   "tris": 14878,
-   "tpu": 43376,
+   "tris": 3854,
+   "tpu": 11236,
    "mat": 1,
-   "bands": 3,
+   "bands": 2,
    "calls": 1,
-   "bytes": 456388,
-   "vtx": 8628,
+   "bytes": 230364,
+   "vtx": 6426,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0004,
-   "thick": 0.149,
-   "avgTri": 0.00007,
-   "anglePct": 2,
-   "pieces": 62,
-   "vpt": 0.58,
+   "minTube": 0.0127,
+   "minWall": 0.0086,
+   "thick": 0.1533,
+   "avgTri": 0.00023,
+   "anglePct": 9,
+   "pieces": 90,
+   "vpt": 1.67,
    "cells": [
     "0,0",
-    "6,0",
     "2,0"
    ],
    "colors": [
     "#713e14",
-    "#ca9f6e",
-    "#f1a63b"
+    "#ca9f6e"
    ],
    "tags": [
     "special-organic"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0171,
-     "view": "0/20",
-     "causes": {
-      "open": 0.93,
-      "doubled": 0.07
-     }
-    },
-    {
-     "side": "below",
-     "share": 0.0222,
-     "view": "0/-89.9",
-     "causes": {
-      "open": 0.93,
-      "doubled": 0.07
-     }
-    }
-   ],
-   "thickRel": 0.81,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.48 over max 0.45 (resource-material-raw-crop-wheat)"
+     "text": "longest 0.481 over max 0.45 (resource-material-raw-crop-wheat)"
     },
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 43376 over max 5000 (resource)"
-    },
-    {
-     "level": "error",
-     "check": "backface",
-     "text": "1.7% of view 0/20 over 0.5%: open 93.0%, doubled 7.0%"
+     "text": "tpu 11236 over max 5000 (resource)"
     },
     {
      "level": "warning",
-     "check": "backface",
-     "text": "2.2% of view 0/-89.9 over 0.5%: open 93.0%, doubled 7.0%"
-    },
-    {
-     "level": "error",
      "check": "measures",
-     "text": "G11 bands 3 wants max 2"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0004 wants min 0.005"
+     "text": "G27 minWall 0.0086 wants min 0.012"
     }
    ]
   },
