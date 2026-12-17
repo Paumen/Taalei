@@ -1248,5 +1248,11 @@ window.KENNEY_KITS = [
  {
   "slug": "valley",
   "url": null
+ },
+ {
+  "slug": "mint",
+  "url": null,
+  "licenseLabel": "CC0",
+  "note": "Mint.gg Keeps, textured models recoloured onto the colormap."
  }
 ]

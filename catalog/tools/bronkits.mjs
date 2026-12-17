@@ -265,5 +265,5 @@ export const BRONKITS = [
   { map: 'Vegetation', naam: 'Vegetation', kit: 'cabin', formaat: 'fbx', splitsPerMesh: true },
   { map: 'Zombies_Polyy', naam: '3D Zombies Pack (Polyy)', kit: null, formaat: 'glb' },
   { map: 'Mythical_Creatures_Stuffin3D', naam: 'Mythical Creatures (Stuffin3D)', kit: 'mythical', formaat: 'glb' },
-  { map: 'Mint_gg_Keeps', naam: 'Mint.gg Keeps', kit: null, formaat: 'glb' },
+  { map: 'Mint_gg_Keeps', naam: 'Mint.gg Keeps', kit: 'mint', formaat: 'glb' },
 ];
