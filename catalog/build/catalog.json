@@ -366184,7 +366184,7 @@
    "kit": "quat-medieval",
    "collection": "quat-medieval",
    "name": "bell-tower",
-   "hash": "da54472e20",
+   "hash": "6940dac812",
    "kind": "building-tower",
    "size": "l",
    "wdh": [
@@ -366192,27 +366192,27 @@
     2.504,
     4.482
    ],
-   "tris": 10150,
-   "tpu": 424,
+   "tris": 6852,
+   "tpu": 287,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 760292,
-   "vtx": 19905,
+   "bytes": 461780,
+   "vtx": 13098,
    "grounded": true,
    "centered": true,
    "minEdge": 0.009,
    "minTube": 0.026,
    "minWall": 0.0337,
-   "thick": 0.1842,
-   "avgTri": 0.01202,
-   "anglePct": 78,
-   "pieces": 890,
-   "vpt": 1.96,
+   "thick": 0.1844,
+   "avgTri": 0.01624,
+   "anglePct": 77,
+   "pieces": 594,
+   "vpt": 1.91,
    "cells": [
+    "5,0",
     "14,3",
     "2,0",
-    "5,0",
     "8,0",
     "3,2"
    ],
@@ -464355,37 +464355,37 @@
   {
    "kit": "valley",
    "name": "bedouin-tent",
-   "hash": "bad2318d2b",
+   "hash": "81b5eec8de",
    "kind": "portable-canopy-tent",
    "size": "l",
    "wdh": [
-    2.676,
+    2.66,
     2.8,
-    1.388
+    1.385
    ],
-   "tris": 13301,
-   "tpu": 1279,
+   "tris": 1796,
+   "tpu": 174,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 512892,
-   "vtx": 10985,
+   "bytes": 82520,
+   "vtx": 2192,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minTube": 0.0002,
-   "minWall": 0.0073,
-   "thick": 0.0559,
-   "avgTri": 0.00275,
-   "anglePct": 27,
-   "pieces": 197,
-   "vpt": 0.83,
+   "minEdge": 0.009,
+   "minTube": 0.0139,
+   "minWall": 0.0094,
+   "thick": 0.0434,
+   "avgTri": 0.02181,
+   "anglePct": 70,
+   "pieces": 46,
+   "vpt": 1.22,
    "cells": [
-    "1,0",
-    "0,0",
     "3,0",
     "14,3",
-    "8,0"
+    "8,0",
+    "1,0",
+    "0,0"
    ],
    "colors": [
     "#52301e",
@@ -464398,7 +464398,7 @@
     "hair",
     "wood-mid"
    ],
-   "thickRel": 0.55,
+   "thickRel": 0.43,
    "lint": [
     {
      "level": "warning",
@@ -464411,14 +464411,9 @@
      "text": "G11 bands 5 wants max 4"
     },
     {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0002 wants min 0.012"
-    },
-    {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0073 wants min 0.012"
+     "text": "G27 minWall 0.0094 wants min 0.012"
     }
    ]
   },
@@ -465184,37 +465179,37 @@
   {
    "kit": "valley",
    "name": "mud-house-large",
-   "hash": "6d726af174",
+   "hash": "8473df902f",
    "kind": "building-residential-house",
    "size": "l",
    "wdh": [
-    3.593,
-    3.597,
-    3.255
+    3.595,
+    3.603,
+    3.257
    ],
-   "tris": 10890,
-   "tpu": 259,
+   "tris": 5696,
+   "tpu": 135,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 376284,
-   "vtx": 7620,
+   "bytes": 205700,
+   "vtx": 5310,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minTube": 0.0213,
-   "minWall": 0.0055,
-   "thick": 0.1497,
-   "avgTri": 0.01297,
-   "anglePct": 37,
-   "pieces": 149,
-   "vpt": 0.7,
+   "minEdge": 0.003,
+   "minTube": 0.0317,
+   "minWall": 0.0297,
+   "thick": 0.1934,
+   "avgTri": 0.02608,
+   "anglePct": 90,
+   "pieces": 88,
+   "vpt": 0.93,
    "cells": [
-    "3,0",
     "1,0",
+    "3,0",
+    "0,0",
     "8,0",
-    "5,2",
-    "0,0"
+    "5,2"
    ],
    "colors": [
     "#52301e",
@@ -465229,76 +465224,50 @@
     "style-desert",
     "textile-cloth-dark"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0074,
-     "view": "180/20",
-     "causes": {
-      "open": 0.79,
-      "doubled": 0.21
-     }
-    }
-   ],
-   "thickRel": 0.8,
+   "thickRel": 1.04,
    "lint": [
-    {
-     "level": "error",
-     "check": "backface",
-     "text": "0.7% of view 180/20 over 0.5%: open 79.0%, doubled 21.0%"
-    },
     {
      "level": "error",
      "check": "measures",
      "text": "G11 bands 5 wants max 4"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0213 wants min 0.026"
-    },
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "G27 minWall 0.0055 wants min 0.026"
     }
    ]
   },
   {
    "kit": "valley",
    "name": "mud-house",
-   "hash": "cbe4ebeb56",
+   "hash": "84d8daaa1e",
    "kind": "building-residential-house",
    "size": "l",
    "wdh": [
-    2.8,
-    2.12,
-    1.719
+    2.794,
+    2.083,
+    1.72
    ],
-   "tris": 11250,
-   "tpu": 1103,
+   "tris": 5538,
+   "tpu": 553,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 401632,
-   "vtx": 8278,
+   "bytes": 165204,
+   "vtx": 4075,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minTube": 0.0282,
-   "minWall": 0.0031,
-   "thick": 0.2243,
-   "avgTri": 0.00433,
-   "anglePct": 55,
-   "pieces": 151,
+   "minEdge": 0.003,
+   "minTube": 0.0295,
+   "minWall": 0.0294,
+   "thick": 0.2232,
+   "avgTri": 0.01173,
+   "anglePct": 86,
+   "pieces": 69,
    "vpt": 0.74,
    "cells": [
     "1,0",
-    "2,0",
-    "3,0",
     "0,0",
+    "3,0",
+    "13,3",
     "5,0",
-    "13,3"
+    "2,0"
    ],
    "colors": [
     "#52301e",
@@ -465314,33 +465283,12 @@
     "style-desert",
     "wood-dark"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0023,
-     "view": "90/50",
-     "causes": {
-      "doubled": 0.97,
-      "open": 0.03
-     }
-    }
-   ],
    "thickRel": 1.2,
    "lint": [
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.2% of view 90/50 over 0.2%: doubled 97.0%, open 3.0%"
-    },
     {
      "level": "error",
      "check": "measures",
      "text": "G11 bands 6 wants max 4"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0031 wants min 0.005"
     }
    ]
   },
@@ -465663,30 +465611,30 @@
   {
    "kit": "valley",
    "name": "stone-tablets",
-   "hash": "a2034985ea",
+   "hash": "6912f8a6f8",
    "kind": "writing-written",
    "size": "s",
    "wdh": [
-    0.293,
-    0.047,
-    0.28
+    0.294,
+    0.041,
+    0.279
    ],
-   "tris": 14388,
-   "tpu": 41948,
+   "tris": 4919,
+   "tpu": 14341,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 506680,
-   "vtx": 10383,
+   "bytes": 214924,
+   "vtx": 5744,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0003,
-   "thick": 0.0903,
-   "avgTri": 0.00003,
-   "anglePct": 36,
-   "pieces": 3,
-   "vpt": 0.72,
+   "minWall": 0.0334,
+   "thick": 0.0844,
+   "avgTri": 0.00005,
+   "anglePct": 69,
+   "pieces": 2,
+   "vpt": 1.17,
    "cells": [
     "14,3",
     "12,3"
@@ -465699,29 +465647,6 @@
     "plural",
     "stone-masonry-dark",
     "stone-masonry-mid"
-   ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0025,
-     "view": "90/50",
-     "causes": {
-      "doubled": 0.62,
-      "open": 0.38
-     }
-    }
-   ],
-   "lint": [
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.3% of view 90/50 over 0.2%: doubled 62.0%, open 38.0%"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0003 wants min 0.005"
-    }
    ]
   },
   {
