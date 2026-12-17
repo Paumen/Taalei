@@ -365869,7 +365869,7 @@
    "kit": "quat-medieval",
    "collection": "quat-medieval",
    "name": "bell-tower",
-   "hash": "da54472e20",
+   "hash": "6940dac812",
    "kind": "building-tower",
    "size": "l",
    "wdh": [
@@ -365877,27 +365877,27 @@
     2.504,
     4.482
    ],
-   "tris": 10150,
-   "tpu": 424,
+   "tris": 6852,
+   "tpu": 287,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 760292,
-   "vtx": 19905,
+   "bytes": 461780,
+   "vtx": 13098,
    "grounded": true,
    "centered": true,
    "minEdge": 0.009,
    "minTube": 0.026,
    "minWall": 0.0337,
-   "thick": 0.1842,
-   "avgTri": 0.01202,
-   "anglePct": 78,
-   "pieces": 890,
-   "vpt": 1.96,
+   "thick": 0.1844,
+   "avgTri": 0.01624,
+   "anglePct": 77,
+   "pieces": 594,
+   "vpt": 1.91,
    "cells": [
+    "5,0",
     "14,3",
     "2,0",
-    "5,0",
     "8,0",
     "3,2"
    ],
@@ -464657,8 +464657,24 @@
     "textile-cloth-light",
     "wood-dark"
    ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0022,
+     "view": "270/50",
+     "causes": {
+      "doubled": 0.97,
+      "open": 0.03
+     }
+    }
+   ],
    "thickRel": 0.82,
    "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.2% of view 270/50 over 0.2%: doubled 97.0%, open 3.0%"
+    },
     {
      "level": "error",
      "check": "measures",
