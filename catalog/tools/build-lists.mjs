@@ -30,6 +30,7 @@ const AFBEELDINGEN = new Set(['.png', '.jpg', '.jpeg']);
 const HANDKLEUREN = JSON.parse(readFileSync(join(CATALOG_DIR, 'data', 'preview-colors.json'), 'utf8'));
 const AFWIJZINGEN = JSON.parse(readFileSync(join(CATALOG_DIR, 'data', 'rejects.json'), 'utf8'));
 const NPCS = JSON.parse(readFileSync(join(CATALOG_DIR, 'data', 'npc.json'), 'utf8'));
+const SECTIES = JSON.parse(readFileSync(join(CATALOG_DIR, 'data', 'tbd-sections.json'), 'utf8'));
 
 const round1 = (v) => Math.max(Math.round(v * 10) / 10, 0.1);
 
@@ -431,6 +432,7 @@ const packKey = (bronkit) =>
       JSON.stringify(HANDKLEUREN[bronId(bronkit)] ?? HANDKLEUREN[bronkit.map] ?? null),
       JSON.stringify(AFWIJZINGEN[bronId(bronkit)] ?? null),
       JSON.stringify(NPCS[bronId(bronkit)] ?? null),
+      JSON.stringify(SECTIES[bronId(bronkit)] ?? null),
     ].join('\n'),
   );
 
@@ -593,6 +595,7 @@ for (const bronkit of BRONKITS) {
 
   const afwijzingen = AFWIJZINGEN[bronId(bronkit)] ?? {};
   const npcs = new Set(NPCS[bronId(bronkit)] ?? []);
+  const sectie = new Map(Object.entries(SECTIES[bronId(bronkit)] ?? {}).flatMap(([titel, namen]) => namen.map((naam) => [naam, titel])));
   const perLijst = {
     ontbreekt: ontbreekt.filter((model) => !afwijzingen[model.naam] && !npcs.has(model.naam)),
     afgewezen: ontbreekt.filter((model) => afwijzingen[model.naam]),
@@ -689,6 +692,7 @@ for (const bronkit of BRONKITS) {
         bytes: statSync(pad).size,
         scaled: kit.schaal !== null || undefined,
         reason: afwijzingen[model.naam] ?? null,
+        section: sectie.get(model.naam),
         file: model.bestand,
       };
       const plaats = deel.models.push(regel) - 1;
