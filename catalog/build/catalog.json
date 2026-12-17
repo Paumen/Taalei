@@ -525,27 +525,29 @@
    "name": "cabin",
    "note": "Cabin models from the pack Vegetation; author and source unknown, licence CC0 as stated by the PO.",
    "licenseLabel": "CC0 1.0",
-   "count": 15,
+   "count": 23,
    "packs": [
     "Vegetation"
    ],
    "origins": {
-    "Vegetation": 15
+    "Vegetation": 23
    },
    "scales": {
     "0.882": 1,
     "0.42": 11,
+    "0.105": 7,
     "0.672": 1,
     "0.2772": 1,
+    "0.08819999999999999": 1,
     "0.504": 1
    },
    "smooth": {
-    "smooth": 9,
+    "smooth": 17,
     "none": 6
    },
    "kitCheck": {
     "factor": 1,
-    "kinds": 12
+    "kinds": 14
    }
   },
   {
@@ -26890,7 +26892,7 @@
    "name": "Rock",
    "type": "material",
    "description": "Raw stone as it lies: boulders, pebbles, gravel, rubble, formations, mountains, planets.",
-   "count": 397,
+   "count": 405,
    "parent": "stone"
   },
   {
@@ -31012,7 +31014,7 @@
    "name": "Terrain",
    "type": "kind",
    "description": "island base, cave floor",
-   "count": 592,
+   "count": 600,
    "color": "#8a5d4b"
   },
   {
@@ -31027,7 +31029,7 @@
    "name": "Rock",
    "type": "kind",
    "description": "crystal, stalagmite",
-   "count": 320,
+   "count": 328,
    "color": "#9da4c4"
   },
   {
@@ -31042,14 +31044,14 @@
    "name": "Boulder",
    "type": "kind",
    "description": "boulder, rock (large)",
-   "count": 121
+   "count": 125
   },
   {
    "id": "terrain-rock-cobble",
    "name": "Cobble",
    "type": "kind",
    "description": "cobble, rock (small), stone (loose), stepping stone",
-   "count": 118
+   "count": 122
   },
   {
    "id": "terrain-rock-pebble",
@@ -33111,7 +33113,7 @@
    "name": "Small",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 4439,
+   "count": 4443,
    "derived": true
   },
   {
@@ -33119,7 +33121,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 3722,
+   "count": 3726,
    "derived": true
   },
   {
@@ -46998,7 +47000,7 @@
     "stone-rock"
    ],
    "variant": "aq-pond/rock-a",
-   "thickRel": 1.24
+   "thickRel": 1.26
   },
   {
    "kit": "aq-pond",
@@ -47039,7 +47041,7 @@
     "stone-rock"
    ],
    "variant": "aq-pond/rock-a",
-   "thickRel": 1.12
+   "thickRel": 1.14
   },
   {
    "kit": "aq-pond",
@@ -47080,7 +47082,7 @@
     "stone-rock"
    ],
    "variant": "aq-pond/rock-a",
-   "thickRel": 1.11
+   "thickRel": 1.13
   },
   {
    "kit": "aq-pond",
@@ -47121,7 +47123,7 @@
     "stone-rock"
    ],
    "variant": "aq-pond/rock-a",
-   "thickRel": 1.16
+   "thickRel": 1.18
   },
   {
    "kit": "aq-pond",
@@ -51681,6 +51683,120 @@
   },
   {
    "kit": "cabin",
+   "name": "cobble-low",
+   "hash": "aaf658083a",
+   "kind": "terrain-rock-cobble",
+   "size": "s",
+   "wdh": [
+    0.25,
+    0.167,
+    0.118
+   ],
+   "tris": 32,
+   "tpu": 93,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 3512,
+   "vtx": 57,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.028,
+   "minWall": 0.1125,
+   "thick": 0.2083,
+   "avgTri": 0.00368,
+   "anglePct": 33,
+   "pieces": 1,
+   "vpt": 1.78,
+   "cells": [
+    "14,3"
+   ],
+   "colors": [
+    "#88735f"
+   ],
+   "tags": [
+    "stone-rock"
+   ],
+   "thickRel": 0.95
+  },
+  {
+   "kit": "cabin",
+   "name": "cobble-round",
+   "hash": "6aa9e8dc79",
+   "kind": "terrain-rock-cobble",
+   "size": "s",
+   "wdh": [
+    0.242,
+    0.2,
+    0.084
+   ],
+   "tris": 36,
+   "tpu": 105,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 3768,
+   "vtx": 64,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.033,
+   "minWall": 0.0758,
+   "thick": 0.1516,
+   "avgTri": 0.00272,
+   "anglePct": 38,
+   "pieces": 1,
+   "vpt": 1.78,
+   "cells": [
+    "14,3"
+   ],
+   "colors": [
+    "#88735f"
+   ],
+   "tags": [
+    "stone-rock"
+   ],
+   "thickRel": 0.69
+  },
+  {
+   "kit": "cabin",
+   "name": "cobble",
+   "hash": "735e56d603",
+   "kind": "terrain-rock-cobble",
+   "size": "s",
+   "wdh": [
+    0.343,
+    0.287,
+    0.128
+   ],
+   "tris": 44,
+   "tpu": 128,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 3896,
+   "vtx": 67,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.044,
+   "minWall": 0.0824,
+   "thick": 0.1556,
+   "avgTri": 0.00469,
+   "anglePct": 37,
+   "pieces": 1,
+   "vpt": 1.52,
+   "cells": [
+    "14,3"
+   ],
+   "colors": [
+    "#88735f"
+   ],
+   "tags": [
+    "stone-rock"
+   ],
+   "thickRel": 0.71
+  },
+  {
+   "kit": "cabin",
    "name": "firewood-bundle",
    "hash": "e8cc17d76d",
    "kind": "resource-material-raw-log",
@@ -51864,6 +51980,197 @@
     "wood-mid"
    ],
    "thickRel": 0.92
+  },
+  {
+   "kit": "cabin",
+   "name": "rock-block",
+   "hash": "09b821b904",
+   "kind": "terrain-rock-boulder",
+   "size": "m",
+   "wdh": [
+    1.244,
+    0.768,
+    0.742
+   ],
+   "tris": 152,
+   "tpu": 214,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 8384,
+   "vtx": 186,
+   "gridMod": true,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.084,
+   "minWall": 0.4677,
+   "thick": 0.2208,
+   "avgTri": 0.02022,
+   "anglePct": 15,
+   "pieces": 1,
+   "vpt": 1.22,
+   "cells": [
+    "14,3"
+   ],
+   "colors": [
+    "#88735f"
+   ],
+   "tags": [
+    "stone-rock"
+   ],
+   "thickRel": 1.03
+  },
+  {
+   "kit": "cabin",
+   "name": "rock-large",
+   "hash": "891e722b3f",
+   "kind": "terrain-rock-boulder",
+   "size": "m",
+   "wdh": [
+    0.578,
+    0.651,
+    0.42
+   ],
+   "tris": 66,
+   "tpu": 192,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 4388,
+   "vtx": 78,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.077,
+   "minWall": 0.2743,
+   "thick": 0.1966,
+   "avgTri": 0.01611,
+   "anglePct": 30,
+   "pieces": 1,
+   "vpt": 1.18,
+   "cells": [
+    "14,3"
+   ],
+   "colors": [
+    "#88735f"
+   ],
+   "tags": [
+    "stone-rock"
+   ],
+   "thickRel": 0.92
+  },
+  {
+   "kit": "cabin",
+   "name": "rock-ledge",
+   "hash": "5b0304d992",
+   "kind": "terrain-rock-boulder",
+   "size": "m",
+   "wdh": [
+    0.696,
+    0.48,
+    0.269
+   ],
+   "tris": 102,
+   "tpu": 297,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 6756,
+   "vtx": 145,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.033,
+   "minWall": 0.2349,
+   "thick": 0.1941,
+   "avgTri": 0.00848,
+   "anglePct": 30,
+   "pieces": 1,
+   "vpt": 1.42,
+   "cells": [
+    "14,3"
+   ],
+   "colors": [
+    "#88735f"
+   ],
+   "tags": [
+    "stone-rock"
+   ],
+   "thickRel": 0.91
+  },
+  {
+   "kit": "cabin",
+   "name": "rock-slab",
+   "hash": "5fefac5c3d",
+   "kind": "terrain-rock-cobble",
+   "size": "s",
+   "wdh": [
+    0.494,
+    0.324,
+    0.144
+   ],
+   "tris": 44,
+   "tpu": 128,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 3744,
+   "vtx": 62,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.06,
+   "minWall": 0.1299,
+   "thick": 0.1715,
+   "avgTri": 0.00755,
+   "anglePct": 39,
+   "pieces": 1,
+   "vpt": 1.41,
+   "cells": [
+    "14,3"
+   ],
+   "colors": [
+    "#88735f"
+   ],
+   "tags": [
+    "stone-rock"
+   ],
+   "thickRel": 0.78
+  },
+  {
+   "kit": "cabin",
+   "name": "rock-spire",
+   "hash": "a4d7e85af8",
+   "kind": "terrain-rock-boulder",
+   "size": "m",
+   "wdh": [
+    0.901,
+    0.973,
+    0.892
+   ],
+   "tris": 352,
+   "tpu": 450,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 13960,
+   "vtx": 323,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.028,
+   "minWall": 0.869,
+   "thick": 0.1814,
+   "avgTri": 0.00658,
+   "anglePct": 27,
+   "pieces": 1,
+   "vpt": 0.92,
+   "cells": [
+    "14,3"
+   ],
+   "colors": [
+    "#88735f"
+   ],
+   "tags": [
+    "stone-rock"
+   ],
+   "thickRel": 0.85
   },
   {
    "kit": "cabin",
@@ -89043,7 +89350,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/hilly-prop-rock-a",
-   "thickRel": 0.73
+   "thickRel": 0.75
   },
   {
    "kit": "fs-terrain",
@@ -89125,7 +89432,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/hilly-prop-rock-a",
-   "thickRel": 1.32
+   "thickRel": 1.33
   },
   {
    "kit": "fs-terrain",
@@ -89166,7 +89473,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/hilly-prop-rock-a",
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "fs-terrain",
@@ -89418,7 +89725,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/hilly-prop-stepping-stones-a",
-   "thickRel": 0.93
+   "thickRel": 0.95
   },
   {
    "kit": "fs-terrain",
@@ -89459,7 +89766,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/hilly-prop-stepping-stones-a",
-   "thickRel": 0.83
+   "thickRel": 0.85
   },
   {
    "kit": "fs-terrain",
@@ -89500,7 +89807,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/hilly-prop-stepping-stones-a",
-   "thickRel": 0.92
+   "thickRel": 0.93
   },
   {
    "kit": "fs-terrain",
@@ -89541,7 +89848,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/hilly-prop-stepping-stones-a",
-   "thickRel": 0.81
+   "thickRel": 0.82
   },
   {
    "kit": "fs-terrain",
@@ -89582,7 +89889,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/hilly-prop-stepping-stones-a",
-   "thickRel": 1
+   "thickRel": 1.02
   },
   {
    "kit": "fs-terrain",
@@ -89623,7 +89930,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/hilly-prop-stepping-stones-a",
-   "thickRel": 1.03
+   "thickRel": 1.04
   },
   {
    "kit": "fs-terrain",
@@ -89705,7 +90012,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/hilly-prop-stepping-stones-a",
-   "thickRel": 1.09
+   "thickRel": 1.11
   },
   {
    "kit": "fs-terrain",
@@ -90400,7 +90707,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/shared-prop-boulder-a",
-   "thickRel": 1.11
+   "thickRel": 1.12
   },
   {
    "kit": "fs-terrain",
@@ -90484,7 +90791,7 @@
     "stone-rock"
    ],
    "variant": "fs-terrain/shared-prop-boulder-a",
-   "thickRel": 1.13
+   "thickRel": 1.14
   },
   {
    "kit": "fs-terrain",
@@ -151405,7 +151712,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-1-a",
-   "thickRel": 1.02
+   "thickRel": 1.04
   },
   {
    "kit": "kay-forest",
@@ -151445,7 +151752,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-1-a",
-   "thickRel": 1
+   "thickRel": 1.02
   },
   {
    "kit": "kay-forest",
@@ -151485,7 +151792,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-1-a",
-   "thickRel": 1.07
+   "thickRel": 1.09
   },
   {
    "kit": "kay-forest",
@@ -151525,7 +151832,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-1-a",
-   "thickRel": 0.93
+   "thickRel": 0.95
   },
   {
    "kit": "kay-forest",
@@ -151565,7 +151872,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-1-a",
-   "thickRel": 1.01
+   "thickRel": 1.03
   },
   {
    "kit": "kay-forest",
@@ -151605,7 +151912,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-1-a",
-   "thickRel": 1.02
+   "thickRel": 1.04
   },
   {
    "kit": "kay-forest",
@@ -152106,7 +152413,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-2-b",
-   "thickRel": 1.15
+   "thickRel": 1.17
   },
   {
    "kit": "kay-forest",
@@ -152146,7 +152453,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-2-b",
-   "thickRel": 1.13
+   "thickRel": 1.15
   },
   {
    "kit": "kay-forest",
@@ -152307,7 +152614,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-2-e",
-   "thickRel": 0.8
+   "thickRel": 0.81
   },
   {
    "kit": "kay-forest",
@@ -152387,7 +152694,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-3-a",
-   "thickRel": 1.07
+   "thickRel": 1.09
   },
   {
    "kit": "kay-forest",
@@ -152428,7 +152735,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-3-a",
-   "thickRel": 1.14
+   "thickRel": 1.16
   },
   {
    "kit": "kay-forest",
@@ -152469,7 +152776,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-3-a",
-   "thickRel": 1.08
+   "thickRel": 1.1
   },
   {
    "kit": "kay-forest",
@@ -152509,7 +152816,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-3-a",
-   "thickRel": 1.03
+   "thickRel": 1.05
   },
   {
    "kit": "kay-forest",
@@ -152549,7 +152856,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-3-a",
-   "thickRel": 1.07
+   "thickRel": 1.09
   },
   {
    "kit": "kay-forest",
@@ -152589,7 +152896,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-3-a",
-   "thickRel": 1.03
+   "thickRel": 1.04
   },
   {
    "kit": "kay-forest",
@@ -152749,7 +153056,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-3-g",
-   "thickRel": 1.11
+   "thickRel": 1.12
   },
   {
    "kit": "kay-forest",
@@ -152871,7 +153178,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-3-m",
-   "thickRel": 1.04
+   "thickRel": 1.05
   },
   {
    "kit": "kay-forest",
@@ -152991,7 +153298,7 @@
     "stone-rock"
    ],
    "variant": "kay-forest/rock-3-m",
-   "thickRel": 1.05
+   "thickRel": 1.06
   },
   {
    "kit": "kay-forest",
@@ -161086,7 +161393,7 @@
     "stone-rock"
    ],
    "variant": "kay-hexagon/rock-a",
-   "thickRel": 0.5,
+   "thickRel": 0.51,
    "lint": [
     {
      "level": "warning",
@@ -161134,7 +161441,7 @@
     "stone-rock"
    ],
    "variant": "kay-hexagon/rock-a",
-   "thickRel": 0.72,
+   "thickRel": 0.73,
    "lint": [
     {
      "level": "warning",
@@ -161182,7 +161489,7 @@
     "stone-rock"
    ],
    "variant": "kay-hexagon/rock-a",
-   "thickRel": 0.69,
+   "thickRel": 0.7,
    "lint": [
     {
      "level": "warning",
@@ -161230,7 +161537,7 @@
     "stone-rock"
    ],
    "variant": "kay-hexagon/rock-a",
-   "thickRel": 0.83,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "warning",
@@ -193496,7 +193803,7 @@
     "stone-rock"
    ],
    "variant": "ken-castle/rocks-large",
-   "thickRel": 0.58
+   "thickRel": 0.59
   },
   {
    "kit": "ken-castle",
@@ -208676,14 +208983,7 @@
     "ken",
     "stone-rock"
    ],
-   "thickRel": 0.49,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.49 wants min 0.5"
-    }
-   ],
+   "thickRel": 0.5,
    "mark": [
     "centered"
    ]
@@ -227656,7 +227956,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/stone-small-e",
-   "thickRel": 0.66
+   "thickRel": 0.67
   },
   {
    "kit": "ken-nature",
@@ -227696,7 +227996,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/stone-small-e",
-   "thickRel": 0.67
+   "thickRel": 0.68
   },
   {
    "kit": "ken-nature",
@@ -227776,7 +228076,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/stone-small-e",
-   "thickRel": 0.89,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "warning",
@@ -227823,7 +228123,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/stone-small-e",
-   "thickRel": 0.91
+   "thickRel": 0.93
   },
   {
    "kit": "ken-nature",
@@ -227863,7 +228163,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/stone-small-f",
-   "thickRel": 0.8
+   "thickRel": 0.82
   },
   {
    "kit": "ken-nature",
@@ -227903,7 +228203,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/stone-small-flat-a",
-   "thickRel": 0.39,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
@@ -227913,7 +228213,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.39 wants min 0.5"
+     "text": "I01 thickRel 0.4 wants min 0.5"
     }
    ]
   },
@@ -228008,7 +228308,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/stone-small-flat-a",
-   "thickRel": 0.47,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "warning",
@@ -228018,7 +228318,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.47 wants min 0.5"
+     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -228100,7 +228400,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/stone-small-f",
-   "thickRel": 1.1,
+   "thickRel": 1.12,
    "lint": [
     {
      "level": "warning",
@@ -228147,7 +228447,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/stone-small-f",
-   "thickRel": 1.08
+   "thickRel": 1.1
   },
   {
    "kit": "ken-nature",
@@ -228186,7 +228486,7 @@
     "ken",
     "stone-rock"
    ],
-   "thickRel": 0.59,
+   "thickRel": 0.6,
    "lint": [
     {
      "level": "warning",
@@ -230885,7 +231185,7 @@
     "stone-rock"
    ],
    "variant": "ken-pirate/rocks-a",
-   "thickRel": 0.59
+   "thickRel": 0.6
   },
   {
    "kit": "ken-pirate",
@@ -254094,7 +254394,7 @@
     "ken",
     "stone-rock"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.58
   },
   {
    "kit": "ken-survival",
@@ -254133,7 +254433,7 @@
     "ken",
     "stone-rock"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.83
   },
   {
    "kit": "ken-survival",
@@ -257580,7 +257880,7 @@
     "stone-rock"
    ],
    "variant": "ken-town/rock-small",
-   "thickRel": 0.77
+   "thickRel": 0.78
   },
   {
    "kit": "ken-town",
@@ -317919,7 +318219,7 @@
     "stone-rock"
    ],
    "variant": "m3-base/rock-01",
-   "thickRel": 0.86
+   "thickRel": 0.87
   },
   {
    "kit": "m3-base",
@@ -317959,7 +318259,7 @@
     "stone-rock"
    ],
    "variant": "m3-base/rock-01",
-   "thickRel": 0.9
+   "thickRel": 0.92
   },
   {
    "kit": "m3-base",
@@ -317999,7 +318299,7 @@
     "stone-rock"
    ],
    "variant": "m3-base/rock-01",
-   "thickRel": 0.88
+   "thickRel": 0.89
   },
   {
    "kit": "m3-base",
@@ -318039,7 +318339,7 @@
     "stone-rock"
    ],
    "variant": "m3-base/rock-01",
-   "thickRel": 1.08
+   "thickRel": 1.1
   },
   {
    "kit": "m3-base",
@@ -333478,7 +333778,7 @@
     "stone-rock"
    ],
    "variant": "nature-assets/cobble-a",
-   "thickRel": 1.08
+   "thickRel": 1.1
   },
   {
    "kit": "nature-assets",
@@ -333517,7 +333817,7 @@
     "stone-rock"
    ],
    "variant": "nature-assets/cobble-a",
-   "thickRel": 1.04
+   "thickRel": 1.06
   },
   {
    "kit": "nature-assets",
@@ -333556,7 +333856,7 @@
     "stone-rock"
    ],
    "variant": "nature-assets/cobble-a",
-   "thickRel": 0.8
+   "thickRel": 0.82
   },
   {
    "kit": "nature-assets",
@@ -333596,7 +333896,7 @@
     "stone-rock"
    ],
    "variant": "nature-assets/cobble-a",
-   "thickRel": 0.82
+   "thickRel": 0.83
   },
   {
    "kit": "nature-assets",
@@ -336513,7 +336813,7 @@
     "stone-rock"
    ],
    "variant": "natuur/rock-1",
-   "thickRel": 1.17
+   "thickRel": 1.18
   },
   {
    "kit": "natuur",
@@ -336552,7 +336852,7 @@
     "stone-rock"
    ],
    "variant": "natuur/rock-1",
-   "thickRel": 1.2
+   "thickRel": 1.21
   },
   {
    "kit": "natuur",
@@ -336631,7 +336931,7 @@
     "stone-rock"
    ],
    "variant": "natuur/rock-1",
-   "thickRel": 1.1
+   "thickRel": 1.11
   },
   {
    "kit": "natuur",
@@ -337185,7 +337485,7 @@
     "stone-rock"
    ],
    "variant": "natuur/stepping-stone-1",
-   "thickRel": 0.56
+   "thickRel": 0.57
   },
   {
    "kit": "natuur",
@@ -337224,12 +337524,12 @@
     "stone-rock"
    ],
    "variant": "natuur/stepping-stone-1",
-   "thickRel": 0.48,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
+     "text": "I01 thickRel 0.49 wants min 0.5"
     }
    ]
   },
@@ -337270,12 +337570,12 @@
     "stone-rock"
    ],
    "variant": "natuur/stepping-stone-1",
-   "thickRel": 0.48,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
+     "text": "I01 thickRel 0.49 wants min 0.5"
     }
    ]
   },
@@ -337316,7 +337616,7 @@
     "stone-rock"
    ],
    "variant": "natuur/stepping-stone-1",
-   "thickRel": 0.56
+   "thickRel": 0.57
   },
   {
    "kit": "natuur",
@@ -373370,7 +373670,7 @@
     "stone-rock"
    ],
    "variant": "quat-nature/rock-1",
-   "thickRel": 1.12
+   "thickRel": 1.14
   },
   {
    "kit": "quat-nature",
@@ -373410,7 +373710,7 @@
     "stone-rock"
    ],
    "variant": "quat-nature/rock-1",
-   "thickRel": 0.98
+   "thickRel": 1
   },
   {
    "kit": "quat-nature",
@@ -373450,7 +373750,7 @@
     "stone-rock"
    ],
    "variant": "quat-nature/rock-1",
-   "thickRel": 0.98
+   "thickRel": 1
   },
   {
    "kit": "quat-nature",
@@ -373490,7 +373790,7 @@
     "stone-rock"
    ],
    "variant": "quat-nature/rock-1",
-   "thickRel": 1.16
+   "thickRel": 1.17
   },
   {
    "kit": "quat-nature",
@@ -373530,7 +373830,7 @@
     "stone-rock"
    ],
    "variant": "quat-nature/rock-1",
-   "thickRel": 1.15
+   "thickRel": 1.17
   },
   {
    "kit": "quat-nature",
@@ -373570,7 +373870,7 @@
     "stone-rock"
    ],
    "variant": "quat-nature/rock-1",
-   "thickRel": 1
+   "thickRel": 1.02
   },
   {
    "kit": "quat-nature",
@@ -373610,7 +373910,7 @@
     "stone-rock"
    ],
    "variant": "quat-nature/rock-1",
-   "thickRel": 1.02
+   "thickRel": 1.04
   },
   {
    "kit": "quat-nature",
@@ -375348,7 +375648,7 @@
     "stone-rock"
    ],
    "variant": "quat-ocean/rock-1",
-   "thickRel": 1.04
+   "thickRel": 1.06
   },
   {
    "kit": "quat-ocean",
@@ -375477,7 +375777,7 @@
     "stone-rock"
    ],
    "variant": "quat-ocean/rock-1",
-   "thickRel": 1.09
+   "thickRel": 1.1
   },
   {
    "kit": "quat-ocean",
@@ -375519,7 +375819,7 @@
     "stone-rock"
    ],
    "variant": "quat-ocean/rock-1",
-   "thickRel": 1.19
+   "thickRel": 1.21
   },
   {
    "kit": "quat-ocean",
@@ -375560,7 +375860,7 @@
     "stone-rock"
    ],
    "variant": "quat-ocean/rock-1",
-   "thickRel": 0.96
+   "thickRel": 0.98
   },
   {
    "kit": "quat-ocean",
@@ -375683,7 +375983,7 @@
     "stone-rock"
    ],
    "variant": "quat-ocean/rock-1",
-   "thickRel": 0.9
+   "thickRel": 0.92
   },
   {
    "kit": "quat-ocean",
@@ -375724,7 +376024,7 @@
     "stone-rock"
    ],
    "variant": "quat-ocean/rock-1",
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "quat-ocean",
@@ -378580,7 +378880,7 @@
     "stone-rock"
    ],
    "variant": "quat-pirate/rock-1",
-   "thickRel": 1.04
+   "thickRel": 1.05
   },
   {
    "kit": "quat-pirate",
@@ -378620,7 +378920,7 @@
     "stone-rock"
    ],
    "variant": "quat-pirate/rock-1",
-   "thickRel": 1.11
+   "thickRel": 1.13
   },
   {
    "kit": "quat-pirate",
@@ -378660,7 +378960,7 @@
     "stone-rock"
    ],
    "variant": "quat-pirate/rock-1",
-   "thickRel": 1.2
+   "thickRel": 1.22
   },
   {
    "kit": "quat-pirate",
@@ -378700,7 +379000,7 @@
     "stone-rock"
    ],
    "variant": "quat-pirate/rock-1",
-   "thickRel": 1.08
+   "thickRel": 1.09
   },
   {
    "kit": "quat-pirate",
@@ -378740,7 +379040,7 @@
     "stone-rock"
    ],
    "variant": "quat-pirate/rock-1",
-   "thickRel": 1.07
+   "thickRel": 1.09
   },
   {
    "kit": "quat-pirate",
@@ -397402,7 +397702,7 @@
     "stone-rock"
    ],
    "variant": "quat-space/rock-a",
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "quat-space",
@@ -408352,7 +408652,7 @@
     "qua",
     "stone-rock"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.08
   },
   {
    "kit": "quat-town",
@@ -413630,7 +413930,7 @@
     "stone-rock"
    ],
    "variant": "rgp-asia/stepping-stone-a",
-   "thickRel": 0.59
+   "thickRel": 0.6
   },
   {
    "kit": "rgp-asia",
@@ -413671,7 +413971,7 @@
     "stone-rock"
    ],
    "variant": "rgp-asia/stepping-stone-a",
-   "thickRel": 0.55
+   "thickRel": 0.56
   },
   {
    "kit": "rgp-asia",
@@ -413712,7 +414012,7 @@
     "stone-rock"
    ],
    "variant": "rgp-asia/stepping-stone-a",
-   "thickRel": 0.54
+   "thickRel": 0.55
   },
   {
    "kit": "rgp-asia",
@@ -413753,7 +414053,7 @@
     "stone-rock"
    ],
    "variant": "rgp-asia/stepping-stone-a",
-   "thickRel": 0.59
+   "thickRel": 0.6
   },
   {
    "kit": "rgp-asia",
@@ -413794,7 +414094,7 @@
     "stone-rock"
    ],
    "variant": "rgp-asia/stepping-stone-a",
-   "thickRel": 0.59
+   "thickRel": 0.6
   },
   {
    "kit": "rgp-asia",
@@ -413874,7 +414174,7 @@
     "rgp",
     "stone-rock"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.89
   },
   {
    "kit": "rgp-asia",
@@ -421643,7 +421943,7 @@
     "stone-rock"
    ],
    "variant": "rgp-medieval/rock-barrier-1",
-   "thickRel": 1.38
+   "thickRel": 1.39
   },
   {
    "kit": "rgp-medieval",
@@ -421684,7 +421984,7 @@
     "stone-rock"
    ],
    "variant": "rgp-medieval/rock-barrier-1",
-   "thickRel": 1.25
+   "thickRel": 1.26
   },
   {
    "kit": "rgp-medieval",
@@ -421725,7 +422025,7 @@
     "stone-rock"
    ],
    "variant": "rgp-medieval/rock-barrier-1",
-   "thickRel": 1.21
+   "thickRel": 1.22
   },
   {
    "kit": "rgp-medieval",
@@ -423268,7 +423568,7 @@
     "stone-rock"
    ],
    "variant": "rgp-medieval/stone-1",
-   "thickRel": 1.01
+   "thickRel": 1.02
   },
   {
    "kit": "rgp-medieval",
@@ -423309,7 +423609,7 @@
     "stone-rock"
    ],
    "variant": "rgp-medieval/stone-1",
-   "thickRel": 0.88
+   "thickRel": 0.89
   },
   {
    "kit": "rgp-medieval",
@@ -428524,7 +428824,7 @@
     "stone-rock"
    ],
    "variant": "rocks/rock-natural-a",
-   "thickRel": 0.68
+   "thickRel": 0.69
   },
   {
    "kit": "rocks",
@@ -428563,7 +428863,7 @@
     "stone-rock"
    ],
    "variant": "rocks/rock-natural-a",
-   "thickRel": 1.02
+   "thickRel": 1.04
   },
   {
    "kit": "rocks",
@@ -428602,7 +428902,7 @@
     "stone-rock"
    ],
    "variant": "rocks/rock-natural-c",
-   "thickRel": 1.11
+   "thickRel": 1.12
   },
   {
    "kit": "rocks",
@@ -428641,7 +428941,7 @@
     "stone-rock"
    ],
    "variant": "rocks/rock-natural-c",
-   "thickRel": 0.98,
+   "thickRel": 0.99,
    "lint": [
     {
      "level": "warning",
@@ -428732,7 +429032,7 @@
     "stone-rock"
    ],
    "variant": "rocks/rock-natural-a",
-   "thickRel": 0.78
+   "thickRel": 0.79
   },
   {
    "kit": "rocks",
@@ -428771,7 +429071,7 @@
     "stone-rock"
    ],
    "variant": "rocks/rock-natural-a",
-   "thickRel": 0.57
+   "thickRel": 0.58
   },
   {
    "kit": "rocks",
@@ -428810,7 +429110,7 @@
     "stone-rock"
    ],
    "variant": "rocks/rock-natural-a",
-   "thickRel": 0.79
+   "thickRel": 0.8
   },
   {
    "kit": "rocks",
@@ -428849,7 +429149,7 @@
     "stone-rock"
    ],
    "variant": "rocks/rock-natural-i",
-   "thickRel": 0.88
+   "thickRel": 0.89
   },
   {
    "kit": "rocks",
@@ -428888,7 +429188,7 @@
     "stone-rock"
    ],
    "variant": "rocks/rock-natural-i",
-   "thickRel": 0.82
+   "thickRel": 0.84
   },
   {
    "kit": "rocks",
@@ -439249,7 +439549,7 @@
     "sty"
    ],
    "variant": "styloo-farm/rock-a",
-   "thickRel": 1
+   "thickRel": 1.02
   },
   {
    "kit": "styloo-farm",
@@ -439289,7 +439589,7 @@
     "sty"
    ],
    "variant": "styloo-farm/rock-a",
-   "thickRel": 0.85
+   "thickRel": 0.87
   },
   {
    "kit": "styloo-farm",
@@ -439329,7 +439629,7 @@
     "sty"
    ],
    "variant": "styloo-farm/rock-a",
-   "thickRel": 1.25
+   "thickRel": 1.27
   },
   {
    "kit": "styloo-farm",
@@ -439370,7 +439670,7 @@
     "sty"
    ],
    "variant": "styloo-farm/rock-a",
-   "thickRel": 1.1
+   "thickRel": 1.12
   },
   {
    "kit": "styloo-farm",
@@ -439410,7 +439710,7 @@
     "sty"
    ],
    "variant": "styloo-farm/rock-a",
-   "thickRel": 1.23
+   "thickRel": 1.25
   },
   {
    "kit": "styloo-farm",
@@ -439451,7 +439751,7 @@
     "sty"
    ],
    "variant": "styloo-farm/rock-a",
-   "thickRel": 1.1
+   "thickRel": 1.12
   },
   {
    "kit": "styloo-farm",
@@ -439491,7 +439791,7 @@
     "sty"
    ],
    "variant": "styloo-farm/rock-a",
-   "thickRel": 1.18
+   "thickRel": 1.2
   },
   {
    "kit": "styloo-farm",
@@ -439531,7 +439831,7 @@
     "sty"
    ],
    "variant": "styloo-farm/rock-a",
-   "thickRel": 1.24
+   "thickRel": 1.26
   },
   {
    "kit": "styloo-farm",
@@ -476633,7 +476933,7 @@
     "wizp"
    ],
    "variant": "wizp-asia/rock-medium-a",
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "wizp-asia",
@@ -476808,7 +477108,7 @@
     "wizp"
    ],
    "variant": "wizp-asia/rock-small-a",
-   "thickRel": 0.9
+   "thickRel": 0.91
   },
   {
    "kit": "wizp-asia",
@@ -476849,7 +477149,7 @@
     "stone-rock",
     "wizp"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.97
   },
   {
    "kit": "wizp-asia",
@@ -481281,7 +481581,7 @@
     "wizp"
    ],
    "variant": "wizp-lava/rock-e",
-   "thickRel": 1.03
+   "thickRel": 1.05
   },
   {
    "kit": "wizp-lava",
@@ -481321,7 +481621,7 @@
     "wizp"
    ],
    "variant": "wizp-lava/rock-e",
-   "thickRel": 1.13
+   "thickRel": 1.15
   },
   {
    "kit": "wizp-lava",
@@ -481361,7 +481661,7 @@
     "wizp"
    ],
    "variant": "wizp-lava/rock-e",
-   "thickRel": 1.15
+   "thickRel": 1.17
   },
   {
    "kit": "wizp-lava",
@@ -481577,7 +481877,7 @@
     "wizp"
    ],
    "variant": "wizp-lava/rock-e",
-   "thickRel": 1.03
+   "thickRel": 1.05
   },
   {
    "kit": "wizp-lava",
@@ -481620,7 +481920,7 @@
     "wizp"
    ],
    "variant": "wizp-lava/rock-e",
-   "thickRel": 1.13
+   "thickRel": 1.15
   },
   {
    "kit": "wizp-lava",
@@ -481663,7 +481963,7 @@
     "wizp"
    ],
    "variant": "wizp-lava/rock-e",
-   "thickRel": 1.15
+   "thickRel": 1.17
   },
   {
    "kit": "wizp-lava",
@@ -483291,7 +483591,7 @@
      }
     }
    ],
-   "thickRel": 1.02,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "warning",
