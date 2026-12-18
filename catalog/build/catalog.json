@@ -33371,7 +33371,7 @@
    "name": "Large",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2199,
+   "count": 2198,
    "derived": true
   },
   {
@@ -33379,7 +33379,7 @@
    "name": "Extra large",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 1254,
+   "count": 1255,
    "derived": true
   },
   {
@@ -40935,30 +40935,31 @@
    "kit": "3dm-industrial",
    "collection": "3dm",
    "name": "jerrycan",
-   "hash": "69fecdc3b3",
+   "hash": "f12ff6ef21",
    "kind": "storage-can-gas",
    "size": "s",
    "wdh": [
     0.225,
     0.111,
-    0.314
+    0.309
    ],
-   "tris": 2038,
-   "tpu": 5942,
+   "tris": 580,
+   "tpu": 1691,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 88824,
-   "vtx": 2345,
+   "bytes": 26560,
+   "vtx": 676,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minWall": 0.0055,
-   "thick": 0.2054,
-   "avgTri": 0.00012,
-   "anglePct": 61,
-   "pieces": 12,
-   "vpt": 1.15,
+   "minEdge": 0.003,
+   "minTube": 0.0578,
+   "minWall": 0.008,
+   "thick": 0.202,
+   "avgTri": 0.00083,
+   "anglePct": 92,
+   "pieces": 9,
+   "vpt": 1.17,
    "cells": [
     "8,0"
    ],
@@ -40970,12 +40971,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.07,
+   "thickRel": 1.05,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0055 wants min 0.026"
+     "text": "G27 minWall 0.008 wants min 0.026"
     }
    ]
   },
@@ -272164,7 +272165,7 @@
   {
    "kit": "loaf-furniture",
    "name": "table-7",
-   "hash": "9d125f46d1",
+   "hash": "892129c65a",
    "kind": "householdfurnishing-furniture-table",
    "size": "l",
    "wdh": [
@@ -272172,23 +272173,23 @@
     0.559,
     0.406
    ],
-   "tris": 3280,
-   "tpu": 9563,
+   "tris": 1292,
+   "tpu": 3767,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 134644,
-   "vtx": 3546,
+   "bytes": 51688,
+   "vtx": 1328,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minTube": 0.0204,
-   "minWall": 0.0204,
-   "thick": 0.0873,
-   "avgTri": 0.00045,
-   "anglePct": 92,
-   "pieces": 9,
-   "vpt": 1.08,
+   "minEdge": 0.005,
+   "minTube": 0.0209,
+   "minWall": 0.0209,
+   "thick": 0.088,
+   "avgTri": 0.00108,
+   "anglePct": 93,
+   "pieces": 13,
+   "vpt": 1.03,
    "cells": [
     "1,0"
    ],
@@ -272198,17 +272199,12 @@
    "tags": [
     "wood-mid"
    ],
-   "thickRel": 0.86,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "warning",
      "check": "size",
      "text": "high 0.406 over max 0.4 (householdfurnishing-furniture-table)"
-    },
-    {
-     "level": "error",
-     "check": "tpu",
-     "text": "tpu 9563 over max 5000 (householdfurnishing-furniture-table)"
     }
    ]
   },
@@ -295272,30 +295268,30 @@
   {
    "kit": "m3-base",
    "name": "canned-food-01",
-   "hash": "7abeb6b831",
+   "hash": "cc61c2dcc5",
    "kind": "vessel-can-food",
    "size": "xs",
    "wdh": [
-    0.192,
-    0.192,
+    0.191,
+    0.191,
     0.086
    ],
-   "tris": 1486,
-   "tpu": 4332,
+   "tris": 1136,
+   "tpu": 3312,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 53812,
-   "vtx": 1354,
+   "bytes": 34708,
+   "vtx": 826,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minWall": 0.0097,
-   "thick": 0.1705,
-   "avgTri": 0.00008,
-   "anglePct": 37,
-   "pieces": 3,
-   "vpt": 0.91,
+   "minEdge": 0.002,
+   "minWall": 0.0112,
+   "thick": 0.1686,
+   "avgTri": 0.00022,
+   "anglePct": 79,
+   "pieces": 5,
+   "vpt": 0.73,
    "cells": [
     "15,3",
     "5,2"
@@ -295310,12 +295306,12 @@
     "paper-sheet"
    ],
    "variant": "m3-base/canned-food-01",
-   "thickRel": 0.69,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0097 wants min 0.026"
+     "text": "G27 minWall 0.0112 wants min 0.026"
     }
    ]
   },
@@ -321366,7 +321362,7 @@
   {
    "kit": "m3-base",
    "name": "salt-shaker",
-   "hash": "14d3dd13c7",
+   "hash": "2aaffbde39",
    "kind": "kitchenware-condiment",
    "size": "xs",
    "wdh": [
@@ -321374,22 +321370,22 @@
     0.079,
     0.149
    ],
-   "tris": 1320,
-   "tpu": 3848,
+   "tris": 416,
+   "tpu": 1213,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 40656,
-   "vtx": 976,
+   "bytes": 14120,
+   "vtx": 318,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minWall": 0.0066,
-   "thick": 0.2489,
-   "avgTri": 0.00004,
-   "anglePct": 25,
-   "pieces": 1,
-   "vpt": 0.74,
+   "minEdge": 0.001,
+   "minWall": 0.0077,
+   "thick": 0.2524,
+   "avgTri": 0.00011,
+   "anglePct": 56,
+   "pieces": 3,
+   "vpt": 0.76,
    "cells": [
     "5,2",
     "15,3"
@@ -321403,12 +321399,12 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 2.93,
+   "thickRel": 2.97,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0066 wants min 0.026"
+     "text": "G27 minWall 0.0077 wants min 0.026"
     }
    ]
   },
@@ -323277,33 +323273,33 @@
   {
    "kit": "m3-base",
    "name": "soda-can",
-   "hash": "4aecba11a8",
+   "hash": "d2f50bf6f9",
    "kind": "vessel-can-soda",
    "size": "xs",
    "wdh": [
-    0.127,
-    0.127,
-    0.193
+    0.125,
+    0.125,
+    0.192
    ],
-   "tris": 3050,
-   "tpu": 8892,
+   "tris": 1052,
+   "tpu": 3067,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 103844,
-   "vtx": 2625,
+   "bytes": 33472,
+   "vtx": 804,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minWall": 0.0062,
-   "thick": 0.2832,
-   "avgTri": 0.00007,
-   "anglePct": 3,
-   "pieces": 4,
-   "vpt": 0.86,
+   "minEdge": 0.001,
+   "minWall": 0.0057,
+   "thick": 0.2945,
+   "avgTri": 0.00011,
+   "anglePct": 45,
+   "pieces": 6,
+   "vpt": 0.76,
    "cells": [
-    "15,3",
-    "4,2"
+    "4,2",
+    "15,3"
    ],
    "colors": [
     "#1564a4",
@@ -323314,17 +323310,17 @@
     "metal-steel",
     "modern"
    ],
-   "thickRel": 0.93,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.193 over max 0.16 (vessel-can-soda)"
+     "text": "longest 0.192 over max 0.16 (vessel-can-soda)"
     },
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.026"
+     "text": "G27 minWall 0.0057 wants min 0.026"
     }
    ]
   },
@@ -329087,30 +329083,30 @@
   {
    "kit": "m3-base",
    "name": "whiskey-bottle",
-   "hash": "2ec9cb1c1b",
+   "hash": "dd3dda418f",
    "kind": "vessel-bottle-glass",
    "size": "s",
    "wdh": [
-    0.128,
-    0.128,
+    0.125,
+    0.125,
     0.313
    ],
-   "tris": 1538,
-   "tpu": 4484,
+   "tris": 672,
+   "tpu": 1959,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 40476,
-   "vtx": 929,
+   "bytes": 20980,
+   "vtx": 484,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minWall": 0.006,
-   "thick": 0.299,
-   "avgTri": 0.00013,
-   "anglePct": 2,
+   "minEdge": 0.002,
+   "minWall": 0.0169,
+   "thick": 0.3177,
+   "avgTri": 0.00018,
+   "anglePct": 39,
    "pieces": 2,
-   "vpt": 0.6,
+   "vpt": 0.72,
    "cells": [
     "8,0",
     "13,3"
@@ -329125,7 +329121,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.1
   },
   {
    "kit": "m3-base",
@@ -447153,31 +447149,31 @@
   {
    "kit": "styloo-furniture",
    "name": "cookpot",
-   "hash": "0ac850ae62",
+   "hash": "fe09991f17",
    "kind": "kitchenware-pan-sauce",
    "size": "s",
    "wdh": [
-    0.23,
-    0.399,
-    0.16
+    0.227,
+    0.398,
+    0.161
    ],
-   "tris": 814,
-   "tpu": 2373,
+   "tris": 372,
+   "tpu": 1085,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 37956,
-   "vtx": 986,
+   "bytes": 13700,
+   "vtx": 314,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minTube": 0.043,
-   "minWall": 0.0133,
-   "thick": 0.0869,
-   "avgTri": 0.00036,
-   "anglePct": 39,
-   "pieces": 2,
-   "vpt": 1.21,
+   "minEdge": 0.004,
+   "minTube": 0.0484,
+   "minWall": 0.0084,
+   "thick": 0.0882,
+   "avgTri": 0.0008,
+   "anglePct": 42,
+   "pieces": 3,
+   "vpt": 0.84,
    "cells": [
     "15,3",
     "13,3"
@@ -447192,7 +447188,7 @@
     "rubber",
     "sty"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.15
   },
   {
    "kit": "styloo-furniture",
@@ -454732,33 +454728,33 @@
   {
    "kit": "styloo-school",
    "name": "pencil-case",
-   "hash": "6cc6bbeeaa",
+   "hash": "f1cfac122b",
    "kind": "vessel-pot-jar",
    "size": "xs",
    "wdh": [
-    0.099,
-    0.087,
+    0.098,
+    0.085,
     0.161
    ],
-   "tris": 1689,
-   "tpu": 4924,
+   "tris": 728,
+   "tpu": 2122,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 76152,
-   "vtx": 2017,
+   "bytes": 23012,
+   "vtx": 538,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minWall": 0.0065,
-   "thick": 0.2473,
-   "avgTri": 0.00005,
-   "anglePct": 18,
+   "minEdge": 0.002,
+   "minWall": 0.0059,
+   "thick": 0.2489,
+   "avgTri": 0.00009,
+   "anglePct": 43,
    "pieces": 5,
-   "vpt": 1.19,
+   "vpt": 0.74,
    "cells": [
-    "15,3",
-    "13,3"
+    "13,3",
+    "15,3"
    ],
    "colors": [
     "#59534e",
@@ -468323,30 +468319,30 @@
   {
    "kit": "valley",
    "name": "igloo",
-   "hash": "0ff0e6d288",
+   "hash": "29bcf2d8c2",
    "kind": "building-residential-house",
-   "size": "l",
+   "size": "xl",
    "wdh": [
-    1.365,
-    1.599,
+    1.374,
+    1.6,
     0.96
    ],
-   "tris": 3212,
-   "tpu": 1533,
+   "tris": 1852,
+   "tpu": 878,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 109832,
-   "vtx": 2174,
+   "bytes": 99644,
+   "vtx": 2718,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
-   "minWall": 0.0033,
-   "thick": 0.2029,
-   "avgTri": 0.00279,
-   "anglePct": 14,
-   "pieces": 66,
-   "vpt": 0.68,
+   "minEdge": 0.014,
+   "minWall": 0.0399,
+   "thick": 0.2079,
+   "avgTri": 0.00842,
+   "anglePct": 40,
+   "pieces": 49,
+   "vpt": 1.47,
    "cells": [
     "3,2"
    ],
@@ -468358,32 +468354,12 @@
     "storeys-1",
     "style-other"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0086,
-     "view": "135/20",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
-   "thickRel": 1.07,
+   "thickRel": 1.1,
    "lint": [
     {
      "level": "error",
      "check": "palette",
      "text": "special-liquid wants sienna hunter azure ivory, has glass"
-    },
-    {
-     "level": "error",
-     "check": "backface",
-     "text": "0.9% of view 135/20 over 0.5%: open 100.0%"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0033 wants min 0.005"
     }
    ]
   },
