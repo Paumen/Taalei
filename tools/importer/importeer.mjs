@@ -43,6 +43,17 @@ function monster(pad, u, v) {
   return `${png.pixels[i]},${png.pixels[i + 1]},${png.pixels[i + 2]}`;
 }
 
+function toon(textuur, uvs, indices, t, k) {
+  let u = 0, v = 0;
+  for (let j = 0; j < 3; j++) {
+    const w = j === k ? 0.75 + 0.25 / 3 : 0.25 / 3;
+    u += uvs[indices[t + j] * 2] * w;
+    v += uvs[indices[t + j] * 2 + 1] * w;
+  }
+  const [r, g, b] = monster(textuur, u, v).split(',').map(Number);
+  return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+}
+
 function vlakNormaal(p, a, b, c) {
   const ux = p[b * 3] - p[a * 3], uy = p[b * 3 + 1] - p[a * 3 + 1], uz = p[b * 3 + 2] - p[a * 3 + 2];
   const vx = p[c * 3] - p[a * 3], vy = p[c * 3 + 1] - p[a * 3 + 1], vz = p[c * 3 + 2] - p[a * 3 + 2];
@@ -131,6 +142,7 @@ function keerBinnenstebuiten(posities, driehoeken) {
     if (treffers(posities, driehoeken, o, d, f) > 0) {
       tri.hoeken.reverse();
       tri.lagen?.reverse();
+      tri.tonen?.reverse();
     }
   }
 }
@@ -242,7 +254,9 @@ function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepa
         });
       } else kleuren = [(p.materiaal.kleur ?? [255, 255, 255]).join(',')];
       const lagen = textuur && p.uvs ? volgorde.map((k) => (p.uvs[p.indices[t + k] * 2 + 1] * rijen) % 1) : null;
-      driehoeken.push({ hoeken, kleur: kleuren[0], kleuren, lagen });
+      const tonen = textuur && p.uvs ? volgorde.map((k) => toon(textuur, p.uvs, p.indices, t, k)) : null;
+      const bronN = p.normalen ? volgorde.map((k) => [0, 1, 2].map((a) => p.normalen[p.indices[t + k] * 3 + a])) : null;
+      driehoeken.push({ hoeken, kleur: kleuren[0], kleuren, lagen, tonen, bronN });
     }
   }
   if (binnenstebuiten) keerBinnenstebuiten(posities, driehoeken);
@@ -258,7 +272,7 @@ function kiesMeerderheid(bron, banden) {
   }
 }
 
-function egaliseerVlakken(bron, banden) {
+function egaliseerVlakken(bron, banden, groot = 0) {
   const { posities, driehoeken } = bron;
   const ouder = driehoeken.map((_, f) => f);
   const wortel = (f) => (ouder[f] === f ? f : (ouder[f] = wortel(ouder[f])));
@@ -300,6 +314,44 @@ function egaliseerVlakken(bron, banden) {
     keuze.set(g, [...kleuren].filter(([kleur]) => banden[kleur] === band).sort((a, b) => b[1] - a[1])[0][0]);
   }
   for (const [f, tri] of driehoeken.entries()) tri.kleur = keuze.get(wortel(f));
+  const maat = Math.max(...[0, 1, 2].map((k) => { let lo = Infinity, hi = -Infinity; for (let i = k; i < posities.length; i += 3) { lo = Math.min(lo, posities[i]); hi = Math.max(hi, posities[i]); } return hi - lo; }));
+  const perHoek = new Map();
+  for (const [f, tri] of driehoeken.entries()) for (const h of tri.hoeken) perHoek.set(h, [...(perHoek.get(h) ?? []), f]);
+  const toonGroep = new Array(driehoeken.length).fill(-1);
+  for (const zaad of driehoeken.keys().toArray().sort((a, b) => vlak[b].oppervlak - vlak[a].oppervlak)) {
+    if (toonGroep[zaad] >= 0) continue;
+    const z = vlak[zaad], rij = [zaad];
+    toonGroep[zaad] = zaad;
+    while (rij.length) {
+      for (const h of driehoeken[rij.pop()].hoeken) for (const g of perHoek.get(h)) {
+        const q = vlak[g];
+        const dot = z.n[0] * q.n[0] + z.n[1] * q.n[1] + z.n[2] * q.n[2], splinter = q.oppervlak < 0.1 * z.oppervlak;
+        if (toonGroep[g] >= 0 || banden[driehoeken[g].kleur] !== banden[driehoeken[zaad].kleur] || dot < (splinter ? 0.995 : 0.999)) continue;
+        if ([0, 1, 2].some((k) => Math.abs(z.n[0] * posities[driehoeken[g].hoeken[k] * 3] + z.n[1] * posities[driehoeken[g].hoeken[k] * 3 + 1] + z.n[2] * posities[driehoeken[g].hoeken[k] * 3 + 2] - z.d) > (splinter ? 0.02 : 0.005) * maat)) continue;
+        toonGroep[g] = zaad;
+        rij.push(g);
+      }
+    }
+  }
+  const richting = new Map();
+  for (const [f] of driehoeken.entries()) {
+    const [r, oppervlak, aantal] = richting.get(toonGroep[f]) ?? [[0, 0, 0], 0, 0];
+    richting.set(toonGroep[f], [r.map((v, k) => v + vlak[f].n[k] * vlak[f].oppervlak), oppervlak + vlak[f].oppervlak, aantal + 1]);
+  }
+  const totaal = vlak.reduce((som, v) => som + v.oppervlak, 0);
+  const plat = (f) => richting.get(toonGroep[f])[2] > 1 && richting.get(toonGroep[f])[1] > groot * totaal;
+  const toonWortel = (f) => (plat(f) ? `t${toonGroep[f]}` : `w${wortel(f)}`);
+  const tonen = new Map();
+  for (const [f, tri] of driehoeken.entries()) {
+    if (!tri.tonen) continue;
+    const [som, oppervlak, aantal] = tonen.get(toonWortel(f)) ?? [0, 0, 0];
+    tonen.set(toonWortel(f), [som + ((tri.tonen[0] + tri.tonen[1] + tri.tonen[2]) / 3) * vlak[f].oppervlak, oppervlak + vlak[f].oppervlak, aantal + 1]);
+  }
+  for (const [f, tri] of driehoeken.entries()) {
+    const [som, oppervlak, aantal] = tonen.get(toonWortel(f)) ?? [0, 0, 0];
+    if (tri.tonen && aantal > 1 && oppervlak > 0) tri.tonen = [0, 1, 2].map(() => som / oppervlak);
+    if (plat(f)) { const r = richting.get(toonGroep[f])[0], lengte = Math.hypot(...r); tri.vlakNormaal = r.map((v) => v / lengte); }
+  }
 }
 
 function ruimEilanden(bron, banden, aandeel) {
@@ -358,9 +410,15 @@ function ruimEilanden(bron, banden, aandeel) {
   }
 }
 
-function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, verloop = 0) {
+function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, verloop = 0, baked = 0, bronnormalen = false) {
   const { posities, driehoeken } = bron;
   const normalen = gladdeNormalen(posities, driehoeken, drempel);
+  const gemiddeld = new Map();
+  for (const tri of driehoeken) {
+    if (!tri.tonen) continue;
+    const [som, n] = gemiddeld.get(banden[tri.kleur]) ?? [0, 0];
+    gemiddeld.set(banden[tri.kleur], [som + tri.tonen[0] + tri.tonen[1] + tri.tonen[2], n + 3]);
+  }
 
   const uitPositie = [];
   const uitNormaal = [];
@@ -372,8 +430,13 @@ function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, v
     const band = banden[tri.kleur];
     if (!band) throw new Error(`${naam}: no band for source colour ${tri.kleur}`);
     for (const [k, hoek] of tri.hoeken.entries()) {
-      const n = normalen[f * 3 + k];
-      const uv = bandUv(band, n[1], verloop && tri.lagen ? (tri.lagen[k] - 0.5) * verloop : 0);
+      const n = tri.vlakNormaal ?? ((bronnormalen === true || bronnormalen.includes?.(band)) && tri.bronN ? tri.bronN[k] : normalen[f * 3 + k]);
+      const [som, aantal] = gemiddeld.get(band) ?? [0, 1];
+      const uv = bandUv(
+        band,
+        n[1],
+        (verloop && tri.lagen ? (tri.lagen[k] - 0.5) * verloop : 0) + (baked && tri.tonen ? (som / aantal - tri.tonen[k]) * baked : 0),
+      );
       const p = [posities[hoek * 3] * schaal, posities[hoek * 3 + 1] * schaal, posities[hoek * 3 + 2] * schaal];
       const sleutel = [...p, ...n.map((v) => v.toFixed(4)), ...uv.map((v) => v.toFixed(5))].join(',');
       let i = gezien.get(sleutel);
@@ -493,7 +556,7 @@ for (const rij of config.modellen) {
     if (!banden[kleur]) throw new Error(`${rij.naam}: no band for source colour ${kleur}`);
   }
   kiesMeerderheid(bron, banden);
-  if (rij.vlakken) egaliseerVlakken(bron, banden);
+  if (rij.vlakken) egaliseerVlakken(bron, banden, (rij.bronnormalen ?? config.bronnormalen) ? 0.005 : 0);
   if (rij.eilanden) ruimEilanden(bron, banden, rij.eilanden);
   const { json, bin } = bouwGlb(
     rij.naam,
@@ -504,6 +567,8 @@ for (const rij of config.modellen) {
     config.bron,
     bronkit.splitsPerMesh ? model.naam : model.bestand,
     rij.verloop ?? config.verloop ?? 0,
+    rij.baked ?? config.baked ?? 0,
+    rij.bronnormalen ?? config.bronnormalen ?? false,
   );
   writeGlb(join(doel, `${rij.naam}.glb`), json, bin, writeFileSync);
   console.log(`${config.kit}/${rij.naam}  ${bron.driehoeken.length} tris`);
