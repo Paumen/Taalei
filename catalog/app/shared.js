@@ -30,9 +30,11 @@ export const setKindOrder = (ids) => { rootOrder = ids.filter((id) => !id.includ
 export const rootRank = (id) => rootOrder.indexOf(id.split('-')[0]);
 
 export const SIZE_CLASSES = [
-  { id: 's', sign: 'S', short: 'Small', hint: 'small — under half a unit' },
-  { id: 'm', sign: 'M', short: 'Medium', hint: 'medium — half to one and a half units' },
-  { id: 'l', sign: 'L', short: 'Large', hint: 'large — over one and a half units' },
+  { id: 'xs', sign: 'XS', short: 'Extra small', hint: 'extra small — under 0.2 units' },
+  { id: 's', sign: 'S', short: 'Small', hint: 'small — 0.2 to 0.4 units' },
+  { id: 'm', sign: 'M', short: 'Medium', hint: 'medium — 0.4 to 0.8 units' },
+  { id: 'l', sign: 'L', short: 'Large', hint: 'large — 0.8 to 1.6 units' },
+  { id: 'xl', sign: 'XL', short: 'Extra large', hint: 'extra large — 1.6 units and over' },
 ];
 
 export const LINT_LEVELS = [
