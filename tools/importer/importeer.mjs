@@ -255,7 +255,8 @@ function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepa
       } else kleuren = [(p.materiaal.kleur ?? [255, 255, 255]).join(',')];
       const lagen = textuur && p.uvs ? volgorde.map((k) => (p.uvs[p.indices[t + k] * 2 + 1] * rijen) % 1) : null;
       const tonen = textuur && p.uvs ? volgorde.map((k) => toon(textuur, p.uvs, p.indices, t, k)) : null;
-      driehoeken.push({ hoeken, kleur: kleuren[0], kleuren, lagen, tonen });
+      const bronN = p.normalen ? volgorde.map((k) => [0, 1, 2].map((a) => p.normalen[p.indices[t + k] * 3 + a])) : null;
+      driehoeken.push({ hoeken, kleur: kleuren[0], kleuren, lagen, tonen, bronN });
     }
   }
   if (binnenstebuiten) keerBinnenstebuiten(posities, driehoeken);
@@ -271,7 +272,7 @@ function kiesMeerderheid(bron, banden) {
   }
 }
 
-function egaliseerVlakken(bron, banden, baked) {
+function egaliseerVlakken(bron, banden) {
   const { posities, driehoeken } = bron;
   const ouder = driehoeken.map((_, f) => f);
   const wortel = (f) => (ouder[f] === f ? f : (ouder[f] = wortel(ouder[f])));
@@ -313,7 +314,6 @@ function egaliseerVlakken(bron, banden, baked) {
     keuze.set(g, [...kleuren].filter(([kleur]) => banden[kleur] === band).sort((a, b) => b[1] - a[1])[0][0]);
   }
   for (const [f, tri] of driehoeken.entries()) tri.kleur = keuze.get(wortel(f));
-  if (!baked) return;
   const maat = Math.max(...[0, 1, 2].map((k) => { let lo = Infinity, hi = -Infinity; for (let i = k; i < posities.length; i += 3) { lo = Math.min(lo, posities[i]); hi = Math.max(hi, posities[i]); } return hi - lo; }));
   const perHoek = new Map();
   for (const [f, tri] of driehoeken.entries()) for (const h of tri.hoeken) perHoek.set(h, [...(perHoek.get(h) ?? []), f]);
@@ -338,7 +338,8 @@ function egaliseerVlakken(bron, banden, baked) {
     const [r, oppervlak, aantal] = richting.get(toonGroep[f]) ?? [[0, 0, 0], 0, 0];
     richting.set(toonGroep[f], [r.map((v, k) => v + vlak[f].n[k] * vlak[f].oppervlak), oppervlak + vlak[f].oppervlak, aantal + 1]);
   }
-  const plat = (f) => richting.get(toonGroep[f])[2] > 1;
+  const totaal = vlak.reduce((som, v) => som + v.oppervlak, 0);
+  const plat = (f) => richting.get(toonGroep[f])[2] > 1 && richting.get(toonGroep[f])[1] > 0.005 * totaal;
   const toonWortel = (f) => (plat(f) ? `t${toonGroep[f]}` : `w${wortel(f)}`);
   const tonen = new Map();
   for (const [f, tri] of driehoeken.entries()) {
@@ -409,7 +410,7 @@ function ruimEilanden(bron, banden, aandeel) {
   }
 }
 
-function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, verloop = 0, baked = 0) {
+function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, verloop = 0, baked = 0, bronnormalen = false) {
   const { posities, driehoeken } = bron;
   const normalen = gladdeNormalen(posities, driehoeken, drempel);
   const gemiddeld = new Map();
@@ -429,7 +430,7 @@ function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, v
     const band = banden[tri.kleur];
     if (!band) throw new Error(`${naam}: no band for source colour ${tri.kleur}`);
     for (const [k, hoek] of tri.hoeken.entries()) {
-      const n = tri.vlakNormaal ?? normalen[f * 3 + k];
+      const n = tri.vlakNormaal ?? ((bronnormalen === true || bronnormalen.includes?.(band)) && tri.bronN ? tri.bronN[k] : normalen[f * 3 + k]);
       const [som, aantal] = gemiddeld.get(band) ?? [0, 1];
       const uv = bandUv(
         band,
@@ -555,7 +556,7 @@ for (const rij of config.modellen) {
     if (!banden[kleur]) throw new Error(`${rij.naam}: no band for source colour ${kleur}`);
   }
   kiesMeerderheid(bron, banden);
-  if (rij.vlakken) egaliseerVlakken(bron, banden, rij.baked ?? config.baked ?? 0);
+  if (rij.vlakken) egaliseerVlakken(bron, banden);
   if (rij.eilanden) ruimEilanden(bron, banden, rij.eilanden);
   const { json, bin } = bouwGlb(
     rij.naam,
@@ -567,6 +568,7 @@ for (const rij of config.modellen) {
     bronkit.splitsPerMesh ? model.naam : model.bestand,
     rij.verloop ?? config.verloop ?? 0,
     rij.baked ?? config.baked ?? 0,
+    rij.bronnormalen ?? config.bronnormalen ?? false,
   );
   writeGlb(join(doel, `${rij.naam}.glb`), json, bin, writeFileSync);
   console.log(`${config.kit}/${rij.naam}  ${bron.driehoeken.length} tris`);

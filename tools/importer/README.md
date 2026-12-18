@@ -30,12 +30,12 @@ A config is a JSON object:
   `banden` and a `factor` on top of the pack's scale where the import skill's
   building grid names one. `vlakken: true` gives each flat face, a run of triangles sharing
   edges in one plane, the band covering most of its area, for textured sources
-  whose detail would otherwise split big triangles into stray colours. With
-  `baked`, each flat face of one band also takes one tone and one normal: grown
-  from its largest triangle over shared corners (decimated sources have
-  T-junctions), within 0.5% of the model's size from that plane; slivers under a
-  tenth of its area may tilt up to about 6°, so a face warped where a knob sat
-  still reads as one.
+  whose detail would otherwise split big triangles into stray colours. Each flat
+  face of one band covering over 0.5% of the surface also takes one normal (and,
+  with `baked`, one tone): grown from its largest triangle over shared corners
+  (decimated sources have T-junctions), within 0.5% of the model's size from that
+  plane; slivers under a tenth of its area may tilt up to about 6°, so a face
+  warped where a knob sat still reads as one.
   `eilanden: <share>` gives every patch of one band, triangles sharing edges,
   whose area is under that share of the model's surface the band it borders
   most, so texture noise does not leave flecks.
@@ -51,6 +51,10 @@ A config is a JSON object:
   texture's lightness at each corner, against the mean of its band, moves the
   UV within the band, on top of the shading by facing; 0 by default. A row may
   set its own.
+- `bronnormalen`: bands, such as `["sienna", "ivory"]`, whose shading follows the
+  source's own normals instead of normals rebuilt at `drempel`; for soft parts of
+  decimated sources, whose rebuilt normals show the triangles. `true` for every
+  band. A row may set its own.
 - `binnenstebuiten: false` skips turning faces that a ray test reads as inside
   out; for sources whose own normals are right and whose parts overlap, where
   the ray test flips good faces. A row may set its own.
