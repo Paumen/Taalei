@@ -272,7 +272,7 @@ function kiesMeerderheid(bron, banden) {
   }
 }
 
-function egaliseerVlakken(bron, banden) {
+function egaliseerVlakken(bron, banden, groot = 0) {
   const { posities, driehoeken } = bron;
   const ouder = driehoeken.map((_, f) => f);
   const wortel = (f) => (ouder[f] === f ? f : (ouder[f] = wortel(ouder[f])));
@@ -339,7 +339,7 @@ function egaliseerVlakken(bron, banden) {
     richting.set(toonGroep[f], [r.map((v, k) => v + vlak[f].n[k] * vlak[f].oppervlak), oppervlak + vlak[f].oppervlak, aantal + 1]);
   }
   const totaal = vlak.reduce((som, v) => som + v.oppervlak, 0);
-  const plat = (f) => richting.get(toonGroep[f])[2] > 1 && richting.get(toonGroep[f])[1] > 0.005 * totaal;
+  const plat = (f) => richting.get(toonGroep[f])[2] > 1 && richting.get(toonGroep[f])[1] > groot * totaal;
   const toonWortel = (f) => (plat(f) ? `t${toonGroep[f]}` : `w${wortel(f)}`);
   const tonen = new Map();
   for (const [f, tri] of driehoeken.entries()) {
@@ -556,7 +556,7 @@ for (const rij of config.modellen) {
     if (!banden[kleur]) throw new Error(`${rij.naam}: no band for source colour ${kleur}`);
   }
   kiesMeerderheid(bron, banden);
-  if (rij.vlakken) egaliseerVlakken(bron, banden);
+  if (rij.vlakken) egaliseerVlakken(bron, banden, (rij.bronnormalen ?? config.bronnormalen) ? 0.005 : 0);
   if (rij.eilanden) ruimEilanden(bron, banden, rij.eilanden);
   const { json, bin } = bouwGlb(
     rij.naam,
