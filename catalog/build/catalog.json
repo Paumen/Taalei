@@ -5463,19 +5463,18 @@
    "url": "https://www.patreon.com/rgsdev",
    "note": "By Raphael Gonçalves (Rgsdev); see kits/workfiles/rgs-proto/LICENSE.txt.",
    "licenseLabel": "CC0 1.0",
-   "count": 11,
+   "count": 10,
    "packs": [
     "Free 3D Modular Game Assets For Prototyping"
    ],
    "origins": {
-    "Free 3D Modular Game Assets For Prototyping": 11
+    "Free 3D Modular Game Assets For Prototyping": 10
    },
    "scales": {
-    "0.3": 11
+    "0.3": 10
    },
    "smooth": {
-    "none": 10,
-    "smooth": 1
+    "none": 10
    },
    "kitCheck": {
     "factor": 1.17,
@@ -27091,7 +27090,7 @@
    "name": "Masonry light",
    "type": "material",
    "description": "Light stone someone has laid or hewn: walls, bricks, floors, columns, stairs, paving.",
-   "count": 336,
+   "count": 335,
    "parent": "stone"
   },
   {
@@ -27099,7 +27098,7 @@
    "name": "Masonry mid",
    "type": "material",
    "description": "Mid-grey stone someone has laid or hewn: walls, bricks, floors, columns, stairs, paving.",
-   "count": 1021,
+   "count": 1020,
    "parent": "stone"
   },
   {
@@ -27258,7 +27257,7 @@
    "name": "Wood mid",
    "type": "material",
    "description": "Mid wood: barrels, kegs, buckets, crates, chests, furniture.",
-   "count": 1379,
+   "count": 1378,
    "parent": "wood"
   },
   {
@@ -28400,7 +28399,7 @@
    "name": "Set",
    "type": "kind",
    "description": "Things of two or more kinds in one model (T11). Several of one thing is not a set: it keeps that thing's kind with tag plural.",
-   "count": 104,
+   "count": 103,
    "color": "#b5651d"
   },
   {
@@ -33368,7 +33367,7 @@
    "name": "Extra large",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 1250,
+   "count": 1249,
    "derived": true
   },
   {
@@ -219852,7 +219851,7 @@
   {
    "kit": "ken-holiday",
    "name": "gingerbread-man",
-   "hash": "9a9692346b",
+   "hash": "3331fe08a8",
    "kind": "decor-seasonal-gingerbread",
    "size": "s",
    "wdh": [
@@ -219860,22 +219859,22 @@
     0.045,
     0.2
    ],
-   "tris": 210,
-   "tpu": 612,
+   "tris": 278,
+   "tpu": 810,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 11432,
-   "vtx": 274,
+   "bytes": 16256,
+   "vtx": 410,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minWall": 0.0155,
-   "thick": 0.1022,
-   "avgTri": 0.00033,
-   "anglePct": 67,
+   "minWall": 0.0072,
+   "thick": 0.1023,
+   "avgTri": 0.00025,
+   "anglePct": 65,
    "pieces": 6,
-   "vpt": 1.3,
+   "vpt": 1.47,
    "cells": [
     "2,0",
     "1,0",
@@ -219891,29 +219890,12 @@
     "special-food"
    ],
    "variant": "ken-holiday/gingerbread-man",
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0021,
-     "view": "270/50",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
-   "thickRel": 0.64,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.2% of view 270/50 over 0.2%: open 100.0%"
-    }
-   ]
+   "thickRel": 0.64
   },
   {
    "kit": "ken-holiday",
    "name": "gingerbread-woman",
-   "hash": "7982a42b03",
+   "hash": "2579580caa",
    "kind": "decor-seasonal-gingerbread",
    "size": "s",
    "wdh": [
@@ -219921,22 +219903,22 @@
     0.065,
     0.208
    ],
-   "tris": 248,
-   "tpu": 723,
+   "tris": 292,
+   "tpu": 851,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 13520,
-   "vtx": 332,
+   "bytes": 16660,
+   "vtx": 420,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minWall": 0.0071,
    "thick": 0.1122,
-   "avgTri": 0.00041,
+   "avgTri": 0.00035,
    "anglePct": 63,
    "pieces": 8,
-   "vpt": 1.34,
+   "vpt": 1.44,
    "cells": [
     "5,2",
     "2,0",
@@ -219952,24 +219934,7 @@
     "special-food"
    ],
    "variant": "ken-holiday/gingerbread-man",
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0041,
-     "view": "90/20",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
-   "thickRel": 0.7,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.4% of view 90/20 over 0.2%: open 100.0%"
-    }
-   ]
+   "thickRel": 0.7
   },
   {
    "kit": "ken-holiday",
@@ -230499,26 +230464,25 @@
   {
    "kit": "ken-pirate",
    "name": "boat-row-large",
-   "hash": "c87cb5c6a8",
+   "hash": "f3bda69098",
    "kind": "vehicle-water-boat-rowboat",
    "size": "l",
    "wdh": [
     1.512,
     1.569,
-    0.466
+    0.567
    ],
    "tris": 171,
    "tpu": 103,
    "mat": 1,
    "bands": 2,
    "calls": 2,
-   "bytes": 11468,
+   "bytes": 11488,
    "vtx": 258,
-   "grounded": true,
    "centered": true,
    "minEdge": 0.034,
    "minWall": 0.0733,
-   "thick": 0.0742,
+   "thick": 0.075,
    "avgTri": 0.02722,
    "anglePct": 79,
    "pieces": 4,
@@ -230541,31 +230505,33 @@
     "wood-dark"
    ],
    "variant": "ken-pirate/boat-row-large",
-   "thickRel": 0.75
+   "thickRel": 0.75,
+   "mark": [
+    "grounded"
+   ]
   },
   {
    "kit": "ken-pirate",
    "name": "boat-row-small",
-   "hash": "c28efc1193",
+   "hash": "7a09d7d37e",
    "kind": "vehicle-water-boat-rowboat",
    "size": "l",
    "wdh": [
     1.512,
     1.305,
-    0.466
+    0.567
    ],
    "tris": 165,
    "tpu": 119,
    "mat": 1,
    "bands": 2,
    "calls": 2,
-   "bytes": 12536,
+   "bytes": 12556,
    "vtx": 292,
-   "grounded": true,
    "centered": true,
    "minEdge": 0.034,
    "minWall": 0.0733,
-   "thick": 0.0808,
+   "thick": 0.0841,
    "avgTri": 0.02322,
    "anglePct": 78,
    "pieces": 4,
@@ -230587,7 +230553,10 @@
     "wood-mid"
    ],
    "variant": "ken-pirate/boat-row-large",
-   "thickRel": 0.81
+   "thickRel": 0.85,
+   "mark": [
+    "grounded"
+   ]
   },
   {
    "kit": "ken-pirate",
@@ -366980,7 +366949,7 @@
   {
    "kit": "quat-interior",
    "name": "oven",
-   "hash": "e176b44765",
+   "hash": "7309f630b7",
    "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
@@ -366988,22 +366957,22 @@
     0.437,
     0.371
    ],
-   "tris": 580,
-   "tpu": 1691,
+   "tris": 572,
+   "tpu": 1668,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 45188,
-   "vtx": 1212,
+   "bytes": 44688,
+   "vtx": 1196,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minTube": 0.0376,
    "minWall": 0.0272,
    "thick": 0.2391,
-   "avgTri": 0.00239,
+   "avgTri": 0.00242,
    "anglePct": 72,
-   "pieces": 17,
+   "pieces": 16,
    "vpt": 2.09,
    "cells": [
     "13,3",
@@ -378064,7 +378033,7 @@
    "kit": "quat-ocean",
    "collection": "quat-sea",
    "name": "lobster",
-   "hash": "674477f2e7",
+   "hash": "b758d4fd92",
    "kind": "biota-fauna",
    "size": "s",
    "wdh": [
@@ -378072,21 +378041,21 @@
     0.389,
     0.133
    ],
-   "tris": 1318,
-   "tpu": 3843,
+   "tris": 1314,
+   "tpu": 3831,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 105532,
-   "vtx": 3007,
+   "bytes": 105184,
+   "vtx": 2995,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minWall": 0.013,
-   "thick": 0.167,
+   "thick": 0.1674,
    "avgTri": 0.00009,
    "anglePct": 12,
-   "pieces": 15,
+   "pieces": 11,
    "vpt": 2.28,
    "cells": [
     "8,0"
@@ -378097,24 +378066,7 @@
    "tags": [
     "qua"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0021,
-     "view": "45/20",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
-   "thickRel": 1.31,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.2% of view 45/20 over 0.2%: open 100.0%"
-    }
-   ]
+   "thickRel": 1.31
   },
   {
    "kit": "quat-ocean",
@@ -400713,7 +400665,7 @@
   {
    "kit": "quat-space",
    "name": "rover-round",
-   "hash": "00fbe84467",
+   "hash": "a894a1ad1c",
    "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
@@ -400721,23 +400673,23 @@
     0.812,
     1.137
    ],
-   "tris": 4522,
-   "tpu": 3848,
+   "tris": 4270,
+   "tpu": 3633,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 164456,
-   "vtx": 4243,
+   "bytes": 154040,
+   "vtx": 3963,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minTube": 0.0261,
-   "minWall": 0.0063,
-   "thick": 0.1512,
-   "avgTri": 0.00085,
+   "minWall": 0.0062,
+   "thick": 0.1529,
+   "avgTri": 0.00087,
    "anglePct": 12,
-   "pieces": 26,
-   "vpt": 0.94,
+   "pieces": 19,
+   "vpt": 0.93,
    "cells": [
     "13,3",
     "5,2",
@@ -400760,12 +400712,12 @@
     "space",
     "tba"
    ],
-   "thickRel": 1.05
+   "thickRel": 1.06
   },
   {
    "kit": "quat-space",
    "name": "rover",
-   "hash": "a96617fb10",
+   "hash": "0d2ece3abd",
    "kind": "vehicle-air-space",
    "size": "l",
    "wdh": [
@@ -400773,22 +400725,22 @@
     1.135,
     1.074
    ],
-   "tris": 4432,
-   "tpu": 3607,
+   "tris": 4252,
+   "tpu": 3460,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 171720,
-   "vtx": 4488,
+   "bytes": 164300,
+   "vtx": 4288,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
    "minTube": 0.0262,
-   "minWall": 0.0064,
-   "thick": 0.1363,
-   "avgTri": 0.00122,
-   "anglePct": 64,
-   "pieces": 31,
+   "minWall": 0.006,
+   "thick": 0.1367,
+   "avgTri": 0.00125,
+   "anglePct": 65,
+   "pieces": 26,
    "vpt": 1.01,
    "cells": [
     "13,3",
@@ -400816,7 +400768,7 @@
     "tba"
    ],
    "variant": "quat-space/rover",
-   "thickRel": 0.94
+   "thickRel": 0.95
   },
   {
    "kit": "quat-space",
@@ -407386,7 +407338,7 @@
   {
    "kit": "quat-textured",
    "name": "2-story-sidehouse",
-   "hash": "72d925a367",
+   "hash": "4ac9136b25",
    "kind": "building-residential-house",
    "size": "xl",
    "wdh": [
@@ -407394,13 +407346,13 @@
     2.026,
     2.206
    ],
-   "tris": 3367,
+   "tris": 3363,
    "tpu": 271,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 214244,
-   "vtx": 6014,
+   "bytes": 213256,
+   "vtx": 5982,
    "grounded": true,
    "centered": true,
    "minEdge": 0.008,
@@ -407409,8 +407361,8 @@
    "thick": 0.2103,
    "avgTri": 0.01638,
    "anglePct": 98,
-   "pieces": 248,
-   "vpt": 1.79,
+   "pieces": 247,
+   "vpt": 1.78,
    "cells": [
     "1,0",
     "12,3",
@@ -430526,67 +430478,6 @@
     "wood-mid"
    ],
    "thickRel": 0.93
-  },
-  {
-   "kit": "rgs-proto",
-   "name": "courtyard",
-   "hash": "6f73fbfd96",
-   "kind": "set",
-   "size": "xl",
-   "wdh": [
-    8.4,
-    6,
-    4.804
-   ],
-   "tris": 4879,
-   "tpu": 20,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 274496,
-   "vtx": 7614,
-   "grounded": true,
-   "centered": true,
-   "minEdge": 0.004,
-   "minTube": 0.06,
-   "minWall": 0.0599,
-   "thick": 0.1196,
-   "avgTri": 0.07272,
-   "anglePct": 96,
-   "pieces": 72,
-   "vpt": 1.56,
-   "cells": [
-    "14,3",
-    "1,0",
-    "5,2"
-   ],
-   "colors": [
-    "#88735f",
-    "#9e6d44",
-    "#dbd0b5"
-   ],
-   "tags": [
-    "stone-masonry-light",
-    "stone-masonry-mid",
-    "wood-mid"
-   ],
-   "backface": [
-    {
-     "side": "below",
-     "share": 0.0433,
-     "view": "0/-89.9",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
-   "lint": [
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "4.3% of view 0/-89.9 over 0.5%: open 100.0%"
-    }
-   ]
   },
   {
    "kit": "rgs-proto",
@@ -467175,7 +467066,7 @@
   {
    "kit": "valley",
    "name": "camel-saddled",
-   "hash": "70b9562299",
+   "hash": "431eb7be19",
    "kind": "biota-fauna-mammal",
    "size": "l",
    "wdh": [
@@ -467183,13 +467074,13 @@
     0.873,
     0.88
    ],
-   "tris": 6785,
-   "tpu": 15735,
+   "tris": 6759,
+   "tpu": 15675,
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 374416,
-   "vtx": 9106,
+   "bytes": 332828,
+   "vtx": 9084,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
@@ -467198,7 +467089,7 @@
    "thick": 0.1003,
    "avgTri": 0.00028,
    "anglePct": 4,
-   "pieces": 54,
+   "pieces": 53,
    "vpt": 1.34,
    "cells": [
     "3,0",
@@ -467227,8 +467118,8 @@
    "backface": [
     {
      "side": "above",
-     "share": 0.006,
-     "view": "135/20",
+     "share": 0.0036,
+     "view": "0/20",
      "causes": {
       "open": 1,
       "doubled": 0
@@ -467249,12 +467140,12 @@
     {
      "level": "error",
      "check": "tpu",
-     "text": "tpu 15735 over max 10000 (biota-fauna)"
+     "text": "tpu 15675 over max 10000 (biota-fauna)"
     },
     {
-     "level": "error",
+     "level": "warning",
      "check": "backface",
-     "text": "0.6% of view 135/20 over 0.5%: open 100.0%"
+     "text": "0.4% of view 0/20 over 0.2%: open 100.0%"
     },
     {
      "level": "warning",
