@@ -266,4 +266,5 @@ export const BRONKITS = [
   { map: 'Zombies_Polyy', naam: '3D Zombies Pack (Polyy)', kit: null, formaat: 'glb' },
   { map: 'Mythical_Creatures_Stuffin3D', naam: 'Mythical Creatures (Stuffin3D)', kit: 'mythical', formaat: 'glb' },
   { map: 'Mint_gg_Keeps', naam: 'Mint.gg Keeps', kit: 'mint', formaat: 'glb' },
+  { map: 'Cozy_Music_Kit_grab3d', naam: 'Cozy Music Kit (grab3d)', kit: 'cozy-music', formaat: 'glb' },
 ];
