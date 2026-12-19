@@ -413,9 +413,14 @@ const dirKey = (dir) =>
     .join('\n');
 
 const TOOLS_DIR = join(CATALOG_DIR, 'tools');
+const gebruikteTools = (naam, gezien = new Set()) => {
+  if (gezien.has(naam)) return gezien;
+  gezien.add(naam);
+  for (const [, dep] of readFileSync(join(TOOLS_DIR, naam), 'utf8').matchAll(/from '\.\/([^']+\.mjs)'/g)) gebruikteTools(dep, gezien);
+  return gezien;
+};
 const toolKey = sha(
-  readdirSync(TOOLS_DIR)
-    .filter((naam) => naam.endsWith('.mjs'))
+  [...gebruikteTools(basename(fileURLToPath(import.meta.url)))]
     .sort()
     .map((naam) => `${naam}:${sha(readFileSync(join(TOOLS_DIR, naam)))}`)
     .concat(`kinds:${sha(readFileSync(join(ROOT, 'lint', 'kinds.json')))}`)
