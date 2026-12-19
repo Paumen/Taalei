@@ -34,3 +34,5 @@
   why: numbers can't show how colour looks · invariant
 - **C19** Ask before restoring files or undoing commits from before this session (not kits/workfiles/*.glb); one ask covers its history read.\
   why: retrying model edits needs restores often · invariant · test: .claude/hooks/no-git-history.sh
+- **C20** No tool may pick which visible triangles of a model to merge or remove (e.g. meshoptimizer, decimate).\
+  why: auto slimming damages model looks · invariant

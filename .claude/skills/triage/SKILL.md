@@ -45,6 +45,3 @@ better makes a blanket a dull hard block.
   curve kept. Kept.
 - bookcase-full: 39 books (60 each) are copies. Fewer books, not smoother
   books.
-
-Automatic simplification or decimation: only after showing that the other
-fixes don't work on that part, and asking the PO.
