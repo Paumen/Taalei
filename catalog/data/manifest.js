@@ -1254,5 +1254,11 @@ window.KENNEY_KITS = [
   "url": null,
   "licenseLabel": "CC0",
   "note": "Mint.gg Keeps, textured models recoloured onto the colormap."
+ },
+ {
+  "slug": "cozy-music",
+  "url": "https://grab3d.com",
+  "licenseLabel": "CC0",
+  "note": "Cozy Music Kit by grab3d, textured models recoloured onto the colormap."
  }
 ]

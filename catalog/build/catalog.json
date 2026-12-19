@@ -646,6 +646,26 @@
    }
   },
   {
+   "slug": "cozy-music",
+   "name": "cozy-music",
+   "url": "https://grab3d.com",
+   "note": "Cozy Music Kit by grab3d, textured models recoloured onto the colormap.",
+   "licenseLabel": "CC0",
+   "count": 1,
+   "packs": [
+    "Cozy Music Kit (grab3d)"
+   ],
+   "origins": {
+    "Cozy Music Kit (grab3d)": 1
+   },
+   "scales": {
+    "0.763": 1
+   },
+   "smooth": {
+    "smooth": 1
+   }
+  },
+  {
    "slug": "dragon",
    "name": "dragon",
    "url": "https://www.blendswap.com/blend/93930",
@@ -27151,7 +27171,7 @@
    "name": "Steel",
    "type": "material",
    "description": "Steel: blades, armour, tableware, tools, and painted or bare metal no other subtype fits.",
-   "count": 2216,
+   "count": 2217,
    "parent": "metal"
   },
   {
@@ -27342,7 +27362,7 @@
    "name": "Wood light",
    "type": "material",
    "description": "Light wood: planks, boards, signs, staves, cut log faces, plank floors.",
-   "count": 850,
+   "count": 851,
    "parent": "wood"
   },
   {
@@ -27350,7 +27370,7 @@
    "name": "Wood mid",
    "type": "material",
    "description": "Mid wood: barrels, kegs, buckets, crates, chests, furniture.",
-   "count": 1396,
+   "count": 1397,
    "parent": "wood"
   },
   {
@@ -27358,7 +27378,7 @@
    "name": "Wood dark",
    "type": "material",
    "description": "Dark wood: posts, beams, pillars, frames, masts, shafts and hafts.",
-   "count": 1779,
+   "count": 1780,
    "parent": "wood"
   },
   {
@@ -27525,7 +27545,7 @@
    "name": "Hair",
    "type": "material",
    "description": "Hair and fur.",
-   "count": 59,
+   "count": 60,
    "parent": "animal"
   },
   {
@@ -29342,7 +29362,7 @@
    "name": "Device",
    "type": "kind",
    "description": "Machine, appliance or instrument a person runs, plays or reads. Power means mains, battery, engine, piped gas or coins. Every kind below starts its rule with Power: always, some or never. A direct child that is 90% or more powered is kept at 100%. Not: hand tools, plumbing, public plant.",
-   "count": 449
+   "count": 450
   },
   {
    "id": "device-householdappliance",
@@ -29594,7 +29614,7 @@
    "name": "Instrument",
    "type": "kind",
    "description": "Power: some. Measures, shows far or close, or makes music.",
-   "count": 98
+   "count": 99
   },
   {
    "id": "device-instrument-measuring",
@@ -29664,7 +29684,7 @@
    "name": "Musical instrument",
    "type": "kind",
    "description": "Power: never. Played to make music. Not: stands, cases, picks.",
-   "count": 35
+   "count": 36
   },
   {
    "id": "device-instrument-musical-bell",
@@ -29678,7 +29698,7 @@
    "name": "String instrument",
    "type": "kind",
    "description": "Power: some. lute, guitar, mandolin",
-   "count": 8
+   "count": 9
   },
   {
    "id": "device-instrument-musical-drum",
@@ -33444,7 +33464,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2692,
+   "count": 2693,
    "derived": true
   },
   {
@@ -57374,6 +57394,90 @@
     "wood-mid"
    ],
    "thickRel": 1.45
+  },
+  {
+   "kit": "cozy-music",
+   "name": "violin",
+   "hash": "5418f3e316",
+   "kind": "device-instrument-musical-string",
+   "size": "m",
+   "wdh": [
+    0.572,
+    0.22,
+    0.079
+   ],
+   "tris": 11852,
+   "tpu": 34554,
+   "mat": 1,
+   "bands": 5,
+   "calls": 1,
+   "bytes": 412216,
+   "vtx": 10613,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minTube": 0.0008,
+   "minWall": 0.0006,
+   "thick": 0.137,
+   "avgTri": 0.00001,
+   "anglePct": 7,
+   "pieces": 52,
+   "vpt": 0.9,
+   "cells": [
+    "1,0",
+    "2,0",
+    "0,0",
+    "15,3",
+    "5,2"
+   ],
+   "colors": [
+    "#713e14",
+    "#7a8491",
+    "#9e6d44",
+    "#ca9f6e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "hair",
+    "metal-steel",
+    "wood-dark",
+    "wood-light",
+    "wood-mid"
+   ],
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0092,
+     "view": "315/20",
+     "causes": {
+      "inverted": 0.49,
+      "inside-out": 0.51
+     }
+    }
+   ],
+   "thickRel": 1,
+   "lint": [
+    {
+     "level": "error",
+     "check": "tpu",
+     "text": "tpu 34554 over max 5000 (device-instrument-musical)"
+    },
+    {
+     "level": "error",
+     "check": "backface",
+     "text": "0.9% of view 315/20 over 0.5%: inside-out 51.0%, inverted 49.0%"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minTube 0.0008 wants min 0.005"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minWall 0.0006 wants min 0.005"
+    }
+   ]
   },
   {
    "kit": "dragon",
@@ -169118,7 +169222,7 @@
      }
     }
    ],
-   "thickRel": 0.7,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "error",
@@ -169186,7 +169290,7 @@
      }
     }
    ],
-   "thickRel": 0.7,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "error",
@@ -169240,7 +169344,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.53,
+   "thickRel": 1.51,
    "lint": [
     {
      "level": "warning",
@@ -284076,7 +284180,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.44
   },
   {
    "kit": "lpa-weapons",
@@ -291836,7 +291940,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.17
   },
   {
    "kit": "m3-base",
@@ -301012,7 +301116,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 5.16
+   "thickRel": 5.07
   },
   {
    "kit": "m3-base",
@@ -301297,7 +301401,7 @@
      }
     }
    ],
-   "thickRel": 0.93,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -305498,7 +305602,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.57
   },
   {
    "kit": "m3-base",
@@ -306799,7 +306903,7 @@
      }
     }
    ],
-   "thickRel": 0.67,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "warning",
@@ -316607,7 +316711,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "m3-base",
@@ -317208,12 +317312,12 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.48,
+   "thickRel": 0.47,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
+     "text": "I01 thickRel 0.47 wants min 0.5"
     },
     {
      "level": "warning",
@@ -335487,7 +335591,7 @@
     "skin",
     "wood-dark"
    ],
-   "thickRel": 1.48,
+   "thickRel": 1.49,
    "lint": [
     {
      "level": "warning",
@@ -344998,7 +345102,7 @@
     "pm",
     "wood-dark"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.67
   },
   {
    "kit": "pm-store",
@@ -350888,7 +350992,7 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.91
   },
   {
    "kit": "quat-apocalypse",
@@ -384621,7 +384725,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.53
+   "thickRel": 1.66
   },
   {
    "kit": "quat-pirate",
@@ -479082,7 +479186,7 @@
      }
     }
    ],
-   "thickRel": 1,
+   "thickRel": 1.01,
    "lint": [
     {
      "level": "warning",
@@ -480284,7 +480388,7 @@
     "wood-dark"
    ],
    "variant": "wizp-asia/drum",
-   "thickRel": 1.54
+   "thickRel": 1.55
   },
   {
    "kit": "wizp-asia",
