@@ -2,11 +2,11 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { parseGlb, readGlb, writeGlb, readAccessor, multiplyMatrix, worldMatrices } from '../../catalog/tools/glb.mjs';
 
-const HELP = `add-anim.mjs: give a one-mesh workfile the skeleton and clips of its source model.
-  node tools/import/add-anim.mjs <workfile.glb> <source.glb|gltf> [--out <out.glb>] [--check]
+const HELP = `add-anim.mjs: give a one-mesh workfile the skeleton (or animated nodes) and clips of its source model.
+  node tools/import/add-anim.mjs <workfile.glb> <source.glb|gltf> [--out <out.glb>] [--check] [--force]
 Each workfile vertex takes the bone weights of the nearest source surface in rest pose.
 The workfile keeps its mesh; the skeleton and clips are scaled and moved to it.
---check prints the fit and writes nothing.`;
+--check prints the fit and writes nothing. --force writes even when the fit is loose.`;
 
 const args = process.argv.slice(2);
 const flag = (name) => { const i = args.indexOf(name); return i < 0 ? null : args[i + 1]; };
@@ -75,8 +75,10 @@ const sj = src.json;
 const sWorld = worldMatrices(sj);
 const parent = new Array(sj.nodes.length).fill(-1);
 sj.nodes.forEach((n, i) => (n.children ?? []).forEach((c) => (parent[c] = i)));
-const jointSet = new Set((sj.skins ?? []).flatMap((s) => s.joints));
-if (!jointSet.size) throw new Error(`${srcPath}: no skin`);
+const jointSet = new Set(sj.skins?.length
+  ? sj.skins.flatMap((s) => s.joints)
+  : sj.nodes.flatMap((n, i) => (n.mesh !== undefined || (sj.animations ?? []).some((a) => a.channels.some((c) => c.target.node === i)) ? [i] : [])));
+if (!jointSet.size) throw new Error(`${srcPath}: no skin or animated nodes`);
 const jointAncestor = (i) => { for (let p = parent[i]; p >= 0; p = parent[p]) if (jointSet.has(p)) return p; return -1; };
 
 const tri = [];
@@ -207,7 +209,7 @@ const extent = Math.max(...size(bw));
 const report = { verts: nv, props: props.size, scale: +s.toFixed(4), boxRatio: ratios.map((r) => +r.toFixed(4)), medianOff: +pct(0.5).toFixed(5), p99Off: +pct(0.99).toFixed(5), maxOff: +pct(1).toFixed(5), extent: +extent.toFixed(3), bindSpread: +bindSpread.toFixed(5) };
 console.log(JSON.stringify(report));
 if (check) process.exit(0);
-if (report.medianOff > extent * 0.005 || report.p99Off > extent * 0.06) throw new Error(`${workPath}: workfile does not fit its source (p99 off ${report.p99Off})`);
+if (!args.includes('--force') && (report.medianOff > extent * 0.005 || report.p99Off > extent * 0.06)) throw new Error(`${workPath}: workfile does not fit its source (p99 off ${report.p99Off})`);
 
 const copied = new Set();
 for (const j of jointSet) for (let p = j; p >= 0 && !copied.has(p); p = parent[p]) copied.add(p);
@@ -272,13 +274,36 @@ const jointSlot = new Map(slots.map((j, k) => [j, k]));
 const ibm = new Float32Array(ibmList.length * 16);
 ibmList.forEach((m, k) => ibm.set(m, k * 16));
 
+const blend = (v) => {
+  const m = new Map();
+  hits[v].ids.forEach((id, c) => { for (const [j, w] of vtxW[id]) m.set(j, (m.get(j) ?? 0) + w * hits[v].bc[c]); });
+  return [...m].filter(([j, w]) => (jointSlot.has(j) || String(j).startsWith('prop:')) && w > 1e-4).sort((a, b) => b[1] - a[1]).slice(0, 4);
+};
+let shellPart = null;
+if (!sj.skins?.length) {
+  const root = Int32Array.from({ length: nv }, (_, i) => i);
+  const find = (i) => { while (root[i] !== i) i = root[i] = root[root[i]]; return i; };
+  const union = (a, b) => { const x = find(a), y = find(b); if (x !== y) root[Math.max(x, y)] = Math.min(x, y); };
+  const I = prim.indices === undefined ? Array.from({ length: nv }, (_, i) => i) : readAccessor(work, prim.indices).data;
+  for (let k = 0; k < I.length; k += 3) { union(I[k], I[k + 1]); union(I[k + 1], I[k + 2]); }
+  const at = new Map();
+  for (let v = 0; v < nv; v++) { const key = `${WP[v * 3]},${WP[v * 3 + 1]},${WP[v * 3 + 2]}`; if (at.has(key)) union(v, at.get(key)); else at.set(key, v); }
+  const votes = new Map();
+  for (let v = 0; v < nv; v++) {
+    const part = blend(v)[0]?.[0];
+    if (part === undefined) continue;
+    const r = find(v);
+    if (!votes.has(r)) votes.set(r, new Map());
+    votes.get(r).set(part, (votes.get(r).get(part) ?? 0) + 1);
+  }
+  const winner = new Map([...votes].map(([r, m]) => [r, [...m].sort((a, b) => b[1] - a[1])[0][0]]));
+  shellPart = Array.from({ length: nv }, (_, v) => winner.get(find(v)));
+}
+
 const J = new Uint16Array(nv * 4);
 const Wt = new Float32Array(nv * 4);
 for (let v = 0; v < nv; v++) {
-  const h = hits[v];
-  const m = new Map();
-  h.ids.forEach((id, c) => { for (const [j, w] of vtxW[id]) m.set(j, (m.get(j) ?? 0) + w * h.bc[c]); });
-  let top = [...m].filter(([j, w]) => (jointSlot.has(j) || String(j).startsWith('prop:')) && w > 1e-4).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  let top = shellPart?.[v] !== undefined ? [[shellPart[v], 1]] : blend(v);
   if (!top.length) {
     const p = toSrc(v);
     let best = -1, bd = Infinity;

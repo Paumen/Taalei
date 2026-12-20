@@ -33652,7 +33652,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 209,
+   "count": 237,
    "derived": true
   }
  ],
@@ -198886,7 +198886,7 @@
   {
    "kit": "ken-factory",
    "name": "button-floor-round-small",
-   "hash": "bf1d445c14",
+   "hash": "7d1700532f",
    "kind": "resource-material-part-electrical-switch",
    "size": "xs",
    "wdh": [
@@ -198899,7 +198899,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 4372,
+   "bytes": 8608,
    "vtx": 96,
    "grounded": true,
    "centered": true,
@@ -198919,11 +198919,17 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "variant": "ken-factory/button-floor-round-small",
    "thickRel": 0.96
@@ -198931,7 +198937,7 @@
   {
    "kit": "ken-factory",
    "name": "button-floor-round",
-   "hash": "1ed5ca0543",
+   "hash": "13a9c7fb52",
    "kind": "resource-material-part-electrical-switch",
    "size": "s",
    "wdh": [
@@ -198944,7 +198950,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 4344,
+   "bytes": 8596,
    "vtx": 96,
    "grounded": true,
    "centered": true,
@@ -198964,11 +198970,17 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "variant": "ken-factory/button-floor-round-small",
    "thickRel": 1.07
@@ -200808,7 +200820,7 @@
   {
    "kit": "ken-factory",
    "name": "door",
-   "hash": "395f5a42a9",
+   "hash": "f42143ac9e",
    "kind": "buildpart-fixed-door-single",
    "size": "l",
    "wdh": [
@@ -200821,7 +200833,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 6936,
+   "bytes": 16068,
    "vtx": 184,
    "grounded": true,
    "centered": true,
@@ -200844,11 +200856,17 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "ken",
     "metal-steel",
     "modern",
     "plastic"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.18,
    "lint": [
@@ -201071,7 +201089,7 @@
   {
    "kit": "ken-factory",
    "name": "lever-double",
-   "hash": "7454d181dd",
+   "hash": "cb5ce42a0c",
    "kind": "resource-material-part-lever",
    "size": "s",
    "wdh": [
@@ -201084,7 +201102,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 5660,
+   "bytes": 11072,
    "vtx": 144,
    "grounded": true,
    "centered": true,
@@ -201104,18 +201122,24 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
    ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
+   ],
    "thickRel": 0.9
   },
   {
    "kit": "ken-factory",
    "name": "lever-single",
-   "hash": "7be3997708",
+   "hash": "eec8cbafc4",
    "kind": "resource-material-part-lever",
    "size": "s",
    "wdh": [
@@ -201128,7 +201152,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 4876,
+   "bytes": 11936,
    "vtx": 116,
    "grounded": true,
    "centered": true,
@@ -201148,11 +201172,17 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "thickRel": 0.87
   },
@@ -202269,7 +202299,7 @@
   {
    "kit": "ken-factory",
    "name": "piston-round",
-   "hash": "d8484baf06",
+   "hash": "688a077e96",
    "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
@@ -202282,7 +202312,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 7736,
+   "bytes": 16864,
    "vtx": 192,
    "grounded": true,
    "centered": true,
@@ -202302,8 +202332,14 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "variant": "ken-factory/piston-round",
    "thickRel": 1.82
@@ -202311,7 +202347,7 @@
   {
    "kit": "ken-factory",
    "name": "piston-square",
-   "hash": "dcbe7ba08f",
+   "hash": "d87a181965",
    "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
@@ -202324,7 +202360,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 6012,
+   "bytes": 13732,
    "vtx": 144,
    "grounded": true,
    "centered": true,
@@ -202344,8 +202380,14 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "variant": "ken-factory/piston-round",
    "thickRel": 1.79
@@ -202353,7 +202395,7 @@
   {
    "kit": "ken-factory",
    "name": "piston-thin-round",
-   "hash": "a6e40877c4",
+   "hash": "2a79fe15b6",
    "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
@@ -202366,7 +202408,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 7752,
+   "bytes": 16876,
    "vtx": 192,
    "grounded": true,
    "centered": true,
@@ -202387,8 +202429,14 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "variant": "ken-factory/piston-round",
    "thickRel": 2.3
@@ -202396,7 +202444,7 @@
   {
    "kit": "ken-factory",
    "name": "piston-thin-square",
-   "hash": "4e4c411a64",
+   "hash": "926eb1cd3f",
    "kind": "device-workmachine-line",
    "size": "m",
    "wdh": [
@@ -202409,7 +202457,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 6024,
+   "bytes": 13740,
    "vtx": 144,
    "grounded": true,
    "centered": true,
@@ -202429,8 +202477,14 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "variant": "ken-factory/piston-round",
    "thickRel": 2.4
@@ -218926,7 +218980,7 @@
   {
    "kit": "ken-holiday",
    "name": "cabin-door",
-   "hash": "6034793f33",
+   "hash": "bdfb3146b6",
    "kind": "buildpart-wall-unit-doorway",
    "size": "l",
    "wdh": [
@@ -218934,23 +218988,23 @@
     0.199,
     0.992
    ],
-   "tris": 331,
-   "tpu": 681,
+   "tris": 343,
+   "tpu": 706,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 14212,
-   "vtx": 436,
+   "bytes": 27444,
+   "vtx": 448,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.014,
+   "minEdge": 0.001,
    "minTube": 0.0261,
    "minWall": 0.0261,
    "thick": 0.0741,
-   "avgTri": 0.01152,
+   "avgTri": 0.01113,
    "anglePct": 75,
-   "pieces": 6,
-   "vpt": 1.32,
+   "pieces": 8,
+   "vpt": 1.31,
    "cells": [
     "0,0",
     "1,0",
@@ -218962,11 +219016,17 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "grid-1x1",
     "ken",
     "wood-dark",
     "wood-light",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "ken-holiday/cabin-door",
    "thickRel": 0.79
@@ -219059,7 +219119,7 @@
   {
    "kit": "ken-holiday",
    "name": "cabin-overhang-door",
-   "hash": "743dc1839e",
+   "hash": "53f94970ad",
    "kind": "buildpart-wall-unit-doorway",
    "size": "l",
    "wdh": [
@@ -219067,22 +219127,22 @@
     0.297,
     0.992
    ],
-   "tris": 588,
-   "tpu": 1210,
+   "tris": 600,
+   "tpu": 1234,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 26616,
-   "vtx": 887,
+   "bytes": 50676,
+   "vtx": 899,
    "grounded": true,
-   "minEdge": 0.013,
+   "minEdge": 0.001,
    "minTube": 0.0261,
    "minWall": 0.0067,
    "thick": 0.0747,
-   "avgTri": 0.01003,
-   "anglePct": 55,
-   "pieces": 7,
-   "vpt": 1.51,
+   "avgTri": 0.00983,
+   "anglePct": 56,
+   "pieces": 9,
+   "vpt": 1.5,
    "cells": [
     "0,0",
     "1,0",
@@ -219094,11 +219154,17 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "grid-1x1",
     "ken",
     "wood-dark",
     "wood-light",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "ken-holiday/cabin-door",
    "thickRel": 0.79,
@@ -234413,7 +234479,7 @@
    "kit": "ken-platformer",
    "collection": "ken-mini",
    "name": "lever",
-   "hash": "efd4de3aaa",
+   "hash": "f77f396eeb",
    "kind": "resource-material-part-lever",
    "size": "m",
    "wdh": [
@@ -234426,7 +234492,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 2,
-   "bytes": 12204,
+   "bytes": 10960,
    "vtx": 160,
    "grounded": true,
    "centered": true,
@@ -350513,7 +350579,7 @@
   {
    "kit": "quat-apocalypse",
    "name": "dog-pug",
-   "hash": "40d20b8aef",
+   "hash": "e9f6a12f3c",
    "kind": "biota-fauna-mammal",
    "size": "m",
    "wdh": [
@@ -350526,7 +350592,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 92156,
+   "bytes": 422412,
    "vtx": 3111,
    "grounded": true,
    "centered": true,
@@ -350552,6 +350618,7 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "leather",
@@ -350560,12 +350627,25 @@
     "skin",
     "textile-cloth-dark"
    ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Eating",
+    "Idle",
+    "Idle_2",
+    "Idle_2_HeadLow",
+    "Idle_HitReact_Left",
+    "Idle_HitReact_Right",
+    "Run",
+    "Run_Jump",
+    "Walk"
+   ],
    "thickRel": 1.12
   },
   {
    "kit": "quat-apocalypse",
    "name": "dog-shepherd",
-   "hash": "ca1efca1da",
+   "hash": "fbdf2b84e3",
    "kind": "biota-fauna-mammal",
    "size": "m",
    "wdh": [
@@ -350578,7 +350658,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 95548,
+   "bytes": 511888,
    "vtx": 3228,
    "grounded": true,
    "centered": true,
@@ -350602,6 +350682,7 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "hair",
     "hero",
     "leather",
@@ -350609,25 +350690,20 @@
     "skin",
     "textile-cloth-dark"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0031,
-     "view": "180/20",
-     "causes": {
-      "open": 0.85,
-      "inverted": 0.15
-     }
-    }
+   "anim": [
+    "Attack",
+    "Death",
+    "Eating",
+    "Idle",
+    "Idle_2",
+    "Idle_2_HeadLow",
+    "Run",
+    "Run_Jump",
+    "Walk",
+    "HitReact_Right",
+    "HitReact_Left"
    ],
-   "thickRel": 0.99,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.3% of view 180/20 over 0.2%: open 85.0%, inverted 15.0%"
-    }
-   ]
+   "thickRel": 0.99
   },
   {
    "kit": "quat-apocalypse",
@@ -360644,7 +360720,7 @@
    "kit": "quat-fish",
    "collection": "quat-sea",
    "name": "dolphin",
-   "hash": "6a2a472673",
+   "hash": "7f5f90aa38",
    "kind": "biota-fauna-mammal",
    "size": "l",
    "wdh": [
@@ -360657,7 +360733,7 @@
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 33572,
+   "bytes": 33536,
    "vtx": 392,
    "centered": true,
    "minEdge": 0.006,
@@ -360980,7 +361056,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "anglerfish",
-   "hash": "8980c34273",
+   "hash": "033dbccab2",
    "kind": "biota-fauna-fish",
    "size": "s",
    "wdh": [
@@ -360993,7 +361069,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 57996,
+   "bytes": 141920,
    "vtx": 2038,
    "grounded": true,
    "centered": true,
@@ -361019,7 +361095,16 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 1.11
   },
@@ -361027,7 +361112,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "blue-tang",
-   "hash": "fd6880a250",
+   "hash": "8ac4143c25",
    "kind": "biota-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -361040,7 +361125,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 24112,
+   "bytes": 74188,
    "vtx": 765,
    "grounded": true,
    "centered": true,
@@ -361062,7 +361147,16 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 1.3
   },
@@ -361070,7 +361164,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "clownfish-basalt",
-   "hash": "39ddccfc9b",
+   "hash": "ea0a6c1827",
    "kind": "biota-fauna-fish-reef",
    "size": "xs",
    "wdh": [
@@ -361083,7 +361177,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 29268,
+   "bytes": 78556,
    "vtx": 940,
    "grounded": true,
    "centered": true,
@@ -361103,7 +361197,16 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "variant": "quat-fishing/clownfish",
    "thickRel": 0.97
@@ -361112,7 +361215,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "clownfish",
-   "hash": "9b8dde262f",
+   "hash": "a87a8d2bcc",
    "kind": "biota-fauna-fish-reef",
    "size": "xs",
    "wdh": [
@@ -361125,7 +361228,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 33024,
+   "bytes": 89264,
    "vtx": 1082,
    "grounded": true,
    "centered": true,
@@ -361147,7 +361250,16 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "variant": "quat-fishing/clownfish",
    "thickRel": 0.96
@@ -361156,7 +361268,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "coral-grouper",
-   "hash": "45f14dcd00",
+   "hash": "abdf4b6ac2",
    "kind": "biota-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -361169,7 +361281,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 87040,
+   "bytes": 177084,
    "vtx": 3054,
    "grounded": true,
    "centered": true,
@@ -361191,7 +361303,16 @@
     "#c8714b"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 1.39
   },
@@ -361575,7 +361696,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "flatfish",
-   "hash": "9cf36b9c32",
+   "hash": "fde1b62ed7",
    "kind": "biota-fauna-fish",
    "size": "s",
    "wdh": [
@@ -361588,7 +361709,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 58608,
+   "bytes": 147836,
    "vtx": 2069,
    "grounded": true,
    "centered": true,
@@ -361612,7 +361733,16 @@
     "#88735f"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 0.7
   },
@@ -361620,7 +361750,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "lionfish-basalt",
-   "hash": "38a9683226",
+   "hash": "f1c67bc06e",
    "kind": "biota-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -361633,7 +361763,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 90616,
+   "bytes": 182660,
    "vtx": 3136,
    "grounded": true,
    "centered": true,
@@ -361654,7 +361784,16 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "variant": "quat-fishing/lionfish",
    "thickRel": 0.63
@@ -361663,7 +361802,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "lionfish",
-   "hash": "e300a46acf",
+   "hash": "5cc3ba5247",
    "kind": "biota-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -361676,7 +361815,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 82860,
+   "bytes": 177584,
    "vtx": 2805,
    "grounded": true,
    "centered": true,
@@ -361701,7 +361840,16 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "variant": "quat-fishing/lionfish",
    "thickRel": 0.75
@@ -361993,7 +362141,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "moorish-idol",
-   "hash": "cc23d8144f",
+   "hash": "c9006a9f2c",
    "kind": "biota-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -362006,7 +362154,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 26956,
+   "bytes": 75576,
    "vtx": 852,
    "grounded": true,
    "centered": true,
@@ -362026,7 +362174,16 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 1.09
   },
@@ -362034,7 +362191,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "parrotfish",
-   "hash": "6c7ea2a867",
+   "hash": "0130ce45f7",
    "kind": "biota-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -362047,7 +362204,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 26132,
+   "bytes": 77324,
    "vtx": 845,
    "grounded": true,
    "centered": true,
@@ -362074,7 +362231,16 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 1.16
   },
@@ -362082,7 +362248,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "piranha",
-   "hash": "7bebcc01c0",
+   "hash": "8bfac67c50",
    "kind": "biota-fauna-fish",
    "size": "s",
    "wdh": [
@@ -362095,7 +362261,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 50536,
+   "bytes": 131896,
    "vtx": 1752,
    "grounded": true,
    "centered": true,
@@ -362121,7 +362287,16 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 1.07
   },
@@ -362129,7 +362304,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "puffer",
-   "hash": "9d349abd23",
+   "hash": "04c07a9684",
    "kind": "biota-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -362142,7 +362317,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 68720,
+   "bytes": 153940,
    "vtx": 2361,
    "grounded": true,
    "centered": true,
@@ -362165,7 +362340,16 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 1.27
   },
@@ -362225,7 +362409,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "snapper",
-   "hash": "f6416ba13b",
+   "hash": "cbdd0ae368",
    "kind": "biota-fauna-fish-reef",
    "size": "m",
    "wdh": [
@@ -362238,7 +362422,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 37136,
+   "bytes": 92748,
    "vtx": 1203,
    "grounded": true,
    "centered": true,
@@ -362263,7 +362447,16 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 1.38
   },
@@ -362271,7 +362464,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "tuna",
-   "hash": "a7368626bc",
+   "hash": "3578db8e18",
    "kind": "biota-fauna-fish",
    "size": "m",
    "wdh": [
@@ -362284,7 +362477,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 27428,
+   "bytes": 82364,
    "vtx": 854,
    "grounded": true,
    "centered": true,
@@ -362308,8 +362501,17 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "qua",
     "scale-big"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 1.09
   },
@@ -362317,7 +362519,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "turbot",
-   "hash": "2a356dc8b2",
+   "hash": "05553819ed",
    "kind": "biota-fauna-fish",
    "size": "m",
    "wdh": [
@@ -362330,7 +362532,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 47452,
+   "bytes": 113648,
    "vtx": 1612,
    "grounded": true,
    "centered": true,
@@ -362352,7 +362554,16 @@
     "#88735f"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 0.72
   },
