@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, copyFileSyn
 import { execFileSync } from 'node:child_process';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parseGlb, readAccessor, measureScene } from '../../catalog/tools/glb.mjs';
+import { parseGlb, readAccessor, measureScene, copyGlb } from '../../catalog/tools/glb.mjs';
 import { readAtlas, COLUMNS, ROWS } from '../../catalog/tools/measure.mjs';
 import { buildLimits, buildScales, limitsForModel, buildKindFields, withKindFields } from '../../lint/rules.mjs';
 import { read, VARS } from '../../lint/report.mjs';
@@ -317,14 +317,14 @@ function build() {
   for (const item of list.items) {
     const path = `${WORK}/${item.model}.glb`;
     const old = item.before ? readFileSync(resolve(ROOT, item.before)) : atRef(base, path);
-    if (old) writeFileSync(join(out, 'before', `${key(item.model)}.glb`), old);
+    if (old) copyGlb(resolve(ROOT, item.before ?? path), join(out, 'before', `${key(item.model)}.glb`), old);
     if (item.before) {
       for (const image of parseGlb(old).json.images ?? []) {
         const uri = image.uri && decodeURIComponent(image.uri);
         if (uri && !existsSync(join(out, 'before', uri))) copyFileSync(resolve(ROOT, dirname(item.before), uri), join(out, 'before', uri));
       }
     }
-    if (existsSync(join(ROOT, path))) copyFileSync(join(ROOT, path), join(out, 'after', `${key(item.model)}.glb`));
+    if (existsSync(join(ROOT, path))) copyGlb(join(ROOT, path), join(out, 'after', `${key(item.model)}.glb`));
   }
   for (const side of ['before', 'after']) {
     if (readdirSync(join(out, side)).some((f) => f.endsWith('.glb'))) render(join(out, side), join(out, `r-${side}`), size);

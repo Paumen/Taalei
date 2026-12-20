@@ -2,6 +2,7 @@ import { mkdirSync, rmSync, copyFileSync, writeFileSync, readFileSync, existsSyn
 import { execFileSync } from 'node:child_process';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { copyGlb } from '../../catalog/tools/glb.mjs';
 
 const HELP = `kind-sheet.mjs (--kind <id[,id]> | --prefix <id> | --models <kit/name[,kit/name]>) --out <dir>
                [--ref <git rev>] [--views iso] [--modes pbr,claywire] [--ss 1] [--chunk 16]
@@ -80,9 +81,9 @@ function place(dir, list) {
     const target = join(dir, `${tileOf(m)}.glb`);
     if (ref) {
       const bytes = execFileSync('git', ['show', `${ref}:kits/workfiles/${m.kit}/${m.name}.glb`], { cwd: ROOT, maxBuffer: 1 << 28 });
-      writeFileSync(target, bytes);
+      copyGlb(workfile(m), target, bytes);
     } else {
-      copyFileSync(workfile(m), target);
+      copyGlb(workfile(m), target);
     }
   }
 }

@@ -3,6 +3,7 @@ import { execFileSync, execFile } from 'node:child_process';
 import { join, dirname, resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { tmpdir } from 'node:os';
+import { copyGlb } from '../../catalog/tools/glb.mjs';
 
 const HELP = `sheepdog.mjs pick [--out <dir>] [--count 6] [--kits 2] [--min 6] [--max 50] [--per-sheet 12] [--jobs 3]
                   [--kind <id[,id]>] [--dry] [--no-render] [--family [--min 30] [--max 100]]
@@ -165,8 +166,7 @@ function lintFindings(files) {
   const names = new Map();
   for (const [name, source] of files) {
     const target = join(dir, `${name}.glb`);
-    if (Buffer.isBuffer(source)) writeFileSync(target, source);
-    else copyFileSync(source, target);
+    copyGlb(Buffer.isBuffer(source) ? workfile(name.replace('__', '/')) : source, target, Buffer.isBuffer(source) ? source : undefined);
     names.set(target, name);
   }
   const report = join(dir, 'report.json');

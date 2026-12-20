@@ -1,0 +1,72 @@
+import { readdirSync, statSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
+import { join, resolve, dirname, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { readGlb, writeGlb, viewHash, ANIMS } from '../../catalog/tools/glb.mjs';
+
+const HELP = `share.mjs: store animation data used by more than one workfile once, in kits/anims.
+  node tools/anims/share.mjs [--dry]
+Workfiles that move the same nodes form a group; animation data two or more of them hold
+goes into one kits/anims/<group>.bin that they point to. Rewrites kits/anims and the
+animated workfiles. writeGlb points a workfile at that data whenever it writes one.`;
+
+const args = process.argv.slice(2);
+if (args.includes('--help')) { console.log(HELP); process.exit(0); }
+const dry = args.includes('--dry');
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
+const WORK = join(ROOT, 'kits/workfiles');
+
+const files = [];
+const walk = (d) => { for (const f of readdirSync(d).sort()) { const p = join(d, f); if (statSync(p).isDirectory()) walk(p); else if (f.endsWith('.glb')) files.push(p); } };
+walk(WORK);
+
+const groups = new Map();
+for (const file of files) {
+  const glb = readGlb(file);
+  const { json, bin } = glb;
+  if (!json.animations?.length) continue;
+  const key = [...new Set(json.animations.flatMap((a) => a.channels.map((c) => `${json.nodes[c.target.node].name}.${c.target.path}`)))].sort().join('|');
+  const views = new Map();
+  for (const a of json.animations) for (const s of a.samplers) for (const i of [s.input, s.output]) {
+    const view = json.bufferViews[json.accessors[i].bufferView];
+    const bytes = bin.subarray(view.byteOffset ?? 0, (view.byteOffset ?? 0) + view.byteLength);
+    views.set(viewHash(bytes), bytes);
+  }
+  if (!groups.has(key)) groups.set(key, []);
+  groups.get(key).push({ file, glb, views });
+}
+
+const index = {};
+const bins = new Map();
+for (const members of groups.values()) {
+  if (members.length < 2) continue;
+  const count = new Map();
+  for (const m of members) for (const h of m.views.keys()) count.set(h, (count.get(h) ?? 0) + 1);
+  const shared = [...count].filter(([, n]) => n > 1).map(([h]) => h).sort();
+  if (!shared.length) continue;
+  const name = `${relative(WORK, members[0].file).replace(/\.glb$/, '').replace('/', '-')}.bin`;
+  const parts = [];
+  let size = 0;
+  index[name] = shared.map((h) => {
+    const bytes = members.find((m) => m.views.has(h)).views.get(h);
+    const pad = (4 - (size % 4)) % 4;
+    if (pad) { parts.push(Buffer.alloc(pad)); size += pad; }
+    parts.push(bytes);
+    size += bytes.length;
+    return [h, size - bytes.length, bytes.length];
+  });
+  bins.set(name, Buffer.concat(parts));
+  console.log(`${name}: ${members.length} models, ${(size / 1024).toFixed(0)} KB`);
+}
+
+const all = [...groups.values()].flat();
+const before = all.reduce((a, m) => a + statSync(m.file).size, 0);
+console.log(`${bins.size} shared files, ${all.length} animated workfiles`);
+if (dry) process.exit(0);
+
+if (existsSync(ANIMS)) rmSync(ANIMS, { recursive: true });
+mkdirSync(ANIMS, { recursive: true });
+for (const [name, data] of bins) writeFileSync(join(ANIMS, name), data);
+writeFileSync(join(ANIMS, 'index.json'), `${JSON.stringify(index)}\n`);
+for (const m of all) writeGlb(m.file, m.glb.json, m.glb.bin, writeFileSync);
+const after = all.reduce((a, m) => a + statSync(m.file).size, 0) + [...bins.values()].reduce((a, b) => a + b.length, 0);
+console.log(`animated workfiles: ${(before / 1e6).toFixed(1)} MB -> ${(after / 1e6).toFixed(1)} MB with kits/anims`);
