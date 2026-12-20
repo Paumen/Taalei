@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { readdirSync, writeFileSync } from 'node:fs';
-import { readGlb, writeGlb, cross, sub, norm } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb, readAccessor, cross, sub, norm } from '../../catalog/tools/glb.mjs';
 import { load, shells, workfile, ROOT } from './mesh.mjs';
 
 function shade(mesh) {
@@ -211,6 +211,19 @@ export function fit(id, slots) {
     data.set(p.prim.attributes.POSITION, { buf: floats(pos), count: pos.length, min: [0, 1, 2].map((k) => Math.min(...pos.map((v) => Math.fround(v[k])))), max: [0, 1, 2].map((k) => Math.max(...pos.map((v) => Math.fround(v[k])))) });
     data.set(p.prim.attributes.NORMAL, { buf: floats(nrm), count: nrm.length });
     data.set(p.prim.attributes.TEXCOORD_0, { buf: floats(uv), count: uv.length });
+    const { JOINTS_0: ja, WEIGHTS_0: wa } = p.prim.attributes;
+    if (ja !== undefined) {
+      const J0 = readAccessor(glb, ja).data, W0 = readAccessor(glb, wa).data, n0 = J0.length / 4;
+      const wmax = json.accessors[wa].normalized ? { 5121: 255, 5123: 65535 }[json.accessors[wa].componentType] : 1;
+      const J = new Uint16Array(pos.length * 4), W = new Float32Array(pos.length * 4);
+      pos.forEach((v, i) => {
+        let best = 0, bd = Infinity;
+        for (let o = 0; o < n0; o++) { const d = (p.local[o][0] - v[0]) ** 2 + (p.local[o][1] - v[1]) ** 2 + (p.local[o][2] - v[2]) ** 2; if (d < bd) { bd = d; best = o; } }
+        for (let k = 0; k < 4; k++) { J[i * 4 + k] = J0[best * 4 + k]; W[i * 4 + k] = W0[best * 4 + k] / wmax; }
+      });
+      data.set(ja, { buf: Buffer.from(J.buffer), count: pos.length, componentType: 5123 });
+      data.set(wa, { buf: Buffer.from(W.buffer), count: pos.length, componentType: 5126, plain: true });
+    }
     data.set(p.prim.indices, { buf: Buffer.from((wide ? new Uint32Array(idx) : new Uint16Array(idx)).buffer), count: idx.length, componentType: wide ? 5125 : 5123 });
   }
   const chunks = [], views = [];
@@ -218,7 +231,7 @@ export function fit(id, slots) {
   json.accessors.forEach((acc, i) => {
     const old = json.bufferViews[acc.bufferView], d = data.get(i);
     const buf = d ? d.buf : Buffer.from(glb.bin.subarray((old.byteOffset ?? 0) + (acc.byteOffset ?? 0), (old.byteOffset ?? 0) + (acc.byteOffset ?? 0) + old.byteLength - (acc.byteOffset ?? 0)));
-    if (d) { acc.count = d.count; delete acc.min; delete acc.max; if (d.min) { acc.min = d.min; acc.max = d.max; } if (d.componentType) acc.componentType = d.componentType; }
+    if (d) { acc.count = d.count; delete acc.min; delete acc.max; if (d.min) { acc.min = d.min; acc.max = d.max; } if (d.componentType) acc.componentType = d.componentType; if (d.plain) delete acc.normalized; }
     delete acc.byteOffset;
     acc.bufferView = views.length;
     views.push({ buffer: 0, byteOffset: offset, byteLength: buf.length, ...(old.byteStride ? { byteStride: old.byteStride } : {}), ...(old.target ? { target: old.target } : {}) });
