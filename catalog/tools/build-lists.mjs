@@ -34,14 +34,26 @@ const SECTIES = JSON.parse(readFileSync(join(CATALOG_DIR, 'data', 'tbd-sections.
 
 const round1 = (v) => Math.max(Math.round(v * 10) / 10, 0.1);
 
-function kitGegevens(slug, bron) {
+const TAALEI_KIT = 'taalei-kit';
+const VERHUISD = new Map();
+for (const bestand of readdirSync(join(WERK_DIR, TAALEI_KIT)).filter((n) => n.endsWith('.glb')).sort()) {
+  const pad = join(WERK_DIR, TAALEI_KIT, bestand);
+  const naam = readGlb(pad).json.asset?.extras?.taaleiland?.bron;
+  if (!VERHUISD.has(naam)) VERHUISD.set(naam, []);
+  VERHUISD.get(naam).push(pad);
+}
+const verhuisd = (bronkit) => (bronkit.kit && bronkit.kit !== TAALEI_KIT ? VERHUISD.get(bronkit.naam) ?? [] : []);
+
+function kitGegevens(slug, bron, extra = []) {
   const dir = join(WERK_DIR, slug);
-  if (!existsSync(dir)) return { modellen: [], schaal: null, aantal: 0 };
+  if (!existsSync(dir) && !extra.length) return { modellen: [], schaal: null, aantal: 0 };
 
   const modellen = [];
   const telling = new Map();
-  for (const bestand of readdirSync(dir).filter((n) => n.endsWith('.glb'))) {
-    const glb = readGlb(join(dir, bestand));
+  const eigen = existsSync(dir) ? readdirSync(dir).filter((n) => n.endsWith('.glb')).map((n) => join(dir, n)) : [];
+  for (const pad of [...eigen, ...extra]) {
+    const bestand = basename(pad);
+    const glb = readGlb(pad);
     const extras = glb.json.asset?.extras?.taaleiland ?? {};
     if (bron && extras.bron !== bron) continue;
     const gemeten = measureScene(glb);
@@ -434,6 +446,7 @@ const packKey = (bronkit) =>
       JSON.stringify(bronkit),
       dirKey(join(BRON_DIR, bronkit.map)),
       bronkit.kit ? dirKey(join(WERK_DIR, bronkit.kit)) : '',
+      verhuisd(bronkit).map((pad) => `${basename(pad)}:${sha(readFileSync(pad))}`).join('\n'),
       JSON.stringify(HANDKLEUREN[bronId(bronkit)] ?? HANDKLEUREN[bronkit.map] ?? null),
       JSON.stringify(AFWIJZINGEN[bronId(bronkit)] ?? null),
       JSON.stringify(NPCS[bronId(bronkit)] ?? null),
@@ -516,7 +529,7 @@ for (const bronkit of BRONKITS) {
       : [],
   );
   const kit = bronkit.kit
-    ? kitGegevens(bronkit.kit, BRONKITS.filter((b) => b.kit === bronkit.kit).length > 1 ? bronkit.naam : null)
+    ? kitGegevens(bronkit.kit, BRONKITS.filter((b) => b.kit === bronkit.kit).length > 1 ? bronkit.naam : null, verhuisd(bronkit))
     : { modellen: [], schaal: null, aantal: 0 };
 
   const gemeten = bron.map((model) => ({ ...model, ...meet(model.primitieven) }));
