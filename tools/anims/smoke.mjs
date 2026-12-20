@@ -7,10 +7,11 @@ import { readGlb, writeGlb, multiplyMatrix, nodeMatrix, IDENTITY_MATRIX } from '
 const HELP = `smoke.mjs: give every smoke column in kits/workfiles the same shape and motion data,
 placed by its group node, so tools/anims/share.mjs can store that data once.
   node tools/anims/smoke.mjs [--dry] [files]
-Smoke_funnel* columns take the rig of ken-water/boat-tug-b-anim, every other Smoke_* column the
-rig of fs-town/chimney-pipe-anim. A column keeps its own rest shape, colours, colour fades and material, and gets its
-own bind matrices so it moves as the rig; a chimney column also keeps its loop timing when its
-key count matches the rig. Prints how far each column moved from its old look.`;
+Every column takes the puff shape of fs-town/chimney-pipe-anim, stored indexed, with the normals of its rig. Smoke_funnel* columns
+move as ken-water/boat-tug-b-anim, every other Smoke_* column as fs-town/chimney-pipe-anim; each motion
+keeps only the keys that linear interpolation cannot rebuild. A column keeps its own rest shape,
+colours, colour fades, material and loop length, and gets its own bind matrices so it moves as its
+rig. Prints how far each column moved from its old look.`;
 
 const args = process.argv.slice(2);
 if (args.includes('--help')) { console.log(HELP); process.exit(0); }
@@ -121,7 +122,9 @@ function points(glb, col, phase, local) {
       for (let i = 0; i < 3; i++) out[v * 3 + i] += wt * (m[i] * p[0] + m[4 + i] * p[1] + m[8 + i] * p[2] + m[12 + i]);
     }
   }
-  return out;
+  if (prim.indices === undefined) return out;
+  const idx = values(glb, prim.indices);
+  return Float64Array.from({ length: idx.length * 3 }, (_, i) => out[idx[Math.floor(i / 3)] * 3 + (i % 3)]);
 }
 
 function invert(m) {
@@ -170,6 +173,98 @@ function addAccessor(json, parts, size, data, type) {
   }
   json.accessors.push(accessor);
   return json.accessors.length - 1;
+}
+
+function addTyped(json, parts, size, data) {
+  const bytes = Buffer.from(data.buffer, data.byteOffset, data.byteLength);
+  const pad = (4 - (size.n % 4)) % 4;
+  if (pad) { parts.push(Buffer.alloc(pad)); size.n += pad; }
+  parts.push(bytes);
+  json.bufferViews.push({ buffer: 0, byteOffset: size.n, byteLength: bytes.length });
+  size.n += bytes.length;
+  return json.bufferViews.length - 1;
+}
+
+const TYPED = Object.fromEntries(Object.entries(COMPONENT).map(([k, T]) => [T.name, Number(k)]));
+
+function addValues(json, parts, size, a, data) {
+  const Type = COMPONENT[a.componentType];
+  const out = { componentType: a.componentType, count: data.length / PARTS[a.type], type: a.type, ...(a.normalized && { normalized: true }) };
+  out.bufferView = addTyped(json, parts, size, Type.from(data));
+  if (a.type === 'VEC3' && a.componentType === 5126) {
+    out.min = [0, 1, 2].map((k) => { let v = Infinity; for (let i = k; i < data.length; i += 3) v = Math.min(v, Math.fround(data[i])); return v; });
+    out.max = [0, 1, 2].map((k) => { let v = -Infinity; for (let i = k; i < data.length; i += 3) v = Math.max(v, Math.fround(data[i])); return v; });
+  }
+  json.accessors.push(out);
+  return json.accessors.length - 1;
+}
+
+function addSparse(json, parts, size, a, data) {
+  const w = PARTS[a.type];
+  const at = [];
+  for (let v = 0; v < data.length / w; v++) for (let k = 0; k < w; k++) if (data[v * w + k]) { at.push(v); break; }
+  const vals = new (COMPONENT[a.componentType])(at.length * w);
+  at.forEach((v, i) => { for (let k = 0; k < w; k++) vals[i * w + k] = data[v * w + k]; });
+  const out = { componentType: a.componentType, count: data.length / w, type: a.type, ...(a.normalized && { normalized: true }) };
+  if (at.length) out.sparse = { count: at.length, indices: { bufferView: addTyped(json, parts, size, Uint16Array.from(at)), componentType: TYPED.Uint16Array }, values: { bufferView: addTyped(json, parts, size, vals) } };
+  json.accessors.push(out);
+  return json.accessors.length - 1;
+}
+
+function vertexKeys(glb, prim) {
+  const sources = [...Object.values(prim.attributes), ...(prim.targets ?? []).flatMap((t) => Object.values(t))].map((i) => [values(glb, i), PARTS[glb.json.accessors[i].type]]);
+  const n = glb.json.accessors[prim.attributes.POSITION].count;
+  return Array.from({ length: n }, (_, v) => sources.map(([d, w]) => Array.from(d.subarray(v * w, v * w + w)).join(',')).join('|'));
+}
+
+function weldMap(glb, prim) {
+  const keys = vertexKeys(glb, prim);
+  const first = new Map();
+  const remap = keys.map((k, v) => { if (!first.has(k)) first.set(k, first.size); return first.get(k); });
+  const rep = [];
+  remap.forEach((r, v) => { if (rep[r] === undefined) rep[r] = v; });
+  return { remap, rep };
+}
+
+function weld(glb, prim, map, parts, size) {
+  const { json } = glb;
+  const keys = vertexKeys(glb, prim);
+  keys.forEach((k, v) => { if (k !== keys[map.rep[map.remap[v]]]) throw new Error(`weld: vertex ${v} differs from its twin`); });
+  const pick = (i, sparse) => {
+    const a = json.accessors[i];
+    const w = PARTS[a.type];
+    const d = values(glb, i);
+    const out = new Float64Array(map.rep.length * w);
+    map.rep.forEach((v, r) => { for (let k = 0; k < w; k++) out[r * w + k] = d[v * w + k]; });
+    return sparse ? addSparse(json, parts, size, a, out) : addValues(json, parts, size, a, out);
+  };
+  for (const k of Object.keys(prim.attributes)) prim.attributes[k] = pick(prim.attributes[k], false);
+  for (const t of prim.targets ?? []) for (const k of Object.keys(t)) t[k] = pick(t[k], true);
+  prim.indices = addValues(json, parts, size, { componentType: 5123, type: 'SCALAR' }, Float64Array.from(map.remap));
+}
+
+const TOL = { translation: 0.004, rotation: 0.002, scale: 0.004, weights: 0.004 };
+
+function reduce(times, data, width, path) {
+  const range = Array.from({ length: width }, (_, k) => { let lo = Infinity, hi = -Infinity; for (let i = k; i < data.length; i += width) { lo = Math.min(lo, data[i]); hi = Math.max(hi, data[i]); } return hi - lo; });
+  const tol = path === 'rotation' || path === 'weights' ? TOL[path] : TOL[path] * Math.max(...range, 1e-9);
+  const keep = [0];
+  let a = 0;
+  const fits = (b) => {
+    for (let i = a + 1; i < b; i++) {
+      const span = times[b] - times[a];
+      const t = span ? times[i] : times[a];
+      const got = sample(Float64Array.of(times[a], times[b]), Float64Array.from([...data.subarray(a * width, a * width + width), ...data.subarray(b * width, b * width + width)]), width, t, path === 'rotation');
+      const want = data.subarray(i * width, i * width + width);
+      const s = path === 'rotation' && got.reduce((n, x, k) => n + x * want[k], 0) < 0 ? -1 : 1;
+      if (got.some((x, k) => Math.abs(s * x - want[k]) > tol)) return false;
+    }
+    return times[b] > times[a] || b === a + 1;
+  };
+  for (let b = 2; b < times.length; b++) if (!fits(b)) { a = b - 1; keep.push(a); }
+  keep.push(times.length - 1);
+  const k = [...new Set(keep)];
+  return { keep: k, times: Float64Array.from(k, (i) => times[i]), data: Float64Array.from(k.flatMap((i) => Array.from(data.subarray(i * width, i * width + width)))) };
 }
 
 const PHASES = [null, ...Array.from({ length: 12 }, (_, i) => i / 12)];
@@ -274,8 +369,22 @@ function prune(json, bin) {
 
 const rigs = Object.fromEntries(Object.entries(RIGS).map(([k, [file, name, ownTiming]]) => {
   const glb = readGlb(join(WORK, file));
-  return [k, { file, glb, ownTiming, col: columns(glb).find((c) => c.name === name) }];
+  const col = columns(glb).find((c) => c.name === name);
+  const node = glb.json.nodes[col.meshNode];
+  const tracks = new Map(col.channels.map(({ a, c, key }) => {
+    const s = glb.json.animations[a].samplers[c.sampler];
+    const width = key === 'weights' ? glb.json.meshes[node.mesh].weights.length : PARTS[glb.json.accessors[s.output].type];
+    const times = values(glb, s.input);
+    const data = values(glb, s.output);
+    const steps = Array.from(times.subarray(1), (t, i) => t - times[i]);
+    const baked = steps.filter((d) => Math.abs(d - steps[0]) < 0.01 * steps[0]).length > 0.9 * steps.length;
+    return [key, { ...(baked ? reduce(times, data, width, c.target.path) : { keep: Array.from(times, (_, i) => i), times, data }), count: times.length, interpolation: s.interpolation }];
+  }));
+  return [k, { file, glb, ownTiming, col, tracks }];
 }));
+const shape = rigs.chimney;
+const shapePrim = shape.glb.json.meshes[shape.glb.json.nodes[shape.col.meshNode].mesh].primitives[0];
+const welds = shapePrim.indices === undefined ? weldMap(shape.glb, shapePrim) : null;
 
 const files = args.filter((a) => !a.startsWith('--')).map((f) => resolve(f));
 const list = files.length ? files : execFileSync('grep', ['-rl', '--include=*.glb', 'Smoke_', WORK]).toString().trim().split('\n');
@@ -298,14 +407,13 @@ for (const file of list.sort()) {
     const node = json.nodes[col.meshNode];
     const mesh = json.meshes[node.mesh];
     const prim = mesh.primitives[0];
-    const ownCount = (key) => { const ch = col.channels.find((c) => c.key === key); return ch && json.accessors[json.animations[ch.a].samplers[ch.c.sampler].input].count; };
-    const srcCh = new Map(rc.channels.map((c) => [c.key, c]));
-    const keepTiming = rig.ownTiming && rc.channels.every(({ key, a, c }) => ownCount(key) === src.json.accessors[src.json.animations[a].samplers[c.sampler].input].count);
+    const ownTimes = (key) => { const ch = col.channels.find((c) => c.key === key); return ch && values(glb, json.animations[ch.a].samplers[ch.c.sampler].input); };
+    const keepTiming = rig.ownTiming && rc.channels.every(({ key }) => [rig.tracks.get(key).count, rig.tracks.get(key).times.length].includes(ownTimes(key)?.length));
     const before = PHASES.map((ph) => points(glb, col, ph));
     const own = values(glb, prim.attributes.POSITION);
     const ref = values(src, srcPrim.attributes.POSITION);
     const refNormal = values(src, srcPrim.attributes.NORMAL);
-    const joint = values(src, srcPrim.attributes.JOINTS_0);
+    const joint = values(shape.glb, shapePrim.attributes.JOINTS_0);
     const srcIbm = values(src, src.json.skins[srcNode.skin].inverseBindMatrices);
     const ibm = new Float32Array(srcIbm.length);
     const normal = new Float32Array(refNormal.length);
@@ -314,9 +422,9 @@ for (const file of list.sort()) {
       const idx = [];
       for (let v = 0; v < joint.length / 4; v++) if (joint[v * 4] === k) idx.push(v);
       const m = affine(ref, own, idx);
+      ibm.set(multiplyMatrix(Array.from(srcIbm.subarray(k * 16, k * 16 + 16)), invert(m)), k * 16);
       const sc = Math.cbrt(m[0] * (m[5] * m[10] - m[6] * m[9]) - m[4] * (m[1] * m[10] - m[2] * m[9]) + m[8] * (m[1] * m[6] - m[2] * m[5]));
       [0, 1, 2, 4, 5, 6, 8, 9, 10].forEach((i) => { if (Math.abs(m[i] / sc - IDENTITY_MATRIX[i]) > 1e-4) uniform = false; });
-      ibm.set(multiplyMatrix(Array.from(srcIbm.subarray(k * 16, k * 16 + 16)), invert(m)), k * 16);
       for (const v of idx) {
         const n = [0, 1, 2].map((i) => m[i] * refNormal[v * 3] + m[4 + i] * refNormal[v * 3 + 1] + m[8 + i] * refNormal[v * 3 + 2]);
         const l = Math.hypot(...n) || 1;
@@ -324,9 +432,9 @@ for (const file of list.sort()) {
       }
     }
 
-    for (const k of Object.keys(srcPrim.attributes)) {
+    for (const k of Object.keys(shapePrim.attributes)) {
       if (k === 'POSITION' || (k === 'COLOR_0' && prim.attributes.COLOR_0 !== undefined)) continue;
-      prim.attributes[k] = k === 'NORMAL' && !uniform ? addAccessor(json, parts, size, normal, 'VEC3') : copyAccessor(src, srcPrim.attributes[k], json, parts, size);
+      prim.attributes[k] = k === 'NORMAL' ? (uniform ? copyAccessor(src, srcPrim.attributes.NORMAL, json, parts, size) : addAccessor(json, parts, size, normal, 'VEC3')) : copyAccessor(shape.glb, shapePrim.attributes[k], json, parts, size);
     }
     if (src.json.meshes[srcNode.mesh].weights) mesh.weights = [...src.json.meshes[srcNode.mesh].weights];
     json.skins[node.skin].inverseBindMatrices = addAccessor(json, parts, size, ibm, 'MAT4');
@@ -336,11 +444,14 @@ for (const file of list.sort()) {
       for (const k of ['translation', 'rotation', 'scale']) { if (s[k]) json.nodes[j][k] = [...s[k]]; else delete json.nodes[j][k]; }
     }
     for (const ch of col.channels) {
-      const sc = srcCh.get(ch.key);
-      const ss = src.json.animations[sc.a].samplers[sc.c.sampler];
+      const tr = rig.tracks.get(ch.key);
+      const t = keepTiming ? ownTimes(ch.key) : tr.times;
+      const times = t.length === tr.count ? Float64Array.from(tr.keep, (i) => t[i]) : t;
       const anim = json.animations[ch.a];
-      const kept = anim.samplers[ch.c.sampler];
-      anim.samplers.push({ input: keepTiming ? kept.input : copyAccessor(src, ss.input, json, parts, size), output: copyAccessor(src, ss.output, json, parts, size), interpolation: ss.interpolation });
+      const type = ch.key === 'weights' ? 'SCALAR' : ch.c.target.path === 'rotation' ? 'VEC4' : 'VEC3';
+      const input = addValues(json, parts, size, { componentType: 5126, type: 'SCALAR' }, times);
+      json.accessors[input].min = [Math.fround(times[0])]; json.accessors[input].max = [Math.fround(times[times.length - 1])];
+      anim.samplers.push({ input, output: addValues(json, parts, size, { componentType: 5126, type }, tr.data), interpolation: tr.interpolation });
       ch.c.sampler = anim.samplers.length - 1;
     }
 
@@ -356,6 +467,7 @@ for (const file of list.sort()) {
     g.rotation = [0, Math.sin(p.yaw / 2), 0, Math.cos(p.yaw / 2)];
     g.scale = [p.scale, p.scale, p.scale];
     if (Math.abs(p.yaw) < 1e-6) delete g.rotation;
+    if (welds && prim.indices === undefined) { weld(now, prim, welds, parts, size); now.bin = Buffer.concat(parts); parts.length = 0; parts.push(now.bin); }
     const after = PHASES.map((ph) => points(now, col, ph));
     let err = 0;
     after.forEach((a, i) => { for (let k = 0; k < a.length; k++) err = Math.max(err, Math.abs(a[k] - before[i][k])); });
