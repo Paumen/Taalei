@@ -1,4 +1,12 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { dirname, resolve, relative, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
+const WORKFILES = resolve(ROOT, 'kits/workfiles') + sep;
+export const ANIMS = resolve(ROOT, 'kits/anims');
+const ANIM_INDEX = resolve(ANIMS, 'index.json');
 
 export function parseGlb(buf, path) {
   if (buf.length < 20 || buf.readUInt32LE(0) !== 0x46546c67) {
@@ -18,14 +26,95 @@ export function parseGlb(buf, path) {
     offset += 8 + length;
   }
 
+  if (path && json.buffers?.some((b) => b.uri)) return inlineBuffers(json, bin, path);
   return { json, bin };
+}
+
+function inlineBuffers(json, bin, path) {
+  const parts = [bin ?? Buffer.alloc(0)];
+  let size = parts[0].length;
+  const start = json.buffers.map((b, i) => {
+    if (i === 0 && !b.uri) return 0;
+    const pad = (4 - (size % 4)) % 4;
+    if (pad) { parts.push(Buffer.alloc(pad)); size += pad; }
+    const data = readFileSync(resolve(dirname(path), decodeURIComponent(b.uri)));
+    parts.push(data);
+    size += data.length;
+    return size - data.length;
+  });
+  for (const view of json.bufferViews ?? []) {
+    view.byteOffset = (view.byteOffset ?? 0) + start[view.buffer];
+    view.buffer = 0;
+  }
+  json.buffers = [{ byteLength: size }];
+  return { json, bin: Buffer.concat(parts) };
 }
 
 export function readGlb(path) {
   return parseGlb(readFileSync(path), path);
 }
 
+let animIndex;
+function sharedViews() {
+  if (animIndex === undefined) {
+    animIndex = new Map();
+    if (existsSync(ANIM_INDEX)) {
+      for (const [file, views] of Object.entries(JSON.parse(readFileSync(ANIM_INDEX, 'utf8')))) {
+        for (const [hash, byteOffset, byteLength] of views) {
+          if (!animIndex.has(hash)) animIndex.set(hash, []);
+          animIndex.get(hash).push({ file, byteOffset, byteLength });
+        }
+      }
+    }
+  }
+  return animIndex;
+}
+
+export const viewHash = (bytes) => createHash('sha1').update(bytes).digest('hex');
+
+function shareAnimations(path, json, bin) {
+  if (!resolve(path).startsWith(WORKFILES) || !json.animations?.length || json.buffers?.length !== 1) return null;
+  const index = sharedViews();
+  if (!index.size) return null;
+  const animViews = new Set(json.animations.flatMap((a) => a.samplers.flatMap((s) => [s.input, s.output])).map((i) => json.accessors[i].bufferView));
+  const hits = new Map();
+  const bytesOf = (v) => bin.subarray(v.byteOffset ?? 0, (v.byteOffset ?? 0) + v.byteLength);
+  for (const vi of animViews) {
+    const view = json.bufferViews[vi];
+    for (const at of index.get(viewHash(bytesOf(view))) ?? []) {
+      if (at.byteLength !== view.byteLength) continue;
+      if (!hits.has(at.file)) hits.set(at.file, { bytes: 0, views: new Map() });
+      const hit = hits.get(at.file);
+      hit.bytes += view.byteLength;
+      hit.views.set(vi, at.byteOffset);
+    }
+  }
+  if (!hits.size) return null;
+  const [file, { views }] = [...hits].sort((a, b) => b[1].bytes - a[1].bytes)[0];
+  const parts = [];
+  let size = 0;
+  const bufferViews = json.bufferViews.map((view, vi) => {
+    if (views.has(vi)) return { ...view, buffer: 1, byteOffset: views.get(vi) };
+    const pad = (4 - (size % 4)) % 4;
+    if (pad) { parts.push(Buffer.alloc(pad)); size += pad; }
+    parts.push(bytesOf(view));
+    size += view.byteLength;
+    return { ...view, buffer: 0, byteOffset: size - view.byteLength };
+  });
+  const shared = resolve(ANIMS, file);
+  const uri = relative(dirname(resolve(path)), shared).split(sep).join('/');
+  const byteLength = readFileSync(shared).length;
+  return { json: { ...json, bufferViews, buffers: [{ byteLength: size }, { uri, byteLength }] }, bin: Buffer.concat(parts) };
+}
+
+export function copyGlb(src, dst, bytes) {
+  const glb = parseGlb(bytes ?? readFileSync(src), src);
+  writeGlb(dst, glb.json, glb.bin, writeFileSync);
+}
+
 export function writeGlb(path, json, bin, writeFile) {
+  const shared = shareAnimations(path, json, bin);
+  if (shared) ({ json, bin } = shared);
   const padding = (n) => (4 - (n % 4)) % 4;
   const jsonBuf = Buffer.from(JSON.stringify(json), 'utf8');
   const jsonChunk = Buffer.concat([jsonBuf, Buffer.alloc(padding(jsonBuf.length), 0x20)]);

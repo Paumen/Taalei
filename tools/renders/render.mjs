@@ -9,7 +9,7 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { readPng } from '../../catalog/tools/png.mjs';
-import { readGlb, writeGlb, meshShells, meshParts } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb, meshShells, meshParts, ANIMS } from '../../catalog/tools/glb.mjs';
 
 // Only the pin for the CDN fallback. By default the page is served three.js from
 // whatever copy is installed on this machine (see resolveThree), which needs no
@@ -524,7 +524,7 @@ const server = http.createServer(async (req, res) => {
     const base = served.get(m[1]);
     const abs = path.resolve(base, decodeURIComponent(m[2]));
     // startsWith(base) alone lets /models-private through for a base of /models
-    if ((abs === base || abs.startsWith(base + path.sep)) && fss.existsSync(abs)) {
+    if ((abs === base || abs.startsWith(base + path.sep) || abs.startsWith(ANIMS + path.sep)) && fss.existsSync(abs)) {
       res.writeHead(200, { 'content-type': MIME[path.extname(abs).toLowerCase()]||'application/octet-stream', 'access-control-allow-origin':'*' });
       return res.end(await fs.readFile(abs));
     }

@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync, mkdirSync, copyFileSync, symlinkSync, exis
 import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';
 import { loadMesh, hits, extentOf, measure, catalogModel, g27, dropHidden, tidy, backShare, directions, FLOOR } from './lib.mjs';
-import { dot } from '../../catalog/tools/glb.mjs';
+import { dot, copyGlb } from '../../catalog/tools/glb.mjs';
 
 
 const HELP = `quickpass.mjs <triage.json> --out <dir> [--only kit/name,...] [--from <dir>] [--aim kind]
@@ -40,7 +40,7 @@ if (args[0] === 'apply') {
   const want = args.slice(2);
   for (const r of report) {
     if (!r.chosen || (want.length && !want.includes(r.id))) continue;
-    copyFileSync(r.chosen.file, `kits/workfiles/${r.id}.glb`);
+    copyGlb(r.chosen.file, `kits/workfiles/${r.id}.glb`);
     console.log(`applied ${r.id}: ${r.chosen.mode}`);
   }
   process.exit(0);
@@ -160,7 +160,7 @@ function lintCounts(file, kit, dir) {
   rmSync(`${dir}/lint`, { recursive: true, force: true });
   mkdirSync(d, { recursive: true });
   symlinkSync(resolve(`kits/workfiles/${kit}/Textures`), `${d}/Textures`);
-  copyFileSync(file, `${d}/m.glb`);
+  copyGlb(file, `${d}/m.glb`);
   try { node('lint/glb-lint.mjs', `${dir}/lint`, '--json', `${dir}/lint.json`); } catch {}
   const counts = {};
   for (const f of JSON.parse(readFileSync(`${dir}/lint.json`, 'utf8'))[0]?.findings ?? []) {
@@ -174,7 +174,7 @@ function renderViews(file, kit, dir, name) {
   const d = `${dir}/${name}/${kit}`;
   mkdirSync(d, { recursive: true });
   if (!existsSync(`${d}/Textures`)) symlinkSync(resolve(`kits/workfiles/${kit}/Textures`), `${d}/Textures`);
-  copyFileSync(file, `${d}/${name}.glb`);
+  copyGlb(file, `${d}/${name}.glb`);
   return `${d}/${name}.glb`;
 }
 
@@ -206,7 +206,7 @@ for (const row of rows) {
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
   const before = `${dir}/before.glb`;
-  copyFileSync(`${opt('--from') ?? 'kits/workfiles'}/${row.id}.glb`, before);
+  copyGlb(`${opt('--from') ?? 'kits/workfiles'}/${row.id}.glb`, before);
   const model = catalogModel(row.id);
   const was = measure(before);
   const wasErrors = g27({ ...model, ...was }).filter((f) => f.level === 'error').length;
@@ -229,7 +229,7 @@ for (const row of rows) {
         else if (mode === 'scale') {
           const factor = (aim / (was.minWall ?? aim)) * 1.05;
           if (factor > 1.6) { t.why = `needs ${factor.toFixed(2)}x`; continue; }
-          copyFileSync(before, file);
+          copyGlb(before, file);
           node('tools/import/scale.mjs', '--by', factor.toFixed(3), file);
           tidy(file, file, before);
           t.mode = `scale ${factor.toFixed(2)}x`;

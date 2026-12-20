@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { readGlb, readAccessor } from '../../catalog/tools/glb.mjs';
+import { readGlb, readAccessor, copyGlb } from '../../catalog/tools/glb.mjs';
 import { editablePrimitives, primitiveMatrix } from '../import/mesh-edit.mjs';
 
 const args = process.argv.slice(2);
@@ -73,8 +73,8 @@ if (!regions.length) process.exit(0);
 const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'closeup-'));
 fs.mkdirSync(path.join(dir, 'Textures'));
 fs.copyFileSync(new URL('../../kits/colormap.png', import.meta.url), path.join(dir, 'Textures', 'colormap.png'));
-fs.copyFileSync(fa, path.join(dir, 'a.glb'));
-fs.copyFileSync(fb, path.join(dir, 'b.glb'));
+copyGlb(fa, path.join(dir, 'a.glb'));
+copyGlb(fb, path.join(dir, 'b.glb'));
 const three = path.resolve(path.dirname(createRequire(import.meta.url).resolve('three')), '..');
 const types = { '.js': 'text/javascript', '.png': 'image/png', '.html': 'text/html' };
 const server = http.createServer((q, s) => {
