@@ -95,9 +95,9 @@ function tagsOf(tagsJson, model) {
   return out;
 }
 
-function facts(buf) {
+function facts(buf, path) {
   if (!buf) return null;
-  const glb = parseGlb(buf);
+  const glb = parseGlb(buf, path);
   const scene = measureScene(glb);
   const atlas = readAtlas(COLORMAP);
   const area = new Map();
@@ -146,8 +146,8 @@ const strength = (value, mid, high) => (value >= high ? 'strong' : value >= mid 
 
 function diff(model, base, tagsBefore, tagsAfter, beforeFile) {
   const path = `${WORK}/${model}.glb`;
-  const before = facts(beforeFile ? readFileSync(resolve(ROOT, beforeFile)) : atRef(base, path));
-  const after = facts(existsSync(join(ROOT, path)) ? readFileSync(join(ROOT, path)) : null);
+  const before = beforeFile ? facts(readFileSync(resolve(ROOT, beforeFile)), resolve(ROOT, beforeFile)) : facts(atRef(base, path));
+  const after = facts(existsSync(join(ROOT, path)) ? readFileSync(join(ROOT, path)) : null, join(ROOT, path));
   const types = new Set();
   const out = [];
 
