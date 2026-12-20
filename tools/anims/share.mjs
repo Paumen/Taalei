@@ -1,13 +1,14 @@
 import { readdirSync, statSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
 import { join, resolve, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { readGlb, writeGlb, viewHash, ANIMS } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb, shareableBytes, viewHash, ANIMS } from '../../catalog/tools/glb.mjs';
 
-const HELP = `share.mjs: store animation data used by more than one workfile once, in kits/anims.
+const HELP = `share.mjs: store animation and skinned shape data used by more than one workfile once, in kits/anims.
   node tools/anims/share.mjs [--dry]
-Workfiles that move the same nodes form a group; animation data two or more of them hold
-goes into one kits/anims/<group>.bin that they point to. Rewrites kits/anims and the
-animated workfiles. writeGlb points a workfile at that data whenever it writes one.`;
+Workfiles that move the same nodes form a group, and groups holding the same piece of data
+of 1 KB or more join; data two or more of them hold goes into one kits/anims/<group>.bin
+that they point to. Rewrites kits/anims and the animated workfiles. writeGlb points a workfile at
+that data whenever it writes one.`;
 
 const args = process.argv.slice(2);
 if (args.includes('--help')) { console.log(HELP); process.exit(0); }
@@ -19,21 +20,34 @@ const files = [];
 const walk = (d) => { for (const f of readdirSync(d).sort()) { const p = join(d, f); if (statSync(p).isDirectory()) walk(p); else if (f.endsWith('.glb')) files.push(p); } };
 walk(WORK);
 
-const groups = new Map();
+const keyed = new Map();
 for (const file of files) {
   const glb = readGlb(file);
   const { json, bin } = glb;
   if (!json.animations?.length) continue;
   const key = [...new Set(json.animations.flatMap((a) => a.channels.map((c) => `${json.nodes[c.target.node].name}.${c.target.path}`)))].sort().join('|');
-  const views = new Map();
-  for (const a of json.animations) for (const s of a.samplers) for (const i of [s.input, s.output]) {
-    const view = json.bufferViews[json.accessors[i].bufferView];
-    const bytes = bin.subarray(view.byteOffset ?? 0, (view.byteOffset ?? 0) + view.byteLength);
-    views.set(viewHash(bytes), bytes);
-  }
-  if (!groups.has(key)) groups.set(key, []);
-  groups.get(key).push({ file, glb, views });
+  const views = new Map(shareableBytes(json, bin).map((bytes) => [viewHash(bytes), bytes]));
+  if (!keyed.has(key)) keyed.set(key, []);
+  keyed.get(key).push({ file, glb, views });
 }
+
+const lists = [...keyed.values()];
+const parent = lists.map((_, i) => i);
+const find = (i) => (parent[i] === i ? i : (parent[i] = find(parent[i])));
+const owner = new Map();
+lists.forEach((members, i) => {
+  for (const m of members) for (const [h, bytes] of m.views) {
+    if (bytes.length < 1024) continue;
+    if (owner.has(h)) parent[find(i)] = find(owner.get(h));
+    else owner.set(h, i);
+  }
+});
+const groups = new Map();
+lists.forEach((members, i) => {
+  const root = find(i);
+  if (!groups.has(root)) groups.set(root, []);
+  groups.get(root).push(...members);
+});
 
 const index = {};
 const bins = new Map();

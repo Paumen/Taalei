@@ -201,14 +201,39 @@ function sharedViews() {
 
 export const viewHash = (bytes) => createHash('sha1').update(bytes).digest('hex');
 
-function shareAnimations(path, json, bin) {
+export function shareableViews(json) {
+  const accessors = new Set();
+  for (const a of json.animations ?? []) for (const s of a.samplers) accessors.add(s.input).add(s.output);
+  if (!accessors.size) return new Set();
+  for (const n of json.nodes ?? []) {
+    if (n.skin === undefined || n.mesh === undefined) continue;
+    for (const p of json.meshes[n.mesh].primitives) {
+      [...Object.values(p.attributes), p.indices, ...(p.targets ?? []).flatMap((t) => Object.values(t))].forEach((i) => i !== undefined && accessors.add(i));
+    }
+  }
+  for (const s of json.skins ?? []) if (s.inverseBindMatrices !== undefined) accessors.add(s.inverseBindMatrices);
+  return new Set([...accessors].flatMap((i) => {
+    const a = json.accessors[i];
+    return [a.bufferView, a.sparse?.indices.bufferView, a.sparse?.values.bufferView];
+  }).filter((v) => v !== undefined));
+}
+
+export function shareableBytes(json, bin) {
+  ({ json, bin } = quantize(json, bin));
+  return [...shareableViews(json)].map((vi) => {
+    const v = json.bufferViews[vi];
+    return bin.subarray(v.byteOffset ?? 0, (v.byteOffset ?? 0) + v.byteLength);
+  });
+}
+
+function shareData(path, json, bin) {
   if (!resolve(path).startsWith(WORKFILES) || !json.animations?.length || json.buffers?.length !== 1) return null;
   const index = sharedViews();
   if (!index.size) return null;
-  const animViews = new Set(json.animations.flatMap((a) => a.samplers.flatMap((s) => [s.input, s.output])).map((i) => json.accessors[i].bufferView));
+  const all = shareableViews(json);
   const hits = new Map();
   const bytesOf = (v) => bin.subarray(v.byteOffset ?? 0, (v.byteOffset ?? 0) + v.byteLength);
-  for (const vi of animViews) {
+  for (const vi of all) {
     const view = json.bufferViews[vi];
     for (const at of index.get(viewHash(bytesOf(view))) ?? []) {
       if (at.byteLength !== view.byteLength) continue;
@@ -243,7 +268,7 @@ export function copyGlb(src, dst, bytes) {
 
 export function writeGlb(path, json, bin, writeFile) {
   ({ json, bin } = quantize(json, bin));
-  const shared = shareAnimations(path, json, bin);
+  const shared = shareData(path, json, bin);
   if (shared) ({ json, bin } = shared);
   const padding = (n) => (4 - (n % 4)) % 4;
   const jsonBuf = Buffer.from(JSON.stringify(json), 'utf8');
