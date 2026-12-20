@@ -26,8 +26,137 @@ export function parseGlb(buf, path) {
     offset += 8 + length;
   }
 
-  if (path && json.buffers?.some((b) => b.uri)) return inlineBuffers(json, bin, path);
-  return { json, bin };
+  const glb = path && json.buffers?.some((b) => b.uri) ? inlineBuffers(json, bin, path) : { json, bin };
+  return json.extensionsUsed?.includes(QUANTIZED) ? dequantize(glb) : glb;
+}
+
+const QUANTIZED = 'KHR_mesh_quantization';
+const NORMALIZED = { 5120: 127, 5121: 255, 5122: 32767, 5123: 65535 };
+
+function vertexAccessors(json) {
+  const kinds = new Map();
+  const other = new Set();
+  for (const mesh of json.meshes ?? []) {
+    for (const p of mesh.primitives ?? []) {
+      for (const [name, i] of Object.entries(p.attributes ?? {})) {
+        const kind = name === 'NORMAL' ? 'normal' : name.startsWith('TEXCOORD_') ? 'uv' : null;
+        if (!kind || (kinds.has(i) && kinds.get(i) !== kind)) other.add(i);
+        else kinds.set(i, kind);
+      }
+      if (p.indices !== undefined) other.add(p.indices);
+      for (const t of p.targets ?? []) Object.values(t).forEach((i) => other.add(i));
+    }
+  }
+  for (const a of json.animations ?? []) for (const s of a.samplers) other.add(s.input).add(s.output);
+  for (const s of json.skins ?? []) other.add(s.inverseBindMatrices);
+  for (const i of other) kinds.delete(i);
+  return kinds;
+}
+
+function repack(json, bin, convert) {
+  const parts = [];
+  let size = 0;
+  const push = (bytes) => {
+    const pad = (4 - (size % 4)) % 4;
+    if (pad) { parts.push(Buffer.alloc(pad)); size += pad; }
+    parts.push(bytes);
+    size += bytes.length;
+    return size - bytes.length;
+  };
+  const kept = (json.accessors ?? []).filter((_, i) => !convert.has(i));
+  const used = new Set([
+    ...kept.flatMap((a) => [a.bufferView, a.sparse?.indices.bufferView, a.sparse?.values.bufferView]),
+    ...(json.images ?? []).map((im) => im.bufferView),
+  ]);
+  const bufferViews = [];
+  const moved = new Map();
+  (json.bufferViews ?? []).forEach((v, i) => {
+    if (!used.has(i)) return;
+    moved.set(i, bufferViews.length);
+    const start = v.byteOffset ?? 0;
+    bufferViews.push({ ...v, buffer: 0, byteOffset: push(bin.subarray(start, start + v.byteLength)) });
+  });
+  const accessors = (json.accessors ?? []).map((a, i) => {
+    const c = convert.get(i);
+    if (!c) {
+      const out = a.bufferView === undefined ? { ...a } : { ...a, bufferView: moved.get(a.bufferView) };
+      if (a.sparse) {
+        out.sparse = {
+          ...a.sparse,
+          indices: { ...a.sparse.indices, bufferView: moved.get(a.sparse.indices.bufferView) },
+          values: { ...a.sparse.values, bufferView: moved.get(a.sparse.values.bufferView) },
+        };
+      }
+      return out;
+    }
+    bufferViews.push({ buffer: 0, byteOffset: push(c.bytes), byteLength: c.bytes.length, ...(c.byteStride && { byteStride: c.byteStride }), target: 34962 });
+    const { min, max, byteOffset, normalized, ...rest } = a;
+    return { ...rest, ...c.accessor, bufferView: bufferViews.length - 1 };
+  });
+  const images = json.images?.map((im) => (im.bufferView === undefined ? im : { ...im, bufferView: moved.get(im.bufferView) }));
+  return {
+    json: { ...json, accessors, bufferViews, ...(images && { images }), buffers: [{ byteLength: size }] },
+    bin: Buffer.concat(parts),
+  };
+}
+
+function setQuantized(json, on) {
+  for (const key of ['extensionsUsed', 'extensionsRequired']) {
+    const list = (json[key] ?? []).filter((e) => e !== QUANTIZED);
+    if (on) list.push(QUANTIZED);
+    if (list.length) json[key] = list;
+    else delete json[key];
+  }
+  return json;
+}
+
+const singleBuffer = (json) => json.buffers?.length === 1 && !json.buffers[0].uri;
+
+function dequantize(glb) {
+  if (!singleBuffer(glb.json)) return glb;
+  const convert = new Map();
+  for (const [i] of vertexAccessors(glb.json)) {
+    const a = glb.json.accessors[i];
+    const scale = NORMALIZED[a.componentType];
+    if (!a.normalized || !scale || a.sparse) continue;
+    const data = Float32Array.from(readAccessor(glb, i).data, (v) => Math.max(v / scale, -1));
+    convert.set(i, { bytes: Buffer.from(data.buffer), accessor: { componentType: 5126 } });
+  }
+  if (!convert.size) return glb;
+  const out = repack(glb.json, glb.bin, convert);
+  const still = (out.json.meshes ?? []).some((m) => m.primitives.some((p) =>
+    Object.entries(p.attributes).some(([name, i]) => /^(POSITION|NORMAL|TANGENT|TEXCOORD_)/.test(name) && out.json.accessors[i].componentType !== 5126)));
+  if (!still) setQuantized(out.json, false);
+  return out;
+}
+
+function quantizeNormal(x, y, z) {
+  const l = Math.hypot(x, y, z);
+  const k = l > 1e-9 && Math.abs(l * l - 1) > UNIT_TOLERANCE / 2 ? 32767 / l : 32767;
+  return [x, y, z].map((v) => Math.max(-32767, Math.min(32767, Math.round(v * k))));
+}
+
+function quantize(json, bin) {
+  if (!singleBuffer(json)) return { json, bin };
+  const convert = new Map();
+  for (const [i, kind] of vertexAccessors(json)) {
+    const a = json.accessors[i];
+    if (a.componentType !== 5126 || a.sparse || a.bufferView === undefined) continue;
+    const { data } = readAccessor({ json, bin }, i);
+    if (kind === 'normal') {
+      const out = new Int16Array(a.count * 4);
+      for (let v = 0; v < a.count; v++) out.set(quantizeNormal(data[v * 3], data[v * 3 + 1], data[v * 3 + 2]), v * 4);
+      convert.set(i, { bytes: Buffer.from(out.buffer), byteStride: 8, accessor: { componentType: 5122, normalized: true } });
+    } else {
+      if (data.some((v) => v < 0 || v > 1)) continue;
+      const out = Uint16Array.from(data, (v) => Math.round(v * 65535));
+      convert.set(i, { bytes: Buffer.from(out.buffer), accessor: { componentType: 5123, normalized: true } });
+    }
+  }
+  if (!convert.size) return { json, bin };
+  const out = repack(json, bin, convert);
+  setQuantized(out.json, true);
+  return out;
 }
 
 function inlineBuffers(json, bin, path) {
@@ -113,6 +242,7 @@ export function copyGlb(src, dst, bytes) {
 }
 
 export function writeGlb(path, json, bin, writeFile) {
+  ({ json, bin } = quantize(json, bin));
   const shared = shareAnimations(path, json, bin);
   if (shared) ({ json, bin } = shared);
   const padding = (n) => (4 - (n % 4)) % 4;
