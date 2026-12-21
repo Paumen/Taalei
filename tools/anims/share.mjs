@@ -1,4 +1,4 @@
-import { readdirSync, statSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
 import { join, resolve, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readGlb, writeGlb, shareableBytes, viewHash, ANIMS } from '../../catalog/tools/glb.mjs';
@@ -7,7 +7,7 @@ const HELP = `share.mjs: store animation and skinned shape data used by more tha
   node tools/anims/share.mjs [--dry]
 Workfiles that move the same nodes form a group, and groups holding the same piece of data
 of 1 KB or more join; data two or more of them hold goes into one kits/anims/<group>.bin
-that they point to. Rewrites kits/anims and the animated workfiles. writeGlb points a workfile at
+that they point to, named in tools/anims/names.json by one model of the group. Rewrites kits/anims and the animated workfiles. writeGlb points a workfile at
 that data whenever it writes one.`;
 
 const args = process.argv.slice(2);
@@ -15,6 +15,8 @@ if (args.includes('--help')) { console.log(HELP); process.exit(0); }
 const dry = args.includes('--dry');
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const WORK = join(ROOT, 'kits/workfiles');
+const NAMES = Object.entries(JSON.parse(readFileSync(join(ROOT, 'tools/anims/names.json'), 'utf8')));
+const id = (m) => relative(WORK, m.file).replace(/\.glb$/, '');
 
 const files = [];
 const walk = (d) => { for (const f of readdirSync(d).sort()) { const p = join(d, f); if (statSync(p).isDirectory()) walk(p); else if (f.endsWith('.glb')) files.push(p); } };
@@ -57,7 +59,9 @@ for (const members of groups.values()) {
   for (const m of members) for (const h of m.views.keys()) count.set(h, (count.get(h) ?? 0) + 1);
   const shared = [...count].filter(([, n]) => n > 1).map(([h]) => h).sort();
   if (!shared.length) continue;
-  const name = `${relative(WORK, members[0].file).replace(/\.glb$/, '').replace('/', '-')}.bin`;
+  const named = NAMES.filter(([, model]) => members.some((m) => id(m) === model)).map(([n]) => n);
+  if (named.length !== 1) console.log(`${named.length ? `one group has ${named.join(', ')}` : `unnamed group of ${id(members[0])}`}: fix tools/anims/names.json`);
+  const name = `${named[0] ?? id(members[0]).replace('/', '-')}.bin`;
   const parts = [];
   let size = 0;
   index[name] = shared.map((h) => {
