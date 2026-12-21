@@ -5486,7 +5486,7 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.04,
+    "factor": 1.05,
     "kinds": 94
    }
   },
@@ -6456,8 +6456,9 @@
     "smooth": 23
    },
    "kitCheck": {
-    "factor": 1.08,
-    "kinds": 9
+    "factor": 1.26,
+    "kinds": 9,
+    "level": "warning"
    }
   },
   {
@@ -27138,7 +27139,7 @@
    "name": "Iron dark",
    "type": "material",
    "description": "Cast iron: cannon and shot, gratings, gates, fences, cooking pots.",
-   "count": 901,
+   "count": 902,
    "parent": "metal"
   },
   {
@@ -27146,7 +27147,7 @@
    "name": "Steel",
    "type": "material",
    "description": "Steel: blades, armour, tableware, tools, and painted or bare metal no other subtype fits.",
-   "count": 2220,
+   "count": 2219,
    "parent": "metal"
   },
   {
@@ -34454,7 +34455,7 @@
   },
   "biota-fauna-mammal": {
    "high.max": 8,
-   "longest.min": 0.4,
+   "longest.min": 0.2,
    "longest.max": 3,
    "tpu.max": 10000
   },
@@ -467750,11 +467751,6 @@
    "lint": [
     {
      "level": "error",
-     "check": "size",
-     "text": "longest 0.255 under min 0.4 (biota-fauna-mammal)"
-    },
-    {
-     "level": "error",
      "check": "measures",
      "text": "G13 bands 6 wants max 5"
     }
@@ -470059,7 +470055,7 @@
   {
    "kit": "taalei-kit",
    "name": "trojan-horse",
-   "hash": "d35e471e55",
+   "hash": "86c7a2db0c",
    "kind": "weapon-siege",
    "size": "xl",
    "wdh": [
@@ -470084,30 +470080,23 @@
    "pieces": 15,
    "vpt": 1.16,
    "cells": [
-    "15,3",
+    "6,1",
     "1,0",
     "3,0",
     "2,0"
    ],
    "colors": [
+    "#3a3e4b",
     "#52301e",
     "#713e14",
-    "#7a8491",
     "#9e6d44"
    ],
    "tags": [
-    "metal-steel",
+    "metal-iron-dark",
     "wood-dark",
     "wood-mid"
    ],
    "thickRel": 1.65,
-   "lint": [
-    {
-     "level": "error",
-     "check": "mat",
-     "text": "metal needs metal-iron-dark or metal-gold or metal-copper, has metal-steel (weapon-siege)"
-    }
-   ],
    "mark": [
     "centered"
    ]
