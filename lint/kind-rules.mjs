@@ -154,6 +154,10 @@ for (const { any, from } of matRules.has) mats.push(`needs ${any.join(' or ')}  
 if (VARS.mat.exemptKinds.some((k) => idUnder(kind, k))) block('materials', ['not checked: the kind is exempt']);
 else if (mats.length) block('materials', mats);
 
+block('glass', [checks.kindFields.get(kind).seethrough?.value
+  ? `may be see-through: ${VARS.glass.tag}  (G36)`
+  : `never see-through: no ${VARS.glass.tag}  (G36)`]);
+
 const bandLines = [];
 for (const [mat, { bands, from }] of checks.bands.get(kind)) {
   const groups = (Array.isArray(bands[0]) ? bands : [bands]).map((g) => g.join(' or ')).join(', and ');

@@ -9,6 +9,7 @@ export function load(path) {
     if (node.mesh === undefined) return;
     const w = world[ni];
     for (const prim of glb.json.meshes[node.mesh].primitives) {
+      if (prim.attributes.TEXCOORD_0 === undefined) continue;
       const P = readAccessor(glb, prim.attributes.POSITION).data, N = readAccessor(glb, prim.attributes.NORMAL).data, U = readAccessor(glb, prim.attributes.TEXCOORD_0).data;
       const count = P.length / 3, pos = [], nrm = [], uv = [];
       for (let i = 0; i < count; i++) {
