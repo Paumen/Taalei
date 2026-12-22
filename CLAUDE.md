@@ -18,6 +18,7 @@
 * Sub agents only run proven methods and flows. They get a task and do it, then they're done. The brief holds what they need: they don't reread canon, skills or docs, and don't run repeated fix-render-lint loops. No fresh checker on their work unless I or a skill ask for it. Sheepdog's agents are the exception: they follow its brief as written.
 
 ## key files
+* docs/style_brief.md is the one source for how a model should look (S1–S6). Other files point to it and don't restate it.
 * Asset and material rules live in docs/asset_style_guide.md and lint/*.
 * lint/golden.mjs holds the golden rules, the most critical repo rules, checked on every PR by .github/workflows/golden.yml: `node lint/golden.mjs`. A broken rule fails the PR check. The rules (R01–R12) are listed in §1 of docs/asset_style_guide.md.
 * lint/glb-lint.mjs checks glb files for glTF validity, geometry, z-fighting, shading and house rules: `node lint/glb-lint.mjs kits/workfiles [--only-problems] [--json out.json]`. Needs `npm install` first (gltf-validator, pinned in package.json).

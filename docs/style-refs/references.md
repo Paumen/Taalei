@@ -1,5 +1,7 @@
 # Style references
 
+The style itself is in docs/style_brief.md. This page is a record of past picks; where the two differ, the brief holds.
+
 Curated from the ★ and ✕✕ marks in tools/review/log.json (2026-10-30). The PO judged each marked change as a reference: good, maybe, bad, or can't judge from the angle. All picks, notes and ticked parts are in picks.json; the 31 good ones have a before/after render in img/ (left before, right after; top front, bottom back).
 
 Tally: ★ 31 good, 49 maybe, 53 bad, 1 can't judge, 6 unrated (note only). ✕✕ 10 bad, 1 maybe, 3 can't judge.

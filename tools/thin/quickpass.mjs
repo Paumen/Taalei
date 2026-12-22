@@ -288,6 +288,6 @@ for (const row of rows) {
 
 const passed = report.filter((r) => r.chosen);
 const lines = passed.filter((r) => r.sheet).map((r) => `- ${r.id.split('/')[1]} (${r.kind}): ${r.sheet}${r.closeup ? `, ${r.closeup}` : ''}`);
-writeFileSync(`${out}/checker.md`, `Judge these changed catalogue models. Per model: a before/after sheet at the same scale, and a close-up of the spots that moved.\n\n${lines.join('\n')}\n`);
+writeFileSync(`${out}/checker.md`, `Judge these changed catalogue models. Per model: a before/after sheet at the same scale, and a close-up of the spots that moved.\n\n${lines.join('\n')}\n\n${readFileSync('docs/style_brief.md', 'utf8')}`);
 console.log(`\n${report.length} models: ${passed.length} passed (${passed.filter((r) => r.chosen.mode === 'hidden').length} hidden, no visible change), ${report.length - passed.length} to the careful pass`);
 console.log(`checker list: ${out}/checker.md`);

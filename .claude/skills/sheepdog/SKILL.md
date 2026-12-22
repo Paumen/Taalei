@@ -17,9 +17,10 @@ family, or a kind carried in another's group; `--kind` picks a kind on purpose.
 `canon.md` binds: C06 (no new code comments), C08 (English), C12 (ask before
 reading git history or past PRs). `docs/asset_style_guide.md` decides
 materials, colours and sizes; `.claude/skills/catalog-assets/SKILL.md` §3–4
-say how bands and tags work. The agents get both as reading. The brief's
-style list and check question come from `tools/stylecheck/prompt.md`: change
-them there and here together.
+say how bands and tags work. The agents get both as reading. The
+style is `docs/style_brief.md`, which the agents read too. The brief's check
+question comes from `tools/stylecheck/prompt.md`: change it there and here
+together.
 
 ## 1. Fix run
 
