@@ -11,6 +11,7 @@ A kind says what a model *is*, before any material or colour question.
 | the tree, with the lint limits per kind | `lint/kinds.json` |
 | per kind: its description and its models | `catalog/data/tags.json`, rows of type `kind` |
 | display names | `catalog/data/kind-display.json` |
+| icons of the top-level kinds | `catalog/app/kind-icons.js` |
 | every tree change made so far | `tools/kinds/moves.json` |
 
 A kind's **description** in `catalog/data/tags.json` is its membership rule: it says what the kind may hold, and "Not:" says what it may not. It states the rule, not the members; the `models` list is the membership.

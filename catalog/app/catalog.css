@@ -378,6 +378,59 @@ a { color: var(--accent); }
   background: color-mix(in srgb, var(--accent) 22%, var(--kaart));
 }
 
+.kind-icon {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+h2 > .kind-icon,
+td > .kind-icon { margin: -4px 5px -4px 0; }
+
+.kind-icon-fill { fill: currentColor; stroke: none; }
+
+.tagrij:has(.kind-chip) { flex-wrap: wrap; }
+.tagbalk-knoppen:has(> .kind-chip) { flex: 1 0 100%; flex-wrap: wrap; }
+.tagbalk-knoppen:has(> .kind-chip) + .tagbalk-knoppen:not(:has(> .tagknop:not([hidden]))) { display: none; }
+
+.tagbalk-knoppen:has(> .kind-chip):has(> .tagbak:not([hidden]))::after {
+  content: '';
+  flex-basis: 100%;
+}
+
+.tagbalk-knoppen:has(> .kind-chip) > .tagbak {
+  order: 1;
+  max-width: 100%;
+  margin-left: 0;
+  padding-left: 5px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tagknop.kind-chip {
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  width: 33px;
+  height: 33px;
+  padding: 0;
+}
+
+.kind-chip.tagknop-ouder { border-right-color: var(--accent); }
+
+.kind-chip[data-uit]::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  border-top: 1.5px solid;
+  transform: rotate(-45deg);
+}
+
 .tagknop-open { border-color: var(--accent); color: var(--inkt); }
 
 .tagknop-ouder {

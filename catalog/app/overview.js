@@ -1,5 +1,6 @@
 import { buildLimits, KIND_FIELDS, idUnder } from '../../lint/rules.mjs?v=25511dc12e';
 import { stamped } from './stamps.js?v=04e3ee3113';
+import { kindIcon } from './kind-icons.js?v=5459ac5174';
 
 const load = (path) => fetch(stamped(path)).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
@@ -259,7 +260,7 @@ function drawKinds(table, rows) {
       const chips = (list, cls = '') => list.map((t) => `<span class="chip ${cls}">${esc(t)}</span>`).join('') || '';
       const models = r.own && r.own !== r.total ? `${r.total} <span class="extra" title="own">${r.own}</span>` : String(r.total);
       return `<tr data-id="${esc(r.id)}">`
-        + `<td class="${r.leaf ? '' : 'boom'}" ${r.leaf ? '' : 'tabindex="0"'} title="${esc(r.id)}" style="padding-left:${r.depth * 14}px"><span class="pijl">${arrow}</span>${esc(name)}</td>`
+        + `<td class="${r.leaf ? '' : 'boom'}" ${r.leaf ? '' : 'tabindex="0"'} title="${esc(r.id)}" style="padding-left:${r.depth * 14}px"><span class="pijl">${arrow}</span>${r.depth ? '' : kindIcon(r.id)}${esc(name)}</td>`
         + `<td class="n">${r.total ? models : DASH}</td>`
         + `<td class="n">${r.kits || DASH}</td>`
         + `<td>${limitCell(r.limits, r.id, 'high.min', 'high.max')}</td>`
