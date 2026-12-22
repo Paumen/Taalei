@@ -12,7 +12,7 @@ For a model of a given kind, every rule on its ancestor kinds also applies.
 |---|---|---|---|
 | `F01` | `material` | what it is **made of** | closed, parented |
 | `F02` | `kind` | what it **is** — form cohort | closed, hierarchical, **exactly one** |
-| `F03` | `size` | rough bbox: `s` `m` `l` | closed, measured |
+| `F03` | `size` | rough bbox: `xs` `s` `m` `l` `xl` | closed, measured |
 | `F04` | `tag` | kit/artist, theme, flags (`hero`, `plural`, `animation`, `comp`, `pickup`, `broken`, `piece`, `mounted`, etc.) | open |
 | `F11` | `attribute` | a property read off the model in steps (`storeys`, `style`, `grid`, `scale`) | closed, **at most one per attribute** |
 
@@ -25,7 +25,7 @@ For a model of a given kind, every rule on its ancestor kinds also applies.
 | `mat:<id>` | models carrying that material tag or a subtype of it |
 | `mat=<id>` | that material tag exactly |
 | `tag:<id>` | models carrying that open tag |
-| `size:<s\|m\|l>` | models measured at that size |
+| `size:<xs\|s\|m\|l\|xl>` | models measured at that size |
 | `<field><op><number>` | a recorded numeric field compared: `nmat>=5`, `tris<100`; ops `= > >= < <=` |
 | `D<nn>` | the models the definition's term matches |
 | `!<term>` | models the term does not match |
@@ -111,11 +111,11 @@ Everything measured off the mesh: extents, counts, pivots, band counts.
 
 One row per rule that asserts on one recorded field of one model, with `F05` terms in `when` and `except`.
 
-- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, `minWall` under it a warning, and `minWall` under 0.005 always an error.
+- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error. `minWall` under 0.005 is always an error, and under 0.006 a warning on kinds whose `thin.min` is over 0.005, vases left out.
 - **`G34`** — `minWall` is capped on thin-walled drinkware: 0.010 on glasses and cups, 0.013 on stemware, 0.016 on goblets, a warning. A model holding a liquid is exempt, since the drink reads as wall. It cannot see a thin stem under a thick wall.
 - **`G13`** — Bands are capped at `bands.max` on the kind in `lint/kinds.json` (per `F10`, 5 by default). A kind raises it only where several colours define the thing itself.
 - **`G36`** — Only kinds with `seethrough` in `lint/kinds.json` may carry `glass-transparent` (§4.3). Every other kind keeps its glass opaque.
-- **`I01`** — `thickRel`, the model's thickness against the median of its kind, warns below 0.5, on leaf kinds only. It points at parts that may be too thin (`S4b`).
+- **`I01`** — `thickRel`, the model's thickness against the median of its kind, warns below 0.5, on leaf kinds with at least 8 models only. It points at parts that may be too thin (`S4b`).
 
 Run `node lint/measures.mjs [row ids]`; `--help` says how the fields are measured.
 
@@ -244,12 +244,12 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 | `M17` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field \| kind:actor-worn-armor-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
 | `M18` | `*` fastener joining `stone`, `bone`, `metal-steel` to `wood` | `part:fastener` | is | `leather` |
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
-| `M24` | `kind:infra-vehicle-part` | `part:sail` | is | `textile-cloth:` |
+| `M24` | `kind:vehicle-water` | `part:sail` | is | `textile-cloth:` |
 | `M25` | `kind:vehicle-water` | `mat:wood` | min | 2 |
 | `M28` | `kind:writing-written-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
 | `M35` | `kind:buildpart-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
-| `M38` | `kind:buildpart-wall \| kind:buildpart-floor \| kind:resource-materials-components-structural-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
+| `M38` | `kind:buildpart-wall \| kind:buildpart-floor \| kind:resource-material-stock-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
 
 ### 4.3 See-through glass
 
@@ -310,7 +310,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B61` | `kind:biota-flora-tree & !kind:biota-flora-tree-conifer & !kind:biota-flora-tree-palm` | foliage | as `B59`, per canopy blob, to 0.85 at its bottom |
 | `B60` `B62` | the trees of `B59` and `B61` | trunk; for `B62` also branch | UV 0.80 where the foliage starts to 0.20 at the base |
 | `B63` | `kind:terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
-| `B64` `B65` `B66` | `kind:building`; `kind:buildpart-wall \| kind:barrier-wall`; `kind:vehicle & !kind:infra-vehicle-part` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
+| `B64` `B65` `B66` | `kind:building`; `kind:buildpart-wall \| kind:barrier-wall`; `kind:vehicle` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
 | `B67` `B68` `B69` | `kind:buildpart-roof`; `kind:barrier-fence`; `kind:buildpart-fixed-door \| kind:infra-platform-stilt \| kind:buildpart-pillar \| kind:buildpart-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
 | `B70` `B74` | `kind:biota-flora & !kind:biota-flora-tree & !kind:biota-fauna-coral`; `kind:biota-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
 | `B71` | `kind:biota-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |

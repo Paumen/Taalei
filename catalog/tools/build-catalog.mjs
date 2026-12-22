@@ -679,10 +679,8 @@ const thickMedian = new Map([...thickByKind].map(([kind, values]) => {
   return [kind, sorted.length % 2 ? sorted[Math.floor(mid)] : (sorted[mid - 1] + sorted[mid]) / 2];
 }));
 for (const row of rows.filter(thickPeer)) {
-  const parts = row.kind.split('-');
-  let n = parts.length;
-  while (n > 1 && thickByKind.get(parts.slice(0, n).join('-')).length < THICK_PEERS) n--;
-  row.thickRel = round(row.thick / thickMedian.get(parts.slice(0, n).join('-')), 2);
+  if (thickByKind.get(row.kind).length < THICK_PEERS) continue;
+  row.thickRel = round(row.thick / thickMedian.get(row.kind), 2);
 }
 
 LINT_CHECKS.kitScales = buildKitScales(rows, LINT_CHECKS);

@@ -18,7 +18,7 @@
      "palette.textile-cloth-dark": [
       "hunter"
      ],
-     "tpu.max": 30000,
+     "tpu.max": 15000,
      "mat.metal": [
       "metal-steel",
       "metal-gold",
@@ -102,8 +102,8 @@
         },
         {
          "id": "actor-worn-apparel-headgear",
-         "longest.min": 0.3,
-         "longest.max": 0.5
+         "longest.min": 0.35,
+         "longest.max": 0.6
         },
         {
          "id": "actor-worn-apparel-glove",
@@ -694,7 +694,7 @@
      "children": [
       {
        "id": "decor-monument-statue",
-       "longest.min": 0.2,
+       "longest.min": 0.1,
        "longest.max": 2.5,
        "thin.min": 0.005,
        "tpu.max": 10000
@@ -1029,6 +1029,10 @@
        "longest.min": 2,
        "longest.max": 4.5,
        "scale": {
+        "small": {
+         "longest.min": 0.7,
+         "longest.max": 0.9
+        },
         "big": 2
        },
        "tpu.max": 2500
@@ -3226,8 +3230,8 @@
         },
         {
          "id": "buildpart-fixed-door-double",
-         "high.min": 0.7,
-         "high.max": 1.3,
+         "high.min": 0.8,
+         "high.max": 1.6,
          "thin.min": 0.012
         }
        ]
@@ -3732,7 +3736,13 @@
     {
      "id": "weapon-explosives",
      "longest.min": 0.1,
-     "longest.max": 1.4,
+     "longest.max": 0.35,
+     "scale": {
+      "big": {
+       "longest.min": 1,
+       "longest.max": 1.6
+      }
+     },
      "thin.min": 0.012
     },
     {

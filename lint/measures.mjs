@@ -18,8 +18,7 @@ minWall  thinnest wall: rays from sampled faces into the part to the first
 thick    twice the mean depth of the solid over the middle extent; the solid
          is all not seen from at or above the horizon, gaps under about 7% of
          the longest extent closed. thickRel divides by the median of the
-         deepest kind with at least 8 models, plural, piece, comp and set
-         left out.
+         kind; none under 8 models, plural, piece, comp and set left out.
 leaf     1 when the kind has no children in lint/kinds.json.`;
 
 if (process.argv.includes('--help')) {
