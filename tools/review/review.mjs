@@ -146,7 +146,7 @@ const strength = (value, mid, high) => (value >= high ? 'strong' : value >= mid 
 
 function diff(model, base, tagsBefore, tagsAfter, beforeFile) {
   const path = `${WORK}/${model}.glb`;
-  const before = beforeFile ? facts(readFileSync(resolve(ROOT, beforeFile)), resolve(ROOT, beforeFile)) : facts(atRef(base, path));
+  const before = beforeFile ? facts(readFileSync(resolve(ROOT, beforeFile)), resolve(ROOT, beforeFile)) : facts(atRef(base, path), join(ROOT, path));
   const after = facts(existsSync(join(ROOT, path)) ? readFileSync(join(ROOT, path)) : null, join(ROOT, path));
   const types = new Set();
   const out = [];
