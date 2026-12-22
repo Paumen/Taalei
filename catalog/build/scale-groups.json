@@ -128960,6 +128960,40 @@
     ]
    },
    {
+    "slug": "quat-ruins",
+    "model": "rail-corner",
+    "hash": "d3c386cd79",
+    "wdh": [
+     0.6,
+     0.6,
+     0.3
+    ],
+    "tags": [
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "rail",
+    "hash": "8670b2d406",
+    "wdh": [
+     0.2,
+     1,
+     0.3
+    ],
+    "tags": [
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
     "slug": "rgs-proto",
     "model": "railing-corner",
     "hash": "c2939ed1ca",
@@ -135996,161 +136030,6 @@
   ]
  },
  {
-  "slug": "buildpart-fixed-door-double",
-  "name": "Buildpart › Fixed › Door › Double",
-  "category": "build-prefab",
-  "limits": {
-   "high.min": 0.7,
-   "high.max": 1.3,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 10000
-  },
-  "items": [
-   {
-    "slug": "ken-proto",
-    "collection": "ken-mini",
-    "model": "door-sliding-double-wide",
-    "hash": "df20d88598",
-    "wdh": [
-     1.4,
-     0.35,
-     0.8
-    ],
-    "tags": [
-     "ken",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "ken-proto",
-    "collection": "ken-mini",
-    "model": "door-sliding-double",
-    "hash": "be97b0271b",
-    "wdh": [
-     0.9,
-     0.35,
-     0.8
-    ],
-    "tags": [
-     "ken",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "door-double-closed",
-    "hash": "b86ab7a021",
-    "wdh": [
-     0.6,
-     0.1,
-     0.8
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "door-double-half",
-    "hash": "c5eb3de254",
-    "wdh": [
-     0.6,
-     0.1,
-     0.8
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "door-double",
-    "hash": "e0e54517de",
-    "wdh": [
-     0.6,
-     0.1,
-     0.8
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "door-double",
-    "hash": "30964d8863",
-    "wdh": [
-     0.7,
-     0.1,
-     0.85
-    ],
-    "tags": [
-     "metal-gold",
-     "qua",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "quat-ruins",
-    "model": "doors-gothic",
-    "hash": "a013f473f5",
-    "wdh": [
-     1.15,
-     0.15,
-     1.6
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "metal-iron-mid",
-     "qua",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#59534e",
-     "#713e14",
-     "#9e6d44"
-    ]
-   }
-  ]
- },
- {
   "slug": "infra-route-ramp",
   "name": "Infra › Route › Ramp",
   "category": "build-prefab",
@@ -136472,6 +136351,251 @@
     ],
     "colors": [
      "#713e14"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "buildpart-fixed-door-double",
+  "name": "Buildpart › Fixed › Door › Double",
+  "category": "build-prefab",
+  "limits": {
+   "high.min": 0.7,
+   "high.max": 1.3,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 10000
+  },
+  "items": [
+   {
+    "slug": "ken-proto",
+    "collection": "ken-mini",
+    "model": "door-sliding-double-wide",
+    "hash": "df20d88598",
+    "wdh": [
+     1.4,
+     0.35,
+     0.8
+    ],
+    "tags": [
+     "ken",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "ken-proto",
+    "collection": "ken-mini",
+    "model": "door-sliding-double",
+    "hash": "be97b0271b",
+    "wdh": [
+     0.9,
+     0.35,
+     0.8
+    ],
+    "tags": [
+     "ken",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "door-double-closed",
+    "hash": "b86ab7a021",
+    "wdh": [
+     0.6,
+     0.1,
+     0.8
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "door-double-half",
+    "hash": "c5eb3de254",
+    "wdh": [
+     0.6,
+     0.1,
+     0.8
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "door-double",
+    "hash": "e0e54517de",
+    "wdh": [
+     0.6,
+     0.1,
+     0.8
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "door-double",
+    "hash": "30964d8863",
+    "wdh": [
+     0.7,
+     0.1,
+     0.85
+    ],
+    "tags": [
+     "metal-gold",
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "doors-gothic-covered",
+    "hash": "0083fc0f49",
+    "wdh": [
+     1.25,
+     0.15,
+     1.6
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "metal-iron-mid",
+     "qua",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#59534e",
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "doors-gothic",
+    "hash": "a013f473f5",
+    "wdh": [
+     1.15,
+     0.15,
+     1.6
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "metal-iron-mid",
+     "qua",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#59534e",
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "doors-round-covered",
+    "hash": "ba4d124c44",
+    "wdh": [
+     1.25,
+     0.15,
+     1.5
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "metal-iron-mid",
+     "qua",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#59534e",
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-scifi-mod",
+    "model": "door-double",
+    "hash": "155f9f319c",
+    "wdh": [
+     0.9,
+     0.15,
+     0.95
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "quat-textured",
+    "model": "door-double",
+    "hash": "aca02c62d7",
+    "wdh": [
+     0.65,
+     0.1,
+     0.85
+    ],
+    "tags": [
+     "glass-clear",
+     "qua",
+     "stone-masonry-light",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#b5d5e3",
+     "#dbd0b5"
     ]
    }
   ]
@@ -137608,390 +137732,6 @@
   ]
  },
  {
-  "slug": "buildpart-window",
-  "name": "Buildpart › Window",
-  "category": "build-prefab",
-  "byLongest": true,
-  "limits": {
-   "high.max": 8,
-   "longest.min": 0.35,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "items": [
-   {
-    "slug": "emace-village",
-    "collection": "emace",
-    "model": "shutter",
-    "hash": "a4c894f02a",
-    "wdh": [
-     0.7,
-     0.15,
-     0.4
-    ],
-    "tags": [
-     "mounted",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "emace-village",
-    "collection": "emace",
-    "model": "shutters-wide",
-    "hash": "ce5aa4166b",
-    "wdh": [
-     1.1,
-     0.35,
-     0.5
-    ],
-    "tags": [
-     "mounted",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "emace-village",
-    "collection": "emace",
-    "model": "shutters",
-    "hash": "9e95fcf4af",
-    "wdh": [
-     1.05,
-     0.2,
-     0.5
-    ],
-    "tags": [
-     "mounted",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "fs-house",
-    "collection": "fs-buildings",
-    "model": "shutter",
-    "hash": "f93e090ef3",
-    "wdh": [
-     0.25,
-     0.03,
-     0.8
-    ],
-    "tags": [
-     "fs",
-     "mounted",
-     "wood-mid"
-    ],
-    "colors": [
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "lpa-desert",
-    "model": "shutter-a",
-    "hash": "f7434d49ca",
-    "wdh": [
-     0.25,
-     0.05,
-     0.4
-    ],
-    "tags": [
-     "lpa",
-     "metal-iron-dark",
-     "mounted",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "lpa-desert",
-    "model": "shutter-b",
-    "hash": "ce17b88818",
-    "wdh": [
-     0.25,
-     0.05,
-     0.4
-    ],
-    "tags": [
-     "lpa",
-     "metal-iron-dark",
-     "mounted",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "window-large-b",
-    "hash": "672199758a",
-    "wdh": [
-     0.6,
-     0.05,
-     0.55
-    ],
-    "tags": [
-     "glass-clear",
-     "modern",
-     "mounted",
-     "plastic",
-     "qua"
-    ],
-    "colors": [
-     "#b5d5e3",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "window-large",
-    "hash": "92aba765eb",
-    "wdh": [
-     0.6,
-     0.05,
-     0.55
-    ],
-    "tags": [
-     "glass-clear",
-     "modern",
-     "mounted",
-     "plastic",
-     "qua"
-    ],
-    "colors": [
-     "#b5d5e3",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "window-round-b",
-    "hash": "d6101a7ecf",
-    "wdh": [
-     0.3,
-     0.05,
-     0.55
-    ],
-    "tags": [
-     "glass-clear",
-     "modern",
-     "mounted",
-     "plastic",
-     "qua"
-    ],
-    "colors": [
-     "#b5d5e3",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "window-round",
-    "hash": "c02fa16897",
-    "wdh": [
-     0.3,
-     0.05,
-     0.55
-    ],
-    "tags": [
-     "glass-clear",
-     "modern",
-     "mounted",
-     "plastic",
-     "qua"
-    ],
-    "colors": [
-     "#b5d5e3",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "window-small-b",
-    "hash": "75aed27b3f",
-    "wdh": [
-     0.3,
-     0.05,
-     0.4
-    ],
-    "tags": [
-     "glass-clear",
-     "modern",
-     "mounted",
-     "plastic",
-     "qua"
-    ],
-    "colors": [
-     "#b5d5e3",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "window-small",
-    "hash": "0e77f2c731",
-    "wdh": [
-     0.35,
-     0.07,
-     0.5
-    ],
-    "tags": [
-     "glass-clear",
-     "modern",
-     "mounted",
-     "plastic",
-     "qua"
-    ],
-    "colors": [
-     "#b5d5e3",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "quat-medieval",
-    "collection": "quat-medieval",
-    "model": "window-2",
-    "hash": "9a566e129a",
-    "wdh": [
-     0.5,
-     0.15,
-     0.6
-    ],
-    "tags": [
-     "glass-clear",
-     "mounted",
-     "qua",
-     "stone-masonry-dark",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#57493d",
-     "#713e14",
-     "#9e6d44",
-     "#b5d5e3"
-    ]
-   },
-   {
-    "slug": "rgp-medieval",
-    "collection": "rgp",
-    "model": "window-frame",
-    "hash": "e2010346eb",
-    "wdh": [
-     0.3,
-     0.07,
-     0.4
-    ],
-    "tags": [
-     "glass-clear",
-     "mounted",
-     "rgp",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#b5d5e3"
-    ]
-   },
-   {
-    "slug": "rgp-medieval",
-    "collection": "rgp",
-    "model": "window-round",
-    "hash": "814050b37f",
-    "wdh": [
-     0.35,
-     0.06,
-     0.35
-    ],
-    "tags": [
-     "glass-clear",
-     "mounted",
-     "rgp",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#b5d5e3"
-    ]
-   },
-   {
-    "slug": "rgp-medieval",
-    "collection": "rgp",
-    "model": "window-shutter-strapped",
-    "hash": "0b5e2e7e54",
-    "wdh": [
-     0.4,
-     0.08,
-     0.4
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "mounted",
-     "rgp",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "rgp-medieval",
-    "collection": "rgp",
-    "model": "window-shutter",
-    "hash": "78bb186b74",
-    "wdh": [
-     0.5,
-     0.15,
-     0.4
-    ],
-    "tags": [
-     "glass-clear",
-     "metal-iron-dark",
-     "mounted",
-     "rgp",
-     "wood-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#b5d5e3"
-    ]
-   },
-   {
-    "slug": "styloo-school",
-    "model": "window",
-    "hash": "c117fe3bda",
-    "wdh": [
-     0.45,
-     0.08,
-     0.6
-    ],
-    "tags": [
-     "glass-clear",
-     "mounted",
-     "sty",
-     "wood-mid"
-    ],
-    "colors": [
-     "#9e6d44",
-     "#b5d5e3"
-    ]
-   }
-  ]
- },
- {
   "slug": "infra-route-tunnel",
   "name": "Infra › Route › Tunnel",
   "category": "build-prefab",
@@ -138800,6 +138540,455 @@
     ],
     "colors": [
      "#88735f"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "buildpart-window",
+  "name": "Buildpart › Window",
+  "category": "build-prefab",
+  "byLongest": true,
+  "limits": {
+   "high.max": 8,
+   "longest.min": 0.35,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "items": [
+   {
+    "slug": "emace-village",
+    "collection": "emace",
+    "model": "shutter",
+    "hash": "a4c894f02a",
+    "wdh": [
+     0.7,
+     0.15,
+     0.4
+    ],
+    "tags": [
+     "mounted",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "emace-village",
+    "collection": "emace",
+    "model": "shutters-wide",
+    "hash": "ce5aa4166b",
+    "wdh": [
+     1.1,
+     0.35,
+     0.5
+    ],
+    "tags": [
+     "mounted",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "emace-village",
+    "collection": "emace",
+    "model": "shutters",
+    "hash": "9e95fcf4af",
+    "wdh": [
+     1.05,
+     0.2,
+     0.5
+    ],
+    "tags": [
+     "mounted",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "fs-house",
+    "collection": "fs-buildings",
+    "model": "shutter-louvered",
+    "hash": "41c2ad2838",
+    "wdh": [
+     0.25,
+     0.03,
+     0.8
+    ],
+    "tags": [
+     "fs",
+     "mounted",
+     "wood-mid"
+    ],
+    "colors": [
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "fs-house",
+    "collection": "fs-buildings",
+    "model": "shutter",
+    "hash": "f93e090ef3",
+    "wdh": [
+     0.25,
+     0.03,
+     0.8
+    ],
+    "tags": [
+     "fs",
+     "mounted",
+     "wood-mid"
+    ],
+    "colors": [
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "lpa-desert",
+    "model": "shutter-a",
+    "hash": "f7434d49ca",
+    "wdh": [
+     0.25,
+     0.05,
+     0.4
+    ],
+    "tags": [
+     "lpa",
+     "metal-iron-dark",
+     "mounted",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "lpa-desert",
+    "model": "shutter-b",
+    "hash": "ce17b88818",
+    "wdh": [
+     0.25,
+     0.05,
+     0.4
+    ],
+    "tags": [
+     "lpa",
+     "metal-iron-dark",
+     "mounted",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "window-large-b",
+    "hash": "672199758a",
+    "wdh": [
+     0.6,
+     0.05,
+     0.55
+    ],
+    "tags": [
+     "glass-clear",
+     "modern",
+     "mounted",
+     "plastic",
+     "qua"
+    ],
+    "colors": [
+     "#b5d5e3",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "window-large",
+    "hash": "92aba765eb",
+    "wdh": [
+     0.6,
+     0.05,
+     0.55
+    ],
+    "tags": [
+     "glass-clear",
+     "modern",
+     "mounted",
+     "plastic",
+     "qua"
+    ],
+    "colors": [
+     "#b5d5e3",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "window-round-b",
+    "hash": "d6101a7ecf",
+    "wdh": [
+     0.3,
+     0.05,
+     0.55
+    ],
+    "tags": [
+     "glass-clear",
+     "modern",
+     "mounted",
+     "plastic",
+     "qua"
+    ],
+    "colors": [
+     "#b5d5e3",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "window-round",
+    "hash": "c02fa16897",
+    "wdh": [
+     0.3,
+     0.05,
+     0.55
+    ],
+    "tags": [
+     "glass-clear",
+     "modern",
+     "mounted",
+     "plastic",
+     "qua"
+    ],
+    "colors": [
+     "#b5d5e3",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "window-small-b",
+    "hash": "75aed27b3f",
+    "wdh": [
+     0.3,
+     0.05,
+     0.4
+    ],
+    "tags": [
+     "glass-clear",
+     "modern",
+     "mounted",
+     "plastic",
+     "qua"
+    ],
+    "colors": [
+     "#b5d5e3",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "window-small",
+    "hash": "0e77f2c731",
+    "wdh": [
+     0.35,
+     0.07,
+     0.5
+    ],
+    "tags": [
+     "glass-clear",
+     "modern",
+     "mounted",
+     "plastic",
+     "qua"
+    ],
+    "colors": [
+     "#b5d5e3",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-medieval",
+    "collection": "quat-medieval",
+    "model": "window-2",
+    "hash": "9a566e129a",
+    "wdh": [
+     0.5,
+     0.15,
+     0.6
+    ],
+    "tags": [
+     "glass-clear",
+     "mounted",
+     "qua",
+     "stone-masonry-dark",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#57493d",
+     "#713e14",
+     "#9e6d44",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "quat-textured",
+    "model": "window-awning",
+    "hash": "df1226f9b5",
+    "wdh": [
+     0.4,
+     0.25,
+     0.55
+    ],
+    "tags": [
+     "glass-clear",
+     "mounted",
+     "qua",
+     "textile-cloth-dark",
+     "textile-cloth-light",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#713e14",
+     "#7a3525",
+     "#9e6d44",
+     "#b5d5e3",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-textured",
+    "model": "window",
+    "hash": "f1f8e98afb",
+    "wdh": [
+     0.35,
+     0.1,
+     0.4
+    ],
+    "tags": [
+     "glass-clear",
+     "mounted",
+     "qua",
+     "wood-mid"
+    ],
+    "colors": [
+     "#9e6d44",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "rgp-medieval",
+    "collection": "rgp",
+    "model": "window-frame",
+    "hash": "e2010346eb",
+    "wdh": [
+     0.3,
+     0.07,
+     0.4
+    ],
+    "tags": [
+     "glass-clear",
+     "mounted",
+     "rgp",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "rgp-medieval",
+    "collection": "rgp",
+    "model": "window-round",
+    "hash": "814050b37f",
+    "wdh": [
+     0.35,
+     0.06,
+     0.35
+    ],
+    "tags": [
+     "glass-clear",
+     "mounted",
+     "rgp",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "rgp-medieval",
+    "collection": "rgp",
+    "model": "window-shutter-strapped",
+    "hash": "0b5e2e7e54",
+    "wdh": [
+     0.4,
+     0.08,
+     0.4
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "mounted",
+     "rgp",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "rgp-medieval",
+    "collection": "rgp",
+    "model": "window-shutter",
+    "hash": "78bb186b74",
+    "wdh": [
+     0.5,
+     0.15,
+     0.4
+    ],
+    "tags": [
+     "glass-clear",
+     "metal-iron-dark",
+     "mounted",
+     "rgp",
+     "wood-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "styloo-school",
+    "model": "window",
+    "hash": "c117fe3bda",
+    "wdh": [
+     0.45,
+     0.08,
+     0.6
+    ],
+    "tags": [
+     "glass-clear",
+     "mounted",
+     "sty",
+     "wood-mid"
+    ],
+    "colors": [
+     "#9e6d44",
+     "#b5d5e3"
     ]
    }
   ]
@@ -139803,503 +139992,6 @@
   ]
  },
  {
-  "slug": "buildpart-stairs-step",
-  "name": "Buildpart › Stairs › Step",
-  "category": "build-prefab",
-  "byLongest": true,
-  "limits": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "items": [
-   {
-    "slug": "avra-nature",
-    "collection": "avra",
-    "model": "steps-dirt",
-    "hash": "76ae02565c",
-    "wdh": [
-     1,
-     1.05,
-     0.55
-    ],
-    "tags": [
-     "earth-soil",
-     "leaf-light",
-     "stone-rock",
-     "wood-dark"
-    ],
-    "colors": [
-     "#57493d",
-     "#66852a",
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "emace-village",
-    "collection": "emace",
-    "model": "cobble-stairs",
-    "hash": "9c6b8987e1",
-    "wdh": [
-     0.5,
-     1,
-     0.5
-    ],
-    "tags": [
-     "grid-1x0-5x0-5",
-     "stone-masonry-mid",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "emace-village",
-    "collection": "emace",
-    "model": "step",
-    "hash": "0c1ca29adc",
-    "wdh": [
-     0.75,
-     0.3,
-     0.2
-    ],
-    "tags": [
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#713e14",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "fs-house",
-    "collection": "fs-buildings",
-    "model": "stairs",
-    "hash": "6ea5743812",
-    "wdh": [
-     0.5,
-     0.5,
-     0.5
-    ],
-    "tags": [
-     "fs",
-     "grid-0-5x0-5x0-5",
-     "stone-masonry-light",
-     "wood-mid"
-    ],
-    "colors": [
-     "#9e6d44",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "fs-town",
-    "collection": "fs-modular",
-    "model": "stone-steps-side-a",
-    "hash": "f513c26f71",
-    "wdh": [
-     0.5,
-     1,
-     0.5
-    ],
-    "tags": [
-     "fs",
-     "grid-1x0-5x0-5",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "fs-town",
-    "collection": "fs-modular",
-    "model": "stone-steps-side-b",
-    "hash": "aefda4d1f1",
-    "wdh": [
-     0.5,
-     1,
-     0.5
-    ],
-    "tags": [
-     "fs",
-     "grid-1x0-5x0-5",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "fs-town",
-    "collection": "fs-modular",
-    "model": "stone-steps",
-    "hash": "90474c4de2",
-    "wdh": [
-     0.5,
-     1,
-     0.5
-    ],
-    "tags": [
-     "fs",
-     "grid-1x0-5x0-5",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "fs-town",
-    "collection": "fs-modular",
-    "model": "wood-steps-stucco",
-    "hash": "993f8825ab",
-    "wdh": [
-     0.5,
-     1,
-     0.5
-    ],
-    "tags": [
-     "fs",
-     "grid-1x0-5x0-5",
-     "stone-masonry-light",
-     "wood-light"
-    ],
-    "colors": [
-     "#ca9f6e",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "fs-town",
-    "collection": "fs-modular",
-    "model": "wood-steps",
-    "hash": "1ce07f1324",
-    "wdh": [
-     0.5,
-     1,
-     0.5
-    ],
-    "tags": [
-     "fs",
-     "grid-1x0-5x0-5",
-     "wood-light"
-    ],
-    "colors": [
-     "#ca9f6e"
-    ]
-   },
-   {
-    "slug": "ken-arena",
-    "collection": "ken-mini",
-    "model": "stairs-corner-inner",
-    "hash": "eb8bd08946",
-    "wdh": [
-     1,
-     1,
-     0.5
-    ],
-    "tags": [
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-arena",
-    "collection": "ken-mini",
-    "model": "stairs-corner",
-    "hash": "7fb148061f",
-    "wdh": [
-     1,
-     1,
-     0.5
-    ],
-    "tags": [
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-arena",
-    "collection": "ken-mini",
-    "model": "stairs",
-    "hash": "0b07b4bffd",
-    "wdh": [
-     1,
-     1,
-     0.5
-    ],
-    "tags": [
-     "grid-1x1x0-5",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-skate",
-    "collection": "ken-mini",
-    "model": "steps",
-    "hash": "960f099b31",
-    "wdh": [
-     1,
-     1,
-     0.4
-    ],
-    "tags": [
-     "ken",
-     "metal-iron-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "stairs-corner-inner",
-    "hash": "6b6fca1373",
-    "wdh": [
-     1,
-     1,
-     0.3
-    ],
-    "tags": [
-     "ken",
-     "metal-iron-dark",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "stairs-corner",
-    "hash": "2170a443c7",
-    "wdh": [
-     1,
-     1,
-     0.3
-    ],
-    "tags": [
-     "ken",
-     "metal-iron-dark",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "stairs-small-edge-handrail",
-    "hash": "a2583f4da0",
-    "wdh": [
-     1,
-     0.4,
-     0.7
-    ],
-    "tags": [
-     "ken",
-     "metal-iron-dark",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "stairs-small-edges-handrail",
-    "hash": "9ca79e6ed7",
-    "wdh": [
-     1,
-     0.4,
-     0.7
-    ],
-    "tags": [
-     "ken",
-     "metal-iron-dark",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "stairs-small-edges",
-    "hash": "2876c71deb",
-    "wdh": [
-     1,
-     0.4,
-     0.4
-    ],
-    "tags": [
-     "ken",
-     "metal-iron-dark",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "stairs",
-    "hash": "2bbec9021f",
-    "wdh": [
-     1,
-     1,
-     0.3
-    ],
-    "tags": [
-     "ken",
-     "metal-iron-dark",
-     "metal-steel",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "ken-town",
-    "collection": "ken-village",
-    "model": "stairs-full-corner-inner",
-    "hash": "e14c0555ee",
-    "wdh": [
-     1,
-     1,
-     0.5
-    ],
-    "tags": [
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-town",
-    "collection": "ken-village",
-    "model": "stairs-full-corner-outer",
-    "hash": "e335cd1c44",
-    "wdh": [
-     1,
-     1,
-     0.5
-    ],
-    "tags": [
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-town",
-    "collection": "ken-village",
-    "model": "stairs-full",
-    "hash": "43ff13c31a",
-    "wdh": [
-     1,
-     1,
-     0.5
-    ],
-    "tags": [
-     "grid-1x1x0-5",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "lpa-west",
-    "model": "small-stairs",
-    "hash": "a5fcc23704",
-    "wdh": [
-     1.05,
-     0.75,
-     0.25
-    ],
-    "tags": [
-     "lpa",
-     "wood-dark",
-     "wood-light"
-    ],
-    "colors": [
-     "#713e14",
-     "#ca9f6e"
-    ]
-   },
-   {
-    "slug": "pm-store",
-    "model": "stairs",
-    "hash": "b3119a3032",
-    "wdh": [
-     1,
-     1,
-     0.5
-    ],
-    "tags": [
-     "grid-1x1x0-5",
-     "pm",
-     "stone-masonry-light",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#dbd0b5"
-    ]
-   }
-  ]
- },
- {
   "slug": "buildpart-floor",
   "name": "Buildpart › Floor",
   "category": "build-prefab",
@@ -140819,6 +140511,540 @@
     "colors": [
      "#1564a4",
      "#57493d",
+     "#88735f"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "buildpart-stairs-step",
+  "name": "Buildpart › Stairs › Step",
+  "category": "build-prefab",
+  "byLongest": true,
+  "limits": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "items": [
+   {
+    "slug": "avra-nature",
+    "collection": "avra",
+    "model": "steps-dirt",
+    "hash": "76ae02565c",
+    "wdh": [
+     1,
+     1.05,
+     0.55
+    ],
+    "tags": [
+     "earth-soil",
+     "leaf-light",
+     "stone-rock",
+     "wood-dark"
+    ],
+    "colors": [
+     "#57493d",
+     "#66852a",
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "emace-village",
+    "collection": "emace",
+    "model": "cobble-stairs",
+    "hash": "9c6b8987e1",
+    "wdh": [
+     0.5,
+     1,
+     0.5
+    ],
+    "tags": [
+     "grid-1x0-5x0-5",
+     "stone-masonry-mid",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "emace-village",
+    "collection": "emace",
+    "model": "step",
+    "hash": "0c1ca29adc",
+    "wdh": [
+     0.75,
+     0.3,
+     0.2
+    ],
+    "tags": [
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "fs-house",
+    "collection": "fs-buildings",
+    "model": "stairs",
+    "hash": "6ea5743812",
+    "wdh": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "tags": [
+     "fs",
+     "grid-0-5x0-5x0-5",
+     "stone-masonry-light",
+     "wood-mid"
+    ],
+    "colors": [
+     "#9e6d44",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "fs-town",
+    "collection": "fs-modular",
+    "model": "stone-steps-side-a",
+    "hash": "f513c26f71",
+    "wdh": [
+     0.5,
+     1,
+     0.5
+    ],
+    "tags": [
+     "fs",
+     "grid-1x0-5x0-5",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "fs-town",
+    "collection": "fs-modular",
+    "model": "stone-steps-side-b",
+    "hash": "aefda4d1f1",
+    "wdh": [
+     0.5,
+     1,
+     0.5
+    ],
+    "tags": [
+     "fs",
+     "grid-1x0-5x0-5",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "fs-town",
+    "collection": "fs-modular",
+    "model": "stone-steps",
+    "hash": "90474c4de2",
+    "wdh": [
+     0.5,
+     1,
+     0.5
+    ],
+    "tags": [
+     "fs",
+     "grid-1x0-5x0-5",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "fs-town",
+    "collection": "fs-modular",
+    "model": "wood-steps-stucco",
+    "hash": "993f8825ab",
+    "wdh": [
+     0.5,
+     1,
+     0.5
+    ],
+    "tags": [
+     "fs",
+     "grid-1x0-5x0-5",
+     "stone-masonry-light",
+     "wood-light"
+    ],
+    "colors": [
+     "#ca9f6e",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "fs-town",
+    "collection": "fs-modular",
+    "model": "wood-steps",
+    "hash": "1ce07f1324",
+    "wdh": [
+     0.5,
+     1,
+     0.5
+    ],
+    "tags": [
+     "fs",
+     "grid-1x0-5x0-5",
+     "wood-light"
+    ],
+    "colors": [
+     "#ca9f6e"
+    ]
+   },
+   {
+    "slug": "kay-proto",
+    "collection": "kay-play",
+    "model": "stairs-half",
+    "hash": "5ffe6eb072",
+    "wdh": [
+     0.5,
+     1,
+     0.5
+    ],
+    "tags": [
+     "grid-1x0-5x0-5",
+     "kay",
+     "modern",
+     "plastic"
+    ],
+    "colors": [
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-arena",
+    "collection": "ken-mini",
+    "model": "stairs-corner-inner",
+    "hash": "eb8bd08946",
+    "wdh": [
+     1,
+     1,
+     0.5
+    ],
+    "tags": [
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-arena",
+    "collection": "ken-mini",
+    "model": "stairs-corner",
+    "hash": "7fb148061f",
+    "wdh": [
+     1,
+     1,
+     0.5
+    ],
+    "tags": [
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-arena",
+    "collection": "ken-mini",
+    "model": "stairs",
+    "hash": "0b07b4bffd",
+    "wdh": [
+     1,
+     1,
+     0.5
+    ],
+    "tags": [
+     "grid-1x1x0-5",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-skate",
+    "collection": "ken-mini",
+    "model": "steps",
+    "hash": "960f099b31",
+    "wdh": [
+     1,
+     1,
+     0.4
+    ],
+    "tags": [
+     "ken",
+     "metal-iron-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "stairs-corner-inner",
+    "hash": "6b6fca1373",
+    "wdh": [
+     1,
+     1,
+     0.3
+    ],
+    "tags": [
+     "ken",
+     "metal-iron-dark",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "stairs-corner",
+    "hash": "2170a443c7",
+    "wdh": [
+     1,
+     1,
+     0.3
+    ],
+    "tags": [
+     "ken",
+     "metal-iron-dark",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "stairs-small-edge-handrail",
+    "hash": "a2583f4da0",
+    "wdh": [
+     1,
+     0.4,
+     0.7
+    ],
+    "tags": [
+     "ken",
+     "metal-iron-dark",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "stairs-small-edges-handrail",
+    "hash": "9ca79e6ed7",
+    "wdh": [
+     1,
+     0.4,
+     0.7
+    ],
+    "tags": [
+     "ken",
+     "metal-iron-dark",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "stairs-small-edges",
+    "hash": "2876c71deb",
+    "wdh": [
+     1,
+     0.4,
+     0.4
+    ],
+    "tags": [
+     "ken",
+     "metal-iron-dark",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "stairs",
+    "hash": "2bbec9021f",
+    "wdh": [
+     1,
+     1,
+     0.3
+    ],
+    "tags": [
+     "ken",
+     "metal-iron-dark",
+     "metal-steel",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "ken-town",
+    "collection": "ken-village",
+    "model": "stairs-full-corner-inner",
+    "hash": "e14c0555ee",
+    "wdh": [
+     1,
+     1,
+     0.5
+    ],
+    "tags": [
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-town",
+    "collection": "ken-village",
+    "model": "stairs-full-corner-outer",
+    "hash": "e335cd1c44",
+    "wdh": [
+     1,
+     1,
+     0.5
+    ],
+    "tags": [
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-town",
+    "collection": "ken-village",
+    "model": "stairs-full",
+    "hash": "43ff13c31a",
+    "wdh": [
+     1,
+     1,
+     0.5
+    ],
+    "tags": [
+     "grid-1x1x0-5",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "lpa-west",
+    "model": "small-stairs",
+    "hash": "a5fcc23704",
+    "wdh": [
+     1.05,
+     0.75,
+     0.25
+    ],
+    "tags": [
+     "lpa",
+     "wood-dark",
+     "wood-light"
+    ],
+    "colors": [
+     "#713e14",
+     "#ca9f6e"
+    ]
+   },
+   {
+    "slug": "pm-store",
+    "model": "stairs",
+    "hash": "b3119a3032",
+    "wdh": [
+     1,
+     1,
+     0.5
+    ],
+    "tags": [
+     "grid-1x1x0-5",
+     "pm",
+     "stone-masonry-light",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-textured",
+    "model": "steps",
+    "hash": "23dc65053c",
+    "wdh": [
+     0.7,
+     0.4,
+     0.15
+    ],
+    "tags": [
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
      "#88735f"
     ]
    }
@@ -141601,6 +141827,26 @@
     "colors": [
      "#57493d",
      "#88735f"
+    ]
+   },
+   {
+    "slug": "kay-proto",
+    "collection": "kay-play",
+    "model": "stairs",
+    "hash": "6ca506fe08",
+    "wdh": [
+     1,
+     1,
+     1
+    ],
+    "tags": [
+     "grid-1x1x1",
+     "kay",
+     "modern",
+     "plastic"
+    ],
+    "colors": [
+     "#f1a63b"
     ]
    },
    {
@@ -144622,1265 +144868,6 @@
   ]
  },
  {
-  "slug": "buildpart-pillar",
-  "name": "Buildpart › Pillar",
-  "category": "build-prefab",
-  "byLongest": true,
-  "limits": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 2,
-   "tpu.max": 5000
-  },
-  "items": [
-   {
-    "slug": "aq-hallow",
-    "collection": "aq",
-    "model": "pillar-a",
-    "hash": "c212a63566",
-    "wdh": [
-     0.75,
-     0.75,
-     2
-    ],
-    "tags": [
-     "aq",
-     "grave",
-     "grid-h2",
-     "halloween",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "aq-hallow",
-    "collection": "aq",
-    "model": "pillar-b",
-    "hash": "23dbd59e8e",
-    "wdh": [
-     0.75,
-     0.75,
-     2.5
-    ],
-    "tags": [
-     "aq",
-     "grave",
-     "grid-h2-5",
-     "halloween",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "aq-hallow",
-    "collection": "aq",
-    "model": "pillar-c",
-    "hash": "52fe7a44fd",
-    "wdh": [
-     0.75,
-     0.75,
-     2.5
-    ],
-    "tags": [
-     "aq",
-     "grave",
-     "grid-h2-5",
-     "halloween",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "dungeon",
-    "model": "beam-001",
-    "hash": "50c277d150",
-    "wdh": [
-     0.4,
-     0.3,
-     0.7
-    ],
-    "tags": [
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "dungeon",
-    "model": "beam-002",
-    "hash": "03329c38fa",
-    "wdh": [
-     0.4,
-     0.3,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "dungeon",
-    "model": "beam",
-    "hash": "dcecf019f0",
-    "wdh": [
-     0.5,
-     0.4,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "kay-dun-2",
-    "collection": "kay-interior",
-    "model": "pillar",
-    "hash": "e786448690",
-    "wdh": [
-     0.4,
-     0.4,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "halloween",
-     "kay",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#57493d",
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "kay-hallow",
-    "model": "pillar",
-    "hash": "d5affae194",
-    "wdh": [
-     0.25,
-     0.25,
-     1
-    ],
-    "tags": [
-     "grave",
-     "grid-h1",
-     "halloween",
-     "kay",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "kay-platformer",
-    "collection": "kay-play",
-    "model": "pillar-1x1x4",
-    "hash": "f1de9ae418",
-    "wdh": [
-     0.25,
-     0.25,
-     1.2
-    ],
-    "tags": [
-     "kay",
-     "metal-iron-mid",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#59534e",
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "kay-platformer",
-    "collection": "kay-play",
-    "model": "pillar-2x2x4",
-    "hash": "251e879bff",
-    "wdh": [
-     0.5,
-     0.5,
-     1.2
-    ],
-    "tags": [
-     "kay",
-     "metal-iron-mid",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#59534e",
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-arcade",
-    "collection": "ken-mini",
-    "model": "column",
-    "hash": "ee66afbb7c",
-    "wdh": [
-     0.7,
-     0.7,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "ken",
-     "modern",
-     "plastic",
-     "stone-masonry-dark"
-    ],
-    "colors": [
-     "#57493d",
-     "#88735f",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-arena",
-    "collection": "ken-mini",
-    "model": "column",
-    "hash": "0a282f391d",
-    "wdh": [
-     0.6,
-     0.6,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-grave",
-    "collection": "ken-village",
-    "model": "column-large",
-    "hash": "a8264ab706",
-    "wdh": [
-     0.35,
-     0.35,
-     1
-    ],
-    "tags": [
-     "grave",
-     "halloween",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-grave",
-    "collection": "ken-village",
-    "model": "pillar-small",
-    "hash": "653654c16f",
-    "wdh": [
-     0.15,
-     0.15,
-     0.7
-    ],
-    "tags": [
-     "grave",
-     "halloween",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-grave",
-    "collection": "ken-village",
-    "model": "pillar-square",
-    "hash": "491c0ede66",
-    "wdh": [
-     0.3,
-     0.3,
-     1.05
-    ],
-    "tags": [
-     "grave",
-     "halloween",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#57493d",
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-market",
-    "collection": "ken-mini",
-    "model": "column",
-    "hash": "032a511bc9",
-    "wdh": [
-     0.7,
-     0.7,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "ken",
-     "modern",
-     "plastic",
-     "stone-concrete"
-    ],
-    "colors": [
-     "#21552a",
-     "#59534e"
-    ]
-   },
-   {
-    "slug": "ken-mini-dun",
-    "collection": "ken-mini",
-    "model": "column",
-    "hash": "32d1a6881f",
-    "wdh": [
-     0.5,
-     0.5,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-nature",
-    "model": "statue-column",
-    "hash": "61b2b090f8",
-    "wdh": [
-     0.35,
-     0.35,
-     1.2
-    ],
-    "tags": [
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-proto",
-    "collection": "ken-mini",
-    "model": "shape-hollow-cylinder-half",
-    "hash": "6dea0c3e52",
-    "wdh": [
-     0.5,
-     1,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-proto",
-    "collection": "ken-mini",
-    "model": "shape-hollow-cylinder",
-    "hash": "c5e60da4fb",
-    "wdh": [
-     1,
-     1,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-proto",
-    "collection": "ken-mini",
-    "model": "shape-hollow-hexagon-half",
-    "hash": "aa6e9f1264",
-    "wdh": [
-     0.45,
-     1,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-proto",
-    "collection": "ken-mini",
-    "model": "shape-hollow-hexagon",
-    "hash": "0a8f1112fc",
-    "wdh": [
-     0.85,
-     1,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-roads",
-    "collection": "ken-city",
-    "model": "bridge-pillar-wide",
-    "hash": "c18af8f7c6",
-    "wdh": [
-     0.3,
-     0.3,
-     1.1
-    ],
-    "tags": [
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#57493d",
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-roads",
-    "collection": "ken-city",
-    "model": "bridge-pillar",
-    "hash": "ba1953a1a2",
-    "wdh": [
-     0.2,
-     0.2,
-     1.1
-    ],
-    "tags": [
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#57493d",
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-space",
-    "model": "monorail-track-support-corner",
-    "hash": "f6ec0edf7e",
-    "wdh": [
-     0.2,
-     0.2,
-     0.65
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "space"
-    ],
-    "colors": [
-     "#7a8491",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "ken-space",
-    "model": "monorail-track-support",
-    "hash": "acbb1fda02",
-    "wdh": [
-     0.2,
-     0.2,
-     0.65
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "space"
-    ],
-    "colors": [
-     "#7a8491",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "ken-town",
-    "collection": "ken-village",
-    "model": "pillar-stone",
-    "hash": "bf1757ee77",
-    "wdh": [
-     0.15,
-     0.15,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "ken",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "ken-town",
-    "collection": "ken-village",
-    "model": "pillar-wood",
-    "hash": "a5dfc05235",
-    "wdh": [
-     0.15,
-     0.15,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "ken",
-     "metal-iron-dark",
-     "wood-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "greek-column-01",
-    "hash": "b286c7265e",
-    "wdh": [
-     0.4,
-     0.4,
-     1.2
-    ],
-    "tags": [
-     "m3",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "greek-column-02",
-    "hash": "f715daa478",
-    "wdh": [
-     0.4,
-     0.4,
-     1.15
-    ],
-    "tags": [
-     "m3",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "industrial-column-01",
-    "hash": "18b9db6626",
-    "wdh": [
-     0.35,
-     0.35,
-     1.15
-    ],
-    "tags": [
-     "m3",
-     "metal-iron-dark"
-    ],
-    "colors": [
-     "#3a3e4b"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "pagoda-pillar",
-    "hash": "05cf9e4314",
-    "wdh": [
-     0.35,
-     0.35,
-     0.8
-    ],
-    "tags": [
-     "asia",
-     "m3",
-     "stone-masonry-dark",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#57493d",
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "spiral-pillar",
-    "hash": "d1e94fbdbe",
-    "wdh": [
-     0.2,
-     0.2,
-     0.85
-    ],
-    "tags": [
-     "m3",
-     "wood-mid"
-    ],
-    "colors": [
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "tuscan-column",
-    "hash": "4e3174181f",
-    "wdh": [
-     0.4,
-     0.4,
-     1.3
-    ],
-    "tags": [
-     "m3",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#9a8470"
-    ]
-   },
-   {
-    "slug": "pm-store",
-    "model": "pillar",
-    "hash": "a17357b154",
-    "wdh": [
-     0.35,
-     0.35,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "pm",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#713e14",
-     "#7a3525",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "quat-dun-2",
-    "collection": "quat-dun",
-    "model": "column-2",
-    "hash": "ef8b56748a",
-    "wdh": [
-     0.55,
-     0.55,
-     1.7
-    ],
-    "tags": [
-     "halloween",
-     "qua",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "quat-dun-2",
-    "collection": "quat-dun",
-    "model": "column",
-    "hash": "e82ea47aaa",
-    "wdh": [
-     0.55,
-     0.55,
-     1.7
-    ],
-    "tags": [
-     "halloween",
-     "qua",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#57493d",
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "column-round-b",
-    "hash": "3a51dc7ece",
-    "wdh": [
-     0.6,
-     0.65,
-     1.75
-    ],
-    "tags": [
-     "qua",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "column-round-c",
-    "hash": "7e99a6512e",
-    "wdh": [
-     0.6,
-     0.65,
-     2.4
-    ],
-    "tags": [
-     "qua",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "column-round",
-    "hash": "8e1fa9dc69",
-    "wdh": [
-     0.6,
-     0.65,
-     0.8
-    ],
-    "tags": [
-     "qua",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "column-square-short",
-    "hash": "70c21f353e",
-    "wdh": [
-     0.4,
-     0.4,
-     1.1
-    ],
-    "tags": [
-     "qua",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "column-square-tall",
-    "hash": "461bfd625b",
-    "wdh": [
-     0.4,
-     0.4,
-     1.85
-    ],
-    "tags": [
-     "qua",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "quat-megakit",
-    "model": "column-hollow",
-    "hash": "db0636ad15",
-    "wdh": [
-     0.3,
-     0.3,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "qua",
-     "space"
-    ],
-    "colors": [
-     "#7a3525",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "quat-megakit",
-    "model": "column-large-straight",
-    "hash": "cff17dec98",
-    "wdh": [
-     0.35,
-     0.5,
-     2
-    ],
-    "tags": [
-     "grid-h2",
-     "metal-iron-dark",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "qua",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a3525",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "quat-megakit",
-    "model": "column-pipes",
-    "hash": "05bb12f537",
-    "wdh": [
-     0.25,
-     0.25,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "metal-iron-dark",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "qua",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a3525",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "quat-megakit",
-    "model": "column-round",
-    "hash": "8dff32d27b",
-    "wdh": [
-     0.25,
-     0.25,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "metal-iron-dark",
-     "metal-steel",
-     "qua",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "quat-megakit",
-    "model": "column-simple",
-    "hash": "a35c879f7e",
-    "wdh": [
-     0.15,
-     0.25,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "metal-iron-dark",
-     "metal-steel",
-     "qua",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "quat-ruins",
-    "model": "column-bridge-support",
-    "hash": "afe39d43c2",
-    "wdh": [
-     0.4,
-     0.3,
-     2
-    ],
-    "tags": [
-     "grid-h2",
-     "qua",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "quat-ruins",
-    "model": "column-round",
-    "hash": "950834b2b0",
-    "wdh": [
-     0.35,
-     0.35,
-     2
-    ],
-    "tags": [
-     "grid-h2",
-     "qua",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "quat-ruins",
-    "model": "column-square",
-    "hash": "04d15303be",
-    "wdh": [
-     0.35,
-     0.35,
-     2
-    ],
-    "tags": [
-     "grid-h2",
-     "qua",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "rgp-medieval",
-    "collection": "rgp",
-    "model": "post-a",
-    "hash": "7b9f9c31e4",
-    "wdh": [
-     0.09,
-     0.09,
-     0.7
-    ],
-    "tags": [
-     "rgp",
-     "textile-rope",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#907a66"
-    ]
-   },
-   {
-    "slug": "rgp-medieval",
-    "collection": "rgp",
-    "model": "post-b",
-    "hash": "92a9086e2a",
-    "wdh": [
-     0.08,
-     0.08,
-     0.7
-    ],
-    "tags": [
-     "rgp",
-     "textile-rope",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#907a66"
-    ]
-   },
-   {
-    "slug": "rgs-proto",
-    "model": "pillar",
-    "hash": "80f0b2d323",
-    "wdh": [
-     0.3,
-     0.3,
-     1.2
-    ],
-    "tags": [
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#9a8470"
-    ]
-   },
-   {
-    "slug": "valley",
-    "model": "egyptian-column",
-    "hash": "2ce1b734fd",
-    "wdh": [
-     0.6,
-     0.6,
-     1.9
-    ],
-    "tags": [
-     "gemstone",
-     "hero",
-     "metal-gold",
-     "stone-masonry-light"
-    ],
-    "colors": [
-     "#1564a4",
-     "#21552a",
-     "#7a3525",
-     "#dbd0b5",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "wizp-asia",
-    "collection": "wizp-eastern",
-    "model": "pillar-a-tall",
-    "hash": "7ab33a2cde",
-    "wdh": [
-     0.4,
-     0.4,
-     1.05
-    ],
-    "tags": [
-     "asia",
-     "metal-gold",
-     "stone-masonry-mid",
-     "wizp"
-    ],
-    "colors": [
-     "#88735f",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "wizp-asia",
-    "collection": "wizp-eastern",
-    "model": "pillar-a",
-    "hash": "4c312915ce",
-    "wdh": [
-     0.4,
-     0.4,
-     0.8
-    ],
-    "tags": [
-     "asia",
-     "metal-gold",
-     "stone-masonry-mid",
-     "wizp"
-    ],
-    "colors": [
-     "#88735f",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "wizp-asia",
-    "collection": "wizp-eastern",
-    "model": "pillar-b-tall",
-    "hash": "57560e7dd4",
-    "wdh": [
-     0.4,
-     0.4,
-     1.05
-    ],
-    "tags": [
-     "asia",
-     "metal-gold",
-     "stone-masonry-mid",
-     "wizp"
-    ],
-    "colors": [
-     "#88735f",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "wizp-asia",
-    "collection": "wizp-eastern",
-    "model": "pillar-b",
-    "hash": "849802a334",
-    "wdh": [
-     0.4,
-     0.4,
-     0.8
-    ],
-    "tags": [
-     "asia",
-     "metal-gold",
-     "stone-masonry-mid",
-     "wizp"
-    ],
-    "colors": [
-     "#88735f",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "wizp-asia",
-    "collection": "wizp-eastern",
-    "model": "pillar-c-tall",
-    "hash": "523205f67d",
-    "wdh": [
-     0.4,
-     0.4,
-     1.05
-    ],
-    "tags": [
-     "asia",
-     "stone-masonry-mid",
-     "wizp"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "wizp-asia",
-    "collection": "wizp-eastern",
-    "model": "pillar-c",
-    "hash": "d97a312195",
-    "wdh": [
-     0.4,
-     0.4,
-     0.8
-    ],
-    "tags": [
-     "asia",
-     "stone-masonry-mid",
-     "wizp"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "wizp-asia",
-    "collection": "wizp-eastern",
-    "model": "pillar-wood",
-    "hash": "0eb50e0e49",
-    "wdh": [
-     0.3,
-     0.3,
-     0.75
-    ],
-    "tags": [
-     "asia",
-     "metal-gold",
-     "wizp",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "wizp-grave",
-    "collection": "wizp-grave",
-    "model": "column-medium",
-    "hash": "1395d31842",
-    "wdh": [
-     0.55,
-     0.55,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "halloween",
-     "stone-masonry-mid",
-     "wizp"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "wizp-grave",
-    "collection": "wizp-grave",
-    "model": "column-short",
-    "hash": "1692dde50b",
-    "wdh": [
-     0.55,
-     0.55,
-     1
-    ],
-    "tags": [
-     "grid-h1",
-     "halloween",
-     "stone-masonry-mid",
-     "wizp"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "wizp-grave",
-    "collection": "wizp-grave",
-    "model": "column-tall",
-    "hash": "57cc259699",
-    "wdh": [
-     0.55,
-     0.55,
-     1.5
-    ],
-    "tags": [
-     "grid-h1-5",
-     "halloween",
-     "stone-masonry-mid",
-     "wizp"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   }
-  ]
- },
- {
   "slug": "infra-puzzle",
   "name": "Infra › Puzzle",
   "category": "build-prefab",
@@ -147245,6 +146232,1337 @@
     "tags": [
      "fs",
      "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "buildpart-pillar",
+  "name": "Buildpart › Pillar",
+  "category": "build-prefab",
+  "byLongest": true,
+  "limits": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 2,
+   "tpu.max": 5000
+  },
+  "items": [
+   {
+    "slug": "aq-hallow",
+    "collection": "aq",
+    "model": "pillar-a",
+    "hash": "c212a63566",
+    "wdh": [
+     0.75,
+     0.75,
+     2
+    ],
+    "tags": [
+     "aq",
+     "grave",
+     "grid-h2",
+     "halloween",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "aq-hallow",
+    "collection": "aq",
+    "model": "pillar-b",
+    "hash": "23dbd59e8e",
+    "wdh": [
+     0.75,
+     0.75,
+     2.5
+    ],
+    "tags": [
+     "aq",
+     "grave",
+     "grid-h2-5",
+     "halloween",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "aq-hallow",
+    "collection": "aq",
+    "model": "pillar-c",
+    "hash": "52fe7a44fd",
+    "wdh": [
+     0.75,
+     0.75,
+     2.5
+    ],
+    "tags": [
+     "aq",
+     "grave",
+     "grid-h2-5",
+     "halloween",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "dungeon",
+    "model": "beam-001",
+    "hash": "50c277d150",
+    "wdh": [
+     0.4,
+     0.3,
+     0.7
+    ],
+    "tags": [
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "dungeon",
+    "model": "beam-002",
+    "hash": "03329c38fa",
+    "wdh": [
+     0.4,
+     0.3,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "dungeon",
+    "model": "beam",
+    "hash": "dcecf019f0",
+    "wdh": [
+     0.5,
+     0.4,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "kay-dun-2",
+    "collection": "kay-interior",
+    "model": "pillar",
+    "hash": "e786448690",
+    "wdh": [
+     0.4,
+     0.4,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "halloween",
+     "kay",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#57493d",
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "kay-hallow",
+    "model": "pillar",
+    "hash": "d5affae194",
+    "wdh": [
+     0.25,
+     0.25,
+     1
+    ],
+    "tags": [
+     "grave",
+     "grid-h1",
+     "halloween",
+     "kay",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "kay-platformer",
+    "collection": "kay-play",
+    "model": "pillar-1x1x4",
+    "hash": "f1de9ae418",
+    "wdh": [
+     0.25,
+     0.25,
+     1.2
+    ],
+    "tags": [
+     "kay",
+     "metal-iron-mid",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#59534e",
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "kay-platformer",
+    "collection": "kay-play",
+    "model": "pillar-2x2x4",
+    "hash": "251e879bff",
+    "wdh": [
+     0.5,
+     0.5,
+     1.2
+    ],
+    "tags": [
+     "kay",
+     "metal-iron-mid",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#59534e",
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-arcade",
+    "collection": "ken-mini",
+    "model": "column",
+    "hash": "ee66afbb7c",
+    "wdh": [
+     0.7,
+     0.7,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "ken",
+     "modern",
+     "plastic",
+     "stone-masonry-dark"
+    ],
+    "colors": [
+     "#57493d",
+     "#88735f",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-arena",
+    "collection": "ken-mini",
+    "model": "column",
+    "hash": "0a282f391d",
+    "wdh": [
+     0.6,
+     0.6,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-grave",
+    "collection": "ken-village",
+    "model": "column-large",
+    "hash": "a8264ab706",
+    "wdh": [
+     0.35,
+     0.35,
+     1
+    ],
+    "tags": [
+     "grave",
+     "halloween",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-grave",
+    "collection": "ken-village",
+    "model": "pillar-small",
+    "hash": "653654c16f",
+    "wdh": [
+     0.15,
+     0.15,
+     0.7
+    ],
+    "tags": [
+     "grave",
+     "halloween",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-grave",
+    "collection": "ken-village",
+    "model": "pillar-square",
+    "hash": "491c0ede66",
+    "wdh": [
+     0.3,
+     0.3,
+     1.05
+    ],
+    "tags": [
+     "grave",
+     "halloween",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#57493d",
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-market",
+    "collection": "ken-mini",
+    "model": "column",
+    "hash": "032a511bc9",
+    "wdh": [
+     0.7,
+     0.7,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "ken",
+     "modern",
+     "plastic",
+     "stone-concrete"
+    ],
+    "colors": [
+     "#21552a",
+     "#59534e"
+    ]
+   },
+   {
+    "slug": "ken-mini-dun",
+    "collection": "ken-mini",
+    "model": "column",
+    "hash": "32d1a6881f",
+    "wdh": [
+     0.5,
+     0.5,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-nature",
+    "model": "statue-column",
+    "hash": "61b2b090f8",
+    "wdh": [
+     0.35,
+     0.35,
+     1.2
+    ],
+    "tags": [
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-proto",
+    "collection": "ken-mini",
+    "model": "shape-hollow-cylinder-half",
+    "hash": "6dea0c3e52",
+    "wdh": [
+     0.5,
+     1,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-proto",
+    "collection": "ken-mini",
+    "model": "shape-hollow-cylinder",
+    "hash": "c5e60da4fb",
+    "wdh": [
+     1,
+     1,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-proto",
+    "collection": "ken-mini",
+    "model": "shape-hollow-hexagon-half",
+    "hash": "aa6e9f1264",
+    "wdh": [
+     0.45,
+     1,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-proto",
+    "collection": "ken-mini",
+    "model": "shape-hollow-hexagon",
+    "hash": "0a8f1112fc",
+    "wdh": [
+     0.85,
+     1,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-roads",
+    "collection": "ken-city",
+    "model": "bridge-pillar-wide",
+    "hash": "c18af8f7c6",
+    "wdh": [
+     0.3,
+     0.3,
+     1.1
+    ],
+    "tags": [
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#57493d",
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-roads",
+    "collection": "ken-city",
+    "model": "bridge-pillar",
+    "hash": "ba1953a1a2",
+    "wdh": [
+     0.2,
+     0.2,
+     1.1
+    ],
+    "tags": [
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#57493d",
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-space",
+    "model": "monorail-track-support-corner",
+    "hash": "f6ec0edf7e",
+    "wdh": [
+     0.2,
+     0.2,
+     0.65
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "space"
+    ],
+    "colors": [
+     "#7a8491",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "ken-space",
+    "model": "monorail-track-support",
+    "hash": "acbb1fda02",
+    "wdh": [
+     0.2,
+     0.2,
+     0.65
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "space"
+    ],
+    "colors": [
+     "#7a8491",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "ken-town",
+    "collection": "ken-village",
+    "model": "pillar-stone",
+    "hash": "bf1757ee77",
+    "wdh": [
+     0.15,
+     0.15,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "ken",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "ken-town",
+    "collection": "ken-village",
+    "model": "pillar-wood",
+    "hash": "a5dfc05235",
+    "wdh": [
+     0.15,
+     0.15,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "ken",
+     "metal-iron-dark",
+     "wood-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "greek-column-01",
+    "hash": "b286c7265e",
+    "wdh": [
+     0.4,
+     0.4,
+     1.2
+    ],
+    "tags": [
+     "m3",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "greek-column-02",
+    "hash": "f715daa478",
+    "wdh": [
+     0.4,
+     0.4,
+     1.15
+    ],
+    "tags": [
+     "m3",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "industrial-column-01",
+    "hash": "18b9db6626",
+    "wdh": [
+     0.35,
+     0.35,
+     1.15
+    ],
+    "tags": [
+     "m3",
+     "metal-iron-dark"
+    ],
+    "colors": [
+     "#3a3e4b"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "pagoda-pillar",
+    "hash": "7ed8c8f139",
+    "wdh": [
+     0.35,
+     0.35,
+     0.8
+    ],
+    "tags": [
+     "asia",
+     "m3",
+     "stone-masonry-dark",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#57493d",
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "spiral-pillar",
+    "hash": "d1e94fbdbe",
+    "wdh": [
+     0.2,
+     0.2,
+     0.85
+    ],
+    "tags": [
+     "m3",
+     "wood-mid"
+    ],
+    "colors": [
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "tuscan-column",
+    "hash": "4e3174181f",
+    "wdh": [
+     0.4,
+     0.4,
+     1.3
+    ],
+    "tags": [
+     "m3",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#9a8470"
+    ]
+   },
+   {
+    "slug": "pm-store",
+    "model": "pillar",
+    "hash": "a17357b154",
+    "wdh": [
+     0.35,
+     0.35,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "pm",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#713e14",
+     "#7a3525",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-dun-2",
+    "collection": "quat-dun",
+    "model": "column-2",
+    "hash": "ef8b56748a",
+    "wdh": [
+     0.55,
+     0.55,
+     1.7
+    ],
+    "tags": [
+     "halloween",
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-dun-2",
+    "collection": "quat-dun",
+    "model": "column",
+    "hash": "e82ea47aaa",
+    "wdh": [
+     0.55,
+     0.55,
+     1.7
+    ],
+    "tags": [
+     "halloween",
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#57493d",
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "column-round-b",
+    "hash": "3a51dc7ece",
+    "wdh": [
+     0.6,
+     0.65,
+     1.75
+    ],
+    "tags": [
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "column-round-c",
+    "hash": "7e99a6512e",
+    "wdh": [
+     0.6,
+     0.65,
+     2.4
+    ],
+    "tags": [
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "column-round",
+    "hash": "8e1fa9dc69",
+    "wdh": [
+     0.6,
+     0.65,
+     0.8
+    ],
+    "tags": [
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "column-square-short",
+    "hash": "70c21f353e",
+    "wdh": [
+     0.4,
+     0.4,
+     1.1
+    ],
+    "tags": [
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "column-square-tall",
+    "hash": "461bfd625b",
+    "wdh": [
+     0.4,
+     0.4,
+     1.85
+    ],
+    "tags": [
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-megakit",
+    "model": "column-hollow",
+    "hash": "db0636ad15",
+    "wdh": [
+     0.3,
+     0.3,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#7a3525",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "quat-megakit",
+    "model": "column-large-straight",
+    "hash": "cff17dec98",
+    "wdh": [
+     0.35,
+     0.5,
+     2
+    ],
+    "tags": [
+     "grid-h2",
+     "metal-iron-dark",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a3525",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "quat-megakit",
+    "model": "column-pipes",
+    "hash": "05bb12f537",
+    "wdh": [
+     0.25,
+     0.25,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "metal-iron-dark",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a3525",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "quat-megakit",
+    "model": "column-round",
+    "hash": "8dff32d27b",
+    "wdh": [
+     0.25,
+     0.25,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "metal-iron-dark",
+     "metal-steel",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "quat-megakit",
+    "model": "column-simple",
+    "hash": "a35c879f7e",
+    "wdh": [
+     0.15,
+     0.25,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "metal-iron-dark",
+     "metal-steel",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "column-bridge-support",
+    "hash": "afe39d43c2",
+    "wdh": [
+     0.4,
+     0.3,
+     2
+    ],
+    "tags": [
+     "grid-h2",
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "column-round",
+    "hash": "950834b2b0",
+    "wdh": [
+     0.35,
+     0.35,
+     2
+    ],
+    "tags": [
+     "grid-h2",
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "column-square",
+    "hash": "04d15303be",
+    "wdh": [
+     0.35,
+     0.35,
+     2
+    ],
+    "tags": [
+     "grid-h2",
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "support-center",
+    "hash": "0f24fabc81",
+    "wdh": [
+     1.5,
+     0.35,
+     2
+    ],
+    "tags": [
+     "grid-h2",
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "support-left",
+    "hash": "9d7d9cf51a",
+    "wdh": [
+     0.8,
+     0.35,
+     2
+    ],
+    "tags": [
+     "grid-h2",
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "support-right",
+    "hash": "2c36f0fade",
+    "wdh": [
+     0.8,
+     0.35,
+     2
+    ],
+    "tags": [
+     "grid-h2",
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "support-tall",
+    "hash": "14287a9689",
+    "wdh": [
+     0.4,
+     0.35,
+     2
+    ],
+    "tags": [
+     "grid-h2",
+     "qua",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "rgp-medieval",
+    "collection": "rgp",
+    "model": "post-a",
+    "hash": "7b9f9c31e4",
+    "wdh": [
+     0.09,
+     0.09,
+     0.7
+    ],
+    "tags": [
+     "rgp",
+     "textile-rope",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#907a66"
+    ]
+   },
+   {
+    "slug": "rgp-medieval",
+    "collection": "rgp",
+    "model": "post-b",
+    "hash": "92a9086e2a",
+    "wdh": [
+     0.08,
+     0.08,
+     0.7
+    ],
+    "tags": [
+     "rgp",
+     "textile-rope",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#907a66"
+    ]
+   },
+   {
+    "slug": "rgs-proto",
+    "model": "pillar",
+    "hash": "80f0b2d323",
+    "wdh": [
+     0.3,
+     0.3,
+     1.2
+    ],
+    "tags": [
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#9a8470"
+    ]
+   },
+   {
+    "slug": "valley",
+    "model": "egyptian-column",
+    "hash": "2ce1b734fd",
+    "wdh": [
+     0.6,
+     0.6,
+     1.9
+    ],
+    "tags": [
+     "gemstone",
+     "hero",
+     "metal-gold",
+     "stone-masonry-light"
+    ],
+    "colors": [
+     "#1564a4",
+     "#21552a",
+     "#7a3525",
+     "#dbd0b5",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "wizp-asia",
+    "collection": "wizp-eastern",
+    "model": "pillar-a-tall",
+    "hash": "7ab33a2cde",
+    "wdh": [
+     0.4,
+     0.4,
+     1.05
+    ],
+    "tags": [
+     "asia",
+     "metal-gold",
+     "stone-masonry-mid",
+     "wizp"
+    ],
+    "colors": [
+     "#88735f",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "wizp-asia",
+    "collection": "wizp-eastern",
+    "model": "pillar-a",
+    "hash": "4c312915ce",
+    "wdh": [
+     0.4,
+     0.4,
+     0.8
+    ],
+    "tags": [
+     "asia",
+     "metal-gold",
+     "stone-masonry-mid",
+     "wizp"
+    ],
+    "colors": [
+     "#88735f",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "wizp-asia",
+    "collection": "wizp-eastern",
+    "model": "pillar-b-tall",
+    "hash": "57560e7dd4",
+    "wdh": [
+     0.4,
+     0.4,
+     1.05
+    ],
+    "tags": [
+     "asia",
+     "metal-gold",
+     "stone-masonry-mid",
+     "wizp"
+    ],
+    "colors": [
+     "#88735f",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "wizp-asia",
+    "collection": "wizp-eastern",
+    "model": "pillar-b",
+    "hash": "849802a334",
+    "wdh": [
+     0.4,
+     0.4,
+     0.8
+    ],
+    "tags": [
+     "asia",
+     "metal-gold",
+     "stone-masonry-mid",
+     "wizp"
+    ],
+    "colors": [
+     "#88735f",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "wizp-asia",
+    "collection": "wizp-eastern",
+    "model": "pillar-c-tall",
+    "hash": "523205f67d",
+    "wdh": [
+     0.4,
+     0.4,
+     1.05
+    ],
+    "tags": [
+     "asia",
+     "stone-masonry-mid",
+     "wizp"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "wizp-asia",
+    "collection": "wizp-eastern",
+    "model": "pillar-c",
+    "hash": "d97a312195",
+    "wdh": [
+     0.4,
+     0.4,
+     0.8
+    ],
+    "tags": [
+     "asia",
+     "stone-masonry-mid",
+     "wizp"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "wizp-asia",
+    "collection": "wizp-eastern",
+    "model": "pillar-wood",
+    "hash": "0eb50e0e49",
+    "wdh": [
+     0.3,
+     0.3,
+     0.75
+    ],
+    "tags": [
+     "asia",
+     "metal-gold",
+     "wizp",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "wizp-grave",
+    "collection": "wizp-grave",
+    "model": "column-medium",
+    "hash": "1395d31842",
+    "wdh": [
+     0.55,
+     0.55,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "halloween",
+     "stone-masonry-mid",
+     "wizp"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "wizp-grave",
+    "collection": "wizp-grave",
+    "model": "column-short",
+    "hash": "1692dde50b",
+    "wdh": [
+     0.55,
+     0.55,
+     1
+    ],
+    "tags": [
+     "grid-h1",
+     "halloween",
+     "stone-masonry-mid",
+     "wizp"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "wizp-grave",
+    "collection": "wizp-grave",
+    "model": "column-tall",
+    "hash": "57cc259699",
+    "wdh": [
+     0.55,
+     0.55,
+     1.5
+    ],
+    "tags": [
+     "grid-h1-5",
+     "halloween",
+     "stone-masonry-mid",
+     "wizp"
     ],
     "colors": [
      "#88735f"
@@ -148728,1606 +149046,6 @@
     "colors": [
      "#713e14",
      "#9e6d44"
-    ]
-   }
-  ]
- },
- {
-  "slug": "buildpart-fixed-door-single",
-  "name": "Buildpart › Fixed › Door › Single",
-  "category": "build-prefab",
-  "limits": {
-   "high.min": 0.6,
-   "high.max": 1.3,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 10000
-  },
-  "items": [
-   {
-    "slug": "dungeon",
-    "model": "irondoor",
-    "hash": "3959b896b9",
-    "wdh": [
-     0.65,
-     0.04,
-     0.8
-    ],
-    "tags": [
-     "metal-iron-dark"
-    ],
-    "colors": [
-     "#3a3e4b"
-    ]
-   },
-   {
-    "slug": "dungeon-2",
-    "model": "door-cell",
-    "hash": "e261319d82",
-    "wdh": [
-     0.5,
-     0.06,
-     0.9
-    ],
-    "tags": [
-     "metal-iron-dark"
-    ],
-    "colors": [
-     "#3a3e4b"
-    ]
-   },
-   {
-    "slug": "emace-village",
-    "collection": "emace",
-    "model": "door",
-    "hash": "faf6a6ba0e",
-    "wdh": [
-     0.55,
-     0.15,
-     0.8
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "fs-house",
-    "collection": "fs-buildings",
-    "model": "door-exterior",
-    "hash": "b189f91222",
-    "wdh": [
-     0.4,
-     0.2,
-     0.95
-    ],
-    "tags": [
-     "fs",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#713e14",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "fs-house",
-    "collection": "fs-buildings",
-    "model": "door",
-    "hash": "8f6d0cc762",
-    "wdh": [
-     0.4,
-     0.2,
-     0.95
-    ],
-    "tags": [
-     "fs",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#713e14",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "fs-temple",
-    "collection": "fs-buildings",
-    "model": "wall-straight-door-eclipse",
-    "hash": "f9f91f3184",
-    "wdh": [
-     0.4,
-     0.15,
-     0.8
-    ],
-    "tags": [
-     "fs",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "fs-temple",
-    "collection": "fs-buildings",
-    "model": "wall-straight-door-large-pocket",
-    "hash": "f28ebe0149",
-    "wdh": [
-     0.7,
-     0.07,
-     1.35
-    ],
-    "tags": [
-     "fs",
-     "gemstone",
-     "stone-masonry-light",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#1564a4",
-     "#88735f",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "fs-temple",
-    "collection": "fs-buildings",
-    "model": "wall-straight-door-large",
-    "hash": "1a543bbc5a",
-    "wdh": [
-     0.7,
-     0.07,
-     1.35
-    ],
-    "tags": [
-     "fs",
-     "gemstone",
-     "stone-masonry-light",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#1564a4",
-     "#88735f",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "fs-temple",
-    "collection": "fs-buildings",
-    "model": "wall-straight-door-moon",
-    "hash": "3c6f72a91c",
-    "wdh": [
-     0.4,
-     0.15,
-     0.8
-    ],
-    "tags": [
-     "fs",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "fs-temple",
-    "collection": "fs-buildings",
-    "model": "wall-straight-door-stars",
-    "hash": "1ec4039b17",
-    "wdh": [
-     0.4,
-     0.15,
-     0.8
-    ],
-    "tags": [
-     "fs",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "fs-temple",
-    "collection": "fs-buildings",
-    "model": "wall-straight-door-sun",
-    "hash": "d91a882d09",
-    "wdh": [
-     0.4,
-     0.15,
-     0.8
-    ],
-    "tags": [
-     "fs",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "fs-temple",
-    "collection": "fs-buildings",
-    "model": "wall-straight-door",
-    "hash": "6b2a3ff358",
-    "wdh": [
-     0.4,
-     0.15,
-     0.8
-    ],
-    "tags": [
-     "fs",
-     "gemstone",
-     "stone-masonry-mid"
-    ],
-    "colors": [
-     "#1564a4",
-     "#88735f"
-    ]
-   },
-   {
-    "slug": "fs-town",
-    "collection": "fs-modular",
-    "model": "door-ornate",
-    "hash": "718339d0b3",
-    "wdh": [
-     0.45,
-     0.1,
-     0.8
-    ],
-    "tags": [
-     "fs",
-     "metal-iron-dark",
-     "metal-iron-mid",
-     "wood-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#59534e",
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "fs-town",
-    "collection": "fs-modular",
-    "model": "door-simple",
-    "hash": "add12781cb",
-    "wdh": [
-     0.45,
-     0.1,
-     0.8
-    ],
-    "tags": [
-     "fs",
-     "metal-iron-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "isa-bakery",
-    "collection": "isa-tt",
-    "model": "door-modular",
-    "hash": "6289e3d494",
-    "wdh": [
-     0.4,
-     0.2,
-     0.8
-    ],
-    "tags": [
-     "glass-clear",
-     "isa",
-     "metal-gold",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#713e14",
-     "#9e6d44",
-     "#b5d5e3",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "isa-kitchen",
-    "collection": "isa-tt",
-    "model": "door-modular",
-    "hash": "a43ef62ece",
-    "wdh": [
-     0.4,
-     0.2,
-     0.8
-    ],
-    "tags": [
-     "isa",
-     "metal-iron-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#7a8491",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "kay-dun-1",
-    "model": "door-gate",
-    "hash": "673eca9644",
-    "wdh": [
-     0.65,
-     0.1,
-     0.85
-    ],
-    "tags": [
-     "grave",
-     "halloween",
-     "kay",
-     "metal-iron-dark",
-     "metal-iron-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#59534e"
-    ]
-   },
-   {
-    "slug": "kay-dun-1",
-    "model": "door",
-    "hash": "f7f230204a",
-    "wdh": [
-     0.65,
-     0.15,
-     0.85
-    ],
-    "tags": [
-     "grave",
-     "halloween",
-     "kay",
-     "metal-iron-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "kay-food",
-    "collection": "kay-interior",
-    "model": "door-a",
-    "hash": "c6d951bf71",
-    "wdh": [
-     0.4,
-     0.2,
-     0.8
-    ],
-    "tags": [
-     "glass-clear",
-     "kay",
-     "metal-iron-dark",
-     "wood-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#b5d5e3"
-    ]
-   },
-   {
-    "slug": "kay-food",
-    "collection": "kay-interior",
-    "model": "door-b",
-    "hash": "6432fb06f0",
-    "wdh": [
-     0.4,
-     0.2,
-     0.8
-    ],
-    "tags": [
-     "kay",
-     "metal-iron-dark",
-     "wood-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "kay-proto",
-    "collection": "kay-play",
-    "model": "door-a-decorated",
-    "hash": "3a70b14c34",
-    "wdh": [
-     0.4,
-     0.2,
-     0.8
-    ],
-    "tags": [
-     "kay",
-     "metal-iron-dark",
-     "paper-sheet",
-     "wood-mid"
-    ],
-    "colors": [
-     "#7a8491",
-     "#9e6d44",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "kay-proto",
-    "collection": "kay-play",
-    "model": "door-a",
-    "hash": "eea14a1ec8",
-    "wdh": [
-     0.4,
-     0.2,
-     0.8
-    ],
-    "tags": [
-     "kay",
-     "metal-iron-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#7a8491",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "kay-proto",
-    "collection": "kay-play",
-    "model": "door-b",
-    "hash": "3e84eec247",
-    "wdh": [
-     0.4,
-     0.15,
-     0.8
-    ],
-    "tags": [
-     "kay",
-     "metal-steel",
-     "paper-sheet"
-    ],
-    "colors": [
-     "#7a3525",
-     "#7a8491",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "ken-castle",
-    "model": "door",
-    "hash": "08a2620bb3",
-    "wdh": [
-     0.35,
-     0.15,
-     0.6
-    ],
-    "tags": [
-     "ken",
-     "metal-iron-dark",
-     "wood-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "ken-castle",
-    "model": "gate",
-    "hash": "0b6029c970",
-    "wdh": [
-     0.65,
-     0.15,
-     0.9
-    ],
-    "tags": [
-     "ken",
-     "metal-iron-dark",
-     "wood-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "ken-factory",
-    "model": "door",
-    "hash": "ee64d3f1c8",
-    "wdh": [
-     0.4,
-     0.15,
-     0.8
-    ],
-    "tags": [
-     "animation",
-     "glass-clear",
-     "ken",
-     "metal-steel",
-     "modern",
-     "plastic"
-    ],
-    "colors": [
-     "#7a8491",
-     "#b5d5e3",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-furniture",
-    "model": "door-front",
-    "hash": "231da1cd3a",
-    "wdh": [
-     0.5,
-     0.2,
-     0.85
-    ],
-    "tags": [
-     "glass-clear",
-     "ken",
-     "metal-iron-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#b5d5e3",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "ken-furniture",
-    "model": "door",
-    "hash": "e8a07229f3",
-    "wdh": [
-     0.5,
-     0.2,
-     0.85
-    ],
-    "tags": [
-     "ken",
-     "metal-iron-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#7a8491",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "ken-modular",
-    "collection": "ken-city",
-    "model": "door-brown-glass",
-    "hash": "c48fe9a347",
-    "wdh": [
-     0.35,
-     0.15,
-     0.65
-    ],
-    "tags": [
-     "glass-clear",
-     "ken",
-     "wood-mid"
-    ],
-    "colors": [
-     "#713e14",
-     "#9e6d44",
-     "#b5d5e3"
-    ]
-   },
-   {
-    "slug": "ken-modular",
-    "collection": "ken-city",
-    "model": "door-brown-window",
-    "hash": "666e3e46bc",
-    "wdh": [
-     0.35,
-     0.15,
-     0.65
-    ],
-    "tags": [
-     "glass-clear",
-     "ken",
-     "wood-mid"
-    ],
-    "colors": [
-     "#713e14",
-     "#9e6d44",
-     "#b5d5e3"
-    ]
-   },
-   {
-    "slug": "ken-platformer",
-    "collection": "ken-mini",
-    "model": "door-large",
-    "hash": "6f156a9b58",
-    "wdh": [
-     1.2,
-     0.25,
-     1.2
-    ],
-    "tags": [
-     "glass-clear",
-     "ken",
-     "metal-gold",
-     "metal-iron-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#b5d5e3",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-platformer",
-    "collection": "ken-mini",
-    "model": "door",
-    "hash": "c3867ef95f",
-    "wdh": [
-     0.7,
-     0.25,
-     1.2
-    ],
-    "tags": [
-     "ken",
-     "metal-gold",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#7a8491",
-     "#88735f",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-proto",
-    "collection": "ken-mini",
-    "model": "door-garage",
-    "hash": "ec4d74f14c",
-    "wdh": [
-     1.1,
-     0.35,
-     0.8
-    ],
-    "tags": [
-     "ken",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "ken-proto",
-    "collection": "ken-mini",
-    "model": "door-sliding",
-    "hash": "faa3f9e9e5",
-    "wdh": [
-     0.7,
-     0.35,
-     0.8
-    ],
-    "tags": [
-     "ken",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "ken-proto",
-    "collection": "ken-mini",
-    "model": "door",
-    "hash": "7a81a9742c",
-    "wdh": [
-     0.6,
-     0.25,
-     0.8
-    ],
-    "tags": [
-     "ken",
-     "metal-iron-dark",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "door-single-closed",
-    "hash": "a5842a9c22",
-    "wdh": [
-     0.4,
-     0.1,
-     0.8
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "door-single-half",
-    "hash": "9cb8b80628",
-    "wdh": [
-     0.4,
-     0.1,
-     0.8
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "ken-station",
-    "model": "door-single",
-    "hash": "428b6d6636",
-    "wdh": [
-     0.4,
-     0.1,
-     0.8
-    ],
-    "tags": [
-     "ken",
-     "metal-steel",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "lpa-desert",
-    "model": "door",
-    "hash": "d19b443488",
-    "wdh": [
-     0.5,
-     0.1,
-     0.8
-    ],
-    "tags": [
-     "lpa",
-     "metal-iron-dark",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "lpa-west",
-    "model": "cell-door",
-    "hash": "74f49440a8",
-    "wdh": [
-     0.8,
-     0.09,
-     0.95
-    ],
-    "tags": [
-     "lpa",
-     "metal-iron-dark"
-    ],
-    "colors": [
-     "#3a3e4b"
-    ]
-   },
-   {
-    "slug": "lpa-west",
-    "model": "door-a",
-    "hash": "ee3e94c3c2",
-    "wdh": [
-     0.6,
-     0.15,
-     0.8
-    ],
-    "tags": [
-     "lpa",
-     "metal-iron-dark",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "lpa-west",
-    "model": "door-b",
-    "hash": "ef1da51957",
-    "wdh": [
-     0.6,
-     0.15,
-     0.8
-    ],
-    "tags": [
-     "glass-clear",
-     "lpa",
-     "metal-iron-dark",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#7a8491",
-     "#b5d5e3"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "classroom-door",
-    "hash": "6e2d08fb6a",
-    "wdh": [
-     0.4,
-     0.2,
-     0.85
-    ],
-    "tags": [
-     "glass-clear",
-     "m3",
-     "metal-iron-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#9e6d44",
-     "#b5d5e3"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "door-01",
-    "hash": "71ba3045e5",
-    "wdh": [
-     0.5,
-     0.2,
-     0.85
-    ],
-    "tags": [
-     "m3",
-     "wood-mid"
-    ],
-    "colors": [
-     "#7a8491",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "door-02",
-    "hash": "51ef00d868",
-    "wdh": [
-     0.5,
-     0.2,
-     0.85
-    ],
-    "tags": [
-     "m3",
-     "wood-mid"
-    ],
-    "colors": [
-     "#7a8491",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "door-06",
-    "hash": "f71d7305ee",
-    "wdh": [
-     0.5,
-     0.2,
-     0.85
-    ],
-    "tags": [
-     "m3",
-     "wood-mid"
-    ],
-    "colors": [
-     "#7a8491",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "rounded-door",
-    "hash": "f331fe3dce",
-    "wdh": [
-     0.65,
-     0.2,
-     0.9
-    ],
-    "tags": [
-     "m3",
-     "metal-iron-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#713e14",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "salloon-door-01",
-    "hash": "0490a86455",
-    "wdh": [
-     0.6,
-     0.09,
-     0.85
-    ],
-    "tags": [
-     "m3",
-     "wood-mid"
-    ],
-    "colors": [
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "m3-base",
-    "model": "salloon-door-02",
-    "hash": "5b108de6e8",
-    "wdh": [
-     0.65,
-     0.08,
-     0.85
-    ],
-    "tags": [
-     "m3",
-     "wood-mid"
-    ],
-    "colors": [
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "medieval-forge",
-    "model": "door-2",
-    "hash": "a15cfd5cb2",
-    "wdh": [
-     0.9,
-     0.15,
-     1.15
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "wood-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "medieval-forge",
-    "model": "door",
-    "hash": "350c62b99f",
-    "wdh": [
-     0.85,
-     0.1,
-     1.2
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "wood-dark"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14"
-    ]
-   },
-   {
-    "slug": "quat-cyberpunk",
-    "model": "door",
-    "hash": "38c75f5afb",
-    "wdh": [
-     0.5,
-     0.07,
-     0.8
-    ],
-    "tags": [
-     "metal-steel",
-     "modern",
-     "plastic",
-     "qua"
-    ],
-    "colors": [
-     "#1564a4",
-     "#7a8491",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "quat-dun-1",
-    "collection": "quat-dun",
-    "model": "arch-door-bottompivot",
-    "hash": "c78900ed0d",
-    "wdh": [
-     1.2,
-     0.2,
-     1.6
-    ],
-    "tags": [
-     "halloween",
-     "metal-iron-dark",
-     "qua",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "quat-dun-1",
-    "collection": "quat-dun",
-    "model": "arch-door",
-    "hash": "96d3b188a3",
-    "wdh": [
-     1.2,
-     0.2,
-     1.6
-    ],
-    "tags": [
-     "halloween",
-     "metal-iron-dark",
-     "qua",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "quat-dun-2",
-    "collection": "quat-dun",
-    "model": "arch-door-bottompivot",
-    "hash": "a92b7ce1fb",
-    "wdh": [
-     1,
-     0.2,
-     1.35
-    ],
-    "tags": [
-     "halloween",
-     "metal-iron-dark",
-     "qua",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "quat-dun-2",
-    "collection": "quat-dun",
-    "model": "arch-door",
-    "hash": "8b24872a9a",
-    "wdh": [
-     1,
-     0.2,
-     1.35
-    ],
-    "tags": [
-     "halloween",
-     "metal-iron-dark",
-     "qua",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "quat-furniture",
-    "model": "door-a",
-    "hash": "250dea6aed",
-    "wdh": [
-     0.5,
-     0.2,
-     0.9
-    ],
-    "tags": [
-     "antique",
-     "glass-clear",
-     "metal-gold",
-     "qua",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#b5d5e3",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "quat-furniture",
-    "model": "door-b",
-    "hash": "0d8e7094da",
-    "wdh": [
-     0.55,
-     0.15,
-     0.95
-    ],
-    "tags": [
-     "antique",
-     "glass-clear",
-     "metal-gold",
-     "qua",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#b5d5e3",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "quat-furniture",
-    "model": "door-c",
-    "hash": "53027235ba",
-    "wdh": [
-     0.55,
-     0.15,
-     0.95
-    ],
-    "tags": [
-     "antique",
-     "metal-gold",
-     "qua",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "door-glass",
-    "hash": "66045dd947",
-    "wdh": [
-     0.35,
-     0.2,
-     0.85
-    ],
-    "tags": [
-     "glass-clear",
-     "metal-iron-dark",
-     "qua",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#b5d5e3",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "door-panelled",
-    "hash": "96a9798a04",
-    "wdh": [
-     0.4,
-     0.15,
-     0.85
-    ],
-    "tags": [
-     "metal-steel",
-     "qua"
-    ],
-    "colors": [
-     "#7a8491",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "quat-interior",
-    "model": "door-plain",
-    "hash": "39bf9f21ac",
-    "wdh": [
-     0.4,
-     0.15,
-     0.85
-    ],
-    "tags": [
-     "metal-steel",
-     "qua"
-    ],
-    "colors": [
-     "#7a8491",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "quat-medieval",
-    "collection": "quat-medieval",
-    "model": "door-round",
-    "hash": "c8911c9f1f",
-    "wdh": [
-     0.55,
-     0.35,
-     0.8
-    ],
-    "tags": [
-     "qua",
-     "stone-masonry-mid",
-     "tba",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#59534e",
-     "#713e14",
-     "#88735f",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "quat-medieval",
-    "collection": "quat-medieval",
-    "model": "door-straight",
-    "hash": "e18da0e407",
-    "wdh": [
-     0.55,
-     0.35,
-     0.8
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "qua",
-     "stone-masonry-mid",
-     "tba",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#88735f",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "quat-megakit",
-    "model": "door-dark-metal",
-    "hash": "b92125f383",
-    "wdh": [
-     0.55,
-     0.05,
-     0.8
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "metal-steel",
-     "qua",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "quat-megakit",
-    "model": "door-metal",
-    "hash": "ca94d5e75d",
-    "wdh": [
-     0.55,
-     0.05,
-     0.8
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "metal-steel",
-     "qua",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491"
-    ]
-   },
-   {
-    "slug": "quat-megakit",
-    "model": "door-simple",
-    "hash": "9b4492855e",
-    "wdh": [
-     0.55,
-     0.03,
-     0.8
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "metal-steel",
-     "modern",
-     "plastic",
-     "qua",
-     "space"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#7a8491",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "quat-ruins",
-    "model": "doors-round",
-    "hash": "ff182d45ae",
-    "wdh": [
-     1.15,
-     0.15,
-     1.5
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "metal-iron-mid",
-     "qua",
-     "wood-dark",
-     "wood-mid"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#59534e",
-     "#713e14",
-     "#9e6d44"
-    ]
-   },
-   {
-    "slug": "quat-sushi",
-    "model": "japanese-door",
-    "hash": "a77b706e8d",
-    "wdh": [
-     0.9,
-     0.07,
-     0.8
-    ],
-    "tags": [
-     "asia",
-     "paper-sheet",
-     "qua",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "rgp-medieval",
-    "collection": "rgp",
-    "model": "door-a",
-    "hash": "5dd005814c",
-    "wdh": [
-     0.65,
-     0.2,
-     0.85
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "rgp",
-     "tba",
-     "wood-dark",
-     "wood-light"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#ca9f6e"
-    ]
-   },
-   {
-    "slug": "rgp-medieval",
-    "collection": "rgp",
-    "model": "door-arch",
-    "hash": "ffe7f72254",
-    "wdh": [
-     0.6,
-     0.2,
-     0.95
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "rgp",
-     "stone-masonry-mid",
-     "tba",
-     "wood-light"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#88735f",
-     "#ca9f6e"
-    ]
-   },
-   {
-    "slug": "rgp-medieval",
-    "collection": "rgp",
-    "model": "door-b",
-    "hash": "445f1c9f31",
-    "wdh": [
-     0.7,
-     0.2,
-     0.9
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "rgp",
-     "tba",
-     "wood-dark",
-     "wood-light"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#ca9f6e"
-    ]
-   },
-   {
-    "slug": "rgp-medieval",
-    "collection": "rgp",
-    "model": "door-porch",
-    "hash": "63d1b5b11c",
-    "wdh": [
-     0.8,
-     0.9,
-     1.05
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "rgp",
-     "tba",
-     "wood-dark",
-     "wood-light"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#713e14",
-     "#ca9f6e"
-    ]
-   },
-   {
-    "slug": "sq-bank",
-    "collection": "sq-props",
-    "model": "vault-door",
-    "hash": "857164abe5",
-    "wdh": [
-     0.85,
-     0.25,
-     0.8
-    ],
-    "tags": [
-     "hero",
-     "metal-gold",
-     "metal-iron-dark",
-     "modern",
-     "rubber",
-     "sq",
-     "tba"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#59534e",
-     "#7a3525",
-     "#dbd0b5",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "sq-fastfood",
-    "collection": "sq-props",
-    "model": "walkin-door",
-    "hash": "d9ca218823",
-    "wdh": [
-     0.75,
-     0.45,
-     0.85
-    ],
-    "tags": [
-     "metal-iron-dark",
-     "modern",
-     "rubber",
-     "sq",
-     "tba"
-    ],
-    "colors": [
-     "#3a3e4b",
-     "#59534e",
-     "#7a8491",
-     "#dbd0b5"
-    ]
-   },
-   {
-    "slug": "wizp-asia",
-    "collection": "wizp-eastern",
-    "model": "door-left",
-    "hash": "58e8865d1d",
-    "wdh": [
-     0.4,
-     0.2,
-     1.1
-    ],
-    "tags": [
-     "asia",
-     "metal-gold",
-     "wizp",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#f1a63b"
-    ]
-   },
-   {
-    "slug": "wizp-asia",
-    "collection": "wizp-eastern",
-    "model": "door-right",
-    "hash": "15ebdfa8b1",
-    "wdh": [
-     0.4,
-     0.2,
-     1.1
-    ],
-    "tags": [
-     "asia",
-     "metal-gold",
-     "wizp",
-     "wood-dark"
-    ],
-    "colors": [
-     "#713e14",
-     "#f1a63b"
     ]
    }
   ]
@@ -152009,6 +150727,1752 @@
     "colors": [
      "#9e6d44",
      "#dbd0b5"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "buildpart-fixed-door-single",
+  "name": "Buildpart › Fixed › Door › Single",
+  "category": "build-prefab",
+  "limits": {
+   "high.min": 0.6,
+   "high.max": 1.3,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 10000
+  },
+  "items": [
+   {
+    "slug": "dungeon",
+    "model": "irondoor",
+    "hash": "3959b896b9",
+    "wdh": [
+     0.65,
+     0.04,
+     0.8
+    ],
+    "tags": [
+     "metal-iron-dark"
+    ],
+    "colors": [
+     "#3a3e4b"
+    ]
+   },
+   {
+    "slug": "dungeon-2",
+    "model": "door-cell",
+    "hash": "e261319d82",
+    "wdh": [
+     0.5,
+     0.06,
+     0.9
+    ],
+    "tags": [
+     "metal-iron-dark"
+    ],
+    "colors": [
+     "#3a3e4b"
+    ]
+   },
+   {
+    "slug": "emace-village",
+    "collection": "emace",
+    "model": "door",
+    "hash": "faf6a6ba0e",
+    "wdh": [
+     0.55,
+     0.15,
+     0.8
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "fs-house",
+    "collection": "fs-buildings",
+    "model": "door-exterior",
+    "hash": "b189f91222",
+    "wdh": [
+     0.4,
+     0.2,
+     0.95
+    ],
+    "tags": [
+     "fs",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "fs-house",
+    "collection": "fs-buildings",
+    "model": "door",
+    "hash": "8f6d0cc762",
+    "wdh": [
+     0.4,
+     0.2,
+     0.95
+    ],
+    "tags": [
+     "fs",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "fs-temple",
+    "collection": "fs-buildings",
+    "model": "wall-straight-door-eclipse",
+    "hash": "f9f91f3184",
+    "wdh": [
+     0.4,
+     0.15,
+     0.8
+    ],
+    "tags": [
+     "fs",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "fs-temple",
+    "collection": "fs-buildings",
+    "model": "wall-straight-door-large-pocket",
+    "hash": "f28ebe0149",
+    "wdh": [
+     0.7,
+     0.07,
+     1.35
+    ],
+    "tags": [
+     "fs",
+     "gemstone",
+     "stone-masonry-light",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#1564a4",
+     "#88735f",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "fs-temple",
+    "collection": "fs-buildings",
+    "model": "wall-straight-door-large",
+    "hash": "1a543bbc5a",
+    "wdh": [
+     0.7,
+     0.07,
+     1.35
+    ],
+    "tags": [
+     "fs",
+     "gemstone",
+     "stone-masonry-light",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#1564a4",
+     "#88735f",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "fs-temple",
+    "collection": "fs-buildings",
+    "model": "wall-straight-door-moon",
+    "hash": "3c6f72a91c",
+    "wdh": [
+     0.4,
+     0.15,
+     0.8
+    ],
+    "tags": [
+     "fs",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "fs-temple",
+    "collection": "fs-buildings",
+    "model": "wall-straight-door-stars",
+    "hash": "1ec4039b17",
+    "wdh": [
+     0.4,
+     0.15,
+     0.8
+    ],
+    "tags": [
+     "fs",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "fs-temple",
+    "collection": "fs-buildings",
+    "model": "wall-straight-door-sun",
+    "hash": "d91a882d09",
+    "wdh": [
+     0.4,
+     0.15,
+     0.8
+    ],
+    "tags": [
+     "fs",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "fs-temple",
+    "collection": "fs-buildings",
+    "model": "wall-straight-door",
+    "hash": "6b2a3ff358",
+    "wdh": [
+     0.4,
+     0.15,
+     0.8
+    ],
+    "tags": [
+     "fs",
+     "gemstone",
+     "stone-masonry-mid"
+    ],
+    "colors": [
+     "#1564a4",
+     "#88735f"
+    ]
+   },
+   {
+    "slug": "fs-town",
+    "collection": "fs-modular",
+    "model": "door-ornate",
+    "hash": "718339d0b3",
+    "wdh": [
+     0.45,
+     0.1,
+     0.8
+    ],
+    "tags": [
+     "fs",
+     "metal-iron-dark",
+     "metal-iron-mid",
+     "wood-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#59534e",
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "fs-town",
+    "collection": "fs-modular",
+    "model": "door-simple",
+    "hash": "add12781cb",
+    "wdh": [
+     0.45,
+     0.1,
+     0.8
+    ],
+    "tags": [
+     "fs",
+     "metal-iron-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "isa-bakery",
+    "collection": "isa-tt",
+    "model": "door-modular",
+    "hash": "6289e3d494",
+    "wdh": [
+     0.4,
+     0.2,
+     0.8
+    ],
+    "tags": [
+     "glass-clear",
+     "isa",
+     "metal-gold",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#713e14",
+     "#9e6d44",
+     "#b5d5e3",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "isa-kitchen",
+    "collection": "isa-tt",
+    "model": "door-modular",
+    "hash": "a43ef62ece",
+    "wdh": [
+     0.4,
+     0.2,
+     0.8
+    ],
+    "tags": [
+     "isa",
+     "metal-iron-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#7a8491",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "kay-dun-1",
+    "model": "door-gate",
+    "hash": "673eca9644",
+    "wdh": [
+     0.65,
+     0.1,
+     0.85
+    ],
+    "tags": [
+     "grave",
+     "halloween",
+     "kay",
+     "metal-iron-dark",
+     "metal-iron-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#59534e"
+    ]
+   },
+   {
+    "slug": "kay-dun-1",
+    "model": "door",
+    "hash": "f7f230204a",
+    "wdh": [
+     0.65,
+     0.15,
+     0.85
+    ],
+    "tags": [
+     "grave",
+     "halloween",
+     "kay",
+     "metal-iron-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "kay-food",
+    "collection": "kay-interior",
+    "model": "door-a",
+    "hash": "c6d951bf71",
+    "wdh": [
+     0.4,
+     0.2,
+     0.8
+    ],
+    "tags": [
+     "glass-clear",
+     "kay",
+     "metal-iron-dark",
+     "wood-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "kay-food",
+    "collection": "kay-interior",
+    "model": "door-b",
+    "hash": "6432fb06f0",
+    "wdh": [
+     0.4,
+     0.2,
+     0.8
+    ],
+    "tags": [
+     "kay",
+     "metal-iron-dark",
+     "wood-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "kay-proto",
+    "collection": "kay-play",
+    "model": "door-a-decorated",
+    "hash": "3a70b14c34",
+    "wdh": [
+     0.4,
+     0.2,
+     0.8
+    ],
+    "tags": [
+     "kay",
+     "metal-iron-dark",
+     "paper-sheet",
+     "wood-mid"
+    ],
+    "colors": [
+     "#7a8491",
+     "#9e6d44",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "kay-proto",
+    "collection": "kay-play",
+    "model": "door-a",
+    "hash": "eea14a1ec8",
+    "wdh": [
+     0.4,
+     0.2,
+     0.8
+    ],
+    "tags": [
+     "kay",
+     "metal-iron-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#7a8491",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "kay-proto",
+    "collection": "kay-play",
+    "model": "door-b",
+    "hash": "3e84eec247",
+    "wdh": [
+     0.4,
+     0.15,
+     0.8
+    ],
+    "tags": [
+     "kay",
+     "metal-steel",
+     "paper-sheet"
+    ],
+    "colors": [
+     "#7a3525",
+     "#7a8491",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "ken-castle",
+    "model": "door",
+    "hash": "08a2620bb3",
+    "wdh": [
+     0.35,
+     0.15,
+     0.6
+    ],
+    "tags": [
+     "ken",
+     "metal-iron-dark",
+     "wood-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "ken-castle",
+    "model": "gate",
+    "hash": "0b6029c970",
+    "wdh": [
+     0.65,
+     0.15,
+     0.9
+    ],
+    "tags": [
+     "ken",
+     "metal-iron-dark",
+     "wood-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "ken-factory",
+    "model": "door",
+    "hash": "ee64d3f1c8",
+    "wdh": [
+     0.4,
+     0.15,
+     0.8
+    ],
+    "tags": [
+     "animation",
+     "glass-clear",
+     "ken",
+     "metal-steel",
+     "modern",
+     "plastic"
+    ],
+    "colors": [
+     "#7a8491",
+     "#b5d5e3",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-furniture",
+    "model": "door-front",
+    "hash": "231da1cd3a",
+    "wdh": [
+     0.5,
+     0.2,
+     0.85
+    ],
+    "tags": [
+     "glass-clear",
+     "ken",
+     "metal-iron-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#b5d5e3",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "ken-furniture",
+    "model": "door",
+    "hash": "e8a07229f3",
+    "wdh": [
+     0.5,
+     0.2,
+     0.85
+    ],
+    "tags": [
+     "ken",
+     "metal-iron-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#7a8491",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "ken-modular",
+    "collection": "ken-city",
+    "model": "door-brown-glass",
+    "hash": "c48fe9a347",
+    "wdh": [
+     0.35,
+     0.15,
+     0.65
+    ],
+    "tags": [
+     "glass-clear",
+     "ken",
+     "wood-mid"
+    ],
+    "colors": [
+     "#713e14",
+     "#9e6d44",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "ken-modular",
+    "collection": "ken-city",
+    "model": "door-brown-window",
+    "hash": "666e3e46bc",
+    "wdh": [
+     0.35,
+     0.15,
+     0.65
+    ],
+    "tags": [
+     "glass-clear",
+     "ken",
+     "wood-mid"
+    ],
+    "colors": [
+     "#713e14",
+     "#9e6d44",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "ken-platformer",
+    "collection": "ken-mini",
+    "model": "door-large",
+    "hash": "6f156a9b58",
+    "wdh": [
+     1.2,
+     0.25,
+     1.2
+    ],
+    "tags": [
+     "glass-clear",
+     "ken",
+     "metal-gold",
+     "metal-iron-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#b5d5e3",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-platformer",
+    "collection": "ken-mini",
+    "model": "door",
+    "hash": "c3867ef95f",
+    "wdh": [
+     0.7,
+     0.25,
+     1.2
+    ],
+    "tags": [
+     "ken",
+     "metal-gold",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#7a8491",
+     "#88735f",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-proto",
+    "collection": "ken-mini",
+    "model": "door-garage",
+    "hash": "ec4d74f14c",
+    "wdh": [
+     1.1,
+     0.35,
+     0.8
+    ],
+    "tags": [
+     "ken",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "ken-proto",
+    "collection": "ken-mini",
+    "model": "door-sliding",
+    "hash": "faa3f9e9e5",
+    "wdh": [
+     0.7,
+     0.35,
+     0.8
+    ],
+    "tags": [
+     "ken",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "ken-proto",
+    "collection": "ken-mini",
+    "model": "door",
+    "hash": "7a81a9742c",
+    "wdh": [
+     0.6,
+     0.25,
+     0.8
+    ],
+    "tags": [
+     "ken",
+     "metal-iron-dark",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "door-single-closed",
+    "hash": "a5842a9c22",
+    "wdh": [
+     0.4,
+     0.1,
+     0.8
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "door-single-half",
+    "hash": "9cb8b80628",
+    "wdh": [
+     0.4,
+     0.1,
+     0.8
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "ken-station",
+    "model": "door-single",
+    "hash": "428b6d6636",
+    "wdh": [
+     0.4,
+     0.1,
+     0.8
+    ],
+    "tags": [
+     "ken",
+     "metal-steel",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "lpa-desert",
+    "model": "door",
+    "hash": "d19b443488",
+    "wdh": [
+     0.5,
+     0.1,
+     0.8
+    ],
+    "tags": [
+     "lpa",
+     "metal-iron-dark",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "lpa-west",
+    "model": "cell-door",
+    "hash": "74f49440a8",
+    "wdh": [
+     0.8,
+     0.09,
+     0.95
+    ],
+    "tags": [
+     "lpa",
+     "metal-iron-dark"
+    ],
+    "colors": [
+     "#3a3e4b"
+    ]
+   },
+   {
+    "slug": "lpa-west",
+    "model": "door-a",
+    "hash": "ee3e94c3c2",
+    "wdh": [
+     0.6,
+     0.15,
+     0.8
+    ],
+    "tags": [
+     "lpa",
+     "metal-iron-dark",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "lpa-west",
+    "model": "door-b",
+    "hash": "ef1da51957",
+    "wdh": [
+     0.6,
+     0.15,
+     0.8
+    ],
+    "tags": [
+     "glass-clear",
+     "lpa",
+     "metal-iron-dark",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#7a8491",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "classroom-door",
+    "hash": "6e2d08fb6a",
+    "wdh": [
+     0.4,
+     0.2,
+     0.85
+    ],
+    "tags": [
+     "glass-clear",
+     "m3",
+     "metal-iron-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#9e6d44",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "door-01",
+    "hash": "71ba3045e5",
+    "wdh": [
+     0.5,
+     0.2,
+     0.85
+    ],
+    "tags": [
+     "m3",
+     "wood-mid"
+    ],
+    "colors": [
+     "#7a8491",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "door-02",
+    "hash": "51ef00d868",
+    "wdh": [
+     0.5,
+     0.2,
+     0.85
+    ],
+    "tags": [
+     "m3",
+     "wood-mid"
+    ],
+    "colors": [
+     "#7a8491",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "door-06",
+    "hash": "f71d7305ee",
+    "wdh": [
+     0.5,
+     0.2,
+     0.85
+    ],
+    "tags": [
+     "m3",
+     "wood-mid"
+    ],
+    "colors": [
+     "#7a8491",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "rounded-door",
+    "hash": "f331fe3dce",
+    "wdh": [
+     0.65,
+     0.2,
+     0.9
+    ],
+    "tags": [
+     "m3",
+     "metal-iron-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "salloon-door-01",
+    "hash": "0490a86455",
+    "wdh": [
+     0.6,
+     0.09,
+     0.85
+    ],
+    "tags": [
+     "m3",
+     "wood-mid"
+    ],
+    "colors": [
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "m3-base",
+    "model": "salloon-door-02",
+    "hash": "5b108de6e8",
+    "wdh": [
+     0.65,
+     0.08,
+     0.85
+    ],
+    "tags": [
+     "m3",
+     "wood-mid"
+    ],
+    "colors": [
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "medieval-forge",
+    "model": "door-2",
+    "hash": "a15cfd5cb2",
+    "wdh": [
+     0.9,
+     0.15,
+     1.15
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "wood-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "medieval-forge",
+    "model": "door",
+    "hash": "350c62b99f",
+    "wdh": [
+     0.85,
+     0.1,
+     1.2
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "wood-dark"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "quat-cyberpunk",
+    "model": "door",
+    "hash": "38c75f5afb",
+    "wdh": [
+     0.5,
+     0.07,
+     0.8
+    ],
+    "tags": [
+     "metal-steel",
+     "modern",
+     "plastic",
+     "qua"
+    ],
+    "colors": [
+     "#1564a4",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "quat-dun-1",
+    "collection": "quat-dun",
+    "model": "arch-door-bottompivot",
+    "hash": "c78900ed0d",
+    "wdh": [
+     1.2,
+     0.2,
+     1.6
+    ],
+    "tags": [
+     "halloween",
+     "metal-iron-dark",
+     "qua",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-dun-1",
+    "collection": "quat-dun",
+    "model": "arch-door",
+    "hash": "96d3b188a3",
+    "wdh": [
+     1.2,
+     0.2,
+     1.6
+    ],
+    "tags": [
+     "halloween",
+     "metal-iron-dark",
+     "qua",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-dun-2",
+    "collection": "quat-dun",
+    "model": "arch-door-bottompivot",
+    "hash": "a92b7ce1fb",
+    "wdh": [
+     1,
+     0.2,
+     1.35
+    ],
+    "tags": [
+     "halloween",
+     "metal-iron-dark",
+     "qua",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-dun-2",
+    "collection": "quat-dun",
+    "model": "arch-door",
+    "hash": "8b24872a9a",
+    "wdh": [
+     1,
+     0.2,
+     1.35
+    ],
+    "tags": [
+     "halloween",
+     "metal-iron-dark",
+     "qua",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-furniture",
+    "model": "door-a",
+    "hash": "250dea6aed",
+    "wdh": [
+     0.5,
+     0.2,
+     0.9
+    ],
+    "tags": [
+     "antique",
+     "glass-clear",
+     "metal-gold",
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#b5d5e3",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "quat-furniture",
+    "model": "door-b",
+    "hash": "0d8e7094da",
+    "wdh": [
+     0.55,
+     0.15,
+     0.95
+    ],
+    "tags": [
+     "antique",
+     "glass-clear",
+     "metal-gold",
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#b5d5e3",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "quat-furniture",
+    "model": "door-c",
+    "hash": "53027235ba",
+    "wdh": [
+     0.55,
+     0.15,
+     0.95
+    ],
+    "tags": [
+     "antique",
+     "metal-gold",
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "door-glass",
+    "hash": "66045dd947",
+    "wdh": [
+     0.35,
+     0.2,
+     0.85
+    ],
+    "tags": [
+     "glass-clear",
+     "metal-iron-dark",
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#b5d5e3",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "door-panelled",
+    "hash": "96a9798a04",
+    "wdh": [
+     0.4,
+     0.15,
+     0.85
+    ],
+    "tags": [
+     "metal-steel",
+     "qua"
+    ],
+    "colors": [
+     "#7a8491",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-interior",
+    "model": "door-plain",
+    "hash": "39bf9f21ac",
+    "wdh": [
+     0.4,
+     0.15,
+     0.85
+    ],
+    "tags": [
+     "metal-steel",
+     "qua"
+    ],
+    "colors": [
+     "#7a8491",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-medieval",
+    "collection": "quat-medieval",
+    "model": "door-round",
+    "hash": "c8911c9f1f",
+    "wdh": [
+     0.55,
+     0.35,
+     0.8
+    ],
+    "tags": [
+     "qua",
+     "stone-masonry-mid",
+     "tba",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#59534e",
+     "#713e14",
+     "#88735f",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-medieval",
+    "collection": "quat-medieval",
+    "model": "door-straight",
+    "hash": "e18da0e407",
+    "wdh": [
+     0.55,
+     0.35,
+     0.8
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "qua",
+     "stone-masonry-mid",
+     "tba",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#88735f",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-megakit",
+    "model": "door-dark-metal",
+    "hash": "b92125f383",
+    "wdh": [
+     0.55,
+     0.05,
+     0.8
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "metal-steel",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "quat-megakit",
+    "model": "door-metal",
+    "hash": "ca94d5e75d",
+    "wdh": [
+     0.55,
+     0.05,
+     0.8
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "metal-steel",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491"
+    ]
+   },
+   {
+    "slug": "quat-megakit",
+    "model": "door-simple",
+    "hash": "9b4492855e",
+    "wdh": [
+     0.55,
+     0.03,
+     0.8
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-ruins",
+    "model": "doors-round",
+    "hash": "ff182d45ae",
+    "wdh": [
+     1.15,
+     0.15,
+     1.5
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "metal-iron-mid",
+     "qua",
+     "wood-dark",
+     "wood-mid"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#59534e",
+     "#713e14",
+     "#9e6d44"
+    ]
+   },
+   {
+    "slug": "quat-scifi-mod",
+    "model": "door-single",
+    "hash": "31e38fdb68",
+    "wdh": [
+     0.55,
+     0.15,
+     0.95
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "metal-steel",
+     "modern",
+     "plastic",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#7a8491",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "quat-sushi",
+    "model": "japanese-door",
+    "hash": "a77b706e8d",
+    "wdh": [
+     0.9,
+     0.07,
+     0.8
+    ],
+    "tags": [
+     "asia",
+     "paper-sheet",
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "quat-textured",
+    "model": "door-1",
+    "hash": "42082f255d",
+    "wdh": [
+     0.4,
+     0.08,
+     0.8
+    ],
+    "tags": [
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "quat-textured",
+    "model": "door-2",
+    "hash": "8587b22907",
+    "wdh": [
+     0.35,
+     0.04,
+     0.8
+    ],
+    "tags": [
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "quat-textured",
+    "model": "door-3",
+    "hash": "ba2c865eb5",
+    "wdh": [
+     0.4,
+     0.08,
+     0.8
+    ],
+    "tags": [
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "quat-textured",
+    "model": "door-4",
+    "hash": "afaeda6e7f",
+    "wdh": [
+     0.4,
+     0.09,
+     0.8
+    ],
+    "tags": [
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "quat-textured",
+    "model": "door-5",
+    "hash": "2387f5fd19",
+    "wdh": [
+     0.4,
+     0.08,
+     0.8
+    ],
+    "tags": [
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14"
+    ]
+   },
+   {
+    "slug": "quat-textured",
+    "model": "door-window-2",
+    "hash": "6c53b1793e",
+    "wdh": [
+     0.4,
+     0.09,
+     0.8
+    ],
+    "tags": [
+     "glass-clear",
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "quat-textured",
+    "model": "door-window",
+    "hash": "71ac98afc4",
+    "wdh": [
+     0.4,
+     0.1,
+     0.8
+    ],
+    "tags": [
+     "glass-clear",
+     "qua",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#b5d5e3"
+    ]
+   },
+   {
+    "slug": "rgp-medieval",
+    "collection": "rgp",
+    "model": "door-a",
+    "hash": "5dd005814c",
+    "wdh": [
+     0.65,
+     0.2,
+     0.85
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "rgp",
+     "tba",
+     "wood-dark",
+     "wood-light"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#ca9f6e"
+    ]
+   },
+   {
+    "slug": "rgp-medieval",
+    "collection": "rgp",
+    "model": "door-arch",
+    "hash": "ffe7f72254",
+    "wdh": [
+     0.6,
+     0.2,
+     0.95
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "rgp",
+     "stone-masonry-mid",
+     "tba",
+     "wood-light"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#88735f",
+     "#ca9f6e"
+    ]
+   },
+   {
+    "slug": "rgp-medieval",
+    "collection": "rgp",
+    "model": "door-b",
+    "hash": "445f1c9f31",
+    "wdh": [
+     0.7,
+     0.2,
+     0.9
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "rgp",
+     "tba",
+     "wood-dark",
+     "wood-light"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#ca9f6e"
+    ]
+   },
+   {
+    "slug": "rgp-medieval",
+    "collection": "rgp",
+    "model": "door-porch",
+    "hash": "63d1b5b11c",
+    "wdh": [
+     0.8,
+     0.9,
+     1.05
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "rgp",
+     "tba",
+     "wood-dark",
+     "wood-light"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#713e14",
+     "#ca9f6e"
+    ]
+   },
+   {
+    "slug": "sq-bank",
+    "collection": "sq-props",
+    "model": "vault-door",
+    "hash": "857164abe5",
+    "wdh": [
+     0.85,
+     0.25,
+     0.8
+    ],
+    "tags": [
+     "hero",
+     "metal-gold",
+     "metal-iron-dark",
+     "modern",
+     "rubber",
+     "sq",
+     "tba"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#59534e",
+     "#7a3525",
+     "#dbd0b5",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "sq-fastfood",
+    "collection": "sq-props",
+    "model": "walkin-door",
+    "hash": "d9ca218823",
+    "wdh": [
+     0.75,
+     0.45,
+     0.85
+    ],
+    "tags": [
+     "metal-iron-dark",
+     "modern",
+     "rubber",
+     "sq",
+     "tba"
+    ],
+    "colors": [
+     "#3a3e4b",
+     "#59534e",
+     "#7a8491",
+     "#dbd0b5"
+    ]
+   },
+   {
+    "slug": "wizp-asia",
+    "collection": "wizp-eastern",
+    "model": "door-left",
+    "hash": "58e8865d1d",
+    "wdh": [
+     0.4,
+     0.2,
+     1.1
+    ],
+    "tags": [
+     "asia",
+     "metal-gold",
+     "wizp",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#f1a63b"
+    ]
+   },
+   {
+    "slug": "wizp-asia",
+    "collection": "wizp-eastern",
+    "model": "door-right",
+    "hash": "15ebdfa8b1",
+    "wdh": [
+     0.4,
+     0.2,
+     1.1
+    ],
+    "tags": [
+     "asia",
+     "metal-gold",
+     "wizp",
+     "wood-dark"
+    ],
+    "colors": [
+     "#713e14",
+     "#f1a63b"
     ]
    }
   ]
@@ -157471,175 +157935,6 @@
   ]
  },
  {
-  "slug": "biota-flora-tree-poplar",
-  "name": "Biota › Flora › Tree › Poplar",
-  "category": "biota-flora",
-  "byLongest": true,
-  "limits": {
-   "high.max": 8,
-   "longest.min": 1.2,
-   "longest.max": 2.5,
-   "tpu.max": 5000
-  },
-  "items": [
-   {
-    "slug": "fs-terrain",
-    "collection": "fs-modular",
-    "model": "hilly-prop-tree-cedar-a",
-    "hash": "95013874c9",
-    "wdh": [
-     0.45,
-     0.55,
-     1.2
-    ],
-    "tags": [
-     "bark",
-     "fs",
-     "leaf-dark"
-    ],
-    "colors": [
-     "#21552a",
-     "#52301e"
-    ]
-   },
-   {
-    "slug": "fs-terrain",
-    "collection": "fs-modular",
-    "model": "hilly-prop-tree-cedar-b",
-    "hash": "5945d508db",
-    "wdh": [
-     0.45,
-     0.55,
-     1.2
-    ],
-    "tags": [
-     "bark",
-     "fs",
-     "leaf-dark"
-    ],
-    "colors": [
-     "#21552a",
-     "#52301e"
-    ]
-   },
-   {
-    "slug": "ken-nature",
-    "model": "tree-cone-dark",
-    "hash": "cb856136b6",
-    "wdh": [
-     0.65,
-     0.65,
-     1.7
-    ],
-    "tags": [
-     "bark",
-     "ken",
-     "leaf-dark"
-    ],
-    "colors": [
-     "#21552a",
-     "#52301e"
-    ]
-   },
-   {
-    "slug": "ken-nature",
-    "model": "tree-small-dark",
-    "hash": "574ada6333",
-    "wdh": [
-     0.45,
-     0.5,
-     1.35
-    ],
-    "tags": [
-     "bark",
-     "ken",
-     "leaf-dark"
-    ],
-    "colors": [
-     "#21552a",
-     "#52301e"
-    ]
-   },
-   {
-    "slug": "ken-nature",
-    "model": "tree-tall-dark",
-    "hash": "b07bffd99c",
-    "wdh": [
-     0.5,
-     0.55,
-     2.05
-    ],
-    "tags": [
-     "bark",
-     "ken",
-     "leaf-dark"
-    ],
-    "colors": [
-     "#21552a",
-     "#52301e"
-    ]
-   },
-   {
-    "slug": "ken-racing",
-    "model": "tree-large",
-    "hash": "f89e01dacb",
-    "wdh": [
-     0.55,
-     0.6,
-     2.2
-    ],
-    "tags": [
-     "bark",
-     "ken",
-     "leaf-dark"
-    ],
-    "colors": [
-     "#21552a",
-     "#52301e"
-    ]
-   },
-   {
-    "slug": "ken-town",
-    "collection": "ken-village",
-    "model": "tree-high-round",
-    "hash": "44f806d7c9",
-    "wdh": [
-     0.9,
-     0.9,
-     2.5
-    ],
-    "tags": [
-     "bark",
-     "ken",
-     "leaf-dark"
-    ],
-    "colors": [
-     "#21552a",
-     "#52301e"
-    ]
-   },
-   {
-    "slug": "quat-shoot",
-    "model": "tree-b",
-    "hash": "14adc63dba",
-    "wdh": [
-     0.7,
-     0.75,
-     2.25
-    ],
-    "tags": [
-     "bark",
-     "leaf-dark",
-     "qua"
-    ],
-    "colors": [
-     "#21552a",
-     "#52301e"
-    ]
-   }
-  ]
- },
- {
   "slug": "biota-flora-plant-cactus-scale-small",
   "name": "Biota › Flora › Plant › Cactus · scale-small",
   "category": "biota-flora",
@@ -158239,224 +158534,224 @@
   ]
  },
  {
-  "slug": "biota-flora-plant-bush",
-  "name": "Biota › Flora › Plant › Bush",
+  "slug": "biota-flora-tree-poplar",
+  "name": "Biota › Flora › Tree › Poplar",
   "category": "biota-flora",
   "byLongest": true,
   "limits": {
    "high.max": 8,
-   "longest.min": 0.25,
-   "longest.max": 0.9,
-   "tpu.max": 10000
+   "longest.min": 1.2,
+   "longest.max": 2.5,
+   "tpu.max": 5000
   },
   "items": [
    {
-    "slug": "emace-village",
-    "collection": "emace",
-    "model": "bush",
-    "hash": "7da9a7c27b",
-    "wdh": [
-     0.5,
-     0.5,
-     0.4
-    ],
-    "tags": [
-     "leaf-light"
-    ],
-    "colors": [
-     "#66852a"
-    ]
-   },
-   {
     "slug": "fs-terrain",
     "collection": "fs-modular",
-    "model": "hilly-prop-bush-a",
-    "hash": "e7d69d6f72",
-    "wdh": [
-     0.55,
-     0.45,
-     0.4
-    ],
-    "tags": [
-     "fs",
-     "leaf-light"
-    ],
-    "colors": [
-     "#66852a"
-    ]
-   },
-   {
-    "slug": "fs-terrain",
-    "collection": "fs-modular",
-    "model": "hilly-prop-bush-b",
-    "hash": "ec2388f60a",
-    "wdh": [
-     0.5,
-     0.5,
-     0.4
-    ],
-    "tags": [
-     "fs",
-     "leaf-light"
-    ],
-    "colors": [
-     "#66852a"
-    ]
-   },
-   {
-    "slug": "fs-terrain",
-    "collection": "fs-modular",
-    "model": "hilly-prop-bush-c",
-    "hash": "0bbca3084f",
-    "wdh": [
-     0.55,
-     0.55,
-     0.4
-    ],
-    "tags": [
-     "fs",
-     "leaf-light"
-    ],
-    "colors": [
-     "#66852a"
-    ]
-   },
-   {
-    "slug": "fs-terrain",
-    "collection": "fs-modular",
-    "model": "hilly-prop-bush-d",
-    "hash": "82696ba5ec",
-    "wdh": [
-     0.55,
-     0.55,
-     0.4
-    ],
-    "tags": [
-     "fs",
-     "leaf-light"
-    ],
-    "colors": [
-     "#66852a"
-    ]
-   },
-   {
-    "slug": "isa-park",
-    "collection": "isa-tt",
-    "model": "bush",
-    "hash": "2ab087f5ab",
-    "wdh": [
-     0.3,
-     0.3,
-     0.15
-    ],
-    "tags": [
-     "isa",
-     "leaf-light"
-    ],
-    "colors": [
-     "#66852a"
-    ]
-   },
-   {
-    "slug": "kay-forest",
-    "model": "bush-1-e",
-    "hash": "2f1f8bfdbb",
+    "model": "hilly-prop-tree-cedar-a",
+    "hash": "95013874c9",
     "wdh": [
      0.45,
-     0.4,
-     0.25
+     0.55,
+     1.2
     ],
     "tags": [
-     "kay",
-     "leaf-light"
+     "bark",
+     "fs",
+     "leaf-dark"
     ],
     "colors": [
-     "#66852a"
+     "#21552a",
+     "#52301e"
     ]
    },
    {
-    "slug": "kay-forest",
-    "model": "bush-1-f",
-    "hash": "6e9825550c",
+    "slug": "fs-terrain",
+    "collection": "fs-modular",
+    "model": "hilly-prop-tree-cedar-b",
+    "hash": "5945d508db",
+    "wdh": [
+     0.45,
+     0.55,
+     1.2
+    ],
+    "tags": [
+     "bark",
+     "fs",
+     "leaf-dark"
+    ],
+    "colors": [
+     "#21552a",
+     "#52301e"
+    ]
+   },
+   {
+    "slug": "ken-nature",
+    "model": "tree-cone-dark",
+    "hash": "cb856136b6",
     "wdh": [
      0.65,
-     0.55,
-     0.3
+     0.65,
+     1.7
     ],
     "tags": [
-     "kay",
-     "leaf-light"
+     "bark",
+     "ken",
+     "leaf-dark"
     ],
     "colors": [
-     "#66852a"
+     "#21552a",
+     "#52301e"
     ]
    },
    {
-    "slug": "kay-forest",
-    "model": "bush-1-g",
-    "hash": "d466dd1216",
+    "slug": "ken-nature",
+    "model": "tree-small-dark",
+    "hash": "574ada6333",
     "wdh": [
-     0.9,
+     0.45,
      0.5,
-     0.3
+     1.35
     ],
     "tags": [
-     "kay",
-     "leaf-light"
+     "bark",
+     "ken",
+     "leaf-dark"
     ],
     "colors": [
-     "#66852a"
+     "#21552a",
+     "#52301e"
+    ]
+   },
+   {
+    "slug": "ken-nature",
+    "model": "tree-tall-dark",
+    "hash": "b07bffd99c",
+    "wdh": [
+     0.5,
+     0.55,
+     2.05
+    ],
+    "tags": [
+     "bark",
+     "ken",
+     "leaf-dark"
+    ],
+    "colors": [
+     "#21552a",
+     "#52301e"
+    ]
+   },
+   {
+    "slug": "ken-racing",
+    "model": "tree-large",
+    "hash": "f89e01dacb",
+    "wdh": [
+     0.55,
+     0.6,
+     2.2
+    ],
+    "tags": [
+     "bark",
+     "ken",
+     "leaf-dark"
+    ],
+    "colors": [
+     "#21552a",
+     "#52301e"
+    ]
+   },
+   {
+    "slug": "ken-town",
+    "collection": "ken-village",
+    "model": "tree-high-round",
+    "hash": "44f806d7c9",
+    "wdh": [
+     0.9,
+     0.9,
+     2.5
+    ],
+    "tags": [
+     "bark",
+     "ken",
+     "leaf-dark"
+    ],
+    "colors": [
+     "#21552a",
+     "#52301e"
     ]
    },
    {
     "slug": "natuur",
-    "model": "bush-1",
-    "hash": "c52a373c91",
+    "model": "tree-cedar-1",
+    "hash": "382eda6d37",
     "wdh": [
-     0.45,
-     0.55,
-     0.4
+     0.6,
+     0.65,
+     1.45
     ],
     "tags": [
-     "leaf-light"
+     "bark",
+     "leaf-dark"
     ],
     "colors": [
-     "#66852a"
+     "#21552a",
+     "#52301e"
     ]
    },
    {
-    "slug": "quat-space",
-    "model": "bush-spiral",
-    "hash": "3b436739ef",
+    "slug": "natuur",
+    "model": "tree-cedar-2",
+    "hash": "32ac61714e",
     "wdh": [
-     0.4,
-     0.15,
-     0.35
+     0.6,
+     0.65,
+     1.5
     ],
     "tags": [
-     "leaf-light",
-     "qua",
-     "space"
+     "bark",
+     "leaf-dark"
     ],
     "colors": [
-     "#66852a"
+     "#21552a",
+     "#52301e"
     ]
    },
    {
-    "slug": "styloo-farm",
-    "model": "bush",
-    "hash": "77d252e530",
+    "slug": "natuur",
+    "model": "tree-oak-2",
+    "hash": "022622c0c4",
     "wdh": [
-     0.4,
-     0.4,
-     0.35
+     0.95,
+     1,
+     2.1
     ],
     "tags": [
-     "leaf-light",
-     "sty"
+     "bark",
+     "leaf-dark"
     ],
     "colors": [
-     "#66852a"
+     "#21552a",
+     "#52301e"
+    ]
+   },
+   {
+    "slug": "quat-shoot",
+    "model": "tree-b",
+    "hash": "14adc63dba",
+    "wdh": [
+     0.7,
+     0.75,
+     2.25
+    ],
+    "tags": [
+     "bark",
+     "leaf-dark",
+     "qua"
+    ],
+    "colors": [
+     "#21552a",
+     "#52301e"
     ]
    }
   ]
@@ -159299,6 +159594,297 @@
     "colors": [
      "#66852a",
      "#f1a63b"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "biota-flora-plant-bush",
+  "name": "Biota › Flora › Plant › Bush",
+  "category": "biota-flora",
+  "byLongest": true,
+  "limits": {
+   "high.max": 8,
+   "longest.min": 0.25,
+   "longest.max": 0.9,
+   "tpu.max": 10000
+  },
+  "items": [
+   {
+    "slug": "emace-village",
+    "collection": "emace",
+    "model": "bush",
+    "hash": "7da9a7c27b",
+    "wdh": [
+     0.5,
+     0.5,
+     0.4
+    ],
+    "tags": [
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "fs-terrain",
+    "collection": "fs-modular",
+    "model": "hilly-prop-bush-a",
+    "hash": "e7d69d6f72",
+    "wdh": [
+     0.55,
+     0.45,
+     0.4
+    ],
+    "tags": [
+     "fs",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "fs-terrain",
+    "collection": "fs-modular",
+    "model": "hilly-prop-bush-b",
+    "hash": "ec2388f60a",
+    "wdh": [
+     0.5,
+     0.5,
+     0.4
+    ],
+    "tags": [
+     "fs",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "fs-terrain",
+    "collection": "fs-modular",
+    "model": "hilly-prop-bush-c",
+    "hash": "0bbca3084f",
+    "wdh": [
+     0.55,
+     0.55,
+     0.4
+    ],
+    "tags": [
+     "fs",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "fs-terrain",
+    "collection": "fs-modular",
+    "model": "hilly-prop-bush-d",
+    "hash": "82696ba5ec",
+    "wdh": [
+     0.55,
+     0.55,
+     0.4
+    ],
+    "tags": [
+     "fs",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "isa-park",
+    "collection": "isa-tt",
+    "model": "bush",
+    "hash": "2ab087f5ab",
+    "wdh": [
+     0.3,
+     0.3,
+     0.15
+    ],
+    "tags": [
+     "isa",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "kay-forest",
+    "model": "bush-1-a",
+    "hash": "0d9a6ddfaa",
+    "wdh": [
+     0.25,
+     0.2,
+     0.2
+    ],
+    "tags": [
+     "kay",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "kay-forest",
+    "model": "bush-1-b",
+    "hash": "ec63f21dce",
+    "wdh": [
+     0.25,
+     0.25,
+     0.15
+    ],
+    "tags": [
+     "kay",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "kay-forest",
+    "model": "bush-1-c",
+    "hash": "a2daa70b6e",
+    "wdh": [
+     0.35,
+     0.35,
+     0.25
+    ],
+    "tags": [
+     "kay",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "kay-forest",
+    "model": "bush-1-d",
+    "hash": "6862580181",
+    "wdh": [
+     0.45,
+     0.45,
+     0.3
+    ],
+    "tags": [
+     "kay",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "kay-forest",
+    "model": "bush-1-e",
+    "hash": "2f1f8bfdbb",
+    "wdh": [
+     0.45,
+     0.4,
+     0.25
+    ],
+    "tags": [
+     "kay",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "kay-forest",
+    "model": "bush-1-f",
+    "hash": "6e9825550c",
+    "wdh": [
+     0.65,
+     0.55,
+     0.3
+    ],
+    "tags": [
+     "kay",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "kay-forest",
+    "model": "bush-1-g",
+    "hash": "d466dd1216",
+    "wdh": [
+     0.9,
+     0.5,
+     0.3
+    ],
+    "tags": [
+     "kay",
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "natuur",
+    "model": "bush-1",
+    "hash": "c52a373c91",
+    "wdh": [
+     0.45,
+     0.55,
+     0.4
+    ],
+    "tags": [
+     "leaf-light"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "quat-space",
+    "model": "bush-spiral",
+    "hash": "3b436739ef",
+    "wdh": [
+     0.4,
+     0.15,
+     0.35
+    ],
+    "tags": [
+     "leaf-light",
+     "qua",
+     "space"
+    ],
+    "colors": [
+     "#66852a"
+    ]
+   },
+   {
+    "slug": "styloo-farm",
+    "model": "bush",
+    "hash": "77d252e530",
+    "wdh": [
+     0.4,
+     0.4,
+     0.35
+    ],
+    "tags": [
+     "leaf-light",
+     "sty"
+    ],
+    "colors": [
+     "#66852a"
     ]
    }
   ]
@@ -160632,6 +161218,60 @@
      1.55,
      0.9,
      1.55
+    ],
+    "tags": [
+     "bark",
+     "leaf-dark"
+    ],
+    "colors": [
+     "#21552a",
+     "#52301e"
+    ]
+   },
+   {
+    "slug": "natuur",
+    "model": "tree-oak-4",
+    "hash": "0770bdf68b",
+    "wdh": [
+     0.75,
+     0.65,
+     2.4
+    ],
+    "tags": [
+     "bark",
+     "leaf-dark"
+    ],
+    "colors": [
+     "#21552a",
+     "#52301e"
+    ]
+   },
+   {
+    "slug": "natuur",
+    "model": "tree-oak-6",
+    "hash": "e46261a425",
+    "wdh": [
+     1.35,
+     1.3,
+     2.55
+    ],
+    "tags": [
+     "bark",
+     "leaf-dark"
+    ],
+    "colors": [
+     "#21552a",
+     "#52301e"
+    ]
+   },
+   {
+    "slug": "natuur",
+    "model": "tree-oak-7",
+    "hash": "62419bb1df",
+    "wdh": [
+     1.15,
+     1.85,
+     3
     ],
     "tags": [
      "bark",
