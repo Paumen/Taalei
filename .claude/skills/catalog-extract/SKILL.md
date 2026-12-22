@@ -94,7 +94,7 @@ so take the number from `--list` and check it on a copy first. A mark with no
 tag that only held through the old band now fails.
 
 `P11`–`P14` in the import skill: a pack's source colours have to survive the import.
-Two source colours on one band is a bug, not a style choice, so say so rather
+Two source colours on one band is a bug, not a style choice (except like parts of one material, such as planks of the same wood: `S6` in `docs/style_brief.md`), so say so rather
 than proposing a band that hides it.
 
 ## 5. Tags follow the geometry## 7. Tags follow the geometry

@@ -1,6 +1,6 @@
 # Asset style guide
 
-Scope: items in the catalogue.
+Scope: items in the catalogue. How a model should look is in `docs/style_brief.md` (`S1`–`S6`); this guide holds tags, measures, materials and bands.
 
 ## 0. Reading the rules
 
@@ -82,12 +82,9 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 - **`R11`** — Every material tag is a node of `lint/materials.json`, and no model carries a material together with a subtype of it.
 - **`R12`** — Every kind in `lint/kinds.json` has a workfile tagged with it or a subkind.
 
-- **`I01`** — Chunky, caricatured; not thin, not primitive.
-- **`I02`** — Few details, chamfered edges, rounded-soft.
-- **`I05`** — Like its deepest kind in shape, colour and style.
+- **`S1`–`S6`** — Form, features, repetition, proportion, finish and colour: `docs/style_brief.md`.
+- **`I05`** — Like its deepest kind in shape, colour and style; what sets its type apart stays (`S2`).
 - **`I06`** — No outline, unless the outline is a core feature (`P04`).
-
-The measured global row `I01` lives in `lint/measures.json` (§2.2).
 
 ---
 
@@ -101,7 +98,7 @@ Everything measured off the mesh: extents, counts, pivots, band counts.
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
-| `G01` | `*` | `tag:hero` | model | range | typically 8–16 flat pieces per full circle, up to 32 for specific kinds, where the model has a round cross-section |
+| `G01` | `*` | `tag:hero` | model | range | typically 8–16 sides per full circle, up to 32 for specific kinds, where the model has a round cross-section; shaded smooth (`S5`) |
 | `G28` | `*` | — | `backface` | max | above: 0.2% warning, 0.5% error; below: 0.5% warning, 5% error |
 
 `node lint/sides.mjs [ids]` warns on a round loop over `sides.max` sides (`lint/variables.json`); `tag:hero` is left out, as in `G01`.
@@ -117,7 +114,7 @@ One row per rule that asserts on one recorded field of one model, with `F05` ter
 - **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, `minWall` under it a warning, and `minWall` under 0.005 always an error.
 - **`G34`** — `minWall` is capped on thin-walled drinkware: 0.010 on glasses and cups, 0.013 on stemware, 0.016 on goblets, a warning. A model holding a liquid is exempt, since the drink reads as wall. It cannot see a thin stem under a thick wall.
 - **`G13`** — Bands are capped at `bands.max` on the kind in `lint/kinds.json` (per `F10`, 5 by default). A kind raises it only where several colours define the thing itself.
-- **`I01`** — `thickRel`, the model's thickness against the median of its kind, warns below 0.5, on leaf kinds only.
+- **`I01`** — `thickRel`, the model's thickness against the median of its kind, warns below 0.5, on leaf kinds only. It points at parts that may be too thin (`S4b`).
 
 Run `node lint/measures.mjs [row ids]`; `--help` says how the fields are measured.
 

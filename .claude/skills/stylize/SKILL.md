@@ -1,13 +1,14 @@
 ---
 name: stylize
-description: Restyle a kit whose models are true to real-world size and proportion toward the catalogue look — small things bigger, big things smaller, every model chunkier and more stylized, still recognisable. Use when asked to stylize a kit or kind, make models chunkier, or bring a realistic kit in line with the catalogue's proportions.
+description: Restyle a kit whose models are true to real-world size and proportion toward the style brief — small things bigger, big things smaller, long parts shorter, thin parts a bit thicker, still recognisable. Use when asked to stylize a kit or kind, make models chunkier, or bring a realistic kit in line with the catalogue's proportions.
 ---
 
 # Stylizing a kit
 
 Goal: the kit reads like the rest of the catalogue. Sizes move toward each
-kind's catalogue median, and every model gets fuller, rounder and thicker
-without losing what it is. Read `docs/asset_style_guide.md` first; the lints
+kind's catalogue median, and shapes move into the target band of
+`docs/style_brief.md` (`S4`, `S5`), not past it: a part already in the band is
+left alone. Read the brief and `docs/asset_style_guide.md` first; the lints
 decide what is allowed. `catalog-assets` §6 is the rebuild.
 
 The tools in `tools/stylize/` cover the common, generic part: resize, the
@@ -24,17 +25,22 @@ different move or a hand-made one, and some need none.
 - Bends and curves the source has stay; never straighten them.
 - When fixing a stylized model, measure each part against the source first
   (head, haft, blade, grip, handle, body as ratios), name the parts that
-  drifted, and fix those per part. One factor for the whole model fails.
+  drifted beyond what `S4` asks, and fix those per part. One factor for the whole model fails.
 - Parts are judged against each other: blade to grip, head to haft, barrel
-  to stock keep the source's ratios at the catalogue's chunkiness.
+  to stock. Long parts (haft, barrel) get shorter than the source's ratio,
+  main features keep their size or grow (`S4a`); other ratios stay the
+  source's.
 - Fix what shows at review size first. A clean-up nobody can see is no fix.
 - A retry starts from the last round: keep what was not rejected, change
   only what was.
 - Before sending, compare the outline with the source from iso, front and
   side.
-- Chunkier never means thinner: no part may end thinner, relative to the
-  model, than it started.
-- Sharp things get less inflation. Tines, slots, holes, gaps and joints stay
+- A thin part may not end thinner, relative to the model, than it started. A
+  part past the target (a cord like a stick, a sail like a slab) gets thinner
+  (`S4b`).
+- If only thickness differs between two tries and neither is too thin, take the
+  thinner one (`S4b`).
+- Sharp things get less inflation and keep crisp edges (`S5b`). Tines, slots, holes, gaps and joints stay
   open.
 
 
@@ -49,7 +55,7 @@ different move or a hand-made one, and some need none.
    `mat`, `palette`, `bands`), filtered to the batch's models.
 4. Look at the originals and at each kind's catalogue peers before choosing
    settings. A finer type in a kind (an antique wardrobe with gold pulls
-   among plain ones) gets a minimum chunkiness, not the kind's average.
+   among plain ones) gets a minimum thickness, not the kind's average.
 
 ## 2. Size
 
@@ -79,7 +85,8 @@ model, not per kit.
 `stylize.mjs` makes one move per model, chosen from its proportions:
 
 - **stick** (over 4× as tall as wide): thicker, straight runs keep length.
-  Good for posts, columns, spindles, sticks, pens. Wrong for flat lattices
+  Good for posts, columns, spindles, sticks, pens. It never shortens; a haft
+  or barrel at real-world length is shortened by hand (`S4a`). Wrong for flat lattices
   and panels (`noStick`): it stretches their pattern.
 - **squeeze** (taller than wide): straight runs shorten, never below their
   width. Good for bottles, glasses, doors, signs, pillars, chimneys. Wrong
@@ -91,14 +98,15 @@ model, not per kit.
 - **depth**: for flat symbols, toward 0.3 of the longest side; thin line art
   (snowflake, wifi, reticle) only toward 0.15.
 
-Then `inflate.mjs` pushes the surface out and scales back to size:
+Then `inflate.mjs` pushes the surface out and scales back to size, only on
+models that still look thin or hard after the move:
 
 | k | Use for |
 |---|---|
-| 0.03 | Default |
+| 0.03 | Default for a model that needs it |
 | 0.02 | Sharp or thin-edged: saw blades, can lips, glasses, tins, cones, tiles, spikes |
 | 0.01 | Holes, lattices, grates, spokes, tines, wires, rails, ladders, trellises, seams, fine detail |
-| 0 | Where even 0.01 fuses gaps or erases joints: picket gates, brick arches, ring stacks |
+| 0 | Models already thick and soft enough; where even 0.01 fuses gaps or erases joints: picket gates, brick arches, ring stacks |
 
 - The push is a share of the second-largest side. A share of the longest
   side balloons long thin things.
@@ -138,9 +146,10 @@ Then `inflate.mjs` pushes the surface out and scales back to size:
 
 - **Hafted tools and weapons** (axes, hammers, knives, swords, brushes, rakes):
   treat grip and head as two zones. Find where the head starts from the
-  width profile and turn the head to face front. Grips get longer and
-  thicker toward the catalogue's grip-to-length share; they are never
-  shortened or narrowed. Heads grow evenly. Blades widen evenly, never
+  width profile and turn the head to face front. A long haft gets shorter and
+  a bit thicker but still looks slim (`S4a`, `S4b`). A short grip (knife,
+  sword) may get longer toward the catalogue's grip-to-length share. Heads
+  keep their size or grow, evenly. Blades widen evenly, never
   toward the tip. A uniform stick or squeeze ruins these. The tools don't
   do this.
 - **Pencils and pens**: thicken only the straight body, and scale the tip and

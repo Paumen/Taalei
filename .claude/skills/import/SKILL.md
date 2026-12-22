@@ -6,7 +6,7 @@ description: Bring a source pack into the catalogue — add the pack so its mode
 # Importing a pack
 
 The steps in order. `docs/asset_style_guide.md` says what a finished model
-must be. Before working a kind, print its limits:
+must be, `docs/style_brief.md` how it must look. Before working a kind, print its limits:
 
     node lint/kind-rules.mjs <kind | kit/model> [tags]
 
@@ -114,7 +114,9 @@ How a kit gets there:
 - **`P11`–`P14`** — Source colours: 2, keep 2 (`P11`); 3–4, may drop 1
   (`P12`); 5, may drop 2 (`P13`); 6 or more, keep at least 3 (`P14`).
 
-Two source colours on one band is a bug, not a style choice. Which band a
+Two source colours on one band is a bug, not a style choice, except where
+they colour like parts of one material, such as planks of the same wood: those
+share one band and differ in tone (`S6`), and count as one source colour. Which band a
 material may take: the `kind-rules` printout.
 
 ## 7. Tags, variants, check

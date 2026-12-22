@@ -1,11 +1,11 @@
 ---
 name: detail
-description: Normalize the level of detail of catalogue models — cut triangles on dense models by dropping minor detail, thinning repeats and swapping dense round parts for simple shapes, so they match the catalogue's style and get lighter, without losing what makes them distinctive. Use after triage, when asked to reduce tris, lower tpu, simplify dense models, or bring a kit's detail in line with the catalogue.
+description: Normalize the level of detail of catalogue models — cut triangles on dense models by dropping minor detail, thinning repeats and swapping dense round parts for simple shapes, so they match the style brief and get lighter, without losing what makes them distinctive. Use after triage, when asked to reduce tris, lower tpu, simplify dense models, or bring a kit's detail in line with the catalogue.
 ---
 
 # Normalizing level of detail
 
-Goal: models look like the catalogue's median style and carry fewer triangles
+Goal: models match `docs/style_brief.md` (`S1`–`S3`, `S5`) and carry fewer triangles
 and bytes. Both at once where possible; never at the cost of what makes a
 model read as its kind and its type within the kind.
 
@@ -45,18 +45,21 @@ Only these three, unless the PO asks for more:
 ## 3. Level of detail to aim for
 
 There is no fixed number for most of this; judge each model by how it looks
-next to its original and its peers, and lean on the learnings (§6).
+against the style brief, next to its original and its peers, and lean on the
+learnings (§6).
 
 - Keep the core shape and the **distinctive** features, including those that
   make a model a special type within its kind: inlaid gems on a warhammer,
   numbers on a dartboard, twisted cake candles, a glowing bulb in a lamp.
   Losing them is a revert even when the kind still reads.
+- Wear, notches and chips on a plain object are character, not minor detail
+  (`S2`).
 - A repeat's count matters in proportion to how much it is the look. Ask
   whether the result still reads as "covered in sprinkles" or "a spiral
   binding", not what share was cut: the same cut can be too much on one
   model and too little on another.
-- Round parts get enough sides to stay round at catalogue scale, and no more
-  than their peers use; thin shafts need fewer than wide rims or balls.
+- Round parts get enough sides to stay round at catalogue scale, about 10 with
+  smooth shading (`S5`), and no more than their peers use; thin shafts need fewer than wide rims or balls.
 - Nets, baskets and grilles keep a regular pattern; bigger holes are fine.
 - A swapped part keeps its colour, size and placement; small colour accents
   (steel hubs, amber bulbs) must survive, or `palette` fails.

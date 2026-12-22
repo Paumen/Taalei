@@ -7,9 +7,9 @@ description: Fix catalogue models whose parts are too thin or fiddly, or that ar
 
 ## Goal
 
-Every model sits at the catalogue's level of detail: not finer, not coarser,
-and it still reads as the thing it represents. Too fine breaks the chunky
-style (I01): hairline strands, paper-thin walls, dense repeats, tiny hardware.
+Every model sits at the level of detail of `docs/style_brief.md`: not finer,
+not coarser, and it still reads as the thing it represents. Too fine breaks
+`S2`, `S3` or `S4b`: hairline strands, paper-thin walls, dense repeats, tiny hardware.
 Too coarse loses what the thing is: blunt blocks, lost points, closed openings.
 
 A broom with dozens of hairline bristles is wrong. A broom that is a stick
@@ -36,10 +36,12 @@ For some models to read right, it can matter that:
 - **Type stays**: what makes the type within the kind (inlaid gems,
   dartboard numbers, a twisted candle, a glowing bulb, the band round a frag
   grenade). Losing it is wrong even when the kind still reads.
+- **Wear stays**: notches, chips and wear on a plain object are character, not
+  unnecessary bits (`S2`).
 - **A finer type stays finer**: a kind can hold types finer than the rest.
   The quat-furniture wardrobes are antique, with curved legs, carving and
   gold pulls; the other wardrobes are plain, with wooden knobs. They still
-  need a minimum chunkiness, but may stay thinner than most or all peers;
+  need a minimum thickness, but may stay thinner than most or all peers;
   the kind's average is too much.
 
 ## Problems and indicators
@@ -61,7 +63,7 @@ the table lists the other indicators.
 | Paper-thin sheets | one-sheet card, open shell | G27 |
 | **Too coarse** | | |
 | Too thick | swollen flower stems, pan walls, table legs; pen clip grown into a marker | thick next to peers, an earlier stylize or thicken round |
-| Too simplified | broom as a stick with a block, comb teeth as blocks, thread as plain rings | tpu low for its kind |
+| Too simplified or too few repeats | broom as a stick with a block, comb teeth as blocks, thread as plain rings, crate of six flat panels | tpu low for its kind |
 | Too chunky | pencil reads as a crayon, dart needle as a cone | an earlier stylize round |
 | Lost points, openings or type | blunt arrowhead, closed muzzle, pen reads as pencil | past verdicts |
 
@@ -120,8 +122,8 @@ the list of what was tried and why it failed.
 One sub agent for the whole batch, never one per model: a
 `general-purpose` Agent (not a fork). Its brief holds all it needs, so it
 rereads nothing: per model the model, its problem, the checker's or PO's
-words, what the quick pass tried, and the fix and tool to use from this
-skill. It does the fix, renders once, and ends
+words, what the quick pass tried, the fix and tool to use from this
+skill, and the style brief's rules (`S1`–`S6`) the fix touches, copied in. It does the fix, renders once, and ends
 its answer with what it changed and the paths of its before and after glbs.
 The main session runs the fresh checker.
 
@@ -187,7 +189,8 @@ peers use.
 
 **Too detailed**
 
-- **Thicken**: only the thin part grows, toward the kind's `thin.min`. Fall
+- **Thicken**: only the thin part grows, toward the kind's `thin.min`, and stops
+  there: past the point where it looks fragile, thicker is worse (`S4b`). Fall
   back to a lower wall (never under the `G27` floor) only when the target can't be
   reached while the model still reads as itself; its review item gets a
   `warn` naming the fallback. Every mode is blind to a tip, opening or
@@ -277,8 +280,9 @@ look, such as thickening one part from 5.9 to 6.1 mm.
 **Fresh checker**: the visual check is done by the checker agent
 `.claude/agents/fresh-checker.md`, with no prior context, because the agent
 that fixes a model tends to miss the obvious common-sense issues. It gets
-only the model name, its kind, and before and after images: not what changed
-or why. Images: a sheet of both at the same scale
+only the model name, its kind, before and after images, and the text of
+`docs/style_brief.md` (already in the quick pass's `checker.md`): not what
+changed or why. Images: a sheet of both at the same scale
 (`node tools/renders/render.mjs <before> <after> --lock-scale --sheet
 --views front,left,top,iso`) and the close-ups of every spot that moved
 (`node tools/thin/closeup.mjs <before> <after> <out.png>`). Its verdicts map

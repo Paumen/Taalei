@@ -9,7 +9,8 @@ description: Decide, part by part, what is wrong with a catalogue model's level 
 
 Pick the right fix for each part of a model before changing anything. One
 fix for a whole model goes wrong: the same cut that makes a bookcase read
-better makes a blanket a dull hard block.
+better makes a blanket a dull hard block. What right looks like is in
+`docs/style_brief.md`.
 
 ## Steps
 
@@ -28,7 +29,8 @@ better makes a blanket a dull hard block.
    | Soft surface | blanket, cushion, curved leg, carving | same shape, fewer triangles |
    | Hard part, too many sides | turned post, knob, many-sided ring | detail: `lathe`, swap shape |
    | Thin | paper sheet, hairline strand | lod: thicken |
-   | Makes the type | lettering on a sign, carving on antique furniture | keep; cut elsewhere |
+   | Makes the type or character | lettering on a sign, carving on antique furniture, wear and chips on a plain object | keep; cut elsewhere |
+   | Too coarse or too thick | sail as a slab, cord as a stick, crate of six flat panels | lod: thin out, restore detail |
 
 4. **Plan per model**: a table of part, triangles, label and fix. One model
    can take several fixes (container: copies on top, hard body below).

@@ -5,6 +5,9 @@ description: Give each board or log of wooden catalogue models its own tone, so 
 
 # Plank tones
 
+The aim is `S6` in `docs/style_brief.md`: planks of the same wood share one
+band and are told apart by tone, never by colour.
+
 `node tools/import/plank-tone.mjs <workfile.glb>` (see `--help`). Work on a
 scratch copy, render it, and copy it into `kits/workfiles` only once it
 passes the self-check. Tones are seeded by file name, so give the scratch
