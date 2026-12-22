@@ -6346,8 +6346,8 @@
     "0.216": 1
    },
    "smooth": {
-    "smooth": 119,
-    "none": 9
+    "smooth": 118,
+    "none": 10
    },
    "kitCheck": {
     "factor": 0.94,
@@ -27479,16 +27479,24 @@
    "id": "glass",
    "name": "Glass",
    "type": "material",
-   "description": "Glass vessels: bottles, jars, vials, potions, drinking glasses. Other glass carries a subtype.",
-   "count": 139,
+   "description": "Glass vessels drawn opaque: bottles, jars, vials, drinking glasses. Other glass carries a subtype.",
+   "count": 102,
    "parent": "mineral"
   },
   {
    "id": "glass-clear",
    "name": "Clear glass",
    "type": "material",
-   "description": "Clear glass: windows, panes, goggles and clear lenses, visors, car windows, glass tables and domes.",
-   "count": 592,
+   "description": "Clear glass drawn opaque: windows, panes, goggles and clear lenses, visors, car windows, glass tables and domes.",
+   "count": 571,
+   "parent": "glass"
+  },
+  {
+   "id": "glass-transparent",
+   "name": "See-through glass",
+   "type": "material",
+   "description": "Glass you can see through, vessels included: a part named glass with the material of glass in lint/variables.json. Only for kinds with seethrough in lint/kinds.json (G36).",
+   "count": 58,
    "parent": "glass"
   },
   {
@@ -49401,7 +49409,7 @@
    "kit": "avra-food",
    "collection": "avra",
    "name": "potion",
-   "hash": "59455df9ab",
+   "hash": "3b2bdd5d57",
    "kind": "vessel-bottle-vial",
    "size": "xs",
    "wdh": [
@@ -49409,49 +49417,50 @@
     0.093,
     0.141
    ],
-   "tris": 494,
-   "tpu": 1440,
-   "mat": 1,
-   "bands": 5,
-   "calls": 1,
-   "bytes": 17172,
-   "vtx": 527,
+   "tris": 604,
+   "tpu": 1761,
+   "mat": 2,
+   "bands": 4,
+   "calls": 2,
+   "bytes": 19828,
+   "vtx": 598,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minWall": 0.0062,
+   "minWall": 0.006,
    "thick": 0.2478,
-   "avgTri": 0.00008,
-   "anglePct": 15,
+   "avgTri": 0.0001,
+   "anglePct": 19,
    "pieces": 4,
-   "vpt": 1.07,
+   "vpt": 0.99,
    "cells": [
-    "8,0",
-    "3,2",
     "14,2",
     "14,3",
-    "5,2"
+    "5,2",
+    "8,0"
    ],
    "colors": [
     "#7a3525",
     "#88735f",
     "#907a66",
-    "#b5d5e3",
+    "#95c4d3",
     "#dbd0b5"
    ],
    "tags": [
     "cork",
-    "glass-clear",
+    "glass-transparent",
     "paper-sheet",
     "special-liquid",
     "textile-rope"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 1.07,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0062 wants min 0.012"
+     "text": "G27 minWall 0.006 wants min 0.012"
     }
    ]
   },
@@ -73310,7 +73319,7 @@
   {
    "kit": "food-pack-2",
    "name": "milk-glass-chocolate",
-   "hash": "e57334fafe",
+   "hash": "cb03b07f12",
    "kind": "kitchenware-drinkware-glass",
    "size": "xs",
    "wdh": [
@@ -73323,7 +73332,7 @@
    "mat": 2,
    "bands": 1,
    "calls": 2,
-   "bytes": 6300,
+   "bytes": 6416,
    "vtx": 132,
    "grounded": true,
    "centered": true,
@@ -73339,10 +73348,10 @@
    ],
    "colors": [
     "#52301e",
-    "#e7e7e7"
+    "#95c4d3"
    ],
    "tags": [
-    "glass",
+    "glass-transparent",
     "special-liquid"
    ],
    "alpha": true,
@@ -106224,7 +106233,7 @@
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "display-case-long",
-   "hash": "b89cf22dca",
+   "hash": "ec22154c0a",
    "kind": "householdfurnishing-furniture-storage-shopfitting",
    "size": "m",
    "wdh": [
@@ -106234,10 +106243,10 @@
    ],
    "tris": 434,
    "tpu": 1265,
-   "mat": 1,
-   "bands": 4,
-   "calls": 1,
-   "bytes": 20260,
+   "mat": 2,
+   "bands": 3,
+   "calls": 2,
+   "bytes": 20992,
    "vtx": 672,
    "grounded": true,
    "centered": true,
@@ -106247,29 +106256,30 @@
    "thick": 0.1301,
    "avgTri": 0.00603,
    "anglePct": 87,
-   "pieces": 11,
+   "pieces": 7,
    "vpt": 1.55,
    "cells": [
     "14,3",
     "1,0",
-    "5,2",
-    "3,2"
+    "5,2"
    ],
    "colors": [
     "#88735f",
+    "#95c4d3",
     "#9e6d44",
-    "#b5d5e3",
     "#dbd0b5"
    ],
    "tags": [
     "ceramic-light",
     "contents",
-    "glass-clear",
+    "glass-transparent",
     "isa",
     "stone-masonry-mid",
     "tba",
     "wood-mid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "isa-bakery/display-case-long",
    "thickRel": 0.95
   },
@@ -106277,7 +106287,7 @@
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "display-case-short",
-   "hash": "1935fe7e25",
+   "hash": "d0b619f118",
    "kind": "householdfurnishing-furniture-storage-shopfitting",
    "size": "m",
    "wdh": [
@@ -106287,10 +106297,10 @@
    ],
    "tris": 384,
    "tpu": 1120,
-   "mat": 1,
-   "bands": 4,
-   "calls": 1,
-   "bytes": 17512,
+   "mat": 2,
+   "bands": 3,
+   "calls": 2,
+   "bytes": 18248,
    "vtx": 570,
    "grounded": true,
    "centered": true,
@@ -106299,29 +106309,30 @@
    "thick": 0.1296,
    "avgTri": 0.00392,
    "anglePct": 88,
-   "pieces": 11,
+   "pieces": 7,
    "vpt": 1.48,
    "cells": [
     "14,3",
     "1,0",
-    "5,2",
-    "3,2"
+    "5,2"
    ],
    "colors": [
     "#88735f",
+    "#95c4d3",
     "#9e6d44",
-    "#b5d5e3",
     "#dbd0b5"
    ],
    "tags": [
     "ceramic-light",
     "contents",
-    "glass-clear",
+    "glass-transparent",
     "isa",
     "stone-masonry-mid",
     "tba",
     "wood-mid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "isa-bakery/display-case-long",
    "thickRel": 0.94
   },
@@ -135481,7 +135492,7 @@
   {
    "kit": "kay-dun-1",
    "name": "potion-large-green",
-   "hash": "2be4d7956d",
+   "hash": "5e601e5cc8",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -135494,7 +135505,7 @@
    "mat": 2,
    "bands": 2,
    "calls": 2,
-   "bytes": 18720,
+   "bytes": 18844,
    "vtx": 555,
    "grounded": true,
    "centered": true,
@@ -135512,11 +135523,11 @@
    "colors": [
     "#21552a",
     "#88735f",
-    "#ffffff"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "halloween",
     "kay",
     "special-liquid"
@@ -135529,7 +135540,7 @@
   {
    "kit": "kay-dun-1",
    "name": "potion-large-red",
-   "hash": "93f1929c25",
+   "hash": "0f879f63fe",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -135542,7 +135553,7 @@
    "mat": 2,
    "bands": 2,
    "calls": 2,
-   "bytes": 18712,
+   "bytes": 18836,
    "vtx": 555,
    "grounded": true,
    "centered": true,
@@ -135560,11 +135571,11 @@
    "colors": [
     "#7a3525",
     "#88735f",
-    "#ffffff"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "halloween",
     "kay",
     "special-liquid"
@@ -135578,7 +135589,7 @@
   {
    "kit": "kay-dun-1",
    "name": "potion-medium-green",
-   "hash": "e0e9a28753",
+   "hash": "927e21b365",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -135586,40 +135597,41 @@
     0.267,
     0.36
    ],
-   "tris": 614,
-   "tpu": 1790,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 17988,
-   "vtx": 529,
+   "tris": 638,
+   "tpu": 1860,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 18252,
+   "vtx": 554,
    "gridMod": true,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minWall": 0.0485,
    "thick": 0.2168,
-   "avgTri": 0.00062,
-   "anglePct": 8,
+   "avgTri": 0.0006,
+   "anglePct": 9,
    "pieces": 2,
-   "vpt": 0.86,
+   "vpt": 0.87,
    "cells": [
-    "3,2",
     "1,1",
     "14,3"
    ],
    "colors": [
     "#21552a",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "halloween",
     "kay",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "kay-dun-1/potion-medium-red",
    "recolourOf": "kay-dun-1/potion-medium-red",
    "thickRel": 0.93
@@ -135627,7 +135639,7 @@
   {
    "kit": "kay-dun-1",
    "name": "potion-medium-red",
-   "hash": "117d1a7027",
+   "hash": "497008f1d1",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -135635,47 +135647,48 @@
     0.267,
     0.36
    ],
-   "tris": 614,
-   "tpu": 1790,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 17980,
-   "vtx": 529,
+   "tris": 638,
+   "tpu": 1860,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 18244,
+   "vtx": 554,
    "gridMod": true,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minWall": 0.0485,
    "thick": 0.2168,
-   "avgTri": 0.00062,
-   "anglePct": 8,
+   "avgTri": 0.0006,
+   "anglePct": 9,
    "pieces": 2,
-   "vpt": 0.86,
+   "vpt": 0.87,
    "cells": [
-    "3,2",
     "8,0",
     "14,3"
    ],
    "colors": [
     "#7a3525",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "halloween",
     "kay",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "kay-dun-1/potion-medium-red",
    "thickRel": 0.93
   },
   {
    "kit": "kay-dun-1",
    "name": "potion-small-green",
-   "hash": "265718c0bf",
+   "hash": "1e411ea016",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -135683,46 +135696,47 @@
     0.2,
     0.345
    ],
-   "tris": 649,
-   "tpu": 1892,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 17600,
-   "vtx": 503,
+   "tris": 673,
+   "tpu": 1962,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 18004,
+   "vtx": 528,
    "grounded": true,
    "centered": true,
    "minEdge": 0.009,
    "minWall": 0.0563,
    "thick": 0.2756,
    "avgTri": 0.00051,
-   "anglePct": 14,
+   "anglePct": 17,
    "pieces": 2,
    "vpt": 0.78,
    "cells": [
     "1,1",
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#21552a",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "halloween",
     "kay",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "kay-dun-1/potion-small-green",
    "thickRel": 1.19
   },
   {
    "kit": "kay-dun-1",
    "name": "potion-small-red",
-   "hash": "bd5b812564",
+   "hash": "65a3586a20",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -135730,39 +135744,40 @@
     0.2,
     0.345
    ],
-   "tris": 649,
-   "tpu": 1892,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 17592,
-   "vtx": 503,
+   "tris": 673,
+   "tpu": 1962,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 17996,
+   "vtx": 528,
    "grounded": true,
    "centered": true,
    "minEdge": 0.009,
    "minWall": 0.0563,
    "thick": 0.2756,
    "avgTri": 0.00051,
-   "anglePct": 14,
+   "anglePct": 17,
    "pieces": 2,
    "vpt": 0.78,
    "cells": [
     "8,0",
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#7a3525",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "halloween",
     "kay",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "kay-dun-1/potion-small-green",
    "recolourOf": "kay-dun-1/potion-small-green",
    "thickRel": 1.19
@@ -170071,7 +170086,7 @@
   {
    "kit": "kay-mixed",
    "name": "pickle-jar",
-   "hash": "0854a4dd78",
+   "hash": "c034d7f507",
    "kind": "vessel-pot-jar",
    "size": "xs",
    "wdh": [
@@ -170081,10 +170096,10 @@
    ],
    "tris": 991,
    "tpu": 2889,
-   "mat": 1,
-   "bands": 4,
-   "calls": 1,
-   "bytes": 29112,
+   "mat": 2,
+   "bands": 3,
+   "calls": 2,
+   "bytes": 29564,
    "vtx": 900,
    "grounded": true,
    "centered": true,
@@ -170098,23 +170113,24 @@
    "cells": [
     "15,3",
     "3,1",
-    "1,1",
-    "3,2"
+    "1,1"
    ],
    "colors": [
     "#21552a",
     "#66852a",
     "#7a8491",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "contents",
-    "glass",
+    "glass-transparent",
     "kay",
     "metal-steel",
     "special-food",
     "tba"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 1.13
   },
   {
@@ -185261,7 +185277,7 @@
    "kit": "kay-tools",
    "collection": "kay-rpg",
    "name": "compass-base",
-   "hash": "2fd7a28ecc",
+   "hash": "d5bdbfc31f",
    "kind": "device-instrument-measuring-compass",
    "size": "xs",
    "wdh": [
@@ -185274,7 +185290,7 @@
    "mat": 2,
    "bands": 6,
    "calls": 4,
-   "bytes": 61404,
+   "bytes": 61488,
    "vtx": 863,
    "grounded": true,
    "centered": true,
@@ -185298,14 +185314,14 @@
     "#7a3525",
     "#7a8491",
     "#88735f",
+    "#95c4d3",
     "#dbd0b5",
-    "#f1a63b",
-    "#ffffff"
+    "#f1a63b"
    ],
    "tags": [
     "animation",
     "antique",
-    "glass",
+    "glass-transparent",
     "hero",
     "kay",
     "metal-gold",
@@ -214316,7 +214332,7 @@
   {
    "kit": "ken-furniture",
    "name": "shower-round",
-   "hash": "1c951ff49c",
+   "hash": "3c7a63ec70",
    "kind": "buildpart-fixed-shower",
    "size": "l",
    "wdh": [
@@ -214326,10 +214342,10 @@
    ],
    "tris": 992,
    "tpu": 2142,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 41508,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 42040,
    "vtx": 1407,
    "grounded": true,
    "centered": true,
@@ -214339,32 +214355,33 @@
    "thick": 0.1087,
    "avgTri": 0.00356,
    "anglePct": 73,
-   "pieces": 13,
+   "pieces": 12,
    "vpt": 1.42,
    "cells": [
     "5,2",
-    "3,2",
     "15,3"
    ],
    "colors": [
     "#7a8491",
-    "#b5d5e3",
+    "#95c4d3",
     "#dbd0b5"
    ],
    "tags": [
     "ceramic-light",
-    "glass-clear",
+    "glass-transparent",
     "ken",
     "metal-steel",
     "modern"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "ken-furniture/shower",
    "thickRel": 0.89
   },
   {
    "kit": "ken-furniture",
    "name": "shower",
-   "hash": "3d9200be75",
+   "hash": "cb4603832a",
    "kind": "buildpart-fixed-shower",
    "size": "l",
    "wdh": [
@@ -214372,40 +214389,41 @@
     0.472,
     0.945
    ],
-   "tris": 870,
-   "tpu": 1879,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 40156,
-   "vtx": 1384,
+   "tris": 868,
+   "tpu": 1875,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 40556,
+   "vtx": 1378,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minTube": 0.017,
    "minWall": 0.0159,
    "thick": 0.1021,
-   "avgTri": 0.00465,
+   "avgTri": 0.00466,
    "anglePct": 96,
-   "pieces": 16,
+   "pieces": 12,
    "vpt": 1.59,
    "cells": [
     "5,2",
-    "3,2",
     "15,3"
    ],
    "colors": [
     "#7a8491",
-    "#b5d5e3",
+    "#95c4d3",
     "#dbd0b5"
    ],
    "tags": [
     "ceramic-light",
-    "glass-clear",
+    "glass-transparent",
     "ken",
     "metal-steel",
     "modern"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "ken-furniture/shower",
    "thickRel": 0.84
   },
@@ -224259,7 +224277,7 @@
    "kit": "ken-market",
    "collection": "ken-mini",
    "name": "gacha-machine",
-   "hash": "326c9cad5f",
+   "hash": "b41ff3406b",
    "kind": "device-commercialmachine-kiosk",
    "size": "l",
    "wdh": [
@@ -224272,7 +224290,7 @@
    "mat": 2,
    "bands": 4,
    "calls": 2,
-   "bytes": 30008,
+   "bytes": 30136,
    "vtx": 965,
    "grounded": true,
    "centered": true,
@@ -224292,12 +224310,12 @@
    "colors": [
     "#7a3525",
     "#7a8491",
+    "#95c4d3",
     "#dbd0b5",
-    "#e7e7e7",
     "#f1a63b"
    ],
    "tags": [
-    "glass",
+    "glass-transparent",
     "ken",
     "metal-steel",
     "modern",
@@ -281033,7 +281051,7 @@
   {
    "kit": "lpa-home",
    "name": "shower",
-   "hash": "fe9b83d5a0",
+   "hash": "0c6ac6778c",
    "kind": "buildpart-fixed-shower",
    "size": "l",
    "wdh": [
@@ -281041,40 +281059,41 @@
     0.472,
     0.945
    ],
-   "tris": 870,
-   "tpu": 1879,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 40136,
-   "vtx": 1384,
+   "tris": 868,
+   "tpu": 1875,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 40540,
+   "vtx": 1378,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minTube": 0.017,
    "minWall": 0.0159,
    "thick": 0.1021,
-   "avgTri": 0.00465,
+   "avgTri": 0.00466,
    "anglePct": 96,
-   "pieces": 16,
+   "pieces": 12,
    "vpt": 1.59,
    "cells": [
     "5,2",
-    "15,3",
-    "3,2"
+    "15,3"
    ],
    "colors": [
     "#7a8491",
-    "#b5d5e3",
+    "#95c4d3",
     "#dbd0b5"
    ],
    "tags": [
     "ceramic-light",
-    "glass-clear",
+    "glass-transparent",
     "lpa",
     "metal-steel",
     "modern"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 0.84
   },
   {
@@ -295995,7 +296014,7 @@
   {
    "kit": "m3-base",
    "name": "cast-iron-log-burner",
-   "hash": "2df7ee25bf",
+   "hash": "04225c24f1",
    "kind": "buildpart-fixed-fireplace",
    "size": "m",
    "wdh": [
@@ -296005,10 +296024,10 @@
    ],
    "tris": 2086,
    "tpu": 6082,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 84992,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 85604,
    "vtx": 2952,
    "grounded": true,
    "centered": true,
@@ -296017,22 +296036,23 @@
    "thick": 0.2464,
    "avgTri": 0.00049,
    "anglePct": 70,
-   "pieces": 17,
+   "pieces": 16,
    "vpt": 1.42,
    "cells": [
-    "6,1",
-    "3,2"
+    "6,1"
    ],
    "colors": [
     "#3a3e4b",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "m3",
     "metal-iron-dark",
     "tba"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 2.02,
    "lint": [
     {
@@ -326411,7 +326431,7 @@
   {
    "kit": "m3-base",
    "name": "test-tube",
-   "hash": "757f981a2a",
+   "hash": "d2efdd9890",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -326422,9 +326442,9 @@
    "tris": 336,
    "tpu": 980,
    "mat": 1,
-   "bands": 1,
+   "bands": 0,
    "calls": 1,
-   "bytes": 9592,
+   "bytes": 8332,
    "vtx": 250,
    "grounded": true,
    "centered": true,
@@ -326433,18 +326453,17 @@
    "thick": 0.1514,
    "avgTri": 0.00026,
    "anglePct": 1,
-   "pieces": 1,
+   "pieces": 0,
    "vpt": 0.74,
-   "cells": [
-    "3,2"
-   ],
    "colors": [
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "m3"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 0.65,
    "lint": [
     {
@@ -335505,7 +335524,7 @@
   {
    "kit": "mint",
    "name": "china-cabinet",
-   "hash": "5f6faebf64",
+   "hash": "24922292fb",
    "kind": "householdfurnishing-furniture-storage-bookcase",
    "size": "l",
    "wdh": [
@@ -335515,10 +335534,10 @@
    ],
    "tris": 2064,
    "tpu": 4956,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 47692,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 48348,
    "vtx": 1362,
    "grounded": true,
    "centered": true,
@@ -335528,24 +335547,25 @@
    "thick": 0.2231,
    "avgTri": 0.00117,
    "anglePct": 94,
-   "pieces": 34,
+   "pieces": 32,
    "vpt": 0.66,
    "cells": [
     "2,0",
-    "6,0",
-    "3,2"
+    "6,0"
    ],
    "colors": [
     "#713e14",
-    "#b5d5e3",
+    "#95c4d3",
     "#f1a63b"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "metal-gold",
     "tba",
     "wood-dark"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 2.54,
    "lint": [
     {
@@ -336261,7 +336281,7 @@
   {
    "kit": "mint",
    "name": "glass-door-bookcase",
-   "hash": "8ad9466798",
+   "hash": "c2e1b0e43a",
    "kind": "householdfurnishing-furniture-storage-bookcase",
    "size": "l",
    "wdh": [
@@ -336271,10 +336291,10 @@
    ],
    "tris": 1074,
    "tpu": 2579,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 23424,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 24080,
    "vtx": 620,
    "grounded": true,
    "centered": true,
@@ -336284,24 +336304,25 @@
    "thick": 0.2048,
    "avgTri": 0.00239,
    "anglePct": 96,
-   "pieces": 19,
+   "pieces": 17,
    "vpt": 0.58,
    "cells": [
     "2,0",
-    "3,2",
     "6,0"
    ],
    "colors": [
     "#713e14",
-    "#b5d5e3",
+    "#95c4d3",
     "#f1a63b"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "metal-gold",
     "tba",
     "wood-dark"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 2.33
   },
   {
@@ -347382,7 +347403,7 @@
   {
    "kit": "pm-store",
    "name": "snow-globe",
-   "hash": "5544d90c7a",
+   "hash": "0eb40a63c0",
    "kind": "decor-seasonal-snow",
    "size": "s",
    "wdh": [
@@ -347390,39 +347411,44 @@
     0.219,
     0.23
    ],
-   "tris": 268,
-   "tpu": 781,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 14384,
+   "tris": 342,
+   "tpu": 997,
+   "mat": 2,
+   "bands": 4,
+   "calls": 2,
+   "bytes": 13684,
    "vtx": 399,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.019,
+   "minEdge": 0.007,
    "minWall": 0.0183,
-   "thick": 0.2548,
-   "avgTri": 0.00095,
-   "anglePct": 21,
-   "pieces": 3,
-   "vpt": 1.49,
+   "thick": 0.2558,
+   "avgTri": 0.00093,
+   "anglePct": 26,
+   "pieces": 6,
+   "vpt": 1.17,
    "cells": [
     "8,0",
-    "1,1",
-    "3,2"
+    "5,2",
+    "2,0",
+    "1,1"
    ],
    "colors": [
     "#21552a",
+    "#713e14",
     "#7a3525",
-    "#b5d5e3"
+    "#95c4d3",
+    "#dbd0b5"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "modern",
     "plastic",
     "pm",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 1.66
   },
   {
@@ -393708,7 +393734,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-1-empty",
-   "hash": "925ca8b47c",
+   "hash": "5369516667",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -393718,10 +393744,10 @@
    ],
    "tris": 918,
    "tpu": 2676,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 18516,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 17676,
    "vtx": 479,
    "grounded": true,
    "centered": true,
@@ -393730,22 +393756,23 @@
    "thick": 0.2598,
    "avgTri": 0.00022,
    "anglePct": 0,
-   "pieces": 2,
+   "pieces": 1,
    "vpt": 0.52,
    "cells": [
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-1-filled",
    "thickRel": 1.12,
    "lint": [
@@ -393759,7 +393786,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-1-filled",
-   "hash": "26c8bd20f9",
+   "hash": "ae3b3c02b1",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -393769,10 +393796,10 @@
    ],
    "tris": 1060,
    "tpu": 3090,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 22252,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 21292,
    "vtx": 599,
    "grounded": true,
    "centered": true,
@@ -393781,25 +393808,26 @@
    "thick": 0.2598,
    "avgTri": 0.00025,
    "anglePct": 8,
-   "pieces": 3,
+   "pieces": 2,
    "vpt": 0.57,
    "cells": [
     "8,0",
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#7a3525",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-1-filled",
    "thickRel": 1.12,
    "lint": [
@@ -393813,7 +393841,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-10-empty",
-   "hash": "f87435d2e2",
+   "hash": "927a7dab50",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -393823,10 +393851,10 @@
    ],
    "tris": 271,
    "tpu": 790,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 12476,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 12180,
    "vtx": 389,
    "grounded": true,
    "centered": true,
@@ -393835,22 +393863,23 @@
    "thick": 0.2276,
    "avgTri": 0.0003,
    "anglePct": 5,
-   "pieces": 2,
+   "pieces": 1,
    "vpt": 1.44,
    "cells": [
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-10-filled",
    "thickRel": 0.98,
    "lint": [
@@ -393864,7 +393893,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-10-filled",
-   "hash": "f6df36582a",
+   "hash": "c959ee6385",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -393872,39 +393901,40 @@
     0.101,
     0.203
    ],
-   "tris": 291,
-   "tpu": 848,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 13680,
-   "vtx": 434,
+   "tris": 303,
+   "tpu": 883,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 13076,
+   "vtx": 418,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minWall": 0.0066,
    "thick": 0.2276,
-   "avgTri": 0.00033,
-   "anglePct": 9,
-   "pieces": 3,
-   "vpt": 1.49,
+   "avgTri": 0.00035,
+   "anglePct": 17,
+   "pieces": 2,
+   "vpt": 1.38,
    "cells": [
-    "3,2",
     "4,2",
     "14,3"
    ],
    "colors": [
     "#1564a4",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-10-filled",
    "thickRel": 0.98,
    "lint": [
@@ -393918,7 +393948,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-11-empty",
-   "hash": "bb7d533560",
+   "hash": "7429a05f55",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -393928,10 +393958,10 @@
    ],
    "tris": 318,
    "tpu": 927,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 15192,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 14492,
    "vtx": 491,
    "grounded": true,
    "centered": true,
@@ -393940,22 +393970,23 @@
    "thick": 0.1662,
    "avgTri": 0.00058,
    "anglePct": 1,
-   "pieces": 2,
+   "pieces": 1,
    "vpt": 1.54,
    "cells": [
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-10-filled",
    "thickRel": 0.72,
    "lint": [
@@ -393969,7 +394000,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-11-filled",
-   "hash": "c647b9ec91",
+   "hash": "8207086a1b",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -393979,10 +394010,10 @@
    ],
    "tris": 328,
    "tpu": 956,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 15664,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 14940,
    "vtx": 508,
    "grounded": true,
    "centered": true,
@@ -393991,25 +394022,26 @@
    "thick": 0.1657,
    "avgTri": 0.00065,
    "anglePct": 6,
-   "pieces": 3,
+   "pieces": 2,
    "vpt": 1.55,
    "cells": [
-    "3,2",
     "4,2",
     "14,3"
    ],
    "colors": [
     "#1564a4",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-10-filled",
    "thickRel": 0.71,
    "lint": [
@@ -394023,7 +394055,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-2-empty",
-   "hash": "586d118f65",
+   "hash": "5080e205e1",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394033,10 +394065,10 @@
    ],
    "tris": 1046,
    "tpu": 3050,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 20808,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 19700,
    "vtx": 543,
    "grounded": true,
    "centered": true,
@@ -394045,22 +394077,23 @@
    "thick": 0.2604,
    "avgTri": 0.00034,
    "anglePct": 0,
-   "pieces": 2,
+   "pieces": 1,
    "vpt": 0.52,
    "cells": [
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-1-filled",
    "thickRel": 1.12,
    "lint": [
@@ -394074,7 +394107,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-2-filled",
-   "hash": "3088e3af07",
+   "hash": "1d6a95ed77",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394084,10 +394117,10 @@
    ],
    "tris": 1220,
    "tpu": 3557,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 25144,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 23912,
    "vtx": 680,
    "grounded": true,
    "centered": true,
@@ -394096,25 +394129,26 @@
    "thick": 0.2604,
    "avgTri": 0.00039,
    "anglePct": 8,
-   "pieces": 3,
+   "pieces": 2,
    "vpt": 0.56,
    "cells": [
     "1,1",
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#21552a",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-1-filled",
    "thickRel": 1.12,
    "lint": [
@@ -394128,7 +394162,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-3-empty",
-   "hash": "ebcbc3ba95",
+   "hash": "eacf5ae6d5",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394138,10 +394172,10 @@
    ],
    "tris": 1214,
    "tpu": 3539,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 25272,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 23636,
    "vtx": 687,
    "grounded": true,
    "centered": true,
@@ -394150,22 +394184,23 @@
    "thick": 0.2356,
    "avgTri": 0.00021,
    "anglePct": 2,
-   "pieces": 2,
+   "pieces": 1,
    "vpt": 0.57,
    "cells": [
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-3-filled",
    "thickRel": 1.02,
    "lint": [
@@ -394179,7 +394214,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-3-filled",
-   "hash": "dca88e2558",
+   "hash": "0e9cce6b1a",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394189,10 +394224,10 @@
    ],
    "tris": 1512,
    "tpu": 4408,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 30348,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 28892,
    "vtx": 824,
    "grounded": true,
    "centered": true,
@@ -394201,25 +394236,26 @@
    "thick": 0.2356,
    "avgTri": 0.00022,
    "anglePct": 4,
-   "pieces": 3,
+   "pieces": 2,
    "vpt": 0.54,
    "cells": [
     "1,1",
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#21552a",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-3-filled",
    "thickRel": 1.02,
    "lint": [
@@ -394233,7 +394269,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-4-empty",
-   "hash": "f8048e1481",
+   "hash": "d3d8b357ca",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394243,10 +394279,10 @@
    ],
    "tris": 894,
    "tpu": 2606,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 18084,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 17284,
    "vtx": 467,
    "grounded": true,
    "centered": true,
@@ -394255,22 +394291,23 @@
    "thick": 0.2504,
    "avgTri": 0.00027,
    "anglePct": 1,
-   "pieces": 2,
+   "pieces": 1,
    "vpt": 0.52,
    "cells": [
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-3-filled",
    "thickRel": 1.08,
    "lint": [
@@ -394284,7 +394321,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-4-filled",
-   "hash": "ed355f5403",
+   "hash": "493a41cde9",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394294,10 +394331,10 @@
    ],
    "tris": 1016,
    "tpu": 2962,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 21456,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 20536,
    "vtx": 577,
    "grounded": true,
    "centered": true,
@@ -394306,25 +394343,26 @@
    "thick": 0.2504,
    "avgTri": 0.00029,
    "anglePct": 7,
-   "pieces": 3,
+   "pieces": 2,
    "vpt": 0.57,
    "cells": [
     "8,0",
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#7a3525",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-3-filled",
    "thickRel": 1.08,
    "lint": [
@@ -394338,7 +394376,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-5-empty",
-   "hash": "50752a0ce5",
+   "hash": "e1f8610e76",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394348,10 +394386,10 @@
    ],
    "tris": 1210,
    "tpu": 3528,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 23772,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 22340,
    "vtx": 625,
    "grounded": true,
    "centered": true,
@@ -394360,22 +394398,23 @@
    "thick": 0.2319,
    "avgTri": 0.00023,
    "anglePct": 1,
-   "pieces": 2,
+   "pieces": 1,
    "vpt": 0.52,
    "cells": [
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-3-filled",
    "thickRel": 1,
    "lint": [
@@ -394389,7 +394428,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-5-filled",
-   "hash": "5436f2b96c",
+   "hash": "67cedde972",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394399,10 +394438,10 @@
    ],
    "tris": 1398,
    "tpu": 4076,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 28360,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 26804,
    "vtx": 769,
    "grounded": true,
    "centered": true,
@@ -394411,25 +394450,26 @@
    "thick": 0.2319,
    "avgTri": 0.00024,
    "anglePct": 2,
-   "pieces": 3,
+   "pieces": 2,
    "vpt": 0.55,
    "cells": [
-    "3,2",
     "4,2",
     "14,3"
    ],
    "colors": [
     "#1564a4",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-3-filled",
    "thickRel": 1,
    "lint": [
@@ -394443,7 +394483,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-6-empty",
-   "hash": "54fea71a7d",
+   "hash": "c741d3fe2b",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394453,10 +394493,10 @@
    ],
    "tris": 1358,
    "tpu": 3959,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 26560,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 24780,
    "vtx": 704,
    "grounded": true,
    "centered": true,
@@ -394465,22 +394505,23 @@
    "thick": 0.2255,
    "avgTri": 0.00022,
    "anglePct": 1,
-   "pieces": 2,
+   "pieces": 1,
    "vpt": 0.52,
    "cells": [
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-6-filled",
    "thickRel": 0.97,
    "lint": [
@@ -394494,7 +394535,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-6-filled",
-   "hash": "eb643059b8",
+   "hash": "6832c4ad7c",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394504,11 +394545,11 @@
    ],
    "tris": 1782,
    "tpu": 5195,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 36840,
-   "vtx": 1026,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 33560,
+   "vtx": 983,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -394516,25 +394557,26 @@
    "thick": 0.224,
    "avgTri": 0.0002,
    "anglePct": 2,
-   "pieces": 3,
-   "vpt": 0.58,
+   "pieces": 2,
+   "vpt": 0.55,
    "cells": [
-    "3,2",
     "8,0",
     "14,3"
    ],
    "colors": [
     "#7a3525",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-6-filled",
    "thickRel": 0.97,
    "lint": [
@@ -394548,7 +394590,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-7-empty",
-   "hash": "5072448bb2",
+   "hash": "0b48c81eb9",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394558,10 +394600,10 @@
    ],
    "tris": 684,
    "tpu": 1994,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 14256,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 13852,
    "vtx": 360,
    "grounded": true,
    "centered": true,
@@ -394570,22 +394612,23 @@
    "thick": 0.1999,
    "avgTri": 0.00029,
    "anglePct": 6,
-   "pieces": 2,
+   "pieces": 1,
    "vpt": 0.53,
    "cells": [
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-6-filled",
    "thickRel": 0.86,
    "lint": [
@@ -394599,7 +394642,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-7-filled",
-   "hash": "8e501eb3e6",
+   "hash": "4607d2960d",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394609,11 +394652,11 @@
    ],
    "tris": 878,
    "tpu": 2560,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 19332,
-   "vtx": 523,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 18400,
+   "vtx": 507,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -394621,25 +394664,26 @@
    "thick": 0.1999,
    "avgTri": 0.00028,
    "anglePct": 5,
-   "pieces": 3,
-   "vpt": 0.6,
+   "pieces": 2,
+   "vpt": 0.58,
    "cells": [
     "1,1",
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#21552a",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-6-filled",
    "thickRel": 0.86,
    "lint": [
@@ -394653,7 +394697,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-8-empty",
-   "hash": "efecc36ce7",
+   "hash": "02fc5ea41a",
    "kind": "vessel-bottle-vial",
    "size": "xs",
    "wdh": [
@@ -394663,10 +394707,10 @@
    ],
    "tris": 902,
    "tpu": 2630,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 19512,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 18548,
    "vtx": 525,
    "grounded": true,
    "centered": true,
@@ -394675,22 +394719,23 @@
    "thick": 0.1694,
    "avgTri": 0.00015,
    "anglePct": 1,
-   "pieces": 2,
+   "pieces": 1,
    "vpt": 0.58,
    "cells": [
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-8-filled",
    "thickRel": 0.73,
    "lint": [
@@ -394704,7 +394749,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-8-filled",
-   "hash": "88de876892",
+   "hash": "8fc45d3acc",
    "kind": "vessel-bottle-vial",
    "size": "xs",
    "wdh": [
@@ -394714,11 +394759,11 @@
    ],
    "tris": 1184,
    "tpu": 3452,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 26200,
-   "vtx": 733,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 23696,
+   "vtx": 668,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -394726,25 +394771,26 @@
    "thick": 0.1694,
    "avgTri": 0.00015,
    "anglePct": 1,
-   "pieces": 3,
-   "vpt": 0.62,
+   "pieces": 2,
+   "vpt": 0.56,
    "cells": [
     "8,0",
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#7a3525",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-8-filled",
    "thickRel": 0.73,
    "lint": [
@@ -394758,7 +394804,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-9-empty",
-   "hash": "0e02feb1f7",
+   "hash": "85c2da9842",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394768,10 +394814,10 @@
    ],
    "tris": 992,
    "tpu": 2892,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 19452,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 18580,
    "vtx": 500,
    "grounded": true,
    "centered": true,
@@ -394780,29 +394826,30 @@
    "thick": 0.2456,
    "avgTri": 0.00058,
    "anglePct": 6,
-   "pieces": 2,
+   "pieces": 1,
    "vpt": 0.5,
    "cells": [
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-8-filled",
    "thickRel": 1.06
   },
   {
    "kit": "quat-rpg",
    "name": "potion-9-filled",
-   "hash": "c7cf071560",
+   "hash": "cb1e417b43",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -394812,11 +394859,11 @@
    ],
    "tris": 1148,
    "tpu": 3347,
-   "mat": 1,
-   "bands": 3,
-   "calls": 1,
-   "bytes": 23512,
-   "vtx": 630,
+   "mat": 2,
+   "bands": 2,
+   "calls": 2,
+   "bytes": 22452,
+   "vtx": 628,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -394824,25 +394871,26 @@
    "thick": 0.2456,
    "avgTri": 0.00064,
    "anglePct": 13,
-   "pieces": 3,
+   "pieces": 2,
    "vpt": 0.55,
    "cells": [
     "1,1",
-    "3,2",
     "14,3"
    ],
    "colors": [
     "#21552a",
     "#88735f",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
     "cork",
-    "glass",
+    "glass-transparent",
     "pickup",
     "qua",
     "special-liquid"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-rpg/potion-8-filled",
    "thickRel": 1.06
   },
@@ -410352,7 +410400,7 @@
   {
    "kit": "quat-sushi",
    "name": "drinks-fridge-anim",
-   "hash": "041d60519f",
+   "hash": "6dcbe1d6c1",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -410362,10 +410410,10 @@
    ],
    "tris": 1894,
    "tpu": 4238,
-   "mat": 1,
-   "bands": 5,
-   "calls": 2,
-   "bytes": 58800,
+   "mat": 2,
+   "bands": 4,
+   "calls": 3,
+   "bytes": 59396,
    "vtx": 1836,
    "grounded": true,
    "centered": true,
@@ -410374,26 +410422,25 @@
    "thick": 0.2359,
    "avgTri": 0.00209,
    "anglePct": 88,
-   "pieces": 34,
+   "pieces": 33,
    "vpt": 0.97,
    "cells": [
     "6,0",
     "13,3",
     "4,2",
-    "5,2",
-    "3,2"
+    "5,2"
    ],
    "colors": [
     "#1564a4",
     "#59534e",
-    "#b5d5e3",
+    "#95c4d3",
     "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "animation",
     "contents",
-    "glass-clear",
+    "glass-transparent",
     "modern",
     "plastic",
     "qua"
@@ -410402,6 +410449,8 @@
     "door_open",
     "door_close"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-sushi/drinks-fridge",
    "thickRel": 0.89,
    "lint": [
@@ -410415,7 +410464,7 @@
   {
    "kit": "quat-sushi",
    "name": "drinks-fridge-glass",
-   "hash": "f19aa6eb7a",
+   "hash": "f4e2e6a4a3",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -410428,7 +410477,7 @@
    "mat": 2,
    "bands": 5,
    "calls": 2,
-   "bytes": 57308,
+   "bytes": 57436,
    "vtx": 1832,
    "grounded": true,
    "centered": true,
@@ -410450,13 +410499,13 @@
     "#1564a4",
     "#59534e",
     "#7a3525",
+    "#95c4d3",
     "#dbd0b5",
-    "#e7e7e7",
     "#f1a63b"
    ],
    "tags": [
     "contents",
-    "glass",
+    "glass-transparent",
     "modern",
     "plastic",
     "qua",
@@ -410470,7 +410519,7 @@
   {
    "kit": "quat-sushi",
    "name": "drinks-fridge",
-   "hash": "32c03de196",
+   "hash": "fedf3ef862",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -410480,10 +410529,10 @@
    ],
    "tris": 1848,
    "tpu": 4135,
-   "mat": 1,
-   "bands": 5,
-   "calls": 1,
-   "bytes": 56956,
+   "mat": 2,
+   "bands": 4,
+   "calls": 2,
+   "bytes": 57668,
    "vtx": 1844,
    "grounded": true,
    "centered": true,
@@ -410492,30 +410541,31 @@
    "thick": 0.2357,
    "avgTri": 0.00197,
    "anglePct": 87,
-   "pieces": 34,
+   "pieces": 33,
    "vpt": 1,
    "cells": [
     "6,0",
     "13,3",
     "4,2",
-    "5,2",
-    "3,2"
+    "5,2"
    ],
    "colors": [
     "#1564a4",
     "#59534e",
-    "#b5d5e3",
+    "#95c4d3",
     "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "contents",
-    "glass-clear",
+    "glass-transparent",
     "modern",
     "plastic",
     "qua",
     "tba"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "quat-sushi/drinks-fridge",
    "thickRel": 0.89
   },
@@ -440141,7 +440191,7 @@
    "kit": "sq-arcade",
    "collection": "sq-props",
    "name": "claw-machine",
-   "hash": "4515d957c0",
+   "hash": "77d801dee0",
    "kind": "device-commercialmachine-arcade",
    "size": "l",
    "wdh": [
@@ -440151,10 +440201,10 @@
    ],
    "tris": 2345,
    "tpu": 5038,
-   "mat": 1,
-   "bands": 6,
-   "calls": 1,
-   "bytes": 57688,
+   "mat": 2,
+   "bands": 5,
+   "calls": 2,
+   "bytes": 58444,
    "vtx": 1735,
    "grounded": true,
    "centered": true,
@@ -440164,14 +440214,13 @@
    "thick": 0.2081,
    "avgTri": 0.00188,
    "anglePct": 72,
-   "pieces": 37,
+   "pieces": 31,
    "vpt": 0.74,
    "cells": [
     "4,2",
     "6,1",
     "6,0",
     "3,1",
-    "3,2",
     "15,3"
    ],
    "colors": [
@@ -440179,17 +440228,19 @@
     "#3a3e4b",
     "#66852a",
     "#7a8491",
-    "#b5d5e3",
+    "#95c4d3",
     "#f1a63b"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "metal-iron-dark",
     "modern",
     "plastic",
     "sq",
     "tba"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 1
   },
   {
@@ -457170,7 +457221,7 @@
   {
    "kit": "styloo-school",
    "name": "cake-stand",
-   "hash": "c2747de5c1",
+   "hash": "91446acf57",
    "kind": "kitchenware-serving-stand",
    "size": "s",
    "wdh": [
@@ -457180,11 +457231,11 @@
    ],
    "tris": 343,
    "tpu": 1000,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 17908,
-   "vtx": 508,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 15760,
+   "vtx": 495,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
@@ -457193,20 +457244,21 @@
    "avgTri": 0.00068,
    "anglePct": 34,
    "pieces": 2,
-   "vpt": 1.48,
+   "vpt": 1.44,
    "cells": [
-    "3,2",
     "15,3"
    ],
    "colors": [
     "#7a8491",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "metal-steel",
     "sty"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 3.21
   },
   {
@@ -458024,7 +458076,7 @@
   {
    "kit": "styloo-school",
    "name": "display-counter",
-   "hash": "a990bd4a1a",
+   "hash": "56a8ab8d5b",
    "kind": "householdfurnishing-furniture-storage-shopfitting",
    "size": "l",
    "wdh": [
@@ -458034,23 +458086,22 @@
    ],
    "tris": 1421,
    "tpu": 3198,
-   "mat": 1,
-   "bands": 5,
-   "calls": 1,
-   "bytes": 66128,
+   "mat": 2,
+   "bands": 4,
+   "calls": 2,
+   "bytes": 66928,
    "vtx": 2335,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0301,
-   "minWall": 0.0312,
+   "minWall": 0.0262,
    "thick": 0.2665,
    "avgTri": 0.00413,
    "anglePct": 90,
    "pieces": 2,
    "vpt": 1.64,
    "cells": [
-    "3,2",
     "1,0",
     "2,0",
     "15,3",
@@ -458060,11 +458111,11 @@
     "#59534e",
     "#713e14",
     "#7a8491",
-    "#9e6d44",
-    "#b5d5e3"
+    "#95c4d3",
+    "#9e6d44"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "metal-steel",
     "modern",
     "plastic",
@@ -458072,6 +458123,8 @@
     "tba",
     "wood-mid"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 1.94
   },
   {
@@ -461150,7 +461203,7 @@
   {
    "kit": "styloo-school",
    "name": "test-tube-capped",
-   "hash": "0f7a5d3cd2",
+   "hash": "914c947c4f",
    "kind": "vessel-bottle-vial",
    "size": "xs",
    "wdh": [
@@ -461160,11 +461213,11 @@
    ],
    "tris": 353,
    "tpu": 1029,
-   "mat": 1,
-   "bands": 2,
-   "calls": 1,
-   "bytes": 19624,
-   "vtx": 574,
+   "mat": 2,
+   "bands": 1,
+   "calls": 2,
+   "bytes": 13276,
+   "vtx": 385,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
@@ -461173,29 +461226,30 @@
    "thick": 0.32,
    "avgTri": 0.00009,
    "anglePct": 38,
-   "pieces": 2,
-   "vpt": 1.63,
+   "pieces": 1,
+   "vpt": 1.09,
    "cells": [
-    "8,0",
-    "3,2"
+    "8,0"
    ],
    "colors": [
     "#7a3525",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "modern",
     "plastic",
     "sty"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "styloo-school/test-tube",
    "thickRel": 1.38
   },
   {
    "kit": "styloo-school",
    "name": "test-tube-long",
-   "hash": "5a4066d2b6",
+   "hash": "53700750e1",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -461206,9 +461260,9 @@
    "tris": 426,
    "tpu": 1242,
    "mat": 1,
-   "bands": 1,
+   "bands": 0,
    "calls": 1,
-   "bytes": 13688,
+   "bytes": 11848,
    "vtx": 399,
    "grounded": true,
    "centered": true,
@@ -461218,18 +461272,17 @@
    "thick": 0.1301,
    "avgTri": 0.00021,
    "anglePct": 20,
-   "pieces": 1,
+   "pieces": 0,
    "vpt": 0.94,
-   "cells": [
-    "3,2"
-   ],
    "colors": [
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "sty"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "styloo-school/test-tube",
    "thickRel": 0.56,
    "lint": [
@@ -461289,7 +461342,7 @@
   {
    "kit": "styloo-school",
    "name": "test-tube",
-   "hash": "0cb869b5fc",
+   "hash": "2bd3c94d2e",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -461300,9 +461353,9 @@
    "tris": 348,
    "tpu": 1015,
    "mat": 1,
-   "bands": 1,
+   "bands": 0,
    "calls": 1,
-   "bytes": 12968,
+   "bytes": 11172,
    "vtx": 389,
    "grounded": true,
    "centered": true,
@@ -461311,18 +461364,17 @@
    "thick": 0.1746,
    "avgTri": 0.00022,
    "anglePct": 33,
-   "pieces": 1,
+   "pieces": 0,
    "vpt": 1.12,
-   "cells": [
-    "3,2"
-   ],
    "colors": [
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "sty"
    ],
+   "alpha": true,
+   "pbr": true,
    "variant": "styloo-school/test-tube",
    "thickRel": 0.75,
    "lint": [
@@ -461807,7 +461859,7 @@
   {
    "kit": "styloo-school",
    "name": "vending-machine",
-   "hash": "0492124a8e",
+   "hash": "4940fb67a5",
    "kind": "device-commercialmachine-kiosk",
    "size": "m",
    "wdh": [
@@ -461815,27 +461867,27 @@
     0.345,
     0.7
    ],
-   "tris": 1292,
-   "tpu": 3767,
-   "mat": 1,
+   "tris": 1230,
+   "tpu": 3586,
+   "mat": 2,
    "bands": 5,
-   "calls": 1,
-   "bytes": 57592,
-   "vtx": 2013,
+   "calls": 2,
+   "bytes": 57548,
+   "vtx": 1993,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.012,
    "minWall": 0.0069,
    "thick": 0.2708,
-   "avgTri": 0.00196,
-   "anglePct": 95,
-   "pieces": 29,
-   "vpt": 1.56,
+   "avgTri": 0.00201,
+   "anglePct": 97,
+   "pieces": 24,
+   "vpt": 1.62,
    "cells": [
     "4,2",
     "13,3",
-    "3,2",
+    "5,2",
     "6,0",
     "15,3"
    ],
@@ -461843,18 +461895,21 @@
     "#1564a4",
     "#59534e",
     "#7a8491",
-    "#b5d5e3",
+    "#95c4d3",
+    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "contents",
-    "glass-clear",
+    "glass-transparent",
     "metal-steel",
     "modern",
     "plastic",
     "sty",
     "tba"
    ],
+   "alpha": true,
+   "pbr": true,
    "thickRel": 1.02,
    "lint": [
     {
@@ -467048,7 +467103,7 @@
   {
    "kit": "taalei-kit",
    "name": "hourglass",
-   "hash": "ea0bf9fbcb",
+   "hash": "2620f5933c",
    "kind": "device-instrument-measuring-clock-table",
    "size": "s",
    "wdh": [
@@ -467061,7 +467116,7 @@
    "mat": 2,
    "bands": 3,
    "calls": 2,
-   "bytes": 16428,
+   "bytes": 16568,
    "vtx": 434,
    "grounded": true,
    "centered": true,
@@ -467080,13 +467135,13 @@
    ],
    "colors": [
     "#713e14",
+    "#95c4d3",
     "#9e6d44",
-    "#ca9f6e",
-    "#ffffff"
+    "#ca9f6e"
    ],
    "tags": [
     "earth-sand",
-    "glass",
+    "glass-transparent",
     "tba",
     "wood-mid"
    ],
@@ -467104,7 +467159,7 @@
   {
    "kit": "taalei-kit",
    "name": "ice-cream-cart-deluxe",
-   "hash": "e6f8c4e8de",
+   "hash": "3044a89e56",
    "kind": "vehicle-land-handcart",
    "size": "l",
    "wdh": [
@@ -467117,7 +467172,7 @@
    "mat": 2,
    "bands": 5,
    "calls": 2,
-   "bytes": 155712,
+   "bytes": 155788,
    "vtx": 5117,
    "grounded": true,
    "centered": true,
@@ -467139,14 +467194,14 @@
    "colors": [
     "#3a3e4b",
     "#59534e",
+    "#95c4d3",
     "#9e6d44",
     "#dbd0b5",
-    "#e7e7e7",
     "#f1a63b"
    ],
    "tags": [
     "contents",
-    "glass",
+    "glass-transparent",
     "metal-iron-dark",
     "modern",
     "rubber",
@@ -467170,7 +467225,7 @@
   {
    "kit": "taalei-kit",
    "name": "ice-cream-cart-parasol",
-   "hash": "2fb4909861",
+   "hash": "d487a5d6a6",
    "kind": "vehicle-land-handcart",
    "size": "l",
    "wdh": [
@@ -467183,7 +467238,7 @@
    "mat": 2,
    "bands": 5,
    "calls": 2,
-   "bytes": 83568,
+   "bytes": 83644,
    "vtx": 2638,
    "grounded": true,
    "centered": true,
@@ -467206,13 +467261,13 @@
     "#21552a",
     "#59534e",
     "#7a3525",
+    "#95c4d3",
     "#9e6d44",
-    "#dbd0b5",
-    "#e7e7e7"
+    "#dbd0b5"
    ],
    "tags": [
     "contents",
-    "glass",
+    "glass-transparent",
     "metal-iron-mid",
     "modern",
     "rubber",
@@ -467235,7 +467290,7 @@
   {
    "kit": "taalei-kit",
    "name": "ice-cream-cart",
-   "hash": "c3c278d55b",
+   "hash": "043a0bc965",
    "kind": "vehicle-land-handcart",
    "size": "l",
    "wdh": [
@@ -467248,7 +467303,7 @@
    "mat": 2,
    "bands": 5,
    "calls": 2,
-   "bytes": 117404,
+   "bytes": 117480,
    "vtx": 3764,
    "grounded": true,
    "centered": true,
@@ -467271,13 +467326,13 @@
     "#1564a4",
     "#59534e",
     "#7a3525",
+    "#95c4d3",
     "#9e6d44",
-    "#dbd0b5",
-    "#e7e7e7"
+    "#dbd0b5"
    ],
    "tags": [
     "contents",
-    "glass",
+    "glass-transparent",
     "metal-iron-mid",
     "modern",
     "rubber",
@@ -473038,7 +473093,7 @@
   {
    "kit": "taalei-kit",
    "name": "test-tube-rack",
-   "hash": "8eea8e848f",
+   "hash": "c0c89275e0",
    "kind": "vessel-bottle-vial",
    "size": "xs",
    "wdh": [
@@ -473046,27 +473101,26 @@
     0.051,
     0.119
    ],
-   "tris": 658,
-   "tpu": 1918,
-   "mat": 1,
-   "bands": 5,
-   "calls": 1,
-   "bytes": 21312,
-   "vtx": 657,
+   "tris": 718,
+   "tpu": 2093,
+   "mat": 2,
+   "bands": 4,
+   "calls": 2,
+   "bytes": 23556,
+   "vtx": 723,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
    "minTube": 0.0179,
    "minWall": 0.012,
    "thick": 0.1045,
-   "avgTri": 0.00013,
-   "anglePct": 63,
+   "avgTri": 0.00012,
+   "anglePct": 64,
    "pieces": 11,
-   "vpt": 1,
+   "vpt": 1.01,
    "cells": [
     "6,1",
     "4,2",
-    "3,2",
     "8,0",
     "3,1"
    ],
@@ -473075,16 +473129,18 @@
     "#3a3e4b",
     "#66852a",
     "#7a3525",
-    "#b5d5e3"
+    "#95c4d3"
    ],
    "tags": [
-    "glass-clear",
+    "glass-transparent",
     "metal-iron-dark",
     "modern",
     "plastic",
     "plural",
     "tba"
-   ]
+   ],
+   "alpha": true,
+   "pbr": true
   },
   {
    "kit": "taalei-kit",

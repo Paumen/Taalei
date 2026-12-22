@@ -19,6 +19,7 @@
   { "id": "G27", "when": "minWall>=0.005", "field": "minWall", "assert": "min", "value": "thinneed", "level": "warning" },
   { "id": "G34", "when": "kind:kitchenware-drinkware-glass | kind:kitchenware-drinkware-cup", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.01, "level": "warning" },
   { "id": "G34", "when": "kind:kitchenware-drinkware-stemware", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.013, "level": "warning" },
-  { "id": "G34", "when": "kind:kitchenware-drinkware-goblet", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.016, "level": "warning" }
+  { "id": "G34", "when": "kind:kitchenware-drinkware-goblet", "except": "mat:special-liquid | tag:plural | kind:set", "field": "minWall", "assert": "max", "value": 0.016, "level": "warning" },
+  { "id": "G36", "when": "mat=glass-transparent", "field": "seethrough", "assert": "is", "value": true }
  ]
 }

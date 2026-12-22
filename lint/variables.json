@@ -1,6 +1,7 @@
 {
  "models": "catalog/build/catalog.json",
- "golden": { "workfiles": "kits/workfiles", "minLongest": 0.05, "texture": "Textures/colormap.png", "atlas": { "cols": 16, "rows": 4, "eps": 0.001 }, "maxCalls": 1, "except": { "R07": ["glass", "animation"], "R08": ["glass"], "R09": ["glass", "animation", "tba"] } },
+ "golden": { "workfiles": "kits/workfiles", "minLongest": 0.05, "texture": "Textures/colormap.png", "atlas": { "cols": 16, "rows": 4, "eps": 0.001 }, "maxCalls": 1, "except": { "R07": ["glass-transparent", "animation"], "R08": ["glass-transparent"], "R09": ["glass-transparent", "animation", "tba"] } },
+ "glass": { "tag": "glass-transparent", "band": "glass", "name": "glass", "material": { "baseColor": [0.3, 0.55, 0.65], "alpha": 0.25, "metallic": 0, "roughness": 0.5 } },
  "kinds": "lint/kinds.json",
  "materials": "lint/materials.json",
  "measures": "lint/measures.json",

@@ -1,5 +1,5 @@
 const LIMIT_FIELDS = ['high.min', 'high.max', 'longest.min', 'longest.max', 'tpu.max'];
-export const KIND_FIELDS = ['bands.max', 'thin.min'];
+export const KIND_FIELDS = ['bands.max', 'thin.min', 'seethrough'];
 
 const EPSILON = 1e-9;
 const MAT_PREFIX = 'mat.';
@@ -546,4 +546,16 @@ export function findingsFor(model, kindLimits, vars, scales) {
 export function tpuFindingsFor(model, kindLimits, vars) {
   const limits = { ...(isExempt(model, vars) ? {} : kindLimits), 'tris.max': { value: vars.tris.max, from: 'per model' } };
   return limitFindings(limits, { tpu: model.tpu, tris: model.tris }, model.tags ?? [], vars);
+}
+
+export const isSeeThrough = (material) => (material?.alphaMode ?? 'OPAQUE') !== 'OPAQUE' && !/^smoke/i.test(material.name ?? '');
+
+export function glassMaterial(vars, doubleSided) {
+  const { name, material: { baseColor, alpha, metallic, roughness } } = vars.glass;
+  return {
+    name,
+    pbrMetallicRoughness: { baseColorFactor: [...baseColor, alpha], metallicFactor: metallic, roughnessFactor: roughness },
+    alphaMode: 'BLEND',
+    doubleSided,
+  };
 }
