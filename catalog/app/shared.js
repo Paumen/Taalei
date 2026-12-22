@@ -44,7 +44,7 @@ export const LINT_LEVELS = [
 
 export const LINT_CHECKS = [
   { id: 'size', name: 'Size', hint: 'Extents, per kind' },
-  { id: 'tpu', name: 'Triangles', hint: 'Triangle budget, per kind' },
+  { id: 'tpu', name: 'Triangles', hint: 'Triangle budget per kind, and total per model' },
   { id: 'mat', name: 'Materials', hint: 'The materials a kind is asked to carry' },
   { id: 'palette', name: 'Palette', hint: 'The bands a material may draw from' },
   { id: 'bands', name: 'Bands', hint: 'The bands a kind may draw from' },
