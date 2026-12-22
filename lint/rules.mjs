@@ -445,7 +445,7 @@ const CHECK_TEXT = {
   size: (f) => (f.measure === 'scale'
     ? `${f.value} not on ${f.limit} (${f.from})`
     : `${f.measure} ${f.value} ${f.bound === 'min' ? 'under min' : 'over max'} ${f.limit} (${f.from})`),
-  tpu: (f) => `tpu ${f.value} over max ${f.limit} (${f.from})`,
+  tpu: (f) => `${f.measure} ${f.value} over max ${f.limit} (${f.from})`,
   mat: (f) => `${f.family} needs ${f.required}, has ${f.present} (${f.from})`,
   palette: (f) => `${f.material} wants ${f.wants}, has ${f.has}`,
   bands: (f) => `${f.material} wants ${f.wants}, has ${f.has} (${f.from})`,
@@ -494,8 +494,8 @@ export function checkModel(model, checks) {
   if (model.kind) {
     if (!isExempt(model, vars)) {
       push('size', null, findingsFor(model, checks.limits.get(model.kind), vars, checks.scales));
-      push('tpu', null, tpuFindingsFor(model, checks.limits.get(model.kind), vars));
     }
+    push('tpu', null, tpuFindingsFor(model, checks.limits.get(model.kind), vars));
     if (!exempt('mat')) {
       push('mat', 'error', materialFindingsFor(model, checks.mat.get(model.kind), materialIds, vars));
     }
@@ -544,5 +544,6 @@ export function findingsFor(model, kindLimits, vars, scales) {
 }
 
 export function tpuFindingsFor(model, kindLimits, vars) {
-  return limitFindings(kindLimits, { tpu: model.tpu }, model.tags ?? [], vars);
+  const limits = { ...(isExempt(model, vars) ? {} : kindLimits), 'tris.max': { value: vars.tris.max, from: 'per model' } };
+  return limitFindings(limits, { tpu: model.tpu, tris: model.tris }, model.tags ?? [], vars);
 }

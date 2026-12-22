@@ -103,6 +103,7 @@ baked gradient shading: a band is moved, not flattened. A band must be legal
 for the material (the `kind-rules` printout). Thicker never
 means thinner elsewhere; round stays round; recognisable first, and a fix that
 makes a model worse is undone (`cp {{dir}}/src/<kit>__<name>.glb kits/workfiles/<kit>/<name>.glb`).
+More than double the model's triangles is typically too much.
 
 Tags are set only through your `result.json`, never by editing
 `catalog/data/tags.json`: kind (exactly one, the deepest leaf), material
