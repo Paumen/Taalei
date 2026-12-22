@@ -6,7 +6,7 @@ description: Work on the Taalei catalogue — set tags and variants on models al
 # Working on the catalogue
 
 `docs/asset_style_guide.md` is the bible: it decides materials, colours, sizes
-and variants; this skill only says in what
+and variants. `docs/style_brief.md` decides how a model looks. This skill only says in what
 order to do the work and which tool does each part.
 
 Two canon rules bind every step: ask before reading earlier commits or PRs

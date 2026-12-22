@@ -16,7 +16,7 @@ tag ...    the tags a planned model will carry (materials, plural, hero,
            scale-small, ...), taken as its whole tag list. Without them a
            condition on tags stays open and is printed after the row as
            "when" or "unless".
-Rules checked by eye are not here: docs/asset_style_guide.md.`;
+Rules checked by eye are not here: docs/style_brief.md, docs/asset_style_guide.md.`;
 
 const args = process.argv.slice(2);
 if (!args.length || args.includes('--help')) {
@@ -199,7 +199,7 @@ const { golden, sides, backface } = VARS;
 block('all', [
   `longest side at least ${golden.minLongest} (R01); round loops at most ${sides.max} sides (G01, not ${sides.exemptTags.join(', ')})`,
   `back faces (G28): above ${backface.above.warn * 100}% warning, ${backface.above.error * 100}% error; below ${backface.below.warn * 100}% warning, ${backface.below.error * 100}% error`,
-  'golden rules R01–R12: node lint/golden.mjs; by-eye rules: docs/asset_style_guide.md',
+  'golden rules R01–R12: node lint/golden.mjs; by-eye rules: docs/style_brief.md, docs/asset_style_guide.md',
 ]);
 
 if (real) {

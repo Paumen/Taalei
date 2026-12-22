@@ -9,18 +9,11 @@ Repo root: the current working directory. Run dir: `{{dir}}`.
 
 ## Read first
 
-The catalogue style, from the style guide's §1: `I01` chunky, caricatured;
-not thin, not primitive. `I02` few details, chamfered edges, rounded-soft.
-`I05` like its deepest kind in shape, colour and style. On a model that is:
-
-- chunky-ish and stylized, not overly chunky or simplified
-- round things smooth shaded; the few edges of a round part may show
-- slightly minimalistic: detail left out or repeats reduced for a calmer look
-- no fiddly bits; a few thinner parts are fine where the object needs them
-- edges mostly at an angle or rounded, except on really sharp things
-
-- `docs/asset_style_guide.md` §1 to §5, whole, with the Read tool (lines 68
-  to 286; no `head` cut, the colour rules are at the end).
+- `docs/style_brief.md`, whole: the catalogue style (`S1`–`S6`) and what is easy
+  to misjudge in a render.
+- `docs/asset_style_guide.md` §1 to §5, whole, with the Read tool (no
+  `head` cut, the colour rules are at the end). `I05`: a model is like its
+  deepest kind in shape, colour and style.
 - `node lint/kind-rules.mjs <kind>` for each of your kinds: its size, triangle,
   thickness, material and band limits, and what its peers carry.
 - `.claude/skills/catalog-assets/SKILL.md` §3 (bands) and §4 (tags).
@@ -34,12 +27,12 @@ from the dossier, not from the tiles:
 
 {{sheets}}
 
-The catalogue has one style, set by the style guide; the source packs each
-had their own. A kit's look (its chunkiness, palette, level of detail, a plain
+The catalogue has one style, set by the style brief; the source packs each
+had their own. A kit's look (its proportions, palette, level of detail, a plain
 or fussy habit) is never a reason to keep a model as it is: that is what this
 run brings in line. What stays is the type within the kind: an antique wardrobe
 keeps its carving and curved legs beside plain ones, but in the catalogue's
-chunkiness and colours. A model's name comes from its source pack and can be
+proportions and colours. A model's name comes from its source pack and can be
 wrong: judge what the model is and looks like, not its name (`tankard-blue` in
 copper is fine; a colour or material in a name is no rule).
 
@@ -48,14 +41,14 @@ Open every sheet. Judge every model on four questions:
 1. **Misformed, glitchy, buggy.** Light and dark triangles side by side on
    one flat surface, a jagged band edge, slivers, holes, parts floating or
    sunk, flipped faces, a model on its side or facing backwards.
-2. **Not in the catalogue style.** Hold the model to the style list above,
-   part by part, ignoring its type, theme, period and hue. Then ask the check
+2. **Not in the catalogue style.** Hold the model to the style brief, rule by
+   rule and part by part, ignoring its type, theme, period and hue. Then ask the check
    question: could the thing it represents be shown in that style without
    being much less recognisable for what it is? A disco ball needs its many
-   small faces; a chair does not need thin legs. Where the model conflicts
-   with the list and the answer is yes, restyle it. Looking like its peers
+   small faces; a chair does not need hairline legs. Where the model conflicts
+   with the brief and the answer is yes, restyle it. Looking like its peers
    does not put a model in style: a whole kind can be off together, and then
-   the few that fit the list are the example for the rest.
+   the few that fit the brief are the example for the rest.
 3. **Not like its peers.** A part coloured off from how the peers colour it
    (hoops, rims, handles, roofs), parts too thin or too thick for the family,
    proportions off, far smaller or bigger than its peers, much more or less

@@ -236,7 +236,7 @@ Everything touch first.
 
 ## 10. Visuals
 
-**Style.** Low-poly. Round parts are smooth shaded; hard edges only at real corners.
+**Style.** Low-poly. How a model looks: `docs/style_brief.md`.
 
 **Camera.** Low angle, orbit and zoom. Descends when entering a zone.
 

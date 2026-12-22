@@ -73,11 +73,13 @@ sets.forEach((s, i) => {
 fs.writeFileSync(path.join(out, 'draw.json'), JSON.stringify(sets, null, 1));
 
 const md = fs.readFileSync(path.join(root, 'tools/stylecheck/prompt.md'), 'utf8');
+const style = fs.readFileSync(path.join(root, 'docs/style_brief.md'), 'utf8').trim();
 const prompt = md.split('```\n')[1]
   .replaceAll('{sheet paths}', sets.map((_, i) => path.join(out, 'sheet' + (i + 1) + '.png')).join('\n'))
   .replaceAll('{S}', String(sets.length))
   .replaceAll('{N-1}', String(N - 1))
-  .replaceAll('{N}', String(N));
+  .replaceAll('{N}', String(N))
+  .replace('{style}', () => style);
 fs.writeFileSync(path.join(out, 'prompt.txt'), prompt);
 for (const s of sets) console.log(s.size, s.branch, '(' + s.how + ')', s.tiles.map(t => t.id).join(' | '));
 console.log('prompt:', path.join(out, 'prompt.txt'));

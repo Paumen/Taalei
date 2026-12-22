@@ -46,7 +46,9 @@ Render before you judge (C18), and look from more than one angle:
   - xray: parts buried inside or covered by other parts.
   - albedo, or the uv overlay: colour on its own, without the light.
 - **Comparisons.**
-  - Peers of the same kind side by side, for style, side count, chunkiness
+  - The style brief, `docs/style_brief.md`: name the rule (`S1`–`S6`) and the
+    "too" limit the model breaks, if any.
+  - Peers of the same kind side by side, for style, side count, thickness
     and colour.
   - A twin variant of the same model (cracked vs whole, open vs closed,
     colour variants) shows what the clean version should look like.
@@ -73,7 +75,8 @@ Common causes, each with a way to tell:
 
 - **Decimation or simplification.** Rings with uneven side counts, wavy rims,
   polygonal "round" parts, long slivers. Compare the side count and ring
-  radii with the source.
+  radii with the source. A low side count is no fault by itself, only when the
+  part reads angular (`S5a`).
 - **A stylize or chunky pass gone wrong.** Parts pushed into each other,
   windows or openings swallowed, squashed round parts, non-uniform scale.
   Find the commit in history.
