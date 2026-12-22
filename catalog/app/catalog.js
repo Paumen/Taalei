@@ -1,12 +1,13 @@
-import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=adb046ef0e';
+import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=26a4f44406';
 import {
   layoutChips, chipName, keysWithState as keysWith, matchesState as matches,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
-} from './chiprij.js?v=9aee449527';
+} from './chiprij.js?v=3378d8ba96';
 import { colorSwatches, setBands } from './color-edits.js?v=d74eb303da';
 import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=8b3b5cb970';
 import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=f37337ef25';
-import { mountExtractBar, setPageParts } from './extract.js?v=cd88a3b86e';
+import { mountExtractBar, setPageParts } from './extract.js?v=3f3b68d0a7';
+import { kindIcon } from './kind-icons.js?v=5459ac5174';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
   number, unit, dimensions, longest, kindParent, kindChain, rootRank, setKindOrder,
@@ -222,7 +223,7 @@ for (const name of ['pointerup', 'pointercancel']) {
   panel.addEventListener(name, () => { swipe = null; });
 }
 
-function makeSection({ id, type, title, count, color, hint, source }) {
+function makeSection({ id, type, title, count, color, hint, source, icon }) {
   const section = document.createElement('section');
   section.className = 'sectie';
   section.id = id;
@@ -234,6 +235,7 @@ function makeSection({ id, type, title, count, color, hint, source }) {
 
   const titleEl = document.createElement('h2');
   titleEl.textContent = title;
+  if (icon) titleEl.insertAdjacentHTML('afterbegin', icon);
 
   const countEl = document.createElement('span');
   countEl.className = 'aantal';
@@ -565,6 +567,7 @@ function buildPanel() {
       color: block.color,
       hint: block.hint,
       source: block.source,
+      icon: byKind ? kindIcon(block.id) : '',
     });
     section.classList.toggle('paneel', byKind);
     grid.classList.toggle('soorten', byKind);
@@ -966,7 +969,7 @@ function buildTagBar(tags) {
     container,
     'Kind',
     [
-      ...kinds.map((t) => ({ id: t.id, name: chipName(t), full: t.name, hint: t.description, parent: kindParent(t.id) })),
+      ...kinds.map((t) => ({ id: t.id, name: chipName(t), full: t.name, hint: t.description, parent: kindParent(t.id), icon: kindParent(t.id) ? '' : kindIcon(t.id) })),
       { id: WITHOUT, name: 'No kind', hint: 'Models the migration could not resolve to a kind — tag them in the model panel' },
     ],
     kindState,
