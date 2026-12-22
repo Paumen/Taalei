@@ -123,3 +123,62 @@ material may take: the `kind-rules` printout.
 
 `.claude/skills/catalog-assets/SKILL.md` §4 (tags), §5 (variants), §6
 (rebuild, look, check) and §7 (working a lint error).
+
+## 8. Lessons from the Mint.gg pack
+
+What went wrong and what fixed it, in the Mint.gg sessions of 18–22 December
+2026. Context, not rules.
+
+**Picking models.** Nearly every model is one melted shell with its details
+painted on. What makes one hard, by how often it cost a fix round:
+
+- colour borders that run across triangles instead of along edges
+- painted shadows and glints, which get taken for parts
+- lumpy round parts (wheels, cords, hubs) and broken bits inside
+- details that exist only as paint: faces, windows, patterns
+- thin leaves, cords and blades
+- pink, purple, bright red, bright green or black, which the colormap lacks
+
+Score 1 is one colour, 2 a few clean borders, 3 some cuts by hand, 4 many
+painted details or thin parts, 5 a rebuild. The pull-along duck and the hand fan
+were picked as easy and ended as a 5: judge from close-ups, not from a thumb.
+
+**Colour.**
+
+- Cut from the source glb in the zip. The TBD previews store their numbers
+  differently, and `kleurvlakken.py` stops on them.
+- `kleurvlakken.py` smeared the tractor's colours. One colour per triangle, plus
+  exact cuts (plane, disc, arc) where the border should be straight or round,
+  came out clean.
+- Give painted shadow the colour of the part it lies on. Carry it over as tone
+  (`baked`) where the shape needs it, such as eye sockets.
+- Cleaning up stray flecks also wipes small real parts (banana tips, claws,
+  eyes). Name those parts first.
+- Cuts add triangles and slivers. Snapping them to nearby corners helps; too
+  wide a snap made faces overlap and flicker.
+
+**Shape.**
+
+- Recolouring does not fix a lumpy wheel, cord or pleat. Rebuild that part from
+  clean shapes and keep the rest.
+- Thicken thin parts a little at a time: too much turned the banana peel inside
+  out and made the fan too deep.
+
+**Looking.** The PO zooms in on a phone. Compare source and result in close-up
+from the front, back and below, above all at eyes, beaks, feet, stems and where
+two parts meet.
+
+**Rebuilding the lists.**
+
+- Run `npm ci` first; `build-lists.mjs` stops without it.
+- `build-lists.mjs` takes 5 to 10 minutes and empties folders in lp-sources
+  before refilling them. Run it once, in the background, without a short time
+  limit, and judge the diff only when it is done.
+- It also deletes TBD copies of models already in the catalogue. Check the
+  lp-sources diff before committing there.
+- `backfaces.mjs --kit` drops outdated entries of all other kits. Run it without
+  `--kit`.
+- Do not run two importers at once: they clash on the texture cache.
+- glb-lint and renders of copies need `Textures/colormap.png` next to them.
+- When main has moved on, merge `tags.json` by content and rebuild the generated
+  files instead of merging them.
