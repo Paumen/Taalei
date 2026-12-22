@@ -460226,34 +460226,34 @@
   {
    "kit": "taalei-kit",
    "name": "crystal-ball",
-   "hash": "39001e9816",
+   "hash": "73c9030c00",
    "kind": "decor",
    "size": "m",
    "wdh": [
     0.319,
     0.317,
-    0.401
+    0.4
    ],
-   "tris": 1622,
-   "tpu": 4729,
+   "tris": 1784,
+   "tpu": 5201,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 69096,
-   "vtx": 2002,
+   "bytes": 57648,
+   "vtx": 1444,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0275,
-   "thick": 0.2117,
-   "avgTri": 0.00024,
-   "anglePct": 5,
-   "pieces": 3,
-   "vpt": 1.23,
+   "minWall": 0.0672,
+   "thick": 0.2102,
+   "avgTri": 0.0002,
+   "anglePct": 7,
+   "pieces": 1,
+   "vpt": 0.81,
    "cells": [
     "6,0",
-    "2,0",
-    "3,2"
+    "3,2",
+    "2,0"
    ],
    "colors": [
     "#713e14",
@@ -460265,7 +460265,14 @@
     "metal-gold",
     "wood-dark"
    ],
-   "thickRel": 1.68
+   "thickRel": 1.66,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "tpu",
+     "text": "tpu 5201 over max 5000 (decor)"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -464832,34 +464839,33 @@
   {
    "kit": "taalei-kit",
    "name": "royal-crown",
-   "hash": "1373cd9607",
+   "hash": "bb445b774b",
    "kind": "actor-worn-apparel-headgear",
    "size": "m",
    "wdh": [
-    0.497,
-    0.492,
+    0.481,
+    0.475,
     0.377
    ],
-   "tris": 2391,
-   "tpu": 6971,
+   "tris": 1707,
+   "tpu": 4977,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 150904,
-   "vtx": 3774,
-   "gridMod": true,
+   "bytes": 74340,
+   "vtx": 1638,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.011,
-   "thick": 0.1718,
-   "avgTri": 0.00041,
-   "anglePct": 7,
-   "pieces": 53,
-   "vpt": 1.58,
+   "minWall": 0.0114,
+   "thick": 0.1786,
+   "avgTri": 0.0005,
+   "anglePct": 8,
+   "pieces": 1,
+   "vpt": 0.96,
    "cells": [
-    "6,0",
     "8,0",
+    "6,0",
     "4,2"
    ],
    "colors": [
@@ -464872,7 +464878,7 @@
     "metal-gold",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.53
+   "thickRel": 1.59
   },
   {
    "kit": "taalei-kit",
@@ -468214,30 +468220,31 @@
   {
    "kit": "taalei-kit",
    "name": "theatre-stage",
-   "hash": "20da8177ee",
+   "hash": "c6543c4fa2",
    "kind": "portable",
    "size": "xl",
    "wdh": [
     2.386,
-    1.035,
+    1.023,
     2.351
    ],
-   "tris": 5356,
-   "tpu": 923,
+   "tris": 5030,
+   "tpu": 877,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 300984,
-   "vtx": 7352,
+   "bytes": 248528,
+   "vtx": 5835,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.2549,
+   "minTube": 0.0059,
+   "minWall": 0.1582,
    "thick": 0.0908,
-   "avgTri": 0.00331,
-   "anglePct": 53,
-   "pieces": 22,
-   "vpt": 1.37,
+   "avgTri": 0.0035,
+   "anglePct": 54,
+   "pieces": 5,
+   "vpt": 1.16,
    "cells": [
     "2,0",
     "8,0",
@@ -468257,7 +468264,14 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.92,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minTube 0.0059 wants min 0.012"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -469284,7 +469298,7 @@
   {
    "kit": "taalei-kit",
    "name": "tuk-tuk",
-   "hash": "66a24d762c",
+   "hash": "c34ea7d946",
    "kind": "vehicle-land-car",
    "size": "l",
    "wdh": [
@@ -469292,23 +469306,23 @@
     1.029,
     0.77
    ],
-   "tris": 2141,
-   "tpu": 4724,
+   "tris": 2079,
+   "tpu": 4587,
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 108112,
-   "vtx": 2531,
+   "bytes": 90280,
+   "vtx": 1997,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0279,
-   "minWall": 0.0279,
-   "thick": 0.1126,
-   "avgTri": 0.00175,
-   "anglePct": 29,
-   "pieces": 13,
-   "vpt": 1.18,
+   "minTube": 0.0126,
+   "minWall": 0.0131,
+   "thick": 0.1123,
+   "avgTri": 0.00169,
+   "anglePct": 25,
+   "pieces": 10,
+   "vpt": 0.96,
    "cells": [
     "6,0",
     "1,1",
@@ -469340,6 +469354,16 @@
      "level": "warning",
      "check": "measures",
      "text": "I01 thickRel 0.46 wants min 0.5"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minTube 0.0126 wants min 0.026"
+    },
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0131 wants min 0.026"
     }
    ]
   },
