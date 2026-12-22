@@ -123,11 +123,17 @@ export function makeChipStrip({
     button.className = 'tagknop';
     button.dataset.tag = item.id;
     const full = item.full && item.full !== item.name ? item.full : null;
-    button.title = [full, item.hint].filter(Boolean).join(' — ') || item.name;
+    button.title = [item.icon ? item.full ?? item.name : full, item.hint].filter(Boolean).join(' — ') || item.name;
     showChipState(button, stateOf(item.id));
     const countEl = span('tagknop-aantal');
     if (item.count !== undefined) countEl.textContent = item.count;
-    button.append(document.createTextNode(item.name), countEl);
+    if (item.icon) {
+      button.classList.add('kind-chip');
+      button.setAttribute('aria-label', item.full ?? item.name);
+      button.innerHTML = item.icon;
+    } else {
+      button.append(document.createTextNode(item.name), countEl);
+    }
     button.addEventListener('click', () => onPick(item.id, button));
 
     if (item.dot) button.classList.add('tagknop-punt');
@@ -140,7 +146,7 @@ export function makeChipStrip({
 
     chips.push({
       id: item.id, element: button, countEl, row, strip, tray,
-      parent: item.parent ?? null, ancestors, byCount, hideEmpty, stable,
+      parent: item.parent ?? null, ancestors, byCount, hideEmpty, stable: stable || Boolean(item.icon),
       count: item.count ?? 0, order: chips.length,
     });
   }
