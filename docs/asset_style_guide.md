@@ -75,9 +75,9 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 - **`R04`** — No scale on a root node: the size belongs in the geometry.
 - **`R05`** — Every model has triangles.
 - **`R06`** — The only texture is `Textures/colormap.png`.
-- **`R07`** — No transparency: every material is opaque. `glass` and models with an animation clip (`animation`) are exempt.
-- **`R08`** — No PBR factors: every material is metallic 0, roughness 1. `glass` is exempt.
-- **`R09`** — One draw call per model. `glass`, `animation` and `tba` are exempt.
+- **`R07`** — No transparency: every material is opaque. `glass-transparent` and models with an animation clip (`animation`) are exempt.
+- **`R08`** — No PBR factors: every material is metallic 0, roughness 1. `glass-transparent` is exempt.
+- **`R09`** — One draw call per model. `glass-transparent`, `animation` and `tba` are exempt.
 - **`R10`** — Every workfile has exactly one kind, a node of `lint/kinds.json`, and every tagged model has a workfile.
 - **`R11`** — Every material tag is a node of `lint/materials.json`, and no model carries a material together with a subtype of it.
 - **`R12`** — Every kind in `lint/kinds.json` has a workfile tagged with it or a subkind.
@@ -114,6 +114,7 @@ One row per rule that asserts on one recorded field of one model, with `F05` ter
 - **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, `minWall` under it a warning, and `minWall` under 0.005 always an error.
 - **`G34`** — `minWall` is capped on thin-walled drinkware: 0.010 on glasses and cups, 0.013 on stemware, 0.016 on goblets, a warning. A model holding a liquid is exempt, since the drink reads as wall. It cannot see a thin stem under a thick wall.
 - **`G13`** — Bands are capped at `bands.max` on the kind in `lint/kinds.json` (per `F10`, 5 by default). A kind raises it only where several colours define the thing itself.
+- **`G36`** — Only kinds with `seethrough` in `lint/kinds.json` may carry `glass-transparent` (§4.3). Every other kind keeps its glass opaque.
 - **`I01`** — `thickRel`, the model's thickness against the median of its kind, warns below 0.5, on leaf kinds only. It points at parts that may be too thin (`S4b`).
 
 Run `node lint/measures.mjs [row ids]`; `--help` says how the fields are measured.
@@ -250,6 +251,18 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 | `M35` | `kind:buildpart-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
 | `M38` | `kind:buildpart-wall \| kind:buildpart-floor \| kind:resource-materials-components-structural-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
 
+### 4.3 See-through glass
+
+Glass you can see through is tagged `glass-transparent`, whatever the model; opaque glass uses the `glass` band.
+
+- Kinds: `G36`. A kind gets `seethrough` when what is inside its glass is worth seeing.
+- The glass is its own part named `glass`, a child of the part it sits on, so it moves along in an animation.
+- One material, `glass` in `lint/variables.json`, the same for every model. After changing it: `node tools/import/see-through.mjs --all`.
+- Only single or double sided differs. Double where the back of a pane can be seen past everything else, from any side the model shows, its open doors and lids included. Single everywhere else, closed panes and bottles too.
+- What was hidden behind opaque glass now shows: liquid is a body of its own with a flat top, and nothing inside is cut open.
+
+`node tools/import/see-through.mjs <glb>` turns the `glass` band of a model see-through; `node lint/glass.mjs` checks all but the last two points.
+
 ---
 
 ## 5. Subject → colour
@@ -262,7 +275,7 @@ Every row names the set of bands its subject may draw from. How rows combine: `F
 
 One row per material: the bands a model carrying it may draw from, as `bands` on the material's node in `lint/materials.json`; a size or a kind can change the list (`node lint/palette.mjs --help`).
 
-Glass carries a subtype (`glass-clear`, `glass-tinted`, `glass-screen`, `glass-mirror`), except vessels, which carry `glass`. Lit lantern and lamp panes are `special-emissive`.
+Glass carries a subtype (`glass-clear`, `glass-transparent`, `glass-tinted`, `glass-screen`, `glass-mirror`), except opaque vessels, which carry `glass`. Lit lantern and lamp panes are `special-emissive`.
 
 ### 5.2 In `lint/kinds.json`
 
