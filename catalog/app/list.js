@@ -3,8 +3,8 @@ import {
   number, unit, readableBytes, longest, kindChain, rootRank, setKindOrder, modelUrl, foldVariants,
   span, glyph, flatMode, setLighting, wireMode, setWire, watchViewers,
   makeSelection, choiceChip, copyPathsOnClick, copyWithFeedback,
-} from './shared.js?v=0fd657ef60';
-import './bouwstempel.js?v=37e430be6a';
+} from './shared.js?v=011c436410';
+import './bouwstempel.js?v=f4c7688538';
 
 const el = (sel) => document.querySelector(sel);
 

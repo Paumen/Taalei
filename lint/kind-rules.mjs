@@ -132,8 +132,10 @@ block('size', size);
 const tpu = kindLimits['tpu.max'];
 const tpuFactor = tags.reduce((p, t) => p * (VARS.tpu.tagFactors[t] ?? 1), 1);
 const factors = Object.entries(VARS.tpu.tagFactors).map(([t, f]) => `${t} ×${f}`).join(', ');
-if (isExempt(subject, VARS)) block('tris', ['not checked: the kind is exempt']);
-else if (tpu) block('tris', [`tpu max ${tpu.value * tpuFactor}  (${tpu.from})  ${factors}; not checked with ${VARS.tpu.exemptTags.join(', ')}`]);
+const trisMax = tags.reduce((p, t) => p * (VARS.tris.tagFactors[t] ?? 1), VARS.tris.max);
+const total = `total max ${trisMax} per model  ${Object.entries(VARS.tris.tagFactors).map(([t, f]) => `${t} ×${f}`).join(', ')}`;
+if (isExempt(subject, VARS)) block('tris', [total, 'tpu not checked: the kind is exempt']);
+else if (tpu) block('tris', [total, `tpu max ${tpu.value * tpuFactor}  (${tpu.from})  ${factors}; not checked with ${VARS.tpu.exemptTags.join(', ')}`]);
 
 const peers = models.filter((m) => idUnder(m.kind, kind));
 const plain = peers.filter((m) => !(m.tags ?? []).some((t) => VARS.exemptTags.includes(t) || t.startsWith(SCALE_PREFIX)));

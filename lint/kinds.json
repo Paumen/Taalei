@@ -9,6 +9,7 @@
  "kinds": [
   {
    "id": "actor",
+   "tpu.max": 10000,
    "children": [
     {
      "id": "actor-figure",
@@ -61,7 +62,6 @@
       "metal-gold",
       "metal-copper"
      ],
-     "tpu.max": 10000,
      "children": [
       {
        "id": "actor-worn-armor",
@@ -190,7 +190,6 @@
      "longest.min": 0.05,
      "longest.max": 0.3,
      "thin.min": 0.005,
-     "tpu.max": 10000,
      "children": [
       {
        "id": "resource-currency-coin",
@@ -326,7 +325,6 @@
          "mat.metal": [
           "metal-iron-mid"
          ],
-         "tpu.max": 10000,
          "palette.paper-cardboard": [
           "amber"
          ],
@@ -342,7 +340,6 @@
          "mat.metal": [
           "metal-iron-mid"
          ],
-         "tpu.max": 10000,
          "palette.paper-cardboard": [
           "amber"
          ],
@@ -360,8 +357,7 @@
            "id": "resource-material-part-electrical-circuit",
            "longest.min": 0.05,
            "longest.max": 0.2,
-           "thin.min": 0.026,
-           "tpu.max": 10000
+           "thin.min": 0.026
           },
           {
            "id": "resource-material-part-electrical-switch",
@@ -369,8 +365,7 @@
            "longest.max": 0.9,
            "mat.metal": [
             "metal-steel"
-           ],
-           "tpu.max": 10000
+           ]
           },
           {
            "id": "resource-material-part-electrical-cable",
@@ -485,7 +480,8 @@
          "id": "resource-material-stock-beam",
          "longest.min": 0.5,
          "longest.max": 2,
-         "thin.min": 0.005
+         "thin.min": 0.005,
+         "tpu.max": 2500
         },
         {
          "id": "resource-material-stock-bar",
@@ -579,8 +575,7 @@
      "band.textile-cloth": [
       "ivory",
       "ivory-dark"
-     ],
-     "tpu.max": 10000
+     ]
     }
    ]
   },
@@ -594,8 +589,7 @@
     {
      "id": "decor-pictureframe",
      "longest.min": 0.2,
-     "longest.max": 0.6,
-     "tpu.max": 10000
+     "longest.max": 0.6
     },
     {
      "id": "decor-mount",
@@ -622,14 +616,12 @@
      "longest.max": 0.8,
      "palette.stone-rock": [
       "nickel"
-     ],
-     "tpu.max": 10000
+     ]
     },
     {
      "id": "decor-birdhouse",
      "longest.min": 0.3,
      "longest.max": 0.45,
-     "tpu.max": 7000,
      "band.ceramic": [
       "ivory",
       "ivory-dark"
@@ -641,8 +633,7 @@
      "longest.max": 0.9,
      "palette.stone-rock": [
       "nickel"
-     ],
-     "tpu.max": 10000
+     ]
     },
     {
      "id": "decor-lattice",
@@ -672,15 +663,13 @@
        "longest.max": 0.45,
        "palette.paper-sheet": [
         "amber"
-       ],
-       "tpu.max": 10000
+       ]
       },
       {
        "id": "decor-seasonal-gingerbread",
        "longest.min": 0.2,
        "longest.max": 0.5,
-       "bands.max": 6,
-       "tpu.max": 10000
+       "bands.max": 6
       },
       {
        "id": "decor-seasonal-candycane",
@@ -722,7 +711,8 @@
        "palette.textile-cloth-dark": [
         "hunter"
        ],
-       "thin.min": 0.026
+       "thin.min": 0.026,
+       "tpu.max": 2500
       },
       {
        "id": "decor-monument-fountain",
@@ -956,7 +946,8 @@
       "metal-gold",
       "metal-copper"
      ],
-     "thin.min": 0.012
+     "thin.min": 0.012,
+     "tpu.max": 2500
     },
     {
      "id": "infra-trap",
@@ -964,8 +955,7 @@
      "longest.max": 1.8,
      "mat.metal": [
       "metal-steel"
-     ],
-     "tpu.max": 10000
+     ]
     },
     {
      "id": "infra-execution",
@@ -1039,13 +1029,14 @@
        "longest.max": 4.5,
        "scale": {
         "big": 2
-       }
+       },
+       "tpu.max": 2500
       },
       {
        "id": "infra-route-path",
        "longest.min": 0.5,
        "longest.max": 2.5,
-       "tpu.max": 3000
+       "tpu.max": 2500
       },
       {
        "id": "infra-route-track",
@@ -1104,6 +1095,7 @@
   {
    "id": "set",
    "thin.min": 0.005,
+   "tpu.max": 10000,
    "children": [
     {
      "id": "set-furniture",
@@ -1155,7 +1147,7 @@
   },
   {
    "id": "building",
-   "tpu.max": 10000,
+   "tpu.max": 2500,
    "band.ceramic": [
     "sienna"
    ],
@@ -1246,8 +1238,7 @@
          "id": "building-work-agricultural-mill",
          "thin.min": 0.005,
          "longest.min": 4,
-         "longest.max": 6.5,
-         "tpu.max": 5000
+         "longest.max": 6.5
         }
        ]
       },
@@ -1281,6 +1272,7 @@
      "id": "vehicle-water",
      "longest.min": 1.4,
      "longest.max": 2.5,
+     "tpu.max": 2500,
      "children": [
       {
        "id": "vehicle-water-ship",
@@ -2082,8 +2074,7 @@
            "id": "device-instrument-measuring-clock-sun",
            "longest.min": 1,
            "longest.max": 4.5,
-           "thin.min": 0.005,
-           "tpu.max": 10000
+           "thin.min": 0.005
           }
          ]
         },
@@ -2460,6 +2451,7 @@
   },
   {
    "id": "householdfurnishing",
+   "tpu.max": 5000,
    "children": [
     {
      "id": "householdfurnishing-softfurnishing",
@@ -2475,12 +2467,12 @@
        "band.textile-cloth": [
         "sienna"
        ],
-       "tpu.max": 5000,
        "thin.min": 0.012,
        "band.ceramic": [
         "ivory",
         "ivory-dark"
-       ]
+       ],
+       "tpu.max": 2500
       },
       {
        "id": "householdfurnishing-softfurnishing-mat",
@@ -2489,7 +2481,6 @@
        "band.textile-cloth": [
         "sienna"
        ],
-       "tpu.max": 5000,
        "thin.min": 0.012,
        "band.ceramic": [
         "ivory",
@@ -2503,7 +2494,6 @@
        "band.textile-cloth": [
         "sienna"
        ],
-       "tpu.max": 5000,
        "thin.min": 0.012,
        "band.ceramic": [
         "ivory",
@@ -2517,7 +2507,6 @@
        "band.textile-cloth": [
         "sienna"
        ],
-       "tpu.max": 5000,
        "thin.min": 0.012,
        "band.ceramic": [
         "ivory",
@@ -2536,7 +2525,6 @@
        "band.textile-cloth": [
         "sienna"
        ],
-       "tpu.max": 5000,
        "thin.min": 0.012,
        "band.ceramic": [
         "ivory",
@@ -2562,7 +2550,6 @@
        "band.textile-cloth": [
         "sienna"
        ],
-       "tpu.max": 5000,
        "thin.min": 0.012,
        "band.ceramic": [
         "ivory",
@@ -2603,7 +2590,6 @@
        "band.textile-cloth": [
         "sienna"
        ],
-       "tpu.max": 5000,
        "thin.min": 0.012,
        "band.ceramic": [
         "ivory",
@@ -2620,7 +2606,6 @@
          "band.textile-cloth": [
           "sienna"
          ],
-         "tpu.max": 5000,
          "thin.min": 0.012,
          "band.ceramic": [
           "ivory",
@@ -2646,7 +2631,6 @@
          "band.textile-cloth": [
           "sienna"
          ],
-         "tpu.max": 5000,
          "thin.min": 0.012,
          "band.ceramic": [
           "ivory",
@@ -2660,7 +2644,6 @@
          "band.textile-cloth": [
           "sienna"
          ],
-         "tpu.max": 5000,
          "thin.min": 0.012,
          "band.ceramic": [
           "ivory",
@@ -2686,7 +2669,6 @@
          "band.textile-cloth": [
           "sienna"
          ],
-         "tpu.max": 5000,
          "thin.min": 0.012,
          "band.ceramic": [
           "ivory",
@@ -2717,7 +2699,6 @@
          "band.textile-cloth": [
           "sienna"
          ],
-         "tpu.max": 5000,
          "thin.min": 0.012,
          "band.ceramic": [
           "ivory",
@@ -2743,7 +2724,6 @@
          "band.textile-cloth": [
           "sienna"
          ],
-         "tpu.max": 5000,
          "thin.min": 0.012,
          "band.ceramic": [
           "ivory",
@@ -2757,7 +2737,6 @@
          "band.textile-cloth": [
           "sienna"
          ],
-         "tpu.max": 5000,
          "thin.min": 0.012,
          "band.ceramic": [
           "ivory",
@@ -2771,7 +2750,6 @@
          "band.textile-cloth": [
           "sienna"
          ],
-         "tpu.max": 5000,
          "thin.min": 0.012,
          "band.ceramic": [
           "ivory",
@@ -2785,7 +2763,6 @@
          "band.textile-cloth": [
           "sienna"
          ],
-         "tpu.max": 5000,
          "thin.min": 0.012,
          "band.ceramic": [
           "ivory",
@@ -2802,7 +2779,6 @@
           "ivory",
           "ivory-dark"
          ],
-         "tpu.max": 5000,
          "thin.min": 0.012,
          "band.ceramic": [
           "ivory",
@@ -2926,6 +2902,7 @@
      "id": "barrier-rampart",
      "high.min": 0.8,
      "high.max": 3,
+     "tpu.max": 2500,
      "children": [
       {
        "id": "barrier-rampart-tower",
@@ -2997,8 +2974,7 @@
     {
      "id": "buildpart-doorway",
      "high.min": 0.9,
-     "high.max": 1.4,
-     "tpu.max": 10000
+     "high.max": 1.4
     },
     {
      "id": "buildpart-wall",
@@ -3060,6 +3036,7 @@
      "band.ceramic": [
       "sienna"
      ],
+     "tpu.max": 2500,
      "children": [
       {
        "id": "buildpart-roof-unit",
@@ -3077,7 +3054,8 @@
      "id": "buildpart-window",
      "longest.min": 0.35,
      "longest.max": 1.2,
-     "thin.min": 0.012
+     "thin.min": 0.012,
+     "tpu.max": 2500
     },
     {
      "id": "buildpart-stairs",
@@ -3222,7 +3200,6 @@
        "id": "buildpart-fixed-door",
        "high.min": 0.6,
        "high.max": 1.2,
-       "tpu.max": 10000,
        "children": [
         {
          "id": "buildpart-fixed-door-trap",
@@ -3305,6 +3282,7 @@
   },
   {
    "id": "handheldtool",
+   "tpu.max": 10000,
    "children": [
     {
      "id": "handheldtool-craft",
@@ -3315,7 +3293,6 @@
      "mat.metal": [
       "metal-steel"
      ],
-     "tpu.max": 10000,
      "children": [
       {
        "id": "handheldtool-craft-brush",
@@ -3392,7 +3369,6 @@
      "mat.metal": [
       "metal-steel"
      ],
-     "tpu.max": 10000,
      "children": [
       {
        "id": "handheldtool-field-pitchfork",
@@ -4018,7 +3994,7 @@
   },
   {
    "id": "terrain",
-   "tpu.max": 3000,
+   "tpu.max": 2500,
    "longest.min": 0.9,
    "longest.max": 1.4,
    "children": [
@@ -4041,7 +4017,8 @@
       {
        "id": "terrain-rock-boulder",
        "longest.min": 0.5,
-       "longest.max": 1.6
+       "longest.max": 1.6,
+       "tpu.max": 2500
       },
       {
        "id": "terrain-rock-cobble",
@@ -4171,6 +4148,7 @@
   },
   {
    "id": "storage",
+   "tpu.max": 10000,
    "children": [
     {
      "id": "storage-can",
@@ -4178,8 +4156,7 @@
       {
        "id": "storage-can-gas",
        "longest.min": 0.3,
-       "longest.max": 0.4,
-       "tpu.max": 10000
+       "longest.max": 0.4
       },
       {
        "id": "storage-can-trash",
@@ -4188,14 +4165,12 @@
        "thin.min": 0.012,
        "scale": {
         "small": 0.5
-       },
-       "tpu.max": 10000
+       }
       },
       {
        "id": "storage-can-water",
        "longest.min": 0.3,
-       "longest.max": 0.4,
-       "tpu.max": 10000
+       "longest.max": 0.4
       }
      ]
     },
@@ -4203,7 +4178,6 @@
      "id": "storage-box",
      "longest.min": 0.2,
      "longest.max": 0.3,
-     "tpu.max": 10000,
      "children": [
       {
        "id": "storage-box-chest",
@@ -4374,7 +4348,6 @@
        "plastic"
       ]
      ],
-     "tpu.max": 10000,
      "children": [
       {
        "id": "storage-barrel-metal",
@@ -4392,8 +4365,7 @@
      "id": "storage-cylinder",
      "longest.min": 0.2,
      "longest.max": 0.6,
-     "thin.min": 0.005,
-     "tpu.max": 10000
+     "thin.min": 0.005
     },
     {
      "id": "storage-bucket",
@@ -4412,7 +4384,6 @@
        "metal"
       ]
      ],
-     "tpu.max": 10000,
      "children": [
       {
        "id": "storage-bucket-tub",
@@ -4424,8 +4395,7 @@
     {
      "id": "storage-trough",
      "longest.min": 0.6,
-     "longest.max": 1,
-     "tpu.max": 10000
+     "longest.max": 1
     },
     {
      "id": "storage-bag",
@@ -4439,7 +4409,6 @@
      ],
      "longest.min": 0.2,
      "longest.max": 0.3,
-     "tpu.max": 10000,
      "children": [
       {
        "id": "storage-bag-sack",
@@ -4456,8 +4425,7 @@
     {
      "id": "storage-basket",
      "longest.min": 0.25,
-     "longest.max": 0.45,
-     "tpu.max": 10000
+     "longest.max": 0.45
     }
    ]
   },
@@ -4475,15 +4443,13 @@
       "terracotta",
       "sienna"
      ],
-     "thin.min": 0.005,
-     "tpu.max": 10000
+     "thin.min": 0.005
     },
     {
      "id": "kitchenware-bottle",
      "longest.min": 0.2,
      "longest.max": 0.3,
      "thin.min": 0.005,
-     "tpu.max": 10000,
      "has": [
       [
        "glass",
@@ -4752,6 +4718,7 @@
   },
   {
    "id": "vessel",
+   "tpu.max": 10000,
    "children": [
     {
      "id": "vessel-bottle",
@@ -4765,7 +4732,6 @@
        "plastic"
       ]
      ],
-     "tpu.max": 10000,
      "children": [
       {
        "id": "vessel-bottle-vial",
@@ -4811,7 +4777,6 @@
       "sienna"
      ],
      "thin.min": 0.005,
-     "tpu.max": 10000,
      "children": [
       {
        "id": "vessel-pot-vase",
@@ -4857,7 +4822,6 @@
      "id": "vessel-can",
      "longest.min": 0.2,
      "longest.max": 0.3,
-     "tpu.max": 10000,
      "children": [
       {
        "id": "vessel-can-soda",
@@ -4875,7 +4839,6 @@
      "id": "vessel-pack",
      "longest.min": 0.2,
      "longest.max": 0.3,
-     "tpu.max": 10000,
      "children": [
       {
        "id": "vessel-pack-drink",
@@ -4951,7 +4914,6 @@
         "ivory",
         "ivory-dark"
        ],
-       "tpu.max": 10000,
        "children": [
         {
          "id": "writing-written-book-closed",
@@ -4985,7 +4947,6 @@
         "ivory",
         "ivory-dark"
        ],
-       "tpu.max": 10000,
        "children": [
         {
          "id": "writing-written-scroll-rolled",
@@ -5036,7 +4997,6 @@
       "metal-steel",
       "metal-gold"
      ],
-     "tpu.max": 10000,
      "palette.wax": [
       "sienna",
       "terracotta",
