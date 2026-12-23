@@ -26,6 +26,7 @@ For a model of a given kind, every rule on its ancestor kinds also applies.
 | `mat=<id>` | that material tag exactly |
 | `tag:<id>` | models carrying that open tag |
 | `size:<xs\|s\|m\|l\|xl>` | models measured at that size |
+| `model:<kit/name>` | that one model |
 | `<field><op><number>` | a recorded numeric field compared: `nmat>=5`, `tris<100`; ops `= > >= < <=` |
 | `D<nn>` | the models the definition's term matches |
 | `!<term>` | models the term does not match |
@@ -111,7 +112,7 @@ Everything measured off the mesh: extents, counts, pivots, band counts.
 
 One row per rule that asserts on one recorded field of one model, with `F05` terms in `when` and `except`.
 
-- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error. `minWall` under 0.005 is always an error, and under 0.006 a warning on kinds whose `thin.min` is over 0.005, vases left out.
+- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error. `minWall` under 0.005 is an error, except on `taalei-kit/newtons-cradle` (its strings), and under 0.006 a warning on kinds whose `thin.min` is over 0.005, vases left out.
 - **`G34`** — `minWall` is capped on thin-walled drinkware: 0.010 on glasses and cups, 0.013 on stemware, 0.016 on goblets, a warning. A model holding a liquid is exempt, since the drink reads as wall. It cannot see a thin stem under a thick wall.
 - **`G13`** — Bands are capped at `bands.max` on the kind in `lint/kinds.json` (per `F10`, 5 by default). A kind raises it only where several colours define the thing itself.
 - **`G36`** — Only kinds with `seethrough` in `lint/kinds.json` may carry `glass-transparent` (§4.3). Every other kind keeps its glass opaque.
