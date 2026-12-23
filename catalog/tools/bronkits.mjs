@@ -267,4 +267,8 @@ export const BRONKITS = [
   { map: 'Mythical_Creatures_Stuffin3D', naam: 'Mythical Creatures (Stuffin3D)', kit: 'mythical', formaat: 'glb' },
   { map: 'Mint_gg_Keeps', naam: 'Mint.gg Keeps', kit: 'mint', formaat: 'glb' },
   { map: 'Cozy_Music_Kit_grab3d', naam: 'Cozy Music Kit (grab3d)', kit: 'cozy-music', formaat: 'glb' },
+  { map: 'Animated_Animal_Pack', naam: 'Animated Animal Pack', kit: null, formaat: 'glb' },
+  { map: 'EverythingLibrary_Animals_002', naam: 'Everything Library Animals', kit: null, formaat: 'fbx', groepsdiepte: 2, hoekkleuren: true, schaalPerFormaat: { fbx: 0.01 } },
+  { map: 'Low_Poly_WW2_German_Tanks', naam: 'Low Poly WW2 German Tanks', kit: null, formaat: 'fbx', alleMappen: true },
+  { map: 'Melee_Weapons', naam: 'Melee Weapons', kit: null, formaat: 'fbx', splitsPerMesh: true, schaalPerFormaat: { fbx: 0.01 } },
 ];
