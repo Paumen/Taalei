@@ -293709,8 +293709,8 @@
     "id": "quat-shoot/character-enemy",
     "category": "glitch",
     "change": "one clean smg, was 14 torn guns; 8041 > 3339 tris",
-    "doubt": false,
-    "why": null,
+    "doubt": true,
+    "why": "new lint findings",
     "lint": [
      "validator: UNUSED_OBJECT ×2 — This object may be unused."
     ],
@@ -293978,8 +293978,8 @@
     "id": "quat-shoot/character-enemy",
     "category": "tag",
     "change": "+ metal-iron-mid",
-    "doubt": false,
-    "why": null,
+    "doubt": true,
+    "why": "new lint findings",
     "lint": [
      "validator: UNUSED_OBJECT ×2 — This object may be unused."
     ],
@@ -294133,8 +294133,8 @@
     "id": "quat-shoot/character-enemy",
     "category": "placement",
     "change": "fingers closed round the grip, hand was flat and open",
-    "doubt": false,
-    "why": null,
+    "doubt": true,
+    "why": "new lint findings",
     "lint": [
      "validator: UNUSED_OBJECT ×2 — This object may be unused."
     ],
@@ -294144,8 +294144,8 @@
     "id": "quat-shoot/character-enemy",
     "category": "glitch",
     "change": "last loose piece of the old guns removed from the hand",
-    "doubt": false,
-    "why": null,
+    "doubt": true,
+    "why": "new lint findings",
     "lint": [
      "validator: UNUSED_OBJECT ×2 — This object may be unused."
     ],
@@ -294615,7 +294615,25 @@
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": "nok"
+    "verdict": null
+   },
+   {
+    "id": "ken-grave/skeleton",
+    "category": "glitch",
+    "change": "shading evened out, hard edges kept crisp",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "ken-grave/skeleton",
+    "category": "detail",
+    "change": "hidden leg ends removed, slightly fewer triangles",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
    }
   ],
   "notes": [
@@ -297162,12 +297180,30 @@
    },
    {
     "id": "m3-base/rattlesnake-head",
-    "category": "shape",
-    "change": "two short curved fangs rooted in the upper jaw",
-    "doubt": true,
-    "why": "new part, not in source; blunt from the side",
+    "category": "detail",
+    "change": "skin mesh thinned, same shape, 1494 > 1234 tris",
+    "doubt": false,
+    "why": null,
     "lint": [],
     "verdict": "nok"
+   },
+   {
+    "id": "m3-base/rattlesnake-head",
+    "category": "shape",
+    "change": "domed amber eyes, pointed slit, under a slanted brow",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/rattlesnake-head",
+    "category": "shape",
+    "change": "two short curved fangs rooted in the upper jaw",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
    },
    {
     "id": "m3-base/rattlesnake-head",
@@ -297176,7 +297212,7 @@
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": "nok"
+    "verdict": null
    },
    {
     "id": "m3-base/rattlesnake-head",
@@ -297185,16 +297221,16 @@
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": "nok"
+    "verdict": null
    },
    {
     "id": "m3-base/rattlesnake-head",
     "category": "detail",
-    "change": "skin mesh thinned, same shape, 1494 > 1234 tris",
+    "change": "skin mesh thinned, same shape, 1494 > 1290 tris",
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": "nok"
+    "verdict": null
    }
   ],
   "notes": [
@@ -297424,9 +297460,9 @@
    {
     "id": "taalei-kit/dragon-chestnut",
     "category": "colour",
-    "change": "ivory eye with a dark pupil, was skin colour, unseen",
-    "doubt": true,
-    "why": "the other three dragons have plain amber eyes",
+    "change": "amber eyes like the other dragons, were skin colour",
+    "doubt": false,
+    "why": null,
     "lint": [],
     "verdict": null
    },
@@ -297450,7 +297486,7 @@
    }
   ],
   "notes": [
-   "taalei-kit/dragon-chestnut: outside the eyes, shape, normals and weights are identical to the other three dragons"
+   "taalei-kit/dragon-chestnut: shape, normals and weights are identical to the other three dragons"
   ]
  },
  {
@@ -297646,6 +297682,15 @@
     "why": "a retry; the orange clownfish has plain dark eyes",
     "lint": [],
     "verdict": "nok"
+   },
+   {
+    "id": "quat-fish/fish-3",
+    "category": "shape",
+    "change": "small plain dark eyes, like the other clownfish; had none",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
    }
   ],
   "notes": []
@@ -303363,6 +303408,42 @@
     "why": "goes with the iron hangers",
     "lint": [],
     "verdict": "nok"
+   },
+   {
+    "id": "lpa-west/small-sign",
+    "category": "shape",
+    "change": "board hangs on two short iron chains, were bits of wood",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "lpa-west/small-sign",
+    "category": "placement",
+    "change": "beam a touch higher, so the chain links show",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "lpa-west/small-sign",
+    "category": "detail",
+    "change": "hidden faces removed, 336 > 330 tris",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "lpa-west/small-sign",
+    "category": "tag",
+    "change": "iron added, for the chains",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
    }
   ],
   "notes": []
@@ -304114,46 +304195,10 @@
    },
    {
     "id": "m3-base/japanese-stone-lantern-01",
-    "category": "glitch",
-    "change": "clean open light box, windows were ragged and crooked",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
-    "id": "m3-base/japanese-stone-lantern-01",
     "category": "look",
     "change": "small flame inside, seen through every window",
     "doubt": true,
     "why": "adds a flame that was not there",
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
-    "id": "m3-base/japanese-stone-lantern-01",
-    "category": "shape",
-    "change": "round knob sits on the roof, had a jagged gap",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
-    "id": "m3-base/japanese-stone-lantern-01",
-    "category": "glitch",
-    "change": "light triangles on the ledge rim evened, underside closed",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
-    "id": "m3-base/japanese-stone-lantern-02",
-    "category": "glitch",
-    "change": "clean open light box, windows were ragged; underside closed",
-    "doubt": false,
-    "why": null,
     "lint": [],
     "verdict": "nok"
    },
@@ -304168,28 +304213,10 @@
    },
    {
     "id": "rgp-asia/stone-lantern",
-    "category": "shape",
-    "change": "larger open windows, were small slits; outline kept",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
-    "id": "rgp-asia/stone-lantern",
     "category": "look",
     "change": "small flame inside, seen through every window",
     "doubt": true,
     "why": "adds a flame that was not there",
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
-    "id": "rgp-asia/stone-lantern",
-    "category": "glitch",
-    "change": "neck, steps and roof curls redrawn clean, same shape",
-    "doubt": false,
-    "why": null,
     "lint": [],
     "verdict": "nok"
    },
@@ -304204,12 +304231,111 @@
    },
    {
     "id": "m3-base/japanese-stone-lantern-01",
+    "category": "glitch",
+    "change": "clean open light box, windows were ragged and crooked",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-01",
+    "category": "look",
+    "change": "big flame inside, seen from the front and the corner",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-01",
+    "category": "shape",
+    "change": "round knob sits on the roof, had a jagged gap",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-01",
+    "category": "glitch",
+    "change": "light triangles on the ledge rim evened, underside closed",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-02",
+    "category": "glitch",
+    "change": "clean open light box, windows were ragged; underside closed",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-02",
+    "category": "look",
+    "change": "big flame inside, seen from the front and the corner",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "rgp-asia/stone-lantern",
+    "category": "shape",
+    "change": "larger open windows, were small slits; outline kept",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "rgp-asia/stone-lantern",
+    "category": "look",
+    "change": "big flame inside, seen from the front and the corner",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "rgp-asia/stone-lantern",
+    "category": "glitch",
+    "change": "neck, steps and roof curls redrawn clean, same shape",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "wizp-asia/stone-lantern",
+    "category": "look",
+    "change": "big flame on the coals, seen from front and corner",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "wizp-asia/stone-lantern",
+    "category": "detail",
+    "change": "three loose coals under the flame left out",
+    "doubt": true,
+    "why": "not asked for, pays for the bigger flame",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-01",
     "category": "tag",
     "change": "light material added for the flame",
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": "nok"
+    "verdict": null
    },
    {
     "id": "m3-base/japanese-stone-lantern-02",
@@ -304218,7 +304344,7 @@
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": "nok"
+    "verdict": null
    },
    {
     "id": "rgp-asia/stone-lantern",
@@ -304227,7 +304353,7 @@
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": "nok"
+    "verdict": null
    },
    {
     "id": "wizp-asia/stone-lantern",
@@ -304236,7 +304362,7 @@
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": "nok"
+    "verdict": null
    }
   ],
   "notes": [
@@ -304441,16 +304567,16 @@
    {
     "id": "quat-props/cage-small",
     "category": "shape",
-    "change": "one side is now a framed door on two hinges",
-    "doubt": true,
-    "why": "door frame is new, was a plain lattice side",
+    "change": "one side is a framed door on two hinges, no lock",
+    "doubt": false,
+    "why": null,
     "lint": [],
     "verdict": null
    },
    {
     "id": "quat-props/cage-small",
     "category": "glitch",
-    "change": "whole small steel padlock, was a loose half ring",
+    "change": "loose half ring on the front gone",
     "doubt": false,
     "why": null,
     "lint": [],
@@ -304459,16 +304585,7 @@
    {
     "id": "quat-props/cage-small",
     "category": "detail",
-    "change": "same strap lattice, cleaner; 1093 > 610 tris",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": null
-   },
-   {
-    "id": "quat-props/cage-small",
-    "category": "tag",
-    "change": "steel added for the padlock",
+    "change": "same strap lattice, cleaner; 1093 > 500 tris",
     "doubt": false,
     "why": null,
     "lint": [],
