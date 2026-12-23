@@ -293681,7 +293681,7 @@
    {
     "id": "quat-shoot/character-soldier",
     "category": "glitch",
-    "change": "one clean rifle, was 14 torn guns; 8881 > 4243 tris",
+    "change": "one clean rifle, was 14 torn guns; 8881 > 4145 tris",
     "doubt": false,
     "why": null,
     "lint": [],
@@ -293708,10 +293708,12 @@
    {
     "id": "quat-shoot/character-enemy",
     "category": "glitch",
-    "change": "one clean smg, was 14 torn guns; 8041 > 3357 tris",
+    "change": "one clean smg, was 14 torn guns; 8041 > 3339 tris",
     "doubt": false,
     "why": null,
-    "lint": [],
+    "lint": [
+     "validator: UNUSED_OBJECT ×2 — This object may be unused."
+    ],
     "verdict": null
    },
    {
@@ -293720,7 +293722,9 @@
     "change": "head a third bigger, like the other people",
     "doubt": true,
     "why": "changes the kit figure",
-    "lint": [],
+    "lint": [
+     "validator: UNUSED_OBJECT ×2 — This object may be unused."
+    ],
     "verdict": null
    },
    {
@@ -293729,7 +293733,9 @@
     "change": "a fifth smaller overall, as tall as the other people",
     "doubt": true,
     "why": "size was within the limits",
-    "lint": [],
+    "lint": [
+     "validator: UNUSED_OBJECT ×2 — This object may be unused."
+    ],
     "verdict": null
    },
    {
@@ -293742,30 +293748,14 @@
     "verdict": "nok"
    },
    {
-    "id": "quat-shoot/character-hazmat",
-    "category": "shape",
-    "change": "head a third bigger, like the other people",
-    "doubt": true,
-    "why": "changes the kit figure",
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
-    "id": "quat-shoot/character-hazmat",
-    "category": "scale",
-    "change": "a fifth smaller overall, as tall as the other people",
-    "doubt": true,
-    "why": "size was within the limits",
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
     "id": "quat-shoot/character-enemy",
     "category": "look",
     "change": "two dark eyes under the helmet, had none (20 tris)",
     "doubt": true,
     "why": "faceless may have been meant",
-    "lint": [],
+    "lint": [
+     "validator: UNUSED_OBJECT ×2 — This object may be unused."
+    ],
     "verdict": null
    },
    {
@@ -293990,17 +293980,10 @@
     "change": "+ metal-iron-mid",
     "doubt": false,
     "why": null,
-    "lint": [],
+    "lint": [
+     "validator: UNUSED_OBJECT ×2 — This object may be unused."
+    ],
     "verdict": null
-   },
-   {
-    "id": "quat-shoot/character-hazmat",
-    "category": "tag",
-    "change": "+ wood-mid",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "nok"
    },
    {
     "id": "quat-apocalypse/survivor-sam",
@@ -294039,21 +294022,133 @@
     "verdict": "ok"
    },
    {
-    "id": "quat-shoot/character-hazmat",
-    "category": "tag",
-    "change": "dark cloth tag dropped, only the old guns had it",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
     "id": "quat-shoot/character-soldier",
     "category": "tag",
     "change": "dark cloth tag dropped, only the old guns had it",
     "doubt": false,
     "why": null,
     "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-hazmat",
+    "category": "glitch",
+    "change": "one clean shotgun, was 14 torn guns; 8362 > 3529 tris",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-hazmat",
+    "category": "placement",
+    "change": "fingers closed round the grip, hand was flat and open",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-hazmat",
+    "category": "shape",
+    "change": "shotgun has a short wooden grip, no shoulder stock",
+    "doubt": true,
+    "why": "a long stock would go through the arm",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-hazmat",
+    "category": "glitch",
+    "change": "forearm points forward in run, walk, jump; was sideways",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-hazmat",
+    "category": "shape",
+    "change": "head a third bigger, like the other people",
+    "doubt": true,
+    "why": "changes the kit figure",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-hazmat",
+    "category": "scale",
+    "change": "a fifth smaller overall, as tall as the other people",
+    "doubt": true,
+    "why": "size was within the limits",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-hazmat",
+    "category": "tag",
+    "change": "+ wood-mid",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-hazmat",
+    "category": "tag",
+    "change": "dark cloth tag dropped, only the old guns had it",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-soldier",
+    "category": "placement",
+    "change": "fingers closed round the grip, hand was flat and open",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-soldier",
+    "category": "shape",
+    "change": "rifle stock shorter",
+    "doubt": true,
+    "why": "still brushes head and shoulder in some clips",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-soldier",
+    "category": "glitch",
+    "change": "last loose piece of the old guns removed from the hand",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-enemy",
+    "category": "placement",
+    "change": "fingers closed round the grip, hand was flat and open",
+    "doubt": false,
+    "why": null,
+    "lint": [
+     "validator: UNUSED_OBJECT ×2 — This object may be unused."
+    ],
+    "verdict": null
+   },
+   {
+    "id": "quat-shoot/character-enemy",
+    "category": "glitch",
+    "change": "last loose piece of the old guns removed from the hand",
+    "doubt": false,
+    "why": null,
+    "lint": [
+     "validator: UNUSED_OBJECT ×2 — This object may be unused."
+    ],
     "verdict": null
    }
   ],
@@ -294494,6 +294589,33 @@
     "why": "dark sockets were turned down on a staff skull",
     "lint": [],
     "verdict": "nok"
+   },
+   {
+    "id": "ken-grave/skeleton",
+    "category": "shape",
+    "change": "nose, teeth and jaw added, eyes sunk in as sockets",
+    "doubt": true,
+    "why": "the plain face may be part of the kit look",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "ken-grave/skeleton",
+    "category": "shape",
+    "change": "arms and legs with bone ends, same thickness",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "ken-grave/skeleton",
+    "category": "placement",
+    "change": "arms, hips, legs and feet joined, were loose blocks",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
    }
   ],
   "notes": [
@@ -296614,9 +296736,7 @@
     "verdict": null
    }
   ],
-  "notes": [
-   "fs-town straight and corner wood railings (other kind) are still all one brown; lighten their balusters too if the stairs one is kept"
-  ]
+  "notes": []
  },
  {
   "kind": "barrier-roadblock-cone",
@@ -296925,15 +297045,6 @@
    },
    {
     "id": "m3-base/rattlesnake-head",
-    "category": "glitch",
-    "change": "clean mouth edge, no green patches inside",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
-    "id": "m3-base/rattlesnake-head",
     "category": "detail",
     "change": "skin mesh thinned, same shape, 1494 > 1116 tris",
     "doubt": false,
@@ -297039,6 +297150,51 @@
     "why": null,
     "lint": [],
     "verdict": "nok"
+   },
+   {
+    "id": "m3-base/rattlesnake-head",
+    "category": "shape",
+    "change": "small amber slit eyes set under a brow, it had none",
+    "doubt": true,
+    "why": "new part, the source head is blind",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/rattlesnake-head",
+    "category": "shape",
+    "change": "two short curved fangs rooted in the upper jaw",
+    "doubt": true,
+    "why": "new part, not in source; blunt from the side",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/rattlesnake-head",
+    "category": "glitch",
+    "change": "clean mouth edge, no green patches inside",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/rattlesnake-head",
+    "category": "shape",
+    "change": "cut neck end is one flat face with a crisp edge",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/rattlesnake-head",
+    "category": "detail",
+    "change": "skin mesh thinned, same shape, 1494 > 1234 tris",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
    }
   ],
   "notes": [
@@ -297185,13 +297341,103 @@
     "verdict": "nok"
    },
    {
+    "id": "taalei-kit/dragon-hunter",
+    "category": "colour",
+    "change": "amber eyes, were skin colour and invisible",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/dragon-hunter",
+    "category": "shape",
+    "change": "eyes twice as big, same tris",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/dragon-hunter",
+    "category": "glitch",
+    "change": "folded wings no longer turn inside out, grey gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/dragon-sienna",
+    "category": "colour",
+    "change": "amber eyes, were skin colour and invisible",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/dragon-sienna",
+    "category": "shape",
+    "change": "eyes twice as big, same tris",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/dragon-sienna",
+    "category": "glitch",
+    "change": "folded wings no longer turn inside out, grey gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/dragon-umber",
+    "category": "colour",
+    "change": "amber eyes, were skin colour and invisible",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/dragon-umber",
+    "category": "shape",
+    "change": "eyes twice as big, same tris",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/dragon-umber",
+    "category": "glitch",
+    "change": "folded wings no longer turn inside out, grey gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/dragon-chestnut",
+    "category": "colour",
+    "change": "ivory eye with a dark pupil, was skin colour, unseen",
+    "doubt": true,
+    "why": "the other three dragons have plain amber eyes",
+    "lint": [],
+    "verdict": null
+   },
+   {
     "id": "taalei-kit/dragon-chestnut",
     "category": "shape",
     "change": "eyes twice as big, same tris",
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": "nok"
+    "verdict": null
    },
    {
     "id": "taalei-kit/dragon-chestnut",
@@ -297200,96 +297446,11 @@
     "doubt": false,
     "why": null,
     "lint": [],
-    "verdict": "nok"
-   },
-   {
-    "id": "taalei-kit/dragon-hunter",
-    "category": "colour",
-    "change": "amber eyes, were skin colour and invisible",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "ok"
-   },
-   {
-    "id": "taalei-kit/dragon-hunter",
-    "category": "shape",
-    "change": "eyes twice as big, same tris",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "ok"
-   },
-   {
-    "id": "taalei-kit/dragon-hunter",
-    "category": "glitch",
-    "change": "folded wings no longer turn inside out, grey gone",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "ok"
-   },
-   {
-    "id": "taalei-kit/dragon-sienna",
-    "category": "colour",
-    "change": "amber eyes, were skin colour and invisible",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "ok"
-   },
-   {
-    "id": "taalei-kit/dragon-sienna",
-    "category": "shape",
-    "change": "eyes twice as big, same tris",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "ok"
-   },
-   {
-    "id": "taalei-kit/dragon-sienna",
-    "category": "glitch",
-    "change": "folded wings no longer turn inside out, grey gone",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "ok"
-   },
-   {
-    "id": "taalei-kit/dragon-umber",
-    "category": "colour",
-    "change": "amber eyes, were skin colour and invisible",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "ok"
-   },
-   {
-    "id": "taalei-kit/dragon-umber",
-    "category": "shape",
-    "change": "eyes twice as big, same tris",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "ok"
-   },
-   {
-    "id": "taalei-kit/dragon-umber",
-    "category": "glitch",
-    "change": "folded wings no longer turn inside out, grey gone",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "ok"
+    "verdict": null
    }
   ],
   "notes": [
-   "quat-pirate/tentacle left: reads well and evenly; its many suckers (3886 tris) are what makes it a tentacle",
-   "magenta planes on the dragons and tentacle are the render tool drawing back faces in the unposed shape, not the models",
-   "dragons: folded wings no longer turn inside out, so the inner corner now stands up as a small peak",
-   "dragons: a sliver at the wing root and in a few body creases still shows its back in some poses, as before",
-   "dragons: their shared shape data changed, so node tools/anims/share.mjs is needed to store it once again"
+   "taalei-kit/dragon-chestnut: outside the eyes, shape, normals and weights are identical to the other three dragons"
   ]
  },
  {
@@ -297476,15 +297637,18 @@
     "why": "no other reef fish has a ringed eye",
     "lint": [],
     "verdict": "ok"
+   },
+   {
+    "id": "quat-fish/fish-3",
+    "category": "shape",
+    "change": "small flat eyes, dark with a light ring; it had none",
+    "doubt": true,
+    "why": "a retry; the orange clownfish has plain dark eyes",
+    "lint": [],
+    "verdict": null
    }
   ],
-  "notes": [
-   "quat-fish/fish-2: brown fins on a blue fish look a bit muddy; left, yellow would be a new look",
-   "quat-ocean/fish-dory: the blue window in the black patch is a hard rectangle; left, rounding it costs triangles",
-   "quat-fishing/coral-grouper and both lionfish carry about twice the triangles of the rest; left, nothing looks wrong",
-   "quat-fishing/coral-grouper and lionfish-basalt: hairline slit where the side fin meets its base; left, hardly visible",
-   "quat-fish/fish-3: thin open strip under the tail, was there before; left, hardly visible"
-  ]
+  "notes": []
  },
  {
   "kind": "biota-flora-tree-palm",
@@ -300290,6 +300454,24 @@
     "why": null,
     "lint": [],
     "verdict": "ok"
+   },
+   {
+    "id": "3dm-electronics/console",
+    "category": "glitch",
+    "change": "torn edges on the dark strip gone, 428 > 202 tris",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "3dm-electronics/console",
+    "category": "look",
+    "change": "small sunken disc slot in the dark strip",
+    "doubt": true,
+    "why": "the slot was not on the model before",
+    "lint": [],
+    "verdict": null
    }
   ],
   "notes": [
@@ -300615,6 +300797,42 @@
     "why": null,
     "lint": [],
     "verdict": "ok"
+   },
+   {
+    "id": "styloo-school/wall-clock",
+    "category": "shape",
+    "change": "even round numbers, one size, clear of rim and hands",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "styloo-school/wall-clock",
+    "category": "glitch",
+    "change": "hole in the 4 gone, inner rim round instead of bent",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "styloo-school/wall-clock",
+    "category": "shape",
+    "change": "short hour hand, long minute hand, thin red one, new time",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "styloo-school/wall-clock",
+    "category": "detail",
+    "change": "numbers flat on the dial, 1032 > 519 tris",
+    "doubt": true,
+    "why": "numbers were slightly raised",
+    "lint": [],
+    "verdict": null
    }
   ],
   "notes": [
@@ -300892,9 +301110,11 @@
     "id": "styloo-farm/eggplant",
     "category": "glitch",
     "change": "clean green cap, was ragged; 836 > 231 tris",
-    "doubt": false,
-    "why": null,
-    "lint": [],
+    "doubt": true,
+    "why": "new lint findings",
+    "lint": [
+     "zfight: 4 triangles overlap the same colour on the same plane"
+    ],
     "verdict": "nok"
    },
    {
@@ -300910,24 +301130,6 @@
     "id": "mint/purple-eggplant",
     "category": "detail",
     "change": "plain round body, 883 > 352 tris",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
-    "id": "mint/purple-eggplant",
-    "category": "scale",
-    "change": "a quarter bigger, like the other eggplants",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
-    "id": "mint/purple-eggplant",
-    "category": "tag",
-    "change": "leaf material added, like the other eggplants",
     "doubt": false,
     "why": null,
     "lint": [],
@@ -301076,6 +301278,98 @@
     "why": "it is made of potato, but looks like a waffle",
     "lint": [],
     "verdict": "ok"
+   },
+   {
+    "id": "food-pack-2/eggplant",
+    "category": "shape",
+    "change": "eight leaves lie on the skin, stood off like an umbrella",
+    "doubt": true,
+    "why": "leaves no longer spread out as a star",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "food-pack-2/eggplant",
+    "category": "shape",
+    "change": "stem a bit thicker, 429 > 398 tris",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "mint/purple-eggplant",
+    "category": "shape",
+    "change": "same bell cap, thin hooked tips gone, rounded lobes",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "mint/purple-eggplant",
+    "category": "detail",
+    "change": "plainer round body, 883 > 545 tris",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "mint/purple-eggplant",
+    "category": "scale",
+    "change": "a quarter bigger, like the other eggplants",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "mint/purple-eggplant",
+    "category": "tag",
+    "change": "leaf material added, like the other eggplants",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "styloo-farm/eggplant",
+    "category": "glitch",
+    "change": "five clean draped leaves, were torn; 836 > 315 tris",
+    "doubt": true,
+    "why": "leaf tips no longer curl out",
+    "lint": [
+     "zfight: 4 triangles overlap the same colour on the same plane"
+    ],
+    "verdict": null
+   },
+   {
+    "id": "quat-food/eggplant",
+    "category": "glitch",
+    "change": "slit in the cap gone, cap and shape kept",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-food/eggplant",
+    "category": "look",
+    "change": "smooth skin, had flat facets",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-food/broccoli",
+    "category": "shape",
+    "change": "full dome of florets on one branching stem, 285 > 265 tris",
+    "doubt": true,
+    "why": "shape is new, was four balls on two stems",
+    "lint": [],
+    "verdict": null
    }
   ],
   "notes": [
@@ -301545,6 +301839,51 @@
     "why": "follows from the emery board look",
     "lint": [],
     "verdict": "ok"
+   },
+   {
+    "id": "styloo-farm/knife",
+    "category": "glitch",
+    "change": "stray light patches on handle and blade edge gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "styloo-farm/knife",
+    "category": "shape",
+    "change": "centre fold of the blade cleaner and lighter",
+    "doubt": true,
+    "why": "the fold shows a bit more than before",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "styloo-farm/trowel",
+    "category": "glitch",
+    "change": "stripes on the blade and patch on the handle gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "styloo-farm/trowel",
+    "category": "shape",
+    "change": "blade has a bevelled edge and slight centre ridge",
+    "doubt": true,
+    "why": "real brick trowels are flatter",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "styloo-farm/trowel",
+    "category": "shape",
+    "change": "stout handle kept, a little slimmer and smooth",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
    }
   ],
   "notes": [
@@ -302223,12 +302562,91 @@
     "why": null,
     "lint": [],
     "verdict": "ok"
+   },
+   {
+    "id": "fs-temple/rug-sun",
+    "category": "shape",
+    "change": "rounder raised rings, were octagons, 160 > 180 tris",
+    "doubt": true,
+    "why": "more triangles, only for the rounder rings",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "fs-temple/rug-moon",
+    "category": "shape",
+    "change": "rounder raised rings and moon, 160 > 177 tris",
+    "doubt": true,
+    "why": "more triangles, only for the rounder shapes",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "fs-temple/rug-stars",
+    "category": "shape",
+    "change": "rounder raised rings, stars stand clear of each other",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "fs-temple/rug-eclipse",
+    "category": "shape",
+    "change": "rounder raised rings and moon, were octagons",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "fs-temple/rug-side",
+    "category": "shape",
+    "change": "raised stripes run on into the corners, base like the rest",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "fs-temple/rug-corner-inner",
+    "category": "shape",
+    "change": "even round bend in the raised stripes",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "fs-temple/rug-corner-outer",
+    "category": "glitch",
+    "change": "as high as the sides, ragged steps in the edges gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "isa-picnic/picnic-blanket-sienna-folded",
+    "category": "colour",
+    "change": "check of the open blanket, over the folds, 152 > 174 tris",
+    "doubt": true,
+    "why": "few squares fit; extra triangles carry the check",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "isa-picnic/picnic-blanket-sienna-folded",
+    "category": "tag",
+    "change": "light cloth added for the ivory squares",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
    }
   ],
   "notes": [
-   "isa-picnic blankets hunter and taupe are red now: their names no longer fit their colour",
-   "kay-furniture/rug-rectangle-a and rug-oval-a stay plain red: a plain rug is fine beside the patterned ones",
-   "fs-house, isa-bakery, props/carpet-a and kay rug-rectangle-stripes-a fit already, left as they are"
+   "fs-temple: the border red is darker than the red of the sun, moon and stars, as in the original pieces"
   ]
  },
  {
@@ -302918,14 +303336,36 @@
     "why": null,
     "lint": [],
     "verdict": null
+   },
+   {
+    "id": "lpa-west/small-sign",
+    "category": "shape",
+    "change": "board hangs on open iron links, straps round the beam",
+    "doubt": true,
+    "why": "second try, straps are new on this sign",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "lpa-west/small-sign",
+    "category": "detail",
+    "change": "hidden faces removed, 336 > 314 tris",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "lpa-west/small-sign",
+    "category": "tag",
+    "change": "iron added, for the straps and links",
+    "doubt": true,
+    "why": "goes with the iron hangers",
+    "lint": [],
+    "verdict": null
    }
   ],
-  "notes": [
-   "No model went up in triangles; eight went down.",
-   "ipoly signs: some grass tufts stand a little loose from the post, left as they are.",
-   "styloo-farm/sign-board: post and ropes are stout beside the others, still reads well, left.",
-   "pm-store/gateway-board: a notice gate with a drum in front, more than a plain sign, left in this kind."
-  ]
+  "notes": []
  },
  {
   "kind": "infra-publicutility",
@@ -303224,14 +303664,18 @@
     "why": null,
     "lint": [],
     "verdict": "ok"
+   },
+   {
+    "id": "quat-apocalypse/fire-hydrant",
+    "category": "glitch",
+    "change": "small clean six-sided steel nuts, were lumpy and half red",
+    "doubt": true,
+    "why": "second try, round 1 nuts were too big",
+    "lint": [],
+    "verdict": null
    }
   ],
-  "notes": [
-   "ken-roads/electricity-wires and -wires-wide (other kind) still have the old thick cables; thin them to match the poles.",
-   "kay-city/fire-hydrant carries special because it was all red; it now shows steel, so special could go (yours to decide).",
-   "taalei-kit/hand-pump is a bit under the size limit of its kind; it fits the character, so left.",
-   "3dm-scifi/generator is busy but reads as a sci-fi generator; smoother shading did not help, so left."
-  ]
+  "notes": []
  },
  {
   "kind": "kitchenware-drinkware-glass",
@@ -303660,15 +304104,6 @@
     "verdict": "nok"
    },
    {
-    "id": "wizp-asia/stone-lantern",
-    "category": "tag",
-    "change": "light material added for the flame",
-    "doubt": false,
-    "why": null,
-    "lint": [],
-    "verdict": "nok"
-   },
-   {
     "id": "pm-store/lantern-standing",
     "category": "tag",
     "change": "light material added for the flame",
@@ -303676,6 +304111,132 @@
     "why": null,
     "lint": [],
     "verdict": "ok"
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-01",
+    "category": "glitch",
+    "change": "clean open light box, windows were ragged and crooked",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-01",
+    "category": "look",
+    "change": "small flame inside, seen through every window",
+    "doubt": true,
+    "why": "adds a flame that was not there",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-01",
+    "category": "shape",
+    "change": "round knob sits on the roof, had a jagged gap",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-01",
+    "category": "glitch",
+    "change": "light triangles on the ledge rim evened, underside closed",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-02",
+    "category": "glitch",
+    "change": "clean open light box, windows were ragged; underside closed",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-02",
+    "category": "look",
+    "change": "small flame inside, seen through every window",
+    "doubt": true,
+    "why": "adds a flame that was not there",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "rgp-asia/stone-lantern",
+    "category": "shape",
+    "change": "larger open windows, were small slits; outline kept",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "rgp-asia/stone-lantern",
+    "category": "look",
+    "change": "small flame inside, seen through every window",
+    "doubt": true,
+    "why": "adds a flame that was not there",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "rgp-asia/stone-lantern",
+    "category": "glitch",
+    "change": "neck, steps and roof curls redrawn clean, same shape",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "wizp-asia/stone-lantern",
+    "category": "look",
+    "change": "full flame on the coals, was only a dark heap",
+    "doubt": true,
+    "why": "adds a flame that was not there",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-01",
+    "category": "tag",
+    "change": "light material added for the flame",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "m3-base/japanese-stone-lantern-02",
+    "category": "tag",
+    "change": "light material added for the flame",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "rgp-asia/stone-lantern",
+    "category": "tag",
+    "change": "light material added for the flame",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "wizp-asia/stone-lantern",
+    "category": "tag",
+    "change": "light material added for the flame",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
    }
   ],
   "notes": [
@@ -303858,12 +304419,63 @@
     "why": null,
     "lint": [],
     "verdict": "ok"
+   },
+   {
+    "id": "ipoly-torture/cage-square",
+    "category": "shape",
+    "change": "straight, even straps with openings you can see through",
+    "doubt": true,
+    "why": "the crooked, hand-forged look is gone",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "ipoly-torture/cage-square",
+    "category": "colour",
+    "change": "crossing straps a tone apart, same dark iron",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-props/cage-small",
+    "category": "shape",
+    "change": "one side is now a framed door on two hinges",
+    "doubt": true,
+    "why": "door frame is new, was a plain lattice side",
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-props/cage-small",
+    "category": "glitch",
+    "change": "whole small steel padlock, was a loose half ring",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-props/cage-small",
+    "category": "detail",
+    "change": "same strap lattice, cleaner; 1093 > 610 tris",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-props/cage-small",
+    "category": "tag",
+    "change": "steel added for the padlock",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
    }
   ],
-  "notes": [
-   "The three birdcages and the round cage fit the style and were left as they are.",
-   "quat-props/cage-small carries the halloween tag, though nothing on it looks like halloween; left."
-  ]
+  "notes": []
  },
  {
   "kind": "storage-box-dumpster",
