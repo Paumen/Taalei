@@ -78,7 +78,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 - **`R06`** — The only texture is `Textures/colormap.png`.
 - **`R07`** — No transparency: every material is opaque. `glass-transparent` and models with an animation clip (`animation`) are exempt.
 - **`R08`** — No PBR factors: every material is metallic 0, roughness 1. `glass-transparent` is exempt.
-- **`R09`** — One draw call per model. `glass-transparent`, `animation` and `tba` are exempt.
+- **`R09`** — One draw call per model. `glass-transparent`, `glow` (a model with a material named `glow`), `animation` and `tba` are exempt.
 - **`R10`** — Every workfile has exactly one kind, a node of `lint/kinds.json`, and every tagged model has a workfile.
 - **`R11`** — Every material tag is a node of `lint/materials.json`, and no model carries a material together with a subtype of it.
 - **`R12`** — Every kind in `lint/kinds.json` has a workfile tagged with it or a subkind.
@@ -263,6 +263,12 @@ Glass you can see through is tagged `glass-transparent`, whatever the model; opa
 - What was hidden behind opaque glass now shows: liquid is a body of its own with a flat top, and nothing inside is cut open.
 
 `node tools/import/see-through.mjs <glb>` turns the `glass` band of a model see-through; `node lint/glass.mjs` checks all but the last two points.
+
+### 4.4 Glow
+
+The parts of a `special-emissive` model that give light have a material of their own, named `glow` in `lint/variables.json`: they keep their `amber` in the dark. Amber that is paint, not light, stays on the shared material.
+
+`node tools/import/glow.mjs <glb>` sets it on every amber part; `--list` shows the parts, `--parts` picks them.
 
 ---
 

@@ -168,7 +168,7 @@ async function lint(file) {
   const animated = new Set((j.animations || []).flatMap(a => a.channels.map(c => c.target.node)));
   const matNodes = new Map();
   (j.nodes || []).forEach((n, i) => { if ('mesh' in n) for (const p of j.meshes[n.mesh].primitives) if ('material' in p) (matNodes.get(p.material) || matNodes.set(p.material, []).get(p.material)).push(i); });
-  const houseMats = (j.materials || []).filter((m, i) => m.alphaMode !== 'BLEND' && !(matNodes.get(i) || []).every(n => animated.has(n)));
+  const houseMats = (j.materials || []).filter((m, i) => m.alphaMode !== 'BLEND' && m.name !== 'glow' && !(matNodes.get(i) || []).every(n => animated.has(n)));
   if (Math.max(houseMats.length, Math.min(1, (j.materials || []).length)) !== CFG.house.materials) add('warn', 'house', `${(j.materials || []).length} materials (expected ${CFG.house.materials})`);
   for (const im of j.images || []) if (im.uri !== CFG.house.texture) add('warn', 'house', `texture "${im.uri || 'embedded'}" (expected ${CFG.house.texture})`);
   if (meta && !meta.bronmodel) add('info', 'meta', 'no bronmodel in metadata');

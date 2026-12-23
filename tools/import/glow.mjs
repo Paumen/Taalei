@@ -51,18 +51,14 @@ function glowParts(glb, prim) {
   return [...parts.values()];
 }
 
-const addMaterial = (json, base) => {
-  const { doubleSided, pbrMetallicRoughness: pbr } = json.materials[base];
-  json.materials.push({
-    name: GLOW.name,
-    pbrMetallicRoughness: { ...pbr, baseColorFactor: [0, 0, 0, 1] },
-    emissiveFactor: [1, 1, 1],
-    emissiveTexture: { ...pbr.baseColorTexture },
-    doubleSided: Boolean(doubleSided),
-    alphaMode: 'OPAQUE',
-  });
-  return json.materials.length - 1;
-};
+const glowMaterial = ({ doubleSided, pbrMetallicRoughness: pbr }) => ({
+  name: GLOW.name,
+  pbrMetallicRoughness: { ...pbr, baseColorFactor: [0, 0, 0, 1] },
+  emissiveFactor: [1, 1, 1],
+  emissiveTexture: { ...pbr.baseColorTexture },
+  doubleSided: Boolean(doubleSided),
+  alphaMode: 'OPAQUE',
+});
 
 function split(glb, prim, lit) {
   const { json, bin } = glb;
@@ -110,9 +106,15 @@ for (const file of files) {
   const missing = only?.filter((i) => !parts[i]);
   if (missing?.length) throw new Error(`${file}: no part ${missing.join(', ')}`);
   const lit = new Set((only ?? [...parts.keys()]).flatMap((i) => parts[i].tris));
-  const material = addMaterial(json, prim.material);
-  if (lit.size * 3 === json.accessors[prim.indices].count) prim.material = material;
-  else mesh.primitives.push({ ...split(glb, prim, lit), material });
+  const material = glowMaterial(json.materials[prim.material]);
+  const whole = lit.size * 3 === json.accessors[prim.indices].count;
+  if (whole && json.materials.length === 1) json.materials = [material];
+  else {
+    json.materials.push(material);
+    const lamp = whole ? prim : split(glb, prim, lit);
+    lamp.material = json.materials.length - 1;
+    if (!whole) mesh.primitives.push(lamp);
+  }
   writeGlb(file, json, glb.bin, writeFileSync);
   console.log(`${file}: ${lit.size} triangles glow`);
 }
