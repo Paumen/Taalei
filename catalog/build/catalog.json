@@ -6718,8 +6718,8 @@
     "0.4044": 1
    },
    "smooth": {
-    "smooth": 126,
-    "none": 4
+    "smooth": 127,
+    "none": 3
    },
    "members": [
     {
@@ -6743,8 +6743,8 @@
       "0.4044": 1
      },
      "smooth": {
-      "smooth": 104,
-      "none": 4
+      "smooth": 105,
+      "none": 3
      }
     },
     {
@@ -27547,7 +27547,7 @@
    "name": "Clear glass",
    "type": "material",
    "description": "Clear glass drawn opaque: windows, panes, goggles and clear lenses, visors, car windows, glass tables and domes.",
-   "count": 588,
+   "count": 587,
    "parent": "glass"
   },
   {
@@ -27610,7 +27610,7 @@
    "name": "Wood mid",
    "type": "material",
    "description": "Mid wood: barrels, kegs, buckets, crates, chests, furniture.",
-   "count": 1458,
+   "count": 1455,
    "parent": "wood"
   },
   {
@@ -27706,7 +27706,7 @@
    "name": "Cloth light",
    "type": "material",
    "description": "Light cloth: canvas, sails, bedding, bandages, shirts.",
-   "count": 360,
+   "count": 362,
    "parent": "textile-cloth"
   },
   {
@@ -27722,7 +27722,7 @@
    "name": "Cloth dark",
    "type": "material",
    "description": "Dark cloth: banners, upholstery, cushions, rugs, clothing.",
-   "count": 482,
+   "count": 480,
    "parent": "textile-cloth"
   },
   {
@@ -27730,7 +27730,7 @@
    "name": "Rope",
    "type": "material",
    "description": "Rope and cord: bundles, rigging, rope fences and railings, bell pulls, well ropes.",
-   "count": 257,
+   "count": 256,
    "parent": "textile"
   },
   {
@@ -27846,7 +27846,7 @@
    "name": "Emissive",
    "type": "material",
    "description": "Lit and giving light: a burning flame, glowing lantern, lamp or beacon. Unlit holders carry fire or lamp only.",
-   "count": 299
+   "count": 298
   },
   {
    "id": "special-food",
@@ -51071,7 +51071,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 2.08
+   "thickRel": 2.11
   },
   {
    "kit": "avra-weapons",
@@ -162026,7 +162026,7 @@
   {
    "kit": "kay-holiday",
    "name": "plate-cookies",
-   "hash": "19cca519a6",
+   "hash": "fd6f81ac1a",
    "kind": "food-meal",
    "size": "s",
    "wdh": [
@@ -162034,41 +162034,45 @@
     0.285,
     0.192
    ],
-   "tris": 785,
-   "tpu": 2289,
+   "tris": 778,
+   "tpu": 2268,
    "mat": 1,
-   "bands": 4,
+   "bands": 3,
    "calls": 1,
-   "bytes": 29072,
-   "vtx": 951,
+   "bytes": 40892,
+   "vtx": 1250,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.007,
-   "minWall": 0.009,
-   "thick": 0.0942,
-   "avgTri": 0.0004,
-   "anglePct": 43,
+   "minEdge": 0.005,
+   "minWall": 0.0051,
+   "thick": 0.0953,
+   "avgTri": 0.0005,
+   "anglePct": 34,
    "pieces": 24,
-   "vpt": 1.21,
+   "vpt": 1.61,
    "cells": [
     "5,2",
     "1,0",
-    "2,0",
-    "3,2"
+    "2,0"
    ],
    "colors": [
     "#713e14",
     "#9e6d44",
-    "#b5d5e3",
     "#dbd0b5"
    ],
    "tags": [
     "ceramic-light",
-    "glass-clear",
     "kay",
     "plural",
     "special-food",
     "special-liquid"
+   ],
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0051 wants min 0.006"
+    }
    ]
   },
   {
@@ -184361,12 +184365,12 @@
     "textile-cloth-mid",
     "wood-dark"
    ],
-   "thickRel": 0.39,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.39 wants min 0.5"
+     "text": "I01 thickRel 0.4 wants min 0.5"
     }
    ]
   },
@@ -184693,7 +184697,7 @@
     "textile-cloth-mid",
     "wood-dark"
    ],
-   "thickRel": 1.74
+   "thickRel": 1.77
   },
   {
    "kit": "kay-weapons",
@@ -191275,51 +191279,48 @@
   {
    "kit": "ken-castle",
    "name": "siege-tower-demolished",
-   "hash": "a66915fffd",
+   "hash": "b51768a7d7",
    "kind": "weapon-siege",
    "size": "xl",
    "wdh": [
-    1.838,
-    2.158,
+    1.846,
+    2.173,
     2.1
    ],
-   "tris": 1266,
-   "tpu": 152,
+   "tris": 1394,
+   "tpu": 165,
    "mat": 1,
-   "bands": 4,
+   "bands": 3,
    "calls": 1,
-   "bytes": 49792,
-   "vtx": 1692,
+   "bytes": 63168,
+   "vtx": 2218,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
-   "minTube": 0.0249,
+   "minEdge": 0.001,
+   "minTube": 0.0207,
    "minWall": 0.0062,
-   "thick": 0.0577,
-   "avgTri": 0.01505,
-   "anglePct": 81,
-   "pieces": 37,
-   "vpt": 1.34,
+   "thick": 0.0571,
+   "avgTri": 0.01424,
+   "anglePct": 78,
+   "pieces": 28,
+   "vpt": 1.59,
    "cells": [
-    "1,0",
-    "2,0",
     "6,1",
-    "8,0"
+    "2,0",
+    "5,2"
    ],
    "colors": [
     "#3a3e4b",
     "#713e14",
-    "#7a3525",
-    "#9e6d44"
+    "#dbd0b5"
    ],
    "tags": [
     "broken",
     "ken",
     "metal-iron-dark",
     "tba",
-    "textile-cloth-dark",
-    "wood-dark",
-    "wood-mid"
+    "textile-cloth-light",
+    "wood-dark"
    ],
    "variant": "ken-castle/siege-tower",
    "thickRel": 0.71
@@ -191327,53 +191328,50 @@
   {
    "kit": "ken-castle",
    "name": "siege-tower",
-   "hash": "61b0d51982",
+   "hash": "b2f6154037",
    "kind": "weapon-siege",
    "size": "xl",
    "wdh": [
-    1.266,
+    1.21,
     1.966,
-    2.676
+    2.68
    ],
-   "tris": 1476,
-   "tpu": 222,
+   "tris": 1602,
+   "tpu": 251,
    "mat": 1,
-   "bands": 4,
+   "bands": 3,
    "calls": 1,
-   "bytes": 57080,
-   "vtx": 1944,
+   "bytes": 72088,
+   "vtx": 2539,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.025,
    "minWall": 0.0062,
-   "thick": 0.0664,
-   "avgTri": 0.01428,
-   "anglePct": 88,
-   "pieces": 40,
-   "vpt": 1.32,
+   "thick": 0.0659,
+   "avgTri": 0.01366,
+   "anglePct": 83,
+   "pieces": 31,
+   "vpt": 1.58,
    "cells": [
-    "1,0",
     "2,0",
     "6,1",
-    "8,0"
+    "5,2"
    ],
    "colors": [
     "#3a3e4b",
     "#713e14",
-    "#7a3525",
-    "#9e6d44"
+    "#dbd0b5"
    ],
    "tags": [
     "ken",
     "metal-iron-dark",
     "tba",
-    "textile-cloth-dark",
-    "wood-dark",
-    "wood-mid"
+    "textile-cloth-light",
+    "wood-dark"
    ],
    "variant": "ken-castle/siege-tower",
-   "thickRel": 0.82
+   "thickRel": 0.81
   },
   {
    "kit": "ken-castle",
@@ -277165,7 +277163,7 @@
     "textile-cloth-mid",
     "wood-dark"
    ],
-   "thickRel": 1.45
+   "thickRel": 1.47
   },
   {
    "kit": "lpa-tools",
@@ -277607,7 +277605,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.21
   },
   {
    "kit": "lpa-weapons",
@@ -277833,57 +277831,54 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.96
   },
   {
    "kit": "lpa-weapons",
    "name": "battering-ram",
-   "hash": "daa2a685f9",
+   "hash": "3527860f29",
    "kind": "weapon-siege",
    "size": "xl",
    "wdh": [
-    0.898,
-    2.145,
-    1.013
+    0.882,
+    1.93,
+    1.009
    ],
-   "tris": 1994,
-   "tpu": 1022,
+   "tris": 2394,
+   "tpu": 1394,
    "mat": 1,
-   "bands": 4,
+   "bands": 3,
    "calls": 1,
-   "bytes": 81596,
-   "vtx": 2836,
+   "bytes": 129004,
+   "vtx": 4713,
    "grounded": true,
    "centered": true,
    "minEdge": 0.007,
-   "minTube": 0.0128,
-   "minWall": 0.0349,
-   "thick": 0.146,
-   "avgTri": 0.00819,
-   "anglePct": 47,
-   "pieces": 79,
-   "vpt": 1.42,
+   "minTube": 0.0429,
+   "minWall": 0.0365,
+   "thick": 0.1186,
+   "avgTri": 0.00735,
+   "anglePct": 50,
+   "pieces": 93,
+   "vpt": 1.97,
    "cells": [
-    "1,0",
-    "6,1",
     "2,0",
-    "14,2"
+    "1,0",
+    "6,1"
    ],
    "colors": [
     "#3a3e4b",
     "#713e14",
-    "#907a66",
     "#9e6d44"
    ],
    "tags": [
     "lpa",
     "metal-iron-dark",
     "tba",
-    "textile-rope",
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.8
+   "thickRel": 1.47
   },
   {
    "kit": "lpa-weapons",
@@ -278414,48 +278409,45 @@
   {
    "kit": "lpa-weapons",
    "name": "lance",
-   "hash": "aa44573ff7",
+   "hash": "7725c49df8",
    "kind": "weapon-handheldweapon-melee-spear",
    "size": "l",
    "wdh": [
-    0.157,
-    0.165,
+    0.15,
+    0.15,
     0.841
    ],
-   "tris": 204,
-   "tpu": 495,
+   "tris": 165,
+   "tpu": 400,
    "mat": 1,
-   "bands": 3,
+   "bands": 2,
    "calls": 1,
-   "bytes": 8776,
-   "vtx": 252,
+   "bytes": 7384,
+   "vtx": 160,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.008,
-   "minTube": 0.033,
-   "minWall": 0.0173,
-   "thick": 0.2378,
-   "avgTri": 0.00089,
-   "anglePct": 9,
-   "pieces": 6,
-   "vpt": 1.24,
+   "minEdge": 0.003,
+   "minTube": 0.139,
+   "minWall": 0.0064,
+   "thick": 0.2231,
+   "avgTri": 0.00067,
+   "anglePct": 1,
+   "pieces": 1,
+   "vpt": 0.97,
    "cells": [
-    "1,0",
-    "3,0",
-    "15,3"
+    "15,3",
+    "3,0"
    ],
    "colors": [
     "#52301e",
-    "#7a8491",
-    "#9e6d44"
+    "#7a8491"
    ],
    "tags": [
     "leather",
     "lpa",
-    "metal-steel",
-    "wood-mid"
+    "metal-steel"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.93
   },
   {
    "kit": "lpa-weapons",
@@ -278550,37 +278542,37 @@
   {
    "kit": "lpa-weapons",
    "name": "mandolin",
-   "hash": "c3beb3fae2",
+   "hash": "e052a5a945",
    "kind": "device-instrument-musical-string",
    "size": "m",
    "wdh": [
     0.151,
-    0.075,
+    0.078,
     0.452
    ],
-   "tris": 672,
-   "tpu": 1959,
+   "tris": 626,
+   "tpu": 1825,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 25328,
-   "vtx": 821,
+   "bytes": 22792,
+   "vtx": 727,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minTube": 0.0073,
-   "minWall": 0.0061,
-   "thick": 0.1992,
-   "avgTri": 0.00021,
-   "anglePct": 40,
-   "pieces": 26,
-   "vpt": 1.22,
+   "minTube": 0.0075,
+   "minWall": 0.0059,
+   "thick": 0.1959,
+   "avgTri": 0.00024,
+   "anglePct": 49,
+   "pieces": 22,
+   "vpt": 1.16,
    "cells": [
     "2,0",
     "1,0",
     "14,3",
-    "15,3",
-    "5,2"
+    "5,2",
+    "15,3"
    ],
    "colors": [
     "#713e14",
@@ -278596,7 +278588,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.31
   },
   {
    "kit": "lpa-weapons",
@@ -278681,7 +278673,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.04
   },
   {
    "kit": "lpa-weapons",
@@ -279243,31 +279235,31 @@
   {
    "kit": "lpa-weapons",
    "name": "spear",
-   "hash": "21c4256720",
+   "hash": "685cd15bd1",
    "kind": "weapon-handheldweapon-melee-spear",
    "size": "m",
    "wdh": [
     0.042,
-    0.091,
-    0.712
+    0.092,
+    0.704
    ],
-   "tris": 188,
-   "tpu": 539,
+   "tris": 218,
+   "tpu": 632,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 8920,
-   "vtx": 263,
+   "bytes": 9936,
+   "vtx": 298,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minTube": 0.0354,
-   "minWall": 0.0099,
-   "thick": 0.2975,
-   "avgTri": 0.00042,
-   "anglePct": 2,
-   "pieces": 5,
-   "vpt": 1.4,
+   "minTube": 0.0278,
+   "minWall": 0.0122,
+   "thick": 0.292,
+   "avgTri": 0.00037,
+   "anglePct": 4,
+   "pieces": 6,
+   "vpt": 1.37,
    "cells": [
     "15,3",
     "1,0"
@@ -279281,7 +279273,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.22
   },
   {
    "kit": "lpa-weapons",
@@ -286079,31 +286071,31 @@
   {
    "kit": "m3-base",
    "name": "acoustic-guitar",
-   "hash": "e8563c5148",
+   "hash": "9c4e750eb8",
    "kind": "device-instrument-musical-string",
    "size": "m",
    "wdh": [
     0.276,
-    0.096,
+    0.097,
     0.583
    ],
-   "tris": 778,
-   "tpu": 2268,
+   "tris": 770,
+   "tpu": 2245,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 30920,
-   "vtx": 1026,
+   "bytes": 30488,
+   "vtx": 1010,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
-   "minTube": 0.0064,
-   "minWall": 0.0064,
-   "thick": 0.1612,
-   "avgTri": 0.00042,
-   "anglePct": 47,
+   "minTube": 0.0083,
+   "minWall": 0.008,
+   "thick": 0.1601,
+   "avgTri": 0.00047,
+   "anglePct": 53,
    "pieces": 26,
-   "vpt": 1.32,
+   "vpt": 1.31,
    "cells": [
     "1,0",
     "12,3",
@@ -286126,7 +286118,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.07
   },
   {
    "kit": "m3-base",
@@ -299032,30 +299024,30 @@
   {
    "kit": "m3-base",
    "name": "greek-spear-head-01",
-   "hash": "0417d4760c",
+   "hash": "88eceeac36",
    "kind": "weapon-handheldweapon-melee-spear",
    "size": "xs",
    "wdh": [
-    0.05,
+    0.062,
     0.03,
-    0.189
+    0.185
    ],
-   "tris": 244,
-   "tpu": 711,
+   "tris": 276,
+   "tpu": 805,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 9376,
-   "vtx": 265,
+   "bytes": 10792,
+   "vtx": 316,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
-   "minWall": 0.0067,
-   "thick": 0.2015,
-   "avgTri": 0.00008,
-   "anglePct": 7,
+   "minWall": 0.0073,
+   "thick": 0.1601,
+   "avgTri": 0.00009,
+   "anglePct": 5,
    "pieces": 2,
-   "vpt": 1.09,
+   "vpt": 1.14,
    "cells": [
     "5,0"
    ],
@@ -299072,30 +299064,30 @@
   {
    "kit": "m3-base",
    "name": "greek-spear-head-02",
-   "hash": "82bba79835",
+   "hash": "4c035c13d5",
    "kind": "weapon-handheldweapon-melee-spear",
    "size": "xs",
    "wdh": [
-    0.059,
+    0.07,
     0.03,
-    0.189
+    0.185
    ],
-   "tris": 228,
-   "tpu": 665,
+   "tris": 260,
+   "tpu": 758,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 9088,
-   "vtx": 257,
+   "bytes": 10360,
+   "vtx": 302,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0073,
-   "thick": 0.1712,
+   "thick": 0.1437,
    "avgTri": 0.00009,
-   "anglePct": 6,
+   "anglePct": 7,
    "pieces": 2,
-   "vpt": 1.13,
+   "vpt": 1.16,
    "cells": [
     "5,0"
    ],
@@ -299704,7 +299696,7 @@
     "metal-steel",
     "wood-dark"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.11
   },
   {
    "kit": "m3-base",
@@ -340822,31 +340814,31 @@
   {
    "kit": "pm-store",
    "name": "bell",
-   "hash": "5e25acb3e7",
+   "hash": "fb2f635140",
    "kind": "device-instrument-musical-bell",
    "size": "s",
    "wdh": [
-    0.19,
+    0.2,
     0.2,
     0.386
    ],
-   "tris": 188,
-   "tpu": 548,
+   "tris": 142,
+   "tpu": 414,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 6928,
-   "vtx": 178,
+   "bytes": 5344,
+   "vtx": 124,
    "grounded": true,
    "centered": true,
    "minEdge": 0.01,
-   "minTube": 0.0101,
-   "minWall": 0.0101,
-   "thick": 0.1891,
-   "avgTri": 0.00074,
-   "anglePct": 6,
-   "pieces": 4,
-   "vpt": 0.95,
+   "minTube": 0.0109,
+   "minWall": 0.0096,
+   "thick": 0.2804,
+   "avgTri": 0.00133,
+   "anglePct": 31,
+   "pieces": 3,
+   "vpt": 0.87,
    "cells": [
     "6,0",
     "13,3"
@@ -340861,7 +340853,7 @@
     "mounted",
     "pm"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.54
   },
   {
    "kit": "pm-store",
@@ -347667,7 +347659,7 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.42
   },
   {
    "kit": "quat-apocalypse",
@@ -357820,7 +357812,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "lure-a",
-   "hash": "c310e8eb6d",
+   "hash": "743faed613",
    "kind": "resource-material-part-hook",
    "size": "s",
    "wdh": [
@@ -357828,20 +357820,20 @@
     0.207,
     0.071
    ],
-   "tris": 531,
-   "tpu": 1548,
+   "tris": 507,
+   "tpu": 1478,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 18356,
-   "vtx": 564,
+   "bytes": 20652,
+   "vtx": 539,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0067,
-   "thick": 0.1832,
+   "thick": 0.1816,
    "avgTri": 0.00006,
-   "anglePct": 18,
+   "anglePct": 17,
    "pieces": 8,
    "vpt": 1.06,
    "cells": [
@@ -357861,13 +357853,13 @@
     "qua"
    ],
    "variant": "quat-fishing/lure-a",
-   "thickRel": 1.28
+   "thickRel": 1.27
   },
   {
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "lure-b",
-   "hash": "4137f41798",
+   "hash": "449e4972ff",
    "kind": "resource-material-part-hook",
    "size": "s",
    "wdh": [
@@ -357875,20 +357867,20 @@
     0.207,
     0.071
    ],
-   "tris": 531,
-   "tpu": 1548,
+   "tris": 507,
+   "tpu": 1478,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 18368,
-   "vtx": 564,
+   "bytes": 20664,
+   "vtx": 539,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0067,
-   "thick": 0.1832,
+   "thick": 0.1816,
    "avgTri": 0.00006,
-   "anglePct": 18,
+   "anglePct": 17,
    "pieces": 8,
    "vpt": 1.06,
    "cells": [
@@ -357909,13 +357901,13 @@
    ],
    "variant": "quat-fishing/lure-a",
    "recolourOf": "quat-fishing/lure-a",
-   "thickRel": 1.28
+   "thickRel": 1.27
   },
   {
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "lure-c",
-   "hash": "c714f32909",
+   "hash": "41117ad64a",
    "kind": "resource-material-part-hook",
    "size": "s",
    "wdh": [
@@ -357923,31 +357915,29 @@
     0.207,
     0.071
    ],
-   "tris": 523,
-   "tpu": 1525,
+   "tris": 499,
+   "tpu": 1455,
    "mat": 1,
-   "bands": 3,
+   "bands": 2,
    "calls": 1,
-   "bytes": 17816,
-   "vtx": 543,
+   "bytes": 20040,
+   "vtx": 517,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0067,
-   "thick": 0.184,
+   "thick": 0.1822,
    "avgTri": 0.00006,
-   "anglePct": 18,
+   "anglePct": 17,
    "pieces": 8,
    "vpt": 1.04,
    "cells": [
     "1,1",
-    "13,3",
-    "6,0"
+    "13,3"
    ],
    "colors": [
     "#21552a",
-    "#59534e",
-    "#f1a63b"
+    "#59534e"
    ],
    "tags": [
     "metal-iron-mid",
@@ -357956,7 +357946,7 @@
     "qua"
    ],
    "variant": "quat-fishing/lure-a",
-   "thickRel": 1.28
+   "thickRel": 1.27
   },
   {
    "kit": "quat-fishing",
@@ -379850,31 +379840,31 @@
   {
    "kit": "quat-pirate",
    "name": "lute",
-   "hash": "af018639f1",
+   "hash": "087790a794",
    "kind": "device-instrument-musical-string",
    "size": "m",
    "wdh": [
     0.191,
-    0.119,
-    0.512
+    0.121,
+    0.519
    ],
-   "tris": 541,
-   "tpu": 1577,
+   "tris": 570,
+   "tpu": 1662,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 21256,
-   "vtx": 686,
+   "bytes": 21140,
+   "vtx": 674,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minTube": 0.0061,
-   "minWall": 0.0062,
-   "thick": 0.2274,
+   "minEdge": 0.006,
+   "minTube": 0.0067,
+   "minWall": 0.0085,
+   "thick": 0.2265,
    "avgTri": 0.00043,
-   "anglePct": 44,
-   "pieces": 17,
-   "vpt": 1.27,
+   "anglePct": 46,
+   "pieces": 20,
+   "vpt": 1.18,
    "cells": [
     "1,0",
     "2,0",
@@ -379892,7 +379882,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.52
+   "thickRel": 1.51
   },
   {
    "kit": "quat-pirate",
@@ -383680,33 +383670,34 @@
   {
    "kit": "quat-props",
    "name": "mug",
-   "hash": "8d95b42fbc",
+   "hash": "426e580bed",
    "kind": "kitchenware-drinkware-tankard",
    "size": "xs",
    "wdh": [
-    0.159,
-    0.118,
-    0.142
+    0.152,
+    0.116,
+    0.144
    ],
-   "tris": 260,
-   "tpu": 758,
+   "tris": 262,
+   "tpu": 764,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 11240,
-   "vtx": 340,
+   "bytes": 13548,
+   "vtx": 368,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
-   "minWall": 0.0131,
-   "thick": 0.1128,
-   "avgTri": 0.0005,
-   "anglePct": 96,
-   "pieces": 4,
-   "vpt": 1.31,
+   "minEdge": 0.003,
+   "minTube": 0.0338,
+   "minWall": 0.0112,
+   "thick": 0.1067,
+   "avgTri": 0.00053,
+   "anglePct": 68,
+   "pieces": 5,
+   "vpt": 1.4,
    "cells": [
-    "2,0",
-    "15,3"
+    "15,3",
+    "2,0"
    ],
    "colors": [
     "#713e14",
@@ -383717,7 +383708,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.21
   },
   {
    "kit": "quat-props",
@@ -386743,30 +386734,30 @@
   {
    "kit": "quat-rpg",
    "name": "hammer-double",
-   "hash": "f4f4f8c9c5",
+   "hash": "7eb63cda99",
    "kind": "weapon-handheldweapon-melee-warhammer",
    "size": "m",
    "wdh": [
     0.412,
-    0.137,
+    0.149,
     0.539
    ],
-   "tris": 1128,
-   "tpu": 3289,
+   "tris": 1204,
+   "tpu": 3510,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 41612,
-   "vtx": 1390,
+   "bytes": 44756,
+   "vtx": 1502,
    "grounded": true,
    "centered": true,
    "minEdge": 0.005,
-   "minWall": 0.0088,
-   "thick": 0.0978,
-   "avgTri": 0.00031,
-   "anglePct": 48,
-   "pieces": 12,
-   "vpt": 1.23,
+   "minWall": 0.0238,
+   "thick": 0.0996,
+   "avgTri": 0.00032,
+   "anglePct": 51,
+   "pieces": 14,
+   "vpt": 1.25,
    "cells": [
     "15,3",
     "1,0",
@@ -386786,7 +386777,7 @@
     "textile-cloth-mid",
     "wood-mid"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.64
   },
   {
    "kit": "quat-rpg",
@@ -414827,7 +414818,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.52
+   "thickRel": 0.53
   },
   {
    "kit": "rgp-asia",
@@ -465360,7 +465351,7 @@
     "wood-dark"
    ],
    "variant": "taalei-kit/trident",
-   "thickRel": 0.65
+   "thickRel": 0.66
   },
   {
    "kit": "taalei-kit",
@@ -465456,7 +465447,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/trident",
-   "thickRel": 0.58
+   "thickRel": 0.59
   },
   {
    "kit": "taalei-kit",
@@ -475062,52 +475053,49 @@
    "kit": "wizp-asia",
    "collection": "wizp-eastern",
    "name": "forge",
-   "hash": "bdd4ca56cb",
+   "hash": "ec3ba4f5c2",
    "kind": "device-workmachine-forge",
    "size": "m",
    "wdh": [
-    0.466,
-    0.415,
+    0.465,
+    0.434,
     0.357
    ],
-   "tris": 364,
-   "tpu": 1061,
-   "mat": 2,
-   "bands": 4,
-   "calls": 2,
-   "bytes": 25980,
-   "vtx": 886,
+   "tris": 329,
+   "tpu": 959,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 25576,
+   "vtx": 837,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.012,
+   "minEdge": 0.004,
    "minTube": 0.0265,
-   "minWall": 0.0234,
-   "thick": 0.161,
-   "avgTri": 0.00185,
-   "anglePct": 22,
-   "pieces": 19,
-   "vpt": 2.43,
+   "minWall": 0.0255,
+   "thick": 0.1521,
+   "avgTri": 0.00172,
+   "anglePct": 30,
+   "pieces": 7,
+   "vpt": 2.54,
    "cells": [
     "14,3",
     "15,3",
-    "6,1",
-    "6,0"
+    "6,1"
    ],
    "colors": [
     "#3a3e4b",
     "#7a8491",
-    "#88735f",
-    "#f1a63b"
+    "#88735f"
    ],
    "tags": [
     "asia",
     "metal-iron-dark",
     "metal-steel",
-    "special-emissive",
     "stone-masonry-mid",
     "wizp"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.93
   },
   {
    "kit": "wizp-asia",
@@ -478410,7 +478398,7 @@
    "kit": "wizp-asia",
    "collection": "wizp-eastern",
    "name": "tree-garden",
-   "hash": "4faae9ed39",
+   "hash": "5b412e233c",
    "kind": "biota-flora-tree",
    "size": "xl",
    "wdh": [
@@ -478418,23 +478406,23 @@
     1.172,
     1.633
    ],
-   "tris": 1091,
-   "tpu": 460,
+   "tris": 1115,
+   "tpu": 470,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 25000,
-   "vtx": 705,
+   "bytes": 44676,
+   "vtx": 1240,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.01,
+   "minEdge": 0.003,
    "minTube": 0.1605,
-   "minWall": 0.1297,
-   "thick": 0.1811,
-   "avgTri": 0.00601,
-   "anglePct": 24,
+   "minWall": 0.0924,
+   "thick": 0.178,
+   "avgTri": 0.00645,
+   "anglePct": 10,
    "pieces": 7,
-   "vpt": 0.65,
+   "vpt": 1.11,
    "cells": [
     "1,1",
     "3,0"
@@ -478449,7 +478437,7 @@
     "leaf-dark",
     "wizp"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.95
   },
   {
    "kit": "wizp-asia",
