@@ -70,7 +70,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 
 **Golden rules** — the hardest rules, checked on every PR by `node lint/golden.mjs` straight from the workfiles. A broken rule fails the PR check. Values in `golden` in `lint/variables.json`.
 
-- **`R01`** — No catalogue model's longest side is under 0.05. A smaller model is scaled up to 0.05 or rejected for `size`. A thing under 1.6 cm in real life, smaller than a die (`taalei-kit/dice`), is rejected.
+- **`R01`** — No catalogue model's longest side is under 0.05. A smaller model is scaled up to 0.05 or rejected for `size`. A thing under 1.6 cm in real life, smaller than a die (`taalei-kit/dice`), is rejected. `kind:shared` is exempt.
 - **`R02`** — Every vertex normal is unit length, as the glTF validator reads it.
 - **`R03`** — No triangle with corners in different colormap cells.
 - **`R04`** — No scale on a root node: the size belongs in the geometry.
@@ -112,7 +112,7 @@ Everything measured off the mesh: extents, counts, pivots, band counts.
 
 One row per rule that asserts on one recorded field of one model, with `F05` terms in `when` and `except`.
 
-- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error. `minWall` under 0.005 is an error, except on `taalei-kit/newtons-cradle` (its strings), and under 0.006 a warning on kinds whose `thin.min` is over 0.005, vases left out.
+- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, except on `sq-pool/changing-stall` (its fitted steel handle). `minWall` under 0.005 is an error, except on `taalei-kit/newtons-cradle` (its strings), and under 0.006 a warning on kinds whose `thin.min` is over 0.005, vases left out.
 - **`G34`** — `minWall` is capped on thin-walled drinkware: 0.010 on glasses and cups, 0.013 on stemware, 0.016 on goblets, a warning. A model holding a liquid is exempt, since the drink reads as wall. It cannot see a thin stem under a thick wall.
 - **`G13`** — Bands are capped at `bands.max` on the kind in `lint/kinds.json` (per `F10`, 5 by default). A kind raises it only where several colours define the thing itself.
 - **`G36`** — Only kinds with `seethrough` in `lint/kinds.json` may carry `glass-transparent` (§4.3). Every other kind keeps its glass opaque.

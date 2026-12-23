@@ -17,10 +17,10 @@ const pieces = new Map();
 const piece = (name) => {
   if (!pieces.has(name)) {
     const { glb, prims } = load(`${ROOT}kits/workfiles/taalei-kit/${name}.glb`);
-    const p = prims[0], idx = [];
+    const p = prims[0], idx = [], { back } = glb.json.asset.extras.hardware;
     for (let t = 0; t < p.idx.length; t += 3) {
       const [a, b, c] = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]), n = cross(sub(b, a), sub(c, a)), l = Math.hypot(...n);
-      if (l < 1e-10 || (Math.max(a[2], b[2], c[2]) < 0.0005 && n[2] < -0.9 * l)) continue;
+      if (l < 1e-10 || (!back && Math.max(a[2], b[2], c[2]) < 0.0005 && n[2] < -0.9 * l)) continue;
       idx.push(p.idx[t], p.idx[t + 1], p.idx[t + 2]);
     }
     const keep = [...new Set(idx)], at = new Map(keep.map((v, i) => [v, i]));
@@ -39,7 +39,8 @@ function shape(p, slot) {
   return { pos, idx, uv: p.uv, nrm: shade({ pos, idx }).nrm };
 }
 
-export const footprint = (slot) => shape(piece(slot.piece), slot).pos;
+export const placed = (slot) => shape(piece(slot.piece), slot);
+export const footprint = (slot) => placed(slot).pos;
 
 function invert(w) {
   const r = [[w[0], w[4], w[8]], [w[1], w[5], w[9]], [w[2], w[6], w[10]]];
@@ -183,7 +184,7 @@ export function fit(id, slots) {
       }
       if (best !== null) lift.push(best);
     }
-    if (lift.length) slot.at[ax] = +(slot.at[ax] + dir * Math.max(...lift)).toFixed(4);
+    if (lift.length && !slot.sunk) slot.at[ax] = +(slot.at[ax] + dir * Math.max(...lift)).toFixed(4);
     const made = shape(raw, slot);
     home.add.push(made);
     slot.box = [[0, 1, 2].map((k) => +Math.min(...made.pos.map((v) => v[k])).toFixed(4)), [0, 1, 2].map((k) => +Math.max(...made.pos.map((v) => v[k])).toFixed(4))];

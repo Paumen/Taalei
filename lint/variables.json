@@ -1,6 +1,6 @@
 {
  "models": "catalog/build/catalog.json",
- "golden": { "workfiles": "kits/workfiles", "minLongest": 0.05, "texture": "Textures/colormap.png", "atlas": { "cols": 16, "rows": 4, "eps": 0.001 }, "maxCalls": 1, "except": { "R07": ["glass-transparent", "animation"], "R08": ["glass-transparent"], "R09": ["glass-transparent", "animation", "tba"] } },
+ "golden": { "workfiles": "kits/workfiles", "minLongest": 0.05, "texture": "Textures/colormap.png", "atlas": { "cols": 16, "rows": 4, "eps": 0.001 }, "maxCalls": 1, "except": { "R01": ["shared"], "R07": ["glass-transparent", "animation"], "R08": ["glass-transparent"], "R09": ["glass-transparent", "animation", "tba"] } },
  "glass": { "tag": "glass-transparent", "band": "glass", "name": "glass", "material": { "baseColor": [0.45, 0.58, 0.65], "alpha": 0.25, "metallic": 0, "roughness": 0.5 } },
  "kinds": "lint/kinds.json",
  "materials": "lint/materials.json",
@@ -44,5 +44,6 @@
   "kinds": ["vessel-pot"],
   "ranges": { "ivory": [0.2, 0.9], "terracotta": [0.3, 0.9], "sienna": [0.3, 0.9] },
   "tolerance": 0.02
- }
+ },
+ "hardware": { "tolerance": 0.0025, "hidden": 0.15, "extra": 0.05, "flush": 0.003 }
 }

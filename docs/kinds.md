@@ -22,6 +22,7 @@ A kind's **description** in `catalog/data/tags.json` is its membership rule: it 
 - Every rule on a kind also holds for the kinds under it; the deepest one is read (style guide `F10`).
 - A parent holds what fits none of its children: it is "other" (`T01`).
 - `set` holds models made of two or more kinds of thing (`T11`).
+- `shared` holds models that other catalogue models reuse (fitted hardware pieces, smoke columns). It goes before `T01`.
 - `sweep` is a holding kind for models still to be sorted. It is not a destination.
 - **`R10`** — Every workfile has exactly one kind, a node of the tree. Checked by `lint/golden.mjs`.
 - **`R12`** — Every kind has a workfile in it or in a kind under it. Checked by `lint/golden.mjs`.
@@ -75,7 +76,7 @@ Things in and on a building split by these tests:
 
 ### Top-level kinds
 
-`set` and `sym` sit at the top level but are not real kinds: the rules below do not hold for them, and they may hold fewer models.
+`set`, `sym` and `shared` sit at the top level but are not real kinds: the rules below do not hold for them, and they may hold fewer models.
 
 | id | rule |
 |---|---|

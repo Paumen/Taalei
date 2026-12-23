@@ -7,7 +7,7 @@ import { colorSwatches, setBands } from './color-edits.js?v=d74eb303da';
 import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=8b3b5cb970';
 import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=f37337ef25';
 import { mountExtractBar, setPageParts } from './extract.js?v=3f3b68d0a7';
-import { kindIcon } from './kind-icons.js?v=5459ac5174';
+import { kindIcon } from './kind-icons.js?v=78cc44010e';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
   number, unit, dimensions, longest, kindParent, kindChain, rootRank, setKindOrder,
