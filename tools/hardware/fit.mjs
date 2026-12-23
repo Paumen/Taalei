@@ -39,7 +39,8 @@ function shape(p, slot) {
   return { pos, idx, uv: p.uv, nrm: shade({ pos, idx }).nrm };
 }
 
-export const footprint = (slot) => shape(piece(slot.piece), slot).pos;
+export const placed = (slot) => shape(piece(slot.piece), slot);
+export const footprint = (slot) => placed(slot).pos;
 
 function invert(w) {
   const r = [[w[0], w[4], w[8]], [w[1], w[5], w[9]], [w[2], w[6], w[10]]];
