@@ -203,7 +203,7 @@ block('measures', rows);
 
 const { golden, sides, backface } = VARS;
 block('all', [
-  `longest side at least ${golden.minLongest} (R01); round loops at most ${sides.max} sides (G01, not ${sides.exemptTags.join(', ')})`,
+  `${golden.except.R01.includes(kind) ? 'no smallest size (exempt from R01)' : `longest side at least ${golden.minLongest} (R01)`}; round loops at most ${sides.max} sides (G01, not ${sides.exemptTags.join(', ')})`,
   `back faces (G28): above ${backface.above.warn * 100}% warning, ${backface.above.error * 100}% error; below ${backface.below.warn * 100}% warning, ${backface.below.error * 100}% error`,
   'golden rules R01–R12: node lint/golden.mjs; by-eye rules: docs/style_brief.md, docs/asset_style_guide.md',
 ]);

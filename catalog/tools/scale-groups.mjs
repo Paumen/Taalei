@@ -39,7 +39,7 @@ const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
     branches: ['kitchenware-plate', 'kitchenware-bowl', 'kitchenware-condiment', 'kitchenware-serving', 'kitchenware-drinkware', 'kitchenware-kettle', 'kitchenware-board', 'kitchenware-block', 'kitchenware-pan', 'kitchenware-cookpot', 'buildpart-fixed-fireplace', 'buildpart-fixed-sink', 'buildpart-fixed-towelroll', 'householdfurnishing-furniture-seating-bench', 'lighting-lantern', 'householdfurnishing', 'buildpart-fixed-counter', 'buildpart-fixed-towelrail', 'lighting-wall', 'lighting-ceiling', 'buildpart-fixed-cabinet', 'buildpart-fixed-toilet', 'buildpart-fixed-bath', 'householdfurnishing-furniture-mirror', 'buildpart-fixed-shower', 'buildpart-fixed-towelrail', 'decor', 'food',
-      'resource', 'sym', 'device-instrument-musical', 'handheldtool-utensil', 'lighting', 'device-instrument'],
+      'resource', 'sym', 'shared', 'device-instrument-musical', 'handheldtool-utensil', 'lighting', 'device-instrument'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['storage', 'kitchenware', 'vessel'] },
   { id: 'vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['vehicle'] },

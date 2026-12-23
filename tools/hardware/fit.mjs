@@ -1,7 +1,10 @@
 #!/usr/bin/env node
 import { readdirSync, writeFileSync } from 'node:fs';
 import { readGlb, writeGlb, readAccessor, cross, sub, norm } from '../../catalog/tools/glb.mjs';
+import { read, VARS } from '../../lint/report.mjs';
 import { load, shells, workfile, ROOT } from './mesh.mjs';
+
+const LIT = read(VARS.materials).bands[VARS.glow.band];
 
 function shade(mesh) {
   const nrm = mesh.pos.map(() => [0, 0, 0]);
@@ -17,10 +20,10 @@ const pieces = new Map();
 const piece = (name) => {
   if (!pieces.has(name)) {
     const { glb, prims } = load(`${ROOT}kits/workfiles/taalei-kit/${name}.glb`);
-    const p = prims[0], idx = [];
+    const p = { ...prims[0], idx: prims.flatMap((q) => q.idx) }, idx = [], { back } = glb.json.asset.extras.hardware;
     for (let t = 0; t < p.idx.length; t += 3) {
       const [a, b, c] = [0, 1, 2].map((j) => p.pos[p.idx[t + j]]), n = cross(sub(b, a), sub(c, a)), l = Math.hypot(...n);
-      if (l < 1e-10 || (Math.max(a[2], b[2], c[2]) < 0.0005 && n[2] < -0.9 * l)) continue;
+      if (l < 1e-10 || (!back && Math.max(a[2], b[2], c[2]) < 0.0005 && n[2] < -0.9 * l)) continue;
       idx.push(p.idx[t], p.idx[t + 1], p.idx[t + 2]);
     }
     const keep = [...new Set(idx)], at = new Map(keep.map((v, i) => [v, i]));
@@ -39,7 +42,14 @@ function shape(p, slot) {
   return { pos, idx, uv: p.uv, nrm: shade({ pos, idx }).nrm };
 }
 
-export const footprint = (slot) => shape(piece(slot.piece), slot).pos;
+export const placed = (slot) => shape(piece(slot.piece), slot);
+export const footprint = (slot) => placed(slot).pos;
+
+function pick({ pos, idx, uv, nrm }, lit) {
+  const ids = idx.filter((_, i) => (uv[idx[i - (i % 3)]].map((x, k) => Math.floor(x * [16, 4][k])).join() === LIT) === lit);
+  const keep = [...new Set(ids)], at = new Map(keep.map((v, i) => [v, i]));
+  return { pos: keep.map((v) => pos[v]), idx: ids.map((v) => at.get(v)), uv: keep.map((v) => uv[v]), nrm: keep.map((v) => nrm[v]) };
+}
 
 function invert(w) {
   const r = [[w[0], w[4], w[8]], [w[1], w[5], w[9]], [w[2], w[6], w[10]]];
@@ -52,15 +62,25 @@ function invert(w) {
 export function fit(id, slots) {
   const { glb, prims } = load(workfile(id)), { json } = glb;
   slots ??= json.asset.extras?.hardware ?? [];
-  const edits = prims.map((p) => ({ p, gone: new Set(), add: [], parts: shells(p) }));
+  const taken = new Set();
+  for (const { prim } of prims) for (const [k, a] of Object.entries(prim.attributes)) {
+    if (taken.has(a)) prim.attributes[k] = json.accessors.push({ ...json.accessors[a] }) - 1;
+    taken.add(prim.attributes[k]);
+  }
+  const edits = prims.map((p) => {
+    const used = new Set(p.idx);
+    return { p, gone: new Set(), add: [], parts: shells(p).filter((o) => o.verts.some((v) => used.has(v))) };
+  });
+  const glow = edits.find(({ p }) => json.materials[p.prim.material]?.name === VARS.glow.name);
   for (const slot of slots) {
-    let home = edits[0];
+    let home = edits.find((e) => e !== glow) ?? glow, lit = false;
     const now = new Set();
     const [lo, hi] = slot.box ?? [[0, 0, 0], [-1, -1, -1]];
     for (const e of edits) for (const o of e.parts) {
       if (![0, 1, 2].every((k) => o.lo[k] >= lo[k] - 0.001 && o.hi[k] <= hi[k] + 0.001)) continue;
       for (const v of o.verts) { e.gone.add(v); now.add(`${edits.indexOf(e)}:${v}`); }
-      home = e;
+      if (e === glow) lit = true;
+      else home = e;
     }
     const O = slot.out, dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
     let F = slot.face ?? Infinity;
@@ -183,9 +203,10 @@ export function fit(id, slots) {
       }
       if (best !== null) lift.push(best);
     }
-    if (lift.length) slot.at[ax] = +(slot.at[ax] + dir * Math.max(...lift)).toFixed(4);
+    if (lift.length && !slot.sunk) slot.at[ax] = +(slot.at[ax] + dir * Math.max(...lift)).toFixed(4);
     const made = shape(raw, slot);
-    home.add.push(made);
+    if (lit && home !== glow) { home.add.push(pick(made, false)); glow.add.push(pick(made, true)); }
+    else home.add.push(made);
     slot.box = [[0, 1, 2].map((k) => +Math.min(...made.pos.map((v) => v[k])).toFixed(4)), [0, 1, 2].map((k) => +Math.max(...made.pos.map((v) => v[k])).toFixed(4))];
   }
   const data = new Map();
