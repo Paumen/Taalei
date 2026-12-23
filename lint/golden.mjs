@@ -26,9 +26,11 @@ for (const tag of TAGS) for (const model of tag.models) {
   if (!tagsOf.has(model)) tagsOf.set(model, []);
   tagsOf.get(model).push(tag);
 }
-const exempt = (ruleId, { glb, tags }) => (except[ruleId] ?? []).some((id) => (id === 'animation'
-  ? Boolean(glb.json.animations?.length)
-  : tags.some((t) => t.id === id)));
+const exempt = (ruleId, { glb, tags }) => (except[ruleId] ?? []).some((id) => {
+  if (id === 'animation') return Boolean(glb.json.animations?.length);
+  if (id === VARS.glow.name) return Boolean(glb.json.materials?.some((m) => m.name === id));
+  return tags.some((t) => t.id === id);
+});
 
 const triangles = (glb) => (glb.json.meshes ?? []).flatMap((m) => m.primitives).filter((p) => (p.mode ?? 4) === 4);
 const indexCount = (glb, p) => glb.json.accessors[p.indices ?? p.attributes.POSITION].count;
