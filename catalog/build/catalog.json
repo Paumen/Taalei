@@ -6421,13 +6421,13 @@
    "name": "taalei-kit",
    "note": "ornament comes from the Scythian Decoration source zip, which has no licence file and no author named; see kits/workfiles/taalei-kit/ornament-LICENSE.txt.",
    "licenseLabel": "CC0",
-   "count": 191,
+   "count": 197,
    "packs": [
     "Scythian Decoration",
     "Taalei"
    ],
    "origins": {
-    "Taalei": 134,
+    "Taalei": 140,
     "League Night: Bowling Alley Props": 1,
     "procedureel": 5,
     "House Edge: Casino Floor Props": 2,
@@ -6459,6 +6459,7 @@
     "0.48": 1,
     "0.43": 1,
     "0.18": 1,
+    "0.303": 24,
     "0.55": 1,
     "0.42": 1,
     "0.2258": 2,
@@ -6470,7 +6471,6 @@
     "1.05": 1,
     "0.2382": 1,
     "1.221": 1,
-    "0.303": 18,
     "1.187": 1,
     "0.4664": 1,
     "0.418": 1,
@@ -6531,7 +6531,7 @@
     "1.595": 1
    },
    "smooth": {
-    "smooth": 181,
+    "smooth": 187,
     "none": 10
    },
    "kitCheck": {
@@ -27011,6 +27011,25 @@
    ]
   },
   {
+   "id": "taalei-kit/cook",
+   "type": "detail-variant",
+   "main": "taalei-kit/cook",
+   "members": [
+    "taalei-kit/cook",
+    "taalei-kit/cook-pastry",
+    "taalei-kit/cook-grill"
+   ]
+  },
+  {
+   "id": "taalei-kit/cook-hat",
+   "type": "detail-variant",
+   "main": "taalei-kit/cook-hat",
+   "members": [
+    "taalei-kit/cook-hat",
+    "taalei-kit/cook-pastry-hat"
+   ]
+  },
+  {
    "id": "aq-pond/pot-clay",
    "type": "color-variant",
    "main": "aq-pond/pot-clay",
@@ -27381,7 +27400,7 @@
    "name": "Steel",
    "type": "material",
    "description": "Steel: blades, armour, tableware, tools, and painted or bare metal no other subtype fits.",
-   "count": 2266,
+   "count": 2267,
    "parent": "metal"
   },
   {
@@ -27588,7 +27607,7 @@
    "name": "Wood mid",
    "type": "material",
    "description": "Mid wood: barrels, kegs, buckets, crates, chests, furniture.",
-   "count": 1413,
+   "count": 1415,
    "parent": "wood"
   },
   {
@@ -27684,7 +27703,7 @@
    "name": "Cloth light",
    "type": "material",
    "description": "Light cloth: canvas, sails, bedding, bandages, shirts.",
-   "count": 337,
+   "count": 343,
    "parent": "textile-cloth"
   },
   {
@@ -27700,7 +27719,7 @@
    "name": "Cloth dark",
    "type": "material",
    "description": "Dark cloth: banners, upholstery, cushions, rugs, clothing.",
-   "count": 464,
+   "count": 469,
    "parent": "textile-cloth"
   },
   {
@@ -27731,7 +27750,7 @@
    "name": "Leather",
    "type": "material",
    "description": "Tanned hide: belts, straps, boots, bracers, quivers, bags, book covers.",
-   "count": 209,
+   "count": 212,
    "parent": "animal"
   },
   {
@@ -27763,7 +27782,7 @@
    "name": "Hair",
    "type": "material",
    "description": "Hair and fur.",
-   "count": 68,
+   "count": 71,
    "parent": "animal"
   },
   {
@@ -27771,7 +27790,7 @@
    "name": "Skin",
    "type": "material",
    "description": "Bare skin of a human figure: face, hands, arms.",
-   "count": 68,
+   "count": 71,
    "parent": "animal"
   },
   {
@@ -27845,7 +27864,7 @@
    "name": "Actor",
    "type": "kind",
    "description": "Characters and what they wear or carry.",
-   "count": 326,
+   "count": 332,
    "color": "#8a6fb0"
   },
   {
@@ -27853,14 +27872,14 @@
    "name": "Figure",
    "type": "kind",
    "description": "playable, npc, skeleton (rigged), animal (rigged)",
-   "count": 128
+   "count": 131
   },
   {
    "id": "actor-figure-human",
    "name": "Human",
    "type": "kind",
    "description": "human",
-   "count": 23
+   "count": 26
   },
   {
    "id": "actor-figure-robot",
@@ -27881,7 +27900,7 @@
    "name": "Worn",
    "type": "kind",
    "description": "Something a character can wear as clothes, put on its head or feet, or carry along, like an umbrella or a cane.",
-   "count": 198
+   "count": 201
   },
   {
    "id": "actor-worn-armor",
@@ -27902,7 +27921,7 @@
    "name": "Apparel",
    "type": "kind",
    "description": "cape, cloak, robe, belt",
-   "count": 136
+   "count": 139
   },
   {
    "id": "actor-worn-apparel-quiver",
@@ -27916,7 +27935,7 @@
    "name": "Headgear",
    "type": "kind",
    "description": "hat, hood, crown, mining helmet",
-   "count": 40
+   "count": 43
   },
   {
    "id": "actor-worn-apparel-glove",
@@ -32419,7 +32438,7 @@
    "name": "Hero",
    "type": "tag",
    "description": "A larger set piece built to stand out: houses, ships, the balloon, the lighthouse, the well, the waterwheel, the compass.",
-   "count": 392
+   "count": 395
   },
   {
    "id": "comp",
@@ -33676,7 +33695,7 @@
    "name": "Small",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2529,
+   "count": 2530,
    "derived": true
   },
   {
@@ -33684,7 +33703,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2727,
+   "count": 2731,
    "derived": true
   },
   {
@@ -33692,7 +33711,7 @@
    "name": "Large",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2236,
+   "count": 2237,
    "derived": true
   },
   {
@@ -33868,7 +33887,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 240,
+   "count": 243,
    "derived": true
   }
  ],
@@ -44002,7 +44021,7 @@
     "leather",
     "pirate"
    ],
-   "thickRel": 1.05,
+   "thickRel": 1.02,
    "mark": [
     "centered"
    ]
@@ -44049,7 +44068,7 @@
     "leather",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.53
+   "thickRel": 1.49
   },
   {
    "kit": "aq-hallow",
@@ -44102,7 +44121,7 @@
      }
     }
    ],
-   "thickRel": 0.98,
+   "thickRel": 0.96,
    "lint": [
     {
      "level": "warning",
@@ -50965,7 +50984,7 @@
     "metal-gold",
     "textile-cloth-dark"
    ],
-   "thickRel": 3.33
+   "thickRel": 3.26
   },
   {
    "kit": "avra-weapons",
@@ -99482,7 +99501,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.76,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "warning",
@@ -123027,7 +123046,7 @@
     "hero",
     "kay"
    ],
-   "thickRel": 1.61,
+   "thickRel": 1.56,
    "lint": [
     {
      "level": "error",
@@ -123231,7 +123250,7 @@
     "Working_B",
     "Working_C"
    ],
-   "thickRel": 1.1,
+   "thickRel": 1.09,
    "lint": [
     {
      "level": "error",
@@ -123517,7 +123536,7 @@
     "kay"
    ],
    "variant": "kay-adventurers/knight-cape",
-   "thickRel": 0.68,
+   "thickRel": 0.67,
    "lint": [
     {
      "level": "error",
@@ -123566,7 +123585,7 @@
     "kay"
    ],
    "variant": "kay-adventurers/knight-helmet",
-   "thickRel": 0.81,
+   "thickRel": 0.79,
    "lint": [
     {
      "level": "error",
@@ -123616,7 +123635,7 @@
     "kay"
    ],
    "variant": "kay-adventurers/knight-helmet",
-   "thickRel": 1.14,
+   "thickRel": 1.11,
    "lint": [
     {
      "level": "error",
@@ -123815,7 +123834,7 @@
     "Working_B",
     "Working_C"
    ],
-   "thickRel": 1.13,
+   "thickRel": 1.12,
    "mark": [
     "centered"
    ]
@@ -123857,7 +123876,7 @@
     "kay"
    ],
    "variant": "kay-adventurers/knight-cape",
-   "thickRel": 0.7,
+   "thickRel": 0.69,
    "lint": [
     {
      "level": "error",
@@ -123909,7 +123928,7 @@
    "tags": [
     "kay"
    ],
-   "thickRel": 0.66,
+   "thickRel": 0.65,
    "lint": [
     {
      "level": "error",
@@ -124110,7 +124129,7 @@
     "Working_B",
     "Working_C"
    ],
-   "thickRel": 1.01
+   "thickRel": 1
   },
   {
    "kit": "kay-adventurers",
@@ -124291,7 +124310,7 @@
     "kay"
    ],
    "variant": "kay-adventurers/knight-cape",
-   "thickRel": 0.67,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "error",
@@ -124496,7 +124515,7 @@
     "Working_B",
     "Working_C"
    ],
-   "thickRel": 1.01,
+   "thickRel": 1,
    "lint": [
     {
      "level": "error",
@@ -124541,7 +124560,7 @@
     "kay"
    ],
    "variant": "kay-adventurers/knight-cape",
-   "thickRel": 0.69,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "error",
@@ -124590,7 +124609,7 @@
     "kay"
    ],
    "variant": "kay-adventurers/knight-cape",
-   "thickRel": 0.67,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "error",
@@ -124640,7 +124659,7 @@
     "kay"
    ],
    "variant": "kay-skeleton-1/hood",
-   "thickRel": 1.32,
+   "thickRel": 1.29,
    "lint": [
     {
      "level": "warning",
@@ -124847,7 +124866,7 @@
     "Working_C"
    ],
    "variant": "kay-adventurers/rogue-hooded",
-   "thickRel": 1.04,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "error",
@@ -125048,7 +125067,7 @@
     "Working_C"
    ],
    "variant": "kay-adventurers/rogue-hooded",
-   "thickRel": 1.04,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "error",
@@ -164685,7 +164704,7 @@
     "hero",
     "kay"
    ],
-   "thickRel": 1.74
+   "thickRel": 1.73
   },
   {
    "kit": "kay-minigame",
@@ -165733,7 +165752,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.38
+   "thickRel": 1.34
   },
   {
    "kit": "kay-mixed",
@@ -165828,7 +165847,7 @@
     "plastic"
    ],
    "variant": "kay-mixed/cat-headphones-a",
-   "thickRel": 0.68
+   "thickRel": 0.67
   },
   {
    "kit": "kay-mixed",
@@ -165875,7 +165894,7 @@
    ],
    "variant": "kay-mixed/cat-headphones-a",
    "recolourOf": "kay-mixed/cat-headphones-a",
-   "thickRel": 0.68
+   "thickRel": 0.67
   },
   {
    "kit": "kay-mixed",
@@ -165924,7 +165943,7 @@
    ],
    "variant": "kay-mixed/cat-headphones-a",
    "recolourOf": "kay-mixed/cat-headphones-a",
-   "thickRel": 0.68
+   "thickRel": 0.67
   },
   {
    "kit": "kay-mixed",
@@ -167598,7 +167617,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.63
+   "thickRel": 1.58
   },
   {
    "kit": "kay-mixed",
@@ -176191,7 +176210,7 @@
    "tags": [
     "kay"
    ],
-   "thickRel": 0.82,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "error",
@@ -176426,7 +176445,7 @@
     "kay"
    ],
    "variant": "kay-skeleton/skeleton-warrior-cloak",
-   "thickRel": 0.95,
+   "thickRel": 0.93,
    "lint": [
     {
      "level": "error",
@@ -176665,7 +176684,7 @@
     "kay"
    ],
    "variant": "kay-adventurers/knight-cape",
-   "thickRel": 0.46,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "error",
@@ -176715,7 +176734,7 @@
     "kay"
    ],
    "variant": "kay-skeleton-1/hood",
-   "thickRel": 1.07,
+   "thickRel": 1.04,
    "lint": [
     {
      "level": "error",
@@ -176949,7 +176968,7 @@
     "kay"
    ],
    "variant": "kay-skeleton/skeleton-warrior-cloak",
-   "thickRel": 1.06,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "error",
@@ -177001,7 +177020,7 @@
    "tags": [
     "kay"
    ],
-   "thickRel": 1.16,
+   "thickRel": 1.13,
    "lint": [
     {
      "level": "error",
@@ -177664,7 +177683,7 @@
     "textile-cloth-dark"
    ],
    "variant": "kay-skeleton-1/hood",
-   "thickRel": 1.03
+   "thickRel": 1
   },
   {
    "kit": "kay-skeleton-1",
@@ -177707,7 +177726,7 @@
     "textile-cloth-dark"
    ],
    "variant": "kay-skeleton-1/hood",
-   "thickRel": 1.05
+   "thickRel": 1.02
   },
   {
    "kit": "kay-skeleton-1",
@@ -270321,7 +270340,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.93,
+   "thickRel": 0.9,
    "lint": [
     {
      "level": "warning",
@@ -270807,7 +270826,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.64
+   "thickRel": 1.59
   },
   {
    "kit": "lpa-construction",
@@ -283559,7 +283578,7 @@
     "lpa"
    ],
    "variant": "lpa-west/hat-a",
-   "thickRel": 1.02
+   "thickRel": 0.99
   },
   {
    "kit": "lpa-west",
@@ -283612,7 +283631,7 @@
      }
     }
    ],
-   "thickRel": 1.07,
+   "thickRel": 1.04,
    "lint": [
     {
      "level": "warning",
@@ -283661,7 +283680,7 @@
     "textile-cloth-dark"
    ],
    "variant": "lpa-west/hat-a",
-   "thickRel": 1.37
+   "thickRel": 1.33
   },
   {
    "kit": "lpa-west",
@@ -289474,7 +289493,7 @@
     "m3",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.55
+   "thickRel": 1.52
   },
   {
    "kit": "m3-base",
@@ -290411,7 +290430,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 1.79
+   "thickRel": 1.77
   },
   {
    "kit": "m3-base",
@@ -317475,7 +317494,7 @@
      }
     }
    ],
-   "thickRel": 1.69,
+   "thickRel": 1.65,
    "lint": [
     {
      "level": "error",
@@ -322143,7 +322162,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 3.07
+   "thickRel": 3.03
   },
   {
    "kit": "m3-base",
@@ -322673,7 +322692,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.81
   },
   {
    "kit": "m3-base",
@@ -329175,7 +329194,7 @@
     "metal-gold",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.75
+   "thickRel": 0.73
   },
   {
    "kit": "mint",
@@ -329704,7 +329723,7 @@
     "metal-gold",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.65,
+   "thickRel": 0.63,
    "lint": [
     {
      "level": "error",
@@ -330597,7 +330616,7 @@
     "textile-cloth-dark",
     "wood-light"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.79
   },
   {
    "kit": "mint",
@@ -331413,7 +331432,7 @@
    "tags": [
     "special-organic"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.85
   },
   {
    "kit": "mint",
@@ -332887,7 +332906,7 @@
     "metal-steel",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.69
   },
   {
    "kit": "mint",
@@ -348144,7 +348163,7 @@
     "Wave",
     "Yes"
    ],
-   "thickRel": 0.62,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "warning",
@@ -348229,7 +348248,7 @@
     "Wave",
     "Yes"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.7
   },
   {
    "kit": "quat-apocalypse",
@@ -354389,7 +354408,7 @@
     "Flying",
     "HitRecieve"
    ],
-   "thickRel": 1.59
+   "thickRel": 1.58
   },
   {
    "kit": "quat-enemies",
@@ -354446,7 +354465,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.87
   },
   {
    "kit": "quat-enemies",
@@ -354550,7 +354569,7 @@
     "Rat_Run",
     "Rat_Walk"
    ],
-   "thickRel": 1.68
+   "thickRel": 1.67
   },
   {
    "kit": "quat-enemies",
@@ -354668,7 +354687,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.71
+   "thickRel": 1.7
   },
   {
    "kit": "quat-enemies",
@@ -370309,7 +370328,7 @@
    "anim": [
     "Alien_Idle"
    ],
-   "thickRel": 1.73,
+   "thickRel": 1.72,
    "lint": [
     {
      "level": "error",
@@ -370363,7 +370382,7 @@
    "anim": [
     "Alien_Idle"
    ],
-   "thickRel": 2.06
+   "thickRel": 2.04
   },
   {
    "kit": "quat-megakit",
@@ -372630,7 +372649,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/alien",
-   "thickRel": 1.12
+   "thickRel": 1.11
   },
   {
    "kit": "quat-monsters",
@@ -372696,7 +372715,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/alien",
-   "thickRel": 0.71
+   "thickRel": 0.7
   },
   {
    "kit": "quat-monsters",
@@ -372756,7 +372775,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/alpaking",
-   "thickRel": 1.07
+   "thickRel": 1.06
   },
   {
    "kit": "quat-monsters",
@@ -372816,7 +372835,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/alpaking",
-   "thickRel": 1.35
+   "thickRel": 1.34
   },
   {
    "kit": "quat-monsters",
@@ -372878,7 +372897,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/armabee",
-   "thickRel": 1.47
+   "thickRel": 1.45
   },
   {
    "kit": "quat-monsters",
@@ -372936,7 +372955,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/armabee",
-   "thickRel": 1.35
+   "thickRel": 1.34
   },
   {
    "kit": "quat-monsters",
@@ -372996,7 +373015,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.48
+   "thickRel": 1.47
   },
   {
    "kit": "quat-monsters",
@@ -373074,7 +373093,7 @@
      }
     }
    ],
-   "thickRel": 0.86,
+   "thickRel": 0.85,
    "lint": [
     {
      "level": "error",
@@ -373149,7 +373168,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "warning",
@@ -373217,7 +373236,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/cactoro",
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "quat-monsters",
@@ -373283,7 +373302,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/cactoro",
-   "thickRel": 0.65,
+   "thickRel": 0.64,
    "lint": [
     {
      "level": "warning",
@@ -373350,7 +373369,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.83
+   "thickRel": 1.81
   },
   {
    "kit": "quat-monsters",
@@ -373411,7 +373430,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.45
+   "thickRel": 1.44
   },
   {
    "kit": "quat-monsters",
@@ -373468,7 +373487,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/demon",
-   "thickRel": 1.18
+   "thickRel": 1.17
   },
   {
    "kit": "quat-monsters",
@@ -373720,7 +373739,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/dragon",
-   "thickRel": 1.12
+   "thickRel": 1.11
   },
   {
    "kit": "quat-monsters",
@@ -373783,7 +373802,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/fish",
-   "thickRel": 1.15
+   "thickRel": 1.14
   },
   {
    "kit": "quat-monsters",
@@ -373914,7 +373933,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.88
   },
   {
    "kit": "quat-monsters",
@@ -374082,7 +374101,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/glub",
-   "thickRel": 0.71
+   "thickRel": 0.7
   },
   {
    "kit": "quat-monsters",
@@ -374140,7 +374159,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/glub",
-   "thickRel": 1.11
+   "thickRel": 1.1
   },
   {
    "kit": "quat-monsters",
@@ -374202,7 +374221,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/goleling",
-   "thickRel": 1.26
+   "thickRel": 1.24
   },
   {
    "kit": "quat-monsters",
@@ -374260,7 +374279,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/goleling",
-   "thickRel": 1.26
+   "thickRel": 1.24
   },
   {
    "kit": "quat-monsters",
@@ -374317,7 +374336,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/green-blob",
-   "thickRel": 1.77
+   "thickRel": 1.75
   },
   {
    "kit": "quat-monsters",
@@ -374374,7 +374393,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/green-blob",
-   "thickRel": 1.46
+   "thickRel": 1.45
   },
   {
    "kit": "quat-monsters",
@@ -374429,7 +374448,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.01
+   "thickRel": 1
   },
   {
    "kit": "quat-monsters",
@@ -374494,7 +374513,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.86
   },
   {
    "kit": "quat-monsters",
@@ -374559,7 +374578,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/mushnub",
-   "thickRel": 1.47,
+   "thickRel": 1.46,
    "lint": [
     {
      "level": "error",
@@ -374630,7 +374649,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/mushnub",
-   "thickRel": 1.49
+   "thickRel": 1.47
   },
   {
    "kit": "quat-monsters",
@@ -374705,7 +374724,7 @@
      }
     }
    ],
-   "thickRel": 0.84,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "error",
@@ -374773,7 +374792,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/ninja",
-   "thickRel": 1.68
+   "thickRel": 1.67
   },
   {
    "kit": "quat-monsters",
@@ -374844,7 +374863,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/ninja",
-   "thickRel": 0.82
+   "thickRel": 0.81
   },
   {
    "kit": "quat-monsters",
@@ -374910,7 +374929,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/orc",
-   "thickRel": 1.44,
+   "thickRel": 1.43,
    "lint": [
     {
      "level": "error",
@@ -374996,7 +375015,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/orc",
-   "thickRel": 0.81,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "error",
@@ -375067,7 +375086,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.76
+   "thickRel": 1.75
   },
   {
    "kit": "quat-monsters",
@@ -375125,7 +375144,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 2.04
+   "thickRel": 2.02
   },
   {
    "kit": "quat-monsters",
@@ -375186,7 +375205,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.25
+   "thickRel": 1.24
   },
   {
    "kit": "quat-monsters",
@@ -375245,7 +375264,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "warning",
@@ -375312,7 +375331,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.48
+   "thickRel": 1.47
   },
   {
    "kit": "quat-monsters",
@@ -375375,7 +375394,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/yeti",
-   "thickRel": 1.75
+   "thickRel": 1.73
   },
   {
    "kit": "quat-monsters",
@@ -375443,7 +375462,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/yeti",
-   "thickRel": 0.92
+   "thickRel": 0.91
   },
   {
    "kit": "quat-nature",
@@ -380676,7 +380695,7 @@
     "Wave",
     "Yes"
    ],
-   "thickRel": 0.66,
+   "thickRel": 0.65,
    "mark": [
     "centered"
    ]
@@ -380751,7 +380770,7 @@
     "Wave",
     "Yes"
    ],
-   "thickRel": 0.71,
+   "thickRel": 0.7,
    "mark": [
     "centered"
    ]
@@ -381268,7 +381287,7 @@
      }
     }
    ],
-   "thickRel": 0.76,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -387140,7 +387159,7 @@
     "textile-cloth-dark"
    ],
    "variant": "quat-rpg/crown",
-   "thickRel": 1.07
+   "thickRel": 1.04
   },
   {
    "kit": "quat-rpg",
@@ -387180,12 +387199,12 @@
     "qua"
    ],
    "variant": "quat-rpg/crown",
-   "thickRel": 0.46,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -395852,7 +395871,7 @@
     "Wave",
     "Yes"
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "warning",
@@ -395931,7 +395950,7 @@
     "Wave",
     "Yes"
    ],
-   "thickRel": 0.77,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "warning",
@@ -398250,7 +398269,7 @@
     "Yes"
    ],
    "variant": "quat-space/alien-large",
-   "thickRel": 2.14
+   "thickRel": 2.12
   },
   {
    "kit": "quat-space",
@@ -398313,7 +398332,7 @@
     "Yes"
    ],
    "variant": "quat-space/alien-large",
-   "thickRel": 0.68
+   "thickRel": 0.67
   },
   {
    "kit": "quat-space",
@@ -398370,7 +398389,7 @@
     "Yes"
    ],
    "variant": "quat-space/alien-large",
-   "thickRel": 2.14
+   "thickRel": 2.12
   },
   {
    "kit": "quat-space",
@@ -398525,7 +398544,7 @@
     "Yes"
    ],
    "variant": "quat-space/astronaut-frog",
-   "thickRel": 0.84,
+   "thickRel": 0.83,
    "lint": [
     {
      "level": "error",
@@ -398609,7 +398628,7 @@
     "Yes"
    ],
    "variant": "quat-space/astronaut-frog",
-   "thickRel": 0.92,
+   "thickRel": 0.91,
    "lint": [
     {
      "level": "error",
@@ -405395,7 +405414,7 @@
     "Yes"
    ],
    "variant": "quat-sushi/rabbit",
-   "thickRel": 0.79
+   "thickRel": 0.78
   },
   {
    "kit": "quat-sushi",
@@ -405478,7 +405497,7 @@
     "Yes"
    ],
    "variant": "quat-sushi/rabbit",
-   "thickRel": 0.72
+   "thickRel": 0.71
   },
   {
    "kit": "quat-sushi",
@@ -405561,7 +405580,7 @@
     "Yes"
    ],
    "variant": "quat-sushi/rabbit",
-   "thickRel": 0.76
+   "thickRel": 0.75
   },
   {
    "kit": "quat-sushi",
@@ -405642,7 +405661,7 @@
     "Yes"
    ],
    "variant": "quat-sushi/rabbit",
-   "thickRel": 0.75
+   "thickRel": 0.74
   },
   {
    "kit": "quat-sushi",
@@ -405725,7 +405744,7 @@
     "Yes"
    ],
    "variant": "quat-sushi/rabbit",
-   "thickRel": 0.72
+   "thickRel": 0.71
   },
   {
    "kit": "quat-sushi",
@@ -414413,7 +414432,7 @@
     "rgp",
     "wood-dark"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.95
   },
   {
    "kit": "rgp-asia",
@@ -457218,6 +457237,706 @@
   },
   {
    "kit": "taalei-kit",
+   "name": "cook-grill-headband",
+   "hash": "557e03aa9b",
+   "kind": "actor-worn-apparel-headgear",
+   "size": "s",
+   "wdh": [
+    0.377,
+    0.316,
+    0.265
+   ],
+   "tris": 872,
+   "tpu": 2542,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 40600,
+   "vtx": 666,
+   "minEdge": 0.003,
+   "minWall": 0.0124,
+   "thick": 0.1474,
+   "avgTri": 0.00035,
+   "anglePct": 3,
+   "pieces": 4,
+   "vpt": 0.76,
+   "cells": [
+    "8,0",
+    "5,2"
+   ],
+   "colors": [
+    "#7a3525",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "textile-cloth-dark",
+    "textile-cloth-light"
+   ],
+   "thickRel": 1.29,
+   "mark": [
+    "grounded",
+    "centered"
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "cook-grill",
+   "hash": "e5334242bb",
+   "kind": "actor-figure-human",
+   "size": "m",
+   "wdh": [
+    0.589,
+    0.334,
+    0.698
+   ],
+   "tris": 6660,
+   "tpu": 19417,
+   "mat": 1,
+   "bands": 6,
+   "calls": 7,
+   "bytes": 1930764,
+   "vtx": 5704,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.002,
+   "minWall": 0.007,
+   "thick": 0.1368,
+   "avgTri": 0.00022,
+   "anglePct": 11,
+   "pieces": 36,
+   "vpt": 0.86,
+   "cells": [
+    "5,2",
+    "0,0",
+    "3,0",
+    "6,1",
+    "15,3",
+    "8,0"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#52301e",
+    "#7a3525",
+    "#7a8491",
+    "#ca9f6e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "animation",
+    "hair",
+    "hero",
+    "leather",
+    "metal-steel",
+    "skin",
+    "textile-cloth-dark",
+    "textile-cloth-light"
+   ],
+   "anim": [
+    "Melee_1H_Attack_Chop",
+    "Melee_1H_Attack_Jump_Chop",
+    "Melee_1H_Attack_Slice_Diagonal",
+    "Melee_1H_Attack_Slice_Horizontal",
+    "Melee_1H_Attack_Stab",
+    "Melee_2H_Attack_Chop",
+    "Melee_2H_Attack_Slice",
+    "Melee_2H_Attack_Spin",
+    "Melee_2H_Attack_Spinning",
+    "Melee_2H_Attack_Stab",
+    "Melee_2H_Idle",
+    "Melee_Block",
+    "Melee_Block_Attack",
+    "Melee_Block_Hit",
+    "Melee_Blocking",
+    "Melee_Dualwield_Attack_Chop",
+    "Melee_Dualwield_Attack_Slice",
+    "Melee_Dualwield_Attack_Stab",
+    "Melee_Unarmed_Attack_Kick",
+    "Melee_Unarmed_Attack_Punch_A",
+    "Melee_Unarmed_Idle",
+    "T-Pose",
+    "Ranged_1H_Aiming",
+    "Ranged_1H_Reload",
+    "Ranged_1H_Shoot",
+    "Ranged_1H_Shooting",
+    "Ranged_2H_Aiming",
+    "Ranged_2H_Reload",
+    "Ranged_2H_Shoot",
+    "Ranged_2H_Shooting",
+    "Ranged_Bow_Aiming_Idle",
+    "Ranged_Bow_Draw",
+    "Ranged_Bow_Draw_Up",
+    "Ranged_Bow_Idle",
+    "Ranged_Bow_Release",
+    "Ranged_Bow_Release_Up",
+    "Ranged_Magic_Raise",
+    "Ranged_Magic_Shoot",
+    "Ranged_Magic_Spellcasting",
+    "Ranged_Magic_Spellcasting_Long",
+    "Ranged_Magic_Summon",
+    "Death_A",
+    "Death_A_Pose",
+    "Death_B",
+    "Death_B_Pose",
+    "Hit_A",
+    "Hit_B",
+    "Idle_A",
+    "Idle_B",
+    "Interact",
+    "PickUp",
+    "Spawn_Air",
+    "Spawn_Ground",
+    "Throw",
+    "Use_Item",
+    "Crawling",
+    "Crouching",
+    "Dodge_Backward",
+    "Dodge_Forward",
+    "Dodge_Left",
+    "Dodge_Right",
+    "Running_HoldingBow",
+    "Running_HoldingRifle",
+    "Running_Strafe_Left",
+    "Running_Strafe_Right",
+    "Sneaking",
+    "Walking_Backwards",
+    "Jump_Full_Long",
+    "Jump_Full_Short",
+    "Jump_Idle",
+    "Jump_Land",
+    "Jump_Start",
+    "Running_A",
+    "Running_B",
+    "Walking_A",
+    "Walking_B",
+    "Walking_C",
+    "Cheering",
+    "Lie_Down",
+    "Lie_Idle",
+    "Lie_StandUp",
+    "Push_Ups",
+    "Sit_Chair_Down",
+    "Sit_Chair_Idle",
+    "Sit_Chair_StandUp",
+    "Sit_Floor_Down",
+    "Sit_Floor_Idle",
+    "Sit_Floor_StandUp",
+    "Sit_Ups",
+    "Waving",
+    "EXPERIMENTAL_Medium_Transform",
+    "Skeletons_Awaken_Floor",
+    "Skeletons_Awaken_Floor_Long",
+    "Skeletons_Awaken_Standing",
+    "Skeletons_Death",
+    "Skeletons_Death_Pose",
+    "Skeletons_Death_Resurrect",
+    "Skeletons_Idle",
+    "Skeletons_Inactive_Floor_Pose",
+    "Skeletons_Inactive_Standing_Pose",
+    "Skeletons_Spawn_Ground",
+    "Skeletons_Taunt",
+    "Skeletons_Taunt_Longer",
+    "Skeletons_Walking",
+    "Chop",
+    "Chopping",
+    "Dig",
+    "Digging",
+    "Fishing_Bite",
+    "Fishing_Cast",
+    "Fishing_Catch",
+    "Fishing_Idle",
+    "Fishing_Reeling",
+    "Fishing_Struggling",
+    "Fishing_Tug",
+    "Hammer",
+    "Hammering",
+    "Holding_A",
+    "Holding_B",
+    "Holding_C",
+    "Lockpick",
+    "Lockpicking",
+    "Pickaxe",
+    "Pickaxing",
+    "Saw",
+    "Sawing",
+    "Work_A",
+    "Work_B",
+    "Work_C",
+    "Working_A",
+    "Working_B",
+    "Working_C"
+   ],
+   "variant": "taalei-kit/cook",
+   "thickRel": 1.05
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "cook-hat",
+   "hash": "62feab5709",
+   "kind": "actor-worn-apparel-headgear",
+   "size": "m",
+   "wdh": [
+    0.44,
+    0.427,
+    0.28
+   ],
+   "tris": 840,
+   "tpu": 2449,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 36148,
+   "vtx": 570,
+   "centered": true,
+   "minEdge": 0.008,
+   "minWall": 0.0194,
+   "thick": 0.1957,
+   "avgTri": 0.00072,
+   "anglePct": 0,
+   "pieces": 2,
+   "vpt": 0.68,
+   "cells": [
+    "5,2"
+   ],
+   "colors": [
+    "#dbd0b5"
+   ],
+   "tags": [
+    "textile-cloth-light"
+   ],
+   "variant": "taalei-kit/cook-hat",
+   "thickRel": 1.72,
+   "mark": [
+    "grounded"
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "cook-pastry-hat",
+   "hash": "b4c9947521",
+   "kind": "actor-worn-apparel-headgear",
+   "size": "m",
+   "wdh": [
+    0.456,
+    0.451,
+    0.196
+   ],
+   "tris": 896,
+   "tpu": 2612,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 41136,
+   "vtx": 675,
+   "centered": true,
+   "minEdge": 0.006,
+   "minWall": 0.0196,
+   "thick": 0.1393,
+   "avgTri": 0.00056,
+   "anglePct": 2,
+   "pieces": 3,
+   "vpt": 0.75,
+   "cells": [
+    "8,0",
+    "5,2"
+   ],
+   "colors": [
+    "#7a3525",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "textile-cloth-dark",
+    "textile-cloth-light"
+   ],
+   "variant": "taalei-kit/cook-hat",
+   "thickRel": 1.22,
+   "mark": [
+    "grounded"
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "cook-pastry",
+   "hash": "89dcbf2ef2",
+   "kind": "actor-figure-human",
+   "size": "m",
+   "wdh": [
+    0.589,
+    0.451,
+    0.735
+   ],
+   "tris": 7804,
+   "tpu": 21669,
+   "mat": 1,
+   "bands": 6,
+   "calls": 7,
+   "bytes": 1980940,
+   "vtx": 6688,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minTube": 0.0254,
+   "minWall": 0.0063,
+   "thick": 0.139,
+   "avgTri": 0.00025,
+   "anglePct": 9,
+   "pieces": 35,
+   "vpt": 0.86,
+   "cells": [
+    "8,0",
+    "5,2",
+    "0,0",
+    "6,1",
+    "1,0",
+    "3,0"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#52301e",
+    "#7a3525",
+    "#9e6d44",
+    "#ca9f6e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "animation",
+    "hair",
+    "hero",
+    "leather",
+    "skin",
+    "textile-cloth-dark",
+    "textile-cloth-light",
+    "wood-mid"
+   ],
+   "anim": [
+    "Melee_1H_Attack_Chop",
+    "Melee_1H_Attack_Jump_Chop",
+    "Melee_1H_Attack_Slice_Diagonal",
+    "Melee_1H_Attack_Slice_Horizontal",
+    "Melee_1H_Attack_Stab",
+    "Melee_2H_Attack_Chop",
+    "Melee_2H_Attack_Slice",
+    "Melee_2H_Attack_Spin",
+    "Melee_2H_Attack_Spinning",
+    "Melee_2H_Attack_Stab",
+    "Melee_2H_Idle",
+    "Melee_Block",
+    "Melee_Block_Attack",
+    "Melee_Block_Hit",
+    "Melee_Blocking",
+    "Melee_Dualwield_Attack_Chop",
+    "Melee_Dualwield_Attack_Slice",
+    "Melee_Dualwield_Attack_Stab",
+    "Melee_Unarmed_Attack_Kick",
+    "Melee_Unarmed_Attack_Punch_A",
+    "Melee_Unarmed_Idle",
+    "T-Pose",
+    "Ranged_1H_Aiming",
+    "Ranged_1H_Reload",
+    "Ranged_1H_Shoot",
+    "Ranged_1H_Shooting",
+    "Ranged_2H_Aiming",
+    "Ranged_2H_Reload",
+    "Ranged_2H_Shoot",
+    "Ranged_2H_Shooting",
+    "Ranged_Bow_Aiming_Idle",
+    "Ranged_Bow_Draw",
+    "Ranged_Bow_Draw_Up",
+    "Ranged_Bow_Idle",
+    "Ranged_Bow_Release",
+    "Ranged_Bow_Release_Up",
+    "Ranged_Magic_Raise",
+    "Ranged_Magic_Shoot",
+    "Ranged_Magic_Spellcasting",
+    "Ranged_Magic_Spellcasting_Long",
+    "Ranged_Magic_Summon",
+    "Death_A",
+    "Death_A_Pose",
+    "Death_B",
+    "Death_B_Pose",
+    "Hit_A",
+    "Hit_B",
+    "Idle_A",
+    "Idle_B",
+    "Interact",
+    "PickUp",
+    "Spawn_Air",
+    "Spawn_Ground",
+    "Throw",
+    "Use_Item",
+    "Crawling",
+    "Crouching",
+    "Dodge_Backward",
+    "Dodge_Forward",
+    "Dodge_Left",
+    "Dodge_Right",
+    "Running_HoldingBow",
+    "Running_HoldingRifle",
+    "Running_Strafe_Left",
+    "Running_Strafe_Right",
+    "Sneaking",
+    "Walking_Backwards",
+    "Jump_Full_Long",
+    "Jump_Full_Short",
+    "Jump_Idle",
+    "Jump_Land",
+    "Jump_Start",
+    "Running_A",
+    "Running_B",
+    "Walking_A",
+    "Walking_B",
+    "Walking_C",
+    "Cheering",
+    "Lie_Down",
+    "Lie_Idle",
+    "Lie_StandUp",
+    "Push_Ups",
+    "Sit_Chair_Down",
+    "Sit_Chair_Idle",
+    "Sit_Chair_StandUp",
+    "Sit_Floor_Down",
+    "Sit_Floor_Idle",
+    "Sit_Floor_StandUp",
+    "Sit_Ups",
+    "Waving",
+    "EXPERIMENTAL_Medium_Transform",
+    "Skeletons_Awaken_Floor",
+    "Skeletons_Awaken_Floor_Long",
+    "Skeletons_Awaken_Standing",
+    "Skeletons_Death",
+    "Skeletons_Death_Pose",
+    "Skeletons_Death_Resurrect",
+    "Skeletons_Idle",
+    "Skeletons_Inactive_Floor_Pose",
+    "Skeletons_Inactive_Standing_Pose",
+    "Skeletons_Spawn_Ground",
+    "Skeletons_Taunt",
+    "Skeletons_Taunt_Longer",
+    "Skeletons_Walking",
+    "Chop",
+    "Chopping",
+    "Dig",
+    "Digging",
+    "Fishing_Bite",
+    "Fishing_Cast",
+    "Fishing_Catch",
+    "Fishing_Idle",
+    "Fishing_Reeling",
+    "Fishing_Struggling",
+    "Fishing_Tug",
+    "Hammer",
+    "Hammering",
+    "Holding_A",
+    "Holding_B",
+    "Holding_C",
+    "Lockpick",
+    "Lockpicking",
+    "Pickaxe",
+    "Pickaxing",
+    "Saw",
+    "Sawing",
+    "Work_A",
+    "Work_B",
+    "Work_C",
+    "Working_A",
+    "Working_B",
+    "Working_C"
+   ],
+   "variant": "taalei-kit/cook",
+   "thickRel": 1.06
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "cook",
+   "hash": "141f50c661",
+   "kind": "actor-figure-human",
+   "size": "l",
+   "wdh": [
+    0.589,
+    0.427,
+    0.824
+   ],
+   "tris": 6928,
+   "tpu": 17159,
+   "mat": 1,
+   "bands": 6,
+   "calls": 7,
+   "bytes": 1932500,
+   "vtx": 5709,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.002,
+   "minTube": 0.0262,
+   "minWall": 0.0072,
+   "thick": 0.1599,
+   "avgTri": 0.00026,
+   "anglePct": 9,
+   "pieces": 35,
+   "vpt": 0.82,
+   "cells": [
+    "6,1",
+    "5,2",
+    "0,0",
+    "1,0",
+    "8,0",
+    "3,0"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#52301e",
+    "#7a3525",
+    "#9e6d44",
+    "#ca9f6e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "animation",
+    "hair",
+    "hero",
+    "leather",
+    "skin",
+    "textile-cloth-dark",
+    "textile-cloth-light",
+    "wood-mid"
+   ],
+   "anim": [
+    "Melee_1H_Attack_Chop",
+    "Melee_1H_Attack_Jump_Chop",
+    "Melee_1H_Attack_Slice_Diagonal",
+    "Melee_1H_Attack_Slice_Horizontal",
+    "Melee_1H_Attack_Stab",
+    "Melee_2H_Attack_Chop",
+    "Melee_2H_Attack_Slice",
+    "Melee_2H_Attack_Spin",
+    "Melee_2H_Attack_Spinning",
+    "Melee_2H_Attack_Stab",
+    "Melee_2H_Idle",
+    "Melee_Block",
+    "Melee_Block_Attack",
+    "Melee_Block_Hit",
+    "Melee_Blocking",
+    "Melee_Dualwield_Attack_Chop",
+    "Melee_Dualwield_Attack_Slice",
+    "Melee_Dualwield_Attack_Stab",
+    "Melee_Unarmed_Attack_Kick",
+    "Melee_Unarmed_Attack_Punch_A",
+    "Melee_Unarmed_Idle",
+    "T-Pose",
+    "Ranged_1H_Aiming",
+    "Ranged_1H_Reload",
+    "Ranged_1H_Shoot",
+    "Ranged_1H_Shooting",
+    "Ranged_2H_Aiming",
+    "Ranged_2H_Reload",
+    "Ranged_2H_Shoot",
+    "Ranged_2H_Shooting",
+    "Ranged_Bow_Aiming_Idle",
+    "Ranged_Bow_Draw",
+    "Ranged_Bow_Draw_Up",
+    "Ranged_Bow_Idle",
+    "Ranged_Bow_Release",
+    "Ranged_Bow_Release_Up",
+    "Ranged_Magic_Raise",
+    "Ranged_Magic_Shoot",
+    "Ranged_Magic_Spellcasting",
+    "Ranged_Magic_Spellcasting_Long",
+    "Ranged_Magic_Summon",
+    "Death_A",
+    "Death_A_Pose",
+    "Death_B",
+    "Death_B_Pose",
+    "Hit_A",
+    "Hit_B",
+    "Idle_A",
+    "Idle_B",
+    "Interact",
+    "PickUp",
+    "Spawn_Air",
+    "Spawn_Ground",
+    "Throw",
+    "Use_Item",
+    "Crawling",
+    "Crouching",
+    "Dodge_Backward",
+    "Dodge_Forward",
+    "Dodge_Left",
+    "Dodge_Right",
+    "Running_HoldingBow",
+    "Running_HoldingRifle",
+    "Running_Strafe_Left",
+    "Running_Strafe_Right",
+    "Sneaking",
+    "Walking_Backwards",
+    "Jump_Full_Long",
+    "Jump_Full_Short",
+    "Jump_Idle",
+    "Jump_Land",
+    "Jump_Start",
+    "Running_A",
+    "Running_B",
+    "Walking_A",
+    "Walking_B",
+    "Walking_C",
+    "Cheering",
+    "Lie_Down",
+    "Lie_Idle",
+    "Lie_StandUp",
+    "Push_Ups",
+    "Sit_Chair_Down",
+    "Sit_Chair_Idle",
+    "Sit_Chair_StandUp",
+    "Sit_Floor_Down",
+    "Sit_Floor_Idle",
+    "Sit_Floor_StandUp",
+    "Sit_Ups",
+    "Waving",
+    "EXPERIMENTAL_Medium_Transform",
+    "Skeletons_Awaken_Floor",
+    "Skeletons_Awaken_Floor_Long",
+    "Skeletons_Awaken_Standing",
+    "Skeletons_Death",
+    "Skeletons_Death_Pose",
+    "Skeletons_Death_Resurrect",
+    "Skeletons_Idle",
+    "Skeletons_Inactive_Floor_Pose",
+    "Skeletons_Inactive_Standing_Pose",
+    "Skeletons_Spawn_Ground",
+    "Skeletons_Taunt",
+    "Skeletons_Taunt_Longer",
+    "Skeletons_Walking",
+    "Chop",
+    "Chopping",
+    "Dig",
+    "Digging",
+    "Fishing_Bite",
+    "Fishing_Cast",
+    "Fishing_Catch",
+    "Fishing_Idle",
+    "Fishing_Reeling",
+    "Fishing_Struggling",
+    "Fishing_Tug",
+    "Hammer",
+    "Hammering",
+    "Holding_A",
+    "Holding_B",
+    "Holding_C",
+    "Lockpick",
+    "Lockpicking",
+    "Pickaxe",
+    "Pickaxing",
+    "Saw",
+    "Sawing",
+    "Work_A",
+    "Work_B",
+    "Work_C",
+    "Working_A",
+    "Working_B",
+    "Working_C"
+   ],
+   "variant": "taalei-kit/cook",
+   "thickRel": 1.22
+  },
+  {
+   "kit": "taalei-kit",
    "name": "copier",
    "hash": "7c35d45599",
    "kind": "device-consumerelectronics-printer",
@@ -457578,7 +458297,7 @@
     "metal-copper",
     "metal-gold"
    ],
-   "thickRel": 1.47,
+   "thickRel": 1.43,
    "lint": [
     {
      "level": "error",
@@ -458587,7 +459306,7 @@
      }
     }
    ],
-   "thickRel": 1.25,
+   "thickRel": 1.21,
    "lint": [
     {
      "level": "error",
@@ -458883,7 +459602,7 @@
     "Working_B",
     "Working_C"
    ],
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "taalei-kit",
@@ -460359,7 +461078,7 @@
    "colors": [
     "#7a3525"
    ],
-   "thickRel": 0.51,
+   "thickRel": 0.5,
    "lint": [
     {
      "level": "error",
@@ -460405,7 +461124,7 @@
    "colors": [
     "#9e6d44"
    ],
-   "thickRel": 0.76,
+   "thickRel": 0.74,
    "lint": [
     {
      "level": "error",
@@ -460450,7 +461169,7 @@
    ],
    "variant": "taalei-kit/ninja-sash",
    "recolourOf": "taalei-kit/ninja-sash",
-   "thickRel": 1.54,
+   "thickRel": 1.51,
    "lint": [
     {
      "level": "error",
@@ -460697,7 +461416,7 @@
     "Working_C"
    ],
    "variant": "taalei-kit/ninja",
-   "thickRel": 0.86
+   "thickRel": 0.85
   },
   {
    "kit": "taalei-kit",
@@ -460731,7 +461450,7 @@
     "#7a3525"
    ],
    "variant": "taalei-kit/ninja-sash",
-   "thickRel": 1.54,
+   "thickRel": 1.51,
    "lint": [
     {
      "level": "error",
@@ -460985,7 +461704,7 @@
     "Working_C"
    ],
    "variant": "taalei-kit/ninja",
-   "thickRel": 1.05,
+   "thickRel": 1.04,
    "mark": [
     "centered"
    ]
@@ -461826,7 +462545,7 @@
     "hero"
    ],
    "variant": "taalei-kit/samurai-helmet",
-   "thickRel": 0.89,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "error",
@@ -462024,7 +462743,7 @@
     "Working_C"
    ],
    "variant": "taalei-kit/samurai",
-   "thickRel": 1.15
+   "thickRel": 1.13
   },
   {
    "kit": "taalei-kit",
@@ -462064,7 +462783,7 @@
     "hero"
    ],
    "variant": "taalei-kit/samurai-helmet",
-   "thickRel": 0.9,
+   "thickRel": 0.87,
    "lint": [
     {
      "level": "error",
@@ -462262,7 +462981,7 @@
     "Working_C"
    ],
    "variant": "taalei-kit/samurai",
-   "thickRel": 1.15
+   "thickRel": 1.14
   },
   {
    "kit": "taalei-kit",
@@ -462656,7 +463375,7 @@
     "#7a3525",
     "#dbd0b5"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.42,
    "lint": [
     {
      "level": "warning",
@@ -462666,7 +463385,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "I01 thickRel 0.42 wants min 0.5"
     },
     {
      "level": "error",
@@ -462723,12 +463442,12 @@
     "hero"
    ],
    "variant": "taalei-kit/tribal-mask",
-   "thickRel": 0.46,
+   "thickRel": 0.44,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
+     "text": "I01 thickRel 0.44 wants min 0.5"
     },
     {
      "level": "error",
@@ -462931,7 +463650,7 @@
     "Working_C"
    ],
    "variant": "taalei-kit/shaman",
-   "thickRel": 1.12
+   "thickRel": 1.11
   },
   {
    "kit": "taalei-kit",
@@ -463126,7 +463845,7 @@
     "Working_C"
    ],
    "variant": "taalei-kit/shaman",
-   "thickRel": 1.04,
+   "thickRel": 1.03,
    "lint": [
     {
      "level": "error",
@@ -465784,7 +466503,7 @@
     "wood-dark"
    ],
    "variant": "taalei-kit/tribal-mask",
-   "thickRel": 0.54
+   "thickRel": 0.52
   },
   {
    "kit": "taalei-kit",
@@ -474249,7 +474968,7 @@
      }
     }
    ],
-   "thickRel": 1.31,
+   "thickRel": 1.27,
    "lint": [
     {
      "level": "warning",
