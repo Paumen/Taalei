@@ -103,7 +103,10 @@
         {
          "id": "actor-worn-apparel-headgear",
          "longest.min": 0.35,
-         "longest.max": 0.6
+         "longest.max": 0.6,
+         "palette.textile-cloth-dark": [
+          "basalt"
+         ]
         },
         {
          "id": "actor-worn-apparel-glove",
@@ -320,7 +323,7 @@
         {
          "id": "resource-material-part-hook",
          "longest.min": 0.15,
-         "longest.max": 0.35,
+         "longest.max": 0.67,
          "thin.min": 0.005,
          "mat.metal": [
           "metal-iron-mid"
@@ -717,7 +720,7 @@
       },
       {
        "id": "decor-monument-fountain",
-       "high.min": 0.4,
+       "high.min": 0.25,
        "high.max": 3,
        "thin.min": 0.026
       },
@@ -1084,7 +1087,13 @@
       {
        "id": "infra-route-fixedladder",
        "longest.min": 0.7,
-       "longest.max": 1.4
+       "longest.max": 1.4,
+       "scale": {
+        "big": {
+         "longest.min": 1.4,
+         "longest.max": 2.4
+        }
+       }
       }
      ]
     }
@@ -1164,7 +1173,10 @@
      ],
      "children": [
       {
-       "id": "building-residential-house"
+       "id": "building-residential-house",
+       "palette.special-liquid": [
+        "glass"
+       ]
       },
       {
        "id": "building-residential-apartment"
@@ -1847,6 +1859,7 @@
       },
       {
        "id": "device-householdappliance-oven",
+       "bands.max": 6,
        "longest.min": 0.5,
        "longest.max": 0.8,
        "thin.min": 0.005,
@@ -1922,6 +1935,7 @@
      "children": [
       {
        "id": "device-consumerelectronics-audio",
+       "bands.max": 6,
        "longest.min": 0.4,
        "longest.max": 0.6,
        "thin.min": 0.007,
@@ -2030,6 +2044,7 @@
      "children": [
       {
        "id": "device-commercialmachine-kiosk",
+       "bands.max": 6,
        "longest.min": 0.6,
        "longest.max": 1,
        "seethrough": true
@@ -2131,7 +2146,7 @@
         {
          "id": "device-instrument-musical-bell",
          "longest.min": 0.2,
-         "longest.max": 0.8,
+         "longest.max": 1.5,
          "has": [
           [
            "metal-copper",
@@ -2295,7 +2310,8 @@
        "mat.metal": [
         "metal-steel",
         "metal-gold",
-        "metal-copper"
+        "metal-copper",
+        "metal-iron-dark"
        ],
        "thin.min": 0.012,
        "tpu.max": 5000
@@ -2706,7 +2722,7 @@
         {
          "id": "householdfurnishing-furniture-storage-rack",
          "longest.min": 0.3,
-         "longest.max": 1,
+         "longest.max": 2.1,
          "band.textile-cloth": [
           "sienna"
          ],
@@ -3317,7 +3333,11 @@
       {
        "id": "handheldtool-craft-saw",
        "longest.min": 0.35,
-       "longest.max": 0.55
+       "longest.max": 0.55,
+       "mat.wood": [
+        "wood-light",
+        "wood-dark"
+       ]
       },
       {
        "id": "handheldtool-craft-wrench",
@@ -3967,6 +3987,7 @@
       },
       {
        "id": "biota-fauna-mammal",
+       "bands.max": 6,
        "longest.min": 0.2,
        "longest.max": 3
       },
@@ -4296,7 +4317,8 @@
       {
        "id": "storage-box-safe",
        "longest.min": 0.3,
-       "longest.max": 0.45
+       "longest.max": 0.45,
+       "thin.min": 0.012
       },
       {
        "id": "storage-box-locker",

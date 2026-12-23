@@ -255,6 +255,7 @@ function shareData(path, json, bin) {
     size += view.byteLength;
     return { ...view, buffer: 0, byteOffset: size - view.byteLength };
   });
+  if (!size) { parts.push(Buffer.alloc(4)); size = 4; }
   const shared = resolve(ANIMS, file);
   const uri = relative(dirname(resolve(path)), shared).split(sep).join('/');
   const byteLength = readFileSync(shared).length;
@@ -266,8 +267,23 @@ export function copyGlb(src, dst, bytes) {
   writeGlb(dst, glb.json, glb.bin, writeFileSync);
 }
 
+function boundTargets(json, bin) {
+  const missing = new Set((json.meshes ?? []).flatMap((m) => m.primitives).flatMap((p) => p.targets ?? [])
+    .map((t) => t.POSITION).filter((i) => i !== undefined && !json.accessors[i].min && !json.accessors[i].sparse));
+  if (!missing.size) return json;
+  const accessors = json.accessors.map((a, i) => {
+    if (!missing.has(i)) return a;
+    const { data } = a.bufferView === undefined ? { data: [0, 0, 0] } : readAccessor({ json, bin }, i);
+    const min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity];
+    data.forEach((v, k) => { min[k % 3] = Math.min(min[k % 3], v); max[k % 3] = Math.max(max[k % 3], v); });
+    return { ...a, min, max };
+  });
+  return { ...json, accessors };
+}
+
 export function writeGlb(path, json, bin, writeFile) {
   ({ json, bin } = quantize(json, bin));
+  json = boundTargets(json, bin);
   const shared = shareData(path, json, bin);
   if (shared) ({ json, bin } = shared);
   const padding = (n) => (4 - (n % 4)) % 4;

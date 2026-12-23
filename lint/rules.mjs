@@ -386,6 +386,7 @@ export function matchTerm(term, model, materialIds, vars) {
     case 'tag': return (model.tags ?? []).includes(value);
     case 'attr': return (model.tags ?? []).includes(value);
     case 'size': return model.size === value;
+    case 'model': return `${model.kit}/${model.name}` === value;
     default: return NUMERIC_OPS[op](fieldOf(model, key, materialIds, vars), Number(value));
   }
 }
