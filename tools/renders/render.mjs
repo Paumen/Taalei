@@ -1335,7 +1335,7 @@ window.API = {
         const two = (Array.isArray(orig) ? orig : [orig]).some((m) => m && m.side === THREE.DoubleSide);
         if (!two) { o.material = orig; flagBackfaces(orig); return; }
         if (!o.userData.front) o.userData.front = Array.isArray(orig) ? orig.map((m) => { const c = m.clone(); c.side = THREE.FrontSide; return c; }) : Object.assign(orig.clone(), { side: THREE.FrontSide });
-        if (!o.userData.back) { o.userData.back = new THREE.Mesh(o.geometry, BACK_MAT); o.userData.back.userData.isBack = true; }
+        if (!o.userData.back) { o.userData.back = o.isSkinnedMesh ? new THREE.SkinnedMesh(o.geometry, BACK_MAT) : new THREE.Mesh(o.geometry, BACK_MAT); if (o.isSkinnedMesh) o.userData.back.bind(o.skeleton, o.bindMatrix); o.userData.back.userData.isBack = true; }
         o.material = o.userData.front; o.add(o.userData.back); return;
       }
       let m;
