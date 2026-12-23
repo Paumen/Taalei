@@ -2,22 +2,27 @@ import { writeFileSync } from 'node:fs';
 import { readGlb, writeGlb, readAccessor } from '../../catalog/tools/glb.mjs';
 import { read, VARS } from '../../lint/report.mjs';
 
-const HELP = `glow.mjs [--parts=0,2,5] <workfile.glb> [...]
-glow.mjs --list <workfile.glb> [...]
+const HELP = `glow.mjs [--from=ivory] [--parts=0,2,5] <workfile.glb> [...]
+glow.mjs --list [--from=ivory] <workfile.glb> [...]
 
 Gives the glowing parts of a model the material named glow, so they keep their
 own colour in the dark. A part is a set of touching triangles on the glow band
 of kits/colormap.png. Without --parts every such part glows. Name and band are
 glow in lint/variables.json. A model that already has the material is refused:
 restore it first.
+--from    take the parts from this band instead, and move them to the glow band
 --parts   only these parts, by their number in --list; needs one model
 --list    print the parts: number, triangles, middle, size; writes nothing`;
 
 const GLOW = VARS.glow;
-const [COL, ROW] = read(VARS.materials).bands[GLOW.band].split(',').map(Number);
+const cellOf = (band) => {
+  const cell = read(VARS.materials).bands[band];
+  if (!cell) throw new Error(`no such band: ${band}`);
+  return cell.split(',').map(Number);
+};
 const { cols, rows } = VARS.golden.atlas;
 
-function glowParts(glb, prim) {
+function glowParts(glb, prim, [col, row]) {
   const pos = readAccessor(glb, prim.attributes.POSITION).data;
   const uv = readAccessor(glb, prim.attributes.TEXCOORD_0).data;
   const index = readAccessor(glb, prim.indices).data;
@@ -31,7 +36,7 @@ function glowParts(glb, prim) {
   for (let t = 0; t < index.length; t += 3) {
     const corners = [index[t], index[t + 1], index[t + 2]];
     const mid = (k) => corners.reduce((s, v) => s + uv[2 * v + k], 0) / 3;
-    if (Math.floor(mid(0) * cols) !== COL || Math.floor(mid(1) * rows) !== ROW) continue;
+    if (Math.floor(mid(0) * cols) !== col || Math.floor(mid(1) * rows) !== row) continue;
     const keys = corners.map(key);
     keys.forEach((k) => { if (!parent.has(k)) parent.set(k, k); });
     keys.slice(1).forEach((k) => parent.set(root(k), root(keys[0])));
@@ -77,6 +82,25 @@ function split(glb, prim, lit) {
   return { ...prim, indices: json.accessors.length - 1 };
 }
 
+function moveBand(glb, prim, lit, [col, row]) {
+  const { json, bin } = glb;
+  const [toCol, toRow] = cellOf(GLOW.band);
+  const index = readAccessor(glb, prim.indices).data;
+  const inside = new Set();
+  const outside = new Set();
+  index.forEach((v, i) => (lit.has(Math.floor(i / 3)) ? inside : outside).add(v));
+  if ([...inside].some((v) => outside.has(v))) throw new Error('a glowing part shares corners with the rest');
+  const accessor = json.accessors[prim.attributes.TEXCOORD_0];
+  if (accessor.componentType !== 5126) throw new Error('expects float UVs');
+  const view = json.bufferViews[accessor.bufferView];
+  const start = (view.byteOffset ?? 0) + (accessor.byteOffset ?? 0);
+  for (const v of inside) {
+    const at = start + v * (view.byteStride ?? 8);
+    bin.writeFloatLE(bin.readFloatLE(at) + (toCol - col) / cols, at);
+    bin.writeFloatLE(bin.readFloatLE(at + 4) + (toRow - row) / rows, at + 4);
+  }
+}
+
 const args = process.argv.slice(2);
 const files = args.filter((a) => !a.startsWith('--'));
 if (!files.length) {
@@ -84,6 +108,8 @@ if (!files.length) {
   process.exit(args.includes('--help') ? 0 : 1);
 }
 const only = args.find((a) => a.startsWith('--parts='))?.slice(8).split(',').map(Number);
+const from = args.find((a) => a.startsWith('--from='))?.slice(7) ?? GLOW.band;
+const cell = cellOf(from);
 if (only && files.length > 1) throw new Error('--parts needs one model');
 
 for (const file of files) {
@@ -91,12 +117,10 @@ for (const file of files) {
   glb.bin = Buffer.from(glb.bin);
   const { json } = glb;
   if (json.materials.some((m) => m.name === GLOW.name)) throw new Error(`${file}: already has the material ${GLOW.name}`);
-  const found = json.meshes.flatMap((mesh) => mesh.primitives
+  const parts = json.meshes.flatMap((mesh) => mesh.primitives
     .filter((p) => json.materials[p.material]?.pbrMetallicRoughness?.baseColorTexture && p.attributes.TEXCOORD_0 !== undefined)
-    .map((prim) => ({ mesh, prim, parts: glowParts(glb, prim) })))
-    .filter(({ parts }) => parts.length);
-  if (found.length !== 1) throw new Error(`${file}: ${found.length} meshes with the ${GLOW.band} band, not 1`);
-  const [{ mesh, prim, parts }] = found;
+    .flatMap((prim) => glowParts(glb, prim, cell).map((part) => ({ ...part, mesh, prim }))));
+  if (!parts.length) throw new Error(`${file}: nothing on the ${from} band`);
   if (args.includes('--list')) {
     const f = (v) => v.map((n) => n.toFixed(2)).join(' ');
     console.log(file);
@@ -105,16 +129,22 @@ for (const file of files) {
   }
   const missing = only?.filter((i) => !parts[i]);
   if (missing?.length) throw new Error(`${file}: no part ${missing.join(', ')}`);
-  const lit = new Set((only ?? [...parts.keys()]).flatMap((i) => parts[i].tris));
-  const material = glowMaterial(json.materials[prim.material]);
-  const whole = lit.size * 3 === json.accessors[prim.indices].count;
-  if (whole && json.materials.length === 1) json.materials = [material];
-  else {
-    json.materials.push(material);
-    const lamp = whole ? prim : split(glb, prim, lit);
-    lamp.material = json.materials.length - 1;
-    if (!whole) mesh.primitives.push(lamp);
+  const picked = Map.groupBy(only ? only.map((i) => parts[i]) : parts, (p) => p.prim);
+  const base = json.materials[parts[0].prim.material];
+  json.materials.push(glowMaterial(base));
+  const material = json.materials.length - 1;
+  let count = 0;
+  for (const [prim, own] of picked) {
+    const lit = new Set(own.flatMap((p) => p.tris));
+    count += lit.size;
+    if (from !== GLOW.band) moveBand(glb, prim, lit, cell);
+    if (lit.size * 3 === json.accessors[prim.indices].count) prim.material = material;
+    else own[0].mesh.primitives.push({ ...split(glb, prim, lit), material });
+  }
+  if (!json.meshes.some((m) => m.primitives.some((p) => p.material !== material)) && json.materials.length === 2) {
+    json.materials.shift();
+    for (const [prim] of picked) prim.material = 0;
   }
   writeGlb(file, json, glb.bin, writeFileSync);
-  console.log(`${file}: ${lit.size} triangles glow`);
+  console.log(`${file}: ${count} triangles glow`);
 }
