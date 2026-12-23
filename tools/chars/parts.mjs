@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync, copyFileSync, readdirSync, rmSync, existsSync, readFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, copyFileSync, readdirSync, rmSync, renameSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -9,7 +9,11 @@ import { buildPaints, eyeAt } from './paint.mjs';
 const HELP = `parts.mjs
 
 Rebuilds the character parts library in kits/parts from the characters in
-kits/workfiles, and checks every character is fully covered by its parts.
+kits/workfiles, and checks every character is fully covered by its parts. The
+old library stays in place until the new one is complete and passes that check.
+
+A worn piece counts as a catalogue wearable when every triangle of the wearable
+is in it: the loose copy may lack faces hidden on the character.
 
 Held items: an item may carry an empty root node named grip. Placing that node
 on a character's handslot.l or handslot.r bone puts the item in the hand, the
@@ -22,13 +26,16 @@ if (process.argv.includes('--help')) {
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const WORK = join(ROOT, 'kits/workfiles');
-const OUT = join(ROOT, 'kits/parts');
+const LIBRARY = join(ROOT, 'kits/parts');
+const OUT = join(ROOT, 'kits/.parts-new');
+const WORN_SHARE = 0.8;
 
 const CHARACTERS = [
   ['kay', 'kay-adventurers/knight'], ['kay', 'kay-adventurers/mage'], ['kay', 'kay-adventurers/barbarian'],
   ['kay', 'kay-adventurers/ranger'], ['kay', 'kay-adventurers/rogue'], ['kay', 'kay-adventurers/rogue-hooded'],
   ['taalei', 'taalei-kit/samurai'], ['taalei', 'taalei-kit/samurai-elder'], ['taalei', 'taalei-kit/guardian'], ['taalei', 'taalei-kit/ninja'],
   ['taalei', 'taalei-kit/ninja-master'], ['taalei', 'taalei-kit/shaman'], ['taalei', 'taalei-kit/shaman-mask'],
+  ['taalei', 'taalei-kit/cook'], ['taalei', 'taalei-kit/cook-pastry'], ['taalei', 'taalei-kit/cook-grill'],
 ];
 const WEARABLE_KITS = ['kay-adventurers', 'kay-skeleton', 'taalei-kit'];
 const PLAIN = [
@@ -98,6 +105,7 @@ function headSlot(isl, skin) {
     if (isl.min[1] >= 0.46 && isl.max[1] <= 0.53 && Math.abs(cx) >= 0.03) return 'eyes';
     if (isl.max[1] <= 0.47) return 'lower-face';
   }
+  if (isl.max[1] <= 0.51 && isl.max[2] > 0.1) return 'lower-face';
   return 'hair';
 }
 
@@ -186,6 +194,21 @@ function colours(soup) {
   return [...seen.entries()].sort((a, b) => b[1] - a[1]).map(([h]) => h);
 }
 
+const triKeys = (soup) => {
+  const keys = new Set();
+  for (let t = 0; t < soup.pos.length / 9; t++) {
+    const corners = [0, 1, 2].map((k) => [...soup.pos.subarray(t * 9 + k * 3, t * 9 + k * 3 + 3), ...(soup.uv?.subarray(t * 6 + k * 2, t * 6 + k * 2 + 2) ?? [])].map((x) => Math.round(x * 1e4)).join(','));
+    const first = corners.indexOf([...corners].sort()[0]);
+    keys.add([0, 1, 2].map((k) => corners[(first + k) % 3]).join('|'));
+  }
+  return keys;
+};
+function wornAs(soup) {
+  const worn = triKeys(soup);
+  return [...catalogWearables.values()].filter((w) => w.keys && w.keys.size >= worn.size * WORN_SHARE && [...w.keys].every((k) => worn.has(k)))
+    .sort((a, b) => b.keys.size - a.keys.size)[0]?.entry;
+}
+
 const catalogWearables = new Map();
 for (const kit of WEARABLE_KITS) {
   for (const f of readdirSync(join(WORK, kit)).filter((x) => x.endsWith('.glb'))) {
@@ -193,15 +216,16 @@ for (const kit of WEARABLE_KITS) {
     const soups = meshSoups(g);
     if (soups.length !== 1 || meshKind(soups[0].name) !== 'wearable') continue;
     const s = soups[0];
+    if (s.skin != null && !g.json.skins[s.skin].joints.some((j) => g.json.nodes[j].name === 'handslot.r')) continue;
     const onBone = s.parent >= 0 && /^(head|chest|spine|hips|hand\.[lr]|handslot\.[lr])$/.test(g.json.nodes[s.parent].name);
     if (s.skin == null && !onBone) continue;
     const entry = { id: `${kit}/${f.replace(/\.glb$/, '')}`, mesh: s.name, slot: wearableSlot(s.name), attach: s.skin != null ? 'skin' : `bone ${g.json.nodes[s.parent].name}`, users: [] };
-    if (s.skin != null) catalogWearables.set(fullHash(s), entry);
-    else catalogWearables.set(`${kit}/${f}`, entry);
+    catalogWearables.set(s.skin != null ? fullHash(s) : entry.id, { entry, keys: s.skin != null ? triKeys(s) : null });
   }
 }
 
-if (existsSync(OUT)) for (const f of readdirSync(OUT)) if (f.endsWith('.glb') || f === 'parts.json') rmSync(join(OUT, f));
+process.on('exit', () => rmSync(OUT, { recursive: true, force: true }));
+rmSync(OUT, { recursive: true, force: true });
 mkdirSync(join(OUT, 'Textures'), { recursive: true });
 copyFileSync(join(ROOT, 'kits/colormap.png'), join(OUT, 'Textures/colormap.png'));
 
@@ -226,7 +250,7 @@ for (const [style, path] of CHARACTERS) {
     original += soup.pos.length / 9;
     const kind = meshKind(soup.name);
     if (kind === 'wearable') {
-      const hit = catalogWearables.get(fullHash(soup));
+      const hit = wornAs(soup);
       if (hit) { hit.users.push(user); placed += soup.pos.length / 9; continue; }
       unmatched.push(`${user}:${soup.name}`);
       (bySlot[wearableSlot(soup.name)] ??= []).push(soup);
@@ -342,8 +366,12 @@ for (const p of paints.entries) parts.set(`paint:${p.id}`, p);
 const SLOT_ORDER = ['face', 'hair', 'eyes', 'brows', 'nose', 'ears', 'lower-face', 'paint', 'liner', 'headwear', 'torso', 'chest', 'waist', 'arms', 'legs', 'back', 'gear'];
 const list = [...parts.values()].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
 const fitted = FITS.map(({ id, slot, bone, at, rot }) => ({ id, slot, attach: `bone ${bone}`, fit: { bone, at, ...(rot ? { rot } : {}) }, users: [] }));
-const wearables = [...catalogWearables.values(), ...fitted].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
+const wearables = [...[...catalogWearables.values()].map((w) => w.entry), ...fitted].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot) || a.id.localeCompare(b.id));
 writeFileSync(join(OUT, 'parts.json'), JSON.stringify({ rig: 'KayKit Rig_Medium', scale: 0.303, slots: SLOT_ORDER, presets: { plain: PLAIN_PRESET }, parts: list, wearables }, null, 2) + '\n');
+
+if (mismatch.length) throw new Error(`triangle check failed, kits/parts left as it was: ${mismatch.join('; ')}`);
+rmSync(LIBRARY, { recursive: true, force: true });
+renameSync(OUT, LIBRARY);
 
 const count = {};
 for (const p of list) count[p.slot] = (count[p.slot] ?? 0) + 1;
@@ -351,4 +379,4 @@ console.log(`${list.length} parts written to kits/parts:`, Object.entries(count)
 console.log(`${wearables.length} catalogue wearables referenced`);
 console.log(`${paints.entries.length} face paint parts, each fitted to ${paints.shapes} face shapes`);
 if (unmatched.length) console.log('worn pieces with no catalogue file, written as parts:', unmatched.join(', '));
-if (mismatch.length) { console.log('triangle check failed:', mismatch.join('; ')); process.exitCode = 1; } else console.log('triangle check: every character fully covered by its parts and wearables');
+console.log('triangle check: every character fully covered by its parts and wearables');
