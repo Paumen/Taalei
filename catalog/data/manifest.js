@@ -539,6 +539,7 @@ window.KENNEY_KITS = [
    "ken-roads",
    "ken-car",
    "ken-train",
+   "ken-coaster",
    "ken-water",
    "ken-modular"
   ]
@@ -1265,5 +1266,10 @@ window.KENNEY_KITS = [
   "slug": "quat-animals",
   "url": "https://quaternius.com/",
   "note": "Quaternius; Animated Animal Pack; source zip carries no licence file."
+ },
+ {
+  "slug": "ken-coaster",
+  "url": "https://kenney.nl/assets/coaster-kit",
+  "licenseLabel": "CC0 1.0"
  }
 ]
