@@ -560,6 +560,7 @@ export function measureScene(glb) {
   nodes.forEach((node, index) => {
     if (node.mesh === undefined || !world[index]) return;
 
+    const counted = new Set();
     for (const prim of json.meshes[node.mesh].primitives ?? []) {
       calls++;
 
@@ -570,7 +571,8 @@ export function measureScene(glb) {
       if (isTriangles) triangles += Math.floor((count?.count ?? 0) / 3);
 
       const position = readAccessor(glb, prim.attributes.POSITION);
-      vertices += position.count;
+      if (!counted.has(prim.attributes.POSITION)) vertices += position.count;
+      counted.add(prim.attributes.POSITION);
       const skin = node.skin !== undefined && prim.attributes.JOINTS_0 !== undefined
         ? json.skins[node.skin]
         : null;
