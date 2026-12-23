@@ -175,7 +175,7 @@ function gemiddeldeKleur(pad) {
 
 const uitHex = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
 
-const PREVIEW_TEXEL = 1024;
+const PREVIEW_TEXEL = 512;
 
 function kleinerePng(pad, doel) {
   if (extname(pad).toLowerCase() !== '.png') return false;
