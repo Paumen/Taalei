@@ -6555,7 +6555,7 @@
    },
    "kitCheck": {
     "factor": 1.05,
-    "kinds": 68
+    "kinds": 67
    }
   },
   {
@@ -27943,7 +27943,7 @@
    "name": "Resource",
    "type": "kind",
    "description": "Things you gather, earn, use up or build with. Not: books and writing (→ writing).",
-   "count": 661
+   "count": 647
   },
   {
    "id": "resource-currency",
@@ -27964,7 +27964,7 @@
    "name": "Material",
    "type": "kind",
    "description": "Stock to make or build things from.",
-   "count": 551
+   "count": 537
   },
   {
    "id": "resource-material-raw",
@@ -28027,14 +28027,14 @@
    "name": "Part",
    "type": "kind",
    "description": "Made pieces that go into something else.",
-   "count": 278
+   "count": 264
   },
   {
    "id": "resource-material-part-hardware",
    "name": "Hardware",
    "type": "kind",
    "description": "Fittings fixed onto something: knobs, handles, levers, latches, dials, buttons, brackets.",
-   "count": 34
+   "count": 20
   },
   {
    "id": "resource-material-part-chain",
@@ -28690,11 +28690,18 @@
    "count": 12
   },
   {
+   "id": "shared",
+   "name": "Shared",
+   "type": "kind",
+   "description": "Shared model that other catalogue models reuse: fitted knobs, handles, levers, dials, buttons, bars and rings, and smoke columns. Not: a fitting no other model reuses (resource-material-part-hardware).",
+   "count": 17
+  },
+  {
    "id": "sym",
    "name": "Symbol",
    "type": "kind",
    "description": "Free-standing sign for a thing rather than the thing: icon, heart, star, lightning bolt.",
-   "count": 69
+   "count": 66
   },
   {
    "id": "set",
@@ -34225,6 +34232,7 @@
   "resource-material-stock-pipe",
   "resource-material-stock-plank",
   "resource-material-stock-rope",
+  "shared",
   "sports",
   "sports-play-gamblingequipment",
   "sports-play-playground",
@@ -37193,6 +37201,12 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 30,
+   "tpu.max": 10000
+  },
+  "shared": {
+   "high.max": 8,
+   "longest.min": 0,
+   "longest.max": 1.2,
    "tpu.max": 10000
   },
   "sports": {
@@ -42515,7 +42529,7 @@
     "metal-steel",
     "space"
    ],
-   "thickRel": 2.07
+   "thickRel": 2.11
   },
   {
    "kit": "3dm-scifi",
@@ -107928,7 +107942,7 @@
    "kit": "isa-bathroom",
    "collection": "isa-tt",
    "name": "sink-cabinet",
-   "hash": "2d711c7f06",
+   "hash": "39d570581f",
    "kind": "buildpart-fixed-sink",
    "size": "m",
    "wdh": [
@@ -164106,7 +164120,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/lightning",
-   "thickRel": 1.01
+   "thickRel": 1.03
   },
   {
    "kit": "kay-minigame",
@@ -164404,7 +164418,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/star",
-   "thickRel": 0.75
+   "thickRel": 0.76
   },
   {
    "kit": "kay-minigame",
@@ -168175,7 +168189,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.4
+   "thickRel": 1.43
   },
   {
    "kit": "kay-platformer",
@@ -168577,7 +168591,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.45
+   "thickRel": 1.48
   },
   {
    "kit": "kay-platformer",
@@ -168859,7 +168873,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/lightning",
-   "thickRel": 1.15
+   "thickRel": 1.17
   },
   {
    "kit": "kay-platformer",
@@ -170177,7 +170191,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/star",
-   "thickRel": 0.72
+   "thickRel": 0.74
   },
   {
    "kit": "kay-platformer",
@@ -195015,7 +195029,7 @@
     "plastic"
    ],
    "variant": "ken-factory/arrow-rounded",
-   "thickRel": 1.08
+   "thickRel": 1.1
   },
   {
    "kit": "ken-factory",
@@ -195056,7 +195070,7 @@
     "plastic"
    ],
    "variant": "ken-factory/arrow-rounded",
-   "thickRel": 1
+   "thickRel": 1.02
   },
   {
    "kit": "ken-factory",
@@ -229849,7 +229863,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.96
   },
   {
    "kit": "ken-platformer",
@@ -230175,8 +230189,7 @@
     "metal-steel",
     "pickup",
     "tba"
-   ],
-   "thickRel": 0.97
+   ]
   },
   {
    "kit": "ken-platformer",
@@ -230526,7 +230539,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.87
   },
   {
    "kit": "ken-platformer",
@@ -231199,7 +231212,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.23
+   "thickRel": 1.25
   },
   {
    "kit": "ken-proto",
@@ -231243,7 +231256,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.79
+   "thickRel": 1.82
   },
   {
    "kit": "ken-proto",
@@ -231287,7 +231300,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.2
+   "thickRel": 1.23
   },
   {
    "kit": "ken-proto",
@@ -231331,7 +231344,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.2
+   "thickRel": 1.23
   },
   {
    "kit": "ken-proto",
@@ -231375,7 +231388,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.2
+   "thickRel": 1.22
   },
   {
    "kit": "ken-proto",
@@ -231419,7 +231432,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.2
+   "thickRel": 1.23
   },
   {
    "kit": "ken-proto",
@@ -231463,7 +231476,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.25
+   "thickRel": 1.27
   },
   {
    "kit": "ken-proto",
@@ -231507,7 +231520,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.13
+   "thickRel": 1.15
   },
   {
    "kit": "ken-proto",
@@ -231551,7 +231564,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.28
+   "thickRel": 1.31
   },
   {
    "kit": "ken-proto",
@@ -231595,7 +231608,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.23
+   "thickRel": 1.26
   },
   {
    "kit": "ken-proto",
@@ -260282,7 +260295,7 @@
     "sailing"
    ],
    "variant": "ken-water/arrow",
-   "thickRel": 0.95
+   "thickRel": 0.97
   },
   {
    "kit": "ken-water",
@@ -260327,7 +260340,7 @@
     "sailing"
    ],
    "variant": "ken-water/arrow",
-   "thickRel": 0.95
+   "thickRel": 0.97
   },
   {
    "kit": "ken-water",
@@ -268738,7 +268751,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.08
   },
   {
    "kit": "lpa-construction",
@@ -286528,7 +286541,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.99
   },
   {
    "kit": "m3-base",
@@ -287108,7 +287121,7 @@
     "plastic"
    ],
    "variant": "m3-base/banner-ui-01",
-   "thickRel": 0.87
+   "thickRel": 0.89
   },
   {
    "kit": "m3-base",
@@ -287149,7 +287162,7 @@
     "plastic"
    ],
    "variant": "m3-base/banner-ui-01",
-   "thickRel": 1.4
+   "thickRel": 1.43
   },
   {
    "kit": "m3-base",
@@ -287494,7 +287507,7 @@
     "plastic"
    ],
    "variant": "m3-base/rounded-speech-bubble",
-   "thickRel": 1.11
+   "thickRel": 1.13
   },
   {
    "kit": "m3-base",
@@ -290410,7 +290423,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.84
   },
   {
    "kit": "m3-base",
@@ -290537,7 +290550,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.06
   },
   {
    "kit": "m3-base",
@@ -292253,7 +292266,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.32
+   "thickRel": 1.34
   },
   {
    "kit": "m3-base",
@@ -292542,7 +292555,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.79
   },
   {
    "kit": "m3-base",
@@ -293957,7 +293970,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.4
+   "thickRel": 1.43
   },
   {
    "kit": "m3-base",
@@ -294744,8 +294757,7 @@
     "m3",
     "metal-iron-mid",
     "mounted"
-   ],
-   "thickRel": 0.73
+   ]
   },
   {
    "kit": "m3-base",
@@ -295208,7 +295220,7 @@
     "plastic"
    ],
    "variant": "m3-base/quarter-note",
-   "thickRel": 0.83
+   "thickRel": 0.85
   },
   {
    "kit": "m3-base",
@@ -295625,7 +295637,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.21
+   "thickRel": 2.26
   },
   {
    "kit": "m3-base",
@@ -296578,7 +296590,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.51
+   "thickRel": 0.52
   },
   {
    "kit": "m3-base",
@@ -299413,8 +299425,7 @@
     "rubber",
     "wood-mid"
    ],
-   "variant": "m3-base/guitar-wall-hanger-01",
-   "thickRel": 0.68
+   "variant": "m3-base/guitar-wall-hanger-01"
   },
   {
    "kit": "m3-base",
@@ -299458,8 +299469,7 @@
     "rubber",
     "wood-mid"
    ],
-   "variant": "m3-base/guitar-wall-hanger-01",
-   "thickRel": 0.69
+   "variant": "m3-base/guitar-wall-hanger-01"
   },
   {
    "kit": "m3-base",
@@ -299630,7 +299640,7 @@
     "plastic"
    ],
    "variant": "m3-base/quarter-note",
-   "thickRel": 1.2
+   "thickRel": 1.23
   },
   {
    "kit": "m3-base",
@@ -300176,7 +300186,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.78
   },
   {
    "kit": "m3-base",
@@ -300216,7 +300226,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.14
   },
   {
    "kit": "m3-base",
@@ -304812,7 +304822,7 @@
     "plastic"
    ],
    "variant": "m3-base/lightning-bolt",
-   "thickRel": 0.99
+   "thickRel": 1.01
   },
   {
    "kit": "m3-base",
@@ -304853,7 +304863,7 @@
     "plastic"
    ],
    "variant": "m3-base/lightning-bolt",
-   "thickRel": 1.08
+   "thickRel": 1.1
   },
   {
    "kit": "m3-base",
@@ -305059,7 +305069,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.06
   },
   {
    "kit": "m3-base",
@@ -308081,8 +308091,7 @@
     "metal-steel",
     "pickup",
     "tba"
-   ],
-   "thickRel": 1.01
+   ]
   },
   {
    "kit": "m3-base",
@@ -309588,12 +309597,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -311076,7 +311085,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.59
   },
   {
    "kit": "m3-base",
@@ -311154,7 +311163,7 @@
     "m3",
     "metal-iron-mid"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.59
   },
   {
    "kit": "m3-base",
@@ -311360,7 +311369,7 @@
     "plastic"
    ],
    "variant": "m3-base/quarter-note",
-   "thickRel": 1.43
+   "thickRel": 1.46
   },
   {
    "kit": "m3-base",
@@ -311443,7 +311452,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -311483,7 +311492,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.54
   },
   {
    "kit": "m3-base",
@@ -311750,12 +311759,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.36,
+   "thickRel": 0.37,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.36 wants min 0.5"
+     "text": "I01 thickRel 0.37 wants min 0.5"
     }
    ]
   },
@@ -313962,7 +313971,7 @@
     "plastic"
    ],
    "variant": "m3-base/rounded-speech-bubble",
-   "thickRel": 1.11
+   "thickRel": 1.13
   },
   {
    "kit": "m3-base",
@@ -314875,7 +314884,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.61
   },
   {
    "kit": "m3-base",
@@ -316124,12 +316133,12 @@
     "plastic"
    ],
    "variant": "m3-base/snowflake-01",
-   "thickRel": 0.46,
+   "thickRel": 0.47,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
+     "text": "I01 thickRel 0.47 wants min 0.5"
     }
    ]
   },
@@ -316172,14 +316181,7 @@
     "plastic"
    ],
    "variant": "m3-base/snowflake-01",
-   "thickRel": 0.49,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.49 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.5
   },
   {
    "kit": "m3-base",
@@ -317492,7 +317494,7 @@
     "plastic"
    ],
    "variant": "m3-base/star-01",
-   "thickRel": 0.74
+   "thickRel": 0.76
   },
   {
    "kit": "m3-base",
@@ -317533,7 +317535,7 @@
     "plastic"
    ],
    "variant": "m3-base/star-01",
-   "thickRel": 0.97
+   "thickRel": 0.99
   },
   {
    "kit": "m3-base",
@@ -321321,7 +321323,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.84
+   "thickRel": 1.87
   },
   {
    "kit": "m3-base",
@@ -321940,7 +321942,7 @@
     "plastic"
    ],
    "variant": "m3-base/quarter-note",
-   "thickRel": 1.05
+   "thickRel": 1.07
   },
   {
    "kit": "m3-base",
@@ -321980,7 +321982,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.85
   },
   {
    "kit": "m3-base",
@@ -323582,7 +323584,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.85
   },
   {
    "kit": "makeup",
@@ -328490,7 +328492,7 @@
   {
    "kit": "mint",
    "name": "china-cabinet",
-   "hash": "10f20ca80d",
+   "hash": "adaaa744c6",
    "kind": "householdfurnishing-furniture-storage-bookcase",
    "size": "l",
    "wdh": [
@@ -328628,7 +328630,7 @@
   {
    "kit": "mint",
    "name": "corner-cabinet",
-   "hash": "2493f3cf59",
+   "hash": "24c308ea5f",
    "kind": "householdfurnishing-furniture-storage-bookcase",
    "size": "l",
    "wdh": [
@@ -329500,7 +329502,7 @@
   {
    "kit": "mint",
    "name": "glass-door-bookcase",
-   "hash": "b40b68fdc5",
+   "hash": "d6ba2c05c5",
    "kind": "householdfurnishing-furniture-storage-bookcase",
    "size": "l",
    "wdh": [
@@ -332856,7 +332858,7 @@
   {
    "kit": "mint",
    "name": "teachers-wooden-desk",
-   "hash": "714dd7711e",
+   "hash": "3dc61a350f",
    "kind": "householdfurnishing-furniture-table-desk",
    "size": "m",
    "wdh": [
@@ -334679,7 +334681,7 @@
   {
    "kit": "mint",
    "name": "wooden-nightstand",
-   "hash": "4c2218d133",
+   "hash": "eb983cc68f",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -334696,7 +334698,7 @@
    "vtx": 490,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
+   "minEdge": 0.006,
    "minTube": 0.0832,
    "minWall": 0.0133,
    "thick": 0.2105,
@@ -341867,7 +341869,7 @@
     "plastic",
     "pm"
    ],
-   "thickRel": 0.82
+   "thickRel": 0.84
   },
   {
    "kit": "pm-store",
@@ -349910,12 +349912,12 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.4,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.4 wants min 0.5"
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -349962,12 +349964,12 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.42,
+   "thickRel": 0.43,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.42 wants min 0.5"
+     "text": "I01 thickRel 0.43 wants min 0.5"
     }
    ]
   },
@@ -361305,7 +361307,7 @@
   {
    "kit": "quat-furniture",
    "name": "desk",
-   "hash": "afad749d9c",
+   "hash": "8749d15a21",
    "kind": "householdfurnishing-furniture-table-desk",
    "size": "l",
    "wdh": [
@@ -361510,7 +361512,7 @@
   {
    "kit": "quat-furniture",
    "name": "nightstand",
-   "hash": "e9cd2e8ff1",
+   "hash": "8003794f65",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -368795,7 +368797,7 @@
     "special"
    ],
    "specialBand": "5,2",
-   "thickRel": 1.21
+   "thickRel": 1.24
   },
   {
    "kit": "quat-medieval",
@@ -379447,12 +379449,12 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.4,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.4 wants min 0.5"
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -386034,7 +386036,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 1.4
+   "thickRel": 1.43
   },
   {
    "kit": "quat-rpg",
@@ -386388,8 +386390,7 @@
     "pickup",
     "qua",
     "tba"
-   ],
-   "thickRel": 1.06
+   ]
   },
   {
    "kit": "quat-rpg",
@@ -388099,7 +388100,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.94
   },
   {
    "kit": "quat-rpg",
@@ -393026,7 +393027,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.88
+   "thickRel": 1.91
   },
   {
    "kit": "quat-scifi-mod",
@@ -398256,7 +398257,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.9
   },
   {
    "kit": "quat-space",
@@ -398299,12 +398300,12 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.41,
+   "thickRel": 0.42,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
+     "text": "I01 thickRel 0.42 wants min 0.5"
     }
    ]
   },
@@ -425808,7 +425809,7 @@
     "sailing",
     "wood-dark"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.88
   },
   {
    "kit": "rgp-props",
@@ -427123,7 +427124,7 @@
    "kit": "rgp-vintage",
    "collection": "rgp",
    "name": "console-table",
-   "hash": "6941d1c0a7",
+   "hash": "79b8d61551",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "m",
    "wdh": [
@@ -427141,7 +427142,7 @@
    "gridMod": true,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
+   "minEdge": 0.006,
    "minTube": 0.049,
    "minWall": 0.0133,
    "thick": 0.1108,
@@ -428544,7 +428545,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.99
   },
   {
    "kit": "rgs-proto",
@@ -431685,7 +431686,7 @@
    "kit": "sq-bank",
    "collection": "sq-props",
    "name": "managers-desk",
-   "hash": "b64a1c7034",
+   "hash": "132603fa38",
    "kind": "householdfurnishing-furniture-table-desk",
    "size": "l",
    "wdh": [
@@ -431702,7 +431703,7 @@
    "vtx": 1093,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
+   "minEdge": 0.006,
    "minTube": 0.0659,
    "minWall": 0.0133,
    "thick": 0.1996,
@@ -457186,7 +457187,7 @@
    "kit": "taalei-kit",
    "name": "gold-handle",
    "hash": "3f83b90283",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.077,
@@ -457220,30 +457221,30 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 1.28
+   "thickRel": 1.25
   },
   {
    "kit": "taalei-kit",
    "name": "gold-knob",
-   "hash": "05a5164610",
-   "kind": "resource-material-part-hardware",
+   "hash": "ec7b15d023",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
-    0.05,
-    0.047,
-    0.05
+    0.045,
+    0.042,
+    0.045
    ],
    "tris": 112,
    "tpu": 327,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 3864,
+   "bytes": 3916,
    "vtx": 74,
    "minEdge": 0.006,
    "minWall": 0.0055,
-   "thick": 0.1724,
-   "avgTri": 0.00007,
+   "thick": 0.1716,
+   "avgTri": 0.00006,
    "anglePct": 24,
    "pieces": 1,
    "vpt": 0.66,
@@ -457257,7 +457258,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 1.02,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -457274,7 +457275,7 @@
    "kit": "taalei-kit",
    "name": "gold-lever",
    "hash": "fb86629761",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.123,
@@ -457305,7 +457306,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 0.86,
+   "thickRel": 0.84,
    "mark": [
     "grounded",
     "centered"
@@ -458324,7 +458325,7 @@
    "kit": "taalei-kit",
    "name": "iron-ring",
    "hash": "d65be76018",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.087,
@@ -458355,7 +458356,7 @@
     "metal-iron-dark",
     "mounted"
    ],
-   "thickRel": 0.64,
+   "thickRel": 0.63,
    "mark": [
     "grounded",
     "centered"
@@ -461962,7 +461963,7 @@
    "kit": "taalei-kit",
    "name": "smoke-chimney-dark",
    "hash": "dac74c9f3b",
-   "kind": "sym",
+   "kind": "shared",
    "size": "l",
    "wdh": [
     0.375,
@@ -461995,7 +461996,7 @@
     "SmokeLoop"
    ],
    "alpha": true,
-   "thickRel": 1.53,
+   "thickRel": 1.33,
    "mark": [
     "centered"
    ]
@@ -462004,7 +462005,7 @@
    "kit": "taalei-kit",
    "name": "smoke-chimney",
    "hash": "25a7ae0c62",
-   "kind": "sym",
+   "kind": "shared",
    "size": "l",
    "wdh": [
     0.375,
@@ -462037,7 +462038,7 @@
     "SmokeLoop"
    ],
    "alpha": true,
-   "thickRel": 1.53,
+   "thickRel": 1.33,
    "mark": [
     "centered"
    ]
@@ -462046,7 +462047,7 @@
    "kit": "taalei-kit",
    "name": "smoke-funnel",
    "hash": "06a0daa731",
-   "kind": "sym",
+   "kind": "shared",
    "size": "l",
    "wdh": [
     0.488,
@@ -462079,7 +462080,7 @@
     "SmokeLoop"
    ],
    "alpha": true,
-   "thickRel": 1.07,
+   "thickRel": 0.93,
    "mark": [
     "centered"
    ]
@@ -462805,7 +462806,7 @@
    "kit": "taalei-kit",
    "name": "steel-bar",
    "hash": "97e1eea462",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "s",
    "wdh": [
     0.3,
@@ -462838,7 +462839,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 1.59,
+   "thickRel": 1.56,
    "mark": [
     "centered"
    ]
@@ -462847,7 +462848,7 @@
    "kit": "taalei-kit",
    "name": "steel-button",
    "hash": "01db232560",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.05,
@@ -462879,7 +462880,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.67,
    "mark": [
     "grounded"
    ]
@@ -462888,7 +462889,7 @@
    "kit": "taalei-kit",
    "name": "steel-dial",
    "hash": "9195388b83",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.05,
@@ -462920,7 +462921,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 0.58,
+   "thickRel": 0.57,
    "mark": [
     "grounded"
    ]
@@ -462929,7 +462930,7 @@
    "kit": "taalei-kit",
    "name": "steel-handle",
    "hash": "a1822db35e",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.09,
@@ -462963,13 +462964,13 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 1.49
+   "thickRel": 1.46
   },
   {
    "kit": "taalei-kit",
    "name": "steel-knob",
    "hash": "eced2c0369",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.05,
@@ -463000,7 +463001,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 1.25,
+   "thickRel": 1.22,
    "mark": [
     "grounded",
     "centered"
@@ -463010,7 +463011,7 @@
    "kit": "taalei-kit",
    "name": "steel-lever",
    "hash": "3830104bb4",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.123,
@@ -463041,7 +463042,7 @@
     "metal-steel",
     "mounted"
    ],
-   "thickRel": 0.99,
+   "thickRel": 0.97,
    "mark": [
     "grounded",
     "centered"
@@ -465148,7 +465149,7 @@
    "kit": "taalei-kit",
    "name": "wood-handle",
    "hash": "998fb9669f",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.075,
@@ -465181,13 +465182,13 @@
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.1
   },
   {
    "kit": "taalei-kit",
    "name": "wood-knob",
    "hash": "2a3e619c36",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.05,
@@ -465218,7 +465219,7 @@
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 1.38,
+   "thickRel": 1.36,
    "mark": [
     "grounded",
     "centered"
@@ -465228,7 +465229,7 @@
    "kit": "taalei-kit",
    "name": "wood-lever",
    "hash": "5601d12138",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.123,
@@ -465259,7 +465260,7 @@
     "mounted",
     "wood-dark"
    ],
-   "thickRel": 1.01,
+   "thickRel": 0.99,
    "mark": [
     "grounded",
     "centered"
@@ -465269,7 +465270,7 @@
    "kit": "taalei-kit",
    "name": "yellow-button",
    "hash": "cfe4293639",
-   "kind": "resource-material-part-hardware",
+   "kind": "shared",
    "size": "xs",
    "wdh": [
     0.06,
@@ -465305,7 +465306,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.67,
    "mark": [
     "grounded"
    ]

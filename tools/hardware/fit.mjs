@@ -24,8 +24,7 @@ const piece = (name) => {
       idx.push(p.idx[t], p.idx[t + 1], p.idx[t + 2]);
     }
     const keep = [...new Set(idx)], at = new Map(keep.map((v, i) => [v, i]));
-    const { scale = 1 } = glb.json.asset.extras.hardware;
-    pieces.set(name, { ...p, pos: keep.map((v) => p.pos[v].map((x) => x * scale)), uv: keep.map((v) => p.uv[v]), idx: idx.map((v) => at.get(v)), ...glb.json.asset.extras.hardware });
+    pieces.set(name, { ...p, pos: keep.map((v) => p.pos[v]), uv: keep.map((v) => p.uv[v]), idx: idx.map((v) => at.get(v)), ...glb.json.asset.extras.hardware });
   }
   return pieces.get(name);
 };

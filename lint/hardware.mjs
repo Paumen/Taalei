@@ -8,8 +8,7 @@ const HELP = `hardware.mjs [kit/model ...]
 
 Checks that every fitted knob, handle, dial, lever, bar, ring and button still
 has the shape of its piece in kits/workfiles/taalei-kit, at the spot listed in
-the model's own file (asset extras hardware). A piece with scale in its own
-extras is fitted at that share of its catalogue size. Values in hardware in
+the model's own file (asset extras hardware). Values in hardware in
 lint/variables.json: a point within tolerance counts as the same, hidden is the
 share of a piece that may be trimmed away where it is out of sight, and extra
 the share other geometry may take up around it, flush or lower left out.
