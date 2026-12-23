@@ -14,11 +14,8 @@
   "glass": "3,2",
   "azure": "4,2",
   "ivory": "5,2",
-  "ivory-dark": "6,2",
   "basalt": "13,3",
   "taupe": "14,3",
-  "taupe-light": "11,3",
-  "taupe-pale": "10,3",
   "taupe-dark": "12,3",
   "twine": "14,2",
   "nickel": "15,3"
@@ -40,10 +37,10 @@
     {
      "id": "stone",
      "children": [
-      { "id": "stone-masonry-light", "bands": ["ivory", "ivory-dark"] },
-      { "id": "stone-masonry-mid", "bands": ["taupe", "taupe-light", "taupe-pale"] },
+      { "id": "stone-masonry-light", "bands": ["ivory"] },
+      { "id": "stone-masonry-mid", "bands": ["taupe"] },
       { "id": "stone-masonry-dark", "bands": ["taupe-dark", "slate"] },
-      { "id": "stone-rock", "bands": ["taupe", "taupe-light", "taupe-pale", "taupe-dark"] },
+      { "id": "stone-rock", "bands": ["taupe", "taupe-dark"] },
       { "id": "stone-concrete", "bands": ["basalt"] }
      ]
     },
@@ -58,7 +55,7 @@
     {
      "id": "ceramic",
      "children": [
-      { "id": "ceramic-light", "bands": ["ivory", "ivory-dark"] },
+      { "id": "ceramic-light", "bands": ["ivory"] },
       { "id": "ceramic-mid", "bands": ["terracotta"] },
       { "id": "ceramic-dark", "bands": ["sienna"] }
      ]
@@ -71,7 +68,7 @@
       { "id": "glass-clear", "bands": ["glass"] },
       { "id": "glass-transparent", "bands": ["transparent"] },
       { "id": "glass-tinted", "bands": ["basalt", "hunter", "sienna"] },
-      { "id": "glass-screen", "bands": ["ivory", "ivory-dark"] },
+      { "id": "glass-screen", "bands": ["ivory"] },
       { "id": "glass-mirror", "bands": ["nickel"] }
      ]
     }
@@ -92,11 +89,11 @@
     {
      "id": "paper",
      "children": [
-      { "id": "paper-sheet", "bands": ["ivory", "ivory-dark"] },
+      { "id": "paper-sheet", "bands": ["ivory"] },
       { "id": "paper-cardboard", "bands": ["tan"] }
      ]
     },
-    { "id": "cork", "bands": ["taupe", "taupe-light", "taupe-pale"] },
+    { "id": "cork", "bands": ["taupe"] },
     {
      "id": "leaf",
      "children": [
@@ -110,8 +107,8 @@
       {
        "id": "textile-cloth",
        "children": [
-        { "id": "textile-cloth-light", "bands": ["ivory", "ivory-dark"] },
-        { "id": "textile-cloth-mid", "bands": ["taupe", "taupe-light", "taupe-pale"] },
+        { "id": "textile-cloth-light", "bands": ["ivory"] },
+        { "id": "textile-cloth-mid", "bands": ["taupe"] },
         { "id": "textile-cloth-dark", "bands": ["sienna"] }
        ]
       },
@@ -125,25 +122,25 @@
    "id": "animal",
    "children": [
     { "id": "leather", "bands": ["bark"] },
-    { "id": "bone", "bands": ["ivory", "ivory-dark"] },
-    { "id": "shell", "bands": ["terracotta", "ivory", "ivory-dark"] },
-    { "id": "feather", "bands": ["ivory", "ivory-dark", "tan", "chestnut", "bark", "sienna", "hunter", "azure", "basalt"] },
-    { "id": "hair", "bands": ["tan", "taupe", "taupe-light", "taupe-pale", "bark", "basalt", "ivory", "ivory-dark", "sienna"] },
-    { "id": "skin", "bands": ["tan", "taupe", "taupe-light", "taupe-pale", "bark"] }
+    { "id": "bone", "bands": ["ivory"] },
+    { "id": "shell", "bands": ["terracotta", "ivory"] },
+    { "id": "feather", "bands": ["ivory", "tan", "chestnut", "bark", "sienna", "hunter", "azure", "basalt"] },
+    { "id": "hair", "bands": ["tan", "taupe", "bark", "basalt", "ivory", "sienna"] },
+    { "id": "skin", "bands": ["tan", "taupe", "bark"] }
    ]
   },
   {
    "id": "polymer",
    "children": [
-    { "id": "plastic", "bands": ["sienna", "terracotta", "amber", "hunter", "moss", "azure", "ivory", "ivory-dark", "basalt", "taupe", "taupe-light", "taupe-pale"] },
+    { "id": "plastic", "bands": ["sienna", "terracotta", "amber", "hunter", "moss", "azure", "ivory", "basalt", "taupe"] },
     { "id": "rubber", "bands": ["basalt"] },
-    { "id": "wax", "bands": ["ivory", "ivory-dark"] }
+    { "id": "wax", "bands": ["ivory"] }
    ]
   },
   { "id": "special" },
-  { "id": "special-liquid", "bands": ["chestnut", "bark", "sienna", "hunter", "azure", "ivory", "ivory-dark"] },
+  { "id": "special-liquid", "bands": ["chestnut", "bark", "sienna", "hunter", "azure", "ivory"] },
   { "id": "special-emissive", "bands": ["amber"] },
-  { "id": "special-food", "bands": ["tan", "camel", "chestnut", "bark", "terracotta", "amber", "sienna", "hunter", "moss", "slate", "azure", "ivory", "ivory-dark", "basalt", "taupe", "taupe-light", "taupe-pale", "nickel"] },
-  { "id": "special-organic", "bands": ["tan", "camel", "chestnut", "bark", "terracotta", "amber", "sienna", "hunter", "moss", "azure", "ivory", "ivory-dark", "basalt", "taupe", "taupe-light", "taupe-pale", "taupe-dark"] }
+  { "id": "special-food", "bands": ["tan", "camel", "chestnut", "bark", "terracotta", "amber", "sienna", "hunter", "moss", "slate", "azure", "ivory", "basalt", "taupe", "nickel"] },
+  { "id": "special-organic", "bands": ["tan", "camel", "chestnut", "bark", "terracotta", "amber", "sienna", "hunter", "moss", "azure", "ivory", "basalt", "taupe", "taupe-dark"] }
  ]
 }
