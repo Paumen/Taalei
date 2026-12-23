@@ -73,6 +73,19 @@ const grofsteWeg = (naam) => {
   return Number(match[1]) === 0 ? naam.replace(LOD, '') : null;
 };
 
+const LOSSE_DELEN = new Set(['base', 'transp', 'DblSided', 'light']);
+
+function perGroep(primitieven, diepte) {
+  const groepen = new Map();
+  for (const p of primitieven) {
+    const pad = p.pad.filter((naam, i) => i <= diepte || !LOSSE_DELEN.has(naam));
+    const sleutel = pad.join('/');
+    if (!groepen.has(sleutel)) groepen.set(sleutel, { naam: pad[diepte], delen: [] });
+    groepen.get(sleutel).delen.push(p);
+  }
+  return [...groepen.values()];
+}
+
 function leesBron(pad, formaat) {
   if (formaat === 'obj') return leesObj(pad);
   if (formaat === 'fbx') return leesFbx(pad);
@@ -97,6 +110,19 @@ function bronFormaatModellen(bronkit, uitgepakt, formaat) {
       const primitieven = leesBron(join(map, naamBestand), formaat);
       if (primitieven.length === 0) continue;
       if (schaal !== 1) for (const p of primitieven) p.posities = p.posities.map((v) => v * schaal);
+
+      if (bronkit.hoekkleuren) {
+        for (const p of primitieven) {
+          if (!p.fbxKleuren) continue;
+          p.hoekkleuren = p.fbxKleuren;
+          p.materiaal = { ...p.materiaal, kleur: [255, 255, 255] };
+        }
+      }
+
+      if (bronkit.groepsdiepte) {
+        for (const { naam, delen } of perGroep(primitieven, bronkit.groepsdiepte)) modellen.push({ naam, bestand, primitieven: delen });
+        continue;
+      }
 
       if (bronkit.splitsPerMesh) {
         const perMesh = new Map();

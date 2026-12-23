@@ -256,6 +256,12 @@ export function leesFbx(pad) {
   const ouderModel = (knoop) =>
     (parents.get(knoop.props[0]) ?? []).map((id) => perId.get(id)).find((r) => r?.name === 'Model');
 
+  const padVan = (model) => {
+    const namen = [];
+    for (let knoop = model; knoop; knoop = ouderModel(knoop)) namen.unshift(naamVan(knoop));
+    return namen;
+  };
+
   const naast = dirname(pad);
 
   const beschrijf = (materiaal) => {
@@ -327,6 +333,7 @@ export function leesFbx(pad) {
 
     const normaalLaag = layerLookup(child(geometry, 'LayerElementNormal'), 'Normals', 'NormalsIndex', 3);
     const uvLaag = layerLookup(child(geometry, 'LayerElementUV'), 'UV', 'UVIndex', 2);
+    const kleurLaag = layerLookup(child(geometry, 'LayerElementColor'), 'Colors', 'ColorIndex', 4);
 
     const materiaalLaag = child(geometry, 'LayerElementMaterial');
     const materiaalIndices = child(materiaalLaag, 'Materials')?.props[0];
@@ -339,7 +346,7 @@ export function leesFbx(pad) {
     const delen = new Map();
     const deelVan = (index) => {
       let deel = delen.get(index);
-      if (!deel) delen.set(index, (deel = { posities: [], normalen: [], uvs: [] }));
+      if (!deel) delen.set(index, (deel = { posities: [], normalen: [], uvs: [], kleuren: [] }));
       return deel;
     };
     let hoeken = [];
@@ -352,7 +359,8 @@ export function leesFbx(pad) {
       const p = plaats(vertices[v * 3], vertices[v * 3 + 1], vertices[v * 3 + 2]);
       const n = normaalLaag ? richt(...normaalLaag(i, v, polygoon)) : null;
       const t = uvLaag ? uvLaag(i, v, polygoon) : null;
-      return { p, n, t };
+      const c = kleurLaag ? kleurLaag(i, v, polygoon) : null;
+      return { p, n, t, c };
     };
 
     for (let i = 0; i < polygons.length; i++) {
@@ -367,6 +375,7 @@ export function leesFbx(pad) {
           else heeftNormalen = false;
           if (hoek.t) deel.uvs.push(hoek.t[0], 1 - hoek.t[1]);
           else heeftUvs = false;
+          if (hoek.c) deel.kleuren.push(...hoek.c.slice(0, 3).map((k) => k ** 2.2));
         }
       }
       hoeken = [];
@@ -385,6 +394,8 @@ export function leesFbx(pad) {
         normalen: heeftNormalen ? Float64Array.from(deel.normalen) : null,
         uvs: heeftUvs ? Float64Array.from(deel.uvs) : null,
         hoekkleuren: null,
+        fbxKleuren: deel.kleuren.length === deel.posities.length ? Float64Array.from(deel.kleuren) : null,
+        pad: padVan(model),
         indices: Uint32Array.from({ length: deel.posities.length / 3 }, (_, i) => i),
         materiaal: gevonden ?? { naam: null, textuur: null, kleur: [255, 255, 255] },
       });
