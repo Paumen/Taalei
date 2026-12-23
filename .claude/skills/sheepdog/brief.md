@@ -59,6 +59,13 @@ Open every sheet. Judge every model on four questions:
    in one colour, too many colours for the thing, a shape that is not what
    the real object looks like.
 
+Many models already fit: leave those as they are. A glitch is always fixed.
+On questions 2 to 4, change a model only for a miss you can name and that shows
+at a glance on the sheet; then fix that part fully and leave the parts that
+were fine. Polish alone (an edge a bit softer, a gradient a bit more even, a
+tone or thickness a small step off) is no reason to change a model. A clear
+miss is still fixed, doubted when you are unsure, never only noted.
+
 Close-ups when a sheet is not enough; write them under `{{dir}}/look/`:
 
     node tools/renders/render.mjs kits/workfiles/<kit>/<name>.glb --out {{dir}}/look/<name> --modes pbr,claywire --views iso,iso-back,30/-20 --sheet-only
