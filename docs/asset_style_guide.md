@@ -268,7 +268,7 @@ Glass you can see through is tagged `glass-transparent`, whatever the model; opa
 
 The parts of a `special-emissive` model that give light have a material of their own, named `glow` in `lint/variables.json`: they keep their `amber` in the dark. Amber that is paint, not light, stays on the shared material.
 
-`node tools/import/glow.mjs <glb>` sets it on every amber part; `--list` shows the parts, `--parts` picks them.
+`node tools/import/glow.mjs <glb>` sets it on every amber part; `--list` shows the parts, `--parts` picks them; `--from=<band>` takes parts of another band and makes them `amber`.
 
 ---
 
