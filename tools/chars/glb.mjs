@@ -41,19 +41,23 @@ export function meshSoups(glb) {
 
 export function islands(soup) {
   const id = new Map();
-  const parent = [];
-  const find = (x) => { while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; } return x; };
   const n = soup.pos.length / 3;
+  const parent = Array.from({ length: n / 3 }, (_, t) => t);
+  const find = (x) => { while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; } return x; };
   const vk = new Int32Array(n);
   for (let i = 0; i < n; i++) {
     const k = `${Math.round(soup.pos[3 * i] * 1e3)},${Math.round(soup.pos[3 * i + 1] * 1e3)},${Math.round(soup.pos[3 * i + 2] * 1e3)}`;
-    if (!id.has(k)) { id.set(k, parent.length); parent.push(parent.length); }
+    if (!id.has(k)) id.set(k, id.size);
     vk[i] = id.get(k);
   }
-  for (let t = 0; t < n; t += 3) { const a = find(vk[t]); parent[find(vk[t + 1])] = a; parent[find(vk[t + 2])] = a; }
+  const edges = new Map();
+  for (let i = 0; i < n; i++) {
+    const a = vk[i], b = vk[i % 3 === 2 ? i - 2 : i + 1], t = Math.floor(i / 3), k = a < b ? `${a},${b}` : `${b},${a}`;
+    if (edges.has(k)) parent[find(t)] = find(edges.get(k)); else edges.set(k, t);
+  }
   const groups = new Map();
   for (let t = 0; t < n / 3; t++) {
-    const r = find(vk[3 * t]);
+    const r = find(t);
     if (!groups.has(r)) groups.set(r, []);
     groups.get(r).push(t);
   }
