@@ -1260,5 +1260,10 @@ window.KENNEY_KITS = [
   "url": "https://grab3d.com",
   "licenseLabel": "CC0",
   "note": "Cozy Music Kit by grab3d, textured models recoloured onto the colormap."
+ },
+ {
+  "slug": "quat-animals",
+  "url": "https://quaternius.com/",
+  "note": "Quaternius; Animated Animal Pack; source zip carries no licence file."
  }
 ]
