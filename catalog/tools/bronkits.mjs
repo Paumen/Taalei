@@ -196,7 +196,7 @@ export const BRONKITS = [
   { map: 'Low_Poly_Construction', naam: 'Low Poly Construction', kit: 'lpa-construction', source: 'lpa', formaat: 'fbx' },
   { map: 'Bubbly_Bathroom_Set', naam: 'Bubbly Bathroom Set', kit: 'isa-bathroom', source: 'isa', formaat: 'glb' },
   { map: 'Low_Poly_Weapons_Blendswap', naam: 'Low-Poly Weapons (Blend Swap)', kit: null, formaat: 'glb' },
-  { map: 'Village_on_stilts', naam: 'Village on Stilts (Blend Swap)', kit: null, formaat: 'glb' },
+  { map: 'Village_on_stilts', naam: 'Village on Stilts (Blend Swap)', kit: 'stilts', formaat: 'glb' },
   { map: 'Low_Poly_Dragon', naam: 'Low-Poly Dragon (Blend Swap)', kit: 'dragon', formaat: 'glb' },
   { map: 'HighLands_Fantasy_Buildings', naam: 'HighLands Fantasy Buildings', kit: 'highlands', formaat: 'glb' },
   { map: 'Victorian_Style_House', naam: 'Victorian Style House (Blend Swap)', kit: null, formaat: 'glb' },

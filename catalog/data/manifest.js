@@ -1270,5 +1270,11 @@ window.KENNEY_KITS = [
   "slug": "melee-weapons",
   "url": null,
   "note": "Source zip with no licence file and no author named; blades, shafts and heads rebuilt from the source outlines."
+ },
+ {
+  "slug": "stilts",
+  "url": "https://blendswap.com/blends/view/64090",
+  "licenseLabel": "CC0 1.0",
+  "note": "Half-timbered village on stilts by Daniel74: houses, a warehouse with a hoist and a house with a lookout tower."
  }
 ]
