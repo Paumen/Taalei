@@ -708,8 +708,8 @@
     "0.5": 8
    },
    "smooth": {
-    "smooth": 23,
-    "none": 1
+    "smooth": 22,
+    "none": 2
    },
    "kitCheck": {
     "factor": 1.01,
@@ -33860,7 +33860,7 @@
    "name": "Small",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2537,
+   "count": 2538,
    "derived": true
   },
   {
@@ -33868,7 +33868,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2758,
+   "count": 2757,
    "derived": true
   },
   {
@@ -40361,7 +40361,7 @@
    "kit": "3dm-guns",
    "collection": "3dm",
    "name": "ak-47",
-   "hash": "f82004c64a",
+   "hash": "58c99a5470",
    "kind": "weapon-handheldweapon-ranged-firearm-rifle",
    "size": "m",
    "wdh": [
@@ -40374,14 +40374,14 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 41404,
+   "bytes": 41400,
    "vtx": 1373,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0038,
-   "minWall": 0.0048,
-   "thick": 0.1385,
+   "minTube": 0.0115,
+   "minWall": 0.0053,
+   "thick": 0.1387,
    "avgTri": 0.00008,
    "anglePct": 63,
    "pieces": 20,
@@ -40399,19 +40399,7 @@
     "metal-iron-mid",
     "wood-dark"
    ],
-   "thickRel": 0.9,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0038 wants min 0.005"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0048 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.9
   },
   {
    "kit": "3dm-guns",
@@ -40610,7 +40598,7 @@
    "kit": "3dm-guns",
    "collection": "3dm",
    "name": "flashbang",
-   "hash": "12c9588135",
+   "hash": "56662e29f6",
    "kind": "weapon-explosives",
    "size": "xs",
    "wdh": [
@@ -40628,12 +40616,12 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minTube": 0.0067,
-   "minWall": 0.0036,
-   "thick": 0.2228,
+   "minTube": 0.034,
+   "minWall": 0.0053,
+   "thick": 0.2209,
    "avgTri": 0.00004,
-   "anglePct": 49,
-   "pieces": 14,
+   "anglePct": 48,
+   "pieces": 16,
    "vpt": 1.19,
    "cells": [
     "1,1",
@@ -40656,17 +40644,12 @@
     "tba"
    ],
    "variant": "3dm-guns/flashbang",
-   "thickRel": 0.92,
+   "thickRel": 0.91,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minTube 0.0067 wants min 0.012"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0036 wants min 0.005"
+     "text": "G27 minWall 0.0053 wants min 0.006"
     }
    ]
   },
@@ -40674,7 +40657,7 @@
    "kit": "3dm-guns",
    "collection": "3dm",
    "name": "frag-grenade",
-   "hash": "f52c917dd9",
+   "hash": "3b65a92540",
    "kind": "weapon-explosives",
    "size": "xs",
    "wdh": [
@@ -40692,7 +40675,7 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minWall": 0.0044,
+   "minWall": 0.0053,
    "thick": 0.2378,
    "avgTri": 0.00004,
    "anglePct": 15,
@@ -40719,9 +40702,9 @@
    "thickRel": 0.98,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0044 wants min 0.005"
+     "text": "G27 minWall 0.0053 wants min 0.006"
     }
    ]
   },
@@ -41646,7 +41629,7 @@
    "kit": "3dm-industrial",
    "collection": "3dm",
    "name": "work-light-tripod",
-   "hash": "e13dc6fc9a",
+   "hash": "e47c85517d",
    "kind": "lighting-work",
    "size": "m",
    "wdh": [
@@ -41654,26 +41637,26 @@
     0.445,
     0.747
    ],
-   "tris": 1656,
-   "tpu": 4524,
+   "tris": 908,
+   "tpu": 2481,
    "mat": 2,
    "bands": 2,
    "calls": 2,
-   "bytes": 62876,
-   "vtx": 2122,
+   "bytes": 37420,
+   "vtx": 1223,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
+   "minEdge": 0.007,
    "minTube": 0.0199,
    "minWall": 0.0199,
-   "thick": 0.0696,
-   "avgTri": 0.0003,
-   "anglePct": 45,
-   "pieces": 27,
-   "vpt": 1.28,
+   "thick": 0.0692,
+   "avgTri": 0.00052,
+   "anglePct": 32,
+   "pieces": 29,
+   "vpt": 1.35,
    "cells": [
-    "6,0",
-    "13,3"
+    "13,3",
+    "6,0"
    ],
    "colors": [
     "#59534e",
@@ -41832,34 +41815,34 @@
    "kit": "3dm-industrial-2",
    "collection": "3dm",
    "name": "generator",
-   "hash": "490ada1e93",
+   "hash": "01ca505600",
    "kind": "infra-publicutility-generator",
    "size": "s",
    "wdh": [
     0.248,
     0.373,
-    0.264
+    0.262
    ],
-   "tris": 1525,
-   "tpu": 4446,
+   "tris": 973,
+   "tpu": 2837,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 64444,
-   "vtx": 1856,
+   "bytes": 33192,
+   "vtx": 1073,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
+   "minEdge": 0.004,
    "minTube": 0.0199,
    "minWall": 0.0119,
-   "thick": 0.2336,
-   "avgTri": 0.00048,
-   "anglePct": 89,
+   "thick": 0.2353,
+   "avgTri": 0.00075,
+   "anglePct": 88,
    "pieces": 22,
-   "vpt": 1.22,
+   "vpt": 1.1,
    "cells": [
-    "8,0",
     "13,3",
+    "8,0",
     "15,3"
    ],
    "colors": [
@@ -47887,30 +47870,30 @@
    "kit": "aq-pond",
    "collection": "aq",
    "name": "tub-metal",
-   "hash": "f51fc27461",
+   "hash": "5adc2297d2",
    "kind": "storage-bucket-tub",
    "size": "m",
    "wdh": [
-    0.557,
+    0.554,
     0.32,
     0.232
    ],
-   "tris": 1508,
-   "tpu": 4397,
+   "tris": 764,
+   "tpu": 2227,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 29008,
-   "vtx": 766,
+   "bytes": 19056,
+   "vtx": 536,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.006,
-   "minWall": 0.0104,
-   "thick": 0.2568,
-   "avgTri": 0.00062,
-   "anglePct": 39,
-   "pieces": 2,
-   "vpt": 0.51,
+   "minEdge": 0.009,
+   "minWall": 0.0195,
+   "thick": 0.2564,
+   "avgTri": 0.00077,
+   "anglePct": 53,
+   "pieces": 4,
+   "vpt": 0.7,
    "cells": [
     "15,3",
     "4,2"
@@ -59082,7 +59065,7 @@
   {
    "kit": "dungeon-2",
    "name": "floor-grate-square",
-   "hash": "5c284a3285",
+   "hash": "60fa31522f",
    "kind": "buildpart-floor-stone",
    "size": "l",
    "wdh": [
@@ -59090,24 +59073,24 @@
     1,
     0.05
    ],
-   "tris": 904,
-   "tpu": 1291,
+   "tris": 176,
+   "tpu": 251,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 37540,
-   "vtx": 1046,
+   "bytes": 10316,
+   "vtx": 320,
    "gridMod": true,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.006,
-   "minTube": 0.0393,
-   "minWall": 0.0125,
-   "thick": 0.0416,
-   "avgTri": 0.00223,
+   "minEdge": 0.008,
+   "minTube": 0.0124,
+   "minWall": 0.0124,
+   "thick": 0.0435,
+   "avgTri": 0.0125,
    "anglePct": 88,
-   "pieces": 1,
-   "vpt": 1.16,
+   "pieces": 10,
+   "vpt": 1.82,
    "cells": [
     "12,3",
     "15,3"
@@ -59122,7 +59105,7 @@
     "stone-masonry-dark"
    ],
    "variant": "dungeon-2/floor-grate-square",
-   "thickRel": 0.67
+   "thickRel": 0.7
   },
   {
    "kit": "dungeon-2",
@@ -75981,7 +75964,7 @@
     "wood-mid"
    ],
    "variant": "fs-house/door",
-   "thickRel": 1.12
+   "thickRel": 1.11
   },
   {
    "kit": "fs-house",
@@ -85764,7 +85747,7 @@
     "stone-masonry-mid"
    ],
    "variant": "fs-temple/wall-straight-door",
-   "thickRel": 1.72
+   "thickRel": 1.71
   },
   {
    "kit": "fs-temple",
@@ -85811,7 +85794,7 @@
     "stone-masonry-mid"
    ],
    "variant": "fs-temple/wall-straight-door-large",
-   "thickRel": 0.83,
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "warning",
@@ -85865,7 +85848,7 @@
     "stone-masonry-mid"
    ],
    "variant": "fs-temple/wall-straight-door-large",
-   "thickRel": 0.83,
+   "thickRel": 0.82,
    "lint": [
     {
      "level": "warning",
@@ -86039,7 +86022,7 @@
     "stone-masonry-mid"
    ],
    "variant": "fs-temple/wall-straight-door",
-   "thickRel": 1.75
+   "thickRel": 1.74
   },
   {
    "kit": "fs-temple",
@@ -105929,7 +105912,7 @@
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "stand-mixer-anim",
-   "hash": "019eacb83e",
+   "hash": "fd8bcb82b4",
    "kind": "device-householdappliance-kitchen",
    "size": "s",
    "wdh": [
@@ -105937,25 +105920,26 @@
     0.162,
     0.292
    ],
-   "tris": 1558,
-   "tpu": 4542,
+   "tris": 1150,
+   "tpu": 3353,
    "mat": 1,
    "bands": 3,
    "calls": 2,
-   "bytes": 48752,
-   "vtx": 1504,
+   "bytes": 41708,
+   "vtx": 1306,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
+   "minEdge": 0.004,
+   "minTube": 0.1162,
    "minWall": 0.0092,
-   "thick": 0.1338,
-   "avgTri": 0.00026,
-   "anglePct": 37,
-   "pieces": 8,
-   "vpt": 0.97,
+   "thick": 0.1346,
+   "avgTri": 0.00038,
+   "anglePct": 38,
+   "pieces": 14,
+   "vpt": 1.14,
    "cells": [
-    "8,0",
     "15,3",
+    "8,0",
     "13,3"
    ],
    "colors": [
@@ -105976,13 +105960,13 @@
     "spin"
    ],
    "variant": "isa-bakery/stand-mixer-anim",
-   "thickRel": 0.65
+   "thickRel": 0.66
   },
   {
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "stand-mixer",
-   "hash": "1c40080a18",
+   "hash": "1f3dbe0f6e",
    "kind": "device-householdappliance-kitchen",
    "size": "s",
    "wdh": [
@@ -105990,26 +105974,27 @@
     0.162,
     0.292
    ],
-   "tris": 1426,
-   "tpu": 4157,
+   "tris": 1132,
+   "tpu": 3300,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 43612,
-   "vtx": 1383,
+   "bytes": 37684,
+   "vtx": 1205,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minWall": 0.0091,
-   "thick": 0.1338,
-   "avgTri": 0.00028,
-   "anglePct": 37,
-   "pieces": 8,
-   "vpt": 0.97,
+   "minEdge": 0.004,
+   "minTube": 0.0791,
+   "minWall": 0.0099,
+   "thick": 0.1348,
+   "avgTri": 0.00038,
+   "anglePct": 43,
+   "pieces": 11,
+   "vpt": 1.06,
    "cells": [
-    "13,3",
     "15,3",
-    "8,0"
+    "8,0",
+    "13,3"
    ],
    "colors": [
     "#59534e",
@@ -106026,7 +106011,7 @@
     "tba"
    ],
    "variant": "isa-bakery/stand-mixer-anim",
-   "thickRel": 0.65
+   "thickRel": 0.66
   },
   {
    "kit": "isa-bakery",
@@ -108132,34 +108117,34 @@
    "kit": "isa-bathroom",
    "collection": "isa-tt",
    "name": "sink-cabinet",
-   "hash": "fff13bcbb7",
+   "hash": "09019d6d78",
    "kind": "buildpart-fixed-sink",
    "size": "m",
    "wdh": [
     0.581,
-    0.448,
-    0.575
+    0.449,
+    0.576
    ],
-   "tris": 1646,
-   "tpu": 4799,
+   "tris": 1230,
+   "tpu": 3586,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 57064,
-   "vtx": 1888,
+   "bytes": 38696,
+   "vtx": 1225,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
-   "minTube": 0.0332,
+   "minEdge": 0.005,
+   "minTube": 0.1166,
    "minWall": 0.0118,
-   "thick": 0.155,
-   "avgTri": 0.00104,
-   "anglePct": 67,
-   "pieces": 14,
-   "vpt": 1.15,
+   "thick": 0.1568,
+   "avgTri": 0.00148,
+   "anglePct": 76,
+   "pieces": 16,
+   "vpt": 1,
    "cells": [
-    "5,2",
     "4,2",
+    "5,2",
     "15,3",
     "5,0",
     "6,0"
@@ -108179,7 +108164,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.88
   },
   {
    "kit": "isa-bathroom",
@@ -112072,7 +112057,7 @@
     "wood-mid"
    ],
    "variant": "isa-bakery/door-modular",
-   "thickRel": 0.94
+   "thickRel": 0.93
   },
   {
    "kit": "isa-kitchen",
@@ -112249,7 +112234,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.11
   },
   {
    "kit": "isa-kitchen",
@@ -116300,7 +116285,7 @@
     "isa",
     "tba"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "isa-picnic",
@@ -119799,7 +119784,7 @@
     "spin"
    ],
    "variant": "isa-playground/merry-go-round-anim",
-   "thickRel": 1.08
+   "thickRel": 1.07
   },
   {
    "kit": "isa-playground",
@@ -119847,7 +119832,7 @@
     "tba"
    ],
    "variant": "isa-playground/merry-go-round-anim",
-   "thickRel": 1.11
+   "thickRel": 1.1
   },
   {
    "kit": "isa-playground",
@@ -120070,7 +120055,7 @@
     "plastic"
    ],
    "variant": "isa-playground/sandbox-round",
-   "thickRel": 0.73
+   "thickRel": 0.72
   },
   {
    "kit": "isa-playground",
@@ -120342,7 +120327,7 @@
     "tba"
    ],
    "variant": "isa-playground/seesaw-large",
-   "thickRel": 2.8
+   "thickRel": 2.79
   },
   {
    "kit": "isa-playground",
@@ -120391,7 +120376,7 @@
     "tba"
    ],
    "variant": "isa-playground/seesaw-large",
-   "thickRel": 2.16
+   "thickRel": 2.15
   },
   {
    "kit": "isa-playground",
@@ -120523,7 +120508,7 @@
     "wood-mid"
    ],
    "variant": "isa-playground/slide-a",
-   "thickRel": 1.14
+   "thickRel": 1.13
   },
   {
    "kit": "isa-playground",
@@ -120577,7 +120562,7 @@
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "spring-horse-a",
-   "hash": "13d1c41a5d",
+   "hash": "3f42a8e60a",
    "kind": "sports-play-playground",
    "size": "m",
    "wdh": [
@@ -120585,28 +120570,28 @@
     0.682,
     0.668
    ],
-   "tris": 1468,
-   "tpu": 4280,
+   "tris": 1018,
+   "tpu": 2968,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 41652,
-   "vtx": 1303,
+   "bytes": 38180,
+   "vtx": 1271,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
+   "minEdge": 0.008,
    "minWall": 0.0245,
-   "thick": 0.0685,
-   "avgTri": 0.0006,
-   "anglePct": 56,
+   "thick": 0.0687,
+   "avgTri": 0.0009,
+   "anglePct": 61,
    "pieces": 10,
-   "vpt": 0.89,
+   "vpt": 1.25,
    "cells": [
     "8,0",
     "5,2",
+    "4,2",
     "15,3",
-    "6,0",
-    "4,2"
+    "6,0"
    ],
    "colors": [
     "#1564a4",
@@ -120629,7 +120614,7 @@
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "spring-horse-b",
-   "hash": "20ec39fd58",
+   "hash": "a9b340b1b8",
    "kind": "sports-play-playground",
    "size": "m",
    "wdh": [
@@ -120637,28 +120622,28 @@
     0.682,
     0.668
    ],
-   "tris": 1468,
-   "tpu": 4280,
+   "tris": 1018,
+   "tpu": 2968,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 39396,
-   "vtx": 1209,
+   "bytes": 38180,
+   "vtx": 1271,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
+   "minEdge": 0.008,
    "minWall": 0.0245,
-   "thick": 0.0685,
-   "avgTri": 0.0006,
-   "anglePct": 56,
+   "thick": 0.0687,
+   "avgTri": 0.0009,
+   "anglePct": 61,
    "pieces": 10,
-   "vpt": 0.82,
+   "vpt": 1.25,
    "cells": [
     "4,2",
     "5,2",
+    "6,0",
     "15,3",
-    "5,0",
-    "6,0"
+    "5,0"
    ],
    "colors": [
     "#1564a4",
@@ -120675,6 +120660,7 @@
     "tba"
    ],
    "variant": "isa-playground/spring-horse-a",
+   "recolourOf": "isa-playground/spring-horse-a",
    "thickRel": 1
   },
   {
@@ -121254,7 +121240,7 @@
    ],
    "variant": "isa-playground/tire-azure",
    "recolourOf": "isa-playground/tire-azure",
-   "thickRel": 3.43
+   "thickRel": 3.42
   },
   {
    "kit": "isa-playground",
@@ -121296,7 +121282,7 @@
     "plastic"
    ],
    "variant": "isa-playground/tire-azure",
-   "thickRel": 3.43
+   "thickRel": 3.42
   },
   {
    "kit": "isa-playground",
@@ -122049,7 +122035,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "jb-kitchen",
@@ -144205,30 +144191,30 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "crate-onions",
-   "hash": "117374c2f3",
+   "hash": "5791c1b46e",
    "kind": "storage-box-crate-produce",
    "size": "m",
    "wdh": [
     0.6,
     0.6,
-    0.277
+    0.279
    ],
-   "tris": 1132,
-   "tpu": 3300,
+   "tris": 757,
+   "tpu": 2207,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 49352,
-   "vtx": 1424,
+   "bytes": 26556,
+   "vtx": 851,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.006,
+   "minEdge": 0.007,
    "minWall": 0.06,
-   "thick": 0.1191,
-   "avgTri": 0.00197,
+   "thick": 0.1154,
+   "avgTri": 0.00294,
    "anglePct": 77,
    "pieces": 9,
-   "vpt": 1.26,
+   "vpt": 1.12,
    "cells": [
     "1,0",
     "14,3"
@@ -144243,13 +144229,13 @@
     "wood-mid"
    ],
    "variant": "kay-food/crate-steak",
-   "thickRel": 1.09
+   "thickRel": 1.06
   },
   {
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "crate-potatoes",
-   "hash": "0517026588",
+   "hash": "3283b9c58a",
    "kind": "storage-box-crate-produce",
    "size": "m",
    "wdh": [
@@ -144257,22 +144243,22 @@
     0.6,
     0.29
    ],
-   "tris": 1068,
-   "tpu": 3114,
+   "tris": 544,
+   "tpu": 1586,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 25572,
-   "vtx": 734,
+   "bytes": 26272,
+   "vtx": 894,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.015,
+   "minEdge": 0.012,
    "minWall": 0.0599,
-   "thick": 0.1386,
-   "avgTri": 0.00248,
-   "anglePct": 67,
+   "thick": 0.1299,
+   "avgTri": 0.00421,
+   "anglePct": 75,
    "pieces": 10,
-   "vpt": 0.69,
+   "vpt": 1.64,
    "cells": [
     "1,0",
     "0,0"
@@ -144287,13 +144273,13 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.19
   },
   {
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "crate-steak",
-   "hash": "f13f7a7b48",
+   "hash": "e2ca11da60",
    "kind": "storage-box-crate-produce",
    "size": "m",
    "wdh": [
@@ -144301,22 +144287,22 @@
     0.6,
     0.263
    ],
-   "tris": 1188,
-   "tpu": 3464,
+   "tris": 505,
+   "tpu": 1472,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 40300,
-   "vtx": 1316,
+   "bytes": 21896,
+   "vtx": 720,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.01,
-   "minWall": 0.06,
-   "thick": 0.1286,
-   "avgTri": 0.00219,
-   "anglePct": 71,
+   "minEdge": 0.011,
+   "minWall": 0.0519,
+   "thick": 0.1269,
+   "avgTri": 0.00422,
+   "anglePct": 80,
    "pieces": 7,
-   "vpt": 1.11,
+   "vpt": 1.43,
    "cells": [
     "1,0",
     "5,2",
@@ -144333,7 +144319,7 @@
     "wood-mid"
    ],
    "variant": "kay-food/crate-steak",
-   "thickRel": 1.18
+   "thickRel": 1.17
   },
   {
    "kit": "kay-food",
@@ -171061,7 +171047,7 @@
     "wood-mid"
    ],
    "variant": "kay-proto/door-a",
-   "thickRel": 1.06
+   "thickRel": 1.05
   },
   {
    "kit": "kay-proto",
@@ -208110,7 +208096,7 @@
     "metal-iron-dark"
    ],
    "variant": "ken-furniture/door",
-   "thickRel": 0.95
+   "thickRel": 0.94
   },
   {
    "kit": "ken-furniture",
@@ -221381,7 +221367,7 @@
     "wood-mid"
    ],
    "variant": "ken-modular/door-brown-glass",
-   "thickRel": 1.25
+   "thickRel": 1.24
   },
   {
    "kit": "ken-modular",
@@ -246285,7 +246271,7 @@
     "metal-steel",
     "space"
    ],
-   "thickRel": 1.32
+   "thickRel": 1.31
   },
   {
    "kit": "ken-station",
@@ -274903,7 +274889,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.88
   },
   {
    "kit": "lpa-home",
@@ -280184,35 +280170,35 @@
   {
    "kit": "lpa-west",
    "name": "balcony-c",
-   "hash": "b73955c4e1",
+   "hash": "72ef2782d4",
    "kind": "infra-platform-stilt",
    "size": "l",
    "wdh": [
-    1.51,
-    1.51,
+    1.514,
+    1.515,
     1
    ],
-   "tris": 1116,
-   "tpu": 489,
+   "tris": 608,
+   "tpu": 265,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 66180,
-   "vtx": 2130,
+   "bytes": 29120,
+   "vtx": 992,
    "gridMod": true,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
-   "minTube": 0.0618,
+   "minEdge": 0.007,
+   "minTube": 0.0544,
    "minWall": 0.012,
-   "thick": 0.0458,
-   "avgTri": 0.00343,
-   "anglePct": 90,
+   "thick": 0.0459,
+   "avgTri": 0.00711,
+   "anglePct": 96,
    "pieces": 25,
-   "vpt": 1.91,
+   "vpt": 1.63,
    "cells": [
-    "0,0",
-    "2,0"
+    "2,0",
+    "0,0"
    ],
    "colors": [
     "#713e14",
@@ -280225,7 +280211,7 @@
     "wood-light"
    ],
    "variant": "lpa-west/balcony-with-railing-a",
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "lpa-west",
@@ -281244,7 +281230,7 @@
     "lpa",
     "metal-iron-dark"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.52
   },
   {
    "kit": "lpa-west",
@@ -286021,7 +286007,7 @@
   {
    "kit": "lpa-west",
    "name": "window-d",
-   "hash": "4c4d0de862",
+   "hash": "e65a77c6b5",
    "kind": "buildpart-wall-unit-window",
    "size": "xl",
    "wdh": [
@@ -286029,28 +286015,28 @@
     0.13,
     1
    ],
-   "tris": 1483,
-   "tpu": 3027,
+   "tris": 934,
+   "tpu": 1906,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 82132,
-   "vtx": 2611,
+   "bytes": 49612,
+   "vtx": 1764,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
-   "minTube": 0.026,
+   "minEdge": 0.005,
+   "minTube": 0.0261,
    "minWall": 0.0078,
-   "thick": 0.1035,
-   "avgTri": 0.00534,
-   "anglePct": 73,
-   "pieces": 19,
-   "vpt": 1.76,
+   "thick": 0.1034,
+   "avgTri": 0.00856,
+   "anglePct": 72,
+   "pieces": 21,
+   "vpt": 1.89,
    "cells": [
     "0,0",
     "5,2",
-    "3,2",
-    "2,0"
+    "2,0",
+    "3,2"
    ],
    "colors": [
     "#713e14",
@@ -286596,31 +286582,31 @@
   {
    "kit": "m3-base",
    "name": "anchor-01",
-   "hash": "d271f0217e",
+   "hash": "faf184b3fe",
    "kind": "resource-material-part-hook",
    "size": "m",
    "wdh": [
     0.481,
-    0.096,
+    0.098,
     0.663
    ],
-   "tris": 1213,
-   "tpu": 3536,
+   "tris": 862,
+   "tpu": 2513,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 42852,
-   "vtx": 1111,
+   "bytes": 27468,
+   "vtx": 861,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
-   "minTube": 0.0917,
-   "minWall": 0.0418,
-   "thick": 0.0746,
-   "avgTri": 0.00028,
-   "anglePct": 5,
+   "minEdge": 0.005,
+   "minTube": 0.0995,
+   "minWall": 0.0416,
+   "thick": 0.075,
+   "avgTri": 0.0004,
+   "anglePct": 19,
    "pieces": 3,
-   "vpt": 0.92,
+   "vpt": 1,
    "cells": [
     "13,3"
    ],
@@ -288052,7 +288038,7 @@
   {
    "kit": "m3-base",
    "name": "bleach-bottle-01",
-   "hash": "21f9a5186a",
+   "hash": "f75fcf4227",
    "kind": "vessel-bottle",
    "size": "s",
    "wdh": [
@@ -288060,23 +288046,23 @@
     0.154,
     0.299
    ],
-   "tris": 1184,
-   "tpu": 3452,
+   "tris": 659,
+   "tpu": 1921,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 29164,
-   "vtx": 852,
+   "bytes": 17228,
+   "vtx": 486,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minTube": 0.0308,
+   "minEdge": 0.004,
+   "minTube": 0.0309,
    "minWall": 0.0229,
-   "thick": 0.2465,
-   "avgTri": 0.00013,
+   "thick": 0.2476,
+   "avgTri": 0.00022,
    "anglePct": 17,
    "pieces": 3,
-   "vpt": 0.72,
+   "vpt": 0.74,
    "cells": [
     "4,2",
     "5,2",
@@ -288094,7 +288080,7 @@
     "plastic"
    ],
    "variant": "m3-base/bleach-bottle-01",
-   "thickRel": 0.96
+   "thickRel": 0.97
   },
   {
    "kit": "m3-base",
@@ -291390,7 +291376,7 @@
     "metal-iron-dark",
     "wood-mid"
    ],
-   "thickRel": 1.1
+   "thickRel": 1.09
   },
   {
    "kit": "m3-base",
@@ -293843,7 +293829,7 @@
   {
    "kit": "m3-base",
    "name": "dart-board",
-   "hash": "67e884793d",
+   "hash": "7af6893d2d",
    "kind": "sports-sport-target",
    "size": "m",
    "wdh": [
@@ -293856,12 +293842,12 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 90820,
+   "bytes": 90844,
    "vtx": 3192,
    "grounded": true,
    "centered": true,
    "minEdge": 0,
-   "minWall": 0.0041,
+   "minWall": 0.0054,
    "thick": 0.0717,
    "avgTri": 0.00026,
    "anglePct": 73,
@@ -293888,9 +293874,9 @@
    "thickRel": 0.72,
    "lint": [
     {
-     "level": "error",
+     "level": "warning",
      "check": "measures",
-     "text": "G27 minWall 0.0041 wants min 0.005"
+     "text": "G27 minWall 0.0054 wants min 0.006"
     }
    ]
   },
@@ -294982,7 +294968,7 @@
      }
     }
    ],
-   "thickRel": 0.93,
+   "thickRel": 0.92,
    "lint": [
     {
      "level": "warning",
@@ -298972,7 +298958,7 @@
   {
    "kit": "m3-base",
    "name": "goblet-01",
-   "hash": "a24ef56dfa",
+   "hash": "5fc04c52aa",
    "kind": "kitchenware-drinkware-goblet",
    "size": "xs",
    "wdh": [
@@ -298980,22 +298966,22 @@
     0.14,
     0.188
    ],
-   "tris": 1195,
-   "tpu": 3484,
+   "tris": 576,
+   "tpu": 1679,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 31700,
-   "vtx": 956,
+   "bytes": 15884,
+   "vtx": 450,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minWall": 0.0131,
-   "thick": 0.0857,
-   "avgTri": 0.00009,
-   "anglePct": 9,
+   "minEdge": 0.004,
+   "minWall": 0.013,
+   "thick": 0.0865,
+   "avgTri": 0.00019,
+   "anglePct": 10,
    "pieces": 1,
-   "vpt": 0.8,
+   "vpt": 0.78,
    "cells": [
     "6,0"
    ],
@@ -299132,30 +299118,30 @@
   {
    "kit": "m3-base",
    "name": "goblet-05",
-   "hash": "96408d95e5",
+   "hash": "9e8faf4744",
    "kind": "kitchenware-drinkware-goblet",
    "size": "xs",
    "wdh": [
-    0.118,
-    0.118,
+    0.117,
+    0.117,
     0.188
    ],
-   "tris": 1182,
-   "tpu": 3446,
+   "tris": 704,
+   "tpu": 2052,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 33180,
-   "vtx": 1021,
+   "bytes": 21120,
+   "vtx": 636,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minWall": 0.0073,
-   "thick": 0.087,
-   "avgTri": 0.00006,
-   "anglePct": 8,
-   "pieces": 1,
-   "vpt": 0.86,
+   "minEdge": 0.003,
+   "minWall": 0.0069,
+   "thick": 0.0872,
+   "avgTri": 0.00011,
+   "anglePct": 20,
+   "pieces": 6,
+   "vpt": 0.9,
    "cells": [
     "6,0"
    ],
@@ -301702,34 +301688,34 @@
   {
    "kit": "m3-base",
    "name": "iron-wall-light",
-   "hash": "851dfc43f3",
+   "hash": "991d833b84",
    "kind": "lighting-wall",
    "size": "m",
    "wdh": [
     0.137,
-    0.21,
+    0.209,
     0.493
    ],
-   "tris": 1364,
-   "tpu": 3977,
+   "tris": 964,
+   "tpu": 2810,
    "mat": 2,
    "bands": 3,
    "calls": 2,
-   "bytes": 63856,
-   "vtx": 1895,
+   "bytes": 39344,
+   "vtx": 1289,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
-   "minWall": 0.0141,
-   "thick": 0.1629,
-   "avgTri": 0.00019,
-   "anglePct": 8,
-   "pieces": 5,
-   "vpt": 1.39,
+   "minWall": 0.0165,
+   "thick": 0.1648,
+   "avgTri": 0.00023,
+   "anglePct": 9,
+   "pieces": 6,
+   "vpt": 1.34,
    "cells": [
     "13,3",
-    "6,0",
-    "5,2"
+    "5,2",
+    "6,0"
    ],
    "colors": [
     "#59534e",
@@ -301744,7 +301730,7 @@
     "special-emissive",
     "wax"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.16
   },
   {
    "kit": "m3-base",
@@ -301991,7 +301977,7 @@
     "metal-iron-dark",
     "modern"
    ],
-   "thickRel": 1.83
+   "thickRel": 1.82
   },
   {
    "kit": "m3-base",
@@ -319727,30 +319713,30 @@
   {
    "kit": "m3-base",
    "name": "teapot",
-   "hash": "c2f1a5cc9f",
+   "hash": "3f2966dd02",
    "kind": "kitchenware-kettle",
    "size": "s",
    "wdh": [
     0.3,
-    0.175,
+    0.173,
     0.221
    ],
-   "tris": 1158,
-   "tpu": 3376,
+   "tris": 712,
+   "tpu": 2076,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 28648,
-   "vtx": 839,
+   "bytes": 19444,
+   "vtx": 567,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0114,
-   "thick": 0.2122,
-   "avgTri": 0.00014,
-   "anglePct": 6,
+   "minEdge": 0.004,
+   "minWall": 0.0142,
+   "thick": 0.2106,
+   "avgTri": 0.00024,
+   "anglePct": 19,
    "pieces": 5,
-   "vpt": 0.72,
+   "vpt": 0.8,
    "cells": [
     "5,0"
    ],
@@ -319762,7 +319748,7 @@
     "m3",
     "tba"
    ],
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "m3-base",
@@ -329723,7 +329709,7 @@
   {
    "kit": "mint",
    "name": "corner-cabinet",
-   "hash": "ec1b0ccd8e",
+   "hash": "3b33ae9683",
    "kind": "householdfurnishing-furniture-storage-bookcase",
    "size": "l",
    "wdh": [
@@ -329731,23 +329717,23 @@
     0.168,
     0.85
    ],
-   "tris": 1396,
-   "tpu": 3352,
+   "tris": 884,
+   "tpu": 2122,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 34352,
-   "vtx": 999,
+   "bytes": 35888,
+   "vtx": 1191,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
+   "minEdge": 0.005,
    "minTube": 0.026,
    "minWall": 0.008,
    "thick": 0.1856,
-   "avgTri": 0.00143,
-   "anglePct": 95,
+   "avgTri": 0.00231,
+   "anglePct": 96,
    "pieces": 29,
-   "vpt": 0.72,
+   "vpt": 1.35,
    "cells": [
     "2,0",
     "3,2",
@@ -330688,7 +330674,7 @@
   {
    "kit": "mint",
    "name": "golden-genie-lamp",
-   "hash": "d52e56d8db",
+   "hash": "5cb3fdb227",
    "kind": "lighting-table",
    "size": "s",
    "wdh": [
@@ -330696,22 +330682,22 @@
     0.324,
     0.209
    ],
-   "tris": 1424,
-   "tpu": 4152,
+   "tris": 866,
+   "tpu": 2525,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 44240,
-   "vtx": 1063,
+   "bytes": 24952,
+   "vtx": 755,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
-   "minWall": 0.0239,
-   "thick": 0.1466,
-   "avgTri": 0.0001,
-   "anglePct": 22,
+   "minEdge": 0.001,
+   "minWall": 0.0089,
+   "thick": 0.1425,
+   "avgTri": 0.00015,
+   "anglePct": 17,
    "pieces": 5,
-   "vpt": 0.75,
+   "vpt": 0.87,
    "cells": [
     "6,0"
    ],
@@ -330722,7 +330708,7 @@
     "metal-gold",
     "modern"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.09
   },
   {
    "kit": "mint",
@@ -331303,7 +331289,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.48
+   "thickRel": 1.47
   },
   {
    "kit": "mint",
@@ -333607,7 +333593,7 @@
   {
    "kit": "mint",
    "name": "potted-tulips",
-   "hash": "211e3ec7f9",
+   "hash": "0bd018ed92",
    "kind": "biota-flora-plant-leafy-potted",
    "size": "m",
    "wdh": [
@@ -333620,13 +333606,13 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 59232,
+   "bytes": 59252,
    "vtx": 1934,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minWall": 0.0029,
-   "thick": 0.1418,
+   "minWall": 0.0055,
+   "thick": 0.1428,
    "avgTri": 0.00028,
    "anglePct": 14,
    "pieces": 10,
@@ -333649,14 +333635,7 @@
     "leaf-light",
     "special-organic"
    ],
-   "thickRel": 1.11,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0029 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.11
   },
   {
    "kit": "mint",
@@ -352433,7 +352412,7 @@
   {
    "kit": "quat-cyberpunk",
    "name": "computer-large",
-   "hash": "017f61bf42",
+   "hash": "9f7f98f39f",
    "kind": "device-controlterminal",
    "size": "l",
    "wdh": [
@@ -352441,29 +352420,29 @@
     0.359,
     1.241
    ],
-   "tris": 1718,
-   "tpu": 2825,
+   "tris": 1143,
+   "tpu": 1880,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 60640,
-   "vtx": 2028,
+   "bytes": 47868,
+   "vtx": 1638,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
    "minTube": 0.02,
-   "minWall": 0.0101,
-   "thick": 0.1647,
-   "avgTri": 0.00118,
-   "anglePct": 74,
+   "minWall": 0.0064,
+   "thick": 0.1652,
+   "avgTri": 0.00173,
+   "anglePct": 76,
    "pieces": 35,
-   "vpt": 1.18,
+   "vpt": 1.43,
    "cells": [
-    "6,0",
-    "15,3",
     "6,1",
+    "5,2",
+    "15,3",
     "4,2",
-    "5,2"
+    "6,0"
    ],
    "colors": [
     "#1564a4",
@@ -355324,7 +355303,7 @@
     "wood-mid"
    ],
    "variant": "quat-dun-1/arch-door",
-   "thickRel": 0.81,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "warning",
@@ -355380,7 +355359,7 @@
     "wood-mid"
    ],
    "variant": "quat-dun-1/arch-door",
-   "thickRel": 0.81,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "warning",
@@ -357396,7 +357375,7 @@
   {
    "kit": "quat-essentials",
    "name": "mine",
-   "hash": "038653ee91",
+   "hash": "324d54293d",
    "kind": "weapon-explosives",
    "size": "s",
    "wdh": [
@@ -357404,26 +357383,26 @@
     0.213,
     0.249
    ],
-   "tris": 1678,
-   "tpu": 4892,
+   "tris": 1296,
+   "tpu": 3778,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 64000,
-   "vtx": 2179,
+   "bytes": 51772,
+   "vtx": 1765,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0194,
    "minWall": 0.0062,
-   "thick": 0.0914,
-   "avgTri": 0.00007,
-   "anglePct": 48,
-   "pieces": 13,
-   "vpt": 1.3,
+   "thick": 0.0912,
+   "avgTri": 0.0001,
+   "anglePct": 52,
+   "pieces": 19,
+   "vpt": 1.36,
    "cells": [
-    "15,3",
     "6,1",
+    "15,3",
     "6,0"
    ],
    "colors": [
@@ -357646,35 +357625,35 @@
   {
    "kit": "quat-essentials",
    "name": "satellite-dish",
-   "hash": "b97916ea29",
+   "hash": "5ba5e4e30e",
    "kind": "infra-publicutility-antenna",
    "size": "l",
    "wdh": [
-    0.494,
+    0.497,
     0.684,
-    0.981
+    0.983
    ],
-   "tris": 1183,
-   "tpu": 2461,
+   "tris": 779,
+   "tpu": 1617,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 52700,
-   "vtx": 1534,
+   "bytes": 29192,
+   "vtx": 951,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minTube": 0.0339,
    "minWall": 0.0149,
-   "thick": 0.0638,
-   "avgTri": 0.00086,
+   "thick": 0.0635,
+   "avgTri": 0.00131,
    "anglePct": 37,
    "pieces": 13,
-   "vpt": 1.3,
+   "vpt": 1.22,
    "cells": [
+    "5,2",
     "6,1",
     "15,3",
-    "5,2",
     "8,0"
    ],
    "colors": [
@@ -357691,7 +357670,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.59
   },
   {
    "kit": "quat-essentials",
@@ -359529,7 +359508,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "fishing-rod-b",
-   "hash": "67dda3033f",
+   "hash": "6c101dc974",
    "kind": "handheldtool-field-rod",
    "size": "m",
    "wdh": [
@@ -359548,11 +359527,11 @@
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.0065,
-   "minWall": 0.0042,
+   "minWall": 0.0052,
    "thick": 0.1646,
    "avgTri": 0.00007,
-   "anglePct": 26,
-   "pieces": 29,
+   "anglePct": 25,
+   "pieces": 33,
    "vpt": 0.96,
    "cells": [
     "8,0",
@@ -359576,14 +359555,7 @@
     "textile-rope"
    ],
    "variant": "quat-fishing/fishing-rod-b",
-   "thickRel": 0.71,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0042 wants min 0.005"
-    }
-   ]
+   "thickRel": 0.71
   },
   {
    "kit": "quat-fishing",
@@ -364225,7 +364197,7 @@
     "wood-dark"
    ],
    "variant": "quat-furniture/door-a",
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "quat-furniture",
@@ -366068,7 +366040,7 @@
     "special-emissive"
    ],
    "variant": "quat-interior/ceiling-light-dome",
-   "thickRel": 1.8
+   "thickRel": 1.79
   },
   {
    "kit": "quat-interior",
@@ -367050,7 +367022,7 @@
     "qua"
    ],
    "variant": "quat-interior/door-panelled",
-   "thickRel": 1.27
+   "thickRel": 1.26
   },
   {
    "kit": "quat-interior",
@@ -370659,7 +370631,7 @@
     "wood-mid"
    ],
    "variant": "quat-medieval/door-round",
-   "thickRel": 1.03
+   "thickRel": 1.02
   },
   {
    "kit": "quat-medieval",
@@ -370711,7 +370683,7 @@
     "wood-mid"
    ],
    "variant": "quat-medieval/door-round",
-   "thickRel": 1.07
+   "thickRel": 1.06
   },
   {
    "kit": "quat-medieval",
@@ -372914,7 +372886,7 @@
     "space"
    ],
    "variant": "quat-megakit/door-metal",
-   "thickRel": 0.55
+   "thickRel": 0.54
   },
   {
    "kit": "quat-megakit",
@@ -373866,31 +373838,31 @@
   {
    "kit": "quat-megakit",
    "name": "rail-round-big",
-   "hash": "072f44c5d2",
+   "hash": "a5ef269eb5",
    "kind": "barrier-railing",
    "size": "l",
    "wdh": [
-    1.05,
-    1.063,
+    1.049,
+    1.062,
     0.3
    ],
-   "tris": 1250,
-   "tpu": 1600,
+   "tris": 556,
+   "tpu": 713,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 35892,
-   "vtx": 1115,
+   "bytes": 16104,
+   "vtx": 461,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minTube": 0.0557,
-   "minWall": 0.0394,
-   "thick": 0.0396,
-   "avgTri": 0.00049,
-   "anglePct": 3,
+   "minEdge": 0.005,
+   "minTube": 0.0627,
+   "minWall": 0.0397,
+   "thick": 0.0394,
+   "avgTri": 0.00113,
+   "anglePct": 21,
    "pieces": 4,
-   "vpt": 0.89,
+   "vpt": 0.83,
    "cells": [
     "15,3"
    ],
@@ -373908,31 +373880,31 @@
   {
    "kit": "quat-megakit",
    "name": "rail-round-small",
-   "hash": "d3bdbaa27b",
+   "hash": "cdbabb1af2",
    "kind": "barrier-railing",
    "size": "m",
    "wdh": [
-    0.546,
-    0.539,
+    0.545,
+    0.538,
     0.3
    ],
-   "tris": 1060,
-   "tpu": 3090,
+   "tris": 467,
+   "tpu": 1362,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 32120,
-   "vtx": 1005,
+   "bytes": 14884,
+   "vtx": 432,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
-   "minTube": 0.0563,
-   "minWall": 0.0394,
-   "thick": 0.0515,
-   "avgTri": 0.00034,
-   "anglePct": 6,
+   "minEdge": 0.009,
+   "minTube": 0.0627,
+   "minWall": 0.0396,
+   "thick": 0.0518,
+   "avgTri": 0.00077,
+   "anglePct": 19,
    "pieces": 4,
-   "vpt": 0.95,
+   "vpt": 0.93,
    "cells": [
     "15,3"
    ],
@@ -373945,7 +373917,7 @@
     "space"
    ],
    "variant": "quat-megakit/rail-round-big",
-   "thickRel": 0.48
+   "thickRel": 0.49
   },
   {
    "kit": "quat-megakit",
@@ -385248,7 +385220,7 @@
     "metal-steel",
     "qua"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.94
   },
   {
    "kit": "quat-props",
@@ -385831,30 +385803,30 @@
   {
    "kit": "quat-props",
    "name": "pot",
-   "hash": "ff2f1d9f9e",
+   "hash": "01a86ed73d",
    "kind": "kitchenware-cookpot",
-   "size": "m",
+   "size": "s",
    "wdh": [
-    0.401,
+    0.394,
     0.328,
     0.157
    ],
-   "tris": 1336,
-   "tpu": 3895,
+   "tris": 800,
+   "tpu": 2332,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 32396,
-   "vtx": 954,
+   "bytes": 24364,
+   "vtx": 751,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
-   "minWall": 0.0108,
-   "thick": 0.0695,
-   "avgTri": 0.00033,
-   "anglePct": 26,
+   "minEdge": 0.006,
+   "minWall": 0.0096,
+   "thick": 0.069,
+   "avgTri": 0.00055,
+   "anglePct": 27,
    "pieces": 7,
-   "vpt": 0.71,
+   "vpt": 0.94,
    "cells": [
     "6,1"
    ],
@@ -385866,7 +385838,7 @@
     "qua",
     "tba"
    ],
-   "thickRel": 0.41
+   "thickRel": 0.4
   },
   {
    "kit": "quat-props",
@@ -386079,30 +386051,30 @@
   {
    "kit": "quat-props",
    "name": "rope-3",
-   "hash": "f0a17961f4",
+   "hash": "cbbb7c172d",
    "kind": "resource-material-stock-rope",
    "size": "m",
    "wdh": [
-    0.542,
-    0.422,
-    0.049
+    0.54,
+    0.421,
+    0.048
    ],
-   "tris": 1729,
-   "tpu": 5041,
+   "tris": 966,
+   "tpu": 2816,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 70108,
-   "vtx": 1990,
+   "bytes": 38072,
+   "vtx": 1276,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.007,
-   "minWall": 0.0264,
-   "thick": 0.0536,
-   "avgTri": 0.00014,
-   "anglePct": 4,
+   "minEdge": 0.011,
+   "minWall": 0.026,
+   "thick": 0.0549,
+   "avgTri": 0.00026,
+   "anglePct": 27,
    "pieces": 1,
-   "vpt": 1.15,
+   "vpt": 1.32,
    "cells": [
     "14,2"
    ],
@@ -386114,7 +386086,7 @@
     "textile-rope"
    ],
    "variant": "quat-props/rope-1",
-   "thickRel": 0.72
+   "thickRel": 0.74
   },
   {
    "kit": "quat-props",
@@ -389349,30 +389321,30 @@
   {
    "kit": "quat-rpg",
    "name": "potion-1-filled",
-   "hash": "333d0d3c78",
+   "hash": "ad1ad4a436",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
     0.174,
     0.174,
-    0.249
+    0.248
    ],
-   "tris": 1060,
-   "tpu": 3090,
+   "tris": 630,
+   "tpu": 1837,
    "mat": 2,
    "bands": 2,
    "calls": 2,
-   "bytes": 21288,
-   "vtx": 599,
+   "bytes": 15700,
+   "vtx": 441,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0062,
-   "thick": 0.2598,
-   "avgTri": 0.00025,
-   "anglePct": 8,
+   "minEdge": 0.005,
+   "minWall": 0.0051,
+   "thick": 0.2559,
+   "avgTri": 0.00041,
+   "anglePct": 15,
    "pieces": 2,
-   "vpt": 0.57,
+   "vpt": 0.7,
    "cells": [
     "8,0",
     "14,3"
@@ -389392,7 +389364,14 @@
    "alpha": true,
    "pbr": true,
    "variant": "quat-rpg/potion-1-filled",
-   "thickRel": 1.12
+   "thickRel": 1.11,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0051 wants min 0.006"
+    }
+   ]
   },
   {
    "kit": "quat-rpg",
@@ -389583,7 +389562,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-2-empty",
-   "hash": "8c3d4d53f7",
+   "hash": "c329e06088",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -389591,22 +389570,22 @@
     0.227,
     0.315
    ],
-   "tris": 1046,
-   "tpu": 3050,
+   "tris": 606,
+   "tpu": 1767,
    "mat": 2,
    "bands": 1,
    "calls": 2,
-   "bytes": 19700,
-   "vtx": 543,
+   "bytes": 13056,
+   "vtx": 343,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0069,
-   "thick": 0.2604,
-   "avgTri": 0.00034,
-   "anglePct": 0,
+   "minEdge": 0.006,
+   "minWall": 0.0065,
+   "thick": 0.2561,
+   "avgTri": 0.00057,
+   "anglePct": 5,
    "pieces": 1,
-   "vpt": 0.52,
+   "vpt": 0.57,
    "cells": [
     "14,3"
    ],
@@ -389623,12 +389602,12 @@
    "alpha": true,
    "pbr": true,
    "variant": "quat-rpg/potion-1-filled",
-   "thickRel": 1.12
+   "thickRel": 1.11
   },
   {
    "kit": "quat-rpg",
    "name": "potion-2-filled",
-   "hash": "0881744682",
+   "hash": "ad4edbee69",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -389636,22 +389615,22 @@
     0.227,
     0.315
    ],
-   "tris": 1220,
-   "tpu": 3557,
+   "tris": 702,
+   "tpu": 2047,
    "mat": 2,
    "bands": 2,
    "calls": 2,
-   "bytes": 23912,
-   "vtx": 680,
+   "bytes": 16276,
+   "vtx": 453,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0068,
-   "thick": 0.2604,
-   "avgTri": 0.00039,
-   "anglePct": 8,
+   "minEdge": 0.006,
+   "minWall": 0.0071,
+   "thick": 0.2561,
+   "avgTri": 0.00065,
+   "anglePct": 11,
    "pieces": 2,
-   "vpt": 0.56,
+   "vpt": 0.65,
    "cells": [
     "1,1",
     "14,3"
@@ -389671,12 +389650,12 @@
    "alpha": true,
    "pbr": true,
    "variant": "quat-rpg/potion-1-filled",
-   "thickRel": 1.12
+   "thickRel": 1.11
   },
   {
    "kit": "quat-rpg",
    "name": "potion-3-empty",
-   "hash": "72ab181238",
+   "hash": "dedad30603",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -389684,20 +389663,20 @@
     0.186,
     0.316
    ],
-   "tris": 1214,
-   "tpu": 3539,
+   "tris": 694,
+   "tpu": 2023,
    "mat": 2,
    "bands": 1,
    "calls": 2,
-   "bytes": 23636,
-   "vtx": 687,
+   "bytes": 14732,
+   "vtx": 399,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0086,
-   "thick": 0.2356,
-   "avgTri": 0.00021,
-   "anglePct": 2,
+   "minEdge": 0.007,
+   "minWall": 0.0077,
+   "thick": 0.2332,
+   "avgTri": 0.00036,
+   "anglePct": 5,
    "pieces": 1,
    "vpt": 0.57,
    "cells": [
@@ -389716,7 +389695,7 @@
    "alpha": true,
    "pbr": true,
    "variant": "quat-rpg/potion-3-filled",
-   "thickRel": 1.02
+   "thickRel": 1.01
   },
   {
    "kit": "quat-rpg",
@@ -389862,7 +389841,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-5-empty",
-   "hash": "1cb91183e7",
+   "hash": "feea97e954",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -389870,22 +389849,22 @@
     0.183,
     0.317
    ],
-   "tris": 1210,
-   "tpu": 3528,
+   "tris": 678,
+   "tpu": 1977,
    "mat": 2,
    "bands": 1,
    "calls": 2,
-   "bytes": 22340,
-   "vtx": 625,
+   "bytes": 16864,
+   "vtx": 511,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0076,
-   "thick": 0.2319,
-   "avgTri": 0.00023,
+   "minEdge": 0.006,
+   "minWall": 0.0096,
+   "thick": 0.2317,
+   "avgTri": 0.0004,
    "anglePct": 1,
    "pieces": 1,
-   "vpt": 0.52,
+   "vpt": 0.75,
    "cells": [
     "14,3"
    ],
@@ -389907,7 +389886,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-5-filled",
-   "hash": "c60dbc6120",
+   "hash": "cba7bf2caf",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -389915,22 +389894,22 @@
     0.183,
     0.317
    ],
-   "tris": 1398,
-   "tpu": 4076,
+   "tris": 802,
+   "tpu": 2338,
    "mat": 2,
    "bands": 2,
    "calls": 2,
-   "bytes": 26804,
-   "vtx": 769,
+   "bytes": 19588,
+   "vtx": 585,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0076,
-   "thick": 0.2319,
-   "avgTri": 0.00024,
-   "anglePct": 2,
+   "minEdge": 0.005,
+   "minWall": 0.0086,
+   "thick": 0.234,
+   "avgTri": 0.00042,
+   "anglePct": 3,
    "pieces": 2,
-   "vpt": 0.55,
+   "vpt": 0.73,
    "cells": [
     "4,2",
     "14,3"
@@ -389950,12 +389929,12 @@
    "alpha": true,
    "pbr": true,
    "variant": "quat-rpg/potion-3-filled",
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "quat-rpg",
    "name": "potion-6-empty",
-   "hash": "70e7b8279d",
+   "hash": "d90345339b",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -389963,22 +389942,22 @@
     0.183,
     0.387
    ],
-   "tris": 1358,
-   "tpu": 3959,
+   "tris": 640,
+   "tpu": 1866,
    "mat": 2,
    "bands": 1,
    "calls": 2,
-   "bytes": 24780,
-   "vtx": 704,
+   "bytes": 16228,
+   "vtx": 492,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0075,
-   "thick": 0.2255,
-   "avgTri": 0.00022,
-   "anglePct": 1,
+   "minEdge": 0.004,
+   "minWall": 0.0087,
+   "thick": 0.2259,
+   "avgTri": 0.00046,
+   "anglePct": 3,
    "pieces": 1,
-   "vpt": 0.52,
+   "vpt": 0.77,
    "cells": [
     "14,3"
    ],
@@ -389995,7 +389974,7 @@
    "alpha": true,
    "pbr": true,
    "variant": "quat-rpg/potion-6-filled",
-   "thickRel": 0.97
+   "thickRel": 0.98
   },
   {
    "kit": "quat-rpg",
@@ -390186,7 +390165,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-8-filled",
-   "hash": "53cc6d4b5d",
+   "hash": "98271caaf6",
    "kind": "vessel-bottle-vial",
    "size": "xs",
    "wdh": [
@@ -390194,22 +390173,22 @@
     0.182,
     0.176
    ],
-   "tris": 1184,
-   "tpu": 3452,
+   "tris": 688,
+   "tpu": 2006,
    "mat": 2,
    "bands": 2,
    "calls": 2,
-   "bytes": 23696,
-   "vtx": 668,
+   "bytes": 16816,
+   "vtx": 476,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minWall": 0.0071,
-   "thick": 0.1694,
-   "avgTri": 0.00015,
-   "anglePct": 1,
+   "thick": 0.1699,
+   "avgTri": 0.00026,
+   "anglePct": 2,
    "pieces": 2,
-   "vpt": 0.56,
+   "vpt": 0.69,
    "cells": [
     "8,0",
     "14,3"
@@ -390279,7 +390258,7 @@
   {
    "kit": "quat-rpg",
    "name": "potion-9-filled",
-   "hash": "5347aedaca",
+   "hash": "72d30e8746",
    "kind": "vessel-bottle-vial",
    "size": "s",
    "wdh": [
@@ -390287,22 +390266,22 @@
     0.325,
     0.333
    ],
-   "tris": 1148,
-   "tpu": 3347,
+   "tris": 804,
+   "tpu": 2344,
    "mat": 2,
    "bands": 2,
    "calls": 2,
-   "bytes": 22448,
-   "vtx": 628,
+   "bytes": 18944,
+   "vtx": 544,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0123,
-   "thick": 0.2456,
-   "avgTri": 0.00064,
-   "anglePct": 13,
+   "minEdge": 0.005,
+   "minWall": 0.0104,
+   "thick": 0.244,
+   "avgTri": 0.00091,
+   "anglePct": 10,
    "pieces": 2,
-   "vpt": 0.55,
+   "vpt": 0.68,
    "cells": [
     "1,1",
     "14,3"
@@ -390322,7 +390301,7 @@
    "alpha": true,
    "pbr": true,
    "variant": "quat-rpg/potion-8-filled",
-   "thickRel": 1.06
+   "thickRel": 1.05
   },
   {
    "kit": "quat-rpg",
@@ -395438,7 +395417,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.17
+   "thickRel": 1.16
   },
   {
    "kit": "quat-scifi-mod",
@@ -406028,12 +406007,12 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.46,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -409267,7 +409246,7 @@
     "wood-dark"
    ],
    "variant": "quat-textured/door-1",
-   "thickRel": 1.14
+   "thickRel": 1.13
   },
   {
    "kit": "quat-textured",
@@ -409308,7 +409287,7 @@
     "wood-dark"
    ],
    "variant": "quat-textured/door-1",
-   "thickRel": 1.26
+   "thickRel": 1.25
   },
   {
    "kit": "quat-textured",
@@ -409349,7 +409328,7 @@
     "wood-dark"
    ],
    "variant": "quat-textured/door-1",
-   "thickRel": 1.47
+   "thickRel": 1.46
   },
   {
    "kit": "quat-textured",
@@ -409483,7 +409462,7 @@
     "wood-dark"
    ],
    "variant": "quat-textured/door-1",
-   "thickRel": 1.33
+   "thickRel": 1.32
   },
   {
    "kit": "quat-textured",
@@ -409527,7 +409506,7 @@
     "wood-dark"
    ],
    "variant": "quat-textured/door-1",
-   "thickRel": 1.45
+   "thickRel": 1.44
   },
   {
    "kit": "quat-textured",
@@ -421678,34 +421657,34 @@
    "kit": "rgp-medieval",
    "collection": "rgp",
    "name": "door-arch",
-   "hash": "ffe7f72254",
+   "hash": "b6304cbdec",
    "kind": "buildpart-fixed-door-single",
    "size": "l",
    "wdh": [
-    0.619,
+    0.618,
     0.196,
     0.954
    ],
-   "tris": 1131,
-   "tpu": 2419,
+   "tris": 476,
+   "tpu": 1018,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 40376,
-   "vtx": 1330,
+   "bytes": 16572,
+   "vtx": 501,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
+   "minEdge": 0.004,
    "minTube": 0.026,
    "minWall": 0.0065,
-   "thick": 0.0891,
-   "avgTri": 0.00346,
-   "anglePct": 83,
-   "pieces": 24,
-   "vpt": 1.18,
+   "thick": 0.0984,
+   "avgTri": 0.0066,
+   "anglePct": 89,
+   "pieces": 12,
+   "vpt": 1.05,
    "cells": [
-    "0,0",
     "14,3",
+    "0,0",
     "6,1"
    ],
    "colors": [
@@ -421720,7 +421699,7 @@
     "tba",
     "wood-light"
    ],
-   "thickRel": 0.91
+   "thickRel": 1
   },
   {
    "kit": "rgp-medieval",
@@ -434776,7 +434755,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.21
   },
   {
    "kit": "sq-bowling",
@@ -435698,7 +435677,7 @@
    "kit": "sq-carwash",
    "collection": "sq-props",
    "name": "brush-arch",
-   "hash": "f52339f7f6",
+   "hash": "d4cbfc0d9a",
    "kind": "device-workmachine-line-carwash",
    "size": "l",
    "wdh": [
@@ -435706,29 +435685,29 @@
     0.234,
     0.806
    ],
-   "tris": 1384,
-   "tpu": 3504,
+   "tris": 908,
+   "tpu": 2299,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 35760,
-   "vtx": 1078,
+   "bytes": 32760,
+   "vtx": 1072,
    "grounded": true,
    "centered": true,
    "minEdge": 0.01,
-   "minTube": 0.08,
+   "minTube": 0.0779,
    "minWall": 0.034,
-   "thick": 0.0877,
-   "avgTri": 0.00159,
-   "anglePct": 76,
+   "thick": 0.0866,
+   "avgTri": 0.00246,
+   "anglePct": 77,
    "pieces": 17,
-   "vpt": 0.78,
+   "vpt": 1.18,
    "cells": [
     "6,1",
-    "5,2",
     "8,0",
-    "4,2",
-    "13,3"
+    "5,2",
+    "13,3",
+    "4,2"
    ],
    "colors": [
     "#1564a4",
@@ -435948,7 +435927,7 @@
    "kit": "sq-carwash",
    "collection": "sq-props",
    "name": "side-brushes",
-   "hash": "1a2cc38d99",
+   "hash": "b159a6aeef",
    "kind": "device-workmachine-line-carwash",
    "size": "l",
    "wdh": [
@@ -435956,23 +435935,23 @@
     0.305,
     0.735
    ],
-   "tris": 1688,
-   "tpu": 4687,
+   "tris": 1128,
+   "tpu": 3132,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 44836,
-   "vtx": 1380,
+   "bytes": 39364,
+   "vtx": 1292,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.008,
+   "minEdge": 0.01,
    "minTube": 0.0289,
    "minWall": 0.0289,
-   "thick": 0.0755,
-   "avgTri": 0.00158,
-   "anglePct": 76,
-   "pieces": 18,
-   "vpt": 0.82,
+   "thick": 0.0747,
+   "avgTri": 0.00223,
+   "anglePct": 77,
+   "pieces": 20,
+   "vpt": 1.15,
    "cells": [
     "6,1",
     "5,2",
@@ -436730,7 +436709,7 @@
    "kit": "sq-fastfood",
    "collection": "sq-props",
    "name": "drive-thru",
-   "hash": "38e2435b16",
+   "hash": "babc7bf6ff",
    "kind": "buildpart-wall-unit-window",
    "size": "l",
    "wdh": [
@@ -436738,30 +436717,30 @@
     0.24,
     1.004
    ],
-   "tris": 960,
-   "tpu": 1951,
+   "tris": 553,
+   "tpu": 1124,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 56820,
-   "vtx": 2061,
+   "bytes": 33952,
+   "vtx": 1207,
    "gridMod": true,
    "grounded": true,
    "centered": true,
    "minEdge": 0.012,
-   "minTube": 0.0609,
-   "minWall": 0.0593,
+   "minTube": 0.0292,
+   "minWall": 0.0615,
    "thick": 0.0893,
-   "avgTri": 0.00488,
-   "anglePct": 69,
+   "avgTri": 0.00679,
+   "anglePct": 72,
    "pieces": 29,
-   "vpt": 2.15,
+   "vpt": 2.18,
    "cells": [
-    "0,0",
     "13,3",
+    "0,0",
     "15,3",
-    "6,1",
-    "3,2"
+    "3,2",
+    "6,1"
    ],
    "colors": [
     "#3a3e4b",
@@ -437071,7 +437050,7 @@
     "textile-cloth-dark"
    ],
    "variant": "sq-gym/flat-bench",
-   "thickRel": 1.07
+   "thickRel": 1.06
   },
   {
    "kit": "sq-gym",
@@ -437125,7 +437104,7 @@
    "kit": "sq-gym",
    "collection": "sq-props",
    "name": "plate-tree",
-   "hash": "c83099c84c",
+   "hash": "1f55241675",
    "kind": "sports-sport-gear-gym",
    "size": "m",
    "wdh": [
@@ -437133,28 +437112,28 @@
     0.272,
     0.534
    ],
-   "tris": 1670,
-   "tpu": 4869,
+   "tris": 1042,
+   "tpu": 3038,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 64436,
-   "vtx": 1780,
+   "bytes": 36168,
+   "vtx": 1178,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minTube": 0.0604,
    "minWall": 0.0175,
-   "thick": 0.1267,
-   "avgTri": 0.00036,
-   "anglePct": 78,
+   "thick": 0.1268,
+   "avgTri": 0.00063,
+   "anglePct": 91,
    "pieces": 18,
-   "vpt": 1.07,
+   "vpt": 1.13,
    "cells": [
     "13,3",
+    "1,1",
     "8,0",
     "4,2",
-    "1,1",
     "6,0"
    ],
    "colors": [
@@ -437171,7 +437150,7 @@
     "sq",
     "tba"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.94
   },
   {
    "kit": "sq-gym",
@@ -437221,12 +437200,12 @@
     "plastic",
     "sq"
    ],
-   "thickRel": 0.39,
+   "thickRel": 0.38,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.39 wants min 0.5"
+     "text": "I01 thickRel 0.38 wants min 0.5"
     }
    ]
   },
@@ -438149,7 +438128,7 @@
     "tba"
    ],
    "specialBand": "5,2",
-   "thickRel": 3.76
+   "thickRel": 3.75
   },
   {
    "kit": "sq-pool",
@@ -438547,7 +438526,7 @@
    "kit": "sq-rink",
    "collection": "sq-props",
    "name": "light-bar",
-   "hash": "92c70240e7",
+   "hash": "624c0b67fe",
    "kind": "lighting-ceiling",
    "size": "m",
    "wdh": [
@@ -438555,28 +438534,28 @@
     0.054,
     0.215
    ],
-   "tris": 1133,
-   "tpu": 3303,
+   "tris": 808,
+   "tpu": 2356,
    "mat": 2,
    "bands": 4,
    "calls": 2,
-   "bytes": 63848,
-   "vtx": 2009,
+   "bytes": 38140,
+   "vtx": 1276,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
+   "minEdge": 0.003,
    "minTube": 0.0277,
    "minWall": 0.0211,
-   "thick": 0.1249,
-   "avgTri": 0.00021,
-   "anglePct": 43,
-   "pieces": 23,
-   "vpt": 1.77,
+   "thick": 0.125,
+   "avgTri": 0.00029,
+   "anglePct": 48,
+   "pieces": 27,
+   "vpt": 1.58,
    "cells": [
     "6,1",
+    "8,0",
     "13,3",
-    "6,0",
-    "8,0"
+    "6,0"
    ],
    "colors": [
     "#3a3e4b",
@@ -438997,36 +438976,36 @@
    "kit": "sq-studio",
    "collection": "sq-props",
    "name": "amp-stack",
-   "hash": "b263aa4e78",
+   "hash": "07531ca64e",
    "kind": "device-consumerelectronics-audio-speaker",
    "size": "m",
    "wdh": [
     0.42,
-    0.207,
+    0.205,
     0.601
    ],
-   "tris": 1671,
-   "tpu": 4872,
+   "tris": 1226,
+   "tpu": 3574,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 82528,
-   "vtx": 2952,
+   "bytes": 55924,
+   "vtx": 1955,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
    "minTube": 0.0272,
-   "minWall": 0.0192,
-   "thick": 0.1878,
-   "avgTri": 0.00072,
-   "anglePct": 80,
+   "minWall": 0.0217,
+   "thick": 0.1876,
+   "avgTri": 0.00095,
+   "anglePct": 84,
    "pieces": 42,
-   "vpt": 1.77,
+   "vpt": 1.59,
    "cells": [
-    "13,3",
-    "5,2",
     "6,0",
-    "6,1"
+    "13,3",
+    "6,1",
+    "5,2"
    ],
    "colors": [
     "#3a3e4b",
@@ -446395,7 +446374,7 @@
   {
    "kit": "styloo-furniture",
    "name": "chair-a",
-   "hash": "9680b2c0c6",
+   "hash": "5499d4a940",
    "kind": "householdfurnishing-furniture-seating-chair",
    "size": "m",
    "wdh": [
@@ -446403,22 +446382,23 @@
     0.207,
     0.404
    ],
-   "tris": 910,
-   "tpu": 2653,
+   "tris": 420,
+   "tpu": 1224,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 35500,
-   "vtx": 957,
+   "bytes": 15840,
+   "vtx": 488,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
-   "minWall": 0.0192,
-   "thick": 0.1271,
-   "avgTri": 0.00029,
+   "minEdge": 0.008,
+   "minTube": 0.0128,
+   "minWall": 0.0128,
+   "thick": 0.1272,
+   "avgTri": 0.00064,
    "anglePct": 47,
-   "pieces": 6,
-   "vpt": 1.05,
+   "pieces": 8,
+   "vpt": 1.16,
    "cells": [
     "1,0"
    ],
@@ -446435,30 +446415,31 @@
   {
    "kit": "styloo-furniture",
    "name": "chair-b",
-   "hash": "eb4bf7d744",
+   "hash": "a8d93e68e4",
    "kind": "householdfurnishing-furniture-seating-chair",
    "size": "m",
    "wdh": [
     0.2,
-    0.208,
+    0.207,
     0.403
    ],
-   "tris": 912,
-   "tpu": 2659,
+   "tris": 421,
+   "tpu": 1227,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 35692,
-   "vtx": 964,
+   "bytes": 16240,
+   "vtx": 503,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
-   "minWall": 0.0133,
-   "thick": 0.1347,
-   "avgTri": 0.00028,
-   "anglePct": 50,
-   "pieces": 6,
-   "vpt": 1.06,
+   "minEdge": 0.009,
+   "minTube": 0.0128,
+   "minWall": 0.0128,
+   "thick": 0.1345,
+   "avgTri": 0.00061,
+   "anglePct": 52,
+   "pieces": 8,
+   "vpt": 1.19,
    "cells": [
     "1,0"
    ],
@@ -446475,7 +446456,7 @@
   {
    "kit": "styloo-furniture",
    "name": "chair-c",
-   "hash": "9db7e7eb3f",
+   "hash": "7b66e54f27",
    "kind": "householdfurnishing-furniture-seating-chair",
    "size": "m",
    "wdh": [
@@ -446483,22 +446464,23 @@
     0.215,
     0.403
    ],
-   "tris": 915,
-   "tpu": 2668,
+   "tris": 425,
+   "tpu": 1239,
    "mat": 1,
    "bands": 1,
    "calls": 1,
-   "bytes": 35588,
-   "vtx": 958,
+   "bytes": 16092,
+   "vtx": 497,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.004,
-   "minWall": 0.0165,
-   "thick": 0.1298,
-   "avgTri": 0.00029,
+   "minEdge": 0.008,
+   "minTube": 0.0128,
+   "minWall": 0.0127,
+   "thick": 0.1299,
+   "avgTri": 0.00062,
    "anglePct": 50,
-   "pieces": 6,
-   "vpt": 1.05,
+   "pieces": 8,
+   "vpt": 1.17,
    "cells": [
     "1,0"
    ],
@@ -454481,7 +454463,7 @@
   {
    "kit": "styloo-school",
    "name": "school-bus",
-   "hash": "1c0f0af0fd",
+   "hash": "f20e2d7789",
    "kind": "vehicle-land-truck",
    "size": "xl",
    "wdh": [
@@ -454499,8 +454481,8 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minTube": 0.0049,
-   "minWall": 0.0038,
+   "minTube": 0.0314,
+   "minWall": 0.0061,
    "thick": 0.3045,
    "avgTri": 0.00238,
    "anglePct": 71,
@@ -454533,19 +454515,7 @@
     "special-emissive",
     "sty"
    ],
-   "thickRel": 1.45,
-   "lint": [
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minTube 0.0049 wants min 0.012"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0038 wants min 0.005"
-    }
-   ]
+   "thickRel": 1.45
   },
   {
    "kit": "styloo-school",
@@ -460286,7 +460256,7 @@
   {
    "kit": "taalei-kit",
    "name": "drone-gimbal",
-   "hash": "a1f1116c44",
+   "hash": "11ef1b30aa",
    "kind": "sports-play-toy",
    "size": "m",
    "wdh": [
@@ -460305,7 +460275,7 @@
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0222,
-   "minWall": 0.0044,
+   "minWall": 0.0055,
    "thick": 0.0625,
    "avgTri": 0.00019,
    "anglePct": 48,
@@ -460349,11 +460319,6 @@
      "level": "warning",
      "check": "measures",
      "text": "I01 thickRel 0.44 wants min 0.5"
-    },
-    {
-     "level": "error",
-     "check": "measures",
-     "text": "G27 minWall 0.0044 wants min 0.005"
     }
    ]
   },
@@ -468440,7 +468405,7 @@
   {
    "kit": "taalei-kit",
    "name": "turntable-dj",
-   "hash": "f26c47be23",
+   "hash": "43d635affd",
    "kind": "device-consumerelectronics-audio",
    "size": "m",
    "wdh": [
@@ -468448,29 +468413,29 @@
     0.356,
     0.173
    ],
-   "tris": 1578,
-   "tpu": 4601,
+   "tris": 1238,
+   "tpu": 3609,
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 61336,
-   "vtx": 2070,
+   "bytes": 52072,
+   "vtx": 1769,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minTube": 0.007,
-   "minWall": 0.009,
-   "thick": 0.156,
-   "avgTri": 0.00086,
-   "anglePct": 94,
-   "pieces": 48,
-   "vpt": 1.31,
+   "minWall": 0.0051,
+   "thick": 0.1558,
+   "avgTri": 0.00089,
+   "anglePct": 95,
+   "pieces": 50,
+   "vpt": 1.43,
    "cells": [
-    "15,3",
     "13,3",
+    "15,3",
+    "5,2",
     "6,1",
-    "8,0",
-    "5,2"
+    "8,0"
    ],
    "colors": [
     "#3a3e4b",
@@ -468485,7 +468450,14 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.94,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0051 wants min 0.006"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -483257,7 +483229,7 @@
    "kit": "wizp-grave",
    "collection": "wizp-grave",
    "name": "iron-fence-medium",
-   "hash": "77bb8a2d37",
+   "hash": "97f8913f24",
    "kind": "barrier-fence-ironbar",
    "size": "l",
    "wdh": [
@@ -483265,21 +483237,21 @@
     0.354,
     0.575
    ],
-   "tris": 1527,
-   "tpu": 3856,
+   "tris": 1187,
+   "tpu": 2998,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 93576,
-   "vtx": 3069,
+   "bytes": 65960,
+   "vtx": 2385,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
+   "minEdge": 0.004,
    "minTube": 0.0348,
-   "minWall": 0.0218,
-   "thick": 0.2062,
-   "avgTri": 0.00269,
-   "anglePct": 41,
+   "minWall": 0.0211,
+   "thick": 0.2056,
+   "avgTri": 0.00326,
+   "anglePct": 40,
    "pieces": 40,
    "vpt": 2.01,
    "cells": [
@@ -483298,7 +483270,7 @@
     "wizp"
    ],
    "variant": "wizp-grave/iron-fence-large",
-   "thickRel": 2.54
+   "thickRel": 2.53
   },
   {
    "kit": "wizp-grave",
