@@ -1275,5 +1275,11 @@ window.KENNEY_KITS = [
   "slug": "ww2-tanks",
   "url": null,
   "note": "Low Poly WW2 German Tanks; see kits/sources/Low_Poly_WW2_German_Tanks/LowPolyWW2GermanTanksFBX.zip, which has no licence file and no author named."
+ },
+ {
+  "slug": "stilts",
+  "url": "https://blendswap.com/blends/view/64090",
+  "licenseLabel": "CC0 1.0",
+  "note": "Half-timbered village on stilts by Daniel74: houses, a warehouse with a hoist and a house with a lookout tower."
  }
 ]
