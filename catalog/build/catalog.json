@@ -27655,7 +27655,7 @@
    "name": "Wood mid",
    "type": "material",
    "description": "Mid wood: barrels, kegs, buckets, crates, chests, furniture.",
-   "count": 1456,
+   "count": 1457,
    "parent": "wood"
   },
   {
@@ -395986,7 +395986,7 @@
   {
    "kit": "quat-shoot",
    "name": "gas-can",
-   "hash": "4cf36e367c",
+   "hash": "491a591d0b",
    "kind": "storage-can-gas",
    "size": "s",
    "wdh": [
@@ -395994,22 +395994,22 @@
     0.124,
     0.382
    ],
-   "tris": 598,
-   "tpu": 1743,
+   "tris": 586,
+   "tpu": 1708,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 22332,
-   "vtx": 716,
+   "bytes": 24992,
+   "vtx": 684,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0097,
-   "thick": 0.1663,
-   "avgTri": 0.00061,
-   "anglePct": 24,
+   "thick": 0.1708,
+   "avgTri": 0.00062,
+   "anglePct": 25,
    "pieces": 2,
-   "vpt": 1.2,
+   "vpt": 1.17,
    "cells": [
     "8,0",
     "5,2",
@@ -396027,7 +396027,7 @@
     "qua"
    ],
    "variant": "quat-shoot/gas-can",
-   "thickRel": 0.86
+   "thickRel": 0.89
   },
   {
    "kit": "quat-shoot",
@@ -401874,7 +401874,7 @@
   {
    "kit": "quat-survival",
    "name": "gas-can",
-   "hash": "cb6639f379",
+   "hash": "dca7392c1d",
    "kind": "storage-can-gas",
    "size": "s",
    "wdh": [
@@ -401882,22 +401882,22 @@
     0.092,
     0.35
    ],
-   "tris": 744,
-   "tpu": 2169,
+   "tris": 732,
+   "tpu": 2134,
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 31272,
-   "vtx": 1049,
+   "bytes": 34880,
+   "vtx": 1020,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0096,
-   "thick": 0.1456,
-   "avgTri": 0.00038,
+   "thick": 0.1491,
+   "avgTri": 0.00039,
    "anglePct": 24,
    "pieces": 2,
-   "vpt": 1.41,
+   "vpt": 1.39,
    "cells": [
     "8,0",
     "13,3"
@@ -401912,7 +401912,7 @@
     "qua"
    ],
    "variant": "quat-shoot/gas-can",
-   "thickRel": 0.76
+   "thickRel": 0.77
   },
   {
    "kit": "quat-survival",
@@ -404662,7 +404662,7 @@
   {
    "kit": "quat-sushi",
    "name": "octopus-nigiri",
-   "hash": "d7925939f4",
+   "hash": "e6f0dc36b0",
    "kind": "food-meal-sushi",
    "size": "xs",
    "wdh": [
@@ -404670,22 +404670,22 @@
     0.056,
     0.061
    ],
-   "tris": 716,
-   "tpu": 2087,
+   "tris": 612,
+   "tpu": 1784,
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 20880,
-   "vtx": 619,
+   "bytes": 21584,
+   "vtx": 522,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minWall": 0.0122,
-   "thick": 0.2086,
+   "minEdge": 0.002,
+   "minWall": 0.0135,
+   "thick": 0.208,
    "avgTri": 0.00004,
-   "anglePct": 8,
+   "anglePct": 3,
    "pieces": 9,
-   "vpt": 0.86,
+   "vpt": 0.85,
    "cells": [
     "8,0",
     "5,2",
@@ -404703,7 +404703,24 @@
     "special-food"
    ],
    "variant": "quat-sushi/maguro-nigiri",
-   "thickRel": 0.91
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.002,
+     "view": "225/20",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
+   "thickRel": 0.91,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.2% of view 225/20 over 0.2%: open 100.0%"
+    }
+   ]
   },
   {
    "kit": "quat-sushi",
@@ -405596,7 +405613,7 @@
   {
    "kit": "quat-sushi",
    "name": "salmon-nigiri",
-   "hash": "d7f5d706b5",
+   "hash": "1160a84862",
    "kind": "food-meal-sushi",
    "size": "xs",
    "wdh": [
@@ -405604,22 +405621,22 @@
     0.054,
     0.048
    ],
-   "tris": 604,
-   "tpu": 1761,
+   "tris": 476,
+   "tpu": 1388,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 20420,
-   "vtx": 628,
+   "bytes": 16204,
+   "vtx": 366,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
-   "minWall": 0.0171,
+   "minEdge": 0.003,
+   "minWall": 0.0189,
    "thick": 0.2927,
-   "avgTri": 0.00005,
-   "anglePct": 11,
+   "avgTri": 0.00006,
+   "anglePct": 6,
    "pieces": 3,
-   "vpt": 1.04,
+   "vpt": 0.77,
    "cells": [
     "5,0",
     "5,2",
@@ -405635,7 +405652,24 @@
     "special-food"
    ],
    "variant": "quat-sushi/maguro-nigiri",
-   "thickRel": 1.28
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0042,
+     "view": "135/20",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
+   "thickRel": 1.28,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.4% of view 135/20 over 0.2%: open 100.0%"
+    }
+   ]
   },
   {
    "kit": "quat-sushi",
@@ -406294,30 +406328,30 @@
   {
    "kit": "quat-sushi",
    "name": "tamago-nigiri",
-   "hash": "aef268a6ed",
+   "hash": "8aced2f74d",
    "kind": "food-meal-sushi",
    "size": "xs",
    "wdh": [
     0.099,
-    0.055,
+    0.054,
     0.04
    ],
-   "tris": 419,
-   "tpu": 1222,
+   "tris": 291,
+   "tpu": 848,
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 15112,
-   "vtx": 453,
+   "bytes": 9252,
+   "vtx": 169,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.001,
+   "minEdge": 0.003,
    "minWall": 0.0115,
-   "thick": 0.2628,
-   "avgTri": 0.00007,
-   "anglePct": 11,
+   "thick": 0.2659,
+   "avgTri": 0.00009,
+   "anglePct": 6,
    "pieces": 3,
-   "vpt": 1.08,
+   "vpt": 0.58,
    "cells": [
     "6,0",
     "5,2",
@@ -406333,7 +406367,24 @@
     "special-food"
    ],
    "variant": "quat-sushi/maguro-nigiri",
-   "thickRel": 1.15
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0042,
+     "view": "225/20",
+     "causes": {
+      "open": 1
+     }
+    }
+   ],
+   "thickRel": 1.16,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.4% of view 225/20 over 0.2%: open 100.0%"
+    }
+   ]
   },
   {
    "kit": "quat-sushi",
@@ -425008,7 +425059,7 @@
    "kit": "rgp-medieval",
    "collection": "rgp",
    "name": "shield-round",
-   "hash": "c63979e8cb",
+   "hash": "6afe8be5b6",
    "kind": "actor-worn-armor-shield",
    "size": "m",
    "wdh": [
@@ -425016,40 +425067,43 @@
     0.117,
     0.406
    ],
-   "tris": 771,
-   "tpu": 2248,
+   "tris": 718,
+   "tpu": 2093,
    "mat": 1,
-   "bands": 3,
+   "bands": 4,
    "calls": 1,
-   "bytes": 30324,
-   "vtx": 1003,
+   "bytes": 31772,
+   "vtx": 898,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
+   "minEdge": 0.01,
    "minWall": 0.0263,
-   "thick": 0.0666,
-   "avgTri": 0.00078,
-   "anglePct": 17,
-   "pieces": 15,
-   "vpt": 1.3,
+   "thick": 0.0643,
+   "avgTri": 0.00084,
+   "anglePct": 15,
+   "pieces": 31,
+   "vpt": 1.25,
    "cells": [
+    "2,0",
+    "1,0",
     "15,3",
-    "3,0",
-    "2,0"
+    "3,0"
    ],
    "colors": [
     "#52301e",
     "#713e14",
-    "#7a8491"
+    "#7a8491",
+    "#9e6d44"
    ],
    "tags": [
     "leather",
     "metal-steel",
     "rgp",
-    "wood-dark"
+    "wood-dark",
+    "wood-mid"
    ],
    "variant": "rgp-weapons/shield-b",
-   "thickRel": 0.91
+   "thickRel": 0.88
   },
   {
    "kit": "rgp-medieval",
