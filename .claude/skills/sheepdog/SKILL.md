@@ -29,11 +29,7 @@ together.
 
        git clone --depth 1 https://github.com/Paumen/lp-sources ../lp-sources
 
-2. Take the calibration text for the briefs:
-
-       node tools/sheepdog/sheepdog.mjs brief
-
-3. Pick and render. Kinds with models from two or more kits; `--count` sets
+2. Pick and render. Kinds with models from two or more kits; `--count` sets
    how many, `--kind` names kinds. Kinds over 50 models (`--max`) are skipped;
    kinds under 6 (`--min`) go along in their parent's or a sibling's group,
    never on their own.
@@ -45,15 +41,17 @@ together.
    It prints the run dir (`kits/.cache/sheepdog/<run>`) and writes `run.json`
    there: per kind its dir, dossier and sheets.
 
-4. For every kind in `run.json`, spawn one sub agent (`general-purpose`,
+3. For every kind in `run.json`, spawn one sub agent (`general-purpose`,
    inherit the model, background) with `brief.md` from this folder, the
    placeholders filled: `{{kind}}`, `{{kinds}}` (the entry's `kinds`, comma
    separated), `{{dir}}`, `{{sheets}}` (the `sheet` path of each entry in `sheets`, one per line), `{{calibration}}`
-   (the output of step 2).  Agents work only their own kind's workfiles and
+   (the output of `node tools/sheepdog/sheepdog.mjs brief --run <run dir> --kind <kind>`,
+   taken per agent: it puts verdicts on related kinds first and leaves out the
+   group's own models). Agents work only their own kind's workfiles and
    their own run dir, so they do not collide. Do not touch `tags.json` or run
    a rebuild while agents run.
 
-5. When all agents are done:
+4. When all agents are done:
 
        node tools/sheepdog/sheepdog.mjs record --run kits/.cache/sheepdog/<run>
 
@@ -62,10 +60,10 @@ together.
    the log. An agent that wrote no `result.json` is reported and skipped;
    chase it before recording if its work is unfinished.
 
-6. Rebuild per `catalog-assets` §6, every step except `build-lists`. Commit
+5. Rebuild per `catalog-assets` §6, every step except `build-lists`. Commit
    the workfiles, `tags.json`, the log and `catalog/build`; push; open the PR.
 
-7. Review, per the review skill. Write the list and calibrate it:
+6. Review, per the review skill. Write the list and calibrate it:
 
        node tools/sheepdog/sheepdog.mjs review --out <scratchpad>/review-list.json
        node tools/review/review.mjs brief
@@ -74,7 +72,7 @@ together.
    off the page. Build it and publish it on the shared review artifact
    (review skill, §2); link it in the PR.
 
-8. Report to the PO: the kinds, changes made and doubted per kind, the
+7. Report to the PO: the kinds, changes made and doubted per kind, the
    agents' notes (`notes` in the log) and the review link.
 
 ## Family run
@@ -84,10 +82,7 @@ parent kind and the kinds under it, such as `food-sweet` with its cane,
 chocolate and icecream kinds. Groups hold at most `--max` models (100) and are
 merged up from below `--min` (30) where they fit, and only groups of four or more kinds are drawn; a parent too big is split
 into `<parent>~2`, `~3`, …. Families pick by the same history as single
-kinds. Each agent's calibration
-leaves out its own group's models: take it after `pick`, per group,
-
-    node tools/sheepdog/sheepdog.mjs brief --run <run dir> --kind <group>
+kinds.
 
 Everything else is the fix run: the agents judge across the group and may
 move a model to another kind of it.
@@ -106,9 +101,8 @@ and log its open changes in that run `nok`; keep, keep but, relax and other log
 changes that never went on a page stay unjudged. Do the work `apply` prints, then rebuild per
 `catalog-assets` §6 except `build-lists`, commit and push on the same branch.
 
-`brief` folds the verdicts into the next run's briefs: changes judged nok
-tell the agents what not to do, doubted changes judged ok tell them where
-less doubt is due. `stats` gives the counts.
+`brief` folds the verdicts into the next run's briefs: changes sent back
+tell the agents what not to do, starred changes what to do more of. `stats` gives the counts.
 
 ## Gotchas
 

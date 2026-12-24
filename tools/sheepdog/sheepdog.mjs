@@ -71,17 +71,20 @@ verdicts takes the review page's verdicts (the file review.mjs apply reads):
 
 check   lists every problem record would refuse in one result.json.
 
-brief   prints what the verdicts so far say per category, with the changes
-        judged nok and the doubted ones judged ok, for the agents' briefing.
-        --run and --kind leave out every change on a model of that group.
+brief   prints what the verdicts so far say per category, with changes the PO
+        sent back and changes the PO starred, the newest of each kind, for the
+        agents' briefing. --run and --kind put related kinds first and leave
+        out every change on a model of that group.
 stats   prints counts per category and per run.
 open    prints the doubted models not judged yet.`;
 
+const PER_LIST = 20;
 const CATEGORIES = ['colour', 'glitch', 'shape', 'detail', 'scale', 'placement', 'material', 'tag', 'kind', 'look'];
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const LOG = join(ROOT, 'tools', 'sheepdog', 'log.json');
 const TAGS = join(ROOT, 'catalog', 'data', 'tags.json');
+const REVIEWS = join(ROOT, 'tools', 'review', 'log.json');
 const CATALOG = join(ROOT, 'catalog', 'build', 'catalog.json');
 const KINDS = join(ROOT, 'lint', 'kinds.json');
 const KIND_SHEET = join(ROOT, 'tools', 'renders', 'kind-sheet.mjs');
@@ -536,10 +539,10 @@ function verdicts() {
 
 function brief() {
   const runDir = flag('run');
-  const skip = new Set(runDir ? readJson(join(resolve(runDir), 'run.json')).kinds
-    .filter((k) => k.kind === flag('kind')).flatMap((k) => k.sheets.flatMap((s) => s.models)) : []);
-  if (runDir && !skip.size) throw new Error(`no group ${flag('kind')} in ${runDir}`);
-  const changes = log.flatMap((e) => e.changes.map((c) => ({ ...c, kind: e.kind, run: e.run }))).filter((c) => !skip.has(c.id));
+  const group = runDir ? readJson(join(resolve(runDir), 'run.json')).kinds.find((k) => k.kind === flag('kind')) : null;
+  if (runDir && !group) throw new Error(`no group ${flag('kind')} in ${runDir}`);
+  const skip = new Set(group?.sheets.flatMap((s) => s.models));
+  const changes = log.flatMap((e) => e.changes.map((c) => ({ ...c, run: e.run }))).filter((c) => !skip.has(c.id));
   const judged = changes.filter((c) => c.verdict);
   console.log(`${log.length} kinds in ${new Set(log.map((e) => e.run)).size} runs, ${changes.length} changes, ${judged.length} judged`);
   if (!judged.length) return;
@@ -549,14 +552,23 @@ function brief() {
     const tally = (l) => `${l.filter((c) => c.verdict === 'ok').length}/${l.filter((c) => c.verdict === 'nok').length}`;
     if (of(true).length + of(false).length) console.log(`${cat.padEnd(14)} ${tally(of(true)).padStart(12)}   ${tally(of(false)).padStart(16)}`);
   }
-  const show = (title, l, n, why) => {
+  const near = (kind) => Math.max(0, ...(group?.kinds ?? []).map((own) => {
+    const path = kind.split('-');
+    const parts = own.split('-');
+    const split = parts.findIndex((part, i) => part !== path[i]);
+    return split === -1 ? parts.length : split;
+  }));
+  const newest = readJson(REVIEWS).filter((e) => /^sheepdog/i.test(e.review ?? '') && e.kind && e.change && !skip.has(e.model)).reverse();
+  const show = (title, wanted) => {
+    const perKind = new Map();
+    for (const e of newest) if (wanted(e) && !perKind.has(e.kind)) perKind.set(e.kind, e);
+    const l = [...perKind.values()].sort((a, b) => near(b.kind) - near(a.kind)).slice(0, PER_LIST);
     if (!l.length) return;
     console.log(`\n${title}`);
-    for (const c of l.slice(-n)) console.log(`- ${c.kind} ${c.id} [${c.category}]: ${c.change}${why && c.why ? ` (${c.why})` : ''}`);
+    for (const e of l) console.log(`- ${e.kind} ${e.model}: ${e.change}${e.mark === 'bad' ? ' (marked as the opposite of the goal)' : ''}${e.comment ? ` (PO: ${e.comment})` : ''}`);
   };
-  const look = (c) => !['tag', 'kind', 'scale'].includes(c.category);
-  show('Judged nok, so not wanted on that model; the same category elsewhere is still made, doubted:', judged.filter((c) => c.verdict === 'nok'), 15, true);
-  show('Judged ok, so more like these:', judged.filter((c) => c.verdict === 'ok' && look(c)), 30, false);
+  show('Sent back by the PO, so not wanted on that model; the same category elsewhere is still made, doubted:', (e) => NOK.has(e.verdict));
+  show('Starred by the PO as spot on, so more like these:', (e) => e.mark === 'great' && OK.has(e.verdict));
 }
 
 function stats() {

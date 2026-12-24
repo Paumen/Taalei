@@ -29,8 +29,8 @@ from the dossier, not from the tiles:
 
 The catalogue has one style, set by the style brief; the source packs each
 had their own. A kit's look (its proportions, palette, level of detail, a plain
-or fussy habit) is never a reason to keep a model as it is: that is what this
-run brings in line. What stays is the type within the kind: an antique wardrobe
+or fussy habit) does not excuse a clear miss, but it is no miss by itself: a
+model that looks fine keeps it. What stays is the type within the kind: an antique wardrobe
 keeps its carving and curved legs beside plain ones, but in the catalogue's
 proportions and colours. A model's name comes from its source pack and can be
 wrong: judge what the model is and looks like, not its name (`tankard-blue` in
