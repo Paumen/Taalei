@@ -1265,5 +1265,10 @@ window.KENNEY_KITS = [
   "slug": "quat-animals",
   "url": "https://quaternius.com/",
   "note": "Quaternius; Animated Animal Pack; source zip carries no licence file."
+ },
+ {
+  "slug": "melee-weapons",
+  "url": null,
+  "note": "Source zip with no licence file and no author named; blades, shafts and heads rebuilt from the source outlines."
  }
 ]
