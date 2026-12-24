@@ -1,5 +1,7 @@
 # Style brief
 
+V1.1
+
 ## Style
 
 **S1 Form:** A model's overall shape and mass read through some big, simple shapes. Each shape keeps the character of what it stands for. A book's pages are one block, with maybe a few pages sticking out.
@@ -34,17 +36,17 @@
 * Too thin: fishing lines and cobwebs as near-invisible or faint lines.
 * Too thick: cords, ropes, or strings reading as sticks; canopy, sails and flags starting to read like slabs instead of sheets.
 
-**S5 Finish:** Most things read as round and soft overall. (Partially) cylindrical things like poles, logs, vases, and pots can have ~10 sides in their geometry, but their shading reads smooth around the curve. The sharpest things, such as blades, edged tools, spikes, spear tips, glass shards, broken pottery, and chip-outs, remain sharp and angular.
+**S5 Finish:** Most, not all, things read as round and soft overall. (Partially) cylindrical things like poles, logs, vases, and pots can have ~8-10 sides in their geometry, but their shading reads smooth around the curve. The sharpest things, such as blades, edged tools, spikes, spear tips, glass shards, broken pottery, and chip-outs, remain sharp and angular.
 
-**S5a Geometry:** Angular or sharp things can be faceted and still read as sharp. Round things have round silhouettes; textiles have soft volume.
+**S5a Geometry:** Angular or sharp things should be faceted and still read as sharp. Round things have round silhouettes; textiles have soft volume.
 * Too angular: wheels, circles or round parts that read as angular at first glance. A low side count is fine if it doesn't read as angular.
 * Too soft: spikes that look like poles.
 
-**S5b Shading:** Most faces and edges read as soft and rounded. Shading is mostly smooth.
+**S5b Shading:** Most, not all, faces and edges read as soft and rounded. Shading is mostly smooth.
 * Too faceted: the round parts of vases and pots shown faceted.
 * Too smooth: swords and knives that no longer look sharp because their edges are blurred; chopped wood that looks round on its non-bark sides; cuts and chips smoothed away.
 
-**S6 Color:** Objects have few colors, but usually more than one. Different materials (e.g., wood, steel, textile, rope) and parts (e.g., beams, planks, knobs) read as separate: different materials have different colors, and several parts of the same material are separated by different tones of the same hue. An object that is one solid piece of one material, like a bowl, can be a single color, but should use a gradient of that color so it doesn't read flat. Where color or contrast makes the kind or type clearer, it is used.
+**S6 Color:** Objects have few colors, usually more than one. Different materials (e.g., wood, steel, textile, rope) and parts (e.g., beams, planks, knobs) read as separate: different materials have different colors. But parts of the same material can also be separated by different tones of the same hue, a gradient across the parts. An object that is one solid piece of one material, like a bowl, can be a single color, but should use a gradient of that color so it doesn't read flat. Where color or contrast makes the kind or type clearer, it is used, it is not used merely to add another color without reason.
 * Too many colors: different colors for planks of the same wood.
 * Too few colors: a fridge that is a white box with a white front panel, white handle, and white hinges; a box or chair with all its parts in the same flat color.
 
