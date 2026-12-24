@@ -1270,5 +1270,10 @@ window.KENNEY_KITS = [
   "slug": "melee-weapons",
   "url": null,
   "note": "Source zip with no licence file and no author named; blades, shafts and heads rebuilt from the source outlines."
+ },
+ {
+  "slug": "ww2-tanks",
+  "url": null,
+  "note": "Low Poly WW2 German Tanks; see kits/sources/Low_Poly_WW2_German_Tanks/LowPolyWW2GermanTanksFBX.zip, which has no licence file and no author named."
  }
 ]
