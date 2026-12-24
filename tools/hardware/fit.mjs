@@ -270,7 +270,11 @@ export const fitted = () => readdirSync(`${ROOT}kits/workfiles`, { recursive: tr
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const args = process.argv.slice(2), swap = args.find((a) => a.startsWith('--swap='))?.slice(7).split('='), ids = args.filter((a) => !a.startsWith('--'));
-  for (const id of ids.length ? ids : fitted()) {
+  if (!ids.length || args.some((a) => a.startsWith('--') && !a.startsWith('--swap='))) {
+    console.error('usage: node tools/hardware/fit.mjs [--swap=<piece>=<piece>] <kit/model ... | all>');
+    process.exit(1);
+  }
+  for (const id of ids.includes('all') ? fitted() : ids) {
     const slots = readGlb(workfile(id)).json.asset.extras?.hardware ?? [];
     if (!slots.length) continue;
     if (swap) { if (!slots.some((x) => x.piece === swap[0])) continue; for (const x of slots) if (x.piece === swap[0]) x.piece = swap[1]; }
