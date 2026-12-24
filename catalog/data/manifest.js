@@ -1272,6 +1272,11 @@ window.KENNEY_KITS = [
   "note": "Source zip with no licence file and no author named; blades, shafts and heads rebuilt from the source outlines."
  },
  {
+  "slug": "ww2-tanks",
+  "url": null,
+  "note": "Low Poly WW2 German Tanks; see kits/sources/Low_Poly_WW2_German_Tanks/LowPolyWW2GermanTanksFBX.zip, which has no licence file and no author named."
+ },
+ {
   "slug": "stilts",
   "url": "https://blendswap.com/blends/view/64090",
   "licenseLabel": "CC0 1.0",

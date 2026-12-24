@@ -268,6 +268,6 @@ export const BRONKITS = [
   { map: 'Mint_gg_Keeps', naam: 'Mint.gg Keeps', kit: 'mint', formaat: 'glb' },
   { map: 'Cozy_Music_Kit_grab3d', naam: 'Cozy Music Kit (grab3d)', kit: 'cozy-music', formaat: 'glb' },
   { map: 'Animated_Animal_Pack', naam: 'Animated Animal Pack', kit: 'quat-animals', source: 'qua', formaat: 'glb' },
-  { map: 'Low_Poly_WW2_German_Tanks', naam: 'Low Poly WW2 German Tanks', kit: null, formaat: 'fbx', alleMappen: true },
+  { map: 'Low_Poly_WW2_German_Tanks', naam: 'Low Poly WW2 German Tanks', kit: 'ww2-tanks', formaat: 'fbx', alleMappen: true },
   { map: 'Melee_Weapons', naam: 'Melee Weapons', kit: 'melee-weapons', formaat: 'fbx', splitsPerMesh: true, schaalPerFormaat: { fbx: 0.01 } },
 ];

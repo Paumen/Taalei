@@ -16,7 +16,7 @@ the share other geometry may take up around it, flush or lower left out.
   off the piece   the piece is moved, resized or reshaped on the model
   old shape       the model holds geometry the piece no longer has
 
-After changing a piece, run node tools/hardware/fit.mjs [kit/model] and look at
+After changing a piece, run node tools/hardware/fit.mjs <kit/model | all> and look at
 the result. After scaling a model, set at and box of its hardware first.`;
 
 if (process.argv.includes('--help')) {
