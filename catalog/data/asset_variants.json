@@ -287,7 +287,8 @@
   {
    "members": [
     "kay-dun-2/stairs-wall-left",
-    "kay-dun-2/stairs-wall-right"
+    "kay-dun-2/stairs-wall-right",
+    "kay-dun-2/stairs-walled"
    ],
    "main": "kay-dun-2/stairs-wall-left",
    "type": "detail-variant"
@@ -431,18 +432,12 @@
   {
    "members": [
     "kay-dun-2/bottle-b-brown",
-    "kay-dun-2/bottle-b-green"
-   ],
-   "main": "kay-dun-2/bottle-b-brown",
-   "type": "color-variant"
-  },
-  {
-   "members": [
+    "kay-dun-2/bottle-b-green",
     "kay-dun-2/bottle-c-brown",
     "kay-dun-2/bottle-c-green"
    ],
-   "main": "kay-dun-2/bottle-c-brown",
-   "type": "color-variant"
+   "main": "kay-dun-2/bottle-b-brown",
+   "type": "detail-variant"
   },
   {
    "members": [
@@ -455,18 +450,12 @@
   {
    "members": [
     "props/bottle-b",
-    "props/bottle-b-red"
-   ],
-   "main": "props/bottle-b",
-   "type": "color-variant"
-  },
-  {
-   "members": [
+    "props/bottle-b-red",
     "props/bottle-c",
     "props/bottle-c-red"
    ],
-   "main": "props/bottle-c",
-   "type": "color-variant"
+   "main": "props/bottle-b",
+   "type": "detail-variant"
   },
   {
    "members": [
@@ -1458,7 +1447,8 @@
   {
    "members": [
     "kay-skeleton-1/skull",
-    "kay-skeleton-1/skull-broken"
+    "kay-skeleton-1/skull-broken",
+    "kay-skeleton-1/skull-claw"
    ],
    "main": "kay-skeleton-1/skull",
    "type": "detail-variant"
@@ -1601,10 +1591,11 @@
   {
    "members": [
     "kay-dun-2/trunk-large-c",
-    "kay-dun-2/trunk-small-c"
+    "kay-dun-2/trunk-small-c",
+    "kay-dun-2/trunk-medium-c"
    ],
    "main": "kay-dun-2/trunk-large-c",
-   "type": "detail-variant"
+   "type": "maatvariant"
   },
   {
    "members": [
@@ -1617,18 +1608,12 @@
   {
    "members": [
     "kay-dun-1/potion-small-green",
-    "kay-dun-1/potion-small-red"
-   ],
-   "main": "kay-dun-1/potion-small-green",
-   "type": "color-variant"
-  },
-  {
-   "members": [
+    "kay-dun-1/potion-small-red",
     "kay-dun-1/potion-medium-red",
     "kay-dun-1/potion-medium-green"
    ],
-   "main": "kay-dun-1/potion-medium-red",
-   "type": "color-variant"
+   "main": "kay-dun-1/potion-small-green",
+   "type": "detail-variant"
   },
   {
    "members": [
@@ -1992,7 +1977,10 @@
   {
    "members": [
     "kay-dun-2/torch-mounted",
-    "kay-dun-1/torch-wall"
+    "kay-dun-1/torch-wall",
+    "kay-dun-2/torch",
+    "kay-dun-2/torch-lit",
+    "kay-dun-1/torch"
    ],
    "main": "kay-dun-2/torch-mounted",
    "type": "detail-variant"
@@ -2062,7 +2050,8 @@
   {
    "members": [
     "quat-props/book-7",
-    "quat-props/book-5"
+    "quat-props/book-5",
+    "quat-props/book-simplified-single"
    ],
    "main": "quat-props/book-7",
    "type": "detail-variant"
@@ -3699,7 +3688,11 @@
   {
    "members": [
     "isa-bakery/tin-a",
-    "isa-bakery/tin-b"
+    "isa-bakery/tin-b",
+    "isa-bakery/tin-a-ivory",
+    "isa-bakery/tin-a-terracotta",
+    "isa-bakery/tin-b-ivory",
+    "isa-bakery/tin-b-sienna"
    ],
    "main": "isa-bakery/tin-a",
    "type": "detail-variant"
@@ -3731,7 +3724,8 @@
   {
    "members": [
     "kay-spook/candle-small",
-    "kay-spook/candle-large"
+    "kay-spook/candle-large",
+    "kay-spook/candle-bundle"
    ],
    "main": "kay-spook/candle-large",
    "type": "maatvariant"
@@ -3886,10 +3880,11 @@
   {
    "members": [
     "kay-holiday/plate-ivory",
-    "kay-holiday/plate-terracotta"
+    "kay-holiday/plate-terracotta",
+    "kay-holiday/plate-small-ivory"
    ],
    "main": "kay-holiday/plate-ivory",
-   "type": "color-variant"
+   "type": "detail-variant"
   },
   {
    "members": [
@@ -3903,9 +3898,18 @@
   {
    "members": [
     "kay-hexagon/crate",
-    "kay-hexagon/crate-small"
+    "kay-hexagon/crate-b",
+    "kay-hexagon/crate-open"
    ],
    "main": "kay-hexagon/crate",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-hexagon/crate-b-small",
+    "kay-hexagon/crate-small"
+   ],
+   "main": "kay-hexagon/crate-b-small",
    "type": "maatvariant"
   },
   {
@@ -3994,7 +3998,8 @@
    "members": [
     "kay-hexagon/mountain-a",
     "kay-hexagon/mountain-b",
-    "kay-hexagon/mountain-c"
+    "kay-hexagon/mountain-c",
+    "kay-builder/mountain"
    ],
    "main": "kay-hexagon/mountain-a",
    "type": "detail-variant"
@@ -4873,14 +4878,6 @@
   },
   {
    "members": [
-    "kay-hexagon/crate-b-small",
-    "kay-hexagon/crate-b"
-   ],
-   "main": "kay-hexagon/crate-b-small",
-   "type": "maatvariant"
-  },
-  {
-   "members": [
     "wizp-grave/bones-b",
     "wizp-grave/bones-a"
    ],
@@ -5018,17 +5015,11 @@
   {
    "members": [
     "fs-town/wood-rope-stairs",
-    "fs-town/wood-railing-stairs"
-   ],
-   "main": "fs-town/wood-rope-stairs",
-   "type": "detail-variant"
-  },
-  {
-   "members": [
+    "fs-town/wood-railing-stairs",
     "fs-town/wood-railing-straight",
     "fs-town/wood-rope-straight"
    ],
-   "main": "fs-town/wood-railing-straight",
+   "main": "fs-town/wood-rope-stairs",
    "type": "detail-variant"
   },
   {
@@ -5058,10 +5049,12 @@
   {
    "members": [
     "kay-resources/fuel-barrel-a",
-    "kay-resources/fuel-barrel-c"
+    "kay-resources/fuel-barrel-c",
+    "kay-resources/fuel-barrel-a-dirty",
+    "kay-resources/fuel-barrel-c-dirty"
    ],
    "main": "kay-resources/fuel-barrel-a",
-   "type": "color-variant"
+   "type": "detail-variant"
   },
   {
    "members": [
@@ -5530,7 +5523,8 @@
   {
    "members": [
     "nature-assets/mushroom-a",
-    "nature-assets/mushroom-b"
+    "nature-assets/mushroom-b",
+    "nature-assets/mushroom-group"
    ],
    "main": "nature-assets/mushroom-a",
    "type": "detail-variant"
@@ -5606,14 +5600,6 @@
    ],
    "main": "ken-survival/barrel",
    "type": "detail-variant"
-  },
-  {
-   "members": [
-    "kay-resources/fuel-barrel-a-dirty",
-    "kay-resources/fuel-barrel-c-dirty"
-   ],
-   "main": "kay-resources/fuel-barrel-a-dirty",
-   "type": "color-variant"
   },
   {
    "members": [
@@ -7294,17 +7280,11 @@
   {
    "members": [
     "kay-city/building-g",
-    "kay-city/building-g-no-base"
-   ],
-   "main": "kay-city/building-g",
-   "type": "detail-variant"
-  },
-  {
-   "members": [
+    "kay-city/building-g-no-base",
     "kay-city/building-h",
     "kay-city/building-h-no-base"
    ],
-   "main": "kay-city/building-h",
+   "main": "kay-city/building-g",
    "type": "detail-variant"
   },
   {
@@ -7619,7 +7599,8 @@
   {
    "members": [
     "ken-arena/column",
-    "ken-arena/column-damaged"
+    "ken-arena/column-damaged",
+    "ken-mini-dun/column"
    ],
    "main": "ken-arena/column",
    "type": "detail-variant"
@@ -8119,7 +8100,8 @@
   {
    "members": [
     "kay-platformer/ball",
-    "kay-platformer/ball-azure"
+    "kay-platformer/ball-azure",
+    "kay-minigame/beach-ball"
    ],
    "main": "kay-platformer/ball",
    "type": "color-variant"
@@ -8685,7 +8667,8 @@
   {
    "members": [
     "ken-station/balcony-rail",
-    "ken-station/balcony-rail-center"
+    "ken-station/balcony-rail-center",
+    "ken-station/balcony-rail-corner"
    ],
    "main": "ken-station/balcony-rail",
    "type": "detail-variant"
@@ -8745,7 +8728,8 @@
   {
    "members": [
     "ken-station/door-single-closed",
-    "ken-station/door-single-half"
+    "ken-station/door-single-half",
+    "ken-station/door-single"
    ],
    "main": "ken-station/door-single-closed",
    "type": "detail-variant"
@@ -9326,7 +9310,8 @@
    "members": [
     "ken-factory/box-long",
     "ken-factory/box-small",
-    "ken-factory/box-wide"
+    "ken-factory/box-wide",
+    "ken-factory/box-large"
    ],
    "main": "ken-factory/box-long",
    "type": "maatvariant"
@@ -9417,7 +9402,8 @@
    "members": [
     "rgp-asia/rock-tall-b",
     "rgp-asia/rock-tall-a",
-    "rgp-asia/rock-tall-c"
+    "rgp-asia/rock-tall-c",
+    "rgp-asia/rock-small"
    ],
    "main": "rgp-asia/rock-tall-b",
    "type": "detail-variant"
@@ -9517,7 +9503,8 @@
   {
    "members": [
     "ken-factory/conveyor-stripe",
-    "ken-factory/conveyor-stripe-sides"
+    "ken-factory/conveyor-stripe-sides",
+    "ken-factory/conveyor-long-stripe"
    ],
    "main": "ken-factory/conveyor-stripe",
    "type": "detail-variant"
@@ -9544,7 +9531,8 @@
   {
    "members": [
     "quat-dun-2/column",
-    "quat-dun-2/column-2"
+    "quat-dun-2/column-2",
+    "quat-dun-1/column"
    ],
    "main": "quat-dun-2/column",
    "type": "detail-variant"
@@ -9850,7 +9838,8 @@
   {
    "members": [
     "ken-proto/floor-square",
-    "ken-proto/floor-square-small"
+    "ken-proto/floor-square-small",
+    "ken-market/floor-tiles"
    ],
    "main": "ken-proto/floor-square",
    "type": "detail-variant"
@@ -9858,7 +9847,8 @@
   {
    "members": [
     "kay-platformer/railing-double",
-    "kay-platformer/railing-single"
+    "kay-platformer/railing-single",
+    "kay-platformer/railing-padded"
    ],
    "main": "kay-platformer/railing-double",
    "type": "detail-variant"
@@ -9970,7 +9960,8 @@
   {
    "members": [
     "ken-station/balcony-floor",
-    "ken-station/balcony-floor-center"
+    "ken-station/balcony-floor-center",
+    "ken-station/balcony-floor-corner"
    ],
    "main": "ken-station/balcony-floor",
    "type": "detail-variant"
@@ -10002,7 +9993,8 @@
   {
    "members": [
     "ken-train/railroad-corner-large",
-    "ken-train/railroad-damaged-corner-large"
+    "ken-train/railroad-damaged-corner-large",
+    "ken-train/railroad-corner-large-ramp"
    ],
    "main": "ken-train/railroad-corner-large",
    "type": "detail-variant"
@@ -10062,7 +10054,8 @@
   {
    "members": [
     "quat-scifi/sniper",
-    "quat-scifi/sniper-b"
+    "quat-scifi/sniper-b",
+    "quat-scifi/smg"
    ],
    "main": "quat-scifi/sniper",
    "type": "detail-variant"
@@ -10688,17 +10681,11 @@
   {
    "members": [
     "fs-temple/wall-ruined-corner-inner-a",
-    "fs-temple/wall-ruined-corner-inner-b"
-   ],
-   "main": "fs-temple/wall-ruined-corner-inner-a",
-   "type": "detail-variant"
-  },
-  {
-   "members": [
+    "fs-temple/wall-ruined-corner-inner-b",
     "fs-temple/wall-ruined-corner-outer-a",
     "fs-temple/wall-ruined-corner-outer-b"
    ],
-   "main": "fs-temple/wall-ruined-corner-outer-a",
+   "main": "fs-temple/wall-ruined-corner-inner-a",
    "type": "detail-variant"
   },
   {
@@ -11336,7 +11323,9 @@
   {
    "members": [
     "kay-food/plate",
-    "kay-food/plate-dirty"
+    "kay-food/plate-dirty",
+    "kay-dun-2/plate",
+    "kay-dun-2/plate-small"
    ],
    "main": "kay-food/plate",
    "type": "detail-variant"
@@ -11482,7 +11471,8 @@
   {
    "members": [
     "isa-park/floor-grass",
-    "isa-park/floor-grass-sliced-b"
+    "isa-park/floor-grass-sliced-b",
+    "isa-park/floor-grass-sliced-a"
    ],
    "main": "isa-park/floor-grass",
    "type": "detail-variant"
@@ -11943,7 +11933,9 @@
   {
    "members": [
     "fs-temple/wall-curved-small-window",
-    "fs-temple/wall-curved-small-window-tall"
+    "fs-temple/wall-curved-small-window-tall",
+    "fs-temple/wall-curved-small-middle",
+    "fs-temple/wall-curved-large-middle"
    ],
    "main": "fs-temple/wall-curved-small-window",
    "type": "detail-variant"
@@ -11982,14 +11974,6 @@
     "lpa-west/int-small-wall"
    ],
    "main": "lpa-west/int-wall",
-   "type": "detail-variant"
-  },
-  {
-   "members": [
-    "fs-temple/wall-curved-small-middle",
-    "fs-temple/wall-curved-large-middle"
-   ],
-   "main": "fs-temple/wall-curved-small-middle",
    "type": "detail-variant"
   },
   {
@@ -12122,14 +12106,6 @@
     "kay-dun-2/chest-gold"
    ],
    "main": "kay-dun-2/chest",
-   "type": "detail-variant"
-  },
-  {
-   "members": [
-    "kay-dun-2/plate",
-    "kay-dun-2/plate-small"
-   ],
-   "main": "kay-dun-2/plate",
    "type": "detail-variant"
   },
   {
@@ -12292,7 +12268,8 @@
   {
    "members": [
     "ken-castle/flag",
-    "ken-castle/flag-wide"
+    "ken-castle/flag-wide",
+    "ken-castle/flag-pennant"
    ],
    "main": "ken-castle/flag",
    "type": "detail-variant"
@@ -12934,7 +12911,8 @@
   {
    "members": [
     "ken-roads/road-curve",
-    "ken-roads/road-curve-intersection"
+    "ken-roads/road-curve-intersection",
+    "ken-roads/road-bend"
    ],
    "main": "ken-roads/road-curve",
    "type": "detail-variant"
@@ -13409,24 +13387,19 @@
   {
    "members": [
     "ken-proto/shape-hollow-cylinder",
-    "ken-proto/shape-hollow-cylinder-half"
+    "ken-proto/shape-hollow-cylinder-half",
+    "ken-proto/shape-hollow-hexagon",
+    "ken-proto/shape-hollow-hexagon-half"
    ],
    "main": "ken-proto/shape-hollow-cylinder",
    "type": "detail-variant"
   },
   {
    "members": [
-    "ken-proto/shape-hollow-hexagon",
-    "ken-proto/shape-hollow-hexagon-half"
-   ],
-   "main": "ken-proto/shape-hollow-hexagon",
-   "type": "detail-variant"
-  },
-  {
-   "members": [
     "emace-village/mud-flat-a",
     "emace-village/mud-flat-b",
-    "emace-village/mud-flat-b-half"
+    "emace-village/mud-flat-b-half",
+    "emace-village/mud-clods"
    ],
    "main": "emace-village/mud-flat-a",
    "type": "detail-variant"
@@ -13434,7 +13407,8 @@
   {
    "members": [
     "emace-village/sand-flat-a",
-    "emace-village/sand-flat-b"
+    "emace-village/sand-flat-b",
+    "emace-village/sand-patch"
    ],
    "main": "emace-village/sand-flat-a",
    "type": "maatvariant"
@@ -15777,7 +15751,9 @@
   {
    "members": [
     "dungeon/walls-001",
-    "dungeon/walls-002"
+    "dungeon/walls-002",
+    "dungeon/walls",
+    "dungeon/wallslittle-002"
    ],
    "main": "dungeon/walls-001",
    "type": "detail-variant"
@@ -15786,7 +15762,8 @@
    "members": [
     "dungeon/walls-003",
     "dungeon/walls-004",
-    "dungeon/walls-005"
+    "dungeon/walls-005",
+    "dungeon/wallslittle-001"
    ],
    "main": "dungeon/walls-003",
    "type": "detail-variant"
@@ -15794,7 +15771,9 @@
   {
    "members": [
     "dungeon/walls-010",
-    "dungeon/walls-011"
+    "dungeon/walls-011",
+    "dungeon/walls-012",
+    "dungeon/wallslittle-003"
    ],
    "main": "dungeon/walls-010",
    "type": "detail-variant"
@@ -16146,7 +16125,8 @@
   {
    "members": [
     "avra-nature/cliff-a",
-    "avra-nature/cliff-b"
+    "avra-nature/cliff-b",
+    "avra-nature/cliff-low"
    ],
    "main": "avra-nature/cliff-a",
    "type": "detail-variant"
@@ -16264,7 +16244,8 @@
     "taalei-kit/spyglass-collapsed",
     "taalei-kit/spyglass-long",
     "taalei-kit/spyglass-dark",
-    "taalei-kit/spyglass-white"
+    "taalei-kit/spyglass-white",
+    "taalei-kit/spyglass-modern"
    ],
    "main": "taalei-kit/spyglass",
    "type": "detail-variant"
@@ -16392,7 +16373,8 @@
   {
    "members": [
     "quat-essentials/barrel-b",
-    "quat-essentials/barrel-b-open"
+    "quat-essentials/barrel-b-open",
+    "quat-essentials/barrel"
    ],
    "main": "quat-essentials/barrel-b",
    "type": "detail-variant"
@@ -16408,7 +16390,8 @@
   {
    "members": [
     "quat-essentials/desk-medium",
-    "quat-essentials/desk-small"
+    "quat-essentials/desk-small",
+    "quat-essentials/desk-l"
    ],
    "main": "quat-essentials/desk-medium",
    "type": "maatvariant"
@@ -16510,7 +16493,8 @@
   {
    "members": [
     "dungeon-2/wall-cracked-1",
-    "dungeon-2/wall-cracked-2"
+    "dungeon-2/wall-cracked-2",
+    "dungeon-2/wall-cracked-3"
    ],
    "main": "dungeon-2/wall-cracked-1",
    "type": "detail-variant"
@@ -16634,7 +16618,8 @@
   {
    "members": [
     "quat-textured/4-story",
-    "quat-textured/4-story-wide-2-doors"
+    "quat-textured/4-story-wide-2-doors",
+    "quat-textured/3-story-balcony"
    ],
    "main": "quat-textured/4-story",
    "type": "maatvariant"
@@ -16934,17 +16919,11 @@
   {
    "members": [
     "kay-mixed/frame-a",
-    "kay-mixed/frame-a-large"
-   ],
-   "main": "kay-mixed/frame-a",
-   "type": "maatvariant"
-  },
-  {
-   "members": [
+    "kay-mixed/frame-a-large",
     "kay-mixed/frame-b",
     "kay-mixed/frame-b-large"
    ],
-   "main": "kay-mixed/frame-b",
+   "main": "kay-mixed/frame-a",
    "type": "maatvariant"
   },
   {
@@ -17109,7 +17088,8 @@
   {
    "members": [
     "ken-mini-dun/coin",
-    "ken-proto/coin"
+    "ken-proto/coin",
+    "ken-platformer/coin-gold"
    ],
    "main": "ken-mini-dun/coin",
    "type": "detail-variant"
@@ -17151,7 +17131,8 @@
   {
    "members": [
     "quat-megakit/vent-small",
-    "quat-megakit/vent-wide"
+    "quat-megakit/vent-wide",
+    "quat-megakit/vent-big"
    ],
    "main": "quat-megakit/vent-small",
    "type": "maatvariant"
@@ -17429,15 +17410,6 @@
   },
   {
    "members": [
-    "kay-dun-2/torch",
-    "kay-dun-2/torch-lit",
-    "kay-dun-1/torch"
-   ],
-   "main": "kay-dun-2/torch",
-   "type": "detail-variant"
-  },
-  {
-   "members": [
     "quat-interior/window-large",
     "quat-interior/window-large-b",
     "quat-interior/window-small",
@@ -17580,7 +17552,8 @@
   {
    "members": [
     "quat-monsters/mushnub",
-    "quat-monsters/mushnub-evolved"
+    "quat-monsters/mushnub-evolved",
+    "quat-monsters/mushroom-king"
    ],
    "main": "quat-monsters/mushnub",
    "type": "detail-variant"
@@ -17666,7 +17639,8 @@
   {
    "members": [
     "natuur/tree-cedar-1",
-    "natuur/tree-cedar-2"
+    "natuur/tree-cedar-2",
+    "natuur/tree-oak-2"
    ],
    "main": "natuur/tree-cedar-1",
    "type": "detail-variant"
@@ -17832,6 +17806,897 @@
     "styloo-farm/water-drops-b"
    ],
    "main": "styloo-farm/water-drops-a",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "avra-weapons/shield-wooden",
+    "avra-weapons/shield-round"
+   ],
+   "main": "avra-weapons/shield-wooden",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "bedroom/dresser2",
+    "bedroom/dresser3"
+   ],
+   "main": "bedroom/dresser2",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "cabin/bed-2",
+    "cabin/bed"
+   ],
+   "main": "cabin/bed",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "cabin/cobble",
+    "cabin/cobble-low",
+    "cabin/cobble-round"
+   ],
+   "main": "cabin/cobble",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "cabin/rock-block",
+    "cabin/rock-large",
+    "cabin/rock-ledge"
+   ],
+   "main": "cabin/rock-block",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "cabin/stool",
+    "cabin/stool-2"
+   ],
+   "main": "cabin/stool",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "dungeon-2/floor-saw-slot-end",
+    "dungeon-2/floor-saw-slot-mid"
+   ],
+   "main": "dungeon-2/floor-saw-slot-end",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "dungeon-2/wall-cracked-4",
+    "dungeon-2/wall-cracked-5"
+   ],
+   "main": "dungeon-2/wall-cracked-4",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "fs-house/table-dining",
+    "fs-house/table-square"
+   ],
+   "main": "fs-house/table-dining",
+   "type": "maatvariant"
+  },
+  {
+   "members": [
+    "fs-temple/wall-arch-corner-inner",
+    "fs-temple/wall-arch-corner-outer",
+    "fs-temple/wall-arch-straight"
+   ],
+   "main": "fs-temple/wall-arch-straight",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "fs-temple/wall-straight-window-tall",
+    "fs-temple/wall-straight-windows-tall"
+   ],
+   "main": "fs-temple/wall-straight-window-tall",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "fs-town/dirt-gathered-corner",
+    "fs-town/dirt-gathered-straight"
+   ],
+   "main": "fs-town/dirt-gathered-straight",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "fs-town/window-upper-straight",
+    "fs-town/window-upper-convex"
+   ],
+   "main": "fs-town/window-upper-straight",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "highlands/grass-01",
+    "highlands/grass-02",
+    "highlands/grass-03"
+   ],
+   "main": "highlands/grass-01",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "highlands/windmill",
+    "highlands/windmill-sails"
+   ],
+   "main": "highlands/windmill",
+   "type": "set-variant"
+  },
+  {
+   "members": [
+    "highlands/watch-tower",
+    "highlands/tower"
+   ],
+   "main": "highlands/watch-tower",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ipoly-electronics/circuit-board",
+    "ipoly-electronics/ssd"
+   ],
+   "main": "ipoly-electronics/circuit-board",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "jb-kitchen/table-plank",
+    "jb-kitchen/table-long"
+   ],
+   "main": "jb-kitchen/table-plank",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-adventurers/shield-badge",
+    "kay-adventurers/shield-spikes"
+   ],
+   "main": "kay-adventurers/shield-badge",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-platformer/sign-arrow-stand",
+    "kay-platformer/sign-arrow-wall"
+   ],
+   "main": "kay-platformer/sign-arrow-stand",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-proto/stairs",
+    "kay-proto/stairs-half"
+   ],
+   "main": "kay-proto/stairs",
+   "type": "maatvariant"
+  },
+  {
+   "members": [
+    "kay-proto/wall-decorated",
+    "kay-proto/wall"
+   ],
+   "main": "kay-proto/wall",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-hexagon/wall-corner-a-gate",
+    "kay-hexagon/wall-gate"
+   ],
+   "main": "kay-hexagon/wall-gate",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-city/car-hatchback",
+    "kay-city/car-stationwagon"
+   ],
+   "main": "kay-city/car-hatchback",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-city/road-junction",
+    "kay-city/road-tsplit"
+   ],
+   "main": "kay-city/road-junction",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-dun-1/pots",
+    "kay-dun-1/pots-terracotta"
+   ],
+   "main": "kay-dun-1/pots",
+   "type": "color-variant"
+  },
+  {
+   "members": [
+    "kay-dun-2/floor-tile-big-grate-open",
+    "kay-dun-2/floor-tile-grate-open"
+   ],
+   "main": "kay-dun-2/floor-tile-big-grate-open",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-food/food-ingredient-bun",
+    "kay-food/food-ingredient-bun-bottom",
+    "kay-food/food-ingredient-bun-top"
+   ],
+   "main": "kay-food/food-ingredient-bun",
+   "type": "set-variant"
+  },
+  {
+   "members": [
+    "kay-dun-2/wall-doorway-tsplit",
+    "kay-dun-2/wall-doorway-sides"
+   ],
+   "main": "kay-dun-2/wall-doorway-tsplit",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-forest/grass-1-c",
+    "kay-forest/grass-1-b",
+    "kay-forest/grass-1-a",
+    "kay-forest/grass-1-d"
+   ],
+   "main": "kay-forest/grass-1-c",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-forest/grass-2-c",
+    "kay-forest/grass-2-d",
+    "kay-forest/grass-2-b",
+    "kay-forest/grass-2-a"
+   ],
+   "main": "kay-forest/grass-2-c",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-hallow/lantern-hanging",
+    "kay-hallow/post-lantern-lantern"
+   ],
+   "main": "kay-hallow/lantern-hanging",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-hallow/post-lantern",
+    "kay-hallow/post"
+   ],
+   "main": "kay-hallow/post-lantern",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-hallow/plaque",
+    "kay-hallow/plaque-candles"
+   ],
+   "main": "kay-hallow/plaque",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-hallow/post-skull-skull",
+    "kay-hallow/skull"
+   ],
+   "main": "kay-hallow/skull",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-holiday/mug-cocoa",
+    "kay-holiday/mug-cocoa-candycane"
+   ],
+   "main": "kay-holiday/mug-cocoa",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-mixed/chain-links",
+    "kay-mixed/chain-link"
+   ],
+   "main": "kay-mixed/chain-link",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-mixed/cobweb-a",
+    "kay-mixed/cobweb-b"
+   ],
+   "main": "kay-mixed/cobweb-a",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "kay-space/roofmodule-solarpanels",
+    "kay-space/solarpanel"
+   ],
+   "main": "kay-space/solarpanel",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-platformer/arrows",
+    "ken-platformer/arrow"
+   ],
+   "main": "ken-platformer/arrow",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-arcade/column",
+    "ken-market/column"
+   ],
+   "main": "ken-arcade/column",
+   "type": "color-variant"
+  },
+  {
+   "members": [
+    "ken-platformer/flag",
+    "ken-proto/flag"
+   ],
+   "main": "ken-platformer/flag",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-proto/pipe-split",
+    "ken-proto/pipe-corner"
+   ],
+   "main": "ken-proto/pipe-split",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-forest-mini/rocks-ramp",
+    "ken-platformer/rocks"
+   ],
+   "main": "ken-forest-mini/rocks-ramp",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-mini-dun/shield-rectangle",
+    "ken-chars/shield-round"
+   ],
+   "main": "ken-mini-dun/shield-rectangle",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-forest-mini/stones",
+    "ken-mini-dun/stones"
+   ],
+   "main": "ken-forest-mini/stones",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-arcade/wall-door",
+    "ken-market/wall-door"
+   ],
+   "main": "ken-arcade/wall-door",
+   "type": "color-variant"
+  },
+  {
+   "members": [
+    "ken-arcade/wall-window",
+    "ken-market/wall-window"
+   ],
+   "main": "ken-arcade/wall-window",
+   "type": "color-variant"
+  },
+  {
+   "members": [
+    "ken-industrial/factory-p",
+    "ken-industrial/factory-o"
+   ],
+   "main": "ken-industrial/factory-p",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-suburban/house-c",
+    "ken-suburban/house-a"
+   ],
+   "main": "ken-suburban/house-c",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-train/tram-classic",
+    "ken-train/tram-modern"
+   ],
+   "main": "ken-train/tram-classic",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-castle/tower-base",
+    "ken-castle/tower-hexagon-base"
+   ],
+   "main": "ken-castle/tower-base",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-cave/template-floor-layer-hole",
+    "ken-cave/template-floor-layer-raised"
+   ],
+   "main": "ken-cave/template-floor-layer-hole",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-factory/catwalk-junction",
+    "ken-factory/catwalk-straight"
+   ],
+   "main": "ken-factory/catwalk-straight",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-town/fence",
+    "ken-town/fence-broken"
+   ],
+   "main": "ken-town/fence",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-holiday/stocking-cane",
+    "ken-holiday/stocking"
+   ],
+   "main": "ken-holiday/stocking",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-nature/tree-pine-default-a",
+    "ken-nature/tree-pine-ground-a"
+   ],
+   "main": "ken-nature/tree-pine-default-a",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-space/corridor-open",
+    "ken-space/corridor-cross",
+    "ken-space/corridor-split"
+   ],
+   "main": "ken-space/corridor-open",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "ken-survival/resource-stone-large",
+    "ken-survival/resource-stone"
+   ],
+   "main": "ken-survival/resource-stone-large",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "loaf-bones/bone-1",
+    "loaf-bones/bone-2"
+   ],
+   "main": "loaf-bones/bone-1",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "loaf-furniture/bed-1",
+    "loaf-furniture/bed-2"
+   ],
+   "main": "loaf-furniture/bed-1",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "loaf-furniture/bench-1",
+    "loaf-furniture/bench-2"
+   ],
+   "main": "loaf-furniture/bench-1",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "loaf-furniture/cabinet-2",
+    "loaf-furniture/cabinet-3"
+   ],
+   "main": "loaf-furniture/cabinet-2",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "loaf-furniture/chair-1",
+    "loaf-furniture/chair-2"
+   ],
+   "main": "loaf-furniture/chair-1",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "loaf-furniture/chair-4",
+    "loaf-furniture/chair-5"
+   ],
+   "main": "loaf-furniture/chair-4",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "loaf-furniture/mini-tables-1",
+    "loaf-furniture/mini-tables-2"
+   ],
+   "main": "loaf-furniture/mini-tables-1",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "loaf-furniture/shelf-2",
+    "loaf-furniture/shelf-3"
+   ],
+   "main": "loaf-furniture/shelf-2",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "loaf-furniture/shelf-4",
+    "loaf-furniture/shelf-5"
+   ],
+   "main": "loaf-furniture/shelf-4",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "loaf-furniture/table-1",
+    "loaf-furniture/table-2"
+   ],
+   "main": "loaf-furniture/table-1",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "lpa-weapons/claymore",
+    "lpa-weapons/dagger"
+   ],
+   "main": "lpa-weapons/claymore",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "lpa-tools/stone-pickaxe",
+    "lpa-tools/wooden-pickaxe"
+   ],
+   "main": "lpa-tools/stone-pickaxe",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "lpa-tools/stone-shovel",
+    "lpa-tools/wooden-shovel"
+   ],
+   "main": "lpa-tools/stone-shovel",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "m3-base/launch-box-02",
+    "m3-base/launch-box-01",
+    "m3-base/launch-box-04",
+    "m3-base/launch-box-05"
+   ],
+   "main": "m3-base/launch-box-02",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "m3-base/rhino-large-horn",
+    "m3-base/rhino-small-horn"
+   ],
+   "main": "m3-base/rhino-large-horn",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "mali/house-1",
+    "mali/house-3",
+    "mali/house-4",
+    "mali/house-2",
+    "mali/storehouse"
+   ],
+   "main": "mali/house-1",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "mint/beige-three-seat-sofa",
+    "mint/blue-velvet-sofa"
+   ],
+   "main": "mint/beige-three-seat-sofa",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "mint/oak-dining-chair",
+    "mint/wooden-dining-chair"
+   ],
+   "main": "mint/oak-dining-chair",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "props/pointer-c",
+    "props/pointer-a"
+   ],
+   "main": "props/pointer-a",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-animals/cow",
+    "quat-animals/bull"
+   ],
+   "main": "quat-animals/cow",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-animals/shiba-inu",
+    "quat-animals/husky"
+   ],
+   "main": "quat-animals/shiba-inu",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-buildings/house-2",
+    "quat-buildings/house-3"
+   ],
+   "main": "quat-buildings/house-2",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-buildings-2/house-1",
+    "quat-buildings-2/house-2"
+   ],
+   "main": "quat-buildings-2/house-1",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-dun-2/table-big",
+    "quat-dun-2/table-small"
+   ],
+   "main": "quat-dun-2/table-big",
+   "type": "maatvariant"
+  },
+  {
+   "members": [
+    "quat-medieval/bags",
+    "quat-medieval/bag"
+   ],
+   "main": "quat-medieval/bag",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-ocean/shell-clam",
+    "quat-ocean/shell-oyster"
+   ],
+   "main": "quat-ocean/shell-clam",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-furniture/sofa-corner",
+    "quat-furniture/sofa-b"
+   ],
+   "main": "quat-furniture/sofa-b",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-interior/ceiling-light-icosahedron-triple",
+    "quat-interior/ceiling-light-icosahedron"
+   ],
+   "main": "quat-interior/ceiling-light-icosahedron",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-interior/curtains-double",
+    "quat-interior/curtains-single"
+   ],
+   "main": "quat-interior/curtains-double",
+   "type": "maatvariant"
+  },
+  {
+   "members": [
+    "quat-monsters/ghost-skull",
+    "quat-monsters/ghost"
+   ],
+   "main": "quat-monsters/ghost",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-ruins/column-bridge-support",
+    "quat-ruins/column-square"
+   ],
+   "main": "quat-ruins/column-bridge-support",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-space/building-l",
+    "quat-space/house-long"
+   ],
+   "main": "quat-space/building-l",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "quat-textured/2-story-center",
+    "quat-textured/2-story-double"
+   ],
+   "main": "quat-textured/2-story-center",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "rgp-asia/garden-wall-window",
+    "rgp-asia/garden-wall-plain"
+   ],
+   "main": "rgp-asia/garden-wall-plain",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "rgp-asia/house-passage",
+    "rgp-asia/house-long",
+    "rgp-asia/house-shoji",
+    "rgp-asia/house-hall"
+   ],
+   "main": "rgp-asia/house-passage",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "rgp-asia/stepping-stone-f",
+    "rgp-asia/stepping-stone-g"
+   ],
+   "main": "rgp-asia/stepping-stone-f",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "rgp-medieval/house-5",
+    "rgp-medieval/house-9"
+   ],
+   "main": "rgp-medieval/house-5",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "stilts/house-c",
+    "stilts/house-b"
+   ],
+   "main": "stilts/house-c",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "swords-tember/wooden",
+    "swords-tember/snake"
+   ],
+   "main": "swords-tember/wooden",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "swords-tember/antler",
+    "swords-tember/crown"
+   ],
+   "main": "swords-tember/antler",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "taalei-kit/desk-phone",
+    "taalei-kit/desk-phone-sleek"
+   ],
+   "main": "taalei-kit/desk-phone",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "taalei-kit/hand-pump",
+    "taalei-kit/hand-pump-village"
+   ],
+   "main": "taalei-kit/hand-pump",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "taalei-kit/totem-wood",
+    "taalei-kit/totem-thunderbird"
+   ],
+   "main": "taalei-kit/totem-wood",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "taalei-kit/turntable-dj",
+    "taalei-kit/turntable"
+   ],
+   "main": "taalei-kit/turntable",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "valley/camel-saddled",
+    "valley/camel"
+   ],
+   "main": "valley/camel",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "vases-pots/vase-long-lid-sienna-terracotta-ivory",
+    "vases-pots/vase-long-lid-terracotta-sienna-ivory",
+    "vases-pots/vase-long-lid-sienna-ivory-terracotta"
+   ],
+   "main": "vases-pots/vase-long-lid-sienna-terracotta-ivory",
+   "type": "color-variant"
+  },
+  {
+   "members": [
+    "vases-pots/vase-big-lid-sienna-ivory-terracotta",
+    "vases-pots/vase-big-lid-terracotta-ivory-sienna",
+    "vases-pots/vase-big-lid-terracotta-sienna-ivory"
+   ],
+   "main": "vases-pots/vase-big-lid-sienna-ivory-terracotta",
+   "type": "color-variant"
+  },
+  {
+   "members": [
+    "wizp-village/egg-spotted",
+    "wizp-asia/egg"
+   ],
+   "main": "wizp-asia/egg",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "wizp-asia/rock-small-d",
+    "wizp-asia/rock-small-e"
+   ],
+   "main": "wizp-asia/rock-small-d",
+   "type": "detail-variant"
+  },
+  {
+   "members": [
+    "wizp-tree/log-fallen",
+    "wizp-tree/log-cut"
+   ],
+   "main": "wizp-tree/log-fallen",
    "type": "detail-variant"
   }
  ]
