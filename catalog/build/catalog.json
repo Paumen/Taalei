@@ -28976,6 +28976,13 @@
    "count": 26
   },
   {
+   "id": "actor-figure-monster",
+   "name": "Monster",
+   "type": "kind",
+   "description": "Creature that acts as a character or enemy: monster, alien, demon, blob, and animals in that role. Not: robots and mechs (→ actor-figure-robot), ghosts and skeletons (→ actor-figure-undead), wild animals (→ nature-fauna).",
+   "count": 62
+  },
+  {
    "id": "actor-figure-robot",
    "name": "Robot",
    "type": "kind",
@@ -35690,6 +35697,13 @@
   },
   "actor-figure-human": {
    "high.min": 0.45,
+   "high.max": 0.9,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 15000
+  },
+  "actor-figure-monster": {
+   "high.min": 0.35,
    "high.max": 0.9,
    "longest.min": 0.05,
    "longest.max": 30,
@@ -333154,7 +333168,7 @@
    "kit": "mint",
    "name": "low-poly-alien-creature",
    "hash": "46705be3fe",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.444,
@@ -333190,7 +333204,7 @@
    "tags": [
     "special-organic"
    ],
-   "thickRel": 1.86
+   "thickRel": 1.67
   },
   {
    "kit": "mint",
@@ -357620,7 +357634,7 @@
    "kit": "quat-enemies",
    "name": "bee",
    "hash": "6558facc31",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.917,
@@ -357668,13 +357682,13 @@
     "Flying",
     "HitRecieve"
    ],
-   "thickRel": 1.59
+   "thickRel": 1.42
   },
   {
    "kit": "quat-enemies",
    "name": "crab",
    "hash": "3d0b93caef",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.814,
@@ -357725,13 +357739,13 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.68
   },
   {
    "kit": "quat-enemies",
    "name": "frog",
    "hash": "e0b8072bf4",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.12,
@@ -357778,13 +357792,13 @@
     "Frog_Idle",
     "Frog_Jump"
    ],
-   "thickRel": 0.72
+   "thickRel": 0.65
   },
   {
    "kit": "quat-enemies",
    "name": "rat",
    "hash": "64f60b6e15",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "xl",
    "wdh": [
     0.474,
@@ -357829,7 +357843,7 @@
     "Rat_Run",
     "Rat_Walk"
    ],
-   "thickRel": 1.68
+   "thickRel": 1.5
   },
   {
    "kit": "quat-enemies",
@@ -357889,7 +357903,7 @@
    "kit": "quat-enemies",
    "name": "slime",
    "hash": "d8f5dfaa44",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.634,
@@ -357947,13 +357961,13 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.7
+   "thickRel": 1.53
   },
   {
    "kit": "quat-enemies",
    "name": "snake",
    "hash": "cd69a5492b",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.337,
@@ -358004,7 +358018,7 @@
     "Snake_Jump",
     "Snake_Walk"
    ],
-   "thickRel": 0.67,
+   "thickRel": 0.6,
    "lint": [
     {
      "level": "warning",
@@ -358017,7 +358031,7 @@
    "kit": "quat-enemies",
    "name": "spider",
    "hash": "cd45a574ff",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "xl",
    "wdh": [
     1.9,
@@ -358063,13 +358077,13 @@
     "Spider_Jump",
     "Spider_Walk"
    ],
-   "thickRel": 0.64
+   "thickRel": 0.57
   },
   {
    "kit": "quat-enemies",
    "name": "wasp",
    "hash": "73aca241c7",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.927,
@@ -358115,7 +358129,7 @@
     "Wasp_Death",
     "Wasp_Flying"
    ],
-   "thickRel": 0.57,
+   "thickRel": 0.51,
    "lint": [
     {
      "level": "warning",
@@ -373448,7 +373462,7 @@
    "kit": "quat-megakit",
    "name": "alien-cyclop",
    "hash": "32e4c27bbd",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.268,
@@ -373489,13 +373503,13 @@
    "anim": [
     "Alien_Idle"
    ],
-   "thickRel": 1.72
+   "thickRel": 1.55
   },
   {
    "kit": "quat-megakit",
    "name": "alien-oculichrysalis",
    "hash": "270d99b0ad",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "s",
    "wdh": [
     0.202,
@@ -373536,7 +373550,7 @@
    "anim": [
     "Alien_Idle"
    ],
-   "thickRel": 2.05
+   "thickRel": 1.84
   },
   {
    "kit": "quat-megakit",
@@ -375740,7 +375754,7 @@
    "kit": "quat-monsters",
    "name": "alien-blob",
    "hash": "002bc762b2",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.774,
@@ -375793,13 +375807,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/alien",
-   "thickRel": 1.11
+   "thickRel": 1
   },
   {
    "kit": "quat-monsters",
    "name": "alien",
    "hash": "60cccf2dea",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.93,
@@ -375859,13 +375873,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/alien",
-   "thickRel": 0.7
+   "thickRel": 0.63
   },
   {
    "kit": "quat-monsters",
    "name": "alpaking-evolved",
    "hash": "1306b8be97",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.861,
@@ -375919,13 +375933,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/alpaking",
-   "thickRel": 1.06
+   "thickRel": 0.95
   },
   {
    "kit": "quat-monsters",
    "name": "alpaking",
    "hash": "12f1515c41",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.248,
@@ -375979,13 +375993,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/alpaking",
-   "thickRel": 1.35
+   "thickRel": 1.21
   },
   {
    "kit": "quat-monsters",
    "name": "armabee-evolved",
    "hash": "78634060d3",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.248,
@@ -376041,13 +376055,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/armabee",
-   "thickRel": 1.46
+   "thickRel": 1.31
   },
   {
    "kit": "quat-monsters",
    "name": "armabee",
    "hash": "4330b65d12",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.377,
@@ -376099,13 +376113,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/armabee",
-   "thickRel": 1.35
+   "thickRel": 1.21
   },
   {
    "kit": "quat-monsters",
    "name": "birb",
    "hash": "05a748bb99",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.665,
@@ -376159,13 +376173,13 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.47
+   "thickRel": 1.32
   },
   {
    "kit": "quat-monsters",
    "name": "blue-demon",
    "hash": "fc3c935b79",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.009,
@@ -376227,13 +376241,13 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.77
   },
   {
    "kit": "quat-monsters",
    "name": "bunny",
    "hash": "7ebda0a46d",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.958,
@@ -376295,7 +376309,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.69,
+   "thickRel": 0.62,
    "lint": [
     {
      "level": "warning",
@@ -376308,7 +376322,7 @@
    "kit": "quat-monsters",
    "name": "cactoro-blob",
    "hash": "bcc3da9544",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.815,
@@ -376363,13 +376377,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/cactoro",
-   "thickRel": 0.99
+   "thickRel": 0.89
   },
   {
    "kit": "quat-monsters",
    "name": "cactoro",
    "hash": "a5c4b386ff",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.93,
@@ -376429,7 +376443,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/cactoro",
-   "thickRel": 0.64,
+   "thickRel": 0.58,
    "lint": [
     {
      "level": "warning",
@@ -376442,7 +376456,7 @@
    "kit": "quat-monsters",
    "name": "cat",
    "hash": "ca9f5643d3",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.668,
@@ -376496,13 +376510,13 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.82
+   "thickRel": 1.64
   },
   {
    "kit": "quat-monsters",
    "name": "chicken",
    "hash": "50a6c1972d",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.62,
@@ -376557,13 +376571,13 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.45
+   "thickRel": 1.3
   },
   {
    "kit": "quat-monsters",
    "name": "demon-flying",
    "hash": "371d9e613d",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "xl",
    "wdh": [
     1.751,
@@ -376614,13 +376628,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/demon",
-   "thickRel": 1.18
+   "thickRel": 1.06
   },
   {
    "kit": "quat-monsters",
    "name": "demon",
    "hash": "e92a1ffe52",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.931,
@@ -376678,7 +376692,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/demon",
-   "thickRel": 0.79,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "warning",
@@ -376691,7 +376705,7 @@
    "kit": "quat-monsters",
    "name": "dino",
    "hash": "ed35c6785f",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.93,
@@ -376750,13 +376764,13 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.71
   },
   {
    "kit": "quat-monsters",
    "name": "dragon-evolved",
    "hash": "2d5f040416",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.183,
@@ -376808,13 +376822,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/dragon",
-   "thickRel": 1
+   "thickRel": 0.9
   },
   {
    "kit": "quat-monsters",
    "name": "dragon",
    "hash": "eeec916538",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.402,
@@ -376866,13 +376880,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/dragon",
-   "thickRel": 1.12
+   "thickRel": 1
   },
   {
    "kit": "quat-monsters",
    "name": "fish-blob",
    "hash": "030817b804",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.637,
@@ -376929,13 +376943,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/fish",
-   "thickRel": 1.14
+   "thickRel": 1.03
   },
   {
    "kit": "quat-monsters",
    "name": "fish",
    "hash": "bd52c2ab96",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.932,
@@ -376997,13 +377011,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/fish",
-   "thickRel": 0.71
+   "thickRel": 0.64
   },
   {
    "kit": "quat-monsters",
    "name": "frog",
    "hash": "0e1392c3fa",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.069,
@@ -377060,7 +377074,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.79
   },
   {
    "kit": "quat-monsters",
@@ -377178,7 +377192,7 @@
    "kit": "quat-monsters",
    "name": "glub-evolved",
    "hash": "05b28fbd33",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.861,
@@ -377230,13 +377244,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/glub",
-   "thickRel": 0.71
+   "thickRel": 0.63
   },
   {
    "kit": "quat-monsters",
    "name": "glub",
    "hash": "d4803dd334",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.136,
@@ -377288,13 +377302,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/glub",
-   "thickRel": 1.11
+   "thickRel": 0.99
   },
   {
    "kit": "quat-monsters",
    "name": "goleling-evolved",
    "hash": "449d29ba2b",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.06,
@@ -377350,13 +377364,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/goleling",
-   "thickRel": 1.25
+   "thickRel": 1.12
   },
   {
    "kit": "quat-monsters",
    "name": "goleling",
    "hash": "2c9f80f9d8",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.402,
@@ -377408,13 +377422,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/goleling",
-   "thickRel": 1.25
+   "thickRel": 1.12
   },
   {
    "kit": "quat-monsters",
    "name": "green-blob",
    "hash": "d48d5c2996",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.72,
@@ -377465,13 +377479,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/green-blob",
-   "thickRel": 1.76
+   "thickRel": 1.58
   },
   {
    "kit": "quat-monsters",
    "name": "green-spiky-blob",
    "hash": "fb323f2363",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.7,
@@ -377522,13 +377536,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/green-blob",
-   "thickRel": 1.45
+   "thickRel": 1.3
   },
   {
    "kit": "quat-monsters",
    "name": "hywirl",
    "hash": "bfbd8afa93",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.253,
@@ -377577,13 +377591,13 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1
+   "thickRel": 0.9
   },
   {
    "kit": "quat-monsters",
    "name": "monkroose",
    "hash": "07004c2652",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.967,
@@ -377642,13 +377656,13 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.78
   },
   {
    "kit": "quat-monsters",
    "name": "mushnub-evolved",
    "hash": "969251d7be",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.68,
@@ -377705,13 +377719,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/mushnub",
-   "thickRel": 1.46
+   "thickRel": 1.31
   },
   {
    "kit": "quat-monsters",
    "name": "mushnub",
    "hash": "b072c8cad4",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.55,
@@ -377764,13 +377778,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/mushnub",
-   "thickRel": 1.48
+   "thickRel": 1.33
   },
   {
    "kit": "quat-monsters",
    "name": "mushroom-king",
    "hash": "58b2f70121",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.93,
@@ -377830,13 +377844,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/mushnub",
-   "thickRel": 0.83
+   "thickRel": 0.75
   },
   {
    "kit": "quat-monsters",
    "name": "ninja-blob",
    "hash": "3a0ae1f33e",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.497,
@@ -377891,13 +377905,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/ninja",
-   "thickRel": 1.68
+   "thickRel": 1.5
   },
   {
    "kit": "quat-monsters",
    "name": "ninja",
    "hash": "c7c909a7ab",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.93,
@@ -377962,13 +377976,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/ninja",
-   "thickRel": 0.81
+   "thickRel": 0.73
   },
   {
    "kit": "quat-monsters",
    "name": "orc-blob",
    "hash": "90137262f2",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.696,
@@ -378026,13 +378040,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/orc",
-   "thickRel": 1.44
+   "thickRel": 1.29
   },
   {
    "kit": "quat-monsters",
    "name": "orc",
    "hash": "5ff36a576a",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.937,
@@ -378097,13 +378111,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/orc",
-   "thickRel": 0.81
+   "thickRel": 0.72
   },
   {
    "kit": "quat-monsters",
    "name": "pigeon",
    "hash": "d8d1722d97",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.752,
@@ -378156,13 +378170,13 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.76
+   "thickRel": 1.58
   },
   {
    "kit": "quat-monsters",
    "name": "pink-blob",
    "hash": "2165647bd3",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.565,
@@ -378214,13 +378228,13 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 2.03
+   "thickRel": 1.82
   },
   {
    "kit": "quat-monsters",
    "name": "squidle",
    "hash": "dfbe0c6e0d",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "xl",
    "wdh": [
     1.707,
@@ -378275,13 +378289,13 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.25
+   "thickRel": 1.12
   },
   {
    "kit": "quat-monsters",
    "name": "tribal",
    "hash": "052248434e",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.1,
@@ -378334,7 +378348,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 0.68,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "warning",
@@ -378347,7 +378361,7 @@
    "kit": "quat-monsters",
    "name": "wizard",
    "hash": "24e8d939d4",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.554,
@@ -378401,13 +378415,13 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.48
+   "thickRel": 1.32
   },
   {
    "kit": "quat-monsters",
    "name": "yeti-blob",
    "hash": "367c07444a",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.647,
@@ -378464,13 +378478,13 @@
     "Yes"
    ],
    "variant": "quat-monsters/yeti",
-   "thickRel": 1.74
+   "thickRel": 1.56
   },
   {
    "kit": "quat-monsters",
    "name": "yeti",
    "hash": "cd5d955147",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.023,
@@ -378532,7 +378546,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/yeti",
-   "thickRel": 0.91
+   "thickRel": 0.82
   },
   {
    "kit": "quat-nature",
@@ -384301,7 +384315,7 @@
    "kit": "quat-pirate",
    "name": "shark-mako",
    "hash": "dca612650d",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.942,
@@ -384377,7 +384391,7 @@
      }
     }
    ],
-   "thickRel": 0.76,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "warning",
@@ -384390,7 +384404,7 @@
    "kit": "quat-pirate",
    "name": "shark-sharky",
    "hash": "9db81fad02",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "m",
    "wdh": [
     0.737,
@@ -384469,7 +384483,7 @@
      }
     }
    ],
-   "thickRel": 0.66,
+   "thickRel": 0.59,
    "lint": [
     {
      "level": "warning",
@@ -401183,7 +401197,7 @@
    "kit": "quat-space",
    "name": "alien-flying",
    "hash": "34f28ec39e",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     0.275,
@@ -401234,13 +401248,13 @@
     "Yes"
    ],
    "variant": "quat-space/alien-large",
-   "thickRel": 2.13
+   "thickRel": 1.91
   },
   {
    "kit": "quat-space",
    "name": "alien-large",
    "hash": "c448d9307e",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.023,
@@ -401297,13 +401311,13 @@
     "Yes"
    ],
    "variant": "quat-space/alien-large",
-   "thickRel": 0.68
+   "thickRel": 0.61
   },
   {
    "kit": "quat-space",
    "name": "alien-small",
    "hash": "c424e43b40",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "s",
    "wdh": [
     0.202,
@@ -401354,13 +401368,13 @@
     "Yes"
    ],
    "variant": "quat-space/alien-large",
-   "thickRel": 2.13
+   "thickRel": 1.91
   },
   {
    "kit": "quat-space",
    "name": "astronaut-bug",
    "hash": "da94280aa9",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.154,
@@ -401427,7 +401441,7 @@
     "Yes"
    ],
    "variant": "quat-space/astronaut-frog",
-   "thickRel": 0.86,
+   "thickRel": 0.77,
    "lint": [
     {
      "level": "warning",
@@ -401440,7 +401454,7 @@
    "kit": "quat-space",
    "name": "astronaut-flamingo",
    "hash": "75cf16ff9c",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.153,
@@ -401509,7 +401523,7 @@
     "Yes"
    ],
    "variant": "quat-space/astronaut-frog",
-   "thickRel": 0.84,
+   "thickRel": 0.75,
    "lint": [
     {
      "level": "warning",
@@ -401522,7 +401536,7 @@
    "kit": "quat-space",
    "name": "astronaut-frog",
    "hash": "418491dabe",
-   "kind": "actor-figure",
+   "kind": "actor-figure-monster",
    "size": "l",
    "wdh": [
     1.153,
@@ -401593,7 +401607,7 @@
     "Yes"
    ],
    "variant": "quat-space/astronaut-frog",
-   "thickRel": 0.91
+   "thickRel": 0.82
   },
   {
    "kit": "quat-space",
