@@ -10,7 +10,8 @@ deepest one is read. Past it by no more than warnBand is a warning, further an
 error. tpu.tagFactors in lint/variables.json multiplies the budget per tag
 (hero 2); tpu.exemptTags and exemptKinds are left out.
 Checks each model's total tris against tris.max in lint/variables.json, for
-every kind and tag; tris.tagFactors multiplies it (hero 2).`;
+every tag and every kind outside tris.exemptKinds; tris.tagFactors multiplies
+it (hero 2).`;
 
 if (process.argv.includes('--help')) {
   console.log(HELP);

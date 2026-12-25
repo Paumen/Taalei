@@ -133,7 +133,7 @@ const tpu = kindLimits['tpu.max'];
 const tpuFactor = tags.reduce((p, t) => p * (VARS.tpu.tagFactors[t] ?? 1), 1);
 const factors = Object.entries(VARS.tpu.tagFactors).map(([t, f]) => `${t} ×${f}`).join(', ');
 const trisMax = tags.reduce((p, t) => p * (VARS.tris.tagFactors[t] ?? 1), VARS.tris.max);
-const total = `total max ${trisMax} per model  ${Object.entries(VARS.tris.tagFactors).map(([t, f]) => `${t} ×${f}`).join(', ')}`;
+const total = VARS.tris.exemptKinds.some((k) => idUnder(kind, k)) ? 'total not checked: the kind is exempt' : `total max ${trisMax} per model  ${Object.entries(VARS.tris.tagFactors).map(([t, f]) => `${t} ×${f}`).join(', ')}`;
 if (isExempt(subject, VARS)) block('tris', [total, 'tpu not checked: the kind is exempt']);
 else if (tpu) block('tris', [total, `tpu max ${tpu.value * tpuFactor}  (${tpu.from})  ${factors}; not checked with ${VARS.tpu.exemptTags.join(', ')}`]);
 
