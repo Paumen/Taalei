@@ -296,6 +296,7 @@ function makeSection({ id, type, title, count, color, hint, source, icon }) {
 
 const SORTS = {
   name: { first: 'asc', asc: 'A to Z', desc: 'Z to A' },
+  kit: { first: 'asc', asc: 'A to Z', desc: 'Z to A' },
   size: { of: longest, asc: 'smallest first', desc: 'largest first' },
   tris: { of: (m) => m.tris },
   tpu: { of: (m) => m.tpu },
@@ -307,9 +308,6 @@ const SORTS = {
   thick: { of: (m) => m.thickRel, first: 'asc', asc: 'thinnest first', desc: 'chunkiest first' },
   bands: { of: (m) => m.bands },
   mats: { of: (m) => m.mat },
-  grid: { of: (m) => Number(Boolean(m.gridMod)), first: 'asc', asc: 'off-grid first', desc: 'on-grid first' },
-  ground: { of: (m) => Number(Boolean(m.grounded)), first: 'asc', asc: 'not grounded first', desc: 'grounded first' },
-  center: { of: (m) => Number(Boolean(m.centered)), first: 'asc', asc: 'off-center first', desc: 'centered first' },
 };
 
 const byName = (a, b) => a.name.localeCompare(b.name, 'en') || a.group.localeCompare(b.group) || a.kit.localeCompare(b.kit);
@@ -322,6 +320,7 @@ function sortOrder() {
       || (grouping === 'kind' ? (a.kind ?? '~').localeCompare(b.kind ?? '~') : 0)
       || sign * byName(a, b);
   }
+  if (sorting === 'kit') return (a, b) => sign * a.kit.localeCompare(b.kit) || byName(a, b);
   const { of } = SORTS[sorting];
   return (a, b) => {
     const x = of(a);
@@ -1387,7 +1386,7 @@ async function start() {
   });
   sortingChoice.addEventListener('change', async () => {
     const wanted = sortingChoice.value;
-    if (wanted !== 'name' && !factsReady) {
+    if (SORTS[wanted].of && !factsReady) {
       summary.textContent = 'Loading measurements…';
       try {
         await loadFacts();
