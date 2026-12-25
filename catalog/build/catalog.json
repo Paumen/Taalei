@@ -4547,6 +4547,11 @@
    },
    "smooth": {
     "smooth": 9
+   },
+   "kitCheck": {
+    "factor": 4.31,
+    "kinds": 6,
+    "level": "error"
    }
   },
   {
@@ -28958,7 +28963,7 @@
    "name": "Actor",
    "type": "kind",
    "description": "Characters and what they wear or carry.",
-   "count": 349,
+   "count": 345,
    "color": "#8a6fb0"
   },
   {
@@ -28966,7 +28971,7 @@
    "name": "Figure",
    "type": "kind",
    "description": "playable, npc, skeleton (rigged), animal (rigged)",
-   "count": 139
+   "count": 135
   },
   {
    "id": "actor-figure-human",
@@ -28980,7 +28985,7 @@
    "name": "Monster",
    "type": "kind",
    "description": "Fantasy creature, or an animal that acts as a character or enemy: monster, alien, dragon, demon, blob, sea monster, and their eggs or loose limbs. Not: robots and mechs (→ actor-figure-robot), ghosts and skeletons (→ actor-figure-undead), wild animals (→ nature-fauna).",
-   "count": 70
+   "count": 66
   },
   {
    "id": "actor-figure-robot",
@@ -33287,14 +33292,14 @@
    "name": "Nature",
    "type": "kind",
    "description": "Living things, what is left of them, and the ground and rock they live on.",
-   "count": 1133
+   "count": 1137
   },
   {
    "id": "nature-fauna",
    "name": "Fauna",
    "type": "kind",
    "description": "Animals with no leaf that fits: crab, lobster, spider, worm.",
-   "count": 117,
+   "count": 121,
    "color": "#3e8fd0"
   },
   {
@@ -33316,14 +33321,14 @@
    "name": "Insect",
    "type": "kind",
    "description": "insect, dragonfly",
-   "count": 5
+   "count": 6
   },
   {
    "id": "nature-fauna-mammal",
    "name": "Mammal",
    "type": "kind",
    "description": "Mammals with no leaf that fits: elephant, mastodon, kangaroo, squirrel.",
-   "count": 29
+   "count": 30
   },
   {
    "id": "nature-fauna-mammal-hoofed",
@@ -33351,7 +33356,7 @@
    "name": "Amphibian",
    "type": "kind",
    "description": "Frogs.",
-   "count": 6
+   "count": 7
   },
   {
    "id": "nature-fauna-coral",
@@ -165497,7 +165502,7 @@
     "hero",
     "kay"
    ],
-   "thickRel": 1.76
+   "thickRel": 1.75
   },
   {
    "kit": "kay-minigame",
@@ -329413,7 +329418,7 @@
     "special-organic",
     "stone-rock"
    ],
-   "thickRel": 1.64
+   "thickRel": 1.6
   },
   {
    "kit": "mint",
@@ -329456,7 +329461,7 @@
     "bone",
     "special-organic"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.19
   },
   {
    "kit": "mint",
@@ -333054,7 +333059,7 @@
     "special-emissive",
     "special-organic"
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.79,
    "lint": [
     {
      "level": "error",
@@ -333197,7 +333202,7 @@
    "tags": [
     "special-organic"
    ],
-   "thickRel": 1.72
+   "thickRel": 1.68
   },
   {
    "kit": "mint",
@@ -336077,7 +336082,7 @@
    "tags": [
     "hair"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.86
   },
   {
    "kit": "mint",
@@ -357675,7 +357680,7 @@
     "Flying",
     "HitRecieve"
    ],
-   "thickRel": 1.46
+   "thickRel": 1.43
   },
   {
    "kit": "quat-enemies",
@@ -357732,13 +357737,13 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.73
+   "thickRel": 1.69
   },
   {
    "kit": "quat-enemies",
    "name": "frog",
    "hash": "e0b8072bf4",
-   "kind": "actor-figure-monster",
+   "kind": "nature-fauna-amphibian",
    "size": "l",
    "wdh": [
     1.12,
@@ -357785,13 +357790,24 @@
     "Frog_Idle",
     "Frog_Jump"
    ],
-   "thickRel": 0.66
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 1.12 over max 0.6 (nature-fauna-amphibian)"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G12 bands 4 wants max 3"
+    }
+   ]
   },
   {
    "kit": "quat-enemies",
    "name": "rat",
    "hash": "64f60b6e15",
-   "kind": "actor-figure-monster",
+   "kind": "nature-fauna-mammal",
    "size": "xl",
    "wdh": [
     0.474,
@@ -357836,7 +357852,7 @@
     "Rat_Run",
     "Rat_Walk"
    ],
-   "thickRel": 1.55
+   "thickRel": 1.71
   },
   {
    "kit": "quat-enemies",
@@ -357954,7 +357970,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.57
+   "thickRel": 1.54
   },
   {
    "kit": "quat-enemies",
@@ -358011,7 +358027,7 @@
     "Snake_Jump",
     "Snake_Walk"
    ],
-   "thickRel": 0.62,
+   "thickRel": 0.6,
    "lint": [
     {
      "level": "warning",
@@ -358024,7 +358040,7 @@
    "kit": "quat-enemies",
    "name": "spider",
    "hash": "cd45a574ff",
-   "kind": "actor-figure-monster",
+   "kind": "nature-fauna",
    "size": "xl",
    "wdh": [
     1.9,
@@ -358070,13 +358086,20 @@
     "Spider_Jump",
     "Spider_Walk"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.64,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 1.9 over max 0.6 (nature-fauna)"
+    }
+   ]
   },
   {
    "kit": "quat-enemies",
    "name": "wasp",
    "hash": "73aca241c7",
-   "kind": "actor-figure-monster",
+   "kind": "nature-fauna-insect",
    "size": "l",
    "wdh": [
     0.927,
@@ -358122,12 +358145,16 @@
     "Wasp_Death",
     "Wasp_Flying"
    ],
-   "thickRel": 0.53,
    "lint": [
     {
-     "level": "warning",
+     "level": "error",
      "check": "size",
-     "text": "high 0.968 over max 0.9 (actor-figure)"
+     "text": "longest 0.968 over max 0.1 (nature-fauna-insect)"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G12 bands 4 wants max 3"
     }
    ]
   },
@@ -362257,7 +362284,7 @@
    "tags": [
     "qua"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.66
   },
   {
    "kit": "quat-food",
@@ -373496,7 +373523,7 @@
    "anim": [
     "Alien_Idle"
    ],
-   "thickRel": 1.59
+   "thickRel": 1.55
   },
   {
    "kit": "quat-megakit",
@@ -373543,7 +373570,7 @@
    "anim": [
     "Alien_Idle"
    ],
-   "thickRel": 1.89
+   "thickRel": 1.85
   },
   {
    "kit": "quat-megakit",
@@ -373588,7 +373615,7 @@
     "special-organic",
     "tba"
    ],
-   "thickRel": 0.72,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "error",
@@ -375807,7 +375834,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/alien",
-   "thickRel": 1.03
+   "thickRel": 1
   },
   {
    "kit": "quat-monsters",
@@ -375873,7 +375900,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/alien",
-   "thickRel": 0.65
+   "thickRel": 0.63
   },
   {
    "kit": "quat-monsters",
@@ -375933,7 +375960,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/alpaking",
-   "thickRel": 0.98
+   "thickRel": 0.96
   },
   {
    "kit": "quat-monsters",
@@ -375993,7 +376020,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/alpaking",
-   "thickRel": 1.24
+   "thickRel": 1.21
   },
   {
    "kit": "quat-monsters",
@@ -376055,7 +376082,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/armabee",
-   "thickRel": 1.35
+   "thickRel": 1.32
   },
   {
    "kit": "quat-monsters",
@@ -376113,7 +376140,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/armabee",
-   "thickRel": 1.24
+   "thickRel": 1.21
   },
   {
    "kit": "quat-monsters",
@@ -376173,7 +376200,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.33
   },
   {
    "kit": "quat-monsters",
@@ -376241,7 +376268,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.77
   },
   {
    "kit": "quat-monsters",
@@ -376309,7 +376336,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.63,
+   "thickRel": 0.62,
    "lint": [
     {
      "level": "warning",
@@ -376377,7 +376404,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/cactoro",
-   "thickRel": 0.91
+   "thickRel": 0.89
   },
   {
    "kit": "quat-monsters",
@@ -376443,7 +376470,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/cactoro",
-   "thickRel": 0.59,
+   "thickRel": 0.58,
    "lint": [
     {
      "level": "warning",
@@ -376510,7 +376537,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.68
+   "thickRel": 1.64
   },
   {
    "kit": "quat-monsters",
@@ -376571,7 +376598,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.3
   },
   {
    "kit": "quat-monsters",
@@ -376628,7 +376655,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/demon",
-   "thickRel": 1.09
+   "thickRel": 1.06
   },
   {
    "kit": "quat-monsters",
@@ -376692,7 +376719,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/demon",
-   "thickRel": 0.73,
+   "thickRel": 0.71,
    "lint": [
     {
      "level": "warning",
@@ -376764,7 +376791,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.71
   },
   {
    "kit": "quat-monsters",
@@ -376822,7 +376849,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/dragon",
-   "thickRel": 0.92
+   "thickRel": 0.9
   },
   {
    "kit": "quat-monsters",
@@ -376880,7 +376907,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/dragon",
-   "thickRel": 1.03
+   "thickRel": 1.01
   },
   {
    "kit": "quat-monsters",
@@ -376943,7 +376970,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/fish",
-   "thickRel": 1.05
+   "thickRel": 1.03
   },
   {
    "kit": "quat-monsters",
@@ -377011,7 +377038,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/fish",
-   "thickRel": 0.65
+   "thickRel": 0.64
   },
   {
    "kit": "quat-monsters",
@@ -377074,7 +377101,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.8
   },
   {
    "kit": "quat-monsters",
@@ -377244,7 +377271,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/glub",
-   "thickRel": 0.65
+   "thickRel": 0.64
   },
   {
    "kit": "quat-monsters",
@@ -377302,7 +377329,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/glub",
-   "thickRel": 1.02
+   "thickRel": 1
   },
   {
    "kit": "quat-monsters",
@@ -377364,7 +377391,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/goleling",
-   "thickRel": 1.15
+   "thickRel": 1.13
   },
   {
    "kit": "quat-monsters",
@@ -377422,7 +377449,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/goleling",
-   "thickRel": 1.15
+   "thickRel": 1.13
   },
   {
    "kit": "quat-monsters",
@@ -377479,7 +377506,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/green-blob",
-   "thickRel": 1.62
+   "thickRel": 1.59
   },
   {
    "kit": "quat-monsters",
@@ -377536,7 +377563,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/green-blob",
-   "thickRel": 1.34
+   "thickRel": 1.31
   },
   {
    "kit": "quat-monsters",
@@ -377591,7 +377618,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.91
   },
   {
    "kit": "quat-monsters",
@@ -377656,7 +377683,7 @@
     "Weapon",
     "Yes"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.78
   },
   {
    "kit": "quat-monsters",
@@ -377719,7 +377746,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/mushnub",
-   "thickRel": 1.35
+   "thickRel": 1.32
   },
   {
    "kit": "quat-monsters",
@@ -377778,7 +377805,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/mushnub",
-   "thickRel": 1.36
+   "thickRel": 1.33
   },
   {
    "kit": "quat-monsters",
@@ -377844,7 +377871,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/mushnub",
-   "thickRel": 0.77
+   "thickRel": 0.75
   },
   {
    "kit": "quat-monsters",
@@ -377905,7 +377932,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/ninja",
-   "thickRel": 1.54
+   "thickRel": 1.51
   },
   {
    "kit": "quat-monsters",
@@ -377976,7 +378003,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/ninja",
-   "thickRel": 0.75
+   "thickRel": 0.73
   },
   {
    "kit": "quat-monsters",
@@ -378040,7 +378067,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/orc",
-   "thickRel": 1.32
+   "thickRel": 1.29
   },
   {
    "kit": "quat-monsters",
@@ -378111,7 +378138,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/orc",
-   "thickRel": 0.74
+   "thickRel": 0.73
   },
   {
    "kit": "quat-monsters",
@@ -378170,7 +378197,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.62
+   "thickRel": 1.58
   },
   {
    "kit": "quat-monsters",
@@ -378228,7 +378255,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.83
   },
   {
    "kit": "quat-monsters",
@@ -378289,7 +378316,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.12
   },
   {
    "kit": "quat-monsters",
@@ -378348,7 +378375,7 @@
     "Punch",
     "Yes"
    ],
-   "thickRel": 0.63,
+   "thickRel": 0.62,
    "lint": [
     {
      "level": "warning",
@@ -378415,7 +378442,7 @@
     "Walk",
     "Yes"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.33
   },
   {
    "kit": "quat-monsters",
@@ -378478,7 +378505,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/yeti",
-   "thickRel": 1.61
+   "thickRel": 1.57
   },
   {
    "kit": "quat-monsters",
@@ -378546,7 +378573,7 @@
     "Yes"
    ],
    "variant": "quat-monsters/yeti",
-   "thickRel": 0.84
+   "thickRel": 0.82
   },
   {
    "kit": "quat-nature",
@@ -380567,7 +380594,7 @@
     "qua",
     "tba"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.92
   },
   {
    "kit": "quat-ocean",
@@ -380819,7 +380846,7 @@
     "qua",
     "tba"
    ],
-   "thickRel": 1.32
+   "thickRel": 1.33
   },
   {
    "kit": "quat-ocean",
@@ -384391,7 +384418,7 @@
      }
     }
    ],
-   "thickRel": 0.7,
+   "thickRel": 0.68,
    "lint": [
     {
      "level": "warning",
@@ -384483,7 +384510,7 @@
      }
     }
    ],
-   "thickRel": 0.61,
+   "thickRel": 0.6,
    "lint": [
     {
      "level": "warning",
@@ -385123,7 +385150,7 @@
     "Tentacle_Idle",
     "Tentacle_Poke"
    ],
-   "thickRel": 2.48,
+   "thickRel": 2.42,
    "lint": [
     {
      "level": "error",
@@ -401255,7 +401282,7 @@
     "Yes"
    ],
    "variant": "quat-space/alien-large",
-   "thickRel": 1.96
+   "thickRel": 1.92
   },
   {
    "kit": "quat-space",
@@ -401318,7 +401345,7 @@
     "Yes"
    ],
    "variant": "quat-space/alien-large",
-   "thickRel": 0.62
+   "thickRel": 0.61
   },
   {
    "kit": "quat-space",
@@ -401375,7 +401402,7 @@
     "Yes"
    ],
    "variant": "quat-space/alien-large",
-   "thickRel": 1.96
+   "thickRel": 1.92
   },
   {
    "kit": "quat-space",
@@ -401448,7 +401475,7 @@
     "Yes"
    ],
    "variant": "quat-space/astronaut-frog",
-   "thickRel": 0.79,
+   "thickRel": 0.77,
    "lint": [
     {
      "level": "warning",
@@ -401530,7 +401557,7 @@
     "Yes"
    ],
    "variant": "quat-space/astronaut-frog",
-   "thickRel": 0.77,
+   "thickRel": 0.76,
    "lint": [
     {
      "level": "warning",
@@ -401614,7 +401641,7 @@
     "Yes"
    ],
    "variant": "quat-space/astronaut-frog",
-   "thickRel": 0.84
+   "thickRel": 0.82
   },
   {
    "kit": "quat-space",
@@ -408215,7 +408242,7 @@
     "Wave",
     "Yes"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.94
   },
   {
    "kit": "quat-sushi",
@@ -408381,7 +408408,7 @@
     "Yes"
    ],
    "variant": "quat-sushi/rabbit",
-   "thickRel": 0.8
+   "thickRel": 0.79
   },
   {
    "kit": "quat-sushi",
@@ -408464,7 +408491,7 @@
     "Yes"
    ],
    "variant": "quat-sushi/rabbit",
-   "thickRel": 0.73
+   "thickRel": 0.72
   },
   {
    "kit": "quat-sushi",
@@ -408547,7 +408574,7 @@
     "Yes"
    ],
    "variant": "quat-sushi/rabbit",
-   "thickRel": 0.77
+   "thickRel": 0.76
   },
   {
    "kit": "quat-sushi",
@@ -408628,7 +408655,7 @@
     "Yes"
    ],
    "variant": "quat-sushi/rabbit",
-   "thickRel": 0.76
+   "thickRel": 0.75
   },
   {
    "kit": "quat-sushi",
@@ -408711,7 +408738,7 @@
     "Yes"
    ],
    "variant": "quat-sushi/rabbit",
-   "thickRel": 0.73
+   "thickRel": 0.72
   },
   {
    "kit": "quat-sushi",
@@ -461701,7 +461728,7 @@
     "Die"
    ],
    "variant": "taalei-kit/dragon-chestnut",
-   "thickRel": 0.57,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "error",
@@ -461769,7 +461796,7 @@
    ],
    "variant": "taalei-kit/dragon-chestnut",
    "recolourOf": "taalei-kit/dragon-chestnut",
-   "thickRel": 0.57,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "error",
@@ -461835,7 +461862,7 @@
    ],
    "variant": "taalei-kit/dragon-chestnut",
    "recolourOf": "taalei-kit/dragon-chestnut",
-   "thickRel": 0.57,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "error",
@@ -461903,7 +461930,7 @@
    ],
    "variant": "taalei-kit/dragon-chestnut",
    "recolourOf": "taalei-kit/dragon-chestnut",
-   "thickRel": 0.57,
+   "thickRel": 0.55,
    "lint": [
     {
      "level": "error",
@@ -467923,7 +467950,7 @@
     "hair",
     "special-organic"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.11
   },
   {
    "kit": "taalei-kit",
@@ -471100,7 +471127,7 @@
    "tags": [
     "special-organic"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.05
   },
   {
    "kit": "valley",
@@ -471279,7 +471306,7 @@
    "tags": [
     "hair"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.67
   },
   {
    "kit": "valley",
