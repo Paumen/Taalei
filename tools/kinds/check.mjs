@@ -19,7 +19,7 @@ const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 const VARS = read('lint/variables.json');
 const checks = buildChecks({ vars: VARS, kinds: read(VARS.kinds), materials: read(VARS.materials), measures: read(VARS.measures) });
 const KIND = /(?<![\w-])[a-z]+(-[a-z0-9]+)*(?![\w-])/g;
-const ROOTS = new Set(['obj', 'str', 'env', 'char', 'sym', 'set']);
+const ROOTS = new Set(['obj', 'str', 'env', 'char', 'specials-symbol', 'specials-set']);
 const norm = (text) => text.replace(KIND, (t) => (checks.limits.has(t) || ROOTS.has(t) ? 'K' : t));
 const plain = (v) => norm(JSON.stringify(v, (k, x) => (k === 'from' ? undefined : x)));
 

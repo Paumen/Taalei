@@ -664,7 +664,7 @@ const rows = models.map((m) => {
 const THICK_PEERS = 8;
 const THICK_SKIP_TAGS = ['plural', 'piece', 'comp'];
 const thickPeer = (row) =>
-  row.thick !== undefined && !kindIs(row.kind, 'set') && !THICK_SKIP_TAGS.some((t) => row.tags?.includes(t));
+  row.thick !== undefined && !kindIs(row.kind, 'specials-set') && !THICK_SKIP_TAGS.some((t) => row.tags?.includes(t));
 const thickByKind = new Map();
 for (const row of rows.filter(thickPeer)) {
   const parts = row.kind.split('-');

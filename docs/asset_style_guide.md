@@ -70,7 +70,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 
 **Golden rules** — the hardest rules, checked on every PR by `node lint/golden.mjs` straight from the workfiles. A broken rule fails the PR check. Values in `golden` in `lint/variables.json`.
 
-- **`R01`** — No catalogue model's longest side is under 0.05. A smaller model is scaled up to 0.05 or rejected for `size`. A thing under 1.6 cm in real life, smaller than a die (`taalei-kit/dice`), is rejected. `kind:shared` is exempt.
+- **`R01`** — No catalogue model's longest side is under 0.05. A smaller model is scaled up to 0.05 or rejected for `size`. A thing under 1.6 cm in real life, smaller than a die (`taalei-kit/dice`), is rejected. `kind:specials-shared` is exempt.
 - **`R02`** — Every vertex normal is unit length, as the glTF validator reads it.
 - **`R03`** — No triangle with corners in different colormap cells.
 - **`R04`** — No scale on a root node: the size belongs in the geometry.
@@ -93,7 +93,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 
 Everything measured off the mesh: extents, counts, pivots, band counts.
 
-`tag:plural` and `kind:set` are exempt, except from `G27` and `G28`.
+`tag:plural` and `kind:specials-set` are exempt, except from `G27` and `G28`.
 
 ### 2.1 Construction & placement
 
@@ -112,7 +112,7 @@ Everything measured off the mesh: extents, counts, pivots, band counts.
 
 One row per rule that asserts on one recorded field of one model, with `F05` terms in `when` and `except`.
 
-- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, except on `sq-pool/changing-stall` (its fitted steel handle). `minWall` under 0.005 is an error, except on `taalei-kit/newtons-cradle` (its strings), and under 0.006 a warning on kinds whose `thin.min` is over 0.005, vases left out.
+- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, except on `sq-pool/changing-stall` (its fitted steel handle), `mint/wooden-garden-swing` and `taalei-kit/red-paper-lantern` (their ropes and cords). `minWall` under 0.005 is an error, except on `taalei-kit/newtons-cradle` (its strings), and under 0.006 a warning on kinds whose `thin.min` is over 0.005, vases left out.
 - **`G34`** — `minWall` is capped on thin-walled drinkware: 0.010 on glasses and cups, 0.013 on stemware, 0.016 on goblets, a warning. A model holding a liquid is exempt, since the drink reads as wall. It cannot see a thin stem under a thick wall.
 - **`G13`** — Bands are capped at `bands.max` on the kind in `lint/kinds.json` (per `F10`, 5 by default). A kind raises it only where several colours define the thing itself.
 - **`G36`** — Only kinds with `seethrough` in `lint/kinds.json` may carry `glass-transparent` (§4.3). Every other kind keeps its glass opaque.
@@ -122,7 +122,7 @@ Run `node lint/measures.mjs [row ids]`; `--help` says how the fields are measure
 
 ### 2.3 Size and budget
 
-`kind:set`, `kind:building-tower-skyscraper`, `kind:building-military-castle` and `kind:infra-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`). None of them is exempt from `tris.max`.
+`kind:specials-set`, `kind:building-work-commercial-skyscraper` and `kind:infra-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`). None of them is exempt from `tris.max`.
 
 Limits sit on the kind in `lint/kinds.json`: `high` or `longest` min and max, and `tpu.max` (`D02`). A `scale-small` or `scale-big` model is held to its kind's `scale`. A kit far off the middle of its kinds' ranges is reported as a kit size. `node lint/size.mjs --help` and `node lint/tpu.mjs --help` say how each is read.
 
@@ -188,7 +188,7 @@ Rule of thumb for a model's size against real life:
 
 ### 2.4 Boxes and part counts
 
-`tag:comp`, `tag:plural` and `kind:set` are exempt.
+`tag:comp`, `tag:plural` and `kind:specials-set` are exempt.
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
@@ -223,7 +223,7 @@ The kind tree, how it may change and how a model gets its kind: `docs/kinds.md` 
 
 What a kind is made of. Colour follows from §5.
 
-`kind:set` is exempt.
+`kind:specials-set` is exempt.
 
 ### 4.1 In `lint/kinds.json`
 
@@ -250,7 +250,7 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 | `M28` | `kind:writing-written-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
 | `M35` | `kind:buildpart-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
-| `M38` | `kind:buildpart-wall \| kind:buildpart-floor \| kind:resource-material-stock-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
+| `M38` | `kind:buildpart-wall \| kind:buildpart-floor \| kind:resource-material-stone-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
 
 ### 4.3 See-through glass
 
@@ -276,7 +276,7 @@ The parts of a `special-emissive` model that give light have a material of their
 
 Every row names the set of bands its subject may draw from. How rows combine: `F08`.
 
-`kind:set` is exempt.
+`kind:specials-set` is exempt.
 
 ### 5.1 Material palettes
 
@@ -344,7 +344,7 @@ Making and validating:
 
 - **`P06`** — When creating an asset, Claude first renders and looks at the reference assets.
 - **`P07`** — When validating, Claude renders 2+ references of the group beside it at the same scale.
-- **`P08`** — A `kind:set` is not validated directly.
+- **`P08`** — A `kind:specials-set` is not validated directly.
 - **`P09`** — Scaling a kit or pack starts with one factor for all of it, with `tools/import/scale.mjs`; models may take their own factor after that. `taaleiland.schaal` records each model's factor. No root node carries a scale (`R04`).
 
 Importing a pack: `P09`, `P11`–`P15` and how a kit is brought onto the building grid are in `.claude/skills/import/SKILL.md`.

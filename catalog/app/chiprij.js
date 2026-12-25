@@ -1,5 +1,5 @@
 const SHORT_NAME = {
-  set: 'Set',
+  'specials-set': 'Set',
   'terrain-remains-deadwood': 'Deadwd',
   'terrain-rock-formation': 'Formatn',
   kitchenware: 'Kitchen',
@@ -8,7 +8,6 @@ const SHORT_NAME = {
   'weapon-handheldweapon-melee-warhammer': 'Warhmr',
   'weapon-handheldweapon-ranged-crossbow': 'Crossbw',
   'food-produce-vegetable': 'Veget',
-  'resource-material-raw': 'Raw',
   'vehicle': 'Vehicle',
   'vehicle-water': 'Water',
   'building-work-agricultural': 'Agricl',
