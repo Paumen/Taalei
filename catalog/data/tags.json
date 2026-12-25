@@ -22606,11 +22606,12 @@
    "id": "container-storage-box-safe",
    "name": "Safe",
    "type": "kind",
-   "description": "Metal box with a locked door for valuables.",
+   "description": "Closed box to keep money or valuables in: safe, piggy bank.",
    "models": [
     "household/safe",
     "lpa-home/safe-a",
-    "lpa-home/safe-b"
+    "lpa-home/safe-b",
+    "household/piggy-bank"
    ]
   },
   {
@@ -25985,7 +25986,7 @@
    "id": "actor-worn-apparel-jewellery",
    "name": "Jewellery",
    "type": "kind",
-   "description": "necklace, amulet, bracelet, earring, pendant, brooch",
+   "description": "necklace, amulet, bracelet, earring, pendant, brooch, ornament",
    "models": [
     "quat-rpg/necklace-1",
     "quat-rpg/necklace-2",
@@ -25993,7 +25994,9 @@
     "m3-base/dog-collar-tag",
     "m3-base/star-badge",
     "mint/cartoon-medal",
-    "m3-base/watch-strap"
+    "m3-base/watch-strap",
+    "m3-base/bronze-elliptical-leaf",
+    "taalei-kit/ornament"
    ]
   },
   {
@@ -26487,18 +26490,14 @@
    "id": "sports-sport-gear",
    "name": "Sport gear",
    "type": "kind",
-   "description": "Sport gear with no leaf that fits: bowling pins, goal, skateboards. Not: water sport gear (→ sports-sport-watersport).",
+   "description": "Sport gear with no leaf that fits: goal, skateboards. Not: water sport gear (→ sports-sport-watersport).",
    "models": [
-    "m3-base/bowling-pin",
-    "sq-bowling/bowling-pin",
-    "sq-bowling/pin-formation",
     "m3-base/rugby-goal",
     "ken-skate/skateboard",
     "m3-base/skateboard-deck",
     "m3-base/skateboard-setup",
     "m3-base/skateboard-truck",
     "m3-base/skateboard-wheel",
-    "sq-bowling/pinsetter",
     "kay-platformer/hoop",
     "kay-platformer/hoop-angled",
     "kay-minigame/hoop",
@@ -26509,10 +26508,7 @@
     "sq-rink/skates-pair-a",
     "sq-rink/skates-pair-b",
     "western/pool-table",
-    "styloo-school/table-tennis",
-    "sq-bowling/cubby-wall",
-    "sq-rink/cubby-bench",
-    "taalei-kit/ball-rack"
+    "styloo-school/table-tennis"
    ]
   },
   {
@@ -26531,6 +26527,21 @@
     "taalei-kit/curling-stone",
     "m3-base/table-tennis-paddle",
     "sq-arcade/air-hockey-gear"
+   ]
+  },
+  {
+   "id": "sports-sport-gear-bowling",
+   "name": "Bowling",
+   "type": "kind",
+   "description": "Bowling alley gear: pins, ball racks, shoe cubbies, pinsetters. Not: bowling balls (→ sports-sport-ball).",
+   "models": [
+    "sq-bowling/cubby-wall",
+    "sq-rink/cubby-bench",
+    "sq-bowling/bowling-pin",
+    "sq-bowling/pin-formation",
+    "m3-base/bowling-pin",
+    "taalei-kit/ball-rack",
+    "sq-bowling/pinsetter"
    ]
   },
   {
@@ -27628,10 +27639,12 @@
    "id": "handheldtool-weapon-magic",
    "name": "Magic",
    "type": "kind",
-   "description": "wand, orb, focus (magic)",
+   "description": "wand, orb, crystal ball, focus (magic)",
    "models": [
     "kay-adventurers/wand",
-    "kay-weapons/wand-a"
+    "kay-weapons/wand-a",
+    "mint/crystal-ball-on-stand",
+    "taalei-kit/crystal-ball"
    ]
   },
   {
@@ -28171,13 +28184,7 @@
     "m3-base/reed-diffuser-01",
     "lpa-west/horseshoe",
     "m3-base/horse-shoe",
-    "household/piggy-bank",
-    "taalei-kit/ornament",
-    "styloo-school/molecule-model",
-    "m3-base/bronze-elliptical-leaf",
     "mint/origami-paper-crane",
-    "mint/crystal-ball-on-stand",
-    "taalei-kit/crystal-ball",
     "mint/wind-chimes"
    ]
   },
@@ -32740,7 +32747,7 @@
    "id": "decor-monument-statue",
    "name": "Sculpture",
    "type": "kind",
-   "description": "Statue or sculpted figure, including snowmen and sandcastles.",
+   "description": "Statue or sculpted figure, including snowmen.",
    "models": [
     "ken-arena/statue",
     "ken-nature/statue-head",
@@ -32752,9 +32759,6 @@
     "m3-base/obelisk-02",
     "quat-ruins/statue-fox",
     "quat-ruins/statue-stag",
-    "isa-playground/sandcastle-a",
-    "isa-playground/sandcastle-b",
-    "isa-playground/sandcastle-c",
     "pm-store/dragon",
     "rgp-asia/geisha-a",
     "rgp-asia/geisha-b",
@@ -32780,7 +32784,6 @@
     "mint/ashoka-pillar",
     "mythical/griffin",
     "mythical/phoenix",
-    "mint/beach-sand-castle",
     "mint/pink-plastic-lawn-flamingo",
     "mint/low-poly-egyptian-sphinx"
    ]
@@ -32811,53 +32814,78 @@
    "id": "sports-play-toy",
    "name": "Toy",
    "type": "kind",
-   "description": "Toys: blocks, puzzles, model vehicles, toy guns, sled, with soft toys in their own leaf.",
+   "description": "Toys. The parent holds what fits no child: rubber duck, pacifier, rocking horse, piñata.",
    "models": [
-    "kay-mixed/puzzle-cube-center",
-    "kay-mixed/puzzle-cube-incomplete",
     "ken-holiday/nutcracker",
-    "kay-blocks/decorative-block-amber",
-    "kay-blocks/decorative-block-azure",
     "household/rubber-duck",
     "isa-bathroom/rubber-duck",
-    "m3-base/abacus",
-    "m3-base/elephant-jigsaw-ornament",
     "m3-base/foam-finger",
-    "m3-base/jigsaw-piece",
-    "m3-base/peg-person",
-    "m3-base/rocket-toy-01",
-    "m3-base/rocket-toy-02",
-    "m3-base/water-pistol",
     "m3-base/pacifier-01",
     "m3-base/pacifier-02",
+    "kay-mixed/haunted-manor",
+    "taalei-kit/rocking-horse",
+    "mint/party-pinata"
+   ]
+  },
+  {
+   "id": "sports-play-toy-miniature",
+   "name": "Miniature",
+   "type": "kind",
+   "description": "Small toy version of a vehicle, person or animal: toy car, train, plane, boat, rocket, pull-along animal. Not: soft toys (→ sports-play-toy-plushie).",
+   "models": [
+    "mint/toy-wooden-tractor",
+    "mint/toy-wooden-airplane",
+    "ken-proto/vehicle",
+    "ken-proto/vehicle-convertible",
+    "mint/low-poly-cartoon-airplane",
+    "m3-base/boat-ornament",
     "quat-shoot/tank",
+    "ken-holiday/train-track",
+    "kay-holiday/train-track",
+    "m3-base/rocket-toy-01",
+    "m3-base/rocket-toy-02",
+    "m3-base/peg-person",
+    "mint/wooden-pull-along-duck"
+   ]
+  },
+  {
+   "id": "sports-play-toy-outdoor",
+   "name": "Outdoor",
+   "type": "kind",
+   "description": "Toy to play with outside or to ride: tricycle, scooter, cart, sand shovel, toy gun, drone. Not: fixed play equipment (→ sports-play-playground).",
+   "models": [
+    "taalei-kit/tricycle",
+    "ken-skate/scooter",
     "isa-playground/shovel",
     "isa-playground/shovel-plastic",
-    "taalei-kit/drone-unibody",
+    "kay-minigame/blaster-azure",
+    "kay-minigame/blaster-amber",
+    "isa-playground/cart",
+    "m3-base/water-pistol",
     "taalei-kit/drone",
     "taalei-kit/drone-canopy",
     "taalei-kit/drone-gimbal",
-    "ken-holiday/train-track",
-    "kay-holiday/train-track",
-    "ken-skate/scooter",
+    "taalei-kit/drone-unibody",
+    "mint/cartoon-ray-gun"
+   ]
+  },
+  {
+   "id": "sports-play-toy-puzzle",
+   "name": "Puzzle and educational",
+   "type": "kind",
+   "description": "Toy to solve, build or learn with: jigsaw, puzzle cube, blocks, abacus, science model, spirit board.",
+   "models": [
+    "m3-base/abacus",
+    "kay-blocks/decorative-block-azure",
+    "kay-blocks/decorative-block-amber",
+    "m3-base/elephant-jigsaw-ornament",
+    "m3-base/jigsaw-piece",
+    "kay-mixed/puzzle-cube-incomplete",
+    "kay-mixed/puzzle-cube-center",
     "taalei-kit/abc-block",
-    "taalei-kit/tricycle",
-    "kay-mixed/haunted-manor",
-    "ken-proto/vehicle",
-    "ken-proto/vehicle-convertible",
-    "isa-playground/cart",
-    "taalei-kit/newtons-cradle",
     "kay-mixed/ouija-board",
-    "mint/low-poly-cartoon-airplane",
-    "mint/toy-wooden-airplane",
-    "taalei-kit/rocking-horse",
-    "mint/toy-wooden-tractor",
-    "mint/wooden-pull-along-duck",
-    "mint/party-pinata",
-    "m3-base/boat-ornament",
-    "mint/cartoon-ray-gun",
-    "kay-minigame/blaster-amber",
-    "kay-minigame/blaster-azure"
+    "taalei-kit/newtons-cradle",
+    "styloo-school/molecule-model"
    ]
   },
   {
@@ -33467,7 +33495,7 @@
    "id": "sports-play-playground",
    "name": "Playground equipment",
    "type": "kind",
-   "description": "Fixed play equipment: slides, swings, seesaws, climbing frames, roundabouts, spring riders, sandboxes, stepping stumps.",
+   "description": "Fixed play equipment: slides, swings, seesaws, climbing frames, roundabouts, spring riders, sandboxes, stepping stumps. Also sandcastles.",
    "color": "#e0a93b",
    "models": [
     "isa-playground/merry-go-round-anim",
@@ -33498,7 +33526,11 @@
     "isa-playground/tire-azure",
     "isa-playground/sandbox-round-decorated",
     "isa-playground/sandbox-square-decorated",
-    "mint/kids-plastic-slide"
+    "mint/kids-plastic-slide",
+    "isa-playground/sandcastle-b",
+    "isa-playground/sandcastle-a",
+    "isa-playground/sandcastle-c",
+    "mint/beach-sand-castle"
    ]
   },
   {
@@ -34758,7 +34790,7 @@
    "id": "specials-symbol",
    "name": "Symbol",
    "type": "kind",
-   "description": "Free-standing sign for a thing rather than the thing: icon, heart, star, lightning bolt.",
+   "description": "Free-standing sign for a thing rather than the thing: icon, heart, star, lightning bolt, planet.",
    "models": [
     "kay-platformer/diamond",
     "m3-base/diamond",
@@ -34825,7 +34857,17 @@
     "ken-proto/number-7",
     "ken-proto/number-8",
     "ken-proto/number-9",
-    "quat-medieval/smoke"
+    "quat-medieval/smoke",
+    "quat-space/planet-banded",
+    "quat-space/planet-ringed",
+    "quat-space/planet-lava",
+    "quat-space/planet-ice-spiky",
+    "quat-space/planet-crater",
+    "quat-space/planet-river",
+    "quat-space/planet-spiked",
+    "quat-space/planet-red-ring",
+    "quat-space/planet-swirl",
+    "quat-space/planet-earth"
    ]
   },
   {
@@ -35153,24 +35195,6 @@
     "pm-store/stage-light",
     "taalei-kit/mirror-ball",
     "sq-observatory/star-projector"
-   ]
-  },
-  {
-   "id": "decor-planet",
-   "name": "Planet",
-   "type": "kind",
-   "description": "A planet or moon on its own, a sphere without stand or axis.",
-   "models": [
-    "quat-space/planet-banded",
-    "quat-space/planet-crater",
-    "quat-space/planet-earth",
-    "quat-space/planet-ice-spiky",
-    "quat-space/planet-lava",
-    "quat-space/planet-red-ring",
-    "quat-space/planet-ringed",
-    "quat-space/planet-river",
-    "quat-space/planet-spiked",
-    "quat-space/planet-swirl"
    ]
   },
   {
