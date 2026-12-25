@@ -38,23 +38,23 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['kitchenware-plate', 'kitchenware-bowl', 'kitchenware-condiment', 'kitchenware-serving', 'kitchenware-drinkware', 'kitchenware-kettle', 'kitchenware-board', 'kitchenware-block', 'kitchenware-pan', 'kitchenware-cookpot', 'buildpart-fixed-fireplace', 'buildpart-fixed-sink', 'buildpart-fixed-towelroll', 'householdfurnishing-furniture-seating-bench', 'lighting-lantern', 'householdfurnishing', 'buildpart-fixed-counter', 'buildpart-fixed-towelrail', 'lighting-wall', 'lighting-ceiling', 'buildpart-fixed-cabinet', 'buildpart-fixed-toilet', 'buildpart-fixed-bath', 'householdfurnishing-furniture-mirror', 'buildpart-fixed-shower', 'buildpart-fixed-towelrail', 'decor', 'food',
-      'resource', 'resource-material-metal-raw', 'resource-material-metal-ingot', 'resource-material-metal-key', 'specials-symbol', 'specials-shared', 'device-instrument-musical', 'handheldtool-utensil', 'lighting', 'device-instrument'],
+    branches: ['container-kitchenware-plate', 'container-kitchenware-bowl', 'container-kitchenware-condiment', 'container-kitchenware-serving', 'container-kitchenware-drinkware', 'container-kitchenware-kettle', 'container-kitchenware-board', 'container-kitchenware-block', 'container-kitchenware-pan', 'container-kitchenware-cookpot', 'buildpart-fixed-fireplace', 'buildpart-fixed-sink', 'buildpart-fixed-towelroll', 'householdfurnishing-furniture-seating-bench', 'householdfurnishing-light-lantern', 'householdfurnishing', 'buildpart-fixed-counter', 'buildpart-fixed-towelrail', 'householdfurnishing-light-wall', 'householdfurnishing-light-ceiling', 'buildpart-fixed-cabinet', 'buildpart-fixed-toilet', 'buildpart-fixed-bath', 'householdfurnishing-furniture-mirror', 'buildpart-fixed-shower', 'buildpart-fixed-towelrail', 'decor', 'food',
+      'resource', 'resource-material-metal-raw', 'resource-material-metal-ingot', 'resource-material-metal-key', 'specials-symbol', 'specials-shared', 'device-mechanical-instrument-musical', 'handheldtool-utensil', 'device-mechanical-instrument'],
   },
-  { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['storage', 'kitchenware', 'vessel'] },
+  { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
   { id: 'vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
-    branches: ['actor', 'handheldtool', 'weapon', 'sweep-target', 'device-workmachine-forge',
-      'device-instrument-measuring-scale', 'device-instrument-measuring-optic', 'resource-material-metal', 'resource-material-lever', 'resource-material-electrical', 'resource-material-wheel', 'resource-material-fastener', 'resource-material-tap', 'resource-material-beam', 'resource-material-metal-bar', 'resource-material-textile-rope', 'resource-material-textile-cloth',
+    branches: ['actor', 'handheldtool', 'sweep-target', 'device-mechanical-forge',
+      'device-mechanical-instrument-measuring-scale', 'device-mechanical-instrument-measuring-optic', 'resource-material-metal', 'resource-material-lever', 'resource-material-electrical', 'resource-material-wheel', 'resource-material-fastener', 'resource-material-tap', 'resource-material-beam', 'resource-material-metal-bar', 'resource-material-textile-rope', 'resource-material-textile-cloth',
       'resource-currency', 'writing', 'resource-consumable', 'portable',
-      'infra-trap', 'lighting-torch', 'lighting-work', 'device', 'sports'],
+      'infra-contraption-trap', 'device', 'sports'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building', 'infra', 'writing-board', 'device-workmachine-line', 'barrier', 'lighting-street', 'lighting-stonelantern', 'infra-route-road', 'infra-route-path', 'infra-route-track', 'infra-route-bridge', 'resource-material-metal-pipe', 'sports-play-playground', 'infra-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'buildpart-fixed', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building', 'infra', 'writing-board', 'device-workmachine-line', 'infra-route-road', 'infra-route-path', 'infra-route-track', 'infra-route-bridge', 'resource-material-metal-pipe', 'sports-play-playground', 'infra-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'buildpart-fixed', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',
     'infra-marker-sign', 'infra-marker-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'buildpart-fixed-fireplace'] },
-  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['buildpart-chimney', 'buildpart-window', 'buildpart-pillar', 'infra-route-tunnel', 'infra-puzzle', 'infra-route-ramp', 'buildpart-fixed-door', 'barrier-gate', 'buildpart-floor', 'buildpart-roof', 'buildpart-wall', 'barrier-rampart', 'barrier-gate-arch', 'buildpart-doorway', 'buildpart-stairs', 'portable-ladder', 'infra-platform'] },
-  { id: 'biota-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['biota-flora', 'biota-fungi'] },
-  { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['terrain', 'biota'] },
+  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['buildpart-roof-chimney', 'buildpart-wall-window', 'buildpart-pillar', 'infra-route-tunnel', 'infra-contraption-puzzle', 'infra-route-ramp', 'buildpart-fixed-door', 'infra-barrier-gate', 'buildpart-floor', 'buildpart-roof', 'buildpart-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'buildpart-wall-doorway', 'buildpart-stairs', 'portable-ladder', 'infra-platform'] },
+  { id: 'nature-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['nature-flora', 'nature-fungi'] },
+  { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['nature'] },
 ];
 
 const tabOf = (kind) => {
@@ -69,15 +69,15 @@ const tabOf = (kind) => {
   return best;
 };
 
-const TOP_VIEW = new Set(['kitchenware-plate', 'householdfurnishing-softfurnishing-rug', 'householdfurnishing-softfurnishing-mat',
-  'buildpart-floor', 'terrain-remains', 'terrain-ground']);
+const TOP_VIEW = new Set(['container-kitchenware-plate', 'householdfurnishing-softfurnishing-rug', 'householdfurnishing-softfurnishing-mat',
+  'buildpart-floor', 'nature-remains', 'nature-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
-const SHORT_RULER = new Set(['terrain-rock-pebble', 'terrain-remains-deadwood-branch',
-  'biota-flora-plant-flower', 'biota-flora-plant-grass', 'biota-fungi', 'vessel-bottle',
-  'storage-box-chest', 'storage-bucket', 'food',
-  'weapon-handheldweapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
+const SHORT_RULER = new Set(['nature-rock-pebble', 'nature-remains-deadwood-branch',
+  'nature-flora-plant-flower', 'nature-flora-plant-grass', 'nature-fungi', 'container-vessel-bottle',
+  'container-storage-box-chest', 'container-storage-bucket', 'food',
+  'handheldtool-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
 const SHORT_RULER_BRANCHES = ['resource-currency', 'writing-written-scroll', 'resource-material-metal-key', 'writing-written-book', 'handheldtool-utensil'];
 
@@ -88,7 +88,7 @@ const rulerHeight = (kind) =>
     ? SHORT_RULER_HEIGHT
     : undefined;
 
-const WIDE_ROW = new Set(['vehicle-water-ship', 'vehicle-water-boat', 'terrain-mountain']);
+const WIDE_ROW = new Set(['vehicle-water-ship', 'vehicle-water-boat', 'nature-terrain-mountain']);
 
 const SKIP = new Set([
   'ken-pirate/ship-pirate-small', 'ken-pirate/ship-pirate-medium', 'ken-pirate/ship-pirate-large',
@@ -98,7 +98,7 @@ const SKIP = new Set([
   'quat-rpg/book-3-open', 'quat-rpg/book-4-open',
 ]);
 
-const SKIP_RULE = (m) => m.kind === 'vessel-bottle' && /(^|-)empty$/.test(m.name);
+const SKIP_RULE = (m) => m.kind === 'container-vessel-bottle' && /(^|-)empty$/.test(m.name);
 
 const breadcrumb = (id) => [...kindAncestors(id).reverse(), id].map(kindName).join(' › ');
 

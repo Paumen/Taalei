@@ -31,7 +31,7 @@ const KINDS_FILE = 'lint/kinds.json';
 const TAGS_FILE = 'catalog/data/tags.json';
 const LOG_FILE = 'tools/kinds/moves.json';
 const BUILT = new Set(['catalog/build/catalog.json', 'catalog/build/catalog-list.json', 'catalog/build/catalog-facts.json', 'catalog/build/thumbs.json', 'catalog/build/size-curves.json',
-  'catalog/build/scale-groups.json', 'catalog/app/size-curves.html', KINDS_FILE, LOG_FILE]);
+  'catalog/build/scale-groups.json', 'catalog/app/size-curves.html', KINDS_FILE, LOG_FILE, 'catalog/data/rejects.json']);
 const SETTINGS = ['lint/variables.json', 'lint/measures.json', 'lint/rules.mjs', 'catalog/tools/scale-groups.mjs',
   'catalog/tools/size-curves.mjs', 'catalog/app/chiprij.js', 'tools/hardware/find.mjs'];
 
@@ -207,7 +207,7 @@ for (const id of drops) {
 
 const files = execSync('git ls-files', { cwd: ROOT, encoding: 'utf8' }).split('\n')
   .filter((f) => f && !f.startsWith('kits/') && /\.(mjs|js|json|html|md)$/.test(f) && !BUILT.has(f));
-const TOKEN = /(?<![\w-])(['"`]|kind:)?([a-z]+(?:-[a-z0-9]+)*)(?![\w:-])/g;
+const TOKEN = /(?<![\w/-])(['"`]|kind:)?([a-z]+(?:-[a-z0-9]+)*)(?![\w:-])/g;
 const PREFIX = /(['"`])([a-z]+(?:-[a-z0-9]+)*)-(['"`])/g;
 const replaceIn = (text) => {
   let n = 0;

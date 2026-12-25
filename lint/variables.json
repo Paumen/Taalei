@@ -17,7 +17,7 @@
  "exemptKinds": ["specials-set", "building-work-commercial-skyscraper", "infra-platform-deck"],
  "warnBand": 0.25,
  "kit": { "warn": 1.25, "error": 1.4, "minKinds": 3 },
- "attributeKinds": { "storeys": ["building"], "style": ["building"], "grid": ["buildpart-wall-unit", "buildpart-roof-unit", "barrier-gate-gateway", "buildpart-doorway", "infra-route-tunnel", "buildpart-floor", "buildpart-pillar", "buildpart-stairs", "infra-platform", "infra-route-ramp", "infra-marker-lettering", "infra-marker-banner"] },
+ "attributeKinds": { "storeys": ["building"], "style": ["building"], "grid": ["buildpart-wall-unit", "buildpart-roof-unit", "infra-barrier-gate-gateway", "buildpart-wall-doorway", "infra-route-tunnel", "buildpart-floor", "buildpart-pillar", "buildpart-stairs", "infra-platform", "infra-route-ramp", "infra-marker-lettering", "infra-marker-banner"] },
  "mark": ["G05", "G06"],
  "tpu": { "exemptTags": ["plural"], "tagFactors": { "hero": 2 } },
  "tris": { "max": 5000, "exemptKinds": ["specials-set-building"], "exemptTags": [], "tagFactors": { "hero": 2 } },
@@ -35,14 +35,14 @@
   "below": { "warn": 0.005, "error": 0.05 },
   "worse": 0.002,
   "base": "origin/main",
-  "belowExempt": ["building", "buildpart-chimney", "buildpart-window", "buildpart-pillar", "buildpart-fixed-door", "buildpart-floor", "buildpart-roof", "buildpart-wall", "buildpart-doorway", "buildpart-stairs", "portable-ladder", "infra", "barrier", "lighting-street", "lighting-stonelantern", "sports-play-playground", "decor-monument-plinth", "decor-monument-totem", "decor-monument-altar", "decor-monument-grave", "decor-monument-fountain", "buildpart-fixed-fireplace"],
-  "belowKept": ["vehicle", "device-householdappliance-kitchen", "device-workmachine-forge", "buildpart-stairs", "infra-route-bridge", "infra-platform", "infra-route-ramp", "infra-marker-lettering", "infra-marker-banner"]
+  "belowExempt": ["building", "buildpart-roof-chimney", "buildpart-wall-window", "buildpart-pillar", "buildpart-fixed-door", "buildpart-floor", "buildpart-roof", "buildpart-wall", "buildpart-wall-doorway", "buildpart-stairs", "portable-ladder", "infra", "infra-barrier", "infra-publicutility-light-street", "infra-publicutility-light-stonelantern", "sports-play-playground", "decor-monument-plinth", "decor-monument-totem", "decor-monument-altar", "decor-monument-grave", "decor-monument-fountain", "buildpart-fixed-fireplace"],
+  "belowKept": ["vehicle", "device-householdappliance-kitchen", "device-mechanical-forge", "buildpart-stairs", "infra-route-bridge", "infra-platform", "infra-route-ramp", "infra-marker-lettering", "infra-marker-banner"]
  },
  "palette": {
   "exemptKinds": ["specials-set"]
  },
  "ceramic": {
-  "kinds": ["vessel-pot"],
+  "kinds": ["container-vessel-pot"],
   "ranges": { "ivory": [0.2, 0.9], "terracotta": [0.3, 0.9], "sienna": [0.3, 0.9] },
   "tolerance": 0.02
  },

@@ -31,7 +31,7 @@ A kind's **description** in `catalog/data/tags.json` is its membership rule: it 
 
 | id | rule |
 |---|---|
-| `T01` | The kind is the deepest leaf that fits: ground you walk on is `terrain-ground`, a rock set on it is `terrain-rock`. |
+| `T01` | The kind is the deepest leaf that fits: ground you walk on is `nature-terrain-ground`, a rock set on it is `nature-rock`. |
 | `T02` | The kind is never decided by the kit a model comes from. |
 | `T10` | Where two kinds both answer to one word, the specialised kind takes the qualified form (`warhammer`, `cookpot`); the generic one stays plain. |
 | `T11` | A model holding things of two or more kinds is a `specials-set`. |
@@ -49,8 +49,8 @@ A model enters a top-level kind, or any kind under it, only if it passes that ki
 |---|---|---|
 | `T19` | `vehicle` | It is a vehicle. |
 | `T20` | `infra` | It is fixed physical infrastructure. |
-| `T21` | `handheldtool`, `weapon-handheldweapon` | It has a grip. |
-| `T22` | `handheldtool`, `weapon-handheldweapon` | It is at least twice as long as a Taalei character's hand. |
+| `T21` | `handheldtool`, except its explosives and ammo | It has a grip. |
+| `T22` | `handheldtool`, except its explosives and ammo | It is at least twice as long as a Taalei character's hand. |
 | `T23` | `buildpart` | It is fixed. |
 | `T24` | `householdfurnishing` | It is a household item. |
 | `T25` | `householdfurnishing` | In the real world, most things of its kind are in a house. |
@@ -76,7 +76,7 @@ Things in and on a building split by these tests:
 
 ### Top-level kinds
 
-`specials` holds `specials-set`, `specials-symbol` and `specials-shared`. It is not a real kind: the rules below do not hold for it, and the catalogue hides it by default. Its id is not `special`, because a material has that id.
+`specials` holds `specials-set`, `specials-symbol` and `specials-shared`. It is not a real kind: the rules below do not hold for it, and the catalogue hides it by default, as it does `container` and `food`. Its id is not `special`, because a material has that id.
 
 | id | rule |
 |---|---|
@@ -96,5 +96,5 @@ Things in and on a building split by these tests:
 
 Left as found; each needs a PO decision.
 
-- **Top-level kinds without a rule.** `decor` and `infra` have no description. `barrier` and `terrain` only list leftover examples.
-- **`portable` is under the top-level limits.** Made by the PO with 77 models; `T15` and `T16` ask for 200 and 120.
+- **Top-level kinds without a rule.** `decor` and `infra` have no description. `infra-barrier` only lists leftover examples.
+- **`portable` is under the top-level limits.** It holds 104 models; `T15` and `T16` ask for 200 and 120.
