@@ -56,7 +56,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 | `D02` | tri budget | `tpu`: tris per unit of footprint × height, each floored so a small model is not read as dense |
 | `D04` | variant group | models that read as one thing; `main` is the one shown |
 | `D05` | longest | an object's largest extent |
-| `D06` | grid part | `kind:buildpart-wall-unit \| kind:buildpart-roof-unit \| kind:barrier-gate-gateway \| kind:buildpart-doorway \| kind:infra-route-tunnel \| kind:buildpart-floor \| kind:buildpart-pillar \| kind:buildpart-stairs \| kind:infra-platform-deck \| kind:infra-platform \| kind:infra-route-ramp` |
+| `D06` | grid part | `kind:buildpart-wall-unit \| kind:buildpart-roof-unit \| kind:infra-barrier-gate-gateway \| kind:buildpart-doorway \| kind:infra-route-tunnel \| kind:buildpart-floor \| kind:buildpart-pillar \| kind:buildpart-stairs \| kind:infra-platform-deck \| kind:infra-platform \| kind:infra-route-ramp` |
 
 **Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. Three exceptions, each set by a tool in `tools/import`:
 
@@ -192,8 +192,8 @@ Rule of thumb for a model's size against real life:
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
-| `G18` | `kind:storage-barrel` | — | `part:side plank` | range | 8–14 |
-| `G20` | `kind:storage-barrel \| kind:storage-bucket` | — | `part:hoop` | max | 3 |
+| `G18` | `kind:container-storage-barrel` | — | `part:side plank` | range | 8–14 |
+| `G20` | `kind:container-storage-barrel \| kind:container-storage-bucket` | — | `part:hoop` | max | 3 |
 
 ---
 
@@ -237,12 +237,12 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
-| `M10` | `kind:storage-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
-| `M12` | `kind:kitchenware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
-| `M13` | `kind:kitchenware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
-| `M15` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:handle` | is | `wood:`, `textile-cloth:` |
-| `M16` | `kind:weapon-handheldweapon` | `part:strap` | is | `textile-cloth:`, `leather` |
-| `M17` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field \| kind:actor-worn-armor-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
+| `M10` | `kind:container-storage-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
+| `M12` | `kind:container-kitchenware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M13` | `kind:container-kitchenware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
+| `M15` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:handle` | is | `wood:`, `textile-cloth:` |
+| `M16` | `kind:handheldtool-weapon` | `part:strap` | is | `textile-cloth:`, `leather` |
+| `M17` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field \| kind:actor-worn-armor-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
 | `M18` | `*` fastener joining `stone`, `bone`, `metal-steel` to `wood` | `part:fastener` | is | `leather` |
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
 | `M24` | `kind:vehicle-water` | `part:sail` | is | `textile-cloth:` |
@@ -299,13 +299,13 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B37` | `kind:food-baked-grain & !wheat & !straw \| kind:food-baked` | model | is | `tan`, `camel`, `chestnut` |
 | `B38` | `kind:food-baked-grain` wheat, straw | model | is | `tan` |
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
-| `B40` | `kind:weapon-handheldweapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
+| `B40` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
 | `B43` | `kind:portable-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
 | `B46` | `kind:writing-written-scroll` | `part:text` | is | `slate` |
 | `B47` | `kind:writing-written-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
-| `B51` | `kind:biota-flora & !kind:biota-flora-tree \| kind:biota-flora & kind:biota-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
-| `B55` | `kind:biota-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
+| `B51` | `kind:nature-flora & !kind:nature-flora-tree \| kind:nature-flora & kind:nature-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
+| `B55` | `kind:nature-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
 | `B57` | `*` | `part:dried stalk` | is | `taupe` |
 | `B58` | `*` | `part:flame, glow, light` | is | `amber`, with the lane's UV range not 0; the glow on rock beside lava `sienna` |
 
@@ -313,20 +313,20 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 
 | id | when | part | shading |
 |---|---|---|---|
-| `B59` | `kind:biota-flora-tree-conifer` | foliage | per tier, UV 0.08 at the top to 0.85 at its rim; undersides 0.92. A tier is foliage bounded by undersides |
-| `B61` | `kind:biota-flora-tree & !kind:biota-flora-tree-conifer & !kind:biota-flora-tree-palm` | foliage | as `B59`, per canopy blob, to 0.85 at its bottom |
+| `B59` | `kind:nature-flora-tree-conifer` | foliage | per tier, UV 0.08 at the top to 0.85 at its rim; undersides 0.92. A tier is foliage bounded by undersides |
+| `B61` | `kind:nature-flora-tree & !kind:nature-flora-tree-conifer & !kind:nature-flora-tree-palm` | foliage | as `B59`, per canopy blob, to 0.85 at its bottom |
 | `B60` `B62` | the trees of `B59` and `B61` | trunk; for `B62` also branch | UV 0.80 where the foliage starts to 0.20 at the base |
-| `B63` | `kind:terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
-| `B64` `B65` `B66` | `kind:building`; `kind:buildpart-wall \| kind:barrier-wall`; `kind:vehicle` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
-| `B67` `B68` `B69` | `kind:buildpart-roof`; `kind:barrier-fence`; `kind:buildpart-fixed-door \| kind:infra-platform-stilt \| kind:buildpart-pillar \| kind:buildpart-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
-| `B70` `B74` | `kind:biota-flora & !kind:biota-flora-tree & !kind:biota-fauna-coral`; `kind:biota-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
-| `B71` | `kind:biota-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
+| `B63` | `kind:nature-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
+| `B64` `B65` `B66` | `kind:building`; `kind:buildpart-wall \| kind:infra-barrier-wall`; `kind:vehicle` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
+| `B67` `B68` `B69` | `kind:buildpart-roof`; `kind:infra-barrier-fence`; `kind:buildpart-fixed-door \| kind:infra-platform-stilt \| kind:buildpart-pillar \| kind:buildpart-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
+| `B70` `B74` | `kind:nature-flora & !kind:nature-flora-tree & !kind:nature-fauna-coral`; `kind:nature-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
+| `B71` | `kind:nature-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
 | `B72` | as `B71` | stem | dark under the cap to light at the base |
-| `B73` | `kind:terrain-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
-| `B75` | `kind:biota-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
-| `B76` | `kind:biota-fauna-fish \| kind:biota-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
+| `B73` | `kind:nature-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
+| `B75` | `kind:nature-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
+| `B76` | `kind:nature-fauna-fish \| kind:nature-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
 | `B77` | `kind:buildpart-roof`, and the roof of `kind:building` and `kind:portable-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
-| `B78` | `kind:vessel-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
+| `B78` | `kind:container-vessel-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
 
 - **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run light at the top to dark at the eave, flat pieces take one tone, faces under the roof are darkest; values in `roof-tone.mjs --help`.
 - **`B78`** — `ceramic-light` is `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna`; ranges in `ceramic.ranges` in `lint/variables.json`. Body colour by kind in `lint/kinds.json` (`band.ceramic`). `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, named after the pot and its colours (`jug-sienna`), in one `D09` group. Checked by `node lint/ceramic.mjs [ids]`.

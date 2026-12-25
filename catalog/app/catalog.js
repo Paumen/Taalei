@@ -1,13 +1,13 @@
-import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=2a37c8c5e3';
+import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=8fe952363a';
 import {
   layoutChips, chipName, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
-} from './chiprij.js?v=bd813a7d96';
+} from './chiprij.js?v=8c3bf23901';
 import { colorSwatches, setBands } from './color-edits.js?v=c48c064e6a';
 import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=0f2a4f1457';
 import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=ef65bd41a7';
-import { mountExtractBar } from './extract.js?v=c5cdc5d2e1';
-import { kindIcon } from './kind-icons.js?v=7351ae6792';
+import { mountExtractBar } from './extract.js?v=c570d1f10e';
+import { kindIcon } from './kind-icons.js?v=7cb513babc';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
   number, unit, dimensions, longest, kindParent, kindChain, rootRank, setKindOrder,
@@ -77,8 +77,8 @@ let activeId = '';
 const colorState = new Map();
 let colorNames = new Map();
 const sizeState = new Map();
-const HIDDEN_AT_START = 'specials';
-const kindState = new Map([[HIDDEN_AT_START, 'not']]);
+const HIDDEN_AT_START = ['specials', 'container', 'food'];
+const kindState = new Map(HIDDEN_AT_START.map((id) => [id, 'not']));
 
 const tagState = new Map();
 const lintState = new Map();
@@ -1091,16 +1091,16 @@ function showToggles() {
 }
 
 function showReset() {
-  const special = kindState.get(HIDDEN_AT_START) === 'not';
-  const active = colorState.size + tagState.size + sizeState.size + kindState.size - Number(special)
+  const hidden = HIDDEN_AT_START.filter((id) => kindState.get(id) === 'not').length;
+  const active = colorState.size + tagState.size + sizeState.size + kindState.size - hidden
     + lintState.size + checkState.size + Number(flaggedOnly) + Number(hideRecolours);
-  resetButton.hidden = active === 0 && special;
+  resetButton.hidden = active === 0 && hidden === HIDDEN_AT_START.length;
   resetButton.textContent = active ? `Reset ${active}` : 'Reset';
 }
 
 function onClear() {
   clearStates([colorState, tagState, sizeState, kindState, lintState, checkState], chipButtons);
-  kindState.set(HIDDEN_AT_START, 'not');
+  for (const id of HIDDEN_AT_START) kindState.set(id, 'not');
   flaggedOnly = false;
   hideRecolours = false;
   showToggles();
