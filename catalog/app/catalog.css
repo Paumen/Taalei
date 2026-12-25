@@ -1068,6 +1068,32 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 
 .sort-bar { justify-content: space-between; }
 
+.no-match { opacity: .35; }
+
+.level-stepper { display: inline-flex; align-items: center; }
+.level-stepper[hidden] { display: none; }
+.level-stepper output { min-width: 28px; font-size: 13px; text-align: center; }
+
+.level-stepper button,
+.sort-direction {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lijn);
+  border-radius: 999px;
+  background: var(--kaart);
+  color: var(--inkt);
+  font: inherit;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.level-stepper button:disabled { opacity: .35; cursor: default; }
+.level-stepper button:focus-visible,
+.sort-direction:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
 .detail-acties button,
 .detail-acties a {
   padding: 7px 14px;
@@ -1323,3 +1349,16 @@ body:has(.selectiebalk:not([hidden])):has(.tagedit-balk:not([hidden])) { padding
 .scale-page .familie-doek { border-radius: 4px; box-shadow: none; }
 
 body[data-per-rij] .rooster { grid-template-columns: repeat(var(--per-rij), minmax(0, 1fr)); }
+
+.tagrij:not(:has(.kind-chip)) > .tagbalk-knoppen:not(:last-child) { flex: none; }
+
+@media (min-width: 390px) and (max-width: 560px) {
+  .sort-bar:has(.level-stepper) .kop-sub { line-height: 28px; }
+  .sort-bar-choices:has(.level-stepper) { width: 100%; min-width: 0; flex-wrap: nowrap; }
+  .sort-bar-choices:has(.level-stepper) select { flex: 1 1 0; }
+  .sort-bar-choices:has(.level-stepper) #groepering { flex: 0 0 72px; }
+  .sort-bar-choices:has(.level-stepper[hidden]) #groepering { flex: 1 1 0; }
+  .level-stepper output { min-width: 26px; font-size: 12.5px; }
+  .level-stepper button,
+  .sort-direction { flex: none; width: 30px; height: 30px; }
+}
