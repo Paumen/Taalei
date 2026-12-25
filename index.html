@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taaleiland — 3D catalog</title>
 <meta name="description" content="Every 3D model and asset in Taaleiland, by kit and by kind: objects, characters, nature, structures and assemblies.">
-<meta name="catalogus-versie" content="86e004e134">
+<meta name="catalogus-versie" content="c11e1bb781">
 <meta name="catalogus-hashes" content="catalog.json:0fb8c2c298 catalog-list.json:667c182b0f catalog-facts.json:65ab5da4f8 thumbs.json:b4bf01862b scale-groups.json:2ad1f48bee size-curves.json:1376bbf6cd tbd.json:2e25e92a1b reject.json:2fbbd7d174 npc.json:4f98615618 packs.json:cb27ba493e kinds.json:df7f140d38 measures.json:62c2736f57 variables.json:a8d6780d1e">
-<meta name="catalogus-gebouwd" content="2026-12-25T19:52:12Z">
+<meta name="catalogus-gebouwd" content="2026-12-25T19:52:53Z">
 <link rel="stylesheet" href="catalog/app/catalog.css?v=9688990a1f"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
 </head>
 <body>
@@ -121,6 +121,7 @@
 
     <select id="sortering" aria-label="Sort by" title="Sort by">
       <option value="name">by name</option>
+      <option value="kit">by kit</option>
       <option value="size">by size</option>
       <option value="tris">by triangles</option>
       <option value="tpu">by triangles per unit</option>
@@ -133,9 +134,6 @@
         <option value="thick">by thickness for its kind</option>
         <option value="bands">by colour bands</option>
         <option value="mats">by materials</option>
-        <option value="grid">by on grid</option>
-        <option value="ground">by grounded</option>
-        <option value="center">by centered</option>
       </optgroup>
     </select>
     <button type="button" class="sort-direction" id="sort-direction"></button>
@@ -197,5 +195,5 @@
   </div>
 </div>
 
-<script src="catalog/app/catalog.js?v=765712da76" type="module"></script></body>
+<script src="catalog/app/catalog.js?v=89c7438816" type="module"></script></body>
 </html>
