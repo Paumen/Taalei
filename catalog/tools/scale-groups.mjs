@@ -48,11 +48,11 @@ const SCALE_TABS = [
     branches: ['actor', 'handheldtool', 'sweep-target', 'device-mechanical-forge',
       'device-mechanical-instrument-measuring-scale', 'device-mechanical-instrument-measuring-optic', 'resource-material-metal', 'resource-material-lever', 'resource-material-electrical', 'resource-material-wheel', 'resource-material-fastener', 'resource-material-tap', 'resource-material-beam', 'resource-material-metal-bar', 'resource-material-textile-rope', 'resource-material-textile-cloth',
       'resource-currency', 'writing', 'resource-consumable', 'portable',
-      'infra-trap', 'device', 'sports'],
+      'infra-contraption-trap', 'device', 'sports'],
   },
   { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building', 'infra', 'writing-board', 'device-workmachine-line', 'infra-route-road', 'infra-route-path', 'infra-route-track', 'infra-route-bridge', 'resource-material-metal-pipe', 'sports-play-playground', 'infra-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'buildpart-fixed', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',
     'infra-marker-sign', 'infra-marker-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'buildpart-fixed-fireplace'] },
-  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['buildpart-chimney', 'buildpart-window', 'buildpart-pillar', 'infra-route-tunnel', 'infra-puzzle', 'infra-route-ramp', 'buildpart-fixed-door', 'infra-barrier-gate', 'buildpart-floor', 'buildpart-roof', 'buildpart-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'buildpart-doorway', 'buildpart-stairs', 'portable-ladder', 'infra-platform'] },
+  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['buildpart-roof-chimney', 'buildpart-wall-window', 'buildpart-pillar', 'infra-route-tunnel', 'infra-contraption-puzzle', 'infra-route-ramp', 'buildpart-fixed-door', 'infra-barrier-gate', 'buildpart-floor', 'buildpart-roof', 'buildpart-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'buildpart-wall-doorway', 'buildpart-stairs', 'portable-ladder', 'infra-platform'] },
   { id: 'nature-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['nature-flora', 'nature-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['nature'] },
 ];

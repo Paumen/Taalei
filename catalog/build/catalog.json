@@ -29685,13 +29685,6 @@
    "count": 80
   },
   {
-   "id": "infra-puzzle",
-   "name": "Puzzle",
-   "type": "kind",
-   "description": "Puzzle mechanism piece for floor or wall: conduit, track, rotating housing, sliding platform.",
-   "count": 80
-  },
-  {
    "id": "infra-skatepark",
    "name": "Skate",
    "type": "kind",
@@ -29699,25 +29692,11 @@
    "count": 45
   },
   {
-   "id": "infra-trap",
-   "name": "Trap",
-   "type": "kind",
-   "description": "Trap or hazard that hurts or holds whoever steps in or passes: bear trap, floor spikes, crusher, pendulum, sweeper.",
-   "count": 13
-  },
-  {
-   "id": "infra-execution",
-   "name": "Execution",
-   "type": "kind",
-   "description": "gallows, guillotine, pillory, gibbet",
-   "count": 8
-  },
-  {
    "id": "infra-publicutility",
    "name": "Public utility",
    "type": "kind",
-   "description": "Public power, water, sanitation or signal: hand pump, lighthouse. Not: household appliances, indoor toilets.",
-   "count": 72
+   "description": "Public power, water, sanitation, signal or light: hand pump, lighthouse, street light. Not: household appliances, room lamps (→ householdfurnishing-light).",
+   "count": 108
   },
   {
    "id": "infra-publicutility-tank",
@@ -29773,6 +29752,27 @@
    "name": "Electricity",
    "type": "kind",
    "description": "Poles and brackets that carry power lines. Not: the lines themselves (→ resource-material-electrical-cable).",
+   "count": 6
+  },
+  {
+   "id": "infra-publicutility-light",
+   "name": "Light",
+   "type": "kind",
+   "description": "Light fixed outdoors along a street, path or work area. The parent holds warning lights.",
+   "count": 36
+  },
+  {
+   "id": "infra-publicutility-light-street",
+   "name": "Street light",
+   "type": "kind",
+   "description": "street light, street lantern",
+   "count": 28
+  },
+  {
+   "id": "infra-publicutility-light-stonelantern",
+   "name": "Stone lantern",
+   "type": "kind",
+   "description": "stone lantern, toro",
    "count": 6
   },
   {
@@ -29844,27 +29844,6 @@
    "type": "kind",
    "description": "Ladder fixed in place to climb: pool ladder, wall ladder, ladder section bolted to a structure. Not: loose ladders and stepladders (→ portable-ladder).",
    "count": 9
-  },
-  {
-   "id": "infra-light",
-   "name": "Light",
-   "type": "kind",
-   "description": "Light fixed outdoors along a street, path or work area. The parent holds warning lights.",
-   "count": 36
-  },
-  {
-   "id": "infra-light-street",
-   "name": "Street light",
-   "type": "kind",
-   "description": "street light, street lantern",
-   "count": 28
-  },
-  {
-   "id": "infra-light-stonelantern",
-   "name": "Stone lantern",
-   "type": "kind",
-   "description": "stone lantern, toro",
-   "count": 6
   },
   {
    "id": "infra-barrier",
@@ -30041,6 +30020,34 @@
    "type": "kind",
    "description": "traffic cone, pylon",
    "count": 13
+  },
+  {
+   "id": "infra-contraption",
+   "name": "Contraption",
+   "type": "kind",
+   "description": "Fixed mechanism that moves, blocks, hurts or holds: puzzle pieces, traps and execution devices.",
+   "count": 101
+  },
+  {
+   "id": "infra-contraption-puzzle",
+   "name": "Puzzle",
+   "type": "kind",
+   "description": "Puzzle mechanism piece for floor or wall: conduit, track, rotating housing, sliding platform.",
+   "count": 80
+  },
+  {
+   "id": "infra-contraption-trap",
+   "name": "Trap",
+   "type": "kind",
+   "description": "Trap or hazard that hurts or holds whoever steps in or passes: bear trap, floor spikes, crusher, pendulum, sweeper.",
+   "count": 13
+  },
+  {
+   "id": "infra-contraption-execution",
+   "name": "Execution",
+   "type": "kind",
+   "description": "gallows, guillotine, pillory, gibbet",
+   "count": 8
   },
   {
    "id": "building",
@@ -30316,104 +30323,6 @@
    "description": "Eaten or drunk. Not: packaging, holiday sweets.",
    "count": 593,
    "color": "#c25b4e"
-  },
-  {
-   "id": "food-seafood",
-   "name": "Seafood",
-   "type": "kind",
-   "description": "squid, octopus (as food), tentacle, sea urchin, shellfish",
-   "count": 16
-  },
-  {
-   "id": "food-seafood-fish",
-   "name": "Prepared fish",
-   "type": "kind",
-   "description": "cured fish",
-   "count": 10
-  },
-  {
-   "id": "food-seafood-fish-fillet",
-   "name": "Fillet",
-   "type": "kind",
-   "description": "fish fillet, fish steak, salmon fillet",
-   "count": 5
-  },
-  {
-   "id": "food-egg",
-   "name": "Egg",
-   "type": "kind",
-   "description": "egg",
-   "count": 17
-  },
-  {
-   "id": "food-meat",
-   "name": "Meat",
-   "type": "kind",
-   "description": "meat, sausage, roast, leg",
-   "count": 37
-  },
-  {
-   "id": "food-meat-patty",
-   "name": "Patty",
-   "type": "kind",
-   "description": "A flat round of minced meat: burger patty.",
-   "count": 3
-  },
-  {
-   "id": "food-meat-roast",
-   "name": "Roast",
-   "type": "kind",
-   "description": "A whole roasted bird or joint: roast chicken, turkey, rib roast.",
-   "count": 6
-  },
-  {
-   "id": "food-meat-ham",
-   "name": "Ham",
-   "type": "kind",
-   "description": "ham, drumstick, chicken leg",
-   "count": 7
-  },
-  {
-   "id": "food-meat-steak",
-   "name": "Steak",
-   "type": "kind",
-   "description": "steak",
-   "count": 10
-  },
-  {
-   "id": "food-meat-sausage",
-   "name": "Sausage",
-   "type": "kind",
-   "description": "Sausage, on its own or in a bun: sausage, hot dog.",
-   "count": 8
-  },
-  {
-   "id": "food-dairy",
-   "name": "Dairy",
-   "type": "kind",
-   "description": "Dairy food, with milk, yogurt and cheese in their own leaves.",
-   "count": 43
-  },
-  {
-   "id": "food-dairy-cheese",
-   "name": "Cheese",
-   "type": "kind",
-   "description": "Cheese, whole or portioned.",
-   "count": 29
-  },
-  {
-   "id": "food-dairy-yogurt",
-   "name": "Yogurt",
-   "type": "kind",
-   "description": "yogurt, yoghurt, yogurt cup",
-   "count": 7
-  },
-  {
-   "id": "food-dairy-milk",
-   "name": "Milk",
-   "type": "kind",
-   "description": "Milk or milk drink in its carton.",
-   "count": 7
   },
   {
    "id": "food-sweet",
@@ -30773,6 +30682,111 @@
    "count": 12
   },
   {
+   "id": "food-animal",
+   "name": "Animal food",
+   "type": "kind",
+   "description": "Food that comes from an animal: meat, seafood, egg and dairy. Not: prepared meals (→ food-meal).",
+   "count": 113
+  },
+  {
+   "id": "food-animal-meat",
+   "name": "Meat",
+   "type": "kind",
+   "description": "meat, sausage, roast, leg",
+   "count": 37
+  },
+  {
+   "id": "food-animal-meat-patty",
+   "name": "Patty",
+   "type": "kind",
+   "description": "A flat round of minced meat: burger patty.",
+   "count": 3
+  },
+  {
+   "id": "food-animal-meat-roast",
+   "name": "Roast",
+   "type": "kind",
+   "description": "A whole roasted bird or joint: roast chicken, turkey, rib roast.",
+   "count": 6
+  },
+  {
+   "id": "food-animal-meat-ham",
+   "name": "Ham",
+   "type": "kind",
+   "description": "ham, drumstick, chicken leg",
+   "count": 7
+  },
+  {
+   "id": "food-animal-meat-steak",
+   "name": "Steak",
+   "type": "kind",
+   "description": "steak",
+   "count": 10
+  },
+  {
+   "id": "food-animal-meat-sausage",
+   "name": "Sausage",
+   "type": "kind",
+   "description": "Sausage, on its own or in a bun: sausage, hot dog.",
+   "count": 8
+  },
+  {
+   "id": "food-animal-seafood",
+   "name": "Seafood",
+   "type": "kind",
+   "description": "squid, octopus (as food), tentacle, sea urchin, shellfish",
+   "count": 16
+  },
+  {
+   "id": "food-animal-seafood-fish",
+   "name": "Prepared fish",
+   "type": "kind",
+   "description": "cured fish",
+   "count": 10
+  },
+  {
+   "id": "food-animal-seafood-fish-fillet",
+   "name": "Fillet",
+   "type": "kind",
+   "description": "fish fillet, fish steak, salmon fillet",
+   "count": 5
+  },
+  {
+   "id": "food-animal-egg",
+   "name": "Egg",
+   "type": "kind",
+   "description": "egg",
+   "count": 17
+  },
+  {
+   "id": "food-animal-dairy",
+   "name": "Dairy",
+   "type": "kind",
+   "description": "Dairy food, with milk, yogurt and cheese in their own leaves.",
+   "count": 43
+  },
+  {
+   "id": "food-animal-dairy-cheese",
+   "name": "Cheese",
+   "type": "kind",
+   "description": "Cheese, whole or portioned.",
+   "count": 29
+  },
+  {
+   "id": "food-animal-dairy-yogurt",
+   "name": "Yogurt",
+   "type": "kind",
+   "description": "yogurt, yoghurt, yogurt cup",
+   "count": 7
+  },
+  {
+   "id": "food-animal-dairy-milk",
+   "name": "Milk",
+   "type": "kind",
+   "description": "Milk or milk drink in its carton.",
+   "count": 7
+  },
+  {
    "id": "device",
    "name": "Device",
    "type": "kind",
@@ -30979,7 +30993,7 @@
    "id": "device-consumerelectronics-printer",
    "name": "Printer",
    "type": "kind",
-   "description": "Power: always. Printer or copier. Not: typewriters (→ writing-tools).",
+   "description": "Power: always. Printer or copier. Not: typewriters (→ writing-supplies-tools).",
    "count": 4
   },
   {
@@ -31002,13 +31016,6 @@
    "type": "kind",
    "description": "Power: always. Stage or show light: spotlight, moving head, LED panel, mirror ball, star projector.",
    "count": 8
-  },
-  {
-   "id": "device-controlterminal",
-   "name": "Control terminal",
-   "type": "kind",
-   "description": "Power: always. Fixed console or screen desk for work: station, factory, sci-fi, studio, DJ. Not: home computers.",
-   "count": 23
   },
   {
    "id": "device-commercialmachine",
@@ -31042,8 +31049,8 @@
    "id": "device-workmachine",
    "name": "Work machine",
    "type": "kind",
-   "description": "Power: some. Stands in a workplace and works material or goods: shapes, moves, heats, lifts, mixes. Not: forge gear (→ device-mechanical-forge).",
-   "count": 66
+   "description": "Power: some. Stands in a workplace and works material or goods, or controls it: shapes, moves, heats, lifts, mixes, steers. Not: forge gear (→ device-mechanical-forge).",
+   "count": 89
   },
   {
    "id": "device-workmachine-line",
@@ -31072,6 +31079,13 @@
    "type": "kind",
    "description": "Power: always. car wash arch, brush, curtain, blower, vacuum station",
    "count": 5
+  },
+  {
+   "id": "device-workmachine-controlterminal",
+   "name": "Control terminal",
+   "type": "kind",
+   "description": "Power: always. Fixed console or screen desk for work: station, factory, sci-fi, studio, DJ. Not: home computers.",
+   "count": 23
   },
   {
    "id": "device-mechanical",
@@ -31610,7 +31624,7 @@
    "id": "householdfurnishing-light",
    "name": "Light",
    "type": "kind",
-   "description": "Lamp or lantern that lights a room or porch: table, floor, wall, ceiling, lantern. Not: street lights (→ infra-light), torches and work lights (→ portable), candles (→ decor-fire).",
+   "description": "Lamp or lantern that lights a room or porch: table, floor, wall, ceiling, lantern. Not: street lights (→ infra-publicutility-light), torches and work lights (→ portable), candles (→ decor-fire).",
    "count": 70
   },
   {
@@ -31663,18 +31677,11 @@
    "count": 1006
   },
   {
-   "id": "buildpart-doorway",
-   "name": "Doorway",
-   "type": "kind",
-   "description": "The opening a door hangs in, with the wall piece around it.",
-   "count": 5
-  },
-  {
    "id": "buildpart-wall",
    "name": "Wall",
    "type": "kind",
-   "description": "wall, wall segment, corner",
-   "count": 313
+   "description": "Wall piece, and what makes up its openings: wall segment, corner, doorway, window, shutter.",
+   "count": 355
   },
   {
    "id": "buildpart-wall-unit",
@@ -31696,6 +31703,20 @@
    "type": "kind",
    "description": "Wall piece covering one full module of the kit grid, with a window in it.",
    "count": 86
+  },
+  {
+   "id": "buildpart-wall-window",
+   "name": "Window",
+   "type": "kind",
+   "description": "window, shutter",
+   "count": 37
+  },
+  {
+   "id": "buildpart-wall-doorway",
+   "name": "Doorway",
+   "type": "kind",
+   "description": "The opening a door hangs in, with the wall piece around it.",
+   "count": 5
   },
   {
    "id": "buildpart-floor",
@@ -31736,8 +31757,8 @@
    "id": "buildpart-roof",
    "name": "Roof",
    "type": "kind",
-   "description": "roof, gable",
-   "count": 71
+   "description": "Roof piece, and what stands on it: roof, gable, tower roof, chimney. Free-standing smokestacks sit with the chimneys.",
+   "count": 91
   },
   {
    "id": "buildpart-roof-unit",
@@ -31754,11 +31775,11 @@
    "count": 7
   },
   {
-   "id": "buildpart-window",
-   "name": "Window",
+   "id": "buildpart-roof-chimney",
+   "name": "Chimney",
    "type": "kind",
-   "description": "window, shutter",
-   "count": 37
+   "description": "Chimney on a roof or standing free: chimney, roof chimney, smokestack.",
+   "count": 20
   },
   {
    "id": "buildpart-stairs",
@@ -31787,13 +31808,6 @@
    "type": "kind",
    "description": "steps, step, step block",
    "count": 29
-  },
-  {
-   "id": "buildpart-chimney",
-   "name": "Chimney",
-   "type": "kind",
-   "description": "Chimney on a roof or standing free: chimney, roof chimney, smokestack.",
-   "count": 20
   },
   {
    "id": "buildpart-pillar",
@@ -32419,13 +32433,6 @@
    "count": 148
   },
   {
-   "id": "writing-tools",
-   "name": "Writing tools",
-   "type": "kind",
-   "description": "Something to write or draw with: pens, pencils, markers, crayons, chalk, ink, drafting compass, wax seal, typewriter.",
-   "count": 37
-  },
-  {
    "id": "writing-written",
    "name": "Written",
    "type": "kind",
@@ -32482,7 +32489,21 @@
    "count": 17
   },
   {
-   "id": "writing-office",
+   "id": "writing-supplies",
+   "name": "Supplies",
+   "type": "kind",
+   "description": "Things to write or draw with, and office supplies to keep, hold or fix paper. Not: things to read (→ writing-written).",
+   "count": 53
+  },
+  {
+   "id": "writing-supplies-tools",
+   "name": "Writing tools",
+   "type": "kind",
+   "description": "Something to write or draw with: pens, pencils, markers, crayons, chalk, ink, drafting compass, wax seal, typewriter.",
+   "count": 37
+  },
+  {
+   "id": "writing-supplies-office",
    "name": "Office",
    "type": "kind",
    "description": "Office and school supplies to keep, hold or fix paper: binders, folders, clipboards, paper pads, sticky notes, clips, pins, staplers, paper tidy.",
@@ -32553,28 +32574,35 @@
    "count": 5
   },
   {
-   "id": "portable-torch",
+   "id": "portable-light",
+   "name": "Light",
+   "type": "kind",
+   "description": "Carried along or set up for a while to give light or fire: torches, work lights, campfires, matches and lighters. Not: room lamps and lanterns (→ householdfurnishing-light).",
+   "count": 32
+  },
+  {
+   "id": "portable-light-torch",
    "name": "Torch",
    "type": "kind",
    "description": "Torch: a hand-held or mounted stick with a flame.",
    "count": 14
   },
   {
-   "id": "portable-fire",
+   "id": "portable-light-fire",
    "name": "Fire",
    "type": "kind",
    "description": "Things to make a fire or that burn: matches, lighters, cigarettes, with campfires in their own leaf.",
    "count": 13
   },
   {
-   "id": "portable-fire-campfire",
+   "id": "portable-light-fire-campfire",
    "name": "Campfire",
    "type": "kind",
    "description": "Open wood fire on the ground, with or without a cooking stand.",
    "count": 8
   },
   {
-   "id": "portable-worklight",
+   "id": "portable-light-worklight",
    "name": "Work light",
    "type": "kind",
    "description": "work light, floor light",
@@ -33968,7 +33996,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -33989,7 +34017,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34010,7 +34038,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34031,7 +34059,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34052,7 +34080,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34073,7 +34101,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34094,7 +34122,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34115,7 +34143,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34136,7 +34164,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34157,7 +34185,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34178,7 +34206,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34199,7 +34227,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34220,7 +34248,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34241,7 +34269,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34262,7 +34290,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34283,7 +34311,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34304,7 +34332,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34325,7 +34353,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34346,7 +34374,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34367,7 +34395,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34388,7 +34416,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34409,7 +34437,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34430,7 +34458,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34451,7 +34479,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34472,7 +34500,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34493,7 +34521,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34514,7 +34542,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34535,7 +34563,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34556,7 +34584,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34577,7 +34605,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34598,7 +34626,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34619,7 +34647,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34640,7 +34668,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34661,7 +34689,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34682,7 +34710,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34703,7 +34731,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34724,7 +34752,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34745,7 +34773,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34766,7 +34794,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34787,7 +34815,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34808,7 +34836,7 @@
     "buildpart-wall-unit",
     "buildpart-roof-unit",
     "infra-barrier-gate-gateway",
-    "buildpart-doorway",
+    "buildpart-wall-doorway",
     "infra-route-tunnel",
     "buildpart-floor",
     "buildpart-pillar",
@@ -34842,7 +34870,7 @@
     "device-mechanical-instrument-musical-wind",
     "sports-sport-target",
     "householdfurnishing-softfurnishing-rug",
-    "buildpart-chimney",
+    "buildpart-roof-chimney",
     "buildpart-pillar",
     "buildpart-fixed-cabinet",
     "handheldtool-weapon-melee-sword",
@@ -34887,13 +34915,13 @@
     "vehicle-water-ship",
     "vehicle-land-cart",
     "vehicle-land-car",
-    "food-seafood-fish",
     "food-produce-vegetable",
     "food-produce-vegetable-root-carrot",
+    "food-animal-seafood-fish",
     "device-householdappliance-stove",
     "device-householdappliance-oven",
     "householdfurnishing-softfurnishing-rug",
-    "buildpart-chimney",
+    "buildpart-roof-chimney",
     "buildpart-pillar",
     "buildpart-fixed-door-trap",
     "handheldtool-weapon-explosives",
@@ -35171,7 +35199,7 @@
   "buildpart-stairs-open",
   "buildpart-stairs-step",
   "buildpart-wall",
-  "buildpart-window",
+  "buildpart-wall-window",
   "container-kitchenware",
   "container-kitchenware-block",
   "container-kitchenware-board",
@@ -35276,7 +35304,6 @@
   "device-consumerelectronics-screen-monitor",
   "device-consumerelectronics-screen-tv",
   "device-consumerelectronics-stagelight",
-  "device-controlterminal",
   "device-householdappliance",
   "device-householdappliance-extractor",
   "device-householdappliance-fridge",
@@ -35312,11 +35339,24 @@
   "device-mechanical-siege-cannon",
   "device-mechanical-siege-catapult",
   "device-workmachine",
+  "device-workmachine-controlterminal",
   "device-workmachine-line",
   "device-workmachine-line-carwash",
   "device-workmachine-line-conveyor",
   "device-workmachine-line-station",
   "food",
+  "food-animal-dairy-milk",
+  "food-animal-dairy-yogurt",
+  "food-animal-egg",
+  "food-animal-meat",
+  "food-animal-meat-ham",
+  "food-animal-meat-patty",
+  "food-animal-meat-roast",
+  "food-animal-meat-sausage",
+  "food-animal-meat-steak",
+  "food-animal-seafood",
+  "food-animal-seafood-fish",
+  "food-animal-seafood-fish-fillet",
   "food-baked-bread",
   "food-baked-bread-baguette",
   "food-baked-bread-bun",
@@ -35328,9 +35368,6 @@
   "food-baked-pastry-donut",
   "food-baked-pastry-pancake",
   "food-baked-pastry-waffle",
-  "food-dairy-milk",
-  "food-dairy-yogurt",
-  "food-egg",
   "food-meal",
   "food-meal-burger",
   "food-meal-fries",
@@ -35338,12 +35375,6 @@
   "food-meal-sandwich",
   "food-meal-soup",
   "food-meal-sushi",
-  "food-meat",
-  "food-meat-ham",
-  "food-meat-patty",
-  "food-meat-roast",
-  "food-meat-sausage",
-  "food-meat-steak",
   "food-produce-fruit",
   "food-produce-fruit-apple",
   "food-produce-fruit-avocado",
@@ -35369,9 +35400,6 @@
   "food-produce-vegetable-root",
   "food-produce-vegetable-root-carrot",
   "food-produce-vegetable-tomato",
-  "food-seafood",
-  "food-seafood-fish",
-  "food-seafood-fish-fillet",
   "food-sweet",
   "food-sweet-chocolate",
   "food-sweet-icecream",
@@ -35467,10 +35495,9 @@
   "infra-barrier-railing",
   "infra-barrier-roadblock",
   "infra-barrier-wall",
-  "infra-execution",
-  "infra-light",
-  "infra-light-stonelantern",
-  "infra-light-street",
+  "infra-contraption-execution",
+  "infra-contraption-puzzle",
+  "infra-contraption-trap",
   "infra-marker-banner",
   "infra-marker-course",
   "infra-marker-flag",
@@ -35489,11 +35516,13 @@
   "infra-publicutility-antenna",
   "infra-publicutility-generator",
   "infra-publicutility-hydrant",
+  "infra-publicutility-light",
+  "infra-publicutility-light-stonelantern",
+  "infra-publicutility-light-street",
   "infra-publicutility-solar",
   "infra-publicutility-tank",
   "infra-publicutility-turbine",
   "infra-publicutility-well",
-  "infra-puzzle",
   "infra-route-bridge-long",
   "infra-route-bridge-section",
   "infra-route-fixedladder",
@@ -35502,7 +35531,6 @@
   "infra-route-road",
   "infra-route-track",
   "infra-skatepark",
-  "infra-trap",
   "nature-fauna",
   "nature-fauna-amphibian",
   "nature-fauna-bird",
@@ -35556,12 +35584,12 @@
   "portable-canopy-stall",
   "portable-canopy-tent",
   "portable-canopy-tent-camping",
-  "portable-fire",
   "portable-floorsign",
   "portable-ladder",
   "portable-ladder-steel",
-  "portable-torch",
-  "portable-worklight",
+  "portable-light-fire",
+  "portable-light-torch",
+  "portable-light-worklight",
   "resource-consumable-care",
   "resource-currency",
   "resource-material",
@@ -35624,8 +35652,8 @@
   "vehicle-water-boat-rowboat",
   "vehicle-water-ship",
   "writing-board",
-  "writing-office",
-  "writing-tools",
+  "writing-supplies-office",
+  "writing-supplies-tools",
   "writing-written",
   "writing-written-book-closed",
   "writing-written-book-open",
@@ -35871,20 +35899,6 @@
    "longest.max": 30,
    "tpu.max": 5000
   },
-  "buildpart-chimney": {
-   "high.min": 0.5,
-   "high.max": 3,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 5000
-  },
-  "buildpart-doorway": {
-   "high.min": 0.9,
-   "high.max": 1.4,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 5000
-  },
   "buildpart-fixed-awning": {
    "high.max": 8,
    "longest.min": 1,
@@ -36013,6 +36027,13 @@
    "longest.max": 3,
    "tpu.max": 2500
   },
+  "buildpart-roof-chimney": {
+   "high.min": 0.5,
+   "high.max": 3,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
   "buildpart-roof-tower": {
    "high.max": 8,
    "longest.min": 2,
@@ -36055,6 +36076,13 @@
    "longest.max": 1.4,
    "tpu.max": 5000
   },
+  "buildpart-wall-doorway": {
+   "high.min": 0.9,
+   "high.max": 1.4,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
   "buildpart-wall-unit": {
    "high.min": 0.5,
    "high.max": 1.2,
@@ -36076,7 +36104,7 @@
    "longest.max": 30,
    "tpu.max": 5000
   },
-  "buildpart-window": {
+  "buildpart-wall-window": {
    "high.max": 8,
    "longest.min": 0.35,
    "longest.max": 1.2,
@@ -36746,12 +36774,6 @@
    "longest.max": 0.6,
    "tpu.max": 5000
   },
-  "device-controlterminal": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1.4,
-   "tpu.max": 10000
-  },
   "device-householdappliance": {
    "high.max": 8,
    "longest.min": 0.2,
@@ -36962,6 +36984,12 @@
    "longest.max": 7,
    "tpu.max": 10000
   },
+  "device-workmachine-controlterminal": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1.4,
+   "tpu.max": 10000
+  },
   "device-workmachine-line": {
    "high.max": 8,
    "longest.min": 0.5,
@@ -36990,6 +37018,85 @@
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 0.6,
+   "tpu.max": 5000
+  },
+  "food-animal-dairy-cheese": {
+   "high.min": 0.05,
+   "high.max": 0.2,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
+  "food-animal-dairy-milk": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.3,
+   "tpu.max": 10000
+  },
+  "food-animal-dairy-yogurt": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 0.15,
+   "tpu.max": 5000
+  },
+  "food-animal-egg": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.1,
+   "tpu.max": 5000
+  },
+  "food-animal-meat": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.3,
+   "tpu.max": 5000
+  },
+  "food-animal-meat-ham": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.3,
+   "tpu.max": 5000
+  },
+  "food-animal-meat-patty": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.2,
+   "tpu.max": 5000
+  },
+  "food-animal-meat-roast": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.45,
+   "tpu.max": 5000
+  },
+  "food-animal-meat-sausage": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.3,
+   "tpu.max": 5000
+  },
+  "food-animal-meat-steak": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.35,
+   "tpu.max": 5000
+  },
+  "food-animal-seafood": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.6,
+   "tpu.max": 5000
+  },
+  "food-animal-seafood-fish": {
+   "high.max": 8,
+   "longest.min": 0.4,
+   "longest.max": 0.6,
+   "tpu.max": 5000
+  },
+  "food-animal-seafood-fish-fillet": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 0.7,
    "tpu.max": 5000
   },
   "food-baked-bread": {
@@ -37072,31 +37179,6 @@
    "longest.max": 30,
    "tpu.max": 5000
   },
-  "food-dairy-cheese": {
-   "high.min": 0.05,
-   "high.max": 0.2,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 5000
-  },
-  "food-dairy-milk": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.3,
-   "tpu.max": 10000
-  },
-  "food-dairy-yogurt": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.15,
-   "tpu.max": 5000
-  },
-  "food-egg": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 0.1,
-   "tpu.max": 5000
-  },
   "food-meal": {
    "high.max": 8,
    "longest.min": 0.15,
@@ -37137,42 +37219,6 @@
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 0.12,
-   "tpu.max": 5000
-  },
-  "food-meat": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.3,
-   "tpu.max": 5000
-  },
-  "food-meat-ham": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.3,
-   "tpu.max": 5000
-  },
-  "food-meat-patty": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.2,
-   "tpu.max": 5000
-  },
-  "food-meat-roast": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.45,
-   "tpu.max": 5000
-  },
-  "food-meat-sausage": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 0.3,
-   "tpu.max": 5000
-  },
-  "food-meat-steak": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.35,
    "tpu.max": 5000
   },
   "food-produce-fruit": {
@@ -37323,24 +37369,6 @@
    "high.max": 8,
    "longest.min": 0.1,
    "longest.max": 0.15,
-   "tpu.max": 5000
-  },
-  "food-seafood": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.6,
-   "tpu.max": 5000
-  },
-  "food-seafood-fish": {
-   "high.max": 8,
-   "longest.min": 0.4,
-   "longest.max": 0.6,
-   "tpu.max": 5000
-  },
-  "food-seafood-fish-fillet": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 0.7,
    "tpu.max": 5000
   },
   "food-sweet": {
@@ -38156,28 +38184,22 @@
    "longest.max": 3,
    "tpu.max": 5000
   },
-  "infra-execution": {
+  "infra-contraption-execution": {
    "high.max": 8,
    "longest.min": 0.5,
    "longest.max": 2.5,
    "tpu.max": 5000
   },
-  "infra-light": {
+  "infra-contraption-puzzle": {
    "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 0.9,
+   "longest.min": 0.2,
+   "longest.max": 1.4,
    "tpu.max": 5000
   },
-  "infra-light-stonelantern": {
+  "infra-contraption-trap": {
    "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
-  "infra-light-street": {
-   "high.max": 8,
-   "longest.min": 0.8,
-   "longest.max": 1.6,
+   "longest.min": 0.45,
+   "longest.max": 1.8,
    "tpu.max": 5000
   },
   "infra-marker-banner": {
@@ -38300,6 +38322,24 @@
    "longest.max": 0.45,
    "tpu.max": 5000
   },
+  "infra-publicutility-light": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 0.9,
+   "tpu.max": 5000
+  },
+  "infra-publicutility-light-stonelantern": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
+  "infra-publicutility-light-street": {
+   "high.max": 8,
+   "longest.min": 0.8,
+   "longest.max": 1.6,
+   "tpu.max": 5000
+  },
   "infra-publicutility-solar": {
    "high.max": 8,
    "longest.min": 0.9,
@@ -38322,12 +38362,6 @@
    "high.max": 8,
    "longest.min": 0.8,
    "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "infra-puzzle": {
-   "high.max": 8,
-   "longest.min": 0.2,
-   "longest.max": 1.4,
    "tpu.max": 5000
   },
   "infra-route-bridge-long": {
@@ -38384,12 +38418,6 @@
    "longest.min": 0.6,
    "longest.max": 5.5,
    "tpu.max": 2500
-  },
-  "infra-trap": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 1.8,
-   "tpu.max": 5000
   },
   "nature-fauna": {
    "high.max": 8,
@@ -38752,18 +38780,6 @@
    "longest.max": 1.8,
    "tpu.max": 5000
   },
-  "portable-fire": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
-  "portable-fire-campfire": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 0.8,
-   "tpu.max": 5000
-  },
   "portable-floorsign": {
    "high.max": 8,
    "longest.min": 0.3,
@@ -38782,13 +38798,25 @@
    "longest.max": 1.2,
    "tpu.max": 5000
   },
-  "portable-torch": {
+  "portable-light-fire": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
+  "portable-light-fire-campfire": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.8,
+   "tpu.max": 5000
+  },
+  "portable-light-torch": {
    "high.max": 8,
    "longest.min": 0.3,
    "longest.max": 0.4,
    "tpu.max": 5000
   },
-  "portable-worklight": {
+  "portable-light-worklight": {
    "high.max": 8,
    "longest.min": 0.35,
    "longest.max": 0.8,
@@ -39300,13 +39328,13 @@
    "longest.max": 1.4,
    "tpu.max": 5000
   },
-  "writing-office": {
+  "writing-supplies-office": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 0.3,
    "tpu.max": 5000
   },
-  "writing-tools": {
+  "writing-supplies-tools": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 0.5,
@@ -39597,18 +39625,6 @@
    "longest.max": 2.24,
    "tpu.max": 10000
   },
-  "food-seafood-fish scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 0.9,
-   "tpu.max": 5000
-  },
-  "food-seafood-fish-fillet scale-big": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 0.9,
-   "tpu.max": 5000
-  },
   "food-baked-bread scale-small": {
    "high.max": 8,
    "longest.min": 0.1,
@@ -39699,6 +39715,18 @@
    "longest.max": 0.7,
    "tpu.max": 5000
   },
+  "food-animal-seafood-fish scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 0.9,
+   "tpu.max": 5000
+  },
+  "food-animal-seafood-fish-fillet scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 0.9,
+   "tpu.max": 5000
+  },
   "device-householdappliance-stove scale-small": {
    "high.max": 8,
    "longest.min": 0.4,
@@ -39771,14 +39799,14 @@
    "longest.max": 2.4,
    "tpu.max": 2500
   },
-  "buildpart-chimney scale-small": {
+  "buildpart-roof-chimney scale-small": {
    "high.min": 1.6,
    "high.max": 2.5,
    "longest.min": 0.05,
    "longest.max": 30,
    "tpu.max": 5000
   },
-  "buildpart-chimney scale-big": {
+  "buildpart-roof-chimney scale-big": {
    "high.min": 1,
    "high.max": 6,
    "longest.min": 0.05,
@@ -40507,7 +40535,7 @@
    "collection": "3dm",
    "name": "lamp-post",
    "hash": "d0a1cd3d98",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.223,
@@ -41251,7 +41279,7 @@
    "collection": "3dm",
    "name": "flashlight",
    "hash": "3fc59757f0",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.081,
@@ -42459,7 +42487,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.82
   },
   {
    "kit": "3dm-industrial",
@@ -42507,7 +42535,7 @@
     "mounted",
     "plastic"
    ],
-   "thickRel": 1.78
+   "thickRel": 1.76
   },
   {
    "kit": "3dm-industrial",
@@ -42788,7 +42816,7 @@
    "collection": "3dm",
    "name": "work-light-tripod",
    "hash": "e47c85517d",
-   "kind": "portable-worklight",
+   "kind": "portable-light-worklight",
    "size": "m",
    "wdh": [
     0.508,
@@ -42832,7 +42860,7 @@
    "collection": "3dm",
    "name": "work-light",
    "hash": "63f7832d34",
-   "kind": "portable-worklight",
+   "kind": "portable-light-worklight",
    "size": "m",
    "wdh": [
     0.41,
@@ -43333,7 +43361,7 @@
    "collection": "3dm",
    "name": "gallows",
    "hash": "d6eb66768d",
-   "kind": "infra-execution",
+   "kind": "infra-contraption-execution",
    "size": "xl",
    "wdh": [
     2.348,
@@ -43466,7 +43494,7 @@
    "collection": "3dm",
    "name": "guillotine",
    "hash": "b1ef450ee0",
-   "kind": "infra-execution",
+   "kind": "infra-contraption-execution",
    "size": "l",
    "wdh": [
     0.432,
@@ -43915,7 +43943,7 @@
    "collection": "3dm",
    "name": "control-panel",
    "hash": "7b022ed3cd",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.307,
@@ -45512,7 +45540,7 @@
    "collection": "aq",
    "name": "lamp-post",
    "hash": "19207b11d6",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.344,
@@ -45699,7 +45727,7 @@
    "collection": "aq",
    "name": "lantern-staff",
    "hash": "21b4d7e64d",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.151,
@@ -50062,7 +50090,7 @@
    "collection": "avra",
    "name": "cheese-wheel",
    "hash": "0797e17e6b",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.196,
@@ -50150,7 +50178,7 @@
    "collection": "avra",
    "name": "fish",
    "hash": "a737eb4422",
-   "kind": "food-seafood-fish",
+   "kind": "food-animal-seafood-fish",
    "size": "m",
    "wdh": [
     0.462,
@@ -59017,7 +59045,7 @@
    "kit": "dungeon",
    "name": "trap-001",
    "hash": "4b2c816e9a",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "l",
    "wdh": [
     0.863,
@@ -59060,7 +59088,7 @@
    "kit": "dungeon",
    "name": "trap-002",
    "hash": "13ae0cc788",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "l",
    "wdh": [
     0.892,
@@ -60064,7 +60092,7 @@
    "kit": "dungeon-2",
    "name": "crusher",
    "hash": "ba5161de4c",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "m",
    "wdh": [
     0.658,
@@ -60369,7 +60397,7 @@
    "kit": "dungeon-2",
    "name": "floor-spikes",
    "hash": "0937c79d8a",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "l",
    "wdh": [
     1,
@@ -60620,7 +60648,7 @@
    "kit": "dungeon-2",
    "name": "torch",
    "hash": "9d5f960a82",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.097,
@@ -66465,7 +66493,7 @@
    "collection": "emace",
    "name": "shutter",
    "hash": "3a9f14e441",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.72,
@@ -66510,7 +66538,7 @@
    "collection": "emace",
    "name": "shutters-wide",
    "hash": "49731c9a27",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "l",
    "wdh": [
     1.101,
@@ -66555,7 +66583,7 @@
    "collection": "emace",
    "name": "shutters",
    "hash": "ee21c49dec",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.507,
@@ -68491,7 +68519,7 @@
    "kit": "food-pack",
    "name": "cheese-wedge-holes",
    "hash": "d126a7fb5a",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.113,
@@ -68530,7 +68558,7 @@
    "kit": "food-pack",
    "name": "cheese-wedge",
    "hash": "b9f5ece02d",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.113,
@@ -68569,7 +68597,7 @@
    "kit": "food-pack",
    "name": "cheese-wheel-cut-holes",
    "hash": "a6ef646833",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.206,
@@ -68608,7 +68636,7 @@
    "kit": "food-pack",
    "name": "cheese-wheel-cut",
    "hash": "d05b2a09f4",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.206,
@@ -68647,7 +68675,7 @@
    "kit": "food-pack",
    "name": "cheese-wheel",
    "hash": "2ee8b9598a",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.206,
@@ -68726,7 +68754,7 @@
    "kit": "food-pack",
    "name": "ham",
    "hash": "8d9a510e9d",
-   "kind": "food-meat-ham",
+   "kind": "food-animal-meat-ham",
    "size": "s",
    "wdh": [
     0.299,
@@ -68766,7 +68794,7 @@
    "kit": "food-pack",
    "name": "meat-cut",
    "hash": "1ad9642945",
-   "kind": "food-meat-steak",
+   "kind": "food-animal-meat-steak",
    "size": "s",
    "wdh": [
     0.225,
@@ -69101,7 +69129,7 @@
    "kit": "food-pack",
    "name": "sausage",
    "hash": "71e10a4ca1",
-   "kind": "food-meat-sausage",
+   "kind": "food-animal-meat-sausage",
    "size": "s",
    "wdh": [
     0.225,
@@ -70352,7 +70380,7 @@
    "kit": "food-pack-2",
    "name": "burger-patty",
    "hash": "41464ffe32",
-   "kind": "food-meat-patty",
+   "kind": "food-animal-meat-patty",
    "size": "xs",
    "wdh": [
     0.15,
@@ -70815,7 +70843,7 @@
    "kit": "food-pack-2",
    "name": "camembert-slice",
    "hash": "3e06b220ea",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.075,
@@ -70856,7 +70884,7 @@
    "kit": "food-pack-2",
    "name": "camembert-sliced",
    "hash": "765645f4c3",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.278,
@@ -70939,7 +70967,7 @@
    "kit": "food-pack-2",
    "name": "cheese-block-slice",
    "hash": "e6633a0fae",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.09,
@@ -70978,7 +71006,7 @@
    "kit": "food-pack-2",
    "name": "cheese-block-sliced",
    "hash": "3e1e930313",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.09,
@@ -71017,7 +71045,7 @@
    "kit": "food-pack-2",
    "name": "cheese-block",
    "hash": "08b9890b19",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.09,
@@ -71139,7 +71167,7 @@
    "kit": "food-pack-2",
    "name": "chicken-leg",
    "hash": "ec9919c2fe",
-   "kind": "food-meat-ham",
+   "kind": "food-animal-meat-ham",
    "size": "s",
    "wdh": [
     0.202,
@@ -71179,7 +71207,7 @@
    "kit": "food-pack-2",
    "name": "chicken",
    "hash": "e5c27ee836",
-   "kind": "food-meat-roast",
+   "kind": "food-animal-meat-roast",
    "size": "s",
    "wdh": [
     0.338,
@@ -72409,7 +72437,7 @@
    "kit": "food-pack-2",
    "name": "edam-slice",
    "hash": "36fb552f85",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.119,
@@ -72450,7 +72478,7 @@
    "kit": "food-pack-2",
    "name": "edam-sliced",
    "hash": "a0c23355cf",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.238,
@@ -72491,7 +72519,7 @@
    "kit": "food-pack-2",
    "name": "egg-brown-shell-a",
    "hash": "1087d6dbb4",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.061,
@@ -72538,7 +72566,7 @@
    "kit": "food-pack-2",
    "name": "egg-brown-shell-b",
    "hash": "a741b76f7e",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.061,
@@ -72578,7 +72606,7 @@
    "kit": "food-pack-2",
    "name": "egg-brown",
    "hash": "cf8b371d5c",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.061,
@@ -72618,7 +72646,7 @@
    "kit": "food-pack-2",
    "name": "egg-fried",
    "hash": "dc677b37f0",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.1,
@@ -72665,7 +72693,7 @@
    "kit": "food-pack-2",
    "name": "egg-shell-a",
    "hash": "019f118baf",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.065,
@@ -72712,7 +72740,7 @@
    "kit": "food-pack-2",
    "name": "egg-shell-b",
    "hash": "9f62e8d93a",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.061,
@@ -72752,7 +72780,7 @@
    "kit": "food-pack-2",
    "name": "egg",
    "hash": "8cf2fda465",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.061,
@@ -73324,7 +73352,7 @@
    "kit": "food-pack-2",
    "name": "meat-chunk",
    "hash": "bd92c9abbd",
-   "kind": "food-meat-roast",
+   "kind": "food-animal-meat-roast",
    "size": "s",
    "wdh": [
     0.288,
@@ -73445,7 +73473,7 @@
    "kit": "food-pack-2",
    "name": "milk-carton-chocolate",
    "hash": "7a642f36e0",
-   "kind": "food-dairy-milk",
+   "kind": "food-animal-dairy-milk",
    "size": "s",
    "wdh": [
     0.099,
@@ -73489,7 +73517,7 @@
    "kit": "food-pack-2",
    "name": "milk-carton",
    "hash": "f4519cd2e9",
-   "kind": "food-dairy-milk",
+   "kind": "food-animal-dairy-milk",
    "size": "s",
    "wdh": [
     0.099,
@@ -73619,7 +73647,7 @@
    "kit": "food-pack-2",
    "name": "mozzarella-sliced",
    "hash": "46fe18be34",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.175,
@@ -73659,7 +73687,7 @@
    "kit": "food-pack-2",
    "name": "mozzarella",
    "hash": "1176ddb08b",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.121,
@@ -74109,7 +74137,7 @@
    "kit": "food-pack-2",
    "name": "parmesan-slice",
    "hash": "17bf7e98f4",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.121,
@@ -74148,7 +74176,7 @@
    "kit": "food-pack-2",
    "name": "parmesan-sliced",
    "hash": "8019537dea",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "m",
    "wdh": [
     0.467,
@@ -74187,7 +74215,7 @@
    "kit": "food-pack-2",
    "name": "parmesan",
    "hash": "12ef60eeb4",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "m",
    "wdh": [
     0.469,
@@ -74871,7 +74899,7 @@
    "kit": "food-pack-2",
    "name": "porterhouse",
    "hash": "1c4abc88e4",
-   "kind": "food-meat-steak",
+   "kind": "food-animal-meat-steak",
    "size": "s",
    "wdh": [
     0.231,
@@ -75159,7 +75187,7 @@
    "kit": "food-pack-2",
    "name": "rib-roast",
    "hash": "9bf4880cfb",
-   "kind": "food-meat-roast",
+   "kind": "food-animal-meat-roast",
    "size": "s",
    "wdh": [
     0.288,
@@ -75198,7 +75226,7 @@
    "kit": "food-pack-2",
    "name": "rib",
    "hash": "bea5bfc5af",
-   "kind": "food-meat-steak",
+   "kind": "food-animal-meat-steak",
    "size": "s",
    "wdh": [
     0.268,
@@ -75239,7 +75267,7 @@
    "kit": "food-pack-2",
    "name": "salmon",
    "hash": "e0b51f6ee7",
-   "kind": "food-seafood-fish-fillet",
+   "kind": "food-animal-seafood-fish-fillet",
    "size": "s",
    "wdh": [
     0.2,
@@ -75410,7 +75438,7 @@
    "kit": "food-pack-2",
    "name": "sausage",
    "hash": "6896825109",
-   "kind": "food-meat-sausage",
+   "kind": "food-animal-meat-sausage",
    "size": "s",
    "wdh": [
     0.234,
@@ -75570,7 +75598,7 @@
    "kit": "food-pack-2",
    "name": "t-bone",
    "hash": "4a07ef8aa5",
-   "kind": "food-meat-steak",
+   "kind": "food-animal-meat-steak",
    "size": "s",
    "wdh": [
     0.234,
@@ -75894,7 +75922,7 @@
    "kit": "food-pack-2",
    "name": "yogurt-azure",
    "hash": "da0eef07c3",
-   "kind": "food-dairy-yogurt",
+   "kind": "food-animal-dairy-yogurt",
    "size": "xs",
    "wdh": [
     0.115,
@@ -75937,7 +75965,7 @@
    "kit": "food-pack-2",
    "name": "yogurt-green",
    "hash": "4ab6442f2c",
-   "kind": "food-dairy-yogurt",
+   "kind": "food-animal-dairy-yogurt",
    "size": "xs",
    "wdh": [
     0.115,
@@ -75980,7 +76008,7 @@
    "kit": "food-pack-2",
    "name": "yogurt-red",
    "hash": "4d8a91d68c",
-   "kind": "food-dairy-yogurt",
+   "kind": "food-animal-dairy-yogurt",
    "size": "xs",
    "wdh": [
     0.115,
@@ -76816,7 +76844,7 @@
    "collection": "fs-buildings",
    "name": "chimney",
    "hash": "7353c03f07",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "m",
    "wdh": [
     0.5,
@@ -77187,7 +77215,7 @@
    "collection": "fs-buildings",
    "name": "doorway-exterior",
    "hash": "13f1bff5d2",
-   "kind": "buildpart-doorway",
+   "kind": "buildpart-wall-doorway",
    "size": "l",
    "wdh": [
     0.5,
@@ -77229,7 +77257,7 @@
    "collection": "fs-buildings",
    "name": "doorway",
    "hash": "5034d634e7",
-   "kind": "buildpart-doorway",
+   "kind": "buildpart-wall-doorway",
    "size": "l",
    "wdh": [
     0.5,
@@ -77455,7 +77483,7 @@
    "collection": "fs-buildings",
    "name": "fireplace-chimney",
    "hash": "377e5d5ea5",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "m",
    "wdh": [
     0.405,
@@ -78540,7 +78568,7 @@
    "collection": "fs-buildings",
    "name": "shutter-louvered",
    "hash": "6d9905f523",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.25,
@@ -78582,7 +78610,7 @@
    "collection": "fs-buildings",
    "name": "shutter",
    "hash": "def2849262",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.25,
@@ -81027,7 +81055,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-closed-conduit-control-connector",
    "hash": "17849779fb",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "s",
    "wdh": [
     0.27,
@@ -81068,7 +81096,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-closed-conduit-straight",
    "hash": "d40f7889c5",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.495,
@@ -81110,7 +81138,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-closed-conduit-terminator",
    "hash": "e327205993",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "xs",
    "wdh": [
     0.09,
@@ -81195,7 +81223,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-control-pressure-plate",
    "hash": "e7c5552749",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "s",
    "wdh": [
     0.225,
@@ -81236,7 +81264,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-control-rising-switch",
    "hash": "05d0fd1ab6",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.225,
@@ -81283,7 +81311,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-control-housing-corner",
    "hash": "7e0b3ad2a4",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -81330,7 +81358,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-control-housing-cross",
    "hash": "4fa3f0b6c8",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -81377,7 +81405,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-control-housing-end",
    "hash": "6071ec70d1",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -81424,7 +81452,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-control-housing-straight",
    "hash": "083f7cdf1b",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -81471,7 +81499,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-control-housing-t-joint",
    "hash": "b8a2cd8824",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -81518,7 +81546,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-control-housing-unconnected",
    "hash": "c7a34e0668",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -81559,7 +81587,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-rotating-housing-corner",
    "hash": "f00e711a39",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -81606,7 +81634,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-rotating-housing-cross",
    "hash": "87adedbb82",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -81654,7 +81682,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-rotating-housing-end",
    "hash": "1fd86dba1f",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -81701,7 +81729,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-rotating-housing-straight",
    "hash": "c0e9efad55",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -81749,7 +81777,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-rotating-housing-t-joint",
    "hash": "fd5f3cf5e4",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -81797,7 +81825,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-rotating-platform-corner",
    "hash": "88662d02a9",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.405,
@@ -81844,7 +81872,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-rotating-platform-end",
    "hash": "18140a8623",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.405,
@@ -81891,7 +81919,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-rotating-platform-straight",
    "hash": "316376800a",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.405,
@@ -81938,7 +81966,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-rotating-platform-t-joint",
    "hash": "b6ed11aabf",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.405,
@@ -81985,7 +82013,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-standard-corner",
    "hash": "21ff3efddc",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82032,7 +82060,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-standard-cross",
    "hash": "4a2f488bbc",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82080,7 +82108,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-standard-end",
    "hash": "4baa3b432c",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82127,7 +82155,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-standard-straight",
    "hash": "b429213ecc",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82175,7 +82203,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-conduit-standard-t-joint",
    "hash": "1088b75aaa",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82222,7 +82250,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-wall-conduit-connector-base",
    "hash": "598074fece",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82263,7 +82291,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-floor-wall-conduit-connector",
    "hash": "4f3672e50b",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "xs",
    "wdh": [
     0.169,
@@ -82311,7 +82339,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-sliding-base",
    "hash": "d14b2dfc32",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "s",
    "wdh": [
     0.315,
@@ -82351,7 +82379,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-sliding-emitter",
    "hash": "7592a960e2",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "s",
    "wdh": [
     0.315,
@@ -82395,7 +82423,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-sliding-key",
    "hash": "30907734c2",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.225,
@@ -82442,7 +82470,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-sliding-mirror",
    "hash": "34464ff33d",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "s",
    "wdh": [
     0.27,
@@ -82486,7 +82514,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-sliding-pillar-platform-top",
    "hash": "2bcdc3e497",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "s",
    "wdh": [
     0.18,
@@ -82527,7 +82555,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-sliding-pillar",
    "hash": "57450a55b6",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.18,
@@ -82568,7 +82596,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-sliding-platform-1x1",
    "hash": "f60d7ae491",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82612,7 +82640,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-sliding-platform-1x2",
    "hash": "572dace5de",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "l",
    "wdh": [
     0.9,
@@ -82656,7 +82684,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-sliding-platform-1x3",
    "hash": "1754e65841",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "l",
    "wdh": [
     1.35,
@@ -82747,7 +82775,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-button-corner",
    "hash": "b78fd00bde",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82791,7 +82819,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-button-cross",
    "hash": "64cbcaa15a",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82835,7 +82863,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-button-end",
    "hash": "c473d089fe",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82879,7 +82907,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-button-straight",
    "hash": "0fa32c6245",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82923,7 +82951,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-button-t-joint",
    "hash": "5694b274eb",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -82967,7 +82995,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-rotating-housing-corner",
    "hash": "035edde308",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83011,7 +83039,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-rotating-housing-cross",
    "hash": "a081effb62",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83055,7 +83083,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-rotating-housing-end",
    "hash": "25a40ded9b",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83099,7 +83127,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-rotating-housing-straight",
    "hash": "0ac843e1ea",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83143,7 +83171,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-rotating-housing-t-joint",
    "hash": "725d3251b4",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83187,7 +83215,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-rotating-housing-unconnected",
    "hash": "d895c9b7e8",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83228,7 +83256,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-rotating-platform-corner",
    "hash": "6e20a4c607",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.405,
@@ -83272,7 +83300,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-rotating-platform-end",
    "hash": "9c38785dc9",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.405,
@@ -83316,7 +83344,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-rotating-platform-straight",
    "hash": "bc2c4b9c3d",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.405,
@@ -83360,7 +83388,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-rotating-platform-t-joint",
    "hash": "b0ff30860d",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.405,
@@ -83404,7 +83432,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-rotating-platform-unconnected",
    "hash": "82dd21cc62",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.405,
@@ -83448,7 +83476,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-standard-corner",
    "hash": "e227077b52",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83492,7 +83520,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-standard-cross",
    "hash": "8ac12d1fbc",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83536,7 +83564,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-standard-end",
    "hash": "2b7751d136",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83580,7 +83608,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-standard-straight",
    "hash": "2d275acd5f",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83624,7 +83652,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-track-standard-t-joint",
    "hash": "754d5f18b3",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83668,7 +83696,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-emitter-corner",
    "hash": "608224f97d",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83715,7 +83743,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-emitter-cross",
    "hash": "3f3f56fad3",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83762,7 +83790,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-emitter-end",
    "hash": "5c31d70d6d",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83809,7 +83837,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-emitter-straight",
    "hash": "cda7393b02",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83856,7 +83884,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-emitter-t-joint",
    "hash": "9064684043",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83903,7 +83931,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-emitter-unconnected",
    "hash": "c9d29abf1f",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83950,7 +83978,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-indicator-a",
    "hash": "686d92c300",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -83997,7 +84025,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-keyhole-corner",
    "hash": "da9fcc8bbc",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84044,7 +84072,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-keyhole-cross",
    "hash": "02b1ff68d5",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84091,7 +84119,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-keyhole-end",
    "hash": "c17a2aebeb",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84138,7 +84166,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-keyhole-straight",
    "hash": "42b2bfa0f7",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84185,7 +84213,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-keyhole-t-joint",
    "hash": "60d84e4799",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84232,7 +84260,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-keyhole-unconnected",
    "hash": "f6711c2a91",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84279,7 +84307,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-passthrough-base",
    "hash": "85df666792",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84321,7 +84349,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-passthrough",
    "hash": "a294ead01a",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84362,7 +84390,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-path-corner",
    "hash": "dab5b57951",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84409,7 +84437,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-path-cross",
    "hash": "b29345ff18",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84457,7 +84485,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-path-curved-small-inner",
    "hash": "5af7860b03",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.495,
@@ -84505,7 +84533,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-path-curved-small-outer",
    "hash": "2ae32dc10d",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.495,
@@ -84553,7 +84581,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-path-end",
    "hash": "0725cb42be",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84600,7 +84628,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-path-straight",
    "hash": "0e0a6fc22b",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84648,7 +84676,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-conduit-path-t-joint",
    "hash": "7cc77e46b9",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.45,
@@ -84695,7 +84723,7 @@
    "collection": "fs-buildings",
    "name": "puzzle-wall-pillar-conduit-passthrough",
    "hash": "7c7de7a6ec",
-   "kind": "infra-puzzle",
+   "kind": "infra-contraption-puzzle",
    "size": "m",
    "wdh": [
     0.112,
@@ -88711,7 +88739,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-camp-campfire",
    "hash": "a77f9561a4",
-   "kind": "portable-fire-campfire",
+   "kind": "portable-light-fire-campfire",
    "size": "m",
    "wdh": [
     0.746,
@@ -92293,7 +92321,7 @@
    "collection": "fs-modular",
    "name": "chimney-pipe-anim",
    "hash": "3cd9c0ef03",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "l",
    "wdh": [
     0.395,
@@ -92343,7 +92371,7 @@
    "collection": "fs-modular",
    "name": "chimney-pipe",
    "hash": "4d60374b8e",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "m",
    "wdh": [
     0.395,
@@ -92388,7 +92416,7 @@
    "collection": "fs-modular",
    "name": "chimney-stone",
    "hash": "cf8bd26300",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "l",
    "wdh": [
     0.25,
@@ -93078,7 +93106,7 @@
    "collection": "fs-modular",
    "name": "lamp-street",
    "hash": "b91b68c59b",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.185,
@@ -101290,7 +101318,7 @@
    "kit": "household",
    "name": "stapler",
    "hash": "19c8b247cb",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "xs",
    "wdh": [
     0.039,
@@ -104503,7 +104531,7 @@
    "collection": "ipoly",
    "name": "gallows-platform",
    "hash": "a9cd593822",
-   "kind": "infra-execution",
+   "kind": "infra-contraption-execution",
    "size": "xl",
    "wdh": [
     1.768,
@@ -104547,7 +104575,7 @@
    "collection": "ipoly",
    "name": "gibbet",
    "hash": "d2d8b09345",
-   "kind": "infra-execution",
+   "kind": "infra-contraption-execution",
    "size": "l",
    "wdh": [
     0.52,
@@ -104592,7 +104620,7 @@
    "collection": "ipoly",
    "name": "guillotine",
    "hash": "4a03f1a9bd",
-   "kind": "infra-execution",
+   "kind": "infra-contraption-execution",
    "size": "l",
    "wdh": [
     0.324,
@@ -104637,7 +104665,7 @@
    "collection": "ipoly",
    "name": "pillory-post",
    "hash": "473e42b942",
-   "kind": "infra-execution",
+   "kind": "infra-contraption-execution",
    "size": "m",
    "wdh": [
     0.483,
@@ -104683,7 +104711,7 @@
    "collection": "ipoly",
    "name": "pillory",
    "hash": "309869b04d",
-   "kind": "infra-execution",
+   "kind": "infra-contraption-execution",
    "size": "m",
    "wdh": [
     0.561,
@@ -105999,7 +106027,7 @@
    "collection": "isa-tt",
    "name": "egg-camel",
    "hash": "e1737a8cd2",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.071,
@@ -106041,7 +106069,7 @@
    "collection": "isa-tt",
    "name": "egg-ivory",
    "hash": "882dad692d",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.071,
@@ -106340,7 +106368,7 @@
    "collection": "isa-tt",
    "name": "milk-carton",
    "hash": "605616bd36",
-   "kind": "food-dairy-milk",
+   "kind": "food-animal-dairy-milk",
    "size": "xs",
    "wdh": [
     0.12,
@@ -108504,7 +108532,7 @@
    "collection": "isa-tt",
    "name": "window-large",
    "hash": "b17f09329f",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "l",
    "wdh": [
     0.426,
@@ -108550,7 +108578,7 @@
    "collection": "isa-tt",
    "name": "window-small",
    "hash": "837865b215",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.426,
@@ -115201,7 +115229,7 @@
    "collection": "isa-tt",
    "name": "window-large",
    "hash": "3a4b95a51c",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.426,
@@ -115247,7 +115275,7 @@
    "collection": "isa-tt",
    "name": "window-small",
    "hash": "d08f077fbd",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.426,
@@ -115963,7 +115991,7 @@
    "collection": "isa-tt",
    "name": "street-lantern",
    "hash": "2b0d8004d8",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.25,
@@ -116412,7 +116440,7 @@
    "collection": "isa-tt",
    "name": "cheese-wedge",
    "hash": "3b79f1b802",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.071,
@@ -116452,7 +116480,7 @@
    "collection": "isa-tt",
    "name": "cheese-wheel",
    "hash": "7f457079ca",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.193,
@@ -130194,7 +130222,7 @@
    "kit": "kay-city",
    "name": "street-light",
    "hash": "1e885d0016",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.455,
@@ -137242,7 +137270,7 @@
    "kit": "kay-dun-1",
    "name": "torch-wall",
    "hash": "225d519ba4",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.164,
@@ -137293,7 +137321,7 @@
    "kit": "kay-dun-1",
    "name": "torch",
    "hash": "d1be7451d3",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.167,
@@ -139884,7 +139912,7 @@
    "collection": "kay-interior",
    "name": "floor-tile-big-spikes",
    "hash": "efce28a8bc",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "l",
    "wdh": [
     1,
@@ -142562,7 +142590,7 @@
    "collection": "kay-interior",
    "name": "torch-lit",
    "hash": "d0996f83d6",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.165,
@@ -142610,7 +142638,7 @@
    "collection": "kay-interior",
    "name": "torch-mounted",
    "hash": "d72e8d74c6",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.165,
@@ -142659,7 +142687,7 @@
    "collection": "kay-interior",
    "name": "torch",
    "hash": "d3cad78ce5",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.165,
@@ -146383,7 +146411,7 @@
    "collection": "kay-interior",
    "name": "food-ingredient-cheese-chopped",
    "hash": "d6b76acf90",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.306,
@@ -146424,7 +146452,7 @@
    "collection": "kay-interior",
    "name": "food-ingredient-cheese",
    "hash": "9a322f2200",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.293,
@@ -146465,7 +146493,7 @@
    "collection": "kay-interior",
    "name": "food-ingredient-ham",
    "hash": "d4d843847b",
-   "kind": "food-meat-ham",
+   "kind": "food-animal-meat-ham",
    "size": "s",
    "wdh": [
     0.25,
@@ -146713,7 +146741,7 @@
    "collection": "kay-interior",
    "name": "food-ingredient-patty",
    "hash": "b296377493",
-   "kind": "food-meat-patty",
+   "kind": "food-animal-meat-patty",
    "size": "xs",
    "wdh": [
     0.199,
@@ -146835,7 +146863,7 @@
    "collection": "kay-interior",
    "name": "food-ingredient-steak",
    "hash": "7f0d899753",
-   "kind": "food-meat-steak",
+   "kind": "food-animal-meat-steak",
    "size": "s",
    "wdh": [
     0.316,
@@ -157231,7 +157259,7 @@
    "kit": "kay-hallow",
    "name": "post-lantern",
    "hash": "e6e9ff1a56",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.192,
@@ -164535,7 +164563,7 @@
    "kit": "kay-holiday",
    "name": "street-lantern",
    "hash": "b6a65edac8",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.297,
@@ -166026,7 +166054,7 @@
    "collection": "kay-play",
    "name": "swiper-double",
    "hash": "9042d23e94",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "xl",
    "wdh": [
     0.242,
@@ -166077,7 +166105,7 @@
    "collection": "kay-play",
    "name": "swiper-long",
    "hash": "656be37100",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "xl",
    "wdh": [
     0.242,
@@ -166128,7 +166156,7 @@
    "collection": "kay-play",
    "name": "swiper",
    "hash": "72ad7ba8dd",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "l",
    "wdh": [
     0.238,
@@ -166376,7 +166404,7 @@
    "kit": "kay-mixed",
    "name": "beartrap-a",
    "hash": "74c03d8e11",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "m",
    "wdh": [
     0.475,
@@ -180079,7 +180107,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.19
   },
   {
    "kit": "kay-space",
@@ -180336,7 +180364,7 @@
    "kit": "kay-space",
    "name": "lights",
    "hash": "1efff2f52a",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.92,
@@ -182744,7 +182772,7 @@
    "collection": "kay-undead",
    "name": "lamp-post",
    "hash": "1b61445d10",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.235,
@@ -183566,7 +183594,7 @@
    "collection": "kay-rpg",
    "name": "drafting-compass",
    "hash": "c8450ab360",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "s",
    "wdh": [
     0.139,
@@ -184340,7 +184368,7 @@
    "collection": "kay-rpg",
    "name": "pencil-a-long",
    "hash": "001a29166f",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.026,
@@ -184388,7 +184416,7 @@
    "collection": "kay-rpg",
    "name": "pencil-a-short",
    "hash": "7fa80d7368",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.026,
@@ -184436,7 +184464,7 @@
    "collection": "kay-rpg",
    "name": "pencil-b-long",
    "hash": "2defc8a8c8",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.034,
@@ -184489,7 +184517,7 @@
    "collection": "kay-rpg",
    "name": "pencil-b-short",
    "hash": "edc284973e",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.034,
@@ -185114,7 +185142,7 @@
    "collection": "kay-rpg",
    "name": "torch-burnt",
    "hash": "162272c89c",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.064,
@@ -185161,7 +185189,7 @@
    "collection": "kay-rpg",
    "name": "torch",
    "hash": "a1ba3d96fe",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.064,
@@ -200831,7 +200859,7 @@
    "kit": "ken-factory",
    "name": "screen-flat",
    "hash": "00a546f9fd",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -200975,7 +201003,7 @@
    "kit": "ken-factory",
    "name": "screen-panel-flat",
    "hash": "84808f9c7c",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -201023,7 +201051,7 @@
    "kit": "ken-factory",
    "name": "screen-panel-small",
    "hash": "772a458ccf",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.348,
@@ -201070,7 +201098,7 @@
    "kit": "ken-factory",
    "name": "screen-panel-wide",
    "hash": "42d0191f0c",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -201118,7 +201146,7 @@
    "kit": "ken-factory",
    "name": "screen-small",
    "hash": "1a2058e661",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.348,
@@ -201165,7 +201193,7 @@
    "kit": "ken-factory",
    "name": "screen-wide",
    "hash": "96cae267e2",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.696,
@@ -201590,7 +201618,7 @@
    "kit": "ken-factory",
    "name": "warning-orange",
    "hash": "bf3dc22507",
-   "kind": "infra-light",
+   "kind": "infra-publicutility-light",
    "size": "m",
    "wdh": [
     0.224,
@@ -201634,7 +201662,7 @@
    "kit": "ken-factory",
    "name": "warning-traffic",
    "hash": "6a12be7a1b",
-   "kind": "infra-light",
+   "kind": "infra-publicutility-light",
    "size": "l",
    "wdh": [
     0.224,
@@ -202689,7 +202717,7 @@
    "kit": "ken-food",
    "name": "carton-small",
    "hash": "3217cb305a",
-   "kind": "food-dairy-milk",
+   "kind": "food-animal-dairy-milk",
    "size": "xs",
    "wdh": [
     0.109,
@@ -202733,7 +202761,7 @@
    "kit": "ken-food",
    "name": "carton",
    "hash": "7e856853fa",
-   "kind": "food-dairy-milk",
+   "kind": "food-animal-dairy-milk",
    "size": "s",
    "wdh": [
     0.109,
@@ -202818,7 +202846,7 @@
    "kit": "ken-food",
    "name": "cheese-cut",
    "hash": "aa1118bf30",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.172,
@@ -203324,7 +203352,7 @@
    "kit": "ken-food",
    "name": "corn-dog",
    "hash": "1daee7a4ae",
-   "kind": "food-meat-sausage",
+   "kind": "food-animal-meat-sausage",
    "size": "s",
    "wdh": [
     0.271,
@@ -203693,7 +203721,7 @@
    "kit": "ken-food",
    "name": "egg",
    "hash": "ab554596e1",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.06,
@@ -204104,7 +204132,7 @@
    "kit": "ken-food",
    "name": "ham",
    "hash": "526b593e80",
-   "kind": "food-meat-ham",
+   "kind": "food-animal-meat-ham",
    "size": "s",
    "wdh": [
     0.284,
@@ -204238,7 +204266,7 @@
    "kit": "ken-food",
    "name": "hot-dog",
    "hash": "30851d0c4e",
-   "kind": "food-meat-sausage",
+   "kind": "food-animal-meat-sausage",
    "size": "s",
    "wdh": [
     0.263,
@@ -204759,7 +204787,7 @@
    "kit": "ken-food",
    "name": "meat-raw",
    "hash": "c53367c1a5",
-   "kind": "food-meat-steak",
+   "kind": "food-animal-meat-steak",
    "size": "s",
    "wdh": [
     0.258,
@@ -206163,7 +206191,7 @@
    "kit": "ken-food",
    "name": "skewer-vegetables",
    "hash": "33fa5d026e",
-   "kind": "food-meat",
+   "kind": "food-animal-meat",
    "size": "s",
    "wdh": [
     0.268,
@@ -206882,7 +206910,7 @@
    "kit": "ken-food",
    "name": "turkey",
    "hash": "0d4f05ec64",
-   "kind": "food-meat-roast",
+   "kind": "food-animal-meat-roast",
    "size": "m",
    "wdh": [
     0.419,
@@ -209559,7 +209587,7 @@
    "kit": "ken-furniture",
    "name": "doorway",
    "hash": "6add8be6b3",
-   "kind": "buildpart-doorway",
+   "kind": "buildpart-wall-doorway",
    "size": "l",
    "wdh": [
     0.5,
@@ -215773,7 +215801,7 @@
    "collection": "ken-village",
    "name": "lightpost-double",
    "hash": "04018a1418",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.188,
@@ -215825,7 +215853,7 @@
    "collection": "ken-village",
    "name": "lightpost-single",
    "hash": "0636fc39fe",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.188,
@@ -217976,7 +218004,7 @@
    "kit": "ken-holiday",
    "name": "lantern",
    "hash": "96d7cf665c",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.276,
@@ -220227,7 +220255,7 @@
    "collection": "ken-city",
    "name": "smokestack-basic",
    "hash": "28db07a603",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "xl",
    "wdh": [
     0.44,
@@ -220274,7 +220302,7 @@
    "collection": "ken-city",
    "name": "smokestack-large",
    "hash": "2a2850794d",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "xl",
    "wdh": [
     2.376,
@@ -220319,7 +220347,7 @@
    "collection": "ken-city",
    "name": "smokestack-medium",
    "hash": "bd323990e8",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "xl",
    "wdh": [
     0.99,
@@ -220366,7 +220394,7 @@
    "collection": "ken-city",
    "name": "smokestack-small",
    "hash": "8ed1579f01",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "xl",
    "wdh": [
     0.66,
@@ -223240,7 +223268,7 @@
    "collection": "ken-city",
    "name": "window-brown-detailed",
    "hash": "a7c04f3372",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.406,
@@ -223286,7 +223314,7 @@
    "collection": "ken-city",
    "name": "window-brown-large",
    "hash": "d268075758",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.488,
@@ -223332,7 +223360,7 @@
    "collection": "ken-city",
    "name": "window-brown-narrow",
    "hash": "d27bca233b",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.244,
@@ -223377,7 +223405,7 @@
    "collection": "ken-city",
    "name": "window-brown-round-low",
    "hash": "3450112ec6",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.406,
@@ -223422,7 +223450,7 @@
    "collection": "ken-city",
    "name": "window-brown-round-narrow",
    "hash": "f452b75b5c",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.244,
@@ -223467,7 +223495,7 @@
    "collection": "ken-city",
    "name": "window-brown-round-wide",
    "hash": "61a940987d",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.406,
@@ -223512,7 +223540,7 @@
    "collection": "ken-city",
    "name": "window-brown-tall",
    "hash": "9cff59d968",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.406,
@@ -223558,7 +223586,7 @@
    "collection": "ken-city",
    "name": "window-brown-wide",
    "hash": "2d742fcb62",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "l",
    "wdh": [
     0.975,
@@ -223604,7 +223632,7 @@
    "collection": "ken-city",
    "name": "window-brown",
    "hash": "94792444e6",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.406,
@@ -235754,7 +235782,7 @@
    "kit": "ken-racing",
    "name": "light-post-exclusive",
    "hash": "b0d18599e3",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.295,
@@ -235799,7 +235827,7 @@
    "kit": "ken-racing",
    "name": "light-post-large",
    "hash": "7c012101ff",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.561,
@@ -235844,7 +235872,7 @@
    "kit": "ken-racing",
    "name": "light-post-modern",
    "hash": "e3f8927a38",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.072,
@@ -237932,7 +237960,7 @@
    "collection": "ken-city",
    "name": "light-curved-cross",
    "hash": "48ff14f836",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.88,
@@ -237977,7 +238005,7 @@
    "collection": "ken-city",
    "name": "light-curved-double",
    "hash": "54eb0883f5",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.88,
@@ -238023,7 +238051,7 @@
    "collection": "ken-city",
    "name": "light-curved",
    "hash": "14ed287b4a",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.495,
@@ -238069,7 +238097,7 @@
    "collection": "ken-city",
    "name": "light-square-cross",
    "hash": "53a2e2cc7e",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.935,
@@ -238114,7 +238142,7 @@
    "collection": "ken-city",
    "name": "light-square-double",
    "hash": "daac2ea401",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.935,
@@ -238160,7 +238188,7 @@
    "collection": "ken-city",
    "name": "light-square",
    "hash": "7c92b39149",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.522,
@@ -241892,7 +241920,7 @@
    "kit": "ken-space",
    "name": "chimney-detailed",
    "hash": "637dd8cfc3",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "xl",
    "wdh": [
     0.401,
@@ -241941,7 +241969,7 @@
    "kit": "ken-space",
    "name": "chimney",
    "hash": "542be7339a",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "xl",
    "wdh": [
     0.401,
@@ -243261,7 +243289,7 @@
    "kit": "ken-space",
    "name": "desk-computer-corner",
    "hash": "d05c8e3efa",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "l",
    "wdh": [
     1.053,
@@ -243308,7 +243336,7 @@
    "kit": "ken-space",
    "name": "desk-computer-screen",
    "hash": "413ad8f0c7",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "l",
    "wdh": [
     0.737,
@@ -243357,7 +243385,7 @@
    "kit": "ken-space",
    "name": "desk-computer",
    "hash": "084b751a69",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.737,
@@ -247132,7 +247160,7 @@
    "kit": "ken-station",
    "name": "computer-screen",
    "hash": "594114e838",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "l",
    "wdh": [
     0.8,
@@ -247184,7 +247212,7 @@
    "kit": "ken-station",
    "name": "computer-system",
    "hash": "095c5a2ba3",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "l",
    "wdh": [
     0.9,
@@ -247236,7 +247264,7 @@
    "kit": "ken-station",
    "name": "computer-wide",
    "hash": "0c68e628b6",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "l",
    "wdh": [
     0.8,
@@ -247288,7 +247316,7 @@
    "kit": "ken-station",
    "name": "computer",
    "hash": "adc80ec03c",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.4,
@@ -248669,7 +248697,7 @@
    "kit": "ken-station",
    "name": "table-display-small",
    "hash": "69a8b39ab5",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.629,
@@ -248723,7 +248751,7 @@
    "kit": "ken-station",
    "name": "table-display",
    "hash": "6ec27bb8cb",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "l",
    "wdh": [
     0.928,
@@ -249581,7 +249609,7 @@
    "kit": "ken-station",
    "name": "wall-window-frame",
    "hash": "1b14cb731f",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.6,
@@ -249627,7 +249655,7 @@
    "kit": "ken-station",
    "name": "wall-window-shutters",
    "hash": "1ba767d0a8",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.6,
@@ -251727,7 +251755,7 @@
    "kit": "ken-survival",
    "name": "campfire-fishing-stand",
    "hash": "4ded3aa7ac",
-   "kind": "portable-fire-campfire",
+   "kind": "portable-light-fire-campfire",
    "size": "m",
    "wdh": [
     0.636,
@@ -251771,7 +251799,7 @@
    "kit": "ken-survival",
    "name": "campfire-stand",
    "hash": "a0afebe193",
-   "kind": "portable-fire-campfire",
+   "kind": "portable-light-fire-campfire",
    "size": "m",
    "wdh": [
     0.66,
@@ -252984,7 +253012,7 @@
    "kit": "ken-survival",
    "name": "structure-metal-doorway",
    "hash": "3f8dce15f9",
-   "kind": "buildpart-doorway",
+   "kind": "buildpart-wall-doorway",
    "size": "l",
    "wdh": [
     1,
@@ -254581,7 +254609,7 @@
    "collection": "ken-village",
    "name": "chimney-base",
    "hash": "8c72631c73",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "l",
    "wdh": [
     0.52,
@@ -254622,7 +254650,7 @@
    "collection": "ken-village",
    "name": "chimney-top-anim",
    "hash": "2829d1e4c9",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "l",
    "wdh": [
     0.259,
@@ -254671,7 +254699,7 @@
    "collection": "ken-village",
    "name": "chimney-top",
    "hash": "1709fc20f7",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "m",
    "wdh": [
     0.252,
@@ -254715,7 +254743,7 @@
    "collection": "ken-village",
    "name": "chimney",
    "hash": "ffb719276d",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "l",
    "wdh": [
     0.34,
@@ -255398,7 +255426,7 @@
    "collection": "ken-village",
    "name": "lantern",
    "hash": "e4e11973dd",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.167,
@@ -270786,7 +270814,7 @@
     "rubber",
     "tba"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.91
   },
   {
    "kit": "lpa-construction",
@@ -270831,7 +270859,7 @@
    "kit": "lpa-construction",
    "name": "clipboard",
    "hash": "e25730dfb6",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "s",
    "wdh": [
     0.166,
@@ -271011,7 +271039,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.43
+   "thickRel": 0.42
   },
   {
    "kit": "lpa-construction",
@@ -273207,7 +273235,7 @@
    "kit": "lpa-construction",
    "name": "work-light-a",
    "hash": "2ce9173539",
-   "kind": "portable-worklight",
+   "kind": "portable-light-worklight",
    "size": "s",
    "wdh": [
     0.336,
@@ -273251,7 +273279,7 @@
    "kit": "lpa-construction",
    "name": "work-light-b",
    "hash": "94ae433ea2",
-   "kind": "portable-worklight",
+   "kind": "portable-light-worklight",
    "size": "m",
    "wdh": [
     0.371,
@@ -274314,7 +274342,7 @@
    "kit": "lpa-desert",
    "name": "shutter-a",
    "hash": "f7434d49ca",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "s",
    "wdh": [
     0.242,
@@ -274359,7 +274387,7 @@
    "kit": "lpa-desert",
    "name": "shutter-b",
    "hash": "ce17b88818",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "s",
    "wdh": [
     0.243,
@@ -279013,7 +279041,7 @@
    "kit": "lpa-tools",
    "name": "torch",
    "hash": "3d4723399e",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.065,
@@ -283914,7 +283942,7 @@
    "kit": "lpa-west",
    "name": "gallows",
    "hash": "df86d0113c",
-   "kind": "infra-execution",
+   "kind": "infra-contraption-execution",
    "size": "l",
    "wdh": [
     1.231,
@@ -286546,7 +286574,7 @@
     "wood-light"
    ],
    "variant": "lpa-west/triangle-wall-a",
-   "thickRel": 0.41
+   "thickRel": 0.38
   },
   {
    "kit": "lpa-west",
@@ -286589,7 +286617,7 @@
     "wood-light"
    ],
    "variant": "lpa-west/triangle-wall-a",
-   "thickRel": 0.39
+   "thickRel": 0.36
   },
   {
    "kit": "lpa-west",
@@ -290523,7 +290551,7 @@
    "kit": "m3-base",
    "name": "bulldog-clip",
    "hash": "cac384b27b",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "xs",
    "wdh": [
     0.082,
@@ -292718,7 +292746,7 @@
    "kit": "m3-base",
    "name": "cigarette-packet",
    "hash": "922032e52c",
-   "kind": "portable-fire",
+   "kind": "portable-light-fire",
    "size": "xs",
    "wdh": [
     0.092,
@@ -293176,7 +293204,7 @@
    "kit": "m3-base",
    "name": "clipboard",
    "hash": "ea0ecb5ef0",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "s",
    "wdh": [
     0.179,
@@ -294350,7 +294378,7 @@
    "kit": "m3-base",
    "name": "crayon",
    "hash": "5053b663df",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.036,
@@ -294637,7 +294665,7 @@
    "kit": "m3-base",
    "name": "crown-chimney",
    "hash": "6e99c29afc",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "l",
    "wdh": [
     0.434,
@@ -296783,7 +296811,7 @@
    "kit": "m3-base",
    "name": "drink-carton-01",
    "hash": "e239ddaa30",
-   "kind": "food-dairy-milk",
+   "kind": "food-animal-dairy-milk",
    "size": "s",
    "wdh": [
     0.137,
@@ -303108,7 +303136,7 @@
    "kit": "m3-base",
    "name": "iron-flambeaux-01",
    "hash": "ced9545db3",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.095,
@@ -303198,7 +303226,7 @@
    "kit": "m3-base",
    "name": "japanese-stone-lantern-01",
    "hash": "3c35852cef",
-   "kind": "infra-light-stonelantern",
+   "kind": "infra-publicutility-light-stonelantern",
    "size": "m",
    "wdh": [
     0.206,
@@ -303239,7 +303267,7 @@
    "kit": "m3-base",
    "name": "japanese-stone-lantern-02",
    "hash": "4962636efb",
-   "kind": "infra-light-stonelantern",
+   "kind": "infra-publicutility-light-stonelantern",
    "size": "m",
    "wdh": [
     0.395,
@@ -306161,7 +306189,7 @@
    "kit": "m3-base",
    "name": "lamp-post-01",
    "hash": "ac332122be",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.225,
@@ -306631,7 +306659,7 @@
    "kit": "m3-base",
    "name": "lighter-01",
    "hash": "d6916bc5dc",
-   "kind": "portable-fire",
+   "kind": "portable-light-fire",
    "size": "xs",
    "wdh": [
     0.037,
@@ -309069,7 +309097,7 @@
     "plastic",
     "textile-cloth-mid"
    ],
-   "thickRel": 0.99
+   "thickRel": 1.02
   },
   {
    "kit": "m3-base",
@@ -309158,7 +309186,7 @@
    "kit": "m3-base",
    "name": "office-folder",
    "hash": "ffe752c993",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "s",
    "wdh": [
     0.198,
@@ -311167,7 +311195,7 @@
    "kit": "m3-base",
    "name": "paper-pad",
    "hash": "07bfe259e1",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "s",
    "wdh": [
     0.157,
@@ -311209,7 +311237,7 @@
    "kit": "m3-base",
    "name": "paper-tidy",
    "hash": "cb545a1de9",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "s",
    "wdh": [
     0.08,
@@ -311251,7 +311279,7 @@
    "kit": "m3-base",
    "name": "paperclip",
    "hash": "c1bb2b882d",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "xs",
    "wdh": [
     0.112,
@@ -311583,7 +311611,7 @@
    "kit": "m3-base",
    "name": "pen-01",
    "hash": "95a326fef5",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.023,
@@ -311625,7 +311653,7 @@
    "kit": "m3-base",
    "name": "pen-tidy",
    "hash": "98bad8b74a",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.122,
@@ -311673,7 +311701,7 @@
    "kit": "m3-base",
    "name": "pencil",
    "hash": "7210d2b619",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.028,
@@ -313119,7 +313147,7 @@
    "kit": "m3-base",
    "name": "push-pin",
    "hash": "4adee3e418",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "xs",
    "wdh": [
     0.032,
@@ -313967,7 +313995,7 @@
    "kit": "m3-base",
    "name": "ring-binder",
    "hash": "b3518eb662",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "s",
    "wdh": [
     0.067,
@@ -314340,7 +314368,7 @@
    "kit": "m3-base",
    "name": "roll-top-chimney",
    "hash": "9a7093a872",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "l",
    "wdh": [
     0.74,
@@ -316223,7 +316251,7 @@
    "kit": "m3-base",
    "name": "salmon-fillet",
    "hash": "4bfae98a0d",
-   "kind": "food-seafood-fish-fillet",
+   "kind": "food-animal-seafood-fish-fillet",
    "size": "s",
    "wdh": [
     0.07,
@@ -316266,7 +316294,7 @@
    "kit": "m3-base",
    "name": "salmon-steak",
    "hash": "6a5a7d598b",
-   "kind": "food-seafood-fish-fillet",
+   "kind": "food-animal-seafood-fish-fillet",
    "size": "s",
    "wdh": [
     0.154,
@@ -316469,7 +316497,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.82
   },
   {
    "kit": "m3-base",
@@ -319335,7 +319363,7 @@
    "kit": "m3-base",
    "name": "stapler",
    "hash": "87bfeb2611",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "s",
    "wdh": [
     0.035,
@@ -319829,7 +319857,7 @@
    "kit": "m3-base",
    "name": "sticky-note-pad",
    "hash": "a11d89cf8b",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "xs",
    "wdh": [
     0.11,
@@ -319868,7 +319896,7 @@
    "kit": "m3-base",
    "name": "sticky-note",
    "hash": "e6d66ffbba",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "xs",
    "wdh": [
     0.11,
@@ -320641,7 +320669,7 @@
    "kit": "m3-base",
    "name": "swiss-cheese-slice",
    "hash": "b633fe83f5",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.168,
@@ -323455,7 +323483,7 @@
    "kit": "m3-base",
    "name": "wax-melting-spoon",
    "hash": "bdba71009f",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.062,
@@ -323506,7 +323534,7 @@
    "kit": "m3-base",
    "name": "wax-seal-stamp",
    "hash": "6cfb7b6187",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.046,
@@ -323550,7 +323578,7 @@
    "kit": "m3-base",
    "name": "weathertop-chimney",
    "hash": "61742dd288",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "l",
    "wdh": [
     0.893,
@@ -330533,7 +330561,7 @@
    "kit": "mint",
    "name": "cartoon-meat-drumstick",
    "hash": "b41e16d6e8",
-   "kind": "food-meat-roast",
+   "kind": "food-animal-meat-roast",
    "size": "s",
    "wdh": [
     0.288,
@@ -340668,7 +340696,7 @@
    "kit": "natuur",
    "name": "campfire-star",
    "hash": "b21a3240c9",
-   "kind": "portable-fire-campfire",
+   "kind": "portable-light-fire-campfire",
    "size": "m",
    "wdh": [
     0.648,
@@ -340711,7 +340739,7 @@
    "kit": "natuur",
    "name": "campfire-teepee",
    "hash": "103324cc7b",
-   "kind": "portable-fire-campfire",
+   "kind": "portable-light-fire-campfire",
    "size": "m",
    "wdh": [
     0.495,
@@ -344560,7 +344588,7 @@
    "kit": "pm-store",
    "name": "dj-booth",
    "hash": "408420fe2a",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.768,
@@ -344887,7 +344915,7 @@
    "kit": "pm-store",
    "name": "lantern-standing",
    "hash": "4df79504e7",
-   "kind": "infra-light-stonelantern",
+   "kind": "infra-publicutility-light-stonelantern",
    "size": "m",
    "wdh": [
     0.437,
@@ -347709,7 +347737,7 @@
    "kit": "props",
    "name": "chicken-leg-a",
    "hash": "bf7d1d9cdc",
-   "kind": "food-meat-ham",
+   "kind": "food-animal-meat-ham",
    "size": "s",
    "wdh": [
     0.201,
@@ -347990,7 +348018,7 @@
    "kit": "props",
    "name": "fire-a",
    "hash": "4e16a8204f",
-   "kind": "portable-fire-campfire",
+   "kind": "portable-light-fire-campfire",
    "size": "s",
    "wdh": [
     0.352,
@@ -349150,7 +349178,7 @@
    "kit": "props",
    "name": "roast-a",
    "hash": "321252bbd2",
-   "kind": "food-meat-roast",
+   "kind": "food-animal-meat-roast",
    "size": "s",
    "wdh": [
     0.274,
@@ -351239,7 +351267,7 @@
    "kit": "quat-apocalypse",
    "name": "street-light",
    "hash": "e4540d6487",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.093,
@@ -353964,7 +353992,7 @@
    "kit": "quat-cyberpunk",
    "name": "computer-large",
    "hash": "9f7f98f39f",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "l",
    "wdh": [
     0.674,
@@ -354016,7 +354044,7 @@
    "kit": "quat-cyberpunk",
    "name": "computer",
    "hash": "b8d6a17998",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.329,
@@ -355131,7 +355159,7 @@
    "kit": "quat-cyberpunk",
    "name": "streetlight-double",
    "hash": "dc55829f4a",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.892,
@@ -355176,7 +355204,7 @@
    "kit": "quat-cyberpunk",
    "name": "streetlight",
    "hash": "dcbe017c56",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.142,
@@ -362263,7 +362291,7 @@
    "kit": "quat-food",
    "name": "bacon-cooked",
    "hash": "4509d0ad57",
-   "kind": "food-meat",
+   "kind": "food-animal-meat",
    "size": "xs",
    "wdh": [
     0.197,
@@ -362307,7 +362335,7 @@
    "kit": "quat-food",
    "name": "bacon-uncooked",
    "hash": "399032d2dd",
-   "kind": "food-meat",
+   "kind": "food-animal-meat",
    "size": "xs",
    "wdh": [
     0.197,
@@ -362819,7 +362847,7 @@
    "kit": "quat-food",
    "name": "chicken-leg",
    "hash": "f46252a93a",
-   "kind": "food-meat-ham",
+   "kind": "food-animal-meat-ham",
    "size": "s",
    "wdh": [
     0.234,
@@ -363272,7 +363300,7 @@
    "kit": "quat-food",
    "name": "corndog",
    "hash": "452daf3c10",
-   "kind": "food-meat-sausage",
+   "kind": "food-animal-meat-sausage",
    "size": "s",
    "wdh": [
     0.23,
@@ -363656,7 +363684,7 @@
    "kit": "quat-food",
    "name": "egg-whole-white",
    "hash": "bc7f885094",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.062,
@@ -363775,7 +363803,7 @@
    "kit": "quat-food",
    "name": "fish",
    "hash": "ca0b817188",
-   "kind": "food-seafood-fish-fillet",
+   "kind": "food-animal-seafood-fish-fillet",
    "size": "m",
    "wdh": [
     0.18,
@@ -363990,7 +364018,7 @@
    "kit": "quat-food",
    "name": "hotdog",
    "hash": "3b729bfdf4",
-   "kind": "food-meat-sausage",
+   "kind": "food-animal-meat-sausage",
    "size": "s",
    "wdh": [
     0.283,
@@ -365017,7 +365045,7 @@
    "kit": "quat-food",
    "name": "steak",
    "hash": "e5c06a56b3",
-   "kind": "food-meat-steak",
+   "kind": "food-animal-meat-steak",
    "size": "s",
    "wdh": [
     0.325,
@@ -365191,7 +365219,7 @@
    "kit": "quat-food",
    "name": "tentacle",
    "hash": "608d1841b4",
-   "kind": "food-seafood",
+   "kind": "food-animal-seafood",
    "size": "xs",
    "wdh": [
     0.13,
@@ -371200,7 +371228,7 @@
    "kit": "quat-interior",
    "name": "window-large-b",
    "hash": "a7d246eab6",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.592,
@@ -371246,7 +371274,7 @@
    "kit": "quat-interior",
    "name": "window-large",
    "hash": "a02f3cd5bd",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.592,
@@ -371292,7 +371320,7 @@
    "kit": "quat-interior",
    "name": "window-round-b",
    "hash": "d41dc03793",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.324,
@@ -371338,7 +371366,7 @@
    "kit": "quat-interior",
    "name": "window-round",
    "hash": "1fae254438",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.324,
@@ -371384,7 +371412,7 @@
    "kit": "quat-interior",
    "name": "window-small-b",
    "hash": "b66b9e1f62",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.3,
@@ -371429,7 +371457,7 @@
    "kit": "quat-interior",
    "name": "window-small",
    "hash": "1eba254b4a",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.356,
@@ -371896,7 +371924,7 @@
    "collection": "quat-medieval",
    "name": "bonfire",
    "hash": "59d64cfb18",
-   "kind": "portable-fire-campfire",
+   "kind": "portable-light-fire-campfire",
    "size": "m",
    "wdh": [
     0.559,
@@ -373267,7 +373295,7 @@
    "collection": "quat-medieval",
    "name": "window-2",
    "hash": "4234c9fa57",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.492,
@@ -373998,7 +374026,7 @@
    "kit": "quat-megakit",
    "name": "computer",
    "hash": "18781bd809",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.334,
@@ -374494,7 +374522,7 @@
    "kit": "quat-megakit",
    "name": "light-floor",
    "hash": "7d96600066",
-   "kind": "portable-worklight",
+   "kind": "portable-light-worklight",
    "size": "m",
    "wdh": [
     0.602,
@@ -382519,7 +382547,7 @@
    "kit": "quat-pirate",
    "name": "chicken-leg",
    "hash": "2825bcb402",
-   "kind": "food-meat-ham",
+   "kind": "food-animal-meat-ham",
    "size": "s",
    "wdh": [
     0.236,
@@ -388293,7 +388321,7 @@
    "kit": "quat-props",
    "name": "torch-wall",
    "hash": "44de29eb35",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.163,
@@ -392750,7 +392778,7 @@
    "kit": "quat-ruins",
    "name": "bear-trap-closed",
    "hash": "c1a485a2b9",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "m",
    "wdh": [
     0.451,
@@ -392792,7 +392820,7 @@
    "kit": "quat-ruins",
    "name": "bear-trap-open",
    "hash": "7b2cabc025",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "m",
    "wdh": [
     0.479,
@@ -396546,7 +396574,7 @@
    "kit": "quat-scifi-mod",
    "name": "computer-small",
    "hash": "bb1676fe80",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.255,
@@ -396597,7 +396625,7 @@
    "kit": "quat-scifi-mod",
    "name": "computer",
    "hash": "965d7dc8eb",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.197,
@@ -400343,7 +400371,7 @@
    "kit": "quat-shoot",
    "name": "street-light",
    "hash": "708851f0eb",
-   "kind": "infra-light-street",
+   "kind": "infra-publicutility-light-street",
    "size": "l",
    "wdh": [
     0.554,
@@ -404437,7 +404465,7 @@
    "kit": "quat-survival",
    "name": "bear-trap-anim",
    "hash": "4a562a8855",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "m",
    "wdh": [
     0.38,
@@ -404489,7 +404517,7 @@
    "kit": "quat-survival",
    "name": "bear-trap",
    "hash": "609825320f",
-   "kind": "infra-trap",
+   "kind": "infra-contraption-trap",
    "size": "m",
    "wdh": [
     0.384,
@@ -404914,7 +404942,7 @@
    "kit": "quat-survival",
    "name": "flashlight",
    "hash": "ea897ab973",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.098,
@@ -405047,7 +405075,7 @@
    "kit": "quat-survival",
    "name": "match-burnt",
    "hash": "ee5fdbcc3f",
-   "kind": "portable-fire",
+   "kind": "portable-light-fire",
    "size": "xs",
    "wdh": [
     0.014,
@@ -405090,7 +405118,7 @@
    "kit": "quat-survival",
    "name": "match",
    "hash": "d5605f0162",
-   "kind": "portable-fire",
+   "kind": "portable-light-fire",
    "size": "xs",
    "wdh": [
     0.012,
@@ -405134,7 +405162,7 @@
    "kit": "quat-survival",
    "name": "matchbox",
    "hash": "3af648fb84",
-   "kind": "portable-fire",
+   "kind": "portable-light-fire",
    "size": "xs",
    "wdh": [
     0.083,
@@ -405624,7 +405652,7 @@
    "kit": "quat-survival",
    "name": "torch",
    "hash": "f6e800e84b",
-   "kind": "portable-torch",
+   "kind": "portable-light-torch",
    "size": "s",
    "wdh": [
     0.088,
@@ -406816,7 +406844,7 @@
    "kit": "quat-sushi",
    "name": "doorway",
    "hash": "bd8335afd4",
-   "kind": "buildpart-doorway",
+   "kind": "buildpart-wall-doorway",
    "size": "l",
    "wdh": [
     1.003,
@@ -407812,7 +407840,7 @@
    "kit": "quat-sushi",
    "name": "octopus",
    "hash": "bb191a156d",
-   "kind": "food-seafood",
+   "kind": "food-animal-seafood",
    "size": "s",
    "wdh": [
     0.221,
@@ -408659,7 +408687,7 @@
    "kit": "quat-sushi",
    "name": "salmon-fillet",
    "hash": "9c034d6fe0",
-   "kind": "food-seafood-fish-fillet",
+   "kind": "food-animal-seafood-fish-fillet",
    "size": "xs",
    "wdh": [
     0.134,
@@ -408848,7 +408876,7 @@
    "kit": "quat-sushi",
    "name": "sea-urchin-open",
    "hash": "3b2b9fb4fd",
-   "kind": "food-seafood",
+   "kind": "food-animal-seafood",
    "size": "xs",
    "wdh": [
     0.163,
@@ -408889,7 +408917,7 @@
    "kit": "quat-sushi",
    "name": "sea-urchin",
    "hash": "69bb5ae408",
-   "kind": "food-seafood",
+   "kind": "food-animal-seafood",
    "size": "xs",
    "wdh": [
     0.171,
@@ -408928,7 +408956,7 @@
    "kit": "quat-sushi",
    "name": "shimesaba",
    "hash": "926308d7df",
-   "kind": "food-seafood-fish",
+   "kind": "food-animal-seafood-fish",
    "size": "xs",
    "wdh": [
     0.16,
@@ -409191,7 +409219,7 @@
    "kit": "quat-sushi",
    "name": "squid",
    "hash": "df9142e1f4",
-   "kind": "food-seafood",
+   "kind": "food-animal-seafood",
    "size": "m",
    "wdh": [
     0.212,
@@ -409479,7 +409507,7 @@
    "kit": "quat-sushi",
    "name": "tentacle",
    "hash": "0e76e21d01",
-   "kind": "food-seafood",
+   "kind": "food-animal-seafood",
    "size": "xs",
    "wdh": [
     0.158,
@@ -411377,7 +411405,7 @@
    "kit": "quat-textured",
    "name": "window-awning",
    "hash": "df1226f9b5",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.415,
@@ -411431,7 +411459,7 @@
    "kit": "quat-textured",
    "name": "window",
    "hash": "3e71d19927",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.349,
@@ -419846,7 +419874,7 @@
    "kit": "rgp-asia",
    "name": "stone-lantern",
    "hash": "c1cd2d5229",
-   "kind": "infra-light-stonelantern",
+   "kind": "infra-publicutility-light-stonelantern",
    "size": "m",
    "wdh": [
     0.278,
@@ -422753,7 +422781,7 @@
    "collection": "rgp",
    "name": "campfire",
    "hash": "da2b35e6e3",
-   "kind": "portable-fire-campfire",
+   "kind": "portable-light-fire-campfire",
    "size": "m",
    "wdh": [
     0.6,
@@ -422800,7 +422828,7 @@
    "collection": "rgp",
    "name": "cheese-wedge",
    "hash": "9e6fd5f47a",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.13,
@@ -422840,7 +422868,7 @@
    "collection": "rgp",
    "name": "cheese-wheel-cut",
    "hash": "f4b961037f",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.275,
@@ -422881,7 +422909,7 @@
    "collection": "rgp",
    "name": "cheese-wheel",
    "hash": "78953818a9",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.275,
@@ -422922,7 +422950,7 @@
    "collection": "rgp",
    "name": "chimney",
    "hash": "f2b00e8dbb",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "m",
    "wdh": [
     0.403,
@@ -423760,7 +423788,7 @@
    "collection": "rgp",
    "name": "fish-hanging",
    "hash": "3c6151b5b2",
-   "kind": "food-seafood-fish",
+   "kind": "food-animal-seafood-fish",
    "size": "m",
    "wdh": [
     0.066,
@@ -423808,7 +423836,7 @@
    "collection": "rgp",
    "name": "fish-rack",
    "hash": "e2b608d15f",
-   "kind": "food-seafood-fish",
+   "kind": "food-animal-seafood-fish",
    "size": "l",
    "wdh": [
     0.452,
@@ -423964,7 +423992,7 @@
    "collection": "rgp",
    "name": "forge-chimney",
    "hash": "b84184deb7",
-   "kind": "buildpart-chimney",
+   "kind": "buildpart-roof-chimney",
    "size": "l",
    "wdh": [
     0.545,
@@ -427885,7 +427913,7 @@
    "collection": "rgp",
    "name": "sausage-string",
    "hash": "e92e8749e6",
-   "kind": "food-meat-sausage",
+   "kind": "food-animal-meat-sausage",
    "size": "s",
    "wdh": [
     0.056,
@@ -427930,7 +427958,7 @@
    "collection": "rgp",
    "name": "sausage",
    "hash": "04d900e27d",
-   "kind": "food-meat-sausage",
+   "kind": "food-animal-meat-sausage",
    "size": "s",
    "wdh": [
     0.216,
@@ -428238,7 +428266,7 @@
    "collection": "rgp",
    "name": "shutter",
    "hash": "388d130a26",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "s",
    "wdh": [
     0.388,
@@ -429779,7 +429807,7 @@
    "collection": "rgp",
    "name": "window-frame",
    "hash": "487f2233b7",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "s",
    "wdh": [
     0.309,
@@ -429825,7 +429853,7 @@
    "collection": "rgp",
    "name": "window-round",
    "hash": "031693c96c",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "s",
    "wdh": [
     0.36,
@@ -429870,7 +429898,7 @@
    "collection": "rgp",
    "name": "window-shutter-strapped",
    "hash": "0b5e2e7e54",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.406,
@@ -429915,7 +429943,7 @@
    "collection": "rgp",
    "name": "window-shutter",
    "hash": "bd20e1e141",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.493,
@@ -430396,7 +430424,7 @@
    "kit": "rgp-props",
    "name": "dried-fish-1-a",
    "hash": "946af26bab",
-   "kind": "food-seafood-fish",
+   "kind": "food-animal-seafood-fish",
    "size": "l",
    "wdh": [
     0.609,
@@ -434950,7 +434978,7 @@
    "kit": "rpg-mini",
    "name": "inkbottle",
    "hash": "3777e24b24",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.072,
@@ -435171,7 +435199,7 @@
    "kit": "rpg-mini",
    "name": "quill-black-inkbottle",
    "hash": "77f3dbbd56",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.116,
@@ -435223,7 +435251,7 @@
    "kit": "rpg-mini",
    "name": "quill-brown-inkbottle",
    "hash": "8b6518cd28",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.116,
@@ -435275,7 +435303,7 @@
    "kit": "rpg-mini",
    "name": "quill-white-inkbottle",
    "hash": "82e375cdd4",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.116,
@@ -440654,7 +440682,7 @@
    "collection": "sq-props",
    "name": "mixing-console",
    "hash": "238411b7b5",
-   "kind": "device-controlterminal",
+   "kind": "device-workmachine-controlterminal",
    "size": "m",
    "wdh": [
     0.604,
@@ -441926,7 +441954,7 @@
    "kit": "styloo-farm",
    "name": "cheese",
    "hash": "cc2992e135",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "s",
    "wdh": [
     0.211,
@@ -442326,7 +442354,7 @@
    "kit": "styloo-farm",
    "name": "egg",
    "hash": "18cea6ad78",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.071,
@@ -443605,7 +443633,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.31
+   "thickRel": 1.3
   },
   {
    "kit": "styloo-farm",
@@ -445490,7 +445518,7 @@
    "kit": "styloo-farm",
    "name": "yogurt-sienna",
    "hash": "01907b4476",
-   "kind": "food-dairy-yogurt",
+   "kind": "food-animal-dairy-yogurt",
    "size": "xs",
    "wdh": [
     0.149,
@@ -445533,7 +445561,7 @@
    "kit": "styloo-farm",
    "name": "yogurt-terracotta",
    "hash": "336afd2c5a",
-   "kind": "food-dairy-yogurt",
+   "kind": "food-animal-dairy-yogurt",
    "size": "xs",
    "wdh": [
     0.149,
@@ -445576,7 +445604,7 @@
    "kit": "styloo-farm",
    "name": "yogurt",
    "hash": "164707f4ef",
-   "kind": "food-dairy-yogurt",
+   "kind": "food-animal-dairy-yogurt",
    "size": "xs",
    "wdh": [
     0.149,
@@ -445959,7 +445987,7 @@
    "kit": "styloo-food",
    "name": "cheese-slice",
    "hash": "76be2317b2",
-   "kind": "food-dairy-cheese",
+   "kind": "food-animal-dairy-cheese",
    "size": "xs",
    "wdh": [
     0.159,
@@ -446161,7 +446189,7 @@
    "kit": "styloo-food",
    "name": "egg-half",
    "hash": "b408db3f27",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.064,
@@ -447176,7 +447204,7 @@
    "kit": "styloo-food",
    "name": "patty",
    "hash": "9c47abb8c8",
-   "kind": "food-meat-patty",
+   "kind": "food-animal-meat-patty",
    "size": "xs",
    "wdh": [
     0.159,
@@ -447546,7 +447574,7 @@
    "kit": "styloo-food",
    "name": "steak-b",
    "hash": "3ab5e3b77e",
-   "kind": "food-meat-steak",
+   "kind": "food-animal-meat-steak",
    "size": "xs",
    "wdh": [
     0.15,
@@ -447586,7 +447614,7 @@
    "kit": "styloo-food",
    "name": "steak-raw",
    "hash": "e392118c83",
-   "kind": "food-meat-steak",
+   "kind": "food-animal-meat-steak",
    "size": "xs",
    "wdh": [
     0.161,
@@ -447629,7 +447657,7 @@
    "kit": "styloo-food",
    "name": "steak",
    "hash": "1d1b3de33e",
-   "kind": "food-meat-steak",
+   "kind": "food-animal-meat-steak",
    "size": "xs",
    "wdh": [
     0.161,
@@ -450006,7 +450034,7 @@
    "kit": "styloo-kitchen",
    "name": "egg-ivory",
    "hash": "8dbdc14dad",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.07,
@@ -450047,7 +450075,7 @@
    "kit": "styloo-kitchen",
    "name": "egg",
    "hash": "fdcb7758d9",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.07,
@@ -450291,7 +450319,7 @@
    "kit": "styloo-kitchen",
    "name": "milk-carton",
    "hash": "3a6cc9eb88",
-   "kind": "food-dairy-milk",
+   "kind": "food-animal-dairy-milk",
    "size": "s",
    "wdh": [
     0.104,
@@ -450987,7 +451015,7 @@
    "kit": "styloo-kitchen",
    "name": "yogurt",
    "hash": "128a6df3a4",
-   "kind": "food-dairy-yogurt",
+   "kind": "food-animal-dairy-yogurt",
    "size": "xs",
    "wdh": [
     0.149,
@@ -452167,7 +452195,7 @@
    "kit": "styloo-school",
    "name": "binder-green",
    "hash": "ad28373294",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "s",
    "wdh": [
     0.051,
@@ -452216,7 +452244,7 @@
    "kit": "styloo-school",
    "name": "binder-red",
    "hash": "b10957e48d",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "s",
    "wdh": [
     0.051,
@@ -453103,7 +453131,7 @@
    "kit": "styloo-school",
    "name": "chalk",
    "hash": "0138e5027d",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.034,
@@ -453143,7 +453171,7 @@
    "kit": "styloo-school",
    "name": "chalkboard-eraser",
    "hash": "5378882570",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.193,
@@ -453709,7 +453737,7 @@
    "kit": "styloo-school",
    "name": "drafting-compass",
    "hash": "48d9b2c243",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "s",
    "wdh": [
     0.12,
@@ -454287,7 +454315,7 @@
    "kit": "styloo-school",
    "name": "marker-black",
    "hash": "f9329d6532",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.029,
@@ -454331,7 +454359,7 @@
    "kit": "styloo-school",
    "name": "marker-green",
    "hash": "ff512195a8",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.029,
@@ -454378,7 +454406,7 @@
    "kit": "styloo-school",
    "name": "marker-red",
    "hash": "8fa86d473b",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.029,
@@ -455018,7 +455046,7 @@
    "kit": "styloo-school",
    "name": "pen-blue",
    "hash": "899535bfab",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.027,
@@ -455065,7 +455093,7 @@
    "kit": "styloo-school",
    "name": "pen-cup",
    "hash": "08ff28ecf5",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.119,
@@ -455112,7 +455140,7 @@
    "kit": "styloo-school",
    "name": "pen-four-colour",
    "hash": "bd418bb960",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.027,
@@ -455162,7 +455190,7 @@
    "kit": "styloo-school",
    "name": "pen-green",
    "hash": "caba43b418",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.027,
@@ -455210,7 +455238,7 @@
    "kit": "styloo-school",
    "name": "pen-red",
    "hash": "3a98ed037a",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.027,
@@ -455258,7 +455286,7 @@
    "kit": "styloo-school",
    "name": "pencil-black",
    "hash": "aefa2c3078",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.025,
@@ -455302,7 +455330,7 @@
    "kit": "styloo-school",
    "name": "pencil-blue",
    "hash": "c155a808f5",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.025,
@@ -455388,7 +455416,7 @@
    "kit": "styloo-school",
    "name": "pencil-green",
    "hash": "e06ac6f647",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.025,
@@ -455432,7 +455460,7 @@
    "kit": "styloo-school",
    "name": "pencil-natural",
    "hash": "bfbd0748b4",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.025,
@@ -455475,7 +455503,7 @@
    "kit": "styloo-school",
    "name": "pencil-pink",
    "hash": "c36f146d4e",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.025,
@@ -455519,7 +455547,7 @@
    "kit": "styloo-school",
    "name": "pencil-red",
    "hash": "08e3e32e3b",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.025,
@@ -455562,7 +455590,7 @@
    "kit": "styloo-school",
    "name": "pencil-white",
    "hash": "f5dbe4cb6d",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.025,
@@ -455605,7 +455633,7 @@
    "kit": "styloo-school",
    "name": "pencil-yellow",
    "hash": "009eba724d",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "xs",
    "wdh": [
     0.025,
@@ -456450,7 +456478,7 @@
    "kit": "styloo-school",
    "name": "sticky-notes",
    "hash": "734af5f7e2",
-   "kind": "writing-office",
+   "kind": "writing-supplies-office",
    "size": "xs",
    "wdh": [
     0.11,
@@ -457740,7 +457768,7 @@
    "kit": "styloo-school",
    "name": "window",
    "hash": "c117fe3bda",
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "size": "m",
    "wdh": [
     0.435,
@@ -462822,7 +462850,7 @@
     "wood-mid"
    ],
    "variant": "taalei-kit/hand-pump",
-   "thickRel": 1.31
+   "thickRel": 1.16
   },
   {
    "kit": "taalei-kit",
@@ -462864,7 +462892,7 @@
     "metal-steel"
    ],
    "variant": "taalei-kit/hand-pump",
-   "thickRel": 0.66,
+   "thickRel": 0.58,
    "lint": [
     {
      "level": "warning",
@@ -463833,7 +463861,7 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 2.01
+   "thickRel": 1.78
   },
   {
    "kit": "taalei-kit",
@@ -468275,7 +468303,7 @@
    "kit": "taalei-kit",
    "name": "stone-pagoda-lantern",
    "hash": "15fdb924a3",
-   "kind": "infra-light-stonelantern",
+   "kind": "infra-publicutility-light-stonelantern",
    "size": "m",
    "wdh": [
     0.366,
@@ -470111,7 +470139,7 @@
    "kit": "taalei-kit",
    "name": "typewriter-office",
    "hash": "a04aea2552",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "m",
    "wdh": [
     0.47,
@@ -470168,7 +470196,7 @@
    "kit": "taalei-kit",
    "name": "typewriter-portable",
    "hash": "0764bb37cf",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "s",
    "wdh": [
     0.376,
@@ -470225,7 +470253,7 @@
    "kit": "taalei-kit",
    "name": "typewriter",
    "hash": "feeb9ea76b",
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "size": "m",
    "wdh": [
     0.417,
@@ -479293,7 +479321,7 @@
    "collection": "wizp-eastern",
    "name": "egg",
    "hash": "1ae7438e7e",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.077,
@@ -482618,7 +482646,7 @@
    "collection": "wizp-eastern",
    "name": "stone-lantern",
    "hash": "1973210b7b",
-   "kind": "infra-light-stonelantern",
+   "kind": "infra-publicutility-light-stonelantern",
    "size": "m",
    "wdh": [
     0.303,
@@ -490617,7 +490645,7 @@
    "collection": "wizp-eastern",
    "name": "egg-spotted",
    "hash": "e413056dae",
-   "kind": "food-egg",
+   "kind": "food-animal-egg",
    "size": "xs",
    "wdh": [
     0.079,

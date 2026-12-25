@@ -1476,23 +1476,6 @@
    "reason": "too broad"
   },
   {
-   "kind": "buildpart-chimney",
-   "real": 20,
-   "scale": {
-    "small": 10,
-    "big": 40
-   },
-   "high": true,
-   "curve": false,
-   "reason": "dropped"
-  },
-  {
-   "kind": "buildpart-doorway",
-   "real": 3,
-   "high": true,
-   "curve": true
-  },
-  {
    "kind": "buildpart-fixed",
    "curve": false,
    "reason": "too broad"
@@ -1626,6 +1609,17 @@
    "reason": "dropped"
   },
   {
+   "kind": "buildpart-roof-chimney",
+   "real": 20,
+   "scale": {
+    "small": 10,
+    "big": 40
+   },
+   "high": true,
+   "curve": false,
+   "reason": "dropped"
+  },
+  {
    "kind": "buildpart-roof-tower",
    "curve": false,
    "reason": "no real size"
@@ -1661,6 +1655,12 @@
    "curve": true
   },
   {
+   "kind": "buildpart-wall-doorway",
+   "real": 3,
+   "high": true,
+   "curve": true
+  },
+  {
    "kind": "buildpart-wall-unit",
    "real": 3,
    "high": true,
@@ -1679,7 +1679,7 @@
    "curve": true
   },
   {
-   "kind": "buildpart-window",
+   "kind": "buildpart-wall-window",
    "real": 1,
    "curve": true
   },
@@ -2313,11 +2313,6 @@
    "reason": "no real size"
   },
   {
-   "kind": "device-controlterminal",
-   "curve": false,
-   "reason": "too broad"
-  },
-  {
    "kind": "device-householdappliance",
    "curve": false,
    "reason": "too broad"
@@ -2511,6 +2506,11 @@
    "reason": "too broad"
   },
   {
+   "kind": "device-workmachine-controlterminal",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
    "kind": "device-workmachine-line",
    "curve": false,
    "reason": "no real size"
@@ -2534,6 +2534,81 @@
    "kind": "food",
    "curve": false,
    "reason": "too broad"
+  },
+  {
+   "kind": "food-animal",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "food-animal-dairy",
+   "real": 0.1,
+   "curve": true
+  },
+  {
+   "kind": "food-animal-dairy-cheese",
+   "real": 0.25,
+   "curve": true
+  },
+  {
+   "kind": "food-animal-dairy-milk",
+   "real": 0.2,
+   "curve": true
+  },
+  {
+   "kind": "food-animal-dairy-yogurt",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-animal-egg",
+   "real": 0.06,
+   "curve": true
+  },
+  {
+   "kind": "food-animal-meat",
+   "real": 0.3,
+   "curve": true
+  },
+  {
+   "kind": "food-animal-meat-ham",
+   "real": 0.2,
+   "curve": true
+  },
+  {
+   "kind": "food-animal-meat-patty",
+   "real": 0.1,
+   "curve": true
+  },
+  {
+   "kind": "food-animal-meat-roast",
+   "real": 0.35,
+   "curve": true
+  },
+  {
+   "kind": "food-animal-meat-sausage",
+   "real": 0.18,
+   "curve": true
+  },
+  {
+   "kind": "food-animal-meat-steak",
+   "real": 0.2,
+   "curve": true
+  },
+  {
+   "kind": "food-animal-seafood",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-animal-seafood-fish",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "food-animal-seafood-fish-fillet",
+   "curve": false,
+   "reason": "no real size"
   },
   {
    "kind": "food-baked",
@@ -2606,31 +2681,6 @@
    "curve": true
   },
   {
-   "kind": "food-dairy",
-   "real": 0.1,
-   "curve": true
-  },
-  {
-   "kind": "food-dairy-cheese",
-   "real": 0.25,
-   "curve": true
-  },
-  {
-   "kind": "food-dairy-milk",
-   "real": 0.2,
-   "curve": true
-  },
-  {
-   "kind": "food-dairy-yogurt",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "food-egg",
-   "real": 0.06,
-   "curve": true
-  },
-  {
    "kind": "food-meal",
    "real": 0.25,
    "curve": true
@@ -2663,36 +2713,6 @@
   {
    "kind": "food-meal-sushi",
    "real": 0.06,
-   "curve": true
-  },
-  {
-   "kind": "food-meat",
-   "real": 0.3,
-   "curve": true
-  },
-  {
-   "kind": "food-meat-ham",
-   "real": 0.2,
-   "curve": true
-  },
-  {
-   "kind": "food-meat-patty",
-   "real": 0.1,
-   "curve": true
-  },
-  {
-   "kind": "food-meat-roast",
-   "real": 0.35,
-   "curve": true
-  },
-  {
-   "kind": "food-meat-sausage",
-   "real": 0.18,
-   "curve": true
-  },
-  {
-   "kind": "food-meat-steak",
-   "real": 0.2,
    "curve": true
   },
   {
@@ -2824,21 +2844,6 @@
    "kind": "food-produce-vegetable-tomato",
    "real": 0.08,
    "curve": true
-  },
-  {
-   "kind": "food-seafood",
-   "curve": false,
-   "reason": "too broad"
-  },
-  {
-   "kind": "food-seafood-fish",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
-   "kind": "food-seafood-fish-fillet",
-   "curve": false,
-   "reason": "no real size"
   },
   {
    "kind": "food-sweet",
@@ -3594,23 +3599,23 @@
    "reason": "no real size"
   },
   {
-   "kind": "infra-execution",
+   "kind": "infra-contraption",
    "curve": false,
    "reason": "too broad"
   },
   {
-   "kind": "infra-light",
-   "curve": false,
-   "reason": "too broad"
-  },
-  {
-   "kind": "infra-light-stonelantern",
+   "kind": "infra-contraption-execution",
    "curve": false,
    "reason": "no real size"
   },
   {
-   "kind": "infra-light-street",
-   "real": 4.5,
+   "kind": "infra-contraption-puzzle",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "infra-contraption-trap",
+   "real": 0.3,
    "curve": true
   },
   {
@@ -3731,6 +3736,21 @@
    "curve": true
   },
   {
+   "kind": "infra-publicutility-light",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "infra-publicutility-light-stonelantern",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "infra-publicutility-light-street",
+   "real": 4.5,
+   "curve": true
+  },
+  {
    "kind": "infra-publicutility-solar",
    "real": 1.7,
    "curve": true
@@ -3749,11 +3769,6 @@
    "kind": "infra-publicutility-well",
    "real": 2,
    "curve": true
-  },
-  {
-   "kind": "infra-puzzle",
-   "curve": false,
-   "reason": "too broad"
   },
   {
    "kind": "infra-route",
@@ -3809,11 +3824,6 @@
    "kind": "infra-skatepark",
    "curve": false,
    "reason": "too broad"
-  },
-  {
-   "kind": "infra-trap",
-   "real": 0.3,
-   "curve": true
   },
   {
    "kind": "nature",
@@ -4153,16 +4163,6 @@
    "curve": true
   },
   {
-   "kind": "portable-fire",
-   "curve": false,
-   "reason": "too broad"
-  },
-  {
-   "kind": "portable-fire-campfire",
-   "curve": false,
-   "reason": "no real size"
-  },
-  {
    "kind": "portable-floorsign",
    "real": 0.6,
    "high": true,
@@ -4183,14 +4183,29 @@
    "reason": "no real size"
   },
   {
-   "kind": "portable-torch",
+   "kind": "portable-light",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "portable-light-fire",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "portable-light-fire-campfire",
+   "curve": false,
+   "reason": "no real size"
+  },
+  {
+   "kind": "portable-light-torch",
    "real": 0.6,
    "curve": true
   },
   {
-   "kind": "portable-worklight",
+   "kind": "portable-light-worklight",
    "curve": false,
-   "reason": "too broad"
+   "reason": "no real size"
   },
   {
    "kind": "resource",
@@ -4676,12 +4691,17 @@
    "reason": "too broad"
   },
   {
-   "kind": "writing-office",
+   "kind": "writing-supplies",
+   "curve": false,
+   "reason": "too broad"
+  },
+  {
+   "kind": "writing-supplies-office",
    "real": 0.15,
    "curve": true
   },
   {
-   "kind": "writing-tools",
+   "kind": "writing-supplies-tools",
    "real": 0.15,
    "curve": true
   },

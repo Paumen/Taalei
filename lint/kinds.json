@@ -926,12 +926,6 @@
      ]
     },
     {
-     "id": "infra-puzzle",
-     "longest.min": 0.2,
-     "longest.max": 1.4,
-     "thin.min": 0.012
-    },
-    {
      "id": "infra-skatepark",
      "longest.min": 0.6,
      "longest.max": 5.5,
@@ -942,20 +936,6 @@
      ],
      "thin.min": 0.012,
      "tpu.max": 2500
-    },
-    {
-     "id": "infra-trap",
-     "longest.min": 0.45,
-     "longest.max": 1.8,
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark"
-     ]
-    },
-    {
-     "id": "infra-execution",
-     "longest.min": 0.5,
-     "longest.max": 2.5
     },
     {
      "id": "infra-publicutility",
@@ -1015,6 +995,37 @@
       },
       {
        "id": "infra-publicutility-electricity"
+      },
+      {
+       "id": "infra-publicutility-light",
+       "longest.min": 0.5,
+       "longest.max": 0.9,
+       "children": [
+        {
+         "id": "infra-publicutility-light-street",
+         "longest.min": 0.8,
+         "longest.max": 1.6,
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-iron-mid",
+          "metal-steel",
+          "metal-gold",
+          "metal-copper"
+         ]
+        },
+        {
+         "id": "infra-publicutility-light-stonelantern",
+         "longest.min": 0.5,
+         "longest.max": 0.8,
+         "mat.metal": [
+          "metal-iron-mid",
+          "metal-steel",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "thin.min": 0.005
+        }
+       ]
       }
      ]
     },
@@ -1088,37 +1099,6 @@
          "longest.max": 2.4
         }
        }
-      }
-     ]
-    },
-    {
-     "id": "infra-light",
-     "longest.min": 0.5,
-     "longest.max": 0.9,
-     "children": [
-      {
-       "id": "infra-light-street",
-       "longest.min": 0.8,
-       "longest.max": 1.6,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-iron-mid",
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ]
-      },
-      {
-       "id": "infra-light-stonelantern",
-       "longest.min": 0.5,
-       "longest.max": 0.8,
-       "mat.metal": [
-        "metal-iron-mid",
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "thin.min": 0.005
       }
      ]
     },
@@ -1295,6 +1275,31 @@
          ]
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "infra-contraption",
+     "children": [
+      {
+       "id": "infra-contraption-puzzle",
+       "longest.min": 0.2,
+       "longest.max": 1.4,
+       "thin.min": 0.012
+      },
+      {
+       "id": "infra-contraption-trap",
+       "longest.min": 0.45,
+       "longest.max": 1.8,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark"
+       ]
+      },
+      {
+       "id": "infra-contraption-execution",
+       "longest.min": 0.5,
+       "longest.max": 2.5
       }
      ]
     }
@@ -1537,104 +1542,6 @@
    "thin.min": 0.012,
    "tpu.max": 5000,
    "children": [
-    {
-     "id": "food-seafood",
-     "longest.min": 0.15,
-     "longest.max": 0.6,
-     "children": [
-      {
-       "id": "food-seafood-fish",
-       "longest.min": 0.4,
-       "longest.max": 0.6,
-       "scale": {
-        "big": {
-         "longest.min": 0.6,
-         "longest.max": 0.9
-        }
-       },
-       "children": [
-        {
-         "id": "food-seafood-fish-fillet",
-         "longest.min": 0.45,
-         "longest.max": 0.7
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "food-egg",
-     "longest.min": 0.05,
-     "longest.max": 0.1,
-     "thin.min": 0.005
-    },
-    {
-     "id": "food-meat",
-     "longest.min": 0.15,
-     "longest.max": 0.3,
-     "band": [
-      "sienna"
-     ],
-     "children": [
-      {
-       "id": "food-meat-patty",
-       "longest.min": 0.15,
-       "longest.max": 0.2
-      },
-      {
-       "id": "food-meat-roast",
-       "longest.min": 0.2,
-       "longest.max": 0.45
-      },
-      {
-       "id": "food-meat-ham",
-       "longest.min": 0.2,
-       "longest.max": 0.3
-      },
-      {
-       "id": "food-meat-steak",
-       "longest.min": 0.15,
-       "longest.max": 0.35
-      },
-      {
-       "id": "food-meat-sausage",
-       "longest.min": 0.2,
-       "longest.max": 0.3,
-       "band": [
-        "sienna",
-        "camel",
-        "chestnut"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "food-dairy",
-     "longest.min": 0.1,
-     "longest.max": 0.2,
-     "children": [
-      {
-       "id": "food-dairy-cheese",
-       "high.min": 0.05,
-       "high.max": 0.2,
-       "band": [
-        "amber",
-        "ivory"
-       ]
-      },
-      {
-       "id": "food-dairy-yogurt",
-       "longest.min": 0.1,
-       "longest.max": 0.15
-      },
-      {
-       "id": "food-dairy-milk",
-       "longest.min": 0.15,
-       "longest.max": 0.3,
-       "tpu.max": 10000
-      }
-     ]
-    },
     {
      "id": "food-sweet",
      "longest.min": 0.1,
@@ -1949,6 +1856,109 @@
        ]
       }
      ]
+    },
+    {
+     "id": "food-animal",
+     "children": [
+      {
+       "id": "food-animal-meat",
+       "longest.min": 0.15,
+       "longest.max": 0.3,
+       "band": [
+        "sienna"
+       ],
+       "children": [
+        {
+         "id": "food-animal-meat-patty",
+         "longest.min": 0.15,
+         "longest.max": 0.2
+        },
+        {
+         "id": "food-animal-meat-roast",
+         "longest.min": 0.2,
+         "longest.max": 0.45
+        },
+        {
+         "id": "food-animal-meat-ham",
+         "longest.min": 0.2,
+         "longest.max": 0.3
+        },
+        {
+         "id": "food-animal-meat-steak",
+         "longest.min": 0.15,
+         "longest.max": 0.35
+        },
+        {
+         "id": "food-animal-meat-sausage",
+         "longest.min": 0.2,
+         "longest.max": 0.3,
+         "band": [
+          "sienna",
+          "camel",
+          "chestnut"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "food-animal-seafood",
+       "longest.min": 0.15,
+       "longest.max": 0.6,
+       "children": [
+        {
+         "id": "food-animal-seafood-fish",
+         "longest.min": 0.4,
+         "longest.max": 0.6,
+         "scale": {
+          "big": {
+           "longest.min": 0.6,
+           "longest.max": 0.9
+          }
+         },
+         "children": [
+          {
+           "id": "food-animal-seafood-fish-fillet",
+           "longest.min": 0.45,
+           "longest.max": 0.7
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "food-animal-egg",
+       "longest.min": 0.05,
+       "longest.max": 0.1,
+       "thin.min": 0.005
+      },
+      {
+       "id": "food-animal-dairy",
+       "longest.min": 0.1,
+       "longest.max": 0.2,
+       "children": [
+        {
+         "id": "food-animal-dairy-cheese",
+         "high.min": 0.05,
+         "high.max": 0.2,
+         "band": [
+          "amber",
+          "ivory"
+         ]
+        },
+        {
+         "id": "food-animal-dairy-yogurt",
+         "longest.min": 0.1,
+         "longest.max": 0.15
+        },
+        {
+         "id": "food-animal-dairy-milk",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "tpu.max": 10000
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -2175,11 +2185,6 @@
      ]
     },
     {
-     "id": "device-controlterminal",
-     "longest.min": 0.5,
-     "longest.max": 1.4
-    },
-    {
      "id": "device-commercialmachine",
      "children": [
       {
@@ -2232,6 +2237,11 @@
          "tpu.max": 5000
         }
        ]
+      },
+      {
+       "id": "device-workmachine-controlterminal",
+       "longest.min": 0.5,
+       "longest.max": 1.4
       }
      ]
     },
@@ -2917,11 +2927,6 @@
    "tpu.max": 5000,
    "children": [
     {
-     "id": "buildpart-doorway",
-     "high.min": 0.9,
-     "high.max": 1.4
-    },
-    {
      "id": "buildpart-wall",
      "longest.min": 0.9,
      "longest.max": 1.4,
@@ -2943,6 +2948,18 @@
          "thin.min": 0.012
         }
        ]
+      },
+      {
+       "id": "buildpart-wall-window",
+       "longest.min": 0.35,
+       "longest.max": 1.2,
+       "thin.min": 0.012,
+       "tpu.max": 2500
+      },
+      {
+       "id": "buildpart-wall-doorway",
+       "high.min": 0.9,
+       "high.max": 1.4
       }
      ]
     },
@@ -2992,15 +3009,25 @@
        "id": "buildpart-roof-tower",
        "longest.min": 2,
        "longest.max": 3
+      },
+      {
+       "id": "buildpart-roof-chimney",
+       "high.min": 0.5,
+       "high.max": 3,
+       "scale": {
+        "small": {
+         "high.min": 1.6,
+         "high.max": 2.5
+        },
+        "big": 2
+       },
+       "band.ceramic": [
+        "sienna",
+        "ivory"
+       ],
+       "tpu.max": 5000
       }
      ]
-    },
-    {
-     "id": "buildpart-window",
-     "longest.min": 0.35,
-     "longest.max": 1.2,
-     "thin.min": 0.012,
-     "tpu.max": 2500
     },
     {
      "id": "buildpart-stairs",
@@ -3023,22 +3050,6 @@
        "longest.min": 0.5,
        "longest.max": 1.2
       }
-     ]
-    },
-    {
-     "id": "buildpart-chimney",
-     "high.min": 0.5,
-     "high.max": 3,
-     "scale": {
-      "small": {
-       "high.min": 1.6,
-       "high.max": 2.5
-      },
-      "big": 2
-     },
-     "band.ceramic": [
-      "sienna",
-      "ivory"
      ]
     },
     {
@@ -3710,26 +3721,6 @@
    "tpu.max": 5000,
    "children": [
     {
-     "id": "writing-tools",
-     "longest.min": 0.05,
-     "longest.max": 0.5,
-     "thin.min": 0.005,
-     "mat.metal": [
-      "metal-steel",
-      "metal-gold"
-     ],
-     "tpu.max": 10000,
-     "palette.wax": [
-      "sienna",
-      "terracotta",
-      "amber",
-      "hunter",
-      "moss",
-      "azure",
-      "basalt"
-     ]
-    },
-    {
      "id": "writing-written",
      "longest.min": 0.2,
      "longest.max": 0.45,
@@ -3821,22 +3812,47 @@
      ]
     },
     {
-     "id": "writing-office",
-     "longest.min": 0.05,
-     "longest.max": 0.3,
-     "thin.min": 0.005,
-     "mat.metal": [
-      "metal-steel",
-      "metal-gold"
-     ],
-     "palette.wax": [
-      "sienna",
-      "terracotta",
-      "amber",
-      "hunter",
-      "moss",
-      "azure",
-      "basalt"
+     "id": "writing-supplies",
+     "children": [
+      {
+       "id": "writing-supplies-tools",
+       "longest.min": 0.05,
+       "longest.max": 0.5,
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold"
+       ],
+       "tpu.max": 10000,
+       "palette.wax": [
+        "sienna",
+        "terracotta",
+        "amber",
+        "hunter",
+        "moss",
+        "azure",
+        "basalt"
+       ]
+      },
+      {
+       "id": "writing-supplies-office",
+       "longest.min": 0.05,
+       "longest.max": 0.3,
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold"
+       ],
+       "palette.wax": [
+        "sienna",
+        "terracotta",
+        "amber",
+        "hunter",
+        "moss",
+        "azure",
+        "basalt"
+       ]
+      }
      ]
     }
    ]
@@ -3934,28 +3950,33 @@
      ]
     },
     {
-     "id": "portable-torch",
-     "longest.min": 0.3,
-     "longest.max": 0.4,
-     "band.ceramic": [
-      "ivory"
-     ]
-    },
-    {
-     "id": "portable-fire",
-     "longest.min": 0.05,
-     "longest.max": 0.8,
-     "thin.min": 0.005,
+     "id": "portable-light",
      "children": [
       {
-       "id": "portable-fire-campfire"
+       "id": "portable-light-torch",
+       "longest.min": 0.3,
+       "longest.max": 0.4,
+       "band.ceramic": [
+        "ivory"
+       ]
+      },
+      {
+       "id": "portable-light-fire",
+       "longest.min": 0.05,
+       "longest.max": 0.8,
+       "thin.min": 0.005,
+       "children": [
+        {
+         "id": "portable-light-fire-campfire"
+        }
+       ]
+      },
+      {
+       "id": "portable-light-worklight",
+       "longest.min": 0.35,
+       "longest.max": 0.8
       }
      ]
-    },
-    {
-     "id": "portable-worklight",
-     "longest.min": 0.35,
-     "longest.max": 0.8
     }
    ],
    "thin.min": 0.012
