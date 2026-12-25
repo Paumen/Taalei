@@ -1,13 +1,13 @@
-import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=26a4f44406';
+import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=8bf862a616';
 import {
   layoutChips, chipName, keysWithState as keysWith, matchesState as matches,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
-} from './chiprij.js?v=3378d8ba96';
+} from './chiprij.js?v=bd813a7d96';
 import { colorSwatches, setBands } from './color-edits.js?v=d74eb303da';
 import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=8b3b5cb970';
 import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=f37337ef25';
-import { mountExtractBar, setPageParts } from './extract.js?v=3f3b68d0a7';
-import { kindIcon } from './kind-icons.js?v=78cc44010e';
+import { mountExtractBar, setPageParts } from './extract.js?v=05870682a7';
+import { kindIcon } from './kind-icons.js?v=7351ae6792';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
   number, unit, dimensions, longest, kindParent, kindChain, rootRank, setKindOrder,
@@ -71,7 +71,7 @@ let activeId = '';
 const colorState = new Map();
 let colorKeys = [];
 const sizeState = new Map();
-const kindState = new Map([['set', 'not']]);
+const kindState = new Map([['specials', 'not']]);
 
 const tagState = new Map();
 const lintState = new Map();
@@ -346,18 +346,18 @@ function kindSections(models, depth, splitOver = 0) {
       split = true;
     }
   }
+  const branches = new Set([...bucket.keys()].flatMap((id) => (id === WITHOUT ? [] : kindChain(id).slice(0, -1))));
   const rank = (id) => {
     if (id === WITHOUT) return [99];
     const chain = kindChain(id);
-    return [rootRank(id), ...chain.slice(1).map((k) => perNode.get(k) ?? 0)];
+    const levels = chain.slice(1).flatMap((k, i) => [i && branches.has(k) ? 1 : 0, perNode.get(k) ?? 0, k]);
+    return [rootRank(id), ...levels, chain.length > 1 ? -Infinity : Infinity];
   };
   const compare = (a, b) => {
     const ra = rank(a), rb = rank(b);
-    for (let i = 0; i < Math.max(ra.length, rb.length); i++) {
-      const d = (ra[i] ?? Infinity) - (rb[i] ?? Infinity);
-      if (d) return d;
-    }
-    return a.localeCompare(b);
+    const at = ra.findIndex((v, i) => v !== rb[i]);
+    if (at < 0) return 0;
+    return ra[at] < rb[at] ? -1 : 1;
   };
   return [...bucket.keys()].sort(compare).map((id) => ({
     id, title: kindTitle(id), color: kindColor(id), models: bucket.get(id),
@@ -407,8 +407,10 @@ function placeKinds(grid, cols) {
   while (runs.length) {
     let pick = 0;
     if (x > 0 && runs[0].cells.length > cols - x) {
-      pick = runs.reduce((best, run, i) =>
-        run.parent === runs[0].parent && run.cells.length <= cols - x && run.cells.length > (runs[best]?.cells.length ?? 0) ? i : best, -1);
+      const other = runs.findIndex((run) => run.parent !== runs[0].parent);
+      const peers = other < 0 ? runs : runs.slice(0, other);
+      pick = peers.reduce((best, run, i) =>
+        run.cells.length <= cols - x && run.cells.length > (runs[best]?.cells.length ?? 0) ? i : best, -1);
       if (pick < 0) pick = 0;
       if (runs[pick].cells.length > cols - x) { x = 0; y++; }
     }

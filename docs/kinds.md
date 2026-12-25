@@ -21,8 +21,8 @@ A kind's **description** in `catalog/data/tags.json` is its membership rule: it 
 - A kind's id is its path: the parent is the id minus its last segment, and each level adds exactly one segment without a hyphen. `catalog/tools/kinds.mjs` throws otherwise, and on an id that appears twice.
 - Every rule on a kind also holds for the kinds under it; the deepest one is read (style guide `F10`).
 - A parent holds what fits none of its children: it is "other" (`T01`).
-- `set` holds models made of two or more kinds of thing (`T11`).
-- `shared` holds models that other catalogue models reuse (fitted hardware pieces, smoke columns). It goes before `T01`.
+- `specials-set` holds models made of two or more kinds of thing (`T11`).
+- `specials-shared` holds models that other catalogue models reuse (fitted hardware pieces, smoke columns). It goes before `T01`.
 - `sweep` is a holding kind for models still to be sorted. It is not a destination.
 - **`R10`** — Every workfile has exactly one kind, a node of the tree. Checked by `lint/golden.mjs`.
 - **`R12`** — Every kind has a workfile in it or in a kind under it. Checked by `lint/golden.mjs`.
@@ -34,7 +34,7 @@ A kind's **description** in `catalog/data/tags.json` is its membership rule: it 
 | `T01` | The kind is the deepest leaf that fits: ground you walk on is `terrain-ground`, a rock set on it is `terrain-rock`. |
 | `T02` | The kind is never decided by the kit a model comes from. |
 | `T10` | Where two kinds both answer to one word, the specialised kind takes the qualified form (`warhammer`, `cookpot`); the generic one stays plain. |
-| `T11` | A model holding things of two or more kinds is a `set`. |
+| `T11` | A model holding things of two or more kinds is a `specials-set`. |
 
 - **Read the description.** A model goes where the description of the kind, and of every kind above it, lets it in.
 - **A name is not a kind.** A pack's "stage" is a construction site, its "tent" may be a market canopy. A render settles it.
@@ -76,7 +76,7 @@ Things in and on a building split by these tests:
 
 ### Top-level kinds
 
-`set`, `sym` and `shared` sit at the top level but are not real kinds: the rules below do not hold for them, and they may hold fewer models.
+`specials` holds `specials-set`, `specials-symbol` and `specials-shared`. It is not a real kind: the rules below do not hold for it, and the catalogue hides it by default. Its id is not `special`, because a material has that id.
 
 | id | rule |
 |---|---|

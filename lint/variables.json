@@ -1,6 +1,6 @@
 {
  "models": "catalog/build/catalog.json",
- "golden": { "workfiles": "kits/workfiles", "minLongest": 0.05, "texture": "Textures/colormap.png", "atlas": { "cols": 16, "rows": 4, "eps": 0.001 }, "maxCalls": 1, "except": { "R01": ["shared"], "R07": ["glass-transparent", "animation"], "R08": ["glass-transparent"], "R09": ["glass-transparent", "glow", "animation", "tba"] } },
+ "golden": { "workfiles": "kits/workfiles", "minLongest": 0.05, "texture": "Textures/colormap.png", "atlas": { "cols": 16, "rows": 4, "eps": 0.001 }, "maxCalls": 1, "except": { "R01": ["specials-shared"], "R07": ["glass-transparent", "animation"], "R08": ["glass-transparent"], "R09": ["glass-transparent", "glow", "animation", "tba"] } },
  "glass": { "tag": "glass-transparent", "band": "glass", "name": "glass", "material": { "baseColor": [0.45, 0.58, 0.65], "alpha": 0.25, "metallic": 0, "roughness": 0.5 } },
  "glow": { "tag": "special-emissive", "band": "amber", "name": "glow" },
  "kinds": "lint/kinds.json",
@@ -14,7 +14,7 @@
   { "id": "xl", "limit": null }
  ],
  "exemptTags": ["comp", "plural", "pickup", "broken", "piece"],
- "exemptKinds": ["set", "building-tower-skyscraper", "building-military-castle", "infra-platform-deck"],
+ "exemptKinds": ["specials-set", "building-work-commercial-skyscraper", "infra-platform-deck"],
  "warnBand": 0.25,
  "kit": { "warn": 1.25, "error": 1.4, "minKinds": 3 },
  "attributeKinds": { "storeys": ["building"], "style": ["building"], "grid": ["buildpart-wall-unit", "buildpart-roof-unit", "barrier-gate-gateway", "buildpart-doorway", "infra-route-tunnel", "buildpart-floor", "buildpart-pillar", "buildpart-stairs", "infra-platform", "infra-route-ramp", "infra-marker-lettering", "infra-marker-banner"] },
@@ -23,11 +23,11 @@
  "tris": { "max": 5000, "exemptTags": [], "tagFactors": { "hero": 2 } },
  "sides": { "max": 32, "exemptTags": ["hero"] },
  "mat": {
-  "exemptKinds": ["set"],
+  "exemptKinds": ["specials-set"],
   "ignoreMaterials": ["special"]
  },
  "bands": {
-  "exemptKinds": ["set"]
+  "exemptKinds": ["specials-set"]
  },
  "backface": {
   "file": "catalog/build/backfaces.json",
@@ -39,7 +39,7 @@
   "belowKept": ["vehicle", "device-householdappliance-kitchen", "device-workmachine-forge", "buildpart-stairs", "infra-route-bridge", "infra-platform", "infra-route-ramp", "infra-marker-lettering", "infra-marker-banner"]
  },
  "palette": {
-  "exemptKinds": ["set"]
+  "exemptKinds": ["specials-set"]
  },
  "ceramic": {
   "kinds": ["vessel-pot"],

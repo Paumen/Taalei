@@ -57,7 +57,7 @@ Run `node lint/kind-rules.mjs <kind>` before choosing, not after
 
 The printout's `measures` rows on `bands` are the caps that hold for the kind
 (`G11`–`G17`); give it the model's tags, or the model id, for exact numbers.
-`tag:plural` and `kind:set` are exempt. A model over its budget is worked as §7 says.
+`tag:plural` and `kind:specials-set` are exempt. A model over its budget is worked as §7 says.
 
 ## 4. Tags
 

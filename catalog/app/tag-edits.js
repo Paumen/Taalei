@@ -1,5 +1,6 @@
-import { makeChipStrip, layoutChips, syncChips, chipName, shortChipName } from './chiprij.js?v=3378d8ba96';
+import { makeChipStrip, layoutChips, syncChips, chipName, shortChipName } from './chiprij.js?v=bd813a7d96';
 import { kindParent, readStore, writeStore } from './shared.js?v=011c436410';
+import { kindIcon } from './kind-icons.js?v=7351ae6792';
 
 const STORAGE_KEY = 'taaleiland-tagedits-v1';
 
@@ -191,6 +192,7 @@ export function renderTagEditor(container, model, tagsById, options = {}) {
         full: t.name ?? t.id,
         hint: t.description,
         parent: parent?.(t) ?? null,
+        icon: t.type === 'kind' && !kindParent(t.id) ? kindIcon(t.id) : '',
       })),
       container,
       stable: compact,

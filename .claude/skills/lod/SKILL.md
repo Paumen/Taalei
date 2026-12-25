@@ -332,7 +332,7 @@ makes sense.
 Proposals:
 
 - Another kind.
-- The `set` kind.
+- The `specials-set` kind.
 - A tag such as `plural`, `scale-big`, `scale-small` or `comp`, which brings other rules
   or guidance.
 

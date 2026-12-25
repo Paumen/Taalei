@@ -415,7 +415,7 @@
     "styloo-guns/rocket-launcher",
     "styloo-guns/rocket-launcher-eyes",
     "fs-house/microwave",
-    "fs-house/stove-hood",
+    "fs-house/stove",
     "styloo-guns/grenade-smoke",
     "styloo-school/art-table-grey",
     "lpa-west/horseshoe",
@@ -1831,7 +1831,8 @@
     "fs-house/fridge",
     "fs-house/microwave",
     "fs-house/shower-curtain",
-    "fs-house/stove-hood",
+    "fs-house/stove",
+    "fs-house/extractor-hood",
     "fs-house/toilet",
     "fs-house/toilet-paper-holder",
     "fs-house/towel-rail",
@@ -8492,7 +8493,7 @@
     "emace-80s/telescope",
     "emace-80s/telescope-stand",
     "fs-house/microwave",
-    "fs-house/stove-hood",
+    "fs-house/stove",
     "fs-town/stucco-window-double-narrow",
     "fs-town/stucco-window-double-narrow-tall",
     "fs-town/stucco-window-double-wide",
@@ -20863,7 +20864,6 @@
     "isa-bakery/stand-mixer-anim",
     "isa-bakery/stand-mixer",
     "cooking-assets/toaster-oven",
-    "taalei-kit/popcorn-machine",
     "sq-fastfood/fryer-bank"
    ]
   },
@@ -20871,7 +20871,7 @@
    "id": "device-householdappliance-heating",
    "name": "Heating",
    "type": "kind",
-   "description": "Power: always. Climate: air conditioners, fans, smoke detectors. Not: radiators (→ buildpart-fixed).",
+   "description": "Climate: radiators, air conditioners, fans, smoke detectors.",
    "models": [
     "3dm-city/ac-unit",
     "quat-cyberpunk/ac-stacked",
@@ -20885,7 +20885,9 @@
     "household/ceiling-fan",
     "ken-furniture/ceiling-fan-anim",
     "ken-furniture/ceiling-fan",
-    "lpa-home/ceiling-fan"
+    "lpa-home/ceiling-fan",
+    "lpa-home/radiator-a",
+    "lpa-home/radiator-b"
    ]
   },
   {
@@ -20993,7 +20995,7 @@
    ]
   },
   {
-   "id": "resource-material-part-electrical-circuit",
+   "id": "resource-material-electrical-circuit",
    "name": "Circuit",
    "type": "kind",
    "description": "Loose electronic part: circuit board, microchip, memory module, ssd.",
@@ -21024,13 +21026,20 @@
    "id": "device-consumerelectronics-audio",
    "name": "Audio",
    "type": "kind",
-   "description": "Power: some. Audio device with no leaf that fits: turntable, gramophone, mixing desk, DJ booth.",
+   "description": "Power: some. Audio devices: players, speakers, microphones, phones, radios.",
+   "models": []
+  },
+  {
+   "id": "device-consumerelectronics-audio-player",
+   "name": "Audio player",
+   "type": "kind",
+   "description": "Power: some. Plays recorded music: turntable, gramophone, and their records.",
    "models": [
-    "rgp-vintage/gramophone",
-    "rgp-vintage/gramophone-record",
-    "taalei-kit/turntable",
+    "taalei-kit/turntable-retro",
     "taalei-kit/turntable-dj",
-    "taalei-kit/turntable-retro"
+    "taalei-kit/turntable",
+    "rgp-vintage/gramophone",
+    "rgp-vintage/gramophone-record"
    ]
   },
   {
@@ -21198,7 +21207,6 @@
     "ken-arcade/dance-machine",
     "ken-arcade/pinball",
     "ken-arcade/slot-machine",
-    "ken-arcade/ticket-machine",
     "sq-arcade/air-hockey-table",
     "sq-arcade/arcade-cocktail",
     "sq-arcade/arcade-upright-alpha",
@@ -21443,10 +21451,10 @@
    ]
   },
   {
-   "id": "vessel-pack-drink",
-   "name": "Drink",
+   "id": "food-dairy-milk",
+   "name": "Milk",
    "type": "kind",
-   "description": "carton, milk carton, drink carton, juice carton",
+   "description": "Milk or milk drink in its carton.",
    "models": [
     "food-pack-2/milk-carton",
     "food-pack-2/milk-carton-chocolate",
@@ -21614,7 +21622,6 @@
     "ken-food/barrel",
     "nature-assets/barrel-dark",
     "nature-assets/barrel-light",
-    "rgp-explosives/barrel-tnt",
     "rgp-medieval/barrel",
     "rgp-medieval/barrel-open",
     "lpa-west/barrel-a",
@@ -22712,8 +22719,7 @@
     "m3-base/chunky-loafer",
     "m3-base/sheepskin-boot",
     "m3-base/stylized-boot",
-    "m3-base/wellington-boot",
-    "mint/swim-fins"
+    "m3-base/wellington-boot"
    ]
   },
   {
@@ -22855,10 +22861,6 @@
     "kay-mixed/taco",
     "ken-food/taco",
     "kay-food/food-dinner",
-    "kay-holiday/plate-cookies",
-    "food-pack-2/cookies-plate",
-    "food-pack-2/cookies-chocolate-plate",
-    "food-pack-2/cookies-chips-plate",
     "ken-food/styrofoam-dinner",
     "ken-food/chinese"
    ]
@@ -23040,8 +23042,7 @@
     "isa-food/cinnamon-roll",
     "isa-bakery/cream-puff",
     "isa-bakery/pretzel",
-    "food-pack-2/cinnamon-roll",
-    "quat-sushi/gyoza"
+    "food-pack-2/cinnamon-roll"
    ]
   },
   {
@@ -23262,7 +23263,7 @@
    "id": "food-meal-sushi",
    "name": "Sushi",
    "type": "kind",
-   "description": "sushi, sashimi",
+   "description": "Sushi, sashimi, gyoza.",
    "models": [
     "quat-food/sushi-nigiri-1",
     "ken-food/sushi-egg",
@@ -23286,7 +23287,8 @@
     "quat-sushi/onigiri",
     "quat-sushi/crabsticks",
     "ken-food/rice-ball",
-    "styloo-food/sushi-board-full"
+    "styloo-food/sushi-board-full",
+    "quat-sushi/gyoza"
    ]
   },
   {
@@ -23341,7 +23343,7 @@
    "id": "food-dairy",
    "name": "Dairy",
    "type": "kind",
-   "description": "Dairy food, with yogurt and cheese in their own leaves.",
+   "description": "Dairy food, with milk, yogurt and cheese in their own leaves.",
    "models": []
   },
   {
@@ -24014,7 +24016,6 @@
     "quat-medieval/bench-2",
     "quat-sushi/bench",
     "rgp-medieval/bench",
-    "sq-rink/cubby-bench",
     "emace-village/bench-draped",
     "emace-village/bench",
     "3dm-scifi/bench",
@@ -24030,8 +24031,6 @@
     "loaf-furniture/bench-5",
     "loaf-furniture/bench-6",
     "loaf-furniture/bench-7",
-    "taalei-kit/piano-bench-black",
-    "taalei-kit/piano-bench-chestnut",
     "ken-skate/benches"
    ]
   },
@@ -24514,13 +24513,11 @@
    "type": "kind",
    "description": "Open rack for holding goods or gear: ball or dumbbell rack.",
    "models": [
-    "taalei-kit/ball-rack",
     "styloo-school/shelf-cart",
     "m3-base/wine-rack-01",
     "m3-base/wine-rack-02",
     "isa-kitchen/dishrack",
     "kay-food/dishrack",
-    "m3-base/letter-rack-01",
     "rgp-medieval/drying-rack-a",
     "rgp-medieval/drying-rack-b",
     "emace-village/sheet-stand",
@@ -24564,7 +24561,7 @@
    "id": "householdfurnishing-furniture-storage-shopfitting",
    "name": "Shop fittings",
    "type": "kind",
-   "description": "Empty shop fitting that shows goods for sale: display table, display case, rack, mannequin, shop counter. Not: with goods on it (→ set-display), powered machines, household shelves.",
+   "description": "Empty shop fitting that shows goods for sale: display table, display case, rack, mannequin, shop counter. Not: with goods on it (→ specials-set-display), powered machines, household shelves.",
    "models": [
     "ken-market/display-small",
     "m3-base/display-table-01",
@@ -24794,7 +24791,8 @@
     "kay-food/extractor-hood",
     "ken-furniture/hood-large",
     "ken-furniture/hood-modern",
-    "styloo-furniture/extractor-hood"
+    "styloo-furniture/extractor-hood",
+    "fs-house/extractor-hood"
    ]
   },
   {
@@ -24844,7 +24842,7 @@
     "sq-fastfood/griddle-station",
     "household/stove",
     "quat-interior/oven",
-    "fs-house/stove-hood",
+    "fs-house/stove",
     "cooking-assets/oven"
    ]
   },
@@ -25620,7 +25618,6 @@
     "western/lantern",
     "lpa-west/lantern",
     "quat-cyberpunk/light-square",
-    "taalei-kit/red-paper-lantern",
     "mint/iron-lantern"
    ]
   },
@@ -25683,8 +25680,7 @@
     "quat-interior/table-lamp-c",
     "quat-interior/desk-lamp",
     "m3-base/desk-lamp",
-    "bedroom/table-lamp",
-    "mint/golden-genie-lamp"
+    "bedroom/table-lamp"
    ]
   },
   {
@@ -25929,7 +25925,7 @@
    ]
   },
   {
-   "id": "resource-key",
+   "id": "resource-material-metal-key",
    "name": "Key",
    "type": "kind",
    "description": "Key or ring of keys.",
@@ -26021,14 +26017,7 @@
    ]
   },
   {
-   "id": "resource-material-raw-metal",
-   "name": "Metal",
-   "type": "kind",
-   "description": "nugget, ore lump",
-   "models": []
-  },
-  {
-   "id": "resource-material-stock-bar",
+   "id": "resource-material-metal-bar",
    "name": "Metal bar",
    "type": "kind",
    "description": "Worked metal stock: bars, rods, twisted bars, beams and profiles, alone or stacked.",
@@ -26047,7 +26036,7 @@
    ]
   },
   {
-   "id": "resource-material-stock-ingot",
+   "id": "resource-material-metal-ingot",
    "name": "Ingot",
    "type": "kind",
    "description": "ingot, bar (metal), gold bar, ingot stack",
@@ -26074,10 +26063,10 @@
    ]
   },
   {
-   "id": "resource-material-raw-metal-nugget",
-   "name": "Nugget",
+   "id": "resource-material-metal-raw",
+   "name": "Raw metal",
    "type": "kind",
-   "description": "nugget, ore lump",
+   "description": "Loose nugget of metal. Not: rock with metal in it (→ resource-material-ore).",
    "models": [
     "kay-resources/copper-nugget-large",
     "kay-resources/copper-nugget-medium",
@@ -26090,15 +26079,11 @@
     "kay-resources/iron-nugget-large",
     "kay-resources/iron-nugget-medium",
     "kay-resources/iron-nugget-small",
-    "kay-resources/iron-nuggets",
-    "quat-town/ore-gold-a",
-    "quat-town/ore-gold-b",
-    "quat-town/ore-gold-c",
-    "wizp-asia/ore-gold"
+    "kay-resources/iron-nuggets"
    ]
   },
   {
-   "id": "resource-material-stock-brick",
+   "id": "resource-material-stone-brick",
    "name": "Brick",
    "type": "kind",
    "description": "brick (loose), cut block, breeze block, brick bond sample",
@@ -26137,7 +26122,7 @@
    ]
   },
   {
-   "id": "resource-material-raw-hide",
+   "id": "resource-material-textile-hide",
    "name": "Hide",
    "type": "kind",
    "description": "hide, leather, hide roll, pelt",
@@ -26152,7 +26137,7 @@
    ]
   },
   {
-   "id": "resource-material-raw-log",
+   "id": "resource-material-wood-log",
    "name": "Log",
    "type": "kind",
    "description": "log (cut), timber, firewood, cordwood",
@@ -26196,7 +26181,7 @@
    ]
   },
   {
-   "id": "resource-material-stock-plank",
+   "id": "resource-material-wood-plank",
    "name": "Plank",
    "type": "kind",
    "description": "plank (stock), board (loose)",
@@ -26231,14 +26216,14 @@
    ]
   },
   {
-   "id": "resource-material-raw-crop",
+   "id": "resource-material-crop",
    "name": "Crop",
    "type": "kind",
    "description": "Harvested field crop kept as stock: wheat, hay.",
    "models": []
   },
   {
-   "id": "resource-material-raw-crop-wheat",
+   "id": "resource-material-crop-wheat",
    "name": "Wheat",
    "type": "kind",
    "description": "wheat",
@@ -26252,7 +26237,7 @@
    ]
   },
   {
-   "id": "resource-material-raw-crop-hay",
+   "id": "resource-material-crop-hay",
    "name": "Hay",
    "type": "kind",
    "description": "haystack, hay, hay bale",
@@ -26311,64 +26296,97 @@
    "id": "weapon-explosives",
    "name": "Explosive",
    "type": "kind",
-   "description": "grenade, bomb, dynamite, landmine, claymore, molotov, c4",
+   "description": "Explodes, with no leaf that fits: C4, pipe bomb, molotov, nuclear bomb, TNT barrel.",
    "models": [
-    "3dm-guns/at-mine",
     "3dm-guns/c4",
-    "3dm-guns/claymore",
-    "3dm-guns/flashbang",
-    "3dm-guns/frag-grenade",
-    "3dm-guns/m24-grenade",
     "3dm-guns/nuclear-bomb",
     "3dm-guns/pipe-bomb",
-    "3dm-guns/smoke-grenade",
+    "zombie-weapons/gas-can-bomb",
+    "zombie-weapons/molotov",
+    "rgp-explosives/barrel-tnt"
+   ]
+  },
+  {
+   "id": "weapon-explosives-blackpowder",
+   "name": "Black powder",
+   "type": "kind",
+   "description": "Round bomb with a fuse.",
+   "models": [
     "kay-adventurers/smokebomb",
-    "kay-minigame/bomb-red",
-    "kay-minigame/bomb",
-    "kay-platformer/bomb-striped",
-    "kay-platformer/bomb",
-    "ken-blaster/grenade-a",
-    "ken-blaster/grenade-b",
-    "lpa-west/dynamite-a",
-    "lpa-west/dynamite-b",
-    "m3-base/dynamite-stick-bundle",
-    "m3-base/dynamite-stick",
-    "quat-essentials/grenade",
-    "quat-essentials/mine",
-    "quat-pirate/bomb",
-    "quat-scifi/grenade",
-    "quat-shoot/grenade-fire",
-    "quat-shoot/grenade",
     "rgp-explosives/bomb-a",
     "rgp-explosives/bomb-b",
     "rgp-explosives/bomb-c",
+    "quat-pirate/bomb",
+    "kay-platformer/bomb",
+    "kay-platformer/bomb-striped",
+    "kay-minigame/bomb",
+    "kay-minigame/bomb-red"
+   ]
+  },
+  {
+   "id": "weapon-explosives-mine",
+   "name": "Mine",
+   "type": "kind",
+   "description": "Set down and goes off when someone comes near: landmine, claymore.",
+   "models": [
+    "3dm-guns/at-mine",
     "rgp-explosives/claymore",
-    "rgp-explosives/dynamite-a",
-    "rgp-explosives/dynamite-b",
+    "3dm-guns/claymore",
+    "quat-essentials/mine"
+   ]
+  },
+  {
+   "id": "weapon-explosives-dynamite",
+   "name": "Dynamite",
+   "type": "kind",
+   "description": "Sticks of dynamite, single or bundled, with a fuse or a timer.",
+   "models": [
+    "m3-base/dynamite-stick",
+    "m3-base/dynamite-stick-bundle",
     "rgp-explosives/dynamite-bundle-a",
     "rgp-explosives/dynamite-bundle-b",
+    "rgp-explosives/dynamite-a",
+    "rgp-explosives/dynamite-b",
     "rgp-explosives/dynamite-c",
     "rgp-explosives/dynamite-d",
-    "rgp-explosives/grenade-stick",
-    "styloo-guns/grenade-incendiary",
-    "styloo-guns/grenade-pineapple",
-    "styloo-guns/grenade-smoke",
-    "styloo-guns/grenade",
-    "zombie-weapons/gas-can-bomb",
-    "zombie-weapons/grenade",
-    "zombie-weapons/molotov",
+    "lpa-west/dynamite-a",
+    "lpa-west/dynamite-b",
     "zombie-weapons/time-bomb"
    ]
   },
   {
-   "id": "resource-consumable-ammo",
+   "id": "weapon-explosives-grenade",
+   "name": "Grenade",
+   "type": "kind",
+   "description": "Thrown by hand: frag, smoke, flash, incendiary and stick grenades.",
+   "models": [
+    "quat-shoot/grenade",
+    "quat-shoot/grenade-fire",
+    "3dm-guns/frag-grenade",
+    "3dm-guns/flashbang",
+    "3dm-guns/smoke-grenade",
+    "ken-blaster/grenade-a",
+    "ken-blaster/grenade-b",
+    "styloo-guns/grenade-incendiary",
+    "styloo-guns/grenade-smoke",
+    "zombie-weapons/grenade",
+    "styloo-guns/grenade",
+    "styloo-guns/grenade-pineapple",
+    "3dm-guns/m24-grenade",
+    "rgp-explosives/grenade-stick",
+    "quat-scifi/grenade",
+    "quat-essentials/grenade"
+   ]
+  },
+  {
+   "id": "weapon-ammo",
    "name": "Ammo",
    "type": "kind",
    "description": "bullet, magazine, clip (ammo), arrowhead, cannonball, catapult ball, ballista bolt",
    "models": []
   },
   {
-   "id": "resource-consumable-ammo-ball",
+   "id": "weapon-ammo-ball",
    "name": "Ball",
    "type": "kind",
    "description": "Cannonballs and thrown stones for siege engines.",
@@ -26381,7 +26399,7 @@
    ]
   },
   {
-   "id": "resource-consumable-ammo-bullet",
+   "id": "weapon-ammo-bullet",
    "name": "Bullet",
    "type": "kind",
    "description": "Bullets, clips and magazines.",
@@ -26397,7 +26415,7 @@
    ]
   },
   {
-   "id": "resource-consumable-ammo-arrow",
+   "id": "weapon-ammo-arrow",
    "name": "Arrow",
    "type": "kind",
    "description": "Arrows, bolts, darts and arrowheads.",
@@ -26468,19 +26486,11 @@
    "id": "sports-sport-gear",
    "name": "Sport gear",
    "type": "kind",
-   "description": "bat, golf club, hockey stick, frisbee, table tennis paddle, bowling pin, dart, goal, skateboard",
+   "description": "Sport gear with no leaf that fits: bowling pins, goal, skateboards. Not: water sport gear (→ sports-sport-watersport).",
    "models": [
-    "household/baseball-bat",
-    "m3-base/baseball-bat",
-    "m3-base/cricket-bat",
-    "zombie-weapons/golf-club",
-    "zombie-weapons/hockey-stick",
-    "isa-picnic/frisbee",
-    "m3-base/table-tennis-paddle",
     "m3-base/bowling-pin",
     "sq-bowling/bowling-pin",
     "sq-bowling/pin-formation",
-    "m3-base/dart",
     "m3-base/rugby-goal",
     "ken-skate/skateboard",
     "m3-base/skateboard-deck",
@@ -26497,16 +26507,26 @@
     "kay-mixed/rollerskate-pair",
     "sq-rink/skates-pair-a",
     "sq-rink/skates-pair-b",
-    "household/trophy",
-    "ken-arena/trophy",
-    "m3-base/trophy",
-    "taalei-kit/trophy",
     "western/pool-table",
-    "styloo-school/table-tennis",
-    "sq-arcade/air-hockey-gear",
-    "sq-pool/lifeguard-chair",
+    "styloo-school/table-tennis"
+   ]
+  },
+  {
+   "id": "sports-sport-gear-handheld",
+   "name": "Handheld",
+   "type": "kind",
+   "description": "Sport gear held, swung, thrown or slid by hand: bats, clubs, paddles, darts, frisbee, curling stone. Not: balls.",
+   "models": [
+    "m3-base/cricket-bat",
+    "zombie-weapons/hockey-stick",
+    "zombie-weapons/golf-club",
+    "m3-base/dart",
+    "m3-base/baseball-bat",
+    "household/baseball-bat",
+    "isa-picnic/frisbee",
     "taalei-kit/curling-stone",
-    "sq-pool/lane-ropes"
+    "m3-base/table-tennis-paddle",
+    "sq-arcade/air-hockey-gear"
    ]
   },
   {
@@ -26528,13 +26548,8 @@
    "id": "device-commercialmachine-kiosk",
    "name": "Kiosk",
    "type": "kind",
-   "description": "Power: always. atm, pay kiosk, self-checkout, ticket eater, bottle return machine, parking meter, vending machine, gacha machine",
+   "description": "Power: always. Sells or serves by itself: vending machine, gacha machine, popcorn machine, phone booth, gas pump. Not: machines that only handle payment (→ device-commercialmachine-transaction).",
    "models": [
-    "3dm-city/atm",
-    "sq-carwash/pay-kiosk",
-    "sq-arcade/ticket-eater",
-    "ken-market/bottle-return-machine",
-    "3dm-city-2/parking-meter",
     "ken-arcade/vending-machine",
     "styloo-school/vending-machine",
     "ken-market/gacha-machine",
@@ -26543,8 +26558,8 @@
     "taalei-kit/phone-booth-wooden",
     "taalei-kit/phone-booth",
     "3dm-city/payphone",
-    "ken-market/self-checkout",
-    "taalei-kit/gas-pump"
+    "taalei-kit/gas-pump",
+    "taalei-kit/popcorn-machine"
    ]
   },
   {
@@ -26616,11 +26631,12 @@
     "dungeon-2/crusher",
     "kay-minigame/swiper",
     "kay-minigame/swiper-double",
-    "kay-minigame/swiper-long"
+    "kay-minigame/swiper-long",
+    "kay-dun-2/floor-tile-big-spikes"
    ]
   },
   {
-   "id": "resource-material-part-lever",
+   "id": "resource-material-lever",
    "name": "Lever",
    "type": "kind",
    "description": "Lever pulled or pushed by hand, standing on the floor or fixed to a wall.",
@@ -26639,7 +26655,7 @@
    ]
   },
   {
-   "id": "resource-material-part-electrical-switch",
+   "id": "resource-material-electrical-switch",
    "name": "Switch",
    "type": "kind",
    "description": "Switches you press or step on: buttons, floor buttons, pressure plates, pads.",
@@ -26879,12 +26895,7 @@
    "name": "Field",
    "type": "kind",
    "description": "Tool swung or pushed with both hands on a long shaft.",
-   "models": [
-    "fs-town/boat-oars-a",
-    "fs-town/boat-oars-b",
-    "quat-survival/raft-paddle",
-    "mint/wooden-canoe-paddle"
-   ]
+   "models": []
   },
   {
    "id": "handheldtool-field-rake",
@@ -26989,7 +27000,7 @@
    ]
   },
   {
-   "id": "resource-material-part-fastener",
+   "id": "resource-material-fastener",
    "name": "Fastener",
    "type": "kind",
    "description": "screw, nail, bolt, pin, tent peg, clothes peg",
@@ -27011,7 +27022,7 @@
    ]
   },
   {
-   "id": "resource-material-part-chain",
+   "id": "resource-material-metal-chain",
    "name": "Chain",
    "type": "kind",
    "description": "Chain coil, hanging chain, single links and shackles.",
@@ -27030,10 +27041,10 @@
    ]
   },
   {
-   "id": "resource-material-part-hook",
+   "id": "resource-material-metal-hook",
    "name": "Hook",
    "type": "kind",
-   "description": "Hook to hang things from, meat hook, or a fishing lure with its hook.",
+   "description": "Hook to hang things from or catch with: meat hook, fishing hook, anchor. Not: fishing lures (→ sports-sport-watersport).",
    "models": [
     "rgp-medieval/hook",
     "rgp-medieval/meat-hook",
@@ -27042,17 +27053,11 @@
     "m3-base/fishing-hook-01",
     "quat-pirate/anchor",
     "m3-base/anchor-01",
-    "quat-fishing/lure-a",
-    "quat-fishing/lure-b",
-    "quat-fishing/lure-c",
-    "quat-fishing/lure-d",
-    "quat-fishing/lure-e",
-    "quat-fishing/lure-f",
     "m3-base/double-coat-hook-01"
    ]
   },
   {
-   "id": "resource-material-stock-rope",
+   "id": "resource-material-textile-rope",
    "name": "Rope",
    "type": "kind",
    "description": "Rope coil, bundle, hanging rope, net or cable drum.",
@@ -27130,40 +27135,10 @@
    ]
   },
   {
-   "id": "vehicle-land-steamtrain",
-   "name": "Steam train",
-   "type": "kind",
-   "description": "Vehicle running on rails pulled by steam or not powered: steam locomotive, railway carriage, freight wagon. Electric and diesel ones are under Motor rail.",
-   "models": [
-    "ken-train/carriage-box",
-    "ken-train/carriage-coal",
-    "ken-train/carriage-container-blue",
-    "ken-train/carriage-container-green",
-    "ken-train/carriage-container-red",
-    "ken-train/carriage-dirt",
-    "ken-train/carriage-flatbed-wood",
-    "ken-train/carriage-flatbed",
-    "ken-train/carriage-lumber",
-    "ken-train/carriage-tank-large",
-    "ken-train/carriage-tank",
-    "ken-train/carriage-wood",
-    "ken-train/locomotive-a",
-    "ken-train/locomotive-b",
-    "ken-train/locomotive-c",
-    "ken-train/locomotive-passenger-a",
-    "ken-train/locomotive-passenger-b",
-    "ken-train/locomotive-a-train",
-    "ken-train/locomotive-b-passenger-train",
-    "fs-terrain/cave-prop-minecart",
-    "wizp-mediev/minecart",
-    "wizp-mediev/minecart-ore"
-   ]
-  },
-  {
    "id": "vehicle-land-train",
    "name": "Train",
    "type": "kind",
-   "description": "Rail vehicle driven by electric or diesel power: electric or diesel train, tram, subway, bullet train, monorail.",
+   "description": "Rail vehicle: steam, diesel or electric locomotive, carriage, freight wagon, tram, subway, monorail, minecart.",
    "models": [
     "ken-space/monorail-train-box",
     "ken-space/monorail-train-cargo",
@@ -27200,7 +27175,29 @@
     "ken-train/train-electric-square-b",
     "ken-train/train-electric-square-c",
     "ken-train/train-electric-subway-b",
-    "ken-train/train-electric-subway-c"
+    "ken-train/train-electric-subway-c",
+    "ken-train/carriage-box",
+    "ken-train/carriage-coal",
+    "ken-train/carriage-container-blue",
+    "ken-train/carriage-container-green",
+    "ken-train/carriage-container-red",
+    "ken-train/carriage-dirt",
+    "ken-train/carriage-flatbed-wood",
+    "ken-train/carriage-flatbed",
+    "ken-train/carriage-lumber",
+    "ken-train/carriage-tank-large",
+    "ken-train/carriage-tank",
+    "ken-train/carriage-wood",
+    "ken-train/locomotive-a",
+    "ken-train/locomotive-b",
+    "ken-train/locomotive-c",
+    "ken-train/locomotive-passenger-a",
+    "ken-train/locomotive-passenger-b",
+    "ken-train/locomotive-a-train",
+    "ken-train/locomotive-b-passenger-train",
+    "fs-terrain/cave-prop-minecart",
+    "wizp-mediev/minecart",
+    "wizp-mediev/minecart-ore"
    ]
   },
   {
@@ -27437,7 +27434,7 @@
    "id": "vehicle-land-cart",
    "name": "Cart",
    "type": "kind",
-   "description": "cart, wagon, carriage",
+   "description": "Cart, wagon or carriage pulled by an animal or by hand, open or covered.",
    "models": [
     "fs-town/cart-a-barrels",
     "fs-town/cart-a",
@@ -27455,15 +27452,7 @@
     "ken-town/cart-high",
     "ken-town/cart-high-empty",
     "quat-ruins/cart",
-    "valley/chariot"
-   ]
-  },
-  {
-   "id": "vehicle-land-wagon",
-   "name": "Wagon",
-   "type": "kind",
-   "description": "covered wagon, prairie wagon, conestoga",
-   "models": [
+    "valley/chariot",
     "lpa-west/cart-c",
     "western/cart-covered",
     "lpa-west/stagecoach"
@@ -27539,14 +27528,14 @@
    ]
   },
   {
-   "id": "resource-material-part-wheel",
+   "id": "resource-material-wheel",
    "name": "Wheel",
    "type": "kind",
    "description": "wheel",
    "models": []
   },
   {
-   "id": "resource-material-part-wheel-wooden",
+   "id": "resource-material-wheel-wooden",
    "name": "Wooden wheel",
    "type": "kind",
    "description": "wooden wheel, cartwheel",
@@ -27560,7 +27549,7 @@
    ]
   },
   {
-   "id": "resource-material-part-wheel-rubber",
+   "id": "resource-material-wheel-rubber",
    "name": "Rubber wheel",
    "type": "kind",
    "description": "tire, tyre, tire stack",
@@ -28102,16 +28091,13 @@
     "3dm-guns/luger",
     "3dm-guns/makarov",
     "quat-pirate/shotgun-double",
-    "kay-minigame/blaster-azure",
-    "kay-minigame/blaster-amber",
     "quat-essentials/pistol",
     "quat-guns/revolver",
     "quat-guns/revolver-ribbed",
     "quat-guns/revolver-steel",
     "quat-shoot/revolver",
     "quat-shoot/revolver-short",
-    "zombie-weapons/revolver",
-    "mint/cartoon-ray-gun"
+    "zombie-weapons/revolver"
    ]
   },
   {
@@ -28185,16 +28171,18 @@
     "lpa-west/horseshoe",
     "m3-base/horse-shoe",
     "household/piggy-bank",
-    "m3-base/boat-ornament",
     "taalei-kit/ornament",
     "styloo-school/molecule-model",
     "m3-base/bronze-elliptical-leaf",
-    "taalei-kit/lifebuoy",
     "mint/origami-paper-crane",
-    "mint/lifebuoy-ring",
     "mint/crystal-ball-on-stand",
     "taalei-kit/crystal-ball",
-    "mint/wind-chimes"
+    "mint/wind-chimes",
+    "mint/golden-genie-lamp",
+    "taalei-kit/red-paper-lantern",
+    "m3-base/wooden-rose-arch",
+    "mint/wooden-garden-arbor",
+    "m3-base/rose-arch"
    ]
   },
   {
@@ -28499,25 +28487,45 @@
    "id": "biota-fauna",
    "name": "Fauna",
    "type": "kind",
-   "description": "octopus, crab, lobster, frog, snail, worm",
+   "description": "Animals with no leaf that fits: crab, lobster, spider, worm.",
    "color": "#3e8fd0",
    "models": [
     "quat-fishing/worm",
-    "quat-ocean/octopus",
     "quat-ocean/lobster",
     "quat-ocean/crab",
-    "quat-ocean/squid",
-    "mint/spider-anatomy-model",
+    "mint/spider-anatomy-model"
+   ]
+  },
+  {
+   "id": "biota-fauna-reptile",
+   "name": "Reptile",
+   "type": "kind",
+   "description": "Turtle, snake, lizard, or a part of one.",
+   "models": [
+    "mint/archelon",
+    "m3-base/rattlesnake-head",
+    "m3-base/forked-tongue",
+    "quat-ocean/turtle",
+    "mint/basilisk-lizard"
+   ]
+  },
+  {
+   "id": "biota-fauna-mollusc",
+   "name": "Mollusc",
+   "type": "kind",
+   "description": "Octopus and squid. Not: empty shells (→ terrain-remains-shell).",
+   "models": [
+    "mint/blue-ringed-octopus",
     "mint/giant-pacific-octopus",
-    "mint/alien-egg-pod",
-    "mint/blue-ringed-octopus"
+    "quat-ocean/octopus",
+    "quat-ocean/squid"
    ]
   },
   {
    "id": "biota-fauna-fantasy",
    "name": "Fantasy",
    "type": "kind",
-   "description": "dragon, alien, monster",
+   "description": "Dragon, alien, monster, and their eggs.",
    "models": [
     "quat-megakit/alien-scolitex",
     "taalei-kit/dragon-chestnut",
@@ -28525,71 +28533,90 @@
     "taalei-kit/dragon-sienna",
     "taalei-kit/dragon-umber",
     "quat-pirate/tentacle",
-    "mint/kraken-sea-monster"
+    "mint/kraken-sea-monster",
+    "mint/alien-egg-pod"
    ]
   },
   {
    "id": "biota-fauna-amphibian",
    "name": "Amphibian",
    "type": "kind",
-   "description": "frog, turtle, snake",
+   "description": "Frogs.",
    "models": [
     "aq-pond/green-frog",
     "aq-pond/yellow-frog",
     "aq-pond/frog-a",
     "aq-pond/frog-b",
-    "m3-base/rattlesnake-head",
-    "m3-base/forked-tongue",
-    "quat-ocean/turtle",
-    "mint/archelon",
     "mint/green-tree-frog",
-    "mint/poison-dart-frog",
-    "mint/basilisk-lizard"
+    "mint/poison-dart-frog"
    ]
   },
   {
    "id": "biota-fauna-mammal",
    "name": "Mammal",
    "type": "kind",
-   "description": "mammal, dog, horse, pig, sheep, whale, dolphin",
+   "description": "Mammals with no leaf that fits: elephant, mastodon, kangaroo, squirrel.",
    "models": [
-    "quat-apocalypse/dog-pug",
-    "quat-apocalypse/dog-shepherd",
-    "quat-fish/dolphin",
-    "quat-fish/whale",
-    "rgp-medieval/horse",
-    "rgp-medieval/pig",
-    "rgp-medieval/sheep",
-    "quat-ocean/seal",
-    "quat-ocean/whale",
-    "valley/camel-saddled",
-    "valley/camel",
     "valley/elephant",
-    "valley/giraffe",
     "valley/kangaroo",
-    "taalei-kit/fox",
     "taalei-kit/squirrel",
-    "mint/american-mastodon",
-    "mint/polar-bear-cub",
-    "quat-animals/alpaca",
+    "mint/american-mastodon"
+   ]
+  },
+  {
+   "id": "biota-fauna-mammal-marine",
+   "name": "Marine",
+   "type": "kind",
+   "description": "Mammal that lives in the sea: whale, dolphin, seal.",
+   "models": [
+    "quat-ocean/whale",
+    "quat-fish/whale",
+    "quat-ocean/seal",
+    "quat-fish/dolphin"
+   ]
+  },
+  {
+   "id": "biota-fauna-mammal-carnivore",
+   "name": "Carnivore",
+   "type": "kind",
+   "description": "Land predator: dog, wolf, fox. Not: seals (→ biota-fauna-mammal-marine).",
+   "models": [
+    "quat-animals/wolf",
+    "quat-animals/husky",
+    "taalei-kit/fox",
+    "quat-animals/fox",
+    "quat-animals/shiba-inu",
+    "quat-apocalypse/dog-shepherd",
+    "quat-apocalypse/dog-pug"
+   ]
+  },
+  {
+   "id": "biota-fauna-mammal-hoofed",
+   "name": "Hoofed",
+   "type": "kind",
+   "description": "Mammal on hooves or that chews the cud: horse, cow, sheep, pig, deer, camel, giraffe.",
+   "models": [
     "quat-animals/bull",
+    "valley/camel",
+    "valley/camel-saddled",
     "quat-animals/cow",
     "quat-animals/deer",
     "quat-animals/donkey",
-    "quat-animals/fox",
+    "rgp-medieval/horse",
     "quat-animals/horse",
-    "quat-animals/husky",
-    "quat-animals/shiba-inu",
-    "quat-animals/stag",
     "quat-animals/horse-white",
-    "quat-animals/wolf"
+    "valley/giraffe",
+    "quat-animals/stag",
+    "rgp-medieval/sheep",
+    "rgp-medieval/pig",
+    "quat-animals/alpaca"
    ]
   },
   {
    "id": "biota-fauna-fish",
    "name": "Fish",
    "type": "kind",
-   "description": "fish, ray",
+   "description": "Bony fish. Not: sharks and rays (→ biota-fauna-fish-chondrichthyes).",
    "models": [
     "quat-fishing/anglerfish",
     "quat-fishing/piranha",
@@ -28614,9 +28641,7 @@
     "styloo-farm/fish",
     "styloo-farm/fish-tan",
     "styloo-farm/fish-umber",
-    "quat-ocean/eel",
-    "quat-fish/manta-ray",
-    "quat-ocean/stingray"
+    "quat-ocean/eel"
    ]
   },
   {
@@ -28642,15 +28667,17 @@
    ]
   },
   {
-   "id": "biota-fauna-fish-shark",
-   "name": "Shark",
+   "id": "biota-fauna-fish-chondrichthyes",
+   "name": "Chondrichthyes",
    "type": "kind",
-   "description": "shark, hammerhead",
+   "description": "Fish with a skeleton of cartilage: sharks and rays.",
    "models": [
     "quat-pirate/shark",
     "quat-fish/shark",
     "quat-ocean/shark-hammerhead",
-    "styloo-farm/shark"
+    "styloo-farm/shark",
+    "quat-ocean/stingray",
+    "quat-fish/manta-ray"
    ]
   },
   {
@@ -29938,7 +29965,11 @@
     "m3-base/paving-circle",
     "m3-base/sun-paving-circle",
     "m3-base/stone-tile-arrangement-01",
-    "m3-base/stone-tile-arrangement-02"
+    "m3-base/stone-tile-arrangement-02",
+    "wizp-fish/jetty-deck",
+    "emace-village/plank-path",
+    "emace-village/plank-platform",
+    "rgp-asia/walkway"
    ]
   },
   {
@@ -30139,7 +30170,8 @@
     "ken-roads/road-end",
     "ken-roads/road-intersection-path",
     "ken-roads/road-split",
-    "ken-roads/road-straight-half"
+    "ken-roads/road-straight-half",
+    "ken-roads/road-bridge"
    ]
   },
   {
@@ -30175,8 +30207,6 @@
     "ken-train/railroad-straight-skew-right",
     "ken-train/track-detailed",
     "ken-train/track-single-detailed",
-    "m3-base/bull-head-rail",
-    "m3-base/flat-bottom-rail",
     "fs-terrain/cave-prop-railway-bumpstop"
    ]
   },
@@ -30237,10 +30267,8 @@
     "wizp-asia/bridge-wood",
     "rgp-medieval/bridge-planks",
     "rgp-medieval/bridge",
-    "rgp-asia/walkway",
     "architecture/bridge",
-    "avra-nature/bridge-plank",
-    "ken-roads/road-bridge"
+    "avra-nature/bridge-plank"
    ]
   },
   {
@@ -30341,9 +30369,6 @@
    "type": "kind",
    "description": "Ladder fixed in place to climb: pool ladder, wall ladder, ladder section bolted to a structure. Not: loose ladders and stepladders (→ portable-ladder).",
    "models": [
-    "sq-pool/pool-ladder",
-    "m3-base/pool-ladder-01",
-    "m3-base/pool-ladder-02",
     "ken-proto/ladder",
     "ken-proto/ladder-top",
     "ken-forest-mini/ladder",
@@ -30867,9 +30892,7 @@
     "quat-megakit/platform-simple",
     "quat-megakit/platform-simple-2-curve",
     "quat-megakit/platform-window-thin",
-    "quat-megakit/platform-window-wide",
-    "sq-pool/pool-edge-corner",
-    "sq-pool/pool-edge-straight"
+    "quat-megakit/platform-window-wide"
    ]
   },
   {
@@ -30952,7 +30975,6 @@
     "kay-dun-1/tile-brick-a-large",
     "kay-dun-1/tile-brick-b-large",
     "kay-dun-2/floor-tile-big-grate-open",
-    "kay-dun-2/floor-tile-big-spikes",
     "kay-dun-2/floor-tile-extralarge-grates-open",
     "kay-dun-2/floor-tile-grate-open",
     "kay-dun-2/floor-tile-large",
@@ -31887,9 +31909,6 @@
     "architecture/arch",
     "kay-hallow/arch-gate-arch",
     "quat-sushi/arch",
-    "m3-base/rose-arch",
-    "m3-base/wooden-rose-arch",
-    "mint/wooden-garden-arbor",
     "fs-town/stone-arch"
    ]
   },
@@ -32388,10 +32407,7 @@
     "pm-store/platform",
     "ken-pirate/structure-platform",
     "ken-pirate/structure-platform-small",
-    "emace-village/plank-path",
-    "emace-village/porch",
-    "emace-village/plank-platform",
-    "wizp-fish/jetty-deck"
+    "emace-village/porch"
    ]
   },
   {
@@ -32518,8 +32534,7 @@
     "m3-base/statue-base",
     "quat-dun-1/pedestal",
     "quat-dun-1/pedestal-2",
-    "quat-dun-2/pedestal",
-    "m3-base/champion-podium"
+    "quat-dun-2/pedestal"
    ]
   },
   {
@@ -32541,8 +32556,7 @@
     "ken-pirate/structure-roof",
     "ken-survival/structure-roof",
     "rgp-asia/gazebo",
-    "quat-medieval/gazebo",
-    "mint/diving-board"
+    "quat-medieval/gazebo"
    ]
   },
   {
@@ -32556,16 +32570,25 @@
    "id": "infra-publicutility",
    "name": "Public utility",
    "type": "kind",
-   "description": "Public power, water, sanitation or signal. Not: household appliances, indoor toilets.",
+   "description": "Public power, water, sanitation or signal: hand pump, lighthouse. Not: household appliances, indoor toilets.",
+   "models": [
+    "taalei-kit/hand-pump",
+    "taalei-kit/hand-pump-village",
+    "taalei-kit/lighthouse"
+   ]
+  },
+  {
+   "id": "infra-publicutility-electricity",
+   "name": "Electricity",
+   "type": "kind",
+   "description": "Poles and brackets that carry power lines. Not: the lines themselves (→ resource-material-electrical-cable).",
    "models": [
     "ken-roads/electricity-pole",
     "ken-roads/electricity-pole-single",
     "ken-roads/electricity-pole-wide",
     "ken-roads/electricity-side",
     "ken-roads/electricity-side-single",
-    "ken-roads/electricity-side-wide",
-    "taalei-kit/hand-pump",
-    "taalei-kit/hand-pump-village"
+    "ken-roads/electricity-side-wide"
    ]
   },
   {
@@ -32573,35 +32596,44 @@
    "name": "Musical instrument",
    "type": "kind",
    "description": "Power: never. Played to make music. Not: stands, cases, picks.",
+   "models": []
+  },
+  {
+   "id": "device-instrument-musical-piano",
+   "name": "Piano",
+   "type": "kind",
+   "description": "Power: never. Upright and grand pianos, and the benches that belong to them.",
    "models": [
-    "rgp-asia/gong",
-    "wizp-asia/gong",
     "western/piano",
-    "m3-base/glockenspiel",
     "m3-base/piano",
     "taalei-kit/grand-piano-black",
-    "taalei-kit/grand-piano-chestnut"
+    "taalei-kit/grand-piano-chestnut",
+    "taalei-kit/piano-bench-black",
+    "taalei-kit/piano-bench-chestnut"
    ]
   },
   {
-   "id": "device-instrument-musical-drum",
-   "name": "Drum",
+   "id": "device-instrument-musical-percussion",
+   "name": "Percussion instrument",
    "type": "kind",
-   "description": "Power: never. drum, drum kit",
+   "description": "Power: never. Played by striking: drum, drum kit, gong, glockenspiel. Not: bells.",
    "models": [
     "rgp-asia/drum",
     "wizp-asia/drum",
     "wizp-asia/drum-loose",
     "taalei-kit/drum-kit",
     "mint/djembe-drum",
-    "mint/taiko-drum"
+    "mint/taiko-drum",
+    "rgp-asia/gong",
+    "wizp-asia/gong",
+    "m3-base/glockenspiel"
    ]
   },
   {
-   "id": "device-instrument-musical-horn",
-   "name": "Horn",
+   "id": "device-instrument-musical-wind",
+   "name": "Wind instrument",
    "type": "kind",
-   "description": "Power: never. horn",
+   "description": "Power: never. Played by blowing or squeezing air: horns.",
    "models": [
     "m3-base/horn",
     "m3-base/honk-honk-horn",
@@ -32766,23 +32798,21 @@
     "m3-base/d6-dice",
     "m3-base/d6-rounded-dice",
     "taalei-kit/dice",
-    "taalei-kit/dice-pair"
+    "taalei-kit/dice-pair",
+    "ken-arcade/prize-wheel"
    ]
   },
   {
    "id": "sports-play-toy",
    "name": "Toy",
    "type": "kind",
-   "description": "toy, plushie, puzzle cube, pacifier, sled",
+   "description": "Toys: blocks, puzzles, model vehicles, toy guns, sled, with soft toys in their own leaf.",
    "models": [
-    "kay-mixed/plushie-chicken-a",
-    "kay-mixed/plushie-chicken-b",
     "kay-mixed/puzzle-cube-center",
     "kay-mixed/puzzle-cube-incomplete",
     "ken-holiday/nutcracker",
     "kay-blocks/decorative-block-amber",
     "kay-blocks/decorative-block-azure",
-    "household/doll",
     "household/rubber-duck",
     "isa-bathroom/rubber-duck",
     "m3-base/abacus",
@@ -32796,7 +32826,6 @@
     "m3-base/pacifier-01",
     "m3-base/pacifier-02",
     "quat-shoot/tank",
-    "taalei-kit/float-stack",
     "isa-playground/shovel",
     "isa-playground/shovel-plastic",
     "taalei-kit/drone-unibody",
@@ -32814,19 +32843,34 @@
     "isa-playground/cart",
     "taalei-kit/newtons-cradle",
     "kay-mixed/ouija-board",
-    "ken-arcade/prize-wheel",
-    "isa-park/bird",
     "mint/low-poly-cartoon-airplane",
     "mint/toy-wooden-airplane",
     "taalei-kit/rocking-horse",
     "mint/toy-wooden-tractor",
-    "mint/low-poly-teddy-bear",
-    "mint/plush-puppy-dog-toy",
     "mint/wooden-pull-along-duck",
-    "mint/plush-bunny-toy",
-    "mint/brown-teddy-bear",
     "mint/party-pinata",
-    "mint/toy-bulldozer"
+    "mint/toy-bulldozer",
+    "m3-base/boat-ornament",
+    "mint/cartoon-ray-gun",
+    "kay-minigame/blaster-amber",
+    "kay-minigame/blaster-azure"
+   ]
+  },
+  {
+   "id": "sports-play-toy-plushie",
+   "name": "Plushie",
+   "type": "kind",
+   "description": "Soft stuffed toy: animals and dolls.",
+   "models": [
+    "mint/plush-puppy-dog-toy",
+    "mint/plush-bunny-toy",
+    "mint/low-poly-teddy-bear",
+    "mint/brown-teddy-bear",
+    "household/doll",
+    "kay-mixed/plushie-chicken-a",
+    "kay-mixed/plushie-chicken-b",
+    "isa-park/bird",
+    "mint/polar-bear-cub"
    ]
   },
   {
@@ -32848,26 +32892,6 @@
     "quat-town/town-center-2-c",
     "mint/stone-garden-fountain",
     "mint/wall-mounted-garden-fountain"
-   ]
-  },
-  {
-   "id": "building-tower",
-   "name": "Tower",
-   "type": "kind",
-   "description": "Tower-form building: tower, belltower, lighthouse.",
-   "models": [
-    "kay-hexagon/tower-base",
-    "kay-hexagon/tower-catapult",
-    "ken-pirate/tower-complete-large",
-    "ken-pirate/tower-complete-small",
-    "quat-medieval/bell-tower",
-    "taalei-kit/lighthouse",
-    "wizp-mediev/wizard-tower",
-    "rgp-medieval/wall-tower",
-    "highlands/tower",
-    "mint/cheomseongdae-observatory",
-    "mint/dark-wizard-tower",
-    "mint/tower-of-babel"
    ]
   },
   {
@@ -32895,7 +32919,7 @@
    "id": "building-work-industrial-workshop",
    "name": "Workshop",
    "type": "kind",
-   "description": "Building where material is worked: metal at a forge, timber at a saw.",
+   "description": "Building where material is worked or repaired: metal at a forge, timber at a saw, trains in a roundhouse.",
    "models": [
     "kay-builder/lumbermill",
     "kay-hexagon/blacksmith-anim",
@@ -32908,7 +32932,8 @@
     "wizp-mediev/smithy-anim",
     "wizp-mediev/smithy",
     "mali/blacksmith",
-    "mali/dock"
+    "mali/dock",
+    "taalei-kit/roundhouse"
    ]
   },
   {
@@ -32942,8 +32967,6 @@
     "quat-town/house-2-2-b",
     "quat-town/house-2-2-a",
     "quat-town/house-2-2-c",
-    "quat-town/house-1-2-b",
-    "quat-town/house-1-2-a",
     "quat-town/house-1-2-c",
     "wizp-fish/stilt-cabin",
     "quat-town/house-1-1-c",
@@ -32961,9 +32984,7 @@
     "architecture/cottage",
     "kay-builder/house",
     "kay-builder/house-anim",
-    "quat-town/house-1-1-b",
     "quat-town/house-2-1-b",
-    "quat-town/house-1-1-a",
     "quat-town/house-2-1-a",
     "lpa-desert/small-building-a",
     "lpa-desert/small-building-frame-a",
@@ -33016,17 +33037,10 @@
     "rgp-medieval/house-8",
     "rgp-medieval/house-9",
     "quat-town/house-1-3-a",
-    "rgp-medieval/annex-1",
-    "rgp-medieval/annex-3-a",
-    "rgp-medieval/annex-3-b",
-    "rgp-medieval/annex-4-a",
-    "rgp-medieval/annex-4-b",
-    "rgp-medieval/annex-8",
     "quat-space/house-cylinder",
     "quat-space/house-long",
     "quat-space/house-open",
     "quat-space/house-single",
-    "quat-space/house-pod",
     "loaf-gothic/structure-a",
     "loaf-gothic/structure-b",
     "loaf-gothic/structure-c",
@@ -33038,7 +33052,6 @@
     "loaf-gothic/structure-k",
     "emace-village/outhouse",
     "emace-village/hut",
-    "emace-village/lean-to",
     "loaf-gothic/structure-i",
     "mali/house-1",
     "mali/house-2",
@@ -33087,21 +33100,16 @@
     "stilts/house-c",
     "stilts/house-d",
     "stilts/house-e",
-    "stilts/house-f"
+    "stilts/house-f",
+    "wizp-mediev/wizard-tower",
+    "mint/dark-wizard-tower"
    ]
   },
   {
    "id": "building-military",
    "name": "Military",
    "type": "kind",
-   "description": "Building for war or defence with no leaf that fits.",
-   "models": []
-  },
-  {
-   "id": "building-military-barracks",
-   "name": "Barracks",
-   "type": "kind",
-   "description": "Building that houses or trains a garrison, and the building where bows are shot or sold.",
+   "description": "Building for war or defence: barracks, archery range, castle, fortress, defence tower.",
    "models": [
     "quat-medieval/fantasy-barracks",
     "kay-hexagon/archery-range",
@@ -33123,15 +33131,7 @@
     "quat-town/barracks-1-b",
     "quat-town/barracks-2-a",
     "mali/barracks",
-    "highlands/barracks"
-   ]
-  },
-  {
-   "id": "building-military-castle",
-   "name": "Castle",
-   "type": "kind",
-   "description": "Walled seat of a lord.",
-   "models": [
+    "highlands/barracks",
     "quat-town/wonder-1-b",
     "quat-town/wonder-1-a",
     "quat-town/wonder-1-c",
@@ -33143,30 +33143,46 @@
     "architecture/fortress",
     "kay-builder/castle",
     "kay-hexagon/castle",
-    "mali/fortress"
+    "mali/fortress",
+    "kay-hexagon/tower-base",
+    "kay-hexagon/tower-catapult",
+    "ken-pirate/tower-complete-large",
+    "ken-pirate/tower-complete-small",
+    "rgp-medieval/wall-tower",
+    "highlands/tower"
    ]
   },
   {
    "id": "building-religious",
    "name": "Religious",
    "type": "kind",
-   "description": "Building or standing structure for worship.",
+   "description": "Building or standing structure for worship. The parent holds pyramids, a mosque, ruins and a bell tower.",
    "models": [
     "taalei-kit/stepped-pyramid",
-    "mali/temple",
-    "mali/wonder",
-    "rgp-asia/pagoda",
-    "valley/egyptian-temple",
-    "valley/pagoda",
     "valley/pyramid",
     "mint/low-poly-mosque",
-    "mint/abu-simbel-temple",
-    "mint/brihadeeswara-temple",
-    "mint/karnak-temple",
     "mint/low-poly-mayan-pyramid",
-    "mint/parthenon-temple",
     "mint/ancient-ruins",
-    "mint/luxor-temple-entrance"
+    "quat-medieval/bell-tower"
+   ]
+  },
+  {
+   "id": "building-religious-temple",
+   "name": "Temple",
+   "type": "kind",
+   "description": "Temple or pagoda: a building for worship other than a church or a small shrine.",
+   "models": [
+    "mint/parthenon-temple",
+    "valley/pagoda",
+    "rgp-asia/pagoda",
+    "mali/temple",
+    "mali/wonder",
+    "mint/luxor-temple-entrance",
+    "mint/abu-simbel-temple",
+    "valley/egyptian-temple",
+    "mint/karnak-temple",
+    "mint/brihadeeswara-temple",
+    "mint/tower-of-babel"
    ]
   },
   {
@@ -33192,11 +33208,7 @@
     "quat-town/farm-2-a",
     "quat-town/farm-2-b",
     "quat-town/farm-2-c",
-    "rgp-medieval/shelter",
-    "mali/farmstead",
-    "mali/corral",
-    "valley/stable",
-    "rgp-medieval/stable"
+    "mali/farmstead"
    ]
   },
   {
@@ -33230,16 +33242,26 @@
    ]
   },
   {
-   "id": "building-work-agricultural-coop",
-   "name": "Coop",
+   "id": "building-work-agricultural-shelter",
+   "name": "Shelter",
    "type": "kind",
-   "description": "chicken coop, hutch, kennel, animal house",
+   "description": "Simple building or pen that shelters animals or gear on a farm: stable, coop, kennel, pig pen, shed, lean-to. Not: barns.",
    "models": [
     "emace-village/hutch",
     "m3-base/kennel-01",
     "quat-farms/chicken-coop",
     "mint/wooden-dog-house",
-    "mint/pig-pen"
+    "mint/pig-pen",
+    "emace-village/shed",
+    "valley/stable",
+    "rgp-medieval/stable",
+    "rgp-medieval/shelter",
+    "mali/corral",
+    "quat-town/house-1-2-a",
+    "quat-town/house-1-2-b",
+    "quat-town/house-1-1-a",
+    "quat-town/house-1-1-b",
+    "emace-village/lean-to"
    ]
   },
   {
@@ -33309,7 +33331,7 @@
    ]
   },
   {
-   "id": "resource-material-stock-pipe",
+   "id": "resource-material-metal-pipe",
    "name": "Pipe",
    "type": "kind",
    "description": "Pipe: single straight, bent and branching pieces, valves and flume sections, pipe runs, and stacks of pipes.",
@@ -33470,9 +33492,7 @@
     "isa-playground/tire-azure",
     "isa-playground/sandbox-round-decorated",
     "isa-playground/sandbox-square-decorated",
-    "sq-pool/diving-board",
-    "mint/kids-plastic-slide",
-    "mint/wooden-garden-swing"
+    "mint/kids-plastic-slide"
    ]
   },
   {
@@ -33593,7 +33613,7 @@
    "id": "building-work-industrial",
    "name": "Industrial",
    "type": "kind",
-   "description": "Building where material is worked or milled, with no leaf that fits.",
+   "description": "Building where material is worked, made or kept, with no leaf that fits: space base modules.",
    "models": [
     "kay-space/basemodule-a",
     "kay-space/basemodule-b",
@@ -33601,6 +33621,17 @@
     "kay-space/basemodule-d",
     "kay-space/basemodule-e",
     "kay-space/basemodule-garage",
+    "quat-space/base-large",
+    "quat-space/building-l",
+    "quat-space/geodesic-dome"
+   ]
+  },
+  {
+   "id": "building-work-industrial-storage",
+   "name": "Storage",
+   "type": "kind",
+   "description": "Building that keeps goods or craft: warehouse, storehouse, hangar.",
+   "models": [
     "ken-space/hangar-large-a",
     "ken-space/hangar-large-b",
     "ken-space/hangar-round-a",
@@ -33608,17 +33639,12 @@
     "ken-space/hangar-round-glass",
     "ken-space/hangar-small-a",
     "ken-space/hangar-small-b",
-    "quat-space/base-large",
-    "quat-space/building-l",
-    "quat-space/geodesic-dome",
-    "quat-town/storage-1-a",
     "quat-town/storage-1-b",
+    "quat-town/storage-1-a",
     "quat-town/storage-1-c",
-    "quat-town/storage-2-a",
-    "quat-town/storage-2-b",
     "quat-town/storage-2-c",
-    "taalei-kit/roundhouse",
-    "emace-village/shed",
+    "quat-town/storage-2-b",
+    "quat-town/storage-2-a",
     "mali/storehouse",
     "stilts/warehouse"
    ]
@@ -33937,7 +33963,7 @@
    "id": "food-baked-pastry-cookie",
    "name": "Cookie",
    "type": "kind",
-   "description": "cookie, gingerbread house",
+   "description": "Cookies, loose or on a plate, and macarons.",
    "models": [
     "food-pack/cookie",
     "isa-bakery/cookie",
@@ -33949,7 +33975,11 @@
     "food-pack-2/cookie-chips",
     "isa-bakery/macaron-pink",
     "isa-bakery/pastry-stand-filled",
-    "isa-bakery/pastry-stand-tiered-filled"
+    "isa-bakery/pastry-stand-tiered-filled",
+    "kay-holiday/plate-cookies",
+    "food-pack-2/cookies-plate",
+    "food-pack-2/cookies-chocolate-plate",
+    "food-pack-2/cookies-chips-plate"
    ]
   },
   {
@@ -34167,7 +34197,7 @@
    "id": "building-work-commercial",
    "name": "Commercial",
    "type": "kind",
-   "description": "inn, tavern, market house, office, shop",
+   "description": "Tavern, market house, office, shop, town hall, with skyscrapers in their own leaf.",
    "models": [
     "kay-hexagon/tavern",
     "ken-commercial/building-a",
@@ -34207,10 +34237,10 @@
    ]
   },
   {
-   "id": "building-tower-skyscraper",
+   "id": "building-work-commercial-skyscraper",
    "name": "Skyscraper",
    "type": "kind",
-   "description": "skyscraper",
+   "description": "High-rise tower block.",
    "models": [
     "ken-commercial/skyscraper-a",
     "ken-commercial/skyscraper-b",
@@ -34236,10 +34266,10 @@
    ]
   },
   {
-   "id": "building-tower-watch",
-   "name": "Watch",
+   "id": "building-military-watchtower",
+   "name": "Watchtower",
    "type": "kind",
-   "description": "watchtower, lookout tower",
+   "description": "Tower to keep watch from.",
    "models": [
     "emace-village/watchtower",
     "kay-builder/watchtower",
@@ -34668,10 +34698,7 @@
    "name": "Marker",
    "type": "kind",
    "description": "",
-   "models": [
-    "ken-water/buoy-flag",
-    "ken-water/buoy"
-   ]
+   "models": []
   },
   {
    "id": "infra-marker-course",
@@ -34697,10 +34724,10 @@
    ]
   },
   {
-   "id": "shared",
+   "id": "specials-shared",
    "name": "Shared",
    "type": "kind",
-   "description": "Shared model that other catalogue models reuse: fitted knobs, handles, levers, dials, buttons, bars, rings and train headlights, and smoke columns. Not: a fitting no other model reuses (resource-material-part-hardware).",
+   "description": "Shared model that other catalogue models reuse: fitted knobs, handles, levers, dials, buttons, bars, rings and train headlights, and smoke columns. Not: a fitting no other model reuses (resource-material-metal-hardware).",
    "models": [
     "taalei-kit/yellow-button",
     "taalei-kit/wood-lever",
@@ -34723,7 +34750,7 @@
    ]
   },
   {
-   "id": "sym",
+   "id": "specials-symbol",
    "name": "Symbol",
    "type": "kind",
    "description": "Free-standing sign for a thing rather than the thing: icon, heart, star, lightning bolt.",
@@ -34797,7 +34824,7 @@
    ]
   },
   {
-   "id": "set",
+   "id": "specials-set",
    "name": "Set",
    "type": "kind",
    "description": "Things of two or more kinds in one model (T11). Several of one thing is not a set: it keeps that thing's kind with tag plural.",
@@ -34816,7 +34843,7 @@
    ]
   },
   {
-   "id": "set-display",
+   "id": "specials-set-display",
    "name": "Display set",
    "type": "kind",
    "description": "Shop displays with goods on them.",
@@ -34836,7 +34863,7 @@
    ]
   },
   {
-   "id": "set-container",
+   "id": "specials-set-container",
    "name": "Container set",
    "type": "kind",
    "description": "Barrels, boxes, crates and chests with things in or on them.",
@@ -34854,14 +34881,14 @@
    ]
   },
   {
-   "id": "set-furniture",
+   "id": "specials-set-furniture",
    "name": "Furniture set",
    "type": "kind",
    "description": "Furniture with things on or in it.",
    "models": []
   },
   {
-   "id": "set-furniture-table",
+   "id": "specials-set-furniture-table",
    "name": "Table set",
    "type": "kind",
    "description": "Tables, desks and workbenches with things on them.",
@@ -34888,7 +34915,7 @@
    ]
   },
   {
-   "id": "set-furniture-cabinet",
+   "id": "specials-set-furniture-cabinet",
    "name": "Cabinet set",
    "type": "kind",
    "description": "Cabinets and beds with things on them.",
@@ -34899,7 +34926,7 @@
    ]
   },
   {
-   "id": "set-furniture-counter",
+   "id": "specials-set-furniture-counter",
    "name": "Counter set",
    "type": "kind",
    "description": "Counters with things on them.",
@@ -34911,7 +34938,7 @@
    ]
   },
   {
-   "id": "set-furniture-shelf",
+   "id": "specials-set-furniture-shelf",
    "name": "Shelf set",
    "type": "kind",
    "description": "Shelves and wall pieces with things on them.",
@@ -34925,7 +34952,7 @@
    ]
   },
   {
-   "id": "set-furniture-bookcase",
+   "id": "specials-set-furniture-bookcase",
    "name": "Bookcase set",
    "type": "kind",
    "description": "Bookcases filled with books.",
@@ -34938,7 +34965,7 @@
    ]
   },
   {
-   "id": "set-cup",
+   "id": "specials-set-cup",
    "name": "Cup set",
    "type": "kind",
    "description": "Cups holding utensils, brushes or pens.",
@@ -34949,7 +34976,7 @@
    ]
   },
   {
-   "id": "set-building",
+   "id": "specials-set-building",
    "name": "Building set",
    "type": "kind",
    "description": "Buildings of two or more kinds in one model.",
@@ -34962,18 +34989,19 @@
     "kay-city/building-d",
     "kay-city/building-a",
     "kay-city/building-b",
-    "stilts/village-on-stilts"
+    "stilts/village-on-stilts",
+    "quat-space/house-pod"
    ]
   },
   {
-   "id": "set-resource",
+   "id": "specials-set-resource",
    "name": "Resource set",
    "type": "kind",
    "description": "Places where raw materials are worked.",
    "models": []
   },
   {
-   "id": "set-resource-goods",
+   "id": "specials-set-resource-goods",
    "name": "Goods set",
    "type": "kind",
    "description": "Cargo, pallets, depots and building sites with goods.",
@@ -34997,7 +35025,7 @@
    ]
   },
   {
-   "id": "set-resource-wood",
+   "id": "specials-set-resource-wood",
    "name": "Wood set",
    "type": "kind",
    "description": "Wood-working spots: sawmills, and stumps, sawhorses or chopping blocks with wood or tools on them.",
@@ -35010,7 +35038,7 @@
    ]
   },
   {
-   "id": "set-resource-mine",
+   "id": "specials-set-resource-mine",
    "name": "Mine set",
    "type": "kind",
    "description": "Mine entrances and mines.",
@@ -35033,8 +35061,7 @@
     "lpa-construction/scaffolding-a",
     "lpa-construction/scaffolding-b",
     "ipoly-concert/concert-stage",
-    "taalei-kit/theatre-stage",
-    "sq-pool/changing-stall"
+    "taalei-kit/theatre-stage"
    ]
   },
   {
@@ -35080,16 +35107,23 @@
    ]
   },
   {
-   "id": "device-commercialmachine-till",
-   "name": "Till",
+   "id": "device-commercialmachine-transaction",
+   "name": "Transaction equipment",
    "type": "kind",
-   "description": "Power: always. Cash register or checkout counter worked by staff.",
+   "description": "Power: always. Takes or pays out money or tickets: cash register, self-checkout, ATM, parking meter, pay kiosk, ticket machine, bottle return.",
    "models": [
     "isa-bakery/cash-register",
     "isa-bakery/cash-register-anim",
     "ken-arcade/cash-register",
     "ken-market/cash-register",
-    "sq-cinema/ticket-booth"
+    "sq-cinema/ticket-booth",
+    "3dm-city/atm",
+    "3dm-city-2/parking-meter",
+    "ken-market/self-checkout",
+    "sq-carwash/pay-kiosk",
+    "sq-arcade/ticket-eater",
+    "ken-market/bottle-return-machine",
+    "ken-arcade/ticket-machine"
    ]
   },
   {
@@ -35129,50 +35163,73 @@
    "id": "resource",
    "name": "Resource",
    "type": "kind",
-   "description": "Things you gather, earn, use up or build with. Not: books and writing (→ writing).",
+   "description": "Things you gather, earn, use up or build with. Not: books and writing (→ writing), ammunition (→ weapon-ammo).",
    "models": []
   },
   {
    "id": "resource-material",
    "name": "Material",
    "type": "kind",
-   "description": "Stock to make or build things from.",
+   "description": "Stock and parts to make or build things from, sorted by material. The parent holds what fits no material: cement.",
    "models": [
     "lpa-construction/cement-bag",
     "lpa-construction/cement-bags-pallet"
    ]
   },
   {
-   "id": "resource-material-stock",
-   "name": "Stock",
+   "id": "resource-material-ore",
+   "name": "Ore",
    "type": "kind",
-   "description": "Worked material ready to build with: planks, bricks, ingots, bars, beams, pipes, rope, cloth.",
-   "models": []
+   "description": "Rock with metal or gemstone in it, as mined. Not: loose metal nuggets (→ resource-material-metal-raw).",
+   "models": [
+    "wizp-asia/ore-jade",
+    "quat-town/ore-gold-a",
+    "quat-town/ore-gold-b",
+    "quat-town/ore-gold-c",
+    "wizp-asia/ore-gold"
+   ]
   },
   {
-   "id": "resource-material-part",
-   "name": "Part",
+   "id": "resource-material-textile",
+   "name": "Textile",
    "type": "kind",
-   "description": "Made pieces that go into something else.",
+   "description": "Cloth, rope and hide. The parent holds loose canopy cloths.",
    "models": [
-    "ken-car/debris-bumper",
-    "ken-car/debris-door",
-    "ken-car/debris-door-window",
-    "ken-car/debris-drivetrain",
-    "ken-car/debris-drivetrain-axle",
-    "ken-car/debris-plate-a",
-    "ken-car/debris-plate-b",
-    "ken-car/debris-spoiler-a",
-    "ken-car/debris-spoiler-b",
-    "m3-base/digger-bucket",
-    "m3-base/propeller-01",
+    "fs-town/canopy-corner",
+    "fs-town/canopy-full",
+    "fs-town/canopy-ramp-corner",
+    "fs-town/canopy-ramp-full",
+    "fs-town/canopy-ramp-mid",
+    "fs-town/canopy-side",
+    "fs-town/canopy-sides-opposite",
+    "fs-town/canopy-top"
+   ]
+  },
+  {
+   "id": "resource-material-wood",
+   "name": "Wood",
+   "type": "kind",
+   "description": "Shaped wooden parts that fit no leaf: loose fence rails, roof trim, boat frame, ship wheel.",
+   "models": [
+    "styloo-farm/fence-rail",
+    "styloo-farm/fence-rail-clean",
+    "styloo-farm/fence-rail-mirror",
+    "fs-town/roof-accent-rake-concave",
+    "fs-town/roof-accent-rake-convex",
+    "fs-town/roof-accent-rake-eave",
+    "fs-town/roof-accent-rake-straight",
+    "fs-town/roof-accent-ridge",
+    "fs-town/roof-accent-ridge-end",
     "m3-base/ship-wheel",
-    "quat-scifi-mod/pod",
-    "3dm-scifi/chamber",
-    "m3-base/gasket-01",
-    "m3-base/gasket-02",
-    "m3-base/gasket-03",
-    "m3-base/gasket-04",
+    "rgp-props/boat-frame-a"
+   ]
+  },
+  {
+   "id": "resource-material-metal",
+   "name": "Metal",
+   "type": "kind",
+   "description": "Metal parts and profiles that go into something else and fit no leaf: machine and vehicle parts, gaskets, panels, loose rails.",
+   "models": [
     "m3-base/kitbash-a-01",
     "m3-base/kitbash-a-02",
     "m3-base/kitbash-a-03",
@@ -35230,34 +35287,33 @@
     "m3-base/kitbash-f-04",
     "m3-base/kitbash-f-05",
     "m3-base/kitbash-g-01",
-    "styloo-farm/fence-rail-clean",
-    "styloo-farm/fence-rail-mirror",
-    "styloo-farm/fence-rail",
-    "ken-arena/border-straight",
-    "ken-arena/border-corner",
+    "m3-base/gasket-01",
+    "m3-base/gasket-02",
+    "m3-base/gasket-03",
+    "m3-base/gasket-04",
     "kay-resources/parts-pile-large",
     "kay-resources/parts-pile-medium",
-    "fs-town/roof-accent-rake-concave",
-    "fs-town/roof-accent-rake-convex",
-    "fs-town/roof-accent-rake-eave",
-    "fs-town/roof-accent-rake-straight",
-    "fs-town/roof-accent-ridge",
-    "fs-town/roof-accent-ridge-end",
-    "rgp-props/boat-frame-a",
-    "fs-town/canopy-corner",
-    "fs-town/canopy-full",
-    "fs-town/canopy-ramp-corner",
-    "fs-town/canopy-ramp-full",
-    "fs-town/canopy-ramp-mid",
-    "fs-town/canopy-side",
-    "fs-town/canopy-sides-opposite",
-    "fs-town/canopy-top",
+    "quat-scifi-mod/panel",
+    "m3-base/bull-head-rail",
+    "m3-base/flat-bottom-rail",
+    "ken-car/debris-bumper",
+    "ken-car/debris-door",
+    "ken-car/debris-door-window",
+    "ken-car/debris-drivetrain",
+    "ken-car/debris-drivetrain-axle",
+    "ken-car/debris-plate-a",
+    "ken-car/debris-plate-b",
+    "ken-car/debris-spoiler-a",
+    "ken-car/debris-spoiler-b",
+    "m3-base/digger-bucket",
+    "m3-base/propeller-01",
+    "quat-scifi-mod/pod",
+    "3dm-scifi/chamber",
     "ken-blaster/scope-large-a",
     "ken-blaster/scope-large-b",
     "ken-blaster/scope-small",
     "ken-blaster/silencer-larger",
     "ken-blaster/silencer-small",
-    "quat-scifi-mod/panel",
     "quat-scifi-mod/panel-plate",
     "quat-scifi-mod/cylinder",
     "quat-scifi-mod/cylinder-long",
@@ -35267,7 +35323,32 @@
    ]
   },
   {
-   "id": "resource-material-part-hardware",
+   "id": "resource-material-metal-strut",
+   "name": "Strut",
+   "type": "kind",
+   "description": "Single round metal strut.",
+   "models": [
+    "kay-platformer/strut-horizontal",
+    "kay-platformer/strut-vertical"
+   ]
+  },
+  {
+   "id": "resource-material-stone",
+   "name": "Stone",
+   "type": "kind",
+   "description": "Loose, broken or cut stone to build with: rubble, chunks, border stones. Not: rocks lying in nature (→ terrain-rock).",
+   "models": [
+    "ken-grave/debris",
+    "fs-temple/rubble-a",
+    "fs-temple/rubble-b",
+    "kay-resources/stone-chunks-large",
+    "kay-resources/stone-chunks-small",
+    "ken-arena/border-straight",
+    "ken-arena/border-corner"
+   ]
+  },
+  {
+   "id": "resource-material-metal-hardware",
    "name": "Hardware",
    "type": "kind",
    "description": "Fittings fixed onto something: knobs, handles, levers, latches, dials, buttons, brackets.",
@@ -35294,7 +35375,7 @@
    ]
   },
   {
-   "id": "resource-material-part-truss",
+   "id": "resource-material-metal-truss",
    "name": "Truss",
    "type": "kind",
    "description": "Steel support frame, truss or bracing block, as a single part.",
@@ -35318,10 +35399,10 @@
    ]
   },
   {
-   "id": "resource-material-stock-beam",
+   "id": "resource-material-beam",
    "name": "Beam",
    "type": "kind",
-   "description": "Single structural member: timber or steel beam, post, brace or strut.",
+   "description": "Single structural member: timber or steel beam, post or brace. Not: round metal struts (→ resource-material-metal-strut).",
    "models": [
     "fs-town/stucco-support-beam-a",
     "fs-town/stucco-support-beam-b",
@@ -35335,8 +35416,6 @@
     "fs-town/stucco-support-angled-large",
     "fs-town/stucco-support-angled-low",
     "fs-town/stucco-support-angled-small",
-    "kay-platformer/strut-horizontal",
-    "kay-platformer/strut-vertical",
     "rgp-vintage/beam",
     "m3-base/wood-stake",
     "wizp-asia/arch-beam",
@@ -35348,7 +35427,7 @@
    ]
   },
   {
-   "id": "resource-material-part-electrical",
+   "id": "resource-material-electrical",
    "name": "Electrical",
    "type": "kind",
    "description": "Batteries, bulbs, cables, switches, circuit boards.",
@@ -35359,7 +35438,7 @@
    ]
   },
   {
-   "id": "resource-material-part-electrical-cable",
+   "id": "resource-material-electrical-cable",
    "name": "Cable",
    "type": "kind",
    "description": "Cables and wires: loose cables and overhead power lines.",
@@ -35373,7 +35452,7 @@
    ]
   },
   {
-   "id": "resource-material-part-tap",
+   "id": "resource-material-tap",
    "name": "Tap",
    "type": "kind",
    "description": "Taps and faucets.",
@@ -35384,7 +35463,7 @@
    ]
   },
   {
-   "id": "resource-material-part-grate",
+   "id": "resource-material-metal-grate",
    "name": "Grate",
    "type": "kind",
    "description": "Grates, vents and drain covers.",
@@ -35404,7 +35483,7 @@
    ]
   },
   {
-   "id": "resource-material-stock-cloth",
+   "id": "resource-material-textile-cloth",
    "name": "Cloth",
    "type": "kind",
    "description": "Cloth rolls, textile stacks, thread.",
@@ -35431,7 +35510,7 @@
    ]
   },
   {
-   "id": "resource-material-part-spring",
+   "id": "resource-material-metal-spring",
    "name": "Spring",
    "type": "kind",
    "description": "Springs and spring pads.",
@@ -35443,7 +35522,7 @@
    ]
   },
   {
-   "id": "resource-material-part-cog",
+   "id": "resource-material-metal-cog",
    "name": "Cog",
    "type": "kind",
    "description": "Cogs, gear wheels and toothed blades.",
@@ -35459,20 +35538,6 @@
     "ken-factory/cog-a",
     "quat-cyberpunk/collectible-gear",
     "kay-resources/parts-pile-small"
-   ]
-  },
-  {
-   "id": "resource-material-raw",
-   "name": "Raw",
-   "type": "kind",
-   "description": "Gathered material nobody has worked yet: ore, logs, hides, crops, rubble.",
-   "models": [
-    "fs-temple/rubble-a",
-    "fs-temple/rubble-b",
-    "kay-resources/stone-chunks-large",
-    "kay-resources/stone-chunks-small",
-    "ken-grave/debris",
-    "wizp-asia/ore-jade"
    ]
   },
   {
@@ -35527,20 +35592,28 @@
    "id": "lighting-fire",
    "name": "Fire",
    "type": "kind",
-   "description": "Things to make or keep a fire: matches, lighters, campfires, cigarettes.",
+   "description": "Things to make a fire or that burn: matches, lighters, cigarettes, with campfires in their own leaf.",
    "models": [
     "quat-survival/match",
     "quat-survival/match-burnt",
-    "rgp-medieval/campfire",
-    "ken-survival/campfire-fishing-stand",
-    "ken-survival/campfire-stand",
-    "natuur/campfire-star",
-    "natuur/campfire-teepee",
-    "fs-terrain/hilly-prop-camp-campfire",
     "quat-survival/matchbox",
     "m3-base/cigarette-packet",
-    "quat-medieval/bonfire",
     "m3-base/lighter-01"
+   ]
+  },
+  {
+   "id": "lighting-fire-campfire",
+   "name": "Campfire",
+   "type": "kind",
+   "description": "Open wood fire on the ground, with or without a cooking stand.",
+   "models": [
+    "natuur/campfire-teepee",
+    "natuur/campfire-star",
+    "ken-survival/campfire-fishing-stand",
+    "ken-survival/campfire-stand",
+    "rgp-medieval/campfire",
+    "quat-medieval/bonfire",
+    "fs-terrain/hilly-prop-camp-campfire"
    ]
   },
   {
@@ -35614,10 +35687,11 @@
    "id": "building",
    "name": "Building",
    "type": "kind",
-   "description": "A whole building, finished, fixed in place and standing on its own.",
+   "description": "A whole building, finished, fixed in place and standing on its own. The parent holds what fits no child: an arena, an observatory.",
    "models": [
     "architecture/coliseum",
-    "mint/roman-colosseum"
+    "mint/roman-colosseum",
+    "mint/cheomseongdae-observatory"
    ]
   },
   {
@@ -35639,7 +35713,9 @@
    "name": "Furniture",
    "type": "kind",
    "description": "Movable furniture: seating, tables, beds, storage, mirrors. Not: built-in counters and cabinets (→ buildpart-fixed).",
-   "models": []
+   "models": [
+    "mint/wooden-garden-swing"
+   ]
   },
   {
    "id": "householdfurnishing-furniture-storage",
@@ -35660,10 +35736,7 @@
    "name": "Fixed",
    "type": "kind",
    "description": "Fixed (fitted, installed). It stays when you move house, and removing it takes tools.",
-   "models": [
-    "lpa-home/radiator-a",
-    "lpa-home/radiator-b"
-   ]
+   "models": []
   },
   {
    "id": "lighting",
@@ -35803,15 +35876,72 @@
    "id": "sports-sport",
    "name": "Sport equipment",
    "type": "kind",
-   "description": "",
-   "models": []
+   "description": "Things for sport. The parent holds what fits no child: ball rack, podium, changing bench.",
+   "models": [
+    "taalei-kit/ball-rack",
+    "sq-rink/cubby-bench",
+    "m3-base/champion-podium"
+   ]
+  },
+  {
+   "id": "sports-sport-watersport",
+   "name": "Water sport",
+   "type": "kind",
+   "description": "Gear and fittings for swimming, rowing, fishing and pools: ladders, diving boards, lifebuoys, buoys, oars, lures, fins.",
+   "models": [
+    "mint/lifebuoy-ring",
+    "taalei-kit/lifebuoy",
+    "sq-pool/pool-edge-straight",
+    "sq-pool/pool-edge-corner",
+    "taalei-kit/float-stack",
+    "sq-pool/diving-board",
+    "sq-pool/lifeguard-chair",
+    "sq-pool/lane-ropes",
+    "mint/diving-board",
+    "ken-water/buoy",
+    "ken-water/buoy-flag",
+    "m3-base/pool-ladder-01",
+    "m3-base/pool-ladder-02",
+    "sq-pool/pool-ladder",
+    "quat-fishing/lure-a",
+    "quat-fishing/lure-b",
+    "quat-fishing/lure-c",
+    "quat-fishing/lure-d",
+    "quat-fishing/lure-e",
+    "quat-fishing/lure-f",
+    "mint/swim-fins",
+    "mint/wooden-canoe-paddle",
+    "quat-survival/raft-paddle",
+    "fs-town/boat-oars-a",
+    "fs-town/boat-oars-b",
+    "sq-pool/changing-stall"
+   ]
+  },
+  {
+   "id": "sports-sport-trophy",
+   "name": "Trophy",
+   "type": "kind",
+   "description": "Cup won in a contest.",
+   "models": [
+    "taalei-kit/trophy",
+    "m3-base/trophy",
+    "ken-arena/trophy",
+    "household/trophy"
+   ]
   },
   {
    "id": "buildpart",
    "name": "Building part",
    "type": "kind",
-   "description": "Fixed parts of a building: structure, and what is fitted to it. Not: loose things.",
-   "models": []
+   "description": "Fixed parts of a building: structure, and what is fitted to it. The parent holds annexes built onto a house. Not: loose things.",
+   "models": [
+    "rgp-medieval/annex-3-a",
+    "rgp-medieval/annex-3-b",
+    "rgp-medieval/annex-1",
+    "rgp-medieval/annex-8",
+    "rgp-medieval/annex-4-a",
+    "rgp-medieval/annex-4-b"
+   ]
   },
   {
    "id": "handheldtool",
@@ -35824,7 +35954,7 @@
    "id": "weapon",
    "name": "Weapon",
    "type": "kind",
-   "description": "Weapons: handheld, explosives and siege.",
+   "description": "Weapons: handheld, explosives, siege and ammunition.",
    "models": []
   },
   {
@@ -35869,6 +35999,15 @@
    "name": "Writing",
    "type": "kind",
    "description": "Made to carry, make or show writing or drawing: things to read, things to write with, and things to write on or pin to. Not: painting gear, cutting tools.",
+   "models": [
+    "m3-base/letter-rack-01"
+   ]
+  },
+  {
+   "id": "specials",
+   "name": "Special",
+   "type": "kind",
+   "description": "Not a kind of thing: sets, shared pieces and symbols. Hidden by default in the catalogue.",
    "models": []
   },
   {
@@ -38906,7 +39045,8 @@
     "rgp-props/rope-1-a",
     "pm-store/stage-light",
     "m3-base/kitchen-tap",
-    "dungeon/crank-001"
+    "dungeon/crank-001",
+    "fs-house/extractor-hood"
    ]
   },
   {
@@ -39551,7 +39691,7 @@
     "kay-food/stove-countertop",
     "kay-food/stove-single",
     "kay-food/stove-single-countertop",
-    "fs-house/stove-hood",
+    "fs-house/stove",
     "ken-market/freezer-chest",
     "ken-market/freezers-standing",
     "fs-house/fridge",
@@ -41444,7 +41584,7 @@
     "actor-figure-robot",
     "vessel-can-soda",
     "storage-box-cargo",
-    "vessel-pack-drink",
+    "food-dairy-milk",
     "vessel-pack-food",
     "storage-box-crate-futuristic",
     "device-householdappliance-kitchen-blender",
@@ -41468,11 +41608,10 @@
     "kitchenware-drinkware-takeaway",
     "vehicle-air-plane",
     "vehicle-air-space",
-    "vehicle-land-train",
     "infra-vehicle-land-road",
     "portable-ladder-steel",
     "barrier-fence-crowd",
-    "building-tower-skyscraper",
+    "building-work-commercial-skyscraper",
     "building-work-industrial-factory",
     "build-prefab-wall-installation",
     "lighting-street",
@@ -41534,7 +41673,43 @@
     "zombie-weapons/chainsaw-pole",
     "m3-base/cricket-wicket",
     "household/baseball-bat",
-    "quat-survival/first-aid-bag"
+    "quat-survival/first-aid-bag",
+    "ken-space/monorail-train-box",
+    "ken-space/monorail-train-cargo",
+    "ken-space/monorail-train-end",
+    "ken-space/monorail-train-flat",
+    "ken-space/monorail-train-front",
+    "ken-space/monorail-train-passenger",
+    "ken-train/diesel-a",
+    "ken-train/diesel-b",
+    "ken-train/diesel-box",
+    "ken-train/diesel-c",
+    "ken-train/train-bullet",
+    "ken-train/train-city",
+    "ken-train/train-double",
+    "ken-train/train-square",
+    "ken-train/train-subway",
+    "ken-train/tram-classic",
+    "ken-train/tram-modern",
+    "ken-train/tram-round",
+    "ken-train/diesel-box-b",
+    "ken-train/diesel-box-c",
+    "ken-space/monorail-train-commuter",
+    "ken-space/monorail-train-freight",
+    "ken-train/diesel-box-train",
+    "ken-train/diesel-a-train",
+    "ken-train/diesel-c-train",
+    "ken-train/diesel-box-passenger-train",
+    "ken-train/train-electric-bullet-b",
+    "ken-train/train-electric-bullet-c",
+    "ken-train/train-electric-city-b",
+    "ken-train/train-electric-city-c",
+    "ken-train/train-electric-double-b",
+    "ken-train/train-electric-double-c",
+    "ken-train/train-electric-square-b",
+    "ken-train/train-electric-square-c",
+    "ken-train/train-electric-subway-b",
+    "ken-train/train-electric-subway-c"
    ]
   },
   {
@@ -43791,7 +43966,6 @@
     "wizp-tree/cactus-tall",
     "wizp-village/pot-stone-a",
     "quat-essentials/crate-large",
-    "fs-house/stove-hood",
     "ken-racing/race-car-green",
     "ken-racing/race-car-orange",
     "ken-racing/race-car-red",
