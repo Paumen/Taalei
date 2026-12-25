@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taaleiland — 3D catalog</title>
 <meta name="description" content="Every 3D model and asset in Taaleiland, by kit and by kind: objects, characters, nature, structures and assemblies.">
-<meta name="catalogus-versie" content="56c6cbbd28">
+<meta name="catalogus-versie" content="5f8b7f77f3">
 <meta name="catalogus-hashes" content="catalog.json:eba1dc0466 catalog-list.json:0d001c13f0 catalog-facts.json:8c3e82fd05 thumbs.json:3f5b738498 scale-groups.json:9ba4e3a7d3 size-curves.json:881ca68bf7 tbd.json:7bec72d1ea reject.json:b9d811d0f7 npc.json:c985f3ab01 packs.json:cb27ba493e kinds.json:29fe87ea61 measures.json:ef4f4baa03 variables.json:5696295f6a">
-<meta name="catalogus-gebouwd" content="2026-12-25T15:46:10Z">
-<link rel="stylesheet" href="catalog/app/catalog.css?v=2a7330bd05"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
+<meta name="catalogus-gebouwd" content="2026-12-25T16:20:26Z">
+<link rel="stylesheet" href="catalog/app/catalog.css?v=8edc6e683c"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
 </head>
 <body>
 
@@ -88,27 +88,26 @@
 <div class="sort-bar">
   <p class="kop-sub" id="samenvatting">Loading catalog…</p>
 
-  <div class="sort-bar-choices">
-    <button class="sort-bar-reset" id="alles-wis" type="button" hidden>Reset</button>
+  <button class="sort-bar-reset" id="alles-wis" type="button" hidden>Reset</button>
 
+  <div class="sort-bar-choices">
     <select id="groepering" aria-label="Group by" title="Group by">
       <option value="geen">no grouping</option>
+      <option value="kind" selected>by kind</option>
       <option value="kit">by kit</option>
-      <option value="kindauto">by kind</option>
-      <option value="kind1">by kind · 1 · root</option>
-      <option value="kind2">by kind · 2</option>
-      <option value="kind3">by kind · 3</option>
-      <option value="kind4">by kind · 4</option>
-      <option value="kind5">by kind · 5</option>
-      <option value="kind6">by kind · 6</option>
-      <option value="kind7" selected>by kind · 7 · leaf</option>
       <option value="tag">by tag</option>
       <option value="lint">by lint</option>
       <option value="maat">by size</option>
     </select>
 
+    <span class="level-stepper" id="kind-level" role="group" aria-label="Kind level">
+      <button type="button" aria-label="Fewer levels">−</button>
+      <output></output>
+      <button type="button" aria-label="More levels">+</button>
+    </span>
+
     <select id="per-rij" aria-label="Thumbs per row" title="Thumbs per row">
-      <option value="">auto per row</option>
+      <option value="">auto row</option>
       <option value="2">2 per row</option>
       <option value="3">3 per row</option>
       <option value="4">4 per row</option>
@@ -123,35 +122,25 @@
     </select>
 
     <select id="sortering" aria-label="Sort by" title="Sort by">
-      <option value="naam">by name</option>
-      <option value="groot">largest first</option>
-      <option value="klein">smallest first</option>
-      <option value="zwaar">most triangles</option>
-      <option value="licht">fewest triangles</option>
-      <option value="dichtste">most triangles per unit</option>
-      <option value="ijlste">fewest triangles per unit</option>
-      <option value="bestand">largest file</option>
-      <option value="bestandKlein">smallest file</option>
+      <option value="name">by name</option>
+      <option value="size">by size</option>
+      <option value="tris">by triangles</option>
+      <option value="tpu">by triangles per unit</option>
+      <option value="bytes">by file size</option>
       <optgroup label="style measurements">
-        <option value="meesteVtx">most vertices</option>
-        <option value="minsteVtx">fewest vertices</option>
-        <option value="grofsteFacet">biggest facets</option>
-        <option value="fijnsteFacet">finest facets</option>
-        <option value="kleinsteRand">smallest min edge</option>
-        <option value="grootsteRand">largest min edge</option>
-        <option value="meestOpRaster">most on-angle</option>
-        <option value="minstOpRaster">least on-angle</option>
-        <option value="dunsteVsSoort">thinnest for its kind</option>
-        <option value="diksteVsSoort">chunkiest for its kind</option>
-        <option value="meesteBanden">most colour bands</option>
-        <option value="minsteBanden">fewest colour bands</option>
-        <option value="meesteMats">most materials</option>
-        <option value="minsteMats">fewest materials</option>
-        <option value="nietRasterEerst">off-grid first</option>
-        <option value="nietGeaardEerst">not grounded first</option>
-        <option value="nietGecentreerdEerst">off-center first</option>
+        <option value="vtx">by vertices</option>
+        <option value="facet">by facet size</option>
+        <option value="edge">by shortest edge</option>
+        <option value="angle">by on-angle</option>
+        <option value="thick">by thickness for its kind</option>
+        <option value="bands">by colour bands</option>
+        <option value="mats">by materials</option>
+        <option value="grid">by on grid</option>
+        <option value="ground">by grounded</option>
+        <option value="center">by centered</option>
       </optgroup>
     </select>
+    <button type="button" class="sort-direction" id="sort-direction"></button>
   </div>
 </div>
 
@@ -210,5 +199,5 @@
   </div>
 </div>
 
-<script src="catalog/app/catalog.js?v=93fd5dbb1a" type="module"></script></body>
+<script src="catalog/app/catalog.js?v=a212b2ec38" type="module"></script></body>
 </html>

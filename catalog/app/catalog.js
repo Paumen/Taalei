@@ -1,6 +1,6 @@
 import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=0a156d5aff';
 import {
-  layoutChips, chipName, keysWithState as keysWith, matchesState as matches,
+  layoutChips, chipName, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
 } from './chiprij.js?v=bd813a7d96';
 import { colorSwatches, setBands } from './color-edits.js?v=43fc268f0a';
@@ -54,8 +54,11 @@ const detail = document.querySelector('#detail');
 const cards = [];
 const sections = [];
 
-let grouping = 'kind7';
-let sorting = 'naam';
+let grouping = 'kind';
+let kindDepth = 0;
+let maxDepth = 1;
+let sorting = 'name';
+let direction = 'asc';
 
 const selection = makeSelection(() => updateSelection());
 const { chosen: chosenPaths, cardsPerPath, set: setSelection } = selection;
@@ -72,9 +75,10 @@ let hideRecolours = false;
 let activeId = '';
 
 const colorState = new Map();
-let colorKeys = [];
+let colorNames = new Map();
 const sizeState = new Map();
-const kindState = new Map([['specials', 'not']]);
+const HIDDEN_AT_START = 'specials';
+const kindState = new Map([[HIDDEN_AT_START, 'not']]);
 
 const tagState = new Map();
 const lintState = new Map();
@@ -290,45 +294,48 @@ function makeSection({ id, type, title, count, color, hint, source, icon }) {
   return { section, grid, countEl };
 }
 
-const num = (v) => v ?? 0;
-const bool = (v) => (v ? 1 : 0);
-
-const SORTINGS = {
-  naam: (a, b) => a.name.localeCompare(b.name, 'en') || a.group.localeCompare(b.group) || a.kit.localeCompare(b.kit),
-  groot: (a, b) => longest(b) - longest(a),
-  klein: (a, b) => longest(a) - longest(b),
-  zwaar: (a, b) => b.tris - a.tris,
-  licht: (a, b) => a.tris - b.tris,
-  dichtste: (a, b) => num(b.tpu) - num(a.tpu),
-  ijlste: (a, b) => num(a.tpu) - num(b.tpu),
-  bestand: (a, b) => b.bytes - a.bytes,
-  bestandKlein: (a, b) => a.bytes - b.bytes,
-  meesteVtx: (a, b) => b.vtx - a.vtx,
-  minsteVtx: (a, b) => a.vtx - b.vtx,
-  grofsteFacet: (a, b) => num(b.avgTri) - num(a.avgTri),
-  fijnsteFacet: (a, b) => num(a.avgTri) - num(b.avgTri),
-  kleinsteRand: (a, b) => num(a.minEdge) - num(b.minEdge),
-  grootsteRand: (a, b) => num(b.minEdge) - num(a.minEdge),
-  meestOpRaster: (a, b) => num(b.anglePct) - num(a.anglePct),
-  minstOpRaster: (a, b) => num(a.anglePct) - num(b.anglePct),
-  dunsteVsSoort: (a, b) => (a.thickRel ?? Infinity) - (b.thickRel ?? Infinity),
-  diksteVsSoort: (a, b) => num(b.thickRel) - num(a.thickRel),
-  meesteBanden: (a, b) => num(b.bands) - num(a.bands),
-  minsteBanden: (a, b) => num(a.bands) - num(b.bands),
-  meesteMats: (a, b) => num(b.mat) - num(a.mat),
-  minsteMats: (a, b) => num(a.mat) - num(b.mat),
-  nietRasterEerst: (a, b) => bool(a.gridMod) - bool(b.gridMod),
-  nietGeaardEerst: (a, b) => bool(a.grounded) - bool(b.grounded),
-  nietGecentreerdEerst: (a, b) => bool(a.centered) - bool(b.centered),
+const SORTS = {
+  name: { first: 'asc', asc: 'A to Z', desc: 'Z to A' },
+  size: { of: longest, asc: 'smallest first', desc: 'largest first' },
+  tris: { of: (m) => m.tris },
+  tpu: { of: (m) => m.tpu },
+  bytes: { of: (m) => m.bytes, asc: 'smallest first', desc: 'largest first' },
+  vtx: { of: (m) => m.vtx },
+  facet: { of: (m) => m.avgTri, asc: 'finest first', desc: 'biggest first' },
+  edge: { of: (m) => m.minEdge, first: 'asc', asc: 'shortest first', desc: 'longest first' },
+  angle: { of: (m) => m.anglePct },
+  thick: { of: (m) => m.thickRel, first: 'asc', asc: 'thinnest first', desc: 'chunkiest first' },
+  bands: { of: (m) => m.bands },
+  mats: { of: (m) => m.mat },
+  grid: { of: (m) => Number(Boolean(m.gridMod)), first: 'asc', asc: 'off-grid first', desc: 'on-grid first' },
+  ground: { of: (m) => Number(Boolean(m.grounded)), first: 'asc', asc: 'not grounded first', desc: 'grounded first' },
+  center: { of: (m) => Number(Boolean(m.centered)), first: 'asc', asc: 'off-center first', desc: 'centered first' },
 };
+
+const byName = (a, b) => a.name.localeCompare(b.name, 'en') || a.group.localeCompare(b.group) || a.kit.localeCompare(b.kit);
+
+function sortOrder() {
+  const sign = direction === 'desc' ? -1 : 1;
+  if (sorting === 'name') {
+    const rank = subtypeRank();
+    return (a, b) => (rank && rank(a) !== rank(b) ? rank(a) - rank(b) : 0)
+      || (grouping === 'kind' ? (a.kind ?? '~').localeCompare(b.kind ?? '~') : 0)
+      || sign * byName(a, b);
+  }
+  const { of } = SORTS[sorting];
+  return (a, b) => {
+    const x = of(a);
+    const y = of(b);
+    const noX = !Number.isFinite(x);
+    const noY = !Number.isFinite(y);
+    if (noX || noY) return noX - noY || byName(a, b);
+    return sign * (x - y) || byName(a, b);
+  };
+}
 
 const WITHOUT = '_zonder';
 
-const groupingType = () => grouping;
-
-const KIND_DEPTH = { kindauto: 2, kind1: 1, kind2: 2, kind3: 3, kind4: 4, kind5: 5, kind6: 6, kind7: 7 };
-
-const KIND_SPLIT_OVER = { kindauto: 48 };
+const KIND_SPLIT_OVER = 48;
 
 function kindSections(models, depth, splitOver = 0) {
   const bucket = new Map();
@@ -564,7 +571,7 @@ function sectionsFor(models) {
       .filter((v) => v.models.length);
   };
 
-  const type = groupingType();
+  const type = grouping;
 
   if (type === 'geen') {
     return inView.length ? [{ id: 'alles', title: 'All models', models: inView }] : [];
@@ -583,7 +590,7 @@ function sectionsFor(models) {
     );
   }
 
-  if (KIND_DEPTH[type]) return kindSections(inView, KIND_DEPTH[type], KIND_SPLIT_OVER[type] ?? 0);
+  if (type === 'kind') return kindSections(inView, kindDepth || 2, kindDepth ? 0 : KIND_SPLIT_OVER);
 
   if (type === 'lint') {
     return perKey(
@@ -612,8 +619,6 @@ function sectionsFor(models) {
     SIZE_CLASSES.map((k) => ({ id: k.id, title: k.short, hint: k.hint })),
   );
 }
-
-const byKindPath = (a, b) => (a.kind ?? '~').localeCompare(b.kind ?? '~') || SORTINGS.naam(a, b);
 
 let variantMain = new Map();
 
@@ -644,18 +649,16 @@ function buildPanel() {
   lastChoice = null;
   panel.replaceChildren();
 
-  const chosen = sorting === 'naam' && KIND_DEPTH[groupingType()] ? byKindPath : SORTINGS[sorting] ?? SORTINGS.naam;
-  const rank = subtypeRank();
-  const order = rank ? (a, b) => rank(a) - rank(b) || chosen(a, b) : chosen;
+  const order = sortOrder();
 
-  const parts = sectionsFor(catalog.models.filter(modelFilter()));
-  const byKind = Boolean(KIND_DEPTH[groupingType()]);
+  const parts = sectionsFor(catalog.models.filter(modelFilter));
+  const byKind = grouping === 'kind';
   const blocks = byKind ? kindPanels(parts) : parts.map((part) => ({ ...part, kinds: [{ models: part.models }] }));
 
   for (const block of blocks) {
     const { section, grid, countEl } = makeSection({
-      id: `${groupingType()}-${block.id}`,
-      type: groupingType(),
+      id: `${grouping}-${block.id}`,
+      type: grouping,
       title: block.title,
       count: 0,
       color: block.color,
@@ -868,7 +871,7 @@ function showDetail(model) {
     ),
   );
 
-  const hit = modelFilter();
+  const hit = modelFilter;
   const members = (register.variants.get(model.variant) ?? [])
     .map((id) => register.models.get(id))
     .filter((v) => v && (v.id === model.id || hit(v)));
@@ -1125,41 +1128,116 @@ function refresh() {
   syncSubtypes(counts);
   syncSubtypes();
   reorder();
-  document.querySelector('#alles-wis').hidden = filtersOff();
 
   filter();
 }
 
-const filtersOff = () =>
-  colorState.size + tagState.size + sizeState.size + kindState.size
-  + lintState.size + checkState.size === 0;
+const recolourButton = document.querySelector('#recolours');
+const flagButton = document.querySelector('#gevlagd');
+const resetButton = document.querySelector('#alles-wis');
+
+function showToggles() {
+  recolourButton.setAttribute('aria-pressed', String(hideRecolours));
+  flagButton.setAttribute('aria-pressed', String(flaggedOnly));
+}
+
+function showReset() {
+  const special = kindState.get(HIDDEN_AT_START) === 'not';
+  const active = colorState.size + tagState.size + sizeState.size + kindState.size - Number(special)
+    + lintState.size + checkState.size + Number(flaggedOnly) + Number(hideRecolours);
+  resetButton.hidden = active === 0 && special;
+  resetButton.textContent = active ? `Reset ${active}` : 'Reset';
+}
 
 function onClear() {
   clearStates([colorState, tagState, sizeState, kindState, lintState, checkState], chipButtons);
+  kindState.set(HIDDEN_AT_START, 'not');
+  flaggedOnly = false;
+  hideRecolours = false;
+  showToggles();
   syncSubtypes();
   reorder();
   filter();
 }
 
-function modelFilter() {
-  const onlyKinds = keysWith(kindState, 'only');
-  const deepest = onlyKinds.filter((k) => !onlyKinds.some((o) => o !== k && o.startsWith(`${k}-`)));
-  const notKinds = keysWith(kindState, 'not');
-  const kindHit = (own) =>
-    (!deepest.length || own.some((k) => deepest.includes(k))) && !own.some((k) => notKinds.includes(k));
-  return (model) =>
-    (!flaggedOnly || isFlagged(model.id)) &&
-    (!hideRecolours || !model.recolourOf) &&
-    matches(model.colors ?? [], colorState, { any: colorKeys }) &&
-    kindHit(model.kind ? kindChain(model.kind) : [WITHOUT]) &&
-    matches(withParents(model.tags ?? []), tagState) &&
-    matches([model.size], sizeState, { any: SIZE_CLASSES.map((k) => k.id) }) &&
-    matches(lintLevels(model), lintState, { any: LINT_LEVELS.map((k) => k.id) }) &&
-    matches(lintChecks(model), checkState, { any: LINT_CHECKS.map((k) => k.id) });
+const tagGroup = (id) => {
+  const type = register.tags.get(id)?.type ?? 'tag';
+  return type === 'attribute' ? id.split('-')[0] : type;
+};
+const ANY_TAG_GROUPS = new Set(['artist', 'storeys', 'style', 'grid', 'scale']);
+
+function activeRules() {
+  const rule = (field, states, own, any, mine = () => true) => {
+    const only = keysWith(states, 'only');
+    const not = keysWith(states, 'not');
+    return {
+      field, own, any, mine,
+      only: only.filter((id) => field !== 'kinds' || !only.some((other) => other !== id && other.startsWith(`${id}-`))),
+      not,
+    };
+  };
+  const groups = Map.groupBy([...tagState], ([id]) => tagGroup(id));
+  return [
+    rule('colors', colorState, (own) => own.colors, true),
+    rule('kinds', kindState, (own) => own.kinds, true),
+    rule('sizes', sizeState, (own) => own.sizes, true),
+    rule('lint', lintState, (own) => own.lint, true),
+    rule('checks', checkState, (own) => own.checks, true),
+    ...[...groups].map(([group, states]) =>
+      rule('tags', new Map(states), (own) => own.tags, ANY_TAG_GROUPS.has(group), (id) => tagGroup(id) === group)),
+  ].filter((r) => r.only.length || r.not.length);
+}
+
+const ownFields = (model) => ({
+  colors: model.colors ?? [],
+  kinds: model.kind ? kindChain(model.kind) : [WITHOUT],
+  sizes: [model.size],
+  lint: lintLevels(model),
+  checks: lintChecks(model),
+  tags: withParents(model.tags ?? []),
+});
+
+let matched = new Set();
+const modelFilter = (model) => matched.has(model);
+
+function countLive() {
+  const rules = activeRules();
+  const live = new Map();
+  const bump = (field, ids) => {
+    for (const id of ids) live.set(`${field}|${id}`, (live.get(`${field}|${id}`) ?? 0) + 1);
+  };
+  const onlyHit = (rule, ids) => !rule.only.length
+    || (rule.any ? rule.only.some((id) => ids.includes(id)) : rule.only.every((id) => ids.includes(id)));
+  matched = new Set();
+  for (const model of catalog.models) {
+    if ((flaggedOnly && !isFlagged(model.id)) || (hideRecolours && model.recolourOf)) continue;
+    const own = ownFields(model);
+    const failing = rules.filter((r) => !onlyHit(r, r.own(own)) || r.not.some((id) => r.own(own).includes(id)));
+    if (!failing.length) {
+      matched.add(model);
+      for (const [field, ids] of Object.entries(own)) bump(field, ids);
+    } else if (failing.length === 1) {
+      const [rule] = failing;
+      if (rule.any || onlyHit(rule, rule.own(own))) bump(rule.field, rule.own(own).filter(rule.mine));
+    }
+  }
+  for (const chip of chipButtons) {
+    const count = live.get(`${chip.field}|${chip.id}`) ?? 0;
+    chip.countEl.textContent = count;
+    chip.element.classList.toggle('no-match', !count && !chip.state.has(chip.id));
+  }
+  for (const swatch of document.querySelectorAll('.staal')) {
+    const hex = swatch.dataset.sleutel;
+    const count = live.get(`colors|${hex}`) ?? 0;
+    swatch.classList.toggle('no-match', !count && !colorState.has(hex));
+    swatch.title = `${colorNames.get(hex)} ${hex} — ${number.format(count)} models`;
+    swatch.setAttribute('aria-label', swatch.title);
+  }
 }
 
 function filter() {
-  document.querySelector('#alles-wis').hidden = filtersOff();
+  showReset();
+  countLive();
   buildPanel();
 
   const shown = cards.reduce((sum, card) => sum + card.family.length, 0);
@@ -1235,14 +1313,14 @@ async function start() {
 
   const bands = data.bands ?? [];
   const colors = collectColors(data.models, new Map(bands.map((b) => [b.hex, b.name])));
-  colorKeys = colors.map((c) => c.hex);
+  colorNames = new Map(colors.map((c) => [c.hex, c.name]));
   buildColorBar(colors, colorState, () => filter());
   setBands(bands);
   buildTagBar(data.tags ?? []);
   setPageParts();
   refreshExtract = mountExtractBar();
 
-  document.querySelector('#alles-wis').addEventListener('click', onClear);
+  resetButton.addEventListener('click', onClear);
 
   const selectButton = document.querySelector('#kiesmodus');
   selectButton.addEventListener('click', () => {
@@ -1251,17 +1329,15 @@ async function start() {
     document.body.classList.toggle('kiesmodus', selectMode);
   });
 
-  const recolourButton = document.querySelector('#recolours');
   recolourButton.addEventListener('click', () => {
     hideRecolours = !hideRecolours;
-    recolourButton.setAttribute('aria-pressed', String(hideRecolours));
+    showToggles();
     filter();
   });
 
-  const flagButton = document.querySelector('#gevlagd');
   flagButton.addEventListener('click', () => {
     flaggedOnly = !flaggedOnly;
-    flagButton.setAttribute('aria-pressed', String(flaggedOnly));
+    showToggles();
     filter();
   });
 
@@ -1321,29 +1397,64 @@ async function start() {
   });
 
   const groupingChoice = document.querySelector('#groepering');
-  const sortingChoice = document.querySelector('#sortering');
+  const levelBox = document.querySelector('#kind-level');
+  const [levelLess, levelMore] = levelBox.querySelectorAll('button');
+  maxDepth = Math.max(1, ...data.models.map((m) => (m.kind ? kindChain(m.kind).length : 0)));
+  kindDepth = maxDepth;
   groupingChoice.value = grouping;
-  sortingChoice.value = sorting;
+  const showLevel = () => {
+    levelBox.hidden = grouping !== 'kind';
+    levelBox.querySelector('output').textContent = kindDepth || 'auto';
+    levelLess.disabled = kindDepth === 0;
+    levelMore.disabled = kindDepth === maxDepth;
+  };
+  const setLevel = (by) => {
+    kindDepth = Math.min(maxDepth, Math.max(0, kindDepth + by));
+    showLevel();
+    filter();
+  };
+  levelLess.addEventListener('click', () => setLevel(-1));
+  levelMore.addEventListener('click', () => setLevel(1));
+  showLevel();
   groupingChoice.addEventListener('change', () => {
     grouping = groupingChoice.value;
-    refresh();
+    showLevel();
+    filter();
+  });
+
+  const sortingChoice = document.querySelector('#sortering');
+  const directionButton = document.querySelector('#sort-direction');
+  sortingChoice.value = sorting;
+  const showDirection = () => {
+    const words = SORTS[sorting][direction] ?? (direction === 'asc' ? 'fewest first' : 'most first');
+    directionButton.textContent = direction === 'asc' ? '↑' : '↓';
+    directionButton.title = `${words} — tap to flip`;
+    directionButton.setAttribute('aria-label', directionButton.title);
+  };
+  showDirection();
+  directionButton.addEventListener('click', () => {
+    direction = direction === 'asc' ? 'desc' : 'asc';
+    showDirection();
+    filter();
   });
   sortingChoice.addEventListener('change', async () => {
     const wanted = sortingChoice.value;
-    if (wanted !== 'naam' && !factsReady) {
+    if (wanted !== 'name' && !factsReady) {
       summary.textContent = 'Loading measurements…';
       try {
         await loadFacts();
       } catch (error) {
         sortingChoice.value = sorting;
-        refresh();
+        filter();
         summary.textContent = `Could not load the measurements: ${error.message}`;
         return;
       }
       if (sortingChoice.value !== wanted) return;
     }
     sorting = wanted;
-    refresh();
+    direction = SORTS[sorting].first ?? 'desc';
+    showDirection();
+    filter();
   });
 
   const perRowChoice = document.querySelector('#per-rij');
