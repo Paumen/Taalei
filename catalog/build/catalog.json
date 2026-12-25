@@ -793,8 +793,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.02,
-    "kinds": 62
+    "factor": 1.01,
+    "kinds": 61
    }
   },
   {
@@ -27857,7 +27857,7 @@
    "name": "Cloth mid",
    "type": "material",
    "description": "Mid cloth: sacks, hessian, grips, wraps.",
-   "count": 205,
+   "count": 204,
    "parent": "textile-cloth"
   },
   {
@@ -27873,7 +27873,7 @@
    "name": "Rope",
    "type": "material",
    "description": "Rope and cord: bundles, rigging, rope fences and railings, bell pulls, well ropes.",
-   "count": 270,
+   "count": 280,
    "parent": "textile"
   },
   {
@@ -27896,7 +27896,7 @@
    "name": "Leather",
    "type": "material",
    "description": "Tanned hide: belts, straps, boots, bracers, quivers, bags, book covers.",
-   "count": 228,
+   "count": 226,
    "parent": "animal"
   },
   {
@@ -28881,7 +28881,7 @@
    "name": "Building",
    "type": "kind",
    "description": "A whole building, finished, fixed in place and standing on its own. The parent holds what fits no child: an arena, an observatory.",
-   "count": 476
+   "count": 477
   },
   {
    "id": "building-residential",
@@ -28958,7 +28958,7 @@
    "name": "Work",
    "type": "kind",
    "description": "Building for work: agricultural, industrial, commercial.",
-   "count": 187
+   "count": 188
   },
   {
    "id": "building-work-commercial",
@@ -28979,7 +28979,7 @@
    "name": "Agricultural",
    "type": "kind",
    "description": "Farm or animal building: farm, farmhouse.",
-   "count": 75
+   "count": 76
   },
   {
    "id": "building-work-agricultural-silo",
@@ -29007,7 +29007,7 @@
    "name": "Shelter",
    "type": "kind",
    "description": "Simple building or pen that shelters animals or gear on a farm: stable, coop, kennel, pig pen, shed, lean-to. Not: barns.",
-   "count": 16
+   "count": 17
   },
   {
    "id": "building-work-industrial",
@@ -32498,14 +32498,14 @@
    "name": "Portable",
    "type": "kind",
    "description": "Set up for a while and taken away again: portable toilets, scaffolding, stages, with ladders, floor signs and canopies below. Not: things fixed in place (→ infra, building, buildpart).",
-   "count": 73
+   "count": 72
   },
   {
    "id": "portable-canopy",
    "name": "Canopy",
    "type": "kind",
    "description": "Sheltered pitch under cloth or board: stall, market stand, awning, tent.",
-   "count": 44,
+   "count": 43,
    "color": "#d8a05a"
   },
   {
@@ -32520,7 +32520,7 @@
    "name": "Gazebo",
    "type": "kind",
    "description": "Open-sided roofed shelter: gazebo, event tent, party tent, pavilion.",
-   "count": 9
+   "count": 8
   },
   {
    "id": "portable-canopy-tent",
@@ -32825,7 +32825,7 @@
    "name": "1 storey",
    "type": "attribute",
    "description": "One storey read from the model.",
-   "count": 94,
+   "count": 95,
    "kinds": [
     "building"
    ]
@@ -32895,7 +32895,7 @@
    "name": "Early medieval",
    "type": "attribute",
    "description": "Building style. Bare wood, logs and thatch: huts, longhouses, palisades; no plaster, tiles or stone.",
-   "count": 37,
+   "count": 38,
    "kinds": [
     "building"
    ]
@@ -40089,7 +40089,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.92
   },
   {
    "kit": "3dm-city-2",
@@ -52501,7 +52501,7 @@
     "stone-masonry-dark",
     "wood-mid"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.85
   },
   {
    "kit": "cabin",
@@ -62807,7 +62807,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.16
   },
   {
    "kit": "emace-village",
@@ -62935,7 +62935,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1
+   "thickRel": 1.07
   },
   {
    "kit": "emace-village",
@@ -65343,7 +65343,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.66
+   "thickRel": 1.77
   },
   {
    "kit": "emace-village",
@@ -66374,7 +66374,7 @@
    "collection": "emace",
    "name": "timber-frame",
    "hash": "fb7d30ae17",
-   "kind": "portable-canopy-gazebo",
+   "kind": "building-work-agricultural-shelter",
    "size": "xl",
    "wdh": [
     2,
@@ -66408,16 +66408,11 @@
    ],
    "tags": [
     "bark",
+    "storeys-1",
+    "style-early-medieval",
     "wood-dark"
    ],
-   "thickRel": 0.46,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.65
   },
   {
    "kit": "emace-village",
@@ -101102,7 +101097,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.7
   },
   {
    "kit": "ipoly-concert",
@@ -122666,7 +122661,7 @@
    "kit": "kay-adventurers",
    "collection": "kay-rpg",
    "name": "arrow-bow-bundle",
-   "hash": "63c6a0ef40",
+   "hash": "7da91d2746",
    "kind": "weapon-ammo-arrow",
    "size": "s",
    "wdh": [
@@ -122679,8 +122674,8 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 13628,
-   "vtx": 431,
+   "bytes": 15076,
+   "vtx": 489,
    "grounded": true,
    "centered": true,
    "minEdge": 0.008,
@@ -122690,26 +122685,26 @@
    "avgTri": 0.0004,
    "anglePct": 1,
    "pieces": 6,
-   "vpt": 1.54,
+   "vpt": 1.75,
    "cells": [
     "4,2",
     "15,3",
     "2,0",
-    "3,0"
+    "14,2"
    ],
    "colors": [
     "#1564a4",
-    "#52301e",
     "#713e14",
-    "#7a8491"
+    "#7a8491",
+    "#907a66"
    ],
    "tags": [
     "feather",
     "kay",
-    "leather",
     "metal-steel",
     "plural",
     "robin-hood",
+    "textile-rope",
     "wood-dark"
    ],
    "variant": "kay-adventurers/arrow-bow-bundle"
@@ -122767,7 +122762,7 @@
    "kit": "kay-adventurers",
    "collection": "kay-rpg",
    "name": "arrow-crossbow-bundle",
-   "hash": "9cb324a2c2",
+   "hash": "d358650191",
    "kind": "weapon-ammo-arrow",
    "size": "s",
    "wdh": [
@@ -122780,8 +122775,8 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 13696,
-   "vtx": 430,
+   "bytes": 15088,
+   "vtx": 488,
    "grounded": true,
    "centered": true,
    "minEdge": 0.008,
@@ -122791,26 +122786,26 @@
    "avgTri": 0.00033,
    "anglePct": 1,
    "pieces": 6,
-   "vpt": 1.54,
+   "vpt": 1.74,
    "cells": [
     "1,1",
     "15,3",
     "2,0",
-    "3,0"
+    "14,2"
    ],
    "colors": [
     "#21552a",
-    "#52301e",
     "#713e14",
-    "#7a8491"
+    "#7a8491",
+    "#907a66"
    ],
    "tags": [
     "feather",
     "kay",
-    "leather",
     "metal-steel",
     "plural",
     "robin-hood",
+    "textile-rope",
     "wood-dark"
    ],
    "variant": "kay-adventurers/arrow-bow-bundle"
@@ -160195,7 +160190,7 @@
     "textile-cloth-light",
     "wood-dark"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.12
   },
   {
    "kit": "kay-hexagon",
@@ -166695,7 +166690,7 @@
   {
    "kit": "kay-mixed",
    "name": "ghost-tote",
-   "hash": "a20eefd49b",
+   "hash": "19f8eaae5d",
    "kind": "decor-seasonal-halloween",
    "size": "s",
    "wdh": [
@@ -166706,10 +166701,10 @@
    "tris": 1127,
    "tpu": 3286,
    "mat": 1,
-   "bands": 4,
+   "bands": 5,
    "calls": 1,
-   "bytes": 44872,
-   "vtx": 1238,
+   "bytes": 48904,
+   "vtx": 1406,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
@@ -166718,17 +166713,19 @@
    "avgTri": 0.00037,
    "anglePct": 6,
    "pieces": 5,
-   "vpt": 1.1,
+   "vpt": 1.25,
    "cells": [
     "8,0",
     "5,2",
     "13,3",
+    "14,2",
     "14,3"
    ],
    "colors": [
     "#59534e",
     "#7a3525",
     "#88735f",
+    "#907a66",
     "#dbd0b5"
    ],
    "tags": [
@@ -166736,7 +166733,7 @@
     "kay",
     "textile-cloth-dark",
     "textile-cloth-light",
-    "textile-cloth-mid"
+    "textile-rope"
    ],
    "thickRel": 0.68
   },
@@ -235866,7 +235863,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/tent",
-   "thickRel": 1.23
+   "thickRel": 1.2
   },
   {
    "kit": "ken-racing",
@@ -235910,7 +235907,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/tent",
-   "thickRel": 0.89
+   "thickRel": 0.87
   },
   {
    "kit": "ken-racing",
@@ -235954,7 +235951,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/tent",
-   "thickRel": 1.33
+   "thickRel": 1.3
   },
   {
    "kit": "ken-racing",
@@ -235998,7 +235995,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/tent-roof",
-   "thickRel": 0.7
+   "thickRel": 0.68
   },
   {
    "kit": "ken-racing",
@@ -236042,7 +236039,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/tent-roof",
-   "thickRel": 1.05
+   "thickRel": 1.02
   },
   {
    "kit": "ken-racing",
@@ -236086,7 +236083,7 @@
     "textile-cloth-light"
    ],
    "variant": "ken-racing/tent",
-   "thickRel": 1
+   "thickRel": 0.98
   },
   {
    "kit": "ken-racing",
@@ -271082,7 +271079,7 @@
     "tba"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 2.76
+   "thickRel": 2.71
   },
   {
    "kit": "lpa-construction",
@@ -271128,7 +271125,7 @@
     "tba"
    ],
    "variant": "lpa-construction/portable-toilet-a",
-   "thickRel": 0.98
+   "thickRel": 0.96
   },
   {
    "kit": "lpa-construction",
@@ -271303,7 +271300,7 @@
     "wood-light"
    ],
    "variant": "lpa-construction/scaffolding-a",
-   "thickRel": 0.81
+   "thickRel": 0.8
   },
   {
    "kit": "lpa-construction",
@@ -302249,7 +302246,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.67
+   "thickRel": 1.79
   },
   {
    "kit": "m3-base",
@@ -325633,7 +325630,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.48
   },
   {
    "kit": "mali",
@@ -333499,7 +333496,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.93
   },
   {
    "kit": "mint",
@@ -336968,7 +336965,7 @@
     "storeys-0-5",
     "style-farmstead"
    ],
-   "thickRel": 2.08
+   "thickRel": 2.22
   },
   {
    "kit": "mint",
@@ -358720,7 +358717,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 1.11
+   "thickRel": 1.19
   },
   {
    "kit": "quat-farms",
@@ -411367,7 +411364,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/house-1-1-b",
-   "thickRel": 0.67
+   "thickRel": 0.72
   },
   {
    "kit": "quat-town",
@@ -411414,7 +411411,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/house-1-1-b",
-   "thickRel": 0.73
+   "thickRel": 0.78
   },
   {
    "kit": "quat-town",
@@ -411508,7 +411505,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/house-1-2-b",
-   "thickRel": 0.73
+   "thickRel": 0.78
   },
   {
    "kit": "quat-town",
@@ -411654,7 +411651,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.92
   },
   {
    "kit": "quat-town",
@@ -426962,7 +426959,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.84
   },
   {
    "kit": "rgp-medieval",
@@ -427317,7 +427314,7 @@
      }
     }
    ],
-   "thickRel": 1.49,
+   "thickRel": 1.59,
    "lint": [
     {
      "level": "warning",
@@ -465045,7 +465042,7 @@
   {
    "kit": "taalei-kit",
    "name": "scarecrow-pumpkin",
-   "hash": "f9866e8113",
+   "hash": "ec701d0eef",
    "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
@@ -465056,10 +465053,10 @@
    "tris": 2053,
    "tpu": 4855,
    "mat": 2,
-   "bands": 6,
+   "bands": 7,
    "calls": 2,
-   "bytes": 81972,
-   "vtx": 2795,
+   "bytes": 87060,
+   "vtx": 3007,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -465069,9 +465066,10 @@
    "avgTri": 0.0006,
    "anglePct": 27,
    "pieces": 113,
-   "vpt": 1.36,
+   "vpt": 1.46,
    "cells": [
     "14,3",
+    "14,2",
     "8,0",
     "13,3",
     "6,0",
@@ -465083,6 +465081,7 @@
     "#59534e",
     "#7a3525",
     "#88735f",
+    "#907a66",
     "#c8714b",
     "#f1a63b"
    ],
@@ -465091,7 +465090,8 @@
     "special-emissive",
     "special-organic",
     "tba",
-    "textile-cloth-dark"
+    "textile-cloth-dark",
+    "textile-rope"
    ],
    "variant": "taalei-kit/scarecrow",
    "thickRel": 0.45,
@@ -465100,13 +465100,18 @@
      "level": "warning",
      "check": "measures",
      "text": "I01 thickRel 0.45 wants min 0.5"
+    },
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G15 bands 7 wants max 6"
     }
    ]
   },
   {
    "kit": "taalei-kit",
    "name": "scarecrow-tattered",
-   "hash": "c2ac2c207a",
+   "hash": "7f0ad12815",
    "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
@@ -465117,10 +465122,10 @@
    "tris": 2536,
    "tpu": 6018,
    "mat": 2,
-   "bands": 6,
+   "bands": 7,
    "calls": 2,
-   "bytes": 109276,
-   "vtx": 3812,
+   "bytes": 112108,
+   "vtx": 3930,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
@@ -465130,9 +465135,10 @@
    "avgTri": 0.00036,
    "anglePct": 7,
    "pieces": 119,
-   "vpt": 1.5,
+   "vpt": 1.55,
    "cells": [
     "14,3",
+    "14,2",
     "1,1",
     "13,3",
     "5,2",
@@ -465144,6 +465150,7 @@
     "#59534e",
     "#7a3525",
     "#88735f",
+    "#907a66",
     "#dbd0b5",
     "#f1a63b"
    ],
@@ -465152,10 +465159,18 @@
     "special-emissive",
     "special-organic",
     "tba",
-    "textile-cloth-mid"
+    "textile-cloth-mid",
+    "textile-rope"
    ],
    "variant": "taalei-kit/scarecrow",
-   "thickRel": 0.51
+   "thickRel": 0.51,
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G15 bands 7 wants max 6"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -467788,12 +467803,12 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.91
   },
   {
    "kit": "taalei-kit",
    "name": "tipi-a",
-   "hash": "77a26696fd",
+   "hash": "e1e73072e7",
    "kind": "portable-canopy-tent",
    "size": "xl",
    "wdh": [
@@ -467804,10 +467819,10 @@
    "tris": 644,
    "tpu": 116,
    "mat": 1,
-   "bands": 3,
+   "bands": 4,
    "calls": 1,
-   "bytes": 41664,
-   "vtx": 1350,
+   "bytes": 41712,
+   "vtx": 1352,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
@@ -467820,16 +467835,19 @@
    "vpt": 2.1,
    "cells": [
     "2,0",
-    "5,2",
-    "5,0"
+    "14,2",
+    "5,0",
+    "5,2"
    ],
    "colors": [
     "#713e14",
+    "#907a66",
     "#c8714b",
     "#dbd0b5"
    ],
    "tags": [
     "textile-cloth-light",
+    "textile-rope",
     "wood-dark"
    ],
    "variant": "taalei-kit/tipi-a",
@@ -467838,7 +467856,7 @@
   {
    "kit": "taalei-kit",
    "name": "tipi-b",
-   "hash": "fc6f32209d",
+   "hash": "cc65faf489",
    "kind": "portable-canopy-tent",
    "size": "xl",
    "wdh": [
@@ -467849,10 +467867,10 @@
    "tris": 732,
    "tpu": 198,
    "mat": 1,
-   "bands": 4,
+   "bands": 5,
    "calls": 1,
-   "bytes": 46632,
-   "vtx": 1513,
+   "bytes": 46680,
+   "vtx": 1515,
    "grounded": true,
    "centered": true,
    "minEdge": 0.01,
@@ -467865,18 +467883,21 @@
    "vpt": 2.07,
    "cells": [
     "2,0",
-    "5,2",
+    "14,2",
     "4,2",
+    "5,2",
     "6,0"
    ],
    "colors": [
     "#1564a4",
     "#713e14",
+    "#907a66",
     "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "textile-cloth-light",
+    "textile-rope",
     "wood-dark"
    ],
    "variant": "taalei-kit/tipi-a",
@@ -467885,7 +467906,7 @@
   {
    "kit": "taalei-kit",
    "name": "tipi-c",
-   "hash": "d347b0d919",
+   "hash": "f645b1f35d",
    "kind": "portable-canopy-tent",
    "size": "xl",
    "wdh": [
@@ -467896,10 +467917,10 @@
    "tris": 921,
    "tpu": 135,
    "mat": 1,
-   "bands": 4,
+   "bands": 5,
    "calls": 1,
-   "bytes": 60952,
-   "vtx": 2015,
+   "bytes": 61000,
+   "vtx": 2017,
    "grounded": true,
    "centered": true,
    "minEdge": 0.01,
@@ -467912,18 +467933,21 @@
    "vpt": 2.19,
    "cells": [
     "2,0",
-    "5,2",
+    "14,2",
     "3,0",
+    "5,2",
     "6,0"
    ],
    "colors": [
     "#52301e",
     "#713e14",
+    "#907a66",
     "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "textile-cloth-light",
+    "textile-rope",
     "wood-dark"
    ],
    "variant": "taalei-kit/tipi-a",
@@ -467932,7 +467956,7 @@
   {
    "kit": "taalei-kit",
    "name": "tipi-d",
-   "hash": "c2fdc0e39e",
+   "hash": "6118be5431",
    "kind": "portable-canopy-tent",
    "size": "xl",
    "wdh": [
@@ -467943,10 +467967,10 @@
    "tris": 904,
    "tpu": 223,
    "mat": 1,
-   "bands": 4,
+   "bands": 5,
    "calls": 1,
-   "bytes": 59136,
-   "vtx": 1947,
+   "bytes": 59184,
+   "vtx": 1949,
    "grounded": true,
    "centered": true,
    "minEdge": 0.007,
@@ -467956,21 +467980,24 @@
    "avgTri": 0.01019,
    "anglePct": 2,
    "pieces": 14,
-   "vpt": 2.15,
+   "vpt": 2.16,
    "cells": [
     "2,0",
-    "5,2",
+    "14,2",
     "1,1",
+    "5,2",
     "5,0"
    ],
    "colors": [
     "#21552a",
     "#713e14",
+    "#907a66",
     "#c8714b",
     "#dbd0b5"
    ],
    "tags": [
     "textile-cloth-light",
+    "textile-rope",
     "wood-dark"
    ],
    "variant": "taalei-kit/tipi-a",
@@ -467979,7 +468006,7 @@
   {
    "kit": "taalei-kit",
    "name": "tipi-e",
-   "hash": "ee5c51561d",
+   "hash": "39a26d39bb",
    "kind": "portable-canopy-tent",
    "size": "xl",
    "wdh": [
@@ -467990,10 +468017,10 @@
    "tris": 681,
    "tpu": 151,
    "mat": 1,
-   "bands": 4,
+   "bands": 5,
    "calls": 1,
-   "bytes": 43576,
-   "vtx": 1411,
+   "bytes": 43624,
+   "vtx": 1413,
    "grounded": true,
    "centered": true,
    "minEdge": 0.01,
@@ -468006,18 +468033,21 @@
    "vpt": 2.07,
    "cells": [
     "2,0",
-    "0,0",
+    "14,2",
     "3,0",
-    "5,2"
+    "5,2",
+    "0,0"
    ],
    "colors": [
     "#52301e",
     "#713e14",
+    "#907a66",
     "#ca9f6e",
     "#dbd0b5"
    ],
    "tags": [
     "textile-cloth-light",
+    "textile-rope",
     "wood-dark"
    ],
    "variant": "taalei-kit/tipi-a",
@@ -470292,7 +470322,7 @@
      }
     }
    ],
-   "thickRel": 0.62,
+   "thickRel": 0.66,
    "lint": [
     {
      "level": "warning",
