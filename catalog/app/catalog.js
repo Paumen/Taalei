@@ -1,22 +1,22 @@
-import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=0a156d5aff';
+import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=2a37c8c5e3';
 import {
   layoutChips, chipName, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
 } from './chiprij.js?v=bd813a7d96';
-import { colorSwatches, setBands } from './color-edits.js?v=43fc268f0a';
-import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=a9f95e53dd';
-import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=2fe8c512a7';
-import { mountExtractBar, setPageParts } from './extract.js?v=1ae454a39d';
+import { colorSwatches, setBands } from './color-edits.js?v=c48c064e6a';
+import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=0f2a4f1457';
+import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=ef65bd41a7';
+import { mountExtractBar } from './extract.js?v=c5cdc5d2e1';
 import { kindIcon } from './kind-icons.js?v=7351ae6792';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
   number, unit, dimensions, longest, kindParent, kindChain, rootRank, setKindOrder,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, lintLevels, lintChecks, lintText, TAG_TYPES,
   withParents as withParentsIn, collectColors, hydrate, WORKFILES, modelUrl, foldVariants as foldVariantsBy,
-  span, glyph, flatMode, setLighting, wireMode, setWire, attachViewer, watchViewers,
+  span, glyph, flatMode, trackLook, viewOf, setLighting, wireMode, setWire, attachViewer, watchViewers,
   makeSelection, choiceChip as makeChoiceChip, copyPathsOnClick, readStore, writeStore,
-} from './shared.js?v=edd6e6cbc6';
-import './bouwstempel.js?v=5f56008154';
+} from './shared.js?v=a670aa0d82';
+import './bouwstempel.js?v=44af05e814';
 
 const KIT_COLORS = {
   'survival-kit': '#6cb588',
@@ -847,22 +847,7 @@ function showDetail(model) {
   const clips = model.anim ?? [];
   viewer.setAttribute('auto-rotate', '');
   viewer.setAttribute('rotation-per-second', '18deg');
-  // the distance model-viewer frames the model at, kept so a later orbit can be read
-  // as a zoom factor rather than a bare number of metres
-  viewer.addEventListener('load', () => {
-    const orbit = viewer.getCameraOrbit?.();
-    if (orbit) viewer.dataset.framedRadius = String(orbit.radius);
-  }, { once: true });
-  // auto-rotate picks up again a few seconds after a drag ends, so the camera at the
-  // moment a note is saved is wherever the spin reached. Keep the last one the reader
-  // actually drove instead.
-  viewer.addEventListener('camera-change', (e) => {
-    if (e.detail?.source !== 'user-interaction') return;
-    const orbit = viewer.getCameraOrbit?.();
-    if (!orbit) return;
-    viewer.dataset.lastLook = [orbit.theta, orbit.phi, orbit.radius].join(' ');
-    showViewHint?.();
-  });
+  trackLook(viewer, () => showViewHint?.());
 
   detailAnimation.hidden = clips.length === 0;
   detailAnimationChoice.replaceChildren(
@@ -910,44 +895,8 @@ const OFF = '';
 const choiceChip = (text, active, action, container, path) =>
   makeChoiceChip(text, active, action, container, path, selection);
 
-// What the panel is showing, in the terms tools/renders/render.mjs takes. model-viewer
-// counts phi down from straight up and render.mjs counts elevation up from the
-// horizon, so one is ninety degrees minus the other; azimuth already agrees.
-// framedRadius is the distance model-viewer chose when the model loaded, so the ratio
-// against it is how far the view has been zoomed in since. It is not render.mjs's
-// --fit: model-viewer frames the bounding sphere and render.mjs frames the silhouette,
-// and how far those two differ depends on the model and the angle. zoom says whether
-// a note was written on a detail or on the whole model; the framing is set by eye.
 let showViewHint = null;
-function panelView() {
-  const viewer = detailViewer.querySelector('model-viewer');
-  if (!viewer?.getCameraOrbit) return null;
-  let orbit;
-  const driven = viewer.dataset.lastLook?.split(' ').map(Number);
-  if (driven?.length === 3 && driven.every(Number.isFinite)) {
-    orbit = { theta: driven[0], phi: driven[1], radius: driven[2] };
-  } else {
-    try {
-      orbit = viewer.getCameraOrbit();
-    } catch {
-      return null;
-    }
-  }
-  if (!orbit) return null;
-  const degrees = (radians) => (radians * 180) / Math.PI;
-  const az = Math.round(((degrees(orbit.theta) % 360) + 360) % 360);
-  // straight up or straight down leaves render.mjs no way to tell which way round the
-  // picture goes, and it drops the azimuth. A tenth of a degree off keeps both.
-  const el = Math.min(89.9, Math.max(-89.9, Math.round(90 - degrees(orbit.phi))));
-  const framed = Number(viewer.dataset.framedRadius);
-  const zoom = framed > 0 && orbit.radius > 0 ? framed / orbit.radius : null;
-  return {
-    view: `${az}/${el}`,
-    ...(zoom ? { zoom: Math.round(zoom * 100) / 100 } : {}),
-    orbit: `${az}deg ${Math.round(degrees(orbit.phi))}deg ${orbit.radius.toFixed(3)}m`,
-    fov: Math.round(viewer.getFieldOfView?.() ?? 0),
-  };
-}
+const panelView = () => viewOf(detailViewer.querySelector('model-viewer'));
 
 async function setAnimation(clip) {
   await loadViewer();
@@ -1317,7 +1266,6 @@ async function start() {
   buildColorBar(colors, colorState, () => filter());
   setBands(bands);
   buildTagBar(data.tags ?? []);
-  setPageParts();
   refreshExtract = mountExtractBar();
 
   resetButton.addEventListener('click', onClear);

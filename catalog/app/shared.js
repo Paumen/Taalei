@@ -56,6 +56,29 @@ export const lintLevels = (m) => [...new Set((m.lint ?? []).map((f) => f.level))
 export const lintChecks = (m) => [...new Set((m.lint ?? []).map((f) => f.check))];
 export const lintText = (f) => `${f.check} · ${f.text}`;
 
+const LINT_PLAIN = [
+  [/^— needs (.+?), has (.+) \([^)]*\)$/, (needs, has) => `Material: needs ${needs}, has ${has.split(' ').join(', ')}`],
+  [/^(longest|high) ([\d.]+) over max ([\d.]+)/, (f, v, max) => `Too big: ${f === 'high' ? 'height' : 'longest side'} ${v}, max ${max}`],
+  [/^(longest|high) ([\d.]+) under min ([\d.]+)/, (f, v, min) => `Too small: ${f === 'high' ? 'height' : 'longest side'} ${v}, min ${min}`],
+  [/^tris (\d+) over max (\d+)/, (v, max) => `Too many triangles: ${v}, max ${max}`],
+  [/^tpu (\d+) over max (\d+)/, (v, max) => `Too many triangles for its size: ${v}, max ${max}`],
+  [/thickRel ([\d.]+) wants min/, (v) => `Thinner than its kind: ${Math.round(v * 100)}% of the usual thickness`],
+  [/minWall ([\d.]+) wants min ([\d.]+)/, (v, min) => `Wall too thin: ${v}, min ${min}`],
+  [/minTube ([\d.]+) wants min ([\d.]+)/, (v, min) => `Stick too thin: ${v}, min ${min}`],
+  [/bands ([\d.]+) wants max ([\d.]+)/, (v, max) => `Too many colours: ${v}, max ${max}`],
+  [/^([\d.]+)% of view \S+ over ([\d.]+)%/, (v, max) => `Back faces show: ${v}% of the view, max ${max}%`],
+];
+
+export function lintPlain(finding) {
+  for (const [pattern, say] of LINT_PLAIN) {
+    const hit = finding.text.match(pattern);
+    if (hit) return say(...hit.slice(1));
+  }
+  return lintText(finding);
+}
+
+export const lintView = (finding) => finding.text.match(/of view (-?[\d.]+\/-?[\d.]+)/)?.[1] ?? null;
+
 export const TAG_TYPES = [
   { type: 'material', head: 'Material' },
   { type: 'attribute', head: 'Attributes', extra: true },
@@ -153,6 +176,47 @@ export function setWire(viewer) {
   };
   if (viewer.loaded) apply();
   else viewer.addEventListener('load', apply, { once: true });
+}
+
+export function trackLook(viewer, onLook) {
+  viewer.addEventListener('load', () => {
+    const orbit = viewer.getCameraOrbit?.();
+    if (orbit) viewer.dataset.framedRadius = String(orbit.radius);
+  }, { once: true });
+  viewer.addEventListener('camera-change', (e) => {
+    if (e.detail?.source !== 'user-interaction') return;
+    const orbit = viewer.getCameraOrbit?.();
+    if (!orbit) return;
+    viewer.dataset.lastLook = [orbit.theta, orbit.phi, orbit.radius].join(' ');
+    onLook?.();
+  });
+}
+
+export function viewOf(viewer) {
+  if (!viewer?.getCameraOrbit) return null;
+  let orbit;
+  const driven = viewer.dataset.lastLook?.split(' ').map(Number);
+  if (driven?.length === 3 && driven.every(Number.isFinite)) {
+    orbit = { theta: driven[0], phi: driven[1], radius: driven[2] };
+  } else {
+    try {
+      orbit = viewer.getCameraOrbit();
+    } catch {
+      return null;
+    }
+  }
+  if (!orbit) return null;
+  const degrees = (radians) => (radians * 180) / Math.PI;
+  const az = Math.round(((degrees(orbit.theta) % 360) + 360) % 360);
+  const el = Math.min(89.9, Math.max(-89.9, Math.round(90 - degrees(orbit.phi))));
+  const framed = Number(viewer.dataset.framedRadius);
+  const zoom = framed > 0 && orbit.radius > 0 ? framed / orbit.radius : null;
+  return {
+    view: `${az}/${el}`,
+    ...(zoom ? { zoom: Math.round(zoom * 100) / 100 } : {}),
+    orbit: `${az}deg ${Math.round(degrees(orbit.phi))}deg ${orbit.radius.toFixed(3)}m`,
+    fov: Math.round(viewer.getFieldOfView?.() ?? 0),
+  };
 }
 
 export function attachViewer(box) {
@@ -282,8 +346,10 @@ export function copyPathsOnClick(button, chosen) {
 
 export async function copyWithFeedback(text, button) {
   const old = button.textContent;
-  button.textContent = (await toClipboard(text)) ? 'Copied' : 'Copy failed';
+  const ok = await toClipboard(text);
+  button.textContent = ok ? 'Copied' : 'Copy failed';
   setTimeout(() => { button.textContent = old; }, 1400);
+  return ok;
 }
 
 export function saveFile(name, content, type) {
