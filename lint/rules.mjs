@@ -545,7 +545,8 @@ export function findingsFor(model, kindLimits, vars, scales) {
 }
 
 export function tpuFindingsFor(model, kindLimits, vars) {
-  const limits = { ...(isExempt(model, vars) ? {} : kindLimits), 'tris.max': { value: vars.tris.max, from: 'per model' } };
+  const total = vars.tris.exemptKinds.some((k) => idUnder(model.kind, k)) ? {} : { 'tris.max': { value: vars.tris.max, from: 'per model' } };
+  const limits = { ...(isExempt(model, vars) ? {} : kindLimits), ...total };
   return limitFindings(limits, { tpu: model.tpu, tris: model.tris }, model.tags ?? [], vars);
 }
 

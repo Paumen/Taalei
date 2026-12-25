@@ -106,7 +106,7 @@ Everything measured off the mesh: extents, counts, pivots, band counts.
 
 `G28` is the largest share of a model's silhouette that shows back faces, above the horizon and from straight below. A changed model may not grow any view's share by more than `backface.worse`. Limits in `backface` in `lint/variables.json`; `node lint/backface.mjs --help` says how it measures.
 
-`G04` (tri budget) is `tpu.max` in `lint/kinds.json` (§2.3); a `tag:hero` model gets twice the budget (`tpu.tagFactors` in `lint/variables.json`). A model's total tris stay under `tris.max` (`lint/variables.json`), for every kind and tag; `tag:hero` doubles it. `G05` and `G06` (grounded, centred) are in `lint/measures.json`.
+`G04` (tri budget) is `tpu.max` in `lint/kinds.json` (§2.3); a `tag:hero` model gets twice the budget (`tpu.tagFactors` in `lint/variables.json`). A model's total tris stay under `tris.max` (`lint/variables.json`), for every tag and every kind except `kind:specials-set-building`; `tag:hero` doubles it. `G05` and `G06` (grounded, centred) are in `lint/measures.json`.
 
 ### 2.2 Measures — in `lint/measures.json`
 
@@ -122,7 +122,7 @@ Run `node lint/measures.mjs [row ids]`; `--help` says how the fields are measure
 
 ### 2.3 Size and budget
 
-`kind:specials-set`, `kind:building-work-commercial-skyscraper` and `kind:infra-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`). None of them is exempt from `tris.max`.
+`kind:specials-set`, `kind:building-work-commercial-skyscraper` and `kind:infra-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`). Of these, only `kind:specials-set-building` is exempt from `tris.max`.
 
 Limits sit on the kind in `lint/kinds.json`: `high` or `longest` min and max, and `tpu.max` (`D02`). A `scale-small` or `scale-big` model is held to its kind's `scale`. A kit far off the middle of its kinds' ranges is reported as a kit size. `node lint/size.mjs --help` and `node lint/tpu.mjs --help` say how each is read.
 
