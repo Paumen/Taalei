@@ -1,4 +1,4 @@
-import { readStore, writeStore } from './shared.js?v=011c436410';
+import { readStore, writeStore } from './shared.js?v=edd6e6cbc6';
 
 const STORAGE_KEY = 'taaleiland-kleurmerken-v1';
 

@@ -1,7 +1,7 @@
-import { pendingCount, clearEdits, allEdits, onChange as onTagEdit } from './tag-edits.js?v=8bf862a616';
-import { markCount, clearMarks, allMarks, onChange as onMark } from './color-edits.js?v=d74eb303da';
-import { commentCount, clearComments, allComments, allViews, onChange as onComment } from './comments.js?v=8b3b5cb970';
-import { meta, saveFile } from './shared.js?v=011c436410';
+import { pendingCount, clearEdits, allEdits, onChange as onTagEdit } from './tag-edits.js?v=0a156d5aff';
+import { markCount, clearMarks, allMarks, onChange as onMark } from './color-edits.js?v=43fc268f0a';
+import { commentCount, clearComments, allComments, allViews, onChange as onComment } from './comments.js?v=a9f95e53dd';
+import { meta, saveFile } from './shared.js?v=edd6e6cbc6';
 
 const NOTE = [
   'One extract per session, whatever was staged in the browser.',

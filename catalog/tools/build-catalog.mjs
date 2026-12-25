@@ -759,6 +759,23 @@ const output = {
 
 writeFileSync(join(BUILD_DIR, 'catalog.json'), JSON.stringify(output, stripNull, 1) + '\n');
 
+const LIST_FIELDS = new Set(['kit', 'collection', 'name', 'hash', 'kind', 'size', 'colors', 'tags', 'lint', 'variant', 'recolourOf', 'anim']);
+const UNSHOWN_FIELDS = new Set(['cells', 'minTube', 'minWall']);
+const pickFields = (row, keep) => Object.fromEntries(Object.entries(row).filter(([key]) => keep(key)));
+const perLine = (rows) => rows.join(',\n');
+writeFileSync(join(BUILD_DIR, 'catalog-list.json'), `{"kits":${JSON.stringify(output.kits.map(({ slug, name, url, note }) => ({ slug, name, url, note })), stripNull)},
+"variants":${JSON.stringify(output.variants, stripNull)},
+"bands":${JSON.stringify(output.bands, stripNull)},
+"tags":${JSON.stringify(output.tags, stripNull)},
+"models":[
+${perLine(output.models.map((m) => JSON.stringify(pickFields(m, (key) => LIST_FIELDS.has(key)), stripNull)))}
+]}
+`);
+writeFileSync(join(BUILD_DIR, 'catalog-facts.json'), `{
+${perLine(output.models.map((m) => `${JSON.stringify(`${m.kit}/${m.name}`)}:${JSON.stringify(pickFields(m, (key) => !LIST_FIELDS.has(key) && !UNSHOWN_FIELDS.has(key)), stripNull)}`))}
+}
+`);
+
 const scaleGroups = buildScaleGroups(models);
 writeFileSync(join(BUILD_DIR, 'scale-groups.json'), JSON.stringify(scaleGroups, stripNull, 1) + '\n');
 const inScaleGroup = scaleGroups.reduce((sum, g) => sum + g.items.length, 0);

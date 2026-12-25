@@ -1,16 +1,16 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=8bf862a616';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=0a156d5aff';
 import { makeChipStrip, layoutChips, syncChips, showChipState as showState, chipName, nextState } from './chiprij.js?v=bd813a7d96';
-import { colorSwatches, setBands } from './color-edits.js?v=d74eb303da';
-import { renderCommentBox } from './comments.js?v=8b3b5cb970';
-import { isFlagged, setFlag } from './flags.js?v=f37337ef25';
-import { mountExtractBar, setPageParts, downloadExtract } from './extract.js?v=05870682a7';
+import { colorSwatches, setBands } from './color-edits.js?v=43fc268f0a';
+import { renderCommentBox } from './comments.js?v=a9f95e53dd';
+import { isFlagged, setFlag } from './flags.js?v=2fe8c512a7';
+import { mountExtractBar, setPageParts, downloadExtract } from './extract.js?v=1ae454a39d';
 import { stamped } from './stamps.js?v=04e3ee3113';
 import {
   number, readableBytes, dimensions, longest, kindParent, kindChain,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, lintLevels, lintChecks, lintText,
   withParents, collectColors, hydrate, WORKFILES, modelUrl, flatMode, setLighting, wireMode, setWire, copyWithFeedback, saveFile,
-} from './shared.js?v=011c436410';
-import './bouwstempel.js?v=f4c7688538';
+} from './shared.js?v=edd6e6cbc6';
+import './bouwstempel.js?v=5f56008154';
 
 const DIRECTIONS = [
   { id: 'links', sign: '←', name: 'Left', default: 'Discard' },
@@ -605,7 +605,7 @@ function makeBeforeViewer(after, src, name) {
 }
 
 async function drawScaleCard(model, canvas) {
-  if (!drawAtScale) ({ drawFamily: drawAtScale } = await import('./scale-draw.js?v=eac999c1b6'));
+  if (!drawAtScale) ({ drawFamily: drawAtScale } = await import('./scale-draw.js?v=8587403f29'));
   const scale = (model.tags ?? []).find((t) => t.startsWith('scale-'));
   const limits = (scale && limitsPerKind[`${model.kind} ${scale}`]) ?? limitsPerKind[model.kind] ?? {};
   const high = model.wdh[2];

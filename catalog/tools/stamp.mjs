@@ -7,7 +7,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const APP_DIR = join(ROOT, 'catalog', 'app');
 
 const DATA = [
-  'catalog/build/catalog.json', 'catalog/build/thumbs.json', 'catalog/build/scale-groups.json',
+  'catalog/build/catalog.json', 'catalog/build/catalog-list.json', 'catalog/build/catalog-facts.json', 'catalog/build/thumbs.json', 'catalog/build/scale-groups.json',
   'catalog/build/size-curves.json', 'catalog/build/tbd.json', 'catalog/build/reject.json',
   'catalog/build/npc.json', 'catalog/build/packs.json',
   'lint/kinds.json', 'lint/measures.json', 'lint/variables.json',
