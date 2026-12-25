@@ -279,7 +279,7 @@ export function makeSelection(onChange) {
     for (const path of paths) {
       if (on) chosen.add(path);
       else chosen.delete(path);
-      for (const sibling of cardsPerPath.get(path) ?? []) sibling.checkbox.checked = on;
+      for (const { checkbox } of cardsPerPath.get(path) ?? []) if (checkbox) checkbox.checked = on;
     }
     onChange();
   };

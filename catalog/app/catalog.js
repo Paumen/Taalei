@@ -1,12 +1,12 @@
-import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=aaca38a01c';
+import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=2a37c8c5e3';
 import {
   layoutChips, chipName, keysWithState as keysWith, matchesState as matches,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
 } from './chiprij.js?v=bd813a7d96';
-import { colorSwatches, setBands } from './color-edits.js?v=d29205434e';
-import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=a2df0d65c5';
-import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=d4ca06c18c';
-import { mountExtractBar } from './extract.js?v=51b0da97df';
+import { colorSwatches, setBands } from './color-edits.js?v=c48c064e6a';
+import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=0f2a4f1457';
+import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=ef65bd41a7';
+import { mountExtractBar } from './extract.js?v=c5cdc5d2e1';
 import { kindIcon } from './kind-icons.js?v=7351ae6792';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
@@ -15,8 +15,8 @@ import {
   withParents as withParentsIn, collectColors, hydrate, WORKFILES, modelUrl, foldVariants as foldVariantsBy,
   span, glyph, flatMode, trackLook, viewOf, setLighting, wireMode, setWire, attachViewer, watchViewers,
   makeSelection, choiceChip as makeChoiceChip, copyPathsOnClick, readStore, writeStore,
-} from './shared.js?v=001d79a0dc';
-import './bouwstempel.js?v=998f28ee65';
+} from './shared.js?v=a670aa0d82';
+import './bouwstempel.js?v=44af05e814';
 
 const KIT_COLORS = {
   'survival-kit': '#6cb588',
@@ -37,6 +37,9 @@ const thumbs = new Map();
 const sheets = new Map();
 
 const HEAVY_FROM = 5000;
+const NEAR = 1500;
+
+const loadViewer = () => import('./vendor/model-viewer.min.js');
 
 const sizeClass = (model) => ({
   ...(SIZE_CLASSES.find((k) => k.id === model.size) ?? SIZE_CLASSES.at(-1)),
@@ -103,8 +106,21 @@ function showThumb(box, at) {
   box.replaceChildren(image);
 }
 
-function makeCard(model, kits, variants = []) {
-  const kit = kits.get(model.group);
+function makeItem(model, variants) {
+  const family = [model, ...variants];
+  const item = { model, family, path: model.path, paths: family.map((m) => m.path) };
+  familyPerPath.set(item.path, item.paths);
+  cards.push(item);
+  const siblings = cardsPerPath.get(item.path);
+  if (siblings) siblings.push(item);
+  else cardsPerPath.set(item.path, [item]);
+  return item;
+}
+
+function makeCard(item) {
+  const { model, family, paths: familyPaths } = item;
+  const variants = family.slice(1);
+  const kit = register.kits.get(model.group);
 
   const card = document.createElement('button');
   card.type = 'button';
@@ -150,10 +166,6 @@ function makeCard(model, kits, variants = []) {
 
   card.append(box, glyphs);
 
-  const family = [model, ...variants];
-  const familyPaths = family.map((m) => m.path);
-  familyPerPath.set(model.path, familyPaths);
-
   card.addEventListener('click', () => {
     if (selectMode) setSelection(familyPaths, !chosenPaths.has(model.path));
     else showDetail(model);
@@ -171,18 +183,7 @@ function makeCard(model, kits, variants = []) {
   holder.className = 'kaart-houder';
   holder.append(card, pick);
 
-  const item = {
-    element: holder,
-    checkbox,
-    path: model.path,
-    paths: familyPaths,
-    family,
-  };
-  cards.push(item);
-
-  const siblings = cardsPerPath.get(model.path);
-  if (siblings) siblings.push(item);
-  else cardsPerPath.set(model.path, [item]);
+  Object.assign(item, { element: holder, checkbox, box });
 
   checkbox.addEventListener('click', (e) => {
     if (e.shiftKey && lastChoice && lastChoice !== item) pickRange(item, checkbox.checked);
@@ -191,9 +192,21 @@ function makeCard(model, kits, variants = []) {
   });
 
   holder.dataset.pad = model.path;
-  if (!thumb || wireMode.on) observer.observe(box);
-  return item;
+  if (!thumb || wireMode.on) {
+    loadViewer();
+    observer.observe(box);
+  }
+
+  if (item.run !== undefined) {
+    holder.style.setProperty('--soort-lijn', item.run % 2 ? 'var(--raster-zwaar)' : 'var(--raster-fijn)');
+    if (item.label) {
+      holder.dataset.begin = '';
+      holder.append(kindLabel(item.label.name, item.label.cards));
+    }
+  }
 }
+
+const madeBoxes = () => cards.filter((item) => item.box).map((item) => item.box);
 
 function cardUnder(x, y) {
   return document.elementFromPoint(x, y)?.closest('.kaart-houder[data-pad]');
@@ -266,14 +279,13 @@ function makeSection({ id, type, title, count, color, hint, source, icon }) {
   all.addEventListener('click', () => {
     const own = sections.find((s) => s.element === section);
     if (!own) return;
-    const visible = own.cards.filter((k) => !k.element.hidden);
-    const on = !visible.every((k) => chosenPaths.has(k.path));
-    setSelection(visible.flatMap((k) => k.paths), on);
+    const on = !own.cards.every((k) => chosenPaths.has(k.path));
+    setSelection(own.cards.flatMap((k) => k.paths), on);
   });
   head.append(all);
 
   const grid = document.createElement('div');
-  grid.className = 'rooster';
+  grid.className = 'rooster windowed';
   section.append(head, grid);
   return { section, grid, countEl };
 }
@@ -393,17 +405,16 @@ function kindPanels(parts) {
   return [...panels.values()];
 }
 
-function placeKinds(grid, cols) {
+function placeKinds(items, cols) {
   const runs = [];
-  for (const cell of grid.children) {
-    if (runs.at(-1)?.kind !== cell.dataset.soort) runs.push({ kind: cell.dataset.soort, parent: cell.dataset.ouder, cells: [] });
-    runs.at(-1).cells.push(cell);
+  for (const item of items) {
+    if (runs.at(-1)?.kind !== item.run) runs.push({ kind: item.run, parent: item.parent, cells: [] });
+    runs.at(-1).cells.push(item);
   }
   const at = new Map();
   const placed = [];
   let x = 0;
   let y = 0;
-  let order = 0;
   while (runs.length) {
     let pick = 0;
     if (x > 0 && runs[0].cells.length > cols - x) {
@@ -415,42 +426,123 @@ function placeKinds(grid, cols) {
       if (runs[pick].cells.length > cols - x) { x = 0; y++; }
     }
     const [run] = runs.splice(pick, 1);
-    const [first] = run.cells;
-    first.style.gridColumnStart = x === 0 && order ? '1' : '';
-    const label = first.querySelector('.soort-label');
-    if (label) label.style.maxWidth = `calc(${Math.min(run.cells.length, cols - x) * 100}% - 10px)`;
-    for (const cell of run.cells) {
-      cell.style.order = order++;
+    run.cells[0].labelWidth = `calc(${Math.min(run.cells.length, cols - x) * 100}% - 10px)`;
+    for (const item of run.cells) {
+      Object.assign(item, { x, y });
       at.set(`${x},${y}`, run.kind);
-      placed.push([cell, x, y]);
+      placed.push(item);
       if (++x === cols) { x = 0; y++; }
     }
   }
-  for (const [cell, cx, cy] of placed) {
-    const kind = cell.dataset.soort;
-    const top = at.get(`${cx},${cy - 1}`) !== kind;
-    const next = at.get(`${cx + 1},${cy}`) === kind && at.get(`${cx + 1},${cy - 1}`) !== kind;
-    cell.toggleAttribute('data-kop', top);
-    cell.toggleAttribute('data-eind', top && !next);
+  for (const item of placed) {
+    const above = (cx) => at.get(`${cx},${item.y - 1}`) !== item.run;
+    item.top = above(item.x);
+    item.end = item.top && !(at.get(`${item.x + 1},${item.y}`) === item.run && above(item.x + 1));
   }
+  return placed;
+}
+
+function placeCard(item) {
+  if (!item.element) makeCard(item);
+  const { element } = item;
+  element.style.gridArea = `${item.y + 1} / ${item.x + 1}`;
+  if (item.run === undefined) return element;
+  element.toggleAttribute('data-kop', item.top);
+  element.toggleAttribute('data-eind', item.end);
+  if (item.label) element.querySelector('.soort-label').style.maxWidth = item.labelWidth;
+  return element;
 }
 
 const narrow = matchMedia('(max-width: 560px)');
 let panelWidth = panel.clientWidth;
-let kindCols = 0;
+let pitch = 0;
 
-function layoutKinds(force = false) {
+function layoutCards() {
+  if (!sections.length) return;
   const perRow = Number(document.body.style.getPropertyValue('--per-rij')) || 0;
-  const cols = perRow || Math.max(1, Math.floor((panelWidth - 12) / (narrow.matches ? 76 : 112)));
-  if (cols === kindCols && !force) return;
-  kindCols = cols;
-  panel.style.setProperty('--kolommen', cols);
-  for (const grid of panel.querySelectorAll('.rooster.soorten')) placeKinds(grid, cols);
+  panel.style.setProperty('--kolommen', perRow || Math.max(1, Math.floor((panelWidth - 12) / (narrow.matches ? 76 : 112))));
+  panel.style.minHeight = `${panel.offsetHeight}px`;
+
+  for (const section of sections) {
+    section.grid.replaceChildren();
+    section.grid.style.gridAutoRows = '';
+    section.grid.style.height = '';
+    section.shown = new Map();
+    section.backing = document.createElement('div');
+    section.backing.className = 'backing';
+    section.grid.append(section.backing);
+    section.from = section.to = null;
+  }
+  const [{ grid: sample, cards: [first] }] = sections;
+  if (!first.element) makeCard(first);
+  first.element.style.gridArea = '';
+  sample.append(first.element);
+  const style = getComputedStyle(sample);
+  const cols = style.gridTemplateColumns.split(' ').length;
+  const gap = parseFloat(style.rowGap);
+  const height = first.element.getBoundingClientRect().height;
+  const card = first.element.querySelector('.kaart');
+  const cell = {
+    '--cell-w': first.element.getBoundingClientRect().width + (parseFloat(style.columnGap) || 0),
+    '--cell-h': height + gap,
+    '--card-x': card.offsetLeft,
+    '--card-y': card.offsetTop,
+    '--card-w': card.offsetWidth,
+    '--card-h': card.offsetHeight,
+  };
+  first.element.remove();
+  for (const [name, value] of Object.entries(cell)) panel.style.setProperty(name, `${value}px`);
+  pitch = height + gap;
+
+  for (const section of sections) {
+    const placed = section.byKind
+      ? placeKinds(section.cards, cols)
+      : section.cards.map((item, i) => Object.assign(item, { x: i % cols, y: Math.floor(i / cols) }));
+    section.rows = [];
+    for (const item of placed) (section.rows[item.y] ??= []).push(item);
+    section.grid.style.gridAutoRows = `${height}px`;
+    section.grid.style.height = `${section.rows.length * pitch - gap}px`;
+  }
+  panel.style.minHeight = '';
+  showNear();
 }
 
+function showNear() {
+  const tops = sections.map((section) => section.grid.getBoundingClientRect().top);
+  sections.forEach((section, i) => {
+    const { grid, rows, shown, backing } = section;
+    const from = Math.max(0, Math.floor((-NEAR - tops[i]) / pitch));
+    const to = Math.min(rows.length - 1, Math.floor((innerHeight + NEAR - tops[i]) / pitch));
+    for (const [y, row] of shown) {
+      if (y >= from && y <= to) continue;
+      if (row.some((item) => item.element.contains(document.activeElement))) continue;
+      for (const item of row) item.element.remove();
+      shown.delete(y);
+    }
+    const lowest = Math.min(...shown.keys());
+    const before = [];
+    const after = [];
+    for (let y = from; y <= to; y++) {
+      if (shown.has(y)) continue;
+      shown.set(y, rows[y]);
+      (y < lowest ? before : after).push(...rows[y].map(placeCard));
+    }
+    if (before.length) backing.after(...before);
+    if (after.length) grid.append(...after);
+    if (section.from === from && section.to === to) return;
+    Object.assign(section, { from, to });
+    backing.style.top = `${from * pitch}px`;
+    backing.style.height = `${Math.max(0, to + 1 - from) * pitch}px`;
+  });
+}
+
+addEventListener('scroll', showNear, { passive: true });
+addEventListener('resize', showNear);
+
 new ResizeObserver(([entry]) => {
+  if (entry.contentRect.width === panelWidth) return;
   panelWidth = entry.contentRect.width;
-  layoutKinds();
+  layoutCards();
 }).observe(panel);
 
 function sectionsFor(models) {
@@ -577,25 +669,16 @@ function buildPanel() {
     const own = [];
     block.kinds.forEach((kind, k) => {
       const kindCards = foldVariants([...kind.models].sort(order))
-        .map(({ model, variants }) => makeCard(model, register.kits, variants));
-      kindCards.forEach((item, at) => {
-        if (byKind) {
-          item.element.dataset.soort = k;
-          item.element.dataset.ouder = kind.parent;
-          item.element.style.setProperty('--soort-lijn', k % 2 ? 'var(--raster-zwaar)' : 'var(--raster-fijn)');
-          if (!at) {
-            item.element.dataset.begin = '';
-            item.element.append(kindLabel(kind.name, kindCards));
-          }
-        }
-        grid.append(item.element);
-        own.push(item);
-      });
+        .map(({ model, variants }) => makeItem(model, variants));
+      if (byKind) {
+        for (const item of kindCards) Object.assign(item, { run: k, parent: kind.parent });
+        kindCards[0].label = { name: kind.name, cards: kindCards };
+      }
+      own.push(...kindCards);
     });
     panel.append(section);
-    sections.push({ element: section, cards: own, countEl });
+    sections.push({ element: section, grid, byKind, cards: own, countEl });
   }
-  layoutKinds(true);
 }
 
 function kindLabel(name, kindCards) {
@@ -663,14 +746,16 @@ function fillFacts(lines) {
   }
 }
 
-function showDetail(model) {
-  const kit = register.kits.get(model.group);
-  activePath = model.path;
-  activeId = model.id;
-  showFlag();
-  document.querySelector('#detail-naam').textContent = model.name;
-  document.querySelector('#detail-herkomst').textContent = kit?.name ?? model.group;
-
+async function showFacts(model) {
+  const box = document.querySelector('#detail-gegevens');
+  if (!factsReady) box.replaceChildren();
+  try {
+    await loadFacts();
+  } catch (error) {
+    if (activeId === model.id) box.textContent = `Could not load the measurements: ${error.message}`;
+    return;
+  }
+  if (activeId !== model.id) return;
   const size = sizeClass(model);
   const lines = [
     [
@@ -730,6 +815,18 @@ function showDetail(model) {
     ],
   ];
   fillFacts(lines);
+}
+
+function showDetail(model) {
+  loadViewer();
+  const kit = register.kits.get(model.group);
+  activePath = model.path;
+  activeId = model.id;
+  showFlag();
+  document.querySelector('#detail-naam').textContent = model.name;
+  document.querySelector('#detail-herkomst').textContent = kit?.name ?? model.group;
+
+  showFacts(model);
 
   const download = document.querySelector('#detail-download');
   download.href = modelUrl(model);
@@ -798,7 +895,8 @@ const choiceChip = (text, active, action, container, path) =>
 let showViewHint = null;
 const panelView = () => viewOf(detailViewer.querySelector('model-viewer'));
 
-function setAnimation(clip) {
+async function setAnimation(clip) {
+  await loadViewer();
   const viewer = detailViewer.querySelector('model-viewer');
   if (!viewer) return;
   if (clip === OFF) {
@@ -859,10 +957,8 @@ const selectionCount = document.querySelector('#selectiebalk-telling');
 const selectionCopy = document.querySelector('#selectie-kopieer');
 const detailSelect = document.querySelector('#detail-selecteer');
 
-const visibleCards = () => cards.filter((k) => !k.element.hidden);
-
 function pickRange(to, on) {
-  const list = visibleCards();
+  const list = cards;
   const from = list.indexOf(lastChoice);
   const target = list.indexOf(to);
   if (from === -1 || target === -1) return setSelection(to.paths, on);
@@ -885,7 +981,7 @@ function updateSelection() {
 copyPathsOnClick(selectionCopy, chosenPaths);
 
 document.querySelector('#selectie-alles').addEventListener('click', () => {
-  setSelection(visibleCards().flatMap((k) => k.paths), true);
+  setSelection(cards.flatMap((k) => k.paths), true);
 });
 
 document.querySelector('#selectie-wis').addEventListener('click', () => {
@@ -1023,6 +1119,7 @@ function filter() {
     section.element.hidden = section.cards.length === 0;
     section.countEl.textContent = number.format(section.cards.length);
   }
+  layoutCards();
 
   emptyMessage.hidden = cards.length > 0;
 }
@@ -1037,10 +1134,28 @@ async function loadThumbs() {
   } catch {}
 }
 
+async function loadJson(path) {
+  const response = await fetch(stamped(path));
+  if (!response.ok) throw new Error(`${path} not found (${response.status})`);
+  return response.json();
+}
+
+let factsReady = false;
+let factsLoading = null;
+function loadFacts() {
+  factsLoading ??= loadJson('catalog/build/catalog-facts.json').then((facts) => {
+    for (const [id, own] of Object.entries(facts)) Object.assign(register.models.get(id), own);
+    factsReady = true;
+  }).catch((error) => {
+    factsLoading = null;
+    throw error;
+  });
+  return factsLoading;
+}
+
 async function start() {
-  const response = await fetch(stamped('catalog/build/catalog.json'));
-  if (!response.ok) throw new Error(`catalog/build/catalog.json not found (${response.status})`);
-  const data = await response.json();
+  const thumbsLoading = loadThumbs();
+  const data = await loadJson('catalog/build/catalog-list.json');
   for (const model of data.models) hydrate(model, WORKFILES);
 
   const kits = new Map(data.kits.map((k) => [k.slug, k]));
@@ -1065,7 +1180,7 @@ async function start() {
     childrenOf.set(tag.parent, [...(childrenOf.get(tag.parent) ?? []), tag.id]);
   }
 
-  await loadThumbs();
+  await thumbsLoading;
 
   const bands = data.bands ?? [];
   const colors = collectColors(data.models, new Map(bands.map((b) => [b.hex, b.name])));
@@ -1114,7 +1229,7 @@ async function start() {
     flatMode.on = !flatMode.on;
     lightButton.setAttribute('aria-pressed', String(flatMode.on));
 
-    for (const box of document.querySelectorAll('.kaart-viewer')) {
+    for (const box of madeBoxes()) {
       if (box.dataset.thumb) {
         const image = box.querySelector('img');
         if (image) image.src = thumbSrc(box);
@@ -1133,8 +1248,9 @@ async function start() {
   wireButton.addEventListener('click', () => {
     wireMode.on = !wireMode.on;
     wireButton.setAttribute('aria-pressed', String(wireMode.on));
+    if (wireMode.on) loadViewer();
 
-    for (const box of document.querySelectorAll('.kaart-viewer')) {
+    for (const box of madeBoxes()) {
       delete box.dataset.momentopname;
       if (box.dataset.thumb) {
         if (wireMode.on) observer.observe(box);
@@ -1160,8 +1276,21 @@ async function start() {
     grouping = groupingChoice.value;
     refresh();
   });
-  sortingChoice.addEventListener('change', () => {
-    sorting = sortingChoice.value;
+  sortingChoice.addEventListener('change', async () => {
+    const wanted = sortingChoice.value;
+    if (wanted !== 'naam' && !factsReady) {
+      summary.textContent = 'Loading measurements…';
+      try {
+        await loadFacts();
+      } catch (error) {
+        sortingChoice.value = sorting;
+        refresh();
+        summary.textContent = `Could not load the measurements: ${error.message}`;
+        return;
+      }
+      if (sortingChoice.value !== wanted) return;
+    }
+    sorting = wanted;
     refresh();
   });
 
@@ -1171,7 +1300,7 @@ async function start() {
     if (n) document.body.style.setProperty('--per-rij', n);
     else document.body.style.removeProperty('--per-rij');
     document.body.toggleAttribute('data-per-rij', Boolean(n));
-    layoutKinds();
+    layoutCards();
   };
   setPerRow(readStore('catalogus-per-rij').n ?? '');
   perRowChoice.addEventListener('change', () => {

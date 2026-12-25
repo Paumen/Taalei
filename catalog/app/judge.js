@@ -1,17 +1,17 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=aaca38a01c';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=2a37c8c5e3';
 import { makeChipStrip, layoutChips, syncChips, showChipState, chipName, nextState } from './chiprij.js?v=bd813a7d96';
-import { colorSwatches, setBands } from './color-edits.js?v=d29205434e';
-import { renderCommentBox } from './comments.js?v=a2df0d65c5';
-import { isFlagged, setFlag } from './flags.js?v=d4ca06c18c';
-import { setPageParts, downloadExtract, staged, stagedCounts, clearStaged } from './extract.js?v=51b0da97df';
+import { colorSwatches, setBands } from './color-edits.js?v=c48c064e6a';
+import { renderCommentBox } from './comments.js?v=0f2a4f1457';
+import { isFlagged, setFlag } from './flags.js?v=ef65bd41a7';
+import { setPageParts, downloadExtract, staged, stagedCounts, clearStaged } from './extract.js?v=c5cdc5d2e1';
 import { stamped } from './stamps.js?v=04e3ee3113';
 import {
   number, longest, kindParent, kindChain, dimensions, meta,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, TAG_TYPES, lintLevels, lintChecks, lintText, lintPlain, lintView,
   withParents, collectColors, hydrate, WORKFILES, modelUrl, flatMode, setLighting, wireMode, setWire,
   trackLook, viewOf, copyWithFeedback, readStore, writeStore,
-} from './shared.js?v=001d79a0dc';
-import './bouwstempel.js?v=998f28ee65';
+} from './shared.js?v=a670aa0d82';
+import './bouwstempel.js?v=44af05e814';
 
 const el = (sel) => document.querySelector(sel);
 
@@ -371,7 +371,7 @@ function scaleDrawing(model) {
 }
 
 async function drawScale(model, canvas) {
-  const { drawFamily } = await import('./scale-draw.js?v=9b834e73ee');
+  const { drawFamily } = await import('./scale-draw.js?v=403460d865');
   const scaleTag = (model.tags ?? []).find((t) => t.startsWith('scale-'));
   const own = (scaleTag && limits[`${model.kind} ${scaleTag}`]) ?? limits[model.kind] ?? {};
   const long = longest(model);

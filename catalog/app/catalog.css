@@ -561,6 +561,24 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
   grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
   gap: 10px;
 }
+.rooster.windowed {
+  --paper: var(--papier);
+  --blank: color-mix(in srgb, var(--accent-zacht) 22%, var(--papier-diep));
+  position: relative;
+  background:
+    repeating-linear-gradient(to bottom, var(--paper) 0 var(--card-y), transparent var(--card-y) calc(var(--card-y) + var(--card-h)), var(--paper) calc(var(--card-y) + var(--card-h)) var(--cell-h)),
+    repeating-linear-gradient(to right, var(--paper) 0 var(--card-x), var(--blank) var(--card-x) calc(var(--card-x) + var(--card-w)), var(--paper) calc(var(--card-x) + var(--card-w)) var(--cell-w));
+}
+
+.rooster.windowed.soorten { --paper: var(--papier-diep); }
+
+.backing {
+  position: absolute;
+  left: 0;
+  right: 0;
+  background: var(--paper);
+}
+
 .kaart-houder { position: relative; display: flex; }
 .sectie.paneel {
   margin-top: 8px;
