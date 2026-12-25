@@ -3,14 +3,14 @@ import {
   number, unit, readableBytes, longest, kindChain, rootRank, setKindOrder, modelUrl, foldVariants,
   span, glyph, flatMode, setLighting, wireMode, setWire, watchViewers,
   makeSelection, choiceChip, copyPathsOnClick, copyWithFeedback,
-} from './shared.js?v=011c436410';
-import './bouwstempel.js?v=f4c7688538';
+} from './shared.js?v=001d79a0dc';
+import './bouwstempel.js?v=998f28ee65';
 
 const el = (sel) => document.querySelector(sel);
 
 const PAGE = {
   list: document.body.dataset.list ?? '../build/tbd.json',
-  swipe: document.body.dataset.swipe ?? 'tbd',
+  judge: document.body.dataset.judge ?? 'tbd',
   reject: 'reject' in document.body.dataset,
   npc: 'npc' in document.body.dataset,
 };
@@ -371,12 +371,12 @@ function draw() {
   const filtered = Boolean(state.search || state.pack || state.state || state.reason);
   el('#alles-wis').hidden = !filtered;
 
-  const packButton = el('#naar-swipe-pack');
+  const packButton = el('#judge-pack');
   const pack = state.pack ? register.packs.get(state.pack) : null;
   packButton.hidden = !pack;
   if (pack) {
-    packButton.href = `swipe.html?source=${PAGE.swipe}&kit=${encodeURIComponent(pack.slug)}`;
-    packButton.textContent = `Swipe ${pack.short}`;
+    packButton.href = `judge.html?source=${PAGE.judge}&kit=${encodeURIComponent(pack.slug)}`;
+    packButton.textContent = `Judge ${pack.short}`;
   }
 }
 

@@ -1,7 +1,7 @@
-import { pendingCount, clearEdits, allEdits, onChange as onTagEdit } from './tag-edits.js?v=8bf862a616';
-import { markCount, clearMarks, allMarks, onChange as onMark } from './color-edits.js?v=d74eb303da';
-import { commentCount, clearComments, allComments, allViews, onChange as onComment } from './comments.js?v=8b3b5cb970';
-import { meta, saveFile } from './shared.js?v=011c436410';
+import { pendingCount, clearEdits, allEdits, onChange as onTagEdit } from './tag-edits.js?v=aaca38a01c';
+import { markCount, clearMarks, allMarks, onChange as onMark } from './color-edits.js?v=d29205434e';
+import { commentCount, clearComments, allComments, allViews, onChange as onComment } from './comments.js?v=a2df0d65c5';
+import { meta, saveFile } from './shared.js?v=001d79a0dc';
 
 const NOTE = [
   'One extract per session, whatever was staged in the browser.',
@@ -9,20 +9,18 @@ const NOTE = [
   '"colours" holds colour marks per model, keyed by the hex the panel shows: "partial" is partly wrong, "wrong" is the wrong colour outright, "add" is a band the model does not carry and should.',
   '"comments" holds one free-text note per model.',
   '"views" holds, per commented model, the angle the panel was showing when the note was written: "view" and "fov" go straight to tools/renders/render.mjs --views and --fov, "zoom" is how far in the view was against the framing the panel chose, so above about 1.3 the note is about a detail, and "orbit" is what the panel reported.',
-  '"swipe" holds the swipe run: the label of every direction with the paths judged that way.',
+  '"judge" holds the verdicts from the Judge page: per model "ok", "fix" with its reasons, or "later", with the lint findings it had. "scope" names the list, kit or source judged.',
 ].join(' ');
 
 const timeStamp = () => new Date().toISOString().replace(/[:T]/g, '-').slice(0, 16);
 
 let ownSections = () => ({});
-let ownCounts = () => [];
 
-export function setPageParts({ sections = () => ({}), counts = () => [] } = {}) {
+export function setPageParts(sections) {
   ownSections = sections;
-  ownCounts = counts;
 }
 
-const staged = () => {
+export const staged = () => {
   const out = {};
   const tags = allEdits();
   const colours = allMarks();
@@ -50,15 +48,20 @@ function buildExtract() {
   };
 }
 
-const counts = () => [
+export const stagedCounts = () => [
   { n: pendingCount(), one: 'tag edit', many: 'tag edits' },
   { n: markCount(), one: 'colour mark', many: 'colour marks' },
   { n: commentCount(), one: 'comment', many: 'comments' },
-  ...ownCounts(),
 ];
 
 export function downloadExtract() {
   saveFile(`taalei-extract-${timeStamp()}.json`, JSON.stringify(buildExtract(), null, 1) + '\n', 'application/json');
+}
+
+export function clearStaged() {
+  clearEdits();
+  clearMarks();
+  clearComments();
 }
 
 export function mountExtractBar() {
@@ -69,7 +72,7 @@ export function mountExtractBar() {
   const clearButton = document.querySelector('#extract-balk-wis');
 
   function refresh() {
-    const parts = counts().filter((part) => part.n > 0);
+    const parts = stagedCounts().filter((part) => part.n > 0);
     bar.hidden = parts.length === 0;
     if (label) {
       label.textContent = parts
@@ -82,9 +85,7 @@ export function mountExtractBar() {
   clearButton?.addEventListener('click', () => {
     if (pendingCount() + markCount() + commentCount() === 0) return;
     if (!confirm('Clear the staged tag edits, colour marks and comments? Nothing in the catalog changes either way.')) return;
-    clearEdits();
-    clearMarks();
-    clearComments();
+    clearStaged();
   });
 
   for (const on of [onTagEdit, onMark, onComment]) on(refresh);

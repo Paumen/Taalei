@@ -52,8 +52,9 @@ first.
   between the two depends on the model and the angle — on a snowman seen from
   above it is nearly a third. Set `--fit` by eye from the first render.
 
-- `swipe` — the directions of a swipe run, each with its label and paths.
-  `choices` carries each model's lint findings at the time. 
+- `judge` — the verdicts of the Judge page: per model `verdict` (`ok`, `fix`, `later`; for models
+  outside the catalogue `add`, `style`, `duplicate`, `later`), the `reasons` picked with a fix, and its
+  lint findings at the time. The same verdicts can come as text pasted in chat.
 
 Notes are terse and often typo'd. `iso` is "in plaats van" — *instead of*.
 Map the hexes to band names from the lane table in `lint/materials.json`.

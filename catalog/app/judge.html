@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taaleiland — Judge models</title>
+<meta name="catalogus-gebouwd" content="2026-12-25T15:49:01Z">
+<meta name="catalogus-versie" content="66c8d646ea">
+<meta name="catalogus-hashes" content="catalog.json:eba1dc0466 thumbs.json:3f5b738498 scale-groups.json:9ba4e3a7d3 size-curves.json:881ca68bf7 tbd.json:7bec72d1ea reject.json:b9d811d0f7 npc.json:c985f3ab01 packs.json:cb27ba493e kinds.json:29fe87ea61 measures.json:ef4f4baa03 variables.json:5696295f6a">
+<meta name="description" content="Judge models one at a time in 3D: OK, Fix with a reason, or Later. Tabs for all models, lint findings and flagged models; hand the verdicts over with one copy.">
+<link rel="stylesheet" href="catalog.css?v=eadad9be59">
+<link rel="stylesheet" href="judge.css?v=d14c1dc003"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
+</head>
+<body class="judge-body">
+
+<header class="kop">
+  <nav class="paginabalk" aria-label="Pages">
+    <a href="../../index.html">Catalog</a>
+    <a href="scale-obj-gen.html">Scale</a>
+    <a href="overview.html">Info</a>
+    <span aria-current="page">Judge</span>
+    <a href="limits.html">Limits</a>
+    <a href="tbd.html">TBD</a>
+    <a href="characters.html">Characters</a>
+    <a href="../../scenes/view.html">Scenes</a>
+  </nav>
+</header>
+
+<div class="toolbar">
+  <div class="tabs" id="tabs" role="group" aria-label="Which models"></div>
+  <button class="btn" type="button" id="open-filter" aria-pressed="false">Filter</button>
+  <button class="btn" type="button" id="open-results" aria-pressed="false">Results</button>
+</div>
+
+<main class="deck" id="deck" hidden>
+  <div class="stage">
+    <div class="progress"><i id="progress-fill"></i></div>
+    <div class="viewer" id="viewer"></div>
+    <div class="title">
+      <h1 id="model-name"></h1>
+      <p id="model-origin"></p>
+    </div>
+    <div class="view-buttons">
+      <button class="btn" type="button" id="flat" aria-pressed="false" title="Unlit: only the colours, with the shading baked into them">Flat</button>
+      <button class="btn" type="button" id="wire" aria-pressed="false" title="Every triangle edge">Wire</button>
+      <button class="btn" type="button" id="edit" aria-pressed="false" title="Tags, kind and colour marks">Edit</button>
+    </div>
+    <button class="btn step step-back" type="button" id="back" aria-label="Previous model">‹</button>
+    <span class="count" id="count"></span>
+    <button class="btn step step-on" type="button" id="skip" aria-label="Next model, without a verdict">›</button>
+  </div>
+  <div class="facts" id="facts"></div>
+  <section class="panel" id="panel" hidden></section>
+  <div class="verdicts" id="verdicts" role="group" aria-label="Verdict"></div>
+</main>
+
+<section class="filter" id="filter" hidden>
+  <div class="filter-row">
+    <input type="search" id="search" placeholder="Search name, kit or kind" autocomplete="off" aria-label="Search name, kit or kind">
+    <button class="btn" type="button" id="random" aria-pressed="false">Random order</button>
+    <button class="btn" type="button" id="no-recolours" aria-pressed="false">No colour versions</button>
+    <button class="btn" type="button" id="clear-filter">Clear</button>
+  </div>
+  <p class="hint">Tap once to keep only that, twice to leave it out.</p>
+  <div id="filter-rows"></div>
+  <div class="filter-done"><button class="btn primary" type="button" id="close-filter"></button></div>
+</section>
+
+<section class="results" id="results" hidden>
+  <div class="results-actions">
+    <button class="btn primary" type="button" id="copy">Copy for Claude</button>
+    <button class="btn" type="button" id="download">Download JSON</button>
+    <button class="btn" type="button" id="clear">Clear all</button>
+  </div>
+  <p class="hint" id="results-note"></p>
+  <div id="results-lists"></div>
+  <span class="bouwstempel" id="bouwstempel"></span>
+</section>
+
+<p class="notice" id="notice">Loading…</p>
+
+<script type="importmap">{"imports": {"three": "./vendor/three.module.min.js"}}</script>
+<script src="vendor/model-viewer.min.js" type="module"></script>
+<script src="judge.js?v=0fbbe959a7" type="module"></script></body>
+</html>
