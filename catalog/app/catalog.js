@@ -77,7 +77,7 @@ let activeId = '';
 const colorState = new Map();
 let colorNames = new Map();
 const sizeState = new Map();
-const HIDDEN_AT_START = ['specials', 'container', 'food'];
+const HIDDEN_AT_START = ['specials', 'container', 'food', 'nature'];
 const kindState = new Map(HIDDEN_AT_START.map((id) => [id, 'not']));
 
 const tagState = new Map();
