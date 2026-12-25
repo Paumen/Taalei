@@ -439831,39 +439831,39 @@
   {
    "kit": "stilts",
    "name": "village-on-stilts",
-   "hash": "cc2cf22ed7",
+   "hash": "68ac5192b3",
    "kind": "specials-set-building",
    "size": "xl",
    "wdh": [
-    25.344,
-    23.254,
+    25.331,
+    23.252,
     9.938
    ],
-   "tris": 4865,
-   "tpu": 1,
+   "tris": 18543,
+   "tpu": 3,
    "mat": 1,
    "bands": 10,
    "calls": 1,
-   "bytes": 283708,
-   "vtx": 9321,
+   "bytes": 1094480,
+   "vtx": 36264,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.026,
-   "minTube": 0,
+   "minEdge": 0,
+   "minTube": 0.0258,
    "minWall": 0.026,
-   "thick": 0.0694,
-   "avgTri": 0.36615,
-   "anglePct": 80,
-   "pieces": 811,
-   "vpt": 1.92,
+   "thick": 0.073,
+   "avgTri": 0.13767,
+   "anglePct": 77,
+   "pieces": 1408,
+   "vpt": 1.96,
    "cells": [
     "1,0",
     "2,0",
     "0,0",
     "8,0",
     "5,2",
-    "3,2",
     "6,1",
+    "3,2",
     "14,3",
     "12,3",
     "14,2"
@@ -439893,34 +439893,11 @@
     "wood-light",
     "wood-mid"
    ],
-   "backface": [
-    {
-     "side": "above",
-     "share": 0.0042,
-     "view": "180/50",
-     "causes": {
-      "open": 1
-     }
-    },
-    {
-     "side": "below",
-     "share": 0.0235,
-     "view": "0/-89.9",
-     "causes": {
-      "open": 1
-     }
-    }
-   ],
    "lint": [
     {
-     "level": "warning",
-     "check": "backface",
-     "text": "0.4% of view 180/50 over 0.2%: open 100.0%"
-    },
-    {
-     "level": "warning",
-     "check": "backface",
-     "text": "2.4% of view 0/-89.9 over 0.5%: open 100.0%"
+     "level": "error",
+     "check": "tpu",
+     "text": "tris 18543 over max 5000 (per model)"
     }
    ]
   },
