@@ -1,7 +1,7 @@
-import { drawFamily, loadModel } from './scale-draw.js?v=eac999c1b6';
+import { drawFamily, loadModel } from './scale-draw.js?v=8587403f29';
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { WORKFILES, kindChain, readStore, writeStore, saveFile, unit } from './shared.js?v=011c436410';
-import './bouwstempel.js?v=f4c7688538';
+import { WORKFILES, kindChain, readStore, writeStore, saveFile, unit } from './shared.js?v=edd6e6cbc6';
+import './bouwstempel.js?v=5f56008154';
 
 const STORE_KEY = 'taaleiland-kind-limits-v1';
 const MIN_MODELS = 3;
