@@ -4168,8 +4168,8 @@
     "none": 10
    },
    "kitCheck": {
-    "factor": 1.05,
-    "kinds": 84
+    "factor": 1.04,
+    "kinds": 85
    }
   },
   {
@@ -29393,7 +29393,7 @@
    "name": "Decor",
    "type": "kind",
    "description": "",
-   "count": 336
+   "count": 335
   },
   {
    "id": "decor-pictureframe",
@@ -29547,8 +29547,8 @@
    "id": "decor-fire",
    "name": "Fire",
    "type": "kind",
-   "description": "Open flame shown for its looks: candles and their holders, braziers and fire pits. Not: campfires and torches (→ portable), barbecues (→ device-householdappliance-stove).",
-   "count": 40
+   "description": "Open flame shown for its looks: candles and their holders, braziers, fire pits and oil lamps. Not: campfires and torches (→ portable), barbecues (→ device-householdappliance-stove).",
+   "count": 41
   },
   {
    "id": "decor-fire-candle",
@@ -32430,7 +32430,7 @@
    "name": "Writing",
    "type": "kind",
    "description": "Made to carry, make or show writing or drawing: things to read, things to write with, and things to write on or pin to. Not: painting gear, cutting tools.",
-   "count": 148
+   "count": 149
   },
   {
    "id": "writing-written",
@@ -32493,7 +32493,7 @@
    "name": "Supplies",
    "type": "kind",
    "description": "Things to write or draw with, and office supplies to keep, hold or fix paper. Not: things to read (→ writing-written).",
-   "count": 53
+   "count": 54
   },
   {
    "id": "writing-supplies-tools",
@@ -32506,8 +32506,8 @@
    "id": "writing-supplies-office",
    "name": "Office",
    "type": "kind",
-   "description": "Office and school supplies to keep, hold or fix paper: binders, folders, clipboards, paper pads, sticky notes, clips, pins, staplers, paper tidy.",
-   "count": 16
+   "description": "Office and school supplies to keep, hold or fix paper: binders, folders, clipboards, paper pads, sticky notes, clips, pins, staplers, paper tidy, desk name plate.",
+   "count": 17
   },
   {
    "id": "portable",
@@ -36524,6 +36524,12 @@
    "high.max": 8,
    "longest.min": 0.6,
    "longest.max": 0.9,
+   "tpu.max": 5000
+  },
+  "decor-fire": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 1.45,
    "tpu.max": 5000
   },
   "decor-fire-brazier": {
@@ -101357,7 +101363,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.7
+   "thickRel": 2.57
   },
   {
    "kit": "household",
@@ -270898,7 +270904,7 @@
     "paper-sheet",
     "wood-mid"
    ],
-   "thickRel": 1.05
+   "thickRel": 1
   },
   {
    "kit": "lpa-construction",
@@ -290586,7 +290592,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.82
   },
   {
    "kit": "m3-base",
@@ -293241,7 +293247,7 @@
     "metal-steel",
     "wood-mid"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.7
   },
   {
    "kit": "m3-base",
@@ -308556,7 +308562,7 @@
    "kit": "m3-base",
    "name": "name-plaque",
    "hash": "210e8cf331",
-   "kind": "decor",
+   "kind": "writing-supplies-office",
    "size": "s",
    "wdh": [
     0.349,
@@ -308593,7 +308599,14 @@
     "metal-gold",
     "wood-mid"
    ],
-   "thickRel": 2.32
+   "thickRel": 2.91,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "longest 0.349 over max 0.3 (writing-supplies-office)"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -309222,7 +309235,7 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.63
   },
   {
    "kit": "m3-base",
@@ -311231,7 +311244,7 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.84
   },
   {
    "kit": "m3-base",
@@ -311273,7 +311286,7 @@
     "paper-cardboard",
     "paper-sheet"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.55
   },
   {
    "kit": "m3-base",
@@ -311313,7 +311326,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.78
   },
   {
    "kit": "m3-base",
@@ -313185,7 +313198,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.93
+   "thickRel": 1.84
   },
   {
    "kit": "m3-base",
@@ -314036,7 +314049,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.59
   },
   {
    "kit": "m3-base",
@@ -319401,7 +319414,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.52
+   "thickRel": 2.4
   },
   {
    "kit": "m3-base",
@@ -319890,7 +319903,7 @@
     "m3",
     "paper-sheet"
    ],
-   "thickRel": 1.81
+   "thickRel": 1.72
   },
   {
    "kit": "m3-base",
@@ -319930,7 +319943,7 @@
     "mounted",
     "paper-sheet"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.55
   },
   {
    "kit": "m3-base",
@@ -332201,7 +332214,7 @@
    "kit": "mint",
    "name": "golden-genie-lamp",
    "hash": "5cb3fdb227",
-   "kind": "decor",
+   "kind": "decor-fire",
    "size": "s",
    "wdh": [
     0.148,
@@ -332233,7 +332246,7 @@
    "tags": [
     "metal-gold"
    ],
-   "thickRel": 1.08
+   "thickRel": 0.9
   },
   {
    "kit": "mint",
@@ -452238,7 +452251,7 @@
    ],
    "variant": "styloo-school/binder-red",
    "recolourOf": "styloo-school/binder-red",
-   "thickRel": 1.21
+   "thickRel": 1.16
   },
   {
    "kit": "styloo-school",
@@ -452286,7 +452299,7 @@
     "sty"
    ],
    "variant": "styloo-school/binder-red",
-   "thickRel": 1.21
+   "thickRel": 1.16
   },
   {
    "kit": "styloo-school",
@@ -456511,7 +456524,7 @@
     "paper-sheet",
     "sty"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.91
   },
   {
    "kit": "styloo-school",
@@ -465048,7 +465061,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 0.37
+   "thickRel": 0.38
   },
   {
    "kit": "taalei-kit",
