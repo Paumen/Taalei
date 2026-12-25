@@ -1105,7 +1105,7 @@
    },
    "kitCheck": {
     "factor": 0.94,
-    "kinds": 66
+    "kinds": 65
    }
   },
   {
@@ -1878,8 +1878,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.1,
-    "kinds": 40
+    "factor": 1.08,
+    "kinds": 41
    }
   },
   {
@@ -2266,8 +2266,8 @@
     "none": 1
    },
    "kitCheck": {
-    "factor": 1,
-    "kinds": 29
+    "factor": 1.02,
+    "kinds": 30
    }
   },
   {
@@ -2670,8 +2670,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.12,
-    "kinds": 64
+    "factor": 1.13,
+    "kinds": 65
    }
   },
   {
@@ -3213,8 +3213,8 @@
     "none": 2
    },
    "kitCheck": {
-    "factor": 0.99,
-    "kinds": 19
+    "factor": 1.04,
+    "kinds": 20
    }
   },
   {
@@ -3817,7 +3817,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 256
+    "kinds": 260
    }
   },
   {
@@ -4169,7 +4169,7 @@
    },
    "kitCheck": {
     "factor": 1.04,
-    "kinds": 85
+    "kinds": 88
    }
   },
   {
@@ -6691,8 +6691,8 @@
     "none": 7
    },
    "kitCheck": {
-    "factor": 1.04,
-    "kinds": 68
+    "factor": 1.05,
+    "kinds": 71
    }
   },
   {
@@ -28958,7 +28958,7 @@
    "name": "Actor",
    "type": "kind",
    "description": "Characters and what they wear or carry.",
-   "count": 339,
+   "count": 341,
    "color": "#8a6fb0"
   },
   {
@@ -28994,7 +28994,7 @@
    "name": "Worn",
    "type": "kind",
    "description": "Something a character can wear as clothes, put on its head or feet, or carry along, like an umbrella or a cane.",
-   "count": 208
+   "count": 210
   },
   {
    "id": "actor-worn-armor",
@@ -29015,7 +29015,7 @@
    "name": "Apparel",
    "type": "kind",
    "description": "cape, cloak, robe, belt",
-   "count": 146
+   "count": 148
   },
   {
    "id": "actor-worn-apparel-quiver",
@@ -29063,8 +29063,8 @@
    "id": "actor-worn-apparel-jewellery",
    "name": "Jewellery",
    "type": "kind",
-   "description": "necklace, amulet, bracelet, earring, pendant, brooch",
-   "count": 18
+   "description": "necklace, amulet, bracelet, earring, pendant, brooch, ornament",
+   "count": 20
   },
   {
    "id": "actor-worn-apparel-jewellery-ring",
@@ -29393,7 +29393,7 @@
    "name": "Decor",
    "type": "kind",
    "description": "",
-   "count": 335
+   "count": 315
   },
   {
    "id": "decor-pictureframe",
@@ -29429,13 +29429,6 @@
    "type": "kind",
    "description": "Small house for birds, hung or on a post.",
    "count": 3
-  },
-  {
-   "id": "decor-planet",
-   "name": "Planet",
-   "type": "kind",
-   "description": "A planet or moon on its own, a sphere without stand or axis.",
-   "count": 10
   },
   {
    "id": "decor-lattice",
@@ -29498,14 +29491,14 @@
    "name": "Monument",
    "type": "kind",
    "description": "Standing piece set up to honour, remember or worship: statue, grave, fountain, plinth, totem and altar.",
-   "count": 119
+   "count": 115
   },
   {
    "id": "decor-monument-statue",
    "name": "Sculpture",
    "type": "kind",
-   "description": "Statue or sculpted figure, including snowmen and sandcastles.",
-   "count": 41
+   "description": "Statue or sculpted figure, including snowmen.",
+   "count": 37
   },
   {
    "id": "decor-monument-grave",
@@ -31260,7 +31253,7 @@
    "name": "Sports and play equipment",
    "type": "kind",
    "description": "Made only for sport or play. Not: spectator seating, camping, care, books.",
-   "count": 209
+   "count": 214
   },
   {
    "id": "sports-sport",
@@ -31280,7 +31273,7 @@
    "id": "sports-sport-gear",
    "name": "Sport gear",
    "type": "kind",
-   "description": "Sport gear with no leaf that fits: bowling pins, goal, skateboards. Not: water sport gear (→ sports-sport-watersport).",
+   "description": "Sport gear with no leaf that fits: goal, skateboards. Not: water sport gear (→ sports-sport-watersport).",
    "count": 47
   },
   {
@@ -31296,6 +31289,13 @@
    "type": "kind",
    "description": "Sport gear held, swung, thrown or slid by hand: bats, clubs, paddles, darts, frisbee, curling stone. Not: balls.",
    "count": 10
+  },
+  {
+   "id": "sports-sport-gear-bowling",
+   "name": "Bowling",
+   "type": "kind",
+   "description": "Bowling alley gear: pins, ball racks, shoe cubbies, pinsetters. Not: bowling balls (→ sports-sport-ball).",
+   "count": 7
   },
   {
    "id": "sports-sport-target",
@@ -31330,22 +31330,22 @@
    "name": "Play equipment",
    "type": "kind",
    "description": "",
-   "count": 97
+   "count": 102
   },
   {
    "id": "sports-play-playground",
    "name": "Playground equipment",
    "type": "kind",
-   "description": "Fixed play equipment: slides, swings, seesaws, climbing frames, roundabouts, spring riders, sandboxes, stepping stumps.",
-   "count": 29,
+   "description": "Fixed play equipment: slides, swings, seesaws, climbing frames, roundabouts, spring riders, sandboxes, stepping stumps. Also sandcastles.",
+   "count": 33,
    "color": "#e0a93b"
   },
   {
    "id": "sports-play-toy",
    "name": "Toy",
    "type": "kind",
-   "description": "Toys: blocks, puzzles, model vehicles, toy guns, sled, with soft toys in their own leaf.",
-   "count": 54
+   "description": "Toys. The parent holds what fits no child: rubber duck, pacifier, rocking horse, piñata.",
+   "count": 55
   },
   {
    "id": "sports-play-toy-plushie",
@@ -31353,6 +31353,27 @@
    "type": "kind",
    "description": "Soft stuffed toy: animals and dolls.",
    "count": 9
+  },
+  {
+   "id": "sports-play-toy-miniature",
+   "name": "Miniature",
+   "type": "kind",
+   "description": "Small toy version of a vehicle, person or animal: toy car, train, plane, boat, rocket, pull-along animal. Not: soft toys (→ sports-play-toy-plushie).",
+   "count": 13
+  },
+  {
+   "id": "sports-play-toy-outdoor",
+   "name": "Outdoor",
+   "type": "kind",
+   "description": "Toy to play with outside or to ride: tricycle, scooter, cart, sand shovel, toy gun, drone. Not: fixed play equipment (→ sports-play-playground).",
+   "count": 13
+  },
+  {
+   "id": "sports-play-toy-puzzle",
+   "name": "Puzzle and educational",
+   "type": "kind",
+   "description": "Toy to solve, build or learn with: jigsaw, puzzle cube, blocks, abacus, science model, spirit board.",
+   "count": 11
   },
   {
    "id": "sports-play-gamblingequipment",
@@ -31940,7 +31961,7 @@
    "name": "Handheld tool",
    "type": "kind",
    "description": "Something a character can hold and use, and walk around with. It has a clear grip: one for a one-handed item, two for a two-handed one. It typically sticks out, and looks natural and clear when a Taalei character holds it. Explosives and ammunition need no grip.",
-   "count": 725
+   "count": 727
   },
   {
    "id": "handheldtool-craft",
@@ -32178,7 +32199,7 @@
    "name": "Weapon",
    "type": "kind",
    "description": "Weapons: magic, melee and ranged, with explosives and ammunition. Not: siege engines and cannons (→ device-mechanical-siege).",
-   "count": 428
+   "count": 430
   },
   {
    "id": "handheldtool-weapon-explosives",
@@ -32247,8 +32268,8 @@
    "id": "handheldtool-weapon-magic",
    "name": "Magic",
    "type": "kind",
-   "description": "wand, orb, focus (magic)",
-   "count": 16
+   "description": "wand, orb, crystal ball, focus (magic)",
+   "count": 18
   },
   {
    "id": "handheldtool-weapon-magic-staff",
@@ -32613,7 +32634,7 @@
    "name": "Special",
    "type": "kind",
    "description": "Not a kind of thing: sets, shared pieces and symbols. Hidden by default in the catalogue.",
-   "count": 192
+   "count": 202
   },
   {
    "id": "specials-set",
@@ -32732,22 +32753,22 @@
    "id": "specials-symbol",
    "name": "Symbol",
    "type": "kind",
-   "description": "Free-standing sign for a thing rather than the thing: icon, heart, star, lightning bolt.",
-   "count": 66
+   "description": "Free-standing sign for a thing rather than the thing: icon, heart, star, lightning bolt, planet.",
+   "count": 76
   },
   {
    "id": "container",
    "name": "Container",
    "type": "kind",
    "description": "Holds something else: goods in bulk, a substance, or food and drink while cooking or eating. Hidden by default in the catalogue.",
-   "count": 1260
+   "count": 1261
   },
   {
    "id": "container-storage",
    "name": "Storage",
    "type": "kind",
    "description": "Container for keeping, moving or throwing away goods in bulk.",
-   "count": 438,
+   "count": 439,
    "color": "#dd9f79"
   },
   {
@@ -32783,7 +32804,7 @@
    "name": "Box",
    "type": "kind",
    "description": "Rigid box or crate, closed or caged.",
-   "count": 239
+   "count": 240
   },
   {
    "id": "container-storage-box-chest",
@@ -32838,8 +32859,8 @@
    "id": "container-storage-box-safe",
    "name": "Safe",
    "type": "kind",
-   "description": "Metal box with a locked door for valuables.",
-   "count": 3
+   "description": "Closed box to keep money or valuables in: safe, piggy bank.",
+   "count": 4
   },
   {
    "id": "container-storage-box-locker",
@@ -35276,7 +35297,6 @@
   "decor-monument-totem",
   "decor-mount",
   "decor-pictureframe",
-  "decor-planet",
   "decor-seasonal",
   "decor-seasonal-candycane",
   "decor-seasonal-gift",
@@ -36604,12 +36624,6 @@
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 0.6,
-   "tpu.max": 5000
-  },
-  "decor-planet": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 0.9,
    "tpu.max": 5000
   },
   "decor-seasonal": {
@@ -39176,7 +39190,25 @@
    "longest.max": 3.5,
    "tpu.max": 10000
   },
+  "sports-play-toy-miniature": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 3.5,
+   "tpu.max": 10000
+  },
+  "sports-play-toy-outdoor": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 3.5,
+   "tpu.max": 10000
+  },
   "sports-play-toy-plushie": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 3.5,
+   "tpu.max": 10000
+  },
+  "sports-play-toy-puzzle": {
    "high.max": 8,
    "longest.min": 0.05,
    "longest.max": 3.5,
@@ -39201,6 +39233,12 @@
    "tpu.max": 10000
   },
   "sports-sport-gear": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 2,
+   "tpu.max": 10000
+  },
+  "sports-sport-gear-bowling": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 2,
@@ -100885,7 +100923,7 @@
    "kit": "household",
    "name": "piggy-bank",
    "hash": "948af818e1",
-   "kind": "decor",
+   "kind": "container-storage-box-safe",
    "size": "s",
    "wdh": [
     0.173,
@@ -100918,7 +100956,13 @@
     "ceramic-mid",
     "ct"
    ],
-   "thickRel": 1.99
+   "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "longest 0.243 under min 0.3 (container-storage-box-safe)"
+    }
+   ]
   },
   {
    "kit": "household",
@@ -101231,7 +101275,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.51
+   "thickRel": 1.52
   },
   {
    "kit": "household",
@@ -109352,7 +109396,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.21
   },
   {
    "kit": "isa-bathroom",
@@ -120648,7 +120692,7 @@
    "collection": "isa-tt",
    "name": "cart",
    "hash": "af88976a66",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "m",
    "wdh": [
     0.404,
@@ -120688,7 +120732,7 @@
     "modern",
     "rubber"
    ],
-   "thickRel": 0.76
+   "thickRel": 1
   },
   {
    "kit": "isa-playground",
@@ -121032,7 +121076,7 @@
     "spin"
    ],
    "variant": "isa-playground/merry-go-round-anim",
-   "thickRel": 1.07
+   "thickRel": 1
   },
   {
    "kit": "isa-playground",
@@ -121080,7 +121124,7 @@
     "tba"
    ],
    "variant": "isa-playground/merry-go-round-anim",
-   "thickRel": 1.1
+   "thickRel": 1.03
   },
   {
    "kit": "isa-playground",
@@ -121125,7 +121169,7 @@
     "plastic"
    ],
    "variant": "isa-playground/monkey-bars-a",
-   "thickRel": 0.94
+   "thickRel": 0.88
   },
   {
    "kit": "isa-playground",
@@ -121170,7 +121214,7 @@
     "plastic"
    ],
    "variant": "isa-playground/monkey-bars-a",
-   "thickRel": 0.92
+   "thickRel": 0.85
   },
   {
    "kit": "isa-playground",
@@ -121258,7 +121302,7 @@
     "plastic"
    ],
    "variant": "isa-playground/sandbox-round-decorated",
-   "thickRel": 0.79
+   "thickRel": 0.74
   },
   {
    "kit": "isa-playground",
@@ -121303,7 +121347,7 @@
     "plastic"
    ],
    "variant": "isa-playground/sandbox-round",
-   "thickRel": 0.72
+   "thickRel": 0.68
   },
   {
    "kit": "isa-playground",
@@ -121354,7 +121398,7 @@
     "plastic"
    ],
    "variant": "isa-playground/sandbox-round-decorated",
-   "thickRel": 0.83
+   "thickRel": 0.77
   },
   {
    "kit": "isa-playground",
@@ -121403,14 +121447,14 @@
     "plastic"
    ],
    "variant": "isa-playground/sandbox-round",
-   "thickRel": 0.8
+   "thickRel": 0.74
   },
   {
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "sandcastle-a",
    "hash": "f22122b7c6",
-   "kind": "decor-monument-statue",
+   "kind": "sports-play-playground",
    "size": "xs",
    "wdh": [
     0.144,
@@ -121444,14 +121488,21 @@
     "isa"
    ],
    "variant": "isa-playground/sandcastle-b",
-   "thickRel": 1.5
+   "thickRel": 3.16,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 0.144 under min 0.3 (sports-play-playground)"
+    }
+   ]
   },
   {
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "sandcastle-b",
    "hash": "ad0a28f31c",
-   "kind": "decor-monument-statue",
+   "kind": "sports-play-playground",
    "size": "xs",
    "wdh": [
     0.145,
@@ -121485,14 +121536,21 @@
     "isa"
    ],
    "variant": "isa-playground/sandcastle-b",
-   "thickRel": 1.51
+   "thickRel": 3.17,
+   "lint": [
+    {
+     "level": "error",
+     "check": "size",
+     "text": "longest 0.16 under min 0.3 (sports-play-playground)"
+    }
+   ]
   },
   {
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "sandcastle-c",
    "hash": "1dd0b044a1",
-   "kind": "decor-monument-statue",
+   "kind": "sports-play-playground",
    "size": "m",
    "wdh": [
     0.406,
@@ -121526,7 +121584,7 @@
     "isa"
    ],
    "variant": "isa-playground/sandcastle-b",
-   "thickRel": 1.75
+   "thickRel": 3.67
   },
   {
    "kit": "isa-playground",
@@ -121575,7 +121633,7 @@
     "tba"
    ],
    "variant": "isa-playground/seesaw-large",
-   "thickRel": 2.79
+   "thickRel": 2.6
   },
   {
    "kit": "isa-playground",
@@ -121624,14 +121682,14 @@
     "tba"
    ],
    "variant": "isa-playground/seesaw-large",
-   "thickRel": 2.15
+   "thickRel": 2.01
   },
   {
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "shovel-plastic",
    "hash": "bdd9b2e370",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "s",
    "wdh": [
     0.102,
@@ -121666,14 +121724,14 @@
     "plastic"
    ],
    "variant": "isa-playground/shovel",
-   "thickRel": 1.01
+   "thickRel": 1.34
   },
   {
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "shovel",
    "hash": "5a9b87cdf9",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "s",
    "wdh": [
     0.102,
@@ -121707,7 +121765,7 @@
     "wood-light"
    ],
    "variant": "isa-playground/shovel",
-   "thickRel": 1.03
+   "thickRel": 1.37
   },
   {
    "kit": "isa-playground",
@@ -121756,7 +121814,7 @@
     "wood-mid"
    ],
    "variant": "isa-playground/slide-a",
-   "thickRel": 1.13
+   "thickRel": 1.06
   },
   {
    "kit": "isa-playground",
@@ -121804,7 +121862,7 @@
     "wood-mid"
    ],
    "variant": "isa-playground/slide-a",
-   "thickRel": 1.4
+   "thickRel": 1.3
   },
   {
    "kit": "isa-playground",
@@ -121856,7 +121914,7 @@
     "tba"
    ],
    "variant": "isa-playground/spring-horse-a",
-   "thickRel": 1
+   "thickRel": 0.93
   },
   {
    "kit": "isa-playground",
@@ -121909,7 +121967,7 @@
    ],
    "variant": "isa-playground/spring-horse-a",
    "recolourOf": "isa-playground/spring-horse-a",
-   "thickRel": 1
+   "thickRel": 0.93
   },
   {
    "kit": "isa-playground",
@@ -122294,7 +122352,7 @@
     "tba"
    ],
    "variant": "isa-playground/swing-b-large",
-   "thickRel": 0.95
+   "thickRel": 0.88
   },
   {
    "kit": "isa-playground",
@@ -122343,7 +122401,7 @@
     "tba"
    ],
    "variant": "isa-playground/swing-b-large",
-   "thickRel": 0.74
+   "thickRel": 0.69
   },
   {
    "kit": "isa-playground",
@@ -122394,7 +122452,7 @@
     "textile-rope"
    ],
    "variant": "isa-playground/swing-b-large",
-   "thickRel": 0.96
+   "thickRel": 0.9
   },
   {
    "kit": "isa-playground",
@@ -122445,7 +122503,7 @@
     "textile-rope"
    ],
    "variant": "isa-playground/swing-b-large",
-   "thickRel": 0.74
+   "thickRel": 0.69
   },
   {
    "kit": "isa-playground",
@@ -122488,7 +122546,7 @@
    ],
    "variant": "isa-playground/tire-azure",
    "recolourOf": "isa-playground/tire-azure",
-   "thickRel": 3.42
+   "thickRel": 3.19
   },
   {
    "kit": "isa-playground",
@@ -122530,7 +122588,7 @@
     "plastic"
    ],
    "variant": "isa-playground/tire-azure",
-   "thickRel": 3.42
+   "thickRel": 3.19
   },
   {
    "kit": "isa-playground",
@@ -124532,7 +124590,7 @@
     "textile-cloth-dark"
    ],
    "variant": "kay-adventurers/knight-cape",
-   "thickRel": 0.66,
+   "thickRel": 0.67,
    "mark": [
     "grounded",
     "centered"
@@ -125514,7 +125572,7 @@
     "textile-cloth-dark"
    ],
    "variant": "kay-adventurers/knight-cape",
-   "thickRel": 0.67,
+   "thickRel": 0.68,
    "mark": [
     "grounded",
     "centered"
@@ -126592,7 +126650,7 @@
    "collection": "kay-play",
    "name": "decorative-block-amber",
    "hash": "0271ebc025",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-puzzle",
    "size": "m",
    "wdh": [
     0.6,
@@ -126629,14 +126687,14 @@
     "plastic"
    ],
    "variant": "kay-blocks/decorative-block-azure",
-   "thickRel": 1.74
+   "thickRel": 1.79
   },
   {
    "kit": "kay-blocks",
    "collection": "kay-play",
    "name": "decorative-block-azure",
    "hash": "9aaea69f3a",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-puzzle",
    "size": "m",
    "wdh": [
     0.6,
@@ -126673,7 +126731,7 @@
     "plastic"
    ],
    "variant": "kay-blocks/decorative-block-azure",
-   "thickRel": 1.74
+   "thickRel": 1.79
   },
   {
    "kit": "kay-builder",
@@ -164614,7 +164672,7 @@
    "kit": "kay-holiday",
    "name": "train-track",
    "hash": "ad8d9786c4",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "xl",
    "wdh": [
     2.546,
@@ -164669,7 +164727,14 @@
     "tba",
     "wood-dark"
    ],
-   "thickRel": 0.3
+   "thickRel": 0.3,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.3 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "kay-holiday",
@@ -165118,7 +165183,7 @@
    "collection": "kay-play",
    "name": "blaster-amber",
    "hash": "d6ed0779cf",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "s",
    "wdh": [
     0.114,
@@ -165157,14 +165222,14 @@
     "plastic"
    ],
    "variant": "kay-minigame/blaster-azure",
-   "thickRel": 1.09
+   "thickRel": 1.44
   },
   {
    "kit": "kay-minigame",
    "collection": "kay-play",
    "name": "blaster-azure",
    "hash": "9bcf0a2e9f",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "s",
    "wdh": [
     0.114,
@@ -165203,7 +165268,7 @@
     "plastic"
    ],
    "variant": "kay-minigame/blaster-azure",
-   "thickRel": 1.09
+   "thickRel": 1.44
   },
   {
    "kit": "kay-minigame",
@@ -165755,7 +165820,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/lightning",
-   "thickRel": 1.03
+   "thickRel": 0.99
   },
   {
    "kit": "kay-minigame",
@@ -166053,7 +166118,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/star",
-   "thickRel": 0.76
+   "thickRel": 0.73
   },
   {
    "kit": "kay-minigame",
@@ -168422,7 +168487,7 @@
    "kit": "kay-mixed",
    "name": "ouija-board",
    "hash": "0300f738b2",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-puzzle",
    "size": "s",
    "wdh": [
     0.289,
@@ -168460,7 +168525,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.74
+   "thickRel": 0.76
   },
   {
    "kit": "kay-mixed",
@@ -168647,7 +168712,7 @@
    "kit": "kay-mixed",
    "name": "puzzle-cube-center",
    "hash": "53feec762b",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-puzzle",
    "size": "xs",
    "wdh": [
     0.127,
@@ -168696,13 +168761,13 @@
     "tba"
    ],
    "variant": "kay-mixed/puzzle-cube-incomplete",
-   "thickRel": 1.89
+   "thickRel": 1.95
   },
   {
    "kit": "kay-mixed",
    "name": "puzzle-cube-incomplete",
    "hash": "3020a23fc6",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-puzzle",
    "size": "xs",
    "wdh": [
     0.127,
@@ -168751,7 +168816,7 @@
     "tba"
    ],
    "variant": "kay-mixed/puzzle-cube-incomplete",
-   "thickRel": 1.89
+   "thickRel": 1.95
   },
   {
    "kit": "kay-mixed",
@@ -169864,7 +169929,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.43
+   "thickRel": 1.37
   },
   {
    "kit": "kay-platformer",
@@ -170275,7 +170340,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.48
+   "thickRel": 1.42
   },
   {
    "kit": "kay-platformer",
@@ -170557,7 +170622,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/lightning",
-   "thickRel": 1.17
+   "thickRel": 1.12
   },
   {
    "kit": "kay-platformer",
@@ -171878,7 +171943,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/star",
-   "thickRel": 0.74
+   "thickRel": 0.71
   },
   {
    "kit": "kay-platformer",
@@ -188202,7 +188267,7 @@
     "metal-gold",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.26
+   "thickRel": 1.31
   },
   {
    "kit": "ken-arena",
@@ -196853,7 +196918,7 @@
     "plastic"
    ],
    "variant": "ken-factory/arrow-rounded",
-   "thickRel": 1.1
+   "thickRel": 1.06
   },
   {
    "kit": "ken-factory",
@@ -196894,7 +196959,7 @@
     "plastic"
    ],
    "variant": "ken-factory/arrow-rounded",
-   "thickRel": 1.02
+   "thickRel": 0.98
   },
   {
    "kit": "ken-factory",
@@ -218148,7 +218213,7 @@
     "textile-cloth-dark",
     "wood-mid"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.2
   },
   {
    "kit": "ken-holiday",
@@ -218621,7 +218686,7 @@
    "kit": "ken-holiday",
    "name": "train-track",
    "hash": "c4cf80c735",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "xl",
    "wdh": [
     2.52,
@@ -218675,6 +218740,11 @@
      "level": "warning",
      "check": "tpu",
      "text": "tris 6056 over max 5000 (per model)"
+    },
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.26 wants min 0.5"
     }
    ]
   },
@@ -225969,7 +226039,7 @@
     "ken",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.28
   },
   {
    "kit": "ken-nature",
@@ -226008,7 +226078,7 @@
     "ken",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.45
+   "thickRel": 1.51
   },
   {
    "kit": "ken-nature",
@@ -226047,7 +226117,7 @@
     "ken",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.95
   },
   {
    "kit": "ken-nature",
@@ -231747,7 +231817,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.92
   },
   {
    "kit": "ken-platformer",
@@ -232424,7 +232494,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.83
   },
   {
    "kit": "ken-platformer",
@@ -233098,7 +233168,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.25
+   "thickRel": 1.2
   },
   {
    "kit": "ken-proto",
@@ -233142,7 +233212,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.82
+   "thickRel": 1.75
   },
   {
    "kit": "ken-proto",
@@ -233186,7 +233256,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.23
+   "thickRel": 1.17
   },
   {
    "kit": "ken-proto",
@@ -233230,7 +233300,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.23
+   "thickRel": 1.18
   },
   {
    "kit": "ken-proto",
@@ -233274,7 +233344,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.22
+   "thickRel": 1.17
   },
   {
    "kit": "ken-proto",
@@ -233318,7 +233388,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.23
+   "thickRel": 1.17
   },
   {
    "kit": "ken-proto",
@@ -233362,7 +233432,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.27
+   "thickRel": 1.22
   },
   {
    "kit": "ken-proto",
@@ -233406,7 +233476,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.15
+   "thickRel": 1.1
   },
   {
    "kit": "ken-proto",
@@ -233450,7 +233520,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.31
+   "thickRel": 1.25
   },
   {
    "kit": "ken-proto",
@@ -233494,7 +233564,7 @@
     "plastic"
    ],
    "variant": "ken-proto/number-0",
-   "thickRel": 1.26
+   "thickRel": 1.2
   },
   {
    "kit": "ken-proto",
@@ -234160,7 +234230,7 @@
    "collection": "ken-mini",
    "name": "vehicle-convertible",
    "hash": "5199c8b44c",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "s",
    "wdh": [
     0.16,
@@ -234212,7 +234282,7 @@
    "collection": "ken-mini",
    "name": "vehicle",
    "hash": "b294fcb802",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "s",
    "wdh": [
     0.16,
@@ -234257,7 +234327,7 @@
     "plastic"
    ],
    "variant": "ken-proto/vehicle",
-   "thickRel": 1.6
+   "thickRel": 1.61
   },
   {
    "kit": "ken-proto",
@@ -241474,7 +241544,7 @@
    "collection": "ken-mini",
    "name": "scooter",
    "hash": "75308e0068",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "l",
    "wdh": [
     0.389,
@@ -241517,7 +241587,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.92
   },
   {
    "kit": "ken-skate",
@@ -262210,7 +262280,7 @@
     "sailing"
    ],
    "variant": "ken-water/arrow",
-   "thickRel": 0.97
+   "thickRel": 0.93
   },
   {
    "kit": "ken-water",
@@ -262255,7 +262325,7 @@
     "sailing"
    ],
    "variant": "ken-water/arrow",
-   "thickRel": 0.97
+   "thickRel": 0.93
   },
   {
    "kit": "ken-water",
@@ -284467,7 +284537,7 @@
     "metal-iron-mid",
     "pickup"
    ],
-   "thickRel": 0.52
+   "thickRel": 0.54
   },
   {
    "kit": "lpa-west",
@@ -287827,7 +287897,7 @@
    "kit": "m3-base",
    "name": "abacus",
    "hash": "d05f4bddda",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-puzzle",
    "size": "s",
    "wdh": [
     0.337,
@@ -287875,7 +287945,14 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 0.38
+   "thickRel": 0.4,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.4 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -288479,7 +288556,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.94
   },
   {
    "kit": "m3-base",
@@ -289058,7 +289135,7 @@
     "plastic"
    ],
    "variant": "m3-base/banner-ui-01",
-   "thickRel": 0.89
+   "thickRel": 0.85
   },
   {
    "kit": "m3-base",
@@ -289099,7 +289176,7 @@
     "plastic"
    ],
    "variant": "m3-base/banner-ui-01",
-   "thickRel": 1.43
+   "thickRel": 1.37
   },
   {
    "kit": "m3-base",
@@ -289446,7 +289523,7 @@
     "plastic"
    ],
    "variant": "m3-base/rounded-speech-bubble",
-   "thickRel": 1.13
+   "thickRel": 1.08
   },
   {
    "kit": "m3-base",
@@ -289771,7 +289848,7 @@
    "kit": "m3-base",
    "name": "boat-ornament",
    "hash": "4315f6f879",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "m",
    "wdh": [
     0.085,
@@ -290101,7 +290178,7 @@
    "kit": "m3-base",
    "name": "bowling-pin",
    "hash": "fb451effc3",
-   "kind": "sports-sport-gear",
+   "kind": "sports-sport-gear-bowling",
    "size": "s",
    "wdh": [
     0.095,
@@ -290136,8 +290213,7 @@
     "m3",
     "modern",
     "plastic"
-   ],
-   "thickRel": 2.07
+   ]
   },
   {
    "kit": "m3-base",
@@ -290348,7 +290424,7 @@
    "kit": "m3-base",
    "name": "bronze-elliptical-leaf",
    "hash": "b139105fea",
-   "kind": "decor",
+   "kind": "actor-worn-apparel-jewellery",
    "size": "s",
    "wdh": [
     0.08,
@@ -291759,7 +291835,7 @@
     "m3",
     "wood-light"
    ],
-   "thickRel": 1.22
+   "thickRel": 1.28
   },
   {
    "kit": "m3-base",
@@ -292371,7 +292447,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.8
   },
   {
    "kit": "m3-base",
@@ -292498,7 +292574,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.01
   },
   {
    "kit": "m3-base",
@@ -294211,7 +294287,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.34
+   "thickRel": 1.29
   },
   {
    "kit": "m3-base",
@@ -294502,7 +294578,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.75
   },
   {
    "kit": "m3-base",
@@ -295918,7 +295994,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 1.43
+   "thickRel": 1.37
   },
   {
    "kit": "m3-base",
@@ -296304,7 +296380,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.99
   },
   {
    "kit": "m3-base",
@@ -296975,7 +297051,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.45
   },
   {
    "kit": "m3-base",
@@ -297150,7 +297226,7 @@
     "plastic"
    ],
    "variant": "m3-base/quarter-note",
-   "thickRel": 0.85
+   "thickRel": 0.81
   },
   {
    "kit": "m3-base",
@@ -297208,7 +297284,7 @@
    "kit": "m3-base",
    "name": "elephant-jigsaw-ornament",
    "hash": "ff109360aa",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-puzzle",
    "size": "s",
    "wdh": [
     0.292,
@@ -297256,7 +297332,7 @@
     "tba",
     "wood-mid"
    ],
-   "thickRel": 0.97
+   "thickRel": 1
   },
   {
    "kit": "m3-base",
@@ -297552,7 +297628,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 2.26
+   "thickRel": 2.16
   },
   {
    "kit": "m3-base",
@@ -298518,7 +298594,14 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.52
+   "thickRel": 0.49,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.49 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -301569,7 +301652,7 @@
     "plastic"
    ],
    "variant": "m3-base/quarter-note",
-   "thickRel": 1.23
+   "thickRel": 1.17
   },
   {
    "kit": "m3-base",
@@ -302115,7 +302198,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.78
+   "thickRel": 0.75
   },
   {
    "kit": "m3-base",
@@ -302155,7 +302238,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.09
   },
   {
    "kit": "m3-base",
@@ -302578,7 +302661,7 @@
     "metal-iron-mid",
     "pickup"
    ],
-   "thickRel": 0.51
+   "thickRel": 0.54
   },
   {
    "kit": "m3-base",
@@ -303352,7 +303435,7 @@
    "kit": "m3-base",
    "name": "jigsaw-piece",
    "hash": "2753e9e0ca",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-puzzle",
    "size": "xs",
    "wdh": [
     0.175,
@@ -303386,7 +303469,7 @@
     "paper-cardboard",
     "pickup"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.71
   },
   {
    "kit": "m3-base",
@@ -306745,7 +306828,7 @@
     "plastic"
    ],
    "variant": "m3-base/lightning-bolt",
-   "thickRel": 1.01
+   "thickRel": 0.96
   },
   {
    "kit": "m3-base",
@@ -306786,7 +306869,7 @@
     "plastic"
    ],
    "variant": "m3-base/lightning-bolt",
-   "thickRel": 1.1
+   "thickRel": 1.06
   },
   {
    "kit": "m3-base",
@@ -306992,7 +307075,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.06
+   "thickRel": 1.01
   },
   {
    "kit": "m3-base",
@@ -307845,7 +307928,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 0.34
+   "thickRel": 0.35
   },
   {
    "kit": "m3-base",
@@ -308938,7 +309021,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/obelisk-01",
-   "thickRel": 1.81
+   "thickRel": 1.89
   },
   {
    "kit": "m3-base",
@@ -308978,7 +309061,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/obelisk-01",
-   "thickRel": 1.83
+   "thickRel": 1.91
   },
   {
    "kit": "m3-base",
@@ -309942,7 +310025,7 @@
     "plastic"
    ],
    "variant": "m3-base/pacifier-01",
-   "thickRel": 0.79
+   "thickRel": 0.8
   },
   {
    "kit": "m3-base",
@@ -311532,12 +311615,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.45,
+   "thickRel": 0.43,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
+     "text": "I01 thickRel 0.43 wants min 0.5"
     }
    ]
   },
@@ -311585,7 +311668,7 @@
    "kit": "m3-base",
    "name": "peg-person",
    "hash": "0e2b41c1a4",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "s",
    "wdh": [
     0.112,
@@ -311618,7 +311701,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 2.04
+   "thickRel": 2.05
   },
   {
    "kit": "m3-base",
@@ -313031,7 +313114,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.58
   },
   {
    "kit": "m3-base",
@@ -313320,7 +313403,7 @@
     "plastic"
    ],
    "variant": "m3-base/quarter-note",
-   "thickRel": 1.46
+   "thickRel": 1.39
   },
   {
    "kit": "m3-base",
@@ -313403,7 +313486,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.88
   },
   {
    "kit": "m3-base",
@@ -313443,7 +313526,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.54
+   "thickRel": 0.52
   },
   {
    "kit": "m3-base",
@@ -313661,7 +313744,7 @@
     "m3",
     "wood-mid"
    ],
-   "thickRel": 1.74
+   "thickRel": 1.82
   },
   {
    "kit": "m3-base",
@@ -313701,12 +313784,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.37,
+   "thickRel": 0.35,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.37 wants min 0.5"
+     "text": "I01 thickRel 0.35 wants min 0.5"
     }
    ]
   },
@@ -314295,7 +314378,7 @@
    "kit": "m3-base",
    "name": "rocket-toy-01",
    "hash": "5812298ff3",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "s",
    "wdh": [
     0.15,
@@ -314338,7 +314421,7 @@
    "kit": "m3-base",
    "name": "rocket-toy-02",
    "hash": "55823223cb",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "s",
    "wdh": [
     0.132,
@@ -314375,7 +314458,7 @@
     "plastic"
    ],
    "variant": "m3-base/rocket-toy-01",
-   "thickRel": 1.59
+   "thickRel": 1.6
   },
   {
    "kit": "m3-base",
@@ -315921,7 +316004,7 @@
     "plastic"
    ],
    "variant": "m3-base/rounded-speech-bubble",
-   "thickRel": 1.13
+   "thickRel": 1.08
   },
   {
    "kit": "m3-base",
@@ -316836,7 +316919,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.58
   },
   {
    "kit": "m3-base",
@@ -318091,12 +318174,12 @@
     "plastic"
    ],
    "variant": "m3-base/snowflake-01",
-   "thickRel": 0.47,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.47 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -318139,7 +318222,14 @@
     "plastic"
    ],
    "variant": "m3-base/snowflake-01",
-   "thickRel": 0.5
+   "thickRel": 0.48,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.48 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "m3-base",
@@ -319456,7 +319546,7 @@
     "plastic"
    ],
    "variant": "m3-base/star-01",
-   "thickRel": 0.76
+   "thickRel": 0.73
   },
   {
    "kit": "m3-base",
@@ -319497,7 +319587,7 @@
     "plastic"
    ],
    "variant": "m3-base/star-01",
-   "thickRel": 0.99
+   "thickRel": 0.95
   },
   {
    "kit": "m3-base",
@@ -319537,7 +319627,7 @@
     "metal-gold",
     "pickup"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.08
   },
   {
    "kit": "m3-base",
@@ -322744,7 +322834,7 @@
     "rubber",
     "wood-mid"
    ],
-   "thickRel": 2.98
+   "thickRel": 2.99
   },
   {
    "kit": "m3-base",
@@ -323276,7 +323366,7 @@
     "m3",
     "metal-steel"
    ],
-   "thickRel": 1.06,
+   "thickRel": 1.1,
    "lint": [
     {
      "level": "error",
@@ -323323,7 +323413,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.79
   },
   {
    "kit": "m3-base",
@@ -323412,7 +323502,7 @@
    "kit": "m3-base",
    "name": "water-pistol",
    "hash": "dc01c6b44c",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "s",
    "wdh": [
     0.098,
@@ -323450,7 +323540,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.79
+   "thickRel": 1.04
   },
   {
    "kit": "m3-base",
@@ -323928,7 +324018,7 @@
     "plastic"
    ],
    "variant": "m3-base/quarter-note",
-   "thickRel": 1.07
+   "thickRel": 1.02
   },
   {
    "kit": "m3-base",
@@ -323968,7 +324058,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.81
   },
   {
    "kit": "m3-base",
@@ -325572,7 +325662,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.82
   },
   {
    "kit": "makeup",
@@ -329579,7 +329669,7 @@
    "tags": [
     "earth-sand"
    ],
-   "thickRel": 1.97
+   "thickRel": 2.06
   },
   {
    "kit": "mint",
@@ -329753,7 +329843,7 @@
    "kit": "mint",
    "name": "beach-sand-castle",
    "hash": "e075659a0d",
-   "kind": "decor-monument-statue",
+   "kind": "sports-play-playground",
    "size": "m",
    "wdh": [
     0.6,
@@ -329785,7 +329875,7 @@
    "tags": [
     "earth-sand"
    ],
-   "thickRel": 0.91
+   "thickRel": 1.9
   },
   {
    "kit": "mint",
@@ -330648,7 +330738,7 @@
     "metal-gold",
     "textile-cloth-dark"
    ],
-   "thickRel": 1.3
+   "thickRel": 1.36
   },
   {
    "kit": "mint",
@@ -330696,7 +330786,7 @@
    "kit": "mint",
    "name": "cartoon-ray-gun",
    "hash": "de84cd0c3a",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "s",
    "wdh": [
     0.127,
@@ -330739,7 +330829,7 @@
     "plastic",
     "space"
    ],
-   "thickRel": 0.84
+   "thickRel": 1.12
   },
   {
    "kit": "mint",
@@ -331291,7 +331381,7 @@
    "kit": "mint",
    "name": "crystal-ball-on-stand",
    "hash": "8430d17bec",
-   "kind": "decor",
+   "kind": "handheldtool-weapon-magic",
    "size": "s",
    "wdh": [
     0.3,
@@ -331330,7 +331420,7 @@
     "metal-gold",
     "wood-dark"
    ],
-   "thickRel": 1.09
+   "thickRel": 0.76
   },
   {
    "kit": "mint",
@@ -332462,12 +332552,12 @@
     "hero",
     "metal-gold"
    ],
-   "thickRel": 0.45,
+   "thickRel": 0.47,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
+     "text": "I01 thickRel 0.47 wants min 0.5"
     }
    ]
   },
@@ -332740,7 +332830,7 @@
    "tags": [
     "stone-masonry-mid"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.92
   },
   {
    "kit": "mint",
@@ -332826,7 +332916,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.47
+   "thickRel": 1.37
   },
   {
    "kit": "mint",
@@ -333157,7 +333247,7 @@
    "kit": "mint",
    "name": "low-poly-cartoon-airplane",
    "hash": "552b267b55",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "s",
    "wdh": [
     0.319,
@@ -333196,7 +333286,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.69
+   "thickRel": 0.7
   },
   {
    "kit": "mint",
@@ -333340,7 +333430,7 @@
    "tags": [
     "earth-sand"
    ],
-   "thickRel": 1.11
+   "thickRel": 1.16
   },
   {
    "kit": "mint",
@@ -334050,7 +334140,7 @@
    "tags": [
     "stone-masonry-mid"
    ],
-   "thickRel": 1.62
+   "thickRel": 1.69
   },
   {
    "kit": "mint",
@@ -334128,7 +334218,7 @@
    "tags": [
     "stone-masonry-mid"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.42
   },
   {
    "kit": "mint",
@@ -334333,7 +334423,7 @@
    "tags": [
     "paper-sheet"
    ],
-   "thickRel": 0.49,
+   "thickRel": 0.52,
    "lint": [
     {
      "level": "warning",
@@ -334748,7 +334838,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.8
+   "thickRel": 0.84
   },
   {
    "kit": "mint",
@@ -336056,7 +336146,7 @@
    "tags": [
     "stone-masonry-mid"
    ],
-   "thickRel": 1.11
+   "thickRel": 1.16
   },
   {
    "kit": "mint",
@@ -336135,7 +336225,7 @@
    "tags": [
     "stone-masonry-mid"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.64
   },
   {
    "kit": "mint",
@@ -336173,7 +336263,7 @@
    "tags": [
     "stone-masonry-mid"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.6
   },
   {
    "kit": "mint",
@@ -336211,7 +336301,7 @@
    "tags": [
     "stone-masonry-mid"
    ],
-   "thickRel": 0.96
+   "thickRel": 1
   },
   {
    "kit": "mint",
@@ -336503,7 +336593,7 @@
    "kit": "mint",
    "name": "toy-wooden-airplane",
    "hash": "d0aac70610",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "s",
    "wdh": [
     0.33,
@@ -336539,13 +336629,13 @@
     "plastic",
     "wood-light"
    ],
-   "thickRel": 0.57
+   "thickRel": 0.58
   },
   {
    "kit": "mint",
    "name": "toy-wooden-tractor",
    "hash": "3b2de1dccc",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "s",
    "wdh": [
     0.228,
@@ -336585,7 +336675,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.09
   },
   {
    "kit": "mint",
@@ -337508,7 +337598,7 @@
     "textile-rope",
     "wood-light"
    ],
-   "thickRel": 0.74
+   "thickRel": 0.77
   },
   {
    "kit": "mint",
@@ -338561,7 +338651,7 @@
    "kit": "mint",
    "name": "wooden-pull-along-duck",
    "hash": "74044d3e6a",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "s",
    "wdh": [
     0.212,
@@ -338604,7 +338694,7 @@
     "plastic",
     "wood-light"
    ],
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "mint",
@@ -339015,7 +339105,7 @@
    "tags": [
     "stone-masonry-light"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.12
   },
   {
    "kit": "mythical",
@@ -339054,7 +339144,7 @@
     "hero",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.44,
+   "thickRel": 0.46,
    "lint": [
     {
      "level": "warning",
@@ -339064,7 +339154,7 @@
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.44 wants min 0.5"
+     "text": "I01 thickRel 0.46 wants min 0.5"
     }
    ]
   },
@@ -339105,12 +339195,12 @@
     "hero",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.37,
+   "thickRel": 0.38,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.37 wants min 0.5"
+     "text": "I01 thickRel 0.38 wants min 0.5"
     }
    ]
   },
@@ -344698,7 +344788,7 @@
     "metal-gold",
     "pm"
    ],
-   "thickRel": 0.63
+   "thickRel": 0.66
   },
   {
    "kit": "pm-store",
@@ -344833,7 +344923,7 @@
     "plastic",
     "pm"
    ],
-   "thickRel": 1.34
+   "thickRel": 1.41
   },
   {
    "kit": "pm-store",
@@ -345653,7 +345743,7 @@
     "plastic",
     "pm"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.81
   },
   {
    "kit": "pm-store",
@@ -354334,12 +354424,12 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.41,
+   "thickRel": 0.39,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
+     "text": "I01 thickRel 0.39 wants min 0.5"
     }
    ]
   },
@@ -354386,12 +354476,12 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.43,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.43 wants min 0.5"
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -357388,7 +357478,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.79
+   "thickRel": 0.83
   },
   {
    "kit": "quat-dun-2",
@@ -373186,7 +373276,7 @@
     "special"
    ],
    "specialBand": "5,2",
-   "thickRel": 1.24
+   "thickRel": 1.19
   },
   {
    "kit": "quat-medieval",
@@ -383860,12 +383950,12 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.41,
+   "thickRel": 0.39,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
+     "text": "I01 thickRel 0.39 wants min 0.5"
     }
    ]
   },
@@ -390423,7 +390513,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 1.43
+   "thickRel": 1.37
   },
   {
    "kit": "quat-rpg",
@@ -390638,7 +390728,7 @@
     "textile-rope"
    ],
    "variant": "quat-rpg/necklace-1",
-   "thickRel": 0.7
+   "thickRel": 0.73
   },
   {
    "kit": "quat-rpg",
@@ -390686,7 +390776,7 @@
     "textile-rope"
    ],
    "variant": "quat-rpg/necklace-1",
-   "thickRel": 0.64
+   "thickRel": 0.66
   },
   {
    "kit": "quat-rpg",
@@ -390734,7 +390824,7 @@
     "textile-rope"
    ],
    "variant": "quat-rpg/necklace-1",
-   "thickRel": 0.66
+   "thickRel": 0.68
   },
   {
    "kit": "quat-rpg",
@@ -392491,7 +392581,7 @@
     "plastic",
     "qua"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.9
   },
   {
    "kit": "quat-rpg",
@@ -395118,7 +395208,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.17
+   "thickRel": 1.22
   },
   {
    "kit": "quat-ruins",
@@ -395158,7 +395248,7 @@
     "qua",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.85
+   "thickRel": 0.89
   },
   {
    "kit": "quat-ruins",
@@ -400647,7 +400737,7 @@
    "kit": "quat-shoot",
    "name": "tank",
    "hash": "e1e911760f",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-miniature",
    "size": "m",
    "wdh": [
     0.432,
@@ -402640,7 +402730,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.86
   },
   {
    "kit": "quat-space",
@@ -402683,12 +402773,12 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.42,
+   "thickRel": 0.4,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.42 wants min 0.5"
+     "text": "I01 thickRel 0.4 wants min 0.5"
     }
    ]
   },
@@ -402696,7 +402786,7 @@
    "kit": "quat-space",
    "name": "planet-banded",
    "hash": "5a0c9b0387",
-   "kind": "decor-planet",
+   "kind": "specials-symbol",
    "size": "m",
    "wdh": [
     0.795,
@@ -402734,13 +402824,13 @@
     "space"
    ],
    "variant": "quat-space/planet-banded",
-   "thickRel": 1.1
+   "thickRel": 1.72
   },
   {
    "kit": "quat-space",
    "name": "planet-crater",
    "hash": "8adfb34f95",
-   "kind": "decor-planet",
+   "kind": "specials-symbol",
    "size": "m",
    "wdh": [
     0.791,
@@ -402777,13 +402867,13 @@
     "stone-rock"
    ],
    "variant": "quat-space/planet-lava",
-   "thickRel": 0.99
+   "thickRel": 1.54
   },
   {
    "kit": "quat-space",
    "name": "planet-earth",
    "hash": "ef080a9522",
-   "kind": "decor-planet",
+   "kind": "specials-symbol",
    "size": "m",
    "wdh": [
     0.766,
@@ -402823,13 +402913,13 @@
     "space",
     "special-liquid"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.69
   },
   {
    "kit": "quat-space",
    "name": "planet-ice-spiky",
    "hash": "5e1ac81ecc",
-   "kind": "decor-planet",
+   "kind": "specials-symbol",
    "size": "m",
    "wdh": [
     0.795,
@@ -402867,13 +402957,13 @@
     "space"
    ],
    "variant": "quat-space/planet-lava",
-   "thickRel": 0.84
+   "thickRel": 1.32
   },
   {
    "kit": "quat-space",
    "name": "planet-lava",
    "hash": "2d735eac4f",
-   "kind": "decor-planet",
+   "kind": "specials-symbol",
    "size": "m",
    "wdh": [
     0.774,
@@ -402911,13 +403001,13 @@
     "space"
    ],
    "variant": "quat-space/planet-lava",
-   "thickRel": 1.02
+   "thickRel": 1.59
   },
   {
    "kit": "quat-space",
    "name": "planet-red-ring",
    "hash": "e14ed3e5f4",
-   "kind": "decor-planet",
+   "kind": "specials-symbol",
    "size": "m",
    "wdh": [
     0.795,
@@ -402954,20 +403044,13 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.4,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.4 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.63
   },
   {
    "kit": "quat-space",
    "name": "planet-ringed",
    "hash": "35e8311881",
-   "kind": "decor-planet",
+   "kind": "specials-symbol",
    "size": "m",
    "wdh": [
     0.794,
@@ -403005,13 +403088,13 @@
     "space"
    ],
    "variant": "quat-space/planet-banded",
-   "thickRel": 0.51
+   "thickRel": 0.79
   },
   {
    "kit": "quat-space",
    "name": "planet-river",
    "hash": "86ff272e54",
-   "kind": "decor-planet",
+   "kind": "specials-symbol",
    "size": "m",
    "wdh": [
     0.786,
@@ -403049,13 +403132,13 @@
     "space"
    ],
    "variant": "quat-space/planet-lava",
-   "thickRel": 1.05
+   "thickRel": 1.64
   },
   {
    "kit": "quat-space",
    "name": "planet-spiked",
    "hash": "002ab60017",
-   "kind": "decor-planet",
+   "kind": "specials-symbol",
    "size": "m",
    "wdh": [
     0.745,
@@ -403092,13 +403175,13 @@
     "stone-rock"
    ],
    "variant": "quat-space/planet-lava",
-   "thickRel": 0.78
+   "thickRel": 1.22
   },
   {
    "kit": "quat-space",
    "name": "planet-swirl",
    "hash": "efc61df074",
-   "kind": "decor-planet",
+   "kind": "specials-symbol",
    "size": "m",
    "wdh": [
     0.732,
@@ -403135,7 +403218,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.59
   },
   {
    "kit": "quat-space",
@@ -417036,7 +417119,7 @@
     "mounted",
     "rgp"
    ],
-   "thickRel": 0.7
+   "thickRel": 0.73
   },
   {
    "kit": "rgp-asia",
@@ -417741,7 +417824,7 @@
     "wood-light"
    ],
    "variant": "rgp-asia/geisha-b",
-   "thickRel": 0.79
+   "thickRel": 0.82
   },
   {
    "kit": "rgp-asia",
@@ -417787,7 +417870,7 @@
     "wood-light"
    ],
    "variant": "rgp-asia/geisha-b",
-   "thickRel": 0.72
+   "thickRel": 0.75
   },
   {
    "kit": "rgp-asia",
@@ -433057,7 +433140,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.95
   },
   {
    "kit": "rgs-proto",
@@ -436447,7 +436530,7 @@
    "collection": "sq-props",
    "name": "bowling-pin",
    "hash": "c33a230e10",
-   "kind": "sports-sport-gear",
+   "kind": "sports-sport-gear-bowling",
    "size": "s",
    "wdh": [
     0.081,
@@ -436484,15 +436567,14 @@
     "plastic",
     "sq"
    ],
-   "variant": "sq-bowling/bowling-pin",
-   "thickRel": 2.2
+   "variant": "sq-bowling/bowling-pin"
   },
   {
    "kit": "sq-bowling",
    "collection": "sq-props",
    "name": "cubby-wall",
    "hash": "239dbc114e",
-   "kind": "sports-sport-gear",
+   "kind": "sports-sport-gear-bowling",
    "size": "m",
    "wdh": [
     0.509,
@@ -436534,8 +436616,7 @@
     "plastic",
     "rubber",
     "sq"
-   ],
-   "thickRel": 0.59
+   ]
   },
   {
    "kit": "sq-bowling",
@@ -436784,7 +436865,7 @@
    "collection": "sq-props",
    "name": "pin-formation",
    "hash": "230c8e147c",
-   "kind": "sports-sport-gear",
+   "kind": "sports-sport-gear-bowling",
    "size": "m",
    "wdh": [
     0.688,
@@ -436829,7 +436910,7 @@
    "collection": "sq-props",
    "name": "pinsetter",
    "hash": "d2d02e1c4a",
-   "kind": "sports-sport-gear",
+   "kind": "sports-sport-gear-bowling",
    "size": "m",
    "wdh": [
     0.626,
@@ -436875,8 +436956,7 @@
     "sq",
     "tba",
     "wood-mid"
-   ],
-   "thickRel": 1.06
+   ]
   },
   {
    "kit": "sq-cards",
@@ -440097,7 +440177,7 @@
    "collection": "sq-props",
    "name": "cubby-bench",
    "hash": "35b5f85d7b",
-   "kind": "sports-sport-gear",
+   "kind": "sports-sport-gear-bowling",
    "size": "m",
    "wdh": [
     0.644,
@@ -440141,8 +440221,7 @@
     "sq",
     "textile-cloth-dark",
     "wood-light"
-   ],
-   "thickRel": 1.4
+   ]
   },
   {
    "kit": "sq-rink",
@@ -452641,7 +452720,7 @@
     "stone-masonry-mid",
     "sty"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.97
   },
   {
    "kit": "styloo-school",
@@ -454514,7 +454593,7 @@
    "kit": "styloo-school",
    "name": "molecule-model",
    "hash": "a3bbdbde93",
-   "kind": "decor",
+   "kind": "sports-play-toy-puzzle",
    "size": "s",
    "wdh": [
     0.328,
@@ -454558,7 +454637,14 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.39
+   "thickRel": 0.38,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.38 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "styloo-school",
@@ -459066,7 +459152,7 @@
    "kit": "taalei-kit",
    "name": "abc-block",
    "hash": "0aec944ff1",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-puzzle",
    "size": "xs",
    "wdh": [
     0.099,
@@ -459101,7 +459187,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.92
   },
   {
    "kit": "taalei-kit",
@@ -459441,7 +459527,7 @@
    "kit": "taalei-kit",
    "name": "ball-rack",
    "hash": "d8baafc30d",
-   "kind": "sports-sport-gear",
+   "kind": "sports-sport-gear-bowling",
    "size": "m",
    "wdh": [
     0.632,
@@ -459481,8 +459567,7 @@
     "metal-steel",
     "modern",
     "plastic"
-   ],
-   "thickRel": 0.89
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -461221,7 +461306,7 @@
    "kit": "taalei-kit",
    "name": "crystal-ball",
    "hash": "ff129879d2",
-   "kind": "decor",
+   "kind": "handheldtool-weapon-magic",
    "size": "s",
    "wdh": [
     0.316,
@@ -461260,7 +461345,7 @@
     "metal-gold",
     "wood-dark"
    ],
-   "thickRel": 1.47
+   "thickRel": 1.03
   },
   {
    "kit": "taalei-kit",
@@ -461782,7 +461867,7 @@
    "kit": "taalei-kit",
    "name": "drone-canopy",
    "hash": "8f77da71fd",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "m",
    "wdh": [
     0.51,
@@ -461837,13 +461922,13 @@
     "Figure8"
    ],
    "variant": "taalei-kit/drone",
-   "thickRel": 0.47
+   "thickRel": 0.62
   },
   {
    "kit": "taalei-kit",
    "name": "drone-gimbal",
    "hash": "11ef1b30aa",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "m",
    "wdh": [
     0.521,
@@ -461899,13 +461984,13 @@
     "Figure8"
    ],
    "variant": "taalei-kit/drone",
-   "thickRel": 0.44
+   "thickRel": 0.58
   },
   {
    "kit": "taalei-kit",
    "name": "drone-unibody",
    "hash": "8cfb44134e",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "m",
    "wdh": [
     0.504,
@@ -461951,13 +462036,13 @@
    "anim": [
     "PropSpin"
    ],
-   "thickRel": 0.45
+   "thickRel": 0.6
   },
   {
    "kit": "taalei-kit",
    "name": "drone",
    "hash": "8ed049804f",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "m",
    "wdh": [
     0.535,
@@ -462012,7 +462097,7 @@
     "Figure8"
    ],
    "variant": "taalei-kit/drone",
-   "thickRel": 0.44
+   "thickRel": 0.58
   },
   {
    "kit": "taalei-kit",
@@ -464331,7 +464416,7 @@
    "kit": "taalei-kit",
    "name": "newtons-cradle",
    "hash": "98034f4efe",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-puzzle",
    "size": "s",
    "wdh": [
     0.22,
@@ -464374,7 +464459,14 @@
    "anim": [
     "swing"
    ],
-   "thickRel": 0.43
+   "thickRel": 0.44,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.44 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -465027,7 +465119,7 @@
    "kit": "taalei-kit",
    "name": "ornament",
    "hash": "b283e2e011",
-   "kind": "decor",
+   "kind": "actor-worn-apparel-jewellery",
    "size": "s",
    "wdh": [
     0.247,
@@ -465061,7 +465153,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 0.38
+   "thickRel": 0.74
   },
   {
    "kit": "taalei-kit",
@@ -466377,12 +466469,12 @@
     "textile-rope"
    ],
    "variant": "taalei-kit/scarecrow",
-   "thickRel": 0.45,
+   "thickRel": 0.47,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
+     "text": "I01 thickRel 0.47 wants min 0.5"
     },
     {
      "level": "error",
@@ -466446,7 +466538,7 @@
     "textile-rope"
    ],
    "variant": "taalei-kit/scarecrow",
-   "thickRel": 0.51,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "error",
@@ -466505,14 +466597,7 @@
     "wood-dark"
    ],
    "variant": "taalei-kit/scarecrow",
-   "thickRel": 0.48,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.5
   },
   {
    "kit": "taalei-kit",
@@ -469707,7 +469792,7 @@
    "kit": "taalei-kit",
    "name": "tricycle",
    "hash": "5420cd9e89",
-   "kind": "sports-play-toy",
+   "kind": "sports-play-toy-outdoor",
    "size": "m",
    "wdh": [
     0.568,
@@ -469749,7 +469834,14 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 0.37
+   "thickRel": 0.49,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.49 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -471556,7 +471648,7 @@
    "tags": [
     "earth-sand"
    ],
-   "thickRel": 1
+   "thickRel": 1.04
   },
   {
    "kit": "valley",
@@ -482570,7 +482662,7 @@
     "stone-masonry-mid",
     "wizp"
    ],
-   "thickRel": 1
+   "thickRel": 1.04
   },
   {
    "kit": "wizp-asia",
@@ -482611,7 +482703,7 @@
     "stone-masonry-mid",
     "wizp"
    ],
-   "thickRel": 1.4
+   "thickRel": 1.47
   },
   {
    "kit": "wizp-asia",
@@ -485252,7 +485344,7 @@
     "stone-masonry-mid",
     "wizp"
    ],
-   "thickRel": 1.42
+   "thickRel": 1.49
   },
   {
    "kit": "wizp-grave",

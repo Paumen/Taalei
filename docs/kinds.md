@@ -76,7 +76,7 @@ Things in and on a building split by these tests:
 
 ### Top-level kinds
 
-`specials` holds `specials-set`, `specials-symbol` and `specials-shared`. It is not a real kind: the rules below do not hold for it, and the catalogue hides it by default, as it does `container` and `food`. Its id is not `special`, because a material has that id.
+`specials` holds `specials-set`, `specials-symbol` and `specials-shared`. It is not a real kind: the rules below do not hold for it, and the catalogue hides it by default, as it does `container`, `food` and `nature`. Its id is not `special`, because a material has that id.
 
 | id | rule |
 |---|---|

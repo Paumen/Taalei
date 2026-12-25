@@ -14,7 +14,8 @@
 * Reply in plain English and keep it short. No jargon.
 * Simpler beats more. Aim to remove lines.
 * Show visual work as a render or screenshot or artefact.
-* No PR check-ins or timers. I'll say merge.
+* When I say merge, a passed golden lint check is enough; don't wait for deploy or any other check.
+* The deploy on every push (all branches) is deliberate. Leave it as is.
 * Sub agents only run proven methods and flows. They get a task and do it, then they're done. The brief holds what they need: they don't reread canon, skills or docs, and don't run repeated fix-render-lint loops. No fresh checker on their work unless I or a skill ask for it. Sheepdog's agents are the exception: they follow its brief as written.
 
 ## key files
