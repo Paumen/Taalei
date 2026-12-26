@@ -1,7 +1,7 @@
 {
  "bands": {
   "ink": [6, 1, 0.84, 0.95], "ivory": [5, 2, 0.05, 0.3], "amber": [6, 0, 0.15, 0.5],
-  "slate": [15, 3, 0.3, 0.5], "taupe": [14, 3, 0.1, 0.3]
+  "sienna": [8, 0, 0.05, 0.35], "slate": [15, 3, 0.3, 0.5], "taupe": [14, 3, 0.1, 0.3]
  },
  "looks": {
   "slanted": { "layers": [["almond", "ink", 1.6, 0.95, -0.32], ["round", "ivory", 0.24, 0.24, 0.2, 0.28]] },
@@ -13,6 +13,7 @@
   "snake": { "ball": "amber", "out": -0.5, "up": 0, "face": [0.86, 0.1, 0.5], "layers": [["round", "ink", 0.2, 0.75]], "lid": { "open": 66, "top": 0.85, "bottom": 0.7, "cut": 0.42, "tilt": -0.35, "size": 1.15 } },
   "frog": { "ball": "amber", "out": 0.1, "up": 0.3, "face": [0.8, 0.2, 0.56], "layers": [["round", "ink", 0.62, 0.3], ["round", "ivory", 0.17, 0.17, 0.34, 0.46]], "lid": { "open": 68, "top": 0.8, "bottom": 0.8, "size": 1.15 } },
   "frog-dark": { "ball": "ink", "out": 0.1, "up": 0.3, "face": [0.8, 0.2, 0.56], "layers": [["round", "ivory", 0.27, 0.27, 0.32, 0.4], ["round", "ivory", 0.12, 0.12, -0.25, -0.3]], "lid": { "open": 72, "top": 0.85, "bottom": 0.85, "size": 1.15 } },
+  "frog-red": { "ball": "sienna", "out": 0.1, "up": 0.3, "face": [0.8, 0.2, 0.56], "layers": [["round", "ink", 0.24, 0.62], ["round", "ivory", 0.17, 0.17, 0.38, 0.42]], "lid": { "open": 72, "top": 0.85, "bottom": 0.85, "size": 1.15 } },
   "octopus": { "ball": "ivory", "out": -0.2, "up": 0.3, "face": [0.78, 0.12, 0.6], "layers": [["round", "ink", 0.6, 0.25, 0, -0.12]], "lid": { "open": 74, "top": 0.8, "bottom": 0.8, "cut": 0.26, "tilt": 0, "size": 1.28 } }
  },
  "models": {
@@ -27,6 +28,18 @@
   "aq-pond/green-frog": { "look": "frog", "at": [23, 9.5], "replace": 1.12 },
   "aq-pond/yellow-frog": { "look": "frog-dark", "at": [23, 10], "replace": 1.12 },
   "grab-animals/octopus": { "look": "octopus", "at": [48, 23], "size": 3.2 },
-  "quat-ocean/crab": { "look": "ball-dark", "at": [40.5, 7], "replace": 1 }
+  "quat-ocean/crab": { "look": "ball-dark", "at": [40.5, 7], "replace": 1 },
+  "grab-animals/humpback-whale": { "look": "grey-rim", "at": [18, 25], "size": 0.85 },
+  "quat-ocean/eel": { "look": "pale-ring", "at": [6.8, 54], "size": 1, "clear": [2.5, "6,0"] },
+  "quat-ocean/penguin": { "look": "dot", "at": [62, 15], "size": 8, "rim": "slate" },
+  "rgp-medieval/sheep": { "look": "tall-oval", "at": [12.4, 15], "size": 1.9, "clear": [5, "3,0"] },
+  "quat-sushi/eel": { "look": "pale-ring", "at": [5.2, 23], "size": 1.1, "clear": [5, "6,1"] },
+  "quat-sushi/salmon-whole": { "look": "pale-ring", "at": [18.5, 20], "size": 2.6, "clear": [9.5, "6,1"] },
+  "grab-animals/deer": { "look": "tall-oval", "at": [12.4, 27], "size": 1.2 },
+  "quat-apocalypse/dog-shepherd": { "look": "slanted", "at": [12.3, 20.5], "size": 1.6, "clear": [7, "14,3"] },
+  "mint/green-tree-frog": { "look": "frog-red", "at": [18.5, 10], "replace": 1.05, "clear": [10, "8,0", "6,1"], "paint": true },
+  "quat-sushi/mackerel": { "look": "pale-ring", "at": [16, 46], "size": 2.2, "clear": [9, "13,3"] },
+  "quat-fish/whale": { "look": "grey-rim", "at": [19.5, 25], "size": 0.9 },
+  "quat-fishing/worm": { "look": "ball-dark", "pieces": "6,1", "replace": 1 }
  }
 }

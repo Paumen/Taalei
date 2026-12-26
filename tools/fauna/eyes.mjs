@@ -11,9 +11,13 @@ const HELP = `eyes.mjs <kit/model ... | all>
 Adds a pair of eyes to an animal workfile. Looks and the spot per model are in
 eyes.json: "at" is [% of the length from the front, % of the height from the
 top], "size" the eye radius in % of the length, "replace" swaps the eye already
-at that spot and gives the new radius as a multiple of the old one, "rim" adds a
-lighter edge for dark faces. Models that already have eyes from this tool are
-skipped. Works on models with one mesh, one primitive and no skin.`;
+at that spot and gives the new radius as a multiple of the old one, "clear"
+takes out old eyes first: [reach in % of the length, colormap cells], "paint"
+keeps the old eye's surface and gives it the skin colour, "pieces" replaces the
+two loose pieces in that colormap cell, wherever they sit, "rim" adds a lighter
+edge for dark faces. Models that already have eyes from this tool are
+skipped. Works on models with one mesh and one primitive; on a skinned model the
+eyes move with the skin they sit on.`;
 
 const FLAT = 0.4, SUNK = 0.9, LIFT = 0.04, SIDES = 12;
 const uvOf = (name, y) => {
@@ -34,17 +38,19 @@ const SHAPES = {
 
 function readBody(glb) {
   const { json } = glb, at = json.nodes.findIndex((n) => n.mesh !== undefined);
-  if (json.meshes.length !== 1 || json.meshes[0].primitives.length !== 1 || json.skins?.length) throw new Error('needs one mesh, one primitive and no skin');
-  const w = worldMatrices(json)[at], shift = [w[12], w[13], w[14]];
-  if ([0, 5, 10].some((i) => Math.abs(w[i] - 1) > 1e-6)) throw new Error('node is scaled or turned');
+  if (json.meshes.length !== 1 || json.meshes[0].primitives.length !== 1) throw new Error('needs one mesh and one primitive');
+  const w = worldMatrices(json)[at], skinned = json.nodes[at].skin !== undefined, shift = skinned ? [0, 0, 0] : [w[12], w[13], w[14]];
+  if (!skinned && [0, 5, 10].some((i) => Math.abs(w[i] - 1) > 1e-6)) throw new Error('node is scaled or turned');
   const prim = json.meshes[0].primitives[0], of = (name) => readAccessor(glb, prim.attributes[name]).data;
   const p = of('POSITION'), n = of('NORMAL'), uv = of('TEXCOORD_0'), index = readAccessor(glb, prim.indices).data;
+  const joints = skinned && of('JOINTS_0'), weights = skinned && of('WEIGHTS_0');
   const verts = Array.from({ length: p.length / 3 }, (_, i) => ({
     p: [0, 1, 2].map((k) => p[3 * i + k] + shift[k]), n: [n[3 * i], n[3 * i + 1], n[3 * i + 2]], uv: [uv[2 * i], uv[2 * i + 1]],
+    ...(skinned && { bones: [...joints.slice(4 * i, 4 * i + 4)], pull: [...weights.slice(4 * i, 4 * i + 4)] }),
   }));
   const tris = [];
   for (let i = 0; i < index.length; i += 3) tris.push([verts[index[i]], verts[index[i + 1]], verts[index[i + 2]]]);
-  return { tris, shift, prim };
+  return { tris, shift, prim, skinned };
 }
 
 const cellOf = (tri) => [0, 1].map((k) => Math.floor(((tri[0].uv[k] + tri[1].uv[k] + tri[2].uv[k]) / 3) * [16, 4][k])).join();
@@ -89,19 +95,41 @@ const boundsOf = (points) => [Math.min, Math.max].map((f) => [0, 1, 2].map((k) =
 function place(tris, look, spec) {
   const [lo, hi] = boundsOf(tris.flatMap((t) => t.map((v) => v.p)));
   const long = hi[2] - lo[2], far = Math.max(Math.abs(lo[0]), hi[0]) + long;
-  const z = hi[2] - (long * spec.at[0]) / 100, y = hi[1] - ((hi[1] - lo[1]) * spec.at[1]) / 100;
-  const gone = new Set(), eyes = [];
+  const [front, down] = spec.at ?? [0, 0], z = hi[2] - (long * front) / 100, y = hi[1] - ((hi[1] - lo[1]) * down) / 100;
+  const gone = new Set(), painted = [], eyes = [], pieces = [];
+  for (const tri of spec.pieces ? tris : []) {
+    if (cellOf(tri) === spec.pieces && !pieces.some((s) => s.has(tri))) pieces.push(patch(tris, tri));
+  }
+  const middle = (s) => [...s].flat().reduce((m, v) => m + v.p[0], 0) / (3 * s.size);
+  pieces.sort((a, b) => middle(b) - middle(a));
+  if (spec.pieces && pieces.length !== 2) throw new Error(`${pieces.length} pieces in that cell, not 2`);
   for (const side of [1, -1]) {
-    const spot = outside(tris, side, y, z, far);
+    const own = pieces[side > 0 ? 0 : 1], spot = own ? { p: [...own][0][0].p, tri: [...own][0] } : outside(tris, side, y, z, far);
     if (!spot) throw new Error('no surface at that spot');
     let centre = spot.p, r = (long * spec.size) / 100, skin = cellOf(spot.tri);
+    let old = own ?? (spec.replace && !spec.clear && patch(tris, spot.tri));
+    if (spec.clear) {
+      const [reach, ...cells] = spec.clear, mid = (t) => [0, 1, 2].map((k) => (t[0].p[k] + t[1].p[k] + t[2].p[k]) / 3);
+      old = new Set(tris.filter((t) => cells.includes(cellOf(t)) && len(sub(mid(t), spot.p)) < (long * reach) / 100));
+      old.forEach((t) => gone.add(t));
+      if (!spec.replace) {
+        tris = tris.filter((t) => !old.has(t));
+        const bare = outside(tris, side, y, z, far);
+        centre = bare.p;
+        skin = cellOf(bare.tri);
+      }
+    }
     if (spec.replace) {
-      const old = patch(tris, spot.tri), [a, b] = boundsOf([...old].flatMap((t) => t.map((v) => v.p)));
+      const [a, b] = boundsOf([...old].flatMap((t) => t.map((v) => v.p)));
       old.forEach((t) => gone.add(t));
       centre = a.map((x, k) => (x + b[k]) / 2);
       r = (spec.replace * (b[1] - a[1] + b[2] - a[2])) / 4;
       const near = (t) => Math.min(...t.map((v) => len(sub(v.p, centre))));
       skin = cellOf(tris.filter((t) => !old.has(t)).reduce((m, t) => (near(t) < near(m) ? t : m)));
+      if (spec.paint) {
+        const hide = tris.filter((t) => cellOf(t) === skin && !old.has(t)).flat();
+        painted.push(...[...old].map((t) => t.map((v) => ({ ...v, uv: hide.reduce((m, h) => (len(sub(h.p, v.p)) < len(sub(m.p, v.p)) ? h : m)).uv }))));
+      }
     }
     let face;
     if (look.ball) {
@@ -121,9 +149,10 @@ function place(tris, look, spec) {
       const rise = Math.min(0.25 * r, Math.max(0, ...around.filter(Boolean).map((p) => dot(sub(p, centre), face))));
       centre = centre.map((x, k) => x + face[k] * rise);
     }
+    if (!(Math.abs(len(face) - 1) < 0.01)) throw new Error('the skin at that spot is too small or too curved');
     eyes.push({ centre, r, face, skin });
   }
-  return { gone, eyes };
+  return { gone, painted, eyes };
 }
 
 function build(look, spec, { centre, r, face, skin }, body) {
@@ -189,10 +218,10 @@ function build(look, spec, { centre, r, face, skin }, body) {
   });
 }
 
-function write(path, glb, { prim, shift }, tris) {
+function write(path, glb, { prim, shift, skinned }, tris) {
   const { json } = glb, order = new Map(), verts = [];
   const index = tris.flat().map((v) => {
-    const id = [...v.p, ...v.n, ...v.uv].map((x) => x.toFixed(7)).join();
+    const id = [...v.p, ...v.n, ...v.uv, ...(v.bones ?? []), ...(v.pull ?? [])].map((x) => x.toFixed(7)).join();
     if (!order.has(id)) { order.set(id, verts.length); verts.push(v); }
     return order.get(id);
   });
@@ -200,15 +229,30 @@ function write(path, glb, { prim, shift }, tris) {
   const add = (data, type, width, target, extra = {}) => {
     const bytes = Buffer.from(data.buffer), byteOffset = parts.reduce((s, b) => s + b.length, 0);
     parts.push(bytes, Buffer.alloc((4 - (bytes.length % 4)) % 4));
-    views.push({ buffer: 0, byteOffset, byteLength: bytes.length, target });
-    accessors.push({ bufferView: views.length - 1, componentType: data instanceof Float32Array ? 5126 : 5123, count: data.length / width, type, ...extra });
+    views.push({ buffer: 0, byteOffset, byteLength: bytes.length, ...(target && { target }) });
+    accessors.push({ bufferView: views.length - 1, componentType: data instanceof Float32Array ? 5126 : data instanceof Uint8Array ? 5121 : 5123, count: data.length / width, type, ...extra });
     return accessors.length - 1;
   };
+  const moved = new Map(), WIDTH = { SCALAR: 1, VEC3: 3, VEC4: 4, MAT4: 16 };
+  const carry = (id) => {
+    if (!moved.has(id)) {
+      const { type, min, max } = json.accessors[id];
+      if (json.accessors[id].componentType !== 5126) throw new Error('animation data is not float');
+      moved.set(id, add(new Float32Array(readAccessor(glb, id).data), type, WIDTH[type], undefined, { ...(min && { min }), ...(max && { max }) }));
+    }
+    return moved.get(id);
+  };
+  json.animations?.forEach((a) => a.samplers.forEach((s) => { s.input = carry(s.input); s.output = carry(s.output); }));
+  json.skins?.forEach((s) => { if (s.inverseBindMatrices !== undefined) s.inverseBindMatrices = carry(s.inverseBindMatrices); });
   const points = verts.map((v) => sub(v.p, shift).map(Math.fround)), [min, max] = boundsOf(points);
   prim.attributes = {
     POSITION: add(new Float32Array(points.flat()), 'VEC3', 3, 34962, { min, max }),
     NORMAL: add(new Float32Array(verts.flatMap((v) => v.n)), 'VEC3', 3, 34962),
     TEXCOORD_0: add(new Float32Array(verts.flatMap((v) => v.uv)), 'VEC2', 2, 34962),
+    ...(skinned && {
+      JOINTS_0: add(new Uint8Array(verts.flatMap((v) => v.bones)), 'VEC4', 4, 34962),
+      WEIGHTS_0: add(new Float32Array(verts.flatMap((v) => v.pull)), 'VEC4', 4, 34962),
+    }),
   };
   prim.indices = add(new Uint16Array(index), 'SCALAR', 1, 34963);
   const bin = Buffer.concat(parts);
@@ -222,8 +266,11 @@ for (const id of args.includes('all') ? Object.keys(models) : args) {
   if (!spec) throw new Error(`${id}: not in eyes.json`);
   const glb = readGlb(path), extras = (glb.json.asset.extras ??= {});
   if (extras.eyes) { console.log(`${id}: has ${extras.eyes} eyes already`); continue; }
-  const body = readBody(glb), look = looks[spec.look], { gone, eyes } = place(body.tris, look, spec);
-  const added = eyes.flatMap((eye) => build(look, spec, eye, body.tris)), kept = body.tris.filter((t) => !gone.has(t));
+  const body = readBody(glb), look = looks[spec.look], { gone, painted, eyes } = place(body.tris, look, spec);
+  const kept = [...body.tris.filter((t) => !gone.has(t)), ...painted], added = eyes.flatMap((eye) => {
+    const near = kept.flat().reduce((m, v) => (len(sub(v.p, eye.centre)) < len(sub(m.p, eye.centre)) ? v : m));
+    return build(look, spec, eye, spec.clear || spec.pieces ? kept : body.tris).map((t) => t.map((v) => (body.skinned ? { ...v, bones: near.bones, pull: near.pull } : v)));
+  });
   extras.eyes = spec.look;
   write(path, glb, body, [...kept, ...added]);
   console.log(`${id}: ${spec.look}, ${body.tris.length} -> ${kept.length + added.length} tris`);
