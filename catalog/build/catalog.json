@@ -29429,7 +29429,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1466
+   "count": 1351
   },
   {
    "id": "infra-marker",
@@ -29887,56 +29887,6 @@
    "type": "kind",
    "description": "traffic cone, pylon",
    "count": 13
-  },
-  {
-   "id": "infra-monument",
-   "name": "Monument",
-   "type": "kind",
-   "description": "Standing piece set up to honour, remember or worship: statue, grave, fountain, plinth, totem and altar.",
-   "count": 115
-  },
-  {
-   "id": "infra-monument-statue",
-   "name": "Sculpture",
-   "type": "kind",
-   "description": "Statue or sculpted figure, including snowmen.",
-   "count": 37
-  },
-  {
-   "id": "infra-monument-grave",
-   "name": "Grave",
-   "type": "kind",
-   "description": "Stone, cross, slab, mound or border that marks a grave.",
-   "count": 48
-  },
-  {
-   "id": "infra-monument-fountain",
-   "name": "Fountain",
-   "type": "kind",
-   "description": "Fountain: a standing water feature with a basin.",
-   "count": 13
-  },
-  {
-   "id": "infra-monument-plinth",
-   "name": "Plinth",
-   "type": "kind",
-   "description": "Block or column base that holds something up: plinth, pedestal, statue base, staddle stone.",
-   "count": 6
-  },
-  {
-   "id": "infra-monument-totem",
-   "name": "Totem",
-   "type": "kind",
-   "description": "totem, totem pole",
-   "count": 6,
-   "color": "#ffb349"
-  },
-  {
-   "id": "infra-monument-altar",
-   "name": "Altar",
-   "type": "kind",
-   "description": "Altar or altar stone standing free, a small open shrine.",
-   "count": 5
   },
   {
    "id": "infra-vehicle",
@@ -31940,8 +31890,8 @@
    "id": "decor",
    "name": "Decor",
    "type": "kind",
-   "description": "Shown for its looks: pictures, mounts, globes, seasonal decoration and braziers. Not: candles (→ nondurable-nonfood-candle), statues, graves and fountains (→ infra-monument).",
-   "count": 169
+   "description": "Shown for its looks: pictures, mounts, globes, monuments, seasonal decoration and braziers. Not: candles (→ nondurable-nonfood-candle).",
+   "count": 284
   },
   {
    "id": "decor-pictureframe",
@@ -32047,6 +31997,56 @@
    "type": "kind",
    "description": "brazier, fire pit, fire grate, fire bowl",
    "count": 10
+  },
+  {
+   "id": "decor-monument",
+   "name": "Monument",
+   "type": "kind",
+   "description": "Standing piece set up to honour, remember or worship: statue, grave, fountain, plinth, totem and altar.",
+   "count": 115
+  },
+  {
+   "id": "decor-monument-statue",
+   "name": "Sculpture",
+   "type": "kind",
+   "description": "Statue or sculpted figure, including snowmen.",
+   "count": 37
+  },
+  {
+   "id": "decor-monument-grave",
+   "name": "Grave",
+   "type": "kind",
+   "description": "Stone, cross, slab, mound or border that marks a grave.",
+   "count": 48
+  },
+  {
+   "id": "decor-monument-fountain",
+   "name": "Fountain",
+   "type": "kind",
+   "description": "Fountain: a standing water feature with a basin.",
+   "count": 13
+  },
+  {
+   "id": "decor-monument-plinth",
+   "name": "Plinth",
+   "type": "kind",
+   "description": "Block or column base that holds something up: plinth, pedestal, statue base, staddle stone.",
+   "count": 6
+  },
+  {
+   "id": "decor-monument-totem",
+   "name": "Totem",
+   "type": "kind",
+   "description": "totem, totem pole",
+   "count": 6,
+   "color": "#ffb349"
+  },
+  {
+   "id": "decor-monument-altar",
+   "name": "Altar",
+   "type": "kind",
+   "description": "Altar or altar stone standing free, a small open shrine.",
+   "count": 5
   },
   {
    "id": "writing",
@@ -35367,6 +35367,11 @@
   "decor-fire-brazier",
   "decor-globe",
   "decor-lattice",
+  "decor-monument-altar",
+  "decor-monument-grave",
+  "decor-monument-plinth",
+  "decor-monument-statue",
+  "decor-monument-totem",
   "decor-mount",
   "decor-pictureframe",
   "decor-seasonal",
@@ -35540,11 +35545,6 @@
   "infra-marker-sign-post",
   "infra-marker-sign-road",
   "infra-marker-traffic",
-  "infra-monument-altar",
-  "infra-monument-grave",
-  "infra-monument-plinth",
-  "infra-monument-statue",
-  "infra-monument-totem",
   "infra-publicutility",
   "infra-publicutility-antenna",
   "infra-publicutility-generator",
@@ -36647,6 +36647,43 @@
    "high.max": 8,
    "longest.min": 0.8,
    "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "decor-monument-altar": {
+   "high.max": 8,
+   "longest.min": 0.8,
+   "longest.max": 1.8,
+   "tpu.max": 5000
+  },
+  "decor-monument-fountain": {
+   "high.min": 0.25,
+   "high.max": 3,
+   "longest.min": 0.05,
+   "longest.max": 30,
+   "tpu.max": 5000
+  },
+  "decor-monument-grave": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 1.2,
+   "tpu.max": 2500
+  },
+  "decor-monument-plinth": {
+   "high.max": 8,
+   "longest.min": 0.45,
+   "longest.max": 1.2,
+   "tpu.max": 5000
+  },
+  "decor-monument-statue": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 2.5,
+   "tpu.max": 10000
+  },
+  "decor-monument-totem": {
+   "high.max": 8,
+   "longest.min": 1.2,
+   "longest.max": 1.8,
    "tpu.max": 5000
   },
   "decor-mount": {
@@ -37934,43 +37971,6 @@
    "high.max": 8,
    "longest.min": 0.9,
    "longest.max": 1.6,
-   "tpu.max": 5000
-  },
-  "infra-monument-altar": {
-   "high.max": 8,
-   "longest.min": 0.8,
-   "longest.max": 1.8,
-   "tpu.max": 5000
-  },
-  "infra-monument-fountain": {
-   "high.min": 0.25,
-   "high.max": 3,
-   "longest.min": 0.05,
-   "longest.max": 30,
-   "tpu.max": 5000
-  },
-  "infra-monument-grave": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 1.2,
-   "tpu.max": 2500
-  },
-  "infra-monument-plinth": {
-   "high.max": 8,
-   "longest.min": 0.45,
-   "longest.max": 1.2,
-   "tpu.max": 5000
-  },
-  "infra-monument-statue": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 2.5,
-   "tpu.max": 10000
-  },
-  "infra-monument-totem": {
-   "high.max": 8,
-   "longest.min": 1.2,
-   "longest.max": 1.8,
    "tpu.max": 5000
   },
   "infra-publicutility": {
@@ -40988,7 +40988,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.51
+   "thickRel": 0.52
   },
   {
    "kit": "3dm-city-2",
@@ -45271,7 +45271,7 @@
    "collection": "aq",
    "name": "gravestone-a",
    "hash": "cb6e5e9b46",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.475,
@@ -45314,7 +45314,7 @@
    "collection": "aq",
    "name": "gravestone-b",
    "hash": "ceac851371",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.475,
@@ -45357,7 +45357,7 @@
    "collection": "aq",
    "name": "gravestone-c",
    "hash": "ca947ac3dc",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.475,
@@ -49900,7 +49900,7 @@
     "spin"
    ],
    "variant": "architecture/ferris-wheel-anim",
-   "thickRel": 0.5
+   "thickRel": 0.51
   },
   {
    "kit": "architecture",
@@ -49953,7 +49953,7 @@
     "tba"
    ],
    "variant": "architecture/ferris-wheel-anim",
-   "thickRel": 0.5
+   "thickRel": 0.51
   },
   {
    "kit": "architecture",
@@ -68402,7 +68402,7 @@
    "collection": "emace",
    "name": "wayside-shrine",
    "hash": "ab211204dc",
-   "kind": "infra-monument-altar",
+   "kind": "decor-monument-altar",
    "size": "xl",
    "wdh": [
     0.8,
@@ -115882,7 +115882,7 @@
    "collection": "isa-tt",
    "name": "fountain",
    "hash": "69306debec",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "l",
    "wdh": [
     1.162,
@@ -156693,7 +156693,7 @@
    "kit": "kay-hallow",
    "name": "grave-a-destroyed",
    "hash": "c82cf7ca5c",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.623,
@@ -156736,7 +156736,7 @@
    "kit": "kay-hallow",
    "name": "grave-a",
    "hash": "7712bc8716",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.6,
@@ -156778,7 +156778,7 @@
    "kit": "kay-hallow",
    "name": "grave-b",
    "hash": "18b71936c3",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.6,
@@ -156820,7 +156820,7 @@
    "kit": "kay-hallow",
    "name": "gravemarker-a",
    "hash": "04000580fb",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.326,
@@ -156863,7 +156863,7 @@
    "kit": "kay-hallow",
    "name": "gravemarker-b",
    "hash": "c0e9e344f7",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.325,
@@ -156909,7 +156909,7 @@
    "kit": "kay-hallow",
    "name": "gravestone",
    "hash": "283a49db00",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.42,
@@ -157320,7 +157320,7 @@
    "kit": "kay-hallow",
    "name": "plaque",
    "hash": "858f8b1d4d",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.6,
@@ -157827,7 +157827,7 @@
    "kit": "kay-hallow",
    "name": "shrine",
    "hash": "efff9a1e7d",
-   "kind": "infra-monument-altar",
+   "kind": "decor-monument-altar",
    "size": "m",
    "wdh": [
     0.33,
@@ -157866,7 +157866,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.72 under min 0.8 (infra-monument-altar)"
+     "text": "longest 0.72 under min 0.8 (decor-monument-altar)"
     }
    ]
   },
@@ -182734,7 +182734,7 @@
    "collection": "kay-undead",
    "name": "gravestone",
    "hash": "b672a2b9a1",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.56,
@@ -183210,7 +183210,7 @@
    "collection": "kay-undead",
    "name": "shrine",
    "hash": "e5f008f0d7",
-   "kind": "infra-monument-altar",
+   "kind": "decor-monument-altar",
    "size": "l",
    "wdh": [
     0.382,
@@ -188321,7 +188321,7 @@
    "collection": "ken-mini",
    "name": "statue",
    "hash": "cd497e15e6",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "xl",
    "wdh": [
     0.838,
@@ -213554,7 +213554,7 @@
    "collection": "ken-village",
    "name": "altar-stone",
    "hash": "62373f818f",
-   "kind": "infra-monument-altar",
+   "kind": "decor-monument-altar",
    "size": "l",
    "wdh": [
     0.936,
@@ -213596,7 +213596,7 @@
    "collection": "ken-village",
    "name": "altar-wood",
    "hash": "2ef863e851",
-   "kind": "infra-monument-altar",
+   "kind": "decor-monument-altar",
    "size": "l",
    "wdh": [
     0.941,
@@ -214156,7 +214156,7 @@
    "collection": "ken-village",
    "name": "cross-column",
    "hash": "3b5686cb82",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.373,
@@ -214201,7 +214201,7 @@
    "collection": "ken-village",
    "name": "cross-wood",
    "hash": "f314d30270",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.387,
@@ -214250,7 +214250,7 @@
    "collection": "ken-village",
    "name": "cross",
    "hash": "863bcef6e8",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.602,
@@ -215061,7 +215061,7 @@
    "collection": "ken-village",
    "name": "grave-border",
    "hash": "9e0eeaddea",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.686,
@@ -215104,7 +215104,7 @@
    "collection": "ken-village",
    "name": "grave",
    "hash": "001a5d9948",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.651,
@@ -215150,7 +215150,7 @@
    "collection": "ken-village",
    "name": "gravestone-bevel",
    "hash": "f109a0de29",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.405,
@@ -215193,7 +215193,7 @@
    "collection": "ken-village",
    "name": "gravestone-broken",
    "hash": "ca06e67722",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.458,
@@ -215236,7 +215236,7 @@
    "collection": "ken-village",
    "name": "gravestone-cross-large",
    "hash": "3995dce29b",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.405,
@@ -215279,7 +215279,7 @@
    "collection": "ken-village",
    "name": "gravestone-cross",
    "hash": "c5a6507076",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.405,
@@ -215322,7 +215322,7 @@
    "collection": "ken-village",
    "name": "gravestone-debris",
    "hash": "86a8748418",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.446,
@@ -215368,7 +215368,7 @@
    "collection": "ken-village",
    "name": "gravestone-decorative",
    "hash": "bc1aa533dd",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.459,
@@ -215411,7 +215411,7 @@
    "collection": "ken-village",
    "name": "gravestone-roof",
    "hash": "ba0c30fdf5",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.438,
@@ -215457,7 +215457,7 @@
    "collection": "ken-village",
    "name": "gravestone-round",
    "hash": "9fcbef4eff",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.405,
@@ -215500,7 +215500,7 @@
    "collection": "ken-village",
    "name": "gravestone-wide",
    "hash": "5d13b17376",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.765,
@@ -216066,7 +216066,7 @@
    "collection": "ken-village",
    "name": "pillar-obelisk",
    "hash": "7f3f9d2bad",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.315,
@@ -226096,7 +226096,7 @@
    "kit": "ken-nature",
    "name": "statue-head",
    "hash": "6bcbdd9707",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.871,
@@ -226135,7 +226135,7 @@
    "kit": "ken-nature",
    "name": "statue-obelisk",
    "hash": "b50c542702",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.368,
@@ -226174,7 +226174,7 @@
    "kit": "ken-nature",
    "name": "statue-ring",
    "hash": "443497014a",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.744,
@@ -230578,7 +230578,7 @@
     "wood-dark"
    ],
    "variant": "ken-pirate/structure",
-   "thickRel": 1.31
+   "thickRel": 1.34
   },
   {
    "kit": "ken-pirate",
@@ -235697,7 +235697,7 @@
     "textile-cloth-dark"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.73
+   "thickRel": 1.77
   },
   {
    "kit": "ken-racing",
@@ -235747,7 +235747,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.18
+   "thickRel": 1.2
   },
   {
    "kit": "ken-racing",
@@ -235797,7 +235797,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.62
+   "thickRel": 1.66
   },
   {
    "kit": "ken-racing",
@@ -235844,7 +235844,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.25
+   "thickRel": 1.27
   },
   {
    "kit": "ken-racing",
@@ -235891,7 +235891,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.73
+   "thickRel": 1.76
   },
   {
    "kit": "ken-racing",
@@ -253127,7 +253127,7 @@
     "wood-dark"
    ],
    "variant": "ken-survival/structure-canvas",
-   "thickRel": 0.51
+   "thickRel": 0.52
   },
   {
    "kit": "ken-survival",
@@ -253305,7 +253305,7 @@
     "metal-iron-mid"
    ],
    "variant": "ken-survival/structure-metal",
-   "thickRel": 0.69
+   "thickRel": 0.71
   },
   {
    "kit": "ken-survival",
@@ -253439,7 +253439,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.72
+   "thickRel": 0.74
   },
   {
    "kit": "ken-survival",
@@ -255136,7 +255136,7 @@
    "collection": "ken-village",
    "name": "fountain-round-detail",
    "hash": "36b86d2bf2",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "xl",
    "wdh": [
     1.796,
@@ -255183,7 +255183,7 @@
    "collection": "ken-village",
    "name": "fountain-round",
    "hash": "a19ebf358e",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "xl",
    "wdh": [
     1.796,
@@ -255228,7 +255228,7 @@
    "collection": "ken-village",
    "name": "fountain-square-detail",
    "hash": "4801d7ab9f",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "xl",
    "wdh": [
     1.8,
@@ -255272,7 +255272,7 @@
    "collection": "ken-village",
    "name": "fountain-square",
    "hash": "063a1c7c73",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "xl",
    "wdh": [
     1.8,
@@ -266555,7 +266555,7 @@
    "kit": "loaf-coffins",
    "name": "coffin-stone-tomb",
    "hash": "c3a73ee9fe",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.52,
@@ -284619,7 +284619,7 @@
     "metal-iron-mid",
     "pickup"
    ],
-   "thickRel": 0.62
+   "thickRel": 0.56
   },
   {
    "kit": "lpa-west",
@@ -291891,7 +291891,7 @@
    "kit": "m3-base",
    "name": "carved-bird-ornament",
    "hash": "2921e1f678",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "s",
    "wdh": [
     0.106,
@@ -297023,7 +297023,7 @@
    "kit": "m3-base",
    "name": "drinking-fountain",
    "hash": "456444c993",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "m",
    "wdh": [
     0.559,
@@ -297105,7 +297105,7 @@
    "kit": "m3-base",
    "name": "duck-sculpture",
    "hash": "27711b9827",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "s",
    "wdh": [
     0.125,
@@ -302036,7 +302036,7 @@
    "kit": "m3-base",
    "name": "headstone-01",
    "hash": "37bdc0d229",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.539,
@@ -302077,7 +302077,7 @@
    "kit": "m3-base",
    "name": "headstone-02",
    "hash": "91369f9d65",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.53,
@@ -302118,7 +302118,7 @@
    "kit": "m3-base",
    "name": "headstone-03",
    "hash": "5b0b2bfc4a",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.539,
@@ -302159,7 +302159,7 @@
    "kit": "m3-base",
    "name": "headstone-04",
    "hash": "6438b43007",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.51,
@@ -302201,7 +302201,7 @@
    "kit": "m3-base",
    "name": "headstone-05",
    "hash": "77ce3c2a1d",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.532,
@@ -302324,7 +302324,7 @@
    "kit": "m3-base",
    "name": "heritage-bird-bath",
    "hash": "5e9f5f42a0",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "l",
    "wdh": [
     0.498,
@@ -302741,7 +302741,7 @@
     "metal-iron-mid",
     "pickup"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.56
   },
   {
    "kit": "m3-base",
@@ -308007,7 +308007,7 @@
     "metal-gold",
     "mounted"
    ],
-   "thickRel": 0.4
+   "thickRel": 0.36
   },
   {
    "kit": "m3-base",
@@ -309065,7 +309065,7 @@
    "kit": "m3-base",
    "name": "obelisk-01",
    "hash": "48f0ebe3af",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.257,
@@ -309106,7 +309106,7 @@
    "kit": "m3-base",
    "name": "obelisk-02",
    "hash": "993becdad9",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.286,
@@ -312730,7 +312730,7 @@
    "kit": "m3-base",
    "name": "plinth",
    "hash": "58f5dd967e",
-   "kind": "infra-monument-plinth",
+   "kind": "decor-monument-plinth",
    "size": "l",
    "wdh": [
     0.941,
@@ -313597,7 +313597,7 @@
    "kit": "m3-base",
    "name": "raised-plaque",
    "hash": "8de66e47b4",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.524,
@@ -319397,7 +319397,7 @@
    "kit": "m3-base",
    "name": "staddle-stone-02",
    "hash": "0945dee81d",
-   "kind": "infra-monument-plinth",
+   "kind": "decor-monument-plinth",
    "size": "m",
    "wdh": [
     0.306,
@@ -319698,7 +319698,7 @@
    "kit": "m3-base",
    "name": "statue-base",
    "hash": "93fe932f57",
-   "kind": "infra-monument-plinth",
+   "kind": "decor-monument-plinth",
    "size": "l",
    "wdh": [
     0.914,
@@ -320345,7 +320345,7 @@
    "kit": "m3-base",
    "name": "stone-tomb-01",
    "hash": "702ae62593",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.356,
@@ -320387,7 +320387,7 @@
    "kit": "m3-base",
    "name": "stone-wall-fountain",
    "hash": "a1f4bd3e28",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "l",
    "wdh": [
     0.966,
@@ -321592,7 +321592,7 @@
    "kit": "m3-base",
    "name": "tiered-fountain-01",
    "hash": "648f231fb3",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "l",
    "wdh": [
     1.44,
@@ -329708,7 +329708,7 @@
    "kit": "mint",
    "name": "ashoka-pillar",
    "hash": "77f793f384",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "xl",
    "wdh": [
     0.566,
@@ -332591,7 +332591,7 @@
    "kit": "mint",
    "name": "griffin-creature",
    "hash": "716b24a625",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     1,
@@ -332870,7 +332870,7 @@
    "kit": "mint",
    "name": "kamakura-great-buddha-statue",
    "hash": "6c20137c7f",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "xl",
    "wdh": [
     1.95,
@@ -333475,7 +333475,7 @@
    "kit": "mint",
    "name": "low-poly-egyptian-sphinx",
    "hash": "54c771e033",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "xl",
    "wdh": [
     0.774,
@@ -334187,7 +334187,7 @@
    "kit": "mint",
    "name": "moai-stone-statue",
    "hash": "303261f29a",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "xl",
    "wdh": [
     0.847,
@@ -334265,7 +334265,7 @@
    "kit": "mint",
    "name": "nose-sculpture-study",
    "hash": "88920a4745",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "m",
    "wdh": [
     0.277,
@@ -334502,7 +334502,7 @@
    "tags": [
     "paper-sheet"
    ],
-   "thickRel": 0.59,
+   "thickRel": 0.53,
    "lint": [
     {
      "level": "warning",
@@ -334874,7 +334874,7 @@
    "kit": "mint",
    "name": "pink-plastic-lawn-flamingo",
    "hash": "b393234289",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "m",
    "wdh": [
     0.184,
@@ -336193,7 +336193,7 @@
    "kit": "mint",
    "name": "stone-buddha-garden-statue",
    "hash": "dbb4ae5270",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.599,
@@ -336231,7 +336231,7 @@
    "kit": "mint",
    "name": "stone-garden-fountain",
    "hash": "a6fb365a81",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "m",
    "wdh": [
     0.341,
@@ -336272,7 +336272,7 @@
    "kit": "mint",
    "name": "stone-gargoyle-creature",
    "hash": "7eade63df4",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.72,
@@ -336310,7 +336310,7 @@
    "kit": "mint",
    "name": "stone-gargoyle-statue",
    "hash": "2f3117ca93",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.671,
@@ -336348,7 +336348,7 @@
    "kit": "mint",
    "name": "stone-lion-garden-statue",
    "hash": "6571f75ce0",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.453,
@@ -337335,7 +337335,7 @@
    "kit": "mint",
    "name": "wall-mounted-garden-fountain",
    "hash": "1c4ef6c7a2",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "l",
    "wdh": [
     0.72,
@@ -337677,7 +337677,7 @@
     "textile-rope",
     "wood-light"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.8
   },
   {
    "kit": "mint",
@@ -339152,7 +339152,7 @@
    "kit": "mint",
    "name": "zeus-marble-statue",
    "hash": "083d10ee30",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.515,
@@ -339190,7 +339190,7 @@
    "kit": "mythical",
    "name": "griffin",
    "hash": "395e125bdd",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "xl",
    "wdh": [
     2.523,
@@ -339228,7 +339228,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 2.523 over max 2.5 (infra-monument-statue)"
+     "text": "longest 2.523 over max 2.5 (decor-monument-statue)"
     },
     {
      "level": "warning",
@@ -339241,7 +339241,7 @@
    "kit": "mythical",
    "name": "phoenix",
    "hash": "2d66e49743",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "xl",
    "wdh": [
     1.607,
@@ -344824,7 +344824,7 @@
    "kit": "pm-store",
    "name": "dragon",
    "hash": "b63d88b499",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.664,
@@ -345002,7 +345002,7 @@
     "plastic",
     "pm"
    ],
-   "thickRel": 1.61
+   "thickRel": 1.45
   },
   {
    "kit": "pm-store",
@@ -356592,7 +356592,7 @@
    "collection": "quat-dun",
    "name": "pedestal-2",
    "hash": "712e34ecfb",
-   "kind": "infra-monument-plinth",
+   "kind": "decor-monument-plinth",
    "size": "l",
    "wdh": [
     0.732,
@@ -356633,7 +356633,7 @@
    "collection": "quat-dun",
    "name": "pedestal",
    "hash": "b409e52c17",
-   "kind": "infra-monument-plinth",
+   "kind": "decor-monument-plinth",
    "size": "l",
    "wdh": [
     0.818,
@@ -357442,7 +357442,7 @@
    "collection": "quat-dun",
    "name": "pedestal",
    "hash": "fb10791344",
-   "kind": "infra-monument-plinth",
+   "kind": "decor-monument-plinth",
    "size": "l",
    "wdh": [
     0.818,
@@ -357524,7 +357524,7 @@
    "collection": "quat-dun",
    "name": "statue-horse",
    "hash": "0509ec4f07",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "xl",
    "wdh": [
     0.732,
@@ -372959,7 +372959,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 0.67
+   "thickRel": 0.69
   },
   {
    "kit": "quat-medieval",
@@ -395299,7 +395299,7 @@
    "kit": "quat-ruins",
    "name": "statue-fox",
    "hash": "df04208faa",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.54,
@@ -395339,7 +395339,7 @@
    "kit": "quat-ruins",
    "name": "statue-stag",
    "hash": "d69e18bb94",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "xl",
    "wdh": [
     0.923,
@@ -415239,7 +415239,7 @@
    "collection": "quat-medieval",
    "name": "town-center-2-a",
    "hash": "5abcb34c3d",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "xl",
    "wdh": [
     3.712,
@@ -415283,7 +415283,7 @@
    "collection": "quat-medieval",
    "name": "town-center-2-c",
    "hash": "ccad9c741d",
-   "kind": "infra-monument-fountain",
+   "kind": "decor-monument-fountain",
    "size": "xl",
    "wdh": [
     3.712,
@@ -417205,7 +417205,7 @@
    "kit": "rgp-asia",
    "name": "dragon-ornament",
    "hash": "fd1412bcae",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "m",
    "wdh": [
     0.759,
@@ -417904,13 +417904,13 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 0.65
+   "thickRel": 0.66
   },
   {
    "kit": "rgp-asia",
    "name": "geisha-a",
    "hash": "027fd7c832",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "m",
    "wdh": [
     0.478,
@@ -417952,7 +417952,7 @@
    "kit": "rgp-asia",
    "name": "geisha-b",
    "hash": "1941b9d210",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "m",
    "wdh": [
     0.467,
@@ -452810,7 +452810,7 @@
    "kit": "styloo-school",
    "name": "bust",
    "hash": "2b4605fbf4",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "s",
    "wdh": [
     0.355,
@@ -466576,7 +466576,7 @@
    "kit": "taalei-kit",
    "name": "scarecrow-pumpkin",
    "hash": "ec701d0eef",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.807,
@@ -466645,7 +466645,7 @@
    "kit": "taalei-kit",
    "name": "scarecrow-tattered",
    "hash": "7f0ad12815",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.706,
@@ -466709,7 +466709,7 @@
    "kit": "taalei-kit",
    "name": "scarecrow",
    "hash": "4d863b3935",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.688,
@@ -469584,7 +469584,7 @@
    "kit": "taalei-kit",
    "name": "totem-owl-wood",
    "hash": "67f7a249a6",
-   "kind": "infra-monument-totem",
+   "kind": "decor-monument-totem",
    "size": "l",
    "wdh": [
     0.37,
@@ -469625,7 +469625,7 @@
    "kit": "taalei-kit",
    "name": "totem-owl",
    "hash": "1d79b060de",
-   "kind": "infra-monument-totem",
+   "kind": "decor-monument-totem",
    "size": "l",
    "wdh": [
     0.37,
@@ -469674,7 +469674,7 @@
    "kit": "taalei-kit",
    "name": "totem-raven-wood",
    "hash": "ca22e53b3f",
-   "kind": "infra-monument-totem",
+   "kind": "decor-monument-totem",
    "size": "l",
    "wdh": [
     1.187,
@@ -469715,7 +469715,7 @@
    "kit": "taalei-kit",
    "name": "totem-raven",
    "hash": "fe59fe3048",
-   "kind": "infra-monument-totem",
+   "kind": "decor-monument-totem",
    "size": "l",
    "wdh": [
     1.187,
@@ -469764,7 +469764,7 @@
    "kit": "taalei-kit",
    "name": "totem-thunderbird",
    "hash": "7b94bf5df1",
-   "kind": "infra-monument-totem",
+   "kind": "decor-monument-totem",
    "size": "l",
    "wdh": [
     1.254,
@@ -469814,7 +469814,7 @@
    "kit": "taalei-kit",
    "name": "totem-wood",
    "hash": "7433bb0820",
-   "kind": "infra-monument-totem",
+   "kind": "decor-monument-totem",
    "size": "l",
    "wdh": [
     0.933,
@@ -471774,7 +471774,7 @@
    "kit": "valley",
    "name": "sphinx",
    "hash": "95d1e18491",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "xl",
    "wdh": [
     1.557,
@@ -480180,7 +480180,7 @@
    "collection": "wizp-eastern",
    "name": "grave-a",
    "hash": "e011be378a",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.332,
@@ -480224,7 +480224,7 @@
    "collection": "wizp-eastern",
    "name": "grave-b",
    "hash": "b565fff945",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.35,
@@ -480268,7 +480268,7 @@
    "collection": "wizp-eastern",
    "name": "grave-c",
    "hash": "50c642311e",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.323,
@@ -480312,7 +480312,7 @@
    "collection": "wizp-eastern",
    "name": "grave-d",
    "hash": "ba3d018a75",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.35,
@@ -480483,7 +480483,7 @@
    "collection": "wizp-eastern",
    "name": "graves-a",
    "hash": "f76ee7a9e1",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.846,
@@ -480527,7 +480527,7 @@
    "collection": "wizp-eastern",
    "name": "graves-b",
    "hash": "e2a0053cf0",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.846,
@@ -482786,7 +482786,7 @@
    "collection": "wizp-eastern",
    "name": "statue-frog",
    "hash": "9b815c72f0",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "m",
    "wdh": [
     0.671,
@@ -482827,7 +482827,7 @@
    "collection": "wizp-eastern",
    "name": "statue-monk",
    "hash": "358d76383c",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "l",
    "wdh": [
     0.671,
@@ -485468,7 +485468,7 @@
    "collection": "wizp-grave",
    "name": "statue-mourner",
    "hash": "a1c760ff59",
-   "kind": "infra-monument-statue",
+   "kind": "decor-monument-statue",
    "size": "m",
    "wdh": [
     0.4,
@@ -485550,7 +485550,7 @@
    "collection": "wizp-grave",
    "name": "tomb-a",
    "hash": "bbbcaafa59",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.4,
@@ -485593,7 +485593,7 @@
    "collection": "wizp-grave",
    "name": "tomb-b",
    "hash": "566947b8c0",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.4,
@@ -485636,7 +485636,7 @@
    "collection": "wizp-grave",
    "name": "tomb-obelisk",
    "hash": "1abdbc79d8",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "l",
    "wdh": [
     0.4,
@@ -485679,7 +485679,7 @@
    "collection": "wizp-grave",
    "name": "tombstone-a",
    "hash": "6f20ff119d",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.351,
@@ -485722,7 +485722,7 @@
    "collection": "wizp-grave",
    "name": "tombstone-b",
    "hash": "0a69aab82c",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.483,
@@ -485765,7 +485765,7 @@
    "collection": "wizp-grave",
    "name": "tombstone-c",
    "hash": "a10cb048e5",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.365,
@@ -485808,7 +485808,7 @@
    "collection": "wizp-grave",
    "name": "tombstone-d",
    "hash": "8f3e852ce1",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.411,
@@ -485851,7 +485851,7 @@
    "collection": "wizp-grave",
    "name": "tombstone-e",
    "hash": "95f37bdb98",
-   "kind": "infra-monument-grave",
+   "kind": "decor-monument-grave",
    "size": "m",
    "wdh": [
     0.468,
