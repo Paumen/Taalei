@@ -245,8 +245,8 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 | `M17` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field \| kind:actor-worn-armor-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
 | `M18` | `*` fastener joining `stone`, `bone`, `metal-steel` to `wood` | `part:fastener` | is | `leather` |
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
-| `M24` | `kind:vehicle-water` | `part:sail` | is | `textile-cloth:` |
-| `M25` | `kind:vehicle-water` | `mat:wood` | min | 2 |
+| `M24` | `kind:infra-vehicle-water` | `part:sail` | is | `textile-cloth:` |
+| `M25` | `kind:infra-vehicle-water` | `mat:wood` | min | 2 |
 | `M28` | `kind:householdfurnishing-writing-document-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
 | `M35` | `kind:building-part-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
@@ -300,7 +300,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B38` | `kind:nondurable-food-baked-grain` wheat, straw | model | is | `tan` |
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
 | `B40` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
-| `B42` | `kind:vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
+| `B42` | `kind:infra-vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
 | `B43` | `kind:portable-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
 | `B46` | `kind:householdfurnishing-writing-document-scroll` | `part:text` | is | `slate` |
 | `B47` | `kind:householdfurnishing-writing-document-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
@@ -317,7 +317,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B61` | `kind:nature-flora-tree & !kind:nature-flora-tree-conifer & !kind:nature-flora-tree-palm` | foliage | as `B59`, per canopy blob, to 0.85 at its bottom |
 | `B60` `B62` | the trees of `B59` and `B61` | trunk; for `B62` also branch | UV 0.80 where the foliage starts to 0.20 at the base |
 | `B63` | `kind:nature-terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
-| `B64` `B65` `B66` | `kind:building-whole`; `kind:building-part-wall \| kind:infra-barrier-wall`; `kind:vehicle` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
+| `B64` `B65` `B66` | `kind:building-whole`; `kind:building-part-wall \| kind:infra-barrier-wall`; `kind:infra-vehicle` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
 | `B67` `B68` `B69` | `kind:building-part-roof`; `kind:infra-barrier-fence`; `kind:building-part-wall-door \| kind:infra-route-platform-stilt \| kind:building-part-pillar \| kind:building-part-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
 | `B70` `B74` | `kind:nature-flora & !kind:nature-flora-tree & !kind:nature-flora-fungi & !kind:nature-fauna-coral`; `kind:nature-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
 | `B71` | `kind:nature-flora-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |

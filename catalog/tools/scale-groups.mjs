@@ -42,7 +42,7 @@ const SCALE_TABS = [
       'resource', 'resource-material-metal-raw', 'resource-material-metal-ingot', 'resource-material-metal-key', 'specials-symbol', 'specials-shared', 'device-mechanical-instrument-musical', 'handheldtool-utensil', 'device-mechanical-instrument'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
-  { id: 'vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['vehicle'] },
+  { id: 'infra-vehicle', name: 'Obj transport', file: 'scale-obj-transport.html', branches: ['infra-vehicle'] },
   {
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
     branches: ['actor', 'handheldtool', 'sweep-target', 'device-mechanical-forge',
@@ -88,7 +88,7 @@ const rulerHeight = (kind) =>
     ? SHORT_RULER_HEIGHT
     : undefined;
 
-const WIDE_ROW = new Set(['vehicle-water-ship', 'vehicle-water-boat', 'nature-terrain-mountain']);
+const WIDE_ROW = new Set(['infra-vehicle-water-ship', 'infra-vehicle-water-boat', 'nature-terrain-mountain']);
 
 const SKIP = new Set([
   'ken-pirate/ship-pirate-small', 'ken-pirate/ship-pirate-medium', 'ken-pirate/ship-pirate-large',

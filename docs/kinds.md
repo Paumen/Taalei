@@ -47,8 +47,8 @@ A model enters a top-level kind, or any kind under it, only if it passes that ki
 
 | id | kind | rule |
 |---|---|---|
-| `T19` | `vehicle` | It is a vehicle. |
-| `T20` | `infra` | It is fixed physical infrastructure. |
+| `T19` | `infra-vehicle` | It is a vehicle. |
+| `T20` | `infra`, except `infra-vehicle` | It is fixed physical infrastructure. |
 | `T21` | `handheldtool`, except `handheldtool-weapon-munition` | It has a grip. |
 | `T22` | `handheldtool`, except `handheldtool-weapon-munition` | It is at least twice as long as a Taalei character's hand. |
 | `T24` | `householdfurnishing` | It is a household item. |
