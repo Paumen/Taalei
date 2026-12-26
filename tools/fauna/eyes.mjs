@@ -120,7 +120,7 @@ function place(tris, look, spec) {
       const [reach, ...cells] = spec.clear, mid = (t) => [0, 1, 2].map((k) => (t[0].p[k] + t[1].p[k] + t[2].p[k]) / 3);
       old = new Set(tris.filter((t) => cells.includes(cellOf(t)) && len(sub(mid(t), spot.p)) < (long * reach) / 100));
       old.forEach((t) => gone.add(t));
-      if (!spec.replace) {
+      if (!spec.replace && !spec.paint) {
         tris = tris.filter((t) => !old.has(t));
         const bare = find(tris, side);
         ground = bare.tri;
@@ -133,12 +133,14 @@ function place(tris, look, spec) {
       old.forEach((t) => gone.add(t));
       centre = a.map((x, k) => (x + b[k]) / 2);
       r = (spec.replace * (b[1] - a[1] + b[2] - a[2])) / 4;
+    }
+    if (spec.replace || spec.paint) {
       const near = (t) => Math.min(...t.map((v) => len(sub(v.p, centre))));
       skin = cellOf(tris.filter((t) => !old.has(t)).reduce((m, t) => (near(t) < near(m) ? t : m)));
-      if (spec.paint) {
-        const hide = tris.filter((t) => cellOf(t) === skin && !old.has(t)).flat();
-        painted.push(...[...old].map((t) => t.map((v) => ({ ...v, uv: hide.reduce((m, h) => (len(sub(h.p, v.p)) < len(sub(m.p, v.p)) ? h : m)).uv }))));
-      }
+    }
+    if (spec.paint) {
+      const hide = tris.filter((t) => cellOf(t) === skin && !old.has(t)).flat();
+      painted.push(...[...old].map((t) => t.map((v) => ({ ...v, uv: hide.reduce((m, h) => (len(sub(h.p, v.p)) < len(sub(m.p, v.p)) ? h : m)).uv }))));
     }
     let face;
     if (look.ball) {
