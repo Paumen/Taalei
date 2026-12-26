@@ -39,7 +39,7 @@ window.KENNEY_KITS = [
  {
   "slug": "taalei-kit",
   "url": null,
-  "note": "ornament comes from the Scythian Decoration source zip, which has no licence file and no author named; see kits/workfiles/taalei-kit/ornament-LICENSE.txt."
+  "note": "ornament comes from the Scythian Decoration source zip, which has no licence file and no author named; see kits/workfiles/taalei-kit/ornament-LICENSE.txt. victorian-house is rebuilt from MrChimp2313's CC0 Victorian Style House (Blend Swap 74114)."
  },
  {
   "slug": "props",
