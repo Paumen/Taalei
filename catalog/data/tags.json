@@ -22970,7 +22970,7 @@
    "id": "nondurable-food-animal",
    "name": "Animal food",
    "type": "kind",
-   "description": "Food that comes from an animal: meat, seafood, egg and dairy. Not: prepared meals (→ nondurable-food-meal).",
+   "description": "Food that comes from an animal: meat, seafood, egg and dairy. Veggie patties go with the meat ones. Not: prepared meals (→ nondurable-food-meal).",
    "models": []
   },
   {
@@ -23276,20 +23276,19 @@
     "food-pack-2/chicken",
     "ken-food/turkey",
     "props/roast-a",
-    "food-pack-2/rib-roast",
-    "food-pack-2/meat-chunk",
-    "mint/cartoon-meat-drumstick"
+    "food-pack-2/rib-roast"
    ]
   },
   {
    "id": "nondurable-food-animal-meat-patty",
    "name": "Patty",
    "type": "kind",
-   "description": "A flat round of minced meat: burger patty.",
+   "description": "A flat round patty for a burger, of minced meat or vegetables.",
    "models": [
     "food-pack-2/burger-patty",
     "kay-food/food-ingredient-patty",
-    "styloo-food/patty"
+    "styloo-food/patty",
+    "kay-food/food-ingredient-veggie-patty"
    ]
   },
   {
@@ -23320,7 +23319,8 @@
     "quat-pirate/chicken-leg",
     "quat-food/chicken-leg",
     "food-pack-2/chicken-leg",
-    "props/chicken-leg-a"
+    "props/chicken-leg-a",
+    "mint/cartoon-meat-drumstick"
    ]
   },
   {
@@ -23338,7 +23338,8 @@
     "styloo-food/steak-raw",
     "food-pack-2/t-bone",
     "food-pack-2/porterhouse",
-    "food-pack-2/rib"
+    "food-pack-2/rib",
+    "food-pack-2/meat-chunk"
    ]
   },
   {
@@ -23354,7 +23355,6 @@
     "food-pack-2/garlic",
     "food-pack-2/asparagus",
     "food-pack-2/cucumber",
-    "kay-food/food-ingredient-veggie-patty",
     "kay-mixed/pickle"
    ]
   },
@@ -35819,7 +35819,7 @@
    "id": "nondurable-nonfood-care",
    "name": "Care product",
    "type": "kind",
-   "description": "Personal care, cleaning and medicine: pills, soap, sponges, tissues, makeup, toothbrushes, nail files, razor blades and hand mirrors. Not: other brushes (→ handheldtool-craft-brush).",
+   "description": "Personal care, cleaning and medicine: pills, soap, tissues, makeup, toothbrushes, nail files, razor blades and hand mirrors. Not: other brushes (→ handheldtool-craft-brush).",
    "models": [
     "m3-base/capsule",
     "m3-base/pill-01",
@@ -35836,8 +35836,6 @@
     "makeup/hand-mirror",
     "m3-base/hand-mirror",
     "household/tissue-box",
-    "m3-base/dish-sponge",
-    "m3-base/sponge",
     "makeup/nail-polish",
     "isa-bathroom/toothbrush-blue",
     "isa-bathroom/toothbrush-pink",
@@ -36334,12 +36332,14 @@
    "id": "nondurable-nonfood",
    "name": "Non-food",
    "type": "kind",
-   "description": "Non-durable goods you do not eat or drink, with the holder made for them. The parent holds what fits no child: batteries, light bulbs, a reed diffuser.",
+   "description": "Non-durable goods you do not eat or drink, with the holder made for them. The parent holds what fits no child: batteries, light bulbs, sponges, a reed diffuser.",
    "models": [
     "m3-base/lightbulb",
     "quat-survival/battery",
     "quat-survival/battery-slim",
-    "m3-base/reed-diffuser-01"
+    "m3-base/reed-diffuser-01",
+    "m3-base/dish-sponge",
+    "m3-base/sponge"
    ]
   },
   {
