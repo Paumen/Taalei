@@ -78,7 +78,7 @@ together.
 ## Family run
 
 `pick --family` works groups of related kinds instead of single kinds: a
-parent kind and the kinds under it, such as `food-sweet` with its cane,
+parent kind and the kinds under it, such as `food-confectionery` with its cane,
 chocolate and icecream kinds. Groups hold at most `--max` models (100) and are
 merged up from below `--min` (30) where they fit, and only groups of four or more kinds are drawn; a parent too big is split
 into `<parent>~2`, `~3`, …. Families pick by the same history as single

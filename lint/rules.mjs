@@ -97,12 +97,23 @@ function scaledLimits(limits, tag, scale) {
   return out;
 }
 
-export function attributeKinds(tagId, vars, scales) {
+export function gridKinds(kinds) {
+  const own = [];
+  const walk = (node) => {
+    if (node.grid) own.push(node.id);
+    for (const child of node.children ?? []) walk(child);
+  };
+  for (const root of kinds.kinds) walk(root);
+  return own;
+}
+
+export function attributeKinds(tagId, vars, scales, grid) {
   const [family, ...rest] = tagId.split('-');
   if (`${family}-` === SCALE_PREFIX) {
     return [...scales].filter(([id, at]) => at?.from === id && at.config[rest.join('-')] !== undefined).map(([id]) => id);
   }
-  return vars.attributeKinds?.[family] ?? null;
+  const listed = vars.attributeKinds?.[family] ?? null;
+  return family === 'grid' ? [...grid, ...(listed ?? [])] : listed;
 }
 
 export function scaleTagOf(model) {
@@ -166,11 +177,13 @@ export function buildKindFields(kinds) {
     .map((f) => [f, { value: kinds.defaults[f], from: 'defaults' }]));
   byKind.set(null, defaults);
   for (const [id, fields] of buildLimits(kinds, KIND_FIELDS)) byKind.set(id, fields);
-  const walk = (node) => {
+  const walk = (node, from) => {
+    const grid = node.grid ?? from;
     byKind.get(node.id).leaf = { value: node.children?.length ? 0 : 1 };
-    for (const child of node.children ?? []) walk(child);
+    byKind.get(node.id).grid = { value: grid ? 1 : 0 };
+    for (const child of node.children ?? []) walk(child, grid);
   };
-  for (const root of kinds.kinds) walk(root);
+  for (const root of kinds.kinds) walk(root, false);
   return byKind;
 }
 
@@ -481,6 +494,7 @@ export function buildChecks({ vars, kinds, materials, measures }) {
     bands: buildKindBands(kinds),
     measures: measures.rows,
     kindFields: buildKindFields(kinds),
+    grid: gridKinds(kinds),
   };
 }
 

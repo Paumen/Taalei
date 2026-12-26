@@ -30,6 +30,8 @@
       "taupe",
       "sienna"
      ],
+     "thin.min": 0.012,
+     "bands.max": 7,
      "children": [
       {
        "id": "actor-figure-human",
@@ -50,8 +52,7 @@
        "high.min": 0.35,
        "high.max": 0.8
       }
-     ],
-     "thin.min": 0.012
+     ]
     },
     {
      "id": "actor-worn",
@@ -204,6 +205,9 @@
      "id": "resource-material",
      "longest.min": 0.4,
      "longest.max": 0.6,
+     "band.special-organic": [
+      "tan"
+     ],
      "children": [
       {
        "id": "resource-material-stone",
@@ -214,9 +218,6 @@
          "id": "resource-material-stone-brick",
          "longest.min": 0.2,
          "longest.max": 0.45,
-         "band.special-organic": [
-          "tan"
-         ],
          "thin.min": 0.005
         }
        ]
@@ -235,26 +236,17 @@
            "longest.min": 0.05,
            "longest.max": 0.15
           }
-         },
-         "band.special-organic": [
-          "tan"
-         ]
+         }
         },
         {
          "id": "resource-material-metal-ingot",
          "longest.min": 0.2,
-         "longest.max": 0.3,
-         "band.special-organic": [
-          "tan"
-         ]
+         "longest.max": 0.3
         },
         {
          "id": "resource-material-metal-bar",
          "longest.min": 0.4,
          "longest.max": 0.8,
-         "band.special-organic": [
-          "tan"
-         ],
          "thin.min": 0.012
         },
         {
@@ -287,9 +279,6 @@
          "tpu.max": 10000,
          "palette.paper-cardboard": [
           "amber"
-         ],
-         "band.special-organic": [
-          "tan"
          ]
         },
         {
@@ -302,9 +291,6 @@
          ],
          "palette.paper-cardboard": [
           "amber"
-         ],
-         "band.special-organic": [
-          "tan"
          ]
         },
         {
@@ -371,18 +357,12 @@
            "longest.max": 1.4
           }
          },
-         "band.special-organic": [
-          "tan"
-         ],
          "thin.min": 0.012
         },
         {
          "id": "resource-material-wood-plank",
          "longest.min": 0.45,
          "longest.max": 0.8,
-         "band.special-organic": [
-          "tan"
-         ],
          "thin.min": 0.005
         }
        ]
@@ -401,9 +381,6 @@
          "tpu.max": 10000,
          "palette.paper-cardboard": [
           "amber"
-         ],
-         "band.special-organic": [
-          "tan"
          ]
         },
         {
@@ -415,18 +392,12 @@
         {
          "id": "resource-material-textile-hide",
          "longest.min": 0.5,
-         "longest.max": 1.2,
-         "band.special-organic": [
-          "tan"
-         ]
+         "longest.max": 1.2
         }
        ]
       },
       {
        "id": "resource-material-crop",
-       "band.special-organic": [
-        "tan"
-       ],
        "children": [
         {
          "id": "resource-material-crop-wheat",
@@ -523,9 +494,6 @@
        ],
        "palette.paper-cardboard": [
         "amber"
-       ],
-       "band.special-organic": [
-        "tan"
        ]
       },
       {
@@ -540,203 +508,10 @@
      ]
     },
     {
-     "id": "resource-consumable",
-     "longest.min": 0.05,
-     "longest.max": 0.25,
-     "thin.min": 0.005,
-     "children": [
-      {
-       "id": "resource-consumable-care",
-       "longest.max": 0.35,
-       "longest.min": 0.1
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "decor",
-   "tpu.max": 5000,
-   "longest.min": 0.2,
-   "longest.max": 1.45,
-   "thin.min": 0.012,
-   "children": [
-    {
-     "id": "decor-pictureframe",
-     "longest.min": 0.2,
-     "longest.max": 0.6
-    },
-    {
-     "id": "decor-mount",
-     "longest.min": 0.25,
-     "longest.max": 0.6,
-     "tpu.max": 7000,
-     "band.ceramic": [
-      "ivory"
-     ]
-    },
-    {
-     "id": "decor-easel",
-     "longest.min": 0.6,
-     "longest.max": 0.9,
-     "scale": {
-      "small": 0.25
-     },
+     "id": "resource-careproduct",
+     "longest.max": 0.35,
+     "longest.min": 0.1,
      "thin.min": 0.005
-    },
-    {
-     "id": "decor-globe",
-     "longest.min": 0.3,
-     "longest.max": 0.8,
-     "palette.stone-rock": [
-      "nickel"
-     ]
-    },
-    {
-     "id": "decor-birdhouse",
-     "longest.min": 0.3,
-     "longest.max": 0.45,
-     "band.ceramic": [
-      "ivory"
-     ]
-    },
-    {
-     "id": "decor-lattice",
-     "longest.min": 0.8,
-     "longest.max": 1.2
-    },
-    {
-     "id": "decor-seasonal",
-     "longest.min": 0.3,
-     "longest.max": 1.4,
-     "thin.min": 0.005,
-     "children": [
-      {
-       "id": "decor-seasonal-wreath",
-       "longest.min": 0.35,
-       "longest.max": 0.6,
-       "tpu.max": 10000,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "decor-seasonal-gift",
-       "longest.min": 0.15,
-       "longest.max": 0.45,
-       "palette.paper-sheet": [
-        "amber"
-       ]
-      },
-      {
-       "id": "decor-seasonal-gingerbread",
-       "longest.min": 0.2,
-       "longest.max": 0.5,
-       "bands.max": 6
-      },
-      {
-       "id": "decor-seasonal-candycane",
-       "longest.min": 0.15,
-       "longest.max": 0.2
-      },
-      {
-       "id": "decor-seasonal-halloween",
-       "longest.min": 0.3,
-       "longest.max": 1.8
-      },
-      {
-       "id": "decor-seasonal-snow",
-       "longest.min": 0.05,
-       "longest.max": 0.9,
-       "seethrough": true
-      }
-     ]
-    },
-    {
-     "id": "decor-monument",
-     "children": [
-      {
-       "id": "decor-monument-statue",
-       "longest.min": 0.1,
-       "longest.max": 2.5,
-       "thin.min": 0.005,
-       "tpu.max": 10000
-      },
-      {
-       "id": "decor-monument-grave",
-       "longest.min": 0.45,
-       "longest.max": 1.2,
-       "mat.metal": [
-        "metal-iron-mid",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "thin.min": 0.026,
-       "tpu.max": 2500
-      },
-      {
-       "id": "decor-monument-fountain",
-       "high.min": 0.25,
-       "high.max": 3,
-       "thin.min": 0.026
-      },
-      {
-       "id": "decor-monument-plinth",
-       "longest.min": 0.45,
-       "longest.max": 1.2,
-       "thin.min": 0.026
-      },
-      {
-       "id": "decor-monument-totem",
-       "longest.min": 1.2,
-       "longest.max": 1.8,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "thin.min": 0.026
-      },
-      {
-       "id": "decor-monument-altar",
-       "longest.min": 0.8,
-       "longest.max": 1.8,
-       "thin.min": 0.026
-      }
-     ]
-    },
-    {
-     "id": "decor-fire",
-     "children": [
-      {
-       "id": "decor-fire-candle",
-       "high.min": 0.1,
-       "high.max": 0.35,
-       "scale": {
-        "big": 2
-       },
-       "band.ceramic": [
-        "ivory"
-       ]
-      },
-      {
-       "id": "decor-fire-brazier",
-       "longest.min": 0.3,
-       "longest.max": 0.7,
-       "band.ceramic": [
-        "ivory"
-       ]
-      }
-     ]
     }
    ]
   },
@@ -750,20 +525,20 @@
      "id": "infra-marker",
      "longest.min": 1,
      "longest.max": 1.8,
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "palette.textile-cloth-dark": [
+      "hunter"
+     ],
      "children": [
       {
        "id": "infra-marker-mailbox",
        "longest.min": 0.6,
-       "longest.max": 0.9,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ]
+       "longest.max": 0.9
       },
       {
        "id": "infra-marker-flag",
@@ -781,31 +556,13 @@
         "small": 0.5,
         "big": 2
        },
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ]
+       "thin.min": 0.005
       },
       {
        "id": "infra-marker-sign",
        "longest.min": 0.45,
        "longest.max": 1.2,
        "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
        "children": [
         {
          "id": "infra-marker-sign-road",
@@ -860,16 +617,7 @@
        "scale": {
         "big": 2
        },
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ]
+       "thin.min": 0.005
       },
       {
        "id": "infra-marker-banner",
@@ -878,59 +626,9 @@
        "thin.min": 0.012,
        "scale": {
         "big": 2
-       },
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ]
+       }
       }
      ]
-    },
-    {
-     "id": "infra-platform",
-     "longest.min": 0.6,
-     "longest.max": 1.6,
-     "children": [
-      {
-       "id": "infra-platform-deck",
-       "thin.min": 0.012
-      },
-      {
-       "id": "infra-platform-dock",
-       "longest.min": 1.6,
-       "longest.max": 6,
-       "thin.min": 0.012
-      },
-      {
-       "id": "infra-platform-catwalk",
-       "longest.min": 0.45,
-       "longest.max": 0.7
-      },
-      {
-       "id": "infra-platform-stilt",
-       "longest.min": 0.7,
-       "longest.max": 2,
-       "thin.min": 0.012,
-       "bands.max": 6
-      }
-     ]
-    },
-    {
-     "id": "infra-skatepark",
-     "longest.min": 0.6,
-     "longest.max": 5.5,
-     "mat.metal": [
-      "metal-steel",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "thin.min": 0.012,
-     "tpu.max": 2500
     },
     {
      "id": "infra-publicutility",
@@ -965,60 +663,65 @@
        "longest.max": 1.2
       },
       {
-       "id": "infra-publicutility-hydrant",
-       "longest.min": 0.3,
-       "longest.max": 0.45,
-       "thin.min": 0.005
-      },
-      {
        "id": "infra-publicutility-solar",
        "longest.min": 0.9,
        "longest.max": 1.6
       },
       {
-       "id": "infra-publicutility-well",
-       "longest.min": 0.8,
-       "longest.max": 1.2,
-       "scale": {
-        "big": 2
-       },
-       "bands.max": 6,
-       "band.ceramic": [
-        "sienna"
-       ],
-       "thin.min": 0.012
-      },
-      {
        "id": "infra-publicutility-electricity"
       },
       {
-       "id": "infra-publicutility-light",
-       "longest.min": 0.5,
-       "longest.max": 0.9,
+       "id": "infra-publicutility-streetfurniture",
        "children": [
         {
-         "id": "infra-publicutility-light-street",
-         "longest.min": 0.8,
-         "longest.max": 1.6,
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-iron-mid",
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ]
+         "id": "infra-publicutility-streetfurniture-hydrant",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "thin.min": 0.005
         },
         {
-         "id": "infra-publicutility-light-stonelantern",
-         "longest.min": 0.5,
-         "longest.max": 0.8,
-         "mat.metal": [
-          "metal-iron-mid",
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
+         "id": "infra-publicutility-streetfurniture-well",
+         "longest.min": 0.8,
+         "longest.max": 1.2,
+         "scale": {
+          "big": 2
+         },
+         "bands.max": 6,
+         "band.ceramic": [
+          "sienna"
          ],
-         "thin.min": 0.005
+         "thin.min": 0.012
+        },
+        {
+         "id": "infra-publicutility-streetfurniture-light",
+         "longest.min": 0.5,
+         "longest.max": 0.9,
+         "children": [
+          {
+           "id": "infra-publicutility-streetfurniture-light-street",
+           "longest.min": 0.8,
+           "longest.max": 1.6,
+           "thin.min": 0.005,
+           "mat.metal": [
+            "metal-iron-mid",
+            "metal-steel",
+            "metal-gold",
+            "metal-copper"
+           ]
+          },
+          {
+           "id": "infra-publicutility-streetfurniture-light-stonelantern",
+           "longest.min": 0.5,
+           "longest.max": 0.8,
+           "mat.metal": [
+            "metal-iron-mid",
+            "metal-steel",
+            "metal-gold",
+            "metal-copper"
+           ],
+           "thin.min": 0.005
+          }
+         ]
         }
        ]
       }
@@ -1077,12 +780,14 @@
       {
        "id": "infra-route-tunnel",
        "high.min": 0.45,
-       "high.max": 1.4
+       "high.max": 1.4,
+       "grid": true
       },
       {
        "id": "infra-route-ramp",
        "longest.min": 0.5,
-       "longest.max": 1.6
+       "longest.max": 1.6,
+       "grid": true
       },
       {
        "id": "infra-route-fixedladder",
@@ -1094,6 +799,49 @@
          "longest.max": 2.4
         }
        }
+      },
+      {
+       "id": "infra-route-platform",
+       "longest.min": 0.6,
+       "longest.max": 1.6,
+       "grid": true,
+       "children": [
+        {
+         "id": "infra-route-platform-deck",
+         "thin.min": 0.012
+        },
+        {
+         "id": "infra-route-platform-dock",
+         "longest.min": 1.6,
+         "longest.max": 6,
+         "thin.min": 0.012
+        },
+        {
+         "id": "infra-route-platform-catwalk",
+         "longest.min": 0.45,
+         "longest.max": 0.7
+        },
+        {
+         "id": "infra-route-platform-stilt",
+         "longest.min": 0.7,
+         "longest.max": 2,
+         "thin.min": 0.012,
+         "bands.max": 6
+        },
+        {
+         "id": "infra-route-platform-skatepark",
+         "longest.min": 0.6,
+         "longest.max": 5.5,
+         "mat.metal": [
+          "metal-steel",
+          "metal-gold",
+          "metal-copper"
+         ],
+         "thin.min": 0.012,
+         "tpu.max": 2500,
+         "grid": false
+        }
+       ]
       }
      ]
     },
@@ -1231,6 +979,7 @@
          "id": "infra-barrier-gate-gateway",
          "high.min": 0.9,
          "high.max": 3,
+         "grid": true,
          "children": [
           {
            "id": "infra-barrier-gate-gateway-torii",
@@ -1274,27 +1023,65 @@
      ]
     },
     {
-     "id": "infra-contraption",
+     "id": "infra-monument",
+     "longest.min": 0.2,
+     "longest.max": 1.45,
      "children": [
       {
-       "id": "infra-contraption-puzzle",
-       "longest.min": 0.2,
-       "longest.max": 1.4,
-       "thin.min": 0.012
+       "id": "infra-monument-statue",
+       "longest.min": 0.1,
+       "longest.max": 2.5,
+       "thin.min": 0.005,
+       "tpu.max": 10000
       },
       {
-       "id": "infra-contraption-trap",
+       "id": "infra-monument-grave",
        "longest.min": 0.45,
+       "longest.max": 1.2,
+       "mat.metal": [
+        "metal-iron-mid",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "thin.min": 0.026,
+       "tpu.max": 2500
+      },
+      {
+       "id": "infra-monument-fountain",
+       "high.min": 0.25,
+       "high.max": 3,
+       "thin.min": 0.026
+      },
+      {
+       "id": "infra-monument-plinth",
+       "longest.min": 0.45,
+       "longest.max": 1.2,
+       "thin.min": 0.026
+      },
+      {
+       "id": "infra-monument-totem",
+       "longest.min": 1.2,
        "longest.max": 1.8,
        "mat.metal": [
         "metal-steel",
-        "metal-iron-dark"
-       ]
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "thin.min": 0.026
       },
       {
-       "id": "infra-contraption-execution",
-       "longest.min": 0.5,
-       "longest.max": 2.5
+       "id": "infra-monument-altar",
+       "longest.min": 0.8,
+       "longest.max": 1.8,
+       "thin.min": 0.026
       }
      ]
     }
@@ -1537,29 +1324,6 @@
    "thin.min": 0.012,
    "tpu.max": 5000,
    "children": [
-    {
-     "id": "food-sweet",
-     "longest.min": 0.1,
-     "longest.max": 0.2,
-     "children": [
-      {
-       "id": "food-sweet-chocolate",
-       "longest.min": 0.1,
-       "longest.max": 0.15
-      },
-      {
-       "id": "food-sweet-icecream",
-       "longest.min": 0.15,
-       "longest.max": 0.25
-      },
-      {
-       "id": "food-sweet-lollipop",
-       "longest.min": 0.15,
-       "longest.max": 0.2,
-       "thin.min": 0.005
-      }
-     ]
-    },
     {
      "id": "food-meal",
      "longest.min": 0.15,
@@ -1954,6 +1718,29 @@
        ]
       }
      ]
+    },
+    {
+     "id": "food-confectionery",
+     "longest.min": 0.1,
+     "longest.max": 0.2,
+     "children": [
+      {
+       "id": "food-confectionery-chocolate",
+       "longest.min": 0.1,
+       "longest.max": 0.15
+      },
+      {
+       "id": "food-confectionery-icecream",
+       "longest.min": 0.15,
+       "longest.max": 0.25
+      },
+      {
+       "id": "food-confectionery-lollipop",
+       "longest.min": 0.15,
+       "longest.max": 0.2,
+       "thin.min": 0.005
+      }
+     ]
     }
    ]
   },
@@ -2180,67 +1967,6 @@
      ]
     },
     {
-     "id": "device-commercialmachine",
-     "children": [
-      {
-       "id": "device-commercialmachine-kiosk",
-       "bands.max": 6,
-       "longest.min": 0.6,
-       "longest.max": 1,
-       "seethrough": true
-      },
-      {
-       "id": "device-commercialmachine-arcade",
-       "longest.min": 0.9,
-       "longest.max": 1.2,
-       "bands.max": 6,
-       "thin.min": 0.026,
-       "seethrough": true
-      },
-      {
-       "id": "device-commercialmachine-transaction",
-       "longest.min": 0.35,
-       "longest.max": 1.2
-      }
-     ]
-    },
-    {
-     "id": "device-workmachine",
-     "longest.min": 0.4,
-     "longest.max": 7,
-     "children": [
-      {
-       "id": "device-workmachine-line",
-       "longest.min": 0.5,
-       "longest.max": 2.5,
-       "children": [
-        {
-         "id": "device-workmachine-line-conveyor",
-         "longest.min": 0.5,
-         "longest.max": 1.2,
-         "tpu.max": 5000
-        },
-        {
-         "id": "device-workmachine-line-station",
-         "longest.min": 0.8,
-         "longest.max": 1.4
-        },
-        {
-         "id": "device-workmachine-line-carwash",
-         "longest.min": 0.7,
-         "longest.max": 1.2,
-         "tpu.max": 5000
-        }
-       ]
-      },
-      {
-       "id": "device-workmachine-controlterminal",
-       "longest.min": 0.5,
-       "longest.max": 1.4
-      }
-     ]
-    },
-    {
      "id": "device-mechanical",
      "children": [
       {
@@ -2413,6 +2139,100 @@
          ]
         }
        ]
+      },
+      {
+       "id": "device-mechanical-contraption",
+       "longest.min": 1,
+       "longest.max": 3,
+       "tpu.max": 5000,
+       "children": [
+        {
+         "id": "device-mechanical-contraption-puzzle",
+         "longest.min": 0.2,
+         "longest.max": 1.4,
+         "thin.min": 0.012
+        },
+        {
+         "id": "device-mechanical-contraption-trap",
+         "longest.min": 0.45,
+         "longest.max": 1.8,
+         "mat.metal": [
+          "metal-steel",
+          "metal-iron-dark"
+         ]
+        },
+        {
+         "id": "device-mechanical-contraption-execution",
+         "longest.min": 0.5,
+         "longest.max": 2.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "device-machine",
+     "children": [
+      {
+       "id": "device-machine-public",
+       "children": [
+        {
+         "id": "device-machine-public-kiosk",
+         "bands.max": 6,
+         "longest.min": 0.6,
+         "longest.max": 1,
+         "seethrough": true
+        },
+        {
+         "id": "device-machine-public-arcade",
+         "longest.min": 0.9,
+         "longest.max": 1.2,
+         "bands.max": 6,
+         "thin.min": 0.026,
+         "seethrough": true
+        },
+        {
+         "id": "device-machine-public-transaction",
+         "longest.min": 0.35,
+         "longest.max": 1.2
+        }
+       ]
+      },
+      {
+       "id": "device-machine-work",
+       "longest.min": 0.4,
+       "longest.max": 7,
+       "children": [
+        {
+         "id": "device-machine-work-line",
+         "longest.min": 0.5,
+         "longest.max": 2.5,
+         "children": [
+          {
+           "id": "device-machine-work-line-conveyor",
+           "longest.min": 0.5,
+           "longest.max": 1.2,
+           "tpu.max": 5000
+          },
+          {
+           "id": "device-machine-work-line-station",
+           "longest.min": 0.8,
+           "longest.max": 1.4
+          },
+          {
+           "id": "device-machine-work-line-carwash",
+           "longest.min": 0.7,
+           "longest.max": 1.2,
+           "tpu.max": 5000
+          }
+         ]
+        },
+        {
+         "id": "device-machine-work-controlterminal",
+         "longest.min": 0.5,
+         "longest.max": 1.4
+        }
+       ]
       }
      ]
     }
@@ -2424,77 +2244,6 @@
    "longest.min": 0.8,
    "longest.max": 1.2,
    "children": [
-    {
-     "id": "sports-sport",
-     "longest.min": 0.6,
-     "longest.max": 1.2,
-     "children": [
-      {
-       "id": "sports-sport-ball",
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "thin.min": 0.005,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ]
-      },
-      {
-       "id": "sports-sport-gear",
-       "longest.min": 0.2,
-       "longest.max": 2,
-       "thin.min": 0.005,
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "children": [
-        {
-         "id": "sports-sport-gear-gym",
-         "longest.min": 0.15,
-         "longest.max": 0.7
-        },
-        {
-         "id": "sports-sport-gear-handheld"
-        },
-        {
-         "id": "sports-sport-gear-bowling"
-        }
-       ]
-      },
-      {
-       "id": "sports-sport-target",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
-       "band": [
-        "ivory"
-       ],
-       "scale": {
-        "small": {
-         "longest.min": 0.15,
-         "longest.max": 0.45
-        }
-       },
-       "thin.min": 0.012
-      },
-      {
-       "id": "sports-sport-dummy",
-       "longest.min": 0.6,
-       "longest.max": 0.9,
-       "thin.min": 0.005,
-       "bands.max": 8
-      },
-      {
-       "id": "sports-sport-trophy",
-       "longest.min": 0.2,
-       "longest.max": 0.45
-      },
-      {
-       "id": "sports-sport-watersport",
-       "longest.min": 0.2,
-       "longest.max": 2,
-       "thin.min": 0.012
-      }
-     ]
-    },
     {
      "id": "sports-play",
      "children": [
@@ -2542,6 +2291,77 @@
        ]
       }
      ]
+    },
+    {
+     "id": "sports-equipment",
+     "longest.min": 0.6,
+     "longest.max": 1.2,
+     "children": [
+      {
+       "id": "sports-equipment-ball",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ]
+      },
+      {
+       "id": "sports-equipment-gear",
+       "longest.min": 0.2,
+       "longest.max": 2,
+       "thin.min": 0.005,
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ],
+       "children": [
+        {
+         "id": "sports-equipment-gear-gym",
+         "longest.min": 0.15,
+         "longest.max": 0.7
+        },
+        {
+         "id": "sports-equipment-gear-handheld"
+        },
+        {
+         "id": "sports-equipment-gear-bowling"
+        }
+       ]
+      },
+      {
+       "id": "sports-equipment-target",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "band": [
+        "ivory"
+       ],
+       "scale": {
+        "small": {
+         "longest.min": 0.15,
+         "longest.max": 0.45
+        }
+       },
+       "thin.min": 0.012
+      },
+      {
+       "id": "sports-equipment-dummy",
+       "longest.min": 0.6,
+       "longest.max": 0.9,
+       "thin.min": 0.005,
+       "bands.max": 8
+      },
+      {
+       "id": "sports-equipment-trophy",
+       "longest.min": 0.2,
+       "longest.max": 0.45
+      },
+      {
+       "id": "sports-equipment-watersport",
+       "longest.min": 0.2,
+       "longest.max": 2,
+       "thin.min": 0.012
+      }
+     ]
     }
    ]
   },
@@ -2551,6 +2371,13 @@
    "children": [
     {
      "id": "householdfurnishing-softfurnishing",
+     "band.ceramic": [
+      "ivory"
+     ],
+     "thin.min": 0.012,
+     "band.textile-cloth": [
+      "sienna"
+     ],
      "children": [
       {
        "id": "householdfurnishing-softfurnishing-rug",
@@ -2560,67 +2387,39 @@
         "small": 0.5,
         "big": 2
        },
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
        "tpu.max": 2500
       },
       {
        "id": "householdfurnishing-softfurnishing-mat",
        "longest.min": 0.3,
-       "longest.max": 0.6,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
+       "longest.max": 0.6
       },
       {
        "id": "householdfurnishing-softfurnishing-curtain",
        "longest.min": 0.6,
-       "longest.max": 1,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
+       "longest.max": 1
       },
       {
        "id": "householdfurnishing-softfurnishing-pillow",
        "longest.min": 0.3,
-       "longest.max": 0.4,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
+       "longest.max": 0.4
       }
      ]
     },
     {
      "id": "householdfurnishing-furniture",
+     "band.ceramic": [
+      "ivory"
+     ],
+     "thin.min": 0.012,
+     "band.textile-cloth": [
+      "sienna"
+     ],
      "children": [
       {
        "id": "householdfurnishing-furniture-bed",
        "longest.min": 0.7,
        "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
        "children": [
         {
          "id": "householdfurnishing-furniture-bed-king",
@@ -2638,13 +2437,6 @@
        "id": "householdfurnishing-furniture-table",
        "high.min": 0.3,
        "high.max": 0.4,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
        "children": [
         {
          "id": "householdfurnishing-furniture-table-square",
@@ -2676,14 +2468,7 @@
       {
        "id": "householdfurnishing-furniture-mirror",
        "longest.min": 0.2,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
+       "longest.max": 1.2
       },
       {
        "id": "householdfurnishing-furniture-seating",
@@ -2692,13 +2477,6 @@
          "id": "householdfurnishing-furniture-seating-chair",
          "longest.min": 0.35,
          "longest.max": 0.5,
-         "band.textile-cloth": [
-          "sienna"
-         ],
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "ivory"
-         ],
          "children": [
           {
            "id": "householdfurnishing-furniture-seating-chair-desk",
@@ -2715,26 +2493,12 @@
         {
          "id": "householdfurnishing-furniture-seating-sofa",
          "high.min": 0.35,
-         "high.max": 0.5,
-         "band.textile-cloth": [
-          "sienna"
-         ],
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "ivory"
-         ]
+         "high.max": 0.5
         },
         {
          "id": "householdfurnishing-furniture-seating-stool",
          "longest.min": 0.2,
          "longest.max": 0.3,
-         "band.textile-cloth": [
-          "sienna"
-         ],
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "ivory"
-         ],
          "children": [
           {
            "id": "householdfurnishing-furniture-seating-stool-bar",
@@ -2752,13 +2516,6 @@
          "id": "householdfurnishing-furniture-seating-bench",
          "high.min": 0.25,
          "high.max": 0.6,
-         "band.textile-cloth": [
-          "sienna"
-         ],
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "ivory"
-         ],
          "children": [
           {
            "id": "householdfurnishing-furniture-seating-bench-backrest",
@@ -2781,13 +2538,6 @@
          "id": "householdfurnishing-furniture-storage-rack",
          "longest.min": 0.3,
          "longest.max": 2.1,
-         "band.textile-cloth": [
-          "sienna"
-         ],
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "ivory"
-         ],
          "children": [
           {
            "id": "householdfurnishing-furniture-storage-rack-coat",
@@ -2804,51 +2554,23 @@
         {
          "id": "householdfurnishing-furniture-storage-shelf",
          "longest.min": 0.3,
-         "longest.max": 0.85,
-         "band.textile-cloth": [
-          "sienna"
-         ],
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "ivory"
-         ]
+         "longest.max": 0.85
         },
         {
          "id": "householdfurnishing-furniture-storage-dresser",
          "longest.min": 0.45,
-         "longest.max": 1,
-         "band.textile-cloth": [
-          "sienna"
-         ],
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "ivory"
-         ]
+         "longest.max": 1
         },
         {
          "id": "householdfurnishing-furniture-storage-bookcase",
          "longest.min": 0.4,
          "longest.max": 1.2,
-         "band.textile-cloth": [
-          "sienna"
-         ],
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "ivory"
-         ],
          "seethrough": true
         },
         {
          "id": "householdfurnishing-furniture-storage-wardrobe",
          "longest.min": 0.6,
-         "longest.max": 0.9,
-         "band.textile-cloth": [
-          "sienna"
-         ],
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "ivory"
-         ]
+         "longest.max": 0.9
         },
         {
          "id": "householdfurnishing-furniture-storage-shopfitting",
@@ -2857,10 +2579,6 @@
          "band.textile-cloth": [
           "sienna",
           "camel",
-          "ivory"
-         ],
-         "thin.min": 0.012,
-         "band.ceramic": [
           "ivory"
          ],
          "bands.max": 6,
@@ -2872,33 +2590,25 @@
     },
     {
      "id": "householdfurnishing-light",
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "ivory"
+     ],
      "children": [
       {
        "id": "householdfurnishing-light-table",
        "longest.min": 0.2,
-       "longest.max": 0.35,
-       "thin.min": 0.005,
-       "band.ceramic": [
-        "ivory"
-       ]
+       "longest.max": 0.35
       },
       {
        "id": "householdfurnishing-light-lantern",
        "longest.min": 0.25,
-       "longest.max": 0.5,
-       "thin.min": 0.005,
-       "band.ceramic": [
-        "ivory"
-       ]
+       "longest.max": 0.5
       },
       {
        "id": "householdfurnishing-light-ceiling",
        "longest.min": 0.2,
        "longest.max": 0.7,
-       "thin.min": 0.005,
-       "band.ceramic": [
-        "ivory"
-       ],
        "children": [
         {
          "id": "householdfurnishing-light-ceiling-chandelier",
@@ -2910,19 +2620,263 @@
       {
        "id": "householdfurnishing-light-wall",
        "longest.min": 0.25,
-       "longest.max": 0.5,
-       "thin.min": 0.005,
+       "longest.max": 0.5
+      },
+      {
+       "id": "householdfurnishing-light-floor",
+       "longest.min": 0.6,
+       "longest.max": 0.8
+      }
+     ]
+    },
+    {
+     "id": "householdfurnishing-decor",
+     "tpu.max": 5000,
+     "longest.min": 0.2,
+     "longest.max": 1.45,
+     "thin.min": 0.012,
+     "children": [
+      {
+       "id": "householdfurnishing-decor-pictureframe",
+       "longest.min": 0.2,
+       "longest.max": 0.6
+      },
+      {
+       "id": "householdfurnishing-decor-mount",
+       "longest.min": 0.25,
+       "longest.max": 0.6,
+       "tpu.max": 7000,
        "band.ceramic": [
         "ivory"
        ]
       },
       {
-       "id": "householdfurnishing-light-floor",
+       "id": "householdfurnishing-decor-easel",
        "longest.min": 0.6,
+       "longest.max": 0.9,
+       "scale": {
+        "small": 0.25
+       },
+       "thin.min": 0.005
+      },
+      {
+       "id": "householdfurnishing-decor-globe",
+       "longest.min": 0.3,
        "longest.max": 0.8,
+       "palette.stone-rock": [
+        "nickel"
+       ]
+      },
+      {
+       "id": "householdfurnishing-decor-birdhouse",
+       "longest.min": 0.3,
+       "longest.max": 0.45,
+       "band.ceramic": [
+        "ivory"
+       ]
+      },
+      {
+       "id": "householdfurnishing-decor-lattice",
+       "longest.min": 0.8,
+       "longest.max": 1.2
+      },
+      {
+       "id": "householdfurnishing-decor-seasonal",
+       "longest.min": 0.3,
+       "longest.max": 1.4,
+       "thin.min": 0.005,
+       "bands.max": 6,
+       "children": [
+        {
+         "id": "householdfurnishing-decor-seasonal-wreath",
+         "longest.min": 0.35,
+         "longest.max": 0.6,
+         "tpu.max": 10000,
+         "thin.min": 0.012,
+         "band.ceramic": [
+          "ivory"
+         ]
+        },
+        {
+         "id": "householdfurnishing-decor-seasonal-gift",
+         "longest.min": 0.15,
+         "longest.max": 0.45,
+         "palette.paper-sheet": [
+          "amber"
+         ]
+        },
+        {
+         "id": "householdfurnishing-decor-seasonal-gingerbread",
+         "longest.min": 0.2,
+         "longest.max": 0.5
+        },
+        {
+         "id": "householdfurnishing-decor-seasonal-candycane",
+         "longest.min": 0.15,
+         "longest.max": 0.2
+        },
+        {
+         "id": "householdfurnishing-decor-seasonal-halloween",
+         "longest.min": 0.3,
+         "longest.max": 1.8
+        },
+        {
+         "id": "householdfurnishing-decor-seasonal-snow",
+         "longest.min": 0.05,
+         "longest.max": 0.9,
+         "seethrough": true
+        }
+       ]
+      },
+      {
+       "id": "householdfurnishing-decor-fire",
+       "children": [
+        {
+         "id": "householdfurnishing-decor-fire-candle",
+         "high.min": 0.1,
+         "high.max": 0.35,
+         "scale": {
+          "big": 2
+         },
+         "band.ceramic": [
+          "ivory"
+         ]
+        },
+        {
+         "id": "householdfurnishing-decor-fire-brazier",
+         "longest.min": 0.3,
+         "longest.max": 0.7,
+         "band.ceramic": [
+          "ivory"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "householdfurnishing-writing",
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "householdfurnishing-writing-board",
        "thin.min": 0.005,
        "band.ceramic": [
         "ivory"
+       ],
+       "longest.min": 0.3,
+       "longest.max": 1.4,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "scale": {
+        "small": 0.4,
+        "big": 2
+       },
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ]
+      },
+      {
+       "id": "householdfurnishing-writing-supplies",
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold"
+       ],
+       "palette.wax": [
+        "sienna",
+        "terracotta",
+        "amber",
+        "hunter",
+        "moss",
+        "azure",
+        "basalt"
+       ],
+       "children": [
+        {
+         "id": "householdfurnishing-writing-supplies-tools",
+         "longest.min": 0.05,
+         "longest.max": 0.5,
+         "tpu.max": 10000
+        },
+        {
+         "id": "householdfurnishing-writing-supplies-office",
+         "longest.min": 0.05,
+         "longest.max": 0.3
+        }
+       ]
+      },
+      {
+       "id": "householdfurnishing-writing-document",
+       "longest.min": 0.2,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "children": [
+        {
+         "id": "householdfurnishing-writing-document-book",
+         "longest.min": 0.15,
+         "longest.max": 0.45,
+         "thin.min": 0.012,
+         "band": [
+          "bark",
+          "sienna",
+          "hunter",
+          "slate"
+         ],
+         "band.textile-cloth": [
+          "ivory"
+         ],
+         "children": [
+          {
+           "id": "householdfurnishing-writing-document-book-closed",
+           "longest.min": 0.15,
+           "longest.max": 0.2,
+           "scale": {
+            "small": {
+             "longest.min": 0.15,
+             "longest.max": 0.25
+            }
+           },
+           "thin.min": 0.005
+          },
+          {
+           "id": "householdfurnishing-writing-document-book-open",
+           "longest.min": 0.2,
+           "longest.max": 0.35,
+           "thin.min": 0.005
+          }
+         ]
+        },
+        {
+         "id": "householdfurnishing-writing-document-scroll",
+         "longest.min": 0.2,
+         "longest.max": 0.45,
+         "band.paper": [
+          "ivory"
+         ],
+         "band.textile-cloth": [
+          "ivory"
+         ],
+         "children": [
+          {
+           "id": "householdfurnishing-writing-document-scroll-rolled",
+           "longest.min": 0.2,
+           "longest.max": 0.4
+          },
+          {
+           "id": "householdfurnishing-writing-document-scroll-open",
+           "longest.min": 0.35,
+           "longest.max": 0.6
+          }
+         ]
+        }
        ]
       }
      ]
@@ -2942,6 +2896,7 @@
        "id": "buildpart-wall-unit",
        "high.min": 0.5,
        "high.max": 1.2,
+       "grid": true,
        "children": [
         {
          "id": "buildpart-wall-unit-doorway",
@@ -2966,7 +2921,34 @@
       {
        "id": "buildpart-wall-doorway",
        "high.min": 0.9,
-       "high.max": 1.4
+       "high.max": 1.4,
+       "grid": true
+      },
+      {
+       "id": "buildpart-wall-door",
+       "high.min": 0.6,
+       "high.max": 1.2,
+       "children": [
+        {
+         "id": "buildpart-wall-door-trap",
+         "longest.min": 0.6,
+         "longest.max": 0.9,
+         "scale": {
+          "big": 2
+         }
+        },
+        {
+         "id": "buildpart-wall-door-single",
+         "high.min": 0.6,
+         "high.max": 1.3
+        },
+        {
+         "id": "buildpart-wall-door-double",
+         "high.min": 0.8,
+         "high.max": 1.6,
+         "thin.min": 0.012
+        }
+       ]
       }
      ]
     },
@@ -2974,6 +2956,7 @@
      "id": "buildpart-floor",
      "longest.min": 0.5,
      "longest.max": 1.6,
+     "grid": true,
      "children": [
       {
        "id": "buildpart-floor-wood",
@@ -3010,7 +2993,8 @@
       {
        "id": "buildpart-roof-unit",
        "longest.min": 0.5,
-       "longest.max": 1.6
+       "longest.max": 1.6,
+       "grid": true
       },
       {
        "id": "buildpart-roof-tower",
@@ -3040,6 +3024,7 @@
      "id": "buildpart-stairs",
      "longest.min": 0.8,
      "longest.max": 2,
+     "grid": true,
      "children": [
       {
        "id": "buildpart-stairs-curved",
@@ -3066,15 +3051,23 @@
      "scale": {
       "small": 0.5,
       "big": 2
-     }
+     },
+     "grid": true
     },
     {
-     "id": "buildpart-fixed",
+     "id": "buildpart-fixture",
      "longest.min": 0.35,
      "longest.max": 0.8,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "thin.min": 0.012,
+     "band.textile-cloth": [
+      "sienna"
+     ],
      "children": [
       {
-       "id": "buildpart-fixed-cabinet",
+       "id": "buildpart-fixture-cabinet",
        "longest.min": 0.4,
        "longest.max": 0.6,
        "scale": {
@@ -3082,152 +3075,64 @@
          "longest.min": 0.25,
          "longest.max": 0.4
         }
-       },
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
+       }
       },
       {
-       "id": "buildpart-fixed-bath",
+       "id": "buildpart-fixture-bath",
        "longest.min": 0.9,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
+       "longest.max": 1.2
       },
       {
-       "id": "buildpart-fixed-toilet",
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
+       "id": "buildpart-fixture-toilet",
        "children": [
         {
-         "id": "buildpart-fixed-toilet-toilet",
+         "id": "buildpart-fixture-toilet-toilet",
          "longest.min": 0.35,
-         "longest.max": 0.5,
-         "band.textile-cloth": [
-          "sienna"
-         ]
+         "longest.max": 0.5
         },
         {
-         "id": "buildpart-fixed-toilet-roll",
+         "id": "buildpart-fixture-toilet-roll",
          "longest.min": 0.1,
          "longest.max": 0.2,
-         "thin.min": 0.005,
-         "band.textile-cloth": [
-          "sienna"
-         ]
+         "thin.min": 0.005
         }
        ]
       },
       {
-       "id": "buildpart-fixed-shower",
+       "id": "buildpart-fixture-shower",
        "longest.min": 0.7,
        "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
        "seethrough": true
       },
       {
-       "id": "buildpart-fixed-sink",
+       "id": "buildpart-fixture-sink",
        "longest.min": 0.4,
-       "longest.max": 0.9,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
+       "longest.max": 0.9
       },
       {
-       "id": "buildpart-fixed-door",
-       "high.min": 0.6,
-       "high.max": 1.2,
-       "children": [
-        {
-         "id": "buildpart-fixed-door-trap",
-         "longest.min": 0.6,
-         "longest.max": 0.9,
-         "scale": {
-          "big": 2
-         }
-        },
-        {
-         "id": "buildpart-fixed-door-single",
-         "high.min": 0.6,
-         "high.max": 1.3
-        },
-        {
-         "id": "buildpart-fixed-door-double",
-         "high.min": 0.8,
-         "high.max": 1.6,
-         "thin.min": 0.012
-        }
-       ]
-      },
-      {
-       "id": "buildpart-fixed-counter",
+       "id": "buildpart-fixture-counter",
        "longest.min": 0.35,
-       "longest.max": 1.2,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
+       "longest.max": 1.2
       },
       {
-       "id": "buildpart-fixed-towelrail",
+       "id": "buildpart-fixture-towelrail",
        "longest.min": 0.25,
-       "longest.max": 0.5,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ]
+       "longest.max": 0.5
       },
       {
-       "id": "buildpart-fixed-towelroll",
+       "id": "buildpart-fixture-towelroll",
        "longest.min": 0.2,
        "longest.max": 0.4,
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "sienna"
-       ],
-       "band.ceramic": [
-        "ivory"
-       ]
+       "thin.min": 0.005
       },
       {
-       "id": "buildpart-fixed-fireplace",
+       "id": "buildpart-fixture-fireplace",
        "longest.min": 0.4,
        "longest.max": 1,
-       "thin.min": 0.012,
-       "band.ceramic": [
-        "ivory"
-       ],
        "seethrough": true
       },
       {
-       "id": "buildpart-fixed-awning",
+       "id": "buildpart-fixture-awning",
        "longest.min": 1,
        "longest.max": 1.8
       }
@@ -3469,63 +3374,12 @@
     {
      "id": "handheldtool-weapon",
      "tpu.max": 10000,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
      "children": [
-      {
-       "id": "handheldtool-weapon-explosives",
-       "longest.min": 0.1,
-       "longest.max": 0.45,
-       "scale": {
-        "big": {
-         "longest.min": 1,
-         "longest.max": 1.6
-        }
-       },
-       "thin.min": 0.012,
-       "children": [
-        {
-         "id": "handheldtool-weapon-explosives-grenade"
-        },
-        {
-         "id": "handheldtool-weapon-explosives-dynamite"
-        },
-        {
-         "id": "handheldtool-weapon-explosives-mine"
-        },
-        {
-         "id": "handheldtool-weapon-explosives-blackpowder"
-        }
-       ]
-      },
-      {
-       "id": "handheldtool-weapon-ammo",
-       "longest.min": 0.05,
-       "longest.max": 0.45,
-       "scale": {
-        "big": {
-         "longest.min": 0.4,
-         "longest.max": 1
-        }
-       },
-       "thin.min": 0.005,
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "handheldtool-weapon-ammo-arrow",
-         "longest.min": 0.35,
-         "longest.max": 0.4
-        },
-        {
-         "id": "handheldtool-weapon-ammo-bullet",
-         "longest.min": 0.1,
-         "longest.max": 0.2
-        },
-        {
-         "id": "handheldtool-weapon-ammo-ball",
-         "longest.min": 0.15,
-         "longest.max": 0.25
-        }
-       ]
-      },
       {
        "id": "handheldtool-weapon-magic",
        "longest.min": 0.25,
@@ -3534,11 +3388,6 @@
         "taupe"
        ],
        "thin.min": 0.012,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
        "children": [
         {
          "id": "handheldtool-weapon-magic-staff",
@@ -3555,11 +3404,6 @@
         "taupe"
        ],
        "thin.min": 0.012,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
        "children": [
         {
          "id": "handheldtool-weapon-melee-dagger",
@@ -3657,11 +3501,6 @@
        "longest.min": 0.25,
        "longest.max": 0.4,
        "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold",
-        "metal-copper"
-       ],
        "children": [
         {
          "id": "handheldtool-weapon-ranged-bow",
@@ -3718,146 +3557,69 @@
          ]
         }
        ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "writing",
-   "tpu.max": 5000,
-   "children": [
-    {
-     "id": "writing-written",
-     "longest.min": 0.2,
-     "longest.max": 0.45,
-     "thin.min": 0.005,
-     "children": [
+      },
       {
-       "id": "writing-written-book",
-       "longest.min": 0.15,
-       "longest.max": 0.45,
-       "thin.min": 0.012,
-       "band": [
-        "bark",
-        "sienna",
-        "hunter",
-        "slate"
-       ],
-       "band.textile-cloth": [
-        "ivory"
+       "id": "handheldtool-weapon-munition",
+       "mat.metal": [
+        "metal"
        ],
        "children": [
         {
-         "id": "writing-written-book-closed",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
+         "id": "handheldtool-weapon-munition-explosives",
+         "longest.min": 0.1,
+         "longest.max": 0.45,
          "scale": {
-          "small": {
+          "big": {
+           "longest.min": 1,
+           "longest.max": 1.6
+          }
+         },
+         "thin.min": 0.012,
+         "children": [
+          {
+           "id": "handheldtool-weapon-munition-explosives-grenade"
+          },
+          {
+           "id": "handheldtool-weapon-munition-explosives-dynamite"
+          },
+          {
+           "id": "handheldtool-weapon-munition-explosives-mine"
+          },
+          {
+           "id": "handheldtool-weapon-munition-explosives-blackpowder"
+          }
+         ]
+        },
+        {
+         "id": "handheldtool-weapon-munition-ammo",
+         "longest.min": 0.05,
+         "longest.max": 0.45,
+         "scale": {
+          "big": {
+           "longest.min": 0.4,
+           "longest.max": 1
+          }
+         },
+         "thin.min": 0.005,
+         "tpu.max": 5000,
+         "children": [
+          {
+           "id": "handheldtool-weapon-munition-ammo-arrow",
+           "longest.min": 0.35,
+           "longest.max": 0.4
+          },
+          {
+           "id": "handheldtool-weapon-munition-ammo-bullet",
+           "longest.min": 0.1,
+           "longest.max": 0.2
+          },
+          {
+           "id": "handheldtool-weapon-munition-ammo-ball",
            "longest.min": 0.15,
            "longest.max": 0.25
           }
-         },
-         "thin.min": 0.005
-        },
-        {
-         "id": "writing-written-book-open",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "thin.min": 0.005
+         ]
         }
-       ]
-      },
-      {
-       "id": "writing-written-scroll",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "band.paper": [
-        "ivory"
-       ],
-       "band.textile-cloth": [
-        "ivory"
-       ],
-       "children": [
-        {
-         "id": "writing-written-scroll-rolled",
-         "longest.min": 0.2,
-         "longest.max": 0.4
-        },
-        {
-         "id": "writing-written-scroll-open",
-         "longest.min": 0.35,
-         "longest.max": 0.6
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "writing-board",
-     "thin.min": 0.005,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "longest.min": 0.3,
-     "longest.max": 1.4,
-     "band.textile-cloth": [
-      "sienna"
-     ],
-     "scale": {
-      "small": 0.4,
-      "big": 2
-     },
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "palette.textile-cloth-dark": [
-      "hunter"
-     ]
-    },
-    {
-     "id": "writing-supplies",
-     "children": [
-      {
-       "id": "writing-supplies-tools",
-       "longest.min": 0.05,
-       "longest.max": 0.5,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold"
-       ],
-       "tpu.max": 10000,
-       "palette.wax": [
-        "sienna",
-        "terracotta",
-        "amber",
-        "hunter",
-        "moss",
-        "azure",
-        "basalt"
-       ]
-      },
-      {
-       "id": "writing-supplies-office",
-       "longest.min": 0.05,
-       "longest.max": 0.3,
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold"
-       ],
-       "palette.wax": [
-        "sienna",
-        "terracotta",
-        "amber",
-        "hunter",
-        "moss",
-        "azure",
-        "basalt"
        ]
       }
      ]
@@ -3867,8 +3629,9 @@
   {
    "id": "portable",
    "tpu.max": 5000,
-   "longest.min": 0.7,
+   "longest.min": 0.3,
    "longest.max": 3,
+   "thin.min": 0.012,
    "children": [
     {
      "id": "portable-canopy",
@@ -3942,21 +3705,6 @@
      "thin.min": 0.012
     },
     {
-     "id": "portable-floorsign",
-     "longest.min": 0.3,
-     "longest.max": 0.9,
-     "thin.min": 0.005,
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "palette.textile-cloth-dark": [
-      "hunter"
-     ]
-    },
-    {
      "id": "portable-light",
      "children": [
       {
@@ -3985,8 +3733,7 @@
       }
      ]
     }
-   ],
-   "thin.min": 0.012
+   ]
   },
   {
    "id": "specials",
@@ -4065,286 +3812,6 @@
   {
    "id": "container",
    "children": [
-    {
-     "id": "container-storage",
-     "tpu.max": 10000,
-     "children": [
-      {
-       "id": "container-storage-can",
-       "children": [
-        {
-         "id": "container-storage-can-gas",
-         "longest.min": 0.3,
-         "longest.max": 0.4
-        },
-        {
-         "id": "container-storage-can-trash",
-         "longest.min": 0.25,
-         "longest.max": 0.6,
-         "thin.min": 0.012,
-         "scale": {
-          "small": 0.5
-         }
-        },
-        {
-         "id": "container-storage-can-water",
-         "longest.min": 0.3,
-         "longest.max": 0.4
-        }
-       ]
-      },
-      {
-       "id": "container-storage-box",
-       "longest.min": 0.2,
-       "longest.max": 0.3,
-       "children": [
-        {
-         "id": "container-storage-box-chest",
-         "high.min": 0.2,
-         "high.max": 0.6,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-mid",
-          "metal-iron-dark",
-          "metal-gold"
-         ],
-         "has": [
-          [
-           "wood",
-           "bark"
-          ]
-         ],
-         "scale": {
-          "small": 0.5
-         }
-        },
-        {
-         "id": "container-storage-box-crate",
-         "longest.min": 0.25,
-         "longest.max": 0.8,
-         "thin.min": 0.005,
-         "mat.metal": [
-          "metal-steel",
-          "metal-iron-mid",
-          "metal-iron-dark"
-         ],
-         "has": [
-          [
-           "wood",
-           "bark",
-           "paper",
-           "plastic",
-           "metal"
-          ]
-         ],
-         "scale": {
-          "small": 0.5,
-          "big": 2
-         },
-         "children": [
-          {
-           "id": "container-storage-box-crate-cube",
-           "longest.min": 0.25,
-           "longest.max": 0.6,
-           "scale": {
-            "big": 2
-           }
-          },
-          {
-           "id": "container-storage-box-crate-cardboard",
-           "longest.min": 0.2,
-           "longest.max": 0.6
-          },
-          {
-           "id": "container-storage-box-crate-ammo",
-           "longest.min": 0.35,
-           "longest.max": 0.6,
-           "mat.metal": [
-            "metal-steel",
-            "metal-iron-mid",
-            "metal-iron-dark",
-            "metal-gold",
-            "metal-copper"
-           ],
-           "scale": {
-            "small": {
-             "longest.min": 0.25,
-             "longest.max": 0.6
-            }
-           }
-          },
-          {
-           "id": "container-storage-box-crate-futuristic",
-           "longest.min": 0.4,
-           "longest.max": 0.6,
-           "scale": {
-            "big": {
-             "longest.min": 0.6,
-             "longest.max": 1.2
-            }
-           }
-          },
-          {
-           "id": "container-storage-box-crate-produce",
-           "longest.min": 0.25,
-           "longest.max": 0.8
-          }
-         ]
-        },
-        {
-         "id": "container-storage-box-safe",
-         "longest.min": 0.3,
-         "longest.max": 0.45,
-         "thin.min": 0.012
-        },
-        {
-         "id": "container-storage-box-locker",
-         "longest.min": 0.7,
-         "longest.max": 1,
-         "band.textile-cloth": [
-          "sienna"
-         ],
-         "tpu.max": 5000,
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "ivory"
-         ]
-        },
-        {
-         "id": "container-storage-box-coffin",
-         "longest.min": 0.7,
-         "longest.max": 1
-        },
-        {
-         "id": "container-storage-box-cargo",
-         "longest.min": 1.8,
-         "longest.max": 2.5,
-         "scale": {
-          "small": {
-           "longest.min": 0.6,
-           "longest.max": 0.9
-          }
-         }
-        },
-        {
-         "id": "container-storage-box-dumpster",
-         "longest.min": 0.6,
-         "longest.max": 2
-        },
-        {
-         "id": "container-storage-box-cage",
-         "longest.min": 0.5,
-         "longest.max": 2
-        },
-        {
-         "id": "container-storage-box-pallet",
-         "longest.min": 0.45,
-         "longest.max": 0.6,
-         "scale": {
-          "big": 2
-         },
-         "band.wood-mid": [
-          "camel",
-          "chestnut"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "container-storage-barrel",
-       "longest.min": 0.2,
-       "longest.max": 0.8,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark",
-         "metal",
-         "plastic"
-        ]
-       ],
-       "children": [
-        {
-         "id": "container-storage-barrel-metal",
-         "longest.min": 0.3,
-         "longest.max": 0.45
-        },
-        {
-         "id": "container-storage-barrel-wood",
-         "longest.min": 0.25,
-         "longest.max": 0.7
-        }
-       ]
-      },
-      {
-       "id": "container-storage-cylinder",
-       "longest.min": 0.2,
-       "longest.max": 0.6,
-       "thin.min": 0.005
-      },
-      {
-       "id": "container-storage-bucket",
-       "longest.min": 0.25,
-       "longest.max": 0.4,
-       "thin.min": 0.012,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-mid",
-        "metal-iron-dark"
-       ],
-       "has": [
-        [
-         "wood",
-         "bark",
-         "metal"
-        ]
-       ],
-       "children": [
-        {
-         "id": "container-storage-bucket-tub",
-         "longest.min": 0.3,
-         "longest.max": 0.6
-        }
-       ]
-      },
-      {
-       "id": "container-storage-trough",
-       "longest.min": 0.6,
-       "longest.max": 1
-      },
-      {
-       "id": "container-storage-bag",
-       "thin.min": 0.005,
-       "band.textile-cloth": [
-        "taupe",
-        "ivory"
-       ],
-       "longest.min": 0.2,
-       "longest.max": 0.3,
-       "children": [
-        {
-         "id": "container-storage-bag-sack",
-         "longest.min": 0.25,
-         "longest.max": 0.6
-        },
-        {
-         "id": "container-storage-bag-kit",
-         "longest.min": 0.3,
-         "longest.max": 0.45
-        }
-       ]
-      },
-      {
-       "id": "container-storage-basket",
-       "longest.min": 0.25,
-       "longest.max": 0.45
-      }
-     ]
-    },
     {
      "id": "container-vessel",
      "tpu.max": 10000,
@@ -4444,6 +3911,17 @@
            "longest.max": 0.15
           }
          }
+        },
+        {
+         "id": "container-vessel-pot-jug",
+         "longest.min": 0.2,
+         "longest.max": 0.45,
+         "band.ceramic": [
+          "terracotta",
+          "sienna"
+         ],
+         "thin.min": 0.005,
+         "tpu.max": 5000
         }
        ]
       },
@@ -4499,16 +3977,6 @@
      "longest.min": 0.15,
      "longest.max": 0.35,
      "children": [
-      {
-       "id": "container-kitchenware-jug",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "band.ceramic": [
-        "terracotta",
-        "sienna"
-       ],
-       "thin.min": 0.005
-      },
       {
        "id": "container-kitchenware-bottle",
        "longest.min": 0.2,
@@ -4776,6 +4244,287 @@
        ]
       }
      ]
+    },
+    {
+     "id": "container-carried",
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "container-carried-bag",
+       "thin.min": 0.005,
+       "band.textile-cloth": [
+        "taupe",
+        "ivory"
+       ],
+       "longest.min": 0.2,
+       "longest.max": 0.3,
+       "children": [
+        {
+         "id": "container-carried-bag-sack",
+         "longest.min": 0.25,
+         "longest.max": 0.6
+        },
+        {
+         "id": "container-carried-bag-kit",
+         "longest.min": 0.3,
+         "longest.max": 0.45
+        }
+       ]
+      },
+      {
+       "id": "container-carried-bucket",
+       "longest.min": 0.25,
+       "longest.max": 0.4,
+       "thin.min": 0.012,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-iron-dark"
+       ],
+       "has": [
+        [
+         "wood",
+         "bark",
+         "metal"
+        ]
+       ],
+       "children": [
+        {
+         "id": "container-carried-bucket-tub",
+         "longest.min": 0.3,
+         "longest.max": 0.6
+        }
+       ]
+      },
+      {
+       "id": "container-carried-basket",
+       "longest.min": 0.25,
+       "longest.max": 0.45
+      },
+      {
+       "id": "container-carried-water",
+       "longest.min": 0.3,
+       "longest.max": 0.4
+      },
+      {
+       "id": "container-carried-gas",
+       "longest.min": 0.3,
+       "longest.max": 0.4
+      }
+     ]
+    },
+    {
+     "id": "container-bulkcontainer",
+     "tpu.max": 10000,
+     "children": [
+      {
+       "id": "container-bulkcontainer-box",
+       "longest.min": 0.2,
+       "longest.max": 0.3,
+       "children": [
+        {
+         "id": "container-bulkcontainer-box-chest",
+         "high.min": 0.2,
+         "high.max": 0.6,
+         "mat.metal": [
+          "metal-steel",
+          "metal-iron-mid",
+          "metal-iron-dark",
+          "metal-gold"
+         ],
+         "has": [
+          [
+           "wood",
+           "bark"
+          ]
+         ],
+         "scale": {
+          "small": 0.5
+         }
+        },
+        {
+         "id": "container-bulkcontainer-box-crate",
+         "longest.min": 0.25,
+         "longest.max": 0.8,
+         "thin.min": 0.005,
+         "mat.metal": [
+          "metal-steel",
+          "metal-iron-mid",
+          "metal-iron-dark"
+         ],
+         "has": [
+          [
+           "wood",
+           "bark",
+           "paper",
+           "plastic",
+           "metal"
+          ]
+         ],
+         "scale": {
+          "small": 0.5,
+          "big": 2
+         },
+         "children": [
+          {
+           "id": "container-bulkcontainer-box-crate-cube",
+           "longest.min": 0.25,
+           "longest.max": 0.6,
+           "scale": {
+            "big": 2
+           }
+          },
+          {
+           "id": "container-bulkcontainer-box-crate-cardboard",
+           "longest.min": 0.2,
+           "longest.max": 0.6
+          },
+          {
+           "id": "container-bulkcontainer-box-crate-ammo",
+           "longest.min": 0.35,
+           "longest.max": 0.6,
+           "mat.metal": [
+            "metal-steel",
+            "metal-iron-mid",
+            "metal-iron-dark",
+            "metal-gold",
+            "metal-copper"
+           ],
+           "scale": {
+            "small": {
+             "longest.min": 0.25,
+             "longest.max": 0.6
+            }
+           }
+          },
+          {
+           "id": "container-bulkcontainer-box-crate-futuristic",
+           "longest.min": 0.4,
+           "longest.max": 0.6,
+           "scale": {
+            "big": {
+             "longest.min": 0.6,
+             "longest.max": 1.2
+            }
+           }
+          },
+          {
+           "id": "container-bulkcontainer-box-crate-produce",
+           "longest.min": 0.25,
+           "longest.max": 0.8
+          }
+         ]
+        },
+        {
+         "id": "container-bulkcontainer-box-safe",
+         "longest.min": 0.3,
+         "longest.max": 0.45,
+         "thin.min": 0.012
+        },
+        {
+         "id": "container-bulkcontainer-box-locker",
+         "longest.min": 0.7,
+         "longest.max": 1,
+         "band.textile-cloth": [
+          "sienna"
+         ],
+         "tpu.max": 5000,
+         "thin.min": 0.012,
+         "band.ceramic": [
+          "ivory"
+         ]
+        },
+        {
+         "id": "container-bulkcontainer-box-coffin",
+         "longest.min": 0.7,
+         "longest.max": 1
+        },
+        {
+         "id": "container-bulkcontainer-box-cargo",
+         "longest.min": 1.8,
+         "longest.max": 2.5,
+         "scale": {
+          "small": {
+           "longest.min": 0.6,
+           "longest.max": 0.9
+          }
+         }
+        },
+        {
+         "id": "container-bulkcontainer-box-dumpster",
+         "longest.min": 0.6,
+         "longest.max": 2
+        },
+        {
+         "id": "container-bulkcontainer-box-cage",
+         "longest.min": 0.5,
+         "longest.max": 2
+        },
+        {
+         "id": "container-bulkcontainer-box-pallet",
+         "longest.min": 0.45,
+         "longest.max": 0.6,
+         "scale": {
+          "big": 2
+         },
+         "band.wood-mid": [
+          "camel",
+          "chestnut"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "container-bulkcontainer-barrel",
+       "longest.min": 0.2,
+       "longest.max": 0.8,
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-mid",
+        "metal-iron-dark"
+       ],
+       "has": [
+        [
+         "wood",
+         "bark",
+         "metal",
+         "plastic"
+        ]
+       ],
+       "children": [
+        {
+         "id": "container-bulkcontainer-barrel-metal",
+         "longest.min": 0.3,
+         "longest.max": 0.45
+        },
+        {
+         "id": "container-bulkcontainer-barrel-wood",
+         "longest.min": 0.25,
+         "longest.max": 0.7
+        }
+       ]
+      },
+      {
+       "id": "container-bulkcontainer-cylinder",
+       "longest.min": 0.2,
+       "longest.max": 0.6,
+       "thin.min": 0.005
+      },
+      {
+       "id": "container-bulkcontainer-trough",
+       "longest.min": 0.6,
+       "longest.max": 1
+      },
+      {
+       "id": "container-bulkcontainer-trashcan",
+       "longest.min": 0.25,
+       "longest.max": 0.6,
+       "thin.min": 0.012,
+       "scale": {
+        "small": 0.5
+       }
+      }
+     ]
     }
    ]
   },
@@ -5020,18 +4769,18 @@
          "longest.max": 0.5
         }
        ]
+      },
+      {
+       "id": "nature-flora-fungi",
+       "longest.min": 0.05,
+       "longest.max": 0.25,
+       "band": [
+        "ivory"
+       ],
+       "thin.min": 0.005,
+       "tpu.max": 5000
       }
      ]
-    },
-    {
-     "id": "nature-fungi",
-     "longest.min": 0.05,
-     "longest.max": 0.25,
-     "band": [
-      "ivory"
-     ],
-     "thin.min": 0.005,
-     "tpu.max": 5000
     },
     {
      "id": "nature-remains",
@@ -5125,35 +4874,6 @@
      ]
     },
     {
-     "id": "nature-rock",
-     "longest.min": 0.45,
-     "longest.max": 0.7,
-     "tpu.max": 5000,
-     "children": [
-      {
-       "id": "nature-rock-formation",
-       "longest.min": 0.6,
-       "longest.max": 5
-      },
-      {
-       "id": "nature-rock-boulder",
-       "longest.min": 0.5,
-       "longest.max": 1.6,
-       "tpu.max": 2500
-      },
-      {
-       "id": "nature-rock-cobble",
-       "longest.min": 0.15,
-       "longest.max": 0.5
-      },
-      {
-       "id": "nature-rock-pebble",
-       "longest.min": 0.1,
-       "longest.max": 0.3
-      }
-     ]
-    },
-    {
      "id": "nature-terrain",
      "tpu.max": 2500,
      "longest.min": 0.9,
@@ -5182,6 +4902,35 @@
          "id": "nature-terrain-ground-pit",
          "longest.min": 1.2,
          "longest.max": 3
+        }
+       ]
+      },
+      {
+       "id": "nature-terrain-rock",
+       "longest.min": 0.45,
+       "longest.max": 0.7,
+       "tpu.max": 5000,
+       "children": [
+        {
+         "id": "nature-terrain-rock-formation",
+         "longest.min": 0.6,
+         "longest.max": 5
+        },
+        {
+         "id": "nature-terrain-rock-boulder",
+         "longest.min": 0.5,
+         "longest.max": 1.6,
+         "tpu.max": 2500
+        },
+        {
+         "id": "nature-terrain-rock-cobble",
+         "longest.min": 0.15,
+         "longest.max": 0.5
+        },
+        {
+         "id": "nature-terrain-rock-pebble",
+         "longest.min": 0.1,
+         "longest.max": 0.3
         }
        ]
       }
