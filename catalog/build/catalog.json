@@ -2984,6 +2984,32 @@
    }
   },
   {
+   "slug": "ken-coaster",
+   "name": "ken-coaster",
+   "url": "https://kenney.nl/assets/coaster-kit",
+   "artist": "Kenney",
+   "licenseLabel": "CC0 1.0",
+   "count": 16,
+   "packs": [
+    "Kenney Coaster Kit"
+   ],
+   "origins": {
+    "Kenney Coaster Kit": 16
+   },
+   "scales": {
+    "0.84": 1,
+    "1.5": 15
+   },
+   "smooth": {
+    "smooth": 10,
+    "none": 6
+   },
+   "kitCheck": {
+    "factor": 1.19,
+    "kinds": 5
+   }
+  },
+  {
    "slug": "ken-factory",
    "name": "ken-factory",
    "url": "https://kenney.nl/assets/factory-kit",
@@ -28145,6 +28171,45 @@
    ]
   },
   {
+   "id": "ken-coaster/path-straight",
+   "type": "set-variant",
+   "main": "ken-coaster/path-straight",
+   "members": [
+    "ken-coaster/path-straight",
+    "ken-coaster/path-corner",
+    "ken-coaster/path-split",
+    "ken-coaster/path-crossing",
+    "ken-coaster/path-exit"
+   ]
+  },
+  {
+   "id": "ken-coaster/tree",
+   "type": "maatvariant",
+   "main": "ken-coaster/tree",
+   "members": [
+    "ken-coaster/tree",
+    "ken-coaster/tree-large"
+   ]
+  },
+  {
+   "id": "ken-coaster/stall-food",
+   "type": "detail-variant",
+   "main": "ken-coaster/stall-food",
+   "members": [
+    "ken-coaster/stall-food",
+    "ken-coaster/stall-drinks"
+   ]
+  },
+  {
+   "id": "ken-coaster/ride-entrance",
+   "type": "detail-variant",
+   "main": "ken-coaster/ride-entrance",
+   "members": [
+    "ken-coaster/ride-entrance",
+    "ken-coaster/ride-exit"
+   ]
+  },
+  {
    "id": "aq-pond/pot-clay",
    "type": "color-variant",
    "main": "aq-pond/pot-clay",
@@ -28540,7 +28605,7 @@
    "name": "Steel",
    "type": "material",
    "description": "Steel: blades, armour, tableware, tools, and painted or bare metal no other subtype fits.",
-   "count": 2392,
+   "count": 2396,
    "parent": "metal"
   },
   {
@@ -28572,7 +28637,7 @@
    "name": "Masonry light",
    "type": "material",
    "description": "Light stone someone has laid or hewn: walls, bricks, floors, columns, stairs, paving.",
-   "count": 350,
+   "count": 357,
    "parent": "stone"
   },
   {
@@ -28580,7 +28645,7 @@
    "name": "Masonry mid",
    "type": "material",
    "description": "Mid-grey stone someone has laid or hewn: walls, bricks, floors, columns, stairs, paving.",
-   "count": 1072,
+   "count": 1085,
    "parent": "stone"
   },
   {
@@ -28604,7 +28669,7 @@
    "name": "Concrete",
    "type": "material",
    "description": "Concrete and asphalt: road surfaces, crossings, car parks. Kerbs and pavement are masonry.",
-   "count": 71,
+   "count": 72,
    "parent": "stone"
   },
   {
@@ -28668,7 +28733,7 @@
    "name": "Ceramic dark",
    "type": "material",
    "description": "Dark fired clay: brick-red roof tiles, glazed pots and vases.",
-   "count": 517,
+   "count": 521,
    "parent": "ceramic"
   },
   {
@@ -28684,7 +28749,7 @@
    "name": "Clear glass",
    "type": "material",
    "description": "Clear glass drawn opaque: windows, panes, goggles and clear lenses, visors, car windows, glass tables and domes.",
-   "count": 613,
+   "count": 614,
    "parent": "glass"
   },
   {
@@ -28747,7 +28812,7 @@
    "name": "Wood mid",
    "type": "material",
    "description": "Mid wood: barrels, kegs, buckets, crates, chests, furniture.",
-   "count": 1506,
+   "count": 1507,
    "parent": "wood"
   },
   {
@@ -28755,7 +28820,7 @@
    "name": "Wood dark",
    "type": "material",
    "description": "Dark wood: posts, beams, pillars, frames, masts, shafts and hafts.",
-   "count": 1922,
+   "count": 1930,
    "parent": "wood"
   },
   {
@@ -28763,7 +28828,7 @@
    "name": "Bark",
    "type": "material",
    "description": "The outside of a trunk, branch or root: trees, stumps, roots, logs.",
-   "count": 357,
+   "count": 359,
    "parent": "plant"
   },
   {
@@ -28819,7 +28884,7 @@
    "name": "Leaf dark",
    "type": "material",
    "description": "Dark-green leaves and needles: tree crowns, hedges, conifers.",
-   "count": 141,
+   "count": 143,
    "parent": "leaf"
   },
   {
@@ -28843,7 +28908,7 @@
    "name": "Cloth light",
    "type": "material",
    "description": "Light cloth: canvas, sails, bedding, bandages, shirts.",
-   "count": 379,
+   "count": 382,
    "parent": "textile-cloth"
   },
   {
@@ -28859,7 +28924,7 @@
    "name": "Cloth dark",
    "type": "material",
    "description": "Dark cloth: banners, upholstery, cushions, rugs, clothing.",
-   "count": 507,
+   "count": 508,
    "parent": "textile-cloth"
   },
   {
@@ -28945,7 +29010,7 @@
    "name": "Plastic",
    "type": "material",
    "description": "Moulded plastic: coolers, traffic cones, toys, casings, inflatables.",
-   "count": 1629,
+   "count": 1633,
    "parent": "polymer"
   },
   {
@@ -29432,7 +29497,7 @@
    "name": "Infra",
    "type": "kind",
    "description": "",
-   "count": 1351
+   "count": 1357
   },
   {
    "id": "infra-marker",
@@ -29607,7 +29672,7 @@
    "name": "Route",
    "type": "kind",
    "description": "Way to travel along or across: road, path, track, bridge, tunnel, ramp, platform and fixed ladder.",
-   "count": 290
+   "count": 295
   },
   {
    "id": "infra-route-road",
@@ -29621,7 +29686,7 @@
    "name": "Path",
    "type": "kind",
    "description": "Laid path to walk on: stone path, cobbled path, wooden path, paving stones.",
-   "count": 28
+   "count": 33
   },
   {
    "id": "infra-route-track",
@@ -29713,7 +29778,7 @@
    "name": "Barrier",
    "type": "kind",
    "description": "barricade, buffer stop",
-   "count": 407,
+   "count": 408,
    "color": "#b08968"
   },
   {
@@ -29826,7 +29891,7 @@
    "name": "Gate",
    "type": "kind",
    "description": "The way through a wall or an enclosure: the gateway with its opening, the leaf or portcullis that closes it, and the free-standing portal.",
-   "count": 49
+   "count": 50
   },
   {
    "id": "infra-barrier-gate-single",
@@ -29840,7 +29905,7 @@
    "name": "Gateway",
    "type": "kind",
    "description": "The opening a gate hangs in, with the structure around it.",
-   "count": 29
+   "count": 30
   },
   {
    "id": "infra-barrier-gate-gateway-torii",
@@ -30002,14 +30067,14 @@
    "name": "Building",
    "type": "kind",
    "description": "A building, or a fixed part of one.",
-   "count": 1475
+   "count": 1482
   },
   {
    "id": "building-whole",
    "name": "Whole building",
    "type": "kind",
    "description": "A whole building, finished, fixed in place and standing on its own. The parent holds what fits no child: an arena, an observatory.",
-   "count": 478
+   "count": 484
   },
   {
    "id": "building-whole-residential",
@@ -30086,14 +30151,14 @@
    "name": "Work",
    "type": "kind",
    "description": "Building for work: agricultural, industrial, commercial.",
-   "count": 188
+   "count": 191
   },
   {
    "id": "building-whole-work-commercial",
    "name": "Commercial",
    "type": "kind",
    "description": "Tavern, market house, office, shop, town hall, with skyscrapers in their own leaf.",
-   "count": 55
+   "count": 58
   },
   {
    "id": "building-whole-work-commercial-skyscraper",
@@ -30170,7 +30235,7 @@
    "name": "Building part",
    "type": "kind",
    "description": "Fixed parts of a building: structure, and what is fitted to it. The parent holds annexes built onto a house. Not: loose things.",
-   "count": 997
+   "count": 998
   },
   {
    "id": "building-part-wall",
@@ -30310,7 +30375,7 @@
    "name": "Stairs",
    "type": "kind",
    "description": "stairs",
-   "count": 94
+   "count": 95
   },
   {
    "id": "building-part-stairs-curved",
@@ -31586,7 +31651,7 @@
    "name": "Household furnishing",
    "type": "kind",
    "description": "Movable things that furnish a room: furniture, textiles and lamps. Not: things shown for their looks (→ decor), things to read, write or draw with (→ writing), built-in fixtures (→ building-part-fixture), appliances (→ device).",
-   "count": 784
+   "count": 785
   },
   {
    "id": "householdfurnishing-softfurnishing",
@@ -31628,7 +31693,7 @@
    "name": "Furniture",
    "type": "kind",
    "description": "Movable furniture: seating, tables, beds, storage, mirrors. Not: built-in counters and cabinets (→ building-part-fixture).",
-   "count": 655
+   "count": 656
   },
   {
    "id": "householdfurnishing-furniture-bed",
@@ -31705,7 +31770,7 @@
    "name": "Seating",
    "type": "kind",
    "description": "",
-   "count": 260
+   "count": 261
   },
   {
    "id": "householdfurnishing-furniture-seating-chair",
@@ -31761,14 +31826,14 @@
    "name": "Bench",
    "type": "kind",
    "description": "bench, pew",
-   "count": 49
+   "count": 50
   },
   {
    "id": "householdfurnishing-furniture-seating-bench-backrest",
    "name": "Backrest",
    "type": "kind",
    "description": "backed bench",
-   "count": 23
+   "count": 24
   },
   {
    "id": "householdfurnishing-furniture-seating-bench-nobackrest",
@@ -33368,7 +33433,7 @@
    "name": "Nature",
    "type": "kind",
    "description": "Living things, what is left of them, and the ground and rock they live on.",
-   "count": 1137
+   "count": 1139
   },
   {
    "id": "nature-fauna",
@@ -33481,7 +33546,7 @@
    "name": "Flora",
    "type": "kind",
    "description": "Plants and trees. Not: mushrooms (→ nature-fungi).",
-   "count": 358,
+   "count": 360,
    "color": "#6cb588"
   },
   {
@@ -33559,7 +33624,7 @@
    "name": "Tree",
    "type": "kind",
    "description": "tree, oak, birch, willow, bush (tree-sized)",
-   "count": 125
+   "count": 127
   },
   {
    "id": "nature-flora-tree-conifer",
@@ -33906,7 +33971,7 @@
    "name": "Modern",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
-   "count": 2076
+   "count": 2080
   },
   {
    "id": "storeys-0-5",
@@ -33923,7 +33988,7 @@
    "name": "1 storey",
    "type": "attribute",
    "description": "One storey read from the model.",
-   "count": 95,
+   "count": 101,
    "kinds": [
     "building-whole"
    ]
@@ -34083,7 +34148,7 @@
    "name": "Other",
    "type": "attribute",
    "description": "Building style. Buildings that fit none of the styles: monuments, venues, ship houses, crypts.",
-   "count": 35,
+   "count": 41,
    "kinds": [
     "building-whole"
    ]
@@ -35073,7 +35138,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2758,
+   "count": 2759,
    "derived": true
   },
   {
@@ -35081,7 +35146,7 @@
    "name": "Large",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2258,
+   "count": 2264,
    "derived": true
   },
   {
@@ -35089,7 +35154,7 @@
    "name": "Extra large",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 1304,
+   "count": 1313,
    "derived": true
   },
   {
@@ -35097,7 +35162,7 @@
    "name": "Kenney",
    "type": "artist",
    "description": "Kits from Kenney (kenney.nl). Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 1664,
+   "count": 1680,
    "derived": true
   },
   {
@@ -40991,7 +41056,7 @@
     "plastic",
     "wood-dark"
    ],
-   "thickRel": 0.52
+   "thickRel": 0.53
   },
   {
    "kit": "3dm-city-2",
@@ -49796,7 +49861,7 @@
     "storeys-3",
     "style-other"
    ],
-   "thickRel": 0.34
+   "thickRel": 0.33
   },
   {
    "kit": "architecture",
@@ -51017,7 +51082,7 @@
     "earth-soil",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.44
+   "thickRel": 1.3
   },
   {
    "kit": "avra-nature",
@@ -51319,7 +51384,7 @@
     "earth-soil",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.26
+   "thickRel": 1.14
   },
   {
    "kit": "avra-nature",
@@ -51778,7 +51843,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 1.31
+   "thickRel": 1.19
   },
   {
    "kit": "avra-nature",
@@ -59177,7 +59242,7 @@
     "grid-1-5x1-5x1",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.14
+   "thickRel": 1.13
   },
   {
    "kit": "dungeon",
@@ -62874,7 +62939,7 @@
     "stone-masonry-mid"
    ],
    "variant": "emace-village/cobble-path-a",
-   "thickRel": 3.1
+   "thickRel": 2.81
   },
   {
    "kit": "emace-village",
@@ -62914,7 +62979,7 @@
     "stone-masonry-mid"
    ],
    "variant": "emace-village/cobble-path-a",
-   "thickRel": 1.66
+   "thickRel": 1.5
   },
   {
    "kit": "emace-village",
@@ -62954,7 +63019,7 @@
     "stone-masonry-mid"
    ],
    "variant": "emace-village/cobble-path-a",
-   "thickRel": 1.12
+   "thickRel": 1.02
   },
   {
    "kit": "emace-village",
@@ -65103,7 +65168,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 1.49
+   "thickRel": 1.35
   },
   {
    "kit": "emace-village",
@@ -65143,7 +65208,7 @@
    "tags": [
     "wood-dark"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.12
   },
   {
    "kit": "emace-village",
@@ -67235,7 +67300,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 0.63
+   "thickRel": 0.62
   },
   {
    "kit": "emace-village",
@@ -67662,7 +67727,7 @@
     "wood-light",
     "wood-mid"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.92
   },
   {
    "kit": "emace-village",
@@ -128007,7 +128072,7 @@
     "wood-dark"
    ],
    "variant": "kay-builder/wall-gate",
-   "thickRel": 1.03
+   "thickRel": 1.02
   },
   {
    "kit": "kay-builder",
@@ -128050,7 +128115,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-builder/wall-gate",
-   "thickRel": 1.02
+   "thickRel": 1.01
   },
   {
    "kit": "kay-builder",
@@ -141848,7 +141913,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-dun-2/stairs",
-   "thickRel": 1.54
+   "thickRel": 1.53
   },
   {
    "kit": "kay-dun-2",
@@ -157091,7 +157156,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-hallow/path-a",
-   "thickRel": 0.83
+   "thickRel": 0.75
   },
   {
    "kit": "kay-hallow",
@@ -157133,7 +157198,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-hallow/path-a",
-   "thickRel": 0.88
+   "thickRel": 0.8
   },
   {
    "kit": "kay-hallow",
@@ -157175,7 +157240,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-hallow/path-a",
-   "thickRel": 0.8
+   "thickRel": 0.73
   },
   {
    "kit": "kay-hallow",
@@ -157218,7 +157283,7 @@
     "stone-masonry-mid"
    ],
    "variant": "kay-hallow/path-a",
-   "thickRel": 0.81
+   "thickRel": 0.73
   },
   {
    "kit": "kay-hallow",
@@ -161924,7 +161989,7 @@
     "wood-dark"
    ],
    "variant": "kay-hexagon/wall-gate",
-   "thickRel": 0.9
+   "thickRel": 0.89
   },
   {
    "kit": "kay-hexagon",
@@ -162148,7 +162213,7 @@
     "wood-dark"
    ],
    "variant": "kay-hexagon/wall-gate",
-   "thickRel": 1.09
+   "thickRel": 1.08
   },
   {
    "kit": "kay-hexagon",
@@ -173207,7 +173272,7 @@
     "plastic"
    ],
    "variant": "kay-proto/stairs",
-   "thickRel": 1.48
+   "thickRel": 1.47
   },
   {
    "kit": "kay-proto",
@@ -183116,7 +183181,7 @@
     "kay",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.61
   },
   {
    "kit": "kay-spook",
@@ -188532,7 +188597,7 @@
     "wood-dark",
     "wood-mid"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.07
   },
   {
    "kit": "ken-arena",
@@ -193449,7 +193514,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-castle/stairs-stone",
-   "thickRel": 1.51
+   "thickRel": 1.5
   },
   {
    "kit": "ken-castle",
@@ -193912,7 +193977,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-castle/wall",
-   "thickRel": 1.02
+   "thickRel": 1.01
   },
   {
    "kit": "ken-castle",
@@ -193997,7 +194062,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-cave/gate",
-   "thickRel": 0.67
+   "thickRel": 0.66
   },
   {
    "kit": "ken-cave",
@@ -194796,6 +194861,791 @@
    "variant": "ken-chars/wheelchair"
   },
   {
+   "kit": "ken-coaster",
+   "name": "bench",
+   "hash": "689bba322a",
+   "kind": "householdfurnishing-furniture-seating-bench-backrest",
+   "size": "m",
+   "wdh": [
+    0.672,
+    0.408,
+    0.413
+   ],
+   "tris": 152,
+   "tpu": 443,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 7356,
+   "vtx": 204,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.017,
+   "minTube": 0.0629,
+   "minWall": 0.0629,
+   "thick": 0.1038,
+   "avgTri": 0.00702,
+   "anglePct": 69,
+   "pieces": 6,
+   "vpt": 1.34,
+   "cells": [
+    "13,3",
+    "1,0"
+   ],
+   "colors": [
+    "#59534e",
+    "#9e6d44"
+   ],
+   "tags": [
+    "ken",
+    "stone-concrete",
+    "wood-mid"
+   ],
+   "thickRel": 1.17
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "park-entrance",
+   "hash": "e172288dc5",
+   "kind": "infra-barrier-gate-gateway",
+   "size": "xl",
+   "wdh": [
+    4.628,
+    1.733,
+    3
+   ],
+   "tris": 1074,
+   "tpu": 45,
+   "mat": 1,
+   "bands": 6,
+   "calls": 1,
+   "bytes": 46940,
+   "vtx": 1622,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.025,
+   "minTube": 0.0997,
+   "minWall": 0.0299,
+   "thick": 0.153,
+   "avgTri": 0.05312,
+   "anglePct": 84,
+   "pieces": 29,
+   "vpt": 1.51,
+   "cells": [
+    "14,3",
+    "5,2",
+    "6,1",
+    "2,0",
+    "8,0",
+    "6,0"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#713e14",
+    "#7a3525",
+    "#88735f",
+    "#dbd0b5",
+    "#f1a63b"
+   ],
+   "tags": [
+    "ceramic-dark",
+    "ken",
+    "stone-masonry-light",
+    "stone-masonry-mid",
+    "textile-cloth-light",
+    "wood-dark"
+   ],
+   "thickRel": 1.27
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "path-corner",
+   "hash": "69ad16c031",
+   "kind": "infra-route-path",
+   "size": "l",
+   "wdh": [
+    1.5,
+    1.5,
+    0.45
+   ],
+   "tris": 150,
+   "tpu": 95,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 9640,
+   "vtx": 300,
+   "gridMod": true,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.039,
+   "minTube": 0.0749,
+   "minWall": 0.0749,
+   "thick": 0.0625,
+   "avgTri": 0.0487,
+   "anglePct": 100,
+   "pieces": 6,
+   "vpt": 2,
+   "cells": [
+    "14,3",
+    "2,0"
+   ],
+   "colors": [
+    "#713e14",
+    "#88735f"
+   ],
+   "tags": [
+    "ken",
+    "stone-masonry-mid",
+    "wood-dark"
+   ],
+   "variant": "ken-coaster/path-straight",
+   "thickRel": 0.98
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "path-crossing",
+   "hash": "d4c89e53a7",
+   "kind": "infra-route-path",
+   "size": "l",
+   "wdh": [
+    1.5,
+    1.5,
+    0.45
+   ],
+   "tris": 140,
+   "tpu": 89,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 9076,
+   "vtx": 280,
+   "gridMod": true,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.039,
+   "minWall": 0.15,
+   "thick": 0.0707,
+   "avgTri": 0.04706,
+   "anglePct": 100,
+   "pieces": 1,
+   "vpt": 2,
+   "cells": [
+    "14,3",
+    "2,0"
+   ],
+   "colors": [
+    "#713e14",
+    "#88735f"
+   ],
+   "tags": [
+    "ken",
+    "stone-masonry-mid",
+    "wood-dark"
+   ],
+   "variant": "ken-coaster/path-straight",
+   "thickRel": 1.11
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "path-exit",
+   "hash": "984b0e3686",
+   "kind": "infra-route-path",
+   "size": "l",
+   "wdh": [
+    1.5,
+    1.5,
+    1.387
+   ],
+   "tris": 224,
+   "tpu": 72,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 11972,
+   "vtx": 380,
+   "gridMod": true,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.039,
+   "minTube": 0.075,
+   "minWall": 0.0749,
+   "thick": 0.0668,
+   "avgTri": 0.04201,
+   "anglePct": 98,
+   "pieces": 8,
+   "vpt": 1.7,
+   "cells": [
+    "14,3",
+    "6,1",
+    "2,0"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#713e14",
+    "#88735f"
+   ],
+   "tags": [
+    "ken",
+    "stone-masonry-mid",
+    "wood-dark"
+   ],
+   "variant": "ken-coaster/path-straight",
+   "thickRel": 1.05
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "path-split",
+   "hash": "32748e5330",
+   "kind": "infra-route-path",
+   "size": "l",
+   "wdh": [
+    1.5,
+    1.5,
+    0.45
+   ],
+   "tris": 144,
+   "tpu": 91,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 9284,
+   "vtx": 288,
+   "gridMod": true,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.039,
+   "minTube": 0.075,
+   "minWall": 0.0749,
+   "thick": 0.0696,
+   "avgTri": 0.04801,
+   "anglePct": 100,
+   "pieces": 4,
+   "vpt": 2,
+   "cells": [
+    "14,3",
+    "2,0"
+   ],
+   "colors": [
+    "#713e14",
+    "#88735f"
+   ],
+   "tags": [
+    "ken",
+    "stone-masonry-mid",
+    "wood-dark"
+   ],
+   "variant": "ken-coaster/path-straight",
+   "thickRel": 1.09
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "path-steps",
+   "hash": "4d522c6e58",
+   "kind": "building-part-stairs",
+   "size": "l",
+   "wdh": [
+    1.5,
+    1.5,
+    1.2
+   ],
+   "tris": 208,
+   "tpu": 77,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 12740,
+   "vtx": 416,
+   "gridMod": true,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.032,
+   "minTube": 0.0749,
+   "minWall": 0.0749,
+   "thick": 0.1341,
+   "avgTri": 0.04883,
+   "anglePct": 100,
+   "pieces": 7,
+   "vpt": 2,
+   "cells": [
+    "14,3",
+    "2,0"
+   ],
+   "colors": [
+    "#713e14",
+    "#88735f"
+   ],
+   "tags": [
+    "ken",
+    "stone-masonry-mid",
+    "wood-dark"
+   ],
+   "thickRel": 1.06
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "path-straight",
+   "hash": "4296656c33",
+   "kind": "infra-route-path",
+   "size": "l",
+   "wdh": [
+    1.5,
+    1.5,
+    0.45
+   ],
+   "tris": 148,
+   "tpu": 94,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 9508,
+   "vtx": 296,
+   "gridMod": true,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.039,
+   "minTube": 0.075,
+   "minWall": 0.0749,
+   "thick": 0.0684,
+   "avgTri": 0.04892,
+   "anglePct": 100,
+   "pieces": 7,
+   "vpt": 2,
+   "cells": [
+    "14,3",
+    "2,0"
+   ],
+   "colors": [
+    "#713e14",
+    "#88735f"
+   ],
+   "tags": [
+    "ken",
+    "stone-masonry-mid",
+    "wood-dark"
+   ],
+   "variant": "ken-coaster/path-straight",
+   "thickRel": 1.07
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "ride-entrance",
+   "hash": "b89e381c4d",
+   "kind": "building-whole",
+   "size": "xl",
+   "wdh": [
+    1.5,
+    1.567,
+    2.25
+   ],
+   "tris": 270,
+   "tpu": 51,
+   "mat": 1,
+   "bands": 6,
+   "calls": 1,
+   "bytes": 13808,
+   "vtx": 444,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.03,
+   "minWall": 0.0749,
+   "thick": 0.2645,
+   "avgTri": 0.08577,
+   "anglePct": 80,
+   "pieces": 8,
+   "vpt": 1.64,
+   "cells": [
+    "14,3",
+    "5,2",
+    "2,0",
+    "6,1",
+    "3,2",
+    "8,0"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#713e14",
+    "#7a3525",
+    "#88735f",
+    "#b5d5e3",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "ceramic-dark",
+    "glass-clear",
+    "ken",
+    "stone-masonry-light",
+    "stone-masonry-mid",
+    "storeys-1",
+    "style-other",
+    "wood-dark"
+   ],
+   "variant": "ken-coaster/ride-entrance",
+   "thickRel": 1.46
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "ride-exit",
+   "hash": "a32e0081d2",
+   "kind": "building-whole",
+   "size": "xl",
+   "wdh": [
+    1.5,
+    1.567,
+    1.875
+   ],
+   "tris": 152,
+   "tpu": 34,
+   "mat": 1,
+   "bands": 4,
+   "calls": 1,
+   "bytes": 8480,
+   "vtx": 252,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.03,
+   "minWall": 0.1139,
+   "thick": 0.256,
+   "avgTri": 0.13063,
+   "anglePct": 84,
+   "pieces": 6,
+   "vpt": 1.66,
+   "cells": [
+    "14,3",
+    "5,2",
+    "8,0",
+    "6,1"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#7a3525",
+    "#88735f",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "ceramic-dark",
+    "ken",
+    "stone-masonry-light",
+    "stone-masonry-mid",
+    "storeys-1",
+    "style-other"
+   ],
+   "variant": "ken-coaster/ride-entrance",
+   "thickRel": 1.42
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "stall-drinks",
+   "hash": "cc2f062298",
+   "kind": "building-whole-work-commercial",
+   "size": "xl",
+   "wdh": [
+    1.5,
+    1.8,
+    2.827
+   ],
+   "tris": 480,
+   "tpu": 63,
+   "mat": 1,
+   "bands": 5,
+   "calls": 1,
+   "bytes": 19832,
+   "vtx": 642,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.032,
+   "minWall": 0.075,
+   "thick": 0.2131,
+   "avgTri": 0.0518,
+   "anglePct": 80,
+   "pieces": 11,
+   "vpt": 1.34,
+   "cells": [
+    "14,3",
+    "5,2",
+    "15,3",
+    "8,0",
+    "6,1"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#7a3525",
+    "#7a8491",
+    "#88735f",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "ken",
+    "metal-steel",
+    "modern",
+    "plastic",
+    "stone-masonry-light",
+    "stone-masonry-mid",
+    "storeys-1",
+    "style-other",
+    "textile-cloth-dark",
+    "textile-cloth-light"
+   ],
+   "variant": "ken-coaster/stall-food",
+   "thickRel": 0.9
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "stall-food",
+   "hash": "bab47e4a49",
+   "kind": "building-whole-work-commercial",
+   "size": "xl",
+   "wdh": [
+    1.563,
+    1.8,
+    2.317
+   ],
+   "tris": 430,
+   "tpu": 66,
+   "mat": 1,
+   "bands": 7,
+   "calls": 1,
+   "bytes": 17656,
+   "vtx": 563,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.045,
+   "minTube": 0.2552,
+   "minWall": 0.075,
+   "thick": 0.2186,
+   "avgTri": 0.06147,
+   "anglePct": 70,
+   "pieces": 9,
+   "vpt": 1.31,
+   "cells": [
+    "14,3",
+    "5,2",
+    "8,0",
+    "15,3",
+    "4,2",
+    "6,1",
+    "0,0"
+   ],
+   "colors": [
+    "#1564a4",
+    "#3a3e4b",
+    "#7a3525",
+    "#7a8491",
+    "#88735f",
+    "#ca9f6e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "ken",
+    "metal-steel",
+    "modern",
+    "plastic",
+    "stone-masonry-light",
+    "stone-masonry-mid",
+    "storeys-1",
+    "style-other",
+    "textile-cloth-light"
+   ],
+   "variant": "ken-coaster/stall-food",
+   "thickRel": 0.93
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "stall-information",
+   "hash": "bcef658637",
+   "kind": "building-whole-work-commercial",
+   "size": "xl",
+   "wdh": [
+    1.5,
+    1.725,
+    2.25
+   ],
+   "tris": 258,
+   "tpu": 44,
+   "mat": 1,
+   "bands": 5,
+   "calls": 1,
+   "bytes": 13508,
+   "vtx": 434,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.053,
+   "minWall": 0.075,
+   "thick": 0.1984,
+   "avgTri": 0.08687,
+   "anglePct": 100,
+   "pieces": 11,
+   "vpt": 1.68,
+   "cells": [
+    "14,3",
+    "5,2",
+    "15,3",
+    "4,2",
+    "6,1"
+   ],
+   "colors": [
+    "#1564a4",
+    "#3a3e4b",
+    "#7a8491",
+    "#88735f",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "ken",
+    "metal-steel",
+    "modern",
+    "plastic",
+    "stone-masonry-light",
+    "stone-masonry-mid",
+    "storeys-1",
+    "style-other"
+   ],
+   "thickRel": 0.84
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "stall-toilets",
+   "hash": "078675b165",
+   "kind": "building-whole",
+   "size": "xl",
+   "wdh": [
+    1.5,
+    1.612,
+    2.091
+   ],
+   "tris": 412,
+   "tpu": 81,
+   "mat": 1,
+   "bands": 6,
+   "calls": 1,
+   "bytes": 17796,
+   "vtx": 574,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.024,
+   "minWall": 0.0509,
+   "thick": 0.245,
+   "avgTri": 0.05482,
+   "anglePct": 87,
+   "pieces": 13,
+   "vpt": 1.39,
+   "cells": [
+    "14,3",
+    "5,2",
+    "15,3",
+    "1,1",
+    "8,0",
+    "6,1"
+   ],
+   "colors": [
+    "#21552a",
+    "#3a3e4b",
+    "#7a3525",
+    "#7a8491",
+    "#88735f",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "ceramic-dark",
+    "ken",
+    "metal-steel",
+    "modern",
+    "plastic",
+    "stone-masonry-light",
+    "stone-masonry-mid",
+    "storeys-1",
+    "style-other"
+   ],
+   "thickRel": 1.36
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "tree-large",
+   "hash": "795bc126f5",
+   "kind": "nature-flora-tree",
+   "size": "xl",
+   "wdh": [
+    1.316,
+    1.316,
+    2.939
+   ],
+   "tris": 380,
+   "tpu": 75,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 9604,
+   "vtx": 240,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.015,
+   "minTube": 0.3,
+   "minWall": 0.1869,
+   "thick": 0.2727,
+   "avgTri": 0.03583,
+   "anglePct": 9,
+   "pieces": 5,
+   "vpt": 0.63,
+   "cells": [
+    "1,1",
+    "3,0"
+   ],
+   "colors": [
+    "#21552a",
+    "#52301e"
+   ],
+   "tags": [
+    "bark",
+    "ken",
+    "leaf-dark"
+   ],
+   "variant": "ken-coaster/tree",
+   "thickRel": 1.46
+  },
+  {
+   "kit": "ken-coaster",
+   "name": "tree",
+   "hash": "61a6afed21",
+   "kind": "nature-flora-tree",
+   "size": "xl",
+   "wdh": [
+    1.283,
+    1.283,
+    1.781
+   ],
+   "tris": 380,
+   "tpu": 130,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 9768,
+   "vtx": 248,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.015,
+   "minWall": 0.1869,
+   "thick": 0.2431,
+   "avgTri": 0.02575,
+   "anglePct": 11,
+   "pieces": 5,
+   "vpt": 0.65,
+   "cells": [
+    "1,1",
+    "3,0"
+   ],
+   "colors": [
+    "#21552a",
+    "#52301e"
+   ],
+   "tags": [
+    "bark",
+    "ken",
+    "leaf-dark"
+   ],
+   "variant": "ken-coaster/tree",
+   "thickRel": 1.3
+  },
+  {
    "kit": "ken-commercial",
    "collection": "ken-city",
    "name": "awning-wide",
@@ -194949,7 +195799,7 @@
     "style-modern"
    ],
    "variant": "ken-commercial/building-b",
-   "thickRel": 1.1
+   "thickRel": 1.11
   },
   {
    "kit": "ken-commercial",
@@ -195007,7 +195857,7 @@
     "style-modern"
    ],
    "variant": "ken-commercial/building-b",
-   "thickRel": 0.98
+   "thickRel": 0.99
   },
   {
    "kit": "ken-commercial",
@@ -195069,7 +195919,7 @@
     "style-modern"
    ],
    "variant": "ken-commercial/building-b",
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "ken-commercial",
@@ -195130,7 +195980,7 @@
     "storeys-3",
     "style-modern"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.02
   },
   {
    "kit": "ken-commercial",
@@ -195189,7 +196039,7 @@
     "storeys-2",
     "style-modern"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.92
   },
   {
    "kit": "ken-commercial",
@@ -195250,7 +196100,7 @@
     "style-modern"
    ],
    "variant": "ken-commercial/building-f",
-   "thickRel": 1.06
+   "thickRel": 1.07
   },
   {
    "kit": "ken-commercial",
@@ -195310,7 +196160,7 @@
     "style-modern"
    ],
    "variant": "ken-commercial/building-f",
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "ken-commercial",
@@ -195370,7 +196220,7 @@
     "style-modern"
    ],
    "variant": "ken-commercial/building-h",
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "ken-commercial",
@@ -195430,7 +196280,7 @@
     "style-modern"
    ],
    "variant": "ken-commercial/building-h",
-   "thickRel": 1.13
+   "thickRel": 1.14
   },
   {
    "kit": "ken-commercial",
@@ -195550,7 +196400,7 @@
     "storeys-3",
     "style-modern"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.9
   },
   {
    "kit": "ken-commercial",
@@ -195609,7 +196459,7 @@
     "storeys-5",
     "style-modern"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.13
   },
   {
    "kit": "ken-commercial",
@@ -195668,7 +196518,7 @@
     "storeys-6",
     "style-modern"
    ],
-   "thickRel": 1.41
+   "thickRel": 1.42
   },
   {
    "kit": "ken-commercial",
@@ -195727,7 +196577,7 @@
     "storeys-6",
     "style-modern"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "ken-commercial",
@@ -216418,7 +217268,7 @@
     "ken",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.91
+   "thickRel": 0.82
   },
   {
    "kit": "ken-grave",
@@ -225647,7 +226497,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/path-stone",
-   "thickRel": 0.74
+   "thickRel": 0.67
   },
   {
    "kit": "ken-nature",
@@ -225687,7 +226537,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/path-stone",
-   "thickRel": 0.73
+   "thickRel": 0.66
   },
   {
    "kit": "ken-nature",
@@ -225727,7 +226577,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/path-stone",
-   "thickRel": 0.94
+   "thickRel": 0.85
   },
   {
    "kit": "ken-nature",
@@ -225767,7 +226617,7 @@
     "stone-rock"
    ],
    "variant": "ken-nature/path-stone",
-   "thickRel": 1.17
+   "thickRel": 1.06
   },
   {
    "kit": "ken-nature",
@@ -225807,7 +226657,7 @@
     "wood-light"
    ],
    "variant": "ken-nature/path-wood",
-   "thickRel": 0.82
+   "thickRel": 0.74
   },
   {
    "kit": "ken-nature",
@@ -225847,7 +226697,7 @@
     "wood-light"
    ],
    "variant": "ken-nature/path-wood",
-   "thickRel": 0.99
+   "thickRel": 0.89
   },
   {
    "kit": "ken-nature",
@@ -225887,7 +226737,7 @@
     "wood-light"
    ],
    "variant": "ken-nature/path-wood",
-   "thickRel": 1.4
+   "thickRel": 1.27
   },
   {
    "kit": "ken-nature",
@@ -228709,7 +229559,7 @@
     "ken",
     "stone-masonry-mid"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.14
   },
   {
    "kit": "ken-pirate",
@@ -234226,7 +235076,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-proto/stairs-diagonal",
-   "thickRel": 1.5
+   "thickRel": 1.49
   },
   {
    "kit": "ken-proto",
@@ -235847,7 +236697,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand-round",
-   "thickRel": 1.27
+   "thickRel": 1.28
   },
   {
    "kit": "ken-racing",
@@ -235894,7 +236744,7 @@
     "stone-masonry-mid"
    ],
    "variant": "ken-racing/grand-stand",
-   "thickRel": 1.76
+   "thickRel": 1.77
   },
   {
    "kit": "ken-racing",
@@ -236406,7 +237256,7 @@
     "style-other"
    ],
    "variant": "ken-racing/pits-garage",
-   "thickRel": 0.96
+   "thickRel": 0.97
   },
   {
    "kit": "ken-racing",
@@ -236459,7 +237309,7 @@
     "storeys-1",
     "style-other"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.98
   },
   {
    "kit": "ken-racing",
@@ -236607,7 +237457,7 @@
     "style-other"
    ],
    "variant": "ken-racing/pits-office",
-   "thickRel": 0.98
+   "thickRel": 0.99
   },
   {
    "kit": "ken-racing",
@@ -283072,7 +283922,7 @@
     "wood-light"
    ],
    "variant": "lpa-west/corner-staircase-b",
-   "thickRel": 0.97
+   "thickRel": 0.96
   },
   {
    "kit": "lpa-west",
@@ -311643,7 +312493,7 @@
     "m3",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.85
   },
   {
    "kit": "m3-base",
@@ -320301,7 +321151,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/stone-tile-arrangement-01",
-   "thickRel": 1
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -320342,7 +321192,7 @@
     "stone-masonry-mid"
    ],
    "variant": "m3-base/stone-tile-arrangement-01",
-   "thickRel": 1
+   "thickRel": 0.91
   },
   {
    "kit": "m3-base",
@@ -320791,7 +321641,7 @@
     "m3",
     "stone-masonry-mid"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.84
   },
   {
    "kit": "m3-base",
@@ -327692,7 +328542,7 @@
     "earth-sand",
     "wood-dark"
    ],
-   "thickRel": 1.45
+   "thickRel": 1.43
   },
   {
    "kit": "mali",
@@ -331866,7 +332716,7 @@
     "stone-masonry-mid",
     "stone-rock"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.03
   },
   {
    "kit": "mint",
@@ -333472,7 +334322,7 @@
     "stone-masonry-mid",
     "wood-dark"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.02
   },
   {
    "kit": "mint",
@@ -335735,7 +336585,7 @@
     "storeys-4",
     "style-classic"
    ],
-   "thickRel": 0.44
+   "thickRel": 0.43
   },
   {
    "kit": "mint",
@@ -352894,7 +353744,7 @@
     "storeys-4",
     "style-modern"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.77
   },
   {
    "kit": "quat-buildings",
@@ -353246,7 +354096,7 @@
     "style-modern",
     "textile-cloth-dark"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.93
   },
   {
    "kit": "quat-buildings-2",
@@ -372757,7 +373607,7 @@
     "style-medieval",
     "wood-dark"
    ],
-   "thickRel": 0.64
+   "thickRel": 0.65
   },
   {
    "kit": "quat-medieval",
@@ -375497,7 +376347,7 @@
     "space"
    ],
    "variant": "quat-megakit/platform-stairs-4",
-   "thickRel": 1.8
+   "thickRel": 1.79
   },
   {
    "kit": "quat-megakit",
@@ -415595,7 +416445,7 @@
     "wood-light"
    ],
    "variant": "quat-town/wall-towers-door-1",
-   "thickRel": 1.47
+   "thickRel": 1.45
   },
   {
    "kit": "quat-town",
@@ -415640,7 +416490,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/wall-towers-door-2",
-   "thickRel": 1.51
+   "thickRel": 1.5
   },
   {
    "kit": "quat-town",
@@ -415685,7 +416535,7 @@
     "wood-light"
    ],
    "variant": "quat-town/wall-towers-door-1",
-   "thickRel": 1.45
+   "thickRel": 1.44
   },
   {
    "kit": "quat-town",
@@ -415733,7 +416583,7 @@
     "wood-dark"
    ],
    "variant": "quat-town/wall-towers-door-2",
-   "thickRel": 1.59
+   "thickRel": 1.57
   },
   {
    "kit": "quat-town",
@@ -417661,7 +418511,7 @@
     "wood-light"
    ],
    "variant": "rgp-asia/garden-wall-gate-a",
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "rgp-asia",
@@ -417715,7 +418565,7 @@
     "wood-light"
    ],
    "variant": "rgp-asia/garden-wall-gate-a",
-   "thickRel": 0.98
+   "thickRel": 0.97
   },
   {
    "kit": "rgp-asia",
@@ -420607,7 +421457,7 @@
     "wood-dark",
     "wood-light"
    ],
-   "thickRel": 4.16
+   "thickRel": 3.77
   },
   {
    "kit": "rgp-cars",
@@ -427035,7 +427885,7 @@
     "textile-rope",
     "wood-dark"
    ],
-   "thickRel": 1.2
+   "thickRel": 1.19
   },
   {
    "kit": "rgp-medieval",
@@ -483196,7 +484046,7 @@
     "leaf-dark",
     "wizp"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.95
   },
   {
    "kit": "wizp-asia",
@@ -483951,7 +484801,7 @@
     "wizp",
     "wood-light"
    ],
-   "thickRel": 1.97
+   "thickRel": 1.78
   },
   {
    "kit": "wizp-fish",

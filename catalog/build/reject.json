@@ -726,8 +726,7 @@
   },
   {
    "slug": "kenney_coaster-kit",
-   "name": "Kenney Coaster Kit",
-   "note": "This pack was never imported — nothing from it is in the catalog."
+   "name": "Kenney Coaster Kit"
   },
   {
    "slug": "3DValley",
@@ -2694,10 +2693,12 @@
   {
    "slug": "kenney_coaster-kit",
    "name": "Kenney Coaster Kit",
+   "kit": "ken-coaster",
    "format": "glb",
    "inSource": 183,
-   "inCatalog": 0,
+   "inCatalog": 16,
    "listed": 44,
+   "scale": 1.5,
    "folder": "Models/GLB format"
   },
   {
@@ -2795,6 +2796,10 @@
   {
    "id": "actor-figure-human",
    "name": "Human"
+  },
+  {
+   "id": "actor-figure-monster",
+   "name": "Monster"
   },
   {
    "id": "actor-figure-robot",
@@ -3025,114 +3030,6 @@
    "name": "Ore"
   },
   {
-   "id": "resource-consumable",
-   "name": "Consumable"
-  },
-  {
-   "id": "nondurable-nonfood-care",
-   "name": "Care"
-  },
-  {
-   "id": "decor",
-   "name": "Decor"
-  },
-  {
-   "id": "decor-pictureframe",
-   "name": "Picture frame"
-  },
-  {
-   "id": "decor-mount",
-   "name": "Mount"
-  },
-  {
-   "id": "decor-easel",
-   "name": "Easel"
-  },
-  {
-   "id": "decor-globe",
-   "name": "Globe"
-  },
-  {
-   "id": "decor-birdhouse",
-   "name": "Birdhouse"
-  },
-  {
-   "id": "decor-planet",
-   "name": "Planet"
-  },
-  {
-   "id": "decor-lattice",
-   "name": "Lattice"
-  },
-  {
-   "id": "decor-seasonal",
-   "name": "Seasonal"
-  },
-  {
-   "id": "decor-seasonal-wreath",
-   "name": "Wreath"
-  },
-  {
-   "id": "decor-seasonal-gift",
-   "name": "Gift"
-  },
-  {
-   "id": "decor-seasonal-gingerbread",
-   "name": "Gingerbread"
-  },
-  {
-   "id": "decor-seasonal-candycane",
-   "name": "Candycane"
-  },
-  {
-   "id": "decor-seasonal-halloween",
-   "name": "Halloween"
-  },
-  {
-   "id": "decor-seasonal-snow",
-   "name": "Snow"
-  },
-  {
-   "id": "decor-monument",
-   "name": "Monument"
-  },
-  {
-   "id": "decor-monument-statue",
-   "name": "Statue"
-  },
-  {
-   "id": "decor-monument-grave",
-   "name": "Grave"
-  },
-  {
-   "id": "decor-monument-fountain",
-   "name": "Fountain"
-  },
-  {
-   "id": "decor-monument-plinth",
-   "name": "Plinth"
-  },
-  {
-   "id": "decor-monument-totem",
-   "name": "Totem"
-  },
-  {
-   "id": "decor-monument-altar",
-   "name": "Altar"
-  },
-  {
-   "id": "decor-fire",
-   "name": "Fire"
-  },
-  {
-   "id": "nondurable-nonfood-candle",
-   "name": "Candle"
-  },
-  {
-   "id": "decor-fire-brazier",
-   "name": "Brazier"
-  },
-  {
    "id": "infra",
    "name": "Infra"
   },
@@ -3181,30 +3078,6 @@
    "name": "Banner"
   },
   {
-   "id": "infra-route-platform",
-   "name": "Platform"
-  },
-  {
-   "id": "infra-route-platform-deck",
-   "name": "Deck"
-  },
-  {
-   "id": "infra-route-platform-dock",
-   "name": "Dock"
-  },
-  {
-   "id": "infra-route-platform-catwalk",
-   "name": "Catwalk"
-  },
-  {
-   "id": "infra-route-platform-stilt",
-   "name": "Stilt"
-  },
-  {
-   "id": "infra-skatepark",
-   "name": "Skatepark"
-  },
-  {
    "id": "infra-publicutility",
    "name": "Publicutility"
   },
@@ -3225,20 +3098,24 @@
    "name": "Antenna"
   },
   {
-   "id": "infra-publicutility-streetfurniture-hydrant",
-   "name": "Hydrant"
-  },
-  {
    "id": "infra-publicutility-solar",
    "name": "Solar"
   },
   {
-   "id": "infra-publicutility-streetfurniture-well",
-   "name": "Well"
-  },
-  {
    "id": "infra-publicutility-electricity",
    "name": "Electricity"
+  },
+  {
+   "id": "infra-publicutility-streetfurniture",
+   "name": "Streetfurniture"
+  },
+  {
+   "id": "infra-publicutility-streetfurniture-hydrant",
+   "name": "Hydrant"
+  },
+  {
+   "id": "infra-publicutility-streetfurniture-well",
+   "name": "Well"
   },
   {
    "id": "infra-publicutility-streetfurniture-light",
@@ -3291,6 +3168,26 @@
   {
    "id": "infra-route-fixedladder",
    "name": "Fixed ladder"
+  },
+  {
+   "id": "infra-route-platform",
+   "name": "Platform"
+  },
+  {
+   "id": "infra-route-platform-deck",
+   "name": "Deck"
+  },
+  {
+   "id": "infra-route-platform-dock",
+   "name": "Dock"
+  },
+  {
+   "id": "infra-route-platform-catwalk",
+   "name": "Catwalk"
+  },
+  {
+   "id": "infra-route-platform-stilt",
+   "name": "Stilt"
   },
   {
    "id": "infra-barrier",
@@ -3393,24 +3290,76 @@
    "name": "Cone"
   },
   {
-   "id": "device-mechanical-contraption",
-   "name": "Contraption"
+   "id": "infra-vehicle",
+   "name": "Vehicle"
   },
   {
-   "id": "device-mechanical-contraption-puzzle",
-   "name": "Puzzle"
+   "id": "infra-vehicle-water",
+   "name": "Water"
   },
   {
-   "id": "device-mechanical-contraption-trap",
-   "name": "Trap"
+   "id": "infra-vehicle-water-ship",
+   "name": "Ship"
   },
   {
-   "id": "device-mechanical-contraption-execution",
-   "name": "Execution"
+   "id": "infra-vehicle-water-boat",
+   "name": "Boat"
+  },
+  {
+   "id": "infra-vehicle-water-boat-rowboat",
+   "name": "Rowboat"
+  },
+  {
+   "id": "infra-vehicle-air",
+   "name": "Air"
+  },
+  {
+   "id": "infra-vehicle-air-plane",
+   "name": "Plane"
+  },
+  {
+   "id": "infra-vehicle-air-space",
+   "name": "Space"
+  },
+  {
+   "id": "infra-vehicle-land",
+   "name": "Land"
+  },
+  {
+   "id": "infra-vehicle-land-wheelchair",
+   "name": "Wheelchair"
+  },
+  {
+   "id": "infra-vehicle-land-handcart",
+   "name": "Handcart"
+  },
+  {
+   "id": "infra-vehicle-land-cart",
+   "name": "Cart"
+  },
+  {
+   "id": "infra-vehicle-land-car",
+   "name": "Car"
+  },
+  {
+   "id": "infra-vehicle-land-truck",
+   "name": "Truck"
+  },
+  {
+   "id": "infra-vehicle-land-train",
+   "name": "Train"
+  },
+  {
+   "id": "infra-skatepark",
+   "name": "Skatepark"
+  },
+  {
+   "id": "building",
+   "name": "Building"
   },
   {
    "id": "building-whole",
-   "name": "Building"
+   "name": "Whole"
   },
   {
    "id": "building-whole-residential",
@@ -3501,84 +3450,160 @@
    "name": "Storage"
   },
   {
-   "id": "infra-vehicle",
-   "name": "Vehicle"
+   "id": "building-part",
+   "name": "Part"
   },
   {
-   "id": "infra-vehicle-water",
-   "name": "Water"
+   "id": "building-part-wall",
+   "name": "Wall"
   },
   {
-   "id": "infra-vehicle-water-ship",
-   "name": "Ship"
+   "id": "building-part-wall-unit",
+   "name": "Unit"
   },
   {
-   "id": "infra-vehicle-water-boat",
-   "name": "Boat"
+   "id": "building-part-wall-unit-doorway",
+   "name": "Doorway"
   },
   {
-   "id": "infra-vehicle-water-boat-rowboat",
-   "name": "Rowboat"
+   "id": "building-part-wall-unit-window",
+   "name": "Window"
   },
   {
-   "id": "infra-vehicle-air",
-   "name": "Air"
+   "id": "building-part-wall-window",
+   "name": "Window"
   },
   {
-   "id": "infra-vehicle-air-plane",
-   "name": "Plane"
+   "id": "building-part-wall-doorway",
+   "name": "Doorway"
   },
   {
-   "id": "infra-vehicle-air-space",
-   "name": "Space"
+   "id": "building-part-wall-door",
+   "name": "Door"
   },
   {
-   "id": "infra-vehicle-land",
-   "name": "Land"
+   "id": "building-part-wall-door-trap",
+   "name": "Trap"
   },
   {
-   "id": "infra-vehicle-land-wheelchair",
-   "name": "Wheelchair"
+   "id": "building-part-wall-door-single",
+   "name": "Single"
   },
   {
-   "id": "infra-vehicle-land-handcart",
-   "name": "Handcart"
+   "id": "building-part-wall-door-double",
+   "name": "Double"
   },
   {
-   "id": "infra-vehicle-land-cart",
-   "name": "Cart"
+   "id": "building-part-floor",
+   "name": "Floor"
   },
   {
-   "id": "infra-vehicle-land-car",
-   "name": "Car"
+   "id": "building-part-floor-wood",
+   "name": "Wood"
   },
   {
-   "id": "infra-vehicle-land-truck",
-   "name": "Truck"
+   "id": "building-part-floor-stone",
+   "name": "Stone"
   },
   {
-   "id": "infra-vehicle-land-train",
-   "name": "Train"
+   "id": "building-part-floor-dirt",
+   "name": "Dirt"
+  },
+  {
+   "id": "building-part-floor-tiled",
+   "name": "Tiled"
+  },
+  {
+   "id": "building-part-roof",
+   "name": "Roof"
+  },
+  {
+   "id": "building-part-roof-unit",
+   "name": "Unit"
+  },
+  {
+   "id": "building-part-roof-tower",
+   "name": "Tower"
+  },
+  {
+   "id": "building-part-roof-chimney",
+   "name": "Chimney"
+  },
+  {
+   "id": "building-part-stairs",
+   "name": "Stairs"
+  },
+  {
+   "id": "building-part-stairs-curved",
+   "name": "Curved"
+  },
+  {
+   "id": "building-part-stairs-open",
+   "name": "Open"
+  },
+  {
+   "id": "building-part-stairs-step",
+   "name": "Step"
+  },
+  {
+   "id": "building-part-pillar",
+   "name": "Pillar"
+  },
+  {
+   "id": "building-part-fixture",
+   "name": "Fixture"
+  },
+  {
+   "id": "building-part-fixture-cabinet",
+   "name": "Cabinet"
+  },
+  {
+   "id": "building-part-fixture-bath",
+   "name": "Bath"
+  },
+  {
+   "id": "building-part-fixture-toilet",
+   "name": "Toilet"
+  },
+  {
+   "id": "building-part-fixture-toilet-toilet",
+   "name": "Toilet"
+  },
+  {
+   "id": "building-part-fixture-toilet-roll",
+   "name": "Toilet roll holder"
+  },
+  {
+   "id": "building-part-fixture-shower",
+   "name": "Shower"
+  },
+  {
+   "id": "building-part-fixture-sink",
+   "name": "Sink"
+  },
+  {
+   "id": "building-part-fixture-counter",
+   "name": "Counter"
+  },
+  {
+   "id": "building-part-fixture-towelrail",
+   "name": "Towel rail"
+  },
+  {
+   "id": "building-part-fixture-fireplace",
+   "name": "Fireplace"
+  },
+  {
+   "id": "building-part-fixture-awning",
+   "name": "Awning"
+  },
+  {
+   "id": "nondurable",
+   "name": "Nondurable"
   },
   {
    "id": "nondurable-food",
    "name": "Food"
-  },
-  {
-   "id": "nondurable-food-confectionery",
-   "name": "Sweet"
-  },
-  {
-   "id": "nondurable-food-confectionery-chocolate",
-   "name": "Chocolate"
-  },
-  {
-   "id": "nondurable-food-confectionery-icecream",
-   "name": "Ice cream"
-  },
-  {
-   "id": "nondurable-food-confectionery-lollipop",
-   "name": "Lollipop"
   },
   {
    "id": "nondurable-food-meal",
@@ -3829,6 +3854,46 @@
    "name": "Milk"
   },
   {
+   "id": "nondurable-food-confectionery",
+   "name": "Confectionery"
+  },
+  {
+   "id": "nondurable-food-confectionery-chocolate",
+   "name": "Chocolate"
+  },
+  {
+   "id": "nondurable-food-confectionery-icecream",
+   "name": "Ice cream"
+  },
+  {
+   "id": "nondurable-food-confectionery-lollipop",
+   "name": "Lollipop"
+  },
+  {
+   "id": "nondurable-nonfood",
+   "name": "Nonfood"
+  },
+  {
+   "id": "nondurable-nonfood-care",
+   "name": "Care"
+  },
+  {
+   "id": "nondurable-nonfood-candle",
+   "name": "Candle"
+  },
+  {
+   "id": "nondurable-nonfood-towelroll",
+   "name": "Towelroll"
+  },
+  {
+   "id": "nondurable-nonfood-fire",
+   "name": "Fire"
+  },
+  {
+   "id": "nondurable-nonfood-toiletroll",
+   "name": "Toiletroll"
+  },
+  {
    "id": "device",
    "name": "Device"
   },
@@ -3961,46 +4026,6 @@
    "name": "Stagelight"
   },
   {
-   "id": "device-machine-public",
-   "name": "Commercialmachine"
-  },
-  {
-   "id": "device-machine-public-kiosk",
-   "name": "Kiosk"
-  },
-  {
-   "id": "device-machine-public-arcade",
-   "name": "Arcade"
-  },
-  {
-   "id": "device-machine-public-transaction",
-   "name": "Transaction"
-  },
-  {
-   "id": "device-machine-work",
-   "name": "Workmachine"
-  },
-  {
-   "id": "device-machine-work-line",
-   "name": "Line"
-  },
-  {
-   "id": "device-machine-work-line-conveyor",
-   "name": "Conveyor"
-  },
-  {
-   "id": "device-machine-work-line-station",
-   "name": "Station"
-  },
-  {
-   "id": "device-machine-work-line-carwash",
-   "name": "Carwash"
-  },
-  {
-   "id": "device-machine-work-controlterminal",
-   "name": "Controlterminal"
-  },
-  {
    "id": "device-mechanical",
    "name": "Mechanical"
   },
@@ -4097,44 +4122,68 @@
    "name": "Grinder"
   },
   {
+   "id": "device-mechanical-contraption",
+   "name": "Contraption"
+  },
+  {
+   "id": "device-mechanical-contraption-puzzle",
+   "name": "Puzzle"
+  },
+  {
+   "id": "device-mechanical-contraption-trap",
+   "name": "Trap"
+  },
+  {
+   "id": "device-mechanical-contraption-execution",
+   "name": "Execution"
+  },
+  {
+   "id": "device-machine",
+   "name": "Machine"
+  },
+  {
+   "id": "device-machine-public",
+   "name": "Public"
+  },
+  {
+   "id": "device-machine-public-kiosk",
+   "name": "Kiosk"
+  },
+  {
+   "id": "device-machine-public-arcade",
+   "name": "Arcade"
+  },
+  {
+   "id": "device-machine-public-transaction",
+   "name": "Transaction"
+  },
+  {
+   "id": "device-machine-work",
+   "name": "Work"
+  },
+  {
+   "id": "device-machine-work-line",
+   "name": "Line"
+  },
+  {
+   "id": "device-machine-work-line-conveyor",
+   "name": "Conveyor"
+  },
+  {
+   "id": "device-machine-work-line-station",
+   "name": "Station"
+  },
+  {
+   "id": "device-machine-work-line-carwash",
+   "name": "Carwash"
+  },
+  {
+   "id": "device-machine-work-controlterminal",
+   "name": "Controlterminal"
+  },
+  {
    "id": "sports",
    "name": "Sports"
-  },
-  {
-   "id": "sports-equipment",
-   "name": "Sport"
-  },
-  {
-   "id": "sports-equipment-ball",
-   "name": "Ball"
-  },
-  {
-   "id": "sports-equipment-gear",
-   "name": "Gear"
-  },
-  {
-   "id": "sports-equipment-gear-gym",
-   "name": "Gym"
-  },
-  {
-   "id": "sports-equipment-gear-handheld",
-   "name": "Handheld"
-  },
-  {
-   "id": "sports-equipment-target",
-   "name": "Target"
-  },
-  {
-   "id": "sports-equipment-dummy",
-   "name": "Dummy"
-  },
-  {
-   "id": "sports-equipment-trophy",
-   "name": "Trophy"
-  },
-  {
-   "id": "sports-equipment-watersport",
-   "name": "Watersport"
   },
   {
    "id": "sports-play",
@@ -4153,8 +4202,60 @@
    "name": "Plushie"
   },
   {
+   "id": "sports-play-toy-miniature",
+   "name": "Miniature"
+  },
+  {
+   "id": "sports-play-toy-outdoor",
+   "name": "Outdoor"
+  },
+  {
+   "id": "sports-play-toy-puzzle",
+   "name": "Puzzle"
+  },
+  {
    "id": "sports-play-gamblingequipment",
    "name": "Gamblingequipment"
+  },
+  {
+   "id": "sports-equipment",
+   "name": "Equipment"
+  },
+  {
+   "id": "sports-equipment-ball",
+   "name": "Ball"
+  },
+  {
+   "id": "sports-equipment-gear",
+   "name": "Gear"
+  },
+  {
+   "id": "sports-equipment-gear-gym",
+   "name": "Gym"
+  },
+  {
+   "id": "sports-equipment-gear-handheld",
+   "name": "Handheld"
+  },
+  {
+   "id": "sports-equipment-gear-bowling",
+   "name": "Bowling"
+  },
+  {
+   "id": "sports-equipment-target",
+   "name": "Target"
+  },
+  {
+   "id": "sports-equipment-dummy",
+   "name": "Dummy"
+  },
+  {
+   "id": "sports-equipment-trophy",
+   "name": "Trophy"
+  },
+  {
+   "id": "sports-equipment-watersport",
+   "name": "Watersport"
   },
   {
    "id": "householdfurnishing",
@@ -4333,156 +4434,144 @@
    "name": "Floor"
   },
   {
-   "id": "building-part",
-   "name": "Buildpart"
+   "id": "decor",
+   "name": "Decor"
   },
   {
-   "id": "building-part-wall",
-   "name": "Wall"
+   "id": "decor-pictureframe",
+   "name": "Picture frame"
   },
   {
-   "id": "building-part-wall-unit",
-   "name": "Unit"
+   "id": "decor-mount",
+   "name": "Mount"
   },
   {
-   "id": "building-part-wall-unit-doorway",
-   "name": "Doorway"
+   "id": "decor-easel",
+   "name": "Easel"
   },
   {
-   "id": "building-part-wall-unit-window",
-   "name": "Window"
+   "id": "decor-globe",
+   "name": "Globe"
   },
   {
-   "id": "building-part-wall-window",
-   "name": "Window"
+   "id": "decor-birdhouse",
+   "name": "Birdhouse"
   },
   {
-   "id": "building-part-wall-doorway",
-   "name": "Doorway"
+   "id": "decor-lattice",
+   "name": "Lattice"
   },
   {
-   "id": "building-part-floor",
-   "name": "Floor"
+   "id": "decor-seasonal",
+   "name": "Seasonal"
   },
   {
-   "id": "building-part-floor-wood",
-   "name": "Wood"
+   "id": "decor-seasonal-wreath",
+   "name": "Wreath"
   },
   {
-   "id": "building-part-floor-stone",
-   "name": "Stone"
+   "id": "decor-seasonal-gift",
+   "name": "Gift"
   },
   {
-   "id": "building-part-floor-dirt",
-   "name": "Dirt"
+   "id": "decor-seasonal-gingerbread",
+   "name": "Gingerbread"
   },
   {
-   "id": "building-part-floor-tiled",
-   "name": "Tiled"
+   "id": "decor-seasonal-candycane",
+   "name": "Candycane"
   },
   {
-   "id": "building-part-roof",
-   "name": "Roof"
+   "id": "decor-seasonal-halloween",
+   "name": "Halloween"
   },
   {
-   "id": "building-part-roof-unit",
-   "name": "Unit"
+   "id": "decor-seasonal-snow",
+   "name": "Snow"
   },
   {
-   "id": "building-part-roof-tower",
-   "name": "Tower"
+   "id": "decor-fire",
+   "name": "Fire"
   },
   {
-   "id": "building-part-roof-chimney",
-   "name": "Chimney"
+   "id": "decor-fire-brazier",
+   "name": "Brazier"
   },
   {
-   "id": "building-part-stairs",
-   "name": "Stairs"
+   "id": "decor-monument",
+   "name": "Monument"
   },
   {
-   "id": "building-part-stairs-curved",
-   "name": "Curved"
+   "id": "decor-monument-statue",
+   "name": "Statue"
   },
   {
-   "id": "building-part-stairs-open",
+   "id": "decor-monument-grave",
+   "name": "Grave"
+  },
+  {
+   "id": "decor-monument-fountain",
+   "name": "Fountain"
+  },
+  {
+   "id": "decor-monument-plinth",
+   "name": "Plinth"
+  },
+  {
+   "id": "decor-monument-totem",
+   "name": "Totem"
+  },
+  {
+   "id": "decor-monument-altar",
+   "name": "Altar"
+  },
+  {
+   "id": "writing",
+   "name": "Writing"
+  },
+  {
+   "id": "writing-board",
+   "name": "Board"
+  },
+  {
+   "id": "writing-supplies",
+   "name": "Supplies"
+  },
+  {
+   "id": "writing-supplies-tools",
+   "name": "Tools"
+  },
+  {
+   "id": "writing-supplies-office",
+   "name": "Office"
+  },
+  {
+   "id": "writing-document",
+   "name": "Document"
+  },
+  {
+   "id": "writing-document-book",
+   "name": "Book"
+  },
+  {
+   "id": "writing-document-book-closed",
+   "name": "Closed"
+  },
+  {
+   "id": "writing-document-book-open",
    "name": "Open"
   },
   {
-   "id": "building-part-stairs-step",
-   "name": "Step"
+   "id": "writing-document-scroll",
+   "name": "Scroll"
   },
   {
-   "id": "building-part-pillar",
-   "name": "Pillar"
+   "id": "writing-document-scroll-rolled",
+   "name": "Rolled"
   },
   {
-   "id": "building-part-fixture",
-   "name": "Fixed"
-  },
-  {
-   "id": "building-part-fixture-cabinet",
-   "name": "Cabinet"
-  },
-  {
-   "id": "building-part-fixture-bath",
-   "name": "Bath"
-  },
-  {
-   "id": "building-part-fixture-toilet",
-   "name": "Toilet"
-  },
-  {
-   "id": "building-part-fixture-toilet-toilet",
-   "name": "Toilet"
-  },
-  {
-   "id": "building-part-fixture-toilet-roll",
-   "name": "Toilet roll"
-  },
-  {
-   "id": "building-part-fixture-shower",
-   "name": "Shower"
-  },
-  {
-   "id": "building-part-fixture-sink",
-   "name": "Sink"
-  },
-  {
-   "id": "building-part-wall-door",
-   "name": "Door"
-  },
-  {
-   "id": "building-part-wall-door-trap",
-   "name": "Trap"
-  },
-  {
-   "id": "building-part-wall-door-single",
-   "name": "Single"
-  },
-  {
-   "id": "building-part-wall-door-double",
-   "name": "Double"
-  },
-  {
-   "id": "building-part-fixture-counter",
-   "name": "Counter"
-  },
-  {
-   "id": "building-part-fixture-towelrail",
-   "name": "Towel rail"
-  },
-  {
-   "id": "nondurable-nonfood-towelroll",
-   "name": "Towelroll"
-  },
-  {
-   "id": "building-part-fixture-fireplace",
-   "name": "Fireplace"
-  },
-  {
-   "id": "building-part-fixture-awning",
-   "name": "Awning"
+   "id": "writing-document-scroll-open",
+   "name": "Open"
   },
   {
    "id": "handheldtool",
@@ -4625,42 +4714,6 @@
    "name": "Weapon"
   },
   {
-   "id": "handheldtool-weapon-munition-explosives",
-   "name": "Explosives"
-  },
-  {
-   "id": "handheldtool-weapon-munition-explosives-grenade",
-   "name": "Grenade"
-  },
-  {
-   "id": "handheldtool-weapon-munition-explosives-dynamite",
-   "name": "Dynamite"
-  },
-  {
-   "id": "handheldtool-weapon-munition-explosives-mine",
-   "name": "Mine"
-  },
-  {
-   "id": "handheldtool-weapon-munition-explosives-blackpowder",
-   "name": "Blackpowder"
-  },
-  {
-   "id": "handheldtool-weapon-munition-ammo",
-   "name": "Ammo"
-  },
-  {
-   "id": "handheldtool-weapon-munition-ammo-arrow",
-   "name": "Arrow"
-  },
-  {
-   "id": "handheldtool-weapon-munition-ammo-bullet",
-   "name": "Bullet"
-  },
-  {
-   "id": "handheldtool-weapon-munition-ammo-ball",
-   "name": "Ball"
-  },
-  {
    "id": "handheldtool-weapon-magic",
    "name": "Magic"
   },
@@ -4765,52 +4818,44 @@
    "name": "Rifle"
   },
   {
-   "id": "writing",
-   "name": "Writing"
+   "id": "handheldtool-weapon-munition",
+   "name": "Munition"
   },
   {
-   "id": "writing-document",
-   "name": "Written"
+   "id": "handheldtool-weapon-munition-explosives",
+   "name": "Explosives"
   },
   {
-   "id": "writing-document-book",
-   "name": "Book"
+   "id": "handheldtool-weapon-munition-explosives-grenade",
+   "name": "Grenade"
   },
   {
-   "id": "writing-document-book-closed",
-   "name": "Closed"
+   "id": "handheldtool-weapon-munition-explosives-dynamite",
+   "name": "Dynamite"
   },
   {
-   "id": "writing-document-book-open",
-   "name": "Open"
+   "id": "handheldtool-weapon-munition-explosives-mine",
+   "name": "Mine"
   },
   {
-   "id": "writing-document-scroll",
-   "name": "Scroll"
+   "id": "handheldtool-weapon-munition-explosives-blackpowder",
+   "name": "Blackpowder"
   },
   {
-   "id": "writing-document-scroll-rolled",
-   "name": "Rolled"
+   "id": "handheldtool-weapon-munition-ammo",
+   "name": "Ammo"
   },
   {
-   "id": "writing-document-scroll-open",
-   "name": "Open"
+   "id": "handheldtool-weapon-munition-ammo-arrow",
+   "name": "Arrow"
   },
   {
-   "id": "writing-board",
-   "name": "Board"
+   "id": "handheldtool-weapon-munition-ammo-bullet",
+   "name": "Bullet"
   },
   {
-   "id": "writing-supplies",
-   "name": "Supplies"
-  },
-  {
-   "id": "writing-supplies-tools",
-   "name": "Tools"
-  },
-  {
-   "id": "writing-supplies-office",
-   "name": "Office"
+   "id": "handheldtool-weapon-munition-ammo-ball",
+   "name": "Ball"
   },
   {
    "id": "portable",
@@ -4845,10 +4890,6 @@
    "name": "Steel"
   },
   {
-   "id": "portable-floorsign",
-   "name": "Floorsign"
-  },
-  {
    "id": "portable-light",
    "name": "Light"
   },
@@ -4857,16 +4898,12 @@
    "name": "Torch"
   },
   {
-   "id": "nondurable-nonfood-fire",
-   "name": "Fire"
+   "id": "portable-light-worklight",
+   "name": "Worklight"
   },
   {
    "id": "portable-light-campfire",
    "name": "Campfire"
-  },
-  {
-   "id": "portable-light-worklight",
-   "name": "Worklight"
   },
   {
    "id": "specials",
@@ -4945,130 +4982,6 @@
    "name": "Container"
   },
   {
-   "id": "container-bulkcontainer",
-   "name": "Storage"
-  },
-  {
-   "id": "container-bulkcontainer-can",
-   "name": "Can"
-  },
-  {
-   "id": "container-carried-gas",
-   "name": "Gas can"
-  },
-  {
-   "id": "container-bulkcontainer-trashcan",
-   "name": "Trash"
-  },
-  {
-   "id": "container-carried-water",
-   "name": "Water"
-  },
-  {
-   "id": "container-bulkcontainer-box",
-   "name": "Box"
-  },
-  {
-   "id": "container-bulkcontainer-box-chest",
-   "name": "Chest"
-  },
-  {
-   "id": "container-bulkcontainer-box-crate",
-   "name": "Crate"
-  },
-  {
-   "id": "container-bulkcontainer-box-crate-cube",
-   "name": "Cube"
-  },
-  {
-   "id": "container-bulkcontainer-box-crate-cardboard",
-   "name": "Cardboard"
-  },
-  {
-   "id": "container-bulkcontainer-box-crate-ammo",
-   "name": "Ammo"
-  },
-  {
-   "id": "container-bulkcontainer-box-crate-futuristic",
-   "name": "Futuristic"
-  },
-  {
-   "id": "container-bulkcontainer-box-crate-produce",
-   "name": "Produce"
-  },
-  {
-   "id": "container-bulkcontainer-box-safe",
-   "name": "Safe"
-  },
-  {
-   "id": "container-bulkcontainer-box-locker",
-   "name": "Locker"
-  },
-  {
-   "id": "container-bulkcontainer-box-coffin",
-   "name": "Coffin"
-  },
-  {
-   "id": "container-bulkcontainer-box-cargo",
-   "name": "Cargo"
-  },
-  {
-   "id": "container-bulkcontainer-box-dumpster",
-   "name": "Dumpster"
-  },
-  {
-   "id": "container-bulkcontainer-box-cage",
-   "name": "Cage"
-  },
-  {
-   "id": "container-bulkcontainer-box-pallet",
-   "name": "Pallet"
-  },
-  {
-   "id": "container-bulkcontainer-barrel",
-   "name": "Barrel"
-  },
-  {
-   "id": "container-bulkcontainer-barrel-metal",
-   "name": "Metal"
-  },
-  {
-   "id": "container-bulkcontainer-barrel-wood",
-   "name": "Wood"
-  },
-  {
-   "id": "container-bulkcontainer-cylinder",
-   "name": "Cylinder"
-  },
-  {
-   "id": "container-carried-bucket",
-   "name": "Bucket"
-  },
-  {
-   "id": "container-carried-bucket-tub",
-   "name": "Tub"
-  },
-  {
-   "id": "container-bulkcontainer-trough",
-   "name": "Trough"
-  },
-  {
-   "id": "container-carried-bag",
-   "name": "Bag"
-  },
-  {
-   "id": "container-carried-bag-sack",
-   "name": "Sack"
-  },
-  {
-   "id": "container-carried-bag-kit",
-   "name": "Kit"
-  },
-  {
-   "id": "container-carried-basket",
-   "name": "Basket"
-  },
-  {
    "id": "container-vessel",
    "name": "Vessel"
   },
@@ -5117,6 +5030,10 @@
    "name": "Planter"
   },
   {
+   "id": "container-vessel-pot-jug",
+   "name": "Jug"
+  },
+  {
    "id": "container-vessel-can",
    "name": "Can"
   },
@@ -5139,10 +5056,6 @@
   {
    "id": "container-kitchenware",
    "name": "Kitchenware"
-  },
-  {
-   "id": "container-vessel-pot-jug",
-   "name": "Jug"
   },
   {
    "id": "container-kitchenware-bottle",
@@ -5237,6 +5150,130 @@
    "name": "Condiment"
   },
   {
+   "id": "container-carried",
+   "name": "Carried"
+  },
+  {
+   "id": "container-carried-bag",
+   "name": "Bag"
+  },
+  {
+   "id": "container-carried-bag-sack",
+   "name": "Sack"
+  },
+  {
+   "id": "container-carried-bag-kit",
+   "name": "Kit"
+  },
+  {
+   "id": "container-carried-bucket",
+   "name": "Bucket"
+  },
+  {
+   "id": "container-carried-bucket-tub",
+   "name": "Tub"
+  },
+  {
+   "id": "container-carried-basket",
+   "name": "Basket"
+  },
+  {
+   "id": "container-carried-water",
+   "name": "Water"
+  },
+  {
+   "id": "container-carried-gas",
+   "name": "Gas can"
+  },
+  {
+   "id": "container-bulkcontainer",
+   "name": "Bulkcontainer"
+  },
+  {
+   "id": "container-bulkcontainer-box",
+   "name": "Box"
+  },
+  {
+   "id": "container-bulkcontainer-box-chest",
+   "name": "Chest"
+  },
+  {
+   "id": "container-bulkcontainer-box-crate",
+   "name": "Crate"
+  },
+  {
+   "id": "container-bulkcontainer-box-crate-cube",
+   "name": "Cube"
+  },
+  {
+   "id": "container-bulkcontainer-box-crate-cardboard",
+   "name": "Cardboard"
+  },
+  {
+   "id": "container-bulkcontainer-box-crate-ammo",
+   "name": "Ammo"
+  },
+  {
+   "id": "container-bulkcontainer-box-crate-futuristic",
+   "name": "Futuristic"
+  },
+  {
+   "id": "container-bulkcontainer-box-crate-produce",
+   "name": "Produce"
+  },
+  {
+   "id": "container-bulkcontainer-box-safe",
+   "name": "Safe"
+  },
+  {
+   "id": "container-bulkcontainer-box-locker",
+   "name": "Locker"
+  },
+  {
+   "id": "container-bulkcontainer-box-coffin",
+   "name": "Coffin"
+  },
+  {
+   "id": "container-bulkcontainer-box-cargo",
+   "name": "Cargo"
+  },
+  {
+   "id": "container-bulkcontainer-box-dumpster",
+   "name": "Dumpster"
+  },
+  {
+   "id": "container-bulkcontainer-box-cage",
+   "name": "Cage"
+  },
+  {
+   "id": "container-bulkcontainer-box-pallet",
+   "name": "Pallet"
+  },
+  {
+   "id": "container-bulkcontainer-barrel",
+   "name": "Barrel"
+  },
+  {
+   "id": "container-bulkcontainer-barrel-metal",
+   "name": "Metal"
+  },
+  {
+   "id": "container-bulkcontainer-barrel-wood",
+   "name": "Wood"
+  },
+  {
+   "id": "container-bulkcontainer-cylinder",
+   "name": "Cylinder"
+  },
+  {
+   "id": "container-bulkcontainer-trough",
+   "name": "Trough"
+  },
+  {
+   "id": "container-bulkcontainer-trashcan",
+   "name": "Trashcan"
+  },
+  {
    "id": "nature",
    "name": "Nature"
   },
@@ -5271,10 +5308,6 @@
   {
    "id": "nature-fauna-mammal-marine",
    "name": "Marine"
-  },
-  {
-   "id": "nature-fauna-fantasy",
-   "name": "Fantasy"
   },
   {
    "id": "nature-fauna-amphibian",
@@ -5377,10 +5410,6 @@
    "name": "Lily pad"
   },
   {
-   "id": "nature-fungi",
-   "name": "Fungi"
-  },
-  {
    "id": "nature-remains",
    "name": "Remains"
   },
@@ -5433,26 +5462,6 @@
    "name": "Branch"
   },
   {
-   "id": "nature-rock",
-   "name": "Rock"
-  },
-  {
-   "id": "nature-rock-formation",
-   "name": "Formation"
-  },
-  {
-   "id": "nature-rock-boulder",
-   "name": "Boulder"
-  },
-  {
-   "id": "nature-rock-cobble",
-   "name": "Cobble"
-  },
-  {
-   "id": "nature-rock-pebble",
-   "name": "Pebble"
-  },
-  {
    "id": "nature-terrain",
    "name": "Terrain"
   },
@@ -5475,6 +5484,30 @@
   {
    "id": "nature-terrain-ground-pit",
    "name": "Pit"
+  },
+  {
+   "id": "nature-rock",
+   "name": "Rock"
+  },
+  {
+   "id": "nature-rock-formation",
+   "name": "Formation"
+  },
+  {
+   "id": "nature-rock-boulder",
+   "name": "Boulder"
+  },
+  {
+   "id": "nature-rock-cobble",
+   "name": "Cobble"
+  },
+  {
+   "id": "nature-rock-pebble",
+   "name": "Pebble"
+  },
+  {
+   "id": "nature-fungi",
+   "name": "Fungi"
   }
  ],
  "variants": [
@@ -66882,7 +66915,7 @@
   },
   {
    "kit": "kenney_mini-skate",
-   "name": "infra-vehicle",
+   "name": "vehicle",
    "wdh": [
     1.7,
     1,
@@ -66895,7 +66928,7 @@
    "bytes": 36004,
    "scaled": true,
    "reason": "style",
-   "file": "infra-vehicle.glb"
+   "file": "vehicle.glb"
   },
   {
    "kit": "kenney_mini-arena_1",
@@ -70403,7 +70436,7 @@
   },
   {
    "kit": "kenney_space-kit",
-   "name": "nature-terrain",
+   "name": "terrain",
    "wdh": [
     1.4,
     0.1,
@@ -70415,7 +70448,7 @@
    "bytes": 1248,
    "scaled": true,
    "reason": "style",
-   "file": "nature-terrain.glb"
+   "file": "terrain.glb"
   },
   {
    "kit": "kenney_space-kit",
@@ -111070,15 +111103,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-flume-cap-front",
    "wdh": [
-    0.8,
-    0.4,
+    1.2,
+    0.6,
     0.1
    ],
    "tris": 10,
-   "tpu": 29,
+   "tpu": 19,
    "mat": 1,
-   "hash": "374bc37826",
-   "bytes": 1848,
+   "hash": "76dc6b4337",
+   "bytes": 1872,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-flume-cap-front.glb"
   },
@@ -111086,15 +111120,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-hanging-cap-front",
    "wdh": [
-    0.7,
-    0.4,
+    1,
+    0.6,
     0.1
    ],
    "tris": 14,
-   "tpu": 41,
+   "tpu": 32,
    "mat": 1,
-   "hash": "2ea3b8f087",
-   "bytes": 2068,
+   "hash": "807d829773",
+   "bytes": 2092,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-hanging-cap-front.glb"
   },
@@ -111102,14 +111137,15 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-cap-back",
    "wdh": [
-    0.2,
-    0.2,
+    0.3,
+    0.3,
     0.1
    ],
    "tris": 10,
    "mat": 1,
-   "hash": "7856d645e1",
-   "bytes": 1816,
+   "hash": "5af6355d78",
+   "bytes": 1840,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-cap-back.glb"
   },
@@ -111117,14 +111153,15 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-cap-front",
    "wdh": [
-    0.2,
-    0.2,
+    0.3,
+    0.3,
     0.1
    ],
    "tris": 10,
    "mat": 1,
-   "hash": "3e58c818af",
-   "bytes": 1816,
+   "hash": "3bc8584ef8",
+   "bytes": 1840,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-cap-front.glb"
   },
@@ -111132,15 +111169,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-corner-large-ramp",
    "wdh": [
-    4.1,
-    1.2,
-    4.1
+    6.2,
+    1.8,
+    6.1
    ],
    "tris": 468,
-   "tpu": 23,
+   "tpu": 7,
    "mat": 1,
-   "hash": "b4a0d70f1e",
-   "bytes": 14708,
+   "hash": "803ba520bc",
+   "bytes": 14732,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-corner-large-ramp.glb"
   },
@@ -111148,15 +111186,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-corner-large",
    "wdh": [
-    4.1,
-    0.2,
-    4.1
+    6.2,
+    0.3,
+    6.1
    ],
    "tris": 468,
-   "tpu": 124,
+   "tpu": 37,
    "mat": 1,
-   "hash": "0e0c08d5b7",
-   "bytes": 14696,
+   "hash": "345dfa38b3",
+   "bytes": 14720,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-corner-large.glb"
   },
@@ -111164,15 +111203,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-corner-small-ramp",
    "wdh": [
-    2.1,
-    1.2,
-    2.1
+    3.2,
+    1.8,
+    3.1
    ],
    "tris": 268,
-   "tpu": 51,
+   "tpu": 15,
    "mat": 1,
-   "hash": "d88482aaf8",
-   "bytes": 9092,
+   "hash": "f784653991",
+   "bytes": 9116,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-corner-small-ramp.glb"
   },
@@ -111180,15 +111220,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-corner-small",
    "wdh": [
-    2.1,
-    0.2,
-    2.1
+    3.2,
+    0.3,
+    3.1
    ],
    "tris": 268,
-   "tpu": 260,
+   "tpu": 80,
    "mat": 1,
-   "hash": "99b6ef2f66",
-   "bytes": 9080,
+   "hash": "c048842547",
+   "bytes": 9104,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-corner-small.glb"
   },
@@ -111196,15 +111237,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-curve",
    "wdh": [
-    2.2,
-    0.2,
-    4
+    3.3,
+    0.3,
+    6
    ],
    "tris": 344,
-   "tpu": 174,
+   "tpu": 51,
    "mat": 1,
-   "hash": "cd257101b9",
-   "bytes": 11700,
+   "hash": "ab45d29a77",
+   "bytes": 11724,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-curve.glb"
   },
@@ -111212,15 +111254,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-looping",
    "wdh": [
-    1.2,
-    4,
-    4
+    1.8,
+    6,
+    6
    ],
    "tris": 952,
-   "tpu": 48,
+   "tpu": 14,
    "mat": 1,
-   "hash": "f16f80c407",
-   "bytes": 29212,
+   "hash": "5583e35b23",
+   "bytes": 29236,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-looping.glb"
   },
@@ -111228,15 +111271,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-segment",
    "wdh": [
+    0.4,
     0.3,
-    0.2,
-    0.1
+    0.2
    ],
    "tris": 28,
    "tpu": 82,
    "mat": 1,
-   "hash": "aab99ec8d6",
-   "bytes": 2412,
+   "hash": "4b12714320",
+   "bytes": 2436,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-segment.glb"
   },
@@ -111244,15 +111288,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-bend-large",
    "wdh": [
-    0.3,
-    4,
-    4
+    0.4,
+    6,
+    6
    ],
    "tris": 468,
-   "tpu": 117,
+   "tpu": 35,
    "mat": 1,
-   "hash": "9952b86b30",
-   "bytes": 14664,
+   "hash": "09d5e51ceb",
+   "bytes": 14688,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-bend-large.glb"
   },
@@ -111260,15 +111305,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-bend",
    "wdh": [
-    0.3,
-    2,
-    2
+    0.4,
+    3,
+    3
    ],
    "tris": 268,
-   "tpu": 268,
+   "tpu": 79,
    "mat": 1,
-   "hash": "3aace86c7e",
-   "bytes": 9032,
+   "hash": "e7810a02db",
+   "bytes": 9056,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-bend.glb"
   },
@@ -111276,15 +111322,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-bump-down",
    "wdh": [
-    0.3,
-    0.7,
-    4
+    0.4,
+    1,
+    6
    ],
    "tris": 316,
-   "tpu": 161,
+   "tpu": 107,
    "mat": 1,
-   "hash": "4bcf45b4fc",
-   "bytes": 10280,
+   "hash": "6251523189",
+   "bytes": 10304,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-bump-down.glb"
   },
@@ -111292,15 +111339,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-bump-up",
    "wdh": [
-    0.3,
-    0.7,
-    4
+    0.4,
+    1,
+    6
    ],
    "tris": 316,
-   "tpu": 161,
+   "tpu": 107,
    "mat": 1,
-   "hash": "beef116bbf",
-   "bytes": 10276,
+   "hash": "82cd4cea50",
+   "bytes": 10300,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-bump-up.glb"
   },
@@ -111308,15 +111356,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-hill-beginning",
    "wdh": [
-    0.3,
-    1.1,
-    4
+    0.4,
+    1.7,
+    6
    ],
    "tris": 316,
-   "tpu": 161,
+   "tpu": 82,
    "mat": 1,
-   "hash": "2af565ff63",
-   "bytes": 10316,
+   "hash": "ebfaaa218d",
+   "bytes": 10340,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-hill-beginning.glb"
   },
@@ -111324,15 +111373,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-hill-complete-half",
    "wdh": [
-    0.3,
-    0.7,
-    4
+    0.4,
+    1.1,
+    6
    ],
    "tris": 316,
-   "tpu": 161,
+   "tpu": 107,
    "mat": 1,
-   "hash": "e5a08d9305",
-   "bytes": 10300,
+   "hash": "7bfc30ea9e",
+   "bytes": 10324,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-hill-complete-half.glb"
   },
@@ -111340,15 +111390,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-hill-complete",
    "wdh": [
-    0.3,
-    1.2,
-    4
+    0.4,
+    1.8,
+    6
    ],
    "tris": 316,
-   "tpu": 161,
+   "tpu": 78,
    "mat": 1,
-   "hash": "4f2839c015",
-   "bytes": 10288,
+   "hash": "60619a86c6",
+   "bytes": 10312,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-hill-complete.glb"
   },
@@ -111356,15 +111407,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-hill-end",
    "wdh": [
-    0.3,
-    1.2,
-    4.1
+    0.4,
+    1.8,
+    6.2
    ],
    "tris": 316,
-   "tpu": 156,
+   "tpu": 75,
    "mat": 1,
-   "hash": "107a3b4cc3",
-   "bytes": 10312,
+   "hash": "d1dfaca3be",
+   "bytes": 10336,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-hill-end.glb"
   },
@@ -111372,15 +111424,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-skew-left-side",
    "wdh": [
-    0.3,
-    0.3,
-    4
+    0.5,
+    0.5,
+    6
    ],
    "tris": 268,
-   "tpu": 137,
+   "tpu": 91,
    "mat": 1,
-   "hash": "8bef975ba3",
-   "bytes": 9552,
+   "hash": "0a6baceb4a",
+   "bytes": 9576,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-skew-left-side.glb"
   },
@@ -111388,15 +111441,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-skew-left",
    "wdh": [
-    0.3,
-    0.3,
-    4
+    0.5,
+    0.5,
+    6
    ],
    "tris": 268,
-   "tpu": 137,
+   "tpu": 91,
    "mat": 1,
-   "hash": "739f3acafe",
-   "bytes": 9544,
+   "hash": "c34ee72f2c",
+   "bytes": 9568,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-skew-left.glb"
   },
@@ -111404,15 +111458,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-skew-right-side",
    "wdh": [
-    0.3,
-    0.3,
-    4
+    0.5,
+    0.5,
+    6
    ],
    "tris": 268,
-   "tpu": 137,
+   "tpu": 91,
    "mat": 1,
-   "hash": "7745228170",
-   "bytes": 9552,
+   "hash": "164b3b8347",
+   "bytes": 9576,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-skew-right-side.glb"
   },
@@ -111420,15 +111475,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight-skew-right",
    "wdh": [
-    0.3,
-    0.3,
-    4
+    0.5,
+    0.5,
+    6
    ],
    "tris": 268,
-   "tpu": 137,
+   "tpu": 91,
    "mat": 1,
-   "hash": "11a5f48933",
-   "bytes": 9544,
+   "hash": "2ae66ec9f7",
+   "bytes": 9568,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight-skew-right.glb"
   },
@@ -111436,15 +111492,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-straight",
    "wdh": [
+    0.4,
     0.3,
-    0.2,
-    4
+    6
    ],
    "tris": 268,
-   "tpu": 137,
+   "tpu": 91,
    "mat": 1,
-   "hash": "48e95115ae",
-   "bytes": 9492,
+   "hash": "fc1f3ec526",
+   "bytes": 9516,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-straight.glb"
   },
@@ -111452,15 +111509,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-monorail-track",
    "wdh": [
-    0.2,
-    0.2,
-    1
+    0.3,
+    0.3,
+    1.5
    ],
    "tris": 48,
-   "tpu": 98,
+   "tpu": 65,
    "mat": 1,
-   "hash": "d489ce5c44",
-   "bytes": 3200,
+   "hash": "b15477a462",
+   "bytes": 3224,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-monorail-track.glb"
   },
@@ -111468,15 +111526,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-mouse-cap-front",
    "wdh": [
-    0.5,
-    0.1,
+    0.8,
+    0.2,
     0.1
    ],
    "tris": 12,
    "tpu": 35,
    "mat": 1,
-   "hash": "b39f9e5a6e",
-   "bytes": 1932,
+   "hash": "111894059a",
+   "bytes": 1956,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-mouse-cap-front.glb"
   },
@@ -111484,15 +111543,16 @@
    "kit": "kenney_coaster-kit",
    "name": "coaster-steel-cap-front",
    "wdh": [
-    0.7,
-    0.3,
+    1,
+    0.5,
     0.1
    ],
    "tris": 18,
    "tpu": 52,
    "mat": 1,
-   "hash": "8e8c4b7583",
-   "bytes": 2188,
+   "hash": "9dfc8ff661",
+   "bytes": 2212,
+   "scaled": true,
    "reason": "style",
    "file": "coaster-steel-cap-front.glb"
   },
@@ -111500,15 +111560,16 @@
    "kit": "kenney_coaster-kit",
    "name": "flowers",
    "wdh": [
-    0.8,
-    0.1,
-    0.8
+    1.2,
+    0.2,
+    1.2
    ],
    "tris": 264,
-   "tpu": 686,
+   "tpu": 457,
    "mat": 1,
-   "hash": "afa217a059",
-   "bytes": 11708,
+   "hash": "29f5421ee1",
+   "bytes": 11732,
+   "scaled": true,
    "reason": "style",
    "file": "flowers.glb"
   },
@@ -111516,15 +111577,16 @@
    "kit": "kenney_coaster-kit",
    "name": "grass",
    "wdh": [
+    0.8,
     0.5,
-    0.3,
-    0.5
+    0.8
    ],
    "tris": 72,
-   "tpu": 210,
+   "tpu": 180,
    "mat": 1,
-   "hash": "be467d7690",
-   "bytes": 3820,
+   "hash": "c808e354f3",
+   "bytes": 3844,
+   "scaled": true,
    "reason": "style",
    "file": "grass.glb"
   },
@@ -111532,15 +111594,16 @@
    "kit": "kenney_coaster-kit",
    "name": "queue-corner",
    "wdh": [
-    1,
-    0.4,
-    1
+    1.5,
+    0.6,
+    1.5
    ],
    "tris": 140,
-   "tpu": 286,
+   "tpu": 104,
    "mat": 1,
-   "hash": "a0b503db07",
-   "bytes": 8604,
+   "hash": "ac1fe69406",
+   "bytes": 8628,
+   "scaled": true,
    "reason": "style",
    "file": "queue-corner.glb"
   },
@@ -111548,15 +111611,16 @@
    "kit": "kenney_coaster-kit",
    "name": "queue-crossing",
    "wdh": [
-    1,
-    0.4,
-    1
+    1.5,
+    0.6,
+    1.5
    ],
    "tris": 244,
-   "tpu": 498,
+   "tpu": 181,
    "mat": 1,
-   "hash": "95a49db0ea",
-   "bytes": 13264,
+   "hash": "461c997af4",
+   "bytes": 13288,
+   "scaled": true,
    "reason": "style",
    "file": "queue-crossing.glb"
   },
@@ -111564,15 +111628,16 @@
    "kit": "kenney_coaster-kit",
    "name": "queue-entrance",
    "wdh": [
-    1,
-    0.9,
-    1
+    1.5,
+    1.4,
+    1.5
    ],
    "tris": 164,
-   "tpu": 177,
+   "tpu": 53,
    "mat": 1,
-   "hash": "43399f5ca4",
-   "bytes": 8656,
+   "hash": "2c1ebe4923",
+   "bytes": 8680,
+   "scaled": true,
    "reason": "style",
    "file": "queue-entrance.glb"
   },
@@ -111580,15 +111645,16 @@
    "kit": "kenney_coaster-kit",
    "name": "queue-split",
    "wdh": [
-    1,
-    0.4,
-    1
+    1.5,
+    0.6,
+    1.5
    ],
    "tris": 166,
-   "tpu": 339,
+   "tpu": 123,
    "mat": 1,
-   "hash": "57584c9aac",
-   "bytes": 9716,
+   "hash": "4fe3286e04",
+   "bytes": 9740,
+   "scaled": true,
    "reason": "style",
    "file": "queue-split.glb"
   },
@@ -111596,15 +111662,16 @@
    "kit": "kenney_coaster-kit",
    "name": "queue-steps",
    "wdh": [
-    1,
-    0.9,
-    1
+    1.5,
+    1.3,
+    1.5
    ],
    "tris": 220,
-   "tpu": 244,
+   "tpu": 72,
    "mat": 1,
-   "hash": "f120430c06",
-   "bytes": 13308,
+   "hash": "699f3d3951",
+   "bytes": 13332,
+   "scaled": true,
    "reason": "style",
    "file": "queue-steps.glb"
   },
@@ -111612,15 +111679,16 @@
    "kit": "kenney_coaster-kit",
    "name": "queue-straight",
    "wdh": [
-    1,
-    0.4,
-    1
+    1.5,
+    0.6,
+    1.5
    ],
    "tris": 88,
-   "tpu": 180,
+   "tpu": 65,
    "mat": 1,
-   "hash": "b328904e5e",
-   "bytes": 6180,
+   "hash": "87394e5cbb",
+   "bytes": 6204,
+   "scaled": true,
    "reason": "style",
    "file": "queue-straight.glb"
   },
@@ -111628,15 +111696,16 @@
    "kit": "kenney_coaster-kit",
    "name": "support-large-horizontal",
    "wdh": [
-    0.3,
-    0.3,
-    1
+    0.4,
+    0.4,
+    1.5
    ],
    "tris": 28,
-   "tpu": 57,
+   "tpu": 38,
    "mat": 1,
-   "hash": "e216fdab14",
-   "bytes": 2408,
+   "hash": "b7d1f01829",
+   "bytes": 2432,
+   "scaled": true,
    "reason": "style",
    "file": "support-large-horizontal.glb"
   },
@@ -111644,15 +111713,16 @@
    "kit": "kenney_coaster-kit",
    "name": "support-small-bottom",
    "wdh": [
-    0.6,
-    1,
-    0.6
+    0.9,
+    1.5,
+    0.9
    ],
    "tris": 112,
-   "tpu": 267,
+   "tpu": 92,
    "mat": 1,
-   "hash": "21559a3653",
-   "bytes": 5232,
+   "hash": "1dd8df7c71",
+   "bytes": 5256,
+   "scaled": true,
    "reason": "style",
    "file": "support-small-bottom.glb"
   },
@@ -111660,15 +111730,16 @@
    "kit": "kenney_coaster-kit",
    "name": "support-small-horizontal-ring",
    "wdh": [
-    0.3,
-    0.3,
-    1
+    0.4,
+    0.4,
+    1.5
    ],
    "tris": 56,
-   "tpu": 114,
+   "tpu": 76,
    "mat": 1,
-   "hash": "e45593b410",
-   "bytes": 3360,
+   "hash": "b6513f818c",
+   "bytes": 3384,
+   "scaled": true,
    "reason": "style",
    "file": "support-small-horizontal-ring.glb"
   },
@@ -111676,15 +111747,16 @@
    "kit": "kenney_coaster-kit",
    "name": "support-small-horizontal",
    "wdh": [
-    0.2,
-    0.2,
-    1
+    0.3,
+    0.3,
+    1.5
    ],
    "tris": 28,
-   "tpu": 57,
+   "tpu": 38,
    "mat": 1,
-   "hash": "3d16839fb0",
-   "bytes": 2408,
+   "hash": "3ad89ba4bc",
+   "bytes": 2432,
+   "scaled": true,
    "reason": "style",
    "file": "support-small-horizontal.glb"
   },
@@ -111692,15 +111764,16 @@
    "kit": "kenney_coaster-kit",
    "name": "support-small-skew-bottom",
    "wdh": [
-    0.7,
     1,
-    0.6
+    1.5,
+    0.9
    ],
    "tris": 112,
-   "tpu": 231,
+   "tpu": 80,
    "mat": 1,
-   "hash": "4a3497230f",
-   "bytes": 5240,
+   "hash": "5fc2ef535d",
+   "bytes": 5264,
+   "scaled": true,
    "reason": "style",
    "file": "support-small-skew-bottom.glb"
   },
@@ -111708,15 +111781,16 @@
    "kit": "kenney_coaster-kit",
    "name": "support-small-skew",
    "wdh": [
-    0.5,
-    1,
-    0.4
+    0.8,
+    1.5,
+    0.5
    ],
    "tris": 44,
-   "tpu": 117,
+   "tpu": 52,
    "mat": 1,
-   "hash": "fe896d4154",
-   "bytes": 2888,
+   "hash": "78fed326b1",
+   "bytes": 2912,
+   "scaled": true,
    "reason": "style",
    "file": "support-small-skew.glb"
   },
@@ -111724,15 +111798,16 @@
    "kit": "kenney_coaster-kit",
    "name": "support-small",
    "wdh": [
-    0.4,
-    1,
-    0.4
+    0.5,
+    1.5,
+    0.5
    ],
    "tris": 44,
-   "tpu": 128,
+   "tpu": 78,
    "mat": 1,
-   "hash": "5e081a4fbc",
-   "bytes": 2884,
+   "hash": "d0ad438139",
+   "bytes": 2908,
+   "scaled": true,
    "reason": "style",
    "file": "support-small.glb"
   },
@@ -111740,15 +111815,16 @@
    "kit": "kenney_coaster-kit",
    "name": "train-monorail",
    "wdh": [
-    0.9,
     1.3,
-    1
+    1.9,
+    1.5
    ],
    "tris": 344,
-   "tpu": 294,
+   "tpu": 87,
    "mat": 1,
-   "hash": "6a7d9ee787",
-   "bytes": 15340,
+   "hash": "827acf87e9",
+   "bytes": 15364,
+   "scaled": true,
    "reason": "style",
    "file": "train-monorail.glb"
   },
@@ -111756,15 +111832,16 @@
    "kit": "kenney_coaster-kit",
    "name": "trash",
    "wdh": [
-    0.4,
-    0.4,
-    0.4
+    0.6,
+    0.7,
+    0.6
    ],
    "tris": 72,
    "tpu": 210,
    "mat": 1,
-   "hash": "47c546321b",
-   "bytes": 3752,
+   "hash": "e101d3fa7b",
+   "bytes": 3776,
+   "scaled": true,
    "reason": "style",
    "file": "trash.glb"
   },
