@@ -2190,7 +2190,7 @@
    ],
    "kitCheck": {
     "factor": 1.05,
-    "kinds": 72
+    "kinds": 73
    }
   },
   {
@@ -30771,7 +30771,7 @@
    "name": "Produce",
    "type": "kind",
    "description": "Food as grown: fruit and vegetable.",
-   "count": 218
+   "count": 219
   },
   {
    "id": "nondurable-food-produce-fruit",
@@ -30869,7 +30869,7 @@
    "name": "Vegetable",
    "type": "kind",
    "description": "cabbage, onion, tomato",
-   "count": 107
+   "count": 108
   },
   {
    "id": "nondurable-food-produce-vegetable-pumpkin",
@@ -30952,22 +30952,22 @@
    "id": "nondurable-food-animal",
    "name": "Animal food",
    "type": "kind",
-   "description": "Food that comes from an animal: meat, seafood, egg and dairy. Veggie patties go with the meat ones. Not: prepared meals (→ nondurable-food-meal).",
-   "count": 114
+   "description": "Food that comes from an animal: meat, seafood, egg and dairy. Not: prepared meals (→ nondurable-food-meal).",
+   "count": 113
   },
   {
    "id": "nondurable-food-animal-meat",
    "name": "Meat",
    "type": "kind",
    "description": "meat, sausage, roast, leg",
-   "count": 38
+   "count": 37
   },
   {
    "id": "nondurable-food-animal-meat-patty",
    "name": "Patty",
    "type": "kind",
-   "description": "A flat round patty for a burger, of minced meat or vegetables.",
-   "count": 4
+   "description": "A flat round of minced meat: burger patty.",
+   "count": 3
   },
   {
    "id": "nondurable-food-animal-meat-roast",
@@ -72367,7 +72367,7 @@
    "tags": [
     "special-food"
    ],
-   "thickRel": 1.45
+   "thickRel": 1.46
   },
   {
    "kit": "food-pack-2",
@@ -148819,7 +148819,7 @@
    "collection": "kay-interior",
    "name": "food-ingredient-veggie-patty",
    "hash": "01f8fb41c9",
-   "kind": "nondurable-food-animal-meat-patty",
+   "kind": "nondurable-food-produce-vegetable",
    "size": "s",
    "wdh": [
     0.218,
@@ -148855,18 +148855,7 @@
     "special-food",
     "special-organic"
    ],
-   "lint": [
-    {
-     "level": "warning",
-     "check": "size",
-     "text": "longest 0.218 over max 0.2 (nondurable-food-animal-meat-patty)"
-    },
-    {
-     "level": "error",
-     "check": "bands",
-     "text": "— wants sienna, has terracotta hunter (nondurable-food-animal-meat)"
-    }
-   ]
+   "thickRel": 0.59
   },
   {
    "kit": "kay-food",
@@ -208860,7 +208849,7 @@
     "special-food",
     "wood-mid"
    ],
-   "thickRel": 1.9
+   "thickRel": 1.89
   },
   {
    "kit": "ken-food",
@@ -365384,7 +365373,7 @@
     "special-food"
    ],
    "variant": "quat-food/bacon-cooked",
-   "thickRel": 0.92
+   "thickRel": 0.91
   },
   {
    "kit": "quat-food",
