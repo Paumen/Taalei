@@ -179,7 +179,7 @@ function build(look, spec, { centre, r, face, skin }, body) {
       const o = mouth(ph), q = polar(o + a * (Math.PI * 0.97 - o), ph), v = vert(q.map((x) => x * scale), a ? q : [q[0] * 0.4, q[1] * 0.4, 1]);
       return { ...v, uv: skinUv(v.p) };
     });
-    const edge = 1.07, steps = [0, 0.2, 0.45, 0.7, 1];
+    const edge = 1.13, steps = [0, 0.2, 0.45, 0.7, 1];
     const rings = [shell(0, 0.96), ...steps.map((a) => shell(a, Math.min(size, edge + (size - edge) * a * 5)))];
     rings.slice(1).forEach((b, k) => strip(rings[k], b));
   }
