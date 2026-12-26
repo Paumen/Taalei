@@ -31,7 +31,7 @@ A kind's **description** in `catalog/data/tags.json` is its membership rule: it 
 
 | id | rule |
 |---|---|
-| `T01` | The kind is the deepest leaf that fits: ground you walk on is `nature-terrain-ground`, a rock set on it is `nature-rock`. |
+| `T01` | The kind is the deepest leaf that fits: ground you walk on is `nature-terrain-ground`, a rock set on it is `nature-terrain-rock`. |
 | `T02` | The kind is never decided by the kit a model comes from. |
 | `T10` | Where two kinds both answer to one word, the specialised kind takes the qualified form (`warhammer`, `cookpot`); the generic one stays plain. |
 | `T11` | A model holding things of two or more kinds is a `specials-set`. |
@@ -49,11 +49,11 @@ A model enters a top-level kind, or any kind under it, only if it passes that ki
 |---|---|---|
 | `T19` | `vehicle` | It is a vehicle. |
 | `T20` | `infra` | It is fixed physical infrastructure. |
-| `T21` | `handheldtool`, except its explosives and ammo | It has a grip. |
-| `T22` | `handheldtool`, except its explosives and ammo | It is at least twice as long as a Taalei character's hand. |
+| `T21` | `handheldtool`, except `handheldtool-weapon-munition` | It has a grip. |
+| `T22` | `handheldtool`, except `handheldtool-weapon-munition` | It is at least twice as long as a Taalei character's hand. |
 | `T23` | `buildpart` | It is fixed. |
 | `T24` | `householdfurnishing` | It is a household item. |
-| `T25` | `householdfurnishing` | In the real world, most things of its kind are in a house. |
+| `T25` | `householdfurnishing`, except `householdfurnishing-decor` and `householdfurnishing-writing` | In the real world, most things of its kind are in a house. |
 | `T26` | `building` | It is fixed. |
 
 ### Building tests
@@ -61,7 +61,7 @@ A model enters a top-level kind, or any kind under it, only if it passes that ki
 Things in and on a building split by these tests:
 
 - **Structure** (`buildpart`): if you remove it, the building fails or is open to the weather.
-- **Fixed** (`buildpart-fixed`): in a typical Dutch home, it stays when you move house, and removing it takes tools.
+- **Fixed** (`buildpart-fixture`): in a typical Dutch home, it stays when you move house, and removing it takes tools.
 
 ## 4. Changing the tree
 
@@ -96,5 +96,5 @@ Things in and on a building split by these tests:
 
 Left as found; each needs a PO decision.
 
-- **Top-level kinds without a rule.** `decor` and `infra` have no description. `infra-barrier` only lists leftover examples.
+- **Top-level kind without a rule.** `infra` has no description. `infra-barrier` only lists leftover examples.
 - **`portable` is under the top-level limits.** It holds 104 models; `T15` and `T16` ask for 200 and 120.

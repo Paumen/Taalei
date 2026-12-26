@@ -1,7 +1,7 @@
 const SHORT_NAME = {
   'specials-set': 'Set',
   'nature-remains-deadwood': 'Deadwd',
-  'nature-rock-formation': 'Formatn',
+  'nature-terrain-rock-formation': 'Formatn',
   'container-kitchenware': 'Kitchen',
   'actor-worn-apparel': 'Apparel',
   'actor-worn-apparel-jewellery': 'Jewel',
@@ -14,7 +14,7 @@ const SHORT_NAME = {
   'building-work-industrial': 'Indust',
   'building-religious': 'Relig',
   'building-residential': 'Residnt',
-  'infra-platform': 'Platfm',
+  'infra-route-platform': 'Platfm',
   ceramic: 'Cerm',
   'ceramic-light': 'Cerm L',
   'ceramic-mid': 'Cerm M',

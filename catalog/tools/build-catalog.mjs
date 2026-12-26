@@ -36,7 +36,8 @@ const BACKFACES = existsSync(join(ROOT, LINT_VARS.backface.file))
   : {};
 const noBackface = [];
 const { belowExempt, belowKept } = LINT_VARS.backface;
-const aboveOnly = (kind) => belowExempt.some((k) => idUnder(kind, k)) && !belowKept.some((k) => idUnder(kind, k));
+const deepest = (kind, list) => Math.max(0, ...list.filter((k) => idUnder(kind, k)).map((k) => k.length));
+const aboveOnly = (kind) => Math.max(LINT_CHECKS.kindFields.get(kind)?.grid?.value ?? 0, deepest(kind, belowExempt)) > deepest(kind, belowKept);
 const BELOW_VIEW = '0/-89.9';
 function backfaceOf(model) {
   const found = BACKFACES[model.id];
@@ -747,7 +748,7 @@ const output = {
     ...(t.parent ? { parent: t.parent } : {}),
     ...(t.color ? { color: t.color } : {}),
     ...(t.derived ? { derived: true } : {}),
-    ...(t.type === 'attribute' ? { kinds: attributeKinds(t.id, LINT_CHECKS.vars, LINT_CHECKS.scales) ?? undefined } : {}),
+    ...(t.type === 'attribute' ? { kinds: attributeKinds(t.id, LINT_CHECKS.vars, LINT_CHECKS.scales, LINT_CHECKS.grid) ?? undefined } : {}),
   })),
   byLongest: [...new Set(models.map((m) => m.kind).filter(Boolean))].sort().filter(byLongest),
   limits: Object.fromEntries([...new Set(models.map((m) => m.kind).filter(Boolean))].sort()
