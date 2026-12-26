@@ -1,4 +1,4 @@
-import { buildLimits, KIND_FIELDS, idUnder } from '../../lint/rules.mjs?v=fd47b21332';
+import { buildLimits, KIND_FIELDS, idUnder } from '../../lint/rules.mjs?v=f5b91ff6d1';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 

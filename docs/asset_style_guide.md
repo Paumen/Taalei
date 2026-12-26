@@ -83,7 +83,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 - **`R11`** — Every material tag is a node of `lint/materials.json`, and no model carries a material together with a subtype of it.
 - **`R12`** — Every kind in `lint/kinds.json` has a workfile tagged with it or a subkind.
 
-- **`S1`–`S6`** — Form, features, repetition, proportion, finish and colour: `docs/style_brief.md`.
+- **`S1`–`S6`** — Form, features, repetition, proportion, finish and colour: `docs/style_brief.md`. `node lint/flat.mjs [ids]` warns when no colour on a model has a gradient (`S6`).
 - **`I05`** — Like its deepest kind in shape, colour and style; what sets its type apart stays (`S2`).
 - **`I06`** — No outline, unless the outline is a core feature (`P04`).
 
@@ -133,7 +133,7 @@ Limits sit on the kind in `lint/kinds.json`: `high` or `longest` min and max, an
 - Mixed kinds and the rest: the range that holds all their models, at least ×1.5 wide.
 - A `scale` value whose models do not fit the multiplied limits is set as limits of its own.
 
-**`G33`** — Furniture a character uses is sized to the character, not to real life. The surface the character touches sits at this height, within 0.03, set with `tools/import/leg-stretch.mjs`:
+**`G33`** — Furniture a character uses is sized to the character, not to real life. The surface the character touches sits at this height, within 0.03. It is `surface` on the kind in `lint/kinds.json` (per `F10`), checked by `node lint/surface.mjs [ids]` and set with `tools/import/leg-stretch.mjs`:
 
 | surface | height |
 |---|---|
@@ -143,7 +143,7 @@ Limits sit on the kind in `lint/kinds.json`: `high` or `longest` min and max, an
 | side table top, top of a railing | 0.30 |
 | bar stool seat; dining table, desk, counter, sink or stove top | 0.35 |
 
-A table top sits 0.15 above the seat that goes with it. Floor beds, bedrolls, loose bed covers, stair handrails, race-track rails and kerbs keep their own height.
+A table top sits 0.15 above the seat that goes with it. Floor beds, bedrolls, loose bed covers, stair handrails, race-track rails and kerbs keep their own height; so do folded chairs, sloping market tables and urinals (`surface.exemptModels` in `lint/variables.json`). Railings are checked by eye.
 
 **`G35`** — The character is the base every other size is read against. Measured on the Taalei and KayKit characters, standing, without headgear:
 
@@ -207,7 +207,7 @@ The kind tree, how it may change and how a model gets its kind: `docs/kinds.md` 
 |---|---|---|---|---|---|
 | `T03` | `*` | — | `tags` | is | the artist tag from the kit, only for artists with several kits adopted |
 | `T04` | `tag:plural` | — | model | is | several instances of one thing in one model |
-| `T05` | `mat:special` | — | `specialWhy` | not | empty |
+| `T05` | `mat:special` | — | `reasons` of the tag in `catalog/data/tags.json` | has | the model, with the band and why |
 | `T07` | `kind:building-whole` | — | `storeys` | is | the storeys read from the model, in steps of 0.5; mandatory, and the only size a building is held to |
 | `T12` | a kind with `scale` in `lint/kinds.json` | — | `scale` | is | `scale-small` for a clearly smaller version (half, low, short, small), `scale-big` for a clearly bigger one (double, high, long, tall); none for the regular size. A new split on size may be an attribute as well as a kind |
 | `T13` | `D06` in a kit of `lint/grid.json` | — | `grid` | is | its size on the building grid in steps of 0.5, as `grid-2x1` |
@@ -215,7 +215,7 @@ The kind tree, how it may change and how a model gets its kind: `docs/kinds.md` 
 
 - **`T06`** — A `tag:pickup` model is deliberately scaled differently when found and when collected, and is exempt from size rules.
 - **`T07`** — Storeys read from door height, wall bands and floor lines; a room in the roof is half a step. Where they do not read, take the height against the kit's own storeyed buildings. Not on `comp`, `plural`, `pickup`, `broken` and `piece`.
-- **`T13`** — Width × height for a wall, frame, gateway or doorway; width × depth, longest side first, for a floor, roof or corridor; only the height for a pillar (`grid-h1`); width × depth × height for stairs, platforms and ramps (`grid-1x1x1`). Half steps read `grid-0-5x1`. A model within 20% of the steps sits on them; only trims, eaves and log ends stick out past its cell, by at most 15%. None on corners, end caps and eaves. The floor, wall and roof units carry no `scale`.
+- **`T13`** — Width × height for a wall, frame, gateway or doorway; width × depth, longest side first, for a floor, roof or corridor; only the height for a pillar (`grid-h1`); width × depth × height for stairs, platforms and ramps (`grid-1x1x1`). Half steps read `grid-0-5x1`. A model within 20% of the steps sits on them; only trims, eaves and log ends stick out past its cell, by at most 15%. None on corners, end caps and eaves. The floor, wall and roof units carry no `scale`. `node lint/tags.mjs` checks the size against the tag, and `T05`, `D08` and `D09`.
 
 ---
 
@@ -294,10 +294,6 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
-| `B32` | `kind:nondurable-food` fish | model | is | `nickel`, `basalt`, `slate`, `azure`, `amber` |
-| `B35` | `kind:nondurable-food-produce-vegetable & !carrot & !pumpkin` | model | is | `moss` |
-| `B37` | `kind:nondurable-food-baked-grain & !wheat & !straw \| kind:nondurable-food-baked` | model | is | `tan`, `camel`, `chestnut` |
-| `B38` | `kind:nondurable-food-baked-grain` wheat, straw | model | is | `tan` |
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
 | `B40` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:infra-vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
@@ -307,7 +303,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B51` | `kind:nature-flora & !kind:nature-flora-tree \| kind:nature-flora & kind:nature-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
 | `B55` | `kind:nature-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
 | `B57` | `*` | `part:dried stalk` | is | `taupe` |
-| `B58` | `*` | `part:flame, glow, light` | is | `amber`, with the lane's UV range not 0; the glow on rock beside lava `sienna` |
+| `B58` | `*` | `part:flame, glow, light` | is | `amber`, with the lane's UV range not 0 (`node lint/glow.mjs`); the glow on rock beside lava `sienna` |
 
 **Shading.** `B59`–`B78` set light and dark inside a band. `tag:plural` is left out of all of them. "Detail stays" means each face keeps its own light and dark on top of the gradient. Set with `v-profile.mjs`, `flora-shade.mjs`, `roof-tone.mjs` and `ceramic-shade.mjs` in `tools/import`; their `--help` gives the options per row.
 
