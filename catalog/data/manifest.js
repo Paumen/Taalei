@@ -1286,5 +1286,11 @@ window.KENNEY_KITS = [
   "slug": "ken-coaster",
   "url": "https://kenney.nl/assets/coaster-kit",
   "licenseLabel": "CC0 1.0"
+ },
+ {
+  "slug": "grab-animals",
+  "url": "https://grab3d.com/models/animals/",
+  "licenseLabel": "CC0 1.0",
+  "note": "The low poly animals of grab3d, AI-assisted models recoloured onto the colormap."
  }
 ]
