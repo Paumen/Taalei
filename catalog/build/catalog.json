@@ -4242,7 +4242,7 @@
     "none": 10
    },
    "kitCheck": {
-    "factor": 1.05,
+    "factor": 1.06,
     "kinds": 87
    }
   },
@@ -30974,21 +30974,21 @@
    "name": "Roast",
    "type": "kind",
    "description": "A whole roasted bird or joint: roast chicken, turkey, rib roast.",
-   "count": 6
+   "count": 4
   },
   {
    "id": "nondurable-food-animal-meat-ham",
    "name": "Ham",
    "type": "kind",
    "description": "ham, drumstick, chicken leg",
-   "count": 7
+   "count": 8
   },
   {
    "id": "nondurable-food-animal-meat-steak",
    "name": "Steak",
    "type": "kind",
    "description": "steak",
-   "count": 10
+   "count": 11
   },
   {
    "id": "nondurable-food-animal-meat-sausage",
@@ -31085,15 +31085,15 @@
    "id": "nondurable-nonfood",
    "name": "Non-food",
    "type": "kind",
-   "description": "Non-durable goods you do not eat or drink, with the holder made for them. The parent holds what fits no child: batteries, light bulbs, a reed diffuser.",
+   "description": "Non-durable goods you do not eat or drink, with the holder made for them. The parent holds what fits no child: batteries, light bulbs, sponges, a reed diffuser.",
    "count": 72
   },
   {
    "id": "nondurable-nonfood-care",
    "name": "Care product",
    "type": "kind",
-   "description": "Personal care, cleaning and medicine: pills, soap, sponges, tissues, makeup, toothbrushes, nail files, razor blades and hand mirrors. Not: other brushes (→ handheldtool-craft-brush).",
-   "count": 24
+   "description": "Personal care, cleaning and medicine: pills, soap, tissues, makeup, toothbrushes, nail files, razor blades and hand mirrors. Not: other brushes (→ handheldtool-craft-brush).",
+   "count": 22
   },
   {
    "id": "nondurable-nonfood-candle",
@@ -69207,7 +69207,8 @@
    "tags": [
     "bone",
     "special-food"
-   ]
+   ],
+   "thickRel": 0.76
   },
   {
    "kit": "food-pack",
@@ -69248,7 +69249,7 @@
     "bone",
     "special-food"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.08
   },
   {
    "kit": "food-pack",
@@ -71620,7 +71621,8 @@
    "tags": [
     "bone",
     "special-food"
-   ]
+   ],
+   "thickRel": 0.99
   },
   {
    "kit": "food-pack-2",
@@ -73771,7 +73773,7 @@
    "kit": "food-pack-2",
    "name": "meat-chunk",
    "hash": "bd92c9abbd",
-   "kind": "nondurable-food-animal-meat-roast",
+   "kind": "nondurable-food-animal-meat-steak",
    "size": "s",
    "wdh": [
     0.288,
@@ -73804,7 +73806,8 @@
    ],
    "tags": [
     "special-food"
-   ]
+   ],
+   "thickRel": 1.45
   },
   {
    "kit": "food-pack-2",
@@ -75352,7 +75355,7 @@
    "tags": [
     "special-food"
    ],
-   "thickRel": 1.68
+   "thickRel": 1.57
   },
   {
    "kit": "food-pack-2",
@@ -75680,7 +75683,7 @@
     "bone",
     "special-food"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.3
   },
   {
    "kit": "food-pack-2",
@@ -76052,7 +76055,7 @@
     "bone",
     "special-food"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.83
   },
   {
    "kit": "food-pack-2",
@@ -103250,7 +103253,7 @@
     "paper-sheet",
     "plastic"
    ],
-   "thickRel": 1.05
+   "thickRel": 1.16
   },
   {
    "kit": "household",
@@ -111252,7 +111255,7 @@
     "plastic"
    ],
    "variant": "isa-bathroom/toothbrush-blue",
-   "thickRel": 1.53
+   "thickRel": 1.69
   },
   {
    "kit": "isa-bathroom",
@@ -111385,7 +111388,7 @@
    ],
    "variant": "isa-bathroom/toothbrush-blue",
    "recolourOf": "isa-bathroom/toothbrush-blue",
-   "thickRel": 1.53
+   "thickRel": 1.69
   },
   {
    "kit": "isa-bathroom",
@@ -148307,7 +148310,8 @@
     "bone",
     "kay",
     "special-food"
-   ]
+   ],
+   "thickRel": 1.01
   },
   {
    "kit": "kay-food",
@@ -148678,7 +148682,7 @@
     "kay",
     "special-food"
    ],
-   "thickRel": 1.07
+   "thickRel": 1
   },
   {
    "kit": "kay-food",
@@ -206778,7 +206782,8 @@
     "bone",
     "ken",
     "special-food"
-   ]
+   ],
+   "thickRel": 0.89
   },
   {
    "kit": "ken-food",
@@ -207434,7 +207439,7 @@
     "ken",
     "special-food"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.72
   },
   {
    "kit": "ken-food",
@@ -292609,12 +292614,12 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 0.37,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.37 wants min 0.5"
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -292660,14 +292665,7 @@
     "plastic"
    ],
    "variant": "m3-base/blister-pack-02",
-   "thickRel": 0.49,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.49 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.55
   },
   {
    "kit": "m3-base",
@@ -294281,7 +294279,7 @@
     "plastic"
    ],
    "variant": "m3-base/capsule",
-   "thickRel": 1.66
+   "thickRel": 1.84
   },
   {
    "kit": "m3-base",
@@ -299040,7 +299038,7 @@
    "kit": "m3-base",
    "name": "dish-sponge",
    "hash": "a622cfd3ee",
-   "kind": "nondurable-nonfood-care",
+   "kind": "nondurable-nonfood",
    "size": "s",
    "wdh": [
     0.133,
@@ -299076,7 +299074,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.06
+   "thickRel": 0.93
   },
   {
    "kit": "m3-base",
@@ -304721,7 +304719,7 @@
     "m3",
     "metal-gold"
    ],
-   "thickRel": 0.61
+   "thickRel": 0.67
   },
   {
    "kit": "m3-base",
@@ -309851,7 +309849,7 @@
     "pickup",
     "plastic"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.84
   },
   {
    "kit": "m3-base",
@@ -311494,7 +311492,7 @@
     "paper-sheet",
     "rubber"
    ],
-   "thickRel": 1.77
+   "thickRel": 1.95
   },
   {
    "kit": "m3-base",
@@ -314949,7 +314947,7 @@
     "plastic"
    ],
    "variant": "m3-base/capsule",
-   "thickRel": 1.38
+   "thickRel": 1.52
   },
   {
    "kit": "m3-base",
@@ -316498,7 +316496,7 @@
     "metal-steel",
     "pickup"
    ],
-   "thickRel": 0.53
+   "thickRel": 0.58
   },
   {
    "kit": "m3-base",
@@ -321671,7 +321669,7 @@
    "kit": "m3-base",
    "name": "sponge",
    "hash": "65b1728c7b",
-   "kind": "nondurable-nonfood-care",
+   "kind": "nondurable-nonfood",
    "size": "s",
    "wdh": [
     0.142,
@@ -321707,7 +321705,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.84
   },
   {
    "kit": "m3-base",
@@ -324659,7 +324657,7 @@
     "plastic",
     "textile-cloth-light"
    ],
-   "thickRel": 2.04
+   "thickRel": 2.25
   },
   {
    "kit": "m3-base",
@@ -328882,7 +328880,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.84
   },
   {
    "kit": "makeup",
@@ -329236,7 +329234,7 @@
     "paper-sheet",
     "rubber"
    ],
-   "thickRel": 1.8
+   "thickRel": 1.99
   },
   {
    "kit": "makeup",
@@ -329280,7 +329278,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.42
+   "thickRel": 1.57
   },
   {
    "kit": "makeup",
@@ -329331,12 +329329,12 @@
     "plastic"
    ],
    "variant": "makeup/palette-open-large",
-   "thickRel": 0.41,
+   "thickRel": 0.46,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
+     "text": "I01 thickRel 0.46 wants min 0.5"
     }
    ]
   },
@@ -329389,7 +329387,7 @@
     "plastic"
    ],
    "variant": "makeup/palette-open-large",
-   "thickRel": 0.56
+   "thickRel": 0.62
   },
   {
    "kit": "makeup",
@@ -329440,12 +329438,12 @@
     "plastic"
    ],
    "variant": "makeup/palette-open-large",
-   "thickRel": 0.37,
+   "thickRel": 0.41,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.37 wants min 0.5"
+     "text": "I01 thickRel 0.41 wants min 0.5"
     }
    ]
   },
@@ -329534,12 +329532,12 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.41,
+   "thickRel": 0.45,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
+     "text": "I01 thickRel 0.45 wants min 0.5"
     }
    ]
   },
@@ -333521,7 +333519,7 @@
    "kit": "mint",
    "name": "cartoon-meat-drumstick",
    "hash": "b41e16d6e8",
-   "kind": "nondurable-food-animal-meat-roast",
+   "kind": "nondurable-food-animal-meat-ham",
    "size": "s",
    "wdh": [
     0.288,
@@ -333554,7 +333552,8 @@
    ],
    "tags": [
     "special-food"
-   ]
+   ],
+   "thickRel": 1.02
   },
   {
    "kit": "mint",
@@ -350787,7 +350786,8 @@
    "tags": [
     "bone",
     "special-food"
-   ]
+   ],
+   "thickRel": 1.13
   },
   {
    "kit": "props",
@@ -365927,7 +365927,8 @@
     "qua",
     "special-food"
    ],
-   "variant": "quat-food/chicken-leg"
+   "variant": "quat-food/chicken-leg",
+   "thickRel": 1.04
   },
   {
    "kit": "quat-food",
@@ -368125,7 +368126,7 @@
     "qua",
     "special-food"
    ],
-   "thickRel": 1.07
+   "thickRel": 1
   },
   {
    "kit": "quat-food",
@@ -385646,7 +385647,8 @@
     "qua",
     "special-food"
    ],
-   "variant": "quat-food/chicken-leg"
+   "variant": "quat-food/chicken-leg",
+   "thickRel": 0.83
   },
   {
    "kit": "quat-pirate",
@@ -451083,7 +451085,7 @@
     "sty"
    ],
    "variant": "styloo-food/steak",
-   "thickRel": 0.93
+   "thickRel": 0.87
   },
   {
    "kit": "styloo-food",
@@ -451126,7 +451128,7 @@
     "sty"
    ],
    "variant": "styloo-food/steak",
-   "thickRel": 0.84
+   "thickRel": 0.79
   },
   {
    "kit": "styloo-food",
@@ -451166,7 +451168,7 @@
     "sty"
    ],
    "variant": "styloo-food/steak",
-   "thickRel": 0.84
+   "thickRel": 0.79
   },
   {
    "kit": "styloo-food",
@@ -459874,7 +459876,7 @@
    ],
    "variant": "styloo-school/soap-bar-red",
    "recolourOf": "styloo-school/soap-bar-red",
-   "thickRel": 1.19
+   "thickRel": 1.32
   },
   {
    "kit": "styloo-school",
@@ -459915,7 +459917,7 @@
     "wax"
    ],
    "variant": "styloo-school/soap-bar-red",
-   "thickRel": 1.19
+   "thickRel": 1.32
   },
   {
    "kit": "styloo-school",
@@ -459957,14 +459959,7 @@
     "plastic",
     "sty"
    ],
-   "thickRel": 0.46,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.46 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.51
   },
   {
    "kit": "styloo-school",
