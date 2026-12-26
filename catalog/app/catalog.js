@@ -432,7 +432,7 @@ function placeKinds(items, cols) {
       if (runs[pick].cells.length > cols - x) { x = 0; y++; }
     }
     const [run] = runs.splice(pick, 1);
-    run.cells[0].labelWidth = `calc(${Math.min(run.cells.length, cols - x) * 100}% - 10px)`;
+    run.cells[0].labelWidth = `calc(${Math.min(run.cells.length, cols - x) * 100}% - 2px)`;
     for (const item of run.cells) {
       Object.assign(item, { x, y });
       at.set(`${x},${y}`, run.kind);
@@ -466,7 +466,7 @@ let pitch = 0;
 function layoutCards() {
   if (!sections.length) return;
   const perRow = Number(document.body.style.getPropertyValue('--per-rij')) || 0;
-  panel.style.setProperty('--kolommen', perRow || Math.max(1, Math.floor((panelWidth - 12) / (narrow.matches ? 76 : 112))));
+  panel.style.setProperty('--kolommen', perRow || Math.max(1, Math.floor((panelWidth - 6) / (narrow.matches ? 72 : 108))));
   panel.style.minHeight = `${panel.offsetHeight}px`;
 
   for (const section of sections) {

@@ -498,6 +498,7 @@ td > .kind-icon { margin: -4px 5px -4px 0; }
 }
 
 main { padding: 0 clamp(10px, 3vw, 24px) 32px; }
+#paneel { padding-inline: 4px; }
 .sectie { padding-top: 8px; scroll-margin-top: 92px; }
 .sectie[hidden] { display: none; }
 
@@ -558,8 +559,8 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 
 .rooster {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(108px, 1fr));
+  gap: 4px;
 }
 .rooster.windowed {
   --paper: var(--papier);
@@ -582,38 +583,41 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 .kaart-houder { position: relative; display: flex; }
 .sectie.paneel {
   margin-top: 8px;
-  padding: 4px 6px 6px;
-  border-radius: 14px;
+  padding: 4px 3px;
+  border-radius: 10px;
   background: var(--papier-diep);
 }
 
 .sectie.paneel .sectie-kop { border-bottom: 0; margin: 0 4px; padding-bottom: 0; }
 
-.rooster.soorten { grid-template-columns: repeat(var(--kolommen, 1), minmax(0, 1fr)); column-gap: 0; }
-.soorten > .kaart-houder { padding: 16px 5px 0; }
-.soorten > .kaart-houder > .kaart-kies { top: 16px; left: 5px; }
+.rooster.soorten { grid-template-columns: repeat(var(--kolommen, 1), minmax(0, 1fr)); gap: 2px 0; }
+.soorten > .kaart-houder { padding: 4px 1px 0; }
+.soorten .kaart { border-radius: 8px; box-shadow: none; }
+.soorten > .kaart-houder > .kaart-kies { place-items: end start; top: auto; bottom: 0; left: 1px; }
+.soorten .kaart-glyfen { top: auto; bottom: 3px; right: 3px; }
 
 .soorten > .kaart-houder[data-kop]::before {
   content: '';
   position: absolute;
-  top: 6px;
+  top: 0;
   left: 0;
   right: 0;
   border-top: 3px solid var(--soort-lijn);
 }
 
-.soorten > .kaart-houder[data-begin]::before { left: 5px; }
-.soorten > .kaart-houder[data-eind]::before { right: 5px; }
+.soorten > .kaart-houder[data-begin]::before { left: 1px; }
+.soorten > .kaart-houder[data-eind]::before { right: 1px; }
 
 .soort-label {
   position: absolute;
   z-index: 2;
-  top: 0;
-  left: 5px;
+  top: 4px;
+  left: 1px;
   display: flex;
-  max-width: calc(100% - 10px);
-  padding-right: 4px;
-  background: var(--papier-diep);
+  max-width: calc(100% - 2px);
+  padding: 0 4px;
+  border-radius: 8px 0 6px;
+  background: color-mix(in srgb, var(--papier-diep) 72%, transparent);
   color: var(--inkt);
   font-size: 11px;
   font-weight: 600;
@@ -1187,11 +1191,11 @@ body:has(.tagedit-balk:not([hidden])) .selectiebalk { bottom: 72px; }
 body:has(.selectiebalk:not([hidden])):has(.tagedit-balk:not([hidden])) { padding-bottom: 110px; }
 @media (max-width: 560px) {
   .rooster {
-    grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
-    gap: 6px;
+    grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+    gap: 3px;
   }
 
-  .rooster.soorten { column-gap: 0; }
+  .rooster.soorten { gap: 2px 0; }
 
   .selectiebalk {
     left: 12px;

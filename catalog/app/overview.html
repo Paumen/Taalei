@@ -5,22 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taaleiland — Overview: kits and kinds</title>
 <meta name="description" content="Every kit with its source, licence, scale, shading and size curve, and the kinds tree with its counts, limits, lint rules and exceptions.">
-<meta name="catalogus-versie" content="d8b0e1b81f">
+<meta name="catalogus-versie" content="e2780bb8ec">
 <meta name="catalogus-hashes" content="catalog.json:36b4fe40d2 catalog-list.json:cb3d0eb3e2 catalog-facts.json:dd2e9b61ba thumbs.json:638d4faef1 scale-groups.json:75b457c282 size-curves.json:050c63ad59 tbd.json:a906da7e6d reject.json:9c36c67229 npc.json:63e8569121 packs.json:cb27ba493e kinds.json:b5908bad79 measures.json:5f3ab1cbd5 variables.json:330d317f40">
-<meta name="catalogus-gebouwd" content="2026-12-26T02:16:02Z">
-<link rel="stylesheet" href="catalog.css?v=9688990a1f"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
+<meta name="catalogus-gebouwd" content="2026-12-26T02:29:20Z">
+<link rel="stylesheet" href="catalog.css?v=f55e7df327"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
 <style>
 :root{--pill:#ece4d8; --rand:#e2d8c9; --lin:#3d6f8e}
 @media (prefers-color-scheme:dark){:root{--pill:#2f2b28; --rand:#3a3532; --lin:#6fa0c2}}
-.overzicht{font:12.5px/1.35 system-ui,sans-serif;padding-block:4px 16px;padding-inline:16px}
+.overzicht{font:12.5px/1.35 system-ui,sans-serif;padding-block:4px 16px;padding-inline:10px}
 .tabs{display:flex;gap:2px;align-items:flex-end;border-bottom:1px solid var(--rand);margin-bottom:6px}
 .tabs button{appearance:none;background:none;border:0;border-bottom:2px solid transparent;color:var(--inkt-zacht);
   font:600 12.5px/1 system-ui,sans-serif;padding:7px 10px;cursor:pointer;margin-bottom:-1px}
 .tabs button[aria-selected="true"]{color:var(--inkt);border-bottom-color:var(--accent)}
 .tabs button:focus-visible{outline:2px solid var(--lin);outline-offset:-2px}
 .tabs .telling{margin-left:auto;padding:0 0 6px;color:var(--inkt-zacht);font-size:12px}
-.knoppen{display:flex;gap:6px;margin-bottom:4px}
-.knoppen button{appearance:none;font:inherit;padding:1px 8px;border:1px solid var(--raster-fijn);border-radius:9px;background:none;color:var(--inkt-zacht);cursor:pointer}
 .wrap{overflow-x:auto;max-width:100%}
 table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%}
 th,td{text-align:left;padding:3px 8px 3px 0;border-bottom:1px solid var(--lijn);white-space:nowrap;vertical-align:top}
@@ -33,13 +31,53 @@ td.n,th.n{text-align:right}
 td.wrapt{white-space:normal;min-width:160px;max-width:320px}
 .muted{color:var(--inkt-zacht)}
 .extra{color:var(--inkt-zacht);font-size:11px;margin-left:3px}
-.afwijk{color:var(--accent);font-weight:600}
 a{color:inherit}
-.boom{cursor:pointer;user-select:none}
-.boom:focus-visible{outline:2px solid var(--lin);outline-offset:-2px}
-.pijl{display:inline-block;width:12px;color:var(--inkt-zacht)}
-.chip{display:inline-block;margin:0 3px 2px 0;padding:0 5px;border-radius:7px;background:var(--pill);font-size:11px;white-space:nowrap}
-.chip.uit{background:none;border:1px dashed var(--raster-fijn)}
+#kind-search{width:100%;font:inherit;font-size:16px;padding:5px 10px;margin-bottom:8px;border:1px solid var(--rand);border-radius:9px;background:var(--kaart);color:inherit}
+#panel-kinds a{text-decoration:none}
+#panel-kinds a:focus-visible,#kind-search:focus-visible{outline:2px solid var(--lin);outline-offset:-2px}
+#panel-kinds small{color:var(--inkt-zacht);font-size:11px;font-weight:400}
+#panel-kinds .n{text-align:right;font-variant-numeric:tabular-nums}
+.pic{display:block;position:relative;overflow:hidden;aspect-ratio:1;border-radius:6px}
+.sprite{position:absolute;width:calc(var(--cols)*100%);max-width:none;left:calc(var(--col)*-100%);top:calc(var(--row)*-100%)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:5px}
+.card{background:var(--kaart);border:1px solid var(--rand);border-radius:10px;padding:2px 3px 3px}
+.top{display:flex;gap:6px;align-items:center;padding:2px 5px;font-size:14px;border-radius:7px}
+.top .n{margin-left:auto;font-weight:600}
+.tiles{display:flex;gap:3px}
+.tile{flex:1 1 0;min-width:0;padding:0 1px 3px;border-radius:7px;background:var(--papier-diep);text-align:center}
+.pics{display:flex;justify-content:center}
+.pics .pic{flex:0 1 72px;min-width:0}
+.label{display:block;margin-top:-3px;line-height:1.2;overflow-wrap:anywhere}
+.crumbs{color:var(--inkt-zacht)}
+.crumbs a{display:inline-block;padding:5px 0;color:var(--accent)}
+#panel-kinds h2{margin:0;font-size:18px;line-height:1.3}
+#panel-kinds h3{margin:12px 0 4px;font-size:13px}
+.about{margin:2px 0 8px;font-size:13.5px;max-width:70ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px;margin:0 0 8px}
+.facts div{padding:3px 8px;border-radius:7px;background:var(--papier-diep)}
+.facts dt{color:var(--inkt-zacht);font-size:11px}
+.facts dd{margin:0;font-weight:600}
+.facts .inherited dd{font-weight:400}
+.chips{margin:0 0 6px}
+.chip{display:inline-block;margin:0 3px 2px 0;padding:0 6px;border-radius:7px;background:var(--pill);font-size:11.5px}
+.chip.dashed{background:none;border:1px dashed var(--raster-fijn)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 42px minmax(50px,110px) 72px 32px 32px;gap:8px;align-items:center;border-bottom:1px solid var(--lijn)}
+.row.head{color:var(--inkt-zacht);font-size:11px;padding-bottom:2px}
+.who{display:flex;gap:6px;align-items:center;min-width:0;padding-left:calc(var(--indent)*14px)}
+.who .pic{flex:0 0 36px}
+.name{min-width:0;overflow-wrap:anywhere;line-height:1.2}
+.name small{display:block}
+.track,.axis{position:relative;height:8px;border-radius:4px;background:var(--papier-diep)}
+.track i{position:absolute;top:0;bottom:0;width:1px;background:var(--rand)}
+.track b{position:absolute;top:0;bottom:0;min-width:3px;border-radius:4px;background:var(--accent)}
+.track.inherited b{opacity:.35}
+.axis{height:14px;background:none}
+.axis i{position:absolute;transform:translateX(-50%);font-style:normal}
+.range{white-space:nowrap;font-variant-numeric:tabular-nums}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:2px;margin-top:8px}
+.gallery .pic{background:var(--papier-diep)}
+@media (max-width:480px){.row{grid-template-columns:minmax(0,1fr) 34px 66px 28px 28px;gap:6px} .track,.axis{display:none} .who{padding-left:calc(var(--indent)*8px)}}
+@media (hover:hover){.row:not(.head):hover,.top:hover{background:var(--papier-diep)} .tile:hover{background:var(--pill)}}
 </style>
 </head>
 <body>
@@ -74,15 +112,12 @@ a{color:inherit}
   </section>
 
   <section id="panel-kinds" role="tabpanel" aria-labelledby="tab-kinds" hidden>
-    <div class="knoppen">
-      <button type="button" id="alles-open">Expand all</button>
-      <button type="button" id="alles-dicht">Collapse all</button>
-    </div>
-    <div class="wrap"><table id="kinds"></table></div>
+    <input id="kind-search" type="search" placeholder="Find a kind" aria-label="Find a kind">
+    <div id="kind-view"></div>
   </section>
 </main>
 
 <script src="bouwstempel.js?v=44af05e814" type="module"></script>
-<script src="overview.js?v=357b877657" type="module"></script>
+<script src="overview.js?v=780a198c31" type="module"></script>
 </body>
 </html>
