@@ -1,6 +1,6 @@
 import { buildLimits, KIND_FIELDS, idUnder } from '../../lint/rules.mjs?v=fd47b21332';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
-import { kindIcon } from './kind-icons.js?v=ef996a9fdb';
+import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 
 const load = (path) => fetch(stamped(path)).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
@@ -280,12 +280,14 @@ const rowTable = (rows) => `<div class="rows"><div class="row head"><span>Kind</
   + '<p><small>Size is the longest side, or the height with ↕. Faded: inherited from a kind above. TPU: most triangles per unit.</small></p>';
 
 function topCard(kind) {
-  const perTile = Math.floor(10 / kind.children.length);
+  const count = kind.children.length;
+  const cols = count > 5 ? Math.ceil(count / 2) : count;
+  const perTile = Math.floor(10 / cols);
   const tiles = kind.children.map((child) => `<a class="tile" href="${kindHref(child.id)}">`
     + `<span class="pics">${samples(child, perTile).map(picture).join('')}</span>`
     + `<span class="label">${esc(child.name)} <small>${number(child.models.length)}</small></span></a>`).join('');
   return `<section class="card"><a class="top" href="${kindHref(kind.id)}">${kindIcon(kind.id)}<b>${esc(kind.name)}</b>`
-    + `<small>${branch(kind).length + 1} kinds</small><span class="n">${number(kind.models.length)}</span></a><div class="tiles">${tiles}</div></section>`;
+    + `<small>${branch(kind).length + 1} kinds</small><span class="n">${number(kind.models.length)}</span></a><div class="tiles" style="--cols:${cols}">${tiles}</div></section>`;
 }
 
 function limitFact(kind, label, lo, hi, unit = '') {

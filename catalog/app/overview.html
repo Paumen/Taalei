@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taaleiland — Overview: kits and kinds</title>
 <meta name="description" content="Every kit with its source, licence, scale, shading and size curve, and the kinds tree with its counts, limits, lint rules and exceptions.">
-<meta name="catalogus-versie" content="0813f108f8">
-<meta name="catalogus-hashes" content="catalog.json:9551a7d622 catalog-list.json:4b64e2d043 catalog-facts.json:6dab3400e7 thumbs.json:fe872de675 scale-groups.json:427d681515 size-curves.json:6a7e120b13 tbd.json:3da4b18937 reject.json:ff6df7d1fa npc.json:1a2dfaf012 packs.json:cb27ba493e kinds.json:6e361c78cf measures.json:c0150b6f0a variables.json:3208b66385">
-<meta name="catalogus-gebouwd" content="2026-12-26T02:32:27Z">
+<meta name="catalogus-versie" content="4b91166bf5">
+<meta name="catalogus-hashes" content="catalog.json:46eb5aedfb catalog-list.json:5e2d8a04ab catalog-facts.json:392b20798d thumbs.json:d3b02c5431 scale-groups.json:bcf68353d7 size-curves.json:f3735059ea tbd.json:d15ce9ce64 reject.json:38da13f5c3 npc.json:329dce2542 packs.json:cb27ba493e kinds.json:8e3696b5f1 measures.json:a3bfda4024 variables.json:33499e1c69">
+<meta name="catalogus-gebouwd" content="2026-12-26T02:59:00Z">
 <link rel="stylesheet" href="catalog.css?v=f55e7df327"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
 <style>
 :root{--pill:#ece4d8; --rand:#e2d8c9; --lin:#3d6f8e}
@@ -43,8 +43,8 @@ a{color:inherit}
 .card{background:var(--kaart);border:1px solid var(--rand);border-radius:10px;padding:2px 3px 3px}
 .top{display:flex;gap:6px;align-items:center;padding:2px 5px;font-size:14px;border-radius:7px}
 .top .n{margin-left:auto;font-weight:600}
-.tiles{display:flex;gap:3px}
-.tile{flex:1 1 0;min-width:0;padding:0 1px 3px;border-radius:7px;background:var(--papier-diep);text-align:center}
+.tiles{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:3px}
+.tile{padding:0 1px 3px;border-radius:7px;background:var(--papier-diep);text-align:center}
 .pics{display:flex;justify-content:center}
 .pics .pic{flex:0 1 72px;min-width:0}
 .label{display:block;margin-top:-3px;line-height:1.2;overflow-wrap:anywhere}
@@ -118,6 +118,6 @@ a{color:inherit}
 </main>
 
 <script src="bouwstempel.js?v=44af05e814" type="module"></script>
-<script src="overview.js?v=25c17fdd1b" type="module"></script>
+<script src="overview.js?v=44fb61cd41" type="module"></script>
 </body>
 </html>

@@ -821,19 +821,6 @@
          "longest.max": 2,
          "thin.min": 0.012,
          "bands.max": 6
-        },
-        {
-         "id": "infra-route-platform-skatepark",
-         "longest.min": 0.6,
-         "longest.max": 5.5,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "thin.min": 0.012,
-         "tpu.max": 2500,
-         "grid": false
         }
        ]
       }
@@ -1017,69 +1004,6 @@
      ]
     },
     {
-     "id": "infra-monument",
-     "longest.min": 0.2,
-     "longest.max": 1.45,
-     "children": [
-      {
-       "id": "infra-monument-statue",
-       "longest.min": 0.1,
-       "longest.max": 2.5,
-       "thin.min": 0.005,
-       "tpu.max": 10000
-      },
-      {
-       "id": "infra-monument-grave",
-       "longest.min": 0.45,
-       "longest.max": 1.2,
-       "mat.metal": [
-        "metal-iron-mid",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "thin.min": 0.026,
-       "tpu.max": 2500
-      },
-      {
-       "id": "infra-monument-fountain",
-       "high.min": 0.25,
-       "high.max": 3,
-       "thin.min": 0.026
-      },
-      {
-       "id": "infra-monument-plinth",
-       "longest.min": 0.45,
-       "longest.max": 1.2,
-       "thin.min": 0.026
-      },
-      {
-       "id": "infra-monument-totem",
-       "longest.min": 1.2,
-       "longest.max": 1.8,
-       "mat.metal": [
-        "metal-steel",
-        "metal-iron-dark",
-        "metal-gold",
-        "metal-copper"
-       ],
-       "palette.textile-cloth-dark": [
-        "hunter"
-       ],
-       "thin.min": 0.026
-      },
-      {
-       "id": "infra-monument-altar",
-       "longest.min": 0.8,
-       "longest.max": 1.8,
-       "thin.min": 0.026
-      }
-     ]
-    },
-    {
      "id": "infra-vehicle",
      "longest.min": 0.05,
      "longest.max": 30,
@@ -1199,6 +1123,18 @@
        ]
       }
      ]
+    },
+    {
+     "id": "infra-skatepark",
+     "longest.min": 0.6,
+     "longest.max": 5.5,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "thin.min": 0.012,
+     "tpu.max": 2500
     }
    ],
    "thin.min": 0.012
@@ -2941,140 +2877,165 @@
        "longest.max": 0.8
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "decor",
+   "tpu.max": 5000,
+   "longest.min": 0.2,
+   "longest.max": 1.45,
+   "thin.min": 0.012,
+   "children": [
+    {
+     "id": "decor-pictureframe",
+     "longest.min": 0.2,
+     "longest.max": 0.6
     },
     {
-     "id": "householdfurnishing-decor",
-     "tpu.max": 5000,
-     "longest.min": 0.2,
-     "longest.max": 1.45,
-     "thin.min": 0.012,
+     "id": "decor-mount",
+     "longest.min": 0.25,
+     "longest.max": 0.6,
+     "tpu.max": 7000,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "decor-easel",
+     "longest.min": 0.6,
+     "longest.max": 0.9,
+     "scale": {
+      "small": 0.25
+     },
+     "thin.min": 0.005
+    },
+    {
+     "id": "decor-globe",
+     "longest.min": 0.3,
+     "longest.max": 0.8,
+     "palette.stone-rock": [
+      "nickel"
+     ]
+    },
+    {
+     "id": "decor-birdhouse",
+     "longest.min": 0.3,
+     "longest.max": 0.45,
+     "band.ceramic": [
+      "ivory"
+     ]
+    },
+    {
+     "id": "decor-lattice",
+     "longest.min": 0.8,
+     "longest.max": 1.2
+    },
+    {
+     "id": "decor-seasonal",
+     "longest.min": 0.3,
+     "longest.max": 1.4,
+     "thin.min": 0.005,
+     "bands.max": 6,
      "children": [
       {
-       "id": "householdfurnishing-decor-pictureframe",
-       "longest.min": 0.2,
-       "longest.max": 0.6
-      },
-      {
-       "id": "householdfurnishing-decor-mount",
-       "longest.min": 0.25,
+       "id": "decor-seasonal-wreath",
+       "longest.min": 0.35,
        "longest.max": 0.6,
-       "tpu.max": 7000,
+       "tpu.max": 10000,
+       "thin.min": 0.012,
        "band.ceramic": [
         "ivory"
        ]
       },
       {
-       "id": "householdfurnishing-decor-easel",
-       "longest.min": 0.6,
-       "longest.max": 0.9,
-       "scale": {
-        "small": 0.25
-       },
-       "thin.min": 0.005
-      },
-      {
-       "id": "householdfurnishing-decor-globe",
-       "longest.min": 0.3,
-       "longest.max": 0.8,
-       "palette.stone-rock": [
-        "nickel"
-       ]
-      },
-      {
-       "id": "householdfurnishing-decor-birdhouse",
-       "longest.min": 0.3,
+       "id": "decor-seasonal-gift",
+       "longest.min": 0.15,
        "longest.max": 0.45,
+       "palette.paper-sheet": [
+        "amber"
+       ]
+      },
+      {
+       "id": "decor-seasonal-gingerbread",
+       "longest.min": 0.2,
+       "longest.max": 0.5
+      },
+      {
+       "id": "decor-seasonal-candycane",
+       "longest.min": 0.15,
+       "longest.max": 0.2
+      },
+      {
+       "id": "decor-seasonal-halloween",
+       "longest.min": 0.3,
+       "longest.max": 1.8
+      },
+      {
+       "id": "decor-seasonal-snow",
+       "longest.min": 0.05,
+       "longest.max": 0.9,
+       "seethrough": true
+      }
+     ]
+    },
+    {
+     "id": "decor-fire",
+     "children": [
+      {
+       "id": "decor-fire-brazier",
+       "longest.min": 0.3,
+       "longest.max": 0.7,
        "band.ceramic": [
         "ivory"
-       ]
-      },
-      {
-       "id": "householdfurnishing-decor-lattice",
-       "longest.min": 0.8,
-       "longest.max": 1.2
-      },
-      {
-       "id": "householdfurnishing-decor-seasonal",
-       "longest.min": 0.3,
-       "longest.max": 1.4,
-       "thin.min": 0.005,
-       "bands.max": 6,
-       "children": [
-        {
-         "id": "householdfurnishing-decor-seasonal-wreath",
-         "longest.min": 0.35,
-         "longest.max": 0.6,
-         "tpu.max": 10000,
-         "thin.min": 0.012,
-         "band.ceramic": [
-          "ivory"
-         ]
-        },
-        {
-         "id": "householdfurnishing-decor-seasonal-gift",
-         "longest.min": 0.15,
-         "longest.max": 0.45,
-         "palette.paper-sheet": [
-          "amber"
-         ]
-        },
-        {
-         "id": "householdfurnishing-decor-seasonal-gingerbread",
-         "longest.min": 0.2,
-         "longest.max": 0.5
-        },
-        {
-         "id": "householdfurnishing-decor-seasonal-candycane",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "householdfurnishing-decor-seasonal-halloween",
-         "longest.min": 0.3,
-         "longest.max": 1.8
-        },
-        {
-         "id": "householdfurnishing-decor-seasonal-snow",
-         "longest.min": 0.05,
-         "longest.max": 0.9,
-         "seethrough": true
-        }
-       ]
-      },
-      {
-       "id": "householdfurnishing-decor-fire",
-       "children": [
-        {
-         "id": "householdfurnishing-decor-fire-brazier",
-         "longest.min": 0.3,
-         "longest.max": 0.7,
-         "band.ceramic": [
-          "ivory"
-         ]
-        }
        ]
       }
      ]
     },
     {
-     "id": "householdfurnishing-writing",
-     "tpu.max": 5000,
+     "id": "decor-monument",
+     "longest.min": 0.2,
+     "longest.max": 1.45,
      "children": [
       {
-       "id": "householdfurnishing-writing-board",
+       "id": "decor-monument-statue",
+       "longest.min": 0.1,
+       "longest.max": 2.5,
        "thin.min": 0.005,
-       "band.ceramic": [
-        "ivory"
+       "tpu.max": 10000
+      },
+      {
+       "id": "decor-monument-grave",
+       "longest.min": 0.45,
+       "longest.max": 1.2,
+       "mat.metal": [
+        "metal-iron-mid",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
        ],
-       "longest.min": 0.3,
-       "longest.max": 1.4,
-       "band.textile-cloth": [
-        "sienna"
+       "palette.textile-cloth-dark": [
+        "hunter"
        ],
-       "scale": {
-        "small": 0.4,
-        "big": 2
-       },
+       "thin.min": 0.026,
+       "tpu.max": 2500
+      },
+      {
+       "id": "decor-monument-fountain",
+       "high.min": 0.25,
+       "high.max": 3,
+       "thin.min": 0.026
+      },
+      {
+       "id": "decor-monument-plinth",
+       "longest.min": 0.45,
+       "longest.max": 1.2,
+       "thin.min": 0.026
+      },
+      {
+       "id": "decor-monument-totem",
+       "longest.min": 1.2,
+       "longest.max": 1.8,
        "mat.metal": [
         "metal-steel",
         "metal-iron-dark",
@@ -3083,101 +3044,139 @@
        ],
        "palette.textile-cloth-dark": [
         "hunter"
-       ]
+       ],
+       "thin.min": 0.026
       },
       {
-       "id": "householdfurnishing-writing-supplies",
-       "thin.min": 0.005,
-       "mat.metal": [
-        "metal-steel",
-        "metal-gold"
-       ],
-       "palette.wax": [
+       "id": "decor-monument-altar",
+       "longest.min": 0.8,
+       "longest.max": 1.8,
+       "thin.min": 0.026
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "tpu.max": 5000,
+   "children": [
+    {
+     "id": "writing-board",
+     "thin.min": 0.005,
+     "band.ceramic": [
+      "ivory"
+     ],
+     "longest.min": 0.3,
+     "longest.max": 1.4,
+     "band.textile-cloth": [
+      "sienna"
+     ],
+     "scale": {
+      "small": 0.4,
+      "big": 2
+     },
+     "mat.metal": [
+      "metal-steel",
+      "metal-iron-dark",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "palette.textile-cloth-dark": [
+      "hunter"
+     ]
+    },
+    {
+     "id": "writing-supplies",
+     "thin.min": 0.005,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold"
+     ],
+     "palette.wax": [
+      "sienna",
+      "terracotta",
+      "amber",
+      "hunter",
+      "moss",
+      "azure",
+      "basalt"
+     ],
+     "children": [
+      {
+       "id": "writing-supplies-tools",
+       "longest.min": 0.05,
+       "longest.max": 0.5,
+       "tpu.max": 10000
+      },
+      {
+       "id": "writing-supplies-office",
+       "longest.min": 0.05,
+       "longest.max": 0.3
+      }
+     ]
+    },
+    {
+     "id": "writing-document",
+     "longest.min": 0.2,
+     "longest.max": 0.45,
+     "thin.min": 0.005,
+     "children": [
+      {
+       "id": "writing-document-book",
+       "longest.min": 0.15,
+       "longest.max": 0.45,
+       "thin.min": 0.012,
+       "band": [
+        "bark",
         "sienna",
-        "terracotta",
-        "amber",
         "hunter",
-        "moss",
-        "azure",
-        "basalt"
+        "slate"
+       ],
+       "band.textile-cloth": [
+        "ivory"
        ],
        "children": [
         {
-         "id": "householdfurnishing-writing-supplies-tools",
-         "longest.min": 0.05,
-         "longest.max": 0.5,
-         "tpu.max": 10000
+         "id": "writing-document-book-closed",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "scale": {
+          "small": {
+           "longest.min": 0.15,
+           "longest.max": 0.25
+          }
+         },
+         "thin.min": 0.005
         },
         {
-         "id": "householdfurnishing-writing-supplies-office",
-         "longest.min": 0.05,
-         "longest.max": 0.3
+         "id": "writing-document-book-open",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
+         "thin.min": 0.005
         }
        ]
       },
       {
-       "id": "householdfurnishing-writing-document",
+       "id": "writing-document-scroll",
        "longest.min": 0.2,
        "longest.max": 0.45,
-       "thin.min": 0.005,
+       "band.paper": [
+        "ivory"
+       ],
+       "band.textile-cloth": [
+        "ivory"
+       ],
        "children": [
         {
-         "id": "householdfurnishing-writing-document-book",
-         "longest.min": 0.15,
-         "longest.max": 0.45,
-         "thin.min": 0.012,
-         "band": [
-          "bark",
-          "sienna",
-          "hunter",
-          "slate"
-         ],
-         "band.textile-cloth": [
-          "ivory"
-         ],
-         "children": [
-          {
-           "id": "householdfurnishing-writing-document-book-closed",
-           "longest.min": 0.15,
-           "longest.max": 0.2,
-           "scale": {
-            "small": {
-             "longest.min": 0.15,
-             "longest.max": 0.25
-            }
-           },
-           "thin.min": 0.005
-          },
-          {
-           "id": "householdfurnishing-writing-document-book-open",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "thin.min": 0.005
-          }
-         ]
+         "id": "writing-document-scroll-rolled",
+         "longest.min": 0.2,
+         "longest.max": 0.4
         },
         {
-         "id": "householdfurnishing-writing-document-scroll",
-         "longest.min": 0.2,
-         "longest.max": 0.45,
-         "band.paper": [
-          "ivory"
-         ],
-         "band.textile-cloth": [
-          "ivory"
-         ],
-         "children": [
-          {
-           "id": "householdfurnishing-writing-document-scroll-rolled",
-           "longest.min": 0.2,
-           "longest.max": 0.4
-          },
-          {
-           "id": "householdfurnishing-writing-document-scroll-open",
-           "longest.min": 0.35,
-           "longest.max": 0.6
-          }
-         ]
+         "id": "writing-document-scroll-open",
+         "longest.min": 0.35,
+         "longest.max": 0.6
         }
        ]
       }
@@ -4809,16 +4808,6 @@
          "longest.max": 0.5
         }
        ]
-      },
-      {
-       "id": "nature-flora-fungi",
-       "longest.min": 0.05,
-       "longest.max": 0.25,
-       "band": [
-        "ivory"
-       ],
-       "thin.min": 0.005,
-       "tpu.max": 5000
       }
      ]
     },
@@ -4944,37 +4933,47 @@
          "longest.max": 3
         }
        ]
-      },
-      {
-       "id": "nature-terrain-rock",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "nature-terrain-rock-formation",
-         "longest.min": 0.6,
-         "longest.max": 5
-        },
-        {
-         "id": "nature-terrain-rock-boulder",
-         "longest.min": 0.5,
-         "longest.max": 1.6,
-         "tpu.max": 2500
-        },
-        {
-         "id": "nature-terrain-rock-cobble",
-         "longest.min": 0.15,
-         "longest.max": 0.5
-        },
-        {
-         "id": "nature-terrain-rock-pebble",
-         "longest.min": 0.1,
-         "longest.max": 0.3
-        }
-       ]
       }
      ]
+    },
+    {
+     "id": "nature-rock",
+     "longest.min": 0.45,
+     "longest.max": 0.7,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "nature-rock-formation",
+       "longest.min": 0.6,
+       "longest.max": 5
+      },
+      {
+       "id": "nature-rock-boulder",
+       "longest.min": 0.5,
+       "longest.max": 1.6,
+       "tpu.max": 2500
+      },
+      {
+       "id": "nature-rock-cobble",
+       "longest.min": 0.15,
+       "longest.max": 0.5
+      },
+      {
+       "id": "nature-rock-pebble",
+       "longest.min": 0.1,
+       "longest.max": 0.3
+      }
+     ]
+    },
+    {
+     "id": "nature-fungi",
+     "longest.min": 0.05,
+     "longest.max": 0.25,
+     "band": [
+      "ivory"
+     ],
+     "thin.min": 0.005,
+     "tpu.max": 5000
     }
    ]
   }

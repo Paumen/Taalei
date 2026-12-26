@@ -1,7 +1,7 @@
 const SHORT_NAME = {
   'specials-set': 'Set',
   'nature-remains-deadwood': 'Deadwd',
-  'nature-terrain-rock-formation': 'Formatn',
+  'nature-rock-formation': 'Formatn',
   'container-kitchenware': 'Kitchen',
   'actor-worn-apparel': 'Apparel',
   'actor-worn-apparel-jewellery': 'Jewel',

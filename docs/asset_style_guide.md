@@ -247,7 +247,7 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
 | `M24` | `kind:infra-vehicle-water` | `part:sail` | is | `textile-cloth:` |
 | `M25` | `kind:infra-vehicle-water` | `mat:wood` | min | 2 |
-| `M28` | `kind:householdfurnishing-writing-document-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M28` | `kind:writing-document-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
 | `M35` | `kind:building-part-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
 | `M38` | `kind:building-part-wall \| kind:building-part-floor \| kind:resource-material-stone-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
@@ -302,10 +302,10 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B40` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:infra-vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
 | `B43` | `kind:portable-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
-| `B46` | `kind:householdfurnishing-writing-document-scroll` | `part:text` | is | `slate` |
-| `B47` | `kind:householdfurnishing-writing-document-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
-| `B51` | `kind:nature-flora & !kind:nature-flora-tree & !kind:nature-flora-fungi \| kind:nature-flora & kind:nature-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
-| `B55` | `kind:nature-flora-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
+| `B46` | `kind:writing-document-scroll` | `part:text` | is | `slate` |
+| `B47` | `kind:writing-document-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
+| `B51` | `kind:nature-flora & !kind:nature-flora-tree \| kind:nature-flora & kind:nature-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
+| `B55` | `kind:nature-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
 | `B57` | `*` | `part:dried stalk` | is | `taupe` |
 | `B58` | `*` | `part:flame, glow, light` | is | `amber`, with the lane's UV range not 0; the glow on rock beside lava `sienna` |
 
@@ -316,11 +316,11 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B59` | `kind:nature-flora-tree-conifer` | foliage | per tier, UV 0.08 at the top to 0.85 at its rim; undersides 0.92. A tier is foliage bounded by undersides |
 | `B61` | `kind:nature-flora-tree & !kind:nature-flora-tree-conifer & !kind:nature-flora-tree-palm` | foliage | as `B59`, per canopy blob, to 0.85 at its bottom |
 | `B60` `B62` | the trees of `B59` and `B61` | trunk; for `B62` also branch | UV 0.80 where the foliage starts to 0.20 at the base |
-| `B63` | `kind:nature-terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
+| `B63` | `kind:nature-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
 | `B64` `B65` `B66` | `kind:building-whole`; `kind:building-part-wall \| kind:infra-barrier-wall`; `kind:infra-vehicle` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
 | `B67` `B68` `B69` | `kind:building-part-roof`; `kind:infra-barrier-fence`; `kind:building-part-wall-door \| kind:infra-route-platform-stilt \| kind:building-part-pillar \| kind:building-part-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
-| `B70` `B74` | `kind:nature-flora & !kind:nature-flora-tree & !kind:nature-flora-fungi & !kind:nature-fauna-coral`; `kind:nature-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
-| `B71` | `kind:nature-flora-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
+| `B70` `B74` | `kind:nature-flora & !kind:nature-flora-tree & !kind:nature-fauna-coral`; `kind:nature-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
+| `B71` | `kind:nature-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
 | `B72` | as `B71` | stem | dark under the cap to light at the base |
 | `B73` | `kind:nature-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
 | `B75` | `kind:nature-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
