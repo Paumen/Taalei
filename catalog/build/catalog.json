@@ -1052,6 +1052,45 @@
    }
   },
   {
+   "slug": "grab-animals",
+   "name": "grab-animals",
+   "url": "https://grab3d.com/models/animals/",
+   "note": "The low poly animals of grab3d, AI-assisted models recoloured onto the colormap.",
+   "artist": "Grab3D",
+   "licenseLabel": "CC0 1.0",
+   "count": 26,
+   "packs": [
+    "Low Poly Animals (grab3d)"
+   ],
+   "origins": {
+    "Low Poly Animals (grab3d)": 26
+   },
+   "scales": {
+    "1": 1,
+    "0.5": 10,
+    "0.44": 1,
+    "1.8": 1,
+    "1.4": 1,
+    "0.38": 1,
+    "0.3": 2,
+    "0.4": 2,
+    "0.35": 2,
+    "0.2": 1,
+    "0.23": 1,
+    "0.1725": 1,
+    "0.6": 1,
+    "0.9": 1
+   },
+   "smooth": {
+    "smooth": 26
+   },
+   "kitCheck": {
+    "factor": 1.43,
+    "kinds": 10,
+    "level": "error"
+   }
+  },
+  {
    "slug": "highlands",
    "name": "highlands",
    "note": "Hand-painted fantasy village buildings and props.",
@@ -29039,7 +29078,7 @@
    "name": "Bone",
    "type": "material",
    "description": "Bone as bone: loose bones, ribcages, skulls, the bone in a joint of meat.",
-   "count": 183,
+   "count": 186,
    "parent": "animal"
   },
   {
@@ -29047,7 +29086,7 @@
    "name": "Shell",
    "type": "material",
    "description": "Seashell, snail shell and coral.",
-   "count": 25,
+   "count": 26,
    "parent": "animal"
   },
   {
@@ -29055,7 +29094,7 @@
    "name": "Feather",
    "type": "material",
    "description": "Feathers: quills, plumes, fletching.",
-   "count": 64,
+   "count": 68,
    "parent": "animal"
   },
   {
@@ -29063,7 +29102,7 @@
    "name": "Hair",
    "type": "material",
    "description": "Hair and fur.",
-   "count": 84,
+   "count": 95,
    "parent": "animal"
   },
   {
@@ -29071,7 +29110,7 @@
    "name": "Skin",
    "type": "material",
    "description": "Bare skin of a human figure: face, hands, arms.",
-   "count": 76,
+   "count": 77,
    "parent": "animal"
   },
   {
@@ -29138,7 +29177,7 @@
    "name": "Organic",
    "type": "material",
    "description": "Plant matter that is neither leaf nor wood: blooms, mushroom caps and stems, dried stalks, husks, grain.",
-   "count": 291
+   "count": 296
   },
   {
    "id": "actor",
@@ -33509,14 +33548,14 @@
    "name": "Nature",
    "type": "kind",
    "description": "Living things, what is left of them, and the ground and rock they live on.",
-   "count": 1146
+   "count": 1172
   },
   {
    "id": "nature-fauna",
    "name": "Fauna",
    "type": "kind",
    "description": "Animals with no leaf that fits: crab, lobster, spider, worm.",
-   "count": 121,
+   "count": 147,
    "color": "#3e8fd0"
   },
   {
@@ -33531,7 +33570,7 @@
    "name": "Bird",
    "type": "kind",
    "description": "bird",
-   "count": 7
+   "count": 11
   },
   {
    "id": "nature-fauna-insect",
@@ -33545,28 +33584,28 @@
    "name": "Mammal",
    "type": "kind",
    "description": "Mammals with no leaf that fits: elephant, mastodon, kangaroo, squirrel.",
-   "count": 30
+   "count": 47
   },
   {
    "id": "nature-fauna-mammal-hoofed",
    "name": "Hoofed",
    "type": "kind",
    "description": "Mammal on hooves or that chews the cud: horse, cow, sheep, pig, deer, camel, giraffe.",
-   "count": 14
+   "count": 22
   },
   {
    "id": "nature-fauna-mammal-carnivore",
    "name": "Carnivore",
    "type": "kind",
    "description": "Land predator: dog, wolf, fox. Not: seals (→ nature-fauna-mammal-marine).",
-   "count": 7
+   "count": 12
   },
   {
    "id": "nature-fauna-mammal-marine",
    "name": "Marine",
    "type": "kind",
    "description": "Mammal that lives in the sea: whale, dolphin, seal.",
-   "count": 4
+   "count": 6
   },
   {
    "id": "nature-fauna-amphibian",
@@ -33587,35 +33626,35 @@
    "name": "Fish",
    "type": "kind",
    "description": "Bony fish. Not: sharks and rays (→ nature-fauna-fish-chondrichthyes).",
-   "count": 44
+   "count": 46
   },
   {
    "id": "nature-fauna-fish-reef",
    "name": "Reef fish",
    "type": "kind",
    "description": "reef fish",
-   "count": 14
+   "count": 15
   },
   {
    "id": "nature-fauna-fish-chondrichthyes",
    "name": "Chondrichthyes",
    "type": "kind",
    "description": "Fish with a skeleton of cartilage: sharks and rays.",
-   "count": 6
+   "count": 7
   },
   {
    "id": "nature-fauna-mollusc",
    "name": "Mollusc",
    "type": "kind",
    "description": "Octopus and squid. Not: empty shells (→ nature-remains-shell).",
-   "count": 4
+   "count": 5
   },
   {
    "id": "nature-fauna-reptile",
    "name": "Reptile",
    "type": "kind",
    "description": "Turtle, snake, lizard, or a part of one.",
-   "count": 5
+   "count": 6
   },
   {
    "id": "nature-flora",
@@ -35142,7 +35181,7 @@
    "name": "Big version",
    "type": "attribute",
    "description": "A clearly bigger version of its kind: double, high, long or tall. Only on kinds that set scale in lint/kinds.json.",
-   "count": 156,
+   "count": 157,
    "kinds": [
     "resource-material-wood-log",
     "infra-marker-flag",
@@ -35198,7 +35237,7 @@
    "name": "Extra small",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 1021,
+   "count": 1024,
    "derived": true
   },
   {
@@ -35206,7 +35245,7 @@
    "name": "Small",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2541,
+   "count": 2544,
    "derived": true
   },
   {
@@ -35214,7 +35253,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2767,
+   "count": 2775,
    "derived": true
   },
   {
@@ -35222,7 +35261,7 @@
    "name": "Large",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2275,
+   "count": 2285,
    "derived": true
   },
   {
@@ -35230,7 +35269,7 @@
    "name": "Extra large",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 1319,
+   "count": 1321,
    "derived": true
   },
   {
@@ -35391,6 +35430,14 @@
    "type": "artist",
    "description": "Kits from M3 (m3-org on GitHub). Derived from the models themselves, so not tracked in catalog/data/tags.json.",
    "count": 897,
+   "derived": true
+  },
+  {
+   "id": "grab",
+   "name": "Grab3D",
+   "type": "artist",
+   "description": "Kits from Grab3D (grab3d.com). Derived from the models themselves, so not tracked in catalog/data/tags.json.",
+   "count": 26,
    "derived": true
   },
   {
@@ -47756,7 +47803,8 @@
     "aq",
     "feather"
    ],
-   "variant": "aq-pond/bird-a"
+   "variant": "aq-pond/bird-a",
+   "thickRel": 1.5
   },
   {
    "kit": "aq-pond",
@@ -47802,7 +47850,8 @@
     "aq",
     "feather"
    ],
-   "variant": "aq-pond/bird-a"
+   "variant": "aq-pond/bird-a",
+   "thickRel": 1.29
   },
   {
    "kit": "aq-pond",
@@ -47850,7 +47899,8 @@
     "aq",
     "feather"
    ],
-   "variant": "aq-pond/bird-a"
+   "variant": "aq-pond/bird-a",
+   "thickRel": 1.67
   },
   {
    "kit": "aq-pond",
@@ -98427,6 +98477,1136 @@
    ],
    "variant": "fs-town/wood-steps",
    "thickRel": 0.84
+  },
+  {
+   "kit": "grab-animals",
+   "name": "bear",
+   "hash": "be79b15cf4",
+   "kind": "nature-fauna-mammal-carnivore",
+   "size": "l",
+   "wdh": [
+    0.409,
+    0.993,
+    0.619
+   ],
+   "tris": 3000,
+   "tpu": 8746,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 114692,
+   "vtx": 3962,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.003,
+   "minWall": 0.2303,
+   "thick": 0.1742,
+   "avgTri": 0.00044,
+   "anglePct": 4,
+   "pieces": 1,
+   "vpt": 1.32,
+   "cells": [
+    "3,0",
+    "2,0"
+   ],
+   "colors": [
+    "#52301e",
+    "#713e14"
+   ],
+   "tags": [
+    "grab",
+    "hair"
+   ],
+   "thickRel": 1.38
+  },
+  {
+   "kit": "grab-animals",
+   "name": "bull",
+   "hash": "f1d57ef508",
+   "kind": "nature-fauna-mammal-hoofed",
+   "size": "l",
+   "wdh": [
+    0.691,
+    1.252,
+    0.7
+   ],
+   "tris": 2998,
+   "tpu": 4951,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 126968,
+   "vtx": 4474,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.002,
+   "minWall": 0.1652,
+   "thick": 0.1561,
+   "avgTri": 0.0005,
+   "anglePct": 2,
+   "pieces": 1,
+   "vpt": 1.49,
+   "cells": [
+    "3,0",
+    "5,2",
+    "13,3"
+   ],
+   "colors": [
+    "#52301e",
+    "#59534e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "bone",
+    "grab",
+    "hair"
+   ],
+   "thickRel": 1.5
+  },
+  {
+   "kit": "grab-animals",
+   "name": "chicken",
+   "hash": "3f38590d4e",
+   "kind": "nature-fauna-bird",
+   "size": "xs",
+   "wdh": [
+    0.087,
+    0.178,
+    0.197
+   ],
+   "tris": 2994,
+   "tpu": 8729,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 134348,
+   "vtx": 4782,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.025,
+   "thick": 0.1385,
+   "avgTri": 0.00002,
+   "anglePct": 2,
+   "pieces": 1,
+   "vpt": 1.6,
+   "cells": [
+    "2,0",
+    "0,0",
+    "8,0"
+   ],
+   "colors": [
+    "#713e14",
+    "#7a3525",
+    "#ca9f6e"
+   ],
+   "tags": [
+    "feather",
+    "grab"
+   ],
+   "thickRel": 0.94
+  },
+  {
+   "kit": "grab-animals",
+   "name": "clownfish",
+   "hash": "4df49eee3f",
+   "kind": "nature-fauna-fish-reef",
+   "size": "s",
+   "wdh": [
+    0.119,
+    0.201,
+    0.116
+   ],
+   "tris": 3000,
+   "tpu": 8746,
+   "mat": 1,
+   "bands": 4,
+   "calls": 1,
+   "bytes": 142900,
+   "vtx": 5135,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0057,
+   "thick": 0.1501,
+   "avgTri": 0.00001,
+   "anglePct": 2,
+   "pieces": 1,
+   "vpt": 1.71,
+   "cells": [
+    "13,3",
+    "6,0",
+    "5,0",
+    "5,2"
+   ],
+   "colors": [
+    "#59534e",
+    "#c8714b",
+    "#dbd0b5",
+    "#f1a63b"
+   ],
+   "tags": [
+    "grab"
+   ],
+   "thickRel": 1.03
+  },
+  {
+   "kit": "grab-animals",
+   "name": "cow",
+   "hash": "675bdafd6e",
+   "kind": "nature-fauna-mammal-hoofed",
+   "size": "l",
+   "wdh": [
+    0.397,
+    1.204,
+    0.707
+   ],
+   "tris": 2998,
+   "tpu": 8654,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 133636,
+   "vtx": 4752,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.003,
+   "minWall": 0.0828,
+   "thick": 0.1447,
+   "avgTri": 0.00041,
+   "anglePct": 3,
+   "pieces": 1,
+   "vpt": 1.59,
+   "cells": [
+    "13,3",
+    "5,2"
+   ],
+   "colors": [
+    "#59534e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab",
+    "hair"
+   ],
+   "thickRel": 1.39
+  },
+  {
+   "kit": "grab-animals",
+   "name": "crab",
+   "hash": "8c4d4b2a5b",
+   "kind": "nature-fauna",
+   "size": "s",
+   "wdh": [
+    0.28,
+    0.183,
+    0.097
+   ],
+   "tris": 5988,
+   "tpu": 17458,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 338384,
+   "vtx": 12535,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.0083,
+   "thick": 0.0997,
+   "avgTri": 0.00001,
+   "anglePct": 2,
+   "pieces": 1,
+   "vpt": 2.09,
+   "cells": [
+    "5,0",
+    "8,0",
+    "5,2"
+   ],
+   "colors": [
+    "#7a3525",
+    "#c8714b",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab",
+    "shell"
+   ],
+   "thickRel": 0.76,
+   "lint": [
+    {
+     "level": "error",
+     "check": "tpu",
+     "text": "tpu 17458 over max 10000 (nature-fauna)"
+    },
+    {
+     "level": "warning",
+     "check": "tpu",
+     "text": "tris 5988 over max 5000 (per model)"
+    }
+   ]
+  },
+  {
+   "kit": "grab-animals",
+   "name": "deer",
+   "hash": "91fe165eb7",
+   "kind": "nature-fauna-mammal-hoofed",
+   "size": "l",
+   "wdh": [
+    0.294,
+    0.788,
+    0.854
+   ],
+   "tris": 2992,
+   "tpu": 7150,
+   "mat": 1,
+   "bands": 4,
+   "calls": 1,
+   "bytes": 143516,
+   "vtx": 5165,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.0377,
+   "thick": 0.0861,
+   "avgTri": 0.00022,
+   "anglePct": 2,
+   "pieces": 1,
+   "vpt": 1.73,
+   "cells": [
+    "1,0",
+    "5,2",
+    "3,0",
+    "0,0"
+   ],
+   "colors": [
+    "#52301e",
+    "#9e6d44",
+    "#ca9f6e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab",
+    "hair"
+   ],
+   "thickRel": 0.83
+  },
+  {
+   "kit": "grab-animals",
+   "name": "dolphin",
+   "hash": "fe4a78cd83",
+   "kind": "nature-fauna-mammal-marine",
+   "size": "l",
+   "wdh": [
+    0.309,
+    1.063,
+    0.357
+   ],
+   "tris": 3000,
+   "tpu": 8746,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 106156,
+   "vtx": 3606,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.002,
+   "minWall": 0.0532,
+   "thick": 0.2048,
+   "avgTri": 0.00017,
+   "anglePct": 3,
+   "pieces": 1,
+   "vpt": 1.2,
+   "cells": [
+    "15,3",
+    "5,2"
+   ],
+   "colors": [
+    "#7a8491",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab"
+   ]
+  },
+  {
+   "kit": "grab-animals",
+   "name": "elephant",
+   "hash": "68688e381a",
+   "kind": "nature-fauna-mammal",
+   "size": "xl",
+   "wdh": [
+    0.706,
+    1.631,
+    1.019
+   ],
+   "tris": 3000,
+   "tpu": 2557,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 133328,
+   "vtx": 4738,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.005,
+   "minWall": 0.05,
+   "thick": 0.1558,
+   "avgTri": 0.00119,
+   "anglePct": 5,
+   "pieces": 1,
+   "vpt": 1.58,
+   "cells": [
+    "14,3",
+    "12,3",
+    "5,2"
+   ],
+   "colors": [
+    "#57493d",
+    "#88735f",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "bone",
+    "grab",
+    "special-organic"
+   ],
+   "thickRel": 1.2
+  },
+  {
+   "kit": "grab-animals",
+   "name": "fox",
+   "hash": "9e82648592",
+   "kind": "nature-fauna-mammal-carnivore",
+   "size": "m",
+   "wdh": [
+    0.4,
+    0.327,
+    0.317
+   ],
+   "tris": 2998,
+   "tpu": 8741,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 115088,
+   "vtx": 3979,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.0644,
+   "thick": 0.1128,
+   "avgTri": 0.00008,
+   "anglePct": 3,
+   "pieces": 1,
+   "vpt": 1.33,
+   "cells": [
+    "5,2",
+    "5,0",
+    "3,0"
+   ],
+   "colors": [
+    "#52301e",
+    "#c8714b",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab",
+    "hair"
+   ],
+   "thickRel": 0.89
+  },
+  {
+   "kit": "grab-animals",
+   "name": "great-white-shark",
+   "hash": "69bb8e49d9",
+   "kind": "nature-fauna-fish-chondrichthyes",
+   "size": "l",
+   "wdh": [
+    0.7,
+    1.5,
+    0.536
+   ],
+   "tris": 2000,
+   "tpu": 2721,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 76616,
+   "vtx": 2624,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.002,
+   "minWall": 0.0652,
+   "thick": 0.1488,
+   "avgTri": 0.00053,
+   "anglePct": 1,
+   "pieces": 1,
+   "vpt": 1.31,
+   "cells": [
+    "6,1",
+    "5,2",
+    "8,0"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#7a3525",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab"
+   ]
+  },
+  {
+   "kit": "grab-animals",
+   "name": "hippo",
+   "hash": "6bd090c8b9",
+   "kind": "nature-fauna-mammal-hoofed",
+   "size": "l",
+   "wdh": [
+    0.49,
+    1.402,
+    0.75
+   ],
+   "tris": 3000,
+   "tpu": 5823,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 119352,
+   "vtx": 4156,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.003,
+   "minWall": 0.2735,
+   "thick": 0.193,
+   "avgTri": 0.00068,
+   "anglePct": 4,
+   "pieces": 1,
+   "vpt": 1.39,
+   "cells": [
+    "12,3",
+    "1,0",
+    "5,2"
+   ],
+   "colors": [
+    "#57493d",
+    "#9e6d44",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "bone",
+    "grab",
+    "special-organic"
+   ],
+   "thickRel": 1.86
+  },
+  {
+   "kit": "grab-animals",
+   "name": "horse",
+   "hash": "05367f49dc",
+   "kind": "nature-fauna-mammal-hoofed",
+   "size": "l",
+   "wdh": [
+    0.29,
+    1.209,
+    1.014
+   ],
+   "tris": 2992,
+   "tpu": 6022,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 139128,
+   "vtx": 4982,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.0746,
+   "thick": 0.0907,
+   "avgTri": 0.00045,
+   "anglePct": 3,
+   "pieces": 1,
+   "vpt": 1.67,
+   "cells": [
+    "2,0",
+    "3,0"
+   ],
+   "colors": [
+    "#52301e",
+    "#713e14"
+   ],
+   "tags": [
+    "grab",
+    "hair"
+   ],
+   "thickRel": 0.87
+  },
+  {
+   "kit": "grab-animals",
+   "name": "humpback-whale",
+   "hash": "f83596bd67",
+   "kind": "nature-fauna-mammal-marine",
+   "size": "xl",
+   "wdh": [
+    1.701,
+    2.829,
+    0.778
+   ],
+   "tris": 2000,
+   "tpu": 534,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 77160,
+   "vtx": 2647,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.006,
+   "minWall": 0.0671,
+   "thick": 0.1015,
+   "avgTri": 0.00186,
+   "anglePct": 2,
+   "pieces": 1,
+   "vpt": 1.32,
+   "cells": [
+    "5,2",
+    "6,1"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab"
+   ]
+  },
+  {
+   "kit": "grab-animals",
+   "name": "lion",
+   "hash": "8820e5343c",
+   "kind": "nature-fauna-mammal-carnivore",
+   "size": "l",
+   "wdh": [
+    0.82,
+    1.354,
+    0.88
+   ],
+   "tris": 2996,
+   "tpu": 3066,
+   "mat": 1,
+   "bands": 4,
+   "calls": 1,
+   "bytes": 131948,
+   "vtx": 4682,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.005,
+   "minWall": 0.0866,
+   "thick": 0.1319,
+   "avgTri": 0.00058,
+   "anglePct": 3,
+   "pieces": 1,
+   "vpt": 1.56,
+   "cells": [
+    "1,0",
+    "2,0",
+    "0,0",
+    "3,0"
+   ],
+   "colors": [
+    "#52301e",
+    "#713e14",
+    "#9e6d44",
+    "#ca9f6e"
+   ],
+   "tags": [
+    "grab",
+    "hair"
+   ],
+   "thickRel": 1.04
+  },
+  {
+   "kit": "grab-animals",
+   "name": "macaw",
+   "hash": "83b376cc27",
+   "kind": "nature-fauna-bird",
+   "size": "xs",
+   "wdh": [
+    0.075,
+    0.196,
+    0.19
+   ],
+   "tris": 2960,
+   "tpu": 8630,
+   "mat": 1,
+   "bands": 5,
+   "calls": 1,
+   "bytes": 140972,
+   "vtx": 5065,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0057,
+   "thick": 0.0945,
+   "avgTri": 0.00002,
+   "anglePct": 2,
+   "pieces": 1,
+   "vpt": 1.71,
+   "cells": [
+    "4,2",
+    "6,0",
+    "6,1",
+    "8,0",
+    "5,2"
+   ],
+   "colors": [
+    "#1564a4",
+    "#3a3e4b",
+    "#7a3525",
+    "#dbd0b5",
+    "#f1a63b"
+   ],
+   "tags": [
+    "feather",
+    "grab"
+   ],
+   "thickRel": 0.64
+  },
+  {
+   "kit": "grab-animals",
+   "name": "octopus",
+   "hash": "0bd33c0c33",
+   "kind": "nature-fauna-mollusc",
+   "size": "m",
+   "wdh": [
+    0.437,
+    0.423,
+    0.15
+   ],
+   "tris": 3998,
+   "tpu": 11656,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 193896,
+   "vtx": 7012,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.035,
+   "thick": 0.0784,
+   "avgTri": 0.00007,
+   "anglePct": 5,
+   "pieces": 1,
+   "vpt": 1.75,
+   "cells": [
+    "5,0",
+    "8,0",
+    "6,1"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#7a3525",
+    "#c8714b"
+   ],
+   "tags": [
+    "grab",
+    "special-organic"
+   ],
+   "lint": [
+    {
+     "level": "warning",
+     "check": "tpu",
+     "text": "tpu 11656 over max 10000 (nature-fauna)"
+    }
+   ]
+  },
+  {
+   "kit": "grab-animals",
+   "name": "panda",
+   "hash": "6a84b7407e",
+   "kind": "nature-fauna-mammal-carnivore",
+   "size": "m",
+   "wdh": [
+    0.479,
+    0.798,
+    0.489
+   ],
+   "tris": 2992,
+   "tpu": 8723,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 107400,
+   "vtx": 3660,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.002,
+   "minWall": 0.2049,
+   "thick": 0.1972,
+   "avgTri": 0.00034,
+   "anglePct": 3,
+   "pieces": 1,
+   "vpt": 1.22,
+   "cells": [
+    "13,3",
+    "5,2"
+   ],
+   "colors": [
+    "#59534e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab",
+    "hair"
+   ],
+   "thickRel": 1.56
+  },
+  {
+   "kit": "grab-animals",
+   "name": "penguin",
+   "hash": "a220ecc478",
+   "kind": "nature-fauna-bird",
+   "size": "m",
+   "wdh": [
+    0.32,
+    0.267,
+    0.577
+   ],
+   "tris": 2984,
+   "tpu": 8700,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 135100,
+   "vtx": 4816,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.1772,
+   "thick": 0.198,
+   "avgTri": 0.00012,
+   "anglePct": 2,
+   "pieces": 1,
+   "vpt": 1.61,
+   "cells": [
+    "6,1",
+    "5,2",
+    "6,0"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#dbd0b5",
+    "#f1a63b"
+   ],
+   "tags": [
+    "feather",
+    "grab",
+    "scale-big"
+   ],
+   "thickRel": 1.34
+  },
+  {
+   "kit": "grab-animals",
+   "name": "pig",
+   "hash": "df19a3ebec",
+   "kind": "nature-fauna-mammal-hoofed",
+   "size": "m",
+   "wdh": [
+    0.442,
+    0.702,
+    0.426
+   ],
+   "tris": 3000,
+   "tpu": 8746,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 126664,
+   "vtx": 4461,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.002,
+   "minWall": 0.1462,
+   "thick": 0.1673,
+   "avgTri": 0.00019,
+   "anglePct": 3,
+   "pieces": 1,
+   "vpt": 1.49,
+   "cells": [
+    "0,0",
+    "3,0",
+    "1,0"
+   ],
+   "colors": [
+    "#52301e",
+    "#9e6d44",
+    "#ca9f6e"
+   ],
+   "tags": [
+    "grab",
+    "skin"
+   ],
+   "thickRel": 1.61
+  },
+  {
+   "kit": "grab-animals",
+   "name": "rabbit",
+   "hash": "7acf083622",
+   "kind": "nature-fauna-mammal",
+   "size": "s",
+   "wdh": [
+    0.109,
+    0.219,
+    0.273
+   ],
+   "tris": 2998,
+   "tpu": 8741,
+   "mat": 1,
+   "bands": 4,
+   "calls": 1,
+   "bytes": 144376,
+   "vtx": 5199,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.0198,
+   "thick": 0.1409,
+   "avgTri": 0.00003,
+   "anglePct": 4,
+   "pieces": 1,
+   "vpt": 1.73,
+   "cells": [
+    "1,0",
+    "5,2",
+    "0,0",
+    "3,0"
+   ],
+   "colors": [
+    "#52301e",
+    "#9e6d44",
+    "#ca9f6e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab",
+    "hair"
+   ],
+   "thickRel": 1.08
+  },
+  {
+   "kit": "grab-animals",
+   "name": "rhino",
+   "hash": "dd2b0cd110",
+   "kind": "nature-fauna-mammal-hoofed",
+   "size": "l",
+   "wdh": [
+    0.406,
+    1.329,
+    0.633
+   ],
+   "tris": 2996,
+   "tpu": 7932,
+   "mat": 1,
+   "bands": 1,
+   "calls": 1,
+   "bytes": 131040,
+   "vtx": 4644,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.005,
+   "minWall": 0.1556,
+   "thick": 0.1943,
+   "avgTri": 0.00056,
+   "anglePct": 4,
+   "pieces": 1,
+   "vpt": 1.55,
+   "cells": [
+    "13,3"
+   ],
+   "colors": [
+    "#59534e"
+   ],
+   "tags": [
+    "grab",
+    "special-organic"
+   ],
+   "thickRel": 1.87
+  },
+  {
+   "kit": "grab-animals",
+   "name": "robin",
+   "hash": "d74441803c",
+   "kind": "nature-fauna-bird",
+   "size": "xs",
+   "wdh": [
+    0.051,
+    0.139,
+    0.095
+   ],
+   "tris": 1980,
+   "tpu": 5773,
+   "mat": 1,
+   "bands": 4,
+   "calls": 1,
+   "bytes": 84428,
+   "vtx": 2955,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0053,
+   "thick": 0.1481,
+   "avgTri": 0.00001,
+   "anglePct": 3,
+   "pieces": 1,
+   "vpt": 1.49,
+   "cells": [
+    "5,2",
+    "1,0",
+    "3,0",
+    "5,0"
+   ],
+   "colors": [
+    "#52301e",
+    "#9e6d44",
+    "#c8714b",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "feather",
+    "grab"
+   ],
+   "thickRel": 1
+  },
+  {
+   "kit": "grab-animals",
+   "name": "sheep",
+   "hash": "04da73edac",
+   "kind": "nature-fauna-mammal-hoofed",
+   "size": "m",
+   "wdh": [
+    0.232,
+    0.645,
+    0.459
+   ],
+   "tris": 2998,
+   "tpu": 8741,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 109812,
+   "vtx": 3759,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.1395,
+   "thick": 0.1571,
+   "avgTri": 0.00017,
+   "anglePct": 3,
+   "pieces": 1,
+   "vpt": 1.25,
+   "cells": [
+    "5,2",
+    "13,3"
+   ],
+   "colors": [
+    "#59534e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab",
+    "hair"
+   ],
+   "thickRel": 1.51
+  },
+  {
+   "kit": "grab-animals",
+   "name": "snake",
+   "hash": "01cd75decb",
+   "kind": "nature-fauna-reptile",
+   "size": "m",
+   "wdh": [
+    0.367,
+    0.448,
+    0.195
+   ],
+   "tris": 2496,
+   "tpu": 7277,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 99576,
+   "vtx": 3458,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.002,
+   "minWall": 0.0574,
+   "thick": 0.0988,
+   "avgTri": 0.00014,
+   "anglePct": 8,
+   "pieces": 1,
+   "vpt": 1.39,
+   "cells": [
+    "3,1",
+    "1,1",
+    "5,2"
+   ],
+   "colors": [
+    "#21552a",
+    "#66852a",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab",
+    "special-organic"
+   ]
+  },
+  {
+   "kit": "grab-animals",
+   "name": "wolf",
+   "hash": "235c613588",
+   "kind": "nature-fauna-mammal-carnivore",
+   "size": "m",
+   "wdh": [
+    0.438,
+    0.681,
+    0.526
+   ],
+   "tris": 2992,
+   "tpu": 8723,
+   "mat": 1,
+   "bands": 4,
+   "calls": 1,
+   "bytes": 128036,
+   "vtx": 4520,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.002,
+   "minWall": 0.0518,
+   "thick": 0.116,
+   "avgTri": 0.00019,
+   "anglePct": 3,
+   "pieces": 1,
+   "vpt": 1.51,
+   "cells": [
+    "14,3",
+    "12,3",
+    "5,2",
+    "13,3"
+   ],
+   "colors": [
+    "#57493d",
+    "#59534e",
+    "#88735f",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab",
+    "hair"
+   ],
+   "thickRel": 0.92
   },
   {
    "kit": "highlands",
@@ -205317,7 +206497,7 @@
     "ken",
     "special-food"
    ],
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "ken-food",
@@ -253763,7 +254943,7 @@
     "special-food"
    ],
    "variant": "ken-survival/fish",
-   "thickRel": 1
+   "thickRel": 1.01
   },
   {
    "kit": "ken-survival",
@@ -331144,7 +332324,7 @@
     "bone",
     "special-organic"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.14
   },
   {
    "kit": "mint",
@@ -331402,7 +332582,8 @@
     "feather",
     "scale-big",
     "special-organic"
-   ]
+   ],
+   "thickRel": 0.85
   },
   {
    "kit": "mint",
@@ -337813,7 +338994,7 @@
    "tags": [
     "hair"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.82
   },
   {
    "kit": "mint",
@@ -339250,7 +340431,8 @@
     "feather",
     "scale-big",
     "special-organic"
-   ]
+   ],
+   "thickRel": 1.08
   },
   {
    "kit": "mint",
@@ -351280,7 +352462,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.95
   },
   {
    "kit": "quat-animals",
@@ -351345,7 +352527,7 @@
     "Gallop_Jump"
    ],
    "variant": "quat-animals/cow",
-   "thickRel": 1.58
+   "thickRel": 1.51
   },
   {
    "kit": "quat-animals",
@@ -351410,7 +352592,7 @@
     "Gallop_Jump"
    ],
    "variant": "quat-animals/cow",
-   "thickRel": 1.61
+   "thickRel": 1.55
   },
   {
    "kit": "quat-animals",
@@ -351472,7 +352654,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.81
   },
   {
    "kit": "quat-animals",
@@ -351531,7 +352713,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.94
   },
   {
    "kit": "quat-animals",
@@ -351588,7 +352770,8 @@
     "Idle_2_HeadLow",
     "Idle_2",
     "Idle"
-   ]
+   ],
+   "thickRel": 0.99
   },
   {
    "kit": "quat-animals",
@@ -351650,7 +352833,7 @@
     "Idle"
    ],
    "variant": "quat-animals/horse",
-   "thickRel": 0.9
+   "thickRel": 0.86
   },
   {
    "kit": "quat-animals",
@@ -351714,7 +352897,7 @@
     "Idle"
    ],
    "variant": "quat-animals/horse",
-   "thickRel": 0.9
+   "thickRel": 0.86
   },
   {
    "kit": "quat-animals",
@@ -351772,7 +352955,8 @@
     "Idle_2_HeadLow",
     "Idle"
    ],
-   "variant": "quat-animals/shiba-inu"
+   "variant": "quat-animals/shiba-inu",
+   "thickRel": 0.75
   },
   {
    "kit": "quat-animals",
@@ -351830,7 +353014,8 @@
     "Idle_2",
     "Idle"
    ],
-   "variant": "quat-animals/shiba-inu"
+   "variant": "quat-animals/shiba-inu",
+   "thickRel": 0.83
   },
   {
    "kit": "quat-animals",
@@ -351890,7 +353075,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.83
   },
   {
    "kit": "quat-animals",
@@ -351947,7 +353132,8 @@
     "Idle_2_HeadLow",
     "Idle_2",
     "Idle"
-   ]
+   ],
+   "thickRel": 1.02
   },
   {
    "kit": "quat-apocalypse",
@@ -352492,7 +353678,8 @@
     "Run",
     "Run_Jump",
     "Walk"
-   ]
+   ],
+   "thickRel": 1.14
   },
   {
    "kit": "quat-apocalypse",
@@ -352559,7 +353746,8 @@
     "Walk",
     "HitReact_Right",
     "HitReact_Left"
-   ]
+   ],
+   "thickRel": 1.01
   },
   {
    "kit": "quat-apocalypse",
@@ -359583,7 +360771,7 @@
     "Rat_Run",
     "Rat_Walk"
    ],
-   "thickRel": 1.71
+   "thickRel": 1.62
   },
   {
    "kit": "quat-enemies",
@@ -359817,7 +361005,7 @@
     "Spider_Jump",
     "Spider_Walk"
    ],
-   "thickRel": 0.64,
+   "thickRel": 0.61,
    "lint": [
     {
      "level": "error",
@@ -362255,7 +363443,7 @@
     "Armature|Swim.001"
    ],
    "variant": "quat-fish/fish-1",
-   "thickRel": 0.81,
+   "thickRel": 0.79,
    "mark": [
     "grounded",
     "centered"
@@ -362305,7 +363493,7 @@
     "Armature|Swim"
    ],
    "variant": "quat-fish/fish-1",
-   "thickRel": 0.82,
+   "thickRel": 0.8,
    "mark": [
     "grounded",
     "centered"
@@ -362557,7 +363745,7 @@
     "Swimming_Impulse",
     "Swimming_Normal"
    ],
-   "thickRel": 1.3
+   "thickRel": 1.27
   },
   {
    "kit": "quat-fishing",
@@ -362608,7 +363796,7 @@
     "Swimming_Normal"
    ],
    "variant": "quat-fishing/clownfish",
-   "thickRel": 0.98
+   "thickRel": 0.95
   },
   {
    "kit": "quat-fishing",
@@ -362661,7 +363849,7 @@
     "Swimming_Normal"
    ],
    "variant": "quat-fishing/clownfish",
-   "thickRel": 0.97
+   "thickRel": 0.94
   },
   {
    "kit": "quat-fishing",
@@ -362713,7 +363901,7 @@
     "Swimming_Impulse",
     "Swimming_Normal"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.36
   },
   {
    "kit": "quat-fishing",
@@ -363211,7 +364399,7 @@
     "Swimming_Normal"
    ],
    "variant": "quat-fishing/lionfish",
-   "thickRel": 0.63
+   "thickRel": 0.61
   },
   {
    "kit": "quat-fishing",
@@ -363267,7 +364455,7 @@
     "Swimming_Normal"
    ],
    "variant": "quat-fishing/lionfish",
-   "thickRel": 0.75
+   "thickRel": 0.74
   },
   {
    "kit": "quat-fishing",
@@ -363600,7 +364788,7 @@
     "Swimming_Impulse",
     "Swimming_Normal"
    ],
-   "thickRel": 1.09
+   "thickRel": 1.07
   },
   {
    "kit": "quat-fishing",
@@ -363657,7 +364845,7 @@
     "Swimming_Impulse",
     "Swimming_Normal"
    ],
-   "thickRel": 1.17
+   "thickRel": 1.14
   },
   {
    "kit": "quat-fishing",
@@ -363764,7 +364952,7 @@
     "Swimming_Impulse",
     "Swimming_Normal"
    ],
-   "thickRel": 1.27
+   "thickRel": 1.24
   },
   {
    "kit": "quat-fishing",
@@ -363865,7 +365053,7 @@
     "Swimming_Impulse",
     "Swimming_Normal"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.35
   },
   {
    "kit": "quat-fishing",
@@ -363920,7 +365108,7 @@
     "Swimming_Impulse",
     "Swimming_Normal"
    ],
-   "thickRel": 1.08
+   "thickRel": 1.09
   },
   {
    "kit": "quat-fishing",
@@ -364015,7 +365203,7 @@
    "tags": [
     "qua"
    ],
-   "thickRel": 0.66
+   "thickRel": 0.63
   },
   {
    "kit": "quat-food",
@@ -382335,7 +383523,7 @@
     "qua",
     "tba"
    ],
-   "thickRel": 0.92
+   "thickRel": 0.88
   },
   {
    "kit": "quat-ocean",
@@ -382379,7 +383567,7 @@
    "tags": [
     "qua"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.24
   },
   {
    "kit": "quat-ocean",
@@ -382463,7 +383651,7 @@
    "tags": [
     "qua"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.82
   },
   {
    "kit": "quat-ocean",
@@ -382506,7 +383694,7 @@
    "tags": [
     "qua"
    ],
-   "thickRel": 1.02
+   "thickRel": 1
   },
   {
    "kit": "quat-ocean",
@@ -382587,7 +383775,7 @@
     "qua",
     "tba"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.27
   },
   {
    "kit": "quat-ocean",
@@ -382672,7 +383860,8 @@
     "feather",
     "qua",
     "scale-big"
-   ]
+   ],
+   "thickRel": 0.93
   },
   {
    "kit": "quat-ocean",
@@ -409349,7 +410538,7 @@
     "qua",
     "special-food"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.98
   },
   {
    "kit": "quat-sushi",
@@ -426175,7 +427364,7 @@
      }
     }
    ],
-   "thickRel": 1.26,
+   "thickRel": 1.27,
    "lint": [
     {
      "level": "warning",
@@ -426621,7 +427810,7 @@
     "rgp",
     "skin"
    ],
-   "thickRel": 1.04
+   "thickRel": 0.99
   },
   {
    "kit": "rgp-medieval",
@@ -428053,7 +429242,7 @@
     "rgp",
     "skin"
    ],
-   "thickRel": 2.06
+   "thickRel": 1.98
   },
   {
    "kit": "rgp-medieval",
@@ -430321,7 +431510,7 @@
     "rgp",
     "skin"
    ],
-   "thickRel": 2.43
+   "thickRel": 2.33
   },
   {
    "kit": "rgp-medieval",
@@ -464641,7 +465830,8 @@
    ],
    "tags": [
     "hair"
-   ]
+   ],
+   "thickRel": 0.92
   },
   {
    "kit": "taalei-kit",
@@ -467495,7 +468685,8 @@
     "bark",
     "feather",
     "special-organic"
-   ]
+   ],
+   "thickRel": 0.89
   },
   {
    "kit": "taalei-kit",
@@ -470168,7 +471359,7 @@
     "hair",
     "special-organic"
    ],
-   "thickRel": 1.11
+   "thickRel": 1.06
   },
   {
    "kit": "taalei-kit",
@@ -473150,7 +474341,7 @@
      }
     }
    ],
-   "thickRel": 1.01,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
@@ -473211,7 +474402,7 @@
     "hair"
    ],
    "variant": "valley/camel",
-   "thickRel": 0.95
+   "thickRel": 0.92
   },
   {
    "kit": "valley",
@@ -473405,7 +474596,7 @@
    "tags": [
     "special-organic"
    ],
-   "thickRel": 1.05
+   "thickRel": 1
   },
   {
    "kit": "valley",
@@ -473500,7 +474691,7 @@
    "tags": [
     "special-organic"
    ],
-   "thickRel": 1.05
+   "thickRel": 1.01
   },
   {
    "kit": "valley",
@@ -473628,7 +474819,7 @@
    "tags": [
     "hair"
    ],
-   "thickRel": 0.67
+   "thickRel": 0.63
   },
   {
    "kit": "valley",

@@ -289,6 +289,7 @@ const SOURCES = [
   { id: '3dm', name: '3dmodelscc0', description: 'Kits from 3dmodelscc0 (3dmodelscc0.itch.io).' },
   { id: 'aq', name: 'AssetQuest', description: 'Kits from Asset Quest (assetquest.dev).' },
   { id: 'm3', name: 'M3', description: 'Kits from M3 (m3-org on GitHub).' },
+  { id: 'grab', name: 'Grab3D', description: 'Kits from Grab3D (grab3d.com).' },
 ];
 
 function readSourcePerKit() {
