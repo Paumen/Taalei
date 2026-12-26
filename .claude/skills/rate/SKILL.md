@@ -16,7 +16,9 @@ A real outsider, with no context of the work or project, judges what makes sense
 2. **Brief the judge.** Use an `Explore` agent; other types load CLAUDE.md.
    - Give as few assumptions and preconceptions as possible. Quote the PO's request instead of summarising it, and leave out your own opinion and doubts.
    - Give background (history, style guide, style brief, lint rules, requirements) only if that is the point of the rating.
+   - Ask for a reason with every rating, the biggest problem, and what the judge would change.
 3. **Consolidate and present** so it is easy to scan or decide on: graph, table, list or interactive tool, whichever fits.
    - Keep the judge's verdict as given; put your own view separately.
+   - Say in one line what the judge saw and was asked.
    - Name any rule or past choice that causes a problem.
    - Change nothing until the PO chooses.
