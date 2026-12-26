@@ -821,19 +821,6 @@
          "longest.max": 2,
          "thin.min": 0.012,
          "bands.max": 6
-        },
-        {
-         "id": "infra-route-platform-skatepark",
-         "longest.min": 0.6,
-         "longest.max": 5.5,
-         "mat.metal": [
-          "metal-steel",
-          "metal-gold",
-          "metal-copper"
-         ],
-         "thin.min": 0.012,
-         "tpu.max": 2500,
-         "grid": false
         }
        ]
       }
@@ -1136,6 +1123,18 @@
        ]
       }
      ]
+    },
+    {
+     "id": "infra-skatepark",
+     "longest.min": 0.6,
+     "longest.max": 5.5,
+     "mat.metal": [
+      "metal-steel",
+      "metal-gold",
+      "metal-copper"
+     ],
+     "thin.min": 0.012,
+     "tpu.max": 2500
     }
    ],
    "thin.min": 0.012
@@ -4809,16 +4808,6 @@
          "longest.max": 0.5
         }
        ]
-      },
-      {
-       "id": "nature-flora-fungi",
-       "longest.min": 0.05,
-       "longest.max": 0.25,
-       "band": [
-        "ivory"
-       ],
-       "thin.min": 0.005,
-       "tpu.max": 5000
       }
      ]
     },
@@ -4944,37 +4933,47 @@
          "longest.max": 3
         }
        ]
-      },
-      {
-       "id": "nature-terrain-rock",
-       "longest.min": 0.45,
-       "longest.max": 0.7,
-       "tpu.max": 5000,
-       "children": [
-        {
-         "id": "nature-terrain-rock-formation",
-         "longest.min": 0.6,
-         "longest.max": 5
-        },
-        {
-         "id": "nature-terrain-rock-boulder",
-         "longest.min": 0.5,
-         "longest.max": 1.6,
-         "tpu.max": 2500
-        },
-        {
-         "id": "nature-terrain-rock-cobble",
-         "longest.min": 0.15,
-         "longest.max": 0.5
-        },
-        {
-         "id": "nature-terrain-rock-pebble",
-         "longest.min": 0.1,
-         "longest.max": 0.3
-        }
-       ]
       }
      ]
+    },
+    {
+     "id": "nature-rock",
+     "longest.min": 0.45,
+     "longest.max": 0.7,
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "nature-rock-formation",
+       "longest.min": 0.6,
+       "longest.max": 5
+      },
+      {
+       "id": "nature-rock-boulder",
+       "longest.min": 0.5,
+       "longest.max": 1.6,
+       "tpu.max": 2500
+      },
+      {
+       "id": "nature-rock-cobble",
+       "longest.min": 0.15,
+       "longest.max": 0.5
+      },
+      {
+       "id": "nature-rock-pebble",
+       "longest.min": 0.1,
+       "longest.max": 0.3
+      }
+     ]
+    },
+    {
+     "id": "nature-fungi",
+     "longest.min": 0.05,
+     "longest.max": 0.25,
+     "band": [
+      "ivory"
+     ],
+     "thin.min": 0.005,
+     "tpu.max": 5000
     }
    ]
   }

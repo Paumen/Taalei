@@ -25,7 +25,7 @@ const SIZES = {
   'nature-flora-tree-palm': 8,
   'nature-flora-waterplant-cattail': 1.5,
   'nature-flora-waterplant-lilypad': 0.3,
-  'nature-flora-fungi': 0.1,
+  'nature-fungi': 0.1,
   'nature-remains-bone-fish': 0.3,
   'nature-remains-bone-limb': 0.3,
   'nature-remains-bone-ribcage': 0.6,
@@ -35,9 +35,9 @@ const SIZES = {
   'nature-remains-deadwood-stump': 0.8,
   'nature-remains-deadwood-tree': 8,
   'nature-remains-shell': 0.08,
-  'nature-terrain-rock-boulder': 1.5,
-  'nature-terrain-rock-cobble': 0.25,
-  'nature-terrain-rock-pebble': 0.15,
+  'nature-rock-boulder': 1.5,
+  'nature-rock-cobble': 0.25,
+  'nature-rock-pebble': 0.15,
 
   'container-carried-bag': 0.5,
   'container-carried-bag-kit': 0.3,
@@ -400,7 +400,7 @@ const DROPPED_KINDS = [
   'nature-remains-bone',
   'nature-remains-bone-spine',
   'nature-remains-deadwood',
-  'nature-terrain-rock-formation',
+  'nature-rock-formation',
   'nature-terrain-ground',
   'nature-terrain-ground-field',
   'nature-terrain-ground-patch',
@@ -778,7 +778,7 @@ summary:focus-visible{outline:2px solid var(--lin);outline-offset:2px}
       <h3><span class="kw">Excluded</span></h3>
       <ul>
         <li>all root kinds except <code>char</code> &mdash; <code>set</code> among them</li>
-        <li>all root +1 except <code>nature-flora-fungi</code></li>
+        <li>all root +1 except <code>nature-fungi</code></li>
         ${VARS.exemptKinds.map((k) => `<li><code>kind:${k}</code></li>`).join('\n        ')}
         ${DROPPED_TAGS.map((t) => `<li><code>tag:${t}</code></li>`).join('\n        ')}
         <li>the smallest ${EDGE * 100}% of the whole catalogue by longest side</li>

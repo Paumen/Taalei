@@ -50,10 +50,10 @@ const SCALE_TABS = [
       'resource-currency', 'writing', 'nondurable-nonfood-care', 'nondurable-nonfood-fire', 'portable',
       'device-mechanical-contraption-trap', 'device', 'sports'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building', 'infra', 'device-mechanical-contraption', 'writing-board', 'device-machine-work-line', 'infra-route-road', 'infra-route-path', 'infra-route-track', 'infra-route-bridge', 'resource-material-metal-pipe', 'sports-play-playground', 'infra-route-platform-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'building-part-fixture', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building', 'infra', 'device-mechanical-contraption', 'writing-board', 'device-machine-work-line', 'infra-route-road', 'infra-route-path', 'infra-route-track', 'infra-route-bridge', 'resource-material-metal-pipe', 'sports-play-playground', 'infra-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'building-part-fixture', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',
     'infra-marker-sign', 'infra-marker-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'building-part-fixture-fireplace'] },
   { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['building-part-roof-chimney', 'building-part-wall-window', 'building-part-pillar', 'infra-route-tunnel', 'device-mechanical-contraption-puzzle', 'infra-route-ramp', 'building-part-wall-door', 'infra-barrier-gate', 'building-part-floor', 'building-part-roof', 'building-part-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'building-part-wall-doorway', 'building-part-stairs', 'portable-ladder', 'infra-route-platform'] },
-  { id: 'nature-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['nature-flora'] },
+  { id: 'nature-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['nature-flora', 'nature-fungi'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['nature'] },
 ];
 
@@ -74,8 +74,8 @@ const TOP_VIEW = new Set(['container-kitchenware-plate', 'householdfurnishing-so
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
-const SHORT_RULER = new Set(['nature-terrain-rock-pebble', 'nature-remains-deadwood-branch',
-  'nature-flora-plant-flower', 'nature-flora-plant-grass', 'nature-flora-fungi', 'container-vessel-bottle',
+const SHORT_RULER = new Set(['nature-rock-pebble', 'nature-remains-deadwood-branch',
+  'nature-flora-plant-flower', 'nature-flora-plant-grass', 'nature-fungi', 'container-vessel-bottle',
   'container-bulkcontainer-box-chest', 'container-carried-bucket', 'nondurable-food',
   'handheldtool-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 

@@ -29162,7 +29162,7 @@
    "id": "resource-material-stone",
    "name": "Stone",
    "type": "kind",
-   "description": "Loose, broken or cut stone to build with: rubble, chunks, border stones. Not: rocks lying in nature (→ nature-terrain-rock).",
+   "description": "Loose, broken or cut stone to build with: rubble, chunks, border stones. Not: rocks lying in nature (→ nature-rock).",
    "count": 38
   },
   {
@@ -29604,7 +29604,7 @@
    "name": "Route",
    "type": "kind",
    "description": "Way to travel along or across: road, path, track, bridge, tunnel, ramp, platform and fixed ladder.",
-   "count": 335
+   "count": 290
   },
   {
    "id": "infra-route-road",
@@ -29673,8 +29673,8 @@
    "id": "infra-route-platform",
    "name": "Platform",
    "type": "kind",
-   "description": "Raised or level surface to stand, walk or skate on: deck, dock, catwalk, stilt platform, skatepark piece. The parent holds what fits no child.",
-   "count": 172,
+   "description": "Raised or level surface to stand or walk on: deck, dock, catwalk, stilt platform. The parent holds what fits no child.",
+   "count": 127,
    "color": "#877a63"
   },
   {
@@ -29704,13 +29704,6 @@
    "type": "kind",
    "description": "Platform raised on posts or legs, with or without railing.",
    "count": 80
-  },
-  {
-   "id": "infra-route-platform-skatepark",
-   "name": "Skate",
-   "type": "kind",
-   "description": "skate ramp, half-pipe, grind rail",
-   "count": 45
   },
   {
    "id": "infra-barrier",
@@ -29993,6 +29986,13 @@
    "type": "kind",
    "description": "Rail vehicle: steam, diesel or electric locomotive, carriage, freight wagon, tram, subway, monorail, minecart.",
    "count": 58
+  },
+  {
+   "id": "infra-skatepark",
+   "name": "Skate",
+   "type": "kind",
+   "description": "skate ramp, half-pipe, grind rail",
+   "count": 45
   },
   {
    "id": "building",
@@ -33477,8 +33477,8 @@
    "id": "nature-flora",
    "name": "Flora",
    "type": "kind",
-   "description": "Plants, trees and mushrooms.",
-   "count": 402,
+   "description": "Plants and trees. Not: mushrooms (→ nature-fungi).",
+   "count": 358,
    "color": "#6cb588"
   },
   {
@@ -33601,14 +33601,6 @@
    "count": 17
   },
   {
-   "id": "nature-flora-fungi",
-   "name": "Fungi",
-   "type": "kind",
-   "description": "mushroom, toadstool, fungus, lichen",
-   "count": 44,
-   "color": "#e08fb0"
-  },
-  {
    "id": "nature-remains",
    "name": "Remains",
    "type": "kind",
@@ -33704,8 +33696,8 @@
    "id": "nature-terrain",
    "name": "Terrain",
    "type": "kind",
-   "description": "Ground, landforms and rock: patches, fields, pits, mountains, island bases, cave floors, boulders and stones.",
-   "count": 395,
+   "description": "Ground and landforms: patches, fields, pits, mountains, island bases and cave floors. Not: loose or standing rock (→ nature-rock).",
+   "count": 63,
    "color": "#8a5d4b"
   },
   {
@@ -33744,7 +33736,7 @@
    "count": 9
   },
   {
-   "id": "nature-terrain-rock",
+   "id": "nature-rock",
    "name": "Rocks",
    "type": "kind",
    "description": "Loose or standing rock, crystal or stalagmite.",
@@ -33752,32 +33744,40 @@
    "color": "#9da4c4"
   },
   {
-   "id": "nature-terrain-rock-formation",
+   "id": "nature-rock-formation",
    "name": "Formation",
    "type": "kind",
    "description": "arch (rock), monolith, spire, cliff, outcrop",
    "count": 62
   },
   {
-   "id": "nature-terrain-rock-boulder",
+   "id": "nature-rock-boulder",
    "name": "Boulder",
    "type": "kind",
    "description": "boulder, rock (large)",
    "count": 125
   },
   {
-   "id": "nature-terrain-rock-cobble",
+   "id": "nature-rock-cobble",
    "name": "Cobble",
    "type": "kind",
    "description": "cobble, rock (small), stone (loose), stepping stone",
    "count": 122
   },
   {
-   "id": "nature-terrain-rock-pebble",
+   "id": "nature-rock-pebble",
    "name": "Pebble",
    "type": "kind",
    "description": "pebble, stone (small), gravel",
    "count": 23
+  },
+  {
+   "id": "nature-fungi",
+   "name": "Fungi",
+   "type": "kind",
+   "description": "mushroom, toadstool, fungus, lichen",
+   "count": 44,
+   "color": "#e08fb0"
   },
   {
    "id": "pirate",
@@ -35563,11 +35563,11 @@
   "infra-route-platform",
   "infra-route-platform-catwalk",
   "infra-route-platform-dock",
-  "infra-route-platform-skatepark",
   "infra-route-platform-stilt",
   "infra-route-ramp",
   "infra-route-road",
   "infra-route-track",
+  "infra-skatepark",
   "infra-vehicle-air",
   "infra-vehicle-air-plane",
   "infra-vehicle-air-space",
@@ -35590,7 +35590,6 @@
   "nature-fauna-insect",
   "nature-fauna-mammal",
   "nature-fauna-starfish",
-  "nature-flora-fungi",
   "nature-flora-plant",
   "nature-flora-plant-bamboo",
   "nature-flora-plant-bush",
@@ -35608,6 +35607,7 @@
   "nature-flora-waterplant",
   "nature-flora-waterplant-cattail",
   "nature-flora-waterplant-lilypad",
+  "nature-fungi",
   "nature-remains-bone",
   "nature-remains-bone-fish",
   "nature-remains-bone-limb",
@@ -35620,13 +35620,13 @@
   "nature-remains-deadwood-stump",
   "nature-remains-deadwood-tree",
   "nature-remains-shell",
+  "nature-rock-boulder",
+  "nature-rock-cobble",
+  "nature-rock-formation",
+  "nature-rock-pebble",
   "nature-terrain-ground-field",
   "nature-terrain-ground-patch",
   "nature-terrain-ground-pit",
-  "nature-terrain-rock-boulder",
-  "nature-terrain-rock-cobble",
-  "nature-terrain-rock-formation",
-  "nature-terrain-rock-pebble",
   "nondurable-food",
   "nondurable-food-animal-dairy-milk",
   "nondurable-food-animal-dairy-yogurt",
@@ -38093,12 +38093,6 @@
    "longest.max": 6,
    "tpu.max": 5000
   },
-  "infra-route-platform-skatepark": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 5.5,
-   "tpu.max": 2500
-  },
   "infra-route-platform-stilt": {
    "high.max": 8,
    "longest.min": 0.7,
@@ -38129,6 +38123,12 @@
    "longest.min": 0.05,
    "longest.max": 30,
    "tpu.max": 5000
+  },
+  "infra-skatepark": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 5.5,
+   "tpu.max": 2500
   },
   "infra-vehicle-air": {
    "high.max": 30,
@@ -38306,12 +38306,6 @@
    "longest.max": 0.25,
    "tpu.max": 10000
   },
-  "nature-flora-fungi": {
-   "high.max": 8,
-   "longest.min": 0.05,
-   "longest.max": 0.25,
-   "tpu.max": 5000
-  },
   "nature-flora-plant": {
    "high.max": 8,
    "longest.min": 0.45,
@@ -38414,6 +38408,12 @@
    "longest.max": 0.5,
    "tpu.max": 5000
   },
+  "nature-fungi": {
+   "high.max": 8,
+   "longest.min": 0.05,
+   "longest.max": 0.25,
+   "tpu.max": 5000
+  },
   "nature-remains": {
    "high.max": 8,
    "longest.min": 0.1,
@@ -38492,6 +38492,30 @@
    "longest.max": 0.3,
    "tpu.max": 5000
   },
+  "nature-rock-boulder": {
+   "high.max": 8,
+   "longest.min": 0.5,
+   "longest.max": 1.6,
+   "tpu.max": 2500
+  },
+  "nature-rock-cobble": {
+   "high.max": 8,
+   "longest.min": 0.15,
+   "longest.max": 0.5,
+   "tpu.max": 5000
+  },
+  "nature-rock-formation": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 5,
+   "tpu.max": 5000
+  },
+  "nature-rock-pebble": {
+   "high.max": 8,
+   "longest.min": 0.1,
+   "longest.max": 0.3,
+   "tpu.max": 5000
+  },
   "nature-terrain-ground-field": {
    "high.max": 8,
    "longest.min": 1,
@@ -38516,30 +38540,6 @@
    "longest.min": 0.05,
    "longest.max": 30,
    "tpu.max": 2500
-  },
-  "nature-terrain-rock-boulder": {
-   "high.max": 8,
-   "longest.min": 0.5,
-   "longest.max": 1.6,
-   "tpu.max": 2500
-  },
-  "nature-terrain-rock-cobble": {
-   "high.max": 8,
-   "longest.min": 0.15,
-   "longest.max": 0.5,
-   "tpu.max": 5000
-  },
-  "nature-terrain-rock-formation": {
-   "high.max": 8,
-   "longest.min": 0.6,
-   "longest.max": 5,
-   "tpu.max": 5000
-  },
-  "nature-terrain-rock-pebble": {
-   "high.max": 8,
-   "longest.min": 0.1,
-   "longest.max": 0.3,
-   "tpu.max": 5000
   },
   "nondurable-food": {
    "high.max": 8,
@@ -46814,7 +46814,7 @@
    "collection": "aq",
    "name": "agaric-group-a",
    "hash": "c9680a14e3",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.126,
@@ -46858,7 +46858,7 @@
    "collection": "aq",
    "name": "agaric-group-b",
    "hash": "169355b5fd",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "s",
    "wdh": [
     0.167,
@@ -46902,7 +46902,7 @@
    "collection": "aq",
    "name": "agaric-large",
    "hash": "52e32f34b9",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.119,
@@ -46946,7 +46946,7 @@
    "collection": "aq",
    "name": "agaric-small",
    "hash": "77229d9259",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.068,
@@ -46990,7 +46990,7 @@
    "collection": "aq",
    "name": "agaric",
    "hash": "1d9e7d398e",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.098,
@@ -47034,7 +47034,7 @@
    "collection": "aq",
    "name": "bolete-group-a",
    "hash": "6c4a462991",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.136,
@@ -47080,7 +47080,7 @@
    "collection": "aq",
    "name": "bolete-group-b",
    "hash": "6551fc0796",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.186,
@@ -47126,7 +47126,7 @@
    "collection": "aq",
    "name": "bolete-large",
    "hash": "2eb0212110",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.091,
@@ -47172,7 +47172,7 @@
    "collection": "aq",
    "name": "bolete-small",
    "hash": "d9bb495145",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.063,
@@ -47218,7 +47218,7 @@
    "collection": "aq",
    "name": "bolete",
    "hash": "e36fe3c3cc",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.066,
@@ -47264,7 +47264,7 @@
    "collection": "aq",
    "name": "inkcap-group-a",
    "hash": "a84894a83e",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.071,
@@ -47308,7 +47308,7 @@
    "collection": "aq",
    "name": "inkcap-group-b",
    "hash": "91daa762f2",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.1,
@@ -47352,7 +47352,7 @@
    "collection": "aq",
    "name": "inkcap-large",
    "hash": "611556908f",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.083,
@@ -47396,7 +47396,7 @@
    "collection": "aq",
    "name": "inkcap-small",
    "hash": "e47068ad7e",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.036,
@@ -47440,7 +47440,7 @@
    "collection": "aq",
    "name": "inkcap",
    "hash": "2a074ce938",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.057,
@@ -48376,7 +48376,7 @@
    "collection": "aq",
    "name": "pebble-a",
    "hash": "eab1c3f978",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.173,
@@ -48417,7 +48417,7 @@
    "collection": "aq",
    "name": "pebble-b",
    "hash": "267c918a31",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.155,
@@ -48458,7 +48458,7 @@
    "collection": "aq",
    "name": "pebble-c",
    "hash": "fa5bd919b8",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.126,
@@ -48499,7 +48499,7 @@
    "collection": "aq",
    "name": "pebble-d",
    "hash": "775bd6ced8",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "s",
    "wdh": [
     0.173,
@@ -48675,7 +48675,7 @@
    "collection": "aq",
    "name": "rock-a-2",
    "hash": "de8dde9aaf",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.167,
@@ -48716,7 +48716,7 @@
    "collection": "aq",
    "name": "rock-a-3",
    "hash": "057eecb9e5",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.159,
@@ -48757,7 +48757,7 @@
    "collection": "aq",
    "name": "rock-a-4",
    "hash": "2a780021a4",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "s",
    "wdh": [
     0.2,
@@ -48798,7 +48798,7 @@
    "collection": "aq",
    "name": "rock-a",
    "hash": "06c831fcd5",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.159,
@@ -48839,7 +48839,7 @@
    "collection": "aq",
    "name": "rock-b",
    "hash": "1e9f37a493",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.15,
@@ -48880,7 +48880,7 @@
    "collection": "aq",
    "name": "rock-c",
    "hash": "9c581ba4a1",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.167,
@@ -48921,7 +48921,7 @@
    "collection": "aq",
    "name": "rock-d",
    "hash": "9ca5f66650",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.2,
@@ -50674,7 +50674,7 @@
    "collection": "avra",
    "name": "boulder",
    "hash": "7e47a97010",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.95,
@@ -50756,7 +50756,7 @@
    "collection": "avra",
    "name": "cave",
    "hash": "1c0c5244d9",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.2,
@@ -50800,7 +50800,7 @@
    "collection": "avra",
    "name": "cliff-a",
    "hash": "ea19f66be6",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     1.56,
@@ -50845,7 +50845,7 @@
    "collection": "avra",
    "name": "cliff-b",
    "hash": "26ad184365",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.2,
@@ -50890,7 +50890,7 @@
    "collection": "avra",
    "name": "cliff-corner",
    "hash": "6824703f0e",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.2,
@@ -50934,7 +50934,7 @@
    "collection": "avra",
    "name": "cliff-low",
    "hash": "703d2c3078",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.2,
@@ -51238,7 +51238,7 @@
    "collection": "avra",
    "name": "mushrooms",
    "hash": "283a883dbc",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.123,
@@ -51323,7 +51323,7 @@
    "collection": "avra",
    "name": "pebbles",
    "hash": "198d4c72a0",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "m",
    "wdh": [
     0.41,
@@ -51493,7 +51493,7 @@
    "collection": "avra",
    "name": "rocks",
    "hash": "f44e0b5e70",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.44,
@@ -51575,7 +51575,7 @@
    "collection": "avra",
    "name": "stepping-stones",
    "hash": "3b946c5002",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "l",
    "wdh": [
     1.2,
@@ -51661,7 +51661,7 @@
    "collection": "avra",
    "name": "stream-rock",
    "hash": "3a4d8a6415",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.925,
@@ -53347,7 +53347,7 @@
    "kit": "cabin",
    "name": "cobble-low",
    "hash": "39ae760e65",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.25,
@@ -53386,7 +53386,7 @@
    "kit": "cabin",
    "name": "cobble-round",
    "hash": "fbff71c8c0",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.242,
@@ -53425,7 +53425,7 @@
    "kit": "cabin",
    "name": "cobble",
    "hash": "bcde6e13e5",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.343,
@@ -53640,7 +53640,7 @@
    "kit": "cabin",
    "name": "rock-block",
    "hash": "d53a5d829f",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.244,
@@ -53680,7 +53680,7 @@
    "kit": "cabin",
    "name": "rock-large",
    "hash": "a9434f3bce",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.578,
@@ -53719,7 +53719,7 @@
    "kit": "cabin",
    "name": "rock-ledge",
    "hash": "af1a584369",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.696,
@@ -53758,7 +53758,7 @@
    "kit": "cabin",
    "name": "rock-slab",
    "hash": "79dd03a165",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.494,
@@ -53796,7 +53796,7 @@
    "kit": "cabin",
    "name": "rock-spire",
    "hash": "049ffa360b",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.901,
@@ -62055,7 +62055,7 @@
    "collection": "emace",
    "name": "boulders",
    "hash": "ea5bc9d226",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.043,
@@ -64562,7 +64562,7 @@
    "collection": "emace",
    "name": "pebble-strip-a",
    "hash": "42e2b84f88",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xl",
    "wdh": [
     2.009,
@@ -64604,7 +64604,7 @@
    "collection": "emace",
    "name": "pebble-strip-b",
    "hash": "75a3ee8451",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xl",
    "wdh": [
     1.97,
@@ -64646,7 +64646,7 @@
    "collection": "emace",
    "name": "pebbles",
    "hash": "0b8eb013a5",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "l",
    "wdh": [
     1.175,
@@ -65580,7 +65580,7 @@
    "collection": "emace",
    "name": "rock-outcrop",
    "hash": "e684708d95",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     3.527,
@@ -65619,7 +65619,7 @@
    "collection": "emace",
    "name": "rock-spire",
    "hash": "52ebc4f58b",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.208,
@@ -65658,7 +65658,7 @@
    "collection": "emace",
    "name": "rocks-scatter",
    "hash": "af119bee85",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "l",
    "wdh": [
     0.952,
@@ -65699,7 +65699,7 @@
    "collection": "emace",
    "name": "rocks-small",
    "hash": "1f9bbaae84",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.439,
@@ -68970,7 +68970,7 @@
    "kit": "food-pack",
    "name": "mushroom-a",
    "hash": "669bb476ce",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.114,
@@ -69012,7 +69012,7 @@
    "kit": "food-pack",
    "name": "mushroom-b",
    "hash": "b478bacce9",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.118,
@@ -89831,7 +89831,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-mushroom-a",
    "hash": "9b4aa9615d",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.128,
@@ -89875,7 +89875,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-mushroom-b",
    "hash": "9dbfa9a152",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "s",
    "wdh": [
     0.244,
@@ -89920,7 +89920,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-rock-a",
    "hash": "40017db40e",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.397,
@@ -89961,7 +89961,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-rock-b",
    "hash": "e193434505",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.53,
@@ -90002,7 +90002,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-rock-c",
    "hash": "194be42081",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.06,
@@ -90043,7 +90043,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-rock-d",
    "hash": "b7e44d4d79",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.795,
@@ -90295,7 +90295,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-stepping-stones-a",
    "hash": "6a3866b6f8",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.212,
@@ -90336,7 +90336,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-stepping-stones-b",
    "hash": "c46f2a6b48",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.225,
@@ -90377,7 +90377,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-stepping-stones-c",
    "hash": "c814e00f11",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.212,
@@ -90418,7 +90418,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-stepping-stones-d",
    "hash": "8902dc774e",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.242,
@@ -90459,7 +90459,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-stepping-stones-e",
    "hash": "22a711bf33",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.207,
@@ -90500,7 +90500,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-stepping-stones-f",
    "hash": "0e6947ae90",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.254,
@@ -90541,7 +90541,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-stepping-stones-g",
    "hash": "d22f902c0b",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.223,
@@ -90582,7 +90582,7 @@
    "collection": "fs-modular",
    "name": "hilly-prop-stepping-stones-h",
    "hash": "720f2b4882",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.287,
@@ -91228,7 +91228,7 @@
    "collection": "fs-modular",
    "name": "shared-prop-boulder-a",
    "hash": "853c863f21",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.465,
@@ -91267,7 +91267,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.465 under min 0.5 (nature-terrain-rock-boulder)"
+     "text": "longest 0.465 under min 0.5 (nature-rock-boulder)"
     }
    ]
   },
@@ -91276,7 +91276,7 @@
    "collection": "fs-modular",
    "name": "shared-prop-boulder-b",
    "hash": "af5ab639f4",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.517,
@@ -91318,7 +91318,7 @@
    "collection": "fs-modular",
    "name": "shared-prop-boulder-c",
    "hash": "b5bab3324f",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.511,
@@ -91360,7 +91360,7 @@
    "collection": "fs-modular",
    "name": "shared-prop-boulder-d",
    "hash": "fa56a4a25d",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.498,
@@ -91402,7 +91402,7 @@
    "collection": "fs-modular",
    "name": "shared-prop-boulder-e",
    "hash": "5e0d7d82db",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     0.53,
@@ -91443,7 +91443,7 @@
    "collection": "fs-modular",
    "name": "shared-prop-boulder-f",
    "hash": "02b163b335",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.648,
@@ -111826,7 +111826,7 @@
    "collection": "isa-tt",
    "name": "cobblestones",
    "hash": "d553c5b7d2",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.519,
@@ -115591,7 +115591,7 @@
    "collection": "isa-tt",
    "name": "cobble-stones-large",
    "hash": "8ac1928d04",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.586,
@@ -115632,7 +115632,7 @@
    "collection": "isa-tt",
    "name": "cobble-stones",
    "hash": "2a280b2d5a",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.283,
@@ -127708,7 +127708,7 @@
    "collection": "kay-strategy",
    "name": "rocks-small",
    "hash": "8bddaca191",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.248,
@@ -127749,7 +127749,7 @@
    "collection": "kay-strategy",
    "name": "rocks",
    "hash": "1c38f6c8d0",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "xl",
    "wdh": [
     3.614,
@@ -151128,7 +151128,7 @@
    "kit": "kay-forest",
    "name": "rock-1-a",
    "hash": "dfe2d3a597",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.166,
@@ -151168,7 +151168,7 @@
    "kit": "kay-forest",
    "name": "rock-1-b",
    "hash": "66569a2f15",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.159,
@@ -151208,7 +151208,7 @@
    "kit": "kay-forest",
    "name": "rock-1-c",
    "hash": "82d12b73e7",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.149,
@@ -151248,7 +151248,7 @@
    "kit": "kay-forest",
    "name": "rock-1-d",
    "hash": "042df96ddd",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.267,
@@ -151288,7 +151288,7 @@
    "kit": "kay-forest",
    "name": "rock-1-e",
    "hash": "3104f79a5c",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.288,
@@ -151328,7 +151328,7 @@
    "kit": "kay-forest",
    "name": "rock-1-f",
    "hash": "92713ec03e",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.288,
@@ -151368,7 +151368,7 @@
    "kit": "kay-forest",
    "name": "rock-1-g",
    "hash": "a8933a5edb",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.503,
@@ -151408,7 +151408,7 @@
    "kit": "kay-forest",
    "name": "rock-1-h",
    "hash": "654898190b",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.441,
@@ -151448,7 +151448,7 @@
    "kit": "kay-forest",
    "name": "rock-1-i",
    "hash": "a3acf8f2e7",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.462,
@@ -151488,7 +151488,7 @@
    "kit": "kay-forest",
    "name": "rock-1-j",
    "hash": "d266f68881",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.977,
@@ -151528,7 +151528,7 @@
    "kit": "kay-forest",
    "name": "rock-1-k",
    "hash": "22a53d5b29",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.063,
@@ -151568,7 +151568,7 @@
    "kit": "kay-forest",
    "name": "rock-1-l",
    "hash": "404e477d0c",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.949,
@@ -151608,7 +151608,7 @@
    "kit": "kay-forest",
    "name": "rock-1-m",
    "hash": "471effa791",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.125,
@@ -151648,7 +151648,7 @@
    "kit": "kay-forest",
    "name": "rock-1-n",
    "hash": "07dd3ce462",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     0.664,
@@ -151688,7 +151688,7 @@
    "kit": "kay-forest",
    "name": "rock-1-o",
    "hash": "dfa2c4f6c9",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     0.608,
@@ -151728,7 +151728,7 @@
    "kit": "kay-forest",
    "name": "rock-1-p",
    "hash": "0af728052c",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     0.636,
@@ -151768,7 +151768,7 @@
    "kit": "kay-forest",
    "name": "rock-1-q",
    "hash": "11327e42cd",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     0.638,
@@ -151808,7 +151808,7 @@
    "kit": "kay-forest",
    "name": "rock-2-b",
    "hash": "bbe52777ef",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.181,
@@ -151848,7 +151848,7 @@
    "kit": "kay-forest",
    "name": "rock-2-c",
    "hash": "37e73a15d4",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.373,
@@ -151888,7 +151888,7 @@
    "kit": "kay-forest",
    "name": "rock-2-d",
    "hash": "02f52004c3",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.492,
@@ -151929,7 +151929,7 @@
    "kit": "kay-forest",
    "name": "rock-2-e",
    "hash": "4add42ebe5",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.912,
@@ -151969,7 +151969,7 @@
    "kit": "kay-forest",
    "name": "rock-2-f",
    "hash": "5cf391aab1",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.193,
@@ -152009,7 +152009,7 @@
    "kit": "kay-forest",
    "name": "rock-2-g",
    "hash": "d20b482028",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.891,
@@ -152049,7 +152049,7 @@
    "kit": "kay-forest",
    "name": "rock-2-h",
    "hash": "510892db72",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.065,
@@ -152089,7 +152089,7 @@
    "kit": "kay-forest",
    "name": "rock-3-a",
    "hash": "ec81545f63",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.275,
@@ -152129,7 +152129,7 @@
    "kit": "kay-forest",
    "name": "rock-3-b",
    "hash": "62982cc9dd",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.236,
@@ -152170,7 +152170,7 @@
    "kit": "kay-forest",
    "name": "rock-3-c",
    "hash": "c3498dd31d",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.232,
@@ -152211,7 +152211,7 @@
    "kit": "kay-forest",
    "name": "rock-3-d",
    "hash": "d4f77478e4",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.269,
@@ -152251,7 +152251,7 @@
    "kit": "kay-forest",
    "name": "rock-3-e",
    "hash": "37bf402869",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.33,
@@ -152291,7 +152291,7 @@
    "kit": "kay-forest",
    "name": "rock-3-f",
    "hash": "92aea38925",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.313,
@@ -152331,7 +152331,7 @@
    "kit": "kay-forest",
    "name": "rock-3-g",
    "hash": "82ebafc0e7",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.536,
@@ -152371,7 +152371,7 @@
    "kit": "kay-forest",
    "name": "rock-3-h",
    "hash": "042613024c",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.563,
@@ -152411,7 +152411,7 @@
    "kit": "kay-forest",
    "name": "rock-3-i",
    "hash": "0a44c8ace6",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.553,
@@ -152451,7 +152451,7 @@
    "kit": "kay-forest",
    "name": "rock-3-j",
    "hash": "53d4a021af",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.568,
@@ -152491,7 +152491,7 @@
    "kit": "kay-forest",
    "name": "rock-3-k",
    "hash": "e1a9b8ea99",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.751,
@@ -152532,7 +152532,7 @@
    "kit": "kay-forest",
    "name": "rock-3-l",
    "hash": "41ec4a8007",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.754,
@@ -152573,7 +152573,7 @@
    "kit": "kay-forest",
    "name": "rock-3-m",
    "hash": "8bfa12e298",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.989,
@@ -152613,7 +152613,7 @@
    "kit": "kay-forest",
    "name": "rock-3-n",
    "hash": "b452215f5f",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.986,
@@ -152653,7 +152653,7 @@
    "kit": "kay-forest",
    "name": "rock-3-o",
    "hash": "b8ec13d25a",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.001,
@@ -152693,7 +152693,7 @@
    "kit": "kay-forest",
    "name": "rock-3-p",
    "hash": "311481f097",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.948,
@@ -152733,7 +152733,7 @@
    "kit": "kay-forest",
    "name": "rock-3-q",
    "hash": "400e5521d5",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.339,
@@ -152773,7 +152773,7 @@
    "kit": "kay-forest",
    "name": "rock-3-r",
    "hash": "36ef2290b3",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.487,
@@ -160785,7 +160785,7 @@
    "collection": "kay-strategy",
    "name": "rock-a",
    "hash": "00c78be16b",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.537,
@@ -160824,7 +160824,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.537 over max 0.5 (nature-terrain-rock-cobble)"
+     "text": "longest 0.537 over max 0.5 (nature-rock-cobble)"
     }
    ]
   },
@@ -160833,7 +160833,7 @@
    "collection": "kay-strategy",
    "name": "rock-b",
    "hash": "3259c0a86a",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.516,
@@ -160872,7 +160872,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.516 over max 0.5 (nature-terrain-rock-cobble)"
+     "text": "longest 0.516 over max 0.5 (nature-rock-cobble)"
     }
    ]
   },
@@ -160881,7 +160881,7 @@
    "collection": "kay-strategy",
    "name": "rock-c",
    "hash": "a32ce463a7",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.598,
@@ -160920,7 +160920,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.599 over max 0.5 (nature-terrain-rock-cobble)"
+     "text": "longest 0.599 over max 0.5 (nature-rock-cobble)"
     }
    ]
   },
@@ -160929,7 +160929,7 @@
    "collection": "kay-strategy",
    "name": "rock-d",
    "hash": "037444cbe3",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.516,
@@ -160968,7 +160968,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.516 over max 0.5 (nature-terrain-rock-cobble)"
+     "text": "longest 0.516 over max 0.5 (nature-rock-cobble)"
     }
    ]
   },
@@ -160977,7 +160977,7 @@
    "collection": "kay-strategy",
    "name": "rocks",
    "hash": "3b12e81833",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "l",
    "wdh": [
     0.88,
@@ -165694,7 +165694,7 @@
    "collection": "kay-play",
    "name": "forest-detail",
    "hash": "0173f2aa41",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.51,
@@ -166046,7 +166046,7 @@
    "collection": "kay-play",
    "name": "rocks-a",
    "hash": "d7e0d4aab7",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.49,
@@ -166087,7 +166087,7 @@
    "collection": "kay-play",
    "name": "rocks-b",
    "hash": "cce8c148a9",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.467,
@@ -171250,7 +171250,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/platform-arrow-2x2",
-   "thickRel": 2.64
+   "thickRel": 2.99
   },
   {
    "kit": "kay-platformer",
@@ -171297,7 +171297,7 @@
     "plastic"
    ],
    "variant": "kay-platformer/platform-arrow-2x2",
-   "thickRel": 1.69
+   "thickRel": 1.92
   },
   {
    "kit": "kay-platformer",
@@ -180574,7 +180574,7 @@
    "kit": "kay-space",
    "name": "rocks-a",
    "hash": "18c5b63f9b",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "xl",
    "wdh": [
     1.778,
@@ -180615,7 +180615,7 @@
    "kit": "kay-space",
    "name": "rocks-b",
    "hash": "122a859faa",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "xl",
    "wdh": [
     2.545,
@@ -192816,7 +192816,7 @@
    "kit": "ken-castle",
    "name": "rocks-large",
    "hash": "dfa7ad7a89",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.201,
@@ -192863,7 +192863,7 @@
    "kit": "ken-castle",
    "name": "rocks-small",
    "hash": "bd546a674c",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.03,
@@ -205115,7 +205115,7 @@
    "kit": "ken-food",
    "name": "mushroom-half",
    "hash": "930ff82fe6",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.06,
@@ -205158,7 +205158,7 @@
    "kit": "ken-food",
    "name": "mushroom",
    "hash": "3cf741de2e",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.12,
@@ -207626,7 +207626,7 @@
    "collection": "ken-mini",
    "name": "rocks-ramp",
    "hash": "920aca14f5",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     1.197,
@@ -207667,7 +207667,7 @@
    "collection": "ken-mini",
    "name": "stones",
    "hash": "90ab953e5f",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.082,
@@ -216422,7 +216422,7 @@
    "collection": "ken-village",
    "name": "rocks-tall",
    "hash": "0342e344af",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.93,
@@ -216463,7 +216463,7 @@
    "collection": "ken-village",
    "name": "rocks",
    "hash": "cb088ba169",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.968,
@@ -222788,7 +222788,7 @@
    "collection": "ken-mini",
    "name": "stones",
    "hash": "3d71241249",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.068,
@@ -226213,7 +226213,7 @@
    "kit": "ken-nature",
    "name": "stone-large-a",
    "hash": "5796b66e5f",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.942,
@@ -226253,7 +226253,7 @@
    "kit": "ken-nature",
    "name": "stone-large-b",
    "hash": "c5c7a3ebdc",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.92,
@@ -226293,7 +226293,7 @@
    "kit": "ken-nature",
    "name": "stone-large-c",
    "hash": "3f3d1da289",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.277,
@@ -226333,7 +226333,7 @@
    "kit": "ken-nature",
    "name": "stone-large-d",
    "hash": "3fb4ad0186",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.283,
@@ -226373,7 +226373,7 @@
    "kit": "ken-nature",
    "name": "stone-large-e",
    "hash": "94c902eeb2",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.315,
@@ -226413,7 +226413,7 @@
    "kit": "ken-nature",
    "name": "stone-large-f",
    "hash": "909cc5c5a6",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.315,
@@ -226453,7 +226453,7 @@
    "kit": "ken-nature",
    "name": "stone-small-a",
    "hash": "f705a00fb9",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.433,
@@ -226493,7 +226493,7 @@
    "kit": "ken-nature",
    "name": "stone-small-b",
    "hash": "41d83cc3bd",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.433,
@@ -226533,7 +226533,7 @@
    "kit": "ken-nature",
    "name": "stone-small-c",
    "hash": "1f50831a68",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.433,
@@ -226573,7 +226573,7 @@
    "kit": "ken-nature",
    "name": "stone-small-d",
    "hash": "aa5356a260",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.511,
@@ -226612,7 +226612,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.511 over max 0.5 (nature-terrain-rock-cobble)"
+     "text": "longest 0.511 over max 0.5 (nature-rock-cobble)"
     }
    ]
   },
@@ -226620,7 +226620,7 @@
    "kit": "ken-nature",
    "name": "stone-small-e",
    "hash": "081b71b259",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.433,
@@ -226660,7 +226660,7 @@
    "kit": "ken-nature",
    "name": "stone-small-f",
    "hash": "84dc21ebe3",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.424,
@@ -226700,7 +226700,7 @@
    "kit": "ken-nature",
    "name": "stone-small-flat-a",
    "hash": "778e5ba438",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.595,
@@ -226739,7 +226739,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.595 over max 0.5 (nature-terrain-rock-cobble)"
+     "text": "longest 0.595 over max 0.5 (nature-rock-cobble)"
     },
     {
      "level": "warning",
@@ -226752,7 +226752,7 @@
    "kit": "ken-nature",
    "name": "stone-small-flat-b",
    "hash": "8d0c3da02b",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.515,
@@ -226792,7 +226792,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.515 over max 0.5 (nature-terrain-rock-cobble)"
+     "text": "longest 0.515 over max 0.5 (nature-rock-cobble)"
     },
     {
      "level": "warning",
@@ -226805,7 +226805,7 @@
    "kit": "ken-nature",
    "name": "stone-small-flat-c",
    "hash": "ce9a22dd6d",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.564,
@@ -226844,7 +226844,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.564 over max 0.5 (nature-terrain-rock-cobble)"
+     "text": "longest 0.564 over max 0.5 (nature-rock-cobble)"
     },
     {
      "level": "warning",
@@ -226857,7 +226857,7 @@
    "kit": "ken-nature",
    "name": "stone-small-g",
    "hash": "0b493102fc",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.712,
@@ -226897,7 +226897,7 @@
    "kit": "ken-nature",
    "name": "stone-small-h",
    "hash": "8b79244ef6",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.554,
@@ -226936,7 +226936,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.554 over max 0.5 (nature-terrain-rock-cobble)"
+     "text": "longest 0.554 over max 0.5 (nature-rock-cobble)"
     }
    ]
   },
@@ -226944,7 +226944,7 @@
    "kit": "ken-nature",
    "name": "stone-small-i",
    "hash": "0e932537c0",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.43,
@@ -226984,7 +226984,7 @@
    "kit": "ken-nature",
    "name": "stone-small-top-a",
    "hash": "8751383a7f",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.585,
@@ -227022,7 +227022,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.587 over max 0.5 (nature-terrain-rock-cobble)"
+     "text": "longest 0.587 over max 0.5 (nature-rock-cobble)"
     }
    ]
   },
@@ -227030,7 +227030,7 @@
    "kit": "ken-nature",
    "name": "stone-small-top-b",
    "hash": "d077f41f61",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.747,
@@ -227069,7 +227069,7 @@
    "kit": "ken-nature",
    "name": "stone-tall-a",
    "hash": "42d1d38062",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     1.18,
@@ -227109,7 +227109,7 @@
    "kit": "ken-nature",
    "name": "stone-tall-b",
    "hash": "811e8eef5b",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     0.918,
@@ -227149,7 +227149,7 @@
    "kit": "ken-nature",
    "name": "stone-tall-c",
    "hash": "acd7df31f2",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     0.547,
@@ -227189,7 +227189,7 @@
    "kit": "ken-nature",
    "name": "stone-tall-d",
    "hash": "b7c8128b37",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     0.531,
@@ -227229,7 +227229,7 @@
    "kit": "ken-nature",
    "name": "stone-tall-e",
    "hash": "69688e589f",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "m",
    "wdh": [
     0.547,
@@ -227269,7 +227269,7 @@
    "kit": "ken-nature",
    "name": "stone-tall-f",
    "hash": "7cdc57b4fc",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "m",
    "wdh": [
     0.532,
@@ -227309,7 +227309,7 @@
    "kit": "ken-nature",
    "name": "stone-tall-g",
    "hash": "fcd6b2e3cd",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     0.51,
@@ -227349,7 +227349,7 @@
    "kit": "ken-nature",
    "name": "stone-tall-h",
    "hash": "48f281f6fc",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     0.69,
@@ -227389,7 +227389,7 @@
    "kit": "ken-nature",
    "name": "stone-tall-i",
    "hash": "d0e3bf795f",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     0.547,
@@ -227429,7 +227429,7 @@
    "kit": "ken-nature",
    "name": "stone-tall-j",
    "hash": "99fd8eb012",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "m",
    "wdh": [
     0.586,
@@ -229596,7 +229596,7 @@
    "kit": "ken-pirate",
    "name": "rocks-a",
    "hash": "339386ed2e",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.534,
@@ -229636,7 +229636,7 @@
    "kit": "ken-pirate",
    "name": "rocks-b",
    "hash": "f212347705",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.331,
@@ -229676,7 +229676,7 @@
    "kit": "ken-pirate",
    "name": "rocks-c",
    "hash": "486966f642",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.093,
@@ -229716,7 +229716,7 @@
    "kit": "ken-pirate",
    "name": "rocks-sand-a",
    "hash": "1b41353560",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.534,
@@ -229756,7 +229756,7 @@
    "kit": "ken-pirate",
    "name": "rocks-sand-b",
    "hash": "13041e869c",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.314,
@@ -229796,7 +229796,7 @@
    "kit": "ken-pirate",
    "name": "rocks-sand-c",
    "hash": "a604b1cb9c",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.113,
@@ -232416,7 +232416,7 @@
    "collection": "ken-mini",
    "name": "rocks",
    "hash": "5dc8c811f7",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.781,
@@ -240327,7 +240327,7 @@
    "collection": "ken-mini",
    "name": "bowl-corner-inner-low",
    "hash": "d49675d644",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -240371,7 +240371,7 @@
    "collection": "ken-mini",
    "name": "bowl-corner-inner",
    "hash": "cf6cfa6ac0",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -240415,7 +240415,7 @@
    "collection": "ken-mini",
    "name": "bowl-corner-outer-low",
    "hash": "31143988dd",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -240459,7 +240459,7 @@
    "collection": "ken-mini",
    "name": "bowl-corner-outer",
    "hash": "2d67712609",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -240503,7 +240503,7 @@
    "collection": "ken-mini",
    "name": "bowl-platform",
    "hash": "65d7eb5a58",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -240543,7 +240543,7 @@
    "collection": "ken-mini",
    "name": "bowl-side-low",
    "hash": "99baf1d136",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -240587,7 +240587,7 @@
    "collection": "ken-mini",
    "name": "bowl-side",
    "hash": "2fd1e9dd28",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -240756,7 +240756,7 @@
    "collection": "ken-mini",
    "name": "half-pipe-low",
    "hash": "e81f336711",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -240800,7 +240800,7 @@
    "collection": "ken-mini",
    "name": "half-pipe",
    "hash": "3acaf6f55e",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -240843,7 +240843,7 @@
    "collection": "ken-mini",
    "name": "obstacle-box-grind",
    "hash": "db74cf6c08",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     0.613,
@@ -240890,7 +240890,7 @@
    "collection": "ken-mini",
    "name": "obstacle-box",
    "hash": "8ce6dc1390",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -240933,7 +240933,7 @@
    "collection": "ken-mini",
    "name": "obstacle-corner",
    "hash": "42ff969df8",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -240976,7 +240976,7 @@
    "collection": "ken-mini",
    "name": "obstacle-end",
    "hash": "9fa04c87bd",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -241019,7 +241019,7 @@
    "collection": "ken-mini",
    "name": "obstacle-middle-rail",
    "hash": "5fe65a43d8",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -241071,7 +241071,7 @@
    "collection": "ken-mini",
    "name": "obstacle-middle",
    "hash": "e04a2d06c2",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -241204,7 +241204,7 @@
    "collection": "ken-mini",
    "name": "rail-curve",
    "hash": "049c6ce666",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "m",
    "wdh": [
     0.658,
@@ -241257,7 +241257,7 @@
    "collection": "ken-mini",
    "name": "rail-high-curve",
    "hash": "e574e92b63",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "m",
    "wdh": [
     0.658,
@@ -241310,7 +241310,7 @@
    "collection": "ken-mini",
    "name": "rail-high",
    "hash": "718120b40f",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     0.18,
@@ -241356,7 +241356,7 @@
    "collection": "ken-mini",
    "name": "rail-low-end",
    "hash": "19aed48315",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     0.132,
@@ -241401,7 +241401,7 @@
    "collection": "ken-mini",
    "name": "rail-low",
    "hash": "b30a593e7f",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     0.18,
@@ -241447,7 +241447,7 @@
    "collection": "ken-mini",
    "name": "rail-slope-smooth",
    "hash": "2558d66fe5",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     0.132,
@@ -241493,7 +241493,7 @@
    "collection": "ken-mini",
    "name": "rail-slope",
    "hash": "6cdd1311a1",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     0.18,
@@ -241539,7 +241539,7 @@
    "collection": "ken-mini",
    "name": "ramp-rail",
    "hash": "7be478cef0",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -241590,7 +241590,7 @@
    "collection": "ken-mini",
    "name": "ramp",
    "hash": "f5bf3b0f5a",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -241736,7 +241736,7 @@
    "collection": "ken-mini",
    "name": "slope-smooth",
    "hash": "3cfd8aeccb",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     1.197,
@@ -241779,7 +241779,7 @@
    "collection": "ken-mini",
    "name": "steps-rail",
    "hash": "03769d9e3f",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.197,
@@ -244962,7 +244962,7 @@
     "space"
    ],
    "variant": "ken-space/platform-high",
-   "thickRel": 0.83
+   "thickRel": 0.94
   },
   {
    "kit": "ken-space",
@@ -245010,7 +245010,7 @@
     "space"
    ],
    "variant": "ken-space/platform-high",
-   "thickRel": 0.9
+   "thickRel": 1.02
   },
   {
    "kit": "ken-space",
@@ -252591,7 +252591,7 @@
    "kit": "ken-survival",
    "name": "resource-stone-large",
    "hash": "3ffdae5fbe",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.604,
@@ -252631,7 +252631,7 @@
    "kit": "ken-survival",
    "name": "resource-stone",
    "hash": "fb3511f5ef",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.265,
@@ -252671,7 +252671,7 @@
    "kit": "ken-survival",
    "name": "rock-a",
    "hash": "2f4eb9dacb",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.891,
@@ -252711,7 +252711,7 @@
    "kit": "ken-survival",
    "name": "rock-b",
    "hash": "c5392f20a8",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.34,
@@ -252751,7 +252751,7 @@
    "kit": "ken-survival",
    "name": "rock-c",
    "hash": "7b9784f2f4",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.258,
@@ -252878,7 +252878,7 @@
    "kit": "ken-survival",
    "name": "rock-sand-a",
    "hash": "08ee51ec92",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.891,
@@ -252918,7 +252918,7 @@
    "kit": "ken-survival",
    "name": "rock-sand-b",
    "hash": "7b9018eece",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.283,
@@ -252958,7 +252958,7 @@
    "kit": "ken-survival",
    "name": "rock-sand-c",
    "hash": "14625c49e2",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.258,
@@ -255947,7 +255947,7 @@
    "collection": "ken-village",
    "name": "rock-large",
    "hash": "9bbc2dd1b9",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.503,
@@ -255987,7 +255987,7 @@
    "collection": "ken-village",
    "name": "rock-small",
    "hash": "6a227472aa",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.898,
@@ -256028,7 +256028,7 @@
    "collection": "ken-village",
    "name": "rock-wide",
    "hash": "fba86d2864",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.984,
@@ -297636,7 +297636,7 @@
    "kit": "m3-base",
    "name": "euro-gap",
    "hash": "bf52802d83",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     0.784,
@@ -301225,7 +301225,7 @@
    "kit": "m3-base",
    "name": "grind-box-01",
    "hash": "e56408f0a8",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.566,
@@ -301268,7 +301268,7 @@
    "kit": "m3-base",
    "name": "grind-box-02",
    "hash": "30aaa7f37f",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     3.424,
@@ -301313,7 +301313,7 @@
    "kit": "m3-base",
    "name": "grind-rail-02",
    "hash": "5acf5172f3",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     2.063,
@@ -301354,7 +301354,7 @@
    "kit": "m3-base",
    "name": "grind-rail-03",
    "hash": "b23e775a96",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.304,
@@ -301395,7 +301395,7 @@
    "kit": "m3-base",
    "name": "grind-rail-04",
    "hash": "ed652ee87d",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     1.92,
@@ -301738,7 +301738,7 @@
    "kit": "m3-base",
    "name": "half-pipe",
    "hash": "aebc131ea4",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     2.534,
@@ -303768,7 +303768,7 @@
    "kit": "m3-base",
    "name": "kicker-01",
    "hash": "3db94a49eb",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     1.088,
@@ -303811,7 +303811,7 @@
    "kit": "m3-base",
    "name": "kicker-02",
    "hash": "89a306b9ba",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     1.088,
@@ -306444,7 +306444,7 @@
    "kit": "m3-base",
    "name": "launch-box-01",
    "hash": "4aa9a39e85",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     3,
@@ -306487,7 +306487,7 @@
    "kit": "m3-base",
    "name": "launch-box-02",
    "hash": "21a2d359bd",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     3,
@@ -306530,7 +306530,7 @@
    "kit": "m3-base",
    "name": "launch-box-04",
    "hash": "724b1d65b5",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     2.308,
@@ -306573,7 +306573,7 @@
    "kit": "m3-base",
    "name": "launch-box-05",
    "hash": "6a573a8871",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     3,
@@ -308134,7 +308134,7 @@
    "kit": "m3-base",
    "name": "mini-ramp",
    "hash": "c5894120e8",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     3.64,
@@ -308511,7 +308511,7 @@
    "kit": "m3-base",
    "name": "mushroom-01",
    "hash": "f48e58319b",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.102,
@@ -308553,7 +308553,7 @@
    "kit": "m3-base",
    "name": "mushroom-02",
    "hash": "b2066fc7d8",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.091,
@@ -308595,7 +308595,7 @@
    "kit": "m3-base",
    "name": "mushroom-03",
    "hash": "569ff72de5",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.086,
@@ -308638,7 +308638,7 @@
    "kit": "m3-base",
    "name": "mushroom-04",
    "hash": "303a9c9512",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.106,
@@ -313474,7 +313474,7 @@
    "kit": "m3-base",
    "name": "quarter-pipe-01",
    "hash": "1a74d34a9e",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.024,
@@ -314283,7 +314283,7 @@
    "kit": "m3-base",
    "name": "rock-01",
    "hash": "d8727a45e3",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.345,
@@ -314323,7 +314323,7 @@
    "kit": "m3-base",
    "name": "rock-02",
    "hash": "a8d94c90f5",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.256,
@@ -314363,7 +314363,7 @@
    "kit": "m3-base",
    "name": "rock-03",
    "hash": "0e6d964844",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.306,
@@ -314403,7 +314403,7 @@
    "kit": "m3-base",
    "name": "rock-04",
    "hash": "e0219ca83b",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.349,
@@ -317690,7 +317690,7 @@
    "kit": "m3-base",
    "name": "skatepark-pyramid-half",
    "hash": "c912fbae4f",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     3.2,
@@ -317733,7 +317733,7 @@
    "kit": "m3-base",
    "name": "skatepark-pyramid",
    "hash": "54299452b9",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     3.2,
@@ -318812,7 +318812,7 @@
    "kit": "m3-base",
    "name": "spine-ramp-01",
    "hash": "ec53d8bca2",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "xl",
    "wdh": [
     1.072,
@@ -321014,7 +321014,7 @@
    "kit": "m3-base",
    "name": "table-top-01",
    "hash": "3549f91183",
-   "kind": "infra-route-platform-skatepark",
+   "kind": "infra-skatepark",
    "size": "l",
    "wdh": [
     1.314,
@@ -332462,7 +332462,7 @@
    "kit": "mint",
    "name": "granite-cliff-rock",
    "hash": "50e00ab365",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.495,
@@ -334225,7 +334225,7 @@
    "kit": "mint",
    "name": "natural-stone-arch",
    "hash": "24d584e745",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.596,
@@ -335655,7 +335655,7 @@
    "kit": "mint",
    "name": "rocky-cave-entrance",
    "hash": "3fb0322fdb",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.475,
@@ -336155,7 +336155,7 @@
    "kit": "mint",
    "name": "standing-menhir-stone",
    "hash": "7b6fb4357d",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.23,
@@ -339371,7 +339371,7 @@
    "kit": "nature-assets",
    "name": "boulder-a",
    "hash": "c5088eef55",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.814,
@@ -339410,7 +339410,7 @@
    "kit": "nature-assets",
    "name": "boulder-b",
    "hash": "28fc238836",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.519,
@@ -339449,7 +339449,7 @@
    "kit": "nature-assets",
    "name": "cobble-a",
    "hash": "d0d412d7a1",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.38,
@@ -339488,7 +339488,7 @@
    "kit": "nature-assets",
    "name": "cobble-b",
    "hash": "1d9e523e6a",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.413,
@@ -339527,7 +339527,7 @@
    "kit": "nature-assets",
    "name": "cobble-c",
    "hash": "8ad054fb48",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.219,
@@ -339566,7 +339566,7 @@
    "kit": "nature-assets",
    "name": "cobble-d",
    "hash": "cbe11f1b55",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.235,
@@ -339915,7 +339915,7 @@
    "kit": "nature-assets",
    "name": "mushroom-a",
    "hash": "4dec819964",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.12,
@@ -339957,7 +339957,7 @@
    "kit": "nature-assets",
    "name": "mushroom-b",
    "hash": "0d156e01e6",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "s",
    "wdh": [
     0.181,
@@ -340000,7 +340000,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.27 over max 0.25 (nature-flora-fungi)"
+     "text": "longest 0.27 over max 0.25 (nature-fungi)"
     }
    ]
   },
@@ -340008,7 +340008,7 @@
    "kit": "nature-assets",
    "name": "mushroom-c",
    "hash": "ce24b204e0",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "s",
    "wdh": [
     0.229,
@@ -340051,7 +340051,7 @@
    "kit": "nature-assets",
    "name": "mushroom-group",
    "hash": "f22cccc5ff",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "s",
    "wdh": [
     0.252,
@@ -340262,7 +340262,7 @@
    "kit": "nature-assets",
    "name": "pebble-a",
    "hash": "84803f2ca4",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.13,
@@ -340301,7 +340301,7 @@
    "kit": "nature-assets",
    "name": "pebble-b",
    "hash": "572ce5feef",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.108,
@@ -340340,7 +340340,7 @@
    "kit": "nature-assets",
    "name": "pebble-c",
    "hash": "09b7947c5b",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.165,
@@ -342187,7 +342187,7 @@
    "kit": "natuur",
    "name": "mushroom-brown",
    "hash": "03f0484691",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.128,
@@ -342229,7 +342229,7 @@
    "kit": "natuur",
    "name": "mushroom-dark-red",
    "hash": "73ab269a04",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.103,
@@ -342274,7 +342274,7 @@
    "kit": "natuur",
    "name": "mushroom-grey",
    "hash": "181689c20f",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.077,
@@ -342317,7 +342317,7 @@
    "kit": "natuur",
    "name": "mushroom-red-spotted",
    "hash": "7ad02f4742",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.096,
@@ -342359,7 +342359,7 @@
    "kit": "natuur",
    "name": "rock-1",
    "hash": "2c8c005cd0",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.638,
@@ -342398,7 +342398,7 @@
    "kit": "natuur",
    "name": "rock-2",
    "hash": "534c595a03",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.72,
@@ -342437,7 +342437,7 @@
    "kit": "natuur",
    "name": "rock-3",
    "hash": "880493f16b",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.712,
@@ -342476,7 +342476,7 @@
    "kit": "natuur",
    "name": "rock-4",
    "hash": "7ece35793a",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.658,
@@ -342515,7 +342515,7 @@
    "kit": "natuur",
    "name": "rock-5",
    "hash": "cf5c980f64",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.514,
@@ -342554,7 +342554,7 @@
    "kit": "natuur",
    "name": "rock-6",
    "hash": "33a084359f",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.601,
@@ -342593,7 +342593,7 @@
    "kit": "natuur",
    "name": "rock-7",
    "hash": "48402fda32",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.747,
@@ -342633,7 +342633,7 @@
    "kit": "natuur",
    "name": "rock-8",
    "hash": "5a3064c6b9",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.708,
@@ -342672,7 +342672,7 @@
    "kit": "natuur",
    "name": "rock-9",
    "hash": "d3aee8dd5a",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.752,
@@ -343146,7 +343146,7 @@
    "kit": "natuur",
    "name": "stepping-stone-1",
    "hash": "ad8ab42e87",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.365,
@@ -343185,7 +343185,7 @@
    "kit": "natuur",
    "name": "stepping-stone-2",
    "hash": "4a9e3afbf8",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.34,
@@ -343231,7 +343231,7 @@
    "kit": "natuur",
    "name": "stepping-stone-3",
    "hash": "8ed31ded88",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.351,
@@ -343277,7 +343277,7 @@
    "kit": "natuur",
    "name": "stepping-stone-4",
    "hash": "5f81a903b3",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.356,
@@ -349031,7 +349031,7 @@
    "kit": "props",
    "name": "mushroom-a",
    "hash": "99c0dfd203",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.095,
@@ -364554,7 +364554,7 @@
    "kit": "quat-food",
    "name": "mushroom-sliced",
    "hash": "8bf0d75f5a",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.126,
@@ -364597,7 +364597,7 @@
    "kit": "quat-food",
    "name": "mushroom",
    "hash": "13ccaa60f4",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.12,
@@ -373255,7 +373255,7 @@
    "collection": "quat-medieval",
    "name": "rocks",
    "hash": "0991b23ed9",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.334,
@@ -379091,7 +379091,7 @@
    "kit": "quat-nature",
    "name": "rock-1",
    "hash": "c16d43a823",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.194,
@@ -379131,7 +379131,7 @@
    "kit": "quat-nature",
    "name": "rock-2",
    "hash": "6196ac2692",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.225,
@@ -379171,7 +379171,7 @@
    "kit": "quat-nature",
    "name": "rock-3",
    "hash": "d299c3e9ec",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.295,
@@ -379211,7 +379211,7 @@
    "kit": "quat-nature",
    "name": "rock-4",
    "hash": "ba2926ab91",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.297,
@@ -379251,7 +379251,7 @@
    "kit": "quat-nature",
    "name": "rock-5",
    "hash": "a09f075db4",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.265,
@@ -379291,7 +379291,7 @@
    "kit": "quat-nature",
    "name": "rock-6",
    "hash": "5ebdeac269",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.365,
@@ -379331,7 +379331,7 @@
    "kit": "quat-nature",
    "name": "rock-7",
    "hash": "3f8951a441",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.35,
@@ -381015,7 +381015,7 @@
    "collection": "quat-sea",
    "name": "rock-1",
    "hash": "f79158ec94",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.154,
@@ -381056,7 +381056,7 @@
    "collection": "quat-sea",
    "name": "rock-10",
    "hash": "ecccf06812",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.094,
@@ -381097,7 +381097,7 @@
    "collection": "quat-sea",
    "name": "rock-11",
    "hash": "6e5736ee65",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.1,
@@ -381138,7 +381138,7 @@
    "collection": "quat-sea",
    "name": "rock-2",
    "hash": "ff8f8d34a5",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.208,
@@ -381179,7 +381179,7 @@
    "collection": "quat-sea",
    "name": "rock-3",
    "hash": "8e747bbe0e",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.175,
@@ -381221,7 +381221,7 @@
    "collection": "quat-sea",
    "name": "rock-4",
    "hash": "d92924ca64",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.226,
@@ -381262,7 +381262,7 @@
    "collection": "quat-sea",
    "name": "rock-5",
    "hash": "9d00eed934",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.086,
@@ -381303,7 +381303,7 @@
    "collection": "quat-sea",
    "name": "rock-6",
    "hash": "92c9cc33c4",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.122,
@@ -381344,7 +381344,7 @@
    "collection": "quat-sea",
    "name": "rock-7",
    "hash": "920b3a504f",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.154,
@@ -381385,7 +381385,7 @@
    "collection": "quat-sea",
    "name": "rock-8",
    "hash": "7e5862b8ea",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.138,
@@ -381426,7 +381426,7 @@
    "collection": "quat-sea",
    "name": "rock-9",
    "hash": "c537822c1a",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "xs",
    "wdh": [
     0.126,
@@ -382811,7 +382811,7 @@
    "kit": "quat-pirate",
    "name": "cliff-1",
    "hash": "4198920d09",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.156,
@@ -382850,7 +382850,7 @@
    "kit": "quat-pirate",
    "name": "cliff-2",
    "hash": "f6f7eb24e0",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     3.049,
@@ -382891,7 +382891,7 @@
    "kit": "quat-pirate",
    "name": "cliff-3",
    "hash": "9ab650ca2a",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.631,
@@ -382932,7 +382932,7 @@
    "kit": "quat-pirate",
    "name": "cliff-4",
    "hash": "8d8ab653fd",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.831,
@@ -384169,7 +384169,7 @@
    "kit": "quat-pirate",
    "name": "rock-1",
    "hash": "2e01e7cc8e",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.264,
@@ -384210,7 +384210,7 @@
    "kit": "quat-pirate",
    "name": "rock-2",
    "hash": "38d7bea9bb",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.299,
@@ -384250,7 +384250,7 @@
    "kit": "quat-pirate",
    "name": "rock-3",
    "hash": "e185667697",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.296,
@@ -384290,7 +384290,7 @@
    "kit": "quat-pirate",
    "name": "rock-4",
    "hash": "03e1d3cf7e",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.293,
@@ -384330,7 +384330,7 @@
    "kit": "quat-pirate",
    "name": "rock-5",
    "hash": "2d3628db09",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.232,
@@ -396702,7 +396702,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.15
   },
   {
    "kit": "quat-scifi-mod",
@@ -403483,7 +403483,7 @@
    "kit": "quat-space",
    "name": "rock-a",
    "hash": "a368fee036",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.603,
@@ -403524,7 +403524,7 @@
    "kit": "quat-space",
    "name": "rock-b",
    "hash": "c29925cfa8",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.727,
@@ -403565,7 +403565,7 @@
    "kit": "quat-space",
    "name": "rock-c",
    "hash": "90ac741567",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.474,
@@ -403606,7 +403606,7 @@
    "kit": "quat-space",
    "name": "rock-d",
    "hash": "c15e8c4e6b",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.681,
@@ -403647,7 +403647,7 @@
    "kit": "quat-space",
    "name": "rock-large-a",
    "hash": "f9cee989eb",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.688,
@@ -403688,7 +403688,7 @@
    "kit": "quat-space",
    "name": "rock-large-b",
    "hash": "9ce86619ca",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.879,
@@ -403729,7 +403729,7 @@
    "kit": "quat-space",
    "name": "rock-large-c",
    "hash": "905db24fb7",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.169,
@@ -414524,7 +414524,7 @@
    "collection": "quat-medieval",
    "name": "rock-a",
    "hash": "a9402c371a",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.238,
@@ -414565,7 +414565,7 @@
    "collection": "quat-medieval",
    "name": "rock-b",
    "hash": "6656e567db",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.194,
@@ -414606,7 +414606,7 @@
    "collection": "quat-medieval",
    "name": "rock-c",
    "hash": "42ffb315fd",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.783,
@@ -414647,7 +414647,7 @@
    "collection": "quat-medieval",
    "name": "rock-pebble",
    "hash": "5d7c26243c",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.31,
@@ -419187,7 +419187,7 @@
    "kit": "rgp-asia",
    "name": "rock-formation-a",
    "hash": "709907e057",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.575,
@@ -419228,7 +419228,7 @@
    "kit": "rgp-asia",
    "name": "rock-formation-b",
    "hash": "3b16774b57",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.287,
@@ -419269,7 +419269,7 @@
    "kit": "rgp-asia",
    "name": "rock-small",
    "hash": "ae86b10489",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.694,
@@ -419310,7 +419310,7 @@
    "kit": "rgp-asia",
    "name": "rock-tall-a",
    "hash": "967a8de9f7",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.396,
@@ -419351,7 +419351,7 @@
    "kit": "rgp-asia",
    "name": "rock-tall-b",
    "hash": "76b730fd3a",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.681,
@@ -419392,7 +419392,7 @@
    "kit": "rgp-asia",
    "name": "rock-tall-c",
    "hash": "3217a4150d",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.409,
@@ -419805,7 +419805,7 @@
    "kit": "rgp-asia",
    "name": "stepping-stone-a",
    "hash": "5e29c7b509",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.363,
@@ -419846,7 +419846,7 @@
    "kit": "rgp-asia",
    "name": "stepping-stone-b",
    "hash": "5382c6679b",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.338,
@@ -419887,7 +419887,7 @@
    "kit": "rgp-asia",
    "name": "stepping-stone-c",
    "hash": "0a50422c6d",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.345,
@@ -419928,7 +419928,7 @@
    "kit": "rgp-asia",
    "name": "stepping-stone-d",
    "hash": "6148b535c7",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.355,
@@ -419969,7 +419969,7 @@
    "kit": "rgp-asia",
    "name": "stepping-stone-e",
    "hash": "832c196562",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.339,
@@ -420010,7 +420010,7 @@
    "kit": "rgp-asia",
    "name": "stepping-stone-f",
    "hash": "951d1f06cc",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.766,
@@ -420051,7 +420051,7 @@
    "kit": "rgp-asia",
    "name": "stepping-stone-g",
    "hash": "7f4379bc20",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.449,
@@ -425539,7 +425539,7 @@
    "collection": "rgp",
    "name": "mushroom-1",
    "hash": "0d3fe16d81",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.096,
@@ -425582,7 +425582,7 @@
    "collection": "rgp",
    "name": "mushroom-2",
    "hash": "270ceb8d00",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.11,
@@ -425626,7 +425626,7 @@
    "collection": "rgp",
    "name": "mushroom-3",
    "hash": "a72289f443",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.135,
@@ -425670,7 +425670,7 @@
    "collection": "rgp",
    "name": "mushroom-5",
    "hash": "f26cdec07e",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.142,
@@ -425714,7 +425714,7 @@
    "collection": "rgp",
    "name": "mushroom-6",
    "hash": "df17e77263",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.146,
@@ -425758,7 +425758,7 @@
    "collection": "rgp",
    "name": "mushrooms-a",
    "hash": "a2ee9805bf",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "xs",
    "wdh": [
     0.174,
@@ -425803,7 +425803,7 @@
    "collection": "rgp",
    "name": "mushrooms-b",
    "hash": "8818b4f3ca",
-   "kind": "nature-flora-fungi",
+   "kind": "nature-fungi",
    "size": "s",
    "wdh": [
     0.221,
@@ -427315,7 +427315,7 @@
    "collection": "rgp",
    "name": "rock-1",
    "hash": "2c656cbef8",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.202,
@@ -427356,7 +427356,7 @@
    "collection": "rgp",
    "name": "rock-2",
    "hash": "e8dc6a3aa1",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.447,
@@ -427397,7 +427397,7 @@
    "collection": "rgp",
    "name": "rock-3",
    "hash": "42b02339d7",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.213,
@@ -427438,7 +427438,7 @@
    "collection": "rgp",
    "name": "rock-4",
    "hash": "f451fbb5e8",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.648,
@@ -427478,7 +427478,7 @@
    "collection": "rgp",
    "name": "rock-arch",
    "hash": "26d7449dee",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.086,
@@ -427518,7 +427518,7 @@
    "collection": "rgp",
    "name": "rock-barrier-1",
    "hash": "9ad62c1287",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.029,
@@ -427559,7 +427559,7 @@
    "collection": "rgp",
    "name": "rock-barrier-2",
    "hash": "f11b11b055",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.149,
@@ -427600,7 +427600,7 @@
    "collection": "rgp",
    "name": "rock-barrier-3",
    "hash": "983adcc027",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.923,
@@ -427641,7 +427641,7 @@
    "collection": "rgp",
    "name": "rock-barrier-4",
    "hash": "ac34b8227d",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.756,
@@ -427826,7 +427826,7 @@
    "collection": "rgp",
    "name": "rock-formation-a",
    "hash": "bc5ae6236f",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.593,
@@ -427867,7 +427867,7 @@
    "collection": "rgp",
    "name": "rock-formation-b",
    "hash": "ee4101f238",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.217,
@@ -429144,7 +429144,7 @@
    "collection": "rgp",
    "name": "stone-1",
    "hash": "594f53dd74",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.715,
@@ -429185,7 +429185,7 @@
    "collection": "rgp",
    "name": "stone-2",
    "hash": "46127ce869",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.346,
@@ -433959,7 +433959,7 @@
    "kit": "rocks",
    "name": "pebbles-dirt-a",
    "hash": "6a07c01c0e",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "s",
    "wdh": [
     0.209,
@@ -433998,7 +433998,7 @@
    "kit": "rocks",
    "name": "pebbles-dirt-b",
    "hash": "0f30664c00",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "s",
    "wdh": [
     0.237,
@@ -434037,7 +434037,7 @@
    "kit": "rocks",
    "name": "pebbles-dirt-c",
    "hash": "20e7252975",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "s",
    "wdh": [
     0.246,
@@ -434076,7 +434076,7 @@
    "kit": "rocks",
    "name": "pebbles-dirt-d",
    "hash": "4ac79e9774",
-   "kind": "nature-terrain-rock-pebble",
+   "kind": "nature-rock-pebble",
    "size": "s",
    "wdh": [
     0.236,
@@ -434115,7 +434115,7 @@
    "kit": "rocks",
    "name": "rock-natural-a",
    "hash": "56600e7a29",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.321,
@@ -434154,7 +434154,7 @@
    "kit": "rocks",
    "name": "rock-natural-b",
    "hash": "c49a261f7a",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.373,
@@ -434193,7 +434193,7 @@
    "kit": "rocks",
    "name": "rock-natural-c",
    "hash": "47e1f8426d",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.366,
@@ -434232,7 +434232,7 @@
    "kit": "rocks",
    "name": "rock-natural-d",
    "hash": "adf156e892",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.334,
@@ -434270,7 +434270,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.453 under min 0.5 (nature-terrain-rock-boulder)"
+     "text": "longest 0.453 under min 0.5 (nature-rock-boulder)"
     }
    ]
   },
@@ -434278,7 +434278,7 @@
    "kit": "rocks",
    "name": "rock-natural-e",
    "hash": "92d66051e2",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "s",
    "wdh": [
     0.348,
@@ -434315,7 +434315,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.391 under min 0.5 (nature-terrain-rock-boulder)"
+     "text": "longest 0.391 under min 0.5 (nature-rock-boulder)"
     }
    ]
   },
@@ -434323,7 +434323,7 @@
    "kit": "rocks",
    "name": "rock-natural-f",
    "hash": "54adb1fb38",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.288,
@@ -434362,7 +434362,7 @@
    "kit": "rocks",
    "name": "rock-natural-g",
    "hash": "183ea2bc3d",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.352,
@@ -434401,7 +434401,7 @@
    "kit": "rocks",
    "name": "rock-natural-h",
    "hash": "d8dc5c6465",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.286,
@@ -434440,7 +434440,7 @@
    "kit": "rocks",
    "name": "rock-natural-i",
    "hash": "b091079191",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.248,
@@ -434479,7 +434479,7 @@
    "kit": "rocks",
    "name": "rock-natural-j",
    "hash": "cf2f65f89a",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.295,
@@ -434518,7 +434518,7 @@
    "kit": "rocks",
    "name": "rockform-arch",
    "hash": "30f1ccc169",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     3.918,
@@ -434557,7 +434557,7 @@
    "kit": "rocks",
    "name": "rockform-column",
    "hash": "f88bfa9880",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "l",
    "wdh": [
     1.317,
@@ -434595,7 +434595,7 @@
    "kit": "rocks",
    "name": "rockform-corner-hard",
    "hash": "6a886c1cc4",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     3.231,
@@ -434634,7 +434634,7 @@
    "kit": "rocks",
    "name": "rockform-corner-soft",
    "hash": "3ed53fa505",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     3.234,
@@ -434673,7 +434673,7 @@
    "kit": "rocks",
    "name": "rockform-wall-long",
    "hash": "12bad85238",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     4.501,
@@ -434713,7 +434713,7 @@
    "kit": "rocks",
    "name": "rockform-wall-short-a",
    "hash": "d63bb2550d",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.447,
@@ -434752,7 +434752,7 @@
    "kit": "rocks",
    "name": "rockform-wall-short-b",
    "hash": "b66f943fa0",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.317,
@@ -434791,7 +434791,7 @@
    "kit": "rocks",
    "name": "rockwall-corner",
    "hash": "d6e7a5021f",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "m",
    "wdh": [
     0.614,
@@ -434837,7 +434837,7 @@
    "kit": "rocks",
    "name": "rockwall-straight",
    "hash": "703858b43c",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "m",
    "wdh": [
     0.717,
@@ -444048,7 +444048,7 @@
    "kit": "styloo-farm",
    "name": "rock-a",
    "hash": "1cff2bf650",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.192,
@@ -444088,7 +444088,7 @@
    "kit": "styloo-farm",
    "name": "rock-b",
    "hash": "1897799640",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.418,
@@ -444128,7 +444128,7 @@
    "kit": "styloo-farm",
    "name": "rock-c",
    "hash": "c42311f519",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.186,
@@ -444168,7 +444168,7 @@
    "kit": "styloo-farm",
    "name": "rock-d",
    "hash": "1d94f9a15f",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.24,
@@ -444209,7 +444209,7 @@
    "kit": "styloo-farm",
    "name": "rock-e",
    "hash": "8030c73ef9",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "xs",
    "wdh": [
     0.161,
@@ -444249,7 +444249,7 @@
    "kit": "styloo-farm",
    "name": "rock-f",
    "hash": "9e2cad1e1b",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.236,
@@ -444290,7 +444290,7 @@
    "kit": "styloo-farm",
    "name": "rock-g",
    "hash": "0e9be8e71d",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.188,
@@ -444330,7 +444330,7 @@
    "kit": "styloo-farm",
    "name": "rock-h",
    "hash": "2c70b0a54c",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.192,
@@ -480356,7 +480356,7 @@
    "collection": "wizp-eastern",
    "name": "gravel-a",
    "hash": "06f4b6e51e",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.499,
@@ -480399,7 +480399,7 @@
    "collection": "wizp-eastern",
    "name": "gravel-b",
    "hash": "062fa8b8fd",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "m",
    "wdh": [
     0.365,
@@ -480441,7 +480441,7 @@
    "collection": "wizp-eastern",
    "name": "gravel-c",
    "hash": "5d4f0a76ca",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.326,
@@ -482030,7 +482030,7 @@
    "collection": "wizp-eastern",
    "name": "rock-block-a",
    "hash": "e0fc70422f",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.403,
@@ -482070,7 +482070,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.456 under min 0.5 (nature-terrain-rock-boulder)"
+     "text": "longest 0.456 under min 0.5 (nature-rock-boulder)"
     }
    ]
   },
@@ -482079,7 +482079,7 @@
    "collection": "wizp-eastern",
    "name": "rock-block-b",
    "hash": "c530788447",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.4,
@@ -482119,7 +482119,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.4 under min 0.5 (nature-terrain-rock-boulder)"
+     "text": "longest 0.4 under min 0.5 (nature-rock-boulder)"
     }
    ]
   },
@@ -482128,7 +482128,7 @@
    "collection": "wizp-eastern",
    "name": "rock-block-c",
    "hash": "afd01c78df",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.392,
@@ -482168,7 +482168,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.405 under min 0.5 (nature-terrain-rock-boulder)"
+     "text": "longest 0.405 under min 0.5 (nature-rock-boulder)"
     }
    ]
   },
@@ -482177,7 +482177,7 @@
    "collection": "wizp-eastern",
    "name": "rock-large-a",
    "hash": "65bafedfab",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.653,
@@ -482219,7 +482219,7 @@
    "collection": "wizp-eastern",
    "name": "rock-large-b",
    "hash": "1c4c9a0dc0",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.677,
@@ -482261,7 +482261,7 @@
    "collection": "wizp-eastern",
    "name": "rock-large-c",
    "hash": "31244fc94b",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.457,
@@ -482303,7 +482303,7 @@
    "collection": "wizp-eastern",
    "name": "rock-medium-a",
    "hash": "c52ed6d471",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.97,
@@ -482345,7 +482345,7 @@
    "collection": "wizp-eastern",
    "name": "rock-medium-b",
    "hash": "9f7fd475a7",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.618,
@@ -482387,7 +482387,7 @@
    "collection": "wizp-eastern",
    "name": "rock-medium-c",
    "hash": "7bb31c5dfb",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.163,
@@ -482429,7 +482429,7 @@
    "collection": "wizp-eastern",
    "name": "rock-medium-d",
    "hash": "557aa79ab9",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.235,
@@ -482471,7 +482471,7 @@
    "collection": "wizp-eastern",
    "name": "rock-small-a",
    "hash": "771fbb390f",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.754,
@@ -482513,7 +482513,7 @@
    "collection": "wizp-eastern",
    "name": "rock-small-b",
    "hash": "b3a4fc5be9",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.383,
@@ -482553,7 +482553,7 @@
     {
      "level": "warning",
      "check": "size",
-     "text": "longest 0.459 under min 0.5 (nature-terrain-rock-boulder)"
+     "text": "longest 0.459 under min 0.5 (nature-rock-boulder)"
     }
    ]
   },
@@ -482562,7 +482562,7 @@
    "collection": "wizp-eastern",
    "name": "rock-small-c",
    "hash": "39707511ee",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.506,
@@ -482604,7 +482604,7 @@
    "collection": "wizp-eastern",
    "name": "rock-small-d",
    "hash": "33ce3a0d3b",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.306,
@@ -482646,7 +482646,7 @@
    "collection": "wizp-eastern",
    "name": "rock-small-e",
    "hash": "31e9055016",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.692,
@@ -486764,7 +486764,7 @@
    "kit": "wizp-lava",
    "name": "rock-a",
    "hash": "f2c789a23b",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.483,
@@ -486804,7 +486804,7 @@
    "kit": "wizp-lava",
    "name": "rock-b",
    "hash": "6d35a86908",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.501,
@@ -486845,7 +486845,7 @@
    "kit": "wizp-lava",
    "name": "rock-c",
    "hash": "d00c992d6b",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.476,
@@ -486885,7 +486885,7 @@
    "kit": "wizp-lava",
    "name": "rock-d",
    "hash": "d9a70734bc",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.514,
@@ -486925,7 +486925,7 @@
    "kit": "wizp-lava",
    "name": "rock-e",
    "hash": "90797a71aa",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.292,
@@ -486965,7 +486965,7 @@
    "kit": "wizp-lava",
    "name": "rock-f",
    "hash": "8c131babbf",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.299,
@@ -487005,7 +487005,7 @@
    "kit": "wizp-lava",
    "name": "rock-g",
    "hash": "c2595eeec3",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.303,
@@ -487045,7 +487045,7 @@
    "kit": "wizp-lava",
    "name": "rock-hot-a",
    "hash": "53521c0422",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.483,
@@ -487088,7 +487088,7 @@
    "kit": "wizp-lava",
    "name": "rock-hot-b",
    "hash": "0d5589c217",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.501,
@@ -487132,7 +487132,7 @@
    "kit": "wizp-lava",
    "name": "rock-hot-c",
    "hash": "dd6e5437fc",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.476,
@@ -487175,7 +487175,7 @@
    "kit": "wizp-lava",
    "name": "rock-hot-d",
    "hash": "f6eb51b264",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "m",
    "wdh": [
     0.514,
@@ -487218,7 +487218,7 @@
    "kit": "wizp-lava",
    "name": "rock-hot-e",
    "hash": "47f6c4672c",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.292,
@@ -487261,7 +487261,7 @@
    "kit": "wizp-lava",
    "name": "rock-hot-f",
    "hash": "8a48a6f4e8",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.299,
@@ -487304,7 +487304,7 @@
    "kit": "wizp-lava",
    "name": "rock-hot-g",
    "hash": "3182a3f4ef",
-   "kind": "nature-terrain-rock-cobble",
+   "kind": "nature-rock-cobble",
    "size": "s",
    "wdh": [
     0.303,
@@ -488891,7 +488891,7 @@
    "collection": "wizp-western",
    "name": "rock-a",
    "hash": "4044efe430",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     1.388,
@@ -488949,7 +488949,7 @@
    "collection": "wizp-western",
    "name": "rock-b",
    "hash": "f82c271d0c",
-   "kind": "nature-terrain-rock-boulder",
+   "kind": "nature-rock-boulder",
    "size": "l",
    "wdh": [
     0.684,
@@ -489460,7 +489460,7 @@
    "collection": "wizp-eastern",
    "name": "boulder-a",
    "hash": "f96f734028",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.638,
@@ -489501,7 +489501,7 @@
    "collection": "wizp-eastern",
    "name": "boulder-b",
    "hash": "7218c0a543",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.327,
@@ -489542,7 +489542,7 @@
    "collection": "wizp-eastern",
    "name": "boulder-c",
    "hash": "4eb58c250f",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.583,
@@ -489583,7 +489583,7 @@
    "collection": "wizp-eastern",
    "name": "boulder-d",
    "hash": "57f8133ead",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     1.957,
@@ -489624,7 +489624,7 @@
    "collection": "wizp-eastern",
    "name": "boulder-e",
    "hash": "88380bc288",
-   "kind": "nature-terrain-rock-formation",
+   "kind": "nature-rock-formation",
    "size": "xl",
    "wdh": [
     2.388,

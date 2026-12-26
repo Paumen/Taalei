@@ -31,7 +31,7 @@ A kind's **description** in `catalog/data/tags.json` is its membership rule: it 
 
 | id | rule |
 |---|---|
-| `T01` | The kind is the deepest leaf that fits: ground you walk on is `nature-terrain-ground`, a rock set on it is `nature-terrain-rock`. |
+| `T01` | The kind is the deepest leaf that fits: ground you walk on is `nature-terrain-ground`, a rock set on it is `nature-rock`. |
 | `T02` | The kind is never decided by the kit a model comes from. |
 | `T10` | Where two kinds both answer to one word, the specialised kind takes the qualified form (`warhammer`, `cookpot`); the generic one stays plain. |
 | `T11` | A model holding things of two or more kinds is a `specials-set`. |
