@@ -15,11 +15,11 @@ at that spot and gives the new radius as a multiple of the old one, "clear"
 takes out old eyes first: [reach in % of the length, colormap cells], "paint"
 keeps the old eye's surface and gives it the skin colour, "pieces" replaces the
 two loose pieces in that colormap cell, wherever they sit, "rim" adds a lighter
-edge for dark faces. Models that already have eyes from this tool are
-skipped. Works on models with one mesh and one primitive; on a skinned model the
-eyes move with the skin they sit on.`;
+edge for dark faces, "hug" lets a flat eye follow the curve of the skin. Models
+that already have eyes from this tool are skipped. Works on models with one mesh
+and one primitive; on a skinned model the eyes move with the skin they sit on.`;
 
-const FLAT = 0.4, SUNK = 0.9, LIFT = 0.04, SIDES = 12;
+const FLAT = 0.4, HUG = 0.18, SUNK = 0.9, LIFT = 0.04, SIDES = 12;
 const uvOf = (name, y) => {
   const [col, row, top, bottom] = bands[name], t = Math.min(1, Math.max(0, (1 - y) / 2));
   return [(col + 0.5) / 16, (row + top + (bottom - top) * t) / 4];
@@ -147,7 +147,7 @@ function place(tris, look, spec) {
       });
       face = norm(sum);
       const rise = Math.min(0.25 * r, Math.max(0, ...around.filter(Boolean).map((p) => dot(sub(p, centre), face))));
-      centre = centre.map((x, k) => x + face[k] * rise);
+      if (!spec.hug) centre = centre.map((x, k) => x + face[k] * rise);
     }
     if (!(Math.abs(len(face) - 1) < 0.01)) throw new Error('the skin at that spot is too small or too curved');
     eyes.push({ centre, r, face, skin });
@@ -173,8 +173,13 @@ function build(look, spec, { centre, r, face, skin }, body) {
   if (spec.rim) outlines.unshift({ band: spec.rim, line: outlines[0].line.map((q) => q.map((x) => x * 1.24)) });
   const rx = look.ball ? 1 : Math.max(...outlines[0].line.map((q) => Math.abs(q[0])));
   const ry = look.ball ? 1 : Math.max(...outlines[0].line.map((q) => Math.abs(q[1])));
-  const h = look.ball ? 1 : FLAT;
-  const height = (x, y) => h * Math.sqrt(Math.max(0, 1 - (x / rx) ** 2 - (y / ry) ** 2));
+  const h = look.ball ? 1 : spec.hug ? HUG : FLAT;
+  const skinAt = (x, y) => {
+    if (!spec.hug) return 0;
+    const from = turn([x, y, 3]).map((v, k) => centre[k] + r * v), hits = crossings(body, from, face.map((v) => -v)).map((q) => 3 - q.t / r);
+    return hits.length ? Math.max(-1.5, Math.min(0.6, Math.max(...hits))) : -1.5;
+  };
+  const height = (x, y) => skinAt(x, y) + h * Math.sqrt(Math.max(0, 1 - (x / rx) ** 2 - (y / ry) ** 2)) + (spec.hug ? LIFT : 0);
   const slope = (x, y) => [(x / rx ** 2) * h, (y / ry ** 2) * h, Math.sqrt(Math.max(0.08, 1 - (x / rx) ** 2 - (y / ry) ** 2))];
 
   if (look.ball) {
@@ -193,7 +198,7 @@ function build(look, spec, { centre, r, face, skin }, body) {
     const hub = at(0), rings = [hub.fill(hub[0]), ...(line.length > 8 ? [at(0.7)] : []), at(1)];
     const wall = (z) => line.map(([x, y]) => vert([x, y, z(x, y)], [x - cx, y - cy, 0.2], uvOf(band, y / ry)));
     rings.slice(1).forEach((b, k) => strip(rings[k], b));
-    strip(wall((x, y) => height(x, y) + lift), wall((x, y) => (base ? -SUNK : height(x, y) - LIFT)));
+    strip(wall((x, y) => height(x, y) + lift), wall((x, y) => (base ? skinAt(x, y) - (spec.hug ? LIFT : SUNK) : height(x, y) - LIFT)));
   });
   if (look.lid) {
     const { open, top, bottom, cut, tilt, size } = look.lid;
