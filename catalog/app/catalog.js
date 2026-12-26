@@ -1,13 +1,13 @@
-import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=53913d7674';
+import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=fcd85f6e52';
 import {
   layoutChips, chipName, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
-} from './chiprij.js?v=d4afcb5e0d';
+} from './chiprij.js?v=d4a6d2fd12';
 import { colorSwatches, setBands } from './color-edits.js?v=c48c064e6a';
 import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=0f2a4f1457';
 import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=ef65bd41a7';
-import { mountExtractBar } from './extract.js?v=0c6047e0a2';
-import { kindIcon } from './kind-icons.js?v=89f306d119';
+import { mountExtractBar } from './extract.js?v=1fff14a97f';
+import { kindIcon } from './kind-icons.js?v=ef996a9fdb';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
   number, unit, dimensions, longest, kindParent, kindChain, rootRank, setKindOrder,
@@ -432,7 +432,7 @@ function placeKinds(items, cols) {
       if (runs[pick].cells.length > cols - x) { x = 0; y++; }
     }
     const [run] = runs.splice(pick, 1);
-    run.cells[0].labelWidth = `calc(${Math.min(run.cells.length, cols - x) * 100}% - 10px)`;
+    run.cells[0].labelWidth = `calc(${Math.min(run.cells.length, cols - x) * 100}% - 2px)`;
     for (const item of run.cells) {
       Object.assign(item, { x, y });
       at.set(`${x},${y}`, run.kind);
@@ -466,7 +466,7 @@ let pitch = 0;
 function layoutCards() {
   if (!sections.length) return;
   const perRow = Number(document.body.style.getPropertyValue('--per-rij')) || 0;
-  panel.style.setProperty('--kolommen', perRow || Math.max(1, Math.floor((panelWidth - 12) / (narrow.matches ? 76 : 112))));
+  panel.style.setProperty('--kolommen', perRow || Math.max(1, Math.floor((panelWidth - 6) / (narrow.matches ? 72 : 108))));
   panel.style.minHeight = `${panel.offsetHeight}px`;
 
   for (const section of sections) {
