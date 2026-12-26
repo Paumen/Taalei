@@ -1281,5 +1281,10 @@ window.KENNEY_KITS = [
   "url": "https://blendswap.com/blends/view/64090",
   "licenseLabel": "CC0 1.0",
   "note": "Half-timbered village on stilts by Daniel74: houses, a warehouse with a hoist and a house with a lookout tower."
+ },
+ {
+  "slug": "ken-coaster",
+  "url": "https://kenney.nl/assets/coaster-kit",
+  "licenseLabel": "CC0 1.0"
  }
 ]
