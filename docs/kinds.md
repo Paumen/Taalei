@@ -51,7 +51,6 @@ A model enters a top-level kind, or any kind under it, only if it passes that ki
 | `T20` | `infra` | It is fixed physical infrastructure. |
 | `T21` | `handheldtool`, except `handheldtool-weapon-munition` | It has a grip. |
 | `T22` | `handheldtool`, except `handheldtool-weapon-munition` | It is at least twice as long as a Taalei character's hand. |
-| `T23` | `buildpart` | It is fixed. |
 | `T24` | `householdfurnishing` | It is a household item. |
 | `T25` | `householdfurnishing`, except `householdfurnishing-decor` and `householdfurnishing-writing` | In the real world, most things of its kind are in a house. |
 | `T26` | `building` | It is fixed. |
@@ -60,8 +59,8 @@ A model enters a top-level kind, or any kind under it, only if it passes that ki
 
 Things in and on a building split by these tests:
 
-- **Structure** (`buildpart`): if you remove it, the building fails or is open to the weather.
-- **Fixed** (`buildpart-fixture`): in a typical Dutch home, it stays when you move house, and removing it takes tools.
+- **Structure** (`building-part`): if you remove it, the building fails or is open to the weather.
+- **Fixed** (`building-part-fixture`): in a typical Dutch home, it stays when you move house, and removing it takes tools.
 
 ## 4. Changing the tree
 
@@ -76,7 +75,7 @@ Things in and on a building split by these tests:
 
 ### Top-level kinds
 
-`specials` holds `specials-set`, `specials-symbol` and `specials-shared`. It is not a real kind: the rules below do not hold for it, and the catalogue hides it by default, as it does `container`, `food` and `nature`. Its id is not `special`, because a material has that id.
+`specials` holds `specials-set`, `specials-symbol` and `specials-shared`. It is not a real kind: the rules below do not hold for it, and the catalogue hides it by default, as it does `container`, `nondurable-food` and `nature`. Its id is not `special`, because a material has that id.
 
 | id | rule |
 |---|---|
@@ -97,4 +96,4 @@ Things in and on a building split by these tests:
 Left as found; each needs a PO decision.
 
 - **Top-level kind without a rule.** `infra` has no description. `infra-barrier` only lists leftover examples.
-- **`portable` is under the top-level limits.** It holds 104 models; `T15` and `T16` ask for 200 and 120.
+- **`portable` is under the top-level limits.** It holds 99 models; `T15` and `T16` ask for 200 and 120.

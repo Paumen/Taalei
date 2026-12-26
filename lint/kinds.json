@@ -506,12 +506,6 @@
        "id": "resource-material-ore"
       }
      ]
-    },
-    {
-     "id": "resource-careproduct",
-     "longest.max": 0.35,
-     "longest.min": 0.1,
-     "thin.min": 0.005
     }
    ]
   },
@@ -1090,108 +1084,364 @@
   },
   {
    "id": "building",
-   "tpu.max": 2500,
-   "band.ceramic": [
-    "sienna"
-   ],
    "children": [
     {
-     "id": "building-residential",
-     "band.leaf": [
-      "moss"
+     "id": "building-whole",
+     "tpu.max": 2500,
+     "band.ceramic": [
+      "sienna"
      ],
      "children": [
       {
-       "id": "building-residential-house",
-       "palette.special-liquid": [
-        "glass"
+       "id": "building-whole-residential",
+       "band.leaf": [
+        "moss"
+       ],
+       "children": [
+        {
+         "id": "building-whole-residential-house",
+         "palette.special-liquid": [
+          "glass"
+         ]
+        },
+        {
+         "id": "building-whole-residential-apartment"
+        }
        ]
       },
       {
-       "id": "building-residential-apartment"
-      }
-     ]
-    },
-    {
-     "id": "building-military",
-     "thin.min": 0.005,
-     "children": [
-      {
-       "id": "building-military-watchtower",
-       "thin.min": 0.012
-      }
-     ]
-    },
-    {
-     "id": "building-religious",
-     "thin.min": 0.012,
-     "children": [
-      {
-       "id": "building-religious-church",
-       "thin.min": 0.005
+       "id": "building-whole-military",
+       "thin.min": 0.005,
+       "children": [
+        {
+         "id": "building-whole-military-watchtower",
+         "thin.min": 0.012
+        }
+       ]
       },
       {
-       "id": "building-religious-crypt"
-      },
-      {
-       "id": "building-religious-shrine"
-      },
-      {
-       "id": "building-religious-temple"
-      }
-     ]
-    },
-    {
-     "id": "building-work",
-     "children": [
-      {
-       "id": "building-work-commercial",
+       "id": "building-whole-religious",
        "thin.min": 0.012,
        "children": [
         {
-         "id": "building-work-commercial-skyscraper",
-         "band": [
-          [
-           "ivory"
-          ],
-          [
-           "nickel"
-          ]
+         "id": "building-whole-religious-church",
+         "thin.min": 0.005
+        },
+        {
+         "id": "building-whole-religious-crypt"
+        },
+        {
+         "id": "building-whole-religious-shrine"
+        },
+        {
+         "id": "building-whole-religious-temple"
+        }
+       ]
+      },
+      {
+       "id": "building-whole-work",
+       "children": [
+        {
+         "id": "building-whole-work-commercial",
+         "thin.min": 0.012,
+         "children": [
+          {
+           "id": "building-whole-work-commercial-skyscraper",
+           "band": [
+            [
+             "ivory"
+            ],
+            [
+             "nickel"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "id": "building-whole-work-agricultural",
+         "children": [
+          {
+           "id": "building-whole-work-agricultural-silo"
+          },
+          {
+           "id": "building-whole-work-agricultural-barn"
+          },
+          {
+           "id": "building-whole-work-agricultural-mill",
+           "thin.min": 0.005,
+           "longest.min": 4,
+           "longest.max": 6.5
+          },
+          {
+           "id": "building-whole-work-agricultural-shelter"
+          }
+         ]
+        },
+        {
+         "id": "building-whole-work-industrial",
+         "children": [
+          {
+           "id": "building-whole-work-industrial-workshop"
+          },
+          {
+           "id": "building-whole-work-industrial-factory"
+          },
+          {
+           "id": "building-whole-work-industrial-storage"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "building-part",
+     "tpu.max": 5000,
+     "children": [
+      {
+       "id": "building-part-wall",
+       "longest.min": 0.9,
+       "longest.max": 1.4,
+       "children": [
+        {
+         "id": "building-part-wall-unit",
+         "high.min": 0.5,
+         "high.max": 1.2,
+         "grid": true,
+         "children": [
+          {
+           "id": "building-part-wall-unit-doorway",
+           "high.min": 0.9,
+           "high.max": 1.6
+          },
+          {
+           "id": "building-part-wall-unit-window",
+           "high.min": 0.5,
+           "high.max": 1.4,
+           "thin.min": 0.012
+          }
+         ]
+        },
+        {
+         "id": "building-part-wall-window",
+         "longest.min": 0.35,
+         "longest.max": 1.2,
+         "thin.min": 0.012,
+         "tpu.max": 2500
+        },
+        {
+         "id": "building-part-wall-doorway",
+         "high.min": 0.9,
+         "high.max": 1.4,
+         "grid": true
+        },
+        {
+         "id": "building-part-wall-door",
+         "high.min": 0.6,
+         "high.max": 1.2,
+         "children": [
+          {
+           "id": "building-part-wall-door-trap",
+           "longest.min": 0.6,
+           "longest.max": 0.9,
+           "scale": {
+            "big": 2
+           }
+          },
+          {
+           "id": "building-part-wall-door-single",
+           "high.min": 0.6,
+           "high.max": 1.3
+          },
+          {
+           "id": "building-part-wall-door-double",
+           "high.min": 0.8,
+           "high.max": 1.6,
+           "thin.min": 0.012
+          }
          ]
         }
        ]
       },
       {
-       "id": "building-work-agricultural",
+       "id": "building-part-floor",
+       "longest.min": 0.5,
+       "longest.max": 1.6,
+       "grid": true,
        "children": [
         {
-         "id": "building-work-agricultural-silo"
+         "id": "building-part-floor-wood",
+         "longest.min": 0.5,
+         "longest.max": 2.5
         },
         {
-         "id": "building-work-agricultural-barn"
+         "id": "building-part-floor-stone",
+         "longest.min": 0.5,
+         "longest.max": 2,
+         "thin.min": 0.012
         },
         {
-         "id": "building-work-agricultural-mill",
-         "thin.min": 0.005,
-         "longest.min": 4,
-         "longest.max": 6.5
+         "id": "building-part-floor-dirt",
+         "longest.min": 0.5,
+         "longest.max": 1
         },
         {
-         "id": "building-work-agricultural-shelter"
+         "id": "building-part-floor-tiled",
+         "longest.min": 0.5,
+         "longest.max": 1.2
         }
        ]
       },
       {
-       "id": "building-work-industrial",
+       "id": "building-part-roof",
+       "longest.min": 2,
+       "longest.max": 3,
+       "band.ceramic": [
+        "sienna"
+       ],
+       "tpu.max": 2500,
        "children": [
         {
-         "id": "building-work-industrial-workshop"
+         "id": "building-part-roof-unit",
+         "longest.min": 0.5,
+         "longest.max": 1.6,
+         "grid": true
         },
         {
-         "id": "building-work-industrial-factory"
+         "id": "building-part-roof-tower",
+         "longest.min": 2,
+         "longest.max": 3
         },
         {
-         "id": "building-work-industrial-storage"
+         "id": "building-part-roof-chimney",
+         "high.min": 0.5,
+         "high.max": 3,
+         "scale": {
+          "small": {
+           "high.min": 1.6,
+           "high.max": 2.5
+          },
+          "big": 2
+         },
+         "band.ceramic": [
+          "sienna",
+          "ivory"
+         ],
+         "tpu.max": 5000
+        }
+       ]
+      },
+      {
+       "id": "building-part-stairs",
+       "longest.min": 0.8,
+       "longest.max": 2,
+       "grid": true,
+       "children": [
+        {
+         "id": "building-part-stairs-curved",
+         "longest.min": 1,
+         "longest.max": 1.6
+        },
+        {
+         "id": "building-part-stairs-open",
+         "longest.min": 0.5,
+         "longest.max": 3,
+         "thin.min": 0.012
+        },
+        {
+         "id": "building-part-stairs-step",
+         "longest.min": 0.5,
+         "longest.max": 1.2
+        }
+       ]
+      },
+      {
+       "id": "building-part-pillar",
+       "longest.min": 0.6,
+       "longest.max": 2,
+       "scale": {
+        "small": 0.5,
+        "big": 2
+       },
+       "grid": true
+      },
+      {
+       "id": "building-part-fixture",
+       "longest.min": 0.35,
+       "longest.max": 0.8,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "thin.min": 0.012,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "children": [
+        {
+         "id": "building-part-fixture-cabinet",
+         "longest.min": 0.4,
+         "longest.max": 0.6,
+         "scale": {
+          "small": {
+           "longest.min": 0.25,
+           "longest.max": 0.4
+          }
+         }
+        },
+        {
+         "id": "building-part-fixture-bath",
+         "longest.min": 0.9,
+         "longest.max": 1.2
+        },
+        {
+         "id": "building-part-fixture-toilet",
+         "children": [
+          {
+           "id": "building-part-fixture-toilet-toilet",
+           "longest.min": 0.35,
+           "longest.max": 0.5
+          },
+          {
+           "id": "building-part-fixture-toilet-roll",
+           "longest.min": 0.1,
+           "longest.max": 0.2,
+           "thin.min": 0.005
+          }
+         ]
+        },
+        {
+         "id": "building-part-fixture-shower",
+         "longest.min": 0.7,
+         "longest.max": 1.2,
+         "seethrough": true
+        },
+        {
+         "id": "building-part-fixture-sink",
+         "longest.min": 0.4,
+         "longest.max": 0.9
+        },
+        {
+         "id": "building-part-fixture-counter",
+         "longest.min": 0.35,
+         "longest.max": 1.2
+        },
+        {
+         "id": "building-part-fixture-towelrail",
+         "longest.min": 0.25,
+         "longest.max": 0.5
+        },
+        {
+         "id": "building-part-fixture-fireplace",
+         "longest.min": 0.4,
+         "longest.max": 1,
+         "seethrough": true
+        },
+        {
+         "id": "building-part-fixture-awning",
+         "longest.min": 1,
+         "longest.max": 1.8
         }
        ]
       }
@@ -1318,425 +1568,485 @@
    ]
   },
   {
-   "id": "food",
-   "longest.min": 0.4,
-   "longest.max": 0.6,
-   "thin.min": 0.012,
-   "tpu.max": 5000,
+   "id": "nondurable",
    "children": [
     {
-     "id": "food-meal",
-     "longest.min": 0.15,
-     "longest.max": 0.35,
+     "id": "nondurable-food",
+     "longest.min": 0.4,
+     "longest.max": 0.6,
+     "thin.min": 0.012,
+     "tpu.max": 5000,
      "children": [
       {
-       "id": "food-meal-burger",
-       "longest.min": 0.2,
-       "longest.max": 0.25,
-       "bands.max": 9
-      },
-      {
-       "id": "food-meal-sandwich",
+       "id": "nondurable-food-meal",
        "longest.min": 0.15,
-       "longest.max": 0.25
-      },
-      {
-       "id": "food-meal-pizza",
-       "longest.min": 0.3,
-       "longest.max": 0.4
-      },
-      {
-       "id": "food-meal-fries",
-       "longest.min": 0.15,
-       "longest.max": 0.35
-      },
-      {
-       "id": "food-meal-soup",
-       "longest.min": 0.15,
-       "longest.max": 0.3,
-       "bands.max": 6
-      },
-      {
-       "id": "food-meal-sushi",
-       "longest.min": 0.05,
-       "longest.max": 0.12
-      }
-     ]
-    },
-    {
-     "id": "food-baked",
-     "children": [
-      {
-       "id": "food-baked-pie",
-       "high.min": 0.05,
-       "high.max": 0.1
-      },
-      {
-       "id": "food-baked-cake",
-       "high.min": 0.1,
-       "high.max": 0.25
-      },
-      {
-       "id": "food-baked-bread",
-       "longest.min": 0.2,
        "longest.max": 0.35,
-       "band": [
-        "camel",
-        "chestnut"
-       ],
-       "scale": {
-        "small": 0.5
-       },
        "children": [
         {
-         "id": "food-baked-bread-baguette",
-         "longest.min": 0.35,
-         "longest.max": 0.4
-        },
-        {
-         "id": "food-baked-bread-bun",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "band": [
-          "tan",
-          "camel"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "food-baked-pastry",
-       "longest.min": 0.05,
-       "longest.max": 0.2,
-       "bands.max": 6,
-       "children": [
-        {
-         "id": "food-baked-pastry-donut",
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "band": [
-          "tan",
-          "camel"
-         ]
-        },
-        {
-         "id": "food-baked-pastry-waffle",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "food-baked-pastry-croissant",
+         "id": "nondurable-food-meal-burger",
          "longest.min": 0.2,
+         "longest.max": 0.25,
+         "bands.max": 9
+        },
+        {
+         "id": "nondurable-food-meal-sandwich",
+         "longest.min": 0.15,
          "longest.max": 0.25
         },
         {
-         "id": "food-baked-pastry-cupcake",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "band": [
-          "tan",
-          "camel"
-         ]
-        },
-        {
-         "id": "food-baked-pastry-pancake",
+         "id": "nondurable-food-meal-pizza",
          "longest.min": 0.3,
-         "longest.max": 0.35
-        },
-        {
-         "id": "food-baked-pastry-cookie",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        }
-       ]
-      },
-      {
-       "id": "food-baked-grain",
-       "longest.min": 0.05,
-       "longest.max": 0.45
-      }
-     ]
-    },
-    {
-     "id": "food-produce",
-     "children": [
-      {
-       "id": "food-produce-fruit",
-       "longest.min": 0.05,
-       "longest.max": 0.15,
-       "children": [
-        {
-         "id": "food-produce-fruit-apple",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        },
-        {
-         "id": "food-produce-fruit-coconut",
-         "longest.min": 0.2,
-         "longest.max": 0.25
-        },
-        {
-         "id": "food-produce-fruit-banana",
-         "longest.min": 0.2,
-         "longest.max": 0.3
-        },
-        {
-         "id": "food-produce-fruit-grape",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "food-produce-fruit-lemon",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "band": [
-          "amber"
-         ]
-        },
-        {
-         "id": "food-produce-fruit-mango",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "food-produce-fruit-orange",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "food-produce-fruit-pineapple",
-         "longest.min": 0.25,
-         "longest.max": 0.35
-        },
-        {
-         "id": "food-produce-fruit-pear",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        },
-        {
-         "id": "food-produce-fruit-melon",
-         "longest.min": 0.2,
          "longest.max": 0.4
         },
         {
-         "id": "food-produce-fruit-cherry",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "thin.min": 0.005
-        },
-        {
-         "id": "food-produce-fruit-avocado",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        }
-       ]
-      },
-      {
-       "id": "food-produce-vegetable",
-       "longest.min": 0.05,
-       "longest.max": 0.35,
-       "scale": {
-        "big": 2.5
-       },
-       "children": [
-        {
-         "id": "food-produce-vegetable-pumpkin",
-         "longest.min": 0.2,
-         "longest.max": 0.4,
-         "band": [
-          "terracotta"
-         ]
-        },
-        {
-         "id": "food-produce-vegetable-tomato",
-         "longest.min": 0.1,
-         "longest.max": 0.15,
-         "band": [
-          "sienna"
-         ]
-        },
-        {
-         "id": "food-produce-vegetable-eggplant",
-         "longest.min": 0.25,
-         "longest.max": 0.3
-        },
-        {
-         "id": "food-produce-vegetable-leafy",
-         "longest.min": 0.15,
-         "longest.max": 0.35,
-         "thin.min": 0.005
-        },
-        {
-         "id": "food-produce-vegetable-onion",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        },
-        {
-         "id": "food-produce-vegetable-pepper",
-         "longest.min": 0.1,
-         "longest.max": 0.15
-        },
-        {
-         "id": "food-produce-vegetable-broccoli",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "food-produce-vegetable-corn",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "food-produce-vegetable-potato",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "food-produce-vegetable-root",
-         "longest.min": 0.15,
-         "longest.max": 0.3,
-         "children": [
-          {
-           "id": "food-produce-vegetable-root-carrot",
-           "longest.min": 0.2,
-           "longest.max": 0.35,
-           "band": [
-            "terracotta"
-           ],
-           "scale": {
-            "big": {
-             "longest.min": 0.3,
-             "longest.max": 0.7
-            }
-           }
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "food-animal",
-     "children": [
-      {
-       "id": "food-animal-meat",
-       "longest.min": 0.15,
-       "longest.max": 0.3,
-       "band": [
-        "sienna"
-       ],
-       "children": [
-        {
-         "id": "food-animal-meat-patty",
-         "longest.min": 0.15,
-         "longest.max": 0.2
-        },
-        {
-         "id": "food-animal-meat-roast",
-         "longest.min": 0.2,
-         "longest.max": 0.45
-        },
-        {
-         "id": "food-animal-meat-ham",
-         "longest.min": 0.2,
-         "longest.max": 0.3
-        },
-        {
-         "id": "food-animal-meat-steak",
+         "id": "nondurable-food-meal-fries",
          "longest.min": 0.15,
          "longest.max": 0.35
         },
         {
-         "id": "food-animal-meat-sausage",
-         "longest.min": 0.2,
+         "id": "nondurable-food-meal-soup",
+         "longest.min": 0.15,
          "longest.max": 0.3,
+         "bands.max": 6
+        },
+        {
+         "id": "nondurable-food-meal-sushi",
+         "longest.min": 0.05,
+         "longest.max": 0.12
+        }
+       ]
+      },
+      {
+       "id": "nondurable-food-baked",
+       "children": [
+        {
+         "id": "nondurable-food-baked-pie",
+         "high.min": 0.05,
+         "high.max": 0.1
+        },
+        {
+         "id": "nondurable-food-baked-cake",
+         "high.min": 0.1,
+         "high.max": 0.25
+        },
+        {
+         "id": "nondurable-food-baked-bread",
+         "longest.min": 0.2,
+         "longest.max": 0.35,
          "band": [
-          "sienna",
           "camel",
           "chestnut"
-         ]
-        }
-       ]
-      },
-      {
-       "id": "food-animal-seafood",
-       "longest.min": 0.15,
-       "longest.max": 0.6,
-       "children": [
-        {
-         "id": "food-animal-seafood-fish",
-         "longest.min": 0.4,
-         "longest.max": 0.6,
+         ],
          "scale": {
-          "big": {
-           "longest.min": 0.6,
-           "longest.max": 0.9
-          }
+          "small": 0.5
          },
          "children": [
           {
-           "id": "food-animal-seafood-fish-fillet",
-           "longest.min": 0.45,
-           "longest.max": 0.7
+           "id": "nondurable-food-baked-bread-baguette",
+           "longest.min": 0.35,
+           "longest.max": 0.4
+          },
+          {
+           "id": "nondurable-food-baked-bread-bun",
+           "longest.min": 0.1,
+           "longest.max": 0.15,
+           "band": [
+            "tan",
+            "camel"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "nondurable-food-baked-pastry",
+         "longest.min": 0.05,
+         "longest.max": 0.2,
+         "bands.max": 6,
+         "children": [
+          {
+           "id": "nondurable-food-baked-pastry-donut",
+           "longest.min": 0.15,
+           "longest.max": 0.2,
+           "band": [
+            "tan",
+            "camel"
+           ]
+          },
+          {
+           "id": "nondurable-food-baked-pastry-waffle",
+           "longest.min": 0.15,
+           "longest.max": 0.2
+          },
+          {
+           "id": "nondurable-food-baked-pastry-croissant",
+           "longest.min": 0.2,
+           "longest.max": 0.25
+          },
+          {
+           "id": "nondurable-food-baked-pastry-cupcake",
+           "longest.min": 0.1,
+           "longest.max": 0.15,
+           "band": [
+            "tan",
+            "camel"
+           ]
+          },
+          {
+           "id": "nondurable-food-baked-pastry-pancake",
+           "longest.min": 0.3,
+           "longest.max": 0.35
+          },
+          {
+           "id": "nondurable-food-baked-pastry-cookie",
+           "longest.min": 0.1,
+           "longest.max": 0.15
+          }
+         ]
+        },
+        {
+         "id": "nondurable-food-baked-grain",
+         "longest.min": 0.05,
+         "longest.max": 0.45
+        }
+       ]
+      },
+      {
+       "id": "nondurable-food-produce",
+       "children": [
+        {
+         "id": "nondurable-food-produce-fruit",
+         "longest.min": 0.05,
+         "longest.max": 0.15,
+         "children": [
+          {
+           "id": "nondurable-food-produce-fruit-apple",
+           "longest.min": 0.1,
+           "longest.max": 0.15
+          },
+          {
+           "id": "nondurable-food-produce-fruit-coconut",
+           "longest.min": 0.2,
+           "longest.max": 0.25
+          },
+          {
+           "id": "nondurable-food-produce-fruit-banana",
+           "longest.min": 0.2,
+           "longest.max": 0.3
+          },
+          {
+           "id": "nondurable-food-produce-fruit-grape",
+           "longest.min": 0.15,
+           "longest.max": 0.2
+          },
+          {
+           "id": "nondurable-food-produce-fruit-lemon",
+           "longest.min": 0.1,
+           "longest.max": 0.15,
+           "band": [
+            "amber"
+           ]
+          },
+          {
+           "id": "nondurable-food-produce-fruit-mango",
+           "longest.min": 0.15,
+           "longest.max": 0.2
+          },
+          {
+           "id": "nondurable-food-produce-fruit-orange",
+           "longest.min": 0.15,
+           "longest.max": 0.2
+          },
+          {
+           "id": "nondurable-food-produce-fruit-pineapple",
+           "longest.min": 0.25,
+           "longest.max": 0.35
+          },
+          {
+           "id": "nondurable-food-produce-fruit-pear",
+           "longest.min": 0.1,
+           "longest.max": 0.15
+          },
+          {
+           "id": "nondurable-food-produce-fruit-melon",
+           "longest.min": 0.2,
+           "longest.max": 0.4
+          },
+          {
+           "id": "nondurable-food-produce-fruit-cherry",
+           "longest.min": 0.1,
+           "longest.max": 0.15,
+           "thin.min": 0.005
+          },
+          {
+           "id": "nondurable-food-produce-fruit-avocado",
+           "longest.min": 0.15,
+           "longest.max": 0.2
+          }
+         ]
+        },
+        {
+         "id": "nondurable-food-produce-vegetable",
+         "longest.min": 0.05,
+         "longest.max": 0.35,
+         "scale": {
+          "big": 2.5
+         },
+         "children": [
+          {
+           "id": "nondurable-food-produce-vegetable-pumpkin",
+           "longest.min": 0.2,
+           "longest.max": 0.4,
+           "band": [
+            "terracotta"
+           ]
+          },
+          {
+           "id": "nondurable-food-produce-vegetable-tomato",
+           "longest.min": 0.1,
+           "longest.max": 0.15,
+           "band": [
+            "sienna"
+           ]
+          },
+          {
+           "id": "nondurable-food-produce-vegetable-eggplant",
+           "longest.min": 0.25,
+           "longest.max": 0.3
+          },
+          {
+           "id": "nondurable-food-produce-vegetable-leafy",
+           "longest.min": 0.15,
+           "longest.max": 0.35,
+           "thin.min": 0.005
+          },
+          {
+           "id": "nondurable-food-produce-vegetable-onion",
+           "longest.min": 0.1,
+           "longest.max": 0.15
+          },
+          {
+           "id": "nondurable-food-produce-vegetable-pepper",
+           "longest.min": 0.1,
+           "longest.max": 0.15
+          },
+          {
+           "id": "nondurable-food-produce-vegetable-broccoli",
+           "longest.min": 0.15,
+           "longest.max": 0.2
+          },
+          {
+           "id": "nondurable-food-produce-vegetable-corn",
+           "longest.min": 0.15,
+           "longest.max": 0.2
+          },
+          {
+           "id": "nondurable-food-produce-vegetable-potato",
+           "longest.min": 0.15,
+           "longest.max": 0.2
+          },
+          {
+           "id": "nondurable-food-produce-vegetable-root",
+           "longest.min": 0.15,
+           "longest.max": 0.3,
+           "children": [
+            {
+             "id": "nondurable-food-produce-vegetable-root-carrot",
+             "longest.min": 0.2,
+             "longest.max": 0.35,
+             "band": [
+              "terracotta"
+             ],
+             "scale": {
+              "big": {
+               "longest.min": 0.3,
+               "longest.max": 0.7
+              }
+             }
+            }
+           ]
           }
          ]
         }
        ]
       },
       {
-       "id": "food-animal-egg",
-       "longest.min": 0.05,
-       "longest.max": 0.1,
-       "thin.min": 0.005
+       "id": "nondurable-food-animal",
+       "children": [
+        {
+         "id": "nondurable-food-animal-meat",
+         "longest.min": 0.15,
+         "longest.max": 0.3,
+         "band": [
+          "sienna"
+         ],
+         "children": [
+          {
+           "id": "nondurable-food-animal-meat-patty",
+           "longest.min": 0.15,
+           "longest.max": 0.2
+          },
+          {
+           "id": "nondurable-food-animal-meat-roast",
+           "longest.min": 0.2,
+           "longest.max": 0.45
+          },
+          {
+           "id": "nondurable-food-animal-meat-ham",
+           "longest.min": 0.2,
+           "longest.max": 0.3
+          },
+          {
+           "id": "nondurable-food-animal-meat-steak",
+           "longest.min": 0.15,
+           "longest.max": 0.35
+          },
+          {
+           "id": "nondurable-food-animal-meat-sausage",
+           "longest.min": 0.2,
+           "longest.max": 0.3,
+           "band": [
+            "sienna",
+            "camel",
+            "chestnut"
+           ]
+          }
+         ]
+        },
+        {
+         "id": "nondurable-food-animal-seafood",
+         "longest.min": 0.15,
+         "longest.max": 0.6,
+         "children": [
+          {
+           "id": "nondurable-food-animal-seafood-fish",
+           "longest.min": 0.4,
+           "longest.max": 0.6,
+           "scale": {
+            "big": {
+             "longest.min": 0.6,
+             "longest.max": 0.9
+            }
+           },
+           "children": [
+            {
+             "id": "nondurable-food-animal-seafood-fish-fillet",
+             "longest.min": 0.45,
+             "longest.max": 0.7
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "nondurable-food-animal-egg",
+         "longest.min": 0.05,
+         "longest.max": 0.1,
+         "thin.min": 0.005
+        },
+        {
+         "id": "nondurable-food-animal-dairy",
+         "longest.min": 0.1,
+         "longest.max": 0.2,
+         "children": [
+          {
+           "id": "nondurable-food-animal-dairy-cheese",
+           "high.min": 0.05,
+           "high.max": 0.2,
+           "band": [
+            "amber",
+            "ivory"
+           ]
+          },
+          {
+           "id": "nondurable-food-animal-dairy-yogurt",
+           "longest.min": 0.1,
+           "longest.max": 0.15
+          },
+          {
+           "id": "nondurable-food-animal-dairy-milk",
+           "longest.min": 0.15,
+           "longest.max": 0.3,
+           "tpu.max": 10000
+          }
+         ]
+        }
+       ]
       },
       {
-       "id": "food-animal-dairy",
+       "id": "nondurable-food-confectionery",
        "longest.min": 0.1,
        "longest.max": 0.2,
        "children": [
         {
-         "id": "food-animal-dairy-cheese",
-         "high.min": 0.05,
-         "high.max": 0.2,
-         "band": [
-          "amber",
-          "ivory"
-         ]
-        },
-        {
-         "id": "food-animal-dairy-yogurt",
+         "id": "nondurable-food-confectionery-chocolate",
          "longest.min": 0.1,
          "longest.max": 0.15
         },
         {
-         "id": "food-animal-dairy-milk",
+         "id": "nondurable-food-confectionery-icecream",
          "longest.min": 0.15,
-         "longest.max": 0.3,
-         "tpu.max": 10000
+         "longest.max": 0.25
+        },
+        {
+         "id": "nondurable-food-confectionery-lollipop",
+         "longest.min": 0.15,
+         "longest.max": 0.2,
+         "thin.min": 0.005
         }
        ]
       }
      ]
     },
     {
-     "id": "food-confectionery",
-     "longest.min": 0.1,
-     "longest.max": 0.2,
+     "id": "nondurable-nonfood",
+     "longest.min": 0.15,
+     "longest.max": 0.35,
+     "thin.min": 0.005,
+     "tpu.max": 5000,
      "children": [
       {
-       "id": "food-confectionery-chocolate",
+       "id": "nondurable-nonfood-care",
+       "longest.max": 0.35,
        "longest.min": 0.1,
-       "longest.max": 0.15
+       "thin.min": 0.005,
+       "tpu.max": 5000
       },
       {
-       "id": "food-confectionery-icecream",
-       "longest.min": 0.15,
-       "longest.max": 0.25
+       "id": "nondurable-nonfood-candle",
+       "high.min": 0.1,
+       "high.max": 0.35,
+       "scale": {
+        "big": 2
+       },
+       "band.ceramic": [
+        "ivory"
+       ],
+       "tpu.max": 5000,
+       "thin.min": 0.012
       },
       {
-       "id": "food-confectionery-lollipop",
-       "longest.min": 0.15,
+       "id": "nondurable-nonfood-towelroll",
+       "longest.min": 0.2,
+       "longest.max": 0.4,
+       "thin.min": 0.005,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "tpu.max": 5000
+      },
+      {
+       "id": "nondurable-nonfood-fire",
+       "longest.min": 0.05,
+       "longest.max": 0.8,
+       "thin.min": 0.005,
+       "tpu.max": 5000
+      },
+      {
+       "id": "nondurable-nonfood-toiletroll",
+       "longest.min": 0.1,
        "longest.max": 0.2,
        "thin.min": 0.005
       }
@@ -2732,17 +3042,6 @@
        "id": "householdfurnishing-decor-fire",
        "children": [
         {
-         "id": "householdfurnishing-decor-fire-candle",
-         "high.min": 0.1,
-         "high.max": 0.35,
-         "scale": {
-          "big": 2
-         },
-         "band.ceramic": [
-          "ivory"
-         ]
-        },
-        {
          "id": "householdfurnishing-decor-fire-brazier",
          "longest.min": 0.3,
          "longest.max": 0.7,
@@ -2878,263 +3177,6 @@
          ]
         }
        ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "buildpart",
-   "tpu.max": 5000,
-   "children": [
-    {
-     "id": "buildpart-wall",
-     "longest.min": 0.9,
-     "longest.max": 1.4,
-     "children": [
-      {
-       "id": "buildpart-wall-unit",
-       "high.min": 0.5,
-       "high.max": 1.2,
-       "grid": true,
-       "children": [
-        {
-         "id": "buildpart-wall-unit-doorway",
-         "high.min": 0.9,
-         "high.max": 1.6
-        },
-        {
-         "id": "buildpart-wall-unit-window",
-         "high.min": 0.5,
-         "high.max": 1.4,
-         "thin.min": 0.012
-        }
-       ]
-      },
-      {
-       "id": "buildpart-wall-window",
-       "longest.min": 0.35,
-       "longest.max": 1.2,
-       "thin.min": 0.012,
-       "tpu.max": 2500
-      },
-      {
-       "id": "buildpart-wall-doorway",
-       "high.min": 0.9,
-       "high.max": 1.4,
-       "grid": true
-      },
-      {
-       "id": "buildpart-wall-door",
-       "high.min": 0.6,
-       "high.max": 1.2,
-       "children": [
-        {
-         "id": "buildpart-wall-door-trap",
-         "longest.min": 0.6,
-         "longest.max": 0.9,
-         "scale": {
-          "big": 2
-         }
-        },
-        {
-         "id": "buildpart-wall-door-single",
-         "high.min": 0.6,
-         "high.max": 1.3
-        },
-        {
-         "id": "buildpart-wall-door-double",
-         "high.min": 0.8,
-         "high.max": 1.6,
-         "thin.min": 0.012
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "buildpart-floor",
-     "longest.min": 0.5,
-     "longest.max": 1.6,
-     "grid": true,
-     "children": [
-      {
-       "id": "buildpart-floor-wood",
-       "longest.min": 0.5,
-       "longest.max": 2.5
-      },
-      {
-       "id": "buildpart-floor-stone",
-       "longest.min": 0.5,
-       "longest.max": 2,
-       "thin.min": 0.012
-      },
-      {
-       "id": "buildpart-floor-dirt",
-       "longest.min": 0.5,
-       "longest.max": 1
-      },
-      {
-       "id": "buildpart-floor-tiled",
-       "longest.min": 0.5,
-       "longest.max": 1.2
-      }
-     ]
-    },
-    {
-     "id": "buildpart-roof",
-     "longest.min": 2,
-     "longest.max": 3,
-     "band.ceramic": [
-      "sienna"
-     ],
-     "tpu.max": 2500,
-     "children": [
-      {
-       "id": "buildpart-roof-unit",
-       "longest.min": 0.5,
-       "longest.max": 1.6,
-       "grid": true
-      },
-      {
-       "id": "buildpart-roof-tower",
-       "longest.min": 2,
-       "longest.max": 3
-      },
-      {
-       "id": "buildpart-roof-chimney",
-       "high.min": 0.5,
-       "high.max": 3,
-       "scale": {
-        "small": {
-         "high.min": 1.6,
-         "high.max": 2.5
-        },
-        "big": 2
-       },
-       "band.ceramic": [
-        "sienna",
-        "ivory"
-       ],
-       "tpu.max": 5000
-      }
-     ]
-    },
-    {
-     "id": "buildpart-stairs",
-     "longest.min": 0.8,
-     "longest.max": 2,
-     "grid": true,
-     "children": [
-      {
-       "id": "buildpart-stairs-curved",
-       "longest.min": 1,
-       "longest.max": 1.6
-      },
-      {
-       "id": "buildpart-stairs-open",
-       "longest.min": 0.5,
-       "longest.max": 3,
-       "thin.min": 0.012
-      },
-      {
-       "id": "buildpart-stairs-step",
-       "longest.min": 0.5,
-       "longest.max": 1.2
-      }
-     ]
-    },
-    {
-     "id": "buildpart-pillar",
-     "longest.min": 0.6,
-     "longest.max": 2,
-     "scale": {
-      "small": 0.5,
-      "big": 2
-     },
-     "grid": true
-    },
-    {
-     "id": "buildpart-fixture",
-     "longest.min": 0.35,
-     "longest.max": 0.8,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "thin.min": 0.012,
-     "band.textile-cloth": [
-      "sienna"
-     ],
-     "children": [
-      {
-       "id": "buildpart-fixture-cabinet",
-       "longest.min": 0.4,
-       "longest.max": 0.6,
-       "scale": {
-        "small": {
-         "longest.min": 0.25,
-         "longest.max": 0.4
-        }
-       }
-      },
-      {
-       "id": "buildpart-fixture-bath",
-       "longest.min": 0.9,
-       "longest.max": 1.2
-      },
-      {
-       "id": "buildpart-fixture-toilet",
-       "children": [
-        {
-         "id": "buildpart-fixture-toilet-toilet",
-         "longest.min": 0.35,
-         "longest.max": 0.5
-        },
-        {
-         "id": "buildpart-fixture-toilet-roll",
-         "longest.min": 0.1,
-         "longest.max": 0.2,
-         "thin.min": 0.005
-        }
-       ]
-      },
-      {
-       "id": "buildpart-fixture-shower",
-       "longest.min": 0.7,
-       "longest.max": 1.2,
-       "seethrough": true
-      },
-      {
-       "id": "buildpart-fixture-sink",
-       "longest.min": 0.4,
-       "longest.max": 0.9
-      },
-      {
-       "id": "buildpart-fixture-counter",
-       "longest.min": 0.35,
-       "longest.max": 1.2
-      },
-      {
-       "id": "buildpart-fixture-towelrail",
-       "longest.min": 0.25,
-       "longest.max": 0.5
-      },
-      {
-       "id": "buildpart-fixture-towelroll",
-       "longest.min": 0.2,
-       "longest.max": 0.4,
-       "thin.min": 0.005
-      },
-      {
-       "id": "buildpart-fixture-fireplace",
-       "longest.min": 0.4,
-       "longest.max": 1,
-       "seethrough": true
-      },
-      {
-       "id": "buildpart-fixture-awning",
-       "longest.min": 1,
-       "longest.max": 1.8
       }
      ]
     }
@@ -3716,20 +3758,15 @@
        ]
       },
       {
-       "id": "portable-light-fire",
-       "longest.min": 0.05,
-       "longest.max": 0.8,
-       "thin.min": 0.005,
-       "children": [
-        {
-         "id": "portable-light-fire-campfire"
-        }
-       ]
-      },
-      {
        "id": "portable-light-worklight",
        "longest.min": 0.35,
        "longest.max": 0.8
+      },
+      {
+       "id": "portable-light-campfire",
+       "longest.min": 0.05,
+       "longest.max": 0.8,
+       "thin.min": 0.005
       }
      ]
     }
