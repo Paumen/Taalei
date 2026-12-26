@@ -63,6 +63,7 @@
       "metal-gold",
       "metal-copper"
      ],
+     "thin.min": 0.012,
      "children": [
       {
        "id": "actor-worn-armor",
@@ -175,8 +176,7 @@
         "basalt"
        ]
       }
-     ],
-     "thin.min": 0.012
+     ]
     }
    ]
   },
@@ -514,6 +514,7 @@
    "tpu.max": 5000,
    "longest.min": 1,
    "longest.max": 3,
+   "thin.min": 0.012,
    "children": [
     {
      "id": "infra-marker",
@@ -1136,8 +1137,7 @@
      "thin.min": 0.012,
      "tpu.max": 2500
     }
-   ],
-   "thin.min": 0.012
+   ]
   },
   {
    "id": "building",
@@ -1450,7 +1450,8 @@
         {
          "id": "building-part-fixture-bath",
          "longest.min": 0.9,
-         "longest.max": 1.2
+         "longest.max": 1.2,
+         "surface": 0.25
         },
         {
          "id": "building-part-fixture-toilet",
@@ -1458,7 +1459,8 @@
           {
            "id": "building-part-fixture-toilet-toilet",
            "longest.min": 0.35,
-           "longest.max": 0.5
+           "longest.max": 0.5,
+           "surface": 0.2
           },
           {
            "id": "building-part-fixture-toilet-roll",
@@ -1477,12 +1479,14 @@
         {
          "id": "building-part-fixture-sink",
          "longest.min": 0.4,
-         "longest.max": 0.9
+         "longest.max": 0.9,
+         "surface": 0.35
         },
         {
          "id": "building-part-fixture-counter",
          "longest.min": 0.35,
-         "longest.max": 1.2
+         "longest.max": 1.2,
+         "surface": 0.35
         },
         {
          "id": "building-part-fixture-towelrail",
@@ -1561,7 +1565,10 @@
         {
          "id": "nondurable-food-baked-pie",
          "high.min": 0.05,
-         "high.max": 0.1
+         "high.max": 0.1,
+         "band": [
+          "camel"
+         ]
         },
         {
          "id": "nondurable-food-baked-cake",
@@ -1614,12 +1621,19 @@
           {
            "id": "nondurable-food-baked-pastry-waffle",
            "longest.min": 0.15,
-           "longest.max": 0.2
+           "longest.max": 0.2,
+           "band": [
+            "camel",
+            "amber"
+           ]
           },
           {
            "id": "nondurable-food-baked-pastry-croissant",
            "longest.min": 0.2,
-           "longest.max": 0.25
+           "longest.max": 0.25,
+           "band": [
+            "camel"
+           ]
           },
           {
            "id": "nondurable-food-baked-pastry-cupcake",
@@ -1633,7 +1647,10 @@
           {
            "id": "nondurable-food-baked-pastry-pancake",
            "longest.min": 0.3,
-           "longest.max": 0.35
+           "longest.max": 0.35,
+           "band": [
+            "camel"
+           ]
           },
           {
            "id": "nondurable-food-baked-pastry-cookie",
@@ -1645,7 +1662,11 @@
         {
          "id": "nondurable-food-baked-grain",
          "longest.min": 0.05,
-         "longest.max": 0.45
+         "longest.max": 0.45,
+         "band": [
+          "tan",
+          "ivory"
+         ]
         }
        ]
       },
@@ -1750,43 +1771,73 @@
           {
            "id": "nondurable-food-produce-vegetable-eggplant",
            "longest.min": 0.25,
-           "longest.max": 0.3
+           "longest.max": 0.3,
+           "band": [
+            "slate"
+           ]
           },
           {
            "id": "nondurable-food-produce-vegetable-leafy",
            "longest.min": 0.15,
            "longest.max": 0.35,
-           "thin.min": 0.005
+           "thin.min": 0.005,
+           "band": [
+            "moss"
+           ]
           },
           {
            "id": "nondurable-food-produce-vegetable-onion",
            "longest.min": 0.1,
-           "longest.max": 0.15
+           "longest.max": 0.15,
+           "band": [
+            "ivory",
+            "taupe",
+            "sienna"
+           ]
           },
           {
            "id": "nondurable-food-produce-vegetable-pepper",
            "longest.min": 0.1,
-           "longest.max": 0.15
+           "longest.max": 0.15,
+           "band": [
+            "sienna",
+            "hunter",
+            "amber"
+           ]
           },
           {
            "id": "nondurable-food-produce-vegetable-broccoli",
            "longest.min": 0.15,
-           "longest.max": 0.2
+           "longest.max": 0.2,
+           "band": [
+            "hunter"
+           ]
           },
           {
            "id": "nondurable-food-produce-vegetable-corn",
            "longest.min": 0.15,
-           "longest.max": 0.2
+           "longest.max": 0.2,
+           "band": [
+            "amber"
+           ]
           },
           {
            "id": "nondurable-food-produce-vegetable-potato",
            "longest.min": 0.15,
-           "longest.max": 0.2
+           "longest.max": 0.2,
+           "band": [
+            "tan",
+            "camel"
+           ]
           },
           {
            "id": "nondurable-food-produce-vegetable-root",
            "longest.min": 0.15,
            "longest.max": 0.3,
+           "band": [
+            "sienna",
+            "ivory"
+           ],
            "children": [
             {
              "id": "nondurable-food-produce-vegetable-root-carrot",
@@ -1866,11 +1917,18 @@
              "longest.max": 0.9
             }
            },
+           "band": [
+            "nickel",
+            "azure"
+           ],
            "children": [
             {
              "id": "nondurable-food-animal-seafood-fish-fillet",
              "longest.min": 0.45,
-             "longest.max": 0.7
+             "longest.max": 0.7,
+             "band": [
+              "terracotta"
+             ]
             }
            ]
           }
@@ -2024,7 +2082,8 @@
          "longest.max": 1.6
         }
        },
-       "thin.min": 0.005
+       "thin.min": 0.005,
+       "surface": 0.35
       },
       {
        "id": "device-householdappliance-oven",
@@ -2669,6 +2728,7 @@
        "id": "householdfurnishing-furniture-bed",
        "longest.min": 0.7,
        "longest.max": 1.2,
+       "surface": 0.22,
        "children": [
         {
          "id": "householdfurnishing-furniture-bed-king",
@@ -2686,6 +2746,7 @@
        "id": "householdfurnishing-furniture-table",
        "high.min": 0.3,
        "high.max": 0.4,
+       "surface": 0.35,
        "children": [
         {
          "id": "householdfurnishing-furniture-table-square",
@@ -2700,7 +2761,8 @@
         {
          "id": "householdfurnishing-furniture-table-side",
          "high.min": 0.3,
-         "high.max": 0.35
+         "high.max": 0.35,
+         "surface": 0.3
         },
         {
          "id": "householdfurnishing-furniture-table-desk",
@@ -2710,7 +2772,8 @@
         {
          "id": "householdfurnishing-furniture-table-coffee",
          "high.min": 0.2,
-         "high.max": 0.3
+         "high.max": 0.3,
+         "surface": 0.25
         }
        ]
       },
@@ -2726,6 +2789,7 @@
          "id": "householdfurnishing-furniture-seating-chair",
          "longest.min": 0.35,
          "longest.max": 0.5,
+         "surface": 0.2,
          "children": [
           {
            "id": "householdfurnishing-furniture-seating-chair-desk",
@@ -2742,22 +2806,26 @@
         {
          "id": "householdfurnishing-furniture-seating-sofa",
          "high.min": 0.35,
-         "high.max": 0.5
+         "high.max": 0.5,
+         "surface": 0.2
         },
         {
          "id": "householdfurnishing-furniture-seating-stool",
          "longest.min": 0.2,
          "longest.max": 0.3,
+         "surface": 0.2,
          "children": [
           {
            "id": "householdfurnishing-furniture-seating-stool-bar",
            "longest.min": 0.35,
-           "longest.max": 0.5
+           "longest.max": 0.5,
+           "surface": 0.35
           },
           {
            "id": "householdfurnishing-furniture-seating-stool-foot",
            "longest.min": 0.2,
-           "longest.max": 0.6
+           "longest.max": 0.6,
+           "surface": 0
           }
          ]
         },
@@ -2765,6 +2833,7 @@
          "id": "householdfurnishing-furniture-seating-bench",
          "high.min": 0.25,
          "high.max": 0.6,
+         "surface": 0.2,
          "children": [
           {
            "id": "householdfurnishing-furniture-seating-bench-backrest",
@@ -3733,6 +3802,7 @@
        "longest.max": 3
       }
      },
+     "thin.min": 0.012,
      "children": [
       {
        "id": "portable-ladder-steel",
@@ -3745,8 +3815,7 @@
         }
        }
       }
-     ],
-     "thin.min": 0.012
+     ]
     },
     {
      "id": "portable-light",

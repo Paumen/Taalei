@@ -129,6 +129,9 @@ else {
 }
 block('size', size);
 
+const surface = checks.kindFields.get(kind).surface;
+if (surface?.value) block('surface', [`seat or top at ${surface.value} ± ${VARS.surface.tolerance}  (G33, ${surface.from}); not checked with ${VARS.surface.exemptTags.join(', ')}`]);
+
 const tpu = kindLimits['tpu.max'];
 const tpuFactor = tags.reduce((p, t) => p * (VARS.tpu.tagFactors[t] ?? 1), 1);
 const factors = Object.entries(VARS.tpu.tagFactors).map(([t, f]) => `${t} ×${f}`).join(', ');

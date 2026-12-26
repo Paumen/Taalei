@@ -2,7 +2,7 @@
  "models": "catalog/build/catalog.json",
  "golden": { "workfiles": "kits/workfiles", "minLongest": 0.05, "texture": "Textures/colormap.png", "atlas": { "cols": 16, "rows": 4, "eps": 0.001 }, "maxCalls": 1, "except": { "R01": ["specials-shared"], "R07": ["glass-transparent", "animation"], "R08": ["glass-transparent"], "R09": ["glass-transparent", "glow", "animation", "tba"] } },
  "glass": { "tag": "glass-transparent", "band": "glass", "name": "glass", "material": { "baseColor": [0.45, 0.58, 0.65], "alpha": 0.25, "metallic": 0, "roughness": 0.5 } },
- "glow": { "tag": "special-emissive", "band": "amber", "name": "glow" },
+ "glow": { "tag": "special-emissive", "band": "amber", "name": "glow", "minTone": 0.02 },
  "kinds": "lint/kinds.json",
  "materials": "lint/materials.json",
  "measures": "lint/measures.json",
@@ -22,6 +22,13 @@
  "tpu": { "exemptTags": ["plural"], "tagFactors": { "hero": 2 } },
  "tris": { "max": 5000, "exemptKinds": ["specials-set-building"], "exemptTags": [], "tagFactors": { "hero": 2 } },
  "sides": { "max": 32, "exemptTags": ["hero"] },
+ "surface": { "tolerance": 0.03, "minShare": 0.25, "minUp": 0.85, "exemptTags": ["comp", "plural", "pickup", "broken", "piece", "scale-small", "scale-big", "mounted"],
+  "exemptModels": ["kay-dun-2/bed-floor", "ken-nature/bed-floor", "ken-survival/bedroll", "m3-base/folded-chair-01", "m3-base/folded-chair-02", "rgp-medieval/market-table-2", "rgp-medieval/market-table-4", "styloo-school/urinal"] },
+ "grid": {
+  "tolerance": 0.2,
+  "flatKinds": ["building-part-floor", "building-part-roof", "infra-route-tunnel", "device-mechanical-contraption-trap", "resource-material-metal-grate"]
+ },
+ "variantTypes": { "maatvariant": "D08", "color-variant": "D09" },
  "mat": {
   "exemptKinds": ["specials-set"],
   "ignoreMaterials": ["special"]
