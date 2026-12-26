@@ -15,7 +15,9 @@ at that spot and gives the new radius as a multiple of the old one, "clear"
 takes out old eyes first: [reach in % of the length, colormap cells], "paint"
 keeps the old eye's surface and gives it the skin colour, "pieces" replaces the
 two loose pieces in that colormap cell, wherever they sit, "rim" adds a lighter
-edge for dark faces, "hug" lets a flat eye follow the curve of the skin. Models
+edge for dark faces, "hug" lets a flat eye follow the curve of the skin,
+"ahead" replaces "at" for eyes that look forward: [% of the half width from the
+middle, % of the height from the top], found from the front. Models
 that already have eyes from this tool are skipped. Works on models with one mesh
 and one primitive; on a skinned model the eyes move with the skin they sit on.`;
 
@@ -75,6 +77,11 @@ function outside(tris, side, y, z, far) {
   return hit && { p: [side * (far - hit.t), y, z], tri: hit.tri };
 }
 
+function facing(tris, x, y, far) {
+  const hit = crossings(tris, [x, y, far], [0, 0, -1]).sort((a, b) => a.t - b.t)[0];
+  return hit && { p: [x, y, far - hit.t], tri: hit.tri };
+}
+
 function patch(tris, seed) {
   const key = (v) => v.p.map((x) => Math.round(x * 1e5)).join(), cell = cellOf(seed);
   const found = new Set([seed]), seen = new Set(seed.map(key));
@@ -95,7 +102,8 @@ const boundsOf = (points) => [Math.min, Math.max].map((f) => [0, 1, 2].map((k) =
 function place(tris, look, spec) {
   const [lo, hi] = boundsOf(tris.flatMap((t) => t.map((v) => v.p)));
   const long = hi[2] - lo[2], far = Math.max(Math.abs(lo[0]), hi[0]) + long;
-  const [front, down] = spec.at ?? [0, 0], z = hi[2] - (long * front) / 100, y = hi[1] - ((hi[1] - lo[1]) * down) / 100;
+  const [front, down] = spec.at ?? [0, spec.ahead?.[1] ?? 0], z = hi[2] - (long * front) / 100, y = hi[1] - ((hi[1] - lo[1]) * down) / 100;
+  const find = (list, side) => (spec.ahead ? facing(list, (side * hi[0] * spec.ahead[0]) / 100, y, far) : outside(list, side, y, z, far));
   const gone = new Set(), painted = [], eyes = [], pieces = [];
   for (const tri of spec.pieces ? tris : []) {
     if (cellOf(tri) === spec.pieces && !pieces.some((s) => s.has(tri))) pieces.push(patch(tris, tri));
@@ -104,9 +112,9 @@ function place(tris, look, spec) {
   pieces.sort((a, b) => middle(b) - middle(a));
   if (spec.pieces && pieces.length !== 2) throw new Error(`${pieces.length} pieces in that cell, not 2`);
   for (const side of [1, -1]) {
-    const own = pieces[side > 0 ? 0 : 1], spot = own ? { p: [...own][0][0].p, tri: [...own][0] } : outside(tris, side, y, z, far);
+    const own = pieces[side > 0 ? 0 : 1], spot = own ? { p: [...own][0][0].p, tri: [...own][0] } : find(tris, side);
     if (!spot) throw new Error('no surface at that spot');
-    let centre = spot.p, r = (long * spec.size) / 100, skin = cellOf(spot.tri);
+    let ground = spot.tri, centre = spot.p, r = (long * spec.size) / 100, skin = cellOf(spot.tri);
     let old = own ?? (spec.replace && !spec.clear && patch(tris, spot.tri));
     if (spec.clear) {
       const [reach, ...cells] = spec.clear, mid = (t) => [0, 1, 2].map((k) => (t[0].p[k] + t[1].p[k] + t[2].p[k]) / 3);
@@ -114,7 +122,8 @@ function place(tris, look, spec) {
       old.forEach((t) => gone.add(t));
       if (!spec.replace) {
         tris = tris.filter((t) => !old.has(t));
-        const bare = outside(tris, side, y, z, far);
+        const bare = find(tris, side);
+        ground = bare.tri;
         centre = bare.p;
         skin = cellOf(bare.tri);
       }
@@ -135,6 +144,9 @@ function place(tris, look, spec) {
     if (look.ball) {
       face = norm([side * look.face[0], look.face[1], look.face[2]]);
       centre = [centre[0] + side * look.out * r, centre[1] + look.up * r, centre[2]];
+    } else if (spec.ahead) {
+      const [a, b, c] = ground.map((v) => v.p);
+      face = norm(cross(sub(b, a), sub(c, a)));
     } else {
       const around = Array.from({ length: 12 }, (_, k) => outside(tris, side, y + Math.sin((k / 6) * Math.PI) * r, z + Math.cos((k / 6) * Math.PI) * r, far)?.p)
         .map((p) => (p && Math.abs(p[0] - centre[0]) < 1.5 * r ? p : null));
