@@ -52,7 +52,7 @@ A model enters a top-level kind, or any kind under it, only if it passes that ki
 | `T21` | `handheldtool`, except `handheldtool-weapon-munition` | It has a grip. |
 | `T22` | `handheldtool`, except `handheldtool-weapon-munition` | It is at least twice as long as a Taalei character's hand. |
 | `T24` | `householdfurnishing` | It is a household item. |
-| `T25` | `householdfurnishing`, except `householdfurnishing-decor` and `householdfurnishing-writing` | In the real world, most things of its kind are in a house. |
+| `T25` | `householdfurnishing` | In the real world, most things of its kind are in a house. |
 | `T26` | `building` | It is fixed. |
 
 ### Building tests

@@ -247,7 +247,7 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 | `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
 | `M24` | `kind:infra-vehicle-water` | `part:sail` | is | `textile-cloth:` |
 | `M25` | `kind:infra-vehicle-water` | `mat:wood` | min | 2 |
-| `M28` | `kind:householdfurnishing-writing-document-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
+| `M28` | `kind:writing-document-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
 | `M35` | `kind:building-part-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
 | `M38` | `kind:building-part-wall \| kind:building-part-floor \| kind:resource-material-stone-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
@@ -302,8 +302,8 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B40` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:infra-vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
 | `B43` | `kind:portable-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
-| `B46` | `kind:householdfurnishing-writing-document-scroll` | `part:text` | is | `slate` |
-| `B47` | `kind:householdfurnishing-writing-document-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
+| `B46` | `kind:writing-document-scroll` | `part:text` | is | `slate` |
+| `B47` | `kind:writing-document-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
 | `B51` | `kind:nature-flora & !kind:nature-flora-tree & !kind:nature-flora-fungi \| kind:nature-flora & kind:nature-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
 | `B55` | `kind:nature-flora-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
 | `B57` | `*` | `part:dried stalk` | is | `taupe` |
