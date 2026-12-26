@@ -122,7 +122,7 @@ Run `node lint/measures.mjs [row ids]`; `--help` says how the fields are measure
 
 ### 2.3 Size and budget
 
-`kind:specials-set`, `kind:building-work-commercial-skyscraper` and `kind:infra-route-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`). Of these, only `kind:specials-set-building` is exempt from `tris.max`.
+`kind:specials-set`, `kind:building-whole-work-commercial-skyscraper` and `kind:infra-route-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`). Of these, only `kind:specials-set-building` is exempt from `tris.max`.
 
 Limits sit on the kind in `lint/kinds.json`: `high` or `longest` min and max, and `tpu.max` (`D02`). A `scale-small` or `scale-big` model is held to its kind's `scale`. A kit far off the middle of its kinds' ranges is reported as a kit size. `node lint/size.mjs --help` and `node lint/tpu.mjs --help` say how each is read.
 
@@ -179,7 +179,7 @@ Rule of thumb for a model's size against real life:
 | large, 4–6 m: car, small boat, cargo container | × 0.3 |
 | huge, from about 8 m: tree, plane, ship, street light | × 0.2 |
 
-**`P10`** — Building parts share one size system. They are buildpart walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and stairs, platforms and ramps.
+**`P10`** — Building parts share one size system. They are building-part walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and stairs, platforms and ramps.
 
 - A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
 - Parts sit on the grid steps (`T13`).
@@ -208,10 +208,10 @@ The kind tree, how it may change and how a model gets its kind: `docs/kinds.md` 
 | `T03` | `*` | — | `tags` | is | the artist tag from the kit, only for artists with several kits adopted |
 | `T04` | `tag:plural` | — | model | is | several instances of one thing in one model |
 | `T05` | `mat:special` | — | `specialWhy` | not | empty |
-| `T07` | `kind:building` | — | `storeys` | is | the storeys read from the model, in steps of 0.5; mandatory, and the only size a building is held to |
+| `T07` | `kind:building-whole` | — | `storeys` | is | the storeys read from the model, in steps of 0.5; mandatory, and the only size a building is held to |
 | `T12` | a kind with `scale` in `lint/kinds.json` | — | `scale` | is | `scale-small` for a clearly smaller version (half, low, short, small), `scale-big` for a clearly bigger one (double, high, long, tall); none for the regular size. A new split on size may be an attribute as well as a kind |
 | `T13` | `D06` in a kit of `lint/grid.json` | — | `grid` | is | its size on the building grid in steps of 0.5, as `grid-2x1` |
-| `T14` | `kind:building` | — | `style` | is | one of `style-early-medieval`, `style-high-medieval`, `style-medieval`, `style-castle`, `style-classic`, `style-farmstead`, `style-modern`, `style-scifi`, `style-desert`, `style-other` |
+| `T14` | `kind:building-whole` | — | `style` | is | one of `style-early-medieval`, `style-high-medieval`, `style-medieval`, `style-castle`, `style-classic`, `style-farmstead`, `style-modern`, `style-scifi`, `style-desert`, `style-other` |
 
 - **`T06`** — A `tag:pickup` model is deliberately scaled differently when found and when collected, and is exempt from size rules.
 - **`T07`** — Storeys read from door height, wall bands and floor lines; a room in the roof is half a step. Where they do not read, take the height against the kit's own storeyed buildings. Not on `comp`, `plural`, `pickup`, `broken` and `piece`.
@@ -249,8 +249,8 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 | `M25` | `kind:vehicle-water` | `mat:wood` | min | 2 |
 | `M28` | `kind:householdfurnishing-writing-document-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
 | `M32` | `*` sticks, unworked poles | model | is | `bark` |
-| `M35` | `kind:buildpart-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
-| `M38` | `kind:buildpart-wall \| kind:buildpart-floor \| kind:resource-material-stone-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
+| `M35` | `kind:building-part-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
+| `M38` | `kind:building-part-wall \| kind:building-part-floor \| kind:resource-material-stone-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
 
 ### 4.3 See-through glass
 
@@ -294,10 +294,10 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
-| `B32` | `kind:food` fish | model | is | `nickel`, `basalt`, `slate`, `azure`, `amber` |
-| `B35` | `kind:food-produce-vegetable & !carrot & !pumpkin` | model | is | `moss` |
-| `B37` | `kind:food-baked-grain & !wheat & !straw \| kind:food-baked` | model | is | `tan`, `camel`, `chestnut` |
-| `B38` | `kind:food-baked-grain` wheat, straw | model | is | `tan` |
+| `B32` | `kind:nondurable-food` fish | model | is | `nickel`, `basalt`, `slate`, `azure`, `amber` |
+| `B35` | `kind:nondurable-food-produce-vegetable & !carrot & !pumpkin` | model | is | `moss` |
+| `B37` | `kind:nondurable-food-baked-grain & !wheat & !straw \| kind:nondurable-food-baked` | model | is | `tan`, `camel`, `chestnut` |
+| `B38` | `kind:nondurable-food-baked-grain` wheat, straw | model | is | `tan` |
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
 | `B40` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
 | `B42` | `kind:vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
@@ -317,15 +317,15 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B61` | `kind:nature-flora-tree & !kind:nature-flora-tree-conifer & !kind:nature-flora-tree-palm` | foliage | as `B59`, per canopy blob, to 0.85 at its bottom |
 | `B60` `B62` | the trees of `B59` and `B61` | trunk; for `B62` also branch | UV 0.80 where the foliage starts to 0.20 at the base |
 | `B63` | `kind:nature-terrain-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
-| `B64` `B65` `B66` | `kind:building`; `kind:buildpart-wall \| kind:infra-barrier-wall`; `kind:vehicle` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
-| `B67` `B68` `B69` | `kind:buildpart-roof`; `kind:infra-barrier-fence`; `kind:buildpart-wall-door \| kind:infra-route-platform-stilt \| kind:buildpart-pillar \| kind:buildpart-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
+| `B64` `B65` `B66` | `kind:building-whole`; `kind:building-part-wall \| kind:infra-barrier-wall`; `kind:vehicle` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
+| `B67` `B68` `B69` | `kind:building-part-roof`; `kind:infra-barrier-fence`; `kind:building-part-wall-door \| kind:infra-route-platform-stilt \| kind:building-part-pillar \| kind:building-part-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
 | `B70` `B74` | `kind:nature-flora & !kind:nature-flora-tree & !kind:nature-flora-fungi & !kind:nature-fauna-coral`; `kind:nature-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
 | `B71` | `kind:nature-flora-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
 | `B72` | as `B71` | stem | dark under the cap to light at the base |
 | `B73` | `kind:nature-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
 | `B75` | `kind:nature-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
 | `B76` | `kind:nature-fauna-fish \| kind:nature-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
-| `B77` | `kind:buildpart-roof`, and the roof of `kind:building` and `kind:portable-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
+| `B77` | `kind:building-part-roof`, and the roof of `kind:building-whole` and `kind:portable-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
 | `B78` | `kind:container-vessel-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
 
 - **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run light at the top to dark at the eave, flat pieces take one tone, faces under the roof are darkest; values in `roof-tone.mjs --help`.

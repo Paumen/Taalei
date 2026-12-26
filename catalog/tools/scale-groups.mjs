@@ -38,7 +38,7 @@ const limitsOf = (kind, scale) => {
 const SCALE_TABS = [
   {
     id: 'obj-gen', name: 'Obj gen', file: 'scale-obj-gen.html',
-    branches: ['container-kitchenware-plate', 'container-kitchenware-bowl', 'container-kitchenware-condiment', 'container-kitchenware-serving', 'container-kitchenware-drinkware', 'container-kitchenware-kettle', 'container-kitchenware-board', 'container-kitchenware-block', 'container-kitchenware-pan', 'container-kitchenware-cookpot', 'buildpart-fixture-fireplace', 'buildpart-fixture-sink', 'buildpart-fixture-towelroll', 'householdfurnishing-furniture-seating-bench', 'householdfurnishing-light-lantern', 'householdfurnishing', 'buildpart-fixture-counter', 'buildpart-fixture-towelrail', 'householdfurnishing-light-wall', 'householdfurnishing-light-ceiling', 'buildpart-fixture-cabinet', 'buildpart-fixture-toilet', 'buildpart-fixture-bath', 'householdfurnishing-furniture-mirror', 'buildpart-fixture-shower', 'buildpart-fixture-towelrail', 'householdfurnishing-decor', 'infra-monument-statue', 'food',
+    branches: ['container-kitchenware-plate', 'container-kitchenware-bowl', 'container-kitchenware-condiment', 'container-kitchenware-serving', 'container-kitchenware-drinkware', 'container-kitchenware-kettle', 'container-kitchenware-board', 'container-kitchenware-block', 'container-kitchenware-pan', 'container-kitchenware-cookpot', 'building-part-fixture-fireplace', 'building-part-fixture-sink', 'nondurable-nonfood-towelroll', 'householdfurnishing-furniture-seating-bench', 'householdfurnishing-light-lantern', 'householdfurnishing', 'building-part-fixture-counter', 'building-part-fixture-towelrail', 'householdfurnishing-light-wall', 'householdfurnishing-light-ceiling', 'building-part-fixture-cabinet', 'building-part-fixture-toilet', 'building-part-fixture-bath', 'householdfurnishing-furniture-mirror', 'building-part-fixture-shower', 'building-part-fixture-towelrail', 'householdfurnishing-decor', 'infra-monument-statue', 'nondurable',
       'resource', 'resource-material-metal-raw', 'resource-material-metal-ingot', 'resource-material-metal-key', 'specials-symbol', 'specials-shared', 'device-mechanical-instrument-musical', 'handheldtool-utensil', 'device-mechanical-instrument'],
   },
   { id: 'container', name: 'Obj container', file: 'scale-obj-container.html', branches: ['container'] },
@@ -47,12 +47,12 @@ const SCALE_TABS = [
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
     branches: ['actor', 'handheldtool', 'sweep-target', 'device-mechanical-forge',
       'device-mechanical-instrument-measuring-scale', 'device-mechanical-instrument-measuring-optic', 'resource-material-metal', 'resource-material-lever', 'resource-material-electrical', 'resource-material-wheel', 'resource-material-fastener', 'resource-material-tap', 'resource-material-beam', 'resource-material-metal-bar', 'resource-material-textile-rope', 'resource-material-textile-cloth',
-      'resource-currency', 'householdfurnishing-writing', 'resource-careproduct', 'portable',
+      'resource-currency', 'householdfurnishing-writing', 'nondurable-nonfood-care', 'nondurable-nonfood-fire', 'portable',
       'device-mechanical-contraption-trap', 'device', 'sports'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building', 'infra', 'device-mechanical-contraption', 'householdfurnishing-writing-board', 'device-machine-work-line', 'infra-route-road', 'infra-route-path', 'infra-route-track', 'infra-route-bridge', 'resource-material-metal-pipe', 'sports-play-playground', 'infra-route-platform-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'buildpart-fixture', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',
-    'infra-marker-sign', 'infra-marker-banner', 'infra-monument-plinth', 'infra-monument-totem', 'infra-monument-altar', 'infra-monument-grave', 'infra-monument-fountain', 'buildpart-fixture-fireplace'] },
-  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['buildpart-roof-chimney', 'buildpart-wall-window', 'buildpart-pillar', 'infra-route-tunnel', 'device-mechanical-contraption-puzzle', 'infra-route-ramp', 'buildpart-wall-door', 'infra-barrier-gate', 'buildpart-floor', 'buildpart-roof', 'buildpart-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'buildpart-wall-doorway', 'buildpart-stairs', 'portable-ladder', 'infra-route-platform'] },
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building', 'infra', 'device-mechanical-contraption', 'householdfurnishing-writing-board', 'device-machine-work-line', 'infra-route-road', 'infra-route-path', 'infra-route-track', 'infra-route-bridge', 'resource-material-metal-pipe', 'sports-play-playground', 'infra-route-platform-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'building-part-fixture', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',
+    'infra-marker-sign', 'infra-marker-banner', 'infra-monument-plinth', 'infra-monument-totem', 'infra-monument-altar', 'infra-monument-grave', 'infra-monument-fountain', 'building-part-fixture-fireplace'] },
+  { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['building-part-roof-chimney', 'building-part-wall-window', 'building-part-pillar', 'infra-route-tunnel', 'device-mechanical-contraption-puzzle', 'infra-route-ramp', 'building-part-wall-door', 'infra-barrier-gate', 'building-part-floor', 'building-part-roof', 'building-part-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'building-part-wall-doorway', 'building-part-stairs', 'portable-ladder', 'infra-route-platform'] },
   { id: 'nature-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['nature-flora'] },
   { id: 'env-gen', name: 'Env gen', file: 'scale-env-gen.html', branches: ['nature'] },
 ];
@@ -70,13 +70,13 @@ const tabOf = (kind) => {
 };
 
 const TOP_VIEW = new Set(['container-kitchenware-plate', 'householdfurnishing-softfurnishing-rug', 'householdfurnishing-softfurnishing-mat',
-  'buildpart-floor', 'nature-remains', 'nature-terrain-ground']);
+  'building-part-floor', 'nature-remains', 'nature-terrain-ground']);
 
 export const byLongest = (kind) => ownLongest(kind) && !TOP_VIEW.has(kind);
 
 const SHORT_RULER = new Set(['nature-terrain-rock-pebble', 'nature-remains-deadwood-branch',
   'nature-flora-plant-flower', 'nature-flora-plant-grass', 'nature-flora-fungi', 'container-vessel-bottle',
-  'container-bulkcontainer-box-chest', 'container-carried-bucket', 'food',
+  'container-bulkcontainer-box-chest', 'container-carried-bucket', 'nondurable-food',
   'handheldtool-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
 const SHORT_RULER_BRANCHES = ['resource-currency', 'householdfurnishing-writing-document-scroll', 'resource-material-metal-key', 'householdfurnishing-writing-document-book', 'handheldtool-utensil'];
