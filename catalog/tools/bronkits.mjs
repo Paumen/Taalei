@@ -268,6 +268,7 @@ export const BRONKITS = [
   { map: 'Cozy_Music_Kit_grab3d', naam: 'Cozy Music Kit (grab3d)', kit: 'cozy-music', source: 'grab', formaat: 'glb' },
   { map: 'Low_Poly_Animals_grab3d', naam: 'Low Poly Animals (grab3d)', kit: 'grab-animals', source: 'grab', formaat: 'glb' },
   { map: 'Animated_Animal_Pack', naam: 'Animated Animal Pack', kit: 'quat-animals', source: 'qua', formaat: 'glb' },
+  { map: 'Farm_Animals_Pack_by_Quaternius_OBJ', naam: 'Farm Animals Pack', kit: 'quat-animals-2', source: 'qua', formaat: 'obj' },
   { map: 'Low_Poly_WW2_German_Tanks', naam: 'Low Poly WW2 German Tanks', kit: 'ww2-tanks', formaat: 'fbx', alleMappen: true },
   { map: 'Melee_Weapons', naam: 'Melee Weapons', kit: 'melee-weapons', formaat: 'fbx', splitsPerMesh: true, schaalPerFormaat: { fbx: 0.01 } },
 ];

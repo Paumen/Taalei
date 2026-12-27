@@ -58,6 +58,9 @@ A config is a JSON object:
 - `binnenstebuiten: false` skips turning faces that a ray test reads as inside
   out; for sources whose own normals are right and whose parts overlap, where
   the ray test flips good faces. A row may set its own.
+- `sourceWinding: true` keeps the source's corner order instead of turning each
+  triangle to its source normals; for closed sources whose smoothed normals point
+  away from thin slivers. Set it with `binnenstebuiten: false`. A row may set its own.
 - `glb`: a row's own source glb, read in place of the pack's model (path from
   the config file); the pack's `texture-map.json` is skipped for it. Made by
   `kleurvlakken.py` for textured sources whose painted colour borders ignore the

@@ -1292,5 +1292,11 @@ window.KENNEY_KITS = [
   "url": "https://grab3d.com/models/animals/",
   "licenseLabel": "CC0 1.0",
   "note": "The low poly animals of grab3d, AI-assisted models recoloured onto the colormap."
+ },
+ {
+  "slug": "quat-animals-2",
+  "url": "https://quaternius.com/",
+  "licenseLabel": "CC0",
+  "note": "Quaternius; Farm Animals Pack (June 2018)."
  }
 ]

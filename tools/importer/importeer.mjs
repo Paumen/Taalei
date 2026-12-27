@@ -180,7 +180,7 @@ function cutAlongV(corners, cuts) {
   return pieces.flatMap((poly) => poly.slice(2).map((_, i) => [poly[0], poly[i + 1], poly[i + 2]]));
 }
 
-function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepakt, monsters = 1, cuts = [], { rijen = 4, binnenstebuiten = true, eigen = false } = {}) {
+function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepakt, monsters = 1, cuts = [], { rijen = 4, binnenstebuiten = true, sourceWinding = false, eigen = false } = {}) {
   const eigenMap = dirname(join(wortel, model.bestand ?? ''));
   const opNaam = new Map(
     alleBestanden(uitgepakt)
@@ -213,7 +213,7 @@ function bronVanModel(bronkit, uitgepakt, model, texturen = {}, wortel = uitgepa
     for (let t = 0; t < p.indices.length; t += 3) {
       const hoeken = [0, 1, 2].map((k) => punt(p, p.indices[t + k]));
       const volgorde = [0, 1, 2];
-      if (p.normalen) {
+      if (p.normalen && !sourceWinding) {
         const vlak = vlakNormaal(posities, ...hoeken);
         let langs = 0;
         for (let k = 0; k < 3; k++) {
@@ -549,6 +549,7 @@ for (const rij of config.modellen) {
   const bron = bronVanModel(bronkit, uitgepakt, model, config.texturen, wortel, config.monsters ?? 1, rij.cuts ?? config.cuts ?? [], {
     rijen: config.verloopRijen ?? 4,
     binnenstebuiten: rij.binnenstebuiten ?? config.binnenstebuiten ?? true,
+    sourceWinding: rij.sourceWinding ?? config.sourceWinding ?? false,
     eigen: Boolean(rij.glb),
   });
   const banden = { ...(config.banden ?? {}), ...(rij.banden ?? {}) };
