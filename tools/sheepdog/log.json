@@ -382098,5 +382098,2462 @@
    "m3-base/scroll-03: 710 tris, 400 of them in the four round knobs; looks fine, left as it is",
    "kay-tools/map-empty, m3-base/scroll-01 and scroll-02: fine, left as they are"
   ]
+ },
+ {
+  "kind": "nature-fauna",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "fs-terrain/beach-prop-starfish-a",
+    "before": "43b126f381f74eb94a0a3329730a93323a7d291d",
+    "tags": [
+     "nature-fauna-starfish"
+    ]
+   },
+   {
+    "id": "fs-terrain/beach-prop-starfish-b",
+    "before": "e0d68d4951eca6520c7cfbf937e3cb5a852c70b1",
+    "tags": [
+     "nature-fauna-starfish"
+    ]
+   },
+   {
+    "id": "grab-animals/crab",
+    "before": "f3a32ac7bbb94b52c3a0bbebeb959f66e43045ee",
+    "tags": [
+     "shell",
+     "nature-fauna"
+    ]
+   },
+   {
+    "id": "grab-animals/octopus",
+    "before": "823db3c2aae5a9f8c6f2794e08f80eaa34a88488",
+    "tags": [
+     "special-organic",
+     "nature-fauna-mollusc"
+    ]
+   },
+   {
+    "id": "mint/blue-ringed-octopus",
+    "before": "5998ad9c1e04e84926a97614caf8f8d56491e894",
+    "tags": [
+     "special-organic",
+     "nature-fauna-mollusc"
+    ]
+   },
+   {
+    "id": "mint/giant-pacific-octopus",
+    "before": "145b009b4b0cc45d38c62cc5889a64a8011335ca",
+    "tags": [
+     "special-organic",
+     "nature-fauna-mollusc"
+    ]
+   },
+   {
+    "id": "mint/spider-anatomy-model",
+    "before": "45184f4d888ac214ea5d2bccffde1cb7ac3a4ed5",
+    "tags": [
+     "hair",
+     "nature-fauna"
+    ]
+   },
+   {
+    "id": "natuur/starfish-bleached",
+    "before": "0e30fa52d65625dfce12d67463b50da9ab8276b4",
+    "tags": [
+     "nature-fauna-starfish"
+    ]
+   },
+   {
+    "id": "natuur/starfish-salmon",
+    "before": "4946bc49e4834c7d50da7ed0692356e8fe6faa16",
+    "tags": [
+     "nature-fauna-starfish"
+    ]
+   },
+   {
+    "id": "quat-enemies/spider",
+    "before": "8af3f3496eedf3d78a73592e57d2efbeeae45bd7",
+    "tags": [
+     "hair",
+     "nature-fauna",
+     "halloween",
+     "hero",
+     "scale-big"
+    ]
+   },
+   {
+    "id": "quat-fishing/worm",
+    "before": "652ffb0206337ddca75e0d6530b0945ca4629abe",
+    "tags": [
+     "nature-fauna"
+    ]
+   },
+   {
+    "id": "quat-ocean/crab",
+    "before": "00b45752d293f804b6d78f3776168e30486485d8",
+    "tags": [
+     "nature-fauna",
+     "tba"
+    ]
+   },
+   {
+    "id": "quat-ocean/lobster",
+    "before": "2965d1ed9f786395256af8cd243c03ff1e566843",
+    "tags": [
+     "nature-fauna",
+     "tba"
+    ]
+   },
+   {
+    "id": "quat-ocean/octopus",
+    "before": "1e469378a0753a20a6f2f9bad13324b9520eb1d7",
+    "tags": [
+     "nature-fauna-mollusc",
+     "tba"
+    ]
+   },
+   {
+    "id": "quat-ocean/squid",
+    "before": "dd19f58a99c5bd72a00665bc272e293958ca67cb",
+    "tags": [
+     "nature-fauna-mollusc",
+     "tba"
+    ]
+   },
+   {
+    "id": "quat-ocean/starfish",
+    "before": "4249f1df2dd48874118a9a71d5e628d4206a941f",
+    "tags": [
+     "nature-fauna-starfish"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "quat-ocean/lobster",
+    "category": "shape",
+    "change": "thicker legs, two long antennae; were threads and slivers",
+    "doubt": true,
+    "why": "new try: you undid the last rebuild",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-ocean/lobster",
+    "category": "colour",
+    "change": "legs and antennae orange, shell lighter on top; was one red",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-ocean/squid",
+    "category": "shape",
+    "change": "rebuilt: tail fins, clear head, round arms; needle tail gone",
+    "doubt": true,
+    "why": "new try: you undid the last rebuild",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-ocean/squid",
+    "category": "placement",
+    "change": "head now faces forward, was backwards",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-ocean/octopus",
+    "category": "shape",
+    "change": "rounder head, thicker arms with curled tips; were needles",
+    "doubt": true,
+    "why": "new try: you undid the last rebuild",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "grab-animals/crab",
+    "category": "colour",
+    "change": "jagged patches gone: red shell, orange face, belly and tips",
+    "doubt": true,
+    "why": "the cream face patches are gone",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-ocean/starfish",
+    "category": "glitch",
+    "change": "dark creases on the arms gone, smooth top, blunter tips",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-fishing/worm",
+    "category": "shape",
+    "change": "smooth round body with a slim tail, was angular",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-fishing/worm",
+    "category": "colour",
+    "change": "lighter saddle ring, as on real earthworms",
+    "doubt": true,
+    "why": "the source worm had no ring",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-ocean/crab",
+    "category": "tag",
+    "change": "material shell added, like the other crab",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   },
+   {
+    "id": "quat-ocean/lobster",
+    "category": "tag",
+    "change": "material shell added, like the crabs",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-ocean/squid",
+    "category": "tag",
+    "change": "material organic added, like the other octopuses",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-ocean/octopus",
+    "category": "tag",
+    "change": "material organic added, like the other octopuses",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-fishing/worm",
+    "category": "tag",
+    "change": "material organic added, had none",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-ocean/starfish",
+    "category": "tag",
+    "change": "material organic added, had none",
+    "doubt": true,
+    "why": "could also be shell, like coral",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "natuur/starfish-bleached",
+    "category": "tag",
+    "change": "material organic added, had none",
+    "doubt": true,
+    "why": "could also be shell, like coral",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "natuur/starfish-salmon",
+    "category": "tag",
+    "change": "material organic added, had none",
+    "doubt": true,
+    "why": "could also be shell, like coral",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "fs-terrain/beach-prop-starfish-a",
+    "category": "tag",
+    "change": "material organic added, had none",
+    "doubt": true,
+    "why": "could also be shell, like coral",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "fs-terrain/beach-prop-starfish-b",
+    "category": "tag",
+    "change": "material organic added, had none",
+    "doubt": true,
+    "why": "could also be shell, like coral",
+    "lint": [],
+    "verdict": "ok"
+   }
+  ],
+  "notes": [
+   "mint/blue-ringed-octopus: left, reads well; still about 7% over the triangle budget, the rings need the detail",
+   "quat-enemies/spider: left, thin legs suit this animated hero spider",
+   "mint/giant-pacific-octopus, mint/spider-anatomy-model, quat-ocean/crab: shape and colour left, already fit",
+   "grab-animals/octopus: jagged colour edge left as it was; cleaning it goes over the triangle limit"
+  ]
+ },
+ {
+  "kind": "nature-fauna-amphibian",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "aq-pond/frog-a",
+    "before": "c74d16a278b928a2ce4c2d415b70b27ff91693f4",
+    "tags": [
+     "nature-fauna-amphibian"
+    ]
+   },
+   {
+    "id": "aq-pond/frog-b",
+    "before": "a92b8148504868ed2905d4ab0e7ba01688d3dd5a",
+    "tags": [
+     "nature-fauna-amphibian"
+    ]
+   },
+   {
+    "id": "aq-pond/green-frog",
+    "before": "e9136c60ca591e241a10629039637ae75c5b698f",
+    "tags": [
+     "nature-fauna-amphibian",
+     "halloween"
+    ]
+   },
+   {
+    "id": "aq-pond/yellow-frog",
+    "before": "0e593031195cb3d6cc7d05d4662f32379be474d0",
+    "tags": [
+     "nature-fauna-amphibian",
+     "halloween"
+    ]
+   },
+   {
+    "id": "mint/green-tree-frog",
+    "before": "1288ec12d9ecffa1a4b12a092ee3831cafb7207f",
+    "tags": [
+     "nature-fauna-amphibian"
+    ]
+   },
+   {
+    "id": "mint/poison-dart-frog",
+    "before": "6a525a3c0a2e7323c27a098e06bada12c9910aac",
+    "tags": [
+     "nature-fauna-amphibian"
+    ]
+   },
+   {
+    "id": "quat-enemies/frog",
+    "before": "01c4d232b1abb13ccbefde0c28d9563b85b0ce03",
+    "tags": [
+     "skin",
+     "nature-fauna-amphibian",
+     "hero"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "mint/green-tree-frog",
+    "category": "glitch",
+    "change": "jagged green edge on the belly now clean; same shape",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "aq-pond/green-frog",
+    "category": "shape",
+    "change": "slab-thick feet thinner",
+    "doubt": true,
+    "why": "you kept thicker feet on this one before",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "aq-pond/green-frog",
+    "category": "colour",
+    "change": "light top to darker legs, was two flat greens",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "aq-pond/yellow-frog",
+    "category": "shape",
+    "change": "slab-thick feet thinner",
+    "doubt": true,
+    "why": "you kept thicker feet on this one before",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "aq-pond/frog-a",
+    "category": "glitch",
+    "change": "folded toe tips and small holes in the feet closed",
+    "doubt": true,
+    "why": "undone before with a recolour; no recolour now",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "aq-pond/frog-b",
+    "category": "glitch",
+    "change": "folded toe tips and small holes in the feet closed",
+    "doubt": true,
+    "why": "undone before with a recolour; no recolour now",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "aq-pond/green-frog",
+    "category": "tag",
+    "change": "halloween theme off: a plain pond frog",
+    "doubt": true,
+    "why": "may be wanted for a witch scene",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "aq-pond/yellow-frog",
+    "category": "tag",
+    "change": "halloween theme off: a plain pond frog",
+    "doubt": true,
+    "why": "may be wanted for a witch scene",
+    "lint": [],
+    "verdict": "ok"
+   }
+  ],
+  "notes": [
+   "mint/poison-dart-frog: looks right, left; its triangle density is a hair over the kind's limit (10041 against 10000)",
+   "quat-enemies/frog: looks right, left; it carries the skin material for its tan belly",
+   "aq-pond/yellow-frog: the amber eye nearly matches the amber body; eyes are settled, so left"
+  ]
+ },
+ {
+  "kind": "nature-fauna-bird",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "aq-pond/bird-a",
+    "before": "313842fdc05f65449780034c3e019ffd2032b5bb",
+    "tags": [
+     "feather",
+     "nature-fauna-bird"
+    ]
+   },
+   {
+    "id": "aq-pond/bird-b",
+    "before": "ab274d0fbc8e8f74bc431b1dc3f5d2a323e06563",
+    "tags": [
+     "feather",
+     "nature-fauna-bird"
+    ]
+   },
+   {
+    "id": "aq-pond/bird-c",
+    "before": "99ff2e7f0cd7f0c1ab6b77e03756f24eab5de4d9",
+    "tags": [
+     "feather",
+     "nature-fauna-bird"
+    ]
+   },
+   {
+    "id": "grab-animals/chicken",
+    "before": "016ce176ee4b7e4b589307ab99d8c28c65c0d951",
+    "tags": [
+     "feather",
+     "nature-fauna-bird"
+    ]
+   },
+   {
+    "id": "grab-animals/macaw",
+    "before": "e0c2bb323cc145d65c9de2a62318afc5f0753226",
+    "tags": [
+     "feather",
+     "nature-fauna-bird"
+    ]
+   },
+   {
+    "id": "grab-animals/penguin",
+    "before": "bf53389e02a0c87d4ab48fdd4c68fc725864f6f4",
+    "tags": [
+     "feather",
+     "nature-fauna-bird",
+     "scale-big"
+    ]
+   },
+   {
+    "id": "grab-animals/robin",
+    "before": "05e97719c1ed8aee9a54c13eeea45fad63702146",
+    "tags": [
+     "feather",
+     "nature-fauna-bird"
+    ]
+   },
+   {
+    "id": "mint/bald-eagle",
+    "before": "13193879a51d0fc2ba51d3958198fe6c76af3f92",
+    "tags": [
+     "feather",
+     "special-organic",
+     "nature-fauna-bird",
+     "scale-big"
+    ]
+   },
+   {
+    "id": "mint/white-swan",
+    "before": "22441022a9bec7c3e7eb30bf857493b1d5c57621",
+    "tags": [
+     "feather",
+     "special-organic",
+     "nature-fauna-bird",
+     "scale-big"
+    ]
+   },
+   {
+    "id": "quat-ocean/penguin",
+    "before": "f3450e2cd45db86154426fd2110164ac02c6d5bd",
+    "tags": [
+     "feather",
+     "nature-fauna-bird",
+     "scale-big"
+    ]
+   },
+   {
+    "id": "taalei-kit/parrot",
+    "before": "56a555d19ebd601672bc74b4ab2594777e641d45",
+    "tags": [
+     "bark",
+     "feather",
+     "special-organic",
+     "nature-fauna-bird"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "grab-animals/robin",
+    "category": "shape",
+    "change": "legs rebuilt: clean and a bit thicker, were lumpy with holes",
+    "doubt": true,
+    "why": "toes read chunkier than the chicken's",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "grab-animals/robin",
+    "category": "colour",
+    "change": "beak and legs dark brown, were the colour of the back",
+    "doubt": true,
+    "why": "legs were lighter brown in the source",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "grab-animals/robin",
+    "category": "glitch",
+    "change": "clean edge round the orange breast, was a jagged zigzag",
+    "doubt": true,
+    "why": "orange now reaches a little lower",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "grab-animals/penguin",
+    "category": "glitch",
+    "change": "yellow throat patch even and centred, had a ragged notch",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-ocean/penguin",
+    "category": "glitch",
+    "change": "dark crack down the white belly gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   }
+  ],
+  "notes": [
+   "quat-ocean/penguin: beak still points straight up and the eyes hardly show; left, as a forward beak and new eyes were sent back before.",
+   "aq-pond/bird-a, bird-b, bird-c: no legs; left, as added legs were sent back before.",
+   "grab-animals/macaw: zigzag edges between red, yellow and blue left; they read as feathers, and smoothing them lost the yellow band on the back.",
+   "grab-animals/chicken, mint/bald-eagle, mint/white-swan, taalei-kit/parrot: fit as they are."
+  ]
+ },
+ {
+  "kind": "nature-fauna-coral",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "mint/coral-reef-rock",
+    "before": "d6e9d99a5877f88afbb0e4fcfa995b64b5c473b3",
+    "tags": [
+     "stone-rock",
+     "shell",
+     "special-organic",
+     "nature-fauna-coral"
+    ]
+   },
+   {
+    "id": "quat-ocean/coral-1",
+    "before": "d06ce4b302a2bf31d09a33cee24e324592a5a0da",
+    "tags": [
+     "shell",
+     "nature-fauna-coral"
+    ]
+   },
+   {
+    "id": "quat-ocean/coral-2",
+    "before": "27c285f097c94ce33f999edc9baba1f9e066a28e",
+    "tags": [
+     "shell",
+     "nature-fauna-coral"
+    ]
+   },
+   {
+    "id": "quat-ocean/coral-3",
+    "before": "622c187fcd5247609b31f3ea85299f751bb65a95",
+    "tags": [
+     "shell",
+     "nature-fauna-coral"
+    ]
+   },
+   {
+    "id": "quat-ocean/coral-4",
+    "before": "40cf4bdf8cd9c150d0a7176131f0d7f3121c0189",
+    "tags": [
+     "shell",
+     "nature-fauna-coral"
+    ]
+   },
+   {
+    "id": "quat-ocean/coral-5",
+    "before": "da0676d14db25086aaa050bad13e13a087910de5",
+    "tags": [
+     "shell",
+     "nature-fauna-coral"
+    ]
+   },
+   {
+    "id": "quat-ocean/coral-6",
+    "before": "ea2350fceaf10864abd40029b0841cd02ee11928",
+    "tags": [
+     "shell",
+     "nature-fauna-coral"
+    ]
+   },
+   {
+    "id": "quat-ocean/coral-7",
+    "before": "15eb87351de0d56e86d000643703ddb7c6ef4151",
+    "tags": [
+     "shell",
+     "nature-fauna-coral"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "quat-ocean/coral-7",
+    "category": "shape",
+    "change": "rebuilt: round forked branches, were thin square sticks",
+    "doubt": true,
+    "why": "new forked shape; you undid a round one before",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-ocean/coral-4",
+    "category": "tag",
+    "change": "plural added: six loose corals in one model",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   }
+  ],
+  "notes": [
+   "mint/coral-reef-rock: left; busy with four colours, but clean and reads as a reef",
+   "quat-ocean/coral-5: left; the lower branch joins the trunk with a slightly blunt end, only visible up close",
+   "quat-ocean/coral-2 and coral-3: left; round branches, clean gradient, good examples for the kind",
+   "quat-ocean/coral-1, quat-ocean/coral-6: still sharp spikes; blunt round fingers were tried and put back, as you undid those before"
+  ]
+ },
+ {
+  "kind": "nature-fauna-fish",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "ken-food/fish",
+    "before": "50f3d23b374d8d2f9ddc42cd9126598ffee7cdca",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "ken-survival/fish",
+    "before": "626d2f555b3f99df6de9cc3112f4720ce8e38f5a",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "ken-survival/fish-large",
+    "before": "c9c83921e22f5d1e7860c1ce414a48677b141662",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-fish/fish-1",
+    "before": "6cdfa0751294367640ad5dfe801c8a0603a50e9c",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-fishing/anglerfish",
+    "before": "7339513a5ab5e3e047a23e93c13c1bbefffcedd2",
+    "tags": [
+     "bone",
+     "skin",
+     "special-emissive",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-fishing/flatfish",
+    "before": "338b58a448508a9570a53fdbe5fbf162fa880435",
+    "tags": [
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-fishing/piranha",
+    "before": "f95d2356372e73dbbf48c076ce472d563e24ea4b",
+    "tags": [
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-fishing/tuna",
+    "before": "0f71593834a5d467d55a23254c9476673e4f0732",
+    "tags": [
+     "nature-fauna-fish",
+     "scale-big"
+    ]
+   },
+   {
+    "id": "quat-fishing/turbot",
+    "before": "9ec756b98d21ef4c397e2803d003dd3c7eee5314",
+    "tags": [
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-ocean/eel",
+    "before": "858b2e694f79e9b400429a3a8b60d0345a4c2c03",
+    "tags": [
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-ocean/fish-brown",
+    "before": "1df9487dda7a596268bdea1822aa28425e04d885",
+    "tags": [
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-ocean/fish-tuna",
+    "before": "02d5416e9076096881b01eadb9ccdab8094cb012",
+    "tags": [
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-pirate/fish-mackerel",
+    "before": "359b0d174ee2ede24ef614e5e1704c15c0b4f5bb",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-pirate/fish-tuna",
+    "before": "b985208915999e49f4398639d038824da491b912",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish",
+     "scale-big"
+    ]
+   },
+   {
+    "id": "quat-sushi/eel",
+    "before": "5ebb0208fe3913e7001c1c79fecc0c8e3c5045ce",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-sushi/fish",
+    "before": "ec124ff9a8b84359ed3695ab8630ef099b33e5f8",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-sushi/flounder",
+    "before": "35f53972e5525ccc1de98c943e9d4e9c1b085522",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-sushi/mackerel",
+    "before": "bb341e4793c27c98fa74bd72b2287d144dc4f658",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-sushi/salmon-whole",
+    "before": "c591e63b501e8f96cacb7967c7bdbe1b4e0877ae",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "quat-sushi/tuna",
+    "before": "6cf21bc7c9918a7ac2486d7344fce9731e53b3ce",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "rgp-medieval/fish",
+    "before": "f76dd6e88451668fc5d89dcf238fb2de4e9ea9a3",
+    "tags": [
+     "special-food",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "styloo-farm/fish",
+    "before": "0366d332a7d87d6762d358c27f277840e6c34519",
+    "tags": [
+     "skin",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "styloo-farm/fish-tan",
+    "before": "bafa31f637ee19e60742781d72d9f82a9a88d399",
+    "tags": [
+     "skin",
+     "nature-fauna-fish"
+    ]
+   },
+   {
+    "id": "styloo-farm/fish-umber",
+    "before": "9b23d80fe6ea28578d5df8666e6f8d818b4e66f0",
+    "tags": [
+     "skin",
+     "nature-fauna-fish"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "styloo-farm/fish",
+    "category": "colour",
+    "change": "cream belly, was one flat brown all over",
+    "doubt": true,
+    "why": "recolours the whole underside",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "styloo-farm/fish",
+    "category": "glitch",
+    "change": "loose slivers on tail and fins gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "styloo-farm/fish-tan",
+    "category": "colour",
+    "change": "cream belly, was one flat tan all over",
+    "doubt": true,
+    "why": "recolours the whole underside",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "styloo-farm/fish-tan",
+    "category": "glitch",
+    "change": "loose slivers on tail and fins gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "styloo-farm/fish-umber",
+    "category": "colour",
+    "change": "tan belly, was one flat dark brown all over",
+    "doubt": true,
+    "why": "recolours the whole underside",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "styloo-farm/fish-umber",
+    "category": "glitch",
+    "change": "loose slivers on tail and fins gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-sushi/flounder",
+    "category": "glitch",
+    "change": "both sides striped alike; left head was plain silver",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-sushi/flounder",
+    "category": "kind",
+    "change": "to reef fish: striped, diamond-shaped like its peers",
+    "doubt": true,
+    "why": "the name says flounder",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-pirate/fish-tuna",
+    "category": "shape",
+    "change": "rear fins curved blades, were round pegs",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-sushi/tuna",
+    "category": "shape",
+    "change": "rear fins curved blades, were round pegs",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-fishing/tuna",
+    "category": "colour",
+    "change": "side fins yellow like the rest, were grey-brown",
+    "doubt": true,
+    "why": "grey side fins may be meant",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-fishing/piranha",
+    "category": "glitch",
+    "change": "back teeth sit in the jaw, poked through the skin",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "ken-survival/fish",
+    "category": "glitch",
+    "change": "pale patches on the lower fins gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   }
+  ],
+  "notes": [
+   "quat-sushi/salmon-whole: blue head on a dark body is unusual for a salmon; left, no clear better scheme.",
+   "rgp-medieval/fish: all blue without a pale belly; left, reads fine and was approved before.",
+   "quat-ocean/fish-brown: side fins blend into the brown body; left, the orange fins carry it.",
+   "quat-fishing/tuna, anglerfish: boxy heads seen from the front; left, they read well from the side.",
+   "Eyes: none touched, all as before. quat-ocean/eel and quat-sushi/eel: tiny amber-ringed eyes, still open in the eye review."
+  ]
+ },
+ {
+  "kind": "nature-fauna-fish-chondrichthyes",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "grab-animals/great-white-shark",
+    "before": "de3723e85abb17ea3c10c6072d3c5c6f52c4f3e3",
+    "tags": [
+     "nature-fauna-fish-chondrichthyes"
+    ]
+   },
+   {
+    "id": "quat-fish/manta-ray",
+    "before": "a082c8c779c973ac2b9771569f710c272dbd40f5",
+    "tags": [
+     "nature-fauna-fish-chondrichthyes",
+     "scale-big"
+    ]
+   },
+   {
+    "id": "quat-fish/shark",
+    "before": "bcb97663a6bd92c9184d84836b8e219c59afb36c",
+    "tags": [
+     "nature-fauna-fish-chondrichthyes"
+    ]
+   },
+   {
+    "id": "quat-ocean/shark-hammerhead",
+    "before": "1230f0e1ea66824e1dd7cb3bf51c5ab8905afc16",
+    "tags": [
+     "nature-fauna-fish-chondrichthyes",
+     "tba"
+    ]
+   },
+   {
+    "id": "quat-ocean/stingray",
+    "before": "0a440ebaa13d8085bc4deb08279ddb86fb7d55fc",
+    "tags": [
+     "nature-fauna-fish-chondrichthyes"
+    ]
+   },
+   {
+    "id": "quat-pirate/shark",
+    "before": "f94e922ac570f1833689b78e20a8034d77b6c67d",
+    "tags": [
+     "bone",
+     "nature-fauna-fish-chondrichthyes",
+     "pirate",
+     "hero"
+    ]
+   },
+   {
+    "id": "styloo-farm/shark",
+    "before": "94f072209d5ed75512331de60c3e439f76619bc1",
+    "tags": [
+     "skin",
+     "nature-fauna-fish-chondrichthyes",
+     "tba"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "grab-animals/great-white-shark",
+    "category": "glitch",
+    "change": "jagged edge between back and belly now a clean line",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "grab-animals/great-white-shark",
+    "category": "colour",
+    "change": "near-black back to dark shark grey, like its peers",
+    "doubt": true,
+    "why": "black set it apart, but read as an orca",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "grab-animals/great-white-shark",
+    "category": "colour",
+    "change": "torn black mouth inside to clean dark red",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "quat-fish/shark",
+    "category": "glitch",
+    "change": "light and dark triangles on the skin now one soft tone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-pirate/shark",
+    "category": "glitch",
+    "change": "half-tone patches on the cheeks gone, clean colour edge",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-ocean/stingray",
+    "category": "shape",
+    "change": "tail flows out of the body, was a peg on a thin neck",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-ocean/stingray",
+    "category": "glitch",
+    "change": "two dark wedges under the neck to belly grey",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "styloo-farm/shark",
+    "category": "glitch",
+    "change": "jagged shade patches on tail and fins gone, same brown",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   }
+  ],
+  "notes": [
+   "styloo-farm/shark: kept brown, grey was sent back three times",
+   "styloo-farm/shark: tiny dark speck beside one eye left, eyes are settled",
+   "quat-ocean/stingray: kept near black with a grey belly",
+   "quat-fish/manta-ray and quat-ocean/shark-hammerhead: fit the family, left as they are"
+  ]
+ },
+ {
+  "kind": "nature-fauna-fish-reef",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "grab-animals/clownfish",
+    "before": "de87d71a86e8235994d9c84bad70930c2d46ab06",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fish/fish-2",
+    "before": "7f66d2a57ca2c70342de5919e15f1ad4fd485375",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fish/fish-3",
+    "before": "70678556ef8ce6481755d700b8f25cd3ae28a143",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fishing/blue-tang",
+    "before": "88708dd43d7f37fc2bfa1df66bebf205c1907093",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fishing/clownfish",
+    "before": "370b620d0866af7a4387d7083a2689f497881c63",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fishing/clownfish-basalt",
+    "before": "b4c7dd4a045e9c9c00ec90fca9e46c44ca9e3e21",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fishing/coral-grouper",
+    "before": "8b83003d28593346d1520887b0502d8432803f07",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fishing/lionfish",
+    "before": "7557ba71a893a1ee46c665b11593c848b059aa8c",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fishing/lionfish-basalt",
+    "before": "1d9c19ed5ae13837f688068b2cabc55bc2a3f09f",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fishing/moorish-idol",
+    "before": "0c74897153792d5672f0c9c0f7d1210184fd8635",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fishing/parrotfish",
+    "before": "25be9ca55998b3776cd6abcf287846b63b9937f9",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fishing/puffer",
+    "before": "db664a3fe4ca022e0a3aa3348f05d0eb5e4bac72",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-fishing/snapper",
+    "before": "cd02d69523e78dcd06a6ae2ecaa41d051a910ef3",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-ocean/fish-clown",
+    "before": "9653ae4231efce6cfa4c8b83f717b299d0f7a210",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   },
+   {
+    "id": "quat-ocean/fish-dory",
+    "before": "a6ab0fd12829e75ff865fabfd5b162e8f45ca46c",
+    "tags": [
+     "nature-fauna-fish-reef"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "grab-animals/clownfish",
+    "category": "detail",
+    "change": "rebuilt: clean stripes, even fin edges, 3128 > 956 tris",
+    "doubt": true,
+    "why": "body and fins redrawn, mouth and fin ribs gone",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-fish/fish-3",
+    "category": "glitch",
+    "change": "jagged dark line at tail made one clean ring",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-fishing/puffer",
+    "category": "glitch",
+    "change": "tan patch through tail gone, side fin gaps closed",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-fishing/coral-grouper",
+    "category": "glitch",
+    "change": "side fins: holes closed, folded faces turned",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-fishing/lionfish-basalt",
+    "category": "glitch",
+    "change": "gaps closed at tail and side fin roots",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-fishing/lionfish",
+    "category": "glitch",
+    "change": "open spine tip closed, two thin spines thickened",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   }
+  ],
+  "notes": [
+   "Eyes of all six changed fish compared triangle by triangle with src: unchanged.",
+   "Eye glints on several fish show their open back from behind at a low angle; left, eyes are approved.",
+   "quat-ocean/fish-dory has very thin blue and black tail edges, quat-fish/fish-2 has dull taupe fins; both read well, left.",
+   "quat-fishing/moorish-idol has one tiny back face near the tail root, not visible at a glance; left."
+  ]
+ },
+ {
+  "kind": "nature-fauna-insect",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "aq-pond/dragonfly",
+    "before": "72e4663080a1f3796508c60bf9ff996c445d940a",
+    "tags": [
+     "nature-fauna-insect"
+    ]
+   },
+   {
+    "id": "aq-pond/dragonfly-a",
+    "before": "73bfce954612407ee25bd3adc1452bf4dc9bdf42",
+    "tags": [
+     "nature-fauna-insect"
+    ]
+   },
+   {
+    "id": "aq-pond/dragonfly-b",
+    "before": "8930abe2d6fcae2a28009a82169a7a3eac722fab",
+    "tags": [
+     "nature-fauna-insect"
+    ]
+   },
+   {
+    "id": "aq-pond/dragonfly-c",
+    "before": "c0f4f6eddfbc493307fd13fac1d64b76bafc711a",
+    "tags": [
+     "nature-fauna-insect"
+    ]
+   },
+   {
+    "id": "aq-pond/red-dragonfly",
+    "before": "7b08a141635c530821923560c14f14d13a77e1b3",
+    "tags": [
+     "nature-fauna-insect"
+    ]
+   },
+   {
+    "id": "quat-enemies/wasp",
+    "before": "a2ab0d42f71ee23deb5457d71e2f72cd0d0b3969",
+    "tags": [
+     "hair",
+     "nature-fauna-insect",
+     "hero",
+     "scale-big"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "quat-enemies/wasp",
+    "category": "placement",
+    "change": "turned to face the front, it faced sideways",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   }
+  ],
+  "notes": [
+   "All five dragonflies: from behind and above, a tiny gap shows at the inner back of each eye, where the eye is open. Left, since eyes are settled.",
+   "quat-enemies/wasp: tan stripes instead of wasp yellow, left; the bee has the same tan."
+  ]
+ },
+ {
+  "kind": "nature-fauna-mammal",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "grab-animals/elephant",
+    "before": "a6808ea9ef04f76ed8e44e3a7a038bfdd123e19d",
+    "tags": [
+     "bone",
+     "special-organic",
+     "nature-fauna-mammal"
+    ]
+   },
+   {
+    "id": "grab-animals/rabbit",
+    "before": "5f09100cc283f4286feddf92c90fd96f8bcd6df5",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal"
+    ]
+   },
+   {
+    "id": "mint/american-mastodon",
+    "before": "b5018790c8c7bf5e4692c76f0bcad1d30289816b",
+    "tags": [
+     "bone",
+     "special-organic",
+     "nature-fauna-mammal"
+    ]
+   },
+   {
+    "id": "quat-enemies/rat",
+    "before": "3236790ea9777244132c93ceea519c395f35625f",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal",
+     "hero"
+    ]
+   },
+   {
+    "id": "taalei-kit/gorilla",
+    "before": "c965c166d7cdc782b8bcc7e9bafea0a56e76e30f",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal"
+    ]
+   },
+   {
+    "id": "taalei-kit/squirrel",
+    "before": "5777beceda4050a46313c87bd11981234d6ea540",
+    "tags": [
+     "hair",
+     "special-organic",
+     "nature-fauna-mammal"
+    ]
+   },
+   {
+    "id": "valley/elephant",
+    "before": "a5069d98d483deccfc550e9f398e3ef81e96fc31",
+    "tags": [
+     "special-organic",
+     "nature-fauna-mammal"
+    ]
+   },
+   {
+    "id": "valley/kangaroo",
+    "before": "7059e8d9f21ee22e3e18037aa35bd82bab17dd17",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "valley/elephant",
+    "category": "glitch",
+    "change": "ivory tusks, clean toenails; stray shards and holes gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "valley/elephant",
+    "category": "tag",
+    "change": "bone added for the ivory tusks",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "grab-animals/rabbit",
+    "category": "colour",
+    "change": "clean white chest and tail, was ragged; small dark nose",
+    "doubt": true,
+    "why": "bigger white chest and a nose it never had",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "valley/kangaroo",
+    "category": "glitch",
+    "change": "clean jaw edge, was jagged; soft gradient, was flat",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/squirrel",
+    "category": "colour",
+    "change": "soft light-to-dark coat, each colour was one flat tone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "mint/american-mastodon",
+    "category": "glitch",
+    "change": "dark creases on head gone; ears darker so they show",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "taalei-kit/gorilla",
+    "category": "shape",
+    "change": "smooth arms and legs, were cracked",
+    "doubt": true,
+    "why": "the cracks may have been meant as fur",
+    "lint": [],
+    "verdict": "nok"
+   }
+  ],
+  "notes": [
+   "quat-enemies/rat: fits as it is, left",
+   "grab-animals/elephant: fits as it is; its tail is on the thin side, left"
+  ]
+ },
+ {
+  "kind": "nature-fauna-mammal-carnivore",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "grab-animals/bear",
+    "before": "148f8c713732243ca4dcce7fff13113b85d2603d",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "grab-animals/fox",
+    "before": "b6c38074acd2a7d4225921fa26aaec12dcd092b6",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "grab-animals/lion",
+    "before": "5c953098f4a8f5dd6a524f04877258bed9b81aa9",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "grab-animals/panda",
+    "before": "da8fe7005bbd34335c3b89ba3c0b3c583632e902",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "grab-animals/wolf",
+    "before": "039e67e1293a870ea906337d132f517f1949010f",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "quat-animals-2/pug",
+    "before": "3d7874d79ff6b5850a5fbe5427f0916c4b6269d6",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "quat-animals/fox",
+    "before": "ea0c9176a97736340d94b535f7aadd86a3612adc",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "quat-animals/husky",
+    "before": "965d4988c08516a24cad91b5659f07f7cde797d4",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "quat-animals/shiba-inu",
+    "before": "4b023cf4fcf3130fdf733271a000d6c196261d09",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "quat-animals/wolf",
+    "before": "55c75f2b2ecfe52a03aeda8b0a3ab0f366c7c8a1",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "quat-apocalypse/dog-pug",
+    "before": "06a7e2563eba65871c03cc76f16c67709ba82ebb",
+    "tags": [
+     "metal-steel",
+     "textile-cloth-dark",
+     "leather",
+     "hair",
+     "skin",
+     "nature-fauna-mammal-carnivore",
+     "hero"
+    ]
+   },
+   {
+    "id": "quat-apocalypse/dog-shepherd",
+    "before": "368ab70f7c5f11287434b599a4bf4a7df2703c90",
+    "tags": [
+     "metal-steel",
+     "textile-cloth-mid",
+     "textile-cloth-dark",
+     "leather",
+     "hair",
+     "skin",
+     "nature-fauna-mammal-carnivore",
+     "hero"
+    ]
+   },
+   {
+    "id": "taalei-kit/arctic-fox",
+    "before": "b5197c8f01b5a5a3f50b27c79d1038211db312fa",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "taalei-kit/arctic-wolf",
+    "before": "7812ac237fba9a70caa666c81c2f6ec4f0306afc",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "taalei-kit/fox",
+    "before": "628aac12748bcce6c8a14b5fabd06f8a4629dea5",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "taalei-kit/grey-wolf",
+    "before": "dfc1731f3c0ef921ea04dc2104bbe07f620a454e",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "taalei-kit/grizzly-bear",
+    "before": "19b627748138fb86fdeeec233133b8f27b1692aa",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   },
+   {
+    "id": "taalei-kit/polar-bear",
+    "before": "7275ed5f102600a9c51e891958432e27bbf8355f",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-carnivore"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "grab-animals/bear",
+    "category": "glitch",
+    "change": "clean leg edges and inner ears; full dark nose, was half",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "grab-animals/fox",
+    "category": "glitch",
+    "change": "jagged colour edges clean; dark nose added, had none",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "grab-animals/lion",
+    "category": "glitch",
+    "change": "clean mane edge; dark brown nose added, had none",
+    "doubt": true,
+    "why": "the nose is new on this lion",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "grab-animals/panda",
+    "category": "glitch",
+    "change": "clean edges, round nose; black band runs over the back",
+    "doubt": true,
+    "why": "the band was two patches with a gap",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "grab-animals/wolf",
+    "category": "glitch",
+    "change": "clean edges, full nose, even ivory muzzle and cheeks",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "taalei-kit/arctic-fox",
+    "category": "glitch",
+    "change": "inner ears clean and even",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/arctic-wolf",
+    "category": "glitch",
+    "change": "clean inner ears, brown sliver on the forehead gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "taalei-kit/grey-wolf",
+    "category": "glitch",
+    "change": "clean inner ears, brown sliver on the forehead gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "taalei-kit/fox",
+    "category": "glitch",
+    "change": "clean tail tip and leg tops, blotchy tones evened",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "taalei-kit/polar-bear",
+    "category": "glitch",
+    "change": "one clean oval per inner ear, was split and jagged",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "taalei-kit/grizzly-bear",
+    "category": "shape",
+    "change": "short tail, 16 thick claws for 24 needles, clean edges",
+    "doubt": true,
+    "why": "tail and claws have a new shape",
+    "lint": [],
+    "verdict": "nok"
+   }
+  ],
+  "notes": [
+   "All eyes are exactly as they were; lion, wolf and dog-shepherd are still open in the eye review.",
+   "Panda: the far eye patch shows a small back face from the side; left because of the eye review.",
+   "Polar bear, arctic fox and grizzly have no light dot in the eye, unlike their peers; left.",
+   "Grey and arctic wolf fur and the grizzly's hump tuft stay spiky, that is their character.",
+   "Grizzly moved about 0.03 along its length to stay centred after the tail got shorter.",
+   "Left as they are: pug, dog-pug, dog-shepherd, husky, shiba-inu, and the quat-animals fox and wolf."
+  ]
+ },
+ {
+  "kind": "nature-fauna-mammal-hoofed",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "grab-animals/bull",
+    "before": "75370250375b206582221f01728a8cca3030a75a",
+    "tags": [
+     "bone",
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "grab-animals/cow",
+    "before": "e9effd1838b37032653ac5ac0bb897ac9b68062a",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "grab-animals/deer",
+    "before": "cad7c195a26f15a06823063448a21323721b8aea",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "grab-animals/hippo",
+    "before": "5d361ea7d14b51b87a90a1f1933952bf528573e4",
+    "tags": [
+     "bone",
+     "special-organic",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "grab-animals/horse",
+    "before": "8555c31610c707cf098c4ff0c3ccb4b79749ec56",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "grab-animals/pig",
+    "before": "278c30c35fc1435e78866cb5413c459347801161",
+    "tags": [
+     "skin",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "grab-animals/rhino",
+    "before": "29186fdc2e3da29acd8a6fcbcdcb966f2808b1f4",
+    "tags": [
+     "special-organic",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "grab-animals/sheep",
+    "before": "ce048e8aedf7ef29c72fac476ec4532d4e6e6eaf",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals-2/cow",
+    "before": "7696a34102f92b07cbe238ebac9412920c7b4236",
+    "tags": [
+     "hair",
+     "skin",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals-2/horse",
+    "before": "e5114ff7a1fe91c3aaa4eb71d63186fcff479885",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals-2/llama",
+    "before": "d07fe7d142583ecdb5c734149d64abbc58103eb9",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals-2/pig",
+    "before": "dd86afde6664209120e48594256e4b08536c622b",
+    "tags": [
+     "skin",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals-2/sheep",
+    "before": "f43eb68e508d50010a82712f6a29d137a2ca4155",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals-2/zebra",
+    "before": "ee282f05a542d21dffba137a3bc00147d6ac9095",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals/alpaca",
+    "before": "715840f38274a17fdbfe549896208cd14319229f",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals/bull",
+    "before": "882904a2c7d34e0f38e43c968ccc97ac38413172",
+    "tags": [
+     "bone",
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals/cow",
+    "before": "145f5d8d82aa05238ce7df2070439bc00dad6a71",
+    "tags": [
+     "bone",
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals/deer",
+    "before": "0e09daafbc038c97b24f9df94387abc7769bd822",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals/donkey",
+    "before": "9b24adb8374e58d14437b954a53a9f57479522f7",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals/horse",
+    "before": "c2f4a8563c72f7cebbd2a38e3961bcff3fbc2c56",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals/horse-white",
+    "before": "68f0e42bf7d7398d686cb116a6fda212b9936ffb",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "quat-animals/stag",
+    "before": "194917afe0ef09c8283027a6c61344a9c5b1b7a6",
+    "tags": [
+     "bone",
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "rgp-medieval/horse",
+    "before": "5e7b6651d131548a2fdd6fba0b3ea687b1d47a52",
+    "tags": [
+     "metal-steel",
+     "leather",
+     "hair",
+     "skin",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "rgp-medieval/pig",
+    "before": "ac6a6edf851e55e156ff2edda173a099f1b2b955",
+    "tags": [
+     "skin",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "rgp-medieval/sheep",
+    "before": "cd502914ca9dc3847892ac08b9414d5dbf422265",
+    "tags": [
+     "hair",
+     "skin",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "taalei-kit/red-deer-stag",
+    "before": "b4b609c5a5a1487c247b65322b7426d4613a9099",
+    "tags": [
+     "bone",
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "taalei-kit/reindeer",
+    "before": "da55c00eba82168990e80f77f8a22e6651dc9b6f",
+    "tags": [
+     "bone",
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "valley/camel",
+    "before": "db95e85d2564d9475122dee584244aabaf54ae61",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-hoofed"
+    ]
+   },
+   {
+    "id": "valley/camel-saddled",
+    "before": "93845e7bc8179332253ebc9cf368424f2d77c3f4",
+    "tags": [
+     "textile-cloth-light",
+     "textile-cloth-dark",
+     "leather",
+     "hair",
+     "nature-fauna-mammal-hoofed",
+     "hero"
+    ]
+   },
+   {
+    "id": "valley/giraffe",
+    "before": "562f7314ab6469fae00a37875e03c9fbd817cf18",
+    "tags": [
+     "special-organic",
+     "nature-fauna-mammal-hoofed"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "grab-animals/hippo",
+    "category": "glitch",
+    "change": "stray mouth patch on the cheek gone; clean mouth edge",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "grab-animals/rhino",
+    "category": "colour",
+    "change": "clean round horn base; small horn in horn colour too",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "grab-animals/sheep",
+    "category": "glitch",
+    "change": "clean edge between dark face and wool, was jagged",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "grab-animals/deer",
+    "category": "glitch",
+    "change": "clean edges on white belly, legs and antler base",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "grab-animals/deer",
+    "category": "tag",
+    "change": "bone added for the antlers, like the other stags",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "grab-animals/cow",
+    "category": "colour",
+    "change": "pink-tan nose and udder; even hooves and patch edges",
+    "doubt": true,
+    "why": "nose was white; a white back patch got smaller",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "grab-animals/cow",
+    "category": "tag",
+    "change": "skin added for the bare nose and udder",
+    "doubt": true,
+    "why": "goes with the new nose and udder",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "grab-animals/horse",
+    "category": "glitch",
+    "change": "clean muzzle and mane edges, were jagged",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "valley/camel",
+    "category": "colour",
+    "change": "grey block on the muzzle to coat colour",
+    "doubt": true,
+    "why": "the grey may have been meant as a nose",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "taalei-kit/reindeer",
+    "category": "glitch",
+    "change": "stray tan bits off the antlers; clean face edge",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "taalei-kit/red-deer-stag",
+    "category": "glitch",
+    "change": "brown strip off the antler; clean chin",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "rgp-medieval/sheep",
+    "category": "look",
+    "change": "wool softer, one even gradient, was hard facets",
+    "doubt": true,
+    "why": "new try: you sent even wool back before",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "rgp-medieval/pig",
+    "category": "colour",
+    "change": "hard orange belly patch blended into the coat",
+    "doubt": true,
+    "why": "undone before with new eyes; belly only now",
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "valley/giraffe",
+    "category": "tag",
+    "change": "organic to hair, like the zebra and camels",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": null
+   }
+  ],
+  "notes": [
+   "Eyes: none changed. taalei-kit/reindeer and red-deer-stag have plain grey-black eyes without the light dot all others have",
+   "Eyes: grab-animals/cow has tall narrow eyes seen from the front",
+   "grab-animals/hippo and rhino keep the organic tag: no material clearly fits bare grey hide",
+   "grab-animals/rhino: ear tips are a bit ragged, left as they hardly show",
+   "valley/camel-saddled: open undersides on tassels and saddle cloth, hardly visible, left",
+   "The three pigs differ in snout colour (one darker, two plain), left as all read as pigs"
+  ]
+ },
+ {
+  "kind": "nature-fauna-mammal-marine",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "grab-animals/dolphin",
+    "before": "abd6f8e93b4b661fbe66fc395823755044807eba",
+    "tags": [
+     "nature-fauna-mammal-marine"
+    ]
+   },
+   {
+    "id": "grab-animals/humpback-whale",
+    "before": "d4d99a7fccaa41b0491c1f2b4f37380f59169e08",
+    "tags": [
+     "nature-fauna-mammal-marine"
+    ]
+   },
+   {
+    "id": "grab-animals/orca",
+    "before": "77214503188f0fe24df57cab77c76205847be240",
+    "tags": [
+     "nature-fauna-mammal-marine"
+    ]
+   },
+   {
+    "id": "quat-fish/dolphin",
+    "before": "07d1b486e4a4c4e15533e87d295d545ba6bc7517",
+    "tags": [
+     "nature-fauna-mammal-marine"
+    ]
+   },
+   {
+    "id": "quat-fish/whale",
+    "before": "1babf4c9eaf68ec2cf07d91afa6ed5b93ec181ea",
+    "tags": [
+     "nature-fauna-mammal-marine"
+    ]
+   },
+   {
+    "id": "quat-ocean/orca",
+    "before": "54aa6f46761561fa94bfc6d7f0eab96d6e55c9a9",
+    "tags": [
+     "nature-fauna-mammal-marine"
+    ]
+   },
+   {
+    "id": "quat-ocean/orca-calf",
+    "before": "f1c0591d664d1e6d1c3f264e1e10f22b05ddfe8c",
+    "tags": [
+     "nature-fauna-mammal-marine"
+    ]
+   },
+   {
+    "id": "quat-ocean/seal",
+    "before": "b5fc9acfc220407d92b67d3781b34500a6f52fad",
+    "tags": [
+     "nature-fauna-mammal-marine",
+     "tba"
+    ]
+   },
+   {
+    "id": "quat-ocean/whale",
+    "before": "4c1ebd57290a3db321530f453a61e13fdd18b833",
+    "tags": [
+     "nature-fauna-mammal-marine",
+     "tba"
+    ]
+   },
+   {
+    "id": "taalei-kit/harbour-seal",
+    "before": "be5812630fb982299cf23294e2be6351cc6b168b",
+    "tags": [
+     "hair",
+     "nature-fauna-mammal-marine"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "quat-fish/whale",
+    "category": "look",
+    "change": "body shading even, was patchy flat facets",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-ocean/whale",
+    "category": "glitch",
+    "change": "dark shards under the tail gone, clean belly line",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-ocean/whale",
+    "category": "look",
+    "change": "back shades smoothly, pale triangle on head gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "quat-ocean/seal",
+    "category": "glitch",
+    "change": "grey slivers on throat and belly gone",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   },
+   {
+    "id": "grab-animals/dolphin",
+    "category": "glitch",
+    "change": "jagged belly edge now one smooth line",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "grab-animals/humpback-whale",
+    "category": "glitch",
+    "change": "jagged belly, flipper and tail edges now smooth",
+    "doubt": true,
+    "why": "bit more white on the flipper and tail tips",
+    "lint": [],
+    "verdict": "ok"
+   }
+  ],
+  "notes": [
+   "All eyes left exactly as they were, as asked.",
+   "quat-fish/whale: eyes are very small for its size; still open in the eye review.",
+   "quat-ocean/orca and orca-calf: no eyes at all, while the grab orca has them; left for the eye review.",
+   "taalei-kit/harbour-seal: nose outline is a bit ragged and the pale belly ends in corners; a try at smoothing them gave no clear gain, left.",
+   "taalei-kit/harbour-seal: slightly over the triangle budget (11531 against 10000), as before; not cut, to keep the face and eyes safe.",
+   "quat-fish/whale: the orange throat stays; the PO sent an ivory one back before."
+  ]
+ },
+ {
+  "kind": "nature-fauna-reptile",
+  "run": "2026-12-27-1208",
+  "models": [
+   {
+    "id": "grab-animals/snake",
+    "before": "3e49e12b76a3b7b9ff1584bbc894e7168f80a0b3",
+    "tags": [
+     "special-organic",
+     "nature-fauna-reptile"
+    ]
+   },
+   {
+    "id": "m3-base/forked-tongue",
+    "before": "c2457f0269e05fb851140312948d6dd6bdc615db",
+    "tags": [
+     "nature-fauna-reptile",
+     "comp"
+    ]
+   },
+   {
+    "id": "m3-base/rattlesnake-head",
+    "before": "6babcc03e9f5c7a6ffc2994524753bdaed5e0dce",
+    "tags": [
+     "nature-fauna-reptile",
+     "piece"
+    ]
+   },
+   {
+    "id": "mint/archelon",
+    "before": "d46e1bb9e43c8af217c92dfb8f346e7ef88a5511",
+    "tags": [
+     "shell",
+     "special-organic",
+     "nature-fauna-reptile"
+    ]
+   },
+   {
+    "id": "mint/basilisk-lizard",
+    "before": "a41ba89522be0d66bc351c2ccc06793aeab8c9d7",
+    "tags": [
+     "nature-fauna-reptile"
+    ]
+   },
+   {
+    "id": "quat-ocean/turtle",
+    "before": "abd179fbdae46081b208cadb4f5bed28203cef90",
+    "tags": [
+     "nature-fauna-reptile"
+    ]
+   },
+   {
+    "id": "taalei-kit/boa-constrictor",
+    "before": "b0a140823fdf2cadacde3b7c37241f114d0cb8f8",
+    "tags": [
+     "special-organic",
+     "nature-fauna-reptile"
+    ]
+   },
+   {
+    "id": "taalei-kit/crocodile",
+    "before": "5d72cad6d37dc50e6791c4a48304caa098984dc6",
+    "tags": [
+     "special-organic",
+     "nature-fauna-reptile",
+     "scale-big"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "id": "grab-animals/snake",
+    "category": "glitch",
+    "change": "torn edges between back, side and belly colours now smooth",
+    "doubt": true,
+    "why": "zigzag may be meant; back now darker from above",
+    "lint": [],
+    "verdict": "nok"
+   },
+   {
+    "id": "taalei-kit/boa-constrictor",
+    "category": "glitch",
+    "change": "torn red patches on the tail now clean patches",
+    "doubt": false,
+    "why": null,
+    "lint": [],
+    "verdict": "ok"
+   }
+  ],
+  "notes": [
+   "All eyes are as they were; you approved them today",
+   "boa-constrictor: the eye's dark slit faces sideways, so from the front and iso it looks plain yellow",
+   "boa-constrictor: over the triangle budget before this run (tpu 12219, max 10000), now about 1% more; jagged belly edge underneath left, it only shows from below",
+   "crocodile: ragged stripe edges follow the scale rows; smoothing them wiped the stripes out, so left",
+   "turtle: plain dark shell with a pale streak left, since you sent back the tan rim and the streak fix on 23 December",
+   "basilisk-lizard: a few tiny backfaces at the brow and on the back ridge, left; the brow ones sit against the eye",
+   "Half the reptiles carry special-organic and half have no material tag (turtle, basilisk-lizard, rattlesnake-head, forked-tongue); its description says plant matter, so your call which way to go",
+   "rattlesnake-head, forked-tongue and archelon fit as they are"
+  ]
  }
 ]
