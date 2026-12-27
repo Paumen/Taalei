@@ -201,12 +201,9 @@ function makeCard(item) {
     observer.observe(box);
   }
 
-  if (item.run !== undefined) {
-    holder.style.setProperty('--soort-lijn', item.run % 2 ? 'var(--raster-zwaar)' : 'var(--raster-fijn)');
-    if (item.label) {
-      holder.dataset.begin = '';
-      holder.append(kindLabel(item.label.name, item.label.cards));
-    }
+  if (item.hue !== undefined) {
+    holder.style.setProperty('--family', `var(--family-${item.hue})`);
+    if (item.label) holder.append(kindLabel(item.label));
   }
 }
 
@@ -406,56 +403,48 @@ function kindPanels(parts) {
     if (!panels.has(id)) panels.set(id, { id, title: kindTitle(id), color: kindColor(id), kinds: [] });
     const below = chain.slice(chain.indexOf(id) + 1).map((k) => register.kinds.get(k)?.name ?? k);
     const name = part.id === WITHOUT ? 'No kind' : below.join(' › ') || register.kinds.get(id)?.name || id;
-    panels.get(id).kinds.push({ name, models: part.models, parent: part.id === WITHOUT ? '' : kindParent(part.id) });
+    const { kinds } = panels.get(id);
+    const last = kinds.at(-1);
+    const family = below[0] ?? '';
+    const sameFamily = last?.family === family;
+    kinds.push({
+      name,
+      family,
+      short: (sameFamily && below.at(-1)) || name,
+      hue: last ? last.hue + (sameFamily ? 0 : 1) : 0,
+      models: part.models,
+    });
   }
   return [...panels.values()];
 }
 
+const FAMILY_HUES = 6;
+const SHADES = ['20%', '38%', '56%', '72%'];
+
 function placeKinds(items, cols) {
-  const runs = [];
-  for (const item of items) {
-    if (runs.at(-1)?.kind !== item.run) runs.push({ kind: item.run, parent: item.parent, cells: [] });
-    runs.at(-1).cells.push(item);
-  }
-  const at = new Map();
-  const placed = [];
-  let x = 0;
-  let y = 0;
-  while (runs.length) {
-    let pick = 0;
-    if (x > 0 && runs[0].cells.length > cols - x) {
-      const other = runs.findIndex((run) => run.parent !== runs[0].parent);
-      const peers = other < 0 ? runs : runs.slice(0, other);
-      pick = peers.reduce((best, run, i) =>
-        run.cells.length <= cols - x && run.cells.length > (runs[best]?.cells.length ?? 0) ? i : best, -1);
-      if (pick < 0) pick = 0;
-      if (runs[pick].cells.length > cols - x) { x = 0; y++; }
-    }
-    const [run] = runs.splice(pick, 1);
-    run.cells[0].labelWidth = `calc(${Math.min(run.cells.length, cols - x) * 100}% - 2px)`;
-    for (const item of run.cells) {
-      Object.assign(item, { x, y });
-      at.set(`${x},${y}`, run.kind);
-      placed.push(item);
-      if (++x === cols) { x = 0; y++; }
-    }
-  }
-  for (const item of placed) {
-    const above = (cx) => at.get(`${cx},${item.y - 1}`) !== item.run;
-    item.top = above(item.x);
-    item.end = item.top && !(at.get(`${item.x + 1},${item.y}`) === item.run && above(item.x + 1));
-  }
-  return placed;
+  items.forEach((item, i) => Object.assign(item, { x: i % cols, y: Math.floor(i / cols) }));
+  items.forEach(({ label, hue, x }, start) => {
+    if (!label) return;
+    const size = label.cards.length;
+    const around = [
+      ...items.slice(Math.max(0, start - cols), Math.min(start, Math.max(0, start - cols + size))),
+      ...items.slice(Math.max(0, start - 1), start),
+    ].filter((item) => item.hue === hue);
+    const touching = (shade) => around.filter((item) => item.shade === shade).length;
+    const shade = SHADES.reduce((best, next) => (touching(next) < touching(best) ? next : best));
+    for (const item of label.cards) item.shade = shade;
+    label.width = `calc(${Math.min(size, cols - x) * 100}% - 2px)`;
+  });
+  return items;
 }
 
 function placeCard(item) {
   if (!item.element) makeCard(item);
   const { element } = item;
   element.style.gridArea = `${item.y + 1} / ${item.x + 1}`;
-  if (item.run === undefined) return element;
-  element.toggleAttribute('data-kop', item.top);
-  element.toggleAttribute('data-eind', item.end);
-  if (item.label) element.querySelector('.soort-label').style.maxWidth = item.labelWidth;
+  if (item.hue === undefined) return element;
+  element.style.setProperty('--shade', item.shade);
+  if (item.label) element.querySelector('.soort-label').style.maxWidth = item.label.width;
   return element;
 }
 
@@ -669,23 +658,23 @@ function buildPanel() {
     grid.classList.toggle('soorten', byKind);
 
     const own = [];
-    block.kinds.forEach((kind, k) => {
+    for (const kind of block.kinds) {
       const kindCards = foldVariants([...kind.models].sort(order))
         .map(({ model, variants }) => makeItem(model, variants));
       if (byKind) {
-        for (const item of kindCards) Object.assign(item, { run: k, parent: kind.parent });
-        kindCards[0].label = { name: kind.name, cards: kindCards };
+        for (const item of kindCards) Object.assign(item, { hue: kind.hue % FAMILY_HUES });
+        kindCards[0].label = { name: kind.name, short: kind.short, cards: kindCards };
       }
       own.push(...kindCards);
-    });
+    }
     panel.append(section);
     sections.push({ element: section, grid, byKind, cards: own, countEl });
   }
 }
 
-function kindLabel(name, kindCards) {
+function kindLabel({ name, short, cards: kindCards }) {
   const label = span('soort-label');
-  label.append(span('soort-naam', name));
+  label.append(span('soort-naam', short));
   const all = document.createElement('button');
   all.type = 'button';
   all.className = 'soort-alles';
