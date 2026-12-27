@@ -5,11 +5,11 @@ import { fileURLToPath } from 'node:url';
 import { Object3D, Vector3, Quaternion, Matrix4, Triangle, QuaternionKeyframeTrack, VectorKeyframeTrack } from '../../catalog/app/vendor/three.core.min.js';
 import { readGlb, writeGlb, readAccessor } from '../../catalog/tools/glb.mjs';
 
-const HELP = `rig.mjs: give a standing four-legged workfile the rig and moves of a rigged one.
+const HELP = `rig.mjs: give a standing four-legged or a swimming workfile the rig and moves of a rigged one.
   node tools/anims/rig.mjs <kit/model> <rigged kit/model> [more pairs] [--out <dir>]
-The rigged model is fitted to the other on feet, belly, back and nose: its joints move along and
-each point takes the weights of the nearest spot on it. Moves keep their rotations; steps scale
-with leg length, the body is set so the lowest foot is as high as on the rigged model, and a neck
+The rigged model is fitted to the other on feet, belly, back and nose, a swimmer on length, height and width: its joints move along and
+each point takes the weights of the nearest spot on it. Moves keep their rotations. On legs, steps scale
+with leg length, the body is set so the lowest foot is about as high as on the rigged model, smoothed over time, and a neck
 that would push the head through the ground bends less, as does a tail that hangs another way. Prints per move how far points stretch,
 feet slip and the lowest point. Run tools/anims/share.mjs after.`;
 
@@ -19,6 +19,7 @@ const out = at < 0 ? null : args.splice(at, 2)[1];
 if (args.length < 2 || args.length % 2) { console.log(HELP); process.exit(args.includes('--help') ? 0 : 1); }
 const WORK = resolve(dirname(fileURLToPath(import.meta.url)), '../../kits/workfiles');
 const LEGS = [['IKFrontLeg.L', 'FrontLowerLeg.L'], ['IKBackLeg.L', 'BackLowerLeg.L'], ['IKFrontLeg.R', 'FrontLowerLeg.R'], ['IKBackLeg.R', 'BackLowerLeg.R']];
+const SOFT = 0.1;
 const V = (a, i = 0) => new Vector3().fromArray(a, i);
 
 function tree(json) {
@@ -81,6 +82,13 @@ function landmarks(points, index) {
     leg: low - min[1], y: [min[1], low, high, Math.max(max[1], high + 0.02 * height)], z: [min[2], zb, zm, zf, max[2]] };
 }
 
+function outline(points, index) {
+  const min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity];
+  points.forEach((v, i) => { min[i % 3] = Math.min(min[i % 3], v); max[i % 3] = Math.max(max[i % 3], v); });
+  const height = max[1] - min[1], { low, high } = cut(points, index, (min[2] + max[2]) / 2);
+  return { swims: true, height, ground: min[1], half: Math.max(-min[0], max[0]), long: max[2] - min[2], y: [Math.min(min[1], low - 0.02 * height), low, high, Math.max(max[1], high + 0.02 * height)], z: [min[2], max[2]] };
+}
+
 function along(v, from, to) {
   let i = 0;
   while (i < from.length - 2 && v > from[i + 1]) i++;
@@ -88,6 +96,7 @@ function along(v, from, to) {
 }
 
 function fit(p, from, to) {
+  if (from.swims) return new Vector3((p.x * to.half) / from.half, along(p.y, from.y, to.y), along(p.z, from.z, to.z));
   const t = Math.min(1, Math.max(0, (p.y - from.belly * 0.75 - from.ground * 0.25) / (from.height * 0.15)));
   const wide = (to.stance / from.stance) * (1 - t) + (to.half / from.half) * t;
   return new Vector3(p.x * wide, along(p.y, from.y, to.y), along(p.z, from.z, to.z));
@@ -176,7 +185,7 @@ function weigh(points, donor, mark, tail) {
       const u = fit(p, mark, donor.mark);
       const low = p.y < mark.belly;
       const side = Math.abs(u.x) > donor.mark.stance * (low ? 0.05 : 0.3) ? Math.sign(u.x) : 0;
-      const fits = (t) => !t.tail && !(low && p.z > mark.z[2] !== t.c.z > donor.mark.z[2]) && !(side && t.c.x * side < -donor.mark.stance * 0.05);
+      const fits = (t) => mark.swims || (!t.tail && !(low && p.z > mark.z[2] !== t.c.z > donor.mark.z[2]) && !(side && t.c.x * side < -donor.mark.stance * 0.05));
       let near = Infinity, from;
       for (const t of tris) {
         if (!fits(t) || u.distanceTo(t.c) - t.r > near) continue;
@@ -213,17 +222,18 @@ function rig(id, from) {
   const donor = { bones, index: data(donorGlb, dp.indices), joints: data(donorGlb, dp.attributes.JOINTS_0).map((j) => (bones[j].name.startsWith('Ear') ? head : j)), weights: data(donorGlb, dp.attributes.WEIGHTS_0) };
   const raw = data(donorGlb, dp.attributes.POSITION);
   donor.points = skinned(raw, donor.joints, donor.weights, pose(inverse));
-  donor.mark = landmarks(donor.points, donor.index);
+  const swims = !nodes.some((n) => n.name === LEGS[0][0]), measure = swims ? outline : landmarks;
+  donor.mark = measure(donor.points, donor.index);
 
   const prim = json.meshes[0].primitives[0];
   const points = Float32Array.from(data(glb, prim.attributes.POSITION));
   const shift = json.nodes[held].translation ?? [0, 0, 0];
   points.forEach((v, i) => { points[i] = v + shift[i % 3]; });
   const index = data(glb, prim.indices);
-  const mark = landmarks(points, index);
-  const tail = findTail(points, index, mark);
+  const mark = measure(points, index);
+  const tail = swims ? null : findTail(points, index, mark);
   const { joints, weights } = weigh(points, donor, mark, tail);
-  const step = mark.leg / donor.mark.leg;
+  const step = swims ? mark.long / donor.mark.long : mark.leg / donor.mark.leg;
 
   const rest = nodes.map((n) => ({ p: n.position.clone(), q: n.quaternion.clone() }));
   const spots = bones.map((b) => fit(new Vector3().setFromMatrixPosition(b.matrixWorld), donor.mark, mark));
@@ -242,7 +252,7 @@ function rig(id, from) {
   const placed = nodes.map((n) => n.position.clone());
   const bind = bones.map((b) => b.matrixWorld.clone().invert());
   const named = (n) => nodes.findIndex((b) => b.name === n);
-  const feet = LEGS.map(([f, l]) => {
+  const feet = (swims ? [] : LEGS).map(([f, l]) => {
     const foot = named(f), leg = nodes[named(l)];
     return { foot, leg, off: new Vector3().setFromMatrixPosition(nodes[foot].matrixWorld).applyMatrix4(leg.matrixWorld.clone().invert()) };
   });
@@ -314,7 +324,7 @@ function rig(id, from) {
     });
     const donorHead = has(donor.joints, donor.weights, HEAD);
     let floor = 0;
-    const want = Array.from(times, (time) => {
+    const want = swims ? [] : Array.from(times, (time) => {
       set(time, rest.map((r) => r.p), 1);
       const pts = skinned(raw, donor.joints, donor.weights, pose(inverse));
       floor = Math.min(floor, lowest(pts, donorHead) - donor.mark.ground);
@@ -322,10 +332,27 @@ function rig(id, from) {
       return mark.ground + (fall ? Math.max(y, -0.01 * mark.height) : y);
     });
     floor = floor * step + mark.ground - 0.005 * mark.height;
-    const run = (bend, tilt, each) => times.forEach((time, i) => {
-      set(time, placed, step, bend, tilt);
+    const span = times.at(-1) - times[0], known = new Map();
+    const lifts = (tilt) => {
+      if (known.has(tilt)) return known.get(tilt);
+      const raw = Array.from(times, (time, i) => { set(time, placed, step, 1, tilt); glue(); return want[i] - lowest(skinned(points, joints, weights, pose(bind)), on); });
+      const loop = !fall && Math.abs(raw[0] - raw.at(-1)) < 0.01 * mark.height;
+      const calm = raw.map((_, i) => {
+        let sum = 0, total = 0;
+        raw.forEach((v, j) => {
+          if (loop && j === raw.length - 1) return;
+          const gap = Math.abs(times[i] - times[j]), w = Math.exp(-(((loop ? Math.min(gap, span - gap) : gap) / SOFT) ** 2) / 2);
+          sum += w * v; total += w;
+        });
+        return sum / total;
+      });
+      known.set(tilt, calm);
+      return calm;
+    };
+    const run = (bend, tilt, each) => (swims ? times : lifts(tilt)).forEach((lift, i) => {
+      set(times[i], placed, step, bend, tilt);
+      if (swims) return each(i, skinned(points, joints, weights, pose(bind)));
       glue();
-      const lift = want[i] - lowest(skinned(points, joints, weights, pose(bind)), on);
       const n = nodes[body], world = new Vector3().setFromMatrixPosition(n.matrixWorld);
       world.y += lift;
       n.position.copy(world.applyMatrix4(n.parent.matrixWorld.clone().invert()));
@@ -336,11 +363,11 @@ function rig(id, from) {
     const clear = (bend, tilt) => { let y = Infinity; run(bend, tilt, (_, pts) => { y = Math.min(y, lowest(pts, face)); }); return y >= floor; };
     const most = (ok, lo) => { let hi = 1; for (let i = 0; i < 6; i++) { const mid = (lo + hi) / 2; if (ok(mid)) lo = mid; else hi = mid; } return lo; };
     let bend = 1, tilt = 1;
-    if (!fall && !clear(1, 1)) {
+    if (!swims && !fall && !clear(1, 1)) {
       if (clear(0.3, 1)) bend = most((k) => clear(k, 1), 0.3);
       else { bend = 0.3; tilt = most((k) => clear(bend, k), 0); }
     }
-    const moved = [body, ...feet.map((f) => f.foot)];
+    const moved = swims ? [] : [body, ...feet.map((f) => f.foot)];
     const baked = new Map(moved.map((n) => [n, new Float32Array(times.length * 3)]));
     const stretch = [];
     let under = Infinity;
@@ -350,7 +377,7 @@ function rig(id, from) {
       for (const [a, b, l] of edges) { const k = V(pts, a).distanceTo(V(pts, b)) / l; stretch.push(Math.max(k, 1 / Math.max(k, 0.01))); }
     });
     stretch.sort((a, b) => a - b);
-    const slip = Math.max(...feet.map(({ foot }) => { const v = baked.get(foot), r = range(v, 3); return Math.hypot(r.max[0] - r.min[0], r.max[1] - r.min[1]) * 100; }));
+    const slip = Math.max(0, ...feet.map(({ foot }) => { const v = baked.get(foot), r = range(v, 3); return Math.hypot(r.max[0] - r.min[0], r.max[1] - r.min[1]) * 100; }));
     report.push(`  ${clip.name.padEnd(20)} stretch p99 ${stretch[Math.floor(stretch.length * 0.99)].toFixed(2)} max ${stretch.at(-1).toFixed(1)}  feet travel ${(slip / mark.height).toFixed(2)}  lowest ${((under - mark.ground) / mark.height).toFixed(2)}${bend < 1 ? `  neck ${bend.toFixed(2)}` : ''}${tilt < 1 ? `  tilt ${tilt.toFixed(2)}` : ''}`);
 
     const samplers = [], channels = [];

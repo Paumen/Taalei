@@ -35499,7 +35499,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 273,
+   "count": 298,
    "derived": true
   }
  ],
@@ -98782,7 +98782,7 @@
   {
    "kit": "grab-animals",
    "name": "clownfish",
-   "hash": "bf2908fe09",
+   "hash": "7df2813b50",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -98795,7 +98795,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 28868,
+   "bytes": 78040,
    "vtx": 895,
    "grounded": true,
    "centered": true,
@@ -98819,7 +98819,16 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "grab"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 1.03
   },
@@ -99109,7 +99118,7 @@
   {
    "kit": "grab-animals",
    "name": "great-white-shark",
-   "hash": "0b425480b7",
+   "hash": "10b89e70e6",
    "kind": "nature-fauna-fish-chondrichthyes",
    "size": "l",
    "wdh": [
@@ -99122,7 +99131,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 54416,
+   "bytes": 119892,
    "vtx": 1655,
    "grounded": true,
    "centered": true,
@@ -99146,13 +99155,17 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "grab"
+   ],
+   "anim": [
+    "Armature|Swim"
    ]
   },
   {
    "kit": "grab-animals",
    "name": "hippo",
-   "hash": "72632d1a74",
+   "hash": "21f1951d6a",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "l",
    "wdh": [
@@ -99681,7 +99694,7 @@
   {
    "kit": "grab-animals",
    "name": "rhino",
-   "hash": "bad990235e",
+   "hash": "ebffd615c3",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "l",
    "wdh": [
@@ -99797,7 +99810,7 @@
   {
    "kit": "grab-animals",
    "name": "sheep",
-   "hash": "a3cad66d26",
+   "hash": "292719a3d4",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "m",
    "wdh": [
@@ -99918,7 +99931,7 @@
   {
    "kit": "grab-animals",
    "name": "wolf",
-   "hash": "dbb0765d85",
+   "hash": "4dc2f2b1aa",
    "kind": "nature-fauna-mammal-carnivore",
    "size": "m",
    "wdh": [
@@ -206823,7 +206836,7 @@
   {
    "kit": "ken-food",
    "name": "fish",
-   "hash": "1ae63fe3c0",
+   "hash": "b64a06d80e",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -206836,7 +206849,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 16984,
+   "bytes": 39220,
    "vtx": 491,
    "grounded": true,
    "centered": true,
@@ -206858,8 +206871,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ken",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "thickRel": 1
   },
@@ -255271,7 +255288,7 @@
   {
    "kit": "ken-survival",
    "name": "fish-large",
-   "hash": "b5f2881f43",
+   "hash": "b05008c27f",
    "kind": "nature-fauna-fish",
    "size": "m",
    "wdh": [
@@ -255284,7 +255301,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 12388,
+   "bytes": 30216,
    "vtx": 370,
    "grounded": true,
    "centered": true,
@@ -255308,8 +255325,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ken",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "variant": "ken-survival/fish",
    "thickRel": 1.01
@@ -255317,7 +255338,7 @@
   {
    "kit": "ken-survival",
    "name": "fish",
-   "hash": "3e532f5b07",
+   "hash": "ce8139a37d",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -255330,7 +255351,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 13548,
+   "bytes": 30988,
    "vtx": 359,
    "grounded": true,
    "centered": true,
@@ -255352,8 +255373,12 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "ken",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "variant": "ken-survival/fish",
    "thickRel": 1
@@ -353544,7 +353569,7 @@
   {
    "kit": "quat-animals-2",
    "name": "cow",
-   "hash": "bf1633d994",
+   "hash": "728f839086",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "l",
    "wdh": [
@@ -353608,7 +353633,7 @@
   {
    "kit": "quat-animals-2",
    "name": "horse",
-   "hash": "cb6ba518af",
+   "hash": "5c757cc763",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "l",
    "wdh": [
@@ -353669,7 +353694,7 @@
   {
    "kit": "quat-animals-2",
    "name": "llama",
-   "hash": "96d2894a19",
+   "hash": "e6f2ac0856",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "m",
    "wdh": [
@@ -353730,7 +353755,7 @@
   {
    "kit": "quat-animals-2",
    "name": "pig",
-   "hash": "fd167f557a",
+   "hash": "c701159ffe",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "l",
    "wdh": [
@@ -353791,7 +353816,7 @@
   {
    "kit": "quat-animals-2",
    "name": "pug",
-   "hash": "ae469129d2",
+   "hash": "a8a2626706",
    "kind": "nature-fauna-mammal-carnivore",
    "size": "m",
    "wdh": [
@@ -353851,7 +353876,7 @@
   {
    "kit": "quat-animals-2",
    "name": "sheep",
-   "hash": "26867f6693",
+   "hash": "88bf089891",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "m",
    "wdh": [
@@ -353912,7 +353937,7 @@
   {
    "kit": "quat-animals-2",
    "name": "zebra",
-   "hash": "297583496c",
+   "hash": "a3873a1cc6",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "l",
    "wdh": [
@@ -364128,7 +364153,7 @@
    "kit": "quat-fish",
    "collection": "quat-sea",
    "name": "dolphin",
-   "hash": "91be5f9533",
+   "hash": "e08e317a17",
    "kind": "nature-fauna-mammal-marine",
    "size": "l",
    "wdh": [
@@ -364141,7 +364166,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 36584,
+   "bytes": 36568,
    "vtx": 446,
    "centered": true,
    "minEdge": 0.003,
@@ -364177,7 +364202,7 @@
    "kit": "quat-fish",
    "collection": "quat-sea",
    "name": "fish-1",
-   "hash": "2a01ccaac8",
+   "hash": "d842900c69",
    "kind": "nature-fauna-fish",
    "size": "m",
    "wdh": [
@@ -364190,7 +364215,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 81960,
+   "bytes": 79320,
    "vtx": 1456,
    "minEdge": 0.001,
    "minWall": 0.011,
@@ -364230,7 +364255,7 @@
    "kit": "quat-fish",
    "collection": "quat-sea",
    "name": "fish-2",
-   "hash": "6adf64c6cf",
+   "hash": "5aebeb6b9c",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -364243,7 +364268,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 43256,
+   "bytes": 40616,
    "vtx": 662,
    "minEdge": 0.003,
    "minWall": 0.0091,
@@ -364282,7 +364307,7 @@
    "kit": "quat-fish",
    "collection": "quat-sea",
    "name": "fish-3",
-   "hash": "43c369a55d",
+   "hash": "0c0e4c836f",
    "kind": "nature-fauna-fish-reef",
    "size": "xs",
    "wdh": [
@@ -364295,7 +364320,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 97332,
+   "bytes": 96748,
    "vtx": 1787,
    "minEdge": 0.001,
    "minWall": 0.0072,
@@ -364332,7 +364357,7 @@
    "kit": "quat-fish",
    "collection": "quat-sea",
    "name": "manta-ray",
-   "hash": "4657a3890d",
+   "hash": "9774789e23",
    "kind": "nature-fauna-fish-chondrichthyes",
    "size": "l",
    "wdh": [
@@ -364345,7 +364370,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 123140,
+   "bytes": 106448,
    "vtx": 1948,
    "minEdge": 0.002,
    "minWall": 0.0333,
@@ -364381,7 +364406,7 @@
    "kit": "quat-fish",
    "collection": "quat-sea",
    "name": "shark",
-   "hash": "c223c918a3",
+   "hash": "5e9e8195e6",
    "kind": "nature-fauna-fish-chondrichthyes",
    "size": "l",
    "wdh": [
@@ -364394,7 +364419,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 61636,
+   "bytes": 58576,
    "vtx": 972,
    "centered": true,
    "minEdge": 0.002,
@@ -364480,7 +364505,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "anglerfish",
-   "hash": "7e39085861",
+   "hash": "6d091da758",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -364539,7 +364564,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "blue-tang",
-   "hash": "eb279ac5a6",
+   "hash": "39b3e9bd54",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -364552,7 +364577,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 64812,
+   "bytes": 64816,
    "vtx": 596,
    "grounded": true,
    "centered": true,
@@ -364595,7 +364620,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "clownfish-basalt",
-   "hash": "7ce3391f9d",
+   "hash": "18ed76c492",
    "kind": "nature-fauna-fish-reef",
    "size": "xs",
    "wdh": [
@@ -364608,7 +364633,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 70552,
+   "bytes": 70556,
    "vtx": 781,
    "grounded": true,
    "centered": true,
@@ -364650,7 +364675,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "clownfish",
-   "hash": "90c6a909e4",
+   "hash": "60adbfb601",
    "kind": "nature-fauna-fish-reef",
    "size": "xs",
    "wdh": [
@@ -364663,7 +364688,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 78244,
+   "bytes": 64092,
    "vtx": 866,
    "grounded": true,
    "centered": true,
@@ -364705,7 +364730,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "coral-grouper",
-   "hash": "582c8f5bc0",
+   "hash": "196c3d1a09",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -365149,7 +365174,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "flatfish",
-   "hash": "8d0f510d3c",
+   "hash": "6d64187d44",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -365205,7 +365230,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "lionfish-basalt",
-   "hash": "86aed6eaef",
+   "hash": "5fe5094a64",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -365261,7 +365286,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "lionfish",
-   "hash": "68a2c40e72",
+   "hash": "0c77319ef1",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -365600,7 +365625,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "moorish-idol",
-   "hash": "43466d1bdb",
+   "hash": "17ae2c384a",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -365613,7 +365638,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 71768,
+   "bytes": 71772,
    "vtx": 792,
    "grounded": true,
    "centered": true,
@@ -365656,7 +365681,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "parrotfish",
-   "hash": "858236f943",
+   "hash": "bed9a1bfe1",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -365715,7 +365740,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "piranha",
-   "hash": "76c5c2de92",
+   "hash": "98c2d3c031",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -365769,7 +365794,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "puffer",
-   "hash": "0cce42099b",
+   "hash": "238b67ded4",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -365870,7 +365895,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "snapper",
-   "hash": "db9e87e8b1",
+   "hash": "8e80da4379",
    "kind": "nature-fauna-fish-reef",
    "size": "m",
    "wdh": [
@@ -365883,7 +365908,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 84548,
+   "bytes": 84552,
    "vtx": 1062,
    "grounded": true,
    "centered": true,
@@ -365925,7 +365950,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "tuna",
-   "hash": "4db7011c12",
+   "hash": "e4e3411347",
    "kind": "nature-fauna-fish",
    "size": "m",
    "wdh": [
@@ -365984,7 +366009,7 @@
    "kit": "quat-fishing",
    "collection": "quat-sea",
    "name": "turbot",
-   "hash": "ae2ae53154",
+   "hash": "31d2058344",
    "kind": "nature-fauna-fish",
    "size": "m",
    "wdh": [
@@ -384390,7 +384415,7 @@
    "kit": "quat-ocean",
    "collection": "quat-sea",
    "name": "eel",
-   "hash": "3c910aad2b",
+   "hash": "49cad89b82",
    "kind": "nature-fauna-fish",
    "size": "m",
    "wdh": [
@@ -384403,7 +384428,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 14472,
+   "bytes": 34544,
    "vtx": 431,
    "grounded": true,
    "centered": true,
@@ -384430,7 +384455,11 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "thickRel": 1.24
   },
@@ -384438,7 +384467,7 @@
    "kit": "quat-ocean",
    "collection": "quat-sea",
    "name": "fish-brown",
-   "hash": "88640a61f1",
+   "hash": "189d90447c",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -384451,13 +384480,13 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 26048,
+   "bytes": 59556,
    "vtx": 805,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
    "minWall": 0.0075,
-   "thick": 0.1534,
+   "thick": 0.1535,
    "avgTri": 0.00007,
    "anglePct": 9,
    "pieces": 5,
@@ -384475,7 +384504,11 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "thickRel": 0.98
   },
@@ -384483,7 +384516,7 @@
    "kit": "quat-ocean",
    "collection": "quat-sea",
    "name": "fish-clown",
-   "hash": "44db402b79",
+   "hash": "4632efa563",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -384496,7 +384529,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 29216,
+   "bytes": 79684,
    "vtx": 929,
    "grounded": true,
    "centered": true,
@@ -384520,7 +384553,16 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Attack",
+    "Death",
+    "Out_Of_Water",
+    "Swimming_Fast",
+    "Swimming_Impulse",
+    "Swimming_Normal"
    ],
    "thickRel": 0.84
   },
@@ -384528,7 +384570,7 @@
    "kit": "quat-ocean",
    "collection": "quat-sea",
    "name": "fish-dory",
-   "hash": "4f0dda6640",
+   "hash": "3b3da839b4",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -384541,7 +384583,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 16712,
+   "bytes": 39924,
    "vtx": 516,
    "grounded": true,
    "centered": true,
@@ -384567,7 +384609,11 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Armature|Swim.001"
    ],
    "thickRel": 1.02
   },
@@ -384575,7 +384621,7 @@
    "kit": "quat-ocean",
    "collection": "quat-sea",
    "name": "fish-tuna",
-   "hash": "664061bf89",
+   "hash": "8cb44d50e5",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -384588,7 +384634,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 20660,
+   "bytes": 48640,
    "vtx": 651,
    "grounded": true,
    "centered": true,
@@ -384610,7 +384656,11 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "thickRel": 0.89
   },
@@ -385473,7 +385523,7 @@
    "kit": "quat-ocean",
    "collection": "quat-sea",
    "name": "shark-hammerhead",
-   "hash": "db44fd2c69",
+   "hash": "edf137f16d",
    "kind": "nature-fauna-fish-chondrichthyes",
    "size": "l",
    "wdh": [
@@ -385486,7 +385536,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 17020,
+   "bytes": 42380,
    "vtx": 540,
    "grounded": true,
    "centered": true,
@@ -385508,8 +385558,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua",
     "tba"
+   ],
+   "anim": [
+    "Armature|Swim"
    ]
   },
   {
@@ -385766,7 +385820,7 @@
    "kit": "quat-ocean",
    "collection": "quat-sea",
    "name": "stingray",
-   "hash": "6ab88c7083",
+   "hash": "869b887b4d",
    "kind": "nature-fauna-fish-chondrichthyes",
    "size": "m",
    "wdh": [
@@ -385779,7 +385833,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 12836,
+   "bytes": 32564,
    "vtx": 356,
    "grounded": true,
    "centered": true,
@@ -385801,7 +385855,11 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua"
+   ],
+   "anim": [
+    "Armature|Swim"
    ]
   },
   {
@@ -387106,7 +387164,7 @@
   {
    "kit": "quat-pirate",
    "name": "fish-mackerel",
-   "hash": "c2ac5d2751",
+   "hash": "340ed97e4e",
    "kind": "nature-fauna-fish",
    "size": "m",
    "wdh": [
@@ -387119,7 +387177,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 12988,
+   "bytes": 30352,
    "vtx": 356,
    "grounded": true,
    "centered": true,
@@ -387143,8 +387201,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "variant": "quat-pirate/fish-tuna",
    "thickRel": 1.1
@@ -387152,7 +387214,7 @@
   {
    "kit": "quat-pirate",
    "name": "fish-tuna",
-   "hash": "d02e2163a7",
+   "hash": "8ef38b9169",
    "kind": "nature-fauna-fish",
    "size": "l",
    "wdh": [
@@ -387165,7 +387227,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 15776,
+   "bytes": 32932,
    "vtx": 351,
    "grounded": true,
    "centered": true,
@@ -387192,9 +387254,13 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "qua",
     "scale-big",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "variant": "quat-pirate/fish-tuna",
    "thickRel": 0.8
@@ -411465,7 +411531,7 @@
   {
    "kit": "quat-sushi",
    "name": "eel",
-   "hash": "796ad3edb8",
+   "hash": "2f2357b73b",
    "kind": "nature-fauna-fish",
    "size": "m",
    "wdh": [
@@ -411478,7 +411544,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 17232,
+   "bytes": 40128,
    "vtx": 510,
    "grounded": true,
    "centered": true,
@@ -411505,15 +411571,19 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "qua",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "thickRel": 1.73
   },
   {
    "kit": "quat-sushi",
    "name": "fish",
-   "hash": "aa55305d4b",
+   "hash": "320f3eb05b",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -411526,7 +411596,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 15904,
+   "bytes": 37816,
    "vtx": 482,
    "grounded": true,
    "centered": true,
@@ -411550,8 +411620,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "thickRel": 0.98
   },
@@ -411784,7 +411858,7 @@
   {
    "kit": "quat-sushi",
    "name": "flounder",
-   "hash": "0066c223d3",
+   "hash": "c17240cf29",
    "kind": "nature-fauna-fish-reef",
    "size": "s",
    "wdh": [
@@ -411797,7 +411871,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 30260,
+   "bytes": 62248,
    "vtx": 761,
    "grounded": true,
    "centered": true,
@@ -411819,8 +411893,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim.001"
    ],
    "thickRel": 0.58
   },
@@ -412010,7 +412088,7 @@
   {
    "kit": "quat-sushi",
    "name": "mackerel",
-   "hash": "47bcc1fada",
+   "hash": "21cec4158e",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -412023,7 +412101,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 13956,
+   "bytes": 32464,
    "vtx": 388,
    "grounded": true,
    "centered": true,
@@ -412047,8 +412125,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "thickRel": 1.22
   },
@@ -413196,7 +413278,7 @@
   {
    "kit": "quat-sushi",
    "name": "salmon-whole",
-   "hash": "0cc38a17d0",
+   "hash": "99d25cec46",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -413209,7 +413291,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 19560,
+   "bytes": 45608,
    "vtx": 597,
    "grounded": true,
    "centered": true,
@@ -413233,8 +413315,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "thickRel": 1.28
   },
@@ -413954,7 +414040,7 @@
   {
    "kit": "quat-sushi",
    "name": "tuna",
-   "hash": "d462e190ed",
+   "hash": "266df6da92",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -413967,7 +414053,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 21256,
+   "bytes": 42108,
    "vtx": 454,
    "grounded": true,
    "centered": true,
@@ -413992,8 +414078,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "qua",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "variant": "quat-pirate/fish-tuna",
    "thickRel": 0.8
@@ -428337,7 +428427,7 @@
    "kit": "rgp-medieval",
    "collection": "rgp",
    "name": "fish",
-   "hash": "a2cc0662dd",
+   "hash": "de8803da47",
    "kind": "nature-fauna-fish",
    "size": "s",
    "wdh": [
@@ -428350,7 +428440,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 7668,
+   "bytes": 18760,
    "vtx": 181,
    "grounded": true,
    "centered": true,
@@ -428372,8 +428462,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "rgp",
     "special-food"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "variant": "rgp-medieval/fish",
    "thickRel": 1.27
@@ -430215,7 +430309,7 @@
    "kit": "rgp-medieval",
    "collection": "rgp",
    "name": "pig",
-   "hash": "a670f1fa98",
+   "hash": "737c9f5fab",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "l",
    "wdh": [
@@ -432501,7 +432595,7 @@
    "kit": "rgp-medieval",
    "collection": "rgp",
    "name": "sheep",
-   "hash": "7e1be89b19",
+   "hash": "df1c57d352",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "l",
    "wdh": [
@@ -447363,7 +447457,7 @@
   {
    "kit": "styloo-farm",
    "name": "fish-tan",
-   "hash": "80b940770a",
+   "hash": "36699aed98",
    "kind": "nature-fauna-fish",
    "size": "m",
    "wdh": [
@@ -447376,7 +447470,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 25292,
+   "bytes": 56920,
    "vtx": 767,
    "grounded": true,
    "centered": true,
@@ -447398,8 +447492,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "skin",
     "sty"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "variant": "styloo-farm/fish",
    "backface": [
@@ -447424,7 +447522,7 @@
   {
    "kit": "styloo-farm",
    "name": "fish-umber",
-   "hash": "ddd2dce854",
+   "hash": "2d4ffcc8ad",
    "kind": "nature-fauna-fish",
    "size": "m",
    "wdh": [
@@ -447437,7 +447535,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 1,
-   "bytes": 27840,
+   "bytes": 62636,
    "vtx": 855,
    "grounded": true,
    "centered": true,
@@ -447461,8 +447559,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "skin",
     "sty"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "variant": "styloo-farm/fish",
    "backface": [
@@ -447487,7 +447589,7 @@
   {
    "kit": "styloo-farm",
    "name": "fish",
-   "hash": "5b3a2bc2dd",
+   "hash": "b8ca7bd628",
    "kind": "nature-fauna-fish",
    "size": "m",
    "wdh": [
@@ -447500,7 +447602,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 26152,
+   "bytes": 58932,
    "vtx": 799,
    "grounded": true,
    "centered": true,
@@ -447522,8 +447624,12 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "skin",
     "sty"
+   ],
+   "anim": [
+    "Armature|Swim"
    ],
    "variant": "styloo-farm/fish",
    "backface": [
@@ -448731,7 +448837,7 @@
   {
    "kit": "styloo-farm",
    "name": "shark",
-   "hash": "7c729884f5",
+   "hash": "a0edde87ec",
    "kind": "nature-fauna-fish-chondrichthyes",
    "size": "l",
    "wdh": [
@@ -448744,7 +448850,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 30252,
+   "bytes": 66116,
    "vtx": 832,
    "grounded": true,
    "centered": true,
@@ -448766,9 +448872,13 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "skin",
     "sty",
     "tba"
+   ],
+   "anim": [
+    "Armature|Swim"
    ]
   },
   {
@@ -470752,7 +470862,7 @@
   {
    "kit": "taalei-kit",
    "name": "reindeer",
-   "hash": "c5490ca80d",
+   "hash": "2e169434ba",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "l",
    "wdh": [
@@ -476176,7 +476286,7 @@
   {
    "kit": "valley",
    "name": "elephant",
-   "hash": "7620957d1e",
+   "hash": "fef4298e7d",
    "kind": "nature-fauna-mammal",
    "size": "xl",
    "wdh": [
@@ -476290,7 +476400,7 @@
   {
    "kit": "valley",
    "name": "giraffe",
-   "hash": "fa7eccd967",
+   "hash": "fcbb92dd3a",
    "kind": "nature-fauna-mammal-hoofed",
    "size": "xl",
    "wdh": [
