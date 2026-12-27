@@ -25,7 +25,7 @@ models get fewer sides. Models that already have eyes from this tool are
 skipped. Works on models with one mesh and one primitive; on a skinned model
 the eyes move with the skin they sit on.`;
 
-const LIFT = 0.035, SIDES = 12, FEW = 8, THIN = 0.0004, LIGHT = 1000;
+const LIFT = 0.035, SIDES = 12, FEW = 10, THIN = 0.0004, LIGHT = 1000;
 const uvOf = (name, y) => {
   const [col, row, top, bottom] = bands[name], t = Math.min(1, Math.max(0, (1 - y) / 2));
   return [(col + 0.5) / 16, (row + top + (bottom - top) * t) / 4];
@@ -190,7 +190,7 @@ function build(look, spec, { centre, r, face, skin }, body) {
   const up = norm(sub([0, 1, 0], face.map((x) => x * face[1])));
   let fore = cross(up, face);
   if (fore[2] < 0) fore = fore.map((x) => -x);
-  const mirrored = dot(cross(fore, up), face) < 0, sides = body.length < LIGHT ? FEW : SIDES, out = [];
+  const mirrored = dot(cross(fore, up), face) < 0, light = body.length < LIGHT, sides = light ? FEW : SIDES, out = [];
   const turn = ([x, y, z]) => fore.map((f, k) => f * x + up[k] * y + face[k] * z);
   const vert = (p, n, uv) => ({ p: turn(p).map((x, k) => centre[k] + r * x), n: norm(turn(n)), uv });
   const strip = (a, b) => a.forEach((_, k) => {
@@ -207,16 +207,23 @@ function build(look, spec, { centre, r, face, skin }, body) {
     return [base[0], (row + Math.min(0.95, Math.max(0.04, now + tone - 0.04 * y))) / 4];
   };
   if (look.ball) {
-    const rings = [0, 0.33, 0.67, 1].map((a) => ring((ph) => { const q = polar(a * 0.55 * Math.PI, ph); return vert(q, q, uvOf(look.ball, q[1])); }));
+    const rings = (light ? [0, 0.5, 1] : [0, 0.33, 0.67, 1]).map((a) => ring((ph) => { const q = polar(a * (light ? 0.47 : 0.55) * Math.PI, ph); return vert(q, q, uvOf(look.ball, q[1])); }));
     rings[0].fill(rings[0][0]);
-    for (let a = 0; a < 3; a++) strip(rings[a], rings[a + 1]);
+    rings.slice(1).forEach((b, k) => strip(rings[k], b));
   }
-  const ground = look.ball ? [...out] : body;
+  const over = (tris, x, y) => Math.max(...crossings(tris, turn([x, y, 3]).map((v, k) => centre[k] + r * v), face.map((v) => -v)).map((q) => 3 - q.t / r));
+  if (look.bulge) {
+    const [[rimBand, wide], [band, size], rise] = look.bulge, half = rise / 2;
+    const on = (scale, z, lean, colour) => ring((ph) => { const x = Math.cos(ph) * scale, y = Math.sin(ph) * scale; return vert([x, y, over(body, x, y) + z], [x * lean, y * lean, 1], uvOf(colour, y / wide)); });
+    const hub = vert([0, 0, over(body, 0, 0) + rise], [0, 0, 1], uvOf(band, 0));
+    strip(on(size, half, 0.7, band).map(() => hub), on(size, half, 0.7, band));
+    strip(on(size, half, 0.7, rimBand), on(wide, -0.04, 1.1, rimBand));
+  }
+  const ground = look.ball || look.bulge ? [...out] : body, topAt = (x, y) => over(ground, x, y);
   const local = ground.map((tri) => {
     const q = tri.map((v) => { const d = sub(v.p, centre).map((x) => x / r); return [dot(d, fore), dot(d, up), dot(d, face)]; });
     return { q, n: tri.map((v) => v.n), area: (q[1][0] - q[0][0]) * (q[2][1] - q[0][1]) - (q[2][0] - q[0][0]) * (q[1][1] - q[0][1]) };
   }).filter(({ q, area }) => (mirrored ? -area : area) > 1e-6 && q.some((v) => Math.hypot(v[0], v[1]) < 40));
-  const topAt = (x, y) => Math.max(...crossings(ground, turn([x, y, 3]).map((v, k) => centre[k] + r * v), face.map((v) => -v)).map((q) => 3 - q.t / r));
   const drape = (line, lift, colour) => local.flatMap(({ q, n, area }) => {
     const weigh = ([x, y]) => [1, 2, 0].map((k) => { const a = q[k], b = q[(k + 1) % 3]; return ((b[0] - a[0]) * (y - a[1]) - (b[1] - a[1]) * (x - a[0])) / area; });
     let poly = line;
@@ -250,7 +257,7 @@ function build(look, spec, { centre, r, face, skin }, body) {
       const o = mouth(ph), q = polar(o + a * (Math.PI * 0.97 - o), ph), v = vert(q.map((x) => x * scale), a ? q : [q[0] * 0.4, q[1] * 0.4, 1]);
       return { ...v, uv: skinUv(v.p) };
     });
-    const edge = 1.13, steps = [0, 0.2, 0.6, 1];
+    const edge = 1.13, steps = light ? [0, 0.35, 1] : [0, 0.2, 0.6, 1];
     const rings = [shell(0, 0.96), ...steps.map((a) => shell(a, Math.min(size, edge + (size - edge) * a * 5)))];
     rings.slice(1).forEach((b, k) => strip(rings[k], b));
   }
