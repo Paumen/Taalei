@@ -1055,15 +1055,17 @@
    "slug": "grab-animals",
    "name": "grab-animals",
    "url": "https://grab3d.com/models/animals/",
-   "note": "The low poly animals of grab3d, AI-assisted models recoloured onto the colormap.",
+   "note": "The low poly animals of grab3d and a rebuilt orca, AI-assisted models recoloured onto the colormap.",
    "artist": "Grab3D",
    "licenseLabel": "CC0 1.0",
-   "count": 26,
+   "count": 27,
    "packs": [
-    "Low Poly Animals (grab3d)"
+    "Low Poly Animals (grab3d)",
+    "High Detail Animals (grab3d)"
    ],
    "origins": {
-    "Low Poly Animals (grab3d)": 26
+    "Low Poly Animals (grab3d)": 26,
+    "High Detail Animals (grab3d)": 1
    },
    "scales": {
     "1": 1,
@@ -1078,11 +1080,12 @@
     "0.2": 1,
     "0.23": 1,
     "0.1725": 1,
+    "0.2857": 1,
     "0.6": 1,
     "0.9": 1
    },
    "smooth": {
-    "smooth": 26
+    "smooth": 27
    },
    "kitCheck": {
     "factor": 1.43,
@@ -4795,16 +4798,18 @@
    "name": "quat-sea",
    "artist": "Quaternius",
    "licenseLabel": "CC0",
-   "count": 79,
+   "count": 81,
    "packs": [
     "Animated Fish Pack",
     "Animated Fish Bundle",
-    "Ocean"
+    "Ocean",
+    "Taalei Orcas"
    ],
    "origins": {
     "Animated Fish Pack": 7,
     "Animated Fish Bundle": 31,
-    "Ocean": 41
+    "Ocean": 41,
+    "Taalei Orcas": 2
    },
    "scales": {
     "0.116": 1,
@@ -4835,6 +4840,7 @@
     "0.00077": 10,
     "0.0007843": 1,
     "0.001353": 1,
+    "0.858": 2,
     "0.0005709": 1,
     "0.00147": 2,
     "0.0008195": 1,
@@ -4844,7 +4850,7 @@
     "0.006556": 1
    },
    "smooth": {
-    "smooth": 79
+    "smooth": 81
    },
    "members": [
     {
@@ -4913,12 +4919,14 @@
      "url": "https://quaternius.com/",
      "artist": "Quaternius",
      "licenseLabel": "CC0",
-     "count": 41,
+     "count": 43,
      "packs": [
-      "Ocean"
+      "Ocean",
+      "Taalei Orcas"
      ],
      "origins": {
-      "Ocean": 41
+      "Ocean": 41,
+      "Taalei Orcas": 2
      },
      "scales": {
       "0.0007": 19,
@@ -4927,6 +4935,7 @@
       "0.00077": 10,
       "0.0007843": 1,
       "0.001353": 1,
+      "0.858": 2,
       "0.0005709": 1,
       "0.00147": 2,
       "0.0008195": 1,
@@ -4936,7 +4945,7 @@
       "0.006556": 1
      },
      "smooth": {
-      "smooth": 41
+      "smooth": 43
      }
     }
    ],
@@ -33576,14 +33585,14 @@
    "name": "Nature",
    "type": "kind",
    "description": "Living things, what is left of them, and the ground and rock they live on.",
-   "count": 1179
+   "count": 1182
   },
   {
    "id": "nature-fauna",
    "name": "Fauna",
    "type": "kind",
    "description": "Animals with no leaf that fits: crab, lobster, spider, worm.",
-   "count": 154,
+   "count": 157,
    "color": "#3e8fd0"
   },
   {
@@ -33612,7 +33621,7 @@
    "name": "Mammal",
    "type": "kind",
    "description": "Mammals with no leaf that fits: elephant, mastodon, kangaroo, squirrel.",
-   "count": 54
+   "count": 57
   },
   {
    "id": "nature-fauna-mammal-hoofed",
@@ -33633,7 +33642,7 @@
    "name": "Marine",
    "type": "kind",
    "description": "Mammal that lives in the sea: whale, dolphin, seal.",
-   "count": 6
+   "count": 9
   },
   {
    "id": "nature-fauna-amphibian",
@@ -35286,7 +35295,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2779,
+   "count": 2780,
    "derived": true
   },
   {
@@ -35302,7 +35311,7 @@
    "name": "Extra large",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 1320,
+   "count": 1322,
    "derived": true
   },
   {
@@ -35326,7 +35335,7 @@
    "name": "Quaternius",
    "type": "artist",
    "description": "Kits from Quaternius (quaternius.com). Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 1417,
+   "count": 1419,
    "derived": true
   },
   {
@@ -35470,7 +35479,7 @@
    "name": "Grab3D",
    "type": "artist",
    "description": "Kits from Grab3D (grab3d.com). Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 26,
+   "count": 27,
    "derived": true
   },
   {
@@ -35478,7 +35487,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 255,
+   "count": 257,
    "derived": true
   }
  ],
@@ -98972,7 +98981,8 @@
    ],
    "tags": [
     "grab"
-   ]
+   ],
+   "thickRel": 1.22
   },
   {
    "kit": "grab-animals",
@@ -99016,7 +99026,7 @@
     "grab",
     "special-organic"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.13
   },
   {
    "kit": "grab-animals",
@@ -99238,7 +99248,8 @@
    ],
    "tags": [
     "grab"
-   ]
+   ],
+   "thickRel": 0.6
   },
   {
    "kit": "grab-animals",
@@ -99385,6 +99396,48 @@
      "text": "tpu 12461 over max 10000 (nature-fauna)"
     }
    ]
+  },
+  {
+   "kit": "grab-animals",
+   "name": "orca",
+   "hash": "91d85ba4e6",
+   "kind": "nature-fauna-mammal-marine",
+   "size": "xl",
+   "wdh": [
+    1.115,
+    2,
+    1.043
+   ],
+   "tris": 2378,
+   "tpu": 1022,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 64184,
+   "vtx": 1422,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.004,
+   "minWall": 0.0303,
+   "thick": 0.142,
+   "avgTri": 0.00122,
+   "anglePct": 2,
+   "pieces": 11,
+   "vpt": 0.6,
+   "cells": [
+    "6,1",
+    "5,2",
+    "15,3"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#7a8491",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab"
+   ],
+   "thickRel": 0.84
   },
   {
    "kit": "grab-animals",
@@ -99563,7 +99616,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.02
   },
   {
    "kit": "grab-animals",
@@ -332501,7 +332554,7 @@
     "bone",
     "special-organic"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.07
   },
   {
    "kit": "mint",
@@ -361303,7 +361356,7 @@
     "Rat_Run",
     "Rat_Walk"
    ],
-   "thickRel": 1.61
+   "thickRel": 1.53
   },
   {
    "kit": "quat-enemies",
@@ -363863,6 +363916,7 @@
    "anim": [
     "Armature|Swim"
    ],
+   "thickRel": 1.12,
    "mark": [
     "grounded"
    ]
@@ -364164,6 +364218,7 @@
    "anim": [
     "Armature|Swim"
    ],
+   "thickRel": 1,
    "mark": [
     "grounded",
     "centered"
@@ -384089,7 +384144,7 @@
     "qua",
     "tba"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.87
   },
   {
    "kit": "quat-ocean",
@@ -384408,6 +384463,100 @@
     "qua",
     "tba"
    ]
+  },
+  {
+   "kit": "quat-ocean",
+   "collection": "quat-sea",
+   "name": "orca-calf",
+   "hash": "e96f8582a1",
+   "kind": "nature-fauna-mammal-marine",
+   "size": "m",
+   "wdh": [
+    0.345,
+    0.742,
+    0.217
+   ],
+   "tris": 3331,
+   "tpu": 9711,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 88876,
+   "vtx": 1805,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0159,
+   "thick": 0.1824,
+   "avgTri": 0.00016,
+   "anglePct": 9,
+   "pieces": 10,
+   "vpt": 0.54,
+   "cells": [
+    "6,1",
+    "5,2",
+    "15,3"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#7a8491",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "animation",
+    "qua"
+   ],
+   "anim": [
+    "Swim"
+   ],
+   "thickRel": 1.08
+  },
+  {
+   "kit": "quat-ocean",
+   "collection": "quat-sea",
+   "name": "orca",
+   "hash": "1b59b42d5e",
+   "kind": "nature-fauna-mammal-marine",
+   "size": "xl",
+   "wdh": [
+    0.949,
+    2,
+    0.771
+   ],
+   "tris": 3331,
+   "tpu": 2276,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 88836,
+   "vtx": 1805,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.0429,
+   "thick": 0.1593,
+   "avgTri": 0.00104,
+   "anglePct": 13,
+   "pieces": 10,
+   "vpt": 0.54,
+   "cells": [
+    "6,1",
+    "5,2",
+    "15,3"
+   ],
+   "colors": [
+    "#3a3e4b",
+    "#7a8491",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "animation",
+    "qua"
+   ],
+   "anim": [
+    "Swim"
+   ],
+   "thickRel": 0.95
   },
   {
    "kit": "quat-ocean",
@@ -384951,7 +385100,8 @@
    "tags": [
     "qua",
     "tba"
-   ]
+   ],
+   "thickRel": 0.73
   },
   {
    "kit": "quat-ocean",
@@ -385497,7 +385647,8 @@
    "tags": [
     "qua",
     "tba"
-   ]
+   ],
+   "thickRel": 1
   },
   {
    "kit": "quat-pirate",
@@ -471939,7 +472090,7 @@
     "hair",
     "special-organic"
    ],
-   "thickRel": 1.05
+   "thickRel": 1
   },
   {
    "kit": "taalei-kit",
@@ -475182,7 +475333,7 @@
    "tags": [
     "special-organic"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.94
   },
   {
    "kit": "valley",
@@ -475413,7 +475564,7 @@
    "tags": [
     "hair"
    ],
-   "thickRel": 0.63
+   "thickRel": 0.6
   },
   {
    "kit": "valley",
