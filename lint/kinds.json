@@ -40,7 +40,13 @@
        "thin.min": 0.012
       },
       {
-       "id": "actor-figure-monster"
+       "id": "actor-figure-monster",
+       "scale": {
+        "big": {
+         "high.min": 0.9,
+         "high.max": 3
+        }
+       }
       },
       {
        "id": "actor-figure-robot",
@@ -2497,7 +2503,13 @@
          "longest.max": 1.2,
          "bands.max": 6,
          "thin.min": 0.026,
-         "seethrough": true
+         "seethrough": true,
+         "scale": {
+          "small": {
+           "longest.min": 0.6,
+           "longest.max": 0.9
+          }
+         }
         },
         {
          "id": "device-machine-public-transaction",
@@ -2566,7 +2578,13 @@
         "metal-iron-dark"
        ],
        "thin.min": 0.012,
-       "tpu.max": 5000
+       "tpu.max": 5000,
+       "scale": {
+        "small": {
+         "longest.min": 0.1,
+         "longest.max": 0.3
+        }
+       }
       },
       {
        "id": "sports-play-toy",
@@ -4645,6 +4663,12 @@
      "longest.max": 0.6,
      "thin.min": 0.005,
      "tpu.max": 10000,
+     "scale": {
+      "big": {
+       "longest.min": 0.6,
+       "longest.max": 1.2
+      }
+     },
      "children": [
       {
        "id": "nature-fauna-starfish",
@@ -4671,7 +4695,13 @@
       {
        "id": "nature-fauna-insect",
        "longest.min": 0.05,
-       "longest.max": 0.1
+       "longest.max": 0.1,
+       "scale": {
+        "big": {
+         "longest.min": 0.3,
+         "longest.max": 0.6
+        }
+       }
       },
       {
        "id": "nature-fauna-mammal",
