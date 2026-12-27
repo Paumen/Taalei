@@ -5,6 +5,12 @@
   --inkt: #2f2a26;
   --inkt-zacht: #7d7166;
   --lijn: #ece3d7;
+  --family-0: #e8a13a;
+  --family-1: #5b9bd5;
+  --family-2: #7fb35a;
+  --family-3: #d9738a;
+  --family-4: #9a7fc7;
+  --family-5: #3fb0a5;
   --raster-fijn: #c6b8a5;
   --raster-zwaar: #6b6058;
   --accent: #995a41;
@@ -590,34 +596,31 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 
 .sectie.paneel .sectie-kop { border-bottom: 0; margin: 0 4px; padding-bottom: 0; }
 
-.rooster.soorten { grid-template-columns: repeat(var(--kolommen, 1), minmax(0, 1fr)); gap: 2px 0; }
-.soorten > .kaart-houder { padding: 4px 1px 0; }
-.soorten .kaart { border-radius: 8px; box-shadow: none; }
+.rooster.soorten { grid-template-columns: repeat(var(--kolommen, 1), minmax(0, 1fr)); gap: 0; }
+.soorten > .kaart-houder {
+  --tint: color-mix(in srgb, var(--family) var(--shade), var(--kaart));
+  padding: 1px;
+  background: var(--tint);
+}
+.soorten .kaart { border-color: transparent; border-radius: 8px; background: none; box-shadow: none; }
+.soorten .kaart-viewer { background: none; }
 .soorten > .kaart-houder > .kaart-kies { place-items: end start; top: auto; bottom: 0; left: 1px; }
 .soorten .kaart-glyfen { top: auto; bottom: 3px; right: 3px; }
-
-.soorten > .kaart-houder[data-kop]::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  border-top: 3px solid var(--soort-lijn);
-}
-
-.soorten > .kaart-houder[data-begin]::before { left: 1px; }
-.soorten > .kaart-houder[data-eind]::before { right: 1px; }
 
 .soort-label {
   position: absolute;
   z-index: 2;
-  top: 4px;
+  top: 1px;
   left: 1px;
   display: flex;
+  flex-wrap: wrap;
+  width: max-content;
   max-width: calc(100% - 2px);
+  height: 14px;
+  overflow: hidden;
   padding: 0 4px;
   border-radius: 8px 0 6px;
-  background: color-mix(in srgb, var(--papier-diep) 72%, transparent);
+  background: color-mix(in srgb, var(--tint) 72%, transparent);
   color: var(--inkt);
   font-size: 11px;
   font-weight: 600;
@@ -627,7 +630,7 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
   user-select: text;
 }
 
-.soort-naam { overflow: hidden; text-overflow: ellipsis; }
+.soort-naam { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 
 .soort-alles {
   flex: none;
@@ -1195,7 +1198,7 @@ body:has(.selectiebalk:not([hidden])):has(.tagedit-balk:not([hidden])) { padding
     gap: 3px;
   }
 
-  .rooster.soorten { gap: 2px 0; }
+  .rooster.soorten { gap: 0; }
 
   .selectiebalk {
     left: 12px;
