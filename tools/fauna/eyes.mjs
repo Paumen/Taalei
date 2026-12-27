@@ -13,35 +13,37 @@ eyes.json: "at" is [% of the length from the front, % of the height from the
 top], "size" the eye radius in % of the length, "replace" swaps the eye already
 at that spot and gives the new radius as a multiple of the old one, "clear"
 takes out old eyes first: [reach in % of the length, colormap cells], "paint"
-keeps the old eye's surface and gives it the skin colour, "pieces" replaces the
-two loose pieces in that colormap cell, wherever they sit, "rim" adds a lighter
-edge for dark faces, a layer or rim in the band "coat" takes the skin's own colour
-in another tone ("tone": darker above 0, lighter below), "lift" raises a flat eye
-off the skin, "hug" lets a flat eye follow the curve of the skin,
-"ahead" replaces "at" for eyes that look forward: [% of the half width from the
-middle, % of the height from the top], found from the front. Models
-that already have eyes from this tool are skipped. Works on models with one mesh
-and one primitive; on a skinned model the eyes move with the skin they sit on.`;
+keeps the old eye's surface and gives it the skin colour (true) or a band, "on"
+puts the new eye on top of the old one, "size" in % of the old eye, "pieces"
+takes the two loose pieces in that colormap cell as the old eyes, wherever they
+sit, a layer
+in the band "coat" takes the skin's own colour in another tone ("tone": darker
+above 0, lighter below), "ahead" replaces "at" for eyes that look forward: [% of
+the half width from the middle, % of the height from the top], found from the
+front. Every layer is one thin sheet that follows the surface under it; light
+models get fewer sides. Models that already have eyes from this tool are
+skipped. Works on models with one mesh and one primitive; on a skinned model
+the eyes move with the skin they sit on.`;
 
-const FLAT = 0.4, HUG = 0.18, SUNK = 0.9, LIFT = 0.04, SIDES = 12;
+const LIFT = 0.035, SIDES = 12, FEW = 8, THIN = 0.0004, LIGHT = 1000;
 const uvOf = (name, y) => {
   const [col, row, top, bottom] = bands[name], t = Math.min(1, Math.max(0, (1 - y) / 2));
   return [(col + 0.5) / 16, (row + top + (bottom - top) * t) / 4];
 };
+const turned = (points, tilt = 0) => points.map(([x, y]) => [x * Math.cos(tilt) - y * Math.sin(tilt), x * Math.sin(tilt) + y * Math.cos(tilt)]);
 const SHAPES = {
-  round: (rx, ry, x = 0, y = 0) => {
-    const n = Math.max(rx, ry) < 0.4 ? 8 : SIDES;
-    return Array.from({ length: n }, (_, k) => { const a = (k / n) * 2 * Math.PI; return [x + Math.cos(a) * rx, y + Math.sin(a) * ry]; });
+  round: (n, rx, ry, x = 0, y = 0) => {
+    const count = Math.max(rx, ry) > 0.4 ? n : n === FEW ? 4 : 6;
+    return Array.from({ length: count }, (_, k) => { const a = (k / count) * 2 * Math.PI + (count === 4 ? 0.5 : 0); return [x + Math.cos(a) * rx, y + Math.sin(a) * ry]; });
   },
-  lens: (w, h, tilt) => Array.from({ length: SIDES }, (_, k) => {
-    const a = (k / SIDES) * 2 * Math.PI, x = Math.cos(a) * w, y = Math.sin(a) * h * (1 - 0.3 * Math.abs(Math.cos(a)) ** 3);
-    return [x * Math.cos(tilt) - y * Math.sin(tilt), x * Math.sin(tilt) + y * Math.cos(tilt)];
-  }),
-  almond: (w, h, tilt) => Array.from({ length: SIDES }, (_, k) => {
-    const half = SIDES / 2, over = k < half, x = over ? w - (2 * w * k) / half : -w + (2 * w * (k - half)) / half;
-    const y = (over ? h : -h) * (1 - (x / w) ** 2);
-    return [x * Math.cos(tilt) - y * Math.sin(tilt), x * Math.sin(tilt) + y * Math.cos(tilt)];
-  }),
+  lens: (n, w, h, tilt) => turned(Array.from({ length: n }, (_, k) => {
+    const a = (k / n) * 2 * Math.PI;
+    return [Math.cos(a) * w, Math.sin(a) * h * (1 - 0.3 * Math.abs(Math.cos(a)) ** 3)];
+  }), tilt),
+  almond: (n, w, h, tilt) => turned(Array.from({ length: n }, (_, k) => {
+    const half = n / 2, over = k < half, x = over ? w - (2 * w * k) / half : -w + (2 * w * (k - half)) / half;
+    return [x, (over ? h : -h) * (1 - (x / w) ** 2)];
+  }), tilt),
 };
 
 function readBody(glb) {
@@ -140,11 +142,20 @@ function place(tris, look, spec) {
       centre = a.map((x, k) => (x + b[k]) / 2);
       r = (spec.replace * (b[1] - a[1] + b[2] - a[2])) / 4;
     }
-    if (spec.replace || spec.paint) {
+    if (spec.on) {
+      const on = own ?? patch(tris, spot.tri), [a, b] = boundsOf([...on].flatMap((t) => t.map((v) => v.p)));
+      r = (spec.size / 100) * (b[1] - a[1] + b[2] - a[2]) / 4;
+      centre = a.map((x, k) => (x + b[k]) / 2);
+      if (typeof spec.paint === 'string') {
+        on.forEach((t) => gone.add(t));
+        painted.push(...[...on].map((t) => t.map((v) => ({ ...v, uv: uvOf(spec.paint, (2 * v.p[1] - a[1] - b[1]) / (b[1] - a[1])) }))));
+      }
+    }
+    if (spec.replace || spec.paint === true) {
       const near = (t) => Math.min(...t.map((v) => len(sub(v.p, centre))));
       skin = cellOf(tris.filter((t) => !old.has(t)).reduce((m, t) => (near(t) < near(m) ? t : m)));
     }
-    if (spec.paint) {
+    if (spec.paint === true) {
       const hide = tris.filter((t) => cellOf(t) === skin && !old.has(t)).flat();
       painted.push(...[...old].map((t) => t.map((v) => ({ ...v, uv: hide.reduce((m, h) => (len(sub(h.p, v.p)) < len(sub(m.p, v.p)) ? h : m)).uv }))));
     }
@@ -152,6 +163,8 @@ function place(tris, look, spec) {
     if (look.ball) {
       face = norm([side * look.face[0], look.face[1], look.face[2]]);
       centre = [centre[0] + side * look.out * r, centre[1] + look.up * r, centre[2]];
+    } else if (look.face) {
+      face = norm([side * look.face[0], look.face[1], look.face[2]]);
     } else if (spec.ahead) {
       const [a, b, c] = ground.map((v) => v.p);
       face = norm(cross(sub(b, a), sub(c, a)));
@@ -166,8 +179,6 @@ function place(tris, look, spec) {
         sum = sum.map((x, i) => x + s * c[i]);
       });
       face = norm(sum);
-      const rise = Math.min(0.25 * r, Math.max(0, ...around.filter(Boolean).map((p) => dot(sub(p, centre), face))));
-      if (!spec.hug) centre = centre.map((x, k) => x + face[k] * rise);
     }
     if (!(Math.abs(len(face) - 1) < 0.01)) throw new Error('the skin at that spot is too small or too curved');
     eyes.push({ centre, r, face, skin });
@@ -179,14 +190,14 @@ function build(look, spec, { centre, r, face, skin }, body) {
   const up = norm(sub([0, 1, 0], face.map((x) => x * face[1])));
   let fore = cross(up, face);
   if (fore[2] < 0) fore = fore.map((x) => -x);
-  const mirrored = dot(cross(fore, up), face) < 0, out = [];
+  const mirrored = dot(cross(fore, up), face) < 0, sides = body.length < LIGHT ? FEW : SIDES, out = [];
   const turn = ([x, y, z]) => fore.map((f, k) => f * x + up[k] * y + face[k] * z);
   const vert = (p, n, uv) => ({ p: turn(p).map((x, k) => centre[k] + r * x), n: norm(turn(n)), uv });
   const strip = (a, b) => a.forEach((_, k) => {
     const j = (k + 1) % a.length;
     for (const t of [[a[k], b[k], b[j]], [a[k], b[j], a[j]]]) if (t[0] !== t[2] && t[1] !== t[2] && t[0] !== t[1]) out.push(mirrored ? [t[0], t[2], t[1]] : t);
   });
-  const ring = (f) => Array.from({ length: SIDES }, (_, k) => f((k / SIDES) * 2 * Math.PI));
+  const ring = (f) => Array.from({ length: sides }, (_, k) => f((k / sides) * 2 * Math.PI));
   const polar = (th, ph) => [Math.sin(th) * Math.cos(ph), Math.sin(th) * Math.sin(ph), Math.cos(th)];
 
   const base = body.filter((t) => cellOf(t) === skin).flat().reduce((m, v) => { const d = len(sub(v.p, centre)); return d < m.d ? { d, uv: v.uv } : m; }, { d: Infinity }).uv;
@@ -195,36 +206,36 @@ function build(look, spec, { centre, r, face, skin }, body) {
     const row = Math.floor(base[1] * 4), now = base[1] * 4 - row, tone = spec.tone ?? (now > 0.35 ? -0.16 : 0.14);
     return [base[0], (row + Math.min(0.95, Math.max(0.04, now + tone - 0.04 * y))) / 4];
   };
-  const outlines = look.layers.map(([shape, band, ...size]) => ({ band, line: SHAPES[shape](...size) }));
-  if (spec.rim) outlines.unshift({ band: spec.rim, line: outlines[0].line.map((q) => q.map((x) => x * 1.24)) });
-  const rx = look.ball ? 1 : Math.max(...outlines[0].line.map((q) => Math.abs(q[0])));
-  const ry = look.ball ? 1 : Math.max(...outlines[0].line.map((q) => Math.abs(q[1])));
-  const h = look.ball ? 1 : spec.hug ? look.dome ?? HUG : FLAT;
-  const skinAt = (x, y) => {
-    if (!spec.hug) return 0;
-    const from = turn([x, y, 3]).map((v, k) => centre[k] + r * v), hits = crossings(body, from, face.map((v) => -v)).map((q) => 3 - q.t / r);
-    return hits.length ? Math.max(-1.5, Math.min(0.6, Math.max(...hits))) : -1.5;
-  };
-  const height = (x, y) => skinAt(x, y) + h * Math.sqrt(Math.max(0, 1 - (x / rx) ** 2 - (y / ry) ** 2)) + (spec.hug ? LIFT + (spec.lift ?? 0) : 0);
-  const slope = (x, y) => [(x / rx ** 2) * h, (y / ry ** 2) * h, Math.sqrt(Math.max(0.08, 1 - (x / rx) ** 2 - (y / ry) ** 2))];
-
   if (look.ball) {
-    const rings = Array.from({ length: 7 }, (_, a) => ring((ph) => { const q = polar((a / 6) * Math.PI, ph); return vert(q, q, uvOf(look.ball, q[1])); }));
+    const rings = [0, 0.33, 0.67, 1].map((a) => ring((ph) => { const q = polar(a * 0.55 * Math.PI, ph); return vert(q, q, uvOf(look.ball, q[1])); }));
     rings[0].fill(rings[0][0]);
-    rings[6].fill(rings[6][0]);
-    for (let a = 0; a < 6; a++) strip(rings[a], rings[a + 1]);
+    for (let a = 0; a < 3; a++) strip(rings[a], rings[a + 1]);
   }
-  outlines.forEach(({ band, line }, i) => {
-    const lowest = !look.ball && i === 0, lift = look.ball ? LIFT * (i + 1) : (look.step ?? LIFT) * i;
-    const cx = line.reduce((s, q) => s + q[0], 0) / line.length, cy = line.reduce((s, q) => s + q[1], 0) / line.length;
-    const at = (t) => line.map(([x, y]) => {
-      const a = cx + (x - cx) * t, b = cy + (y - cy) * t;
-      return vert([a, b, height(a, b) + lift], slope(a, b), tint(band, b / ry));
-    });
-    const hub = at(0), rings = [hub.fill(hub[0]), ...(line.length > 8 ? [at(0.7)] : []), at(1)];
-    const wall = (z) => line.map(([x, y]) => vert([x, y, z(x, y)], [x - cx, y - cy, 0.2], tint(band, y / ry)));
-    rings.slice(1).forEach((b, k) => strip(rings[k], b));
-    strip(wall((x, y) => height(x, y) + lift), wall((x, y) => (lowest ? skinAt(x, y) - (spec.hug ? LIFT : SUNK) : height(x, y) - (look.step ?? LIFT))));
+  const ground = look.ball ? [...out] : body;
+  const local = ground.map((tri) => {
+    const q = tri.map((v) => { const d = sub(v.p, centre).map((x) => x / r); return [dot(d, fore), dot(d, up), dot(d, face)]; });
+    return { q, n: tri.map((v) => v.n), area: (q[1][0] - q[0][0]) * (q[2][1] - q[0][1]) - (q[2][0] - q[0][0]) * (q[1][1] - q[0][1]) };
+  }).filter(({ q, area }) => (mirrored ? -area : area) > 1e-6 && q.some((v) => Math.hypot(v[0], v[1]) < 40));
+  const topAt = (x, y) => Math.max(...crossings(ground, turn([x, y, 3]).map((v, k) => centre[k] + r * v), face.map((v) => -v)).map((q) => 3 - q.t / r));
+  const drape = (line, lift, colour) => local.flatMap(({ q, n, area }) => {
+    const weigh = ([x, y]) => [1, 2, 0].map((k) => { const a = q[k], b = q[(k + 1) % 3]; return ((b[0] - a[0]) * (y - a[1]) - (b[1] - a[1]) * (x - a[0])) / area; });
+    let poly = line;
+    for (let k = 0; k < 3 && poly.length; k++) {
+      poly = poly.flatMap((a, j) => {
+        const b = poly[(j + 1) % poly.length], da = weigh(a)[k], db = weigh(b)[k], cross = da >= 0 !== db >= 0;
+        return [...(da >= 0 ? [a] : []), ...(cross ? [a.map((x, m) => x + ((b[m] - x) * da) / (da - db))] : [])];
+      });
+    }
+    poly = poly.filter((a, j) => { const b = poly[(j + 1) % poly.length]; return Math.hypot(a[0] - b[0], a[1] - b[1]) > 0.002; });
+    if (poly.length < 3) return [];
+    const depth = (a) => weigh(a).reduce((s, w, k) => s + w * q[k][2], 0), mid = [0, 1].map((m) => poly.reduce((s, a) => s + a[m], 0) / poly.length);
+    if (Math.abs(depth(mid) - topAt(...mid)) > 0.02) return [];
+    const corner = poly.map((a) => ({ p: turn([...a, depth(a) + lift]).map((x, k) => centre[k] + r * x), n: norm([0, 1, 2].map((m) => weigh(a).reduce((s, w, k) => s + w * n[k][m], 0))), uv: colour(a[1]) }));
+    return corner.slice(2).map((v, k) => (mirrored ? [corner[0], v, corner[k + 1]] : [corner[0], corner[k + 1], v]));
+  });
+  look.layers.forEach(([shape, band, ...size], i) => {
+    const line = SHAPES[shape](sides, ...size), high = Math.max(...line.map((q) => Math.abs(q[1])));
+    out.push(...drape(line, Math.max(LIFT, THIN / r) * (i + 1), (y) => tint(band, y / high)));
   });
   if (look.lid) {
     const { open, top, bottom, cut, tilt, size } = look.lid;
@@ -239,7 +250,7 @@ function build(look, spec, { centre, r, face, skin }, body) {
       const o = mouth(ph), q = polar(o + a * (Math.PI * 0.97 - o), ph), v = vert(q.map((x) => x * scale), a ? q : [q[0] * 0.4, q[1] * 0.4, 1]);
       return { ...v, uv: skinUv(v.p) };
     });
-    const edge = 1.13, steps = [0, 0.2, 0.45, 0.7, 1];
+    const edge = 1.13, steps = [0, 0.2, 0.6, 1];
     const rings = [shell(0, 0.96), ...steps.map((a) => shell(a, Math.min(size, edge + (size - edge) * a * 5)))];
     rings.slice(1).forEach((b, k) => strip(rings[k], b));
   }
