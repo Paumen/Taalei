@@ -6692,14 +6692,14 @@
    "name": "taalei-kit",
    "note": "ornament comes from the Scythian Decoration source zip, which has no licence file and no author named; see kits/workfiles/taalei-kit/ornament-LICENSE.txt. victorian-house is rebuilt from MrChimp2313's CC0 Victorian Style House (Blend Swap 74114).",
    "licenseLabel": "CC0",
-   "count": 207,
+   "count": 218,
    "packs": [
     "Scythian Decoration",
     "Taalei",
     "Victorian Style House (Blend Swap)"
    ],
    "origins": {
-    "Taalei": 148,
+    "Taalei": 159,
     "League Night: Bowling Alley Props": 1,
     "procedureel": 5,
     "House Edge: Casino Floor Props": 2,
@@ -6716,12 +6716,14 @@
     "Victorian Style House (Blend Swap)": 1
    },
    "scales": {
-    "1": 18,
+    "1": 22,
     "1.6": 1,
     "0.49": 1,
+    "0.42": 2,
+    "0.66": 2,
     "0.7": 3,
     "0.77": 8,
-    "0.5": 8,
+    "0.5": 9,
     "none": 23,
     "1.382": 1,
     "0.99": 1,
@@ -6734,7 +6736,7 @@
     "0.18": 1,
     "0.303": 24,
     "0.55": 1,
-    "0.42": 1,
+    "1.2": 1,
     "0.2258": 2,
     "0.792": 4,
     "0.7939": 1,
@@ -6746,6 +6748,7 @@
     "0.6": 2,
     "1.221": 1,
     "1.15": 1,
+    "0.75": 5,
     "1.187": 1,
     "0.4664": 1,
     "0.418": 1,
@@ -6763,6 +6766,7 @@
     "0.35": 3,
     "0.9963": 1,
     "0.88": 1,
+    "1.12": 1,
     "0.9224": 1,
     "0.4567": 1,
     "0.7365": 1,
@@ -6772,7 +6776,6 @@
     "0.3608": 1,
     "0.93": 1,
     "0.9": 1,
-    "0.75": 4,
     "0.2930884": 1,
     "0.11": 2,
     "1.04": 2,
@@ -6808,12 +6811,12 @@
     "0.2": 1
    },
    "smooth": {
-    "smooth": 200,
+    "smooth": 211,
     "none": 7
    },
    "kitCheck": {
-    "factor": 1.05,
-    "kinds": 71
+    "factor": 1.06,
+    "kinds": 74
    }
   },
   {
@@ -28362,6 +28365,15 @@
    ]
   },
   {
+   "id": "taalei-kit/grey-wolf",
+   "type": "color-variant",
+   "main": "taalei-kit/grey-wolf",
+   "members": [
+    "taalei-kit/grey-wolf",
+    "taalei-kit/arctic-wolf"
+   ]
+  },
+  {
    "id": "aq-pond/pot-clay",
    "type": "color-variant",
    "main": "aq-pond/pot-clay",
@@ -29115,7 +29127,7 @@
    "name": "Bone",
    "type": "material",
    "description": "Bone as bone: loose bones, ribcages, skulls, the bone in a joint of meat.",
-   "count": 186,
+   "count": 188,
    "parent": "animal"
   },
   {
@@ -29139,7 +29151,7 @@
    "name": "Hair",
    "type": "material",
    "description": "Hair and fur.",
-   "count": 101,
+   "count": 110,
    "parent": "animal"
   },
   {
@@ -29214,7 +29226,7 @@
    "name": "Organic",
    "type": "material",
    "description": "Plant matter that is neither leaf nor wood: blooms, mushroom caps and stems, dried stalks, husks, grain.",
-   "count": 296
+   "count": 298
   },
   {
    "id": "actor",
@@ -33585,14 +33597,14 @@
    "name": "Nature",
    "type": "kind",
    "description": "Living things, what is left of them, and the ground and rock they live on.",
-   "count": 1182
+   "count": 1193
   },
   {
    "id": "nature-fauna",
    "name": "Fauna",
    "type": "kind",
    "description": "Animals with no leaf that fits: crab, lobster, spider, worm.",
-   "count": 157,
+   "count": 168,
    "color": "#3e8fd0"
   },
   {
@@ -33621,28 +33633,28 @@
    "name": "Mammal",
    "type": "kind",
    "description": "Mammals with no leaf that fits: elephant, mastodon, kangaroo, squirrel.",
-   "count": 57
+   "count": 66
   },
   {
    "id": "nature-fauna-mammal-hoofed",
    "name": "Hoofed",
    "type": "kind",
    "description": "Mammal on hooves or that chews the cud: horse, cow, sheep, pig, deer, camel, giraffe.",
-   "count": 28
+   "count": 30
   },
   {
    "id": "nature-fauna-mammal-carnivore",
    "name": "Carnivore",
    "type": "kind",
    "description": "Land predator: dog, wolf, fox. Not: seals (→ nature-fauna-mammal-marine).",
-   "count": 13
+   "count": 18
   },
   {
    "id": "nature-fauna-mammal-marine",
    "name": "Marine",
    "type": "kind",
    "description": "Mammal that lives in the sea: whale, dolphin, seal.",
-   "count": 9
+   "count": 10
   },
   {
    "id": "nature-fauna-amphibian",
@@ -33691,7 +33703,7 @@
    "name": "Reptile",
    "type": "kind",
    "description": "Turtle, snake, lizard, or a part of one.",
-   "count": 6
+   "count": 8
   },
   {
    "id": "nature-flora",
@@ -35220,7 +35232,7 @@
    "name": "Big version",
    "type": "attribute",
    "description": "A clearly bigger version of its kind: double, high, long or tall. Only on kinds that set scale in lint/kinds.json.",
-   "count": 165,
+   "count": 166,
    "kinds": [
     "actor-figure-monster",
     "resource-material-wood-log",
@@ -35287,7 +35299,7 @@
    "name": "Small",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2543,
+   "count": 2544,
    "derived": true
   },
   {
@@ -35295,7 +35307,7 @@
    "name": "Medium",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2780,
+   "count": 2783,
    "derived": true
   },
   {
@@ -35303,7 +35315,7 @@
    "name": "Large",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2290,
+   "count": 2297,
    "derived": true
   },
   {
@@ -98661,7 +98673,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 1.37
+   "thickRel": 1.36
   },
   {
    "kit": "grab-animals",
@@ -98709,7 +98721,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 1.5
+   "thickRel": 1.52
   },
   {
    "kit": "grab-animals",
@@ -98847,7 +98859,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 1.39
+   "thickRel": 1.41
   },
   {
    "kit": "grab-animals",
@@ -98940,7 +98952,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "grab-animals",
@@ -99026,7 +99038,7 @@
     "grab",
     "special-organic"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.15
   },
   {
    "kit": "grab-animals",
@@ -99071,7 +99083,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 0.89
+   "thickRel": 0.88
   },
   {
    "kit": "grab-animals",
@@ -99162,7 +99174,7 @@
     "grab",
     "special-organic"
    ],
-   "thickRel": 1.86
+   "thickRel": 1.87
   },
   {
    "kit": "grab-animals",
@@ -99207,7 +99219,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.88
   },
   {
    "kit": "grab-animals",
@@ -99294,7 +99306,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.03
   },
   {
    "kit": "grab-animals",
@@ -99480,7 +99492,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 1.55
+   "thickRel": 1.54
   },
   {
    "kit": "grab-animals",
@@ -99573,7 +99585,7 @@
     "grab",
     "skin"
    ],
-   "thickRel": 1.61
+   "thickRel": 1.63
   },
   {
    "kit": "grab-animals",
@@ -99616,7 +99628,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.04
   },
   {
    "kit": "grab-animals",
@@ -99661,7 +99673,7 @@
     "grab",
     "special-organic"
    ],
-   "thickRel": 1.87
+   "thickRel": 1.89
   },
   {
    "kit": "grab-animals",
@@ -99760,7 +99772,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 1.51
+   "thickRel": 1.53
   },
   {
    "kit": "grab-animals",
@@ -332554,7 +332566,7 @@
     "bone",
     "special-organic"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.1
   },
   {
    "kit": "mint",
@@ -352705,7 +352717,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.96
   },
   {
    "kit": "quat-animals",
@@ -352772,7 +352784,7 @@
     "Gallop_Jump"
    ],
    "variant": "quat-animals/cow",
-   "thickRel": 1.51
+   "thickRel": 1.53
   },
   {
    "kit": "quat-animals",
@@ -352839,7 +352851,7 @@
     "Gallop_Jump"
    ],
    "variant": "quat-animals/cow",
-   "thickRel": 1.55
+   "thickRel": 1.56
   },
   {
    "kit": "quat-animals",
@@ -352903,7 +352915,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 0.81
+   "thickRel": 0.82
   },
   {
    "kit": "quat-animals",
@@ -352964,7 +352976,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.95
   },
   {
    "kit": "quat-animals",
@@ -353024,7 +353036,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.98
   },
   {
    "kit": "quat-animals",
@@ -353088,7 +353100,7 @@
     "Idle"
    ],
    "variant": "quat-animals/horse",
-   "thickRel": 0.86
+   "thickRel": 0.87
   },
   {
    "kit": "quat-animals",
@@ -353154,7 +353166,7 @@
     "Idle"
    ],
    "variant": "quat-animals/horse",
-   "thickRel": 0.86
+   "thickRel": 0.87
   },
   {
    "kit": "quat-animals",
@@ -353338,7 +353350,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 0.83
+   "thickRel": 0.84
   },
   {
    "kit": "quat-animals",
@@ -353446,7 +353458,7 @@
     "qua",
     "skin"
    ],
-   "thickRel": 1.46
+   "thickRel": 1.47
   },
   {
    "kit": "quat-animals-2",
@@ -353491,7 +353503,7 @@
     "hair",
     "qua"
    ],
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "quat-animals-2",
@@ -353581,7 +353593,7 @@
     "qua",
     "skin"
    ],
-   "thickRel": 2
+   "thickRel": 2.02
   },
   {
    "kit": "quat-animals-2",
@@ -353626,7 +353638,7 @@
     "hair",
     "qua"
    ],
-   "thickRel": 1.18
+   "thickRel": 1.17
   },
   {
    "kit": "quat-animals-2",
@@ -353671,7 +353683,7 @@
     "hair",
     "qua"
    ],
-   "thickRel": 1.38
+   "thickRel": 1.39
   },
   {
    "kit": "quat-animals-2",
@@ -353714,7 +353726,7 @@
     "hair",
     "qua"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.96
   },
   {
    "kit": "quat-apocalypse",
@@ -354336,7 +354348,7 @@
     "HitReact_Right",
     "HitReact_Left"
    ],
-   "thickRel": 1
+   "thickRel": 0.99
   },
   {
    "kit": "quat-apocalypse",
@@ -361356,7 +361368,7 @@
     "Rat_Run",
     "Rat_Walk"
    ],
-   "thickRel": 1.53
+   "thickRel": 1.57
   },
   {
    "kit": "quat-enemies",
@@ -384144,7 +384156,7 @@
     "qua",
     "tba"
    ],
-   "thickRel": 0.87
+   "thickRel": 0.88
   },
   {
    "kit": "quat-ocean",
@@ -385101,7 +385113,7 @@
     "qua",
     "tba"
    ],
-   "thickRel": 0.73
+   "thickRel": 0.72
   },
   {
    "kit": "quat-ocean",
@@ -428578,7 +428590,7 @@
     "rgp",
     "skin"
    ],
-   "thickRel": 0.99
+   "thickRel": 1
   },
   {
    "kit": "rgp-medieval",
@@ -430014,7 +430026,7 @@
     "rgp",
     "skin"
    ],
-   "thickRel": 1.98
+   "thickRel": 2
   },
   {
    "kit": "rgp-medieval",
@@ -432284,7 +432296,7 @@
     "rgp",
     "skin"
    ],
-   "thickRel": 2.33
+   "thickRel": 2.35
   },
   {
    "kit": "rgp-medieval",
@@ -463457,6 +463469,124 @@
   },
   {
    "kit": "taalei-kit",
+   "name": "arctic-fox",
+   "hash": "d9a4f5e353",
+   "kind": "nature-fauna-mammal-carnivore",
+   "size": "s",
+   "wdh": [
+    0.319,
+    0.378,
+    0.367
+   ],
+   "tris": 3459,
+   "tpu": 10085,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 154256,
+   "vtx": 4128,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0081,
+   "thick": 0.155,
+   "avgTri": 0.00013,
+   "anglePct": 10,
+   "pieces": 10,
+   "vpt": 1.19,
+   "cells": [
+    "5,2",
+    "14,3",
+    "13,3"
+   ],
+   "colors": [
+    "#59534e",
+    "#88735f",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "hair"
+   ],
+   "thickRel": 1.21,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "tpu",
+     "text": "tpu 10085 over max 10000 (nature-fauna)"
+    }
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "arctic-wolf",
+   "hash": "a3ef52b85d",
+   "kind": "nature-fauna-mammal-carnivore",
+   "size": "m",
+   "wdh": [
+    0.248,
+    0.748,
+    0.523
+   ],
+   "tris": 3527,
+   "tpu": 10283,
+   "mat": 1,
+   "bands": 4,
+   "calls": 1,
+   "bytes": 216172,
+   "vtx": 6050,
+   "gridMod": true,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0184,
+   "thick": 0.1196,
+   "avgTri": 0.00034,
+   "anglePct": 2,
+   "pieces": 20,
+   "vpt": 1.72,
+   "cells": [
+    "5,2",
+    "14,3",
+    "6,0",
+    "13,3"
+   ],
+   "colors": [
+    "#59534e",
+    "#88735f",
+    "#dbd0b5",
+    "#f1a63b"
+   ],
+   "tags": [
+    "hair"
+   ],
+   "variant": "taalei-kit/grey-wolf",
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0021,
+     "view": "315/50",
+     "causes": {
+      "inverted": 0.38,
+      "open": 0.62
+     }
+    }
+   ],
+   "thickRel": 0.93,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "tpu",
+     "text": "tpu 10283 over max 10000 (nature-fauna)"
+    },
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.2% of view 315/50 over 0.2%: open 62.0%, inverted 38.0%"
+    }
+   ]
+  },
+  {
+   "kit": "taalei-kit",
    "name": "armillary-sphere-gilt",
    "hash": "60d8d2b69e",
    "kind": "device-mechanical-instrument-measuring",
@@ -464289,6 +464419,60 @@
     "mounted",
     "wood-dark",
     "wood-mid"
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "boa-constrictor",
+   "hash": "4713fda86a",
+   "kind": "nature-fauna-reptile",
+   "size": "m",
+   "wdh": [
+    0.444,
+    0.549,
+    0.24
+   ],
+   "tris": 4191,
+   "tpu": 12219,
+   "mat": 1,
+   "bands": 6,
+   "calls": 1,
+   "bytes": 154024,
+   "vtx": 3983,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0111,
+   "thick": 0.1045,
+   "avgTri": 0.00013,
+   "anglePct": 11,
+   "pieces": 3,
+   "vpt": 0.95,
+   "cells": [
+    "0,0",
+    "3,0",
+    "5,2",
+    "6,0",
+    "13,3",
+    "8,0"
+   ],
+   "colors": [
+    "#52301e",
+    "#59534e",
+    "#7a3525",
+    "#ca9f6e",
+    "#dbd0b5",
+    "#f1a63b"
+   ],
+   "tags": [
+    "special-organic"
+   ],
+   "lint": [
+    {
+     "level": "warning",
+     "check": "tpu",
+     "text": "tpu 12219 over max 10000 (nature-fauna)"
+    }
    ]
   },
   {
@@ -465518,6 +465702,55 @@
     "modern",
     "plastic",
     "tba"
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "crocodile",
+   "hash": "f0b34fd3ba",
+   "kind": "nature-fauna-reptile",
+   "size": "l",
+   "wdh": [
+    1.019,
+    1.015,
+    0.199
+   ],
+   "tris": 3217,
+   "tpu": 4443,
+   "mat": 1,
+   "bands": 6,
+   "calls": 1,
+   "bytes": 171488,
+   "vtx": 4712,
+   "gridMod": true,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0279,
+   "thick": 0.0713,
+   "avgTri": 0.00031,
+   "anglePct": 3,
+   "pieces": 17,
+   "vpt": 1.46,
+   "cells": [
+    "1,1",
+    "3,1",
+    "0,0",
+    "6,0",
+    "13,3",
+    "5,2"
+   ],
+   "colors": [
+    "#21552a",
+    "#59534e",
+    "#66852a",
+    "#ca9f6e",
+    "#dbd0b5",
+    "#f1a63b"
+   ],
+   "tags": [
+    "scale-big",
+    "special-organic"
    ]
   },
   {
@@ -466807,6 +467040,53 @@
   },
   {
    "kit": "taalei-kit",
+   "name": "gorilla",
+   "hash": "1ac95822fd",
+   "kind": "nature-fauna-mammal",
+   "size": "l",
+   "wdh": [
+    0.579,
+    0.911,
+    0.803
+   ],
+   "tris": 4637,
+   "tpu": 10948,
+   "mat": 1,
+   "bands": 2,
+   "calls": 1,
+   "bytes": 245984,
+   "vtx": 6774,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.1489,
+   "thick": 0.1192,
+   "avgTri": 0.0004,
+   "anglePct": 4,
+   "pieces": 3,
+   "vpt": 1.46,
+   "cells": [
+    "13,3",
+    "6,0"
+   ],
+   "colors": [
+    "#59534e",
+    "#f1a63b"
+   ],
+   "tags": [
+    "hair"
+   ],
+   "thickRel": 0.88,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "tpu",
+     "text": "tpu 10948 over max 10000 (nature-fauna)"
+    }
+   ]
+  },
+  {
+   "kit": "taalei-kit",
    "name": "graduation-cap",
    "hash": "41aeeb546f",
    "kind": "actor-worn-apparel-headgear",
@@ -466948,6 +467228,121 @@
     "wood-light"
    ],
    "variant": "taalei-kit/grand-piano-black"
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "grey-wolf",
+   "hash": "fe95b51d33",
+   "kind": "nature-fauna-mammal-carnivore",
+   "size": "m",
+   "wdh": [
+    0.248,
+    0.748,
+    0.523
+   ],
+   "tris": 3527,
+   "tpu": 10283,
+   "mat": 1,
+   "bands": 4,
+   "calls": 1,
+   "bytes": 216164,
+   "vtx": 6050,
+   "gridMod": true,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0184,
+   "thick": 0.1196,
+   "avgTri": 0.00034,
+   "anglePct": 2,
+   "pieces": 20,
+   "vpt": 1.72,
+   "cells": [
+    "14,3",
+    "13,3",
+    "5,2",
+    "6,0"
+   ],
+   "colors": [
+    "#59534e",
+    "#88735f",
+    "#dbd0b5",
+    "#f1a63b"
+   ],
+   "tags": [
+    "hair"
+   ],
+   "variant": "taalei-kit/grey-wolf",
+   "backface": [
+    {
+     "side": "above",
+     "share": 0.0021,
+     "view": "315/50",
+     "causes": {
+      "inverted": 0.38,
+      "open": 0.62
+     }
+    }
+   ],
+   "thickRel": 0.93,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "tpu",
+     "text": "tpu 10283 over max 10000 (nature-fauna)"
+    },
+    {
+     "level": "warning",
+     "check": "backface",
+     "text": "0.2% of view 315/50 over 0.2%: open 62.0%, inverted 38.0%"
+    }
+   ]
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "grizzly-bear",
+   "hash": "c514d321e9",
+   "kind": "nature-fauna-mammal-carnivore",
+   "size": "l",
+   "wdh": [
+    0.483,
+    1.166,
+    0.705
+   ],
+   "tris": 2965,
+   "tpu": 7468,
+   "mat": 1,
+   "bands": 5,
+   "calls": 1,
+   "bytes": 152316,
+   "vtx": 4160,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.1045,
+   "thick": 0.1667,
+   "avgTri": 0.00064,
+   "anglePct": 4,
+   "pieces": 9,
+   "vpt": 1.4,
+   "cells": [
+    "2,0",
+    "3,0",
+    "5,2",
+    "0,0",
+    "13,3"
+   ],
+   "colors": [
+    "#52301e",
+    "#59534e",
+    "#713e14",
+    "#ca9f6e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "hair"
+   ],
+   "thickRel": 1.3
   },
   {
    "kit": "taalei-kit",
@@ -467460,6 +467855,57 @@
    ],
    "variant": "taalei-kit/hanging-scale",
    "thickRel": 0.82
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "harbour-seal",
+   "hash": "089fb42366",
+   "kind": "nature-fauna-mammal-marine",
+   "size": "l",
+   "wdh": [
+    0.345,
+    0.85,
+    0.296
+   ],
+   "tris": 3955,
+   "tpu": 11531,
+   "mat": 1,
+   "bands": 4,
+   "calls": 1,
+   "bytes": 132664,
+   "vtx": 3360,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0118,
+   "thick": 0.2131,
+   "avgTri": 0.00014,
+   "anglePct": 15,
+   "pieces": 5,
+   "vpt": 0.85,
+   "cells": [
+    "14,3",
+    "12,3",
+    "5,2",
+    "13,3"
+   ],
+   "colors": [
+    "#57493d",
+    "#59534e",
+    "#88735f",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "hair"
+   ],
+   "thickRel": 1.26,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "tpu",
+     "text": "tpu 11531 over max 10000 (nature-fauna)"
+    }
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -469736,6 +470182,48 @@
   },
   {
    "kit": "taalei-kit",
+   "name": "polar-bear",
+   "hash": "6f55fae2fd",
+   "kind": "nature-fauna-mammal-carnivore",
+   "size": "l",
+   "wdh": [
+    0.832,
+    1.181,
+    0.69
+   ],
+   "tris": 2267,
+   "tpu": 3296,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 88508,
+   "vtx": 2297,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.001,
+   "minWall": 0.1791,
+   "thick": 0.1493,
+   "avgTri": 0.00099,
+   "anglePct": 6,
+   "pieces": 4,
+   "vpt": 1.01,
+   "cells": [
+    "5,2",
+    "14,3",
+    "13,3"
+   ],
+   "colors": [
+    "#59534e",
+    "#88735f",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "hair"
+   ],
+   "thickRel": 1.17
+  },
+  {
+   "kit": "taalei-kit",
    "name": "popcorn-machine",
    "hash": "bbe12f6ed9",
    "kind": "device-machine-public-kiosk",
@@ -469887,6 +470375,60 @@
   },
   {
    "kit": "taalei-kit",
+   "name": "red-deer-stag",
+   "hash": "677dd801f2",
+   "kind": "nature-fauna-mammal-hoofed",
+   "size": "l",
+   "wdh": [
+    0.45,
+    0.863,
+    0.933
+   ],
+   "tris": 4779,
+   "tpu": 10453,
+   "mat": 1,
+   "bands": 5,
+   "calls": 1,
+   "bytes": 247560,
+   "vtx": 6796,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.006,
+   "thick": 0.0824,
+   "avgTri": 0.00021,
+   "anglePct": 3,
+   "pieces": 7,
+   "vpt": 1.42,
+   "cells": [
+    "5,2",
+    "0,0",
+    "2,0",
+    "13,3",
+    "3,0"
+   ],
+   "colors": [
+    "#52301e",
+    "#59534e",
+    "#713e14",
+    "#ca9f6e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "bone",
+    "hair"
+   ],
+   "thickRel": 0.8,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "tpu",
+     "text": "tpu 10453 over max 10000 (nature-fauna)"
+    }
+   ]
+  },
+  {
+   "kit": "taalei-kit",
    "name": "red-paper-lantern",
    "hash": "8fe74972db",
    "kind": "decor-seasonal",
@@ -469929,6 +470471,53 @@
     "textile-cloth-dark"
    ],
    "thickRel": 1.55
+  },
+  {
+   "kit": "taalei-kit",
+   "name": "reindeer",
+   "hash": "75d0daa9b3",
+   "kind": "nature-fauna-mammal-hoofed",
+   "size": "l",
+   "wdh": [
+    0.468,
+    0.928,
+    0.957
+   ],
+   "tris": 3880,
+   "tpu": 8274,
+   "mat": 1,
+   "bands": 5,
+   "calls": 1,
+   "bytes": 234756,
+   "vtx": 6565,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0,
+   "minWall": 0.0207,
+   "thick": 0.085,
+   "avgTri": 0.00034,
+   "anglePct": 4,
+   "pieces": 5,
+   "vpt": 1.69,
+   "cells": [
+    "5,2",
+    "0,0",
+    "3,0",
+    "12,3",
+    "13,3"
+   ],
+   "colors": [
+    "#52301e",
+    "#57493d",
+    "#59534e",
+    "#ca9f6e",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "bone",
+    "hair"
+   ],
+   "thickRel": 0.83
   },
   {
    "kit": "taalei-kit",
@@ -472090,7 +472679,7 @@
     "hair",
     "special-organic"
    ],
-   "thickRel": 1
+   "thickRel": 1.02
   },
   {
    "kit": "taalei-kit",
@@ -475074,7 +475663,7 @@
      }
     }
    ],
-   "thickRel": 0.97,
+   "thickRel": 0.98,
    "lint": [
     {
      "level": "warning",
@@ -475333,7 +475922,7 @@
    "tags": [
     "special-organic"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.97
   },
   {
    "kit": "valley",
@@ -475432,7 +476021,7 @@
    "tags": [
     "special-organic"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.02
   },
   {
    "kit": "valley",
@@ -475564,7 +476153,7 @@
    "tags": [
     "hair"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.61
   },
   {
    "kit": "valley",
