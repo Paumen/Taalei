@@ -30,6 +30,7 @@ export const BRONKITS = [
   { map: 'PropsLite_FBX', naam: 'Medieval Props Lite', kit: 'props', formaat: 'fbx' },
   { map: 'Rocks', naam: 'Rocks', kit: 'rocks', formaat: 'fbx', splitsPerMesh: true },
   { map: 'ocean', naam: 'Ocean', kit: 'quat-ocean', source: 'qua', formaat: 'fbx' },
+  { map: 'Taalei_Orcas', naam: 'Taalei Orcas', kit: 'quat-ocean', formaat: 'glb' },
 
   { map: 'KayKit_Dungeon_Pack_1.0', naam: 'KayKit Dungeon Pack 1.0', kit: 'kay-dun-1', source: 'kay', formaat: 'glb' },
   { map: 'KayKit_Skeletons_1.0', naam: 'KayKit Skeletons 1.0', kit: 'kay-skeleton-1', source: 'kay', formaat: 'glb' },
@@ -267,6 +268,7 @@ export const BRONKITS = [
   { map: 'Mint_gg_Keeps', naam: 'Mint.gg Keeps', kit: 'mint', formaat: 'glb' },
   { map: 'Cozy_Music_Kit_grab3d', naam: 'Cozy Music Kit (grab3d)', kit: 'cozy-music', source: 'grab', formaat: 'glb' },
   { map: 'Low_Poly_Animals_grab3d', naam: 'Low Poly Animals (grab3d)', kit: 'grab-animals', source: 'grab', formaat: 'glb' },
+  { map: 'High_Detail_Animals_grab3d', naam: 'High Detail Animals (grab3d)', kit: 'grab-animals', source: 'grab', formaat: 'glb' },
   { map: 'Animated_Animal_Pack', naam: 'Animated Animal Pack', kit: 'quat-animals', source: 'qua', formaat: 'glb' },
   { map: 'Farm_Animals_Pack_by_Quaternius_OBJ', naam: 'Farm Animals Pack', kit: 'quat-animals-2', source: 'qua', formaat: 'obj' },
   { map: 'Low_Poly_WW2_German_Tanks', naam: 'Low Poly WW2 German Tanks', kit: 'ww2-tanks', formaat: 'fbx', alleMappen: true },

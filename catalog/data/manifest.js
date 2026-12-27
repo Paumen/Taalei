@@ -1291,7 +1291,7 @@ window.KENNEY_KITS = [
   "slug": "grab-animals",
   "url": "https://grab3d.com/models/animals/",
   "licenseLabel": "CC0 1.0",
-  "note": "The low poly animals of grab3d, AI-assisted models recoloured onto the colormap."
+  "note": "The low poly animals of grab3d and a rebuilt orca, AI-assisted models recoloured onto the colormap."
  },
  {
   "slug": "quat-animals-2",
