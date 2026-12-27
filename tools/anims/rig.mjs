@@ -102,7 +102,7 @@ function fit(p, from, to) {
   return new Vector3(p.x * wide, along(p.y, from.y, to.y), along(p.z, from.z, to.z));
 }
 
-function findTail(points, index, mark) {
+function weld(points, index) {
   const ids = new Map(), spots = [];
   const of = Array.from({ length: points.length / 3 }, (_, i) => {
     const p = V(points, i * 3), key = p.toArray().map((v) => v.toFixed(4)).join();
@@ -116,21 +116,30 @@ function findTail(points, index, mark) {
   const shells = [], done = new Set();
   spots.forEach((_, i) => { if (!done.has(i)) { const shell = spread([i], () => true); shell.forEach((j) => done.add(j)); shells.push([...shell]); } });
   shells.sort((a, b) => b.length - a.length);
-  const linked = [...shells[0]];
+  const linked = [...shells[0]], anchors = [null];
   for (const shell of shells.slice(1)) {
     let gap = Infinity, pair;
     for (const a of shell) for (const b of linked) { const d = spots[a].distanceToSquared(spots[b]); if (d < gap) { gap = d; pair = [a, b]; } }
     join(...pair);
+    anchors.push(pair[1]);
     linked.push(...shell);
   }
-  const far = spots.map(() => Infinity), open = new Set();
-  spots.forEach((p, i) => { if (p.z > mark.z[3]) { far[i] = 0; open.add(i); } });
-  while (open.size) {
-    let i = -1;
-    for (const j of open) if (i < 0 || far[j] < far[i]) i = j;
-    open.delete(i);
-    for (const j of near[i]) { const d = far[i] + spots[i].distanceTo(spots[j]); if (d < far[j]) { far[j] = d; open.add(j); } }
-  }
+  const reach = (from) => {
+    const far = spots.map(() => Infinity), open = new Set(from);
+    for (const i of from) far[i] = 0;
+    while (open.size) {
+      let i = -1;
+      for (const j of open) if (i < 0 || far[j] < far[i]) i = j;
+      open.delete(i);
+      for (const j of near[i]) { const d = far[i] + spots[i].distanceTo(spots[j]); if (d < far[j]) { far[j] = d; open.add(j); } }
+    }
+    return far;
+  };
+  return { of, spots, near, spread, shells, anchors, reach };
+}
+
+function findTail({ of, spots, near, spread, reach }, mark) {
+  const far = reach(spots.flatMap((p, i) => (p.z > mark.z[3] ? [i] : [])));
   const end = Math.max(...far);
   let tail = [];
   for (let step = 1; step < 120; step++) {
@@ -156,7 +165,104 @@ function findTail(points, index, mark) {
     for (const [i, k] of along) { const w = Math.exp(-(((k - f) / 0.12) ** 2)); sum.addScaledVector(spots[i], w); total += w; }
     return sum.divideScalar(total);
   };
-  return { at: (i) => along.get(of[i]), spine, count: tail.length };
+  return { at: (i) => along.get(of[i]), has: (j) => along.has(j), spine, count: tail.length };
+}
+
+const LIMB = /^(FF|FFB|IKFrontLeg|IKBackLeg|(Front|Back)(Shoulder|Leg|UpperLeg|LowerLeg))\.[LR]$/;
+const limbOf = (name) => (LIMB.test(name) ? `${/^(FFB|IKBack|Back)/.test(name) ? 'back' : 'front'}${name.at(-1)}` : null);
+const ease = (t) => { const x = Math.min(1, Math.max(0, t)); return x * x * (3 - 2 * x); };
+
+function findLegs(mesh, mark, tail) {
+  const { spots, spread, reach } = mesh;
+  const soles = spots.map((p) => (p.y < mark.ground + 0.05 * mark.height ? `${p.z < mark.z[2] ? 'back' : 'front'}${p.x > 0 ? 'L' : 'R'}` : null));
+  const legs = {};
+  for (const name of ['frontL', 'frontR', 'backL', 'backR']) {
+    const start = soles.flatMap((v, i) => (v === name ? [i] : [])), sign = name.at(-1) === 'L' ? 1 : -1;
+    let best = start, top = mark.ground + 0.05 * mark.height;
+    for (let y = top; y < mark.belly + 0.12 * mark.height; y += 0.01 * mark.height) {
+      const part = [...spread(start, (j) => spots[j].y < y && !tail?.has(j))];
+      if (part.some((j) => (soles[j] && soles[j] !== name) || spots[j].x * sign < -0.1 * mark.stance || Math.abs(spots[j].z - (name.startsWith('back') ? mark.z[1] : mark.z[3])) > 0.38 * (mark.z[3] - mark.z[1]))) break;
+      best = part;
+      top = y;
+    }
+    const inside = new Set(best), far = reach(best), fade = Math.max(0.55 * (top - mark.ground), 0.16 * mark.height);
+    legs[name] = { top, inside, hold: spots.map((p, i) => (inside.has(i) ? 1 : p.y < top - 0.02 * mark.height || tail?.has(i) ? 0 : ease(1 - far[i] / fade) * ease((p.x * sign) / (0.7 * mark.stance)))) };
+  }
+  return legs;
+}
+
+function settle({ joints, weights }, mesh, donor, mark, legs, tail) {
+  const { of, spots, near, shells, anchors } = mesh, names = donor.bones.map((b) => b.name), limbs = names.map(limbOf);
+  const body = { front: names.indexOf('Torso3'), back: names.indexOf('Back') };
+  const sums = spots.map(() => new Map()), first = new Map();
+  of.forEach((j, i) => { if (!first.has(j)) first.set(j, i); });
+  first.forEach((i, j) => { for (let k = 0; k < 4; k++) if (weights[i * 4 + k]) sums[j].set(joints[i * 4 + k], weights[i * 4 + k]); });
+  sums.forEach((sum, j) => {
+    if (tail?.has(j)) return;
+    const own = Object.keys(legs).reduce((a, b) => (legs[b].hold[j] > legs[a].hold[j] ? b : a));
+    let lost = 0, rest = 0;
+    for (const [b, w] of sum) {
+      if (!limbs[b]) { rest += w; continue; }
+      const kept = limbs[b] === own ? w * legs[own].hold[j] : 0;
+      lost += w - kept;
+      if (kept) sum.set(b, kept); else sum.delete(b);
+    }
+    if (!lost) return;
+    if (rest > 0.05) { for (const [b, w] of sum) if (!limbs[b]) sum.set(b, w * (1 + lost / rest)); } else { const b = body[spots[j].z < mark.z[2] ? 'back' : 'front']; sum.set(b, (sum.get(b) ?? 0) + lost); }
+  });
+  let now = sums;
+  const size = 0.05 * mark.height;
+  for (let turn = 0; turn < 6; turn++) {
+    now = now.map((sum, j) => {
+      const mix = new Map(sum);
+      let total = 1;
+      for (const n of near[j]) {
+        const w = Math.exp(-((spots[j].distanceTo(spots[n]) / size) ** 2));
+        total += w;
+        for (const [b, v] of now[n]) mix.set(b, (mix.get(b) ?? 0) + v * w);
+      }
+      mix.forEach((v, b) => mix.set(b, v / total));
+      return mix;
+    });
+  }
+  shells.forEach((shell, k) => {
+    if (!k) return;
+    const span = [0, 1, 2].map((c) => { const v = shell.map((j) => spots[j].getComponent(c)); return Math.max(...v) - Math.min(...v); });
+    if (Math.hypot(...span) < 0.14 * mark.height && !shell.some((j) => tail?.has(j) || Object.values(legs).some((l) => l.inside.has(j)))) shell.forEach((j) => { now[j] = now[anchors[k]]; });
+  });
+  return pack(now, of);
+}
+
+function pack(sums, of) {
+  const joints = new Uint16Array(of.length * 4), weights = new Float32Array(joints.length);
+  const packed = sums.map((sum) => { const best = [...sum].filter(([, w]) => w > 1e-3).sort((a, b) => b[1] - a[1]).slice(0, 4), total = best.reduce((t, [, w]) => t + w, 0); return best.map(([b, w]) => [b, w / total]); });
+  of.forEach((j, i) => packed[j].forEach(([b, w], k) => { joints[i * 4 + k] = b; weights[i * 4 + k] = w; }));
+  return { joints, weights };
+}
+
+function wave({ of, spots }, donor, mark) {
+  const parent = donor.bones.map((b) => donor.bones.indexOf(b.parent)), fin = donor.bones.map((b) => /^(Bone|Fin)/.test(b.name));
+  const steps = 60, table = Array.from({ length: steps + 1 }, () => new Map());
+  const at = (z, m) => (z - m.z[0]) / (m.z[1] - m.z[0]);
+  for (let i = 0; i < donor.points.length / 3; i++) {
+    const f = at(donor.points[i * 3 + 2], donor.mark);
+    table.forEach((sum, s) => {
+      const near = Math.exp(-(((s / steps - f) / 0.05) ** 2));
+      if (near > 1e-4) for (let k = 0; k < 4; k++) { const w = donor.weights[i * 4 + k]; if (!w) continue; let b = donor.joints[i * 4 + k]; if (fin[b]) b = parent[b]; sum.set(b, (sum.get(b) ?? 0) + w * near); }
+    });
+  }
+  table.forEach((sum) => { const total = [...sum.values()].reduce((a, b) => a + b, 0); sum.forEach((w, b) => sum.set(b, w / total)); });
+  return pack(spots.map((p) => {
+    const x = Math.min(1, Math.max(0, at(p.z, mark))) * steps, k = Math.min(steps - 1, Math.floor(x)), sum = new Map();
+    [[k, 1 - (x - k)], [k + 1, x - k]].forEach(([n, f]) => table[n].forEach((w, b) => sum.set(b, (sum.get(b) ?? 0) + w * f)));
+    return sum;
+  }), of);
+}
+
+function middle(points, z, long) {
+  let sum = 0, total = 0;
+  for (let i = 0; i < points.length; i += 3) { const w = Math.exp(-(((points[i + 2] - z) / (0.06 * long)) ** 2)); sum += points[i] * w; total += w; }
+  return total > 1e-6 ? sum / total : 0;
 }
 
 function weigh(points, donor, mark, tail) {
@@ -231,18 +337,23 @@ function rig(id, from) {
   points.forEach((v, i) => { points[i] = v + shift[i % 3]; });
   const index = data(glb, prim.indices);
   const mark = measure(points, index);
-  const tail = swims ? null : findTail(points, index, mark);
-  const { joints, weights } = weigh(points, donor, mark, tail);
+  const mesh = weld(points, index);
+  const tail = swims ? null : findTail(mesh, mark);
+  const flat = bones.some((b) => /Flipper/.test(b.name));
+  const { joints, weights } = swims && !flat ? wave(mesh, donor, mark) : swims ? weigh(points, donor, mark, tail) : settle(weigh(points, donor, mark, tail), mesh, donor, mark, findLegs(mesh, mark, tail), tail);
+  const stubby = (m) => (m.leg / (m.z[3] - m.z[1])) * Math.min(1, m.stance / m.half + 0.4), short = swims ? 1 : stubby(mark) / stubby(donor.mark);
+  const stride = Math.min(1, Math.max(0.45, 0.25 + 0.75 * short));
   const step = swims ? mark.long / donor.mark.long : mark.leg / donor.mark.leg;
 
   const rest = nodes.map((n) => ({ p: n.position.clone(), q: n.quaternion.clone() }));
   const spots = bones.map((b) => fit(new Vector3().setFromMatrixPosition(b.matrixWorld), donor.mark, mark));
   const chain = bones.flatMap((b, i) => (b.name.startsWith('Tail') ? [i] : []));
-  let sway = 1;
+  if (swims && !flat) spots.forEach((p) => { p.x += middle(points, p.z, mark.long); });
+  let sway = 0.6;
   if (tail && chain.length) {
     const spot = (j) => new Vector3().setFromMatrixPosition(bones[j].matrixWorld);
     const turned = spot(chain.at(-1)).sub(spot(chain[0])).angleTo(tail.spine(1).sub(tail.spine(0)));
-    if (turned > 0.4) sway = Math.max(0.3, 1 - turned / (Math.PI / 2));
+    if (turned > 0.4) sway = Math.max(0.3, 0.6 - turned / (Math.PI / 2));
     chain.forEach((j, k) => spots[j].copy(tail.spine(k / chain.length)));
   }
   bones.forEach((b, i) => {
@@ -304,7 +415,7 @@ function rig(id, from) {
     const longest = tracks.reduce((a, b) => (dj.accessors[b.s.input].count > dj.accessors[a.s.input].count ? b : a)).s.input;
     const times = data(donorGlb, longest);
     const neck = tracks.filter((t) => t.turn && /^(Neck\d|Head)$/.test(nodes[t.node].name));
-    const share = (t, bend, tilt) => (neck.includes(t) ? bend : t.node === body ? tilt : nodes[t.node].name.startsWith('Tail') ? sway : 1);
+    const share = (t, bend, tilt) => (neck.includes(t) ? bend : t.node === body ? tilt : nodes[t.node].name.startsWith('Tail') ? sway : limbOf(nodes[t.node].name) ? stride : 1);
     const fall = clip.name === 'Death';
     const onDonor = has(donor.joints, donor.weights, fall ? LIMP : FOOT), on = has(joints, weights, fall ? LIMP : FOOT), face = has(joints, weights, HEAD);
 
@@ -403,7 +514,7 @@ function rig(id, from) {
   json.buffers = [{ byteLength: size }];
   const path = out ? `${out}/${id.replace('/', '__')}.glb` : `${WORK}/${id}.glb`;
   writeGlb(path, json, Buffer.concat(parts), writeFileSync);
-  console.log(`${id} < ${from}${tail ? `  tail of ${tail.count} points, sway ${sway.toFixed(2)}` : '  no tail'}\n${report.join('\n')}`);
+  console.log(`${id} < ${from}${tail ? `  tail of ${tail.count} points, sway ${sway.toFixed(2)}` : '  no tail'}  stride ${stride.toFixed(2)}\n${report.join('\n')}`);
 }
 
 for (let i = 0; i < args.length; i += 2) rig(args[i], args[i + 1]);
