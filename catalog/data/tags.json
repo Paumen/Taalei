@@ -28803,74 +28803,137 @@
    "id": "nature-fauna-mammal-carnivore",
    "name": "Carnivore",
    "type": "kind",
-   "description": "Land predator: dog, wolf, fox. Not: seals (→ nature-fauna-mammal-marine).",
+   "description": "Land predator, or its close kin, with no leaf that fits. Not: seals (→ nature-fauna-mammal-marine).",
+   "models": []
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-bear",
+   "name": "Bear",
+   "type": "kind",
+   "description": "Bear of any age: brown bear, polar bear, panda.",
+   "models": [
+    "grab-animals/bear",
+    "grab-animals/panda",
+    "taalei-kit/grizzly-bear",
+    "taalei-kit/polar-bear",
+    "mint/polar-bear-cub"
+   ]
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-canidae",
+   "name": "Canidae",
+   "type": "kind",
+   "description": "Animal of the dog family with no leaf that fits: wolf, fox.",
    "models": [
     "quat-animals/wolf",
-    "quat-animals/husky",
-    "taalei-kit/fox",
     "quat-animals/fox",
+    "grab-animals/fox",
+    "grab-animals/wolf",
+    "taalei-kit/fox",
+    "taalei-kit/grey-wolf",
+    "taalei-kit/arctic-wolf",
+    "taalei-kit/arctic-fox"
+   ]
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-canidae-dog",
+   "name": "Dog",
+   "type": "kind",
+   "description": "Domestic dog of any breed, with or without gear. Not: wolves and foxes (→ nature-fauna-mammal-carnivore-canidae).",
+   "models": [
+    "quat-animals/husky",
     "quat-animals/shiba-inu",
     "quat-apocalypse/dog-shepherd",
     "quat-apocalypse/dog-pug",
-    "grab-animals/bear",
-    "grab-animals/fox",
-    "grab-animals/lion",
-    "grab-animals/panda",
-    "grab-animals/wolf",
     "quat-animals-2/pug",
-    "taalei-kit/grizzly-bear",
-    "taalei-kit/polar-bear",
-    "taalei-kit/grey-wolf",
-    "taalei-kit/arctic-wolf",
-    "taalei-kit/arctic-fox",
+    "grab-animals/dachshund"
+   ]
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-felidae",
+   "name": "Felidae",
+   "type": "kind",
+   "description": "Animal of the cat family: cat, lion, tiger.",
+   "models": [
+    "grab-animals/lion",
     "grab-animals/tiger",
     "grab-animals/cat-black-white",
-    "grab-animals/kitten-ginger",
-    "grab-animals/dachshund",
-    "mint/polar-bear-cub"
+    "grab-animals/kitten-ginger"
    ]
   },
   {
    "id": "nature-fauna-mammal-hoofed",
    "name": "Hoofed",
    "type": "kind",
-   "description": "Mammal on hooves or that chews the cud: horse, cow, sheep, pig, deer, camel, giraffe.",
+   "description": "Mammal on hooves or that chews the cud, with no leaf that fits: sheep, pig, giraffe, hippo, rhino.",
    "models": [
-    "quat-animals/bull",
-    "valley/camel",
-    "valley/camel-saddled",
-    "quat-animals/cow",
-    "quat-animals/deer",
-    "quat-animals/donkey",
-    "rgp-medieval/horse",
-    "quat-animals/horse",
-    "quat-animals/horse-white",
     "valley/giraffe",
-    "quat-animals/stag",
     "rgp-medieval/sheep",
     "rgp-medieval/pig",
-    "quat-animals/alpaca",
-    "grab-animals/bull",
-    "grab-animals/cow",
-    "grab-animals/deer",
     "grab-animals/hippo",
-    "grab-animals/horse",
     "grab-animals/pig",
     "grab-animals/rhino",
     "grab-animals/sheep",
-    "quat-animals-2/cow",
-    "quat-animals-2/horse",
-    "quat-animals-2/llama",
     "quat-animals-2/pig",
-    "quat-animals-2/sheep",
-    "quat-animals-2/zebra",
-    "taalei-kit/red-deer-stag",
-    "taalei-kit/reindeer",
+    "quat-animals-2/sheep"
+   ]
+  },
+  {
+   "id": "nature-fauna-mammal-hoofed-equidae",
+   "name": "Equidae",
+   "type": "kind",
+   "description": "Animal of the horse family: horse, donkey, zebra.",
+   "models": [
+    "grab-animals/horse",
     "grab-animals/arabian-horse",
     "grab-animals/horse-palomino",
     "grab-animals/horse-grey",
     "grab-animals/zebra",
-    "grab-animals/alpaca"
+    "quat-animals/donkey",
+    "quat-animals/horse",
+    "quat-animals/horse-white",
+    "quat-animals-2/horse",
+    "quat-animals-2/zebra",
+    "rgp-medieval/horse"
+   ]
+  },
+  {
+   "id": "nature-fauna-mammal-hoofed-deer",
+   "name": "Deer",
+   "type": "kind",
+   "description": "Animal of the deer family: deer, stag, reindeer.",
+   "models": [
+    "grab-animals/deer",
+    "quat-animals/deer",
+    "taalei-kit/red-deer-stag",
+    "quat-animals/stag",
+    "taalei-kit/reindeer"
+   ]
+  },
+  {
+   "id": "nature-fauna-mammal-hoofed-cow",
+   "name": "Cow",
+   "type": "kind",
+   "description": "Cattle: cow, bull.",
+   "models": [
+    "grab-animals/bull",
+    "quat-animals/cow",
+    "quat-animals/bull",
+    "grab-animals/cow",
+    "quat-animals-2/cow"
+   ]
+  },
+  {
+   "id": "nature-fauna-mammal-hoofed-camel",
+   "name": "Camel",
+   "type": "kind",
+   "description": "Animal of the camel family, with or without a saddle: camel, llama, alpaca.",
+   "models": [
+    "quat-animals/alpaca",
+    "grab-animals/alpaca",
+    "valley/camel",
+    "valley/camel-saddled",
+    "quat-animals-2/llama"
    ]
   },
   {
