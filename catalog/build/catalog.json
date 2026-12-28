@@ -1097,8 +1097,8 @@
     "smooth": 45
    },
    "kitCheck": {
-    "factor": 1.43,
-    "kinds": 10,
+    "factor": 1.41,
+    "kinds": 11,
     "level": "error"
    }
   },
@@ -4434,6 +4434,10 @@
    },
    "smooth": {
     "smooth": 12
+   },
+   "kitCheck": {
+    "factor": 1.24,
+    "kinds": 3
    }
   },
   {
@@ -4456,6 +4460,10 @@
    },
    "smooth": {
     "smooth": 7
+   },
+   "kitCheck": {
+    "factor": 1,
+    "kinds": 3
    }
   },
   {
@@ -5834,7 +5842,7 @@
    ],
    "kitCheck": {
     "factor": 1.04,
-    "kinds": 98
+    "kinds": 99
    }
   },
   {
@@ -33711,8 +33719,15 @@
    "id": "nature-fauna-mammal-hoofed",
    "name": "Hoofed",
    "type": "kind",
-   "description": "Mammal on hooves or that chews the cud: horse, cow, sheep, pig, deer, camel, giraffe.",
+   "description": "Mammal on hooves or that chews the cud, with no leaf that fits: cow, sheep, pig, deer, camel, giraffe. Not: horses, donkeys and zebras (→ nature-fauna-mammal-hoofed-equidae).",
    "count": 35
+  },
+  {
+   "id": "nature-fauna-mammal-hoofed-equidae",
+   "name": "Equidae",
+   "type": "kind",
+   "description": "Animal of the horse family: horse, donkey, zebra.",
+   "count": 11
   },
   {
    "id": "nature-fauna-mammal-carnivore",
@@ -38599,6 +38614,12 @@
    "longest.max": 3,
    "tpu.max": 10000
   },
+  "nature-fauna-mammal-hoofed-equidae": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 3,
+   "tpu.max": 10000
+  },
   "nature-fauna-mammal-marine": {
    "high.max": 8,
    "longest.min": 0.2,
@@ -40646,6 +40667,12 @@
    "tpu.max": 10000
   },
   "nature-fauna-mammal-hoofed scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.2,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-hoofed-equidae scale-big": {
    "high.max": 8,
    "longest.min": 0.6,
    "longest.max": 1.2,
@@ -98751,7 +98778,7 @@
    "kit": "grab-animals",
    "name": "arabian-horse",
    "hash": "3a22236837",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-equidae",
    "size": "l",
    "wdh": [
     0.369,
@@ -98798,7 +98825,7 @@
     "Graze"
    ],
    "variant": "grab-animals/horse",
-   "thickRel": 0.86
+   "thickRel": 0.94
   },
   {
    "kit": "grab-animals",
@@ -99650,7 +99677,7 @@
    "kit": "grab-animals",
    "name": "horse-grey",
    "hash": "4ed773e4e4",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-equidae",
    "size": "l",
    "wdh": [
     0.373,
@@ -99697,13 +99724,13 @@
     "Graze"
    ],
    "variant": "grab-animals/horse-palomino",
-   "thickRel": 0.87
+   "thickRel": 0.95
   },
   {
    "kit": "grab-animals",
    "name": "horse-palomino",
    "hash": "ceb1fd810a",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-equidae",
    "size": "l",
    "wdh": [
     0.373,
@@ -99752,13 +99779,13 @@
     "Graze"
    ],
    "variant": "grab-animals/horse-palomino",
-   "thickRel": 0.87
+   "thickRel": 0.95
   },
   {
    "kit": "grab-animals",
    "name": "horse",
    "hash": "7de6426772",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-equidae",
    "size": "l",
    "wdh": [
     0.29,
@@ -99800,7 +99827,7 @@
     "hair"
    ],
    "variant": "grab-animals/horse",
-   "thickRel": 0.87
+   "thickRel": 0.96
   },
   {
    "kit": "grab-animals",
@@ -100788,7 +100815,7 @@
    "kit": "grab-animals",
    "name": "zebra",
    "hash": "6001b35234",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-equidae",
    "size": "l",
    "wdh": [
     0.256,
@@ -100826,7 +100853,7 @@
     "hair",
     "hero"
    ],
-   "thickRel": 0.99,
+   "thickRel": 1.09,
    "lint": [
     {
      "level": "warning",
@@ -353907,7 +353934,7 @@
    "kit": "quat-animals",
    "name": "donkey",
    "hash": "9f1991ddc3",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-equidae",
    "size": "l",
    "wdh": [
     0.229,
@@ -353962,7 +353989,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 1
+   "thickRel": 1.1
   },
   {
    "kit": "quat-animals",
@@ -354028,7 +354055,7 @@
    "kit": "quat-animals",
    "name": "horse-white",
    "hash": "a02df273ae",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-equidae",
    "size": "l",
    "wdh": [
     0.286,
@@ -354086,13 +354113,13 @@
     "Idle"
    ],
    "variant": "quat-animals/horse",
-   "thickRel": 0.91
+   "thickRel": 1
   },
   {
    "kit": "quat-animals",
    "name": "horse",
    "hash": "b1377f70db",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-equidae",
    "size": "l",
    "wdh": [
     0.286,
@@ -354152,7 +354179,7 @@
     "Idle"
    ],
    "variant": "quat-animals/horse",
-   "thickRel": 0.91
+   "thickRel": 1
   },
   {
    "kit": "quat-animals",
@@ -354451,7 +354478,7 @@
    "kit": "quat-animals-2",
    "name": "horse",
    "hash": "8056548d3d",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-equidae",
    "size": "l",
    "wdh": [
     0.323,
@@ -354490,7 +354517,7 @@
     "hair",
     "qua"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.13
   },
   {
    "kit": "quat-animals-2",
@@ -354677,7 +354704,7 @@
    "kit": "quat-animals-2",
    "name": "zebra",
    "hash": "826620d399",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-equidae",
    "size": "l",
    "wdh": [
     0.322,
@@ -354714,7 +354741,7 @@
     "hair",
     "qua"
    ],
-   "thickRel": 0.99
+   "thickRel": 1.09
   },
   {
    "kit": "quat-apocalypse",
@@ -429519,7 +429546,7 @@
    "collection": "rgp",
    "name": "horse",
    "hash": "248f67471e",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-equidae",
    "size": "l",
    "wdh": [
     0.317,
@@ -429565,7 +429592,7 @@
     "rgp",
     "skin"
    ],
-   "thickRel": 1.04
+   "thickRel": 1.15
   },
   {
    "kit": "rgp-medieval",
