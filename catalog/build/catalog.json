@@ -1097,9 +1097,9 @@
     "smooth": 45
    },
    "kitCheck": {
-    "factor": 1.41,
-    "kinds": 11,
-    "level": "error"
+    "factor": 1.39,
+    "kinds": 14,
+    "level": "warning"
    }
   },
   {
@@ -4436,8 +4436,8 @@
     "smooth": 12
    },
    "kitCheck": {
-    "factor": 1.24,
-    "kinds": 3
+    "factor": 1.09,
+    "kinds": 5
    }
   },
   {
@@ -4463,7 +4463,7 @@
    },
    "kitCheck": {
     "factor": 1,
-    "kinds": 3
+    "kinds": 5
    }
   },
   {
@@ -6857,8 +6857,8 @@
     "smooth": 24
    },
    "kitCheck": {
-    "factor": 1.25,
-    "kinds": 11
+    "factor": 1.22,
+    "kinds": 12
    }
   },
   {
@@ -33719,7 +33719,7 @@
    "id": "nature-fauna-mammal-hoofed",
    "name": "Hoofed",
    "type": "kind",
-   "description": "Mammal on hooves or that chews the cud, with no leaf that fits: cow, sheep, pig, deer, camel, giraffe. Not: horses, donkeys and zebras (→ nature-fauna-mammal-hoofed-equidae).",
+   "description": "Mammal on hooves or that chews the cud, with no leaf that fits: sheep, pig, giraffe, hippo, rhino.",
    "count": 35
   },
   {
@@ -33728,6 +33728,27 @@
    "type": "kind",
    "description": "Animal of the horse family: horse, donkey, zebra.",
    "count": 11
+  },
+  {
+   "id": "nature-fauna-mammal-hoofed-deer",
+   "name": "Deer",
+   "type": "kind",
+   "description": "Animal of the deer family: deer, stag, reindeer.",
+   "count": 5
+  },
+  {
+   "id": "nature-fauna-mammal-hoofed-cow",
+   "name": "Cow",
+   "type": "kind",
+   "description": "Cattle: cow, bull.",
+   "count": 5
+  },
+  {
+   "id": "nature-fauna-mammal-hoofed-camel",
+   "name": "Camel",
+   "type": "kind",
+   "description": "Animal of the camel family, with or without a saddle: camel, llama, alpaca.",
+   "count": 5
   },
   {
    "id": "nature-fauna-mammal-carnivore",
@@ -38614,6 +38635,24 @@
    "longest.max": 3,
    "tpu.max": 10000
   },
+  "nature-fauna-mammal-hoofed-camel": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 3,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-hoofed-cow": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 3,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-hoofed-deer": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 3,
+   "tpu.max": 10000
+  },
   "nature-fauna-mammal-hoofed-equidae": {
    "high.max": 8,
    "longest.min": 0.2,
@@ -40673,6 +40712,24 @@
    "tpu.max": 10000
   },
   "nature-fauna-mammal-hoofed-equidae scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.2,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-hoofed-deer scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.2,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-hoofed-cow scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.2,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-hoofed-camel scale-big": {
    "high.max": 8,
    "longest.min": 0.6,
    "longest.max": 1.2,
@@ -98733,7 +98790,7 @@
    "kit": "grab-animals",
    "name": "alpaca",
    "hash": "80690a7319",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-camel",
    "size": "m",
    "wdh": [
     0.25,
@@ -98771,8 +98828,7 @@
    "tags": [
     "grab",
     "hair"
-   ],
-   "thickRel": 0.99
+   ]
   },
   {
    "kit": "grab-animals",
@@ -98967,7 +99023,7 @@
    "kit": "grab-animals",
    "name": "bull",
    "hash": "0d8803dd58",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-cow",
    "size": "l",
    "wdh": [
     0.691,
@@ -99008,8 +99064,7 @@
     "bone",
     "grab",
     "hair"
-   ],
-   "thickRel": 1.58
+   ]
   },
   {
    "kit": "grab-animals",
@@ -99204,7 +99259,7 @@
    "kit": "grab-animals",
    "name": "cow",
    "hash": "97d9154bc9",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-cow",
    "size": "l",
    "wdh": [
     0.397,
@@ -99244,7 +99299,6 @@
     "hair",
     "skin"
    ],
-   "thickRel": 1.47,
    "lint": [
     {
      "level": "warning",
@@ -99347,7 +99401,7 @@
    "kit": "grab-animals",
    "name": "deer",
    "hash": "fd29d60188",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-deer",
    "size": "l",
    "wdh": [
     0.294,
@@ -99388,8 +99442,7 @@
     "bone",
     "grab",
     "hair"
-   ],
-   "thickRel": 0.85
+   ]
   },
   {
    "kit": "grab-animals",
@@ -353671,7 +353724,7 @@
    "kit": "quat-animals",
    "name": "alpaca",
    "hash": "36f579b597",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-camel",
    "size": "m",
    "wdh": [
     0.173,
@@ -353729,14 +353782,13 @@
     "Idle_Headlow",
     "Idle_2",
     "Idle"
-   ],
-   "thickRel": 1
+   ]
   },
   {
    "kit": "quat-animals",
    "name": "bull",
    "hash": "93cb4ff603",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-cow",
    "size": "l",
    "wdh": [
     0.406,
@@ -353796,14 +353848,13 @@
     "Idle",
     "Gallop_Jump"
    ],
-   "variant": "quat-animals/cow",
-   "thickRel": 1.59
+   "variant": "quat-animals/cow"
   },
   {
    "kit": "quat-animals",
    "name": "cow",
    "hash": "94af269dfa",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-cow",
    "size": "l",
    "wdh": [
     0.353,
@@ -353863,14 +353914,13 @@
     "Idle",
     "Gallop_Jump"
    ],
-   "variant": "quat-animals/cow",
-   "thickRel": 1.63
+   "variant": "quat-animals/cow"
   },
   {
    "kit": "quat-animals",
    "name": "deer",
    "hash": "f2c020051e",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-deer",
    "size": "m",
    "wdh": [
     0.246,
@@ -353927,8 +353977,7 @@
     "Idle_Headlow",
     "Idle_2",
     "Idle"
-   ],
-   "thickRel": 0.85
+   ]
   },
   {
    "kit": "quat-animals",
@@ -354307,7 +354356,7 @@
    "kit": "quat-animals",
    "name": "stag",
    "hash": "8c08c0ba10",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-deer",
    "size": "l",
    "wdh": [
     0.453,
@@ -354362,8 +354411,7 @@
     "Idle_Headlow",
     "Idle_2",
     "Idle"
-   ],
-   "thickRel": 0.88
+   ]
   },
   {
    "kit": "quat-animals",
@@ -354429,7 +354477,7 @@
    "kit": "quat-animals-2",
    "name": "cow",
    "hash": "a646db3c5c",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-cow",
    "size": "l",
    "wdh": [
     0.286,
@@ -354471,8 +354519,7 @@
     "hair",
     "qua",
     "skin"
-   ],
-   "thickRel": 1.53
+   ]
   },
   {
    "kit": "quat-animals-2",
@@ -354523,7 +354570,7 @@
    "kit": "quat-animals-2",
    "name": "llama",
    "hash": "0090826dfb",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-camel",
    "size": "m",
    "wdh": [
     0.198,
@@ -354562,8 +354609,7 @@
    "tags": [
     "hair",
     "qua"
-   ],
-   "thickRel": 0.86
+   ]
   },
   {
    "kit": "quat-animals-2",
@@ -471380,7 +471426,7 @@
    "kit": "taalei-kit",
    "name": "red-deer-stag",
    "hash": "ce0c96bfa8",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-deer",
    "size": "l",
    "wdh": [
     0.45,
@@ -471422,8 +471468,7 @@
    "tags": [
     "bone",
     "hair"
-   ],
-   "thickRel": 0.85
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -471474,7 +471519,7 @@
    "kit": "taalei-kit",
    "name": "reindeer",
    "hash": "39b0fc84bf",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-deer",
    "size": "l",
    "wdh": [
     0.468,
@@ -471516,8 +471561,7 @@
    "tags": [
     "bone",
     "hair"
-   ],
-   "thickRel": 0.86
+   ]
   },
   {
    "kit": "taalei-kit",
@@ -476595,7 +476639,7 @@
    "kit": "valley",
    "name": "camel-saddled",
    "hash": "b377238af7",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-camel",
    "size": "l",
    "wdh": [
     0.421,
@@ -476663,7 +476707,6 @@
      }
     }
    ],
-   "thickRel": 1.02,
    "lint": [
     {
      "level": "warning",
@@ -476681,7 +476724,7 @@
    "kit": "valley",
    "name": "camel",
    "hash": "1fa503b89f",
-   "kind": "nature-fauna-mammal-hoofed",
+   "kind": "nature-fauna-mammal-hoofed-camel",
    "size": "l",
    "wdh": [
     0.285,
@@ -476725,8 +476768,7 @@
    "tags": [
     "hair"
    ],
-   "variant": "valley/camel",
-   "thickRel": 0.96
+   "variant": "valley/camel"
   },
   {
    "kit": "valley",
