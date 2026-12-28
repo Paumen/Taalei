@@ -179,6 +179,27 @@ Rule of thumb for a model's size against real life:
 | large, 4–6 m: car, small boat, cargo container | × 0.3 |
 | huge, from about 8 m: tree, plane, ship, street light | × 0.2 |
 
+Rule of thumb for a mammal's size, so animals line up with each other and with the rest. Take the real back height and the real length from nose to rump, without tail, antlers or raised neck. Real size is √(back height × length) in metres; model size, measured the same way, is 0.53 × real size^0.6. A sea mammal goes by its full length: 0.575 × length^0.6. A sitting animal takes the factor of its standing kind. Within about 5% is good.
+
+| animal | model back height |
+|---|---|
+| elephant, giraffe (top of head 1.8) | 0.9–1.1 |
+| camel, hump included | 0.85 |
+| horse, rhino | 0.65 |
+| cow, bull, hippo | 0.6 |
+| zebra, donkey, stag, reindeer, llama, polar bear | 0.55 |
+| deer, alpaca, lion, tiger, bear, gorilla | 0.5 |
+| sheep, pig, wolf, panda | 0.4 |
+| shepherd dog, husky | 0.35 |
+| fox, small dog, cat | 0.15–0.3 |
+
+| sea mammal | model length |
+|---|---|
+| whale | 2.8–2.95 |
+| orca | 2.0 |
+| dolphin, orca calf | 1.0–1.1 |
+| seal | 0.75–0.85 |
+
 **`P10`** — Building parts share one size system. They are building-part walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and stairs, platforms and ramps.
 
 - A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
