@@ -1097,9 +1097,8 @@
     "smooth": 45
    },
    "kitCheck": {
-    "factor": 1.39,
-    "kinds": 14,
-    "level": "warning"
+    "factor": 1.19,
+    "kinds": 17
    }
   },
   {
@@ -4436,8 +4435,8 @@
     "smooth": 12
    },
    "kitCheck": {
-    "factor": 1.09,
-    "kinds": 5
+    "factor": 1.04,
+    "kinds": 6
    }
   },
   {
@@ -6832,8 +6831,8 @@
     "none": 7
    },
    "kitCheck": {
-    "factor": 1.06,
-    "kinds": 74
+    "factor": 1.07,
+    "kinds": 75
    }
   },
   {
@@ -33754,8 +33753,36 @@
    "id": "nature-fauna-mammal-carnivore",
    "name": "Carnivore",
    "type": "kind",
-   "description": "Land predator: dog, wolf, fox. Not: seals (→ nature-fauna-mammal-marine).",
+   "description": "Land predator, or its close kin, with no leaf that fits. Not: seals (→ nature-fauna-mammal-marine).",
    "count": 23
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-bear",
+   "name": "Bear",
+   "type": "kind",
+   "description": "Bear of any age: brown bear, polar bear, panda.",
+   "count": 5
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-canidae",
+   "name": "Canidae",
+   "type": "kind",
+   "description": "Animal of the dog family with no leaf that fits: wolf, fox.",
+   "count": 14
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-canidae-dog",
+   "name": "Dog",
+   "type": "kind",
+   "description": "Domestic dog of any breed, with or without gear. Not: wolves and foxes (→ nature-fauna-mammal-carnivore-canidae).",
+   "count": 6
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-felidae",
+   "name": "Felidae",
+   "type": "kind",
+   "description": "Animal of the cat family: cat, lion, tiger.",
+   "count": 4
   },
   {
    "id": "nature-fauna-mammal-marine",
@@ -38623,7 +38650,25 @@
    "longest.max": 3,
    "tpu.max": 10000
   },
-  "nature-fauna-mammal-carnivore": {
+  "nature-fauna-mammal-carnivore-bear": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 3,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-carnivore-canidae": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 3,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-carnivore-canidae-dog": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 3,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-carnivore-felidae": {
    "high.max": 8,
    "longest.min": 0.2,
    "longest.max": 3,
@@ -40736,6 +40781,30 @@
    "tpu.max": 10000
   },
   "nature-fauna-mammal-carnivore scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.2,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-carnivore-bear scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.2,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-carnivore-canidae scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.2,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-carnivore-canidae-dog scale-big": {
+   "high.max": 8,
+   "longest.min": 0.6,
+   "longest.max": 1.2,
+   "tpu.max": 10000
+  },
+  "nature-fauna-mammal-carnivore-felidae scale-big": {
    "high.max": 8,
    "longest.min": 0.6,
    "longest.max": 1.2,
@@ -98887,7 +98956,7 @@
    "kit": "grab-animals",
    "name": "bear",
    "hash": "8f5451f035",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-bear",
    "size": "l",
    "wdh": [
     0.409,
@@ -98925,8 +98994,7 @@
    "tags": [
     "grab",
     "hair"
-   ],
-   "thickRel": 1.32
+   ]
   },
   {
    "kit": "grab-animals",
@@ -99070,7 +99138,7 @@
    "kit": "grab-animals",
    "name": "cat-black-white",
    "hash": "12ae997777",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-felidae",
    "size": "s",
    "wdh": [
     0.278,
@@ -99110,8 +99178,7 @@
    "tags": [
     "grab",
     "hair"
-   ],
-   "thickRel": 0.95
+   ]
   },
   {
    "kit": "grab-animals",
@@ -99355,7 +99422,7 @@
    "kit": "grab-animals",
    "name": "dachshund",
    "hash": "c925fa09bb",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae-dog",
    "size": "m",
    "wdh": [
     0.119,
@@ -99394,8 +99461,7 @@
    "tags": [
     "grab",
     "hair"
-   ],
-   "thickRel": 1.02
+   ]
   },
   {
    "kit": "grab-animals",
@@ -99591,7 +99657,7 @@
    "kit": "grab-animals",
    "name": "fox",
    "hash": "149769d0d1",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae",
    "size": "s",
    "wdh": [
     0.399,
@@ -99630,7 +99696,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 0.86
+   "thickRel": 0.92
   },
   {
    "kit": "grab-animals",
@@ -100020,7 +100086,7 @@
    "kit": "grab-animals",
    "name": "kitten-ginger",
    "hash": "d66e5a8761",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-felidae",
    "size": "s",
    "wdh": [
     0.198,
@@ -100065,7 +100131,6 @@
     "grab",
     "hair"
    ],
-   "thickRel": 1.15,
    "lint": [
     {
      "level": "warning",
@@ -100078,7 +100143,7 @@
    "kit": "grab-animals",
    "name": "lion",
    "hash": "5c5bb24029",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-felidae",
    "size": "l",
    "wdh": [
     0.82,
@@ -100118,8 +100183,7 @@
    "tags": [
     "grab",
     "hair"
-   ],
-   "thickRel": 1
+   ]
   },
   {
    "kit": "grab-animals",
@@ -100262,7 +100326,7 @@
    "kit": "grab-animals",
    "name": "panda",
    "hash": "033b188834",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-bear",
    "size": "m",
    "wdh": [
     0.479,
@@ -100299,7 +100363,6 @@
     "grab",
     "hair"
    ],
-   "thickRel": 1.5,
    "lint": [
     {
      "level": "warning",
@@ -100775,7 +100838,7 @@
    "kit": "grab-animals",
    "name": "tiger",
    "hash": "8517824b52",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-felidae",
    "size": "l",
    "wdh": [
     0.697,
@@ -100816,14 +100879,13 @@
     "grab",
     "hair",
     "hero"
-   ],
-   "thickRel": 1.14
+   ]
   },
   {
    "kit": "grab-animals",
    "name": "wolf",
    "hash": "ed62285890",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae",
    "size": "m",
    "wdh": [
     0.438,
@@ -100862,7 +100924,7 @@
     "grab",
     "hair"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.95
   },
   {
    "kit": "grab-animals",
@@ -339297,7 +339359,7 @@
    "kit": "mint",
    "name": "polar-bear-cub",
    "hash": "e6bda07336",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-bear",
    "size": "m",
    "wdh": [
     0.332,
@@ -339330,8 +339392,7 @@
    ],
    "tags": [
     "hair"
-   ],
-   "thickRel": 1.59
+   ]
   },
   {
    "kit": "mint",
@@ -354044,7 +354105,7 @@
    "kit": "quat-animals",
    "name": "fox",
    "hash": "0581888764",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae",
    "size": "m",
    "wdh": [
     0.119,
@@ -354098,7 +354159,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 0.96
+   "thickRel": 1.03
   },
   {
    "kit": "quat-animals",
@@ -354234,7 +354295,7 @@
    "kit": "quat-animals",
    "name": "husky",
    "hash": "3df3795b56",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae-dog",
    "size": "m",
    "wdh": [
     0.124,
@@ -354288,14 +354349,13 @@
     "Idle_2_HeadLow",
     "Idle"
    ],
-   "variant": "quat-animals/shiba-inu",
-   "thickRel": 0.72
+   "variant": "quat-animals/shiba-inu"
   },
   {
    "kit": "quat-animals",
    "name": "shiba-inu",
    "hash": "6dc6b12e7d",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae-dog",
    "size": "m",
    "wdh": [
     0.114,
@@ -354349,8 +354409,7 @@
     "Idle_2",
     "Idle"
    ],
-   "variant": "quat-animals/shiba-inu",
-   "thickRel": 0.8
+   "variant": "quat-animals/shiba-inu"
   },
   {
    "kit": "quat-animals",
@@ -354417,7 +354476,7 @@
    "kit": "quat-animals",
    "name": "wolf",
    "hash": "12eb489636",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae",
    "size": "l",
    "wdh": [
     0.175,
@@ -354471,7 +354530,7 @@
     "Idle_2",
     "Idle"
    ],
-   "thickRel": 0.98
+   "thickRel": 1.05
   },
   {
    "kit": "quat-animals-2",
@@ -354660,7 +354719,7 @@
    "kit": "quat-animals-2",
    "name": "pug",
    "hash": "9c6e2787d2",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae-dog",
    "size": "m",
    "wdh": [
     0.182,
@@ -354698,8 +354757,7 @@
    "tags": [
     "hair",
     "qua"
-   ],
-   "thickRel": 1.13
+   ]
   },
   {
    "kit": "quat-animals-2",
@@ -355273,7 +355331,7 @@
    "kit": "quat-apocalypse",
    "name": "dog-pug",
    "hash": "31d3d4591a",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae-dog",
    "size": "m",
    "wdh": [
     0.189,
@@ -355336,14 +355394,13 @@
     "Run",
     "Run_Jump",
     "Walk"
-   ],
-   "thickRel": 1.09
+   ]
   },
   {
    "kit": "quat-apocalypse",
    "name": "dog-shepherd",
    "hash": "e0abbbe64a",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae-dog",
    "size": "m",
    "wdh": [
     0.172,
@@ -355408,8 +355465,7 @@
     "Walk",
     "HitReact_Right",
     "HitReact_Left"
-   ],
-   "thickRel": 0.97
+   ]
   },
   {
    "kit": "quat-apocalypse",
@@ -464519,7 +464575,7 @@
    "kit": "taalei-kit",
    "name": "arctic-fox",
    "hash": "0cc51e5a27",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae",
    "size": "s",
    "wdh": [
     0.319,
@@ -464555,7 +464611,7 @@
    "tags": [
     "hair"
    ],
-   "thickRel": 1.18,
+   "thickRel": 1.26,
    "lint": [
     {
      "level": "warning",
@@ -464568,7 +464624,7 @@
    "kit": "taalei-kit",
    "name": "arctic-wolf",
    "hash": "4aa10ce3cc",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae",
    "size": "m",
    "wdh": [
     0.249,
@@ -464621,7 +464677,7 @@
      }
     }
    ],
-   "thickRel": 0.9,
+   "thickRel": 0.96,
    "lint": [
     {
      "level": "warning",
@@ -467814,7 +467870,7 @@
    "kit": "taalei-kit",
    "name": "fox",
    "hash": "824b6d43b1",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae",
    "size": "m",
    "wdh": [
     0.259,
@@ -467852,7 +467908,7 @@
    "tags": [
     "hair"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.95
   },
   {
    "kit": "taalei-kit",
@@ -468273,7 +468329,7 @@
    "kit": "taalei-kit",
    "name": "grey-wolf",
    "hash": "fe95b51d33",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-canidae",
    "size": "m",
    "wdh": [
     0.248,
@@ -468324,7 +468380,7 @@
      }
     }
    ],
-   "thickRel": 0.91,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
@@ -468342,7 +468398,7 @@
    "kit": "taalei-kit",
    "name": "grizzly-bear",
    "hash": "adef0a3906",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-bear",
    "size": "l",
    "wdh": [
     0.483,
@@ -468384,7 +468440,6 @@
    "tags": [
     "hair"
    ],
-   "thickRel": 1.24,
    "lint": [
     {
      "level": "warning",
@@ -471233,7 +471288,7 @@
    "kit": "taalei-kit",
    "name": "polar-bear",
    "hash": "57e996dd71",
-   "kind": "nature-fauna-mammal-carnivore",
+   "kind": "nature-fauna-mammal-carnivore-bear",
    "size": "l",
    "wdh": [
     0.832,
@@ -471268,8 +471323,7 @@
    ],
    "tags": [
     "hair"
-   ],
-   "thickRel": 1.13
+   ]
   },
   {
    "kit": "taalei-kit",

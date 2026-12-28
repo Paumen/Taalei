@@ -28803,31 +28803,62 @@
    "id": "nature-fauna-mammal-carnivore",
    "name": "Carnivore",
    "type": "kind",
-   "description": "Land predator: dog, wolf, fox. Not: seals (→ nature-fauna-mammal-marine).",
+   "description": "Land predator, or its close kin, with no leaf that fits. Not: seals (→ nature-fauna-mammal-marine).",
+   "models": []
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-bear",
+   "name": "Bear",
+   "type": "kind",
+   "description": "Bear of any age: brown bear, polar bear, panda.",
+   "models": [
+    "grab-animals/bear",
+    "grab-animals/panda",
+    "taalei-kit/grizzly-bear",
+    "taalei-kit/polar-bear",
+    "mint/polar-bear-cub"
+   ]
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-canidae",
+   "name": "Canidae",
+   "type": "kind",
+   "description": "Animal of the dog family with no leaf that fits: wolf, fox.",
    "models": [
     "quat-animals/wolf",
-    "quat-animals/husky",
-    "taalei-kit/fox",
     "quat-animals/fox",
+    "grab-animals/fox",
+    "grab-animals/wolf",
+    "taalei-kit/fox",
+    "taalei-kit/grey-wolf",
+    "taalei-kit/arctic-wolf",
+    "taalei-kit/arctic-fox"
+   ]
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-canidae-dog",
+   "name": "Dog",
+   "type": "kind",
+   "description": "Domestic dog of any breed, with or without gear. Not: wolves and foxes (→ nature-fauna-mammal-carnivore-canidae).",
+   "models": [
+    "quat-animals/husky",
     "quat-animals/shiba-inu",
     "quat-apocalypse/dog-shepherd",
     "quat-apocalypse/dog-pug",
-    "grab-animals/bear",
-    "grab-animals/fox",
-    "grab-animals/lion",
-    "grab-animals/panda",
-    "grab-animals/wolf",
     "quat-animals-2/pug",
-    "taalei-kit/grizzly-bear",
-    "taalei-kit/polar-bear",
-    "taalei-kit/grey-wolf",
-    "taalei-kit/arctic-wolf",
-    "taalei-kit/arctic-fox",
+    "grab-animals/dachshund"
+   ]
+  },
+  {
+   "id": "nature-fauna-mammal-carnivore-felidae",
+   "name": "Felidae",
+   "type": "kind",
+   "description": "Animal of the cat family: cat, lion, tiger.",
+   "models": [
+    "grab-animals/lion",
     "grab-animals/tiger",
     "grab-animals/cat-black-white",
-    "grab-animals/kitten-ginger",
-    "grab-animals/dachshund",
-    "mint/polar-bear-cub"
+    "grab-animals/kitten-ginger"
    ]
   },
   {
