@@ -195,7 +195,7 @@ Rule of thumb for an animal's size, so animals line up with each other and with 
 
 | sea mammal | model length |
 |---|---|
-| whale | 2.8–2.95 |
+| whale | 2.8–3.45 |
 | orca | 2.0 |
 | dolphin, orca calf | 1.0–1.1 |
 | seal | 0.75–0.85 |
