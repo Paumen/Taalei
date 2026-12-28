@@ -204,7 +204,7 @@ Any other animal goes by its longest real side in the pose it has, fins and tail
 
 | animal | model longest side |
 |---|---|
-| great white shark, archelon | 1.3–1.55 |
+| great white shark | 1.3–1.55 |
 | crocodile, hammerhead | 1.0–1.25 |
 | tuna | 0.8 |
 | sea turtle, swan, king penguin, eel | 0.55–0.7 |
