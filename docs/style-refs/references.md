@@ -29,7 +29,7 @@ Picked blind by a second agent.
 
 | Principle | Pairs |
 |---|---|
-| 1 | quat-props/drawers, cooking-assets/bread-knife, kay-food/potato-chopped |
+| 1 | quat-props/dresser, cooking-assets/bread-knife, kay-food/potato-chopped |
 | 2 | rey-studio/brush-fluffy, 3dm-city-2/bus-shelter, pm-store/stairs |
 | 3 | dungeon/stairs, dungeon/pillar-2, kay-food/crate-lid, kay-resources/wood-planks-stack-large |
 | 4 | m3-base/stool, m3-base/celestial-globe, m3-base/button-2 |
