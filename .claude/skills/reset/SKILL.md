@@ -7,7 +7,7 @@ description: Restart a task that keeps failing from the PO's own words and canon
 
 1. **Start from the PO's words.** Quote the initial request, the goal and every PO reply so far, verbatim. Below it, separately, write your own reading of them. Drift shows in the gap.
 2. **Check canon.** Read canon.md. List what it allows and what it blocks for this task, by item ID.
-3. **Drop your own assumptions.** Ignore what you deferred, assumed or stated yourself without the PO saying it explicitly, and any limit whose only source is context. List what you drop. Spec, docs and tools still inform.
+3. **Drop your own assumptions.** Ignore what you deferred, assumed or stated yourself without the PO saying it explicitly, and any limit whose only source is context. List what you drop. Docs and tools still inform.
 4. **Ignore failing checks**, except `node lint/golden.mjs` (C05), which must pass.
 5. **Compare the attempts so far.** If they are variations of one approach, the approach is the problem, not the details.
 6. **Take more risk** if the attempts are not clear step-by-step improvements: pick a different approach. If canon blocks it, name the item and draft a proposal (canon-proposal skill); carry on with what isn't blocked.
