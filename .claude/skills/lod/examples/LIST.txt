@@ -3,7 +3,7 @@ Per card: model id, kind, the card's own tag and why, then each glb with the car
 Tags and marks are copied from the cards as they are.
 Workfile glbs use ../Textures/colormap.png. Source glbs are the untouched pack models, with their own textures, colours, size and pose.
 
-bar-stool/  m3-base/stool-01  (obj-furnishing-furniture-seating-stool-bar)
+bar-stool/  m3-base/stool  (obj-furnishing-furniture-seating-stool-bar)
   tag: lod · why: fussy turned legs to plain posts, still reads as a bar stool
   ✗ wrong  before.glb  (before)
   ✓ right  after.glb  (after)
@@ -33,7 +33,7 @@ cake-slice/  food-pack-2/cake-chocolate-slice  (obj-food-baked-cake)
   ✗ wrong  before.glb  (before)
   ✓ right  after.glb  (after)
 
-claymore-mine/  rgp-explosives/claymore  (obj-equipment-weapon-explosive-mine)
+claymore-mine/  rgp-explosives/claymore-mine  (obj-equipment-weapon-explosive-mine)
   tag: color: recognizability / aesthetics · why: legs read apart from the case
   ✗ wrong  before.glb  (before)
   ✓ right  after.glb  (after)
@@ -63,7 +63,7 @@ stairs/  pm-store/stairs  (str-access-stairs-step)
   ✗ wrong  before.glb  (before)
   ✓ right  after.glb  (after)
 
-crank/  dungeon/crank  (obj-equipment-tool-mechanism-lever)
+crank/  dungeon/lever  (obj-equipment-tool-mechanism-lever)
   tag: chunkiness · why: pin and knob change hard to see
   ✗ wrong  before.glb  (before)  <- git 7a28edf58
   ✓ right  after.glb  (after)  <- git 5f0271b63
@@ -73,17 +73,17 @@ electric-oven/  cooking-assets/electric-oven  (obj-device-appliance-oven)
   ✗ wrong  before.glb  (before)  <- git 2ab71403b
   ✓ right  after.glb  (after)  <- git 8a76385d4
 
-spanner/  m3-base/spanner-02  (obj-equipment-tool-hand-wrench)
+spanner/  m3-base/wrench-2  (obj-equipment-tool-hand-wrench)
   tag: chunkiness · why: thicker, like its sibling
   ✗ wrong  before.glb  (before)  <- git 34ea78574
   ✓ right  after.glb  (after)  <- git 0a901a104
 
-spiked-club/  m3-base/spiked-club-01  (obj-equipment-weapon-melee-club)
+spiked-club/  m3-base/spiked-club-1  (obj-equipment-weapon-melee-club)
   tag: chunkiness · why: stick made a club
   ✗ wrong  before.glb  (before)  <- git 2108a3659
   ✓ right  after.glb  (after)  <- git 431c522e2
 
-iron-doorway/  dungeon/ironwalls  (str-part-wall-unit-doorway)
+iron-doorway/  dungeon/wall-bars-doorway  (str-part-wall-unit-doorway)
   tag: chunkiness · why: bars thicker, subtle at this size
   ✗ wrong  before.glb  (before)  <- git 7a28edf58
   ✓ right  after.glb  (after)  <- git 8a76385d4
@@ -169,10 +169,10 @@ hand-cart/  lpa-west/cart-a  (obj-transport-land-cart)
   ✗ wrong  source.glb  (source)  <- source Low_Poly_Wild_West_Low_Poly_Wild_West.zip/Low Poly Wild West/Transportation/Cart A.fbx (converted)
   ✓ right  now.glb  (now)  <- kits/workfiles/lpa-west/cart-a.glb
 
-hanging-bell/  fs-town/bell-a  (obj-leisure-art-instrument-bell)
+hanging-bell/  fs-town/bell  (obj-leisure-art-instrument-bell)
   tag: chunkiness
   ✗ wrong  source.glb  (source)  <- source Modular_Village_modular_village_collection.zip/Modular Village/Wall_Prop_Bell_1.obj (converted)
-  ✓ right  now.glb  (now)  <- kits/workfiles/fs-town/bell-a.glb
+  ✓ right  now.glb  (now)  <- kits/workfiles/fs-town/bell.glb
 
 air-hockey/  ken-arcade/air-hockey  (obj-leisure-game-arcade)
   tag: chunkiness + lod
@@ -214,10 +214,10 @@ flag/  ken-forest-mini/flag  (str-fixture-marker-flag)
   ✗ wrong  source.glb  (source)  <- source kenney_mini-forest_1.0_kenney_mini-forest_1.0.zip/Models/GLB format/flag.glb
   ✓ right  now.glb  (now)  <- kits/workfiles/ken-forest-mini/flag.glb
 
-shovel/  ken-pirate/tool-shovel  (obj-equipment-tool-twohand-shovel)
+shovel/  ken-pirate/shovel  (obj-equipment-tool-twohand-shovel)
   tag: chunkiness
   ✗ wrong  source.glb  (source)  <- source kenney_pirate-kit_kenney_pirate-kit.zip/Models/GLB format/tool-shovel.glb
-  ✓ right  now.glb  (now)  <- kits/workfiles/ken-pirate/tool-shovel.glb
+  ✓ right  now.glb  (now)  <- kits/workfiles/ken-pirate/shovel.glb
 
 dynamite-stick/  rgp-explosives/dynamite-a  (obj-equipment-weapon-explosive-dynamite)
   tag: chunkiness
