@@ -58,7 +58,7 @@ const FITS = [
   { id: 'lpa-west/hat-2', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [0, 90, -22] },
   { id: 'lpa-west/hat-3', slot: 'headwear', bone: 'head', at: [0, 0.56, 0], rot: [0, 90, -22] },
   { id: 'm3-base/snapback-cap', slot: 'headwear', bone: 'head', at: [0, 0.572, 0.048], rot: [-22, 0, 0] },
-  { id: 'quat-rpg/crown', slot: 'headwear', bone: 'head', at: [0, 0.575, 0], rot: [-22, 0, 0] },
+  { id: 'quat-rpg/crown-1', slot: 'headwear', bone: 'head', at: [0, 0.575, 0], rot: [-22, 0, 0] },
   { id: 'quat-rpg/crown-2', slot: 'headwear', bone: 'head', at: [0, 0.565, 0], rot: [-22, 0, 0] },
   { id: 'taalei-kit/graduation-cap', slot: 'headwear', bone: 'head', at: [0, 0.59, 0], rot: [-22, 0, 0] },
   { id: 'western/cowboy-hat', slot: 'headwear', bone: 'head', at: [0, 0.594, 0], rot: [-22, 0, 0] },

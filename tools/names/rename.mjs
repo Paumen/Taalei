@@ -12,6 +12,8 @@ Renames workfiles, and their ids in every tracked text file here and in
 ["kit/old", "new"]. A part inside the glb named after the file is renamed too.
 --words keeps the old name as search words of the model in
 catalog/data/search-words.json, unless a row under "words" already covers it.
+Every rename is logged in catalog/data/old-names.json: the model, and all names
+it had before, oldest first.
 Without --write it only prints the plan. Naming rules: docs/names.md.
 Then rebuild: node catalog/tools/build-catalog.mjs, node catalog/tools/build-thumbs.mjs,
 and rebuild the scenes it lists.`;
@@ -99,6 +101,18 @@ for (const [file, key] of [['thumbs', 'glb'], ['backfaces', 'hash']]) {
     if (entry && was.startsWith(entry[key])) entry[key] = now.slice(0, entry[key].length);
   }
   writeFileSync(path, JSON.stringify(data, null, 1) + '\n');
+}
+
+{
+  const path = join(ROOT, 'catalog/data/old-names.json');
+  const data = JSON.parse(readFileSync(path, 'utf8'));
+  for (const [id, to] of map) {
+    const old = id.split('/')[1];
+    const list = (data.models[to] ??= []);
+    if (old !== to.split('/')[1] && !list.includes(old)) list.push(old);
+  }
+  const rows = Object.entries(data.models).sort(([a], [b]) => a.localeCompare(b));
+  writeFileSync(path, `{\n "note": ${JSON.stringify(data.note)},\n "models": {\n${rows.map(([id, names]) => `  ${JSON.stringify(id)}: ${JSON.stringify(names)}`).join(',\n')}\n }\n}\n`);
 }
 
 if (args.includes('--words')) {
