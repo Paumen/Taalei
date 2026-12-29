@@ -18,7 +18,11 @@ People search with other words than the name. `catalog/data/search-words.json` k
 - `words`: true for every model with that word in its name or kind (`sofa`: couch). Typos and joined spellings go here too.
 - `models`: true for one model only (`ken-food/noodle-box`: chinese).
 
-A word goes under `words` when it fits every such model, else under `models`. Order does not matter for search.
+A word goes under `words` when it fits every such model, else under `models`. Order does not matter for search. The search boxes on the Judge, TBD, NPC and Reject pages use this file (catalog/app/search.js).
+
+## Check
+
+`node lint/names.mjs` checks every name against these rules. A word we no longer use goes in `names.avoid` in `lint/variables.json`, with the word that replaces it.
 
 ## Renaming
 
