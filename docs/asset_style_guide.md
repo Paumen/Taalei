@@ -112,7 +112,7 @@ Everything measured off the mesh: extents, counts, pivots, band counts.
 
 One row per rule that asserts on one recorded field of one model, with `F05` terms in `when` and `except`.
 
-- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, except on `sq-pool/changing-stall` (its fitted steel handle), `mint/wooden-garden-swing` and `taalei-kit/red-paper-lantern` (their ropes and cords). `minWall` under 0.005 is an error, except on `taalei-kit/newtons-cradle` (its strings), and under 0.006 a warning on kinds whose `thin.min` is over 0.005, vases left out.
+- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, except on `sq-pool/changing-stall` (its fitted steel handle), `mint/wooden-garden-swing` and `taalei-kit/paper-lantern` (their ropes and cords). `minWall` under 0.005 is an error, except on `taalei-kit/newtons-cradle` (its strings), and under 0.006 a warning on kinds whose `thin.min` is over 0.005, vases left out.
 - **`G34`** — `minWall` is capped on thin-walled drinkware: 0.010 on glasses and cups, 0.013 on stemware, 0.016 on goblets, a warning. A model holding a liquid is exempt, since the drink reads as wall. It cannot see a thin stem under a thick wall.
 - **`G13`** — Bands are capped at `bands.max` on the kind in `lint/kinds.json` (per `F10`, 5 by default). A kind raises it only where several colours define the thing itself.
 - **`G36`** — Only kinds with `seethrough` in `lint/kinds.json` may carry `glass-transparent` (§4.3). Every other kind keeps its glass opaque.
@@ -361,7 +361,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B78` | `kind:container-vessel-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
 
 - **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run light at the top to dark at the eave, flat pieces take one tone, faces under the roof are darkest; values in `roof-tone.mjs --help`.
-- **`B78`** — `ceramic-light` is `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna`; ranges in `ceramic.ranges` in `lint/variables.json`. Body colour by kind in `lint/kinds.json` (`band.ceramic`). `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, named after the pot and its colours (`jug-sienna`), in one `D09` group. Checked by `node lint/ceramic.mjs [ids]`.
+- **`B78`** — `ceramic-light` is `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna`; ranges in `ceramic.ranges` in `lint/variables.json`. Body colour by kind in `lint/kinds.json` (`band.ceramic`). `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, named after the pot with a letter or number and no colour (`jug-b`), in one `D09` group. Checked by `node lint/ceramic.mjs [ids]`.
 
 ---
 
