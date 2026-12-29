@@ -8,7 +8,7 @@ const HELP = `smoke.mjs: give every smoke column in kits/workfiles the same shap
 placed by its group node, so tools/anims/share.mjs can store that data once.
   node tools/anims/smoke.mjs [--dry] [files]
 Every column takes the puff shape of fs-town/chimney-pipe-anim, stored indexed, with the normals of its rig. Smoke_funnel* columns
-move as ken-water/boat-tug-b-anim, every other Smoke_* column as fs-town/chimney-pipe-anim; each motion
+move as ken-water/boat-tug-2-anim, every other Smoke_* column as fs-town/chimney-pipe-anim; each motion
 keeps only the keys that linear interpolation cannot rebuild. A column keeps its own rest shape,
 colours, colour fades, material and loop length, and gets its own bind matrices so it moves as its
 rig. Prints how far each column moved from its old look.`;
@@ -18,7 +18,7 @@ if (args.includes('--help')) { console.log(HELP); process.exit(0); }
 const dry = args.includes('--dry');
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const WORK = join(ROOT, 'kits/workfiles');
-const RIGS = { funnel: ['ken-water/boat-tug-b-anim.glb', 'Smoke_funnel', false], chimney: ['fs-town/chimney-pipe-anim.glb', 'Smoke_chimney', true] };
+const RIGS = { funnel: ['ken-water/boat-tug-2-anim.glb', 'Smoke_funnel', false], chimney: ['fs-town/chimney-pipe-anim.glb', 'Smoke_chimney', true] };
 
 const COMPONENT = { 5120: Int8Array, 5121: Uint8Array, 5122: Int16Array, 5123: Uint16Array, 5125: Uint32Array, 5126: Float32Array };
 const PARTS = { SCALAR: 1, VEC2: 2, VEC3: 3, VEC4: 4, MAT4: 16 };
