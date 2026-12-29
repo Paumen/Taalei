@@ -5,6 +5,7 @@ import { renderCommentBox } from './comments.js?v=0f2a4f1457';
 import { isFlagged, setFlag } from './flags.js?v=ef65bd41a7';
 import { setPageParts, downloadExtract, staged, stagedCounts, clearStaged } from './extract.js?v=948dea3f56';
 import { stamped } from './stamps.js?v=04e3ee3113';
+import { found, loadWords } from './search.js?v=8b9ee2f811';
 import {
   number, longest, kindParent, kindChain, dimensions, meta,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, TAG_TYPES, lintLevels, lintChecks, lintText, lintPlain, lintView,
@@ -124,8 +125,7 @@ function passes(mine, own, field) {
 function matches(model) {
   if (state.noRecolours && model.recolourOf) return false;
   for (const field of FIELDS) if (!passes(valuesOf[field](model), state.filters[field], field)) return false;
-  const needle = state.search.toLowerCase();
-  return !needle || `${model.name} ${model.kit} ${model.kind ?? ''}`.toLowerCase().includes(needle);
+  return found(model, state.search);
 }
 
 const filterCount = () =>
@@ -758,7 +758,7 @@ async function readList() {
 }
 
 async function start() {
-  const [response] = await Promise.all([fetch(stamped(source.file)), readList()]);
+  const [response] = await Promise.all([fetch(stamped(source.file)), readList(), loadWords()]);
   if (!response.ok) throw new Error(`${source.file} not found (${response.status})`);
   const data = await response.json();
   for (const model of data.models) hydrate(model, data.modelPath ?? WORKFILES);

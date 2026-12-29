@@ -1,4 +1,5 @@
 import { stamped } from './stamps.js?v=04e3ee3113';
+import { found, loadWords } from './search.js?v=8b9ee2f811';
 import {
   number, unit, readableBytes, longest, kindChain, rootRank, setKindOrder, modelUrl, foldVariants,
   span, glyph, flatMode, setLighting, wireMode, setWire, watchViewers,
@@ -49,11 +50,7 @@ function matches(model) {
   if (state.state === 'nooit' && !nooitIngevoerd(model)) return false;
   if (state.state === 'uit' && nooitIngevoerd(model)) return false;
   if (state.reason && model.reason !== state.reason) return false;
-  if (state.search) {
-    const needle = state.search.toLowerCase();
-    const pack = register.packs.get(model.kit)?.name ?? model.kit;
-    if (!`${model.name} ${pack} ${model.kind ?? ''}`.toLowerCase().includes(needle)) return false;
-  }
+  if (state.search && !found(model, state.search, register.packs.get(model.kit)?.name)) return false;
   return true;
 }
 
@@ -381,7 +378,7 @@ function draw() {
 }
 
 async function start() {
-  const response = await fetch(stamped(PAGE.list));
+  const [response] = await Promise.all([fetch(stamped(PAGE.list)), loadWords()]);
   if (!response.ok) throw new Error(`${PAGE.list} not found (${response.status}) — run node catalog/tools/build-lists.mjs`);
   const data = await response.json();
 
