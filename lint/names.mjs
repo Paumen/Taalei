@@ -7,8 +7,9 @@ const HELP = `names.mjs [ids]
 
 Checks model names against docs/names.md, read from the files in kits/workfiles.
 Errors    lower case words with hyphens, a number with a zero in front, an
-          ending -a or -1 without a second model, a word to avoid, and a word
-          written joined or as a known typo.
+          ending -a, a colour letter without a first colour, an ending -1
+          without a second model, a series that does not start at 1, a word
+          to avoid, and a word written joined or as a known typo.
 Warnings  an ending letter on a model that differs in size from the first of
           its series: a letter is another colour, a number another shape. Sizes
           come from catalog/build/catalog.json.
@@ -51,7 +52,11 @@ for (const [id, m] of byId) {
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(m.name)) say('error', id, 'not lower case words with hyphens');
   if (/-0\d/.test(m.name)) say('error', id, 'a zero in front of a number');
   const [, base, end] = id.match(/^(.*)-(\d+|[a-z])$/) ?? [];
-  if (/^(a|1)$/.test(end) && series.get(base) === 1 && !byId.has(base)) {
+  if (end === 'a') say('error', id, `the first colour has no letter, use ${base.split('/')[1]}`);
+  if (/^[b-f]$/.test(end) && !byId.has(base)) say('error', id, `no first colour, use ${base.split('/')[1]}`);
+  if (byId.has(`${id}-2`) && !byId.has(`${id}-1`)) say('error', id, `the first of a series, use ${m.name}-1`);
+  if (byId.has(`${id}-1`)) say('error', id, `next to ${m.name}-1, use the next free number`);
+  if (end === '1' && series.get(base) === 1 && !byId.has(base)) {
     const sub = [...byId.keys()].some((x) => x !== id && x.startsWith(`${id}-`) || x.startsWith(`${base}-`) && x !== id);
     if (!sub) say('error', id, `no second one, use ${base.split('/')[1]}`);
   }

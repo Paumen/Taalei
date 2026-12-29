@@ -32,7 +32,7 @@ Picked blind by a second agent.
 | 1 | quat-props/dresser, cooking-assets/bread-knife, kay-food/potato-chopped |
 | 2 | rey-studio/brush-fluffy, 3dm-city-2/bus-shelter, pm-store/stairs |
 | 3 | dungeon/stairs, dungeon/pillar-2, kay-food/crate-lid, kay-resources/wood-planks-stack-large |
-| 4 | m3-base/stool, m3-base/celestial-globe, m3-base/button-2 |
+| 4 | m3-base/stool, m3-base/celestial-globe, m3-base/clothes-button-2 |
 | 5 | quat-props/vase-2, styloo-kitchen/donut, pm-store/emblem-tiger |
 | 6 | household/birdhouse, quat-interior/fireplace (front view), ken-grave/crypt-large |
 

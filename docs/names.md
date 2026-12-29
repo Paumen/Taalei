@@ -7,11 +7,15 @@ How a workfile is named. The id of a model is `kit/name`; the kit says where it 
 - **One word per thing.** Take the word the catalogue already uses: `sofa`, not `couch`; `wood`, not `wooden`. When the kind tree has a word for it, that one wins.
 - **Normal spelling.** Words apart with hyphens as in the dictionary: `bear-trap`, `cannonball`.
 - **No pack words.** Leave out what only says which pack it came from: `low-poly-`, `cartoon-`, `hilly-prop-`.
-- **Number for another shape, letter for another colour.** `pine-2` is a second pine; `vase-b` is the same vase in another colour or material; `vase-2-b` is the second vase in its second colour. In a numbered set, `rock-3-2` is the second shape of set 3.
+- **Number for another shape, letter for another colour.** `tree-pine-2` is a second pine; `vase-b` is the same vase in another colour or material; `vase-2-b` is the second vase in its second colour. In a numbered set, `rock-3-2` is the second shape of set 3.
 - **A word before a number.** When a word says what is different, use it: `table-oval`, not `table-3`. Numbers are for things that look alike, such as rocks. Large sets of buildings keep their number and get search words.
 - **The colour letter comes last:** `pot-closed-b`, not `pot-b-closed`.
+- **Numbers start at 1, letters at b.** Two beds are `bed-1` and `bed-2`; the first colour has no letter: `vase`, `vase-b`.
 - **Numbers without zeros:** `anchor-2`, not `anchor-02`.
-- **No `-a` or `-1` on a model without a second one.**
+- **No number or `-a` on a model without a second one.**
+- **Trees start with `tree-`:** `tree-oak`, `tree-pine`. Animals go by their own name: `tuna`, `pug`.
+- **Potted plants end with `-potted`:** `cactus-potted`, `monstera-potted-large`.
+- **A name another thing also has gets a word more:** `landmine` next to `mine`, `monster-cat` next to `cat`, `soda-cup` for a cup of soda.
 
 ## Search words
 
@@ -28,4 +32,6 @@ A word goes under `words` when it fits every such model, else under `models`. Or
 
 ## Renaming
 
-`node tools/names/rename.mjs <pairs.json | kit/old=new ...> [--words] [--write]` renames the files and their ids everywhere. `--words` keeps the old name as search words; use it when somebody could type the old name for this thing.
+`node tools/names/rename.mjs <pairs.json | kit/old=new ...> [--words] [--write]` renames the files and their ids everywhere. `--words` keeps the old name as search words; use it when somebody could type the old name for this thing, not when the old name was wrong. When a word is dropped everywhere (`office-chair`), add it under `words` instead, so every model with the new word is found.
+
+Every rename is logged in `catalog/data/old-names.json`: per model all names it had before, the wrong ones too. It is raw input for a search engine; nothing reads it yet.

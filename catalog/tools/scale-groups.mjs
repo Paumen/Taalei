@@ -93,7 +93,7 @@ const WIDE_ROW = new Set(['infra-vehicle-water-ship', 'infra-vehicle-water-boat'
 const SKIP = new Set([
   'ken-pirate/ship-pirate-small', 'ken-pirate/ship-pirate-medium', 'ken-pirate/ship-pirate-large',
   'ken-pirate/ship-ghost', 'ken-pirate/ship-wreck',
-  'kay-dun-1/book-open-a', 'kay-dun-1/book-open-b', 'kay-tools/journal-open',
+  'kay-dun-1/book-open', 'kay-dun-1/book-open-b', 'kay-tools/journal-open',
   'quat-rpg/book-1-open', 'quat-rpg/book-2-open',
   'quat-rpg/book-3-open', 'quat-rpg/book-4-open',
 ]);
