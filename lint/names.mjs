@@ -1,13 +1,17 @@
+import { readdirSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { read, VARS } from './report.mjs';
 
 const HELP = `names.mjs [ids]
 
-Checks model names against docs/names.md, read from catalog/build/catalog.json.
+Checks model names against docs/names.md, read from the files in kits/workfiles.
 Errors    lower case words with hyphens, a number with a zero in front, an
           ending -a or -1 without a second model, a word to avoid, and a word
           written joined or as a known typo.
 Warnings  an ending letter on a model that differs in size from the first of
-          its series: a letter is another colour, a number another shape.
+          its series: a letter is another colour, a number another shape. Sizes
+          come from catalog/build/catalog.json.
 Settings are names in lint/variables.json; joined words come from
 catalog/data/search-words.json. Fix with node tools/names/rename.mjs.`;
 
@@ -18,8 +22,11 @@ if (process.argv.includes('--help')) {
 
 const only = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const { avoid, words, sizeTolerance } = VARS.names;
-const { models } = read(VARS.models);
-const byId = new Map(models.map((m) => [`${m.kit}/${m.name}`, m]));
+const sizes = new Map(read(VARS.models).models.map((m) => [`${m.kit}/${m.name}`, m.wdh]));
+const FILES = join(dirname(fileURLToPath(import.meta.url)), '..', 'kits/workfiles');
+const byId = new Map(readdirSync(FILES, { withFileTypes: true }).filter((d) => d.isDirectory())
+  .flatMap((d) => readdirSync(join(FILES, d.name)).filter((f) => f.endsWith('.glb')).map((f) => f.slice(0, -4))
+    .map((name) => [`${d.name}/${name}`, { name, wdh: sizes.get(`${d.name}/${name}`) }])));
 
 const wrong = new Map(Object.entries(avoid));
 for (const [word, also] of Object.entries(read(words).words)) {
@@ -53,7 +60,7 @@ for (const [id, m] of byId) {
   }
   if (/^[b-z]$/.test(end)) {
     const first = byId.get(base) ?? byId.get(`${base}-a`);
-    const off = first && m.wdh.some((v, i) => Math.abs(v - first.wdh[i]) > sizeTolerance * Math.max(...first.wdh));
+    const off = first?.wdh && m.wdh?.some((v, i) => Math.abs(v - first.wdh[i]) > sizeTolerance * Math.max(...first.wdh));
     if (off) say('warning', id, `another size than ${first.name}: a number, not a letter`);
   }
 }

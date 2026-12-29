@@ -45,5 +45,5 @@ Flagged by one or both agents:
 - food-pack-2/camembert-sliced: rind and cut face hard to tell apart.
 - quat-interior/fireplace back view: looks open at the back.
 - ken-food/grapes: could read as "add detail"; magenta spot left at the stem.
-- household/telescope, m3-base/cleaning-trolley, rgp-asia/rock-formation-2, fs-town/cart-a: change too small to see.
+- household/telescope, m3-base/cleaning-trolley, rgp-asia/rock-formation-2, fs-town/cart: change too small to see.
 - quat-medieval/gazebo, quat-medieval/blacksmith: roof tiles could be read as leave to add surface detail in general.
