@@ -32,6 +32,6 @@ A word goes under `words` when it fits every such model, else under `models`. Or
 
 ## Renaming
 
-`node tools/names/rename.mjs <pairs.json | kit/old=new ...> [--words] [--write]` renames the files and their ids everywhere. `--words` keeps the old name as search words; use it when somebody could type the old name for this thing, not when the old name was wrong.
+`node tools/names/rename.mjs <pairs.json | kit/old=new ...> [--words] [--write]` renames the files and their ids everywhere. `--words` keeps the old name as search words; use it when somebody could type the old name for this thing, not when the old name was wrong. When a word is dropped everywhere (`office-chair`), add it under `words` instead, so every model with the new word is found.
 
 Every rename is logged in `catalog/data/old-names.json`: per model all names it had before, the wrong ones too. It is raw input for a search engine; nothing reads it yet.
