@@ -35595,7 +35595,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 338,
+   "count": 387,
    "derived": true
   }
  ],
@@ -41701,7 +41701,7 @@
    "kit": "3dm-city-2",
    "collection": "3dm",
    "name": "portable-toilet",
-   "hash": "4a6dff0485",
+   "hash": "f1a531a89b",
    "kind": "portable",
    "size": "l",
    "wdh": [
@@ -41713,8 +41713,8 @@
    "tpu": 1680,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 29652,
+   "calls": 2,
+   "bytes": 32240,
    "vtx": 974,
    "grounded": true,
    "centered": true,
@@ -41738,9 +41738,15 @@
    ],
    "tags": [
     "3dm",
+    "animation",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 0.94
   },
@@ -56419,7 +56425,7 @@
   {
    "kit": "cooking-assets",
    "name": "fridge",
-   "hash": "df4d71c51b",
+   "hash": "547ca16608",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -56431,8 +56437,8 @@
    "tpu": 2344,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 51760,
+   "calls": 2,
+   "bytes": 53720,
    "vtx": 1820,
    "grounded": true,
    "centered": true,
@@ -56453,11 +56459,17 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "mab",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.11
   },
@@ -57046,7 +57058,7 @@
   {
    "kit": "cooking-assets",
    "name": "microwave",
-   "hash": "ea469e20e7",
+   "hash": "053212370c",
    "kind": "device-householdappliance-microwave",
    "size": "s",
    "wdh": [
@@ -57054,27 +57066,27 @@
     0.225,
     0.186
    ],
-   "tris": 430,
-   "tpu": 1254,
+   "tris": 436,
+   "tpu": 1271,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 16176,
-   "vtx": 482,
+   "calls": 2,
+   "bytes": 18396,
+   "vtx": 490,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minTube": 0.017,
    "minWall": 0.008,
    "thick": 0.2584,
-   "avgTri": 0.0012,
-   "anglePct": 97,
+   "avgTri": 0.00121,
+   "anglePct": 98,
    "pieces": 13,
    "vpt": 1.12,
    "cells": [
     "15,3",
-    "3,2",
-    "13,3"
+    "13,3",
+    "3,2"
    ],
    "colors": [
     "#59534e",
@@ -57082,6 +57094,7 @@
     "#b5d5e3"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "mab",
     "metal-iron-mid",
@@ -57089,6 +57102,11 @@
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ]
   },
   {
@@ -57294,7 +57312,7 @@
   {
    "kit": "cooking-assets",
    "name": "oven-electric",
-   "hash": "bf83173b81",
+   "hash": "c094c1579c",
    "kind": "device-householdappliance-oven",
    "size": "m",
    "wdh": [
@@ -57306,8 +57324,8 @@
    "tpu": 1394,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 17208,
+   "calls": 2,
+   "bytes": 19748,
    "vtx": 507,
    "grounded": true,
    "centered": true,
@@ -57330,12 +57348,18 @@
     "#b5d5e3"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "mab",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ]
   },
   {
@@ -58647,7 +58671,7 @@
   {
    "kit": "cooking-assets",
    "name": "stove-oven",
-   "hash": "27d82f74a1",
+   "hash": "97b3a19421",
    "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
@@ -58655,27 +58679,27 @@
     0.506,
     0.383
    ],
-   "tris": 1165,
-   "tpu": 3397,
+   "tris": 1155,
+   "tpu": 3367,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 51388,
-   "vtx": 1726,
+   "calls": 2,
+   "bytes": 53316,
+   "vtx": 1701,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0059,
    "minWall": 0.0121,
    "thick": 0.2109,
-   "avgTri": 0.00185,
+   "avgTri": 0.00194,
    "anglePct": 93,
    "pieces": 52,
-   "vpt": 1.48,
+   "vpt": 1.47,
    "cells": [
     "15,3",
-    "3,2",
-    "13,3"
+    "13,3",
+    "3,2"
    ],
    "colors": [
     "#59534e",
@@ -58683,12 +58707,18 @@
     "#b5d5e3"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "mab",
     "metal-iron-mid",
     "metal-steel",
     "modern",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 0.98
   },
@@ -58733,7 +58763,7 @@
   {
    "kit": "cooking-assets",
    "name": "toaster-oven",
-   "hash": "b71d20a5f8",
+   "hash": "8c70b5c6b8",
    "kind": "device-householdappliance-kitchen",
    "size": "m",
    "wdh": [
@@ -58741,13 +58771,13 @@
     0.244,
     0.305
    ],
-   "tris": 782,
-   "tpu": 2280,
+   "tris": 784,
+   "tpu": 2286,
    "mat": 1,
    "bands": 4,
-   "calls": 1,
-   "bytes": 27884,
-   "vtx": 883,
+   "calls": 2,
+   "bytes": 29128,
+   "vtx": 852,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -58757,12 +58787,12 @@
    "avgTri": 0.00183,
    "anglePct": 43,
    "pieces": 25,
-   "vpt": 1.13,
+   "vpt": 1.09,
    "cells": [
-    "3,2",
     "8,0",
     "13,3",
-    "15,3"
+    "15,3",
+    "3,2"
    ],
    "colors": [
     "#59534e",
@@ -58771,12 +58801,18 @@
     "#b5d5e3"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "mab",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.21
   },
@@ -77012,7 +77048,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "bathroom-cabinet-sink",
-   "hash": "c5f85c0aaf",
+   "hash": "52ea85047c",
    "kind": "building-part-fixture-sink",
    "size": "m",
    "wdh": [
@@ -77025,7 +77061,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 3,
-   "bytes": 32908,
+   "bytes": 32956,
    "vtx": 883,
    "grounded": true,
    "centered": true,
@@ -77069,7 +77105,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "bathroom-cabinet",
-   "hash": "230e656dc4",
+   "hash": "b2e33be944",
    "kind": "building-part-fixture-counter",
    "size": "m",
    "wdh": [
@@ -77082,7 +77118,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 3,
-   "bytes": 22152,
+   "bytes": 22196,
    "vtx": 550,
    "grounded": true,
    "centered": true,
@@ -77738,7 +77774,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "counter-sink",
-   "hash": "9be384cc12",
+   "hash": "16e43ea3e8",
    "kind": "building-part-fixture-sink",
    "size": "m",
    "wdh": [
@@ -77751,7 +77787,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 3,
-   "bytes": 31984,
+   "bytes": 32032,
    "vtx": 897,
    "grounded": true,
    "centered": true,
@@ -77793,7 +77829,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "counter",
-   "hash": "55ea80c7c8",
+   "hash": "87bfe44f93",
    "kind": "building-part-fixture-counter",
    "size": "m",
    "wdh": [
@@ -77806,7 +77842,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 3,
-   "bytes": 21808,
+   "bytes": 21852,
    "vtx": 542,
    "grounded": true,
    "centered": true,
@@ -78522,7 +78558,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "microwave",
-   "hash": "919ec5cd07",
+   "hash": "9f4a3a8789",
    "kind": "device-householdappliance-microwave",
    "size": "s",
    "wdh": [
@@ -78530,27 +78566,27 @@
     0.262,
     0.177
    ],
-   "tris": 427,
-   "tpu": 1245,
+   "tris": 451,
+   "tpu": 1315,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 16396,
-   "vtx": 501,
+   "calls": 2,
+   "bytes": 19720,
+   "vtx": 550,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.003,
+   "minEdge": 0,
    "minTube": 0.0168,
    "minWall": 0.0115,
    "thick": 0.2161,
-   "avgTri": 0.00116,
+   "avgTri": 0.0011,
    "anglePct": 98,
-   "pieces": 6,
-   "vpt": 1.17,
+   "pieces": 8,
+   "vpt": 1.22,
    "cells": [
     "13,3",
-    "3,2",
-    "15,3"
+    "15,3",
+    "3,2"
    ],
    "colors": [
     "#59534e",
@@ -78558,11 +78594,17 @@
     "#b5d5e3"
    ],
    "tags": [
+    "animation",
     "fs",
     "glass-clear",
     "metal-iron-mid",
     "metal-steel",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ]
   },
   {
@@ -79954,7 +79996,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "table-side",
-   "hash": "c3cd1432f3",
+   "hash": "140adc2ec8",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -79962,23 +80004,23 @@
     0.373,
     0.315
    ],
-   "tris": 870,
-   "tpu": 2536,
+   "tris": 896,
+   "tpu": 2612,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 24812,
-   "vtx": 745,
+   "calls": 2,
+   "bytes": 28380,
+   "vtx": 789,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0132,
    "minWall": 0.0084,
    "thick": 0.1959,
-   "avgTri": 0.00095,
-   "anglePct": 91,
-   "pieces": 12,
-   "vpt": 0.86,
+   "avgTri": 0.00123,
+   "anglePct": 93,
+   "pieces": 13,
+   "vpt": 0.88,
    "cells": [
     "1,0",
     "6,0"
@@ -79988,11 +80030,17 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "antique",
     "fs",
     "metal-gold",
     "tba",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.3
   },
@@ -80468,7 +80516,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "wall-cabinet-narrow",
-   "hash": "e75b150465",
+   "hash": "62c05c6c91",
    "kind": "building-part-fixture-cabinet",
    "size": "m",
    "wdh": [
@@ -80481,7 +80529,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 2,
-   "bytes": 9932,
+   "bytes": 9952,
    "vtx": 216,
    "grounded": true,
    "centered": true,
@@ -80524,7 +80572,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "wall-cabinet-open",
-   "hash": "b4d99f100e",
+   "hash": "a6d0054b1a",
    "kind": "building-part-fixture-cabinet",
    "size": "m",
    "wdh": [
@@ -80537,7 +80585,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 3,
-   "bytes": 18000,
+   "bytes": 18048,
    "vtx": 432,
    "grounded": true,
    "centered": true,
@@ -80586,7 +80634,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "wall-cabinet-short",
-   "hash": "781077e92c",
+   "hash": "bf3c4cd76c",
    "kind": "building-part-fixture-cabinet",
    "size": "m",
    "wdh": [
@@ -80599,7 +80647,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 3,
-   "bytes": 15176,
+   "bytes": 15224,
    "vtx": 334,
    "grounded": true,
    "centered": true,
@@ -80642,7 +80690,7 @@
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "wall-cabinet",
-   "hash": "69e4615021",
+   "hash": "89883ef42a",
    "kind": "building-part-fixture-cabinet",
    "size": "m",
    "wdh": [
@@ -80655,7 +80703,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 3,
-   "bytes": 16636,
+   "bytes": 16680,
    "vtx": 388,
    "grounded": true,
    "centered": true,
@@ -107958,7 +108006,7 @@
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "bread-oven",
-   "hash": "ce13673d9d",
+   "hash": "e24e8450d9",
    "kind": "device-householdappliance-oven",
    "size": "l",
    "wdh": [
@@ -107970,8 +108018,8 @@
    "tpu": 2245,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 41488,
+   "calls": 3,
+   "bytes": 45044,
    "vtx": 1355,
    "grounded": true,
    "centered": true,
@@ -107984,9 +108032,9 @@
    "pieces": 44,
    "vpt": 1.41,
    "cells": [
+    "15,3",
     "13,3",
-    "3,2",
-    "15,3"
+    "3,2"
    ],
    "colors": [
     "#59534e",
@@ -107994,6 +108042,7 @@
     "#b5d5e3"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "isa",
     "metal-iron-mid",
@@ -108001,6 +108050,11 @@
     "modern",
     "scale-big",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ]
   },
   {
@@ -116494,7 +116548,7 @@
    "kit": "isa-kitchen",
    "collection": "isa-tt",
    "name": "fridge",
-   "hash": "14a17a3fb5",
+   "hash": "91d72dc260",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -116506,18 +116560,18 @@
    "tpu": 2451,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 31404,
-   "vtx": 969,
+   "calls": 3,
+   "bytes": 34940,
+   "vtx": 973,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.029,
    "minWall": 0.029,
-   "thick": 0.2597,
+   "thick": 0.2596,
    "avgTri": 0.00357,
    "anglePct": 77,
-   "pieces": 18,
+   "pieces": 20,
    "vpt": 0.93,
    "cells": [
     "6,0",
@@ -116530,12 +116584,18 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "isa",
     "metal-steel",
     "modern",
     "paper-sheet",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 0.98
   },
@@ -117006,7 +117066,7 @@
    "kit": "isa-kitchen",
    "collection": "isa-tt",
    "name": "stove",
-   "hash": "f04d0989fa",
+   "hash": "46a4fec52a",
    "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
@@ -117018,8 +117078,8 @@
    "tpu": 3504,
    "mat": 1,
    "bands": 4,
-   "calls": 1,
-   "bytes": 50564,
+   "calls": 2,
+   "bytes": 53096,
    "vtx": 1688,
    "grounded": true,
    "centered": true,
@@ -117032,10 +117092,10 @@
    "pieces": 42,
    "vpt": 1.4,
    "cells": [
-    "5,2",
-    "3,2",
     "15,3",
-    "13,3"
+    "5,2",
+    "13,3",
+    "3,2"
    ],
    "colors": [
     "#59534e",
@@ -117044,6 +117104,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ceramic-light",
     "glass-clear",
     "isa",
@@ -117051,6 +117112,11 @@
     "metal-steel",
     "modern",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.07
   },
@@ -134739,7 +134805,7 @@
   {
    "kit": "kay-dun-1",
    "name": "chest-common-closed",
-   "hash": "2715c6fb49",
+   "hash": "233944bae2",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -134889,7 +134955,7 @@
   {
    "kit": "kay-dun-1",
    "name": "chest-rare-closed",
-   "hash": "ced01f04a2",
+   "hash": "f1e204ee2f",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -134981,7 +135047,7 @@
   {
    "kit": "kay-dun-1",
    "name": "chest-top-common",
-   "hash": "888dea2549",
+   "hash": "0f28c61595",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -135032,7 +135098,7 @@
   {
    "kit": "kay-dun-1",
    "name": "chest-top-rare",
-   "hash": "c2d8f07f62",
+   "hash": "1822fee5aa",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -135045,7 +135111,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 21748,
+   "bytes": 21752,
    "vtx": 676,
    "grounded": true,
    "minEdge": 0.017,
@@ -135083,7 +135149,7 @@
   {
    "kit": "kay-dun-1",
    "name": "chest-top-uncommon",
-   "hash": "4eb58f8421",
+   "hash": "7af0659d2e",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -135135,7 +135201,7 @@
   {
    "kit": "kay-dun-1",
    "name": "chest-uncommon-closed",
-   "hash": "ec25541748",
+   "hash": "2852fbe929",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -149883,7 +149949,7 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "fridge-1-decorated",
-   "hash": "0e2bb54403",
+   "hash": "d57d11a130",
    "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
@@ -149895,18 +149961,18 @@
    "tpu": 6944,
    "mat": 1,
    "bands": 6,
-   "calls": 1,
-   "bytes": 65956,
+   "calls": 3,
+   "bytes": 69532,
    "vtx": 2034,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0183,
    "minWall": 0.0115,
-   "thick": 0.2601,
+   "thick": 0.2602,
    "avgTri": 0.0024,
    "anglePct": 62,
-   "pieces": 36,
+   "pieces": 38,
    "vpt": 0.8,
    "cells": [
     "3,1",
@@ -149925,6 +149991,7 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "contents",
     "kay",
     "metal-steel",
@@ -149934,6 +150001,11 @@
     "special-food",
     "tba"
    ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
+   ],
    "variant": "kay-food/fridge-1",
    "thickRel": 0.98
   },
@@ -149941,7 +150013,7 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "fridge-1",
-   "hash": "c385aedaa7",
+   "hash": "c9ee6cbb74",
    "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
@@ -149953,18 +150025,18 @@
    "tpu": 2035,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 20352,
+   "calls": 3,
+   "bytes": 23916,
    "vtx": 586,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.026,
    "minWall": 0.03,
-   "thick": 0.2601,
+   "thick": 0.2602,
    "avgTri": 0.00671,
    "anglePct": 79,
-   "pieces": 20,
+   "pieces": 22,
    "vpt": 0.78,
    "cells": [
     "3,1",
@@ -149975,11 +150047,17 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "kay",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "kay-food/fridge-1",
    "thickRel": 0.98
@@ -149988,7 +150066,7 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "fridge-2",
-   "hash": "dab3235def",
+   "hash": "f26bfd402d",
    "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
@@ -150000,8 +150078,8 @@
    "tpu": 1366,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 15192,
+   "calls": 2,
+   "bytes": 17176,
    "vtx": 439,
    "grounded": true,
    "centered": true,
@@ -150011,7 +150089,7 @@
    "thick": 0.2651,
    "avgTri": 0.00965,
    "anglePct": 80,
-   "pieces": 17,
+   "pieces": 18,
    "vpt": 0.87,
    "cells": [
     "3,1",
@@ -150022,11 +150100,17 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "kay",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "kay-food/fridge-1",
    "thickRel": 1
@@ -151085,7 +151169,7 @@
    "kit": "kay-food",
    "collection": "kay-interior",
    "name": "oven",
-   "hash": "6b152589b8",
+   "hash": "a5365a0b84",
    "kind": "device-householdappliance-oven",
    "size": "m",
    "wdh": [
@@ -151097,24 +151181,24 @@
    "tpu": 1953,
    "mat": 1,
    "bands": 4,
-   "calls": 1,
-   "bytes": 33540,
+   "calls": 2,
+   "bytes": 35540,
    "vtx": 1138,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minTube": 0.0183,
    "minWall": 0.009,
-   "thick": 0.2734,
+   "thick": 0.2732,
    "avgTri": 0.00699,
    "anglePct": 97,
-   "pieces": 24,
+   "pieces": 25,
    "vpt": 1.7,
    "cells": [
-    "15,3",
-    "3,2",
     "13,3",
-    "8,0"
+    "8,0",
+    "15,3",
+    "3,2"
    ],
    "colors": [
     "#59534e",
@@ -151123,6 +151207,7 @@
     "#b5d5e3"
    ],
    "tags": [
+    "animation",
     "ceramic-dark",
     "glass-clear",
     "kay",
@@ -151130,6 +151215,11 @@
     "metal-steel",
     "modern",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "kay-food/oven"
   },
@@ -202776,7 +202866,7 @@
   {
    "kit": "ken-factory",
    "name": "door",
-   "hash": "e81edc2f92",
+   "hash": "a88c2dc111",
    "kind": "building-part-wall-door-single",
    "size": "l",
    "wdh": [
@@ -202789,7 +202879,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 16052,
+   "bytes": 16056,
    "vtx": 184,
    "grounded": true,
    "centered": true,
@@ -211548,7 +211638,7 @@
   {
    "kit": "ken-furniture",
    "name": "bathroom-cabinet-drawer",
-   "hash": "ecaa61d157",
+   "hash": "0b54809629",
    "kind": "building-part-fixture-sink",
    "size": "m",
    "wdh": [
@@ -211561,7 +211651,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 3,
-   "bytes": 18828,
+   "bytes": 18820,
    "vtx": 442,
    "grounded": true,
    "centered": true,
@@ -211604,7 +211694,7 @@
   {
    "kit": "ken-furniture",
    "name": "bathroom-cabinet",
-   "hash": "c16f467436",
+   "hash": "2e57df9882",
    "kind": "building-part-fixture-cabinet",
    "size": "s",
    "wdh": [
@@ -211617,7 +211707,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 2,
-   "bytes": 8216,
+   "bytes": 8236,
    "vtx": 153,
    "grounded": true,
    "centered": true,
@@ -212394,7 +212484,7 @@
   {
    "kit": "ken-furniture",
    "name": "cabinet-tv-doors",
-   "hash": "bdca221d91",
+   "hash": "9876079475",
    "kind": "householdfurnishing-furniture-storage-dresser",
    "size": "m",
    "wdh": [
@@ -212407,7 +212497,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 3,
-   "bytes": 15960,
+   "bytes": 16004,
    "vtx": 364,
    "gridMod": true,
    "grounded": true,
@@ -213271,7 +213361,7 @@
   {
    "kit": "ken-furniture",
    "name": "dryer",
-   "hash": "0878a3b66d",
+   "hash": "48254eeadf",
    "kind": "device-householdappliance-laundry",
    "size": "m",
    "wdh": [
@@ -213283,8 +213373,8 @@
    "tpu": 869,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 13512,
+   "calls": 2,
+   "bytes": 15472,
    "vtx": 415,
    "grounded": true,
    "centered": true,
@@ -213306,12 +213396,18 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-iron-mid",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "ken-furniture/washing-machine"
   },
@@ -213402,7 +213498,7 @@
   {
    "kit": "ken-furniture",
    "name": "fridge-built-in",
-   "hash": "38e2edb4d5",
+   "hash": "24021e99ee",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -213410,23 +213506,23 @@
     0.49,
     0.904
    ],
-   "tris": 344,
-   "tpu": 777,
+   "tris": 362,
+   "tpu": 817,
    "mat": 1,
    "bands": 4,
-   "calls": 1,
-   "bytes": 14928,
-   "vtx": 455,
+   "calls": 3,
+   "bytes": 19208,
+   "vtx": 483,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minTube": 0.017,
    "minWall": 0.0141,
    "thick": 0.3092,
-   "avgTri": 0.01339,
+   "avgTri": 0.01274,
    "anglePct": 88,
-   "pieces": 6,
-   "vpt": 1.32,
+   "pieces": 7,
+   "vpt": 1.33,
    "cells": [
     "1,0",
     "5,2",
@@ -213440,6 +213536,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel",
     "modern",
@@ -213447,13 +213544,18 @@
     "wood-dark",
     "wood-mid"
    ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
+   ],
    "variant": "ken-furniture/fridge",
    "thickRel": 1.17
   },
   {
    "kit": "ken-furniture",
    "name": "fridge-large",
-   "hash": "ac707f531a",
+   "hash": "d8cb480f23",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -213461,23 +213563,23 @@
     0.43,
     0.877
    ],
-   "tris": 374,
-   "tpu": 870,
+   "tris": 362,
+   "tpu": 842,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 13748,
-   "vtx": 399,
+   "calls": 3,
+   "bytes": 16736,
+   "vtx": 381,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minTube": 0.0377,
    "minWall": 0.0272,
    "thick": 0.2806,
-   "avgTri": 0.00976,
-   "anglePct": 90,
-   "pieces": 7,
-   "vpt": 1.07,
+   "avgTri": 0.01012,
+   "anglePct": 91,
+   "pieces": 10,
+   "vpt": 1.05,
    "cells": [
     "5,2",
     "13,3",
@@ -213489,11 +213591,17 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "ken-furniture/fridge",
    "thickRel": 1.06
@@ -213501,7 +213609,7 @@
   {
    "kit": "ken-furniture",
    "name": "fridge-small",
-   "hash": "0778a1ffd0",
+   "hash": "e744758ca1",
    "kind": "device-householdappliance-fridge",
    "size": "m",
    "wdh": [
@@ -213509,20 +213617,20 @@
     0.301,
     0.572
    ],
-   "tris": 230,
-   "tpu": 671,
+   "tris": 242,
+   "tpu": 706,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 10128,
-   "vtx": 290,
+   "calls": 2,
+   "bytes": 12536,
+   "vtx": 306,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minTube": 0.017,
    "minWall": 0.0122,
    "thick": 0.2491,
-   "avgTri": 0.00817,
+   "avgTri": 0.00779,
    "anglePct": 83,
    "pieces": 5,
    "vpt": 1.26,
@@ -213537,11 +213645,17 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "ken-furniture/fridge",
    "thickRel": 0.94
@@ -213549,7 +213663,7 @@
   {
    "kit": "ken-furniture",
    "name": "fridge",
-   "hash": "020f76b6f5",
+   "hash": "4e3a48d9da",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -213557,23 +213671,23 @@
     0.305,
     0.877
    ],
-   "tris": 276,
-   "tpu": 642,
+   "tris": 288,
+   "tpu": 670,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 9220,
-   "vtx": 236,
+   "calls": 3,
+   "bytes": 13172,
+   "vtx": 252,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minTube": 0.017,
-   "minWall": 0.0334,
+   "minWall": 0.028,
    "thick": 0.2805,
-   "avgTri": 0.00848,
-   "anglePct": 90,
+   "avgTri": 0.00908,
+   "anglePct": 91,
    "pieces": 6,
-   "vpt": 0.86,
+   "vpt": 0.88,
    "cells": [
     "5,2",
     "13,3",
@@ -213585,11 +213699,17 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "ken-furniture/fridge",
    "thickRel": 1.06
@@ -213965,7 +214085,7 @@
   {
    "kit": "ken-furniture",
    "name": "kitchen-cabinet-upper-double",
-   "hash": "f1590294ed",
+   "hash": "f9c037475f",
    "kind": "building-part-fixture-cabinet",
    "size": "m",
    "wdh": [
@@ -213978,7 +214098,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 3,
-   "bytes": 13748,
+   "bytes": 13796,
    "vtx": 280,
    "grounded": true,
    "centered": true,
@@ -214020,7 +214140,7 @@
   {
    "kit": "ken-furniture",
    "name": "kitchen-cabinet-upper-low",
-   "hash": "e30d331cc1",
+   "hash": "414585155b",
    "kind": "building-part-fixture-cabinet",
    "size": "m",
    "wdh": [
@@ -214033,7 +214153,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 2,
-   "bytes": 8344,
+   "bytes": 8356,
    "vtx": 136,
    "grounded": true,
    "centered": true,
@@ -214075,7 +214195,7 @@
   {
    "kit": "ken-furniture",
    "name": "kitchen-cabinet-upper",
-   "hash": "dfabf9ed46",
+   "hash": "2d14112c85",
    "kind": "building-part-fixture-cabinet",
    "size": "m",
    "wdh": [
@@ -214088,7 +214208,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 2,
-   "bytes": 8448,
+   "bytes": 8468,
    "vtx": 160,
    "grounded": true,
    "centered": true,
@@ -214180,7 +214300,7 @@
   {
    "kit": "ken-furniture",
    "name": "kitchen-sink",
-   "hash": "2a0bc5d016",
+   "hash": "9983ed39b9",
    "kind": "building-part-fixture-sink",
    "size": "m",
    "wdh": [
@@ -214193,7 +214313,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 2,
-   "bytes": 14400,
+   "bytes": 14420,
    "vtx": 376,
    "grounded": true,
    "centered": true,
@@ -214909,7 +215029,7 @@
   {
    "kit": "ken-furniture",
    "name": "microwave",
-   "hash": "19347fc984",
+   "hash": "b29ed188c7",
    "kind": "device-householdappliance-microwave",
    "size": "s",
    "wdh": [
@@ -214921,9 +215041,9 @@
    "tpu": 907,
    "mat": 1,
    "bands": 4,
-   "calls": 1,
-   "bytes": 14616,
-   "vtx": 445,
+   "calls": 2,
+   "bytes": 16512,
+   "vtx": 441,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -214933,12 +215053,12 @@
    "avgTri": 0.00222,
    "anglePct": 81,
    "pieces": 7,
-   "vpt": 1.43,
+   "vpt": 1.42,
    "cells": [
     "13,3",
     "5,2",
-    "3,2",
-    "15,3"
+    "15,3",
+    "3,2"
    ],
    "colors": [
     "#59534e",
@@ -214947,12 +215067,18 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "ken",
     "metal-iron-mid",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ]
   },
   {
@@ -215001,7 +215127,7 @@
   {
    "kit": "ken-furniture",
    "name": "nightstand-drawer",
-   "hash": "26cc9082d4",
+   "hash": "b16e2c774c",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -215009,23 +215135,23 @@
     0.305,
     0.303
    ],
-   "tris": 302,
-   "tpu": 880,
+   "tris": 312,
+   "tpu": 910,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 12040,
-   "vtx": 347,
+   "calls": 3,
+   "bytes": 16416,
+   "vtx": 367,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minTube": 0.017,
    "minWall": 0.0142,
    "thick": 0.251,
-   "avgTri": 0.00373,
+   "avgTri": 0.00363,
    "anglePct": 77,
-   "pieces": 6,
-   "vpt": 1.15,
+   "pieces": 9,
+   "vpt": 1.18,
    "cells": [
     "1,0",
     "15,3",
@@ -215037,11 +215163,17 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel",
     "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "ken-furniture/nightstand-drawer",
    "thickRel": 1.67
@@ -215049,7 +215181,7 @@
   {
    "kit": "ken-furniture",
    "name": "nightstand-open",
-   "hash": "6f10f4ca46",
+   "hash": "4b34d17198",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -215061,8 +215193,8 @@
    "tpu": 589,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 9100,
+   "calls": 2,
+   "bytes": 11424,
    "vtx": 255,
    "grounded": true,
    "centered": true,
@@ -215070,9 +215202,9 @@
    "minTube": 0.017,
    "minWall": 0.0142,
    "thick": 0.1887,
-   "avgTri": 0.00421,
-   "anglePct": 75,
-   "pieces": 3,
+   "avgTri": 0.00408,
+   "anglePct": 74,
+   "pieces": 4,
    "vpt": 1.26,
    "cells": [
     "1,0",
@@ -215085,11 +215217,17 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel",
     "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "ken-furniture/nightstand-drawer",
    "thickRel": 1.26
@@ -215097,7 +215235,7 @@
   {
    "kit": "ken-furniture",
    "name": "nightstand",
-   "hash": "3e278de674",
+   "hash": "217f1adbf7",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -215109,8 +215247,8 @@
    "tpu": 402,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 6144,
+   "calls": 2,
+   "bytes": 8080,
    "vtx": 149,
    "grounded": true,
    "centered": true,
@@ -215133,11 +215271,17 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-steel",
     "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "ken-furniture/nightstand-drawer",
    "thickRel": 1.64
@@ -216076,7 +216220,7 @@
   {
    "kit": "ken-furniture",
    "name": "stove-electric",
-   "hash": "277c56b841",
+   "hash": "36175d0a74",
    "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
@@ -216084,29 +216228,29 @@
     0.506,
     0.377
    ],
-   "tris": 678,
-   "tpu": 1977,
+   "tris": 686,
+   "tpu": 2000,
    "mat": 1,
    "bands": 5,
-   "calls": 1,
-   "bytes": 30180,
-   "vtx": 958,
+   "calls": 2,
+   "bytes": 32624,
+   "vtx": 974,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minTube": 0.0376,
    "minWall": 0.0272,
    "thick": 0.2406,
-   "avgTri": 0.00325,
-   "anglePct": 77,
-   "pieces": 13,
-   "vpt": 1.41,
+   "avgTri": 0.00326,
+   "anglePct": 76,
+   "pieces": 16,
+   "vpt": 1.42,
    "cells": [
     "5,2",
     "1,0",
     "13,3",
-    "3,2",
-    "15,3"
+    "15,3",
+    "3,2"
    ],
    "colors": [
     "#59534e",
@@ -216116,6 +216260,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ceramic-light",
     "glass-clear",
     "ken",
@@ -216125,13 +216270,18 @@
     "tba",
     "wood-mid"
    ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
+   ],
    "variant": "ken-furniture/stove",
    "thickRel": 1.12
   },
   {
    "kit": "ken-furniture",
    "name": "stove",
-   "hash": "4690e78a0f",
+   "hash": "6167f644eb",
    "kind": "device-householdappliance-stove",
    "size": "m",
    "wdh": [
@@ -216143,8 +216293,8 @@
    "tpu": 3216,
    "mat": 1,
    "bands": 5,
-   "calls": 1,
-   "bytes": 49432,
+   "calls": 2,
+   "bytes": 51452,
    "vtx": 1640,
    "grounded": true,
    "centered": true,
@@ -216154,14 +216304,14 @@
    "thick": 0.2425,
    "avgTri": 0.00217,
    "anglePct": 97,
-   "pieces": 21,
+   "pieces": 22,
    "vpt": 1.49,
    "cells": [
     "5,2",
     "1,0",
     "13,3",
-    "3,2",
-    "15,3"
+    "15,3",
+    "3,2"
    ],
    "colors": [
     "#59534e",
@@ -216171,6 +216321,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ceramic-light",
     "glass-clear",
     "ken",
@@ -216179,6 +216330,11 @@
     "modern",
     "tba",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "ken-furniture/stove",
    "thickRel": 1.13
@@ -217146,7 +217302,7 @@
   {
    "kit": "ken-furniture",
    "name": "washer-dryer-stacked",
-   "hash": "6fc39c645a",
+   "hash": "57c21374d3",
    "kind": "device-householdappliance-laundry",
    "size": "l",
    "wdh": [
@@ -217154,23 +217310,23 @@
     0.375,
     0.894
    ],
-   "tris": 758,
-   "tpu": 1730,
+   "tris": 776,
+   "tpu": 1771,
    "mat": 1,
    "bands": 4,
-   "calls": 1,
-   "bytes": 28068,
-   "vtx": 899,
+   "calls": 3,
+   "bytes": 32144,
+   "vtx": 916,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minTube": 0.0261,
    "minWall": 0.019,
    "thick": 0.3191,
-   "avgTri": 0.00293,
+   "avgTri": 0.00289,
    "anglePct": 73,
-   "pieces": 8,
-   "vpt": 1.19,
+   "pieces": 9,
+   "vpt": 1.18,
    "cells": [
     "13,3",
     "5,2",
@@ -217184,6 +217340,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "ken",
     "metal-iron-mid",
@@ -217192,12 +217349,17 @@
     "plastic",
     "plural",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ]
   },
   {
    "kit": "ken-furniture",
    "name": "washing-machine",
-   "hash": "fd5e48aca9",
+   "hash": "952e874083",
    "kind": "device-householdappliance-laundry",
    "size": "m",
    "wdh": [
@@ -217205,21 +217367,21 @@
     0.379,
     0.447
    ],
-   "tris": 472,
-   "tpu": 1376,
+   "tris": 490,
+   "tpu": 1429,
    "mat": 1,
    "bands": 4,
-   "calls": 1,
-   "bytes": 16868,
-   "vtx": 510,
+   "calls": 2,
+   "bytes": 19348,
+   "vtx": 527,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minWall": 0.0281,
    "thick": 0.2666,
-   "avgTri": 0.00247,
-   "anglePct": 56,
-   "pieces": 5,
+   "avgTri": 0.00242,
+   "anglePct": 57,
+   "pieces": 6,
    "vpt": 1.08,
    "cells": [
     "5,2",
@@ -217234,6 +217396,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "ken",
     "metal-iron-mid",
@@ -217241,6 +217404,11 @@
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "ken-furniture/washing-machine"
   },
@@ -220738,7 +220906,7 @@
   {
    "kit": "ken-holiday",
    "name": "cabin-door",
-   "hash": "007aada537",
+   "hash": "fab9b961cf",
    "kind": "building-part-wall-unit-doorway",
    "size": "l",
    "wdh": [
@@ -220751,7 +220919,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 27428,
+   "bytes": 27432,
    "vtx": 448,
    "grounded": true,
    "centered": true,
@@ -220878,7 +221046,7 @@
   {
    "kit": "ken-holiday",
    "name": "cabin-overhang-door",
-   "hash": "20920f0332",
+   "hash": "1258a31fdd",
    "kind": "building-part-wall-unit-doorway",
    "size": "l",
    "wdh": [
@@ -220891,7 +221059,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 50664,
+   "bytes": 50668,
    "vtx": 899,
    "grounded": true,
    "minEdge": 0.001,
@@ -271777,7 +271945,7 @@
   {
    "kit": "loaf-furniture",
    "name": "desk-shelf",
-   "hash": "045c7b5991",
+   "hash": "09e1d0ea85",
    "kind": "householdfurnishing-furniture-table-desk",
    "size": "m",
    "wdh": [
@@ -271789,9 +271957,9 @@
    "tpu": 729,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 13116,
-   "vtx": 411,
+   "calls": 2,
+   "bytes": 14924,
+   "vtx": 407,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
@@ -271800,8 +271968,8 @@
    "thick": 0.1211,
    "avgTri": 0.00602,
    "anglePct": 99,
-   "pieces": 9,
-   "vpt": 1.64,
+   "pieces": 10,
+   "vpt": 1.63,
    "cells": [
     "1,0",
     "2,0"
@@ -271811,9 +271979,15 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 0.91
   },
@@ -272279,7 +272453,7 @@
   {
    "kit": "loaf-furniture",
    "name": "side-table-shelf",
-   "hash": "d23053fb95",
+   "hash": "2b13702eaa",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -272291,8 +272465,8 @@
    "tpu": 647,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 11848,
+   "calls": 2,
+   "bytes": 14264,
    "vtx": 366,
    "grounded": true,
    "centered": true,
@@ -272313,16 +272487,22 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 0.72
   },
   {
    "kit": "loaf-furniture",
    "name": "side-table-wide",
-   "hash": "b0ed956e72",
+   "hash": "8d51ae0bd3",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -272334,9 +272514,9 @@
    "tpu": 1114,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 17668,
-   "vtx": 566,
+   "calls": 2,
+   "bytes": 19980,
+   "vtx": 564,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
@@ -272356,16 +272536,22 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.22
   },
   {
    "kit": "loaf-furniture",
    "name": "side-table",
-   "hash": "329c79eb7a",
+   "hash": "725dae632d",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -272377,8 +272563,8 @@
    "tpu": 752,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 12468,
+   "calls": 2,
+   "bytes": 14368,
    "vtx": 382,
    "grounded": true,
    "centered": true,
@@ -272388,7 +272574,7 @@
    "thick": 0.1319,
    "avgTri": 0.00326,
    "anglePct": 98,
-   "pieces": 5,
+   "pieces": 6,
    "vpt": 1.48,
    "cells": [
     "1,0",
@@ -272399,9 +272585,15 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 0.88
   },
@@ -272873,7 +273065,7 @@
   {
    "kit": "loaf-furniture",
    "name": "wardrobe-glass",
-   "hash": "2110aeb620",
+   "hash": "76b93ad089",
    "kind": "householdfurnishing-furniture-storage-wardrobe",
    "size": "l",
    "wdh": [
@@ -272886,7 +273078,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 3,
-   "bytes": 18640,
+   "bytes": 18688,
    "vtx": 469,
    "grounded": true,
    "centered": true,
@@ -272925,7 +273117,7 @@
   {
    "kit": "loaf-furniture",
    "name": "wardrobe-narrow",
-   "hash": "8b6c7ace6b",
+   "hash": "e8a2c7a798",
    "kind": "householdfurnishing-furniture-storage-wardrobe",
    "size": "l",
    "wdh": [
@@ -272938,7 +273130,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 2,
-   "bytes": 14736,
+   "bytes": 14760,
    "vtx": 393,
    "grounded": true,
    "centered": true,
@@ -272978,7 +273170,7 @@
   {
    "kit": "loaf-furniture",
    "name": "wardrobe",
-   "hash": "908dcd2def",
+   "hash": "1b7b10e900",
    "kind": "householdfurnishing-furniture-storage-wardrobe",
    "size": "l",
    "wdh": [
@@ -272991,7 +273183,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 3,
-   "bytes": 14200,
+   "bytes": 14220,
    "vtx": 332,
    "grounded": true,
    "centered": true,
@@ -276298,7 +276490,7 @@
   {
    "kit": "lpa-construction",
    "name": "portable-toilet-1",
-   "hash": "4824020694",
+   "hash": "82d788f5ec",
    "kind": "portable",
    "size": "m",
    "wdh": [
@@ -276310,8 +276502,8 @@
    "tpu": 1261,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 23828,
+   "calls": 2,
+   "bytes": 25816,
    "vtx": 808,
    "grounded": true,
    "centered": true,
@@ -276333,10 +276525,16 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "lpa",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "lpa-construction/portable-toilet-1",
    "thickRel": 2.76
@@ -276344,7 +276542,7 @@
   {
    "kit": "lpa-construction",
    "name": "portable-toilet-2",
-   "hash": "2e1d1c3c52",
+   "hash": "f3816fd1c1",
    "kind": "portable",
    "size": "l",
    "wdh": [
@@ -276356,8 +276554,8 @@
    "tpu": 1227,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 24372,
+   "calls": 2,
+   "bytes": 26928,
    "vtx": 828,
    "grounded": true,
    "centered": true,
@@ -276379,10 +276577,16 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "lpa",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "lpa-construction/portable-toilet-1",
    "thickRel": 0.98
@@ -279997,7 +280201,7 @@
   {
    "kit": "lpa-home",
    "name": "desk",
-   "hash": "248566241b",
+   "hash": "269eb9444d",
    "kind": "householdfurnishing-furniture-table-desk",
    "size": "l",
    "wdh": [
@@ -280009,9 +280213,9 @@
    "tpu": 2134,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 25384,
-   "vtx": 799,
+   "calls": 3,
+   "bytes": 29744,
+   "vtx": 798,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -280031,17 +280235,23 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "lpa",
     "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.09
   },
   {
    "kit": "lpa-home",
    "name": "dishwasher",
-   "hash": "d84cb73b28",
+   "hash": "1251d60e19",
    "kind": "device-householdappliance",
    "size": "m",
    "wdh": [
@@ -280049,22 +280259,22 @@
     0.459,
     0.481
    ],
-   "tris": 810,
-   "tpu": 2362,
+   "tris": 814,
+   "tpu": 2373,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 25924,
-   "vtx": 792,
+   "calls": 2,
+   "bytes": 28036,
+   "vtx": 773,
    "grounded": true,
    "minEdge": 0.002,
    "minTube": 0.0337,
    "minWall": 0.0152,
    "thick": 0.2424,
-   "avgTri": 0.00263,
+   "avgTri": 0.00262,
    "anglePct": 93,
    "pieces": 10,
-   "vpt": 0.98,
+   "vpt": 0.95,
    "cells": [
     "5,2",
     "15,3"
@@ -280074,11 +280284,17 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "lpa",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.07,
    "mark": [
@@ -280271,7 +280487,7 @@
   {
    "kit": "lpa-home",
    "name": "fridge-1",
-   "hash": "ad70bbdfdc",
+   "hash": "cdff0285ef",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -280283,9 +280499,9 @@
    "tpu": 1152,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 24256,
-   "vtx": 807,
+   "calls": 3,
+   "bytes": 27688,
+   "vtx": 803,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -280305,11 +280521,17 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "lpa",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "lpa-home/fridge-1",
    "thickRel": 0.97
@@ -280317,7 +280539,7 @@
   {
    "kit": "lpa-home",
    "name": "fridge-2",
-   "hash": "efc085bc79",
+   "hash": "cd94f8c861",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -280329,9 +280551,9 @@
    "tpu": 1216,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 22144,
-   "vtx": 709,
+   "calls": 3,
+   "bytes": 25652,
+   "vtx": 707,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -280343,19 +280565,25 @@
    "pieces": 11,
    "vpt": 1.3,
    "cells": [
-    "15,3",
-    "5,2"
+    "5,2",
+    "15,3"
    ],
    "colors": [
     "#7a8491",
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "lpa",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "variant": "lpa-home/fridge-1",
    "thickRel": 1.05
@@ -280746,7 +280974,7 @@
   {
    "kit": "lpa-home",
    "name": "microwave",
-   "hash": "c3cae78e2c",
+   "hash": "61224d1620",
    "kind": "device-householdappliance-microwave",
    "size": "s",
    "wdh": [
@@ -280754,13 +280982,13 @@
     0.209,
     0.181
    ],
-   "tris": 514,
-   "tpu": 1499,
+   "tris": 513,
+   "tpu": 1496,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 25008,
-   "vtx": 830,
+   "calls": 2,
+   "bytes": 27188,
+   "vtx": 837,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
@@ -280769,8 +280997,8 @@
    "thick": 0.2775,
    "avgTri": 0.00108,
    "anglePct": 88,
-   "pieces": 8,
-   "vpt": 1.61,
+   "pieces": 9,
+   "vpt": 1.63,
    "cells": [
     "15,3",
     "13,3",
@@ -280782,12 +281010,18 @@
     "#b5d5e3"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "lpa",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ]
   },
   {
@@ -280964,7 +281198,7 @@
   {
    "kit": "lpa-home",
    "name": "nightstand",
-   "hash": "0159e314a8",
+   "hash": "eee07f32ca",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -280976,8 +281210,8 @@
    "tpu": 1388,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 11708,
+   "calls": 4,
+   "bytes": 18008,
    "vtx": 287,
    "grounded": true,
    "centered": true,
@@ -280997,10 +281231,16 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "lpa",
     "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.69
   },
@@ -282181,7 +282421,7 @@
   {
    "kit": "lpa-home",
    "name": "toilet",
-   "hash": "4439e70022",
+   "hash": "dfe6c87796",
    "kind": "building-part-fixture-toilet-toilet",
    "size": "m",
    "wdh": [
@@ -282193,8 +282433,8 @@
    "tpu": 1458,
    "mat": 1,
    "bands": 4,
-   "calls": 1,
-   "bytes": 13112,
+   "calls": 2,
+   "bytes": 15052,
    "vtx": 357,
    "grounded": true,
    "centered": true,
@@ -282209,8 +282449,8 @@
    "cells": [
     "5,2",
     "4,2",
-    "2,0",
-    "15,3"
+    "15,3",
+    "2,0"
    ],
    "colors": [
     "#1564a4",
@@ -282219,12 +282459,18 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ceramic-light",
     "lpa",
     "metal-steel",
     "special-liquid",
     "tba",
     "wood-dark"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.14
   },
@@ -282621,7 +282867,7 @@
   {
    "kit": "lpa-home",
    "name": "wardrobe-narrow",
-   "hash": "e42050016f",
+   "hash": "633ec14609",
    "kind": "householdfurnishing-furniture-storage-wardrobe",
    "size": "l",
    "wdh": [
@@ -282634,7 +282880,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 2,
-   "bytes": 13628,
+   "bytes": 13648,
    "vtx": 317,
    "grounded": true,
    "centered": true,
@@ -282671,7 +282917,7 @@
   {
    "kit": "lpa-home",
    "name": "wardrobe",
-   "hash": "98a384d499",
+   "hash": "c4b97a3e8a",
    "kind": "householdfurnishing-furniture-storage-wardrobe",
    "size": "l",
    "wdh": [
@@ -282684,7 +282930,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 3,
-   "bytes": 18696,
+   "bytes": 18740,
    "vtx": 426,
    "grounded": true,
    "centered": true,
@@ -282721,7 +282967,7 @@
   {
    "kit": "lpa-home",
    "name": "washing-machine",
-   "hash": "eae08c0eed",
+   "hash": "2e3ec39def",
    "kind": "device-householdappliance-laundry",
    "size": "m",
    "wdh": [
@@ -282729,13 +282975,13 @@
     0.429,
     0.499
    ],
-   "tris": 434,
-   "tpu": 1265,
+   "tris": 450,
+   "tpu": 1312,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 14412,
-   "vtx": 412,
+   "calls": 2,
+   "bytes": 16852,
+   "vtx": 427,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
@@ -282743,7 +282989,7 @@
    "thick": 0.254,
    "avgTri": 0.00289,
    "anglePct": 80,
-   "pieces": 7,
+   "pieces": 8,
    "vpt": 0.95,
    "cells": [
     "5,2",
@@ -282756,12 +283002,18 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "lpa",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ]
   },
   {
@@ -312803,7 +313055,7 @@
   {
    "kit": "m3-base",
    "name": "microwave",
-   "hash": "aa4324e40a",
+   "hash": "b45dab16ef",
    "kind": "device-householdappliance-microwave",
    "size": "s",
    "wdh": [
@@ -312811,23 +313063,23 @@
     0.222,
     0.159
    ],
-   "tris": 869,
-   "tpu": 2534,
+   "tris": 899,
+   "tpu": 2621,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 28544,
-   "vtx": 894,
+   "calls": 2,
+   "bytes": 32308,
+   "vtx": 960,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.017,
-   "minWall": 0.006,
+   "minWall": 0.0059,
    "thick": 0.2357,
-   "avgTri": 0.00049,
-   "anglePct": 90,
-   "pieces": 9,
-   "vpt": 1.03,
+   "avgTri": 0.00048,
+   "anglePct": 91,
+   "pieces": 10,
+   "vpt": 1.07,
    "cells": [
     "15,3",
     "13,3",
@@ -312839,12 +313091,25 @@
     "#b5d5e3"
    ],
    "tags": [
+    "animation",
     "glass-clear",
     "m3",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
+   ],
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "G27 minWall 0.0059 wants min 0.006"
+    }
    ]
   },
   {
@@ -313896,7 +314161,7 @@
   {
    "kit": "m3-base",
    "name": "nightstand",
-   "hash": "0e0a4f13a5",
+   "hash": "ca2658609f",
    "kind": "householdfurnishing-furniture-table-side",
    "size": "s",
    "wdh": [
@@ -313904,22 +314169,22 @@
     0.273,
     0.305
    ],
-   "tris": 556,
-   "tpu": 1621,
+   "tris": 472,
+   "tpu": 1376,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 20068,
-   "vtx": 614,
+   "calls": 3,
+   "bytes": 21608,
+   "vtx": 520,
    "grounded": true,
    "centered": true,
-   "minEdge": 0,
+   "minEdge": 0.003,
    "minTube": 0.0173,
    "minWall": 0.0141,
    "thick": 0.2072,
-   "avgTri": 0.0021,
-   "anglePct": 78,
-   "pieces": 10,
+   "avgTri": 0.00252,
+   "anglePct": 80,
+   "pieces": 13,
    "vpt": 1.1,
    "cells": [
     "1,0",
@@ -313930,10 +314195,16 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "m3",
     "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.38
   },
@@ -324648,7 +324919,7 @@
   {
    "kit": "m3-base",
    "name": "stove-door-cast-iron",
-   "hash": "100d3480b0",
+   "hash": "6db050ae60",
    "kind": "building-part-fixture-fireplace",
    "size": "m",
    "wdh": [
@@ -324661,7 +324932,7 @@
    "mat": 1,
    "bands": 1,
    "calls": 2,
-   "bytes": 34012,
+   "bytes": 34004,
    "vtx": 922,
    "grounded": true,
    "centered": true,
@@ -342291,7 +342562,7 @@
   {
    "kit": "mint",
    "name": "tv-stand-cabinet",
-   "hash": "70fc226d1e",
+   "hash": "524f508be4",
    "kind": "householdfurnishing-furniture-storage-dresser",
    "size": "m",
    "wdh": [
@@ -342304,7 +342575,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 3,
-   "bytes": 30760,
+   "bytes": 30816,
    "vtx": 912,
    "grounded": true,
    "centered": true,
@@ -360671,7 +360942,7 @@
    "kit": "quat-dun-1",
    "collection": "quat-dun",
    "name": "chest-gold",
-   "hash": "fae6a6208b",
+   "hash": "9e8266fbc8",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -360684,7 +360955,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 2,
-   "bytes": 74056,
+   "bytes": 74052,
    "vtx": 2551,
    "grounded": true,
    "centered": true,
@@ -360726,7 +360997,7 @@
    "kit": "quat-dun-1",
    "collection": "quat-dun",
    "name": "chest",
-   "hash": "7cbcc77ca4",
+   "hash": "15d55603bc",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -370159,7 +370430,7 @@
   {
    "kit": "quat-furniture",
    "name": "bookcase-books",
-   "hash": "7b4cb5a4bb",
+   "hash": "18c3cdfb66",
    "kind": "householdfurnishing-furniture-storage-bookcase",
    "size": "l",
    "wdh": [
@@ -370172,7 +370443,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 3,
-   "bytes": 70968,
+   "bytes": 71020,
    "vtx": 2308,
    "grounded": true,
    "centered": true,
@@ -370220,7 +370491,7 @@
   {
    "kit": "quat-furniture",
    "name": "bookcase",
-   "hash": "cb798c1df4",
+   "hash": "e975fe1d38",
    "kind": "householdfurnishing-furniture-storage-bookcase",
    "size": "l",
    "wdh": [
@@ -370233,7 +370504,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 3,
-   "bytes": 64136,
+   "bytes": 64184,
    "vtx": 2028,
    "grounded": true,
    "centered": true,
@@ -370365,7 +370636,7 @@
   {
    "kit": "quat-furniture",
    "name": "desk",
-   "hash": "e67c50ceb4",
+   "hash": "58c029dcba",
    "kind": "householdfurnishing-furniture-table-desk",
    "size": "l",
    "wdh": [
@@ -370373,23 +370644,23 @@
     0.406,
     0.352
    ],
-   "tris": 1492,
-   "tpu": 4350,
+   "tris": 1596,
+   "tpu": 4653,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 51168,
-   "vtx": 1666,
+   "calls": 5,
+   "bytes": 64292,
+   "vtx": 1842,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.015,
-   "minWall": 0.0181,
+   "minWall": 0.0119,
    "thick": 0.1656,
-   "avgTri": 0.00176,
+   "avgTri": 0.00165,
    "anglePct": 84,
-   "pieces": 8,
-   "vpt": 1.12,
+   "pieces": 14,
+   "vpt": 1.15,
    "cells": [
     "1,0",
     "2,0",
@@ -370401,11 +370672,17 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "antique",
     "qua",
     "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.25
   },
@@ -387293,7 +387570,7 @@
   {
    "kit": "quat-pirate",
    "name": "chest",
-   "hash": "5093f23c67",
+   "hash": "bc102fafb0",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -391710,7 +391987,7 @@
   {
    "kit": "quat-props",
    "name": "chest",
-   "hash": "8ea7832dea",
+   "hash": "61a7024332",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -394607,7 +394884,7 @@
   {
    "kit": "quat-rpg",
    "name": "chest-closed",
-   "hash": "7e18432761",
+   "hash": "a6dfb238b8",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -394659,7 +394936,7 @@
   {
    "kit": "quat-rpg",
    "name": "chest-ingots",
-   "hash": "583c1b754b",
+   "hash": "8bdb424921",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -394672,7 +394949,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 2,
-   "bytes": 53608,
+   "bytes": 53612,
    "vtx": 1770,
    "gridMod": true,
    "grounded": true,
@@ -394716,7 +394993,7 @@
   {
    "kit": "quat-rpg",
    "name": "chest-open",
-   "hash": "8896759f2f",
+   "hash": "336db5f8df",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -394729,7 +395006,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 2,
-   "bytes": 62068,
+   "bytes": 62072,
    "vtx": 2120,
    "gridMod": true,
    "grounded": true,
@@ -412135,7 +412412,7 @@
   {
    "kit": "quat-sushi",
    "name": "drinks-fridge-glass",
-   "hash": "4219741c15",
+   "hash": "31d229a76f",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -412143,21 +412420,21 @@
     0.332,
     0.912
    ],
-   "tris": 1932,
-   "tpu": 4323,
+   "tris": 1946,
+   "tpu": 4355,
    "mat": 2,
    "bands": 6,
-   "calls": 2,
-   "bytes": 59288,
-   "vtx": 1880,
+   "calls": 3,
+   "bytes": 62032,
+   "vtx": 1896,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minTube": 0.0376,
    "minWall": 0.0149,
-   "thick": 0.2351,
-   "avgTri": 0.0019,
-   "anglePct": 87,
+   "thick": 0.2352,
+   "avgTri": 0.00204,
+   "anglePct": 88,
    "pieces": 34,
    "vpt": 0.97,
    "cells": [
@@ -412178,6 +412455,7 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "contents",
     "glass-transparent",
     "metal-steel",
@@ -412185,6 +412463,11 @@
     "plastic",
     "qua",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "alpha": true,
    "pbr": true,
@@ -412194,7 +412477,7 @@
   {
    "kit": "quat-sushi",
    "name": "drinks-fridge",
-   "hash": "3395351ab5",
+   "hash": "e3000cbdb1",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -412202,21 +412485,21 @@
     0.332,
     0.912
    ],
-   "tris": 1932,
-   "tpu": 4323,
+   "tris": 1946,
+   "tpu": 4355,
    "mat": 2,
    "bands": 5,
-   "calls": 2,
-   "bytes": 59784,
-   "vtx": 1900,
+   "calls": 3,
+   "bytes": 62308,
+   "vtx": 1908,
    "grounded": true,
    "centered": true,
    "minEdge": 0.006,
    "minTube": 0.0376,
    "minWall": 0.0149,
-   "thick": 0.2351,
-   "avgTri": 0.0019,
-   "anglePct": 87,
+   "thick": 0.2352,
+   "avgTri": 0.00204,
+   "anglePct": 88,
    "pieces": 34,
    "vpt": 0.98,
    "cells": [
@@ -412235,6 +412518,7 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "contents",
     "glass-transparent",
     "metal-steel",
@@ -412242,6 +412526,11 @@
     "plastic",
     "qua",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "alpha": true,
    "pbr": true,
@@ -412612,7 +412901,7 @@
   {
    "kit": "quat-sushi",
    "name": "fridge",
-   "hash": "fbc42e6de8",
+   "hash": "275473b60c",
    "kind": "device-householdappliance-fridge",
    "size": "l",
    "wdh": [
@@ -412624,14 +412913,14 @@
    "tpu": 1611,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 23040,
+   "calls": 3,
+   "bytes": 26552,
    "vtx": 707,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minWall": 0.0167,
-   "thick": 0.2868,
+   "thick": 0.2869,
    "avgTri": 0.00581,
    "anglePct": 91,
    "pieces": 11,
@@ -412647,11 +412936,17 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "metal-steel",
     "modern",
     "plastic",
     "qua",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 1.08
   },
@@ -459190,7 +459485,7 @@
   {
    "kit": "styloo-school",
    "name": "lab-cupboard",
-   "hash": "1e94967847",
+   "hash": "609cc1b11d",
    "kind": "householdfurnishing-furniture-storage-wardrobe",
    "size": "m",
    "wdh": [
@@ -459203,7 +459498,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 6,
-   "bytes": 47248,
+   "bytes": 47292,
    "vtx": 1282,
    "grounded": true,
    "centered": true,
@@ -462107,7 +462402,7 @@
   {
    "kit": "styloo-school",
    "name": "toilet",
-   "hash": "a3e568641c",
+   "hash": "24434da41e",
    "kind": "building-part-fixture-toilet-toilet",
    "size": "m",
    "wdh": [
@@ -462119,9 +462414,9 @@
    "tpu": 2647,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 34104,
-   "vtx": 1130,
+   "calls": 2,
+   "bytes": 35996,
+   "vtx": 1127,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
@@ -462143,11 +462438,17 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ceramic-light",
     "metal-steel",
     "special-liquid",
     "sty",
     "tba"
+   ],
+   "anim": [
+    "open",
+    "close",
+    "open-and-close"
    ],
    "thickRel": 0.89
   },
@@ -470968,7 +471269,7 @@
   {
    "kit": "taalei-kit",
    "name": "phone-booth-wood",
-   "hash": "ae4dce4d6f",
+   "hash": "19ebd9c903",
    "kind": "device-machine-public-kiosk",
    "size": "l",
    "wdh": [
@@ -470981,7 +471282,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 3,
-   "bytes": 73136,
+   "bytes": 73192,
    "vtx": 2470,
    "grounded": true,
    "centered": true,
@@ -471035,7 +471336,7 @@
   {
    "kit": "taalei-kit",
    "name": "phone-booth",
-   "hash": "b15abb3da3",
+   "hash": "5971b9ba42",
    "kind": "device-machine-public-kiosk",
    "size": "l",
    "wdh": [
@@ -471048,7 +471349,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 2,
-   "bytes": 66704,
+   "bytes": 66724,
    "vtx": 2342,
    "grounded": true,
    "centered": true,
