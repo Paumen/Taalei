@@ -13,7 +13,7 @@
   { "id": "G31", "when": "size:s | size:xs", "except": "mat:earth-soil | kind:sports-equipment-target | tag:plural | kind:specials-set", "field": "band:taupe-dark", "assert": "is", "value": false },
   { "id": "G19", "when": "kind:container-bulkcontainer-barrel", "except": "kind:container-bulkcontainer-barrel-metal | tag:plural | kind:specials-set", "field": "tris", "assert": "range", "value": "100–1500" },
   { "id": "G32", "when": "kind:container-bulkcontainer-barrel-metal", "except": "tag:plural | kind:specials-set", "field": "tris", "assert": "range", "value": "100–2200" },
-  { "id": "G27", "when": "minTube>0", "except": "model:sq-pool/changing-stall | model:mint/wooden-garden-swing | model:taalei-kit/paper-lantern", "field": "minTube", "assert": "min", "value": "thinneed" },
+  { "id": "G27", "when": "minTube>0", "except": "model:sq-pool/changing-stall | model:mint/garden-swing-wood | model:taalei-kit/paper-lantern", "field": "minTube", "assert": "min", "value": "thinneed" },
   { "id": "G27", "when": "minWall>0", "except": "model:taalei-kit/newtons-cradle", "field": "minWall", "assert": "min", "value": 0.005 },
   { "id": "G27", "when": "minWall>=0.005 & thinmin>0.005", "except": "kind:container-vessel-pot-vase", "field": "minWall", "assert": "min", "value": 0.006, "level": "warning" },
   { "id": "G34", "when": "kind:container-kitchenware-drinkware-glass | kind:container-kitchenware-drinkware-cup", "except": "mat:special-liquid | tag:plural | kind:specials-set", "field": "minWall", "assert": "max", "value": 0.01, "level": "warning" },
