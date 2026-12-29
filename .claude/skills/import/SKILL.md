@@ -124,6 +124,9 @@ material may take: the `kind-rules` printout.
 `.claude/skills/catalog-assets/SKILL.md` §4 (tags), §5 (variants), §6
 (rebuild, look, check) and §7 (working a lint error).
 
+Names follow `docs/names.md`: run `node lint/names.mjs` after the rebuild and fix
+what it finds with `node tools/names/rename.mjs`.
+
 ## 8. Lessons from the Mint.gg pack
 
 What went wrong and what fixed it, in the Mint.gg sessions of 18–22 December
