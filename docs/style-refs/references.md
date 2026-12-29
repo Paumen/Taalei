@@ -29,10 +29,10 @@ Picked blind by a second agent.
 
 | Principle | Pairs |
 |---|---|
-| 1 | quat-props/drawers, cooking-assets/bread-knife, kay-food/food-ingredient-potato-chopped |
+| 1 | quat-props/drawers, cooking-assets/bread-knife, kay-food/potato-chopped |
 | 2 | rey-studio/brush-fluffy, 3dm-city-2/bus-shelter, pm-store/stairs |
-| 3 | dungeon/stair, dungeon/beam-001, kay-food/crate-lid, kay-resources/wood-planks-stack-large |
-| 4 | m3-base/stool-01, m3-base/celestial-globe, m3-base/button-02 |
+| 3 | dungeon/stairs, dungeon/pillar-2, kay-food/crate-lid, kay-resources/wood-planks-stack-large |
+| 4 | m3-base/stool, m3-base/celestial-globe, m3-base/button-2 |
 | 5 | quat-props/vase-2, styloo-kitchen/donut, pm-store/emblem-tiger |
 | 6 | household/birdhouse, quat-interior/fireplace (front view), ken-grave/crypt-large |
 
@@ -45,5 +45,5 @@ Flagged by one or both agents:
 - food-pack-2/camembert-sliced: rind and cut face hard to tell apart.
 - quat-interior/fireplace back view: looks open at the back.
 - ken-food/grapes: could read as "add detail"; magenta spot left at the stem.
-- household/telescope, m3-base/cleaning-trolley, rgp-asia/rock-formation-b, fs-town/cart-a: change too small to see.
+- household/telescope, m3-base/cleaning-trolley, rgp-asia/rock-formation-2, fs-town/cart-a: change too small to see.
 - quat-medieval/gazebo, quat-medieval/blacksmith: roof tiles could be read as leave to add surface detail in general.
