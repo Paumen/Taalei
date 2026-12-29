@@ -1,6 +1,6 @@
 ## Canon
 * canon.md holds the rules and key decisions, and binds over every other file. Read it first. Everything else, this file included, is context.
-* docs/draft_spec.md is the spec: current working guidance, in line with canon.
+* archive/ holds the former plan for a Dutch language game for children (spec, brainstorm, word list). It is not guidance: do not use it unless I ask.
 * lint/golden.mjs is the canon test file.
 * docs/kinds.md is the one source for the kind tree: how it works, how it may change, and how a model gets its kind (tools in tools/kinds).
 * Canon changes go through the canon-proposal skill: drafted, checked by a reviewer following .claude/agents/canon-reviewer.md, decided by the PO on the proposal page https://claude.ai/artifact/Pp5sUgHL37z8nasTMWMEDU (source .claude/canon/proposals.html, decisions in its db collection `proposals`). Read pending decisions there at the start of a session that touches canon.
