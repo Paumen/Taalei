@@ -35688,7 +35688,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 260,
+   "count": 270,
    "derived": true
   }
  ],
@@ -59431,7 +59431,7 @@
   {
    "kit": "dungeon",
    "name": "crank-wheel",
-   "hash": "dbb4aa998b",
+   "hash": "fc2b8c8e76",
    "kind": "resource-material-lever",
    "size": "s",
    "wdh": [
@@ -59444,7 +59444,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 48092,
+   "bytes": 48696,
    "vtx": 1724,
    "grounded": true,
    "centered": true,
@@ -59467,11 +59467,15 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "metal-steel",
     "mounted",
     "tba",
     "wood-dark",
     "wood-light"
+   ],
+   "anim": [
+    "spin"
    ],
    "thickRel": 0.49,
    "lint": [
@@ -59613,7 +59617,7 @@
   {
    "kit": "dungeon",
    "name": "lever",
-   "hash": "f683913c81",
+   "hash": "ba577f1854",
    "kind": "resource-material-lever",
    "size": "s",
    "wdh": [
@@ -59621,23 +59625,23 @@
     0.203,
     0.297
    ],
-   "tris": 158,
-   "tpu": 461,
+   "tris": 174,
+   "tpu": 507,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 7924,
-   "vtx": 223,
+   "calls": 2,
+   "bytes": 12768,
+   "vtx": 240,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
    "minTube": 0.0304,
    "minWall": 0.0304,
-   "thick": 0.0894,
-   "avgTri": 0.00083,
-   "anglePct": 81,
+   "thick": 0.0902,
+   "avgTri": 0.00075,
+   "anglePct": 79,
    "pieces": 3,
-   "vpt": 1.41,
+   "vpt": 1.38,
    "cells": [
     "15,3",
     "2,0"
@@ -59647,10 +59651,16 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "metal-steel",
     "mounted",
     "tba",
     "wood-dark"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "thickRel": 0.68
   },
@@ -61418,7 +61428,7 @@
   {
    "kit": "dungeon-2",
    "name": "lever",
-   "hash": "da6d472f40",
+   "hash": "48c913a71f",
    "kind": "resource-material-lever",
    "size": "s",
    "wdh": [
@@ -61430,17 +61440,18 @@
    "tpu": 676,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 10724,
+   "calls": 2,
+   "bytes": 12744,
    "vtx": 324,
    "grounded": true,
    "centered": true,
    "minEdge": 0.003,
-   "minWall": 0.0223,
-   "thick": 0.1211,
-   "avgTri": 0.00178,
+   "minTube": 0.038,
+   "minWall": 0.0216,
+   "thick": 0.1216,
+   "avgTri": 0.00179,
    "anglePct": 89,
-   "pieces": 2,
+   "pieces": 3,
    "vpt": 1.4,
    "cells": [
     "14,3",
@@ -61453,17 +61464,23 @@
     "#88735f"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
     "metal-steel",
     "stone-masonry-mid",
     "tba"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "thickRel": 0.92
   },
   {
    "kit": "dungeon-2",
    "name": "pressure-plate",
-   "hash": "a676f0bda6",
+   "hash": "7c3dc299f2",
    "kind": "resource-material-electrical-switch",
    "size": "m",
    "wdh": [
@@ -61475,8 +61492,8 @@
    "tpu": 350,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 6016,
+   "calls": 2,
+   "bytes": 8312,
    "vtx": 155,
    "grounded": true,
    "centered": true,
@@ -61496,9 +61513,15 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "stone-masonry-light",
     "stone-masonry-mid",
     "tba"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ]
   },
   {
@@ -82037,7 +82060,7 @@
    "kit": "fs-temple",
    "collection": "fs-buildings",
    "name": "puzzle-control-lever",
-   "hash": "c5fd75ad16",
+   "hash": "fb0d227de9",
    "kind": "resource-material-lever",
    "size": "s",
    "wdh": [
@@ -82049,8 +82072,8 @@
    "tpu": 577,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 8048,
+   "calls": 2,
+   "bytes": 10128,
    "vtx": 223,
    "gridMod": true,
    "grounded": true,
@@ -82063,18 +82086,24 @@
    "pieces": 2,
    "vpt": 1.13,
    "cells": [
-    "14,3",
-    "5,2"
+    "5,2",
+    "14,3"
    ],
    "colors": [
     "#88735f",
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "fs",
     "stone-masonry-light",
     "stone-masonry-mid",
     "tba"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "thickRel": 1.25
   },
@@ -173543,7 +173572,7 @@
    "kit": "kay-platformer",
    "collection": "kay-play",
    "name": "lever-floor",
-   "hash": "418f49c8d6",
+   "hash": "4ba0e07621",
    "kind": "resource-material-lever",
    "size": "m",
    "wdh": [
@@ -173555,8 +173584,8 @@
    "tpu": 1277,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 12836,
+   "calls": 2,
+   "bytes": 15388,
    "vtx": 361,
    "grounded": true,
    "centered": true,
@@ -173568,9 +173597,9 @@
    "pieces": 3,
    "vpt": 0.82,
    "cells": [
+    "4,2",
     "15,3",
-    "8,0",
-    "4,2"
+    "8,0"
    ],
    "colors": [
     "#1564a4",
@@ -173578,11 +173607,17 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "kay",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "thickRel": 1.14
   },
@@ -173590,7 +173625,7 @@
    "kit": "kay-platformer",
    "collection": "kay-play",
    "name": "lever-wall-1",
-   "hash": "b6a77ff19e",
+   "hash": "48346de2a4",
    "kind": "resource-material-lever",
    "size": "s",
    "wdh": [
@@ -173602,8 +173637,8 @@
    "tpu": 1207,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 12156,
+   "calls": 2,
+   "bytes": 14708,
    "vtx": 340,
    "grounded": true,
    "centered": true,
@@ -173615,9 +173650,9 @@
    "pieces": 3,
    "vpt": 0.82,
    "cells": [
+    "4,2",
     "15,3",
-    "8,0",
-    "4,2"
+    "8,0"
    ],
    "colors": [
     "#1564a4",
@@ -173625,12 +173660,18 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "kay",
     "metal-steel",
     "modern",
     "mounted",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "variant": "kay-platformer/lever-wall-1",
    "thickRel": 1.23
@@ -173639,7 +173680,7 @@
    "kit": "kay-platformer",
    "collection": "kay-play",
    "name": "lever-wall-2",
-   "hash": "27ae7d5847",
+   "hash": "c78b39e6c4",
    "kind": "resource-material-lever",
    "size": "s",
    "wdh": [
@@ -173651,8 +173692,8 @@
    "tpu": 770,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 10300,
+   "calls": 2,
+   "bytes": 13324,
    "vtx": 300,
    "grounded": true,
    "centered": true,
@@ -173665,9 +173706,9 @@
    "pieces": 4,
    "vpt": 1.14,
    "cells": [
+    "4,2",
     "15,3",
-    "8,0",
-    "4,2"
+    "8,0"
    ],
    "colors": [
     "#1564a4",
@@ -173675,12 +173716,18 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "kay",
     "metal-steel",
     "modern",
     "mounted",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "variant": "kay-platformer/lever-wall-1",
    "thickRel": 1.14
@@ -174929,7 +174976,7 @@
    "kit": "kay-platformer",
    "collection": "kay-play",
    "name": "spring-pad",
-   "hash": "b98a4951e0",
+   "hash": "2ebf3c98b7",
    "kind": "resource-material-metal-spring",
    "size": "m",
    "wdh": [
@@ -174941,14 +174988,14 @@
    "tpu": 2641,
    "mat": 1,
    "bands": 2,
-   "calls": 1,
-   "bytes": 20236,
+   "calls": 2,
+   "bytes": 26120,
    "vtx": 553,
    "grounded": true,
    "centered": true,
    "minEdge": 0.009,
    "minWall": 0.0426,
-   "thick": 0.1028,
+   "thick": 0.1055,
    "avgTri": 0.00087,
    "anglePct": 37,
    "pieces": 2,
@@ -174962,11 +175009,16 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "kay",
     "metal-steel",
     "modern",
     "plastic",
     "tba"
+   ],
+   "anim": [
+    "boing",
+    "wobble"
    ]
   },
   {
@@ -359002,7 +359054,7 @@
   {
    "kit": "quat-cyberpunk",
    "name": "lever",
-   "hash": "68aed97138",
+   "hash": "3768e8e872",
    "kind": "resource-material-lever",
    "size": "m",
    "wdh": [
@@ -359014,8 +359066,8 @@
    "tpu": 816,
    "mat": 1,
    "bands": 3,
-   "calls": 1,
-   "bytes": 12240,
+   "calls": 2,
+   "bytes": 15212,
    "vtx": 372,
    "grounded": true,
    "centered": true,
@@ -359038,12 +359090,18 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
     "metal-steel",
     "modern",
     "plastic",
     "qua",
     "tba"
+   ],
+   "anim": [
+    "toggle-on",
+    "toggle-off",
+    "toggle"
    ],
    "thickRel": 1.36
   },
