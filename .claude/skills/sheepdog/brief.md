@@ -33,8 +33,8 @@ or fussy habit) does not excuse a clear miss, but it is no miss by itself: a
 model that looks fine keeps it. What stays is the type within the kind: an antique wardrobe
 keeps its carving and curved legs beside plain ones, but in the catalogue's
 proportions and colours. A model's name comes from its source pack and can be
-wrong: judge what the model is and looks like, not its name (`tankard-blue` in
-copper is fine; a colour or material in a name is no rule).
+wrong: judge what the model is and looks like, not its name (a colour or
+material in a name is no rule).
 
 Open every sheet. Judge every model on four questions:
 
