@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, existsSync, renameSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, renameSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { join, dirname, resolve } from 'node:path';
@@ -79,8 +79,17 @@ for (const [id, to] of map) {
   hashes.set(to, [sha(buf), sha(out)]);
   writeFileSync(`${glbPath(id)}.renaming`, out);
 }
-for (const id of map.keys()) execFileSync('rm', [glbPath(id)]);
+for (const id of map.keys()) rmSync(glbPath(id));
 for (const [id, to] of map) renameSync(`${glbPath(id)}.renaming`, glbPath(to));
+
+const tile = (id, end) => join(ROOT, 'kits/.cache/thumbs', `${id}${end}`);
+for (const end of ['.png', '.flat.png']) {
+  for (const id of map.keys()) if (existsSync(tile(id, end))) renameSync(tile(id, end), tile(id, `${end}.renaming`));
+  for (const [id, to] of map) {
+    rmSync(tile(to, end), { force: true });
+    if (existsSync(tile(id, `${end}.renaming`))) renameSync(tile(id, `${end}.renaming`), tile(to, end));
+  }
+}
 
 for (const [file, key] of [['thumbs', 'glb'], ['backfaces', 'hash']]) {
   const path = join(ROOT, 'catalog/build', `${file}.json`);
