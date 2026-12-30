@@ -1,4 +1,5 @@
 import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=e7f972273f';
+import { loadWords, makeSearch } from './search.js?v=9c4f9cb858';
 import {
   layoutChips, chipName, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
@@ -73,6 +74,10 @@ let commentDirty = false;
 let flaggedOnly = false;
 let hideRecolours = false;
 let activeId = '';
+let searchModels = null;
+let hits = null;
+let beforeSearch = null;
+let showView = () => {};
 
 const colorState = new Map();
 let colorNames = new Map();
@@ -294,6 +299,7 @@ function makeSection({ id, type, title, count, color, hint, source, icon }) {
 const SORTS = {
   name: { first: 'asc', asc: 'A to Z', desc: 'Z to A' },
   kit: { first: 'asc', asc: 'A to Z', desc: 'Z to A' },
+  match: { asc: 'worst match first', desc: 'best match first' },
   size: { of: longest, asc: 'smallest first', desc: 'largest first' },
   tris: { of: (m) => m.tris },
   tpu: { of: (m) => m.tpu },
@@ -318,6 +324,7 @@ function sortOrder() {
       || sign * byName(a, b);
   }
   if (sorting === 'kit') return (a, b) => sign * a.kit.localeCompare(b.kit) || byName(a, b);
+  if (sorting === 'match') return (a, b) => sign * (hits.scores.get(a.id) - hits.scores.get(b.id)) || byName(a, b);
   const { of } = SORTS[sorting];
   return (a, b) => {
     const x = of(a);
@@ -562,7 +569,7 @@ function sectionsFor(models) {
   const type = grouping;
 
   if (type === 'geen') {
-    return inView.length ? [{ id: 'alles', title: 'All models', models: inView }] : [];
+    return inView.length ? [{ id: 'alles', title: hits ? 'Found' : 'All models', models: inView }] : [];
   }
 
   if (type === 'kit') {
@@ -1079,14 +1086,37 @@ function showToggles() {
 }
 
 function showReset() {
-  const hidden = HIDDEN_AT_START.filter((id) => kindState.get(id) === 'not').length;
-  const active = colorState.size + tagState.size + sizeState.size + kindState.size - hidden
-    + lintState.size + checkState.size + Number(flaggedOnly) + Number(hideRecolours);
+  const hidden = beforeSearch ? HIDDEN_AT_START.length : HIDDEN_AT_START.filter((id) => kindState.get(id) === 'not').length;
+  const active = colorState.size + tagState.size + sizeState.size + kindState.size - (beforeSearch ? 0 : hidden)
+    + Number(Boolean(hits)) + lintState.size + checkState.size + Number(flaggedOnly) + Number(hideRecolours);
   resetButton.hidden = active === 0 && hidden === HIDDEN_AT_START.length;
   resetButton.textContent = active ? `Reset ${active}` : 'Reset';
 }
 
+const searchBox = document.querySelector('#search');
+
+function search(text) {
+  hits = searchModels(text);
+  if (hits && !beforeSearch) {
+    beforeSearch = { grouping, sorting, direction, hidden: HIDDEN_AT_START.filter((id) => kindState.get(id) === 'not') };
+    for (const id of beforeSearch.hidden) kindState.delete(id);
+    [grouping, sorting, direction] = ['geen', 'match', 'desc'];
+  } else if (!hits && beforeSearch) {
+    for (const id of beforeSearch.hidden) if (!kindState.has(id)) kindState.set(id, 'not');
+    ({ grouping, sorting, direction } = beforeSearch);
+    beforeSearch = null;
+  }
+  showView();
+  syncSubtypes();
+  reorder();
+  filter();
+  const bar = document.querySelector('.sort-bar');
+  scrollTo({ top: hits ? bar.offsetTop - document.querySelector('.kop').offsetHeight : 0 });
+}
+
 function onClear() {
+  searchBox.value = '';
+  if (hits) search('');
   clearStates([colorState, tagState, sizeState, kindState, lintState, checkState], chipButtons);
   for (const id of HIDDEN_AT_START) kindState.set(id, 'not');
   flaggedOnly = false;
@@ -1147,6 +1177,7 @@ function countLive() {
     || (rule.any ? rule.only.some((id) => ids.includes(id)) : rule.only.every((id) => ids.includes(id)));
   matched = new Set();
   for (const model of catalog.models) {
+    if (hits && !hits.scores.has(model.id)) continue;
     if ((flaggedOnly && !isFlagged(model.id)) || (hideRecolours && model.recolourOf)) continue;
     const own = ownFields(model);
     const failing = rules.filter((r) => !onlyHit(r, r.own(own)) || r.not.some((id) => r.own(own).includes(id)));
@@ -1179,7 +1210,7 @@ function filter() {
 
   const shown = cards.reduce((sum, card) => sum + card.family.length, 0);
   summary.textContent =
-    `${number.format(shown)} / ${number.format(totals.models)} models · ${totals.kits} kits`;
+    `${number.format(shown)} / ${number.format(totals.models)} models · ${hits?.note || `${totals.kits} kits`}`;
 
   for (const section of sections) {
     section.element.hidden = section.cards.length === 0;
@@ -1221,7 +1252,7 @@ function loadFacts() {
 
 async function start() {
   const thumbsLoading = loadThumbs();
-  const data = await loadJson('catalog/build/catalog-list.json');
+  const [data] = await Promise.all([loadJson('catalog/build/catalog-list.json'), loadWords()]);
   for (const model of data.models) hydrate(model, WORKFILES);
 
   const kits = new Map(data.kits.map((k) => [k.slug, k]));
@@ -1254,6 +1285,13 @@ async function start() {
   buildColorBar(colors, colorState, () => filter());
   setBands(bands);
   buildTagBar(data.tags ?? []);
+  const readySearch = () => { searchModels = makeSearch(data.models, { tags: register.tags, kits, bands }); };
+  readySearch();
+  let typing = 0;
+  searchBox.addEventListener('input', () => {
+    clearTimeout(typing);
+    typing = setTimeout(() => search(searchBox.value), 150);
+  });
   refreshExtract = mountExtractBar();
 
   resetButton.addEventListener('click', onClear);
@@ -1368,6 +1406,13 @@ async function start() {
     directionButton.setAttribute('aria-label', directionButton.title);
   };
   showDirection();
+  showView = () => {
+    groupingChoice.value = grouping;
+    sortingChoice.querySelector('[value="match"]').hidden = !hits;
+    sortingChoice.value = sorting;
+    showLevel();
+    showDirection();
+  };
   directionButton.addEventListener('click', () => {
     direction = direction === 'asc' ? 'desc' : 'asc';
     showDirection();
@@ -1410,10 +1455,12 @@ async function start() {
   const raw = location.hash.slice(1);
   const anchor = raw;
   refresh();
+  if (searchBox.value) search(searchBox.value);
   onTagEdit(() => {
     for (const model of register.models.values()) {
       model.kind = effectiveKind(model, register.tags);
     }
+    readySearch();
     if (!detail.open) refresh();
   });
   document.getElementById(anchor)?.scrollIntoView();

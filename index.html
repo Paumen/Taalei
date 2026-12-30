@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taaleiland — 3D catalog</title>
 <meta name="description" content="Every 3D model and asset in Taaleiland, by kit and by kind: objects, characters, nature, structures and assemblies.">
-<meta name="catalogus-versie" content="e4d1ab384c">
-<meta name="catalogus-hashes" content="catalog.json:c7c35c6f4c catalog-list.json:9766d6d7d1 catalog-facts.json:0decc77f26 thumbs.json:91cb22710c scale-groups.json:4df9612d62 size-curves.json:5c3b35b41d tbd.json:21bfaebbc9 reject.json:96137f3433 npc.json:55a2b46d9d packs.json:d34021529a search-words.json:f44d373a64 kinds.json:f48e169e88 measures.json:4cf7a6d9ac variables.json:1e09e87bf7">
-<meta name="catalogus-gebouwd" content="2026-12-30T13:38:49Z">
-<link rel="stylesheet" href="catalog/app/catalog.css?v=ea394678ad"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
+<meta name="catalogus-versie" content="549eedc97f">
+<meta name="catalogus-hashes" content="catalog.json:c7c35c6f4c catalog-list.json:9766d6d7d1 catalog-facts.json:0decc77f26 thumbs.json:91cb22710c scale-groups.json:4df9612d62 size-curves.json:5c3b35b41d tbd.json:21bfaebbc9 reject.json:96137f3433 npc.json:55a2b46d9d packs.json:d34021529a search-words.json:0569d37e87 old-names.json:4cabe6e189 kinds.json:f48e169e88 measures.json:4cf7a6d9ac variables.json:1e09e87bf7">
+<meta name="catalogus-gebouwd" content="2026-12-30T13:51:30Z">
+<link rel="stylesheet" href="catalog/app/catalog.css?v=786d178ba6"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
 </head>
 <body>
 
@@ -22,6 +22,9 @@
     <a href="catalog/app/characters.html">Characters</a>
     <a href="scenes/view.html">Scenes</a>
   </nav>
+
+  <input type="search" class="search-box" id="search" placeholder="Search: red sofa, tree -dead" aria-label="Search models"
+         autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
 
   <div class="knopgroep">
     <button class="icoon-knop" id="kiesmodus" type="button" aria-pressed="false" aria-label="Select"
@@ -71,8 +74,6 @@
       </svg>
     </button>
   </div>
-
-  <span class="bouwstempel" id="bouwstempel"></span>
 </header>
 
 <div class="balken" id="balken">
@@ -85,6 +86,7 @@
 
 <div class="sort-bar">
   <p class="kop-sub" id="samenvatting">Loading catalog…</p>
+  <span class="bouwstempel" id="bouwstempel"></span>
 
   <button class="sort-bar-reset" id="alles-wis" type="button" hidden>Reset</button>
 
@@ -120,6 +122,7 @@
     </select>
 
     <select id="sortering" aria-label="Sort by" title="Sort by">
+      <option value="match" hidden>best match</option>
       <option value="name">by name</option>
       <option value="kit">by kit</option>
       <option value="size">by size</option>
@@ -195,5 +198,5 @@
   </div>
 </div>
 
-<script src="catalog/app/catalog.js?v=b2dfc90501" type="module"></script></body>
+<script src="catalog/app/catalog.js?v=6d737a5f3d" type="module"></script></body>
 </html>

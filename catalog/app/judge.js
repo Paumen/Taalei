@@ -5,7 +5,7 @@ import { renderCommentBox } from './comments.js?v=0f2a4f1457';
 import { isFlagged, setFlag } from './flags.js?v=ef65bd41a7';
 import { setPageParts, downloadExtract, staged, stagedCounts, clearStaged } from './extract.js?v=948dea3f56';
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { found, loadWords } from './search.js?v=8b9ee2f811';
+import { loadWords, makeSearch } from './search.js?v=9c4f9cb858';
 import {
   number, longest, kindParent, kindChain, dimensions, meta,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, TAG_TYPES, lintLevels, lintChecks, lintText, lintPlain, lintView,
@@ -72,6 +72,8 @@ let byId = new Map();
 let kits = new Map();
 let tags = new Map();
 let bands = [];
+let searchModels = null;
+let hits = null;
 let limits = {};
 let longestKinds = new Set();
 const parentOf = new Map();
@@ -125,7 +127,7 @@ function passes(mine, own, field) {
 function matches(model) {
   if (state.noRecolours && model.recolourOf) return false;
   for (const field of FIELDS) if (!passes(valuesOf[field](model), state.filters[field], field)) return false;
-  return found(model, state.search);
+  return !hits || hits.scores.has(model.id);
 }
 
 const filterCount = () =>
@@ -141,6 +143,7 @@ function scramble(id) {
 const lintRank = (m) => `${m.lint.some((f) => f.level === 'error') ? 0 : 1} ${m.lint[0].check} ${m.kind ?? ''}`;
 
 function buildList() {
+  hits = searchModels(state.search);
   const tab = activeTab();
   const chosen = models.filter((m) => tab.has(m) && matches(m));
   const sortBy = state.seed ? (m) => scramble(m.id) : tab.id === 'lint' ? lintRank : null;
@@ -769,6 +772,7 @@ async function start() {
   kits = new Map(data.kits.map((k) => [k.slug, k]));
   tags = new Map((data.tags ?? []).map((t) => [t.id, t]));
   bands = data.bands ?? [];
+  searchModels = makeSearch(models, { tags, kits, bands });
   limits = data.limits ?? {};
   longestKinds = new Set(data.byLongest ?? []);
   setBands(bands);

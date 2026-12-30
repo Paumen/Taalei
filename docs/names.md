@@ -22,9 +22,11 @@ How a workfile is named. The id of a model is `kit/name`; the kit says where it 
 People search with other words than the name. `catalog/data/search-words.json` keeps those:
 
 - `words`: true for every model with that word in its name or kind (`sofa`: couch). Typos and joined spellings go here too.
+- `tags`: true for every model with that tag or a tag under it (`metal-gold`: golden).
+- `colors`: a plain colour word and the palette bands it stands for (`red`: sienna). Empty when the palette has none.
 - `models`: true for one model only (`ken-food/noodle-box`: chinese).
 
-A word goes under `words` when it fits every such model, else under `models`. Order does not matter for search. The search boxes on the Judge, TBD, NPC and Reject pages use this file (catalog/app/search.js).
+A word goes under `words` when it fits every such model, else under `models`. Order does not matter for search. The search boxes on the Catalog, Judge, TBD, NPC and Reject pages all use one search engine, `catalog/app/search.js`, which reads this file next to names, kinds, tags, colours and kits.
 
 ## Check
 
@@ -34,4 +36,4 @@ A word goes under `words` when it fits every such model, else under `models`. Or
 
 `node tools/names/rename.mjs <pairs.json | kit/old=new ...> [--words] [--write]` renames the files and their ids everywhere. `--words` keeps the old name as search words; use it when somebody could type the old name for this thing, not when the old name was wrong. When a word is dropped everywhere (`office-chair`), add it under `words` instead, so every model with the new word is found.
 
-Every rename is logged in `catalog/data/old-names.json`: per model all names it had before, the wrong ones too. It is raw input for a search engine; nothing reads it yet.
+Every rename is logged in `catalog/data/old-names.json`: per model all names it had before, the wrong ones too. The search engine uses it only for a word it finds nowhere else.

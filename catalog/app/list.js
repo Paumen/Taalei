@@ -1,5 +1,5 @@
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { found, loadWords } from './search.js?v=8b9ee2f811';
+import { loadWords, makeSearch } from './search.js?v=9c4f9cb858';
 import {
   number, unit, readableBytes, longest, kindChain, rootRank, setKindOrder, modelUrl, foldVariants,
   span, glyph, flatMode, setLighting, wireMode, setWire, watchViewers,
@@ -43,6 +43,9 @@ let lastChoice = null;
 let selectMode = false;
 let swipe = null;
 
+let searchModels = null;
+let hits = null;
+
 const nooitIngevoerd = (model) => !register.packs.get(model.kit)?.kit;
 
 function matches(model) {
@@ -50,7 +53,7 @@ function matches(model) {
   if (state.state === 'nooit' && !nooitIngevoerd(model)) return false;
   if (state.state === 'uit' && nooitIngevoerd(model)) return false;
   if (state.reason && model.reason !== state.reason) return false;
-  if (state.search && !found(model, state.search, register.packs.get(model.kit)?.name)) return false;
+  if (hits && !hits.scores.has(model.id)) return false;
   return true;
 }
 
@@ -338,6 +341,7 @@ function draw() {
   cardsPerPath.clear();
   lastChoice = null;
 
+  hits = searchModels(state.search);
   const gekozen = register.models.filter(matches).sort(SORTINGS[state.sorting]);
   panel.replaceChildren();
 
@@ -358,7 +362,7 @@ function draw() {
   const total = register.models.length;
   el('#samenvatting').textContent =
     gekozen.length !== total
-      ? `${number.format(gekozen.length)} of ${number.format(total)} models shown`
+      ? `${number.format(gekozen.length)} of ${number.format(total)} models shown${hits?.note ? ` · ${hits.note}` : ''}`
       : PAGE.reject
         ? `${number.format(total)} models turned down, from ${register.packs.size} packs — ${reasonBreakdown(register.models)}`
         : PAGE.npc
@@ -400,6 +404,8 @@ async function start() {
   register.packs = new Map(
     data.sources.map((s) => [s.slug, { ...s, short: s.name.replace(/\s+(Kit|Pack)$/, '') }]),
   );
+
+  searchModels = makeSearch(register.models, { tags: register.kinds, kits: register.packs });
 
   const packChoice = el('#filter-bron');
   for (const pack of [...register.packs.values()].sort((a, b) => a.name.localeCompare(b.name))) {
