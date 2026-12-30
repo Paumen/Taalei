@@ -216,7 +216,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "rgp-asia",
-  "url": null
+  "url": "https://rg-poly.itch.io/stylized-asia-enviroment-megapack-unity-urp",
+  "note": "Stylized Asia Enviroment Megapack by RG Poly; the pack's itch.io page states CC0, see kits/sources/Stylized_Asia_RG/stylized-asia-itch-page.mhtml."
  },
  {
   "slug": "mek-tools",
@@ -224,8 +225,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "wizp-grave",
-  "url": null,
-  "note": "Bronzip zonder licentiebestand en zonder maker; zie kits/workfiles/wizp-grave/LICENSE.txt."
+  "url": "https://wizp.itch.io/lowpoly-stylized-fantasy-enviroment-pack",
+  "note": "By WizP, part of the Lowpoly stylized fantasy enviroment pack; its itch.io page states CC0 and adds that the files can't be resold, see kits/sources/wizp-fantasy-pack-itch-page.mhtml."
  },
  {
   "slug": "quat-town",
@@ -238,8 +239,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "wizp-asia",
-  "url": null,
-  "note": "Bronzip zonder licentiebestand en zonder maker; zie kits/workfiles/wizp-asia/LICENSE.txt."
+  "url": "https://wizp.itch.io/lowpoly-stylized-fantasy-enviroment-pack",
+  "note": "By WizP, part of the Lowpoly stylized fantasy enviroment pack; its itch.io page states CC0 and adds that the files can't be resold, see kits/sources/wizp-fantasy-pack-itch-page.mhtml."
  },
  {
   "slug": "architecture",
@@ -248,8 +249,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "wizp-rock",
-  "url": null,
-  "note": "Bronzip zonder licentiebestand en zonder maker; zie kits/workfiles/wizp-rock/LICENSE.txt."
+  "url": "https://wizp.itch.io/lowpoly-stylized-fantasy-enviroment-pack",
+  "note": "By WizP, part of the Lowpoly stylized fantasy enviroment pack; its itch.io page states CC0 and adds that the files can't be resold, see kits/sources/wizp-fantasy-pack-itch-page.mhtml."
  },
  {
   "slug": "kay-mixed",
@@ -279,18 +280,18 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "wizp-village",
-  "url": null,
-  "note": "Bronzip zonder licentiebestand en zonder maker; zie kits/workfiles/wizp-village/LICENSE.txt."
+  "url": "https://wizp.itch.io/stylized-asian-village",
+  "note": "Stylized Asian Village by WizP, also part of the Lowpoly stylized fantasy enviroment pack; its itch.io page states CC0 and adds that the files can't be resold, see kits/sources/wizp-fantasy-pack-itch-page.mhtml."
  },
  {
   "slug": "wizp-arena",
-  "url": null,
-  "note": "Bronzip zonder licentiebestand en zonder maker; zie kits/workfiles/wizp-arena/LICENSE.txt."
+  "url": "https://wizp.itch.io/cementery-arena-pack",
+  "note": "Cementery Arena Pack by WizP, also part of the Lowpoly stylized fantasy enviroment pack; its itch.io page states CC0 and adds that the files can't be resold, see kits/sources/wizp-fantasy-pack-itch-page.mhtml."
  },
  {
   "slug": "wizp-tree",
-  "url": null,
-  "note": "Bronzip zonder licentiebestand en zonder maker; zie kits/workfiles/wizp-tree/LICENSE.txt."
+  "url": "https://wizp.itch.io/lowpoly-stylized-fantasy-enviroment-pack",
+  "note": "By WizP, part of the Lowpoly stylized fantasy enviroment pack; its itch.io page states CC0 and adds that the files can't be resold, see kits/sources/wizp-fantasy-pack-itch-page.mhtml."
  },
  {
   "slug": "quat-farms",
@@ -340,8 +341,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "styloo-farm",
-  "url": "https://styloo.itch.io/",
-  "note": "Source zip with no licence file; the pack's read-me names styloo as the author."
+  "url": "https://styloo.itch.io/farm",
+  "note": "Cozy Farm by styloo; the pack's itch.io page states CC0, see kits/sources/Cozy_Farm/cozy-farm-itch-page.mhtml."
  },
  {
   "slug": "ken-food",
@@ -352,7 +353,7 @@ window.KENNEY_KITS = [
  {
   "slug": "food-pack",
   "url": "https://gualtierisgg.itch.io/low-poly-food",
-  "note": "3D Low Poly Food Assets by GualtierisGG."
+  "note": "3D Low Poly Food Assets by GualtierisGG; the pack's itch.io page states CC0, see kits/sources/Food_Asset_Pack/low-poly-food-itch-page.mhtml."
  },
  {
   "slug": "food-pack-2",
@@ -362,7 +363,7 @@ window.KENNEY_KITS = [
  {
   "slug": "rpg-mini",
   "url": "https://gualtierisgg.itch.io/low-poly-mini-rpg-bundle-gold-gems-etc",
-  "note": "Low Poly RPG Bundle, part 1, by GualtierisGG."
+  "note": "Low Poly RPG Bundle, part 1, by GualtierisGG; the pack's itch.io page states CC0, see kits/sources/RPG-Mini-Asset-Package/rpg-bundle-1-itch-page.mhtml."
  },
  {
   "slug": "aq-mushroom",
@@ -388,7 +389,7 @@ window.KENNEY_KITS = [
  {
   "slug": "nature-assets",
   "url": "https://newc-42.itch.io/low-poly-nature-assets",
-  "note": "Low Poly Nature Asset Pack by Newc42."
+  "note": "Low Poly Nature Asset Pack by Newc42; the pack's itch.io page states CC0, see kits/sources/NatureAssetsFBX/low-poly-nature-itch-page.mhtml."
  },
  {
   "slug": "ken-furniture",
@@ -438,8 +439,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "styloo-food",
-  "url": "https://styloo.itch.io/",
-  "note": "Source zip with no licence file; the pack's read-me names styloo as the author and the licence as CC0."
+  "url": "https://styloo.itch.io/3dfood",
+  "note": "3D Food Asset Pack by styloo; the pack's itch.io page states CC0, see kits/sources/3D_Food_Styloo/3d-food-itch-page.mhtml."
  },
  {
   "slug": "ken-arcade",
@@ -629,8 +630,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "rgp-weapons",
-  "url": null,
-  "note": "By RG Poly: shares its texture atlas with rgp-props (Small Props Pack, licence names RG Poly). Source zip has no licence file; see kits/workfiles/rgp-weapons/LICENSE.txt."
+  "url": "https://rg-poly.itch.io/medieval-weapons-small-low-poly-pack",
+  "note": "Medieval Weapons by RG Poly; the pack's itch.io page states CC0, see kits/sources/RG_Poly_Medieval_Weapons/medieval-weapons-itch-page.mhtml."
  },
  {
   "slug": "kay-proto",
@@ -684,8 +685,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "rgp-medieval",
-  "url": null,
-  "note": "By RG Poly. Source zip has no licence file; see kits/workfiles/rgp-medieval/LICENSE.txt."
+  "url": "https://rg-poly.itch.io/stylized-medieval-village-unity-urp",
+  "note": "Stylized Medieval Village by RG Poly; the pack's itch.io page states CC0, see kits/sources/Stylized_Medieval_Kingdom/medieval-village-itch-page.mhtml."
  },
  {
   "slug": "sq-arcade",
@@ -931,7 +932,7 @@ window.KENNEY_KITS = [
  {
   "slug": "western",
   "url": "https://opengameart.org/content/low-poly-cc0-western-objects-pack",
-  "note": "Western Objects Pack by Lucian Pavel."
+  "note": "Western Objects Pack by Lucian Pavel; the pack's OpenGameArt page states CC0, see kits/sources/Low_Poly_Western_Objects/western-objects-opengameart-page.mhtml."
  },
  {
   "slug": "isa-bathroom",
@@ -950,8 +951,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "styloo-guns",
-  "url": "https://styloo.itch.io/",
-  "note": "Source zip with no licence file; the pack is published under the name styloo."
+  "url": "https://styloo.itch.io/guns-asset-pack",
+  "note": "Guns Asset Pack by styloo; the pack's itch.io page states CC0, see kits/sources/Guns_Asset_Pack_Styloo/guns-asset-pack-itch-page.mhtml."
  },
  {
   "slug": "fs-house",
@@ -967,13 +968,13 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "potions",
-  "url": null,
-  "note": "Gualtieris; source zip carries no licence file."
+  "url": "https://gualtierisgg.itch.io/3d-low-poly-potions-and-flasks",
+  "note": "3D Low Poly Potions and Flasks by GualtierisGG; the pack's itch.io page states CC0, see kits/sources/Potions_Asset_Pack_v2/potions-itch-page.mhtml."
  },
  {
   "slug": "lowpoly-buildings",
-  "url": null,
-  "note": "Gualtieris; source zip carries no licence file."
+  "url": "https://gualtierisgg.itch.io/low-poly-buildings",
+  "note": "Low Poly Buildings by GualtierisGG; the pack's itch.io page states CC0, see kits/sources/LowPoly_Buildings/low-poly-buildings-itch-page.mhtml."
  },
  {
   "slug": "lpa-west",
@@ -982,9 +983,9 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "weapon-pack",
-  "url": null,
+  "url": "https://forsunka.itch.io/weapon-pack",
   "licenseLabel": "CC0 1.0",
-  "note": "Source zip names no author; see kits/workfiles/weapon-pack/LICENSE.txt."
+  "note": "Weapon Pack by Forsunka; the pack's itch.io page states CC0, see kits/sources/Weapon_Pack_LP/weapon-pack-itch-page.mhtml."
  },
  {
   "slug": "loaf-gothic",
@@ -1059,7 +1060,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "3dm-industrial-2",
-  "url": null
+  "url": "https://3dmodelscc0.itch.io/free-cc0-3d-industrial-props-pack-2",
+  "note": "Industrial Props Pack 2 by 3dmodelscc0; the pack's itch.io page states CC0, see kits/sources/Industrial_Props_Pack_2_3dmodelscc0/industrial-props-2-itch-page.mhtml."
  },
  {
   "slug": "3dm-industrial",
@@ -1085,7 +1087,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "3dm-scifi",
-  "url": null
+  "url": "https://3dmodelscc0.itch.io/free-cc0-scifi-props",
+  "note": "Sci-fi Props by 3dmodelscc0; the pack's itch.io page states CC0, see kits/sources/Scifi_Props_3dmodelscc0/scifi-props-itch-page.mhtml."
  },
  {
   "slug": "lowbudget",
@@ -1098,9 +1101,9 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "dungeon",
-  "url": null,
+  "url": "https://styloo.itch.io/dungeon-asset-pack",
   "licenseLabel": "CC0 1.0",
-  "note": "Source zip without a licence file or maker; see kits/workfiles/dungeon/LICENSE.txt."
+  "note": "Dungeon Asset Pack by styloo; the pack's itch.io page states CC0, see kits/sources/Dungeon_Asset_Pack/dungeon-asset-pack-itch-page.mhtml."
  },
  {
   "slug": "loaf-coffins",
