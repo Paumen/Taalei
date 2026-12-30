@@ -1124,18 +1124,18 @@
    "note": "Everyday things from the Taalei Models pack by Grab3D, with thicker thin parts and light-to-dark gradients on the colormap.",
    "artist": "Grab3D",
    "licenseLabel": "CC0 1.0",
-   "count": 95,
+   "count": 96,
    "packs": [
     "Grab3D"
    ],
    "origins": {
-    "Grab3D": 95
+    "Grab3D": 96
    },
    "scales": {
-    "none": 95
+    "none": 96
    },
    "smooth": {
-    "smooth": 94,
+    "smooth": 95,
     "none": 1
    },
    "kitCheck": {
@@ -29039,7 +29039,7 @@
    "name": "Wood mid",
    "type": "material",
    "description": "Mid wood: barrels, kegs, buckets, crates, chests, furniture.",
-   "count": 1524,
+   "count": 1525,
    "parent": "wood"
   },
   {
@@ -29237,7 +29237,7 @@
    "name": "Plastic",
    "type": "material",
    "description": "Moulded plastic: coolers, traffic cones, toys, casings, inflatables.",
-   "count": 1709,
+   "count": 1710,
    "parent": "polymer"
   },
   {
@@ -32425,21 +32425,21 @@
    "name": "Handheld tool",
    "type": "kind",
    "description": "Something a character can hold and use, and walk around with. It has a clear grip: one for a one-handed item, two for a two-handed one. It typically sticks out, and looks natural and clear when a Taalei character holds it. Explosives and ammunition need no grip.",
-   "count": 730
+   "count": 731
   },
   {
    "id": "handheldtool-craft",
    "name": "Craft",
    "type": "kind",
    "description": "magnet",
-   "count": 115
+   "count": 116
   },
   {
    "id": "handheldtool-craft-brush",
    "name": "Brush",
    "type": "kind",
    "description": "brush, paintbrush, makeup brush, comb. Not: toothbrushes (→ nondurable-nonfood-care).",
-   "count": 23
+   "count": 24
   },
   {
    "id": "handheldtool-craft-saw",
@@ -34247,7 +34247,7 @@
    "name": "Modern",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
-   "count": 2158
+   "count": 2159
   },
   {
    "id": "storeys-0-5",
@@ -35415,7 +35415,7 @@
    "name": "Small",
    "type": "size",
    "description": "Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 2576,
+   "count": 2577,
    "derived": true
   },
   {
@@ -35607,7 +35607,7 @@
    "name": "Grab3D",
    "type": "artist",
    "description": "Kits from Grab3D (grab3d.com). Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 140,
+   "count": 141,
    "derived": true
   },
   {
@@ -103261,12 +103261,12 @@
     "plastic",
     "wood-light"
    ],
-   "thickRel": 0.27,
+   "thickRel": 0.28,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.27 wants min 0.5"
+     "text": "I01 thickRel 0.28 wants min 0.5"
     }
    ]
   },
@@ -103903,6 +103903,59 @@
     "textile-cloth-light"
    ],
    "thickRel": 0.99
+  },
+  {
+   "kit": "grab3d",
+   "name": "hairbrush",
+   "hash": "5567032f40",
+   "kind": "handheldtool-craft-brush",
+   "size": "s",
+   "wdh": [
+    0.247,
+    0.08,
+    0.046
+   ],
+   "tris": 626,
+   "tpu": 1825,
+   "mat": 1,
+   "bands": 3,
+   "calls": 1,
+   "bytes": 33816,
+   "vtx": 897,
+   "grounded": true,
+   "centered": true,
+   "minEdge": 0.003,
+   "minTube": 0.0052,
+   "minWall": 0.0096,
+   "thick": 0.2044,
+   "avgTri": 0.00008,
+   "anglePct": 44,
+   "pieces": 27,
+   "vpt": 1.43,
+   "cells": [
+    "1,0",
+    "8,0",
+    "5,2"
+   ],
+   "colors": [
+    "#7b3425",
+    "#9e6d44",
+    "#dbd0b5"
+   ],
+   "tags": [
+    "grab",
+    "modern",
+    "plastic",
+    "wood-mid"
+   ],
+   "thickRel": 0.88,
+   "lint": [
+    {
+     "level": "error",
+     "check": "mat",
+     "text": "wood needs wood-light, has wood-mid (handheldtool-craft)"
+    }
+   ]
   },
   {
    "kit": "grab3d",
@@ -281084,7 +281137,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.7
   },
   {
    "kit": "lpa-construction",
@@ -301491,7 +301544,7 @@
     "textile-cloth-mid",
     "wood-light"
    ],
-   "thickRel": 0.59
+   "thickRel": 0.6
   },
   {
    "kit": "m3-base",
@@ -304971,7 +305024,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.36
+   "thickRel": 1.39
   },
   {
    "kit": "m3-base",
@@ -309261,7 +309314,7 @@
     "metal-steel",
     "textile-cloth-mid"
    ],
-   "thickRel": 0.95
+   "thickRel": 0.98
   },
   {
    "kit": "m3-base",
@@ -320581,12 +320634,12 @@
     "plastic",
     "textile-cloth-light"
    ],
-   "thickRel": 0.45,
+   "thickRel": 0.47,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.45 wants min 0.5"
+     "text": "I01 thickRel 0.47 wants min 0.5"
     }
    ]
   },
@@ -320768,7 +320821,7 @@
     "wood-light"
    ],
    "variant": "m3-base/paintbrush-1",
-   "thickRel": 0.87
+   "thickRel": 0.89
   },
   {
    "kit": "m3-base",
@@ -320815,7 +320868,7 @@
     "wood-light"
    ],
    "variant": "m3-base/paintbrush-1",
-   "thickRel": 1.15
+   "thickRel": 1.18
   },
   {
    "kit": "m3-base",
@@ -320863,7 +320916,7 @@
     "wood-light"
    ],
    "variant": "m3-base/paintbrush-1",
-   "thickRel": 1.84
+   "thickRel": 1.89
   },
   {
    "kit": "m3-base",
@@ -335600,7 +335653,7 @@
     "plastic"
    ],
    "variant": "makeup/brush-blush",
-   "thickRel": 0.92
+   "thickRel": 0.94
   },
   {
    "kit": "makeup",
@@ -335648,7 +335701,7 @@
     "plastic"
    ],
    "variant": "makeup/brush-blush",
-   "thickRel": 1.39
+   "thickRel": 1.42
   },
   {
    "kit": "makeup",
@@ -335696,7 +335749,7 @@
     "plastic"
    ],
    "variant": "makeup/brush-blush",
-   "thickRel": 1.01
+   "thickRel": 1.03
   },
   {
    "kit": "makeup",
@@ -335744,7 +335797,7 @@
     "plastic"
    ],
    "variant": "makeup/brush-blush",
-   "thickRel": 1.32
+   "thickRel": 1.35
   },
   {
    "kit": "makeup",
@@ -335792,7 +335845,7 @@
     "plastic"
    ],
    "variant": "makeup/brush-blush",
-   "thickRel": 0.5
+   "thickRel": 0.51
   },
   {
    "kit": "makeup",
@@ -335837,7 +335890,7 @@
     "plastic"
    ],
    "variant": "makeup/brush-blush",
-   "thickRel": 2
+   "thickRel": 2.04
   },
   {
    "kit": "makeup",
@@ -335886,7 +335939,7 @@
     "textile-cloth-light",
     "wood-light"
    ],
-   "thickRel": 1.01
+   "thickRel": 1.03
   },
   {
    "kit": "makeup",
@@ -335972,7 +336025,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.71
+   "thickRel": 0.72
   },
   {
    "kit": "makeup",
@@ -338626,7 +338679,7 @@
     "textile-cloth-light",
     "wood-light"
    ],
-   "thickRel": 0.72
+   "thickRel": 0.74
   },
   {
    "kit": "mek-tools",
@@ -345055,7 +345108,7 @@
     "metal-steel",
     "wood-light"
    ],
-   "thickRel": 0.75
+   "thickRel": 0.77
   },
   {
    "kit": "mint",
@@ -427295,7 +427348,7 @@
     "textile-cloth-light",
     "wood-light"
    ],
-   "thickRel": 1
+   "thickRel": 1.02
   },
   {
    "kit": "rey-studio",
@@ -427515,12 +427568,12 @@
     "special-liquid",
     "wood-light"
    ],
-   "thickRel": 0.48,
+   "thickRel": 0.49,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
+     "text": "I01 thickRel 0.49 wants min 0.5"
     }
    ]
   },
@@ -465773,7 +465826,7 @@
     "wood-light"
    ],
    "variant": "styloo-school/paintbrush",
-   "thickRel": 1.49
+   "thickRel": 1.52
   },
   {
    "kit": "styloo-school",
@@ -465821,7 +465874,7 @@
     "wood-light"
    ],
    "variant": "styloo-school/paintbrush",
-   "thickRel": 1.57
+   "thickRel": 1.6
   },
   {
    "kit": "styloo-school",
@@ -465869,7 +465922,7 @@
     "wood-light"
    ],
    "variant": "styloo-school/paintbrush",
-   "thickRel": 1.49
+   "thickRel": 1.53
   },
   {
    "kit": "styloo-school",
