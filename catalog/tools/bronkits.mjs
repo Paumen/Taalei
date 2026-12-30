@@ -273,4 +273,5 @@ export const BRONKITS = [
   { map: 'Farm_Animals_Pack_by_Quaternius_OBJ', naam: 'Farm Animals Pack', kit: 'quat-animals-2', source: 'qua', formaat: 'obj' },
   { map: 'Low_Poly_WW2_German_Tanks', naam: 'Low Poly WW2 German Tanks', kit: 'ww2-tanks', formaat: 'fbx', alleMappen: true },
   { map: 'Melee_Weapons', naam: 'Melee Weapons', kit: 'melee-weapons', formaat: 'fbx', splitsPerMesh: true, schaalPerFormaat: { fbx: 0.01 } },
+  { map: 'Taalei_Models_Grab3D', naam: 'Grab3D', kit: null, source: 'grab', formaat: 'glb', alleMappen: true },
 ];
