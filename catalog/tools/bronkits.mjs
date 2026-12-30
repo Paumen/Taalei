@@ -190,7 +190,7 @@ export const BRONKITS = [
   { map: 'Low_Poly_Medieval_Weapons', naam: 'Low Poly Medieval Weapons', kit: 'lpa-weapons', source: 'lpa', formaat: 'fbx', alleMappen: true },
   { map: 'Low_Poly_Household_Items', naam: 'Low Poly Household Items', kit: 'lpa-home', source: 'lpa', formaat: 'fbx', alleMappen: true },
   { map: 'Low_Poly_Western_Objects', naam: 'Low Poly Western Objects', kit: 'western', source: 'lucian', formaat: 'fbx', splitsPerMesh: true },
-  { map: 'Dungeon_Asset_Pack', naam: 'Dungeon Asset Pack', kit: 'dungeon', formaat: 'fbx' },
+  { map: 'Dungeon_Asset_Pack', naam: 'Dungeon Asset Pack', kit: 'dungeon', source: 'sty', formaat: 'fbx' },
 
   { map: 'modular_temple_collection', naam: 'Modular Temple Collection', kit: 'fs-temple', source: 'fs', formaat: 'obj' },
   { map: 'modular_house_collection', naam: 'Modular House Collection', kit: 'fs-house', source: 'fs', formaat: 'obj' },
@@ -212,7 +212,7 @@ export const BRONKITS = [
   { map: 'Potions_Asset_Pack_v2', naam: 'Potions Asset Pack v2', kit: 'potions', source: 'gua', formaat: 'fbx', alleMappen: true },
 
   { map: 'LowPolyStore_Polygonal_Mind', naam: 'LowPolyStore', kit: 'pm-store', source: 'pm', formaat: 'fbx', alleMappen: true, schaalPerFormaat: { fbx: 0.01 } },
-  { map: 'Weapon_Pack_LP', naam: 'Weapon Pack', kit: 'weapon-pack', formaat: 'glb' },
+  { map: 'Weapon_Pack_LP', naam: 'Weapon Pack', kit: 'weapon-pack', source: 'fors', formaat: 'glb' },
   { map: 'Gothic_Like_Structures', naam: 'Gothic Like Structures', kit: 'loaf-gothic', source: 'loaf', formaat: 'glb', splitsPerMesh: true },
 
   { map: 'Ultimate_Space_Kit', naam: 'Ultimate Space Kit', kit: 'quat-space', source: 'qua', formaat: 'glb' },
