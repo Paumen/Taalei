@@ -22,9 +22,15 @@ How a workfile is named. The id of a model is `kit/name`; the kit says where it 
 People search with other words than the name. `catalog/data/search-words.json` keeps those:
 
 - `words`: true for every model with that word in its name or kind (`sofa`: couch). Typos and joined spellings go here too.
+- `tags`: true for every model with that tag or a tag under it (`metal-gold`: golden).
+- `colors`: a plain colour word and the palette bands it stands for (`red`: sienna). Empty when the palette has none.
 - `models`: true for one model only (`ken-food/noodle-box`: chinese).
 
-A word goes under `words` when it fits every such model, else under `models`. Order does not matter for search. The search boxes on the Judge, TBD, NPC and Reject pages use this file (catalog/app/search.js).
+A word goes under `words` when it fits every such model, else under `models`. Order does not matter for search. The search boxes on the Catalog, Judge, TBD, NPC and Reject pages all use one search engine, `catalog/app/search.js`, which reads this file next to names, kinds, tags, colours and kits.
+
+The palette names (`sienna`, `azure`) work as they are. Shape words (`big`, `small`, `tall`, `low`, `long`, `short`, `wide`, `narrow`, `flat`, `bulky`, `thin`) use the measured size, and for bulky and thin the thickness against the kind; next to another word they sort the results and hide nothing. They are set in `TRAITS` in `catalog/app/search.js`.
+
+Words that are in no name and not in this file, such as breakfast or airport, come from `catalog/build/meaning.json`: a list of common English words with the model names closest in meaning, made by a language model. The page only reads the list. Rebuild it after adding or renaming many models: `pip install fastembed wordfreq better-profanity`, then `python3 catalog/tools/build-meaning.py` and `node catalog/tools/stamp.mjs`. When it links a word wrongly, add the right words above; those rank higher.
 
 ## Check
 
@@ -34,4 +40,4 @@ A word goes under `words` when it fits every such model, else under `models`. Or
 
 `node tools/names/rename.mjs <pairs.json | kit/old=new ...> [--words] [--write]` renames the files and their ids everywhere. `--words` keeps the old name as search words; use it when somebody could type the old name for this thing, not when the old name was wrong. When a word is dropped everywhere (`office-chair`), add it under `words` instead, so every model with the new word is found.
 
-Every rename is logged in `catalog/data/old-names.json`: per model all names it had before, the wrong ones too. It is raw input for a search engine; nothing reads it yet.
+Every rename is logged in `catalog/data/old-names.json`: per model all names it had before, the wrong ones too. The search engine uses it only for a word it finds nowhere else.
