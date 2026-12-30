@@ -506,10 +506,13 @@ for (const model of models) {
 if (noBackface.length) {
   console.warn(`! ${noBackface.length} workfiles have no current backface measure, run catalog/tools/backfaces.mjs first: ${noBackface.slice(0, 5).join(', ')}${noBackface.length > 5 ? ', …' : ''}`);
 }
+const poweredKinds = tags.tags.filter((t) => t.type === 'kind' && t.description?.startsWith('Power: always')).map((t) => t.id);
 for (const tag of tags.tags.filter((t) => t.from)) {
+  const deadKinds = tag.kinds.filter((k) => typeOf.get(k) !== 'kind');
+  if (deadKinds.length) throw new Error(`tag ${tag.id} names kinds that do not exist: ${deadKinds.join(', ')}`);
+  const kinds = [...tag.kinds, ...poweredKinds];
   const members = models.filter((m) => m.tags.includes(tag.id) || m.tags.some((t) => tag.from.includes(t))
-    || (tag.kinds ?? []).some((k) => kindIs(m.kind, k))
-    || (tag.pairs ?? []).some((p) => m.tags.includes(p.tag) && kindIs(m.kind, p.kind)));
+    || kinds.some((k) => kindIs(m.kind, k)));
   for (const model of members) if (!model.tags.includes(tag.id)) model.tags.push(tag.id);
   tag.count = members.length;
 }

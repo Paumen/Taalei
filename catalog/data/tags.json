@@ -21652,13 +21652,23 @@
    "id": "device-householdappliance-heating",
    "name": "Heating",
    "type": "kind",
-   "description": "Climate: radiators, air conditioners, fans, smoke detectors.",
+   "description": "Power: some. Climate: radiators, air conditioners, smoke detectors. Not: fans (→ device-householdappliance-fan).",
    "models": [
     "3dm-city/ac-unit",
     "quat-cyberpunk/ac-stacked",
     "quat-cyberpunk/air-conditioner",
     "quat-cyberpunk/air-conditioner-double",
     "m3-base/smoke-detector",
+    "lpa-home/radiator-1",
+    "lpa-home/radiator-2"
+   ]
+  },
+  {
+   "id": "device-householdappliance-fan",
+   "name": "Fan",
+   "type": "kind",
+   "description": "Power: always. Moves air with turning blades: ceiling fan, desk fan, ventilation fan. Not: hand fans (→ actor-worn), extractor hoods (→ device-householdappliance-extractor).",
+   "models": [
     "lpa-home/fan",
     "quat-megakit/fan-small",
     "fs-house/ceiling-fan-1",
@@ -21666,8 +21676,6 @@
     "household/ceiling-fan",
     "ken-furniture/ceiling-fan",
     "lpa-home/ceiling-fan",
-    "lpa-home/radiator-1",
-    "lpa-home/radiator-2",
     "grab3d/industrial-fan"
    ]
   },
@@ -42686,9 +42694,9 @@
   },
   {
    "id": "modern",
-   "name": "Modern",
+   "name": "Modern tech",
    "type": "tech",
-   "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
+   "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, or with a kind under kinds or under a kind whose description starts with \"Power: always\"; the models list holds the rest by hand.",
    "from": [
     "plastic",
     "rubber",
@@ -42703,47 +42711,28 @@
     "nondurable-food-animal-dairy-milk",
     "container-vessel-pack-food",
     "container-bulkcontainer-box-crate-futuristic",
-    "device-householdappliance-kitchen-blender",
-    "device-householdappliance-extractor",
-    "device-householdappliance-fridge",
-    "device-householdappliance-kitchen",
-    "device-householdappliance-oven",
     "device-householdappliance-stove",
-    "device-householdappliance-kitchen-toaster",
-    "device-consumerelectronics-audio-mic",
-    "device-consumerelectronics-audio-speaker",
-    "device-consumerelectronics-computer",
     "device-consumerelectronics-media",
-    "device-consumerelectronics-screen",
     "building-part-fixture-shower",
     "householdfurnishing-light-ceiling",
     "householdfurnishing-light-floor",
-    "build-interior-light-lamp-spot",
     "householdfurnishing-light-table",
     "householdfurnishing-light-wall",
     "container-kitchenware-drinkware-takeaway",
     "infra-vehicle-air-plane",
     "infra-vehicle-air-space",
-    "infra-vehicle-land-road",
     "portable-ladder-steel",
     "infra-barrier-fence-crowd",
     "building-whole-work-commercial-skyscraper",
     "building-whole-work-industrial-factory",
-    "build-prefab-wall-installation",
     "infra-publicutility-streetfurniture-light-street",
-    "device-machine-work-line-conveyor",
-    "gear-machine-crane",
-    "gear-machine-hopper",
     "infra-publicutility-antenna",
-    "gear-machine-power",
     "infra-publicutility-solar",
-    "infra-route-tunnel"
-   ],
-   "pairs": [
-    {
-     "tag": "space",
-     "kind": "str"
-    }
+    "infra-route-tunnel",
+    "infra-vehicle-land-car",
+    "infra-vehicle-land-truck",
+    "infra-publicutility-electricity",
+    "resource-material-electrical-cable"
    ],
    "models": [
     "ken-factory/warning-light",
@@ -42825,7 +42814,8 @@
     "ken-train/train-electric-square-2",
     "ken-train/train-electric-square-3",
     "ken-train/train-electric-subway-2",
-    "ken-train/train-electric-subway-3"
+    "ken-train/train-electric-subway-3",
+    "3dm-guns/nuclear-bomb"
    ]
   },
   {
@@ -43676,7 +43666,7 @@
    "id": "style-modern",
    "name": "Modern",
    "type": "attribute",
-   "description": "Building style. About 1930 to now: plain walls, large panes, offices, apartments, suburban houses, factories. Gives Tech Modern.",
+   "description": "Building style. About 1930 to now: plain walls, large panes, offices, apartments, suburban houses, factories. Gives Modern tech.",
    "models": [
     "ken-commercial/building-1",
     "ken-commercial/building-2",
@@ -43774,7 +43764,7 @@
    "id": "style-scifi",
    "name": "Sci-fi",
    "type": "attribute",
-   "description": "Building style. Future and space: domes, pods, hangars, base modules. Gives Tech Modern.",
+   "description": "Building style. Future and space: domes, pods, hangars, base modules. Gives Modern tech.",
    "models": [
     "kay-space/base-module-1",
     "kay-space/base-module-2",
