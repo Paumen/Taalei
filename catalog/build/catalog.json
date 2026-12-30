@@ -34172,7 +34172,7 @@
    "name": "TBA",
    "type": "tag",
    "description": "Needs an animation made for it and keeps the moving parts as separate draw calls, so it is exempt from R09; the model itself carries none yet.",
-   "count": 1098
+   "count": 1091
   },
   {
    "id": "contents",
@@ -35589,7 +35589,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 397,
+   "count": 404,
    "derived": true
   }
  ],
@@ -125302,7 +125302,7 @@
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "seesaw-large",
-   "hash": "b5efdd3644",
+   "hash": "05ece9350a",
    "kind": "sports-play-playground",
    "size": "l",
    "wdh": [
@@ -125315,7 +125315,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 2,
-   "bytes": 23564,
+   "bytes": 25948,
    "vtx": 710,
    "grounded": true,
    "centered": true,
@@ -125338,11 +125338,16 @@
     "#7b3425"
    ],
    "tags": [
+    "animation",
     "isa",
     "metal-steel",
     "modern",
-    "plastic",
-    "tba"
+    "plastic"
+   ],
+   "anim": [
+    "seesaw",
+    "tip-front",
+    "tip-back"
    ],
    "variant": "isa-playground/seesaw-large",
    "thickRel": 2.69
@@ -125351,7 +125356,7 @@
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "seesaw-small",
-   "hash": "7704c4765f",
+   "hash": "8e0c29991b",
    "kind": "sports-play-playground",
    "size": "l",
    "wdh": [
@@ -125364,7 +125369,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 2,
-   "bytes": 15496,
+   "bytes": 18016,
    "vtx": 452,
    "grounded": true,
    "centered": true,
@@ -125387,11 +125392,16 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "isa",
     "metal-steel",
     "modern",
-    "plastic",
-    "tba"
+    "plastic"
+   ],
+   "anim": [
+    "seesaw",
+    "tip-front",
+    "tip-back"
    ],
    "variant": "isa-playground/seesaw-large",
    "thickRel": 2.08
@@ -126021,7 +126031,7 @@
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "swing-chain-double",
-   "hash": "bce17ab792",
+   "hash": "1ec7d10c18",
    "kind": "sports-play-playground",
    "size": "xl",
    "wdh": [
@@ -126034,7 +126044,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 3,
-   "bytes": 71772,
+   "bytes": 73080,
    "vtx": 2359,
    "grounded": true,
    "centered": true,
@@ -126057,11 +126067,15 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "isa",
     "metal-steel",
     "modern",
-    "plastic",
-    "tba"
+    "plastic"
+   ],
+   "anim": [
+    "swing",
+    "sway"
    ],
    "variant": "isa-playground/swing-rope-double",
    "thickRel": 0.91
@@ -126070,7 +126084,7 @@
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "swing-chain-single",
-   "hash": "0a111f08cf",
+   "hash": "7ad7381b08",
    "kind": "sports-play-playground",
    "size": "l",
    "wdh": [
@@ -126083,7 +126097,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 2,
-   "bytes": 40740,
+   "bytes": 41616,
    "vtx": 1323,
    "grounded": true,
    "centered": true,
@@ -126106,11 +126120,15 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "isa",
     "metal-steel",
     "modern",
-    "plastic",
-    "tba"
+    "plastic"
+   ],
+   "anim": [
+    "swing",
+    "sway"
    ],
    "variant": "isa-playground/swing-rope-double",
    "thickRel": 0.71
@@ -126119,7 +126137,7 @@
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "swing-rope-double",
-   "hash": "bf7928e627",
+   "hash": "54c5844770",
    "kind": "sports-play-playground",
    "size": "xl",
    "wdh": [
@@ -126132,7 +126150,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 3,
-   "bytes": 28008,
+   "bytes": 29316,
    "vtx": 818,
    "grounded": true,
    "centered": true,
@@ -126157,11 +126175,15 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "isa",
     "modern",
     "plastic",
-    "tba",
     "textile-rope"
+   ],
+   "anim": [
+    "swing",
+    "sway"
    ],
    "variant": "isa-playground/swing-rope-double",
    "thickRel": 0.93
@@ -126170,7 +126192,7 @@
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "swing-rope-single",
-   "hash": "1a87534f03",
+   "hash": "9ef2d0c5dc",
    "kind": "sports-play-playground",
    "size": "l",
    "wdh": [
@@ -126183,7 +126205,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 2,
-   "bytes": 19680,
+   "bytes": 20560,
    "vtx": 587,
    "grounded": true,
    "centered": true,
@@ -126208,11 +126230,15 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "isa",
     "modern",
     "plastic",
-    "tba",
     "textile-rope"
+   ],
+   "anim": [
+    "swing",
+    "sway"
    ],
    "variant": "isa-playground/swing-rope-double",
    "thickRel": 0.71
@@ -337894,7 +337920,7 @@
   {
    "kit": "mint",
    "name": "garden-swing-wood",
-   "hash": "580a8d045b",
+   "hash": "85e8cdc576",
    "kind": "householdfurnishing-furniture-seating",
    "size": "l",
    "wdh": [
@@ -337907,7 +337933,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 2,
-   "bytes": 55040,
+   "bytes": 56528,
    "vtx": 1864,
    "gridMod": true,
    "grounded": true,
@@ -337929,9 +337955,13 @@
     "#ca9f6e"
    ],
    "tags": [
+    "animation",
     "metal-steel",
-    "tba",
     "wood-light"
+   ],
+   "anim": [
+    "swing",
+    "sway"
    ],
    "thickRel": 0.35
   },
