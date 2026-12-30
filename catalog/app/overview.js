@@ -88,18 +88,20 @@ const KIT_COLUMNS = [
   { key: 'artist', label: 'Artist' },
 ];
 
-function sortableTable(table, columns, rows, initial) {
+function sortableTable(table, columns, rows, initial, { top = [], bottom = [] } = {}) {
+  const name = columns[0].key;
+  const startsAsc = (key) => !columns.find((c) => c.key === key).desc;
   let sortKey = initial;
-  let asc = true;
+  let asc = startsAsc(initial);
 
   const compare = (a, b) => {
     const x = a[sortKey];
     const y = b[sortKey];
-    if (x === null && y === null) return a.kit.localeCompare(b.kit);
+    if (x === null && y === null) return a[name].localeCompare(b[name]);
     if (x === null) return 1;
     if (y === null) return -1;
     const d = typeof x === 'number' ? x - y : String(x).localeCompare(String(y));
-    return (asc ? d : -d) || a.kit.localeCompare(b.kit);
+    return (asc ? d : -d) || a[name].localeCompare(b[name]);
   };
 
   const draw = () => {
@@ -107,7 +109,7 @@ function sortableTable(table, columns, rows, initial) {
       const sort = c.key === sortKey ? ` aria-sort="${asc ? 'ascending' : 'descending'}"` : '';
       return `<th class="${c.num ? 'n' : ''}"${sort}><button type="button" data-k="${c.key}">${c.label}</button></th>`;
     }).join('');
-    const body = [...rows].sort(compare).map((r) => `<tr>${columns.map((c) => {
+    const body = [...top, ...rows.toSorted(compare), ...bottom].map((r) => `<tr>${columns.map((c) => {
       const v = c.cell ? c.cell(r) : (r[c.key] === null ? DASH : esc(r[c.key]));
       return `<td class="${[c.num && 'n', c.wrap && 'wrapt'].filter(Boolean).join(' ')}">${v}</td>`;
     }).join('')}</tr>`).join('');
@@ -117,11 +119,12 @@ function sortableTable(table, columns, rows, initial) {
   table.addEventListener('click', (e) => {
     const key = e.target.closest('th button')?.dataset.k;
     if (!key) return;
-    asc = key === sortKey ? !asc : true;
+    asc = key === sortKey ? !asc : startsAsc(key);
     sortKey = key;
     draw();
   });
   draw();
+  return draw;
 }
 
 const kindTerms = (expr) => (expr ?? '').split(/[|&]/).map((t) => t.trim().replace(/^!/, ''))
@@ -360,14 +363,64 @@ function showKind(id) {
 }
 search.addEventListener('input', drawOverview);
 
+const roots = kindList.filter((k) => !k.depth);
+let asShare = false;
+
+function artistRows() {
+  const names = new Map(catalog.tags.filter((t) => t.type === 'artist').map((t) => [t.id, t.name]));
+  const row = (id, models) => ({
+    id,
+    artist: names.get(id) ?? 'All',
+    total: models.length,
+    ...Object.fromEntries(roots.map((k) => [k.id, models.filter((m) => idUnder(m.kind, k.id)).length])),
+  });
+  const groups = Map.groupBy(catalog.models, (m) => m.tags.find((t) => names.has(t)));
+  const all = [...groups].map(([id, models]) => row(id, models));
+  return {
+    known: all.filter((r) => r.id !== 'artist-unknown'),
+    ends: { top: [row('all', catalog.models)], bottom: all.filter((r) => r.id === 'artist-unknown') },
+  };
+}
+
+function shareText(n, total) {
+  const share = (n / total) * 100;
+  return share < 1 ? '<1' : String(Math.round(share));
+}
+
+const shortCount = (n) => (n < 1000 ? n : `${(n / 1000).toFixed(1)}k`);
+
+function kindCell(row, kind) {
+  const n = row[kind.id];
+  if (!n) return '<span class="muted">·</span>';
+  const title = `${row.artist}, ${kind.name}: ${number(n)} of ${number(row.total)} models (${shareText(n, row.total)}%)`;
+  return `<span class="heat" style="--heat:${Math.round(Math.sqrt(n / row.total) * 60)}%" title="${esc(title)}">${asShare ? esc(shareText(n, row.total)) : shortCount(n)}</span>`;
+}
+
+const artists = artistRows();
+const ARTIST_COLUMNS = [
+  { key: 'artist', label: 'Artist' },
+  { key: 'total', label: '<span class="up">Models</span>', num: true, desc: true, cell: (r) => number(r.total) },
+  ...roots.map((k) => ({ key: k.id, label: `<span class="up">${esc(k.name)}</span>${kindIcon(k.id)}`, num: true, desc: true, cell: (r) => kindCell(r, k) })),
+];
+const drawArtists = sortableTable(document.getElementById('artists'), ARTIST_COLUMNS, artists.known, 'total', artists.ends);
+const units = document.querySelectorAll('#artist-unit button');
+for (const button of units) {
+  button.addEventListener('click', () => {
+    asShare = button.dataset.unit === 'share';
+    for (const b of units) b.setAttribute('aria-pressed', String(b === button));
+    drawArtists();
+  });
+}
+
 const kitList = kitRows();
 sortableTable(document.getElementById('kits'), KIT_COLUMNS, kitList, 'kit');
 
 const counts = {
   kits: `${kitList.length} kits · ${catalog.models.length} models`,
+  artists: `${artists.known.length} artists · ${number(catalog.models.length)} models`,
   kinds: `${kindList.length} kinds · ${number(catalog.models.length)} models`,
 };
-const TABS = ['kits', 'kinds'];
+const TABS = ['kits', 'artists', 'kinds'];
 function route() {
   const [tab, id] = location.hash.slice(1).split('/');
   const name = TABS.includes(tab) ? tab : 'kits';
