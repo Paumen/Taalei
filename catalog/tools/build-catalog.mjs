@@ -339,6 +339,13 @@ const DERIVED = [
     belongs: (m) => SOURCE_PER_KIT.get(m.kit) === id,
   })),
   {
+    id: 'artist-unknown',
+    name: 'Unknown artist',
+    type: 'artist',
+    description: 'Kits whose maker is not known.',
+    belongs: (m) => !SOURCE_PER_KIT.has(m.kit),
+  },
+  {
     id: 'animation',
     name: 'Animation',
     description:

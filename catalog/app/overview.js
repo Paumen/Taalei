@@ -368,16 +368,17 @@ let asShare = false;
 
 function artistRows() {
   const names = new Map(catalog.tags.filter((t) => t.type === 'artist').map((t) => [t.id, t.name]));
-  const row = (artist, models) => ({
-    artist,
+  const row = (id, models) => ({
+    id,
+    artist: names.get(id) ?? 'All',
     total: models.length,
     ...Object.fromEntries(roots.map((k) => [k.id, models.filter((m) => idUnder(m.kind, k.id)).length])),
   });
-  const groups = Map.groupBy(catalog.models, (m) => names.get(m.tags?.find((t) => names.has(t))) ?? 'Unknown');
-  const all = [...groups].map(([artist, models]) => row(artist, models));
+  const groups = Map.groupBy(catalog.models, (m) => m.tags.find((t) => names.has(t)));
+  const all = [...groups].map(([id, models]) => row(id, models));
   return {
-    known: all.filter((r) => r.artist !== 'Unknown'),
-    ends: { top: [row('All', catalog.models)], bottom: all.filter((r) => r.artist === 'Unknown') },
+    known: all.filter((r) => r.id !== 'artist-unknown'),
+    ends: { top: [row('all', catalog.models)], bottom: all.filter((r) => r.id === 'artist-unknown') },
   };
 }
 
