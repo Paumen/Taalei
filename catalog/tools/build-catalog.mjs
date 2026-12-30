@@ -290,6 +290,21 @@ const SOURCES = [
   { id: 'aq', name: 'AssetQuest', description: 'Kits from Asset Quest (assetquest.dev).' },
   { id: 'm3', name: 'M3', description: 'Kits from M3 (m3-org on GitHub).' },
   { id: 'grab', name: 'Grab3D', description: 'Kits from Grab3D (grab3d.com).' },
+  { id: 'taalei', name: 'Taalei', description: 'Models made for Taalei itself.' },
+  { id: 'mint', name: 'Mint.gg', description: 'Kits from Mint.gg.' },
+  { id: 'emace', name: 'EmaceArt', description: 'Kits from EmaceArt.' },
+  { id: 'loaf', name: 'loafbrr', description: 'Kits from loafbrr (loafbrr.itch.io).' },
+  { id: 'fab', name: 'FabinhoSC', description: 'Kits from FabinhoSC (opengameart.org/users/fabinhosc).' },
+  { id: 'avra', name: 'Avramania', description: 'Kits from Avramania (avramania.com).' },
+  { id: 'mort', name: 'Mortaleh', description: 'Kits from Mortaleh (mortaleh.itch.io).' },
+  { id: 'valley3d', name: '3D Valley', description: 'Kits from 3D Valley (3dvalley.com).' },
+  { id: 'rgs', name: 'Rgsdev', description: 'Kits from Raphael Gonçalves, Rgsdev (patreon.com/rgsdev).' },
+  { id: 'kyle', name: 'Kyle Fuji', description: 'Kits from Kyle Fuji (kyle-fuji.itch.io).' },
+  { id: 'dan', name: 'Daniel74', description: 'Kits from Daniel74 (blendswap.com).' },
+  { id: 'mek', name: 'mekmeesk', description: 'Kits from mekmeesk.' },
+  { id: 'ocean', name: 'Oceanic Meshworks', description: 'Kits from Oceanic Meshworks (oceanic-mesh.itch.io).' },
+  { id: 'brit', name: 'britdawgmasterfunk', description: 'Kits from britdawgmasterfunk.' },
+  { id: 'stuf', name: 'Stuffin3D', description: 'Kits from Stuffin3D (stuffin3d.com).' },
 ];
 
 function readSourcePerKit() {
