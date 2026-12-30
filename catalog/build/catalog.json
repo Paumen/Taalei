@@ -34172,7 +34172,7 @@
    "name": "TBA",
    "type": "tag",
    "description": "Needs an animation made for it and keeps the moving parts as separate draw calls, so it is exempt from R09; the model itself carries none yet.",
-   "count": 1108
+   "count": 1098
   },
   {
    "id": "contents",
@@ -35589,7 +35589,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 387,
+   "count": 397,
    "derived": true
   }
  ],
@@ -51147,7 +51147,7 @@
    "kit": "avra-food",
    "collection": "avra",
    "name": "scales",
-   "hash": "8f043731a6",
+   "hash": "895e5545be",
    "kind": "device-mechanical-instrument-measuring-scale",
    "size": "m",
    "wdh": [
@@ -51160,7 +51160,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 4,
-   "bytes": 33816,
+   "bytes": 42648,
    "vtx": 982,
    "grounded": true,
    "centered": true,
@@ -51185,12 +51185,17 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "antique",
     "metal-gold",
     "metal-iron-dark",
-    "tba",
     "textile-rope",
     "wood-dark"
+   ],
+   "anim": [
+    "weigh-right",
+    "balance",
+    "sway"
    ],
    "thickRel": 0.88
   },
@@ -110896,7 +110901,7 @@
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "scale",
-   "hash": "0e8cc664e8",
+   "hash": "3b345486c6",
    "kind": "device-mechanical-instrument-measuring-scale",
    "size": "s",
    "wdh": [
@@ -110909,7 +110914,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 3,
-   "bytes": 28548,
+   "bytes": 32956,
    "vtx": 816,
    "grounded": true,
    "centered": true,
@@ -110934,11 +110939,14 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "isa",
     "metal-steel",
     "modern",
-    "plastic",
-    "tba"
+    "plastic"
+   ],
+   "anim": [
+    "weigh"
    ],
    "thickRel": 2.53
   },
@@ -465590,7 +465598,7 @@
   {
    "kit": "taalei-kit",
    "name": "balance-scale-chunky",
-   "hash": "1f957db110",
+   "hash": "e0e29500dc",
    "kind": "device-mechanical-instrument-measuring-scale",
    "size": "s",
    "wdh": [
@@ -465603,7 +465611,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 4,
-   "bytes": 23668,
+   "bytes": 26192,
    "vtx": 662,
    "grounded": true,
    "centered": true,
@@ -465611,8 +465619,8 @@
    "minTube": 0.0261,
    "minWall": 0.0109,
    "thick": 0.1378,
-   "avgTri": 0.00081,
-   "anglePct": 71,
+   "avgTri": 0.00082,
+   "anglePct": 72,
    "pieces": 18,
    "vpt": 1.13,
    "cells": [
@@ -465624,10 +465632,15 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "antique",
     "metal-gold",
-    "metal-iron-dark",
-    "tba"
+    "metal-iron-dark"
+   ],
+   "anim": [
+    "weigh-left",
+    "weigh-right",
+    "sway"
    ],
    "variant": "taalei-kit/balance-scale",
    "thickRel": 2.19
@@ -465635,7 +465648,7 @@
   {
    "kit": "taalei-kit",
    "name": "balance-scale-ornate",
-   "hash": "780cde8939",
+   "hash": "c2bd9e06f4",
    "kind": "device-mechanical-instrument-measuring-scale",
    "size": "s",
    "wdh": [
@@ -465648,14 +465661,14 @@
    "mat": 1,
    "bands": 2,
    "calls": 4,
-   "bytes": 60876,
+   "bytes": 63400,
    "vtx": 1876,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
    "minTube": 0.0092,
    "minWall": 0.0063,
-   "thick": 0.0739,
+   "thick": 0.074,
    "avgTri": 0.00015,
    "anglePct": 58,
    "pieces": 27,
@@ -465669,10 +465682,15 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "antique",
     "metal-gold",
-    "metal-iron-dark",
-    "tba"
+    "metal-iron-dark"
+   ],
+   "anim": [
+    "weigh-left",
+    "weigh-right",
+    "sway"
    ],
    "variant": "taalei-kit/balance-scale",
    "thickRel": 1.17
@@ -465680,7 +465698,7 @@
   {
    "kit": "taalei-kit",
    "name": "balance-scale",
-   "hash": "93f277c230",
+   "hash": "4a8361c0f5",
    "kind": "device-mechanical-instrument-measuring-scale",
    "size": "s",
    "wdh": [
@@ -465693,7 +465711,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 4,
-   "bytes": 47548,
+   "bytes": 50072,
    "vtx": 1462,
    "grounded": true,
    "centered": true,
@@ -465714,10 +465732,15 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "antique",
     "metal-gold",
-    "metal-iron-dark",
-    "tba"
+    "metal-iron-dark"
+   ],
+   "anim": [
+    "weigh-left",
+    "weigh-right",
+    "sway"
    ],
    "variant": "taalei-kit/balance-scale",
    "thickRel": 1.71
@@ -469443,7 +469466,7 @@
   {
    "kit": "taalei-kit",
    "name": "hanging-scale-apothecary",
-   "hash": "b5adde28e0",
+   "hash": "6964c5c151",
    "kind": "device-mechanical-instrument-measuring-scale",
    "size": "s",
    "wdh": [
@@ -469456,7 +469479,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 4,
-   "bytes": 51548,
+   "bytes": 54080,
    "vtx": 1550,
    "grounded": true,
    "centered": true,
@@ -469477,10 +469500,15 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "antique",
     "metal-copper",
-    "metal-gold",
-    "tba"
+    "metal-gold"
+   ],
+   "anim": [
+    "weigh-left",
+    "weigh-right",
+    "sway"
    ],
    "variant": "taalei-kit/hanging-scale",
    "thickRel": 1.02
@@ -469488,7 +469516,7 @@
   {
    "kit": "taalei-kit",
    "name": "hanging-scale-chunky",
-   "hash": "0ab4965e77",
+   "hash": "4108e9babe",
    "kind": "device-mechanical-instrument-measuring-scale",
    "size": "s",
    "wdh": [
@@ -469501,7 +469529,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 4,
-   "bytes": 26036,
+   "bytes": 28568,
    "vtx": 728,
    "grounded": true,
    "centered": true,
@@ -469522,10 +469550,15 @@
     "#c8714b"
    ],
    "tags": [
+    "animation",
     "antique",
     "metal-copper",
-    "metal-iron-dark",
-    "tba"
+    "metal-iron-dark"
+   ],
+   "anim": [
+    "weigh-left",
+    "weigh-right",
+    "sway"
    ],
    "variant": "taalei-kit/hanging-scale",
    "thickRel": 0.98
@@ -469533,7 +469566,7 @@
   {
    "kit": "taalei-kit",
    "name": "hanging-scale-minimal",
-   "hash": "07d3f8b2f9",
+   "hash": "3e225564b8",
    "kind": "device-mechanical-instrument-measuring-scale",
    "size": "s",
    "wdh": [
@@ -469546,7 +469579,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 4,
-   "bytes": 33188,
+   "bytes": 35720,
    "vtx": 954,
    "grounded": true,
    "centered": true,
@@ -469567,9 +469600,14 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "metal-iron-dark",
-    "metal-steel",
-    "tba"
+    "metal-steel"
+   ],
+   "anim": [
+    "weigh-left",
+    "weigh-right",
+    "sway"
    ],
    "variant": "taalei-kit/hanging-scale",
    "thickRel": 0.91
@@ -469577,7 +469615,7 @@
   {
    "kit": "taalei-kit",
    "name": "hanging-scale-wood",
-   "hash": "e891cf60c3",
+   "hash": "edb5acb68e",
    "kind": "device-mechanical-instrument-measuring-scale",
    "size": "s",
    "wdh": [
@@ -469590,7 +469628,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 4,
-   "bytes": 27948,
+   "bytes": 30476,
    "vtx": 784,
    "grounded": true,
    "centered": true,
@@ -469615,12 +469653,17 @@
     "#907a66"
    ],
    "tags": [
+    "animation",
     "antique",
     "metal-iron-dark",
     "metal-steel",
-    "tba",
     "textile-rope",
     "wood-dark"
+   ],
+   "anim": [
+    "weigh-left",
+    "weigh-right",
+    "sway"
    ],
    "variant": "taalei-kit/hanging-scale",
    "thickRel": 0.81
@@ -469628,7 +469671,7 @@
   {
    "kit": "taalei-kit",
    "name": "hanging-scale",
-   "hash": "81467b8010",
+   "hash": "92e0a68757",
    "kind": "device-mechanical-instrument-measuring-scale",
    "size": "s",
    "wdh": [
@@ -469641,7 +469684,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 4,
-   "bytes": 43744,
+   "bytes": 46272,
    "vtx": 1300,
    "grounded": true,
    "centered": true,
@@ -469662,10 +469705,15 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "antique",
     "metal-gold",
-    "metal-iron-dark",
-    "tba"
+    "metal-iron-dark"
+   ],
+   "anim": [
+    "weigh-left",
+    "weigh-right",
+    "sway"
    ],
    "variant": "taalei-kit/hanging-scale",
    "thickRel": 0.82
