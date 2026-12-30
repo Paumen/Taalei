@@ -1298,5 +1298,11 @@ window.KENNEY_KITS = [
   "url": "https://quaternius.com/",
   "licenseLabel": "CC0",
   "note": "Quaternius; Farm Animals Pack (June 2018)."
+ },
+ {
+  "slug": "grab3d",
+  "url": "https://grab3d.com",
+  "licenseLabel": "CC0 1.0",
+  "note": "Everyday things from the Taalei Models pack by Grab3D, with thicker thin parts and light-to-dark gradients on the colormap."
  }
 ]
