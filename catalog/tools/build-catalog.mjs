@@ -276,7 +276,7 @@ const SOURCES = [
   { id: 'wizp', name: 'WizP', description: 'Kits from WizP (wizp.itch.io).' },
   { id: 'rgp', name: 'RGP', description: 'Kits from RG Poly.' },
   { id: 'sty', name: 'Styloo', description: 'Kits from Styloo (styloo.itch.io).' },
-  { id: 'fs', name: 'FS', description: 'Kits from FS.' },
+  { id: 'fs', name: 'FS', description: 'Kits from Fertile Soil Productions (fertile-soil-productions.itch.io).' },
   { id: 'lpa', name: 'LPA', description: 'Kits from LPA.' },
   { id: 'sq', name: 'The SideQuest Shop', description: 'Kits from The SideQuest Shop (thesidequestshop.itch.io).' },
   { id: 'shm', name: 'OG Shmiggy', description: 'Kits from OG Shmiggy (og-shmiggy.itch.io).' },
@@ -305,6 +305,13 @@ const SOURCES = [
   { id: 'ocean', name: 'Oceanic Meshworks', description: 'Kits from Oceanic Meshworks (oceanic-mesh.itch.io).' },
   { id: 'brit', name: 'britdawgmasterfunk', description: 'Kits from britdawgmasterfunk.' },
   { id: 'stuf', name: 'Stuffin3D', description: 'Kits from Stuffin3D (stuffin3d.com).' },
+  { id: 'just', name: 'JustCreate3D', description: 'Kits from JustCreate3D (justcreate3d.itch.io).' },
+  { id: 'almighty', name: 'Almighty Assets', description: 'Kits from Almighty Assets (almighty-assets.itch.io).' },
+  { id: 'm7600', name: 'm7600', description: 'Kits from m7600 (opengameart.org/users/m7600).' },
+  { id: 'lucian', name: 'Lucian Pavel', description: 'Kits from Lucian Pavel (opengameart.org/users/lucian-pavel).' },
+  { id: 'visions', name: 'Visions Mind', description: 'Kits from Visions Mind (visionsmind.itch.io).' },
+  { id: 'cc0ga', name: 'CC0 Game Assets', description: 'Kits from CC0 Game Assets (cc0gameassets.itch.io).' },
+  { id: 'newc', name: 'Newc42', description: 'Kits from Newc42 (newc-42.itch.io).' },
 ];
 
 function readSourcePerKit() {

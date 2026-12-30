@@ -23,12 +23,12 @@ export const BRONKITS = [
 
   { map: 'FantasyProps_glTF_1k', naam: 'Fantasy Props MegaKit', kit: 'quat-props', source: 'qua', formaat: 'gltf' },
   { map: 'Ultimate_Nature_Pack_by_Quaternius_OBJ', naam: 'Ultimate Nature Pack', kit: 'quat-nature', source: 'qua', formaat: 'obj' },
-  { map: 'nature_kit', naam: 'Nature Kit', kit: 'natuur', formaat: 'obj' },
+  { map: 'nature_kit', naam: 'Nature Kit', kit: 'natuur', source: 'fs', formaat: 'obj' },
   { map: 'Modular Village', naam: 'Modular Village', kit: 'fs-town', source: 'fs', formaat: 'obj' },
   { map: 'modular_terrain_collection', naam: 'Modular Terrain Collection', kit: 'fs-terrain', source: 'fs', formaat: 'obj' },
 
-  { map: 'PropsLite_FBX', naam: 'Medieval Props Lite', kit: 'props', formaat: 'fbx' },
-  { map: 'Rocks', naam: 'Rocks', kit: 'rocks', formaat: 'fbx', splitsPerMesh: true },
+  { map: 'PropsLite_FBX', naam: 'Medieval Props Lite', kit: 'props', source: 'just', formaat: 'fbx' },
+  { map: 'Rocks', naam: 'Rocks', kit: 'rocks', source: 'almighty', formaat: 'fbx', splitsPerMesh: true },
   { map: 'ocean', naam: 'Ocean', kit: 'quat-ocean', source: 'qua', formaat: 'fbx' },
   { map: 'Taalei_Orcas', naam: 'Taalei Orcas', kit: 'quat-ocean', formaat: 'glb' },
 
@@ -72,7 +72,7 @@ export const BRONKITS = [
   { map: 'Village_Pack', naam: 'Village Pack', kit: 'wizp-village', source: 'wizp', formaat: 'glb', splitsPerMesh: true },
 
   { map: 'Cooking_Assets', naam: 'Cooking Assets', kit: 'cooking-assets', source: 'mab', formaat: 'obj', alleMappen: true },
-  { map: 'Architecture_Pack_001', naam: 'Architecture Pack 001', kit: 'architecture', formaat: 'fbx', alleMappen: true },
+  { map: 'Architecture_Pack_001', naam: 'Architecture Pack 001', kit: 'architecture', source: 'ct', formaat: 'fbx', alleMappen: true },
   { map: 'Tiny_Treats_Charming_Kitchen_1.1_FREE', naam: 'Tiny Treats Charming Kitchen', kit: 'isa-kitchen', source: 'isa', formaat: 'gltf' },
   { map: 'AssetPack', naam: 'Asset Pack', kit: 'medieval-forge', formaat: 'fbx' },
 
@@ -105,8 +105,8 @@ export const BRONKITS = [
   { map: 'Cozy_Farm', naam: 'Cozy Farm', kit: 'styloo-farm', source: 'sty', formaat: 'glb' },
 
   { map: 'kenney_food-kit', naam: 'Kenney Food Kit', kit: 'ken-food', source: 'ken', formaat: 'glb' },
-  { map: 'Food_Asset_Pack', naam: 'Food Asset Pack', kit: 'food-pack', formaat: 'fbx' },
-  { map: 'RPG-Mini-Asset-Package', naam: 'RPG Mini Asset Package', kit: 'rpg-mini', formaat: 'fbx' },
+  { map: 'Food_Asset_Pack', naam: 'Food Asset Pack', kit: 'food-pack', source: 'gua', formaat: 'fbx' },
+  { map: 'RPG-Mini-Asset-Package', naam: 'RPG Mini Asset Package', kit: 'rpg-mini', source: 'gua', formaat: 'fbx' },
   { map: 'Free_Low_Poly_Vehicles_Pack_by_Rgsdev', naam: 'Low Poly Vehicles Pack', kit: 'rgs-vehicles', source: 'rgs', formaat: 'fbx', alleMappen: true },
 
   { map: 'Free_Mushroom_Pack_AssetQuest', naam: 'Free Mushroom Pack', kit: 'aq-mushroom', source: 'aq', formaat: 'fbx' },
@@ -115,7 +115,7 @@ export const BRONKITS = [
 
   { map: 'Homely_House_Set', naam: 'Homely House Set', kit: 'isa-homely', source: 'isa', formaat: 'glb' },
   { map: 'Low_Poly_Wild_West_Guns', naam: 'Low Poly Wild West Guns', kit: null, formaat: 'fbx', alleMappen: true },
-  { map: 'NatureAssetsFBX', naam: 'Nature Assets', kit: 'nature-assets', formaat: 'fbx', alleMappen: true },
+  { map: 'NatureAssetsFBX', naam: 'Nature Assets', kit: 'nature-assets', source: 'newc', formaat: 'fbx', alleMappen: true },
   { map: 'kenney_furniture-kit', naam: 'Kenney Furniture Kit', kit: 'ken-furniture', source: 'ken', formaat: 'glb' },
   { map: 'kenney_mini-market', naam: 'Kenney Mini Market', kit: 'ken-market', source: 'ken', formaat: 'glb' },
   { map: 'Modular_Sushi_Restaurant_Kit', naam: 'Modular Sushi Restaurant Kit', kit: 'quat-sushi', source: 'qua', formaat: 'glb' },
@@ -189,7 +189,7 @@ export const BRONKITS = [
 
   { map: 'Low_Poly_Medieval_Weapons', naam: 'Low Poly Medieval Weapons', kit: 'lpa-weapons', source: 'lpa', formaat: 'fbx', alleMappen: true },
   { map: 'Low_Poly_Household_Items', naam: 'Low Poly Household Items', kit: 'lpa-home', source: 'lpa', formaat: 'fbx', alleMappen: true },
-  { map: 'Low_Poly_Western_Objects', naam: 'Low Poly Western Objects', kit: 'western', formaat: 'fbx', splitsPerMesh: true },
+  { map: 'Low_Poly_Western_Objects', naam: 'Low Poly Western Objects', kit: 'western', source: 'lucian', formaat: 'fbx', splitsPerMesh: true },
   { map: 'Dungeon_Asset_Pack', naam: 'Dungeon Asset Pack', kit: 'dungeon', formaat: 'fbx' },
 
   { map: 'modular_temple_collection', naam: 'Modular Temple Collection', kit: 'fs-temple', source: 'fs', formaat: 'obj' },
@@ -199,7 +199,7 @@ export const BRONKITS = [
   { map: 'Low_Poly_Weapons_Blendswap', naam: 'Low-Poly Weapons (Blend Swap)', kit: null, formaat: 'glb' },
   { map: 'Village_on_stilts', naam: 'Village on Stilts (Blend Swap)', kit: 'stilts', source: 'dan', formaat: 'glb' },
   { map: 'Low_Poly_Dragon', naam: 'Low-Poly Dragon (Blend Swap)', kit: 'dragon', formaat: 'glb' },
-  { map: 'HighLands_Fantasy_Buildings', naam: 'HighLands Fantasy Buildings', kit: 'highlands', formaat: 'glb' },
+  { map: 'HighLands_Fantasy_Buildings', naam: 'HighLands Fantasy Buildings', kit: 'highlands', source: 'visions', formaat: 'glb' },
   { map: 'Victorian_Style_House', naam: 'Victorian Style House (Blend Swap)', kit: 'taalei-kit', formaat: 'glb' },
   { map: 'Avramania_Food_Market', naam: 'Avramania Food & Market', kit: 'avra-food', source: 'avra', formaat: 'glb' },
   { map: 'Avramania_Nature_Terrain', naam: 'Avramania Nature & Terrain', kit: 'avra-nature', source: 'avra', formaat: 'glb' },
@@ -227,7 +227,7 @@ export const BRONKITS = [
   { map: 'Lava_Tileset', naam: 'Lava Tileset', kit: 'wizp-lava', source: 'wizp', formaat: 'glb', splitsPerMesh: true },
 
   { map: 'Lowpoly_3D_Swords_CC0', naam: 'Lowpoly 3D Swords', kit: 'swords-50', formaat: 'glb' },
-  { map: 'Swordtember2022', naam: 'Swordtember 2022', kit: 'swords-tember', formaat: 'glb' },
+  { map: 'Swordtember2022', naam: 'Swordtember 2022', kit: 'swords-tember', source: 'cc0ga', formaat: 'glb' },
   { map: 'Analog_Memory_80s_Rooms_EmaceArt', naam: 'Analog Memory 80s 90s Rooms', kit: 'emace-80s', source: 'emace', formaat: 'glb' },
   { map: 'Fantasy_Medieval_Houses_EmaceArt', naam: 'Fantasy Medieval Houses', kit: 'emace-village', source: 'emace', formaat: 'glb' },
   { map: 'Cartoon_Car_Megapack_Free', naam: 'Cartoon Car Megapack (Free)', kit: 'rgp-cars', source: 'rgp', formaat: 'fbx' },
@@ -246,8 +246,8 @@ export const BRONKITS = [
   { map: 'Coffin_and_Flowers_loafbrr', naam: 'Coffin and Flowers', kit: 'loaf-coffins', source: 'loaf', formaat: 'glb', splitsPerMesh: true },
   { map: 'Lowbudget_Game_Assets_britdawgmasterfunk', naam: 'Lowbudget Game Assets', kit: 'lowbudget', source: 'brit', formaat: 'glb', splitsPerMesh: true },
   { map: 'Stylized_Vases_And_Pots', naam: 'Stylized Vases And Pots', kit: 'vases-pots', source: 'fab', formaat: 'obj', alleMappen: true },
-  { map: 'Dungeon_Set_2', naam: 'Dungeon Set 2', kit: 'dungeon-2', formaat: 'obj', alleMappen: true },
-  { map: 'Mali_Buildings', naam: 'Mali Buildings', kit: 'mali', formaat: 'glb' },
+  { map: 'Dungeon_Set_2', naam: 'Dungeon Set 2', kit: 'dungeon-2', source: 'fs', formaat: 'obj', alleMappen: true },
+  { map: 'Mali_Buildings', naam: 'Mali Buildings', kit: 'mali', source: 'm7600', formaat: 'glb' },
 
   { map: 'Ultimate_Modular_Sci-Fi', naam: 'Ultimate Modular Sci-Fi', kit: 'quat-scifi-mod', source: 'qua', formaat: 'obj' },
   { map: 'Ultimate_House_Interior_Pack_OBJ', naam: 'Ultimate House Interior Pack (OBJ)', kit: 'quat-interior', source: 'qua', formaat: 'obj' },
@@ -271,7 +271,7 @@ export const BRONKITS = [
   { map: 'High_Detail_Animals_grab3d', naam: 'High Detail Animals (grab3d)', kit: 'grab-animals', source: 'grab', formaat: 'glb' },
   { map: 'Animated_Animal_Pack', naam: 'Animated Animal Pack', kit: 'quat-animals', source: 'qua', formaat: 'glb' },
   { map: 'Farm_Animals_Pack_by_Quaternius_OBJ', naam: 'Farm Animals Pack', kit: 'quat-animals-2', source: 'qua', formaat: 'obj' },
-  { map: 'Low_Poly_WW2_German_Tanks', naam: 'Low Poly WW2 German Tanks', kit: 'ww2-tanks', formaat: 'fbx', alleMappen: true },
+  { map: 'Low_Poly_WW2_German_Tanks', naam: 'Low Poly WW2 German Tanks', kit: 'ww2-tanks', source: 'newc', formaat: 'fbx', alleMappen: true },
   { map: 'Melee_Weapons', naam: 'Melee Weapons', kit: 'melee-weapons', formaat: 'fbx', splitsPerMesh: true, schaalPerFormaat: { fbx: 0.01 } },
   { map: 'Taalei_Models_Grab3D', naam: 'Grab3D', kit: 'grab3d', source: 'grab', formaat: 'glb', alleMappen: true },
 ];

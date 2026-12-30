@@ -43,11 +43,13 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "props",
-  "url": null
+  "url": "https://justcreate3d.itch.io/low-poly-simple-medieval-props",
+  "note": "Low Poly Simple Medieval Props by JustCreate3D; its page states a licence of its own, not CC0."
  },
  {
   "slug": "rocks",
-  "url": null
+  "url": "https://almighty-assets.itch.io/rocks-natural-3d-low-poly-props",
+  "note": "Rocks (Natural 3D Low-Poly Props) by Almighty Assets; its page states a licence of its own, not CC0."
  },
  {
   "slug": "fs-town",
@@ -103,7 +105,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "natuur",
-  "url": null
+  "url": "https://fertile-soil-productions.itch.io/nature-props",
+  "note": "Nature Props by Fertile Soil Productions."
  },
  {
   "slug": "quat-pirate",
@@ -241,7 +244,7 @@ window.KENNEY_KITS = [
  {
   "slug": "architecture",
   "url": null,
-  "note": "Bronzip zonder licentiebestand en zonder maker."
+  "note": "By Creative Trio, as named in the source files; the zip has no licence file."
  },
  {
   "slug": "wizp-rock",
@@ -348,8 +351,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "food-pack",
-  "url": null,
-  "note": "Source zip carries no licence file and names no maker."
+  "url": "https://gualtierisgg.itch.io/low-poly-food",
+  "note": "3D Low Poly Food Assets by GualtierisGG."
  },
  {
   "slug": "food-pack-2",
@@ -358,8 +361,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "rpg-mini",
-  "url": null,
-  "note": "Source zip carries no licence file and names no maker."
+  "url": "https://gualtierisgg.itch.io/low-poly-mini-rpg-bundle-gold-gems-etc",
+  "note": "Low Poly RPG Bundle, part 1, by GualtierisGG."
  },
  {
   "slug": "aq-mushroom",
@@ -384,8 +387,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "nature-assets",
-  "url": null,
-  "note": "Source zip carries no licence file and names no maker."
+  "url": "https://newc-42.itch.io/low-poly-nature-assets",
+  "note": "Low Poly Nature Asset Pack by Newc42."
  },
  {
   "slug": "ken-furniture",
@@ -927,8 +930,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "western",
-  "url": null,
-  "note": "Source zip with no licence file and no author named; see kits/workfiles/western/LICENSE.txt."
+  "url": "https://opengameart.org/content/low-poly-cc0-western-objects-pack",
+  "note": "Western Objects Pack by Lucian Pavel."
  },
  {
   "slug": "isa-bathroom",
@@ -1035,7 +1038,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "swords-tember",
-  "url": null
+  "url": "https://opengameart.org/content/30-unique-lowpoly-swords-cc0-swordtember2022",
+  "note": "30 Unique Lowpoly Swords by CC0 Game Assets."
  },
  {
   "slug": "3dm-guns",
@@ -1146,9 +1150,9 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "dungeon-2",
-  "url": null,
+  "url": "https://opengameart.org/content/modular-dungeon-2-3d-models",
   "licenseLabel": "CC0 1.0",
-  "note": "Source zip without a licence file or maker."
+  "note": "Modular Dungeon 2 by Fertile Soil Productions."
  },
  {
   "slug": "vases-pots",
@@ -1158,7 +1162,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "mali",
-  "url": null
+  "url": "https://opengameart.org/content/mali-buildings",
+  "note": "Mali buildings by m7600."
  },
  {
   "slug": "quat-buildings",
@@ -1223,9 +1228,9 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "highlands",
-  "url": null,
+  "url": "https://visionsmind.itch.io/highlands-fantasy-pack-3d",
   "licenseLabel": "CC0 1.0",
-  "note": "Hand-painted fantasy village buildings and props."
+  "note": "Highlands Fantasy 3D Buildings Pack by Visions Mind."
  },
  {
   "slug": "zombies",
@@ -1273,8 +1278,8 @@ window.KENNEY_KITS = [
  },
  {
   "slug": "ww2-tanks",
-  "url": null,
-  "note": "Low Poly WW2 German Tanks; see kits/sources/Low_Poly_WW2_German_Tanks/LowPolyWW2GermanTanksFBX.zip, which has no licence file and no author named."
+  "url": "https://newc-42.itch.io/german-low-poly-wwii-tanks",
+  "note": "Low Poly German WWII Tanks by Newc42."
  },
  {
   "slug": "stilts",
