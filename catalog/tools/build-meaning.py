@@ -43,6 +43,8 @@ def main():
     for section in ('words', 'tags', 'colors'):
         known.update(word for key, also in search[section].items() for word in ([key] if section == 'colors' else also))
 
+    known.update(band['name'] for band in data['bands'])
+
     def is_known(word):
         return any(form in known for form in (word, f'{word}s', re.sub(r's$', '', word), re.sub(r'es$', '', word)))
 

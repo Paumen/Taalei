@@ -2,19 +2,28 @@ import { stamped } from './stamps.js?v=04e3ee3113';
 import { kindChain } from './shared.js?v=a670aa0d82';
 
 const WEIGHT = {
-  namePhrase: 14, name: 10, firstWord: 2, kindPhrase: 8, kind: 7, kindAbove: 3, kindHint: 2,
-  alsoPhrase: 8, also: 6, alsoPart: 3, tag: 4, color: 3, kit: 3, meaning: 5, size: 8, sizeNamed: 3, nameLength: 0.08,
+  namePhrase: 14, name: 10, firstWord: 2, kindPhrase: 8, kind: 7, kindPart: 5, kindAbove: 3, kindHint: 2,
+  alsoPhrase: 8, also: 6, alsoPart: 3, tag: 4, mixed: 0.4, color: 3, kit: 3, meaning: 5, trait: 60, traitNamed: 3, traitAlone: 0.9, nameLength: 0.08,
 };
 const GRADE = { exact: 1, stem: 0.95, prefix: 0.8, inside: 0.6, old: 0.5, typo: 0.6 };
 
 const SKIP = new Set(['a', 'an', 'the', 'of', 'with', 'and', 'or', 'for', 'in', 'on', 'to', 'some', 'something', 'thing', 'things', 'stuff', 'any', 'my']);
 const SHADES = new Set(['light', 'mid', 'dark']);
 const EXCLUDE = new Set(['not', 'without', 'no']);
-const SIZE_ORDER = ['xs', 's', 'm', 'l', 'xl'];
-const SIZE_WORDS = new Map([
-  ...['small', 'little', 'tiny', 'mini'].map((word) => [word, -1]),
-  ...['big', 'large', 'huge', 'giant'].map((word) => [word, 1]),
-]);
+const longest = ({ wdh }) => wdh && Math.max(...wdh);
+const bulk = ({ wdh, thickRel = 1 }) => wdh && (thickRel * Math.cbrt(wdh[0] * wdh[1] * wdh[2])) / Math.max(...wdh);
+const TRAITS = new Map([
+  [['big', 'large', 'huge', 'giant'], longest],
+  [['small', 'little', 'tiny', 'mini', 'short'], (m) => -longest(m)],
+  [['tall', 'high'], ({ wdh }) => wdh?.[2]],
+  [['low'], ({ wdh }) => -wdh?.[2]],
+  [['long'], ({ wdh }) => wdh && Math.max(wdh[0], wdh[1])],
+  [['wide', 'broad'], ({ wdh }) => wdh?.[0]],
+  [['narrow'], ({ wdh }) => -wdh?.[0]],
+  [['flat'], ({ wdh }) => wdh && -wdh[2] / Math.max(wdh[0], wdh[1])],
+  [['bulky', 'chunky', 'thick', 'fat', 'stout'], bulk],
+  [['thin', 'slim', 'skinny', 'slender'], (m) => -bulk(m)],
+].flatMap(([list, of]) => list.map((word) => [word, of])));
 
 let words = { words: {}, tags: {}, colors: {}, models: {} };
 let oldNames = {};
@@ -102,12 +111,14 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
 
   const colorWords = new Map();
   const hexOf = new Map(bands.map((b) => [b.name, b.hex]));
+  const nameColor = (hex, list) => colorWords.set(hex, [...(colorWords.get(hex) ?? []), ...list]);
   for (const [word, names] of Object.entries(words.colors ?? {})) {
     index.set(word, new Map());
-    for (const name of names) {
-      const hex = hexOf.get(name);
-      colorWords.set(hex, [...(colorWords.get(hex) ?? []), word]);
-    }
+    for (const name of names) nameColor(hexOf.get(name), [word]);
+  }
+  for (const [name, hex] of hexOf) {
+    const own = tokens(name);
+    if (!tags.has(name)) nameColor(hex, [own[0], ...joined(own)]);
   }
 
   const alsoRows = Object.entries(words.words).map(([word, list]) => [`-${word}-`, alsoPairs(list)]);
@@ -118,7 +129,7 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
       .map((id) => tokens(tags.get(id)?.name ?? id.slice(id.lastIndexOf('-') + 1)));
     const hints = hint(tags.get(kind)?.description).split(/[,.:;]| or /).map(tokens);
     return [
-      ...best([...all(joined(own), WEIGHT.kindPhrase), ...all(own, WEIGHT.kind), ...all(parents.flat(), WEIGHT.kindAbove)]),
+      ...best([...all(joined(own), WEIGHT.kindPhrase), ...all(own, own.length > 1 ? WEIGHT.kindPart : WEIGHT.kind), ...all(parents.flat(), WEIGHT.kindAbove)]),
       ...best(hints.flatMap((list) => all([...list, ...joined(list)], WEIGHT.kindHint))),
     ];
   });
@@ -149,7 +160,11 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
     field(all(name.slice(0, 1), WEIGHT.firstWord));
     if (model.kind) field(kindPairs(model.kind));
     field(best([...alsoIn(`-${model.name}-${model.kind ?? ''}-`), ...alsoPairs(words.models[id] ?? [])]));
-    field(best((model.tags ?? []).flatMap(tagPairs)));
+    const materials = (model.tags ?? []).filter((tag) => tags.get(tag)?.type === 'material');
+    const share = WEIGHT.mixed + (1 - WEIGHT.mixed) / Math.max(1, materials.length);
+    field(best((model.tags ?? []).flatMap((tag) => (materials.includes(tag)
+      ? tagPairs(tag).map(([token, weight]) => [token, weight * share])
+      : tagPairs(tag)))));
     field(best([model.kit, model.collection].filter(Boolean).flatMap(kitPairs)));
 
     const colors = model.colors ?? [];
@@ -229,16 +244,14 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
     return first?.typo ? first.token : null;
   };
 
-  function sizeScores(word, alone) {
-    const scores = new Map();
-    const named = scoresOf(word, exactly(word));
-    for (const { id, size } of models) {
-      const at = SIZE_ORDER.indexOf(size);
-      const rank = at < 0 ? 0 : SIZE_WORDS.get(word) > 0 ? at : SIZE_ORDER.length - 1 - at;
-      if (alone && rank < 3 && !named.has(id)) continue;
-      scores.set(id, (named.get(id) ?? 0) * WEIGHT.sizeNamed + rank * WEIGHT.size);
-    }
-    return scores;
+  const byId = new Map(models.map((model) => [model.id, model]));
+
+  function placeIn(pool, trait) {
+    const values = new Map([...pool.keys()].map((id) => [id, trait(byId.get(id))]).filter(([, value]) => Number.isFinite(value)));
+    const sorted = [...values.values()].sort((a, b) => a - b);
+    const first = new Map();
+    sorted.forEach((value, at) => { if (!first.has(value)) first.set(value, at / Math.max(1, sorted.length - 1)); });
+    return (id) => first.get(values.get(id)) ?? 0;
   }
 
   function read(text) {
@@ -259,8 +272,8 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
   return function search(text) {
     const { wanted, unwanted, path } = read(text);
     const notes = [];
-    const terms = wanted.map((word) => (SIZE_WORDS.has(word)
-      ? { word, size: true, scores: sizeScores(word, wanted.length === 1) }
+    const terms = wanted.map((word) => (TRAITS.has(word)
+      ? { word, trait: TRAITS.get(word), scores: scoresOf(word, exactly(word)) }
       : { word, fixed: fixOf(word), scores: scoresOf(word) }));
 
     const phrased = new Set();
@@ -273,19 +286,19 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
         if (!exact.length) continue;
         const scores = scoresOf(phrase, exact);
         for (const term of span) {
-          if (!term.size && !term.fixed && expand(term.word)[0]?.typo) term.scores = new Map();
+          if (!term.trait && !term.fixed && expand(term.word)[0]?.typo) term.scores = new Map();
           phrased.add(term);
           for (const [id, score] of scores) term.scores.set(id, Math.max(term.scores.get(id) ?? 0, score));
         }
       }
     }
 
-    const known = terms.filter((term) => term.scores.size);
-    const missing = terms.filter((term) => !term.scores.size && term.word.length > 1);
-    if (!known.length && !missing.length && !unwanted.length) return null;
+    const traits = terms.filter((term) => term.trait);
+    const known = terms.filter((term) => !term.trait && term.scores.size);
+    const missing = terms.filter((term) => !term.trait && !term.scores.size && term.word.length > 1);
+    if (!known.length && !traits.length && !missing.length && !unwanted.length) return null;
 
     for (const term of known) {
-      if (term.size) continue;
       const list = expand(term.word);
       if (term.fixed) notes.push(`${list.slice(0, 2).map((e) => `“${e.token}”`).join(' and ')} for “${term.word}”`);
       else if (list.every((e) => e.meant) && !phrased.has(term)) notes.push(`related to “${term.word}”`);
@@ -294,9 +307,8 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
 
     const count = new Map();
     const scores = new Map();
-    if (!wanted.length) for (const { id } of models) scores.set(id, 0);
-    const relevant = known.some((term) => !term.size) ? known.filter((term) => !term.size) : known;
-    for (const term of relevant) {
+    if (!known.length && !missing.length) for (const { id } of models) scores.set(id, 0);
+    for (const term of known) {
       const rare = Math.log(1 + models.length / term.scores.size);
       for (const [id, score] of term.scores) {
         count.set(id, (count.get(id) ?? 0) + 1);
@@ -305,12 +317,18 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
     }
     const most = Math.max(0, ...count.values());
     for (const [id, hits] of count) if (hits < most) scores.delete(id);
-    if (relevant.length && most < relevant.length) notes.push('no model has all words, closest shown');
+    if (most < known.length) notes.push('no model has all words, closest shown');
 
     for (const word of unwanted) for (const id of scoresOf(word, expand(word).filter((e) => !e.meant)).keys()) scores.delete(id);
+    const shaped = traits.map((term) => ({ named: term.scores, place: placeIn(scores, term.trait) }));
     for (const [id, score] of scores) {
-      const size = known.filter((term) => term.size).reduce((sum, term) => sum + term.scores.get(id), 0);
-      scores.set(id, (score + size) * (1 - WEIGHT.nameLength * Math.min(6, lengths.get(id) - 1)));
+      const shape = shaped.reduce((sum, { named, place }) =>
+        sum + (named.get(id) ?? 0) * WEIGHT.traitNamed + place(id) * WEIGHT.trait, 0);
+      if (!known.length && !shaped.every(({ named, place }) => named.has(id) || place(id) >= WEIGHT.traitAlone)) {
+        scores.delete(id);
+        continue;
+      }
+      scores.set(id, (score + shape) * (1 - WEIGHT.nameLength * Math.min(6, lengths.get(id) - 1)));
     }
     if (scores.has(path)) scores.set(path, Infinity);
     return { scores, note: notes.join(' · ') };
