@@ -28,6 +28,8 @@ People search with other words than the name. `catalog/data/search-words.json` k
 
 A word goes under `words` when it fits every such model, else under `models`. Order does not matter for search. The search boxes on the Catalog, Judge, TBD, NPC and Reject pages all use one search engine, `catalog/app/search.js`, which reads this file next to names, kinds, tags, colours and kits.
 
+Words that are in no name and not in this file, such as breakfast or airport, come from `catalog/build/meaning.json`: a list of common English words with the model names closest in meaning, made by a language model. The page only reads the list. Rebuild it after adding or renaming many models: `pip install fastembed wordfreq better-profanity`, then `python3 catalog/tools/build-meaning.py` and `node catalog/tools/stamp.mjs`. When it links a word wrongly, add the right words above; those rank higher.
+
 ## Check
 
 `node lint/names.mjs` checks every name against these rules. A word we no longer use goes in `names.avoid` in `lint/variables.json`, with the word that replaces it.

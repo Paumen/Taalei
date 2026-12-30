@@ -3,11 +3,11 @@ import { kindChain } from './shared.js?v=a670aa0d82';
 
 const WEIGHT = {
   namePhrase: 14, name: 10, firstWord: 2, kindPhrase: 8, kind: 7, kindAbove: 3, kindHint: 2,
-  alsoPhrase: 8, also: 6, alsoPart: 3, tag: 4, color: 3, kit: 3, size: 8, sizeNamed: 3, nameLength: 0.08,
+  alsoPhrase: 8, also: 6, alsoPart: 3, tag: 4, color: 3, kit: 3, meaning: 5, size: 8, sizeNamed: 3, nameLength: 0.08,
 };
 const GRADE = { exact: 1, stem: 0.95, prefix: 0.8, inside: 0.6, old: 0.5, typo: 0.6 };
 
-const SKIP = new Set(['a', 'an', 'the', 'of', 'with', 'and', 'or', 'for', 'in', 'on', 'to', 'some', 'something', 'thing', 'things']);
+const SKIP = new Set(['a', 'an', 'the', 'of', 'with', 'and', 'or', 'for', 'in', 'on', 'to', 'some', 'something', 'thing', 'things', 'stuff', 'any', 'my']);
 const SHADES = new Set(['light', 'mid', 'dark']);
 const EXCLUDE = new Set(['not', 'without', 'no']);
 const SIZE_ORDER = ['xs', 's', 'm', 'l', 'xl'];
@@ -18,12 +18,14 @@ const SIZE_WORDS = new Map([
 
 let words = { words: {}, tags: {}, colors: {}, models: {} };
 let oldNames = {};
+let meaning = { names: [], words: {} };
 
 export async function loadWords() {
-  const [now, old] = await Promise.all(['../data/search-words.json', '../data/old-names.json']
+  const [now, old, near] = await Promise.all(['../data/search-words.json', '../data/old-names.json', '../build/meaning.json']
     .map((path) => fetch(stamped(new URL(path, import.meta.url).href))));
   if (now.ok) words = await now.json();
   if (old.ok) oldNames = (await old.json()).models;
+  if (near.ok) meaning = await near.json();
 }
 
 const tokens = (text) => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -90,6 +92,7 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
   const oldIndex = new Map();
   const stems = new Map();
   const lengths = new Map();
+  const byBase = new Map();
 
   const put = (into, id, token, weight) => {
     if (!into.has(token)) into.set(token, new Map());
@@ -137,6 +140,9 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
       for (const [token, weight] of pairs) put(index, id, token, weight);
     };
 
+    const base = model.name.replace(/(-(\d+|[a-z]|anim))+$/, '');
+    byBase.set(base, [...(byBase.get(base) ?? []), id]);
+
     const name = tokens(model.name);
     lengths.set(id, name.length);
     field(best([...all(joined(name), WEIGHT.namePhrase), ...all(name, WEIGHT.name)]));
@@ -158,9 +164,22 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
   for (const token of index.keys()) stems.set(stem(token), [...(stems.get(stem(token)) ?? []), token]);
   const vocabulary = [...index.keys()];
 
+  const meantStems = new Map(Object.keys(meaning.words).map((word) => [stem(word), word]));
+
+  function meant(word) {
+    const row = meaning.words[Object.hasOwn(meaning.words, word) ? word : meantStems.get(stem(word))];
+    if (!row) return [];
+    const hits = new Map();
+    for (let i = 0; i < row.length; i += 2) {
+      for (const id of byBase.get(meaning.names[row[i]]) ?? []) hits.set(id, (WEIGHT.meaning * row[i + 1]) / 100);
+    }
+    return hits.size ? [{ hits, grade: 1, meant: true }] : [];
+  }
+
   function closest(word) {
-    if (word.length < 4 || /\d/.test(word)) return [];
-    const max = word.length < 8 ? 1 : 2;
+    if (word.length < 3 || /\d/.test(word)) return [];
+    if (word.length === 3) return vocabulary.filter((t) => t.length === 4 && t[0] === word[0] && typos(word, t, 1) === 1);
+    const max = word.length < 7 ? 1 : 2;
     let least = max + 1;
     let found = [];
     for (const token of vocabulary) {
@@ -180,11 +199,14 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
 
   const expand = memo((word) => {
     const tries = [
-      () => exactly(word),
-      () => (word.length > 1 && !/^\d/.test(word) ? from(vocabulary.filter((t) => t.startsWith(word)), GRADE.prefix) : []),
+      () => {
+        const exact = exactly(word);
+        if (exact.length || word.length < 2 || /^\d/.test(word)) return [...exact, ...meant(word)];
+        return [...from(vocabulary.filter((t) => t.startsWith(word)), GRADE.prefix), ...meant(word)];
+      },
       () => (word.length > 3 ? from(vocabulary.filter((t) => t.includes(word)), GRADE.inside) : []),
       () => from([...oldIndex.keys()].filter((t) => stem(t) === stem(word)), GRADE.old, oldIndex),
-      () => from(closest(word), GRADE.typo).map((e) => ({ ...e, typo: true })),
+      () => from(closest(word), GRADE.typo).map((e) => ({ ...e, typo: true })).sort((a, b) => b.hits.size - a.hits.size),
     ];
     let out = [];
     for (const attempt of tries) {
@@ -201,6 +223,11 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
     }
     return scores;
   }
+
+  const fixOf = (word) => {
+    const [first] = expand(word);
+    return first?.typo ? first.token : null;
+  };
 
   function sizeScores(word, alone) {
     const scores = new Map();
@@ -234,19 +261,19 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
     const notes = [];
     const terms = wanted.map((word) => (SIZE_WORDS.has(word)
       ? { word, size: true, scores: sizeScores(word, wanted.length === 1) }
-      : { word, scores: scoresOf(word) }));
+      : { word, fixed: fixOf(word), scores: scoresOf(word) }));
 
     const phrased = new Set();
     for (let i = 0; i < terms.length; i++) {
       for (const n of [2, 3]) {
         const span = terms.slice(i, i + n);
         if (span.length < n) continue;
-        const phrase = span.map((t) => t.word).join('');
+        const phrase = span.map((t) => t.fixed ?? t.word).join('');
         const exact = exactly(phrase);
         if (!exact.length) continue;
         const scores = scoresOf(phrase, exact);
         for (const term of span) {
-          if (!term.size && expand(term.word)[0]?.typo) term.scores = new Map();
+          if (!term.size && !term.fixed && expand(term.word)[0]?.typo) term.scores = new Map();
           phrased.add(term);
           for (const [id, score] of scores) term.scores.set(id, Math.max(term.scores.get(id) ?? 0, score));
         }
@@ -258,11 +285,10 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
     if (!known.length && !missing.length && !unwanted.length) return null;
 
     for (const term of known) {
-      const typo = !term.size && !phrased.has(term) && expand(term.word).filter((e) => e.typo);
-      if (typo?.length) {
-        const used = typo.sort((a, b) => b.hits.size - a.hits.size).slice(0, 2).map((e) => `“${e.token}”`);
-        notes.push(`${used.join(' and ')} for “${term.word}”`);
-      }
+      if (term.size) continue;
+      const list = expand(term.word);
+      if (term.fixed) notes.push(`${list.slice(0, 2).map((e) => `“${e.token}”`).join(' and ')} for “${term.word}”`);
+      else if (list.every((e) => e.meant) && !phrased.has(term)) notes.push(`related to “${term.word}”`);
     }
     if (missing.length) notes.push(`nothing for ${missing.map((term) => `“${term.word}”`).join(', ')}`);
 
@@ -281,7 +307,7 @@ function buildSearch(models, { tags = new Map(), kits = new Map(), bands = [] })
     for (const [id, hits] of count) if (hits < most) scores.delete(id);
     if (relevant.length && most < relevant.length) notes.push('no model has all words, closest shown');
 
-    for (const word of unwanted) for (const id of scoresOf(word).keys()) scores.delete(id);
+    for (const word of unwanted) for (const id of scoresOf(word, expand(word).filter((e) => !e.meant)).keys()) scores.delete(id);
     for (const [id, score] of scores) {
       const size = known.filter((term) => term.size).reduce((sum, term) => sum + term.scores.get(id), 0);
       scores.set(id, (score + size) * (1 - WEIGHT.nameLength * Math.min(6, lengths.get(id) - 1)));

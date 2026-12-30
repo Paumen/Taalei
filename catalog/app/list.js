@@ -1,5 +1,5 @@
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { loadWords, makeSearch } from './search.js?v=9c4f9cb858';
+import { loadWords, makeSearch } from './search.js?v=6b423de5f6';
 import {
   number, unit, readableBytes, longest, kindChain, rootRank, setKindOrder, modelUrl, foldVariants,
   span, glyph, flatMode, setLighting, wireMode, setWire, watchViewers,

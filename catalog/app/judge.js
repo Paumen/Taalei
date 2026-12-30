@@ -5,7 +5,7 @@ import { renderCommentBox } from './comments.js?v=0f2a4f1457';
 import { isFlagged, setFlag } from './flags.js?v=ef65bd41a7';
 import { setPageParts, downloadExtract, staged, stagedCounts, clearStaged } from './extract.js?v=948dea3f56';
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { loadWords, makeSearch } from './search.js?v=9c4f9cb858';
+import { loadWords, makeSearch } from './search.js?v=6b423de5f6';
 import {
   number, longest, kindParent, kindChain, dimensions, meta,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, TAG_TYPES, lintLevels, lintChecks, lintText, lintPlain, lintView,
