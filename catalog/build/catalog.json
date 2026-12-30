@@ -34172,7 +34172,7 @@
    "name": "TBA",
    "type": "tag",
    "description": "Needs an animation made for it and keeps the moving parts as separate draw calls, so it is exempt from R09; the model itself carries none yet.",
-   "count": 1091
+   "count": 1087
   },
   {
    "id": "contents",
@@ -35589,7 +35589,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 404,
+   "count": 408,
    "derived": true
   }
  ],
@@ -59873,7 +59873,7 @@
   {
    "kit": "dungeon",
    "name": "trap-pendulum",
-   "hash": "8f2960e1fd",
+   "hash": "1633e7c83c",
    "kind": "device-mechanical-contraption-trap",
    "size": "l",
    "wdh": [
@@ -59886,7 +59886,7 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 15824,
+   "bytes": 17564,
    "vtx": 491,
    "grounded": true,
    "centered": true,
@@ -59906,10 +59906,14 @@
     "#7a8491"
    ],
    "tags": [
+    "animation",
     "metal-iron-mid",
     "metal-steel",
-    "mounted",
-    "tba"
+    "mounted"
+   ],
+   "anim": [
+    "swing",
+    "sway"
    ],
    "thickRel": 0.63
   },
@@ -125590,7 +125594,7 @@
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "spring-horse-b",
-   "hash": "a9b340b1b8",
+   "hash": "be71fefc14",
    "kind": "sports-play-playground",
    "size": "m",
    "wdh": [
@@ -125603,7 +125607,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 38180,
+   "bytes": 9988,
    "vtx": 1271,
    "grounded": true,
    "centered": true,
@@ -125629,11 +125633,16 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "isa",
     "metal-steel",
     "modern",
-    "plastic",
-    "tba"
+    "plastic"
+   ],
+   "anim": [
+    "rock",
+    "wobble",
+    "bounce"
    ],
    "variant": "isa-playground/spring-horse",
    "recolourOf": "isa-playground/spring-horse",
@@ -125643,7 +125652,7 @@
    "kit": "isa-playground",
    "collection": "isa-tt",
    "name": "spring-horse",
-   "hash": "58fbcb8a4c",
+   "hash": "673aa1b51b",
    "kind": "sports-play-playground",
    "size": "m",
    "wdh": [
@@ -125656,7 +125665,7 @@
    "mat": 1,
    "bands": 5,
    "calls": 1,
-   "bytes": 38180,
+   "bytes": 9988,
    "vtx": 1271,
    "grounded": true,
    "centered": true,
@@ -125682,11 +125691,16 @@
     "#f1a63b"
    ],
    "tags": [
+    "animation",
     "isa",
     "metal-steel",
     "modern",
-    "plastic",
-    "tba"
+    "plastic"
+   ],
+   "anim": [
+    "rock",
+    "wobble",
+    "bounce"
    ],
    "variant": "isa-playground/spring-horse",
    "thickRel": 0.96
@@ -341521,7 +341535,7 @@
   {
    "kit": "mint",
    "name": "rocking-cradle-wood",
-   "hash": "3bf639325d",
+   "hash": "e00476a728",
    "kind": "householdfurnishing-furniture-bed",
    "size": "m",
    "wdh": [
@@ -341534,7 +341548,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 46992,
+   "bytes": 48428,
    "vtx": 1608,
    "grounded": true,
    "centered": true,
@@ -341557,10 +341571,13 @@
     "#dbd0b5"
    ],
    "tags": [
-    "tba",
+    "animation",
     "textile-cloth-dark",
     "textile-cloth-light",
     "wood-light"
+   ],
+   "anim": [
+    "rock"
    ],
    "thickRel": 0.52
   },
