@@ -3758,7 +3758,7 @@
    },
    "kitCheck": {
     "factor": 1.01,
-    "kinds": 66
+    "kinds": 67
    }
   },
   {
@@ -31304,8 +31304,15 @@
    "id": "device-householdappliance-heating",
    "name": "Heating",
    "type": "kind",
-   "description": "Climate: radiators, air conditioners, fans, smoke detectors.",
-   "count": 14
+   "description": "Power: some. Climate: radiators, air conditioners, smoke detectors. Not: fans (→ device-householdappliance-fan).",
+   "count": 7
+  },
+  {
+   "id": "device-householdappliance-fan",
+   "name": "Fan",
+   "type": "kind",
+   "description": "Power: always. Moves air with turning blades: ceiling fan, desk fan, ventilation fan. Not: hand fans (→ actor-worn), extractor hoods (→ device-householdappliance-extractor).",
+   "count": 7
   },
   {
    "id": "device-householdappliance-laundry",
@@ -34267,10 +34274,10 @@
   },
   {
    "id": "modern",
-   "name": "Modern",
+   "name": "Modern tech",
    "type": "tech",
-   "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, with a kind under kinds, or with both the tag and a kind under the kind of a pair; the models list holds the rest by hand.",
-   "count": 2127
+   "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, or with a kind under kinds or under a kind whose description starts with \"Power: always\"; the models list holds the rest by hand.",
+   "count": 2149
   },
   {
    "id": "storeys-0-5",
@@ -34416,7 +34423,7 @@
    "id": "style-modern",
    "name": "Modern",
    "type": "attribute",
-   "description": "Building style. About 1930 to now: plain walls, large panes, offices, apartments, suburban houses, factories. Gives Tech Modern.",
+   "description": "Building style. About 1930 to now: plain walls, large panes, offices, apartments, suburban houses, factories. Gives Modern tech.",
    "count": 90,
    "kinds": [
     "building-whole"
@@ -34426,7 +34433,7 @@
    "id": "style-scifi",
    "name": "Sci-fi",
    "type": "attribute",
-   "description": "Building style. Future and space: domes, pods, hangars, base modules. Gives Tech Modern.",
+   "description": "Building style. Future and space: domes, pods, hangars, base modules. Gives Modern tech.",
    "count": 21,
    "kinds": [
     "building-whole"
@@ -35912,6 +35919,7 @@
   "device-consumerelectronics-stagelight",
   "device-householdappliance",
   "device-householdappliance-extractor",
+  "device-householdappliance-fan",
   "device-householdappliance-fridge",
   "device-householdappliance-heating",
   "device-householdappliance-kitchen",
@@ -37383,6 +37391,12 @@
    "high.max": 8,
    "longest.min": 0.4,
    "longest.max": 0.6,
+   "tpu.max": 10000
+  },
+  "device-householdappliance-fan": {
+   "high.max": 8,
+   "longest.min": 0.2,
+   "longest.max": 0.8,
    "tpu.max": 10000
   },
   "device-householdappliance-fridge": {
@@ -41176,8 +41190,7 @@
     "modern",
     "mounted",
     "plastic"
-   ],
-   "thickRel": 2.22
+   ]
   },
   {
    "kit": "3dm-city",
@@ -42994,6 +43007,7 @@
    "tags": [
     "3dm",
     "metal-iron-dark",
+    "modern",
     "scale-big",
     "special"
    ],
@@ -78141,7 +78155,7 @@
    "collection": "fs-buildings",
    "name": "ceiling-fan-1",
    "hash": "0d469e6534",
-   "kind": "device-householdappliance-heating",
+   "kind": "device-householdappliance-fan",
    "size": "m",
    "wdh": [
     0.729,
@@ -78187,15 +78201,14 @@
    "anim": [
     "spin"
    ],
-   "variant": "fs-house/ceiling-fan-1",
-   "thickRel": 0.64
+   "variant": "fs-house/ceiling-fan-1"
   },
   {
    "kit": "fs-house",
    "collection": "fs-buildings",
    "name": "ceiling-fan-2",
    "hash": "e6478490d4",
-   "kind": "device-householdappliance-heating",
+   "kind": "device-householdappliance-fan",
    "size": "m",
    "wdh": [
     0.55,
@@ -78244,8 +78257,7 @@
    "anim": [
     "spin"
    ],
-   "variant": "fs-house/ceiling-fan-1",
-   "thickRel": 0.7
+   "variant": "fs-house/ceiling-fan-1"
   },
   {
    "kit": "fs-house",
@@ -79303,7 +79315,8 @@
     "fs",
     "glass-clear",
     "metal-iron-mid",
-    "metal-steel"
+    "metal-steel",
+    "modern"
    ],
    "anim": [
     "open",
@@ -106884,7 +106897,7 @@
    "kit": "household",
    "name": "ceiling-fan",
    "hash": "641b2d23fc",
-   "kind": "device-householdappliance-heating",
+   "kind": "device-householdappliance-fan",
    "size": "m",
    "wdh": [
     0.565,
@@ -106920,13 +106933,13 @@
     "animation",
     "ct",
     "metal-steel",
+    "modern",
     "mounted",
     "wood-dark"
    ],
    "anim": [
     "spin"
-   ],
-   "thickRel": 0.75
+   ]
   },
   {
    "kit": "household",
@@ -109669,6 +109682,7 @@
     "ipoly",
     "metal-iron-dark",
     "metal-steel",
+    "modern",
     "mounted",
     "special-emissive",
     "tba"
@@ -109852,6 +109866,7 @@
     "ipoly",
     "metal-iron-dark",
     "metal-steel",
+    "modern",
     "mounted",
     "special-emissive",
     "tba"
@@ -109902,6 +109917,7 @@
     "ipoly",
     "metal-iron-dark",
     "metal-steel",
+    "modern",
     "special-emissive",
     "tba"
    ],
@@ -109951,6 +109967,7 @@
     "ipoly",
     "metal-iron-dark",
     "metal-steel",
+    "modern",
     "mounted",
     "special-emissive",
     "tba"
@@ -110000,6 +110017,7 @@
     "ipoly",
     "metal-iron-dark",
     "metal-steel",
+    "modern",
     "mounted",
     "special-emissive",
     "tba"
@@ -217196,7 +217214,7 @@
    "kit": "ken-furniture",
    "name": "ceiling-fan",
    "hash": "1916493f22",
-   "kind": "device-householdappliance-heating",
+   "kind": "device-householdappliance-fan",
    "size": "m",
    "wdh": [
     0.49,
@@ -217233,14 +217251,14 @@
     "animation",
     "ken",
     "metal-steel",
+    "modern",
     "mounted",
     "special-emissive",
     "wood-mid"
    ],
    "anim": [
     "spin"
-   ],
-   "thickRel": 0.9
+   ]
   },
   {
    "kit": "ken-furniture",
@@ -246266,6 +246284,7 @@
     "ken",
     "metal-iron-dark",
     "metal-steel",
+    "modern",
     "stone-masonry-dark",
     "wood-mid"
    ],
@@ -246316,6 +246335,7 @@
     "ken",
     "metal-iron-dark",
     "metal-steel",
+    "modern",
     "stone-masonry-dark",
     "wood-mid"
    ],
@@ -246366,6 +246386,7 @@
     "ken",
     "metal-iron-dark",
     "metal-steel",
+    "modern",
     "stone-masonry-dark",
     "wood-mid"
    ],
@@ -246413,6 +246434,7 @@
    "tags": [
     "ken",
     "metal-iron-dark",
+    "modern",
     "stone-masonry-dark",
     "wood-mid"
    ],
@@ -246460,6 +246482,7 @@
    "tags": [
     "ken",
     "metal-iron-dark",
+    "modern",
     "stone-masonry-dark",
     "wood-mid"
    ],
@@ -246507,6 +246530,7 @@
    "tags": [
     "ken",
     "metal-iron-dark",
+    "modern",
     "stone-masonry-dark",
     "wood-mid"
    ],
@@ -246551,6 +246575,7 @@
     "comp",
     "ken",
     "metal-iron-dark",
+    "modern",
     "mounted"
    ],
    "variant": "ken-roads/electricity-wires"
@@ -246594,6 +246619,7 @@
     "comp",
     "ken",
     "metal-iron-dark",
+    "modern",
     "mounted"
    ],
    "variant": "ken-roads/electricity-wires"
@@ -284378,7 +284404,7 @@
    "kit": "lpa-home",
    "name": "ceiling-fan",
    "hash": "ed1d21185a",
-   "kind": "device-householdappliance-heating",
+   "kind": "device-householdappliance-fan",
    "size": "m",
    "wdh": [
     0.712,
@@ -284414,13 +284440,13 @@
     "animation",
     "lpa",
     "metal-steel",
+    "modern",
     "mounted",
     "wood-dark"
    ],
    "anim": [
     "spin"
-   ],
-   "thickRel": 0.64
+   ]
   },
   {
    "kit": "lpa-home",
@@ -284974,7 +285000,7 @@
    "kit": "lpa-home",
    "name": "fan",
    "hash": "963edf7eb2",
-   "kind": "device-householdappliance-heating",
+   "kind": "device-householdappliance-fan",
    "size": "m",
    "wdh": [
     0.308,
@@ -285014,8 +285040,7 @@
    ],
    "anim": [
     "spin"
-   ],
-   "thickRel": 1.1
+   ]
   },
   {
    "kit": "lpa-home",
@@ -286081,8 +286106,7 @@
     "metal-steel",
     "mounted"
    ],
-   "variant": "lpa-home/radiator-1",
-   "thickRel": 2.2
+   "variant": "lpa-home/radiator-1"
   },
   {
    "kit": "lpa-home",
@@ -286124,8 +286148,7 @@
     "metal-steel",
     "mounted"
    ],
-   "variant": "lpa-home/radiator-1",
-   "thickRel": 1.75
+   "variant": "lpa-home/radiator-1"
   },
   {
    "kit": "lpa-home",
@@ -327747,8 +327770,7 @@
     "modern",
     "mounted",
     "plastic"
-   ],
-   "thickRel": 1.66
+   ]
   },
   {
    "kit": "m3-base",
@@ -355142,6 +355164,7 @@
    "tags": [
     "metal-iron-dark",
     "metal-steel",
+    "modern",
     "mounted",
     "pm",
     "special-emissive"
@@ -363724,8 +363747,7 @@
     "plastic",
     "qua"
    ],
-   "variant": "quat-cyberpunk/air-conditioner",
-   "thickRel": 2.3
+   "variant": "quat-cyberpunk/air-conditioner"
   },
   {
    "kit": "quat-cyberpunk",
@@ -384176,7 +384198,7 @@
    "kit": "quat-megakit",
    "name": "fan-small",
    "hash": "af34bd8d63",
-   "kind": "device-householdappliance-heating",
+   "kind": "device-householdappliance-fan",
    "size": "m",
    "wdh": [
     0.755,
@@ -384214,8 +384236,7 @@
     "plastic",
     "qua",
     "space"
-   ],
-   "thickRel": 0.78
+   ]
   },
   {
    "kit": "quat-megakit",
@@ -475461,6 +475482,7 @@
     "glass-mirror",
     "hero",
     "metal-steel",
+    "modern",
     "mounted",
     "taalei"
    ],
@@ -475594,6 +475616,7 @@
     "metal-iron-dark",
     "metal-iron-mid",
     "metal-steel",
+    "modern",
     "taalei",
     "tba"
    ],
@@ -475647,6 +475670,7 @@
     "hero",
     "metal-gold",
     "metal-iron-dark",
+    "modern",
     "taalei",
     "tba",
     "wood-dark",
