@@ -27,7 +27,7 @@ export const BRONKITS = [
   { map: 'Modular Village', naam: 'Modular Village', kit: 'fs-town', source: 'fs', formaat: 'obj' },
   { map: 'modular_terrain_collection', naam: 'Modular Terrain Collection', kit: 'fs-terrain', source: 'fs', formaat: 'obj' },
 
-  { map: 'PropsLite_FBX', naam: 'Medieval Props Lite', kit: 'props', source: 'just', formaat: 'fbx' },
+  { map: 'PropsLite_FBX', naam: 'Medieval Props Lite', kit: 'props', source: 'just', formaat: 'glb' },
   { map: 'Rocks', naam: 'Rocks', kit: 'rocks', source: 'almighty', formaat: 'fbx', splitsPerMesh: true },
   { map: 'ocean', naam: 'Ocean', kit: 'quat-ocean', source: 'qua', formaat: 'fbx' },
   { map: 'Taalei_Orcas', naam: 'Taalei Orcas', kit: 'quat-ocean', formaat: 'glb' },
