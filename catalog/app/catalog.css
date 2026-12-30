@@ -989,7 +989,22 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
   white-space: nowrap;
 }
 
-.kop > .bouwstempel { margin-left: auto; }
+.search-box {
+  flex: 1 1 200px;
+  min-width: 0;
+  height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--lijn);
+  border-radius: 999px;
+  background: var(--kaart);
+  color: inherit;
+  font: inherit;
+  font-size: 16px;
+}
+
+.search-box::placeholder { color: var(--inkt-zacht); font-size: 13px; }
+.search-box:hover { border-color: var(--accent); }
+.search-box:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 
 .bouwstempel[hidden] { display: none; }
 

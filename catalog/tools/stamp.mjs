@@ -9,8 +9,8 @@ const APP_DIR = join(ROOT, 'catalog', 'app');
 const DATA = [
   'catalog/build/catalog.json', 'catalog/build/catalog-list.json', 'catalog/build/catalog-facts.json', 'catalog/build/thumbs.json', 'catalog/build/scale-groups.json',
   'catalog/build/size-curves.json', 'catalog/build/tbd.json', 'catalog/build/reject.json',
-  'catalog/build/npc.json', 'catalog/build/packs.json',
-  'catalog/data/search-words.json',
+  'catalog/build/meaning.json', 'catalog/build/npc.json', 'catalog/build/packs.json',
+  'catalog/data/search-words.json', 'catalog/data/old-names.json',
   'lint/kinds.json', 'lint/measures.json', 'lint/variables.json',
 ];
 
