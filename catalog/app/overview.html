@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Taaleiland — Overview: kits and kinds</title>
-<meta name="description" content="Every kit with its source, licence, scale, shading and size curve, and the kinds tree with its counts, limits, lint rules and exceptions.">
-<meta name="catalogus-versie" content="2c2f1ceee7">
-<meta name="catalogus-hashes" content="catalog.json:c05204d43c catalog-list.json:cd63d234c0 catalog-facts.json:0decc77f26 thumbs.json:91cb22710c scale-groups.json:8f44179db3 size-curves.json:5c3b35b41d tbd.json:21bfaebbc9 reject.json:96137f3433 npc.json:55a2b46d9d packs.json:d34021529a search-words.json:f44d373a64 kinds.json:f48e169e88 measures.json:4cf7a6d9ac variables.json:1e09e87bf7">
-<meta name="catalogus-gebouwd" content="2026-12-30T12:42:15Z">
+<title>Taaleiland — Overview: kits, artists and kinds</title>
+<meta name="description" content="Every kit with its source, licence, scale, shading and size curve, the models per artist and top-level kind, and the kinds tree with its counts, limits, lint rules and exceptions.">
+<meta name="catalogus-versie" content="ea93a07e8e">
+<meta name="catalogus-hashes" content="catalog.json:c7c35c6f4c catalog-list.json:9766d6d7d1 catalog-facts.json:0decc77f26 thumbs.json:91cb22710c scale-groups.json:4df9612d62 size-curves.json:5c3b35b41d tbd.json:21bfaebbc9 reject.json:96137f3433 npc.json:55a2b46d9d packs.json:d34021529a search-words.json:f44d373a64 kinds.json:f48e169e88 measures.json:4cf7a6d9ac variables.json:1e09e87bf7">
+<meta name="catalogus-gebouwd" content="2026-12-30T13:38:49Z">
 <link rel="stylesheet" href="catalog.css?v=ea394678ad"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
 <style>
 :root{--pill:#ece4d8; --rand:#e2d8c9; --lin:#3d6f8e}
@@ -29,6 +29,24 @@ th[aria-sort="ascending"] button::after{content:" ▲"}
 th[aria-sort="descending"] button::after{content:" ▼"}
 td.n,th.n{text-align:right}
 td.wrapt{white-space:normal;min-width:160px;max-width:320px}
+.unit{display:flex;gap:4px;align-items:center;margin:0 0 4px}
+.unit button{appearance:none;border:1px solid var(--rand);border-radius:8px;background:none;color:inherit;font:inherit;padding:5px 9px;cursor:pointer}
+.unit button[aria-pressed="true"]{background:var(--pill);font-weight:600}
+.unit button:focus-visible{outline:2px solid var(--lin);outline-offset:1px}
+.unit small{margin-left:4px;font-size:11px}
+#artists{width:auto;font-size:11.5px}
+#artists th,#artists td{padding:1px;border:0;vertical-align:middle}
+#artists th{vertical-align:bottom;text-transform:none;letter-spacing:0}
+#artists th.n button{display:flex;flex-direction:column;align-items:center;gap:3px;margin:auto}
+#artists th .up{writing-mode:vertical-rl;transform:rotate(180deg)}
+#artists th .kind-icon{width:15px;height:15px}
+#artists th[aria-sort] button{color:var(--accent);font-weight:700}
+#artists th[aria-sort] button::after{content:none}
+#artists :is(th,td):first-child{position:sticky;left:0;z-index:1;background:var(--papier);width:92px;min-width:92px;white-space:normal;overflow-wrap:anywhere;line-height:1.15}
+#artists td:nth-child(2){padding-right:4px;font-weight:600}
+#artists td:nth-child(n+3){text-align:center;min-width:24px}
+#artists tbody tr:first-child{font-weight:600}
+.heat{display:block;padding:3px 0;border-radius:4px;background:color-mix(in srgb,var(--accent) var(--heat),var(--papier))}
 .muted{color:var(--inkt-zacht)}
 .extra{color:var(--inkt-zacht);font-size:11px;margin-left:3px}
 a{color:inherit}
@@ -103,12 +121,18 @@ a{color:inherit}
 <main class="overzicht">
   <div class="tabs" role="tablist">
     <button id="tab-kits" role="tab" aria-controls="panel-kits" aria-selected="true">Kits</button>
+    <button id="tab-artists" role="tab" aria-controls="panel-artists" aria-selected="false">Artists</button>
     <button id="tab-kinds" role="tab" aria-controls="panel-kinds" aria-selected="false">Kinds</button>
     <span class="telling" id="telling"></span>
   </div>
 
   <section id="panel-kits" role="tabpanel" aria-labelledby="tab-kits">
     <div class="wrap"><table id="kits"></table></div>
+  </section>
+
+  <section id="panel-artists" role="tabpanel" aria-labelledby="tab-artists" hidden>
+    <p class="unit" id="artist-unit"><button type="button" data-unit="models" aria-pressed="true">Models</button><button type="button" data-unit="share" aria-pressed="false">% of artist</button><small class="muted">Stronger colour: larger share of the artist's models</small></p>
+    <div class="wrap"><table id="artists"></table></div>
   </section>
 
   <section id="panel-kinds" role="tabpanel" aria-labelledby="tab-kinds" hidden>
@@ -118,6 +142,6 @@ a{color:inherit}
 </main>
 
 <script src="bouwstempel.js?v=44af05e814" type="module"></script>
-<script src="overview.js?v=5323a0732c" type="module"></script>
+<script src="overview.js?v=3bbc4f4c8e" type="module"></script>
 </body>
 </html>

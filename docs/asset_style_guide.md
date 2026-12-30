@@ -241,7 +241,7 @@ The kind tree, how it may change and how a model gets its kind: `docs/kinds.md` 
 
 | id | when | except | subject | assert | value |
 |---|---|---|---|---|---|
-| `T03` | `*` | — | `tags` | is | the artist tag from the kit, only for artists with several kits adopted |
+| `T03` | `*` | — | `tags` | is | the artist tag from the kit, for every artist who is known |
 | `T04` | `tag:plural` | — | model | is | several instances of one thing in one model |
 | `T05` | `mat:special` | — | `reasons` of the tag in `catalog/data/tags.json` | has | the model, with the band and why |
 | `T07` | `kind:building-whole` | — | `storeys` | is | the storeys read from the model, in steps of 0.5; mandatory, and the only size a building is held to |
