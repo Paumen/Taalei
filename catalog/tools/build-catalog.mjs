@@ -312,6 +312,7 @@ const SOURCES = [
   { id: 'visions', name: 'Visions Mind', description: 'Kits from Visions Mind (visionsmind.itch.io).' },
   { id: 'cc0ga', name: 'CC0 Game Assets', description: 'Kits from CC0 Game Assets (cc0gameassets.itch.io).' },
   { id: 'newc', name: 'Newc42', description: 'Kits from Newc42 (newc-42.itch.io).' },
+  { id: 'fors', name: 'Forsunka', description: 'Kits from Forsunka (forsunka.itch.io).' },
 ];
 
 function readSourcePerKit() {
