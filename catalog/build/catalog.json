@@ -34197,7 +34197,7 @@
    "name": "TBA",
    "type": "tag",
    "description": "Needs an animation made for it and keeps the moving parts as separate draw calls, so it is exempt from R09; the model itself carries none yet.",
-   "count": 1087
+   "count": 1081
   },
   {
    "id": "contents",
@@ -35614,7 +35614,7 @@
    "name": "Animation",
    "type": "tag",
    "description": "Carries an animation clip in the .glb: things that open, flip or turn. Exempt from R07 and R09, so its moving parts may be transparent and draw separately. Derived from the models themselves, so not tracked in catalog/data/tags.json.",
-   "count": 408,
+   "count": 414,
    "derived": true
   }
  ],
@@ -198718,7 +198718,7 @@
   {
    "kit": "ken-castle",
    "name": "siege-ballista",
-   "hash": "b022bc7fd7",
+   "hash": "bde161ae7b",
    "kind": "device-mechanical-siege",
    "size": "xl",
    "wdh": [
@@ -198731,12 +198731,12 @@
    "mat": 1,
    "bands": 5,
    "calls": 5,
-   "bytes": 33496,
+   "bytes": 42616,
    "vtx": 978,
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
-   "minTube": 0.0278,
+   "minTube": 0.0277,
    "minWall": 0.0062,
    "thick": 0.0771,
    "avgTri": 0.00606,
@@ -198758,13 +198758,17 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-iron-dark",
-    "tba",
     "textile-cloth-dark",
     "textile-rope",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "fire",
+    "roll"
    ],
    "variant": "ken-castle/siege-ballista",
    "thickRel": 0.95
@@ -198929,7 +198933,7 @@
   {
    "kit": "ken-castle",
    "name": "siege-ram",
-   "hash": "878dbed81a",
+   "hash": "cb1b119edf",
    "kind": "device-mechanical-siege",
    "size": "xl",
    "wdh": [
@@ -198942,7 +198946,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 5,
-   "bytes": 51472,
+   "bytes": 54188,
    "vtx": 1618,
    "grounded": true,
    "centered": true,
@@ -198965,12 +198969,16 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "hero",
     "ken",
     "metal-iron-dark",
-    "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "ram",
+    "roll"
    ],
    "variant": "ken-castle/siege-ram",
    "thickRel": 1.5
@@ -199027,7 +199035,7 @@
   {
    "kit": "ken-castle",
    "name": "siege-tower",
-   "hash": "8da8b95a27",
+   "hash": "0115187f64",
    "kind": "device-mechanical-siege",
    "size": "xl",
    "wdh": [
@@ -199040,7 +199048,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 4,
-   "bytes": 74860,
+   "bytes": 77064,
    "vtx": 2539,
    "grounded": true,
    "centered": true,
@@ -199063,11 +199071,15 @@
     "#dbd0b5"
    ],
    "tags": [
+    "animation",
     "ken",
     "metal-iron-dark",
-    "tba",
     "textile-cloth-light",
     "wood-dark"
+   ],
+   "anim": [
+    "ramp",
+    "roll"
    ],
    "variant": "ken-castle/siege-tower",
    "thickRel": 0.81
@@ -286833,7 +286845,7 @@
   {
    "kit": "lpa-weapons",
    "name": "ballista",
-   "hash": "25141a53e0",
+   "hash": "e2032c2eaa",
    "kind": "device-mechanical-siege",
    "size": "xl",
    "wdh": [
@@ -286845,8 +286857,8 @@
    "tpu": 175,
    "mat": 1,
    "bands": 4,
-   "calls": 9,
-   "bytes": 53060,
+   "calls": 11,
+   "bytes": 71872,
    "vtx": 1564,
    "grounded": true,
    "centered": true,
@@ -286860,8 +286872,8 @@
    "vpt": 1.38,
    "cells": [
     "1,0",
-    "6,1",
     "14,2",
+    "6,1",
     "2,0"
    ],
    "colors": [
@@ -286871,12 +286883,16 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "lpa",
     "metal-iron-dark",
-    "tba",
     "textile-rope",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "fire",
+    "roll"
    ],
    "thickRel": 0.92
   },
@@ -286926,7 +286942,7 @@
   {
    "kit": "lpa-weapons",
    "name": "battering-ram",
-   "hash": "e046cc5d0d",
+   "hash": "195955d432",
    "kind": "device-mechanical-siege",
    "size": "xl",
    "wdh": [
@@ -286939,7 +286955,7 @@
    "mat": 1,
    "bands": 3,
    "calls": 8,
-   "bytes": 135360,
+   "bytes": 141720,
    "vtx": 4713,
    "grounded": true,
    "centered": true,
@@ -286962,11 +286978,15 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "lpa",
     "metal-iron-dark",
-    "tba",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "ram",
+    "roll"
    ],
    "thickRel": 1.47
   },
@@ -288355,7 +288375,7 @@
   {
    "kit": "lpa-weapons",
    "name": "siege-tower",
-   "hash": "041473baf2",
+   "hash": "ff6f70386d",
    "kind": "device-mechanical-siege",
    "size": "xl",
    "wdh": [
@@ -288368,7 +288388,7 @@
    "mat": 1,
    "bands": 4,
    "calls": 6,
-   "bytes": 89168,
+   "bytes": 94244,
    "vtx": 3008,
    "grounded": true,
    "centered": true,
@@ -288393,12 +288413,16 @@
     "#9e6d44"
    ],
    "tags": [
+    "animation",
     "lpa",
     "metal-iron-dark",
-    "tba",
     "textile-rope",
     "wood-dark",
     "wood-mid"
+   ],
+   "anim": [
+    "ramp",
+    "roll"
    ],
    "thickRel": 0.72
   },
