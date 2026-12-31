@@ -28680,7 +28680,7 @@
    "name": "Iron mid",
    "type": "material",
    "description": "Wrought iron forge work: hoops, straps, fittings, chain, nails, lantern frames.",
-   "count": 632,
+   "count": 641,
    "parent": "metal"
   },
   {
@@ -28696,7 +28696,7 @@
    "name": "Steel",
    "type": "material",
    "description": "Steel: blades, armour, tableware, tools, and painted or bare metal no other subtype fits.",
-   "count": 2628,
+   "count": 2633,
    "parent": "metal"
   },
   {
@@ -28704,7 +28704,7 @@
    "name": "Steel painted",
    "type": "material",
    "description": "Painted steel: land vehicles, household appliances and bulk containers.",
-   "count": 48,
+   "count": 156,
    "parent": "metal"
   },
   {
@@ -29109,7 +29109,7 @@
    "name": "Plastic",
    "type": "material",
    "description": "Moulded plastic: coolers, traffic cones, toys, casings, inflatables.",
-   "count": 1913,
+   "count": 1806,
    "parent": "polymer"
   },
   {
@@ -33385,7 +33385,7 @@
    "name": "Box",
    "type": "kind",
    "description": "Rigid box or crate, closed or caged.",
-   "count": 245
+   "count": 244
   },
   {
    "id": "container-bulkcontainer-box-chest",
@@ -33399,7 +33399,7 @@
    "name": "Crate",
    "type": "kind",
    "description": "crate, box, case",
-   "count": 140
+   "count": 139
   },
   {
    "id": "container-bulkcontainer-box-crate-cube",
@@ -33427,7 +33427,7 @@
    "name": "Futuristic crate",
    "type": "kind",
    "description": "Futuristic cargo pod, supply crate or canister.",
-   "count": 27
+   "count": 26
   },
   {
    "id": "container-bulkcontainer-box-crate-produce",
@@ -33511,7 +33511,7 @@
    "name": "Gas cylinder",
    "type": "kind",
    "description": "gas cylinder, vat, gas tank, propane tank, gas bottle, gas canister",
-   "count": 13
+   "count": 14
   },
   {
    "id": "container-bulkcontainer-trough",
@@ -34126,7 +34126,7 @@
    "name": "Modern tech",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, or with a kind under kinds or under a kind whose description starts with \"Power: always\"; the models list holds the rest by hand.",
-   "count": 2395
+   "count": 2347
   },
   {
    "id": "storeys-0-5",
@@ -41229,8 +41229,7 @@
    "tags": [
     "3dm",
     "metal-iron-mid",
-    "modern",
-    "plastic",
+    "metal-painted",
     "tba"
    ],
    "lint": [
@@ -43379,11 +43378,10 @@
    ],
    "tags": [
     "3dm",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
-   "thickRel": 1.11
+   "thickRel": 1.05
   },
   {
    "kit": "3dm-industrial",
@@ -43425,8 +43423,7 @@
    "tags": [
     "3dm",
     "metal-iron-mid",
-    "modern",
-    "plastic"
+    "metal-painted"
    ],
    "thickRel": 1.02
   },
@@ -43750,12 +43747,12 @@
    "tags": [
     "3dm",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rubber"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.92
   },
   {
    "kit": "3dm-industrial-2",
@@ -44509,8 +44506,7 @@
    "tags": [
     "3dm",
     "metal-iron-mid",
-    "modern",
-    "plastic",
+    "metal-painted",
     "space"
    ],
    "thickRel": 1.07
@@ -44697,7 +44693,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 1.03
+   "thickRel": 1.06
   },
   {
    "kit": "3dm-scifi",
@@ -56679,8 +56675,7 @@
     "animation",
     "mab",
     "metal-steel",
-    "modern",
-    "plastic"
+    "modern"
    ],
    "anim": [
     "open",
@@ -59017,9 +59012,9 @@
     "animation",
     "glass-clear",
     "mab",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic"
+    "modern"
    ],
    "anim": [
     "open",
@@ -59068,9 +59063,10 @@
    ],
    "tags": [
     "mab",
+    "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "tba"
    ]
   },
@@ -107502,9 +107498,9 @@
    "tags": [
     "glass-clear",
     "grab",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "wood-dark"
    ],
    "thickRel": 0.88
@@ -107512,7 +107508,7 @@
   {
    "kit": "grab3d",
    "name": "coffee-grinder",
-   "hash": "bd8eae58ef",
+   "hash": "75d7e663e8",
    "kind": "device-householdappliance-kitchen",
    "size": "s",
    "wdh": [
@@ -107523,9 +107519,9 @@
    "tris": 1747,
    "tpu": 5093,
    "mat": 1,
-   "bands": 5,
+   "bands": 4,
    "calls": 1,
-   "bytes": 74228,
+   "bytes": 58776,
    "vtx": 1949,
    "grounded": true,
    "centered": true,
@@ -107537,14 +107533,12 @@
    "pieces": 41,
    "vpt": 1.12,
    "cells": [
-    "4,2",
+    "8,0",
     "5,2",
     "2,0",
-    "8,0",
     "3,2"
    ],
    "colors": [
-    "#1564a4",
     "#713e14",
     "#7b3425",
     "#b5d5e3",
@@ -107553,6 +107547,7 @@
    "tags": [
     "glass-clear",
     "grab",
+    "metal-painted",
     "modern",
     "plastic",
     "wood-dark"
@@ -109709,9 +109704,9 @@
    "tags": [
     "grab",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic"
+    "modern"
    ],
    "thickRel": 0.63
   },
@@ -110464,9 +110459,9 @@
    "tags": [
     "grab",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "wood-dark"
    ]
   },
@@ -111606,9 +111601,9 @@
    "tags": [
     "grab",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "wood-mid"
    ],
    "thickRel": 0.44
@@ -113338,7 +113333,7 @@
   {
    "kit": "grab3d",
    "name": "industrial-fan",
-   "hash": "593e404aa7",
+   "hash": "5a0012392a",
    "kind": "device-householdappliance-fan",
    "size": "l",
    "wdh": [
@@ -113364,20 +113359,21 @@
    "pieces": 35,
    "vpt": 1.07,
    "cells": [
-    "3,1",
+    "8,0",
     "15,3",
     "6,1",
     "6,0"
    ],
    "colors": [
     "#3a3e4b",
-    "#66852a",
     "#7a8491",
+    "#7b3425",
     "#f1a63b"
    ],
    "tags": [
     "grab",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
     "plastic"
@@ -115124,7 +115120,7 @@
   {
    "kit": "grab3d",
    "name": "microcar",
-   "hash": "596475f988",
+   "hash": "8ac530508d",
    "kind": "infra-vehicle-land-car",
    "size": "l",
    "wdh": [
@@ -115137,7 +115133,7 @@
    "mat": 1,
    "bands": 7,
    "calls": 1,
-   "bytes": 91464,
+   "bytes": 72796,
    "vtx": 2351,
    "grounded": true,
    "centered": true,
@@ -115150,7 +115146,7 @@
    "pieces": 40,
    "vpt": 0.95,
    "cells": [
-    "3,1",
+    "1,1",
     "6,1",
     "15,3",
     "3,2",
@@ -115159,8 +115155,8 @@
     "8,0"
    ],
    "colors": [
+    "#21552a",
     "#3a3e4b",
-    "#66852a",
     "#7a8491",
     "#7b3425",
     "#b5d5e3",
@@ -115171,9 +115167,9 @@
     "glass-clear",
     "grab",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic"
+    "modern"
    ],
    "thickRel": 1.13
   },
@@ -116841,7 +116837,6 @@
    "tags": [
     "grab",
     "modern",
-    "plastic",
     "scale-big",
     "stone-masonry-dark",
     "stone-masonry-mid",
@@ -121933,9 +121928,8 @@
    ],
    "tags": [
     "grab",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
    "thickRel": 1.08
   },
@@ -126291,7 +126285,7 @@
   {
    "kit": "household",
    "name": "gas-bottle",
-   "hash": "92f8cfa8ce",
+   "hash": "c87152ddf0",
    "kind": "container-bulkcontainer-cylinder",
    "size": "m",
    "wdh": [
@@ -126302,7 +126296,7 @@
    "tris": 1076,
    "tpu": 3137,
    "mat": 1,
-   "bands": 3,
+   "bands": 2,
    "calls": 1,
    "bytes": 35052,
    "vtx": 859,
@@ -126316,22 +126310,19 @@
    "pieces": 5,
    "vpt": 0.8,
    "cells": [
-    "1,1",
-    "6,0",
-    "8,0"
+    "8,0",
+    "6,0"
    ],
    "colors": [
-    "#21552a",
     "#7b3425",
     "#f1a63b"
    ],
    "tags": [
     "ct",
     "metal-gold",
-    "modern",
-    "plastic"
+    "metal-painted"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.91
   },
   {
    "kit": "household",
@@ -131369,9 +131360,9 @@
    "tags": [
     "isa",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic"
+    "modern"
    ]
   },
   {
@@ -133391,9 +133382,9 @@
     "hero",
     "isa",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic"
+    "modern"
    ],
    "anim": [
     "spin"
@@ -133444,9 +133435,9 @@
     "hero",
     "isa",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "tba"
    ],
    "variant": "isa-bakery/stand-mixer-anim",
@@ -140392,6 +140383,8 @@
    ],
    "tags": [
     "isa",
+    "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
     "modern",
     "plastic",
@@ -142307,8 +142300,7 @@
    "tags": [
     "isa",
     "metal-iron-mid",
-    "modern",
-    "plastic"
+    "metal-painted"
    ],
    "thickRel": 0.71
   },
@@ -142794,7 +142786,7 @@
     "plastic",
     "tba"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.08
   },
   {
    "kit": "isa-picnic",
@@ -155232,8 +155224,7 @@
    "tags": [
     "kay",
     "metal-iron-dark",
-    "modern",
-    "plastic",
+    "metal-painted",
     "tba"
    ]
   },
@@ -155328,9 +155319,9 @@
     "glass-clear",
     "kay",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "variant": "kay-city/hatchback",
@@ -155442,9 +155433,9 @@
     "glass-clear",
     "kay",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "variant": "kay-city/sedan",
@@ -155811,9 +155802,9 @@
     "glass-clear",
     "kay",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "variant": "kay-city/sedan",
@@ -156128,9 +156119,9 @@
     "glass-clear",
     "kay",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "variant": "kay-city/hatchback",
@@ -156244,9 +156235,9 @@
     "glass-clear",
     "kay",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "variant": "kay-city/sedan",
@@ -198297,9 +198288,8 @@
    ],
    "tags": [
     "kay",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
    "thickRel": 0.86
   },
@@ -200301,9 +200291,8 @@
    ],
    "tags": [
     "kay",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
    "variant": "kay-resources/fuel-barrel",
    "thickRel": 1
@@ -200348,9 +200337,8 @@
    ],
    "tags": [
     "kay",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "special-liquid"
    ],
    "variant": "kay-resources/fuel-barrel",
@@ -200397,9 +200385,8 @@
    "tags": [
     "kay",
     "metal-iron-mid",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
    "variant": "kay-resources/fuel-barrel",
    "thickRel": 1
@@ -200442,9 +200429,8 @@
    ],
    "tags": [
     "kay",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
    "variant": "kay-resources/fuel-barrel",
    "thickRel": 1
@@ -200490,9 +200476,8 @@
    ],
    "tags": [
     "kay",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "plural",
     "special-liquid"
    ],
@@ -200540,9 +200525,8 @@
    "tags": [
     "kay",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "plural"
    ],
    "variant": "kay-resources/fuel-barrels"
@@ -205811,7 +205795,7 @@
     "space"
    ],
    "variant": "kay-space/cargo",
-   "thickRel": 1.03
+   "thickRel": 1.06
   },
   {
    "kit": "kay-space",
@@ -206024,7 +206008,7 @@
     "textile-cloth-mid"
    ],
    "variant": "kay-space/cargo",
-   "thickRel": 1.04
+   "thickRel": 1.07
   },
   {
    "kit": "kay-space",
@@ -206074,7 +206058,7 @@
     "space"
    ],
    "variant": "kay-space/cargo",
-   "thickRel": 1.04
+   "thickRel": 1.07
   },
   {
    "kit": "kay-space",
@@ -206223,7 +206207,7 @@
     "space"
    ],
    "variant": "kay-space/cargo",
-   "thickRel": 1.03
+   "thickRel": 1.06
   },
   {
    "kit": "kay-space",
@@ -215848,7 +215832,7 @@
     "plastic"
    ],
    "variant": "ken-blaster/crate-medium",
-   "thickRel": 0.93
+   "thickRel": 0.96
   },
   {
    "kit": "ken-blaster",
@@ -215894,7 +215878,7 @@
     "plastic"
    ],
    "variant": "ken-blaster/crate-medium",
-   "thickRel": 0.89
+   "thickRel": 0.91
   },
   {
    "kit": "ken-blaster",
@@ -215940,7 +215924,7 @@
     "plastic"
    ],
    "variant": "ken-blaster/crate-medium",
-   "thickRel": 0.97
+   "thickRel": 1
   },
   {
    "kit": "ken-blaster",
@@ -217233,9 +217217,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "thickRel": 1.03
@@ -217290,9 +217274,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "variant": "ken-car/pickup",
@@ -217349,9 +217333,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "thickRel": 0.93
@@ -217406,9 +217390,9 @@
     "hero",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic"
+    "modern"
    ],
    "variant": "ken-car/race-car",
    "thickRel": 0.74
@@ -217462,9 +217446,9 @@
     "hero",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic"
+    "modern"
    ],
    "variant": "ken-car/race-car",
    "thickRel": 0.63
@@ -217517,9 +217501,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "variant": "ken-car/sedan",
@@ -217574,9 +217558,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "variant": "ken-car/sedan",
@@ -217632,9 +217616,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "variant": "ken-car/suv",
@@ -217690,9 +217674,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "variant": "ken-car/suv",
@@ -217746,9 +217730,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "thickRel": 1
@@ -218011,7 +217995,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "truck-flat",
-   "hash": "43fe784196",
+   "hash": "c3ebe5b723",
    "kind": "infra-vehicle-land-car",
    "size": "l",
    "wdh": [
@@ -218022,7 +218006,7 @@
    "tris": 1820,
    "tpu": 3134,
    "mat": 2,
-   "bands": 6,
+   "bands": 5,
    "calls": 2,
    "bytes": 81220,
    "vtx": 2390,
@@ -218038,27 +218022,25 @@
    "vpt": 1.31,
    "cells": [
     "15,3",
-    "5,2",
+    "8,0",
     "6,1",
     "3,2",
-    "6,0",
-    "8,0"
+    "6,0"
    ],
    "colors": [
     "#3a3e4b",
     "#7a8491",
     "#7b3425",
     "#b5d5e3",
-    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "variant": "ken-car/pickup",
@@ -218114,9 +218096,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive"
    ],
    "thickRel": 1.07
@@ -248938,9 +248920,9 @@
    "tags": [
     "glass-clear",
     "ken",
+    "metal-iron-mid",
     "metal-steel",
     "modern",
-    "plastic",
     "tba"
    ],
    "variant": "ken-market/freezer-chest",
@@ -263693,8 +263675,8 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "modern",
-    "plastic",
     "scale-big"
    ],
    "variant": "ken-racing/race-car",
@@ -263744,8 +263726,8 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "modern",
-    "plastic",
     "scale-big"
    ],
    "variant": "ken-racing/race-car",
@@ -263754,7 +263736,7 @@
   {
    "kit": "ken-racing",
    "name": "race-car-d",
-   "hash": "dcc8865f28",
+   "hash": "da07aa70d8",
    "kind": "infra-vehicle-land-car",
    "size": "xl",
    "wdh": [
@@ -263781,20 +263763,20 @@
    "vpt": 1.16,
    "cells": [
     "6,1",
-    "5,2",
+    "4,2",
     "3,2"
    ],
    "colors": [
+    "#1564a4",
     "#3a3e4b",
-    "#b5d5e3",
-    "#dbd0b5"
+    "#b5d5e3"
    ],
    "tags": [
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "modern",
-    "plastic",
     "scale-big"
    ],
    "variant": "ken-racing/race-car",
@@ -263844,8 +263826,8 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "modern",
-    "plastic",
     "scale-big"
    ],
    "variant": "ken-racing/race-car",
@@ -264976,8 +264958,7 @@
    "tags": [
     "ken",
     "metal-iron-dark",
-    "modern",
-    "plastic",
+    "metal-painted",
     "tba"
    ]
   },
@@ -269314,9 +269295,8 @@
    ],
    "tags": [
     "ken",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "plural",
     "space"
    ]
@@ -271785,8 +271765,8 @@
    "tags": [
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "modern",
-    "plastic",
     "space"
    ],
    "variant": "ken-space/monorail-train-commuter",
@@ -271836,8 +271816,9 @@
    "tags": [
     "ken",
     "metal-iron-dark",
+    "metal-painted",
+    "metal-steel",
     "modern",
-    "plastic",
     "space"
    ],
    "variant": "ken-space/monorail-train-commuter",
@@ -271889,8 +271870,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
+    "metal-steel",
     "modern",
-    "plastic",
     "space"
    ],
    "variant": "ken-space/monorail-train-commuter",
@@ -271941,8 +271923,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
+    "metal-steel",
     "modern",
-    "plastic",
     "space"
    ],
    "variant": "ken-space/monorail-train-front",
@@ -271989,8 +271972,8 @@
     "comp",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "modern",
-    "plastic",
     "space"
    ],
    "variant": "ken-space/monorail-train-front"
@@ -272043,8 +272026,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
+    "metal-steel",
     "modern",
-    "plastic",
     "space"
    ],
    "variant": "ken-space/monorail-train-commuter",
@@ -272093,8 +272077,8 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "modern",
-    "plastic",
     "space"
    ],
    "variant": "ken-space/monorail-train-front",
@@ -272145,8 +272129,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
+    "metal-steel",
     "modern",
-    "plastic",
     "space"
    ],
    "variant": "ken-space/monorail-train-front",
@@ -278853,9 +278838,8 @@
    ],
    "tags": [
     "ken",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
    "variant": "ken-survival/barrel",
    "thickRel": 0.29,
@@ -278904,9 +278888,8 @@
    ],
    "tags": [
     "ken",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
    "variant": "ken-survival/barrel",
    "thickRel": 1.03
@@ -297964,6 +297947,7 @@
    ],
    "tags": [
     "lpa",
+    "metal-painted",
     "modern",
     "plastic"
    ],
@@ -298012,6 +297996,7 @@
    ],
    "tags": [
     "lpa",
+    "metal-painted",
     "modern",
     "plastic",
     "plural",
@@ -299372,12 +299357,11 @@
    ],
    "tags": [
     "lpa",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
    "variant": "lpa-construction/gas-bottle-1",
-   "thickRel": 0.97
+   "thickRel": 0.92
   },
   {
    "kit": "lpa-construction",
@@ -299417,12 +299401,11 @@
    ],
    "tags": [
     "lpa",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
    "variant": "lpa-construction/gas-bottle-1",
-   "thickRel": 1.17
+   "thickRel": 1.11
   },
   {
    "kit": "lpa-construction",
@@ -300450,8 +300433,7 @@
    ],
    "tags": [
     "lpa",
-    "modern",
-    "plastic"
+    "metal-painted"
    ]
   },
   {
@@ -300722,7 +300704,7 @@
   {
    "kit": "lpa-construction",
    "name": "toolbox",
-   "hash": "b7d72829d5",
+   "hash": "748947cd59",
    "kind": "container-bulkcontainer-box-crate",
    "size": "s",
    "wdh": [
@@ -300747,20 +300729,20 @@
    "pieces": 3,
    "vpt": 2.06,
    "cells": [
-    "8,0",
+    "4,2",
     "13,3",
     "15,3"
    ],
    "colors": [
+    "#1564a4",
     "#59534e",
-    "#7a8491",
-    "#7b3425"
+    "#7a8491"
    ],
    "tags": [
     "lpa",
+    "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "tba"
    ],
    "thickRel": 1.21
@@ -305746,7 +305728,7 @@
   {
    "kit": "lpa-home",
    "name": "toaster",
-   "hash": "f7657a0318",
+   "hash": "8953d11355",
    "kind": "device-householdappliance-kitchen-toaster",
    "size": "s",
    "wdh": [
@@ -305771,17 +305753,18 @@
    "pieces": 2,
    "vpt": 1.58,
    "cells": [
-    "5,2",
+    "8,0",
     "13,3"
    ],
    "colors": [
     "#59534e",
-    "#dbd0b5"
+    "#7b3425"
    ],
    "tags": [
     "lpa",
+    "metal-iron-mid",
+    "metal-painted",
     "modern",
-    "plastic",
     "tba"
    ]
   },
@@ -322442,7 +322425,7 @@
     "metal-steel",
     "modern"
    ],
-   "thickRel": 1.26
+   "thickRel": 1.19
   },
   {
    "kit": "m3-base",
@@ -328941,11 +328924,10 @@
    ],
    "tags": [
     "m3",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
-   "thickRel": 0.99
+   "thickRel": 0.94
   },
   {
    "kit": "m3-base",
@@ -346494,8 +346476,7 @@
    "tags": [
     "m3",
     "metal-iron-mid",
-    "modern",
-    "plastic"
+    "metal-painted"
    ]
   },
   {
@@ -350279,8 +350260,8 @@
    ],
    "tags": [
     "m3",
-    "modern",
-    "plastic"
+    "metal-iron-mid",
+    "metal-painted"
    ],
    "variant": "m3-base/trashcan-outdoor-1",
    "thickRel": 1.1
@@ -350323,9 +350304,8 @@
    ],
    "tags": [
     "m3",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
    "variant": "m3-base/trashcan-outdoor-1",
    "thickRel": 0.7
@@ -350368,9 +350348,8 @@
    ],
    "tags": [
     "m3",
-    "metal-steel",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "metal-steel"
    ],
    "variant": "m3-base/trashcan-outdoor-1",
    "thickRel": 0.84
@@ -350413,8 +350392,8 @@
    ],
    "tags": [
     "m3",
-    "modern",
-    "plastic"
+    "metal-iron-mid",
+    "metal-painted"
    ],
    "variant": "m3-base/trashcan-outdoor-1",
    "thickRel": 1.33
@@ -376607,8 +376586,7 @@
    ],
    "tags": [
     "metal-iron-dark",
-    "modern",
-    "plastic",
+    "metal-painted",
     "qua"
    ],
    "thickRel": 0.42,
@@ -376775,7 +376753,7 @@
   {
    "kit": "quat-apocalypse",
    "name": "chest-b",
-   "hash": "c9942b40d5",
+   "hash": "8e83109aa6",
    "kind": "container-bulkcontainer-box-chest",
    "size": "m",
    "wdh": [
@@ -376801,19 +376779,18 @@
    "pieces": 13,
    "vpt": 1.43,
    "cells": [
-    "8,0",
+    "4,2",
     "2,0",
     "13,3"
    ],
    "colors": [
+    "#1564a4",
     "#59534e",
-    "#713e14",
-    "#7b3425"
+    "#713e14"
    ],
    "tags": [
     "metal-iron-mid",
-    "modern",
-    "plastic",
+    "metal-painted",
     "qua",
     "tba",
     "wood-dark"
@@ -376861,8 +376838,7 @@
    ],
    "tags": [
     "metal-iron-mid",
-    "modern",
-    "plastic",
+    "metal-painted",
     "qua",
     "tba",
     "wood-dark"
@@ -380611,13 +380587,12 @@
    ],
    "tags": [
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
     "mounted",
-    "plastic",
     "qua"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.55
   },
   {
    "kit": "quat-cyberpunk",
@@ -380759,13 +380734,13 @@
    ],
    "tags": [
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "qua",
     "tba"
    ],
-   "thickRel": 0.88
+   "thickRel": 0.91
   },
   {
    "kit": "quat-cyberpunk",
@@ -384848,7 +384823,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.16
   },
   {
    "kit": "quat-essentials",
@@ -384895,7 +384870,7 @@
     "space"
    ],
    "variant": "quat-essentials/crate",
-   "thickRel": 1.26
+   "thickRel": 1.3
   },
   {
    "kit": "quat-essentials",
@@ -384944,7 +384919,7 @@
     "space",
     "tba"
    ],
-   "thickRel": 0.93
+   "thickRel": 0.95
   },
   {
    "kit": "quat-essentials",
@@ -384989,7 +384964,7 @@
     "space"
    ],
    "variant": "quat-essentials/crate",
-   "thickRel": 0.97
+   "thickRel": 1
   },
   {
    "kit": "quat-essentials",
@@ -399996,9 +399971,8 @@
    ],
    "tags": [
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "qua",
     "space"
    ],
@@ -400126,7 +400100,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.25
   },
   {
    "kit": "quat-megakit",
@@ -400260,7 +400234,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.84
+   "thickRel": 0.86
   },
   {
    "kit": "quat-megakit",
@@ -400306,7 +400280,7 @@
     "qua",
     "space"
    ],
-   "thickRel": 0.97
+   "thickRel": 1
   },
   {
    "kit": "quat-megakit",
@@ -400659,9 +400633,9 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-iron-mid",
     "metal-steel",
     "modern",
-    "plastic",
     "qua",
     "space"
    ],
@@ -423057,7 +423031,7 @@
    "kit": "quat-scifi-mod",
    "name": "capsule",
    "hash": "0f73fdbdef",
-   "kind": "container-bulkcontainer-box-crate-futuristic",
+   "kind": "container-bulkcontainer-cylinder",
    "size": "m",
    "wdh": [
     0.296,
@@ -423092,13 +423066,12 @@
    ],
    "tags": [
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "qua",
     "space"
    ],
-   "thickRel": 1.18
+   "thickRel": 1.07
   },
   {
    "kit": "quat-scifi-mod",
@@ -423137,15 +423110,15 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "qua",
     "space",
     "tba"
    ],
    "variant": "quat-scifi-mod/chest",
-   "thickRel": 1.03
+   "thickRel": 1.07
   },
   {
    "kit": "quat-scifi-mod",
@@ -423289,15 +423262,15 @@
    ],
    "tags": [
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "qua",
     "space",
     "tba"
    ],
    "variant": "quat-scifi-mod/chest",
-   "thickRel": 0.73
+   "thickRel": 0.75
   },
   {
    "kit": "quat-scifi-mod",
@@ -423339,16 +423312,16 @@
    ],
    "tags": [
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "qua",
     "scale-big",
     "space",
     "tba"
    ],
    "variant": "quat-scifi-mod/crate",
-   "thickRel": 1.08
+   "thickRel": 1.11
   },
   {
    "kit": "quat-scifi-mod",
@@ -423387,15 +423360,15 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "qua",
     "space",
     "tba"
    ],
    "variant": "quat-scifi-mod/crate",
-   "thickRel": 0.93
+   "thickRel": 0.95
   },
   {
    "kit": "quat-scifi-mod",
@@ -424506,14 +424479,13 @@
     "#f1a63b"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "qua",
     "space"
    ],
    "variant": "quat-scifi-mod/vessel",
-   "thickRel": 1.16
+   "thickRel": 1.09
   },
   {
    "kit": "quat-scifi-mod",
@@ -424552,14 +424524,13 @@
     "#f1a63b"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "qua",
     "space"
    ],
    "variant": "quat-scifi-mod/vessel",
-   "thickRel": 1.24
+   "thickRel": 1.17
   },
   {
    "kit": "quat-scifi-mod",
@@ -424598,14 +424569,13 @@
     "#f1a63b"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "qua",
     "space"
    ],
    "variant": "quat-scifi-mod/vessel",
-   "thickRel": 1.16
+   "thickRel": 1.1
   },
   {
    "kit": "quat-ships",
@@ -424985,9 +424955,8 @@
     "#dbd0b5"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "qua"
    ],
    "thickRel": 1
@@ -426075,9 +426044,8 @@
    ],
    "tags": [
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "qua",
     "tba"
    ]
@@ -426251,12 +426219,11 @@
     "#f1a63b"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "qua"
    ],
-   "thickRel": 0.94
+   "thickRel": 0.89
   },
   {
    "kit": "quat-shoot",
@@ -427623,9 +427590,8 @@
     "contents",
     "earth-soil",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "qua",
     "tba"
    ]
@@ -429394,14 +429360,15 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
     "modern",
     "pickup",
-    "plastic",
     "qua",
     "space"
    ],
-   "thickRel": 0.96
+   "thickRel": 0.99
   },
   {
    "kit": "quat-space",
@@ -432088,7 +432055,7 @@
   {
    "kit": "quat-survival",
    "name": "gas-bottle",
-   "hash": "42ef04c182",
+   "hash": "ed20f75b5f",
    "kind": "container-bulkcontainer-cylinder",
    "size": "m",
    "wdh": [
@@ -432114,22 +432081,21 @@
    "pieces": 6,
    "vpt": 0.9,
    "cells": [
-    "5,2",
+    "4,2",
     "8,0",
     "6,0"
    ],
    "colors": [
+    "#1564a4",
     "#7b3425",
-    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "metal-gold",
-    "modern",
-    "plastic",
+    "metal-painted",
     "qua"
    ],
-   "thickRel": 1
+   "thickRel": 0.95
   },
   {
    "kit": "quat-survival",
@@ -447590,9 +447556,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rgp",
     "special-emissive"
    ],
@@ -447758,9 +447724,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rgp",
     "special-emissive"
    ],
@@ -447815,9 +447781,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rgp",
     "special-emissive"
    ],
@@ -447872,9 +447838,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rgp",
     "special-emissive"
    ],
@@ -447928,9 +447894,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rgp",
     "special-emissive"
    ],
@@ -448043,9 +448009,9 @@
    ],
    "tags": [
     "glass-clear",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rgp",
     "rubber",
     "special-emissive"
@@ -460698,9 +460664,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rgs",
     "scale-big",
     "special-emissive"
@@ -464598,7 +464564,6 @@
     "metal-iron-dark",
     "metal-steel",
     "modern",
-    "plastic",
     "special-liquid",
     "sq"
    ],
@@ -466423,8 +466388,7 @@
    "tags": [
     "metal-iron-dark",
     "metal-iron-mid",
-    "modern",
-    "plastic",
+    "metal-painted",
     "sq"
    ]
   },
@@ -474934,9 +474898,8 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "sty",
     "tba"
    ],
@@ -480290,9 +480253,8 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "sty",
     "tba"
    ],
@@ -519703,10 +519665,9 @@
     "ct",
     "metal-copper",
     "metal-gold",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "pickup",
-    "plastic"
+    "pickup"
    ],
    "variant": "zombie-weapons/ammo-box-rifle",
    "thickRel": 0.71
@@ -519755,10 +519716,9 @@
     "ct",
     "metal-copper",
     "metal-gold",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "pickup",
-    "plastic"
+    "pickup"
    ],
    "variant": "zombie-weapons/ammo-box-rifle",
    "thickRel": 0.8
@@ -519805,6 +519765,7 @@
    "tags": [
     "ct",
     "metal-gold",
+    "metal-painted",
     "metal-steel",
     "modern",
     "pickup",
