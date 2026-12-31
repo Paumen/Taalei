@@ -25,6 +25,24 @@
  "tris": { "max": 5000, "exemptKinds": ["specials-set-building"], "exemptTags": [], "tagFactors": { "hero": 2 } },
  "sides": { "max": 32, "exemptTags": ["hero"] },
  "twine": { "tag": "textile-rope", "band": "twine", "minSpan": 0.01, "maxFlat": 0.6 },
+ "colours": {
+  "limit": 0.09,
+  "exemptTags": [
+   "plural",
+   "special"
+  ],
+  "exemptKinds": [
+   "specials-set",
+   "nature-fauna",
+   "actor-figure"
+  ],
+  "extra": {
+   "plastic": [
+    "slate",
+    "nickel"
+   ]
+  }
+ },
  "flat": { "minTone": 0.05, "exemptTags": ["plural"], "exemptKinds": ["specials-set"] },
  "surface": { "tolerance": 0.03, "minShare": 0.25, "minUp": 0.85, "exemptTags": ["comp", "plural", "pickup", "broken", "piece", "scale-small", "scale-big", "mounted"],
   "exemptModels": ["kay-dun-2/bed-floor", "ken-nature/bed-floor", "ken-survival/bedroll", "m3-base/chair-folded-round", "m3-base/chair-folded-square", "rgp-medieval/market-table-2", "rgp-medieval/market-table-4", "styloo-school/urinal"] },
