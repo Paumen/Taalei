@@ -290,7 +290,7 @@ export function paletteOf(material, size, kind, palettes) {
   if (!row) return null;
   const extra = palettes.kindBands
     .filter((k) => k.mat === material && kind && idUnder(kind, k.kind))
-    .flatMap((k) => k.bands);
+    .sort((a, b) => b.kind.length - a.kind.length)[0]?.bands ?? [];
   const bands = [...new Set([...row.bands, ...extra])];
   return { bands, lanes: bands.map((band) => palettes.lanes.get(band)) };
 }
