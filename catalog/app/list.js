@@ -1,14 +1,14 @@
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { loadWords, makeSearch } from './search.js?v=7b65e5de9b';
+import { loadWords, makeSearch } from './search.js?v=61a935ceea';
 import {
   number, dimensions, readableBytes, longest, modelUrl, foldVariants, span, glyph,
   flatMode, setLighting, wireMode, setWire, watchViewers, makeSelection, choiceChip,
   copyPathsOnClick, copyWithFeedback, fillFacts,
-} from './shared.js?v=314fa5c08e';
+} from './shared.js?v=fb26cf81a6';
 import { buildChipRow, clearStates, keysWithState, layoutChips, syncSubtypes } from './chiprij.js?v=c7da4f8893';
-import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=144f63b07b';
-import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=a665c719b2';
-import './bouwstempel.js?v=36c12f4f03';
+import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=de7152d3eb';
+import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=17e3ca31f9';
+import './bouwstempel.js?v=0e048a157f';
 
 const el = (sel) => document.querySelector(sel);
 

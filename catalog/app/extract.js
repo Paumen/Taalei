@@ -1,7 +1,7 @@
-import { pendingCount, clearEdits, allEdits, onChange as onTagEdit } from './tag-edits.js?v=dca42f219d';
-import { markCount, clearMarks, allMarks, onChange as onMark } from './color-edits.js?v=aca9a56aec';
-import { commentCount, clearComments, allComments, allViews, onChange as onComment } from './comments.js?v=2e61817721';
-import { meta, saveFile } from './shared.js?v=314fa5c08e';
+import { sections } from './feedback.mjs?v=670c677d32';
+import { counts, clearAll, openEntries, onChange } from './feedback-store.js?v=25ea3ed013';
+import { syncNote } from './sync.js?v=4540ae4abc';
+import { meta, saveFile } from './shared.js?v=fb26cf81a6';
 
 const NOTE = [
   'One extract per session, whatever was staged in the browser.',
@@ -20,18 +20,7 @@ export function setPageParts(sections) {
   ownSections = sections;
 }
 
-export const staged = () => {
-  const out = {};
-  const tags = allEdits();
-  const colours = allMarks();
-  const comments = allComments();
-  const views = allViews();
-  if (Object.keys(tags).length) out.tags = tags;
-  if (Object.keys(colours).length) out.colours = colours;
-  if (Object.keys(comments).length) out.comments = comments;
-  if (Object.keys(views).length) out.views = views;
-  return out;
-};
+export const staged = () => sections(openEntries());
 
 function buildExtract() {
   const page = document.title;
@@ -48,47 +37,29 @@ function buildExtract() {
   };
 }
 
-export const stagedCounts = () => [
-  { n: pendingCount(), one: 'tag edit', many: 'tag edits' },
-  { n: markCount(), one: 'colour mark', many: 'colour marks' },
-  { n: commentCount(), one: 'comment', many: 'comments' },
-];
-
 export function downloadExtract() {
   saveFile(`taalei-extract-${timeStamp()}.json`, JSON.stringify(buildExtract(), null, 1) + '\n', 'application/json');
 }
 
-export function clearStaged() {
-  clearEdits();
-  clearMarks();
-  clearComments();
-}
-
 export function mountExtractBar() {
   const bar = document.querySelector('#extract-balk');
-  if (!bar) return () => {};
+  if (!bar) return;
   const label = document.querySelector('#extract-balk-telling');
   const downloadButton = document.querySelector('#extract-balk-download');
   const clearButton = document.querySelector('#extract-balk-wis');
 
   function refresh() {
-    const parts = stagedCounts().filter((part) => part.n > 0);
+    const parts = counts();
     bar.hidden = parts.length === 0;
-    if (label) {
-      label.textContent = parts
-        .map((part) => `${part.n} ${part.n === 1 ? part.one : part.many}`)
-        .join(' · ');
-    }
+    label.textContent = parts.join(' · ');
   }
 
   downloadButton?.addEventListener('click', () => downloadExtract());
   clearButton?.addEventListener('click', () => {
-    if (pendingCount() + markCount() + commentCount() === 0) return;
-    if (!confirm('Clear the staged tag edits, colour marks and comments? Nothing in the catalog changes either way.')) return;
-    clearStaged();
+    if (!confirm(`Clear the comments, tag edits and colour marks ${syncNote()}? Nothing in the catalog changes either way.`)) return;
+    clearAll();
   });
 
-  for (const on of [onTagEdit, onMark, onComment]) on(refresh);
+  onChange(refresh);
   refresh();
-  return refresh;
 }

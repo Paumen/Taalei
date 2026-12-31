@@ -1,12 +1,8 @@
-import { readStore, writeStore } from './shared.js?v=314fa5c08e';
-
-const STORAGE_KEY = 'taaleiland-kleurmerken-v1';
+import { keyOf } from './feedback.mjs?v=670c677d32';
+import { put, valueOf, valuesOf } from './feedback-store.js?v=25ea3ed013';
 
 const VERDICTS = ['partial', 'wrong'];
 const LABEL = { partial: 'partly wrong', wrong: 'wrong', add: 'proposed, not on the model' };
-
-let marks = readStore(STORAGE_KEY);
-const listeners = [];
 
 let bands = [];
 const bandName = new Map();
@@ -22,36 +18,12 @@ const bandLabel = (hex) => {
   return name ? `${name} — ${hex}` : hex;
 };
 
-function save() {
-  writeStore(STORAGE_KEY, marks);
-}
-
-function notify() {
-  for (const fn of listeners) fn();
-}
-
-export function onChange(fn) {
-  listeners.push(fn);
-}
-
-const verdictOf = (model, hex) => marks[model.id]?.[hex] ?? null;
+const verdictOf = (model, hex) => valueOf('colour', model.id, hex);
 const verdictLabel = (verdict) => LABEL[verdict] ?? 'as the rules ask';
 
-function set(model, hex, verdict) {
-  const own = (marks[model.id] ??= {});
-  if (verdict) own[hex] = verdict;
-  else delete own[hex];
-  if (Object.keys(own).length === 0) delete marks[model.id];
-  save();
-  notify();
-}
+const set = (model, hex, verdict) => put({ [keyOf('colour', model.id, hex)]: verdict });
 
-function proposeBand(model, hex) {
-  set(model, hex, 'add');
-}
-
-const proposedBands = (model) =>
-  Object.entries(marks[model.id] ?? {}).filter(([, v]) => v === 'add').map(([hex]) => hex);
+const proposedBands = (model) => valuesOf('colour', model.id).filter(([, v]) => v === 'add').map(([hex]) => hex);
 
 function cycleVerdict(model, hex) {
   const current = verdictOf(model, hex);
@@ -63,27 +35,6 @@ function cycleVerdict(model, hex) {
   set(model, hex, next);
   return next;
 }
-
-export function markCount() {
-  return Object.values(marks).reduce((n, own) => n + Object.keys(own).length, 0);
-}
-
-export function clearMarks() {
-  marks = {};
-  save();
-  notify();
-}
-
-export const allMarks = () =>
-  Object.fromEntries(
-    Object.entries(marks)
-      .filter(([, own]) => Object.keys(own).length)
-      .sort(([a], [b]) => a.localeCompare(b))
-      .map(([id, own]) => [
-        id,
-        Object.fromEntries(Object.entries(own).sort(([a], [b]) => a.localeCompare(b))),
-      ]),
-  );
 
 export function colorSwatches(model, { onChange: onEdit } = {}) {
   if (!model.colors?.length && !bands.length) return null;
@@ -132,7 +83,7 @@ function bandPicker(model, redraw) {
   for (const band of bands) picker.append(new Option(band.name, band.hex));
   picker.addEventListener('change', () => {
     if (!picker.value) return;
-    proposeBand(model, picker.value);
+    set(model, picker.value, 'add');
     redraw();
   });
   return picker;

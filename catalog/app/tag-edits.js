@@ -1,41 +1,10 @@
 import { makeChipStrip, layoutChips, syncChips, chipName, shortChipName } from './chiprij.js?v=c7da4f8893';
-import { kindParent, readStore, writeStore } from './shared.js?v=314fa5c08e';
+import { kindParent } from './shared.js?v=fb26cf81a6';
+import { keyOf } from './feedback.mjs?v=670c677d32';
+import { put, valuesOf } from './feedback-store.js?v=25ea3ed013';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 
-const STORAGE_KEY = 'taaleiland-tagedits-v1';
-
-let edits = readStore(STORAGE_KEY);
-{
-  const before = JSON.stringify(edits);
-  for (const id of Object.keys(edits)) prune(id);
-  if (JSON.stringify(edits) !== before) save();
-}
-const listeners = [];
-
 const expanded = new Set();
-
-function save() {
-  writeStore(STORAGE_KEY, edits);
-}
-
-function notify() {
-  for (const fn of listeners) fn();
-}
-
-function prune(tagId) {
-  const e = edits[tagId];
-  if (!e) return;
-  const both = e.add.filter((id) => e.remove.includes(id));
-  if (both.length) {
-    e.add = e.add.filter((id) => !both.includes(id));
-    e.remove = e.remove.filter((id) => !both.includes(id));
-  }
-  if (e.add.length === 0 && e.remove.length === 0) delete edits[tagId];
-}
-
-export function onChange(fn) {
-  listeners.push(fn);
-}
 
 const isKindId = (id, tagsById) => tagsById?.get(id)?.type === 'kind';
 
@@ -50,11 +19,11 @@ const baseIds = (model) => {
   return bases.get(model);
 };
 
-export function effectiveTags(model) {
+function effectiveTags(model) {
   const tags = new Set(baseIds(model));
-  for (const [tagId, e] of Object.entries(edits)) {
-    if (e.add.includes(model.id)) tags.add(tagId);
-    if (e.remove.includes(model.id)) tags.delete(tagId);
+  for (const [tagId, edit] of valuesOf('tag', model.id)) {
+    if (edit === 'add') tags.add(tagId);
+    else tags.delete(tagId);
   }
   return [...tags];
 }
@@ -62,34 +31,16 @@ export function effectiveTags(model) {
 export const effectiveKind = (model, tagsById) =>
   effectiveTags(model).find((id) => isKindId(id, tagsById)) ?? null;
 
-function stage(model, tagId, on) {
-  const hadBase = baseIds(model).includes(tagId);
-  const e = (edits[tagId] ??= { add: [], remove: [] });
-  if (on) {
-    if (hadBase) e.remove = e.remove.filter((id) => id !== model.id);
-    else if (!e.add.includes(model.id)) e.add.push(model.id);
-  } else {
-    if (hadBase) { if (!e.remove.includes(model.id)) e.remove.push(model.id); }
-    else e.add = e.add.filter((id) => id !== model.id);
-  }
-  prune(tagId);
-}
+const change = (model, tagId, on) => ({
+  [keyOf('tag', model.id, tagId)]: on === baseIds(model).includes(tagId) ? null : on ? 'add' : 'remove',
+});
 
-function toggleTag(model, tagId) {
-  const nowHas = effectiveTags(model).includes(tagId);
-  stage(model, tagId, !nowHas);
-  save();
-  notify();
-  return !nowHas;
-}
+const toggleTag = (model, tagId) => put(change(model, tagId, !effectiveTags(model).includes(tagId)));
 
 function setKind(model, kindId, tagsById) {
   const current = effectiveKind(model, tagsById);
   if (current === kindId) return;
-  if (current) stage(model, current, false);
-  if (kindId) stage(model, kindId, true);
-  save();
-  notify();
+  put({ ...(current && change(model, current, false)), ...(kindId && change(model, kindId, true)) });
 }
 
 const materialAncestors = (id, tagsById) => {
@@ -100,16 +51,10 @@ const materialAncestors = (id, tagsById) => {
 
 function setMaterial(model, tagId, tagsById) {
   const current = effectiveTags(model);
-  if (current.includes(tagId)) stage(model, tagId, false);
-  else {
-    const above = materialAncestors(tagId, tagsById);
-    for (const id of current) {
-      if (above.includes(id) || materialAncestors(id, tagsById).includes(tagId)) stage(model, id, false);
-    }
-    stage(model, tagId, true);
-  }
-  save();
-  notify();
+  if (current.includes(tagId)) return put(change(model, tagId, false));
+  const above = materialAncestors(tagId, tagsById);
+  const replaced = current.filter((id) => above.includes(id) || materialAncestors(id, tagsById).includes(tagId));
+  put(Object.assign({}, ...replaced.map((id) => change(model, id, false)), change(model, tagId, true)));
 }
 
 const attributeFamily = (id) => id.split('-')[0];
@@ -118,29 +63,8 @@ export function setAttribute(model, tagId, tagsById) {
   const family = attributeFamily(tagId);
   const current = effectiveTags(model).find(
     (id) => tagsById.get(id)?.type === 'attribute' && attributeFamily(id) === family);
-  if (current) stage(model, current, false);
-  if (current !== tagId) stage(model, tagId, true);
-  save();
-  notify();
+  put({ ...(current && change(model, current, false)), ...(current !== tagId && change(model, tagId, true)) });
 }
-
-export function pendingCount() {
-  return Object.values(edits).reduce((n, e) => n + e.add.length + e.remove.length, 0);
-}
-
-export function clearEdits() {
-  edits = {};
-  save();
-  notify();
-}
-
-export const allEdits = () =>
-  Object.fromEntries(
-    Object.entries(edits)
-      .filter(([, e]) => e.add.length || e.remove.length)
-      .sort(([a], [b]) => a.localeCompare(b))
-      .map(([id, e]) => [id, { add: [...e.add].sort(), remove: [...e.remove].sort() }]),
-  );
 
 const allowedFor = (tag, kind) => !tag.kinds || Boolean(kind && tag.kinds.some((k) => kind === k || kind.startsWith(`${k}-`)));
 

@@ -1,14 +1,16 @@
-import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=dca42f219d';
-import { loadWords, makeSearch } from './search.js?v=7b65e5de9b';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=0ccabc703b';
+import { loadWords, makeSearch } from './search.js?v=61a935ceea';
 import {
   layoutChips, chipName, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
 } from './chiprij.js?v=c7da4f8893';
-import { colorSwatches, setBands } from './color-edits.js?v=aca9a56aec';
-import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=2e61817721';
-import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=a665c719b2';
-import { mountExtractBar } from './extract.js?v=278a365937';
-import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=144f63b07b';
+import { colorSwatches, setBands } from './color-edits.js?v=c68968c7cb';
+import { renderCommentBox } from './comments.js?v=de26226438';
+import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?v=25ea3ed013';
+import { mountSync } from './sync.js?v=4540ae4abc';
+import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=17e3ca31f9';
+import { mountExtractBar } from './extract.js?v=45708568a5';
+import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=de7152d3eb';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
@@ -17,8 +19,8 @@ import {
   withParents as withParentsIn, collectColors, hydrate, WORKFILES, modelUrl, foldVariants as foldVariantsBy,
   span, glyph, flatMode, trackLook, viewOf, setLighting, wireMode, setWire, attachViewer, watchViewers,
   makeSelection, choiceChip as makeChoiceChip, copyPathsOnClick, fillFacts,
-} from './shared.js?v=314fa5c08e';
-import './bouwstempel.js?v=36c12f4f03';
+} from './shared.js?v=fb26cf81a6';
+import './bouwstempel.js?v=0e048a157f';
 
 const KIT_COLORS = {
   'survival-kit': '#6cb588',
@@ -70,8 +72,7 @@ let lastChoice = null;
 let selectMode = false;
 let filtersOpen = false;
 let swipe = null;
-let refreshExtract = () => {};
-let commentDirty = false;
+let detailDirty = false;
 let flaggedOnly = false;
 let hideRecolours = false;
 let activeId = '';
@@ -160,8 +161,9 @@ function makeCard(item) {
   if (isFlagged(model.id)) {
     glyphs.append(glyph('vlag', '⚑', 'Flagged — unflag it in the model panel'));
   }
-  if (hasComment(model)) {
-    glyphs.append(glyph('opmerking', '✎', 'Carries a comment — read it in the model panel'));
+  const feedback = counts(model.id);
+  if (feedback.length) {
+    glyphs.append(glyph('opmerking', '✎', `${feedback.join(' · ')} — see the model panel`));
   }
   const recolours = variants.filter((v) => v.recolourOf).length + (model.recolourOf ? 1 : 0);
   const shapes = variants.length + 1 - recolours;
@@ -695,8 +697,8 @@ async function setAnimation(clip) {
 
 detail.addEventListener('close', () => {
   detailViewer.replaceChildren();
-  if (!commentDirty) return;
-  commentDirty = false;
+  if (!detailDirty) return;
+  detailDirty = false;
   refresh();
 });
 
@@ -713,15 +715,10 @@ detailFlag.addEventListener('click', () => setFlag(activeId, !isFlagged(activeId
 onFlag(() => {
   if (detail.open) {
     showFlag();
-    commentDirty = true;
+    detailDirty = true;
   } else refresh();
 });
 
-onComment(() => {
-  refreshExtract();
-  if (detail.open) commentDirty = true;
-  else refresh();
-});
 document.querySelector('#detail-sluit').addEventListener('click', () => detail.close());
 detail.addEventListener('click', (e) => { if (e.target === detail) detail.close(); });
 
@@ -753,7 +750,6 @@ function updateSelection() {
   const count = chosenPaths.size;
   selectionBar.hidden = count === 0;
   selectionCount.textContent = `${count} selected`;
-  refreshExtract();
   if (detail.open) {
     const on = chosenPaths.has(activePath);
     detailSelect.textContent = on ? 'Remove from selection' : 'Add to selection';
@@ -1062,6 +1058,19 @@ async function start() {
     childrenOf.set(tag.parent, [...(childrenOf.get(tag.parent) ?? []), tag.id]);
   }
 
+  setCatalog(data.models, data.tags ?? []);
+  const applyKinds = () => {
+    let moved = false;
+    for (const model of data.models) {
+      const kind = effectiveKind(model, register.tags);
+      if (kind === (model.kind ?? null)) continue;
+      model.kind = kind;
+      moved = true;
+    }
+    return moved;
+  };
+  applyKinds();
+
   await thumbsLoading;
 
   const bands = data.bands ?? [];
@@ -1077,7 +1086,8 @@ async function start() {
     clearTimeout(typing);
     typing = setTimeout(() => search(searchBox.value), 150);
   });
-  refreshExtract = mountExtractBar();
+  mountExtractBar();
+  mountSync();
 
   resetButton.addEventListener('click', onClear);
 
@@ -1229,12 +1239,10 @@ async function start() {
   const anchor = raw;
   refresh();
   if (searchBox.value) search(searchBox.value);
-  onTagEdit(() => {
-    for (const model of register.models.values()) {
-      model.kind = effectiveKind(model, register.tags);
-    }
-    readySearch();
-    if (!detail.open) refresh();
+  onFeedback(() => {
+    if (applyKinds()) readySearch();
+    if (detail.open) detailDirty = true;
+    else refresh();
   });
   document.getElementById(anchor)?.scrollIntoView();
 }
