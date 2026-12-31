@@ -1,18 +1,20 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=dca42f219d';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=0ccabc703b';
 import { makeChipStrip, layoutChips, syncChips, showChipState, chipName, nextState } from './chiprij.js?v=c7da4f8893';
-import { colorSwatches, setBands } from './color-edits.js?v=aca9a56aec';
-import { renderCommentBox } from './comments.js?v=2e61817721';
-import { isFlagged, setFlag } from './flags.js?v=a665c719b2';
-import { setPageParts, downloadExtract, staged, stagedCounts, clearStaged } from './extract.js?v=278a365937';
+import { colorSwatches, setBands } from './color-edits.js?v=c68968c7cb';
+import { renderCommentBox } from './comments.js?v=de26226438';
+import { isFlagged, setFlag } from './flags.js?v=17e3ca31f9';
+import { setPageParts, downloadExtract, staged } from './extract.js?v=45708568a5';
+import { counts, clearAll, setCatalog } from './feedback-store.js?v=25ea3ed013';
+import { startSync, syncNote } from './sync.js?v=4540ae4abc';
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { loadWords, makeSearch } from './search.js?v=7b65e5de9b';
+import { loadWords, makeSearch } from './search.js?v=61a935ceea';
 import {
   number, longest, kindParent, kindChain, dimensions, meta,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, TAG_TYPES, lintLevels, lintChecks, lintText, lintPlain, lintView,
   withParents, collectColors, hydrate, WORKFILES, modelUrl, flatMode, setLighting, wireMode, setWire,
   trackLook, viewOf, copyWithFeedback, readStore, writeStore,
-} from './shared.js?v=314fa5c08e';
-import './bouwstempel.js?v=36c12f4f03';
+} from './shared.js?v=fb26cf81a6';
+import './bouwstempel.js?v=0e048a157f';
 
 const el = (sel) => document.querySelector(sel);
 
@@ -374,7 +376,7 @@ function scaleDrawing(model) {
 }
 
 async function drawScale(model, canvas) {
-  const { drawFamily } = await import('./scale-draw.js?v=c37932a880');
+  const { drawFamily } = await import('./scale-draw.js?v=1197598ebf');
   const scaleTag = (model.tags ?? []).find((t) => t.startsWith('scale-'));
   const own = (scaleTag && limits[`${model.kind} ${scaleTag}`]) ?? limits[model.kind] ?? {};
   const long = longest(model);
@@ -643,7 +645,7 @@ function drawResults() {
   const extra = staged();
   const own = Object.values(state.verdicts);
   const open = own.filter((v) => !v.sent).length;
-  const others = stagedCounts().filter((c) => c.n > 0).map((c) => `${c.n} ${c.n === 1 ? c.one : c.many}`);
+  const others = counts();
   const nothing = !own.length && !others.length;
   el('#results-note').textContent = nothing
     ? 'Nothing judged yet.'
@@ -726,10 +728,10 @@ function bind() {
     markSent();
   });
   el('#clear').addEventListener('click', () => {
-    if (!confirm('Clear all verdicts here, plus every comment, tag edit and colour mark in this browser? Judged models come back in the list.')) return;
+    if (!confirm(`Clear all verdicts here, plus every comment, tag edit and colour mark ${syncNote()}? Judged models come back in the list.`)) return;
     state.verdicts = {};
     save();
-    clearStaged();
+    clearAll();
     restart();
     show('results');
   });
@@ -776,6 +778,7 @@ async function start() {
   limits = data.limits ?? {};
   longestKinds = new Set(data.byLongest ?? []);
   setBands(bands);
+  setCatalog(data.models, [...tags.values()]);
   for (const tag of tags.values()) if (tag.parent) parentOf.set(tag.id, tag.parent);
 
   for (const [id, own] of Object.entries(state.verdicts)) {
@@ -785,6 +788,7 @@ async function start() {
   if (TABS.some((t) => t.id === params.get('tab'))) state.tab = params.get('tab');
 
   setPageParts(judgeSection);
+  startSync();
   bind();
   restart();
   show('deck');

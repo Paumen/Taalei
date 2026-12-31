@@ -390,5 +390,8 @@ export function readStore(key) {
 export function writeStore(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
-  } catch {}
+    return true;
+  } catch {
+    return false;
+  }
 }
