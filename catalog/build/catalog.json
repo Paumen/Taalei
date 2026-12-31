@@ -28711,8 +28711,8 @@
    "id": "metal-painted",
    "name": "Steel painted",
    "type": "material",
-   "description": "Painted steel: land vehicles, household appliances and bulk containers.",
-   "count": 206,
+   "description": "Painted steel, only on kinds that list its colours: land vehicles, household appliances, bulk containers, soda cans, hydrants, hand pumps, long bridges and table clocks.",
+   "count": 219,
    "parent": "metal"
   },
   {
@@ -28777,6 +28777,14 @@
    "type": "material",
    "description": "Concrete and asphalt: road surfaces, crossings, car parks. Kerbs and pavement are masonry.",
    "count": 74,
+   "parent": "stone"
+  },
+  {
+   "id": "stone-painted",
+   "name": "Wall painted",
+   "type": "material",
+   "description": "Painted wall, only on kinds that list its colours: commercial buildings, churches and the lighthouse.",
+   "count": 5,
    "parent": "stone"
   },
   {
@@ -28931,6 +28939,14 @@
    "parent": "wood"
   },
   {
+   "id": "wood-painted",
+   "name": "Wood painted",
+   "type": "material",
+   "description": "Painted wood, only on kinds that list its colours: pencils, commercial buildings and the TNT barrel.",
+   "count": 9,
+   "parent": "wood"
+  },
+  {
    "id": "bark",
    "name": "Bark",
    "type": "material",
@@ -29031,7 +29047,7 @@
    "name": "Cloth dark",
    "type": "material",
    "description": "Dark cloth: banners, upholstery, cushions, rugs, clothing.",
-   "count": 581,
+   "count": 586,
    "parent": "textile-cloth"
   },
   {
@@ -50345,6 +50361,7 @@
    "tags": [
     "ct",
     "metal-iron-mid",
+    "metal-painted",
     "scale-big",
     "stone-concrete",
     "stone-masonry-mid"
@@ -124907,6 +124924,7 @@
    "tags": [
     "ct",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
     "paper-sheet",
     "tba"
@@ -142933,6 +142951,7 @@
    ],
    "tags": [
     "isa",
+    "metal-painted",
     "metal-steel",
     "modern"
    ],
@@ -187683,6 +187702,7 @@
    ],
    "tags": [
     "kay",
+    "textile-cloth-dark",
     "textile-cloth-light",
     "wood-dark"
    ],
@@ -192566,6 +192586,7 @@
    ],
    "tags": [
     "kay",
+    "textile-cloth-dark",
     "textile-cloth-light",
     "wood-dark"
    ],
@@ -192611,6 +192632,7 @@
    "tags": [
     "kay",
     "scale-small",
+    "textile-cloth-dark",
     "textile-cloth-light"
    ],
    "variant": "kay-minigame/target-stand",
@@ -193737,7 +193759,8 @@
    ],
    "tags": [
     "kay",
-    "metal-iron-dark"
+    "metal-iron-dark",
+    "metal-painted"
    ]
   },
   {
@@ -198576,6 +198599,7 @@
    ],
    "tags": [
     "kay",
+    "metal-painted",
     "metal-steel",
     "modern",
     "paper-sheet"
@@ -233431,6 +233455,7 @@
    "tags": [
     "broken",
     "ken",
+    "metal-painted",
     "metal-steel",
     "modern"
    ],
@@ -233474,6 +233499,7 @@
    ],
    "tags": [
     "ken",
+    "metal-painted",
     "metal-steel",
     "modern"
    ],
@@ -234795,6 +234821,7 @@
     "ken",
     "metal-steel",
     "robin-hood",
+    "textile-cloth-dark",
     "wood-dark"
    ],
    "thickRel": 1.12
@@ -263421,6 +263448,7 @@
     "ken",
     "stone-masonry-light",
     "stone-masonry-mid",
+    "stone-painted",
     "storeys-1",
     "style-other"
    ],
@@ -263475,6 +263503,7 @@
     "metal-iron-dark",
     "stone-masonry-light",
     "stone-masonry-mid",
+    "stone-painted",
     "storeys-1",
     "style-other"
    ],
@@ -263521,6 +263550,7 @@
     "ken",
     "stone-masonry-light",
     "stone-masonry-mid",
+    "stone-painted",
     "storeys-1",
     "style-other"
    ],
@@ -346873,6 +346903,7 @@
    ],
    "tags": [
     "m3",
+    "metal-painted",
     "metal-steel",
     "modern"
    ],
@@ -361356,6 +361387,7 @@
     "metal-gold",
     "mint",
     "stone-masonry-light",
+    "stone-painted",
     "storeys-1",
     "style-other",
     "wood-dark"
@@ -373961,7 +373993,8 @@
     "stone-masonry-light",
     "storeys-1",
     "style-medieval",
-    "wood-dark"
+    "wood-dark",
+    "wood-painted"
    ],
    "thickRel": 0.91
   },
@@ -377063,6 +377096,7 @@
     "#7b3425"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "qua"
    ]
@@ -448151,7 +448185,8 @@
     "metal-iron-mid",
     "rgp",
     "textile-rope",
-    "wood-dark"
+    "wood-dark",
+    "wood-painted"
    ],
    "thickRel": 1.11
   },
@@ -476566,6 +476601,7 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "modern",
     "sty"
@@ -481309,7 +481345,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-red",
@@ -481353,7 +481390,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "thickRel": 1.12
@@ -481439,7 +481477,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-blue",
@@ -481526,7 +481565,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-blue",
@@ -481570,7 +481610,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "thickRel": 1.15
@@ -481613,7 +481654,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "thickRel": 1.12
@@ -481656,7 +481698,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "thickRel": 1.15
@@ -482502,6 +482545,7 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "modern",
     "sty"
@@ -489470,6 +489514,7 @@
     "#9e6d44"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "stone-masonry-mid",
     "taalei",
@@ -489515,6 +489560,7 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "taalei"
    ],
@@ -490704,6 +490750,7 @@
     "sailing",
     "special-emissive",
     "stone-masonry-light",
+    "stone-painted",
     "storeys-4",
     "style-other",
     "taalei",
@@ -515504,6 +515551,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "textile-cloth-dark",
     "textile-cloth-light",
     "wizp",
     "wood-dark"

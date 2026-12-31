@@ -1,5 +1,5 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=be64ad4a9c';
-import { makeChipStrip, layoutChips, syncChips, showChipState, chipName, nextState } from './chiprij.js?v=0d8903d221';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=f1f5a88515';
+import { makeChipStrip, layoutChips, syncChips, showChipState, chipName, nextState } from './chiprij.js?v=6a02a53a0f';
 import { colorSwatches, setBands } from './color-edits.js?v=2122adfc40';
 import { renderCommentBox } from './comments.js?v=ee89dce7be';
 import { isFlagged, setFlag } from './flags.js?v=df1e0eee7e';

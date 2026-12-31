@@ -9,7 +9,7 @@ and holds for its subtypes unless they set their own.
 bands.<size>        on the same node, wins over bands for a model of that size.
 palette.<material>  on a kind in lint/kinds.json, adds bands to that
                     material's own palette, not its subtypes', for that kind
-                    and below.
+                    and below; a list on a kind below replaces it there.
 A model passes when it shows at least one band from the list. A list with
 transparent is not checked. Exemptions under palette in lint/variables.json.`;
 
