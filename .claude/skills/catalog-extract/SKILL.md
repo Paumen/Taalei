@@ -27,8 +27,8 @@ After the change is merged, close what was handled:
     node tools/feedback/feedback.mjs done --read=<read> <kit/model | full key> ...
 
 The second closes everything on a model, or one item by its key
-(`comment|<id>`, `colour|<id>|<hex>`, `tag|<id>|<tag>`). A comment and a
-`partial` mark never close by themselves. What changed after `read` stays open.
+(`flag|<id>`, `comment|<id>`, `colour|<id>|<hex>`, `tag|<id>|<tag>`). A flag, a comment and
+a `partial` mark never close by themselves. What changed after `read` stays open.
 
 ## 1. A band is not a part
 

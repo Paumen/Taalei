@@ -1,11 +1,11 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=0ccabc703b';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=10b3f886e7';
 import { makeChipStrip, layoutChips, syncChips, showChipState, chipName, nextState } from './chiprij.js?v=c7da4f8893';
-import { colorSwatches, setBands } from './color-edits.js?v=c68968c7cb';
-import { renderCommentBox } from './comments.js?v=de26226438';
-import { isFlagged, setFlag } from './flags.js?v=17e3ca31f9';
-import { setPageParts, downloadExtract, staged } from './extract.js?v=45708568a5';
-import { counts, clearAll, setCatalog } from './feedback-store.js?v=25ea3ed013';
-import { startSync, syncNote } from './sync.js?v=4540ae4abc';
+import { colorSwatches, setBands } from './color-edits.js?v=2122adfc40';
+import { renderCommentBox } from './comments.js?v=ee89dce7be';
+import { isFlagged, setFlag } from './flags.js?v=df1e0eee7e';
+import { setPageParts, downloadExtract, staged } from './extract.js?v=2d32872787';
+import { counts, clearAll, setCatalog } from './feedback-store.js?v=d48d6d9050';
+import { startSync, syncNote } from './sync.js?v=0065a0b206';
 import { stamped } from './stamps.js?v=04e3ee3113';
 import { loadWords, makeSearch } from './search.js?v=61a935ceea';
 import {
@@ -112,7 +112,7 @@ const TABS = [
   { id: 'lint', name: 'Lint', has: (m) => m.lint?.length > 0, empty: 'No lint findings.' },
   {
     id: 'flagged', name: 'Flagged', has: (m) => isFlagged(m.id) || Boolean(state.verdicts[m.id]?.flag),
-    empty: 'No flagged models in this browser. Flag one on the Catalog page and it shows up here.',
+    empty: 'No flagged models. Flag one on the Catalog page and it shows up here.',
   },
 ];
 const activeTab = () => TABS.find((t) => t.id === state.tab) ?? TABS[0];
