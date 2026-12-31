@@ -203,7 +203,22 @@ export function makeGrid({ panel, sections, selection, makeCard }) {
     layoutCards();
   }).observe(panel);
 
-  return { addSection, layoutCards };
+  const topOf = (section, item) => section.grid.getBoundingClientRect().top + item.y * pitch;
+  const placed = () => sections.flatMap((section) => section.cards.map((item) => ({ path: item.path, top: topOf(section, item) })));
+
+  function keepPlace(redraw, changedPath) {
+    const seen = placed().find(({ path, top }) => top >= 0 && path !== changedPath);
+    panel.style.minHeight = `${panel.offsetHeight}px`;
+    redraw();
+    panel.style.minHeight = '';
+    if (!seen) return;
+    const shifts = placed().filter(({ path }) => path === seen.path).map(({ top }) => top - seen.top);
+    if (!shifts.length) return;
+    scrollBy({ top: shifts.reduce((a, b) => (Math.abs(b) < Math.abs(a) ? b : a)), behavior: 'instant' });
+    showNear();
+  }
+
+  return { addSection, layoutCards, keepPlace };
 }
 
 const PER_ROW_KEY = 'catalogus-per-rij';
