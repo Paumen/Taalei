@@ -1071,6 +1071,7 @@
        "id": "infra-vehicle-land",
        "longest.min": 0.8,
        "longest.max": 1.8,
+       "bands.max": 6,
        "children": [
         {
          "id": "infra-vehicle-land-wheelchair",
@@ -1079,6 +1080,9 @@
         },
         {
          "id": "infra-vehicle-land-handcart",
+         "palette.metal-painted": [
+          "sienna"
+         ],
          "longest.min": 0.5,
          "longest.max": 0.95,
          "thin.min": 0.012,
@@ -1088,7 +1092,6 @@
          "id": "infra-vehicle-land-cart",
          "longest.min": 0.9,
          "longest.max": 1.4,
-         "bands.max": 6,
          "scale": {
           "big": {
            "longest.min": 1.4,
@@ -1098,6 +1101,12 @@
         },
         {
          "id": "infra-vehicle-land-car",
+         "palette.metal-painted": [
+          "sienna",
+          "azure",
+          "hunter",
+          "slate"
+         ],
          "longest.min": 1,
          "longest.max": 1.4,
          "scale": {
@@ -1107,13 +1116,92 @@
         },
         {
          "id": "infra-vehicle-land-truck",
+         "palette.metal-painted": [
+          "sienna",
+          "azure",
+          "hunter",
+          "slate",
+          "ivory"
+         ],
          "longest.min": 1.2,
          "longest.max": 3,
          "bands.max": 7,
          "thin.min": 0.012
         },
         {
+         "id": "infra-vehicle-land-military",
+         "palette.metal-painted": [
+          "moss",
+          "tan",
+          "ivory"
+         ],
+         "palette.textile-cloth-dark": [
+          "hunter"
+         ],
+         "longest.min": 1.1,
+         "longest.max": 2.8,
+         "bands.max": 7
+        },
+        {
+         "id": "infra-vehicle-land-work",
+         "palette.metal-painted": [
+          "amber",
+          "hunter",
+          "ivory"
+         ],
+         "longest.min": 0.85,
+         "longest.max": 2.8,
+         "bands.max": 7,
+         "thin.min": 0.012
+        },
+        {
+         "id": "infra-vehicle-land-emergency",
+         "palette.metal-painted": [
+          "sienna",
+          "slate",
+          "ivory"
+         ],
+         "longest.min": 0.9,
+         "longest.max": 1.7,
+         "bands.max": 7
+        },
+        {
+         "id": "infra-vehicle-land-racecar",
+         "palette.metal-painted": [
+          "sienna",
+          "hunter",
+          "azure",
+          "amber",
+          "slate",
+          "ivory"
+         ],
+         "longest.min": 1,
+         "longest.max": 1.4,
+         "scale": {
+          "big": 1.6
+         }
+        },
+        {
+         "id": "infra-vehicle-land-publictransport",
+         "palette.metal-painted": [
+          "sienna",
+          "amber",
+          "ivory"
+         ],
+         "longest.min": 1.2,
+         "longest.max": 2.4,
+         "bands.max": 7,
+         "thin.min": 0.012
+        },
+        {
          "id": "infra-vehicle-land-train",
+         "palette.metal-painted": [
+          "sienna",
+          "hunter",
+          "azure",
+          "amber",
+          "ivory"
+         ],
          "high.min": 0.4,
          "high.max": 1.4,
          "band": [
@@ -2059,6 +2147,9 @@
    "children": [
     {
      "id": "device-householdappliance",
+     "palette.metal-painted": [
+      "sienna"
+     ],
      "longest.min": 0.2,
      "longest.max": 0.5,
      "children": [
@@ -3026,6 +3117,9 @@
     },
     {
      "id": "decor-seasonal",
+     "palette.paper-sheet": [
+      "sienna"
+     ],
      "longest.min": 0.3,
      "longest.max": 1.4,
      "thin.min": 0.005,
@@ -3717,7 +3811,10 @@
            "id": "handheldtool-weapon-munition-explosives-grenade"
           },
           {
-           "id": "handheldtool-weapon-munition-explosives-dynamite"
+           "id": "handheldtool-weapon-munition-explosives-dynamite",
+           "palette.paper-sheet": [
+            "sienna"
+           ]
           },
           {
            "id": "handheldtool-weapon-munition-explosives-mine"
@@ -4457,6 +4554,10 @@
        "children": [
         {
          "id": "container-bulkcontainer-box-chest",
+         "palette.metal-painted": [
+          "azure",
+          "hunter"
+         ],
          "high.min": 0.2,
          "high.max": 0.6,
          "mat.metal": [
@@ -4477,6 +4578,10 @@
         },
         {
          "id": "container-bulkcontainer-box-crate",
+         "palette.metal-painted": [
+          "azure",
+          "hunter"
+         ],
          "longest.min": 0.25,
          "longest.max": 0.8,
          "thin.min": 0.005,
@@ -4556,6 +4661,10 @@
         },
         {
          "id": "container-bulkcontainer-box-locker",
+         "palette.metal-painted": [
+          "azure",
+          "hunter"
+         ],
          "longest.min": 0.7,
          "longest.max": 1,
          "band.textile-cloth": [
@@ -4574,6 +4683,12 @@
         },
         {
          "id": "container-bulkcontainer-box-cargo",
+         "palette.metal-painted": [
+          "sienna",
+          "hunter",
+          "azure",
+          "amber"
+         ],
          "longest.min": 1.8,
          "longest.max": 2.5,
          "scale": {
@@ -4585,6 +4700,10 @@
         },
         {
          "id": "container-bulkcontainer-box-dumpster",
+         "palette.metal-painted": [
+          "amber",
+          "hunter"
+         ],
          "longest.min": 0.6,
          "longest.max": 2
         },
@@ -4614,7 +4733,8 @@
        "mat.metal": [
         "metal-steel",
         "metal-iron-mid",
-        "metal-iron-dark"
+        "metal-iron-dark",
+        "metal-painted"
        ],
        "has": [
         [
@@ -4627,6 +4747,11 @@
        "children": [
         {
          "id": "container-bulkcontainer-barrel-metal",
+         "palette.metal-painted": [
+          "sienna",
+          "azure",
+          "amber"
+         ],
          "longest.min": 0.3,
          "longest.max": 0.45
         },
@@ -4639,6 +4764,11 @@
       },
       {
        "id": "container-bulkcontainer-cylinder",
+       "palette.metal-painted": [
+        "sienna",
+        "azure",
+        "amber"
+       ],
        "longest.min": 0.2,
        "longest.max": 0.6,
        "thin.min": 0.005
@@ -4650,6 +4780,10 @@
       },
       {
        "id": "container-bulkcontainer-trashcan",
+       "palette.metal-painted": [
+        "amber",
+        "hunter"
+       ],
        "longest.min": 0.25,
        "longest.max": 0.6,
        "thin.min": 0.012,

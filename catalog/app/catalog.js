@@ -1,9 +1,9 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=10b3f886e7';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=be64ad4a9c';
 import { loadWords, makeSearch } from './search.js?v=61a935ceea';
 import {
   layoutChips, chipName, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
-} from './chiprij.js?v=c7da4f8893';
+} from './chiprij.js?v=0d8903d221';
 import { colorSwatches, setBands } from './color-edits.js?v=2122adfc40';
 import { renderCommentBox } from './comments.js?v=ee89dce7be';
 import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?v=d48d6d9050';
