@@ -5,13 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taaleiland — Reject: turned down</title>
 <meta name="description" content="Models from the source packs that will not be imported: their style does not fit the island, or the catalog already has the shape. Shown straight from the source, so a call can be looked at again.">
-<meta name="catalogus-gebouwd" content="2026-12-31T17:51:19Z">
-<meta name="catalogus-versie" content="6182af3b78">
-<meta name="catalogus-hashes" content="catalog.json:4cab114d0b catalog-list.json:1c2e5afa21 catalog-facts.json:e1437d22d0 thumbs.json:5ff6cd3636 scale-groups.json:cfb26a7d99 size-curves.json:c1dfe97cea tbd.json:5123d2e3dd reject.json:96137f3433 meaning.json:6fc3f62d4f npc.json:55a2b46d9d packs.json:6598499439 search-words.json:d35e7bc6fd old-names.json:6994142ce5 kinds.json:be324c1799 measures.json:4cf7a6d9ac variables.json:1e09e87bf7">
-<link rel="stylesheet" href="catalog.css?v=786d178ba6">
-<link rel="stylesheet" href="list.css?v=c740c7f43f"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
+<meta name="catalogus-gebouwd" content="2026-12-31T17:53:16Z">
+<meta name="catalogus-versie" content="d464fc6ba5">
+<meta name="catalogus-hashes" content="catalog.json:4cab114d0b catalog-list.json:1c2e5afa21 catalog-facts.json:e1437d22d0 thumbs.json:5ff6cd3636 scale-groups.json:cfb26a7d99 size-curves.json:c1dfe97cea tbd.json:f8854f3b87 reject.json:96137f3433 meaning.json:6fc3f62d4f npc.json:55a2b46d9d packs.json:6598499439 search-words.json:d35e7bc6fd old-names.json:6994142ce5 kinds.json:be324c1799 measures.json:4cf7a6d9ac variables.json:1e09e87bf7">
+<link rel="stylesheet" href="catalog.css?v=786d178ba6"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
 </head>
-<body data-list="../build/reject.json" data-judge="reject" data-reject>
+<body data-source="reject">
 
 <header class="kop">
   <nav class="paginabalk" aria-label="Pages">
@@ -24,77 +23,102 @@
     <a href="../../scenes/view.html">Scenes</a>
   </nav>
 
-  <nav class="paginabalk sub-bar" aria-label="TBD pages">
-    <a href="tbd.html">TBD</a>
-    <a href="npc.html">NPC</a>
-    <span aria-current="page">Reject</span>
-  </nav>
+  <input type="search" class="search-box" id="search" placeholder="Search: farm house, tree -dead" aria-label="Search models"
+         autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
 
-  <p class="kop-sub" id="samenvatting">Loading…</p>
+  <div class="knopgroep">
+    <button class="icoon-knop" id="kiesmodus" type="button" aria-pressed="false" aria-label="Select"
+            title="Select — tap cards to select them instead of opening them, drag across cards to select a run">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/>
+        <path d="m8.5 11.5 3.5 3.5L21 6"/>
+      </svg>
+    </button>
 
-  <div class="kop-bediening">
-    <div class="knopgroep">
-      <a class="licht-knop" id="judge-all" href="judge.html?source=reject"
-         title="Go through these one at a time and note per direction whether the call still stands">Judge these</a>
+    <button class="icoon-knop" id="licht" type="button" aria-pressed="false" aria-label="Flat"
+            title="Flat — shows the models unlit: only the source colours, with the shading baked into them">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="8"/>
+        <path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/>
+      </svg>
+    </button>
 
-      <a class="licht-knop" id="judge-pack" href="judge.html?source=reject" hidden
-         title="Judge only the models of the pack this page is filtered to">Judge this pack</a>
+    <button class="icoon-knop" id="wire" type="button" aria-pressed="false" aria-label="Wire"
+            title="Wire — shows the models as wireframe: every triangle edge">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 3 21 19H3z"/>
+        <path d="M12 3v16M7.5 11 12 19l4.5-8M7.5 11h9"/>
+      </svg>
+    </button>
 
-      <button class="licht-knop" id="kiesmodus" type="button" aria-pressed="false"
-              title="Tap cards to select them instead of opening them — drag across cards to select a run">Select</button>
+    <button class="icoon-knop" id="gevlagd" type="button" aria-pressed="false" aria-label="Flagged"
+            title="Flagged — show only the models you flagged in this browser">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M6 21V4"/>
+        <path d="M6 4h11l-2 4 2 4H6"/>
+      </svg>
+    </button>
 
-      <button class="licht-knop" id="licht" type="button" aria-pressed="false"
-              title="Shows the models unlit: only the source colours, with the shading baked into them">Flat</button>
-    </div>
+    <a class="icoon-knop" id="judge" href="judge.html?source=reject" aria-label="Judge"
+       title="Judge — go through these models one at a time, only one pack when one is picked">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 4v16M8 20h8M5 7h14"/>
+        <path d="M5 7 2.5 13h5zM19 7l-2.5 6h5z"/>
+      </svg>
+    </a>
   </div>
-  <span class="bouwstempel" id="bouwstempel"></span>
 </header>
 
-<p class="uitleg-blok">
-  These models sit in a source pack under <code>kits/sources</code> and are turned down, each for a
-  reason: <em>style</em> — shape, proportion or finish that does not fit the island — or
-  <em>duplicate</em> — the catalog already has this shape. Hue and size are out of scope here:
-  those are fixed on import. The list lives in <code>catalog/data/rejects.json</code>.
-  They're shown exactly as the source has them: own colours, own scale, no palette. Models of one
-  pack that share a shape and differ only in colour sit on one card, marked ⧉; the other colours
-  are in the model panel.
-</p>
+<div class="balken" id="balken">
+<div class="kleurbalk" id="list-row">
+<nav class="paginabalk sub-bar" aria-label="TBD pages">
+  <a href="tbd.html">TBD</a>
+  <a href="npc.html">NPC</a>
+  <span aria-current="page">Reject</span>
+</nav>
+</div>
+
+<div id="tagbalk"></div>
+</div>
 
 <div class="sort-bar">
-  <input type="search" id="zoek" placeholder="Search by name" autocomplete="off" aria-label="Search by name">
-
-  <select id="groepering" aria-label="Group by" title="Group by">
-    <option value="bron" selected>by source pack</option>
-    <option value="kind">by kind</option>
-    <option value="geen">no grouping</option>
-  </select>
-
-  <select id="filter-bron" aria-label="Source pack" title="Source pack">
-    <option value="">all packs</option>
-  </select>
-
-  <select id="filter-reden" aria-label="Why it was turned down" title="Why it was turned down">
-    <option value="">every reason</option>
-    <option value="style">turned down for style</option>
-    <option value="dedupe">turned down as duplicate</option>
-    <option value="size">turned down for size</option>
-  </select>
-
-  <select id="filter-staat" aria-label="Where the pack stands" title="Where the pack stands">
-    <option value="">imported and never imported packs</option>
-    <option value="uit">taken out of an imported pack</option>
-    <option value="nooit">from a pack that was never imported</option>
-  </select>
+  <p class="kop-sub" id="samenvatting">Loading…</p>
+  <span class="bouwstempel" id="bouwstempel"></span>
 
   <button class="sort-bar-reset" id="alles-wis" type="button" hidden>Reset</button>
 
-  <select id="sortering" aria-label="Sort by" title="Sort by">
-    <option value="naam">by name</option>
-    <option value="groot">largest first</option>
-    <option value="klein">smallest first</option>
-    <option value="zwaar">most triangles</option>
-    <option value="licht">fewest triangles</option>
-  </select>
+  <div class="sort-bar-choices">
+    <select id="groepering" aria-label="Group by" title="Group by">
+      <option value="geen">no grouping</option>
+      <option value="pack" selected>by pack</option>
+    </select>
+
+    <select id="per-rij" aria-label="Thumbs per row" title="Thumbs per row">
+      <option value="">auto row</option>
+      <option value="2">2 per row</option>
+      <option value="3">3 per row</option>
+      <option value="4">4 per row</option>
+      <option value="5">5 per row</option>
+      <option value="6">6 per row</option>
+      <option value="7">7 per row</option>
+      <option value="8">8 per row</option>
+      <option value="9">9 per row</option>
+      <option value="10">10 per row</option>
+      <option value="11">11 per row</option>
+      <option value="12">12 per row</option>
+    </select>
+
+    <select id="sortering" aria-label="Sort by" title="Sort by">
+      <option value="match" hidden>best match</option>
+      <option value="name">by name</option>
+      <option value="pack">by pack</option>
+      <option value="size">by size</option>
+      <option value="tris">by triangles</option>
+      <option value="tpu">by triangles per unit</option>
+      <option value="bytes">by file size</option>
+    </select>
+    <button type="button" class="sort-direction" id="sort-direction"></button>
+  </div>
 </div>
 
 <main id="paneel"></main>
@@ -105,8 +129,10 @@
   <button class="detail-sluit" id="detail-sluit" aria-label="Close">&times;</button>
   <div class="detail-viewer" id="detail-viewer"></div>
   <div class="detail-info">
-    <h2 id="detail-naam"></h2>
-    <p class="detail-herkomst" id="detail-herkomst"></p>
+    <div class="detail-kop">
+      <h2 id="detail-naam"></h2>
+      <p class="detail-herkomst" id="detail-herkomst"></p>
+    </div>
     <dl id="detail-gegevens"></dl>
     <div class="detail-keuze" id="detail-variant" hidden>
       <span class="detail-keuze-kop">Colours</span>
@@ -114,6 +140,7 @@
     </div>
     <div class="detail-acties">
       <button id="detail-kopieer">Copy path</button>
+      <button id="detail-vlag" aria-pressed="false">Flag</button>
       <button id="detail-selecteer" aria-pressed="false">Add to selection</button>
       <a id="detail-download" download>Download .glb</a>
     </div>
@@ -128,5 +155,5 @@
 </div>
 
 <script src="vendor/model-viewer.min.js" type="module"></script>
-<script src="list.js?v=e1d597455c" type="module"></script></body>
+<script src="list.js?v=9315adf247" type="module"></script></body>
 </html>
