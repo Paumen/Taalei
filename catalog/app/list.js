@@ -5,7 +5,7 @@ import {
   flatMode, setLighting, wireMode, setWire, watchViewers, makeSelection, choiceChip,
   copyPathsOnClick, copyWithFeedback, fillFacts,
 } from './shared.js?v=314fa5c08e';
-import { buildChipRow, clearStates, keysWithState, layoutChips, syncSubtypes } from './chiprij.js?v=c7da4f8893';
+import { buildChipRow, clearStates, keysWithState, layoutChips, syncSubtypes } from './chiprij.js?v=0d8903d221';
 import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=144f63b07b';
 import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=a665c719b2';
 import './bouwstempel.js?v=36c12f4f03';

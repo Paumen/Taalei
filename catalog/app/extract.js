@@ -1,4 +1,4 @@
-import { pendingCount, clearEdits, allEdits, onChange as onTagEdit } from './tag-edits.js?v=dca42f219d';
+import { pendingCount, clearEdits, allEdits, onChange as onTagEdit } from './tag-edits.js?v=506c560b5d';
 import { markCount, clearMarks, allMarks, onChange as onMark } from './color-edits.js?v=aca9a56aec';
 import { commentCount, clearComments, allComments, allViews, onChange as onComment } from './comments.js?v=2e61817721';
 import { meta, saveFile } from './shared.js?v=314fa5c08e';

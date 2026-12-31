@@ -1,4 +1,4 @@
-import { makeChipStrip, layoutChips, syncChips, chipName, shortChipName } from './chiprij.js?v=c7da4f8893';
+import { makeChipStrip, layoutChips, syncChips, chipName, shortChipName } from './chiprij.js?v=0d8903d221';
 import { kindParent, readStore, writeStore } from './shared.js?v=314fa5c08e';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 
