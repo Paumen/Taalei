@@ -36,6 +36,7 @@ const SHORT_NAME = {
   'stone-masonry-light': 'Mason L',
   'stone-masonry-mid': 'Mason M',
   'stone-masonry-dark': 'Mason D',
+  'stone-sandstone': 'Sandst',
   'stone-rock': 'Rock',
   'stone-concrete': 'Concr',
   'earth-soil': 'Soil',
