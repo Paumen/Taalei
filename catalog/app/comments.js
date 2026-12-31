@@ -1,65 +1,19 @@
-import { readStore, writeStore } from './shared.js?v=314fa5c08e';
+import { keyOf } from './feedback.mjs?v=670c677d32';
+import { put, valueOf } from './feedback-store.js?v=25ea3ed013';
 
-const STORAGE_KEY = 'taaleiland-opmerkingen-v1';
-const VIEW_KEY = 'taaleiland-opmerking-zicht-v1';
 const SAVE_AFTER = 400;
 
-let notes = readStore(STORAGE_KEY);
-let views = readStore(VIEW_KEY);
-const listeners = [];
+const commentOf = (model) => valueOf('comment', model.id)?.text ?? '';
 
-function save() {
-  writeStore(STORAGE_KEY, notes);
-  writeStore(VIEW_KEY, views);
-}
-
-function notify() {
-  for (const fn of listeners) fn();
-}
-
-export function onChange(fn) {
-  listeners.push(fn);
-}
-
-const commentOf = (model) => notes[model.id] ?? '';
-
-export const hasComment = (model) => Boolean(notes[model.id]);
+let saveNow = null;
+addEventListener('pagehide', () => saveNow?.());
 
 // The view is whatever the panel was showing when the note was written, so a note
 // about a part carries the angle the part was visible from.
-function setComment(model, text, view = null) {
+function setComment(model, text, view) {
   const trimmed = text.trim();
-  if (trimmed) {
-    notes[model.id] = trimmed;
-    if (view) views[model.id] = view;
-  } else {
-    delete notes[model.id];
-    delete views[model.id];
-  }
-  save();
-  notify();
+  put({ [keyOf('comment', model.id)]: trimmed ? { text: trimmed, ...(view && { view }) } : null });
 }
-
-export function commentCount() {
-  return Object.keys(notes).length;
-}
-
-export function clearComments() {
-  notes = {};
-  views = {};
-  save();
-  notify();
-}
-
-export const allComments = () =>
-  Object.fromEntries(Object.entries(notes).sort(([a], [b]) => a.localeCompare(b)));
-
-export const allViews = () =>
-  Object.fromEntries(
-    Object.entries(views)
-      .filter(([id]) => notes[id])
-      .sort(([a], [b]) => a.localeCompare(b)),
-  );
 
 export function renderCommentBox(container, model, { onChange: onEdit, readView } = {}) {
   container.replaceChildren();
@@ -90,15 +44,20 @@ export function renderCommentBox(container, model, { onChange: onEdit, readView 
   showView();
 
   let timer = null;
+  let typed = false;
   const commit = () => {
     clearTimeout(timer);
-    timer = null;
+    if (!typed) return;
+    typed = false;
     if (field.value.trim() === commentOf(model)) return;
     setComment(model, field.value, readView?.() ?? null);
     onEdit?.();
   };
 
+  saveNow = commit;
+
   field.addEventListener('input', () => {
+    typed = true;
     clearTimeout(timer);
     timer = setTimeout(commit, SAVE_AFTER);
     showView();

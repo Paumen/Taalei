@@ -1,6 +1,6 @@
 ---
 name: catalog-extract
-description: Read a catalogue extract — the JSON the browser stages with tag edits, colour marks and free-text notes per model. Covers reading a mark, finding the part of the geometry it means, applying the tag edits, and reporting back what a colour mark would take. Use when handed a taalei-extract-*.json, or asked what a marked colour, wrong band or note on a catalogue model refers to.
+description: Read a catalogue extract — the JSON the browser stages with tag edits, colour marks and free-text notes per model. Covers reading a mark, finding the part of the geometry it means, applying the tag edits, and reporting back what a colour mark would take. Use when handed a taalei-extract-*.json, asked to work through the feedback left on the catalogue page, or asked what a marked colour, wrong band or note on a catalogue model refers to.
 ---
 
 # Working through a catalogue extract
@@ -15,12 +15,20 @@ A tag edit is applied. A colour mark is diagnosed first, then applied with
 `tools/import/recolour.mjs`, which moves a band, or the part of it on named
 parts, to another cell and keeps the gradient.
 
-The browser keeps its staged edits and marks across rebuilds, so an extract can
-carry ones already done or made against a kind that has since moved. Compare
-every edit and mark against the current tags and the model's `colors` in
-`catalog/build/catalog.json` first: a `wrong` hex the model no longer carries
-or an `add` hex it already carries is done, and a kind edit whose `remove` side
-no longer holds is stale.
+Without a file, read the shared list with `node tools/feedback/feedback.mjs list`:
+the same sections, plus `read` (the time to pass to `done`) and `alreadyMet`
+(edits and marks the catalogue already meets, left out of the sections). A file
+can still carry ones already done: `alreadyMet` tells only about the shared
+list, so compare a file against `catalog/build/catalog.json` first.
+
+After the change is merged, close what was handled:
+
+    node tools/feedback/feedback.mjs done --met
+    node tools/feedback/feedback.mjs done --read=<read> <kit/model | full key> ...
+
+The second closes everything on a model, or one item by its key
+(`comment|<id>`, `colour|<id>|<hex>`, `tag|<id>|<tag>`). A comment and a
+`partial` mark never close by themselves. What changed after `read` stays open.
 
 ## 1. A band is not a part
 

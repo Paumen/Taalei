@@ -192,6 +192,56 @@ a { color: var(--accent); }
   color: var(--papier);
 }
 
+#sync { position: relative; }
+
+#sync[data-state="ok"]::after,
+#sync[data-state="error"]::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 7px;
+  height: 7px;
+  background: #3f9b5a;
+  border-radius: 50%;
+}
+
+#sync[data-state="error"]::after { background: var(--lint-fout); }
+
+.sync-dialog {
+  width: min(360px, calc(100vw - 24px));
+  padding: 14px;
+  color: var(--inkt);
+  font-size: 14px;
+  background: var(--kaart);
+  border: 1px solid var(--lijn);
+  border-radius: 12px;
+}
+
+.sync-dialog::backdrop { background: rgba(20, 16, 14, .55); }
+.sync-dialog p { margin: 0 0 10px; }
+#sync-state { padding-right: 36px; font-weight: 600; }
+
+.sync-dialog input {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid var(--lijn);
+  border-radius: 8px;
+}
+
+.sync-dialog form button,
+#sync-on button {
+  padding: 7px 14px;
+  font: inherit;
+  background: none;
+  border: 1px solid var(--lijn);
+  border-radius: 999px;
+}
+
+.sync-dialog .sync-small { margin: 10px 0 0; font-size: 12px; }
+
 .kleurbalk {
   display: flex;
   align-items: center;
