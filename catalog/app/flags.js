@@ -1,4 +1,4 @@
-import { readStore, writeStore } from './shared.js?v=a670aa0d82';
+import { readStore, writeStore } from './shared.js?v=314fa5c08e';
 
 const STORAGE_KEY = 'taalei-flags-v1';
 

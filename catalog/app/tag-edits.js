@@ -1,5 +1,5 @@
 import { makeChipStrip, layoutChips, syncChips, chipName, shortChipName } from './chiprij.js?v=c7da4f8893';
-import { kindParent, readStore, writeStore } from './shared.js?v=a670aa0d82';
+import { kindParent, readStore, writeStore } from './shared.js?v=314fa5c08e';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 
 const STORAGE_KEY = 'taaleiland-tagedits-v1';
