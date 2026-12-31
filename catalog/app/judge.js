@@ -1,18 +1,18 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=e7f972273f';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=dca42f219d';
 import { makeChipStrip, layoutChips, syncChips, showChipState, chipName, nextState } from './chiprij.js?v=c7da4f8893';
-import { colorSwatches, setBands } from './color-edits.js?v=c48c064e6a';
-import { renderCommentBox } from './comments.js?v=0f2a4f1457';
-import { isFlagged, setFlag } from './flags.js?v=ef65bd41a7';
-import { setPageParts, downloadExtract, staged, stagedCounts, clearStaged } from './extract.js?v=948dea3f56';
+import { colorSwatches, setBands } from './color-edits.js?v=aca9a56aec';
+import { renderCommentBox } from './comments.js?v=2e61817721';
+import { isFlagged, setFlag } from './flags.js?v=a665c719b2';
+import { setPageParts, downloadExtract, staged, stagedCounts, clearStaged } from './extract.js?v=278a365937';
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { loadWords, makeSearch } from './search.js?v=ce58a9e60b';
+import { loadWords, makeSearch } from './search.js?v=7b65e5de9b';
 import {
   number, longest, kindParent, kindChain, dimensions, meta,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, TAG_TYPES, lintLevels, lintChecks, lintText, lintPlain, lintView,
   withParents, collectColors, hydrate, WORKFILES, modelUrl, flatMode, setLighting, wireMode, setWire,
   trackLook, viewOf, copyWithFeedback, readStore, writeStore,
-} from './shared.js?v=a670aa0d82';
-import './bouwstempel.js?v=44af05e814';
+} from './shared.js?v=314fa5c08e';
+import './bouwstempel.js?v=36c12f4f03';
 
 const el = (sel) => document.querySelector(sel);
 
@@ -374,7 +374,7 @@ function scaleDrawing(model) {
 }
 
 async function drawScale(model, canvas) {
-  const { drawFamily } = await import('./scale-draw.js?v=403460d865');
+  const { drawFamily } = await import('./scale-draw.js?v=c37932a880');
   const scaleTag = (model.tags ?? []).find((t) => t.startsWith('scale-'));
   const own = (scaleTag && limits[`${model.kind} ${scaleTag}`]) ?? limits[model.kind] ?? {};
   const long = longest(model);

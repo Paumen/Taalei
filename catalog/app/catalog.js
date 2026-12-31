@@ -1,13 +1,14 @@
-import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=e7f972273f';
-import { loadWords, makeSearch } from './search.js?v=ce58a9e60b';
+import { renderTagEditor, effectiveKind, onChange as onTagEdit } from './tag-edits.js?v=dca42f219d';
+import { loadWords, makeSearch } from './search.js?v=7b65e5de9b';
 import {
   layoutChips, chipName, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
 } from './chiprij.js?v=c7da4f8893';
-import { colorSwatches, setBands } from './color-edits.js?v=c48c064e6a';
-import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=0f2a4f1457';
-import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=ef65bd41a7';
-import { mountExtractBar } from './extract.js?v=948dea3f56';
+import { colorSwatches, setBands } from './color-edits.js?v=aca9a56aec';
+import { renderCommentBox, hasComment, onChange as onComment } from './comments.js?v=2e61817721';
+import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=a665c719b2';
+import { mountExtractBar } from './extract.js?v=278a365937';
+import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=144f63b07b';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
@@ -15,9 +16,9 @@ import {
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, lintLevels, lintChecks, lintText, TAG_TYPES,
   withParents as withParentsIn, collectColors, hydrate, WORKFILES, modelUrl, foldVariants as foldVariantsBy,
   span, glyph, flatMode, trackLook, viewOf, setLighting, wireMode, setWire, attachViewer, watchViewers,
-  makeSelection, choiceChip as makeChoiceChip, copyPathsOnClick, readStore, writeStore,
-} from './shared.js?v=a670aa0d82';
-import './bouwstempel.js?v=44af05e814';
+  makeSelection, choiceChip as makeChoiceChip, copyPathsOnClick, fillFacts,
+} from './shared.js?v=314fa5c08e';
+import './bouwstempel.js?v=36c12f4f03';
 
 const KIT_COLORS = {
   'survival-kit': '#6cb588',
@@ -38,7 +39,6 @@ const thumbs = new Map();
 const sheets = new Map();
 
 const HEAVY_FROM = 5000;
-const NEAR = 1500;
 
 const loadViewer = () => import('./vendor/model-viewer.min.js');
 
@@ -63,6 +63,7 @@ let direction = 'asc';
 
 const selection = makeSelection(() => updateSelection());
 const { chosen: chosenPaths, cardsPerPath, set: setSelection } = selection;
+const { addSection, layoutCards } = makeGrid({ panel, sections, selection, makeCard });
 const familyPerPath = new Map();
 
 let lastChoice = null;
@@ -205,11 +206,6 @@ function makeCard(item) {
     loadViewer();
     observer.observe(box);
   }
-
-  if (item.hue !== undefined) {
-    holder.style.setProperty('--family', `var(--family-${item.hue})`);
-    if (item.label) holder.append(kindLabel(item.label));
-  }
 }
 
 const madeBoxes = () => cards.filter((item) => item.box).map((item) => item.box);
@@ -240,60 +236,6 @@ panel.addEventListener('pointermove', (e) => {
 
 for (const name of ['pointerup', 'pointercancel']) {
   panel.addEventListener(name, () => { swipe = null; });
-}
-
-function makeSection({ id, type, title, count, color, hint, source, icon }) {
-  const section = document.createElement('section');
-  section.className = 'sectie';
-  section.id = id;
-  section.dataset.soort = type;
-  if (color) section.style.setProperty('--sectie-kleur', color);
-
-  const head = document.createElement('div');
-  head.className = 'sectie-kop';
-
-  const titleEl = document.createElement('h2');
-  titleEl.textContent = title;
-  if (icon) titleEl.insertAdjacentHTML('afterbegin', icon);
-
-  const countEl = document.createElement('span');
-  countEl.className = 'aantal';
-  countEl.textContent = number.format(count);
-
-  head.append(titleEl, countEl);
-
-  if (hint) {
-    const p = document.createElement('p');
-    p.className = 'uitleg';
-    p.textContent = hint;
-    head.append(p);
-  }
-
-  if (source) {
-    const link = document.createElement('a');
-    link.className = 'bron';
-    link.href = source.href;
-    link.textContent = source.text;
-    link.rel = 'noopener';
-    head.append(link);
-  }
-
-  const all = document.createElement('button');
-  all.type = 'button';
-  all.className = 'sectie-alles';
-  all.textContent = 'Select all';
-  all.addEventListener('click', () => {
-    const own = sections.find((s) => s.element === section);
-    if (!own) return;
-    const on = !own.cards.every((k) => chosenPaths.has(k.path));
-    setSelection(own.cards.flatMap((k) => k.paths), on);
-  });
-  head.append(all);
-
-  const grid = document.createElement('div');
-  grid.className = 'rooster windowed';
-  section.append(head, grid);
-  return { section, grid, countEl };
 }
 
 const SORTS = {
@@ -425,128 +367,6 @@ function kindPanels(parts) {
   return [...panels.values()];
 }
 
-const FAMILY_HUES = 6;
-const SHADES = ['20%', '38%', '56%', '72%'];
-
-function placeKinds(items, cols) {
-  items.forEach((item, i) => Object.assign(item, { x: i % cols, y: Math.floor(i / cols) }));
-  items.forEach(({ label, hue, x }, start) => {
-    if (!label) return;
-    const size = label.cards.length;
-    const around = [
-      ...items.slice(Math.max(0, start - cols), Math.min(start, Math.max(0, start - cols + size))),
-      ...items.slice(Math.max(0, start - 1), start),
-    ].filter((item) => item.hue === hue);
-    const touching = (shade) => around.filter((item) => item.shade === shade).length;
-    const shade = SHADES.reduce((best, next) => (touching(next) < touching(best) ? next : best));
-    for (const item of label.cards) item.shade = shade;
-    label.width = `calc(${Math.min(size, cols - x) * 100}% - 2px)`;
-  });
-  return items;
-}
-
-function placeCard(item) {
-  if (!item.element) makeCard(item);
-  const { element } = item;
-  element.style.gridArea = `${item.y + 1} / ${item.x + 1}`;
-  if (item.hue === undefined) return element;
-  element.style.setProperty('--shade', item.shade);
-  if (item.label) element.querySelector('.soort-label').style.maxWidth = item.label.width;
-  return element;
-}
-
-const narrow = matchMedia('(max-width: 560px)');
-let panelWidth = panel.clientWidth;
-let pitch = 0;
-
-function layoutCards() {
-  if (!sections.length) return;
-  const perRow = Number(document.body.style.getPropertyValue('--per-rij')) || 0;
-  panel.style.setProperty('--kolommen', perRow || Math.max(1, Math.floor((panelWidth - 6) / (narrow.matches ? 72 : 108))));
-  panel.style.minHeight = `${panel.offsetHeight}px`;
-
-  for (const section of sections) {
-    section.grid.replaceChildren();
-    section.grid.style.gridAutoRows = '';
-    section.grid.style.height = '';
-    section.shown = new Map();
-    section.backing = document.createElement('div');
-    section.backing.className = 'backing';
-    section.grid.append(section.backing);
-    section.from = section.to = null;
-  }
-  const [{ grid: sample, cards: [first] }] = sections;
-  if (!first.element) makeCard(first);
-  first.element.style.gridArea = '';
-  sample.append(first.element);
-  const style = getComputedStyle(sample);
-  const cols = style.gridTemplateColumns.split(' ').length;
-  const gap = parseFloat(style.rowGap);
-  const height = first.element.getBoundingClientRect().height;
-  const card = first.element.querySelector('.kaart');
-  const cell = {
-    '--cell-w': first.element.getBoundingClientRect().width + (parseFloat(style.columnGap) || 0),
-    '--cell-h': height + gap,
-    '--card-x': card.offsetLeft,
-    '--card-y': card.offsetTop,
-    '--card-w': card.offsetWidth,
-    '--card-h': card.offsetHeight,
-  };
-  first.element.remove();
-  for (const [name, value] of Object.entries(cell)) panel.style.setProperty(name, `${value}px`);
-  pitch = height + gap;
-
-  for (const section of sections) {
-    const placed = section.byKind
-      ? placeKinds(section.cards, cols)
-      : section.cards.map((item, i) => Object.assign(item, { x: i % cols, y: Math.floor(i / cols) }));
-    section.rows = [];
-    for (const item of placed) (section.rows[item.y] ??= []).push(item);
-    section.grid.style.gridAutoRows = `${height}px`;
-    section.grid.style.height = `${section.rows.length * pitch - gap}px`;
-  }
-  panel.style.minHeight = '';
-  showNear();
-}
-
-function showNear() {
-  const tops = sections.map((section) => section.grid.getBoundingClientRect().top);
-  sections.forEach((section, i) => {
-    const { grid, rows, shown, backing } = section;
-    const from = Math.max(0, Math.floor((-NEAR - tops[i]) / pitch));
-    const to = Math.min(rows.length - 1, Math.floor((innerHeight + NEAR - tops[i]) / pitch));
-    for (const [y, row] of shown) {
-      if (y >= from && y <= to) continue;
-      if (row.some((item) => item.element.contains(document.activeElement))) continue;
-      for (const item of row) item.element.remove();
-      shown.delete(y);
-    }
-    const lowest = Math.min(...shown.keys());
-    const before = [];
-    const after = [];
-    for (let y = from; y <= to; y++) {
-      if (shown.has(y)) continue;
-      shown.set(y, rows[y]);
-      (y < lowest ? before : after).push(...rows[y].map(placeCard));
-    }
-    if (before.length) backing.after(...before);
-    if (after.length) grid.append(...after);
-    if (section.from === from && section.to === to) return;
-    Object.assign(section, { from, to });
-    backing.style.top = `${from * pitch}px`;
-    backing.style.height = `${Math.max(0, to + 1 - from) * pitch}px`;
-  });
-}
-
-addEventListener('scroll', showNear, { passive: true });
-addEventListener('resize', showNear);
-
-new ResizeObserver(([entry]) => {
-  if (entry.contentRect.width === panelWidth) return;
-  panelWidth = entry.contentRect.width;
-  layoutCards();
-}).observe(panel);
-
 function sectionsFor(models) {
   const inView = models;
 
@@ -651,7 +471,7 @@ function buildPanel() {
   const blocks = byKind ? kindPanels(parts) : parts.map((part) => ({ ...part, kinds: [{ models: part.models }] }));
 
   for (const block of blocks) {
-    const { section, grid, countEl } = makeSection({
+    const { section, grid, countEl } = addSection({
       id: `${grouping}-${block.id}`,
       type: grouping,
       title: block.title,
@@ -677,22 +497,6 @@ function buildPanel() {
     panel.append(section);
     sections.push({ element: section, grid, byKind, cards: own, countEl });
   }
-}
-
-function kindLabel({ name, short, cards: kindCards }) {
-  const label = span('soort-label');
-  label.append(span('soort-naam', short));
-  const all = document.createElement('button');
-  all.type = 'button';
-  all.className = 'soort-alles';
-  all.textContent = number.format(kindCards.length);
-  all.title = `Select all ${name}`;
-  all.addEventListener('click', () => {
-    const on = !kindCards.every((k) => chosenPaths.has(k.path));
-    setSelection(kindCards.flatMap((k) => k.paths), on);
-  });
-  label.append(all);
-  return label;
 }
 
 const detailViewer = document.querySelector('#detail-viewer');
@@ -723,25 +527,6 @@ function placing(model) {
     marked(model, 'centered', model.centered ? '✓' : '—'),
   );
   return box;
-}
-
-function fillFacts(lines) {
-  const data = document.querySelector('#detail-gegevens');
-  data.replaceChildren();
-  for (const facts of lines) {
-    const line = document.createElement('div');
-    line.className = 'feitrij';
-    for (const { kop, vol, waarde, element } of facts) {
-      const name = document.createElement('dt');
-      name.textContent = kop;
-      if (vol) name.title = vol;
-      const valueEl = document.createElement('dd');
-      if (element) valueEl.append(element);
-      else valueEl.textContent = waarde;
-      line.append(name, valueEl);
-    }
-    data.append(line);
-  }
 }
 
 async function showFacts(model) {
@@ -812,7 +597,7 @@ async function showFacts(model) {
       },
     ],
   ];
-  fillFacts(lines);
+  fillFacts(document.querySelector('#detail-gegevens'), lines);
 }
 
 function showDetail(model) {
@@ -1438,19 +1223,7 @@ async function start() {
     filter();
   });
 
-  const perRowChoice = document.querySelector('#per-rij');
-  const setPerRow = (n) => {
-    perRowChoice.value = n;
-    if (n) document.body.style.setProperty('--per-rij', n);
-    else document.body.style.removeProperty('--per-rij');
-    document.body.toggleAttribute('data-per-rij', Boolean(n));
-    layoutCards();
-  };
-  setPerRow(readStore('catalogus-per-rij').n ?? '');
-  perRowChoice.addEventListener('change', () => {
-    setPerRow(perRowChoice.value);
-    writeStore('catalogus-per-rij', { n: perRowChoice.value });
-  });
+  mountPerRow(document.querySelector('#per-rij'), layoutCards);
 
   const raw = location.hash.slice(1);
   const anchor = raw;

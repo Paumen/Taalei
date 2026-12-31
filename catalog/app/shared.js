@@ -352,6 +352,24 @@ export async function copyWithFeedback(text, button) {
   return ok;
 }
 
+export function fillFacts(data, lines) {
+  data.replaceChildren();
+  for (const facts of lines) {
+    const line = document.createElement('div');
+    line.className = 'feitrij';
+    for (const { kop, vol, waarde, element } of facts) {
+      const name = document.createElement('dt');
+      name.textContent = kop;
+      if (vol) name.title = vol;
+      const valueEl = document.createElement('dd');
+      if (element) valueEl.append(element);
+      else valueEl.textContent = waarde;
+      line.append(name, valueEl);
+    }
+    data.append(line);
+  }
+}
+
 export function saveFile(name, content, type) {
   const url = URL.createObjectURL(new Blob([content], { type }));
   const link = document.createElement('a');
