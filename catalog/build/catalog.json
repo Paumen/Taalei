@@ -1163,7 +1163,7 @@
     "none": 8
    },
    "kitCheck": {
-    "factor": 1.15,
+    "factor": 1.16,
     "kinds": 168
    }
   },
@@ -4339,7 +4339,7 @@
    },
    "kitCheck": {
     "factor": 1.04,
-    "kinds": 88
+    "kinds": 89
    }
   },
   {
@@ -5776,7 +5776,7 @@
     "smooth": 11
    },
    "kitCheck": {
-    "factor": 1.04,
+    "factor": 1.06,
     "kinds": 4
    }
   },
@@ -28712,7 +28712,7 @@
    "name": "Steel painted",
    "type": "material",
    "description": "Painted steel: land vehicles, household appliances and bulk containers.",
-   "count": 183,
+   "count": 206,
    "parent": "metal"
   },
   {
@@ -29031,7 +29031,7 @@
    "name": "Cloth dark",
    "type": "material",
    "description": "Dark cloth: banners, upholstery, cushions, rugs, clothing.",
-   "count": 580,
+   "count": 581,
    "parent": "textile-cloth"
   },
   {
@@ -29117,7 +29117,7 @@
    "name": "Plastic",
    "type": "material",
    "description": "Moulded plastic: coolers, traffic cones, toys, casings, inflatables.",
-   "count": 1779,
+   "count": 1756,
    "parent": "polymer"
   },
   {
@@ -30181,7 +30181,7 @@
    "name": "Public transport",
    "type": "kind",
    "description": "Road vehicle that takes paying or school passengers: bus, taxi. Not: rail vehicles, a private minibus.",
-   "count": 7
+   "count": 8
   },
   {
    "id": "infra-vehicle-land-train",
@@ -34169,7 +34169,7 @@
    "name": "Modern tech",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, or with a kind under kinds or under a kind whose description starts with \"Power: always\"; the models list holds the rest by hand.",
-   "count": 2316
+   "count": 2312
   },
   {
    "id": "storeys-0-5",
@@ -38689,7 +38689,7 @@
   },
   "infra-vehicle-land-publictransport": {
    "high.max": 30,
-   "longest.min": 1.3,
+   "longest.min": 1.2,
    "longest.max": 2.4,
    "tpu.max": 10000
   },
@@ -109736,7 +109736,8 @@
     "grab",
     "metal-iron-dark",
     "metal-painted"
-   ]
+   ],
+   "thickRel": 0.99
   },
   {
    "kit": "grab3d",
@@ -115356,7 +115357,7 @@
   {
    "kit": "grab3d",
    "name": "minibus",
-   "hash": "236ca32fed",
+   "hash": "55ad930567",
    "kind": "infra-vehicle-land-truck",
    "size": "xl",
    "wdh": [
@@ -115367,9 +115368,9 @@
    "tris": 1888,
    "tpu": 663,
    "mat": 1,
-   "bands": 6,
+   "bands": 5,
    "calls": 1,
-   "bytes": 90688,
+   "bytes": 71324,
    "vtx": 2438,
    "grounded": true,
    "centered": true,
@@ -115384,16 +115385,14 @@
    "cells": [
     "5,2",
     "6,0",
-    "5,0",
+    "8,0",
     "6,1",
-    "3,2",
-    "8,0"
+    "3,2"
    ],
    "colors": [
     "#3a3e4b",
     "#7b3425",
     "#b5d5e3",
-    "#c8714b",
     "#dbd0b5",
     "#f1a63b"
    ],
@@ -115401,8 +115400,8 @@
     "glass-clear",
     "grab",
     "metal-iron-dark",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "modern"
    ],
    "thickRel": 1.24,
    "lint": [
@@ -115522,7 +115521,7 @@
   {
    "kit": "grab3d",
    "name": "motorhome",
-   "hash": "2e8479bcca",
+   "hash": "00134bf5fb",
    "kind": "infra-vehicle-land-truck",
    "size": "xl",
    "wdh": [
@@ -115535,7 +115534,7 @@
    "mat": 1,
    "bands": 6,
    "calls": 1,
-   "bytes": 106800,
+   "bytes": 83708,
    "vtx": 2904,
    "grounded": true,
    "centered": true,
@@ -115551,13 +115550,13 @@
     "6,1",
     "5,2",
     "3,2",
-    "3,1",
+    "1,1",
     "6,0",
     "8,0"
    ],
    "colors": [
+    "#21552a",
     "#3a3e4b",
-    "#66852a",
     "#7b3425",
     "#b5d5e3",
     "#dbd0b5",
@@ -115567,8 +115566,8 @@
     "glass-clear",
     "grab",
     "metal-iron-dark",
-    "modern",
-    "plastic"
+    "metal-painted",
+    "modern"
    ],
    "thickRel": 1.47
   },
@@ -156318,6 +156317,7 @@
      }
     }
    ],
+   "thickRel": 0.99,
    "lint": [
     {
      "level": "warning",
@@ -207206,7 +207206,7 @@
   {
    "kit": "kay-space",
    "name": "space-truck-large",
-   "hash": "700ca0e07a",
+   "hash": "6f33a9783d",
    "kind": "infra-vehicle-land-truck",
    "size": "l",
    "wdh": [
@@ -207234,26 +207234,26 @@
    "cells": [
     "13,3",
     "15,3",
-    "5,2",
+    "4,2",
     "3,2",
     "6,1",
     "6,0"
    ],
    "colors": [
+    "#1564a4",
     "#3a3e4b",
     "#59534e",
     "#7a8491",
     "#b5d5e3",
-    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "glass-clear",
     "kay",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rubber",
     "space",
     "special-emissive"
@@ -207264,7 +207264,7 @@
   {
    "kit": "kay-space",
    "name": "space-truck-trailer",
-   "hash": "a8637b0b68",
+   "hash": "4037cceb11",
    "kind": "infra-vehicle-land",
    "size": "l",
    "wdh": [
@@ -207292,14 +207292,14 @@
    "cells": [
     "13,3",
     "15,3",
-    "5,2",
+    "4,2",
     "6,1"
    ],
    "colors": [
+    "#1564a4",
     "#3a3e4b",
     "#59534e",
-    "#7a8491",
-    "#dbd0b5"
+    "#7a8491"
    ],
    "tags": [
     "kay",
@@ -207316,7 +207316,7 @@
   {
    "kit": "kay-space",
    "name": "space-truck-with-trailer",
-   "hash": "f9c0874505",
+   "hash": "e7f1641764",
    "kind": "infra-vehicle-land-truck",
    "size": "xl",
    "wdh": [
@@ -207344,26 +207344,26 @@
    "cells": [
     "13,3",
     "15,3",
-    "5,2",
+    "4,2",
     "3,2",
     "6,1",
     "6,0"
    ],
    "colors": [
+    "#1564a4",
     "#3a3e4b",
     "#59534e",
     "#7a8491",
     "#b5d5e3",
-    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "glass-clear",
     "kay",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rubber",
     "space",
     "special-emissive"
@@ -207374,7 +207374,7 @@
   {
    "kit": "kay-space",
    "name": "space-truck",
-   "hash": "ebf755a9d9",
+   "hash": "6e7c2b77ee",
    "kind": "infra-vehicle-land-truck",
    "size": "l",
    "wdh": [
@@ -207401,26 +207401,26 @@
    "cells": [
     "13,3",
     "15,3",
-    "5,2",
+    "4,2",
     "3,2",
     "6,1",
     "6,0"
    ],
    "colors": [
+    "#1564a4",
     "#3a3e4b",
     "#59534e",
     "#7a8491",
     "#b5d5e3",
-    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "glass-clear",
     "kay",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rubber",
     "space",
     "special-emissive"
@@ -217046,9 +217046,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive",
     "tba"
    ],
@@ -217105,9 +217105,9 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "special-emissive",
     "tba"
    ],
@@ -217791,7 +217791,8 @@
     "metal-painted",
     "metal-steel",
     "special-emissive"
-   ]
+   ],
+   "thickRel": 1.02
   },
   {
    "kit": "ken-car",
@@ -357784,8 +357785,8 @@
   {
    "kit": "mint",
    "name": "auto-rickshaw",
-   "hash": "70dcb57d63",
-   "kind": "infra-vehicle-land",
+   "hash": "89d1b80383",
+   "kind": "infra-vehicle-land-publictransport",
    "size": "l",
    "wdh": [
     0.671,
@@ -357812,26 +357813,33 @@
    "cells": [
     "13,3",
     "3,2",
-    "1,1",
+    "8,0",
     "15,3",
     "6,0"
    ],
    "colors": [
-    "#21552a",
     "#59534e",
     "#7a8491",
+    "#7b3425",
     "#b5d5e3",
     "#f1a63b"
    ],
    "tags": [
     "glass-clear",
+    "metal-painted",
     "metal-steel",
     "mint",
     "modern",
-    "plastic",
     "rubber"
    ],
-   "thickRel": 0.6
+   "thickRel": 0.47,
+   "lint": [
+    {
+     "level": "warning",
+     "check": "measures",
+     "text": "I01 thickRel 0.47 wants min 0.5"
+    }
+   ]
   },
   {
    "kit": "mint",
@@ -374273,8 +374281,7 @@
    ],
    "tags": [
     "metal-iron-mid",
-    "modern",
-    "plastic",
+    "metal-painted",
     "pm"
    ]
   },
@@ -436344,7 +436351,7 @@
   {
    "kit": "quat-sushi",
    "name": "sushi-truck",
-   "hash": "cbfc9a2c8c",
+   "hash": "c88cd32d4f",
    "kind": "infra-vehicle-land-truck",
    "size": "xl",
    "wdh": [
@@ -436390,9 +436397,9 @@
    "tags": [
     "glass-clear",
     "hero",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "qua",
     "rubber",
     "special-emissive"
@@ -447544,7 +447551,8 @@
     "metal-steel",
     "rgp",
     "special-emissive"
-   ]
+   ],
+   "thickRel": 1.01
   },
   {
    "kit": "rgp-cars",
@@ -447651,9 +447659,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rgp",
     "special-emissive"
    ],
@@ -447663,7 +447671,7 @@
   {
    "kit": "rgp-cars",
    "name": "ice-cream-truck",
-   "hash": "f4798357cf",
+   "hash": "1d207a00e2",
    "kind": "infra-vehicle-land-truck",
    "size": "l",
    "wdh": [
@@ -447691,9 +447699,9 @@
    "cells": [
     "15,3",
     "3,2",
-    "5,2",
-    "6,1",
     "8,0",
+    "6,1",
+    "5,2",
     "6,0"
    ],
    "colors": [
@@ -447707,9 +447715,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rgp",
     "special-emissive"
    ],
@@ -448051,7 +448059,8 @@
     "rgp",
     "rubber",
     "special-emissive"
-   ]
+   ],
+   "thickRel": 0.96
   },
   {
    "kit": "rgp-explosives",
@@ -460589,7 +460598,8 @@
     "metal-steel",
     "rgs",
     "special-emissive"
-   ]
+   ],
+   "thickRel": 1.22
   },
   {
    "kit": "rgs-vehicles",
@@ -460752,9 +460762,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rgs",
     "special-emissive",
     "tba"
@@ -460810,9 +460820,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rgs",
     "special-emissive",
     "tba"
@@ -482059,7 +482069,8 @@
     "rubber",
     "special-emissive",
     "sty"
-   ]
+   ],
+   "thickRel": 1.27
   },
   {
    "kit": "styloo-school",
@@ -490894,9 +490905,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rubber",
     "special-emissive",
     "taalei",
@@ -490952,9 +490963,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rubber",
     "special-emissive",
     "taalei",
@@ -491012,12 +491023,13 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rubber",
     "special-emissive",
-    "taalei"
+    "taalei",
+    "textile-cloth-dark"
    ],
    "variant": "taalei-kit/military-truck"
   },
@@ -495353,7 +495365,7 @@
   {
    "kit": "taalei-kit",
    "name": "stair-truck-regional",
-   "hash": "e41e6856f2",
+   "hash": "5a777aff31",
    "kind": "infra-vehicle-land-truck",
    "size": "xl",
    "wdh": [
@@ -495364,7 +495376,7 @@
    "tris": 855,
    "tpu": 210,
    "mat": 2,
-   "bands": 6,
+   "bands": 7,
    "calls": 2,
    "bytes": 43968,
    "vtx": 1532,
@@ -495383,10 +495395,12 @@
     "13,3",
     "6,0",
     "8,0",
+    "4,2",
     "6,1",
     "3,2"
    ],
    "colors": [
+    "#1564a4",
     "#3a3e4b",
     "#59534e",
     "#7a8491",
@@ -495397,9 +495411,9 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rubber",
     "special-emissive",
     "taalei"
@@ -495417,7 +495431,7 @@
   {
    "kit": "taalei-kit",
    "name": "stair-truck-widebody",
-   "hash": "1be5bd8b86",
+   "hash": "51e4127d86",
    "kind": "infra-vehicle-land-truck",
    "size": "xl",
    "wdh": [
@@ -495428,7 +495442,7 @@
    "tris": 1101,
    "tpu": 127,
    "mat": 2,
-   "bands": 6,
+   "bands": 7,
    "calls": 2,
    "bytes": 55356,
    "vtx": 1945,
@@ -495447,10 +495461,12 @@
     "13,3",
     "6,0",
     "8,0",
+    "1,1",
     "6,1",
     "5,2"
    ],
    "colors": [
+    "#21552a",
     "#3a3e4b",
     "#59534e",
     "#7a8491",
@@ -495460,9 +495476,9 @@
    ],
    "tags": [
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rubber",
     "special-emissive",
     "taalei"
@@ -495480,7 +495496,7 @@
   {
    "kit": "taalei-kit",
    "name": "stair-truck",
-   "hash": "3fca084f7f",
+   "hash": "13d2f9897d",
    "kind": "infra-vehicle-land-truck",
    "size": "xl",
    "wdh": [
@@ -495491,7 +495507,7 @@
    "tris": 891,
    "tpu": 151,
    "mat": 2,
-   "bands": 6,
+   "bands": 5,
    "calls": 2,
    "bytes": 45788,
    "vtx": 1600,
@@ -495506,26 +495522,24 @@
    "pieces": 64,
    "vpt": 1.8,
    "cells": [
-    "5,2",
+    "8,0",
     "15,3",
     "6,1",
     "13,3",
-    "6,0",
-    "8,0"
+    "6,0"
    ],
    "colors": [
     "#3a3e4b",
     "#59534e",
     "#7a8491",
     "#7b3425",
-    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rubber",
     "special-emissive",
     "taalei"
@@ -519525,10 +519539,9 @@
    "tags": [
     "metal-iron-dark",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "newc",
-    "plastic"
+    "newc"
    ]
   },
   {
@@ -519578,10 +519591,9 @@
    "tags": [
     "metal-iron-dark",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
-    "modern",
     "newc",
-    "plastic",
     "special-emissive",
     "wood-mid"
    ]
@@ -519631,10 +519643,9 @@
    "tags": [
     "metal-iron-dark",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
-    "modern",
     "newc",
-    "plastic",
     "special-emissive"
    ]
   },
