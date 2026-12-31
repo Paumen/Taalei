@@ -7,7 +7,8 @@ import {
 } from './shared.js?v=fb26cf81a6';
 import { buildChipRow, clearStates, keysWithState, layoutChips, syncSubtypes } from './chiprij.js?v=c7da4f8893';
 import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=de7152d3eb';
-import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=17e3ca31f9';
+import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=df1e0eee7e';
+import { startSync } from './sync.js?v=0065a0b206';
 import './bouwstempel.js?v=0e048a157f';
 
 const el = (sel) => document.querySelector(sel);
@@ -149,6 +150,10 @@ el('#detail-kopieer').addEventListener('click', (e) => copyWithFeedback(active.p
 detailFlag.addEventListener('click', () => setFlag(active.id, !isFlagged(active.id)));
 
 onFlag(() => {
+  if (!dialog.open) {
+    draw();
+    return;
+  }
   showFlag();
   flagsStale = true;
 });
@@ -519,6 +524,7 @@ async function start() {
   showView();
   if (searchBox.value) search(searchBox.value);
   else draw();
+  startSync();
 }
 
 start().catch((error) => {

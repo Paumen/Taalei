@@ -1,5 +1,5 @@
-import { format, parse } from './feedback.mjs?v=670c677d32';
-import { allEntries, mergeIn, onEdit } from './feedback-store.js?v=25ea3ed013';
+import { format, parse } from './feedback.mjs?v=7333a0179f';
+import { allEntries, mergeIn, onEdit } from './feedback-store.js?v=d48d6d9050';
 
 const ISSUE = 'https://api.github.com/repos/Paumen/Taalei/issues/1475';
 const TOKEN_KEY = 'taalei-github-key';
@@ -92,7 +92,7 @@ export function mountSync() {
     connected.hidden = !token;
     document.querySelector('#sync-state').textContent = token
       ? state.text
-      : 'Comments, tag edits and colour marks are now kept in this browser only.';
+      : 'Flags, comments, tag edits and colour marks are now kept in this browser only.';
   };
 
   button.addEventListener('click', () => dialog.showModal());
