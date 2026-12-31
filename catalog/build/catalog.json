@@ -1163,8 +1163,8 @@
     "none": 8
    },
    "kitCheck": {
-    "factor": 1.16,
-    "kinds": 165
+    "factor": 1.15,
+    "kinds": 168
    }
   },
   {
@@ -2100,8 +2100,8 @@
     "none": 3
    },
    "kitCheck": {
-    "factor": 1.05,
-    "kinds": 10
+    "factor": 1.04,
+    "kinds": 12
    }
   },
   {
@@ -3051,8 +3051,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 1,
-    "kinds": 29
+    "factor": 0.98,
+    "kinds": 32
    }
   },
   {
@@ -4440,7 +4440,7 @@
     "none": 6
    },
    "kitCheck": {
-    "factor": 1.15,
+    "factor": 1.08,
     "kinds": 26
    }
   },
@@ -5774,6 +5774,10 @@
    },
    "smooth": {
     "smooth": 11
+   },
+   "kitCheck": {
+    "factor": 1.04,
+    "kinds": 4
    }
   },
   {
@@ -6013,6 +6017,10 @@
    },
    "smooth": {
     "smooth": 5
+   },
+   "kitCheck": {
+    "factor": 1.23,
+    "kinds": 4
    }
   },
   {
@@ -6500,7 +6508,7 @@
     "none": 4
    },
    "kitCheck": {
-    "factor": 0.97,
+    "factor": 0.96,
     "kinds": 43
    }
   },
@@ -6921,8 +6929,8 @@
     "none": 7
    },
    "kitCheck": {
-    "factor": 1.06,
-    "kinds": 80
+    "factor": 1.07,
+    "kinds": 81
    }
   },
   {
@@ -15283,7 +15291,7 @@
   },
   {
    "id": "kay-city/sedan",
-   "type": "color-variant",
+   "type": "detail-variant",
    "main": "kay-city/sedan",
    "members": [
     "kay-city/sedan",
@@ -28680,7 +28688,7 @@
    "name": "Iron mid",
    "type": "material",
    "description": "Wrought iron forge work: hoops, straps, fittings, chain, nails, lantern frames.",
-   "count": 641,
+   "count": 642,
    "parent": "metal"
   },
   {
@@ -28704,7 +28712,7 @@
    "name": "Steel painted",
    "type": "material",
    "description": "Painted steel: land vehicles, household appliances and bulk containers.",
-   "count": 156,
+   "count": 165,
    "parent": "metal"
   },
   {
@@ -29109,7 +29117,7 @@
    "name": "Plastic",
    "type": "material",
    "description": "Moulded plastic: coolers, traffic cones, toys, casings, inflatables.",
-   "count": 1806,
+   "count": 1797,
    "parent": "polymer"
   },
   {
@@ -30130,15 +30138,50 @@
    "id": "infra-vehicle-land-car",
    "name": "Car",
    "type": "kind",
-   "description": "car, sedan, hatchback, suv, taxi, police car, sports car, pickup",
-   "count": 30
+   "description": "Passenger car for the road: sedan, hatchback, suv, pickup, van, sports car.",
+   "count": 17
   },
   {
    "id": "infra-vehicle-land-truck",
    "name": "Truck",
    "type": "kind",
-   "description": "truck, bus, fire truck, garbage truck, ambulance, delivery truck",
-   "count": 31
+   "description": "Road vehicle bigger than a car that carries goods or people, or sells from it: delivery truck, trailer truck, camper, ice cream truck. Not: buses and vehicles for work, police, fire or army.",
+   "count": 15
+  },
+  {
+   "id": "infra-vehicle-land-military",
+   "name": "Military vehicle",
+   "type": "kind",
+   "description": "Vehicle made for an army: tank, army truck.",
+   "count": 7
+  },
+  {
+   "id": "infra-vehicle-land-work",
+   "name": "Work vehicle",
+   "type": "kind",
+   "description": "Vehicle that does a job with its own machine or tool: tractor, digger, bulldozer, crane truck, dump truck, cement mixer, garbage truck, forklift. Not: a truck that only carries or sells goods.",
+   "count": 18
+  },
+  {
+   "id": "infra-vehicle-land-emergency",
+   "name": "Emergency vehicle",
+   "type": "kind",
+   "description": "Vehicle of the police, fire brigade or ambulance service.",
+   "count": 9
+  },
+  {
+   "id": "infra-vehicle-land-racecar",
+   "name": "Race car",
+   "type": "kind",
+   "description": "Car made for racing: formula car, dragster. Not: a sports car for the road.",
+   "count": 7
+  },
+  {
+   "id": "infra-vehicle-land-publictransport",
+   "name": "Public transport",
+   "type": "kind",
+   "description": "Road vehicle that takes paying or school passengers: bus, taxi. Not: rail vehicles, a private minibus.",
+   "count": 7
   },
   {
    "id": "infra-vehicle-land-train",
@@ -34126,7 +34169,7 @@
    "name": "Modern tech",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, or with a kind under kinds or under a kind whose description starts with \"Power: always\"; the models list holds the rest by hand.",
-   "count": 2347
+   "count": 2327
   },
   {
    "id": "storeys-0-5",
@@ -35239,6 +35282,7 @@
     "infra-vehicle-water-ship",
     "infra-vehicle-land-cart",
     "infra-vehicle-land-car",
+    "infra-vehicle-land-racecar",
     "building-part-wall-door-trap",
     "building-part-roof-chimney",
     "building-part-pillar",
@@ -35993,8 +36037,13 @@
   "infra-vehicle-land",
   "infra-vehicle-land-car",
   "infra-vehicle-land-cart",
+  "infra-vehicle-land-emergency",
   "infra-vehicle-land-handcart",
+  "infra-vehicle-land-military",
+  "infra-vehicle-land-publictransport",
+  "infra-vehicle-land-racecar",
   "infra-vehicle-land-truck",
+  "infra-vehicle-land-work",
   "infra-vehicle-water",
   "infra-vehicle-water-boat",
   "infra-vehicle-water-boat-rowboat",
@@ -38620,10 +38669,34 @@
    "longest.max": 1.4,
    "tpu.max": 10000
   },
+  "infra-vehicle-land-emergency": {
+   "high.max": 30,
+   "longest.min": 0.9,
+   "longest.max": 1.7,
+   "tpu.max": 10000
+  },
   "infra-vehicle-land-handcart": {
    "high.max": 30,
    "longest.min": 0.5,
    "longest.max": 0.95,
+   "tpu.max": 10000
+  },
+  "infra-vehicle-land-military": {
+   "high.max": 30,
+   "longest.min": 1.1,
+   "longest.max": 2.8,
+   "tpu.max": 10000
+  },
+  "infra-vehicle-land-publictransport": {
+   "high.max": 30,
+   "longest.min": 1.3,
+   "longest.max": 2.4,
+   "tpu.max": 10000
+  },
+  "infra-vehicle-land-racecar": {
+   "high.max": 30,
+   "longest.min": 1,
+   "longest.max": 1.4,
    "tpu.max": 10000
   },
   "infra-vehicle-land-train": {
@@ -38644,6 +38717,12 @@
    "high.max": 0.7,
    "longest.min": 0.05,
    "longest.max": 30,
+   "tpu.max": 10000
+  },
+  "infra-vehicle-land-work": {
+   "high.max": 30,
+   "longest.min": 0.85,
+   "longest.max": 2.8,
    "tpu.max": 10000
   },
   "infra-vehicle-water": {
@@ -40227,6 +40306,12 @@
    "tpu.max": 10000
   },
   "infra-vehicle-land-car scale-big": {
+   "high.max": 30,
+   "longest.min": 1.6,
+   "longest.max": 2.24,
+   "tpu.max": 10000
+  },
+  "infra-vehicle-land-racecar scale-big": {
    "high.max": 30,
    "longest.min": 1.6,
    "longest.max": 2.24,
@@ -105413,7 +105498,7 @@
    "kit": "grab3d",
    "name": "bulldozer",
    "hash": "b8ce784f5f",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "xl",
    "wdh": [
     1.108,
@@ -105461,7 +105546,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.85
+   "thickRel": 1.08
   },
   {
    "kit": "grab3d",
@@ -106648,7 +106733,7 @@
    "kit": "grab3d",
    "name": "cement-mixer-truck",
    "hash": "aec78e601f",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-work",
    "size": "xl",
    "wdh": [
     1.185,
@@ -106695,7 +106780,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.02
+   "thickRel": 1.48
   },
   {
    "kit": "grab3d",
@@ -107673,7 +107758,7 @@
    "kit": "grab3d",
    "name": "combine-harvester",
    "hash": "54d2c8513b",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "xl",
    "wdh": [
     1.744,
@@ -107721,7 +107806,7 @@
     "plastic",
     "wood-light"
    ],
-   "thickRel": 0.52
+   "thickRel": 0.66
   },
   {
    "kit": "grab3d",
@@ -108343,7 +108428,7 @@
    "kit": "grab3d",
    "name": "crane-truck",
    "hash": "1bf9976e21",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-work",
    "size": "xl",
    "wdh": [
     0.865,
@@ -108391,7 +108476,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.68
+   "thickRel": 0.99
   },
   {
    "kit": "grab3d",
@@ -109614,7 +109699,7 @@
    "kit": "grab3d",
    "name": "double-decker-bus",
    "hash": "2e74c45c44",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-publictransport",
    "size": "xl",
    "wdh": [
     1.117,
@@ -109656,16 +109741,14 @@
     "glass-clear",
     "grab",
     "metal-iron-dark",
-    "modern",
-    "plastic"
-   ],
-   "thickRel": 1.09
+    "metal-painted"
+   ]
   },
   {
    "kit": "grab3d",
    "name": "dragster",
    "hash": "39c9cf47dc",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-racecar",
    "size": "l",
    "wdh": [
     0.693,
@@ -109705,10 +109788,8 @@
     "grab",
     "metal-iron-dark",
     "metal-painted",
-    "metal-steel",
-    "modern"
-   ],
-   "thickRel": 0.63
+    "metal-steel"
+   ]
   },
   {
    "kit": "grab3d",
@@ -111259,7 +111340,7 @@
    "kit": "grab3d",
    "name": "forklift",
    "hash": "b8968c4abe",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "l",
    "wdh": [
     0.52,
@@ -111300,7 +111381,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.76
+   "thickRel": 0.95
   },
   {
    "kit": "grab3d",
@@ -115171,7 +115252,7 @@
     "metal-steel",
     "modern"
    ],
-   "thickRel": 1.13
+   "thickRel": 1.09
   },
   {
    "kit": "grab3d",
@@ -115330,7 +115411,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.03,
+   "thickRel": 1.24,
    "lint": [
     {
      "level": "warning",
@@ -115496,7 +115577,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 1.21
+   "thickRel": 1.47
   },
   {
    "kit": "grab3d",
@@ -117889,7 +117970,7 @@
    "kit": "grab3d",
    "name": "road-roller",
    "hash": "481d2ae639",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "l",
    "wdh": [
     0.772,
@@ -117936,7 +118017,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.8
+   "thickRel": 1.01
   },
   {
    "kit": "grab3d",
@@ -118715,7 +118796,7 @@
    "kit": "grab3d",
    "name": "scissor-lift",
    "hash": "2d91f03f20",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "xl",
    "wdh": [
     0.527,
@@ -118760,7 +118841,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.51
+   "thickRel": 0.64
   },
   {
    "kit": "grab3d",
@@ -119883,7 +119964,7 @@
    "kit": "grab3d",
    "name": "snow-groomer",
    "hash": "e0b0fecf46",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "xl",
    "wdh": [
     1.095,
@@ -119931,7 +120012,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.77
+   "thickRel": 0.97
   },
   {
    "kit": "grab3d",
@@ -155335,7 +155416,7 @@
      }
     }
    ],
-   "thickRel": 1.01,
+   "thickRel": 0.98,
    "lint": [
     {
      "level": "warning",
@@ -155387,7 +155468,7 @@
    "kit": "kay-city",
    "name": "police-car",
    "hash": "5234894e51",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-emergency",
    "size": "l",
    "wdh": [
     0.612,
@@ -155435,7 +155516,6 @@
     "metal-iron-dark",
     "metal-painted",
     "metal-steel",
-    "modern",
     "special-emissive"
    ],
    "variant": "kay-city/sedan",
@@ -155449,7 +155529,7 @@
      }
     }
    ],
-   "thickRel": 1.01,
+   "thickRel": 1,
    "lint": [
     {
      "level": "warning",
@@ -155818,7 +155898,7 @@
      }
     }
    ],
-   "thickRel": 1.01,
+   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
@@ -156135,7 +156215,7 @@
      }
     }
    ],
-   "thickRel": 1.08,
+   "thickRel": 1.04,
    "lint": [
     {
      "level": "warning",
@@ -156191,7 +156271,7 @@
    "kit": "kay-city",
    "name": "taxi",
    "hash": "e5d2597edd",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-publictransport",
    "size": "l",
    "wdh": [
     0.612,
@@ -156237,7 +156317,6 @@
     "metal-iron-dark",
     "metal-painted",
     "metal-steel",
-    "modern",
     "special-emissive"
    ],
    "variant": "kay-city/sedan",
@@ -156251,7 +156330,6 @@
      }
     }
    ],
-   "thickRel": 0.97,
    "lint": [
     {
      "level": "warning",
@@ -207193,7 +207271,7 @@
     "special-emissive"
    ],
    "variant": "kay-space/space-truck-with-trailer",
-   "thickRel": 1
+   "thickRel": 1.21
   },
   {
    "kit": "kay-space",
@@ -207303,7 +207381,7 @@
     "special-emissive"
    ],
    "variant": "kay-space/space-truck-with-trailer",
-   "thickRel": 1.1
+   "thickRel": 1.32
   },
   {
    "kit": "kay-space",
@@ -207360,7 +207438,7 @@
     "special-emissive"
    ],
    "variant": "kay-space/space-truck-with-trailer",
-   "thickRel": 0.96
+   "thickRel": 1.15
   },
   {
    "kit": "kay-space",
@@ -216384,7 +216462,7 @@
    "collection": "ken-city",
    "name": "ambulance",
    "hash": "454b3ab373",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-emergency",
    "size": "l",
    "wdh": [
     0.733,
@@ -216429,13 +216507,12 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "special-emissive",
     "tba"
    ],
-   "thickRel": 1.13
+   "thickRel": 1
   },
   {
    "kit": "ken-car",
@@ -216988,7 +217065,7 @@
     "tba"
    ],
    "variant": "ken-car/delivery",
-   "thickRel": 0.83
+   "thickRel": 1
   },
   {
    "kit": "ken-car",
@@ -217047,14 +217124,14 @@
     "tba"
    ],
    "variant": "ken-car/delivery",
-   "thickRel": 1.22
+   "thickRel": 1.47
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "fire-truck",
    "hash": "b0fade5ae4",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-emergency",
    "size": "xl",
    "wdh": [
     0.733,
@@ -217100,20 +217177,19 @@
     "glass-clear",
     "ken",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "special-emissive",
     "tba"
    ],
-   "thickRel": 1.25
+   "thickRel": 1.11
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "garbage-truck",
    "hash": "6e2c7fd1da",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-work",
    "size": "xl",
    "wdh": [
     0.781,
@@ -217165,7 +217241,7 @@
     "special-emissive",
     "tba"
    ],
-   "thickRel": 1.12
+   "thickRel": 1.63
   },
   {
    "kit": "ken-car",
@@ -217222,7 +217298,7 @@
     "modern",
     "special-emissive"
    ],
-   "thickRel": 1.03
+   "thickRel": 1
   },
   {
    "kit": "ken-car",
@@ -217280,14 +217356,14 @@
     "special-emissive"
    ],
    "variant": "ken-car/pickup",
-   "thickRel": 0.85
+   "thickRel": 0.83
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "police-car",
    "hash": "d72fecf6b8",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-emergency",
    "size": "l",
    "wdh": [
     0.61,
@@ -217335,7 +217411,6 @@
     "metal-iron-dark",
     "metal-painted",
     "metal-steel",
-    "modern",
     "special-emissive"
    ],
    "thickRel": 0.93
@@ -217345,7 +217420,7 @@
    "collection": "ken-city",
    "name": "race-car-future",
    "hash": "892c191cf5",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-racecar",
    "size": "l",
    "wdh": [
     0.488,
@@ -217391,18 +217466,16 @@
     "ken",
     "metal-iron-dark",
     "metal-painted",
-    "metal-steel",
-    "modern"
+    "metal-steel"
    ],
-   "variant": "ken-car/race-car",
-   "thickRel": 0.74
+   "variant": "ken-car/race-car"
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "race-car",
    "hash": "39f7709245",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-racecar",
    "size": "l",
    "wdh": [
     0.529,
@@ -217447,11 +217520,9 @@
     "ken",
     "metal-iron-dark",
     "metal-painted",
-    "metal-steel",
-    "modern"
+    "metal-steel"
    ],
-   "variant": "ken-car/race-car",
-   "thickRel": 0.63
+   "variant": "ken-car/race-car"
   },
   {
    "kit": "ken-car",
@@ -217507,7 +217578,7 @@
     "special-emissive"
    ],
    "variant": "ken-car/sedan",
-   "thickRel": 1.09
+   "thickRel": 1.05
   },
   {
    "kit": "ken-car",
@@ -217564,7 +217635,7 @@
     "special-emissive"
    ],
    "variant": "ken-car/sedan",
-   "thickRel": 1
+   "thickRel": 0.97
   },
   {
    "kit": "ken-car",
@@ -217622,7 +217693,7 @@
     "special-emissive"
    ],
    "variant": "ken-car/suv",
-   "thickRel": 1.03
+   "thickRel": 1
   },
   {
    "kit": "ken-car",
@@ -217680,14 +217751,14 @@
     "special-emissive"
    ],
    "variant": "ken-car/suv",
-   "thickRel": 1.01
+   "thickRel": 0.98
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "taxi",
    "hash": "816e639c28",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-publictransport",
    "size": "l",
    "wdh": [
     0.61,
@@ -217732,17 +217803,15 @@
     "metal-iron-dark",
     "metal-painted",
     "metal-steel",
-    "modern",
     "special-emissive"
-   ],
-   "thickRel": 1
+   ]
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "tractor-police",
    "hash": "1cda1a16aa",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-emergency",
    "size": "l",
    "wdh": [
     0.546,
@@ -217793,14 +217862,14 @@
     "special-emissive"
    ],
    "variant": "ken-car/tractor",
-   "thickRel": 0.87
+   "thickRel": 0.67
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "tractor-shovel",
    "hash": "aa49e76206",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "l",
    "wdh": [
     0.676,
@@ -217847,14 +217916,14 @@
     "plastic"
    ],
    "variant": "ken-car/tractor",
-   "thickRel": 0.96
+   "thickRel": 1.21
   },
   {
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "tractor",
    "hash": "791ac70e19",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "l",
    "wdh": [
     0.546,
@@ -217901,7 +217970,7 @@
     "special-emissive"
    ],
    "variant": "ken-car/tractor",
-   "thickRel": 0.91
+   "thickRel": 1.15
   },
   {
    "kit": "ken-car",
@@ -218044,7 +218113,7 @@
     "special-emissive"
    ],
    "variant": "ken-car/pickup",
-   "thickRel": 0.77
+   "thickRel": 0.75
   },
   {
    "kit": "ken-car",
@@ -218101,7 +218170,7 @@
     "modern",
     "special-emissive"
    ],
-   "thickRel": 1.07
+   "thickRel": 1.04
   },
   {
    "kit": "ken-car",
@@ -263635,7 +263704,7 @@
    "kit": "ken-racing",
    "name": "race-car-b",
    "hash": "2eaa98028d",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-racecar",
    "size": "xl",
    "wdh": [
     1.076,
@@ -263676,17 +263745,15 @@
     "ken",
     "metal-iron-dark",
     "metal-painted",
-    "modern",
     "scale-big"
    ],
-   "variant": "ken-racing/race-car",
-   "thickRel": 0.53
+   "variant": "ken-racing/race-car"
   },
   {
    "kit": "ken-racing",
    "name": "race-car-c",
    "hash": "86b0b3b833",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-racecar",
    "size": "xl",
    "wdh": [
     1.076,
@@ -263727,17 +263794,15 @@
     "ken",
     "metal-iron-dark",
     "metal-painted",
-    "modern",
     "scale-big"
    ],
-   "variant": "ken-racing/race-car",
-   "thickRel": 0.53
+   "variant": "ken-racing/race-car"
   },
   {
    "kit": "ken-racing",
    "name": "race-car-d",
    "hash": "da07aa70d8",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-racecar",
    "size": "xl",
    "wdh": [
     1.076,
@@ -263776,17 +263841,15 @@
     "ken",
     "metal-iron-dark",
     "metal-painted",
-    "modern",
     "scale-big"
    ],
-   "variant": "ken-racing/race-car",
-   "thickRel": 0.53
+   "variant": "ken-racing/race-car"
   },
   {
    "kit": "ken-racing",
    "name": "race-car",
    "hash": "9eb91a2afc",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-racecar",
    "size": "xl",
    "wdh": [
     1.076,
@@ -263827,11 +263890,9 @@
     "ken",
     "metal-iron-dark",
     "metal-painted",
-    "modern",
     "scale-big"
    ],
-   "variant": "ken-racing/race-car",
-   "thickRel": 0.53
+   "variant": "ken-racing/race-car"
   },
   {
    "kit": "ken-racing",
@@ -297549,7 +297610,7 @@
    "kit": "lowbudget",
    "name": "digger-drill",
    "hash": "866674f36b",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "l",
    "wdh": [
     0.551,
@@ -297593,13 +297654,13 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 0.67
+   "thickRel": 0.85
   },
   {
    "kit": "lowbudget",
    "name": "digger-flat-bucket",
    "hash": "5c2e05b396",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "l",
    "wdh": [
     0.551,
@@ -297642,13 +297703,13 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 0.99
+   "thickRel": 1.25
   },
   {
    "kit": "lowbudget",
    "name": "digger-toothed-bucket",
    "hash": "47e1c74dd9",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "xl",
    "wdh": [
     0.622,
@@ -297692,7 +297753,7 @@
     "plastic",
     "rubber"
    ],
-   "thickRel": 1.15
+   "thickRel": 1.45
   },
   {
    "kit": "lowpoly-buildings",
@@ -360076,7 +360137,7 @@
    "kit": "mint",
    "name": "dump-truck",
    "hash": "24f1b86850",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-work",
    "size": "xl",
    "wdh": [
     0.857,
@@ -360121,14 +360182,7 @@
     "rubber",
     "special-emissive"
    ],
-   "thickRel": 0.41,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.41 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.59
   },
   {
    "kit": "mint",
@@ -360269,7 +360323,7 @@
    "kit": "mint",
    "name": "excavator",
    "hash": "6af8922e34",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "xl",
    "wdh": [
     0.8,
@@ -360318,7 +360372,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.58
+   "thickRel": 0.73
   },
   {
    "kit": "mint",
@@ -365964,7 +366018,7 @@
    "kit": "mint",
    "name": "toy-bulldozer",
    "hash": "cbade19a6a",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "l",
    "wdh": [
     0.844,
@@ -366007,7 +366061,7 @@
     "modern",
     "plastic"
    ],
-   "thickRel": 0.91
+   "thickRel": 1.15
   },
   {
    "kit": "mint",
@@ -374199,7 +374253,7 @@
    "kit": "pm-store",
    "name": "tank",
    "hash": "df76e34a4e",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-military",
    "size": "xl",
    "wdh": [
     0.92,
@@ -374236,8 +374290,7 @@
     "modern",
     "plastic",
     "pm"
-   ],
-   "thickRel": 0.95
+   ]
   },
   {
    "kit": "potions",
@@ -436358,7 +436411,7 @@
     "rubber",
     "special-emissive"
    ],
-   "thickRel": 0.5
+   "thickRel": 0.6
   },
   {
    "kit": "quat-sushi",
@@ -447398,7 +447451,7 @@
    "kit": "rgp-cars",
    "name": "ambulance",
    "hash": "a61ce555a8",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-emergency",
    "size": "l",
    "wdh": [
     0.712,
@@ -447443,20 +447496,19 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "rgp",
     "special-emissive",
     "tba"
    ],
-   "thickRel": 1.23
+   "thickRel": 1.09
   },
   {
    "kit": "rgp-cars",
    "name": "bus",
    "hash": "908e99e678",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-publictransport",
    "size": "xl",
    "wdh": [
     0.857,
@@ -447501,13 +447553,12 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "rgp",
     "special-emissive"
-   ],
-   "thickRel": 1.11
+   ]
   },
   {
    "kit": "rgp-cars",
@@ -447563,7 +447614,7 @@
     "special-emissive"
    ],
    "variant": "rgp-cars/sedan",
-   "thickRel": 1.04
+   "thickRel": 1.01
   },
   {
    "kit": "rgp-cars",
@@ -447621,7 +447672,7 @@
     "special-emissive"
    ],
    "variant": "rgp-cars/ice-cream-truck",
-   "thickRel": 0.65
+   "thickRel": 0.79
   },
   {
    "kit": "rgp-cars",
@@ -447677,7 +447728,7 @@
     "special-emissive"
    ],
    "variant": "rgp-cars/ice-cream-truck",
-   "thickRel": 0.65
+   "thickRel": 0.79
   },
   {
    "kit": "rgp-cars",
@@ -447730,13 +447781,13 @@
     "rgp",
     "special-emissive"
    ],
-   "thickRel": 0.9
+   "thickRel": 0.87
   },
   {
    "kit": "rgp-cars",
    "name": "police-car",
    "hash": "fac94f6958",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-emergency",
    "size": "l",
    "wdh": [
     0.589,
@@ -447783,11 +447834,10 @@
     "metal-iron-dark",
     "metal-painted",
     "metal-steel",
-    "modern",
     "rgp",
     "special-emissive"
    ],
-   "thickRel": 0.98
+   "thickRel": 0.97
   },
   {
    "kit": "rgp-cars",
@@ -447845,7 +447895,7 @@
     "special-emissive"
    ],
    "variant": "rgp-cars/sedan",
-   "thickRel": 1.03
+   "thickRel": 1
   },
   {
    "kit": "rgp-cars",
@@ -447900,13 +447950,13 @@
     "rgp",
     "special-emissive"
    ],
-   "thickRel": 1.02
+   "thickRel": 0.98
   },
   {
    "kit": "rgp-cars",
    "name": "swat-truck",
    "hash": "895d14528d",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-emergency",
    "size": "l",
    "wdh": [
     0.737,
@@ -447952,20 +448002,19 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "rgp",
     "special-emissive",
     "tba"
    ],
-   "thickRel": 1.18
+   "thickRel": 1.04
   },
   {
    "kit": "rgp-cars",
    "name": "taxi",
    "hash": "1c29f88c9d",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-publictransport",
    "size": "l",
    "wdh": [
     0.652,
@@ -448015,8 +448064,7 @@
     "rgp",
     "rubber",
     "special-emissive"
-   ],
-   "thickRel": 0.94
+   ]
   },
   {
    "kit": "rgp-explosives",
@@ -460507,7 +460555,7 @@
    "kit": "rgs-vehicles",
    "name": "bus",
    "hash": "8ce7e2f73a",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-publictransport",
    "size": "xl",
    "wdh": [
     0.836,
@@ -460552,19 +460600,17 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "rgs",
     "special-emissive"
-   ],
-   "thickRel": 1.34
+   ]
   },
   {
    "kit": "rgs-vehicles",
    "name": "fire-truck",
    "hash": "0ed31a10c4",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-emergency",
    "size": "l",
    "wdh": [
     0.752,
@@ -460609,14 +460655,13 @@
    "tags": [
     "glass-clear",
     "metal-iron-dark",
+    "metal-painted",
     "metal-steel",
-    "modern",
-    "plastic",
     "rgs",
     "special-emissive",
     "tba"
    ],
-   "thickRel": 0.97
+   "thickRel": 0.86
   },
   {
    "kit": "rgs-vehicles",
@@ -460671,7 +460716,7 @@
     "scale-big",
     "special-emissive"
    ],
-   "thickRel": 1.25
+   "thickRel": 1.21
   },
   {
    "kit": "rgs-vehicles",
@@ -460729,14 +460774,7 @@
     "special-emissive",
     "tba"
    ],
-   "thickRel": 0.48,
-   "lint": [
-    {
-     "level": "warning",
-     "check": "measures",
-     "text": "I01 thickRel 0.48 wants min 0.5"
-    }
-   ]
+   "thickRel": 0.58
   },
   {
    "kit": "rgs-vehicles",
@@ -460794,7 +460832,7 @@
     "special-emissive",
     "tba"
    ],
-   "thickRel": 1.41
+   "thickRel": 1.7
   },
   {
    "kit": "rpg-mini",
@@ -470696,7 +470734,7 @@
    "kit": "styloo-farm",
    "name": "tractor",
    "hash": "52cedc30fc",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "size": "l",
    "wdh": [
     1.014,
@@ -470741,7 +470779,7 @@
     "special-emissive",
     "sty"
    ],
-   "thickRel": 0.74
+   "thickRel": 0.93
   },
   {
    "kit": "styloo-farm",
@@ -481986,7 +482024,7 @@
    "kit": "styloo-school",
    "name": "school-bus",
    "hash": "f20e2d7789",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-publictransport",
    "size": "xl",
    "wdh": [
     0.62,
@@ -482030,14 +482068,13 @@
     "glass-clear",
     "metal-iron-dark",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
     "modern",
-    "plastic",
     "rubber",
     "special-emissive",
     "sty"
-   ],
-   "thickRel": 1.39
+   ]
   },
   {
    "kit": "styloo-school",
@@ -490827,7 +490864,7 @@
    "kit": "taalei-kit",
    "name": "military-truck-desert",
    "hash": "5d154eeb00",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-military",
    "size": "xl",
    "wdh": [
     1.094,
@@ -490881,14 +490918,13 @@
     "textile-cloth-mid"
    ],
    "variant": "taalei-kit/military-truck",
-   "recolourOf": "taalei-kit/military-truck",
-   "thickRel": 0.91
+   "recolourOf": "taalei-kit/military-truck"
   },
   {
    "kit": "taalei-kit",
    "name": "military-truck-winter",
    "hash": "978038e234",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-military",
    "size": "xl",
    "wdh": [
     1.094,
@@ -490940,14 +490976,13 @@
     "textile-cloth-light"
    ],
    "variant": "taalei-kit/military-truck",
-   "recolourOf": "taalei-kit/military-truck",
-   "thickRel": 0.91
+   "recolourOf": "taalei-kit/military-truck"
   },
   {
    "kit": "taalei-kit",
    "name": "military-truck",
    "hash": "759ee30e11",
-   "kind": "infra-vehicle-land-truck",
+   "kind": "infra-vehicle-land-military",
    "size": "xl",
    "wdh": [
     1.094,
@@ -490999,8 +491034,7 @@
     "special-emissive",
     "taalei"
    ],
-   "variant": "taalei-kit/military-truck",
-   "thickRel": 0.91
+   "variant": "taalei-kit/military-truck"
   },
   {
    "kit": "taalei-kit",
@@ -495386,12 +495420,12 @@
     "taalei"
    ],
    "variant": "taalei-kit/stair-truck",
-   "thickRel": 0.4,
+   "thickRel": 0.48,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.4 wants min 0.5"
+     "text": "I01 thickRel 0.48 wants min 0.5"
     }
    ]
   },
@@ -495449,12 +495483,12 @@
     "taalei"
    ],
    "variant": "taalei-kit/stair-truck",
-   "thickRel": 0.24,
+   "thickRel": 0.29,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.24 wants min 0.5"
+     "text": "I01 thickRel 0.29 wants min 0.5"
     }
    ]
   },
@@ -495512,12 +495546,12 @@
     "taalei"
    ],
    "variant": "taalei-kit/stair-truck",
-   "thickRel": 0.32,
+   "thickRel": 0.39,
    "lint": [
     {
      "level": "warning",
      "check": "measures",
-     "text": "I01 thickRel 0.32 wants min 0.5"
+     "text": "I01 thickRel 0.39 wants min 0.5"
     }
    ]
   },
@@ -519467,7 +519501,7 @@
    "kit": "ww2-tanks",
    "name": "leichttraktor",
    "hash": "d4c496991d",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-military",
    "size": "l",
    "wdh": [
     0.679,
@@ -519510,14 +519544,13 @@
     "modern",
     "newc",
     "plastic"
-   ],
-   "thickRel": 1.02
+   ]
   },
   {
    "kit": "ww2-tanks",
    "name": "panzer-iii",
    "hash": "f9cbc4e759",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-military",
    "size": "l",
    "wdh": [
     0.861,
@@ -519566,14 +519599,13 @@
     "plastic",
     "special-emissive",
     "wood-mid"
-   ],
-   "thickRel": 1
+   ]
   },
   {
    "kit": "ww2-tanks",
    "name": "panzer-vi-tiger",
    "hash": "369674351b",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-military",
    "size": "xl",
    "wdh": [
     1.125,
@@ -519619,8 +519651,7 @@
     "newc",
     "plastic",
     "special-emissive"
-   ],
-   "thickRel": 0.98
+   ]
   },
   {
    "kit": "zombie-weapons",

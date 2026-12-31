@@ -2767,18 +2767,18 @@
    "f": "92b8a996e3"
   },
   "infra-vehicle-land": {
-   "cols": 6,
-   "rows": 5,
-   "key": "5e06bf0dc6",
-   "v": "51dd1bda51",
-   "f": "fc23f01b99"
+   "cols": 3,
+   "rows": 3,
+   "key": "03905c67d4",
+   "v": "2cb308abcd",
+   "f": "1dcc327aac"
   },
   "infra-vehicle-land-car": {
-   "cols": 6,
-   "rows": 5,
-   "key": "b5a4346ec1",
-   "v": "739262c5c8",
-   "f": "246093354f"
+   "cols": 5,
+   "rows": 4,
+   "key": "c9dd86b7a8",
+   "v": "c6ade39337",
+   "f": "a5c16eb75a"
   },
   "infra-vehicle-land-cart": {
    "cols": 5,
@@ -2787,12 +2787,40 @@
    "v": "9af4757caf",
    "f": "ab85e82941"
   },
+  "infra-vehicle-land-emergency": {
+   "cols": 3,
+   "rows": 3,
+   "key": "0f6ee8bbf7",
+   "v": "88f82e1d10",
+   "f": "5c9e1a1e4f"
+  },
   "infra-vehicle-land-handcart": {
    "cols": 4,
    "rows": 4,
    "key": "411a3c9c49",
    "v": "56f79fcc68",
    "f": "34074c7435"
+  },
+  "infra-vehicle-land-military": {
+   "cols": 3,
+   "rows": 3,
+   "key": "092987526f",
+   "v": "360d7b2430",
+   "f": "da7673efc2"
+  },
+  "infra-vehicle-land-publictransport": {
+   "cols": 3,
+   "rows": 3,
+   "key": "f9cfac70d6",
+   "v": "9a04cbe172",
+   "f": "b0f272f661"
+  },
+  "infra-vehicle-land-racecar": {
+   "cols": 3,
+   "rows": 3,
+   "key": "952ba112b9",
+   "v": "34c46ffc5b",
+   "f": "8b7558ed32"
   },
   "infra-vehicle-land-train": {
    "cols": 8,
@@ -2802,11 +2830,11 @@
    "f": "eb1f582b4e"
   },
   "infra-vehicle-land-truck": {
-   "cols": 6,
-   "rows": 6,
-   "key": "ef0adc0979",
-   "v": "d3e9cd6114",
-   "f": "0771b6e351"
+   "cols": 4,
+   "rows": 4,
+   "key": "7d0468dffa",
+   "v": "e81f209848",
+   "f": "d0e5a57963"
   },
   "infra-vehicle-land-wheelchair": {
    "cols": 3,
@@ -2814,6 +2842,13 @@
    "key": "c457a82051",
    "v": "7d20835e50",
    "f": "f683483ff7"
+  },
+  "infra-vehicle-land-work": {
+   "cols": 5,
+   "rows": 4,
+   "key": "f455d9cb6a",
+   "v": "48db64e11a",
+   "f": "c7adcb8dc8"
   },
   "infra-vehicle-water": {
    "cols": 3,
@@ -11558,13 +11593,13 @@
   },
   "grab3d/bulldozer": {
    "glb": "b8ce784f5f",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "at": 0
   },
   "grab3d/bumper-car": {
    "glb": "48b6f9ab01",
    "kind": "infra-vehicle-land",
-   "at": 1
+   "at": 0
   },
   "grab3d/bunk-spaceship": {
    "glb": "fb47ae6d52",
@@ -11683,8 +11718,8 @@
   },
   "grab3d/cement-mixer-truck": {
    "glb": "aec78e601f",
-   "kind": "infra-vehicle-land-truck",
-   "at": 0
+   "kind": "infra-vehicle-land-work",
+   "at": 1
   },
   "grab3d/champagne-ice-bucket": {
    "glb": "26faccb063",
@@ -11783,7 +11818,7 @@
   },
   "grab3d/combine-harvester": {
    "glb": "54d2c8513b",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "at": 2
   },
   "grab3d/concrete-pipe": {
@@ -11848,8 +11883,8 @@
   },
   "grab3d/crane-truck": {
    "glb": "1bf9976e21",
-   "kind": "infra-vehicle-land-truck",
-   "at": 1
+   "kind": "infra-vehicle-land-work",
+   "at": 3
   },
   "grab3d/crankshaft": {
    "glb": "8c278f850e",
@@ -11973,12 +12008,12 @@
   },
   "grab3d/double-decker-bus": {
    "glb": "2e74c45c44",
-   "kind": "infra-vehicle-land-truck",
-   "at": 2
+   "kind": "infra-vehicle-land-publictransport",
+   "at": 0
   },
   "grab3d/dragster": {
    "glb": "39c9cf47dc",
-   "kind": "infra-vehicle-land-car",
+   "kind": "infra-vehicle-land-racecar",
    "at": 0
   },
   "grab3d/drawers-office": {
@@ -12138,8 +12173,8 @@
   },
   "grab3d/forklift": {
    "glb": "b8968c4abe",
-   "kind": "infra-vehicle-land",
-   "at": 3
+   "kind": "infra-vehicle-land-work",
+   "at": 4
   },
   "grab3d/foxglove": {
    "glb": "f039d6d529",
@@ -12194,7 +12229,7 @@
   "grab3d/golf-cart": {
    "glb": "582c6fc70e",
    "kind": "infra-vehicle-land",
-   "at": 4
+   "at": 1
   },
   "grab3d/gondola-cabin": {
    "glb": "ca15add22a",
@@ -12519,7 +12554,7 @@
   "grab3d/microcar": {
    "glb": "8ac530508d",
    "kind": "infra-vehicle-land-car",
-   "at": 1
+   "at": 0
   },
   "grab3d/mine-elevator-cage": {
    "glb": "cb33c66799",
@@ -12534,7 +12569,7 @@
   "grab3d/minibus": {
    "glb": "236ca32fed",
    "kind": "infra-vehicle-land-truck",
-   "at": 3
+   "at": 0
   },
   "grab3d/mirror-magic": {
    "glb": "b95a25252b",
@@ -12549,7 +12584,7 @@
   "grab3d/motorhome": {
    "glb": "2e8479bcca",
    "kind": "infra-vehicle-land-truck",
-   "at": 4
+   "at": 1
   },
   "grab3d/mri-scanner": {
    "glb": "857c9d4fbd",
@@ -12793,7 +12828,7 @@
   },
   "grab3d/road-roller": {
    "glb": "481d2ae639",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "at": 5
   },
   "grab3d/rocking-chair": {
@@ -12878,7 +12913,7 @@
   },
   "grab3d/scissor-lift": {
    "glb": "2d91f03f20",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "at": 6
   },
   "grab3d/scissors": {
@@ -12993,7 +13028,7 @@
   },
   "grab3d/snow-groomer": {
    "glb": "e0b0fecf46",
-   "kind": "infra-vehicle-land",
+   "kind": "infra-vehicle-land-work",
    "at": 7
   },
   "grab3d/snow-shovel": {
@@ -13009,7 +13044,7 @@
   "grab3d/snowmobile": {
    "glb": "a2c5daea60",
    "kind": "infra-vehicle-land",
-   "at": 8
+   "at": 2
   },
   "grab3d/soap-dispenser": {
    "glb": "4a52f3efa2",
@@ -16734,7 +16769,7 @@
   "kay-city/hatchback": {
    "glb": "8450678f99",
    "kind": "infra-vehicle-land-car",
-   "at": 2
+   "at": 1
   },
   "kay-city/pavement": {
    "glb": "5079d73888",
@@ -16743,8 +16778,8 @@
   },
   "kay-city/police-car": {
    "glb": "5234894e51",
-   "kind": "infra-vehicle-land-car",
-   "at": 3
+   "kind": "infra-vehicle-land-emergency",
+   "at": 0
   },
   "kay-city/road-corner": {
    "glb": "f9c6c4f522",
@@ -16779,7 +16814,7 @@
   "kay-city/sedan": {
    "glb": "fe7093199f",
    "kind": "infra-vehicle-land-car",
-   "at": 4
+   "at": 2
   },
   "kay-city/shop-awning": {
    "glb": "cb323cd11f",
@@ -16804,7 +16839,7 @@
   "kay-city/station-wagon": {
    "glb": "7af7781ae7",
    "kind": "infra-vehicle-land-car",
-   "at": 5
+   "at": 3
   },
   "kay-city/street-light": {
    "glb": "1e885d0016",
@@ -16813,8 +16848,8 @@
   },
   "kay-city/taxi": {
    "glb": "e5d2597edd",
-   "kind": "infra-vehicle-land-car",
-   "at": 6
+   "kind": "infra-vehicle-land-publictransport",
+   "at": 1
   },
   "kay-city/townhouse": {
    "glb": "c4a2a36334",
@@ -22304,22 +22339,22 @@
   "kay-space/space-truck": {
    "glb": "ebf755a9d9",
    "kind": "infra-vehicle-land-truck",
-   "at": 5
+   "at": 2
   },
   "kay-space/space-truck-large": {
    "glb": "700ca0e07a",
    "kind": "infra-vehicle-land-truck",
-   "at": 6
+   "at": 3
   },
   "kay-space/space-truck-trailer": {
    "glb": "a8637b0b68",
    "kind": "infra-vehicle-land",
-   "at": 9
+   "at": 3
   },
   "kay-space/space-truck-with-trailer": {
    "glb": "f9c0874505",
    "kind": "infra-vehicle-land-truck",
-   "at": 7
+   "at": 4
   },
   "kay-space/street-light": {
    "glb": "7ff19ebe2f",
@@ -23283,8 +23318,8 @@
   },
   "ken-car/ambulance": {
    "glb": "454b3ab373",
-   "kind": "infra-vehicle-land-truck",
-   "at": 8
+   "kind": "infra-vehicle-land-emergency",
+   "at": 1
   },
   "ken-car/box": {
    "glb": "cf3debcfe0",
@@ -23344,87 +23379,87 @@
   "ken-car/delivery": {
    "glb": "aa0feca88f",
    "kind": "infra-vehicle-land-truck",
-   "at": 9
+   "at": 5
   },
   "ken-car/delivery-flat": {
    "glb": "409616e8b8",
    "kind": "infra-vehicle-land-truck",
-   "at": 10
+   "at": 6
   },
   "ken-car/fire-truck": {
    "glb": "b0fade5ae4",
-   "kind": "infra-vehicle-land-truck",
-   "at": 11
+   "kind": "infra-vehicle-land-emergency",
+   "at": 2
   },
   "ken-car/garbage-truck": {
    "glb": "6e2c7fd1da",
-   "kind": "infra-vehicle-land-truck",
-   "at": 12
+   "kind": "infra-vehicle-land-work",
+   "at": 8
   },
   "ken-car/hatchback-sports": {
    "glb": "f651d7a4e9",
    "kind": "infra-vehicle-land-car",
-   "at": 7
+   "at": 4
   },
   "ken-car/pickup": {
    "glb": "97b66e2169",
    "kind": "infra-vehicle-land-car",
-   "at": 8
+   "at": 5
   },
   "ken-car/police-car": {
    "glb": "d72fecf6b8",
-   "kind": "infra-vehicle-land-car",
-   "at": 9
+   "kind": "infra-vehicle-land-emergency",
+   "at": 3
   },
   "ken-car/race-car": {
    "glb": "39f7709245",
-   "kind": "infra-vehicle-land-car",
-   "at": 10
+   "kind": "infra-vehicle-land-racecar",
+   "at": 1
   },
   "ken-car/race-car-future": {
    "glb": "892c191cf5",
-   "kind": "infra-vehicle-land-car",
-   "at": 11
+   "kind": "infra-vehicle-land-racecar",
+   "at": 2
   },
   "ken-car/sedan": {
    "glb": "6ad4c25a29",
    "kind": "infra-vehicle-land-car",
-   "at": 12
+   "at": 6
   },
   "ken-car/sedan-sports": {
    "glb": "79cf69485d",
    "kind": "infra-vehicle-land-car",
-   "at": 13
+   "at": 7
   },
   "ken-car/suv": {
    "glb": "3da6f7df4d",
    "kind": "infra-vehicle-land-car",
-   "at": 14
+   "at": 8
   },
   "ken-car/suv-luxury": {
    "glb": "44e95e45be",
    "kind": "infra-vehicle-land-car",
-   "at": 15
+   "at": 9
   },
   "ken-car/taxi": {
    "glb": "816e639c28",
-   "kind": "infra-vehicle-land-car",
-   "at": 16
+   "kind": "infra-vehicle-land-publictransport",
+   "at": 2
   },
   "ken-car/tractor": {
    "glb": "791ac70e19",
-   "kind": "infra-vehicle-land",
-   "at": 10
+   "kind": "infra-vehicle-land-work",
+   "at": 9
   },
   "ken-car/tractor-police": {
    "glb": "1cda1a16aa",
-   "kind": "infra-vehicle-land",
-   "at": 11
+   "kind": "infra-vehicle-land-emergency",
+   "at": 4
   },
   "ken-car/tractor-shovel": {
    "glb": "aa49e76206",
-   "kind": "infra-vehicle-land",
-   "at": 12
+   "kind": "infra-vehicle-land-work",
+   "at": 10
   },
   "ken-car/traffic-cone": {
    "glb": "86e0f28aa6",
@@ -23439,12 +23474,12 @@
   "ken-car/truck-flat": {
    "glb": "c3ebe5b723",
    "kind": "infra-vehicle-land-car",
-   "at": 17
+   "at": 10
   },
   "ken-car/van": {
    "glb": "35e8f6537a",
    "kind": "infra-vehicle-land-car",
-   "at": 18
+   "at": 11
   },
   "ken-car/wheel-dark": {
    "glb": "b9a33b4fa0",
@@ -28398,23 +28433,23 @@
   },
   "ken-racing/race-car": {
    "glb": "9eb91a2afc",
-   "kind": "infra-vehicle-land-car",
-   "at": 19
+   "kind": "infra-vehicle-land-racecar",
+   "at": 3
   },
   "ken-racing/race-car-b": {
    "glb": "2eaa98028d",
-   "kind": "infra-vehicle-land-car",
-   "at": 20
+   "kind": "infra-vehicle-land-racecar",
+   "at": 4
   },
   "ken-racing/race-car-c": {
    "glb": "86b0b3b833",
-   "kind": "infra-vehicle-land-car",
-   "at": 21
+   "kind": "infra-vehicle-land-racecar",
+   "at": 5
   },
   "ken-racing/race-car-d": {
    "glb": "da07aa70d8",
-   "kind": "infra-vehicle-land-car",
-   "at": 22
+   "kind": "infra-vehicle-land-racecar",
+   "at": 6
   },
   "ken-racing/radar-equipment": {
    "glb": "6e1e004e4c",
@@ -31968,18 +32003,18 @@
   },
   "lowbudget/digger-drill": {
    "glb": "866674f36b",
-   "kind": "infra-vehicle-land",
-   "at": 13
+   "kind": "infra-vehicle-land-work",
+   "at": 11
   },
   "lowbudget/digger-flat-bucket": {
    "glb": "5c2e05b396",
-   "kind": "infra-vehicle-land",
-   "at": 14
+   "kind": "infra-vehicle-land-work",
+   "at": 12
   },
   "lowbudget/digger-toothed-bucket": {
    "glb": "47e1c74dd9",
-   "kind": "infra-vehicle-land",
-   "at": 15
+   "kind": "infra-vehicle-land-work",
+   "at": 13
   },
   "lowpoly-buildings/apartment-corner": {
    "glb": "a550a24309",
@@ -38899,7 +38934,7 @@
   "mint/auto-rickshaw": {
    "glb": "70dcb57d63",
    "kind": "infra-vehicle-land",
-   "at": 16
+   "at": 4
   },
   "mint/axe": {
    "glb": "45ed304ae7",
@@ -38944,7 +38979,7 @@
   "mint/bicycle": {
    "glb": "08b8dcab49",
    "kind": "infra-vehicle-land",
-   "at": 17
+   "at": 5
   },
   "mint/blue-ringed-octopus": {
    "glb": "ecb9603fe8",
@@ -38954,7 +38989,7 @@
   "mint/bmx-bike": {
    "glb": "9e5fc98e60",
    "kind": "infra-vehicle-land",
-   "at": 18
+   "at": 6
   },
   "mint/bookcase-wood": {
    "glb": "3d6a24b0f0",
@@ -38994,7 +39029,7 @@
   "mint/caravan": {
    "glb": "ec64809774",
    "kind": "infra-vehicle-land",
-   "at": 19
+   "at": 7
   },
   "mint/carrot-bunch": {
    "glb": "929e7c35d9",
@@ -39158,8 +39193,8 @@
   },
   "mint/dump-truck": {
    "glb": "24f1b86850",
-   "kind": "infra-vehicle-land-truck",
-   "at": 13
+   "kind": "infra-vehicle-land-work",
+   "at": 14
   },
   "mint/dungeon-entrance": {
    "glb": "03cdb66951",
@@ -39178,8 +39213,8 @@
   },
   "mint/excavator": {
    "glb": "6af8922e34",
-   "kind": "infra-vehicle-land",
-   "at": 20
+   "kind": "infra-vehicle-land-work",
+   "at": 15
   },
   "mint/executive-office-desk": {
    "glb": "12845f5419",
@@ -39818,8 +39853,8 @@
   },
   "mint/toy-bulldozer": {
    "glb": "cbade19a6a",
-   "kind": "infra-vehicle-land",
-   "at": 21
+   "kind": "infra-vehicle-land-work",
+   "at": 16
   },
   "mint/toy-wood-airplane": {
    "glb": "77d1bbf543",
@@ -40753,8 +40788,8 @@
   },
   "pm-store/tank": {
    "glb": "df76e34a4e",
-   "kind": "infra-vehicle-land",
-   "at": 22
+   "kind": "infra-vehicle-land-military",
+   "at": 0
   },
   "potions/potion-1": {
    "glb": "c7bdaddb3e",
@@ -47289,7 +47324,7 @@
   "quat-sushi/sushi-truck": {
    "glb": "cbfc9a2c8c",
    "kind": "infra-vehicle-land-truck",
-   "at": 14
+   "at": 7
   },
   "quat-sushi/table": {
    "glb": "501e4ea152",
@@ -48428,58 +48463,58 @@
   },
   "rgp-cars/ambulance": {
    "glb": "a61ce555a8",
-   "kind": "infra-vehicle-land-truck",
-   "at": 15
+   "kind": "infra-vehicle-land-emergency",
+   "at": 5
   },
   "rgp-cars/bus": {
    "glb": "908e99e678",
-   "kind": "infra-vehicle-land-truck",
-   "at": 16
+   "kind": "infra-vehicle-land-publictransport",
+   "at": 3
   },
   "rgp-cars/hatchback": {
    "glb": "7123663268",
    "kind": "infra-vehicle-land-car",
-   "at": 23
+   "at": 12
   },
   "rgp-cars/ice-cream-truck": {
    "glb": "f4798357cf",
    "kind": "infra-vehicle-land-truck",
-   "at": 17
+   "at": 8
   },
   "rgp-cars/ice-cream-truck-b": {
    "glb": "70201ab860",
    "kind": "infra-vehicle-land-truck",
-   "at": 18
+   "at": 9
   },
   "rgp-cars/pickup": {
    "glb": "45cfd940bd",
    "kind": "infra-vehicle-land-car",
-   "at": 24
+   "at": 13
   },
   "rgp-cars/police-car": {
    "glb": "fac94f6958",
-   "kind": "infra-vehicle-land-car",
-   "at": 25
+   "kind": "infra-vehicle-land-emergency",
+   "at": 6
   },
   "rgp-cars/sedan": {
    "glb": "5b3d73852e",
    "kind": "infra-vehicle-land-car",
-   "at": 26
+   "at": 14
   },
   "rgp-cars/sports-car": {
    "glb": "0e273c808d",
    "kind": "infra-vehicle-land-car",
-   "at": 27
+   "at": 15
   },
   "rgp-cars/swat-truck": {
    "glb": "895d14528d",
-   "kind": "infra-vehicle-land-truck",
-   "at": 19
+   "kind": "infra-vehicle-land-emergency",
+   "at": 7
   },
   "rgp-cars/taxi": {
    "glb": "1c29f88c9d",
-   "kind": "infra-vehicle-land-car",
-   "at": 28
+   "kind": "infra-vehicle-land-publictransport",
+   "at": 4
   },
   "rgp-explosives/ammo-crate": {
    "glb": "870d80e604",
@@ -49833,28 +49868,28 @@
   },
   "rgs-vehicles/bus": {
    "glb": "8ce7e2f73a",
-   "kind": "infra-vehicle-land-truck",
-   "at": 20
+   "kind": "infra-vehicle-land-publictransport",
+   "at": 5
   },
   "rgs-vehicles/fire-truck": {
    "glb": "0ed31a10c4",
-   "kind": "infra-vehicle-land-truck",
-   "at": 21
+   "kind": "infra-vehicle-land-emergency",
+   "at": 8
   },
   "rgs-vehicles/limousine": {
    "glb": "493d31923b",
    "kind": "infra-vehicle-land-car",
-   "at": 29
+   "at": 16
   },
   "rgs-vehicles/monster-truck": {
    "glb": "37aebd0772",
    "kind": "infra-vehicle-land-truck",
-   "at": 22
+   "at": 10
   },
   "rgs-vehicles/truck-with-trailer": {
    "glb": "30b70eca9d",
    "kind": "infra-vehicle-land-truck",
-   "at": 23
+   "at": 11
   },
   "rpg-mini/coin": {
    "glb": "c498854674",
@@ -50878,8 +50913,8 @@
   },
   "styloo-farm/tractor": {
    "glb": "52cedc30fc",
-   "kind": "infra-vehicle-land",
-   "at": 23
+   "kind": "infra-vehicle-land-work",
+   "at": 17
   },
   "styloo-farm/trowel-1": {
    "glb": "9836c43df2",
@@ -52148,8 +52183,8 @@
   },
   "styloo-school/school-bus": {
    "glb": "f20e2d7789",
-   "kind": "infra-vehicle-land-truck",
-   "at": 24
+   "kind": "infra-vehicle-land-publictransport",
+   "at": 6
   },
   "styloo-school/school-chair": {
    "glb": "8e403f3915",
@@ -52998,18 +53033,18 @@
   },
   "taalei-kit/military-truck": {
    "glb": "759ee30e11",
-   "kind": "infra-vehicle-land-truck",
-   "at": 25
+   "kind": "infra-vehicle-land-military",
+   "at": 1
   },
   "taalei-kit/military-truck-desert": {
    "glb": "5d154eeb00",
-   "kind": "infra-vehicle-land-truck",
-   "at": 26
+   "kind": "infra-vehicle-land-military",
+   "at": 2
   },
   "taalei-kit/military-truck-winter": {
    "glb": "978038e234",
-   "kind": "infra-vehicle-land-truck",
-   "at": 27
+   "kind": "infra-vehicle-land-military",
+   "at": 3
   },
   "taalei-kit/mirror-ball": {
    "glb": "1a5e65b467",
@@ -53364,17 +53399,17 @@
   "taalei-kit/stair-truck": {
    "glb": "3fca084f7f",
    "kind": "infra-vehicle-land-truck",
-   "at": 28
+   "at": 12
   },
   "taalei-kit/stair-truck-regional": {
    "glb": "e41e6856f2",
    "kind": "infra-vehicle-land-truck",
-   "at": 29
+   "at": 13
   },
   "taalei-kit/stair-truck-widebody": {
    "glb": "1be5bd8b86",
    "kind": "infra-vehicle-land-truck",
-   "at": 30
+   "at": 14
   },
   "taalei-kit/steel-bar": {
    "glb": "97e1eea462",
@@ -55938,18 +55973,18 @@
   },
   "ww2-tanks/leichttraktor": {
    "glb": "d4c496991d",
-   "kind": "infra-vehicle-land",
-   "at": 24
+   "kind": "infra-vehicle-land-military",
+   "at": 4
   },
   "ww2-tanks/panzer-iii": {
    "glb": "f9cbc4e759",
-   "kind": "infra-vehicle-land",
-   "at": 25
+   "kind": "infra-vehicle-land-military",
+   "at": 5
   },
   "ww2-tanks/panzer-vi-tiger": {
    "glb": "369674351b",
-   "kind": "infra-vehicle-land",
-   "at": 26
+   "kind": "infra-vehicle-land-military",
+   "at": 6
   },
   "zombie-weapons/ammo-box-pistol": {
    "glb": "e8f4587f55",
