@@ -28778,7 +28778,7 @@
    "name": "Iron mid",
    "type": "material",
    "description": "Wrought iron forge work: hoops, straps, fittings, chain, nails, lantern frames.",
-   "count": 642,
+   "count": 656,
    "parent": "metal"
   },
   {
@@ -28794,15 +28794,15 @@
    "name": "Steel",
    "type": "material",
    "description": "Steel: blades, armour, tableware, tools, and painted or bare metal no other subtype fits.",
-   "count": 2641,
+   "count": 2638,
    "parent": "metal"
   },
   {
    "id": "metal-painted",
    "name": "Steel painted",
    "type": "material",
-   "description": "Painted steel: land vehicles, household appliances and bulk containers.",
-   "count": 206,
+   "description": "Painted steel, only on kinds that list its colours: land vehicles, household appliances, bulk containers, soda cans, hydrants, hand pumps, long bridges and table clocks.",
+   "count": 220,
    "parent": "metal"
   },
   {
@@ -28875,6 +28875,14 @@
    "type": "material",
    "description": "Concrete and asphalt: road surfaces, crossings, car parks. Kerbs and pavement are masonry.",
    "count": 74,
+   "parent": "stone"
+  },
+  {
+   "id": "stone-painted",
+   "name": "Wall painted",
+   "type": "material",
+   "description": "Painted wall, only on kinds that list its colours: commercial buildings, churches and the lighthouse.",
+   "count": 5,
    "parent": "stone"
   },
   {
@@ -29029,6 +29037,14 @@
    "parent": "wood"
   },
   {
+   "id": "wood-painted",
+   "name": "Wood painted",
+   "type": "material",
+   "description": "Painted wood, only on kinds that list its colours: pencils, commercial buildings and the TNT barrel.",
+   "count": 9,
+   "parent": "wood"
+  },
+  {
    "id": "bark",
    "name": "Bark",
    "type": "material",
@@ -29113,7 +29129,7 @@
    "name": "Cloth light",
    "type": "material",
    "description": "Light cloth: canvas, sails, bedding, bandages, shirts.",
-   "count": 443,
+   "count": 448,
    "parent": "textile-cloth"
   },
   {
@@ -29129,7 +29145,7 @@
    "name": "Cloth dark",
    "type": "material",
    "description": "Dark cloth: banners, upholstery, cushions, rugs, clothing.",
-   "count": 582,
+   "count": 587,
    "parent": "textile-cloth"
   },
   {
@@ -50443,6 +50459,7 @@
    "tags": [
     "ct",
     "metal-iron-mid",
+    "metal-painted",
     "scale-big",
     "stone-concrete",
     "stone-masonry-mid"
@@ -113642,7 +113659,7 @@
   {
    "kit": "grab3d",
    "name": "harp",
-   "hash": "c8b6e3b71f",
+   "hash": "6f91ef175a",
    "kind": "device-mechanical-instrument-musical-string",
    "size": "m",
    "wdh": [
@@ -113653,9 +113670,9 @@
    "tris": 736,
    "tpu": 2146,
    "mat": 1,
-   "bands": 5,
+   "bands": 4,
    "calls": 1,
-   "bytes": 31956,
+   "bytes": 25544,
    "vtx": 819,
    "grounded": true,
    "centered": true,
@@ -113671,13 +113688,11 @@
     "1,0",
     "2,0",
     "15,3",
-    "8,0",
     "0,0"
    ],
    "colors": [
     "#713e14",
     "#7a8491",
-    "#7b3425",
     "#9e6d44",
     "#ca9f6e"
    ],
@@ -125794,7 +125809,7 @@
   {
    "kit": "grab3d",
    "name": "wine-barrel",
-   "hash": "8056972ac6",
+   "hash": "641aefa132",
    "kind": "container-bulkcontainer-barrel-wood",
    "size": "m",
    "wdh": [
@@ -125805,7 +125820,7 @@
    "tris": 1297,
    "tpu": 3781,
    "mat": 1,
-   "bands": 5,
+   "bands": 4,
    "calls": 1,
    "bytes": 77500,
    "vtx": 2516,
@@ -125821,7 +125836,6 @@
    "vpt": 1.94,
    "cells": [
     "2,0",
-    "8,0",
     "13,3",
     "0,0",
     "6,0"
@@ -125829,7 +125843,6 @@
    "colors": [
     "#59534e",
     "#713e14",
-    "#7b3425",
     "#ca9f6e",
     "#f1a63b"
    ],
@@ -126910,6 +126923,7 @@
    "tags": [
     "ct",
     "metal-iron-mid",
+    "metal-painted",
     "metal-steel",
     "paper-sheet",
     "tba"
@@ -144936,6 +144950,7 @@
    ],
    "tags": [
     "isa",
+    "metal-painted",
     "metal-steel",
     "modern"
    ],
@@ -188873,7 +188888,7 @@
    "kit": "kay-hexagon",
    "collection": "kay-strategy",
    "name": "market",
-   "hash": "5bc369afb1",
+   "hash": "bd4e7e441d",
    "kind": "building-whole-work-commercial",
    "size": "xl",
    "wdh": [
@@ -189686,6 +189701,7 @@
    ],
    "tags": [
     "kay",
+    "textile-cloth-dark",
     "textile-cloth-light",
     "wood-dark"
    ],
@@ -194569,6 +194585,7 @@
    ],
    "tags": [
     "kay",
+    "textile-cloth-dark",
     "textile-cloth-light",
     "wood-dark"
    ],
@@ -194614,6 +194631,7 @@
    "tags": [
     "kay",
     "scale-small",
+    "textile-cloth-dark",
     "textile-cloth-light"
    ],
    "variant": "kay-minigame/target-stand",
@@ -195740,7 +195758,8 @@
    ],
    "tags": [
     "kay",
-    "metal-iron-dark"
+    "metal-iron-dark",
+    "metal-painted"
    ]
   },
   {
@@ -200492,7 +200511,7 @@
    "kit": "kay-proto",
    "collection": "kay-play",
    "name": "can-b",
-   "hash": "34a16e823e",
+   "hash": "368b64268d",
    "kind": "container-vessel-can-soda",
    "size": "xs",
    "wdh": [
@@ -200517,15 +200536,16 @@
    "pieces": 3,
    "vpt": 0.94,
    "cells": [
-    "8,0",
+    "4,2",
     "15,3"
    ],
    "colors": [
-    "#7a8491",
-    "#7b3425"
+    "#1564a4",
+    "#7a8491"
    ],
    "tags": [
     "kay",
+    "metal-painted",
     "metal-steel",
     "modern"
    ],
@@ -200579,6 +200599,7 @@
    ],
    "tags": [
     "kay",
+    "metal-painted",
     "metal-steel",
     "modern",
     "paper-sheet"
@@ -235434,6 +235455,7 @@
    "tags": [
     "broken",
     "ken",
+    "metal-painted",
     "metal-steel",
     "modern"
    ],
@@ -235477,6 +235499,7 @@
    ],
    "tags": [
     "ken",
+    "metal-painted",
     "metal-steel",
     "modern"
    ],
@@ -236798,6 +236821,8 @@
     "ken",
     "metal-steel",
     "robin-hood",
+    "textile-cloth-dark",
+    "textile-cloth-light",
     "wood-dark"
    ],
    "thickRel": 1.12
@@ -265424,6 +265449,7 @@
     "ken",
     "stone-masonry-light",
     "stone-masonry-mid",
+    "stone-painted",
     "storeys-1",
     "style-other"
    ],
@@ -265478,6 +265504,7 @@
     "metal-iron-dark",
     "stone-masonry-light",
     "stone-masonry-mid",
+    "stone-painted",
     "storeys-1",
     "style-other"
    ],
@@ -265524,6 +265551,7 @@
     "ken",
     "stone-masonry-light",
     "stone-masonry-mid",
+    "stone-painted",
     "storeys-1",
     "style-other"
    ],
@@ -278510,7 +278538,7 @@
   {
    "kit": "ken-station",
    "name": "wall-banner",
-   "hash": "8f1fa96068",
+   "hash": "2655122a70",
    "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
@@ -278537,17 +278565,18 @@
    "cells": [
     "6,1",
     "14,3",
-    "15,3"
+    "13,3"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491",
+    "#59534e",
     "#88735f"
    ],
    "tags": [
     "grid-1x1",
     "ken",
     "metal-iron-dark",
+    "metal-iron-mid",
     "space",
     "textile-cloth-mid"
    ],
@@ -278557,7 +278586,7 @@
   {
    "kit": "ken-station",
    "name": "wall-corner-banner",
-   "hash": "8419293b44",
+   "hash": "2f75c30e5f",
    "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
@@ -278584,16 +278613,17 @@
    "cells": [
     "14,3",
     "6,1",
-    "15,3"
+    "13,3"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491",
+    "#59534e",
     "#88735f"
    ],
    "tags": [
     "ken",
     "metal-iron-dark",
+    "metal-iron-mid",
     "space",
     "textile-cloth-mid"
    ],
@@ -278603,7 +278633,7 @@
   {
    "kit": "ken-station",
    "name": "wall-corner-round-banner",
-   "hash": "ec571881c8",
+   "hash": "034da6c434",
    "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
@@ -278629,17 +278659,18 @@
    "vpt": 1.2,
    "cells": [
     "6,1",
-    "15,3",
+    "13,3",
     "14,3"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491",
+    "#59534e",
     "#88735f"
    ],
    "tags": [
     "ken",
     "metal-iron-dark",
+    "metal-iron-mid",
     "space",
     "textile-cloth-mid"
    ],
@@ -278649,7 +278680,7 @@
   {
    "kit": "ken-station",
    "name": "wall-corner-round",
-   "hash": "c3c023135c",
+   "hash": "25a438b3ab",
    "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
@@ -278675,15 +278706,16 @@
    "vpt": 1.18,
    "cells": [
     "6,1",
-    "15,3"
+    "13,3"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491"
+    "#59534e"
    ],
    "tags": [
     "ken",
     "metal-iron-dark",
+    "metal-iron-mid",
     "space"
    ],
    "variant": "ken-station/wall-corner-round",
@@ -278692,7 +278724,7 @@
   {
    "kit": "ken-station",
    "name": "wall-corner",
-   "hash": "d62b7fb926",
+   "hash": "4cf5e6472b",
    "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
@@ -278718,15 +278750,16 @@
    "vpt": 1.41,
    "cells": [
     "6,1",
-    "15,3"
+    "13,3"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491"
+    "#59534e"
    ],
    "tags": [
     "ken",
     "metal-iron-dark",
+    "metal-iron-mid",
     "space"
    ],
    "variant": "ken-station/wall-corner",
@@ -278735,7 +278768,7 @@
   {
    "kit": "ken-station",
    "name": "wall-door-banner",
-   "hash": "4e0c4ccec7",
+   "hash": "2e1bb63e6c",
    "kind": "building-part-wall-unit-doorway",
    "size": "l",
    "wdh": [
@@ -278761,19 +278794,19 @@
    "vpt": 1.57,
    "cells": [
     "6,1",
-    "15,3",
+    "13,3",
     "6,0"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491",
+    "#59534e",
     "#f1a63b"
    ],
    "tags": [
     "grid-1x1",
     "ken",
     "metal-iron-dark",
-    "metal-steel",
+    "metal-iron-mid",
     "modern",
     "plastic",
     "space"
@@ -278784,7 +278817,7 @@
   {
    "kit": "ken-station",
    "name": "wall-door-wide-banner",
-   "hash": "d2b50102fd",
+   "hash": "9efa4030f6",
    "kind": "building-part-wall-unit-doorway",
    "size": "l",
    "wdh": [
@@ -278811,12 +278844,12 @@
    "cells": [
     "14,3",
     "6,1",
-    "15,3",
+    "13,3",
     "6,0"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491",
+    "#59534e",
     "#88735f",
     "#f1a63b"
    ],
@@ -278824,7 +278857,7 @@
     "grid-1x1",
     "ken",
     "metal-iron-dark",
-    "metal-steel",
+    "metal-iron-mid",
     "modern",
     "plastic",
     "space",
@@ -278836,7 +278869,7 @@
   {
    "kit": "ken-station",
    "name": "wall-door-wide",
-   "hash": "aa1da43286",
+   "hash": "df7649dfc5",
    "kind": "building-part-wall-unit-doorway",
    "size": "l",
    "wdh": [
@@ -278862,19 +278895,19 @@
    "vpt": 1.67,
    "cells": [
     "6,1",
-    "15,3",
+    "13,3",
     "6,0"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491",
+    "#59534e",
     "#f1a63b"
    ],
    "tags": [
     "grid-1x1",
     "ken",
     "metal-iron-dark",
-    "metal-steel",
+    "metal-iron-mid",
     "modern",
     "plastic",
     "space"
@@ -278885,7 +278918,7 @@
   {
    "kit": "ken-station",
    "name": "wall-door",
-   "hash": "763ca0cb29",
+   "hash": "28da82f5b8",
    "kind": "building-part-wall-unit-doorway",
    "size": "l",
    "wdh": [
@@ -278911,19 +278944,19 @@
    "vpt": 1.55,
    "cells": [
     "6,1",
-    "15,3",
+    "13,3",
     "6,0"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491",
+    "#59534e",
     "#f1a63b"
    ],
    "tags": [
     "grid-1x1",
     "ken",
     "metal-iron-dark",
-    "metal-steel",
+    "metal-iron-mid",
     "modern",
     "plastic",
     "space"
@@ -278934,7 +278967,7 @@
   {
    "kit": "ken-station",
    "name": "wall-pillar-banner",
-   "hash": "4012a5ca46",
+   "hash": "765ab4b60a",
    "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
@@ -278945,7 +278978,7 @@
    "tris": 122,
    "tpu": 244,
    "mat": 1,
-   "bands": 3,
+   "bands": 4,
    "calls": 1,
    "bytes": 6100,
    "vtx": 162,
@@ -278961,17 +278994,20 @@
    "vpt": 1.33,
    "cells": [
     "6,1",
+    "13,3",
     "15,3",
     "6,0"
    ],
    "colors": [
     "#3a3e4b",
+    "#59534e",
     "#7a8491",
     "#f1a63b"
    ],
    "tags": [
     "grid-1x1",
     "ken",
+    "metal-iron-mid",
     "metal-steel",
     "modern",
     "plastic",
@@ -278983,7 +279019,7 @@
   {
    "kit": "ken-station",
    "name": "wall-pillar",
-   "hash": "5c90b183b7",
+   "hash": "1e83e418e3",
    "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
@@ -278994,7 +279030,7 @@
    "tris": 88,
    "tpu": 176,
    "mat": 1,
-   "bands": 2,
+   "bands": 3,
    "calls": 1,
    "bytes": 5068,
    "vtx": 128,
@@ -279010,16 +279046,19 @@
    "vpt": 1.45,
    "cells": [
     "6,1",
-    "15,3"
+    "15,3",
+    "13,3"
    ],
    "colors": [
     "#3a3e4b",
+    "#59534e",
     "#7a8491"
    ],
    "tags": [
     "grid-1x1",
     "ken",
     "metal-iron-dark",
+    "metal-iron-mid",
     "metal-steel",
     "space"
    ],
@@ -279029,7 +279068,7 @@
   {
    "kit": "ken-station",
    "name": "wall-window-banner",
-   "hash": "c6cd987662",
+   "hash": "cf696e3166",
    "kind": "building-part-wall-unit-window",
    "size": "l",
    "wdh": [
@@ -279055,18 +279094,19 @@
    "vpt": 1.4,
    "cells": [
     "6,1",
-    "15,3",
+    "13,3",
     "6,0"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491",
+    "#59534e",
     "#f1a63b"
    ],
    "tags": [
     "grid-1x1",
     "ken",
     "metal-gold",
+    "metal-iron-mid",
     "modern",
     "plastic",
     "space"
@@ -279169,7 +279209,7 @@
   {
    "kit": "ken-station",
    "name": "wall-window",
-   "hash": "4604721f46",
+   "hash": "a9f08a6daa",
    "kind": "building-part-wall-unit-window",
    "size": "l",
    "wdh": [
@@ -279195,18 +279235,19 @@
    "vpt": 1.35,
    "cells": [
     "6,1",
-    "15,3",
+    "13,3",
     "6,0"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491",
+    "#59534e",
     "#f1a63b"
    ],
    "tags": [
     "grid-1x1",
     "ken",
     "metal-gold",
+    "metal-iron-mid",
     "modern",
     "plastic",
     "space"
@@ -279217,7 +279258,7 @@
   {
    "kit": "ken-station",
    "name": "wall",
-   "hash": "ac5a7bf459",
+   "hash": "abe75c00c8",
    "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
@@ -279243,16 +279284,17 @@
    "vpt": 1.64,
    "cells": [
     "6,1",
-    "15,3"
+    "13,3"
    ],
    "colors": [
     "#3a3e4b",
-    "#7a8491"
+    "#59534e"
    ],
    "tags": [
     "grid-1x1",
     "ken",
     "metal-iron-dark",
+    "metal-iron-mid",
     "space"
    ],
    "variant": "ken-station/wall",
@@ -348862,6 +348904,7 @@
    ],
    "tags": [
     "m3",
+    "metal-painted",
     "metal-steel",
     "modern"
    ],
@@ -363345,6 +363388,7 @@
     "metal-gold",
     "mint",
     "stone-masonry-light",
+    "stone-painted",
     "storeys-1",
     "style-other",
     "wood-dark"
@@ -375950,7 +375994,8 @@
     "stone-masonry-light",
     "storeys-1",
     "style-medieval",
-    "wood-dark"
+    "wood-dark",
+    "wood-painted"
    ],
    "thickRel": 0.91
   },
@@ -379052,6 +379097,7 @@
     "#7b3425"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "qua"
    ]
@@ -450140,7 +450186,8 @@
     "metal-iron-mid",
     "rgp",
     "textile-rope",
-    "wood-dark"
+    "wood-dark",
+    "wood-painted"
    ],
    "thickRel": 1.11
   },
@@ -451087,6 +451134,7 @@
    "tags": [
     "rgp",
     "textile-cloth-dark",
+    "textile-cloth-light",
     "textile-rope",
     "wood-dark"
    ],
@@ -451137,6 +451185,7 @@
    "tags": [
     "rgp",
     "textile-cloth-dark",
+    "textile-cloth-light",
     "textile-rope",
     "wood-dark"
    ],
@@ -460023,6 +460072,7 @@
     "rgp",
     "robin-hood",
     "textile-cloth-dark",
+    "textile-cloth-light",
     "textile-rope",
     "wood-dark"
    ],
@@ -460075,6 +460125,7 @@
     "rgp",
     "robin-hood",
     "textile-cloth-dark",
+    "textile-cloth-light",
     "textile-rope",
     "wood-dark"
    ],
@@ -478555,6 +478606,7 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "modern",
     "sty"
@@ -483298,7 +483350,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-red",
@@ -483342,7 +483395,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "thickRel": 1.12
@@ -483428,7 +483482,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-blue",
@@ -483515,7 +483570,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "recolourOf": "styloo-school/pencil-blue",
@@ -483559,7 +483615,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "thickRel": 1.15
@@ -483602,7 +483659,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "thickRel": 1.12
@@ -483645,7 +483703,8 @@
    ],
    "tags": [
     "sty",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
    "variant": "styloo-school/pencil-red",
    "thickRel": 1.15
@@ -484491,6 +484550,7 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "modern",
     "sty"
@@ -491459,6 +491519,7 @@
     "#9e6d44"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "stone-masonry-mid",
     "taalei",
@@ -491504,6 +491565,7 @@
     "#7a8491"
    ],
    "tags": [
+    "metal-painted",
     "metal-steel",
     "taalei"
    ],
@@ -492693,6 +492755,7 @@
     "sailing",
     "special-emissive",
     "stone-masonry-light",
+    "stone-painted",
     "storeys-4",
     "style-other",
     "taalei",
@@ -507514,7 +507577,7 @@
   {
    "kit": "weapon-pack",
    "name": "sword-2",
-   "hash": "e058247876",
+   "hash": "3cff47a1e1",
    "kind": "handheldtool-weapon-melee-sword",
    "size": "m",
    "wdh": [
@@ -507540,19 +507603,20 @@
    "vpt": 1.1,
    "cells": [
     "8,0",
-    "6,1",
+    "15,3",
     "3,0"
    ],
    "colors": [
-    "#3a3e4b",
     "#52301e",
+    "#7a8491",
     "#7b3425"
    ],
    "tags": [
     "fors",
     "gemstone",
     "hero",
-    "leather"
+    "leather",
+    "metal-steel"
    ],
    "variant": "weapon-pack/sword-1",
    "thickRel": 1.09
@@ -517492,6 +517556,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "textile-cloth-dark",
     "textile-cloth-light",
     "wizp",
     "wood-dark"
