@@ -28704,7 +28704,7 @@
    "name": "Steel",
    "type": "material",
    "description": "Steel: blades, armour, tableware, tools, and painted or bare metal no other subtype fits.",
-   "count": 2633,
+   "count": 2636,
    "parent": "metal"
   },
   {
@@ -28824,7 +28824,7 @@
    "name": "Ceramic light",
    "type": "material",
    "description": "Light fired clay: porcelain plates, cups, basins, white tiles.",
-   "count": 444,
+   "count": 445,
    "parent": "ceramic"
   },
   {
@@ -29117,7 +29117,7 @@
    "name": "Plastic",
    "type": "material",
    "description": "Moulded plastic: coolers, traffic cones, toys, casings, inflatables.",
-   "count": 1756,
+   "count": 1754,
    "parent": "polymer"
   },
   {
@@ -34169,7 +34169,7 @@
    "name": "Modern tech",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, or with a kind under kinds or under a kind whose description starts with \"Power: always\"; the models list holds the rest by hand.",
-   "count": 2312
+   "count": 2310
   },
   {
    "id": "storeys-0-5",
@@ -110533,6 +110533,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "ceramic-light",
     "grab",
     "metal-iron-dark",
     "metal-painted",
@@ -115195,7 +115196,7 @@
   {
    "kit": "grab3d",
    "name": "microcar",
-   "hash": "8ac530508d",
+   "hash": "28bcfc33c9",
    "kind": "infra-vehicle-land-car",
    "size": "l",
    "wdh": [
@@ -115206,7 +115207,7 @@
    "tris": 2480,
    "tpu": 2724,
    "mat": 1,
-   "bands": 7,
+   "bands": 6,
    "calls": 1,
    "bytes": 72796,
    "vtx": 2351,
@@ -115225,7 +115226,6 @@
     "6,1",
     "15,3",
     "3,2",
-    "5,2",
     "6,0",
     "8,0"
    ],
@@ -115235,7 +115235,6 @@
     "#7a8491",
     "#7b3425",
     "#b5d5e3",
-    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
@@ -217515,7 +217514,7 @@
    "kit": "ken-car",
    "collection": "ken-city",
    "name": "sedan-sports",
-   "hash": "79cf69485d",
+   "hash": "7ca583ab5c",
    "kind": "infra-vehicle-land-car",
    "size": "l",
    "wdh": [
@@ -217526,7 +217525,7 @@
    "tris": 1443,
    "tpu": 2878,
    "mat": 2,
-   "bands": 6,
+   "bands": 5,
    "calls": 2,
    "bytes": 61016,
    "vtx": 1736,
@@ -217543,7 +217542,6 @@
     "8,0",
     "15,3",
     "6,1",
-    "5,2",
     "3,2",
     "6,0"
    ],
@@ -217552,7 +217550,6 @@
     "#7a8491",
     "#7b3425",
     "#b5d5e3",
-    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
@@ -264970,7 +264967,7 @@
    "kit": "ken-roads",
    "collection": "ken-city",
    "name": "dumpster",
-   "hash": "c9ef7d5447",
+   "hash": "e8044da8c7",
    "kind": "container-bulkcontainer-box-dumpster",
    "size": "l",
    "wdh": [
@@ -264997,17 +264994,18 @@
    "cells": [
     "1,1",
     "6,1",
-    "5,2"
+    "15,3"
    ],
    "colors": [
     "#21552a",
     "#3a3e4b",
-    "#dbd0b5"
+    "#7a8491"
    ],
    "tags": [
     "ken",
     "metal-iron-dark",
     "metal-painted",
+    "metal-steel",
     "tba"
    ]
   },
@@ -269308,7 +269306,7 @@
   {
    "kit": "ken-space",
    "name": "barrels-rail",
-   "hash": "158a9df7e0",
+   "hash": "c9f4317b1b",
    "kind": "container-bulkcontainer-barrel-metal",
    "size": "m",
    "wdh": [
@@ -269319,7 +269317,7 @@
    "tris": 492,
    "tpu": 1306,
    "mat": 1,
-   "bands": 3,
+   "bands": 2,
    "calls": 1,
    "bytes": 18212,
    "vtx": 568,
@@ -269334,13 +269332,11 @@
    "vpt": 1.15,
    "cells": [
     "15,3",
-    "5,2",
     "4,2"
    ],
    "colors": [
     "#1564a4",
-    "#7a8491",
-    "#dbd0b5"
+    "#7a8491"
    ],
    "tags": [
     "ken",
@@ -297960,7 +297956,7 @@
   {
    "kit": "lpa-construction",
    "name": "barrel",
-   "hash": "5957b27114",
+   "hash": "f66c5c3e92",
    "kind": "container-bulkcontainer-barrel-metal",
    "size": "s",
    "wdh": [
@@ -297986,26 +297982,25 @@
    "vpt": 0.82,
    "cells": [
     "4,2",
-    "5,2",
+    "15,3",
     "13,3"
    ],
    "colors": [
     "#1564a4",
     "#59534e",
-    "#dbd0b5"
+    "#7a8491"
    ],
    "tags": [
     "lpa",
     "metal-painted",
-    "modern",
-    "plastic"
+    "metal-steel"
    ],
    "thickRel": 0.95
   },
   {
    "kit": "lpa-construction",
    "name": "barrels-pallet",
-   "hash": "e506264878",
+   "hash": "d001c2d6f1",
    "kind": "container-bulkcontainer-barrel-metal",
    "size": "m",
    "wdh": [
@@ -298035,19 +298030,18 @@
     "2,0",
     "1,0",
     "4,2",
-    "5,2"
+    "15,3"
    ],
    "colors": [
     "#1564a4",
     "#713e14",
-    "#9e6d44",
-    "#dbd0b5"
+    "#7a8491",
+    "#9e6d44"
    ],
    "tags": [
     "lpa",
     "metal-painted",
-    "modern",
-    "plastic",
+    "metal-steel",
     "plural",
     "wood-dark",
     "wood-mid"
@@ -424966,7 +424960,7 @@
   {
    "kit": "quat-shoot",
    "name": "barrel",
-   "hash": "848e6caf51",
+   "hash": "338bb1f532",
    "kind": "container-bulkcontainer-barrel-metal",
    "size": "s",
    "wdh": [
@@ -424977,7 +424971,7 @@
    "tris": 460,
    "tpu": 1341,
    "mat": 1,
-   "bands": 3,
+   "bands": 2,
    "calls": 1,
    "bytes": 15784,
    "vtx": 478,
@@ -424992,13 +424986,11 @@
    "vpt": 1.04,
    "cells": [
     "15,3",
-    "8,0",
-    "5,2"
+    "8,0"
    ],
    "colors": [
     "#7a8491",
-    "#7b3425",
-    "#dbd0b5"
+    "#7b3425"
    ],
    "tags": [
     "metal-painted",
@@ -426230,7 +426222,7 @@
   {
    "kit": "quat-shoot",
    "name": "gas-bottle",
-   "hash": "0bc5e6ea3b",
+   "hash": "7b2aa40863",
    "kind": "container-bulkcontainer-cylinder",
    "size": "m",
    "wdh": [
@@ -426241,7 +426233,7 @@
    "tris": 1022,
    "tpu": 2980,
    "mat": 1,
-   "bands": 3,
+   "bands": 2,
    "calls": 1,
    "bytes": 35168,
    "vtx": 891,
@@ -426256,12 +426248,10 @@
    "vpt": 0.87,
    "cells": [
     "6,0",
-    "5,2",
     "15,3"
    ],
    "colors": [
     "#7a8491",
-    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
@@ -447894,7 +447884,7 @@
   {
    "kit": "rgp-cars",
    "name": "sports-car",
-   "hash": "0e273c808d",
+   "hash": "54a5122704",
    "kind": "infra-vehicle-land-car",
    "size": "l",
    "wdh": [
