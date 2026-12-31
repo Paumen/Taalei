@@ -1252,11 +1252,6 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
   color: var(--papier);
 }
 body:has(.selectiebalk:not([hidden])) { padding-bottom: 56px; }
-body:has(.tagedit-balk:not([hidden])) { padding-bottom: 56px; }
-
-body:has(.tagedit-balk:not([hidden])) .selectiebalk { bottom: 72px; }
-
-body:has(.selectiebalk:not([hidden])):has(.tagedit-balk:not([hidden])) { padding-bottom: 110px; }
 @media (max-width: 560px) {
   .rooster {
     grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
@@ -1282,7 +1277,6 @@ body:has(.selectiebalk:not([hidden])):has(.tagedit-balk:not([hidden])) { padding
   .selectiebalk button { padding: 5px 10px; font-size: 11.5px; }
 
   body:has(.selectiebalk:not([hidden])) { padding-bottom: 96px; }
-  body:has(.selectiebalk:not([hidden])):has(.tagedit-balk:not([hidden])) { padding-bottom: 150px; }
 }
 
 .scale-page main {
@@ -1347,76 +1341,6 @@ body:has(.selectiebalk:not([hidden])):has(.tagedit-balk:not([hidden])) { padding
 
 .detail-info .tagrij + .tagrij,
 .judge-tags .tagrij + .tagrij { border-top: 1px solid var(--lijn); }
-
-.onderbalken {
-  position: fixed;
-  left: 18px;
-  bottom: 18px;
-  z-index: 30;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 8px;
-  max-width: calc(100vw - 36px);
-}
-
-.tagedit-balk {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  max-width: 100%;
-  padding: 8px 10px 8px 16px;
-  background: color-mix(in srgb, var(--kaart) 92%, transparent);
-  border: 1px solid var(--lijn);
-  border-radius: 999px;
-  box-shadow: var(--schaduw), 0 8px 28px rgba(47, 42, 38, .16);
-  backdrop-filter: blur(10px);
-}
-
-.tagedit-balk[hidden] { display: none; }
-
-.tagedit-balk-telling {
-  flex: none;
-  font-size: 13px;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.tagedit-balk button {
-  flex: none;
-  padding: 5px 12px;
-  color: inherit;
-  font: inherit;
-  font-size: 12px;
-  white-space: nowrap;
-  background: var(--papier);
-  border: 1px solid var(--lijn);
-  border-radius: 999px;
-  cursor: pointer;
-}
-
-.tagedit-balk button:hover { border-color: var(--accent); }
-.tagedit-balk button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-
-@media (max-width: 560px) {
-  .onderbalken {
-    left: 12px;
-    right: 12px;
-    max-width: none;
-    align-items: stretch;
-  }
-
-  .tagedit-balk {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 6px;
-    padding: 8px 10px;
-    border-radius: 18px;
-  }
-
-  .tagedit-balk-telling { font-size: 12px; }
-  .tagedit-balk button { padding: 5px 10px; font-size: 11.5px; }
-}
 
 .scale-page .familie-doek { border-radius: 4px; box-shadow: none; }
 

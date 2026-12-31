@@ -1,4 +1,4 @@
-import { keyOf, merge, split, factsOf } from './feedback.mjs?v=670c677d32';
+import { keyOf, merge, split, factsOf } from './feedback.mjs?v=7333a0179f';
 import { readStore, writeStore } from './shared.js?v=fb26cf81a6';
 
 const STORAGE_KEY = 'taalei-feedback-v1';
@@ -7,6 +7,7 @@ const OLD_KEYS = {
   colours: 'taaleiland-kleurmerken-v1',
   comments: 'taaleiland-opmerkingen-v1',
   views: 'taaleiland-opmerking-zicht-v1',
+  flags: 'taalei-flags-v1',
 };
 
 let entries = readStore(STORAGE_KEY);
@@ -37,6 +38,7 @@ function takeOver() {
   for (const [id, text] of Object.entries(old.comments)) {
     found[keyOf('comment', id)] = [time, { text, ...(old.views[id] && { view: old.views[id] }) }];
   }
+  for (const id of Object.keys(old.flags)) found[keyOf('flag', id)] = [time, true];
   if (!Object.keys(found).length) return;
   entries = merge(entries, found);
   if (!writeStore(STORAGE_KEY, entries)) return;
@@ -87,7 +89,7 @@ export function mergeIn(remote) {
   changed();
 }
 
-export const clearAll = () => put(Object.fromEntries(Object.keys(open).map((key) => [key, null])));
+export const clearAll = () => put(Object.fromEntries(Object.keys(open).filter((key) => !key.startsWith('flag|')).map((key) => [key, null])));
 
 const countOf = (type, id) => Object.keys(open)
   .filter((key) => key.startsWith(`${type}|`) && (!id || key.split('|')[1] === id)).length;

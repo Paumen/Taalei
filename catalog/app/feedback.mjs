@@ -1,5 +1,5 @@
 const KEEP_CLOSED = 90 * 24 * 3600 * 1000;
-const INTRO = 'Comments, tag changes and colour marks from the catalogue page. The page and tools/feedback write this list.';
+const INTRO = 'Flags, comments, tag changes and colour marks from the catalogue page. The page and tools/feedback write this list.';
 
 export const keyOf = (type, id, detail) => [type, id, detail].filter((part) => part !== undefined).join('|');
 
@@ -53,6 +53,7 @@ export function sections(open) {
     const [type, id, detail] = key.split('|');
     if (type === 'tag') ((out.tags ??= {})[detail] ??= { add: [], remove: [] })[value].push(id);
     else if (type === 'colour') ((out.colours ??= {})[id] ??= {})[detail] = value;
+    else if (type === 'flag') (out.flags ??= []).push(id);
     else {
       (out.comments ??= {})[id] = value.text;
       if (value.view) (out.views ??= {})[id] = value.view;

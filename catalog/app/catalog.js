@@ -1,15 +1,14 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=1bee1e64ff';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=be64ad4a9c';
 import { loadWords, makeSearch } from './search.js?v=61a935ceea';
 import {
   layoutChips, chipName, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
 } from './chiprij.js?v=0d8903d221';
-import { colorSwatches, setBands } from './color-edits.js?v=c68968c7cb';
-import { renderCommentBox } from './comments.js?v=de26226438';
-import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?v=25ea3ed013';
-import { mountSync } from './sync.js?v=4540ae4abc';
-import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=17e3ca31f9';
-import { mountExtractBar } from './extract.js?v=45708568a5';
+import { colorSwatches, setBands } from './color-edits.js?v=2122adfc40';
+import { renderCommentBox } from './comments.js?v=ee89dce7be';
+import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?v=d48d6d9050';
+import { mountSync } from './sync.js?v=0065a0b206';
+import { isFlagged, setFlag } from './flags.js?v=df1e0eee7e';
 import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=de7152d3eb';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
@@ -712,13 +711,6 @@ function showFlag() {
 
 detailFlag.addEventListener('click', () => setFlag(activeId, !isFlagged(activeId)));
 
-onFlag(() => {
-  if (detail.open) {
-    showFlag();
-    detailDirty = true;
-  } else refresh();
-});
-
 document.querySelector('#detail-sluit').addEventListener('click', () => detail.close());
 detail.addEventListener('click', (e) => { if (e.target === detail) detail.close(); });
 
@@ -1086,7 +1078,6 @@ async function start() {
     clearTimeout(typing);
     typing = setTimeout(() => search(searchBox.value), 150);
   });
-  mountExtractBar();
   mountSync();
 
   resetButton.addEventListener('click', onClear);
@@ -1241,8 +1232,10 @@ async function start() {
   if (searchBox.value) search(searchBox.value);
   onFeedback(() => {
     if (applyKinds()) readySearch();
-    if (detail.open) detailDirty = true;
-    else refresh();
+    if (detail.open) {
+      showFlag();
+      detailDirty = true;
+    } else refresh();
   });
   document.getElementById(anchor)?.scrollIntoView();
 }
