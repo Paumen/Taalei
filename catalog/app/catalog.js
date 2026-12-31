@@ -9,7 +9,7 @@ import { renderCommentBox } from './comments.js?v=ee89dce7be';
 import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?v=d48d6d9050';
 import { mountSync } from './sync.js?v=0065a0b206';
 import { isFlagged, setFlag } from './flags.js?v=df1e0eee7e';
-import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=de7152d3eb';
+import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=ae8bbe4894';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
@@ -64,7 +64,7 @@ let direction = 'asc';
 
 const selection = makeSelection(() => updateSelection());
 const { chosen: chosenPaths, cardsPerPath, set: setSelection } = selection;
-const { addSection, layoutCards } = makeGrid({ panel, sections, selection, makeCard });
+const { addSection, layoutCards, keepPlace } = makeGrid({ panel, sections, selection, makeCard });
 const familyPerPath = new Map();
 
 let lastChoice = null;
@@ -698,7 +698,7 @@ detail.addEventListener('close', () => {
   detailViewer.replaceChildren();
   if (!detailDirty) return;
   detailDirty = false;
-  refresh();
+  keepPlace(refresh, activePath);
 });
 
 const detailFlag = document.querySelector('#detail-vlag');
@@ -1235,7 +1235,7 @@ async function start() {
     if (detail.open) {
       showFlag();
       detailDirty = true;
-    } else refresh();
+    } else keepPlace(refresh);
   });
   document.getElementById(anchor)?.scrollIntoView();
 }

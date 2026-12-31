@@ -6,7 +6,7 @@ import {
   copyPathsOnClick, copyWithFeedback, fillFacts,
 } from './shared.js?v=fb26cf81a6';
 import { buildChipRow, clearStates, keysWithState, layoutChips, syncSubtypes } from './chiprij.js?v=0d8903d221';
-import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=de7152d3eb';
+import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=ae8bbe4894';
 import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=df1e0eee7e';
 import { startSync } from './sync.js?v=0065a0b206';
 import './bouwstempel.js?v=0e048a157f';
@@ -54,7 +54,7 @@ let hits = null;
 const panel = el('#paneel');
 const selection = makeSelection(() => updateSelection());
 const { chosen: chosenPaths, cardsPerPath, set: setSelection } = selection;
-const { addSection, layoutCards } = makeGrid({ panel, sections, selection, makeCard });
+const { addSection, layoutCards, keepPlace } = makeGrid({ panel, sections, selection, makeCard });
 let lastChoice = null;
 let selectMode = false;
 let swipe = null;
@@ -142,7 +142,7 @@ dialog.addEventListener('close', () => {
   el('#detail-viewer').replaceChildren();
   if (!flagsStale) return;
   flagsStale = false;
-  draw();
+  keepPlace(draw, active.path);
 });
 dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
 el('#detail-sluit').addEventListener('click', () => dialog.close());
@@ -151,7 +151,7 @@ detailFlag.addEventListener('click', () => setFlag(active.id, !isFlagged(active.
 
 onFlag(() => {
   if (!dialog.open) {
-    draw();
+    keepPlace(draw);
     return;
   }
   showFlag();
