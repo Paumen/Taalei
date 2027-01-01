@@ -7,7 +7,7 @@ description: Draft a change to canon.md as a proposal the PO can judge without c
 
 canon.md changes only through this flow. While a proposal waits, carry on with whatever isn't blocked.
 
-Proposal page: https://claude.ai/artifact/Pp5sUgHL37z8nasTMWMEDU. Read and write its db with the `ArtifactData` tool (load it with ToolSearch): collection `drafts` (not shown on the page) and `proposals`. Source: .claude/canon/proposals.html.
+Proposal page: https://claude.ai/artifact/Pp5sUgHL37z8nasTMWMEDU. Read and write its db with the artifact db tools (find them with ToolSearch: `ArtifactData`, or `db_list`, `db_get` and `db_write`): collection `drafts` (not shown on the page) and `proposals`. Source: .claude/canon/proposals.html.
 
 ## 1. Draft
 
@@ -28,7 +28,7 @@ Write for a PO who has not seen the session, files or diff. No jargon.
 
 ## 2. Review
 
-`ArtifactData` `set` each draft on `drafts/<repo>-<id>`. Run a general-purpose subagent told to follow .claude/agents/canon-reviewer.md, with the draft ids only; it reads the drafts and canon.md itself. Keep no local copies of drafts. Revise in place and rerun until it passes, at most two rounds. Put a short note in `review`: what you fixed and what is left open.
+`set` each draft on `drafts/<repo>-<id>`. Run a general-purpose subagent told to follow .claude/agents/canon-reviewer.md, with the draft ids and the db tool's name only; it reads the drafts and canon.md itself. Keep no local copies of drafts. Revise in place and rerun until it passes, at most two rounds. Put a short note in `review`: what you fixed and what is left open.
 
 ## 3. Post
 

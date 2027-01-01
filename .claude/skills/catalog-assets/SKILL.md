@@ -5,168 +5,109 @@ description: Work on the Taalei catalogue — set tags and variants on models al
 
 # Working on the catalogue
 
-`docs/asset_style_guide.md` covers materials, colours, sizes and variants,
-`docs/style_brief.md` how a model looks. Canon binds over both. This skill only
-says in what order to do the work and which tool does each part.
+What a model must be is in `docs/asset_style_guide.md`, how it looks in
+`docs/style_brief.md`. Before changing a model, print its limits:
+`node lint/kind-rules.mjs <kind | kit/model>`.
 
-A workfile in `kits/workfiles` is the asset itself. §7 says how to work a lint
-error. A wrong band is moved in place
-with `tools/edit/colour/recolour.mjs`, for the whole band or for named parts. A
-triangle spanning two colormap cells, or a flat face whose triangles show
-different colours, is evened in place with `tools/edit/colour/face-bands.mjs`.
-A model lying in its source pose where its kind stands upright is turned in
-place with `tools/edit/shape/upright.mjs`, which also grounds and centres it.
-A kit's size is set in place with `tools/edit/shape/resize.mjs scale --to` (or `--by` for a kit
-with per-model factors), which writes it into the geometry.
-Back faces (`G28`) are repaired in place with `tools/edit/shape/backface-fix.mjs`: it
-removes or parts doubled faces, flips faces seen only from behind, caps flat holes
-and gives one-sided faces a back side. Measure again with `catalog/tools/backfaces.mjs`,
-run the other lints and render, and put back every model that did not get better.
+The order: lint baseline (§4), change (§1–§3), rebuild, look, lint (§4). A lint
+error starts at §5.
 
-## 1–2. Source packs
-
-Adding and importing a pack: `.claude/skills/import/SKILL.md`.
-
-## 3. Colour and bands
-
-How bands work: the style guide's §0. Baked shading is kept — the
-tones across the gradient carry over, they are not flattened to one colour.
-
-### What the palettes will and will not take
-
-Run `node lint/kind-rules.mjs <kind>` before choosing, not after
-`palette.mjs` complains: it prints what `lint/materials.json` and
-`lint/kinds.json` hold for that kind.
-
-- Most materials force one band, and some kinds narrow the materials: the
-  printout lists both. Pick the material by the band you want, not the other
-  way round.
-- Material subtypes follow the tree in `lint/materials.json`, not the id:
-  `bark` is not under `wood`, `wick` is under `textile`, and the `special-*`
-  materials are not under `special`.
-- Run both colour checks: `palette.mjs` passes a material when one of the
-  model's bands fits it; `colours.mjs` checks that every colour on 6% or more of the
-  surface fits one of the materials.
-
-### Band budget
-
-The printout's `G13` row is the cap that holds for the kind; give it the model
-id, or `size:l` for a large one. A model over its budget is worked as §7 says.
-
-## 4. Tags
+## 1. Tags
 
 Set in `catalog/data/tags.json`, per model, as `<kit>/<name>`. Which tags a
 model takes: the style guide's §3, and `docs/kinds.md` for its kind. What each
-tag means: its `description` in `catalog/data/tags.json`.
+tag means: its `description` in the file.
 
-Never write these by hand: `animation` and the artist tags (`kay`, `ken`,
-`qua`, …) are derived by `build-catalog.mjs`, `size` is measured.
+- Every id must already be a row in the file.
+- Never write these by hand: `animation`, `size` and the artist tags (`kay`,
+  `ken`, `qua`, …); `build-catalog.mjs` derives them.
+- Material subtypes follow the tree in `lint/materials.json`, not the id: `bark`
+  is not under `wood`, `wick` is under `textile`, and the `special-*` materials
+  are not under `special`.
 
-`build-catalog.mjs` and `add-to-catalog.mjs` throw on a material carried with its
-subtype; the tag editor drops the other one when either is picked.
+## 2. Variants
 
-`tools/import/add-to-catalog.mjs` throws on any kind, material or flag id that
-is not already a row in `catalog/data/tags.json`. Check the whole set of ids against that file before the
-first run.
+Group what reads as one thing, following the style guide's §7, in
+`catalog/data/asset_variants.json`: `members`, `main`, `type`. Name and triangle
+count propose a group; shape and a render confirm it before you write it down.
+`type` is `detail-variant`, `color-variant`, `maatvariant` or `set-variant`. A
+cluster's id is its `main`, so each `main` leads one cluster only.
 
-## 5. Variants
+## 3. Colour and geometry
 
-Group what reads as one thing, following the style guide's §7. Clusters
-live in `catalog/data/asset_variants.json`: `members`, `main`, `type`. Name and
-triangle count propose a group; shape and a render confirm it before you write
-it down. `type` takes one of the values the file already uses —
-`detail-variant`, `color-variant`, `maatvariant`, `set-variant`. A cluster's id is its `main`,
-so each `main` leads one cluster only.
+Pick a tool from "Editing models" in `docs/tools.md`; they edit the workfile in
+place. Baked shading is kept: the light-to-dark tones carry over, never
+flattened to one colour. Most materials force one band, so pick the material by
+the band you want, and check both in the `kind-rules` printout first.
 
-## 6. Rebuild, look, check
+## 4. Rebuild, look, lint
 
-    node catalog/tools/backfaces.mjs
-    node catalog/tools/build-catalog.mjs
-    node lint/size.mjs
-    node lint/tpu.mjs
-    node lint/measures.mjs
-    node catalog/tools/build-lists.mjs
-    node catalog/tools/build-thumbs.mjs --jobs 4
-    node catalog/tools/size-curves.mjs
+1. **Baseline**, before the first change: run every lint `docs/tools.md` lists
+   and keep the output. The catalogue has findings that aren't yours.
+2. **Rebuild**, in this order:
 
-Then render the models you touched and look at them, as the style guide's
-§6 asks — on their own, and beside at least two catalogue models of the same
-group at locked scale:
+       node catalog/tools/backfaces.mjs
+       node catalog/tools/build-catalog.mjs
+       node catalog/tools/size-curves.mjs
+       node catalog/tools/build-thumbs.mjs --jobs 4
 
-    node tools/renders/render.mjs <dir> --out <out> --views iso --sheet --sheet-only --lock-scale
+   Only when packs or models were added or removed, or rejects, NPC entries or
+   preview colours changed, also run `node catalog/tools/build-lists.mjs` (import
+   skill, "Rebuild the lists").
+3. **Look** at the models you touched, on their own and beside at least two
+   catalogue models of their group at locked scale. Reading the numbers is not
+   looking.
 
-`--compare` puts several models in one scene against a grid and a ruler, which
-is how to judge one kit's size against another's. Reading the numbers is not
-looking.
+       node tools/renders/render.mjs <dir> --out <out> --views iso --sheet --sheet-only --lock-scale
 
-Reading the catalogue back: in `catalog/build/catalog.json` a model's `bands` and
-`mat` are counts, not lists — the bands themselves are in `cells`, as
-`"column,row"`, and the materials in `tags` — and `wdh` is width, depth, height with height last.
+   `--compare` puts several models in one scene against a grid and a ruler, to
+   judge one kit's size against another's.
+4. **Lint** again and compare with the baseline: no new findings. Report what
+   does not fit rather than bending it silently.
+5. Check in `git status` that nothing outside the set you meant was written.
 
-Before committing, run every lint `docs/tools.md` lists and report what does not fit
-rather than bending it silently. Take their error counts before the work as well, so "no new errors" is a
-comparison rather than a claim.
+Good to know:
 
-`build-lists.mjs` regenerates `kits/tbd/` and `kits/npc/` in lp-sources, so even a small change
-touches a few hundred files there. Check that nothing outside the set you meant to touch was written.
+- The tools redo only what changed. After a colormap change, run
+  `build-thumbs.mjs` with `--force`.
+- New models have no flat thumb until the daily `flat-thumbs` workflow runs.
+- After editing a script or stylesheet of the catalogue pages, run
+  `node catalog/tools/stamp.mjs`.
+- In `catalog/build/catalog.json`, `bands` and `mat` are counts; the bands are in
+  `cells` as `"column,row"`, the materials in `tags`. `wdh` ends with height.
+- When main has moved on, merge `tags.json` by content and rebuild the generated
+  files instead of merging them.
 
-Each build tool ends with `catalog/tools/stamp.mjs`, which can also run on its own. It
-stamps every script and stylesheet reference with that file's content hash and writes
-the data files' hashes into each page's `catalogus-hashes` meta; a model's `.glb` is
-stamped with the `hash` in `catalog.json`, `scale-groups.json` or the list files. An
-unchanged file keeps its URL, so browsers keep it cached. `vendor/` is not stamped.
+## 5. Working a lint error
 
-`build-thumbs.mjs` renders 128×128 tiles into `kits/.cache/thumbs` and packs them into
-one sprite sheet per kind, `catalog/build/thumbs/<kind>.webp` and `<kind>.flat.webp`;
-`thumbs.json` gives each sheet's grid and hashes and each model's kind and place. It
-renders only the soft tiles of models whose `.glb` changed; a tile missing from the cache is
-cut back out of the committed sheet. A sheet is rebuilt only when its members or their `.glb`
-changed. Flat tiles are rendered only with `--flat`, which `.github/workflows/flat-thumbs.yml`
-runs daily and commits to main; in between, a changed model keeps its old flat tile and a new
-one shows blank. After a colormap change, run with `--force` for the soft tiles.
-
-It rebuilds only the packs whose source zips, workfiles, preview colours,
-rejects, NPC entries or tooling changed; the rest come from `kits/.cache`. `--force`
-rebuilds every pack. `build-catalog.mjs` likewise re-measures only the
-workfiles whose file, colormap or tooling changed, reading the rest from the
-committed `catalog/build/measure-cache.json`; delete it to measure all of them. `backfaces.mjs`
-re-measures only changed workfiles; `--force` measures all of them.
-
-## 7. Working a lint error
-
-Work it in this order and render
-at every step that compares models.
+Render at every step that compares models.
 
 ### A model off its kind's size range
 
-1. **The kit.** Is the whole kit too large or too small? Check its curve on the
-   curves page (`size-curves.json`) against the average. A curve far off the
-   average hurts many models, not one: plan one scale change for the kit
-   (import skill, `P09`). Try the new factor on the whole kit: it is right when it clears
-   more warnings and errors than it causes on the other side.
-2. **Kit consistency.** Is the kit consistent within itself, or does the
-   source already scale some groups differently (as a grid kit's building parts do)?
-   Prove a group by measuring every model in the kit: name which models are
-   on the other scale and which are not. One model alone is not a group.
-3. **Peers.** Do the other models of that kind also warn or error? Render them
-   beside the model to check they are real peers.
-4. **Scale tag.** Add `scale-big` or `scale-small` only when it can be shown
-   the model is an intended larger or smaller version: a small and a large
-   variant in the same kit, a ladder with clearly more or fewer steps than
-   usual, and the like.
-5. **Kind.** Is the model in the right kind? See `docs/kinds.md` §3.
+1. **The kit.** Is the whole kit too large or too small? `node lint/size.mjs`
+   lists kits that are off, and `catalog/app/size-curves.html` shows their
+   curves. Then plan one scale change for the kit (import skill, `P09`). The
+   factor is right when it clears more findings than it causes on the other side.
+2. **Kit consistency.** Does the source scale some groups differently, as a grid
+   kit's building parts? Prove it by measuring every model in the kit and naming
+   which are on the other scale. One model alone is not a group.
+3. **Kind.** Is the model in the right kind? See `docs/kinds.md` §3.
+4. **Peers.** Do other models of the kind also have findings? Render them beside
+   the model to check they are real peers.
+5. **Scale tag.** Add `scale-big` or `scale-small` only when you can show the
+   model is meant as a larger or smaller version: a small and a large one in the
+   same kit, a ladder with clearly more steps than usual.
 
-### A model over its band budget
+### A model over its band budget (`G13`)
 
-1. **Common sense.** Does the model need these colours to read as what it is?
-2. **Materials.** Which materials take which colours? Would a material lose
-   much detail with one colour fewer in this model? If not, merge it with
-   `tools/edit/colour/recolour.mjs`.
-3. **Peers.** When every colour is still needed, check the kind's other
-   models. If they share the problem, propose raising `bands.max` on
-   the kind. Do not set it.
+1. Does the model need these colours to read as what it is?
+2. Would a material lose much detail with one colour fewer? If not, merge it
+   with `tools/edit/colour/recolour.mjs`.
+3. When every colour is needed, check the kind's other models. If they share the
+   problem, propose raising `bands.max` on the kind. Do not set it.
 
 ### Any other lint error
 
-Repair it in place with the tools at the top of this file, and report what
-cannot be repaired without harming the asset.
+Repair it with the tool `docs/tools.md` names for that lint, render, and run the
+other lints. Put back every model that did not get better, and report what
+cannot be repaired without harming it.
