@@ -5,22 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taaleiland — 3D catalog</title>
 <meta name="description" content="Every 3D model and asset in Taaleiland, by kit and by kind: objects, characters, nature, structures and assemblies.">
-<meta name="catalogus-versie" content="be10d0952a">
-<meta name="catalogus-hashes" content="catalog.json:5bfda106fc catalog-list.json:0ad88b3614 catalog-facts.json:121981a92c thumbs.json:ba0aca9bb5 scale-groups.json:f55a3643af size-curves.json:5146b01983 tbd.json:94cf24cbf1 reject.json:96137f3433 meaning.json:6fc3f62d4f npc.json:55a2b46d9d packs.json:47a0473a7e search-words.json:21a3ce2d42 old-names.json:6994142ce5 kinds.json:cc3c5a0d96 measures.json:026790fec7 variables.json:b5a57dca42">
-<meta name="catalogus-gebouwd" content="2027-01-01T20:03:40Z">
-<link rel="stylesheet" href="catalog/app/catalog.css?v=d79fc75367"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
+<meta name="catalogus-versie" content="eef1feda75">
+<meta name="catalogus-hashes" content="catalog.json:5bfda106fc catalog-list.json:0ad88b3614 catalog-facts.json:63dfc1b2d0 thumbs.json:ba0aca9bb5 scale-groups.json:f55a3643af size-curves.json:5146b01983 tbd.json:94cf24cbf1 reject.json:96137f3433 meaning.json:6fc3f62d4f npc.json:55a2b46d9d packs.json:47a0473a7e search-words.json:21a3ce2d42 old-names.json:6994142ce5 kinds.json:cc3c5a0d96 measures.json:026790fec7 variables.json:b5a57dca42">
+<meta name="catalogus-gebouwd" content="2027-01-01T20:38:38Z">
+<link rel="stylesheet" href="catalog/app/catalog.css?v=ceb6063231"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🏝️</text></svg>">
 </head>
 <body>
 
 <header class="kop">
+  <div class="kop-top">
   <nav class="paginabalk" aria-label="Pages">
     <span aria-current="page">Catalog</span>
     <a href="catalog/app/scale-obj-gen.html">Scale</a>
     <a href="catalog/app/overview.html">Info</a>
     <a href="catalog/app/judge.html">Judge</a>
     <a href="catalog/app/tbd.html">TBD</a>
-    <a href="catalog/app/characters.html">Characters</a>
+    <a href="catalog/app/characters.html">Char</a>
   </nav>
+  <span class="bouwstempel" id="bouwstempel"></span>
+  <button class="sort-bar-reset" id="alles-wis" type="button" hidden>Reset</button>
+  </div>
 
   <input type="search" class="search-box" id="search" placeholder="Search: red sofa, tree -dead" aria-label="Search models"
          autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
@@ -74,7 +78,7 @@
     </button>
 
     <button class="icoon-knop" id="filterpaneel" type="button" aria-pressed="false" aria-expanded="false" aria-label="Filters"
-            title="Filters — show the lint, check, artist and theme filters as well">
+            title="Filters — show the size, lint, attribute and theme filters as well">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <path d="M4 5h16l-6 7v6l-4 2v-8z"/>
       </svg>
@@ -92,13 +96,9 @@
 
 <div class="sort-bar">
   <p class="kop-sub" id="samenvatting">Loading catalog…</p>
-  <span class="bouwstempel" id="bouwstempel"></span>
-
-  <button class="sort-bar-reset" id="alles-wis" type="button" hidden>Reset</button>
-
   <div class="sort-bar-choices">
     <select id="groepering" aria-label="Group by" title="Group by">
-      <option value="geen">no grouping</option>
+      <option value="geen">none</option>
       <option value="kind" selected>by kind</option>
       <option value="kit">by kit</option>
       <option value="tag">by tag</option>
@@ -128,20 +128,20 @@
     </select>
 
     <select id="sortering" aria-label="Sort by" title="Sort by">
-      <option value="match" hidden>best match</option>
-      <option value="name">by name</option>
-      <option value="kit">by kit</option>
-      <option value="size">by size</option>
-      <option value="tris">by triangles</option>
-      <option value="tpu">by triangles per unit</option>
-      <option value="bytes">by file size</option>
+      <option value="match" hidden>match</option>
+      <option value="name">name</option>
+      <option value="kit">kit</option>
+      <option value="size">size</option>
+      <option value="tris">tris</option>
+      <option value="tpu">tris/unit</option>
+      <option value="bytes">bytes</option>
       <optgroup label="style measurements">
-        <option value="vtx">by vertices</option>
-        <option value="facet">by facet size</option>
-        <option value="edge">by shortest edge</option>
-        <option value="angle">by on-angle</option>
-        <option value="bands">by colour bands</option>
-        <option value="mats">by materials</option>
+        <option value="vtx">verts</option>
+        <option value="facet">facet</option>
+        <option value="edge">edge</option>
+        <option value="angle">angle</option>
+        <option value="bands">bands</option>
+        <option value="mats">mats</option>
       </optgroup>
     </select>
     <button type="button" class="sort-direction" id="sort-direction"></button>
@@ -212,5 +212,5 @@
   </div>
 </dialog>
 
-<script src="catalog/app/catalog.js?v=a40d006e8b" type="module"></script></body>
+<script src="catalog/app/catalog.js?v=76378b673e" type="module"></script></body>
 </html>

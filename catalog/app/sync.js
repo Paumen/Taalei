@@ -1,5 +1,5 @@
 import { format, parse } from './feedback.mjs?v=7333a0179f';
-import { allEntries, mergeIn, onEdit } from './feedback-store.js?v=8ac113bb07';
+import { allEntries, mergeIn, onEdit } from './feedback-store.js?v=b34ff6c682';
 
 const ISSUE = 'https://api.github.com/repos/Paumen/Taalei/issues/1475';
 const TOKEN_KEY = 'taalei-github-key';

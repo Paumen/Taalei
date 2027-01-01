@@ -1,5 +1,5 @@
 import { keyOf } from './feedback.mjs?v=7333a0179f';
-import { put, valueOf, valuesOf } from './feedback-store.js?v=8ac113bb07';
+import { put, valueOf, valuesOf } from './feedback-store.js?v=b34ff6c682';
 
 const VERDICTS = ['partial', 'wrong'];
 const LABEL = { partial: 'partly wrong', wrong: 'wrong', add: 'proposed, not on the model' };
@@ -67,24 +67,41 @@ export function colorSwatches(model, { onChange: onEdit } = {}) {
     if (!model.colors?.includes(hex)) strip.append(swatch(hex));
   }
 
-  if (bands.length) strip.append(bandPicker(model, redraw));
+  if (bands.length) strip.append(...bandPicker(model, redraw));
   return strip;
 }
 
 function bandPicker(model, redraw) {
-  const picker = document.createElement('select');
-  picker.className = 'detail-staal-keuze';
-  picker.setAttribute('aria-label', 'Propose a band this model should carry');
-  picker.title = 'Propose a band this model should carry';
-  const placeholder = new Option('+', '');
-  placeholder.disabled = true;
-  placeholder.selected = true;
-  picker.append(placeholder);
-  for (const band of bands) picker.append(new Option(band.name, band.hex));
-  picker.addEventListener('change', () => {
-    if (!picker.value) return;
-    set(model, picker.value, 'add');
-    redraw();
+  const own = new Set([...(model.colors ?? []), ...proposedBands(model)]);
+  const choices = document.createElement('div');
+  choices.className = 'detail-staal-keuze';
+  choices.setAttribute('role', 'group');
+  choices.setAttribute('aria-label', 'Colour to propose');
+  choices.hidden = true;
+  for (const band of bands.filter((b) => !own.has(b.hex))) {
+    const choice = document.createElement('button');
+    choice.type = 'button';
+    choice.className = 'detail-staal';
+    choice.style.setProperty('--staal-kleur', band.hex);
+    choice.title = bandLabel(band.hex);
+    choice.setAttribute('aria-label', `Propose ${band.name}`);
+    choice.addEventListener('click', () => {
+      set(model, band.hex, 'add');
+      redraw();
+    });
+    choices.append(choice);
+  }
+
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  toggle.className = 'detail-staal-add';
+  toggle.textContent = '+';
+  toggle.title = 'Propose a colour this model should carry';
+  toggle.setAttribute('aria-label', toggle.title);
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.addEventListener('click', () => {
+    choices.hidden = !choices.hidden;
+    toggle.setAttribute('aria-expanded', String(!choices.hidden));
   });
-  return picker;
+  return [toggle, choices];
 }

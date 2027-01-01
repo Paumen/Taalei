@@ -1,5 +1,5 @@
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { kindChain } from './shared.js?v=8703770226';
+import { kindChain } from './shared.js?v=66d24ae33f';
 
 const WEIGHT = {
   namePhrase: 14, name: 10, firstWord: 2, kindPhrase: 8, kind: 7, kindPart: 5, kindAbove: 3, kindHint: 2,

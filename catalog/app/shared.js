@@ -38,18 +38,18 @@ export const SIZE_CLASSES = [
 ];
 
 export const LINT_LEVELS = [
-  { id: 'error', name: 'Errors', hint: 'Breaks a rule, or outside a size limit by more than the warning band' },
-  { id: 'warning', name: 'Warnings', hint: 'Outside a size limit but within the warning band' },
+  { id: 'error', name: 'Errors', icon: '<svg class="lint-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l5 5v8l-5 5H8l-5-5V8z"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>', hint: 'Breaks a rule, or outside a size limit by more than the warning band' },
+  { id: 'warning', name: 'Warnings', icon: '<svg class="lint-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 22 20.5H2z"/><path d="M12 10v4.5M12 17.5v.01"/></svg>', hint: 'Outside a size limit but within the warning band' },
 ];
 
 export const LINT_CHECKS = [
   { id: 'size', name: 'Size', hint: 'Extents, per kind' },
-  { id: 'tpu', name: 'Triangles', hint: 'Triangle budget per kind, and total per model' },
-  { id: 'mat', name: 'Materials', hint: 'The materials a kind is asked to carry' },
-  { id: 'palette', name: 'Palette', hint: 'The bands a material may draw from' },
+  { id: 'tpu', name: 'Tris', full: 'Triangles', hint: 'Triangle budget per kind, and total per model' },
+  { id: 'mat', name: 'Mats', full: 'Materials', hint: 'The materials a kind is asked to carry' },
+  { id: 'palette', name: 'Pal', full: 'Palette', hint: 'The bands a material may draw from' },
   { id: 'bands', name: 'Bands', hint: 'The bands a kind may draw from' },
-  { id: 'measures', name: 'Measures', hint: 'Rows that assert on one recorded field' },
-  { id: 'backface', name: 'Backfaces', hint: 'Share of a view that shows back faces' },
+  { id: 'measures', name: 'Meas', full: 'Measures', hint: 'Rows that assert on one recorded field' },
+  { id: 'backface', name: 'Back', full: 'Backfaces', hint: 'Share of a view that shows back faces' },
 ];
 
 export const lintLevels = (m) => [...new Set((m.lint ?? []).map((f) => f.level))];
@@ -83,8 +83,7 @@ export const TAG_TYPES = [
   { type: 'attribute', head: 'Attributes', extra: true },
   { type: 'tag', head: 'Tags' },
   { type: 'theme', head: 'Theme', extra: true },
-  { type: 'tech', head: 'Tech', extra: true },
-  { type: 'artist', head: 'Artist', extra: true },
+  { type: 'artist', head: 'Artist' },
 ];
 
 export function withParents(ids, parentOf) {

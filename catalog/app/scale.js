@@ -1,10 +1,10 @@
 import {
-  layoutChips, chipName, matchesState as matches, buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
-} from './chiprij.js?v=681fe8a76c';
-import { drawFamily, loadModel } from './scale-draw.js?v=900b8844f3';
+  layoutChips, tagItems, matchesState as matches, buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
+} from './chiprij.js?v=b003b93a5f';
+import { drawFamily, loadModel } from './scale-draw.js?v=5e82a23e1e';
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { WORKFILES, SIZE_CLASSES, TAG_TYPES, withParents, collectColors, readStore } from './shared.js?v=8703770226';
-import './bouwstempel.js?v=802fd9d5e1';
+import { WORKFILES, SIZE_CLASSES, TAG_TYPES, withParents, collectColors, readStore } from './shared.js?v=66d24ae33f';
+import './bouwstempel.js?v=f35fe65ff5';
 
 const CATEGORY = document.querySelector('meta[name=scale-category]')?.content || null;
 
@@ -183,13 +183,13 @@ function buildFilters() {
   );
 
   for (const { type, head } of TAG_TYPES) {
-    const own = (catalogData.tags ?? []).filter((t) => (t.type ?? 'tag') === type);
+    const own = tagItems(catalogData.tags ?? [], type);
     if (own.length === 0) continue;
     buildChipRow(
       container,
       head,
       own.map((t) => ({
-        id: t.id, name: chipName(t), full: t.name, hint: t.description, parent: t.parent ?? null,
+        ...t,
         count: count((i) => i.tagIds.includes(t.id)),
       })),
       tagState,

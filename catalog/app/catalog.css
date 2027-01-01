@@ -74,6 +74,19 @@ a { color: var(--accent); }
   border-bottom: 1px solid var(--lijn);
 }
 
+.kop-top {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.kop-top .paginabalk { align-self: center; flex-wrap: nowrap; }
+.kop-top .bouwstempel { margin-left: auto; }
+.kop-top .sort-bar-reset { flex: none; }
+
 .kop h1 {
   margin: 0;
   font-size: 19px;
@@ -534,6 +547,21 @@ td > .kind-icon { margin: -4px 5px -4px 0; }
   transform: rotate(45deg);
 }
 
+.lint-icon {
+  align-self: center;
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: var(--lint-fout);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+[data-tag="warning"] > .lint-icon { stroke: var(--lint-waarschuwing); }
+[aria-pressed="true"] > .lint-icon { stroke: currentColor; }
+.tagknop:has(.lint-icon) .tagknop-aantal::before { content: none; }
+
 .tagknop-punt { gap: 4px; }
 .tagknop-punt .tagknop-aantal::before {
   margin-right: 4px;
@@ -829,11 +857,6 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
   border-left: 3px solid var(--lijn);
 }
 
-.feit-fout {
-  font-weight: 700;
-  color: var(--lint-fout);
-}
-
 .lintregel.lint-error { border-left-color: var(--lint-fout); color: var(--lint-fout); }
 .lintregel.lint-warning { border-left-color: var(--lint-waarschuwing); color: var(--lint-waarschuwing); }
 
@@ -992,22 +1015,38 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 
 .detail-staal[data-oordeel="add"]::before { content: none; }
 
-.detail-staal-keuze {
-  width: 24px;
+.detail-staal-add {
+  width: 22px;
   height: 22px;
-  padding: 0 0 0 6px;
-  border: 1px dashed var(--lijn);
+  padding: 0;
+  border: 1px dashed var(--inkt-zacht);
   border-radius: 6px;
   background: var(--papier);
   color: var(--inkt-zacht);
   font: inherit;
-  font-size: 13px;
+  font-size: 15px;
+  line-height: 1;
   cursor: pointer;
-  appearance: none;
 }
 
-.detail-staal-keuze:hover { border-color: var(--accent); color: var(--inkt); }
-.detail-staal-keuze:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.detail-staal-add:hover,
+.detail-staal-add[aria-expanded="true"] { border-color: var(--accent); color: var(--inkt); }
+.detail-staal-add:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.detail-staal-keuze {
+  display: grid;
+  flex-basis: 100%;
+  grid-template-columns: repeat(auto-fill, 30px);
+  gap: 6px;
+  padding: 6px;
+  border: 1px solid var(--lijn);
+  border-radius: 8px;
+  background: var(--papier);
+}
+
+.detail-staal-keuze[hidden] { display: none; }
+.detail-staal-keuze .detail-staal { width: 30px; height: 30px; }
+.feitrij dd:has(.detail-stalen) { flex: 1; }
 
 .opmerking-veld {
   width: 100%;
@@ -1349,12 +1388,21 @@ body[data-per-rij] .rooster { grid-template-columns: repeat(var(--per-rij), minm
 .tagrij:not(:has(.kind-chip)) > .tagbalk-knoppen:not(:last-child) { flex: none; }
 
 @media (min-width: 390px) and (max-width: 560px) {
-  .sort-bar:has(.level-stepper) .kop-sub { line-height: 28px; }
-  .sort-bar-choices:has(.level-stepper) { width: 100%; min-width: 0; flex-wrap: nowrap; }
+  .sort-bar-choices:has(.level-stepper) { flex: 1 1 0; min-width: min(100%, 380px); flex-wrap: nowrap; }
+  .kop-top .paginabalk a,
+  .kop-top .paginabalk span { padding-inline: 8px; }
+  .kop-top { gap: 5px; }
+  .kop-top .bouwstempel { white-space: normal; width: min-content; line-height: 1.15; }
+  .kop-top .sort-bar-reset { padding-inline: 8px; }
   .sort-bar-choices:has(.level-stepper) select { flex: 1 1 0; }
   .sort-bar-choices:has(.level-stepper) #groepering { flex: 0 0 72px; }
   .sort-bar-choices:has(.level-stepper[hidden]) #groepering { flex: 1 1 0; }
   .level-stepper output { min-width: 26px; font-size: 12.5px; }
   .level-stepper button,
   .sort-direction { flex: none; width: 30px; height: 30px; }
+}
+
+@media (max-width: 480px) {
+  .kop-top .paginabalk a,
+  .kop-top .paginabalk span { padding-inline: 5px; font-size: 12.5px; }
 }
