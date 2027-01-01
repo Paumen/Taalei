@@ -18,9 +18,9 @@ the lightest tone of that band in the model, is added on top. A small part of
 another tone inside a bigger part of its band, such as a crater or a painted
 line, takes the depth of that bigger part, so it keeps standing out.
 
---trunk shades a tree by B59-B62: the named bands run from 0.80 where the
+--trunk shades a tree by style guide §5.5: the named bands run from 0.80 where the
 foliage starts to 0.20 at the base, and the --foliage bands from 0.08 to 0.85
-per part. --stem does B72 for mushrooms: parts of that band over a quarter of
+per part. --stem does mushroom stems: parts of that band over a quarter of
 the model's height run from 0.80 under the cap to 0.20 at the base.`;
 
 const FACING = 0.11;

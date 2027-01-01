@@ -19,7 +19,7 @@ A kind's **description** in `catalog/data/tags.json` is its membership rule: it 
 ## 2. How the tree works
 
 - A kind's id is its path: the parent is the id minus its last segment, and each level adds exactly one segment without a hyphen. `catalog/tools/kinds.mjs` throws otherwise, and on an id that appears twice.
-- Every rule on a kind also holds for the kinds under it; the deepest one is read (style guide `F10`).
+- Every rule on a kind also holds for the kinds under it; the deepest one is read.
 - A parent holds what fits none of its children: it is "other" (`T01`).
 - `specials-set` holds models made of two or more kinds of thing (`T11`).
 - `specials-shared` holds models that other catalogue models reuse (fitted hardware pieces, smoke columns). It goes before `T01`.
@@ -66,7 +66,7 @@ Things in and on a building split by these tests:
 
 | id | rule |
 |---|---|
-| `T08` | A new kind made by Claude holds 3 models from at least 3 kits, or 6 models from at least 2 kits, or at least 9 models. The PO may make a kind without these limits. A kind without models is deleted. |
+| `T08` | A new kind made by Claude holds 3 models from at least 3 kits, or 6 models from at least 2 kits, or at least 9 models. The PO may make a kind without these limits. A kind without models is deleted. A change that drops a kind below these numbers is flagged for the PO to decide; a kind already below them, with no change in its numbers, is not flagged or folded into its parent. |
 | `T09` | A split on shape is exhaustive: the parent is left empty. A split on kind may leave the parent holding the rest. |
 
 - **Kind splits** — A kind split on material (wood/metal), state (open/closed) or size (big/small) is perfectly fine. A size split may also be an attribute (`T12` in the style guide).

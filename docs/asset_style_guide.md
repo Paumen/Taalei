@@ -1,76 +1,28 @@
 # Asset style guide
 
-Scope: items in the catalogue. How a model should look is in `docs/style_brief.md` (`S1`–`S6`); this guide holds tags, measures, materials and bands.
+What a catalogue model has to be: tags, sizes, materials and colours. How it should look is in `docs/style_brief.md` (`S1`–`S6`).
 
-## 0. Reading the rules
+## 0. How to read this
 
-For a model of a given kind, every rule on its ancestor kinds also applies.
+- **A lint holds the numbers, this guide holds the rule.** Limits, exempt tags and excepted models are in `lint/*.json`. `node lint/kind-rules.mjs <kind | kit/model> [tags]` prints them for one kind: run it before making or changing a model.
+- **A clean lint is not proof.** *Misses* says what a lint lets through. The rule as written here still holds there, and is checked by eye.
+- **Before you loosen a limit or fix a finding, read why the rule is there.** The fix has to serve that reason, not just clear the finding.
+- A rule on a kind or a material also holds for everything under it; the deepest one that sets a value counts.
+- Sets (`specials-set`) are left out of most rules, `plural` models of the measured ones. Golden rules, `G27` and `G28` hold for both.
 
-**Tag fields**
+**Colour bands.** A model takes its colours from `kits/colormap.png`, 16 × 4 cells. A band is one cell; names and cells are at the top of `lint/materials.json`. Each band runs from light (UV 0) to dark (UV 1). On `amber`, paint and gold sit in the lightest two thirds; the darkest third is burnt orange, for glow. Three exceptions, each set by a tool in `tools/import`:
 
-| id | field | job | set |
-|---|---|---|---|
-| `F01` | `material` | what it is **made of** | closed, parented |
-| `F02` | `kind` | what it **is** — form cohort | closed, hierarchical, **exactly one** |
-| `F03` | `size` | rough bbox: `xs` `s` `m` `l` `xl` | closed, measured |
-| `F04` | `tag` | kit/artist, theme, flags (`hero`, `plural`, `animation`, `comp`, `pickup`, `broken`, `piece`, `mounted`, etc.) | open |
-| `F11` | `attribute` | a property read off the model in steps (`storeys`, `style`, `grid`, `scale`) | closed, **at most one per attribute** |
-
-**[F05] Term.** A term is one of:
-
-| term | matches |
-|---|---|
-| `*` | every model, or every group |
-| `kind:<id>` | that kind and its descendants |
-| `mat:<id>` | models carrying that material tag or a subtype of it |
-| `mat=<id>` | that material tag exactly |
-| `tag:<id>` | models carrying that open tag |
-| `size:<xs\|s\|m\|l\|xl>` | models measured at that size |
-| `model:<kit/name>` | that one model |
-| `<field><op><number>` | a recorded numeric field compared: `nmat>=5`, `tris<100`; ops `= > >= < <=` |
-| `D<nn>` | the models the definition's term matches |
-| `!<term>` | models the term does not match |
-| `<term> & <term>` | models both terms match |
-| `<term> \| <term>` | models either term matches; `&` binds before `\|` |
-
-In a value, a material id ending in `:` (`wood:`) means that material or any subtype. `any` means every band.
-
-**[F06] Subject.** What the assert is about: `model`, a field recorded per model in `catalog/build/catalog.json`, `nmat`, `dim:w`, `dim:d`, `dim:high`, `dim:longest`, `band`, `mat:<id>` or `part:<name>`.
-
-**[F07] Assert.** `min` (subject ≥ value), `max` (≤), `range` (a–b), `is` (every value the subject carries is among the tokens), `not` (never the token), `has` (at least one of the tokens; others allowed). A `min` or `max` value may name a numeric field with a factor (`nmat × 2`).
-
-**[F08] Combining rows.** A row whose `except` matches the model does not apply. Rows that apply and do not disagree all hold. When two rows assert on the same subject and disagree, the more specific row wins:
-
-1. a `part:` subject over a `mat:` subject, and a `mat:` subject over `model`;
-2. a §5.2 or §5.3 row over a §5.1 row;
-3. a row naming a deeper kind over a row naming a shallower kind;
-4. any term over `*`.
-
-**[F10] Rules that live in the JSON.** Measures (§2.2) read `lint/measures.json`. Five tree checks read `lint/kinds.json` and `lint/materials.json`: size and tri budget (§2.3), kind → materials (§4.1), material palettes (§5.1) and kind bands (§5.2). A field set on a kind or a material holds for everything under it; the deepest one is read. Each check reads only its own rows, so §5.1 and §5.2 never widen or fault each other. Exemptions live in `lint/variables.json`. Each lint's `--help` gives its fields and how it reads them. `node lint/kind-rules.mjs <kind | kit/model> [tags]` prints all of them for one kind, resolved: read it before making or changing a model.
-
-**Definitions**
-
-| id | term | definition |
-|---|---|---|
-| `D01` | high | the bounding-box Y extent |
-| `D02` | tri budget | `tpu`: tris per unit of footprint × height, each floored so a small model is not read as dense |
-| `D04` | variant group | models that read as one thing; `main` is the one shown |
-| `D05` | longest | an object's largest extent |
-| `D06` | grid part | a kind with `grid` in `lint/kinds.json` (per `F10`) |
-
-**Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. On `amber`, paint and gold sit in the lightest two thirds; the darkest third is burnt orange, for glow. Three exceptions, each set by a tool in `tools/import`:
-
-- `twine` is a tile of 45° two-tone stripes for rope, u around the strand and v along it.
+- `twine` is a tile of two-tone stripes for rope, u around the strand and v along it (`twine-uv.mjs`).
 - `glass` carries one soft diagonal streak per piece (`glass-uv.mjs`).
 - Cut log and stump ends carry growth rings around a darker pith (`end-grain.mjs`, `--up` for a stump top).
 
 ---
 
-## 1. Global
+## 1. Golden rules
 
-**Golden rules** — the hardest rules, checked on every PR by `node lint/golden.mjs` straight from the workfiles. A broken rule fails the PR check. Values in `golden` in `lint/variables.json`.
+The hardest rules: they keep models usable. `node lint/golden.mjs` checks them on every PR, and a broken one fails it. Values are in `golden` in `lint/variables.json`.
 
-- **`R01`** — No catalogue model's longest side is under 0.05. A smaller model is scaled up to 0.05 or rejected for `size`. A thing under 1.6 cm in real life, smaller than a die (`taalei-kit/dice`), is rejected. `kind:specials-shared` is exempt.
+- **`R01`** — No model's longest side is under 0.05. A smaller model is scaled up to 0.05 or rejected for `size`. A thing under 1.6 cm in real life, smaller than a die (`taalei-kit/dice`), is rejected. `specials-shared` is exempt.
 - **`R02`** — Every vertex normal is unit length, as the glTF validator reads it.
 - **`R03`** — No triangle with corners in different colormap cells.
 - **`R04`** — No scale on a root node: the size belongs in the geometry.
@@ -83,93 +35,75 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 - **`R11`** — Every material tag is a node of `lint/materials.json`, and no model carries a material together with a subtype of it.
 - **`R12`** — Every kind in `lint/kinds.json` has a workfile tagged with it or a subkind.
 
-- **`S1`–`S6`** — Form, features, repetition, proportion, finish and colour: `docs/style_brief.md`. `node lint/flat.mjs [ids]` warns when no colour on a model has a gradient (`S6`).
-- **`I05`** — Like its deepest kind in shape, colour and style; what sets its type apart stays (`S2`).
-- **`I06`** — No outline, unless the outline is a core feature (`P04`).
+Two more for every model, by eye:
+
+- **`I05`** — It is like its deepest kind in shape, colour and style; what sets its type apart stays (`S2`).
+- **`I06`** — It has no outline, unless the outline is a core feature. Claude tells the PO when a model has one.
 
 ---
 
-## 2. Geometry
+## 2. Shape and size
 
-Everything measured off the mesh: extents, counts, pivots, band counts.
+### 2.1 Shape
 
-`tag:plural` and `kind:specials-set` are exempt, except from `G27` and `G28`.
+- **`G01` Round parts have few sides but read round** (`S5`). Typically 8–16 sides per full circle, shaded smooth; up to 32 for specific kinds. `hero` is free.\
+  Check: `sides`, over 32 only. *Misses:* 17–32 sides on a kind that doesn't need them, and round parts that read angular.
+- **`G28` No back faces in sight**, since they show as holes or wrong surfaces. Seen from above counts strictest, from straight below looser. A change may not make any view clearly worse.\
+  Check: `backface`.
+- **`G05` `G06` A model stands on the ground, centred on its origin**, so it lands where it is placed. Parts that join to others, such as walls, roofs, fences and routes, need not be centred.\
+  Check: `measures`.
+- **Few repeats** (`S3`): a barrel has 8–14 side planks, a barrel or bucket at most 3 hoops. By eye; not for `comp` and `plural`. `G19` and `G32` cap a barrel's triangles in `measures`.
 
-### 2.1 Construction & placement
+### 2.2 Thickness
 
-| id | when | except | subject | assert | value |
-|---|---|---|---|---|---|
-| `G01` | `*` | `tag:hero` | model | range | typically 8–16 sides per full circle, up to 32 for specific kinds, where the model has a round cross-section; shaded smooth (`S5`) |
-| `G28` | `*` | — | `backface` | max | above: 0.2% warning, 0.5% error; below: 0.5% warning, 5% error |
+- **`G27` Nothing is thin enough to look fragile** (`S4b`). 0.005 is a hard floor: no part gets thinner and no fix aims below it. Sticks and tubes have a higher minimum per kind (`thin.min`). Excepted because the part is thin by nature: the ropes and cords of `mint/garden-swing-wood` and `taalei-kit/paper-lantern`, the strings of `taalei-kit/newtons-cradle`. `sq-pool/changing-stall` is excepted for its fitted steel handle.\
+  Check: `measures`. Past the minimum, thicker is no better.
+- **`G34` Glasses and cups stay thin-walled**, so they don't read as heavy blocks (`S4b`). Goblets may be thickest, then stemware.\
+  Check: `measures`. *Misses:* a thin stem under a thick wall, and any model holding a drink, since the drink reads as wall.
+- **`I01` A model far thinner than its kind may have parts that are too thin** (`S4b`). It is a pointer, not a fault.\
+  Check: `measures`, on kinds with at least 8 models.
 
-`node lint/sides.mjs [ids]` warns on a round loop over `sides.max` sides (`lint/variables.json`); `tag:hero` is left out, as in `G01`.
+### 2.3 Triangles
 
-`G28` is the largest share of a model's silhouette that shows back faces, above the horizon and from straight below. A changed model may not grow any view's share by more than `backface.worse`. Limits in `backface` in `lint/variables.json`; `node lint/backface.mjs --help` says how it measures.
+**Detail is in line with the catalogue, and models stay light.** `tpu` is triangles per unit of footprint × height, floored so a small model is not read as dense. Each kind has a budget, and there is a cap on the total. `hero` gets twice both.\
+Check: `tpu`. *Misses:* a model with too many small parts at a normal count (`S2`, `S3`).
 
-`G04` (tri budget) is `tpu.max` in `lint/kinds.json` (§2.3); a `tag:hero` model gets twice the budget (`tpu.tagFactors` in `lint/variables.json`). A model's total tris stay under `tris.max` (`lint/variables.json`), for every tag and every kind except `kind:specials-set-building`; `tag:hero` doubles it. `G05` and `G06` (grounded, centred) are in `lint/measures.json`.
+### 2.4 Size
 
-### 2.2 Measures — in `lint/measures.json`
+**Things of one kind are about one size, so models from different kits fit together.** Each kind has a range for its height or its longest side. A clearly smaller or bigger version is tagged `scale-small` or `scale-big` and held to its own range. `comp`, `plural`, `broken`, `pickup` and `piece` have no range: they are not one whole thing at world size. A `pickup` is scaled differently on purpose, when found and when collected.\
+Check: `size`, which also reports a whole kit that is off. *Misses:* a model inside a wide range that is still wrong beside its peers.
 
-One row per rule that asserts on one recorded field of one model, with `F05` terms in `when` and `except`.
-
-- **`G27`** — 0.005 is a hard floor: no part gets thinner and no fix aims below it. `thinneed` is `thin.min` on the kind in `lint/kinds.json` (per `F10`, 0.026 by default). `minTube` under `thinneed` is an error, except on `sq-pool/changing-stall` (its fitted steel handle), `mint/garden-swing-wood` and `taalei-kit/paper-lantern` (their ropes and cords). `minWall` under 0.005 is an error, except on `taalei-kit/newtons-cradle` (its strings), and under 0.006 a warning on kinds whose `thin.min` is over 0.005, vases left out.
-- **`G34`** — `minWall` is capped on thin-walled drinkware: 0.010 on glasses and cups, 0.013 on stemware, 0.016 on goblets, a warning. A model holding a liquid is exempt, since the drink reads as wall. It cannot see a thin stem under a thick wall.
-- **`G13`** — Bands are capped at `bands.max` on the kind in `lint/kinds.json` (per `F10`, 5 by default). A kind raises it only where several colours define the thing itself.
-- **`G36`** — Only kinds with `seethrough` in `lint/kinds.json` may carry `glass-transparent` (§4.3). Every other kind keeps its glass opaque.
-- **`I01`** — `thickRel`, the model's thickness against the median of its kind, warns below 0.5, on leaf kinds with at least 8 models only. It points at parts that may be too thin (`S4b`).
-
-Run `node lint/measures.mjs [row ids]`; `--help` says how the fields are measured.
-
-### 2.3 Size and budget
-
-`kind:specials-set`, `kind:building-whole-work-commercial-skyscraper` and `kind:infra-route-platform-deck` are exempt. `tag:comp`, `tag:plural`, `tag:broken`, `tag:pickup` and `tag:piece` are exempt from the extents, and only `tag:plural` from the budget (`lint/variables.json`). Of these, only `kind:specials-set-building` is exempt from `tris.max`.
-
-Limits sit on the kind in `lint/kinds.json`: `high` or `longest` min and max, and `tpu.max` (`D02`). A `scale-small` or `scale-big` model is held to its kind's `scale`. A kit far off the middle of its kinds' ranges is reported as a kit size. `node lint/size.mjs --help` and `node lint/tpu.mjs --help` say how each is read.
-
-**Setting limits.** Every kind with models sets a min and a max of its measure, on steps: 0.05 below 0.5, 0.1 from 0.5 to 1, 0.2 from 1 to 2, 0.5 from 2 up.
+**Setting a range.** Every kind with models sets a min and a max, on steps: 0.05 below 0.5, 0.1 from 0.5 to 1, 0.2 from 1 to 2, 0.5 from 2 up.
 
 - One thing of a standard real-life size: the narrowest range that holds three quarters of its models; a single step when that range is wider than ×1.6.
 - Any other object kind with ten or more models: the narrowest range, at least ×1.5 wide, that holds nine in ten of them.
 - Mixed kinds and the rest: the range that holds all their models, at least ×1.5 wide.
-- A `scale` value whose models do not fit the multiplied limits is set as limits of its own.
+- A `scale` value whose models do not fit the multiplied limits gets limits of its own.
 
-**`G33`** — Furniture a character uses is sized to the character, not to real life. The surface the character touches sits at this height, within 0.03. It is `surface` on the kind in `lint/kinds.json` (per `F10`), checked by `node lint/surface.mjs [ids]` and set with `tools/import/leg-stretch.mjs`:
+**`G33` Furniture a character uses is sized to the character, not to real life.** So the surface the character touches has a fixed height per kind: seats, mattresses, table and desk tops, counters, sinks, stoves, bath rims. Don't scale furniture to real proportions, and don't raise the height to fit a model: move the surface with `tools/import/leg-stretch.mjs`.
 
-| surface | height |
-|---|---|
-| seat: chair, stool, bench, desk chair, sofa, lounge chair, toilet | 0.20 |
-| mattress top | 0.22 |
-| coffee table top, bathtub rim | 0.25 |
-| side table top, top of a railing | 0.30 |
-| bar stool seat; dining table, desk, counter, sink or stove top | 0.35 |
+- A table top sits 0.15 above the seat that goes with it. The top of a railing is at 0.30.
+- These keep their own height: floor beds, bedrolls, loose bed covers, stair handrails, race-track rails, kerbs, folded chairs, sloping market tables and urinals.
 
-A table top sits 0.15 above the seat that goes with it. Floor beds, bedrolls, loose bed covers, stair handrails, race-track rails and kerbs keep their own height; so do folded chairs, sloping market tables and urinals (`surface.exemptModels` in `lint/variables.json`). Railings are checked by eye.
+Check: `surface`, within 0.03. *Misses:* railings, and models it leaves out by tag, such as `mounted`, `scale-small` and `scale-big`.
 
-**`G35`** — The character is the base every other size is read against. Measured on the Taalei and KayKit characters, standing, without headgear:
+**`G35` The character is the base every other size is read against.** Measured on the Taalei and KayKit characters, standing, without headgear:
 
 | measure | value |
 |---|---|
-| height | 0.70 (0.65–0.70) |
+| height | 0.70 (0.65–0.70), about 2 heads |
 | head: high × wide × deep | 0.33 × 0.33 × 0.31 |
-| head against height | just under half: the character is about 2 heads tall |
-| chin | 0.35 |
-| shoulder | 0.335 |
+| chin; shoulder; hip joint; knee | 0.35; 0.335; 0.16; 0.09 |
 | torso wide × deep | 0.24–0.31 × 0.21–0.25 |
-| hip joint | 0.16 |
-| knee | 0.09 |
-| leg: wide × deep | 0.065 × 0.065 |
-| foot long | 0.125 |
-| arm long, shoulder to fist end | 0.23 |
-| arm span | 0.59 |
+| leg wide × deep; foot long | 0.065 × 0.065; 0.125 |
+| arm long, shoulder to fist end; arm span | 0.23; 0.59 |
 | forearm thick | 0.065–0.08 |
-| fist: long × high × deep | 0.07 × 0.08 × 0.08 |
-| fist centre, arms hanging | 0.13 |
-| sit height, seat to top of head | 0.58 |
-| top of head, seated on a 0.20 seat | 0.78 |
+| fist: long × high × deep; centre, arms hanging | 0.07 × 0.08 × 0.08; 0.13 |
+| seat to top of head; top of head on a 0.20 seat | 0.58; 0.78 |
 
 A grip the fist closes around is 0.03–0.05 thick, as on the KayKit weapons.
 
-Rule of thumb for a model's size against real life:
+**Against real life**, as a rule of thumb:
 
 | real-life thing | factor |
 |---|---|
@@ -179,231 +113,140 @@ Rule of thumb for a model's size against real life:
 | large, 4–6 m: car, small boat, cargo container | × 0.3 |
 | huge, from about 8 m: tree, plane, ship, street light | × 0.2 |
 
-Rule of thumb for an animal's size, so animals line up with each other and with the rest. Mammals on land: Take the real back height and the real length from nose to rump, without tail, antlers or raised neck. Real size is √(back height × length) in metres; model size, measured the same way, is 0.53 × real size^0.6. A sea mammal goes by its full length: 0.575 × length^0.6. A sitting animal takes the factor of its standing kind. Within about 5% is good.
+**Animals** line up with each other and with the rest. Within about 5% is good.
 
-| animal | model back height |
-|---|---|
-| elephant, giraffe (top of head 1.8) | 0.9–1.1 |
-| camel, hump included | 0.85 |
-| horse, rhino | 0.65 |
-| cow, bull, hippo | 0.6 |
-| zebra, donkey, stag, reindeer, llama, polar bear | 0.55 |
-| deer, alpaca, lion, tiger, bear, gorilla | 0.5 |
-| sheep, pig, wolf, panda | 0.4 |
-| shepherd dog, husky | 0.35 |
-| fox, small dog, cat | 0.15–0.3 |
+- Land mammals: take the real back height and the length from nose to rump, without tail, antlers or raised neck. Real size is √(back height × length) in metres; model size, measured the same way, is 0.53 × real size^0.6. A sitting animal takes the factor of its standing kind.\
+  Model back height: elephant 0.9–1.1; horse 0.65; cow 0.6; deer, lion, bear 0.5; sheep, pig, wolf 0.4; fox, small dog, cat 0.15–0.3.
+- Sea mammals go by full length, all other animals by their longest real side in the pose they have, fins and tail included: model length is 0.575 × metres^0.6.\
+  Whale 2.8–3.45; great white shark 1.3–1.55; dolphin 1.0–1.1; sea turtle, swan 0.55–0.7; duck, lobster 0.35–0.4; chicken, crab 0.25–0.3; songbird 0.15–0.2; frog 0.1–0.13.
+- A giant monster version takes `scale-big`.
 
-| sea mammal | model length |
-|---|---|
-| whale | 2.8–3.45 |
-| orca | 2.0 |
-| dolphin, orca calf | 1.0–1.1 |
-| seal | 0.75–0.85 |
+**`P10` Building parts share one size system, so parts of different kits fit.** They are building-part walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and stairs, platforms and ramps.
 
-Any other animal goes by its longest real side in the pose it has, fins and tail included: model longest side is 0.575 × metres^0.6. A giant monster version takes `scale-big`.
-
-| animal | model longest side |
-|---|---|
-| great white shark | 1.3–1.55 |
-| crocodile, hammerhead | 1.0–1.25 |
-| tuna | 0.8 |
-| sea turtle, swan, king penguin, eel | 0.55–0.7 |
-| bald eagle, salmon | 0.5 |
-| macaw, duck, lobster | 0.35–0.4 |
-| chicken, mackerel, crab, blue tang | 0.25–0.3 |
-| pigeon, starfish | 0.2–0.25 |
-| songbird, clownfish | 0.15–0.2 |
-| frog, dragonfly | 0.1–0.13 |
-
-**`P10`** — Building parts share one size system. They are building-part walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and stairs, platforms and ramps.
-
-- A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide.
-- Parts sit on the grid steps (`T13`).
+- A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide. Parts sit on the grid steps (`T13`).
 - A door opening is at least 0.4 wide and 0.8 high; a loose door fits it.
 - A floor tile has a slab 0.05 thick; what stands on it keeps its own height, and a pit or block below or above the slab keeps the tile as it is.
 
-### 2.4 Boxes and part counts
-
-`tag:comp`, `tag:plural` and `kind:specials-set` are exempt.
-
-| id | when | except | subject | assert | value |
-|---|---|---|---|---|---|
-| `G18` | `kind:container-bulkcontainer-barrel` | — | `part:side plank` | range | 8–14 |
-| `G20` | `kind:container-bulkcontainer-barrel \| kind:container-carried-bucket` | — | `part:hoop` | max | 3 |
+Check: `tags`, for the grid size only. *Misses:* door openings and floor slabs.
 
 ---
 
-## 3. Taxonomy
+## 3. Tags
 
-What a model *is*, before any material or colour question.
+The kind tree and how a model gets its kind: `docs/kinds.md`. What each flag means: its description in `catalog/data/tags.json`.
 
-The kind tree, how it may change and how a model gets its kind: `docs/kinds.md` (`T01`, `T02`, `T08`–`T11`, the building tests).
-
-| id | when | except | subject | assert | value |
-|---|---|---|---|---|---|
-| `T03` | `*` | — | `tags` | is | the artist tag from the kit, for every artist who is known |
-| `T04` | `tag:plural` | — | model | is | several instances of one thing in one model |
-| `T05` | `mat:special` | — | `reasons` of the tag in `catalog/data/tags.json` | has | the model, with its bands and why |
-| `T07` | `kind:building-whole` | — | `storeys` | is | the storeys read from the model, in steps of 0.5; mandatory, and the only size a building is held to |
-| `T12` | a kind with `scale` in `lint/kinds.json` | — | `scale` | is | `scale-small` for a clearly smaller version (half, low, short, small), `scale-big` for a clearly bigger one (double, high, long, tall); none for the regular size. A new split on size may be an attribute as well as a kind |
-| `T13` | `D06` in a kit of `lint/grid.json` | — | `grid` | is | its size on the building grid in steps of 0.5, as `grid-2x1` |
-| `T14` | `kind:building-whole` | — | `style` | is | one of `style-early-medieval`, `style-high-medieval`, `style-medieval`, `style-castle`, `style-classic`, `style-farmstead`, `style-modern`, `style-scifi`, `style-desert`, `style-other` |
-
-- **`T06`** — A `tag:pickup` model is deliberately scaled differently when found and when collected, and is exempt from size rules.
-- **`T07`** — Storeys read from door height, wall bands and floor lines; a room in the roof is half a step. Where they do not read, take the height against the kit's own storeyed buildings. Not on `comp`, `plural`, `pickup`, `broken` and `piece`.
-- **`T13`** — Width × height for a wall, frame, gateway or doorway; width × depth, longest side first, for a floor, roof or corridor; only the height for a pillar (`grid-h1`); width × depth × height for stairs, platforms and ramps (`grid-1x1x1`). Half steps read `grid-0-5x1`. A model within 20% of the steps sits on them; only trims, eaves and log ends stick out past its cell, by at most 15%. None on corners, end caps and eaves. The floor, wall and roof units carry no `scale`. `node lint/tags.mjs` checks the size against the tag, and `T05`, `D08` and `D09`.
+- A model has one kind, its materials (never the top groups `mineral`, `plant`, `animal` or `polymer`), and flags and themes where they fit. Artist tags come from the kit, for every artist who is known. Of each attribute (`storeys`, `style`, `grid`, `scale`) it has at most one value.
+- **`T05`** — `special` exempts a model from colour rules, so each use records its bands and why, under `reasons` of the tag in `catalog/data/tags.json`. Check: `tags`.
+- **`T07`** — A whole building carries its `storeys`, in steps of 0.5. It is the only size a building is held to. Read it from door height, wall bands and floor lines; a room in the roof is half a step. Where they do not read, take the height against the kit's own storeyed buildings. Not on `comp`, `plural`, `pickup`, `broken` and `piece`. The build stops on a missing one; whether the number is right is checked by eye.
+- **`T12`** — `scale-small` is a clearly smaller version (half, low, short, small), `scale-big` a clearly bigger one (double, high, long, tall); none for the regular size. Only on kinds that set `scale`. A new split on size may be an attribute as well as a kind.
+- **`T13`** — A model of a kind with `grid` in `lint/kinds.json`, in a kit of `lint/grid.json`, carries its size on the building grid in steps of 0.5, half steps as `grid-0-5x1`. Width × height for a wall, frame, gateway or doorway; width × depth, longest side first, for a floor, roof or corridor; only the height for a pillar (`grid-h1`); width × depth × height for stairs, platforms and ramps (`grid-1x1x1`). A model within 20% of the steps sits on them; only trims, eaves and log ends stick out past its cell, by at most 15%. None on corners, end caps and eaves. The floor, wall and roof units carry no `scale`. Check: `tags`, the size within 20% only.
+- **`T14`** — A whole building carries one `style` of those in `catalog/data/tags.json`. The build stops on a missing one.
 
 ---
 
-## 4. Kind → materials
+## 4. Materials
 
-What a kind is made of. Colour follows from §5.
+### 4.1 What a kind is made of
 
-`kind:specials-set` is exempt.
+**Models of one kind are made of the same things, so they read as one family** (`I05`). A kind may ask for a material, or for one subtype of it. Most are in `lint/kinds.json`.\
+Check: `mat`. *Misses:* a model with two subtypes of a material passes when one of them is right. Every part has to be.
 
-### 4.1 In `lint/kinds.json`
+These are checked by eye:
 
-On the node of the kind: `mat.«material»` asks a model that already carries the material to carry the right subtype, `has` asks for a material outright. `node lint/mat.mjs --help` gives the format.
+- **Grips and handles** of weapons and tools: a handle is wood or cloth. A grip, fastener or join is cloth, rope or leather, on shields too. A strap on a weapon is cloth or leather.
+- **A fastener** joining stone, bone or steel to wood is leather, on any model.
+- **Bags** close with rope or leather. **Belts, shoes and straps** that are worn are leather. **Boat sails** are cloth.
+- **Book** straps, bands, binders and corners are leather, iron or steel.
+- **Cups** are wood or ceramic.
+- **Sticks and unworked poles** are `bark`.
+- **Roofs** in `sienna` or `terracotta` are ceramic.
+- **Bricks** in walls, floors and brick piles are masonry stone (`stone-masonry-*`).
 
-`lint/materials.json` says which tags count as under `«material»`, by its tree. The top nodes `mineral`, `plant`, `animal` and `polymer` only group and are never carried. `special` is held out of the check; `special-liquid`, `special-emissive`, `special-food` and `special-organic` are plain materials, not under `special`.
-
-### 4.2 The rest
-
-Parts, things and groups the catalogue does not record. Checked by eye.
-
-| id | when | subject | assert | value |
-|---|---|---|---|---|
-| `M10` | `kind:container-carried-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
-| `M12` | `kind:container-kitchenware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
-| `M13` | `kind:container-kitchenware-drinkware` cup | model | has | `wood:`, `ceramic` |
-| `M15` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:handle` | is | `wood:`, `textile-cloth:` |
-| `M16` | `kind:handheldtool-weapon` | `part:strap` | is | `textile-cloth:`, `leather` |
-| `M17` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field \| kind:actor-worn-armor-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
-| `M18` | `*` fastener joining `stone`, `bone`, `metal-steel` to `wood` | `part:fastener` | is | `leather` |
-| `M21` | `kind:actor-worn-apparel` belt, shoe, strap | model | has | `leather` |
-| `M24` | `kind:infra-vehicle-water` | `part:sail` | is | `textile-cloth:` |
-| `M25` | `kind:infra-vehicle-water` | `mat:wood` | min | 2 |
-| `M28` | `kind:writing-document-book` | `part:strap, band, binder, corner` | is | `leather`, `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
-| `M32` | `*` sticks, unworked poles | model | is | `bark` |
-| `M35` | `kind:building-part-roof` carrying `sienna` or `terracotta` | model | has | `ceramic:` |
-| `M38` | `kind:building-part-wall \| kind:building-part-floor \| kind:resource-material-stone-brick` bricks | `mat:stone` | is | `stone-masonry-light`, `stone-masonry-mid`, `stone-masonry-dark` |
-
-### 4.3 See-through glass
+### 4.2 See-through glass
 
 Glass you can see through is tagged `glass-transparent`, whatever the model; opaque glass uses the `glass` band.
 
-- Kinds: `G36`. A kind gets `seethrough` when what is inside its glass is worth seeing.
-- The glass is its own part named `glass`, a child of the part it sits on, so it moves along in an animation.
-- One material, `glass` in `lint/variables.json`, the same for every model. After changing it: `node tools/import/see-through.mjs --all`.
-- Only single or double sided differs. Double where the back of a pane can be seen past everything else, from any side the model shows, its open doors and lids included. Single everywhere else, closed panes and bottles too.
-- What was hidden behind opaque glass now shows: liquid is a body of its own with a flat top, and nothing inside is cut open.
+- **`G36`** — Only kinds where what is inside the glass is worth seeing may have it: `seethrough` in `lint/kinds.json`. Check: `measures`.
+- It is a part of its own named `glass`, a child of the part it sits on so it moves along in an animation, with one shared material. Set with `tools/import/see-through.mjs`. Check: `glass`.
+- *Misses:* double sided only where the back of a pane can be seen past everything else, from any side the model shows, its open doors and lids included; single everywhere else, closed panes and bottles too. What was hidden now shows: liquid is a body of its own with a flat top, and nothing inside is cut open.
 
-`node tools/import/see-through.mjs <glb>` turns the `glass` band of a model see-through; `node lint/glass.mjs` checks all but the last two points.
+### 4.3 Glow
 
-### 4.4 Glow
-
-The parts of a `special-emissive` model that give light have a material of their own, named `glow` in `lint/variables.json`: they keep their `amber` in the dark. Amber that is paint, not light, stays on the shared material.
-
-`node tools/import/glow.mjs <glb>` sets it on every amber part; `--list` shows the parts, `--parts` picks them; `--from=<band>` takes parts of another band and makes them `amber`. `node lint/glow.mjs` checks that tag and glow go together, not which parts glow.
+The parts of a `special-emissive` model that give light have a material of their own, named `glow`, so they keep their `amber` in the dark. Amber that is paint, not light, stays on the shared material. Set with `tools/import/glow.mjs`.\
+Check: `glow`. *Misses:* whether the right parts glow.
 
 ---
 
-## 5. Subject → colour
+## 5. Colours
 
-Every row names the set of bands its subject may draw from. How rows combine: `F08`.
+### 5.1 A material has its own colours
 
-`kind:specials-set` is exempt.
+**Each part takes a colour of its own material, so materials read apart and look the same across the catalogue** (`S6`). The bands per material are in `lint/materials.json`; a size or a kind can change them.\
+Check: `palette` and `colours`. Both can pass a wrong colour. *Misses:*
 
-### 5.1 Material palettes
+- `palette` passes a material when one band on the model fits it, even if the part itself has another colour.
+- `colours` passes a colour when any material on the model allows it: a wooden part in the colour of the leather passes. It skips colours on less than 6% of the surface, animals, characters, and `slate` or `nickel` on a model with plastic.
 
-One row per material: the bands a model carrying it may draw from, as `bands` on the material's node in `lint/materials.json`; a size or a kind can change the list (`node lint/palette.mjs --help`). Every colour on 6% or more of a model's surface has to be in the list of one of its materials (`node lint/colours.mjs --help`).
+So look at each part: is its colour one of its own material?
 
 Glass carries a subtype (`glass-clear`, `glass-transparent`, `glass-tinted`, `glass-screen`, `glass-mirror`), except opaque vessels, which carry `glass`. Lit lantern and lamp panes are `special-emissive`.
 
-### 5.2 In `lint/kinds.json`
+### 5.2 A kind can narrow them
 
-The bands a kind may draw from, on its node as `band` or `band.«material»` (`node lint/bands.mjs --help`).
+**Some kinds have set colours, so their models read as one family** (`I05`): `band` in `lint/kinds.json`.\
+Check: `bands`. *Misses:* it passes when one band on the model fits. Every part the rule is about has to fit.
 
-### 5.3 The rest
+### 5.3 Few colours
 
-Checked by eye. Each row names a thing the catalogue does not record, a `part:` the mesh does not label, `any`, or a condition beyond a band list.
+**An object has few colours, and no colour without a reason** (`S6`). So the number of bands is capped, by how many materials a model has, its size and its kind (`G11`–`G17`, `G30`). A kind gets a higher cap only where several colours define the thing itself. `G09` asks for at least one material. `G31` keeps `taupe-dark` off small models, except for soil.\
+Check: `measures`. *Misses:* too few colours, and a colour that adds nothing.
 
-| id | when | subject | assert | value |
-|---|---|---|---|---|
-| `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
-| `B40` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | the band of its material (`M17`): `twine` for rope, `bark` for leather, `taupe` within UV 0.02–0.40 for cloth |
-| `B42` | `kind:infra-vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
-| `B43` | `kind:portable-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
-| `B46` | `kind:writing-document-scroll` | `part:text` | is | `slate` |
-| `B47` | `kind:writing-document-scroll` | `part:accent` | is | `sienna`, `hunter`, `azure` |
-| `B51` | `kind:nature-flora & !kind:nature-flora-tree \| kind:nature-flora & kind:nature-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
-| `B55` | `kind:nature-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
-| `B57` | `*` | `part:dried stalk` | is | `taupe` |
-| `B58` | `*` | `part:flame, glow, light` | is | `amber`, with the lane's UV range not 0 (`node lint/glow.mjs`). Fire, embers and lava use the whole band: lightest at the base or heart, burnt orange at the tip or rim. Lamps, panes, screens and signs stay in UV 0–0.42, lightest at the top. A carved pumpkin has light faces and burnt orange cut edges. The glow on rock beside lava `sienna` |
-| `B79` | `*` | `mat:textile-rope` | is | `twine`, with its stripes showing (`node lint/twine.mjs`) |
+### 5.4 By eye
 
-**Shading.** `B59`–`B78` set light and dark inside a band. `tag:plural` is left out of all of them. "Detail stays" means each face keeps its own light and dark on top of the gradient. Set with `v-profile.mjs`, `flora-shade.mjs`, `roof-tone.mjs` and `ceramic-shade.mjs` in `tools/import`; their `--help` gives the options per row.
+- **Wrapped grips and bindings** on weapons and tools take the colour of their material: `twine` for rope, `bark` for leather, the light part of `taupe` (UV 0.02–0.40) for cloth.
+- **Rope** is `twine`, with its stripes showing. `twine` checks that a rope model has some; not that every rope part does.
+- **Chocolate** is `chestnut` or `bark`.
+- **Boats**: textile other than sails is `ivory`, `hunter` or `slate`.
+- **Canopies**: canvas is `ivory`, or striped `sienna` and `ivory`.
+- **Scrolls**: text is `slate`, an accent `sienna`, `hunter` or `azure`.
+- **Plants and palms**: stem and leaf are `moss`. Other trees are not held to this. A dried stalk is `taupe` on any model.
+- **Mushrooms**: the cap is `sienna`, `camel`, `ivory` or `taupe`.
+- **Fire and light** are `amber`, never one flat tone. Fire, embers and lava use the whole band: lightest at the base or heart, burnt orange at the tip or rim. Lamps, panes, screens and signs stay in UV 0–0.42, lightest at the top. A carved pumpkin has light faces and burnt orange cut edges. The glow on rock beside lava is `sienna`.
 
-| id | when | part | shading |
-|---|---|---|---|
-| `B59` | `kind:nature-flora-tree-conifer` | foliage | per tier, UV 0.08 at the top to 0.85 at its rim; undersides 0.92. A tier is foliage bounded by undersides |
-| `B61` | `kind:nature-flora-tree & !kind:nature-flora-tree-conifer & !kind:nature-flora-tree-palm` | foliage | as `B59`, per canopy blob, to 0.85 at its bottom |
-| `B60` `B62` | the trees of `B59` and `B61` | trunk; for `B62` also branch | UV 0.80 where the foliage starts to 0.20 at the base |
-| `B63` | `kind:nature-rock` | rock | per piece, lighter at its top and darker at its bottom; detail stays |
-| `B64` `B65` `B66` | `kind:building-whole`; `kind:building-part-wall \| kind:infra-barrier-wall`; `kind:infra-vehicle` | all | as `B63`, close to the piece's own lightest and darkest; undersides and covered spots stay |
-| `B67` `B68` `B69` | `kind:building-part-roof`; `kind:infra-barrier-fence`; `kind:building-part-wall-door \| kind:infra-route-platform-stilt \| kind:building-part-pillar \| kind:building-part-stairs` | all | as `B64`, except a piece whose darkest point is in its upper half, which stays as it was |
-| `B70` `B74` | `kind:nature-flora & !kind:nature-flora-tree & !kind:nature-fauna-coral`; `kind:nature-flora-tree-palm` | foliage, stem in `moss`, `hunter`; palm frond in `moss` | per piece, light at its top to dark at its bottom, undersides darkest; detail stays |
-| `B71` | `kind:nature-fungi`, except cut halves and slices | cap | light at the cap top to dark at its rim, undersides darkest; detail stays |
-| `B72` | as `B71` | stem | dark under the cap to light at the base |
-| `B73` | `kind:nature-remains-deadwood` | bark | over the whole model, light at the top to dark at the base; detail stays |
-| `B75` | `kind:nature-flora-tree-palm` | trunk in `tan` | as `B60`; detail stays |
-| `B76` | `kind:nature-fauna-fish \| kind:nature-fauna-starfish` | all | per piece, darker at its top and lighter at its bottom; detail stays |
-| `B77` | `kind:building-part-roof`, and the roof of `kind:building-whole` and `kind:portable-canopy`, except sci-fi metal roofs | roof surface: the band seen most from above | one band and one gradient by roof type, below. Overrides `B64` and `B67` on the roof |
-| `B78` | `kind:container-vessel-pot` carrying `ceramic:` | the bands its ceramic tags name | shaded by facing: up lightest, sides in the middle, down darkest |
+### 5.5 Light and dark inside a colour
 
-- **`B77`** — Band by roof type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome pieces run light at the top to dark at the eave, flat pieces take one tone, faces under the roof are darkest; values in `roof-tone.mjs --help`.
-- **`B78`** — `ceramic-light` is `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna`; ranges in `ceramic.ranges` in `lint/variables.json`. Body colour by kind in `lint/kinds.json` (`band.ceramic`). `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, named after the pot with a letter or number and no colour (`jug-b`), in one `D09` group. Checked by `node lint/ceramic.mjs [ids]`.
+**Colours run from light to dark, so a model doesn't read flat** (`S6`). For the things below the direction is set; `plural` models are left out. The tool named sets it; its `--help` has the values. Each face keeps its own light and dark on top of the gradient, except on trees other than palms, mushroom stems and pots.\
+Check: `flat`, and `ceramic` for pots. *Misses:* `flat` passes when one colour on the model has a gradient, and only pots are checked for direction.
+
+- **Light at the top, dark at the bottom**, per piece: rocks, buildings, walls, vehicles, roofs, fences, doors, stilts, pillars and stairs (`v-profile.mjs`). Except on rocks, undersides and covered spots stay as they are. On roofs, fences, doors, stilts, pillars and stairs, a piece that is darkest in its upper half stays as it was.
+- **Plants and palm fronds** (`flora-shade.mjs`): light at the top, undersides darkest. Coral is left out.
+- **Trees** (`part-shade.mjs`; palm trunks `flora-shade.mjs`): foliage light at the top to dark at its rim, undersides darkest (UV 0.92); per tier on a conifer, per canopy blob on others. A tier is foliage bounded by undersides. The trunk runs the other way, dark where the foliage starts and light at the base; palm trunks too, and branches except on conifers.
+- **Mushrooms** (`flora-shade.mjs`): cap light at the top, dark at the rim, undersides darkest; stem dark under the cap, light at the base. Not on cut halves and slices.
+- **Deadwood** (`flora-shade.mjs`): bark, one gradient over the whole model.
+- **Fish and starfish** (`v-profile.mjs`): the other way round, darker on top, lighter below.
+- **Roof surfaces** (`roof-tone.mjs`), of buildings and canopies too, have one band by type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome roofs run light at the top to dark at the eave, flat ones take one tone, faces under the roof are darkest. This goes before the rules above. Sci-fi metal roofs are left out.
+- **Ceramic pots** (`ceramic-shade.mjs`) are shaded by facing: up lightest, sides in the middle, down darkest. `ceramic-light` is `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna`. `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, in one recolour group, named with a letter or number and no colour (`jug-b`).
 
 ---
 
-## 6. Governance & process
+## 6. Making and checking
 
-Who assigns what:
+- **`P06`** — Before making a model, render and look at the reference models.
+- **`P07`** — To judge a model, render at least two others of its group beside it, at the same scale.
+- A set (`specials-set`) is not validated directly.
 
-- **`P04`** — When an asset has an outline, Claude tells the PO.
-- **`P05`** — A change that drops a kind below the `T08` numbers is flagged for the PO to decide. A kind already below them, with no change in its numbers, is not flagged or folded into its parent.
-
-Making and validating:
-
-- **`P06`** — When creating an asset, Claude first renders and looks at the reference assets.
-- **`P07`** — When validating, Claude renders 2+ references of the group beside it at the same scale.
-- **`P08`** — A `kind:specials-set` is not validated directly.
-- **`P09`** — Scaling a kit or pack starts with one factor for all of it, with `tools/import/scale.mjs`; models may take their own factor after that. `taaleiland.schaal` records each model's factor. No root node carries a scale (`R04`).
-
-Importing a pack: `P09`, `P11`–`P15` and how a kit is brought onto the building grid are in `.claude/skills/import/SKILL.md`.
+Importing a pack and scaling a kit: `.claude/skills/import/SKILL.md`.
 
 ---
 
 ## 7. Variants
 
-Which models sit together as one entry and which stand apart. Groups live in `catalog/data/asset_variants.json`, attached to the catalogue by `build-catalog.mjs`. A group exists for one of these reasons.
+Models that read as one thing sit together as one entry, in `catalog/data/asset_variants.json`. A group has one or more of these reasons; the more and the wider they are, the sooner a model earns its own row:
 
-A model whose shape is exactly that of another in its kit is a colour version of it. It joins the group of the model it copies, or forms one with it.
+- **`D08` material** or **`D09` recolour**: same kind, size and shape, in another material or only another band. A model with exactly the shape of another in its kit always is one of these. Check: `tags`, for one kind per group.
+- **Size**: same kind, shape, material and band, redesigned at that size: a longer ladder gains rungs.
+- **State**: same kind and material, with a part moved, removed, filled or recoloured.
+- **Plural**: same kind, material and band, another number of them.
+- **Set**: a set and the pieces it is made of, from one kit.
 
-| id | reason | shared | differs |
-|---|---|---|---|
-| `D08` | material | kind, size, shape | the material it is made of |
-| `D09` | recolour | kind, size, shape, material | band |
-| `D10` | size | kind, shape, material, band | extents, by redesign |
-| `D11` | state | kind, material | a part moved, removed, filled or recoloured |
-| `D12` | plural | kind, material, band | how many instances |
-| `D13` | set | kit | a set and the pieces it is made of |
-
-What holds of every group:
-
-- **`V01`** — Its `kits` is one kit; a second only for the same artist, never across artists without the PO.
-- **`V03`** — The more models of a kind, the more sit inside a group.
-- **`V04`** — Reasons stack; the more and the wider, the sooner a model earns its own row.
-- **`V05`** — A group is judged by how it reads, not by how far it measures.
-- **`V06`** — A `D10` member is redesigned at that size: a longer ladder gains rungs.
-- **`V08`** — The same reasons judge both ways: too alike is a dedupe, too far apart is its own row.
+A group is from one kit; from a second only by the same artist, never across artists without the PO. It is judged by how it reads, not by how far it measures. Too alike is a duplicate, too far apart is its own row. The more models a kind has, the more of them sit inside a group.

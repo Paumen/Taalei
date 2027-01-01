@@ -30,7 +30,7 @@ Band and v per type, top to eave: ceramic sienna, wood chestnut and stone
 taupe 0.15-0.80; thatch tan 0.25-0.70; metal nickel 0.20-0.70; cloth 0.30-0.60.
 Flat pieces 0.40.
 
-Style guide row B77: per kit with --type <type> and the options above.`;
+Style guide §5.5, roof surfaces: per kit with --type <type> and the options above.`;
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const BANDS = JSON.parse(readFileSync(resolve(ROOT, 'lint', 'materials.json'), 'utf8')).bands;
