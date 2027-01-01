@@ -131,7 +131,7 @@ Reading the catalogue back: in `catalog/build/catalog.json` a model's `bands` an
 `mat` are counts, not lists — the bands themselves are in `cells`, as
 `"column,row"`, and the materials in `tags` — and `wdh` is width, depth, height with height last.
 
-Before committing, run every lint `CLAUDE.md` lists and report what does not fit
+Before committing, run every lint `docs/tools.md` lists and report what does not fit
 rather than bending it silently. Take their error counts before the work as well, so "no new errors" is a
 comparison rather than a claim.
 
