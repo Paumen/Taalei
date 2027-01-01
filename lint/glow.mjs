@@ -10,7 +10,7 @@ Checks glow against glow in lint/variables.json, read from the workfiles. A
 model tagged with glow.tag has parts with the material named glow.name, and a
 model without the tag has none. That material gives full light in the colours
 of its own texture, and no other material gives light.
-B58: the glow runs light to dark over at least glow.minTone of the height of
+Style guide §5.4: the glow runs light to dark over at least glow.minTone of the height of
 its band, else a warning.
 Whether the right parts glow is not checked. Set the material with
 node tools/import/glow.mjs.`;
@@ -77,7 +77,7 @@ for (const kit of readdirSync(DIR).sort()) {
     }
     if (isFlat(glb)) {
       warnings++;
-      console.log(`warning  ${id}  the glow is one flat tone (B58)`);
+      console.log(`warning  ${id}  the glow is one flat tone`);
     }
   }
 }

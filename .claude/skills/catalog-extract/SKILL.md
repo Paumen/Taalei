@@ -6,7 +6,7 @@ description: Read a catalogue extract — the JSON the browser stages with tag e
 # Working through a catalogue extract
 
 `docs/asset_style_guide.md` decides materials, colours and sizes. This skill is about finding the geometry a mark
-refers to, which the bible does not cover.
+refers to, which the style guide does not cover.
 
 Canon binds every step: ask before reading earlier commits or PRs (C12), and
 no new code comments (C06).
@@ -106,7 +106,7 @@ tag that only held through the old band now fails.
 Two source colours on one band is a bug, not a style choice (except like parts of one material, such as planks of the same wood: `S6` in `docs/style_brief.md`), so say so rather
 than proposing a band that hides it.
 
-## 5. Tags follow the geometry## 7. Tags follow the geometry
+## 5. Tags follow the geometry
 
 After a tag edit, run the lints and let them name what no longer fits:
 
@@ -120,7 +120,7 @@ bending the tag.
 Widening a palette in `lint/materials.json` is catalogue-wide. Count what else
 it clears before proposing it, and say so.
 
-## 6. Check before pushing## 9. Check before pushing
+## 6. Check before pushing
 
 Rebuild and lint as `catalog-assets` §6 says. Compare every count against the
 branch point, not against zero — the catalogue carries findings that are not
