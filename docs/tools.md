@@ -37,8 +37,14 @@ Two that are not catalogue lints:
 
 ## Editing models
 
-Tools that change a workfile, one folder per thing they are tied to. They write in place, except `thinout`, `log-ends`, `slim edit` and `tools/thin/clean`, which take an output file. Run as `node tools/edit/<folder>/<name>.mjs`; `--help` gives the options.
+Tools that change a workfile, one folder per thing they are tied to. They write in place, except `thinout`, `slim edit` and `tools/thin/clean`, which take an output file. Run as `node tools/edit/<folder>/<name>.mjs`; `--help` gives the options.
 A blank cell means any. Kinds are from `lint/kinds.json`, materials and colours from `lint/materials.json`; rules are in the style guide, `S` items in `docs/style_brief.md`.
+
+One tool or two:
+
+- The same job done another way is an option of the tool that does it, not a new tool.
+- A different job is its own tool, even if the code looks alike.
+- A job for one kind or material gets its own tool only if a setting on the general tool can't do it.
 
 ### One kind: `tools/edit/kind`
 
@@ -56,10 +62,8 @@ A blank cell means any. Kinds are from `lint/kinds.json`, materials and colours 
 | tool | does | kind | material | colour | rules and style |
 |---|---|---|---|---|---|
 | `plank-tone` | each plank or log its own tone; see the plank skill | | wood | tan, camel, chestnut | `S6` |
-| `end-grain` | growth rings on cut log ends and stump tops | | wood | tan, or `--band` | `S6` |
-| `log-ends` | sawn log ends as a few plain light and dark rings | | wood | | `S6` |
-| `masonry-shade` | shades stone by facing, height, recess and shadow | | stone | taupe, taupe-dark | `S6` |
-| `stone-tone` | one tone per flat stone face, by facing, height and recess | | stone | taupe | `S6` |
+| `end-grain` | growth rings on cut log ends and stump tops; `--style plain` redraws detailed ends as a few plain light and dark rings | | wood | tan, or `--band` | `S6` |
+| `masonry-shade` | shades stone by facing, height, recess and shadow; `--style tone` gives each flat face one tone and keeps lighter and darker stones apart | | stone | taupe, taupe-dark | `S6` |
 | `ceramic-shade` | shades pots by facing | `container-vessel-pot` | ceramic | ivory, terracotta, sienna | §5.5, lint `ceramic` |
 | `twine-uv` | lays the rope stripes along rope parts | | textile-rope | twine | lint `twine` |
 | `glass-uv` | one soft stripe over each glass piece | | glass | glass | `S6` |
