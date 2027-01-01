@@ -36,8 +36,6 @@ For some models to read right, it can matter that:
 - **Type stays**: what makes the type within the kind (inlaid gems,
   dartboard numbers, a twisted candle, a glowing bulb, the band round a frag
   grenade). Losing it is wrong even when the kind still reads.
-- **Wear stays**: notches, chips and wear on a plain object are character, not
-  unnecessary bits (`S2`).
 - **A finer type stays finer**: a kind can hold types finer than the rest.
   The quat-furniture wardrobes are antique, with curved legs, carving and
   gold pulls; the other wardrobes are plain, with wooden knobs. They still
@@ -190,9 +188,8 @@ peers use.
 **Too detailed**
 
 - **Thicken**: only the thin part grows, toward the kind's `thin.min`, and stops
-  there: past the point where it looks fragile, thicker is worse (`S4b`). Fall
-  back to a lower wall (never under the `G27` floor) only when the target can't be
-  reached while the model still reads as itself; its review item gets a
+  there (`S4b`). Fall back to a lower wall (never under the `G27` floor) only
+  when the target can't be reached while the model still reads as itself; its review item gets a
   `warn` naming the fallback. Every mode is blind to a tip, opening or
   neighbour within 3 mm: `--sheet` bent tips (17 of 46 sent back), `--flat`
   lost outlines (7 of 11), `--inward` filled hollows (2 of 3), the default

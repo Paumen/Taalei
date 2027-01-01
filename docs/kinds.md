@@ -94,5 +94,5 @@ Things in and on a building split by these tests:
 
 Left as found; each needs a PO decision.
 
-- **Top-level kind without a rule.** `infra` has no description. `infra-barrier` only lists leftover examples.
-- **`portable` is under the top-level limits.** It holds 99 models; `T15` and `T16` ask for 200 and 120.
+- **Kinds without a rule.** `infra`, `infra-marker`, `building-part-fixture-toilet`, `handheldtool-utensil`, `householdfurnishing-furniture-seating` and `sports-play` have no description. `infra-barrier` only lists leftover examples.
+- **`portable` is under the top-level limit.** It holds 101 models; `T16` asks for 120.
