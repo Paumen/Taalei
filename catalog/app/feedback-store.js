@@ -1,5 +1,5 @@
 import { keyOf, merge, split, factsOf } from './feedback.mjs?v=7333a0179f';
-import { readStore, writeStore } from './shared.js?v=66d24ae33f';
+import { readStore, writeStore } from './shared.js?v=cb5fbffe4b';
 
 const STORAGE_KEY = 'taalei-feedback-v1';
 const OLD_KEYS = {

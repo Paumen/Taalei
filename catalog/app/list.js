@@ -1,15 +1,15 @@
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { loadWords, makeSearch } from './search.js?v=ee48b6d492';
+import { loadWords, makeSearch } from './search.js?v=1059596748';
 import {
   number, dimensions, readableBytes, longest, modelUrl, foldVariants, span, glyph,
   flatMode, setLighting, wireMode, setWire, watchViewers, makeSelection, choiceChip,
   copyPathsOnClick, copyWithFeedback, fillFacts,
-} from './shared.js?v=66d24ae33f';
+} from './shared.js?v=cb5fbffe4b';
 import { buildChipRow, clearStates, keysWithState, layoutChips, syncSubtypes } from './chiprij.js?v=b003b93a5f';
-import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=3ffbacbe03';
-import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=200d0e08c9';
-import { startSync } from './sync.js?v=2f7e95c9b3';
-import './bouwstempel.js?v=f35fe65ff5';
+import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=ca9bb032b4';
+import { isFlagged, setFlag, onChange as onFlag } from './flags.js?v=9074c5fdc4';
+import { startSync } from './sync.js?v=768e110c06';
+import './bouwstempel.js?v=ce24d613a6';
 
 const el = (sel) => document.querySelector(sel);
 

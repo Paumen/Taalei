@@ -176,7 +176,7 @@ export function setWire(viewer) {
   else viewer.addEventListener('load', apply, { once: true });
 }
 
-export function trackLook(viewer, onLook) {
+export function trackLook(viewer) {
   viewer.addEventListener('load', () => {
     const orbit = viewer.getCameraOrbit?.();
     if (orbit) viewer.dataset.framedRadius = String(orbit.radius);
@@ -186,7 +186,6 @@ export function trackLook(viewer, onLook) {
     const orbit = viewer.getCameraOrbit?.();
     if (!orbit) return;
     viewer.dataset.lastLook = [orbit.theta, orbit.phi, orbit.radius].join(' ');
-    onLook?.();
   });
 }
 
@@ -356,13 +355,18 @@ export function fillFacts(data, lines) {
     const line = document.createElement('div');
     line.className = 'feitrij';
     for (const { kop, vol, waarde, element } of facts) {
-      const name = document.createElement('dt');
-      name.textContent = kop;
-      if (vol) name.title = vol;
+      const pair = span('feit');
+      if (kop) {
+        const name = document.createElement('dt');
+        name.textContent = kop;
+        if (vol) name.title = vol;
+        pair.append(name);
+      }
       const valueEl = document.createElement('dd');
       if (element) valueEl.append(element);
       else valueEl.textContent = waarde;
-      line.append(name, valueEl);
+      pair.append(valueEl);
+      line.append(pair);
     }
     data.append(line);
   }

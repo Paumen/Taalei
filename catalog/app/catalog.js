@@ -1,15 +1,15 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=ca19ba79b1';
-import { loadWords, makeSearch } from './search.js?v=ee48b6d492';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=6ba70badf6';
+import { loadWords, makeSearch } from './search.js?v=1059596748';
 import {
   layoutChips, chipName, tagItems, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
 } from './chiprij.js?v=b003b93a5f';
-import { colorSwatches, setBands } from './color-edits.js?v=76fb875c52';
-import { renderCommentBox } from './comments.js?v=e14da0653a';
-import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?v=b34ff6c682';
-import { mountSync } from './sync.js?v=2f7e95c9b3';
-import { isFlagged, setFlag } from './flags.js?v=200d0e08c9';
-import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=3ffbacbe03';
+import { colorSwatches, setBands } from './color-edits.js?v=b060360697';
+import { renderCommentBox } from './comments.js?v=14eb41b179';
+import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?v=cc6fae55d6';
+import { mountSync } from './sync.js?v=768e110c06';
+import { isFlagged, setFlag } from './flags.js?v=9074c5fdc4';
+import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=ca9bb032b4';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
@@ -18,8 +18,8 @@ import {
   withParents as withParentsIn, collectColors, hydrate, WORKFILES, modelUrl, foldVariants as foldVariantsBy,
   span, glyph, flatMode, trackLook, viewOf, setLighting, wireMode, setWire, attachViewer, watchViewers,
   makeSelection, choiceChip as makeChoiceChip, copyPathsOnClick, fillFacts,
-} from './shared.js?v=66d24ae33f';
-import './bouwstempel.js?v=f35fe65ff5';
+} from './shared.js?v=cb5fbffe4b';
+import './bouwstempel.js?v=ce24d613a6';
 
 const KIT_COLORS = {
   'survival-kit': '#6cb588',
@@ -524,54 +524,31 @@ async function showFacts(model) {
   }
   if (activeId !== model.id) return;
   const size = sizeClass(model);
-  const lines = [
-    [
-      { kop: 'Size', vol: 'Size (w × d × h)', waarde: dimensions(model.wdh) },
-      {
-        kop: 'Class',
-        vol: 'Size class',
-        element: glyph('maat', size.sign, `${size.hint} (longest axis ${size.longest.toFixed(2)})`),
-      },
-    ],
-    [
-      {
-        kop: 'Tris',
-        vol: 'Triangles',
-        waarde: `${number.format(model.tris)}${model.tris >= HEAVY_FROM ? ' (heavy)' : ''}`,
-      },
-      {
-        kop: '/ unit',
-        vol: 'Triangles per unit',
-        waarde: Number.isFinite(model.tpu) ? number.format(model.tpu) : '—',
-      },
-    ],
-    [
-      { kop: 'Calls', vol: 'Draw calls', waarde: model.calls === undefined ? '—' : number.format(model.calls) },
-      { kop: 'Mats', vol: 'Materials', waarde: number.format(model.mat) },
-      {
-        kop: 'Bands',
-        vol: 'Colour bands the model uses — the clear glass is a material, not a band',
-        waarde: model.bands === undefined ? '—' : number.format(model.bands),
-      },
-    ],
-    [
-      { kop: 'Verts', vol: 'Vertices', waarde: number.format(model.vtx) },
-      { kop: '/ tri', vol: 'Vertices per triangle', waarde: model.vpt === undefined ? '—' : unit.format(model.vpt) },
-      { kop: 'Pieces', vol: 'Mesh islands: bits of geometry not joined to the rest', waarde: model.pieces === undefined ? '—' : number.format(model.pieces) },
-      { kop: 'Min edge', waarde: `${(model.minEdge * 100).toFixed(1)} cm` },
-      { kop: 'Avg facet', vol: 'Average facet', waarde: `${(model.avgTri * 10000).toFixed(1)} cm²` },
-      { kop: 'On-angle', vol: 'On-angle facets', waarde: `${model.anglePct}%` },
-    ],
-    [
-      {
-        kop: 'Colours',
-        vol: 'Colour bands the model uses — tap a band to mark it partly wrong, then wrong',
-        waarde: '—',
-        element: colorSwatches(model),
-      },
-    ],
+  const facts = [
+    { kop: 'Size', vol: 'Size (w × d × h), in units', waarde: dimensions(model.wdh).replace(' units', '') },
+    { element: glyph('maat', size.sign, `${size.hint} (longest axis ${size.longest.toFixed(2)})`) },
+    {
+      kop: 'Tris',
+      vol: 'Triangles',
+      waarde: `${number.format(model.tris)}${model.tris >= HEAVY_FROM ? ' (heavy)' : ''}`,
+    },
+    { kop: '/ unit', vol: 'Triangles per unit', waarde: Number.isFinite(model.tpu) ? number.format(model.tpu) : '—' },
+    { kop: 'Verts', vol: 'Vertices', waarde: number.format(model.vtx) },
+    { kop: '/ tri', vol: 'Vertices per triangle', waarde: model.vpt === undefined ? '—' : unit.format(model.vpt) },
+    { kop: 'Calls', vol: 'Draw calls', waarde: model.calls === undefined ? '—' : number.format(model.calls) },
+    { kop: 'Mats', vol: 'Materials', waarde: number.format(model.mat) },
+    {
+      kop: 'Bands',
+      vol: 'Colour bands the model uses — the clear glass is a material, not a band',
+      waarde: model.bands === undefined ? '—' : number.format(model.bands),
+    },
+    { kop: 'Pieces', vol: 'Mesh islands: bits of geometry not joined to the rest', waarde: model.pieces === undefined ? '—' : number.format(model.pieces) },
+    { kop: 'Edge', vol: 'Shortest edge', waarde: `${(model.minEdge * 100).toFixed(1)} cm` },
+    { kop: 'Facet', vol: 'Average facet', waarde: `${(model.avgTri * 10000).toFixed(1)} cm²` },
+    { kop: 'Angle', vol: 'On-angle facets', waarde: `${model.anglePct}%` },
+    { element: colorSwatches(model) ?? '—' },
   ];
-  fillFacts(document.querySelector('#detail-gegevens'), lines);
+  fillFacts(document.querySelector('#detail-gegevens'), [facts]);
 }
 
 function showDetail(model) {
@@ -601,7 +578,7 @@ function showDetail(model) {
   const clips = model.anim ?? [];
   viewer.setAttribute('auto-rotate', '');
   viewer.setAttribute('rotation-per-second', '18deg');
-  trackLook(viewer, () => showViewHint?.());
+  trackLook(viewer);
 
   detailAnimation.hidden = clips.length === 0;
   detailAnimationChoice.replaceChildren(
@@ -638,7 +615,7 @@ function showDetail(model) {
   }));
 
   renderTagEditor(document.querySelector('#detail-tags'), model, register.tags);
-  ({ showView: showViewHint } = renderCommentBox(document.querySelector('#detail-opmerking'), model, { readView: panelView }));
+  renderCommentBox(document.querySelector('#detail-opmerking'), model, { readView: panelView });
 
   detail.showModal();
   updateSelection();
@@ -649,7 +626,6 @@ const OFF = '';
 const choiceChip = (text, active, action, container, path) =>
   makeChoiceChip(text, active, action, container, path, selection);
 
-let showViewHint = null;
 const panelView = () => viewOf(detailViewer.querySelector('model-viewer'));
 
 async function setAnimation(clip) {

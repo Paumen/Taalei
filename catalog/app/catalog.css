@@ -931,7 +931,7 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 }
 
 .detail-info {
-  padding: 22px 22px 24px;
+  padding: 10px 14px 14px;
   border-left: 1px solid var(--lijn);
   overflow-y: auto;
   container-type: inline-size;
@@ -941,13 +941,13 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 2px 8px;
-  margin-bottom: 10px;
+  gap: 0 8px;
+  margin-bottom: 2px;
 }
 
 .detail-info h2 {
   margin: 0;
-  font-size: 18px;
+  font-size: 16px;
   overflow-wrap: anywhere;
 }
 
@@ -957,19 +957,19 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
   color: var(--inkt-zacht);
 }
 
-.detail dl { margin: 0 0 12px; font-size: 13px; }
+.detail dl { margin: 0 0 11px; font-size: 12.5px; }
 
 .feitrij {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 2px 6px;
-  padding: 2px 0;
+  align-items: center;
+  gap: 1px 10px;
 }
 
+.feit { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0 4px; }
+.feit:has([aria-expanded="true"]) { flex: 1 0 100%; }
 .detail dt { color: var(--inkt-zacht); }
-.detail dd { margin: 0 10px 0 0; overflow-wrap: normal; }
-.detail dd:last-child { margin-right: 0; }
+.detail dd { margin: 0; overflow-wrap: anywhere; }
 
 .detail-stalen {
   display: flex;
@@ -1046,29 +1046,24 @@ body.kiesmodus .kaart-houder:has(.kaart-kies :checked) > .kaart {
 
 .detail-staal-keuze[hidden] { display: none; }
 .detail-staal-keuze .detail-staal { width: 30px; height: 30px; }
-.feitrij dd:has(.detail-stalen) { flex: 1; }
+.feit:has([aria-expanded="true"]) dd { flex: 1; }
 
 .opmerking-veld {
   width: 100%;
-  min-height: 48px;
-  padding: 7px 9px;
+  display: block;
+  min-height: 34px;
+  padding: 6px 9px;
   color: var(--inkt);
   font: inherit;
   font-size: 13px;
   background: var(--papier);
   border: 1px solid var(--lijn);
   border-radius: 8px;
-  resize: vertical;
+  resize: none;
+  field-sizing: content;
 }
 
 .opmerking-veld:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-
-.opmerking-zicht {
-  display: block;
-  margin-block-start: 0.25rem;
-  color: var(--inkt-zacht);
-  font-size: 0.78rem;
-}
 
 .bouwstempel {
   align-self: center;
@@ -1380,6 +1375,17 @@ body:has(.selectiebalk:not([hidden])) { padding-bottom: 56px; }
 
 .detail-info .tagrij + .tagrij,
 .judge-tags .tagrij + .tagrij { border-top: 1px solid var(--lijn); }
+
+.detail-info .tagbalk-knoppen:has(> .kind-chip) { gap: 3px; }
+.detail-info .tagknop.kind-chip {
+  flex: 1 1 24px;
+  width: auto;
+  max-width: 33px;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+#detail-opmerking { margin: 6px 0 8px; }
 
 .scale-page .familie-doek { border-radius: 4px; box-shadow: none; }
 

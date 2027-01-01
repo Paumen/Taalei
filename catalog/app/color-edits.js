@@ -1,5 +1,5 @@
 import { keyOf } from './feedback.mjs?v=7333a0179f';
-import { put, valueOf, valuesOf } from './feedback-store.js?v=b34ff6c682';
+import { put, valueOf, valuesOf } from './feedback-store.js?v=cc6fae55d6';
 
 const VERDICTS = ['partial', 'wrong'];
 const LABEL = { partial: 'partly wrong', wrong: 'wrong', add: 'proposed, not on the model' };

@@ -1,5 +1,5 @@
 import { keyOf } from './feedback.mjs?v=7333a0179f';
-import { put, valueOf } from './feedback-store.js?v=b34ff6c682';
+import { put, valueOf } from './feedback-store.js?v=cc6fae55d6';
 
 const SAVE_AFTER = 400;
 
@@ -19,29 +19,12 @@ export function renderCommentBox(container, model, { onChange: onEdit, readView 
   container.replaceChildren();
   container.classList.add('opmerking');
 
-  const head = document.createElement('span');
-  head.className = 'detail-keuze-kop';
-  head.textContent = 'Comment';
-
   const field = document.createElement('textarea');
   field.className = 'opmerking-veld';
-  field.rows = 2;
-  field.placeholder = 'What is off about this model, or what it still needs';
+  field.rows = 1;
+  field.placeholder = 'Comment: what is off or missing';
   field.value = commentOf(model);
   field.setAttribute('aria-label', `Comment on ${model.name}`);
-
-  // What the note will carry, so the angle recorded is never a surprise. It follows
-  // the last camera the reader drove, not wherever auto-rotate has spun to.
-  const hint = document.createElement('span');
-  hint.className = 'opmerking-zicht';
-  const showView = () => {
-    const view = readView?.();
-    hint.textContent = view
-      ? `records view ${view.view}${view.zoom && view.zoom !== 1 ? ` · ${view.zoom}× in` : ''}`
-      : '';
-    hint.hidden = !view;
-  };
-  showView();
 
   let timer = null;
   let typed = false;
@@ -60,11 +43,9 @@ export function renderCommentBox(container, model, { onChange: onEdit, readView 
     typed = true;
     clearTimeout(timer);
     timer = setTimeout(commit, SAVE_AFTER);
-    showView();
   });
   field.addEventListener('change', commit);
   field.addEventListener('blur', commit);
 
-  container.append(head, field, hint);
-  return { field, showView };
+  container.append(field);
 }

@@ -1,20 +1,20 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=ca19ba79b1';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=6ba70badf6';
 import { makeChipStrip, layoutChips, syncChips, showChipState, chipName, tagItems, nextState } from './chiprij.js?v=b003b93a5f';
-import { colorSwatches, setBands } from './color-edits.js?v=76fb875c52';
-import { renderCommentBox } from './comments.js?v=e14da0653a';
-import { isFlagged, setFlag } from './flags.js?v=200d0e08c9';
-import { setPageParts, downloadExtract, staged } from './extract.js?v=15d4dc1f9b';
-import { counts, clearAll, setCatalog } from './feedback-store.js?v=b34ff6c682';
-import { startSync, syncNote } from './sync.js?v=2f7e95c9b3';
+import { colorSwatches, setBands } from './color-edits.js?v=b060360697';
+import { renderCommentBox } from './comments.js?v=14eb41b179';
+import { isFlagged, setFlag } from './flags.js?v=9074c5fdc4';
+import { setPageParts, downloadExtract, staged } from './extract.js?v=2cdfde4988';
+import { counts, clearAll, setCatalog } from './feedback-store.js?v=cc6fae55d6';
+import { startSync, syncNote } from './sync.js?v=768e110c06';
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { loadWords, makeSearch } from './search.js?v=ee48b6d492';
+import { loadWords, makeSearch } from './search.js?v=1059596748';
 import {
   number, longest, kindParent, kindChain, dimensions, meta,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, TAG_TYPES, lintLevels, lintChecks, lintText, lintPlain, lintView,
   withParents, collectColors, hydrate, WORKFILES, modelUrl, flatMode, setLighting, wireMode, setWire,
   trackLook, viewOf, copyWithFeedback, readStore, writeStore,
-} from './shared.js?v=66d24ae33f';
-import './bouwstempel.js?v=f35fe65ff5';
+} from './shared.js?v=cb5fbffe4b';
+import './bouwstempel.js?v=ce24d613a6';
 
 const el = (sel) => document.querySelector(sel);
 
@@ -311,14 +311,12 @@ function linkViewers(before, after) {
 
 const mainViewer = () => el('#viewer model-viewer:last-of-type, #viewer .pane:last-child model-viewer');
 
-let onLook = null;
-
 function drawViewer(model) {
   const box = el('#viewer');
   if (box.dataset.id === model.id) return;
   box.dataset.id = model.id;
   const viewer = makeViewer(model, modelUrl(model));
-  trackLook(viewer, () => onLook?.());
+  trackLook(viewer);
   const before = listEntries.get(model.id)?.before;
   if (before) {
     const old = makeViewer(model, `../data/lists/${before}`);
@@ -376,7 +374,7 @@ function scaleDrawing(model) {
 }
 
 async function drawScale(model, canvas) {
-  const { drawFamily } = await import('./scale-draw.js?v=5e82a23e1e');
+  const { drawFamily } = await import('./scale-draw.js?v=4fe4062bcc');
   const scaleTag = (model.tags ?? []).find((t) => t.startsWith('scale-'));
   const own = (scaleTag && limits[`${model.kind} ${scaleTag}`]) ?? limits[model.kind] ?? {};
   const long = longest(model);
@@ -399,11 +397,10 @@ const originOf = (model) => {
 
 function noteBox(model) {
   const box = make('div');
-  const { showView } = renderCommentBox(box, model, {
+  renderCommentBox(box, model, {
     readView: () => viewOf(mainViewer()),
     onChange: () => touch(model.id),
   });
-  onLook = showView;
   return box;
 }
 
@@ -450,7 +447,6 @@ function drawControls() {
 
   el('#edit').hidden = sourceId !== 'catalog';
   el('#edit').setAttribute('aria-pressed', String(panel === 'edit'));
-  onLook = null;
   el('#panel').hidden = !panel;
   el('#panel').replaceChildren(...(panel === 'fix' ? fixPanel(model) : panel === 'edit' ? editPanel(model) : []));
 
