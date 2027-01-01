@@ -1810,7 +1810,7 @@
    ],
    "kitCheck": {
     "factor": 0.91,
-    "kinds": 117
+    "kinds": 116
    }
   },
   {
@@ -3471,8 +3471,8 @@
     }
    ],
    "kitCheck": {
-    "factor": 1.06,
-    "kinds": 45
+    "factor": 1.08,
+    "kinds": 44
    }
   },
   {
@@ -30702,7 +30702,7 @@
    "name": "Unit",
    "type": "kind",
    "description": "Wall piece covering one full module of the kit grid.",
-   "count": 311
+   "count": 314
   },
   {
    "id": "building-part-wall-unit-doorway",
@@ -34695,7 +34695,7 @@
    "name": "½×1 grid",
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 0.5 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
-   "count": 42,
+   "count": 45,
    "kinds": [
     "infra-route-tunnel",
     "infra-route-ramp",
@@ -145855,11 +145855,11 @@
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "wall-panelled-modular-half",
-   "hash": "bf06851f81",
-   "kind": "building-part-wall",
+   "hash": "cfdac9ea96",
+   "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
-    0.25,
+    0.501,
     0.075,
     1.005
    ],
@@ -145872,10 +145872,11 @@
    "vtx": 362,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
+   "minEdge": 0.007,
+   "minTube": 0.0047,
    "minWall": 0.0072,
-   "avgTri": 0.00695,
-   "anglePct": 91,
+   "avgTri": 0.01197,
+   "anglePct": 87,
    "pieces": 1,
    "vpt": 2.57,
    "cells": [
@@ -145888,10 +145889,18 @@
    ],
    "tags": [
     "ceramic-light",
+    "grid-0-5x1",
     "isa",
     "wood-dark"
    ],
-   "variant": "isa-bakery/wall-panelled"
+   "variant": "isa-bakery/wall-panelled",
+   "lint": [
+    {
+     "level": "error",
+     "check": "measures",
+     "text": "G27 minTube 0.0047 wants min 0.026"
+    }
+   ]
   },
   {
    "kit": "isa-bakery",
@@ -290319,11 +290328,11 @@
    "kit": "ken-town",
    "collection": "ken-village",
    "name": "wall-wood-arch",
-   "hash": "51437aad27",
-   "kind": "building-part-wall",
+   "hash": "090cf2f1cd",
+   "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
-    0.3,
+    0.5,
     0.1,
     1
    ],
@@ -290332,13 +290341,12 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 3308,
+   "bytes": 3372,
    "vtx": 64,
    "grounded": true,
    "minEdge": 0.068,
-   "minTube": 0.0679,
    "minWall": 0.0679,
-   "avgTri": 0.03292,
+   "avgTri": 0.04654,
    "anglePct": 100,
    "pieces": 3,
    "vpt": 2,
@@ -290353,6 +290361,7 @@
     "#ca9f6e"
    ],
    "tags": [
+    "grid-0-5x1",
     "ken",
     "metal-iron-dark",
     "wood-dark",
@@ -291107,11 +291116,11 @@
    "kit": "ken-town",
    "collection": "ken-village",
    "name": "wall-wood-side",
-   "hash": "b6df411ae7",
-   "kind": "building-part-wall",
+   "hash": "7e0358a18c",
+   "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
-    0.26,
+    0.5,
     0.1,
     1
    ],
@@ -291120,13 +291129,12 @@
    "mat": 1,
    "bands": 2,
    "calls": 1,
-   "bytes": 2772,
+   "bytes": 2832,
    "vtx": 44,
    "grounded": true,
    "minEdge": 0.05,
-   "minTube": 0.0499,
    "minWall": 0.0499,
-   "avgTri": 0.03663,
+   "avgTri": 0.05995,
    "anglePct": 100,
    "pieces": 2,
    "vpt": 2,
@@ -291139,6 +291147,7 @@
     "#ca9f6e"
    ],
    "tags": [
+    "grid-0-5x1",
     "ken",
     "wood-dark",
     "wood-light"
