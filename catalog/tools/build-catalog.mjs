@@ -508,8 +508,8 @@ for (const model of models) {
   else noBackface.push(model.id);
   const rest = own.filter((id) => !['kind', 'size'].includes(typeOf.get(id)));
   model.tags = rest;
-  const specialBand = own.includes('special') && specialReasons[model.id]?.match(/\b\d+,\d+\b/)?.[0];
-  if (specialBand) model.specialBand = specialBand;
+  const specialBands = own.includes('special') && specialReasons[model.id]?.match(/\b\d+,\d+\b/g);
+  if (specialBands) model.specialBands = specialBands;
 }
 if (noBackface.length) {
   console.warn(`! ${noBackface.length} workfiles have no current backface measure, run catalog/tools/backfaces.mjs first: ${noBackface.slice(0, 5).join(', ')}${noBackface.length > 5 ? ', …' : ''}`);
@@ -685,7 +685,7 @@ const rows = models.map((m) => {
     cells: m.cells.length ? m.cells : undefined,
     colors: m.colors.length ? m.colors : undefined,
     tags: m.tags,
-    specialBand: m.specialBand,
+    specialBands: m.specialBands,
     anim: m.animations,
     alpha: m.alpha || undefined,
     pbr: m.pbr || undefined,

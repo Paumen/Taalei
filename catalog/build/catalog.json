@@ -28793,7 +28793,7 @@
    "name": "Steel",
    "type": "material",
    "description": "Steel: blades, armour, tableware, tools, and painted or bare metal no other subtype fits.",
-   "count": 2654,
+   "count": 2657,
    "parent": "metal"
   },
   {
@@ -28833,7 +28833,7 @@
    "name": "Masonry light",
    "type": "material",
    "description": "Light stone someone has laid or hewn: walls, bricks, floors, columns, stairs, paving.",
-   "count": 409,
+   "count": 410,
    "parent": "stone"
   },
   {
@@ -28841,7 +28841,7 @@
    "name": "Masonry mid",
    "type": "material",
    "description": "Mid-grey stone someone has laid or hewn: walls, bricks, floors, columns, stairs, paving.",
-   "count": 1155,
+   "count": 1159,
    "parent": "stone"
   },
   {
@@ -28929,7 +28929,7 @@
    "name": "Ceramic light",
    "type": "material",
    "description": "Light fired clay: porcelain plates, cups, basins, white tiles.",
-   "count": 445,
+   "count": 451,
    "parent": "ceramic"
   },
   {
@@ -28937,7 +28937,7 @@
    "name": "Ceramic mid",
    "type": "material",
    "description": "Terracotta: flower pots, jugs, roof tiles.",
-   "count": 320,
+   "count": 316,
    "parent": "ceramic"
   },
   {
@@ -28977,7 +28977,7 @@
    "name": "Tinted glass",
    "type": "material",
    "description": "Tinted glass: sunglasses, ski goggles, tinted visors. Dark basalt, or hunter, sienna or amber for lens-colour variants.",
-   "count": 46,
+   "count": 57,
    "parent": "glass"
   },
   {
@@ -29024,7 +29024,7 @@
    "name": "Wood mid",
    "type": "material",
    "description": "Mid wood: barrels, kegs, buckets, crates, chests, furniture.",
-   "count": 1641,
+   "count": 1640,
    "parent": "wood"
   },
   {
@@ -29039,8 +29039,8 @@
    "id": "wood-painted",
    "name": "Wood painted",
    "type": "material",
-   "description": "Painted wood, only on kinds that list its colours: pencils, commercial buildings, the TNT barrel, wall clocks, shields and dressers.",
-   "count": 13,
+   "description": "Painted wood, only on kinds that list its colours: pencils, totems, commercial buildings, the TNT barrel, wall clocks, shields and dressers.",
+   "count": 20,
    "parent": "wood"
   },
   {
@@ -29048,7 +29048,7 @@
    "name": "Bark",
    "type": "material",
    "description": "The outside of a trunk, branch or root: trees, stumps, roots, logs.",
-   "count": 366,
+   "count": 367,
    "parent": "plant"
   },
   {
@@ -29065,6 +29065,14 @@
    "type": "material",
    "description": "Paper and parchment: books, scrolls, maps, labels.",
    "count": 367,
+   "parent": "paper"
+  },
+  {
+   "id": "paper-printed",
+   "name": "Paper printed",
+   "type": "material",
+   "description": "Printed or coloured paper, only on kinds that list its colours: pictures and piñatas.",
+   "count": 10,
    "parent": "paper"
   },
   {
@@ -29128,7 +29136,7 @@
    "name": "Cloth light",
    "type": "material",
    "description": "Light cloth: canvas, sails, bedding, bandages, shirts.",
-   "count": 452,
+   "count": 453,
    "parent": "textile-cloth"
   },
   {
@@ -29136,7 +29144,7 @@
    "name": "Cloth mid",
    "type": "material",
    "description": "Mid cloth: sacks, hessian, grips, wraps.",
-   "count": 202,
+   "count": 204,
    "parent": "textile-cloth"
   },
   {
@@ -29144,7 +29152,7 @@
    "name": "Cloth dark",
    "type": "material",
    "description": "Dark cloth: banners, upholstery, cushions, rugs, clothing.",
-   "count": 599,
+   "count": 611,
    "parent": "textile-cloth"
   },
   {
@@ -29175,7 +29183,7 @@
    "name": "Leather",
    "type": "material",
    "description": "Tanned hide: belts, straps, boots, bracers, quivers, bags, book covers.",
-   "count": 245,
+   "count": 251,
    "parent": "animal"
   },
   {
@@ -29230,7 +29238,7 @@
    "name": "Plastic",
    "type": "material",
    "description": "Moulded plastic: coolers, traffic cones, toys, casings, inflatables.",
-   "count": 1793,
+   "count": 1794,
    "parent": "polymer"
   },
   {
@@ -29253,8 +29261,8 @@
    "id": "special",
    "name": "Special",
    "type": "material",
-   "description": "A PO-approved joker: exempts one band on the model from one appendix A rule. The band and reason are recorded per model under reasons; a special without one is a finding.",
-   "count": 34
+   "description": "A PO-approved joker: exempts the bands its reason names from the colour rules. The bands and reason are recorded per model under reasons; a special without one is a finding.",
+   "count": 36
   },
   {
    "id": "special-liquid",
@@ -29268,7 +29276,7 @@
    "name": "Emissive",
    "type": "material",
    "description": "Lit and giving light: a burning flame, glowing lantern, lamp or beacon. Unlit holders carry fire or lamp only.",
-   "count": 319
+   "count": 320
   },
   {
    "id": "special-food",
@@ -34282,7 +34290,7 @@
    "name": "Modern tech",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, or with a kind under kinds or under a kind whose description starts with \"Power: always\"; the models list holds the rest by hand.",
-   "count": 2334
+   "count": 2335
   },
   {
    "id": "storeys-0-5",
@@ -43114,7 +43122,9 @@
     "scale-big",
     "special"
    ],
-   "specialBand": "1,1",
+   "specialBands": [
+    "1,1"
+   ],
    "thickRel": 1.35
   },
   {
@@ -44122,6 +44132,7 @@
    ],
    "tags": [
     "3dm",
+    "glass-tinted",
     "metal-iron-dark",
     "metal-steel",
     "modern"
@@ -89418,7 +89429,7 @@
     "stone-masonry-mid"
    ],
    "variant": "fs-temple/wall-straight-door",
-   "thickRel": 1.71
+   "thickRel": 1.7
   },
   {
    "kit": "fs-temple",
@@ -95578,7 +95589,7 @@
     "metal-iron-mid",
     "wood-dark"
    ],
-   "thickRel": 1.29
+   "thickRel": 1.28
   },
   {
    "kit": "fs-town",
@@ -95620,7 +95631,7 @@
     "metal-iron-dark",
     "wood-mid"
    ],
-   "thickRel": 1.19
+   "thickRel": 1.18
   },
   {
    "kit": "fs-town",
@@ -98349,7 +98360,7 @@
    "tags": [
     "fs",
     "grid-0-5x0-5",
-    "special"
+    "stone-masonry-light"
    ],
    "thickRel": 2.81
   },
@@ -104415,7 +104426,7 @@
   {
    "kit": "grab3d",
    "name": "basket-weaving",
-   "hash": "ba44a3e823",
+   "hash": "4eb9a60354",
    "kind": "container-carried-basket",
    "size": "m",
    "wdh": [
@@ -104443,14 +104454,14 @@
    "cells": [
     "1,0",
     "5,2",
+    "14,3",
     "8,0",
-    "4,2",
     "3,1"
    ],
    "colors": [
-    "#1564a4",
     "#66852a",
     "#7b3425",
+    "#88735f",
     "#9e6d44",
     "#dbd0b5"
    ],
@@ -104458,6 +104469,7 @@
     "grab",
     "textile-cloth-dark",
     "textile-cloth-light",
+    "textile-cloth-mid",
     "wood-mid"
    ],
    "thickRel": 1.98
@@ -107995,7 +108007,7 @@
   {
    "kit": "grab3d",
    "name": "clothes-rack",
-   "hash": "9c6b5ad1b7",
+   "hash": "e52b6333a4",
    "kind": "householdfurnishing-furniture-storage-rack-coat",
    "size": "l",
    "wdh": [
@@ -108023,21 +108035,23 @@
    "cells": [
     "1,0",
     "6,0",
-    "3,1",
+    "5,2",
     "8,0",
-    "4,2"
+    "3,0"
    ],
    "colors": [
-    "#1564a4",
-    "#66852a",
+    "#52301e",
     "#7b3425",
     "#9e6d44",
+    "#dbd0b5",
     "#f1a63b"
    ],
    "tags": [
     "grab",
+    "leather",
     "metal-gold",
     "textile-cloth-dark",
+    "textile-cloth-light",
     "wood-mid"
    ],
    "thickRel": 0.75
@@ -128875,6 +128889,7 @@
    "tags": [
     "ct",
     "mounted",
+    "paper-printed",
     "textile-cloth-light",
     "wood-mid"
    ],
@@ -138146,7 +138161,7 @@
    "kit": "isa-bathroom",
    "collection": "isa-tt",
    "name": "wall-tiled-corner-in",
-   "hash": "b9f76e59d2",
+   "hash": "936d3d409a",
    "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
@@ -138172,15 +138187,16 @@
    "vpt": 1.7,
    "cells": [
     "5,2",
-    "5,0"
+    "14,3"
    ],
    "colors": [
-    "#c8714b",
+    "#88735f",
     "#dbd0b5"
    ],
    "tags": [
-    "ceramic-mid",
-    "isa"
+    "ceramic-light",
+    "isa",
+    "stone-masonry-mid"
    ],
    "variant": "isa-bathroom/wall-tiled",
    "thickRel": 1.47
@@ -138189,7 +138205,7 @@
    "kit": "isa-bathroom",
    "collection": "isa-tt",
    "name": "wall-tiled-corner-out",
-   "hash": "4325b2ad7d",
+   "hash": "0725343c01",
    "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
@@ -138215,15 +138231,16 @@
    "vpt": 1.69,
    "cells": [
     "5,2",
-    "5,0"
+    "14,3"
    ],
    "colors": [
-    "#c8714b",
+    "#88735f",
     "#dbd0b5"
    ],
    "tags": [
-    "ceramic-mid",
-    "isa"
+    "ceramic-light",
+    "isa",
+    "stone-masonry-mid"
    ],
    "variant": "isa-bathroom/wall-tiled",
    "thickRel": 1.47
@@ -138282,7 +138299,7 @@
    "kit": "isa-bathroom",
    "collection": "isa-tt",
    "name": "wall-tiled-window",
-   "hash": "aae000589d",
+   "hash": "087f278881",
    "kind": "building-part-wall-unit-window",
    "size": "l",
    "wdh": [
@@ -138309,22 +138326,23 @@
    "pieces": 7,
    "vpt": 1.7,
    "cells": [
-    "5,0",
+    "14,3",
     "5,2",
     "1,0",
     "3,2"
    ],
    "colors": [
+    "#88735f",
     "#9e6d44",
     "#b5d5e3",
-    "#c8714b",
     "#dbd0b5"
    ],
    "tags": [
-    "ceramic-mid",
+    "ceramic-light",
     "glass-clear",
     "grid-0-5x1",
     "isa",
+    "stone-masonry-mid",
     "wood-mid"
    ],
    "thickRel": 1.42
@@ -138333,7 +138351,7 @@
    "kit": "isa-bathroom",
    "collection": "isa-tt",
    "name": "wall-tiled",
-   "hash": "605e5996a2",
+   "hash": "b5551ef746",
    "kind": "building-part-wall-unit",
    "size": "l",
    "wdh": [
@@ -138359,16 +138377,17 @@
    "vpt": 1.7,
    "cells": [
     "5,2",
-    "5,0"
+    "14,3"
    ],
    "colors": [
-    "#c8714b",
+    "#88735f",
     "#dbd0b5"
    ],
    "tags": [
-    "ceramic-mid",
+    "ceramic-light",
     "grid-0-5x1",
-    "isa"
+    "isa",
+    "stone-masonry-mid"
    ],
    "variant": "isa-bathroom/wall-tiled",
    "thickRel": 1.57
@@ -157334,7 +157353,9 @@
     "metal-steel",
     "special"
    ],
-   "specialBand": "8,0"
+   "specialBands": [
+    "8,0"
+   ]
   },
   {
    "kit": "kay-city",
@@ -159281,7 +159302,8 @@
    ],
    "tags": [
     "kay",
-    "paper-sheet"
+    "paper-sheet",
+    "textile-cloth-dark"
    ],
    "variant": "kay-dun-1/book-2",
    "recolourOf": "kay-dun-1/book-2",
@@ -174276,7 +174298,9 @@
     "special-food",
     "wood-mid"
    ],
-   "specialBand": "6,0",
+   "specialBands": [
+    "6,0"
+   ],
    "variant": "kay-food/crate-steak",
    "thickRel": 1.04
   },
@@ -182732,6 +182756,7 @@
    "tags": [
     "kay",
     "mounted",
+    "paper-printed",
     "paper-sheet",
     "wood-mid"
    ],
@@ -182781,6 +182806,7 @@
    "tags": [
     "kay",
     "mounted",
+    "paper-printed",
     "paper-sheet",
     "wood-mid"
    ],
@@ -182830,6 +182856,7 @@
    "tags": [
     "kay",
     "mounted",
+    "paper-printed",
     "paper-sheet",
     "wood-mid"
    ],
@@ -182879,6 +182906,7 @@
    "tags": [
     "kay",
     "mounted",
+    "paper-printed",
     "paper-sheet",
     "wood-mid"
    ],
@@ -183025,6 +183053,7 @@
    ],
    "tags": [
     "kay",
+    "paper-printed",
     "paper-sheet",
     "wood-mid"
    ],
@@ -183073,6 +183102,7 @@
    ],
    "tags": [
     "kay",
+    "paper-printed",
     "paper-sheet",
     "wood-mid"
    ],
@@ -186734,7 +186764,9 @@
     "wood-dark",
     "wood-mid"
    ],
-   "specialBand": "3,2",
+   "specialBands": [
+    "3,2"
+   ],
    "anim": [
     "SmokeLoop"
    ],
@@ -186806,7 +186838,9 @@
     "wood-dark",
     "wood-mid"
    ],
-   "specialBand": "3,2",
+   "specialBands": [
+    "3,2"
+   ],
    "variant": "kay-hexagon/blacksmith-anim",
    "thickRel": 1
   },
@@ -195574,7 +195608,7 @@
   {
    "kit": "kay-mixed",
    "name": "comic-box-filled",
-   "hash": "639acf2e11",
+   "hash": "b21b9848d3",
    "kind": "container-bulkcontainer-box-crate-cardboard",
    "size": "s",
    "wdh": [
@@ -196505,6 +196539,7 @@
    ],
    "tags": [
     "kay",
+    "paper-printed",
     "paper-sheet"
    ],
    "thickRel": 1.03
@@ -200729,7 +200764,9 @@
     "paper-sheet",
     "special"
    ],
-   "specialBand": "8,0",
+   "specialBands": [
+    "8,0"
+   ],
    "thickRel": 1.28
   },
   {
@@ -206101,7 +206138,11 @@
    "tags": [
     "bone",
     "kay",
+    "special",
     "textile-cloth-dark"
+   ],
+   "specialBands": [
+    "14,3"
    ],
    "thickRel": 1.14,
    "mark": [
@@ -209116,6 +209157,7 @@
     "#7a8491"
    ],
    "tags": [
+    "glass-tinted",
     "kay",
     "metal-steel",
     "modern",
@@ -209160,6 +209202,7 @@
     "#7a8491"
    ],
    "tags": [
+    "glass-tinted",
     "kay",
     "metal-steel",
     "modern",
@@ -212551,7 +212594,7 @@
    "kit": "kay-tools",
    "collection": "kay-rpg",
    "name": "map-rolled",
-   "hash": "715974b253",
+   "hash": "64e315a288",
    "kind": "writing-document-scroll-rolled",
    "size": "s",
    "wdh": [
@@ -212578,10 +212621,10 @@
    "vpt": 0.87,
    "cells": [
     "5,2",
-    "4,2"
+    "8,0"
    ],
    "colors": [
-    "#1564a4",
+    "#7b3425",
     "#dbd0b5"
    ],
    "tags": [
@@ -212589,7 +212632,8 @@
     "kay",
     "paper-sheet",
     "pirate",
-    "sailing"
+    "sailing",
+    "textile-cloth-dark"
    ]
   },
   {
@@ -212724,10 +212768,9 @@
    "tags": [
     "kay",
     "metal-steel",
-    "special",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
-   "specialBand": "6,0",
    "variant": "kay-tools/pencil-long",
    "thickRel": 1.01
   },
@@ -212777,10 +212820,9 @@
    "tags": [
     "kay",
     "metal-steel",
-    "special",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
-   "specialBand": "6,0",
    "variant": "kay-tools/pencil-long",
    "thickRel": 0.87
   },
@@ -212825,10 +212867,9 @@
    ],
    "tags": [
     "kay",
-    "special",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
-   "specialBand": "6,0",
    "variant": "kay-tools/pencil-long",
    "thickRel": 1.09
   },
@@ -212873,10 +212914,9 @@
    ],
    "tags": [
     "kay",
-    "special",
-    "wood-light"
+    "wood-light",
+    "wood-painted"
    ],
-   "specialBand": "6,0",
    "variant": "kay-tools/pencil-long",
    "thickRel": 0.92
   },
@@ -213495,7 +213535,9 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "specialBand": "6,1",
+   "specialBands": [
+    "6,1"
+   ],
    "variant": "kay-tools/torch",
    "thickRel": 2.24
   },
@@ -214403,8 +214445,12 @@
    "tags": [
     "kay",
     "metal-steel",
+    "special",
     "textile-cloth-mid",
     "wood-dark"
+   ],
+   "specialBands": [
+    "4,2"
    ],
    "thickRel": 0.4,
    "lint": [
@@ -214715,7 +214761,11 @@
    ],
    "tags": [
     "kay",
-    "metal-steel"
+    "metal-steel",
+    "special"
+   ],
+   "specialBands": [
+    "4,2"
    ],
    "variant": "kay-weapons/katana",
    "thickRel": 0.95
@@ -214899,8 +214949,12 @@
    "tags": [
     "kay",
     "metal-steel",
+    "special",
     "textile-cloth-mid",
     "wood-dark"
+   ],
+   "specialBands": [
+    "4,2"
    ],
    "thickRel": 1.77
   },
@@ -218320,6 +218374,9 @@
    "tags": [
     "ken",
     "special"
+   ],
+   "specialBands": [
+    "5,2"
    ],
    "thickRel": 1.13
   },
@@ -232308,7 +232365,7 @@
   {
    "kit": "ken-food",
    "name": "chopsticks",
-   "hash": "f082e941b3",
+   "hash": "61ad92e4fd",
    "kind": "handheldtool-utensil-cutlery-chopsticks",
    "size": "s",
    "wdh": [
@@ -232326,11 +232383,11 @@
    "grounded": true,
    "centered": true,
    "minEdge": 0.004,
-   "minTube": 0.0084,
+   "minTube": 0.0085,
    "minWall": 0.0062,
    "thick": 0.8296,
    "avgTri": 0.00015,
-   "anglePct": 100,
+   "anglePct": 96,
    "pieces": 1,
    "vpt": 1.78,
    "cells": [
@@ -238493,33 +238550,31 @@
   {
    "kit": "ken-furniture",
    "name": "door-front",
-   "hash": "231da1cd3a",
+   "hash": "b7122ddff2",
    "kind": "building-part-wall-door-single",
    "size": "l",
    "wdh": [
-    0.493,
+    0.432,
     0.205,
-    0.828
+    0.805
    ],
-   "tris": 376,
-   "tpu": 927,
+   "tris": 358,
+   "tpu": 908,
    "mat": 1,
-   "bands": 4,
+   "bands": 3,
    "calls": 1,
    "bytes": 14720,
    "vtx": 345,
    "grounded": true,
    "centered": true,
    "minEdge": 0.005,
-   "minTube": 0.0375,
    "minWall": 0.0311,
-   "thick": 0.0926,
-   "avgTri": 0.00365,
-   "anglePct": 87,
-   "pieces": 10,
-   "vpt": 0.92,
+   "thick": 0.0991,
+   "avgTri": 0.00263,
+   "anglePct": 88,
+   "pieces": 9,
+   "vpt": 0.96,
    "cells": [
-    "5,2",
     "6,1",
     "3,2",
     "15,3"
@@ -238527,8 +238582,7 @@
    "colors": [
     "#3a3e4b",
     "#7a8491",
-    "#b5d5e3",
-    "#dbd0b5"
+    "#b5d5e3"
    ],
    "tags": [
     "glass-clear",
@@ -238536,7 +238590,7 @@
     "metal-iron-dark"
    ],
    "variant": "ken-furniture/door",
-   "thickRel": 0.94
+   "thickRel": 1.01
   },
   {
    "kit": "ken-furniture",
@@ -249896,6 +249950,7 @@
     "#7a8491"
    ],
    "tags": [
+    "glass-tinted",
     "ken",
     "metal-iron-dark",
     "metal-steel",
@@ -249944,6 +249999,7 @@
     "#7a8491"
    ],
    "tags": [
+    "glass-tinted",
     "ken",
     "metal-iron-dark",
     "metal-steel",
@@ -249992,6 +250048,7 @@
     "#7a8491"
    ],
    "tags": [
+    "glass-tinted",
     "ken",
     "metal-iron-dark",
     "metal-steel",
@@ -250040,6 +250097,7 @@
     "#7a8491"
    ],
    "tags": [
+    "glass-tinted",
     "ken",
     "metal-iron-dark",
     "metal-steel",
@@ -250088,6 +250146,7 @@
     "#7a8491"
    ],
    "tags": [
+    "glass-tinted",
     "ken",
     "metal-iron-dark",
     "metal-steel",
@@ -252357,7 +252416,7 @@
     "wood-mid"
    ],
    "variant": "ken-modular/door-glass",
-   "thickRel": 1.35
+   "thickRel": 1.34
   },
   {
    "kit": "ken-modular",
@@ -258654,11 +258713,9 @@
     "ken",
     "pirate",
     "sailing",
-    "special",
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "specialBand": "6,1",
    "variant": "ken-pirate/mast",
    "mark": [
     "centered"
@@ -259191,7 +259248,9 @@
     "special",
     "tba"
    ],
-   "specialBand": "1,1",
+   "specialBands": [
+    "1,1"
+   ],
    "variant": "ken-pirate/ship-ghost",
    "thickRel": 0.6
   },
@@ -259352,6 +259411,7 @@
     "pirate",
     "sailing",
     "tba",
+    "textile-cloth-dark",
     "textile-cloth-light",
     "wood-dark",
     "wood-mid"
@@ -259408,6 +259468,7 @@
     "pirate",
     "sailing",
     "tba",
+    "textile-cloth-dark",
     "textile-cloth-light",
     "wood-dark",
     "wood-mid"
@@ -259463,6 +259524,7 @@
     "pirate",
     "sailing",
     "tba",
+    "textile-cloth-dark",
     "textile-cloth-light",
     "wood-dark",
     "wood-mid"
@@ -264692,7 +264754,7 @@
   {
    "kit": "ken-racing",
    "name": "flag-b",
-   "hash": "7414860921",
+   "hash": "3ab1a28730",
    "kind": "infra-marker-flag",
    "size": "xl",
    "wdh": [
@@ -264719,17 +264781,18 @@
    "vpt": 1.22,
    "cells": [
     "1,1",
-    "5,2",
+    "15,3",
     "6,1"
    ],
    "colors": [
     "#21552a",
     "#3a3e4b",
-    "#dbd0b5"
+    "#7a8491"
    ],
    "tags": [
     "ken",
     "metal-iron-dark",
+    "metal-steel",
     "scale-big",
     "textile-cloth-dark"
    ],
@@ -264838,7 +264901,7 @@
   {
    "kit": "ken-racing",
    "name": "flag-tankco",
-   "hash": "7353e56da3",
+   "hash": "b8cb5a133c",
    "kind": "infra-marker-flag",
    "size": "xl",
    "wdh": [
@@ -264864,18 +264927,19 @@
    "pieces": 2,
    "vpt": 1.22,
    "cells": [
-    "13,3",
     "5,2",
+    "15,3",
     "6,1"
    ],
    "colors": [
     "#3a3e4b",
-    "#59534e",
+    "#7a8491",
     "#dbd0b5"
    ],
    "tags": [
     "ken",
     "metal-iron-dark",
+    "metal-steel",
     "scale-big",
     "textile-cloth-light"
    ],
@@ -264886,7 +264950,7 @@
   {
    "kit": "ken-racing",
    "name": "flag",
-   "hash": "a9bbee5af7",
+   "hash": "21b00c939a",
    "kind": "infra-marker-flag",
    "size": "xl",
    "wdh": [
@@ -264913,17 +264977,18 @@
    "vpt": 1.22,
    "cells": [
     "8,0",
-    "5,2",
+    "15,3",
     "6,1"
    ],
    "colors": [
     "#3a3e4b",
-    "#7b3425",
-    "#dbd0b5"
+    "#7a8491",
+    "#7b3425"
    ],
    "tags": [
     "ken",
     "metal-iron-dark",
+    "metal-steel",
     "scale-big",
     "textile-cloth-dark"
    ],
@@ -271836,6 +271901,8 @@
     "grid-1x1",
     "ken",
     "metal-steel",
+    "modern",
+    "plastic",
     "space"
    ],
    "thickRel": 0.54
@@ -306969,6 +307036,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "ceramic-light",
     "lpa",
     "metal-steel",
     "mounted"
@@ -307011,6 +307079,7 @@
     "#dbd0b5"
    ],
    "tags": [
+    "ceramic-light",
     "lpa",
     "metal-steel",
     "mounted"
@@ -312826,7 +312895,7 @@
     "wood-dark"
    ],
    "variant": "lpa-west/door-1",
-   "thickRel": 0.58
+   "thickRel": 0.57
   },
   {
    "kit": "lpa-west",
@@ -315738,6 +315807,7 @@
     "lpa",
     "metal-iron-dark",
     "scale-big",
+    "textile-cloth-dark",
     "wood-dark"
    ],
    "thickRel": 1.14
@@ -323556,7 +323626,7 @@
   {
    "kit": "m3-base",
    "name": "cigarette-packet",
-   "hash": "922032e52c",
+   "hash": "0e6a234c12",
    "kind": "nondurable-nonfood-fire",
    "size": "xs",
    "wdh": [
@@ -323569,8 +323639,8 @@
    "mat": 1,
    "bands": 3,
    "calls": 1,
-   "bytes": 36380,
-   "vtx": 1264,
+   "bytes": 36476,
+   "vtx": 1268,
    "grounded": true,
    "centered": true,
    "minEdge": 0.001,
@@ -323579,11 +323649,11 @@
    "avgTri": 0.00016,
    "anglePct": 79,
    "pieces": 24,
-   "vpt": 1.71,
+   "vpt": 1.72,
    "cells": [
-    "8,0",
     "5,2",
-    "0,0"
+    "0,0",
+    "8,0"
    ],
    "colors": [
     "#7b3425",
@@ -327648,7 +327718,7 @@
     "wood-mid"
    ],
    "variant": "m3-base/door-1",
-   "thickRel": 0.93
+   "thickRel": 0.92
   },
   {
    "kit": "m3-base",
@@ -337515,7 +337585,7 @@
   {
    "kit": "m3-base",
    "name": "lightbulb",
-   "hash": "e0833e4cdb",
+   "hash": "ad852947e2",
    "kind": "nondurable-nonfood",
    "size": "s",
    "wdh": [
@@ -337525,10 +337595,10 @@
    ],
    "tris": 710,
    "tpu": 2070,
-   "mat": 1,
+   "mat": 2,
    "bands": 2,
-   "calls": 1,
-   "bytes": 18584,
+   "calls": 2,
+   "bytes": 18984,
    "vtx": 531,
    "grounded": true,
    "centered": true,
@@ -337541,16 +337611,17 @@
    "vpt": 0.75,
    "cells": [
     "15,3",
-    "5,2"
+    "6,0"
    ],
    "colors": [
     "#7a8491",
-    "#dbd0b5"
+    "#f1a63b"
    ],
    "tags": [
     "m3",
     "metal-steel",
     "modern",
+    "special-emissive",
     "tba"
    ],
    "thickRel": 1.13
@@ -343718,6 +343789,7 @@
    "tags": [
     "m3",
     "mounted",
+    "paper-printed",
     "paper-sheet"
    ],
    "thickRel": 0.67
@@ -350169,7 +350241,7 @@
   {
    "kit": "m3-base",
    "name": "sticky-note-pad",
-   "hash": "9b89d346ec",
+   "hash": "ba66a0834c",
    "kind": "writing-supplies-office",
    "size": "xs",
    "wdh": [
@@ -350180,7 +350252,7 @@
    "tris": 84,
    "tpu": 245,
    "mat": 1,
-   "bands": 2,
+   "bands": 1,
    "calls": 1,
    "bytes": 5044,
    "vtx": 120,
@@ -350194,12 +350266,10 @@
    "pieces": 3,
    "vpt": 1.43,
    "cells": [
-    "6,0",
     "5,2"
    ],
    "colors": [
-    "#dbd0b5",
-    "#f1a63b"
+    "#dbd0b5"
    ],
    "tags": [
     "m3",
@@ -350210,7 +350280,7 @@
   {
    "kit": "m3-base",
    "name": "sticky-note",
-   "hash": "22c1c81301",
+   "hash": "ba91139e4f",
    "kind": "writing-supplies-office",
    "size": "xs",
    "wdh": [
@@ -350221,7 +350291,7 @@
    "tris": 44,
    "tpu": 128,
    "mat": 1,
-   "bands": 2,
+   "bands": 1,
    "calls": 1,
    "bytes": 3244,
    "vtx": 56,
@@ -350235,12 +350305,10 @@
    "pieces": 1,
    "vpt": 1.27,
    "cells": [
-    "5,2",
-    "6,0"
+    "5,2"
    ],
    "colors": [
-    "#dbd0b5",
-    "#f1a63b"
+    "#dbd0b5"
    ],
    "tags": [
     "m3",
@@ -358166,7 +358234,7 @@
     "wood-dark"
    ],
    "variant": "medieval-forge/door-1",
-   "thickRel": 0.73
+   "thickRel": 0.72
   },
   {
    "kit": "medieval-forge",
@@ -359348,7 +359416,7 @@
   {
    "kit": "mint",
    "name": "african-wood-mask",
-   "hash": "e7a3e52fb9",
+   "hash": "9f63048502",
    "kind": "actor-worn-apparel-headgear",
    "size": "m",
    "wdh": [
@@ -365409,6 +365477,7 @@
    ],
    "tags": [
     "mint",
+    "paper-printed",
     "paper-sheet"
    ],
    "thickRel": 0.82
@@ -394438,7 +394507,7 @@
      }
     }
    ],
-   "thickRel": 0.81,
+   "thickRel": 0.8,
    "lint": [
     {
      "level": "warning",
@@ -396750,7 +396819,7 @@
     "qua",
     "wood-dark"
    ],
-   "thickRel": 1.33
+   "thickRel": 1.32
   },
   {
    "kit": "quat-interior",
@@ -401708,7 +401777,9 @@
     "qua",
     "special"
    ],
-   "specialBand": "5,2",
+   "specialBands": [
+    "5,2"
+   ],
    "thickRel": 1.17
   },
   {
@@ -414740,7 +414811,8 @@
    ],
    "tags": [
     "paper-sheet",
-    "qua"
+    "qua",
+    "textile-cloth-dark"
    ],
    "variant": "quat-props/book-7",
    "thickRel": 1.03
@@ -416384,7 +416456,7 @@
   {
    "kit": "quat-props",
    "name": "scroll-1",
-   "hash": "c4df251f14",
+   "hash": "d1f549ea2c",
    "kind": "writing-document-scroll-rolled",
    "size": "s",
    "wdh": [
@@ -416410,13 +416482,14 @@
    "vpt": 0.98,
    "cells": [
     "5,2",
-    "1,1"
+    "3,0"
    ],
    "colors": [
-    "#21552a",
+    "#52301e",
     "#dbd0b5"
    ],
    "tags": [
+    "leather",
     "paper-sheet",
     "qua",
     "robin-hood",
@@ -432798,6 +432871,7 @@
     "#7a8491"
    ],
    "tags": [
+    "glass-tinted",
     "metal-steel",
     "modern",
     "qua",
@@ -432843,6 +432917,7 @@
     "#7a8491"
    ],
    "tags": [
+    "glass-tinted",
     "metal-steel",
     "modern",
     "qua",
@@ -432887,6 +432962,7 @@
     "#7a8491"
    ],
    "tags": [
+    "glass-tinted",
     "metal-steel",
     "modern",
     "qua",
@@ -433320,7 +433396,11 @@
    "tags": [
     "metal-steel",
     "qua",
+    "special",
     "wood-light"
+   ],
+   "specialBands": [
+    "8,0"
    ],
    "thickRel": 0.9
   },
@@ -434312,14 +434392,18 @@
    ],
    "tags": [
     "qua",
+    "special",
     "wood-light"
+   ],
+   "specialBands": [
+    "8,0"
    ],
    "variant": "quat-survival/match"
   },
   {
    "kit": "quat-survival",
    "name": "matchbox",
-   "hash": "3af648fb84",
+   "hash": "cf77016fd7",
    "kind": "nondurable-nonfood-fire",
    "size": "xs",
    "wdh": [
@@ -434330,7 +434414,7 @@
    "tris": 256,
    "tpu": 746,
    "mat": 1,
-   "bands": 4,
+   "bands": 3,
    "calls": 1,
    "bytes": 12892,
    "vtx": 408,
@@ -434344,16 +434428,14 @@
    "pieces": 8,
    "vpt": 1.59,
    "cells": [
-    "6,0",
+    "0,0",
     "8,0",
-    "1,0",
-    "0,0"
+    "1,0"
    ],
    "colors": [
     "#7b3425",
     "#9e6d44",
-    "#ca9f6e",
-    "#f1a63b"
+    "#ca9f6e"
    ],
    "tags": [
     "paper-cardboard",
@@ -437059,7 +437141,9 @@
     "special",
     "textile-cloth-light"
    ],
-   "specialBand": "13,3",
+   "specialBands": [
+    "13,3"
+   ],
    "anim": [
     "Assembly_End",
     "Assembly_Loop",
@@ -437224,7 +437308,9 @@
     "special",
     "textile-cloth-light"
    ],
-   "specialBand": "5,2",
+   "specialBands": [
+    "5,2"
+   ],
    "anim": [
     "Assembly_End",
     "Assembly_Loop",
@@ -446919,7 +447005,7 @@
   {
    "kit": "rgp-asia",
    "name": "hand-fan",
-   "hash": "5a00031b5b",
+   "hash": "110b0f7794",
    "kind": "actor-worn",
    "size": "s",
    "wdh": [
@@ -446946,13 +447032,13 @@
    "vpt": 1.61,
    "cells": [
     "2,0",
-    "4,2",
+    "8,0",
     "5,2",
     "6,0"
    ],
    "colors": [
-    "#1564a4",
     "#713e14",
+    "#7b3425",
     "#dbd0b5",
     "#f1a63b"
    ],
@@ -446961,6 +447047,7 @@
     "metal-gold",
     "paper-sheet",
     "rgp",
+    "textile-cloth-dark",
     "wood-dark"
    ],
    "thickRel": 0.91
@@ -460979,7 +461066,9 @@
     "rgp",
     "special"
    ],
-   "specialBand": "13,3",
+   "specialBands": [
+    "13,3"
+   ],
    "thickRel": 0.32,
    "lint": [
     {
@@ -461173,7 +461262,9 @@
     "textile-cloth-dark",
     "wood-dark"
    ],
-   "specialBand": "1,1",
+   "specialBands": [
+    "1,1"
+   ],
    "thickRel": 0.35
   },
   {
@@ -467972,7 +468063,9 @@
     "sq",
     "tba"
    ],
-   "specialBand": "5,2",
+   "specialBands": [
+    "5,2"
+   ],
    "thickRel": 1.65
   },
   {
@@ -480382,7 +480475,8 @@
    ],
    "tags": [
     "paper-sheet",
-    "sty"
+    "sty",
+    "textile-cloth-dark"
    ],
    "variant": "styloo-school/book",
    "recolourOf": "styloo-school/book",
@@ -481264,8 +481358,12 @@
    "tags": [
     "mounted",
     "scale-big",
+    "special",
     "sty",
     "wood-mid"
+   ],
+   "specialBands": [
+    "1,1"
    ],
    "variant": "styloo-school/chalkboard",
    "thickRel": 1.63
@@ -481308,8 +481406,12 @@
    ],
    "tags": [
     "mounted",
+    "special",
     "sty",
     "wood-mid"
+   ],
+   "specialBands": [
+    "1,1"
    ],
    "variant": "styloo-school/chalkboard",
    "thickRel": 0.81
@@ -484563,7 +484665,7 @@
   {
    "kit": "styloo-school",
    "name": "sticky-notes",
-   "hash": "46676dd248",
+   "hash": "f75092e02e",
    "kind": "writing-supplies-office",
    "size": "xs",
    "wdh": [
@@ -484574,7 +484676,7 @@
    "tris": 48,
    "tpu": 140,
    "mat": 1,
-   "bands": 2,
+   "bands": 1,
    "calls": 1,
    "bytes": 3612,
    "vtx": 72,
@@ -484588,12 +484690,10 @@
    "pieces": 2,
    "vpt": 1.5,
    "cells": [
-    "6,0",
     "5,2"
    ],
    "colors": [
-    "#dbd0b5",
-    "#f1a63b"
+    "#dbd0b5"
    ],
    "tags": [
     "paper-sheet",
@@ -488848,7 +488948,12 @@
    ],
    "tags": [
     "shell",
+    "special",
     "taalei"
+   ],
+   "specialBands": [
+    "15,3",
+    "6,1"
    ],
    "thickRel": 0.6
   },
@@ -491138,7 +491243,9 @@
     "taalei",
     "textile-cloth-dark"
    ],
-   "specialBand": "13,3",
+   "specialBands": [
+    "13,3"
+   ],
    "thickRel": 1.23
   },
   {
@@ -491239,9 +491346,13 @@
     "bone",
     "hero",
     "metal-gold",
+    "special",
     "taalei",
     "tba",
     "wood-light"
+   ],
+   "specialBands": [
+    "6,1"
    ],
    "variant": "taalei-kit/grand-piano"
   },
@@ -494423,7 +494534,11 @@
    ],
    "tags": [
     "metal-gold",
+    "special",
     "taalei"
+   ],
+   "specialBands": [
+    "6,1"
    ],
    "variant": "taalei-kit/piano-bench-1"
   },
@@ -498706,7 +498821,7 @@
   {
    "kit": "taalei-kit",
    "name": "tipi-2",
-   "hash": "6fefb2b660",
+   "hash": "4438acadab",
    "kind": "portable-canopy-tent",
    "size": "xl",
    "wdh": [
@@ -498734,13 +498849,13 @@
    "cells": [
     "2,0",
     "14,2",
-    "4,2",
+    "14,3",
     "5,2",
     "6,0"
    ],
    "colors": [
-    "#1564a4",
     "#713e14",
+    "#88735f",
     "#907a66",
     "#dbd0b5",
     "#f1a63b"
@@ -498748,6 +498863,7 @@
    "tags": [
     "taalei",
     "textile-cloth-light",
+    "textile-cloth-mid",
     "textile-rope",
     "wood-dark"
    ],
@@ -498797,6 +498913,7 @@
     "#f1a63b"
    ],
    "tags": [
+    "leather",
     "taalei",
     "textile-cloth-light",
     "textile-rope",
@@ -498808,7 +498925,7 @@
   {
    "kit": "taalei-kit",
    "name": "tipi-4",
-   "hash": "d594dbafd3",
+   "hash": "c6cec40ad6",
    "kind": "portable-canopy-tent",
    "size": "xl",
    "wdh": [
@@ -498836,18 +498953,19 @@
    "cells": [
     "2,0",
     "14,2",
-    "1,1",
+    "3,0",
     "5,2",
     "5,0"
    ],
    "colors": [
-    "#21552a",
+    "#52301e",
     "#713e14",
     "#907a66",
     "#c8714b",
     "#dbd0b5"
    ],
    "tags": [
+    "leather",
     "taalei",
     "textile-cloth-light",
     "textile-rope",
@@ -498859,7 +498977,7 @@
   {
    "kit": "taalei-kit",
    "name": "tipi-5",
-   "hash": "c3f9475382",
+   "hash": "f4a43a24eb",
    "kind": "portable-canopy-tent",
    "size": "xl",
    "wdh": [
@@ -498888,18 +499006,20 @@
     "2,0",
     "14,2",
     "3,0",
-    "5,2",
-    "0,0"
+    "8,0",
+    "5,2"
    ],
    "colors": [
     "#52301e",
     "#713e14",
+    "#7b3425",
     "#907a66",
-    "#ca9f6e",
     "#dbd0b5"
    ],
    "tags": [
+    "leather",
     "taalei",
+    "textile-cloth-dark",
     "textile-cloth-light",
     "textile-rope",
     "wood-dark"
@@ -498993,11 +499113,10 @@
     "#f1a63b"
    ],
    "tags": [
-    "special",
     "taalei",
-    "wood-mid"
+    "wood-mid",
+    "wood-painted"
    ],
-   "specialBand": "4,2",
    "variant": "taalei-kit/totem-owl"
   },
   {
@@ -499086,11 +499205,10 @@
     "#dbd0b5"
    ],
    "tags": [
-    "special",
     "taalei",
-    "wood-mid"
+    "wood-mid",
+    "wood-painted"
    ],
-   "specialBand": "4,2",
    "variant": "taalei-kit/totem-raven"
   },
   {
@@ -499137,11 +499255,10 @@
     "#dbd0b5"
    ],
    "tags": [
-    "special",
     "taalei",
-    "wood-mid"
+    "wood-mid",
+    "wood-painted"
    ],
-   "specialBand": "4,2",
    "variant": "taalei-kit/totem-wood"
   },
   {
@@ -500625,6 +500742,7 @@
    "tags": [
     "hero",
     "metal-gold",
+    "textile-cloth-dark",
     "valley3d",
     "wood-dark"
    ],
@@ -501004,7 +501122,7 @@
   {
    "kit": "valley",
    "name": "mud-house-large",
-   "hash": "9b937463de",
+   "hash": "3663b99514",
    "kind": "building-whole-residential-house",
    "size": "xl",
    "wdh": [
@@ -501015,7 +501133,7 @@
    "tris": 3254,
    "tpu": 77,
    "mat": 1,
-   "bands": 5,
+   "bands": 4,
    "calls": 1,
    "bytes": 168048,
    "vtx": 5303,
@@ -501030,26 +501148,24 @@
    "pieces": 90,
    "vpt": 1.63,
    "cells": [
-    "1,0",
-    "3,0",
     "0,0",
+    "3,0",
     "8,0",
     "5,2"
    ],
    "colors": [
     "#52301e",
     "#7b3425",
-    "#9e6d44",
     "#ca9f6e",
     "#dbd0b5"
    ],
    "tags": [
+    "bark",
     "earth-sand",
     "storeys-2",
     "style-desert",
     "textile-cloth-dark",
-    "valley3d",
-    "wood-mid"
+    "valley3d"
    ],
    "thickRel": 1.02
   },
@@ -518221,7 +518337,7 @@
    "kit": "wizp-mediev",
    "collection": "wizp-western",
    "name": "market-stall-b",
-   "hash": "b28d9f23e0",
+   "hash": "221cf53710",
    "kind": "portable-canopy-stall",
    "size": "l",
    "wdh": [
@@ -518247,17 +518363,18 @@
    "pieces": 12,
    "vpt": 1.82,
    "cells": [
+    "8,0",
     "5,2",
-    "1,1",
     "2,0"
    ],
    "colors": [
-    "#21552a",
     "#713e14",
+    "#7b3425",
     "#dbd0b5"
    ],
    "tags": [
     "tba",
+    "textile-cloth-dark",
     "textile-cloth-light",
     "wizp",
     "wood-dark"
@@ -518378,7 +518495,9 @@
     "wood-light",
     "wood-mid"
    ],
-   "specialBand": "5,2"
+   "specialBands": [
+    "5,2"
+   ]
   },
   {
    "kit": "wizp-mediev",
@@ -522313,7 +522432,7 @@
   {
    "kit": "zombie-weapons",
    "name": "dagger",
-   "hash": "64326e5102",
+   "hash": "8d8a095a70",
    "kind": "handheldtool-weapon-melee-dagger",
    "size": "s",
    "wdh": [
@@ -522340,16 +522459,17 @@
    "vpt": 1.21,
    "cells": [
     "15,3",
-    "8,0",
+    "3,0",
     "2,0"
    ],
    "colors": [
+    "#52301e",
     "#713e14",
-    "#7a8491",
-    "#7b3425"
+    "#7a8491"
    ],
    "tags": [
     "ct",
+    "leather",
     "metal-steel",
     "wood-dark"
    ],

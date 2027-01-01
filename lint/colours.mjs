@@ -8,7 +8,7 @@ const HELP = `colours.mjs [kit/model ...]
 
 Checks that every colour on a model belongs to one of the materials it carries,
 with the palettes lint/palette.mjs uses. Warns on each band no material allows
-that covers at least colours.limit of the model's surface, except the band a
+that covers at least colours.limit of the model's surface, except the bands a
 special reason names. Read from the workfiles. Fix one with a missing material tag, tools/import/recolour.mjs, or a
 palette.<material> on the kind in lint/kinds.json.
 Settings are under colours in lint/variables.json; colours.extra adds bands to a
@@ -63,7 +63,7 @@ for (const m of read(VARS.models).models) {
   checked++;
   const mats = tags.filter((t) => materialIds.has(t));
   const allowed = new Set(['transparent', ...mats.flatMap((t) => [...(paletteOf(t, m.size, m.kind, PALETTES)?.bands ?? []), ...(extra[t] ?? [])])]);
-  const unexplained = (m.cells ?? []).filter((cell) => cell !== m.specialBand && !allowed.has(NAMES.get(cell)));
+  const unexplained = (m.cells ?? []).filter((cell) => !m.specialBands?.includes(cell) && !allowed.has(NAMES.get(cell)));
   if (!unexplained.length) continue;
   const shares = sharesOf(readGlb(join(ROOT, VARS.golden.workfiles, m.kit, `${m.name}.glb`)));
   for (const cell of unexplained) {
