@@ -205,7 +205,7 @@ The `eye` rules of the kind, and these, which hold on any kind:
 - **A dried stalk** is `taupe`.
 - **Chocolate** is `chestnut` or `bark`.
 - **Canopies**: canvas is `ivory`, or striped `sienna` and `ivory`.
-- **Fire and light** are `amber`, never one flat tone. Fire, embers and lava use the whole band: lightest at the base or heart, burnt orange at the tip or rim. Lamps, panes, screens and signs stay in UV 0–0.42, lightest at the top. A carved pumpkin has light faces and burnt orange cut edges. The glow on rock beside lava is `sienna`.
+- **Fire and light** are `amber`, never one flat tone. Fire, embers and lava use the whole band from UV 0.02: lightest at the base or heart, burnt orange at the tip or rim. Lamps, panes, screens and signs stay in UV 0.02–0.42, lightest at the top. A carved pumpkin has light faces and burnt orange cut edges. The glow on rock beside lava is `sienna`.
 
 ### 5.5 Light and dark inside a colour
 
