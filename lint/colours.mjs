@@ -1,6 +1,6 @@
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { readGlb, readAccessor } from '../catalog/tools/glb.mjs';
+import { readGlb, readAccessor, worldMatrices } from '../catalog/tools/glb.mjs';
 import { read, VARS, printTally, widthsOf } from './report.mjs';
 import { buildPalettes, idUnder, materialIdsOf, paletteOf } from './rules.mjs';
 
@@ -8,8 +8,8 @@ const HELP = `colours.mjs [kit/model ...]
 
 Checks that every colour on a model belongs to one of the materials it carries,
 with the palettes lint/palette.mjs uses. Warns on each band no material allows
-that covers at least colours.limit of the model's surface. Read from the
-workfiles. Fix one with a missing material tag, tools/import/recolour.mjs, or a
+that covers at least colours.limit of the model's surface, except the band a
+special reason names. Read from the workfiles. Fix one with a missing material tag, tools/import/recolour.mjs, or a
 palette.<material> on the kind in lint/kinds.json.
 Settings are under colours in lint/variables.json; colours.extra adds bands to a
 material for this check only.`;
@@ -31,19 +31,22 @@ const materialIds = materialIdsOf(MATERIALS);
 function sharesOf(glb) {
   const area = new Map();
   let total = 0;
-  for (const mesh of glb.json.meshes) for (const p of mesh.primitives) {
-    if (p.attributes.TEXCOORD_0 === undefined) continue;
-    const pos = readAccessor(glb, p.attributes.POSITION).data;
-    const uv = readAccessor(glb, p.attributes.TEXCOORD_0).data;
-    const index = p.indices === undefined ? Array.from({ length: uv.length / 2 }, (_, i) => i) : readAccessor(glb, p.indices).data;
+  const world = worldMatrices(glb.json);
+  for (const [n, node] of glb.json.nodes.entries()) for (const p of (world[n] && glb.json.meshes[node.mesh]?.primitives) || []) {
+    const m = world[n];
+    const raw = readAccessor(glb, p.attributes.POSITION).data;
+    const pos = raw.map((_, i) => { const at = i - i % 3; return m[i % 3] * raw[at] + m[4 + i % 3] * raw[at + 1] + m[8 + i % 3] * raw[at + 2]; });
+    const uv = p.attributes.TEXCOORD_0 === undefined ? null : readAccessor(glb, p.attributes.TEXCOORD_0).data;
+    const index = p.indices === undefined ? Array.from({ length: pos.length / 3 }, (_, i) => i) : readAccessor(glb, p.indices).data;
     for (let t = 0; t + 2 < index.length; t += 3) {
       const corners = [index[t], index[t + 1], index[t + 2]];
       const [e, f] = [1, 2].map((c) => [0, 1, 2].map((k) => pos[3 * corners[c] + k] - pos[3 * corners[0] + k]));
       const size = Math.hypot(e[1] * f[2] - e[2] * f[1], e[2] * f[0] - e[0] * f[2], e[0] * f[1] - e[1] * f[0]) / 2;
+      total += size;
+      if (!uv) continue;
       const [u, v] = [0, 1].map((k) => corners.reduce((s, i) => s + uv[2 * i + k], 0) / 3);
       const cell = `${Math.floor(u * cols)},${Math.floor(v * rows)}`;
       area.set(cell, (area.get(cell) ?? 0) + size);
-      total += size;
     }
   }
   return new Map([...area].map(([cell, size]) => [cell, size / total]));
@@ -60,7 +63,7 @@ for (const m of read(VARS.models).models) {
   checked++;
   const mats = tags.filter((t) => materialIds.has(t));
   const allowed = new Set(['transparent', ...mats.flatMap((t) => [...(paletteOf(t, m.size, m.kind, PALETTES)?.bands ?? []), ...(extra[t] ?? [])])]);
-  const unexplained = (m.cells ?? []).filter((cell) => !allowed.has(NAMES.get(cell)));
+  const unexplained = (m.cells ?? []).filter((cell) => cell !== m.specialBand && !allowed.has(NAMES.get(cell)));
   if (!unexplained.length) continue;
   const shares = sharesOf(readGlb(join(ROOT, VARS.golden.workfiles, m.kit, `${m.name}.glb`)));
   for (const cell of unexplained) {
