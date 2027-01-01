@@ -5,13 +5,12 @@ description: Work on the Taalei catalogue — set tags and variants on models al
 
 # Working on the catalogue
 
-`docs/asset_style_guide.md` is the bible: it decides materials, colours, sizes
-and variants. `docs/style_brief.md` decides how a model looks. This skill only says in what
-order to do the work and which tool does each part.
+`docs/asset_style_guide.md` covers materials, colours, sizes and variants,
+`docs/style_brief.md` how a model looks. Canon binds over both. This skill only
+says in what order to do the work and which tool does each part.
 
-Two canon rules bind every step: ask before reading earlier commits or PRs
-(C12), and no new code comments (C06) — put assumptions, rules and commentary
-here, in the bible, or in the PR.
+Canon binds every step: ask before reading earlier commits or PRs (C12), no
+new code comments (C06), and PRs say only what changed (C09).
 
 A workfile in `kits/workfiles` is the asset itself. §7 says how to work a lint
 error. A wrong band is moved in place
@@ -49,9 +48,9 @@ Run `node lint/kind-rules.mjs <kind>` before choosing, not after
 - Material subtypes follow the tree in `lint/materials.json`, not the id:
   `bark` is not under `wood`, `wick` is under `textile`, and the `special-*`
   materials are not under `special`.
-- The §5.1 check is coverage-based: it passes when at least one of the model's
-  bands is in the material's list. That is weak enough to let a wrong band
-  through, so do not lean on it as proof.
+- Run both colour checks: `palette.mjs` passes a material when one of the
+  model's bands fits it; `colours.mjs` checks that every colour over 6% of the
+  surface fits one of the materials.
 
 ### Band budget
 
@@ -68,7 +67,7 @@ Set in `catalog/data/tags.json`, per model, as `<kit>/<name>`:
   `build-catalog.mjs` and `zet-catalogus.mjs` throw on a parent carried with its
   subtype; the tag editor drops the other one when either is picked.
 - **attribute** — at most one value per attribute. `storeys-0-5` … `storeys-6`
-  on every `kind:building-whole` model, per the bible's `T07`; `build-catalog.mjs`
+  on every `kind:building-whole` model, per the style guide's `T07`; `build-catalog.mjs`
   throws on a building without one.
   `scale-small` or `scale-big` only on a kind whose `scale` in
   `lint/kinds.json` sets that value, for a clearly smaller or bigger
@@ -89,8 +88,8 @@ Set in `catalog/data/tags.json`, per model, as `<kit>/<name>`:
   animation clip, so it is exempt from `R07` and `R09`; every model with a clip
   takes it).
 
-`hero` and material `special` are the PO's to assign, per the bible's process
-rules: propose, never set. Artist tags (`kay`, `ken`, `qua`, …) are derived by
+`hero` and material `special` are the PO's to assign: propose,
+never set. Artist tags (`kay`, `ken`, `qua`, …) are derived by
 `build-catalog.mjs` from the kit — do not write them by hand. `size` is
 measured, never set.
 
@@ -100,7 +99,7 @@ first run.
 
 ## 5. Variants
 
-Group what reads as one thing, following the bible's variants section. Clusters
+Group what reads as one thing, following the style guide's §7. Clusters
 live in `catalog/data/asset_variants.json`: `members`, `main`, `type`. Name and
 triangle count propose a group; shape and a render confirm it before you write
 it down. `type` takes one of the values the file already uses —
@@ -118,8 +117,8 @@ so each `main` leads one cluster only.
     node catalog/tools/build-thumbs.mjs --jobs 4
     node catalog/tools/size-curves.mjs
 
-Then render the models you touched and look at them, as the bible's process
-rules ask — on their own, and beside at least two catalogue models of the same
+Then render the models you touched and look at them, as the style guide's
+§6 asks — on their own, and beside at least two catalogue models of the same
 group at locked scale:
 
     node tools/renders/render.mjs <dir> --out <out> --views iso --sheet --sheet-only --lock-scale
@@ -129,12 +128,11 @@ is how to judge one kit's size against another's. Reading the numbers is not
 looking.
 
 Reading the catalogue back: in `catalog/build/catalog.json` a model's `bands` and
-`mat` are counts, not lists — the bands themselves are the keys of `spread`,
-as `"column,row"` — and `wdh` is width, depth, height with height last.
+`mat` are counts, not lists — the bands themselves are in `cells`, as
+`"column,row"`, and the materials in `tags` — and `wdh` is width, depth, height with height last.
 
-Before committing, run every lint (`size`, `tpu`, `measures`, `mat`, `palette`,
-`bands`, `backface`) and report what does not fit rather than bending it silently. Take the
-error counts of all seven before the work as well, so "no new errors" is a
+Before committing, run every lint `CLAUDE.md` lists and report what does not fit
+rather than bending it silently. Take their error counts before the work as well, so "no new errors" is a
 comparison rather than a claim.
 
 `build-lists.mjs` regenerates `kits/tbd/` and `kits/npc/` in lp-sources, so even a small change

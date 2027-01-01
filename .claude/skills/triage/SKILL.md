@@ -26,7 +26,7 @@ better makes a blanket a dull hard block. What right looks like is in
    | Label | Looks like | Fix |
    | --- | --- | --- |
    | Copies | books, bars, rivets, matches, round tops | detail: fewer, drop the small ones |
-   | Soft surface | blanket, cushion, curved leg, carving | same shape, fewer triangles |
+   | Soft surface | blanket, cushion, curved leg, carving | detail: rebuild by hand, same shape with fewer triangles, or keep |
    | Hard part, too many sides | turned post, knob, many-sided ring | detail: `lathe`, swap shape |
    | Thin | paper sheet, hairline strand | lod: thicken |
    | Makes the type or character | lettering on a sign, carving on antique furniture, wear and chips on a plain object | keep; cut elsewhere |
