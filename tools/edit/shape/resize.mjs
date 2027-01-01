@@ -19,7 +19,7 @@ stretch  Stretches along single axes. --y works about the ground plane: every
   its vertices only. A node turned so that its height leans into another axis
   is refused, and for --x and --z also a mesh node with a scale or mesh data
   shared between nodes. Use scale --by first for the size in every direction.
-  Building parts of a grid kit (lint/grid.json): scale --by <width factor>,
+  Building parts of a grid kit: scale --by <width factor>,
   then stretch --y <height factor / width factor>.
 legs     Raises or lowers a seat or table top without resizing it. Everything at
   or above --cut moves up by <metres> (down when negative); everything below is
