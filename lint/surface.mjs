@@ -1,5 +1,4 @@
-import { sub, cross, len } from '../catalog/tools/glb.mjs';
-import { glbOf, modelsOf, primitivesOf, read, report, VARS, wordsOrHelp } from './report.mjs';
+import { facesUp, glbOf, modelsOf, read, report, VARS, wordsOrHelp } from './report.mjs';
 import { buildKindFields } from './rules.mjs';
 
 const HELP = `surface.mjs [kit/model ...]
@@ -17,26 +16,11 @@ const FIELDS = buildKindFields(read(VARS.kinds));
 const STEP = 0.01;
 const wantedOf = (m) => FIELDS.get(m.kind)?.surface?.value;
 
-function facesUp(glb) {
-  const faces = [];
-  let floor = Infinity;
-  for (const { points, triangles } of primitivesOf(glb)) {
-    for (const v of points) floor = Math.min(floor, v[1]);
-    for (const corners of triangles) {
-      const [a, b, c] = corners.map((i) => points[i]);
-      const n = cross(sub(b, a), sub(c, a));
-      const size = len(n);
-      if (size && n[1] / size > minUp) faces.push({ y: (a[1] + b[1] + c[1]) / 3, area: size / 2 });
-    }
-  }
-  return faces.map(({ y, area }) => ({ y: y - floor, area }));
-}
-
 const models = modelsOf(wordsOrHelp(HELP))
   .filter((m) => wantedOf(m) && !exemptModels.includes(m.id) && !m.tags.some((t) => exemptTags.includes(t)));
 const findings = models.flatMap((m) => {
   const wanted = wantedOf(m);
-  const faces = facesUp(glbOf(m));
+  const faces = facesUp(glbOf(m), minUp);
   const levels = new Map();
   for (const { y, area } of faces) {
     const level = Math.round(y / STEP);

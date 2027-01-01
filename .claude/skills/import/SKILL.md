@@ -101,8 +101,8 @@ style guide's `P10` and `T13`. In this order:
 
 1. **Kit factors**, on top of the kit's scale. The height factor makes doorway
    and window walls 1.0 high; the width factor makes the plain wall the nearest
-   tile width. A kit without walls takes its floor tile and one factor. Write them
-   in `lint/grid.json`, then `resize.mjs scale --by <width factor>` and
+   tile width. A kit without walls takes its floor tile and one factor. Apply
+   them with `resize.mjs scale --by <width factor>` and
    `resize.mjs stretch --y <height factor / width factor>`. Ladders, catwalks,
    decks, docks, railings and chimneys take them too, ladders the height factor
    alone.

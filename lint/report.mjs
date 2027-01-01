@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { readGlb, readAccessor, worldMatrices } from '../catalog/tools/glb.mjs';
+import { readGlb, readAccessor, worldMatrices, sub, cross, len } from '../catalog/tools/glb.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -92,4 +92,19 @@ export function report(findings, checked, by = (f) => f.id.split('/')[0]) {
   const errors = sorted.filter((f) => f.level === 'error').length;
   console.log(`\n${checked}, ${sorted.length - errors} warnings, ${errors} errors`);
   process.exitCode = errors ? 1 : 0;
+}
+
+export function facesUp(glb, minUp) {
+  const faces = [];
+  let floor = Infinity;
+  for (const { points, triangles } of primitivesOf(glb)) {
+    for (const v of points) floor = Math.min(floor, v[1]);
+    for (const corners of triangles) {
+      const [a, b, c] = corners.map((i) => points[i]);
+      const n = cross(sub(b, a), sub(c, a));
+      const size = len(n);
+      if (size && n[1] / size > minUp) faces.push({ y: (a[1] + b[1] + c[1]) / 3, area: size / 2 });
+    }
+  }
+  return faces.map(({ y, area }) => ({ y: y - floor, area }));
 }
