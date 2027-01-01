@@ -8,6 +8,10 @@ mark="${TMPDIR:-/tmp}/taalei-history-ok-$sid"
 g='(^|[;&|(` ])git( -C [^ ]+| -c [^ ]+| --no-pager)* '
 restore="${g}(checkout +[^- ][^;&|]* -- |restore [^;&|]*(--source|-s )|revert\b|reset [^;&|]*(--hard|--soft|--mixed|HEAD[~^]|[0-9a-f]{7,}|origin/)|show [^ ]+:[^;&|]*>)"
 history="${g}(log|blame|reflog|whatchanged|show)\b"
+glb="[\"']?(\./)?kits/workfiles/[^ \"']+\.glb[\"']?"
+end=' *([0-9]?> *[^ ]* *)*$'
+free="^ *((do|then|else) +)?git +(checkout +[^- ][^ ]* +--( +$glb)+|restore +(--source[= ]|-s +)[^ ]+( +--)?( +$glb)+|show +[\"']?[^ :\"']+:kits/workfiles/[^ \"']+\.glb[\"']? *> *[^ ]+)$end"
+cmd=$(sed -E 's/(\&\&|\|\||[;|&`(])/\n/g' <<<"$cmd" | grep -Ev "$free")
 ask() {
   jq -n --arg r "$1" '{hookSpecificOutput: {hookEventName: "PreToolUse", permissionDecision: "ask", permissionDecisionReason: $r}}'
   exit 0

@@ -14,8 +14,7 @@ logs every picked kind in `tools/sheepdog/log.json`. A random pick takes kinds
 no run has worked first, then those worked longest ago. Any run counts: single,
 family, or a kind carried in another's group; `--kind` picks a kind on purpose.
 
-`canon.md` binds: C06 (no new code comments), C08 (English), C12 (ask before
-reading git history or past PRs). `docs/asset_style_guide.md` decides
+`docs/asset_style_guide.md` decides
 materials, colours and sizes; `.claude/skills/catalog-assets/SKILL.md` §3–4
 say how bands and tags work. The agents get both as reading. The
 style is `docs/style_brief.md`, which the agents read too. The brief's check

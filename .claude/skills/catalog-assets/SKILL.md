@@ -9,9 +9,6 @@ description: Work on the Taalei catalogue — set tags and variants on models al
 `docs/style_brief.md` how a model looks. Canon binds over both. This skill only
 says in what order to do the work and which tool does each part.
 
-Canon binds every step: ask before reading earlier commits or PRs (C12), no
-new code comments (C06), and PRs say only what changed (C09).
-
 A workfile in `kits/workfiles` is the asset itself. §7 says how to work a lint
 error. A wrong band is moved in place
 with `tools/import/recolour.mjs`, for the whole band or for named parts. A
@@ -69,24 +66,12 @@ Set in `catalog/data/tags.json`, per model, as `<kit>/<name>`:
 - **attribute** — at most one value per attribute. `storeys-0-5` … `storeys-6`
   on every `kind:building-whole` model, per the style guide's `T07`; `build-catalog.mjs`
   throws on a building without one.
-  `scale-small` or `scale-big` only on a kind whose `scale` in
-  `lint/kinds.json` sets that value, for a clearly smaller or bigger
-  version of it.
-- **theme** — only when obvious. Existing sets: `pirate`, `halloween`,
-  `robin-hood`, `asia`, `grave`, `sailing`, `space`. 
-- **flags** — `plural` (several instances of one thing), `pickup` (a lone coin,
-  key, ring, potion or token sized to be collected, not to stand in the world),
-  `comp` (a part meant to be built into something larger, so the size rows do
-  not apply), `broken` (a cracked, shattered or partial version of a thing, and
-  the debris left of one), `piece` (a cut or portion of a whole thing: a slice,
-  a chopped heap, a single bloom off the plant), `mounted` (not meant to stand
-  on the ground in a scene: hung from a ceiling, beam or post, fixed to a wall,
-  or set high on a building — a lantern, sign, wall shelf, window, canopy,
-  waterwheel), `tba` (needs an animation made
-  for it and keeps the moving parts as separate draw calls, so it is exempt
-  from `R09`; the model carries none yet), `animation` (the model carries an
-  animation clip, so it is exempt from `R07` and `R09`; every model with a clip
-  takes it).
+- **theme** — only when obvious.
+- **flags** — where they fit.
+
+What each tag means, and which themes and flags there are: its `description` in
+`catalog/data/tags.json`. `animation` is derived by `build-catalog.mjs` from the glb:
+do not write it by hand.
 
 `hero` and material `special` are the PO's to assign: propose,
 never set. Artist tags (`kay`, `ken`, `qua`, …) are derived by
