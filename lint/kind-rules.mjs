@@ -191,7 +191,6 @@ if (paletteLines.length) block('palettes', [...paletteLines, 'a model shows at l
 const eye = [...chain].reverse().flatMap((id) => (nodes.get(id).node.eye ?? []).map((text) => `${text}  (${id})`));
 if (eye.length) block('by eye', eye);
 
-const thickRef = median(peers.filter((m) => m.kind === kind && m.thickRel > 0).map((m) => m.thick / m.thickRel));
 const rows = [];
 for (const row of checks.measures) {
   const when = restOf(row.when);
@@ -199,9 +198,8 @@ for (const row of checks.measures) {
   if (when === false || except === true) continue;
   const field = typeof row.value === 'string' && row.value.match(/^[a-zA-Z]+/)?.[0];
   const value = field && !known(field) ? row.value : [resolveValue(row.value, subject, materialIds, VARS)].flat().join('–');
-  const note = row.field === 'thickRel' && thickRef ? `  (peers' median thick about ${round(thickRef)})` : '';
   rows.push([
-    `${row.id}  ${row.field} ${row.assert} ${value}  ${row.level ?? 'error'}${note}`,
+    `${row.id}  ${row.field} ${row.assert} ${value}  ${row.level ?? 'error'}`,
     when === true ? '' : `when ${when}`,
     except === false ? '' : `unless ${except}`,
   ].filter(Boolean).join('  ·  '));

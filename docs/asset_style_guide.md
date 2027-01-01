@@ -50,7 +50,7 @@ Two more for every model, by eye:
   Check: `sides`, over 32 only. *Misses:* 17–32 sides on a kind that doesn't need them, and round parts that read angular.
 - **`G28` No back faces in sight**, since they show as holes or wrong surfaces. Seen from above counts strictest, from straight below looser. A change may not make any view clearly worse.\
   Check: `backface`. *Misses:* back faces seen only from angles between its 16 views from above and one from below.
-- **`G05` `G06` A model stands on the ground, centred on its origin**, so it lands where it is placed. Parts that join to others, such as walls, roofs, fences and routes, need not be centred.\
+- **`G05` `G06` A model stands on the ground, centred on its origin**, so it lands where it is placed. Left out per kind are kinds with a place of their own: parts that join to others (walls, roofs, fences, railings, routes), what is worn or fitted, and mills, fish and sea mammals. Characters, trees and flags stand on the ground but need not be centred.\
   Check: `measures`.
 - **Few repeats** (`S3`): a barrel has 8–14 side planks, a barrel or bucket at most 3 hoops. By eye; not for `comp` and `plural`. `G19` and `G32` cap a barrel's triangles in `measures`.
 
@@ -60,8 +60,6 @@ Two more for every model, by eye:
   Check: `measures`.
 - **`G34` Glasses and cups stay thin-walled**, so they don't read as heavy blocks (`S4b`). Goblets may be thickest, then stemware.\
   Check: `measures`. *Misses:* a thin stem under a thick wall, and any model holding a drink, since the drink reads as wall.
-- **`I01` A model far thinner than its kind may have parts that are too thin** (`S4b`). It is a pointer, not a fault.\
-  Check: `measures`. *Misses:* kinds with other kinds under them, and kinds with fewer than 8 models.
 
 ### 2.3 Triangles
 
@@ -240,7 +238,7 @@ Importing a pack and scaling a kit: `.claude/skills/import/SKILL.md`.
 
 Models that read as one thing sit together as one entry, in `catalog/data/asset_variants.json`; its `main` is the one shown. A group has one or more of these reasons; the more and the wider they are, the sooner a model earns its own row:
 
-- **`D08` material** or **`D09` recolour**: same kind, size and shape, in another material or only another band. A model with exactly the shape of another in its kit always is one of these. Check: `tags`, for one kind per group.
+- **`D08` material** or **`D09` recolour**: same kind, size and shape, in another material or only another band. A model with exactly the shape of another in its kit always is one of these. Check: `tags`, `D09` only, for one kind per group.
 - **Size**: same kind, shape, material and band, redesigned at that size: a longer ladder gains rungs.
 - **State**: same kind and material, with a part moved, removed, filled or recoloured.
 - **Plural**: same kind, material and band, another number of them.

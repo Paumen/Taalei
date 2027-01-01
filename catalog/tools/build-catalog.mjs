@@ -677,7 +677,6 @@ const rows = models.map((m) => {
     minTube: m.minTube === null ? undefined : Math.floor(m.minTube * 1e4) / 1e4,
     minWall: m.minWall == null ? undefined : Math.floor(m.minWall * 1e4) / 1e4,
     badNormals: m.badNormals || undefined,
-    thick: m.thickness == null ? undefined : round(m.thickness, 4),
     avgTri: round(m.averageTriangleArea, 5),
     anglePct: Math.round(m.strictAnglePercent),
     pieces: m.pieces,
@@ -695,28 +694,6 @@ const rows = models.map((m) => {
   };
   return row;
 });
-
-const THICK_PEERS = 8;
-const THICK_SKIP_TAGS = ['plural', 'piece', 'comp'];
-const thickPeer = (row) =>
-  row.thick !== undefined && !kindIs(row.kind, 'specials-set') && !THICK_SKIP_TAGS.some((t) => row.tags?.includes(t));
-const thickByKind = new Map();
-for (const row of rows.filter(thickPeer)) {
-  const parts = row.kind.split('-');
-  for (let n = 1; n <= parts.length; n++) {
-    const kind = parts.slice(0, n).join('-');
-    if (!thickByKind.has(kind)) thickByKind.set(kind, []);
-    thickByKind.get(kind).push(row.thick);
-  }
-}
-const thickMedian = new Map([...thickByKind].map(([kind, values]) => {
-  const sorted = [...values].sort((a, b) => a - b), mid = sorted.length / 2;
-  return [kind, sorted.length % 2 ? sorted[Math.floor(mid)] : (sorted[mid - 1] + sorted[mid]) / 2];
-}));
-for (const row of rows.filter(thickPeer)) {
-  if (thickByKind.get(row.kind).length < THICK_PEERS) continue;
-  row.thickRel = round(row.thick / thickMedian.get(row.kind), 2);
-}
 
 LINT_CHECKS.kitScales = buildKitScales(rows, LINT_CHECKS);
 const kitCheckOf = (slug) => {
@@ -794,7 +771,7 @@ const output = {
 
 writeFileSync(join(BUILD_DIR, 'catalog.json'), JSON.stringify(output, stripNull, 1) + '\n');
 
-const LIST_FIELDS = new Set(['kit', 'collection', 'name', 'hash', 'kind', 'size', 'colors', 'tags', 'lint', 'variant', 'recolourOf', 'anim', 'wdh', 'thickRel']);
+const LIST_FIELDS = new Set(['kit', 'collection', 'name', 'hash', 'kind', 'size', 'colors', 'tags', 'lint', 'variant', 'recolourOf', 'anim', 'wdh']);
 const UNSHOWN_FIELDS = new Set(['cells', 'minTube', 'minWall']);
 const pickFields = (row, keep) => Object.fromEntries(Object.entries(row).filter(([key]) => keep(key)));
 const perLine = (rows) => rows.join(',\n');

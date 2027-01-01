@@ -1,6 +1,6 @@
 import { sections } from './feedback.mjs?v=7333a0179f';
-import { openEntries } from './feedback-store.js?v=d48d6d9050';
-import { meta, saveFile } from './shared.js?v=fb26cf81a6';
+import { openEntries } from './feedback-store.js?v=8ac113bb07';
+import { meta, saveFile } from './shared.js?v=8703770226';
 
 const NOTE = [
   'One extract per session, whatever was staged in the browser.',

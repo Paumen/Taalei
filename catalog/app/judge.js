@@ -1,20 +1,20 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=b1786e2e0f';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=99086a7743';
 import { makeChipStrip, layoutChips, syncChips, showChipState, chipName, nextState } from './chiprij.js?v=681fe8a76c';
-import { colorSwatches, setBands } from './color-edits.js?v=2122adfc40';
-import { renderCommentBox } from './comments.js?v=ee89dce7be';
-import { isFlagged, setFlag } from './flags.js?v=df1e0eee7e';
-import { setPageParts, downloadExtract, staged } from './extract.js?v=2d32872787';
-import { counts, clearAll, setCatalog } from './feedback-store.js?v=d48d6d9050';
-import { startSync, syncNote } from './sync.js?v=0065a0b206';
+import { colorSwatches, setBands } from './color-edits.js?v=58a520ab12';
+import { renderCommentBox } from './comments.js?v=0b3ff8b26c';
+import { isFlagged, setFlag } from './flags.js?v=06b528cce2';
+import { setPageParts, downloadExtract, staged } from './extract.js?v=f226c93efa';
+import { counts, clearAll, setCatalog } from './feedback-store.js?v=8ac113bb07';
+import { startSync, syncNote } from './sync.js?v=3c5222cf3d';
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { loadWords, makeSearch } from './search.js?v=61a935ceea';
+import { loadWords, makeSearch } from './search.js?v=1b82c68e0f';
 import {
   number, longest, kindParent, kindChain, dimensions, meta,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, TAG_TYPES, lintLevels, lintChecks, lintText, lintPlain, lintView,
   withParents, collectColors, hydrate, WORKFILES, modelUrl, flatMode, setLighting, wireMode, setWire,
   trackLook, viewOf, copyWithFeedback, readStore, writeStore,
-} from './shared.js?v=fb26cf81a6';
-import './bouwstempel.js?v=0e048a157f';
+} from './shared.js?v=8703770226';
+import './bouwstempel.js?v=802fd9d5e1';
 
 const el = (sel) => document.querySelector(sel);
 
@@ -376,7 +376,7 @@ function scaleDrawing(model) {
 }
 
 async function drawScale(model, canvas) {
-  const { drawFamily } = await import('./scale-draw.js?v=1197598ebf');
+  const { drawFamily } = await import('./scale-draw.js?v=900b8844f3');
   const scaleTag = (model.tags ?? []).find((t) => t.startsWith('scale-'));
   const own = (scaleTag && limits[`${model.kind} ${scaleTag}`]) ?? limits[model.kind] ?? {};
   const long = longest(model);

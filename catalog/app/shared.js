@@ -62,7 +62,6 @@ const LINT_PLAIN = [
   [/^(longest|high) ([\d.]+) under min ([\d.]+)/, (f, v, min) => `Too small: ${f === 'high' ? 'height' : 'longest side'} ${v}, min ${min}`],
   [/^tris (\d+) over max (\d+)/, (v, max) => `Too many triangles: ${v}, max ${max}`],
   [/^tpu (\d+) over max (\d+)/, (v, max) => `Too many triangles for its size: ${v}, max ${max}`],
-  [/thickRel ([\d.]+) wants min/, (v) => `Thinner than its kind: ${Math.round(v * 100)}% of the usual thickness`],
   [/minWall ([\d.]+) wants min ([\d.]+)/, (v, min) => `Wall too thin: ${v}, min ${min}`],
   [/minTube ([\d.]+) wants min ([\d.]+)/, (v, min) => `Stick too thin: ${v}, min ${min}`],
   [/bands ([\d.]+) wants max ([\d.]+)/, (v, max) => `Too many colours: ${v}, max ${max}`],
