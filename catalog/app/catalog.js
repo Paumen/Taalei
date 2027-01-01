@@ -1,15 +1,15 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=99086a7743';
-import { loadWords, makeSearch } from './search.js?v=1b82c68e0f';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=6ba70badf6';
+import { loadWords, makeSearch } from './search.js?v=1059596748';
 import {
-  layoutChips, chipName, keysWithState as keysWith,
+  layoutChips, chipName, tagItems, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
-} from './chiprij.js?v=681fe8a76c';
-import { colorSwatches, setBands } from './color-edits.js?v=58a520ab12';
-import { renderCommentBox } from './comments.js?v=0b3ff8b26c';
-import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?v=8ac113bb07';
-import { mountSync } from './sync.js?v=3c5222cf3d';
-import { isFlagged, setFlag } from './flags.js?v=06b528cce2';
-import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=bb393f0ed4';
+} from './chiprij.js?v=b003b93a5f';
+import { colorSwatches, setBands } from './color-edits.js?v=b060360697';
+import { renderCommentBox } from './comments.js?v=14eb41b179';
+import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?v=cc6fae55d6';
+import { mountSync } from './sync.js?v=768e110c06';
+import { isFlagged, setFlag } from './flags.js?v=9074c5fdc4';
+import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=ca9bb032b4';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
@@ -18,8 +18,8 @@ import {
   withParents as withParentsIn, collectColors, hydrate, WORKFILES, modelUrl, foldVariants as foldVariantsBy,
   span, glyph, flatMode, trackLook, viewOf, setLighting, wireMode, setWire, attachViewer, watchViewers,
   makeSelection, choiceChip as makeChoiceChip, copyPathsOnClick, fillFacts,
-} from './shared.js?v=8703770226';
-import './bouwstempel.js?v=802fd9d5e1';
+} from './shared.js?v=cb5fbffe4b';
+import './bouwstempel.js?v=ce24d613a6';
 
 const KIT_COLORS = {
   'survival-kit': '#6cb588',
@@ -93,7 +93,6 @@ const checkState = new Map();
 const chipButtons = [];
 
 let catalog = null;
-let totals = { models: 0, kits: 0 };
 
 const observer = watchViewers();
 
@@ -514,21 +513,6 @@ const parentOf = new Map();
 const childrenOf = new Map();
 const withParents = (ids) => withParentsIn(ids, parentOf);
 
-const marked = (model, field, text) =>
-  span((model.mark ?? []).includes(field) ? 'feit-fout' : '', text);
-
-function placing(model) {
-  const box = span('');
-  box.append(
-    marked(model, null, model.gridMod ? '✓' : '—'),
-    ' / ',
-    marked(model, 'grounded', model.grounded ? '✓' : '—'),
-    ' / ',
-    marked(model, 'centered', model.centered ? '✓' : '—'),
-  );
-  return box;
-}
-
 async function showFacts(model) {
   const box = document.querySelector('#detail-gegevens');
   if (!factsReady) box.replaceChildren();
@@ -540,59 +524,31 @@ async function showFacts(model) {
   }
   if (activeId !== model.id) return;
   const size = sizeClass(model);
-  const lines = [
-    [
-      { kop: 'Size', vol: 'Size (w × d × h)', waarde: dimensions(model.wdh) },
-      {
-        kop: 'Class',
-        vol: 'Size class',
-        element: glyph('maat', size.sign, `${size.hint} (longest axis ${size.longest.toFixed(2)})`),
-      },
-    ],
-    [
-      {
-        kop: 'Tris',
-        vol: 'Triangles',
-        waarde: `${number.format(model.tris)}${model.tris >= HEAVY_FROM ? ' (heavy)' : ''}`,
-      },
-      {
-        kop: '/ unit',
-        vol: 'Triangles per unit',
-        waarde: Number.isFinite(model.tpu) ? number.format(model.tpu) : '—',
-      },
-    ],
-    [
-      { kop: 'Calls', vol: 'Draw calls', waarde: model.calls === undefined ? '—' : number.format(model.calls) },
-      { kop: 'Mats', vol: 'Materials', waarde: number.format(model.mat) },
-      {
-        kop: 'Bands',
-        vol: 'Colour bands the model uses — the clear glass is a material, not a band',
-        waarde: model.bands === undefined ? '—' : number.format(model.bands),
-      },
-    ],
-    [
-      { kop: 'Verts', vol: 'Vertices', waarde: number.format(model.vtx) },
-      { kop: '/ tri', vol: 'Vertices per triangle', waarde: model.vpt === undefined ? '—' : unit.format(model.vpt) },
-      { kop: 'Pieces', vol: 'Mesh islands: bits of geometry not joined to the rest', waarde: model.pieces === undefined ? '—' : number.format(model.pieces) },
-      { kop: 'Min edge', waarde: `${(model.minEdge * 100).toFixed(1)} cm` },
-      { kop: 'Avg facet', vol: 'Average facet', waarde: `${(model.avgTri * 10000).toFixed(1)} cm²` },
-      { kop: 'On-angle', vol: 'On-angle facets', waarde: `${model.anglePct}%` },
-    ],
-    [
-      {
-        kop: 'Colours',
-        vol: 'Colour bands the model uses — tap a band to mark it partly wrong, then wrong',
-        waarde: '—',
-        element: colorSwatches(model),
-      },
-      {
-        kop: 'Grid/gnd/ctr',
-        vol: 'Grid-modular / grounded / centered',
-        element: placing(model),
-      },
-    ],
+  const facts = [
+    { kop: 'Size', vol: 'Size (w × d × h), in units', waarde: dimensions(model.wdh).replace(' units', '') },
+    { element: glyph('maat', size.sign, `${size.hint} (longest axis ${size.longest.toFixed(2)})`) },
+    {
+      kop: 'Tris',
+      vol: 'Triangles',
+      waarde: `${number.format(model.tris)}${model.tris >= HEAVY_FROM ? ' (heavy)' : ''}`,
+    },
+    { kop: '/ unit', vol: 'Triangles per unit', waarde: Number.isFinite(model.tpu) ? number.format(model.tpu) : '—' },
+    { kop: 'Verts', vol: 'Vertices', waarde: number.format(model.vtx) },
+    { kop: '/ tri', vol: 'Vertices per triangle', waarde: model.vpt === undefined ? '—' : unit.format(model.vpt) },
+    { kop: 'Calls', vol: 'Draw calls', waarde: model.calls === undefined ? '—' : number.format(model.calls) },
+    { kop: 'Mats', vol: 'Materials', waarde: number.format(model.mat) },
+    {
+      kop: 'Bands',
+      vol: 'Colour bands the model uses — the clear glass is a material, not a band',
+      waarde: model.bands === undefined ? '—' : number.format(model.bands),
+    },
+    { kop: 'Pieces', vol: 'Mesh islands: bits of geometry not joined to the rest', waarde: model.pieces === undefined ? '—' : number.format(model.pieces) },
+    { kop: 'Edge', vol: 'Shortest edge', waarde: `${(model.minEdge * 100).toFixed(1)} cm` },
+    { kop: 'Facet', vol: 'Average facet', waarde: `${(model.avgTri * 10000).toFixed(1)} cm²` },
+    { kop: 'Angle', vol: 'On-angle facets', waarde: `${model.anglePct}%` },
+    { element: colorSwatches(model) ?? '—' },
   ];
-  fillFacts(document.querySelector('#detail-gegevens'), lines);
+  fillFacts(document.querySelector('#detail-gegevens'), [facts]);
 }
 
 function showDetail(model) {
@@ -622,7 +578,7 @@ function showDetail(model) {
   const clips = model.anim ?? [];
   viewer.setAttribute('auto-rotate', '');
   viewer.setAttribute('rotation-per-second', '18deg');
-  trackLook(viewer, () => showViewHint?.());
+  trackLook(viewer);
 
   detailAnimation.hidden = clips.length === 0;
   detailAnimationChoice.replaceChildren(
@@ -659,7 +615,7 @@ function showDetail(model) {
   }));
 
   renderTagEditor(document.querySelector('#detail-tags'), model, register.tags);
-  ({ showView: showViewHint } = renderCommentBox(document.querySelector('#detail-opmerking'), model, { readView: panelView }));
+  renderCommentBox(document.querySelector('#detail-opmerking'), model, { readView: panelView });
 
   detail.showModal();
   updateSelection();
@@ -670,7 +626,6 @@ const OFF = '';
 const choiceChip = (text, active, action, container, path) =>
   makeChoiceChip(text, active, action, container, path, selection);
 
-let showViewHint = null;
 const panelView = () => viewOf(detailViewer.querySelector('model-viewer'));
 
 async function setAnimation(clip) {
@@ -798,7 +753,7 @@ function buildTagBar(tags) {
   const lintRow = buildChipRow(
     container,
     'Lint',
-    LINT_LEVELS.map((k) => ({ id: k.id, name: k.name, hint: k.hint, dot: true })),
+    LINT_LEVELS.map((k) => ({ ...k, dot: true })),
     lintState,
     'lint',
     { extra: true },
@@ -806,19 +761,19 @@ function buildTagBar(tags) {
   buildChipRow(
     container,
     'Check',
-    LINT_CHECKS.map((k) => ({ id: k.id, name: k.name, hint: k.hint, dot: true })),
+    LINT_CHECKS.map((k) => ({ ...k, dot: true })),
     checkState,
     'checks',
     { shareRow: lintRow, extra: true },
   );
 
   for (const { type, head, extra = false } of TAG_TYPES) {
-    const own = tags.filter((t) => (t.type ?? 'tag') === type);
+    const own = tagItems(tags, type);
     if (own.length === 0) continue;
     buildChipRow(
       container,
       head,
-      own.map((t) => ({ id: t.id, name: chipName(t), full: t.name, hint: t.description, parent: t.parent ?? null })),
+      own,
       tagState,
       'tags',
       { byCount: true, extra },
@@ -867,7 +822,7 @@ function search(text) {
   if (hits && !beforeSearch) {
     beforeSearch = { grouping, sorting, direction, hidden: HIDDEN_AT_START.filter((id) => kindState.get(id) === 'not') };
     for (const id of beforeSearch.hidden) kindState.delete(id);
-    [grouping, sorting, direction] = ['geen', 'match', 'desc'];
+    [grouping, sorting, direction] = ['kind', 'match', 'desc'];
   } else if (!hits && beforeSearch) {
     for (const id of beforeSearch.hidden) if (!kindState.has(id)) kindState.set(id, 'not');
     ({ grouping, sorting, direction } = beforeSearch);
@@ -977,7 +932,7 @@ function filter() {
 
   const shown = cards.reduce((sum, card) => sum + card.family.length, 0);
   summary.textContent =
-    `${number.format(shown)} / ${number.format(totals.models)} models · ${hits?.note || `${totals.kits} kits`}`;
+    [`${number.format(shown)} / ${number.format(catalog.models.length)}`, hits?.note].filter(Boolean).join(' · ');
 
   for (const section of sections) {
     section.element.hidden = section.cards.length === 0;
@@ -1029,8 +984,6 @@ async function start() {
   setKindOrder([...register.kinds.keys()]);
   register.models = new Map(data.models.map((m) => [m.id, m]));
   register.variants = new Map((data.variants ?? []).map((v) => [v.id, v.members]));
-
-  totals = { models: data.models.length, kits: data.kits.length };
 
   variantMain = new Map((data.variants ?? []).map((v) => [v.id, v.main]));
   catalog = data;
