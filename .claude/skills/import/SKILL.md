@@ -1,6 +1,6 @@
 ---
 name: import
-description: Bring a source pack into the catalogue — add the pack so its models show on the TBD tab, turn models into workfiles with the importer, set the kit's scale and building grid, and keep the source colours. Use when asked to add or import a source pack or kit, adopt models from TBD, scale a kit, or fit a kit's building parts to the grid.
+description: Bring a source pack into the catalogue — add the pack so its models show on the TBD tab, turn models into workfiles with the importer, set the kit's scale and building grid, keep the source colours, check each model against the style brief, style guide and its kind in the catalogue, and end with a review page. Use when asked to add or import a source pack or kit, adopt models from TBD, scale a kit, or fit a kit's building parts to the grid.
 ---
 
 # Importing a pack
@@ -73,6 +73,14 @@ them, both from one config per pack:
 band, textures, and a row per model with its kind, materials and flags.
 Render the reference assets of each kind before choosing (`P06`).
 
+Judge every model on three things before it goes in, and fix what is off:
+
+- **Style brief**: `docs/style_brief.md`, S1–S6.
+- **Style guide**: `docs/asset_style_guide.md` and the `kind-rules` printout.
+- **Catalogue**: render it next to the current models of its kind, at the same
+  scale and from the same angle. Compare pose, size, thickness, detail, colour
+  and gradient.
+
 ## 4. Scale
 
 - **`P09`** — Scaling a kit or pack starts with one factor for all of it,
@@ -127,7 +135,14 @@ material may take: the `kind-rules` printout.
 Names follow `docs/names.md`: run `node lint/names.mjs` after the rebuild and fix
 what it finds with `node tools/names/rename.mjs`.
 
-## 8. Lessons from the Mint.gg pack
+## 8. Review
+
+Every import ends with a review page (`.claude/skills/review`) before the PR
+is merged, with all imported models on it. Give each item the source model as
+`before`, turned to the same pose as the workfile, and put every miss against
+the brief, the guide or the kind's peers in `why`.
+
+## 9. Lessons from the Mint.gg pack
 
 What went wrong and what fixed it, in the Mint.gg sessions of 18–22 December
 2026. Context, not rules.
