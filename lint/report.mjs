@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readGlb, readAccessor, worldMatrices } from '../catalog/tools/glb.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -8,21 +9,71 @@ export const read = (path) => JSON.parse(readFileSync(join(ROOT, path), 'utf8'))
 
 export const VARS = read('lint/variables.json');
 
-export const widthsOf = (findings, keys) =>
-  Object.fromEntries(keys.map((key) => [key, Math.max(...findings.map((f) => String(f[key]).length), 0)]));
+export const WORKFILES = join(ROOT, VARS.golden.workfiles);
 
-export function printTally(findings, key, { levels = true, width = 3, pad = true } = {}) {
+export function wordsOrHelp(help) {
+  const args = process.argv.slice(2);
+  if (args.includes('--help')) {
+    console.log(help);
+    process.exit(0);
+  }
+  return args;
+}
+
+export const modelsOf = (ids = []) => read(VARS.models).models
+  .map((m) => ({ ...m, id: `${m.kit}/${m.name}`, tags: m.tags ?? [] }))
+  .filter((m) => !ids.length || ids.includes(m.id));
+
+export const glbOf = (m) => readGlb(join(WORKFILES, `${m.id}.glb`));
+
+export function primitivesOf(glb) {
+  const { json } = glb;
+  const world = worldMatrices(json);
+  return json.nodes.flatMap((node, n) => {
+    const w = world[n];
+    if (!w || node.mesh === undefined) return [];
+    return json.meshes[node.mesh].primitives.filter((p) => (p.mode ?? 4) === 4).map((p) => {
+      const data = (name) => (p.attributes[name] === undefined ? null : readAccessor(glb, p.attributes[name]).data);
+      const raw = data('POSITION');
+      const points = Array.from({ length: raw.length / 3 }, (_, i) => [0, 1, 2]
+        .map((a) => w[a] * raw[3 * i] + w[a + 4] * raw[3 * i + 1] + w[a + 8] * raw[3 * i + 2] + w[a + 12]));
+      const index = p.indices === undefined ? points.map((_, i) => i) : readAccessor(glb, p.indices).data;
+      return {
+        world: w,
+        textured: Boolean(json.materials?.[p.material]?.pbrMetallicRoughness?.baseColorTexture),
+        points,
+        uv: data('TEXCOORD_0'),
+        normal: data('NORMAL'),
+        triangles: Array.from({ length: Math.floor(index.length / 3) }, (_, t) => [index[3 * t], index[3 * t + 1], index[3 * t + 2]]),
+      };
+    });
+  });
+}
+
+const { cols, rows } = VARS.golden.atlas;
+
+export function cellOf(uv, corners) {
+  const [u, v] = [0, 1].map((k) => corners.reduce((s, i) => s + uv[2 * i + k], 0) / 3);
+  return `${Math.floor(u * cols)},${Math.floor(v * rows)}`;
+}
+
+export function report(findings, checked, by = (f) => f.id.split('/')[0]) {
+  const sorted = [...findings].sort((a, b) => (a.rule ?? '').localeCompare(b.rule ?? '') || a.id.localeCompare(b.id));
+  const width = (key) => Math.max(0, ...sorted.map((f) => f[key]?.length ?? 0));
+  const columns = ['rule', 'id', 'kind'].map((key) => [key, width(key)]).filter(([, w]) => w);
   const tally = new Map();
-  for (const f of findings) {
-    const row = tally.get(f[key]) ?? { errors: 0, warnings: 0 };
-    row[levels ? `${f.level}s` : 'errors']++;
-    tally.set(f[key], row);
+  for (const f of sorted) {
+    console.log([f.level.padEnd(7), ...columns.map(([key, w]) => (f[key] ?? '').padEnd(w)), f.text].join('  '));
+    const row = tally.get(by(f)) ?? { error: 0, warning: 0 };
+    row[f.level]++;
+    tally.set(by(f), row);
   }
-  if (!tally.size) return;
-  console.log('');
-  const kw = pad ? Math.max(...[...tally.keys()].map((k) => k.length)) : 0;
-  for (const [name, row] of [...tally].sort(([a], [b]) => a.localeCompare(b))) {
-    const warnings = levels ? `  ${String(row.warnings).padStart(width)} warnings` : '';
-    console.log(`${name.padEnd(kw)}  ${String(row.errors).padStart(width)} errors${warnings}`);
+  const wide = Math.max(0, ...[...tally.keys()].map((k) => k.length));
+  if (tally.size) console.log('');
+  for (const [name, { error, warning }] of [...tally].sort(([a], [b]) => a.localeCompare(b))) {
+    console.log(`${name.padEnd(wide)}  ${String(error).padStart(4)} errors  ${String(warning).padStart(4)} warnings`);
   }
+  const errors = sorted.filter((f) => f.level === 'error').length;
+  console.log(`\n${checked}, ${sorted.length - errors} warnings, ${errors} errors`);
+  process.exitCode = errors ? 1 : 0;
 }

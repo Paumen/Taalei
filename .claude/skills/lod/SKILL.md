@@ -147,7 +147,7 @@ Indicators point at candidates; the render decides.
 
 **Too detailed**
 
-- **Thin parts**: `node lint/measures.mjs G27`. `tools/thin/walls.mjs <glb>`
+- **Thin parts**: `node lint/catalog.mjs G27`. `tools/thin/walls.mjs <glb>`
   lists each part the G27 wall check measures, with its mesh, wall and the
   spot where it is thinnest. Map the thin faces with
   `walls.mjs <glb> --draw <out.png>`, so the fix targets the part G27

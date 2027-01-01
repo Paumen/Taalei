@@ -1,4 +1,4 @@
-import { read, VARS, widthsOf } from './report.mjs';
+import { modelsOf, read, report, VARS, wordsOrHelp } from './report.mjs';
 import { idUnder } from './rules.mjs';
 
 const HELP = `tags.mjs
@@ -12,13 +12,9 @@ T13       a model's size is within grid.tolerance of its grid tag. Two numbers
 D08, D09  a material or recolour group holds one kind. A warning.
 Settings are grid and variantTypes in lint/variables.json.`;
 
-if (process.argv.includes('--help')) {
-  console.log(HELP);
-  process.exit(0);
-}
-
-const { models, variants } = read(VARS.models);
-const byId = new Map(models.map((m) => [`${m.kit}/${m.name}`, m]));
+wordsOrHelp(HELP);
+const { variants } = read(VARS.models);
+const byId = new Map(modelsOf().map((m) => [m.id, m]));
 const findings = [];
 const add = (level, rule, id, text) => findings.push({ level, rule, id, text });
 
@@ -29,7 +25,7 @@ for (const id of Object.keys(special.reasons)) if (!special.models.includes(id))
 const { tolerance, flatKinds } = VARS.grid;
 let gridded = 0;
 for (const [id, m] of byId) {
-  const tag = (m.tags ?? []).find((t) => t.startsWith('grid-'));
+  const tag = m.tags.find((t) => t.startsWith('grid-'));
   if (!tag) continue;
   gridded++;
   const steps = tag.slice('grid-'.length).replace('h', '').split('x').map((n) => Number(n.replace('-', '.')));
@@ -50,8 +46,4 @@ for (const g of groups) {
   if (kinds.length > 1) add('warning', VARS.variantTypes[g.type], g.id, `one group, ${kinds.length} kinds: ${kinds.join(', ')}`);
 }
 
-const w = widthsOf(findings, ['id']);
-for (const f of findings) console.log(`${f.level.padEnd(7)}  ${f.rule}  ${f.id.padEnd(w.id)}  ${f.text}`);
-const errors = findings.filter((f) => f.level === 'error').length;
-console.log(`\n${special.models.length} special, ${gridded} on the grid, ${groups.length} groups checked, ${findings.length - errors} warnings, ${errors} errors`);
-process.exitCode = errors ? 1 : 0;
+report(findings, `${special.models.length} special, ${gridded} on the grid, ${groups.length} groups checked`, (f) => f.rule);

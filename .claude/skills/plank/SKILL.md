@@ -116,7 +116,7 @@ anything:
 
 Run `node lint/golden.mjs` and
 `node lint/glb-lint.mjs <dir> --only-problems` on the changed files. Cuts add
-triangles: check `node lint/tpu.mjs` after `build-catalog.mjs`.
+triangles: check `node lint/catalog.mjs tpu` after `build-catalog.mjs`.
 
 ## 5. Review
 

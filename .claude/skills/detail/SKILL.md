@@ -16,7 +16,7 @@ rebuild, `review` the PO's verdicts.
 ## 1. Find candidates
 
 - **Dense overall:** sort `catalog/build/catalog.json` on `tpu` or `tris`, or
-  run `node lint/tpu.mjs` for models over their kind's budget.
+  run `node lint/catalog.mjs tpu` for models over their kind's budget.
 - **Dense for their kind:** within kinds whose models share a specific shape,
   form and size (apple, book, cleaver, human skull, axe; not
   ship, mammal, computer, toy,

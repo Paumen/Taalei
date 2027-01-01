@@ -5,7 +5,7 @@ Most tools print their use with `--help`; a few ignore it and just run, so look 
 
 ## Lints
 
-They read `catalog/build/catalog.json` unless marked glb, so run `node catalog/tools/build-catalog.mjs` first after model changes.
+They read `catalog/build/catalog.json`, those marked glb the model files too, so run `node catalog/tools/build-catalog.mjs` first after model changes.
 Run as `node lint/<name>.mjs`; `[ids]` means it takes model ids. PR: checked on every PR by `.github/workflows/golden.yml`.
 
 | lint | checks | read from | fix or set with |
@@ -14,19 +14,20 @@ Run as `node lint/<name>.mjs`; `[ids]` means it takes model ids. PR: checked on 
 | `names [ids]` | names against `docs/names.md`; PR | files | `tools/names/rename.mjs` |
 | `colours [ids]` | every colour on 6% or more of the surface belongs to one of the model's materials; PR | glb | `tools/edit/colour/recolour.mjs` |
 | `hardware [ids]` | fitted knobs, handles, dials, levers, bars, rings and buttons still have the shape of their piece; PR | glb | `tools/hardware/fit.mjs` |
-| `measures [row ids]` | the rows of `lint/measures.json` | | |
-| `size` | size per kind, kit sizes | | `tools/edit/shape/resize.mjs scale` |
-| `tpu` | tri budget | | |
-| `mat` | kind → materials | | |
-| `palette` | material colours | | |
-| `bands` | kind colours | | |
+| `catalog [checks] [row ids] [ids]` | the limits per kind; one or more of the checks below, all without one | | |
+| `catalog size` | size per kind, kit sizes | | `tools/edit/shape/resize.mjs scale` |
+| `catalog tpu` | tri budget | | |
+| `catalog mat` | kind → materials | | |
+| `catalog palette` | material colours | | |
+| `catalog bands` | kind colours | | |
+| `catalog measures` | the rows of `lint/measures.json`; `catalog G27` runs one row | | |
+| `catalog backface` | back faces, from `catalog/build/backfaces.json`, made by `node catalog/tools/backfaces.mjs` | | `tools/edit/shape/backface-fix.mjs` |
 | `tags` | special reasons, grid tag against size, one kind per material or recolour group | | |
-| `backface` | back faces, from `catalog/build/backfaces.json`, made by `node catalog/tools/backfaces.mjs` | | `tools/edit/shape/backface-fix.mjs` |
 | `sides [ids]` | round loops over 32 sides | glb | |
 | `surface [ids]` | seat, mattress and table top heights per kind | glb | `tools/edit/shape/resize.mjs legs` |
 | `ceramic [ids]` | ceramic pots shaded by facing, within their band range | glb | `tools/edit/material/ceramic-shade.mjs` |
-| `glass` | see-through glass: part name and one shared material | glb | `tools/edit/material/see-through.mjs` |
-| `glow` | tag `special-emissive` and the `glow` material go together, and the glow is not one flat tone | glb | `tools/edit/material/glow.mjs` |
+| `glass [ids]` | see-through glass: part name and one shared material | glb | `tools/edit/material/see-through.mjs` |
+| `glow [ids]` | tag `special-emissive` and the `glow` material go together, and the glow is not one flat tone | glb | `tools/edit/material/glow.mjs` |
 | `flat [ids]` | a model with no gradient in any colour | glb | `tools/edit/colour/v-profile.mjs` |
 | `twine [ids]` | rope models are in the twine band and its stripes show | glb | `tools/edit/material/twine-uv.mjs` |
 
@@ -87,15 +88,15 @@ One tool or two:
 
 | tool | does | kind | material | colour | rules and style |
 |---|---|---|---|---|---|
-| `resize scale` | resizes the whole model; without options it builds a root scale into the geometry | | | | `R04`, `R01`, lint `size` |
+| `resize scale` | resizes the whole model; without options it builds a root scale into the geometry | | | | `R04`, `R01`, lint `catalog size` |
 | `resize stretch` | stretches along x, y or z | building parts on the grid | | | `P10`, `T13` |
 | `resize legs` | moves a seat or top up or down without resizing it | `householdfurnishing-furniture` | | | `G33`, lint `surface` |
 | `upright` | turns, grounds and centres | | | | `G05`, `G06` |
 | `autosmooth <degrees>` | smooth shading below the angle: 60 makes faceted round bodies read round, 30 keeps hard edges crisp | | | | `G01`, `S5b` |
 | `flip-diagonals` | turns spiky diagonals on flat quads, no look change | | | | |
 | `close-under` | caps holes that face down | | | | `G28` |
-| `backface-fix` | flips, caps and backs faces seen from behind; often makes slivers worse, so check the render | | | | `G28`, lint `backface` |
-| `slim` | cuts triangles by dropping, thinning or swapping parts; see the lod skill | | | | `S2`, `S3`, lint `tpu` |
+| `backface-fix` | flips, caps and backs faces seen from behind; often makes slivers worse, so check the render | | | | `G28`, lint `catalog backface` |
+| `slim` | cuts triangles by dropping, thinning or swapping parts; see the lod skill | | | | `S2`, `S3`, lint `catalog tpu` |
 
 ### Thin and chunky
 

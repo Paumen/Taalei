@@ -1,10 +1,7 @@
-import { join, dirname, resolve } from 'node:path';
-import { readdirSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
-import { readGlb, readAccessor } from '../catalog/tools/glb.mjs';
-import { read, VARS } from './report.mjs';
+import { readAccessor } from '../catalog/tools/glb.mjs';
+import { glbOf, modelsOf, report, VARS, wordsOrHelp } from './report.mjs';
 
-const HELP = `glow.mjs
+const HELP = `glow.mjs [kit/model ...]
 
 Checks glow against glow in lint/variables.json, read from the workfiles. A
 model tagged with glow.tag has parts with the material named glow.name, and a
@@ -15,16 +12,8 @@ its band, else a warning.
 Whether the right parts glow is not checked. Set the material with
 node tools/edit/material/glow.mjs.`;
 
-if (process.argv.includes('--help')) {
-  console.log(HELP);
-  process.exit(0);
-}
-
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const { tag, name, minTone } = VARS.glow;
 const { rows } = VARS.golden.atlas;
-const DIR = join(ROOT, VARS.golden.workfiles);
-const tagged = new Set(read('catalog/data/tags.json').tags.find((t) => t.id === tag).models);
 
 const givesLight = (m) => (m.emissiveFactor ?? []).some((v) => v > 0);
 const isStandard = (m) => {
@@ -63,23 +52,10 @@ function isFlat(glb) {
   return tones.length > 0 && (tones.reduce((a, b) => Math.max(a, b)) - tones.reduce((a, b) => Math.min(a, b))) * rows < minTone;
 }
 
-let checked = 0;
-let errors = 0;
-let warnings = 0;
-for (const kit of readdirSync(DIR).sort()) {
-  for (const file of readdirSync(join(DIR, kit)).filter((f) => f.endsWith('.glb')).sort()) {
-    const id = `${kit}/${file.slice(0, -4)}`;
-    checked++;
-    const glb = readGlb(join(DIR, kit, file));
-    for (const text of findingsOf(glb, tagged.has(id))) {
-      errors++;
-      console.log(`error    ${id}  ${text}`);
-    }
-    if (isFlat(glb)) {
-      warnings++;
-      console.log(`warning  ${id}  the glow is one flat tone`);
-    }
-  }
-}
-console.log(`\n${checked} checked, ${tagged.size} tagged ${tag}, ${warnings} warnings, ${errors} errors`);
-process.exitCode = errors ? 1 : 0;
+const models = modelsOf(wordsOrHelp(HELP));
+const findings = models.flatMap((m) => {
+  const glb = glbOf(m);
+  const found = findingsOf(glb, m.tags.includes(tag)).map((text) => ({ level: 'error', id: m.id, text }));
+  return isFlat(glb) ? [...found, { level: 'warning', id: m.id, text: 'the glow is one flat tone' }] : found;
+});
+report(findings, `${models.length} checked`);

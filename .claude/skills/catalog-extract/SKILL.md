@@ -96,7 +96,7 @@ also carries something that reads correctly moves only on the marked parts:
 
 `--list` numbers the parts; `render.mjs --isolate` tiles them in its own order,
 so take the number from `--list` and check it on a copy first. A mark with no
-`add` names no target: ask. After a recolour, run `palette.mjs` — a material
+`add` names no target: ask. After a recolour, run `lint/catalog.mjs palette` — a material
 tag that only held through the old band now fails.
 
 A mark can show that an import merged two source colours (the style guide's
@@ -106,8 +106,8 @@ A mark can show that an import merged two source colours (the style guide's
 
 After a tag edit, run the lints and let them name what no longer fits:
 
-    node lint/palette.mjs        # a material whose band is not on the model
-    node lint/mat.mjs            # a kind that demands a subtype
+    node lint/catalog.mjs palette    # a material whose band is not on the model
+    node lint/catalog.mjs mat        # a kind that demands a subtype
 
 A tag an extract adds can leave a finding with no geometry to satisfy it — a
 `textile-rope` tag on a bag with no tie is a modelling request. Report it rather than

@@ -91,7 +91,7 @@ Judge every model on three things before it goes in, and fix what is off:
   model ids and manifest rows.
 
 Check the kit against the catalogue on the curves page
-(`catalog/app/size-curves.html`) and with `node lint/size.mjs`, which reports
+(`catalog/app/size-curves.html`) and with `node lint/catalog.mjs size`, which reports
 a kit far off the middle of its kinds' ranges.
 
 ## 5. Building parts on the grid

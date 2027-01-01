@@ -35,7 +35,7 @@ tones across the gradient carry over, they are not flattened to one colour.
 ### What the palettes will and will not take
 
 Run `node lint/kind-rules.mjs <kind>` before choosing, not after
-`palette.mjs` complains: it prints what `lint/materials.json` and
+`lint/catalog.mjs palette` complains: it prints what `lint/materials.json` and
 `lint/kinds.json` hold for that kind.
 
 - Most materials force one band, and some kinds narrow the materials: the
@@ -44,7 +44,7 @@ Run `node lint/kind-rules.mjs <kind>` before choosing, not after
 - Material subtypes follow the tree in `lint/materials.json`, not the id:
   `bark` is not under `wood`, `wick` is under `textile`, and the `special-*`
   materials are not under `special`.
-- Run both colour checks: `palette.mjs` passes a material when one of the
+- Run both colour checks: `lint/catalog.mjs palette` passes a material when one of the
   model's bands fits it; `colours.mjs` checks that every colour on 6% or more of the
   surface fits one of the materials.
 
@@ -82,9 +82,7 @@ so each `main` leads one cluster only.
 
     node catalog/tools/backfaces.mjs
     node catalog/tools/build-catalog.mjs
-    node lint/size.mjs
-    node lint/tpu.mjs
-    node lint/measures.mjs
+    node lint/catalog.mjs
     node catalog/tools/build-lists.mjs
     node catalog/tools/build-thumbs.mjs --jobs 4
     node catalog/tools/size-curves.mjs

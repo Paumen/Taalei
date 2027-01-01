@@ -1,5 +1,5 @@
 import { existsSync } from 'node:fs';
-import { VARS } from './report.mjs';
+import { report, VARS, wordsOrHelp } from './report.mjs';
 import { cross, dot, len, sub } from '../catalog/tools/glb.mjs';
 import { fitted, placed } from '../tools/hardware/fit.mjs';
 import { load, workfile } from '../tools/hardware/mesh.mjs';
@@ -19,13 +19,8 @@ the share other geometry may take up around it, flush or lower left out.
 After changing a piece, run node tools/hardware/fit.mjs <kit/model | all> and look at
 the result. After scaling a model, set at and box of its hardware first.`;
 
-if (process.argv.includes('--help')) {
-  console.log(HELP);
-  process.exit(0);
-}
-
 const { tolerance, hidden, extra, flush } = VARS.hardware;
-const only = process.argv.slice(2);
+const only = wordsOrHelp(HELP);
 const area = ([a, b, c]) => len(cross(sub(b, a), sub(c, a))) / 2;
 const middle = (t) => [0, 1, 2].map((k) => (t[0][k] + t[1][k] + t[2][k]) / 3);
 const cellOf = ([u, v]) => `${Math.floor(u * 16)},${Math.floor(v * 4)}`;
@@ -71,7 +66,8 @@ function check(slot, model) {
 }
 
 const ids = fitted().filter((id) => !only.length || only.includes(id));
-let checked = 0, errors = 0;
+const findings = [];
+let checked = 0;
 for (const id of ids) {
   const { glb, prims } = load(workfile(id));
   const slots = glb.json.asset.extras.hardware.filter((s) => !s.bare);
@@ -79,11 +75,7 @@ for (const id of ids) {
   const model = prims.flatMap(triangles);
   for (const slot of slots) {
     checked++;
-    for (const text of check(slot, model)) {
-      errors++;
-      console.log(`error  ${id}  ${slot.piece} at ${slot.at.join(', ')}  ${text}`);
-    }
+    for (const text of check(slot, model)) findings.push({ level: 'error', id, text: `${slot.piece} at ${slot.at.join(', ')}  ${text}` });
   }
 }
-console.log(`\n${checked} pieces checked on ${ids.length} models, ${errors} errors`);
-process.exitCode = errors ? 1 : 0;
+report(findings, `${checked} pieces checked on ${ids.length} models`);
