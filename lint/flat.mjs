@@ -10,7 +10,7 @@ Checks S6: a model does not read flat. Warns when every colour band on a model
 is one flat tone, so no band runs light to dark over at least flat.minTone of
 its height. One band with a gradient is enough to pass. Read from the workfiles.
 Settings are under flat in lint/variables.json. Set a gradient with
-node tools/import/v-profile.mjs.`;
+node tools/edit/colour/v-profile.mjs.`;
 
 const only = process.argv.slice(2);
 if (only.includes('--help')) {

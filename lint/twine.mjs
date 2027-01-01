@@ -11,7 +11,7 @@ one flat tone, without stripes. Error when the model has no twine, or when more
 than twine.maxFlat of its twine surface is flat. Read from the workfiles, sets
 included. Settings are under twine in lint/variables.json.
 Whether every rope part is in twine is not checked. Set the stripes with
-node tools/import/twine-uv.mjs.`;
+node tools/edit/material/twine-uv.mjs.`;
 
 const only = process.argv.slice(2);
 if (only.includes('--help')) {

@@ -14,7 +14,7 @@ better makes a blanket a dull hard block. What right looks like is in
 
 ## Steps
 
-1. **Where are the triangles?** `node tools/detail/slim.mjs parts <glb>`
+1. **Where are the triangles?** `node tools/edit/shape/slim.mjs parts <glb>`
    (`--mesh` on models of several meshes). Identical parts are grouped
    (`10× 60`). Take the parts that carry most of the triangles. For a thin flag, take the part
    `tools/thin/walls.mjs <glb>` names.

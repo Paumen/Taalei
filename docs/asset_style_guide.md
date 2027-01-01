@@ -80,7 +80,7 @@ Check: `size`, which also reports a whole kit that is off. *Misses:* a model ins
 - Mixed kinds and the rest: the range that holds all their models, at least ×1.5 wide.
 - A `scale` value whose models do not fit the multiplied limits gets limits of its own.
 
-**`G33` Furniture a character uses is sized to the character, not to real life.** So the surface the character touches has a fixed height per kind: seats, mattresses, table and desk tops, counters, sinks, stoves, bath rims. Don't scale furniture to real proportions, and don't raise the height to fit a model: move the surface with `tools/import/leg-stretch.mjs`.
+**`G33` Furniture a character uses is sized to the character, not to real life.** So the surface the character touches has a fixed height per kind: seats, mattresses, table and desk tops, counters, sinks, stoves, bath rims. Don't scale furniture to real proportions, and don't raise the height to fit a model: move the surface with `tools/edit/shape/resize.mjs legs`.
 
 - A table top sits 0.15 above the seat that goes with it. The top of a railing is at 0.30.
 - These keep their own height: floor beds, bedrolls, loose bed covers, stair handrails, race-track rails, kerbs, folded chairs, sloping market tables and urinals.
@@ -164,12 +164,12 @@ Checked by eye: the `eye` rules of the kind, and these, which hold on any kind:
 Glass you can see through is tagged `glass-transparent`, whatever the model; opaque glass uses the `glass` band.
 
 - **`G36`** — Only kinds where what is inside the glass is worth seeing may have it: `seethrough` in `lint/kinds.json`. Check: `measures`.
-- It is a part of its own named `glass`, a child of the part it sits on so it moves along in an animation, with one shared material. Set with `tools/import/see-through.mjs`. Check: `glass`.
+- It is a part of its own named `glass`, a child of the part it sits on so it moves along in an animation, with one shared material. Set with `tools/edit/material/see-through.mjs`. Check: `glass`.
 - *Misses:* double sided only where the back of a pane can be seen past everything else, from any side the model shows, its open doors and lids included; single everywhere else, closed panes and bottles too. What was hidden now shows: liquid is a body of its own with a flat top, and nothing inside is cut open.
 
 ### 4.3 Glow
 
-The parts of a `special-emissive` model that give light have a material of their own, named `glow`, so they keep their `amber` in the dark. Amber that is paint, not light, stays on the shared material. Set with `tools/import/glow.mjs`.\
+The parts of a `special-emissive` model that give light have a material of their own, named `glow`, so they keep their `amber` in the dark. Amber that is paint, not light, stays on the shared material. Set with `tools/edit/material/glow.mjs`.\
 Check: `glow`. *Misses:* whether the right parts glow.
 
 ---

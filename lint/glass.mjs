@@ -13,7 +13,7 @@ glass.name, nothing else in those parts, and one material with exactly the
 settings of glass.material; only doubleSided may differ per model. A model
 without the tag has no see-through part. Smoke is left out.
 Which kinds may carry it is G36 in lint/measures.json (seethrough on the kind
-in lint/kinds.json). Fix the settings with node tools/import/see-through.mjs --all.`;
+in lint/kinds.json). Fix the settings with node tools/edit/material/see-through.mjs --all.`;
 
 if (process.argv.includes('--help')) {
   console.log(HELP);

@@ -53,20 +53,20 @@ A kit slug goes by artist: `ken-` (Kenney), `kay-` (KayKit), `isa-` (Isa),
 `quat-` (Quaternius), `rgp-` (RG Poly), `ipoly-` (iPoly3D), `rey-` (reyshapes), `rgs-` (Rgsdev), `3dm-` (3dmodelscc0), `aq-` (AssetQuest), `m3-` (M3), `avra-` (Avramania); anything else takes the kit's own word. Two words at
 most. A kit needs its row in `catalog/data/manifest.js` (slug, url, note,
 licence label; `name` only when it differs from the slug);
-`tools/importer/zet-catalogus.mjs` writes it when missing. Kits that share
+`tools/import/add-to-catalog.mjs` writes it when missing. Kits that share
 style and source units go in a collection row there (`collection`, `kits`, and
 `name` only when it differs from the collection id); see `P15` in §4.
 
 ## 3. Workfiles
 
-`tools/importer/importeer.mjs` turns source models into workfiles and
-`tools/importer/zet-catalogus.mjs` writes what the catalogue reads about
+`tools/import/import.mjs` turns source models into workfiles and
+`tools/import/add-to-catalog.mjs` writes what the catalogue reads about
 them, both from one config per pack:
 
-    node tools/importer/importeer.mjs <kit>.json
-    node tools/importer/zet-catalogus.mjs <kit>.json
+    node tools/import/import.mjs <kit>.json
+    node tools/import/add-to-catalog.mjs <kit>.json
 
-`tools/importer/README.md` is the config reference: scale, source colour to
+`tools/import/README.md` is the config reference: scale, source colour to
 band, textures, and a row per model with its kind, materials and flags.
 Render the reference assets of each kind before choosing (`P06`).
 
@@ -81,7 +81,7 @@ Judge every model on three things before it goes in, and fix what is off:
 ## 4. Scale
 
 - **`P09`** — Scaling a kit or pack starts with one factor for all of it,
-  with `tools/import/scale.mjs`; models may take their own factor after that.
+  with `tools/edit/shape/resize.mjs scale`; models may take their own factor after that.
   `taaleiland.schaal` records each model's factor. No root node carries a
   scale (`R04`).
 - **`P15`** — Kits of one style whose source packs share units form a
@@ -104,15 +104,15 @@ How a kit gets there:
   doorway and window walls 1.0 high, the width factor makes its plain wall
   the nearest tile width. A kit without walls takes its floor tile and one
   factor.
-- The factors are in `lint/grid.json`, set with `scale.mjs --by <width
-  factor>`, then `stretch.mjs --y <height factor / width factor>`. The kit's
+- The factors are in `lint/grid.json`, set with `resize.mjs scale --by <width
+  factor>`, then `resize.mjs stretch --y <height factor / width factor>`. The kit's
   ladders, catwalks, decks, docks, railings and chimneys take them too,
   ladders the height factor alone.
 - A part within 20% of the grid steps is stretched onto them with
-  `tools/import/stretch.mjs`, and tagged with its `grid` value (`T13`).
-- Door openings are brought to size with `tools/import/door-open.mjs`; a
+  `tools/edit/shape/resize.mjs stretch`, and tagged with its `grid` value (`T13`).
+- Door openings are brought to size with `tools/edit/kind/door-open.mjs`; a
   loose door that fits the opening is stretched to match (`--door`).
-- Floor slabs are set with `tools/import/floor-slab.mjs`.
+- Floor slabs are set with `tools/edit/kind/floor-slab.mjs`.
 
 ## 6. Source colours
 
@@ -156,8 +156,8 @@ were picked as easy and ended as a 5: judge from close-ups, not from a thumb.
 **Colour.**
 
 - Cut from the source glb in the zip. The TBD previews store their numbers
-  differently, and `kleurvlakken.py` stops on them.
-- `kleurvlakken.py` smeared the tractor's colours. One colour per triangle, plus
+  differently, and `colour-areas.py` stops on them.
+- `colour-areas.py` smeared the tractor's colours. One colour per triangle, plus
   exact cuts (plane, disc, arc) where the border should be straight or round,
   came out clean.
 - Give painted shadow the colour of the part it lies on. Carry it over as tone

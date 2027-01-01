@@ -1,6 +1,6 @@
 import { writeFileSync } from 'node:fs';
 import { readGlb, writeGlb, readAccessor } from '../../catalog/tools/glb.mjs';
-import { repack, fixBounds } from '../import/mesh-edit.mjs';
+import { repack, fixBounds } from '../edit/mesh-edit.mjs';
 
 export const BINS = 100;
 export const HELD = /^obj-(equipment-(weapon|tool)|kitchenware-cookware-utensil|kitchenware-tableware-(cutlery|drinkware)|vessel-bottle-glass)/;

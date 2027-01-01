@@ -11,14 +11,14 @@ says in what order to do the work and which tool does each part.
 
 A workfile in `kits/workfiles` is the asset itself. §7 says how to work a lint
 error. A wrong band is moved in place
-with `tools/import/recolour.mjs`, for the whole band or for named parts. A
+with `tools/edit/colour/recolour.mjs`, for the whole band or for named parts. A
 triangle spanning two colormap cells, or a flat face whose triangles show
-different colours, is evened in place with `tools/import/face-bands.mjs`.
+different colours, is evened in place with `tools/edit/colour/face-bands.mjs`.
 A model lying in its source pose where its kind stands upright is turned in
-place with `tools/import/upright.mjs`, which also grounds and centres it.
-A kit's size is set in place with `tools/import/scale.mjs --to` (or `--by` for a kit
+place with `tools/edit/shape/upright.mjs`, which also grounds and centres it.
+A kit's size is set in place with `tools/edit/shape/resize.mjs scale --to` (or `--by` for a kit
 with per-model factors), which writes it into the geometry.
-Back faces (`G28`) are repaired in place with `tools/import/backface-fix.mjs`: it
+Back faces (`G28`) are repaired in place with `tools/edit/shape/backface-fix.mjs`: it
 removes or parts doubled faces, flips faces seen only from behind, caps flat holes
 and gives one-sided faces a back side. Measure again with `catalog/tools/backfaces.mjs`,
 run the other lints and render, and put back every model that did not get better.
@@ -62,10 +62,10 @@ tag means: its `description` in `catalog/data/tags.json`.
 Never write these by hand: `animation` and the artist tags (`kay`, `ken`,
 `qua`, …) are derived by `build-catalog.mjs`, `size` is measured.
 
-`build-catalog.mjs` and `zet-catalogus.mjs` throw on a material carried with its
+`build-catalog.mjs` and `add-to-catalog.mjs` throw on a material carried with its
 subtype; the tag editor drops the other one when either is picked.
 
-`tools/importer/zet-catalogus.mjs` throws on any kind, material or flag id that
+`tools/import/add-to-catalog.mjs` throws on any kind, material or flag id that
 is not already a row in `catalog/data/tags.json`. Check the whole set of ids against that file before the
 first run.
 
@@ -161,7 +161,7 @@ at every step that compares models.
 1. **Common sense.** Does the model need these colours to read as what it is?
 2. **Materials.** Which materials take which colours? Would a material lose
    much detail with one colour fewer in this model? If not, merge it with
-   `tools/import/recolour.mjs`.
+   `tools/edit/colour/recolour.mjs`.
 3. **Peers.** When every colour is still needed, check the kind's other
    models. If they share the problem, propose raising `bands.max` on
    the kind. Do not set it.
