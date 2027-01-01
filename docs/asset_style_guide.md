@@ -121,7 +121,7 @@ A grip the fist closes around is 0.03–0.05 thick, as on the KayKit weapons.
 
 **`P10` Building parts share one size system, so parts of different kits fit.** They are building-part walls, floors, roofs, doors, windows, pillars, frames, corridors and gates, and stairs, platforms and ramps.
 
-- A storey is 1.0 high and a wall tile 0.5, 1, 2 or 3 wide. Parts sit on the grid steps (`T13`).
+- A storey is 1.0 high and a wall tile 0.5, 1, 1.5, 2, 3 or 4 wide. Parts sit on the grid steps (`T13`).
 - A door opening is at least 0.4 wide and 0.8 high; a loose door fits it.
 - A floor tile has a slab 0.05 thick; what stands on it keeps its own height, and a pit or block below or above the slab keeps the tile as it is.
 
@@ -138,7 +138,7 @@ The kind tree and how a model gets its kind: `docs/kinds.md`. What each flag mea
 - **`T05`** — `special` exempts a model from colour rules, so each use records its bands and why, under `reasons` of the tag in `catalog/data/tags.json`. Check: `tags`.
 - **`T07`** — A whole building carries its `storeys`, in steps of 0.5. It is the only size a building is held to. Read it from door height, wall bands and floor lines; a room in the roof is half a step. Where they do not read, take the height against the kit's own storeyed buildings. Not on `comp`, `plural`, `pickup`, `broken` and `piece`. The build stops on a missing one; whether the number is right is checked by eye.
 - **`T12`** — `scale-small` is a clearly smaller version (half, low, short, small), `scale-big` a clearly bigger one (double, high, long, tall); none for the regular size. Only on kinds that set `scale`. A new split on size may be an attribute as well as a kind.
-- **`T13`** — A model of a kind with `grid` in `lint/kinds.json`, in a kit of `lint/grid.json`, carries its size on the building grid in steps of 0.5, half steps as `grid-0-5x1`. Width × height for a wall, frame, gateway or doorway; width × depth, longest side first, for a floor, roof or corridor; only the height for a pillar (`grid-h1`); width × depth × height for stairs, platforms and ramps (`grid-1x1x1`). A model within 20% of the steps sits on them; only trims, eaves and log ends stick out past its cell, by at most 15%. None on corners, end caps and eaves. The floor, wall and roof units carry no `scale`. Check: `tags`, the size within 20% only.
+- **`T13`** — A model of a kind with `grid` in `lint/kinds.json`, in a kit of `lint/grid.json`, carries its size on the building grid: 0.5, 1, 1.5, and from 2 up only whole sizes, half steps as `grid-0-5x1`. Width × height for a wall, frame, gateway or doorway; width × depth, longest side first, for a floor, roof or corridor; only the height for a pillar (`grid-h1`); width × depth × height for stairs, platforms and ramps (`grid-1x1x1`). On those three the height is where you stand, without railing, and it is 0.5 or 1, where the next floor is; exceptions are in `grid.exemptStand` of `lint/variables.json`. A model within 20% of the steps sits on them; only trims, eaves and log ends stick out past its cell, by at most 15%. None on corners, curves, end caps, side pieces and eaves, nor on `comp`, `plural`, `pickup`, `broken`, `piece` and the `scale` tags. The floor, wall and roof units carry no `scale`. Check: `tags`.
 - **`T14`** — A whole building carries one `style` of those in `catalog/data/tags.json`. The build stops on a missing one.
 
 ---
