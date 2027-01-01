@@ -12,8 +12,7 @@ Repo root: the current working directory. Run dir: `{{dir}}`.
 - `docs/style_brief.md`, whole: the catalogue style (`S1`–`S6`) and what is easy
   to misjudge in a render.
 - `docs/asset_style_guide.md` §1 to §5, whole, with the Read tool (no
-  `head` cut, the colour rules are at the end). `I05`: a model is like its
-  deepest kind in shape, colour and style.
+  `head` cut, the colour rules are at the end).
 - `node lint/kind-rules.mjs <kind>` for each of your kinds: its size, triangle,
   thickness, material and band limits, and what its peers carry.
 - `.claude/skills/catalog-assets/SKILL.md` §3 (bands) and §4 (tags).
@@ -113,11 +112,9 @@ makes a model worse is undone (`cp {{dir}}/src/<kit>__<name>.glb kits/workfiles/
 More than 1.5x the model's triangles is typically too much, and more than double would be exceptional.
 
 Tags are set only through your `result.json`, never by editing
-`catalog/data/tags.json`: kind (exactly one, the deepest leaf), material
-(the subtype, never its parent on top), flags (`plural`, `pickup`, `comp`,
-`broken`, `piece`, `mounted`, `tba`), attributes, themes. Every id must already be a
-row in `tags.json`. `hero` and `special` are the PO's: put a proposal in
-`notes` instead.
+`catalog/data/tags.json`, by the rules in the style guide's §3. Every id must
+already be a row in `tags.json`. A proposal for `hero` or `special` goes in
+`notes`.
 
 Never: touch models outside the group, run `build-catalog`, `build-thumbs`,
 `build-lists` or the `lint/*.mjs` suites other than `kind-rules.mjs` and

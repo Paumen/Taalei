@@ -55,8 +55,6 @@ learnings (§6).
   make a model a special type within its kind: inlaid gems on a warhammer,
   numbers on a dartboard, twisted cake candles, a glowing bulb in a lamp.
   Losing them is a revert even when the kind still reads.
-- Wear, notches and chips on a plain object are character, not minor detail
-  (`S2`).
 - A repeat's count matters in proportion to how much it is the look. Ask
   whether the result still reads as "covered in sprinkles" or "a spiral
   binding", not what share was cut: the same cut can be too much on one

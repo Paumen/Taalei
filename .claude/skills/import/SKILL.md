@@ -116,12 +116,7 @@ How a kit gets there:
 
 ## 6. Source colours
 
-- **`P11`–`P14`** — Source colours: 2, keep 2 (`P11`); 3–4, may drop 1
-  (`P12`); 5, may drop 2 (`P13`); 6 or more, keep at least 3 (`P14`).
-
-Two source colours on one band is a bug, not a style choice, except where
-they colour like parts of one material, such as planks of the same wood: those
-share one band and differ in tone (`S6`), and count as one source colour. Which band a
+How many source colours an import keeps: the style guide's `P11`. Which band a
 material may take: the `kind-rules` printout.
 
 ## 7. Tags, variants, check

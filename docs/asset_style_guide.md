@@ -57,7 +57,7 @@ Two more for every model, by eye:
 ### 2.2 Thickness
 
 - **`G27` Nothing is thin enough to look fragile** (`S4b`). 0.005 is a hard floor: no part gets thinner and no fix aims below it. Sticks and tubes have a higher minimum per kind (`thin.min`). Excepted because the part is thin by nature: the ropes and cords of `mint/garden-swing-wood` and `taalei-kit/paper-lantern`, the strings of `taalei-kit/newtons-cradle`. `sq-pool/changing-stall` is excepted for its fitted steel handle.\
-  Check: `measures`. Past the minimum, thicker is no better.
+  Check: `measures`.
 - **`G34` Glasses and cups stay thin-walled**, so they don't read as heavy blocks (`S4b`). Goblets may be thickest, then stemware.\
   Check: `measures`. *Misses:* a thin stem under a thick wall, and any model holding a drink, since the drink reads as wall.
 - **`I01` A model far thinner than its kind may have parts that are too thin** (`S4b`). It is a pointer, not a fault.\
@@ -136,6 +136,7 @@ Check: `tags`, for the grid size only. *Misses:* door openings and floor slabs.
 The kind tree and how a model gets its kind: `docs/kinds.md`. What each flag means: its description in `catalog/data/tags.json`.
 
 - A model has one kind, its materials (never the top groups `mineral`, `plant`, `animal` or `polymer`), and flags and themes where they fit. Artist tags come from the kit, for every artist who is known. Of each attribute (`storeys`, `style`, `grid`, `scale`) it has at most one value.
+- `hero` and `special` are the PO's to assign: Claude proposes them, never sets them.
 - **`T05`** — `special` exempts a model from colour rules, so each use records its bands and why, under `reasons` of the tag in `catalog/data/tags.json`. Check: `tags`.
 - **`T07`** — A whole building carries its `storeys`, in steps of 0.5. It is the only size a building is held to. Read it from door height, wall bands and floor lines; a room in the roof is half a step. Where they do not read, take the height against the kit's own storeyed buildings. Not on `comp`, `plural`, `pickup`, `broken` and `piece`. The build stops on a missing one; whether the number is right is checked by eye.
 - **`T12`** — `scale-small` is a clearly smaller version (half, low, short, small), `scale-big` a clearly bigger one (double, high, long, tall); none for the regular size. Only on kinds that set `scale`. A new split on size may be an attribute as well as a kind.
@@ -194,8 +195,10 @@ Check: `bands`. *Misses:* it passes when one band on the model fits. Every part 
 
 ### 5.3 Few colours
 
-**An object has few colours, and no colour without a reason** (`S6`). So the number of bands is capped, by how many materials a model has, its size and its kind (`G11`–`G17`, `G30`). A kind gets a higher cap only where several colours define the thing itself. `G09` asks for at least one material. `G31` keeps `taupe-dark` off small models, except for soil.\
+**An object has few colours, and no colour without a reason** (`S6`). So a model has at most 5 bands, 6 when its size is `l` or `xl`, or the higher cap of its kind (`G13`, `bands.max` in `lint/kinds.json`). A kind gets a higher cap only where several colours define the thing itself. `G09` asks for at least one material. `G31` keeps `taupe-dark` off small models, except for soil.\
 Check: `measures`. *Misses:* too few colours, and a colour that adds nothing.
+
+**`P11` An import keeps its source colours apart**: of 2, both; of 3 or 4, at most 1 fewer; of 5, at most 2 fewer; of 6 or more, at least 3. Two source colours on one band is a bug, except for like parts of one material, such as planks of the same wood: those share a band, differ in tone (`S6`) and count as one source colour. By eye.
 
 ### 5.4 By eye
 
