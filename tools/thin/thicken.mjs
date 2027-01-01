@@ -1,6 +1,6 @@
 import { writeFileSync } from 'node:fs';
 import { readGlb, writeGlb, readAccessor, thinnestWall, dot, sub, cross } from '../../catalog/tools/glb.mjs';
-import { repack, fixBounds, editablePrimitives, primitiveMatrix } from '../import/mesh-edit.mjs';
+import { repack, fixBounds, editablePrimitives, primitiveMatrix } from '../edit/mesh-edit.mjs';
 
 const HELP = `thicken.mjs <in.glb> --to <wall> [--out <out.glb>] [--parts ids] [--list]
 Grows every closed part whose wall is under <wall> by pushing each face out

@@ -9,7 +9,7 @@ const HELP = `colours.mjs [kit/model ...]
 Checks that every colour on a model belongs to one of the materials it carries,
 with the palettes lint/palette.mjs uses. Errors on each band no material allows
 that covers at least colours.limit of the model's surface, except the bands a
-special reason names. Read from the workfiles. Fix one with a missing material tag, tools/import/recolour.mjs, or a
+special reason names. Read from the workfiles. Fix one with a missing material tag, tools/edit/colour/recolour.mjs, or a
 palette.<material> on the kind in lint/kinds.json.
 Settings are under colours in lint/variables.json; colours.extra adds bands to a
 material for this check only.`;

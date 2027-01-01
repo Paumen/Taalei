@@ -13,7 +13,7 @@ of its own texture, and no other material gives light.
 Style guide §5.4: the glow runs light to dark over at least glow.minTone of the height of
 its band, else a warning.
 Whether the right parts glow is not checked. Set the material with
-node tools/import/glow.mjs.`;
+node tools/edit/material/glow.mjs.`;
 
 if (process.argv.includes('--help')) {
   console.log(HELP);
@@ -47,7 +47,7 @@ function findingsOf({ json }, hasTag) {
   if (!glow.length && hasTag) out.push(`tagged ${tag}, but nothing glows`);
   if (glow.length > 1) out.push(`${glow.length} ${name} materials, not 1`);
   for (const m of used) {
-    if (m.name === name && !isStandard(m)) out.push(`material ${name} differs from the one tools/import/glow.mjs sets`);
+    if (m.name === name && !isStandard(m)) out.push(`material ${name} differs from the one tools/edit/material/glow.mjs sets`);
     if (m.name !== name && givesLight(m)) out.push(`material ${m.name} gives light, but is not named ${name}`);
   }
   return out;

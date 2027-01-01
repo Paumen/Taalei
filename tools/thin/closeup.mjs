@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { readGlb, readAccessor, copyGlb } from '../../catalog/tools/glb.mjs';
-import { editablePrimitives, primitiveMatrix } from '../import/mesh-edit.mjs';
+import { editablePrimitives, primitiveMatrix } from '../edit/mesh-edit.mjs';
 
 const args = process.argv.slice(2);
 if (args.length < 3) {

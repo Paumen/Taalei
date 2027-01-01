@@ -17,7 +17,7 @@
 ## Where things are
 * `kits/workfiles/<kit>/<name>.glb`: the catalogue models. A workfile is the asset itself.
 * `docs/style_brief.md`: how a model should look (S1–S6). `docs/asset_style_guide.md`: tags, measures, materials and colours. `docs/kinds.md`: the kind tree and how a model gets its kind. `docs/names.md`: how a model is named; rename only with `node tools/names/rename.mjs`. Each is the one source for its subject: other files point to it and don't restate it.
-* `docs/tools.md`: the lints, catalogue pages, fitted hardware (knobs, handles), animations and smoke, character parts, and scenes. Read its section before working on one of these.
+* `docs/tools.md`: the lints, model editing tools by kind, material, colour and rule, catalogue pages, fitted hardware (knobs, handles), animations and smoke, character parts, and scenes. Read its section before working on one of these.
 * `node lint/golden.mjs`: the golden rules, checked on every PR. `node lint/kind-rules.mjs <kind | kit/model> [tags]`: every rule for one kind; run it before making or changing a model.
 * `node tools/renders/render.mjs`: renders glbs. Copies need the shared color map next to them (`Textures/colormap.png`). Most modes show back faces in magenta; ignore ones that were there before and don't matter for the task.
 * `node catalog/tools/build-catalog.mjs`: rebuilds the catalogue after model or tag changes.

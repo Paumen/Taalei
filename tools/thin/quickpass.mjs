@@ -12,8 +12,8 @@ Runs the lod quick pass on the models triage.mjs routed to hidden or tool.
 Per model it tries the listed fixes in order and stops at the first that
 passes every gate; a mode aims at 0.005, or with --aim kind first at the
 kind's thin.min and then at 0.005.
-  hidden  drop faces hidden inside the model (hidden.mjs)
-  --...   a thicken.mjs mode, then tidy.mjs (floor and normals); up to 3
+  hidden  drop faces hidden inside the model (clean.mjs hidden)
+  --...   a thicken.mjs mode, then clean.mjs tidy (floor and normals); up to 3
           passes while the wall still grows
   scale   whole model scaled up just enough (at most 1.6x)
 Gates: the lint's wall measure reaches the aim and no G27 error is left or
@@ -230,7 +230,7 @@ for (const row of rows) {
           const factor = (aim / (was.minWall ?? aim)) * 1.05;
           if (factor > 1.6) { t.why = `needs ${factor.toFixed(2)}x`; continue; }
           copyGlb(before, file);
-          node('tools/import/scale.mjs', '--by', factor.toFixed(3), file);
+          node('tools/edit/shape/resize.mjs', 'scale', '--by', factor.toFixed(3), file);
           tidy(file, file, before);
           t.mode = `scale ${factor.toFixed(2)}x`;
         } else {

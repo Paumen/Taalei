@@ -89,13 +89,13 @@ the goal.
 
 `node tools/thin/quickpass.mjs triage.json --out <dir>` tries the fixes in the
 route's order and stops at the first that passes every gate. Hidden walls are
-dropped first (`tools/thin/hidden.mjs`); thicken modes come by what the thin
+dropped first (`tools/thin/clean.mjs hidden`); thicken modes come by what the thin
 part is (flat: `--flat`, bent sheet: `--sheet`, shell: `--inward`, small
 spot: `--local`), each aimed at 0.005 with up to three passes (`--aim kind`
 first aims at the kind's `thin.min`, which in a test made plates and hands
 too heavy); a model thin all over may end with a small whole-model
 scale-up. Every result goes back on its floor with fresh normals
-(`tools/thin/tidy.mjs`).
+(`tools/thin/clean.mjs tidy`).
 
 A try fails when it is still under the aim, leaves or adds a G27 error, grows
 the outline more than the aim needs, changes the shape of the main face
@@ -150,7 +150,7 @@ Indicators point at candidates; the render decides.
 - **Thin parts**: `node lint/measures.mjs G27`. `tools/thin/walls.mjs <glb>`
   lists each part the G27 wall check measures, with its mesh, wall and the
   spot where it is thinnest. Map the thin faces with
-  `tools/thin/thinmap.mjs` + `thinmap.py`, so the fix targets the part G27
+  `walls.mjs <glb> --draw <out.png>`, so the fix targets the part G27
   means. `thicken.mjs` works on models of several meshes; `slim.mjs` works on
   one mesh at a time with `--mesh`.
 - **Dense models and many-sided round parts** go to `detail`.
@@ -205,7 +205,7 @@ peers use.
   matches; the rest get thicker. The count matters as much as the look: does
   it still read as "covered in sprinkles" or "a spiral binding"? Kept:
   matchbox 11 → 6. Sent back: comb 20 → 10, teeth became blocks. Tool:
-  `tools/detail/slim.mjs`: `parts <glb>` lists part ids, and
+  `tools/edit/shape/slim.mjs`: `parts <glb>` lists part ids, and
   `edit <glb> '<ops>' --out <glb>` applies the ops `drop`, `replace`,
   `lathe`, `net` and `add` named below (no arguments prints help).
 - **Drop part**: screws, rivets, bolts, small feet, lettering, decals, knobs
@@ -218,10 +218,10 @@ peers use.
   both or neither. Tools: `slim.mjs` ops `replace`, `lathe` (fewer sides only), `net`.
 - **Rebuild part**: a clean closed solid on the part's own outline, when
   patching keeps failing. Kept: paper-tidy label frame (★), wall-rack sheets
-  as boards (★), bullet casing capped (`tools/thin/cap.mjs`). Sent back:
+  as boards (★), bullet casing capped (`tools/thin/clean.mjs cap`). Sent back:
   screw threads as plain rings, c4 wires 4× too thick.
 - **Scale up**: only when the whole model is thin, not one part. Kept:
-  stapler at 1.6×. Tool: `tools/import/scale.mjs`.
+  stapler at 1.6×. Tool: `tools/edit/shape/resize.mjs scale`.
 
 **Too coarse**
 

@@ -9,7 +9,7 @@ description: Read a catalogue extract — the JSON the browser stages with tag e
 refers to, which the style guide does not cover.
 
 A tag edit is applied. A colour mark is diagnosed first, then applied with
-`tools/import/recolour.mjs`, which moves a band, or the part of it on named
+`tools/edit/colour/recolour.mjs`, which moves a band, or the part of it on named
 parts, to another cell and keeps the gradient.
 
 Without a file, read the shared list with `node tools/feedback/feedback.mjs list`:
@@ -91,8 +91,8 @@ Say which parts carry the marked band and which of them should keep their
 colour. A band that carries only the marked part is a clean swap. A band that
 also carries something that reads correctly moves only on the marked parts:
 
-    node tools/import/recolour.mjs --list --want 32 <file>.glb
-    node tools/import/recolour.mjs --from <band> --to <band> --parts <n> --want 32 <file>.glb
+    node tools/edit/colour/recolour.mjs --list --want 32 <file>.glb
+    node tools/edit/colour/recolour.mjs --from <band> --to <band> --parts <n> --want 32 <file>.glb
 
 `--list` numbers the parts; `render.mjs --isolate` tiles them in its own order,
 so take the number from `--list` and check it on a copy first. A mark with no

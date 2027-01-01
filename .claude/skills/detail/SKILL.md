@@ -78,7 +78,7 @@ learnings (§6).
 
 ## 4. Tool
 
-`node tools/detail/slim.mjs` (no arguments prints help) works on a one-mesh
+`node tools/edit/shape/slim.mjs` (no arguments prints help) works on a one-mesh
 workfile by parts, a part being a shell of welded triangles:
 
 - `parts <glb>` lists the parts with ids, triangles, size, centre and colour,
