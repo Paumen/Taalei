@@ -7,16 +7,14 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const HELP = `rename.mjs <pairs.json | kit/old=new ...> [--words] [--write]
 
-Renames workfiles, and their ids in every tracked text file here and in
-../lp-sources (scenes) when it is cloned. pairs.json is a list of
+Renames workfiles, and their ids in every tracked text file. pairs.json is a list of
 ["kit/old", "new"]. A part inside the glb named after the file is renamed too.
 --words keeps the old name as search words of the model in
 catalog/data/search-words.json, unless a row under "words" already covers it.
 Every rename is logged in catalog/data/old-names.json: the model, and all names
 it had before, oldest first.
 Without --write it only prints the plan. Naming rules: docs/names.md.
-Then rebuild: node catalog/tools/build-catalog.mjs, node catalog/tools/build-thumbs.mjs,
-and rebuild the scenes it lists.`;
+Then rebuild: node catalog/tools/build-catalog.mjs, node catalog/tools/build-thumbs.mjs.`;
 
 const args = process.argv.slice(2);
 const write = args.includes('--write');
@@ -40,18 +38,14 @@ const kits = [...new Set([...map.keys()].map((id) => id.split('/')[0]))].join('|
 const ID = new RegExp(`(?<![a-z0-9-])(?:${kits})/[a-z0-9]+(?:-[a-z0-9]+)*(?![a-z0-9-])`, 'g');
 const REJECTS = 'catalog/data/rejects.json';
 const TEXT = /\.(json|mjs|js|html|md|txt|yml|css)$/;
-const sources = resolve(ROOT, '..', 'lp-sources');
 const edits = [];
-for (const repo of [ROOT, sources]) {
-  if (!existsSync(join(repo, '.git'))) { console.log(`! ${repo} is not cloned: its scenes keep the old names`); continue; }
-  const files = execFileSync('git', ['-C', repo, 'ls-files', '-z'], { maxBuffer: 1 << 28 }).toString().split('\0');
-  for (const f of files) {
-    if (!TEXT.test(f) || f.startsWith('kits/workfiles/') || f === REJECTS || !existsSync(join(repo, f))) continue;
-    const text = readFileSync(join(repo, f), 'utf8');
-    let count = 0;
-    const out = text.replace(ID, (id) => { const to = map.get(id); if (to) count++; return to ?? id; });
-    if (count) edits.push({ path: join(repo, f), out, count });
-  }
+const files = execFileSync('git', ['-C', ROOT, 'ls-files', '-z'], { maxBuffer: 1 << 28 }).toString().split('\0');
+for (const f of files) {
+  if (!TEXT.test(f) || f.startsWith('kits/workfiles/') || f === REJECTS || !existsSync(join(ROOT, f))) continue;
+  const text = readFileSync(join(ROOT, f), 'utf8');
+  let count = 0;
+  const out = text.replace(ID, (id) => { const to = map.get(id); if (to) count++; return to ?? id; });
+  if (count) edits.push({ path: join(ROOT, f), out, count });
 }
 
 console.log(`${map.size} models`);
