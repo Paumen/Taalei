@@ -5,7 +5,7 @@ import { read, VARS, printTally, widthsOf } from './report.mjs';
 
 const HELP = `twine.mjs [kit/model ...]
 
-Checks B79: a model tagged with twine.tag has parts in the twine band, and its
+Checks style guide §5.4, rope: a model tagged with twine.tag has parts in the twine band, and its
 rope stripes show. A triangle whose corners all sit on one spot of the band is
 one flat tone, without stripes. Error when the model has no twine, or when more
 than twine.maxFlat of its twine surface is flat. Read from the workfiles, sets
