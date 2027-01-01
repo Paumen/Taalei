@@ -29,8 +29,7 @@ Adding and importing a pack: `.claude/skills/import/SKILL.md`.
 
 ## 3. Colour and bands
 
-Every asset colours itself from `kits/colormap.png`: 16 × 4 cells, one band
-per cell, each band a vertical gradient except `twine`, a striped rope tile. Baked shading is kept — the
+How bands work: the style guide's §0. Baked shading is kept — the
 tones across the gradient carry over, they are not flattened to one colour.
 
 ### What the palettes will and will not take
@@ -51,32 +50,20 @@ Run `node lint/kind-rules.mjs <kind>` before choosing, not after
 
 ### Band budget
 
-The printout's `measures` rows on `bands` are the caps that hold for the kind
-(`G11`–`G17`); give it the model's tags, or the model id, for exact numbers.
-`tag:plural` and `kind:specials-set` are exempt. A model over its budget is worked as §7 says.
+The printout's `G13` row is the cap that holds for the kind; give it the model
+id, or `size:l` for a large one. A model over its budget is worked as §7 says.
 
 ## 4. Tags
 
-Set in `catalog/data/tags.json`, per model, as `<kit>/<name>`:
+Set in `catalog/data/tags.json`, per model, as `<kit>/<name>`. Which tags a
+model takes: the style guide's §3, and `docs/kinds.md` for its kind. What each
+tag means: its `description` in `catalog/data/tags.json`.
 
-- **kind** — mandatory, exactly one; the rules are in `docs/kinds.md`.
-- **material** — what it is made of; the subtype, never the parent on top.
-  `build-catalog.mjs` and `zet-catalogus.mjs` throw on a parent carried with its
-  subtype; the tag editor drops the other one when either is picked.
-- **attribute** — at most one value per attribute. `storeys-0-5` … `storeys-6`
-  on every `kind:building-whole` model, per the style guide's `T07`; `build-catalog.mjs`
-  throws on a building without one.
-- **theme** — only when obvious.
-- **flags** — where they fit.
+Never write these by hand: `animation` and the artist tags (`kay`, `ken`,
+`qua`, …) are derived by `build-catalog.mjs`, `size` is measured.
 
-What each tag means, and which themes and flags there are: its `description` in
-`catalog/data/tags.json`. `animation` is derived by `build-catalog.mjs` from the glb:
-do not write it by hand.
-
-`hero` and material `special` are the PO's to assign: propose,
-never set. Artist tags (`kay`, `ken`, `qua`, …) are derived by
-`build-catalog.mjs` from the kit — do not write them by hand. `size` is
-measured, never set.
+`build-catalog.mjs` and `zet-catalogus.mjs` throw on a material carried with its
+subtype; the tag editor drops the other one when either is picked.
 
 `tools/importer/zet-catalogus.mjs` throws on any kind, material or flag id that
 is not already a row in `catalog/data/tags.json`. Check the whole set of ids against that file before the
@@ -176,9 +163,8 @@ at every step that compares models.
    much detail with one colour fewer in this model? If not, merge it with
    `tools/import/recolour.mjs`.
 3. **Peers.** When every colour is still needed, check the kind's other
-   models. If they share the problem, propose raising the cap that failed:
-   `bands.max` on the kind for G13–G17, the `nmat` factor for G11 or G12. Do
-   not set it.
+   models. If they share the problem, propose raising `bands.max` on
+   the kind. Do not set it.
 
 ### Any other lint error
 

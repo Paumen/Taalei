@@ -38,8 +38,6 @@ different move or a hand-made one, and some need none.
 - A thin part may not end thinner, relative to the model, than it started. A
   part past the target (a cord like a stick, a sail like a slab) gets thinner
   (`S4b`).
-- If only thickness differs between two tries and neither is too thin, take the
-  thinner one (`S4b`).
 - Sharp things get less inflation and keep crisp edges (`S5b`). Tines, slots, holes, gaps and joints stay
   open.
 
