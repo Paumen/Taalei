@@ -1,4 +1,4 @@
-import { glbOf, modelsOf, report, VARS, wordsOrHelp } from './report.mjs';
+import { glbOf, report, taggedWith, VARS, wordsOrHelp, workfilesOf } from './report.mjs';
 import { glassMaterial, isSeeThrough } from './rules.mjs';
 
 const HELP = `glass.mjs [kit/model ...]
@@ -34,6 +34,7 @@ function findingsOf({ json }, hasTag) {
   return out;
 }
 
-const models = modelsOf(wordsOrHelp(HELP));
-const findings = models.flatMap((m) => findingsOf(glbOf(m), m.tags.includes(tag)).map((text) => ({ level: 'error', id: m.id, text })));
+const tagged = taggedWith(tag);
+const models = workfilesOf(wordsOrHelp(HELP));
+const findings = models.flatMap((m) => findingsOf(glbOf(m), tagged.has(m.id)).map((text) => ({ level: 'error', id: m.id, text })));
 report(findings, `${models.length} checked`);

@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readGlb, readAccessor, worldMatrices } from '../catalog/tools/glb.mjs';
@@ -20,9 +20,25 @@ export function wordsOrHelp(help) {
   return args;
 }
 
-export const modelsOf = (ids = []) => read(VARS.models).models
-  .map((m) => ({ ...m, id: `${m.kit}/${m.name}`, tags: m.tags ?? [] }))
-  .filter((m) => !ids.length || ids.includes(m.id));
+function pick(models, ids) {
+  if (!ids.length) return models;
+  const known = new Set(models.map((m) => m.id));
+  const unknown = ids.filter((id) => !known.has(id));
+  if (unknown.length) {
+    console.log(`no such model: ${unknown.join(', ')}`);
+    process.exit(2);
+  }
+  return models.filter((m) => ids.includes(m.id));
+}
+
+export const modelsOf = (ids = []) => pick(read(VARS.models).models
+  .map((m) => ({ ...m, id: `${m.kit}/${m.name}`, tags: m.tags ?? [] })), ids);
+
+export const workfilesOf = (ids = []) => pick(readdirSync(WORKFILES, { withFileTypes: true }).filter((d) => d.isDirectory())
+  .flatMap((d) => readdirSync(join(WORKFILES, d.name)).filter((f) => f.endsWith('.glb'))
+    .map((f) => ({ id: `${d.name}/${f.slice(0, -4)}`, name: f.slice(0, -4) }))), ids);
+
+export const taggedWith = (tag) => new Set(read('catalog/data/tags.json').tags.find((t) => t.id === tag).models);
 
 export const glbOf = (m) => readGlb(join(WORKFILES, `${m.id}.glb`));
 

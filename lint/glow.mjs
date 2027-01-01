@@ -1,5 +1,5 @@
 import { readAccessor } from '../catalog/tools/glb.mjs';
-import { glbOf, modelsOf, report, VARS, wordsOrHelp } from './report.mjs';
+import { glbOf, report, taggedWith, VARS, wordsOrHelp, workfilesOf } from './report.mjs';
 
 const HELP = `glow.mjs [kit/model ...]
 
@@ -52,10 +52,11 @@ function isFlat(glb) {
   return tones.length > 0 && (tones.reduce((a, b) => Math.max(a, b)) - tones.reduce((a, b) => Math.min(a, b))) * rows < minTone;
 }
 
-const models = modelsOf(wordsOrHelp(HELP));
+const tagged = taggedWith(tag);
+const models = workfilesOf(wordsOrHelp(HELP));
 const findings = models.flatMap((m) => {
   const glb = glbOf(m);
-  const found = findingsOf(glb, m.tags.includes(tag)).map((text) => ({ level: 'error', id: m.id, text }));
+  const found = findingsOf(glb, tagged.has(m.id)).map((text) => ({ level: 'error', id: m.id, text }));
   return isFlat(glb) ? [...found, { level: 'warning', id: m.id, text: 'the glow is one flat tone' }] : found;
 });
 report(findings, `${models.length} checked`);

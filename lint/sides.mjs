@@ -1,5 +1,7 @@
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { sub, dot, cross, len } from '../catalog/tools/glb.mjs';
-import { glbOf, modelsOf, primitivesOf, report, VARS, wordsOrHelp } from './report.mjs';
+import { glbOf, modelsOf, primitivesOf, report, VARS, wordsOrHelp, WORKFILES } from './report.mjs';
 
 const HELP = `sides.mjs [kit/model ...]
 
@@ -85,7 +87,7 @@ function mostSides(glb) {
   return most;
 }
 
-const models = modelsOf(wordsOrHelp(HELP)).filter((m) => !m.tags.some((t) => exemptTags.includes(t)));
+const models = modelsOf(wordsOrHelp(HELP)).filter((m) => !m.tags.some((t) => exemptTags.includes(t)) && existsSync(join(WORKFILES, `${m.id}.glb`)));
 const findings = models.flatMap((m) => {
   const sides = mostSides(glbOf(m));
   return sides > MAX ? [{ level: 'warning', id: m.id, kind: m.kind, text: `${sides} sides, max ${MAX}` }] : [];

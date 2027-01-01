@@ -1,6 +1,4 @@
-import { readdirSync } from 'node:fs';
-import { join } from 'node:path';
-import { modelsOf, read, report, VARS, WORKFILES, wordsOrHelp } from './report.mjs';
+import { modelsOf, read, report, VARS, wordsOrHelp, workfilesOf } from './report.mjs';
 
 const HELP = `names.mjs [ids]
 
@@ -16,11 +14,10 @@ Settings are names in lint/variables.json; joined words come from
 catalog/data/search-words.json. Fix with node tools/names/rename.mjs.`;
 
 const only = wordsOrHelp(HELP);
+workfilesOf(only);
 const { avoid, words, sizeTolerance } = VARS.names;
 const sizes = new Map(modelsOf().map((m) => [m.id, m.wdh]));
-const byId = new Map(readdirSync(WORKFILES, { withFileTypes: true }).filter((d) => d.isDirectory())
-  .flatMap((d) => readdirSync(join(WORKFILES, d.name)).filter((f) => f.endsWith('.glb')).map((f) => f.slice(0, -4))
-    .map((name) => [`${d.name}/${name}`, { name, wdh: sizes.get(`${d.name}/${name}`) }])));
+const byId = new Map(workfilesOf().map(({ id, name }) => [id, { name, wdh: sizes.get(id) }]));
 
 const wrong = new Map(Object.entries(avoid));
 for (const [word, also] of Object.entries(read(words).words)) {
