@@ -41,9 +41,8 @@ some need none.
    `inflate.mjs --help` give every key. Name the batch's kits in `kits`, and in
    `dropKits` kits that skew a kind, such as a weapon pack at real-world size.
 
-Held items (weapons, tools, cutlery, drinkware, glass bottles) should only be
-resized. The tools no longer recognise them by their current kind names, so name
-each one in `keep`, `noStick` and `noFlat`, and give it `inflate` 0.
+Held items (weapons, tools, utensils, drinkware, glass bottles) are only
+resized; reshape them by hand (§4).
 
 ## 2. Size
 

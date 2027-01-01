@@ -88,6 +88,12 @@ so check the lp-sources diff before committing there.
 After a rebuild, check the kit on `catalog/app/size-curves.html` and with
 `node lint/size.mjs`, which reports a kit far off the middle of its kinds' ranges.
 
+One factor changes size, never proportions, so look at those too, when importing
+and when rescaling. Render each model beside its kind's peers at the same scale:
+are long parts too long, main features too small, or thin parts too thin or too
+thick for the style brief (`S4`, `S4a`, `S4b`)? Fix what is off with the `stylize`
+skill, a few models or the whole kit. Building parts keep to the grid (§5).
+
 ## 5. Building parts on the grid
 
 Only for kits with building parts. The sizes a finished part must have are the
@@ -113,7 +119,8 @@ Fix what is off against:
 - the style brief, `S1`–`S6`
 - the style guide and the `kind-rules` printout
 - the catalogue: render it next to the current models of its kind, at the same
-  scale and angle. Compare pose, size, thickness, detail, colour and gradient.
+  scale and angle. Compare pose, size, proportions, thickness, detail, colour and
+  gradient.
 
 Compare it with its source too, close up, from the front, back and below: eyes,
 beaks, feet, stems and where two parts meet.
@@ -125,30 +132,3 @@ beaks, feet, stems and where two parts meet.
 2. End with a `review` page before the PR is merged, with all imported models on
    it. Give each the source model as `before`, turned to the workfile's pose, and
    put every miss against the brief, the guide or the kind's peers in `why`.
-
-## Melted sources with painted details
-
-Some packs (Mint.gg) have models that are one melted shell with the details
-painted on. What held there:
-
-**Picking.** Judge from close-ups, not a thumb. Hard are: colour borders that run
-across triangles; painted shadows and glints that look like parts; lumpy wheels,
-cords and hubs; details that exist only as paint (faces, windows); thin leaves,
-cords and blades; pink, purple, bright red, bright green and black, which the
-colormap lacks.
-
-**Colour.**
-
-- Cut from the glb in the zip, not from the TBD preview.
-- One colour per triangle, plus exact cuts (plane, disc, arc) where a border
-  should be straight or round, came out cleaner than `colour-areas.py`, which can
-  smear.
-- Painted shadow takes the colour of the part it lies on; carry it over as tone
-  (`baked`) where the shape needs it, such as eye sockets.
-- Cleaning up stray flecks also wipes small real parts (claws, eyes): name those
-  first.
-- Cuts add slivers. Snapping them to nearby corners helps; too wide a snap makes
-  faces overlap and flicker.
-
-**Shape.** Recolouring does not fix a lumpy wheel, cord or pleat: rebuild that
-part from clean shapes and keep the rest. Thicken a little at a time.
