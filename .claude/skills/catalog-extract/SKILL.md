@@ -5,133 +5,90 @@ description: Read a catalogue extract — the JSON the browser stages with tag e
 
 # Working through a catalogue extract
 
-`docs/asset_style_guide.md` decides materials, colours and sizes. This skill is about finding the geometry a mark
-refers to, which the style guide does not cover.
+**A band is not a part.** A mark names a band; a note names a part. One band
+spans unrelated parts: a drum's chestnut is the barrel *and* the stand. So always
+find the part first, then talk about the band.
 
-A tag edit is applied. A colour mark is diagnosed first, then applied with
-`tools/edit/colour/recolour.mjs`, which moves a band, or the part of it on named
-parts, to another cell and keeps the gradient.
+## 1. Get the feedback
 
-Without a file, read the shared list with `node tools/feedback/feedback.mjs list`:
-the same sections, plus `read` (the time to pass to `done`) and `alreadyMet`
-(edits and marks the catalogue already meets, left out of the sections). A file
-can still carry ones already done: `alreadyMet` tells only about the shared
-list, so compare a file against `catalog/build/catalog.json` first.
+Without a file: `node tools/feedback/feedback.mjs list` prints the shared list.
+Keep its `read` time for §7. `alreadyMet` lists edits the catalogue already
+meets; they are left out of the sections.
 
-After the change is merged, close what was handled:
+With a file: compare it with `catalog/build/catalog.json` first, since it can
+carry edits already done.
+
+## 2. Read it
+
+- `tags`: `add`/`remove` per tag.
+- `colours`: per model, keyed by the hex the panel shows. `wrong` is the whole
+  band, `partial` a part of it (so never move the whole band), `add` a band the
+  model should carry. `lint/materials.json` gives the band names.
+- `comments`: one note per model, the real instruction; the marks only say where
+  to look. Notes are terse and often typo'd. `iso` in a Dutch note is "in plaats
+  van", *instead of*.
+- `views`: per commented model, the angle it was seen from. Render that first:
+  `view` and `fov` go straight to `render.mjs --views` and `--fov`. A `zoom`
+  above about 1.3 means the note is about a detail; set `--fit` by eye, as `zoom`
+  is not the same measure.
+- `flags`: models marked as off, without a reason. Look for what is wrong, and
+  ask when you can't see it.
+- `judge` (files only): verdicts of the Judge page. In the catalogue `ok`, `fix`
+  with its `reasons`, `later`; outside it `add`, `style`, `duplicate`, `later`.
+  The same can come as text in chat.
+
+## 3. Find the part
+
+What a marked band covers; do this for every one before deciding anything:
+
+    node tools/renders/render.mjs <file.glb> --out <out> --band <col,row> --views iso,back,205/45 --sheet --sheet-only
+
+`205/45`, from behind and above, shows beams and top faces that iso and front
+hide. Then one tile per part (add `--lock-scale` to compare their sizes):
+
+    node tools/renders/render.mjs <file.glb> --out <out> --isolate --parts 8 --sheet-only
+
+- Magenta is geometry, not colour: two faces in one plane, or a back face.
+  Confirm with `--modes faceorient`.
+- `#ffffff` is not a band: it comes from a material without a texture. Ask what
+  was meant.
+
+## 4. Fix the colours
+
+A band that carries only the marked part is a clean swap. A band that also
+carries something that reads right moves only on the marked parts:
+
+    node tools/edit/colour/recolour.mjs --list --want 32 <file.glb>
+    node tools/edit/colour/recolour.mjs --from <band> --to <band> --parts <n> --want 32 <file.glb>
+
+- Take the part numbers from `--list`, not from the `--isolate` tiles, and try
+  them on a copy first.
+- A mark with no `add` names no target: ask, unless the note says it.
+- A mark can show that an import merged two source colours (the style guide's
+  `P11`): say so rather than proposing a band that hides it.
+- Widening a palette in `lint/materials.json` is catalogue-wide: count what else
+  it clears, and propose it.
+
+## 5. Apply the tags
+
+Write the edits to `catalog/data/tags.json` (`catalog-assets` §1). A tag the
+geometry doesn't back, such as `textile-rope` on a bag with no tie, is a request
+to model it: report it rather than bending the tag.
+
+## 6. Rebuild and check
+
+Rebuild, look and lint (`catalog-assets` §4). `palette` names a material that
+only held through the old band, `mat` a kind that wants a subtype. Judge by eye
+that the baked shading is still there; no lint does.
+
+Report per mark: which parts carry the band, what moved, what you left and why.
+
+## 7. Close the feedback, after the merge
 
     node tools/feedback/feedback.mjs done --met
     node tools/feedback/feedback.mjs done --read=<read> <kit/model | full key> ...
 
-The second closes everything on a model, or one item by its key
-(`flag|<id>`, `comment|<id>`, `colour|<id>|<hex>`, `tag|<id>|<tag>`). A flag, a comment and
-a `partial` mark never close by themselves. What changed after `read` stays open.
-
-## 1. A band is not a part
-
-This is the whole job. A mark names a band; a note names a part. One band
-spans unrelated parts — a drum's chestnut is the barrel *and* the stand, a
-shield's camel is the long bands *and* the pegs *and* the plank cut faces.
-
-So the order is always: **find the part, then talk about the band.** Never
-describe a band as if it were one part. Check what else that band carries
-first.
-
-## 2. Read the extract
-
-- `tags` — `add`/`remove` per tag, applied to `catalog/data/tags.json`.
-- `colours` — per model, keyed by the hex the panel shows: `wrong`, `partial`,
-  `add`. `partial` means part of that band is wrong, so the band as a whole is
-  never the answer.
-- `comments` — one note per model. These carry the real instruction; the marks
-  only say where to look.
-- `views` — per commented model, the angle the panel was showing when the note
-  was written, taken from the last camera the reader drove rather than wherever
-  the panel's auto-rotate had spun to. `view` and `fov` go straight to
-  `render.mjs --views` and `--fov`. Render a note's own view before reading the
-  note: it is the angle the problem was visible from, and iso often hides it.
-
-  `zoom` is against the framing the panel chose, so above about 1.3 the note is
-  about a detail rather than the whole model. It is not `--fit`: the panel
-  frames the bounding sphere and render.mjs frames the silhouette, and the gap
-  between the two depends on the model and the angle — on a snowman seen from
-  above it is nearly a third. Set `--fit` by eye from the first render.
-
-- `judge` — the verdicts of the Judge page: per model `verdict` (`ok`, `fix`, `later`; for models
-  outside the catalogue `add`, `style`, `duplicate`, `later`), the `reasons` picked with a fix, and its
-  lint findings at the time. The same verdicts can come as text pasted in chat.
-
-Notes are terse and often typo'd. `iso` is "in plaats van" — *instead of*.
-Map the hexes to band names from the lane table in `lint/materials.json`.
-
-## 3. Find the part
-
-    node tools/renders/render.mjs <dir> --out <out> --band <col,row> --views iso,back --sheet --sheet-only
-
-Keeps one cell coloured and greys every other. This is the fastest way to see
-what a band actually covers. Do it for every marked band before deciding
-anything.
-
-    node tools/renders/render.mjs <file>.glb --out <out> --isolate --parts 8 --sheet-only
-
-One tile per part, each fitted to its own bounds, so a model that names no
-parts is split by welding its shells on shared vertex positions. Add
-`--lock-scale` to keep the tiles size-comparable.
-
-Parts can also live in their own mesh node. Check before assuming a model is
-one mesh:
-
-    node -e 'import("./catalog/tools/glb.mjs").then(({readGlb})=>{
-      const g=readGlb("kits/workfiles/<kit>/<model>.glb");
-      console.log(g.json.meshes.map(m=>m.name));})'
-
-## 4. Report what the mark costs
-
-Say which parts carry the marked band and which of them should keep their
-colour. A band that carries only the marked part is a clean swap. A band that
-also carries something that reads correctly moves only on the marked parts:
-
-    node tools/edit/colour/recolour.mjs --list --want 32 <file>.glb
-    node tools/edit/colour/recolour.mjs --from <band> --to <band> --parts <n> --want 32 <file>.glb
-
-`--list` numbers the parts; `render.mjs --isolate` tiles them in its own order,
-so take the number from `--list` and check it on a copy first. A mark with no
-`add` names no target: ask. After a recolour, run `palette.mjs` — a material
-tag that only held through the old band now fails.
-
-A mark can show that an import merged two source colours (the style guide's
-`P11`): say so rather than proposing a band that hides it.
-
-## 5. Tags follow the geometry
-
-After a tag edit, run the lints and let them name what no longer fits:
-
-    node lint/palette.mjs        # a material whose band is not on the model
-    node lint/mat.mjs            # a kind that demands a subtype
-
-A tag an extract adds can leave a finding with no geometry to satisfy it — a
-`textile-rope` tag on a bag with no tie is a modelling request. Report it rather than
-bending the tag.
-
-Widening a palette in `lint/materials.json` is catalogue-wide. Count what else
-it clears before proposing it, and say so.
-
-## 6. Check before pushing
-
-Rebuild and lint as `catalog-assets` §6 says. Compare every count against the
-branch point, not against zero — the catalogue carries findings that are not
-yours. Then render the changed models and look, and put at least one beside
-catalogue siblings at locked scale, with the render command in that section.
-
-## Gotchas
-
-- Magenta in a render is geometry, not UVs: coincident coplanar faces
-  z-fighting, or a backface. Confirm with `--modes faceorient`.
-- `#ffffff` is not a band. `kits/colormap.png` has no white cell; the white in
-  the palette panel comes from untextured material base colours. A mark on it
-  cannot be read as a band — ask what was meant.
-- No rule measures baked shading, so nothing stops a flattening that
-  removes it. Judge it by eye.
-- A view angle matters. `--views 205/45` — from behind, off to one side and
-  looking down — shows horizontal beams and top faces that iso and front both
-  hide.
+The first closes what the catalogue now meets. Flags, comments and `partial`
+marks never close by themselves: the second closes everything on a model, or one
+item by its key (`flag|<id>`, `comment|<id>`, `colour|<id>|<hex>`,
+`tag|<id>|<tag>`). What changed after `read` stays open.

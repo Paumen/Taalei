@@ -15,7 +15,7 @@ Repo root: the current working directory. Run dir: `{{dir}}`.
   `head` cut, the colour rules are at the end).
 - `node lint/kind-rules.mjs <kind>` for each of your kinds: its size, triangle,
   thickness, material and band limits, and what its peers carry.
-- `.claude/skills/catalog-assets/SKILL.md` §3 (bands) and §4 (tags).
+- `.claude/skills/catalog-assets/SKILL.md` §1 (tags) and §3 (colour).
 - `{{dir}}/dossier.json`: per model its size, triangles, bands, colours,
   kind, tags, variant group and ratios to the group median.
 
@@ -80,7 +80,7 @@ act on ones that spoil the look.
 Edit the workfiles in `kits/workfiles/<kit>/<name>.glb`, never the copies in
 the run dir. Pick a tool from "Editing models" in `docs/tools.md`: the tables
 say per tool what it does and which kind, material, colour and rule it is for.
-All work in place. Use the `anthropic-skills:glb-toolkit` skill for custom
+All work in place. Use the `glb-toolkit` skill for custom
 geometry edits when no tool fits.
 
 Scripts of your own go under `{{dir}}/tools/`, never into the repo, in English
