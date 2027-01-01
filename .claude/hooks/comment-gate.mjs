@@ -14,7 +14,7 @@ const styles = {
 const style = styles[extname(file).toLowerCase()];
 if (!style || /(^|\/)vendor\//.test(file)) process.exit(0);
 
-const allowed = /QUIRK:|SPDX-License-Identifier|copyright|\blicen[cs]e\b/i;
+const allowed = /SPDX-License-Identifier|copyright|\blicen[cs]e\b/i;
 
 function isComment(line) {
   const lead = line.trimStart();
@@ -61,6 +61,6 @@ const added = comments(after).filter((c) => {
 });
 
 if (added.length) {
-  const reason = `Canon C06: no new comments in code files. Remove these, or tag one QUIRK: if it is likely to bite later:\n${added.slice(0, 5).join('\n')}`;
+  const reason = `Canon C06: no new comments in code files. Remove these:\n${added.slice(0, 5).join('\n')}`;
   console.log(JSON.stringify({ hookSpecificOutput: { hookEventName: 'PreToolUse', permissionDecision: 'deny', permissionDecisionReason: reason } }));
 }

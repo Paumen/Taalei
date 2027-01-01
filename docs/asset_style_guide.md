@@ -4,7 +4,7 @@ What a catalogue model has to be: tags, sizes, materials and colours. How it sho
 
 ## 0. How to read this
 
-- **A lint holds the numbers, this guide holds the rule.** Limits, exempt tags and excepted models are in `lint/*.json`. `node lint/kind-rules.mjs <kind | kit/model> [tags]` prints them for one kind: run it before making or changing a model.
+- **A lint holds the numbers, this guide holds the rule.** Limits, exempt tags and excepted models are in `lint/*.json`. `node lint/kind-rules.mjs <kind | kit/model> [tags]` prints them for one kind, with the by-eye rules for that kind alone (`eye`): run it before making or changing a model.
 - **A clean lint is not proof.** *Misses* says what a lint lets through. The rule as written here still holds there, and is checked by eye.
 - **Before you loosen a limit or fix a finding, read why the rule is there.** The fix has to serve that reason, not just clear the finding.
 - A rule on a kind or a material also holds for everything under it; the deepest one that sets a value counts.
@@ -151,15 +151,11 @@ The kind tree and how a model gets its kind: `docs/kinds.md`. What each flag mea
 **Models of one kind are made of the same things, so they read as one family** (`I05`). A kind may ask for a material, or for one subtype of it. Most are in `lint/kinds.json`.\
 Check: `mat`. *Misses:* a model with two subtypes of a material passes when one of them is right. Every part has to be.
 
-These are checked by eye:
+Checked by eye: the `eye` rules of the kind, and these, which hold on any kind:
 
-- **Grips and handles** of weapons and tools: a handle is wood or cloth. A grip, fastener or join is cloth, rope or leather, on shields too. A strap on a weapon is cloth or leather.
 - **A fastener** joining stone, bone or steel to wood is leather, on any model.
-- **Bags** close with rope or leather. **Belts, shoes and straps** that are worn are leather. **Boat sails** are cloth.
-- **Book** straps, bands, binders and corners are leather, iron or steel.
-- **Cups** are wood or ceramic.
 - **Sticks and unworked poles** are `bark`.
-- **Roofs** in `sienna` or `terracotta` are ceramic.
+- **Roofs** in `sienna` are ceramic.
 - **Bricks** in walls, floors and brick piles are masonry stone (`stone-masonry-*`).
 
 ### 4.2 See-through glass
@@ -203,14 +199,12 @@ Check: `measures`. *Misses:* too few colours, and a colour that adds nothing.
 
 ### 5.4 By eye
 
-- **Wrapped grips and bindings** on weapons and tools take the colour of their material: `twine` for rope, `bark` for leather, the light part of `taupe` (UV 0.02–0.40) for cloth.
+The `eye` rules of the kind, and these, which hold on any kind:
+
 - **Rope** is `twine`, with its stripes showing. `twine` checks that a rope model has some; not that every rope part does.
+- **A dried stalk** is `taupe`.
 - **Chocolate** is `chestnut` or `bark`.
-- **Boats**: textile other than sails is `ivory`, `hunter` or `slate`.
 - **Canopies**: canvas is `ivory`, or striped `sienna` and `ivory`.
-- **Scrolls**: text is `slate`, an accent `sienna`, `hunter` or `azure`.
-- **Plants and palms**: stem and leaf are `moss`. Other trees are not held to this. A dried stalk is `taupe` on any model.
-- **Mushrooms**: the cap is `sienna`, `camel`, `ivory` or `taupe`.
 - **Fire and light** are `amber`, never one flat tone. Fire, embers and lava use the whole band: lightest at the base or heart, burnt orange at the tip or rim. Lamps, panes, screens and signs stay in UV 0–0.42, lightest at the top. A carved pumpkin has light faces and burnt orange cut edges. The glow on rock beside lava is `sienna`.
 
 ### 5.5 Light and dark inside a colour

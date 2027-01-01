@@ -38,7 +38,7 @@ const SETTINGS = ['lint/variables.json', 'lint/measures.json', 'lint/rules.mjs',
 const kinds = readJson(KINDS_FILE);
 const SKIP = new Set(['id', 'children']);
 const SIZE = ['high.min', 'high.max', 'longest.min', 'longest.max'];
-const isAccum = (k) => k === 'has' || k.startsWith('palette.');
+const isAccum = (k) => k === 'has' || k === 'eye' || k.startsWith('palette.');
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
 const parentOf = new Map();

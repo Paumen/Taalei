@@ -12,6 +12,8 @@
   why: guards change only knowingly · invariant · test: .claude/hooks/guard.sh
 - **C05** lint/golden.mjs passes on every PR.\
   why: golden rules keep models usable · invariant · test: lint/golden.mjs
+- **C22** New models and model changes follow the style brief, style guide, kinds and names docs, unless you say otherwise (exception to C01).\
+  why: models should read as one family · direction
 
 ## Code and docs
 

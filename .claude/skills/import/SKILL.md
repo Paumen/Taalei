@@ -10,9 +10,6 @@ must be, `docs/style_brief.md` how it must look. Before working a kind, print it
 
     node lint/kind-rules.mjs <kind | kit/model> [tags]
 
-Canon binds every step: ask before reading earlier commits or PRs (C12), and
-no new code comments (C06).
-
 ## 1. Is the source pack already in the repo?
 
 `catalog/tools/bronkits.mjs` (`BRONKITS`) lists every pack; the zips sit in

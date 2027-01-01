@@ -8,9 +8,6 @@ description: Read a catalogue extract — the JSON the browser stages with tag e
 `docs/asset_style_guide.md` decides materials, colours and sizes. This skill is about finding the geometry a mark
 refers to, which the style guide does not cover.
 
-Canon binds every step: ask before reading earlier commits or PRs (C12), and
-no new code comments (C06).
-
 A tag edit is applied. A colour mark is diagnosed first, then applied with
 `tools/import/recolour.mjs`, which moves a band, or the part of it on named
 parts, to another cell and keeps the gradient.

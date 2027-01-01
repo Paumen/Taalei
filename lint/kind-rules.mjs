@@ -7,8 +7,9 @@ import { read, VARS } from './report.mjs';
 const HELP = `kind-rules.mjs <kind | kit/model> [tag ...] [size:xs|s|m|l|xl]
 
 Prints every rule the lint JSON holds for one kind, resolved the way the lints
-read them: size, tri budget, materials, bands, palettes and the rows of
-lint/measures.json. Read it before making or changing a model.
+read them: size, tri budget, materials, bands, palettes, the by-eye rules of the
+kind (eye) and the rows of lint/measures.json. Read it before making or changing
+a model.
 kind       an id of lint/kinds.json, or part of one.
 kit/model  a catalogue model: its kind, tags and size are used, and its
            current findings are listed.
@@ -16,7 +17,7 @@ tag ...    the tags a planned model will carry (materials, plural, hero,
            scale-small, ...), taken as its whole tag list. Without them a
            condition on tags stays open and is printed after the row as
            "when" or "unless".
-Rules checked by eye are not here: docs/style_brief.md, docs/asset_style_guide.md.`;
+By-eye rules for every kind are not here: docs/style_brief.md, docs/asset_style_guide.md.`;
 
 const args = process.argv.slice(2);
 if (!args.length || args.includes('--help')) {
@@ -187,6 +188,9 @@ const paletteLines = wanted.flatMap((id) => {
 });
 if (paletteLines.length) block('palettes', [...paletteLines, 'a model shows at least one band of each material it carries']);
 
+const eye = [...chain].reverse().flatMap((id) => (nodes.get(id).node.eye ?? []).map((text) => `${text}  (${id})`));
+if (eye.length) block('by eye', eye);
+
 const thickRef = median(peers.filter((m) => m.kind === kind && m.thickRel > 0).map((m) => m.thick / m.thickRel));
 const rows = [];
 for (const row of checks.measures) {
@@ -208,7 +212,7 @@ const { golden, sides, backface } = VARS;
 block('all', [
   `${golden.except.R01.includes(kind) ? 'no smallest size (exempt from R01)' : `longest side at least ${golden.minLongest} (R01)`}; round loops at most ${sides.max} sides (G01, not ${sides.exemptTags.join(', ')})`,
   `back faces (G28): above ${backface.above.warn * 100}% warning, ${backface.above.error * 100}% error; below ${backface.below.warn * 100}% warning, ${backface.below.error * 100}% error`,
-  'golden rules R01–R12: node lint/golden.mjs; by-eye rules: docs/style_brief.md, docs/asset_style_guide.md',
+  'golden rules R01–R12: node lint/golden.mjs; by-eye rules for every kind: docs/style_brief.md, docs/asset_style_guide.md',
 ]);
 
 if (real) {

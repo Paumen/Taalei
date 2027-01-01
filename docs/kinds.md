@@ -8,7 +8,7 @@ A kind says what a model *is*, before any material or colour question.
 
 | what | where |
 |---|---|
-| the tree, with the lint limits per kind | `lint/kinds.json` |
+| the tree, with the lint limits and by-eye rules (`eye`) per kind | `lint/kinds.json` |
 | per kind: its description and its models | `catalog/data/tags.json`, rows of type `kind` |
 | display names | `catalog/data/kind-display.json` |
 | icons of the top-level kinds | `catalog/app/kind-icons.js` |
@@ -24,8 +24,7 @@ A kind's **description** in `catalog/data/tags.json` is its membership rule: it 
 - `specials-set` holds models made of two or more kinds of thing (`T11`).
 - `specials-shared` holds models that other catalogue models reuse (fitted hardware pieces, smoke columns). It goes before `T01`.
 - `sweep` is a holding kind for models still to be sorted. It is not a destination.
-- **`R10`** — Every workfile has exactly one kind, a node of the tree. Checked by `lint/golden.mjs`.
-- **`R12`** — Every kind has a workfile in it or in a kind under it. Checked by `lint/golden.mjs`.
+- Golden rules `R10` and `R12` (style guide §1) hold for the tree.
 
 ## 3. Giving a model its kind
 
