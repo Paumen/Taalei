@@ -9,7 +9,7 @@ T05       every model tagged special has a reason under reasons of that tag in
 T13       a model's size is within grid.tolerance of its grid tag. Two numbers
           are width × depth on grid.flatKinds and width × height elsewhere,
           three are width × depth × height, h is the height. A warning.
-D08, D09  a material or recolour group holds one kind. A warning.
+D09       a recolour group holds one kind. A warning.
 Settings are grid and variantTypes in lint/variables.json.`;
 
 wordsOrHelp(HELP);

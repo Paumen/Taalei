@@ -1,5 +1,5 @@
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { kindChain } from './shared.js?v=fb26cf81a6';
+import { kindChain } from './shared.js?v=8703770226';
 
 const WEIGHT = {
   namePhrase: 14, name: 10, firstWord: 2, kindPhrase: 8, kind: 7, kindPart: 5, kindAbove: 3, kindHint: 2,
@@ -11,7 +11,7 @@ const SKIP = new Set(['a', 'an', 'the', 'of', 'with', 'and', 'or', 'for', 'in', 
 const SHADES = new Set(['light', 'mid', 'dark']);
 const EXCLUDE = new Set(['not', 'without', 'no']);
 const longest = ({ wdh }) => wdh && Math.max(...wdh);
-const bulk = ({ wdh, thickRel = 1 }) => wdh && (thickRel * Math.cbrt(wdh[0] * wdh[1] * wdh[2])) / Math.max(...wdh);
+const bulk = ({ wdh }) => wdh && Math.cbrt(wdh[0] * wdh[1] * wdh[2]) / Math.max(...wdh);
 const TRAITS = new Map([
   [['big', 'large', 'huge', 'giant'], longest],
   [['small', 'little', 'tiny', 'mini', 'short'], (m) => -longest(m)],

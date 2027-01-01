@@ -29,7 +29,7 @@ People search with other words than the name. `catalog/data/search-words.json` k
 
 A word goes under `words` when it fits every such model, else under `models`. Order does not matter for search. The search boxes on the Catalog, Judge, TBD, NPC and Reject pages all use one search engine, `catalog/app/search.js`, which reads this file next to names, kinds, tags, colours and kits.
 
-The palette names (`sienna`, `azure`) work as they are. Shape words (`big`, `small`, `tall`, `low`, `long`, `short`, `wide`, `narrow`, `flat`, `bulky`, `thin`) use the measured size, and for bulky and thin the thickness against the kind; next to another word they sort the results and hide nothing. They are set in `TRAITS` in `catalog/app/search.js`.
+The palette names (`sienna`, `azure`) work as they are. Shape words (`big`, `small`, `tall`, `low`, `long`, `short`, `wide`, `narrow`, `flat`, `bulky`, `thin`) use the measured size; next to another word they sort the results and hide nothing. They are set in `TRAITS` in `catalog/app/search.js`.
 
 Words that are in no name and not in this file, such as breakfast or airport, come from `catalog/build/meaning.json`: a list of common English words with the model names closest in meaning, made by a language model. The page only reads the list. Rebuild it after adding or renaming many models: `pip install fastembed wordfreq better-profanity`, then `python3 catalog/tools/build-meaning.py` and `node catalog/tools/stamp.mjs`. When it links a word wrongly, add the right words above; those rank higher.
 

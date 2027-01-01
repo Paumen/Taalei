@@ -46,10 +46,6 @@ measures  the rows of lint/measures.json, in catalogue units:
             face facing back within 25 degrees; per part the 20% mark by area,
             the lowest part counts. Parts under 0.2% of the surface, and depths
             under 0.026 lying within 0.002 of another part, do not count.
-  thick     twice the mean depth of the solid over the middle extent; gaps
-            under about 7% of the longest extent closed. thickRel divides by
-            the median of the kind; none under 8 models, plural, piece, comp
-            and set left out.
   leaf      1 when the kind has no children in lint/kinds.json.
 backface  G28: the largest share of the silhouette that shows back faces, over
           16 views above the horizon and one from below, from

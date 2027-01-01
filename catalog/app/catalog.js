@@ -1,15 +1,15 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=b1786e2e0f';
-import { loadWords, makeSearch } from './search.js?v=61a935ceea';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=99086a7743';
+import { loadWords, makeSearch } from './search.js?v=6c097d2534';
 import {
   layoutChips, chipName, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
 } from './chiprij.js?v=681fe8a76c';
-import { colorSwatches, setBands } from './color-edits.js?v=2122adfc40';
-import { renderCommentBox } from './comments.js?v=ee89dce7be';
-import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?v=d48d6d9050';
-import { mountSync } from './sync.js?v=0065a0b206';
-import { isFlagged, setFlag } from './flags.js?v=df1e0eee7e';
-import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=ae8bbe4894';
+import { colorSwatches, setBands } from './color-edits.js?v=58a520ab12';
+import { renderCommentBox } from './comments.js?v=0b3ff8b26c';
+import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?v=8ac113bb07';
+import { mountSync } from './sync.js?v=3c5222cf3d';
+import { isFlagged, setFlag } from './flags.js?v=06b528cce2';
+import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=bb393f0ed4';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
@@ -18,8 +18,8 @@ import {
   withParents as withParentsIn, collectColors, hydrate, WORKFILES, modelUrl, foldVariants as foldVariantsBy,
   span, glyph, flatMode, trackLook, viewOf, setLighting, wireMode, setWire, attachViewer, watchViewers,
   makeSelection, choiceChip as makeChoiceChip, copyPathsOnClick, fillFacts,
-} from './shared.js?v=fb26cf81a6';
-import './bouwstempel.js?v=0e048a157f';
+} from './shared.js?v=8703770226';
+import './bouwstempel.js?v=802fd9d5e1';
 
 const KIT_COLORS = {
   'survival-kit': '#6cb588',
@@ -251,7 +251,6 @@ const SORTS = {
   facet: { of: (m) => m.avgTri, asc: 'finest first', desc: 'biggest first' },
   edge: { of: (m) => m.minEdge, first: 'asc', asc: 'shortest first', desc: 'longest first' },
   angle: { of: (m) => m.anglePct },
-  thick: { of: (m) => m.thickRel, first: 'asc', asc: 'thinnest first', desc: 'chunkiest first' },
   bands: { of: (m) => m.bands },
   mats: { of: (m) => m.mat },
 };
@@ -578,11 +577,6 @@ async function showFacts(model) {
       { kop: 'Min edge', waarde: `${(model.minEdge * 100).toFixed(1)} cm` },
       { kop: 'Avg facet', vol: 'Average facet', waarde: `${(model.avgTri * 10000).toFixed(1)} cm²` },
       { kop: 'On-angle', vol: 'On-angle facets', waarde: `${model.anglePct}%` },
-      {
-        kop: 'Thick',
-        vol: 'Mean depth of the visible solid over the middle extent, then against the kind median',
-        waarde: model.thick === undefined ? '—' : `${unit.format(model.thick)}${model.thickRel === undefined ? '' : ` · ${unit.format(model.thickRel)}×`}`,
-      },
     ],
     [
       {

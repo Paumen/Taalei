@@ -1,7 +1,7 @@
 import { makeChipStrip, layoutChips, syncChips, chipName, shortChipName } from './chiprij.js?v=681fe8a76c';
-import { kindParent } from './shared.js?v=fb26cf81a6';
+import { kindParent } from './shared.js?v=8703770226';
 import { keyOf } from './feedback.mjs?v=7333a0179f';
-import { put, valuesOf } from './feedback-store.js?v=d48d6d9050';
+import { put, valuesOf } from './feedback-store.js?v=8ac113bb07';
 import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
 
 const expanded = new Set();
