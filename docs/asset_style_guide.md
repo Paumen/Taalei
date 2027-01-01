@@ -49,7 +49,7 @@ Two more for every model, by eye:
 - **`G01` Round parts have few sides but read round** (`S5`). Typically 8–16 sides per full circle, shaded smooth; up to 32 for specific kinds. `hero` is free.\
   Check: `sides`, over 32 only. *Misses:* 17–32 sides on a kind that doesn't need them, and round parts that read angular.
 - **`G28` No back faces in sight**, since they show as holes or wrong surfaces. Seen from above counts strictest, from straight below looser. A change may not make any view clearly worse.\
-  Check: `backface`.
+  Check: `backface`. *Misses:* back faces seen only from angles between its 16 views from above and one from below.
 - **`G05` `G06` A model stands on the ground, centred on its origin**, so it lands where it is placed. Parts that join to others, such as walls, roofs, fences and routes, need not be centred.\
   Check: `measures`.
 - **Few repeats** (`S3`): a barrel has 8–14 side planks, a barrel or bucket at most 3 hoops. By eye; not for `comp` and `plural`. `G19` and `G32` cap a barrel's triangles in `measures`.
@@ -61,7 +61,7 @@ Two more for every model, by eye:
 - **`G34` Glasses and cups stay thin-walled**, so they don't read as heavy blocks (`S4b`). Goblets may be thickest, then stemware.\
   Check: `measures`. *Misses:* a thin stem under a thick wall, and any model holding a drink, since the drink reads as wall.
 - **`I01` A model far thinner than its kind may have parts that are too thin** (`S4b`). It is a pointer, not a fault.\
-  Check: `measures`, on kinds with at least 8 models.
+  Check: `measures`. *Misses:* kinds with other kinds under them, and kinds with fewer than 8 models.
 
 ### 2.3 Triangles
 
@@ -70,10 +70,10 @@ Check: `tpu`. *Misses:* a model with too many small parts at a normal count (`S2
 
 ### 2.4 Size
 
-**Things of one kind are about one size, so models from different kits fit together.** Each kind has a range for its height or its longest side. A clearly smaller or bigger version is tagged `scale-small` or `scale-big` and held to its own range. `comp`, `plural`, `broken`, `pickup` and `piece` have no range: they are not one whole thing at world size. A `pickup` is scaled differently on purpose, when found and when collected.\
+**Things of one kind are about one size, so models from different kits fit together.** Each kind has a range for its height or its longest side. A clearly smaller or bigger version is tagged `scale-small` or `scale-big` and held to its own range. `comp`, `plural`, `broken`, `pickup` and `piece` have no range: they are not one whole thing at world size. Nor do sets, skyscrapers and platform decks (`exemptKinds` in `lint/variables.json`). A `pickup` is scaled differently on purpose, when found and when collected.\
 Check: `size`, which also reports a whole kit that is off. *Misses:* a model inside a wide range that is still wrong beside its peers.
 
-**Setting a range.** Every kind with models sets a min and a max, on steps: 0.05 below 0.5, 0.1 from 0.5 to 1, 0.2 from 1 to 2, 0.5 from 2 up.
+**Setting a range.** Every other kind with models sets a min and a max, on steps: 0.05 below 0.5, 0.1 from 0.5 to 1, 0.2 from 1 to 2, 0.5 from 2 up.
 
 - One thing of a standard real-life size: the narrowest range that holds three quarters of its models; a single step when that range is wider than ×1.6.
 - Any other object kind with ten or more models: the narrowest range, at least ×1.5 wide, that holds nine in ten of them.
@@ -241,7 +241,7 @@ Importing a pack and scaling a kit: `.claude/skills/import/SKILL.md`.
 
 ## 7. Variants
 
-Models that read as one thing sit together as one entry, in `catalog/data/asset_variants.json`. A group has one or more of these reasons; the more and the wider they are, the sooner a model earns its own row:
+Models that read as one thing sit together as one entry, in `catalog/data/asset_variants.json`; its `main` is the one shown. A group has one or more of these reasons; the more and the wider they are, the sooner a model earns its own row:
 
 - **`D08` material** or **`D09` recolour**: same kind, size and shape, in another material or only another band. A model with exactly the shape of another in its kit always is one of these. Check: `tags`, for one kind per group.
 - **Size**: same kind, shape, material and band, redesigned at that size: a longer ladder gains rungs.
