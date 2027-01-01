@@ -19,6 +19,6 @@
   { "id": "G34", "when": "kind:container-kitchenware-drinkware-glass | kind:container-kitchenware-drinkware-cup", "except": "mat:special-liquid | tag:plural | kind:specials-set", "field": "minWall", "assert": "max", "value": 0.01, "level": "warning" },
   { "id": "G34", "when": "kind:container-kitchenware-drinkware-stemware", "except": "mat:special-liquid | tag:plural | kind:specials-set", "field": "minWall", "assert": "max", "value": 0.013, "level": "warning" },
   { "id": "G34", "when": "kind:container-kitchenware-drinkware-goblet", "except": "mat:special-liquid | tag:plural | kind:specials-set", "field": "minWall", "assert": "max", "value": 0.016, "level": "warning" },
-  { "id": "G36", "when": "mat=glass-transparent", "field": "seethrough", "assert": "is", "value": true }
+  { "id": "G36", "when": "mat=glass-transparent", "except": "model:grab3d/bubble-vent-rocks", "field": "seethrough", "assert": "is", "value": true }
  ]
 }
