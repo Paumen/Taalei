@@ -6,10 +6,10 @@ const HELP = `tags.mjs
 Checks tags and variant groups against the models.
 T05       every model tagged special has a reason under reasons of that tag in
           catalog/data/tags.json, and every reason a tagged model. An error.
-T13       the building grid. All are warnings.
-          - a model of a kind with grid in lint/kinds.json, in a kit of
-            lint/grid.json, has a grid tag; grid.exemptTags and the
-            grid.exemptWords in a name (corners, end caps, eaves) need none.
+T13       the building grid. All are errors.
+          - a model of a kind with grid in lint/kinds.json has a grid tag;
+            grid.exemptTags and the grid.exemptWords in a name (corners,
+            end caps, eaves) need none.
           - from 2 up a size is whole.
           - its size is within grid.tolerance of the tag. Two numbers are
             width × depth on grid.flatKinds and width × height elsewhere, three
@@ -34,7 +34,6 @@ for (const id of Object.keys(special.reasons)) if (!special.models.includes(id))
 
 const { tolerance, flatKinds, standKinds, standTolerance, standHeights, exemptStand, exemptTags, exemptWords } = VARS.grid;
 const FIELDS = buildKindFields(read(VARS.kinds));
-const gridKits = read('lint/grid.json');
 const exemptName = new RegExp(`(^|-)(${exemptWords.join('|')})(-|$)`);
 const STAND_BAND = 0.06;
 
@@ -49,21 +48,21 @@ let gridded = 0;
 for (const [id, m] of byId) {
   const tag = m.tags.find((t) => t.startsWith('grid-'));
   if (!tag) {
-    if (FIELDS.get(m.kind)?.grid?.value && gridKits[m.kit] && !m.tags.some((t) => exemptTags.includes(t)) && !exemptName.test(m.name)) {
-      add('warning', 'T13', id, `no grid tag, measures ${m.wdh.map((v) => v.toFixed(2)).join(' × ')}`);
+    if (FIELDS.get(m.kind)?.grid?.value && !m.tags.some((t) => exemptTags.includes(t)) && !exemptName.test(m.name)) {
+      add('error', 'T13', id, `no grid tag, measures ${m.wdh.map((v) => v.toFixed(2)).join(' × ')}`);
     }
     continue;
   }
   gridded++;
   const steps = tag.slice('grid-'.length).replace('h', '').split('x').map((n) => Number(n.replace('-', '.')));
-  if (steps.some((n) => n > 2 && n % 1)) add('warning', 'T13', id, `${tag}: from 2 up only whole sizes`);
+  if (steps.some((n) => n > 2 && n % 1)) add('error', 'T13', id, `${tag}: from 2 up only whole sizes`);
   const [w, d, high] = m.wdh;
   const [long, short] = [Math.max(w, d), Math.min(w, d)];
   const stand = steps.length === 3 && Object.entries(standKinds).find(([k]) => idUnder(m.kind, k));
   if (stand && !exemptStand.includes(id)) {
     const at = standHeight(m, stand[1]);
     if (!standHeights.includes(steps[2]) || at === undefined || steps[2] - at > standTolerance.below + 1e-9 || at - steps[2] > standTolerance.above + 1e-9) {
-      add('warning', 'T13', id, `${tag}, but you stand at ${at?.toFixed(2) ?? 'no level'}`);
+      add('error', 'T13', id, `${tag}, but you stand at ${at?.toFixed(2) ?? 'no level'}`);
     }
   }
   const size = tag.startsWith('grid-h') ? [high]
@@ -71,7 +70,7 @@ for (const [id, m] of byId) {
       : flatKinds.some((k) => idUnder(m.kind, k)) ? [long, short] : [long, high];
   if (steps.length === 3 || size[1] === short) steps.splice(0, 2, Math.max(steps[0], steps[1]), Math.min(steps[0], steps[1]));
   if (size.some((v, i) => Math.abs(v - steps[i]) > tolerance * steps[i] + 1e-9)) {
-    add('warning', 'T13', id, `${tag}, but measures ${size.map((v) => v.toFixed(2)).join(' × ')}`);
+    add('error', 'T13', id, `${tag}, but measures ${size.map((v) => v.toFixed(2)).join(' × ')}`);
   }
 }
 
