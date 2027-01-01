@@ -15,9 +15,10 @@ T13       the building grid. All are warnings.
             width × depth on grid.flatKinds and width × height elsewhere, three
             are width × depth × height, h is the height.
           - on grid.standKinds the height is the highest level you can stand
-            on: within grid.standTolerance of the tag, which is 0.5 or 1.
-            A level counts when it covers at least the share of the footprint
-            that grid.standKinds gives. grid.exemptStand lists the exceptions.
+            on: within grid.standTolerance of the tag, which is 0.5, 1 or 2.
+            A top step may sit one step below the floor it leads to.
+            A level counts when it covers the share of the footprint, or of the
+            largest level, that grid.standKinds gives. grid.exemptStand lists the exceptions.
 D09       a recolour group holds one kind. A warning.
 Settings are grid and variantTypes in lint/variables.json.`;
 
@@ -39,8 +40,9 @@ const STAND_BAND = 0.06;
 
 function standHeight(m, share) {
   const faces = facesUp(glbOf(m), 0.9).sort((a, b) => b.y - a.y);
-  const need = share * m.wdh[0] * m.wdh[1];
-  return faces.find(({ y }) => faces.reduce((s, f) => s + (f.y <= y && f.y > y - STAND_BAND ? f.area : 0), 0) >= need)?.y;
+  const levels = faces.map(({ y }) => ({ y, area: faces.reduce((s, f) => s + (f.y <= y && f.y > y - STAND_BAND ? f.area : 0), 0) }));
+  const need = share.footprint ? share.footprint * m.wdh[0] * m.wdh[1] : share.largest * Math.max(...levels.map((l) => l.area));
+  return levels.find((l) => l.area >= need)?.y;
 }
 
 let gridded = 0;
@@ -60,7 +62,7 @@ for (const [id, m] of byId) {
   const stand = steps.length === 3 && Object.entries(standKinds).find(([k]) => idUnder(m.kind, k));
   if (stand && !exemptStand.includes(id)) {
     const at = standHeight(m, stand[1]);
-    if (!standHeights.includes(steps[2]) || at === undefined || Math.abs(at - steps[2]) > standTolerance + 1e-9) {
+    if (!standHeights.includes(steps[2]) || at === undefined || steps[2] - at > standTolerance.below + 1e-9 || at - steps[2] > standTolerance.above + 1e-9) {
       add('warning', 'T13', id, `${tag}, but you stand at ${at?.toFixed(2) ?? 'no level'}`);
     }
   }
