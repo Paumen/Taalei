@@ -275,7 +275,7 @@ Parts, things and groups the catalogue does not record. Checked by eye.
 |---|---|---|---|---|
 | `M10` | `kind:container-carried-bag` | `part:fastener, closure` | is | `textile-rope`, `leather` |
 | `M12` | `kind:container-kitchenware-drinkware` mug, cup, tankard | `part:hoop, handle` | is | `metal-iron-mid`, `metal-iron-dark`, `metal-steel` |
-| `M13` | `kind:container-kitchenware-drinkware` cup, tankard | model | has | `wood:`, `ceramic` |
+| `M13` | `kind:container-kitchenware-drinkware` cup | model | has | `wood:`, `ceramic` |
 | `M15` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:handle` | is | `wood:`, `textile-cloth:` |
 | `M16` | `kind:handheldtool-weapon` | `part:strap` | is | `textile-cloth:`, `leather` |
 | `M17` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field \| kind:actor-worn-armor-shield`, except `M18` fasteners | `part:grip, fastener, join` | is | `textile-cloth:`, `textile-rope`, `leather` |
@@ -316,7 +316,7 @@ Every row names the set of bands its subject may draw from. How rows combine: `F
 
 ### 5.1 Material palettes
 
-One row per material: the bands a model carrying it may draw from, as `bands` on the material's node in `lint/materials.json`; a size or a kind can change the list (`node lint/palette.mjs --help`). Every colour over 6% of a model's surface has to be in the list of one of its materials (`node lint/colours.mjs --help`).
+One row per material: the bands a model carrying it may draw from, as `bands` on the material's node in `lint/materials.json`; a size or a kind can change the list (`node lint/palette.mjs --help`). Every colour on 6% or more of a model's surface has to be in the list of one of its materials (`node lint/colours.mjs --help`).
 
 Glass carries a subtype (`glass-clear`, `glass-transparent`, `glass-tinted`, `glass-screen`, `glass-mirror`), except opaque vessels, which carry `glass`. Lit lantern and lamp panes are `special-emissive`.
 
@@ -331,7 +331,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | id | when | subject | assert | value |
 |---|---|---|---|---|
 | `B39` | `*` chocolate | model | is | `chestnut`, `bark` |
-| `B40` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | `taupe`, within UV 0.02–0.40 of the band |
+| `B40` | `kind:handheldtool-weapon \| kind:handheldtool-craft \| kind:handheldtool-field` | `part:wrapped grip, binding` | is | the band of its material (`M17`): `twine` for rope, `bark` for leather, `taupe` within UV 0.02–0.40 for cloth |
 | `B42` | `kind:infra-vehicle-water & !sails` | `mat:textile` | is | `ivory`, `hunter`, `slate` |
 | `B43` | `kind:portable-canopy` canvas | `mat:textile` | is | `ivory`, striped `sienna` and `ivory` |
 | `B46` | `kind:writing-document-scroll` | `part:text` | is | `slate` |

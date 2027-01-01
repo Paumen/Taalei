@@ -51,8 +51,8 @@ different move or a hand-made one, and some need none.
    `catalog/build/catalog.json`.
 2. Copy the originals to a scratch folder with a `Textures` link to the
    kit's `Textures`, so they render and can be restored.
-3. Take the seven lint baselines (`size`, `tpu`, `measures`, `backface`,
-   `mat`, `palette`, `bands`), filtered to the batch's models.
+3. Take the lint baselines (`catalog-assets` §6), filtered to the batch's
+   models.
 4. Look at the originals and at each kind's catalogue peers before choosing
    settings. A finer type in a kind (an antique wardrobe with gold pulls
    among plain ones) gets a minimum thickness, not the kind's average.
@@ -69,7 +69,6 @@ model, not per kit.
 | curve | Small parts filed in a kind of big things (door handle, newel cap, drain cover), and items the kind median would blow up (bells, horns, sticks) |
 | refs | Items with same-named models in other kits (piano, guitar, dice, sledgehammer) |
 | parent | Pieces of another model (pizza slice, apple slice, forked tongue): scale with it |
-| height | Tables, desks and counters: also aim at the kind's median height |
 
 - Peers come only from other kits: name the batch's kits in `kits`. Put kits
   that skew a kind in `dropKits`, such as a weapon-only pack whose swords are
@@ -78,6 +77,11 @@ model, not per kit.
   `noClamp` when its kind's limits are for something else (a door handle in
   a kind clamped to door height). A tealight under a candle kind's `high.min`
   is the same case.
+- Furniture with a `G33` height (tables, desks, counters, seats, beds) gets its
+  surface set to that height after the resize, with
+  `tools/import/leg-stretch.mjs`. What `G33` leaves out, such as floor beds,
+  keeps its own height. Don't use `heightKinds`: it aims at the
+  kind's median.
 - Within a kind, sizes keep their order: `(length / batch median)^0.5`.
 
 ## 3. Shape
