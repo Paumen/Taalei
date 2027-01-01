@@ -1,4 +1,4 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=6ba70badf6';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=75880de555';
 import { loadWords, makeSearch } from './search.js?v=1059596748';
 import {
   layoutChips, chipName, tagItems, keysWithState as keysWith,
@@ -10,7 +10,7 @@ import { counts, setCatalog, onChange as onFeedback } from './feedback-store.js?
 import { mountSync } from './sync.js?v=768e110c06';
 import { isFlagged, setFlag } from './flags.js?v=9074c5fdc4';
 import { FAMILY_HUES, makeGrid, mountPerRow } from './grid.js?v=ca9bb032b4';
-import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
+import { kindIcon } from './kind-icons.js?v=0e51eae8cd';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
 import {
   number, unit, dimensions, longest, kindParent, kindChain, rootRank, setKindOrder,

@@ -1,6 +1,6 @@
 import { buildLimits, KIND_FIELDS, idUnder } from '../../lint/rules.mjs?v=87bdd15714';
 import { stamped, withHash } from './stamps.js?v=04e3ee3113';
-import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
+import { kindIcon } from './kind-icons.js?v=0e51eae8cd';
 
 const load = (path) => fetch(stamped(path)).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 

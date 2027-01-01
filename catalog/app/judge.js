@@ -1,4 +1,4 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=6ba70badf6';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=75880de555';
 import { makeChipStrip, layoutChips, syncChips, showChipState, chipName, tagItems, nextState } from './chiprij.js?v=b003b93a5f';
 import { colorSwatches, setBands } from './color-edits.js?v=b060360697';
 import { renderCommentBox } from './comments.js?v=14eb41b179';
