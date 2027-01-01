@@ -1,5 +1,6 @@
 import { readGlb, wallParts, dot, cross, norm } from '../../catalog/tools/glb.mjs';
 import { writePng } from '../../catalog/tools/png.mjs';
+import { editablePrimitives } from '../edit/mesh-edit.mjs';
 import { loadMesh, faceWall, extentOf } from './lib.mjs';
 
 const args = process.argv.slice(2);
@@ -20,9 +21,12 @@ const SIZE = 360;
 const VIEWS = [[0, 0], [90, 0], [0, 89], [35, 25], [215, 25]];
 
 function draw(file, out, limit) {
-  const mesh = loadMesh(file);
-  const far = extentOf(mesh).diag;
-  const thin = mesh.tris.map((t) => faceWall(mesh, t, far) < limit);
+  const meshes = editablePrimitives(readGlb(file).json).map((_, at) => loadMesh(file, at));
+  const tris = meshes.flatMap((mesh) => mesh.tris);
+  const thin = meshes.flatMap((mesh) => {
+    const far = extentOf(mesh).diag;
+    return mesh.tris.map((t) => faceWall(mesh, t, far) < limit);
+  });
   const width = SIZE * VIEWS.length;
   const pixels = new Uint8Array(width * SIZE * 4);
   for (let i = 0; i < width * SIZE; i++) pixels.set([245, 245, 242, 255], i * 4);
@@ -30,7 +34,7 @@ function draw(file, out, limit) {
     const a = azimuth * Math.PI / 180, e = elevation * Math.PI / 180;
     const ahead = [Math.cos(e) * Math.sin(a), Math.sin(e), Math.cos(e) * Math.cos(a)];
     const right = norm(cross([0, 1, 0], ahead)), up = cross(ahead, right);
-    const flat = mesh.tris.map((t) => t.p.map((p) => [dot(p, right), dot(p, up), dot(p, ahead)]));
+    const flat = tris.map((t) => t.p.map((p) => [dot(p, right), dot(p, up), dot(p, ahead)]));
     const all = flat.flat();
     const low = [0, 1].map((k) => all.reduce((m, p) => Math.min(m, p[k]), Infinity));
     const high = [0, 1].map((k) => all.reduce((m, p) => Math.max(m, p[k]), -Infinity));
@@ -40,7 +44,7 @@ function draw(file, out, limit) {
       const [p, q, r] = corners.map(([x, y, z]) => [(x - low[0]) * scale + SIZE * 0.04, SIZE * 0.96 - (y - low[1]) * scale, z]);
       const area = (q[0] - p[0]) * (r[1] - p[1]) - (r[0] - p[0]) * (q[1] - p[1]);
       if (Math.abs(area) < 1e-9) return;
-      const shade = 0.35 + 0.65 * Math.abs(dot(mesh.tris[n].n, ahead));
+      const shade = 0.35 + 0.65 * Math.abs(dot(tris[n].n, ahead));
       const colour = (thin[n] ? [230, 40, 40] : [170, 170, 170]).map((c) => c * shade);
       const from = (k) => Math.max(0, Math.floor(Math.min(p[k], q[k], r[k])));
       const to = (k) => Math.min(SIZE - 1, Math.ceil(Math.max(p[k], q[k], r[k])));

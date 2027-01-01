@@ -30,7 +30,9 @@ legs     Raises or lowers a seat or table top without resizing it. Everything at
   knob, a dial, a wheel, a handle bar, a row of knobs) moves as a whole and
   keeps its shape; one that stands on the floor or on --from stays where it is.
   A mesh node with a scale or turned off the vertical is refused, and mesh data
-  shared between nodes.`;
+  shared between nodes.
+
+stretch and legs refuse a model with a skeleton.`;
 
 const label = (json) => json.extras?.taaleiland ?? json.asset?.extras?.taaleiland;
 
@@ -45,10 +47,11 @@ function scaleGlb(glb, to, by) {
   const { json } = glb;
   const roots = json.scenes[json.scene ?? 0].nodes;
   const record = label(json);
+  let r = 1;
   if (by !== undefined) to = record?.schaal * by;
   if (to !== undefined) {
     if (typeof record?.schaal !== 'number' || record.schaal <= 0) throw new Error('no scale recorded');
-    const r = to / record.schaal;
+    r = to / record.schaal;
     for (const i of roots) {
       const node = json.nodes[i];
       if (node.matrix) throw new Error('root node with a matrix');
@@ -73,7 +76,9 @@ function scaleGlb(glb, to, by) {
   const points = new Map();
   for (const a of json.animations ?? []) for (const ch of a.channels) {
     const s = nodeFactor.get(ch.target.node) ?? 1;
-    if (s !== 1 && ch.target.path === 'scale' && roots.includes(ch.target.node)) claim(points, a.samplers[ch.sampler].output, 1 / s, 'accessor');
+    if (!roots.includes(ch.target.node)) continue;
+    if (ch.target.path === 'scale' && s !== r) claim(points, a.samplers[ch.sampler].output, r / s, 'accessor');
+    if (ch.target.path === 'translation' && r !== 1) claim(points, a.samplers[ch.sampler].output, r, 'accessor');
   }
   for (const [n, s] of nodeFactor) {
     const node = json.nodes[n];
@@ -357,6 +362,7 @@ let changed = 0, failed = 0;
 for (const file of args.flatMap(filesIn)) {
   try {
     const glb = readGlb(file);
+    if (job !== 'scale' && glb.json.skins?.length) throw new Error('a model with a skeleton can only be scaled');
     if (edit(glb, file)) { writeGlb(file, glb.json, glb.bin, writeFileSync); changed++; }
   } catch (e) {
     console.error(`${file}: ${e.message}`);

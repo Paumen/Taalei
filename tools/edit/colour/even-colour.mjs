@@ -198,6 +198,7 @@ function gradient(file) {
   const hi = Math.max(...values);
   const from = Number(options.from);
   const to = Number(options.to);
+  if (![from, to].every((v) => v >= 0 && v <= 1)) throw new Error('--from and --to want numbers between 0 and 1');
   for (const [q, h] of hits) {
     const t = (hi - h) / (hi - lo || 1);
     if (!options.dry) q[1] = (row + Math.min(0.995, from + t * (to - from))) / 4;

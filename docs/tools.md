@@ -60,7 +60,6 @@ A blank cell means any. Kinds are from `lint/kinds.json`, materials and colours 
 | `log-ends` | sawn log ends as a few plain light and dark rings | | wood | | `S6` |
 | `masonry-shade` | shades stone by facing, height, recess and shadow | | stone | taupe, taupe-dark | `S6` |
 | `stone-tone` | one tone per flat stone face, by facing, height and recess | | stone | taupe | `S6` |
-| `stone-shade` | smooth stone shade by height, facing and recess | | stone | taupe | `S6` |
 | `ceramic-shade` | shades pots by facing | `container-vessel-pot` | ceramic | ivory, terracotta, sienna | §5.5, lint `ceramic` |
 | `twine-uv` | lays the rope stripes along rope parts | | textile-rope | twine | lint `twine` |
 | `glass-uv` | one soft stripe over each glass piece | | glass | glass | `S6` |
