@@ -49,7 +49,7 @@ Run `node lint/kind-rules.mjs <kind>` before choosing, not after
   `bark` is not under `wood`, `wick` is under `textile`, and the `special-*`
   materials are not under `special`.
 - Run both colour checks: `palette.mjs` passes a material when one of the
-  model's bands fits it; `colours.mjs` checks that every colour over 6% of the
+  model's bands fits it; `colours.mjs` checks that every colour on 6% or more of the
   surface fits one of the materials.
 
 ### Band budget

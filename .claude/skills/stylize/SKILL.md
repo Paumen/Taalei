@@ -79,7 +79,8 @@ model, not per kit.
   is the same case.
 - Furniture with a `G33` height (tables, desks, counters, seats, beds) gets its
   surface set to that height after the resize, with
-  `tools/import/leg-stretch.mjs`. Don't use `heightKinds`: it aims at the
+  `tools/import/leg-stretch.mjs`. What `G33` leaves out, such as floor beds,
+  keeps its own height. Don't use `heightKinds`: it aims at the
   kind's median.
 - Within a kind, sizes keep their order: `(length / batch median)^0.5`.
 

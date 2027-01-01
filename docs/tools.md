@@ -12,7 +12,7 @@ Run as `node lint/<name>.mjs`; `[ids]` means it takes model ids. PR: checked on 
 |---|---|---|---|
 | `golden` | the golden rules `R01`–`R12` (style guide §1); PR | glb | |
 | `names [ids]` | names against `docs/names.md`; PR | files | `tools/names/rename.mjs` |
-| `colours [ids]` | every colour over 6% of the surface belongs to one of the model's materials; PR | glb | `tools/import/recolour.mjs` |
+| `colours [ids]` | every colour on 6% or more of the surface belongs to one of the model's materials; PR | glb | `tools/import/recolour.mjs` |
 | `hardware [ids]` | fitted knobs, handles, dials, levers, bars, rings and buttons still have the shape of their piece; PR | glb | `tools/hardware/fit.mjs` |
 | `measures [row ids]` | the rows of `lint/measures.json` | | |
 | `size` | size per kind, kit sizes | | `tools/import/scale.mjs` |
