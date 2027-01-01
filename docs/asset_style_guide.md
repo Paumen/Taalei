@@ -58,7 +58,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 | `D05` | longest | an object's largest extent |
 | `D06` | grid part | a kind with `grid` in `lint/kinds.json` (per `F10`) |
 
-**Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. Three exceptions, each set by a tool in `tools/import`:
+**Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. On `amber`, paint and gold sit in the lightest two thirds; the darkest third is burnt orange, for glow. Three exceptions, each set by a tool in `tools/import`:
 
 - `twine` is a tile of 45° two-tone stripes for rope, u around the strand and v along it.
 - `glass` carries one soft diagonal streak per piece (`glass-uv.mjs`).
@@ -339,7 +339,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B51` | `kind:nature-flora & !kind:nature-flora-tree \| kind:nature-flora & kind:nature-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
 | `B55` | `kind:nature-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
 | `B57` | `*` | `part:dried stalk` | is | `taupe` |
-| `B58` | `*` | `part:flame, glow, light` | is | `amber`, with the lane's UV range not 0 (`node lint/glow.mjs`); the glow on rock beside lava `sienna` |
+| `B58` | `*` | `part:flame, glow, light` | is | `amber`, with the lane's UV range not 0 (`node lint/glow.mjs`). Fire, embers and lava use the whole band: lightest at the base or heart, burnt orange at the tip or rim. Lamps, panes, screens and signs stay in UV 0–0.42, lightest at the top. A carved pumpkin has light faces and burnt orange cut edges. The glow on rock beside lava `sienna` |
 | `B79` | `*` | `mat:textile-rope` | is | `twine`, with its stripes showing (`node lint/twine.mjs`) |
 
 **Shading.** `B59`–`B78` set light and dark inside a band. `tag:plural` is left out of all of them. "Detail stays" means each face keeps its own light and dark on top of the gradient. Set with `v-profile.mjs`, `flora-shade.mjs`, `roof-tone.mjs` and `ceramic-shade.mjs` in `tools/import`; their `--help` gives the options per row.
