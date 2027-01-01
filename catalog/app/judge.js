@@ -7,7 +7,7 @@ import { setPageParts, downloadExtract, staged } from './extract.js?v=f226c93efa
 import { counts, clearAll, setCatalog } from './feedback-store.js?v=8ac113bb07';
 import { startSync, syncNote } from './sync.js?v=3c5222cf3d';
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { loadWords, makeSearch } from './search.js?v=6c097d2534';
+import { loadWords, makeSearch } from './search.js?v=1b82c68e0f';
 import {
   number, longest, kindParent, kindChain, dimensions, meta,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, TAG_TYPES, lintLevels, lintChecks, lintText, lintPlain, lintView,

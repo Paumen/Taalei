@@ -1,5 +1,5 @@
 import { renderTagEditor, effectiveKind } from './tag-edits.js?v=99086a7743';
-import { loadWords, makeSearch } from './search.js?v=6c097d2534';
+import { loadWords, makeSearch } from './search.js?v=1b82c68e0f';
 import {
   layoutChips, chipName, keysWithState as keysWith,
   buildColorBar, buildChipRow as chipRow, syncSubtypes as syncChipStates, clearStates,
