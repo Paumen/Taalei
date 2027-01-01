@@ -28804,7 +28804,7 @@
    "name": "Steel",
    "type": "material",
    "description": "Steel: blades, armour, tableware, tools, and painted or bare metal no other subtype fits.",
-   "count": 2679,
+   "count": 2680,
    "parent": "metal"
   },
   {
@@ -28860,7 +28860,7 @@
    "name": "Masonry dark",
    "type": "material",
    "description": "Dark stone someone has laid or hewn: walls, bricks, floors, columns, stairs, paving.",
-   "count": 369,
+   "count": 370,
    "parent": "stone"
   },
   {
@@ -28892,7 +28892,7 @@
    "name": "Wall painted",
    "type": "material",
    "description": "Painted wall, only on kinds that list its colours: commercial buildings, churches and the lighthouse.",
-   "count": 6,
+   "count": 7,
    "parent": "stone"
   },
   {
@@ -29043,7 +29043,7 @@
    "name": "Wood dark",
    "type": "material",
    "description": "Dark wood: posts, beams, pillars, frames, masts, shafts and hafts.",
-   "count": 2050,
+   "count": 2051,
    "parent": "wood"
   },
   {
@@ -29075,7 +29075,7 @@
    "name": "Paper sheet",
    "type": "material",
    "description": "Paper and parchment: books, scrolls, maps, labels.",
-   "count": 369,
+   "count": 371,
    "parent": "paper"
   },
   {
@@ -29083,7 +29083,7 @@
    "name": "Paper printed",
    "type": "material",
    "description": "Printed or coloured paper, only on kinds that list its colours: pictures and piñatas.",
-   "count": 12,
+   "count": 14,
    "parent": "paper"
   },
   {
@@ -29163,7 +29163,7 @@
    "name": "Cloth dark",
    "type": "material",
    "description": "Dark cloth: banners, upholstery, cushions, rugs, clothing.",
-   "count": 613,
+   "count": 615,
    "parent": "textile-cloth"
   },
   {
@@ -29249,7 +29249,7 @@
    "name": "Plastic",
    "type": "material",
    "description": "Moulded plastic: coolers, traffic cones, toys, casings, inflatables.",
-   "count": 1802,
+   "count": 1803,
    "parent": "polymer"
   },
   {
@@ -34301,7 +34301,7 @@
    "name": "Modern tech",
    "type": "tech",
    "description": "Only exists since modern technology: plastic, rubber, display screens, electric power. Given at build to models carrying a material or style in from, or with a kind under kinds or under a kind whose description starts with \"Power: always\"; the models list holds the rest by hand.",
-   "count": 2343
+   "count": 2344
   },
   {
    "id": "storeys-0-5",
@@ -136162,7 +136162,7 @@
    "kit": "isa-bakery",
    "collection": "isa-tt",
    "name": "flour-sack",
-   "hash": "98789c3d36",
+   "hash": "cfdaffa124",
    "kind": "nondurable-food-baked-grain",
    "size": "s",
    "wdh": [
@@ -136188,15 +136188,16 @@
    "vpt": 0.65,
    "cells": [
     "0,0",
-    "1,0"
+    "5,2"
    ],
    "colors": [
-    "#9e6d44",
-    "#ca9f6e"
+    "#ca9f6e",
+    "#dbd0b5"
    ],
    "tags": [
     "isa",
-    "paper-cardboard"
+    "paper-cardboard",
+    "paper-sheet"
    ],
    "variant": "isa-bakery/flour-sack"
   },
@@ -195329,7 +195330,9 @@
    "tags": [
     "feather",
     "hero",
-    "kay"
+    "kay",
+    "modern",
+    "plastic"
    ],
    "thickRel": 1.28
   },
@@ -197275,6 +197278,7 @@
    "tags": [
     "kay",
     "paper-cardboard",
+    "paper-printed",
     "paper-sheet",
     "scale-small",
     "tba"
@@ -213503,7 +213507,7 @@
    "kit": "kay-tools",
    "collection": "kay-rpg",
    "name": "compass-base",
-   "hash": "c1f17ee049",
+   "hash": "93b73d93e0",
    "kind": "device-mechanical-instrument-measuring-compass",
    "size": "xs",
    "wdh": [
@@ -213514,7 +213518,7 @@
    "tris": 1316,
    "tpu": 3837,
    "mat": 2,
-   "bands": 6,
+   "bands": 5,
    "calls": 4,
    "bytes": 61488,
    "vtx": 863,
@@ -213532,14 +213536,12 @@
     "4,2",
     "8,0",
     "5,2",
-    "15,3",
-    "14,3"
+    "15,3"
    ],
    "colors": [
     "#1564a4",
     "#7a8491",
     "#7b3425",
-    "#88735f",
     "#b3c8d3",
     "#dbd0b5",
     "#f1a63b"
@@ -213552,6 +213554,7 @@
     "kay",
     "metal-gold",
     "metal-steel",
+    "paper-sheet",
     "robin-hood",
     "sailing",
     "special"
@@ -233994,7 +233997,7 @@
   {
    "kit": "ken-food",
    "name": "chopsticks",
-   "hash": "61ad92e4fd",
+   "hash": "07104de83f",
    "kind": "handheldtool-utensil-cutlery-chopsticks",
    "size": "s",
    "wdh": [
@@ -234021,14 +234024,15 @@
    "vpt": 1.78,
    "cells": [
     "1,0",
-    "8,0"
+    "2,0"
    ],
    "colors": [
-    "#7b3425",
+    "#713e14",
     "#9e6d44"
    ],
    "tags": [
     "ken",
+    "wood-dark",
     "wood-mid"
    ]
   },
@@ -267247,6 +267251,7 @@
     "stone-masonry-dark",
     "stone-masonry-light",
     "stone-masonry-mid",
+    "stone-painted",
     "storeys-1",
     "style-other"
    ],
@@ -315957,7 +315962,8 @@
    ],
    "tags": [
     "leather",
-    "lpa"
+    "lpa",
+    "textile-cloth-dark"
    ],
    "variant": "lpa-west/hat-cowboy",
    "thickRel": 1
@@ -339906,7 +339912,7 @@
   {
    "kit": "m3-base",
    "name": "luggage-tag",
-   "hash": "3e81386040",
+   "hash": "5bc502767e",
    "kind": "writing-document",
    "size": "xs",
    "wdh": [
@@ -339932,14 +339938,15 @@
    "vpt": 0.9,
    "cells": [
     "5,2",
-    "8,0"
+    "15,3"
    ],
    "colors": [
-    "#7b3425",
+    "#7a8491",
     "#dbd0b5"
    ],
    "tags": [
     "m3",
+    "metal-steel",
     "paper-sheet",
     "pickup"
    ],
@@ -346293,6 +346300,7 @@
    "tags": [
     "m3",
     "paper-cardboard",
+    "paper-printed",
     "paper-sheet"
    ],
    "thickRel": 0.54
@@ -358493,7 +358501,7 @@
   {
    "kit": "mali",
    "name": "civic-center",
-   "hash": "8dca07fd11",
+   "hash": "420020a4e1",
    "kind": "building-whole-work-commercial",
    "size": "xl",
    "wdh": [
@@ -358522,11 +358530,11 @@
     "14,3",
     "0,0",
     "8,0",
-    "13,3",
+    "12,3",
     "2,0"
    ],
    "colors": [
-    "#59534e",
+    "#57493d",
     "#713e14",
     "#7b3425",
     "#88735f",
@@ -358536,6 +358544,7 @@
     "ceramic-dark",
     "earth-sand",
     "m7600",
+    "stone-masonry-dark",
     "stone-masonry-mid",
     "storeys-3",
     "style-desert",
@@ -463502,6 +463511,7 @@
    "tags": [
     "metal-steel",
     "rgp",
+    "textile-cloth-dark",
     "textile-cloth-light",
     "wood-dark"
    ],
@@ -466870,7 +466880,7 @@
    "kit": "sq-cards",
    "collection": "sq-props",
    "name": "display-easel",
-   "hash": "2e0f09ca82",
+   "hash": "a5ed91b44c",
    "kind": "decor-easel",
    "size": "xs",
    "wdh": [
@@ -466881,7 +466891,7 @@
    "tris": 168,
    "tpu": 490,
    "mat": 1,
-   "bands": 4,
+   "bands": 3,
    "calls": 1,
    "bytes": 12052,
    "vtx": 391,
@@ -466898,11 +466908,9 @@
    "cells": [
     "2,0",
     "5,2",
-    "8,0",
-    "4,2"
+    "8,0"
    ],
    "colors": [
-    "#1564a4",
     "#713e14",
     "#7b3425",
     "#dbd0b5"
@@ -484560,7 +484568,7 @@
   {
    "kit": "styloo-school",
    "name": "paint-palette",
-   "hash": "d75469bd2f",
+   "hash": "f93a0d8e0b",
    "kind": "handheldtool-craft",
    "size": "s",
    "wdh": [
@@ -484587,13 +484595,13 @@
    "cells": [
     "0,0",
     "6,0",
-    "3,1",
     "8,0",
-    "4,2"
+    "4,2",
+    "1,1"
    ],
    "colors": [
     "#1564a4",
-    "#66852a",
+    "#21552a",
     "#7b3425",
     "#ca9f6e",
     "#f1a63b"
