@@ -73,7 +73,7 @@ let filtersOpen = false;
 let swipe = null;
 let detailDirty = false;
 let flaggedOnly = false;
-let hideRecolours = false;
+let showVariants = false;
 let activeId = '';
 let searchModels = null;
 let hits = null;
@@ -163,7 +163,7 @@ function makeCard(item) {
   if (feedback.length) {
     glyphs.append(glyph('opmerking', '✎', `${feedback.join(' · ')} — see the model panel`));
   }
-  const recolours = variants.filter((v) => v.recolourOf).length + (model.recolourOf ? 1 : 0);
+  const recolours = variants.filter((v) => v.recolourOf).length + (variants.length && model.recolourOf ? 1 : 0);
   const shapes = variants.length + 1 - recolours;
   if (shapes > 1) {
     glyphs.append(glyph('variant', String(shapes),
@@ -436,7 +436,8 @@ function sectionsFor(models) {
 
 let variantMain = new Map();
 
-const foldVariants = (models) => foldVariantsBy(models, variantMain);
+const foldVariants = (models) =>
+  (showVariants ? models.map((model) => ({ model, variants: [] })) : foldVariantsBy(models, variantMain));
 
 function subtypeRank() {
   const ranked = new Map();
@@ -798,19 +799,19 @@ function refresh() {
   filter();
 }
 
-const recolourButton = document.querySelector('#recolours');
+const variantsButton = document.querySelector('#variants');
 const flagButton = document.querySelector('#gevlagd');
 const resetButton = document.querySelector('#alles-wis');
 
 function showToggles() {
-  recolourButton.setAttribute('aria-pressed', String(hideRecolours));
+  variantsButton.setAttribute('aria-pressed', String(showVariants));
   flagButton.setAttribute('aria-pressed', String(flaggedOnly));
 }
 
 function showReset() {
   const hidden = beforeSearch ? HIDDEN_AT_START.length : HIDDEN_AT_START.filter((id) => kindState.get(id) === 'not').length;
   const active = colorState.size + tagState.size + sizeState.size + kindState.size - (beforeSearch ? 0 : hidden)
-    + Number(Boolean(hits)) + lintState.size + checkState.size + Number(flaggedOnly) + Number(hideRecolours);
+    + Number(Boolean(hits)) + lintState.size + checkState.size + Number(flaggedOnly) + Number(showVariants);
   resetButton.hidden = active === 0 && hidden === HIDDEN_AT_START.length;
   resetButton.textContent = active ? `Reset ${active}` : 'Reset';
 }
@@ -842,7 +843,7 @@ function onClear() {
   clearStates([colorState, tagState, sizeState, kindState, lintState, checkState], chipButtons);
   for (const id of HIDDEN_AT_START) kindState.set(id, 'not');
   flaggedOnly = false;
-  hideRecolours = false;
+  showVariants = false;
   showToggles();
   syncSubtypes();
   reorder();
@@ -900,7 +901,7 @@ function countLive() {
   matched = new Set();
   for (const model of catalog.models) {
     if (hits && !hits.scores.has(model.id)) continue;
-    if ((flaggedOnly && !isFlagged(model.id)) || (hideRecolours && model.recolourOf)) continue;
+    if (flaggedOnly && !isFlagged(model.id)) continue;
     const own = ownFields(model);
     const failing = rules.filter((r) => !onlyHit(r, r.own(own)) || r.not.some((id) => r.own(own).includes(id)));
     if (!failing.length) {
@@ -1036,8 +1037,8 @@ async function start() {
     document.body.classList.toggle('kiesmodus', selectMode);
   });
 
-  recolourButton.addEventListener('click', () => {
-    hideRecolours = !hideRecolours;
+  variantsButton.addEventListener('click', () => {
+    showVariants = !showVariants;
     showToggles();
     filter();
   });
