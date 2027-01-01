@@ -8,10 +8,10 @@ description: Give each board or log of wooden catalogue models its own tone, so 
 The aim is `S6` in `docs/style_brief.md`: planks of the same wood share one
 band and are told apart by tone, never by colour.
 
-`node tools/edit/material/plank-tone.mjs <workfile.glb>` (see `--help`). Work on a
-scratch copy, render it, and copy it into `kits/workfiles` only once it
-passes the self-check. Tones are seeded by file name, so give the scratch
-copy the workfile's own name.
+The tool is `node tools/edit/material/plank-tone.mjs <workfile.glb>` (`--help`).
+Work on a scratch copy, and copy it into `kits/workfiles` only once it passes the
+self-check. Tones are seeded by file name, so give the scratch copy the
+workfile's own name.
 
 ## 1. Pick models
 
@@ -22,19 +22,14 @@ copy the workfile's own name.
   its parts toned instead: each door leaf, each drawer front, each leg.
 - Batch similar models (signs, walls, houses, props) so one method fits.
 
-## 2. Board map first
+## 2. Get the board map right
 
-Before any tone, write the boards in bright colours and look:
-`plank-tone.mjs <file> --debug` (add `--spec` once there is one). Every
-board must be one colour, and no colour may run over two boards. Fix the
-map until it is right; only then tone.
+`plank-tone.mjs <file> --debug` writes every board in its own bright colour.
+Render it: every board must be one colour, and no colour may run over two boards.
+When the map is wrong, add the flag that fits; when no flag does, map the boards
+by hand (below). Always start from a fresh copy.
 
-## 3. Tone
-
-Default: `plank-tone.mjs <file>`. When its board map is wrong, map the
-boards by hand (below). Tones are shuffled at random.
-
-Flags for the default run:
+Flags:
 
 - Sibling boards in mixed bands: put them in one band. Use
   `--band <from>:<to>` when the boards are told apart by shape, and
@@ -71,7 +66,7 @@ Flags for the default run:
 
    - `default` names the board of each wood triangle from its centre `c`,
      normal `n`, `band`, piece number `comp`, `area` and old lightness
-     `lighting`; `null` leaves it as it is. One key across a door or window
+     `light`; `null` leaves it as it is. One key across a door or window
      keeps both halves in one tone.
    - `cut` splits triangles along seam planes first. Use it whenever
      boards are fused into one piece or one triangle spans two boards; no
@@ -87,18 +82,17 @@ Flags for the default run:
      A kept detail must still stand out against its board's new tone, not
      just keep its old value; when the band's light end no longer contrasts,
      move it to a lighter band.
-3. Run `plank-tone.mjs <file> --spec <spec.mjs> --debug`, check the map,
-   then the same without `--debug`. Always start from a fresh copy: the cut
-   runs on every run.
+3. Check the map again: `plank-tone.mjs <file> --spec <spec.mjs> --debug`.
 
-Boards that look skipped or smudged are almost always boards fused into
-one or one board cut in two, not the tones. Check the board map.
+## 3. Tone
 
-## 4. Self-check, every time, before the review
+On a fresh copy, run it with the same flags or spec, without `--debug`.
+
+## 4. Self-check, before the review
 
 Render every model in albedo mode, at least 600 px, front, back and both
-isos, next to its original. Look at each board and fix these before showing
-anything:
+isos, next to its original. Look at each board and fix these. Boards that look
+skipped or smudged are almost always a wrong board map (§2), not the tones.
 
 - **Skipped boards:** a board with the same tone as before, or whole runs
   of boards in one tone. Usual causes: boards fused into one piece, or
@@ -114,11 +108,10 @@ anything:
 - **Wrong parts:** roofs, plaster, metal or trims recoloured.
 - **Lost details:** chips, knots or cuts that faded into the new tone.
 
-Run `node lint/golden.mjs` and
-`node lint/glb-lint.mjs <dir> --only-problems` on the changed files. Cuts add
-triangles: check `node lint/catalog.mjs tpu` after `build-catalog.mjs`.
+## 5. Rebuild and review
 
-## 5. Review
+Rebuild and lint (`catalog-assets`). Cuts add triangles: look at
+`node lint/catalog.mjs tpu`.
 
-End with a review (`.claude/skills/review`). Give models with no boards,
-band moves and kept details a `why`. Retries go back through 2 to 4.
+End with a `review` page. Give models with no boards, band moves and kept
+details a `why`. Retries go back to §2.

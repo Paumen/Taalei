@@ -5,362 +5,150 @@ description: Fix catalogue models whose parts are too thin or fiddly, or that ar
 
 # Level of detail
 
-## Goal
-
-Every model sits at the level of detail of `docs/style_brief.md`: not finer,
-not coarser, and it still reads as the thing it represents. Too fine breaks
-`S2`, `S3` or `S4b`: hairline strands, paper-thin walls, dense repeats, tiny hardware.
-Too coarse loses what the thing is: blunt blocks, lost points, closed openings.
-
-A broom with dozens of hairline bristles is wrong. A broom that is a stick
-with a blunt block at the bottom is wrong too.
-
-## Reads as itself
-
-Common sense throughout the task: the model must read at once as the thing it
-represents. A pen reads as a pen, not as a pencil or a pointy stick. It
-doesn't have to stay as it was; sometimes changing it is the point.
-
-For some models to read right, it can matter that:
-
-- **Points stay points**: arrowhead, spear and blade tips stay sharp and
-  straight.
-- **Round stays round**: not wobbly, bumpy, pointy or oval.
-- **Openings stay open**: muzzles, bores, holes, slots, chain links, gaps
-  between teeth or arms.
-- **Parts stay apart**: a grown part doesn't poke through or cover its
-  neighbour.
-- **Character stays**: comb teeth stay pins, not blocks. A knife still looks
-  sharp, for the style. A string, cord or wire still reads as one next to the
-  rest of the model and the catalogue, not as a tube or a solid piece.
-- **Type stays**: what makes the type within the kind (inlaid gems,
-  dartboard numbers, a twisted candle, a glowing bulb, the band round a frag
-  grenade). Losing it is wrong even when the kind still reads.
-- **A finer type stays finer**: a kind can hold types finer than the rest.
-  The quat-furniture wardrobes are antique, with curved legs, carving and
-  gold pulls; the other wardrobes are plain, with wooden knobs. They still
-  need a minimum thickness, but may stay thinner than most or all peers;
-  the kind's average is too much.
-
-## Problems and indicators
-
-Level of detail is never a number: it is only how the model looks and reads.
-Problems are seen by eye. A model can have any one or any combination, and
-fixing one can cause another.
-
-Every problem can be flagged by a render, a PO comment or peers in the kit;
-the table lists the other indicators.
-
-| Problem | Example | Other indicators |
-| --- | --- | --- |
-| **Too detailed** | | |
-| Fiddly bits | hairline bristles, wire hands, paper flags | G27, tpu high |
-| Unnecessary bits | screws, decals, back knobs, tiny feet | many small parts, tpu high |
-| Too many repeats | 20 comb teeth, a spiral binding | tpu high, G27 |
-| Too complex shapes | finely threaded screw, many-sided small knob | tpu high |
-| Paper-thin sheets | one-sheet card, open shell | G27 |
-| **Too coarse** | | |
-| Too thick | swollen flower stems, pan walls, table legs; pen clip grown into a marker | thick next to peers, an earlier stylize or thicken round |
-| Too simplified or too few repeats | broom as a stick with a block, comb teeth as blocks, thread as plain rings, crate of six flat panels | tpu low for its kind |
-| Too chunky | pencil reads as a crayon, dart needle as a cone | an earlier stylize round |
-| Lost points, openings or type | blunt arrowhead, closed muzzle, pen reads as pencil | past verdicts |
-
-## Approach
-
-Effort follows need. Most models settle in a quick tool pass; only those that
-fail it get the careful work. The goal is the same for both: the model reads
-as itself at the catalogue's level of detail. Thickness is an indicator, never
-the goal.
-
-### Setup (main session, once per round)
-
-1. **Pick models**: the ones the PO names, or candidates from Finding them.
-2. **Brief**: read the learnings (Review and learn) and the style examples
-   once: the [LoD example set](https://claude.ai/artifact/QG6bTDZxYCKLpXp5tM8yTG),
-   with glbs in `examples/` next to this file; `examples/LIST.txt` gives each
-   card's tag, why, and which version is right.
-3. **Route** (`node tools/thin/triage.mjs [ids] [--kit k] --out
-   triage.json`, no renders): per model the target wall (the kind's
-   `thin.min`, at least 0.005), how much of the thin area is hidden inside,
-   what the thin part is, and the route: hidden, tool or careful. The route
-   table and its first-choice modes live in the script.
-
-### Quick pass (scripted, all hidden and tool models)
-
-`node tools/thin/quickpass.mjs triage.json --out <dir>` tries the fixes in the
-route's order and stops at the first that passes every gate. Hidden walls are
-dropped first (`tools/thin/clean.mjs hidden`); thicken modes come by what the thin
-part is (flat: `--flat`, bent sheet: `--sheet`, shell: `--inward`, small
-spot: `--local`), each aimed at 0.005 with up to three passes (`--aim kind`
-first aims at the kind's `thin.min`, which in a test made plates and hands
-too heavy); a model thin all over may end with a small whole-model
-scale-up. Every result goes back on its floor with fresh normals
-(`tools/thin/clean.mjs tidy`).
-
-A try fails when it is still under the aim, leaves or adds a G27 error, grows
-the outline more than the aim needs, changes the shape of the main face
-beyond that growth, closes a gap seen through the main face, covers a small
-accent part (a flower's centre), adds glb-lint findings or back faces, or, for a hidden
-drop, changes more than a few pixels on 8 views. A failed try is dropped and the next one
-runs. Nothing touches `kits/workfiles` yet.
-
-The fresh checker (Checks) judges the sheets listed in `<dir>/checker.md` in
-one go. `ok` and same or better: `quickpass.mjs apply <dir>/report.json
-<ids>` puts it in place. Anything else goes to the careful pass with the
-checker's words. Hidden drops change nothing visible and need no checker.
-
-The route step sends these straight to the careful pass, since the tool modes are
-known to fail there: a sharp blade, point or edge; lettering, numbers,
-strings, threads or anything else that makes the type; a model whose latest
-PO verdict is not keep. Models the quick pass could not settle follow, with
-the list of what was tried and why it failed.
-
-### Careful pass (only what the quick pass did not settle)
-
-One sub agent for the whole batch, never one per model: a
-`general-purpose` Agent (not a fork). Its brief holds all it needs, so it
-rereads nothing: per model the model, its problem, the checker's or PO's
-words, what the quick pass tried, the fix and tool to use from this
-skill, and the style brief's rules (`S1`–`S6`) the fix touches, copied in. It does the fix, renders once, and ends
-its answer with what it changed and the paths of its before and after glbs.
-The main session runs the fresh checker.
-
-### Retries
-
-A retry answers the comment: it names what was wrong and changes the
-approach, not a setting. The same tool with a slightly different number is
-not a retry. Retries go to one sub agent with only the retried models. One retry at most: when the checker judges that failed too, the latest
-attempt goes onto the review page; whether it failed is the PO's call. This limit counts fixer and checker
-rounds only, never PO verdicts: a PO retry always gets another try.
-
-### End of round
-
-1. **Lints**: rebuild the catalogue and run the lints and `golden` once; fix
-   new findings. A clean lint is never a visual check.
-2. **Review**: models that need a look go on a `LoD: …` page
-   (`tools/review/review.mjs`), each with what changed, how, and what was
-   tried. Apply the verdicts.
-
-## Finding them
-
-Indicators point at candidates; the render decides.
-
-**Too detailed**
-
-- **Thin parts**: `node lint/catalog.mjs G27`. `tools/thin/walls.mjs <glb>`
-  lists each part the G27 wall check measures, with its mesh, wall and the
-  spot where it is thinnest. Map the thin faces with
-  `walls.mjs <glb> --draw <out.png>`, so the fix targets the part G27
-  means. `thicken.mjs` works on models of several meshes; `slim.mjs` works on
-  one mesh at a time with `--mesh`.
-- **Dense models and many-sided round parts** go to `detail`.
-- **Detailed but not dense**: many small parts at an average `tpu`.
-
-**Too coarse**
-
-- **Thick or chunky next to peers**: render the kind's line-up. Judge
-  against peers of the same type; a finer type may sit below them.
-- **Low `tpu` for the kind**: a blunt block where peers have shape.
-- **Earlier rounds**: models changed by a stylize, thicken or slim round
-  (past review pages, git history after asking the PO, C12).
-- **Past verdicts**: comments like blunt, chunky, swollen, deformed or lost
-  detail.
-
-**Both**
-
-- **Clusters**: outliers often share a kit (styloo, m3-base, quat): one
-  modelling habit, one treatment.
-- **Hidden on purpose**: gold in a chest, food in a fridge. Render `xray`;
-  leave it alone.
-
-## Fixes
-
-Claude fixes the model; tools help where they fit. A tool that misbehaves is
-noted as a tool finding, and the fix is made another way. When you reuse a
-tool, say which and why it suits this case. Fixes combine, and one fix can
-cause another problem.
-
-Every fix keeps: small colour accents (steel hubs, amber bulbs); each part's
-light-to-dark shading; handles graspable; open loops (buckles, tabs, rings)
-open and rounded; round parts with enough sides to stay round, no more than
-peers use.
-
-**Too detailed**
-
-- **Thicken**: only the thin part grows, toward the kind's `thin.min`, and stops
-  there (`S4b`). Fall back to a lower wall (never under the `G27` floor) only
-  when the target can't be reached while the model still reads as itself; its review item gets a
-  `warn` naming the fallback. Every mode is blind to a tip, opening or
-  neighbour within 3 mm: `--sheet` bent tips (17 of 46 sent back), `--flat`
-  lost outlines (7 of 11), `--inward` filled hollows (2 of 3), the default
-  and `--local` grow into openings. Near such a spot: grow only the faces that
-  need it (`--parts`, `--local`), grow one side only (`--away`, `--inward`),
-  keep slots open (`--open <w>`), keep a part set into another from poking
-  out (`--hidden`), or rebuild the part. Try `--back` first: many thin walls
-  are a plate, pip or label sunk into a body, or a hidden inner copy of a
-  surface, and moving only the hidden side fixes them with nothing visible
-  changing (kept: dice, abc-block, boombox, desk phones, ken-cave gate).
-  Tool: `tools/thin/thicken.mjs`.
-- **Fewer repeats**: fewer buttons, wheels, vents, bars, rings, tines,
-  matches; the rest get thicker. The count matters as much as the look: does
-  it still read as "covered in sprinkles" or "a spiral binding"? Kept:
-  matchbox 11 → 6. Sent back: comb 20 → 10, teeth became blocks. Tool:
-  `tools/edit/shape/slim.mjs`: `parts <glb>` lists part ids, and
-  `edit <glb> '<ops>' --out <glb>` applies the ops `drop`, `replace`,
-  `lathe`, `net` and `add` named below (no arguments prints help).
-- **Drop part**: screws, rivets, bolts, small feet, lettering, decals, knobs
-  on the back, clips. Never a part that makes the type. A dropped part leaves
-  no hole (lighter-01). Tool: `slim.mjs` op `drop`.
-- **Swap shape**: a dense tube, sphere or cone becomes a plain one; it keeps
-  colour, size, placement and shading, and never goes thinner than the
-  original's thinnest tube. A fine net gets bigger holes, same regular
-  pattern. A turned part tight inside an untouched round neighbour: lathe
-  both or neither. Tools: `slim.mjs` ops `replace`, `lathe` (fewer sides only), `net`.
-- **Rebuild part**: a clean closed solid on the part's own outline, when
-  patching keeps failing. Kept: paper-tidy label frame (★), wall-rack sheets
-  as boards (★), bullet casing capped (`tools/thin/clean.mjs cap`). Sent back:
-  screw threads as plain rings, c4 wires 4× too thick.
-- **Scale up**: only when the whole model is thin, not one part. Kept:
-  stapler at 1.6×. Tool: `tools/edit/shape/resize.mjs scale`.
-
-**Too coarse**
-
-- **Thin out**: shrink a swollen part back toward its peers, around its
-  middle or from one side. By hand, or a new tool (`thicken.mjs` only grows).
-- **Undo**: an earlier tool made a part thinner or thicker than needed; take
-  that part from the source or the version before that round (git, after
-  asking the PO, C12).
-- **Restore detail**: bring back a lost point, opening, groove or repeat;
-  more sides on a round part that turned faceted. Tools: the source model,
-  `slim.mjs` op `add`, by hand (`lathe` only cuts sides).
-- **Rebuild from source**: a part simplified into a block is rebuilt from the
-  source shape at catalogue thickness.
-- **Size, not shape**: a whole model that reads too chunky because of its
-  size goes to `stylize`'s size step, not here.
-
-**Any**
-
-Other fixes, and new or changed tools, are allowed.
-
-## Where a result goes
-
-By how it looks, not by a number.
-
-- **Clearly wrong** (broken, ridiculous, the opposite of the style): try
-  another approach (Retries). When that fails too, investigate why and
-  propose options: a better method or tool, a change to this skill, or a
-  decision for the PO. Each option says what it fixes and what it costs.
-- **Unsure or stuck**: no long effort loops. When a model isn't clearly
-  better after a couple of quick tries, or Claude is unsure, it goes to the
-  review page early, with what was tried. Catch serious issues first, polish
-  later. A few extra models for the PO cost far less than a long effort that
-  still ends in a reject.
-- **Grey area** (a style call that could go either way): take the risk and
-  send it to the review page. That is what the review page is for.
-- **Clean, looks fine**: no review card. While calibrating, a sample goes on
-  the review page without a `why`, to learn which fixes can pass unreviewed.
-  Every round still ends with a review, even if it holds only that sample;
-  one or two models go to the PO in chat instead of a page.
-
-## Checks
-
-Numbers and the visual check are separate checks for different things. A
-number flag means look again and fix if needed, and may point the fixer to a
-spot; the checker never gets numbers.
-
-Visual check: look at the whole model, and adapt to the case. Look more and
-closer at complex models (many shapes, meshes, joints), at changes on or near
-delicate spots (joints, where meshes meet, round, pointy, sharp or particular
-shapes), and at retries. Only a change too small to see on a render needs no
-look, such as thickening one part from 5.9 to 6.1 mm.
-
-**Fresh checker**: the visual check is done by the checker agent
-`.claude/agents/fresh-checker.md`, with no prior context, because the agent
-that fixes a model tends to miss the obvious common-sense issues. It gets
-only the model name, its kind, before and after images, and the text of
-`docs/style_brief.md` (already in the quick pass's `checker.md`): not what
-changed or why. Images: a sheet of both at the same scale
-(`node tools/renders/render.mjs <before> <after> --lock-scale --sheet
---views front,left,top,iso`) and the close-ups of every spot that moved
-(`node tools/thin/closeup.mjs <before> <after> <out.png>`). Its verdicts map
-to Where a result goes: `wrong` is clearly wrong, `unsure` goes to the review
-page, `ok` and better than before is clean.
-`stylize` and `sheepdog` can use the same checker.
-
-Testing the skill will refine this guidance and show which modes work best.
-
-## Review and learn
-
-Review pages are titled `LoD: …`. Before a round, read the learnings once:
-
-    node tools/review/review.mjs brief --review lod
-
-It gives how often each change type was kept or undone and the latest ★ and
-✕✕ changes. It is not for looking up what was done to a model before: judge
-each model by how it looks now.
-
-- Only PO verdicts count.
-- The PO's verdict and comment on a model in this round is its task.
-- An Undo or revert without a comment says only that one change went back,
-  not why. Never read a reason or a rule into it.
-- When the same lesson shows up across several models and reviews, write it
-  into this skill in general terms.
-
-## Edge cases: unusual outcomes and proposals
-
-The outcomes below are unusual, but they happen, on their own or together
-with other outcomes. They usually come only after other fixes have been
-tried, but not always.
-
-For example, early on it may be clear that the kind doesn't fit the model at
-all: a statue in the plinth/pedestal kind fits sculpture much better (once
-you've seen the actual render). Its level of detail may then differ from its
-peers, but they aren't a fair comparison. Compare it with the peers in the
-other kind first. If its level of detail reads similar there, propose a kind
-change instead of spending effort that doesn't serve the goal. This is also
-why indicators differ per kind: sculpture's thin and tpu limits are looser
-than plinth's (`node lint/kind-rules.mjs <kind>` prints both). Or fixes may still be
-needed, just less drastic ones.
-
-When it isn't obvious early on, but the fixes and retries haven't reached the
-goal, that **might** be a sign to check whether one of the proposals below
-makes sense.
-
-Proposals:
-
-- Another kind.
-- The `specials-set` kind.
-- A tag such as `plural`, `scale-big`, `scale-small` or `comp`, which brings other rules
-  or guidance.
-
-Special proposals:
-
-- A new kind (usually only when it fits several models from different kits).
-- A looser rule or limit for a kind.
-- A change to lint logic.
-
-Proposals go on the review page. A proposal made without any other fix
-is listed with only a `proposal`, so its card says proposal only.
-
-Special proposals always go on a page of their own, never on the review page
-of the round's changes; `review.mjs build` refuses a mix.
-
-When you propose, also show a fix or fix attempt, even one you think failed,
-unless that clearly wastes effort, because:
-
-- What looks failed to you may be the target style. Thickened, swollen or
-  moved parts that eat or hide other parts or details are usually bad, but
-  the PO may decide it works here, because besides the fiddly or thin bits,
-  some bits were too much detail anyway.
-- When the reason isn't obvious, the failed attempt shows the PO why the
-  proposal is made.
-- It helps the PO decide on the proposal.
-- It shows the PO whether the intention was in the right direction.
-
-Rarely, the outcome is that the model is rejected from the catalogue. That
-call is the PO's.
-
-## In scope
-
-- When a changed model is tied to others, like variants or modular pieces
-  that must still fit, those always change along with it.
+Goal: every model sits at the level of detail of `docs/style_brief.md` and still
+reads as the thing it represents. A broom with dozens of hairline bristles is
+wrong; a broom that is a stick with a blunt block is wrong too.
+
+Level of detail is how a model looks, never a number. Thickness and `tpu` only
+point at candidates.
+
+The order: prepare, quick pass by script, careful pass for what is left, fresh
+check, review.
+
+## 1. Prepare
+
+1. Run the `triage` skill: it picks the models, gives each part its fix, and
+   lists what every fix keeps. Dense parts go to `detail`.
+2. Read the learnings once: `node tools/review/review.mjs brief --review lod`.
+   They don't say what a model needs: judge each by how it looks now.
+3. Look at the style examples once: the
+   [LoD example set](https://claude.ai/artifact/QG6bTDZxYCKLpXp5tM8yTG), with
+   glbs in `examples/` next to this file. `examples/LIST.txt` says which version
+   of each is right, and why.
+4. Take the lint baselines (`catalog-assets`).
+
+Coarse models skip the quick pass: go to §3.
+
+## 2. Quick pass: thin models, by script
+
+1. Route: `node tools/thin/triage.mjs [ids] [--kit k] --out triage.json` sorts
+   the `G27` models into hidden, tool or careful.
+2. Fix: `node tools/thin/quickpass.mjs triage.json --out <dir>` tries the
+   scripted fixes on hidden and tool models and keeps the first that passes its
+   gates (`--help` lists both). It aims at 0.005; `--aim kind` made plates and
+   hands too heavy. Nothing touches `kits/workfiles` yet.
+3. Check: give the sheets in `<dir>/checker.md` to the fresh checker (§4) in one
+   go. Hidden drops change nothing visible and need no check.
+4. Apply: `node tools/thin/quickpass.mjs apply <dir>/report.json <ids>` for the
+   hidden drops and those judged `ok` and same or better. The rest goes to the
+   careful pass with the checker's words.
+
+## 3. Careful pass: everything else
+
+For models routed careful (blades and points, lettering, strings, a last PO
+verdict that wasn't keep), those the quick pass didn't settle, and coarse ones.
+
+One `general-purpose` sub agent (not a fork) for the whole batch. Its brief
+holds all it needs, so it rereads nothing. Per model:
+
+- the model, its problem, and the checker's or PO's words; a PO verdict and
+  comment in this round is the task
+- what the quick pass tried and why it failed
+- the fix and tool to use (below), and what every fix keeps (`triage`)
+- the style brief rules (`S1`–`S6`) the fix touches, copied in
+
+It makes the fix, renders once, and answers with what it changed and the paths
+of its before and after glbs.
+
+### Fixes for too thin or fiddly
+
+- **Move the hidden side**: try `tools/thin/thicken.mjs --back` first. Many thin
+  walls are a plate, pip or label sunk into a body, or a hidden inner copy of a
+  surface; nothing visible changes.
+- **Thicken**: `thicken.mjs` on only the thin part, toward the kind's `thin.min`
+  and no further (`S4b`). Use a lower wall, never under the `G27` floor, only
+  when the model stops reading as itself at the target; its review item gets a
+  `warn` naming it. The modes don't see a tip, opening or neighbour close by:
+  `--sheet` bends tips, `--flat` can lose the outline, `--inward` fills hollows,
+  the default and `--local` grow into openings. Near such a spot grow fewer faces
+  (`--parts`, `--local`), one side (`--away`, `--inward`), keep slots open
+  (`--open <w>`), hold points inside another part (`--hidden`), or rebuild.
+- **Fewer, thicker repeats**: with `slim.mjs` (`detail` §2). A matchbox from 11
+  to 6 matches was kept; a comb from 20 to 10 teeth was sent back, because the
+  teeth became blocks.
+- **Drop** a fiddly part that doesn't make the type (`detail` §2).
+- **Rebuild the part** as a clean closed solid on its own outline, when patching
+  keeps failing. `tools/thin/clean.mjs cap` closes open ends. Screw threads as
+  plain rings and wires four times too thick were sent back.
+- **Scale up** the whole model, only when all of it is thin:
+  `tools/edit/shape/resize.mjs scale`.
+
+### Fixes for too coarse
+
+- **Thin out**: shrink a swollen part toward its peers, around its middle or
+  from one side. By hand: `thicken.mjs` only grows.
+- **Take it back**: when an earlier round made a part too thick, take that part
+  from the source or from the version before that round (C12, C19).
+- **Restore detail**: bring back a lost point, opening, groove or repeat, or add
+  sides to a faceted round part. From the source, with `slim.mjs` op `add`, or by
+  hand; `lathe` only cuts sides.
+- **Rebuild from the source shape** at catalogue thickness, when a part was
+  simplified into a block.
+- **Too chunky because of its size**: `stylize` §2, not here.
+
+Other fixes and new tools are allowed. When a tool misbehaves, note it and make
+the fix another way.
+
+## 4. Fresh check
+
+The agent that fixes a model misses obvious faults in it, so
+`.claude/agents/fresh-checker.md` looks at every visible change. Skip only
+changes too small to see, such as 5.9 to 6.1 mm.
+
+Give it only the model name, its kind, the text of `docs/style_brief.md`, and:
+
+    node tools/renders/render.mjs <before> <after> --lock-scale --sheet --views front,left,top,iso --out <out>
+    node tools/thin/closeup.mjs <before> <after> <out.png>
+
+Never tell it what changed, why, or any number. `<dir>/checker.md` of the quick
+pass already holds all this.
+
+What to do with its verdict:
+
+| Verdict | Next |
+| --- | --- |
+| `wrong`, or `worse` | one retry, all retries of the round in one sub agent. It names what was wrong and changes the approach, not a setting. Fails again: onto the review page with what was tried |
+| `unsure`, or a style call that could go either way | review page |
+| `ok` and not worse | done; no card needed beyond the sample |
+
+No long effort loops: a few extra cards cost the PO less than a long effort that
+ends in a reject. The one-retry limit is for the checker; a PO retry always gets
+another try.
+
+When a whole fix type keeps failing, find out why and give the PO options (a
+better tool, a change to this skill, a decision), each with what it costs.
+
+## 5. Rebuild and review
+
+1. Rebuild and lint once (`catalog-assets`) and fix new findings.
+2. Put the models that need a look on a `review` page titled `LoD: …`, each with
+   what changed, how, and what was tried, plus a sample of the clean ones without
+   a `why`, to learn which fixes can pass unreviewed.
+3. Apply the verdicts. Only PO verdicts count as learning. An Undo without a
+   comment says only that this change went back: read no reason into it.
+4. When the same lesson shows up across several models and reviews, write it
+   into this skill in general terms.
+
+## When fixing isn't the answer
+
+When fixes and retries miss the goal, or it is clear early on, one of these may
+fit better:
+
+- another kind, or `specials-set`
+- a tag that brings other rules: `plural`, `scale-big`, `scale-small`, `comp`
+- a new kind, a looser limit or a change to a lint: on a review page of its own
+- rejecting the model: the PO's call
+
+Put it on the review page as a `proposal`. Show a fix attempt with it, even one
+you think failed, unless that clearly wastes effort: it shows why you propose
+it, and the PO may like what you call failed.

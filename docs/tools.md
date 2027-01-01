@@ -96,7 +96,7 @@ One tool or two:
 | `flip-diagonals` | turns spiky diagonals on flat quads, no look change | | | | |
 | `close-under` | caps holes that face down | | | | `G28` |
 | `backface-fix` | flips, caps and backs faces seen from behind; often makes slivers worse, so check the render | | | | `G28`, lint `catalog backface` |
-| `slim` | cuts triangles by dropping, thinning or swapping parts; see the lod skill | | | | `S2`, `S3`, lint `catalog tpu` |
+| `slim` | cuts triangles by dropping, thinning or swapping parts; see the detail skill | | | | `S2`, `S3`, lint `catalog tpu` |
 
 ### Thin and chunky
 
