@@ -339,7 +339,7 @@ Checked by eye. Each row names a thing the catalogue does not record, a `part:` 
 | `B51` | `kind:nature-flora & !kind:nature-flora-tree \| kind:nature-flora & kind:nature-flora-tree-palm` | `part:stem, leaf` | is | `moss` |
 | `B55` | `kind:nature-fungi` | `part:cap` | is | `sienna`, `camel`, `ivory`, `taupe` |
 | `B57` | `*` | `part:dried stalk` | is | `taupe` |
-| `B58` | `*` | `part:flame, glow, light` | is | `amber`, with the lane's UV range not 0 (`node lint/glow.mjs`); the glow on rock beside lava `sienna` |
+| `B58` | `*` | `part:flame, glow, light` | is | `amber`, with the lane's UV range not 0 (`node lint/glow.mjs`). Fire, embers and lava use the whole band: lightest at the base or heart, burnt orange at the tip or rim. Lamps, panes, screens and signs stay in UV 0–0.42, lightest at the top. A carved pumpkin has light faces and burnt orange cut edges. The glow on rock beside lava `sienna` |
 | `B79` | `*` | `mat:textile-rope` | is | `twine`, with its stripes showing (`node lint/twine.mjs`) |
 
 **Shading.** `B59`–`B78` set light and dark inside a band. `tag:plural` is left out of all of them. "Detail stays" means each face keeps its own light and dark on top of the gradient. Set with `v-profile.mjs`, `flora-shade.mjs`, `roof-tone.mjs` and `ceramic-shade.mjs` in `tools/import`; their `--help` gives the options per row.
