@@ -72,9 +72,71 @@ const SHORT_NAME = {
   animation: 'Anim',
   halloween: 'Hallown',
   'robin-hood': 'Robin',
+  modern: 'Tech',
+  'scale-small': 'Small',
+  'scale-big': 'Big',
+  'storeys-0-5': '½ st',
+  'storeys-1': '1 st',
+  'storeys-1-5': '1½ st',
+  'storeys-2': '2 st',
+  'storeys-3': '3 st',
+  'storeys-4': '4 st',
+  'storeys-5': '5 st',
+  'storeys-6': '6 st',
+  'style-early-medieval': 'Early M',
+  'style-high-medieval': 'High M',
+  'style-medieval': 'Mediev',
+  'style-farmstead': 'Farm',
+  sty: 'Sty',
+  grab: 'Grab',
+  mint: 'Mint',
+  emace: 'Emace',
+  loaf: 'Loaf',
+  fab: 'Fab',
+  avra: 'Avra',
+  mort: 'Mort',
+  valley3d: 'Valley',
+  rgs: 'Rgs',
+  kyle: 'Kyle',
+  dan: 'Dan',
+  mek: 'Mek',
+  ocean: 'Ocean',
+  brit: 'Brit',
+  stuf: 'Stuf',
+  lucian: 'Lucian',
+  visions: 'Vision',
+  cc0ga: 'CC0',
+  newc: 'Newc',
+  fors: 'Fors',
+  'artist-unknown': 'Unkn',
 };
 
-export const chipName = (tag) => SHORT_NAME[tag.id] ?? tag.name ?? tag.id;
+export const chipName = (tag) => SHORT_NAME[tag.id] ?? (tag.name ?? tag.id).replace(/ grid$/, '');
+
+const ATTRIBUTE_ORDER = ['scale', 'storeys', 'style', 'grid'];
+
+function attributeRank({ id }) {
+  const family = id.split('-')[0];
+  const at = ATTRIBUTE_ORDER.indexOf(family);
+  if (family !== 'grid') return [at];
+  const text = id.slice(5).replace(/(\d)-(\d)/g, '$1.$2');
+  const sides = text.replace('h', '').split('x').map(Number);
+  return [at, text.startsWith('h') ? 4 : sides.length, sides.reduce((a, b) => a * b), ...sides];
+}
+
+function compareRanks(a, b) {
+  const at = a.findIndex((v, i) => v !== b[i]);
+  return at < 0 ? 0 : a[at] - b[at];
+}
+
+export function tagsOfType(tags, type) {
+  const own = tags.filter((t) => (t.type === 'tech' ? 'tag' : t.type ?? 'tag') === type);
+  return type === 'attribute' ? own.sort((a, b) => compareRanks(attributeRank(a), attributeRank(b))) : own;
+}
+
+export const tagItems = (tags, type) => tagsOfType(tags, type).map((t) => ({
+  id: t.id, name: chipName(t), full: t.name, hint: t.description, parent: t.parent ?? null, fixed: type === 'attribute',
+}));
 
 const VOWEL = /[aeiou]/i;
 
@@ -127,17 +189,19 @@ export function makeChipStrip({
     button.className = 'tagknop';
     button.dataset.tag = item.id;
     const full = item.full && item.full !== item.name ? item.full : null;
+    const iconOnly = item.icon && !item.dot;
     button.title = [item.icon ? item.full ?? item.name : full, item.hint].filter(Boolean).join(' — ') || item.name;
     showChipState(button, stateOf(item.id));
     const countEl = span('tagknop-aantal');
     if (item.count !== undefined) countEl.textContent = item.count;
     if (item.icon) {
-      button.classList.add('kind-chip');
       button.setAttribute('aria-label', item.full ?? item.name);
       button.innerHTML = item.icon;
     } else {
-      button.append(document.createTextNode(item.name), countEl);
+      button.append(item.name);
     }
+    if (iconOnly) button.classList.add('kind-chip');
+    else button.append(countEl);
     button.addEventListener('click', () => onPick(item.id, button));
 
     if (item.dot) button.classList.add('tagknop-punt');
@@ -150,7 +214,7 @@ export function makeChipStrip({
 
     chips.push({
       id: item.id, element: button, countEl, row, strip, tray,
-      parent: item.parent ?? null, ancestors, byCount, hideEmpty, stable: stable || Boolean(item.icon),
+      parent: item.parent ?? null, ancestors, byCount, hideEmpty, stable: stable || Boolean(item.icon) || Boolean(item.fixed),
       count: item.count ?? 0, order: chips.length,
     });
   }
