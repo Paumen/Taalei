@@ -243,7 +243,7 @@ The kind tree, how it may change and how a model gets its kind: `docs/kinds.md` 
 |---|---|---|---|---|---|
 | `T03` | `*` | — | `tags` | is | the artist tag from the kit, for every artist who is known |
 | `T04` | `tag:plural` | — | model | is | several instances of one thing in one model |
-| `T05` | `mat:special` | — | `reasons` of the tag in `catalog/data/tags.json` | has | the model, with the band and why |
+| `T05` | `mat:special` | — | `reasons` of the tag in `catalog/data/tags.json` | has | the model, with its bands and why |
 | `T07` | `kind:building-whole` | — | `storeys` | is | the storeys read from the model, in steps of 0.5; mandatory, and the only size a building is held to |
 | `T12` | a kind with `scale` in `lint/kinds.json` | — | `scale` | is | `scale-small` for a clearly smaller version (half, low, short, small), `scale-big` for a clearly bigger one (double, high, long, tall); none for the regular size. A new split on size may be an attribute as well as a kind |
 | `T13` | `D06` in a kit of `lint/grid.json` | — | `grid` | is | its size on the building grid in steps of 0.5, as `grid-2x1` |
@@ -316,7 +316,7 @@ Every row names the set of bands its subject may draw from. How rows combine: `F
 
 ### 5.1 Material palettes
 
-One row per material: the bands a model carrying it may draw from, as `bands` on the material's node in `lint/materials.json`; a size or a kind can change the list (`node lint/palette.mjs --help`).
+One row per material: the bands a model carrying it may draw from, as `bands` on the material's node in `lint/materials.json`; a size or a kind can change the list (`node lint/palette.mjs --help`). Every colour over 6% of a model's surface has to be in the list of one of its materials (`node lint/colours.mjs --help`).
 
 Glass carries a subtype (`glass-clear`, `glass-transparent`, `glass-tinted`, `glass-screen`, `glass-mirror`), except opaque vessels, which carry `glass`. Lit lantern and lamp panes are `special-emissive`.
 

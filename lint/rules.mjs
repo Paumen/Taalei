@@ -298,7 +298,7 @@ export function paletteOf(material, size, kind, palettes) {
 export function paletteFindingsFor(model, palettes, materialIds, vars) {
   const out = [];
   const used = (model.cells ?? []);
-  const special = model.specialBand && used.includes(model.specialBand);
+  const special = model.specialBands?.some((band) => used.includes(band));
   for (const material of materialsOf(model, materialIds, vars)) {
     const palette = paletteOf(material, model.size, model.kind, palettes);
     if (!palette) continue;

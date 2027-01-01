@@ -49,6 +49,7 @@ const SHORT_NAME = {
   'textile-rope': 'Rope',
   'paper-sheet': 'Paper',
   'paper-cardboard': 'Cardbd',
+  'paper-printed': 'Paper P',
   'wood-light': 'Wood L',
   'wood-mid': 'Wood M',
   'wood-dark': 'Wood D',
