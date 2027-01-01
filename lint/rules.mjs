@@ -97,7 +97,7 @@ function scaledLimits(limits, tag, scale) {
   return out;
 }
 
-export function gridKinds(kinds) {
+function gridKinds(kinds) {
   const own = [];
   const walk = (node) => {
     if (node.grid) own.push(node.id);
@@ -196,7 +196,7 @@ export function withKindFields(model, kindFields) {
   };
 }
 
-export function buildMaterialRules(kinds) {
+function buildMaterialRules(kinds) {
   const own = new Map();
   const parent = new Map();
   const walk = (node, from) => {
@@ -237,7 +237,7 @@ function materialsOf(model, materialIds, vars) {
   return (model.tags ?? []).filter((t) => materialIds.has(t) && !ignored.includes(t));
 }
 
-export function materialFindingsFor(model, rules, materialIds, vars) {
+function materialFindingsFor(model, rules, materialIds, vars) {
   const out = [];
   const mats = materialsOf(model, materialIds, vars);
   for (const parent of mats) {
@@ -295,7 +295,7 @@ export function paletteOf(material, size, kind, palettes) {
   return { bands, lanes: bands.map((band) => palettes.lanes.get(band)) };
 }
 
-export function paletteFindingsFor(model, palettes, materialIds, vars) {
+function paletteFindingsFor(model, palettes, materialIds, vars) {
   const out = [];
   const used = (model.cells ?? []);
   const special = model.specialBands?.some((band) => used.includes(band));
@@ -312,7 +312,7 @@ export function paletteFindingsFor(model, palettes, materialIds, vars) {
   return out;
 }
 
-export function buildKindBands(kinds) {
+function buildKindBands(kinds) {
   const own = new Map();
   const parent = new Map();
   const walk = (node, from) => {
@@ -337,7 +337,7 @@ export function buildKindBands(kinds) {
   return byKind;
 }
 
-export function kindBandFindingsFor(model, rules, palettes, materialIds, vars) {
+function kindBandFindingsFor(model, rules, palettes, materialIds, vars) {
   const out = [];
   const used = (model.cells ?? []);
   const mats = materialsOf(model, materialIds, vars);
@@ -446,7 +446,7 @@ export function measureFindingsFor(subject, rows, materialIds, vars, kindFields,
 
 export const isExempt = (model, vars) => vars.exemptKinds.some((k) => idUnder(model.kind, k));
 
-export function backfaceFindingsFor(model, vars) {
+function backfaceFindingsFor(model, vars) {
   return (model.backface ?? []).map((hit) => {
     const { warn, error } = vars.backface[hit.side];
     return { level: hit.share >= error ? 'error' : 'warning', ...hit, limit: hit.share >= error ? error : warn };
@@ -468,8 +468,6 @@ const CHECK_TEXT = {
     + Object.entries(f.causes).sort((a, b) => b[1] - a[1]).filter(([, v]) => v > 0)
       .map(([cause, v]) => `${cause} ${percent(v)}`).join(', '),
 };
-
-export const findingText = (check, row) => CHECK_TEXT[check](row);
 
 export function materialIdsOf(materials) {
   const ids = new Map();
@@ -498,40 +496,29 @@ export function buildChecks({ vars, kinds, materials, measures }) {
   };
 }
 
-export function checkModel(model, checks) {
-  const { vars, materialIds } = checks;
-  const exempt = (check) => vars[check].exemptKinds.some((k) => idUnder(model.kind, k));
-  const found = [];
-  const push = (check, level, rows) => {
-    for (const row of rows) found.push({ level: level ?? row.level, check, text: CHECK_TEXT[check](row) });
+export function modelFindings(model, checks) {
+  const { vars, materialIds, palettes } = checks;
+  const limits = checks.limits.get(model.kind);
+  const exempt = (check) => !model.kind || vars[check].exemptKinds.some((k) => idUnder(model.kind, k));
+  const rows = {
+    size: !model.kind || isExempt(model, vars) ? [] : findingsFor(model, limits, vars, checks.scales),
+    tpu: model.kind ? tpuFindingsFor(model, limits, vars) : [],
+    mat: exempt('mat') ? [] : materialFindingsFor(model, checks.mat.get(model.kind), materialIds, vars),
+    palette: exempt('palette') ? [] : paletteFindingsFor(model, palettes, materialIds, vars),
+    bands: exempt('bands') ? [] : kindBandFindingsFor(model, checks.bands.get(model.kind), palettes, materialIds, vars),
+    backface: backfaceFindingsFor(model, vars),
+    measures: measureFindingsFor(model, checks.measures, materialIds, vars, checks.kindFields, palettes.lanes),
   };
+  return Object.entries(rows).flatMap(([check, found]) => found
+    .map((f) => ({ level: f.level ?? 'error', check, text: CHECK_TEXT[check](f), row: f.rule, field: f.field })));
+}
 
-  if (model.kind) {
-    if (!isExempt(model, vars)) {
-      push('size', null, findingsFor(model, checks.limits.get(model.kind), vars, checks.scales));
-    }
-    push('tpu', null, tpuFindingsFor(model, checks.limits.get(model.kind), vars));
-    if (!exempt('mat')) {
-      push('mat', 'error', materialFindingsFor(model, checks.mat.get(model.kind), materialIds, vars));
-    }
-    if (!exempt('palette')) {
-      push('palette', 'error', paletteFindingsFor(model, checks.palettes, materialIds, vars));
-    }
-    if (!exempt('bands')) {
-      push('bands', 'error',
-        kindBandFindingsFor(model, checks.bands.get(model.kind), checks.palettes, materialIds, vars));
-    }
-  }
-
-  push('backface', null, backfaceFindingsFor(model, vars));
-
-  const mark = [];
-  for (const row of measureFindingsFor(model, checks.measures, materialIds, vars, checks.kindFields, checks.palettes.lanes)) {
-    if (vars.mark.includes(row.rule)) mark.push(row.field);
-    else push('measures', row.level, [row]);
-  }
-
-  return { lint: found.length ? found : undefined, mark: mark.length ? mark : undefined };
+export function checkModel(model, checks) {
+  const found = modelFindings(model, checks);
+  const marked = (f) => checks.vars.mark.includes(f.row);
+  const lint = found.filter((f) => !marked(f)).map(({ level, check, text }) => ({ level, check, text }));
+  const mark = found.filter(marked).map((f) => f.field);
+  return { lint: lint.length ? lint : undefined, mark: mark.length ? mark : undefined };
 }
 
 function limitFindings(limits, measures, tags, vars) {
@@ -551,14 +538,14 @@ function limitFindings(limits, measures, tags, vars) {
   return out;
 }
 
-export function findingsFor(model, kindLimits, vars, scales) {
+function findingsFor(model, kindLimits, vars, scales) {
   const { limits, refused, why } = limitsForModel(model, kindLimits, scales);
   if (refused) return [{ level: 'error', measure: 'scale', value: refused, bound: 'not on', limit: model.kind, from: why }];
   if (isBuilding(model.kind)) return [];
   return limitFindings(limits, { high: model.wdh[2], longest: Math.max(...model.wdh) }, model.tags ?? [], vars);
 }
 
-export function tpuFindingsFor(model, kindLimits, vars) {
+function tpuFindingsFor(model, kindLimits, vars) {
   const total = vars.tris.exemptKinds.some((k) => idUnder(model.kind, k)) ? {} : { 'tris.max': { value: vars.tris.max, from: 'per model' } };
   const limits = { ...(isExempt(model, vars) ? {} : kindLimits), ...total };
   return limitFindings(limits, { tpu: model.tpu, tris: model.tris }, model.tags ?? [], vars);

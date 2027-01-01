@@ -15,14 +15,14 @@ fixes parts that are too thin or too coarse.
 Take the ones the PO names. Otherwise these point at candidates; the render
 decides.
 
-- **Dense**: `node lint/tpu.mjs` lists models over their kind's budget. In
+- **Dense**: `node lint/catalog.mjs tpu` lists models over their kind's budget. In
   kinds whose models share one shape and size (apple, book, axe; not ship,
   mammal, toy), also compare each model's `tpu` with the kind median in
   `catalog/build/catalog.json`. Leave out `actor` kinds, `specials-set`, and
   models tagged `plural` or `comp`.
 - **Many-sided round parts**: `node lint/sides.mjs [ids]`, over 32 sides only.
 - **Many small parts** at a normal `tpu`.
-- **Thin**: `node lint/measures.mjs G27`.
+- **Thin**: `node lint/catalog.mjs G27`.
 - **Coarse**: low `tpu` for the kind, thick or chunky next to peers of the same
   type, or changed by an earlier stylize, thicken or slim round.
 - **Clusters**: outliers often share a kit, so one modelling habit and one

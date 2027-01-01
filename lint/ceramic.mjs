@@ -1,14 +1,16 @@
-import { join, dirname, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { readGlb, readAccessor, worldMatrices } from '../catalog/tools/glb.mjs';
-import { read, VARS, printTally, widthsOf } from './report.mjs';
+import { glbOf, modelsOf, primitivesOf, read, report, VARS, wordsOrHelp } from './report.mjs';
 import { idUnder } from './rules.mjs';
 
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const HELP = `ceramic.mjs [kit/model ...]
+
+Checks that ceramic pots are shaded by facing: light on top, dark below, within
+ceramic.ranges of their band, off by no more than ceramic.tolerance. Read from
+the workfiles. Settings are under ceramic in lint/variables.json. Set the shade
+with node tools/edit/material/ceramic-shade.mjs.`;
+
 const { kinds, ranges, tolerance } = VARS.ceramic;
+const { cols, rows } = VARS.golden.atlas;
 const MATERIALS = read(VARS.materials);
-const { models } = read(VARS.models);
-const only = process.argv.slice(2);
 
 const bandOfTag = new Map();
 (function walk(nodes) {
@@ -18,51 +20,27 @@ const bandOfTag = new Map();
   }
 })(MATERIALS.materials);
 
-const findings = [];
-let checked = 0;
+const bandsOf = (m) => m.tags.filter((t) => bandOfTag.has(t)).map((t) => bandOfTag.get(t));
 
-for (const m of models) {
-  const id = `${m.kit}/${m.name}`;
-  if (only.length && !only.includes(id)) continue;
-  if (!kinds.some((k) => idUnder(m.kind, k))) continue;
-  const bands = (m.tags ?? []).filter((t) => bandOfTag.has(t)).map((t) => bandOfTag.get(t));
-  if (!bands.length) continue;
-  checked++;
+function missesOf(glb, bands) {
   const cells = new Map(bands.map((band) => [MATERIALS.bands[band], band]));
-  const glb = readGlb(join(ROOT, 'kits', 'workfiles', m.kit, `${m.name}.glb`));
-  const world = worldMatrices(glb.json);
   const off = {};
-  glb.json.nodes.forEach((node, ni) => {
-    if (node.mesh === undefined) return;
-    const w = world[ni];
-    for (const p of glb.json.meshes[node.mesh].primitives) {
-      const uv = readAccessor(glb, p.attributes.TEXCOORD_0).data;
-      const normal = readAccessor(glb, p.attributes.NORMAL).data;
-      for (let i = 0; i < uv.length / 2; i++) {
-        const col = Math.min(15, Math.floor(uv[2 * i] * 16)), row = Math.min(3, Math.floor(uv[2 * i + 1] * 4));
-        const band = cells.get(`${col},${row}`);
-        if (!band) continue;
-        const [a, b, c] = [normal[3 * i], normal[3 * i + 1], normal[3 * i + 2]];
-        const n = [w[0] * a + w[4] * b + w[8] * c, w[1] * a + w[5] * b + w[9] * c, w[2] * a + w[6] * b + w[10] * c];
-        const [top, bottom] = ranges[band];
-        const want = top + (bottom - top) * (1 - n[1] / (Math.hypot(...n) || 1)) / 2;
-        const miss = Math.abs(uv[2 * i + 1] * 4 - row - want);
-        if (miss > tolerance) off[band] = Math.max(off[band] ?? 0, miss);
-      }
+  for (const { world: w, uv, normal } of primitivesOf(glb)) {
+    for (let i = 0; i < uv.length / 2; i++) {
+      const col = Math.min(cols - 1, Math.floor(uv[2 * i] * cols)), row = Math.min(rows - 1, Math.floor(uv[2 * i + 1] * rows));
+      const band = cells.get(`${col},${row}`);
+      if (!band) continue;
+      const n = [0, 1, 2].map((a) => w[a] * normal[3 * i] + w[a + 4] * normal[3 * i + 1] + w[a + 8] * normal[3 * i + 2]);
+      const [top, bottom] = ranges[band];
+      const want = top + (bottom - top) * (1 - n[1] / (Math.hypot(...n) || 1)) / 2;
+      const miss = Math.abs(uv[2 * i + 1] * rows - row - want);
+      if (miss > tolerance) off[band] = Math.max(off[band] ?? 0, miss);
     }
-  });
-  for (const [band, miss] of Object.entries(off)) {
-    findings.push({ id, kit: m.kit, kind: m.kind, band, miss: miss.toFixed(2) });
   }
+  return Object.entries(off);
 }
 
-const w = widthsOf(findings, ['id', 'kind', 'band']);
-for (const f of findings) {
-  console.log(`${f.id.padEnd(w.id)}  ${f.kind.padEnd(w.kind)}  ${f.band.padEnd(w.band)}  off the facing shade by up to ${f.miss}`);
-}
-
-printTally(findings, 'kit', { levels: false });
-
-console.log(`\n${checked} checked, ${findings.length} errors`);
-
-process.exitCode = findings.length ? 1 : 0;
+const models = modelsOf(wordsOrHelp(HELP)).filter((m) => kinds.some((k) => idUnder(m.kind, k)) && bandsOf(m).length);
+const findings = models.flatMap((m) => missesOf(glbOf(m), bandsOf(m))
+  .map(([band, miss]) => ({ level: 'error', id: m.id, kind: m.kind, text: `${band} off the facing shade by up to ${miss.toFixed(2)}` })));
+report(findings, `${models.length} checked`);

@@ -84,7 +84,7 @@ Render at every step that compares models.
 
 ### A model off its kind's size range
 
-1. **The kit.** Is the whole kit too large or too small? `node lint/size.mjs`
+1. **The kit.** Is the whole kit too large or too small? `node lint/catalog.mjs size`
    lists kits that are off, and `catalog/app/size-curves.html` shows their
    curves. Then plan one scale change for the kit (import skill, `P09`). The
    factor is right when it clears more findings than it causes on the other side.

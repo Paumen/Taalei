@@ -111,7 +111,7 @@ skipped or smudged are almost always a wrong board map (§2), not the tones.
 ## 5. Rebuild and review
 
 Rebuild and lint (`catalog-assets`). Cuts add triangles: look at
-`node lint/tpu.mjs`.
+`node lint/catalog.mjs tpu`.
 
 End with a `review` page. Give models with no boards, band moves and kept
 details a `why`. Retries go back to §2.

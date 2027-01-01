@@ -1,34 +1,15 @@
 import { existsSync } from 'node:fs';
-import { join, dirname, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { read, VARS, printTally, widthsOf } from './report.mjs';
-import { sub, dot, cross, len, readGlb, readAccessor, multiplyMatrix, nodeMatrix, IDENTITY_MATRIX } from '../catalog/tools/glb.mjs';
+import { join } from 'node:path';
+import { sub, dot, cross, len } from '../catalog/tools/glb.mjs';
+import { glbOf, modelsOf, primitivesOf, report, VARS, wordsOrHelp, WORKFILES } from './report.mjs';
 
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const MAX = VARS.sides.max;
-const only = process.argv.slice(2);
+const HELP = `sides.mjs [kit/model ...]
 
-function load(file) {
-  const glb = readGlb(file), g = glb.json;
-  const acc = (i) => {
-    const { data, width, count } = readAccessor(glb, i);
-    return Array.from({ length: count }, (_, k) => (width === 1 ? data[k] : Array.from(data.subarray(k * width, k * width + width))));
-  };
-  const pos = [], tris = [];
-  const walk = (ni, M) => {
-    const n = g.nodes[ni], W = multiplyMatrix(M, nodeMatrix(n));
-    if (n.mesh != null) for (const p of g.meshes[n.mesh].primitives) {
-      if ((p.mode ?? 4) !== 4) continue;
-      const P = acc(p.attributes.POSITION), base = pos.length;
-      for (const [x, y, z] of P) pos.push([W[0] * x + W[4] * y + W[8] * z + W[12], W[1] * x + W[5] * y + W[9] * z + W[13], W[2] * x + W[6] * y + W[10] * z + W[14]]);
-      const I = p.indices != null ? acc(p.indices) : P.map((_, i) => i);
-      for (let i = 0; i < I.length; i += 3) tris.push([I[i] + base, I[i + 1] + base, I[i + 2] + base]);
-    }
-    for (const c of n.children ?? []) walk(c, W);
-  };
-  for (const r of g.scenes[g.scene ?? 0].nodes) walk(r, IDENTITY_MATRIX);
-  return { pos, tris };
-}
+Checks G01: a round loop has at most sides.max sides. A loop is a closed ring of
+evenly spaced points on one circle. Read from the workfiles. Settings are under
+sides in lint/variables.json.`;
+
+const { max: MAX, exemptTags } = VARS.sides;
 
 function circle(a, b, c) {
   const ab = sub(b, a), ac = sub(c, a), n = cross(ab, ac), nn = dot(n, n);
@@ -51,17 +32,19 @@ function evenAround(loop, P, C) {
   return true;
 }
 
-function mostSides(file) {
-  const { pos, tris } = load(file);
+function mostSides(glb) {
   const id = new Map(), P = [];
-  const w = pos.map((p) => {
-    const k = p.map((v) => Math.round(v * 1e5)).join(',');
-    if (!id.has(k)) { id.set(k, P.length); P.push(p); }
-    return id.get(k);
+  const tris = primitivesOf(glb).flatMap(({ points, triangles }) => {
+    const w = points.map((p) => {
+      const k = p.map((v) => Math.round(v * 1e5)).join(',');
+      if (!id.has(k)) { id.set(k, P.length); P.push(p); }
+      return id.get(k);
+    });
+    return triangles.map((t) => t.map((i) => w[i]));
   });
   const nb = P.map(() => new Set());
   for (const t of tris) for (let i = 0; i < 3; i++) {
-    const a = w[t[i]], b = w[t[(i + 1) % 3]];
+    const a = t[i], b = t[(i + 1) % 3];
     if (a !== b) { nb[a].add(b); nb[b].add(a); }
   }
   let most = 0;
@@ -104,26 +87,9 @@ function mostSides(file) {
   return most;
 }
 
-const { models } = read(VARS.models);
-const findings = [];
-let checked = 0, skipped = 0;
-
-for (const m of models) {
-  const mid = `${m.kit}/${m.name}`;
-  if (only.length && !only.includes(mid)) continue;
-  if ((m.tags ?? []).some((t) => VARS.sides.exemptTags.includes(t))) { skipped++; continue; }
-  const file = join(ROOT, VARS.golden.workfiles, m.kit, `${m.name}.glb`);
-  if (!existsSync(file)) continue;
-  checked++;
-  const n = mostSides(file);
-  if (n > MAX) findings.push({ level: 'warning', id: mid, kit: m.kit, kind: m.kind, sides: n });
-}
-
-findings.sort((a, b) => a.kit.localeCompare(b.kit) || a.id.localeCompare(b.id));
-const w = widthsOf(findings, ['id', 'kind']);
-for (const f of findings) {
-  console.log(`${f.level.padEnd(7)}  ${f.id.padEnd(w.id)}  ${f.kind.padEnd(w.kind)}  ${String(f.sides).padStart(4)} sides  max ${MAX}`);
-}
-
-printTally(findings, 'kit');
-console.log(`\n${checked} checked, ${skipped} exempt, ${findings.length} warnings, 0 errors`);
+const models = modelsOf(wordsOrHelp(HELP)).filter((m) => !m.tags.some((t) => exemptTags.includes(t)) && existsSync(join(WORKFILES, `${m.id}.glb`)));
+const findings = models.flatMap((m) => {
+  const sides = mostSides(glbOf(m));
+  return sides > MAX ? [{ level: 'warning', id: m.id, kind: m.kind, text: `${sides} sides, max ${MAX}` }] : [];
+});
+report(findings, `${models.length} checked`);

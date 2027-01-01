@@ -86,7 +86,7 @@ so check the lp-sources diff before committing there.
   units allow, and keep their own folders, ids and rows.
 
 After a rebuild, check the kit on `catalog/app/size-curves.html` and with
-`node lint/size.mjs`, which reports a kit far off the middle of its kinds' ranges.
+`node lint/catalog.mjs size`, which reports a kit far off the middle of its kinds' ranges.
 
 One factor changes size, never proportions, so look at those too, when importing
 and when rescaling. Render each model beside its kind's peers at the same scale:

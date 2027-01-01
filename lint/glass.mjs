@@ -1,11 +1,7 @@
-import { join, dirname, resolve } from 'node:path';
-import { readdirSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
-import { readGlb } from '../catalog/tools/glb.mjs';
-import { read, VARS } from './report.mjs';
+import { glbOf, report, taggedWith, VARS, wordsOrHelp, workfilesOf } from './report.mjs';
 import { glassMaterial, isSeeThrough } from './rules.mjs';
 
-const HELP = `glass.mjs
+const HELP = `glass.mjs [kit/model ...]
 
 Checks see-through glass against glass in lint/variables.json, read from the
 workfiles. A model tagged with glass.tag has its glass in parts named
@@ -15,15 +11,7 @@ without the tag has no see-through part. Smoke is left out.
 Which kinds may carry it is G36 in lint/measures.json (seethrough on the kind
 in lint/kinds.json). Fix the settings with node tools/edit/material/see-through.mjs --all.`;
 
-if (process.argv.includes('--help')) {
-  console.log(HELP);
-  process.exit(0);
-}
-
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const { tag, name } = VARS.glass;
-const DIR = join(ROOT, VARS.golden.workfiles);
-const tagged = new Set(read('catalog/data/tags.json').tags.find((t) => t.id === tag).models);
 
 function findingsOf({ json }, hasTag) {
   const out = [];
@@ -46,17 +34,7 @@ function findingsOf({ json }, hasTag) {
   return out;
 }
 
-let checked = 0;
-let errors = 0;
-for (const kit of readdirSync(DIR).sort()) {
-  for (const file of readdirSync(join(DIR, kit)).filter((f) => f.endsWith('.glb')).sort()) {
-    const id = `${kit}/${file.slice(0, -4)}`;
-    checked++;
-    for (const text of findingsOf(readGlb(join(DIR, kit, file)), tagged.has(id))) {
-      errors++;
-      console.log(`error  ${id}  ${text}`);
-    }
-  }
-}
-console.log(`\n${checked} checked, ${tagged.size} see-through, ${errors} errors`);
-process.exitCode = errors ? 1 : 0;
+const tagged = taggedWith(tag);
+const models = workfilesOf(wordsOrHelp(HELP));
+const findings = models.flatMap((m) => findingsOf(glbOf(m), tagged.has(m.id)).map((text) => ({ level: 'error', id: m.id, text })));
+report(findings, `${models.length} checked`);

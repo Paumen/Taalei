@@ -1,7 +1,4 @@
-import { readdirSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { read, VARS } from './report.mjs';
+import { modelsOf, read, report, VARS, wordsOrHelp, workfilesOf } from './report.mjs';
 
 const HELP = `names.mjs [ids]
 
@@ -16,18 +13,11 @@ Warnings  an ending letter on a model that differs in size from the first of
 Settings are names in lint/variables.json; joined words come from
 catalog/data/search-words.json. Fix with node tools/names/rename.mjs.`;
 
-if (process.argv.includes('--help')) {
-  console.log(HELP);
-  process.exit(0);
-}
-
-const only = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+const only = wordsOrHelp(HELP);
+workfilesOf(only);
 const { avoid, words, sizeTolerance } = VARS.names;
-const sizes = new Map(read(VARS.models).models.map((m) => [`${m.kit}/${m.name}`, m.wdh]));
-const FILES = join(dirname(fileURLToPath(import.meta.url)), '..', 'kits/workfiles');
-const byId = new Map(readdirSync(FILES, { withFileTypes: true }).filter((d) => d.isDirectory())
-  .flatMap((d) => readdirSync(join(FILES, d.name)).filter((f) => f.endsWith('.glb')).map((f) => f.slice(0, -4))
-    .map((name) => [`${d.name}/${name}`, { name, wdh: sizes.get(`${d.name}/${name}`) }])));
+const sizes = new Map(modelsOf().map((m) => [m.id, m.wdh]));
+const byId = new Map(workfilesOf().map(({ id, name }) => [id, { name, wdh: sizes.get(id) }]));
 
 const wrong = new Map(Object.entries(avoid));
 for (const [word, also] of Object.entries(read(words).words)) {
@@ -41,11 +31,9 @@ for (const id of byId.keys()) {
   if (base !== id) series.set(base, (series.get(base) ?? 0) + 1);
 }
 
-let errors = 0, warnings = 0;
+const findings = [];
 const say = (level, id, text) => {
-  if (only.length && !only.includes(id)) return;
-  if (level === 'error') errors++; else warnings++;
-  console.log(`${level}  ${id}  ${text}`);
+  if (!only.length || only.includes(id)) findings.push({ level, id, text });
 };
 
 for (const [id, m] of byId) {
@@ -69,5 +57,4 @@ for (const [id, m] of byId) {
     if (off) say('warning', id, `another size than ${first.name}: a number, not a letter`);
   }
 }
-console.log(`\n${byId.size} checked, ${warnings} warnings, ${errors} errors`);
-process.exitCode = errors ? 1 : 0;
+report(findings, `${byId.size} checked`);

@@ -77,8 +77,8 @@ to model it: report it rather than bending the tag.
 
 ## 6. Rebuild and check
 
-Rebuild, look and lint (`catalog-assets` §4). `palette` names a material that
-only held through the old band, `mat` a kind that wants a subtype. Judge by eye
+Rebuild, look and lint (`catalog-assets` §4). `catalog.mjs palette` names a material that
+only held through the old band, `catalog.mjs mat` a kind that wants a subtype. Judge by eye
 that the baked shading is still there; no lint does.
 
 Report per mark: which parts carry the band, what moved, what you left and why.
