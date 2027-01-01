@@ -772,7 +772,7 @@ const output = {
 writeFileSync(join(BUILD_DIR, 'catalog.json'), JSON.stringify(output, stripNull, 1) + '\n');
 
 const LIST_FIELDS = new Set(['kit', 'collection', 'name', 'hash', 'kind', 'size', 'colors', 'tags', 'lint', 'variant', 'recolourOf', 'anim', 'wdh']);
-const UNSHOWN_FIELDS = new Set(['cells', 'minTube', 'minWall']);
+const UNSHOWN_FIELDS = new Set(['cells', 'minTube', 'minWall', 'gridMod', 'grounded', 'centered', 'mark']);
 const pickFields = (row, keep) => Object.fromEntries(Object.entries(row).filter(([key]) => keep(key)));
 const perLine = (rows) => rows.join(',\n');
 writeFileSync(join(BUILD_DIR, 'catalog-list.json'), `{"kits":${JSON.stringify(output.kits.map(({ slug, name, url, note }) => ({ slug, name, url, note })), stripNull)},

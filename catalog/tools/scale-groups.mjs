@@ -47,10 +47,10 @@ const SCALE_TABS = [
     id: 'obj-equip', name: 'Obj equip', file: 'scale-obj-equip.html',
     branches: ['actor', 'handheldtool', 'sweep-target', 'device-mechanical-forge',
       'device-mechanical-instrument-measuring-scale', 'device-mechanical-instrument-measuring-optic', 'resource-material-metal', 'resource-material-lever', 'resource-material-electrical', 'resource-material-wheel', 'resource-material-fastener', 'resource-material-beam', 'resource-material-metal-bar', 'resource-material-textile-rope', 'resource-material-textile-cloth',
-      'resource-currency', 'writing', 'nondurable-nonfood-care', 'nondurable-nonfood-fire', 'portable',
+      'resource-currency', 'nondurable-nonfood-stationery', 'nondurable-nonfood-care', 'nondurable-nonfood-fire', 'portable',
       'device-mechanical-contraption-trap', 'device', 'sports'],
   },
-  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building', 'infra', 'device-mechanical-contraption', 'writing-board', 'device-machine-work-line', 'infra-route-road', 'infra-route-path', 'infra-route-track', 'infra-route-bridge', 'resource-material-metal-pipe', 'sports-play-playground', 'infra-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'building-part-fixture', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',
+  { id: 'str-gen', name: 'Str gen', file: 'scale-str-gen.html', branches: ['building', 'infra', 'device-mechanical-contraption', 'portable-writing-board', 'device-machine-work-line', 'infra-route-road', 'infra-route-path', 'infra-route-track', 'infra-route-bridge', 'resource-material-metal-pipe', 'sports-play-playground', 'infra-skatepark', 'device-householdappliance-heating', 'device-householdappliance-stove', 'building-part-fixture', 'infra-publicutility-solar', 'infra-publicutility-antenna', 'device-householdappliance-oven', 'device-householdappliance-extractor', 'device-householdappliance-laundry', 'device-householdappliance-fridge', 'device-householdappliance-microwave',
     'infra-marker-sign', 'infra-marker-banner', 'decor-monument-plinth', 'decor-monument-totem', 'decor-monument-altar', 'decor-monument-grave', 'decor-monument-fountain', 'building-part-fixture-fireplace'] },
   { id: 'build-prefab', name: 'Str part', file: 'scale-str-part.html', branches: ['building-part-roof-chimney', 'building-part-wall-window', 'building-part-pillar', 'infra-route-tunnel', 'device-mechanical-contraption-puzzle', 'infra-route-ramp', 'building-part-wall-door', 'infra-barrier-gate', 'building-part-floor', 'building-part-roof', 'building-part-wall', 'infra-barrier-rampart', 'infra-barrier-gate-arch', 'building-part-wall-doorway', 'building-part-stairs', 'portable-ladder', 'infra-route-platform'] },
   { id: 'nature-flora', name: 'Env flora', file: 'scale-env-flora.html', branches: ['nature-flora', 'nature-fungi'] },
@@ -79,7 +79,7 @@ const SHORT_RULER = new Set(['nature-rock-pebble', 'nature-remains-deadwood-bran
   'container-bulkcontainer-box-chest', 'container-carried-bucket', 'nondurable-food',
   'handheldtool-weapon-melee-dagger', 'actor-held-weapon-ranged-arrow']);
 
-const SHORT_RULER_BRANCHES = ['resource-currency', 'writing-document-scroll', 'resource-material-metal-key', 'writing-document-book', 'handheldtool-utensil'];
+const SHORT_RULER_BRANCHES = ['resource-currency', 'portable-writing-document-scroll', 'resource-material-metal-key', 'portable-writing-document-book', 'handheldtool-utensil'];
 
 const SHORT_RULER_HEIGHT = 0.6;
 

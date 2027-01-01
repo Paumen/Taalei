@@ -1,20 +1,20 @@
-import { renderTagEditor, effectiveKind } from './tag-edits.js?v=99086a7743';
-import { makeChipStrip, layoutChips, syncChips, showChipState, chipName, nextState } from './chiprij.js?v=681fe8a76c';
-import { colorSwatches, setBands } from './color-edits.js?v=58a520ab12';
-import { renderCommentBox } from './comments.js?v=0b3ff8b26c';
-import { isFlagged, setFlag } from './flags.js?v=06b528cce2';
-import { setPageParts, downloadExtract, staged } from './extract.js?v=f226c93efa';
-import { counts, clearAll, setCatalog } from './feedback-store.js?v=8ac113bb07';
-import { startSync, syncNote } from './sync.js?v=3c5222cf3d';
+import { renderTagEditor, effectiveKind } from './tag-edits.js?v=75880de555';
+import { makeChipStrip, layoutChips, syncChips, showChipState, chipName, tagItems, nextState } from './chiprij.js?v=b003b93a5f';
+import { colorSwatches, setBands } from './color-edits.js?v=b060360697';
+import { renderCommentBox } from './comments.js?v=14eb41b179';
+import { isFlagged, setFlag } from './flags.js?v=9074c5fdc4';
+import { setPageParts, downloadExtract, staged } from './extract.js?v=2cdfde4988';
+import { counts, clearAll, setCatalog } from './feedback-store.js?v=cc6fae55d6';
+import { startSync, syncNote } from './sync.js?v=768e110c06';
 import { stamped } from './stamps.js?v=04e3ee3113';
-import { loadWords, makeSearch } from './search.js?v=1b82c68e0f';
+import { loadWords, makeSearch } from './search.js?v=1059596748';
 import {
   number, longest, kindParent, kindChain, dimensions, meta,
   SIZE_CLASSES, LINT_LEVELS, LINT_CHECKS, TAG_TYPES, lintLevels, lintChecks, lintText, lintPlain, lintView,
   withParents, collectColors, hydrate, WORKFILES, modelUrl, flatMode, setLighting, wireMode, setWire,
   trackLook, viewOf, copyWithFeedback, readStore, writeStore,
-} from './shared.js?v=8703770226';
-import './bouwstempel.js?v=802fd9d5e1';
+} from './shared.js?v=cb5fbffe4b';
+import './bouwstempel.js?v=ce24d613a6';
 
 const el = (sel) => document.querySelector(sel);
 
@@ -311,14 +311,12 @@ function linkViewers(before, after) {
 
 const mainViewer = () => el('#viewer model-viewer:last-of-type, #viewer .pane:last-child model-viewer');
 
-let onLook = null;
-
 function drawViewer(model) {
   const box = el('#viewer');
   if (box.dataset.id === model.id) return;
   box.dataset.id = model.id;
   const viewer = makeViewer(model, modelUrl(model));
-  trackLook(viewer, () => onLook?.());
+  trackLook(viewer);
   const before = listEntries.get(model.id)?.before;
   if (before) {
     const old = makeViewer(model, `../data/lists/${before}`);
@@ -376,7 +374,7 @@ function scaleDrawing(model) {
 }
 
 async function drawScale(model, canvas) {
-  const { drawFamily } = await import('./scale-draw.js?v=900b8844f3');
+  const { drawFamily } = await import('./scale-draw.js?v=4fe4062bcc');
   const scaleTag = (model.tags ?? []).find((t) => t.startsWith('scale-'));
   const own = (scaleTag && limits[`${model.kind} ${scaleTag}`]) ?? limits[model.kind] ?? {};
   const long = longest(model);
@@ -399,11 +397,10 @@ const originOf = (model) => {
 
 function noteBox(model) {
   const box = make('div');
-  const { showView } = renderCommentBox(box, model, {
+  renderCommentBox(box, model, {
     readView: () => viewOf(mainViewer()),
     onChange: () => touch(model.id),
   });
-  onLook = showView;
   return box;
 }
 
@@ -432,6 +429,7 @@ function editPanel(model) {
   renderTagEditor(editor, model, tags, {
     compact: true,
     allScale: true,
+    theme: true,
     onChange: () => { el('#model-origin').textContent = originOf(model); },
   });
   const colours = colorSwatches(model);
@@ -449,7 +447,6 @@ function drawControls() {
 
   el('#edit').hidden = sourceId !== 'catalog';
   el('#edit').setAttribute('aria-pressed', String(panel === 'edit'));
-  onLook = null;
   el('#panel').hidden = !panel;
   el('#panel').replaceChildren(...(panel === 'fix' ? fixPanel(model) : panel === 'edit' ? editPanel(model) : []));
 
@@ -486,14 +483,11 @@ function filterItems() {
     }
   }
   const used = (field, items) => items.map((i) => ({ ...i, count: counts[field].get(i.id) ?? 0 })).filter((i) => i.count > 0);
-  const tagItems = (type) => used('tags', [...tags.values()]
-    .filter((t) => (t.type ?? 'tag') === type)
-    .map((t) => ({ id: t.id, name: chipName(t), full: t.name, hint: t.description, parent: t.parent ?? null })));
   return {
     colors: collectColors(inTab, new Map(bands.map((b) => [b.hex, b.name]))),
     rows: [
       ['checks', 'Lint check', used('checks', LINT_CHECKS)],
-      ['lint', 'Lint level', used('lint', LINT_LEVELS)],
+      ['lint', 'Lint level', used('lint', LINT_LEVELS.map((k) => ({ ...k, dot: true })))],
       ['kinds', 'Kind', used('kinds', [
         ...[...tags.values()].filter((t) => t.type === 'kind')
           .map((t) => ({ id: t.id, name: chipName(t), full: t.name, hint: t.description, parent: kindParent(t.id) })),
@@ -501,7 +495,7 @@ function filterItems() {
       ])],
       ['kits', 'Kit', used('kits', [...kits.values()].map((k) => ({ id: k.slug, name: (k.name ?? k.slug).replace(/\s+Kit$/, '') })))],
       ['sizes', 'Size', used('sizes', SIZE_CLASSES.map((s) => ({ id: s.id, name: s.sign, hint: s.hint })))],
-      ...TAG_TYPES.map(({ type, head }) => ['tags', head, tagItems(type)]),
+      ...TAG_TYPES.map(({ type, head }) => ['tags', head, used('tags', tagItems([...tags.values()], type))]),
     ],
   };
 }

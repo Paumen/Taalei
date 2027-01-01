@@ -1,4 +1,4 @@
-import { meta } from './shared.js?v=8703770226';
+import { meta } from './shared.js?v=cb5fbffe4b';
 
 const two = (n) => String(n).padStart(2, '0');
 
@@ -15,7 +15,7 @@ function showBuildStamp() {
     holder.hidden = true;
     return;
   }
-  holder.textContent = `built ${when(at)}`;
+  holder.textContent = when(at);
   holder.title = [`built ${built}`, version && `version ${version}`].filter(Boolean).join(' · ');
 }
 
