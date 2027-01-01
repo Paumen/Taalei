@@ -316,7 +316,7 @@ Every row names the set of bands its subject may draw from. How rows combine: `F
 
 ### 5.1 Material palettes
 
-One row per material: the bands a model carrying it may draw from, as `bands` on the material's node in `lint/materials.json`; a size or a kind can change the list (`node lint/palette.mjs --help`).
+One row per material: the bands a model carrying it may draw from, as `bands` on the material's node in `lint/materials.json`; a size or a kind can change the list (`node lint/palette.mjs --help`). Every colour over 9% of a model's surface has to be in the list of one of its materials (`node lint/colours.mjs --help`).
 
 Glass carries a subtype (`glass-clear`, `glass-transparent`, `glass-tinted`, `glass-screen`, `glass-mirror`), except opaque vessels, which carry `glass`. Lit lantern and lamp panes are `special-emissive`.
 

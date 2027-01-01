@@ -7,7 +7,7 @@ import { buildPalettes, idUnder, materialIdsOf, paletteOf } from './rules.mjs';
 const HELP = `colours.mjs [kit/model ...]
 
 Checks that every colour on a model belongs to one of the materials it carries,
-with the palettes lint/palette.mjs uses. Warns on each band no material allows
+with the palettes lint/palette.mjs uses. Errors on each band no material allows
 that covers at least colours.limit of the model's surface, except the bands a
 special reason names. Read from the workfiles. Fix one with a missing material tag, tools/import/recolour.mjs, or a
 palette.<material> on the kind in lint/kinds.json.
@@ -70,15 +70,16 @@ for (const m of read(VARS.models).models) {
     const share = shares.get(cell) ?? 0;
     if (share < limit) continue;
     failing.add(id);
-    findings.push({ level: 'warning', id, kit: m.kit, kind: m.kind, band: NAMES.get(cell) ?? cell, share, mats: mats.join(' ') || '—' });
+    findings.push({ level: 'error', id, kit: m.kit, kind: m.kind, band: NAMES.get(cell) ?? cell, share, mats: mats.join(' ') || '—' });
   }
 }
 
 findings.sort((a, b) => a.id.localeCompare(b.id) || b.share - a.share);
 const w = widthsOf(findings, ['id', 'kind', 'band']);
 for (const f of findings) {
-  console.log(`warning  ${f.id.padEnd(w.id)}  ${f.kind.padEnd(w.kind)}  ${f.band.padEnd(w.band)}  ${String(Math.round(f.share * 100)).padStart(3)}%  has ${f.mats}`);
+  console.log(`error  ${f.id.padEnd(w.id)}  ${f.kind.padEnd(w.kind)}  ${f.band.padEnd(w.band)}  ${String(Math.round(f.share * 100)).padStart(3)}%  has ${f.mats}`);
 }
 console.log('');
 printTally(findings, 'kit');
-console.log(`\n${checked} checked, ${failing.size} models with an unexplained colour, ${findings.length} warnings`);
+console.log(`\n${checked} checked, ${failing.size} models with an unexplained colour, ${findings.length} errors`);
+process.exitCode = findings.length ? 1 : 0;
