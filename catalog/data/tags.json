@@ -47470,10 +47470,7 @@
    "name": "2½×1 grid",
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 2.5 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
-   "models": [
-    "lpa-west/window-2",
-    "lpa-west/window-4"
-   ]
+   "models": []
   },
   {
    "id": "grid-2x1-5",
@@ -47488,20 +47485,25 @@
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 3 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
    "models": [
-    "dungeon/wall-door-1",
-    "dungeon/wall-door-2",
-    "dungeon/wall-window",
-    "dungeon/wall-window-double",
-    "dungeon/wall-window-bars",
     "dungeon/wall-1",
     "dungeon/wall-2",
+    "dungeon/wall-broken",
+    "dungeon/wall-door-1",
+    "dungeon/wall-door-2",
     "dungeon/wall-doorway",
+    "dungeon/wall-window",
+    "dungeon/wall-window-bars",
+    "dungeon/wall-window-double",
+    "emace-village/wall-log-doorway-1",
+    "emace-village/wall-log-doorway-2",
     "emace-village/wall-log-window",
+    "emace-village/wall-timber",
     "emace-village/wall-timber-door",
     "emace-village/wall-timber-window-door",
     "emace-village/wall-timber-windows",
-    "emace-village/wall-timber",
     "ken-proto/wall-doorway-wide-sliding",
+    "lpa-west/window-2",
+    "lpa-west/window-4",
     "medieval-forge/wall-window",
     "medieval-forge/wall-window-bars"
    ]
@@ -47511,11 +47513,7 @@
    "name": "3½×1 grid",
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 3.5 wide and 1 high (walls, frames, gateways) or deep (floors, roofs, corridors).",
-   "models": [
-    "dungeon/wall-broken",
-    "emace-village/wall-log-doorway-2",
-    "emace-village/wall-log-doorway-1"
-   ]
+   "models": []
   },
   {
    "id": "grid-2x2",
@@ -47595,7 +47593,8 @@
    "models": [
     "ken-skate/stilt-platform-half",
     "ken-town/stairs-stone-round",
-    "ken-town/stairs-wood"
+    "ken-town/stairs-wood",
+    "ken-town/stairs-wood-handrail"
    ]
   },
   {
@@ -47603,9 +47602,7 @@
    "name": "1×½×1½ grid",
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 1 wide, 0.5 deep and 1.5 high. For stairs, platforms and ramps.",
-   "models": [
-    "ken-town/stairs-wood-handrail"
-   ]
+   "models": []
   },
   {
    "id": "grid-1-5x0-5x0-5",
@@ -47623,7 +47620,8 @@
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 0.5 deep and 1 high. For stairs, platforms and ramps.",
    "models": [
     "lpa-west/balcony-1",
-    "lpa-west/balcony-2"
+    "lpa-west/balcony-2",
+    "lpa-west/balcony-with-railing-1"
    ]
   },
   {
@@ -47632,7 +47630,6 @@
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 0.5 deep and 1.5 high. For stairs, platforms and ramps.",
    "models": [
-    "lpa-west/balcony-with-railing-1",
     "fs-temple/pillar-large-arcade"
    ]
   },
@@ -47643,17 +47640,22 @@
    "description": "Size on the building grid in tiles of 1.0: 1 wide, 1 deep and 1 high. For stairs, platforms and ramps.",
    "models": [
     "fs-house/stairs-curved",
+    "fs-temple/wall-curved-large-trim",
+    "kay-dun-2/stairs",
+    "kay-dun-2/stairs-wall-left",
+    "kay-dun-2/stairs-wall-right",
     "kay-dun-2/stairs-walled",
+    "kay-proto/stairs",
     "ken-mini-dun/stairs",
-    "ken-proto/stairs-diagonal-small",
     "ken-proto/stairs-diagonal",
+    "ken-proto/stairs-diagonal-small",
     "ken-proto/stairs-small",
     "ken-skate/stilt-platform",
+    "ken-space/platform-high",
     "ken-town/stairs-wide-wood",
+    "ken-town/stairs-wide-wood-handrail",
     "quat-dun-1/stairs-modular",
-    "quat-ruins/stairs-2",
-    "kay-proto/stairs",
-    "fs-temple/wall-curved-large-trim"
+    "quat-ruins/stairs-2"
    ]
   },
   {
@@ -47674,21 +47676,14 @@
    "name": "1×1×1½ grid",
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 1 wide, 1 deep and 1.5 high. For stairs, platforms and ramps.",
-   "models": [
-    "kay-dun-2/stairs-wall-left",
-    "kay-dun-2/stairs-wall-right",
-    "kay-dun-2/stairs",
-    "ken-town/stairs-wide-wood-handrail"
-   ]
+   "models": []
   },
   {
    "id": "grid-1-5x1x1-5",
    "name": "1½×1×1½ grid",
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 1 deep and 1.5 high. For stairs, platforms and ramps.",
-   "models": [
-    "kay-dun-2/stairs-wide"
-   ]
+   "models": []
   },
   {
    "id": "grid-1-5x1x1",
@@ -47696,7 +47691,16 @@
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 1 deep and 1 high. For stairs, platforms and ramps.",
    "models": [
-    "kay-dun-2/stairs-wood",
+    "kay-dun-2/stairs-wide",
+    "kay-dun-2/stairs-wood"
+   ]
+  },
+  {
+   "id": "grid-1-5x1x0-5",
+   "name": "1½×1×½ grid",
+   "type": "attribute",
+   "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 1 deep and 0.5 high. For stairs, platforms and ramps.",
+   "models": [
     "fs-temple/floor-bridge-ramp-railing"
    ]
   },
@@ -47705,10 +47709,17 @@
    "name": "2×1×1½ grid",
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 2 wide, 1 deep and 1.5 high. For stairs, platforms and ramps.",
+   "models": []
+  },
+  {
+   "id": "grid-2x1x1",
+   "name": "2×1×1 grid",
+   "type": "attribute",
+   "description": "Size on the building grid in tiles of 1.0: 2 wide, 1 deep and 1 high. For stairs, platforms and ramps.",
    "models": [
     "emace-village/stairs-walled",
-    "kay-dun-2/stairs-long",
-    "grab3d/stairs-stucco"
+    "grab3d/stairs-stucco",
+    "kay-dun-2/stairs-long"
    ]
   },
   {
@@ -47718,13 +47729,15 @@
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 1.5 deep and 1 high. For stairs, platforms and ramps.",
    "models": [
     "dungeon/stairs",
+    "fs-temple/tower-stairs-spiral",
+    "fs-temple/tower-storey-doorway",
+    "fs-temple/tower-storey-plain",
+    "fs-temple/tower-storey-windows",
     "lpa-west/balcony-3",
     "lpa-west/balcony-5",
     "lpa-west/balcony-6",
-    "fs-temple/tower-stairs-spiral",
-    "fs-temple/tower-storey-plain",
-    "fs-temple/tower-storey-windows",
-    "fs-temple/tower-storey-doorway"
+    "lpa-west/balcony-with-railing-2",
+    "medieval-forge/stairs"
    ]
   },
   {
@@ -47733,9 +47746,7 @@
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 1.5 wide, 1.5 deep and 1.5 high. For stairs, platforms and ramps.",
    "models": [
-    "fs-temple/tower-bottom",
-    "ken-space/platform-high",
-    "lpa-west/balcony-with-railing-2"
+    "fs-temple/tower-bottom"
    ]
   },
   {
@@ -47743,9 +47754,7 @@
    "name": "2½×1½×1½ grid",
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 2.5 wide, 1.5 deep and 1.5 high. For stairs, platforms and ramps.",
-   "models": [
-    "lpa-west/stairs-solid-large"
-   ]
+   "models": []
   },
   {
    "id": "grid-3x1-5x0-5",
@@ -47761,24 +47770,27 @@
    "name": "3×1½×2 grid",
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 3 wide, 1.5 deep and 2 high. For stairs, platforms and ramps.",
-   "models": [
-    "lpa-west/stairs-4"
-   ]
+   "models": []
   },
   {
    "id": "grid-2-5x2-5x1-5",
    "name": "2½×2½×1½ grid",
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 2.5 wide, 2.5 deep and 1.5 high. For stairs, platforms and ramps.",
-   "models": [
-    "medieval-forge/stairs"
-   ]
+   "models": []
   },
   {
    "id": "grid-3-5x2-5x1",
    "name": "3½×2½×1 grid",
    "type": "attribute",
    "description": "Size on the building grid in tiles of 1.0: 3.5 wide, 2.5 deep and 1 high. For stairs, platforms and ramps.",
+   "models": []
+  },
+  {
+   "id": "grid-3x2x1",
+   "name": "3×2×1 grid",
+   "type": "attribute",
+   "description": "Size on the building grid in tiles of 1.0: 3 wide, 2 deep and 1 high. For stairs, platforms and ramps.",
    "models": [
     "medieval-forge/platform-wood-1"
    ]
@@ -47860,6 +47872,8 @@
    "description": "Height on the building grid: 2 storeys high; width free. For pillars.",
    "models": [
     "aq-hallow/pillar-1",
+    "aq-hallow/pillar-2",
+    "aq-hallow/pillar-3",
     "quat-dun-1/pillar",
     "quat-megakit/pillar-large-straight",
     "quat-ruins/pillar-bridge-support",
@@ -47876,10 +47890,7 @@
    "name": "2½ high grid",
    "type": "attribute",
    "description": "Height on the building grid: 2.5 storeys high; width free. For pillars.",
-   "models": [
-    "aq-hallow/pillar-2",
-    "aq-hallow/pillar-3"
-   ]
+   "models": []
   },
   {
    "id": "scale-small",
