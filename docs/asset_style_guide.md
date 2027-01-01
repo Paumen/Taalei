@@ -58,7 +58,7 @@ In a value, a material id ending in `:` (`wood:`) means that material or any sub
 | `D05` | longest | an object's largest extent |
 | `D06` | grid part | a kind with `grid` in `lint/kinds.json` (per `F10`) |
 
-**Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. Three exceptions, each set by a tool in `tools/import`:
+**Colour bands.** `column,row` cell of the 16 × 4 grid of `kits/colormap.png`; names and cells are under `bands` at the top of `lint/materials.json`. Each band is a vertical gradient: UV 0 is its lightest end, 1 its darkest. On `amber`, paint and gold sit in the lightest two thirds; the darkest third is burnt orange, for glow. Three exceptions, each set by a tool in `tools/import`:
 
 - `twine` is a tile of 45° two-tone stripes for rope, u around the strand and v along it.
 - `glass` carries one soft diagonal streak per piece (`glass-uv.mjs`).
