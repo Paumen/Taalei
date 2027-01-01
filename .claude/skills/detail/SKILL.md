@@ -33,7 +33,7 @@ rebuild, `review` the PO's verdicts.
 
 ## 2. Methods
 
-Only these three, unless the PO asks for more:
+Only these four, unless the PO asks for more:
 
 1. **Drop minor detail:** small feet on furniture and appliances, text and
    lettering, screws, knobs on the back, clips, decals.
@@ -41,6 +41,9 @@ Only these three, unless the PO asks for more:
    a rack. A coin tray with 4 columns instead of 5 is still a coin tray.
 3. **Swap shapes:** a dense tube, sphere or cone part becomes a plain one; a
    fine net becomes one with bigger holes.
+4. **Rebuild a soft surface by hand** (cushion, blanket, curved leg): same
+   shape, fewer triangles, every cut picked by you, not a tool (C20). If it
+   doesn't come out as good, leave the part alone.
 
 ## 3. Level of detail to aim for
 
@@ -101,7 +104,7 @@ Swapped shapes fit the part's oriented box: check the axis (`axis`, `flip`,
    from two angles or more, and in `faceorient`; new magenta is a defect.
    `node lint/glb-lint.mjs <file> --only-problems` shows nothing new.
 2. Colour variants that share geometry get identical edits.
-3. Rebuild (`catalog-assets` §6), run the seven lints and `golden`, and
+3. Rebuild (`catalog-assets` §6), run its lints and `golden`, and
    compare with the baselines: no new errors, including `G27` thin sticks
    from new strips and `palette` from lost colour accents.
 4. Put every changed model on a `review` page titled `Detail: …`, easy-to-see

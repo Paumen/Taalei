@@ -24,13 +24,13 @@ when it faces down or the model has geometry less than 0.15 of its height
 right above it. --whole treats the whole model as one piece, so parts that
 meet, such as a fin on a body, match where they join.
 
-Style guide rows:
-B63 rocks: --add 1.
-B64 buildings: --add 1 --reach 0.15 --fit --keep-under.
-B65 walls, B66 transport: as B64.
-B67 roofs, B68 fences, B69 doors, frames, pillars, stairs: --add 1 --reach
+Style guide §5.5:
+Rocks: --add 1.
+Buildings: --add 1 --reach 0.15 --fit --keep-under.
+Walls, vehicles: as buildings.
+Roofs, fences, doors, frames, pillars, stairs: --add 1 --reach
   0.15 --fit --keep-shadow --keep-under.
-B76 sea animals: --top 0.85 --bottom 0.08 --add 1 --fit; --whole where a
+Sea animals: --top 0.85 --bottom 0.08 --add 1 --fit; --whole where a
   per-piece gradient would part a fin from the body.`;
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
