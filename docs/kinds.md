@@ -95,4 +95,3 @@ Things in and on a building split by these tests:
 Left as found; each needs a PO decision.
 
 - **Kinds without a rule.** `infra`, `infra-marker`, `building-part-fixture-toilet`, `handheldtool-utensil`, `householdfurnishing-furniture-seating` and `sports-play` have no description. `infra-barrier` only lists leftover examples.
-- **`portable` is under the top-level limit.** It holds 101 models; `T16` asks for 120.

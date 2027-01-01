@@ -2186,6 +2186,45 @@
        "longest.min": 0.1,
        "longest.max": 0.2,
        "thin.min": 0.005
+      },
+      {
+       "id": "nondurable-nonfood-stationery",
+       "thin.min": 0.005,
+       "mat.metal": [
+        "metal-steel",
+        "metal-gold"
+       ],
+       "palette.wax": [
+        "sienna",
+        "terracotta",
+        "amber",
+        "hunter",
+        "moss",
+        "azure",
+        "basalt"
+       ],
+       "children": [
+        {
+         "id": "nondurable-nonfood-stationery-tools",
+         "palette.wood-painted": [
+          "sienna",
+          "terracotta",
+          "amber",
+          "hunter",
+          "azure",
+          "ivory",
+          "basalt"
+         ],
+         "longest.min": 0.05,
+         "longest.max": 0.5,
+         "tpu.max": 10000
+        },
+        {
+         "id": "nondurable-nonfood-stationery-office",
+         "longest.min": 0.05,
+         "longest.max": 0.3
+        }
+       ]
       }
      ]
     }
@@ -3330,151 +3369,6 @@
    ]
   },
   {
-   "id": "writing",
-   "tpu.max": 5000,
-   "children": [
-    {
-     "id": "writing-board",
-     "thin.min": 0.005,
-     "band.ceramic": [
-      "ivory"
-     ],
-     "longest.min": 0.3,
-     "longest.max": 1.4,
-     "band.textile-cloth": [
-      "sienna"
-     ],
-     "scale": {
-      "small": 0.4,
-      "big": 2
-     },
-     "mat.metal": [
-      "metal-steel",
-      "metal-iron-dark",
-      "metal-gold",
-      "metal-copper"
-     ],
-     "palette.textile-cloth-dark": [
-      "hunter"
-     ]
-    },
-    {
-     "id": "writing-supplies",
-     "thin.min": 0.005,
-     "mat.metal": [
-      "metal-steel",
-      "metal-gold"
-     ],
-     "palette.wax": [
-      "sienna",
-      "terracotta",
-      "amber",
-      "hunter",
-      "moss",
-      "azure",
-      "basalt"
-     ],
-     "children": [
-      {
-       "id": "writing-supplies-tools",
-       "palette.wood-painted": [
-        "sienna",
-        "terracotta",
-        "amber",
-        "hunter",
-        "azure",
-        "ivory",
-        "basalt"
-       ],
-       "longest.min": 0.05,
-       "longest.max": 0.5,
-       "tpu.max": 10000
-      },
-      {
-       "id": "writing-supplies-office",
-       "longest.min": 0.05,
-       "longest.max": 0.3
-      }
-     ]
-    },
-    {
-     "id": "writing-document",
-     "longest.min": 0.2,
-     "longest.max": 0.45,
-     "thin.min": 0.005,
-     "children": [
-      {
-       "id": "writing-document-book",
-       "longest.min": 0.15,
-       "longest.max": 0.45,
-       "thin.min": 0.012,
-       "band": [
-        "bark",
-        "sienna",
-        "hunter",
-        "slate"
-       ],
-       "band.textile-cloth": [
-        "ivory"
-       ],
-       "eye": [
-        "Straps, bands, binders and corners are leather, iron or steel."
-       ],
-       "children": [
-        {
-         "id": "writing-document-book-closed",
-         "palette.textile-cloth-dark": [
-          "hunter"
-         ],
-         "longest.min": 0.15,
-         "longest.max": 0.2,
-         "scale": {
-          "small": {
-           "longest.min": 0.15,
-           "longest.max": 0.25
-          }
-         },
-         "thin.min": 0.005
-        },
-        {
-         "id": "writing-document-book-open",
-         "longest.min": 0.2,
-         "longest.max": 0.35,
-         "thin.min": 0.005
-        }
-       ]
-      },
-      {
-       "id": "writing-document-scroll",
-       "longest.min": 0.2,
-       "longest.max": 0.45,
-       "band.paper": [
-        "ivory"
-       ],
-       "band.textile-cloth": [
-        "ivory"
-       ],
-       "eye": [
-        "Text is slate, an accent sienna, hunter or azure."
-       ],
-       "children": [
-        {
-         "id": "writing-document-scroll-rolled",
-         "longest.min": 0.2,
-         "longest.max": 0.4
-        },
-        {
-         "id": "writing-document-scroll-open",
-         "longest.min": 0.35,
-         "longest.max": 0.6
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "handheldtool",
    "tpu.max": 10000,
    "eye": [
@@ -4072,6 +3966,113 @@
        "longest.min": 0.05,
        "longest.max": 0.8,
        "thin.min": 0.005
+      }
+     ]
+    },
+    {
+     "id": "portable-writing",
+     "tpu.max": 5000,
+     "longest.min": 0.05,
+     "children": [
+      {
+       "id": "portable-writing-board",
+       "thin.min": 0.005,
+       "band.ceramic": [
+        "ivory"
+       ],
+       "longest.min": 0.3,
+       "longest.max": 1.4,
+       "band.textile-cloth": [
+        "sienna"
+       ],
+       "scale": {
+        "small": 0.4,
+        "big": 2
+       },
+       "mat.metal": [
+        "metal-steel",
+        "metal-iron-dark",
+        "metal-gold",
+        "metal-copper"
+       ],
+       "palette.textile-cloth-dark": [
+        "hunter"
+       ]
+      },
+      {
+       "id": "portable-writing-document",
+       "longest.min": 0.2,
+       "longest.max": 0.45,
+       "thin.min": 0.005,
+       "children": [
+        {
+         "id": "portable-writing-document-book",
+         "longest.min": 0.15,
+         "longest.max": 0.45,
+         "thin.min": 0.012,
+         "band": [
+          "bark",
+          "sienna",
+          "hunter",
+          "slate"
+         ],
+         "band.textile-cloth": [
+          "ivory"
+         ],
+         "eye": [
+          "Straps, bands, binders and corners are leather, iron or steel."
+         ],
+         "children": [
+          {
+           "id": "portable-writing-document-book-closed",
+           "palette.textile-cloth-dark": [
+            "hunter"
+           ],
+           "longest.min": 0.15,
+           "longest.max": 0.2,
+           "scale": {
+            "small": {
+             "longest.min": 0.15,
+             "longest.max": 0.25
+            }
+           },
+           "thin.min": 0.005
+          },
+          {
+           "id": "portable-writing-document-book-open",
+           "longest.min": 0.2,
+           "longest.max": 0.35,
+           "thin.min": 0.005
+          }
+         ]
+        },
+        {
+         "id": "portable-writing-document-scroll",
+         "longest.min": 0.2,
+         "longest.max": 0.45,
+         "band.paper": [
+          "ivory"
+         ],
+         "band.textile-cloth": [
+          "ivory"
+         ],
+         "eye": [
+          "Text is slate, an accent sienna, hunter or azure."
+         ],
+         "children": [
+          {
+           "id": "portable-writing-document-scroll-rolled",
+           "longest.min": 0.2,
+           "longest.max": 0.4
+          },
+          {
+           "id": "portable-writing-document-scroll-open",
+           "longest.min": 0.35,
+           "longest.max": 0.6
+          }
+         ]
+        }
+       ]
       }
      ]
     }

@@ -2,7 +2,7 @@ import { makeChipStrip, layoutChips, syncChips, chipName, shortChipName, tagsOfT
 import { kindParent } from './shared.js?v=cb5fbffe4b';
 import { keyOf } from './feedback.mjs?v=7333a0179f';
 import { put, valuesOf } from './feedback-store.js?v=cc6fae55d6';
-import { kindIcon } from './kind-icons.js?v=dd812f6e8f';
+import { kindIcon } from './kind-icons.js?v=0e51eae8cd';
 
 const expanded = new Set();
 
