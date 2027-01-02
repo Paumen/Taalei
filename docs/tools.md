@@ -31,9 +31,10 @@ Run as `node lint/<name>.mjs`; `[ids]` means it takes model ids. PR: checked on 
 | `flat [ids]` | a model with no gradient in any colour | glb | `tools/edit/colour/v-profile.mjs` |
 | `twine [ids]` | rope models are in the twine band and its stripes show | glb | `tools/edit/material/twine-uv.mjs` |
 
-Two that are not catalogue lints:
+Three that are not catalogue lints:
 
 - `node lint/kind-rules.mjs <kind | kit/model> [tags]` prints every rule for one kind, with its peers.
+- `node tools/kinds/stats.mjs <kind> [--skip <kit>]` prints what the models of a kind look like: sizes, triangles, colours, gradients, materials and tags; for a kind with few models also its parent and the kinds beside it.
 - `node lint/glb-lint.mjs <files or dir> [--only-problems] [--json out.json]` checks glb files for glTF validity, geometry, z-fighting, shading and house rules. Needs `npm install` first.
 
 ## Editing models

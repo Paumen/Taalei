@@ -230,7 +230,7 @@ Check: `flat`, and `ceramic` for pots. *Misses:* `flat` passes when one colour o
 - **`P07`** — To judge a model, render at least two others of its group beside it, at the same scale.
 - A set (`specials-set`) is not validated directly.
 
-Importing a pack and scaling a kit: `.claude/skills/import/SKILL.md`.
+Importing models: `.claude/skills/import/SKILL.md`.
 
 ---
 
