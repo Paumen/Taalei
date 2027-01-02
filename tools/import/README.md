@@ -6,11 +6,20 @@ what the catalogue reads about them. Both read one config per pack:
     node tools/import/import.mjs <kit>.json
     node tools/import/add-to-catalog.mjs <kit>.json
 
+`add-to-catalog.mjs` replaces the tags of the config's models, so it can be run
+again. With `--off-tbd` it only takes the models off `catalog/build/tbd.json` and
+deletes their copies in `kits/tbd`.
+
 A config is a JSON object:
 
 - `kit`: workfile folder and catalogue slug.
 - `map`: the `BRONKITS` folder the source models come from; `bron`: the pack name
   written into each model.
+- `colormap: true`: for packs already on the catalogue's colour map. Each model is
+  read from `kits/tbd/<map>/<bron>.glb`; shape, normals, colours and shading stay
+  as they are, parts are merged into one draw call, and a plain glass material
+  goes to the `glass` band. Models with see-through parts keep them and need tag
+  `glass-transparent`. Of the other options only `schaal` and `factor` count.
 - `url`, `licenseLabel`, `note`: the manifest row; `licentie`: a licence file
   copied to the kit's `LICENSE.txt`.
 - `monsters`: how many points of the texture each triangle reads, 1 to 7
@@ -27,8 +36,8 @@ A config is a JSON object:
   A texture name found in several folders is taken from the model's own folder.
 - `modellen`: a row per model with `bron` (source name), `naam` (workfile name),
   `kind`, `materialen`, `vlaggen`, `attributen`, `themas`, and optionally its own
-  `banden` and a `factor` on top of the pack's scale where the import skill's
-  building grid names one. `vlakken: true` gives each flat face, a run of triangles sharing
+  `banden` and a `factor` on top of the pack's scale where the
+  building grid (`P10`) needs one. `vlakken: true` gives each flat face, a run of triangles sharing
   edges in one plane, the band covering most of its area, for textured sources
   whose detail would otherwise split big triangles into stray colours. Each flat
   face of one band covering over 0.5% of the surface also takes one normal (and,
