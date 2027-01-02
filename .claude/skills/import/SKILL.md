@@ -3,6 +3,8 @@ name: import
 description: Bring a source pack into the catalogue in the right catalogue style. Turn models into workfiles with the importer, check each model against the style brief, style guide and its kind in the catalogue, set the kit's scale and building grid, and end with a review page. Use when asked to add or import models.
 ---
 
+Follow below steps. Don't skip steps or change sequence without asking. 
+
 ## 1. Read style brief
 
 See `docs/style_brief.md` for the style brief.
@@ -33,17 +35,22 @@ ASSIGNING THE RIGHT MATERIALS IS KEY. Later rules and guides depend strongly on 
 
 ## 6. Bring into catalogue style
 
+### 6a. Abstraction, proportions, detail
+
+Adjust proportions, shading, amount of detail, shapes, etc. to meet style brief and fit catalog peer style Models should not stand out compared to their kind peers regarding catalog style.
+
+Do this before recolor and scaling because those might be different or not be fully needed (eg part removed) depending on outcome. 
+
+### 6b. Recolor
+
 First decide the colour of each part yourself, from its material and the kind stats. The source colour is not a reason to keep it, unless it belongs to the thing.
 
-Then run `import.mjs` and `add-to-catalog.mjs` (see `tools/import/README.md`). They only carry out what you decided: they don't choose or check colours, kind, materials or tags.
+Then run `import.mjs` and `add-to-catalog.mjs` (see `tools/import/README.md`). After importing, recolour the parts that are still wrong, then look at a render beside its peers.
 
-After importing, recolour the parts that are still wrong, then look at a render beside its peers.
+### 6c. 
+Resize to catalogue scale.
 
-Recolour to the shared map, resize to catalogue scale, adjust proportions, shading, amount of detail, shapes, etc.
-
-## 7. Review if it meets style brief and style guide
-
-## 8. Check for common sense errors
+## 7. Check for common sense errors
 
 Look at each model up close, from the front, back and below. It has to follow real-world physics and work like the real object. Fix errors the source already had too.
 
@@ -52,6 +59,8 @@ Look at each model up close, from the front, back and below. It has to follow re
 - Things in the wrong place, like hinges: on the side the door turns on, with the handle on the other side.
 - Stacked items: each one rests on the one below, without gaps, overlap or toppling over.
 - Closed things that should be open, and open things that should be closed.
+
+## 8. Review if it meets style brief and style guide
 
 ## 9. Rename where necessary
 
