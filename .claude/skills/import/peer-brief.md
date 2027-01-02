@@ -30,7 +30,9 @@ not count.
 5. **Shape and proportions**: main shapes, pose, openings, main features big enough.
 6. **Size** against the peers.
 7. **Thickness** of bars, rods, handles, rims: fragile, or a slab?
-8. **Detail**: too many small parts, or too few to tell what it is?
+8. **Detail**: too many small parts, or too few to tell what it is? Are buttons,
+   keys, screens, handles and knobs built the way the peers build them (flat or
+   raised, ringed, level with the body, round or square)?
 9. **Roundness and shading**: round parts round, edges soft, blades sharp.
 10. **Glitches**, back included: holes, floating or sunken parts, pink faces,
     streaks.
