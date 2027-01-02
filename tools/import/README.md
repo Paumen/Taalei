@@ -6,11 +6,20 @@ what the catalogue reads about them. Both read one config per pack:
     node tools/import/import.mjs <kit>.json
     node tools/import/add-to-catalog.mjs <kit>.json
 
+`add-to-catalog.mjs` replaces the tags of the config's models, so it can be run
+again. With `--off-tbd` it only takes the models off `catalog/build/tbd.json` and
+deletes their copies in `kits/tbd`.
+
 A config is a JSON object:
 
 - `kit`: workfile folder and catalogue slug.
 - `map`: the `BRONKITS` folder the source models come from; `bron`: the pack name
   written into each model.
+- `colormap: true`: for packs already on the catalogue's colour map. Each model is
+  read from `kits/tbd/<map>/<bron>.glb`; shape, normals, colours and shading stay
+  as they are, parts are merged into one draw call, and a plain glass material
+  goes to the `glass` band. Models with see-through parts keep them and need tag
+  `glass-transparent`. Of the other options only `schaal` and `factor` count.
 - `url`, `licenseLabel`, `note`: the manifest row; `licentie`: a licence file
   copied to the kit's `LICENSE.txt`.
 - `monsters`: how many points of the texture each triangle reads, 1 to 7

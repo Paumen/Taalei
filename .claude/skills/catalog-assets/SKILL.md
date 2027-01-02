@@ -51,9 +51,9 @@ the band you want, and check both in the `kind-rules` printout first.
        node catalog/tools/size-curves.mjs
        node catalog/tools/build-thumbs.mjs --jobs 4
 
-   Only when packs or models were added or removed, or rejects, NPC entries or
-   preview colours changed, also run `node catalog/tools/build-lists.mjs` (import
-   skill, "Rebuild the lists").
+   Only for a new pack, or when rejects, NPC entries or preview colours changed,
+   also run `node catalog/tools/build-lists.mjs`, and undo what it does to other
+   packs (import skill, "New pack").
 3. **Look** at the models you touched, on their own and beside at least two
    catalogue models of their group at locked scale. Reading the numbers is not
    looking.

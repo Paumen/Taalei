@@ -1,149 +1,126 @@
 ---
 name: import
-description: Bring a source pack into the catalogue — add the pack so its models show on the TBD tab, turn models into workfiles with the importer, set the kit's scale and building grid, keep the source colours, check each model against the style brief, style guide and its kind in the catalogue, and end with a review page. Use when asked to add or import a source pack or kit, adopt models from TBD, scale a kit, or fit a kit's building parts to the grid.
+description: Bring models from the TBD tab or a new source pack into the catalogue, in the catalogue's style and tagged, ending with a review page. Use when asked to add or import models, a source pack or a kit, adopt models from TBD, scale a kit, or fit a kit's building parts to the grid.
 ---
 
-# Importing a pack
+# Importing models
 
-Adopting models of a pack already on the TBD tab starts at §3; scaling a kit is
-§4, the building grid §5.
+Passing lints is not done. They miss what gets imports sent back: pale or
+illogical colours, thin parts and needless extras. Step 4 finds those, so never
+skip it or do it on a part of the models.
 
-## 1. Get the sources
+Work in batches of at most 35 models, each with its own review. A new pack goes
+through "New pack" first.
+
+## 1. Prepare
 
     npm ci
     git clone --depth 1 https://github.com/Paumen/lp-sources ../lp-sources
 
-`kits/sources`, `kits/reject`, `kits/tbd` and `kits/npc` are symlinks into that
-repo. Zips, reject, TBD and NPC models are committed and pushed there; the lists
-and thumbs under `catalog/build` here.
+- Read `docs/style_brief.md`, the style guide, `docs/kinds.md`, `docs/names.md`.
+- Search `tools/review/log.json` for each name: what the PO said before about
+  that model still holds.
+- Render the TBD copies (`kits/tbd/<pack>/<name>.glb`) from front and back and
+  look at each one. The TBD copy is the source, not the zip: some were edited.
 
-`BRONKITS` in `catalog/tools/bronkits.mjs` lists every pack. Check that this one
-isn't there yet.
+## 2. Kind, name, materials
 
-## 2. Add the pack
+Per model, from what you saw:
 
-1. Put the zip in `kits/sources/<pack>/`.
-2. Add a `BRONKITS` row:
-   - `map` (the folder), `naam` (human name), `formaat` (`glb`, `gltf`, `obj`,
-     `fbx`), `kit` (slug, `null` until adopted).
-   - `source`: the artist's id, a row of `SOURCES` in
-     `catalog/tools/build-catalog.mjs`. Add one for a new artist; leave it out
-     when the artist is unknown.
-   - where the pack needs them: `extraFormaten`, `submap`, `alleMappen`,
-     `splitsPerMesh`, `schaalPerFormaat` (a factor per format, when one comes in
-     other units).
-3. Rebuild the lists (below).
-4. Open the TBD tab (`catalog/app/tbd.html`) and look. Half-blank, black, grey or
-   wrongly coloured models mean the pack's materials did not resolve. Fix by hand
-   in `catalog/data/preview-colors.json`, keyed by pack and then by material or
-   texture name; a texture whose name matches exactly still wins.
+- **Kind**: the deepest one that fits. Its peers are what you compare with in
+  step 4, so a vague kind compares a pitcher with trays.
+- **Limits**: `node lint/kind-rules.mjs <kind>`.
+- **Materials**: what each part is made of. Never add one to get a colour past a
+  lint.
 
-Two packs may share one kit slug: `build-lists.mjs` tells their workfiles apart
-by `bron`, the pack's `naam`.
+## 3. Import
 
-When the zip leaves out its textures, put them in a second zip in the same
-folder, at most 1024 px, with a `texture-map.json` at its root: per model file a
-`texture`, or `materials` by material name, each with a `texture` and an optional
-`tint`. It beats every other source.
+One JSON config for the batch, kept in the scratchpad; all options are in
+`tools/import/README.md`. For a pack already on the catalogue's colour map, such
+as Grab3D:
 
-### Rebuild the lists
+    { "kit": "grab3d", "map": "Taalei_Models_Grab3D", "bron": "Grab3D", "colormap": true,
+      "modellen": [ { "bron": "<TBD name>", "naam": "<new name>", "kind": "<kind>",
+                      "materialen": ["<material>"], "vlaggen": [] } ] }
 
-    node catalog/tools/build-lists.mjs
+Any other pack: leave out `colormap`, and give `schaal`, `drempel` and `banden`.
 
-It takes 5 to 10 minutes and empties folders in lp-sources before refilling
-them: run it in the background without a short time limit, and judge the diff
-only when it is done. It also deletes TBD copies of models now in the catalogue,
-so check the lp-sources diff before committing there.
+    node tools/import/import.mjs <config>
+    node tools/import/add-to-catalog.mjs <config>
 
-## 3. Make workfiles
+Don't write a converter of your own. Running `import.mjs` again overwrites later
+edits to the glb; `add-to-catalog.mjs` can be run again after any tag change.
 
-1. **Kit slug**: two words at most. Take the prefix the artist's other kits have
-   in `catalog/data/manifest.js` (`ken-`, `kay-`, `quat-`, …), else the kit's own
-   word. Set it as `kit` in the `BRONKITS` row.
-2. **Look first**: for each kind, print the limits
-   (`node lint/kind-rules.mjs <kind>`) and render its reference assets (`P06`).
-3. **Config**: one JSON per pack, `tools/import/README.md` is the reference: scale
-   (§4), source colour to band, textures, and a row per model with its kind,
-   materials and flags. How many source colours to keep: the style guide's `P11`.
-   Names follow `docs/names.md`, tags `catalog-assets` §1. Every tag id must
-   already be a row in `catalog/data/tags.json`.
-4. Run both, one importer at a time, since they share a texture cache:
+## 4. Compare with peers and fix
 
-       node tools/import/import.mjs <kit>.json
-       node tools/import/add-to-catalog.mjs <kit>.json
+1. **Colour, measured**: `node tools/edit/colour/kind-colours.mjs show <kit/model> …`
+   - `OTHER BAND`: recolour that part to what its peers use, unless the colour
+     belongs to the thing. One colour, one meaning: housing, moving part, grip.
+   - Then `kind-colours.mjs match <kit/model> …` for the shades. Grab3D models
+     come in much too pale.
+   - Glass parts: `glass-uv.mjs`, or `see-through.mjs` where the kind allows it.
+2. **Peer sheets**: `node tools/renders/peer-sheet.mjs --out <scratchpad>/peers <kit/model> …`
+   Are the peers the same sort of thing? If not, fix the kind or name peers
+   yourself (`<kit/model>=<peer>,<peer>`).
+3. **Judge**: sub agents with [peer-brief.md](peer-brief.md), then look at every
+   sheet yourself. Name the worst miss of each model. Check first:
+   - thin legs, rods, rails, handles
+   - small extras and scenery the thing doesn't need
+   - floating, sunken or illogical parts
+   - size and proportions against the peers
+4. **Fix only what you named**, on that part, with the tools in `docs/tools.md`.
+   No standard round of thicker, shorter or fewer over all models: that was sent
+   back most. Big simple models often need colour only.
+5. Make new sheets of what you changed and look again.
 
-   The second also writes the kit's row in `catalog/data/manifest.js`.
+## 5. Review
 
-## 4. Scale
+1. Rebuild and lint (`catalog-assets` §4, without `build-lists.mjs`).
+2. Make the page with the `review` skill: every model, its TBD copy as `before`,
+   and what you still doubt in `why`.
+3. `review.mjs apply` takes the tags off new models with Try again or Undo, and
+   leaves their files. Run `add-to-catalog.mjs` again for the Try again ones.
+4. **Keep**: don't touch the model again. **Undo**: it goes back to TBD, so
+   delete its workfile and take it out of the config. **Try again** without a comment: don't guess, ask the PO
+   per model with two or three short options, rendered when it is about looks.
 
-- **`P09`** — A kit starts with one factor for all of it: `schaal` in the config,
-  or for an existing kit `node tools/edit/shape/resize.mjs scale` (`--to`, or
-  `--by` when its models have factors of their own). Models may take their own
-  factor after that; `taaleiland.schaal` in the file records it.
-- **`P15`** — Kits of one style whose source packs share units form a collection:
-  a `catalog/data/manifest.js` row with `collection` (slug) and `kits`, plus
-  `name` when it differs from the slug. They start from one factor where their
-  units allow, and keep their own folders, ids and rows.
+## 6. Finish
 
-After a rebuild, check the kit on `catalog/app/size-curves.html` and with
-`node lint/catalog.mjs size`, which reports a kit far off the middle of its kinds' ranges.
+With only the kept models left in the config:
 
-One factor changes size, never proportions, so look at those too, when importing
-and when rescaling. Render each model beside its kind's peers at the same scale:
-are long parts too long, main features too small, or thin parts too thin or too
-thick for the style brief (`S4`, `S4a`, `S4b`)? Fix what is off with the `stylize`
-skill, a few models or the whole kit. Building parts keep to the grid (§5).
+    node tools/import/add-to-catalog.mjs --off-tbd <config>
 
-## 5. Building parts on the grid
+It takes them off the TBD list and deletes their copies in `../lp-sources`.
+Commit those there, in a PR of its own. Then merge main: take its version of
+generated files and rebuild.
 
-Only for kits with building parts. The sizes a finished part must have are the
-style guide's `P10` and `T13`. In this order:
+## New pack
 
-1. **Kit factors**, on top of the kit's scale. The height factor makes doorway
-   and window walls 1.0 high; the width factor makes the plain wall the nearest
-   tile width. A kit without walls takes its floor tile and one factor. Apply
-   them with `resize.mjs scale --by <width factor>` and
-   `resize.mjs stretch --y <height factor / width factor>`. Ladders, catwalks,
-   decks, docks, railings and chimneys take them too, ladders the height factor
-   alone.
-2. **Stretch** each part within 20% of the grid steps onto them with
-   `resize.mjs stretch`, and tag it with its `grid` value.
-3. **Doors**: `tools/edit/kind/door-open.mjs` brings openings to size; a loose
-   door is stretched to match with `--door`.
-4. **Floors**: `tools/edit/kind/floor-slab.mjs`.
+1. Put the zip in `kits/sources/<pack>/` and add a row to `BRONKITS` in
+   `catalog/tools/bronkits.mjs`, like the rows there. A new artist also gets a
+   row in `SOURCES` in `catalog/tools/build-catalog.mjs`. Kit slug: two words at
+   most, with the artist's prefix (`ken-`, `kay-`, `quat-`).
+2. `node catalog/tools/build-lists.mjs`, in the background: 5 to 10 minutes. It
+   also changes and deletes files of other packs. Keep only this pack's:
 
-## 6. Judge every model
+       git -C ../lp-sources add 'kits/*/<pack>'
+       git -C ../lp-sources restore .
+       git -C ../lp-sources clean -fd kits
 
-Fix what is off against:
+   and check that `tbd.json`, `reject.json`, `npc.json` and `packs.json` in
+   `catalog/build` changed for this pack only.
+3. Look at the TBD tab. Blank, black or grey models miss a texture or colour: set
+   it in `catalog/data/preview-colors.json`.
 
-- the style brief, `S1`–`S6`
-- the style guide and the `kind-rules` printout
-- the catalogue: its peers, the current models of its kind, in this order
+## Scale and grid
 
-1. **Colours first, measured.** `node tools/edit/colour/kind-colours.mjs show
-   <kit/model> …` sets each band and its shade against all peers. The lints pass a
-   wrong colour, and a pack can be too light as a whole.
-   - `OTHER BAND`: give the part the peers' colour with `recolour`, unless the
-     colour belongs to the thing. Go part by part: body, panel, knobs, handles,
-     glass, legs, trim.
-   - Windows and lenses: the `glass` band, then `glass-uv`.
-   - `LIGHTER`, `DARKER`: `kind-colours.mjs match <kit/model> …`, after the bands.
-2. **Sheets.** `node tools/renders/peer-sheet.mjs --out <scratchpad>/peers
-   <kit/model> …` puts each model above 4 peers at one scale. Look at the picked
-   peers; name better ones yourself where the kind is mixed.
-3. **Sub agents** judge the sheets with [peer-brief.md](peer-brief.md), as
-   written: colour, light and dark, materials, shape, size, thickness, detail,
-   roundness, glitches. An answer that skips a line goes back.
-4. **Look yourself** at every sheet with a miss, and at a few called good. Fix,
-   then run `show` again and make new sheets of what changed.
-
-Compare it with its source too, close up, from the front, back and below: eyes,
-beaks, feet, stems and where two parts meet.
-
-## 7. Rebuild and review
-
-1. Group variants, rebuild, look and lint (`catalog-assets` §2 and §4), with the
-   lists. Fix what `node lint/names.mjs` finds with `node tools/names/rename.mjs`.
-2. End with a `review` page before the PR is merged, with all imported models on
-   it. Give each the source model as `before`, turned to the workfile's pose, and
-   put every miss against the brief, the guide or the kind's peers in `why`.
+- **`P09`** — A kit starts with one factor for all its models: `schaal` in the
+  config, or `node tools/edit/shape/resize.mjs scale` for an existing kit. Find it
+  with `node lint/catalog.mjs size`. A model may get its own `factor` after that.
+- **`P15`** — Kits of one style whose packs share units are a collection: a row in
+  `catalog/data/manifest.js` with `collection` and `kits`. They start from one
+  factor.
+- **Building parts** meet `P10` and `T13` of the style guide, in this order: one
+  height factor that makes doorway walls 1.0 high, one width factor that brings
+  the plain wall to the nearest tile width, `resize.mjs stretch` for parts within
+  20% of a grid step, then `door-open.mjs` and `floor-slab.mjs`.

@@ -4,7 +4,7 @@ import { basename, dirname, extname, join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { writeGlb } from '../../catalog/tools/glb.mjs';
+import { readGlb, writeGlb } from '../../catalog/tools/glb.mjs';
 import { readPng } from '../../catalog/tools/png.mjs';
 import { BRONKITS } from '../../catalog/tools/bronkits.mjs';
 import { alleBestanden, bronModellen } from '../../catalog/tools/bronmodellen.mjs';
@@ -451,6 +451,11 @@ function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, v
     }
   }
 
+  const extras = { taaleiland: { versie: 1, schaal, palet: 1, bron: bronkitNaam, bronmodel: bronbestand } };
+  return singleMesh(naam, extras, uitPositie, uitNormaal, uitUv, uitIndex);
+}
+
+function singleMesh(naam, extras, uitPositie, uitNormaal, uitUv, uitIndex, translation) {
   const laag = [Infinity, Infinity, Infinity];
   const hoog = [-Infinity, -Infinity, -Infinity];
   for (let i = 0; i < uitPositie.length; i += 3) {
@@ -479,15 +484,7 @@ function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, v
     asset: {
       generator: 'tools/import/import.mjs',
       version: '2.0',
-      extras: {
-        taaleiland: {
-          versie: 1,
-          schaal,
-          palet: 1,
-          bron: bronkitNaam,
-          bronmodel: bronbestand,
-        },
-      },
+      extras,
     },
     scene: 0,
     scenes: [{ nodes: [0] }],
@@ -495,7 +492,7 @@ function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, v
       {
         name: naam,
         mesh: 0,
-        translation: [-(laag[0] + hoog[0]) / 2, -laag[1], -(laag[2] + hoog[2]) / 2],
+        translation: translation ?? [-(laag[0] + hoog[0]) / 2, -laag[1], -(laag[2] + hoog[2]) / 2],
       },
     ],
     meshes: [
@@ -528,11 +525,38 @@ function bouwGlb(naam,bron, banden, schaal, drempel, bronkitNaam, bronbestand, v
   return { json, bin: Buffer.concat(delen) };
 }
 
+function fromColormap(name, path, scale, pack, sourceName) {
+  const extras = { taaleiland: { versie: 1, schaal: scale, palet: 1, bron: pack, bronmodel: sourceName } };
+  const glb = readGlb(path);
+  if (glb.json.materials.some((m) => m.alphaMode === 'BLEND')) {
+    if (scale !== 1) throw new Error(`${name}: has see-through parts, import at schaal 1 and use resize.mjs scale`);
+    glb.json.asset = { generator: 'tools/import/import.mjs', version: '2.0', extras };
+    glb.json.images = [{ uri: 'Textures/colormap.png', name: 'colormap' }];
+    return glb;
+  }
+  const [glassColumn, glassRow] = BANDEN.glass.split(',').map(Number);
+  const positions = [], normals = [], uvs = [], indices = [];
+  for (const p of leesGltf(path)) {
+    const base = positions.length / 3;
+    const textured = Boolean(p.materiaal.textuur && p.uvs);
+    if (!textured && p.materiaal.naam !== 'glass') throw new Error(`${name}: material ${p.materiaal.naam} is not on the colormap`);
+    if (!p.normalen) throw new Error(`${name}: no normals`);
+    for (const v of p.posities) positions.push(v * scale);
+    for (const v of p.normalen) normals.push(v);
+    for (let i = 0; i < p.posities.length / 3; i++) {
+      if (textured) uvs.push(p.uvs[i * 2], p.uvs[i * 2 + 1]);
+      else uvs.push((glassColumn + 0.5) / KOLOMMEN, (glassRow + 0.5) / RIJEN);
+    }
+    for (const i of p.indices) indices.push(base + i);
+  }
+  return singleMesh(name, extras, positions, normals, uvs, indices, [0, 0, 0]);
+}
+
 const config = JSON.parse(readFileSync(process.argv[2], 'utf8'));
 const bronkit = BRONKITS.find((b) => b.map === config.map);
 if (!bronkit) throw new Error(`${config.map}: no row in BRONKITS`);
 
-const { map: wortel, uitgepakt, modellen } = bronModellen(bronkit);
+const { map: wortel, uitgepakt, modellen } = config.colormap ? { modellen: [] } : bronModellen(bronkit);
 const opBronnaam = new Map(modellen.map((m) => [m.naam, m]));
 
 const doel = join(WERK_DIR, config.kit);
@@ -543,6 +567,14 @@ if (config.licentie && existsSync(join(ROOT, config.licentie))) {
 }
 
 for (const rij of config.modellen) {
+  if (config.colormap) {
+    const source = join(ROOT, 'kits', 'tbd', config.map, `${rij.bron}.glb`);
+    if (!existsSync(source)) throw new Error(`no TBD copy ${source}`);
+    const { json, bin } = fromColormap(rij.naam, source, (config.schaal ?? 1) * (rij.factor ?? 1), config.bron, rij.bron);
+    writeGlb(join(doel, `${rij.naam}.glb`), json, bin, writeFileSync);
+    console.log(`${config.kit}/${rij.naam}`);
+    continue;
+  }
   const bronmodel = opBronnaam.get(rij.bron);
   if (!bronmodel) throw new Error(`${config.map}: no source model named ${rij.bron}`);
   const model = rij.glb ? { ...bronmodel, primitieven: leesGltf(resolve(dirname(resolve(process.argv[2])), rij.glb)) } : bronmodel;
@@ -553,9 +585,8 @@ for (const rij of config.modellen) {
     eigen: Boolean(rij.glb),
   });
   const banden = { ...(config.banden ?? {}), ...(rij.banden ?? {}) };
-  for (const kleur of new Set(bron.driehoeken.flatMap((tri) => tri.kleuren))) {
-    if (!banden[kleur]) throw new Error(`${rij.naam}: no band for source colour ${kleur}`);
-  }
+  const missing = [...new Set(bron.driehoeken.flatMap((tri) => tri.kleuren))].filter((kleur) => !banden[kleur]);
+  if (missing.length) throw new Error(`${rij.naam}: no band for source colours ${missing.join(' ')}`);
   kiesMeerderheid(bron, banden);
   if (rij.vlakken) egaliseerVlakken(bron, banden, (rij.bronnormalen ?? config.bronnormalen) ? 0.005 : 0);
   if (rij.eilanden) ruimEilanden(bron, banden, rij.eilanden);
