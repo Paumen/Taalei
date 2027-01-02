@@ -68,19 +68,18 @@ Things in and on a building split by these tests:
 | `T08` | A new kind made by Claude holds 3 models from at least 3 kits, or 6 models from at least 2 kits, or at least 9 models. The PO may make a kind without these limits. A kind without models is deleted. A change that drops a kind below these numbers is flagged for the PO to decide; a kind already below them, with no change in its numbers, is not flagged or folded into its parent. |
 | `T09` | A split on shape is exhaustive: the parent is left empty. A split on kind may leave the parent holding the rest. |
 
-- **Kind splits** — A kind split on material (wood/metal), state (open/closed) or size (big/small) is perfectly fine. A size split may also be an attribute (`T12` in the style guide).
-- A proposal to the PO for a new kind goes on a review page of its own, never with other changes (review skill).
+- **Kind splits** — A kind split on material (wood/metal), state (open/closed) or size (big/small) is fine.
 - A new or changed kind gets a description that states its membership rule.
 
 ### Top-level kinds
 
-`specials` holds `specials-set`, `specials-symbol` and `specials-shared`. It is not a real kind: the rules below do not hold for it, and the catalogue hides it by default, as it does `container`, `nondurable-food` and `nature`. Its id is not `special`, because a material has that id.
+`specials` holds `specials-set`, `specials-symbol` and `specials-shared`. These are objects that are not directly placed in a game world on its own. Set is a combination of objects of different kinds. Symbols are ui icons and similar. Shared are parts or effects shared by models across different kinds. It is not a real kind: the rules below do not hold for it.
 
 | id | rule |
 |---|---|
 | `T15` | A new top-level kind holds at least 200 models. |
-| `T16` | An existing top-level kind holds at least 120 models. |
-| `T17` | A top-level kind has at least 2 and at most 10 children, preferably 3 to 6. |
+| `T16` | An existing top-level kind holds at least 100 models. |
+| `T17` | A top-level kind has at least 2 and at most 8 children, preferably 3 to 6. |
 | `T18` | A child of a top-level kind holds at least 2% of the models of its top-level kind, preferably more than 5%. |
 
 ### Tools
@@ -89,9 +88,3 @@ Things in and on a building split by these tests:
 - `node tools/kinds/move.mjs old=new [...] [rules:from=to] [hoist:id] [drop:id] [--write]` moves, renames or drops kind branches. It renames the ids in every tracked text file outside `kits/`, keeps the lint rules a branch would lose, and logs to `tools/kinds/moves.json`. Without `--write` it only prints the plan.
 - `node tools/kinds/check.mjs snap <file>` before and `diff <file>` after a tree change lists models whose lint findings or rules changed.
 - After either tool: `node catalog/tools/build-catalog.mjs`, `node catalog/tools/build-thumbs.mjs`, `node lint/golden.mjs`.
-
-## 5. Open points
-
-Left as found; each needs a PO decision.
-
-- **Kinds without a rule.** `infra`, `infra-marker`, `building-part-fixture-toilet`, `handheldtool-utensil`, `householdfurnishing-furniture-seating` and `sports-play` have no description. `infra-barrier` only lists leftover examples.
