@@ -208,7 +208,9 @@ The `eye` rules of the kind, and these, which hold on any kind:
 - **Canopies**: canvas is `ivory`, or striped `sienna` and `ivory`.
 - **Fire and light** are `amber`, never one flat tone. Fire, embers and lava use the whole band from UV 0.02: lightest at the base or heart, burnt orange at the tip or rim. Lamps, panes, screens and signs stay in UV 0.02–0.42, lightest at the top. A carved pumpkin has light faces and burnt orange cut edges. The glow on rock beside lava is `sienna`.
 
-### 5.5 Light and dark inside a colour
+### 5.5 Shading: light and dark inside a colour
+
+Smooth or sharp edges: `S5` in the style brief.
 
 **Colours run from light to dark, so a model doesn't read flat** (`S6`). For the things below the direction is set; `plural` models are left out. The tool named sets it; its `--help` has the values. Each face keeps its own light and dark on top of the gradient, except on trees other than palms, mushroom stems and pots.\
 Check: `flat`, and `ceramic` for pots. *Misses:* `flat` passes when one colour on the model has a gradient, and only pots are checked for direction.
@@ -220,7 +222,7 @@ Check: `flat`, and `ceramic` for pots. *Misses:* `flat` passes when one colour o
 - **Deadwood** (`flora-shade.mjs`): bark, one gradient over the whole model.
 - **Fish and starfish** (`v-profile.mjs`): the other way round, darker on top, lighter below.
 - **Roof surfaces** (`roof-tone.mjs`), of buildings and canopies too, have one band by type: ceramic `sienna`, wood `chestnut`, thatch `tan`, stone `taupe`, metal `nickel`, cloth its own. Pitched, cone and dome roofs run light at the top to dark at the eave, flat ones take one tone, faces under the roof are darkest. This goes before the rules above. Sci-fi metal roofs are left out.
-- **Ceramic pots** (`ceramic-shade.mjs`) are shaded by facing: up lightest, sides in the middle, down darkest. `ceramic-light` is `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna`. `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, in one recolour group, named with a letter or number and no colour (`jug-b`).
+- **Ceramic pots** (`ceramic-shade.mjs`) are shaded by facing: up lightest, sides in the middle, down darkest. `ceramic-light` is `ivory`, `ceramic-mid` `terracotta`, `ceramic-dark` `sienna`. `ivory` is free as a rim, band or stripe. A pot's other colours are files of their own, in one recolour group.
 
 ---
 
