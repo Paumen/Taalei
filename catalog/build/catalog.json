@@ -29160,7 +29160,7 @@
    "name": "Ceramic light",
    "type": "material",
    "description": "Light fired clay: porcelain plates, cups, basins, white tiles.",
-   "count": 459,
+   "count": 460,
    "parent": "ceramic"
   },
   {
@@ -101508,7 +101508,7 @@
   {
    "kit": "grab3d",
    "name": "arcade-machine",
-   "hash": "6b2a62f024",
+   "hash": "40a5c6bfc5",
    "kind": "device-machine-public-arcade",
    "size": "l",
    "wdh": [
@@ -101519,7 +101519,7 @@
    "tris": 954,
    "tpu": 2049,
    "mat": 1,
-   "bands": 5,
+   "bands": 6,
    "calls": 1,
    "bytes": 33008,
    "vtx": 1072,
@@ -101533,16 +101533,18 @@
    "pieces": 21,
    "vpt": 1.12,
    "cells": [
-    "6,0",
+    "4,2",
     "6,1",
     "5,2",
-    "8,0",
-    "15,3"
+    "6,0",
+    "15,3",
+    "3,1"
    ],
    "colors": [
+    "#1564a4",
     "#3a3e4b",
+    "#66852a",
     "#7a8491",
-    "#7b3425",
     "#dbd0b5",
     "#eb902a"
    ],
@@ -107203,7 +107205,7 @@
   {
    "kit": "grab3d",
    "name": "calculator",
-   "hash": "b804eb4297",
+   "hash": "450f551a74",
    "kind": "device-consumerelectronics",
    "size": "s",
    "wdh": [
@@ -107214,7 +107216,7 @@
    "tris": 524,
    "tpu": 1528,
    "mat": 1,
-   "bands": 4,
+   "bands": 5,
    "calls": 1,
    "bytes": 23792,
    "vtx": 796,
@@ -107227,16 +107229,18 @@
    "pieces": 27,
    "vpt": 1.52,
    "cells": [
+    "4,2",
     "13,3",
-    "3,1",
     "5,2",
+    "6,0",
     "8,0"
    ],
    "colors": [
+    "#1564a4",
     "#59534e",
-    "#66852a",
     "#7b3425",
-    "#dbd0b5"
+    "#dbd0b5",
+    "#eb902a"
    ],
    "tags": [
     "grab",
@@ -114115,45 +114119,57 @@
   {
    "kit": "grab3d",
    "name": "dishwasher",
-   "hash": "120e141a5a",
+   "hash": "0dfa060874",
    "kind": "device-householdappliance",
    "size": "m",
    "wdh": [
-    0.336,
-    0.341,
-    0.413
+    0.33,
+    0.616,
+    0.412
    ],
-   "tris": 316,
-   "tpu": 921,
+   "tris": 1073,
+   "tpu": 3128,
    "mat": 1,
-   "bands": 3,
+   "bands": 5,
    "calls": 1,
-   "bytes": 13468,
-   "vtx": 418,
+   "bytes": 43776,
+   "vtx": 1491,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.005,
-   "minTube": 0.0361,
-   "minWall": 0.0203,
-   "avgTri": 0.00308,
-   "anglePct": 95,
-   "pieces": 8,
-   "vpt": 1.32,
+   "minEdge": 0.007,
+   "minTube": 0.0122,
+   "minWall": 0.0127,
+   "avgTri": 0.00185,
+   "anglePct": 93,
+   "pieces": 46,
+   "vpt": 1.39,
    "cells": [
     "13,3",
+    "5,2",
     "15,3",
-    "5,2"
+    "6,0",
+    "4,2"
    ],
    "colors": [
+    "#1564a4",
     "#59534e",
     "#7a8491",
-    "#dbd0b5"
+    "#dbd0b5",
+    "#eb902a"
    ],
    "tags": [
+    "ceramic-light",
     "grab",
     "metal-steel",
     "modern",
     "plastic"
+   ],
+   "lint": [
+    {
+     "level": "warning",
+     "check": "size",
+     "text": "longest 0.616 over max 0.5 (device-householdappliance)"
+    }
    ]
   },
   {
