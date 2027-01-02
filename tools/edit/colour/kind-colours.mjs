@@ -86,6 +86,7 @@ function bandsOf(id) {
 
 export function compare(id) {
   const kind = kindOf(id);
+  if (!kind) throw new Error(`${id} has no kind tag`);
   const levels = [];
   for (let k = kind; k; k = k.includes('-') ? k.slice(0, k.lastIndexOf('-')) : '') {
     levels.push({ kind: k, peers: peersOf(id, k) });
