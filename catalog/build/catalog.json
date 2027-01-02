@@ -29175,7 +29175,7 @@
    "name": "Ceramic light",
    "type": "material",
    "description": "Light fired clay: porcelain plates, cups, basins, white tiles.",
-   "count": 464,
+   "count": 463,
    "parent": "ceramic"
   },
   {
@@ -29215,7 +29215,7 @@
    "name": "See-through glass",
    "type": "material",
    "description": "Glass you can see through, vessels included: a part named glass with the material of glass in lint/variables.json. Only for kinds with seethrough in lint/kinds.json (G36).",
-   "count": 77,
+   "count": 78,
    "parent": "glass"
   },
   {
@@ -29262,7 +29262,7 @@
    "name": "Wood light",
    "type": "material",
    "description": "Light wood: planks, boards, signs, staves, cut log faces, plank floors.",
-   "count": 964,
+   "count": 963,
    "parent": "wood"
   },
   {
@@ -29278,7 +29278,7 @@
    "name": "Wood dark",
    "type": "material",
    "description": "Dark wood: posts, beams, pillars, frames, masts, shafts and hafts.",
-   "count": 2133,
+   "count": 2132,
    "parent": "wood"
   },
   {
@@ -29382,7 +29382,7 @@
    "name": "Cloth light",
    "type": "material",
    "description": "Light cloth: canvas, sails, bedding, bandages, shirts.",
-   "count": 482,
+   "count": 483,
    "parent": "textile-cloth"
   },
   {
@@ -29529,7 +29529,7 @@
    "name": "Food",
    "type": "material",
    "description": "Edible matter: bread, cheese, fish, meat, dishes and set plates. Meat additionally carries meat.",
-   "count": 754
+   "count": 755
   },
   {
    "id": "special-organic",
@@ -112274,29 +112274,30 @@
   {
    "kit": "grab3d",
    "name": "cookie-jar",
-   "hash": "190387a073",
+   "hash": "6d86e0d70b",
    "kind": "container-vessel-pot-jar",
    "size": "s",
    "wdh": [
     0.163,
-    0.173,
+    0.163,
     0.228
    ],
-   "tris": 922,
-   "tpu": 2688,
-   "mat": 1,
+   "tris": 2618,
+   "tpu": 7633,
+   "mat": 2,
    "bands": 4,
-   "calls": 1,
-   "bytes": 40044,
-   "vtx": 1372,
+   "calls": 2,
+   "bytes": 103292,
+   "vtx": 3576,
    "grounded": true,
    "centered": true,
-   "minEdge": 0.002,
+   "minEdge": 0.004,
+   "minTube": 0.0221,
    "minWall": 0.0063,
-   "avgTri": 0.00024,
-   "anglePct": 55,
-   "pieces": 12,
-   "vpt": 1.49,
+   "avgTri": 0.00013,
+   "anglePct": 34,
+   "pieces": 163,
+   "vpt": 1.37,
    "cells": [
     "1,0",
     "5,2",
@@ -112306,16 +112307,18 @@
    "colors": [
     "#713e14",
     "#9e6d44",
+    "#b3c8d3",
     "#ca9f6e",
     "#dbd0b5"
    ],
    "tags": [
-    "ceramic-light",
+    "glass-transparent",
     "grab",
-    "wood-dark",
-    "wood-light",
+    "special-food",
     "wood-mid"
-   ]
+   ],
+   "alpha": true,
+   "pbr": true
   },
   {
    "kit": "grab3d",
@@ -125370,7 +125373,7 @@
   {
    "kit": "grab3d",
    "name": "medical-bag",
-   "hash": "3dc0cc5e1e",
+   "hash": "15a796c3ba",
    "kind": "container-carried-bag-kit",
    "size": "s",
    "wdh": [
@@ -125378,29 +125381,32 @@
     0.221,
     0.32
    ],
-   "tris": 1040,
-   "tpu": 3032,
+   "tris": 1289,
+   "tpu": 3758,
    "mat": 1,
-   "bands": 4,
+   "bands": 5,
    "calls": 1,
-   "bytes": 38992,
-   "vtx": 1298,
+   "bytes": 48504,
+   "vtx": 1632,
    "grounded": true,
    "centered": true,
    "minEdge": 0.002,
-   "minWall": 0.0082,
-   "avgTri": 0.0005,
-   "anglePct": 57,
-   "pieces": 22,
-   "vpt": 1.25,
+   "minTube": 0.019,
+   "minWall": 0.0083,
+   "avgTri": 0.00043,
+   "anglePct": 55,
+   "pieces": 30,
+   "vpt": 1.27,
    "cells": [
     "3,0",
+    "13,3",
     "6,0",
-    "8,0",
-    "5,2"
+    "5,2",
+    "8,0"
    ],
    "colors": [
     "#52301e",
+    "#59534e",
     "#7b3425",
     "#dbd0b5",
     "#eb902a"
@@ -125410,7 +125416,8 @@
     "leather",
     "metal-gold",
     "modern",
-    "plastic"
+    "plastic",
+    "textile-cloth-light"
    ]
   },
   {
