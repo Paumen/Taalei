@@ -53,7 +53,7 @@ the band you want, and check both in the `kind-rules` printout first.
 
    Only for a new pack, or when rejects, NPC entries or preview colours changed,
    also run `node catalog/tools/build-lists.mjs`, and undo what it does to other
-   packs (import skill, "New pack").
+   packs.
 3. **Look** at the models you touched, on their own and beside at least two
    catalogue models of their group at locked scale. Reading the numbers is not
    looking.
@@ -86,7 +86,7 @@ Render at every step that compares models.
 
 1. **The kit.** Is the whole kit too large or too small? `node lint/catalog.mjs size`
    lists kits that are off, and `catalog/app/size-curves.html` shows their
-   curves. Then plan one scale change for the kit (import skill, `P09`). The
+   curves. Then plan one scale change for the kit. The
    factor is right when it clears more findings than it causes on the other side.
 2. **Kit consistency.** Does the source scale some groups differently, as a grid
    kit's building parts? Prove it by measuring every model in the kit and naming
