@@ -33,6 +33,12 @@ ASSIGNING THE RIGHT MATERIALS IS KEY. Later rules and guides depend strongly on 
 
 ## 6. Bring into catalogue style
 
+First decide the colour of each part yourself, from its material and the kind stats. The source colour is not a reason to keep it, unless it belongs to the thing.
+
+Then run `import.mjs` and `add-to-catalog.mjs` (see `tools/import/README.md`). They only carry out what you decided: they don't choose or check colours, kind, materials or tags.
+
+After importing, recolour the parts that are still wrong, then look at a render beside its peers.
+
 Recolour to the shared map, resize to catalogue scale, adjust proportions, shading, amount of detail, shapes, etc.
 
 ## 7. Review if it meets style brief and style guide
