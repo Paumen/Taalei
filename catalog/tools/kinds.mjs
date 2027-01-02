@@ -53,6 +53,7 @@ const node = (id) => NODES.get(id) ?? fail(`${id} is not a kind`);
 
 export const kindName = (id) => node(id).name ?? (([last]) => last[0].toUpperCase() + last.slice(1))([id.split('-').at(-1)]);
 export const kindParent = (id) => node(id).parent;
+export const kindChildren = (id) => node(id).children;
 export const kindIs = (id, ancestor) => id === ancestor || Boolean(id?.startsWith(`${ancestor}-`));
 export const kindAncestors = (id) => {
   const out = [];
