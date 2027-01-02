@@ -1,6 +1,7 @@
 # Style brief
 
 V1.1
+May only be changed by PO.
 
 ## Style
 
