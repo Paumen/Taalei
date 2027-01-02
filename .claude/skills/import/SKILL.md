@@ -118,9 +118,24 @@ Fix what is off against:
 
 - the style brief, `S1`–`S6`
 - the style guide and the `kind-rules` printout
-- the catalogue: render it next to the current models of its kind, at the same
-  scale and angle. Compare pose, size, proportions, thickness, detail, colour and
-  gradient.
+- the catalogue: its peers, the current models of its kind, in this order
+
+1. **Colours first, measured.** `node tools/edit/colour/kind-colours.mjs show
+   <kit/model> …` sets each band and its shade against all peers. The lints pass a
+   wrong colour, and a pack can be too light as a whole.
+   - `OTHER BAND`: give the part the peers' colour with `recolour`, unless the
+     colour belongs to the thing. Go part by part: body, panel, knobs, handles,
+     glass, legs, trim.
+   - Windows and lenses: the `glass` band, then `glass-uv`.
+   - `LIGHTER`, `DARKER`: `kind-colours.mjs match <kit/model> …`, after the bands.
+2. **Sheets.** `node tools/renders/peer-sheet.mjs --out <scratchpad>/peers
+   <kit/model> …` puts each model above 4 peers at one scale. Look at the picked
+   peers; name better ones yourself where the kind is mixed.
+3. **Sub agents** judge the sheets with [peer-brief.md](peer-brief.md), as
+   written: colour, light and dark, materials, shape, size, thickness, detail,
+   roundness, glitches. An answer that skips a line goes back.
+4. **Look yourself** at every sheet with a miss, and at a few called good. Fix,
+   then run `show` again and make new sheets of what changed.
 
 Compare it with its source too, close up, from the front, back and below: eyes,
 beaks, feet, stems and where two parts meet.

@@ -76,6 +76,7 @@ One tool or two:
 | tool | does | kind | material | colour | rules and style |
 |---|---|---|---|---|---|
 | `recolour` | moves a band, or part of it, to another band; the gradient carries over; `--list` shows parts and bands | | | from, to | `S6`, lint `colours` |
+| `kind-colours show`, `match` | sets bands and shades against the other models of the kind; `match` moves the shades there | | | any but glass, twine | `I05`, `S6` |
 | `even-colour faces` | one shade per flat face: light and dark triangles side by side | | | any, or `--band` | `S5b` |
 | `even-colour range` | pulls too light or too dark corners into part of the band: dark streaks on a light body | | | `--band` | `S5b` |
 | `even-colour gradient` | one even gradient over a band: two flat tones meeting in a hard line | | | `--band` | `S5b` |
